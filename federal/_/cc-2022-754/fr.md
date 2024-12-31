@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/754"
 title: "Ordonnance du 2 novembre 2022 sur les améliorations structurelles dans l’agriculture (Ordonnance sur les améliorations structurelles, OAS)"
 short: "OAS"
 lang: "fr"
-version: "2023-01-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20230130/fr/xml/fedlex-data-admin-ch-eli-cc-2022-754-20230130-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/754/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-754-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les améliorations structurelles<br>dans l’agriculture
 
 (Ordonnance sur les améliorations structurelles, OAS)
 
-du 2 novembre 2022 (État le 30 janvier 2023)
+du 2 novembre 2022 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -91,7 +91,7 @@ Les fermiers d’exploitations peuvent obtenir des aides financières à conditi
 - a. les mesures visées à l’art. 1, al. 1, let. a et c;
 - b. les mesures pour lesquelles seuls des crédits d’investissement sont octroyés.
 
-<sup>3</sup> Si des contributions sont octroyées aux fermiers, un contrat de bail à ferme doit être conclu pour une durée d’au moins 20 ans. Le contrat de bail à ferme doit être inscrit au registre foncier s’il ne fait pas partie intégrante du contrat de droit de superficie.
+<sup>3</sup> Si des contributions sont octroyées aux fermiers, un contrat de bail à ferme doit être conclu pour une durée d’au moins 20 ans. Pour les mesures visées à l’art. 1, al. 1, let. c, ch. 1, un contrat de bail à ferme doit être conclu pour une durée résiduelle de 10 ans. Le contrat de bail à ferme doit être inscrit au registre foncier s’il ne fait pas partie intégrante du contrat de droit de superficie.[^2]
 
 <sup>4</sup> Si seuls des crédits d’investissement sont octroyés, la durée du contrat de bail à ferme et du gage immobilier se fonde sur le délai de remboursement du crédit d’investissement.
 
@@ -116,11 +116,11 @@ Dans les cas suivants, une taille d’au moins 0,60 UMOS est suffisante:
 - b. pour les mesures dans les zones de montagne III et IV, afin d’assurer l’exploitation du sol;
 - c. pour les mesures dans les régions de montagne et des collines afin de garantir une occupation suffisante du territoire.
 
-<sup>3</sup> S’agissant des mesures collectives, au moins deux exploitations agricoles ou entreprises d’horticulture productrice doivent atteindre une taille de 0,60 UMOS chacune.
+<sup>3</sup> Pour les mesures collectives n’entrant pas dans le champ de l’al. 2, au moins deux exploitations agricoles ou entreprises d’horticulture productrice doivent atteindre une taille de 1,00 UMOS chacune.[^3]
 
 <sup>4</sup> Les critères définissant une occupation menacée du territoire selon l’al. 2, let. c, sont fixés à l’annexe 1.
 
-<sup>5</sup> En complément des facteurs UMOS fixés à l’art. 3 de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^2], les facteurs UMOS fixés à l’art. 2*a* de l’ordonnance du 4 octobre 1993 sur le droit foncier rural[^3] s’appliquent également pour déterminer la taille de l’exploitation.
+<sup>5</sup> En complément des facteurs UMOS fixés à l’art. 3 de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^4], les facteurs UMOS fixés à l’art. 2*a* de l’ordonnance du 4 octobre 1993 sur le droit foncier rural[^5] s’appliquent également pour déterminer la taille de l’exploitation.
 
 ###### Art. 7 Autofinancement
 
@@ -155,7 +155,7 @@ Le canton peut autoriser la comptabilisation des contributions suivantes dans la
 
 <sup>1</sup>
 
-Pour les mesures suivantes, les aides financières ne sont octroyées que si, dans la région d’approvisionnement pertinente sur le plan économique, aucune entreprise artisanale directement concernée au moment de la publication de la demande n’est disposée et à même d’accomplir la tâche prévue de manière équivalente:
+Pour les mesures suivantes, les aides financières ne sont octroyées que si, dans la région d’approvisionnement pertinente sur le plan économique, aucune petite entreprise directement concernée au moment de la publication de la demande n’est disposée et à même d’accomplir la tâche prévue de manière équivalente:[^6]
 
 - a. PDR;
 - b. constructions et installations servant à la transformation, au stockage ou à la commercialisation de produits agricoles régionaux;
@@ -167,7 +167,7 @@ Pour les mesures suivantes, les aides financières ne sont octroyées que si, da
 
 <sup>2</sup> Avant d’approuver le projet, le canton publie les demandes concernant les mesures visées à l’al. 1 dans l’organe de publication du canton.
 
-<sup>3</sup> Les entreprises artisanales directement concernées dans la région d’approvisionnement pertinente sur le plan économique peuvent faire opposition auprès du service cantonal compétent contre un cofinancement étatique.
+<sup>3</sup> Les petites entreprises directement concernées dans la région d’approvisionnement pertinente sur le plan économique peuvent faire opposition auprès du service cantonal compétent contre un cofinancement étatique.[^7]
 
 <sup>4</sup> La procédure de constatation de la neutralité concurrentielle est régie par le droit cantonal.
 
@@ -223,7 +223,7 @@ Des crédits d’investissement sont octroyés pour:
 
 <sup>4</sup> Un crédit de construction doit être remboursé dans un délai de trois ans. Dans le cas de mesures réalisées par étapes, le délai de remboursement court à partir du début de la dernière étape.
 
-<sup>5</sup> Le canton peut compenser les remboursements annuels par les contributions visées dans la présente ordonnance et dans l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^4].
+<sup>5</sup> Le canton peut compenser les remboursements annuels par les contributions visées dans la présente ordonnance et dans l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^8].
 
 # Chapitre 3 Mesures de génie rural
 
@@ -238,7 +238,7 @@ Des aides financières sont octroyées pour les mesures suivantes:
 - a. améliorations foncières: améliorations foncières intégrales, remaniements parcellaires, regroupements de terrains affermés et autres mesures visant à améliorer la structure de l’exploitation;
 - b. infrastructures de transports servant à l’agriculture: dessertes telles que les chemins, les téléphériques et d’autres installations de transport similaires;
 - c. installations et mesures dans le domaine du sol et du régime hydrique, telles que les irrigations, les drainages et l’amélioration de la structure et de la composition du sol;
-- d. infrastructures de base dans l’espace rural, telles que l’approvisionnement en eau et en électricité et les raccordements du service universel dans le secteur des télécommunications dans les lieux non desservis par une technique de télécommunication.
+- d.[^9] infrastructures de base dans l’espace rural: approvisionnement en eau et en électricité, raccordements du service universel dans le secteur des télécommunications dans les lieux non desservis par une technique de télécommunication.
 
 <sup>2</sup> Les mesures visées à l’al. 1, let. a, sont exclusivement des mesures collectives. Les mesures visées à l’al. 1, let. b à d, peuvent être individuelles ou collectives.
 
@@ -261,7 +261,7 @@ Les mesures collectives d’envergure sont les mesures collectives qui s’éten
 
 Afin d’accompagner les mesures visées à l’art. 14, des aides financières sont octroyées pour:
 
-- a. les mesures de reconstitution ou de remplacement en cas d’atteintes aux biotopes dignes de protection visées à l’art. 18, al. 1<sup>ter</sup>, de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^5] et les mesures de remplacement visées à l’art. 7 de la loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre[^6];
+- a. les mesures de reconstitution ou de remplacement en cas d’atteintes aux biotopes dignes de protection visées à l’art. 18, al. 1<sup>ter</sup>, de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^10] et les mesures de remplacement visées à l’art. 7 de la loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre[^11];
 - b. d’autres mesures visant à revaloriser la nature et le paysage ou à remplir d’autres exigences de la législation sur la protection de l’environnement, sur la protection de la nature et du paysage, et sur la chasse, notamment la promotion de la biodiversité, de la qualité du paysage et de la gestion des grands prédateurs.
 
 ###### Art. 16 Aides financières pour l’élaboration de la documentation et les études préliminaires
@@ -296,7 +296,7 @@ La remise en état périodique visée à l’al. 1, let. c, comprend:
 
 ###### Art. 18 Conditions générales
 
-<sup>1</sup> Sont soutenues les mesures qui profitent aux exploitations agricoles, aux exploitations d’estivage, aux entreprises de production de champignons, de pousses et d’autres produits semblables, aux entreprises d’horticulture productrice ou aux entreprises de pêche ou de pisciculture.
+<sup>1</sup> Sont soutenues les mesures qui profitent aux exploitations agricoles, aux exploitations d’estivage, aux entreprises de production de champignons, de pousses et d’autres produits semblables, aux entreprises d’horticulture productrice, aux entreprises de pêche professionnelle ou aux entreprises d’aquaculture.[^12]
 
 <sup>2</sup> Il doit être établi que l’investissement prévu peut être financé et que la charge en résultant est supportable. La charge des coûts résiduels fixée à l’annexe 2 sert de valeur indicative pour déterminer si l’investissement est supportable.
 
@@ -304,11 +304,11 @@ La remise en état périodique visée à l’al. 1, let. c, comprend:
 
 <sup>4</sup> Les crédits d’investissement ne soutiennent que les mesures collectives.
 
-<sup>5</sup> La norme SIA 406 du 1<sup>er</sup> décembre 1991 «Contenu et présentation des projets d’améliorations foncières»<sup>[^7]</sup> s’applique.
+<sup>5</sup> La norme SIA 406:2024 «Contenu et réalisation d’améliorations structurelles dans le secteur du génie rural»[^13] s’applique.[^14]
 
 ###### Art. 19 Conditions régissant les mesures individuelles
 
-Des contributions sont octroyées pour les mesures individuelles si les conditions liées au versement des paiements directs fixées dans l’OPD[^8] sont remplies.
+Des contributions sont octroyées pour les mesures individuelles si les conditions liées au versement des paiements directs fixées dans l’OPD[^15] sont remplies.
 
 ###### Art. 20 Conditions régissant les mesures collectives
 
@@ -347,7 +347,8 @@ Les coûts suivants sont imputables en plus des coûts visés à l’art. 10:
 
 - a. coûts d’acquisition de terrain en lien avec les mesures d’accompagnement visées à l’art. 15 jusqu’à huit fois la valeur de rendement agricole;
 - b. coûts des travaux géométriques lors de remaniements parcellaires, y compris les frais de piquetage et d’abornement, dans la mesure où ces travaux satisfont aux exigences minimales de la Confédération et qu’ils sont nécessaires pour reconnaître et exploiter les nouvelles parcelles;
-- c. indemnité unique de 1200 francs au plus par hectare versée aux bailleurs pour l’attribution à une organisation gérant les terrains affermés du droit de transmission des terrains d’affermage, pour autant que ceux-ci soient mis à disposition pour 12 ans.
+- c. indemnité unique de 1200 francs au plus par hectare versée aux bailleurs pour l’attribution à une organisation gérant les terrains affermés du droit de transmission des terrains d’affermage, pour autant que ceux-ci soient mis à disposition pour 12 ans;
+- d.[^16] primes d’assurance responsabilité civile du maître de l’ouvrage et d’assurance des travaux de construction.
 
 <sup>2</sup>
 
@@ -358,10 +359,10 @@ Ne sont notamment pas imputables:
 - c. les coûts d’acquisition de terrain qui ne sont pas visés à l’al. 1, let. a;
 - d. les indemnités à des personnes participant à l’entreprise pour des droits de conduite, de passage et de source et les indemnités similaires ainsi que les indemnités pour dommage aux cultures et pour inconvénients;
 - e. les coûts d’achat de mobilier et d’équipement intérieur des bâtiments ainsi que les coûts d’exploitation et d’entretien;
-- f. les frais administratifs, jetons de présence, primes d’assurance et intérêts;
+- f.[^17] les frais administratifs, jetons de présence, primes d’assurance à l’exclusion des primes visées à l’al. 1, let. d, et intérêts;
 - g. en ce qui concerne l’approvisionnement en électricité, la contribution aux coûts de réseau pour le raccordement au réseau de distribution en amont.
 
-<sup>3</sup> Dans le cas des raccordements du service universel dans le secteur des télécommunications dans les lieux non desservis par une technique de télécommunication, seuls sont imputables les frais qui doivent être pris en charge par le client en vertu de l’art. 18, al. 2, de l’ordonnance du 9 mars 2007 sur les services de télécommunication<sup>[^9]</sup>.
+<sup>3</sup> Dans le cas des raccordements du service universel dans le secteur des télécommunications dans les lieux non desservis par une technique de télécommunication, seuls sont imputables les frais qui doivent être pris en charge par le client en vertu de l’art. 18, al. 2, de l’ordonnance du 9 mars 2007 sur les services de télécommunication<sup>[^18]</sup>.
 
 <sup>4</sup> Dans le cas des installations de drainage et de l’amélioration de la structure et de la composition du sol, les coûts imputables représentent au maximum huit fois la valeur de rendement agricole du bien-fonds.
 
@@ -469,7 +470,7 @@ Sur demande du canton, les taux de contribution peuvent être majorés de 3 poin
 
 ###### Art. 29 Mesures individuelles
 
-<sup>1</sup> Les mesures individuelles sont les mesures portées par au moins une exploitation agricole ou petite entreprise artisanale et servant à la production et à la valorisation de produits issus de la production végétale ou de l’élevage d’animaux de rente.
+<sup>1</sup> Les mesures individuelles sont les mesures portées par au moins une exploitation agricole et servant à la production et à la valorisation de produits issus de la production végétale ou de l’élevage d’animaux de rente.[^19]
 
 <sup>2</sup>
 
@@ -478,13 +479,15 @@ Les aides financières pour mesures individuelles sont octroyées aux exploitant
 - a. la construction ou l’acquisition sur le marché libre de constructions, d’installations ou d’équipements dans l’exploitation de production pour la transformation, le stockage ou la commercialisation de produits agricoles propres à l’exploitation et régionaux;
 - b. la construction ou l’acquisition sur le marché libre de bâtiments d’exploitation et de bâtiments d’habitation;
 - c. la mise en place d’installations pour améliorer la production des cultures spéciales et pour le renouvellement des cultures pérennes;
-- d. les mesures de construction ou équipements pour des activités proches de l’agriculture.
+- d. les mesures de construction ou équipements pour des activités proches de l’agriculture;
+- e.[^20] les mesures de construction ou les équipements pour la production de produits de l’aquaculture, d’algues, d’insectes et d’autres organismes vivants qui ne sont pas des produits exploitables issus de l’agriculture et qui servent de denrées alimentaires ou d’aliments pour animaux;
+- f.[^21] la construction ou l’acquisition sur le marché libre de constructions et d’installations pour la valorisation de la biomasse.
 
-<sup>3</sup> Les aides financières pour mesures individuelles sont octroyées aux exploitants d’une entreprise de pêche ou de pisciculture exerçant leur profession à titre principal pour des mesures de construction ou des installations destinées à une production conforme aux prescriptions pertinentes de la législation sur la protection des animaux ainsi qu’à la transformation et à la commercialisation des poissons indigènes.
+<sup>3</sup> Les aides financières pour mesures individuelles sont octroyées aux pêcheurs professionnels et aux entreprises d’aquaculture pour des mesures de construction ou des équipements destinés à l’élevage respectueux des animaux et pour la transformation, le stockage et la commercialisation de la propre production.[^22]
 
 ###### Art. 30 Mesures collectives
 
-<sup>1</sup> Les mesures collectives sont les mesures portées par plusieurs exploitations et ne servant pas à la production de produits issus de la production végétale ou de l’élevage d’animaux de rente. Les projets dans les exploitations d’estivage sont considérés comme des mesures collectives.
+<sup>1</sup> Les mesures collectives sont les mesures portées par plusieurs exploitations et ne servant pas à la production de produits issus de la production végétale ou de l’élevage d’animaux de rente. Les projets d’exploitations d’estivage et de petites entreprises artisanales sont considérés comme des mesures collectives.[^23]
 
 <sup>2</sup>
 
@@ -492,10 +495,12 @@ Les aides financières pour mesures collectives sont octroyées aux exploitants 
 
 - a. la construction ou l’acquisition sur le marché libre de constructions, d’installations ou d’équipements pour la transformation, le stockage ou la commercialisation de produits agricoles régionaux;
 - b. la construction ou l’acquisition sur le marché libre de bâtiments, installations et cabanes de bergers mobiles pour les exploitations d’estivage;
-- c. la construction ou l’acquisition sur le marché libre d’installations destinées à la production d’énergie renouvelable à partir de la biomasse;
+- c.[^24] la construction ou l’acquisition sur le marché libre de constructions ou d’installations de valorisation de la biomasse;
 - d. l’élaboration d’une documentation en vue d’une étude de faisabilité et de la préparation de mesures concrètes;
 
 <sup>3</sup> Les exploitations d’estivage obtiennent uniquement des aides financières pour les mesures visées à l’al. 2, let. b et d.
+
+<sup>4</sup> Les petites entreprises artisanales obtiennent uniquement des aides financières pour les mesures visées à l’al. 2, let. a et d.[^25]
 
 ## Section 2 Conditions
 
@@ -513,7 +518,7 @@ Les aides financières pour mesures collectives sont octroyées aux exploitants 
 
 Les exploitants d’une exploitation agricole doivent disposer de l’une des qualifications suivantes:
 
-- a. une formation professionnelle initiale d’agriculteur sanctionnée par le certificat fédéral de capacité visé à l’art. 38 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^10];
+- a. une formation professionnelle initiale d’agriculteur sanctionnée par le certificat fédéral de capacité visé à l’art. 38 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)[^26];
 - b. une formation de paysanne / responsable de ménage agricole sanctionnée par un brevet visé à l’art. 43 LFPr, ou
 - c. une qualification équivalente dans une profession agricole spécialisée.
 
@@ -523,11 +528,11 @@ Les exploitants d’une exploitation agricole doivent disposer de l’une des qu
 
 <sup>8</sup> L’OFAG fixe les contenus et les critères d’évaluation pour une gestion performante de l’exploitation.
 
-###### Art. 32 Charge supportable
+###### Art. 32[^27] Caractère supportable de l’investissement et rentabilité de l’exploitation dans le cas de mesures individuelles
 
-<sup>1</sup> Il doit être établi avant l’octroi de l’aide financière que l’investissement prévu peut être financé et que la charge en résultant est supportable.
+<sup>1</sup> Pour les mesures individuelles visées à l’art. 29, al. 1 et 2, il doit être établi avant l’octroi de l’aide financière que l’investissement prévu peut être financé, que la charge en résultant est supportable et que l’exploitation est rentable.
 
-<sup>2</sup> Pour les investissements supérieurs à 100 000 francs, le requérant doit prouver au moyen des instruments de planification appropriés que la charge sera supportable pour une période d’au moins cinq ans après l’octroi des aides financières, même compte tenu des futures conditions cadre économiques. Une évaluation du risque en fait également partie.
+<sup>2</sup> Pour les investissements visés à l’al. 1 qui sont supérieurs à 500 000 francs, le requérant doit prouver au moyen des instruments de planification appropriés que la charge sera supportable et que la rentabilité de l’exploitation est établie pour une période d’au moins cinq ans après l’octroi des aides financières, même compte tenu des futures conditions cadre économiques. Une évaluation du risque en fait également partie.
 
 ###### Art. 33 Exigences concernant la protection de la nature, des eaux et des animaux
 
@@ -535,7 +540,7 @@ Les aides financières sont octroyées si les exigences pertinentes de la légis
 
 ###### Art. 34 Conditions supplémentaires pour les bâtiments d’exploitation agricoles
 
-<sup>1</sup> Les aides financières pour les bâtiments d’exploitation agricoles ne sont octroyées que pour les places d’animaux de rente dont la production d’azote et de phosphore est utilisée pour couvrir les besoins de la production végétale de l’exploitation. La preuve doit être fournie à l’aide de la méthode Suisse-Bilanz. La version du Guide Suisse-Bilanz[^11] de l’OFAG valable au moment du dépôt de la requête est applicable. L’élément fertilisant déterminant est celui pour lequel la limite est atteinte en premier.
+<sup>1</sup> Les aides financières pour les bâtiments d’exploitation agricoles ne sont octroyées que pour les places d’animaux de rente dont la production d’azote et de phosphore est utilisée pour couvrir les besoins de la production végétale de l’exploitation. La preuve doit être fournie à l’aide de la méthode Suisse-Bilanz. La version du Guide Suisse-Bilanz[^28] de l’OFAG valable au moment du dépôt de la requête est applicable. L’élément fertilisant déterminant est celui pour lequel la limite est atteinte en premier.
 
 <sup>2</sup> Les absences des animaux de rente estivés doivent être prises en compte dans le calcul de la production d’éléments fertilisants.
 
@@ -550,14 +555,21 @@ Lorsque deux exploitations ou plus construisent en commun un bâtiment d’explo
 - a. si elles sont reconnues en tant que communauté par le service cantonal compétent;
 - b. si un contrat de collaboration est conclu dont la durée minimale est de 15 ans en cas de soutien sous la forme de contributions, ou d’une durée correspondant à celle du crédit d’investissement dans le cas d’un soutien accordé exclusivement sous la forme de crédits d’investissement.
 
-###### Art. 35 Conditions supplémentaires pour les petites entreprises artisanales
+###### Art. 35[^29] Conditions supplémentaires pour la transformation, le stockage ou la commercialisation de produits agricoles régionaux
 
-Des aides financières pour les mesures visées à l’art. 29, al. 2, let. a, sont octroyées aux petites entreprises artisanales si elles remplissent en outre les conditions suivantes:
+<sup>1</sup>
 
-- a. elles sont des entreprises autonomes sur le plan économique ou des relations à un seul niveau entre une entreprise mère et une filiale; ce faisant, l’ensemble du groupe doit satisfaire aux exigences du présent article et le propriétaire de l’immeuble doit être le bénéficiaire de l’aide financière.
-- b. leur activité comprend au moins le premier échelon de la transformation des matières premières agricoles;
-- c. avant l’investissement, leur personnel ne dépasse pas un taux d’emploi de 2000 % ou leur chiffre d’affaires ne dépasse pas 10 millions de francs;
-- d. le chiffre d’affaires principal provient de la transformation ou de la vente de matières premières agricoles produites dans la région.
+Des aides financières pour les mesures visées à l’art. 30, al. 2, let. a, sont octroyées aux organisations de producteurs agricoles et aux petites entreprises artisanales qui remplissent les conditions supplémentaires suivantes:
+
+- a. l’organisation ou l’entreprise est une entité économiquement autonome ou fait partie d’une relation à un seul niveau entre une entreprise mère et une filiale; ce faisant, l’ensemble du groupe doit satisfaire aux exigences du présent article et la société bénéficiaire de l’aide doit être propriétaire de l’immeuble;
+- b. le personnel employé par l’organisation ou par l’entreprise ne totalise pas plus de 20 équivalents plein temps ou le chiffre d’affaires total ne dépasse pas 10 millions de francs;
+- c. le chiffre d’affaires principal de l’organisation ou de l’entreprise provient de la transformation ou de la vente de matières premières agricoles produites dans la région.
+
+<sup>2</sup> L’activité des petites entreprises artisanales doit inclure la première étape de la transformation des matières premières agricoles.
+
+<sup>3</sup> Les organisations de producteurs agricoles dont les matières premières agricoles produites par eux-mêmes sont transformées, stockées ou commercialisées par des fermiers dans les installations des producteurs peuvent bénéficier d’aides dans la mesure où l’organisation de producteurs et le fermier remplissent les exigences visées par le présent article.
+
+<sup>4</sup> Une matière première agricole est considérée régionale si elle est produite dans les bassins d’emploi pertinents pour l’exploitation conformément à la division en Bassins d’emploi 2018[^30] de l’Office fédéral de la statistique. Pour le PDR, la région est spécifiée dans la convention.
 
 ## Section 3 Montant des contributions et des crédits d’investissement
 
@@ -567,11 +579,13 @@ Les coûts d’étude et de conseil sont imputables en plus des coûts visés à
 
 ###### Art. 37 Montant des contributions et dispositions spécifiques concernant les mesures
 
-<sup>1</sup> Les taux des contributions et les dispositions spécifiques concernant les mesures sont fixés à l’annexe 5. L’OFAG peut augmenter de 10 % au maximum les taux figurant à l’annexe 5 en cas de renchérissement de la construction ou afin de contribuer à atteindre les objectifs environnementaux pour l’agriculture de 2008[^12].
+<sup>1</sup> Les taux des contributions et les dispositions spécifiques concernant les mesures sont fixés à l’annexe 5. L’OFAG peut augmenter de 10 % au maximum les taux figurant à l’annexe 5 en cas de renchérissement de la construction ou afin de contribuer à atteindre les objectifs environnementaux pour l’agriculture de 2008[^31].
 
-<sup>2</sup> Si des bâtiments existants sont soutenus par des taux forfaitaires conformément à l’annexe 5, les contributions forfaitaires sont réduites en conséquence. Dans le cas de bâtiments déjà encouragés auparavant, la contribution fédérale doit au minimum être déduite du maximum des contributions au prorata du temps écoulé, selon l’art. 67, al. 5, let. c.
+<sup>2</sup> Si des bâtiments existants sont soutenus par des taux forfaitaires conformément à l’annexe 5, les contributions forfaitaires sont réduites en conséquence. Dans le cas de bâtiments déjà encouragés auparavant, la contribution fédérale doit au minimum être déduite du maximum des contributions au prorata du temps écoulé, selon l’art. 67, al. 5, let. b.[^32]
 
 <sup>3</sup> Des contributions aux coûts supplémentaires liés à des difficultés particulières sont octroyées dans le cas des bâtiments d’exploitation pour les animaux consommant du fourrage grossier et les bâtiments d’alpage. Elles ne sont pas prises en compte pour la détermination de la contribution cantonale. Sont considérés comme des difficultés particulières les coûts de transport extraordinaires, un terrain de construction difficile, une configuration spéciale du terrain, les risques naturels et les particularités climatiques.
+
+<sup>4</sup> Aucune contribution inférieure à 5000 francs n’est octroyée.[^33]
 
 ###### Art. 38 Réduction des contributions pour les mesures individuelles en raison de la fortune
 
@@ -579,11 +593,11 @@ Les coûts d’étude et de conseil sont imputables en plus des coûts visés à
 
 <sup>2</sup> Dans le cas des personnes morales, des sociétés de personnes et des requérants mariés ou liés par un partenariat enregistré, la moyenne arithmétique de la fortune imposable taxée des personnes physiques impliquées est déterminante.
 
-<sup>3</sup> Les contributions pour les petites entreprises artisanales ne sont pas réduites sur la base de la fortune.
+<sup>3</sup> …[^34]
 
 ###### Art. 39 Montant des crédits d’investissement et dispositions spécifiques concernant les mesures
 
-<sup>1</sup> Les taux des crédits de financement et les dispositions spécifiques concernant les mesures sont fixés à l’annexe 5. L’OFAG peut augmenter de 10 % au maximum les taux figurant à l’annexe 5 en cas de renchérissement de la construction ou afin de contribuer à atteindre les objectifs environnementaux pour l’agriculture de 2008[^13].
+<sup>1</sup> Les taux des crédits de financement et les dispositions spécifiques concernant les mesures sont fixés à l’annexe 5. L’OFAG peut augmenter de 10 % au maximum les taux figurant à l’annexe 5 en cas de renchérissement de la construction ou afin de contribuer à atteindre les objectifs environnementaux pour l’agriculture de 2008[^35].
 
 <sup>2</sup> Pour le calcul des crédits d’investissement, les contributions publiques sont déduites des coûts imputables.
 
@@ -604,15 +618,15 @@ Les coûts d’étude et de conseil sont imputables en plus des coûts visés à
 Les aides financières pour des mesures individuelles sont octroyées aux exploitants d’exploitations agricoles, d’entreprises d’horticulture productrice ou d’entreprises de production de champignons, de pousses et d’autres produits semblables pour:
 
 - a. une aide initiale unique accordée pour encourager l’acquisition d’exploitations agricoles et de biens-fonds;
-- b. l’acquisition par des fermiers d’entreprises agricoles sur le marché libre, afin d’encourager l’acquisition d’exploitations agricoles et de biens-fonds;
+- b.[^36] l’acquisition, sur le marché libre, de surfaces agricoles utiles afin d’encourager l’acquisition d’exploitations agricoles et de biens-fonds;
 - c.
-  la construction ou l’acquisition sur le marché libre de bâtiments et d’installations, ainsi que la plantation d’arbres et d’arbustes, pour la promotion de la santé des animaux et d’une production particulièrement respectueuse de l’environnement et des animaux via:
+  la construction ou l’acquisition, sur le marché libre, de bâtiments, d’installations, de machines et de véhicules, ainsi que la plantation d’arbres fruitiers et de vignes pour la promotion de la santé des animaux et d’une production particulièrement respectueuse de l’environnement et des animaux via:[^37]
   - 1. la réduction des émissions d’ammoniac,
   - 2. la diminution de la pollution,
   - 3. les mesures de protection de la nature et du paysage,
   - 4. les mesures de protection du climat.
 
-<sup>3</sup> L’exploitant d’une entreprise de pêche ou de pisciculture exerçant sa profession à titre principal obtient des aides financières pour la mesure visée à l’al. 2, let. a.
+<sup>3</sup> Les pêcheurs professionnels obtiennent des aides financières pour la mesure visée à l’al. 2, let. a.[^38]
 
 <sup>4</sup> Les exploitations d’estivage obtiennent des aides financières pour les mesures visées à l’al. 2, let. c.
 
@@ -649,7 +663,7 @@ Les coûts suivants sont imputables en plus des coûts visés à l’art. 10:
 
 ###### Art. 45 Montant des contributions et dispositions spécifiques concernant les mesures
 
-<sup>1</sup> Les taux des contributions et les dispositions spécifiques concernant les mesures sont fixés à l’annexe 6. L’OFAG peut augmenter de 10 % au maximum les taux figurant à l’annexe 6 en cas de renchérissement de la construction ou afin de contribuer à atteindre les objectifs environnementaux pour l’agriculture de 2008[^14].
+<sup>1</sup> Les taux des contributions et les dispositions spécifiques concernant les mesures sont fixés à l’annexe 6. L’OFAG peut augmenter de 10 % au maximum les taux figurant à l’annexe 6 en cas de renchérissement de la construction ou afin de contribuer à atteindre les objectifs environnementaux pour l’agriculture de 2008[^39].
 
 <sup>2</sup> Si des bâtiments existants sont soutenus par des taux forfaitaires conformément à l’annexe 6, les contributions forfaitaires sont réduites en conséquence. Dans le cas de bâtiments déjà encouragés auparavant, la contribution fédérale est minimum déduite des contributions maximums au prorata du temps écoulé, selon l’art. 67, al. 5, let. c.
 
@@ -661,7 +675,7 @@ Les coûts suivants sont imputables en plus des coûts visés à l’art. 10:
 
 ###### Art. 46 Montant des crédits de financement et dispositions spécifiques concernant les mesures
 
-<sup>1</sup> Les taux des crédits d’investissement et les dispositions spécifiques concernant les mesures sont fixés à l’annexe 6. L’OFAG peut augmenter de 10 % au maximum les taux figurant à l’annexe 6 en cas de renchérissement de la construction ou afin de contribuer à atteindre les objectifs environnementaux pour l’agriculture de 2008[^15].
+<sup>1</sup> Les taux des crédits d’investissement et les dispositions spécifiques concernant les mesures sont fixés à l’annexe 6. L’OFAG peut augmenter de 10 % au maximum les taux figurant à l’annexe 6 en cas de renchérissement de la construction ou afin de contribuer à atteindre les objectifs environnementaux pour l’agriculture de 2008[^40].
 
 <sup>2</sup> Pour le calcul des crédits d’investissement, les contributions publiques sont déduites des coûts imputables.
 
@@ -686,7 +700,7 @@ Les mesures suivantes peuvent être soutenues dans le cadre des PDR:
 
 - a. mesures de génie rural visées au chap. 3, mesures de bâtiments ruraux visées au chap. 4 et mesures supplémentaires d’améliorations structurelles visées au chap. 5;
 - b. mise sur pied et développement d’une activité proche de l’agriculture;
-- c. constructions et installations destinées à la transformation, au stockage et à la commercialisation de produits agricoles régionaux;
+- c.[^41] …
 - d. investissements collectifs dans l’intérêt du PDR;
 - e. autres mesures dans l’intérêt du PDR.
 
@@ -701,9 +715,9 @@ Les mesures suivantes peuvent être soutenues dans le cadre des PDR:
 Des aides financières sont octroyées pour les PDR s’ils satisfont aux exigences suivantes:
 
 - a. le projet contribue à créer une valeur ajoutée principalement dans l’agriculture et à renforcer la collaboration régionale;
-- b. le projet se compose d’au moins trois mesures, chacun ayant sa propre comptabilité, son propre porteur de projet et une orientation différente;
+- b.[^42] le projet se compose d’au moins trois mesures, chacune ayant sa propre comptabilité et son propre porteur de projet, ainsi qu’au moins deux orientations différentes;
 - c. les mesures s’inscrivent dans une stratégie globale et sont coordonnées avec le développement régional, les parcs d’importance nationale et l’aménagement du territoire;
-- d. la majorité des membres de l’organisme porteur du projet sont des exploitants ayant droit aux paiements directs selon l’OPD[^16]; ceux-ci disposent de la majorité des voix.
+- d. la majorité des membres de l’organisme porteur du projet sont des exploitants ayant droit aux paiements directs selon l’OPD[^43]; ceux-ci disposent de la majorité des voix.
 
 <sup>2</sup> Il doit être établi avant l’octroi de l’aide financière que l’investissement prévu peut être financé et que la charge en résultant est supportable. La rentabilité du projet doit être prouvée, au moyen d’instruments de planification appropriés, sur une période d’au moins sept ans à partir de l’octroi de l’aide financière.
 
@@ -725,12 +739,7 @@ Les coûts suivants sont imputables en plus des coûts visés à l’art. 10:
 
 ###### Art. 50 Taux des contributions
 
-<sup>1</sup>
-
-Lorsque des mesures de génie rural visées au chap. 3, des mesures de bâtiments ruraux visées au chap. 4 ou des mesures supplémentaires d’améliorations structurelles visées au chap. 5 sont mises en œuvre dans le cadre d’un PDR, les taux de contribution pour les différentes mesures sont augmentés comme suit:
-
-- a. pour les projets visés à l’art. 47, al. 1, let. a: de 20 %;
-- b. pour les projets visés à l’art. 47, al. 1, let. b: de 10 %.
+<sup>1</sup> Lorsque des mesures de génie rural visées au chap. 3, des mesures de bâtiments ruraux visées au chap. 4 ou des mesures supplémentaires d’améliorations structurelles visées au chap. 5 sont mises en œuvre dans le cadre d’un PDR, les taux de contribution pour les différentes mesures sont augmentés de 50 %.[^44]
 
 <sup>2</sup> Les taux de contributions suivants sont valables pour les coûts imputables en vertu de l’art. 49, let. b à g:
 
@@ -740,14 +749,7 @@ Lorsque des mesures de génie rural visées au chap. 3, des mesures de bâtiment
 | b. dans la zone des collines et la zone de montagne I | 37 |
 | c. dans les zones de montagne II à IV et dans la région d’estivage | 40 |
 
-<sup>3</sup>
-
-Les coûts imputables visés à l’al. 2 sont réduits dans les cas de figure suivants:
-
-- a. mise en place et développement d’une activité agricole;
-- b. transformation, stockage et commercialisation de produits agricoles régionaux;
-- c. autres mesures dans l’intérêt du projet dans sa globalité;
-- d. mesures qui sont complétées pendant la phase de mise en œuvre.
+<sup>3</sup> Les coûts imputables visés à l’al. 2 sont réduits pour les mesures visées à l’art. 47, al. 2, let. b et e.[^45]
 
 <sup>4</sup> La réduction en pour cent des coûts imputables est fixée à l’annexe 7.
 
@@ -771,9 +773,9 @@ L’OFAG prend position conformément à l’art. 97, al. 2, LAgr sous la forme 
 
 - a. d’un renseignement, s’il ne dispose que d’une étude préliminaire et d’une estimation sommaire des frais ou si le calendrier de l’exécution des travaux ne peut être déterminé;
 - b. d’un avis préalable indiquant les charges et les conditions envisagées, s’il dispose d’un avant-projet et d’une estimation des frais;
-- c. d’un co-rapport contraignant lorsqu’une étude d’impact sur l’environnement est effectuée conformément à l’art. 22 de l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement[^17].
+- c. d’un co-rapport contraignant lorsqu’une étude d’impact sur l’environnement est effectuée conformément à l’art. 22 de l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement[^46].
 
-<sup>2</sup> Le canton soumet à l’OFAG la demande de prise de position accompagnée des documents nécessaires et des indications pertinentes via le système d’information sur les améliorations structurelles.
+<sup>2</sup> Le canton soumet à l’OFAG la demande de prise de position accompagnée des documents nécessaires et des indications pertinentes via le système d’information visé à l’art. 17 de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture (OSIAgr)[^47].[^48]
 
 <sup>3</sup>
 
@@ -790,7 +792,7 @@ Un avis de l’OFAG n’est pas requis:
 
 ###### Art. 54 Requête du canton auprès de l’OFAG
 
-<sup>1</sup> La requête du canton auprès de l’OFAG concernant les contributions et les crédits d’investissement dépassant 500 000 francs doit être déposée via le système d’information sur les améliorations structurelles.
+<sup>1</sup> La requête du canton auprès de l’OFAG concernant les contributions et les crédits d’investissement dépassant 500 000 francs doit être déposée via le système d’information visé à l’art. 17 OSIAgr[^49] [^50].
 
 <sup>2</sup>
 
@@ -806,7 +808,7 @@ Elle doit contenir tous les documents nécessaires et les indications pertinente
 
 <sup>4</sup> Les demandes doivent comprendre la preuve de publication dans l’organe officiel du canton conformément à l’art. 97 LAgr lorsque des contributions sont demandées et une autorisation de construire est requise en vertu de la législation sur l’aménagement du territoire.
 
-<sup>5</sup> Le solde des précédents crédits d’investissement et aides aux exploitations paysannes doit être pris en compte pour ce qui est de l’al. 1.
+<sup>5</sup> …[^51]
 
 ###### Art. 55 Procédure d’approbation de la requête
 
@@ -846,13 +848,13 @@ La convention règle notamment:
 
 ###### Art. 57 Début de la construction et acquisitions
 
-<sup>1</sup> La construction peut commencer et les acquisitions peuvent être effectuées seulement après que l’aide financière selon l’art. 55, al. 2 et 3, a fait l’objet d’une décision exécutoire (décision de contributions) ou la convention visée à l’art. 55 a été convenue. Les projets réalisés par étapes ne peuvent pas débuter avant que la décision de contributions soit entrée en force pour les différentes étapes.
+<sup>1</sup> Les mesures d’aménagement et la construction ne peuvent commencer et les acquisitions être effectuées qu’après que l’aide financière selon l’art. 55, al. 2 et 3, a fait l’objet d’une décision entrée en force ou que la convention selon l’art. 56 a été conclue. Les projets réalisés par étapes ne peuvent pas débuter avant que la décision de contributions soit entrée en force pour les différentes étapes.[^52]
 
 <sup>2</sup> L’autorité cantonale compétente peut accorder une autorisation de mise en chantier ou d’acquisition anticipées si l’attente de l’entrée en force de la décision ou de la conclusion de la convention comporte de graves inconvénients. La décision relative à l’octroi de la contribution ou à l’approbation du crédit d’investissement n’en est pas affectée.
 
-<sup>3</sup> Pour les mesures soutenues par des contributions, l’autorité cantonale ne peut autoriser une mise en chantier ou une acquisition anticipées qu’avec l’approbation de l’OFAG.
+<sup>3</sup> Pour les mesures soutenues par des contributions, l’autorité cantonale ne peut autoriser une mise en chantier ou une acquisition anticipées qu’avec l’approbation de l’OFAG. L’autorisation doit être octroyée par écrit. L’autorité cantonale peut autoriser sans approbation de l’OFAG l’acquisition anticipée de produits génériques, de machines, de véhicules et de biens-fonds agricoles pour un montant inférieur ou égal à 500 000 francs.[^53]
 
-<sup>4</sup> Les coûts des mesures ne concernant pas des constructions, déjà engagés durant l’élaboration de la documentation, ainsi que pour les prestations de planification, peuvent être imputés rétroactivement, à condition que le projet soit mis en œuvre.
+<sup>4</sup> Les coûts des mesures ne concernant pas des constructions et qui sont déjà nécessaires durant l’élaboration de la documentation pour la soumission du projet peuvent être imputés rétroactivement à un projet. Pour toute autre mesure, une demande de début anticipé des travaux doit être déposée.[^54]
 
 <sup>5</sup> Il n’est pas octroyé d’aide financière en cas de mise en chantier ou d’acquisition anticipées sans autorisation écrite préalable.
 
@@ -874,7 +876,7 @@ Les modifications majeures du projet requièrent l’accord préalable de l’OF
 
 ###### Art. 59 Versement des contributions
 
-<sup>1</sup> Pour chaque projet, le canton peut demander des acomptes en fonction de l’avancement des travaux, via le système d’information sur les améliorations structurelles de l’OFAG.
+<sup>1</sup> Pour chaque projet, le canton peut demander des acomptes en fonction de l’avancement des travaux, via le système d’information visé à l’art. 17 OSIAgr[^55].
 
 <sup>2</sup> Les acomptes n’excéderont pas 80 % de la contribution totale approuvée.
 
@@ -905,10 +907,11 @@ Une mention au registre foncier n’est pas nécessaire:
 - c. si les mesures de génie rural mises en œuvre ne sont pas liées à la surface, par exemple l’adduction d’eau ou le raccordement au réseau électrique;
 - d. si les mesures mises en œuvre visent à promouvoir la santé animale et une production particulièrement respectueuse de l’environnement et des animaux;
 - e. dans le cas des remises en état périodiques;
+- e<sup>bis</sup>.[^56] dans le cas de remises en état suite à des dégâts naturels;
 - f. pour les initiatives collectives visant à baisser les coûts de production;
 - g. dans le cas de l’acquisition d’équipements, de machines et de véhicules.
 
-<sup>3</sup> Dans les cas visés à l’al. 2, let. a à d, la mention au registre foncier est remplacée par une déclaration du propriétaire de l’ouvrage, par laquelle il s’engage à respecter l’interdiction de désaffecter et les obligations concernant l’entretien, l’exploitation et le remboursement des contributions, ainsi que, le cas échéant, d’autres conditions et charges.
+<sup>3</sup> Dans les cas visés à l’al. 2, let. a à d et e<sup>bis</sup>, la mention au registre foncier est remplacée par une déclaration du propriétaire, par laquelle il s’engage à respecter l’interdiction de désaffecter et les obligations concernant l’entretien, l’exploitation et le remboursement des contributions, ainsi que, le cas échéant, d’autres conditions et charges.[^57]
 
 <sup>4</sup> L’attestation de la mention au registre foncier ou la déclaration visée à l’al. 3 doit être présentée à l’OFAG au plus tard avec la demande de versement du solde des contributions, dans le cas de projets réalisés par étapes, avec la première demande de versement du solde des contributions.
 
@@ -936,7 +939,7 @@ En cas de désaffectation ou de morcellement, le canton exige la restitution de 
 
 Les cantons présentent à la Confédération, avant le 30 avril de chaque année, le décompte des contributions dont la restitution a été exigée l’année précédente. Le décompte comprend:
 
-- a. le numéro du cas de soutien selon le système d’information sur les améliorations structurelles de l’OFAG;
+- a. le numéro du cas de soutien selon le système d’information visé à l’art. 17 OSIAgr[^58];
 - b. le montant de la contribution à rembourser;
 - c. une copie de la décision de restitution.
 
@@ -945,7 +948,7 @@ Les cantons présentent à la Confédération, avant le 30 avril de chaque anné
 Les exceptions à l’interdiction de désaffecter peuvent être autorisées pour les motifs suivants:
 
 - a. l’assignation exécutoire d’immeubles à une zone à bâtir, une zone de protection des eaux souterraines S1, une zone de protection contre les crues ou une autre zone d’affectation non agricole;
-- b. une autorisation exceptionnelle exécutoire sur la base de l’art. 24 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)[^18];
+- b. une autorisation exceptionnelle exécutoire sur la base de l’art. 24 de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (LAT)[^59];
 - c. les reconversions de production, pour autant que le versement du solde de la contribution remonte à au moins 10 ans;
 - d. l’inutilité, du point de vue de l’agriculture ou des coûts disproportionnés de la remise en état de bâtiments agricoles, d’installations ou de surfaces agricoles utiles détruits par un incendie ou une catastrophe naturelle;
 - e. le besoin de constructions et installations d’intérêt public de la Confédération, du canton ou de la commune, ainsi que de chemins de fer fédéraux ou de routes nationales.
@@ -968,10 +971,11 @@ Le montant à rembourser est fixé en fonction:
 
 <sup>5</sup> La durée d’affectation prévue est la suivante:
 
-| a. pour les mesures de génie rural: | 40 ans; |
+| a. pour les mesures de génie rural: | 40 ans |
 |---|---|
-| b. pour les bâtiments et les installations à câbles: | 20 ans; |
-| c. pour les installations, mesures et véhicules, ainsi que pour les mesures visant à promouvoir la santé animale et une production particulièrement respectueuse de l’environnement et des animaux: | 10 ans. |
+| b. pour les bâtiments et les installations à câbles: | 20 ans |
+| c.[^60] pour les installations et pour les mesures visant à promouvoir la santé animale et une production particulièrement respectueuse de l’environnement et des animaux: | 10 ans |
+| d.[^61] pour les machines et véhicules: | 5 ans |
 
 ###### Art. 68 Exceptions à l’interdiction de morceler
 
@@ -979,7 +983,7 @@ Les exceptions à l’interdiction de morceler peuvent être autorisées pour le
 
 - a. assignation exécutoire à une zone de protection des eaux souterraines S1, une zone de protection contre les crues, une zone de protection naturelle et la délimitation de l’espace réservé aux cours d’eau;
 - b. assignation exécutoire à une zone à bâtir ou à une autre zone ne permettant plus une exploitation agricole des terres;
-- c. une autorisation exceptionnelle exécutoire sur la base des art. 24, 24*c* et 24*d* LAT[^19], y compris l’aire environnante requise pour les bâtiments;
+- c.[^62] une autorisation exceptionnelle exécutoire sur la base des art. 24, 24*a*, 24*c* et 24*d* LAT[^63], y compris l’aire environnante requise pour les bâtiments;
 - d. la délimitation le long de la limite de la forêt;
 - e. l’échange de parties d’immeubles d’une exploitation agricole contre des terrains, des bâtiments ou des installations mieux situés pour l’exploitation ou mieux adaptés à celle-ci;
 - f. le transfert d’un bâtiment agricole, y compris l’aire environnante requise, qui n’est plus nécessaire au propriétaire d’une entreprise ou d’un immeuble agricole voisin pour être affecté à un usage conforme à l’affectation de la zone, si ce transfert permet d’éviter la construction d’un bâtiment;
@@ -1001,7 +1005,7 @@ Les exceptions à l’interdiction de morceler peuvent être autorisées pour le
 
 <sup>5</sup> La surface morcelée et le rapport entre la durée d’affectation réelle et la durée d’affectation prévue de 40 ans est déterminant pour le calcul du montant du remboursement.
 
-<sup>6</sup> L’autorité cantonale compétente visée dans la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^20] ne peut autoriser des exceptions à l’interdiction de morceler selon l’art. 60 LDFR que s’il existe une décision exécutoire selon la présente ordonnance.
+<sup>6</sup> L’autorité cantonale compétente visée dans la loi fédérale du 4 octobre 1991 sur le droit foncier rural (LDFR)[^64] ne peut autoriser des exceptions à l’interdiction de morceler selon l’art. 60 LDFR que s’il existe une décision exécutoire selon la présente ordonnance.
 
 ###### Art. 70 Restitution de contributions et révocation des crédits d’investissement pour d’autres motifs que la désaffectation et le morcellement
 
@@ -1026,7 +1030,7 @@ Le canton ordonne la restitution de contributions ou la révocation de crédits 
 
 <sup>3</sup> Si la restitution de contributions et la révocation de crédits d’investissement conformément à l’al. 1, let. e, est exigée, le montant de la demande de restitution ou de la révocation correspond au bénéfice d’aliénation. Celui-ci équivaut à la différence entre le prix d’aliénation et la valeur d’imputation. Les déductions des objets acquis en remploi, des impôts et des redevances de droit public sont autorisées. Les valeurs d’imputation sont fixées à l’annexe 8. L’OFAG peut modifier les valeurs figurant à l’annexe 8.
 
-<sup>4</sup> La restitution d’une contribution selon l’al. 1, let. a à d, peut être calculée en fonction du rapport entre la durée d’affectation réelle et la durée d’affectation prévue visée à l’art. 67, al. 5.
+<sup>4</sup> La restitution d’une contribution selon l’al. 1, let. a à e, est calculée en fonction du rapport entre la durée d’affectation réelle et la durée d’affectation prévue visée à l’art. 67, al. 5.[^65]
 
 <sup>5</sup> La restitution d’une contribution selon l’al. 1, let. f à l, ne peut pas être réduite.
 
@@ -1036,24 +1040,24 @@ Le canton ordonne la restitution de contributions ou la révocation de crédits 
 
 ###### Art. 71 Gestion du fonds de roulement
 
-<sup>1</sup> Le canton adresse sa demande de fonds à l’OFAG en fonction de ses besoins via le système d’information sur les améliorations structurelles.
+<sup>1</sup> Le canton adresse sa demande de fonds à l’OFAG en fonction de ses besoins via le système d’information visé à l’art. 17 OSIAgr[^66].
 
 <sup>2</sup> L’OFAG examine la demande de chaque canton et transfère les fonds fédéraux remboursables au canton, dans les limites des crédits approuvés.
 
 <sup>3</sup>
 
-Le canton indique à l’OFAG au plus tard le 10 janvier via le système d’information sur les améliorations structurelles l’état au 31 décembre de l’année précédente des comptes suivants:
+Le canton annonce à l’OFAG au plus tard le 10 janvier, via le système d’information visé à l’art. 17 OSIAgr, l’état au 31 décembre de l’année précédente des comptes suivants, accompagné de tous les documents pertinents:[^67]
 
 - a. l’état total des fonds fédéraux;
 - b. les intérêts accumulés;
 - c. les liquidités;
 - d. la somme des prêts alloués au titre de crédits d’investissement, mais non encore versés.
 
-<sup>4</sup> Il gère les fonds fournis par la Confédération sur un compte séparé et présente à l’OFAG les comptes annuels au plus tard à la fin avril via le système d’information sur les améliorations structurelles.
+<sup>4</sup> Il gère les fonds fournis par la Confédération sur un compte séparé et présente à l’OFAG les comptes annuels au plus tard à la fin avril via le système d’information visé à l’art. 17 OSIAgr.[^68]
 
 <sup>5</sup>
 
-Il indique à l’OFAG au plus tard le 15 juillet l’état au 30 juin des comptes suivants:
+Il annonce à l’OFAG au plus tard le 15 juillet, via le système d’information selon l’art. 17 OSIAgr, l’état au 30 juin des comptes suivants:[^69]
 
 - a. les liquidités;
 - b. la somme des prêts alloués au titre de crédits d’investissement, mais non encore versés.
@@ -1089,11 +1093,19 @@ Après avoir consulté le canton, l’OFAG peut demander la restitution de fonds
 
 ###### Art. 75 Abrogation d’un autre acte
 
-L’ordonnance du 7 décembre 1998 sur les améliorations structurelles[^21] est abrogée.
+L’ordonnance du 7 décembre 1998 sur les améliorations structurelles[^70] est abrogée.
 
 ###### Art. 76 Modification d’autres actes
 
 La modification d’autres actes est réglée à l’annexe 9.
+
+###### Art. 76a[^71] Dispositions transitoires relatives à la modification du 6 novembre 2024
+
+<sup>1</sup> Pour les projets ayant obtenu un avis préalable selon l’art. 52, al. 1, let. b, avant l’entrée en vigueur de la modification du 6 novembre 2024, l’annexe 5, ch. 5, et l’annexe 7 de l’ancien droit restent valables pour toute la durée de validité de l’avis préalable.
+
+<sup>2</sup> L’annexe 6, ch. 3.2.1, ne s’applique pas aux robots utilisés dans les champs acquis avant l’entrée en vigueur de la modification du 6 novembre 2024.
+
+<sup>3</sup> L’annexe 6, ch. 3.4.1, ne s’applique pas aux tracteurs acquis avant l’entrée en vigueur de la modification du 6 novembre 2024.
 
 ###### Art. 77 Entrée en vigueur
 
@@ -1189,8 +1201,9 @@ Annexe 4
 | b. Protection du sol ou garantie de la qualité des surfaces d’assolement | Surface concernée: 10–33 % du périmètre | Surface concernée: 34–66 % du périmètre | Surface concernée: 67–100 % du périmètre | Adaptation des mesures d’exploitation, haies, bandes herbeuses, mise en œuvre d’un projet général d’évacuation des eaux PGEE, etc. ou: Mesures visant à assurer la qualité des surfaces d’assolement SDA (p. ex. renouvellement de drainages dans des SDA, remise en état de SDA, amélioration de la fertilité du sol) |
 | c. Mesures écologiques particulières | éléments écologiques locaux fixes* | éléments écologiques étendus fixes* | éléments écologiques étendus fixes* avec mise en réseau | Aménagement et/ou préservation de biotopes, d’habitats, d’arbres fruitiers haute-tige, d’arbres isolés ou de murs de pierres sèches, réalisation de lisières de forêt étagées en dehors de la surface agricole utile, etc. |
 | d. Paysages cultivés ou constructions présentant un intérêt historique et culturel | Maintien et revalorisation isolée d’éléments paysagers caractéristiques | Modeste rétablissement de constructions à caractère culturel ou revalorisation locale d’éléments paysagers caractéristiques | Important rétablissement de constructions à caractère culturel ou revalorisation étendue d’éléments paysagers caractéristiques | Constructions dignes d’être maintenues et déterminant l’aspect du paysage, chemins historiques, paysages en terrasse, bocages, châtaigneraies, pâturages boisés, zones de l’Inventaire fédéral des paysages, sites et monuments naturels, etc. |
-| e. Production d’énergie renouvelable | Couverture du besoin en électricité ou en chauffage de l’agriculture dans le périmètre > 50 % | Couverture du besoin en électricité ou en chauffage de l’agriculture dans le périmètre > 75 % | Couverture du besoin en électricité ou en chauffage de l’agriculture dans le périmètre > 100 % | Électricité provenant de panneaux solaires, de centrales hydroélectriques, d’éoliennes, d’installations de biogaz, énergie issue d’un système de chauffage à bois, etc. Soutien des coûts de l’installation selon les art. 106, al. 1, let. c; 106, al. 2, let. d, et 107, al. 1, let. b, LAgr |
-| f. Utilisation de technologies préservant les ressources | Surface concernée: 10–33 % du périmètre | Surface concernée: 34–66 % du périmètre | Surface concernée: 67–100 % du périmètre | Technologies préservant les ressources utilisant des techniques permettant d’économiser l’énergie ou l’eau, p. ex. irrigation au goutte-à-goutte, pompe solaire, système de contrôle de la demande |
+| e. Production d’énergie renouvelable | Couverture du besoin en électricité ou en chauffage de l’agriculture dans le périmètre > 50 % | Couverture du besoin en électricité ou en chauffage de l’agriculture dans le périmètre > 75 % | Couverture du besoin en électricité ou en chauffage de l’agriculture dans le périmètre > 100 % | Électricité provenant de panneaux solaires, de centrales hydroélectriques, d’éoliennes, d’installations de biogaz, énergie issue d’un système de chauffage à bois, etc. |
+| ou |  |  |  |  |
+| Utilisation de technologies préservant les ressources | Surface concernée: 10–33 % du périmètre | Surface concernée: 34–66 % du périmètre | Surface concernée: 67–100 % du périmètre | Technologies préservant les ressources incluant des dispositifs d’économie d’énergie ou d’eau, p. ex. irrigation goutte à goutte, pompe solaire, installation pilotée selon les besoins |
 
 *fixe = assuré à long terme, p. ex. inscrits au registre foncier ou délimité au sein d’un plan d’affectation
 
@@ -1200,15 +1213,15 @@ local: mesures concernant un secteur partiel du périmètre
 
 étendu: mesures concernant l’ensemble du périmètre
 
-## 2. Échelonnement des contributions supplémentaires pour remise en état
+## 2. Échelonnement des contributions supplémentaires pour remise en état et sauvegarde
 
-Le critère principal donnant droit à une hausse est l’implication (ampleur /répartition) par rapport au territoire communal.
+Le critère principal donnant droit à une hausse est l’implication (ampleur / répartition) par rapport au territoire communal.
 
 | Étendue | Contribution supplémentaire |
 |---|---|
-| mesures de réfection isolées | + 2 % |
-| mesures de réfection locales | + 4 % |
-| mesures de réfection étendues | + 6 % |
+| mesures de réfection et de sauvegarde isolées | + 2 % |
+| mesures de réfection et de sauvegarde locales | + 4 % |
+| mesures de réfection et de sauvegarde étendues | + 6 % |
 
 ## 3. Échelonnement des contributions supplémentaires pour difficultés particulières
 
@@ -1241,22 +1254,23 @@ Annexe 5
 
 ### 1.1 Taux
 
-| Mesure | Indication <br>en | Contribution |  | Crédit d’investissement |
+| Mesure | Indication <br>en | Contribution | Crédit d’investissement |  |
 |---|---|---|---|---|
-|  |  | Zone des collines et zone de montagne I | Zones de montagne II à IV | Toutes les zones |
-| Contributions maximales par exploitation | francs | 155 000 | 215 000 | – |
-| Étable par UGB | francs | 1 700 | 2 700 | 6 000 |
-| Stockage du fourrage et de la paille par m<sup>3</sup> | francs | 15 | 20 | 90 |
-| Fosse à purin et fumière par m<sup>3</sup> | francs | 22,50 | 30 | 110 |
-| Remise par m<sup>2</sup> | francs | 25 | 35 | 190 |
+|  |  | Zones des collines & zone de montagne I | Zones de montagne II à IV | Toutes les zones |
+| Contributions maximales par exploitation | fr. | 183 000 | 254 000 | – |
+| Étable par UGB | fr. | 2000 | 3190 | 7080 |
+| Stockage du fourrage et de la paille par m<sup>3</sup> | fr. | 18 | 24 | 106 |
+| Fosse à purin et fumière par m<sup>3</sup> | fr. | 26 | 35 | 130 |
+| Remise par m<sup>2</sup> | fr. | 29 | 41 | 224 |
 | Coûts supplémentaires en raison de difficultés particulières | % | 40 | 50 | – |
 
 ### 1.2 Dispositions particulières
 
 - 1.2.1 Lorsque la surface agricole utile imputable est située dans plusieurs zones, l’aide financière est calculée en fonction de la zone dans laquelle sont situés plus des deux tiers de la surface agricole utile ou selon la moyenne des taux applicables aux zones concernées en majorité si la surface agricole utile n’est pas située dans une zone à raison de plus de deux tiers.
-- 1.2.2 Les coûts supplémentaires en raison de difficultés particulières ne sont pas pris en compte pour les contributions maximales par exploitation.
+- 1.2.2 Les coûts supplémentaires en raison de difficultés particulières ne sont pas pris en compte pour les contributions maximales par exploitation. Des coûts supplémentaires en raison de difficultés découvertes seulement pendant les travaux peuvent aussi faire l’objet d’une demande après le début des travaux.
 - 1.2.3 Un soutien peut aussi être accordé pour des remises ou locaux de stockage de fourrage et de paille dans des exploitations ne gardant pas d’animaux consommant des fourrages grossiers.
 - 1.2.4 Les clapiers sont soutenus avec les mêmes taux que ceux qui sont appliqués aux bâtiments d’exploitation destinés aux animaux de rente consommant des fourrages grossiers.
+- 1.2.5 Pour les communautés d’exploitation, les contributions maximales s’appliquent pour chacune des exploitations concernées.
 
 ## 2. Aides financières pour bâtiments d’alpage
 
@@ -1277,6 +1291,8 @@ Annexe 5
 
 - 2.2.1 Un soutien pour les locaux et installations servant à la fabrication et au stockage de fromage peut être accordé à condition que, par UGB pour les animaux traits, au moins 800 kg de lait soient transformés.
 - 2.2.2 Une aide est allouée au maximum pour une place de porc à l’engrais par UGB pour les animaux traits.
+- 2.2.3 S’il n’est pas octroyé de contributions pour bâtiment alpestre, le taux du crédit d’investissement accordé est doublé.
+- 2.2.4 Des coûts supplémentaires en raison de difficultés découvertes seulement pendant les travaux peuvent aussi faire l’objet d’une demande après le début des travaux.
 
 ## 3. Taux des crédits d’investissement accordés pour les bâtiments d’exploitation particulièrement respectueux des animaux destinés aux porcs et à la volaille
 
@@ -1291,33 +1307,32 @@ Annexe 5
 
 ### 4.1 Taux
 
-| Mesure | Crédit d’investissement en francs |
-|---|---|
-| Nouvel appartement du chef d’exploitation avec logement des parents | 200 000 |
-| Nouvel appartement du chef d’exploitation | 160 000 |
-| Nouveau logement des parents | 120 000 |
+- 4.1.1 Le crédit d’investissement pour l’appartement du chef d’exploitation représente au maximum 50 % des coûts imputables, mais au maximum 200 000 francs.
+- 4.1.2 Le soutien accordé est limité à un appartement de chef d’exploitation par exploitation. Pour les communautés d’exploitation, le soutien accordé est limité à un appartement de chef d’exploitation par exploitation concernée.
 
-### 4.2 Dispositions particulières
+## 5. Aides financières pour la transformation, le stockage ou la commercialisation
 
-- 4.2.1 Le crédit d’investissement représente au maximum 50 % des coûts imputables et ne doit pas dépasser le forfait de la nouvelle construction.
-- 4.2.2 Le soutien accordé est limité à deux appartements par exploitation (appartement du chef d’exploitation et logement des parents).
+### 5.1 Taux
 
-## 5. Taux des aides financières pour la transformation, le stockage ou la commercialisation
+| Mesure | Indication <br>en | Contribution | Crédit <br>d’investissement |  |  |
+|---|---|---|---|---|---|
+|  |  | Zone <br>de plaine <br>et zone <br>des collines | Zone de <br>montagne I | Zones de <br>montagne II–IV<br>et estivage | Toutes les zones |
+| Mesures individuelles et mesures collectives: | % | 10 | 23 | 26 | 50 |
 
-| Mesure | Indication <br>en | Contribution |  | Crédit d’investissement |
-|---|---|---|---|---|
-|  |  | Zone de <br>montagne I | Zones de <br>montagne II à IV et estivage | Toutes les zones |
-| Transformation, stockage ou commercialisation de produits agricoles régionaux de l’exploitation (mesure individuelle) | % | 28 | 31 | 50 |
-| Transformation, stockage ou commercialisation de produits agricoles régionaux (mesure collective) | % | 30 | 33 | 50 |
+### 5.2 Dispositions particulières
+
+- 5.2.1 Seules peuvent recevoir un soutien les constructions et installations avantageuses au plan des coûts qui concernent des produits destinés à l’alimentation ou à d’autres fins humaines.
+- 5.2.2 Il est possible de déroger à la disposition spécifique du ch. 5.2.1 dans le cadre d’un PDR, lorsque cela est dans l’intérêt du projet dans sa globalité.
 
 ## 6. Taux des crédits d’investissement accordés pour d’autres mesures de constructions rurales
 
 Le crédit d’investissement pour les mesures suivantes représente au maximum 50 % des coûts imputables pour les investissements:
 
-- a. dans la production de cultures spéciales, entreprises de production de champignons, de pousses et d’autres produits semblables;
-- b. dans les entreprises de pêche ou de pisciculture;
+- a. dans la production de cultures spéciales, entreprises d’horticulture productrice, entreprises de production de champignons, de pousses et d’autres produits semblables;
+- b. dans la production, la transformation, le stockage et la commercialisation de produits issus d’entreprises de pêche professionnelle ou d’aquaculture;
 - c. dans les activités proches de l’agriculture;
-- d. dans la production communautaire d’énergie à partir de la biomasse.
+- d. dans la valorisation de la biomasse;
+- e. dans la production de produits de l’aquaculture, d’algues, d’insectes et d’autres organismes vivants.
 
 ## 7. Taux des aides financières pour l’élaboration d’une documentation
 
@@ -1336,13 +1351,13 @@ Annexe 6
 
 - 1.1 Le montant du crédit d’investissement pour l’aide initiale est échelonné en fonction de la taille de l’exploitation. Le forfait représente 125 000 francs pour les exploitations à un UMOS et augmente ensuite par tranches de 25 000 francs pour chaque demi UMOS supplémentaire.
 - 1.2 Dans les régions visées à l’art. 6, al. 2, let. b et c, les exploitations de moins d’un UMOS obtiennent également un crédit d’investissement pour l’aide initiale d’un montant de 100 000 francs.
-- 1.3 Les exploitants d’une entreprise de pêche ou de pisciculture exerçant leur profession à titre principal obtiennent un crédit d’investissement pour l’aide initiale de 110 000 francs.
+- 1.3 Les pêcheurs professionnels et les exploitants d’entreprises d’aquaculture obtiennent un crédit d’investissement pour l’aide initiale de 110 000 francs.
 
 ## 2. Taux des crédits d’investissement pour les mesures de promotion de l’acquisition d’exploitations et d’immeubles agricoles (art. 40, al. 2, let. b)
 
 | Mesure | Crédit d’investissement en % |
 |---|---|
-| Acquisition d’entreprises agricoles sur le marché libre par des fermiers | 50 |
+| Acquisition de surfaces agricoles utiles sur le marché libre | 50 |
 
 ## 3. Aides financières pour les mesures visant à promouvoir la santé animale et une production particulièrement respectueuse de l’environnement et des animaux (art. 40, al. 2, let. c)
 
@@ -1371,16 +1386,17 @@ Les installations d’épuration des effluents gazeux et d’acidification du li
 
 #### 3.2.1 Taux
 
-| Mesure | Indication en | Contribution | Crédit d’investissement | Supplément temporaire |  |
+| Mesure | Indication <br>en | Contribution | Crédit <br>d’investissement | Supplément temporaire |  |
 |---|---|---|---|---|---|
-|  |  |  |  | Contribution | Délai jusqu’à la fin |
-| Aire de remplissage et de nettoyage des pulvérisateurs et des atomiseurs par m<sup>2</sup> | francs | 75 | 75 | – | – |
-| Couverture des aires de remplissage et de nettoyage par m<sup>2</sup> | francs | 25 | 25 |  |  |
-| Installation de stockage de l’eau de nettoyage des aires de remplissage et de nettoyage par m<sup>3</sup> de volume stocké | francs | 250 | 250 | – | – |
-| Installation pour l’évaporation de l’eau de lavage des aires de remplissage et de nettoyage par m<sup>2</sup> de surface d’évaporation | francs | 250 | 250 |  |  |
-| Plantation de variétés robustes d’arbres fruitiers à noyau et à pépins par ha | francs | 7 000 | 7 000 | 7 000 | 2030 |
-| Plantation de variétés robustes de plants de vigne (cépages) par ha | francs | 10 000 | 10 000 | 10 000 | 2030 |
+|  |  |  |  | Contribution | Délai <br>jusqu’à <br>la fin |
+| Aire de remplissage et de nettoyage des pulvérisateurs et des atomiseurs par m<sup>2</sup> | fr. | 75 | 75 | – | – |
+| Couverture des aires de remplissage et de nettoyage par m<sup>2</sup> | fr. | 25 | 25 | – | – |
+| Installation de stockage de l’eau de nettoyage des aires de remplissage et de nettoyage par m<sup>3</sup> de volume stocké | fr. | 250 | 250 | – | – |
+| Installation pour l’évaporation de l’eau de lavage des aires de remplissage et de nettoyage par m<sup>2</sup> de surface d’évaporation | fr. | 250 | 250 | – | – |
+| Plantation de variétés robustes d’arbres fruitiers à noyau et à pépins par ha | fr. | 7 000 | 7 000 | 7 000 | 2030 |
+| Plantation de variétés robustes de plants de vigne (cépages) par ha | fr. | 10 000 | 10 000 | 10 000 | 2030 |
 | Assainissement des bâtiments d’exploitation pollués par des biphényles polychlorés (PCB) | % | 25 | 50 | 25 | 2026 |
+| Nouveaux robots utilisés dans les champs | % | 10 | – | – | – |
 
 #### 3.2.2 Dispositions particulières
 
@@ -1390,9 +1406,12 @@ Les installations d’épuration des effluents gazeux et d’acidification du li
 - d. Si l’eau de lavage est filtrée au lieu d’être évaporée, le forfait pour l’installation de filtrage est au maximum de 5000 francs.
 - e. Les exigences en matière de technique de construction et d’exploitation des aires de remplissage et de lavage doivent être remplies conformément aux indications du service cantonal de protection des végétaux ou du service cantonal de protection des eaux.
 - f. L’OFAG détermine des variétés donnant droit à une aide financière, les publie et met à jour la liste en continu en fonction des dernières connaissances issues de la recherche.
-- g. La plantation des variétés d’arbres fruitiers à noyau et à pépins n’est soutenue que s’il s’agit de cultures au sens de l’art. 22, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^22].
+- g. La plantation des variétés d’arbres fruitiers à noyau et à pépins n’est soutenue que s’il s’agit de cultures au sens de l’art. 22, al. 2, de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^72].
 - h. La surface minimum pour la plantation est de 25 ares.
 - i. Dans le cas de l’assainissement des bâtiments d’exploitation contaminés par les PCB, les coûts d’échantillonnage des polluants, d’assainissement des bâtiments et d’élimination sont imputables.
+- j. Les mesures en relation avec les aires de remplissage et de nettoyage font l’objet d’un encouragement jusqu’à la fin 2028.
+- k. Les variétés robustes font l’objet d’un encouragement jusqu’à la fin 2034.
+- l. Les robots utilisés dans les champs font l’objet d’un encouragement jusqu’à la fin 2030.
 
 ### 3.3 Mesures de protection du patrimoine et du paysage
 
@@ -1405,43 +1424,49 @@ Les installations d’épuration des effluents gazeux et d’acidification du li
 
 #### 3.3.2 Dispositions particulières
 
-Les coûts supplémentaires liés à l’adaptation des bâtiments doivent être justifiés au moyen d’une comparaison des coûts. Les intérêts de la protection du paysage en dehors d’un inventaire fédéral sont pris en compte à condition qu’une stratégie cantonale en la matière soit présentée.
+- a. Les coûts supplémentaires liés à des adaptations spéciales de bâtiments agricoles et aux exigences de la protection du patrimoine ne font l’objet d’un soutien que dans le cadre d’un inventaire fédéral. Ils doivent être justifiés au moyen d’une comparaison des coûts.
+- b. Les démolitions font l’objet d’un encouragement jusqu’à la fin 2025.
 
 ### 3.4 Atténuation du changement climatique
 
 #### 3.4.1 Taux
 
-| Mesure | Contribution fédérale en % | Crédit d’investissement en % |
-|---|---|---|
-| Constructions, installations et équipements destinés à la production ou au stockage d’énergie durable en majorité pour l’approvisionnement personnel | 25 | 50 |
+| Mesure | Indication <br>en | Contribution | Crédit d’investissement |
+|---|---|---|---|
+| Bâtiments, installations et équipements destinés à la production ou au stockage d’énergie durable en majorité pour l’approvisionnement personnel, par kW (production) ou kWh (stockage) | fr. | 100 | 100 |
+| Nouveaux tracteurs agricoles à moteur électrique, à partir de 30 kW, par kW | fr. | 100 | – |
 
 #### 3.4.2 Dispositions particulières
 
-Des contributions sont uniquement octroyées pour les bâtiments, installations et équipements qui ne sont pas encouragés par l’intermédiaire d’autres programmes de soutien de la Confédération, comme la rétribution à prix coûtant du courant injecté.
+- a. Des contributions sont uniquement octroyées pour des constructions, installations ou équipements qui ne sont pas encouragés par l’intermédiaire d’autres programmes de soutien de la Confédération, tels que la rétribution unique.
+- b. Les constructions, installations et équipements pour la production ou le stockage d’énergie durable font l’objet d’un encouragement jusqu’à la fin 2026.
+- c. Les tracteurs font l’objet d’un encouragement jusqu’à la fin 2028.
 
-## 4. Taux des aides financières pour des mesures visant à encourager la collaboration interentreprises (art. 41, al. 2)
+## 4. Aides financières pour des mesures visant à encourager la collaboration interentreprises (art. 41, al. 2)
 
-| Mesure | Indication <br>en | Contribution |  |  | Crédit de financement |
+### 4.1 Taux
+
+| Mesure | Indication <br>en | Contribution | Crédit d’investissement |  |  |
 |---|---|---|---|---|---|
-|  |  | Zone de plaine | Zone des <br>collines et de <br>montagne I | Zones de <br>montagne II–IV<br>et estivage | Toutes les zones |
-| Initiatives collectives qui visant à une baisse des coûts de production | % | 27 | 30 | 33 | – |
-| Création d’organisations d’entraide agricoles ou horticoles dans les domaines de la production conforme au marché et de la gestion d’entreprise ou une extension de leur activité | % | – | – | – | 50 |
-| Acquisition commune de machines et de véhicules | % | – | – | – | 50 |
+|  |  | Zone de plaine | Zones des <br>collines et de <br>montagne I | Zones de <br>montagne II–IV<br>et estivage | Toutes les <br>zones |
+| Initiatives collectives visant à une baisse des coûts de production | % | 27 | 30 | 33 | – |
+| Création d’organisations d’entraide agricoles ou horticoles | % | – | – | – | 50 |
+| Acquisition commune de machines ou de véhicules | % | – | – | – | 50 |
+
+### 4.2 Dispositions particulières
+
+Les mesures peuvent aussi être réalisées par des communautés d’exploitation.
 
 Annexe 7
 
 (art. 50, al. 4)
 
-# Coûts imputables déterminants pour les projets de développement régional
+# Réduction des coûts imputables, en pourcentage, pour les projets de développement régional
 
-Réduction en pour cent des coûts imputables par mesure
-
-| Mesure | Réduction des coûts imputables en pour cent |
+| Mesure | Réduction des coûts imputables, <br>en pourcentage |
 |---|---|
-| Mise sur pied et développement d’une activité proche de l’agriculture | 20 |
-| Transformation, stockage et commercialisation de produits agricoles régionaux | 33 |
-| Autres mesures dans l’intérêt du projet dans sa globalité | au moins 50 |
-| Mesures complétées au cours de la phase de mise en œuvre | au moins 5 |
+| Mise sur pied et développement d’une activité proche de l’agriculture (art. 47, al. 2, let. b) | 20 |
+| Autres mesures dans l’intérêt du PDR (art. 47, al. 2, let. e) dans sa globalité | au moins 50 |
 
 Annexe 8
 
@@ -1469,28 +1494,78 @@ Annexe 9
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-…[^23]
+…[^73]
 
 [^1]: RS 910.1
-[^2]: RS 910.91
-[^3]: RS 211.412.110
-[^4]: RS 910.13
-[^5]: RS 451
-[^6]: RS 704
-[^7]: La norme peut être obtenue contre paiement auprès de la Société suisse des ingénieurs et des architectes à l’adresse suivante: www.sia.ch > Services > sia-norm. Elle peut être consultée gratuitement auprès de l’Office fédéral de l’agriculture, Schwarzenburgstrasse 165, 3003 Berne.
+[^2]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^4]: RS 910.91
+[^5]: RS 211.412.110
+[^6]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
 [^8]: RS 910.13
-[^9]: RS 784.101.1
-[^10]: RS 412.10
-[^11]: La version applicable du guide peut être consultée à l’adresse suivante: www.blw.admin.ch > Instruments > Paiements directs > Prestations écologiques requises > Bilan de fumure équilibré et analyses du sol (art. 13 OPD).
-[^12]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
-[^13]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
-[^14]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
-[^15]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
-[^16]: RS 910.13
-[^17]: RS 814.011
-[^18]: RS 700
-[^19]: RS 700
-[^20]: RS 211.412.11
-[^21]: [RO 1998 3092; 2000 382; 2003 5369; 2006 4839; 2007 6187; 2008 3651; 2011 2385; 2013 3909; 2015 1755, 4529; 2017 6097; 2020 5495]
-[^22]: RS 910.91
-[^23]: Les mod. peuvent être consultées au RO 2022 754.
+[^9]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^10]: RS 451
+[^11]: RS 704
+[^12]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^13]: La norme peut être obtenue contre paiement auprès de la Société suisse des ingénieurs etdes architectes à l’adresse suivante: www.sia.ch > Services > sia-norm. Elle peut être consultée gratuitement auprès de l’Office fédéral de l’agriculture, Schwarzenburgstrasse 165, 3003 Berne.
+[^14]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^15]: RS 910.13
+[^16]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^18]: RS 784.101.1
+[^19]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^20]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^21]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^25]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^26]: RS 412.10
+[^27]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^28]: La version applicable du guide peut être consultée à l’adresse suivante: www.blw.admin.ch > Instruments > Paiements directs > Prestations écologiques requises > Bilan de fumure équilibré et analyses du sol (art. 13 OPD).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^30]: À consulter sous www.bfs.admin.ch > Statistiques > Thèmes transversaux > Analyses territoriales > Niveaux géographiques > Régions d’analyse > Bassins d’emploi et Grands bassins d’emploi > Bassins d’emploi 2018.
+[^31]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
+[^32]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^33]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^34]: Abrogé par le ch. I de l’O du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 672).
+[^35]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
+[^36]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^39]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
+[^40]: Les objectifs environnementaux pour l’agriculture peuvent être consultés à l’adresse suivante: www.bafu.admin.ch > Thèmes > Biodiversité > Publications et études > Recherche «UW-0820-F».
+[^41]: Abrogée par le ch. I de l’O du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 672).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^43]: RS 910.13
+[^44]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^46]: RS 814.011
+[^47]: RS 919.117.71
+[^48]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^49]: RS 919.117.71
+[^50]: Nouvelle expression selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672). Il a été tenu compte de cette mod. dans tout le texte.
+[^51]: Abrogé par le ch. I de l’O du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 672).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^55]: RS 919.117.71
+[^56]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^58]: RS 919.117.71
+[^59]: RS 700
+[^60]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^61]: Introduite par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^63]: RS 700
+[^64]: RS 211.412.11
+[^65]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^66]: RS 919.117.71
+[^67]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^70]: [RO 1998 3092; 2000 382; 2003 5369; 2006 4839; 2007 6187; 2008 3651; 2011 2385; 2013 3909; 2015 1755, 4529; 2017 6097; 2020 5495]
+[^71]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 672).
+[^72]: RS 910.91
+[^73]: Les mod. peuvent être consultées au RO 2022 754.
