@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "869.710"
 title: "Verordnung über die Behindertenhilfe"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/241040/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249106/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5229"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Heime / Alterswohnungen / Behindertenhilfe
 
 Verordnung über die Behindertenhilfe
 (BHV)
-Vom 29. November 2016 (Stand 1. Januar 2024)
+Vom 29. November 2016 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Behindertenhilfe (BHG) vom 14. September 2016 1), unter Verweis
 auf seine Erläuterungen Nr. P161800,
@@ -685,9 +685,9 @@ ObjektkostenNorm pro Belegungstag x 260/12
 
 9
 
-Heime / Alterswohnungen / Behindertenhilfe
-
 869.710
+
+Heime / Alterswohnungen / Behindertenhilfe
 
 4.2. Ambulante Leistungen
 § 27
@@ -706,9 +706,65 @@ können nur Assistenzleistungen bezogen werden.
 
 …
 
+§ 28a *
+
+Festlegung der Normkosten für ambulante personale Leistungen
+
+Für personale ambulante Leistungen legt der Regierungsrat die Normkosten alle vier Jahre, erstmals
+auf den 1. Januar 2025, pro anrechenbare (direkte) Begleitstunde in Form eines Referenzansatzes für
+die Fachleistungsstunde im Bereich Wohnen am Tag bei institutionellen Leistungserbringenden fest.
+2
+Der Teuerungsausgleich richtet sich nach § 21 Abs. 3.
+3
+Die Stundenansätze für die anderen Leistungstypen institutioneller ambulanter personaler Leistungen
+ergeben sich durch Multiplikation des Stundenansatzes gemäss Abs. 1 mit den Faktoren aus der nach folgenden Tabelle:
+1
+
+Leistungskategorie
+
+Anrechnungsfaktor
+
+Fachleistungsstunde institutionell Wohnen am Tag
+
+1
+
+Fachleistungsstunde institutionell Wohnen in der Nacht
+
+1,21
+
+Assistenzstunde institutionell Wohnen am Tag
+
+0,56
+
+Assistenzstunde institutionell Wohnen in der Nacht
+
+0,72
+
+Bereitschaftsdienst
+
+0,01
+
+Für die Festlegung der Bedarfsstufe im Bereich Tagesstruktur kommen die Fachleistungsstunden institutionell Wohnen am Tag sowie die Assistenzstunde institutionell Wohnen am Tag zur Anwendung.
+5
+Die Stundenansätze für Assistenzleistungen für Wohnen am Tag und in der Nacht bei nicht institutionellem Leistungsbezug legt der Regierungsrat alle vier Jahre, erstmals auf den 1. Januar 2025, fest.
+6
+Leistungen zur Unterstützung des betreuenden familiären Umfelds werden als Pauschalen für
+Assistenz ausgerichtet. Der Regierungsrat legt die Pauschalen alle vier Jahre, erstmals auf den 1. Januar 2025, pro Stunde fest.
+4
+
 § 29 *
 
 …
+
+§ 29a *
+
+Festlegung der Normkosten für ambulante nicht personale Leistungen
+
+Für ambulante, nicht personale Leistungen im institutionellen Bereich legt der Regierungsrat alle vier
+Jahre, erstmals auf den 1. Januar 2025, Normkosten pro Fachleistungsstunde fest.
+2
+Der Teuerungsausgleich richtet sich nach § 21 Abs. 3.
+1
 
 5. Festlegung der Kosten des Sonderbedarfs, des Zusatzbedarfs und des ausserkantonalen
 Leistungsbezugs
@@ -720,7 +776,13 @@ Bei Sonderbedarf bestimmt sich die monatliche Betreuungspauschale anhand des IHP
 anrechenbaren Nettoaufwand von 30'000 Franken pro Monat nicht übersteigen.
 1
 
+10
+
+Heime / Alterswohnungen / Behindertenhilfe
+
 § 31
+
+869.710
 
 Zusatzbedarf im Hinblick auf einen Entwicklungsschritt
 
@@ -756,17 +818,10 @@ Einzelheiten sind in den Leistungsvereinbarungen zu regeln.
 3
 Die Auszahlung erfolgt bei Vorliegen eines persönlichen Budgets an die Person mit Behinderung. In
 allen übrigen Fällen erfolgt sie an die Leistungserbringenden.
-1
-
-10
-
-Heime / Alterswohnungen / Behindertenhilfe
-
-869.710
-
+4
 Bei Verhinderung an der Erbringung der Arbeitsleistung bei Leistungsbezug mit einem persönlichen
 Budget kommen sinngemäss die Bestimmungen zum Bezug von Assistenzleistungen der IV zur An wendung. *
-4
+1
 
 7. Planungsbeiträge und Baudarlehen
 § 34
@@ -790,6 +845,12 @@ und schliesst nach deren bzw. dessen Bewilligung mit dem oder der Beitrags- bzw.
 4
 Es kann hierzu Vorgaben für die Durchführung von Raumprojekten erlassen.
 3
+
+11
+
+Heime / Alterswohnungen / Behindertenhilfe
+
+869.710
 
 V. Anforderungen an die Leistungserbringenden
 8. Mindestanforderungen
@@ -823,16 +884,9 @@ Die oder der Leistungserbringende informiert die betreute Person mit Behinderung
 3
 Die unabhängige Anlaufstelle für Beanstandungen hört die Person an, klärt den Sachverhalt ab und
 vermittelt.
-1
-
-11
-
-Heime / Alterswohnungen / Behindertenhilfe
 4
-
-869.710
-
 Sie informiert das ASB, wenn sie behördliche Massnahmen als angezeigt erachtet.
+1
 
 § 37
 
@@ -862,11 +916,18 @@ Anmeldung und Registrierung nicht institutioneller Leistungserbringender
 
 Die Person mit Behinderung beantragt für nicht institutionelle Leistungserbringende beim ASB vor
 Beginn der Leistungserbringung eine Registrierung.
-2
+1
+
+12
+
+Heime / Alterswohnungen / Behindertenhilfe
+
+869.710
+
 Das ASB überprüft das Vorliegen der Mindestanforderungen und genehmigt im Rahmen der Bewilligung des Leistungsbezugs die Leistungserbringung durch die nicht institutionelle Leistungserbringende oder den nicht institutionellen Leistungserbringenden.
 3
 Es führt gemeinsam mit dem Amt für Kind, Jugend und Behindertenangebote des Kantons BaselLandschaft ein Register über die nicht institutionellen Leistungserbringenden. *
-1
+2
 
 9. Anerkennung
 § 40
@@ -903,20 +964,9 @@ Aufsicht über nicht anerkannte Wohnheime für urteilsunfähige Personen mit Beh
 Die Aufsicht erfolgt auf der Grundlage von Art. 5 Abs. 1 IFEG durch Berichterstattung der Leistungserbringenden an das ASB zusammen mit dem externen Prüfungsbericht (Audit) alle drei Jahre.
 2
 Das Referenzsystem richtet sich nach § 40 Abs. 2 dieser Verordnung.
-1
-
-2)
-
-Einsehbar unter: http://www.asb.bs.ch
-
-12
-
-Heime / Alterswohnungen / Behindertenhilfe
-
-869.710
-
-Die Leistungserbringenden müssen den Nachweis betreffend Zugang zu einer unabhängigen Anlaufstelle gemäss § 36 dieser Verordnung erbringen.
 3
+Die Leistungserbringenden müssen den Nachweis betreffend Zugang zu einer unabhängigen Anlaufstelle gemäss § 36 dieser Verordnung erbringen.
+1
 
 § 43
 
@@ -930,6 +980,16 @@ Bedarfsstufe berücksichtigt werden. In den ersten zwei Jahren nach dem Wirksamw
 3
 Die Anerkennung im Einzelfall kann auch für ambulante Angebote gesprochen werden. *
 1
+
+2)
+
+Einsehbar unter: http://www.asb.bs.ch
+
+13
+
+Heime / Alterswohnungen / Behindertenhilfe
+
+869.710
 
 VI. Bedarfsplanung
 § 44
@@ -974,19 +1034,12 @@ IVG) beziehen, geniessen Besitzstand bis 31. Dezember 2018.
 
 Personen mit Behinderung, welche bei Wirksamwerden dieser Verordnung Leistungen im Bereich
 Wohnen in einer Institution gemäss IFEG beziehen und gemäss § 17 dieser Verordnung keinen Anspruch auf IFEG-Leistungen haben, geniessen Besitzstand.
-1
-
-13
-
-Heime / Alterswohnungen / Behindertenhilfe
-
-869.710
-
+2
 Personen mit Behinderung, welche bei Wirksamwerden dieser Verordnung ambulante Leistungen der
 Behindertenhilfe beziehen und nach Ende des Bedarfsermittlungsverfahrens gemäss § 41 Abs. 2 BHG
 unter die absolute Zugangsschwelle gemäss § 17 Abs. 1 dieser Verordnung fallen, geniessen
 Besitzstand für diese Leistungen. *
-2
+1
 
 § 49
 
@@ -1006,14 +1059,21 @@ zu den Rücklagen. Sie werden erstmals zum 31. Dezember 2017 ins Eigenkapital de
 übertragen.
 5
 Den Abbau möglicher Gewinn- und Verlustvorträge während des Angleichungsprozesses an Normkosten regelt das WSU im Rahmen der Leistungsvereinbarungen mit den Institutionen für das Folgejahr.
-6
+1
+
+14
+
+Heime / Alterswohnungen / Behindertenhilfe
+
+869.710
+
 Rücklagen gemäss Abs. 1 sind zweckgebunden und können für alle anrechenbaren Investitionen verwendet werden, die im Zusammenhang mit Leistungen der Behindertenhilfe stehen.
 7
 Mit Einführung von Normkosten pro Institution und Leistungsart werden die bestehenden Rücklagenkonten aufgelöst. Bei den Institutionen noch bestehende Rücklagen gemäss Abs. 1 sind dem
 Kanton geschuldet. Verlustvorträge verbleiben bei den Institutionen.
 8
 Das ASB regelt die Rückzahlungsmodalitäten.
-1
+6
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2017 wirksam. Auf den gleichen Zeitpunkt
@@ -1021,7 +1081,7 @@ werden die Verordnung zur Anerkennung von Institutionen zur Förderung der Eingl
 Verordnung betreffend die Kostenübernahme von Leistungen in anerkannten Institutionen für invalide
 Erwachsene (Kostenübernahmeverordnung) vom 16. Oktober 2007 aufgehoben.
 
-14
+15
 
 869.710
 
@@ -1358,11 +1418,31 @@ Inhalt geändert
 
 KB 16.12.2023
 
+18.06.2024
+
+01.01.2025
+
+§ 28a
+
+eingefügt
+
+KB 22.06.2024
+
+18.06.2024
+
+01.01.2025
+
+§ 29a
+
+eingefügt
+
+KB 22.06.2024
+
 bis
 
 ter
 
-15
+16
 
 869.710
 
@@ -1611,6 +1691,16 @@ aufgehoben
 
 KB 16.12.2023
 
+§ 28a
+
+18.06.2024
+
+01.01.2025
+
+eingefügt
+
+KB 22.06.2024
+
 § 29
 
 12.12.2023
@@ -1620,6 +1710,16 @@ KB 16.12.2023
 aufgehoben
 
 KB 16.12.2023
+
+§ 29a
+
+18.06.2024
+
+01.01.2025
+
+eingefügt
+
+KB 22.06.2024
 
 § 33 Abs. 4
 
@@ -1705,7 +1805,7 @@ bis
 
 § 16 Abs. 5
 
-16
+17
 
 Anhang 1 869.710
 
