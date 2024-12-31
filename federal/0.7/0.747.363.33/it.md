@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convenzione internazionale del 1<sup>o</sup> novembre 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20240701/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20240701-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20250101-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 1974<br>per la salvaguardia della vita umana in m
 
 Conchiusa a Londra il 1<sup>o</sup> novembre 1974<br>Approvata dall’Assemblea federale il 9 giugno 1981[^1]<br>Ratificata con strumenti scambiati dalla Svizzera il 1<sup>o</sup> ottobre 1981<br>Entrata in vigore per la Svizzera il 1<sup>o</sup> gennaio 1982
 
-(Stato 1° luglio 2024)
+(Stato 1° gennaio 2025)
 
 I Governi contraenti,
 
@@ -82,7 +82,7 @@ Quando, in conformità alla presente Convenzione, vengono stabilite regole speci
 
 a) La presente Convenzione può essere modificata da una delle procedure specificate nei seguenti paragrafi;
 
-b) modifiche in seguito ad esame da parte dell’Organizzazione;
+b) modifiche in seguito ad esame da parte dell’Organizzazione:
 
 - i) qualunque modifica proposta da un Governo contraente viene sottoposta al Segretario Generale dell’Organizzazione che la comunica a tutti i Membri dell’Organizzazione e a tutti i Governi contraenti, almeno sei mesi prima che essa venga esaminata;
 - ii) qualunque modifica proposta e comunicata secondo la precedente procedura viene sottoposta all’esame del Comitato della sicurezza marittima dell’Organizzazione;
@@ -90,7 +90,8 @@ b) modifiche in seguito ad esame da parte dell’Organizzazione;
 - iv) le modifiche vengono adottate alla maggioranza dei due terzi dei Governi contraenti presenti e votanti in seno al Comitato della sicurezza marittima allargato conformemente al comma iii) del presente paragrafo (qui di seguito chiamato «Comitato della sicurezza marittima allargato») a condizione che almeno un terzo dei Governi contraenti sia presente al momento della votazione;
 - v) se le modifiche vengono adottate conformemente al comma iv) del presente paragrafo, esse vengono comunicate dal Segretario Generale dell’Organizzazione a tutti i Governi contraenti per l’accettazione;
 - vi) 1) una modifica ad un articolo della Convenzione o al capitolo I del suo Allegato è considerata adottata quando viene accettata dai due terzi dei Governi contraenti;
-  - 2) una modifica all’Allegato, fatta eccezione per il capitolo I, viene considerata accettata;
+  - 2)
+    una modifica all’Allegato, fatta eccezione per il capitolo I, viene considerata accettata:
     - aa) alla scadenza di un periodo di due anni dalla data in cui viene comunicata ai Governi contraenti per l’accettazione; o
     - bb) alla scadenza di qualsiasi altro periodo, che non potrà tuttavia essere inferiore ad un anno, se viene così stabilito al momento della sua accettazione dalla maggioranza dei due terzi dei Governi contraenti presenti e votanti in seno al Comitato della Sicurezza marittima allargato.
   - Tuttavia, se durante il periodo cosi specificato, più di un terzo dei Governi contraenti o dei Governi contraenti le cui flotte mercantili rappresentano in totale almeno il 50 per cento del tonncllaggio lordo della flotta mondiale delle navi mercantili, notificano al Segretario Generale dell’Organizzazione di sollevare una obiezione contro tale modifica, quest’ultima si ritiene non accettata.
