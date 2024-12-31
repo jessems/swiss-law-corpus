@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Verordnung vom 11. September 1996 über den zivilen Ersatzdienst (Zivildienstverordnung, ZDV)"
 short: "ZDV"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20230901-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den zivilen Ersatzdienst
 
 (Zivildienstverordnung, ZDV)
 
-vom 11. September 1996 (Stand am 1. September 2023)
+vom 11. September 1996 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -109,13 +109,13 @@ Auf den Einsatz Einfluss nehmen können:
 
 ###### Art. 5[^22] Anerkennung von landwirtschaftlichen Betrieben als Einsatzbetriebe (Art. 4 Abs. 2 ZDG)
 
-<sup>1</sup> Landwirtschaftliche Betriebe können als Einsatzbetriebe anerkannt werden, wenn die Bewirtschafterin oder der Bewirtschafter Direktzahlungen nach Artikel 43, 44, 47 oder 55 der Direktzahlungsverordnung vom 23. Oktober 2013<sup>[^23]</sup> (DZV), Finanzhilfen nach der Strukturverbesserungsverordnung vom 2. November 2022<sup>[^24]</sup> (SVV) oder Beiträge der Kantone nach den Artikeln 63 und 64 DZV erhält.[^25]
+<sup>1</sup> Landwirtschaftliche Betriebe können als Einsatzbetriebe anerkannt werden, wenn die Bewirtschafterin oder der Bewirtschafter Direktzahlungen nach Artikel 43, 44, 47 oder 55 der Direktzahlungsverordnung vom 23. Oktober 2013[^23] (DZV) oder Beiträge der Kantone nach den Artikeln 63 und 64 DZV erhält.[^24]
 
-<sup>2</sup> Handelt es sich um eine Betriebsgemeinschaft, so muss diese über die Anerkennung nach Artikel 29*a* der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^26] (LBV) verfügen, wobei alle Mitglieder die Voraussetzungen nach Absatz 1 erfüllen müssen.
+<sup>2</sup> Handelt es sich um eine Betriebsgemeinschaft, so muss diese über die Anerkennung nach Artikel 29*a* der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^25] (LBV) verfügen, wobei alle Mitglieder die Voraussetzungen nach Absatz 1 erfüllen müssen.
 
-<sup>3</sup> Handelt es sich um einen Gemeinschaftsweide- oder Sömmerungsbetrieb, so muss dieser über die Anerkennung nach Artikel 29*a* LBV verfügen und eine Mindestgrösse von zehn Normalstössen aufweisen. Diese Mindestgrösse ist nicht erforderlich im Rahmen von Projekten nach Artikel 6 Absatz 1 Buchstabe c.[^27]
+<sup>3</sup> Handelt es sich um einen Gemeinschaftsweide- oder Sömmerungsbetrieb, so muss dieser über die Anerkennung nach Artikel 29*a* LBV verfügen und eine Mindestgrösse von zehn Normalstössen aufweisen. Diese Mindestgrösse ist nicht erforderlich im Rahmen von Projekten nach Artikel 6 Absatz 1 Buchstabe c.[^26]
 
-###### Art. 6[^28] Projekte und Programme (Art. 4 Abs. 2 und 2<sup>bis</sup> ZDG)
+###### Art. 6[^27] Projekte und Programme (Art. 4 Abs. 2 und 2<sup>bis</sup> ZDG)
 
 <sup>1</sup>
 
@@ -123,33 +123,33 @@ Das ZIVI setzt zivildienstpflichtige Personen ein:
 
 - a.
   in landwirtschaftlichen Betrieben im Rahmen von Projekten oder Programmen:
-  - 1. zur Anlage und Pflege von Biodiversitätsförderflächen nach Artikel 55 DZV[^29], für die Beiträge gewährt werden,
+  - 1. zur Anlage und Pflege von Biodiversitätsförderflächen nach Artikel 55 DZV[^28], für die Beiträge gewährt werden,
   - 2. zur Bewirtschaftung von Flächen in Hang- und Steillagen nach den Artikeln 43 und 44 DZV,
   - 3. für Arbeiten zum Schutz und zur Pflege von Weiden und Naturschutzflächen nach Artikel 29 DZV,
   - 4. zur Bekämpfung von Problempflanzen nach Artikel 32 Absatz 1 DZV,
   - 5. für Projektarbeiten zur Erhaltung, Förderung und Weiterentwicklung vielfältiger Kulturlandschaften nach Artikel 63 DZV;
 - b. in landwirtschaftlichen Betrieben, die Projekte oder Programme nach Buchstabe a durchführen, für Arbeiten im Tätigkeitsbereich «Umwelt- und Naturschutz, Landschaftspflege und Wald»;
-- c.[^30] in landwirtschaftlichen Betrieben, die Finanzhilfen erhalten, zur Strukturverbesserung im Rahmen von Projekten nach dem Artikel 1 Absatz 1 Buchstaben a und b SVV[^31].
+- c.[^29] …
 
-<sup>2</sup> Das WBF regelt, an wie vielen Diensttagen eine zivildienstleistende Person in landwirtschaftlichen Betrieben jährlich eingesetzt werden darf. Es berücksichtigt dabei namentlich die Grösse der Flächen nach Absatz 1 Buchstabe a Ziffern 1 und 2 und die Höhe der Beiträge für Massnahmen nach Absatz 1 Buchstabe a Ziffer 5.[^32]
+<sup>2</sup> Das WBF regelt, an wie vielen Diensttagen eine zivildienstleistende Person in landwirtschaftlichen Betrieben jährlich eingesetzt werden darf. Es berücksichtigt dabei namentlich die Grösse der Flächen nach Absatz 1 Buchstabe a Ziffern 1 und 2 und die Höhe der Beiträge für Massnahmen nach Absatz 1 Buchstabe a Ziffer 5.[^30]
 
-<sup>3</sup> In Gemeinschaftsweide- und Sömmerungsbetrieben dürfen zivildienstpflichtige Personen nur während der Sömmerungsperiode sowie zusätzlich je während 14 Diensttagen unmittelbar davor und danach eingesetzt werden. Als Sömmerungsperiode gilt die Zeit, während der der betreffende Sömmerungs- oder Gemeinschaftsweidebetrieb bestossen wird.[^33]
+<sup>3</sup> In Gemeinschaftsweide- und Sömmerungsbetrieben dürfen zivildienstpflichtige Personen nur während der Sömmerungsperiode sowie zusätzlich je während 14 Diensttagen unmittelbar davor und danach eingesetzt werden. Als Sömmerungsperiode gilt die Zeit, während der der betreffende Sömmerungs- oder Gemeinschaftsweidebetrieb bestossen wird.[^31]
 
-###### Art. 7[^34] Mitarbeit in der land- und der waldwirtschaftlichen Produktion (Art. 4 Abs. 2 und 2<sup>bis</sup> ZDG)
+###### Art. 7[^32] Mitarbeit in der land- und der waldwirtschaftlichen Produktion (Art. 4 Abs. 2 und 2<sup>bis</sup> ZDG)
 
 <sup>1</sup>
 
 In der landwirtschaftlichen Produktion ist die Mitarbeit von zivildienstleistenden Personen zulässig:
 
-- a. im Rahmen von Strukturverbesserungsprojekten;
+- a.[^33] …
 - b.
   im Rahmen von Projekten und Programmen zur Verbesserung der Lebens- oder Produktionsbedingungen:
   - 1. wenn die zivildienstleistenden Personen nach Artikel 31*a* Absatz 4 von Amtes wegen aufgeboten worden sind,
-  - 2. zwecks Überbrückung einer vorübergehenden betrieblichen Spitzenbelastung oder während eines witterungsbedingten Unterbruchs der Arbeiten.[^35]
+  - 2. zwecks Überbrückung einer vorübergehenden betrieblichen Spitzenbelastung oder während eines witterungsbedingten Unterbruchs der Arbeiten.[^34]
 
 <sup>2</sup> In der waldwirtschaftlichen Produktion ist die Mitarbeit von zivildienstleistenden Personen zulässig, die nach Artikel 31*a* Absatz 4 von Amtes wegen aufgeboten worden sind.
 
-###### Art. 7a[^36] Gefährliche Tätigkeiten in der Land- und der Waldwirtschaft (Art. 4 Abs. 2 und 2<sup>bis</sup>ZDG)
+###### Art. 7a[^35] Gefährliche Tätigkeiten in der Land- und der Waldwirtschaft (Art. 4 Abs. 2 und 2<sup>bis</sup>ZDG)
 
 <sup>1</sup> Zivildienstleistende Personen dürfen bei land- und waldwirtschaftlichen Einsätzen nur dann Fahrzeuge führen und gefährliche Geräte und Einrichtungen bedienen, wenn sie dazu vorgängig ausgebildet worden sind und die erforderliche Schutzausrüstung tragen.
 
@@ -157,13 +157,13 @@ In der landwirtschaftlichen Produktion ist die Mitarbeit von zivildienstleistend
 
 <sup>3</sup> Der Einsatzbetrieb kontrolliert zu Beginn des Einsatzes die Fähigkeiten der zivildienstleistenden Person und überwacht ihre Tätigkeiten in der Einführungsphase.
 
-## 3. Abschnitt:[^37] Schwerpunktprogramme, Spezialeinsätze sowie Einsätze im Zusammenhang mit Katastrophen und Notlagen[^38]
+## 3. Abschnitt:[^36] Schwerpunktprogramme, Spezialeinsätze sowie Einsätze im Zusammenhang mit Katastrophen und Notlagen[^37]
 
 ###### Art. 8 Kriterien betreffend die Konzentration der Einsätze (Art. 4 und 7a ZDG)
 
 Das ZIVI bestimmt nach den folgenden Kriterien, wo die Wirkungen der Zivildiensteinsätze konzentriert werden sollen und in welchen Themen, in welchen Kategorien von Einsatzbetrieben und in welchen Pflichtenheften die zivildienstpflichtigen Personen vorab tätig werden sollen:
 
-- a.[^39] Spezialisierte Stellen des Bundes oder der Kantone oder Branchenverbände bestätigen, dass Handlungsbedarf und Ressourcenmangel bestehen.
+- a.[^38] Spezialisierte Stellen des Bundes oder der Kantone oder Branchenverbände bestätigen, dass Handlungsbedarf und Ressourcenmangel bestehen.
 - b. Der Nutzen der Einsätze ist messbar und die Zielerreichung kontrollierbar.
 - c. Eine grosse Zahl zivildienstleistender Personen ist einsetzbar.
 - d. Die Einsätze fördern die persönlichen und beruflichen Kompetenzen der zivildienstleistenden Personen.
@@ -192,7 +192,7 @@ Es kann insbesondere zivildienstpflichtige Personen zu Spezialeinsätzen aufbiet
 - b. die jährlich einen Einsatz leisten müssen;
 - c. deren langer Einsatz die gleiche Dauer wie der Spezialeinsatz aufweist oder kürzer ist.
 
-###### Art. 8c[^40] Einsätze zur Vorbeugung und Bewältigung von Katastrophen und Notlagen sowie zur Regeneration nach solchen Ereignissen (Art. 4 Abs. 1 Bst. h und 7a ZDG)
+###### Art. 8c[^39] Einsätze zur Vorbeugung und Bewältigung von Katastrophen und Notlagen sowie zur Regeneration nach solchen Ereignissen (Art. 4 Abs. 1 Bst. h und 7a ZDG)
 
 <sup>1</sup>
 
@@ -214,10 +214,10 @@ Das ZIVI erlässt im Einvernehmen mit den betroffenen Führungsorganen und den f
 Das ZIVI kann die Rechte und Pflichten eines Einsatzbetriebes übernehmen:
 
 - a. bei Spezialeinsätzen, wenn sie zeitlich dringlich sind oder keine Institution zur Verfügung steht, welche die Rolle des Einsatzbetriebes übernehmen kann;
-- b.[^41] bei Einsätzen zur Vorbeugung oder Bewältigung von Katastrophen oder Notlagen oder zur Regeneration, die längstens 33 Tage dauern und nicht in einem anerkannten Einsatzbetrieb geleistet werden können;
-- c.[^42] im Falle von Einsätzen von Amtes wegen nach Artikel 31*a*Absatz 4, die in einem Schwerpunktprogramm stattfinden.
+- b.[^40] bei Einsätzen zur Vorbeugung oder Bewältigung von Katastrophen oder Notlagen oder zur Regeneration, die längstens 33 Tage dauern und nicht in einem anerkannten Einsatzbetrieb geleistet werden können;
+- c.[^41] im Falle von Einsätzen von Amtes wegen nach Artikel 31*a*Absatz 4, die in einem Schwerpunktprogramm stattfinden.
 
-<sup>1bis</sup> Es wendet Absatz 1 Buchstabe b während längstens sechs Monaten nach Eintritt der Katastrophe oder Notlage an.[^43]
+<sup>1bis</sup> Es wendet Absatz 1 Buchstabe b während längstens sechs Monaten nach Eintritt der Katastrophe oder Notlage an.[^42]
 
 <sup>2</sup> Es kann die Ausübung des Weisungsrechts und die Pflichten nach Artikel 29 ZDG Dritten übertragen, welche es im Rahmen von Absatz 1 unterstützt.
 
@@ -235,9 +235,9 @@ Es kann von der Rechnungsstellung ganz oder teilweise absehen. Es berücksichtig
 - d. die Leistungen des Bundes im Zusammenhang mit dem Anlass oder Schadenereignis; sie stellt das Einvernehmen mit der federführenden Bundesstelle her;
 - e. die Leistungen der Begünstigten gegenüber den zivildienstleistenden Personen.
 
-## 4. Abschnitt: Arbeitsmarktneutralität (Art. 6 Abs. 2 und 41 Abs. 2 ZDG)[^44]
+## 4. Abschnitt: Arbeitsmarktneutralität (Art. 6 Abs. 2 und 41 Abs. 2 ZDG)[^43]
 
-###### Art. 9[^45]
+###### Art. 9[^44]
 
 <sup>1</sup> Das ZIVI legt in der Anerkennungsverfügung entsprechend den Obergrenzen nach Anhang 1 die Höchstzahl der zivildienstleistenden Personen fest, die gleichzeitig im Einsatzbetrieb oder in dessen entsprechendem Teilbereich arbeiten dürfen.
 
@@ -245,27 +245,27 @@ Es kann von der Rechnungsstellung ganz oder teilweise absehen. Es berücksichtig
 
 <sup>3</sup>
 
-Es kann von Anhang 1 abweichen:[^46]
+Es kann von Anhang 1 abweichen:[^45]
 
 - a. bei Schwerpunktprogrammen;
 - b. bei Spezialeinsätzen;
-- c.[^47] bei Einsätzen zur Vorbeugung oder Bewältigung von Katastrophen oder Notlagen oder zur Regeneration;
-- d.[^48] …
-- e.[^49] wenn es im Rahmen von Ausbildungskursen oder Aufgeboten von Amtes wegen selber Einsatzbetrieb ist.[^50]
+- c.[^46] bei Einsätzen zur Vorbeugung oder Bewältigung von Katastrophen oder Notlagen oder zur Regeneration;
+- d.[^47] …
+- e.[^48] wenn es im Rahmen von Ausbildungskursen oder Aufgeboten von Amtes wegen selber Einsatzbetrieb ist.[^49]
 
-<sup>4</sup> Die maximale Anzahl zivildienstleistender Personen nach Anhang 1 darf um eine Person überschritten werden, wenn diese Person nach Artikel 31*a* Absatz 4 von Amtes wegen aufgeboten wird und die Betreuung aller zivildienstleistenden Personen durch den Einsatzbetrieb gewährleistet ist.[^51]
+<sup>4</sup> Die maximale Anzahl zivildienstleistender Personen nach Anhang 1 darf um eine Person überschritten werden, wenn diese Person nach Artikel 31*a* Absatz 4 von Amtes wegen aufgeboten wird und die Betreuung aller zivildienstleistenden Personen durch den Einsatzbetrieb gewährleistet ist.[^50]
 
-<sup>5</sup> Zur Durchführung von speziellen Gruppeneinsätzen in Gemeinschaftsweide- und Sömmerungsbetrieben kann die maximale Anzahl zivildienstleistender Personen nach Anhang 1 Ziffer 2 Buchstabe b gemäss Anhang 1 Ziffer 3 erhöht werden. Das ZIVI berücksichtigt bei einer Erhöhung, ob der Einsatzbetrieb für alle gleichzeitig im Einsatz stehenden zivildienstleistenden Personen eine angemessene Betreuung gewährleisten, eine zumutbare Unterkunft zur Verfügung stellen und ausreichend Arbeiten gemäss Pflichtenheft vorsehen kann. Die dem Einsatzbetrieb ohne Erhöhung zustehende Anzahl an Diensttagen gilt auch bei Gruppeneinsätzen.[^52]
+<sup>5</sup> Zur Durchführung von speziellen Gruppeneinsätzen in Gemeinschaftsweide- und Sömmerungsbetrieben kann die maximale Anzahl zivildienstleistender Personen nach Anhang 1 Ziffer 2 Buchstabe b gemäss Anhang 1 Ziffer 3 erhöht werden. Das ZIVI berücksichtigt bei einer Erhöhung, ob der Einsatzbetrieb für alle gleichzeitig im Einsatz stehenden zivildienstleistenden Personen eine angemessene Betreuung gewährleisten, eine zumutbare Unterkunft zur Verfügung stellen und ausreichend Arbeiten gemäss Pflichtenheft vorsehen kann. Die dem Einsatzbetrieb ohne Erhöhung zustehende Anzahl an Diensttagen gilt auch bei Gruppeneinsätzen.[^51]
 
 ## 5. Abschnitt: Einsätze im Ausland
 
-###### Art. 10[^53] Fähigkeiten und Eignung (Art. 7 Abs. 4 sowie 19 Abs. 2 und 8 ZDG)
+###### Art. 10[^52] Fähigkeiten und Eignung (Art. 7 Abs. 4 sowie 19 Abs. 2 und 8 ZDG)
 
 <sup>1</sup> Das ZIVI bietet nur zivildienstpflichtige Personen zu Einsätzen im Ausland auf, die bezüglich der geplanten Tätigkeit über eine abgeschlossene Berufsausbildung, mindestens zwei Studienjahre oder eine mehrjährige qualifizierte Berufserfahrung verfügen.
 
 <sup>2</sup> Eine zivildienstpflichtige Person, die einen Auslandeinsatz im Rahmen des Tätigkeitsbereichs «Entwicklungszusammenarbeit und humanitäre Hilfe» leisten will, muss vorgängig einen Probeeinsatz leisten oder ein Assessment bestehen.
 
-###### Art. 11[^54] Anerkennung von Institutionen, die Auslandeinsätze durchführen, als Einsatzbetriebe (Art. 7 Abs. 3 und 4 ZDG)
+###### Art. 11[^53] Anerkennung von Institutionen, die Auslandeinsätze durchführen, als Einsatzbetriebe (Art. 7 Abs. 3 und 4 ZDG)
 
 <sup>1</sup>
 
@@ -287,11 +287,11 @@ Auslandeinsätze sind in Tätigkeitsbereichen nach Artikel 4 Absatz 1 ZDG auch i
 - b. Mitarbeit im grenzüberschreitenden Umweltschutz;
 - c. Kurzaufenthalte im Ausland im Rahmen von Projekten.
 
-<sup>4</sup> …[^55]
+<sup>4</sup> …[^54]
 
 <sup>5</sup> Die Anerkennung von Institutionen, die Programmpartnerinnen in Strukturen sind, die eine militärische Komponente aufweisen, ist nicht möglich.
 
-###### Art. 12[^56] Pflichten des Einsatzbetriebs (Art. 7 Abs. 4 Bst. a und b sowie 39 ZDG)
+###### Art. 12[^55] Pflichten des Einsatzbetriebs (Art. 7 Abs. 4 Bst. a und b sowie 39 ZDG)
 
 <sup>1</sup> Der Einsatzbetrieb beschafft die Reisedokumente für den Auslandeinsatz in Zusammenarbeit mit der zivildienstpflichtigen Person.
 
@@ -320,7 +320,7 @@ Er informiert in den folgenden Fällen unverzüglich die nachfolgenden Stellen:
 - b. im Todesfall, bei einer Bedrohung von Leib und Leben der zivildienstleistenden Person oder bei deren Inhaftierung: die zuständige Schweizer Vertretung, die EDA-Helpline sowie das ZIVI;
 - c. bei einer Verschlechterung der Sicherheitslage: das ZIVI.
 
-###### Art. 12a[^57] Pflichten der zivildienstleistenden Person (Art. 4a Bst. c und 7 Abs. 4 ZDG)
+###### Art. 12a[^56] Pflichten der zivildienstleistenden Person (Art. 4a Bst. c und 7 Abs. 4 ZDG)
 
 <sup>1</sup>
 
@@ -346,13 +346,13 @@ Sie meldet dem ZIVI und der Militärversicherung unverzüglich eine Erkrankung o
 
 <sup>7</sup> Sie informiert das ZIVI in der von dieser vorgesehenen Form über den Zivildiensteinsatz.
 
-###### Art. 12b[^58] Einschätzung der Sicherheitslage (Art. 7 Abs. 4 Bst. b und c ZDG)
+###### Art. 12b[^57] Einschätzung der Sicherheitslage (Art. 7 Abs. 4 Bst. b und c ZDG)
 
 <sup>1</sup> Zur Einschätzung der Sicherheitslage am Einsatzort holt das ZIVI sicherheitsrelevante Informationen ein. Es berücksichtigt dabei die Einschätzung sachkundiger schweizerischer Amtsstellen.
 
 <sup>2</sup> Es sieht von der Erstellung eines Aufgebots ab oder bricht einen Einsatz ab, wenn die Einschätzung der Sicherheitslage ergibt, dass die Sicherheit der zivildienstpflichtigen Person akut oder deren Integrität in besonderem Masse gefährdet ist.
 
-###### Art. 13[^59] Ende des Auslandeinsatzes (Art. 7 Abs. 3 ZDG)
+###### Art. 13[^58] Ende des Auslandeinsatzes (Art. 7 Abs. 3 ZDG)
 
 Der Einsatz im Ausland endet mit der Rückkehr der zivildienstleistenden Person in die Schweiz, sofern die Rückkehr unmittelbar nach dem letzten Arbeitstag erfolgt. Andernfalls endet er am letzten Arbeitstag im Ausland.
 
@@ -360,27 +360,27 @@ Der Einsatz im Ausland endet mit der Rückkehr der zivildienstleistenden Person 
 
 Das ZIVI rechnet Einsätze im Ausland nach den gleichen Regeln an die Erfüllung der ordentlichen Zivildienstleistungen an wie Einsätze im Inland.
 
-# 3. Kapitel: Längere Dienstleistungen, Ende der Zivildienstpflicht[^60]
+# 3. Kapitel: Längere Dienstleistungen, Ende der Zivildienstpflicht[^59]
 
-###### Art. 15[^61] Längere Dienstleistungen und späteres Ende der Zivildienstpflicht (Art. 8 Abs. 2 und 11 Abs. 2<sup>bis</sup> ZDG)
+###### Art. 15[^60] Längere Dienstleistungen und späteres Ende der Zivildienstpflicht (Art. 8 Abs. 2 und 11 Abs. 2<sup>bis</sup> ZDG)
 
-<sup>1</sup> Eine zivildienstpflichtige Person, die nach Erreichen der ordentlichen Altersgrenze Auslandeinsätze leisten will, kann nach Artikel 11 Absatz 2<sup>bis</sup> ZDG eine Vereinbarung mit dem ZIVI erst abschliessen, wenn sie mindestens 145 Tage Dienst in der Armee oder im Zivildienst geleistet hat.[^62]
+<sup>1</sup> Eine zivildienstpflichtige Person, die nach Erreichen der ordentlichen Altersgrenze Auslandeinsätze leisten will, kann nach Artikel 11 Absatz 2<sup>bis</sup> ZDG eine Vereinbarung mit dem ZIVI erst abschliessen, wenn sie mindestens 145 Tage Dienst in der Armee oder im Zivildienst geleistet hat.[^61]
 
 <sup>2</sup> Sie kann die Zustimmung zur Leistung eines Auslandeinsatzes widerrufen, nicht jedoch die Zustimmung zur späteren Entlassung aus der Zivildienstpflicht.
 
 <sup>3</sup> Sie kann die Zustimmung zur Leistung zusätzlicher Zivildiensttage nach Artikel 8 Absatz 2 ZDG jederzeit widerrufen.
 
-<sup>3bis</sup> Verbleiben der zivildienstpflichtigen Person noch höchstens drei Jahre bis zum Ende der Zivildienstpflicht und legt sie glaubwürdig dar, dass die Verpflichtung zur Leistung der restlichen Diensttage bis zur ordentlichen Entlassung aus dem Zivildienst für sie, ihre engsten Angehörigen oder ihren Arbeitgeber eine ausserordentliche Härte bedeuten würde, so kann sie nach Artikel 11 Absatz 2<sup>bis</sup> ZDG mit dem ZIVI eine Vereinbarung über die spätere Entlassung aus der Zivildienstpflicht abschliessen. Sie kann die Vereinbarung nicht kündigen.[^63]
+<sup>3bis</sup> Verbleiben der zivildienstpflichtigen Person noch höchstens drei Jahre bis zum Ende der Zivildienstpflicht und legt sie glaubwürdig dar, dass die Verpflichtung zur Leistung der restlichen Diensttage bis zur ordentlichen Entlassung aus dem Zivildienst für sie, ihre engsten Angehörigen oder ihren Arbeitgeber eine ausserordentliche Härte bedeuten würde, so kann sie nach Artikel 11 Absatz 2<sup>bis</sup> ZDG mit dem ZIVI eine Vereinbarung über die spätere Entlassung aus der Zivildienstpflicht abschliessen. Sie kann die Vereinbarung nicht kündigen.[^62]
 
-<sup>4</sup> Das ZIVI entlässt eine zivildienstpflichtige Person nach Absatz 1 spätestens am Ende des Jahres aus der Zivildienstpflicht, in dem sie das 49. Altersjahr vollendet hat.[^64]
+<sup>4</sup> Das ZIVI entlässt eine zivildienstpflichtige Person nach Absatz 1 spätestens am Ende des Jahres aus der Zivildienstpflicht, in dem sie das 49. Altersjahr vollendet hat.[^63]
 
-###### Art. 16[^65] Entlassung und Ausschluss (Art. 11 und 12 ZDG)
+###### Art. 16[^64] Entlassung und Ausschluss (Art. 11 und 12 ZDG)
 
 <sup>1</sup> Das ZIVI verfügt die Entlassung zivildienstpflichtiger Personen aus der Zivildienstpflicht und ihren Ausschluss aus dem Zivildienst oder von der Zivildienstleistung.
 
 <sup>2</sup> Die Entlassung aus der Zivildienstpflicht und der Ausschluss aus dem Zivildienst sind endgültig.
 
-<sup>3</sup> Zivildienstpflichtige Personen, die in der Armee als Durchdienende eingeteilt waren, werden am Ende des Jahres entlassen, in dem sie nach der Militärgesetzgebung entlassen worden wären, wenn sie ihren Militärdienst nicht als Durchdiener geleistet hätten.[^66]
+<sup>3</sup> Zivildienstpflichtige Personen, die in der Armee als Durchdienende eingeteilt waren, werden am Ende des Jahres entlassen, in dem sie nach der Militärgesetzgebung entlassen worden wären, wenn sie ihren Militärdienst nicht als Durchdiener geleistet hätten.[^65]
 
 <sup>4</sup>
 
@@ -393,9 +393,9 @@ Beim Entscheid über den Ausschluss aus dem Zivildienst oder von der Zivildienst
 - e. die Interessen eines geordneten Vollzugs;
 - f. das Ansehen des Zivildiensts in der Öffentlichkeit.
 
-###### Art. 17[^67]
+###### Art. 17[^66]
 
-###### Art. 18[^68] Arbeitsunfähigkeit und gesundheitliche Beeinträchtigung (Art. 11 Abs. 3 Bst. a und b sowie 33 ZDG)
+###### Art. 18[^67] Arbeitsunfähigkeit und gesundheitliche Beeinträchtigung (Art. 11 Abs. 3 Bst. a und b sowie 33 ZDG)
 
 <sup>1</sup> Das ZIVI kann eine zivildienstpflichtige Person auf deren begründetes und mit den notwendigen Beilagen versehenes Gesuch um vorzeitige Entlassung hin oder von Amtes wegen von einer Vertrauensärztin oder einem Vertrauensarzt untersuchen lassen.
 
@@ -419,7 +419,7 @@ Die Vertrauensärztin oder der Vertrauensarzt beurteilt anlässlich der Untersuc
 
 <sup>8</sup> Das ZIVI kann eine zivildienstpflichtige Person als dauernd arbeitsunfähig bezeichnen, wenn sie unter einer schweren Krankheit mit schubhaftem Verlauf oder periodischem Auftreten leidet, die wiederholt zu Phasen der Arbeitsunfähigkeit führt. Es zieht dazu eine Vertrauensärztin oder einen Vertrauensarzt bei.
 
-###### Art. 19 Wiedereinteilung in die Armee (Art. 11 Abs. 3 Bst. d und 18 ZDG, Art. 81 Abs. 3 MStG)[^69]
+###### Art. 19 Wiedereinteilung in die Armee (Art. 11 Abs. 3 Bst. d und 18 ZDG, Art. 81 Abs. 3 MStG)[^68]
 
 <sup>1</sup>
 
@@ -428,36 +428,36 @@ Eine zivildienstpflichtige Person kann wieder in die Armee eingeteilt werden:
 - a. auf Gesuch der zivildienstpflichtigen Person hin;
 - b. wenn die Zulassung zum Zivildienst widerrufen wurde.
 
-<sup>2</sup> Das Gesuch um Wiedereinteilung in die Armee ist dem ZIVI einzureichen.[^70]
+<sup>2</sup> Das Gesuch um Wiedereinteilung in die Armee ist dem ZIVI einzureichen.[^69]
 
-<sup>3</sup> Das ZIVI leitet die erforderlichen Akten an das Kommando Ausbildung. Dieses entscheidet über die Wiedereinteilung in die Armee.[^71]
+<sup>3</sup> Das ZIVI leitet die erforderlichen Akten an das Kommando Ausbildung. Dieses entscheidet über die Wiedereinteilung in die Armee.[^70]
 
-<sup>4</sup> Das Kommando Ausbildung teilt seinen Entscheid dem ZIVI mit.[^72]
+<sup>4</sup> Das Kommando Ausbildung teilt seinen Entscheid dem ZIVI mit.[^71]
 
-<sup>5</sup> Reicht eine Person, die zu einer Arbeitsleistung im öffentlichen Interesse verpflichtet und aus der Armee ausgeschlossen wurde, beim ZIVI ein Gesuch um Wiedereingliederung in die Armee ein, so leitet das ZIVI die erforderlichen Akten an das Oberauditorat der Armee weiter.[^73]
+<sup>5</sup> Reicht eine Person, die zu einer Arbeitsleistung im öffentlichen Interesse verpflichtet und aus der Armee ausgeschlossen wurde, beim ZIVI ein Gesuch um Wiedereingliederung in die Armee ein, so leitet das ZIVI die erforderlichen Akten an das Oberauditorat der Armee weiter.[^72]
 
 # 4. Kapitel: Dienstbefreiungen
 
-###### Art. 20[^74] Anwendbares Recht (Art. 13 ZDG)
+###### Art. 20[^73] Anwendbares Recht (Art. 13 ZDG)
 
-Das ZIVI wendet die Artikel 25–31 der Verordnung vom 22. November 2017[^75] über die Militärdienstpflicht (VMDP) unter Vorbehalt nachfolgender Bestimmungen an:
+Das ZIVI wendet die Artikel 25–31 der Verordnung vom 22. November 2017[^74] über die Militärdienstpflicht (VMDP) unter Vorbehalt nachfolgender Bestimmungen an:
 
 - a. Die Kompetenzen des Kommandos Ausbildung nach Artikel 26 VMDP werden, soweit es um Befreiungen vom Zivildienst geht, durch das ZIVI wahrgenommen.
 - b. In Fällen nach Artikel 27 Buchstabe d Ziffer 1 VMDP berücksichtigt das ZIVI die Anzahl der bereits von der Militärdienstpflicht befreiten Personen.
 
-###### Art. 21[^76] Dienstbefreiung nach Bestehen der Rekrutenschule (Art. 13 ZDG)
+###### Art. 21[^75] Dienstbefreiung nach Bestehen der Rekrutenschule (Art. 13 ZDG)
 
-Die in Artikel 18 Absatz 1 Buchstabe c MG[^77] aufgeführten Personen werden vom Zivildienst befreit, wenn sie Zivildienstleistungen erbracht haben, deren Dauer 1,5‑mal so lange ist wie diejenige der Rekrutenschule. Die teilweise Absolvierung der Rekrutenschule wird berücksichtigt.
+Die in Artikel 18 Absatz 1 Buchstabe c MG[^76] aufgeführten Personen werden vom Zivildienst befreit, wenn sie Zivildienstleistungen erbracht haben, deren Dauer 1,5‑mal so lange ist wie diejenige der Rekrutenschule. Die teilweise Absolvierung der Rekrutenschule wird berücksichtigt.
 
-###### Art. 22[^78] Zivildienstleistungen nach der Beendigung der Dienstbefreiung (Art. 13 ZDG)
+###### Art. 22[^77] Zivildienstleistungen nach der Beendigung der Dienstbefreiung (Art. 13 ZDG)
 
 <sup>1</sup> Die Zahl der von einer vom Zivildienst befreiten Person nach Beendigung ihrer Dienstbefreiung noch zu leistenden Zivildiensttage reduziert sich pro Jahr der Dienstbefreiung um einen Zehntel.
 
 <sup>2</sup> Die Dauer einer unmittelbar vorangehenden Befreiung von der Militärdienstpflicht wird angerechnet.
 
-# 5. Kapitel:[^79] Zulassung zum Zivildienst
+# 5. Kapitel:[^78] Zulassung zum Zivildienst
 
-###### Art. 23[^80] Einreichung des Gesuchs (Art. 16a Abs. 2 und 16b Abs. 3 ZDG)
+###### Art. 23[^79] Einreichung des Gesuchs (Art. 16a Abs. 2 und 16b Abs. 3 ZDG)
 
 Das Gesuch um Zulassung zum Zivildienst ist elektronisch oder mit dem offiziellen Formular einzureichen.
 
@@ -471,18 +471,18 @@ Reichen folgende Personen vor der Einrückung ein Gesuch um Zulassung zum Zivild
 
 - a. Auslandschweizerinnen und Auslandschweizer, die zum Aktivdienst aufgeboten werden;
 - b. Personen, deren Gesuch um waffenlosen Militärdienst weniger als drei Monate vor der nächsten Militärdienstleistung rechtskräftig abgelehnt wurde;
-- c.[^81] Personen nach Artikel 12 Absatz 3 VMDP[^82], die unmittelbar vor der Rekrutenschule rekrutiert wurden.
+- c.[^80] Personen nach Artikel 12 Absatz 3 VMDP[^81], die unmittelbar vor der Rekrutenschule rekrutiert wurden.
 
 <sup>3</sup>
 
 Eine Person, die ein Gesuch um Zulassung zum Zivildienst spätestens zwei Monate vor der Rekrutenschule einreicht, ist nicht einrückungspflichtig:
 
 - a. solange über ihr Gesuch nicht rechtskräftig entschieden ist; und
-- b. sofern sie weniger als vier Monate vor der Rekrutenschule rekrutiert wurde.[^83]
+- b. sofern sie weniger als vier Monate vor der Rekrutenschule rekrutiert wurde.[^82]
 
-###### Art. 25[^84]
+###### Art. 25[^83]
 
-###### Art. 26[^85] Behandlung des Gesuchs (Art. 17a und 18 ZDG)
+###### Art. 26[^84] Behandlung des Gesuchs (Art. 17a und 18 ZDG)
 
 <sup>1</sup> Voraussetzung für die Teilnahme am Einführungstag nach Artikel 17*a* ZDG ist ein vollständiges Gesuch.
 
@@ -492,7 +492,7 @@ Eine Person, die ein Gesuch um Zulassung zum Zivildienst spätestens zwei Monate
 
 <sup>4</sup> Die gesuchstellende Person muss das Gesuch innerhalb von zwei Wochen, nachdem sie den Einführungstag vollständig besucht hat, elektronisch oder in Papierform bestätigen.
 
-###### Art. 26a[^86] Einführungstag des ZIVI (Art. 17a ZDG)
+###### Art. 26a[^85] Einführungstag des ZIVI (Art. 17a ZDG)
 
 <sup>1</sup> Das ZIVI informiert die gesuchstellenden Personen am Einführungstag über die Einzelheiten der Zulassung, ihre Rechte und Pflichten und den Vollzug des Zivildiensts.
 
@@ -500,7 +500,7 @@ Eine Person, die ein Gesuch um Zulassung zum Zivildienst spätestens zwei Monate
 
 <sup>3</sup> Es schickt der gesuchstellenden Person den Fahrausweis zum Besuch des Einführungstags zu und bezahlt ihr für das Mittagessen eine Entschädigung von 9 Franken.
 
-###### Art. 26b[^87] Zweit- und Mehrfachgesuche (Art. 18 ZDG)
+###### Art. 26b[^86] Zweit- und Mehrfachgesuche (Art. 18 ZDG)
 
 <sup>1</sup> Personen, die innerhalb von sechs Monaten nach der Absolvierung des Einführungstags ein neues Gesuch einreichen, müssen den Einführungstag kein zweites Mal besuchen.
 
@@ -510,7 +510,7 @@ Eine Person, die ein Gesuch um Zulassung zum Zivildienst spätestens zwei Monate
 
 <sup>1</sup> Das ZIVI übernimmt für die Berechnung der Dauer der ordentlichen Zivildienstleistungen die Angaben des Personalinformationssystems der Armee über die Gesamtdauer der noch nicht geleisteten Ausbildungsdienste nach der Militärgesetzgebung.
 
-<sup>2</sup> …[^88]
+<sup>2</sup> …[^87]
 
 <sup>3</sup> Es berücksichtigt Änderungen der Gesamtdauer der Ausbildungsdienste nach der Militärgesetzgebung.
 
@@ -534,7 +534,7 @@ Das ZIVI kann seine Entscheide mit maschinengefertigten Unterschriften unterzeic
 
 # 6. Kapitel: Leistung des Zivildienstes
 
-## 1. Abschnitt:[^89] Begriffe
+## 1. Abschnitt:[^88] Begriffe
 
 ###### Art. 29 Einsatz
 
@@ -554,15 +554,15 @@ Das ZIVI kann seine Entscheide mit maschinengefertigten Unterschriften unterzeic
 
 Der Probeeinsatz dient der vertieften Abklärung der Eignung einer zivildienstpflichtigen Person für einen bestimmten Einsatz.
 
-###### Art. 29c[^90] Assessment
+###### Art. 29c[^89] Assessment
 
 Das Assessment ist der Prozess der Einschätzung und Beurteilung einer zivildienstpflichtigen Person; es dient dazu, die persönliche Eignung einer zivildienstpflichtigen Person für einen bestimmten Auslandeinsatz abzuklären.
 
 ## 2. Abschnitt: Vorbereitung der Einsätze
 
-###### Art. 30[^91]
+###### Art. 30[^90]
 
-###### Art. 31[^92] Erhebung von Angaben über zivildienstpflichtige Personen (Art. 19 und 80 Abs. 1<sup>bis</sup> Bst. c ZDG)[^93]
+###### Art. 31[^91] Erhebung von Angaben über zivildienstpflichtige Personen (Art. 19 und 80 Abs. 1<sup>bis</sup> Bst. c ZDG)[^92]
 
 Das ZIVI kann von der zivildienstpflichtigen Person zusätzliche Angaben erheben, insbesondere über:
 
@@ -572,29 +572,29 @@ Das ZIVI kann von der zivildienstpflichtigen Person zusätzliche Angaben erheben
 - d. absolvierte und geplante Aus- und Weiterbildungen;
 - e. den Beruf.
 
-###### Art. 31a[^94] Suche nach Einsatzmöglichkeiten (Art. 19 ZDG)
+###### Art. 31a[^93] Suche nach Einsatzmöglichkeiten (Art. 19 ZDG)
 
-<sup>1</sup> Die zivildienstpflichtige Person sucht Einsatzbetriebe und spricht die Einsätze mit ihnen ab. Die Artikel 8*a* Absatz 2, 8*b* Absatz 3 und 8*c* Absatz 2 bleiben vorbehalten.[^95]
+<sup>1</sup> Die zivildienstpflichtige Person sucht Einsatzbetriebe und spricht die Einsätze mit ihnen ab. Die Artikel 8*a* Absatz 2, 8*b* Absatz 3 und 8*c* Absatz 2 bleiben vorbehalten.[^94]
 
-<sup>2</sup> Das ZIVI stellt ihr die für die Suche erforderlichen Informationen zur Verfügung und unterstützt sie auf Anfrage.[^96]
+<sup>2</sup> Das ZIVI stellt ihr die für die Suche erforderlichen Informationen zur Verfügung und unterstützt sie auf Anfrage.[^95]
 
-<sup>3</sup> …[^97]
+<sup>3</sup> …[^96]
 
-<sup>4</sup> Erlauben die Ergebnisse der Suche den Erlass eines Aufgebotes nicht, so legt das ZIVI in einem Aufgebot selbst fest, wann und wo der Einsatz geleistet wird (Aufgebot von Amtes wegen). Es berücksichtigt dabei die Eignung der zivildienstpflichtigen Person und die Interessen eines geordneten Vollzugs. Es spricht die Einsätze mit den vorgesehenen Einsatzbetrieben ab. Es kann von Artikel 38 Absatz 3 und Artikel 39*a* abweichen, wenn sonst keine Einsatzbetriebe zur Verfügung stehen.[^98]
+<sup>4</sup> Erlauben die Ergebnisse der Suche den Erlass eines Aufgebotes nicht, so legt das ZIVI in einem Aufgebot selbst fest, wann und wo der Einsatz geleistet wird (Aufgebot von Amtes wegen). Es berücksichtigt dabei die Eignung der zivildienstpflichtigen Person und die Interessen eines geordneten Vollzugs. Es spricht die Einsätze mit den vorgesehenen Einsatzbetrieben ab. Es kann von Artikel 38 Absatz 3 und Artikel 39*a* abweichen, wenn sonst keine Einsatzbetriebe zur Verfügung stehen.[^97]
 
-<sup>5</sup> …[^99]
+<sup>5</sup> …[^98]
 
-###### Art. 32[^100] Mitwirkung des Einsatzbetriebs (Art. 19 ZDG)
+###### Art. 32[^99] Mitwirkung des Einsatzbetriebs (Art. 19 ZDG)
 
 <sup>1</sup> Wird eine zivildienstpflichtige Person zu einem Vorstellungsgespräch aufgeboten, so teilt der Einsatzbetrieb dem ZIVI das Ergebnis des Gesprächs mit.
 
 <sup>2</sup> Der Einsatzbetrieb kann eine ungeeignete zivildienstpflichtige Person ablehnen.
 
-###### Art. 32a[^101] Prüfung des bisherigen Verhaltens (Art. 19 Abs. 3 Bst. b ZDG)
+###### Art. 32a[^100] Prüfung des bisherigen Verhaltens (Art. 19 Abs. 3 Bst. b ZDG)
 
 Das ZIVI prüft insbesondere, ob aufgrund des Verhaltens der zivildienstpflichtigen Person bisherige Einsätze abgebrochen wurden und ob Disziplinarmassnahmen verfügt wurden.
 
-###### Art. 33[^102] Probeeinsätze (Art. 7 Abs. 4 Bst. a und 19 ZDG)
+###### Art. 33[^101] Probeeinsätze (Art. 7 Abs. 4 Bst. a und 19 ZDG)
 
 <sup>1</sup>
 
@@ -611,7 +611,7 @@ Das ZIVI lehnt die Durchführung eines Probeeinsatzes ab, wenn:
 - a. die zivildienstpflichtige Person die Anforderungen gemäss Pflichtenheft offensichtlich nicht erfüllt; oder
 - b. bereits ein Assessment bewilligt wurde.
 
-###### Art. 34[^103] Assessment (Art. 7 Abs. 4 Bst. a ZDG)
+###### Art. 34[^102] Assessment (Art. 7 Abs. 4 Bst. a ZDG)
 
 <sup>1</sup> Das ZIVI kann zur Abklärung, ob sich eine zivildienstpflichtige Person für einen Auslandeinsatz eignet, ein Assessment von höchstens zwei Tagen Dauer bewilligen.
 
@@ -628,9 +628,9 @@ Das ZIVI lehnt die Durchführung des Assessments ab, wenn:
 
 ## 3. Abschnitt: Mindestdauer und zeitliche Abfolge der einzelnen Einsätze
 
-###### Art. 35[^104] Grundsätze (Art. 20 ZDG)
+###### Art. 35[^103] Grundsätze (Art. 20 ZDG)
 
-<sup>1</sup> Die zivildienstpflichtige Person plant und leistet ihre Einsätze so, dass sie die Gesamtheit der nach Artikel 8 ZDG verfügten ordentlichen Zivildienstleistungen vor der Entlassung aus der Zivildienstpflicht erbracht hat.[^105]
+<sup>1</sup> Die zivildienstpflichtige Person plant und leistet ihre Einsätze so, dass sie die Gesamtheit der nach Artikel 8 ZDG verfügten ordentlichen Zivildienstleistungen vor der Entlassung aus der Zivildienstpflicht erbracht hat.[^104]
 
 <sup>2</sup> Das ZIVI bietet die zivildienstpflichtige Person entsprechend auf.
 
@@ -638,34 +638,34 @@ Das ZIVI lehnt die Durchführung des Assessments ab, wenn:
 
 <sup>4</sup> Das Leisten des Zivildienstes mit einem Teilzeitpensum ist ausgeschlossen. Vorbehalten bleibt Artikel 53 Absatz 5.
 
-###### Art. 36[^106]
+###### Art. 36[^105]
 
-###### Art. 36a[^107]
+###### Art. 36a[^106]
 
-###### Art. 37[^108] Langer Einsatz (Art. 20 ZDG)
+###### Art. 37[^107] Langer Einsatz (Art. 20 ZDG)
 
-<sup>1</sup> Die zivildienstpflichtige Person, die keine Rekrutenschule bestanden hat, leistet einen langen Einsatz von mindestens 180 Tagen.[^109]
+<sup>1</sup> Die zivildienstpflichtige Person, die keine Rekrutenschule bestanden hat, leistet einen langen Einsatz von mindestens 180 Tagen.[^108]
 
 <sup>2</sup>
 
 Die Rekrutenschule gilt als bestanden, wenn die zivildienstpflichtige Person:
 
-- a.[^110] eine Rekrutenschule nach Anhang 2 Ziffer 1.0 VMDP[^111] geleistet hat und die Voraussetzung nach Artikel 57 Absatz 2 VMDP erfüllt ist; oder
-- b. vor Vollendung der Rekrutenschule eine militärische Weiterausbildung begonnen und insgesamt mindestens so viele Militärdiensttage geleistet hat, wie die Rekrutenschule gedauert hätte. Dabei muss die Summe der anrechenbaren Militärdiensttage mindestens 80 Prozent der vollen Dauer der Rekrutenschule betragen.[^112]
+- a.[^109] eine Rekrutenschule nach Anhang 2 Ziffer 1.0 VMDP[^110] geleistet hat und die Voraussetzung nach Artikel 57 Absatz 2 VMDP erfüllt ist; oder
+- b. vor Vollendung der Rekrutenschule eine militärische Weiterausbildung begonnen und insgesamt mindestens so viele Militärdiensttage geleistet hat, wie die Rekrutenschule gedauert hätte. Dabei muss die Summe der anrechenbaren Militärdiensttage mindestens 80 Prozent der vollen Dauer der Rekrutenschule betragen.[^111]
 
 <sup>3</sup> Die zivildienstpflichtige Person kann den langen Einsatz in zwei Teilen innerhalb von zwei Kalenderjahren leisten.
 
 <sup>4</sup> Sie leistet den langen Einsatz in einem einzigen Einsatzbetrieb, unabhängig davon, ob sie ihn in einem oder zwei Teilen leistet.
 
-<sup>5</sup> Die zivildienstpflichtige Person leistet den langen Einsatz vorrangig in einem Schwerpunktprogramm, im Ausland oder beim ZIVI.[^113]
+<sup>5</sup> Die zivildienstpflichtige Person leistet den langen Einsatz vorrangig in einem Schwerpunktprogramm, im Ausland oder beim ZIVI.[^112]
 
-<sup>5bis</sup> …[^114]
+<sup>5bis</sup> …[^113]
 
-<sup>6</sup> Leistet sie den langen Einsatz im Tätigkeitsbereich «Umwelt- und Naturschutz, Landschaftspflege und Wald» oder «Landwirtschaft», so kann das ZIVI einen Wechsel des Einsatzbetriebs bewilligen, wenn die Einsatzdauer saisonal oder vom Arbeitsvolumen her begrenzt ist.[^115]
+<sup>6</sup> Leistet sie den langen Einsatz im Tätigkeitsbereich «Umwelt- und Naturschutz, Landschaftspflege und Wald» oder «Landwirtschaft», so kann das ZIVI einen Wechsel des Einsatzbetriebs bewilligen, wenn die Einsatzdauer saisonal oder vom Arbeitsvolumen her begrenzt ist.[^114]
 
-<sup>7</sup> …[^116]
+<sup>7</sup> …[^115]
 
-###### Art. 38[^117] Mindestdauer (Art. 20 und 21 ZDG)
+###### Art. 38[^116] Mindestdauer (Art. 20 und 21 ZDG)
 
 <sup>1</sup> Die Mindestdauer eines Einsatzes beträgt 26 Tage.
 
@@ -675,8 +675,8 @@ Folgende Einsätze können kürzer sein:
 
 - a. Ausbildungskurse;
 - b. Probeeinsätze;
-- c.[^118] Einsätze zur Vorbeugung oder Bewältigung von Katastrophen oder Notlagen oder zur Regeneration;
-- d.[^119] …
+- c.[^117] Einsätze zur Vorbeugung oder Bewältigung von Katastrophen oder Notlagen oder zur Regeneration;
+- d.[^118] …
 - e. Piketteinsätze;
 - f. Spezialeinsätze;
 - g. Betreuungseinsätze in Lagern;
@@ -685,22 +685,22 @@ Folgende Einsätze können kürzer sein:
 
 <sup>3</sup>
 
-Die zivildienstpflichtige Person, die eine Rekrutenschule bestanden hat, beginnt spätestens im Jahr nach Eintritt der Rechtskraft ihrer Zulassungsverfügung mit der Leistung:[^120]
+Die zivildienstpflichtige Person, die eine Rekrutenschule bestanden hat, beginnt spätestens im Jahr nach Eintritt der Rechtskraft ihrer Zulassungsverfügung mit der Leistung:[^119]
 
 - a. ihres Ersteinsatzes von mindestens 54 Tagen Dauer; oder
-- b.[^121] von sämtlichen verbleibenden Diensttagen, wenn die Gesamtdauer ihrer ordentlichen Zivildienstleistungen weniger als 54 Tage beträgt.
+- b.[^120] von sämtlichen verbleibenden Diensttagen, wenn die Gesamtdauer ihrer ordentlichen Zivildienstleistungen weniger als 54 Tage beträgt.
 
-###### Art. 38a[^122]
+###### Art. 38a[^121]
 
-###### Art. 39[^123] Beginn des ersten Einsatzes (Art. 21 ZDG)
+###### Art. 39[^122] Beginn des ersten Einsatzes (Art. 21 ZDG)
 
 Die zivildienstpflichtige Person beginnt ihren ersten Einsatz nach Ablauf der in Artikel 21 ZDG festgesetzten Frist, wenn das ZIVI:
 
-- a.[^124] …
+- a.[^123] …
 - b. ein entsprechendes Verschiebungsgesuch gutgeheissen hat (Art. 44–47);
 - c. sie nicht in einem geeigneten Einsatzbetrieb einsetzen kann.
 
-###### Art. 39a[^125] Abfolge der Einsätze (Art. 20 ZDG)
+###### Art. 39a[^124] Abfolge der Einsätze (Art. 20 ZDG)
 
 <sup>1</sup> Die zivildienstpflichtige Person erbringt spätestens ab dem zweiten Kalenderjahr, das der rechtskräftigen Zulassung zum Zivildienst folgt, jährliche Zivildienstleistungen von mindestens 26 Tagen Dauer, bis die Gesamtdauer nach Artikel 8 ZDG erreicht ist.
 
@@ -718,7 +718,7 @@ Sie leistet im Kalenderjahr nach der Rückkehr aus einem Auslandurlaub oder der 
 
 ## 4. Abschnitt: Aufgebot und Zivildienstausweis
 
-###### Art. 40[^126] Aufgebot (Art. 22 Abs. 1 und 3 ZDG)
+###### Art. 40[^125] Aufgebot (Art. 22 Abs. 1 und 3 ZDG)
 
 <sup>1</sup> Das Aufgebot ergeht schriftlich. Das ZIVI kann es mit Auflagen verbinden.
 
@@ -730,7 +730,7 @@ Sie leistet im Kalenderjahr nach der Rückkehr aus einem Auslandurlaub oder der 
 
 <sup>5</sup> Das ZIVI bietet die zivildienstpflichtige Person nicht zu einem Einsatz auf, der innerhalb von drei Monaten vor einer wichtigen Prüfung stattfinden würde.
 
-###### Art. 40a[^127] Aufgebote zu Spezialeinsätzen sowie zu Einsätzen im Zusammenhang mit Katastrophen und Notlagen (Art. 7a, 21 Abs. 2 und 22 Abs. 3 ZDG)
+###### Art. 40a[^126] Aufgebote zu Spezialeinsätzen sowie zu Einsätzen im Zusammenhang mit Katastrophen und Notlagen (Art. 7a, 21 Abs. 2 und 22 Abs. 3 ZDG)
 
 <sup>1</sup> Das ZIVI kann die zivildienstpflichtige Person zu Spezialeinsätzen, zu Einsätzen zur Bewältigung von Katastrophen und Notlagen sowie zu Einsätzen zur Regeneration aufbieten, sobald der Entscheid betreffend die Zulassung zum Zivildienst rechtskräftig ist. Dies gilt auch für Einsätze zur Vorbeugung von Katastrophen und Notlagen, sofern sich die vorgesehenen Massnahmen auf ein sich unmittelbar abzeichnendes Ereignis beziehen.
 
@@ -745,7 +745,7 @@ Die Aufgebotsfrist beträgt:
 - c. für Einsätze zur Vorbeugung von Katastrophen und Notlagen, sofern sich die vorgesehenen Massnahmen auf ein sich unmittelbar abzeichnendes Ereignis beziehen: 14 Tage;
 - d. für Einsätze nach den Buchstaben b und c von mehr als 26 Tagen: 30 Tage.
 
-###### Art. 40b[^128] Umteilungsverfügung (Art. 7a, 21 und 22 Abs. 3 ZDG)
+###### Art. 40b[^127] Umteilungsverfügung (Art. 7a, 21 und 22 Abs. 3 ZDG)
 
 <sup>1</sup> Das ZIVI kann ein Aufgebot, das sie im Zusammenhang mit einem anderen Zivildiensteinsatz ausgestellt hat, vor Beginn des Einsatzes widerrufen oder einen laufenden Einsatz vorzeitig abbrechen und die betroffene Person mit einer Umteilungsverfügung zu einem Spezialeinsatz, zu einem Einsatz zur Bewältigung von Katastrophen und Notlagen oder zu einem Einsatz zur Regeneration aufbieten.
 
@@ -763,13 +763,13 @@ Die Aufgebotsfrist beträgt:
 
 <sup>8</sup> Die zivildienstpflichtige Person, der ursprüngliche Einsatzbetrieb und Dritte können keinen Schadenersatzanspruch ableiten, wenn der ursprüngliche Einsatz nicht durchgeführt oder weitergeführt wird.
 
-###### Art. 41[^129] Ausbleiben des Aufgebots (Art. 22 Abs. 2 ZDG)
+###### Art. 41[^128] Ausbleiben des Aufgebots (Art. 22 Abs. 2 ZDG)
 
 Die zivildienstpflichtige Person, die 14 Tage vor dem geplanten Einsatz noch kein Aufgebot erhalten hat, teilt dies sofort dem ZIVI mit.
 
 ###### Art. 42 Zivildienstausweis (Art. 22 Abs. 1 ZDG)
 
-<sup>1</sup> Das ZIVI stellt der zivildienstpflichtigen Person vor jedem Einsatz einen Zivildienstausweis aus.[^130]
+<sup>1</sup> Das ZIVI stellt der zivildienstpflichtigen Person vor jedem Einsatz einen Zivildienstausweis aus.[^129]
 
 <sup>2</sup> Es regelt die Verwendung, die Aktualisierung und die Rückgabe des Ausweises sowie die Folgen von dessen Verlust.
 
@@ -777,7 +777,7 @@ Die zivildienstpflichtige Person, die 14 Tage vor dem geplanten Einsatz noch kei
 
 ###### Art. 43
 
-<sup>1</sup> Das ZIVI prüft den Abbruch eines Einsatzes von Amtes wegen oder auf schriftlichen Antrag einer zivildienstleistenden Person oder eines Einsatzbetriebes.[^131]
+<sup>1</sup> Das ZIVI prüft den Abbruch eines Einsatzes von Amtes wegen oder auf schriftlichen Antrag einer zivildienstleistenden Person oder eines Einsatzbetriebes.[^130]
 
 <sup>2</sup>
 
@@ -786,29 +786,29 @@ Es kann den Abbruch eines laufenden Einsatzes verfügen, um die zivildienstleist
 - a. Spezialeinsatz;
 - b. Piketteinsatz;
 - c. Einsatz zur Bewältigung einer Katastrophe oder Notlage oder zur Regeneration;
-- d. Einsatz zur Vorbeugung einer Katastrophe oder Notlage, sofern sich die vorgesehenen Massnahmen auf ein sich unmittelbar abzeichnendes Ereignis beziehen.[^132]
+- d. Einsatz zur Vorbeugung einer Katastrophe oder Notlage, sofern sich die vorgesehenen Massnahmen auf ein sich unmittelbar abzeichnendes Ereignis beziehen.[^131]
 
 <sup>3</sup> Bricht das ZIVI den Einsatz ab, so verfügt es, ab welchem Datum der Abbruch wirksam wird. Es kann einen rückwirkenden Abbruch auf den Zeitpunkt verfügen, in welchem die zivildienstleistende Person oder der Einsatzbetrieb in Verzug geriet.
 
-<sup>3bis</sup> Bei Auslandeinsätzen ist der Zeitpunkt der Rückkehr in die Schweiz massgeblich. Folgt die zivildienstleistende Person der Anordnung dem ZIVI oder der zuständigen Schweizer Vertretung auf Rückkehr in die Schweiz nicht, so ist das Datum der Anordnung zur Rückkehr massgeblich.[^133]
+<sup>3bis</sup> Bei Auslandeinsätzen ist der Zeitpunkt der Rückkehr in die Schweiz massgeblich. Folgt die zivildienstleistende Person der Anordnung dem ZIVI oder der zuständigen Schweizer Vertretung auf Rückkehr in die Schweiz nicht, so ist das Datum der Anordnung zur Rückkehr massgeblich.[^132]
 
 <sup>4</sup> Trifft die zivildienstleistende Person am Abbruch kein Verschulden, so vermittelt ihr das ZIVI sofort einen neuen Einsatz, es sei denn, es handle sich um den Abbruch eines Probeeinsatzes.
 
-<sup>4bis</sup> Betrifft der Abbruch einen langen Einsatz oder einen Teil davon, so leistet die zivildienstpflichtige Person die fehlenden Tage innerhalb der zwei Kalenderjahre, innert derer der lange Einsatz geleistet werden muss.[^134]
+<sup>4bis</sup> Betrifft der Abbruch einen langen Einsatz oder einen Teil davon, so leistet die zivildienstpflichtige Person die fehlenden Tage innerhalb der zwei Kalenderjahre, innert derer der lange Einsatz geleistet werden muss.[^133]
 
 <sup>5</sup> Die zivildienstpflichtige Person, der Einsatzbetrieb und Dritte können aus dem Abbruch des Einsatzes keinen Schadenersatzanspruch ableiten.
 
 ## 6. Abschnitt: Dienstverschiebung
 
-###### Art. 44[^135] Einreichung eines Gesuchs (Art. 24 ZDG)
+###### Art. 44[^134] Einreichung eines Gesuchs (Art. 24 ZDG)
 
-<sup>1</sup> Ein Gesuch um Dienstverschiebung ist einzureichen, wenn eine gesetzliche Verpflichtung oder ein Aufgebot nicht befolgt werden kann.[^136]
+<sup>1</sup> Ein Gesuch um Dienstverschiebung ist einzureichen, wenn eine gesetzliche Verpflichtung oder ein Aufgebot nicht befolgt werden kann.[^135]
 
 <sup>2</sup> Die zivildienstpflichtige Person und der Einsatzbetrieb reichen Gesuche um Dienstverschiebung schriftlich beim ZIVI ein.
 
 <sup>3</sup> Die Gesuche enthalten eine Begründung und die nötigen Beweismittel sowie die Angabe des Zeitraums, in welchem der fragliche Einsatz geleistet werden soll.
 
-###### Art. 45[^137] Wirkung des Gesuchs (Art. 24 ZDG)
+###### Art. 45[^136] Wirkung des Gesuchs (Art. 24 ZDG)
 
 Solange die Dienstverschiebung nicht bewilligt ist, gelten die gesetzlichen Verpflichtungen, die Pflicht zur Suche nach Einsatzmöglichkeiten und das Aufgebot weiter.
 
@@ -820,20 +820,20 @@ Das ZIVI kann von Amtes wegen eine Dienstverschiebung anordnen, insbesondere wen
 
 - a. der vorgesehene Einsatz sich als undurchführbar erweist oder das Aufgebot nicht umgesetzt werden kann;
 - b. die zivildienstpflichtige Person zu einem Einsatz zur Bewältigung einer Katastrophe oder Notlage, zu einem Einsatz zur Regeneration, zu einem Spezialeinsatz oder zu einem Piketteinsatz aufgeboten wird;
-- c. die zivildienstpflichtige Person zu einem Einsatz zur Vorbeugung einer Katastrophe oder Notlage aufgeboten wird, sofern sich die vorgesehenen Massnahmen auf ein sich unmittelbar abzeichnendes Ereignis beziehen.[^138]
+- c. die zivildienstpflichtige Person zu einem Einsatz zur Vorbeugung einer Katastrophe oder Notlage aufgeboten wird, sofern sich die vorgesehenen Massnahmen auf ein sich unmittelbar abzeichnendes Ereignis beziehen.[^137]
 
 <sup>2</sup> Es kann das Gesuch eines Einsatzbetriebes um Dienstverschiebung gutheissen, wenn wichtige Gründe vorliegen.
 
 <sup>3</sup>
 
-Es kann das Gesuch einer zivildienstpflichtigen Person um Dienstverschiebung dann gutheissen, wenn die zivildienstpflichtige Person:[^139]
+Es kann das Gesuch einer zivildienstpflichtigen Person um Dienstverschiebung dann gutheissen, wenn die zivildienstpflichtige Person:[^138]
 
 - a. während des Einsatzes oder der diesem folgenden drei Monate eine wichtige Prüfung ablegen muss;
 - b. eine schulische oder berufliche Ausbildung absolviert, deren Unterbrechung mit unzumutbaren Nachteilen verbunden ist;
 - c. andernfalls ihren Arbeitsplatz verlieren würde;
-- [tab] c<sup>bis</sup>.[^140] …
+- [tab] c<sup>bis</sup>.[^139] …
 - d. vorübergehend aus gesundheitlichen Gründen nicht in der Lage ist, den vorgesehenen Einsatz zu absolvieren; das ZIVI kann eine vertrauensärztliche Untersuchung anordnen;
-- e.[^141] glaubwürdig darlegt, dass die Ablehnung des Gesuchs für sie, ihre engsten Angehörigen oder ihren Arbeitgeber eine ausserordentliche Härte bedeuten würde.
+- e.[^140] glaubwürdig darlegt, dass die Ablehnung des Gesuchs für sie, ihre engsten Angehörigen oder ihren Arbeitgeber eine ausserordentliche Härte bedeuten würde.
 
 <sup>4</sup>
 
@@ -841,11 +841,11 @@ Das ZIVI lehnt Gesuche ab, wenn:
 
 - a. keine Gründe nach den Absätzen 2 und 3 vorliegen;
 - b. den Anliegen der zivildienstpflichtigen Person durch die Gewährung von Urlaub weitgehend entsprochen werden kann; oder
-- c. nicht gewährleistet ist, dass die zivildienstpflichtige Person vor ihrer Entlassung aus der Zivildienstpflicht die Gesamtdauer der ordentlichen Zivildienstleistungen absolviert, es sei denn, die zivildienstpflichtige Person schliesst eine Vereinbarung nach Artikel 15 Absatz 3<sup>bis</sup> ab.[^142]
+- c. nicht gewährleistet ist, dass die zivildienstpflichtige Person vor ihrer Entlassung aus der Zivildienstpflicht die Gesamtdauer der ordentlichen Zivildienstleistungen absolviert, es sei denn, die zivildienstpflichtige Person schliesst eine Vereinbarung nach Artikel 15 Absatz 3<sup>bis</sup> ab.[^141]
 
-<sup>5</sup> …[^143]
+<sup>5</sup> …[^142]
 
-###### Art. 46a[^144] Geplante Auslandeinsätze (Art. 7, 11 Abs. 2<sup>bis</sup> und 24 ZDG)
+###### Art. 46a[^143] Geplante Auslandeinsätze (Art. 7, 11 Abs. 2<sup>bis</sup> und 24 ZDG)
 
 <sup>1</sup> Das ZIVI kann zivildienstpflichtigen Personen, die sich vor dem Auslandeinsatz fachlich vollständig qualifizieren müssen, eine Dienstverschiebung von Amtes wegen bewilligen. Die Dienstverschiebung ist bis maximal sechs Jahre vor der Entlassung aus der Zivildienstpflicht möglich.
 
@@ -858,13 +858,13 @@ Zivildienstpflichtige Personen, die um eine Dienstverschiebung ersuchen, reichen
 
 <sup>3</sup> Sind die der Dienstverschiebung von Amtes wegen zugrundeliegenden Voraussetzungen gemäss den Belegen nach Absatz 2 nicht mehr gegeben, so widerruft das ZIVI die Dienstverschiebung und die betroffene Person erfüllt ihre Zivildienstleistungspflicht nach Artikel 39*a*.
 
-###### Art. 47[^145] Folgen des Entscheids (Art. 24 ZDG)
+###### Art. 47[^144] Folgen des Entscheids (Art. 24 ZDG)
 
 <sup>1</sup> Mit dem gutheissenden Entscheid hebt das ZIVI ein bereits eröffnetes Aufgebot auf. Die zivildienstpflichtige Person schickt es mit den Beilagen dem ZIVI zurück.
 
 <sup>2</sup> Das ZIVI kann mit dem gutheissenden Entscheid ein neues Aufgebot erlassen. Es ist an die Fristen nach Artikel 22 ZDG nicht gebunden.
 
-<sup>3</sup> Es legt im gutheissenden Entscheid fest, wann die Diensttage des verschobenen Einsatzes nachgeholt werden müssen. Es berücksichtigt dabei, ob Reservejahre bestehen.[^146]
+<sup>3</sup> Es legt im gutheissenden Entscheid fest, wann die Diensttage des verschobenen Einsatzes nachgeholt werden müssen. Es berücksichtigt dabei, ob Reservejahre bestehen.[^145]
 
 <sup>4</sup> Die zivildienstpflichtige Person, der Einsatzbetrieb und Dritte können aus der Gutheissung eines Gesuchs um Dienstverschiebung keinen Schadenersatzanspruch ableiten.
 
@@ -874,21 +874,21 @@ Zivildienstpflichtige Personen, die um eine Dienstverschiebung ersuchen, reichen
 
 <sup>1</sup> Eine zivildienstpflichtige Person, die sich für mehr als zwölf Monate ununterbrochen im Ausland aufhalten will oder die mit Wohnsitz in der Schweiz zur Besatzung eines Hochsee- oder Rheinschiffes gehört, braucht eine Bewilligung für einen Auslandurlaub.
 
-<sup>1bis</sup> Ein Gesuch um Auslandurlaub können auch zivildienstpflichtige Personen einreichen, die zivilrechtlich in der Schweiz angemeldet sind, aber den tatsächlichen Arbeitsort im Ausland bei einem nicht in der Schweiz niedergelassenen Arbeitgeber haben und auf deren Arbeitsvertrag keine den Artikeln 324*a* und 324*b* des Obligationenrechts[^147] mindestens gleichwertige Regelung betreffend die Lohnfortzahlung bei Erfüllung gesetzlicher Pflichten anwendbar ist.[^148]
+<sup>1bis</sup> Ein Gesuch um Auslandurlaub können auch zivildienstpflichtige Personen einreichen, die zivilrechtlich in der Schweiz angemeldet sind, aber den tatsächlichen Arbeitsort im Ausland bei einem nicht in der Schweiz niedergelassenen Arbeitgeber haben und auf deren Arbeitsvertrag keine den Artikeln 324*a* und 324*b* des Obligationenrechts[^146] mindestens gleichwertige Regelung betreffend die Lohnfortzahlung bei Erfüllung gesetzlicher Pflichten anwendbar ist.[^147]
 
-<sup>2</sup> Sie reicht rechtzeitig vor der Abreise beim ZIVI ein schriftliches Gesuch um Auslandurlaub ein. Das ZIVI kann weitere Unterlagen einfordern.[^149]
+<sup>2</sup> Sie reicht rechtzeitig vor der Abreise beim ZIVI ein schriftliches Gesuch um Auslandurlaub ein. Das ZIVI kann weitere Unterlagen einfordern.[^148]
 
 <sup>3</sup> Ein Zivildiensteinsatz im Ausland (Art. 7 ZDG) erfordert keinen Auslandurlaub im Sinne von Absatz 1.
 
-<sup>4</sup> Eine zivildienstpflichtige Person, die im grenznahen Ausland wohnt, aber in der Schweiz arbeitet oder eine Ausbildung absolviert, braucht keinen Auslandurlaub. Sie meldet dem ZIVI den schweizerischen Arbeits- oder Ausbildungsort sowie dessen Wechsel und dessen Aufgabe. Beendet sie ihre Tätigkeit in der Schweiz, so stellt sie ein Gesuch um Auslandurlaub.[^150]
+<sup>4</sup> Eine zivildienstpflichtige Person, die im grenznahen Ausland wohnt, aber in der Schweiz arbeitet oder eine Ausbildung absolviert, braucht keinen Auslandurlaub. Sie meldet dem ZIVI den schweizerischen Arbeits- oder Ausbildungsort sowie dessen Wechsel und dessen Aufgabe. Beendet sie ihre Tätigkeit in der Schweiz, so stellt sie ein Gesuch um Auslandurlaub.[^149]
 
 <sup>5</sup> Eine zivildienstpflichtige Person, die sich ohne Auslandurlaub ins Ausland begeben hat und länger als zwölf Monate dort bleiben will, reicht beim ZIVI ein Gesuch um nachträgliche Erteilung von Auslandurlaub ein. Bis zum Moment der Zustellung der Bewilligung gilt der nachgesuchte Auslandurlaub als nicht erteilt.
 
 ###### Art. 49 Bewilligung (Art. 24 ZDG)
 
-<sup>1</sup> Der Auslandurlaub wird erteilt, wenn die zivildienstpflichtige Person ihre Pflichten nach dem Bundesgesetz vom 12. Juni 1959[^151] über die Wehrpflichtersatzabgabe (WPEG) erfüllt hat.[^152]
+<sup>1</sup> Der Auslandurlaub wird erteilt, wenn die zivildienstpflichtige Person ihre Pflichten nach dem Bundesgesetz vom 12. Juni 1959[^150] über die Wehrpflichtersatzabgabe (WPEG) erfüllt hat.[^151]
 
-<sup>2</sup> Einer zivildienstpflichtigen Person, die zu einem Einsatz aufgeboten ist, wird der Auslandurlaub in der Regel erst erteilt, wenn sie den Einsatz geleistet hat oder wenn das ZIVI ein Dienstverschiebungsgesuch gutgeheissen hat.[^153]
+<sup>2</sup> Einer zivildienstpflichtigen Person, die zu einem Einsatz aufgeboten ist, wird der Auslandurlaub in der Regel erst erteilt, wenn sie den Einsatz geleistet hat oder wenn das ZIVI ein Dienstverschiebungsgesuch gutgeheissen hat.[^152]
 
 <sup>3</sup> Das ZIVI kann den Auslandurlaub befristen und der zivildienstpflichtigen Person mit der Erteilung des Auslandurlaubs das Aufgebot für den nächsten Einsatz eröffnen.
 
@@ -896,23 +896,23 @@ Zivildienstpflichtige Personen, die um eine Dienstverschiebung ersuchen, reichen
 
 <sup>5</sup> Einer Person, die zur Besatzung eines Hochsee- oder Rheinschiffes gehört, wird der Auslandurlaub erst erteilt, wenn sie Zivildienstleistungen erbracht hat, deren Dauer 1,5 mal so lange ist wie die Rekrutenschule, die sie hätte absolvieren müssen. Die teilweise Absolvierung der Rekrutenschule wird berücksichtigt.
 
-<sup>6</sup> Das ZIVI informiert die betroffene Person über ihre Pflichten im Zusammenhang mit einem Auslandurlaub und teilt die Erteilung des Auslandurlaubs soweit erforderlich der Behörde für die Wehrpflichtersatzabgabe des Wohnsitzkantons mit.[^154]
+<sup>6</sup> Das ZIVI informiert die betroffene Person über ihre Pflichten im Zusammenhang mit einem Auslandurlaub und teilt die Erteilung des Auslandurlaubs soweit erforderlich der Behörde für die Wehrpflichtersatzabgabe des Wohnsitzkantons mit.[^153]
 
-###### Art. 50 Meldepflichten (Art. 32 ZDG)[^155]
+###### Art. 50 Meldepflichten (Art. 32 ZDG)[^154]
 
-<sup>1</sup> Die zivildienstpflichtige Person meldet dem ZIVI, wenn sie den erteilten Auslandurlaub nicht oder erst zu einem späteren Zeitpunkt antritt. Das ZIVI hebt den Auslandurlaub auf, wenn er nicht innert zwei Monaten ab dem bewilligten Urlaubsbeginn angetreten wird.[^156]
+<sup>1</sup> Die zivildienstpflichtige Person meldet dem ZIVI, wenn sie den erteilten Auslandurlaub nicht oder erst zu einem späteren Zeitpunkt antritt. Das ZIVI hebt den Auslandurlaub auf, wenn er nicht innert zwei Monaten ab dem bewilligten Urlaubsbeginn angetreten wird.[^155]
 
-<sup>2</sup> Die zivildienstpflichtige Person im Auslandurlaub meldet dem ZIVI eine Zustelladresse in der Schweiz.[^157]
+<sup>2</sup> Die zivildienstpflichtige Person im Auslandurlaub meldet dem ZIVI eine Zustelladresse in der Schweiz.[^156]
 
 ###### Art. 51 Rückkehr in die Schweiz (Art. 24 ZDG)
 
-<sup>1</sup> Die zivildienstpflichtige Person meldet ihre Wohnsitznahme in der Schweiz innert 14 Tagen dem ZIVI.[^158]
+<sup>1</sup> Die zivildienstpflichtige Person meldet ihre Wohnsitznahme in der Schweiz innert 14 Tagen dem ZIVI.[^157]
 
-<sup>2</sup> Das ZIVI hebt den Auslandurlaub auf. Es meldet dies soweit erforderlich der Behörde für die Wehrpflichtersatzabgabe des letzten Wohnsitzkantons der zivildienstpflichtigen Person.[^159]
+<sup>2</sup> Das ZIVI hebt den Auslandurlaub auf. Es meldet dies soweit erforderlich der Behörde für die Wehrpflichtersatzabgabe des letzten Wohnsitzkantons der zivildienstpflichtigen Person.[^158]
 
 <sup>3</sup> Die zivildienstpflichtige Person leistet nach ihrer Rückkehr die Gesamtzahl der noch nicht geleisteten ordentlichen Zivildiensttage. Bei einem Auslandaufenthalt von mehr als sechs Jahren reduziert sich die Gesamtzahl der noch nicht geleisteten Zivildiensttage pro zusätzliches Jahr um einen Zehntel.
 
-<sup>4</sup> Hält sich eine zivildienstpflichtige Person, der ein Auslandurlaub erteilt wurde, vorübergehend in der Schweiz auf, so ist sie nicht meldepflichtig und der Auslandurlaub wird nicht aufgehoben, wenn der Aufenthalt in der Schweiz nicht länger als drei Monate dauert. In begründeten Fällen kann das ZIVI diese Frist auf Gesuch hin bis auf sechs Monate verlängern. Es teilt die Verlängerung der Behörde für die Wehrpflichtersatzabgabe des letzten Wohnsitzkantons der zivildienstpflichtigen Person mit.[^160]
+<sup>4</sup> Hält sich eine zivildienstpflichtige Person, der ein Auslandurlaub erteilt wurde, vorübergehend in der Schweiz auf, so ist sie nicht meldepflichtig und der Auslandurlaub wird nicht aufgehoben, wenn der Aufenthalt in der Schweiz nicht länger als drei Monate dauert. In begründeten Fällen kann das ZIVI diese Frist auf Gesuch hin bis auf sechs Monate verlängern. Es teilt die Verlängerung der Behörde für die Wehrpflichtersatzabgabe des letzten Wohnsitzkantons der zivildienstpflichtigen Person mit.[^159]
 
 ## 8. Abschnitt: Ordentliche Zivildienstleistungen von Personen, die im Ausland wohnen
 
@@ -935,22 +935,22 @@ Ihre ordentlichen Zivildienstleistungen erbringen jedoch zivildienstpflichtige P
 
 An die Erfüllung der ordentlichen Zivildienstleistungen werden angerechnet:
 
-- a.[^161] …
-- b.[^162] die Ausbildungskurstage sowie die arbeitsfreien Tage, wie sie vom Kursveranstalter üblicherweise gewährt werden;
+- a.[^160] …
+- b.[^161] die Ausbildungskurstage sowie die arbeitsfreien Tage, wie sie vom Kursveranstalter üblicherweise gewährt werden;
 - c. Probeeinsätze;
-- d.[^163] die Arbeitstage und die arbeitsfreien Tage, wie sie im Einsatzbetrieb üblicherweise gewährt werden;
-- e.[^164] Arbeitstage im Sinne von Artikel 56 Absatz 1 Buchstaben d und f, sofern die zivildienstleistende Person an einem solchen Tag während mindestens fünf Stunden für den Einsatzbetrieb tätig ist;
+- d.[^162] die Arbeitstage und die arbeitsfreien Tage, wie sie im Einsatzbetrieb üblicherweise gewährt werden;
+- e.[^163] Arbeitstage im Sinne von Artikel 56 Absatz 1 Buchstaben d und f, sofern die zivildienstleistende Person an einem solchen Tag während mindestens fünf Stunden für den Einsatzbetrieb tätig ist;
 - f. Reisetage am Beginn und am Ende eines Einsatzes;
 - g. Arbeitstage, an welchen die zivildienstleistende Person infolge Krankheit oder Unfall vorübergehend arbeitsunfähig ist, im Rahmen von Artikel 54;
 - h. Arbeitstage, an denen die zivildienstleistende Person Überstunden ausgleicht;
-- i.[^165] Arbeitstage, an denen die zivildienstpflichtige Person aus anderen Gründen als Krankheit oder Unfall ohne ihr Verschulden ihren Einsatz nicht erbringen kann;
+- i.[^164] Arbeitstage, an denen die zivildienstpflichtige Person aus anderen Gründen als Krankheit oder Unfall ohne ihr Verschulden ihren Einsatz nicht erbringen kann;
 - j. Ferientage im Sinne von Artikel 72:
-- k.[^166] die Teilnahme an medizinischen Untersuchungen nach Artikel 76*b* Absatz 1 Buchstabe a im Rahmen von Auslandeinsätzen;
-- l.[^167] die Teilnahme an einem Assessment.[^168]
+- k.[^165] die Teilnahme an medizinischen Untersuchungen nach Artikel 76*b* Absatz 1 Buchstabe a im Rahmen von Auslandeinsätzen;
+- l.[^166] die Teilnahme an einem Assessment.[^167]
 
 <sup>2</sup> Das ZIVI rechnet diese Leistungen nur an, wenn sie im Rahmen eines Einsatzes erbracht werden, zu welchem die zivildienstleistende Person aufgeboten ist.
 
-<sup>3</sup> Bei Einsätzen mit einer Gesamt- oder Restdauer von weniger als 26 Tagen rechnet das ZIVI höchstens die Anzahl arbeitsfreier Tage nach Anhang 2 Ziffer 1 an, unabhängig davon, ob in den Einsatz arbeitsfreie Feiertage fielen.[^169]
+<sup>3</sup> Bei Einsätzen mit einer Gesamt- oder Restdauer von weniger als 26 Tagen rechnet das ZIVI höchstens die Anzahl arbeitsfreier Tage nach Anhang 2 Ziffer 1 an, unabhängig davon, ob in den Einsatz arbeitsfreie Feiertage fielen.[^168]
 
 <sup>4</sup> Die Anrechnung von Diensttagen erfolgt in ganzen Tagen.
 
@@ -960,7 +960,7 @@ An die Erfüllung der ordentlichen Zivildienstleistungen werden angerechnet:
 
 <sup>1</sup> Pro 30 Tage eines Einsatzes rechnet das ZIVI höchstens sechs krankheits- oder unfallbedingte Abwesenheitstage an die Erfüllung der ordentlichen Zivildienstleistungen an.
 
-<sup>2</sup> Für kürzere Einsätze und Teile von 30 Tagen rechnet das ZIVI höchstens die Anzahl von Abwesenheitstagen nach Anhang 2 Ziffer 2 an.[^170]
+<sup>2</sup> Für kürzere Einsätze und Teile von 30 Tagen rechnet das ZIVI höchstens die Anzahl von Abwesenheitstagen nach Anhang 2 Ziffer 2 an.[^169]
 
 <sup>3</sup> Tage, an denen eine zivildienstleistende Person nur teilweise arbeitsfähig ist, gelten nicht als Abwesenheitstage.
 
@@ -976,23 +976,23 @@ An die Erfüllung der ordentlichen Zivildienstleistungen werden angerechnet:
 
 Nicht an die Erfüllung der ordentlichen Zivildienstleistungen angerechnet werden:
 
-- a.[^171] …
+- a.[^170] …
 - b. Vorstellungsgespräche bei möglichen Einsatzbetrieben;
 - c. Vorsprachen beim ZIVI;
-- d.[^172] Arbeitstage, an denen die zivildienstleistende Person Urlaub hat;
-- e.[^173] …
-- f.[^174] Arbeitstage, an denen die zivildienstleistende Person ohne Rechtfertigung dem Einsatzbetrieb fernbleibt;
+- d.[^171] Arbeitstage, an denen die zivildienstleistende Person Urlaub hat;
+- e.[^172] …
+- f.[^173] Arbeitstage, an denen die zivildienstleistende Person ohne Rechtfertigung dem Einsatzbetrieb fernbleibt;
 - g. Tage, an denen ein Einsatz wegen der Durchführung eines Disziplinarverfahrens unterbrochen ist, das mit der Verhängung einer Disziplinarmassnahme abgeschlossen wird;
 - h. Tage, an denen die zivildienstpflichtige Person trotz der Wirksamkeit eines Abbruchs (Art. 43) im Einsatzbetrieb weitergearbeitet hat;
 - i. der Vollzug einer gestützt auf die Artikel 72–76 ZDG verhängten Freiheitsstrafe;
 - k. die Teilnahme an Untersuchungshandlungen im Zusammenhang mit Disziplinar- und Haftpflichtfällen, die ausserhalb eines Zivildiensteinsatzes stattfinden;
 - l. Arztbesuche, zu denen das ZIVI ausserhalb eines Zivildiensteinsatzes aufbietet;
-- m.[^175] Termine aufgrund von Präventivmassnahmen nach Artikel 76*b* Absatz 1 Buchstabe b;
-- n.[^176] der Einführungstag.
+- m.[^174] Termine aufgrund von Präventivmassnahmen nach Artikel 76*b* Absatz 1 Buchstabe b;
+- n.[^175] der Einführungstag.
 
 <sup>2</sup> Wird die zivildienstleistende Person während eines Urlaubs infolge von Krankheit oder Unfall vorübergehend arbeitsunfähig, so rechnet das ZIVI die Tage der Arbeitsunfähigkeit im Rahmen der Abwesenheitstage nach Artikel 54 an die Erfüllung der Zivildienstleistungen an.
 
-###### Art. 56a[^177] Betriebsferien (Art. 24 ZDG)
+###### Art. 56a[^176] Betriebsferien (Art. 24 ZDG)
 
 Arbeitstage, die in die Betriebsferien des Einsatzbetriebes fallen, werden nicht an die Erfüllung der ordentlichen Zivildienstleistungen angerechnet, es sei denn, die zivildienstleistende Person beziehe ihre Ferientage.
 
@@ -1002,29 +1002,29 @@ Das ZIVI teilt der zivildienstleistenden Person und dem Einsatzbetrieb mit, welc
 
 ## 10. Abschnitt: …
 
-###### Art. 58[^178]
+###### Art. 58[^177]
 
 # 7. Kapitel: Stellung der zivildienstpflichtigen Person
 
 ## 1. Abschnitt: Allgemeine Rechte und Pflichten
 
-###### Art. 59 Beratung (Art. 26 Abs. 1 ZDG; Art. 13 ZUG)[^179]
+###### Art. 59 Beratung (Art. 26 Abs. 1 ZDG; Art. 13 ZUG)[^178]
 
-<sup>1</sup> Das ZIVI weist zivildienstpflichtige Personen, die Hilfe benötigen, bei Bedarf auf spezialisierte öffentliche oder private Stellen hin.[^180]
+<sup>1</sup> Das ZIVI weist zivildienstpflichtige Personen, die Hilfe benötigen, bei Bedarf auf spezialisierte öffentliche oder private Stellen hin.[^179]
 
 <sup>2</sup> Es berät auf Verlangen die zivildienstpflichtigen Personen in Rechtsfragen, die sich im Zusammenhang mit dem Vollzug des Zivildienstes stellen.
 
-<sup>3</sup> …[^181]
+<sup>3</sup> …[^180]
 
-<sup>4</sup> Für die soziale Beratung und Unterstützung einer zivildienstleistenden Person, die ihren Einsatz ausserhalb ihres Wohnsitzkantons erbringt, sind dann die Sozialhilfebehörden des Aufenthaltskantons zuständig, wenn die zivildienstleistende Person für einen Besuch bei der Sozialhilfebehörde voraussichtlich mehr als einen Arbeitstag vom Einsatzbetrieb abwesend wäre.[^182]
+<sup>4</sup> Für die soziale Beratung und Unterstützung einer zivildienstleistenden Person, die ihren Einsatz ausserhalb ihres Wohnsitzkantons erbringt, sind dann die Sozialhilfebehörden des Aufenthaltskantons zuständig, wenn die zivildienstleistende Person für einen Besuch bei der Sozialhilfebehörde voraussichtlich mehr als einen Arbeitstag vom Einsatzbetrieb abwesend wäre.[^181]
 
-###### Art. 59a[^183]
+###### Art. 59a[^182]
 
-###### Art. 60[^184]
+###### Art. 60[^183]
 
-###### Art. 60a[^185]
+###### Art. 60a[^184]
 
-###### Art. 61[^186] Politische und religiöse Propaganda (Art. 27 ZDG)
+###### Art. 61[^185] Politische und religiöse Propaganda (Art. 27 ZDG)
 
 Die zivildienstleistende Person enthält sich während der Arbeitszeit sowie in Lokalitäten des Einsatzbetriebes und in Gemeinschaftsunterkünften der politischen, religiösen und weltanschaulichen Propaganda.
 
@@ -1050,19 +1050,19 @@ Bei der Festlegung der Arbeits- und Ruhezeiten berücksichtigt der Einsatzbetrie
 
 <sup>2</sup> Überstunden verfallen entschädigungslos, wenn sie nicht am Ende des Einsatzes ausgeglichen sind.
 
-<sup>3</sup> Ein Einsatz darf nicht verlängert werden, damit Überstunden ausgeglichen werden können.[^187]
+<sup>3</sup> Ein Einsatz darf nicht verlängert werden, damit Überstunden ausgeglichen werden können.[^186]
 
 ###### Art. 65 Leistungen zugunsten der zivildienstleistenden Person im allgemeinen (Art. 29 ZDG)
 
-<sup>1</sup> Das WBF legt die Höhe der nach Artikel 29 ZDG geschuldeten Geldleistungen fest.[^188]
+<sup>1</sup> Das WBF legt die Höhe der nach Artikel 29 ZDG geschuldeten Geldleistungen fest.[^187]
 
-<sup>2</sup> Beansprucht die zivildienstleistende Person durch den Einsatzbetrieb angebotene Naturalleistungen nicht, so hat sie keinen Anspruch auf entsprechende Geldleistungen, es sei denn, die Annahme der Naturalleistungen könne ihr nicht zugemutet werden.[^189]
+<sup>2</sup> Beansprucht die zivildienstleistende Person durch den Einsatzbetrieb angebotene Naturalleistungen nicht, so hat sie keinen Anspruch auf entsprechende Geldleistungen, es sei denn, die Annahme der Naturalleistungen könne ihr nicht zugemutet werden.[^188]
 
-###### Art. 66[^190] Unterkunft (Art. 29 Abs. 1 Bst. d und 2 ZDG)
+###### Art. 66[^189] Unterkunft (Art. 29 Abs. 1 Bst. d und 2 ZDG)
 
 Ist der Einsatzbetrieb nicht in der Lage, der zivildienstleistenden Person eine Unterkunft zur Verfügung zu stellen, so kommt er für die nachgewiesenen effektiven Kosten für eine von ihm vorgeschlagene, zumutbare externe Unterkunft auf.
 
-###### Art. 67[^191] Wegkostenentschädigung (Art. 29 Abs. 1 Bst. e und 2 ZDG)
+###### Art. 67[^190] Wegkostenentschädigung (Art. 29 Abs. 1 Bst. e und 2 ZDG)
 
 <sup>1</sup> Der Einsatzbetrieb entschädigt die zivildienstleistende Person für die nachgewiesenen effektiven Kosten für den täglichen Arbeitsweg. Die Entschädigung richtet sich nach den Kosten für die Benützung der öffentlichen Verkehrsmittel auf Basis der günstigsten Variante.
 
@@ -1078,27 +1078,27 @@ Ist der Einsatzbetrieb nicht in der Lage, der zivildienstleistenden Person eine 
 
 Der Einsatzbetrieb übernimmt bei Einsätzen im Ausland diejenigen Kosten, die bei der Aufgabenerfüllung notwendigerweise anfallen und die er seinen eigenen Arbeitnehmerinnen und Arbeitnehmern im Ausland üblicherweise auch erstattet. Das ZIVI regelt die Einzelheiten.
 
-###### Art. 69 Ausschluss weiterer Leistungen[^192] (Art. 29 ZDG)
+###### Art. 69 Ausschluss weiterer Leistungen[^191] (Art. 29 ZDG)
 
-<sup>1</sup> Absprachen zwischen dem Einsatzbetrieb und der zivildienstleistenden Person, welche eine Ausdehnung oder eine Reduktion der Leistungen nach Artikel 29 ZDG beinhalten, sind nichtig.[^193]
+<sup>1</sup> Absprachen zwischen dem Einsatzbetrieb und der zivildienstleistenden Person, welche eine Ausdehnung oder eine Reduktion der Leistungen nach Artikel 29 ZDG beinhalten, sind nichtig.[^192]
 
-<sup>2</sup> Der Einsatzbetrieb darf über Artikel 29 ZDG hinaus weder der zivildienstleistenden Person noch ihr nahe stehenden Personen geldwerte Leistungen erbringen, es sei denn, es handle sich um Geldleistungen anstelle von nicht beanspruchten Naturalleistungen (Art. 65 Abs. 2).[^194]
+<sup>2</sup> Der Einsatzbetrieb darf über Artikel 29 ZDG hinaus weder der zivildienstleistenden Person noch ihr nahe stehenden Personen geldwerte Leistungen erbringen, es sei denn, es handle sich um Geldleistungen anstelle von nicht beanspruchten Naturalleistungen (Art. 65 Abs. 2).[^193]
 
-<sup>3</sup> Die zivildienstleistende Person erstattet Leistungen, welche unter Missachtung von Absatz 2 erbracht wurden, nach Massgabe von Artikel 64 des Obligationenrechts[^195] an den Einsatzbetrieb zurück.
+<sup>3</sup> Die zivildienstleistende Person erstattet Leistungen, welche unter Missachtung von Absatz 2 erbracht wurden, nach Massgabe von Artikel 64 des Obligationenrechts[^194] an den Einsatzbetrieb zurück.
 
-<sup>4</sup> Geldleistungen, welche die zivildienstleistende Person als Spende oder dergleichen während der Dauer eines Einsatzes an den Einsatzbetrieb geleistet hat, sind vollumfänglich zurückzuerstatten. Zahlungsversprechen für Spenden oder dergleichen, welche die zivildienstleistende Person im Rahmen der Planung ihrer Einsätze oder während der Dauer eines Einsatzes an den Einsatzbetrieb geleistet hat, sind nichtig.[^196]
+<sup>4</sup> Geldleistungen, welche die zivildienstleistende Person als Spende oder dergleichen während der Dauer eines Einsatzes an den Einsatzbetrieb geleistet hat, sind vollumfänglich zurückzuerstatten. Zahlungsversprechen für Spenden oder dergleichen, welche die zivildienstleistende Person im Rahmen der Planung ihrer Einsätze oder während der Dauer eines Einsatzes an den Einsatzbetrieb geleistet hat, sind nichtig.[^195]
 
-###### Art. 70 Urlaub <br>a. Verfahren (Art. 30 ZDG)[^197]
+###### Art. 70 Urlaub <br>a. Verfahren (Art. 30 ZDG)[^196]
 
 <sup>1</sup> Urlaub wird auf Gesuch der zivildienstleistenden Person hin durch den Einsatzbetrieb gewährt oder durch das ZIVI im Aufgebot bewilligt.
 
 <sup>2</sup> Die zivildienstleistende Person stellt das Urlaubsgesuch schriftlich und legt allfällige Beweismittel bei.
 
-<sup>3</sup> …[^198]
+<sup>3</sup> …[^197]
 
-<sup>4</sup> Sie darf einen bewilligten Urlaub nicht antreten oder weiterführen, wenn der Urlaubsgrund wegfällt.[^199]
+<sup>4</sup> Sie darf einen bewilligten Urlaub nicht antreten oder weiterführen, wenn der Urlaubsgrund wegfällt.[^198]
 
-<sup>5</sup> Der Einsatzbetrieb legt der Diensttagemeldung an das ZIVI das bewilligte Urlaubsgesuch bei.[^200]
+<sup>5</sup> Der Einsatzbetrieb legt der Diensttagemeldung an das ZIVI das bewilligte Urlaubsgesuch bei.[^199]
 
 ###### Art. 71 b. Richtlinien zum Entscheid (Art. 30 ZDG)
 
@@ -1109,13 +1109,13 @@ Der Einsatzbetrieb gewährt der zivildienstleistenden Person in folgenden Fälle
 - a. bei Tod oder schwerer Erkrankung eines nahen Angehörigen;
 - b. wenn sie heiratet;
 - c. bei der Geburt eines eigenen Kindes;
-- d.[^201] für das Ablegen von Prüfungen der beruflichen Ausbildung, die nicht verschoben werden können.
+- d.[^200] für das Ablegen von Prüfungen der beruflichen Ausbildung, die nicht verschoben werden können.
 
 <sup>2</sup>
 
 Er gewährt ferner Urlaub von längstens einem Tag Dauer für:
 
-- a.[^202] …
+- a.[^201] …
 - b. das Einschreiben und die Einführung an einer Lehranstalt, sofern die persönliche Anwesenheit der zivildienstleistenden Person dort zwingend erforderlich ist;
 - c. die Teilnahme an Sitzungen von Behörden, wenn die zivildienstleistende Person ein entsprechendes Mandat innehat.
 
@@ -1124,35 +1124,35 @@ Er gewährt ferner Urlaub von längstens einem Tag Dauer für:
 Er kann, wenn es die Verhältnisse seines Betriebs gestatten, in folgenden Fällen Urlaub von längstens einem Tag Dauer gewähren:
 
 - a. für dringliche Verrichtungen, welche die zivildienstleistende Person nicht in die Freizeit verlegen und nicht während der Gleitzeit erledigen kann;
-- b.[^203] zu anderen wichtigen Zwecken, wenn die Ablehnung des Gesuchs für die zivildienstleistende Person oder ihren Arbeitgeber unzumutbar wäre.
+- b.[^202] zu anderen wichtigen Zwecken, wenn die Ablehnung des Gesuchs für die zivildienstleistende Person oder ihren Arbeitgeber unzumutbar wäre.
 
-<sup>4</sup> Will der Einsatzbetrieb einen längeren Urlaub bewilligen, so beantragt er die entsprechende Befugnis beim ZIVI.[^204]
+<sup>4</sup> Will der Einsatzbetrieb einen längeren Urlaub bewilligen, so beantragt er die entsprechende Befugnis beim ZIVI.[^203]
 
 <sup>5</sup> Für die berufliche Aus- oder Weiterbildung kann der Einsatzbetrieb der zivildienstleistenden Person, sofern es die Verhältnisse des Betriebs erlauben, Urlaub unter der Bedingung gewähren, dass sie Abwesenheiten nachholt, die zwei Wochenstunden übersteigen. Für eine regelmässige Aus- oder Weiterbildung muss er jedoch die Stellungnahme des ZIVI einholen.
 
-###### Art. 72 Ferientage (Art. 24 ZDG)[^205]
+###### Art. 72 Ferientage (Art. 24 ZDG)[^204]
 
-<sup>1</sup> In einem ununterbrochenen Einsatz von mindestens 180 Tagen hat die zivildienstleistende Person für die ersten 180 Tage Anspruch auf acht Ferientage, für jeweils 30 weitere Einsatztage auf zwei Ferientage.[^206]
+<sup>1</sup> In einem ununterbrochenen Einsatz von mindestens 180 Tagen hat die zivildienstleistende Person für die ersten 180 Tage Anspruch auf acht Ferientage, für jeweils 30 weitere Einsatztage auf zwei Ferientage.[^205]
 
-<sup>2</sup> …[^207]
+<sup>2</sup> …[^206]
 
 <sup>3</sup> Nicht bezogene Ferientage verfallen entschädigungslos.
 
-<sup>4</sup> Findet ein ununterbrochener Einsatz in mehreren Einsatzbetrieben statt, so bezieht die zivildienstleistende Person die Ferientage anteilsmässig beim jeweiligen Einsatzbetrieb.[^208]
+<sup>4</sup> Findet ein ununterbrochener Einsatz in mehreren Einsatzbetrieben statt, so bezieht die zivildienstleistende Person die Ferientage anteilsmässig beim jeweiligen Einsatzbetrieb.[^207]
 
-<sup>5</sup> Will eine zivildienstpflichtige Person einen Einsatz von weniger als 180 Tagen Dauer so verlängern, dass sie Anspruch auf den Bezug von Ferientagen erhält, und will sie zugleich den Einsatzbetrieb wechseln, so heisst das ZIVI die Verlängerung nur gut, wenn die Einsatzbetriebe sich über den Bezug der Ferientage einigen.[^209]
+<sup>5</sup> Will eine zivildienstpflichtige Person einen Einsatz von weniger als 180 Tagen Dauer so verlängern, dass sie Anspruch auf den Bezug von Ferientagen erhält, und will sie zugleich den Einsatzbetrieb wechseln, so heisst das ZIVI die Verlängerung nur gut, wenn die Einsatzbetriebe sich über den Bezug der Ferientage einigen.[^208]
 
 ###### Art. 73 Betriebsferien (Art. 79 ZDG)
 
 <sup>1</sup> Die zivildienstleistende Person bezieht ihre Ferientage wenn möglich während den Betriebsferien des Einsatzbetriebes.
 
-<sup>2</sup> und <sup>3</sup> …[^210]
+<sup>2</sup> und <sup>3</sup> …[^209]
 
-###### Art. 74[^211]
+###### Art. 74[^210]
 
 ## 3. Abschnitt: Pflichten gegenüber Behörden und Einsatzbetrieb
 
-###### Art. 75[^212] Meldepflicht <br>a. Kontrolldaten (Art. 32 ZDG)
+###### Art. 75[^211] Meldepflicht <br>a. Kontrolldaten (Art. 32 ZDG)
 
 <sup>1</sup>
 
@@ -1161,17 +1161,17 @@ Die zivildienstpflichtige Person meldet dem ZIVI unverzüglich insbesondere:
 - a. die Änderung der Adressen des Wohnsitzes und des Aufenthaltsortes;
 - b. die Änderung der Personalien;
 - c. den Beruf und dessen Änderung;
-- d.[^213] …
+- d.[^212] …
 
-<sup>2</sup> …[^214]
+<sup>2</sup> …[^213]
 
 <sup>3</sup> Zivildienstpflichtige Personen, die während mehr als sechs Monaten an den gemeldeten Adressen nicht erreichbar sind, bezeichnen dem ZIVI eine Zustelladresse in der Schweiz.
 
 <sup>4</sup> Das ZIVI kann die erforderlichen Massnahmen ergreifen, um den Wohnsitz und den Aufenthaltsort einer zivildienstpflichtigen Person ausfindig zu machen.
 
-<sup>5</sup> Es leitet die Änderung der Personalien dem Kommando Ausbildung weiter.[^215]
+<sup>5</sup> Es leitet die Änderung der Personalien dem Kommando Ausbildung weiter.[^214]
 
-<sup>6</sup> Die Absätze 1 Buchstaben a und b, 3 und 4 gelten sinngemäss für Personen, die nach Artikel 12 ZDG aus dem Zivildienst ausgeschlossen worden sind, bis zum Ende des Jahres, in dem sie aus der Zivildienstpflicht entlassen werden.[^216]
+<sup>6</sup> Die Absätze 1 Buchstaben a und b, 3 und 4 gelten sinngemäss für Personen, die nach Artikel 12 ZDG aus dem Zivildienst ausgeschlossen worden sind, bis zum Ende des Jahres, in dem sie aus der Zivildienstpflicht entlassen werden.[^215]
 
 ###### Art. 76 b. Arbeitsunfähigkeit (Art. 32 ZDG)
 
@@ -1179,17 +1179,17 @@ Die zivildienstpflichtige Person meldet dem ZIVI unverzüglich insbesondere:
 
 <sup>2</sup> Die zivildienstleistende Person teilt dem Einsatzbetrieb jede Beeinträchtigung ihrer Arbeitsfähigkeit infolge von Krankheit oder Unfall unverzüglich mit.
 
-<sup>3</sup> Sie besorgt sich ein Arztzeugnis und legt dieses innert drei Tagen dem Einsatzbetrieb vor. In der Arztwahl ist sie frei. Dauert der Einsatz länger als einen Tag, so muss sie ein Arztzeugnis nur vorlegen, wenn die Beeinträchtigung länger als einen Tag dauert.[^217]
+<sup>3</sup> Sie besorgt sich ein Arztzeugnis und legt dieses innert drei Tagen dem Einsatzbetrieb vor. In der Arztwahl ist sie frei. Dauert der Einsatz länger als einen Tag, so muss sie ein Arztzeugnis nur vorlegen, wenn die Beeinträchtigung länger als einen Tag dauert.[^216]
 
-<sup>4</sup> Der Einsatzbetrieb meldet dem ZIVI sofort, wenn die voraussichtliche Dauer der Arbeitsunfähigkeit fünf Tage überschreitet.[^218]
+<sup>4</sup> Der Einsatzbetrieb meldet dem ZIVI sofort, wenn die voraussichtliche Dauer der Arbeitsunfähigkeit fünf Tage überschreitet.[^217]
 
 <sup>5</sup> Er legt das Arztzeugnis der nächsten Diensttagemeldung an das ZIVI bei.
 
-###### Art. 76a[^219] c. Beeinträchtigung des Gesundheitszustandes (Art. 32 ZDG)
+###### Art. 76a[^218] c. Beeinträchtigung des Gesundheitszustandes (Art. 32 ZDG)
 
 Die zivildienstleistende Person meldet dem ZIVI zu Beginn jedes Einsatzes Beeinträchtigungen ihres Gesundheitszustandes sowie ihrer Arbeitsfähigkeit. Sie legt der Meldung ein Arztzeugnis bei.
 
-###### Art. 76b[^220] Medizinische Massnahmen vor Auslandeinsätzen (Art. 7 Abs. 4 Bst. a ZDG)
+###### Art. 76b[^219] Medizinische Massnahmen vor Auslandeinsätzen (Art. 7 Abs. 4 Bst. a ZDG)
 
 <sup>1</sup>
 
@@ -1202,19 +1202,19 @@ Die zivildienstpflichtige Person, die im «Tätigkeitsbereich Entwicklungszusamm
 
 <sup>3</sup> Das ZIVI kann die Massnahmen nach Absatz 1 auch gegenüber zivildienstpflichtigen Personen anordnen, die in einem anderen Tätigkeitsbereich einen Auslandeinsatz leisten wollen.
 
-###### Art. 77[^221] Auskunftspflicht (Art. 32 ZDG)
+###### Art. 77[^220] Auskunftspflicht (Art. 32 ZDG)
 
 Die zivildienstpflichtige Person wirkt bei statistischen Erhebungen des ZIVI sowie bei Massnahmen zur Erfolgskontrolle mit. Für gesuchstellende Personen gilt die Mitwirkungspflicht im Rahmen des Einführungstags.
 
-## 4. Abschnitt:[^222] Einführung und Ausbildung
+## 4. Abschnitt:[^221] Einführung und Ausbildung
 
-###### Art. 77a[^223]
+###### Art. 77a[^222]
 
-###### Art. 78 Einführung durch den Einsatzbetrieb (Art. 48 Abs. 2 ZDG)[^224]
+###### Art. 78 Einführung durch den Einsatzbetrieb (Art. 48 Abs. 2 ZDG)[^223]
 
 Der Einsatzbetrieb vermittelt auf der Basis eines Einführungsprogrammes die praktischen Grundkenntnisse und Fähigkeiten, die erforderlich sind, damit die zivildienstleistende Person die im Aufgebot vorgesehenen Tätigkeiten korrekt und wirtschaftlich verrichten kann und keinen Schaden verursacht.
 
-###### Art. 79 Einführungskosten des Einsatzbetriebs (Art. 37 Abs. 2 und 48 Abs. 2 ZDG)[^225]
+###### Art. 79 Einführungskosten des Einsatzbetriebs (Art. 37 Abs. 2 und 48 Abs. 2 ZDG)[^224]
 
 <sup>1</sup> Der Einsatzbetrieb trägt in der Regel die Kosten der erforderlichen Einführung der bei ihm ihren Zivildienst leistenden Personen selbst.
 
@@ -1224,7 +1224,7 @@ Der Einsatzbetrieb vermittelt auf der Basis eines Einführungsprogrammes die pra
 
 <sup>4</sup> Das ZIVI kann mit der Kostengutsprache Auflagen und Bedingungen verfügen.
 
-###### Art. 80[^226] Ausbildungskurse des ZIVI (Art. 36 Abs. 2 Bst. a und 3 sowie 37 Abs. 1 ZDG)
+###### Art. 80[^225] Ausbildungskurse des ZIVI (Art. 36 Abs. 2 Bst. a und 3 sowie 37 Abs. 1 ZDG)
 
 <sup>1</sup>
 
@@ -1256,7 +1256,7 @@ Es kann weitere Ausbildungskurse organisieren:
 
 <sup>6</sup> Der Bund bezahlt bis zu 3000 Franken pro Kursteilnehmerin oder Kursteilnehmer und Kurs.
 
-###### Art. 81[^227] Kursbesuch (Art. 36 Abs. 1 und 2 Bst. a und e ZDG)
+###### Art. 81[^226] Kursbesuch (Art. 36 Abs. 1 und 2 Bst. a und e ZDG)
 
 <sup>1</sup> Wer Zivildienst leistet, besucht die in den Pflichtenheften eingetragenen Ausbildungskurse, sofern die Voraussetzungen nach Artikel 81*a* erfüllt sind.
 
@@ -1269,7 +1269,7 @@ Das ZIVI kann die zivildienstpflichtige Person vom Ausbildungskurs dispensieren:
 
 <sup>3</sup> Wer einen Ausbildungskurs besucht hat, muss diesen im Rahmen weiterer Einsätze nicht erneut besuchen.
 
-###### Art. 81a[^228] Zeitpunkt und Dauer der Ausbildungskurse und der anschliessenden Einsätze (Art. 36 Abs. 1 und 2 Bst. a–d ZDG)
+###### Art. 81a[^227] Zeitpunkt und Dauer der Ausbildungskurse und der anschliessenden Einsätze (Art. 36 Abs. 1 und 2 Bst. a–d ZDG)
 
 <sup>1</sup>
 
@@ -1293,9 +1293,9 @@ Wer einen Einsatz von mindestens 54 Tagen Dauer in der Pflege oder Betreuung lei
 Das ZIVI kann den Besuch des Lehrgangs «Pflegehelferin, Pflegehelfer» des Schweizerischen Roten Kreuzes bewilligen:
 
 - a. wenn der Einsatzbetrieb dies ausdrücklich wünscht und der Einsatz mindestens 180 Tage dauert;
-- b.[^229] im Hinblick auf Einsätze zur Bewältigung von Katastrophen oder Notlagen oder zur Regeneration.
+- b.[^228] im Hinblick auf Einsätze zur Bewältigung von Katastrophen oder Notlagen oder zur Regeneration.
 
-###### Art. 82[^230] Konzeptkosten (Art. 37 Abs. 2 Bst. a ZDG)
+###### Art. 82[^229] Konzeptkosten (Art. 37 Abs. 2 Bst. a ZDG)
 
 <sup>1</sup> Erklärt das ZIVI das Kurskonzept eines Einsatzbetriebs oder eines Dritten für andere als die vom ZIVI angebotenen Ausbildungskurse als massgeblich, so kann der Bund bis zu 75 Prozent der Kosten derjenigen Konzeptarbeiten vergüten, die ohne Auftrag des ZIVI geleistet wurden.
 
@@ -1305,23 +1305,23 @@ Das ZIVI kann den Besuch des Lehrgangs «Pflegehelferin, Pflegehelfer» des Schw
 
 ###### Art. 83 Reisen ohne Kostenfolge für die zivildienstpflichtige Person (Art. 39 ZDG)
 
-<sup>1</sup> Anlässlich des Einrückens und der Entlassung reist die zivildienstpflichtige Person kostenlos mit den öffentlichen Verkehrsmitteln von ihrem Wohnsitz oder Aufenthaltsort an den Einsatzort und zurück.[^231]
+<sup>1</sup> Anlässlich des Einrückens und der Entlassung reist die zivildienstpflichtige Person kostenlos mit den öffentlichen Verkehrsmitteln von ihrem Wohnsitz oder Aufenthaltsort an den Einsatzort und zurück.[^230]
 
-<sup>2</sup> …[^232]
+<sup>2</sup> …[^231]
 
-<sup>3</sup> Die zivildienstleistende Person, die während ihres Einsatzes nicht ihre Privatunterkunft benützt, hat zudem Anspruch auf eine wöchentliche kostenlose Reise mit den öffentlichen Verkehrsmitteln vom Einsatzort an ihren Wohnsitz oder Aufenthaltsort und zurück.[^233]
+<sup>3</sup> Die zivildienstleistende Person, die während ihres Einsatzes nicht ihre Privatunterkunft benützt, hat zudem Anspruch auf eine wöchentliche kostenlose Reise mit den öffentlichen Verkehrsmitteln vom Einsatzort an ihren Wohnsitz oder Aufenthaltsort und zurück.[^232]
 
-<sup>4</sup> Das ZIVI legt die Anzahl der Reisen nach Absatz 3 im Verhältnis zur Einsatzdauer fest.[^234]
+<sup>4</sup> Das ZIVI legt die Anzahl der Reisen nach Absatz 3 im Verhältnis zur Einsatzdauer fest.[^233]
 
-<sup>5</sup> Die zivildienstleistende Person erhält auf Gesuch hin die erforderlichen Fahrausweise.[^235]
+<sup>5</sup> Die zivildienstleistende Person erhält auf Gesuch hin die erforderlichen Fahrausweise.[^234]
 
-###### Art. 84[^236] Meldung und Abrechnung (Art. 39 ZDG)
+###### Art. 84[^235] Meldung und Abrechnung (Art. 39 ZDG)
 
 <sup>1</sup> Das ZIVI erhebt bei den zivildienstleistenden Personen periodisch, welche Reisen nach Artikel 83 sie unternommen haben.
 
 <sup>2</sup> Der Bund erstattet den Unternehmungen des öffentlichen Verkehrs die Kosten dieser Reisen. Es gilt ein ermässigter Fahrpreis.
 
-###### Art. 85[^237] Reisen zum ermässigten Fahrpreis (Art. 39 ZDG)
+###### Art. 85[^236] Reisen zum ermässigten Fahrpreis (Art. 39 ZDG)
 
 Die zivildienstleistende Person reist mit ihrem Zivildienstausweis während ihres Einsatzes mit den öffentlichen Verkehrsmitteln zu einem ermässigten Fahrpreis.
 
@@ -1329,11 +1329,11 @@ Die zivildienstleistende Person reist mit ihrem Zivildienstausweis während ihre
 
 <sup>1</sup> Die zivildienstpflichtige Person zahlt die Kosten des Gepäcktransports anlässlich des Einrückens und der Entlassung selbst.
 
-<sup>2</sup> Das ZIVI zahlt der zivildienstpflichtigen Person gegen Vorlage der Quittungen die Kosten der Gepäcktransporte mit den Unternehmungen des öffentlichen Verkehrs, sofern die Transporte notwendig waren. Sie übernimmt keine Umzugskosten.[^238]
+<sup>2</sup> Das ZIVI zahlt der zivildienstpflichtigen Person gegen Vorlage der Quittungen die Kosten der Gepäcktransporte mit den Unternehmungen des öffentlichen Verkehrs, sofern die Transporte notwendig waren. Sie übernimmt keine Umzugskosten.[^237]
 
-## 6. Abschnitt:[^239] Ausrüstung zur Kennzeichnung
+## 6. Abschnitt:[^238] Ausrüstung zur Kennzeichnung
 
-###### Art. 86a[^240] Kennzeichnung der zivildienstleistenden Personen (Art. 40a ZDG)
+###### Art. 86a[^239] Kennzeichnung der zivildienstleistenden Personen (Art. 40a ZDG)
 
 <sup>1</sup> Das ZIVI legt fest, welche Ausrüstungsgegenstände der zivildienstleistenden Person zu ihrer Kennzeichnung unentgeltlich als Eigentum abgegeben werden können.
 
@@ -1349,9 +1349,9 @@ Die zivildienstleistende Person reist mit ihrem Zivildienstausweis während ihre
 
 <sup>2</sup> Das ZIVI sorgt dafür, dass Gruppeneinsätze als Zivildiensteinsätze gekennzeichnet werden können.
 
-# 8. Kapitel:[^241] Verfahren der Anerkennung als Einsatzbetrieb
+# 8. Kapitel:[^240] Verfahren der Anerkennung als Einsatzbetrieb
 
-###### Art. 87[^242] Gesuch (Art. 41 Abs. 1 und 43 Abs. 1 ZDG)
+###### Art. 87[^241] Gesuch (Art. 41 Abs. 1 und 43 Abs. 1 ZDG)
 
 <sup>1</sup> Die gesuchstellende Institution weist im Gesuch nach, dass sie die Anforderungen nach den Artikeln 2–6 ZDG erfüllt.
 
@@ -1401,7 +1401,7 @@ Die gesuchstellende Institution legt dar:
 
 ###### Art. 87a Elektronisch eingereichtes Gesuch (Art. 41 Abs. 1 ZDG)
 
-<sup>1</sup> Die gesuchstellende Institution kann ihr Gesuch um Anerkennung als Einsatzbetrieb auf elektronischem Weg einreichen. Sie bestätigt die Einreichung mit einer im Original nachgereichten, von Hand unterzeichneten Erklärung nach Artikel 87 Absatz 10. [^243]
+<sup>1</sup> Die gesuchstellende Institution kann ihr Gesuch um Anerkennung als Einsatzbetrieb auf elektronischem Weg einreichen. Sie bestätigt die Einreichung mit einer im Original nachgereichten, von Hand unterzeichneten Erklärung nach Artikel 87 Absatz 10. [^242]
 
 <sup>2</sup> Anträge auf Anpassung der Anerkennung benötigen keine Bestätigung nach Absatz 1.
 
@@ -1419,15 +1419,15 @@ Die gesuchstellende Institution legt dar:
 
 Der Anerkennungsentscheid enthält insbesondere:
 
-- a.[^244] Pflichtenhefte mit Anforderungsprofilen;
+- a.[^243] Pflichtenhefte mit Anforderungsprofilen;
 - b. die Zahl der bewilligten Arbeitsplätze pro Pflichtenheft;
 - c. die Höchstzahl der gleichzeitig im Einsatzbetrieb tätigen zivildienstleistenden Personen (Art. 9);
 - d. eine Aussage zur Abgabepflicht und zu deren Umfang;
 - e. die Bezeichnung der gegenüber der zivildienstleistenden Person weisungsberechtigten Stelle.
 
-<sup>2</sup> Das ZIVI befristet den Anerkennungsentscheid, wenn es sich um einen Einsatz zur Bewältigung einer Katastrophe oder Notlage oder um einen Einsatz zur Regeneration handelt.[^245]
+<sup>2</sup> Das ZIVI befristet den Anerkennungsentscheid, wenn es sich um einen Einsatz zur Bewältigung einer Katastrophe oder Notlage oder um einen Einsatz zur Regeneration handelt.[^244]
 
-<sup>2bis</sup> Es befristet den Anerkennungsentscheid zudem, wenn es sich um einen Einsatz zur Vorbeugung einer Katastrophe oder Notlage handelt, sofern sich die vorgesehenen Massnahmen auf ein sich unmittelbar abzeichnendes Ereignis beziehen.[^246]
+<sup>2bis</sup> Es befristet den Anerkennungsentscheid zudem, wenn es sich um einen Einsatz zur Vorbeugung einer Katastrophe oder Notlage handelt, sofern sich die vorgesehenen Massnahmen auf ein sich unmittelbar abzeichnendes Ereignis beziehen.[^245]
 
 <sup>3</sup> Es kann im Anerkennungsentscheid dem Einsatzbetrieb eine Beteiligung des Bundes an den Einführungskosten (Art. 37 ZDG) sowie Finanzhilfen (Art. 47 ZDG) in Aussicht stellen.
 
@@ -1439,13 +1439,13 @@ Der Anerkennungsentscheid enthält insbesondere:
 
 <sup>2</sup> Sie kann im gegenseitigen Einvernehmen angepasst und aufgehoben werden.
 
-###### Art. 91 Überprüfung des Anerkennungsentscheids (Art. 42 ZDG)[^247]
+###### Art. 91 Überprüfung des Anerkennungsentscheids (Art. 42 ZDG)[^246]
 
 <sup>1</sup> Das ZIVI kann jederzeit überprüfen, ob der Anerkennungsentscheid den gesetzlichen Anforderungen entspricht.
 
 <sup>2</sup> Es kann vom Einsatzbetrieb Unterlagen und Auskünfte verlangen.
 
-###### Art. 92 Anpassung und Widerruf des Anerkennungsentscheides (Art. 23 Abs. 1 und 42 ZDG)[^248]
+###### Art. 92 Anpassung und Widerruf des Anerkennungsentscheides (Art. 23 Abs. 1 und 42 ZDG)[^247]
 
 <sup>1</sup> Das ZIVI kann den Anerkennungsentscheid anpassen, wenn der Einsatzbetrieb einen entsprechenden Antrag stellt, die Ergebnisse einer Inspektion dies erfordern oder ein Pflichtenheft keinem Bedarf mehr entspricht.
 
@@ -1457,45 +1457,45 @@ Der Anerkennungsentscheid enthält insbesondere:
 
 Es widerruft den Anerkennungsentscheid, wenn der Einsatzbetrieb:
 
-- a.[^249] eine Anerkennungsvoraussetzung nach den Artikeln 2–6 und allenfalls 42 Absatz 2<sup>bis</sup> ZDG nicht mehr erfüllt;
+- a.[^248] eine Anerkennungsvoraussetzung nach den Artikeln 2–6 und allenfalls 42 Absatz 2<sup>bis</sup> ZDG nicht mehr erfüllt;
 - b. wiederholt einzelne Pflichten verletzt, die ihm das Gesetz, darauf gestützte Verordnungen oder die Anerkennungsverfügung auferlegen; oder
-- c. aus anderen Gründen keine Gewähr für einen ordentlichen Vollzug des Zivildienstes mehr bietet.[^250]
+- c. aus anderen Gründen keine Gewähr für einen ordentlichen Vollzug des Zivildienstes mehr bietet.[^249]
 
-<sup>4bis</sup> Wenn das ZIVI Kenntnis von Umständen bekommt, welche den Widerruf der Anerkennung zur Folge haben können, kann es bereits verfügte Aufgebote zu Einsätzen widerrufen, die noch nicht angetreten wurden.[^251]
+<sup>4bis</sup> Wenn das ZIVI Kenntnis von Umständen bekommt, welche den Widerruf der Anerkennung zur Folge haben können, kann es bereits verfügte Aufgebote zu Einsätzen widerrufen, die noch nicht angetreten wurden.[^250]
 
-<sup>4ter</sup> Das ZIVI vermittelt der von einem Widerruf des Aufgebots betroffenen zivildienstpflichtigen Person sofort einen neuen Einsatz.[^252]
+<sup>4ter</sup> Das ZIVI vermittelt der von einem Widerruf des Aufgebots betroffenen zivildienstpflichtigen Person sofort einen neuen Einsatz.[^251]
 
 <sup>5</sup> Der Widerruf wird auf einen Zeitpunkt hin verfügt, in dem alle laufenden Einsätze beendet sind.
 
 <sup>6</sup> Das ZIVI kann bei der zuständigen kantonalen Arbeitsmarktbehörde und bei weiteren spezialisierten Institutionen Informationen einholen.
 
-<sup>7</sup> Eine Institution, deren Anerkennungsentscheid gestützt auf Absatz 4 Buchstaben b oder c widerrufen worden ist, kann frühestens fünf Jahre nach Eintritt der Rechtskraft des Widerrufsentscheids ein neues Gesuch um Anerkennung als Einsatzbetrieb stellen.[^253]
+<sup>7</sup> Eine Institution, deren Anerkennungsentscheid gestützt auf Absatz 4 Buchstaben b oder c widerrufen worden ist, kann frühestens fünf Jahre nach Eintritt der Rechtskraft des Widerrufsentscheids ein neues Gesuch um Anerkennung als Einsatzbetrieb stellen.[^252]
 
 # 9. Kapitel: Stellung des Einsatzbetriebes
 
 ## 1. Abschnitt: Verhältnis zu den Behörden
 
-###### Art. 93[^254] Inspektionen; Kontakte (Art. 44 ZDG)[^255]
+###### Art. 93[^253] Inspektionen; Kontakte (Art. 44 ZDG)[^254]
 
-<sup>1</sup> Das ZIVI führt Inspektionen im Einsatzbetrieb durch und kann fachkundige Dritte damit beauftragen.[^256]
+<sup>1</sup> Das ZIVI führt Inspektionen im Einsatzbetrieb durch und kann fachkundige Dritte damit beauftragen.[^255]
 
 <sup>2</sup> Es teilt die Ergebnisse den Beteiligten nach Massgabe ihrer Betroffenheit mit.
 
-<sup>3</sup> Es unterhält regelmässige Kontakte mit dem Einsatzbetrieb.[^257]
+<sup>3</sup> Es unterhält regelmässige Kontakte mit dem Einsatzbetrieb.[^256]
 
 ###### Art. 94 Auskunftspflicht; Diensttagemeldung (Art. 45 ZDG)
 
 <sup>1</sup> Der Einsatzbetrieb erteilt dem ZIVI auf Verlangen alle erforderlichen Auskünfte, die im Zusammenhang mit der Zivildienstleistung stehen, und legt ihm die notwendigen Unterlagen vor. Er meldet ihm unverzüglich wichtige besondere Vorkommnisse.
 
-<sup>2</sup> Er stellt dem ZIVI innert fünf Tagen ab Ende der Abrechnungsperiode die Diensttagemeldung zu.[^258]
+<sup>2</sup> Er stellt dem ZIVI innert fünf Tagen ab Ende der Abrechnungsperiode die Diensttagemeldung zu.[^257]
 
-###### Art. 95[^259] Höhe der Abgaben des Einsatzbetriebes (Art. 46 Abs. 1 ZDG)
+###### Art. 95[^258] Höhe der Abgaben des Einsatzbetriebes (Art. 46 Abs. 1 ZDG)
 
 <sup>1</sup> Die Abgabe eines Einsatzbetriebes folgt dem progressiven Tarif nach Anhang 2*a*. Die Berechnung stützt sich auf denjenigen Tagesansatz nach Anhang 2*a*, der zu Beginn einer Meldeperiode gilt.
 
 <sup>2</sup> Während der ersten 26 Tage des Einsatzes schuldet der Einsatzbetrieb nur die halbe Abgabe.
 
-###### Art. 96[^260] Verzicht auf die Erhebung der Abgaben (Art. 46 Abs. 1<sup>bis</sup>, 2 und 3 ZDG)
+###### Art. 96[^259] Verzicht auf die Erhebung der Abgaben (Art. 46 Abs. 1<sup>bis</sup>, 2 und 3 ZDG)
 
 <sup>1</sup>
 
@@ -1508,7 +1508,7 @@ Das ZIVI kann auf die Erhebung der Abgaben ganz oder teilweise verzichten:
   wenn eine zivildienstleistende Person mit einer gesundheitlichen Beeinträchtigung aufgeboten wurde, sofern vorgängig:
   - 1. eine Vorsprache beim ZIVI stattgefunden hat, und
   - 2. das ZIVI nach Rücksprache mit dem betroffenen Einsatzbetrieb zum Schluss gekommen ist, dass die zivildienstleistende Person speziell betreut werden muss und dies mit einem aussergewöhnlich hohen Zusatzaufwand verbunden ist;
-- e.[^261] wenn es sich um einen Einsatz zur Vorbeugung oder Bewältigung einer Katastrophe oder einer Notlage oder zur Regeneration handelt.
+- e.[^260] wenn es sich um einen Einsatz zur Vorbeugung oder Bewältigung einer Katastrophe oder einer Notlage oder zur Regeneration handelt.
 
 <sup>2</sup>
 
@@ -1517,7 +1517,7 @@ Es erhebt jedoch die Abgaben:
 - a. bei Betriebsgemeinschaften, auch wenn diese sich aus landwirtschaftlichen Betrieben zusammensetzen, deren einzelne Einkommen 25 000 Franken im Jahr nicht übersteigen;
 - b. bei Gemeinschaftsweide- und Sömmerungsbetrieben, die aus mehreren privaten Selbstbewirtschafterinnen und Selbstbewirtschaftern bestehen.
 
-<sup>3</sup> Das ZIVI bemisst das Einkommen nach Absatz 1 Buchstabe b und Absatz 2 Buchstabe a wie folgt: steuerbares Einkommen nach dem Bundesgesetz vom 14. Dezember 1990[^262] über die direkte Bundessteuer, vermindert um 50 000 Franken für verheiratete Bewirtschafterinnen oder Bewirtschafter, plus ein Zuschlag von 500 Franken je 10 000 Franken steuerbares Vermögen gemäss letzter rechtskräftiger Veranlagung. Massgebend sind die Werte der letzten zwei Steuerjahre, die bis zum Zeitpunkt der Einreichung des Gesuchs um Anerkennung als Einsatzbetrieb rechtskräftig veranlagt wurden. Liegen diese mehr als vier Jahre zurück, so ist auf die provisorische Veranlagung abzustellen. Ist diese rechtskräftig geworden, so wird die Abgabepflicht überprüft.
+<sup>3</sup> Das ZIVI bemisst das Einkommen nach Absatz 1 Buchstabe b und Absatz 2 Buchstabe a wie folgt: steuerbares Einkommen nach dem Bundesgesetz vom 14. Dezember 1990[^261] über die direkte Bundessteuer, vermindert um 50 000 Franken für verheiratete Bewirtschafterinnen oder Bewirtschafter, plus ein Zuschlag von 500 Franken je 10 000 Franken steuerbares Vermögen gemäss letzter rechtskräftiger Veranlagung. Massgebend sind die Werte der letzten zwei Steuerjahre, die bis zum Zeitpunkt der Einreichung des Gesuchs um Anerkennung als Einsatzbetrieb rechtskräftig veranlagt wurden. Liegen diese mehr als vier Jahre zurück, so ist auf die provisorische Veranlagung abzustellen. Ist diese rechtskräftig geworden, so wird die Abgabepflicht überprüft.
 
 ###### Art. 97 Finanzhilfe zugunsten des Einsatzbetriebes (Art. 47 ZDG)
 
@@ -1526,29 +1526,29 @@ Es erhebt jedoch die Abgaben:
 Das ZIVI kann Finanzhilfen gewähren, wenn ein Einsatzbetrieb die Finanzierung eines Projekts trotz nachgewiesenen Sparanstrengungen nicht vollständig sicherstellen kann, die Durchführung des Projekts ohne Finanzhilfe scheitern würde und das ZIVI an der Durchführung ein besonderes Interesse hat. Finanzhilfen können nur gewährt werden zugunsten von:
 
 - a. Projekten, die praktische Arbeiten im Tätigkeitsbereich «Umwelt- und Naturschutz, Landschaftspflege und Wald» beinhalten;
-- b. Projekten im Tätigkeitsbereich «Kulturgütererhaltung».[^263]
+- b. Projekten im Tätigkeitsbereich «Kulturgütererhaltung».[^262]
 
 <sup>2</sup>
 
-Der Einsatzbetrieb stellt rechtzeitig vor Projektbeginn beim ZIVI ein Gesuch mit insbesondere folgenden Angaben:[^264]
+Der Einsatzbetrieb stellt rechtzeitig vor Projektbeginn beim ZIVI ein Gesuch mit insbesondere folgenden Angaben:[^263]
 
 - a. einen vollständigen Projektbeschrieb;
 - b. ein Budget;
 - c. den Nachweis, dass alle zumutbaren Massnahmen zur Kostensenkung ergriffen wurden;
-- d.[^265] den Nachweis, dass alle anderen Finanzierungsquellen abgeklärt und ausgeschöpft sind;
-- e.[^266] einen vollständigen Finanzierungsplan, der auch Auskunft über den noch ungedeckten Finanzbedarf gibt.
+- d.[^264] den Nachweis, dass alle anderen Finanzierungsquellen abgeklärt und ausgeschöpft sind;
+- e.[^265] einen vollständigen Finanzierungsplan, der auch Auskunft über den noch ungedeckten Finanzbedarf gibt.
 
 <sup>3</sup> Das ZIVI unterbreitet das Gesuch der zuständigen Fachstelle des Bundes oder des betroffenen Kantons zur Begutachtung. Diese beurteilt zuhanden des ZIVI die Notwendigkeit, die Zweckmässigkeit und die Wirtschaftlichkeit des vorgeschlagenen Projektes.
 
 <sup>4</sup> Die Finanzhilfe des Bundes trägt dazu bei, den ungedeckten Finanzbedarf des Projektes zu decken. Sie wird nur in dem Umfang gewährt, in welchem die Projektkosten durch die Teilnahme zivildienstleistender Personen am Projekt verursacht werden.
 
-<sup>5</sup> Die Festsetzung des Bundesbeitrages erfolgt auf der Grundlage des genehmigten Projektbudgets pauschal je Diensttag mit Festlegung eines Kostendachs. Die Finanzhilfe darf die Hälfte der budgetierten anrechenbaren Projektkosten nicht übersteigen. Nicht anrechenbar sind Projektkosten, die vor der Gesuchseinreichung entstanden sind.[^267]
+<sup>5</sup> Die Festsetzung des Bundesbeitrages erfolgt auf der Grundlage des genehmigten Projektbudgets pauschal je Diensttag mit Festlegung eines Kostendachs. Die Finanzhilfe darf die Hälfte der budgetierten anrechenbaren Projektkosten nicht übersteigen. Nicht anrechenbar sind Projektkosten, die vor der Gesuchseinreichung entstanden sind.[^266]
 
-<sup>6</sup> Die Auszahlung erfolgt auf der Basis der geleisteten Diensttage.[^268]
+<sup>6</sup> Die Auszahlung erfolgt auf der Basis der geleisteten Diensttage.[^267]
 
-<sup>7</sup> Der Einsatzbetrieb erstattet dem ZIVI regelmässig Bericht über den Verlauf des Projekts. Nach Projektabschluss legt er ihr einen Schlussbericht und eine Schlussabrechnung vor.[^269]
+<sup>7</sup> Der Einsatzbetrieb erstattet dem ZIVI regelmässig Bericht über den Verlauf des Projekts. Nach Projektabschluss legt er ihr einen Schlussbericht und eine Schlussabrechnung vor.[^268]
 
-###### Art. 97a[^270] Leihmaterial zur Kennzeichnung von Einsatzbetrieben (Art. 40a ZDG)
+###### Art. 97a[^269] Leihmaterial zur Kennzeichnung von Einsatzbetrieben (Art. 40a ZDG)
 
 <sup>1</sup> Das ZIVI kann allen Einsatzbetrieben Beschriftungstafeln zu ihrer Kennzeichnung leihweise abgeben.
 
@@ -1570,7 +1570,7 @@ Es kann Einsatzbetrieben zur Kennzeichnung bei Gruppeneinsätzen folgendes Leihm
 
 <sup>7</sup> Das ZIVI erlässt Weisungen zur Rückgabe des Leihmaterials.
 
-###### Art. 98[^271] Institutionen des Bundes als Einsatzbetrieb (Art. 44–47 ZDG)
+###### Art. 98[^270] Institutionen des Bundes als Einsatzbetrieb (Art. 44–47 ZDG)
 
 <sup>1</sup> Ist der Einsatzbetrieb eine Institution des Bundes, so findet Artikel 47 ZDG auf ihn keine Anwendung.
 
@@ -1580,29 +1580,29 @@ Es kann Einsatzbetrieben zur Kennzeichnung bei Gruppeneinsätzen folgendes Leihm
 
 ###### Art. 99 Übertragung des Weisungsrechts an Dritte (Art. 49 Abs. 2 Bst. b ZDG)
 
-<sup>1</sup> Die Übertragung des Weisungsrechts auf Dritte ist nur möglich, wenn der Einsatz der zivildienstleistenden Person zugunsten von Dritten im Pflichtenheft vorgesehen ist.[^272]
+<sup>1</sup> Die Übertragung des Weisungsrechts auf Dritte ist nur möglich, wenn der Einsatz der zivildienstleistenden Person zugunsten von Dritten im Pflichtenheft vorgesehen ist.[^271]
 
-<sup>2</sup> Der Einsatzbetrieb schränkt das übertragene Weisungsrecht in zeitlicher, örtlicher und sachlicher Hinsicht sowie bezüglich den begünstigten Dritten ein. Eine vollständige Abtretung des Weisungsrechts an Dritte ist nicht zulässig.[^273]
+<sup>2</sup> Der Einsatzbetrieb schränkt das übertragene Weisungsrecht in zeitlicher, örtlicher und sachlicher Hinsicht sowie bezüglich den begünstigten Dritten ein. Eine vollständige Abtretung des Weisungsrechts an Dritte ist nicht zulässig.[^272]
 
 <sup>3</sup> Die Übertragung des Weisungsrechts entbindet den Einsatzbetrieb nicht von seinen Pflichten.
 
-<sup>4</sup> Der Einsatzbetrieb trägt die Verantwortung für die Handhabung des Weisungsrechts durch die Dritten sowie für deren Handlungen und Unterlassungen gegenüber der zivildienstleistenden Person.[^274]
+<sup>4</sup> Der Einsatzbetrieb trägt die Verantwortung für die Handhabung des Weisungsrechts durch die Dritten sowie für deren Handlungen und Unterlassungen gegenüber der zivildienstleistenden Person.[^273]
 
-<sup>5</sup> Er legt der zivildienstleistenden Person dar, inwiefern Dritte ihr Weisungen erteilen dürfen.[^275]
+<sup>5</sup> Er legt der zivildienstleistenden Person dar, inwiefern Dritte ihr Weisungen erteilen dürfen.[^274]
 
-<sup>6</sup> Die Dritten dürfen das ihnen übertragene Weisungsrecht nicht auf weitere Personen oder Institutionen übertragen.[^276]
+<sup>6</sup> Die Dritten dürfen das ihnen übertragene Weisungsrecht nicht auf weitere Personen oder Institutionen übertragen.[^275]
 
-###### Art. 99a[^277] Weisungsrecht bei Gruppeneinsätzen (Art. 27 Abs. 5 und 49 ZDG)
+###### Art. 99a[^276] Weisungsrecht bei Gruppeneinsätzen (Art. 27 Abs. 5 und 49 ZDG)
 
 <sup>1</sup> Bei Gruppeneinsätzen kann der Einsatzbetrieb das Weisungsrecht geeigneten zivildienstleistenden Personen übertragen.
 
 <sup>2</sup> Er schränkt das übertragene Weisungsrecht in zeitlicher, örtlicher und sachlicher Hinsicht ein.
 
-###### Art. 100 Übertragung von Rechten und Pflichten (Art. 50 Abs. 1 ZDG)[^278]
+###### Art. 100 Übertragung von Rechten und Pflichten (Art. 50 Abs. 1 ZDG)[^277]
 
-<sup>1</sup> Der Einsatzbetrieb, der seine Rechte und Pflichten auf andere Institutionen übertragen will, reicht beim ZIVI ein Gesuch ein, das bezüglich jeder der betroffenen Institutionen die Anforderungen von Artikel 87 Absätze 2–4 und 6 erfüllt.[^279]
+<sup>1</sup> Der Einsatzbetrieb, der seine Rechte und Pflichten auf andere Institutionen übertragen will, reicht beim ZIVI ein Gesuch ein, das bezüglich jeder der betroffenen Institutionen die Anforderungen von Artikel 87 Absätze 2–4 und 6 erfüllt.[^278]
 
-<sup>1bis</sup> Das ZIVI kann das Gesuch der zuständigen kantonalen Arbeitsmarktbehörde und weiteren spezialisierten Institutionen zur Stellungnahme unterbreiten.[^280]
+<sup>1bis</sup> Das ZIVI kann das Gesuch der zuständigen kantonalen Arbeitsmarktbehörde und weiteren spezialisierten Institutionen zur Stellungnahme unterbreiten.[^279]
 
 <sup>2</sup> Das ZIVI entscheidet das Gesuch im Rahmen des Anerkennungsentscheids, mit dem Aufgebot oder in Form einer separaten Verfügung.
 
@@ -1612,8 +1612,8 @@ Es eröffnet ihren Entscheid:
 
 - a. dem Einsatzbetrieb;
 - b. den betroffenen Institutionen;
-- c.[^281] den Institutionen nach Absatz 1<sup>bis</sup>, wenn sie eine Stellungnahme abgaben.
-- d.[^282] …
+- c.[^280] den Institutionen nach Absatz 1<sup>bis</sup>, wenn sie eine Stellungnahme abgaben.
+- d.[^281] …
 
 <sup>4</sup> Durch die Zustimmung des ZIVI werden die begünstigten Institutionen nicht zu anerkannten Einsatzbetrieben.
 
@@ -1629,13 +1629,13 @@ Wer gestützt auf die Haftungsbestimmungen des ZDG einen Schaden geltend macht, 
 
 ###### Art. 102 Dienstpflichtbetrug (Art. 78 ZDG)
 
-<sup>1</sup> Zivildienstpflichtige Personen, welche in der Absicht, sich oder eine andere Person der Erfüllung der Zivildienstpflicht dauernd oder vorübergehend zu entziehen, gegenüber dem ZIVI oder anderen Behörden auf Täuschung berechnete Mittel anwenden, werden mit Busse bestraft.[^283]
+<sup>1</sup> Zivildienstpflichtige Personen, welche in der Absicht, sich oder eine andere Person der Erfüllung der Zivildienstpflicht dauernd oder vorübergehend zu entziehen, gegenüber dem ZIVI oder anderen Behörden auf Täuschung berechnete Mittel anwenden, werden mit Busse bestraft.[^282]
 
 <sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
 # 11. Kapitel: …
 
-###### Art. 103–108[^284]
+###### Art. 103–108[^283]
 
 # 12. Kapitel: Vollzug
 
@@ -1645,13 +1645,13 @@ Wer gestützt auf die Haftungsbestimmungen des ZDG einen Schaden geltend macht, 
 
 <sup>2</sup> Es kann ihre Verfügungen mit maschinell ausgefertigten Unterschriften versehen.
 
-###### Art. 110[^285] Datenbank des ZIVI zur Evaluation von Einführungstagen, Ausbildungskursen und Einsätzen (Art. 32, 36 Abs. 3 und 45 Bst. c ZDG)[^286]
+###### Art. 110[^284] Datenbank des ZIVI zur Evaluation von Einführungstagen, Ausbildungskursen und Einsätzen (Art. 32, 36 Abs. 3 und 45 Bst. c ZDG)[^285]
 
-<sup>1</sup> Das ZIVI führt eine Datenbank zur Evaluation von Einführungstagen, Ausbildungskursen und Einsätzen.[^287]
+<sup>1</sup> Das ZIVI führt eine Datenbank zur Evaluation von Einführungstagen, Ausbildungskursen und Einsätzen.[^286]
 
 <sup>2</sup>
 
-Die Datenbank enthält die Daten, die mit Fragebogen anlässlich dieser Tage, Kurse oder Einsätze erhoben werden von:[^288]
+Die Datenbank enthält die Daten, die mit Fragebogen anlässlich dieser Tage, Kurse oder Einsätze erhoben werden von:[^287]
 
 - a. gesuchstellenden und zivildienstpflichtigen Personen;
 - b. anerkannten Einsatzbetrieben;
@@ -1676,7 +1676,7 @@ Die Fragebogen, die durch zivildienstpflichtige Personen nach Einsätzen ausgef�
 
 <sup>5</sup> Die Fragebogen, die durch Kursleiterinnen und Kursleiter nach Ausbildungskursen ausgefüllt werden, enthalten deren Namen.
 
-###### Art. 110a[^289] Datenbank des ZIVI für das Partnermanagement (Art. 15a und 79 ZDG)
+###### Art. 110a[^288] Datenbank des ZIVI für das Partnermanagement (Art. 15a und 79 ZDG)
 
 <sup>1</sup>
 
@@ -1716,32 +1716,32 @@ In der Datenbank werden folgende Personendaten erfasst:
 Das WBF kann, ohne dass diese Verordnung vorgängig angepasst wird, das ZIVI ermächtigen, folgende Änderungen im Vollzug des Zivildienstes zu erproben:
 
 - a. Ausdehnung des Anwendungsbereichs der Probeeinsätze (Art. 33);
-- b.[^290] Verlängerung und Verkürzung der Mindestdauer der Einsätze (Art. 37 und 38);
-- c.[^291] Erweiterung der Möglichkeiten, Einsätze zu leisten, die kürzer als 26 Tagen dauern (Art. 38);
-- d.[^292] Ermöglichung einer weiteren Aufteilung des langen Einsatzes (Art. 37);
-- e.[^293] Ausdehnung des Katalogs der Urlaubsgründe sowie der Urlaubsdauer (Art. 71);
-- f.[^294] Erproben alternativer Möglichkeiten zur Führung der Kontrolldaten nach Artikel 75.
-- g.[^295] …
+- b.[^289] Verlängerung und Verkürzung der Mindestdauer der Einsätze (Art. 37 und 38);
+- c.[^290] Erweiterung der Möglichkeiten, Einsätze zu leisten, die kürzer als 26 Tagen dauern (Art. 38);
+- d.[^291] Ermöglichung einer weiteren Aufteilung des langen Einsatzes (Art. 37);
+- e.[^292] Ausdehnung des Katalogs der Urlaubsgründe sowie der Urlaubsdauer (Art. 71);
+- f.[^293] Erproben alternativer Möglichkeiten zur Führung der Kontrolldaten nach Artikel 75.
+- g.[^294] …
 
 <sup>2</sup> Es begrenzt die Geltungsdauer der Versuche.
 
-###### Art. 111a[^296]
+###### Art. 111a[^295]
 
-###### Art. 111b[^297] Gebühr für Aufgebote von Amtes wegen[^298] (Art. 46a RVOG)
+###### Art. 111b[^296] Gebühr für Aufgebote von Amtes wegen[^297] (Art. 46a RVOG)
 
-<sup>1</sup> Das ZIVI erhebt für die Ausstellung eines Aufgebots von Amtes wegen (Art. 31*a* Abs. 4) eine Gebühr.[^299]
+<sup>1</sup> Das ZIVI erhebt für die Ausstellung eines Aufgebots von Amtes wegen (Art. 31*a* Abs. 4) eine Gebühr.[^298]
 
-<sup>2</sup> Die Gebühr wird nach dem Zeitaufwand berechnet; sie beträgt jedoch höchstens 540 Franken. Pro aufgewendete Stunde werden 90 Franken berechnet.[^300]
+<sup>2</sup> Die Gebühr wird nach dem Zeitaufwand berechnet; sie beträgt jedoch höchstens 540 Franken. Pro aufgewendete Stunde werden 90 Franken berechnet.[^299]
 
-###### Art. 111c[^301] Anwendbarkeit der allgemeinen Gebührenverordnung (Art. 46a RVOG)
+###### Art. 111c[^300] Anwendbarkeit der allgemeinen Gebührenverordnung (Art. 46a RVOG)
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^302].
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^301].
 
 # 13. Kapitel: Übergangsbestimmungen
 
-###### Art. 112 und 113[^303]
+###### Art. 112 und 113[^302]
 
-###### Art. 114[^304] Übergangsbestimmung zur Änderung vom 15. Oktober 2008
+###### Art. 114[^303] Übergangsbestimmung zur Änderung vom 15. Oktober 2008
 
 <sup>1</sup> Wer vor dem 1. Januar 2009 mit einer rechtskräftigen Verfügung zum Zivildienst zugelassen worden ist und das 26. Altersjahr vollendet hat, leistet bis Ende 2010 mindestens so viele Zivildiensttage, dass in den Folgejahren bis zum Erreichen der ordentlichen Altersgrenze nach Artikel 11 ZDG im Durchschnitt noch maximal 26 zu leistende Diensttage verbleiben.
 
@@ -1749,7 +1749,7 @@ Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmung
 
 <sup>3</sup> Anerkennungen von Einsatzbetrieben im Tätigkeitsbereich der Landwirtschaft gelten bis zum Ablauf der Befristung der Anerkennungsverfügung, der zugesprochenen Kontingente oder der Pflichtenhefte.
 
-###### Art. 115[^305] Übergangsbestimmungen zur Änderung vom 6. März 2009
+###### Art. 115[^304] Übergangsbestimmungen zur Änderung vom 6. März 2009
 
 <sup>1</sup>
 
@@ -1760,9 +1760,9 @@ Einsatzbetriebe, die vor dem 1. April 2009 anerkannt worden sind, melden dem ZIV
 
 <sup>2</sup> Muss in der Anerkennungsverfügung eines Einsatzbetriebes die Kategorie nach Anhang 2*a* angepasst werden, so bezahlt der Einsatzbetrieb so lange noch die Abgabe gestützt auf die bisher festgelegte Kategorie, bis die Änderung rechtskräftig ist.
 
-###### Art. 116[^306]
+###### Art. 116[^305]
 
-###### Art. 117[^307] Übergangsbestimmungen zur Änderung vom 3. Juni 2016
+###### Art. 117[^306] Übergangsbestimmungen zur Änderung vom 3. Juni 2016
 
 <sup>1</sup> Vor Inkrafttreten der Änderung vom 3. Juni 2016 abgeschlossene Einsatzvereinbarungen und verfügte Aufgebote gelten weiterhin.
 
@@ -1780,7 +1780,7 @@ Einsatzbetriebe, die vor dem 1. April 2009 anerkannt worden sind, melden dem ZIV
 
 <sup>8</sup> Muss im Anerkennungsentscheid eines Einsatzbetriebs die Kategorie nach Anhang 2*a* angepasst werden, so bezahlt der Einsatzbetrieb die Abgabe gestützt auf die bisher festgelegte Kategorie, bis die Änderung rechtskräftig ist. Für Einsätze, die vor Inkrafttreten der Änderung vom 3. Juni 2016 vereinbart wurden, gelten die Tarife nach Anhang 2*a* bisherigen Rechts.
 
-###### Art. 118[^308] Übergangsbestimmungen zur Änderung vom 22. November 2017
+###### Art. 118[^307] Übergangsbestimmungen zur Änderung vom 22. November 2017
 
 Für Personen, die vor dem Inkrafttreten der Änderung vom 22. November 2017 zum Zivildienst zugelassen worden sind, gelten zur Abfolge der Einsätze die folgenden Regeln:
 
@@ -1791,19 +1791,19 @@ Für Personen, die vor dem Inkrafttreten der Änderung vom 22. November 2017 zum
 - e. Die zivildienstpflichtige Person, die das 26. Altersjahr vollendet hat, leistet im Jahr nach der Rückkehr aus einem Auslandurlaub oder nach der Beendigung der Dienstbefreiung mindestens so viele Zivildiensttage, dass in den Folgejahren bis zum Erreichen der ordentlichen Altersgrenze nach Artikel 11 ZDG in der Fassung vor dem 1. Januar 2018 im Durchschnitt noch maximal 26 zu leistende Diensttage verbleiben.
 - f. Die zivildienstpflichtige Person kann eine jährliche Einsatzpflicht nach Buchstabe a um ein Jahr vor- oder nachholen, wenn sie mit einem Einsatzbetrieb eine Einsatzvereinbarung über die entsprechende Anzahl Diensttage abgeschlossen hat. Das Nachholen im Jahr der Entlassung aus der Zivildienstpflicht ist nicht möglich.
 
-###### Art. 118a[^309] Übergangsbestimmungen zur Änderung vom 20. Juni 2018
+###### Art. 118a[^308] Übergangsbestimmungen zur Änderung vom 20. Juni 2018
 
 <sup>1</sup> Muss aufgrund der Änderung vom 20. Juni 2018 für einen Einsatzbetrieb die Kategorie nach Anhang 2*a* neu festgelegt werden, so bezahlt der Einsatzbetrieb die Abgabe gestützt auf die bisher festgelegte Kategorie, bis der angepasste Anerkennungsentscheid rechtskräftig ist.
 
 <sup>2</sup> Für Einsätze, die vor dem Inkrafttreten der Änderung vereinbart wurden, gelten die Tarife nach Anhang 2*a* bisherigen Rechts.
 
-###### Art. 118<sup>bis</sup>[^310]
+###### Art. 118<sup>bis</sup>[^309]
 
-###### Art. 118<sup>ter</sup>[^311]
+###### Art. 118<sup>ter</sup>[^310]
 
-###### Art. 118<sup>quater</sup>[^312]
+###### Art. 118<sup>quater</sup>[^311]
 
-###### Art. 118<sup>quinquies</sup>[^313]
+###### Art. 118<sup>quinquies</sup>[^312]
 
 # 14. Kapitel: Inkrafttreten (Art. 84 ZDG)
 
@@ -1854,11 +1854,11 @@ Bei Einsatzbetrieben mit mehr als 60 Vollzeitstellen wird die maximale Anzahl gl
 
 ## 2. Regeln für landwirtschaftliche Betriebe
 
-| a. Betriebe ohne Gemeinschaftsweide- und Sömmerungsbetriebe sowie Gemeinschaftsweide- und Sömmerungsbetriebe, die Strukturverbesserungsprojekte durchführen | Maximale Anzahl zivildienstleistender Personen |  |
+| a. Betriebe ohne Gemeinschaftsweide- und Sömmerungsbetriebe | Maximale Anzahl <br>zivildienstleistender <br>Personen |  |
 |---|---|---|
 |  | 1 |  |
 
-| b. Gemeinschaftsweide- und Sömmerungsbetriebe | Anzahl Normalstösse (Art. 39 Abs. 2 DZV[^314]) | Maximale Anzahl zivildienstleistender Personen |
+| b. Gemeinschaftsweide- und Sömmerungsbetriebe | Anzahl Normalstösse (Art. 39 Abs. 2 DZV[^313]) | Maximale Anzahl zivildienstleistender Personen |
 |---|---|---|
 |  |  | Maximum |
 |  | 0– 9 | 0 |
@@ -1952,9 +1952,9 @@ Anhang 3
 
 # Aufhebung und Änderung bisherigen Rechts
 
-## 1. Die Verordnung vom 1. Juli 1992[^315] über die Arbeitsleistung infolge Militärdienstverweigerung (VAL) wird aufgehoben.
+## 1. Die Verordnung vom 1. Juli 1992[^314] über die Arbeitsleistung infolge Militärdienstverweigerung (VAL) wird aufgehoben.
 
-## 2.–9. …[^316]
+## 2.–9. …[^315]
 
 [^1]: SR 824.0
 [^2]: SR 172.010
@@ -1979,296 +1979,295 @@ Anhang 3
 [^21]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^22]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^23]: SR 910.13
-[^24]: SR 913.1
-[^25]: Fassung gemäss Anhang 9 Ziff. 3 der Strukturverbesserungsverordnung vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 754).
-[^26]: SR 910.91
-[^27]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^28]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^29]: SR 910.13
-[^30]: Fassung gemäss Anhang 9 Ziff. 3 der Strukturverbesserungsverordnung vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 754).
-[^31]: SR 913.1
-[^32]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^33]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^34]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^35]: Fassung gemäss Anhang 9 Ziff. 8 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
-[^36]: Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^37]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^38]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^39]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^40]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^41]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^42]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^43]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^44]: Fassung gemäss Ziff. I der V vom 23. Juni 2010, in Kraft seit 1. August 2010 (AS 2010 3113).
-[^45]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^46]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^47]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^48]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
-[^49]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^50]: Fassung gemäss Ziff. I der V vom 23. Juni 2010, in Kraft seit 1. August 2010 (AS 2010 3113).
-[^51]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^52]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^24]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 634).
+[^25]: SR 910.91
+[^26]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^27]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^28]: SR 910.13
+[^29]: Aufgehoben durch Ziff. II der V vom 6. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 634).
+[^30]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^31]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^32]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^33]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 634).
+[^34]: Fassung gemäss Anhang 9 Ziff. 8 der Direktzahlungsverordnung vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4145).
+[^35]: Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^36]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^37]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^38]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^39]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^40]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^41]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^42]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^43]: Fassung gemäss Ziff. I der V vom 23. Juni 2010, in Kraft seit 1. August 2010 (AS 2010 3113).
+[^44]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^45]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^46]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^47]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
+[^48]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^49]: Fassung gemäss Ziff. I der V vom 23. Juni 2010, in Kraft seit 1. August 2010 (AS 2010 3113).
+[^50]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^51]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^52]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^53]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^54]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^55]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
-[^56]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^54]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
+[^55]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^56]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^57]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^58]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^58]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^59]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^60]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^61]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^62]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^63]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010 (AS 2011 151). Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^64]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^65]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^66]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^67]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
-[^68]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^69]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^70]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^61]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^62]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010 (AS 2011 151). Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^63]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^64]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^65]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^66]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
+[^67]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^68]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^69]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^70]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
 [^71]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^72]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^73]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^74]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^75]: SR 512.21
-[^76]: Fassung gemäss Anhang 7 Ziff. 3 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
-[^77]: SR 510.10
-[^78]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^79]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^80]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^81]: Eingefügt durch Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht (AS 2017 7405). Fassung gemäss Ziff. III der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4925).
-[^82]: SR 512.21
-[^83]: Eingefügt durch Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^84]: Augbehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
-[^85]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^72]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^73]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^74]: SR 512.21
+[^75]: Fassung gemäss Anhang 7 Ziff. 3 der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 820).
+[^76]: SR 510.10
+[^77]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^78]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^79]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^80]: Eingefügt durch Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht (AS 2017 7405). Fassung gemäss Ziff. III der V vom 21. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4925).
+[^81]: SR 512.21
+[^82]: Eingefügt durch Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^83]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^84]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^85]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^86]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^87]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^88]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
-[^89]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^90]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^91]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
-[^92]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^93]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^94]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998 (AS 1998 2519).
-[^95]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^96]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^97]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
-[^98]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^99]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
-[^100]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^101]: Eingefügt durch Ziff. I der V vom 6. März 2009 (AS 2009 1101). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^87]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
+[^88]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^89]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^90]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
+[^91]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^92]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^93]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998 (AS 1998 2519).
+[^94]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^95]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^96]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
+[^97]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^98]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
+[^99]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^100]: Eingefügt durch Ziff. I der V vom 6. März 2009 (AS 2009 1101). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^101]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^102]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^103]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^104]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^105]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^106]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
-[^107]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010 (AS 2011 151). Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
-[^108]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^109]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^110]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^111]: SR 512.21
+[^103]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^104]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^105]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
+[^106]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010 (AS 2011 151). Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^107]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^108]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^109]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^110]: SR 512.21
+[^111]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
 [^112]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^113]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^114]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010 (AS 2011 151). Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
-[^115]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^116]: Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Aug. 2007 (AS 2007 3461).
-[^117]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^118]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^119]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
+[^113]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010 (AS 2011 151). Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
+[^114]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^115]: Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Aug. 2007 (AS 2007 3461).
+[^116]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^117]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^118]: Aufgehoben durch Ziff. I der V vom 15. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6687).
+[^119]: Die Berichtigung vom 1. Mai 2018 betrifft nur den italienischen Text (AS 2018 1757).
 [^120]: Die Berichtigung vom 1. Mai 2018 betrifft nur den italienischen Text (AS 2018 1757).
-[^121]: Die Berichtigung vom 1. Mai 2018 betrifft nur den italienischen Text (AS 2018 1757).
-[^122]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
-[^123]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^124]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
-[^125]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^126]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^121]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
+[^122]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^123]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
+[^124]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^125]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^126]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^127]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^128]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^129]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^130]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^131]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^132]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^133]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^134]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^135]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^128]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^129]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^130]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^131]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^132]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^133]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^134]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^135]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
 [^136]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^137]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^138]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^139]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^140]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010 (AS 2011 151). Aufgehoben durch Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, mit Wirkung seit 1. Jan. 2018 (AS 2017 7405).
-[^141]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^142]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^143]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
-[^144]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^145]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^146]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^147]: SR 220
-[^148]: Eingefügt durch Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^149]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^150]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^151]: SR 661
+[^137]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^138]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^139]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010 (AS 2011 151). Aufgehoben durch Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, mit Wirkung seit 1. Jan. 2018 (AS 2017 7405).
+[^140]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^141]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^142]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
+[^143]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^144]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^145]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^146]: SR 220
+[^147]: Eingefügt durch Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^148]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^149]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^150]: SR 661
+[^151]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^152]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^153]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^153]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
 [^154]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
 [^155]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^156]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^157]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^158]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^156]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^157]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^158]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^159]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^160]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^161]: Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^160]: Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^161]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^162]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^163]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^164]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^165]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^165]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^166]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^167]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^167]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^168]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^169]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^170]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^171]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
-[^172]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^173]: Aufgehoben durch Ziff. I der V vom 28. Sept. 1998, mit Wirkung seit 1. Nov. 1998 (AS 1998 2519).
-[^174]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^170]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
+[^171]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^172]: Aufgehoben durch Ziff. I der V vom 28. Sept. 1998, mit Wirkung seit 1. Nov. 1998 (AS 1998 2519).
+[^173]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^174]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^175]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^176]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^177]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^178]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^176]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^177]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^178]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^179]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^180]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^181]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
-[^182]: Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^183]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3461). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
-[^184]: Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
-[^185]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Aufgehoben durch Ziff. I der V vom 27. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 3083).
+[^180]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^181]: Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^182]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3461). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^183]: Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^184]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Aufgehoben durch Ziff. I der V vom 27. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 3083).
+[^185]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^186]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^187]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^188]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^189]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^188]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^189]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^190]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^191]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^191]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
 [^192]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
-[^193]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
-[^194]: Fassung gemäss Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998 (AS 1998 2519).
-[^195]: SR 220
-[^196]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
-[^197]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^198]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
+[^193]: Fassung gemäss Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998 (AS 1998 2519).
+[^194]: SR 220
+[^195]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
+[^196]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^197]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
+[^198]: Fassung gemäss Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998 (AS 1998 2519).
 [^199]: Fassung gemäss Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998 (AS 1998 2519).
-[^200]: Fassung gemäss Ziff. I der V vom 28. Sept. 1998, in Kraft seit 1. Nov. 1998 (AS 1998 2519).
-[^201]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^202]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
+[^200]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^201]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
+[^202]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^203]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^204]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^204]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^205]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^206]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^207]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
+[^206]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
+[^207]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^208]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^209]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^210]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
-[^211]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
-[^212]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^209]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
+[^210]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^211]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^212]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
 [^213]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
-[^214]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
+[^214]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
 [^215]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^216]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^217]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^218]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^219]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^220]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^221]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^222]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^223]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
+[^216]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^217]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^218]: Eingefügt durch Ziff. I der V vom 28. Sept. 1998 (AS 1998 2519). Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^219]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^220]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^221]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^222]: Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
+[^223]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^224]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^225]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^226]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^227]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^228]: Eingefügt durch Ziff. I der V vom 6. März 2009 (AS 2009 1101). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^229]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^230]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^231]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^232]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
-[^233]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^234]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^235]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^236]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^237]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^238]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^239]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
-[^240]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^241]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^227]: Eingefügt durch Ziff. I der V vom 6. März 2009 (AS 2009 1101). Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^228]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^229]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^230]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^231]: Aufgehoben durch Ziff. I der V vom 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 4877).
+[^232]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^233]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^234]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^235]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^236]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
+[^237]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^238]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
+[^239]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^240]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^241]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^242]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^243]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^244]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^245]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^246]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^243]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^244]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^245]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^246]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^247]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^248]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^249]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^250]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
+[^249]: Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
+[^250]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
 [^251]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
 [^252]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
-[^253]: Eingefügt durch Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3461).
-[^254]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^253]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^254]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
 [^255]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^256]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^257]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^258]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^259]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^260]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^261]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
-[^262]: SR 642.11
+[^256]: Eingefügt durch Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^257]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^258]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^259]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^260]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^261]: SR 642.11
+[^262]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^263]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^264]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^265]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^266]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^264]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^265]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^266]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^267]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^268]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^269]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^270]: Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^268]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215).Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^269]: Eingefügt durch Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
+[^270]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^271]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^272]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^273]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^274]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^275]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^276]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^277]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^276]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^277]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
 [^278]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^279]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^280]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^281]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^282]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
-[^283]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^284]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
-[^285]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^279]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^280]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
+[^281]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
+[^282]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^283]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^284]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^285]: Fassung gemäss Anhang 2 Ziff. II 114 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^286]: Fassung gemäss Anhang 2 Ziff. II 114 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^287]: Fassung gemäss Anhang 2 Ziff. II 114 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^288]: Fassung gemäss Anhang 2 Ziff. II 114 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^289]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^288]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6687).
+[^289]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^290]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^291]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^292]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
 [^293]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^294]: Fassung gemäss Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 5215).
-[^295]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
-[^296]: Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2000 3083). Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
-[^297]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2687).
+[^294]: Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 5215).
+[^295]: Eingefügt durch Ziff. I der V vom 27. Nov. 2000 (AS 2000 3083). Aufgehoben durch Ziff. I der V vom 10. Dez. 2010, mit Wirkung seit 1. Febr. 2011 (AS 2011 151).
+[^296]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2687).
+[^297]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
 [^298]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^299]: Fassung gemäss Ziff. I der V vom 15. Okt. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 4877).
-[^300]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
-[^301]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2687).
-[^302]: SR 172.041.1
-[^303]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^299]: Fassung gemäss Ziff. I der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011 (AS 2011 151).
+[^300]: Eingefügt durch Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2687).
+[^301]: SR 172.041.1
+[^302]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^303]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
 [^304]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^305]: Fassung gemäss Ziff. I der V vom 6. März 2009, in Kraft seit 1. April 2009 (AS 2009 1101).
-[^306]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
-[^307]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
-[^308]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
-[^309]: Eingefügt durch Ziff. I der V vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2563).
-[^310]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. IV 41 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^311]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
-[^312]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3461). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
-[^313]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008 (AS 2008 4877). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
-[^314]: SR 910.13
-[^315]: [AS 1992 1516; 1994 3094; 1996 1477]
-[^316]: Die Änderungen können unter AS 1996 2685 konsultiert werden.
+[^305]: Aufgehoben durch Ziff. I der V vom 3. Juni 2016, mit Wirkung seit 1. Juli 2016 (AS 2016 1897).
+[^306]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1897).
+[^307]: Fassung gemäss Anhang 7 Ziff. II 7 der V vom 22. Nov. 2017 über die Militärdienstpflicht, in Kraft seit 1. Jan. 2018 (AS 2017 7405).
+[^308]: Eingefügt durch Ziff. I der V vom 20. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2018 2563).
+[^309]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. IV 41 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^310]: Eingefügt durch Ziff. I der V vom 5. Dez. 2003 (AS 2003 5215). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^311]: Eingefügt durch Ziff. I der V vom 27. Juni 2007 (AS 2007 3461). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^312]: Eingefügt durch Ziff. I der V vom 15. Okt. 2008 (AS 2008 4877). Aufgehoben durch Ziff. I der V vom 6. März 2009, mit Wirkung seit 1. April 2009 (AS 2009 1101).
+[^313]: SR 910.13
+[^314]: [AS 1992 1516; 1994 3094; 1996 1477]
+[^315]: Die Änderungen können unter AS 1996 2685 konsultiert werden.
