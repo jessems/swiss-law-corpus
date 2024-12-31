@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "361.200"
 title: "Verordnung betreffend die Gebühren und Vergütungen des Kantonalen Veterinäramtes"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/240528/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249094/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3658"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Veterinäramt und Schlachthof: Gebührenverordnung
 Verordnung betreffend die Gebühren und Vergütungen des Kantonalen
 Veterinäramtes *
 (Gebührenverordnung Veterinäramt)
-Vom 7. August 2007 (Stand 1. Januar 2020)
+Vom 7. August 2007 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 59 des Tierseuchengesetzes vom 1. Juli 1966 1), §§ 22–27 der kantonalen Verordnung betreffend die Bekämpfung von Tierseuchen vom 26. März 1980 2), Art. 45 des Bundesgesetzes
 über Lebensmittel und Gebrauchsgegenstände vom 9. Oktober 1992 3), Art. 63 der Verordnung über
@@ -178,6 +178,16 @@ Inhalt geändert
 
 KB 14.12.2019
 
+25.06.2024
+
+01.01.2025
+
+Anhang 361.200_Anhang
+
+Inhalt geändert
+
+KB 29.06.2024
+
 2
 
 361.200
@@ -264,6 +274,16 @@ Anhang 361.200_Anhang
 Inhalt geändert
 
 KB 14.12.2019
+
+Anhang 361.200_Anhang
+
+25.06.2024
+
+01.01.2025
+
+Inhalt geändert
+
+KB 29.06.2024
 
 3
 
@@ -414,60 +434,66 @@ Tierversuche
 
 Gesuchsbearbeitung, Entscheid über die Zulässigkeit belasteter Linien und
 Stämme 10)
-6.1.1 Neues Gesuch oder Fortsetzungsgesuch, das der Tierversuchskommission nicht vorgelegt werden muss
+6.1.1 11) Neues Gesuch oder Fortsetzungsgesuch, das der Tierversuchskommission nicht vorgelegt werden muss
 – Grundgebühr
 – bei einer Gesuchsdauer von 1 Jahr ...............................................
 100
 – bei einer Gesuchsdauer von 2 Jahren ...........................................
-200
-– bei einer Gesuchsdauer von 3 Jahren ...........................................
 300
+– bei einer Gesuchsdauer von 3 Jahren ...........................................
+500
 – Zeitaufwand, der das übliche Mass überschreitet,
 gemäss Ziff. 1.1 hievor
-6.1.2 11) Neues Gesuch oder Fortsetzungsgesuch, das der Tierversuchskommission vorgelegt werden muss
-– Grundgebühr ...................................................................................... 1‘200
+6.1.2 12) Neues Gesuch oder Fortsetzungsgesuch, das der Tierversuchskommission vorgelegt werden muss
+– Grundgebühr Schweregrad 3..................................................
+1’600
+– Grundgebühr Schweregrad 1 und 2.................................................. 1’400
+
 – Zeitaufwand, der das übliche Mass überschreitet,
 gemäss Ziff. 1.1 hievor
 6.1.3 Ergänzungsgesuch, das der Tierversuchskommission nicht
 vorgelegt werden muss
 – Grundgebühr ......................................................................................
-100
 – Zeitaufwand, der das übliche Mass überschreitet,
 gemäss Ziff. 1.1 hievor
-6.1.4 12) Ergänzungsgesuch, das der Tierversuchskommission vorgelegt
+6.1.4 13) Ergänzungsgesuch, das der Tierversuchskommission vorgelegt
 werden muss
 – Grundgebühr ......................................................................................
-400
 – Zeitaufwand, der das übliche Mass überschreitet,
 gemäss Ziff. 1.1 hievor
-13)
+14)
 6.1.5 Entscheid über die Zulässigkeit belasteter Linien und Stämme
 inkl. Vorlage bei der Tierversuchskommission
 – Grundgebühr ......................................................................................
-300
 – Zeitaufwand, der das übliche Mass überschreitet,
 gemäss Ziff. 1.1 hievor
-6.2 14) Anerkennung von Personen, die Tierversuche durchführen oder leiten, sowie
+6.2 15) Anerkennung von Personen, die Tierversuche durchführen oder leiten, sowie
 von Personen, die Versuchstierhaltungen leiten
 – nach Zeitaufwand gemäss Ziff. 1.1 hievor
 6.3
 Verfügungen betreffend Anerkennung, Änderungen und Ergänzungen von
 Versuchstierzuchten, -haltungen und -handlungen
 – Grundgebühr, bis 0,5 Stunden Aufwand ...........................................
-70
-– Zeitaufwand, der das übliche Mass überschreitet,
-gemäss Ziff. 1.1 hievor
-– Fahrspesen gemäss Ziff. 1.2 hievor
 9)
 10)
 11)
 12)
 13)
 14)
+15)
+
+100
+
+400
+
+300
+
+70
 
 Ziff. 4.4 beigefügt durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
 Ziff. 6.1 in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
-Ziff. 6.1.2 in der Fassung des RRB vom 10. 12. 2019 (in Kraft seit 1. 1. 2020).
+Ziff. 6.1.1 geändert am 25. Juni 2024, in Kraft seit 1. Januar 2025 (KB vom 29. 6. 2024).
+Ziff. 6.1.2 geändert am 25. Juni 2024, in Kraft seit 1. Januar 2025 (KB vom 29. 6. 2024).
 Ziff. 6.1.4 in der Fassung des RRB vom 10. 12. 2019 (in Kraft seit 1. 1. 2020).
 Ziff. 6.1.5 beigefügt durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
 Ziff. 6.2: Titel in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
@@ -476,13 +502,17 @@ Ziff. 6.2: Titel in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014
 
 Veterinäramt und Schlachthof: Gebührenverordnung
 
+Anhang 361.200
+
+– Zeitaufwand, der das übliche Mass überschreitet,
+gemäss Ziff. 1.1 hievor
+– Fahrspesen gemäss Ziff. 1.2 hievor
+
 6.4
 
 6.5
 
 6.6
-
-Anhang 361.200
 
 Bearbeitung von Mängeln, Verwarnungen
 6.4.1 Mängel betreffend Meldungen über den Zwischenstand oder den
@@ -504,11 +534,11 @@ gemäss Ziff. 1 hievor
 
 70
 
-7. 15) Schlachthof
+7. 16) Schlachthof
 8.
 
 Schlachttier- und Fleischuntersuchung in bewilligten Schlachtlokalen
-8.1 16) Das Veterinäramt stellt der Bell Schweiz AG die Lohnkosten für die Schlachttier- und Fleischuntersuchung am Schlachthof Basel vollumfänglich in Rechnung.
+8.1 17) Das Veterinäramt stellt der Bell Schweiz AG die Lohnkosten für die Schlachttier- und Fleischuntersuchung am Schlachthof Basel vollumfänglich in Rechnung.
 8.2
 Die Gebühr entspricht maximal den Tarifen der Verordnung über das Schlachten und die Fleischkontrolle (VSFK) vom 23. November 2005, Art. 63, Abs. 2.
 
@@ -541,22 +571,9 @@ Bericht, Telefon und Rechnungsstellung, pro Charge .............................
 11. Tierkörpersammelstelle (TKS)
 Die Gebühren für die sachgerechte Vernichtung der entgegengenommenen tierischen
 Abfälle in einer dafür zugelassenen Anstalt werden gemäss separatem Regierungsratsbeschluss erhoben.
-12. Versäumte Termine
-12.1
 
-12.2
-
-15)
 16)
-
-Nicht Einhalten von mit dem Veterinäramt vereinbarten oder durch das
-Veterinäramt festgesetzten Vorladungsterminen ..............................................
-
-50 bis
-250
-
-Vereinbarte Termine und Vorladungstermine können einmalig bis
-spätestens einen ganzen Arbeitstag vorher ohne Kostenfolge abgesagt werden.
+17)
 
 Ziff. 7 aufgehoben durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
 Ziff. 8.1. in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
@@ -566,6 +583,17 @@ Ziff. 8.1. in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
 Veterinäramt und Schlachthof: Gebührenverordnung
 
 Anhang 361.200
+
+12. Versäumte Termine
+12.1
+
+Nicht Einhalten von mit dem Veterinäramt vereinbarten oder durch das
+Veterinäramt festgesetzten Vorladungsterminen .............................................. 50 bis 250
+
+12.2
+
+Vereinbarte Termine und Vorladungstermine können einmalig bis
+spätestens einen ganzen Arbeitstag vorher ohne Kostenfolge abgesagt werden.
 
 13. Aufträge an Dritte
 Für Tätigkeiten, Kontrollen oder andere Abklärungen, die im Auftrag des Veterinäramtes durch Dritte durchgeführt werden, werden die tatsächlichen Kosten sowie eine
@@ -582,7 +610,7 @@ angemessene Bearbeitungsgebühr in Rechnung gestellt.
 (= Nachtzuschlag)
 – pro Stunde ...................................................................................................................
 
-6,5 17)
+6,5 18)
 
 II. Vergütungen
 Tiergesundheit
@@ -599,7 +627,7 @@ Für Grossvieh, Schafe, Ziegen und Schweine, nach Zeitaufwand, pro Stunde ......
 35
 – Benützung des Privatautos pro Kilometer .................................................................. gem. kant.
 Ansätzen
-18. 18)Impfungen
+18. 19)Impfungen
 Für die Durchführung von Schutzimpfungen im Auftrag des Veterinäramtes werden
 die nachfolgenden Vergütungen ausgerichtet.
 – Grundtaxe je Bestand, Wegentschädigung inbegriffen ...............................................
@@ -612,28 +640,11 @@ Der Impfstoff wird vom Kanton kostenlos zur Verfügung gestellt.
 5
 
 19. Probenerhebungen und Bestandesuntersuchungen
-19.1 19) Für die Entnahme und Einsendung von Untersuchungsmaterial bei der Überwachung oder Bekämpfung von Seuchen, wenn die Untersuchung auf
+19.1 20) Für die Entnahme und Einsendung von Untersuchungsmaterial bei der Überwachung oder Bekämpfung von Seuchen, wenn die Untersuchung auf
 Anordnung des Veterinäramtes erfolgt, betragen die Vergütungen
-– Grundtaxe je Bestand, Wegentschädigung inbegriffen ..................................
-– Blutprobe je Tier ............................................................................................
-– Einzelmilchprobe je Tier ................................................................................
-– Sammelmilchproben (von höchstens 5 Einzelgemelken) ..............................
-– Entnahme Kannenmilchprobe ........................................................................
-– Einzelkotproben .............................................................................................
-– Sammelkotproben (von höchstens 5 Proben) .................................................
-– Entnahme von Kotyledonen ...........................................................................
-17)
 18)
 19)
-
-35
-15
-10
-20
-5
-9
-20
-20
+20)
 
 Der Zuschlag wird um die Hälfte reduziert, wenn die Nachtarbeit an einem Sonn- oder Feiertag erbracht wird.
 Ziff. 18 in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
@@ -645,18 +656,34 @@ Veterinäramt und Schlachthof: Gebührenverordnung
 
 Anhang 361.200
 
+– Grundtaxe je Bestand, Wegentschädigung inbegriffen ..................................
+– Blutprobe je Tier ............................................................................................
+– Einzelmilchprobe je Tier ................................................................................
+– Sammelmilchproben (von höchstens 5 Einzelgemelken) ..............................
+– Entnahme Kannenmilchprobe ........................................................................
+– Einzelkotproben .............................................................................................
+– Sammelkotproben (von höchstens 5 Proben) .................................................
+– Entnahme von Kotyledonen ...........................................................................
 – Einsendung von Kadavern oder Kadaverteilen zur Untersuchung ................
 
+35
+15
+10
+20
+5
+9
+20
+20
 7
 
-19.2 20) Bei der Untersuchung auf Tuberkulose betragen die Vergütungen
+19.2 21) Bei der Untersuchung auf Tuberkulose betragen die Vergütungen
 – Grundtaxe je Bestand (zwei Besuche, Wegentschädigung und Ausfertigung
 und Zustellung der Untersuchungsberichte inbegriffen) ................................
 70
 – Tuberkulinisierung, falls notwendig mit Doppelprobe, einschliesslich
 Kontrolle und klinische Untersuchung, je Tier ...............................................
 9
-21)
+22)
 19.3 Wird der übliche Zeitaufwand für die Blutentnahmen in Freilaufstallungen
 erheblich überschritten, kann das Veterinäramt die Vergütung nach Zeitaufwand gemäss Ziff. 20 hienach bewilligen.
 In den Beträgen sind das Markieren beprobter Tiere, die Verpackung und Einsendung der Proben an das Untersuchungslaboratorium und die Ausfertigung
@@ -673,7 +700,7 @@ Ansätzen
 Tierschutz/Tierversuche/Verhaltenstest
 21.
 
-22. 22)
+22. 23)
 
 Für die Mitwirkung bei Prüfungen, für die Beurteilung von Sachverhalten,
 Tatbeständen usw., für Inspektionen im Rahmen der Tierversuchskontrollen
@@ -683,25 +710,36 @@ und für die Mitwirkung bei Verhaltenstests für Hunde erhalten
 Experten, teilzeiterwerbstätige Expertinnen und Experten ausserhalb ihrer
 Arbeitszeit oder Expertinnen und Experten im Ruhestand pro ½ Tag ...........
 Davon werden die AHV-Beiträge abgezogen, soweit solche geschuldet sind.
-Für das Studium von Bewilligungsgesuchen für Tierversuche oder von Meldungen belasteter Linien und Stämme erhalten die Mitglieder der Tierversuchskommission pro Stunde (= 4 Gesuche oder Meldungen) .........................
+Für das Studium von Bewilligungsgesuchen für Tierversuche oder von Meldungen belasteter Linien und Stämme erhalten die Mitglieder der Tierversuchskommission pro Stunde ............................................................................
 
 250
 
 100
 
-50
+75
 
 Einsätze ausserhalb der normalen Arbeitszeit
 23.
-
-24.
-
-20)
 21)
 22)
 23)
 
 Vergütungen für Einsätze an öffentlichen Ruhetagen
+
+Ziff. 19.2 in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+Ziff. 19.3 beigefügt durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
+Ziff. 22 geändert am 25. Juni 2024, in Kraft seit 1. Januar 2025 (KB vom 29. 6. 2024).
+
+5
+
+Veterinäramt und Schlachthof: Gebührenverordnung
+
+24.
+
+24)
+
+Anhang 361.200
+
 (= Sonn- oder Feiertagszuschlag)
 – an Sonntagen, pro Stunde ...............................................................................
 – an Feiertagen, pro Stunde ...............................................................................
@@ -713,11 +751,8 @@ pro Stunde .....................................................................
 6,5
 13
 
-6,5 23)
+6,5 24)
 
-Ziff. 19.2 in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
-Ziff. 19.3 beigefügt durch RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
-Ziff. 22 in der Fassung des RRB vom 8. 7. 2014 (wirksam seit 13. 7. 2014).
 Der Zuschlag wird um die Hälfte reduziert, wenn die Nachtarbeit an einem Sonn- oder Feiertag erbracht wird.
 
-5
+6
