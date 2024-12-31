@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "761.11"
 title: "Vollzugsverordnung zum Gesetz über die Sozialhilfe"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/231899/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32108"
 format: "pdf"
 ---
@@ -13,12 +13,13 @@ format: "pdf"
 Vollzugsverordnung
 zum Gesetz über die Sozialhilfe
 (Sozialhilfeverordnung, SHV)
-vom 16. Dezember 2014 (Stand 1. September 2023)
+vom 16. Dezember 2014 (Stand 1. Januar 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 57
 des Gesetzes vom 22. Oktober 2014 über die Sozialhilfe (Sozialhilfegesetz, SHG)1),
 beschliesst:
+
 1 Organisation
 § 1
 
@@ -62,7 +63,7 @@ NG 761.1
 
 Regierungsrat
 
-Der Regierungsrat gewährt im Rahmen der bewilligten Kredite Leistungen betreffend die fördernde Sozialhilfe gemäss Art. 10 Ziff. 2 SHG 4).
+Der Regierungsrat gewährt im Rahmen der bewilligten Kredite Leistungen betreffend die fördernde Sozialhilfe gemäss Art. 10 Ziff. 2 SHG4).
 1
 
 § 3
@@ -84,7 +85,7 @@ die Koordination der fördernden Sozialhilfe;
 3.
 die Sozialplanung;
 4.
-die Gewährung von wirtschaftlicher Sozialhilfe gegenüber Personen gemäss Art. 28 Abs. 1 SHG 5); vorbehalten bleibt § 5 Abs. 1
+die Gewährung von wirtschaftlicher Sozialhilfe gegenüber Personen gemäss Art. 28 Abs. 1 SHG5); vorbehalten bleibt § 5 Abs. 1
 der Vollzugsverordnung zum Einführungsgesetz zum Ausländerrecht (Ausländerverordnung)6);
 5.
 die Anordnung von Rückerstattung von wirtschaftlicher Sozialhilfe, die vom Kanton gewährt wurde.
@@ -106,7 +107,7 @@ die Durchführung von Präventionsveranstaltungen, die Förderung
 der Prävention sowie die Leistung organisatorischer Hilfe bei Präventionsvorhaben;
 3.
 die Abklärung und Antragstellung zu Gesuchen auf Gewährung
-von fördernder Sozialhilfe gemäss Art. 10 Ziff. 2 SHG 8);
+von fördernder Sozialhilfe gemäss Art. 10 Ziff. 2 SHG8);
 2
 
 NG 761.1
@@ -143,8 +144,7 @@ die vom Kanton gewährt wurde;
 11. * die Abklärungen im Zusammenhang mit Adoptionsverfahren im
 Auftrag der Justizbehörden sowie die Auskunftserteilung bei der
 Herkunftssuche; und
-12. * die Erteilung der Bewilligungen gemäss Art. 13 Abs. 1 lit. b
-PAVO9), einschliesslich der Aufsicht.
+12. * die Erteilung der Bewilligungen gemäss Art. 13 Abs. 1 lit. b PAVO9), einschliesslich der Aufsicht.
 § 5
 
 Kantonale Sozialkommission
@@ -245,7 +245,7 @@ oder nicht in ausreichendem Masse besondere Mittel zur Verfügung stehen, kann e
 Bemessung
 
 Die Bemessung der wirtschaftlichen Sozialhilfe:
-1. * orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien) 11) in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzung per 1. Januar 2022 und
+1. * orientiert sich an den Empfehlungen der Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien)11) in der Fassung per 1. Januar 2021 (5. Ausgabe), mit Ergänzung per 1. Januar 2022 und
 per 1. Januar 2023;
 2.
 richtet sich nach den in Anhang 1 aufgeführten Abweichungen
@@ -435,7 +435,7 @@ Art. 11 ELG20); als Einnahmen sind anrechenbar:
 die tatsächlich geleistete oder angerechnete Entschädigung für
 die Haushaltführung gemäss Abs. 2;
 2.
-die Verwandtenunterstützungen gemäss Art. 328 ff. ZGB 21);
+die Verwandtenunterstützungen gemäss Art. 328 ff. ZGB21);
 3.
 die Hilflosenentschädigungen der Sozialversicherungen;
 4.
@@ -484,8 +484,8 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 
 A1 Anhang 1: Abweichungen von den Skos-Richtlinien (§ 8 SHV)
 § A1-1
-Leistungskürzungen sind gemäss Art. 22 Abs. 2 SHG 23) bis auf das
-bundesverfassungsmässige Minimum der Nothilfe zulässig (Abweichung von Kapitel A.8.2 der SKOS-Richtlinien24)).
+Leistungskürzungen sind gemäss Art. 22 Abs. 2 SHG23) bis auf das
+bundesverfassungsmässige Minimum der Nothilfe zulässig (Abweichung von Kapitel F.2 der SKOS-Richtlinien24)). *
 1
 
 NG 521.1
@@ -501,17 +501,19 @@ www.skos.ch
 A2 Anhang 2: Verbindliche Richtlinien der kantonalen
 Sozialkommission (§ 8 SHV)
 § A1-2
-Die Richtwerte zu den anrechenbaren Wohnkosten vom 29. Juni
-200625) im Handbuch Sozialhilfe (Kapitel B.3) sind verbindlich.
+Die Mietzinsrichtlinien gemäss Kapitel C.4 der "Richtlinien des Kantons
+Nidwalden zur Bemessung und Ausrichtung von wirtschaftlicher Sozialhilfe" vom 14. November 2024 der kantonalen Sozialkommission 25) sind
+verbindlich. *
 1
 
 25)
 
-Das Handbuch mit den Richtwerten ist bei der Gesundheits- und Sozialdirektion einsehbar.
+Die Richtlinien sind bei der Gesundheits- und Sozialdirektion einsehbar.
 
 10
 
 761.11
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -876,6 +878,40 @@ geändert
 11
 
 761.11
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+21.01.2025
+
+01.01.2025
+
+§ A1-1 Abs. 1
+
+geändert
+
+2025-005
+
+21.01.2025
+
+01.01.2025
+
+§ A1-2 Abs. 1
+
+geändert
+
+2025-005
+
+12
+
+761.11
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -1237,8 +1273,37 @@ geändert
 
 2023-030
 
-12
+13
 
 761.11
+Element
 
-13
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ A1-1 Abs. 1
+
+21.01.2025
+
+01.01.2025
+
+geändert
+
+2025-005
+
+§ A1-2 Abs. 1
+
+21.01.2025
+
+01.01.2025
+
+geändert
+
+2025-005
+
+14
