@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238387/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251367/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2024 jusqu'au 31.12.2024 (Actuelle)
-Document généré le : 12.03.2024
+Entrée en vigueur dès le 01.01.2025 (Actuelle)
+Document généré le : 11.03.2025
 
 LOI
 sur les impôts directs cantonaux
@@ -1070,7 +1070,7 @@ Section VI
 Art. 26
 
 Revenus provenant de la prévoyance
-Revenus provenant de la prévoyance
+Revenus provenant de la prévoyance 45
 
 1 Sont imposables tous les revenus provenant de l'assurance-vieillesse et survivants, de l'assurance-
 
@@ -1083,13 +1083,53 @@ versements, primes et cotisations. L'article 49 est réservé.
 les prestations de caisses de pensions, de fondations patronales, d'institutions de libre passage, ainsi
 que d'assurances collectives et de groupe.
 
-3 Les rentes viagères autres que celles dont l'imposition est prévue à l'alinéa 1 et les revenus provenant
+3 Les assurances de rentes viagères ainsi que les contrats de rentes viagères et d'entretien viager sont
 
-de contrat d'entretien viager sont imposables à raison de 40%.
+imposables à raison de leur part de rendement. Celle-ci se détermine comme suit :
+a.
+
+pour les prestations garanties provenant d'assurances de rentes viagères soumises à la loi du 2 avril
+1908 sur le contrat d'assurance (LCA), le taux d'intérêt technique maximal (m) défini conformément à
+l'art. 36, al. 1, de la loi du 17 décembre 2004 sur la surveillance des assurances qui était applicable à
+la conclusion du contrat est déterminant pendant toute la durée de celui-ci :
+1.
+
+si le taux d'intérêt est supérieur à zéro, la part de rendement se calcule au moyen de la formule
+suivante, en arrondissant le résultat au pourcentage entier le plus proche :
+
+2.
+
+si le taux d'intérêt est nul ou négatif, la part de rendement est de 0 %;
+
+b.
+
+pour les prestations excédentaires réalisées sur les assurances de rentes viagères qui sont
+soumises à la LCA, elle est de 70 %;
+
+c.
+
+pour les prestations provenant d'assurances de rentes viagères étrangères ou de contrats de rentes
+viagères ou d'entretien viager, le rendement annualisé, augmenté de 0,5 point de pourcentage, des
+obligations émises par la Confédération pour une période de dix ans (r) au cours de l'année fiscale
+concernée et des neuf années précédentes est déterminant:
+1.
+
+si le rendement est supérieur à zéro, la part de rendement se calcule au moyen de la formule
+suivante, en arrondissant le résultat au pourcentage entier le plus proche :
+
+2.
+
+si le rendement est nul ou négatif, la part de rendement est de 0 %.
 
 [H] Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
 
 (RS 831.40)
+
+45
+
+Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
+
+16
 
 Section VII
 Art. 27
@@ -1126,14 +1166,6 @@ f.
 la pension alimentaire que le conjoint divorcé ou imposé séparément selon l'article 10 obtient pour
 lui-même, ainsi que les contributions reçues par le détenteur de l'autorité parentale pour l'entretien
 d'enfants mineurs dont il a la garde.
-
-29
-36
-
-Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
-Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
-
-16
 
 Chapitre II
 Art. 28
@@ -1179,6 +1211,17 @@ g.
 la solde du service militaire et l'indemnité de fonction pour service de protection civile, ainsi que
 l'argent de poche des personnes astreintes au service civil ;
 
+Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
+Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
+9
+Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+27 Modifié par la loi du 18.12.2012 entrée en vigueur le 01.01.2013
+40 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+29
+36
+
+17
+
 gbis. la solde des sapeurs-pompiers de milice, jusqu'à concurrence d'un montant annuel de 9'000 francs,
 pour les activités liées à l'accomplissement de leurs tâches essentielles (exercices, services de
 piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la
@@ -1205,18 +1248,6 @@ jbis. les gains unitaires pour le montant qui ne dépasse pas le premier million
 participation à un jeu de grande envergure autorisé par la LJAr et de la participation en ligne à des
 jeux de casino autorisés par la LJAr ; jter. les gains provenant d'un jeu de petite envergure autorisé
 par la LJAr ;
-
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-Modifié par la loi du 18.12.2012 entrée en vigueur le 01.01.2013
-29 Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
-36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
-40 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-9
-
-27
-
-17
-
 k.
 
 les gains unitaires jusqu'à concurrence de 1'000 francs provenant d'un jeu d'adresse ou d'une loterie
@@ -1265,6 +1296,12 @@ c.
 
 les autres frais indispensables à l'exercice de la profession ; l'article 37, alinéa 1, lettre l est réservé ;
 
+30
+
+Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
+
+18
+
 d.
 
 ...
@@ -1293,14 +1330,6 @@ b.
 
 les pertes effectives sur des éléments de la fortune commerciale, à condition qu'elles aient été
 comptabilisées ;
-
-Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
-Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-30
-33
-
-18
 
 c.
 
@@ -1352,6 +1381,14 @@ b.
 le contribuable peut démontrer de manière crédible qu'il a entrepris tout ce qui est raisonnablement
 exigible pour se comporter conformément au droit.
 
+Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
+Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+30
+33
+
+19
+
 Art. 31a
 
 Déduction des dépenses de recherche et de développement 38
@@ -1374,14 +1411,6 @@ ces éléments.
 
 admis que si les réévaluations étaient autorisées par le droit commercial et que les pertes pouvaient
 être déduites conformément à l'article 35, alinéa 1, au moment de l'amortissement.
-
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-42 Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
-38
-31
-
-19
 
 Art. 33
 
@@ -1427,6 +1456,15 @@ délai raisonnable.
 nécessaires à celle-ci; n'en font pas partie, notamment, les biens qui ne sont utiles à l'entreprise que
 par leur valeur de placement ou leur rendement.
 
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+42 Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
+15 Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
+38
+31
+
+20
+
 Art. 35
 
 Déduction des pertes 1
@@ -1444,14 +1482,6 @@ assainissement.
 
 d'exploitation de l'entreprise à l'intérieur de la Suisse.
 4 L'article 6, alinéas 4 et 5, demeure réservé.
-
-15
-1
-
-Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-
-20
 
 Section IV
 Art. 36
@@ -1491,11 +1521,20 @@ d'un état locatif supérieur à 150'000 francs, seule la déduction des frais e
 
 son règlement d’application du 22.03.1989 (BLV 450.11.1)
 
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
+1
+
+18
+
+21
+
 Section V
 Art. 37
 
 Déductions générales
-Déductions générales 4, 8, 15, 21, 29, 30, 33, 36, 37, 41, 42
+Déductions générales 4, 8, 15, 21, 29, 30, 33, 36, 37, 41, 42, 45
 
 1 Sont déduits du revenu :
 
@@ -1506,26 +1545,8 @@ articles 23, 23a et 24, augmenté d'un montant de 50'000 francs ;
 
 b.
 
-les charges durables et 40% des rentes viagères versées par le débirentier ;
-
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
-4
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-8
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-15 Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-21 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-29 Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
-30 Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-37 Modifié par la loi du 05.03.2019 entrée en vigueur le 01.01.2020
-41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-42 Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
-18
-36
-
-21
+les charges durables et la part de rendement au sens de l'article 26, alinéa 3, lettre c, des prestations
+fondées sur des contrats de rentes viagères ou d'entretien viager ;
 
 c.
 
@@ -1552,6 +1573,23 @@ f.
 
 les primes et cotisations versées en vertu de la réglementation sur les allocations pour perte de gain
 [J] , des dispositions sur l'assurance-chômage[K] et l'assurance-accidents [L] obligatoire ;
+
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+15 Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
+21 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+29 Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
+30 Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
+33 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
+37 Modifié par la loi du 05.03.2019 entrée en vigueur le 01.01.2020
+41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+42 Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
+45 Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
+4
+8
+
+22
 
 g.
 
@@ -1589,9 +1627,6 @@ hbis. les frais liés au handicap du contribuable ou d'une personne à l'entreti
 lorsque le contribuable ou cette personne est handicapée au sens de la Loi fédérale
 du 13 décembre 2002 sur l'égalité pour les handicapés et que le contribuable supporte lui-même les
 frais ;
-
-22
-
 i.
 
 les dons en espèce et sous forme d'autres valeurs patrimoniales à des personnes morales qui ont
@@ -1617,6 +1652,8 @@ du 17 décembre 1976 sur les droits politiques,
 3.
 
 avoir obtenu au moins 3% des voix lors des dernières élections au parlement d'un canton ;
+
+23
 
 k.
 
@@ -1659,8 +1696,6 @@ prélevées du compte en ligne du joueur au cours de l'année fiscale, mais au p
 d’insolvabilité (RS 837.0)
 [L] Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
-23
-
 Section VI
 Art. 38
 
@@ -1691,6 +1726,12 @@ e.
 les impôts directs de la Confédération, des cantons et des communes ainsi que les impôts étrangers
 analogues.
 
+30
+
+Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
+
+24
+
 Chapitre IV
 Art. 39
 
@@ -1718,14 +1759,6 @@ Déduction pour personne à charge
 
 incapable de subvenir seule à ses besoins, pour autant que l'aide atteigne au moins ce montant et
 qu'aucun abattement ne soit accordé en application des articles 37, alinéa 1, lettre c et 43.
-
-30
-7
-
-Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
-Modifié par la loi du 14.12.2005 entrée en vigueur le 30.12.2005
-
-24
 
 Art. 41
 
@@ -1759,6 +1792,18 @@ contribuables visés à l'article 43, alinéa 2, lettre c.
 2 Pour les revenus nets ne dépassant pas 116'000 francs, la déduction supplémentaire se monte à :
 
 - 1'300 francs pour les couples mariés
+
+Modifié par la loi du 14.12.2005 entrée en vigueur le 30.12.2005
+Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
+21 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+38 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+7
+
+15
+
+25
+
 - 2'700 francs pour les famille monoparentales (art. 43, al. 2, let. c)
 - 1'000 francs pour chaque enfant mineur, en apprentissage ou aux études, dont les époux ou le parent
 assurent l'entretien complet.
@@ -1781,18 +1826,6 @@ Quotient familial 7
 1 Le revenu déterminant pour le taux d'imposition correspond au revenu imposable du contribuable,
 
 divisé par le total des parts résultant de sa situation de famille. L'alinéa 3 est réservé.
-
-Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-7
-Modifié par la loi du 14.12.2005 entrée en vigueur le 30.12.2005
-38 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-15
-21
-
-25
-
 2 Les parts sont les suivantes :
 
 a.
@@ -1833,6 +1866,13 @@ Situation de famille déterminante 1
 1 La situation de famille et les charges du contribuable sont celles qui existent à la fin de la période
 
 fiscale ou au jour où cesse l'assujettissement.
+7
+1
+
+Modifié par la loi du 14.12.2005 entrée en vigueur le 30.12.2005
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+
+26
 
 2 En cas d'assujettissement partiel, les déductions sociales et abattements ne sont accordés qu'en
 
@@ -1864,17 +1904,13 @@ Arrondis
 
 inférieures à 100 francs sont abandonnées.
 
-1
-
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-
-26
-
 Art. 47
 
 Taux d'imposition 3
 
 1 L'impôt sur le revenu dû pour une année est déterminé par catégorie, sur les bases suivantes :
+
+3
 
 -
 
@@ -1932,6 +1968,10 @@ Taux d'imposition 3
 
 13% pour la tranche de revenu comprise entre fr. 114'101 et fr. 136'900
 
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+
+27
+
 -
 
 13,5% pour la tranche de revenu comprise entre fr. 136'901 et fr. 162'600
@@ -1966,15 +2006,6 @@ Versements de capitaux remplaçant des prestations périodiques 34
 
 l'impôt se calcule compte tenu des autres revenus et des déductions autorisées, au taux qui serait
 applicable si une prestation annuelle était servie en lieu et place de la prestation unique.
-
-3
-34
-
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-
-27
-
 2 ...
 
 Art. 48a
@@ -2006,6 +2037,17 @@ Prestations en capital provenant de la prévoyance 7, 21, 41
 de décès, de dommages corporels permanents ou d'atteinte durable à la santé sont imposées
 séparément.
 
+Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
+7
+Modifié par la loi du 14.12.2005 entrée en vigueur le 30.12.2005
+21 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+34
+15
+
+28
+
 2 L'impôt est calculé sur la base de taux représentant le cinquième des taux d'imposition inscrits à
 
 l'article 47.
@@ -2027,18 +2069,6 @@ Objet 1
 
 1 L'impôt sur la fortune est perçu sur la fortune nette.
 2 La fortune grevée d'usufruit est imposable auprès de l'usufruitier.
-
-Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 14.12.2005 entrée en vigueur le 30.12.2005
-21 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-1
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-15
-7
-
-28
-
 3 Le mobilier de ménage et les objets personnels d'usage courant ne sont pas imposés.
 
 Art. 51
@@ -2074,6 +2104,12 @@ l'estimation fiscale des immeubles [M] .
 sont évalués selon les règles valables pour l'estimation fiscale des immeubles vaudois.
 [M] Loi du 18.11.1935 sur l'estimation fiscale des immeubles (BLV 642.21)
 
+1
+
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+
+29
+
 Art. 54
 
 Objets mobiliers 42
@@ -2096,14 +2132,6 @@ Fortune commerciale 15, 38
 sont estimés à la valeur déterminante pour l'impôt sur le revenu.
 
 2 N'est imposable que le 50% du patrimoine afférent aux droits visés à l'article 21c.
-
-Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
-Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-38 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-42
-15
-
-29
 
 Art. 56
 
@@ -2140,6 +2168,20 @@ exonérées aussi longtemps qu'elles ne sont pas exigibles.
 
 (RS 831.40)
 
+Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
+Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
+38 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+1
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+3
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+12 Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+42
+15
+
+30
+
 Art. 57a
 
 Evaluation des participations de collaborateur 26
@@ -2170,16 +2212,6 @@ Taux d'imposition
 -
 
 0,24°/oo pour les premiers fr. 30'000
-
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-12 Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
-41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-26 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
-1
-3
-
-30
 
 -
 
@@ -2220,6 +2252,17 @@ barèmes des articles 47 et 59, et des sommes en francs mentionnées aux article
 37, alinéa 1, lettres g et k, 37, alinéa 2, 39, 40, 42, alinéas 1 et 2, 43, alinéa 3, 54, alinéa 2 et 58 ; les
 montants sont arrondis aux cent francs supérieurs ou inférieurs pour l'impôt sur le revenu et aux mille
 francs supérieurs ou inférieurs pour l'impôt sur la fortune.
+
+Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+21 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+27 Modifié par la loi du 18.12.2012 entrée en vigueur le 01.01.2013
+31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+26
+1
+
+31
+
 2 L'adaptation correspond à l'augmentation de l'indice suisse des prix à la consommation depuis la
 
 dernière compensation jusqu'au 30 juin de l'année précédant la période fiscale. La compensation est
@@ -2250,18 +2293,6 @@ qui appartient à un contribuable exonéré de l'impôt sur le revenu ou sur le 
 d.
 
 ...
-
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-27 Modifié par la loi du 18.12.2012 entrée en vigueur le 01.01.2013
-31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-3
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-1
-
-21
-
-31
 
 2 Le bénéfice en capital réalisé lors de l'aliénation d'une participation à une société immobilière qui
 
@@ -2296,6 +2327,16 @@ Contribuable
 
 commun (art. 9), chacun est solidairement responsable du paiement de l'impôt dû par l'autre.
 
+1
+3
+6
+
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
+
+32
+
 3 Lorsque le gain immobilier est réalisé par un groupement de personnes ou par une communauté sans
 
 personnalité juridique, l'impôt est dû par la personne qui a agi pour le compte du groupement ou de la
@@ -2310,8 +2351,6 @@ Aliénation
 
 vente, l'expropriation ou la cession d'une part de propriété commune.
 2 Sont assimilés à l'aliénation de tout ou partie de l'immeuble :
-
-6
 
 a.
 
@@ -2337,10 +2376,6 @@ d'un usufruit, d'un droit d'habitation) ou les restrictions de droit public à l
 que l'expropriation matérielle), lorsque celles-ci limitent l'exploitation ou diminuent la valeur vénale
 de tout ou partie de l'immeuble de manière durable et importante et qu'elles donnent lieu à une
 indemnité, ainsi que l'abandon ou la cession de ces servitudes contre une indemnité;
-
-Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
-
-32
 
 f.
 
@@ -2379,6 +2414,15 @@ en cas d'un remembrement opéré soit en vue d'un remaniement parcellaire, de l'
 plan de quartier, de rectification de limites ou d'arrondissement d'une aire agricole, soit dans le cadre
 d'une procédure d'expropriation ou en raison d'une expropriation imminente;
 
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
+36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
+1
+
+30
+
+33
+
 e.
 
 en cas d'aliénation totale ou partielle d'un immeuble agricole ou sylvicole, à condition que le produit
@@ -2412,15 +2456,6 @@ Base de calcul, principe 1
 augmenté des impenses.
 2 L'article 68 est réservé.
 
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
-36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
-1
-
-30
-
-33
-
 3 Le gain immobilier, imposable en vertu de l'article 61, alinéa 1, lettre c, est déterminé selon les règles
 
 applicables aux biens faisant partie de la fortune commerciale.
@@ -2447,6 +2482,14 @@ augmenté des impenses.
 
 l'immeuble est transféré au Registre foncier ou celle de l'acte ou du fait qui donne lieu au transfert
 économique de l'immeuble selon l'article 64, alinéa 2.
+
+1
+12
+
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+
+34
 
 Art. 68
 
@@ -2482,15 +2525,6 @@ Aliénation partielle
 
 circonstances pour établir le gain imposable, notamment de l'importance, de la nature et de la situation
 de la parcelle par rapport à l'ensemble de l'immeuble.
-
-12
-30
-
-Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
-
-34
-
 2 En cas de report partiel d'imposition, le gain imposable est déterminé en fonction de l'importance de
 
 la part donnant lieu à imposition par rapport à la valeur globale de l'immeuble.
@@ -2522,6 +2556,15 @@ le coût de travaux d'utilité publique mis à la charge du propriétaire ;
 e.
 
 l'acquisition et le rachat de servitudes ;
+
+Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
+22 Modifié par la loi du 11.01.2011 entrée en vigueur le 01.04.2011
+35 Modifié par la loi du 24.04.2018 entrée en vigueur le 01.09.2018
+12
+30
+
+35
 
 f.
 
@@ -2569,14 +2612,6 @@ Produit de l'aliénation
 1 Le produit de l'aliénation est le montant total des prestations pécuniaires ou appréciables en argent
 
 que l'acquéreur verse ou s'engage à verser à l'aliénateur ou à des tiers au profit de ce dernier.
-
-22
-35
-
-Modifié par la loi du 11.01.2011 entrée en vigueur le 01.04.2011
-Modifié par la loi du 24.04.2018 entrée en vigueur le 01.09.2018
-
-35
 
 2 Sont ajoutés au produit de l'aliénation les prestations obtenues par l'aliénateur pour la constitution ou
 
@@ -2852,7 +2887,7 @@ Définition de la personne morale
 
 Art. 84
 
-Définition de la personne morale 12
+Définition de la personne morale 12, 45
 
 1 Les personnes morales soumises à l'impôt sont :
 
@@ -2868,21 +2903,21 @@ les associations, fondations et autres personnes morales.
 Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
 Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
 12 Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+45 Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
 1
 3
 
 40
 
-2 Les placements collectifs qui possèdent des immeubles en propriété directe au sens de l'article 58 de
+2 Les placements collectifs qui possèdent des immeubles en propriété directe au sens des articles 58
 
-la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (LPCC)[P] sont assimilés aux
-autres personnes morales. Les sociétés d'investissement à capital fixe au sens de l'article 110 LPCC
-sont imposées comme des sociétés de capitaux.
+ou 118a de la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux (LPCC) sont
+assimilés aux autres personnes morales. Les sociétés d'investissement à capital fixe au sens de
+l'article 110 LPCC sont imposées comme des sociétés de capitaux.
 3 Les personnes morales étrangères ainsi que les sociétés commerciales et les communautés
 
 étrangères de personnes sans personnalité juridique sont assimilées aux personnes morales suisses
 dont elles se rapprochent le plus par leur forme juridique ou leur structure effective.
-[P] Loi fédérale du 23.06.2006 sur les placements collectifs de capitaux (RS 951.31)
 
 Chapitre II
 Art. 85
@@ -2940,12 +2975,6 @@ usines, ateliers, comptoirs de vente, représentations permanentes, mines et aut
 de ressources naturelles, ainsi que les chantiers de construction ou de montage d'une durée d'au
 moins douze mois.
 
-36
-
-Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
-
-41
-
 Art. 87
 
 Etendue de l'assujettissement
@@ -2953,6 +2982,12 @@ Etendue de l'assujettissement
 1 L'assujettissement fondé sur un rattachement personnel est illimité; il ne s'étend toutefois pas aux
 
 entreprises, aux établissements stables et aux immeubles situés hors du canton.
+
+36
+
+Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
+
+41
 
 2 L'assujettissement fondé sur un rattachement économique est limité à la partie du bénéfice et du
 
@@ -3006,17 +3041,17 @@ concernant l'interdiction de la double imposition intercantonale , applicables p
 
 personne morale reprise doivent être acquittés par la personne morale reprenante.
 
+7 Le transfert temporaire de siège à l'étranger ainsi que toutes les autres mesures au sens de la
+
+législation fédérale sur l'approvisionnement économique du pays [P] ne sont pas assimilés à la fin de
+l'assujettissement.
+[P] Loi fédérale du 08.10.1982 sur l’approvisionnement économique du pays (RS 531)
+
 1
 
 Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
 
 42
-
-7 Le transfert temporaire de siège à l'étranger ainsi que toutes les autres mesures au sens de la
-
-législation fédérale sur l'approvisionnement économique du pays [Q] ne sont pas assimilés à la fin de
-l'assujettissement.
-[Q] Loi fédérale du 08.10.1982 sur l’approvisionnement économique du pays (RS 531)
 
 Chapitre IV
 Art. 89
@@ -3076,6 +3111,11 @@ c.
 les communes, les associations de communes, les fédérations de communes et les agglomérations
 vaudoises, leurs établissements et fonds sans personnalité juridique ;
 
+d.
+
+les Eglises officielles et leurs paroisses sur le bénéfice et le capital exclusivement et irrévocablement
+affectés à leurs tâches ;
+
 Modifié par la loi du 03.05.2005 entrée en vigueur le 01.07.2005
 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
 12 Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
@@ -3085,11 +3125,6 @@ Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
 9
 
 43
-
-d.
-
-les Eglises officielles et leurs paroisses sur le bénéfice et le capital exclusivement et irrévocablement
-affectés à leurs tâches ;
 
 e.
 
@@ -3152,8 +3187,6 @@ amortissements, aux provisions et à la déduction des pertes s'appliquent par a
 à l'impôt complémentaire sur les immeubles.
 [N] Loi fédérale du 14.12.1990 sur l'impôt fédéral direct (RS 642.11)
 
-44
-
 Art. 91
 
 Exonérations temporaires des personnes morales
@@ -3163,6 +3196,8 @@ Exonérations temporaires des personnes morales
 servent les intérêts économiques du canton, pour l'année de fondation de l'entreprise et pour les neuf
 années suivantes. La modification importante de l'activité de l'entreprise peut être assimilée à une
 fondation nouvelle.
+
+44
 
 Titre II
 
@@ -3212,7 +3247,7 @@ b.
 tous les prélèvements opérés sur le résultat commercial, avant le calcul du solde du compte de
 résultats, qui ne servent pas à couvrir des dépenses justifiées par l'usage commercial, tels que :
 
-38
+c.
 
 -
 
@@ -3232,13 +3267,7 @@ la libération du capital propre au moyen de fonds appartenant à la personne mo
 condition qu'ils proviennent de réserves constituées par des bénéfices qui n'ont pas été
 imposés;
 
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-
-45
-
 -
-
-c.
 
 les distributions ouvertes ou dissimulées de bénéfice et les avantages procurés à des tiers qui
 ne sont pas justifiés par l'usage commercial;
@@ -3249,6 +3278,11 @@ capital, les bénéfices de réévaluation et de liquidation, sous réserve de l
 2 Le bénéfice net imposable des personnes morales qui n'établissent pas de compte de résultats se
 
 détermine d'après l'alinéa 1 qui est applicable par analogie.
+38
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+
+45
 
 3 Les prestations que des entreprises d'économie mixte remplissant une tâche d'intérêt public
 
@@ -3270,7 +3304,7 @@ révisée du 29 novembre 2000 désignant la Suisse ;
 
 b.
 
-les brevets au sens de la loi du 25 juin 1954 sur les brevets[R] ;
+les brevets au sens de la loi du 25 juin 1954 sur les brevets[Q] ;
 
 c.
 
@@ -3285,12 +3319,12 @@ que la prolongation de leur durée ;
 
 b.
 
-les topographies protégées en vertu de la loi du 9 octobre 1992 sur les topographies[S] ;
+les topographies protégées en vertu de la loi du 9 octobre 1992 sur les topographies[R] ;
 
 c.
 
 les variétés végétales protégées en vertu de la loi fédérale du 20 mars 1975 sur la protection des
-obtentions végétales[T] ;
+obtentions végétales[S] ;
 
 d.
 
@@ -3299,21 +3333,15 @@ les données protégées en vertu de la loi du 15 décembre 2000 sur les produit
 e.
 
 les rapports protégés en vertu d'une disposition d'exécution de la loi du 29 avril 1998 sur
-l'agriculture[U] ;
+l'agriculture[T] ;
 
 f.
 
 les droits étrangers correspondant aux droits visés aux lettres a à e.
-[R] Loi fédérale du 25.06.1054 sur les brevets d’invention (RS 232.14)
-[S] Loi fédérale du 09.10.1992 sur la protection des topographies (RS 231.2)
-[T] Loi fédérale du 20.03.1975 sur la protection des obtentions végétales (RS 232.16)
-[U] Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-
-38
-
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-
-46
+[Q] Loi fédérale du 25.06.1054 sur les brevets d’invention (RS 232.14)
+[R] Loi fédérale du 09.10.1992 sur la protection des topographies (RS 231.2)
+[S] Loi fédérale du 20.03.1975 sur la protection des obtentions végétales (RS 232.16)
+[T] Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
 
 Art. 94b
 
@@ -3328,6 +3356,12 @@ brevet ou droit comparable (quotient Nexus) avec une réduction de 60%.
 
 déterminé en soustrayant du bénéfice net de chacun de ces produits 6% des coûts attribués à ces
 produits ainsi que la rémunération de la marque.
+
+38
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+
+46
 
 3 Lorsque le bénéfice net provenant de brevets et de droits comparables est imposé pour la première
 
@@ -3379,16 +3413,6 @@ b.
 les versements à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition
 que toute utilisation contraire à leur but soit exclue ;
 
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
-30 Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
-33 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
-41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-38
-8
-
-47
-
 c.
 
 les dons en espèces et sous forme d'autres valeurs patrimoniales à des personnes morales qui ont
@@ -3413,6 +3437,16 @@ f.
 les sanctions visant à réduire le bénéfice, dans la mesure où elles n'ont pas de caractère pénal.
 
 2 Ne font notamment pas partie des charges justifiées par l'usage commercial:
+
+Modifié par la loi du 14.12.2005 entrée en vigueur le 01.01.2006
+Modifié par la loi du 07.10.2014 entrée en vigueur le 01.01.2015
+33 Modifié par la loi du 14.12.2016 entrée en vigueur le 01.01.2017
+41 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+8
+
+30
+
+47
 
 a.
 
@@ -3454,7 +3488,7 @@ dépassant de 50% les dépenses de recherche et de développement justifiées pa
 2 Sont réputées recherche et développement la recherche scientifique et l'innovation fondée sur la
 
 science au sens de l'article 2 de la loi fédérale du 14 décembre 2012 sur l'encouragement de la
-recherche et de l'innovation[V].
+recherche et de l'innovation[U].
 3 Une déduction augmentée est admissible pour :
 
 a.
@@ -3467,17 +3501,11 @@ b.
 
 80% des dépenses pour les travaux de recherche et de développement facturés par des tiers.
 
-38
-
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-
-48
-
 4 Si le mandant des travaux de recherche et de développement est habilité à effectuer la déduction, le
 
 mandataire n'a droit à aucune déduction à ce titre.
 
-[V] Loi fédérale du 14.12.2012 sur l’encouragement de la recherche et de l’innovation (RS 420.1)
+[U] Loi fédérale du 14.12.2012 sur l’encouragement de la recherche et de l’innovation (RS 420.1)
 
 Art. 95b
 
@@ -3494,6 +3522,12 @@ Art. 96
 Eléments sans influence sur le résultat
 
 1 Ne constituent pas un bénéfice imposable :
+
+38
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+
+48
 
 a.
 
@@ -3541,14 +3575,6 @@ ainsi que d'éléments qui font partie des biens immobilisés de l'exploitation;
 fille une société de capitaux ou une société coopérative dont la société de capitaux ou la société
 coopérative qui la transfère possède au moins 20% du capital-actions ou du capital social.
 
-38
-4
-
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-
-49
-
 2 En cas de transfert à une société fille au sens de l'alinéa 1, lettre d, les réserves latentes transférées
 
 sont imposées ultérieurement conformément à la procédure prévue aux articles 207 à 209, dans la
@@ -3571,6 +3597,14 @@ a.
 b.
 
 ...
+
+4
+38
+
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+
+49
 
 4 Si, dans les cinq ans qui suivent un transfert selon l'alinéa 3, les éléments de patrimoine transférés
 
@@ -3607,13 +3641,6 @@ société, ou d'une participation de 10% au moins au bénéfice et aux réserves
 d'exploitations, de parties distinctes d'exploitation ou de fonctions de l'étranger à une entreprise ou un
 établissement stable situé en Suisse, la fin d'une exonération visée à l'article 90, ainsi que le transfert
 en Suisse du siège ou du lieu de l'administration effective.
-
-38
-
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-
-50
-
 3 Les réserves latentes déclarées doivent être amorties annuellement au taux appliqué sur le plan fiscal
 
 à l'amortissement des valeurs patrimoniales concernées.
@@ -3636,6 +3663,12 @@ d'exploitations, de parties distinctes d'exploitation ou de fonctions de Suisse 
 établissement stable situé à l'étranger, le passage à une exonération prévue par l'article 90 ainsi que le
 transfert à l'étranger du siège ou du lieu de l'administration effective.
 
+38
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+
+50
+
 Art. 99
 
 Amortissements 15, 31
@@ -3643,7 +3676,7 @@ Amortissements 15, 31
 1 Les amortissements des actifs justifiés par l'usage commercial sont autorisés, à condition qu'ils
 
 soient comptabilisés ou, en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957,
-alinéa 2 CO[W], qu'ils apparaissent dans un plan spécial d'amortissements.
+alinéa 2 CO[V], qu'ils apparaissent dans un plan spécial d'amortissements.
 2 En général, les amortissements sont calculés sur la base de la valeur effective des différents
 
 éléments de fortune ou doivent être répartis en fonction de la durée probable d'utilisation de chacun de
@@ -3656,7 +3689,7 @@ admis que si les réévaluations étaient autorisées par le droit commercial et
 
 participations qui remplissent les conditions prévues à l'article 107, alinéa 4, lettre b sont ajoutés au
 bénéfice imposable dans la mesure où ils ne sont plus justifiés.
-[W] Code des obligations du 30 mars 1911, RS 220
+[V] Code des obligations du 30 mars 1911, RS 220
 
 Art. 100
 
@@ -3681,14 +3714,6 @@ d.
 les futurs mandats de recherche et de développement confiés à des tiers, jusqu'à 10% au plus du
 bénéfice imposable, mais au total jusqu'à un million de francs au maximum.
 
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-38
-15
-
-51
-
 2 Les provisions qui ne se justifient plus sont ajoutées au bénéfice imposable.
 
 Art. 101
@@ -3705,6 +3730,17 @@ d'immeubles par des biens mobiliers est réservée.
 nouvelle participation si la participation aliénée était égale à 10% au moins du capital-actions ou du
 capital social ou à 10% au moins du bénéfice et des réserves de l'autre société et si la société de
 capitaux ou la société coopérative l'a détenue pendant au moins un an.
+
+15
+31
+4
+
+Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
+
+51
+
 2 Lorsque le remploi n'intervient pas pendant le même exercice, une provision correspondant aux
 
 réserves latentes dégagées peut être constituée. Cette provision doit être dissoute et utilisée à
@@ -3746,16 +3782,6 @@ Personnes morales poursuivant des buts idéaux 32
 autant qu'ils n'excèdent pas 20'000 francs et qu'ils soient affectés exclusivement et irrévocablement à
 ces buts.
 
-Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
-Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-12 Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
-32 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2018
-4
-
-15
-
-52
-
 Art. 104
 
 Déduction des pertes 1
@@ -3773,6 +3799,16 @@ alinéa 1, lettre a.
 
 à l'intérieur de la Suisse.
 
+12
+32
+1
+
+Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2018
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+
+52
+
 Chapitre II
 
 Calcul de l'impôt
@@ -3783,13 +3819,17 @@ Sociétés de capitaux et coopératives
 
 Art. 105
 
-Taux 28, 31
+Taux 28, 31, 43
 
-1 L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de 3 1/3% du
+1 L'impôt sur le bénéfice des sociétés de capitaux et des sociétés coopératives est de 3,1/3 % pour la
 
-bénéfice net. L'article 277c demeure réservé.
+tranche de bénéfice net imposable dans le Canton de Vaud jusqu'à 10 millions de francs. Pour la
+tranche excédentaire de bénéfice net imposable dans le Canton de Vaud, le taux est de 3,75%.
 
 2 Le taux de l'impôt peut être majoré dans des cas particuliers en lien avec les relations internationales.
+3 Pour le calcul du bénéfice net imposable dans le Canton de Vaud, les fractions inférieures à 100
+
+francs sont abandonnées.
 
 Art. 106
 
@@ -3810,16 +3850,6 @@ elle participe pour 10% au moins au bénéfice et aux réserves d'une autre soci
 c.
 
 elle détient des droits de participation d'une valeur vénale de un million de francs au moins.
-
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 30.04.2013 entrée en vigueur le 01.01.2013
-31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-15 Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-1
-
-28
-
-53
 
 Art. 107
 
@@ -3848,6 +3878,16 @@ les bénéfices de réévaluation provenant de participations.
 
 participation ne fait pas l'objet d'un amortissement qui est lié à ce rendement et porté en diminution du
 bénéfice net imposable (art. 94ss).
+Modifié par la loi du 30.04.2013 entrée en vigueur le 01.01.2013
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+43 Modifié par la loi du 03.10.2023 entrée en vigueur le 01.01.2025
+15 Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
+38 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+28
+31
+
+53
+
 4 Les bénéfices en capital n'entrent dans le calcul de la réduction que :
 
 a.
@@ -3870,7 +3910,7 @@ injustifiée lorsque les bénéfices en capital et les pertes en capital ou les 
 participations au sens des articles 99, 106 et 107 sont en relation de cause à effet.
 6 En ce qui concerne les sociétés mères de banques d'importance systémique au sens de l'article 7,
 
-alinéa 1 de la loi du 8 novembre 1934 sur les banques (LB)[X], ne sont pas pris en compte pour le calcul
+alinéa 1 de la loi du 8 novembre 1934 sur les banques (LB)[W], ne sont pas pris en compte pour le calcul
 du rendement net au sens de l'alinéa 1 les frais de financement relatifs aux emprunts suivants et la
 créance inscrite au bilan à la suite du transfert au sein du groupe des fonds provenant des emprunts
 suivants :
@@ -3883,15 +3923,7 @@ b.
 
 instruments de dette destinés à absorber les pertes en présence de mesures en cas d'insolvabilité au
 sens des articles 28 à 32 LB.
-[X] Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
-
-15
-38
-
-Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-
-54
+[W] Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
 
 Section II
 Art. 108
@@ -3925,6 +3957,12 @@ d.
 
 2 ...
 
+31
+
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+
+54
+
 Art. 110
 
 ... 38
@@ -3940,27 +3978,20 @@ placements collectifs pour leurs immeubles en propriété directe
 Art. 111
 
 Associations, fondations, autres personnes morales et placements collectifs de
-capitaux 12, 32, 39
+capitaux 12, 32, 39, 43
 
-1 L'impôt sur le bénéfice des associations, fondations et autres personnes morales est de 3 1/3% du
+1 L'impôt sur le bénéfice des associations, fondations et autres personnes morales est de 3,1/3 % pour
 
-bénéfice net.
-
+la tranche de bénéfice net imposable dans le Canton de Vaud jusqu'à 10 millions de francs. Pour la
+tranche excédentaire de bénéfice net imposable dans le Canton de Vaud, le taux est de 3,75%.
 1bis L'impôt sur le bénéfice des placements collectifs de capitaux qui possèdent des immeubles en
 
 propriété directe est de 4.75% du bénéfice net.
 
 2 Le bénéfice n'est pas imposé lorsqu'il n'excède pas 20'000 francs.
+3 Pour le calcul du bénéfice net imposable dans le Canton de Vaud, les fractions inférieures à 100
 
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-12 Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
-32 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2018
-39 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-31
-38
-
-55
+francs sont abandonnées.
 
 Titre III
 
@@ -3984,13 +4015,23 @@ Section II
 Art. 113
 
 Sociétés de capitaux et coopératives
-Définition du capital propre
+Définition du capital propre 43
 
 1 Le capital propre imposable des sociétés de capitaux et des sociétés coopératives comprend le
 
 capital-actions ou le capital social libéré, les réserves ouvertes et les réserves latentes constituées au
-moyen de bénéfices imposés. L'article 117 est réservé.
+moyen de bénéfices imposés ainsi que celles déclarées au titre de l'article 98a.
 2 Est imposable au moins le capital-actions ou le capital social libéré.
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+32 Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2018
+39 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+43 Modifié par la loi du 03.10.2023 entrée en vigueur le 01.01.2025
+38
+12
+
+55
 
 Art. 114
 
@@ -4014,8 +4055,6 @@ est perçu sur la fortune nette.
 
 physiques.
 
-56
-
 Section IV
 
 Associations, fondations, autres personnes morales et
@@ -4031,8 +4070,8 @@ capitaux 12, 28
 
 collectifs pour leurs immeubles en propriété directe correspond à leur fortune nette, déterminée
 conformément aux dispositions applicables aux personnes physiques, y compris pour le maximum
-d'imposition prévu à l'article 8 de la loi du 5 décembre 1956 sur les impôts communaux (LICom)[Y] .
-[Y] Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
+d'imposition prévu à l'article 8 de la loi du 5 décembre 1956 sur les impôts communaux (LICom)[X] .
+[X] Loi du 05.12.1956 sur les impôts communaux (BLV 650.11)
 
 Chapitre II
 Art. 117
@@ -4049,6 +4088,22 @@ Taux 3, 9, 12, 20, 23, 31, 38
 
 1 L'impôt sur le capital est de 0,6‰ du capital propre imposable.
 2 ...
+
+Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+Modifié par la loi du 30.04.2013 entrée en vigueur le 01.01.2013
+31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+3
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+9
+Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+20 Modifié par la loi du 28.09.2010 entrée en vigueur le 01.01.2011
+23 Modifié par la loi du 11.10.2011 entrée en vigueur le 01.01.2012
+38 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
+12
+28
+
+56
+
 3 ...
 4 L'impôt sur le capital des associations, fondations, autres personnes morales et placements collectifs
 
@@ -4066,22 +4121,6 @@ Imputation de l'impôt 15, 31
 1 L'impôt sur le bénéfice dû par les sociétés de capitaux et les sociétés coopératives est imputé sur
 
 l'impôt sur le capital.
-
-Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 30.04.2013 entrée en vigueur le 01.01.2013
-31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-3
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-9
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-20 Modifié par la loi du 28.09.2010 entrée en vigueur le 01.01.2011
-23 Modifié par la loi du 11.10.2011 entrée en vigueur le 01.01.2012
-38 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.01.2020
-15 Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-12
-28
-
-57
 
 Titre IV
 Art. 119
@@ -4118,6 +4157,17 @@ Détermination du capital propre 42
 1bis Si les comptes annuels sont établis dans une monnaie étrangère, le capital propre imposable doit
 
 être converti en francs suisses. Le taux de change (vente) à la fin de la période fiscale est déterminant.
+
+Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+1
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+42 Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
+15
+31
+
+57
+
 2 Si la durée de la période fiscale est inférieure ou supérieure à douze mois, l'impôt sur le capital fait
 
 l'objet d'une réduction ou d'une augmentation proportionnelle au rapport existant entre la période
@@ -4128,14 +4178,6 @@ Art. 122
 Taux d'imposition
 
 1 Sont applicables les taux d'imposition en vigueur à la fin de la période fiscale.
-
-1
-42
-
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 20.12.2022 entrée en vigueur le 01.01.2023
-
-58
 
 Titre V
 Art. 123
@@ -4187,6 +4229,14 @@ avoirs matériels et immatériels de l'entreprise tels qu'ils ressortent du bila
 
 taux de 10%, sont ajoutés aux capitaux investis.
 
+1
+15
+
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
+
+58
+
 Art. 126
 
 Taux 3, 12, 28, 31
@@ -4195,20 +4245,6 @@ Taux 3, 12, 28, 31
 
 gros, de 0,14‰ sur celles des entreprises de fabrication et de 0,28‰ sur les autres recettes brutes.
 L'article 277d demeure réservé.
-
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 09.09.2008 entrée en vigueur le 01.01.2009
-3
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-12 Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
-28 Modifié par la loi du 30.04.2013 entrée en vigueur le 01.01.2013
-31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-1
-
-15
-
-59
-
 2 Pour les associations, fondations, autres personnes morales et placements collectifs pour leurs
 
 immeubles en propriété directe, l'impôt minimum se calcule au taux de 0,075‰ sur les recettes brutes
@@ -4252,11 +4288,22 @@ immeubles d'habitation à caractère social.
 
 civile entière.
 
-3 Il n'est pas tenu compte d'un changement de l'affectation de l'immeuble en cours d'année [Z] .
+3 Il n'est pas tenu compte d'un changement de l'affectation de l'immeuble en cours d'année [Y] .
 
-[Z] Voir règlement du 02.12.2002 sur l’imposition complémentaire des immeubles appartenant aux
+[Y] Voir règlement du 02.12.2002 sur l’imposition complémentaire des immeubles appartenant aux
 
 sociétés et fondations (BLV 642.11.9.5)
+
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+28 Modifié par la loi du 30.04.2013 entrée en vigueur le 01.01.2013
+31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+18 Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+3
+
+12
+
+59
 
 Art. 129
 
@@ -4266,15 +4313,10 @@ Remboursement de l'impôt
 
 mutation, l'impôt complémentaire est remboursé à l'aliénateur, mais au plus jusqu'à concurrence de
 quinze fois son montant annuel. En aucun cas la somme à rembourser ne pourra excéder le montant
-du droit de mutation payé [Z] .
-[Z] Voir règlement du 02.12.2002 sur l’imposition complémentaire des immeubles appartenant aux
+du droit de mutation payé [Y] .
+[Y] Voir règlement du 02.12.2002 sur l’imposition complémentaire des immeubles appartenant aux
 
 sociétés et fondations (BLV 642.11.9.5)
-18
-
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-
-60
 
 Partie IV
 
@@ -4327,6 +4369,14 @@ c.
 les prestations au sens de l'article 18, alinéa 3, de la loi fédérale du 20 décembre 1946 sur
 l'assurance-vieillesse et survivants (LAVS).
 
+39
+26
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
+
+60
+
 3 Les prestations en nature et les pourboires sont évalués, en règle générale, selon les normes de
 
 l'assurance-vieillesse et survivants fédérale.
@@ -4339,17 +4389,6 @@ Principes régissant l'établissement des barèmes 1, 39
 
 physiques (art. 47). Les taux prévus aux articles 48 et 49 sont applicables aux prestations en capital à
 l'exclusion de celles fondées selon l'article 131, alinéa 2, lettre c.
-
-39
-26
-1
-
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-
-61
-
 2 Le même barème s'applique dans tout le canton. Les retenues comprennent les impôts fédéral,
 
 cantonal et communal. L'impôt communal est perçu en tenant compte de la charge fiscale moyenne
@@ -4396,6 +4435,17 @@ Collaboration du débiteur de la prestation imposable 29
 
 1 Le débiteur de la prestation imposable a l'obligation :
 
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+21 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+34 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+29 Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
+1
+
+39
+
+61
+
 a.
 
 de retenir l'impôt dû à l'échéance des prestations en espèces et de prélever auprès du contribuable
@@ -4414,14 +4464,6 @@ perception de l'impôt.
 2 L'impôt doit également être retenu lorsque le contribuable, domicilié ou en séjour dans un autre
 
 canton, serait soumis à l'imposition à la source s'il était assujetti à l'impôt dans le canton.
-Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-39 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-29 Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
-21
-34
-
-62
 
 3 Le débiteur de la prestation imposable est responsable du paiement de l'impôt à la source.
 4 Le débiteur de la prestation imposable qui respecte les obligations de procédure reçoit une
@@ -4475,6 +4517,13 @@ en font la demande, être soumises à une taxation ultérieure selon la procédu
 2 La demande s'étend également au conjoint qui vit en ménage commun avec la personne qui a
 
 demandé une taxation ordinaire ultérieure.
+39
+12
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+
+62
 
 3 La demande doit avoir été déposée au plus tard le 31 mars de
 
@@ -4483,14 +4532,6 @@ concernée. Les personnes qui quittent la Suisse doivent avoir demandé la taxat
 au moment du dépôt de la déclaration de départ.
 4 La taxation ordinaire ultérieure s'applique jusqu'à la fin de l'assujettissement à l'impôt à la source.
 5 Le montant de l'impôt perçu à la source est imputé sans intérêts.
-
-39
-12
-
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
-
-63
 
 Art. 137b
 
@@ -4546,17 +4587,17 @@ un autre canton.
 
 montant de l'impôt retenu. Elle verse les impôts encaissés à l'autorité fiscale compétente.
 
-5 Le droit à une commission de perception selon l'article 135, alinéa 4, est transféré à la caisse de
-
-compensation AVS compétente.
-
 Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
 39 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
 12
 21
 
-64
+63
+
+5 Le droit à une commission de perception selon l'article 135, alinéa 4, est transféré à la caisse de
+
+compensation AVS compétente.
 
 Titre II
 
@@ -4609,12 +4650,6 @@ Administrateurs 26, 39
 personnes morales ayant leur siège ou leur administration effective dans le canton doivent l'impôt sur
 les tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et autres
 rémunérations qui leur sont versés. Il en va de même si ces rémunérations sont versées à un tiers.
-2 Les personnes domiciliées à l'étranger qui sont membres de l'administration ou de la direction
-
-d'entreprises étrangères ayant un établissement stable dans le canton doivent l'impôt sur les
-tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et autres
-rémunérations qui leur sont versés par l'intermédiaire de l'établissement stable.
-3 Le taux de l'impôt est prévu par la loi annuelle d'impôt .
 
 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
@@ -4622,7 +4657,14 @@ Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
 39
 9
 
-65
+64
+
+2 Les personnes domiciliées à l'étranger qui sont membres de l'administration ou de la direction
+
+d'entreprises étrangères ayant un établissement stable dans le canton doivent l'impôt sur les
+tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et autres
+rémunérations qui leur sont versés par l'intermédiaire de l'établissement stable.
+3 Le taux de l'impôt est prévu par la loi annuelle d'impôt .
 
 Art. 141
 
@@ -4679,6 +4721,14 @@ d'un employeur ayant son siège ou un établissement stable dans le canton doive
 prestations conformément aux articles 130, 131, 132 et 133 ; les marins travaillant à bord de navires de
 haute mer sont exemptés de cet impôt.
 
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+34 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+39
+9
+
+65
+
 Art. 144a
 
 Bénéficiaires de participations de collaborateur 26
@@ -4687,16 +4737,6 @@ Bénéficiaires de participations de collaborateur 26
 
 argent provenant de participations de collaborateur au sens de l'article 20b, alinéa 3 sont imposées
 proportionnellement sur ces avantages en vertu de l'article 20d.
-
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-34 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-26 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
-39
-9
-
-66
-
 2 Le taux de l'impôt est prévu par la loi annuelle d'impôt.
 
 Art. 145
@@ -4762,10 +4802,6 @@ Art. 147
 Collaboration du débiteur de la prestation imposable 26
 
 1 Les dispositions de l'article 135 sont applicables.
-2 Au surplus le débiteur des prestations imposables a l'obligation de verser la part proportionnelle de
-
-l'impôt sur les options de collaborateur exercées à l'étranger ; l'employeur doit la part proportionnelle
-de l'impôt même si l'avantage appréciable en argent est versé par une société du groupe à l'étranger.
 
 26
 39
@@ -4773,7 +4809,12 @@ de l'impôt même si l'avantage appréciable en argent est versé par une socié
 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
 
-67
+66
+
+2 Au surplus le débiteur des prestations imposables a l'obligation de verser la part proportionnelle de
+
+l'impôt sur les options de collaborateur exercées à l'étranger ; l'employeur doit la part proportionnelle
+de l'impôt même si l'avantage appréciable en argent est versé par une société du groupe à l'étranger.
 
 Art. 147a
 
@@ -4809,9 +4850,9 @@ Dispositions d'application
 
 1 Le Conseil d'Etat arrête les dispositions d'application relatives à l'imposition à la source des
 
-personnes physiques et morales[AA] .
+personnes physiques et morales[Z] .
 
-[AA] Règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
+[Z] Règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
 
 Partie V
 
@@ -4833,6 +4874,14 @@ compétence.
 
 des instructions générales aux organes chargés d'appliquer la loi.
 
+39
+5
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
+
+67
+
 Art. 151
 
 Autorité administrative
@@ -4841,14 +4890,6 @@ Autorité administrative
 
 donne les instructions nécessaires pour assurer une application juste et uniforme de la loi et de ses
 dispositions d'exécution.
-
-39
-5
-
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-
-68
 
 Art. 152
 
@@ -4905,6 +4946,14 @@ personnes morales sont chargés de percevoir les impôts. Ils ont qualité de ma
 tant dans les procédures de recouvrement que dans les procédures associées, y compris lorsque l'Etat
 perçoit les impôts communaux.
 
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
+21 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+1
+5
+
+68
+
 Titre II
 
 Principes généraux de procédure
@@ -4920,16 +4969,6 @@ Récusation 10, 16
 1 La récusation des autorités fiscales est traitée conformément à la loi sur la procédure administrative
 [D] .
 
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-21 Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-10 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
-16 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-1
-5
-
-69
-
 2…
 3 Les litiges en matière de récusation sont tranchés par le département en charge des finances. Ces
 
@@ -4944,15 +4983,15 @@ Secret fiscal 5
 
 secret sur les faits dont elles ont connaissance dans l'exercice de leurs fonctions ainsi que sur les
 délibérations des autorités et refuser aux tiers la consultation des dossiers fiscaux. Les dispositions de
-la loi sur le personnel de l'Etat de Vaud [AB] et de la loi sur l'information [AC] , ainsi que celles du Code
-pénal suisse [AD] sont applicables.
+la loi sur le personnel de l'Etat de Vaud [AA] et de la loi sur l'information [AB] , ainsi que celles du Code
+pénal suisse [AC] sont applicables.
 2 Des renseignements peuvent être communiqués dans la mesure où une base légale fédérale ou
 
 cantonale le prévoit expressément.
 
-[AB] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[AC] Loi du 24.09.2002 sur l'information (BLV 170.21)
-[AD] Code pénal suisse du 21.12.1937, RS 311.0
+[AA] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[AB] Loi du 24.09.2002 sur l'information (BLV 170.21)
+[AC] Code pénal suisse du 21.12.1937, RS 311.0
 
 Art. 158
 
@@ -4969,6 +5008,16 @@ sa déclaration et sa taxation à la connaissance des autorités fiscales de l'a
 3 Les faits établis par les autorités ou portés à leur connaissance en application de la présente
 
 disposition sont protégés par le secret fiscal, conformément à l'article 157.
+
+10
+16
+5
+
+Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
+
+69
 
 Art. 159
 
@@ -4987,12 +5036,6 @@ mentionnées au premier alinéa.
 3 Les renseignements des autorités, organes et établissements de l'Etat et des communes sont donnés
 
 gratuitement aux autorités chargées de l'application de la présente loi.
-
-5
-
-Modifié par la loi du 18.01.2005 entrée en vigueur le 01.05.2005
-
-70
 
 Art. 159a
 
@@ -5045,6 +5088,12 @@ représentation contractuelle entre époux est supposée établie.
 
 époux ait agi dans les délais.
 
+1
+
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+
+70
+
 4 Toute communication que l'autorité fiscale fait parvenir à des contribuables mariés qui vivent en
 
 ménage commun est adressée aux époux conjointement.
@@ -5063,12 +5112,6 @@ qui doivent être taxés conjointement ont un droit de consultation réciproque.
 2 Le contribuable peut prendre connaissance des autres pièces une fois les faits établis et à condition
 
 qu'aucune sauvegarde d'intérêts publics ou privés ne s'y oppose.
-
-1
-
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-
-71
 
 3 Lorsqu'une autorité refuse au contribuable le droit de consulter une pièce du dossier, elle ne peut se
 
@@ -5114,6 +5157,14 @@ sur la procédure administrative [D] .
 
 [D] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
+16
+44
+
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
+
+71
+
 Art. 165
 
 ... 39
@@ -5131,14 +5182,6 @@ Principes 16, 44
 
 aux délais, à leur computation et à leur prolongation sont régis par la loi sur la procédure
 administrative.
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
-39 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-16
-44
-
-72
 
 1bis En cas de communication par voie électronique, le moment déterminant pour l'observation du délai
 
@@ -5187,6 +5230,16 @@ b.
 aussi longtemps que la créance d'impôt est garantie par des sûretés ou que le recouvrement est
 ajourné;
 
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+44 Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
+1
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+39
+16
+
+72
+
 c.
 
 aussi longtemps que le contribuable ou une personne solidairement responsable avec lui du
@@ -5212,14 +5265,6 @@ d.
 
 lorsqu'une poursuite pénale est introduite ensuite d'une soustraction d'impôt consommée ou d'un
 délit fiscal.
-
-16
-1
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-
-73
 
 4 La prescription du droit de procéder à la taxation est acquise dans tous les cas quinze ans après la fin
 
@@ -5265,6 +5310,8 @@ peuvent être mis à la charge du contribuable ou de toute autre personne astrei
 renseignements, lorsque ceux-ci les ont rendus nécessaires par un manquement coupable à leurs
 obligations de procédure.
 
+73
+
 Section II
 Art. 173
 
@@ -5285,15 +5332,6 @@ autre support.
 fin de l'assujettissement aux personnes physiques inscrites au rôle des contribuables. L'article 8,
 alinéas 3 et 6 est réservé. Les personnes qui n'en ont pas reçu doivent en demander à l'autorité fiscale
 dans un délai raisonnable.
-
-1
-21
-
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-
-74
-
 4 Les formules de déclaration des personnes morales sont remises après la clôture de l'exercice
 
 commercial. Les personnes morales qui n'en ont pas reçu doivent en demander à l'autorité fiscale dans
@@ -5332,6 +5370,21 @@ Annexes 24, 31, 36
 
 l'autorité fiscale.
 
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+3
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+24 Modifié par la loi du 08.11.2011 entrée en vigueur le 01.01.2012
+34 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
+36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
+40 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+1
+
+21
+
+74
+
 2 Les personnes physiques dont le revenu provient d'une activité lucrative indépendante et les
 
 personnes morales doivent joindre à leur déclaration :
@@ -5341,7 +5394,7 @@ les comptes annuels signés (bilan, compte de résultats) concernant la période
 
 b.
 
-en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957, alinéa 2 CO[W] : un relevé des
+en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957, alinéa 2 CO[V] : un relevé des
 recettes et des dépenses, de l'état de la fortune ainsi que des prélèvements et apports privés
 concernant la période fiscale.
 
@@ -5349,19 +5402,7 @@ concernant la période fiscale.
 4 Les contribuables qui déposent leur déclaration par voie électronique (art. 174, al. 1bis) doivent
 
 envoyer les pièces prévues aux alinéas 1 et 2 par voie électronique ou par courrier à l'adresse indiquée.
-[W] Code des obligations du 30 mars 1911, RS 220
-
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-Modifié par la loi du 08.11.2011 entrée en vigueur le 01.01.2012
-34 Modifié par la loi du 13.12.2017 entrée en vigueur le 01.01.2018
-36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
-40 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-31 Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-3
-
-24
-
-75
+[V] Code des obligations du 30 mars 1911, RS 220
 
 Art. 176
 
@@ -5377,8 +5418,8 @@ concernant ses relations d'affaires.
 
 doivent conserver pendant dix ans les livres ou les relevés prévus à l'article 175, alinéa 2, ainsi que les
 pièces justificatives en relation avec leur activité. Le mode de tenue et de conservation de ces
-documents est régi par les articles 957 à 958f CO[W].
-[W] Code des obligations du 30 mars 1911, RS 220
+documents est régi par les articles 957 à 958f CO[V].
+[V] Code des obligations du 30 mars 1911, RS 220
 
 Art. 176a
 
@@ -5392,7 +5433,7 @@ Section III
 Art. 177
 
 Attestations de tiers
-Attestations de tiers
+Attestations de tiers 45
 
 1 Doivent donner des attestations écrites au contribuable :
 
@@ -5405,10 +5446,23 @@ b.
 les créanciers et les débiteurs, sur l'état, le montant, les intérêts des dettes et des créances, ainsi que
 sur les sûretés dont elles sont assorties;
 
+Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
+Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
+39 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+45 Modifié par la loi du 11.12.2024 entrée en vigueur le 01.01.2025
+29
+31
+
+75
+
 c.
 
 les assureurs, sur la valeur de rachat des assurances et sur les prestations payées ou dues en vertu
-de contrats d'assurance;
+de contrats d'assurance ; pour les assurances de rentes viagères soumises à la LCA, ils doivent
+fournir en outre une attestation sur l'année de la conclusion du contrat, sur le montant de la rente
+viagère garantie, sur la part totale de rendement imposable au sens de l'article 26, alinéa 3, ainsi que
+sur les prestations excédentaires et la part de rendement provenant de ces prestations au sens de
+l'article 26, alinéa 3, lettre b;
 
 d.
 
@@ -5424,14 +5478,6 @@ prestations réciproques.
 2 Lorsque, malgré sommation, le contribuable ne produit pas les attestations requises, l'autorité fiscale
 
 peut les exiger directement du tiers. Le secret professionnel protégé légalement est réservé.
-
-Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
-Modifié par la loi du 29.09.2015 entrée en vigueur le 01.01.2016
-39 Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-29
-31
-
-76
 
 Section IV
 Art. 178
@@ -5479,6 +5525,15 @@ e.
 les employeurs, sur les avantages appréciables en argent dérivant de participations de collaborateur
 proprement dites ainsi que sur l'attribution et l'exercice d'options de collaborateur.
 
+Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
+Modifié par la loi du 08.11.2011 entrée en vigueur le 01.01.2012
+26 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
+40 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
+12
+24
+
+76
+
 f.
 
 les caisses de chômage publiques et privées agrées, sur les prestations reçues en application de
@@ -5503,15 +5558,6 @@ certificat de salaire (al. 1, let. d) doit être adressé au contribuable.
 
 doivent remettre aux autorités fiscales, pour chaque période fiscale, une attestation portant sur tous
 les éléments déterminants pour l'imposition de ces immeubles et de leur rendement.
-
-Modifié par la loi du 12.12.2007 entrée en vigueur le 01.01.2008
-Modifié par la loi du 08.11.2011 entrée en vigueur le 01.01.2012
-26 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
-40 Modifié par la loi du 14.12.2021 entrée en vigueur le 01.01.2022
-12
-24
-
-77
 
 Chapitre III
 Art. 180
@@ -5557,6 +5603,16 @@ des dettes, la comptabilité et tous autres documents utiles au contrôle de sa 
 
 dispositions de la sixième partie sont applicables.
 
+1
+44
+3
+
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+
+77
+
 Chapitre IV
 Art. 183
 
@@ -5572,22 +5628,11 @@ Consultation
 
 1 Toute personne peut consulter le résultat de la taxation des contribuables, dans les formes et aux
 
-conditions fixées par le Conseil d'Etat [AE] .
+conditions fixées par le Conseil d'Etat [AD] .
 
-[AE] Voir arrêté du 16.12.2002 relatif à la consultation du résultat de la taxation des contribuables
+[AD] Voir arrêté du 16.12.2002 relatif à la consultation du résultat de la taxation des contribuables
 
 assujettis aux impôts directs cantonaux (BLV 642.11.9.4)
-
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
-3
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-26 Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
-1
-
-44
-
-78
 
 Chapitre V
 Art. 185
@@ -5635,6 +5680,15 @@ taxation était inexacte.
 
 l'Administration cantonale des impôts.
 
+Modifié par la loi du 02.10.2012 entrée en vigueur le 01.01.2013
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+11 Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+14 Modifié par le décret du 06.05.2008 entré en vigueur le 01.01.2009
+26
+16
+
+78
+
 Art. 188
 
 Examen par l'Administration cantonale des impôts 1, 16, 44
@@ -5653,18 +5707,6 @@ impôts rend une décision motivée sur la réclamation.
 arrêter des propositions de règlement au sens de l'alinéa premier, si la détermination des éléments
 imposables a été motivée au niveau des Offices d'impôt de district ou de l'Office d'impôt des personnes
 morales.
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-14 Modifié par le décret du 06.05.2008 entré en vigueur le 01.01.2009
-1
-Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
-44 Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
-16
-11
-
-79
-
 4 La procédure de réclamation est gratuite. Toutefois, l'article 172, alinéa 2 dernière phrase, est
 
 applicable par analogie.
@@ -5702,6 +5744,15 @@ Obligations de procédure
 renseignements oraux ou écrits sur les éléments déterminants pour la perception de l'impôt à la
 source. Les articles 172 à 179 s'appliquent par analogie.
 
+Modifié par la loi du 04.12.2001 entrée en vigueur le 01.01.2003
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+44 Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
+1
+
+16
+
+79
+
 Art. 191
 
 Décision 39
@@ -5724,12 +5775,6 @@ l'assujettissement.
 2 Le débiteur de la prestation imposable est tenu d'opérer la retenue jusqu'à l'entrée en force de la
 
 décision.
-
-39
-
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-
-80
 
 Art. 192
 
@@ -5764,14 +5809,19 @@ différence est remboursée au travailleur ; s'il est insuffisant, la différenc
 Art. 194
 1 Le
 
+a.
+
+39
+
 Droit cantonal applicable 39
 
 débiteur de la prestation imposable calcule et prélève l'impôt à la source comme suit :
-
-a.
-
 pour les travailleurs définis à l'article 130 : selon le droit du canton dans lequel le travailleur est
 domicilié ou en séjour au regard du droit fiscal à l'échéance de la prestation imposable ;
+
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
+
+80
 
 b.
 
@@ -5805,12 +5855,6 @@ b.
 pour les personnes au sens de l'alinéa 1, lettre b : le canton dans lequel le contribuable exerçait son
 activité à la fin de la période fiscale ou de l'assujettissement ;
 
-39
-
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.01.2021
-
-81
-
 c.
 
 pour les travailleurs au sens de l'alinéa 2 : le canton dans lequel le contribuable séjournait à la
@@ -5833,9 +5877,17 @@ Art. 197
 
 Dispositions d'application
 
-1 Le Conseil d'Etat arrête les dispositions d'application relatives au présent titre [AA] .
+1 Le Conseil d'Etat arrête les dispositions d'application relatives au présent titre [Z] .
 
-[AA] Règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
+[Z] Règlement du 02.12.2002 sur l’imposition à la source (BLV 641.11.1)
+
+13
+44
+
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
+
+81
 
 Titre V
 
@@ -5863,17 +5915,6 @@ impôts une déclaration sur la formule établie par le Département des finance
 justifications requises.
 2 Les dispositions relatives à la procédure de taxation ordinaire sont applicables par analogie.
 
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 12.12.2023 entrée en vigueur le 01.01.2024
-29 Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
-3
-Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
-36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
-13
-44
-
-82
-
 Titre VI
 Art. 199
 
@@ -5883,6 +5924,16 @@ Principe 11, 16
 1 Le recours au Tribunal cantonal s'exerce conformément à la loi sur la procédure administrative [D] .
 
 [D] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+Modifié par la loi du 08.10.2013 entrée en vigueur le 01.01.2014
+Modifié par la loi du 17.12.2003 entrée en vigueur le 01.01.2004
+36 Modifié par la loi du 12.12.2018 entrée en vigueur le 01.01.2019
+11 Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+16 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+29
+3
+
+82
 
 Art. 200
 
@@ -5946,14 +5997,6 @@ Procédure et décision
 
 décision ou ce prononcé.
 
-11
-16
-
-Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-
-83
-
 2 Lorsque l'autorité admet la révision, elle annule sa décision ou le prononcé antérieur et statue à
 
 nouveau.
@@ -5965,6 +6008,14 @@ attaqués par les mêmes voies de droit que la décision ou le prononcé antéri
 4 Au surplus, les dispositions relatives à la procédure suivie lors de la décision ou du prononcé
 
 antérieur sont applicables.
+
+16
+11
+
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par le décret du 12.06.2007 entré en vigueur le 01.01.2008
+
+83
 
 Chapitre II
 Art. 206
@@ -6017,12 +6068,6 @@ entraîne également l'ouverture de la procédure de rappel d'impôt.
 
 il se rapporte.
 
-18
-
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-
-84
-
 Art. 209
 
 Procédure 18
@@ -6035,6 +6080,12 @@ avisé qu'une procédure pénale pour soustraction d'impôt pourra ultérieureme
 2 Lorsqu'au décès du contribuable, la procédure n'est pas encore introduite ou qu'elle n'est pas
 
 terminée, elle peut être ouverte ou continuée contre les héritiers.
+
+18
+
+Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+
+84
 
 3 Au surplus, les dispositions concernant les principes généraux de procédure, les procédures de
 
@@ -6089,12 +6140,6 @@ Obligation de procéder à un inventaire
 
 laissé de fortune.
 
-18
-
-Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
-
-85
-
 Chapitre II
 Art. 211
 
@@ -6107,6 +6152,12 @@ Objet de l'inventaire
 et celle des enfants mineurs sous son autorité parentale, estimées au jour du décès.
 
 2 Les faits revêtant de l'importance pour la taxation sont établis et mentionnés dans l'inventaire.
+
+18
+
+Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
+
+85
 
 Chapitre III
 Art. 212
@@ -6166,14 +6217,13 @@ demande, à l'intention de l'autorité compétente, tous les renseignements écr
 2 Si des motifs sérieux s'opposent à ce que le tiers remplisse l'obligation de renseigner celui-ci, le tiers
 
 peut fournir directement à l'autorité compétente les renseignements demandés.
+3 Au surplus, les articles 177 et 178 s'appliquent par analogie.
 
 4
 
 Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
 
 86
-
-3 Au surplus, les articles 177 et 178 s'appliquent par analogie.
 
 Chapitre IV
 Art. 215
@@ -6187,8 +6237,8 @@ Autorités 2, 4, 19
 
 actifs et passifs du défunt et de son conjoint, comprenant les dettes mentionnées à l'article 28 de la loi
 du 27 février 1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les
-successions et donations [AF] , et les biens inventoriés qui sont revendiqués par le conjoint survivant, les
-héritiers, les parents du défunt ou des tiers. Les règles de la loi sur le notariat [AG] concernant la
+successions et donations [AE] , et les biens inventoriés qui sont revendiqués par le conjoint survivant, les
+héritiers, les parents du défunt ou des tiers. Les règles de la loi sur le notariat [AF] concernant la
 récusation s'appliquent par analogie.
 3 Lorsque l'inventaire est dressé par une autorité de protection de l'adulte ou par le juge, une copie doit
 
@@ -6197,17 +6247,17 @@ compléter.
 4 L'Administration cantonale des impôts peut requérir du juge de paix des mesures de sûreté
 
 notamment l'apposition de scellés, lorsque ces mesures se justifient pour l'application de la loi fiscale.
-Le juge de paix se conforme pour ce faire aux règles du code de droit privé judiciaire vaudois [AH] .
+Le juge de paix se conforme pour ce faire aux règles du code de droit privé judiciaire vaudois [AG] .
 5 Les offices d'état civil signalent sans retard tout décès à l'autorité fiscale compétente du lieu où, au
 
 regard du droit fiscal, le défunt avait son dernier domicile ou se trouvait en séjour au moment de son
 décès (art. 3).
 
-[AF] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
+[AE] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 
 les successions et donations ( BLV 648.11)
-[AG] Loi du 29.06.2004 sur le notariat (BLV 178.11)
-[AH] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[AF] Loi du 29.06.2004 sur le notariat (BLV 178.11)
+[AG] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Titre IX
 
@@ -6578,12 +6628,12 @@ Exécution forcée 1
 2 Les décisions des autorités d'application de la présente loi, qui sont entrées en force, ainsi que les
 
 demandes de sûretés ont force exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur
-la poursuite pour dettes et la faillite (LP) [AI] .
+la poursuite pour dettes et la faillite (LP) [AH] .
 3 Les autorités fiscales sont dispensées de produire leurs créances dans les inventaires officiels et les
 
 appels aux créanciers.
 
-[AI] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[AH] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 230
 
@@ -6653,7 +6703,7 @@ l'Administration cantonale des impôts peut exiger des sûretés en tout temps, 
 montant d'impôt ne soit fixé par une décision entrée en force. La demande de sûretés indique le
 montant à garantir ; elle est immédiatement exécutoire. Dans la procédure de poursuite, elle est
 assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale du 11 avril 1889 sur la
-poursuite pour dettes et la faillite (LP) [AI] .
+poursuite pour dettes et la faillite (LP) [AH] .
 2 La demande de sûretés doit être notifiée au contribuable par lettre recommandée.
 3 Les sûretés doivent être fournies en argent, en titres sûrs et négociables ou sous la forme d'un
 
@@ -6673,7 +6723,7 @@ Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
 
 93
 
-[AI] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[AH] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 234
 
@@ -6681,13 +6731,13 @@ Séquestre
 
 1 La demande de sûretés est assimilée à l'ordonnance de séquestre au sens de l'article 274 de la loi
 
-fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP) [AI] .Le séquestre est opéré par
+fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP) [AH] .Le séquestre est opéré par
 l'office des poursuites compétent.
 2 L'opposition à l'ordonnance de séquestre prévue à l'article 278 de la loi fédérale sur la poursuite pour
 
 dettes et la faillite n'est pas recevable.
 
-[AI] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[AH] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 235
 
@@ -6705,7 +6755,7 @@ Hypothèque légale privilégiée 19
 1 La part d'impôt sur le revenu et la fortune, sur le bénéfice et le capital, qui se rapporte à des
 
 immeubles, ainsi que l'impôt complémentaire sur les immeubles, sont garantis par une hypothèque
-légale privilégiée, conformément au code de droit privé judiciaire vaudois [AH] .
+légale privilégiée, conformément au code de droit privé judiciaire vaudois [AG] .
 2 L'hypothèque d'un montant supérieur à mille francs est inscrite au registre foncier sur la réquisition
 
 de l'autorité fiscale indiquant le nom du débiteur, les immeubles grevés et la durée de la garantie. La
@@ -6718,7 +6768,7 @@ dans les trente jours dès la notification de la décision attaquée. Les articl
 applicables.
 4 L'article 237 est réservé.
 
-[AH] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[AG] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
 Art. 237
 
@@ -6740,11 +6790,11 @@ Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
 
 3 Les aliénations effectuées en application des dispositions de la loi fédérale du 11 avril 1889 sur la
 
-poursuite pour dettes et la faillite (LP) [AI] ne sont pas soumises à la consignation. Dans ces cas, l'impôt
-sur le revenu ou sur le bénéfice ou l'impôt sur les gains immobiliers est, le cas échéant, garanti par une
-hypothèque légale privilégiée, conformément aux dispositions de l'article 836 CC [O] .
+poursuite pour dettes et la faillite (LP) [AH] ne sont pas soumises à la consignation. Dans ces cas,
+l'impôt sur le revenu ou sur le bénéfice ou l'impôt sur les gains immobiliers est, le cas échéant, garanti
+par une hypothèque légale privilégiée, conformément aux dispositions de l'article 836 CC [O] .
 [O] Code civil suisse du 10 décembre 1907, RS 210
-[AI] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[AH] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Chapitre VI
 Art. 238
@@ -6790,9 +6840,9 @@ Dispositions d'application
 
 Dispositions d'application
 
-1 Le Conseil d'Etat arrête les dispositions d'application relatives à la perception des impôts [AJ] .
+1 Le Conseil d'Etat arrête les dispositions d'application relatives à la perception des impôts [AI] .
 
-[AJ] Règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
+[AI] Règlement du 16.03.2005 concernant la perception des contributions (BLV 642.11.6)
 
 4
 13
@@ -7010,7 +7060,7 @@ suisse ;
 b.
 
 après une transformation au sens des articles 53 à 68 de la loi du 3 octobre 2003 sur la fusion
-(LFus)[AK], par la nouvelle personne morale, en ce qui concerne les soustractions d'impôt commises
+(LFus)[AJ], par la nouvelle personne morale, en ce qui concerne les soustractions d'impôt commises
 avant la transformation ;
 
 9
@@ -7044,7 +7094,7 @@ lorsque les conditions prévues à l'alinéa 1 sont remplies.
 
 dénonciation spontanée.
 
-[AK] Loi fédérale du 03.10.2003 sur la fusion, la scission, la transformation et le transfert de
+[AJ] Loi fédérale du 03.10.2003 sur la fusion, la scission, la transformation et le transfert de
 
 patrimoine (RS 221.301)
 
@@ -7222,7 +7272,7 @@ Art. 258
 
 Dispositions générales du Code pénal, procédure et exécution
 
-1 Sauf disposition contraire de la présente loi, les dispositions générales du Code pénal suisse [AD] et les
+1 Sauf disposition contraire de la présente loi, les dispositions générales du Code pénal suisse [AC] et les
 
 dispositions cantonales d'exécution sont applicables.
 
@@ -7234,10 +7284,10 @@ Modifié par la loi du 09.12.2009 entrée en vigueur le 01.01.2010
 
 101
 
-2 La procédure pénale et l'exécution de la peine sont régies par le Code de procédure pénale [AL] .
+2 La procédure pénale et l'exécution de la peine sont régies par le Code de procédure pénale [AK] .
 
-[AD] Code pénal suisse du 21.12.1937, RS 311.0
-[AL] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[AC] Code pénal suisse du 21.12.1937, RS 311.0
+[AK] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 
 Art. 259
 
@@ -7363,7 +7413,7 @@ par l'actionnaire est réduit dans la même proportion.
 l'actionnaire, celui-ci doit payer le montant correspondant aux réductions d'impôts dont il a bénéficié en
 application des alinéas 2 à 4. Ce montant est réduit de 20% par année entière de possession de
 l'immeuble. L'article 236 s'applique par analogie.
-6 Le Conseil d'Etat arrête les dispositions d'application du présent article [AM] .
+6 Le Conseil d'Etat arrête les dispositions d'application du présent article [AL] .
 
 4
 
@@ -7371,9 +7421,7 @@ Modifié par la loi du 21.12.2004 entrée en vigueur le 01.01.2005
 
 103
 
-[AM] Voir règlement du 08.01.2001 relatif à la liquidation des sociétés immobilières (BLV
-
-642.11.9.6)
+[AL] Voir règlement du 08.01.2001 relatif à la liquidation des sociétés immobilières (BLV 642.11.9.6)
 
 Art. 270
 
@@ -7543,21 +7591,21 @@ Principes régissant l'établissement des barèmes de l'impôt à la source 3, 2
 
 dernière phrase, sont déterminés par le décret du 2 juillet 2003 réglant les détails suite à la suppression
 du compte de régulation et de l'aide scolaire aux communes dans le cadre du projet EtaCom (bascule)
-[AN] .
+[AM] .
 2 Pour la période fiscale 2011, les coefficients cantonal et communal prévus à l'article 132, alinéa 2,
 
 dernière phrase, sont ceux fixés par l'article 9 du décret du 15 juin 2010 fixant pour les
-années 2011 à 2018 les modalités d'application de la loi sur les péréquations intercommunales[AO] .
+années 2011 à 2018 les modalités d'application de la loi sur les péréquations intercommunales[AN] .
 
 3 Pour la période fiscale 2012, les coefficients cantonal et communal prévus à l'article 132, alinéa 2,
 
 dernière phrase, sont ceux déterminés par le décret du 6 avril 2011 sur le financement de la
 réforme policière ainsi que par la loi annuelle d'impôt 2012.
 
-[AN] Décret du 02.07.2003 réglant les détails suite à la suppression du compte de régulation et de
+[AM] Décret du 02.07.2003 réglant les détails suite à la suppression du compte de régulation et de
 
 l'aide scolaire aux communes dans le cadre du projet EtaCom (RA 2003 491)
-[AO] Décret du 15.06.2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi
+[AN] Décret du 15.06.2010 fixant pour les années 2011 à 2018 les modalités d'application de la loi
 
 sur les péréquations inteercommunales (BLV 175.515)
 
