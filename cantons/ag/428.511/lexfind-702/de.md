@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/239906/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/248997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einrichtungen für Menschen mit besonderen
 Betreuungsbedürfnissen * (Betreuungsverordnung, BeV)
-Vom 8. November 2006 (Stand 1. Juli 2024)
+Vom 8. November 2006 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 2 Abs. 2, 3 Abs. 3, 8 Abs. 3, 10 Abs. 2, 11 Abs. 1, 13, 17 Abs. 2,
@@ -27,6 +27,15 @@ sowie § 3 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und 
 15. März 1994 4), *
 beschliesst:
 
+1. Allgemeine Bestimmungen
+1.1. Einrichtungen für Kinder, Jugendliche, junge Erwachsene und
+Familien *
+§ 1
+Einrichtungen für besondere Förder- und Stützmassnahmen *
+1 Als Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetzgebung gelten *
+a) * Fachstellen für heilpädagogische Früherziehung,
+b) * Fachstellen für Psychomotorik-Therapie,
+
 1)
 2)
 3)
@@ -38,26 +47,17 @@ SAR 401.100
 SAR 831.100
 
 * Änderungstabellen am Schluss des Erlasses
-2006 S. 193
 
 1
 
 428.511
-1. Allgemeine Bestimmungen
-1.1. Einrichtungen für Kinder, Jugendliche, junge Erwachsene und
-Familien *
-§ 1
-Einrichtungen für besondere Förder- und Stützmassnahmen *
-1 Als Einrichtungen für besondere Förder- und Stützmassnahmen gemäss Schulgesetzgebung gelten *
-a) * Fachstellen für heilpädagogische Früherziehung,
-b) * Fachstellen für Psychomotorik-Therapie,
 c) * Fachstellen für Beratung und Begleitung von Kindern und Jugendlichen mit
 Behinderungen,
 d) * Fachstellen für Logopädie bei Säuglingen und Kleinkindern,
 e) * Fachstellen für Sozialberatung von Eltern mit Kindern und Jugendlichen mit
 Behinderungen.
 2 Die behinderungsspezifischen Voraussetzungen für den Leistungsbezug sind in der
-Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen (VSBF) vom 8. November 2006 1)
+Verordnung über die Schulung von Kindern und Jugendlichen mit Behinderungen sowie die besonderen Förder- und Stützmassnahmen (VSBF) vom 8. November 2006 5)
 geregelt. *
 § 1a * Einrichtungen mit Angeboten der aufsuchenden Familienarbeit
 1 Einrichtungen mit Angeboten der aufsuchenden Familienarbeit beraten, begleiten
@@ -75,55 +75,55 @@ und Jugendlichen mit schweren Behinderungen übernehmen stunden- oder tageweise
 die Betreuung und Pflege im familiären Umfeld, um Aufenthalte in einer stationären
 Einrichtung oder einer Pflegefamilie zu vermeiden und den Eltern die notwendige
 Erholung zu ermöglichen.
-
-1)
-
-2
-
-SAR 428.513
-
-428.511
 2 Eine schwere Behinderung liegt vor bei Kindern und Jugendlichen, die gemäss Art.
-
 42ter Abs. 3 des Bundesgesetzes über die Invalidenversicherung (IVG) vom 19. Juni
-1959 1) Anspruch auf einen Intensivpflegezuschlag zur Hilflosenentschädigung haben
+1959 6) Anspruch auf einen Intensivpflegezuschlag zur Hilflosenentschädigung haben
 und im Tagesdurchschnitt einen invaliditätsbedingten Betreuungsaufwand von mindestens 6 Stunden pro Tag aufweisen. *
 § 2
 Sonderschulen
 1 Stationäre Sonderschulen und Tagessonderschulen einschliesslich Sonderkindergärten sind Einrichtungen, die vier und mehr Kindern und Jugendlichen mit Behinderungen Bildung und Förderung im Sinne von § 28 des Schulgesetzes anbieten.
 2 Die behinderungsspezifischen Voraussetzungen für die Zuweisung in eine Sonderschule sind in der VSBF geregelt. *
+
+5)
+6)
+
+2
+
+SAR 428.513
+SR 831.20
+
+428.511
 § 3
 Stationäre Kinder- und Jugendeinrichtungen
 1 Als stationäre Einrichtungen, die Kinder, Jugendliche und junge Erwachsene beherbergen, gelten alle Wohnangebote, die vier oder mehr Personen Unterkunft, Verpflegung und Betreuung anbieten, wenn diese aufgrund gravierender familiärer oder sozialer Problemsituationen oder aufgrund einer Behinderung einer stationären sozialpädagogischen Betreuung bedürfen. Zusätzlich können Pflege und berufliche Grundbildung angeboten werden. *
 1bis Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von
 Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. *
 2 Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1
-lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 2). *
-3 Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind.
-Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. *
+lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 7). *
+3 Junge Erwachsene können bis zum vollendeten 20. Altersjahr beziehungsweise bis
+zum späteren Abschluss der Erstausbildung, jedoch längstens bis zum vollendeten
+25. Altersjahr beherbergt werden, sofern sie vor Erreichen der Volljährigkeit in eine
+Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. *
 § 3a * Dienstleistungsanbieter in der Familienpflege
 1 Dienstleistungsanbieter in der Familienpflege vermitteln Kinder, Jugendliche
 und junge Erwachsene in inner- und ausserkantonale Pflegefamilien, die ihnen Unterkunft, Verpflegung, Betreuung und Pflege anbieten. Die Vermittlung umfasst die Eignungsabklärung der Pflegeeltern und die Passung zwischen dem Kind, der oder dem
 Jugendlichen oder der jungen erwachsenen Person und der Pflegefamilie. Zudem stellen Dienstleistungsanbieter in der Familienpflege die Qualität des Pflegeverhältnisses
 sicher, begleiten und unterstützen die Pflegefamilien und entrichten den Pflegeeltern
 ein angemessenes Pflegegeld. *
-1)
-2)
-
-SR 831.20
-SR 211.222.338
-
-3
-
-428.511
 2 Die Angebote umfassen auch die Vorbereitung und Begleitung der Rückkehr von
-
 Kindern und Jugendlichen in ihr angestammtes familiäres Umfeld, soweit dies angezeigt ist. Junge Erwachsene werden in die Selbständigkeit begleitet. *
 3 Als junge Erwachsene gelten volljährige Personen gemäss § 3 Abs. 3 Satz 1. *
 § 3b * Kinder oder Jugendliche mit Behinderungen
 1 Kinder und Jugendliche mit Behinderungen sind minderjährige Personen, bei denen
 eine Behinderung gemäss § 2a VSBF nachgewiesen ist.
 
+7)
+
+SR 211.222.338
+
+3
+
+428.511
 1.2. Einrichtungen für Erwachsene
 § 4
 Stationäre Einrichtungen
@@ -141,23 +141,14 @@ a) * in der Regel einen Invaliditätsgrad von mindestens 40 % aufweisen, und
 b) * die Voraussetzungen für den Bezug eines Assistenzbeitrags gemäss Art. 42quater
 IVG nicht erfüllen oder nicht in der Lage sind, die Arbeitgeberfunktion gegenüber der Assistenzperson wahrzunehmen.
 2 Als selbständige Wohnformen gelten Wohnverhältnisse, welche die Voraussetzungen gemäss Art. 35ter Abs. 4 der Verordnung über die Invalidenversicherung (IVV)
-vom 17. Januar 1961 1) erfüllen.
+vom 17. Januar 1961 8) erfüllen.
 3 Die Angebote umfassen auch die Vorbereitung auf ein selbstbestimmtes Leben in
 einer selbständigen Wohnform.
 § 5
 Werk- und Tagesstätten *
 1 Werk- und Tagesstätten bieten betreute Arbeit und Tagesstruktur sowie Verpflegung
 für vier oder mehr erwachsene Menschen mit Behinderungen an. Sie können ertragsorientiert sein. *
-
-1)
-
-4
-
-SR 831.201
-
-428.511
 2 Die betreuten Beschäftigten haben geregelte Arbeitszeiten und Anspruch auf eine
-
 angemessene Entschädigung unter Berücksichtigung ihrer Leistung. *
 3 Zum Leistungsangebot gehören Beschäftigungsangebote, geschützte Arbeitsplätze
 in eigenen Werkstattabteilungen oder von der Werk- und Tagesstätte betreute Arbeitsplätze im ersten Arbeitsmarkt. *
@@ -169,6 +160,13 @@ in eigenen Werkstattabteilungen oder von der Werk- und Tagesstätte betreute Arb
 
 …
 
+8)
+
+4
+
+SR 831.201
+
+428.511
 § 7a *
 
 Einrichtungen mit ambulanten Angeboten zur Begleitung im ersten Arbeitsmarkt
@@ -182,7 +180,7 @@ werden. *
 § 8
 Erwachsene Menschen mit Behinderungen
 1 Erwachsene Menschen mit Behinderungen sind *
-a) * volljährige Personen, die gemäss Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000 1) sowie
+a) * volljährige Personen, die gemäss Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000 9) sowie
 Art. 4 und 5 IVG als invalid gelten,
 b) * Personen im AHV-Alter, die bereits beim Erreichen desselben gemäss Litera a
 als invalid galten.
@@ -191,13 +189,6 @@ Jugendliche *
 1 Jugendliche, die gemäss § 8 Abs. 1 lit. a als invalid gelten und die Schulpflicht erfüllt
 haben, können ebenfalls von Einrichtungen für erwachsene Menschen mit Behinderungen aufgenommen werden beziehungsweise Leistungen beziehen. *
 
-1)
-
-SR 830.1
-
-5
-
-428.511
 1.3. Zuständigkeit
 § 10
 Zuständiges Departement
@@ -205,6 +196,13 @@ Zuständiges Departement
 gemäss Betreuungsgesetz sowie die zuständige Behörde für die Einrichtungen der
 Heimpflege gemäss § 18 Abs. 1 lit. a EG ZGB. *
 
+9)
+
+SR 830.1
+
+5
+
+428.511
 2. Betriebsbewilligung, Anerkennung und Aufsicht
 2.1. Einrichtungen mit Betriebsbewilligung
 § 11
@@ -226,10 +224,6 @@ den besonderen Betreuungsbedürfnissen der unterstützten oder betreuten Mensche
 Sie orientieren sich an interkantonalen Standards und werden in den Leistungsverträgen festgelegt. *
 3 Das quantitative Verhältnis zwischen Mitarbeitenden und unterstützten oder betreuten Menschen muss eine qualitativ gute Leistungserbringung ermöglichen. In den
 Leistungsverträgen werden entsprechende Vorgaben festgehalten. *
-
-6
-
-428.511
 § 13
 Trägerschaft
 1 Die Unabhängigkeit der Trägerschaft von der operativen Ebene der anerkannten Einrichtung gilt als gewährleistet, wenn die Mitglieder des geschäftsführenden Organs
@@ -238,7 +232,13 @@ der Trägerschaft und die Geschäftsleitung der anerkannten Einrichtung nicht pe
 3 Persönliche Verbundenheit besteht unter Ehegatten, Partnern und Partnerinnen, die
 in eingetragener Partnerschaft oder in stabiler eheähnlicher Beziehung leben, sowie
 unter Verwandten und Verschwägerten bis und mit dem zweiten Grade.
-4 Mitarbeitende der anerkannten Einrichtung und von ihr Beauftragte dürfen der Trägerschaft nicht angehören. *
+
+6
+
+428.511
+4 Mitarbeitende der anerkannten Einrichtung und von ihr Beauftragte dürfen der Trä-
+
+gerschaft nicht angehören. *
 § 14
 Organisation
 1 Die anerkannten Einrichtungen erstellen ein Strategie-, ein Leistungs- und ein Strukturkonzept. Diese bilden integralen Bestandteil des Rahmenvertrags. *
@@ -275,12 +275,7 @@ c)
 das Funktionendiagramm,
 d)
 das Qualitätssystem.
-
-7
-
-428.511
 2 In begründeten Fällen kann das BKS anerkannte Einrichtungen von der Erstellung
-
 des Strukturkonzepts oder einzelner Bestandteile davon befreien. *
 § 18
 Qualitätsstandards *
@@ -289,8 +284,12 @@ a) * Grundlagen,
 b) * Infrastruktur, soweit sie für die Leistungserbringung zugunsten von unterstützten oder betreuten Menschen relevant ist,
 c) * Leitung und Mitarbeitende,
 d) * unterstützte oder betreute Personen.
-2
-Die anerkannten Einrichtungen können im Leistungskonzept weitere Qualitätsstandards sowie überprüfbare Qualitätsindikatoren definieren. *
+7
+
+428.511
+2 Die anerkannten Einrichtungen können im Leistungskonzept weitere Qualitätsstan-
+
+dards sowie überprüfbare Qualitätsindikatoren definieren. *
 3 Die anerkannten Einrichtungen sind verpflichtet, die Erfüllung der Qualitätsstandards gemäss Absatz 1 mindestens alle vier Jahre durch eine externe Auditgesellschaft
 überprüfen zu lassen. Der Auditbericht ist unverzüglich an das BKS weiterzuleiten.
 Die Durchführung des externen Audits richtet sich nach den Vorgaben des BKS. *
@@ -299,12 +298,12 @@ Bau und Räumlichkeiten
 1 Bei Leistungserbringung in Räumlichkeiten der anerkannten Einrichtung haben
 Raumangebot, Raumanordnung, Ausstattung, Sicherheitseinrichtungen und die Umgebungsgestaltung den besonderen Bedürfnissen der unterstützten oder betreuten
 Menschen zu entsprechen. *
-2
-Vor dem Kauf oder der Anmietung von Räumlichkeiten ist die Genehmigung des
+2 Vor dem Kauf oder der Anmietung von Räumlichkeiten ist die Genehmigung des
 BKS einzuholen. Für Bauvorhaben gelten die §§ 40–46. *
 § 20
 Rechnungsführung und Jahresrechnung
-1 Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE 1) von ARTISET 2). Für die Rechnungsführung und Jahresrechnung gelten folgende Grundsätze: *
+1 Grundlage für die Rechnungsführung bildet der Kontenrahmen für soziale Einrichtungen IVSE 10) von ARTISET 11). Für die Rechnungsführung und Jahresrechnung
+gelten folgende Grundsätze: *
 a)
 Vermittlung eines den tatsächlichen Verhältnissen entsprechenden Bildes der
 Vermögens- und Ertragslage,
@@ -314,32 +313,36 @@ c)
 Stetigkeit in Darstellung und Bewertung,
 d)
 Klarheit und Vollständigkeit,
-
-1)
-
-2)
-
-8
-
-Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002
-(SAR 428.030)
-Föderation der Branchenverbände der Dienstleister für Menschen mit Unterstützungsbedarf
-
-428.511
 e)
-f)
-g)
-h)
-
 Bruttoprinzip,
+f)
 Periodengerechtigkeit,
+g)
 Vorsichtsprinzip,
+h)
 die Jahresrechnung umfasst Bilanz, Betriebsrechnung und Anhang sowie den
 Bericht der Revisionsstelle.
 1bis … *
-2 Bei anerkannten Einrichtungen mit kommunaler oder interkommunaler öffentlichrechtlicher Trägerschaft erfolgt die Rechnungslegung entsprechend den Vorgaben des
-kantonalen Finanzrechts für Gemeinden sowie dem Handbuch des Rechnungswesens
-der Gemeinden. *
+2 Bei anerkannten Einrichtungen mit kommunaler oder interkommunaler öffentlichrechtlicher Trägerschaft erfolgt die Rechnungslegung entweder nach den Vorgaben
+des kantonalen Finanzrechts für Gemeinden sowie dem Handbuch des Rechnungswesens der Gemeinden oder nach dem Rechnungslegungsstandard der Fachempfehlung
+21 der Stiftung für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER
+21). *
+
+10)
+
+Interkantonale Vereinbarung für Soziale Einrichtungen IVSE vom 13. Dezember 2002
+(SAR 428.030)
+11)
+Föderation der Branchenverbände der Dienstleister für Menschen mit Unterstützungsbedarf
+
+8
+
+428.511
+2bis Bei
+
+anerkannten Einrichtungen mit privatrechtlicher Trägerschaft erfolgt die
+Rechnungslegung obligatorisch nach dem Rechnungslegungsstandard Swiss GAAP
+FER 21, wenn die maximale jährliche Leistungsabgeltung in zwei aufeinander folgenden Jahren 10 Millionen Franken übersteigt. *
 3 Anerkannte Einrichtungen führen eine Kostenrechnung nach den Vorgaben des
 BKS. *
 
@@ -367,13 +370,13 @@ g) * aktuelles Budget und Finanzplan für die nächsten drei Jahre.
 h) * …
 2 Das BKS kann von der Trägerschaft und der Leitung zusätzliche Unterlagen einfordern. *
 3 Bei Gesuchen, die diesen Anforderungen nicht genügen, ist eine angemessene Nachfrist zur Verbesserung anzusetzen unter Androhung des Nichteintretens.
-9
-
-428.511
 § 22 *
 
 …
 
+9
+
+428.511
 § 23
 
 Gesuche von Sonderschulen und Einrichtungen für besondere Förder- und
@@ -415,13 +418,13 @@ Kosten trägt das BKS. *
 
 …
 
-10
-
-428.511
 § 29 *
 
 …
 
+10
+
+428.511
 § 30 *
 
 …
@@ -437,7 +440,7 @@ Kosten trägt das BKS. *
 3bis. Abklärungsstelle *
 § 32a * Zuständigkeit
 1 Die Abklärungsstelle ist zuständig für die Bemessung des individuellen Unterstützungs- oder Betreuungsbedarfs von Menschen mit Behinderungen, die ambulante
-Leistungen von anerkannten Einrichtungen gemäss den §§ 1b, 4a und 7a beziehen.
+Leistungen von anerkannten Einrichtungen gemäss den §§ 4a und 7a beziehen. *
 2 Für den Bezug von ambulanten Leistungen ist eine vorgängige Abklärung durch die
 Abklärungsstelle erforderlich. Bei zeitlicher Dringlichkeit kann der Leistungsbezug
 mit Einverständnis der Abklärungsstelle bereits vor der Abklärung beginnen.
@@ -451,15 +454,17 @@ Selbsteinschätzung der gesuchstellenden Person und wird durch eine Fremdeinsch�
 Jahre überprüft.
 2 Die leistungsbeziehende Person oder ihre gesetzliche Vertretung kann eine Überprüfung verlangen, wenn sie eine wesentliche Veränderung der tatsächlichen Verhältnisse glaubhaft machen kann.
 
-11
-
-428.511
 4. Planung und Steuerung
 4.1. Leistungsverträge *
 § 33
 Grundsatz und Form der Leistungsabgeltung
 1 Die Leistungsabgeltung bezieht sich auf diejenigen Leistungen, die im Leistungsvertrag zwischen dem Kanton und den anerkannten Einrichtungen festgehalten sind. *
+
+11
+
+428.511
 2 Die Leistungsabgeltung erfolgt mit Fall-, Tages- oder Monatspauschalen oder einer
+
 Pauschale pro Stunde der Leistungserbringung. *
 a) * …
 b) * …
@@ -467,7 +472,7 @@ c) * …
 d) * …
 e) * …
 2bis Die Leistungsabgeltung von anerkannten Werk- und Tagesstätten sowie anerkannten stationären Einrichtungen für erwachsene Menschen mit Behinderungen erfolgt
-mit Tages- oder Monatspauschalen, die nach dem individuellen Betreuungsbedarf abgestuft werden. Der individuelle Betreuungsbedarf wird mit dem Instrument "Individueller Betreuungsbedarf (IBB) der SODK Ost+ZH" 1) erhoben. *
+mit Tages- oder Monatspauschalen, die nach dem individuellen Betreuungsbedarf abgestuft werden. Der individuelle Betreuungsbedarf wird mit dem Instrument "Individueller Betreuungsbedarf (IBB) der SODK Ost+ZH" 12) erhoben. *
 3 Im Rahmenvertrag können abweichende Leistungsabgeltungen vereinbart werden,
 wenn dies aufgrund besonderer Umstände als sachgerecht erscheint. *
 4…*
@@ -486,23 +491,24 @@ drei und vier des Kontenrahmens für soziale Einrichtungen IVSE von ARTISET. *
 gegenüber dem Kanton kein Delkredere vorgenommen werden. *
 1ter Debitorenverluste können nur bei Vorliegen von Verlustscheinen geltend gemacht
 werden. Das BKS kann Ausnahmen bewilligen. *
-1)
-
-12
-
-IBB der Schweizerischen Sozialdirektorenkonferenz Ost plus Kanton Zürich
-
-428.511
-1quater Folgende Aufwendungen können nur mit Genehmigung des BKS geltend ge-
-
-macht werden: *
+1quater Folgende Aufwendungen können nur mit Genehmigung des BKS geltend gemacht werden: *
 a)
 Kauf- und Mietkosten von immobilen Sachanlagen,
 b)
 Fremdkapitalkosten von immobilen Sachanlagen.
 1quinquies Der Beitrag an die Instandhaltung der immobilen Sachanlagen zu Gunsten des
 Instandhaltungsfonds gemäss § 39a berechnet sich nach einem vom BKS vorgegebenen Immobilienbewirtschaftungssystem. *
-2 Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear vom Anschaffungswert vorzunehmen. Es gelten folgende maximalen Abschreibungssätze:
+
+12)
+
+12
+
+IBB der Schweizerischen Sozialdirektorenkonferenz Ost plus Kanton Zürich
+
+428.511
+2 Abschreibungen sind nach betriebswirtschaftlichen Grundsätzen linear vom An-
+
+schaffungswert vorzunehmen. Es gelten folgende maximalen Abschreibungssätze:
 a) * 3 % auf immobilen Sachanlagen,
 b) * 20 % auf Mobilien, Maschinen und Fahrzeugen,
 c)
@@ -512,7 +518,8 @@ c)
 Sachanlagen und Instandsetzungen mit einem Anschaffungswert von Fr. 50'000.–
 oder mehr sind zu aktivieren. Bei Anschaffungen von mehreren gleichen Objekten ist
 der gesamte Anschaffungswert für die Aktivierung massgebend. *
-4…*
+4
+…*
 5 Nicht als anrechenbare Aufwendungen gelten
 a) * Abschreibungen auf bebautem und unbebautem Land,
 b)
@@ -532,14 +539,22 @@ d) * Erträge aus Leistungen an Mitarbeitende und Dritte,
 e) * Erträge aus übrigen Dienstleistungen für Betreute,
 f) * individuelle Beiträge wie Einzelbeiträge der Sozialversicherungen für medizinisch-therapeutische Massnahmen an Leistungen, die in der Kostenrechnung
 nicht separat erfasst und nicht verrechnet werden, im Aufwand jedoch enthalten
-sind.
+sind,
+g) * Beiträge der Sozialversicherungen an die Finanzierung des Aufenthalts in einer
+Einrichtung zu Ausbildungszwecken.
+§ 36a * Spenden
+1 Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSERichtlinien zur Leistungsabgeltung und zur Kostenrechnung 13). *
+
+13)
+
+Diese Richtlinie kann unter www.sodk.ch eingesehen werden.
 
 13
 
 428.511
-§ 36a * Spenden
-1 Die Verbuchung von Spendengeldern erfolgt nach den jeweils aktuellen IVSERichtlinien zur Leistungsabgeltung und zur Kostenrechnung 1). *
-2 Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksichtigung der Grundsätze gemäss § 20 einbezogen werden *
+2 Spendengelder ohne einschränkende Zweckbestimmung können unter Berücksich-
+
+tigung der Grundsätze gemäss § 20 einbezogen werden *
 a) * zur Kostentragung von Vorhaben der anerkannten Einrichtungen,
 b) * zur Deckung eines Negativsaldos des Rücklagenfonds gemäss § 39.
 3 Das BKS legt nach Anhörung der anerkannten Einrichtung fest, ob beziehungsweise
@@ -556,8 +571,7 @@ b) * Beiträge der Gemeinden gemäss den §§ 25, 27 Abs. 3, 29a Abs. 4 und 30 A
 und 4 BeG,
 c) * Beiträge und allfällige Hilflosenentschädigungen der Sozialversicherungen sowie Zuschläge der Invalidenversicherung (IV) von Eltern und erwachsenen
 Menschen gemäss den §§ 27, 29a, 29b und 30 BeG.
-3
-Bei anerkannten Sonderschulen mit kommunaler oder interkommunaler öffentlichrechtlicher Trägerschaft wird zusätzlich der Personalaufwand für die durch den Kanton besoldeten Lehrpersonen in Abzug gebracht. *
+3 Bei anerkannten Sonderschulen mit kommunaler oder interkommunaler öffentlichrechtlicher Trägerschaft wird zusätzlich der Personalaufwand für die durch den Kanton besoldeten Lehrpersonen in Abzug gebracht. *
 4…*
 5 Von den anerkannten Einrichtungen nicht eingeforderte Betriebsbeiträge des Bundes sowie Beiträge gemäss Absatz 2 sind von den Einrichtungen selber zu bezahlen. *
 § 38
@@ -571,18 +585,16 @@ Bericht über aktuelle Entwicklungen,
 d) * …
 e) * geprüfte Betriebsabrechnung und geprüfte Jahresrechnung beziehungsweise
 Gemeinderechnung sowie Revisionsstellenbericht.
-1)
+2 Das BKS kann in der anerkannten Einrichtung insbesondere die Betriebsabrechnung
+inklusive deren Basisdaten prüfen. Es teilt der anerkannten Einrichtung die Resultate
+seiner Überprüfung mit. Diese werden bei Bedarf gemeinsam besprochen. *
 
 14
 
-Diese Richtlinie kann unter www.sodk.ch eingesehen werden.
-
 428.511
-2 Das BKS kann in der anerkannten Einrichtung insbesondere die Betriebsabrechnung
+3 Die Resultate der Überprüfung beziehungsweise das Ergebnis der Besprechung bil-
 
-inklusive deren Basisdaten prüfen. Es teilt der anerkannten Einrichtung die Resultate
-seiner Überprüfung mit. Diese werden bei Bedarf gemeinsam besprochen. *
-3 Die Resultate der Überprüfung beziehungsweise das Ergebnis der Besprechung bilden die Grundlage für die Festlegung von Menge und Leistungsabgeltung im nächsten
+den die Grundlage für die Festlegung von Menge und Leistungsabgeltung im nächsten
 Leistungsvertrag sowie für allfällige Anpassungen bei den Entwicklungsschwerpunkten. *
 4 Die anerkannten Einrichtungen können vom BKS verpflichtet werden, die Revision
 auf weitere von der Betreuungsgesetzgebung oder dem Leistungsvertrag vorgeschriebene Elemente auszuweiten. *
@@ -610,23 +622,26 @@ hinausgehende Entnahmen ist die Zustimmung des BKS erforderlich. *
 BKS weder übernommen noch durch Zahlung ausgeglichen. *
 5…*
 6…*
+§ 39a * Instandhaltungsfonds
+1 Die anerkannten Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge der
+Instandhaltungsfinanzierung der immobilen Sachanlagen einem Instandhaltungsfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. *
 
 15
 
 428.511
-§ 39a * Instandhaltungsfonds
-1 Die anerkannten Einrichtungen sind verpflichtet, Überschüsse und Fehlbeträge der
-Instandhaltungsfinanzierung der immobilen Sachanlagen einem Instandhaltungsfonds zuzuweisen. Dieser ist in der Bilanz als zweckgebundenes Kapital auszuweisen. *
-2 Der Saldo des Instandhaltungsfonds darf den Betrag von höchstens 200 % der jährlich für die Instandhaltung vorgesehenen Kosten nicht überschreiten. Ein darüber hinausgehender Betrag ist dem BKS zu erstatten. *
+2 Der Saldo des Instandhaltungsfonds darf den Betrag von höchstens 200 % der jähr-
+
+lich für die Instandhaltung vorgesehenen Kosten nicht überschreiten. Ein darüber hinausgehender Betrag ist dem BKS zu erstatten. *
 3 Der Instandhaltungsfonds dient dem Ausgleich von Schwankungen der Instandhaltungsfinanzierung.
 4 Die Verwendung der Fondsmittel richtet sich nach den Richtlinien des BKS. *
 
 4.2. Bauvorhaben der anerkannten Einrichtungen
 § 40
 Definition
-1 Genehmigungspflichtige Bauvorhaben von anerkannten Einrichtungen sind Neu-,
+1
+Genehmigungspflichtige Bauvorhaben von anerkannten Einrichtungen sind Neu-,
 Um- und Erweiterungsbauten sowie Instandsetzungen gemäss der Norm SIA 469 «Erhaltung von Bauwerken» des Schweizerischen Ingenieur- und Architektenvereins
-(SIA) 1). *
+(SIA) 14). *
 § 41
 Phasen des Genehmigungsverfahrens
 1 Das Genehmigungsverfahren eines Bauvorhabens umfasst folgende Phasen:
@@ -645,17 +660,15 @@ BKS für Bauvorhaben anerkannter Einrichtungen. Für das Raumprogramm ist das
 Richtraumprogramm des BKS massgebend. *
 2 Das BKS überprüft die ihm eingereichten Angaben und Unterlagen und entscheidet
 über die Genehmigung der einzelnen Phasen. *
+3 Die Genehmigung eines Bauprojekts setzt voraus, dass die dazu erforderlichen Mittel im kantonalen Aufgaben- und Finanzplan eingestellt worden sind. *
 
-1)
+14)
 
 16
 
 Die SIA-Norm kann bezogen werden unter www.webnorm.ch und ist einsehbar beim BKS.
 
 428.511
-3 Die Genehmigung eines Bauprojekts setzt voraus, dass die dazu erforderlichen Mit-
-
-tel im kantonalen Aufgaben- und Finanzplan eingestellt worden sind. *
 § 43 * Anrechenbare Anlagekosten
 1 Mit der Genehmigung des angemeldeten Bauvorhabens legt das BKS einen Kostenrahmen für die anrechenbaren Anlagekosten fest. Die definitiv anrechenbaren Anlagekosten und der Einbezug von Spendengeldern gemäss § 36a werden mit der Genehmigung des Bauprojekts festgelegt. *
 2 Wird bei Projektänderungen vorgängig keine Genehmigung eingeholt oder wird sie
@@ -679,20 +692,21 @@ Bauvorhaben mit Investoren
 realisiert, muss das Raumprogramm vom BKS nach Massgabe seines Richtraumprogramms genehmigt werden. Gleichzeitig mit der Genehmigung des Raumprogramms
 werden die maximal anrechenbaren Mietkosten festgelegt. *
 
-17
-
-428.511
 4.3. … *
 § 47 *
 § 48 *
 
+17
+
+428.511
 5. Finanzierung und Kostenverteilung
 5.1. Bewilligungsvoraussetzungen für Leistungen ausserkantonaler
 Einrichtungen
 § 49
 Sonderschulen, stationäre Kinder- und Jugendeinrichtungen
 1 Leistungen ausserkantonaler Sonderschulen und stationärer Kinder- und Jugendeinrichtungen werden bewilligt, wenn *
-a) * ein begründetes Gesuch der zuständigen Zuweisungs- oder Unterbringungsbehörde mit einem Fachbericht des Schulpsychologischen Dienstes beziehungsweise mit einem Sozialbericht der Gemeinde vorliegt,
+a) * ein begründetes Gesuch der zuständigen Behörde gemäss § 32 Abs. 1 und 3
+BeG mit einem Bericht einer vom BKS zugelassenen Fachstelle vorliegt,
 b)
 im Kanton Aargau kein geeigneter Platz in einer anerkannten Einrichtung zur
 Verfügung steht und
@@ -709,15 +723,13 @@ Schülerinnen und Schüler mit öffentlichen Verkehrsmitteln vom Wohnort zur Sch
 und umgekehrt an Schultagen beziehungsweise am Anfang und am Ende der Schulwoche bei stationärer Sonderschulung. Ist der Transport mit öffentlichen Verkehrsmitteln oder mit dem Sammeltransport der Schule im Einzelfall nicht zumutbar, werden für die Verwendung eines privaten Transportmittels pro Kilometer 70 Rappen
 (Personenwagen) oder die Auslagen einer kostengünstigen Variante für Taxifahrten
 vergütet. *
+3 Sofern der Schülertransport nicht durch die ausserkantonale Sonderschule durchgeführt wird und diese dem BKS die Transportkosten nicht direkt in Rechnung stellt,
+hat die gesetzliche Vertretung des Kindes oder des Jugendlichen dem BKS ein Gesuch
+um Übernahme der Transportkosten einzureichen. *
 
 18
 
 428.511
-3 Sofern der Schülertransport nicht durch die ausserkantonale Sonderschule durchge-
-
-führt wird und diese dem BKS die Transportkosten nicht direkt in Rechnung stellt,
-hat die gesetzliche Vertretung des Kindes oder des Jugendlichen dem BKS ein Gesuch
-um Übernahme der Transportkosten einzureichen. *
 § 50
 Einrichtungen für erwachsene Menschen mit Behinderungen
 1 Leistungen ausserkantonaler stationärer Einrichtungen sowie Werk- und Tagesstätten für erwachsene Menschen mit Behinderungen werden bewilligt, wenn *
@@ -752,6 +764,7 @@ Gemeinsame Bestimmungen
 1 Bewilligungen für Leistungen in ausserkantonalen Einrichtungen sind in der Regel
 zu befristen. Sie können mit Auflagen und Bedingungen verbunden werden.
 2 Mit der Bewilligung leistet das BKS der ausserkantonalen Einrichtung die Kostenübernahmegarantie für die Dauer der Bewilligung. *
+
 19
 
 428.511
@@ -760,7 +773,7 @@ Leistungen *
 § 52a * Leistungsbezug von anerkannten Einrichtungen mit ambulanten Angeboten
 1 Beim Leistungsbezug von anerkannten Einrichtungen mit ambulanten Angeboten
 gemäss den §§ 1b und 4a sind die Vergütungen für Krankheits- und Behinderungskosten gemäss den §§ 12, 18 und 18bis der Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV-AG) vom
-17. November 2010 1) nicht auszuschöpfen.
+17. November 2010 15) nicht auszuschöpfen.
 
 5.2. Beiträge an anerkannte Einrichtungen für Kinder, Jugendliche,
 junge Erwachsene und Familien *
@@ -783,17 +796,17 @@ Wohnsitz während eines Kalendermonats in eine andere Gemeinde oder in einen and
 anerkannten Einrichtung den ganzen Monatsbeitrag zu leisten. *
 4bis … *
 
-1)
+15)
 
 20
 
 SAR 831.315
 
 428.511
-5 Gilt bei einer Person in einer anerkannten stationären Einrichtung ihr Aufenthaltsort
+5 Begründet eine Person, die sich in einer anerkannten stationären Einrichtung aufhält
 
-als zivilrechtlicher Wohnsitz, ist die Standortgemeinde der anerkannten Einrichtung
-von der Beitragspflicht befreit. *
+oder in einer Pflegefamilie, die von einem anerkannten Dienstleistungsanbieter in der
+Familienpflege begleitet wird, ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung beziehungsweise der Pflegefamilie, wird kein Gemeindebeitrag erhoben. *
 § 54
 Beiträge der Eltern
 1 Die Elternbeiträge betragen für *
@@ -929,6 +942,9 @@ mit zivilrechtlichem Wohnsitz im Kanton Aargau.
 1 Für die vor dem 1. Januar 2020 als anrechenbare Aufwendung vom BKS genehmigte
 Verzinsung von für den Betrieb eingesetztem Eigenkapital ohne den Rücklagenfonds
 gemäss § 39 Abs. 1 gilt bis zur vollständigen Abschreibung gemäss § 63b das bisherige Recht. *
+§ 63d * Swiss GAAP FER 21
+1 Die Rechnungslegung nach dem Rechnungslegungsstandard Swiss GAAP FER 21
+ist für die Einrichtungen gemäss § 20 Abs. 2bis ab Jahresabschluss 2027 obligatorisch.
 § 64
 Publikation und Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
@@ -947,6 +963,7 @@ DR. GRÜNENFELDER
 428.511
 Änderungstabelle - Nach Beschluss
 Beschluss
+08.11.2006
 07.11.2007
 07.11.2007
 07.11.2007
@@ -988,7 +1005,6 @@ Beschluss
 07.11.2007
 07.11.2007
 07.11.2007
-15.09.2010
 15.09.2010
 15.09.2010
 15.09.2010
@@ -1015,6 +1031,7 @@ Beschluss
 26
 
 Inkrafttreten
+01.01.2007
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1056,7 +1073,6 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1081,6 +1097,7 @@ Inkrafttreten
 01.01.2011
 
 Element
+Erlass
 § 3 Abs. 3
 § 13 Abs. 4
 § 14 Abs. 2
@@ -1144,9 +1161,9 @@ Element
 § 61 Abs. 1, lit. a)
 § 61 Abs. 1, lit. b)
 § 62
-§ 63
 
 Änderung
+Erstfassung
 geändert
 eingefügt
 eingefügt
@@ -1210,9 +1227,9 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-aufgehoben
 
 AGS Fundstelle
+2006 S. 193
 2007 S. 519
 2007 S. 519
 2007 S. 519
@@ -1254,7 +1271,6 @@ AGS Fundstelle
 2007 S. 519
 2007 S. 519
 2007 S. 519
-2010/5-18
 2010/5-18
 2010/5-18
 2010/5-18
@@ -1280,6 +1296,7 @@ AGS Fundstelle
 
 428.511
 Beschluss
+15.09.2010
 30.05.2012
 30.05.2012
 07.11.2012
@@ -1346,9 +1363,9 @@ Beschluss
 07.11.2018
 07.11.2018
 07.11.2018
-07.11.2018
 
 Inkrafttreten
+01.01.2011
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1401,7 +1418,6 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1418,6 +1434,7 @@ Inkrafttreten
 01.01.2019
 
 Element
+§ 63
 Ingress
 § 50 Abs. 1, lit. a)
 § 3 Abs. 1
@@ -1484,9 +1501,9 @@ Ingress
 § 35 Abs. 6
 § 36a Abs. 2
 § 39 Abs. 3
-§ 49a Abs. 2
 
 Änderung
+aufgehoben
 geändert
 geändert
 geändert
@@ -1553,9 +1570,9 @@ eingefügt
 aufgehoben
 geändert
 geändert
-geändert
 
 AGS Fundstelle
+2010/5-18
 2012/6-07
 2012/6-07
 2012/7-30
@@ -1622,12 +1639,12 @@ AGS Fundstelle
 2018/7-19
 2018/7-19
 2018/7-19
-2018/7-19
 
 27
 
 428.511
 Beschluss
+07.11.2018
 26.06.2019
 26.06.2019
 26.06.2019
@@ -1682,7 +1699,6 @@ Beschluss
 26.06.2019
 26.06.2019
 26.06.2019
-31.03.2021
 31.03.2021
 31.03.2021
 31.03.2021
@@ -1699,6 +1715,7 @@ Beschluss
 28
 
 Inkrafttreten
+01.01.2019
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1753,7 +1770,6 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -1768,6 +1784,7 @@ Inkrafttreten
 01.01.2022
 
 Element
+§ 49a Abs. 2
 § 11 Abs. 1
 § 14 Abs. 1
 § 15
@@ -1834,78 +1851,78 @@ Titel 1.1.
 § 1 Abs. 1, lit. e)
 § 1 Abs. 2
 § 1a
-§ 1b
 
 Änderung
 geändert
 geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 Titel geändert
 geändert
 geändert
+eingefügt
+aufgehoben
+Titel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
-geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 AGS Fundstelle
+2018/7-19
 2019/6-03
 2019/6-03
 2019/6-03
@@ -1960,7 +1977,6 @@ AGS Fundstelle
 2019/6-03
 2019/6-03
 2019/6-03
-2021/12-16
 2021/12-16
 2021/12-16
 2021/12-16
@@ -2114,6 +2130,7 @@ Inkrafttreten
 01.01.2022
 
 Element
+§ 1b
 § 2 Abs. 2
 § 3 Abs. 1
 § 3 Abs. 1bis
@@ -2180,9 +2197,9 @@ Titel 4.1.
 § 35 Abs. 1ter
 § 35 Abs. 1quater
 § 35 Abs. 1quinquies
-§ 36 Abs. 1, lit. d)
 
 Änderung
+eingefügt
 geändert
 geändert
 eingefügt
@@ -2246,7 +2263,6 @@ geändert
 eingefügt
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -2464,6 +2480,7 @@ Inkrafttreten
 01.01.2022
 
 Element
+§ 36 Abs. 1, lit. d)
 § 36 Abs. 1, lit. f)
 § 36a Abs. 1
 § 36a Abs. 2
@@ -2530,12 +2547,12 @@ Titel 5.2.
 § 54 Abs. 1bis
 § 54 Abs. 1ter
 § 54 Abs. 3
-§ 54 Abs. 4
 
 Änderung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2592,7 +2609,6 @@ geändert
 aufgehoben
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2690,6 +2706,7 @@ Beschluss
 31.03.2021
 31.03.2021
 31.03.2021
+31.03.2021
 26.10.2022
 26.10.2022
 26.10.2022
@@ -2709,6 +2726,15 @@ Beschluss
 26.10.2022
 13.03.2024
 13.03.2024
+30.10.2024
+30.10.2024
+30.10.2024
+30.10.2024
+30.10.2024
+30.10.2024
+30.10.2024
+30.10.2024
+30.10.2024
 
 Inkrafttreten
 01.01.2022
@@ -2729,6 +2755,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2022
 01.01.2023
 01.01.2023
 01.01.2023
@@ -2748,8 +2775,18 @@ Inkrafttreten
 01.01.2023
 01.07.2024
 01.07.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
+§ 54 Abs. 4
 § 55
 § 55 Abs. 1
 Titel 5.3
@@ -2787,8 +2824,18 @@ Titel 5.3
 § 61 Abs. 1, lit. d)
 Ingress
 § 26
+§ 3 Abs. 3
+§ 20 Abs. 2
+§ 20 Abs. 2bis
+§ 32a Abs. 1
+§ 36 Abs. 1, lit. f)
+§ 36 Abs. 1, lit. g)
+§ 49 Abs. 1, lit. a)
+§ 53 Abs. 5
+§ 63d
 
 Änderung
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -2826,6 +2873,15 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2021/12-16
@@ -2846,6 +2902,7 @@ AGS Fundstelle
 2021/12-16
 2021/12-16
 2021/12-16
+2021/12-16
 2022/18-11
 2022/18-11
 2022/18-11
@@ -2865,12 +2922,22 @@ AGS Fundstelle
 2022/18-11
 2024/04-03
 2024/04-03
+2024/10-14
+2024/10-14
+2024/10-14
+2024/10-14
+2024/10-14
+2024/10-14
+2024/10-14
+2024/10-14
+2024/10-14
 
 31
 
 428.511
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 Erlasstitel
 Ingress
 Ingress
@@ -2899,6 +2966,7 @@ Titel 1.1.
 § 3 Abs. 1bis
 § 3 Abs. 1bis
 § 3 Abs. 2
+§ 3 Abs. 3
 § 3 Abs. 3
 § 3 Abs. 3
 § 3 Abs. 3
@@ -2933,12 +3001,11 @@ Titel 1.1.
 § 11 Abs. 2
 § 12 Abs. 2
 § 12 Abs. 3
-§ 13 Abs. 1
-§ 13 Abs. 4
 
 32
 
 Beschluss
+08.11.2006
 31.03.2021
 30.05.2012
 14.09.2016
@@ -2970,6 +3037,7 @@ Beschluss
 07.11.2007
 25.10.2017
 26.10.2022
+30.10.2024
 31.03.2021
 26.10.2022
 26.10.2022
@@ -3001,10 +3069,9 @@ Beschluss
 31.03.2021
 31.03.2021
 31.03.2021
-31.03.2021
-07.11.2007
 
 Inkrafttreten
+01.01.2007
 01.01.2022
 01.01.2013
 01.08.2017
@@ -3036,6 +3103,7 @@ Inkrafttreten
 01.01.2008
 01.01.2018
 01.01.2023
+01.01.2025
 01.01.2022
 01.01.2023
 01.01.2023
@@ -3067,10 +3135,9 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2008
 
 Änderung
+Erstfassung
 geändert
 geändert
 geändert
@@ -3097,6 +3164,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3133,10 +3201,9 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 
 AGS Fundstelle
+2006 S. 193
 2021/12-16
 2012/6-07
 2017/5-10
@@ -3168,6 +3235,7 @@ AGS Fundstelle
 2007 S. 519
 2017/9-22
 2022/18-11
+2024/10-14
 2021/12-16
 2022/18-11
 2022/18-11
@@ -3199,11 +3267,11 @@ AGS Fundstelle
 2021/12-16
 2021/12-16
 2021/12-16
-2021/12-16
-2007 S. 519
 
 428.511
 Element
+§ 13 Abs. 1
+§ 13 Abs. 4
 § 13 Abs. 4
 § 14 Abs. 1
 § 14 Abs. 1
@@ -3240,6 +3308,8 @@ Element
 § 20 Abs. 1bis
 § 20 Abs. 1bis
 § 20 Abs. 2
+§ 20 Abs. 2
+§ 20 Abs. 2bis
 § 20 Abs. 3
 § 21 Abs. 1
 § 21 Abs. 1, lit. a), 2.
@@ -3267,12 +3337,10 @@ Element
 § 26
 § 26 Abs. 1
 Titel 3.
-§ 27
-§ 28
-§ 29
-§ 30
 
 Beschluss
+31.03.2021
+07.11.2007
 31.03.2021
 26.06.2019
 31.03.2021
@@ -3309,6 +3377,8 @@ Beschluss
 07.11.2007
 07.11.2012
 31.03.2021
+30.10.2024
+30.10.2024
 31.03.2021
 31.03.2021
 07.11.2007
@@ -3336,12 +3406,10 @@ Beschluss
 13.03.2024
 31.03.2021
 14.09.2016
-14.09.2016
-30.10.2013
-30.10.2013
-14.09.2016
 
 Inkrafttreten
+01.01.2022
+01.01.2008
 01.01.2022
 01.01.2020
 01.01.2022
@@ -3378,6 +3446,8 @@ Inkrafttreten
 01.01.2008
 01.01.2013
 01.01.2022
+01.01.2025
+01.01.2025
 01.01.2022
 01.01.2022
 01.01.2008
@@ -3405,13 +3475,11 @@ Inkrafttreten
 01.07.2024
 01.01.2022
 01.08.2017
-01.08.2017
-01.01.2014
-01.01.2014
-01.08.2017
 
 Änderung
 geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -3448,6 +3516,8 @@ eingefügt
 aufgehoben
 geändert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3473,13 +3543,11 @@ eingefügt
 geändert
 aufgehoben
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 
 AGS Fundstelle
+2021/12-16
+2007 S. 519
 2021/12-16
 2019/6-03
 2021/12-16
@@ -3516,6 +3584,8 @@ AGS Fundstelle
 2007 S. 519
 2012/7-30
 2021/12-16
+2024/10-14
+2024/10-14
 2021/12-16
 2021/12-16
 2007 S. 519
@@ -3543,19 +3613,20 @@ AGS Fundstelle
 2024/04-03
 2021/12-16
 2017/5-10
-2017/5-10
-2013/7-19
-2013/7-19
-2017/5-10
 
 33
 
 428.511
 Element
+§ 27
+§ 28
+§ 29
+§ 30
 § 31
 § 32
 Titel 3bis.
 § 32a
+§ 32a Abs. 1
 § 32b
 § 32c
 Titel 4.1.
@@ -3601,6 +3672,8 @@ Titel 4.1.
 § 36 Abs. 1, lit. e)
 § 36 Abs. 1, lit. f)
 § 36 Abs. 1, lit. f)
+§ 36 Abs. 1, lit. f)
+§ 36 Abs. 1, lit. g)
 § 36a
 § 36a Abs. 1
 § 36a Abs. 2
@@ -3612,21 +3685,19 @@ Titel 4.1.
 § 37 Abs. 1
 § 37 Abs. 1
 § 37 Abs. 2
-§ 37 Abs. 2
-§ 37 Abs. 2, lit. a)
-§ 37 Abs. 2, lit. b)
-§ 37 Abs. 2, lit. c)
-§ 37 Abs. 3
-§ 37 Abs. 4
-§ 37 Abs. 5
 
 34
 
 Beschluss
 14.09.2016
+30.10.2013
+30.10.2013
+14.09.2016
+14.09.2016
 14.09.2016
 31.03.2021
 31.03.2021
+30.10.2024
 31.03.2021
 31.03.2021
 31.03.2021
@@ -3672,6 +3743,8 @@ Beschluss
 07.11.2007
 07.11.2007
 31.03.2021
+30.10.2024
+30.10.2024
 07.11.2007
 31.03.2021
 07.11.2012
@@ -3683,19 +3756,17 @@ Beschluss
 07.11.2012
 31.03.2021
 07.11.2007
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-31.03.2021
-07.11.2007
 
 Inkrafttreten
 01.08.2017
+01.01.2014
+01.01.2014
+01.08.2017
+01.08.2017
 01.08.2017
 01.01.2022
 01.01.2022
+01.01.2025
 01.01.2022
 01.01.2022
 01.01.2022
@@ -3741,6 +3812,8 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2022
+01.01.2025
+01.01.2025
 01.01.2008
 01.01.2022
 01.01.2013
@@ -3752,19 +3825,17 @@ Inkrafttreten
 01.01.2013
 01.01.2022
 01.01.2008
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2008
 
 Änderung
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -3810,12 +3881,7 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
-geändert
-geändert
-geändert
-eingefügt
 eingefügt
 eingefügt
 geändert
@@ -3826,14 +3892,19 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-aufgehoben
+geändert
 geändert
 
 AGS Fundstelle
 2017/5-10
+2013/7-19
+2013/7-19
+2017/5-10
+2017/5-10
 2017/5-10
 2021/12-16
 2021/12-16
+2024/10-14
 2021/12-16
 2021/12-16
 2021/12-16
@@ -3879,6 +3950,8 @@ AGS Fundstelle
 2007 S. 519
 2007 S. 519
 2021/12-16
+2024/10-14
+2024/10-14
 2007 S. 519
 2021/12-16
 2012/7-30
@@ -3890,16 +3963,16 @@ AGS Fundstelle
 2012/7-30
 2021/12-16
 2007 S. 519
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2021/12-16
-2007 S. 519
 
 428.511
 Element
+§ 37 Abs. 2
+§ 37 Abs. 2, lit. a)
+§ 37 Abs. 2, lit. b)
+§ 37 Abs. 2, lit. c)
+§ 37 Abs. 3
+§ 37 Abs. 4
+§ 37 Abs. 5
 § 37 Abs. 5
 § 38 Abs. 1
 § 38 Abs. 1, lit. a)
@@ -3960,15 +4033,15 @@ Element
 § 42 Abs. 1
 § 42 Abs. 2
 § 42 Abs. 2
-§ 42 Abs. 3
-§ 42 Abs. 3
-§ 43
-§ 43 Abs. 1
-§ 43 Abs. 1
-§ 43 Abs. 2
-§ 43 Abs. 2
 
 Beschluss
+31.03.2021
+31.03.2021
+31.03.2021
+31.03.2021
+31.03.2021
+31.03.2021
+07.11.2007
 31.03.2021
 31.03.2021
 26.06.2019
@@ -4029,15 +4102,15 @@ Beschluss
 31.03.2021
 07.11.2012
 31.03.2021
-07.11.2007
-07.11.2012
-07.11.2007
-07.11.2012
-31.03.2021
-07.11.2012
-31.03.2021
 
 Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2008
 01.01.2022
 01.01.2022
 01.01.2020
@@ -4098,15 +4171,15 @@ Inkrafttreten
 01.01.2022
 01.01.2013
 01.01.2022
-01.01.2008
-01.01.2013
-01.01.2008
-01.01.2013
-01.01.2022
-01.01.2013
-01.01.2022
 
 Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -4167,15 +4240,15 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
 
 AGS Fundstelle
+2021/12-16
+2021/12-16
+2021/12-16
+2021/12-16
+2021/12-16
+2021/12-16
+2007 S. 519
 2021/12-16
 2021/12-16
 2019/6-03
@@ -4236,18 +4309,18 @@ AGS Fundstelle
 2021/12-16
 2012/7-30
 2021/12-16
-2007 S. 519
-2012/7-30
-2007 S. 519
-2012/7-30
-2021/12-16
-2012/7-30
-2021/12-16
 
 35
 
 428.511
 Element
+§ 42 Abs. 3
+§ 42 Abs. 3
+§ 43
+§ 43 Abs. 1
+§ 43 Abs. 1
+§ 43 Abs. 2
+§ 43 Abs. 2
 § 43a
 § 43a Abs. 1
 § 43a Abs. 1
@@ -4259,6 +4332,7 @@ Titel 4.3.
 § 47
 § 48
 § 49 Abs. 1
+§ 49 Abs. 1, lit. a)
 § 49 Abs. 1, lit. a)
 § 49 Abs. 1, lit. a)
 § 49 Abs. 1, lit. a)
@@ -4299,6 +4373,7 @@ Titel 5.2.
 § 53 Abs. 4bis
 § 53 Abs. 5
 § 53 Abs. 5
+§ 53 Abs. 5
 § 54 Abs. 1
 § 54 Abs. 1, lit. a)
 § 54 Abs. 1, lit. b)
@@ -4306,19 +4381,17 @@ Titel 5.2.
 § 54 Abs. 1, lit. d)
 § 54 Abs. 1bis
 § 54 Abs. 1ter
-§ 54 Abs. 2
-§ 54 Abs. 2
-§ 54 Abs. 3
-§ 54 Abs. 4
-§ 55
-§ 55 Abs. 1
-§ 55 Abs. 1
-Titel 5.3
-§ 56
 
 36
 
 Beschluss
+07.11.2007
+07.11.2012
+07.11.2007
+07.11.2012
+31.03.2021
+07.11.2012
+31.03.2021
 07.11.2012
 26.06.2019
 31.03.2021
@@ -4333,6 +4406,7 @@ Beschluss
 07.11.2007
 15.09.2010
 07.11.2012
+30.10.2024
 07.11.2007
 07.11.2012
 07.11.2007
@@ -4370,6 +4444,7 @@ Beschluss
 31.03.2021
 07.11.2007
 31.03.2021
+30.10.2024
 31.03.2021
 31.03.2021
 31.03.2021
@@ -4377,17 +4452,15 @@ Beschluss
 31.03.2021
 31.03.2021
 31.03.2021
-15.09.2010
-07.11.2012
-31.03.2021
-31.03.2021
-31.03.2021
-22.10.2014
-31.03.2021
-31.03.2021
-15.09.2010
 
 Inkrafttreten
+01.01.2008
+01.01.2013
+01.01.2008
+01.01.2013
+01.01.2022
+01.01.2013
+01.01.2022
 01.01.2013
 01.01.2020
 01.01.2022
@@ -4402,6 +4475,7 @@ Inkrafttreten
 01.01.2008
 01.01.2011
 01.01.2013
+01.01.2025
 01.01.2008
 01.01.2013
 01.01.2008
@@ -4439,6 +4513,7 @@ Inkrafttreten
 01.01.2022
 01.01.2008
 01.01.2022
+01.01.2025
 01.01.2022
 01.01.2022
 01.01.2022
@@ -4446,19 +4521,17 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2011
-01.01.2013
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2015
-01.01.2022
-01.01.2022
-01.01.2011
 
 Änderung
 eingefügt
 geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4474,6 +4547,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -4509,23 +4583,22 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-Titel geändert
-geändert
 geändert
 eingefügt
-Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
+2007 S. 519
+2012/7-30
+2007 S. 519
+2012/7-30
+2021/12-16
+2012/7-30
+2021/12-16
 2012/7-30
 2019/6-03
 2021/12-16
@@ -4540,6 +4613,7 @@ AGS Fundstelle
 2007 S. 519
 2010/5-18
 2012/7-30
+2024/10-14
 2007 S. 519
 2012/7-30
 2007 S. 519
@@ -4577,6 +4651,7 @@ AGS Fundstelle
 2021/12-16
 2007 S. 519
 2021/12-16
+2024/10-14
 2021/12-16
 2021/12-16
 2021/12-16
@@ -4584,18 +4659,18 @@ AGS Fundstelle
 2021/12-16
 2021/12-16
 2021/12-16
-2010/5-18
-2012/7-30
-2021/12-16
-2021/12-16
-2021/12-16
-2014/6-08
-2021/12-16
-2021/12-16
-2010/5-18
 
 428.511
 Element
+§ 54 Abs. 2
+§ 54 Abs. 2
+§ 54 Abs. 3
+§ 54 Abs. 4
+§ 55
+§ 55 Abs. 1
+§ 55 Abs. 1
+Titel 5.3
+§ 56
 § 56
 § 56 Abs. 1
 § 56 Abs. 1, lit. a)
@@ -4633,8 +4708,18 @@ Element
 § 63b
 § 63c
 § 63c Abs. 1
+§ 63d
 
 Beschluss
+15.09.2010
+07.11.2012
+31.03.2021
+31.03.2021
+31.03.2021
+22.10.2014
+31.03.2021
+31.03.2021
+15.09.2010
 31.03.2021
 15.09.2010
 15.09.2010
@@ -4672,8 +4757,18 @@ Beschluss
 26.06.2019
 26.06.2019
 31.03.2021
+30.10.2024
 
 Inkrafttreten
+01.01.2011
+01.01.2013
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2015
+01.01.2022
+01.01.2022
+01.01.2011
 01.01.2022
 01.01.2011
 01.01.2011
@@ -4711,8 +4806,18 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2022
+01.01.2025
 
 Änderung
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
 aufgehoben
 geändert
 eingefügt
@@ -4750,8 +4855,18 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+eingefügt
 
 AGS Fundstelle
+2010/5-18
+2012/7-30
+2021/12-16
+2021/12-16
+2021/12-16
+2014/6-08
+2021/12-16
+2021/12-16
+2010/5-18
 2021/12-16
 2010/5-18
 2010/5-18
@@ -4789,5 +4904,6 @@ AGS Fundstelle
 2019/6-03
 2019/6-03
 2021/12-16
+2024/10-14
 
 37
