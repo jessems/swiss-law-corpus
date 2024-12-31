@@ -1,19 +1,19 @@
 ---
 jurisdiction: "NW"
 number: "742.118"
-title: "Regierungsratsbeschluss betreffend Festlegung der Höhe der Pflegetaxen 2024 für Pflegeleistungen in Alters- und Pflegeheimen"
+title: "Regierungsratsbeschluss betreffend Festlegung der Höhe der Pflegetaxen 2025 für Pflegeleistungen in Alters- und Pflegeheimen"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.118/versions/1247/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.118/versions/1321/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32151"
 format: "lexwork"
 ---
 
 742.118
 
-Regierungsratsbeschluss<br>betreffend Festlegung der Höhe der Pflegetaxen 2024 für Pflegeleistungen in Alters- und Pflegeheimen
+Regierungsratsbeschluss<br>betreffend Festlegung der Höhe der Pflegetaxen 2025 für Pflegeleistungen in Alters- und Pflegeheimen
 
-vom 26.09.2023 (Stand 01.01.2024)
+vom 24.09.2024 (Stand 01.01.2025)
 
 Der Regierungsrat von Nidwalden,
 
@@ -23,9 +23,7 @@ beschliesst:
 
 ###### Ziff. 1 Referenztaxen
 
-<sup>1</sup> Die Referenztaxen gemäss Art. 28e Abs. 2 kkVG[^2] für Pflegeleistungen ausserkantonaler Pflegeheime betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2024 je Tag und Person:
-
-Referenztaxen
+<sup>1</sup> Die Referenztaxen gemäss Art. 28e Abs. 2 kkVG[^2] für Pflegeleistungen ausserkantonaler Pflegeheime betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2025 je Tag und Person:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
@@ -42,7 +40,7 @@ Referenztaxen
 
 ###### Ziff. 2 Alterswohnheim Hungacher, Beckenried
 
-<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^3] für Pflegeleistungen des Pflegeheims Alterswohnheim Hungacher (Stiftung Altersfürsorge Beckenried) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2024 je Tag und Person:
+<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^3] für Pflegeleistungen des Pflegeheims Alterswohnheim Hungacher (Stiftung Altersfürsorge Beckenried) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2025 je Tag und Person:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
@@ -59,7 +57,7 @@ Referenztaxen
 
 ###### Ziff. 3 Wohn- und Pflegezentrum Städelipark, Buochs
 
-<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^4] für Pflegeleistungen des Wohn- und Pflegezentrums Städelipark (Stiftung Altersfürsorge Buochs) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2024 je Tag und Person:
+<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^4] für Pflegeleistungen des Wohn- und Pflegezentrums Städelipark (Stiftung Altersfürsorge Buochs) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2025 je Tag und Person:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
@@ -76,7 +74,7 @@ Referenztaxen
 
 ###### Ziff. 4 Altersheim Oeltrotte, Ennetbürgen
 
-<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^5] für Pflegeleistungen des Pflegeheims Altersheim Oeltrotte (Altersstiftung Ennetbürgen) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2024 je Tag und Person:
+<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^5] für Pflegeleistungen des Pflegeheims Altersheim Oeltrotte (Altersstiftung Ennetbürgen) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2025 je Tag und Person:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
@@ -93,7 +91,7 @@ Referenztaxen
 
 ###### Ziff. 5 Alters- und Pflegeheim Heimet, Ennetbürgen
 
-<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^6] für Pflegeleistungen des Pflegeheims Alters- und Pflegeheim Heimet (Alters- und Pflegeheim Heimet AG) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2024 je Tag und Person:
+<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^6] für Pflegeleistungen des Pflegeheims Alters- und Pflegeheim Heimet (Alters- und Pflegeheim Heimet AG) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2025 je Tag und Person:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
@@ -110,7 +108,7 @@ Referenztaxen
 
 ###### Ziff. 6 Seniorenzentrum Zwyden, Hergiswil
 
-<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^7] für Pflegeleistungen des Pflegeheims Seniorenzentrum Zwyden (Stiftung Altersfürsorge Hergiswil NW) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2024 je Tag und Person:
+<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^7] für Pflegeleistungen des Pflegeheims Seniorenzentrum Zwyden (Stiftung Altersfürsorge Hergiswil NW) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2025 je Tag und Person:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
@@ -127,7 +125,7 @@ Referenztaxen
 
 ###### Ziff. 7 Wohnhaus Mettenweg, Stans
 
-<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^8] für Pflegeleistungen des Pflegeheims Wohnhaus Mettenweg (Politische Gemeinde Stans) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2024 je Tag und Person:
+<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^8] für Pflegeleistungen des Pflegeheims Wohnhaus Mettenweg (Politische Gemeinde Stans) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2025 je Tag und Person:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
@@ -144,7 +142,7 @@ Referenztaxen
 
 ###### Ziff. 8 Wohnheim Nägeligasse, Stans
 
-<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^9] für Pflegeleistungen des Pflegeheims Wohnheim Nägeligasse (Stiftung Alters- und Pflegeheim Nidwalden) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2024 je Tag und Person:
+<sup>1</sup> Die individuellen Pflegetaxen gemäss Art. 28f kkVG[^9] für Pflegeleistungen des Pflegeheims Wohnheim Nägeligasse (Stiftung Alters- und Pflegeheim Nidwalden) betragen für Bewohnerinnen und Bewohner mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2025 je Tag und Person:
 
 - a) bei einem Pflegebedarf bis 20 Minuten:
 - b) bei einem Pflegebedarf von 21 bis 40 Minuten:
@@ -159,22 +157,20 @@ Referenztaxen
 - k) bei einem Pflegebedarf von 201 bis 220 Minuten:
 - l) bei einem Pflegebedarf von mehr als 220 Minuten:
 - m) bei einem besonders hohen Pflegebedarf (Schwerstpflegebedürftige Stufe 13), wenn dies in einer Leistungsvereinbarung mit dem Kanton vereinbart wurde:
-- n) bei einem besonders hohen Pflegebedarf (Schwerstpflegebedürftige Stufe 14), wenn dies in einer Leistungsvereinbarung mit dem Kanton vereinbart wurde:
-- o) bei einem besonders hohen Pflegebedarf (Schwerstpflegebedürftige Stufe 15), wenn dies in einer Leistungsvereinbarung mit dem Kanton vereinbart wurde:
 
-2023-040
+2024-040
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 26.09.2023 | 01.01.2024 | Erlass | Erstfassung | 2023-040 |
+| 24.09.2024 | 01.01.2025 | Erlass | Erstfassung | 2024-040 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 26.09.2023 | 01.01.2024 | Erstfassung | 2023-040 |
+| Erlass | 24.09.2024 | 01.01.2025 | Erstfassung | 2024-040 |
 
 [^1]: NG 742.1
 [^2]: NG 742.1
