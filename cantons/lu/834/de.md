@@ -3,244 +3,128 @@ jurisdiction: "LU"
 number: "834"
 title: "Vollzugsverordnung zur eidgenössischen Chemikaliengesetzgebung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/237152/de"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/834/versions/4324/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11105"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 834
-Vollzugsverordnung
-zur eidgenössischen Chemikaliengesetzgebung
-vom 28. April 2009 (Stand 1. Januar 2022)
+834
+
+Vollzugsverordnung<br>zur eidgenössischen Chemikaliengesetzgebung
+
+vom 28.04.2009 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen
-und Zubereitungen (Chemikaliengesetz) vom 15. Dezember 20001 und § 1 Absatz 2 des
-Organisationsgesetzes vom 13. März 19952,
+
+gestützt auf Artikel 32 des Bundesgesetzes über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz) vom 15. Dezember 2000[^1] und § 1 Absatz 2 des Organisationsgesetzes vom 13. März 1995[^2],
+
 auf Antrag des Gesundheits- und Sozialdepartementes,
+
 beschliesst:
 
-1 Zuständigkeiten
-§ 1
+# 1 Zuständigkeiten
 
-Grundsatz
+###### § 1 Grundsatz
 
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz3 ist zuständig für den
-Vollzug der Chemikaliengesetzgebung des Bundes (Chemikaliengesetzgebung), soweit
-nicht diese Verordnung oder ein anderer Erlass eine andere Behörde als zuständig bezeichnet.
-1
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz[^3] ist zuständig für den Vollzug der Chemikaliengesetzgebung des Bundes (Chemikaliengesetzgebung), soweit nicht diese Verordnung oder ein anderer Erlass eine andere Behörde als zuständig bezeichnet.
 
-2
+<sup>2</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz führt eine kantonale Fachstelle für Chemikalien. Diese ist namentlich Ansprechstelle für die Bundesbehörden, nimmt Mitteilungen der Chemikalien-Ansprechpersonen der Betriebe und Bildungsstätten entgegen und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung.
 
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz führt eine kantonale
-Fachstelle für Chemikalien. Diese ist namentlich Ansprechstelle für die Bundesbehörden, nimmt Mitteilungen der Chemikalien-Ansprechpersonen der Betriebe und Bildungsstätten entgegen und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung.
+###### § 2 Geschäftsfeld Wirtschaft und Arbeit \*
 
-1
-2
-3
+<sup>1</sup> Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums vollzieht die Chemikaliengesetzgebung, soweit diese den Schutz der Arbeitnehmerinnen und Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen, bezweckt. \*
 
-*
+<sup>2</sup> Das Geschäftsfeld Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle und Verbraucherschutz koordinieren ihre Arbeit. \*
 
-SR 813.1
-SRL Nr. 20
-Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
-den §§ 1, 2 sowie 4–6 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen»
-durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+###### § 3 Informationsaustausch
+
+<sup>1</sup> Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit es sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 75 Absatz 5 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) vom 5. Juni 2015[^4] sinngemäss. \*
+
+# 2 Schutzmassnahmen
+
+###### § 4 Unschädlichmachung
+
+<sup>1</sup> Die Unschädlichmachung von gefährlichen Stoffen und Zubereitungen ist grundsätzlich Sache des Besitzers oder der Besitzerin.
+
+<sup>2</sup> Im Kleinverkauf bezogene gefährliche Stoffe und Zubereitungen können dem Abgeber oder der Abgeberin zurückgegeben werden.
+
+<sup>3</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bezeichnet Annahmestellen für gefährliche Stoffe und Zubereitungen aus Haushaltungen, zu deren Unschädlichmachung der Besitzer oder die Besitzerin nicht imstande ist. Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz sorgt in Zusammenarbeit mit der Dienststelle Umwelt und Energie für die Unschädlichmachung der gefährlichen Stoffe und Zubereitungen.
+
+###### § 5 Wohngifte
+
+<sup>1</sup> Bei Verdacht auf gesundheitliche Gefahren kann die Dienststelle Lebensmittelkontrolle und Verbraucherschutz subsidiär zu den Gemeinden Wohngiftberatungen und ‑untersuchungen durchführen.
+
+<sup>2</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz koordiniert alle Aktivitäten in Asbestfragen.
+
+# 3 Gebühren
+
+###### § 6
+
+<sup>1</sup> Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz erhebt für Kontrollen, die zu Beanstandungen führen, Gebühren. \*
+
+<sup>2</sup> Aufwände bei Kontrollen, die zu Beanstandungen führen, werden mit einem Stundenansatz von 40 bis 85 Aufwandpunkten verrechnet. Der Wert eines Aufwandpunktes beträgt Fr. 2.30. \*
+
+<sup>3</sup> Daneben können insbesondere folgende Gebühren anfallen: \*
+
+- a. Wegpauschale bei Probenerhebungen und Kontrollen
+- b. erster beanstandeter Sachverhalt bei Kontrollen
+- c. jeder weitere beanstandete Sachverhalt
+- d. Administration (pro Stunde)
+
+# 3a Rechtsschutz \*
+
+###### § 6a \*
+
+<sup>1</sup> Gegen Verfügungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann innert 10 Tagen schriftlich und begründet Einsprache erhoben werden.
+
+<sup>2</sup> Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^5], soweit das eidgenössische Recht nichts anderes vorsieht.
+
+# 4 Schlussbestimmungen
+
+###### § 7 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom 18. Juni 1973[^6] wird aufgehoben.
+
+###### § 8 Inkrafttreten
+
+<sup>1</sup> Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
 
 G 2009 125
 
-2
+# Änderungstabelle - nach Paragraf
 
-Nr. 834
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 28.04.2009 | 01.06.2009 | Erstfassung | G 2009 125 |
+| § 2 | 20.11.2018 | 01.01.2019 | Titel geändert | G 2018-079 |
+| § 2 Abs. 1 | 20.11.2018 | 01.01.2019 | geändert | G 2018-079 |
+| § 2 Abs. 2 | 20.11.2018 | 01.01.2019 | geändert | G 2018-079 |
+| § 3 Abs. 1 | 10.12.2024 | 01.01.2025 | geändert | G 2024-102 |
+| § 6 Abs. 1 | 10.12.2024 | 01.01.2025 | geändert | G 2024-102 |
+| § 6 Abs. 2 | 10.12.2024 | 01.01.2025 | geändert | G 2024-102 |
+| § 6 Abs. 3 | 10.12.2024 | 01.01.2025 | eingefügt | G 2024-102 |
+| Titel 3a | 30.11.2021 | 01.01.2022 | eingefügt | G 2021-085 |
+| § 6a | 30.11.2021 | 01.01.2022 | eingefügt | G 2021-085 |
 
-§ 2
+# Änderungstabelle - nach Beschlussdatum
 
-Geschäftsfeld Wirtschaft und Arbeit *
-Das Geschäftsfeld Wirtschaft und Arbeit des Sozialversicherungszentrums vollzieht
-die Chemikaliengesetzgebung, soweit diese den Schutz der Arbeitnehmerinnen und
-Arbeitnehmer in Betrieben, die dem eidgenössischen Arbeitsgesetz unterstehen,
-bezweckt. *
-1
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 28.04.2009 | 01.06.2009 | Erlass | Erstfassung | G 2009 125 |
+| 20.11.2018 | 01.01.2019 | § 2 | Titel geändert | G 2018-079 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 1 | geändert | G 2018-079 |
+| 20.11.2018 | 01.01.2019 | § 2 Abs. 2 | geändert | G 2018-079 |
+| 30.11.2021 | 01.01.2022 | Titel 3a | eingefügt | G 2021-085 |
+| 30.11.2021 | 01.01.2022 | § 6a | eingefügt | G 2021-085 |
+| 10.12.2024 | 01.01.2025 | § 3 Abs. 1 | geändert | G 2024-102 |
+| 10.12.2024 | 01.01.2025 | § 6 Abs. 1 | geändert | G 2024-102 |
+| 10.12.2024 | 01.01.2025 | § 6 Abs. 2 | geändert | G 2024-102 |
+| 10.12.2024 | 01.01.2025 | § 6 Abs. 3 | eingefügt | G 2024-102 |
 
-2
-
-Das Geschäftsfeld Wirtschaft und Arbeit und die Dienststelle Lebensmittelkontrolle
-und Verbraucherschutz koordinieren ihre Arbeit. *
-
-§ 3
-
-Informationsaustausch
-Die für den Vollzug der Chemikaliengesetzgebung zuständigen kantonalen Behörden
-stellen sich die zur Erfüllung ihrer Aufgaben erforderlichen Daten gegenseitig zur Verfügung. Sie können zu diesem Zweck automatisierte Abrufverfahren einrichten. Soweit
-es sich um vertrauliche Daten im Zusammenhang mit der Zusammensetzung von Zubereitungen handelt, gilt Artikel 87 Absatz 4 der Verordnung über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung) vom 18. Mai 20054 sinngemäss.
-1
-
-2 Schutzmassnahmen
-§ 4
-
-Unschädlichmachung
-Die Unschädlichmachung von gefährlichen Stoffen und Zubereitungen ist grundsätzlich Sache des Besitzers oder der Besitzerin.
-1
-
-2
-
-Im Kleinverkauf bezogene gefährliche Stoffe und Zubereitungen können dem Abgeber
-oder der Abgeberin zurückgegeben werden.
-3
-
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz bezeichnet Annahmestellen für gefährliche Stoffe und Zubereitungen aus Haushaltungen, zu deren Unschädlichmachung der Besitzer oder die Besitzerin nicht imstande ist. Die Dienststelle
-Lebensmittelkontrolle und Verbraucherschutz sorgt in Zusammenarbeit mit der Dienststelle Umwelt und Energie für die Unschädlichmachung der gefährlichen Stoffe und Zubereitungen.
-
-§ 5
-
-Wohngifte
-Bei Verdacht auf gesundheitliche Gefahren kann die Dienststelle Lebensmittelkontrolle
-und Verbraucherschutz subsidiär zu den Gemeinden Wohngiftberatungen und -untersuchungen durchführen.
-1
-
-4
-
-SR 813.11
-
-Nr. 834
-
-3
-
-2
-
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz koordiniert alle Aktivitäten in Asbestfragen.
-
-3 Gebühren
-§ 6
-1
-
-Die Dienststelle Lebensmittelkontrolle und Verbraucherschutz kann für Tätigkeiten aus
-dem Vollzug der Chemikaliengesetzgebung Gebühren erheben.
-2
-
-Die Höhe der Gebühren richtet sich nach dem Gebührentarif und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 19825.
-
-3a Rechtsschutz *
-§ 6a *
-1
-
-Gegen Verfügungen der Dienststelle Lebensmittelkontrolle und Verbraucherschutz
-kann innert 10 Tagen schriftlich und begründet Einsprache erhoben werden.
-2
-
-Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege
-vom 3. Juli 19726, soweit das eidgenössische Recht nichts anderes vorsieht.
-
-4 Schlussbestimmungen
-§ 7
-
-Aufhebung eines Erlasses
-Die Vollziehungsverordnung zum Bundesgesetz über den Verkehr mit Giften vom
-18. Juni 19737 wird aufgehoben.
-1
-
-§ 8
-1
-
-5
-6
-7
-
-Inkrafttreten
-Die Verordnung tritt am 1. Juni 2009 in Kraft. Sie ist zu veröffentlichen.
-
-SRL Nr. 681
-SRL Nr. 40
-V XVIII 675 (SRL Nr. 834)
-
-4
-
-Nr. 834
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§2
-§ 2 Abs. 1
-§ 2 Abs. 2
-Titel 3a
-§ 6a
-
-Beschlussdatum
-28.04.2009
-20.11.2018
-20.11.2018
-20.11.2018
-30.11.2021
-30.11.2021
-
-Inkrafttreten
-01.06.2009
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2022
-01.01.2022
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-Fundstelle G
-G 2009 125
-G 2018-079
-G 2018-079
-G 2018-079
-G 2021-085
-G 2021-085
-
-Nr. 834
-
-5
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-28.04.2009
-20.11.2018
-20.11.2018
-20.11.2018
-30.11.2021
-30.11.2021
-
-Inkrafttreten
-01.06.2009
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2022
-01.01.2022
-
-Element
-Erlass
-§2
-§ 2 Abs. 1
-§ 2 Abs. 2
-Titel 3a
-§ 6a
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
-Fundstelle G
-G 2009 125
-G 2018-079
-G 2018-079
-G 2018-079
-G 2021-085
-G 2021-085
+[^1]: SR 813.1
+[^2]: SRL Nr. 20
+[^3]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 1, 2 sowie 4–6 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Dienststelle Lebensmittelkontrolle und Verbraucherschutz» ersetzt.
+[^4]: SR 813.11
+[^5]: SRL Nr. 40
+[^6]: V XVIII 675 (SRL Nr. 834)
