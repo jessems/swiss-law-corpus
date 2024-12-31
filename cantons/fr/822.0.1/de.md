@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.1"
 title: "Gesetz über das freiburger spital"
 lang: "de"
-version: "2019-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.1/versions/6790/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/822.0.1/versions/8042/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5596"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das freiburger spital
 
 (HFRG)
 
-vom 27.06.2006 (Fassung in Kraft getreten am 01.01.2019)
+vom 27.06.2006 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -58,8 +58,8 @@ beschliesst:
 <sup>1</sup> Das HFR erteilt Leistungen auf den folgenden Gebieten:
 
 - a) stationäre Pflege;
-- b) ambulante Pflege;
-- c) Notfallpflege;
+- b) ambulante Pflege; zu diesem Zweck trägt das HFR namentlich dazu bei, in Zusammenarbeit mit den lokalen Partnern regionale Gesundheitszentren zu betreiben, wo es insbesondere Spezialsprechstunden anbietet;
+- c) Notfallpflege; zu diesem Zweck betreibt das HFR einen zentralen Spitalnotfalldienst und, in den Gesundheitszentren, regionale medizinische Anlaufstellen für nicht lebensbedrohliche Notfälle (Permanences);
 - d) Prävention;
 - e) Unterstützung der kranken Person in sozialen Belangen;
 - f) Lehre und Forschung;
@@ -254,7 +254,7 @@ beschliesst:
 
 <sup>2</sup> Die Standorte verfügen über keine Rechtspersönlichkeit. Sie können als Betriebseinheit organisiert werden.
 
-<sup>3</sup> Die Zweisprachigkeit des Kantons muss berücksichtigt werden, insbesondere für die Organisation der Dienste, die aufgrund der Spitalplanung einen kantonalen Auftrag haben.
+<sup>3</sup> Die Zweisprachigkeit des Kantons muss berücksichtigt werden, insbesondere für die Organisation der Dienste, die aufgrund der Spitalplanung einen kantonalen Auftrag haben, und für die Organisation der Gesundheitszentren und der regionalen medizinischen Anlaufstellen für nicht lebensbedrohliche Notfälle (Permanences).
 
 ###### Art. 26 Organisation und Geschäftsführung der Betriebseinheiten
 
@@ -533,6 +533,9 @@ beschliesst:
 | 09.11.2018 | Art. 14 | Titel geändert | 01.01.2019 | 2018_105 |
 | 09.11.2018 | Art. 14 Abs. 2, b) | geändert | 01.01.2019 | 2018_105 |
 | 09.11.2018 | Art. 14 Abs. 2, c) | geändert | 01.01.2019 | 2018_105 |
+| 07.02.2024 | Art. 5 Abs. 1, b) | geändert | 01.01.2025 | 2024_055 |
+| 07.02.2024 | Art. 5 Abs. 1, c) | geändert | 01.01.2025 | 2024_055 |
+| 07.02.2024 | Art. 25 Abs. 3 | geändert | 01.01.2025 | 2024_055 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -545,6 +548,8 @@ beschliesst:
 | Art. 2 | geändert | 10.10.2013 | 01.01.2014 | 2013_093 |
 | Art. 5 | geändert | 13.12.2007 | 01.01.2008 | 2007_135 |
 | Art. 5 | geändert | 10.10.2013 | 01.01.2014 | 2013_093 |
+| Art. 5 Abs. 1, b) | geändert | 07.02.2024 | 01.01.2025 | 2024_055 |
+| Art. 5 Abs. 1, c) | geändert | 07.02.2024 | 01.01.2025 | 2024_055 |
 | Art. 10 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 10 | geändert | 09.10.2013 | 01.03.2014 | 2013_106 |
 | Art. 10 Abs. 1 | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
@@ -560,6 +565,7 @@ beschliesst:
 | Art. 14 Abs. 2, b) | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 14 Abs. 2, c) | geändert | 09.11.2018 | 01.01.2019 | 2018_105 |
 | Art. 25 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
+| Art. 25 Abs. 3 | geändert | 07.02.2024 | 01.01.2025 | 2024_055 |
 | Art. 26 | geändert | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 27-33 | aufgehoben | 04.11.2011 | 01.01.2012 | 2011_122 |
 | Art. 35 | aufgehoben | 04.11.2011 | 01.01.2012 | 2011_122 |
