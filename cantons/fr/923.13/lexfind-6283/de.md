@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "923.13"
-title: "Verordnung über die Finanzhilfe für Berufsfischer für die Jahre 2023 und 2024"
+title: "Verordnung über die Finanzhilfe für Berufsfischer für die Jahre 2025, 2026 und 2027"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.13/versions/7674/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.13/versions/8043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6283"
 format: "lexwork"
 ---
 
 923.13
 
-Verordnung über die Finanzhilfe für Berufsfischer für die Jahre 2023 und 2024
+Verordnung über die Finanzhilfe für Berufsfischer für die Jahre 2025, 2026 und 2027
 
-vom 12.12.2022 (Fassung in Kraft getreten am 01.01.2023)
+vom 27.08.2024 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -25,13 +25,11 @@ gestützt auf das Konkordat vom 19. Mai 2003 über die Fischerei im Murtensee;
 
 in Erwägung:
 
-Am 28. April 2020 hat der Staatsrat die Verordnung über die dringende Finanzhilfe für Berufsfischer für die Jahre 2020, 2021 und 2022 verabschiedet, um die Berufsfischerei, wie vom Grossen Rat gewünscht, zu unterstützen. Eine begrenzte Dauer von drei Jahren war festgelegt worden, damit die Entwicklung der Berufsfischerei in den grossen Seen beobachtet werden konnte.
+Am 28. April 2020 hat der Staatsrat die Verordnung über die dringende Finanzhilfe für Berufsfischer für die Jahre 2020, 2021 und 2022 verabschiedet.
 
-Im Januar 2021 wurde durch eine Änderung des Gesetzes über die Fischerei eine gesetzliche Grundlage geschaffen, die es ermöglicht, die Berufsfischerei mit technischen und finanziellen Massnahmen zu unterstützen.
+Am 12. Dezember 2022 hat er die Finanzhilfe für die Jahre 2023 und 2024 verlängert.
 
-Die aktuelle Situation der Berufsfischerei im Neuenburgersee ist nach wie vor besorgniserregend. Die Fischfänge sind immer noch auf einem Tiefpunkt und die Ursache dafür bleibt ungeklärt.
-
-Die im Fischereigesetz vorgesehene finanzielle Unterstützung durch den Staat anhand der Zahlung einer Finanzhilfe an Berufsfischer muss daher fortgesetzt werden.
+Am 21. Juni 2024 hat die Interkantonale Fischereikommission des Neuenburgersees beschlossen, die dringende Finanzhilfe für Berufsfischer um weitere drei Jahre zu verlängern.
 
 Auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft,
 
@@ -71,16 +69,16 @@ beschliesst:
 
 <sup>3</sup> Der für die Finanzhilfen bestimmte Betrag stammt aus dem Voranschlag des Amts.
 
-2022_134
+2024_057
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 12.12.2022 | Erlass | Grunderlass | 01.01.2023 | 2022_134 |
+| 27.08.2024 | Erlass | Grunderlass | 01.01.2025 | 2024_057 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 12.12.2022 | 01.01.2023 | 2022_134 |
+| Erlass | Grunderlass | 27.08.2024 | 01.01.2025 | 2024_057 |
