@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.8/versions/3205/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.8/versions/3360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>fixant le tarif des frais et dépens devant les autorités judiciaires ou
 
 (LTar)
 
-du 11.02.2009 (état 01.01.2023)
+du 11.02.2009 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -161,7 +161,7 @@ ordonne:
 - a) \* de 50 à 100 francs pour la citation en conciliation, selon le nombre de défendeurs;
 - b) \* de 120 à 250 francs pour la tenue de la séance de conciliation.
 
-<sup>2</sup> Pour les litiges patrimoniaux dont la valeur litigieuse ne dépasse pas 2'000 francs et pour les propositions de jugement, il est perçu un émolument de 60 à 500 francs.
+<sup>2</sup> Pour les litiges patrimoniaux dont la valeur litigieuse ne dépasse pas 2'000 francs et pour les propositions de décision, il est perçu un émolument de 60 à 500 francs. \*
 
 ###### Art. 16 Autres contestations civiles de nature pécuniaire
 
@@ -305,8 +305,8 @@ ordonne:
 
 <sup>1</sup> Devant le juge de commune, les honoraires sont fixés comme il suit:
 
-- a) pour la proposition de jugement de 60 à 250 francs;
-- b) pour la procédure de décision de 250 à 900 francs.
+- a) \* pour la proposition de décision de 60 à 250 francs;
+- b) \* pour la procédure de décision de 250 à 900 francs.
 
 <sup>2</sup> Pour la procédure de révision, d'interprétation et de rectification, les honoraires oscillent entre 250 et 900 francs.
 
@@ -534,6 +534,9 @@ RCV BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | 18.11.2021 | 01.05.2022 | Art. 15 al. 1, b) | modifié | RO/AGS 2022-029, 2022-030 |
 | 18.11.2021 | 01.05.2022 | Art. 23 al. 1, c) | modifié | RO/AGS 2022-029, 2022-030 |
 | 18.11.2021 | 01.01.2023 | Art. 42 al. 3 | modifié | RO/AGS 2022-029, 2022-030 |
+| 16.11.2023 | 01.01.2025 | Art. 15 al. 2 | modifié | RO/AGS 2024-095 |
+| 16.11.2023 | 01.01.2025 | Art. 31 al. 1, a) | modifié | RO/AGS 2024-095 |
+| 16.11.2023 | 01.01.2025 | Art. 31 al. 1, b) | modifié | RO/AGS 2024-095 |
 
 # Tableau des modifications par disposition
 
@@ -544,6 +547,7 @@ RCV BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | Art. 13 al. 3 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
 | Art. 15 al. 1, a) | 18.11.2021 | 01.05.2022 | modifié | RO/AGS 2022-029, 2022-030 |
 | Art. 15 al. 1, b) | 18.11.2021 | 01.05.2022 | modifié | RO/AGS 2022-029, 2022-030 |
+| Art. 15 al. 2 | 16.11.2023 | 01.01.2025 | modifié | RO/AGS 2024-095 |
 | Art. 16 al. 1, Tableau, "jusqu'à 2'000 francs" / "L'émolument est fixé dans les limites" | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 16 al. 1, Tableau, "jusqu'à 2'000 francs" / "L'émolument est fixé dans les limites" | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
 | Art. 16 al. 1, Tableau, "de 2'001 à 8'000 francs" / "L'émolument est fixé dans les limites" | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
@@ -595,4 +599,6 @@ RCV BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | Art. 25 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
 | Art. 26 al. 1 | 16.12.2014 | 01.01.2015 | modifié | BO/Abl. 4/2015 |
 | Art. 26 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 31 al. 1, a) | 16.11.2023 | 01.01.2025 | modifié | RO/AGS 2024-095 |
+| Art. 31 al. 1, b) | 16.11.2023 | 01.01.2025 | modifié | RO/AGS 2024-095 |
 | Art. 42 al. 3 | 18.11.2021 | 01.01.2023 | modifié | RO/AGS 2022-029, 2022-030 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.8"
 title: "Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.8/versions/3205/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.8/versions/3360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18875"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- ode
 
 (GTar)
 
-vom 11.02.2009 (Stand 01.01.2023)
+vom 11.02.2009 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -161,7 +161,7 @@ verordnet:
 - a) \* 50 bis 100 Franken für die Vorladung zur Versöhnungssitzung je nach Anzahl Beklagter;
 - b) \* 120 bis 250 Franken für die Versöhnungssitzung.
 
-<sup>2</sup> Für Güterrechtsstreitigkeiten, deren Streitwert 2'000 Franken nicht übersteigt, und für Urteilsanträge wird eine Gebühr von 60 bis 500 Franken erhoben.
+<sup>2</sup> Für vermögensrechtliche Streitigkeiten, deren Streitwert 2'000 Franken nicht übersteigt, und für Entscheidvorschläge wird eine Gebühr von 60 bis 500 Franken erhoben. \*
 
 ###### Art. 16 Andere geldwerte Streitigkeiten des Zivilrechts
 
@@ -305,8 +305,8 @@ verordnet:
 
 <sup>1</sup> Vor dem Gemeinderichter wird das Honorar wie folgt festgesetzt:
 
-- a) für den Urteilsvorschlag 60 bis 250 Franken;
-- b) für das Urteilsverfahren 250 bis 900 Franken.
+- a) \* für den Entscheidvorschlag 60 bis 250 Franken;
+- b) \* für das Entscheidverfahren 250 bis 900 Franken.
 
 <sup>2</sup> Für Revisions-, Erläuterungs- und Berichtigungsverfahren hält sich das Honorar zwischen 250 und 900 Franken.
 
@@ -534,6 +534,9 @@ CSW BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | 18.11.2021 | 01.05.2022 | Art. 15 Abs. 1, b) | geändert | RO/AGS 2022-029, 2022-030 |
 | 18.11.2021 | 01.05.2022 | Art. 23 Abs. 1, c) | geändert | RO/AGS 2022-029, 2022-030 |
 | 18.11.2021 | 01.01.2023 | Art. 42 Abs. 3 | geändert | RO/AGS 2022-029, 2022-030 |
+| 16.11.2023 | 01.01.2025 | Art. 15 Abs. 2 | geändert | RO/AGS 2024-095 |
+| 16.11.2023 | 01.01.2025 | Art. 31 Abs. 1, a) | geändert | RO/AGS 2024-095 |
+| 16.11.2023 | 01.01.2025 | Art. 31 Abs. 1, b) | geändert | RO/AGS 2024-095 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -544,6 +547,7 @@ CSW BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | Art. 13 Abs. 3 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
 | Art. 15 Abs. 1, a) | 18.11.2021 | 01.05.2022 | geändert | RO/AGS 2022-029, 2022-030 |
 | Art. 15 Abs. 1, b) | 18.11.2021 | 01.05.2022 | geändert | RO/AGS 2022-029, 2022-030 |
+| Art. 15 Abs. 2 | 16.11.2023 | 01.01.2025 | geändert | RO/AGS 2024-095 |
 | Art. 16 Abs. 1, Tabelle, "bis 2'000 Franken" / "Wird die Gebühr wie folgt festgesetzt" | 16.12.2014 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 16 Abs. 1, Tabelle, "bis 2'000 Franken" / "Wird die Gebühr wie folgt festgesetzt" | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
 | Art. 16 Abs. 1, Tabelle, "von 2'001 bis 8'000 Franken" / "Wird die Gebühr wie folgt festgesetzt" | 16.12.2014 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
@@ -595,4 +599,6 @@ CSW BO/Abl. 13/2009, RO/AGS 2010 f 390 | d 399
 | Art. 25 Abs. 1 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
 | Art. 26 Abs. 1 | 16.12.2014 | 01.01.2015 | geändert | BO/Abl. 4/2015 |
 | Art. 26 Abs. 1 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 31 Abs. 1, a) | 16.11.2023 | 01.01.2025 | geändert | RO/AGS 2024-095 |
+| Art. 31 Abs. 1, b) | 16.11.2023 | 01.01.2025 | geändert | RO/AGS 2024-095 |
 | Art. 42 Abs. 3 | 18.11.2021 | 01.01.2023 | geändert | RO/AGS 2022-029, 2022-030 |
