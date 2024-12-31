@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "732.26-A1"
 title: "Reglement über die Gebühren für Siedlungs- und siedlungsabfallähnliche Abfälle sowie kleine Mengen von Sonderabfällen (Anhang)"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/243360/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249549/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21396"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Reglement
 siedlungsabfallähnliche Abfälle sowie kleine Mengen von
 Sonderabfällen (Anhang) *
 (Gebührenreglement des Zeba)
-Vom 11. Mai 2000 (Stand 1. Januar 2023)
+Vom 11. Mai 2000 (Stand 1. Januar 2025)
 
 Die Delegiertenversammlung des Zweckverbandes für die Bewirtschaftung
 der Abfälle,
@@ -27,29 +27,9 @@ Zeba vom 19. Mai 20051) und § 8 Abs. 1 des Reglements über die Gebühren
 für Siedlungs- und siedlungsabfallähnliche Abfälle sowie kleine Mengen
 von Sonderabfällen (Gebührenreglement des Zeba) vom 11. Mai 20002), *
 beschliesst:
-§ 1
-
-Gebühren *
-
-Fraktion
-
-Maximalgebühr in Fran- Gebühr per 1. 1. 2023
-ken pro kg oder Stück * (IGD = Industrie /
-Gewerbe / Dienstleister) *
-
-Kehricht (Franken / kg);
-–.80
-Die Sackgebühr wird aufgrund des spezifischen
-Gewichts des Kehrichts
-bestimmt. *
 
 1)
 2)
-
-17-l-Sack à 1.30; 35-lSack à 2.50; 60-l-Sack à
-4.20; 110-l-Sack à 7.60;
-IGD: –.475 / kg in 800-lContainer und Presscontainer;–.50 / kg am Ökihof
-(mind. 2.–) *
 
 BGS 732.22
 BGS 732.26
@@ -59,14 +39,31 @@ GS 26, 615
 1
 
 732.26-A1
+§ 1
 
-2
+Gebühren *
 
 Fraktion
 
-Maximalgebühr in Fran- Gebühr per 1. 1. 2023
+2
+
+Maximalgebühr in Fran- Gebühr per 1. 1. 2025
 ken pro kg oder Stück * (IGD = Industrie /
 Gewerbe / Dienstleister) *
+
+Kehricht (Franken / kg);
+–.80
+Die Sackgebühr wird aufgrund des spezifischen
+Gewichts des Kehrichts
+bestimmt. *
+
+17-l-Sack à 1.30; 35-lSack à 2.50; 60-l-Sack à
+4.20; 110-l-Sack à 7.60;
+IGD: –.50 / kg am Ökihof
+(mind. 2.–) und in
+Gewerbe-UFC; –.25 / kg
+und Andockgebühr von
+15.– / Leerung bei 800-lContainer, Oberflurcontainer und Presscontainer *
 
 Sperrgut (Franken / kg) *
 
@@ -136,9 +133,16 @@ gratis° *
 Blechdosen (Franken /
 kg) *
 
+gratis° *
+
 –.40
 
-gratis° *
+732.26-A1
+Fraktion
+
+Maximalgebühr in Fran- Gebühr per 1. 1. 2025
+ken pro kg oder Stück * (IGD = Industrie /
+Gewerbe / Dienstleister) *
 
 Textilien / Schuhe *
 
@@ -169,13 +173,6 @@ Folien (keine Lebensmittelverpackungen) 240 l *
 …
 
 …
-
-732.26-A1
-Fraktion
-
-Maximalgebühr in Fran- Gebühr per 1. 1. 2023
-ken pro kg oder Stück * (IGD = Industrie /
-Gewerbe / Dienstleister) *
 
 Gemischte Kunststoffe
 (Franken / kg) *
@@ -229,6 +226,15 @@ Medikamente *
 
 …
 
+3
+
+732.26-A1
+Fraktion
+
+Maximalgebühr in Fran- Gebühr per 1. 1. 2025
+ken pro kg oder Stück * (IGD = Industrie /
+Gewerbe / Dienstleister) *
+
 Sonderabfälle (Chemikali- 7.– *
 en, Medikamente, Spraydosen etc.) (Franken /
 kg) *
@@ -251,15 +257,6 @@ Leuchtmittel und Leuchtstoffröhren *
 gratis° *
 
 gratis° *
-
-3
-
-732.26-A1
-Fraktion
-
-Maximalgebühr in Fran- Gebühr per 1. 1. 2023
-ken pro kg oder Stück * (IGD = Industrie /
-Gewerbe / Dienstleister) *
 
 Tierkadaver (bis 75 kg)
 
@@ -299,14 +296,14 @@ Erlass
 29.06.2015 01.01.2016
 § 1 Abs. 1, Tabelle, "Kehricht
 (Franken / kg); Die Sackgebühr wird aufgrund des spezifischen Gewichts des Kehrichts bestimmt." / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 29.06.2015 01.01.2016
 § 1 Abs. 1, Tabelle, "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 29.06.2015 01.01.2016
 § 1 Abs. 1, Tabelle, "Sperrgut
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 22.10.2018 01.01.2019
 § 1 Abs. 1, Tabelle, "Kehricht
@@ -317,10 +314,10 @@ oder Stück"
 22.10.2018 01.01.2019
 § 1 Abs. 1, Tabelle, "Kehricht
 (Franken / kg); Die Sackgebühr wird aufgrund des spezifischen Gewichts des Kehrichts bestimmt." / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 22.10.2018 01.01.2019
 § 1 Abs. 1, Tabelle, "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 
 Änderung
 Erstfassung
@@ -361,11 +358,11 @@ Beschluss Inkrafttreten Element
 22.10.2018 01.01.2019
 § 1 Abs. 1, Tabelle, "Sperrgut
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 22.10.2018 01.01.2019
 § 1 Abs. 1, Tabelle, "Bauschutt / Keramik (Franken /
-kg)" / "Gebühr per 1. 1. 2023
+kg)" / "Gebühr per 1. 1. 2025
 (IGD = Industrie / Gewerbe /
 Dienstleister)"
 22.10.2018 01.01.2019
@@ -377,17 +374,17 @@ Dienstleister)"
 § 1 Abs. 1, Tabelle, "PE Flaschen (Franken / kg)" / "Maximalgebühr in Franken pro kg
 oder Stück"
 22.10.2018 01.01.2019
-§ 1 Abs. 1, Tabelle, "PE Flaschen (Franken / kg)" / "Gebühr per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+§ 1 Abs. 1, Tabelle, "PE Flaschen (Franken / kg)" / "Gebühr per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 22.10.2018 01.01.2019
 § 1 Abs. 1, Tabelle, "Folien
 (keine Lebensmittelverpackungen) 240 l"
 22.10.2018 01.01.2019
 § 1 Abs. 1, Tabelle, "Styropor
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 22.10.2018 01.01.2019
-§ 1 Abs. 1, Tabelle, "Autobatterien (Franken / kg)" / "Gebühr per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+§ 1 Abs. 1, Tabelle, "Autobatterien (Franken / kg)" / "Gebühr per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 22.10.2018 01.01.2019
 § 1 Abs. 1, Tabelle, "Elektrische und elektronische Geräte"
 22.10.2018 01.01.2019
@@ -444,13 +441,13 @@ GS 2018/038
 732.26-A1
 Beschluss Inkrafttreten Element
 22.10.2018 01.01.2019
-§ 1 Abs. 1, Tabelle, "Korkzapfen" / "Gebühr per 1. 1. 2023
+§ 1 Abs. 1, Tabelle, "Korkzapfen" / "Gebühr per 1. 1. 2025
 (IGD = Industrie / Gewerbe /
 Dienstleister)"
 22.10.2018 01.01.2019
 § 1 Abs. 1, Tabelle, "CD/DVD
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 Erlasstitel
@@ -464,12 +461,12 @@ Ingress
 § 1 Abs. 1, Tabelle, "Kehricht
 (Franken / kg); Die Sackgebühr wird aufgrund des spezifischen Gewichts des Kehrichts bestimmt."
 18.05.2022 01.01.2023
-§ 1 Abs. 1, Tabelle, "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
-18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Kehricht
 (Franken / kg); Die Sackgebühr wird aufgrund des spezifischen Gewichts des Kehrichts bestimmt." / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
+18.05.2022 01.01.2023
+§ 1 Abs. 1, Tabelle, "Gebühr
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Sperrgut
 (Franken / kg)"
@@ -480,7 +477,7 @@ Stück"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Sperrgut
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Bauschutt / Keramik (Franken /
@@ -508,11 +505,11 @@ GS 2022/067
 GS 2022/067
 GS 2022/067
 
-umbenannt
+geändert
 
 GS 2022/067
 
-geändert
+umbenannt
 
 GS 2022/067
 
@@ -538,7 +535,7 @@ GS 2022/067
 Beschluss Inkrafttreten Element
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Bauschutt / Keramik (Franken /
-kg)" / "Gebühr per 1. 1. 2023
+kg)" / "Gebühr per 1. 1. 2025
 (IGD = Industrie / Gewerbe /
 Dienstleister)"
 18.05.2022 01.01.2023
@@ -547,7 +544,7 @@ Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Schnitzel
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Bücher
@@ -555,12 +552,12 @@ Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Karton
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Metall
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Glas"
@@ -570,7 +567,7 @@ Gewerbe / Dienstleister)"
 pro kg oder Stück"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Glas" /
-"Gebühr per 1. 1. 2023 (IGD =
+"Gebühr per 1. 1. 2025 (IGD =
 Industrie / Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "PETGetränkeflaschen"
@@ -579,7 +576,7 @@ Industrie / Gewerbe / Dienstleister)"
 oder Stück"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "PETGetränkeflaschen" / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 
 8
 
@@ -635,19 +632,19 @@ GS 2022/067
 Beschluss Inkrafttreten Element
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Aluminium (Franken / kg)" / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Blechdosen (Franken / kg)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Blechdosen (Franken / kg)" / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Textilien
 / Schuhe"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Altöl /
 Speiseöl (Franken / kg)" /
-"Gebühr per 1. 1. 2023 (IGD =
+"Gebühr per 1. 1. 2025 (IGD =
 Industrie / Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Pneu ohne Felgen (Franken / kg)"
@@ -664,7 +661,7 @@ Industrie / Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Styropor
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Elektrische und elektronische Geräte"
@@ -730,7 +727,7 @@ GS 2022/067
 732.26-A1
 Beschluss Inkrafttreten Element
 18.05.2022 01.01.2023
-§ 1 Abs. 1, Tabelle, "Elektrische und elektronische Geräte" / "Gebühr per 1. 1. 2023
+§ 1 Abs. 1, Tabelle, "Elektrische und elektronische Geräte" / "Gebühr per 1. 1. 2025
 (IGD = Industrie / Gewerbe /
 Dienstleister)"
 18.05.2022 01.01.2023
@@ -746,7 +743,7 @@ Dienstleister)"
 in Franken pro kg oder Stück"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Sonderabfälle (Chemikalien, Medikamente, Spraydosen etc.) (Franken / kg)" / "Gebühr per 1. 1.
-2023 (IGD = Industrie /
+2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "HeliumDruckgasbehälter (Franken /
@@ -814,15 +811,22 @@ Beschluss Inkrafttreten Element
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "Leuchtmittel und
 Leuchtstoffröhren" / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "CD/DVD
 (Franken / kg)"
 18.05.2022 01.01.2023
 § 1 Abs. 1, Tabelle, "CD/DVD
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
+22.08.2024 01.01.2025
+§ 1 Abs. 1, Tabelle, "Kehricht
+(Franken / kg); Die Sackgebühr wird aufgrund des spezifischen Gewichts des Kehrichts bestimmt." / "Gebühr
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
+22.08.2024 01.01.2025
+§ 1 Abs. 1, Tabelle, "Gebühr
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 
 Änderung
 geändert
@@ -837,6 +841,14 @@ GS 2022/067
 geändert
 
 GS 2022/067
+
+geändert
+
+GS 2024/063
+
+umbenannt
+
+GS 2024/063
 
 11
 
@@ -857,12 +869,12 @@ Ingress
 oder Stück"
 § 1 Abs. 1, Tabelle, "Kehricht
 (Franken / kg); Die Sackgebühr wird aufgrund des spezifischen Gewichts des Kehrichts bestimmt." / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Kehricht
 (Franken / kg); Die Sackgebühr wird aufgrund des spezifischen Gewichts des Kehrichts bestimmt." / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 
 12
 
@@ -931,12 +943,17 @@ GS 2018/038
 732.26-A1
 Element
 § 1 Abs. 1, Tabelle, "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Kehricht
 (Franken / kg); Die Sackgebühr wird aufgrund des spezifischen Gewichts des Kehrichts bestimmt." / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
+§ 1 Abs. 1, Tabelle, "Kehricht
+(Franken / kg); Die Sackgebühr wird aufgrund des spezifischen Gewichts des Kehrichts bestimmt." / "Gebühr
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
+§ 1 Abs. 1, Tabelle, "Gebühr
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Sperrgut
 (Franken / kg)"
 § 1 Abs. 1, Tabelle, "Sperrgut
@@ -944,22 +961,12 @@ per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
 Stück"
 § 1 Abs. 1, Tabelle, "Sperrgut
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Sperrgut
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
-§ 1 Abs. 1, Tabelle, "Sperrgut
-(Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
-Gewerbe / Dienstleister)"
-§ 1 Abs. 1, Tabelle, "Bauschutt / Keramik (Franken /
-kg)"
-§ 1 Abs. 1, Tabelle, "Bauschutt / Keramik (Franken /
-kg)" / "Gebühr per 1. 1. 2023
-(IGD = Industrie / Gewerbe /
-Dienstleister)"
 
 Beschluss Inkrafttreten Änderung
 22.10.2018 01.01.2019
@@ -979,6 +986,18 @@ GS 2022/067
 umbenannt
 
 GS 2022/067
+
+22.08.2024 01.01.2025
+
+geändert
+
+GS 2024/063
+
+22.08.2024 01.01.2025
+
+umbenannt
+
+GS 2024/063
 
 18.05.2022 01.01.2023
 
@@ -1004,60 +1023,44 @@ geändert
 
 GS 2018/038
 
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-umbenannt
-
-GS 2022/067
-
-22.10.2018 01.01.2019
-
-geändert
-
-GS 2018/038
-
 13
 
 732.26-A1
 Element
+§ 1 Abs. 1, Tabelle, "Sperrgut
+(Franken / kg)" / "Gebühr per
+1. 1. 2025 (IGD = Industrie /
+Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Bauschutt / Keramik (Franken /
-kg)" / "Gebühr per 1. 1. 2023
+kg)"
+§ 1 Abs. 1, Tabelle, "Bauschutt / Keramik (Franken /
+kg)" / "Gebühr per 1. 1. 2025
+(IGD = Industrie / Gewerbe /
+Dienstleister)"
+§ 1 Abs. 1, Tabelle, "Bauschutt / Keramik (Franken /
+kg)" / "Gebühr per 1. 1. 2025
 (IGD = Industrie / Gewerbe /
 Dienstleister)"
 § 1 Abs. 1, Tabelle, "Schnitzel
 (Franken / kg)"
 § 1 Abs. 1, Tabelle, "Schnitzel
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Bücher
 (Franken / kg)"
 § 1 Abs. 1, Tabelle, "Karton
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Metall
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Glas"
 § 1 Abs. 1, Tabelle, "Glas" /
 "Maximalgebühr in Franken
 pro kg oder Stück"
-§ 1 Abs. 1, Tabelle, "Glas" /
-"Gebühr per 1. 1. 2023 (IGD =
-Industrie / Gewerbe / Dienstleister)"
-§ 1 Abs. 1, Tabelle, "PETGetränkeflaschen"
-§ 1 Abs. 1, Tabelle, "PETGetränkeflaschen" / "Maximalgebühr in Franken pro kg
-oder Stück"
-§ 1 Abs. 1, Tabelle, "PETGetränkeflaschen" / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
 
 14
 
@@ -1074,6 +1077,24 @@ umbenannt
 
 GS 2022/067
 
+22.10.2018 01.01.2019
+
+geändert
+
+GS 2018/038
+
+18.05.2022 01.01.2023
+
+geändert
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+umbenannt
+
+GS 2022/067
+
 18.05.2022 01.01.2023
 
 geändert
@@ -1107,55 +1128,32 @@ geändert
 GS 2022/067
 GS 2022/067
 
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-umbenannt
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
 732.26-A1
 Element
+§ 1 Abs. 1, Tabelle, "Glas" /
+"Gebühr per 1. 1. 2025 (IGD =
+Industrie / Gewerbe / Dienstleister)"
+§ 1 Abs. 1, Tabelle, "PETGetränkeflaschen"
+§ 1 Abs. 1, Tabelle, "PETGetränkeflaschen" / "Maximalgebühr in Franken pro kg
+oder Stück"
+§ 1 Abs. 1, Tabelle, "PETGetränkeflaschen" / "Gebühr
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Aluminium (Franken / kg)" / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Blechdosen (Franken / kg)"
 § 1 Abs. 1, Tabelle, "Blechdosen (Franken / kg)" / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Textilien
 / Schuhe"
 § 1 Abs. 1, Tabelle, "Textilien
 / Schuhe"
 § 1 Abs. 1, Tabelle, "Altöl /
 Speiseöl (Franken / kg)" /
-"Gebühr per 1. 1. 2023 (IGD =
+"Gebühr per 1. 1. 2025 (IGD =
 Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Pneu ohne Felgen (Franken / kg)"
 § 1 Abs. 1, Tabelle, "PE Flaschen (Franken / kg)"
 § 1 Abs. 1, Tabelle, "PE Flaschen (Franken / kg)"
-§ 1 Abs. 1, Tabelle, "PE Flaschen (Franken / kg)" / "Maximalgebühr in Franken pro kg
-oder Stück"
-§ 1 Abs. 1, Tabelle, "PE Flaschen (Franken / kg)" / "Gebühr per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
-§ 1 Abs. 1, Tabelle, "Folien
-(keine Lebensmittelverpackungen) 240 l"
-§ 1 Abs. 1, Tabelle, "Gemischte Kunststoffe
-(Franken / kg)"
 
 Beschluss Inkrafttreten Änderung
 18.05.2022 01.01.2023
@@ -1176,6 +1174,30 @@ geändert
 
 GS 2022/067
 
+18.05.2022 01.01.2023
+
+geändert
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+geändert
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+umbenannt
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+geändert
+
+GS 2022/067
+
 22.10.2018 01.01.2019
 
 umbenannt
@@ -1209,30 +1231,6 @@ GS 2018/038
 18.05.2022 01.01.2023
 
 umbenannt
-
-GS 2022/067
-
-22.10.2018 01.01.2019
-
-geändert
-
-GS 2018/038
-
-22.10.2018 01.01.2019
-
-geändert
-
-GS 2018/038
-
-22.10.2018 01.01.2019
-
-aufgehoben
-
-GS 2018/038
-
-18.05.2022 01.01.2023
-
-eingefügt
 
 GS 2022/067
 
@@ -1240,81 +1238,127 @@ GS 2022/067
 
 732.26-A1
 Element
+§ 1 Abs. 1, Tabelle, "PE Flaschen (Franken / kg)" / "Maximalgebühr in Franken pro kg
+oder Stück"
+§ 1 Abs. 1, Tabelle, "PE Flaschen (Franken / kg)" / "Gebühr per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
+§ 1 Abs. 1, Tabelle, "Folien
+(keine Lebensmittelverpackungen) 240 l"
+§ 1 Abs. 1, Tabelle, "Gemischte Kunststoffe
+(Franken / kg)"
 § 1 Abs. 1, Tabelle, "Getränkekartons (Franken / kg)"
 § 1 Abs. 1, Tabelle, "Styropor
 (Franken / kg)"
 § 1 Abs. 1, Tabelle, "Styropor
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Styropor
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
-§ 1 Abs. 1, Tabelle, "Autobatterien (Franken / kg)" / "Gebühr per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
+§ 1 Abs. 1, Tabelle, "Autobatterien (Franken / kg)" / "Gebühr per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "Elektrische und elektronische Geräte"
 § 1 Abs. 1, Tabelle, "Elektrische und elektronische Geräte"
+
+16
+
+Beschluss Inkrafttreten Änderung
+22.10.2018 01.01.2019
+geändert
+
+GS Fundstelle
+GS 2018/038
+
+22.10.2018 01.01.2019
+
+geändert
+
+GS 2018/038
+
+22.10.2018 01.01.2019
+
+aufgehoben
+
+GS 2018/038
+
+18.05.2022 01.01.2023
+
+eingefügt
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+eingefügt
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+umbenannt
+
+GS 2022/067
+
+22.10.2018 01.01.2019
+
+geändert
+
+GS 2018/038
+
+18.05.2022 01.01.2023
+
+geändert
+
+GS 2022/067
+
+22.10.2018 01.01.2019
+
+geändert
+
+GS 2018/038
+
+22.10.2018 01.01.2019
+
+umbenannt
+
+GS 2018/038
+
+18.05.2022 01.01.2023
+
+umbenannt
+
+GS 2022/067
+
+732.26-A1
+Element
 § 1 Abs. 1, Tabelle, "Elektrische und elektronische Geräte" / "Maximalgebühr in Franken pro kg oder Stück"
-§ 1 Abs. 1, Tabelle, "Elektrische und elektronische Geräte" / "Gebühr per 1. 1. 2023
+§ 1 Abs. 1, Tabelle, "Elektrische und elektronische Geräte" / "Gebühr per 1. 1. 2025
 (IGD = Industrie / Gewerbe /
 Dienstleister)"
 § 1 Abs. 1, Tabelle, "Fernsehgeräte / Unterhaltungselektronik (Franken / kg)"
 § 1 Abs. 1, Tabelle, "Fernsehgeräte / Unterhaltungselektronik (Franken / kg)"
 § 1 Abs. 1, Tabelle, "Haushaltapparate (Franken / kg)"
-
-16
+§ 1 Abs. 1, Tabelle, "Medikamente"
+§ 1 Abs. 1, Tabelle, "Sonderabfälle (Chemikalien, Medikamente, Spraydosen etc.) (Franken / kg)"
+§ 1 Abs. 1, Tabelle, "Sonderabfälle (Chemikalien, Medikamente, Spraydosen etc.) (Franken / kg)" / "Maximalgebühr
+in Franken pro kg oder Stück"
+§ 1 Abs. 1, Tabelle, "Sonderabfälle (Chemikalien, Medikamente, Spraydosen etc.) (Franken / kg)" / "Gebühr per 1. 1.
+2025 (IGD = Industrie /
+Gewerbe / Dienstleister)"
+§ 1 Abs. 1, Tabelle, "HeliumDruckgasbehälter (Franken /
+Stück)"
+§ 1 Abs. 1, Tabelle, "Kühlund Gefriergeräte (Franken /
+Gerät)"
 
 Beschluss Inkrafttreten Änderung
 18.05.2022 01.01.2023
-eingefügt
+geändert
 
 GS Fundstelle
 GS 2022/067
 
 18.05.2022 01.01.2023
 
-umbenannt
-
-GS 2022/067
-
-22.10.2018 01.01.2019
-
-geändert
-
-GS 2018/038
-
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
-22.10.2018 01.01.2019
-
-geändert
-
-GS 2018/038
-
-22.10.2018 01.01.2019
-
-umbenannt
-
-GS 2018/038
-
-18.05.2022 01.01.2023
-
-umbenannt
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
 geändert
 
 GS 2022/067
@@ -1336,105 +1380,66 @@ GS 2022/067
 aufgehoben
 
 GS 2022/067
+
+18.05.2022 01.01.2023
+
+aufgehoben
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+umbenannt
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+geändert
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+geändert
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+eingefügt
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+aufgehoben
+
+GS 2022/067
+
+17
 
 732.26-A1
 Element
-§ 1 Abs. 1, Tabelle, "Medikamente"
-§ 1 Abs. 1, Tabelle, "Sonderabfälle (Chemikalien, Medikamente, Spraydosen etc.) (Franken / kg)"
-§ 1 Abs. 1, Tabelle, "Sonderabfälle (Chemikalien, Medikamente, Spraydosen etc.) (Franken / kg)" / "Maximalgebühr
-in Franken pro kg oder Stück"
-§ 1 Abs. 1, Tabelle, "Sonderabfälle (Chemikalien, Medikamente, Spraydosen etc.) (Franken / kg)" / "Gebühr per 1. 1.
-2023 (IGD = Industrie /
-Gewerbe / Dienstleister)"
-§ 1 Abs. 1, Tabelle, "HeliumDruckgasbehälter (Franken /
-Stück)"
-§ 1 Abs. 1, Tabelle, "Kühlund Gefriergeräte (Franken /
-Gerät)"
 § 1 Abs. 1, Tabelle, "Leuchtmittel und Leuchtstoffröhren"
 § 1 Abs. 1, Tabelle, "Leuchtmittel und
 Leuchtstoffröhren" / "Maximalgebühr in Franken pro kg
 oder Stück"
 § 1 Abs. 1, Tabelle, "Leuchtmittel und
 Leuchtstoffröhren" / "Gebühr
-per 1. 1. 2023 (IGD = Industrie / Gewerbe / Dienstleister)"
-§ 1 Abs. 1, Tabelle, "Korkzapfen" / "Gebühr per 1. 1. 2023
+per 1. 1. 2025 (IGD = Industrie / Gewerbe / Dienstleister)"
+§ 1 Abs. 1, Tabelle, "Korkzapfen" / "Gebühr per 1. 1. 2025
 (IGD = Industrie / Gewerbe /
 Dienstleister)"
-
-Beschluss Inkrafttreten Änderung
-18.05.2022 01.01.2023
-aufgehoben
-
-GS Fundstelle
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-umbenannt
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-eingefügt
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-aufgehoben
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-umbenannt
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
-18.05.2022 01.01.2023
-
-geändert
-
-GS 2022/067
-
-22.10.2018 01.01.2019
-
-geändert
-
-GS 2018/038
-
-17
-
-732.26-A1
-Element
 § 1 Abs. 1, Tabelle, "CD/DVD
 (Franken / kg)"
 § 1 Abs. 1, Tabelle, "CD/DVD
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 § 1 Abs. 1, Tabelle, "CD/DVD
 (Franken / kg)" / "Gebühr per
-1. 1. 2023 (IGD = Industrie /
+1. 1. 2025 (IGD = Industrie /
 Gewerbe / Dienstleister)"
 
 18
@@ -1444,6 +1449,30 @@ Beschluss Inkrafttreten Änderung
 umbenannt
 
 GS Fundstelle
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+geändert
+
+GS 2022/067
+
+18.05.2022 01.01.2023
+
+geändert
+
+GS 2022/067
+
+22.10.2018 01.01.2019
+
+geändert
+
+GS 2018/038
+
+18.05.2022 01.01.2023
+
+umbenannt
+
 GS 2022/067
 
 22.10.2018 01.01.2019
