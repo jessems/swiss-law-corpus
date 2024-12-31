@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/242140/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250018/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.100
 
 Lescha introductiva tar il cudesch civil svizzer1) * (LItCCS)
-dals 12-06-1994 (versiun dals 01-01-2022)
+dals 12-06-1994 (versiun dals 01-01-2025)
 
 acceptada dal pievel ils 12 da zercladur 19942)
 
@@ -114,7 +114,7 @@ Art. 14
 1
 La suprastanza communala è cumpetenta per relaschar scumonds concernent il
 guaud e la pastgira sin il territori communal (art. 699). Cunter l'ordinaziun da tals
-scumonds po vegnir fatg recurs tar la dretgira administrativa. *
+scumonds po vegnir fatg recurs tar la Dretgira superiura. *
 2
 La suprastanza communala dal lieu da domicil u dal lieu d'origin è cumpetenta per:
 1. * l'artitgel 106 alinea 1, plant sin nunvalaivladad da la lètg;
@@ -205,8 +205,8 @@ artitgel 43 alinea 2 e 3 LDIP14), permissiun da maridar per persunas estras15).
 La regenza è autorisada d'attribuir la liquidaziun da fatschentas dal gener menziunà
 a singuls departaments u a singuls uffizis.16) *
 3
-Cunter decisiuns da la regenza tenor l'alinea 1 cifras 1 e 5 fin 8 po vegnir appellà
-tar la dretgira chantunala tenor il cudesch da procedura civila 17). Il medem vala per
+Cunter decisiuns da la Regenza tenor l'alinea 1 cifras 1 e 5 fin 8 po vegnir appellà
+tar la Dretgira superiura tenor il Cudesch da procedura civila 17). Il medem vala per
 decisiuns dals departaments, uschenavant ch'il dretg federal na prevesa betg in'autra
 instanza. *
 Art. 15a *
@@ -224,9 +224,9 @@ administrativa19). *
 2
 …*
 3
-Cunter conclus da la regenza, dals departaments chantunals e d'autras instanzas
+Cunter conclus da la Regenza, dals departaments chantunals e d'autras instanzas
 chantunalas sin il champ dal dretg civil po vegnir recurrì cun appellaziun tar la
-dretgira chantunala tenor il cudesch da procedura civila 20), sch'in giudicament en
+Dretgira superiura tenor il Cudesch da procedura civila20), sch'in giudicament en
 ultima instanza tenor il dretg surordinà è necessari tras ina dretgira chantunala
 superiura. *
 
@@ -379,7 +379,7 @@ CS 211.112.2
 2
 
 Cunter decisiuns e cunter disposiziuns dal departament po vegnir fatg recurs tar la
-dretgira chantunala cun appellaziun tenor il cudesch da procedura civila23). *
+Dretgira superiura cun appellaziun tenor il Cudesch da procedura civila23). *
 
 2.1.2. Fundaziuns
 Art. 21
@@ -465,8 +465,8 @@ Cunter disposiziuns da l'autoritad da surveglianza e da modificaziun po vegnir
 recurrì tar il departament superiur sin basa da la lescha davart la giurisdicziun
 administrativa27). *
 2
-Cunter decisiuns dal departament po vegnir recurrì tar la dretgira chantunala cun
-appellaziun tenor il cudesch da procedura civila28). *
+Cunter decisiuns dal departament po vegnir recurrì tar la Dretgira superiura cun
+appellaziun tenor il Cudesch da procedura civila. *
 
 2.1.3. Associaziuns da pastgira communabla e corporaziuns
 sumegliantas
@@ -485,12 +485,10 @@ Uschenavant ch'ils statuts na cuntegnan naginas prescripziuns, valan las suandan
 disposiziuns.
 
 27)
-28)
 
 8
 
 DG 370.100
-CS 272
 
 210.100
 Art. 28
@@ -563,7 +561,7 @@ sco er da vias. Il departament po colliar la permissiun cun l'observaziun d'in p
 d'amortisaziun. *
 4
 L'indriz e la gestiun da registers spezials da dretgs parzials ch'èn ina part dal
-register funsil vegnan reglads tras in'ordinaziun da la regenza29).
+register funsil vegnan reglads tras in'ordinaziun da la regenza28).
 5
 En cas da dispita decida il departament sco autoritad da surveglianza dal register
 funsil, sch'ina associaziun suttastat a quest artitgel. *
@@ -579,7 +577,7 @@ parzials.
 Art. 34
 IX. Dretg subsidiar
 1
-Las disposiziuns dal CCS30) e dal DO31) èn applitgablas subsidiarmain per las
+Las disposiziuns dal CCS29) e dal DO30) èn applitgablas subsidiarmain per las
 associaziuns dal dretg chantunal.
 Art. 35
 X. Resalva dal dretg public
@@ -595,13 +593,13 @@ Art. 36
 L'autoritad per la protecziun d'uffants e da creschids decida davart l'adopziun.
 2
 Ella po incaricar posts adattads da far scleriments.
-29)
+28)
 
 DG 217.550
 CS 210
-31)
-CS 220
 30)
+CS 220
+29)
 
 10
 
@@ -1011,7 +1009,7 @@ saja basegnus e basegnia protecziun; u
 
 210.100
 c)
-sche l'autoritad vegn appellada en ils cas previs dal cudesch civil svizzer32).
+sche l'autoritad vegn appellada en ils cas previs dal cudesch civil svizzer31).
 3
 L'avertura d'ina procedura sto vegnir communitgada a la persuna pertutgada sco er
 a sia represchentanza legala. *
@@ -1065,7 +1063,7 @@ Per l'execuziun sfurzada po vegnir clamà l'agid da la polizia.
 Persunas che violeschan nungiustifitgadamain l'obligaziun da cooperar, ston
 surpigliar ils custs che vegnan chaschunads tras l'execuziun sfurzada.
 
-32)
+31)
 
 18
 
@@ -1114,13 +1112,13 @@ tgira en cas nundispitaivels senza midar la tgira genituriala u il mantegniment
 (art. 134 al. 4, art. 179 al. 1 ed art. 298d);
 d)
 dumandar l'ordinaziun d'ina represchentanza per l'uffant en la procedura da
-divorzi u da separaziun (art. 146 al. 2 cifra 2, art. 299 al. 2 lit. b CPC33));
+divorzi u da separaziun (art. 146 al. 2 cifra 2, art. 299 al. 2 lit. b CPC32));
 e) * approvar l'adopziun da l'uffant avugadà (art. 265 al. 2);
 f) * …
 g)
 transferir la tgira genituriala cuminaivla sin dumonda cuminaivla
 (art. 298 al. 1);
-33)
+32)
 
 CS 272
 
@@ -1160,13 +1158,13 @@ f) * …
 Art. 60
 5. instanza giudiziala da recurs
 1
-La dretgira chantunala è l'instanza giudiziala da recurs.
+La Dretgira superiura è l'instanza giudiziala da recurs. *
 2
 Cunter decisiuns intermediaras da l'Autoritad per la protecziun d'uffants e da
-creschids poi vegnir fatg recurs tar la Dretgira chantunala entaifer 10 dis dapi lur
+creschids poi vegnir fatg recurs tar la Dretgira superiura entaifer 10 dis dapi lur
 communicaziun. *
 3
-La Dretgira chantunala n'è betg liada vi da las propostas da las partidas ed eruescha
+La Dretgira superiura n'è betg liada vi da las propostas da las partidas ed eruescha
 d'uffizi ils fatgs. Novs fatgs e novs meds da cumprova èn admess. *
 4
 Termins legals e termins ordinads da l'autoritad na vegnan betg sistids. Las partidas
@@ -1202,7 +1200,7 @@ enconuschientscha da l'ordinaziun e da l'aboliziun d'ina curatella u d'ina avuga
 enconuschientscha da la regulaziun da la tgira genituriala.
 2
 Decisiuns en dumondas d'uffants ston vegnir communitgadas a l'uffant tenor las
-disposiziuns dal cudesch da procedura civila34) concernent dumondas d'uffants en
+disposiziuns dal cudesch da procedura civila33) concernent dumondas d'uffants en
 chaussas dal dretg da famiglia.
 Art. 63
 
@@ -1231,7 +1229,7 @@ Art. 63a
 2
 …*
 
-34)
+33)
 
 b) mesiras per la protecziun d'uffants *
 
@@ -1329,7 +1327,7 @@ Art. 65
 5. responsabladad
 1
 Sin la persuna che ha chaschunà intenziunadamain u per greva negligientscha il
-donn vegn prendì regress tenor la lescha davart la responsabladad dal stadi35).
+donn vegn prendì regress tenor la lescha davart la responsabladad dal stadi34).
 Art. 66
 6. disposiziuns executivas
 1
@@ -1344,7 +1342,7 @@ e la cumpensaziun da las spesas da las procuraturas e dals procuraturs;
 e) * l'indemnisaziun da las commembras e dals commembers da l'autoritad en
 uffizi accessoric.
 
-35)
+34)
 
 DG 170.050
 
@@ -1555,7 +1553,7 @@ derschader singul da la dretgira regiunala tenor l'artitgel 587. *
 Art. 82
 III. Tariffa da taxas
 1
-Tras in'ordinaziun36) regla la regenza las taxas per cooperaziuns uffizialas en
+Tras in'ordinaziun35) regla la regenza las taxas per cooperaziuns uffizialas en
 dumondas d'ierta.
 Art. 83 *
 IV. Administratur d'ierta ed executur dal testament
@@ -1574,7 +1572,7 @@ Sch'ils ertavels na pon betg sa cunvegnir davart la valur imputabla da bains
 immobigliars en il senn da l'artitgel 618, è il derschader singul da la dretgira
 regiunala cumpetent per nominar ils experts; el incumbensescha per regla la
 cumissiun uffiziala da stimaziun. *
-36)
+35)
 
 DG 219.300
 
@@ -1583,7 +1581,7 @@ DG 219.300
 210.100
 2
 
-Il recurs sa drizza tenor il cudesch da procedura civila37). *
+Il recurs sa drizza tenor il cudesch da procedura civila36). *
 
 Art. 85 *
 
@@ -1635,7 +1633,7 @@ Igl è scumandà da parcellar bains immobigliars forestals en parcellas pli pits
 che 50 aras ed auters bains immobigliars – uschenavant ch'il dretg federal na prevesa
 naginas autras regulaziuns – en parcellas pli pitschnas che 12 aras.
 
-37)
+36)
 
 28
 
@@ -1651,7 +1649,7 @@ quest scumond da parcellaziun.
 Bains immobigliars ch'èn vegnids assegnads en la procedura d'arrundaziun dal
 terren na dastgan betg pli vegnir parcellads.
 4
-Il Departament da l'intern e da l'economia publica 38) po permetter excepziuns, sch'i
+Il Departament da l'intern e da l'economia publica 37) po permetter excepziuns, sch'i
 èn avant maun motivs impurtants. Per permetter la partiziun da guaud è cumpetent il
 Departament d'infrastructura, energia e mobilitad.
 5
@@ -1703,7 +1701,7 @@ nuschers;
 3.
 2 m per pumers bass, primblers e.u.v.;
 
-38)
+37)
 
 ussa: Departament d'economia publica e fatgs socials
 
@@ -1945,7 +1943,7 @@ cumprovà sia incorrectadad – lianta per tut ils participants ch'èn vegnids e
 moda cunvegnenta, er per quels che n'han senza motivs suffizients betg obedì a la
 citaziun. *
 3
-Il recurs sa drizza tenor il cudesch da procedura civila39). *
+Il recurs sa drizza tenor il cudesch da procedura civila38). *
 Art. 110
 III. Termaziun tar la mesiraziun funsila
 1
@@ -1958,7 +1956,7 @@ IV. Archivs publics *
 2
 …*
 3
-Tras in'ordinaziun40) po la regenza reglar l'administraziun d'archivs publics. Ella è
+Tras in'ordinaziun39) po la regenza reglar l'administraziun d'archivs publics. Ella è
 autorisada da prender mesiras per render accessibels ils archivs da vischnancas, da
 corporaziuns e d'instituziuns da dretg public a la perscrutaziun.
 4
@@ -1975,8 +1973,8 @@ bavrar il muvel, uschenavant che quai po succeder senza donns considerabels.
 En quest cas è l'utilisader obligà da sa participar en moda adequata al nettegiament
 ed – en cas d'ina cunutilisaziun pli lunga – er al mantegniment dal bigl.
 
+38)
 39)
-40)
 
 34
 
@@ -2036,8 +2034,8 @@ II. Objects natirals ed antiquitads senza patrun
 1
 L'attribuziun d'objects natirals u d'antiquitads senza patrun d'ina valur scientifica
 considerabla sa drizza tenor las disposiziuns da la lescha chantunala davart la
-protecziun da la natira e da la patria41) (art. 724).
-41)
+protecziun da la natira e da la patria40) (art. 724).
+40)
 
 DG 496.000
 
@@ -2113,7 +2111,7 @@ L'engrevgià ha il dretg da cumprar liber il dretg da pasculaziun cunter ina
 indemnisaziun cumplaina.
 2
 Resalvadas restan las disposiziuns da la legislaziun davart il guaud concernent il
-cumprar liber per motivs da la polizia forestala42).
+cumprar liber per motivs da la polizia forestala41).
 Art. 124
 3. cumprar liber cunter cessiun da terren
 1
@@ -2141,20 +2139,20 @@ L'engrevgià ha il dretg da cumprar liber dretgs da far laina, e quai – tut te
 tscherna da l'autorisà – ubain cun pajar a l'autorisà la valur correspundenta en daners
 ubain cun ceder a quel en proprietad ina part dal guaud engrevgià.
 2
-Las disposiziuns da la legislaziun davart il guaud restan resalvadas43).
+Las disposiziuns da la legislaziun davart il guaud restan resalvadas42).
 Art. 127
 III. Dretg dad ir per sternim da guaud
 1
 Da dretgs dad ir per sternim da guaud dastga mo vegnir fatg diever en il rom da las
-prescripziuns da la polizia forestala44).
-42)
+prescripziuns da la polizia forestala43).
+41)
 
 vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
 tar la LCG, DG 920.110
-43)
+42)
 vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
 tar la LCG, DG 920.110
-44)
+43)
 vesair l'art. 21 da la lescha chantunala davart il guaud (LCG), DG 920.100, e l'art. 17 OECG
 tar la LCG, DG 920.110
 
@@ -2199,7 +2197,7 @@ dus terzs dal terren suttamess a la pasculaziun cumina. *
 Art. 129
 I. Substituziun unilaterala
 1
-Las prescripziuns dal CCS45) concernent la substituziun unilaterala da dretgs da
+Las prescripziuns dal CCS44) concernent la substituziun unilaterala da dretgs da
 pegn funsil (art. 828 ed 829) èn applitgablas.
 Art. 130
 
@@ -2210,7 +2208,7 @@ Per pretensiuns da dretg public exista in dretg da pegn legal a quint dal bain
 immobigliar pertutgà mo, sch'il dretg chantunal prevesa quai. Vers auters dretgs da
 pegn ha il dretg da pegn mo la preferenza en ils cas menziunads en la lescha.
 
-45)
+44)
 
 38
 
@@ -2233,7 +2231,7 @@ sin ils bains immobigliars;
 2. * per ils custs da l'execuziun d'uffizi da la vischnanca e dal chantun tenor
 l'artitgel 73 alinea 3, tenor l'artitgel 79 alinea 4, tenor l'artitgel 84 alinea 3 e
 tenor l'artitgel 94 alinea 3 da la lescha davart la planisaziun dal territori per il
-chantun Grischun46);
+chantun Grischun45);
 3. * per las taxas da plivalur fixadas da las vischnancas sin basa da l'artitgel 19m
 da la lescha davart la planisaziun dal territori per il chantun Grischun.
 2
@@ -2247,7 +2245,7 @@ construcziun e.u.v.) che crodan sin immobiglias e sin edifizis, exceptà las
 taxas periodicas da diever;
 3.
 per las contribuziuns che vegnan debitadas dal proprietari dal bain
-immobigliar tenor l'artitgel 33 da la lescha da meglieraziun47).
+immobigliar tenor l'artitgel 33 da la lescha da meglieraziun46).
 Art. 132
 3. constituziun e durada
 1
@@ -2267,8 +2265,8 @@ Dretgs da pegn che n'èn betg anc inscrits, perdan lur vigur suenter la scadenza
 onns dapi la fin da l'onn chalendar, il qual è succedì il causal che ha constituì la
 pretensiun.
 
+45)
 46)
-47)
 
 DG 801.100
 DG 915.100
@@ -2315,13 +2313,13 @@ Art. 136
 I. Ordinaziun executiva
 1
 Il cussegl grond è cumpetent per relaschar in'ordinaziun davart l'impegnaziun da
-muvel48), en la quala vegnan designads ils circuls ed ils funcziunaris.
+muvel47), en la quala vegnan designads ils circuls ed ils funcziunaris.
 2
 La regenza è cumpetenta per relaschar in'ordinaziun davart l'execuziun da las
-professiuns d'emprestader cunter pegn e da vendider da rauba veglia49).
+professiuns d'emprestader cunter pegn e da vendider da rauba veglia48).
 
+47)
 48)
-49)
 
 40
 
@@ -2375,7 +2373,7 @@ Art. 141 *
 5. recusaziun
 1
 Per ils administraturs dal register funsil e per ils substituts valan ils motivs
-d'incumpatibilitad e da recusaziun da la lescha davart il notariat50).
+d'incumpatibilitad e da recusaziun da la lescha davart il notariat49).
 2
 Sch'igl è avant maun in motiv da recusaziun, prenda la persuna pertutgada
 recusaziun, e quai d'uffizi u sin dumonda.
@@ -2384,7 +2382,7 @@ Sch'ils administraturs dal register funsil ed ils substituts èn a medem temp en
 recusaziun, designescha il post da surveglianza ina substituziun extraordinaria.
 4
 Davart dispitas pervia da la recusaziun decida il post da surveglianza.
-50)
+49)
 
 DG 210.300
 
@@ -2397,7 +2395,7 @@ Art. 142 *
 a) dretg processual
 1
 Cun resalva da disposiziuns divergentas vala la lescha davart la giurisdicziun
-administrativa51) per la procedura da meds legals.
+administrativa50) per la procedura da meds legals.
 Art. 143 *
 b) contestaziun da disposiziuns da l'uffizi dal register funsil
 1
@@ -2405,8 +2403,8 @@ Cunter disposiziuns da l'uffizi dal register funsil poi vegnir fatg recurs tar i
 surveglianza.
 2
 Cunter decisiuns da recurs dal post da surveglianza poi vegnir fatg recurs entaifer
-30 dis tar la dretgira chantunala. Exceptadas èn decisiuns en chaussas da taxas. La
-procedura sa drizza tenor il cudesch da procedura civila52).
+30 dis tar la Dretgira superiura. Exceptadas èn decisiuns en chaussas da taxas. La
+procedura sa drizza tenor il Cudesch da procedura civila. *
 
 2.5. … *
 2.5.1. … *
@@ -2432,16 +2430,6 @@ inscrits en il register funsil.
 Ils bains immobigliars senza patrun ed ils bains immobigliars publics da la
 vischnanca politica pon vegnir inscrits en il register funsil sin basa d'ina decleraziun
 d'inscripziun.
-
-51)
-52)
-
-42
-
-DG 370.100
-CS 272
-
-210.100
 Art. 145a * 2. restricziuns da la proprietad dal dretg public
 1
 Las restricziuns da la proprietad dal dretg public chantunal e communal, ch'èn
@@ -2449,6 +2437,13 @@ vegnidas disponidas per in tschert bain immobigliar, ston vegnir menziunadas en 
 register funsil, sch'ellas suttamettan il proprietari ad ina restricziun duraivla da
 l'utilisaziun e dal dretg da disponer u ad in'obligaziun che sa referescha al bain
 immobigliar.
+50)
+
+42
+
+DG 370.100
+
+210.100
 Art. 145b * 3. obligaziun da conservaziun
 1
 Las actas dal register funsil sin palpiri ston vegnir conservadas en moda
@@ -2489,12 +2484,7 @@ Art. 146b * 3. portal d'infurmaziun electronic
 A las persunas u a las instituziuns ch'èn autorisadas tenor il dretg federal dat il post
 spezialisà – sin basa da cunvegnas spezialas – l'autorisaziun per l'access electronic
 en la procedura d'invista.
-
-43
-
-210.100
 2
-
 El procura che las prescripziuns federalas davart la protecziun da datas vegnian
 observadas e prenda immediatamain davent il dretg d'access, sche las datas vegnan
 retratgas u elavuradas en moda abusiva.
@@ -2502,6 +2492,10 @@ retratgas u elavuradas en moda abusiva.
 Tras ina dumonda en scrit pon ils proprietaris da bains immobigliars pretender dal
 post spezialisà ch'el laschia prender invista dals protocols concernent lur bains
 immobigliars.
+
+43
+
+210.100
 Art. 146c * 4. access public electronic *
 1
 Las datas dal register principal che pon vegnir consultadas senza stuair cumprovar
@@ -2546,10 +2540,6 @@ controllar ils dretgs inscrits e transferir ils dretgs inscrits rectifitgads en 
 register funsil federal;
 c)
 stizzar ils dretgs che na pon betg vegnir inscrits ed ils dretgs ch'èn ids a fin.
-
-44
-
-210.100
 Art. 147a * 2. ordinaziun
 1
 Il post da surveglianza fixescha il cumenzament ed il territori cumpiglià da la
@@ -2557,6 +2547,10 @@ procedura d'introducziun.
 2
 El po ordinar en tge successiun ed entaifer tge termin che las vischnancas ston
 endrizzar il register funsil.
+
+44
+
+210.100
 Art. 147b * 3. procedura
 1
 La vischnanca surdat a l'uffizi dal register funsil l'incumbensa d'introducir il
@@ -2641,7 +2635,7 @@ Ils novs crediturs d'in consort che viva suenter l'entrada en vigur dal nov dret
 matrimonial dals 5 d'october 1984 sut il stadi da l'uniun dals bains pon pretender tar
 il derschader singul da la dretgira regiunala l'ordinaziun da la separaziun dals bains,
 sch'els han gì perditas tar la scussiun sin sequestraziun fatga cunter il consort
-(art. 115 e 149 LSC53)). *
+(art. 115 e 149 LSC51)). *
 Art. 152
 3. segirada dal bain da la dunna appurtà tar l'uniun dals bains
 1
@@ -2649,7 +2643,7 @@ La consorta che viva suenter l'entrada en vigur dal nov dretg matrimonial dals 5
 d'october 1984 sut il stadi da l'uniun dals bains po pretender tar il derschader singul
 da la dretgira regiunala l'ordinaziun da la segirada da ses bain appurtà en la lètg,
 sch'il consort refusa ina tala segirada. *
-53)
+51)
 
 46
 
@@ -2761,12 +2755,12 @@ Art. 161
 I. Entrada en vigur
 1
 Suenter ch'il pievel ha acceptà questa lescha, fixescha la regenza la data da
-l'entrada en vigur54).
+l'entrada en vigur52).
 Art. 162
 II. Aboliziun dal dretg vertent
 1
 Cun questa data vegnan abolids ils relaschs che cuntradin a questa lescha, en
-spezial la LItCCS dals 5 da mars 194455).
+spezial la LItCCS dals 5 da mars 194453).
 2
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
 lescha, vegnan applitgadas las disposiziuns correspundentas da questa lescha u las
@@ -2774,22 +2768,22 @@ ordinaziuns ch'èn vegnidas relaschadas en quest connex.
 Art. 163 *
 III. Midada da relaschs
 1
-La midada da leschas vegn reglada en l'agiunta56).
+La midada da leschas vegn reglada en l'agiunta54).
 2
 Sche ordinaziuns dal cussegl grond na correspundan betg a las directivas da
-l'artitgel 32 alinea 1 da la constituziun chantunala57) e cuntrafan a la revisiun parziala
+l'artitgel 32 alinea 1 da la constituziun chantunala55) e cuntrafan a la revisiun parziala
 dal cudesch civil svizzer dals 19 da december 2008 (protecziun da creschids, dretg
 da persunas, dretg d'uffants), las po il cussegl grond adattar tras in'ordinaziun.
 
-54)
+52)
 
 messa en vigur cun CR dals 27 da zercladur 1994 per il 1. d'october 1994
 vDG 222; midadas (CUL) tenor il register da materias dal DG
-56)
+54)
 L'agiunta n'è betg cuntegnida en il DG. Vesair FUC 2011, p. 4295 ss.
-57)
-DG 110.100
 55)
+DG 110.100
+53)
 
 49
 
@@ -4095,6 +4089,13 @@ Conclus
 26-08-2021
 26-08-2021
 27-08-2021
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 
 54
 
@@ -4132,6 +4133,13 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2022
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 
 Element
 Art. 59b al. 1, k)
@@ -4167,6 +4175,13 @@ Art. 146c
 Art. 146c al. 1
 Art. 146c al. 2
 Art. 15a al. 2
+Art. 14 al. 1
+Art. 15 al. 3
+Art. 16 al. 3
+Art. 20d al. 2
+Art. 25a al. 2
+Art. 60 al. 1
+Art. 143 al. 2
 
 Modificaziun
 midada
@@ -4202,6 +4217,13 @@ midada dal titel
 midada
 midada
 aboliziun
+midada
+midada
+midada
+midada
+midada
+midada
+midada
 
 Publicaziun en la CUL
 2021-021
@@ -4237,6 +4259,13 @@ Publicaziun en la CUL
 2021-042
 2021-042
 2021-049
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 210.100
 
@@ -4258,6 +4287,7 @@ Art. 11
 Art. 12
 Art. 13
 Art. 14 al. 1
+Art. 14 al. 1
 Art. 14 al. 2, 1.
 Art. 14 al. 2, 2.
 Art. 14 al. 2, 4.
@@ -4271,10 +4301,12 @@ Art. 15 al. 1, 3.
 Art. 15 al. 1, 4.
 Art. 15 al. 2
 Art. 15 al. 3
+Art. 15 al. 3
 Art. 15a
 Art. 15a al. 2
 Art. 16 al. 1
 Art. 16 al. 2
+Art. 16 al. 3
 Art. 16 al. 3
 Art. 16 al. 3
 Titel 1.2.
@@ -4293,16 +4325,13 @@ Art. 20b
 Art. 20c
 Art. 20d
 Art. 20d al. 2
+Art. 20d al. 2
 Art. 21
 Art. 21 al. 1
 Art. 21 al. 2
 Art. 21 al. 3
 Art. 21 al. 4
 Art. 21a
-Art. 22
-Art. 23
-Art. 24 al. 3
-Art. 25
 
 Conclus
 12-06-1994
@@ -4321,6 +4350,7 @@ Conclus
 16-06-2010
 20-10-2004
 31-08-2006
+14-06-2022
 12-03-2000
 06-12-2006
 12-03-2000
@@ -4334,12 +4364,14 @@ Conclus
 06-12-2006
 16-06-2010
 16-06-2010
+14-06-2022
 27-08-2009
 27-08-2021
 31-08-2006
 31-08-2006
 16-06-2010
 20-10-2015
+14-06-2022
 18-10-2004
 18-10-2004
 20-10-2004
@@ -4356,16 +4388,13 @@ Conclus
 20-10-2004
 20-10-2004
 16-06-2010
+14-06-2022
 22-10-2007
 22-10-2007
 22-10-2007
 31-08-2006
 31-08-2006
 31-08-2006
-31-08-2006
-22-10-2007
-22-10-2007
-22-10-2007
 
 Entrada en vigur
 01-10-1994
@@ -4384,6 +4413,7 @@ Entrada en vigur
 01-01-2011
 01-01-2005
 01-01-2007
+01-01-2025
 01-01-2001
 01-04-2007
 01-01-2001
@@ -4397,12 +4427,14 @@ Entrada en vigur
 01-04-2007
 01-01-2011
 01-01-2011
+01-01-2025
 01-01-2010
 01-01-2022
 01-01-2007
 01-01-2007
 01-01-2011
 01-01-2017
+01-01-2025
 01-05-2005
 01-05-2005
 01-01-2005
@@ -4419,16 +4451,13 @@ Entrada en vigur
 01-01-2005
 01-01-2005
 01-01-2011
+01-01-2025
 01-01-2008
 01-01-2008
 01-01-2008
 01-07-2007
 01-07-2007
 01-07-2007
-01-07-2007
-01-01-2008
-01-01-2008
-01-01-2008
 
 Modificaziun
 emprima versiun
@@ -4451,9 +4480,11 @@ midada
 midada
 midada
 midada
+midada
 integraziun
 midada
 integraziun
+midada
 midada
 midada
 midada
@@ -4467,6 +4498,7 @@ aboliziun
 midada
 midada
 midada
+midada
 aboliziun
 midada
 midada
@@ -4481,6 +4513,7 @@ midada
 integraziun
 integraziun
 integraziun
+midada
 midada
 midada dal titel
 midada
@@ -4488,10 +4521,6 @@ midada
 midada
 aboliziun
 integraziun
-midada dal titel
-aboliziun
-midada
-aboliziun
 
 Publicaziun en la CUL
 2016-001
@@ -4508,6 +4537,7 @@ Publicaziun en la CUL
 2010, 2483
 2010, 2483
 2006, 3311
+2023-008
 2006, 4885
 2010, 2483
 2010, 2483
@@ -4516,27 +4546,34 @@ Publicaziun en la CUL
 2006, 4885
 2010, 2483
 2010, 2483
+2023-008
 2021-049
 2006, 3311
 2006, 3311
 2010, 2483
 2016-001
+2023-008
 2006, 3311
 2015-005
 2006, 3311
 2015-005
 2015-005
 2015-005
-01.01.2011
+2023-008
 -
 
 55
 
 210.100
 Element
+Art. 22
+Art. 23
+Art. 24 al. 3
+Art. 25
 Art. 25a
 Art. 25a
 Art. 25a al. 1
+Art. 25a al. 2
 Art. 25a al. 2
 Art. 32 al. 3
 Art. 32 al. 5
@@ -4595,19 +4632,19 @@ Art. 48 al. 1
 Art. 48 al. 2
 Art. 48 al. 3
 Art. 49 al. 1
-Art. 50 al. 1
-Art. 50a al. 1
-Art. 50b al. 1
-Art. 50c
-Art. 51
 
 56
 
 Conclus
+31-08-2006
+22-10-2007
+22-10-2007
+22-10-2007
 25-06-1995
 31-08-2006
 22-10-2007
 16-06-2010
+14-06-2022
 31-08-2006
 31-08-2006
 07-12-2011
@@ -4665,17 +4702,17 @@ Conclus
 18-02-2021
 18-02-2021
 18-02-2021
-18-02-2021
-18-02-2021
-18-02-2021
-18-02-2021
-18-02-2021
 
 Entrada en vigur
+01-07-2007
+01-01-2008
+01-01-2008
+01-01-2008
 25-06-1995
 01-07-2007
 01-01-2008
 01-01-2011
+01-01-2025
 01-01-2007
 01-01-2007
 01-01-2013
@@ -4733,13 +4770,12 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-07-2021
-01-01-2022
 
 Modificaziun
+midada dal titel
+aboliziun
+midada
+aboliziun
 integraziun
 midada dal titel
 midada
@@ -4749,6 +4785,7 @@ midada
 midada
 midada
 midada
+midada
 midada dal titel
 midada
 midada
@@ -4801,14 +4838,11 @@ midada
 midada
 midada
 midada
-midada
-midada
-midada
-integraziun
-midada dal titel
 
 Publicaziun en la CUL
+01.01.2011
 2010, 2483
+2023-008
 2006, 3311
 2006, 3311
 2021-021
@@ -4824,11 +4858,6 @@ Publicaziun en la CUL
 2015-005
 2021-021
 2015-005
-2021-021
-2021-021
-2021-021
-2021-021
-2021-021
 2021-021
 2021-021
 2021-021
@@ -4873,6 +4902,11 @@ Publicaziun en la CUL
 
 210.100
 Element
+Art. 50 al. 1
+Art. 50a al. 1
+Art. 50b al. 1
+Art. 50c
+Art. 51
 Art. 51 al. 1, a)
 Art. 51 al. 1, a), 1.
 Art. 51 al. 1, a), 2.
@@ -4919,6 +4953,7 @@ Art. 59c al. 1, a)
 Art. 59c al. 1, c)
 Art. 59c al. 1, e)
 Art. 59c al. 1, f)
+Art. 60 al. 1
 Art. 60 al. 2
 Art. 60 al. 3
 Art. 60 al. 4
@@ -4933,14 +4968,13 @@ Art. 63a al. 5
 Art. 63a al. 6
 Art. 63a al. 7
 Art. 63a bis
-Art. 63a ter
-Art. 63b
-Art. 63b
-Art. 64 al. 2
-Art. 66 al. 1, a)
-Art. 66 al. 1, d)
 
 Conclus
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
 18-02-2021
 18-02-2021
 18-02-2021
@@ -4987,6 +5021,7 @@ Conclus
 18-02-2021
 18-02-2021
 18-02-2021
+14-06-2022
 18-02-2021
 18-02-2021
 18-02-2021
@@ -4997,18 +5032,17 @@ Conclus
 18-02-2021
 18-02-2021
 18-02-2021
-18-02-2021
-18-02-2021
-18-02-2021
-18-02-2021
-18-02-2021
-02-09-2016
 18-02-2021
 18-02-2021
 18-02-2021
 18-02-2021
 
 Entrada en vigur
+01-01-2022
+01-01-2022
+01-01-2022
+01-07-2021
+01-01-2022
 01-01-2022
 01-01-2022
 01-01-2022
@@ -5055,6 +5089,7 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2022
+01-01-2025
 01-01-2022
 01-01-2022
 01-01-2022
@@ -5065,12 +5100,6 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2022
-01-01-2018
 01-01-2022
 01-01-2022
 01-01-2022
@@ -5080,6 +5109,11 @@ Modificaziun
 midada
 midada
 midada
+integraziun
+midada dal titel
+midada
+midada
+midada
 midada
 midada
 midada
@@ -5125,6 +5159,7 @@ midada
 aboliziun
 midada
 midada
+midada
 integraziun
 integraziun
 midada
@@ -5137,14 +5172,13 @@ integraziun
 integraziun
 integraziun
 integraziun
-integraziun
-integraziun
-midada dal titel
-midada
-midada
-midada
 
 Publicaziun en la CUL
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
 2021-021
 2021-021
 2021-021
@@ -5191,6 +5225,7 @@ Publicaziun en la CUL
 2021-021
 2021-021
 2021-021
+2023-008
 2021-021
 2021-021
 2021-021
@@ -5201,12 +5236,6 @@ Publicaziun en la CUL
 2021-021
 2021-021
 2021-021
-2021-021
-2021-021
-2021-021
-2021-021
-2021-021
-2017-023
 2021-021
 2021-021
 2021-021
@@ -5216,6 +5245,12 @@ Publicaziun en la CUL
 
 210.100
 Element
+Art. 63a ter
+Art. 63b
+Art. 63b
+Art. 64 al. 2
+Art. 66 al. 1, a)
+Art. 66 al. 1, d)
 Art. 66 al. 1, e)
 Art. 69
 Art. 70 al. 1
@@ -5276,16 +5311,16 @@ Art. 131 al. 2, 2.
 Art. 132 al. 1
 Art. 135
 Art. 137
-Art. 138
-Art. 139
-Art. 139a
-Art. 140
-Art. 141
-Art. 142
 
 58
 
 Conclus
+18-02-2021
+02-09-2016
+18-02-2021
+18-02-2021
+18-02-2021
+18-02-2021
 18-02-2021
 16-06-2010
 16-06-2010
@@ -5346,14 +5381,14 @@ Conclus
 15-06-2010
 26-11-2000
 11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
-11-06-2014
 
 Entrada en vigur
+01-01-2022
+01-01-2018
+01-01-2022
+01-01-2022
+01-01-2022
+01-01-2022
 01-01-2022
 01-01-2011
 01-01-2011
@@ -5414,14 +5449,14 @@ Entrada en vigur
 01-01-2011
 01-01-2001
 01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
-01-01-2015
 
 Modificaziun
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+midada
 midada
 revisiun totala
 midada
@@ -5482,14 +5517,14 @@ midada
 midada
 aboliziun
 revisiun totala
-revisiun totala
-revisiun totala
-aboliziun
-revisiun totala
-revisiun totala
-revisiun totala
 
 Publicaziun en la CUL
+2021-021
+2017-023
+2021-021
+2021-021
+2021-021
+2021-021
 2021-021
 2010, 2483
 2010, 2483
@@ -5530,7 +5565,14 @@ Publicaziun en la CUL
 
 210.100
 Element
+Art. 138
+Art. 139
+Art. 139a
+Art. 140
+Art. 141
+Art. 142
 Art. 143
+Art. 143 al. 2
 Titel 2.5.
 Titel 2.5.1.
 Art. 144
@@ -5566,6 +5608,13 @@ Art. 163
 
 Conclus
 11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+11-06-2014
+14-06-2022
 16-06-2010
 16-06-2010
 11-06-2014
@@ -5601,6 +5650,13 @@ Conclus
 
 Entrada en vigur
 01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2015
+01-01-2025
 01-01-2011
 01-01-2011
 01-01-2015
@@ -5636,6 +5692,13 @@ Entrada en vigur
 
 Modificaziun
 revisiun totala
+revisiun totala
+aboliziun
+revisiun totala
+revisiun totala
+revisiun totala
+revisiun totala
+midada
 aboliziun
 aboliziun
 revisiun totala
@@ -5670,6 +5733,7 @@ integraziun
 revisiun totala
 
 Publicaziun en la CUL
+2023-008
 2010, 2483
 2010, 2483
 2021-042
