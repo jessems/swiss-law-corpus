@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.415"
 title: "Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei juristischen Personen"
 lang: "de"
-version: "1995-10-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.415/versions/195/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.415/versions/1937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13494"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die zeitliche Bemessung der Steuer bei juristischen Personen
 
-vom 30.05.1995 (Stand 01.10.1995)
+vom 30.05.1995 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -43,7 +43,7 @@ beschliesst:
 
 <sup>2</sup> Ordentliche und ausserordentliche Gewinne und Verluste (Art. 103 StG) werden auch bei Beginn und Ende der Steuerpflicht bzw. bei jedem über- oder unterjährigen Geschäftsjahr in ihrem tatsächlichen Umfang, ohne Umrechnung auf zwölf Monate, zusammengerechnet. In diesen Fällen sind für die Satzbestimmung die ordentlichen Gewinne auf zwölf Monate umzurechnen; die Umrechnung erfolgt aufgrund der Dauer der Steuerpflicht (Geschäftsjahr). Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und buchmässig realisierte Wertvermehrungen) werden dagegen auch für die Satzbestimmung nicht umgerechnet.
 
-<sup>3</sup> Beim gänzlichen oder teilweisen Wegfall der Steuerpflicht (Art. 103 Abs. 2 StG) sind alle davon betroffenen, bisher unversteuert gebliebenen stillen Reserven zusammen mit dem Reingewinn des betreffenden Geschäftsjahres zu versteuern.
+<sup>3</sup> Beim gänzlichen oder teilweisen Wegfall der Steuerpflicht (Art. 103 Abs. 3 StG) sind alle davon betroffenen, bisher unversteuert gebliebenen stillen Reserven zusammen mit dem Reingewinn des betreffenden Geschäftsjahres zu versteuern. \*
 
 ###### Art. 4 Bemessung des Eigenkapitals
 
@@ -58,6 +58,10 @@ beschliesst:
 <sup>2</sup> Die Steuern der juristischen Personen werden am 31. Oktober desjenigen Kalenderjahres fällig, in dem die Steuerperiode (das Geschäftsjahr) endet (Art. 245 StG). \*
 
 <sup>3</sup> Anwendbar sind die am Ende der Steuerperiode geltenden Steuersätze und Steuerfüsse (Art. 105 StG).
+
+###### Art. 5a \* Wechsel des Sitzes innerhalb des Kantons
+
+<sup>1</sup> Verlegt eine juristische Person ihren Sitz innerhalb des Kantons, so bleibt die primäre Steuerpflicht bis Ende der Steuerperiode bei derjenigen Gemeinde bestehen, in der die juristische Person am 1. Januar der Steuerperiode ihren Sitz hatte.
 
 # 2. Wechsel zur einjährigen Veranlagung, Übergangsbestimmungen
 
@@ -101,7 +105,8 @@ Ursprüngliche Fundstelle: OGS 1995, 80
 
 geändert durch
 
-- Nachtrag vom 6. Mai 1996, in Kraft rückwirkend seit 1. Oktober 1995 (OGS 1997, 13)
+- Nachtrag vom 6. Mai 1996, in Kraft rückwirkend seit 1. Oktober 1995 (OGS 1997, 13),
+- Mantelerlass über die Anpassung von Ausführungsbestimmungen im Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 38)
 
 OGS 1995, 80
 
@@ -111,13 +116,17 @@ OGS 1995, 80
 |---|---|---|---|---|
 | 30.05.1995 | 01.01.1995 | Erlass | Erstfassung | OGS 1995, 80 |
 | 06.05.1996 | 01.10.1995 | Art. 5 Abs. 2 | geändert | OGS 1997, 13 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 3 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 5a | eingefügt | OGS 2024, 38 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.05.1995 | 01.01.1995 | Erstfassung | OGS 1995, 80 |
+| Art. 3 Abs. 3 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
 | Art. 5 Abs. 2 | 06.05.1996 | 01.10.1995 | geändert | OGS 1997, 13 |
+| Art. 5a | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
 
 [^1]: GDB 641.41
 [^2]: GDB 641.4
