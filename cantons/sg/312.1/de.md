@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.1"
 title: "Verordnung über die Ausübung von Berufen der Gesundheitspflege"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.1/versions/3437/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.1/versions/3692/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16262"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausübung von Berufen der Gesundheitspflege
 
 (VBG)
 
-vom 21.06.2011 (Stand 01.03.2023)
+vom 21.06.2011 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -414,7 +414,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Wer als Augenoptikerin oder Augenoptiker Brillengläser bestimmt, optometrische Messungen vornimmt und Kontaktlinsen anpasst, verfügt über das Diplom der eidgenössischen höheren Fachprüfung in Augenoptik oder den Abschluss als Bachelor of Science (FH) in Optometrie.
 
-<sup>3</sup> Die erstmalige Refraktionsbestimmung an Kindern und Jugendlichen unter 15 Jahren wird von einer Fachärztin oder einem Facharzt für Augenheilkunde vorgenommen.
+<sup>3</sup> …\*
 
 ### (3.2.12.) l) Podologin und Podologe
 
@@ -548,6 +548,7 @@ nGS 46–91
 | Art. 8, Abs. 2, d) | aufgehoben | 2020-041 | 11.05.2021 | 01.06.2021 |
 | Art. 8, Abs. 2, e) | aufgehoben | 2020-041 | 11.05.2021 | 01.06.2021 |
 | Art. 8, Abs. 3 | geändert | 2020-041 | 11.05.2021 | 01.06.2021 |
+| Art. 48, Abs. 3 | aufgehoben | 2024-045 | 19.11.2024 | 01.01.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -565,6 +566,7 @@ nGS 46–91
 | 20.12.2022 | 01.03.2023 | Art. 7, Abs. 1 | geändert | 2022-078 |
 | 20.12.2022 | 01.03.2023 | Art. 7, Abs. 3 | aufgehoben | 2022-078 |
 | 20.12.2022 | 01.03.2023 | Art. 7a | eingefügt | 2022-078 |
+| 19.11.2024 | 01.01.2025 | Art. 48, Abs. 3 | aufgehoben | 2024-045 |
 
 [^1]: sGS 311.1.
 [^2]: Abgekürzt VBG. Im Amtsblatt veröffentlicht am 8. August 2011, ABl 2011, 1992 ff.; in Vollzug ab 1. September2011.
