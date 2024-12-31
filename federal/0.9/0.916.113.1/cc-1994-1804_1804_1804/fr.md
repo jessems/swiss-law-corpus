@@ -4,8 +4,8 @@ sr: "0.916.113.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804"
 title: "Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe)"
 lang: "fr"
-version: "2024-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20240913/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20240913-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1804_1804_1804/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1804_1804_1804-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 27 janvier 1994
 
 Entré en vigueur à titre définitif pour la Suisse le 10 décembre 1996
 
-(État le 13 septembre 2024)
+(État le 1<sup>er</sup> janvier 2025)
 
 # Chapitre I Objectifs
 
@@ -612,5 +612,5 @@ Panama
 [^2]: RO 1991 454
 [^3]: [RO 1991 454]
 [^4]: [RO 1991 454]
-[^5]: Cet Ac. a été prorogé par les Résolutions du Conseil international du sucre du 1er déc. 1995 jusqu’au 31 déc. 1997 (RO 1996 1116), du 29 mai 1997 jusqu’au 31 déc. 1999 (RO 1997 2450), du 27 mai 1999 jusqu’au 31 déc. 2001 (RO 1999 2513), du 30 mai 2001 jusqu’au 31 déc. 2003 (RO 2001 2746), du 29 mai 2003 jusqu’au 31 déc. 2005 (RO 2003 2451), du 26 mai 2005 jusqu’au 31 déc. 2007 (RO 2005 2643), du 31 mai 2007 jusqu’au 31 déc. 2009 (RO 2007 3625), du 28 mai 2009 jusqu’au 31 déc. 2011 (RO 2009 3435), du 2 juin 2011 jusqu’au 31 déc. 2013 (RO 2013 197), du 6 juin 2013 jusqu’au 31 déc. 2015 (RO 2013 2105), du 25 juin 2015 jusqu’au 31 déc. 2017 (RO 2015 2643), du 1er déc. 2017 jusqu’au 31 déc. 2019 (RO 2017 7767), du 19 juil. 2019 jusqu’au 31 déc. 2021 (RO 2019 2625), du 26 nov. 2021 jusqu’au 31 déc. 2023 (RO 2021 817) et du 24 nov. 2023 jusqu’au 31 déc. 2024 (RO 2023 796).
+[^5]: Cet Ac. a été prorogé par les Résolutions du Conseil international du sucre du 1er déc. 1995 jusqu’au 31 déc. 1997 (RO 1996 1116), du 29 mai 1997 jusqu’au 31 déc. 1999 (RO 1997 2450), du 27 mai 1999 jusqu’au 31 déc. 2001 (RO 1999 2513), du 30 mai 2001 jusqu’au 31 déc. 2003 (RO 2001 2746), du 29 mai 2003 jusqu’au 31 déc. 2005 (RO 2003 2451), du 26 mai 2005 jusqu’au 31 déc. 2007 (RO 2005 2643), du 31 mai 2007 jusqu’au 31 déc. 2009 (RO 2007 3625), du 28 mai 2009 jusqu’au 31 déc. 2011 (RO 2009 3435), du 2 juin 2011 jusqu’au 31 déc. 2013 (RO 2013 197), du 6 juin 2013 jusqu’au 31 déc. 2015 (RO 2013 2105), du 25 juin 2015 jusqu’au 31 déc. 2017 (RO 2015 2643), du 1er déc. 2017 jusqu’au 31 déc. 2019 (RO 2017 7767), du 19 juil. 2019 jusqu’au 31 déc. 2021 (RO 2019 2625), du 26 nov. 2021 jusqu’au 31 déc. 2023 (RO 2021 817), du 24 nov. 2023 jusqu’au 31 déc. 2024 (RO 2023 796) et du 29 nov. 2024 jusqu’au 31 déc. 2026 (RO 2024 764).
 [^6]: [RO 1991 454]
