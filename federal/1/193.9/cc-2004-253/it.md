@@ -4,8 +4,8 @@ sr: "193.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/253"
 title: "Legge federale del 19 dicembre 2003 su misure di promozione civile della pace e di rafforzamento dei diritti dell'uomo"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2004-253-20230101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/253/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2004-253-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Legge federale<br>su misure di promozione civile della pace<br>e di rafforzamento dei diritti dell’uomo
 
-del 19 dicembre 2003 (Stato 1° gennaio 2023)
+del 19 dicembre 2003 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -32,26 +32,26 @@ decreta:
 Sono fatte salve le misure ai sensi:
 
 - a. della legge federale del 19 marzo 1976[^6] sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali;
-- b.[^7] della legge federale del 30 settembre 2016[^8] sulla cooperazione con gli Stati dell’Europa dell’Est;
-- c. della legge militare del 3 febbraio 1995[^9].
+- b.[^7] ...
+- c. della legge militare del 3 febbraio 1995[^8].
 
-<sup>3</sup> La presente legge disciplina inoltre lo statuto, il finanziamento, i compiti e l’organizzazione dell’istituzione nazionale per i diritti dell’uomo (INDU) della Svizzera.[^10]
+<sup>3</sup> La presente legge disciplina inoltre lo statuto, il finanziamento, i compiti e l’organizzazione dell’istituzione nazionale per i diritti dell’uomo (INDU) della Svizzera.[^9]
 
-# Sezione 2: Promozione civile della pace e rafforzamento dei diritti dell’uomo nell’ambito della politica estera[^11]
+# Sezione 2: Promozione civile della pace e rafforzamento dei diritti dell’uomo nell’ambito della politica estera[^10]
 
 ###### Art. 2 Scopi
 
-Con le misure di politica estera di cui all’articolo 3 la Confederazione intende:[^12]
+Con le misure di politica estera di cui all’articolo 3 la Confederazione intende:[^11]
 
 - a. contribuire a prevenire, mitigare o risolvere conflitti armati, in particolare mediante la promozione della fiducia reciproca, la mediazione e le attività di consolidamento della pace al termine delle ostilità, nonché mediante la promozione del diritto umanitario internazionale;
 - b. contribuire a rafforzare i diritti dell’uomo, promuovendo i diritti civili, politici, economici, sociali e culturali di persone o gruppi di persone;
 - c. promuovere i processi democratici.
 
-###### Art. 3 Misure di politica estera[^13]
+###### Art. 3 Misure di politica estera[^12]
 
 <sup>1</sup>
 
-Nell’ambito della politica estera la Confederazione può accordare aiuti finanziari e prendere altre misure, come:[^14]
+Nell’ambito della politica estera la Confederazione può accordare aiuti finanziari e prendere altre misure, come:[^13]
 
 - a. versare contributi unici o ricorrenti;
 - b. fornire prestazioni in natura;
@@ -63,23 +63,23 @@ Nell’ambito della politica estera la Confederazione può accordare aiuti finan
 
 <sup>3</sup> Le misure possono essere attuate nel quadro di azioni multilaterali o bilaterali oppure in maniera autonoma.
 
-###### Art. 4[^15] Finanziamento
+###### Art. 4[^14] Finanziamento
 
 I mezzi per finanziare le misure di cui all’articolo 3 sono stanziati sotto forma di crediti d’impegno pluriennali.
 
 ###### Art. 5 Valutazione
 
-Il Consiglio federale vigila sull’impiego efficace dei mezzi stanziati. Dispone valutazioni periodiche delle misure di cui all’articolo 3 e rende conto all’Assemblea federale per ogni periodo di credito.[^16]
+Il Consiglio federale vigila sull’impiego efficace dei mezzi stanziati. Dispone valutazioni periodiche delle misure di cui all’articolo 3 e rende conto all’Assemblea federale per ogni periodo di credito.[^15]
 
 ###### Art. 6 Competenza
 
-<sup>1</sup> Il Consiglio federale decide sulle misure da prendere in virtù dell’articolo 3.[^17]
+<sup>1</sup> Il Consiglio federale decide sulle misure da prendere in virtù dell’articolo 3.[^16]
 
 <sup>2</sup> Può delegare compiti esecutivi a persone giuridiche di diritto privato o pubblico e a persone fisiche.
 
 ###### Art. 7 Coordinamento
 
-<sup>1</sup> La Confederazione coordina le misure prese in virtù dell’articolo 3 con gli sforzi dei suoi partner e, se possibile, con misure analoghe di altri fornitori di prestazioni svizzeri o esteri.[^18]
+<sup>1</sup> La Confederazione coordina le misure prese in virtù dell’articolo 3 con gli sforzi dei suoi partner e, se possibile, con misure analoghe di altri fornitori di prestazioni svizzeri o esteri.[^17]
 
 <sup>2</sup> Il Consiglio federale provvede affinché le misure della Confederazione volte alla promozione civile della pace e al rafforzamento dei diritti dell’uomo corrispondano agli scopi di cui all’articolo 2.
 
@@ -87,19 +87,19 @@ Il Consiglio federale vigila sull’impiego efficace dei mezzi stanziati. Dispon
 
 Il Consiglio federale può concludere accordi internazionali:
 
-- a. sull’impiego dei fondi provenienti dai crediti d’impegno[^19];
+- a. sull’impiego dei fondi provenienti dai crediti d’impegno[^18];
 - b. sulla partecipazione a missioni civili di promozione della pace;
 - c. sull’invio di esperti.
 
-###### Art. 9[^20] Trattamento di dati
+###### Art. 9[^19] Trattamento di dati
 
-Gli articoli 18–20 della legge federale del 18 dicembre 2020[^21] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri si applicano per analogia al trattamento di dati inerenti alle misure prese in virtù dell’articolo 3.
+Gli articoli 18–20 della legge federale del 18 dicembre 2020[^20] sul trattamento di dati personali in seno al Dipartimento federale degli affari esteri si applicano per analogia al trattamento di dati inerenti alle misure prese in virtù dell’articolo 3.
 
-###### Art. 10[^22] Rapporto
+###### Art. 10[^21] Rapporto
 
 Il Consiglio federale riferisce annualmente alle competenti commissioni delle Camere federali sulle misure prese e sulle misure previste in virtù dell’articolo 3.
 
-# Sezione 3:[^23] Istituzione nazionale per i diritti dell’uomo
+# Sezione 3:[^22] Istituzione nazionale per i diritti dell’uomo
 
 ###### Art. 10a Forma e finanziamento
 
@@ -138,13 +138,13 @@ Al fine di promuovere e tutelare i diritti dell’uomo in Svizzera, l’INDU svo
 
 <sup>4</sup> L’assemblea dei membri nomina la direzione. Nell’operare la scelta presta attenzione a garantire una rappresentanza pluralistica delle forze sociali coinvolte nella tutela e nella promozione dei diritti dell’uomo nonché una rappresentanza equilibrata dei sessi e delle comunità linguistiche. La Confederazione e i Cantoni possono essere rappresentati nella direzione, senza diritto di voto.
 
-<sup>5</sup> Per quanto la presente legge non disponga altrimenti, le disposizioni pertinenti del Codice civile[^24], in particolare gli articoli 60–79, si applicano per analogia all’INDU.
+<sup>5</sup> Per quanto la presente legge non disponga altrimenti, le disposizioni pertinenti del Codice civile[^23], in particolare gli articoli 60–79, si applicano per analogia all’INDU.
 
-# Sezione 4: Disposizioni finali[^25]
+# Sezione 4: Disposizioni finali[^24]
 
 ###### Art. 11 Diritto previgente: abrogazione
 
-La legge federale del 15 dicembre 2000[^26] sulla partecipazione e la concessione di aiuti finanziari della Confederazione al Centro Henry Dunant per il Dialogo umanitario è abrogata.
+La legge federale del 15 dicembre 2000[^25] sulla partecipazione e la concessione di aiuti finanziari della Confederazione al Centro Henry Dunant per il Dialogo umanitario è abrogata.
 
 ###### Art. 12 Referendum ed entrata in vigore
 
@@ -152,7 +152,7 @@ La legge federale del 15 dicembre 2000[^26] sulla partecipazione e la concession
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2004[^27]
+Data dell’entrata in vigore: 1° maggio 2004[^26]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
@@ -161,23 +161,22 @@ Data dell’entrata in vigore: 1° maggio 2004[^27]
 [^5]: Abrogato dal n. I della LF del 1° ott. 2021, con effetto dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
 [^6]: RS 974.0
 [^7]: Nuovo testo giusta l’art. 19 n. 1 della LF del 30 set. 2016 sulla cooperazione con gli Stati dell’Europa dell’Est, in vigore dal 1° giu. 2017 al 31 dic. 2024 (RU 2017 3219; FF 2016 2005).
-[^8]: RS 974.1
-[^9]: RS 510.10
+[^8]: RS 510.10
+[^9]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
 [^10]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^11]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
+[^11]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
 [^12]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
 [^13]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^14]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^15]: Nuovo testo giusta il n. II della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^16]: Nuovo testo giusta del per. il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
+[^14]: Nuovo testo giusta il n. II della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
+[^15]: Nuovo testo giusta del per. il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
+[^16]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
 [^17]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^18]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^19]: Nuova espr. giusta l’all. n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
-[^20]: Nuovo testo giusta il n. III della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^21]: RS 235.2
-[^22]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^23]: Introdotta dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^24]: RS 210
-[^25]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
-[^26]: [RU 2002 1896]
-[^27]: DCF del 13 apr. 2004.
+[^18]: Nuova espr. giusta l’all. n. 1 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 662; FF 2020 333).
+[^19]: Nuovo testo giusta il n. III della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
+[^20]: RS 235.2
+[^21]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
+[^22]: Introdotta dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
+[^23]: RS 210
+[^24]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° gen. 2023 (RU 2022 317; FF 2020 479).
+[^25]: [RU 2002 1896]
+[^26]: DCF del 13 apr. 2004.
