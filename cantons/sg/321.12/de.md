@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "321.12"
 title: "Verordnung über die Rechtsstellung der Patientinnen und Patienten"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/321.12/versions/2336/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/321.12/versions/3703/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17296"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Rechtsstellung der Patientinnen und Patienten
 
 (PatV)
 
-vom 13.12.2016 (Stand 01.06.2017)
+vom 13.12.2016 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -31,8 +31,8 @@ als Verordnung:[^2]
 
 <sup>1</sup> Dieser Erlass regelt die Rechtsstellung der Patientinnen und Patienten in Einrichtungen:
 
-- a) der Spitalverbunde;
-- b) der Psychiatrieverbunde;
+- a)\* des Spitalverbundes;
+- b)\* des Psychiatrieverbundes;
 - c) von privaten Spitälern im Rahmen der Erfüllung von Leistungsaufträgen nach Art. 10 ff. des Gesetzes über die Spitalplanung und -finanzierung vom 31. Januar 2012[^3].
 
 ###### Art. 2 Vorbehaltenes Recht
@@ -219,9 +219,9 @@ als Verordnung:[^2]
 
 ###### Art. 26 b) Rekurs
 
-<sup>1</sup> Verfügungen der Geschäftsleitung eines Spitalverbundes oder eines Psychiatrieverbundes können beim Verwaltungsrat der Einrichtung mit Rekurs angefochten werden.
+<sup>1</sup> Verfügungen der Geschäftsleitung des Spitalverbundes oder des Psychiatrieverbundes können beim Verwaltungsrat der Einrichtung mit Rekurs angefochten werden.\*
 
-<sup>2</sup> Verfügungen der Geschäftsleitung privater Einrichtungen und Entscheide des Verwaltungsrates der Spitalverbunde oder der Psychiatrieverbunde können mit Rekurs beim Gesundheitsdepartement angefochten werden.
+<sup>2</sup> Verfügungen der Geschäftsleitung privater Einrichtungen und Entscheide des Verwaltungsrates des Spitalverbundes oder des Psychiatrieverbundes können mit Rekurs beim Gesundheitsdepartement angefochten werden.\*
 
 <sup>3</sup> Das Verfahren richtet sich im Übrigen nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^18].
 
@@ -236,12 +236,20 @@ nGS 2017-017
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2017-017 | 13.12.2016 | 01.06.2017 |
+| Art. 1, Abs. 1, a) | geändert | 2024-044 | 19.11.2024 | 01.01.2025 |
+| Art. 1, Abs. 1, b) | geändert | 2024-044 | 19.11.2024 | 01.01.2025 |
+| Art. 26, Abs. 1 | geändert | 2024-044 | 19.11.2024 | 01.01.2025 |
+| Art. 26, Abs. 2 | geändert | 2024-044 | 19.11.2024 | 01.01.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 13.12.2016 | 01.06.2017 | Erlass | Grunderlass | 2017-017 |
+| 19.11.2024 | 01.01.2025 | Art. 1, Abs. 1, a) | geändert | 2024-044 |
+| 19.11.2024 | 01.01.2025 | Art. 1, Abs. 1, b) | geändert | 2024-044 |
+| 19.11.2024 | 01.01.2025 | Art. 26, Abs. 1 | geändert | 2024-044 |
+| 19.11.2024 | 01.01.2025 | Art. 26, Abs. 2 | geändert | 2024-044 |
 
 [^1]: sGS 311.1.
 [^2]: Abgekürzt PatV. In Vollzug ab 1. Juni 2017.
