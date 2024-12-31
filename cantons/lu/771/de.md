@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "771"
 title: "Wassernutzungs- und Wasserversorgungsverordnung"
 lang: "de"
-version: "2013-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/771/versions/2493/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/771/versions/4317/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11263"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wassernutzungs- und Wasserversorgungsverordnung
 
 (WNVV)
 
-vom 10.06.2003 (Stand 01.07.2013)
+vom 10.06.2003 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -147,7 +147,7 @@ beschliesst:
 
 <sup>2</sup> Die übrigen Wasserkraftwerke entrichten einen Wasserzins von 50 bis 100 Prozent
 
-des bundesrechtlichen Höchstansatzes von 80 Franken pro Kilowatt Bruttoleistung. Innerhalb dieses Rahmens bemisst sich der Wasserzins nach dem Nutzungsumfang, der Nutzungsart und dem Verwendungszweck.
+des bundesrechtlichen Höchstansatzes pro Kilowatt Bruttoleistung. Innerhalb dieses Rahmens bemisst sich der Wasserzins nach dem Nutzungsumfang, der Nutzungsart und dem Verwendungszweck. \*
 
 ###### § 13 \* Verwaltungsgebühr
 
@@ -204,6 +204,7 @@ G 2003 231
 | § 11 Abs. 3 | 21.05.2013 | 01.07.2013 | geändert | G 2013 264 |
 | § 11 Abs. 4 | 21.05.2013 | 01.07.2013 | geändert | G 2013 264 |
 | § 11 Abs. 5 | 21.05.2013 | 01.07.2013 | aufgehoben | G 2013 264 |
+| § 12 Abs. 2 | 10.12.2024 | 01.01.2025 | geändert | G 2024-096 |
 | § 13 | 21.05.2013 | 01.07.2013 | geändert | G 2013 264 |
 | § 17 Abs. 2 | 23.03.2004 | 01.04.2004 | geändert | G 2004 231 |
 
@@ -218,6 +219,7 @@ G 2003 231
 | 21.05.2013 | 01.07.2013 | § 11 Abs. 4 | geändert | G 2013 264 |
 | 21.05.2013 | 01.07.2013 | § 11 Abs. 5 | aufgehoben | G 2013 264 |
 | 21.05.2013 | 01.07.2013 | § 13 | geändert | G 2013 264 |
+| 10.12.2024 | 01.01.2025 | § 12 Abs. 2 | geändert | G 2024-096 |
 
 [^1]: SRL Nr. 770
 [^2]: SRL Nr. 770. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
