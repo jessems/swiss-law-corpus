@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/5425/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/5501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis der solothurnischen Gemeinden
 
-Vom 28.10.1997 (Stand 01.01.2024)
+Vom 28.10.1997 (Stand 01.01.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -49,6 +49,7 @@ beschliesst:
   -  Beinwil
   -  Nunningen
   -  Himmelried
+  -  Bärschwil
 - e) Bezirk Gösgen
   -  Stüsslingen
   -  …
@@ -73,6 +74,7 @@ beschliesst:
 - i)\* Bezirk Olten
   -  Rickenbach
   -  Fulenbach
+  -  Däniken
 
 # 2. Einwohnergemeinden
 
@@ -160,7 +162,7 @@ beschliesst:
   -  Wolfwil
 - g) Bezirk Olten
   -  Boningen
-  -  Däniken
+  -  …
   -  Dulliken
   -  Eppenberg-Wöschnau
   -  …
@@ -200,7 +202,7 @@ beschliesst:
   -  …
   -  Witterswil
 - k) Bezirk Thierstein
-  -  Bärschwil
+  -  …
   -  …
   -  Breitenbach
   -  Büsserach
@@ -301,7 +303,7 @@ beschliesst:
   -  Wolfwil
 - g) Bezirk Olten
   -  Boningen
-  -  Däniken
+  -  …
   -  Dulliken
   -  Eppenberg-Wöschnau
   -  …
@@ -341,7 +343,7 @@ beschliesst:
   -  …
   -  Witterswil
 - k) Bezirk Thierstein
-  -  Bärschwil
+  -  …
   -  …
   -  Breitenbach
   -  Büsserach
@@ -716,6 +718,12 @@ GS 94, 269
 | 13.09.2023 | 01.01.2024 | § 5 Abs. 1, a), 1. | geändert | GS 2023, 39 |
 | 13.09.2023 | 01.01.2024 | § 6 Abs. 1, b), 3. | geändert | GS 2023, 39 |
 | 13.09.2023 | 01.01.2024 | § 6 Abs. 1, b), 4. | geändert | GS 2023, 39 |
+| 11.09.2024 | 01.01.2025 | § 1 Abs. 1, d), 5. | eingefügt | GS 2024, 29 |
+| 11.09.2024 | 01.01.2025 | § 1 Abs. 1, i), 3. | eingefügt | GS 2024, 29 |
+| 11.09.2024 | 01.01.2025 | § 2 Abs. 1, g), 2. | aufgehoben | GS 2024, 29 |
+| 11.09.2024 | 01.01.2025 | § 2 Abs. 1, k), 1. | aufgehoben | GS 2024, 29 |
+| 11.09.2024 | 01.01.2025 | § 3 Abs. 1, g), 2. | aufgehoben | GS 2024, 29 |
+| 11.09.2024 | 01.01.2025 | § 3 Abs. 1, k), 1. | aufgehoben | GS 2024, 29 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -736,6 +744,7 @@ GS 94, 269
 | § 1 Abs. 1, d), 2. | 29.01.2003 | 01.01.2003 | eingefügt | - |
 | § 1 Abs. 1, d), 3. | 03.09.2019 | 01.01.2020 | eingefügt | GS 2019, 28 |
 | § 1 Abs. 1, d), 4. | 16.12.2020 | 01.01.2021 | eingefügt | GS 2020, 97 |
+| § 1 Abs. 1, d), 5. | 11.09.2024 | 01.01.2025 | eingefügt | GS 2024, 29 |
 | § 1 Abs. 1, e), 1. | 11.11.1998 | 01.01.1998 | eingefügt | - |
 | § 1 Abs. 1, e), 2. | 24.09.2002 | 01.01.2002 | eingefügt | - |
 | § 1 Abs. 1, e), 2. | 01.07.2020 | 01.01.2021 | aufgehoben | GS 2020, 40 |
@@ -762,6 +771,7 @@ GS 94, 269
 | § 1 Abs. 1, i) | 24.06.2009 | 01.01.2010 | eingefügt | - |
 | § 1 Abs. 1, i), 1. | 24.06.2009 | 01.01.2010 | eingefügt | - |
 | § 1 Abs. 1, i), 2. | 04.09.2012 | 01.01.2013 | eingefügt | GS 2012, 60 |
+| § 1 Abs. 1, i), 3. | 11.09.2024 | 01.01.2025 | eingefügt | GS 2024, 29 |
 | § 2 Abs. 1, b), 3. | 08.05.2001 | 01.01.2001 | aufgehoben | - |
 | § 2 Abs. 1, b), 7. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
 | § 2 Abs. 1, b), 10. | 08.12.2010 | 01.01.2011 | aufgehoben | - |
@@ -793,6 +803,7 @@ GS 94, 269
 | § 2 Abs. 1, e), 6. | 11.11.1998 | 01.01.1998 | aufgehoben | - |
 | § 2 Abs. 1, e), 8. | 16.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 88 |
 | § 2 Abs. 1, f), 6. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
+| § 2 Abs. 1, g), 2. | 11.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 29 |
 | § 2 Abs. 1, g), 5. | 04.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 60 |
 | § 2 Abs. 1, g), 11. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
 | § 2 Abs. 1, g), 15. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
@@ -807,6 +818,7 @@ GS 94, 269
 | § 2 Abs. 1, i), 7. | 06.05.2003 | 01.01.2003 | aufgehoben | - |
 | § 2 Abs. 1, i), 8. | 11.05.2005 | 01.01.2005 | aufgehoben | - |
 | § 2 Abs. 1, i), 10. | 26.03.2002 | 01.01.2001 | aufgehoben | - |
+| § 2 Abs. 1, k), 1. | 11.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 29 |
 | § 2 Abs. 1, k), 2. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
 | § 2 Abs. 1, k), 8. | 16.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 97 |
 | § 2 Abs. 1, k), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
@@ -828,6 +840,7 @@ GS 94, 269
 | § 3 Abs. 1, e), 4. | 24.09.2002 | 01.01.2002 | aufgehoben | - |
 | § 3 Abs. 1, e), 6. | 11.11.1998 | 01.01.1998 | aufgehoben | - |
 | § 3 Abs. 1, f), 6. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
+| § 3 Abs. 1, g), 2. | 11.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 29 |
 | § 3 Abs. 1, g), 5. | 04.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 60 |
 | § 3 Abs. 1, g), 11. | 24.06.2009 | 01.01.2010 | aufgehoben | - |
 | § 3 Abs. 1, g), 15. | 10.05.2023 | 01.09.2023 | geändert | GS 2023, 14 |
@@ -841,6 +854,7 @@ GS 94, 269
 | § 3 Abs. 1, i), 7. | 06.05.2003 | 01.01.2003 | aufgehoben | - |
 | § 3 Abs. 1, i), 8. | 11.05.2005 | 01.01.2005 | aufgehoben | - |
 | § 3 Abs. 1, i), 10. | 26.03.2002 | 01.01.2001 | aufgehoben | - |
+| § 3 Abs. 1, k), 1. | 11.09.2024 | 01.01.2025 | aufgehoben | GS 2024, 29 |
 | § 3 Abs. 1, k), 2. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
 | § 3 Abs. 1, k), 8. | 16.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 97 |
 | § 3 Abs. 1, k), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
