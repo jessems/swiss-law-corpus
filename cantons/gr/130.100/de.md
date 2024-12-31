@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/242112/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 130.100
 
 Bürgerrechtsgesetz des Kantons Graubünden (KBüG)
-Vom 13. Juni 2017 (Stand 1. Juli 2018)
+Vom 13. Juni 2017 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -311,9 +311,9 @@ Rechtsschutz
 1
 Ablehnende Entscheide sind zu begründen.
 2
-Entscheide der Bürgergemeinde können mit Beschwerde an das Verwaltungsgericht weitergezogen werden.
+Entscheide der Bürgergemeinde können mit Beschwerde an das Obergericht weitergezogen werden. *
 3
-Entscheide des zuständigen kantonalen Amtes oder Departements können mit Verwaltungsbeschwerde weitergezogen werden. Regierungsentscheide können mit Beschwerde beim Verwaltungsgericht angefochten werden.
+Entscheide des zuständigen kantonalen Amtes oder Departements können mit Verwaltungsbeschwerde weitergezogen werden. Regierungsentscheide können mit Beschwerde beim Obergericht angefochten werden. *
 
 5. Schlussbestimmungen
 Art. 27
@@ -341,24 +341,34 @@ Rechts zu beurteilen.
 Beschluss
 13.06.2017
 17.10.2017
+14.06.2022
+14.06.2022
 
 8
 
 Inkrafttreten
 01.01.2018
 01.07.2018
+01.01.2025
+01.01.2025
 
 Element
 Erlass
 Art. 3 Abs. 3
+Art. 26 Abs. 2
+Art. 26 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 
 AGS Fundstelle
 2017-045
 2018-002
+2023-008
+2023-008
 
 130.100
 
@@ -366,21 +376,31 @@ AGS Fundstelle
 Element
 Erlass
 Art. 3 Abs. 3
+Art. 26 Abs. 2
+Art. 26 Abs. 3
 
 Beschluss
 13.06.2017
 17.10.2017
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.01.2018
 01.07.2018
+01.01.2025
+01.01.2025
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 
 AGS Fundstelle
 2017-045
 2018-002
+2023-008
+2023-008
 
 9

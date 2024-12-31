@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "130.100"
 title: "Bürgerrechtsgesetz des Kantons Graubünden"
 lang: "rm"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/242112/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249159/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9553"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha dal dretg da burgais dal chantun Grischun
 (LDBchant)
-dals 13-06-2017 (versiun dals 01-07-2018)
+dals 13-06-2017 (versiun dals 01-01-2025)
 
 Il cussegl grond dal chantun Grischun1),
 
@@ -375,12 +375,12 @@ Protecziun giuridica
 1
 Decisiuns negativas ston vegnir motivadas.
 2
-Cunter decisiuns da la vischnanca burgaisa poi vegnir fatg recurs tar la dretgira
-administrativa.
+Cunter decisiuns da la vischnanca burgaisa poi vegnir fatg recurs tar la Dretgira
+superiura. *
 3
 Cunter decisiuns da l'uffizi u dal departament chantunal cumpetent poi vegnir fatg
-recurs administrativ. Cunter decisiuns da la regenza poi vegnir fatg recurs tar la
-dretgira administrativa.
+recurs administrativ. Cunter decisiuns da la Regenza poi vegnir fatg recurs tar la
+Dretgira superiura. *
 
 5. Disposiziuns finalas
 Art. 27
@@ -410,24 +410,34 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 13-06-2017
 17-10-2017
+14-06-2022
+14-06-2022
 
 8
 
 Entrada en vigur
 01-01-2018
 01-07-2018
+01-01-2025
+01-01-2025
 
 Element
 relasch
 Art. 3 al. 3
+Art. 26 al. 2
+Art. 26 al. 3
 
 Modificaziun
 emprima versiun
+midada
+midada
 midada
 
 Publicaziun en la CUL
 2017-045
 2018-002
+2023-008
+2023-008
 
 130.100
 
@@ -435,21 +445,31 @@ Tabella da las modificaziuns - tenor element
 Element
 relasch
 Art. 3 al. 3
+Art. 26 al. 2
+Art. 26 al. 3
 
 Conclus
 13-06-2017
 17-10-2017
+14-06-2022
+14-06-2022
 
 Entrada en vigur
 01-01-2018
 01-07-2018
+01-01-2025
+01-01-2025
 
 Modificaziun
 emprima versiun
+midada
+midada
 midada
 
 Publicaziun en la CUL
 2017-045
 2018-002
+2023-008
+2023-008
 
 9
