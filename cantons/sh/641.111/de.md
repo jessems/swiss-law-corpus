@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.111"
 title: "Verordnung über die direkten Steuern"
 lang: "de"
-version: "2024-11-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.111/versions/1965/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.111/versions/1966/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14267"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die direkten Steuern
 
-Vom 26.01.2001 (Stand 01.11.2024)
+Vom 26.01.2001 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -164,11 +164,7 @@ beschliesst:
 
 <sup>1</sup> Übernimmt der Arbeitgeber die vollumfängliche Beitragsleistung für die Vorsorge des Arbeitnehmers, so kann dieser seine übrigen Versicherungsbeiträge nur gemäss Art. 35 Abs. 1 lit. g ohne Erhöhung geltend machen.
 
-###### § 27 \* …
-
-###### § 28 \* Art. 35 Abs. 1 lit. l StG
-
-<sup>1</sup> Nicht als Zuwendungen gelten Mitgliederbeiträge und mitgliederbeitragsähnliche Leistungen.
+###### § 27–28 \* …
 
 ###### § 28a \* Art. 35 Abs. 1 lit. p StG
 
@@ -192,7 +188,7 @@ beschliesst:
 
 <sup>2</sup> Nur an ausländischen Börsen gehandelte Titel werden zum letzten Tageskurs der Steuerperiode bewertet unter Berücksichtigung der Umrechnungskurse, wie sie in der in Abs. 1 erwähnten Liste festgelegt sind.
 
-<sup>3</sup> Die Bewertung der nicht kotierten Wertpapiere erfolgt auf Grund der Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für die Vermögenssteuer; sie wird durch die kantonale Steuerverwaltung vorgenommen. \*
+<sup>3</sup> … \*
 
 ###### § 32–33 \* …
 
@@ -469,6 +465,8 @@ beschliesst:
 ###### § 80a \*
 
 <sup>1</sup> Die zuständigen Verwaltungsbehörden des Kantons und der Gemeinden melden der Kantonalen Steuerverwaltung jährlich, wem und in welcher Höhe Beiträge ausgerichtet wurden für Massnahmen, die der effizienten Energienutzung, der Nutzung erneuerbarer Energien und der Nutzung von Umgebungs-, Erd- und Abwärme dienen.
+
+<sup>2</sup> Das Sozialversicherungsamt meldet der Kantonalen Steuerverwaltung, wem und in welcher Höhe eine Verbilligung der Prämien der sozialen Krankenversicherung gewährt wurde. \*
 
 ###### § 80b \*
 
@@ -841,6 +839,9 @@ Abl. 2001, S. 211
 | 09.01.2024 | 01.01.2024 | § 72 Abs. 1 | geändert | Abl. 12.01.2024, S. 13 |
 | 09.01.2024 | 01.01.2024 | § 72 Abs. 2 | aufgehoben | Abl. 12.01.2024, S. 13 |
 | 09.01.2024 | 01.01.2024 | § 73 | aufgehoben | Abl. 12.01.2024, S. 13 |
+| 12.03.2024 | 01.01.2025 | § 28 | aufgehoben | Abl. 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | § 31 Abs. 3 | aufgehoben | Abl. 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | § 80a Abs. 2 | eingefügt | Abl. 15.03.2024, S. 11 |
 | 12.03.2024 | 01.01.2024 | § 81a | eingefügt | Abl. 15.03.2024, S. 11 |
 | 12.03.2024 | 01.01.2024 | § 81b | eingefügt | Abl. 15.03.2024, S. 11 |
 | 12.03.2024 | 01.01.2024 | § 81c | eingefügt | Abl. 15.03.2024, S. 11 |
@@ -866,8 +867,10 @@ Abl. 2001, S. 211
 | § 24 | 13.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1711 |
 | § 27 | 13.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1711 |
 | § 28 | 03.04.2012 | 01.04.2012 | totalrevidiert | Abl. 2012, S. 501 |
+| § 28 | 12.03.2024 | 01.01.2025 | aufgehoben | Abl. 15.03.2024, S. 11 |
 | § 28a | 02.02.2016 | 01.01.2016 | eingefügt | Abl. 2016, S. 211 |
 | § 31 Abs. 3 | 16.12.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1831 |
+| § 31 Abs. 3 | 12.03.2024 | 01.01.2025 | aufgehoben | Abl. 15.03.2024, S. 11 |
 | § 32 | 13.12.2005 | 01.01.2006 | aufgehoben | Abl. 2005, S. 1711 |
 | § 33 | 17.02.2009 | 01.01.2009 | aufgehoben | Abl. 2009, S. 288 |
 | § 40 | 16.12.2003 | 01.01.2004 | aufgehoben | Abl. 2003, S. 1831 |
@@ -905,6 +908,7 @@ Abl. 2001, S. 211
 | § 75a | 15.12.2020 | 01.01.2021 | aufgehoben | Abl. 2020, S. 2243 |
 | § 80 | 08.01.2008 | 01.01.2008 | totalrevidiert | Abl. 2008, S. 35 |
 | § 80a | 13.12.2016 | 01.01.2017 | eingefügt | Abl. 2016, S. 2025 |
+| § 80a Abs. 2 | 12.03.2024 | 01.01.2025 | eingefügt | Abl. 15.03.2024, S. 11 |
 | § 80b | 13.12.2016 | 01.01.2017 | eingefügt | Abl. 2016, S. 2025 |
 | § 81a | 12.03.2024 | 01.01.2024 | eingefügt | Abl. 15.03.2024, S. 11 |
 | § 81b | 12.03.2024 | 01.01.2024 | eingefügt | Abl. 15.03.2024, S. 11 |
