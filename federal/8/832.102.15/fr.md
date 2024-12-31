@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI)"
 short: "ORe-DFI"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-676-20210101-fr-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-676-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les réserves dans l’assurance-maladie sociale
 
 (ORe-DFI)
 
-du 18 octobre 2011 (État le 1<sup>er</sup> janvier 2021)
+du 18 octobre 2011 (État le 1<sup>er</sup> janvier 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -54,11 +54,19 @@ S’il n’existe pas d’actifs comparables, la valeur proche du marché peut �
 
 <sup>1</sup> Le risque actuariel est quantifié sur une année normale.
 
-<sup>2</sup> Il est calculé séparément pour l’assurance obligatoire des soins, l’assurance d’indemnités journalières (individuelle et collective) et pour la réassurance selon l’art. 28 de la loi fédérale du 26 septembre 2014 sur l’assurance-maladie sociale (LSAMal)[^4] [^5].
+<sup>2</sup>
 
-<sup>3</sup> La répartition du résultat actuariel possible est estimée sur la base d’une loi de Gauss. Sa moyenne correspond au résultat prévu par l’assureur au début de l’année. La variance est calculée pour chaque branche d’assurance mentionnée à l’al. 2, en tenant compte du risque de fluctuations aléatoires dans les prestations ainsi que d’une évolution inattendue des prestations et de la compensation des risques.
+Il est calculé séparément pour:
 
-<sup>4</sup> Si l’assureur a fait réassurer des prestations selon l’art. 28 LSAMal[^6], la diminution du risque qui en résulte sera prise en compte.
+- a. l’assurance obligatoire des soins pour la Suisse;
+- b. l’assurance obligatoire des soins pour l’Union européenne, l’Islande, la Norvège et le Royaume-Uni;
+- c. l’assurance individuelle d’indemnités journalières;
+- d. l’assurance collective d’indemnités journalières;
+- e. la réassurance selon l’art. 28 de la loi fédérale du 26 septembre 2014 sur la surveillance de l’assurance-maladie sociale (LSAMal)[^4].[^5]
+
+<sup>3</sup> La répartition du résultat actuariel possible est estimée sur la base d’une loi de Gauss. Sa moyenne correspond au résultat prévu par l’assureur au début de l’année; ce résultat est plausibilisé au moyen d’une méthode comparative. La variance est calculée pour chaque branche d’assurance mentionnée à l’al. 2, en tenant compte du risque de fluctuations aléatoires dans les prestations ainsi que d’une évolution inattendue des prestations et de la compensation des risques.[^6]
+
+<sup>4</sup> Si l’assureur a fait réassurer des prestations selon l’art. 28 LSAMal[^7], la diminution du risque qui en résulte sera prise en compte.
 
 ###### Art. 4 Risque de marché
 
@@ -86,7 +94,7 @@ Le risque de crédit comprend les risques de solvabilité et de défaillance que
 
 <sup>3</sup> La répartition des réserves possibles à la fin de l’année se détermine sur la base des réserves disponibles au début de l’année, compte tenu de la répartition du risque agrégé selon les al. 1 et 2, et déduction faite d’un montant couvrant le risque de crédit.
 
-###### Art. 8[^7] Formulaire électronique
+###### Art. 8[^8] Formulaire électronique
 
 Les détails du modèle utilisé pour le calcul du niveau minimal des réserves sont décrits dans un formulaire électronique. Le formulaire est prévu en annexe.
 
@@ -110,13 +118,14 @@ Annexe
 
 (art. 8)
 
-# Formulaire électronique pour le calcul du niveau minimal des réserves<sup>[^8]</sup>
+# Formulaire électronique pour le calcul du niveau minimal des réserves<sup>[^9]</sup>
 
 [^1]: RS 832.121
 [^2]: Nouvelle teneur selon l’art. 3 de l’O du DFI du 25 nov. 2015 sur les régions de primes, en vigueur depuis le 1er janv. 2016 (RO 2015 5099).
 [^3]: Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
 [^4]: RS 832.12
-[^5]: Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^6]: Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^7]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6257).
-[^8]: Conformément à l’art. 5, al. 1, let. c, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le formulaire électronique n’est pas publié dans le RO. Il peut être consulté sous www.ofsp.admin.ch > Assurances > Assurance-maladie > Assureurs et surveillance > Présentation des rapports > Test de solvabilité LAMal. La version en vigueur est celle du 6 novembre 2020.
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFI du 17 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 593).
+[^6]: Nouvelle teneur selon le ch. I de l’O du DFI du 17 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 593).
+[^7]: Le renvoi a été adapté au 1er janv. 2016 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 5 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6257).
+[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/593 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
