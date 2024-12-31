@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SO"
 number: "131.732"
-title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2024"
+title: "Steuerungsgrössen im Finanz- und Lastenausgleich der Einwohnergemeinden für das Jahr 2025"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246016/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16485"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 131.732
 Steuerungsgrössen im Finanz- und
 Lastenausgleich der
-Einwohnergemeinden für das Jahr 2024*
-Vom 1. September 2015 (Stand 1. Januar 2024)
+Einwohnergemeinden für das Jahr 2025*
+Vom 1. September 2015 (Stand 1. Januar 2025)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 32 und die §§ 10, 11, 13, 14, 15, 16 und 34 des Gesetzes über
@@ -28,7 +28,7 @@ beschliesst:
 § 1
 Disparitätenausgleich
 1
-Die Abschöpfungsquote im Disparitätenausgleich (DAQ) beträgt 37 Prozent.*
+Die Abschöpfungsquote im Disparitätenausgleich (DAQ) beträgt 36 Prozent.*
 § 2
 Mindestausstattung
 1
@@ -78,10 +78,10 @@ Zentrumslastenabgeltung
 1
 Die Prozentanteile der einzelnen Städte betragen:
 a)*
-für Solothurn: 48.48 Prozent;
-b)* für Grenchen: 6.93 Prozent;
+für Solothurn: 49.01 Prozent;
+b)* für Grenchen: 8.97 Prozent;
 c)*
-für Olten: 44.59 Prozent.
+für Olten: 42.02 Prozent.
 § 5bis* Arbeitsmarktlicher Lastenausgleich
 1
 Die minimale Abweichung vom Medianwert (mAM) für die Vollzeitäquivalente an Arbeitsplätzen aus bestimmten Wirtschaftszweigen des zweiten
@@ -410,20 +410,40 @@ Beschluss
 13.09.2023
 13.09.2023
 13.09.2023
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
+03.09.2024
 
 Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 § 5 Abs. 1, b)
 § 5 Abs. 1, c)
 Titel 3.
 § 8 Abs. 1
+Erlasstitel
+§ 1 Abs. 1
+§ 5 Abs. 1, a)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -434,6 +454,11 @@ GS 2023, 40
 GS 2023, 40
 GS 2023, 40
 GS 2023, 40
+GS 2024, 25
+GS 2024, 25
+GS 2024, 25
+GS 2024, 25
+GS 2024, 25
 
 5
 
@@ -448,6 +473,8 @@ Erlasstitel
 Erlasstitel
 Erlasstitel
 Erlasstitel
+Erlasstitel
+§ 1 Abs. 1
 § 1 Abs. 1
 § 2 Abs. 1
 § 2 Abs. 1
@@ -463,6 +490,7 @@ Erlasstitel
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
 § 5 Abs. 1, a)
+§ 5 Abs. 1, a)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
@@ -470,6 +498,8 @@ Erlasstitel
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
 § 5 Abs. 1, b)
+§ 5 Abs. 1, b)
+§ 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
 § 5 Abs. 1, c)
@@ -484,11 +514,6 @@ Erlasstitel
 § 6 Abs. 1, c)
 § 6 Abs. 1, d)
 § 6 Abs. 1, e)
-§ 6 Abs. 1, f)
-§ 6 Abs. 1, f)
-§ 6 Abs. 1, g)
-§ 6 Abs. 1, g)
-Titel 2.
 
 6
 
@@ -501,7 +526,9 @@ Beschluss
 31.08.2021
 07.09.2022
 13.09.2023
+03.09.2024
 03.09.2019
+03.09.2024
 30.08.2016
 03.09.2019
 30.08.2016
@@ -516,6 +543,7 @@ Beschluss
 31.08.2021
 07.09.2022
 13.09.2023
+03.09.2024
 05.09.2017
 04.09.2018
 03.09.2019
@@ -523,6 +551,7 @@ Beschluss
 31.08.2021
 07.09.2022
 13.09.2023
+03.09.2024
 30.08.2016
 05.09.2017
 04.09.2018
@@ -531,17 +560,13 @@ Beschluss
 31.08.2021
 07.09.2022
 13.09.2023
+03.09.2024
 08.09.2020
 31.08.2021
 31.08.2021
 31.08.2021
 31.08.2021
 08.09.2020
-08.09.2020
-31.08.2021
-08.09.2020
-31.08.2021
-03.09.2019
 
 Inkrafttreten
 01.01.2017
@@ -552,7 +577,9 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2020
+01.01.2025
 01.01.2017
 01.01.2020
 01.01.2017
@@ -567,6 +594,7 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2018
 01.01.2019
 01.01.2020
@@ -574,6 +602,7 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2017
 01.01.2018
 01.01.2019
@@ -582,17 +611,13 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2021
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2021
-01.01.2021
-01.01.2022
-01.01.2021
-01.01.2022
-01.01.2020
 
 Änderung
 geändert
@@ -633,7 +658,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -641,9 +665,10 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
 geändert
-aufgehoben
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2016, 28
@@ -654,7 +679,9 @@ GS 2020, 51
 GS 2021, 40
 GS 2022, 37
 GS 2023, 40
+GS 2024, 25
 GS 2019, 29
+GS 2024, 25
 GS 2016, 28
 GS 2019, 29
 GS 2016, 28
@@ -669,6 +696,7 @@ GS 2020, 51
 GS 2021, 40
 GS 2022, 37
 GS 2023, 40
+GS 2024, 25
 GS 2017, 42
 GS 2018, 19
 GS 2019, 29
@@ -676,6 +704,7 @@ GS 2020, 51
 GS 2021, 40
 GS 2022, 37
 GS 2023, 40
+GS 2024, 25
 GS 2016, 28
 GS 2017, 42
 GS 2018, 19
@@ -684,44 +713,65 @@ GS 2020, 51
 GS 2021, 40
 GS 2022, 37
 GS 2023, 40
+GS 2024, 25
 GS 2020, 51
 GS 2021, 40
 GS 2021, 40
 GS 2021, 40
 GS 2021, 40
 GS 2020, 51
-GS 2020, 51
-GS 2021, 40
-GS 2020, 51
-GS 2021, 40
-GS 2019, 29
 
 131.732
 Element
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, g)
+§ 6 Abs. 1, g)
+Titel 2.
 §7
 Titel 3.
 Titel 3.
 § 8 Abs. 1
 
 Beschluss
+08.09.2020
+31.08.2021
+08.09.2020
+31.08.2021
+03.09.2019
 03.09.2019
 03.09.2019
 13.09.2023
 13.09.2023
 
 Inkrafttreten
+01.01.2021
+01.01.2022
+01.01.2021
+01.01.2022
+01.01.2020
 01.01.2020
 01.01.2020
 01.01.2024
 01.01.2024
 
 Änderung
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
 geändert
 
 GS Fundstelle
+GS 2020, 51
+GS 2021, 40
+GS 2020, 51
+GS 2021, 40
+GS 2019, 29
 GS 2019, 29
 GS 2019, 29
 GS 2023, 40
