@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "146.1"
 title: "Gesetz über den Datenschutz"
 lang: "de"
-version: "2019-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/146.1/versions/1262/show_as_json"
+version: "2025-01-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/146.1/versions/1547/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Datenschutz
 
 (Datenschutzgesetz)
 
-vom 18.06.2001 (Stand 01.06.2019)
+vom 18.06.2001 (Stand 01.01.2025)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -33,35 +33,37 @@ beschliesst:
 
 <sup>1</sup> Öffentliches Organ (Organ) ist, wer öffentliche Aufgaben des Kantons, der Gemeinden oder von Körperschaften und Anstalten des öffentlichen Rechts erfüllt.
 
-<sup>2</sup> Personendaten (Daten) sind Angaben über eine natürliche oder juristische Person oder über eine Personenvereinigung (betroffene Person), soweit diese bestimmt oder bestimmbar ist.
+<sup>2</sup> Personendaten (Daten) sind Angaben über eine natürliche Person oder über eine Personenvereinigung (betroffene Person), soweit diese bestimmt oder bestimmbar ist. \*
 
 <sup>3</sup> Besonders schützenswerte Personendaten sind Daten über
 
 - a) religiöse, weltanschauliche oder politische Ansichten und Tätigkeiten,
-- b) die Intimsphäre, die Gesundheit oder die Rassenzugehörigkeit sowie
-- c) \* fürsorgerische, vormundschaftliche und strafrechtliche Verfahren und Massnahmen.
+- b) \* die Intimsphäre, die Gesundheit, die ethnische Herkunft sowie genetische oder biometrische Daten,
+- c) \* Verfahren und Massnahmen im Bereich des Kindes- und Erwachsenenschutzes, der Sozialhilfe und des Strafrechts.
 
 <sup>4</sup> Ein Persönlichkeitsprofil ist eine Zusammenstellung von Daten, die eine Beurteilung wesentlicher Aspekte der Persönlichkeit einer natürlichen Person erlaubt.
 
 <sup>5</sup> Eine Bearbeitung von Personendaten ist jeder Umgang mit Daten, wie die Beschaffung, Aufbewahrung, Verwendung, Veränderung, Bekanntgabe oder Vernichtung.
 
+<sup>5<sup>bis</sup></sup> Profiling ist die automatisierte Bearbeitung von Daten zur Bewertung wesentlicher Aspekte einer natürlichen Person, insbesondere um ihre Arbeitsleistung, wirtschaftliche Lage, Gesundheit, persönlichen Vorlieben, Interessen, Zuverlässigkeit, ihr Verhalten, ihren Aufenthaltsort oder Ortswechsel zu analysieren oder vorherzusagen. \*
+
 <sup>6</sup> Eine Datensammlung ist eine Sammlung von Daten, die nach der betroffenen Person erschlossen oder erschliessbar ist.
 
 ###### Art. 3 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz gilt, soweit nicht eidgenössisches oder weitergehendes kantonales[^3] Recht anwendbar ist, für jede Bearbeitung von Daten, unabhängig von den dabei angewandten Mitteln und Verfahren.
+<sup>1</sup> Dieses Gesetz gilt, soweit nicht eidgenössisches oder besonderes kantonales Recht vorgeht, für jede Bearbeitung von Daten, unabhängig von den dabei angewandten Mitteln und Verfahren. \*
 
-<sup>2</sup> Dem Gesetz unterstehen alle Organe mit Ausnahme derjenigen der kirchlichen Körperschaften sowie Private, die öffentliche Aufgaben erfüllen; vorbehalten bleibt Art. 8 Abs. 3.
+<sup>2</sup> Dem Gesetz unterstehen alle Organe mit Ausnahme derjenigen der kirchlichen Körperschaften; vorbehalten bleiben Art. 8 Abs. 3 und Art. 15. \*
 
 ###### Art. 4 Zulässigkeit der Bearbeitung
 
-<sup>1</sup> Organe dürfen Daten bearbeiten, wenn dies für die Erfüllung einer gesetzlichen Aufgabe erforderlich ist.
+<sup>1</sup> Organe dürfen Daten bearbeiten, wenn und solange dies für die Erfüllung einer gesetzlichen Aufgabe erforderlich ist. \*
 
-<sup>2</sup> Besonders schützenswerte Daten und Persönlichkeitsprofile dürfen nur bearbeitet werden, wenn es für die in einem formellen Gesetz klar umschriebene Aufgabe unentbehrlich ist.
+<sup>2</sup> Besonders schützenswerte Daten und Persönlichkeitsprofile dürfen nur bearbeitet werden, wenn es für die in einem formellen Gesetz klar umschriebene Aufgabe unentbehrlich ist. Sinngemäss gilt dies auch für jedes Profiling. \*
 
 <sup>3</sup> Die Daten dürfen nicht wider Treu und Glauben und nur zu dem bei der Beschaffung angegebenen, aus den Umständen ersichtlichen oder gesetzlich vorgeschriebenen Zweck bearbeitet werden.
 
-<sup>4</sup> Vorbehalten bleiben die besonderen Bestimmungen über das Archivwesen.[^4]
+<sup>4</sup> Vorbehalten bleiben die besonderen Bestimmungen über das Archivwesen.[^3]
 
 ###### Art. 5 Richtigkeit der Daten
 
@@ -75,16 +77,31 @@ beschliesst:
 
 # (2.) II. Datenbearbeitung
 
-###### Art. 7 Beschaffung und Bearbeitung
+###### Art. 7 Informationspflicht \*
 
-<sup>1</sup> Die Beschaffung von Daten muss für die betroffene Person erkennbar sein.
+<sup>1</sup> Das verantwortliche Organ ist verpflichtet, die betroffenen Personen in geeigneter Form über die Beschaffung von Daten zu informieren; die Informationspflicht besteht auch dann, wenn die Daten bei Dritten beschafft werden. \*
 
-<sup>2</sup> Diese Anforderung muss nicht erfüllt sein, wenn
+<sup>2</sup> Die Informationspflicht umfasst die Angaben, die erforderlich sind, um die Rechte nach diesem Gesetz ausüben zu können. Dazu gehören mindestens: \*
 
-- a) die betroffene Person ihre Daten allgemein zugänglich gemacht hat oder
-- b) die Erkennbarkeit die Erfüllung der Aufgabe vereiteln würde.
+- a) \* die Identität und die Kontaktdaten des verantwortlichen Organs;
+- b) \* die Rechtsgrundlage und der Zweck der Datenbearbeitung;
+- c) \* die Kategorien der bearbeiteten Daten;
+- d) \* der Empfängerkreis, falls Daten weitergegeben werden;
+- e) \* die Kontaktdaten des Datenschutz-Kontrollorgans.
 
-<sup>3</sup> Auf Ersuchen sind der betroffenen Person die Rechtsgrundlage und der Zweck der Bearbeitung, die Kategorien der bearbeiteten Daten, die an der Datensammlung Beteiligten und die Datenempfängerinnen und Datenempfänger bekannt zu geben.
+<sup>3</sup> Die Informationspflicht entfällt, wenn \*
+
+- a) \* die betroffene Person bereits über die entsprechenden Angaben verfügt;
+- b) \* aus der Rechtsgrundlage der Datenbearbeitung klar hervorgeht, welche Daten zu welchem Zweck bearbeitet werden;
+- c) \* die Information einen unverhältnismässigen Aufwand erfordert oder sonst überwiegende öffentliche Interessen dagegen sprechen.
+
+###### Art. 7a \* Datenschutz-Folgenabschätzung
+
+<sup>1</sup> Vor jeder systematischen Bearbeitung von Personendaten prüft das verantwortliche Organ das Risiko für eine damit verbundene Beeinträchtigung von Grundrechten der betroffenen Personen und beschränkt es soweit möglich und zumutbar durch technische und organisatorische Massnahmen.
+
+<sup>2</sup> Ist das Risiko für eine Beeinträchtigung von Grundrechten hoch, insbesondere nach Art, Umfang, Umständen oder Zweck der Bearbeitung, so sind Folgenabschätzung und Massnahmen zu dokumentieren und dem Datenschutz-Kontrollorgan zur Vorabkonsultation vorzulegen.
+
+<sup>3</sup> Die Dokumentation enthält wenigstens eine allgemeine Beschreibung der geplanten Bearbeitungsvorgänge, eine Bewertung der Risiken und eine Darstellung und Bewertung der Massnahmen.
 
 ###### Art. 8 Bekanntgabe a) An Organe
 
@@ -163,15 +180,29 @@ beschliesst:
 
 ###### Art. 15 Bearbeitung durch Drittpersonen
 
-<sup>1</sup> Überträgt das Organ die Bearbeitung von Daten einer Drittperson, so stellt es den Datenschutz durch Auflagen, durch Vereinbarungen oder auf andere Weise sicher.
+<sup>1</sup> Eine Datenbearbeitung kann, sofern keine gesetzliche oder vertragliche Regelung entgegensteht, einer Drittperson übertragen werden. Die Drittperson darf die Daten nur so bearbeiten, wie das auftraggebende Organ selbst es tun dürfte. \*
+
+<sup>2</sup> Das auftraggebende Organ vergewissert sich vor der Übertragung, dass die Drittperson in der Lage ist, die Datensicherheit zu gewährleisten. Es stellt den Datenschutz durch Auflagen, Vereinbarungen oder auf andere Weise sicher. \*
+
+<sup>3</sup> Die weitere Übertragung durch die Drittperson bedarf der vorgängigen schriftlichen Zustimmung des auftraggebenden Organs. \*
 
 ###### Art. 16 Datensicherheit
 
 <sup>1</sup> Wer Daten bearbeitet, sichert sie durch technische und organisatorische Vorkehrungen vor Verlust, Entwendung sowie unbefugter Kenntnisnahme und Bearbeitung.
 
+###### Art. 16a \* Meldung von Verletzungen der Datensicherheit
+
+<sup>1</sup> Wenn eine Verletzung der Datensicherheit dazu führt, dass Daten verlorengehen, vernichtet oder verändert oder Unbefugten zugänglich gemacht werden, meldet das verantwortliche Organ dies unverzüglich dem Datenschutz-Kontrollorgan und orientiert mitbetroffene Datenempfänger. Besteht kein Risiko für eine Beeinträchtigung von Grundrechten, entfällt die Meldepflicht.
+
+<sup>2</sup> Das verantwortliche Organ informiert in Absprache mit dem Datenschutz-Kontrollorgan die betroffene Person, wenn es zu ihrem Schutz erforderlich ist oder anderweitig zur Wahrung der Grundrechte angezeigt erscheint.
+
+<sup>3</sup> Es kann die Information an die betroffene Person einschränken oder darauf verzichten, wenn öffentliche oder private Geheimhaltungsinteressen überwiegen.
+
+<sup>4</sup> Geschieht die Verletzung der Datensicherheit bei einer Bearbeitung durch eine Drittperson, hat diese unverzüglich das auftraggebende Organ zu benachrichtigen. Dieses hat sodann gemäss Abs. 1 bis 3 vorzugehen.
+
 ###### Art. 17 Archivierung und Vernichtung
 
-<sup>1</sup> Die Organe überprüfen jährlich ihre Daten. Nicht mehr benötigte Daten werden dem zuständigen Archiv zur Archivierung angeboten. Verzichtet dieses nach den Vorschriften des Archivwesens[^5] auf eine Aufbewahrung, sind die Daten innert Jahresfrist zu vernichten.
+<sup>1</sup> Die Organe überprüfen jährlich ihre Daten. Nicht mehr benötigte Daten werden dem zuständigen Archiv zur Archivierung angeboten. Verzichtet dieses nach den Vorschriften des Archivwesens[^4] auf eine Aufbewahrung, sind die Daten innert Jahresfrist zu vernichten.
 
 # (3.) III. Datensammlungen
 
@@ -239,78 +270,86 @@ beschliesst:
 
 ###### Art. 25 Verfahren
 
-<sup>1</sup> Das verantwortliche Organ entscheidet über Gesuche gemäss Art. 21 bis 25. Die Verfügungen sind dem Datenschutz-Kontrollorgan zuzustellen. \*
+<sup>1</sup> Das verantwortliche Organ entscheidet über Gesuche gemäss Art. 21 bis 24. Die Verfügungen sind dem Datenschutz-Kontrollorgan zuzustellen. Mitbetroffene Datenempfänger sind über Berichtigungen und andere Massnahmen zu informieren. \*
 
-<sup>2</sup> Die Verfügung kann mit Rekurs[^6] angefochten werden.
+<sup>2</sup> Verfahren und Rechtsschutz richten sich nach dem Gesetz über die Verwaltungsrechtspflege[^5]. Das Datenschutz-Kontrollorgan ist zur Erhebung von Rechtmitteln berechtigt. \*
 
-<sup>3</sup> Verfügungen eines Departements oder des Gemeinderates können an das Obergericht weitergezogen werden, ebenso Verfügungen oberster Organe öffentlich-rechtlicher Körperschaften und Anstalten.
-
-<sup>4</sup> Die Einzelrichterin oder der Einzelrichter des Obergerichtes entscheidet im summarischen Verfahren.[^7]
+<sup>3–4</sup> … \*
 
 # (5.) V. Aufsicht
 
-###### Art. 26 Aufsichtsorgan
+###### Art. 26 Datenschutz-Kontrollorgan \*
 
-<sup>1</sup> Der Kantonsrat wählt ein kantonales Datenschutz-Kontrollorgan als unabhängiges und nicht weisungsgebundenes Aufsichtsorgan.
+<sup>1</sup> Der Kantonsrat wählt eine in Datenschutzfragen ausgewiesene Fachperson als unabhängiges und nicht weisungsgebundenes kantonales Datenschutz-Kontrollorgan. Die Wahl erfolgt auf eine Amtsdauer von vier Jahren; Wiederwahl ist zulässig. \*
+
+<sup>1<sup>bis</sup></sup> Das Datenschutz-Kontrollorgan darf keine andere öffentliche oder private Tätigkeit ausüben, welche die Unabhängigkeit oder das Ansehen des Amtes beeinträchtigen könnte. \*
 
 <sup>2</sup> Das kantonale Datenschutz-Kontrollorgan übt die Aufsicht über die Anwendung dieses Gesetzes durch den Kanton, die Gemeinden und die öffentlich-rechtlichen Körperschaften und Anstalten aus. Die Kosten trägt der Kanton.
 
-<sup>3</sup> Der Kantonsrat ist befugt, die Aufgabe des Aufsichtsorgans einer kantonsübergreifenden Datenschutzstelle zu übertragen. \*
+<sup>2<sup>bis</sup></sup> Der Kantonsrat regelt die Entschädigung des Datenschutz-Kontrollorgans mit einer Leistungsvereinbarung. Er kann anstelle der Leistungsvereinbarung eine Unterstellung unter das Personalrecht des Kantons vorsehen; die Unabhängigkeit des Datenschutz-Kontrollorgans darf dadurch nicht beeinträchtigt werden. \*
+
+<sup>3</sup> Der Kantonsrat ist befugt, die Aufgabe des Datenschutz-Kontrollorgans einer kantonsübergreifenden Datenschutzstelle zu übertragen. \*
 
 ###### Art. 27 Aufgaben
 
-<sup>1</sup> Das Aufsichtsorgan
+<sup>1</sup> Das Datenschutz-Kontrollorgan \*
 
 - a) überwacht die Einhaltung der Vorschriften über den Datenschutz,
-- b) berät die betroffenen Personen über ihre Rechte,
-- c) vermittelt zwischen den betroffenen Personen und verantwortlichen Organen,
-- d) \* berät die öffentlichen Organe in Fragen des Datenschutzes,
-- e) \* prüft Bearbeitungsmethoden vorab, die geeignet sind, die Persönlichkeit einer grösseren Anzahl von Personen zu verletzen,
-- f) \* arbeitet zur Erfüllung der Kontrollaufgaben mit den Kontrollorganen der anderen Kantone, des Bundes und des Auslandes zusammen,
-- g) \* beantragt dem Kantonsrat im Rahmen des Voranschlags die notwendigen Kredite,
+- b) \* informiert die Öffentlichkeit über den Datenschutz und berät betroffene Personen über ihre Rechte,
+- c) \* behandelt Anzeigen betreffend die Verletzung von Datenschutzvorschriften,
+- d) \* berät die öffentlichen Organe in Fragen des Datenschutzes und kann allgemeine Empfehlungen über den Umgang mit Personendaten erlassen,
+- e) \* prüft Bearbeitungsmethoden vorab, wenn ein hohes Risiko für eine Beeinträchtigung von Grundrechten besteht,
+- e<sup>bis</sup>) \* nimmt Stellung zu Erlassen, die für den Datenschutz erheblich sind,
+- f) \* arbeitet zur Erfüllung der Kontrollaufgaben mit den Kontrollorganen der anderen Kantone, des Bundes und des Auslandes zusammen und verfolgt die für den Schutz von Personendaten massgeblichen technischen und rechtlichen Entwicklungen,
+- g) \* ermittelt die erforderlichen Personal- und Sachressourcen und beantragt dem Kantonsrat im Rahmen des Voranschlags die notwendigen Kredite,
 - h) \* erstattet dem Kantonsrat jährlich Bericht über seine Tätigkeit.
 
-<sup>2</sup> Das Aufsichtsorgan kann bei den verantwortlichen Organen und bei beauftragten Dritten Auskünfte über die Datenbearbeitung einholen und Einsicht in die bearbeiteten Daten nehmen.
+<sup>2–4</sup> … \*
 
-<sup>3</sup> Es kann die offensichtliche Gefährdung oder Verletzung von Rechten betroffener Personen bei der dem verantwortlichen Organ vorgesetzten Behörde anzeigen.
+###### Art. 27a \* Untersuchung
 
-<sup>4</sup> Dem Aufsichtsorgan stehen keine Entscheidbefugnisse zu. Es ist berechtigt, zur Wahrung der Datenschutzvorschriften Rechtsmittel zu ergreifen. \*
+<sup>1</sup> Das Datenschutz-Kontrollorgan eröffnet von Amtes wegen oder auf Anzeige hin eine Untersuchung, wenn Anzeichen für eine Verletzung von Datenschutzvorschriften bestehen. Es kann eine Datenbearbeitung für die Dauer der Untersuchung vorsorglich untersagen oder einschränken.
+
+<sup>2</sup> Die verantwortlichen Organe und ihre Beauftragten sind dem Datenschutz-Kontrollorgan gegenüber zur Auskunft verpflichtet und gewähren ihm den Zugang zu allen Unterlagen und Daten, die für die Untersuchung erforderlich sind. Das Datenschutz-Kontrollorgan kann sich Datenbearbeitungen vorführen lassen und Auskünfte bei Empfängern von Daten einholen.
+
+<sup>3</sup> Das Datenschutz-Kontrollorgan informiert den Anzeiger innerhalb von drei Monaten über das Ergebnis oder den Stand der Untersuchung.
+
+###### Art. 27b \* Abhilfemassnahmen
+
+<sup>1</sup> Stellt das Datenschutz-Kontrollorgan eine wesentliche Verletzung von Datenschutzvorschriften fest, entscheidet es verbindlich über geeignete Abhilfemassnahmen und setzt dem verantwortlichen Organ eine angemessene Frist für deren Umsetzung. Es kann insbesondere anordnen, dass Personendaten gelöscht oder vernichtet oder Datenbearbeitungen angepasst oder eingestellt werden.
+
+<sup>2</sup> Das Datenschutz-Kontrollorgan orientiert die Aufsichtsbehörde des verantwortlichen Organs über die angeordneten Abhilfemassnahmen.
+
+<sup>3</sup> Verfügungen über Abhilfemassnahmen können nach Massgabe des VRPG[^6] mit Beschwerde beim Obergericht angefochten werden.
 
 # (6.) VI. Gebühren
 
 ###### Art. 28 Kostenpflicht
 
-<sup>1</sup> Die Auskunft, die Gewährung von Einsicht und die Sperrung von Daten[^8] erfolgen kostenlos.
+<sup>1</sup> Die Auskunft, die Gewährung von Einsicht, die Berichtigung und die Sperrung von Daten[^7] erfolgen kostenlos. \*
 
 <sup>2</sup> Eine Gebühr kann verlangt werden, wenn
 
 - a) die Behandlung eines Gesuches einen unverhältnismässigen Aufwand erfordert oder
 - b) das Gesuch mutwillig gestellt wurde.
 
-<sup>3</sup> Die Anwendung besonderer Gebührentarife[^9] auf andere Verrichtungen bleibt vorbehalten.
+<sup>3</sup> Die Anwendung besonderer Gebührentarife[^8] auf andere Verrichtungen bleibt vorbehalten.
 
 # (7.) VII. Schlussbestimmungen
 
-###### Art. 29 Regierungsrat
-
-<sup>1</sup> Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes erforderlichen Bestimmungen und Weisungen.
-
-<sup>2</sup> Er kann im Rahmen des Gesetzes ergänzende Vorschriften erlassen, namentlich
-
-- a) im Bereich des Gesundheits- und Polizeiwesens und
-- b) über die Geschäftsführung des kantonalen Datenschutz-Kontrollorgans.
+###### Art. 29 \* …
 
 ###### Art. 30 Übergangsbestimmungen
 
-<sup>1</sup> Die Gemeinden und die öffentlich-rechtlichen Körperschaften und Anstalten haben ihre zentralen Register[^10] bis spätestens ein Jahr nach Inkrafttreten dieses Gesetzes zu erstellen.
+<sup>1</sup> Die Gemeinden und die öffentlich-rechtlichen Körperschaften und Anstalten haben ihre zentralen Register[^9] bis spätestens ein Jahr nach Inkrafttreten dieses Gesetzes zu erstellen.
 
 ###### Art. 31 Aufgehobenes Recht; Referendum und Inkrafttreten
 
-<sup>1</sup> Mit dem Inkrafttreten wird Art. 9 der Verordnung über die Niederlassung und den Aufenthalt von Schweizern[^11] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten wird Art. 9 der Verordnung über die Niederlassung und den Aufenthalt von Schweizern[^10] aufgehoben.
 
-<sup>2</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^12]
+<sup>2</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^11]
 
-<sup>3</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^13]
+<sup>3</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^12]
 
 Lf. Nr. / Abl. 758
 
@@ -331,35 +370,132 @@ Lf. Nr. / Abl. 758
 | 20.02.2012 | 01.01.2013 | Art. 2 Abs. 3, c) | geändert | 1206 / 2012, S. 246 |
 | 24.09.2018 | 01.06.2019 | Art. 27 Abs. 1, g) | geändert | 1367 / 2018, S. 1336 |
 | 24.09.2018 | 01.06.2019 | Art. 27 Abs. 1, h) | geändert | 1367 / 2018, S. 1336 |
+| 17.06.2024 | 01.01.2025 | Art. 2 Abs. 2 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 2 Abs. 3, b) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 2 Abs. 3, c) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 2 Abs. 5<sup>bis</sup> | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 3 Abs. 1 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 3 Abs. 2 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 4 Abs. 1 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 4 Abs. 2 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 | Titel geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 1 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 2 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 2, a) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 2, b) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 2, c) | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 2, d) | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 2, e) | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 3 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 3, a) | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 3, b) | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7 Abs. 3, c) | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 7a | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 15 Abs. 1 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 15 Abs. 2 | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 15 Abs. 3 | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 16a | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 25 Abs. 1 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 25 Abs. 2 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 25 Abs. 3 | aufgehoben | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 25 Abs. 4 | aufgehoben | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 26 | Titel geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 26 Abs. 1 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 26 Abs. 1<sup>bis</sup> | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 26 Abs. 2<sup>bis</sup> | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 26 Abs. 3 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 1 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 1, b) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 1, c) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 1, d) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 1, e) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 1, e<sup>bis</sup>) | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 1, f) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 1, g) | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 2 | aufgehoben | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 3 | aufgehoben | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27 Abs. 4 | aufgehoben | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27a | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 27b | eingefügt | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 28 Abs. 1 | geändert | 1508 / 08.11.2024 |
+| 17.06.2024 | 01.01.2025 | Art. 29 | aufgehoben | 1508 / 08.11.2024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 18.06.2001 | 01.01.2002 | Erstfassung | 758 |
+| Art. 2 Abs. 2 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 2 Abs. 3, b) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
 | Art. 2 Abs. 3, c) | 20.02.2012 | 01.01.2013 | geändert | 1206 / 2012, S. 246 |
+| Art. 2 Abs. 3, c) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 2 Abs. 5<sup>bis</sup> | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 3 Abs. 1 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 3 Abs. 2 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 4 Abs. 1 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 4 Abs. 2 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 7 | 17.06.2024 | 01.01.2025 | Titel geändert | 1508 / 08.11.2024 |
+| Art. 7 Abs. 1 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 7 Abs. 2 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 7 Abs. 2, a) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 7 Abs. 2, b) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 7 Abs. 2, c) | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 7 Abs. 2, d) | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 7 Abs. 2, e) | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 7 Abs. 3 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 7 Abs. 3, a) | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 7 Abs. 3, b) | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 7 Abs. 3, c) | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 7a | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
 | Art. 13a | 18.02.2008 | 01.06.2008 | eingefügt | 1088 / 2008, S. 600 |
+| Art. 15 Abs. 1 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 15 Abs. 2 | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 15 Abs. 3 | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 16a | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
 | Art. 25 Abs. 1 | 18.02.2008 | 01.06.2008 | geändert | 1088 / 2008, S. 600 |
+| Art. 25 Abs. 1 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 25 Abs. 2 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 25 Abs. 3 | 17.06.2024 | 01.01.2025 | aufgehoben | 1508 / 08.11.2024 |
+| Art. 25 Abs. 4 | 17.06.2024 | 01.01.2025 | aufgehoben | 1508 / 08.11.2024 |
+| Art. 26 | 17.06.2024 | 01.01.2025 | Titel geändert | 1508 / 08.11.2024 |
+| Art. 26 Abs. 1 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 26 Abs. 1<sup>bis</sup> | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 26 Abs. 2<sup>bis</sup> | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
 | Art. 26 Abs. 3 | 18.02.2008 | 01.06.2008 | eingefügt | 1088 / 2008, S. 600 |
+| Art. 26 Abs. 3 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 27 Abs. 1 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 27 Abs. 1, b) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 27 Abs. 1, c) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
 | Art. 27 Abs. 1, d) | 18.02.2008 | 01.06.2008 | geändert | 1088 / 2008, S. 600 |
+| Art. 27 Abs. 1, d) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
 | Art. 27 Abs. 1, e) | 18.02.2008 | 01.06.2008 | geändert | 1088 / 2008, S. 600 |
+| Art. 27 Abs. 1, e) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 27 Abs. 1, e<sup>bis</sup>) | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
 | Art. 27 Abs. 1, f) | 18.02.2008 | 01.06.2008 | eingefügt | 1088 / 2008, S. 600 |
+| Art. 27 Abs. 1, f) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
 | Art. 27 Abs. 1, g) | 18.02.2008 | 01.06.2008 | eingefügt | 1088 / 2008, S. 600 |
 | Art. 27 Abs. 1, g) | 24.09.2018 | 01.06.2019 | geändert | 1367 / 2018, S. 1336 |
+| Art. 27 Abs. 1, g) | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
 | Art. 27 Abs. 1, h) | 18.02.2008 | 01.06.2008 | eingefügt | 1088 / 2008, S. 600 |
 | Art. 27 Abs. 1, h) | 24.09.2018 | 01.06.2019 | geändert | 1367 / 2018, S. 1336 |
+| Art. 27 Abs. 2 | 17.06.2024 | 01.01.2025 | aufgehoben | 1508 / 08.11.2024 |
+| Art. 27 Abs. 3 | 17.06.2024 | 01.01.2025 | aufgehoben | 1508 / 08.11.2024 |
 | Art. 27 Abs. 4 | 18.02.2008 | 01.06.2008 | geändert | 1088 / 2008, S. 600 |
+| Art. 27 Abs. 4 | 17.06.2024 | 01.01.2025 | aufgehoben | 1508 / 08.11.2024 |
+| Art. 27a | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 27b | 17.06.2024 | 01.01.2025 | eingefügt | 1508 / 08.11.2024 |
+| Art. 28 Abs. 1 | 17.06.2024 | 01.01.2025 | geändert | 1508 / 08.11.2024 |
+| Art. 29 | 17.06.2024 | 01.01.2025 | aufgehoben | 1508 / 08.11.2024 |
 
 [^1]: KV (bGS 111.1)
 [^2]: BV (SR 101)
-[^3]: Namentlich Zivilprozessordnung (bGS 231.1), G über den Strafprozess (bGS 321.1), G über das Verwaltungsverfahren (bGS 143.5) und V über die Rechtsstellung der Patienten und Patientinnen der kantonalen Spitäler (bGS 812.112).
-[^4]: Vgl. namentlich das Archivgesetz (bGS 421.10).
-[^5]: Archivgesetz(bGS 421.10)
-[^6]: Vgl. Art. 30 ff. des G über die Verwaltungsrechtspflege (bGS 143.1).
-[^7]: Vgl. Art. 221 bis 228 der Zivilprozessordnung (bGS 231.1).
-[^8]: Art. 12 und 21 bis 23 dieses Gesetzes.
-[^9]: Vgl. vor allem das G über die Gebühren in Verwaltungssachen (bGS 233.2), die V über die Rechtskosten und Entschädigungen in der Zivil- und Strafrechtspflege (bGS 233.3) und das G über die Gebühren der Gemeinden (bGS 153.2).
-[^10]: Vgl. Art. 18 dieses Gesetzes
-[^11]: bGS 122.12
-[^12]: Die Referendumsfrist ist am 21. August 2001 unbenützt abgelaufen (vgl. RRB vom 28. August 2001).
-[^13]: 1. Januar 2002 (RRB vom 28. August 2001)
+[^3]: Vgl. namentlich das Archivgesetz (bGS 421.10).
+[^4]: Archivgesetz(bGS 421.10)
+[^5]: VRPG (bGS 143.1)
+[^6]: bGS 143.1
+[^7]: Art. 11 und 21 bis 23 dieses Gesetzes.
+[^8]: Vgl. vor allem das G über die Gebühren in Verwaltungssachen (bGS 233.2), die V über die Rechtskosten und Entschädigungen in der Zivil- und Strafrechtspflege (bGS 233.3) und das G über die Gebühren der Gemeinden (bGS 153.2).
+[^9]: Vgl. Art. 18 dieses Gesetzes
+[^10]: bGS 122.12
+[^11]: Die Referendumsfrist ist am 21. August 2001 unbenützt abgelaufen (vgl. RRB vom 28. August 2001).
+[^12]: 1. Januar 2002 (RRB vom 28. August 2001)
