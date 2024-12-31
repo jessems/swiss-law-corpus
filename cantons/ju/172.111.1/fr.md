@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "172.111.1"
-title: "Arrêté déterminant les départements et l'attribution des unités administratives pour la législature 2021-2025"
+title: "Arrêté déterminant les départements et l'attribution des unités administratives pour la fin de la législature 2021-2025"
 lang: "fr"
-version: "2021-04-12"
-source: "https://www.lexfind.ch/tolv/202104/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9421"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 déterminant les départements et l'attribution des unités
-administratives pour la législature 2021-2025
-du 16 mars 2021
+administratives pour la fin de la législature 2021-2025
+du 18 décembre 2024
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 29 et 30 de la loi d'organisation du Gouvernement et de
@@ -26,8 +26,8 @@ arrête :
 Article premier Les cinq départements et les unités administratives qui leur
 sont attribuées sont les suivants :
 1. Département de l’économie et de la santé
-Titulaire : M. Jacques Gerber;
-Suppléante : Mme Nathalie Barthoulot.
+Titulaire : M. Stéphane Theurillat
+Suppléante : Mme Nathalie Barthoulot
 Abréviation : DES
 Unités administratives relevant du département :
 a) Service de l'économie et de l'emploi;
@@ -35,8 +35,8 @@ b) Service de la santé publique;
 c) Service de l'économie rurale;
 d) Service de la consommation et des affaires vétérinaires.
 2. Département de l’environnement
-Titulaire : M. David Eray;
-Suppléant : M. Jacques Gerber.
+Titulaire : M. David Eray
+Suppléant : M. Stéphane Theurillat
 Abréviation : DEN
 Unités administratives relevant du département :
 a) Service du développement territorial;
@@ -49,8 +49,8 @@ d) Service de l’informatique.
 172.111.1
 
 3. Département des finances
-Titulaire : Mme Rosalie Beuret Siess;
-Suppléant : M. Martial Courtet.
+Titulaire : Mme Rosalie Beuret Siess
+Suppléant : M. Martial Courtet
 Abréviation : DFI
 Unités administratives relevant du département :
 a) Trésorerie générale;
@@ -63,8 +63,8 @@ g) Délégué aux affaires communales.
 Le Département des finances est également chargé des relations avec le
 Contrôle des finances.
 4. Département de la formation, de la culture et des sports
-Titulaire : M. Martial Courtet;
-Suppléante : Mme Rosalie Beuret Siess.
+Titulaire : M. Martial Courtet
+Suppléante : Mme Rosalie Beuret Siess
 Abréviation : DFCS
 Unités administratives relevant du département :
 a) Service de l'enseignement;
@@ -75,8 +75,8 @@ d) Déléguée à l'égalité entre femmes et hommes;
 e) Office de la culture;
 f) Office des sports.
 5. Département de l’intérieur
-Titulaire : Mme Nathalie Barthoulot;
-Suppléant : M. David Eray.
+Titulaire : Mme Nathalie Barthoulot
+Suppléant : M. David Eray
 Abréviation : DIN
 Unités administratives relevant du département :
 a) Service de l'action sociale;
@@ -100,16 +100,15 @@ e) Délégué à la coopération.
 
 à la protection des données et à la transparence qui exercent leur fonction en
 toute indépendance.
-Art. 3 L'arrêté du 18 décembre 2020 déterminant les départements et
-l'attribution des unités administratives pour la législature 2021-2025 est
-abrogé.
-Art. 4 Le présent arrêté entre en vigueur le 12 avril 2021.
-Delémont, 16 mars 2021
+Art. 3 L'arrêté du 16 mars 2021 déterminant les départements et l'attribution
+des unités administratives pour la législature 2021-2025 est abrogé.
+Art. 4 Le présent arrêté entre en vigueur le 1er janvier 2025.
+Delémont, 18 décembre 2024
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-La présidente : Nathalie Barthoulot
-La chancelière : Gladys Winkler Docourt
+La présidente : Rosalie Beuret Siess
+Le chancelier : Jean-Baptiste Maître
 
 1)
 2)
