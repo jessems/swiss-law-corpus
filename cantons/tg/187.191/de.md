@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.191"
 title: "Verordnung des Evangelischen Kirchenrates des Kantons Thurgau über die Verwaltung und das Rechnungswesen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/214140/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249412/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18577"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Evangelischen Kirchenrates des Kantons
 Thurgau über die Verwaltung und das Rechnungswesen
-vom 4. Oktober 2017 (Stand 1. Januar 2020)
+vom 4. Oktober 2017 (Stand 1. Januar 2025)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -43,15 +43,12 @@ Neue und gebundene Ausgaben
 1
 
 187.191
+
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
+
 § 6
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
 Aufwand und Ertrag
-
-Als Aufwand gilt der Wertverzehr, als Ertrag der Wertzuwachs innerhalb einer bestimmten Periode.
-1
-
+1 Als Aufwand gilt der Wertverzehr, als Ertrag der Wertzuwachs innerhalb einer bestimmten Periode.
 § 7
 Erfolgsrechnung
 1 Die Erfolgsrechnung weist für die Rechnungsperiode die Erträge und Aufwände
@@ -62,12 +59,12 @@ Investitionsrechnung
 aktiviert werden, sowie die damit zusammenhängenden Einnahmen.
 2 Es gelten folgende Aktivierungsgrenzen:
 1.
-Investitionsausgaben bis Fr. 25'000 werden der Erfolgsrechnung belastet.
+Investitionsausgaben bis Fr. 25'000 werden der Erfolgsrechnung belastet
 2.
-Beträge ab Fr. 100'000 sind der Investitionsrechnung zuzuweisen.
+Beträge ab Fr. 100'000 sind der Investitionsrechnung zuzuweisen
 3.
 Für Beträge zwischen Fr. 25'000 und Fr. 100'000 ist der Ertrag von einem
-Steuerprozent der Kirchgemeinde massgebend.
+Steuerprozent der Kirchgemeinde massgebend
 3 Die Investitionsrechnung wird Ende Jahr durch Aktivierung beziehungsweise Passivierung über die Bilanz abgeschlossen.
 § 9
 Kontenplan
@@ -89,7 +86,7 @@ auf das Budget folgenden drei Jahre zu erstellen.
 
 2
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 187.191
 
@@ -103,15 +100,15 @@ Landeskirche der Synode zur Kenntnis zu bringen.
 Inhalt Finanzplan
 1 Der Finanzplan enthält mindestens:
 1.
-die Rahmenbedingungen;
+die Rahmenbedingungen
 2.
-einen Überblick über Aufwand und Ertrag der Erfolgsrechnung;
+einen Überblick über Aufwand und Ertrag der Erfolgsrechnung
 3.
-eine Übersicht über die Investitionen;
+eine Übersicht über die Investitionen
 4.
-den voraussichtlichen Finanzbedarf;
+den voraussichtlichen Finanzbedarf
 5.
-eine Übersicht über die Entwicklung des Vermögens und der Schulden.
+eine Übersicht über die Entwicklung des Vermögens und der Schulden
 § 13
 Budget
 1 Die zuständige Behörde erstellt jährlich den Budgetentwurf und legt ihn der Kirchgemeindeversammlung beziehungsweise der Synode zur Genehmigung vor.
@@ -124,9 +121,9 @@ richtet sich nach den Vorgaben des Kirchenrates (siehe auch § 9).
 Budgetinhalt
 1 Das Budget enthält:
 1.
-zu bewilligende Aufwände und erwartete Erträge in der Erfolgsrechnung;
+zu bewilligende Aufwände und erwartete Erträge in der Erfolgsrechnung
 2.
-zu bewilligende Ausgaben und erwartete Einnahmen in der Investitionsrechnung.
+zu bewilligende Ausgaben und erwartete Einnahmen in der Investitionsrechnung
 2 Mit dem Budget ist die Kirchgemeindeversammlung beziehungsweise die Synode
 über die Finanzierung und die wesentlichen Veränderungen gegenüber dem letzten
 Budget und der Rechnung des Vorjahres zu informieren.
@@ -137,21 +134,18 @@ Verfügung über Kredite
 3
 
 187.191
+
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
+
 § 17
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
 Erneuerungsfonds
-
-Die Schaffung oder Aufhebung eines Erneuerungsfonds bedarf der Zustimmung
+1 Die Schaffung oder Aufhebung eines Erneuerungsfonds bedarf der Zustimmung
 der Kirchgemeindeversammlung beziehungsweise der Synode.
 2 Der Erneuerungsfonds gilt als zweckgebundenes Eigenkapital und dient zur langfristigen Vorfinanzierung von Erneuerungs- und Sanierungskosten von Bauten und
 Anlagen.
 3 Einlagen und Entnahmen sind mit dem Budgetbeschluss oder mit dem Beschluss
 über die Verwendung des Rechnungsergebnisses zu genehmigen.
 4 Erneuerungsfonds werden nicht verzinst.
-1
-
 § 17a * Spendkasse Pfarramt
 1 Die Spendkasse des Pfarramtes gilt als zweckgebundenes Eigenkapital und dient
 dem Pfarramt zur Hilfe für bedürftige Menschen in und ausserhalb der Kirchgemeinde.
@@ -174,7 +168,7 @@ nicht zulässig.
 
 4
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 187.191
 
@@ -215,7 +209,7 @@ zum Verkehrswert zu erfolgen.
 
 187.191
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 Der Kirchenrat kann die Genehmigung der Veräusserung von unbeweglichem Vermögen im Zusammenhang mit der Verwendung des Verkaufserlöses mit Auflagen
 und Bedingungen verbinden.
@@ -232,20 +226,20 @@ Finanzkennzahlen
 1 Die Kirchgemeinden berechnen die Finanzkennzahlen nach den Vorgaben des Kirchenrates.
 2 Zu den Finanzkennzahlen gehören insbesondere:
 1.
-Selbstfinanzierungsgrad;
+Selbstfinanzierungsgrad
 2.
-Zinsbelastungsanteil;
+Zinsbelastungsanteil
 3.
-Nettoschuld/Nettovermögen pro Mitglied;
+Nettoschuld/Nettovermögen pro Mitglied
 4.
-Nettoverschuldungsquotient.
+Nettoverschuldungsquotient
 3 Die Kennzahlen können gesamtschweizerischen Entwicklungen und kirchlichen
 Empfehlungen angepasst werden.
 
 3. Kreditrecht
 § 24
 Kreditbegriff
-1 Ein Kredit ist die Ermächtigung, für einen bestimmten Zweck bis zu einem be stimmten Betrag finanzielle Verpflichtungen einzugehen.
+1 Ein Kredit ist die Ermächtigung, für einen bestimmten Zweck bis zu einem bestimmten Betrag finanzielle Verpflichtungen einzugehen.
 2 Kredite sind vor dem Eingehen neuer Verpflichtungen einzuholen. Sie sind in
 Form von Verpflichtungskrediten, Zusatzkrediten, Budgetkrediten oder Nachtragskrediten zu beantragen.
 3 Sie sind für jenen Zweck zu verwenden, für den sie bewilligt wurden.
@@ -256,7 +250,7 @@ Verpflichtungskredit
 
 6
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 187.191
 
@@ -298,7 +292,7 @@ Nachtragskredit für Budgetkredit
 
 187.191
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 Zeigt sich vor oder während der Beanspruchung des Budgetkredites, dass der bewilligte Betrag nicht ausreicht, muss die zuständige Behörde vor dem Eingehen neuer Verpflichtungen einen Nachtragskredit anfordern. Vorbehalten bleibt die Kreditüberschreitung für nicht beinflussbare Ausgaben nach § 33.
 3 Würde eine ausserordentliche Versammlung der Kirchgemeinde beziehungsweise
@@ -329,31 +323,27 @@ Zuverlässigkeit, der Vergleichbarkeit und der Stetigkeit.
 
 8
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
-§ 36
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 187.191
 
+§ 36
 Wertberichtigungen
-
-Eine Wertberichtigung wird als ausserplanmässige Abschreibung verbucht. Diese
+1 Eine Wertberichtigung wird als ausserplanmässige Abschreibung verbucht. Diese
 ausserplanmässigen Abschreibungen sind aus betriebswirtschaftlichen Überlegungen
 heraus vorzunehmen. Sie werden in jenen Fällen vorgenommen, wo das Anlagegut
 vor Ablauf der Nutzungsdauer nicht mehr zur Verfügung steht
-1
-
 § 37
 Inhalt Jahresrechnung
 1 Die Jahresrechnung enthält die folgenden Elemente:
 1.
-Bilanz;
+Bilanz
 2.
-Erfolgsrechnung;
+Erfolgsrechnung
 3.
-Investitionsrechnung;
+Investitionsrechnung
 4.
-Anhang.
+Anhang
 2 Im Anhang sind insbesondere der Eigenkapitalnachweis, der Beteiligungs- und Gewährleistungsspiegel, der Anlagespiegel, die Grundsätze der Rechnungslegung und
 zusätzliche Angaben, die für die finanzielle Beurteilung von Bedeutung sind, aufzuführen.
 § 38
@@ -376,16 +366,13 @@ Investitionsrechnung
 9
 
 187.191
+
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
+
 § 41
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
 Eigenkapitalnachweis
-
-Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals
+1 Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des Eigenkapitals
 auf.
-1
-
 § 42
 Anlagespiegel *
 1 Der Anlagespiegel enthält die Summe der Anlagebuchwerte und die kumulierten
@@ -417,7 +404,7 @@ Herstellkosten bilanziert.
 
 10
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 187.191
 
@@ -464,7 +451,7 @@ das ausführliche Budget bei der Kirchgemeinde unentgeltlich bezogen werden kön
 
 5. *
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 Anhang zur Jahresrechnung:
 4.1 * Zusätzliche Informationen gemäss § 37 Abs. 2 und Abs. 3
@@ -493,18 +480,18 @@ Instanzen
 1.
 für die Kirchgemeinderechnung durch:
 1.1
-die Kirchenvorsteherschaft;
+die Kirchenvorsteherschaft
 1.2
-die Rechnungsprüfungskommission;
+die Rechnungsprüfungskommission
 1.3
 das Revisorat des Kirchenrates, bestehend aus dem Präsidium und
-dem Quästorat.
+dem Quästorat
 2.
-für die Rechnung der Landeskirche durch:
+für die Rechnung der Landeskirche durch
 2.1
-den Kirchenrat;
+den Kirchenrat
 2.2
-die Geschäftsprüfungskommission der Synode.
+die Geschäftsprüfungskommission der Synode
 § 55
 Aufgaben der Behörde
 1 Die Kirchenvorsteherschaft prüft die Kirchgemeinderechnung, der Kirchenrat die
@@ -513,23 +500,19 @@ der Beschlüsse.
 
 12
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
-§ 56
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 187.191
 
+§ 56
 Internes Kontrollsystem
-
-Das interne Kontrollsystem umfasst regulatorische, organisatorische oder technische Massnahmen.
+1 Das interne Kontrollsystem umfasst regulatorische, organisatorische oder technische Massnahmen.
 2 Die Kirchenvorsteherschaft beziehungsweise der Kirchenrat trifft die notwendigen
 Massnahmen, um das Vermögen zu schützen, die zweckmässige Verwendung der
 Mittel sicherzustellen, Fehler und Unregelmässigkeiten bei der Buchführung zu verhindern oder aufzudecken sowie die Ordnungsmässigkeit der Rechnungslegung und
 die verlässliche Berichterstattung zu gewährleisten.
 3 Sie berücksichtigt dabei die Risikolage und das Kosten-Nutzen-Verhältnis sowie
 die Grösse der Kirchgemeinde.
-1
-
 § 57
 
 Aufgaben der Rechnungsprüfungs- und der Geschäftsprüfungskommission
@@ -543,17 +526,17 @@ Durchführung einer einwandfreien Prüfung als notwendig erachten.
 Inhalt der Prüfung
 1 Zur Prüfung gehören insbesondere:
 1.
-die Einhaltung des Budgets und der Finanzkompetenzen;
-2. * die Einhaltung der rechtlichen Bestimmungen betreffend Aktivierungen;
-3. * die Einhaltung der rechtlichen Bestimmungen betreffend Abschreibungen;
-4. * die Einhaltung des Kontenplans;
-5. * die Belegordnung;
-6. * die rechnerische Richtigkeit der Belege und der Jahresrechnung;
-7. * der Bestand und die Vollständigkeit der Aktiven und Passiven;
-8. * die Ordnungsmässigkeit der Bewertung;
-9. * die Wirtschaftlichkeit der Aufgabenerfüllung;
-10. * die Einhaltung der Druckfassung von Budget und Rechnung;
-11. * die Einhaltung der im Revisionsprotokoll vermerkten Änderungen.
+die Einhaltung des Budgets und der Finanzkompetenzen
+2. * die Einhaltung der rechtlichen Bestimmungen betreffend Aktivierungen
+3. * die Einhaltung der rechtlichen Bestimmungen betreffend Abschreibungen
+4. * die Einhaltung des Kontenplans
+5. * die Belegordnung
+6. * die rechnerische Richtigkeit der Belege und der Jahresrechnung
+7. * der Bestand und die Vollständigkeit der Aktiven und Passiven
+8. * die Ordnungsmässigkeit der Bewertung
+9. * die Wirtschaftlichkeit der Aufgabenerfüllung
+10. * die Einhaltung der Druckfassung von Budget und Rechnung
+11. * die Einhaltung der im Revisionsprotokoll vermerkten Änderungen
 2 Die Rechnungsprüfungskommission der Kirchgemeinde kann zur Prüfung der
 Jahresrechnung Experten beiziehen.
 3 Die Geschäftsprüfungskommission der Synode kann eine Prüfungsgesellschaft mit
@@ -562,16 +545,13 @@ der Prüfung der Rechnung der Landeskirche beauftragen.
 13
 
 187.191
+
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
+
 § 59
-
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
-
 Kontrollen
-
-Die Rechnungsprüfungskommission beziehungsweise die Geschäftsprüfungskommission oder die beauftragte Prüfungsgesellschaft können während des Jahres angemeldete Zwischenrevisionen und unangemeldete Kontrollen des Kassenbestandes,
+1 Die Rechnungsprüfungskommission beziehungsweise die Geschäftsprüfungskommission oder die beauftragte Prüfungsgesellschaft können während des Jahres angemeldete Zwischenrevisionen und unangemeldete Kontrollen des Kassenbestandes,
 der Geldkonten und des Wertschriftenbestandes vornehmen.
-1
-
 § 60
 Berichte
 1 Das Ergebnis der Prüfungen ist in einem von den Mitgliedern der Rechnungsprüfungs- beziehungsweise der Geschäftsprüfungskommission unterzeichneten Bericht
@@ -581,40 +561,45 @@ und im Original der Jahresrechnung beizulegen. *
 3 Das Revisionsprotokoll ist zu unterzeichnen und dient der gegenseitigen Information der Rechnungsprüfung, der Feststellungen und der Nachverfolgung von allfälligen Änderungsvorschlägen. *
 § 61
 Revisorat des Kirchenrates
-1 Die Rechnungen der Kirchgemeinden sind nach der Genehmigung durch die Kirchgemeinde dem Revisorat des Kirchenrates zur Prüfung einzureichen.
-2 Der Kirchenrat bezeichnet die Unterlagen, die zusammen mit der Rechnung zur
-Prüfung eingereicht werden müssen.
-3 Das Revisorat nimmt eine formelle Prüfung der Rechnungen vor. Nicht geprüft
+1 Das Revisorat des Kirchenrates prüft die Rechnungen der Kirchgemeinden nach
+der Genehmigung durch die Kirchgemeinde stichprobenweise. *
+2 Die für die Stichproben ausgewählten Kirchgemeinden reichen dem Kirchenrat die
+Rechnungen zur Prüfung ein. *
+3 Der Kirchenrat bezeichnet die Unterlagen, die zusammen mit der Rechnung zur
+Prüfung eingereicht werden müssen. *
+4 … *
+§ 61a * Durchführung
+1 Das Revisorat nimmt eine formelle Prüfung der Rechnungen vor. Nicht geprüft
 werden namentlich die rechnerische Richtigkeit der Belege und der Jahresrechnung,
 die Belegordnung und die Richtigkeit der Kontenverbuchungen. Ebenso findet keine
 Beurteilung bezüglich Angemessenheit, Wirtschaftlichkeit und Richtigkeit von Finanzbewegungen statt.
-4 Stellt das Revisorat Unkorrektheiten fest, übergibt es die Angelegenheit dem Kirchenrat, der Weisungen erteilen und nötigenfalls Berichtigungen veranlassen kann.
+2 Stellt das Revisorat Unkorrektheiten fest, übergibt es die Angelegenheit dem Kirchenrat, der Weisungen erteilen und nötigenfalls Berichtigungen veranlassen kann.
 § 62
 Termine
 1 Es gelten in den Kirchgemeinden als letzte Termine:
 1.
 Entscheid über Budget und die Festsetzung des Steuerfusses: bis spätestens
-Ende März;
-2.
-Bereitstellung der Jahresrechnung für die Rechnungsprüfung: Ende März;
-3.
-Genehmigung der Jahresrechnung durch die Kirchgemeinde: Ende Juni;
-4.
-Bereitstellung der genehmigten Rechnungen und der Belege zuhanden der
-Aufsichtsinstanzen: Ende Juli.
+Ende März
 
 14
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 187.191
 
-Als Termine für den Haushalt der Landeskirche gelten:
-1.
-Entscheid über das Budget und die Steueransätze in der ordentlichen Herbstsynode;
 2.
-Genehmigung der Jahresrechnung in der ordentlichen Sommersynode.
-2
+3.
+4.
+
+Bereitstellung der Jahresrechnung für die Rechnungsprüfung: Ende März
+Genehmigung der Jahresrechnung durch die Kirchgemeinde: Ende Juni
+Bereitstellung der genehmigten Rechnungen und der Belege zuhanden der
+Aufsichtsinstanzen: Ende Juli
+2 Als Termine für den Haushalt der Landeskirche gelten:
+1.
+Entscheid über das Budget und die Steueransätze in der ordentlichen Herbstsynode
+2.
+Genehmigung der Jahresrechnung in der ordentlichen Sommersynode
 
 7. Übergangs-und Schlussbestimmungen
 § 63
@@ -626,17 +611,15 @@ Verwaltungsvermögens
 2 Entstehen zu hohe Belastungen aus grossen Investitionen der letzten Jahre, können
 diese aufgrund ihrer Restnutzungsdauer abgeschrieben werden.
 3 Liegt der Restwert unter der Aktivierungsgrenze, so kann dieser direkt abgeschrieben werden.
-§ 64
-Übergangsregelung
-1 Die Umstellung auf die Rechnungslegung nach dieser Verordnung erfolgt spätestens auf den 1. Januar 2020. Auf diesen Zeitpunkt wird die Verordnung des Evangelischen Kirchenrates über die Verwaltung und das Rechnungswesen vom 2. September 2009 aufgehoben.
-2 Die Kirchgemeinden bestimmen den Zeitpunkt der Umstellung selbst.
-3 Mit der Umstellung werden die Bestimmungen dieser Verordnung für sie rechtswirksam.
+§ 64 *
+
+…
 
 15
 
 187.191
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 Änderungstabelle - Nach Paragraph
 Element
@@ -876,62 +859,88 @@ geändert
 49/2019
 49/2019
 
-V des evang. Kirchenrates - Verwaltung und Rechnungswesen
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
 Element
 § 60 Abs. 2
 § 60 Abs. 3
+§ 61 Abs. 1
+§ 61 Abs. 2
+§ 61 Abs. 3
+§ 61 Abs. 4
+§ 61a
+§ 64
 
 Beschluss
 20.11.2019
 20.11.2019
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
 
 Inkrafttreten
 01.01.2020
 01.01.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Änderung
 geändert
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
 
 187.191
 Amtsblatt
 49/2019
 49/2019
+41/2024
+41/2024
+41/2024
+41/2024
+41/2024
+41/2024
 
 17
 
-187.191
-Anhang
+Verordnung Kirchenrat – Verwaltung und Rechnungswesen
 
+187.191
+
+Anhang
 Kategorien
+Gebäude, Hochbauten
+Mobilien, Ausstattungen, Maschinen,
+Fahrzeuge sowie übrige Sachgüter
+Informatik- und Kommunikationssysteme
+Orgel(revision)
 
 Nutzungsdauer
 
-Abschreibungssatz
-linear
-
-Gebäude, Hochbauten
+Abschreibungssatz linear
 
 25 Jahre
 
 4%
 
-Mobilien, Ausstattungen,
-Maschinen, Fahrzeuge sowie
-übrige Sachgüter
-
 8 Jahre
 
 12,5%
 
-Informatikund Kommunikationssysteme
-
 4 Jahre
 
 25%
-
-Orgel(revision)
 
 20 Jahre
 
