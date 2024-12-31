@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/7931/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/8109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die direkten Kantonssteuern
 
 (DStG)
 
-vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2024)
+vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -349,7 +349,15 @@ beschliesst:
 
 <sup>2</sup> Als Einkünfte aus der beruflichen Vorsorge gelten insbesondere Leistungen aus Vorsorgekassen, aus Spar- und Gruppenversicherungen sowie aus Freizügigkeitspolicen.
 
-<sup>3</sup> Leibrenten sowie Einkünfte aus Verpfründung sind zu 40 % steuerbar.
+<sup>3</sup> Leibrentenversicherungen sowie Leibrenten- und Verpfründungsverträge sind im Umfang ihres Ertragsanteils steuerbar. Dieser bestimmt sich wie folgt:
+
+- a) Bei garantierten Leistungen aus Leibrentenversicherungen, die dem eidgenössischen Versicherungsvertragsgesetz vom 2. April 1908 (VVG) unterstehen, ist der im Zeitpunkt des Vertragsabschlusses auf der Grundlage von Artikel 36 Abs. 1 des eidgenössischen Versicherungsaufsichtsgesetzes vom 17. Dezember 2004 bestimmte maximale technische Zinssatz (m) während der gesamten Vertragsdauer massgebend:
+  -  Ist dieser Zinssatz grösser als null, so berechnet sich der Ertragsanteil, auf den nächstliegenden ganzen Prozentwert auf- oder abgerundet, wie folgt: Ertragsanteil = [1 - ((1 + m)²² - 1) / (22 · m · (1 + m)²³)] · 100 %;
+  -  Ist dieser Zinssatz negativ oder null, so beträgt der Ertragsanteil null Prozent.
+- b) Bei Überschussleistungen aus Leibrentenversicherungen, die dem VVG unterstehen, entspricht der Ertragsanteil 70 % dieser Leistungen.
+- c) Bei Leistungen aus ausländischen Leibrentenversicherungen, aus Leibrenten- und aus Verpfründungsverträgen ist die Höhe der um 0,5 Prozentpunkte erhöhten annualisierten Rendite zehnjähriger Bundesobligationen (r) während des betreffenden Steuerjahres und der neun vorangegangenen Jahre massgebend:
+  -  Ist diese Rendite grösser als null, so berechnet sich der Ertragsanteil, auf den nächstliegenden ganzen Prozentwert auf- oder abgerundet, wie folgt: Ertragsanteil = [1 - ((1 + r)²² - 1) / (22 · r · (1 + r)²³)] · 100 %;
+  -  Ist diese Rendite negativ oder null, so beträgt der Ertragsanteil null Prozent.
 
 <sup>4</sup> Artikel 25 Bst. b über die rückkaufsfähigen steuerfreien Kapitalversicherungen bleibt vorbehalten.
 
@@ -485,7 +493,7 @@ beschliesst:
 <sup>1</sup> Von den Einkünften werden abgezogen:
 
 - a) die privaten Schuldzinsen im Umfang der nach den Artikeln 21, 21a und 22 steuerbaren Vermögenserträge und weiterer 50'000 Franken. Nicht abzugsfähig sind Schuldzinsen für Darlehen, die eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonstwie nahestehenden natürlichen Person zu Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen;
-- b) die dauernden Lasten sowie 40 % der bezahlten Leibrenten;
+- b) die dauernden Lasten sowie der Ertragsanteil nach Artikel 23 Abs. 3 Bst c der Leistungen aus Leibrenten- und aus Verpfründungsverträgen;
 - c) die Unterhaltsbeiträge an den geschiedenen, gerichtlich oder tatsächlich getrennt lebenden Ehegatten sowie die Unterhaltsbeiträge an einen Elternteil für die unter dessen elterlicher Sorge stehenden Kinder, nicht jedoch Leistungen in Erfüllung anderer familienrechtlicher Unterhalts- oder Unterstützungspflichten;
 - d) die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge;
 - e) Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge bis zur Höhe der Beiträge, die der Bundesrat in Anwendung des Bundesgesetzes über die berufliche Vorsorge festlegt;
@@ -582,7 +590,7 @@ beschliesst:
 
 <sup>4</sup> Einkommensbruchteile werden auf den nächst tieferen Betrag von 100 Franken abgerundet.
 
-<sup>5</sup> Die steuerpflichtige Person, die infolge der Abzüge nach Artikel 36 von der Einkommenssteuer nicht betroffen wird, muss eine Mindeststeuer von 50 Franken entrichten. Diese Bestimmung gilt nicht für die steuerpflichtige Person, der der Abzug gemäss Artikel 36 Abs. 1 Bst. i gewährt wird.
+<sup>5</sup> …
 
 <sup>6</sup> Wenn Grundstücke in das Privatvermögen überführt werden, werden die auf diese Grundstücke entfallenden Steuern um 50 % herabgesetzt, wenn sie nicht innert 5 Jahren veräussert werden. Andernfalls wird eine Nachsteuer im Sinne der Artikel 192 ff. erhoben. Die Steuern werden auch um 50 % herabgesetzt, wenn Grundstücke nach der Überführung ins Privatvermögen unentgeltlich an die Kinder übertragen werden. Dieser Absatz gilt nicht, wenn Artikel 38b zur Anwendung kommt.
 
@@ -1520,7 +1528,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>1</sup> Die Kapitalsteuer wird zum Satz von 1 ‰ berechnet.
 
-<sup>2</sup> Für Eigenkapital, das auf Beteiligungsrechte nach Artikel 111 und 112 und auf Rechte nach Artikel 103a entfällt, wird sie zum Satz von 0,1 ‰ berechnet.
+<sup>2</sup> Für Eigenkapital, das auf Beteiligungsrechte nach Artikel 111 und 112, auf Rechte nach Artikel 103a und auf konzerninterne Darlehen entfällt, wird sie zum Satz von 0,1 ‰ berechnet.
 
 <sup>3</sup> Die von den Kapitalgesellschaften und Genossenschaften geschuldete Gewinnsteuer wird an die Kapitalsteuer angerechnet, maximal bis zur Höhe des Kapitalsteuerbetrags.
 
@@ -1666,6 +1674,8 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 - c) eine Strafbehörde es verlangt;
 - d) ein von der Direktion anerkanntes überwiegendes öffentliches Interesse dies verlangt.
 
+<sup>3</sup> Im Rahmen der Steuerhoheit der Konfessionsgemeinschaften nach Artikel 12 des Gesetzes vom 26. September 1990 über die Beziehungen zwischen den Konfessionsgemeinschaften und dem Staat unterliegen Personen, die in den Pfarreien (Kirchgemeinden) mit Aufgaben im Zusammenhang mit der Erhebung von Kirchensteuern betraut sind oder daran mitwirken, dem Steuergeheimnis.
+
 ###### Art. 140 Öffentlichkeit der Steuerregister
 
 <sup>1</sup> Die Register der ordentlichen Steuern, die den Steuerbetrag des Einkommens und des Vermögens enthalten, werden in den Gemeinden aufgelegt, wo sie während 2 Monaten pro Jahr von jeder im Kanton einkommens- und vermögenssteuerpflichtigen Person eingesehen werden können.
@@ -1762,9 +1772,11 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 147 Eröffnung
 
-<sup>1</sup> Veranlagungsverfügungen und Bussen werden der steuerpflichtigen Person schriftlich eröffnet; sie enthalten eine Rechtsmittelbelehrung. Die übrigen Verfügungen und Entscheide müssen zudem eine Begründung enthalten. Die Eröffnung erfolgt mit gewöhnlicher Postzustellung.
+<sup>1</sup> Veranlagungs- und Bussenverfügungen werden der steuerpflichtigen Person schriftlich eröffnet; sie enthalten eine Rechtsmittelbelehrung. Die übrigen Verfügungen und Entscheide müssen zudem eine Begründung enthalten. Die Eröffnung erfolgt mit Postzustellung. Mit dem ausdrücklichen schriftlichen Einverständnis der steuerpflichtigen Person kann die Eröffnung auf dem elektronischen Weg erfolgen.
 
 <sup>2</sup> Ist der Aufenthalt einer steuerpflichtigen Person unbekannt oder befindet sie sich im Ausland, ohne in der Schweiz einen Vertreter zu haben, so wird ihr eine Verfügung oder ein Entscheid rechtswirksam durch Publikation im Amtsblatt eröffnet.
+
+<sup>3</sup> Die Veröffentlichung im Amtsblatt nach Absatz 2 erfolgt nach den Vorschriften nach Artikel 9c des Gesetzes vom 16. Oktober 2001 über die Veröffentlichung der Erlasse und des Amtsblatts (VEG). Darin werden die verfügende Behörde, die betroffenen Steuern und Steuerperioden sowie die Rechtsmittel genannt. Es wird auch darauf hingewiesen, dass die steuerpflichtige Person die vollständige Verfügung bei der zuständigen Behörde einsehen kann.
 
 ###### Art. 148 Vertragliche Vertretung
 
@@ -1901,7 +1913,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 - a) Arbeitgeber über ihre Leistungen an Arbeitnehmer;
 - b) Gläubiger und Schuldner über Bestand, Höhe, Verzinsung und Sicherstellung von Forderungen;
-- c) Versicherer über den Rückkaufswert von Versicherungen und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen;
+- c) Versicherer über den Rückkaufswert von Versicherungen und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen; bei Leibrentenversicherungen, die dem VVG unterstehen, müssen sie zusätzlich das Abschlussjahr, die Höhe der garantierten Leibrente, den gesamten steuerbaren Ertragsanteil nach Artikel 23 Abs. 3 sowie die Überschussleistungen und den Ertragsanteil aus diesen Leistungen nach Artikel 23 Abs. 3 Bst. b ausweisen;
 - d) Treuhänder, Vermögensverwalter, Pfandgläubiger, Beauftragte und andere Personen, die Vermögen der steuerpflichtigen Person in Besitz oder in Verwaltung haben oder hatten, über dieses Vermögen und seine Erträgnisse;
 - e) Personen, die mit der steuerpflichtigen Person Geschäfte tätigen oder getätigt haben, über die beiderseitigen Ansprüche und Leistungen.
 
@@ -1921,7 +1933,8 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 - b) Einrichtungen der beruflichen Vorsorge und der gebundenen Selbstvorsorge über die den Vorsorgenehmern oder Begünstigten erbrachten Leistungen;
 - c) einfache Gesellschaften und Personengesellschaften über alle Verhältnisse, die für die Veranlagung der Teilhaber von Bedeutung sind, insbesondere über ihren Anteil an Einkommen und Vermögen der Gesellschaft;
 - d) Arbeitgeber über die Löhne, Spesenvergütungen und andere Leistungen; die Angaben sind auf amtlichem Formular oder in einer anderen von der kantonalen Steuerverwaltung genehmigten Form einzureichen;
-- e) Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben.
+- e) Arbeitgeber, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, über alle für deren Veranlagung notwendigen Angaben;
+- f) Arbeitslosenkassen über ausgerichtete Entschädigungen gemäss Artikel 30 Abs. 1 der Verordnung vom 31. August 1983 über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVlV).
 
 <sup>2</sup> Der steuerpflichtigen Person ist ein Doppel der Bescheinigung zuzustellen.
 
@@ -3269,6 +3282,19 @@ BL/AGS 2000 f 267 / d 259
 | 12.10.2023 | Art. 205 Abs. 5 | aufgehoben | 01.01.2024 | 2023_086 |
 | 12.10.2023 | Art. 208 Abs. 3 | geändert | 01.01.2024 | 2023_086 |
 | 12.10.2023 | Art. 217 Abs. 2 | eingefügt | 01.01.2024 | 2023_086 |
+| 20.11.2024 | Art. 23 Abs. 3 | geändert | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 23 Abs. 3, a) | eingefügt | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 23 Abs. 3, b) | eingefügt | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 23 Abs. 3, c) | eingefügt | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 34 Abs. 1, b) | geändert | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 37 Abs. 5 | aufgehoben | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 121 Abs. 2 | geändert | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 139 Abs. 3 | eingefügt | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 147 Abs. 1 | geändert | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 147 Abs. 3 | eingefügt | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 160 Abs. 1, c) | geändert | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 162 Abs. 1, e) | geändert | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 162 Abs. 1, f) | eingefügt | 01.01.2025 | 2024_097 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -3308,6 +3334,10 @@ BL/AGS 2000 f 267 / d 259
 | Art. 21 Abs. 8 | eingefügt | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 21a | eingefügt | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 21a Abs. 1, b) | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 23 Abs. 3 | geändert | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 23 Abs. 3, a) | eingefügt | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 23 Abs. 3, b) | eingefügt | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 23 Abs. 3, c) | eingefügt | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 24 | geändert | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 24 Abs. 1, e) | aufgehoben | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 25 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
@@ -3347,6 +3377,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 34 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 34 | geändert | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 34 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 34 Abs. 1, b) | geändert | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 34 Abs. 3 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 34 Abs. 4 | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 34a | eingefügt | 03.11.2006 | 01.01.2007 | 2006_138 |
@@ -3397,6 +3428,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 37 Abs. 1, Tabelle, "von 13,1097 bis 13,4997" | umbenannt | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 37 Abs. 1, Tabelle, "von 13,1097 bis 13,4997" / "Fr." | geändert | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 37 Abs. 1, Tabelle, "13,5000" / "Fr." | geändert | 12.10.2022 | 01.01.2023 | 2022_108 |
+| Art. 37 Abs. 5 | aufgehoben | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 37 Abs. 6 | geändert | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 38a | eingefügt | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 38b | eingefügt | 05.09.2008 | 01.01.2009 | 2008_101 |
@@ -3543,6 +3575,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 121 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 121 Abs. 1 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 121 Abs. 2 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 121 Abs. 2 | geändert | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 121 Abs. 3 | eingefügt | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 122 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 122 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
@@ -3565,6 +3598,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 137a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 137b | eingefügt | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 139 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 139 Abs. 3 | eingefügt | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 140 Abs. 7 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 142 Abs. 2a | eingefügt | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 143 | Titel geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
@@ -3576,6 +3610,8 @@ BL/AGS 2000 f 267 / d 259
 | Art. 143 Abs. 6 | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143a | eingefügt | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 147 Abs. 1 | geändert | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 147 Abs. 1 | geändert | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 147 Abs. 3 | eingefügt | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 149 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 150 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 150 | geändert | 11.10.2017 | 01.01.2018 | 2017_085 |
@@ -3587,8 +3623,11 @@ BL/AGS 2000 f 267 / d 259
 | Art. 158 Abs. 2 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 158 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 159 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 160 Abs. 1, c) | geändert | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 162 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 162 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 162 Abs. 1, e) | geändert | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 162 Abs. 1, f) | eingefügt | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 170a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 170b | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 171 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |

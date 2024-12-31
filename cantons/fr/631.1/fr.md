@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/7931/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/8109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les impôts cantonaux directs
 
 (LICD)
 
-du 06.06.2000 (version entrée en vigueur le 01.01.2024)
+du 06.06.2000 (version entrée en vigueur le 01.01.2025)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -349,7 +349,15 @@ Décrète:
 
 <sup>2</sup> Sont notamment considérées comme revenus provenant d'institutions de prévoyance professionnelle les prestations des caisses de prévoyance, des assurances d'épargne et de groupe ainsi que des polices de libre-passage.
 
-<sup>3</sup> Les rentes viagères et les revenus provenant de contrats d'entretien viager sont imposables à raison de 40 %.
+<sup>3</sup> Les assurances de rentes viagères ainsi que les contrats de rentes viagères et d'entretien viager sont imposables à raison de leur part de rendement. Celle-ci se détermine comme suit:
+
+- a) pour les prestations garanties provenant d'assurances de rentes viagères soumises à la loi fédérale du 2 avril 1908 sur le contrat d'assurance (LCA), le taux d'intérêt technique maximal (m) défini conformément à l'article 36 al. 1 de la loi fédérale du 17 décembre 2004 sur la surveillance des assurances qui était applicable à la conclusion du contrat est déterminant pendant toute la durée de celui-ci:
+  -  si le taux d'intérêt est supérieur à zéro, la part de rendement se calcule au moyen de la formule suivante, en arrondissant le résultat au pourcentage entier le plus proche: part de rendement = [1 - ((1 + m)²² - 1) / (22 · m · (1 + m)²³)] · 100 %;
+  -  si le taux d'intérêt est nul ou négatif, la part de rendement est de 0 %.
+- b) pour les prestations excédentaires réalisées sur les assurances de rentes viagères qui sont soumises à la LCA, elle est de 70 %;
+- c) pour les prestations provenant d'assurances de rentes viagères étrangères ou de contrats de rentes viagères ou d'entretien viager, le rendement annualisé, augmenté de 0,5 point de pourcentage, des obligations émises par la Confédération pour une période de dix ans (r) au cours de l'année fiscale concernée et des neuf années précédentes est déterminant:
+  -  si le rendement est supérieur à zéro, la part de rendement se calcule au moyen de la formule suivante, en arrondissant le résultat au pourcentage entier le plus proche: part de rendement = [1 - ((1 + r)²² - 1) / (22 · r · (1 + r)²³)] · 100 %;
+  -  si le rendement est nul ou négatif, la part de rendement vaut 0 %.
 
 <sup>4</sup> L'article 25 let. b relatif aux assurances susceptibles de rachat exonérées est réservé.
 
@@ -485,7 +493,7 @@ Décrète:
 <sup>1</sup> Sont déduits du revenu:
 
 - a) les intérêts passifs privés à concurrence du rendement imposable de la fortune au sens des articles 21, 21a et 22, augmenté d'un montant de 50'000 francs. Ne sont pas déductibles les intérêts des prêts qu'une société de capitaux accorde à une personne physique avec laquelle elle a des liens étroits ou qui détient une part importante de son capital à des conditions nettement plus avantageuses que celles qui sont habituellement proposées aux tiers;
-- b) les charges durables et 40 % des rentes viagères versées par le débirentier;
+- b) les charges durables et la part de rendement au sens de l'article 23 al. 3 let. c des prestations fondées sur des contrats de rentes viagères ou de contrats d'entretien viager;
 - c) la pension alimentaire versée au conjoint divorcé, séparé judiciairement ou de fait ainsi que les contributions d'entretien versées à l'un des parents pour les enfants sur lesquels il a l'autorité parentale, à l'exclusion toutefois des prestations versées en exécution d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille;
 - d) les primes, cotisations et montants légaux, statutaires ou réglementaires versés à l'assurance-vieillesse et survivants, à l'assurance-invalidité et à des institutions de la prévoyance professionnelle;
 - e) les primes, cotisations et montants versés en vue de l'acquisition de droits contractuels dans des formes reconnues de la prévoyance individuelle liée, jusqu'à concurrence des montants fixés par le Conseil fédéral en application de la législation fédérale sur la prévoyance professionnelle;
@@ -582,7 +590,7 @@ Décrète:
 
 <sup>4</sup> Les fractions de revenu sont arrondies aux 100 francs inférieurs.
 
-<sup>5</sup> Le contribuable qui, par l'effet des déductions sociales prévues à l'article 36, n'est pas atteint par l'impôt sur le revenu doit un impôt minimal de 50 francs. Cette règle n'est pas applicable si le contribuable bénéficie de la déduction de l'article 36 al. 1 let. i.
+<sup>5</sup> …
 
 <sup>6</sup> Lorsque des immeubles sont transférés dans la fortune privée, un abattement de 50 % est accordé sur la part de l'impôt afférent auxdits immeubles si leur aliénation n'intervient pas dans les cinq ans. Dans le cas contraire, l'impôt est rappelé en application des articles 192 et suivants. L'abattement de 50 % est également accordé en cas de transfert à titre gratuit aux enfants, suite au transfert dans la fortune privée. Le présent alinéa ne s'applique pas en cas d'application de l'article 38b.
 
@@ -1520,7 +1528,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>1</sup> L'impôt sur le capital est calculé au taux de 1 ‰.
 
-<sup>2</sup> Il est calculé au taux de 0,1 ‰ pour le capital propre afférent aux droits de participation visés aux articles 111 et 112 et aux droits visés à l'article 103a.
+<sup>2</sup> Il est calculé au taux de 0,1 ‰ pour le capital propre afférent aux droits de participation visés aux articles 111 et 112, aux droits visés à l'article 103a ainsi qu'aux prêts consentis à des sociétés du groupe.
 
 <sup>3</sup> L'impôt sur le bénéfice dû par les sociétés de capitaux et les sociétés coopératives est imputé à l'impôt sur le capital, au maximum jusqu'à concurrence de ce dernier.
 
@@ -1666,6 +1674,8 @@ sont soumises à l'impôt à la source sur ces prestations.
 - c) une autorité pénale le demande;
 - d) un intérêt public prépondérant, reconnu par la Direction, le commande.
 
+<sup>3</sup> Dans le cadre de leur souveraineté fiscale au sens de l'article 12 de la loi du 26 septembre 1990 concernant les rapports entre les communautés confessionnelles et l'Etat, les personnes qui, dans les paroisses, sont chargées de tâches en relation avec le prélèvement des impôts ecclésiastiques ou qui y collaborent sont soumises au secret fiscal.
+
 ###### Art. 140 Publicité des registres de l'impôt
 
 <sup>1</sup> Les registres de l'impôt ordinaire contenant la mention de la cote d'impôt sur le revenu et la fortune sont déposés dans les communes, où ils peuvent être consultés, pendant deux mois par an, par toute personne ayant qualité de contribuable à l'impôt cantonal sur le revenu et la fortune.
@@ -1762,9 +1772,11 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 ###### Art. 147 Notification
 
-<sup>1</sup> Les décisions de taxation et les amendes sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés. La notification se fait par courrier normal.
+<sup>1</sup> Les décisions de taxation et les amendes sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés. La notification se fait par courrier postal. Avec l'accord exprès et écrit du contribuable, elle peut également se faire par voie électronique.
 
 <sup>2</sup> Lorsque le contribuable n'a pas de domicile connu ou qu'il se trouve à l'étranger, sans avoir de représentant en Suisse, les décisions et prononcés lui sont notifiés valablement par publication dans la Feuille officielle.
+
+<sup>3</sup> La publication dans la Feuille officielle prévue par l'alinéa 2 a lieu dans le respect des règles fixées à l'article 9c de la loi du 16 octobre 2001 sur la publication des actes législatifs et de la Feuille officielle (LPAL). Elle mentionne le nom de l'autorité qui a rendu la décision, les impôts et les périodes fiscales concernés ainsi que les voies de droit. Elle précise en outre que le contribuable peut consulter la décision complète auprès de l'autorité compétente.
 
 ###### Art. 148 Représentation contractuelle
 
@@ -1901,7 +1913,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 - a) l'employeur, sur ses prestations au travailleur;
 - b) les créanciers et les débiteurs, sur l'état, le montant, les intérêts des dettes et créances ainsi que sur les sûretés dont elles sont assorties;
-- c) les assureurs, sur la valeur de rachat des assurances et sur les prestations payées ou dues en vertu de contrats d'assurance;
+- c) les assureurs, sur la valeur de rachat des assurances et sur les prestations payées ou dues en vertu de contrats d'assurance; pour les assurances de rentes viagères soumises à la LCA, ils doivent fournir en outre une attestation sur l'année de la conclusion du contrat, sur le montant de la rente viagère garantie, sur la part totale de rendement imposable au sens de l'article 23 al. 3 ainsi que sur les prestations excédentaires et la part de rendement provenant de ces prestations au sens de l'article 23 al. 3 let. b;
 - d) les fiduciaires, gérants de fortune, créanciers gagistes, mandataires et autres personnes qui ont ou avaient la possession ou l'administration de la fortune du contribuable, sur cette fortune et ses revenus;
 - e) les personnes qui sont ou étaient en relations d'affaires avec le contribuable, sur leurs prétentions et prestations réciproques.
 
@@ -1921,7 +1933,8 @@ sont soumises à l'impôt à la source sur ces prestations.
 - b) les institutions de prévoyance professionnelle et de prévoyance individuelle liée, sur les prestations fournies à leurs preneurs de prévoyance ou bénéficiaires;
 - c) les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l'importance pour la taxation de leurs associés, notamment sur les parts de ces derniers au revenu et à la fortune de la société;
 - d) les employeurs, sur les salaires, les bonifications de frais et autres prestations; ces attestations doivent être remplies sur formule officielle ou sous toute autre forme agréée par le Service cantonal des contributions;
-- e) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation.
+- e) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation;
+- f) les caisses de chômage, sur les indemnités versées en application de l'article 30 al. 1 de l'ordonnance fédérale du 31 août 1983 sur l'assurance-chômage (OACI).
 
 <sup>2</sup> Un double de l'attestation doit être adressé au contribuable.
 
@@ -3267,6 +3280,19 @@ BL/AGS 2000 f 267 / d 259
 | 12.10.2023 | Art. 205 al. 5 | abrogé | 01.01.2024 | 2023_086 |
 | 12.10.2023 | Art. 208 al. 3 | modifié | 01.01.2024 | 2023_086 |
 | 12.10.2023 | Art. 217 al. 2 | introduit | 01.01.2024 | 2023_086 |
+| 20.11.2024 | Art. 23 al. 3 | modifié | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 23 al. 3, a) | introduit | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 23 al. 3, b) | introduit | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 23 al. 3, c) | introduit | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 34 al. 1, b) | modifié | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 37 al. 5 | abrogé | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 121 al. 2 | modifié | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 139 al. 3 | introduit | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 147 al. 1 | modifié | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 147 al. 3 | introduit | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 160 al. 1, c) | modifié | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 162 al. 1, e) | modifié | 01.01.2025 | 2024_097 |
+| 20.11.2024 | Art. 162 al. 1, f) | introduit | 01.01.2025 | 2024_097 |
 
 # Tableau des modifications – Par article
 
@@ -3306,6 +3332,10 @@ BL/AGS 2000 f 267 / d 259
 | Art. 21 al. 8 | introduit | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 21a | introduit | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 21a al. 1, b) | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 23 al. 3 | modifié | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 23 al. 3, a) | introduit | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 23 al. 3, b) | introduit | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 23 al. 3, c) | introduit | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 24 | modifié | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 24 al. 1, e) | abrogé | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 25 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
@@ -3345,6 +3375,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 34 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 34 | modifié | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 34 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 34 al. 1, b) | modifié | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 34 al. 3 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 34 al. 4 | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 34a | introduit | 03.11.2006 | 01.01.2007 | 2006_138 |
@@ -3395,6 +3426,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 37 al. 1, Tableau, "de 13,1097 à 13,4997" | renommé | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 37 al. 1, Tableau, "de 13,1097 à 13,4997" / "Fr." | modifié | 12.10.2022 | 01.01.2023 | 2022_108 |
 | Art. 37 al. 1, Tableau, "13,5000" / "Fr." | modifié | 12.10.2022 | 01.01.2023 | 2022_108 |
+| Art. 37 al. 5 | abrogé | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 37 al. 6 | modifié | 03.11.2021 | 01.01.2022 | 2021_142 |
 | Art. 38a | introduit | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 38b | introduit | 05.09.2008 | 01.01.2009 | 2008_101 |
@@ -3541,6 +3573,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 121 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 121 al. 1 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 121 al. 2 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 121 al. 2 | modifié | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 121 al. 3 | introduit | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 122 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 122 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
@@ -3563,6 +3596,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 137a | introduit | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 137b | introduit | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 139 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 139 al. 3 | introduit | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 140 al. 7 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 142 al. 2a | introduit | 12.10.2023 | 01.01.2024 | 2023_086 |
 | Art. 143 | titre modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
@@ -3574,6 +3608,8 @@ BL/AGS 2000 f 267 / d 259
 | Art. 143 al. 6 | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 143a | introduit | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 147 al. 1 | modifié | 06.10.2021 | 01.01.2022 | 2021_120 |
+| Art. 147 al. 1 | modifié | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 147 al. 3 | introduit | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 149 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 150 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 150 | modifié | 11.10.2017 | 01.01.2018 | 2017_085 |
@@ -3585,8 +3621,11 @@ BL/AGS 2000 f 267 / d 259
 | Art. 158 al. 2 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
 | Art. 158 al. 3 | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 159 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 160 al. 1, c) | modifié | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 162 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 162 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 162 al. 1, e) | modifié | 20.11.2024 | 01.01.2025 | 2024_097 |
+| Art. 162 al. 1, f) | introduit | 20.11.2024 | 01.01.2025 | 2024_097 |
 | Art. 170a | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 170b | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 171 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
