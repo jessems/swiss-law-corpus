@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "850.2"
 title: "Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung"
 lang: "de"
-version: "2015-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.2/versions/1363/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.2/versions/3350/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18722"
 format: "lexwork"
 ---
 
 850.2
 
-Gesetz<br>über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung
+Gesetz<br>über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung \*
 
-vom 08.04.2004 (Stand 01.01.2015)
+(HarmG)
+
+vom 08.04.2004 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -41,7 +43,8 @@ verordnet:
 - d) \* …
 - e) der Massnahmen zugunsten von Arbeitslosen;
 - f) der Eingliederung und der Sozialhilfe;
-- g) \* der Eingliederung von Behinderten;
+- g) \* der Eingliederung von Menschen mit Behinderungen;
+- h) \* der finanziellen Unterstützung für Zahnbehandlungen
 
 festgelegt sind.
 
@@ -88,15 +91,21 @@ CSW BO/Abl. 19/2004, 53/2004
 | 15.09.2011 | 01.01.2015 | Art. 3 Abs. 1 | geändert | BO/Abl. 38/2011, 43/2014 |
 | 15.09.2011 | 01.01.2015 | Art. 3 Abs. 2, a) | geändert | BO/Abl. 38/2011, 43/2014 |
 | 15.09.2011 | 01.01.2015 | Art. 3 Abs. 2, b) | geändert | BO/Abl. 38/2011, 43/2014 |
+| 14.03.2024 | 01.01.2025 | Erlasstitel | geändert | RO/AGS 2024-101 |
+| 14.03.2024 | 01.01.2025 | Art. 2 Abs. 1, g) | geändert | RO/AGS 2024-101 |
+| 14.03.2024 | 01.01.2025 | Art. 2 Abs. 1, h) | eingefügt | RO/AGS 2024-101 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 08.04.2004 | 01.01.2005 | Erstfassung | BO/Abl. 19/2004, 53/2004 |
+| Erlasstitel | 14.03.2024 | 01.01.2025 | geändert | RO/AGS 2024-101 |
 | Art. 2 Abs. 1, c) | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
 | Art. 2 Abs. 1, d) | 16.06.2010 | 01.01.2011 | aufgehoben | BO/Abl. 28/2010, 51/2010 |
 | Art. 2 Abs. 1, g) | 16.06.2010 | 01.01.2011 | eingefügt | BO/Abl. 28/2010, 51/2010 |
+| Art. 2 Abs. 1, g) | 14.03.2024 | 01.01.2025 | geändert | RO/AGS 2024-101 |
+| Art. 2 Abs. 1, h) | 14.03.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-101 |
 | Art. 3 Abs. 1 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
 | Art. 3 Abs. 1 | 15.09.2011 | 01.01.2015 | geändert | BO/Abl. 38/2011, 43/2014 |
 | Art. 3 Abs. 2, a) | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010, 51/2010 |
