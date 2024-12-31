@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.2"
 title: "Einführungsgesetz zum Ordnungsbussengesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/244875/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19746"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 d'application de la loi sur les amendes
 d'ordre
 (LALAO)
-du 13.09.2019 (état 01.01.2020)
+du 13.09.2019 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 3 lettre a et 42 alinéa 2 de la Constitution cantonale;
@@ -44,7 +44,7 @@ Organes compétents
 a) Procédure simplifiée
 
 Les organes suivants sont compétents pour percevoir l'amende d'ordre et
-procéder aux actes prévus par la procédure dite de l'amende d'ordre:
+procéder aux actes prévus par la procédure dite de l'amende d'ordre: *
 1
 
 a)
@@ -63,53 +63,45 @@ loi fédérale sur les étrangers et l'intégration du 16 décembre 2005
 
 312.2
 c)
-d)
-
-e)
-
-f)
-g)
-
-h)
-i)
-
-j)
-k)
-
-l)
-m)
-
-n)
-
-o)
-
-2
 
 loi sur l'asile du 26 juin 1998 (LAsi): la police cantonale et les polices
 municipales;
+d)
 loi fédérale contre la concurrence déloyale du 19 décembre 1986
 (LCD): l'inspecteur de la section commerce, patentes et main-d'œuvre
 étrangère du service de l'industrie, du commerce et du travail;
+e)
 loi fédérale sur la protection de la nature et du paysage du 1 er juillet
 1966 (LPN): la police cantonale et les polices municipales; les gardeschasse; les gardes-pêche; les gardes forestiers;
+f)
 loi fédérale sur les armes, les accessoires d'arme et les munitions du
 20 juin 1997 (LArm): la police cantonale;
+g)
 loi fédérale concernant la redevance pour l'utilisation des routes nationales du 19 mars 2010 (LVA): la police cantonale et les polices municipales;
+h)
 loi fédérale sur la navigation intérieure du 3 octobre 1975 (LNI): la police cantonale;
+i)
 loi fédérale sur les stupéfiants et les substances psychotropes du 3 octobre 1951 (LStup): les autorités compétentes selon l'article 16 alinéa
 3 de l'ordonnance sur les addictions du 30 mai 2012;
+j)
 loi sur la protection de l'environnement du 7 octobre 1983 (LPE): la police cantonale et les polices municipales;
+k)
 loi fédérale sur la protection contre le tabagisme passif du 3 octobre
 2008: la police cantonale et les polices municipales ainsi que les services désignés par la commission consultative en matière de protection contre le tabagisme passif pour inspecter les lieux assujettis à l'interdiction de fumer;
+l)
 loi sur les forêts du 4 octobre 1991 (LFo): les gardes forestiers;
-loi sur la chasse et la protection des mammifères et oiseaux sauvages
+m) loi sur la chasse et la protection des mammifères et oiseaux sauvages
 du 20 juin 1986 (LChP): la police cantonale et les polices municipales;
 les gardes-chasse; les gardes-pêche; les gardes forestiers;
+n)
 loi fédérale sur la pêche du 21 juin 1991 (LFSP): la police cantonale et
 les polices municipales; les gardes-chasse; les gardes-pêche; les
 gardes forestiers;
-loi fédérale sur le commerce itinérant du 23 mars 2001: la police cantonale et les polices municipales; l'inspecteur de la section commerce,
-patentes et main-d'œuvre étrangère du service de l'industrie, du commerce et du travail.
+o) * loi fédérale sur le commerce itinérant du 23 mars 2001: la police cantonale et les polices municipales; l'inspecteur de la section commerce,
+patentes et main-d'œuvre étrangère du service de l'industrie, du commerce et du travail;
+p) * loi fédérale sur l’interdiction de se dissimuler le visage du 29 septembre 2023 (LIDV): la police cantonale et les polices municipales.
+
+2
 
 312.2
 Art. 3
@@ -141,21 +133,45 @@ par les organes communaux revient aux communes.
 Tableau des modifications par date de décision
 Adoption
 Entrée en vigueur Elément
-Modification
-Source publication
 13.09.2019 01.01.2020
-Acte législatif première version RO/AGS 2019-090, 2019091
+Acte législatif
+12.09.2024 01.01.2025
+12.09.2024 01.01.2025
+12.09.2024 01.01.2025
 
 4
+
+Modification
+Source publication
+première version RO/AGS 2019-090, 2019091
+Art. 2 al. 1
+modifié
+RO/AGS 2024-137
+Art. 2 al. 1, o) modifié
+RO/AGS 2024-137
+Art. 2 al. 1, p) introduit
+RO/AGS 2024-137
 
 312.2
 
 Tableau des modifications par disposition
 Elément
+Acte législatif
+
 Adoption
 Entrée en vigueur Modification
 Source publication
-Acte législatif 13.09.2019 01.01.2020
+13.09.2019 01.01.2020
 première version RO/AGS 2019-090, 2019091
+Art. 2 al. 1
+12.09.2024 01.01.2025
+modifié
+RO/AGS 2024-137
+Art. 2 al. 1, o) 12.09.2024 01.01.2025
+modifié
+RO/AGS 2024-137
+Art. 2 al. 1, p) 12.09.2024 01.01.2025
+introduit
+RO/AGS 2024-137
 
 5
