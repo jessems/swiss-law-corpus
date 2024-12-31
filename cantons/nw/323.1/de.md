@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "323.1"
 title: "Gesetz über die Aktenführung und die Archivierung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/229350/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12772"
 format: "pdf"
 ---
@@ -13,11 +13,12 @@ format: "pdf"
 Gesetz
 über die Aktenführung und die Archivierung *
 (Archivierungsgesetz, ArchG)
-vom 17. Dezember 2008 (Stand 1. Januar 2021)
+vom 17. Dezember 2008 (Stand 1. Januar 2025)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 23, 24 und 60 der Kantonsverfassung,
 beschliesst:
+
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -314,12 +315,14 @@ Art. 20
 
 Einsichtsrecht
 
-Das Archivgut ist nach Ablauf der Schutzfrist für die Öffentlichkeit frei
-zugänglich.
+Die Organe können Archivgut, das sie oder ihre Rechtsvorgängerinnen
+und Rechtsvorgänger abgeliefert haben, jederzeit einsehen, wenn dies
+zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist oder im Interesse einer betroffenen Person liegt. *
 1
 
-Die Organe können Archivgut, das sie oder ihre Rechtsvorgänger abgeliefert haben, jederzeit einsehen, wenn dies zur Erfüllung ihrer gesetzlichen Aufgaben erforderlich ist oder im Interesse einer betroffenen
-Person liegt.
+Die Archive machen das Archivgut und die dazugehörenden Verzeichnungsdaten nach dem Ablauf der massgebenden Schutzfrist für die Öffentlichkeit frei zugänglich. Dieser Zugang kann auch im Internet
+gewährt werden, wenn mit geeigneten Massnahmen der automatisierte
+Bezug von Personendaten verhindert wird. *
 2
 
 Art. 21
@@ -595,6 +598,7 @@ Datum des Inkrafttretens: 1. Mai 2009
 10
 
 323.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -646,9 +650,30 @@ geändert
 
 A 2020, 1384, 1846
 
+30.08.2023
+
+01.01.2025
+
+Art. 20 Abs. 1
+
+geändert
+
+2024-041
+
+30.08.2023
+
+01.01.2025
+
+Art. 20 Abs. 2
+
+geändert
+
+2024-041
+
 11
 
 323.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -679,6 +704,26 @@ Erlasstitel
 geändert
 
 A 2015, 881, 1338
+
+Art. 20 Abs. 1
+
+30.08.2023
+
+01.01.2025
+
+geändert
+
+2024-041
+
+Art. 20 Abs. 2
+
+30.08.2023
+
+01.01.2025
+
+geändert
+
+2024-041
 
 Art. 29 Abs. 3, 9.
 
