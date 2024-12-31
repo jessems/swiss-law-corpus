@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "380.300"
 title: "Gesetz über soziale Einrichtungen"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/239697/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255160/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17465"
 format: "pdf-layout"
 ---
@@ -37,9 +37,9 @@ beschliesst:
 
 - a) stationäre Einrichtungen für:
   - 1. Menschen mit Behinderungen (Behindertenheime, Tagesstätten, Werkstätten);
-  - 2. Betagte und Pflegebedürftige (Alters- und Pflegeheime);
-  - 3. Kinder und Jugendliche, die einer besonderen Behandlung oder Betreuung bedürfen (Kinder- und Jugendheime, Pflegefamilien);
-  - 4. Personen in besonderen Notlagen (Notunterkünfte, Frauenhäuser);
+    - 2. Betagte und Pflegebedürftige (Alters- und Pflegeheime);
+    - 3. Kinder und Jugendliche, die einer besonderen Behandlung oder Betreuung bedürfen (Kinder- und Jugendheime, Pflegefamilien);
+    - 4. Personen in besonderen Notlagen (Notunterkünfte, Frauenhäuser);
 - b) Einrichtungen für ambulante Hilfen für Kinder und Jugendliche, die einer besonderen Behandlung oder Betreuung bedürfen, soweit sie berufsmässig erbracht werden (ambulante Familienbegleitung).
 
 <sup>2</sup> Der Regierungsrat bezeichnet die sozialen Einrichtungen, die diesem Gesetz unterstehen.
@@ -187,17 +187,7 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Errichtungen f�
 
 <sup>2</sup> Die Betriebsbeiträge sind Leistungspauschalen und werden zusammen mit einer Leistungsvereinbarung als Globalkredite oder -budgets gesprochen.
 
-###### § 19[^25] 3. Einrichtungen für Betagte und Pflegebedürftige – a) Baubeiträge
-
-<sup>1</sup> Der Kanton fördert den Neu- und Umbau von Alters- und Pflegeheimen durch Gewährung von Beiträgen an die Gemeinden sowie an private gemeinnützige Einrichtungen.
-
-<sup>2</sup> Kantonsbeiträge werden nur gewährt, wenn das Bauvorhaben einem kommunalen oder regionalen Bedürfnis und der kantonalen Bedarfsplanung entspricht und sich die Standortgemeinde oder die interessierten Gemeinden des Einzugsgebietes an den Baukosten angemessen beteiligen.
-
-<sup>3</sup> Der Kantonsbeitrag beträgt maximal 20% der anrechenbaren Baukosten.
-
-<sup>4</sup> Der Regierungsrat regelt die Höhe der anrechenbaren Baukosten und entscheidet endgültig über den Kantonsbeitrag.
-
-<sup>5</sup> Der Regierungsrat kann die Beitragsgewährung auf Alterswohnungen mit Pflegeleistungen, Pflegewohngruppen oder ähnliche Formen des betreuten Wohnens ausdehnen.
+###### § 19[^25] 3. Einrichtungen für Betagte und Pflegebedürftige
 
 ###### § 19a[^26] b) Finanzierung der Pflegeleistungen
 
@@ -212,11 +202,7 @@ Die Gemeinden planen, errichten und betreiben die erforderlichen Errichtungen f�
 - c) die vorrangige Anrechnung von Leistungen gemäss dem Versicherungsvertragsgesetz[^27] und Ergänzungsleistungen gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,[^28]
 - d) das Durchführungs- und Abrechnungsverfahren.
 
-###### § 20[^29] 4. Einrichtungen für Kinder und Jugendliche – a) Baubeiträge
-
-<sup>1</sup> Der Kanton kann Beiträge an den Neu- und Umbau von Kinder- und Jugendheimen gewähren, wenn ein Bedürfnis nachgewiesen ist und sich die Gemeinden angemessen beteiligen.
-
-<sup>2</sup> Der Regierungsrat regelt die Höhe der anrechenbaren Baukosten und entscheidet endgültig über den Kantonsbeitrag.
+###### § 20[^29] 4. Einrichtungen für Kinder und Jugendliche
 
 ###### § 20a[^30] b) Leistungsabgeltungen
 
@@ -332,11 +318,17 @@ Die Finanzierung von stationären Einrichtungen gemäss § 20a dauert bis zum vo
 
 <sup>6</sup> Die Festsetzung der Kosten bei einer Kostenübernahme sowie die Kostenabwicklung richten sich nach § 20f f.
 
+###### § 25a[^42] c) Teilrevision 2023
+
+<sup>1</sup> Gesuche für Baubeiträge für soziale Einrichtungen, die zum Zeitpunkt des Inkrafttretens der Änderung vom 25. Oktober 2023[^43] hängig sind, werden nach bisherigem Recht behandelt.
+
+<sup>2</sup> Gesuche gelten als hängig, wenn eine Beitragszusicherung für den Kantonsbeitrag vorliegt.
+
 ###### § 26 3. Aufhebung und Änderung von Erlassen
 
-<sup>1</sup> Das Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte[^42] wird aufgehoben.
+<sup>1</sup> Das Gesetz über Beiträge an Werkstätten und Wohnheime für Behinderte[^44] wird aufgehoben.
 
-<sup>2</sup> Das Gesetz über die Sozialhilfe vom 18. Mai 1983[^43] wird wie folgt geändert:
+<sup>2</sup> Das Gesetz über die Sozialhilfe vom 18. Mai 1983[^45] wird wie folgt geändert:
 
 § 12 Abs. 2 (neu)
 
@@ -350,15 +342,15 @@ Die Finanzierung von stationären Einrichtungen gemäss § 20a dauert bis zum vo
 
 § 39a (neu) Übergangsbestimmung zur Änderung vom 28. März 2007 Sind Baubeiträge nach diesem Gesetz geleistet worden, so sind bei Zweckentfremdung eines Heims die Beiträge der öffentlichen Hand durch den Beitragsempfänger zurückzuerstatten. Die Rückerstattungspflicht erlischt nach 20 Jahren seit Baubeginn. Die Höhe der Rückerstattung richtet sich nach der Dauer der zweckentfremdeten Benützung.
 
-###### § 27[^44] 4. Referendum, Publikation, Inkrafttreten
+###### § 27[^46] 4. Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^45]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^47]
 
-[^1]: GS 21-124 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aj), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. April 2022 (KiBeG, GS 26-77a) und vom 30. Juni 2022 (GS 26-85).
+[^1]: GS 21-124 mit Änderungen vom 20. Mai 2010 (KRB Neuordnung Pflegefinanzierung, GS 22-102b), vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80aj), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. April 2022 (KiBeG, GS 26-77a), vom 30. Juni 2022 (GS 26-85) und vom 25. Oktober 2023 (Gesetz über den Finanzausgleich, GS 27-19e).
 [^2]: Angenommen in der Volksabstimmung vom 17. Juni 2007 mit 20 537 Ja gegen 9004 Nein (Abl 2007 1088).
 [^3]: Abs. 1 und 3 in der Fassung vom 30. Juni 2022.
 [^4]: SRSZ 571.110.
@@ -382,11 +374,11 @@ Die Finanzierung von stationären Einrichtungen gemäss § 20a dauert bis zum vo
 [^22]: Abs. 1 in der Fassung vom 30. Juni 2022.
 [^23]: Abs. 1 in der Fassung vom 30. Juni 2022.
 [^24]: SRSZ 380.311.1.
-[^25]: Überschrift in der Fassung vom 20. Mai 2010.
+[^25]: Aufgehoben am 25. Oktober 2023; Überschrift der Systematik halber stehengelassen.
 [^26]: Neu eingefügt am 20. Mai 2010.
 [^27]: Bundesgesetz über den Versicherungsvertrag vom 2. April 1908, SR 221.229.1.
 [^28]: SR 831.30.
-[^29]: Abs. 1 und 2 in der Fassung vom, Abs. 3 und 4 aufgehoben am 30. Juni 2022.
+[^29]: Aufgehoben am 25. Oktober 2023, Überschrift der Systematik halber stehengelassen.
 [^30]: Neu eingefügt am 30. Juni 2022.
 [^31]: Neu eingefügt am 30. Juni 2022.
 [^32]: Neu eingefügt am 30. Juni 2022.
@@ -399,7 +391,9 @@ Die Finanzierung von stationären Einrichtungen gemäss § 20a dauert bis zum vo
 [^39]: SRSZ 234.110.
 [^40]: Überschrift in der Fassung vom 30. Juni 2022.
 [^41]: Neu eingefügt am 30. Juni 2022.
-[^42]: SRSZ 362.400; GS 17-240.
-[^43]: SRSZ 380.100.
-[^44]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
-[^45]: 1. Januar 2008 (Abl 2007 2051); Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 30. Juni 2022 am 1. Januar 2023 (Abl 2022 2898) und vom 27. April 2022 am 1. Juni 2024 (Abl 2023 2178) in Kraft getreten.
+[^42]: Neu eingefügt am 25. Oktober 2023.
+[^43]: GS 27-19.
+[^44]: SRSZ 362.400; GS 17-240.
+[^45]: SRSZ 380.100.
+[^46]: Überschrift und Abs. 1 in der Fassung vom 17. Dezember 2013.
+[^47]: 1. Januar 2008 (Abl 2007 2051); Änderungen vom 20. Mai 2010 am 1. Januar 2011 (Abl 2010 2418), vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 30. Juni 2022 am 1. Januar 2023 (Abl 2022 2898), vom 27. April 2022 am 1. Juni 2024 (Abl 2023 2178) und vom 25. Oktober 2023 am 1. Januar 2025 (Abl 2024 1044) in Kraft getreten.
