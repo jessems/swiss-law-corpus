@@ -1,77 +1,75 @@
 ---
 jurisdiction: "VS"
 number: "172.218"
-title: "Reglement betreffend Kosten und Entschädigung im Bereich landwirtschaftlicher Gutsbetriebe"
+title: "Reglement zur Festlegung der Entschädigungen und Honorare im Bereich Landwirtschaft"
 lang: "fr"
-version: "2011-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.218/versions/1627/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.218/versions/3410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19363"
 format: "lexwork"
 ---
 
 172.218
 
-Règlement<br>fixant les indemnités et honoraires servis dans le domaine agricole
+Règlement<br>fixant les indemnités et honoraires servis dans le domaine agricole \*
 
-du 25.05.2011 (état 01.05.2011)
+(RIHDA)
+
+du 25.05.2011 (état 01.01.2025)
 
 Le Conseil d'Etat du Canton du Valais
 
-vu le règlement fixant le statut des auxiliaires et du personnel engagé pour une durée indéterminée du 17 décembre 1997;
+vu la loi sur l’agriculture et le développement rural du 8 février 2007 (LcAgr);
 
-vu l’ordonnance concernant le statut et le traitement du personnel de l’enseignement professionnel du 21 août 1991;
+vu la loi sur le personnel de l'Etat du Valais du 19 novembre 2010 (LcPers);
 
-vu les décisions du Conseil d’Etat relatives à l’indemnisation des experts aux examens de l’Ecole d’agriculture du Valais - EAV des 14 novembre 1990 et 6 octobre 2010;
+vu l'ordonnance sur le personnel de l'Etat du Valais du 22 juin 2011 (OcPers);
 
-vu la convention collective de travail de l’agriculture du canton du Valais du 15 décembre 2004;
+vu l’ordonnance concernant le traitement du personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel du 20 juin 2012 (OTSO);
 
-vu la loi sur l’agriculture et le développement rural du 8 février 2007;
+vu la décision du Conseil d’Etat relative à l’indemnisation des experts aux examens de l’Ecole d’agriculture du Valais du 13 mars 2013;
 
-vu le catalogue de mesures de politique agricole valaisanne adopté par le Conseil d’Etat le 13 juin 2007 et les directives départementales qui y sont rattachées;
+vu le catalogue de mesures de politique agricole valaisanne adopté par le Conseil d’Etat le 18 juin 2014 et les directives départementales qui y sont rattachées;
 
-sur la proposition du Département de l’économie, de l’énergie et du territoire,
+sur la proposition du département en charge de l’économie, \*
 
-arrête:
+ordonne:
 
 ###### Art. 1 But
 
-<sup>1</sup> Le présent règlement fixe les indemnités et honoraires versés aux ayants-droit par les organes chargés du domaine agricole.
+<sup>1</sup> Le présent règlement fixe les indemnités et honoraires versés aux ayants-droit par les organes chargés du domaine agricole. \*
 
 <sup>2</sup> Ces montants sont calculés et payés par la comptabilité du Service de l’agriculture.
 
-###### Art. 2 Tarifs pour les cours de formation
+###### Art. 2 Cours de formation \*
 
-<sup>1</sup> Les cours pratiques ponctuels et les conférences sont rémunérés à raison de 80 francs bruts de l’heure.
+<sup>1</sup> Les cours pratiques ponctuels et les conférences sont indemnisés à raison de 80 francs bruts de l’heure. \*
 
-<sup>2</sup> Les cours isolés dispensés par des spécialistes dans un domaine particulier se fondent sur un mandat de prestations (signature d’un contrat de prestations). Ils sont rétribués de cas en cas, selon les prix usuels pour des prestations similaires.
+<sup>2</sup> Les cours isolés dispensés par des spécialistes dans un domaine particulier se fondent sur un mandat de prestations (signature d’un contrat de prestations). Ils sont indemnisés de cas en cas, selon les prix usuels pour des prestations similaires. \*
 
-<sup>3</sup> Les experts aux examens de l’EAV sont salariés en vertu des décisions spécifiques du Conseil d’Etat.
+<sup>3</sup> Les experts aux examens de l’Ecole d'agriculture du Valais sont indemnisés en vertu des décisions spécifiques du Conseil d’Etat. \*
 
-<sup>4</sup> Les rétributions rattachées à l’ordonnance concernant le statut et le traitement du personnel de l’enseignement professionnel sont réservées.
+<sup>4</sup> Les rétributions rattachées à l’ordonnance concernant le traitement du personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel sont réservées. \*
 
-###### Art. 3 Tarifs pour la surveillance des internats par du personnel externe
+###### Art. 3 Surveillance des internats par du personnel externe \*
 
-<sup>1</sup> Les surveillants des internats des écoles d’agriculture ont droit à 150 francs bruts la nuit qui débute usuellement à 21 heures pour s’achever à 7 heures.
+<sup>1</sup> Les surveillants des internats de l'Ecole d'agriculture du Valais ont droit à une indemnité de 150 francs bruts la nuit qui débute usuellement à 21 heures pour s’achever à 7 heures. \*
 
-<sup>2</sup> Les surveillants internes n’ont pas droit à ce défraiement.
+<sup>1<sup>bis</sup></sup> La surveillance des internats en soirée (durant les heures d'études et le repas du soir) est indemnisée à raison de 20 francs bruts de l'heure. \*
 
-###### Art. 4 Dispositions pour les ouvriers agricoles saisonniers des domaines
+<sup>2</sup> Les surveillants internes n’ont pas droit à ces indemnités. \*
 
-<sup>1</sup> Le statut et le traitement du personnel auxiliaire des domaines agricoles payé à l’heure sont régis par le règlement fixant le statut des auxiliaires et du personnel engagé pour une durée indéterminée, à l’exception des prescriptions ci-après.
+###### Art. 3a \* Encadrement des journées sportives
 
-<sup>2</sup> L’horaire hebdomadaire de travail est de 45 heures.
+<sup>1</sup> Les encadrants externes des journées sportives organisées par l'Ecole d'agriculture du Valais ont droit à une indemnité de 150 francs bruts la journée.
 
-<sup>3</sup> Le traitement est fixé sur la base de l’avenant à la convention collective de travail de l’agriculture du canton du Valais.
+<sup>2</sup> Les encadrants internes n'ont pas droit à cette indemnité.
 
-<sup>4</sup> Le droit aux vacances est réglé selon l’article 14 de la convention collective de travail de l’agriculture du canton du Valais.
+###### Art. 4 \* …
 
-<sup>5</sup> En matière d’assurance maladie pour soins médicaux, pharmaceutiques et frais d’hospitalisation d’une part, et pour indemnités journalières d’autre part, sont applicables les dispositions de la convention collective de travail de l’agriculture du canton du Valais.
+###### Art. 5 Contrôles phytosanitaires \*
 
-<sup>6</sup> Les taxes pour l’autorisation d’entrée et l’autorisation provisoire (cantonales et communales) sont à la charge de l’employeur. Par contre, les frais d’établissement du permis de séjour sont assumés par l’employé.
-
-###### Art. 5 Tarifs pour les contrôleurs phytosanitaires
-
-<sup>1</sup> Les contrôles de l’état sanitaire des cultures en vue de prévenir les maladies de quarantaine sont défrayés comme suit:
+<sup>1</sup> Les contrôles de l’état sanitaire des cultures dans le cadre de la prévention contre les organismes nuisibles sont indemnisés comme suit: \*
 
 - a) heure: Fr. 30;
 - b) demi-jour: Fr. 120;
@@ -79,21 +77,9 @@ arrête:
 - d) repas: Fr. 26;
 - e) déplacement: 70 centimes le kilomètre.
 
-###### Art. 6 Tarifs pour les contrôleurs des pulvérisateurs
+###### Art. 6 Contrôles des pulvérisateurs \*
 
-<sup>1</sup> Les contrôles des pulvérisateurs en viticulture, tels que prévus par le chapitre 7 de la directive départementale en matière de protection préventive, écologique et durable des cultures du 27 juin 2007, sont payés ainsi:
-
-- a) heure: Fr. 30;
-- b) demi-jour: Fr. 120;
-- c) jour: Fr. 240;
-- d) repas: Fr. 26;
-- e) déplacement: 70 centimes le kilomètre.
-
-###### Art. 7 Tarifs pour les contrôleurs de pièges
-
-<sup>1</sup> Le travail des contrôleurs de pièges consiste notamment à relever le nombre d’insectes capturés et remettre les pièges en état. Le but de ces pièges est de surveiller la prolifération des parasites pouvant s’attaquer aux cultures viticoles et arboricoles.
-
-<sup>2</sup> Il est rémunéré comme suit:
+<sup>1</sup> Les contrôles des pulvérisateurs, tels que prévus par la directive sur la protection des cultures, sont indemnisés ainsi: \*
 
 - a) heure: Fr. 30;
 - b) demi-jour: Fr. 120;
@@ -101,11 +87,11 @@ arrête:
 - d) repas: Fr. 26;
 - e) déplacement: 70 centimes le kilomètre.
 
-###### Art. 8 Tarifs pour les estimations de récoltes
+###### Art. 7 Contrôles de pièges \*
 
-<sup>1</sup> Les personnes concernées ont pour tâche de consigner, dans les cultures, les éléments dictés par les collaborateurs de l’Office d’arboriculture et cultures maraîchères.
+<sup>1</sup> Le travail des contrôleurs de pièges consiste notamment à relever le nombre d’insectes capturés et remettre les pièges en état. Le but de ces pièges est de surveiller la prolifération des parasites pouvant s’attaquer aux cultures viticoles et arboricoles. \*
 
-<sup>2</sup> Elles sont rétribuées comme suit:
+<sup>2</sup> Il est indemnisé comme suit: \*
 
 - a) heure: Fr. 30;
 - b) demi-jour: Fr. 120;
@@ -113,9 +99,21 @@ arrête:
 - d) repas: Fr. 26;
 - e) déplacement: 70 centimes le kilomètre.
 
-###### Art. 9 Tarifs pour les groupes techniques ou consultatifs
+###### Art. 8 Estimations de récoltes \*
 
-<sup>1</sup> Il s’agit de groupes constitués par le Service de l’agriculture pour traiter les dossiers qui nécessitent la consultation de professionnels du monde agricole.
+<sup>1</sup> Les personnes concernées ont pour tâche de consigner, dans les cultures, les éléments dictés par les collaborateurs de l’Office d’arboriculture et cultures maraîchères. \*
+
+<sup>2</sup> Elles sont indemnisées comme suit: \*
+
+- a) heure: Fr. 30;
+- b) demi-jour: Fr. 120;
+- c) jour: Fr. 240;
+- d) repas: Fr. 26;
+- e) déplacement: 70 centimes le kilomètre.
+
+###### Art. 9 Groupes techniques ou consultatifs \*
+
+<sup>1</sup> Il s’agit de groupes constitués par le Service de l’agriculture pour traiter les dossiers qui nécessitent la consultation de professionnels du monde agricole. \*
 
 <sup>2</sup> Leurs membres sont indemnisés comme suit:
 
@@ -125,21 +123,21 @@ arrête:
 - d) repas: Fr. 26;
 - e) déplacement: 70 centimes le kilomètre.
 
-<sup>3</sup> Les permanents et collaborateurs d’organisations professionnelles du monde agricole ne sont pas défrayés si ces séances ont lieu durant leur temps de travail.
+<sup>3</sup> Les permanents et collaborateurs d’organisations professionnelles du monde agricole ne sont pas indemnisés si ces séances ont lieu durant leur temps de travail. \*
 
-###### Art. 10 Tarifs pour les contrôleurs de maturité en viticulture
+###### Art. 10 Contrôles de maturité en viticulture \*
 
-<sup>1</sup> Le temps de travail est couvert à raison de dix francs bruts par prélèvement (100 graines).
+<sup>1</sup> Le temps de travail est indemnisé à raison de 10 francs bruts par prélèvement (100 graines). \*
 
-<sup>2</sup> Le remboursement des frais (perte de récolte) s’élève à sept francs forfaitaires par prélèvement.
+<sup>2</sup> Le remboursement des frais (perte de récolte) s’élève à 7 francs forfaitaires par prélèvement. \*
 
-###### Art. 11 Tarifs pour le personnel de service
+###### Art. 11 Personnel de service \*
 
-<sup>1</sup> Lors de réceptions ou à l’occasion d’autres manifestations organisées par le Service de l’agriculture, le personnel est payé 25 francs brut de l’heure.
+<sup>1</sup> Lors de réceptions ou à l’occasion d’autres manifestations organisées par le Service de l’agriculture, le personnel est indemnisé à raison de 25 francs bruts de l’heure. \*
 
-###### Art. 12 Tarifs pour les autres mandats ponctuels
+###### Art. 12 Autres mandats ponctuels \*
 
-<sup>1</sup> Les missions isolées qui n’entrent pas dans les catégories citées par les dispositions qui précèdent, sont rétribuées selon la décision d’engagement rendue par le chef de service, en vertu de l’article 3 alinéa 2 du règlement fixant le statut des auxiliaires et du personnel engagé pour une durée indéterminée.
+<sup>1</sup> Les missions isolées qui n’entrent pas dans les catégories citées par les dispositions qui précèdent, sont indemnisées selon la décision rendue par le Chef du Service de l'agriculture. \*
 
 ###### Art. 13 Calcul horaire
 
@@ -166,9 +164,77 @@ RCV BO/Abl. 29/2011
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 25.05.2011 | 01.05.2011 | Acte législatif | première version | BO/Abl. 29/2011 |
+| 27.11.2024 | 01.01.2025 | Titre de l'acte législatif | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Préambule | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 1 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 al. 2 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 al. 3 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 2 al. 4 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3 al. 1<sup>bis</sup> | introduit | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3 al. 2 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 3a | introduit | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 4 | abrogé | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 5 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 5 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 6 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 6 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 7 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 7 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 7 al. 2 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 8 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 8 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 8 al. 2 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 9 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 9 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 9 al. 3 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 10 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 10 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 10 al. 2 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 11 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 11 al. 1 | modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 12 | titre modifié | RO/AGS 2024-135 |
+| 27.11.2024 | 01.01.2025 | Art. 12 al. 1 | modifié | RO/AGS 2024-135 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 25.05.2011 | 01.05.2011 | première version | BO/Abl. 29/2011 |
+| Titre de l'acte législatif | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Préambule | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 1 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 2 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 2 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 2 al. 2 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 2 al. 3 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 2 al. 4 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 3 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 3 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 3 al. 1<sup>bis</sup> | 27.11.2024 | 01.01.2025 | introduit | RO/AGS 2024-135 |
+| Art. 3 al. 2 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 3a | 27.11.2024 | 01.01.2025 | introduit | RO/AGS 2024-135 |
+| Art. 4 | 27.11.2024 | 01.01.2025 | abrogé | RO/AGS 2024-135 |
+| Art. 5 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 5 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 6 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 6 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 7 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 7 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 7 al. 2 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 8 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 8 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 8 al. 2 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 9 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 9 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 9 al. 3 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 10 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 10 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 10 al. 2 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 11 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 11 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
+| Art. 12 | 27.11.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-135 |
+| Art. 12 al. 1 | 27.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-135 |
