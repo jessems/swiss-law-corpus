@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685"
 title: "Ordonnance du 11 septembre 1996 sur le service civil (OSCi)"
 short: "OSCi"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20230901-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2685_2685_2685/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2685_2685_2685-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le service civil
 
 (OSCi[^1])
 
-du 11 septembre 1996 (État le 1<sup>er</sup> septembre 2023)
+du 11 septembre 1996 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -109,13 +109,13 @@ Peuvent exercer une influence sur l’affectation:
 
 ###### Art. 5[^23] Reconnaissance des exploitations agricoles en qualité d’établissement d’affectation (art. 4, al. 2, LSC)
 
-<sup>1</sup> Les exploitations agricoles peuvent être reconnues en qualité d’établissement d’affectation lorsque l’exploitant reçoit des paiements directs en vertu des art. 43, 44, 47 ou 55 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)<sup>[^24]</sup>, des aides à l’investissement en vertu de l’ordonnance du 2 novembre 2022 sur les améliorations structurelles (OAS)<sup>[^25]</sup> ou des contributions cantonales visées aux art. 63 et 64 OPD.[^26]
+<sup>1</sup> Les exploitations agricoles peuvent être reconnues en qualité d’établissement d’affectation lorsque l’exploitant reçoit des paiements directs en vertu des art. 43, 44, 47 ou 55 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)[^24] ou des contributions cantonales en vertu des art. 63 et 64 OPD.[^25]
 
-<sup>2</sup> Les communautés d’exploitation doivent être reconnues selon les règles fixées à l’art. 29*a* de l’ordonnance du 7 décembre 1998 sur la terminologie agricole (OTerm)[^27] et tous leurs membres doivent remplir les critères énoncés à l’al. 1.
+<sup>2</sup> Les communautés d’exploitation doivent être reconnues selon les règles fixées à l’art. 29*a* de l’ordonnance du 7 décembre 1998 sur la terminologie agricole (OTerm)[^26] et tous leurs membres doivent remplir les critères énoncés à l’al. 1.
 
-<sup>3</sup> Les exploitations de pâturages communautaires et les exploitations d’estivage doivent être reconnues selon les règles fixées à l’art. 29*a* OTerm et compter dix pâquiers normaux au moins. Cette taille ne doit pas nécessairement être atteinte pour les projets visés à l’art. 6, al. 1, let. c.[^28]
+<sup>3</sup> Les exploitations de pâturages communautaires et les exploitations d’estivage doivent être reconnues selon les règles fixées à l’art. 29*a* OTerm et compter dix pâquiers normaux au moins. Cette taille ne doit pas nécessairement être atteinte pour les projets visés à l’art. 6, al. 1, let. c.[^27]
 
-###### Art. 6[^29] Projets et programmes (art. 4, al. 2 et 2<sup>bis</sup>, LSC)
+###### Art. 6[^28] Projets et programmes (art. 4, al. 2 et 2<sup>bis</sup>, LSC)
 
 <sup>1</sup>
 
@@ -123,47 +123,47 @@ Le CIVI affecte les personnes astreintes:
 
 - a.
   dans des exploitations agricoles, dans le cadre de projets ou programmes:
-  - 1. pour l’aménagement et l’entretien de surfaces de promotion de la biodiversité donnant droit à des contributions au sens de l’art. 55 OPD[^30],
+  - 1. pour l’aménagement et l’entretien de surfaces de promotion de la biodiversité donnant droit à des contributions au sens de l’art. 55 OPD[^29],
   - 2. pour l’exploitation de surfaces en pente et en forte pente au sens des art. 43 et 44 OPD,
   - 3. pour des travaux de protection et d’entretien de pâturages et de surfaces relevant de la protection de la nature au sens de l’art. 29 OPD,
   - 4. pour la lutte contre les plantes posant des problèmes au sens de l’art. 32, al. 1, OPD,
   - 5. pour l’exécution de projets de préservation, de promotion et de développement de paysages cultivés diversifiés au sens de l’art. 63 OPD;
 - b. dans des exploitations agricoles qui mènent à bien des projets ou programmes visés à la let. a, pour des travaux dans le domaine d’activité «protection de la nature et de l’environnement, entretien du paysage et forêt»;
-- c.[^31] dans des exploitations agricoles qui reçoivent des aides à l’investissement, pour des améliorations structurelles dans le cadre de projets visés à l’art. 1, al. 1, let. a et b, OAS[^32].
+- c.[^30] …
 
-<sup>2</sup> Le DEFR détermine combien de jours de service par année une personne en service peut accomplir dans les exploitations agricoles. Il se fonde à cet effet notamment sur la dimension des surfaces visées à l’al. 1, let. a, ch. 1 et 2, et sur le montant des contributions au titre des mesures visées à l’al. 1, let. a, ch 5.[^33]
+<sup>2</sup> Le DEFR détermine combien de jours de service par année une personne en service peut accomplir dans les exploitations agricoles. Il se fonde à cet effet notamment sur la dimension des surfaces visées à l’al. 1, let. a, ch. 1 et 2, et sur le montant des contributions au titre des mesures visées à l’al. 1, let. a, ch 5.[^31]
 
-<sup>3</sup> Les personnes astreintes ne peuvent être affectées dans des exploitations de pâturages communautaires ou d’estivage que pendant la période d’estivage, ainsi que les 14 jours qui précèdent cette période et les 14 jours qui la suivent. Par période d’estivage, on entend la période pendant laquelle ces exploitations accueillent le bétail estivé.[^34]
+<sup>3</sup> Les personnes astreintes ne peuvent être affectées dans des exploitations de pâturages communautaires ou d’estivage que pendant la période d’estivage, ainsi que les 14 jours qui précèdent cette période et les 14 jours qui la suivent. Par période d’estivage, on entend la période pendant laquelle ces exploitations accueillent le bétail estivé.[^32]
 
-###### Art. 7[^35] Collaboration à la production agricole et sylvicole (art. 4, al. 2 et 2<sup>bis</sup>, LSC)
+###### Art. 7[^33] Collaboration à la production agricole et sylvicole (art. 4, al. 2 et 2<sup>bis</sup>, LSC)
 
 <sup>1</sup>
 
 La collaboration de la personne en service à la production agricole est admise:
 
-- a. dans le cadre des projets d’améliorations structurelles;
+- a.[^34] …
 - b.
   dans le cadre des projets et des programmes d’amélioration des conditions de vie ou de production:
   - 1. lorsque la personne astreinte a été convoquée d’office selon l’art. 31*a*, al. 4,
-  - 2. pour faire face à une surcharge temporaire de l’exploitation ou à la suite d’une interruption momentanée des travaux pour cause d’intempéries;[^36]
+  - 2. pour faire face à une surcharge temporaire de l’exploitation ou à la suite d’une interruption momentanée des travaux pour cause d’intempéries;[^35]
 
 <sup>2</sup> La collaboration de la personne en service à la production sylvicole est admise lorsque ladite personne a été convoquée d’office selon l’art. 31*a,* al. 4.
 
-###### Art. 7a[^37] Activités dangereuses dans l’agriculture et la sylviculture (art. 4, al. 2 et 2<sup>bis</sup>, LSC)
+###### Art. 7a[^36] Activités dangereuses dans l’agriculture et la sylviculture (art. 4, al. 2 et 2<sup>bis</sup>, LSC)
 
 <sup>1</sup> Les personnes en service affectées aux secteurs agricole et sylvicole ne pourront conduire des véhicules et n’utiliser des appareils et installations dangereux que si elles ont été préalablement formées et qu’elles portent les équipements de protection nécessaires.
 
 <sup>2</sup> Les personnes en service ne peuvent être affectées sans formation professionnelle à des travaux de débardage, d’abattage ou de débitage nécessitant une tronçonneuse.
 
-<sup>3</sup> Au début de l’affectation de la personne en service, l’établissement d’affectation contrôle ses capacités et supervise ses activités lors de la phase d’initiation.[^38]
+<sup>3</sup> Au début de l’affectation de la personne en service, l’établissement d’affectation contrôle ses capacités et supervise ses activités lors de la phase d’initiation.[^37]
 
-## Section 3[^39] Programmes prioritaires, affectations spéciales et affectations en cas de catastrophe et de situation d’urgence[^40]
+## Section 3[^38] Programmes prioritaires, affectations spéciales et affectations en cas de catastrophe et de situation d’urgence[^39]
 
 ###### Art. 8 Critères de la concentration des affectations (art. 4 et 7a LSC)
 
 Le CIVI détermine où doivent se concentrer les efforts du service civil ainsi que les thèmes, les catégories d’établissements d’affectation et les cahiers des charges où les personnes en service seront actives en priorité, selon les critères qui suivent:
 
-- a.[^41] des organes fédéraux ou cantonaux spécialisés ou des associations économiques confirment la nécessité d’agir et le manque de ressources;
+- a.[^40] des organes fédéraux ou cantonaux spécialisés ou des associations économiques confirment la nécessité d’agir et le manque de ressources;
 - b. l’utilité des affectations est mesurable et le but à atteindre contrôlable;
 - c. un grand nombre de personnes en service peut y être affecté;
 - d. ces affectations favorisent les compétences personnelles et professionnelles des personnes en service.
@@ -192,7 +192,7 @@ Il peut convoquer à des affectations spéciales notamment les personnes astrein
 - b. qui ont l’obligation d’accomplir une affectation tous les ans;
 - c. dont l’affectation longue représente la même durée ou une durée plus courte que l’affectation spéciale.
 
-###### Art. 8c[^42] Affectations à la prévention et à la maîtrise de catastrophes et de situations d’urgence et au rétablissement après de tels événements (art. 4, al. 1, let. h, et 7a, LSC)
+###### Art. 8c[^41] Affectations à la prévention et à la maîtrise de catastrophes et de situations d’urgence et au rétablissement après de tels événements (art. 4, al. 1, let. h, et 7a, LSC)
 
 <sup>1</sup>
 
@@ -214,9 +214,10 @@ Le CIVI établit en accord avec les organes de conduite concernés et les servic
 Le CIVI peut prendre en charge les droits et les obligations d’un établissement d’affectation:
 
 - a. en cas d’affectations spéciales qui sont urgentes ou lorsqu’aucune institution apte à assumer le rôle de l’établissement d’affectation n’est disponible;
-- b.[^43] en cas d’affectations à la prévention ou à la maîtrise de catastrophes ou de situations d’urgence ou en cas d’affectations au rétablissement d’une durée de 33 jours au plus qui ne peuvent être effectuées dans un établissement d’affectation reconnu;
-- c.[^44] en cas d’affectation d’office selon l’art. 31*a*, al. 4, exécutée dans le cadre d’un programme prioritaire.
-- [tab] <sup>1bis</sup> Il applique l’al. 1, let. b, pendant six mois au plus après que la catastrophe ou la situation d’urgence est survenue.[^45]
+- b.[^42] en cas d’affectations à la prévention ou à la maîtrise de catastrophes ou de situations d’urgence ou en cas d’affectations au rétablissement d’une durée de 33 jours au plus qui ne peuvent être effectuées dans un établissement d’affectation reconnu;
+- c.[^43] en cas d’affectation d’office selon l’art. 31*a*, al. 4, exécutée dans le cadre d’un programme prioritaire.
+
+<sup>1bis</sup> Il applique l’al. 1, let. b, pendant six mois au plus après que la catastrophe ou la situation d’urgence est survenue.[^44]
 
 <sup>2</sup> Il peut transférer le droit de donner des instructions et les obligations visées à l’art. 29 LSC aux tiers qu’il relaie en vertu de l’al. 1.
 
@@ -234,9 +235,9 @@ Il peut s’abstenir de facturer les frais en partie ou en totalité. Il consid�
 - d. les prestations e la Confédération en relation avec la manifestation ou l’événement ayant causé des dommages; il requiert l’assentiment des services fédéraux compétents;
 - e. les prestations fournies par les bénéficiaires aux personnes en service.
 
-## Section 4 Influence sur le marché du travail (art. 6, al. 2, et 41, al. 2, LSC)[^46]
+## Section 4 Influence sur le marché du travail (art. 6, al. 2, et 41, al. 2, LSC)[^45]
 
-###### Art. 9[^47]
+###### Art. 9[^46]
 
 <sup>1</sup> Le CIVI fixe dans la décision de reconnaissance l’effectif maximal de personnes en service, qui peuvent travailler simultanément dans l’établissement d’affectation ou dans l’un de ses secteurs, conformément à l’annexe 1.
 
@@ -244,27 +245,27 @@ Il peut s’abstenir de facturer les frais en partie ou en totalité. Il consid�
 
 <sup>3</sup>
 
-Il peut déroger à l’annexe 1:[^48]
+Il peut déroger à l’annexe 1:[^47]
 
 - a. en cas de programmes prioritaires;
 - b. en cas d’affectations spéciales;
-- c.[^49] en cas d’affectations à la prévention ou à la maîtrise de catastrophes ou de situations d’urgence ou en cas d’affectations au rétablissement;
-- d.[^50] …
-- e.[^51] dans le cadre de cours de formation ou de convocations d’office, s’il est l’établissement l’affectation.[^52]
+- c.[^48] en cas d’affectations à la prévention ou à la maîtrise de catastrophes ou de situations d’urgence ou en cas d’affectations au rétablissement;
+- d.[^49] …
+- e.[^50] dans le cadre de cours de formation ou de convocations d’office, s’il est l’établissement l’affectation.[^51]
 
-<sup>4</sup> L’effectif maximal de personnes en service, indiqué à l’annexe 1, peut être dépassé d’une personne lorsque cette personne est convoquée d’office selon l’art. 31*a,*al. 4, et que l’établissement d’affectation garantit l’encadrement de toutes les personnes en service.[^53]
+<sup>4</sup> L’effectif maximal de personnes en service, indiqué à l’annexe 1, peut être dépassé d’une personne lorsque cette personne est convoquée d’office selon l’art. 31*a,*al. 4, et que l’établissement d’affectation garantit l’encadrement de toutes les personnes en service.[^52]
 
-<sup>5</sup> Pour les affectations en groupe particulières dans des exploitations de pâturages communautaires ou d’estivage, l’effectif maximal des personnes en service fixé à l’annexe 1, ch. 2, let. b, peut être augmenté en vertu de l’annexe 1, ch. 3. Le CIVI tient compte de la capacité de l’établissement d’affectation à fournir à toutes les personnes accomplissant leur service en même temps un encadrement adéquat, un logement acceptable et suffisamment de travail correspondant au cahier des charges. Le nombre de jours de service attribués à l’établissement d’affectation sans autorisation d’effectif supérieur s’applique également aux affectations en groupe.[^54]
+<sup>5</sup> Pour les affectations en groupe particulières dans des exploitations de pâturages communautaires ou d’estivage, l’effectif maximal des personnes en service fixé à l’annexe 1, ch. 2, let. b, peut être augmenté en vertu de l’annexe 1, ch. 3. Le CIVI tient compte de la capacité de l’établissement d’affectation à fournir à toutes les personnes accomplissant leur service en même temps un encadrement adéquat, un logement acceptable et suffisamment de travail correspondant au cahier des charges. Le nombre de jours de service attribués à l’établissement d’affectation sans autorisation d’effectif supérieur s’applique également aux affectations en groupe.[^53]
 
 ## Section 5 Service civil accompli à l’étranger
 
-###### Art. 10[^55] Capacités et aptitude (art. 7, al. 4, et 19, al. 2 et 8, LSC)
+###### Art. 10[^54] Capacités et aptitude (art. 7, al. 4, et 19, al. 2 et 8, LSC)
 
 <sup>1</sup> Le CIVI ne convoque à des affectations à l’étranger que les personnes astreintes qui ont achevé une formation professionnelle, ont suivi au moins deux années d’études ou disposent d’une expérience professionnelle qualifiée de plusieurs années dans le domaine de l’activité prévue.
 
 <sup>2</sup> Les personnes astreintes qui souhaitent accomplir une affectation à l’étranger dans le domaine d’activité «coopération au développement et aide humanitaire» doivent accomplir une période d’affectation à l’essai ou se soumettre au préalable à un test d’aptitude.
 
-###### Art. 11[^56] Reconnaissance d’institutions menant des affectations à l’étranger en qualité d’établissement d’affectation (art. 7, al. 3 et 4, LSC)
+###### Art. 11[^55] Reconnaissance d’institutions menant des affectations à l’étranger en qualité d’établissement d’affectation (art. 7, al. 3 et 4, LSC)
 
 <sup>1</sup>
 
@@ -286,11 +287,11 @@ Les affectations à l’étranger dans les domaines d’activité visés à l’
 - b. participation à la protection de l’environnement transfrontalière;
 - c. brefs séjours à l’étranger dans le cadre de projets.
 
-<sup>4</sup> …[^57]
+<sup>4</sup> …[^56]
 
 <sup>5</sup> Aucune institution liée en tant que partenaire de programme à des structures présentant un volet militaire ne peut être reconnue.
 
-###### Art. 12[^58] Obligations de l’établissement d’affectation (art. 7, al. 4, let. a et b, et 39 LSC)
+###### Art. 12[^57] Obligations de l’établissement d’affectation (art. 7, al. 4, let. a et b, et 39 LSC)
 
 <sup>1</sup> L’établissement d’affectation procure à la personne astreinte les documents de voyage nécessaires à l’affectation à l’étranger en collaboration avec elle.
 
@@ -319,7 +320,7 @@ Dans les cas suivants, il informe sans délai les services mentionnés ci-après
 - b. en cas de décès, de danger pour la vie ou l’intégrité corporelle de la personne en service ou de mise en détention de cette dernière: la représentation suisse compétente, le service d’assistance téléphonique du DFAE et le CIVI;
 - c. en cas de dégradation de la situation en matière de sécurité: le CIVI.
 
-###### Art. 12a[^59] Obligations de la personne en service (art. 4a, let. c, et 7, al. 4, LSC)
+###### Art. 12a[^58] Obligations de la personne en service (art. 4a, let. c, et 7, al. 4, LSC)
 
 <sup>1</sup>
 
@@ -345,13 +346,13 @@ En cas de maladie ou d’accident, elle informe sans délai le CIVI et l’assur
 
 <sup>7</sup> Elle informe le CIVI sur son affectation selon les modalités prévues par ce dernier.
 
-###### Art. 12b[^60] Évaluation de la situation en matière de sécurité (art. 7, al. 4, let. b et c, LSC)
+###### Art. 12b[^59] Évaluation de la situation en matière de sécurité (art. 7, al. 4, let. b et c, LSC)
 
 <sup>1</sup> Le CIVI collecte des informations pertinentes en vue d’évaluer la situation en matière de sécurité. Il prend en compte l’évaluation des organes officiels suisses qualifiés.
 
 <sup>2</sup> Il renonce à établir la convocation ou interrompt l’affectation si l’évaluation de la situation en matière de sécurité révèle une menace imminente pour la sécurité de la personne astreinte ou une grave menace pour son intégrité.
 
-###### Art. 13[^61] Fin de l’affectation à l’étranger (art. 7, al. 3, LSC)
+###### Art. 13[^60] Fin de l’affectation à l’étranger (art. 7, al. 3, LSC)
 
 La période d’affectation accomplie à l’étranger prend fin avec le retour de la personne en service en Suisse, à condition que ce retour ait lieu le lendemain du dernier jour de travail. Si ce n’est pas le cas, la période d’affectation prend fin le dernier jour de travail à l’étranger.
 
@@ -359,27 +360,27 @@ La période d’affectation accomplie à l’étranger prend fin avec le retour 
 
 Le CIVI prend en compte les périodes d’affectation effectuées à l’étranger au titre de l’accomplissement du service civil ordinaire de la même manière que celles qui sont accomplies en Suisse.
 
-# Chapitre 3 Prolongation et fin du service civil[^62]
+# Chapitre 3 Prolongation et fin du service civil[^61]
 
-###### Art. 15[^63] Prolongation du service civil et report de la libération (art. 8, al. 2, et 11, al. 2<sup>bis</sup>, LSC)
+###### Art. 15[^62] Prolongation du service civil et report de la libération (art. 8, al. 2, et 11, al. 2<sup>bis</sup>, LSC)
 
-<sup>1</sup> Une personne astreinte voulant être affectée à l’étranger après la limite d’âge ne peut conclure de convention avec le CIVI en vertu de l’art. 11, al. 2<sup>bis</sup>, LSC que si elle a accompli au moins 145 jours de service dans l’armée ou le service civil.[^64]
+<sup>1</sup> Une personne astreinte voulant être affectée à l’étranger après la limite d’âge ne peut conclure de convention avec le CIVI en vertu de l’art. 11, al. 2<sup>bis</sup>, LSC que si elle a accompli au moins 145 jours de service dans l’armée ou le service civil.[^63]
 
-<sup>2</sup> Elle peut retirer son consentement à accomplir son affectation à l’étranger, mais non son consentement à un report de sa libération du service civil.[^65]
+<sup>2</sup> Elle peut retirer son consentement à accomplir son affectation à l’étranger, mais non son consentement à un report de sa libération du service civil.[^64]
 
 <sup>3</sup> Elle peut retirer en tout temps son consentement à prolonger son affectation par des jours supplémentaires de service civil conformément à l’art. 8, al. 2, LSC.
 
-<sup>3bis</sup> Une personne astreinte au service civil pendant trois ans au plus avant sa libération et établissant de manière crédible que le fait d’être contrainte d’effectuer le solde de ses jours de service la mettrait elle-même, ses proches ou son employeur dans une situation extrêmement difficile, peut, en vertu de l’art. 11, al. 2<sup>bis</sup>, LSC, conclure avec le CIVI une convention portant sur la libération du service civil. Elle ne peut résilier la convention.[^66]
+<sup>3bis</sup> Une personne astreinte au service civil pendant trois ans au plus avant sa libération et établissant de manière crédible que le fait d’être contrainte d’effectuer le solde de ses jours de service la mettrait elle-même, ses proches ou son employeur dans une situation extrêmement difficile, peut, en vertu de l’art. 11, al. 2<sup>bis</sup>, LSC, conclure avec le CIVI une convention portant sur la libération du service civil. Elle ne peut résilier la convention.[^65]
 
-<sup>4</sup> Le CIVI libère du service civil une personne astreinte aux termes de l’al. 1 au plus tard à la fin de l’année où elle atteint l’âge de 49 ans.[^67]
+<sup>4</sup> Le CIVI libère du service civil une personne astreinte aux termes de l’al. 1 au plus tard à la fin de l’année où elle atteint l’âge de 49 ans.[^66]
 
-###### Art. 16[^68] Libération et exclusion (art. 11 et 12 LSC)
+###### Art. 16[^67] Libération et exclusion (art. 11 et 12 LSC)
 
 <sup>1</sup> Le CIVI décide de la libération du service civil des personnes astreintes, de leur exclusion du service civil et de l’interdiction d’accomplir des périodes de service.
 
 <sup>2</sup> La libération et l’exclusion du service civil sont définitives.
 
-<sup>3</sup> Les personnes astreintes qui avaient été incorporées comme militaires en service long à l’armée sont libérées du service civil à la fin de l’année où elles auraient été libérées conformément à la législation militaire si elles n’avaient pas accompli leur service militaire en tant que militaires en service long.[^69]
+<sup>3</sup> Les personnes astreintes qui avaient été incorporées comme militaires en service long à l’armée sont libérées du service civil à la fin de l’année où elles auraient été libérées conformément à la législation militaire si elles n’avaient pas accompli leur service militaire en tant que militaires en service long.[^68]
 
 <sup>4</sup>
 
@@ -392,9 +393,9 @@ Pour décider de l’exclusion du service civil ou de l’interdiction d’accom
 - e. les intérêts liés à un bon déroulement de l’exécution du service civil;
 - f. l’image du service civil auprès du public.
 
-###### Art. 17[^70]
+###### Art. 17[^69]
 
-###### Art. 18[^71] Incapacité de travail et atteinte à la santé (art. 11, al. 3, let. a et b, et 33 LSC)
+###### Art. 18[^70] Incapacité de travail et atteinte à la santé (art. 11, al. 3, let. a et b, et 33 LSC)
 
 <sup>1</sup> Le CIVI peut faire examiner la personne astreinte par un médecin-conseil lorsqu’elle a déposé une demande de libération avant terme motivée accompagnée des annexes nécessaires ou sur convocation d’office.
 
@@ -418,7 +419,7 @@ Le médecin-conseil détermine lors de l’examen:
 
 <sup>8</sup> Le CIVI peut déclarer qu’une personne astreinte est en incapacité de travail durable lorsqu’elle souffre d’une maladie grave évoluant par poussées ou survenant périodiquement, provoquant du même coup des périodes d’incapacité de travail. Il est tenu à cet effet de faire appel à un médecin-conseil.
 
-###### Art. 19 Réincorporation dans l’armée (art. 11, al. 3, let. d, et 18 LSC; art. 81, al. 3, CPM)[^72]
+###### Art. 19 Réincorporation dans l’armée (art. 11, al. 3, let. d, et 18 LSC; art. 81, al. 3, CPM)[^71]
 
 <sup>1</sup>
 
@@ -427,36 +428,36 @@ La personne astreinte peut être réincorporée dans l’armée:
 - a. à la demande de la personne astreinte;
 - b. lorsque la décision d’admission au service civil a été révoquée.
 
-<sup>2</sup> La demande de réincorporation est adressée au CIVI.[^73]
+<sup>2</sup> La demande de réincorporation est adressée au CIVI.[^72]
 
-<sup>3</sup> Le CIVI transmet les pièces utiles du dossier au commandement de l’Instruction (cdmt Instr). Celui-ci statue sur la réincorporation dans l’armée.[^74]
+<sup>3</sup> Le CIVI transmet les pièces utiles du dossier au commandement de l’Instruction (cdmt Instr). Celui-ci statue sur la réincorporation dans l’armée.[^73]
 
-<sup>4</sup> Le cdmt Instr communique sa décision au CIVI.[^75]
+<sup>4</sup> Le cdmt Instr communique sa décision au CIVI.[^74]
 
-<sup>5</sup> Lorsque la demande de réincorporation dans l’armée est déposée auprès du CIVI par une personne qui avait été astreinte à un travail d’intérêt public et exclue de l’armée, le CIVI transmet les pièces utiles du dossier à l’Office de l’auditeur en chef.[^76]
+<sup>5</sup> Lorsque la demande de réincorporation dans l’armée est déposée auprès du CIVI par une personne qui avait été astreinte à un travail d’intérêt public et exclue de l’armée, le CIVI transmet les pièces utiles du dossier à l’Office de l’auditeur en chef.[^75]
 
 # Chapitre 4 Exemption du service
 
-###### Art. 20[^77] Droit applicable (art. 13 LSC)
+###### Art. 20[^76] Droit applicable (art. 13 LSC)
 
-Le CIVI applique les art. 25 à 31 de l’ordonnance du 22 novembre 2017 sur les obligations militaires (OMi)[^78], sous réserve des exceptions suivantes:
+Le CIVI applique les art. 25 à 31 de l’ordonnance du 22 novembre 2017 sur les obligations militaires (OMi)[^77], sous réserve des exceptions suivantes:
 
 - a. les compétences du cdmt Instr prévues à l’art. 26 OMi sont assumées par le CIVI en ce qui concerne l’exemption du service civil;
 - b. dans les cas prévus par l’art. 27, let. d, ch. 1, OMi, le CIVI tient compte du nombre de personnes déjà exemptées du service militaire.
 
-###### Art. 21[^79] Exemption du service après l’accomplissement de l’école de recrues (art. 13 LSC)
+###### Art. 21[^78] Exemption du service après l’accomplissement de l’école de recrues (art. 13 LSC)
 
-Les personnes mentionnées à l’art. 18, al. 1, let. c, LAAM[^80], sont exemptées du service civil après avoir accompli du service civil pour une durée équivalant à 1,5 fois celle de l’école de recrues. L’accomplissement partiel de l’école de recrues est pris en compte.
+Les personnes mentionnées à l’art. 18, al. 1, let. c, LAAM[^79], sont exemptées du service civil après avoir accompli du service civil pour une durée équivalant à 1,5 fois celle de l’école de recrues. L’accomplissement partiel de l’école de recrues est pris en compte.
 
-###### Art. 22[^81] Accomplissement du service civil à la fin de l’exemption (art. 13 LSC)
+###### Art. 22[^80] Accomplissement du service civil à la fin de l’exemption (art. 13 LSC)
 
 <sup>1</sup> Le nombre de jours de service civil que doit encore accomplir une personne exemptée du service civil à la fin de son exemption est réduit d’un dixième par année d’exemption.
 
 <sup>2</sup> La durée d’une exemption du service militaire qui précède immédiatement est prise en compte.
 
-# Chapitre 5[^82] Admission au service civil
+# Chapitre 5[^81] Admission au service civil
 
-###### Art. 23[^83] Dépôt de la demande (art. 16a, al. 2, et 16b, al. 3, LSC)
+###### Art. 23[^82] Dépôt de la demande (art. 16a, al. 2, et 16b, al. 3, LSC)
 
 Le requérant dépose sa demande d’admission au service civil par voie électronique ou au moyen du formulaire officiel.
 
@@ -470,18 +471,18 @@ Les personnes suivantes qui déposent une demande d’admission au service civil
 
 - a. les Suisses de l’étranger convoqués au service actif;
 - b. les personnes dont la demande d’effectuer un service militaire sans arme a été rejetée moins de trois mois avant la prochaine période de service militaire;
-- c.[^84] les personnes visées à l’art. 12, al. 3, OMi[^85], qui ont été recrutées immédiatement avant l’école de recrues.
+- c.[^83] les personnes visées à l’art. 12, al. 3, OMi[^84], qui ont été recrutées immédiatement avant l’école de recrues.
 
 <sup>3</sup>
 
 Le requérant qui dépose une demande d’admission au service civil au plus tard deux mois avant l’école de recrues n’a pas l’obligation d’entrer au service:
 
 - a. tant que sa demande n’a pas fait l’objet d’une décision entrée en force, et
-- b. dans la mesure où il a été recruté moins de quatre mois avant l’école de recrues.[^86]
+- b. dans la mesure où il a été recruté moins de quatre mois avant l’école de recrues.[^85]
 
-###### Art. 25[^87]
+###### Art. 25[^86]
 
-###### Art. 26[^88] Traitement de la demande (art. 17a et 18 LSC)
+###### Art. 26[^87] Traitement de la demande (art. 17a et 18 LSC)
 
 <sup>1</sup> Le requérant peut prendre part à la journée d’introduction visée à l’art. 17*a*LSC à condition d’avoir déposé une demande complète d’admission au service civil.
 
@@ -491,7 +492,7 @@ Le requérant qui dépose une demande d’admission au service civil au plus tar
 
 <sup>4</sup> Le requérant doit confirmer sa demande d’admission au service civil sous forme électronique ou sur papier deux semaines au plus tard après avoir pris part à l’intégralité de la journée d’introduction.
 
-###### Art. 26a[^89] Journée d’introduction organisée par le CIVI (art. 17a LSC)
+###### Art. 26a[^88] Journée d’introduction organisée par le CIVI (art. 17a LSC)
 
 <sup>1</sup> Au cours de la journée d’introduction, le CIVI informe les requérants des modalités de l’admission, de leurs droits et obligations et de l’exécution du service civil.
 
@@ -499,7 +500,7 @@ Le requérant qui dépose une demande d’admission au service civil au plus tar
 
 <sup>3</sup> Il envoie au requérant un titre de transport pour se rendre à la journée d’introduction et lui verse une indemnité de 9 francs pour le repas de midi.
 
-###### Art. 26b[^90] Demandes renouvelées (art. 18 LSC)
+###### Art. 26b[^89] Demandes renouvelées (art. 18 LSC)
 
 <sup>1</sup> Les personnes qui déposent une nouvelle demande d’admission au service civil dans les six mois qui suivent la participation à la journée d’introduction ne doivent pas y prendre part une deuxième fois.
 
@@ -509,7 +510,7 @@ Le requérant qui dépose une demande d’admission au service civil au plus tar
 
 <sup>1</sup> Pour calculer la durée du service civil ordinaire, le CIVI reprend les données du système d’information du personnel de l’armée sur la durée totale des services d’instruction non effectués au sens de la législation militaire.
 
-<sup>2</sup> …[^91]
+<sup>2</sup> …[^90]
 
 <sup>3</sup> Il tient compte des modifications de la durée totale des services d’instruction prévue par la législation militaire.
 
@@ -533,7 +534,7 @@ Le CIVI peut signer ses décisions par signature électronique.
 
 # Chapitre 6 Accomplissement du service civil
 
-## Section 1[^92] Définitions
+## Section 1[^91] Définitions
 
 ###### Art. 29 Période d’affectation
 
@@ -553,15 +554,15 @@ Le CIVI peut signer ses décisions par signature électronique.
 
 Une période d’affectation à l’essai sert à vérifier de manière approfondie si une personne astreinte est apte à une affectation déterminée.
 
-###### Art. 29c[^93] Test d’aptitude
+###### Art. 29c[^92] Test d’aptitude
 
 Le test d’aptitude est le processus au cours duquel une personne astreinte est évaluée sur la base de critères objectifs en vue de déterminer son aptitude à accomplir telle ou telle affectation à l’étranger.
 
 ## Section 2 Préparation des périodes d’affectation
 
-###### Art. 30[^94]
+###### Art. 30[^93]
 
-###### Art. 31[^95] Données sur la personne astreinte (art. 19 et 80, al. 1<sup>bis</sup> let. c, LSC)<sup>[^96]</sup>
+###### Art. 31[^94] Données sur la personne astreinte (art. 19 et 80, al. 1<sup>bis</sup> let. c, LSC)<sup>[^95]</sup>
 
 Le CIVI peut recueillir auprès de la personne astreinte des données supplémentaires, notamment sur:
 
@@ -571,29 +572,29 @@ Le CIVI peut recueillir auprès de la personne astreinte des données supplémen
 - d. sa formation initiale et continue, effectuée et planifiée;
 - e. sa profession.
 
-###### Art. 31a[^97] Recherche de possibilités d’affectation (art. 19 LSC)
+###### Art. 31a[^96] Recherche de possibilités d’affectation (art. 19 LSC)
 
-<sup>1</sup> La personne astreinte cherche des établissements d'affectation et convient avec eux de ses périodes d'affectation. Les art. 8*a*, al. 2, 8*b*, al. 3, et 8*c*, al. 2, sont réservés.[^98]
+<sup>1</sup> La personne astreinte cherche des établissements d'affectation et convient avec eux de ses périodes d'affectation. Les art. 8*a*, al. 2, 8*b*, al. 3, et 8*c*, al. 2, sont réservés.[^97]
 
-<sup>2</sup> Le CIVI lui fournit les informations dont elle a besoin pour cette recherche et l’assiste à sa demande.[^99]
+<sup>2</sup> Le CIVI lui fournit les informations dont elle a besoin pour cette recherche et l’assiste à sa demande.[^98]
 
-<sup>3</sup> …[^100]
+<sup>3</sup> …[^99]
 
-<sup>4</sup> Si les résultats de la recherche ne permettent pas d’établir une convocation, le CIVI fixe lui-même dans une convocation où et quand auront lieu des périodes d’affectation (convocation d’office). Il prend alors en considération l’aptitude de la personne astreinte et les intérêts d’un bon déroulement de l’exécution du service civil. Il convient des périodes d’affectation avec les établissements d’affectation envisagés. Il peut déroger aux art. 38, al. 3, et 39*a* si aucun établissement d’affectation n’est disponible.[^101]
+<sup>4</sup> Si les résultats de la recherche ne permettent pas d’établir une convocation, le CIVI fixe lui-même dans une convocation où et quand auront lieu des périodes d’affectation (convocation d’office). Il prend alors en considération l’aptitude de la personne astreinte et les intérêts d’un bon déroulement de l’exécution du service civil. Il convient des périodes d’affectation avec les établissements d’affectation envisagés. Il peut déroger aux art. 38, al. 3, et 39*a* si aucun établissement d’affectation n’est disponible.[^100]
 
-<sup>5</sup> …[^102]
+<sup>5</sup> …[^101]
 
-###### Art. 32[^103] Collaboration avec l’établissement d’affectation (art. 19 LSC)
+###### Art. 32[^102] Collaboration avec l’établissement d’affectation (art. 19 LSC)
 
 <sup>1</sup> Si la personne astreinte est convoquée à un entretien auprès de l’établissement d’affectation, ce dernier en communique le résultat au CIVI.
 
 <sup>2</sup> L’établissement d’affectation peut refuser une personne astreinte qui n’est pas apte à l’affectation envisagée.
 
-###### Art. 32a[^104] Examen du comportement antérieur (art. 19, al. 3, let. b, LSC)
+###### Art. 32a[^103] Examen du comportement antérieur (art. 19, al. 3, let. b, LSC)
 
 Le CIVI vérifie notamment que le comportement de la personne astreinte n’a pas provoqué l’interruption de ses affectations et si des mesures disciplinaires ont été prises à son encontre.
 
-###### Art. 33[^105] Période d’affectation à l’essai (art. 7, al. 4, let. a, et 19 LSC)
+###### Art. 33[^104] Période d’affectation à l’essai (art. 7, al. 4, let. a, et 19 LSC)
 
 <sup>1</sup>
 
@@ -610,7 +611,7 @@ Il la refuse dans les cas suivants:
 - a. la personne astreinte ne répond manifestement pas aux exigences du cahier des charges;
 - b. un test d’aptitude a déjà été autorisé.
 
-###### Art. 34[^106] Test d’aptitude (art. 7, al. 4, let. a, LSC)
+###### Art. 34[^105] Test d’aptitude (art. 7, al. 4, let. a, LSC)
 
 <sup>1</sup> Le CIVI peut autoriser un test d’aptitude de deux jours au plus en vue d’évaluer l’aptitude de la personne astreinte à une affectation à l’étranger.
 
@@ -627,9 +628,9 @@ Il le refuse dans les cas suivants:
 
 ## Section 3 Durée minimale et succession des périodes d’affectation
 
-###### Art. 35[^107] Principes (art. 20 LSC)
+###### Art. 35[^106] Principes (art. 20 LSC)
 
-<sup>1</sup> La personne astreinte planifie ses affectations et les accomplit de façon à avoir effectué la totalité des jours de service civil ordinaire ordonnés en vertu de l’art. 8 LSC avant d’être libérée du service civil.[^108]
+<sup>1</sup> La personne astreinte planifie ses affectations et les accomplit de façon à avoir effectué la totalité des jours de service civil ordinaire ordonnés en vertu de l’art. 8 LSC avant d’être libérée du service civil.[^107]
 
 <sup>2</sup> Le CIVI convoque la personne astreinte de manière appropriée.
 
@@ -637,34 +638,34 @@ Il le refuse dans les cas suivants:
 
 <sup>4</sup> L’accomplissement du service civil à temps partiel est exclu. L’art. 53, al. 5, est réservé.
 
-###### Art. 36[^109]
+###### Art. 36[^108]
 
-###### Art. 36a[^110]
+###### Art. 36a[^109]
 
-###### Art. 37[^111] Affectation longue (art. 20 LSC)
+###### Art. 37[^110] Affectation longue (art. 20 LSC)
 
-<sup>1</sup> La personne astreinte au service civil qui n’a pas accompli l’école de recrues accomplit une affectation longue d’au moins 180 jours de service.[^112]
+<sup>1</sup> La personne astreinte au service civil qui n’a pas accompli l’école de recrues accomplit une affectation longue d’au moins 180 jours de service.[^111]
 
 <sup>2</sup>
 
 L’école de recrues est réputée accomplie lorsque la personne astreinte au service civil:
 
-- a.[^113] a accompli une école de recrues selon l’annexe 2, ch. 1.0, OMi[^114] et que la condition de l’art. 57, al. 2, OMi est remplie;
-- b. a commencé un avancement militaire avant la fin de l’école de recrues et a accompli au total au moins le nombre de jours de service militaire qu’aurait duré l’école de recrues; la somme des jours de service militaire imputables doit alors représenter au moins 80 % de la durée totale de l’école de recrues.[^115]
+- a.[^112] a accompli une école de recrues selon l’annexe 2, ch. 1.0, OMi[^113] et que la condition de l’art. 57, al. 2, OMi est remplie;
+- b. a commencé un avancement militaire avant la fin de l’école de recrues et a accompli au total au moins le nombre de jours de service militaire qu’aurait duré l’école de recrues; la somme des jours de service militaire imputables doit alors représenter au moins 80 % de la durée totale de l’école de recrues.[^114]
 
 <sup>3</sup> La personne astreinte peut accomplir l’affectation longue en deux fois en l’espace de deux années civiles.
 
 <sup>4</sup> Elle accomplit l’affectation longue dans un seul établissement d’affectation, qu’elle l’effectue en une ou en deux fois.
 
-<sup>5</sup> La personne astreinte accomplit son affectation longue de préférence dans le cadre d’un programme prioritaire, à l’étranger ou auprès du CIVI.[^116]
+<sup>5</sup> La personne astreinte accomplit son affectation longue de préférence dans le cadre d’un programme prioritaire, à l’étranger ou auprès du CIVI.[^115]
 
-<sup>5bis</sup> …[^117]
+<sup>5bis</sup> …[^116]
 
-<sup>6</sup> Si elle accomplit son affectation longue dans le domaine d’activité «protection de la nature et de l’environnement, entretien du paysage et forêt» ou «agriculture», le CIVI peut autoriser un changement d’établissement d’affectation pour autant que l’affectation soit saisonnière ou le volume de travail limité.[^118]
+<sup>6</sup> Si elle accomplit son affectation longue dans le domaine d’activité «protection de la nature et de l’environnement, entretien du paysage et forêt» ou «agriculture», le CIVI peut autoriser un changement d’établissement d’affectation pour autant que l’affectation soit saisonnière ou le volume de travail limité.[^117]
 
-<sup>7</sup> …[^119]
+<sup>7</sup> …[^118]
 
-###### Art. 38[^120] Durée minimale (art. 20 et 21 LSC)
+###### Art. 38[^119] Durée minimale (art. 20 et 21 LSC)
 
 <sup>1</sup> La durée minimale d’une période d’affectation est de 26 jours.
 
@@ -674,8 +675,8 @@ Les affectations suivantes peuvent être plus courtes:
 
 - a. les cours de formation;
 - b. les affectations à l’essai
-- c.[^121] les affectations à la prévention ou à la maîtrise de catastrophes ou de situations d’urgence ou les affectations au rétablissement;
-- d.[^122] …
+- c.[^120] les affectations à la prévention ou à la maîtrise de catastrophes ou de situations d’urgence ou les affectations au rétablissement;
+- d.[^121] …
 - e. les affectations à des services de piquet;
 - f. les affectations spéciales;
 - g. les affectations d’encadrement dans des camps;
@@ -684,22 +685,22 @@ Les affectations suivantes peuvent être plus courtes:
 
 <sup>3</sup>
 
-La personne astreinte qui a accompli l’école de recrues commence au plus tard pendant l’année suivant l’entrée en force de la décision d’admission:[^123]
+La personne astreinte qui a accompli l’école de recrues commence au plus tard pendant l’année suivant l’entrée en force de la décision d’admission:[^122]
 
 - a. une première affectation, d’une durée de 54 jours au moins, ou
-- b.[^124] une affectation comprenant le solde de ses jours de service, si la durée totale de son service civil ordinaire est inférieure à 54 jours.
+- b.[^123] une affectation comprenant le solde de ses jours de service, si la durée totale de son service civil ordinaire est inférieure à 54 jours.
 
-###### Art. 38a[^125]
+###### Art. 38a[^124]
 
-###### Art. 39[^126] Début de la première période d’affectation (art. 21 LSC)
+###### Art. 39[^125] Début de la première période d’affectation (art. 21 LSC)
 
 La personne astreinte commence sa première période d’affectation après le délai fixé à l’art. 21 LSC si le CIVI:
 
-- a.[^127] …
+- a.[^126] …
 - b. a accepté une demande de report correspondante (art. 44 à 47 OSCi);
 - c. ne peut l’affecter à un établissement d’affectation approprié.
 
-###### Art. 39a[^128] Répartition des périodes d’affectation (art. 20 LSC)
+###### Art. 39a[^127] Répartition des périodes d’affectation (art. 20 LSC)
 
 <sup>1</sup> La personne astreinte au service civil effectue chaque année des affectations de service civil d’une durée de 26 jours au moins à partir de la deuxième année civile au plus tard qui suit l’entrée en force de la décision d’admission au service civil et ceci, jusqu’à ce que la durée totale de son service civil, selon les dispositions de l’art. 8 LSC, soit effectuée.
 
@@ -715,9 +716,9 @@ Elle effectue dans l’année qui suit son retour d’un congé à l’étranger
 
 <sup>4</sup> Elle peut anticiper d’une année l’obligation annuelle d’accomplir des affectations définie à l’al. 1 ou rattraper l’affectation manquée dans un délai d’un an si elle a passé une convention d’affectation d’une durée appropriée avec un établissement idoine. Le rattrapage de l’affectation durant l’année de libération du service civil n’est pas possible.
 
-## Section 4 Convocation et carte de légitimation du service civil[^129]
+## Section 4 Convocation et carte de légitimation du service civil[^128]
 
-###### Art. 40[^130] Convocation (art. 22, al. 1 et 3, LSC)
+###### Art. 40[^129] Convocation (art. 22, al. 1 et 3, LSC)
 
 <sup>1</sup> La convocation est notifiée par écrit. Le CIVI peut l’assortir d’exigences.
 
@@ -729,7 +730,7 @@ Elle effectue dans l’année qui suit son retour d’un congé à l’étranger
 
 <sup>5</sup> Le CIVI ne convoque pas une personne astreinte à une période d’affectation qui a lieu dans les trois mois qui précèdent un examen important.
 
-###### Art. 40a[^131] Convocation à des affectations spéciales et à des affectations liées aux catastrophes et aux situations d’urgence (art. 7a, 21, al. 2, et 22, al. 3, LSC)
+###### Art. 40a[^130] Convocation à des affectations spéciales et à des affectations liées aux catastrophes et aux situations d’urgence (art. 7a, 21, al. 2, et 22, al. 3, LSC)
 
 <sup>1</sup> Le CIVI peut convoquer la personne astreinte à des affectations spéciales, à des affectations à la maîtrise de catastrophes et de situations d’urgence et à des affectations au rétablissement dès que la décision d’admission au service civil est entrée en force. Il en va de même pour les affectations à la prévention de catastrophes et de situations d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent.
 
@@ -744,7 +745,7 @@ Les délais de convocation sont les suivants:
 - c. 14 jours pour les affectations à la prévention de catastrophes et de situations d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent;
 - d. 30 jours pour les affectations visées aux let. b et c dont la durée excède 26 jours.
 
-###### Art. 40b[^132] Décision de transfert (art. 7a, 21 et 22, al. 3, LSC)
+###### Art. 40b[^131] Décision de transfert (art. 7a, 21 et 22, al. 3, LSC)
 
 <sup>1</sup> Le CIVI peut révoquer une convocation à une affectation avant le début de l’affectation ou interrompre une affectation en cours et convoquer, par décision de transfert, la personne concernée à une affectation spéciale, à une affectation à la maîtrise de catastrophes et de situations d’urgence ou à une affectation au rétablissement.
 
@@ -762,13 +763,13 @@ Les délais de convocation sont les suivants:
 
 <sup>8</sup> La personne astreinte, l’établissement d’affectation initial et les tiers n’ont pas droit à des dommages-intérêts si l’affectation initiale n’a pas lieu ou n’est pas poursuivie.
 
-###### Art. 41[^133] Absence de convocation (art. 22, al. 2, LSC)
+###### Art. 41[^132] Absence de convocation (art. 22, al. 2, LSC)
 
 La personne astreinte qui n’a pas reçu de convocation quatorze jours avant le début de la période d’affectation planifiée en informe immédiatement le CIVI.
 
-###### Art. 42[^134] Carte de légitimation du service civil (art. 22, al. 1, LSC)
+###### Art. 42[^133] Carte de légitimation du service civil (art. 22, al. 1, LSC)
 
-<sup>1</sup> Avant chaque période d’affectation, le CIVI établit une carte de légitimation du service civil à l’intention de la personne astreinte.[^135]
+<sup>1</sup> Avant chaque période d’affectation, le CIVI établit une carte de légitimation du service civil à l’intention de la personne astreinte.[^134]
 
 <sup>2</sup> Il règle l’utilisation, la mise à jour et le renvoi de la carte de légitimation du service civil, ainsi que les conséquences en cas de perte.
 
@@ -776,7 +777,7 @@ La personne astreinte qui n’a pas reçu de convocation quatorze jours avant le
 
 ###### Art. 43
 
-<sup>1</sup> Le CIVI examine l’interruption d’une période d’affectation d’office ou sur demande écrite de la personne en service ou de l’établissement d’affectation.[^136]
+<sup>1</sup> Le CIVI examine l’interruption d’une période d’affectation d’office ou sur demande écrite de la personne en service ou de l’établissement d’affectation.[^135]
 
 <sup>2</sup>
 
@@ -785,29 +786,29 @@ Il peut décider d’interrompre la période d’affectation en cours pour trans
 - a. affectation spéciale;
 - b. affectation à un service de piquet;
 - c. affectation à la maîtrise d’une catastrophe ou d’une situation d’urgence et au rétablissement;
-- d. affectation à la prévention d’une catastrophe ou d’une situation d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent.[^137]
+- d. affectation à la prévention d’une catastrophe ou d’une situation d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent.[^136]
 
 <sup>3</sup> En cas d’interruption de la période d’affectation, le CIVI statue sur la date à laquelle elle prend effet. Il peut décider que l’interruption prendra effet au moment où la personne en service ou l’établissement d’affectation est tombé en demeure.
 
-<sup>3bis</sup> En cas d’affectation à l’étranger, la date du retour en Suisse est déterminante. Si la personne astreinte ne suit pas l’ordre de retour en Suisse signifié par le CIVI ou la représentation suisse compétente, la date déterminante est celle à laquelle le retour a été ordonné.[^138]
+<sup>3bis</sup> En cas d’affectation à l’étranger, la date du retour en Suisse est déterminante. Si la personne astreinte ne suit pas l’ordre de retour en Suisse signifié par le CIVI ou la représentation suisse compétente, la date déterminante est celle à laquelle le retour a été ordonné.[^137]
 
-<sup>4</sup> Si l’interruption n’est pas imputable à une faute de la personne en service, le CIVI lui procure immédiatement une nouvelle affectation, à moins qu’il ait interrompu une période d’affectation à l’essai*.*[^139]
+<sup>4</sup> Si l’interruption n’est pas imputable à une faute de la personne en service, le CIVI lui procure immédiatement une nouvelle affectation, à moins qu’il ait interrompu une période d’affectation à l’essai*.*[^138]
 
-<sup>4bis</sup> En cas d’interruption d’une affectation longue ou d’une partie de celle-ci, la personne astreinte accomplit le solde de ses jours d’affectation dans les deux années civiles au cours desquelles l’affectation longue doit être accomplie.[^140]
+<sup>4bis</sup> En cas d’interruption d’une affectation longue ou d’une partie de celle-ci, la personne astreinte accomplit le solde de ses jours d’affectation dans les deux années civiles au cours desquelles l’affectation longue doit être accomplie.[^139]
 
 <sup>5</sup> La personne astreinte, l’établissement d’affectation et les tiers ne peuvent faire valoir aucun droit à des dommages-intérêts du fait de l’interruption de la période d’affectation.
 
 ## Section 6 Report de service
 
-###### Art. 44[^141] Dépôt de la demande (art. 24 LSC)
+###### Art. 44[^140] Dépôt de la demande (art. 24 LSC)
 
-<sup>1</sup> Une demande de report de service doit être déposée lorsqu’une obligation légale ou une convocation ne peut être exécutée.[^142]
+<sup>1</sup> Une demande de report de service doit être déposée lorsqu’une obligation légale ou une convocation ne peut être exécutée.[^141]
 
 <sup>2</sup> La personne astreinte et l’établissement d’affectation déposent leur demande de report de service par écrit au CIVI.
 
 <sup>3</sup> Les demandes doivent être motivées et contenir les moyens de preuve nécessaires, et mentionner à quel moment la période d’affectation en question sera exécutée.
 
-###### Art. 45[^143] Effets de la demande (art. 24 LSC)
+###### Art. 45[^142] Effets de la demande (art. 24 LSC)
 
 Les obligations légales, l’obligation de chercher des possibilités d’affectation et la convocation sont valables tant que le report de service n’a pas été accordé.
 
@@ -819,20 +820,20 @@ Le CIVI peut ordonner d’office un report de service, notamment dans les cas su
 
 - a. la période d’affectation prévue se révèle inexécutable ou la convocation ne peut être suivie;
 - b. la personne astreinte est convoquée à une affectation à la maîtrise d’une catastrophe ou d’une situation d’urgence, à une affectation au rétablissement, à une affectation spéciale ou à un service de piquet;
-- c. la personne astreinte est convoquée à une affectation à la prévention d’une catastrophe ou d’une situation d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent.[^144]
+- c. la personne astreinte est convoquée à une affectation à la prévention d’une catastrophe ou d’une situation d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent.[^143]
 
 <sup>2</sup> Il peut accepter la demande de report présentée par un établissement d’affectation lorsqu’elle est fondée sur des motifs importants.
 
 <sup>3</sup>
 
-Il peut accepter la demande de report présentée par une personne astreinte lorsque celle-ci:[^145]
+Il peut accepter la demande de report présentée par une personne astreinte lorsque celle-ci:[^144]
 
 - a. doit passer un examen important pendant la période d’affectation ou dans les trois mois qui suivent;
 - b. suit une formation scolaire ou professionnelle dont l’interruption entraînerait des inconvénients insupportables;
 - c. perdrait son emploi en cas de rejet de la demande;
-- c<sup>bis</sup>.[^146] …
+- c<sup>bis</sup>.[^145] …
 - d. n’est provisoirement pas en mesure d’accomplir la période d’affectation prévue pour des raisons de santé; le CIVI peut en l’occurrence ordonner un examen par un médecin-conseil;
-- e.[^147] rend crédible que le rejet de la demande la mettrait elle-même, ses proches ou son employeur dans une situation extrêmement difficile.
+- e.[^146] rend crédible que le rejet de la demande la mettrait elle-même, ses proches ou son employeur dans une situation extrêmement difficile.
 
 <sup>4</sup>
 
@@ -840,11 +841,11 @@ Le CIVI refuse de reporter le service:
 
 - a. si la demande n’est pas fondée sur les motifs définis aux al. 2 et 3;
 - b. si la demande de la personne astreinte peut être satisfaite dans une large mesure par l’octroi d’un congé, ou
-- c.[^148] si le report ne permet pas de garantir que la personne astreinte accomplira la totalité de ses jours de service civil ordinaire avant d’être libérée du service civil, à moins qu’elle ait conclu une convention au sens de l’art. 15, al. 3<sup>bis</sup>.[^149]
+- c.[^147] si le report ne permet pas de garantir que la personne astreinte accomplira la totalité de ses jours de service civil ordinaire avant d’être libérée du service civil, à moins qu’elle ait conclu une convention au sens de l’art. 15, al. 3<sup>bis</sup>.[^148]
 
-<sup>5</sup> …[^150]
+<sup>5</sup> …[^149]
 
-###### Art. 46a[^151] Affectations à l’étranger planifiées (art. 7, 11, al. 2<sup>bis</sup>, et 24 LSC)
+###### Art. 46a[^150] Affectations à l’étranger planifiées (art. 7, 11, al. 2<sup>bis</sup>, et 24 LSC)
 
 <sup>1</sup> Si une personne astreinte doit achever une formation technique avant son affectation à l’étranger, le CIVI peut approuver d’office une demande de report de sa part. Le report de service est possible jusqu’à six ans avant la libération du service civil.
 
@@ -857,13 +858,13 @@ La personne astreinte qui souhaite obtenir un report de service adresse au CIVI 
 
 <sup>3</sup> Si les conditions du report de service d’office attestées par documents visés à l’al. 2 ne sont plus réunies, le CIVI révoque le report de service et la personne astreinte s’acquitte de son obligation d’accomplir des périodes de service civil conformément aux règles fixées à l’art. 39*a*.
 
-###### Art. 47[^152] Conséquences de la décision (art. 24 LSC)
+###### Art. 47[^151] Conséquences de la décision (art. 24 LSC)
 
 <sup>1</sup> En accédant à la demande de la personne astreinte, le CIVI annule la convocation qu’il lui a notifiée. La personne astreinte lui renvoie la convocation et les annexes.
 
 <sup>2</sup> Il peut joindre une nouvelle convocation à la décision accordant le report. Il n’est pas lié par le délai prévu à l’art. 22 LSC.
 
-<sup>3</sup> Dans la décision accordant le report, il détermine également le moment où l’affectation reportée doit être remplacée. Il prend en considération d’éventuelles années de réserve.[^153]
+<sup>3</sup> Dans la décision accordant le report, il détermine également le moment où l’affectation reportée doit être remplacée. Il prend en considération d’éventuelles années de réserve.[^152]
 
 <sup>4</sup> La personne astreinte, l’établissement d’affectation et des tiers ne peuvent faire valoir aucun droit à des dommages-intérêts du fait de l’admission d’une demande de report.
 
@@ -873,21 +874,21 @@ La personne astreinte qui souhaite obtenir un report de service adresse au CIVI 
 
 <sup>1</sup> La personne astreinte qui veut séjourner à l’étranger pendant plus de douze mois sans interruption, ou celle qui est membre de l’équipage d’un navire d’une compagnie suisse de transport sur le Rhin et a son domicile en Suisse, demande une autorisation de congé à l’étranger.
 
-<sup>1bis</sup> La personne astreinte qui est domiciliée en Suisse peut demander une autorisation de congé à l’étranger lorsque son lieu de travail effectif est situé à l’étranger auprès d’un employeur non établi en Suisse et que son contrat de travail ne contient pas de clause de valeur au moins équivalente à celle figurant aux art. 324*a* et 324*b* du code des obligations[^154] relative au maintien du versement du salaire si le travailleur est empêché de travailler en raison de l’accomplissement d’une obligation légale.[^155]
+<sup>1bis</sup> La personne astreinte qui est domiciliée en Suisse peut demander une autorisation de congé à l’étranger lorsque son lieu de travail effectif est situé à l’étranger auprès d’un employeur non établi en Suisse et que son contrat de travail ne contient pas de clause de valeur au moins équivalente à celle figurant aux art. 324*a* et 324*b* du code des obligations[^153] relative au maintien du versement du salaire si le travailleur est empêché de travailler en raison de l’accomplissement d’une obligation légale.[^154]
 
-<sup>2</sup> Avant son départ, elle présente au CIVI, en temps utile et par écrit, sa demande de congé à l’étranger. Le CIVI peut exiger des documents supplémentaires.[^156]
+<sup>2</sup> Avant son départ, elle présente au CIVI, en temps utile et par écrit, sa demande de congé à l’étranger. Le CIVI peut exiger des documents supplémentaires.[^155]
 
 <sup>3</sup> Le service civil accompli à l’étranger (art. 7 LSC) ne nécessite pas un congé au sens de l’al. 1.
 
-<sup>4</sup> La personne astreinte qui vit à l’étranger dans une région frontalière, mais qui travaille en Suisse ou y suit une formation, n’a pas besoin d’un congé à l’étranger. Elle indiquera son lieu de travail ou de formation en Suisse, ainsi que tout changement y relatif, au CIVI. Elle déposera une demande de congé à l’étranger si elle met fin à son travail ou à sa formation en Suisse.[^157]
+<sup>4</sup> La personne astreinte qui vit à l’étranger dans une région frontalière, mais qui travaille en Suisse ou y suit une formation, n’a pas besoin d’un congé à l’étranger. Elle indiquera son lieu de travail ou de formation en Suisse, ainsi que tout changement y relatif, au CIVI. Elle déposera une demande de congé à l’étranger si elle met fin à son travail ou à sa formation en Suisse.[^156]
 
 <sup>5</sup> La personne astreinte qui s’est rendue à l’étranger sans congé et veut y rester plus de douze mois dépose auprès du CIVI une demande en vue de l’approbation rétroactive du congé à l’étranger. Jusqu’à la notification de l’autorisation, le congé demandé rétroactivement n’est pas considéré comme accordé.
 
 ###### Art. 49 Autorisation (art. 24 LSC)
 
-<sup>1</sup> Le congé à l’étranger est accordé lorsque la personne astreinte a rempli ses obligations conformément à la loi fédérale du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir (LTEO)[^158].[^159]
+<sup>1</sup> Le congé à l’étranger est accordé lorsque la personne astreinte a rempli ses obligations conformément à la loi fédérale du 12 juin 1959 sur la taxe d’exemption de l’obligation de servir (LTEO)[^157].[^158]
 
-<sup>2</sup> En règle générale, une personne astreinte convoquée à une période d’affectation ne se verra accorder le congé à l’étranger que lorsqu’elle aura accompli son affectation ou lorsque le CIVI aura approuvé sa demande de report de service.[^160]
+<sup>2</sup> En règle générale, une personne astreinte convoquée à une période d’affectation ne se verra accorder le congé à l’étranger que lorsqu’elle aura accompli son affectation ou lorsque le CIVI aura approuvé sa demande de report de service.[^159]
 
 <sup>3</sup> Le CIVI peut limiter la durée de l’autorisation de congé à l’étranger et joindre à l’approbation du congé une convocation pour la prochaine période d’affectation.
 
@@ -895,23 +896,23 @@ La personne astreinte qui souhaite obtenir un report de service adresse au CIVI 
 
 <sup>5</sup> Le congé à l’étranger n’est accordé aux membres d’équipage des navires des compagnies suisses de transport sur le Rhin que lorsqu’ils auront accompli du service civil pendant une durée équivalant à 1,5 fois celle de l’école de recrues qu’ils auraient dû effectuer. L’accomplissement partiel de l’école de recrues sera pris en compte.
 
-<sup>6</sup> Le CIVI informe la personne concernée de ses obligations liées à un congé à l’étranger et communique, si nécessaire, l’autorisation de congé aux autorités du canton de domicile compétentes en matière de taxe d’exemption de l’obligation de servir.[^161]
+<sup>6</sup> Le CIVI informe la personne concernée de ses obligations liées à un congé à l’étranger et communique, si nécessaire, l’autorisation de congé aux autorités du canton de domicile compétentes en matière de taxe d’exemption de l’obligation de servir.[^160]
 
-###### Art. 50 Obligation de s’annoncer (art. 32 LSC)[^162]
+###### Art. 50 Obligation de s’annoncer (art. 32 LSC)[^161]
 
-<sup>1</sup> La personne astreinte avise le CIVI lorsqu’elle renonce à son congé à l’étranger ou le reporte. Le CIVI annule le congé à l’étranger lorsqu’il ne débute pas dans les deux mois qui suivent le début du congé autorisé.[^163]
+<sup>1</sup> La personne astreinte avise le CIVI lorsqu’elle renonce à son congé à l’étranger ou le reporte. Le CIVI annule le congé à l’étranger lorsqu’il ne débute pas dans les deux mois qui suivent le début du congé autorisé.[^162]
 
-<sup>2</sup> La personne astreinte qui est en congé à l’étranger indique au CIVI une adresse de notification en Suisse.[^164]
+<sup>2</sup> La personne astreinte qui est en congé à l’étranger indique au CIVI une adresse de notification en Suisse.[^163]
 
 ###### Art. 51 Retour en Suisse (art. 24 LSC)
 
-<sup>1</sup> La personne astreinte avise le CIVI de sa prise de domicile en Suisse dans les quatorze jours.[^165]
+<sup>1</sup> La personne astreinte avise le CIVI de sa prise de domicile en Suisse dans les quatorze jours.[^164]
 
-<sup>2</sup> Le CIVI annule le congé à l’étranger. Il en avise, si nécessaire, les autorités compétentes en matière de taxe d’exemption du canton du dernier domicile de la personne astreinte.[^166]
+<sup>2</sup> Le CIVI annule le congé à l’étranger. Il en avise, si nécessaire, les autorités compétentes en matière de taxe d’exemption du canton du dernier domicile de la personne astreinte.[^165]
 
 <sup>3</sup> À son retour, la personne astreinte accomplit la totalité du service civil ordinaire non effectué. Lorsque le congé à l’étranger a duré plus de six ans, le total de la durée du service civil non effectué est réduit d’un dixième par année supplémentaire de congé à l’étranger.
 
-<sup>4</sup> La personne astreinte qui a obtenu un congé à l’étranger et qui séjourne temporairement en Suisse n’a pas l’obligation de s’annoncer et son autorisation de congé à l’étranger n’est pas annulée si la durée de son séjour en Suisse ne dépasse pas trois mois. Lorsque cela se justifie, le CIVI peut prolonger ce délai jusqu’à six mois à la demande de la personne concernée. Il communique la prolongation aux autorités compétentes en matière de taxe d’exemption du dernier canton de domicile de la personne astreinte.[^167]
+<sup>4</sup> La personne astreinte qui a obtenu un congé à l’étranger et qui séjourne temporairement en Suisse n’a pas l’obligation de s’annoncer et son autorisation de congé à l’étranger n’est pas annulée si la durée de son séjour en Suisse ne dépasse pas trois mois. Lorsque cela se justifie, le CIVI peut prolonger ce délai jusqu’à six mois à la demande de la personne concernée. Il communique la prolongation aux autorités compétentes en matière de taxe d’exemption du dernier canton de domicile de la personne astreinte.[^166]
 
 ## Section 8 Service civil ordinaire de personnes vivant à l’étranger
 
@@ -934,32 +935,32 @@ Sont toutefois tenues d’accomplir leur service civil ordinaire les personnes a
 
 Sont pris en compte au titre de l’accomplissement du service civil ordinaire:
 
-- a.[^168] …
-- b.[^169] les jours des cours de formation et les jours chômés ordinairement accordés par l’organisateur du cours;
+- a.[^167] …
+- b.[^168] les jours des cours de formation et les jours chômés ordinairement accordés par l’organisateur du cours;
 - c. les périodes d’affectation à l’essai;
-- d.[^170] les jours de travail et les jours chômés ordinairement accordés par l’établissement d’affectation;
-- e.[^171] les jours de travail visés à l’art. 56, al. 1, let. d et f, si la personne en service a travaillé durant ces jours pendant cinq heures au moins pour l’établissement d’affectation;
+- d.[^169] les jours de travail et les jours chômés ordinairement accordés par l’établissement d’affectation;
+- e.[^170] les jours de travail visés à l’art. 56, al. 1, let. d et f, si la personne en service a travaillé durant ces jours pendant cinq heures au moins pour l’établissement d’affectation;
 - f. les jours de voyage au début et à la fin de la période d’affectation;
 - g. les jours de travail pendant lesquels la personne en service est momentanément incapable de travailler pour cause de maladie ou d’accident, dans le cadre de l’art. 54;
 - h. les jours de travail pendant lesquels la personne en service compense des heures supplémentaires;
-- i.[^172] les jours de travail pendant lesquels la personne en service est incapable de travailler sans qu’il y ait faute de sa part, pour une raison autre que la maladie ou l’accident;
+- i.[^171] les jours de travail pendant lesquels la personne en service est incapable de travailler sans qu’il y ait faute de sa part, pour une raison autre que la maladie ou l’accident;
 - j. les jours de vacances au sens de l’art. 72;
-- k.[^173] la participation à des examens médicaux en vue d’une affectation à l’étranger au sens de l’art. 76*b*, al. 1, let. a;
-- l.[^174] la participation à un test d’aptitude.[^175]
+- k.[^172] la participation à des examens médicaux en vue d’une affectation à l’étranger au sens de l’art. 76*b*, al. 1, let. a;
+- l.[^173] la participation à un test d’aptitude.[^174]
 
 <sup>2</sup> Le CIVI ne prend en compte que les prestations qui sont accomplies dans le cadre d’une période d’affectation à laquelle la personne en service a été convoquée.
 
-<sup>3</sup> Pour les périodes d’affectation d’une durée totale de moins de 26 jours ou dont le solde est de moins de 26 jours, le CIVI prend en compte au maximum le nombre de jours chômés fixés à l’annexe 2, ch. 1, que la période d’affectation compte des jours fériés ou non.[^176]
+<sup>3</sup> Pour les périodes d’affectation d’une durée totale de moins de 26 jours ou dont le solde est de moins de 26 jours, le CIVI prend en compte au maximum le nombre de jours chômés fixés à l’annexe 2, ch. 1, que la période d’affectation compte des jours fériés ou non.[^175]
 
 <sup>4</sup> La prise en compte des jours de service s’effectue par jours entiers.
 
-<sup>5</sup> La participation de la personne en service, sur convocation, à un cours d’initiation en prévision d’une période d’affectation peut avoir lieu par heures, en dehors des heures de cours et en dehors d’une période d’affectation du service civil; dans ce cas, le CIVI prend en compte, au titre de l’accomplissement du service civil, un jour de service pour huit heures de cours suivies.[^177]
+<sup>5</sup> La participation de la personne en service, sur convocation, à un cours d’initiation en prévision d’une période d’affectation peut avoir lieu par heures, en dehors des heures de cours et en dehors d’une période d’affectation du service civil; dans ce cas, le CIVI prend en compte, au titre de l’accomplissement du service civil, un jour de service pour huit heures de cours suivies.[^176]
 
 ###### Art. 54 Jours d’absence pour cause de maladie ou d’accident pris en compte (art. 24 LSC)
 
 <sup>1</sup> Pour trente jours d’affectation, le CIVI prend en compte au titre de l’accomplissement du service civil six jours au plus d’absence pour cause de maladie ou d’accident.
 
-<sup>2</sup> Pour les périodes d’affectation plus courtes et les portions de 30 jours, le CIVI prend en compte au maximum le nombre de jours d’absence prévu à l’annexe 2, ch. 2.[^178]
+<sup>2</sup> Pour les périodes d’affectation plus courtes et les portions de 30 jours, le CIVI prend en compte au maximum le nombre de jours d’absence prévu à l’annexe 2, ch. 2.[^177]
 
 <sup>3</sup> Les jours pendant lesquels la personne en service n’est que partiellement capable de travailler ne valent pas comme jours d’absence.
 
@@ -975,23 +976,23 @@ Sont pris en compte au titre de l’accomplissement du service civil ordinaire:
 
 Ne sont pas pris en compte au titre de l’accomplissement du service civil:
 
-- a.[^179] …
-- b.[^180] les entretiens individuels auprès d’établissements d’affectation potentiels;
+- a.[^178] …
+- b.[^179] les entretiens individuels auprès d’établissements d’affectation potentiels;
 - c. les entretiens auprès du CIVI;
-- d.[^181] les jours de travail et les jours de cours d’introduction pendant lesquels la personne en service a congé;
-- e.[^182] …
-- f.[^183] les jours de travail et les jours d’introduction pendant lesquels la personne en service est absente sans justification;
+- d.[^180] les jours de travail et les jours de cours d’introduction pendant lesquels la personne en service a congé;
+- e.[^181] …
+- f.[^182] les jours de travail et les jours d’introduction pendant lesquels la personne en service est absente sans justification;
 - g. les jours pendant lesquels la période d’affectation est interrompue en raison d’une procédure disciplinaire qui aboutit au prononcé d’une mesure disciplinaire;
 - h. les jours pendant lesquels la personne astreinte a continué de travailler dans l’établissement d’affectation malgré l’entrée en force d’une interruption (art. 43);
 - i. l’exécution d’une peine privative de liberté prononcée sur la base des art. 72 à 76 LSC;
 - k. la participation à des actes d’instruction en rapport avec une procédure disciplinaire ou un cas de responsabilité civile, qui ont lieu en dehors d’une période d’affectation;
 - l. les visites médicales ayant lieu sur convocation du CIVI en dehors d’une période d’affectation;
-- m.[^184] les rendez-vous nécessaires pour les mesures préventives visées à l’art. 76*b*, al. 1, let. b;
-- n.[^185] la journée d’introduction.
+- m.[^183] les rendez-vous nécessaires pour les mesures préventives visées à l’art. 76*b*, al. 1, let. b;
+- n.[^184] la journée d’introduction.
 
 <sup>2</sup> Si la personne en service est momentanément incapable de travailler pour cause de maladie ou d’accident pendant un congé, le CIVI prend en compte les jours d’incapacité de travail dans le cadre des jours d’absence au sens de l’art. 54, au titre de l’accomplissement du service civil.
 
-###### Art. 56a[^186] Vacances annuelles (art. 24 LSC)
+###### Art. 56a[^185] Vacances annuelles (art. 24 LSC)
 
 Les jours de travail qui tombent pendant les vacances annuelles de l’établissement d’affectation ne sont pas pris en compte au titre de jours de service civil ordinaire accomplis, à moins que la personne en service ne prenne alors ses vacances.
 
@@ -1001,29 +1002,29 @@ Le CIVI communique à la personne en service et à l’établissement d’affect
 
 ## Section 10 …
 
-###### Art. 58[^187]
+###### Art. 58[^186]
 
 # Chapitre 7 Statut de la personne astreinte
 
 ## Section 1 Droits et devoirs en général
 
-###### Art. 59 Conseil (art. 26, al. 1, LSC; art. 13 LAS)[^188]
+###### Art. 59 Conseil (art. 26, al. 1, LSC; art. 13 LAS)[^187]
 
-<sup>1</sup> Au besoin, le CIVI adresse la personne astreinte ayant besoin d’aide aux organes spécialisés publics ou privés.[^189]
+<sup>1</sup> Au besoin, le CIVI adresse la personne astreinte ayant besoin d’aide aux organes spécialisés publics ou privés.[^188]
 
 <sup>2</sup> À sa demande, il conseille la personne astreinte pour les questions juridiques qui se posent en relation avec l’exécution du service civil.
 
-<sup>3</sup> …[^190]
+<sup>3</sup> …[^189]
 
-<sup>4</sup> Les autorités d’aide sociale du canton de séjour sont compétentes pour le conseil et l’assistance sociale d’une personne en service qui accomplit son affectation hors de son canton de domicile, lorsque la visite à l’autorité d’aide sociale impliquerait que la personne en service soit absente plus d’un jour de travail de l’établissement d’affectation.[^191]
+<sup>4</sup> Les autorités d’aide sociale du canton de séjour sont compétentes pour le conseil et l’assistance sociale d’une personne en service qui accomplit son affectation hors de son canton de domicile, lorsque la visite à l’autorité d’aide sociale impliquerait que la personne en service soit absente plus d’un jour de travail de l’établissement d’affectation.[^190]
 
-###### Art. 59a[^192]
+###### Art. 59a[^191]
 
-###### Art. 60[^193]
+###### Art. 60[^192]
 
-###### Art. 60a[^194]
+###### Art. 60a[^193]
 
-###### Art. 61[^195] Propagande politique et prosélytisme religieux (art. 27 LSC)
+###### Art. 61[^194] Propagande politique et prosélytisme religieux (art. 27 LSC)
 
 La personne en service s’abstient de toute propagande politique ou liée à sa conception du monde et de tout prosélytisme religieux durant ses heures de travail, dans les locaux de l’établissement d’affectation et dans les logements communs.
 
@@ -1053,15 +1054,15 @@ Lorsqu’il fixe le temps de travail et de repos, l’établissement d’affecta
 
 ###### Art. 65 Prestations en faveur de la personne en service, généralités (art. 29 LSC)
 
-<sup>1</sup> Le DEFR fixe le montant des prestations dues en vertu de l’art. 29 LSC.[^196]
+<sup>1</sup> Le DEFR fixe le montant des prestations dues en vertu de l’art. 29 LSC.[^195]
 
-<sup>2</sup> La personne en service qui n’accepte pas les prestations en nature offertes par l’établissement d’affectation ne peut pas réclamer les prestations en espèces correspondantes, à l’exception des cas dans lesquels l’acceptation des prestations en nature ne peut pas lui être imposée.[^197]
+<sup>2</sup> La personne en service qui n’accepte pas les prestations en nature offertes par l’établissement d’affectation ne peut pas réclamer les prestations en espèces correspondantes, à l’exception des cas dans lesquels l’acceptation des prestations en nature ne peut pas lui être imposée.[^196]
 
-###### Art. 66[^198] Logement (art. 29, al. 1, let. d, et 2, LSC)
+###### Art. 66[^197] Logement (art. 29, al. 1, let. d, et 2, LSC)
 
 Si l’établissement d’affectation n’est pas en mesure de loger la personne en service, il lui propose un logement externe acceptable et prend en charge les coûts effectifs documentés.
 
-###### Art. 67[^199] Indemnité pour les frais de déplacement (art. 29, al. 1, let. e, et 2, LSC)
+###### Art. 67[^198] Indemnité pour les frais de déplacement (art. 29, al. 1, let. e, et 2, LSC)
 
 <sup>1</sup> L’établissement d’affectation rembourse à la personne en service les frais effectifs documentés du trajet quotidien aller et retour entre le logement et le lieu de l’affectation. Le montant de l’indemnité dépend des coûts résultant de l’utilisation des transports publics, sur la base de l’offre la moins chère.
 
@@ -1077,29 +1078,29 @@ Si l’établissement d’affectation n’est pas en mesure de loger la personne
 
 Dans le cadre des affectations à l’étranger, l’établissement d’affectation prend en charge les frais qui sont nécessaires en rapport avec l’accomplissement des tâches et qu’il fournit aussi usuellement à ses propres employés. Le CIVI règle les détails.
 
-###### Art. 69 Exclusion d’autres prestations (art. 29 LSC)[^200]
+###### Art. 69 Exclusion d’autres prestations (art. 29 LSC)[^199]
 
-<sup>1</sup> Tout arrangement entre l’établissement d’affectation et la personne en service visant à étendre ou réduire les prestations prévues par l’art. 29 LSC est nul.[^201]
+<sup>1</sup> Tout arrangement entre l’établissement d’affectation et la personne en service visant à étendre ou réduire les prestations prévues par l’art. 29 LSC est nul.[^200]
 
-<sup>2</sup> L’établissement d’affectation ne fournit de prestations en espèces dépassant le cadre de l’art. 29 LSC ni à la personne en service ni à ses proches, à moins qu’il ne s’agisse de prestations en espèces remplaçant des prestations en nature qui n’ont pas été touchées (art. 65, al. 2).[^202]
+<sup>2</sup> L’établissement d’affectation ne fournit de prestations en espèces dépassant le cadre de l’art. 29 LSC ni à la personne en service ni à ses proches, à moins qu’il ne s’agisse de prestations en espèces remplaçant des prestations en nature qui n’ont pas été touchées (art. 65, al. 2).[^201]
 
-<sup>3</sup> La personne en service rembourse à l’établissement d’affectation les prestations qui lui ont été versées en violation de l’al. 2, dans la mesure fixée par l’art. 64 du code des obligations (CO)[^203].
+<sup>3</sup> La personne en service rembourse à l’établissement d’affectation les prestations qui lui ont été versées en violation de l’al. 2, dans la mesure fixée par l’art. 64 du code des obligations (CO)[^202].
 
-<sup>4</sup> Les prestations pécuniaires que la personne en service a versées à l’établissement d’affectation à titre de don ou à titre analogue pendant la durée de son affectation doivent lui être remboursées intégralement. Toute promesse de don ou d’action analogue faite par la personne en service à l’établissement d’affectation dans le cadre du plan d’affectation ou pendant la durée de son affectation est nulle.[^204]
+<sup>4</sup> Les prestations pécuniaires que la personne en service a versées à l’établissement d’affectation à titre de don ou à titre analogue pendant la durée de son affectation doivent lui être remboursées intégralement. Toute promesse de don ou d’action analogue faite par la personne en service à l’établissement d’affectation dans le cadre du plan d’affectation ou pendant la durée de son affectation est nulle.[^203]
 
-###### Art. 70 Congé<br>a. Procédure (art. 30 LSC)[^205]
+###### Art. 70 Congé<br>a. Procédure (art. 30 LSC)[^204]
 
 <sup>1</sup> Le congé est accordé à la demande de la personne en service par l’établissement d’affectation ou par le CIVI dans la convocation.
 
 <sup>2</sup> La personne en service dépose sa demande de congé par écrit et y joint les moyens de preuve éventuels.
 
-<sup>3</sup> …[^206]
+<sup>3</sup> …[^205]
 
-<sup>4</sup> Elle n’est pas autorisée à prendre un congé accordé ou à le continuer si le motif de ce congé disparaît.[^207]
+<sup>4</sup> Elle n’est pas autorisée à prendre un congé accordé ou à le continuer si le motif de ce congé disparaît.[^206]
 
-<sup>5</sup> L’établissement d’affectation joint la demande de congé acceptée à l’annonce des jours de service destinée au CIVI.[^208]
+<sup>5</sup> L’établissement d’affectation joint la demande de congé acceptée à l’annonce des jours de service destinée au CIVI.[^207]
 
-###### Art. 71 b. Directives pour la décision (art. 30 LSC)[^209]
+###### Art. 71 b. Directives pour la décision (art. 30 LSC)[^208]
 
 <sup>1</sup>
 
@@ -1108,13 +1109,13 @@ L’établissement d’affectation accorde à la personne en service trois jours
 - a. en cas de décès ou de maladie grave d’un parent proche;
 - b. lorsqu’elle se marie;
 - c. en cas de naissance d’un propre enfant;
-- d.[^210] pour passer un examen de formation professionnelle qui ne peut être reporté.
+- d.[^209] pour passer un examen de formation professionnelle qui ne peut être reporté.
 
 <sup>2</sup>
 
 Il lui accorde en outre un jour de congé au plus pour:
 
-- a.[^211] …
+- a.[^210] …
 - b. s’inscrire dans une école ou y recevoir une information préalable lorsque la présence de la personne en service est absolument nécessaire;
 - c. participer aux séances d’autorités lorsque la personne en service est investie d’un mandat.
 
@@ -1123,35 +1124,35 @@ Il lui accorde en outre un jour de congé au plus pour:
 L’établissement d’affectation peut, lorsque son exploitation le permet, accorder un jour de congé au plus dans les cas suivants:
 
 - a. pour les démarches urgentes que la personne en service ne peut effectuer ni pendant son temps libre ni dans le cadre de l’horaire libre;
-- b.[^212] pour d’autres motifs importants au cas où le refus de sa demande serait insupportable pour la personne en service ou pour son employeur.
+- b.[^211] pour d’autres motifs importants au cas où le refus de sa demande serait insupportable pour la personne en service ou pour son employeur.
 
-<sup>4</sup> Si l’établissement d’affectation veut accorder un congé plus long, il demande au CIVI de lui en déléguer la compétence.[^213]
+<sup>4</sup> Si l’établissement d’affectation veut accorder un congé plus long, il demande au CIVI de lui en déléguer la compétence.[^212]
 
 <sup>5</sup> Lorsque son exploitation le permet, l’établissement d’affectation peut accorder à la personne en service un congé pour la formation professionnelle ou continue à la condition qu’elle rattrape l’absence qui dépasse deux heures par semaine. Il doit toutefois demander l’avis du CIVI lorsque la formation professionnelle ou continue est régulière.
 
-###### Art. 72 Jours de vacances (art. 24 LSC)[^214]
+###### Art. 72 Jours de vacances (art. 24 LSC)[^213]
 
-<sup>1</sup> Lors d’une période d’affectation ininterrompue de 180 jours au moins, la personne en service a droit à 8 jours de vacances pour les 180 premiers jours, puis à 2 jours par période de 30 jours d’affectation supplémentaires.[^215]
+<sup>1</sup> Lors d’une période d’affectation ininterrompue de 180 jours au moins, la personne en service a droit à 8 jours de vacances pour les 180 premiers jours, puis à 2 jours par période de 30 jours d’affectation supplémentaires.[^214]
 
-<sup>2</sup> …[^216]
+<sup>2</sup> …[^215]
 
 <sup>3</sup> Les jours de vacances qui ne sont pas pris sont perdus sans indemnité.
 
-<sup>4</sup> Si la période d’affectation ininterrompue a lieu dans plusieurs établissements d’affectation, la personne en service répartit ses jours de vacances en proportion du temps qu’elle a passé dans chacun d’eux.[^217]
+<sup>4</sup> Si la période d’affectation ininterrompue a lieu dans plusieurs établissements d’affectation, la personne en service répartit ses jours de vacances en proportion du temps qu’elle a passé dans chacun d’eux.[^216]
 
-<sup>5</sup> Si une personne astreinte veut prolonger une affectation de moins de 180 jours de façon à avoir droit à des jours de vacances et si elle veut simultanément changer d’établissement d’affectation, le CIVI lui accorde la prolongation seulement si les établissements d’affectation s’accordent sur la répartition des jours de vacances.[^218]
+<sup>5</sup> Si une personne astreinte veut prolonger une affectation de moins de 180 jours de façon à avoir droit à des jours de vacances et si elle veut simultanément changer d’établissement d’affectation, le CIVI lui accorde la prolongation seulement si les établissements d’affectation s’accordent sur la répartition des jours de vacances.[^217]
 
 ###### Art. 73 Vacances annuelles (art. 79 LSC)
 
 <sup>1</sup> La personne en service prend si possible ses jours de vacances pendant les vacances annuelles de l’établissement d’affectation.
 
-<sup>2</sup> et <sup>3</sup> …[^219]
+<sup>2</sup> et <sup>3</sup> …[^218]
 
-###### Art. 74[^220]
+###### Art. 74[^219]
 
 ## Section 3 Obligations envers les autorités et l’établissement d’affectation
 
-###### Art. 75[^221] Obligation de s’annoncer a. contrôle des données[^222] (art. 32 LSC)
+###### Art. 75[^220] Obligation de s’annoncer a. contrôle des données[^221] (art. 32 LSC)
 
 <sup>1</sup>
 
@@ -1160,35 +1161,35 @@ La personne astreinte communique sans délai au CIVI, notamment:
 - a. tout changement d’adresse du domicile et du lieu de résidence;
 - b. les modifications concernant ses données personnelles;
 - c. sa profession et ses changements d’activité professionnelle;
-- d.[^223] ….
+- d.[^222] ….
 
-<sup>2</sup> …[^224]
+<sup>2</sup> …[^223]
 
 <sup>3</sup> Les personnes astreintes qui ne sont pas atteignables à l’adresse annoncée pendant plus de six mois communiquent au CIVI une adresse en Suisse à laquelle seront envoyées les notifications.
 
 <sup>4</sup> Le CIVI peut prendre les mesures nécessaires pour découvrir le lieu de domicile et de résidence d’une personne astreinte.
 
-<sup>5</sup> Il communique toute modification des données d’identité au cdmt Instr.[^225]
+<sup>5</sup> Il communique toute modification des données d’identité au cdmt Instr.[^224]
 
-<sup>6</sup> Les al. 1, let. a et b, 3 et 4 sont applicables par analogie aux personnes qui ont été exclues du service civil en vertu de l’art. 12 LSC jusqu’à la fin de l’année au cours de laquelle elles sont libérées du service civil.[^226]
+<sup>6</sup> Les al. 1, let. a et b, 3 et 4 sont applicables par analogie aux personnes qui ont été exclues du service civil en vertu de l’art. 12 LSC jusqu’à la fin de l’année au cours de laquelle elles sont libérées du service civil.[^225]
 
 ###### Art. 76 b. incapacité de travail (art. 32 LSC)
 
 <sup>1</sup> La personne astreinte communique sans délai au CIVI son impossibilité d’obéir à une convocation pour raisons de santé. Elle joint à sa communication un certificat médical.
 
-<sup>2</sup> La personne en service annonce sans délai à l’établissement d’affectation toute atteinte à sa capacité de travail pour cause de maladie ou d’accident.[^227]
+<sup>2</sup> La personne en service annonce sans délai à l’établissement d’affectation toute atteinte à sa capacité de travail pour cause de maladie ou d’accident.[^226]
 
-<sup>3</sup> Elle se procure un certificat médical qu’elle remet à l’établissement d’affectation dans les trois jours. Le choix du médecin est libre. Si l’affectation dure plus d’un jour, la personne en service ne doit présenter un certificat médical que si l’atteinte à sa capacité de travail dure plus d’un jour.[^228]
+<sup>3</sup> Elle se procure un certificat médical qu’elle remet à l’établissement d’affectation dans les trois jours. Le choix du médecin est libre. Si l’affectation dure plus d’un jour, la personne en service ne doit présenter un certificat médical que si l’atteinte à sa capacité de travail dure plus d’un jour.[^227]
 
-<sup>4</sup> L’établissement d’affectation avise immédiatement le CIVI lorsque la durée probable de l’incapacité de travail dépasse cinq jours.[^229]
+<sup>4</sup> L’établissement d’affectation avise immédiatement le CIVI lorsque la durée probable de l’incapacité de travail dépasse cinq jours.[^228]
 
 <sup>5</sup> Il joint le certificat médical à la prochaine annonce des jours de service qu’il communique au CIVI.
 
-###### Art. 76a[^230] c. atteinte à la santé de la personne en service (art. 32 LSC)
+###### Art. 76a[^229] c. atteinte à la santé de la personne en service (art. 32 LSC)
 
 Au début de chaque période d’affectation, la personne en service annonce au CIVI toute atteinte à sa santé ou à sa capacité de travail. Elle joint à cette annonce un certificat médical.
 
-###### Art. 76b[^231] Mesures médicales avant les affectations à l’étranger (art. 7, al. 4, let. a, LSC)
+###### Art. 76b[^230] Mesures médicales avant les affectations à l’étranger (art. 7, al. 4, let. a, LSC)
 
 <sup>1</sup>
 
@@ -1201,29 +1202,29 @@ La personne astreinte qui souhaite accomplir une affectation à l’étranger da
 
 <sup>3</sup> Il peut également ordonner les mesures visées à l’al. 1 pour les personnes astreintes qui souhaitent accomplir une affectation à l’étranger dans un autre domaine d’activité.
 
-###### Art. 77[^232] Obligation de fournir des renseignements (art. 32 LSC)
+###### Art. 77[^231] Obligation de fournir des renseignements (art. 32 LSC)
 
 La personne astreinte collabore à l’établissement des statistiques par le CIVI, ainsi qu’aux mesures de contrôle des résultats. Les personnes qui ont déposé une demande d’admission sont aussi soumises à cette obligation dans le cadre de la journée d’introduction.
 
-## Section 4[^233] Initiation et formation[^234]
+## Section 4[^232] Initiation et formation[^233]
 
-###### Art. 77a[^235]
+###### Art. 77a[^234]
 
-###### Art. 78 Initiation assurée par l’établissement d’affectation (art. 48, al. 2, LSC)[^236]
+###### Art. 78 Initiation assurée par l’établissement d’affectation (art. 48, al. 2, LSC)[^235]
 
 L’établissement d’affectation transmet, sur la base d’un programme d’introduction, les connaissances pratiques et les capacités dont la personne en service a besoin pour effectuer correctement et de manière rentable les activités mentionnées dans la convocation, sans causer de dommages.
 
-###### Art. 79 Frais d’initiation à la charge de l’établissement d’affectation (art. 37, al. 2, et 48, al. 2, LSC)[^237]
+###### Art. 79 Frais d’initiation à la charge de l’établissement d’affectation (art. 37, al. 2, et 48, al. 2, LSC)[^236]
 
-<sup>1</sup> L’établissement d’affectation supporte en général lui-même les frais d’initiation de la personne en service dont il va disposer.[^238]
+<sup>1</sup> L’établissement d’affectation supporte en général lui-même les frais d’initiation de la personne en service dont il va disposer.[^237]
 
-<sup>2</sup> La Confédération peut prendre en charge jusqu’à un tiers des frais d’initiation, mais au maximum 833 francs par personne astreinte, si l’établissement d’affectation n’est pas en mesure de transmettre lui-même les connaissances spécifiques nécessaires.[^239]
+<sup>2</sup> La Confédération peut prendre en charge jusqu’à un tiers des frais d’initiation, mais au maximum 833 francs par personne astreinte, si l’établissement d’affectation n’est pas en mesure de transmettre lui-même les connaissances spécifiques nécessaires.[^238]
 
-<sup>3</sup> L’établissement d’affectation qui souhaite obtenir une aide de la Confédération doit déposer une demande motivée auprès du CIVI suffisamment tôt avant l’établissement de la convocation. Si la demande ne parvient au CIVI qu’après le début de l’initiation sans justification particulière, la Confédération ne prend pas en charge les frais d’initiation qui ont déjà été engagés.[^240]
+<sup>3</sup> L’établissement d’affectation qui souhaite obtenir une aide de la Confédération doit déposer une demande motivée auprès du CIVI suffisamment tôt avant l’établissement de la convocation. Si la demande ne parvient au CIVI qu’après le début de l’initiation sans justification particulière, la Confédération ne prend pas en charge les frais d’initiation qui ont déjà été engagés.[^239]
 
 <sup>4</sup> Le CIVI peut assortir de charges et de conditions la décision de prendre en charge les frais.
 
-###### Art. 80[^241] Cours de formation organisés par le CIVI (art. 36, al. 2, let. a, et 3, et 37, al. 1, LSC)
+###### Art. 80[^240] Cours de formation organisés par le CIVI (art. 36, al. 2, let. a, et 3, et 37, al. 1, LSC)
 
 <sup>1</sup>
 
@@ -1255,7 +1256,7 @@ Il peut organiser d’autres cours de formation:
 
 <sup>6</sup> La Confédération verse jusqu’à 3000 francs par participant et par cours.
 
-###### Art. 81[^242] Participation aux cours (art. 36, al. 1 et 2, let. a et e, LSC)
+###### Art. 81[^241] Participation aux cours (art. 36, al. 1 et 2, let. a et e, LSC)
 
 <sup>1</sup> Quiconque accomplit un service civil suit les cours de formation inscrits dans les cahiers des charges lorsque les conditions de l’art. 81*a*sont remplies.
 
@@ -1268,7 +1269,7 @@ Le CIVI peut dispenser la personne astreinte des cours de formation dans les cas
 
 <sup>3</sup> Quiconque a suivi un cours de formation n’a pas besoin de le suivre une nouvelle fois pour d’autres affectations.
 
-###### Art. 81a[^243] Moment et durée des cours de formation et des affectations subséquentes (art. 36, al. 1 et 2, let. a à d, LSC)
+###### Art. 81a[^242] Moment et durée des cours de formation et des affectations subséquentes (art. 36, al. 1 et 2, let. a à d, LSC)
 
 <sup>1</sup>
 
@@ -1292,9 +1293,9 @@ Quiconque accomplit une affectation d’une durée de 54 jours au moins dans les
 Le CIVI peut autoriser les personnes en service à suivre la formation d’auxiliaire de santé de la Croix-Rouge suisse dans les cas suivants:
 
 - a. l’établissement d’affectation le souhaite expressément et l’affectation dure 180 jours au moins;
-- b.[^244] en vue d’affectations à la maîtrise de catastrophes ou de situations d’urgence ou d’affectations au rétablissement.
+- b.[^243] en vue d’affectations à la maîtrise de catastrophes ou de situations d’urgence ou d’affectations au rétablissement.
 
-###### Art. 82[^245] Frais de conception des programmes (art. 37, al. 2, let. a, LSC)
+###### Art. 82[^244] Frais de conception des programmes (art. 37, al. 2, let. a, LSC)
 
 <sup>1</sup> Lorsque le CIVI déclare qu’un programme de cours élaboré par un établissement d’affectation ou par un tiers pour d’autres cours de formation que ceux proposés par le CIVI fait référence, la Confédération peut prendre en charge jusqu’à 75 % des frais des travaux de conception du programme qui ont été effectués sans mandat du CIVI.
 
@@ -1304,23 +1305,23 @@ Le CIVI peut autoriser les personnes en service à suivre la formation d’auxil
 
 ###### Art. 83 Voyages gratuits pour la personne astreinte (art. 39 LSC)
 
-<sup>1</sup> Au début et à la fin de la période d’affectation, la personne astreinte voyage gratuitement du lieu de son domicile ou de résidence au lieu d’affectation et retour si elle emprunte les transports publics.[^246]
+<sup>1</sup> Au début et à la fin de la période d’affectation, la personne astreinte voyage gratuitement du lieu de son domicile ou de résidence au lieu d’affectation et retour si elle emprunte les transports publics.[^245]
 
-<sup>2</sup> …[^247]
+<sup>2</sup> …[^246]
 
-<sup>3</sup> La personne en service qui n’utilise pas son logement privé durant la période d’affectation a en outre droit à un voyage hebdomadaire gratuit avec les transports publics du lieu de son affectation au lieu de son domicile ou de résidence et retour.[^248]
+<sup>3</sup> La personne en service qui n’utilise pas son logement privé durant la période d’affectation a en outre droit à un voyage hebdomadaire gratuit avec les transports publics du lieu de son affectation au lieu de son domicile ou de résidence et retour.[^247]
 
-<sup>4</sup> Le CIVI fixe le nombre des voyages au sens de l’al. 3 en rapport avec la durée de la période d’affectation.[^249]
+<sup>4</sup> Le CIVI fixe le nombre des voyages au sens de l’al. 3 en rapport avec la durée de la période d’affectation.[^248]
 
-<sup>5</sup> Sur demande, la personne en service reçoit les titres de transport nécessaires.[^250]
+<sup>5</sup> Sur demande, la personne en service reçoit les titres de transport nécessaires.[^249]
 
-###### Art. 84[^251] Annonce et décompte (art. 39 LSC)
+###### Art. 84[^250] Annonce et décompte (art. 39 LSC)
 
 <sup>1</sup> Le CIVI relève périodiquement auprès des personnes en service les informations concernant les voyages qu’elles ont effectués en application de l’art. 83.
 
 <sup>2</sup> La Confédération rembourse le montant de ces voyages aux entreprises de transports publics. Un tarif réduit est appliqué.
 
-###### Art. 85[^252] Voyages à tarif réduit (art. 39 LSC)
+###### Art. 85[^251] Voyages à tarif réduit (art. 39 LSC)
 
 Pendant son affectation, la personne en service munie de sa carte de légitimation du service civil voyage avec les transports publics à un tarif réduit.
 
@@ -1328,11 +1329,11 @@ Pendant son affectation, la personne en service munie de sa carte de légitimati
 
 <sup>1</sup> La personne astreinte paie les frais de transport des bagages au début et à la fin de la période d’affectation.
 
-<sup>2</sup> Le CIVI rembourse à la personne astreinte, sur présentation des quittances, les frais de transport des bagages par les entreprises de transports publics si ces transports étaient nécessaires. Il ne prend pas en charge les frais de déménagement.[^253]
+<sup>2</sup> Le CIVI rembourse à la personne astreinte, sur présentation des quittances, les frais de transport des bagages par les entreprises de transports publics si ces transports étaient nécessaires. Il ne prend pas en charge les frais de déménagement.[^252]
 
-## Section 6[^254] Équipement à titre d’identification
+## Section 6[^253] Équipement à titre d’identification
 
-###### Art. 86a[^255] Identification des personnes astreintes au service civil (art. 40a LSC)
+###### Art. 86a[^254] Identification des personnes astreintes au service civil (art. 40a LSC)
 
 <sup>1</sup> Le CIVI détermine quels effets d’équipement peuvent être remis gratuitement en propriété aux personnes en service à titre d’identification.
 
@@ -1348,9 +1349,9 @@ Pendant son affectation, la personne en service munie de sa carte de légitimati
 
 <sup>2</sup> Il veille à ce que les affectations de groupe puissent être identifiées en tant qu’affectations de service civil.
 
-# Chapitre 8 Procédure de reconnaissance des établissements d’affectation[^256]
+# Chapitre 8 Procédure de reconnaissance des établissements d’affectation[^255]
 
-###### Art. 87[^257] Demande (art. 41, al. 1, et 43, al. 1, LSC)
+###### Art. 87[^256] Demande (art. 41, al. 1, et 43, al. 1, LSC)
 
 <sup>1</sup> L’institution requérante démontre dans sa demande qu’elle remplit les exigences prévues aux art. 2 à 6 LSC.
 
@@ -1398,13 +1399,13 @@ L’institution requérante signale:
 
 <sup>12</sup> Les personnes compétentes du CIVI peuvent visiter les établissements d’affectation.
 
-###### Art. 87a[^258] Dépôt de la demande par voie électronique (art. 41, al. 1, LSC)
+###### Art. 87a[^257] Dépôt de la demande par voie électronique (art. 41, al. 1, LSC)
 
-<sup>1</sup> L’institution requérante peut déposer sa demande de reconnaissance par voie électronique. Elle confirme le dépôt de sa demande par l’envoi, en original, de la déclaration prévue à l’art. 87, al. 10, signée à la main.[^259]
+<sup>1</sup> L’institution requérante peut déposer sa demande de reconnaissance par voie électronique. Elle confirme le dépôt de sa demande par l’envoi, en original, de la déclaration prévue à l’art. 87, al. 10, signée à la main.[^258]
 
 <sup>2</sup> Les demandes de modification des décisions de reconnaissance ne nécessitent pas la confirmation écrite prévue à l’al. 1.
 
-###### Art. 88[^260] Rejet de la demande de reconnaissance lorsque la demande est suffisante (art. 42, al. 3, let. a, LSC)
+###### Art. 88[^259] Rejet de la demande de reconnaissance lorsque la demande est suffisante (art. 42, al. 3, let. a, LSC)
 
 <sup>1</sup> Le CIVI évalue la demande en possibilités d’affectations dans chacun des secteurs économiques de la région couverte par un centre régional.
 
@@ -1412,43 +1413,43 @@ L’institution requérante signale:
 
 <sup>3</sup> S’il met en place un programme prioritaire, il peut déroger à l’al. 2.
 
-###### Art. 89[^261] Reconnaissance (art. 42 et 43, al. 1, LSC)
+###### Art. 89[^260] Reconnaissance (art. 42 et 43, al. 1, LSC)
 
 <sup>1</sup>
 
 La décision de reconnaissance comporte notamment:
 
-- a.[^262] les cahiers des charges mentionnant les exigences requises pour le poste;
+- a.[^261] les cahiers des charges mentionnant les exigences requises pour le poste;
 - b. le nombre des places de travail autorisées par cahier des charges;
 - c. le nombre maximal de personnes en service occupées simultanément dans l’établissement d’affectation (art. 9);
 - d. une information concernant l’obligation de payer des contributions et sur leur montant;
 - e. la description du poste de la personne habilitée à donner des instructions à la personne en service.
 
-<sup>2</sup> Le CIVI limite la durée de validité de la décision de reconnaissance lorsqu’elle porte sur une affectation à la maîtrise d’une catastrophe ou d’une situation d’urgence ou au rétablissement.[^263]
+<sup>2</sup> Le CIVI limite la durée de validité de la décision de reconnaissance lorsqu’elle porte sur une affectation à la maîtrise d’une catastrophe ou d’une situation d’urgence ou au rétablissement.[^262]
 
-<sup>2bis</sup> Il limite également la durée de validité de la décision de reconnaissance lorsqu’elle porte sur une affectation à la prévention d’une catastrophe ou d’une situation d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent.[^264]
+<sup>2bis</sup> Il limite également la durée de validité de la décision de reconnaissance lorsqu’elle porte sur une affectation à la prévention d’une catastrophe ou d’une situation d’urgence, pour autant que les mesures prévues se rapportent à un événement imminent.[^263]
 
-<sup>3</sup> Dans la décision de reconnaissance d’un établissement d’affectation, il peut envisager une participation de la Confédération aux coûts de l’initiation (art. 37 LSC), ainsi qu’une aide financière (art. 47 LSC).[^265]
+<sup>3</sup> Dans la décision de reconnaissance d’un établissement d’affectation, il peut envisager une participation de la Confédération aux coûts de l’initiation (art. 37 LSC), ainsi qu’une aide financière (art. 47 LSC).[^264]
 
 <sup>4</sup> Lorsqu’une même demande concerne plusieurs institutions, chacune d’elles reçoit une décision.
 
-###### Art. 90[^266] Reconnaissance d’une institution de la Confédération (art. 42 LSC)
+###### Art. 90[^265] Reconnaissance d’une institution de la Confédération (art. 42 LSC)
 
 <sup>1</sup> La reconnaissance d’une institution de la Confédération en qualité d’établissement d’affectation résulte d’un accord écrit avec le CIVI.
 
 <sup>2</sup> Elle peut être modifiée ou révoquée par accord réciproque.
 
-###### Art. 91[^267] Examen de la décision de reconnaissance (art. 42 LSC)[^268]
+###### Art. 91[^266] Examen de la décision de reconnaissance (art. 42 LSC)[^267]
 
 <sup>1</sup> Le CIVI peut en tout temps vérifier si la décision de reconnaissance répond aux conditions légales.
 
 <sup>2</sup> Il peut réclamer des documents et des renseignements à l’établissement d’affectation.
 
-###### Art. 92[^269] Modification et révocation de la décision de reconnaissance (art. 23, al. 1, et 42, LSC)[^270]
+###### Art. 92[^268] Modification et révocation de la décision de reconnaissance (art. 23, al. 1, et 42, LSC)[^269]
 
 <sup>1</sup> Le CIVI peut modifier la décision de reconnaissance si l’établissement en fait la demande, lorsque les résultats d’une inspection l’exigent ou qu’un cahier des charges ne correspond plus au besoin.
 
-<sup>2</sup> Il modifie la décision de reconnaissance si son examen, prévu par l’art. 91, l’exige ou si le cercle des établissements d’affectation qui ont l’obligation de payer une contribution en vertu de l’art. 46 LSC est modifié.[^271]
+<sup>2</sup> Il modifie la décision de reconnaissance si son examen, prévu par l’art. 91, l’exige ou si le cercle des établissements d’affectation qui ont l’obligation de payer une contribution en vertu de l’art. 46 LSC est modifié.[^270]
 
 <sup>3</sup> Il peut révoquer la décision de reconnaissance lorsque aucune affectation n’a eu lieu dans l’établissement d’affectation pendant trois années consécutives ou que seules des périodes d’affectation à l’essai ont eu lieu.
 
@@ -1456,45 +1457,45 @@ La décision de reconnaissance comporte notamment:
 
 Il révoque la décision de reconnaissance lorsque l’établissement d’affectation:
 
-- a.[^272] ne remplit plus une des conditions visées aux art. 2 à 6 et, le cas échéant, 42, al. 2<sup>bis</sup>, LSC;
+- a.[^271] ne remplit plus une des conditions visées aux art. 2 à 6 et, le cas échéant, 42, al. 2<sup>bis</sup>, LSC;
 - b. enfreint de manière répétée certaines obligations que la LSC, les ordonnances qui s’y rapportent ou la décision de reconnaissance lui imposent, ou
-- c. ne garantit plus, pour d’autres motifs, l’exécution normale du service civil.[^273]
+- c. ne garantit plus, pour d’autres motifs, l’exécution normale du service civil.[^272]
 
-<sup>4bis</sup> Si le CIVI est informé de circonstances qui pourraient entraîner la révocation de la reconnaissance, il peut révoquer les convocations à des affectations déjà ordonnées mais dont l’entrée en service n’a pas encore eu lieu.[^274]
+<sup>4bis</sup> Si le CIVI est informé de circonstances qui pourraient entraîner la révocation de la reconnaissance, il peut révoquer les convocations à des affectations déjà ordonnées mais dont l’entrée en service n’a pas encore eu lieu.[^273]
 
-<sup>4ter</sup> Le CIVI procure immédiatement une nouvelle affectation à la personne astreinte au service civil concernée par une révocation de la convocation.[^275]
+<sup>4ter</sup> Le CIVI procure immédiatement une nouvelle affectation à la personne astreinte au service civil concernée par une révocation de la convocation.[^274]
 
 <sup>5</sup> La révocation sera prononcée au moment où toutes les périodes d’affectation en cours prennent fin.
 
 <sup>6</sup> Le CIVI peut demander des renseignements complémentaires aux autorités cantonales de l’emploi et à d’autres institutions spécialisées.
 
-<sup>7</sup> Une institution dont la décision de reconnaissance a été révoquée sur la base de l’al. 4, let. b ou c, peut présenter une nouvelle demande de reconnaissance en tant qu’établissement d’affectation au plus tôt cinq ans après l’entrée en force de la décision de révocation.[^276]
+<sup>7</sup> Une institution dont la décision de reconnaissance a été révoquée sur la base de l’al. 4, let. b ou c, peut présenter une nouvelle demande de reconnaissance en tant qu’établissement d’affectation au plus tôt cinq ans après l’entrée en force de la décision de révocation.[^275]
 
 # Chapitre 9 Statut de l’établissement d’affectation
 
 ## Section 1 Rapports avec les autorités
 
-###### Art. 93[^277] Inspections; contacts (art. 44 LSC)[^278]
+###### Art. 93[^276] Inspections; contacts (art. 44 LSC)[^277]
 
-<sup>1</sup> Le CIVI effectue des inspections dans l’établissement d’affectation; il peut en charger des tiers spécialisés.[^279]
+<sup>1</sup> Le CIVI effectue des inspections dans l’établissement d’affectation; il peut en charger des tiers spécialisés.[^278]
 
 <sup>2</sup> Il communique les résultats aux parties en présence dans la mesure où elles sont concernées.
 
-<sup>3</sup> Il entretient des contacts réguliers avec l’établissement d’affectation.[^280]
+<sup>3</sup> Il entretient des contacts réguliers avec l’établissement d’affectation.[^279]
 
 ###### Art. 94 Obligation de renseigner; annonce des jours de service effectués (art. 45 LSC)
 
 <sup>1</sup> À la demande du CIVI, l’établissement d’affectation lui fournit tous les renseignements utiles en relation avec le service civil et lui remet les documents nécessaires. Il lui notifie sans délai tous les événements particuliers importants.
 
-<sup>2</sup> Il remet au CIVI l’annonce des jours de service effectués le mois précédent dans les cinq jours qui suivent la fin d’une période de décompte.[^281]
+<sup>2</sup> Il remet au CIVI l’annonce des jours de service effectués le mois précédent dans les cinq jours qui suivent la fin d’une période de décompte.[^280]
 
-###### Art. 95[^282] Montant des contributions de l’établissement d’affectation (art. 46, al. 1, LSC)
+###### Art. 95[^281] Montant des contributions de l’établissement d’affectation (art. 46, al. 1, LSC)
 
 <sup>1</sup> La contribution d’un établissement d’affectation est déterminée en fonction du tarif progressif fixé à l’annexe 2*a*. Son calcul se fonde sur le taux journalier de l’annexe 2*a*, en vigueur au début de la période d’annonce.
 
 <sup>2</sup> L’établissement d’affectation ne paie qu’une demi-contribution pendant les 26 premiers jours d’affectation.
 
-###### Art. 96[^283] Non-prélèvement des contributions (art. 46, al. 1<sup>bis</sup>, 2 et 3, LSC)
+###### Art. 96[^282] Non-prélèvement des contributions (art. 46, al. 1<sup>bis</sup>, 2 et 3, LSC)
 
 <sup>1</sup>
 
@@ -1507,7 +1508,7 @@ Le CIVI peut renoncer à prélever les contributions, en totalité ou en partie,
   la personne en service convoquée est atteinte dans sa santé, pour autant que:
   - 1. un entretien auprès du CIVI ait eu lieu au préalable, et
   - 2. le CIVI soit parvenu à la conclusion, après discussion avec l’établissement d’affectation, que la personne en service a besoin d’un encadrement spécial et que la charge supplémentaire qui en découle est particulièrement lourde pour l’établissement d’affectation;
-- e.[^284] l’affectation concernée est une affectation à la prévention ou à la maîtrise d’une catastrophe ou d’une situation d’urgence ou une affectation au rétablissement.
+- e.[^283] l’affectation concernée est une affectation à la prévention ou à la maîtrise d’une catastrophe ou d’une situation d’urgence ou une affectation au rétablissement.
 
 <sup>2</sup>
 
@@ -1516,7 +1517,7 @@ Le CIVI prélève néanmoins les contributions dans les cas suivants:
 - a. l’établissement d’affectation est une communauté d’exploitation, y compris lorsque les exploitations agricoles qui la constituent ont un revenu individuel ne dépassant pas 25 000 francs par an;
 - b. l’établissement d’affectation est une exploitation de pâturages communautaires ou d’estivage qui comporte plusieurs exploitants privés indépendants.
 
-<sup>3</sup> Le CIVI détermine le revenu au sens des al. 1, let. b, et 2, let. a, de la manière suivante: revenu imposable calculé selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^285], déduction faite de 50 000 francs pour les exploitants mariés, majoré d’un montant de 500 francs pour chaque tranche de 10 000 francs de fortune imposable selon la dernière taxation fiscale entrée en force. Sont déterminantes les valeurs des deux dernières années fiscales ayant fait l’objet d’une taxation définitive entrée en force au plus tard au moment du dépôt de la demande. Si ces dernières remontent à plus de quatre ans, le calcul se fonde sur la taxation provisoire. Le CIVI vérifie l’assujettissement à la contribution lorsque la taxation est entrée en force.
+<sup>3</sup> Le CIVI détermine le revenu au sens des al. 1, let. b, et 2, let. a, de la manière suivante: revenu imposable calculé selon la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^284], déduction faite de 50 000 francs pour les exploitants mariés, majoré d’un montant de 500 francs pour chaque tranche de 10 000 francs de fortune imposable selon la dernière taxation fiscale entrée en force. Sont déterminantes les valeurs des deux dernières années fiscales ayant fait l’objet d’une taxation définitive entrée en force au plus tard au moment du dépôt de la demande. Si ces dernières remontent à plus de quatre ans, le calcul se fonde sur la taxation provisoire. Le CIVI vérifie l’assujettissement à la contribution lorsque la taxation est entrée en force.
 
 ###### Art. 97 Aide financière en faveur des établissements d’affectation (art. 47 LSC)
 
@@ -1525,29 +1526,29 @@ Le CIVI prélève néanmoins les contributions dans les cas suivants:
 Le CIVI peut octroyer une aide financière lorsque l’établissement d’affectation, malgré des efforts d’économies attestés, ne peut assurer le financement complet d’un projet dont la réalisation revêt un intérêt particulier pour le CIVI et qui serait compromis sans aide financière. Une aide financière ne peut être accordée que pour les projets suivants:
 
 - a. projets comprenant des travaux concrets dans le domaine d’activité «protection de la nature et de l’environnement, entretien du paysage et forêt»;
-- b. projets relevant du domaine d’activité «conservation des biens culturels».[^286]
+- b. projets relevant du domaine d’activité «conservation des biens culturels».[^285]
 
 <sup>2</sup>
 
-L’établissement d’affectation présente au CIVI en temps utile, avant le début du projet, une demande comportant notamment les indications suivantes:[^287]
+L’établissement d’affectation présente au CIVI en temps utile, avant le début du projet, une demande comportant notamment les indications suivantes:[^286]
 
 - a. une description complète du projet;
 - b. un budget;
 - c. la démonstration que toutes les mesures supportables ont été prises pour diminuer les coûts;
-- d.[^288] la preuve que toutes les autres sources de financement ont été envisagées et épuisées;
-- e.[^289] un plan financier complet informant également sur les besoins financiers qui restent à couvrir.
+- d.[^287] la preuve que toutes les autres sources de financement ont été envisagées et épuisées;
+- e.[^288] un plan financier complet informant également sur les besoins financiers qui restent à couvrir.
 
 <sup>3</sup> Le CIVI soumet la demande à l’examen du service compétent de la Confédération ou du canton concerné. Ce service évalue, à l’intention du CIVI, la nécessité, l’opportunité et la rentabilité du projet proposé.
 
 <sup>4</sup> Par son aide financière, la Confédération contribue à assurer le financement suffisant du projet. Cette aide est accordée au maximum jusqu’à concurrence du montant des frais causés par la participation de personnes en service au projet.
 
-<sup>5</sup> La contribution de la Confédération est fixée, sur la base du budget du projet approuvé, au moyen d’un forfait par jour de service avec un plafonnement des coûts. L’aide financière ne peut pas dépasser la moitié des coûts budgétés du projet pris en compte. Les coûts du projet survenus avant le dépôt de la demande ne sont pas pris en compte.[^290]
+<sup>5</sup> La contribution de la Confédération est fixée, sur la base du budget du projet approuvé, au moyen d’un forfait par jour de service avec un plafonnement des coûts. L’aide financière ne peut pas dépasser la moitié des coûts budgétés du projet pris en compte. Les coûts du projet survenus avant le dépôt de la demande ne sont pas pris en compte.[^289]
 
-<sup>6</sup> Le paiement s’effectue sur la base des jours de service accomplis.[^291]
+<sup>6</sup> Le paiement s’effectue sur la base des jours de service accomplis.[^290]
 
-<sup>7</sup> L’établissement d’affectation établit régulièrement à l’intention du CIVI un rapport sur le déroulement du projet. Une fois le projet terminé, il lui présente un rapport final et un décompte final.[^292]
+<sup>7</sup> L’établissement d’affectation établit régulièrement à l’intention du CIVI un rapport sur le déroulement du projet. Une fois le projet terminé, il lui présente un rapport final et un décompte final.[^291]
 
-###### Art. 97a[^293] Matériel remis en prêt à des établissements d’affectation pour leur identification (art. 40a LSC)
+###### Art. 97a[^292] Matériel remis en prêt à des établissements d’affectation pour leur identification (art. 40a LSC)
 
 <sup>1</sup> Le CIVI peut remettre des tableaux signalétiques en prêt à tous les établissements d’affectation.
 
@@ -1569,7 +1570,7 @@ Il peut remettre le matériel de prêt suivant aux établissements d’affectati
 
 <sup>7</sup> Le CIVI édicte des instructions relatives à la restitution du matériel de prêt.
 
-###### Art. 98[^294] Institutions de la Confédération en qualité d’établissements d’affectation (art. 44 à 47 LSC)
+###### Art. 98[^293] Institutions de la Confédération en qualité d’établissements d’affectation (art. 44 à 47 LSC)
 
 <sup>1</sup> L’art. 47 LSC n’est pas applicable à l’établissement d’affectation qui est une institution de la Confédération.
 
@@ -1579,29 +1580,29 @@ Il peut remettre le matériel de prêt suivant aux établissements d’affectati
 
 ###### Art. 99 Délégation à des tiers du droit de donner des instructions (art. 49, al. 2, let. b, LSC)
 
-<sup>1</sup> La délégation à des tiers du droit de donner des instructions est possible uniquement lorsque l’affectation de la personne en service en faveur de tiers est prévue dans le cahier des charges.[^295]
+<sup>1</sup> La délégation à des tiers du droit de donner des instructions est possible uniquement lorsque l’affectation de la personne en service en faveur de tiers est prévue dans le cahier des charges.[^294]
 
-<sup>2</sup> L’établissement d’affectation limite la délégation du droit de donner des instructions à une certaine durée, à un certain lieu, à certains domaines et à certaines indications relatives aux tiers bénéficiaires. La cession complète à des tiers du droit de donner des instructions n’est pas autorisée.[^296]
+<sup>2</sup> L’établissement d’affectation limite la délégation du droit de donner des instructions à une certaine durée, à un certain lieu, à certains domaines et à certaines indications relatives aux tiers bénéficiaires. La cession complète à des tiers du droit de donner des instructions n’est pas autorisée.[^295]
 
 <sup>3</sup> La délégation du droit de donner des instructions ne libère pas l’établissement d’affectation de ses obligations.
 
-<sup>4</sup> L’établissement d’affectation répond de la manière dont les tiers usent du droit de donner des instructions qu’il leur a délégué ainsi que de leurs actes et omissions à l’encontre de la personne en service.[^297]
+<sup>4</sup> L’établissement d’affectation répond de la manière dont les tiers usent du droit de donner des instructions qu’il leur a délégué ainsi que de leurs actes et omissions à l’encontre de la personne en service.[^296]
 
-<sup>5</sup> Il informe la personne en service sur la mesure dans laquelle les tiers peuvent faire usage du droit de donner des instructions qui leur a été délégué.[^298]
+<sup>5</sup> Il informe la personne en service sur la mesure dans laquelle les tiers peuvent faire usage du droit de donner des instructions qui leur a été délégué.[^297]
 
-<sup>6</sup> Les tiers bénéficiant de la délégation du droit de donner des instructions ne sont pas autorisés à le déléguer à d’autres personnes ni à d’autres institutions.[^299]
+<sup>6</sup> Les tiers bénéficiant de la délégation du droit de donner des instructions ne sont pas autorisés à le déléguer à d’autres personnes ni à d’autres institutions.[^298]
 
-###### Art. 99a[^300] Droit de donner des instructions lors d’affectations en groupe (art. 26, al. 5, et 49 LSC)
+###### Art. 99a[^299] Droit de donner des instructions lors d’affectations en groupe (art. 26, al. 5, et 49 LSC)
 
 <sup>1</sup> Lors d’affectations en groupe, l’établissement d’affectation peut déléguer le droit de donner des instructions à des personnes en service appropriées.
 
 <sup>2</sup> Il limite la délégation du droit de donner des instructions à une certaine durée, à un certain lieu et à certains domaines.
 
-###### Art. 100 Transfert des droits et des obligations (art. 50, al. 1, LSC)[^301]
+###### Art. 100 Transfert des droits et des obligations (art. 50, al. 1, LSC)[^300]
 
-<sup>1</sup> L’établissement d’affectation qui entend transférer ses droits et ses obligations à d’autres institutions adresse au CIVI, pour chaque institution concernée, une demande remplissant les conditions de l’art. 87, al. 2, 4 et 6.[^302]
+<sup>1</sup> L’établissement d’affectation qui entend transférer ses droits et ses obligations à d’autres institutions adresse au CIVI, pour chaque institution concernée, une demande remplissant les conditions de l’art. 87, al. 2, 4 et 6.[^301]
 
-<sup>1bis</sup> Le CIVI peut soumettre la demande pour avis aux services cantonaux de l’emploi et à d’autres institutions spécialisées.[^303]
+<sup>1bis</sup> Le CIVI peut soumettre la demande pour avis aux services cantonaux de l’emploi et à d’autres institutions spécialisées.[^302]
 
 <sup>2</sup> Le CIVI statue sur la demande dans le cadre de la procédure de reconnaissance, dans la convocation ou par une décision particulière.
 
@@ -1611,8 +1612,8 @@ Il communique sa décision:
 
 - a. à l’établissement d’affectation;
 - b. aux institutions intéressées;
-- c.[^304] aux institutions visées à l’al. 1<sup>bis</sup> lorsqu’elles ont donné leur avis;
-- d.[^305] …
+- c.[^303] aux institutions visées à l’al. 1<sup>bis</sup> lorsqu’elles ont donné leur avis;
+- d.[^304] …
 
 <sup>4</sup> L’approbation par le CIVI ne constitue pas une reconnaissance des institutions bénéficiaires.
 
@@ -1628,13 +1629,13 @@ Quiconque fait valoir un dommage au sens des dispositions de la LSC sur la respo
 
 ###### Art. 102 Fraude pour esquiver le service civil (art. 78 LSC)
 
-<sup>1</sup> Quiconque, dans le dessein de se soustraire ou de soustraire un tiers, de façon permanente ou provisoire, au service civil, use de moyens destinés à tromper le CIVI ou d’autres autorités, est puni de l’amende.[^306]
+<sup>1</sup> Quiconque, dans le dessein de se soustraire ou de soustraire un tiers, de façon permanente ou provisoire, au service civil, use de moyens destinés à tromper le CIVI ou d’autres autorités, est puni de l’amende.[^305]
 
-<sup>2</sup> L’infraction est punie disciplinairement si elle est de peu de gravité.[^307]
+<sup>2</sup> L’infraction est punie disciplinairement si elle est de peu de gravité.[^306]
 
 # Chapitre 11 …
 
-###### Art. 103 à 108[^308]
+###### Art. 103 à 108[^307]
 
 # Chapitre 12 Exécution
 
@@ -1644,13 +1645,13 @@ Quiconque fait valoir un dommage au sens des dispositions de la LSC sur la respo
 
 <sup>2</sup> Il peut signer ses décisions par des moyens mécaniques.
 
-###### Art. 110[^309] Banque de données du CIVI destinée à l’évaluation des journées d’introduction, des cours de formation et des périodes d’affectation (art. 32, 36, al. 3, et 45, let. c, LSC)[^310]
+###### Art. 110[^308] Banque de données du CIVI destinée à l’évaluation des journées d’introduction, des cours de formation et des périodes d’affectation (art. 32, 36, al. 3, et 45, let. c, LSC)[^309]
 
-<sup>1</sup> Le CIVI une banque de données destinée à l’évaluation des journées d’introduction, des cours de formation et des périodes d’affectation.[^311]
+<sup>1</sup> Le CIVI une banque de données destinée à l’évaluation des journées d’introduction, des cours de formation et des périodes d’affectation.[^310]
 
 <sup>2</sup>
 
-Cette banque de données contient des données, collectées au moyen d’un questionnaire élaboré pour ces journées, cours ou périodes, relatives aux personnes et institutions suivantes:[^312]
+Cette banque de données contient des données, collectées au moyen d’un questionnaire élaboré pour ces journées, cours ou périodes, relatives aux personnes et institutions suivantes:[^311]
 
 - a. les personnes demandant à être admises au service civil et les personnes astreintes au service civil;
 - b. les établissements d’affectation reconnus;
@@ -1675,7 +1676,7 @@ Les questionnaires remplis par les personnes astreintes au service civil après 
 
 <sup>5</sup> Les questionnaires remplis par les enseignants après les cours de formation contiennent leurs noms et prénoms.
 
-###### Art. 110a[^313] Banque de données du CIVI pour la gestion des partenariats (art. 15a et 79 LSC)
+###### Art. 110a[^312] Banque de données du CIVI pour la gestion des partenariats (art. 15a et 79 LSC)
 
 <sup>1</sup>
 
@@ -1715,40 +1716,40 @@ Les données personnelles suivantes y sont saisies:
 Le DEFR peut, sans que la présente ordonnance soit modifiée au préalable, donner la compétence au CIVI de tester dans l’exécution du service civil les modifications suivantes:
 
 - a. extension du champ d’application des périodes d’affectation à l’essai (art. 33);
-- b.[^314] prolongation ou réduction de la durée minimale des périodes d’affectation (art. 37 et 38);
-- c.[^315] élargissement des possibilités d’accomplir des périodes d’affectation de moins de 26 jours (art. 38);
-- d.[^316] possibilité de partager différemment l’affectation longue (art. 37);
-- e.[^317] extension du catalogue des motifs de congé et de la durée du congé (art. 71);
-- f.[^318] expérimentation d’autres possibilités de gérer le contrôle des données prévues par l’art. 75.
-- g.[^319] …
+- b.[^313] prolongation ou réduction de la durée minimale des périodes d’affectation (art. 37 et 38);
+- c.[^314] élargissement des possibilités d’accomplir des périodes d’affectation de moins de 26 jours (art. 38);
+- d.[^315] possibilité de partager différemment l’affectation longue (art. 37);
+- e.[^316] extension du catalogue des motifs de congé et de la durée du congé (art. 71);
+- f.[^317] expérimentation d’autres possibilités de gérer le contrôle des données prévues par l’art. 75.
+- g.[^318] …
 
 <sup>2</sup> Il limite la durée de validité des essais.
 
-###### Art. 111a[^320]
+###### Art. 111a[^319]
 
-###### Art. 111b[^321] Émoluments pour les convocations d’office (art. 46a LOGA)
+###### Art. 111b[^320] Émoluments pour les convocations d’office (art. 46a LOGA)
 
 <sup>1</sup> Le CIVI perçoit des émoluments pour l’établissement d’une convocation d’office (art. 31*a*, al. 4).
 
-<sup>2</sup> Les émoluments sont calculés en fonction du temps consacré, mais n’excèdent pas 540 francs. Le tarif horaire est de 90 francs.[^322]
+<sup>2</sup> Les émoluments sont calculés en fonction du temps consacré, mais n’excèdent pas 540 francs. Le tarif horaire est de 90 francs.[^321]
 
-###### Art. 111c[^323] Applicabilité de l’ordonnance générale sur les émoluments (art. 46a LOGA)
+###### Art. 111c[^322] Applicabilité de l’ordonnance générale sur les émoluments (art. 46a LOGA)
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments[^324] s’applique, sauf disposition particulière de la présente ordonnance.
+L’ordonnance générale du 8 septembre 2004 sur les émoluments[^323] s’applique, sauf disposition particulière de la présente ordonnance.
 
 # Chapitre 13 Dispositions transitoires
 
-###### Art. 112 et 113[^325]
+###### Art. 112 et 113[^324]
 
-###### Art. 114[^326] Dispositions transitoires relatives à la modification du 15 octobre 2008
+###### Art. 114[^325] Dispositions transitoires relatives à la modification du 15 octobre 2008
 
-<sup>1</sup> Quiconque a atteint l’âge de 26 ans avant le 1<sup>er</sup> janvier 2009 et dont l’admission au service civil est entrée en force effectue jusqu’à la fin de l’année 2010 au moins un nombre de jours de service civil tel qu’il ne lui reste, au cours des années suivantes, en moyenne que 26 jours de service au plus à accomplir par année jusqu’à la limite d’âge ordinaire fixée à l’art. 11 LSC.[^327]
+<sup>1</sup> Quiconque a atteint l’âge de 26 ans avant le 1<sup>er</sup> janvier 2009 et dont l’admission au service civil est entrée en force effectue jusqu’à la fin de l’année 2010 au moins un nombre de jours de service civil tel qu’il ne lui reste, au cours des années suivantes, en moyenne que 26 jours de service au plus à accomplir par année jusqu’à la limite d’âge ordinaire fixée à l’art. 11 LSC.[^326]
 
 <sup>2</sup> Les convocations et les plans d’affectation arrêtés avant le 1<sup>er</sup> janvier 2009 ne perdent pas de leur validité. Lorsqu’un plan d’affectation ne peut être exécuté, la personne astreinte dépose une demande de report de service. Le plan d’affectation est valable tant que le report de service n’a pas été accordé.
 
 <sup>3</sup> La reconnaissance d’établissements d’affectation œuvrant dans le domaine de l’agriculture reste valable jusqu’à l’échéance de la durée de validité de la décision de reconnaissance, des contingents accordés ou du cahier des charges.
 
-###### Art. 115[^328] Dispositions transitoires relatives à la modification du 6 mars 2009
+###### Art. 115[^327] Dispositions transitoires relatives à la modification du 6 mars 2009
 
 <sup>1</sup>
 
@@ -1759,9 +1760,9 @@ Les établissements d’affectation reconnus avant le 1<sup>er</sup> avril 2009 
 
 <sup>2</sup> Si, dans la décision de reconnaissance d’un établissement d’affectation, la catégorie selon l’annexe 2*a*doit être adaptée, cet établissement d’affectation continuera de verser la contribution déterminée en fonction de la catégorie fixée jusque-là tant que la modification ne sera pas entrée en force.
 
-###### Art. 116[^329]
+###### Art. 116[^328]
 
-###### Art. 117[^330] Dispositions transitoires relatives à la modification du 3 juin 2016
+###### Art. 117[^329] Dispositions transitoires relatives à la modification du 3 juin 2016
 
 <sup>1</sup> Les conventions d’affectation conclues et les convocations arrêtées avant l’entrée en vigueur de la modification du 3 juin 2016 restent applicables.
 
@@ -1779,7 +1780,7 @@ Les établissements d’affectation reconnus avant le 1<sup>er</sup> avril 2009 
 
 <sup>8</sup> Si la catégorie dont relève un établissement d’affectation en vertu de l’annexe 2*a* doit être modifiée dans la décision de reconnaissance, l’établissement s’acquitte de la contribution fixée sur le base de l’ancienne catégorie jusqu’à l’entrée en force de la modification. Les tarifs fixés à l’annexe 2*a* de l’ancien droit sont applicables aux affectations faisant l’objet d’une convention conclue avant l’entrée en vigueur de la modification du 3 juin 2016.
 
-###### Art. 118[^331] Dispositions transitoires de la modification du 22 novembre 2017
+###### Art. 118[^330] Dispositions transitoires de la modification du 22 novembre 2017
 
 Les personnes admises au service civil avant l’entrée en vigueur de la modification du 22 novembre 2017 sont soumises aux règles ci-après régissant la succession des affectations:
 
@@ -1790,19 +1791,19 @@ Les personnes admises au service civil avant l’entrée en vigueur de la modifi
 - e. la personne astreinte âgée de 26 ans révolus effectue, dans l’année qui suit son retour d’un congé à l’étranger ou la fin de son exemption du service, au moins un nombre de jours de service civil tel qu’il ne lui reste, au cours des années suivantes, en moyenne que 26 jours de service au plus à accomplir jusqu’à ce qu’elle atteigne la limite d’âge ordinaire fixée à l’art. 11 LSC dans sa version antérieure au 1<sup>er</sup> janvier 2018;
 - f. la personne astreinte peut anticiper d’une année l’obligation annuelle d’accomplir des affectations définie à la let. a ou rattraper l’affectation manquée dans un délai d’un an si elle a passé une convention d’affectation d’une durée appropriée avec un établissement idoine; il n’est pas possible de rattraper une affectation durant l’année de libération du service civil.
 
-###### Art. 118a[^332] Dispositions transitoires relatives à la modification du 20 juin 2018
+###### Art. 118a[^331] Dispositions transitoires relatives à la modification du 20 juin 2018
 
 <sup>1</sup> Si la catégorie dont relève un établissement d’affectation en vertu de l’annexe 2*a* doit être fixée à nouveau en raison de la modification du 20 juin 2018, l’établissement s’acquitte de la contribution fixée sur la base de l’ancienne catégorie jusqu’à l’entrée en force de la décision de reconnaissance modifiée.
 
 <sup>2</sup> Les tarifs fixés à l’annexe 2*a* de l’ancien droit sont applicables aux affectations faisant l’objet d’une convention conclue avant l’entrée en vigueur de la modification.
 
-###### Art. 118<sup>bis</sup>[^333]
+###### Art. 118<sup>bis</sup>[^332]
 
-###### Art. 118<sup>ter</sup>[^334]
+###### Art. 118<sup>ter</sup>[^333]
 
-###### Art. 118<sup>quater</sup>[^335]
+###### Art. 118<sup>quater</sup>[^334]
 
-###### Art. 118<sup>quinquies</sup><sup>[^336]</sup>
+###### Art. 118<sup>quinquies</sup><sup>[^335]</sup>
 
 # Chapitre 14 Entrée en vigueur (art. 84 LSC)
 
@@ -1853,11 +1854,11 @@ Pour les établissements comptant plus de 60 postes à plein temps, l’effectif
 
 ## 2. Règles applicables aux exploitations agricoles
 
-| a. Exploitations hors exploitations de pâturages communautaires et d’estivage et exploitations de pâturages communautaires et d’estivage menant des projets d’amélioration structurelle | Effectif maximal des personnes en service |  |
+| a. Exploitations hors exploitations de pâturages <br>communautaires et d’estivage | Effectif maximal des <br>personnes en service |  |
 |---|---|---|
 |  | 1 |  |
 
-| b. Exploitations de pâturages communautaires et d’estivage | Nombre de pâquiers normaux (art. 39, al. 2, OPD[^337]) | Effectif maximal des personnes en service |
+| b. Exploitations de pâturages communautaires et d’estivage | Nombre de pâquiers normaux (art. 39, al. 2, OPD[^336]) | Effectif maximal des personnes en service |
 |---|---|---|
 |  |  | maximum |
 |  | 0– 9 | 0 |
@@ -1952,11 +1953,11 @@ Annexe 3
 
 # Abrogation et modification du droit en vigueur
 
-## 1. L’ordonnance du 1<sup>er</sup> juillet 1992 sur l’astreinte au travail pour les objecteurs de conscience (OAST)[^338] est abrogée.
+## 1. L’ordonnance du 1<sup>er</sup> juillet 1992 sur l’astreinte au travail pour les objecteurs de conscience (OAST)[^337] est abrogée.
 
 ## 2. à 9. Les ordonnances ci-dessous sont modifiées comme il suit:
 
-…[^339]
+…[^338]
 
 [^1]: RO 1996 2974
 [^2]: RS 824.0
@@ -1982,318 +1983,317 @@ Annexe 3
 [^22]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^24]: RS 910.13
-[^25]: RS 913.1
-[^26]: Nouvelle teneur selon l’annexe 9 ch. 3 de l’O du 2 nov. 2022 sur les améliorations structurelles, en vigueur depuis le 1er janv. 2023 (RO 2022 754).
-[^27]: RS 910.91
-[^28]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^30]: RS 910.13
-[^31]: Nouvelle teneur selon l’annexe 9 ch. 3 de l’O du 2 nov. 2022 sur les améliorations structurelles, en vigueur depuis le 1er janv. 2023 (RO 2022 754).
-[^32]: RS 913.1
-[^33]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^36]: Nouvelle teneur selon l’annexe 9 ch. 8 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
-[^37]: Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^40]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^44]: Introduite par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^45]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3113).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^50]: Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
-[^51]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3113).
-[^53]: Introduit par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^54]: Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 634).
+[^26]: RS 910.91
+[^27]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^29]: RS 910.13
+[^30]: Abrogée par le ch. I de l’O du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 634).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^34]: Abrogée par le ch. I de l’O du 6 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 634).
+[^35]: Nouvelle teneur selon l’annexe 9 ch. 8 de l’O du 23 oct. 2013 sur les paiements directs, en vigueur depuis le 1er janv. 2014 (RO 2013 4145).
+[^36]: Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^43]: Introduite par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^44]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3113).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^49]: Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
+[^50]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^51]: Nouvelle teneur selon le ch. I de l’O du 23 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3113).
+[^52]: Introduit par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^53]: Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^54]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^55]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^57]: Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^56]: Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^58]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^59]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^60]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^62]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^63]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^64]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^66]: Introduit par le ch. I de l’O du 10 déc. 2010 (RO 2011 151). Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations militaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^67]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^68]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^69]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^70]: Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004, avec effet au 1er janv. 2004 (RO 2003 5215).
-[^71]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^72]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^73]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^65]: Introduit par le ch. I de l’O du 10 déc. 2010 (RO 2011 151). Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations militaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^66]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^67]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^68]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^69]: Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^70]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^73]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 [^74]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^75]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^76]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^77]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^78]: RS 512.21
-[^79]: Nouvelle teneur selon l’annexe 7 ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
-[^80]: RS 510.10
-[^81]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^82]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^83]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^84]: Introduite par l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires (RO 2017 7405). Nouvelle teneur selon le ch. III de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4925).
-[^85]: RS 512.21
-[^86]: Introduit par l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^87]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-[^88]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^76]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^77]: RS 512.21
+[^78]: Nouvelle teneur selon l’annexe 7 ch. 3 de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
+[^79]: RS 510.10
+[^80]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^81]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^83]: Introduite par l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires (RO 2017 7405). Nouvelle teneur selon le ch. III de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4925).
+[^84]: RS 512.21
+[^85]: Introduit par l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^86]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^87]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^88]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^89]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^90]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^91]: Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
-[^92]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^93]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^94]: Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
-[^95]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^96]: Nouvelle teneur du renvoi selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^97]: Introduit par le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998 (RO 1998 2519).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^99]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^100]: Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
-[^101]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^102]: Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
-[^103]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^104]: Introduit par le ch. I de l’O du 6 mars 2009 (RO 2009 1101). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^90]: Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^92]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^93]: Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^94]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^95]: Nouvelle teneur du renvoi selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^96]: Introduit par le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998 (RO 1998 2519).
+[^97]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^98]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^99]: Abrogé par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^100]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^101]: Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^103]: Introduit par le ch. I de l’O du 6 mars 2009 (RO 2009 1101). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^104]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^105]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^106]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^107]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^108]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^109]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
-[^110]: Introduit par le ch. I de l’O du 10 déc. 2010( RO 2011 151). Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-[^111]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^112]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^113]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^114]: RS 512.21
+[^106]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^107]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^108]: Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
+[^109]: Introduit par le ch. I de l’O du 10 déc. 2010( RO 2011 151). Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^111]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
+[^112]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^113]: RS 512.21
+[^114]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
 [^115]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^116]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^117]: Introduit par le ch. I de l’O du 10 déc. 2010 (RO 2011 151). Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
-[^118]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^119]: Abrogé par le ch. I de l’O du 27 juin 2007, avec effet au 1er août 2007 (RO 2007 3461).
-[^120]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^121]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^122]: Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
+[^116]: Introduit par le ch. I de l’O du 10 déc. 2010 (RO 2011 151). Abrogé par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
+[^117]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^118]: Abrogé par le ch. I de l’O du 27 juin 2007, avec effet au 1er août 2007 (RO 2007 3461).
+[^119]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^120]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^121]: Abrogée par le ch. I de l’O du 15 nov. 2017, avec effet au 1er janv. 2018 (RO 2017 6687).
+[^122]: Erratum du 1er mai 2018, ne concerne que le texte italien (RO 2018 1757).
 [^123]: Erratum du 1er mai 2018, ne concerne que le texte italien (RO 2018 1757).
-[^124]: Erratum du 1er mai 2018, ne concerne que le texte italien (RO 2018 1757).
-[^125]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
-[^126]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^127]: Abrogée par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
-[^128]: Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^129]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^130]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^124]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^125]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^126]: Abrogée par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^127]: Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^128]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^129]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^130]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^131]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^132]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^133]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^134]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^135]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^136]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^137]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^138]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^139]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^140]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^141]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^132]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^133]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^134]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^135]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^136]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^137]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^138]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^139]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^140]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^141]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
 [^142]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^143]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^144]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^145]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^146]: Introduite par le ch. I de l’O du 10 déc. 2010 (RO 2011 151). Abrogée par l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, avec effet au 1er janv. 2018 (RO 2017 7405).
-[^147]: Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^148]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^149]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^150]: Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
-[^151]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^152]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^153]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^154]: RS 220
-[^155]: Introduit par l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^156]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^157]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^158]: RS 661
+[^143]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^144]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
+[^145]: Introduite par le ch. I de l’O du 10 déc. 2010 (RO 2011 151). Abrogée par l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, avec effet au 1er janv. 2018 (RO 2017 7405).
+[^146]: Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^147]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^148]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
+[^149]: Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
+[^150]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^151]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^152]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^153]: RS 220
+[^154]: Introduit par l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^155]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^156]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^157]: RS 661
+[^158]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^159]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^160]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^160]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
 [^161]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
 [^162]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^163]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^164]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^165]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^163]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^164]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^165]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^166]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^167]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^168]: Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^167]: Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^168]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^169]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^170]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^171]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^172]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^172]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^173]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^174]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^175]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^174]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^175]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^176]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^177]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^178]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^179]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^177]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^178]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^179]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^180]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^181]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^182]: Abrogée par le ch. I de l’O du 28 sept. 1998, avec effet au 1er nov. 1998 (RO 1998 2519).
-[^183]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^181]: Abrogée par le ch. I de l’O du 28 sept. 1998, avec effet au 1er nov. 1998 (RO 1998 2519).
+[^182]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^183]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^184]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^185]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^186]: Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^187]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^185]: Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^186]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^187]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^188]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^189]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^190]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-[^191]: Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^192]: Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-[^193]: Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-[^194]: Abrogé par le ch. I de l’O du 27 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3083).
+[^189]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^190]: Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^191]: Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^192]: Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^193]: Abrogé par le ch. I de l’O du 27 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3083).
+[^194]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^195]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^196]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^197]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^196]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^197]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^198]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^199]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^199]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
 [^200]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
-[^201]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
-[^202]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998 (RO 1998 2519).
-[^203]: RS 220
-[^204]: Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
-[^205]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^206]: Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^201]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998 (RO 1998 2519).
+[^202]: RS 220
+[^203]: Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
+[^204]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^205]: Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^206]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998 (RO 1998 2519).
 [^207]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998 (RO 1998 2519).
-[^208]: Nouvelle teneur selon le ch. I de l’O du 28 sept. 1998, en vigueur depuis le 1er nov. 1998 (RO 1998 2519).
-[^209]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^210]: Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^211]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^208]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^209]: Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^210]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^211]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^212]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^213]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^213]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^214]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^215]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^216]: Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^215]: Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^216]: Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^217]: Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^218]: Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^219]: Abrogés par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
-[^220]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-[^221]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^222]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^223]: Abrogée par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
-[^224]: Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^218]: Abrogés par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
+[^219]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^220]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^221]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^222]: Abrogée par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^223]: Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^224]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
 [^225]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^226]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^227]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^228]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^229]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^230]: Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^231]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^232]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^233]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^234]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^235]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^226]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^227]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
+[^228]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^229]: Introduit par le ch. I de l’O du 28 sept. 1998 (RO 1998 2519). Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^230]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^231]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^232]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^233]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^234]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^235]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^236]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^237]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^238]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^239]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^240]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^241]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^242]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^243]: Introduit par le ch. I de l’O du 6 mars 2009 (RO 2009 1101). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^244]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^245]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^246]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^247]: Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
-[^248]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^249]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^250]: Introduit par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^251]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^252]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
-[^253]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^254]: Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
-[^255]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^256]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^257]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^258]: Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^259]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^242]: Introduit par le ch. I de l’O du 6 mars 2009 (RO 2009 1101). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^243]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^244]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^245]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^246]: Abrogé par le ch. I de l’O du 15 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 4877).
+[^247]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^248]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^249]: Introduit par le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^250]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^251]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4877).
+[^252]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^253]: Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
+[^254]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^255]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^256]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^257]: Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^258]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^259]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^260]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^261]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^262]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^263]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^264]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^265]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^261]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
+[^262]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^263]: Introduit par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^264]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^265]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^266]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^267]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^268]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^269]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^267]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^268]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^269]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^270]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^271]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^272]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^273]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
+[^272]: Nouvelle teneur selon le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
+[^273]: Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
 [^274]: Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
 [^275]: Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
-[^276]: Introduit par le ch. I de l’O du 27 juin 2007, en vigueur depuis le 1er août 2007 (RO 2007 3461).
-[^277]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^276]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^277]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
 [^278]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^279]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^280]: Introduit par le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^281]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^282]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^283]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^284]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
-[^285]: RS 642.11
+[^279]: Introduit par le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
+[^280]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^281]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^282]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^283]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^284]: RS 642.11
+[^285]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^286]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^287]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^288]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^289]: Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^287]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^288]: Introduite par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^289]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^290]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^291]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^292]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016.
-[^293]: Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^291]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016.
+[^292]: Introduit par le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^293]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^294]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^295]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^296]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^297]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^298]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^299]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^300]: Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^299]: Introduit par le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^300]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
 [^301]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^302]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^303]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
-[^304]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^305]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^302]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215).
+[^303]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
+[^304]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^305]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 [^306]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-[^307]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-[^308]: Abrogée par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-[^309]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^307]: Abrogée par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^308]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^309]: Nouvelle teneur selon l’annexe 2 ch. II 114 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^310]: Nouvelle teneur selon l’annexe 2 ch. II 114 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^311]: Nouvelle teneur selon l’annexe 2 ch. II 114 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^312]: Nouvelle teneur selon l’annexe 2 ch. II 114 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^313]: Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^312]: Introduit par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6687).
+[^313]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^314]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^315]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^316]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
 [^317]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^318]: Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5215).
-[^319]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
-[^320]: Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2000 3083). Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
-[^321]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2687).
-[^322]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
-[^323]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2687).
-[^324]: RS 172.041.1
-[^325]: Abrogés par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-[^326]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^327]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^328]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
-[^329]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
-[^330]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^331]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
-[^332]: Introduit par le ch. I de l’O du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2563).
-[^333]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. IV 41 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-[^334]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-[^335]: Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-[^336]: Introduit par le ch. I de l’O du 15 oct. 2008 (RO 2008 4877). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
-[^337]: RS 910.13
-[^338]: [RO 1992 1516, 1994 3094, 1996 1477]
-[^339]: Les mod. peuvent être consultées au RO 1996 2685.
+[^318]: Abrogée par le ch. I de l’O du 5 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5215).
+[^319]: Introduit par le ch. I de l’O du 27 nov. 2000 (RO 2000 3083). Abrogé par le ch. I de l’O du 10 déc. 2010, avec effet au 1er fév. 2011 (RO 2011 151).
+[^320]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2687).
+[^321]: Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 151).
+[^322]: Introduit par le ch. I de l’O du 16 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2687).
+[^323]: RS 172.041.1
+[^324]: Abrogés par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^325]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^326]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^327]: Nouvelle teneur selon le ch. I de l’O du 6 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1101).
+[^328]: Abrogé par le ch. I de l’O du 3 juin 2016, avec effet au 1er juil. 2016 (RO 2016 1897).
+[^329]: Nouvelle teneur selon le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
+[^330]: Nouvelle teneur selon l’annexe 7 ch. II 7 de l’O du 22 nov. 2017 sur les obligations miltaires, en vigueur depuis le 1er janv. 2018 (RO 2017 7405).
+[^331]: Introduit par le ch. I de l’O du 20 juin 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 2563).
+[^332]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. IV 41 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^333]: Introduit par le ch. I de l’O du 5 déc. 2003 (RO 2003 5215). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^334]: Introduit par le ch. I de l’O du 27 juin 2007 (RO 2007 3461). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^335]: Introduit par le ch. I de l’O du 15 oct. 2008 (RO 2008 4877). Abrogé par le ch. I de l’O du 6 mars 2009, avec effet au 1er avr. 2009 (RO 2009 1101).
+[^336]: RS 910.13
+[^337]: [RO 1992 1516; 1994 3094; 1996 1477]
+[^338]: Les mod. peuvent être consultées au RO 1996 2685.
