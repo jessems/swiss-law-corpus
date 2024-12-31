@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "de"
-version: "2018-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.1/versions/2427/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.1/versions/3435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>zum Schutz gegen Feuer und Naturelemente
 
 (GSFN)
 
-vom 18.11.1977 (Stand 01.05.2018)
+vom 18.11.1977 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -417,7 +417,7 @@ beschliesst:
 
 ###### Art. 39 Beiträge der Feuerversicherungsgesellschaften
 
-<sup>1</sup> Die Feuerversicherungsgesellschaften beteiligen sich an den Kosten der Feuerpolizei und der Brandverhütungsmassnahmen durch jährliche Beiträgean einen kantonalen Fonds, der durch das Finanz- und Volkswirtschaftsdepartement verwaltet wird. Dieser Fonds muss verzinst werden. \*
+<sup>1</sup> Die Feuerversicherungsgesellschaften beteiligen sich an den Kosten der Feuerpolizei und der Brandverhütungsmassnahmen durch jährliche Beiträge an einen kantonalen Fonds, der durch das Finanz- und Volkswirtschaftsdepartement verwaltet wird. \*
 
 <sup>2</sup> Der Staatsrat legt diese Beiträge nach Anhörung der Versicherungsgesellschaften anhand der von ihnen jährlich erstellten Statistiken fest. \*
 
@@ -671,6 +671,7 @@ CSW RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | 14.12.2017 | 01.05.2018 | Art. 6 Abs. 4 | geändert | BO/Abl. 2/2018, 16/2018 |
 | 14.12.2017 | 01.05.2018 | Art. 22 Abs. 1 | geändert | BO/Abl. 2/2018, 16/2018 |
 | 14.12.2017 | 01.05.2018 | Art. 42 Abs. 1 | geändert | BO/Abl. 2/2018, 16/2018 |
+| 14.11.2024 | 01.01.2025 | Art. 39 Abs. 1 | geändert | RO/AGS 2024-147 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -789,6 +790,7 @@ CSW RO/AGS 1978 f 103, d 85, 1979 f 103 | d 103
 | Art. 39 Abs. 1 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
 | Art. 39 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014 |
 | Art. 39 Abs. 1 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 39 Abs. 1 | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
 | Art. 39 Abs. 2 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
 | Art. 39 Abs. 3 | 19.05.1999 | 01.01.2000 | eingefügt | BO/Abl. 27/1999 |
 | Art. 41 Abs. 1 | 19.05.1999 | 01.01.2000 | geändert | BO/Abl. 27/1999 |
