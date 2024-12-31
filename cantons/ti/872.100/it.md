@@ -3,31 +3,25 @@ jurisdiction: "TI"
 number: "872.100"
 title: "Legge sull’assistenza e cura a domicilio"
 lang: "it"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188974/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251086/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22065"
 format: "pdf"
 ---
 
 872.100
-
 Legge
 sull’assistenza e cura a domicilio
 (LACD)
-(del 30 novembre 2010)
+del 30 novembre 2010 (stato 1° gennaio 2025)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-–
-–
-–
-
 visto il messaggio 24 agosto 2010 n. 6390 del Consiglio di Stato;
 visto il rapporto 16 novembre 2010 n. 6390 della Commissione della gestione e delle finanze;
-visto l’art. 25a della Legge federale del 18 marzo 1994 sull’assicurazione malattie (LAMal);
+visto l’art. 25a della legge federale sull’assicurazione malattie del 18 marzo 1994 (LAMal),
 decreta:
 TITOLO I
 Parte generale
-
 A. Scopo
 1La presente legge ha lo scopo di:
 Art. 1
@@ -41,7 +35,7 @@ B. Utenti
 Art. 2
 difficoltà sociofamigliari necessita di aiuto può beneficiare delle prestazioni di assistenza e cura a
 domicilio ai sensi della presente legge, compatibilmente con le risorse esistenti sul territorio.
-2Le prestazioni sono erogate nel rispetto dei diritti individuali sanciti dall’art. 5 e seguenti della Legge
+2Le prestazioni sono erogate nel rispetto dei diritti individuali sanciti dall’art. 5 e seguenti della legge
 sanitaria del 18 aprile 1989.
 Capitolo primo
 Definizioni
@@ -51,7 +45,7 @@ C. Definizioni
 Art. 3
 preventive o riabilitative, eseguite presso l’abitazione dell’utente e finalizzate a mantenervelo.
 2In particolare, sono considerate prestazioni di assistenza e cura a domicilio:
-a) le prestazioni definite all’art. 7 cpv. 2 dell’Ordinanza sulle prestazioni (OPre);
+a) le prestazioni definite all’art. 7 cpv. 2 dell’ordinanza sulle prestazioni (OPre);
 b) gli aiuti di economia domestica;
 c) la consulenza igienica, sanitaria e sociale;
 d) l’informazione e l’attivazione delle risorse disponibili sul territorio;
@@ -71,6 +65,7 @@ di barriere architettoniche.
 Art. 6
 operatori che offrono prestazioni di assistenza e cura a domicilio.
 2Sono considerati servizi d’appoggio gli enti che offrono prevalentemente prestazioni di supporto.
+
 1
 
 872.100
@@ -153,7 +148,7 @@ legge;
 possono definire eventuali progetti specifici o supplementari per il proprio comprensorio, il cui
 finanziamento avviene in modo distinto;
 partecipano alla copertura del fabbisogno finanziario dei SACD e dei servizi d’appoggio nei
-limiti previsti dalla presente legge.
+limiti previsti dalla presente legge;
 partecipano alla copertura dei costi degli aiuti diretti nei limiti previsti dalla presente legge.3
 
 B. Commissione consultiva dei Comuni
@@ -167,7 +162,7 @@ Riconoscimento dei SACD e dei servizi d’appoggio
 A. Requisiti
 1Ogni SACD può essere riconosciuto se soddisfa cumulativamente i seguenti requisiti:
 Art. 11
-a) è in possesso dell’autorizzazione d’esercizio ai sensi degli art. 54, 79 e 80 della Legge sanitaria
+a) è in possesso dell’autorizzazione d’esercizio ai sensi degli art. 54, 79 e 80 della legge sanitaria
 del 18 aprile 1989;
 b) risponde ad un bisogno ai sensi della pianificazione cantonale prevista all’art. 7 della presente
 legge;
@@ -232,7 +227,7 @@ un’altra associazione che soddisfi i requisiti necessari per gestire un SACD d
 E. Comune polo
 1La stipulazione e la disdetta della convenzione con un Comune polo in ambito di
 Art. 16
-assistenza e cura a domicilio è retta dalla Legge organica comunale del 10 marzo 1987.
+assistenza e cura a domicilio è retta dalla legge organica comunale del 10 marzo 1987.
 2La convenzione e l’eventuale disdetta deve essere ratificata dal Consiglio di Stato, sentito l’avviso
 dell’autorità competente per l’applicazione della presente legge.
 3In caso di disdetta della convenzione da parte di più della metà dei Comuni del comprensorio,
@@ -376,7 +371,7 @@ persone viventi nella stessa comunità domestica ed è stabilito da un tariffari
 ed approvato dal Consiglio di Stato; nel caso di aiuti di minima entità può essere prelevato un
 contributo minimo fisso.
 4Al SACD è riservato il diritto di regresso nei confronti dei parenti tenuti all’obbligo di assistenza ai
-sensi del CCS.
+sensi del CC.
 5La consulenza igienica, sanitaria e sociale in materia di maternità e infanzia in età prescolastica è
 gratuita.
 E. Contributi degli utenti per i servizi d’appoggio
@@ -396,7 +391,7 @@ e revisioni e dare istruzioni contabili.
 G. Restituzione del finanziamento
 Art. 33
 Per la restituzione del contributo e dell’aiuto diretto si applicano le norme previste dalla
-Legge sui sussidi cantonali del 22 giugno 1994.
+legge sui sussidi cantonali del 22 giugno 1994.
 Capitolo secondo
 Spese per investimenti
 A. Servizi finanziati
@@ -445,13 +440,13 @@ seguenti entrate:
 a) i contributi corrisposti dagli utenti secondo l’art. 30 della presente legge;
 b) le partecipazioni degli assicuratori malattia;
 c) le prestazioni assicurative particolari;
-d) ogni altro ricavo stabilito dal Regolamento d’applicazione della presente legge.
+d) ogni altro ricavo stabilito dal regolamento d’applicazione della presente legge.
 D. Ripartizione del contributo globale
 1I Comuni si assumono complessivamente i quattro quinti della somma dei contributi
 Art. 39
 globali di cui all’art. 38 della presente legge, ripartiti nella misura corrispondente ad una percentuale
-uniforme del loro gettito d’imposta cantonale.
-2Il quinto rimanente viene assunto dal Cantone.
+uniforme del loro gettito d’imposta cantonale.7
+2Il quinto rimanente viene assunto dal Cantone.8
 3Nel caso in cui si tratti di un SACD d’interesse pubblico, i Comuni del comprensorio si ripartiscono
 un eventuale disavanzo se questo deriva da prestazioni non contemplate dal contratto di
 prestazione e se le spese che l’hanno determinato sono state approvate nell’ambito del suo
@@ -470,21 +465,26 @@ pianificazione.
 loro accordo.
 Sezione III
 Servizi d’appoggio
-A. Principio
+7
+8
+
+Applicazione sospesa per l’anno 2025; in vigore dal 1.1.2025 - BU 2025, 32.
+Applicazione sospesa per l’anno 2025; in vigore dal 1.1.2025 - BU 2025, 32.
 7
 
 872.100
+
+A. Principio
 1Il finanziamento dei servizi d’appoggio necessari al conseguimento degli scopi della
 Art. 41
 legge e coerenti con gli indirizzi della pianificazione cantonale è assicurato da tutte le entrate
 d’esercizio e dal contributo fisso composto dalla partecipazione del Cantone da una parte e da
 quella dei Comuni dall’altra.
 2Il contributo fisso è stabilito annualmente a preventivo mediante decisione del Consiglio di Stato.
-
 B. Determinazione e ripartizione
 1Alla determinazione del contributo fisso e alla ripartizione dello stesso tra Cantone e
 Art. 42
-Comuni si applicano per analogia gli art. 38 e 39 della presente legge.
+Comuni si applicano per analogia gli art. 38 e 39 della presente legge.9
 2Nel calcolare il contributo fisso il Consiglio di Stato tiene in particolare conto delle seguenti entrate:
 a) i contributi corrisposti dagli utenti secondo l’art. 31 della presente legge;
 b) eventuali finanziamenti federali;
@@ -505,7 +505,7 @@ dal Consiglio di Stato. Il contributo fisso non può superare il 75% delle spese
 4Il Consiglio di Stato stabilisce i requisiti necessari per l’ottenimento del finanziamento e la
 procedura da seguire.
 Familiari curanti
-Art. 43a7 1Il Cantone può finanziare progetti e attività promossi da enti che non perseguono scopo
+Art. 43a10 1Il Cantone può finanziare progetti e attività promossi da enti che non perseguono scopo
 di lucro destinati a sostenere l’attività dei familiari curanti dell’utente e a valorizzare il loro ruolo.
 2Il finanziamento viene erogato nella forma del contributo fisso e stabilito annualmente a preventivo
 dal Consiglio di Stato. Il contributo fisso non può superare il 75% delle spese preventivate.
@@ -525,22 +525,24 @@ ammonta al massimo al 75% delle spese riconosciute e documentabili.
 4Il Consiglio di Stato stabilisce l’inizio, la sospensione, la fine, le modalità di commisurazione nonché
 la restituzione dell’aiuto diretto; definisce inoltre i criteri per la valutazione del grado di dipendenza.
 5I Comuni si assumono complessivamente i quattro quinti degli aiuti diretti, ripartiti nella misura
-corrispondente alla popolazione residente permanente comunale.8
-6Il quinto rimanente viene assunto dal Cantone.9
-TITOLO IV
-Rimedi di diritto
+corrispondente alla popolazione residente permanente comunale.11
+6Il quinto rimanente viene assunto dal Cantone.12
+Applicazione sospesa per l’anno 2025; in vigore dal 1.1.2025 - BU 2025, 32.
 Art. introdotto dalla L 12.12.2017; in vigore dal 1.1.2019 - BU 2018, 219.
-Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
-9 Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
-7
-8
+11 Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
+12 Cpv. introdotto dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 96.
+9
+
+10
 
 8
 
 872.100
 
+TITOLO IV
+Rimedi di diritto
 A. In ambito di riconoscimento
-Art. 4510 Contro le decisioni concernenti il riconoscimento dei servizi ambulatoriali e dei servizi
+Art. 4513 Contro le decisioni concernenti il riconoscimento dei servizi ambulatoriali e dei servizi
 d’appoggio è data facoltà di ricorso al Tribunale cantonale amministrativo secondo quanto previsto
 dalla legge sulla procedura amministrativa del 24 settembre 2013.
 B. In ambito di finanziamento
@@ -550,9 +552,9 @@ ha emesso la decisione nel termine di 30 giorni; il reclamo deve essere presenta
 motivato. La procedura di reclamo è gratuita.
 2Contro le decisioni su reclamo è dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili
 davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura amministrativa
-del 24 settembre 2013.11
+del 24 settembre 2013.14
 C. In ambito di prestazioni
-Art. 4712 1Contro le decisioni concernenti l’erogazione delle prestazioni di assistenza e cura a
+Art. 4715 1Contro le decisioni concernenti l’erogazione delle prestazioni di assistenza e cura a
 domicilio finanziate ai sensi della presente legge è dato ricorso al Dipartimento.
 2Contro le decisioni del Dipartimento è dato ricorso al Consiglio di Stato, le cui decisioni sono
 impugnabili davanti al Tribunale cantonale amministrativo; è applicabile la legge sulla procedura
@@ -562,23 +564,23 @@ Disposizioni transitorie e finali
 A. Norma transitoria
 Art. 48
 I SACD che beneficiano per la prima volta di un finanziamento delle prestazioni enunciate
-all’art. 3 cpv. 2 lettera a della presente legge devono adeguarsi entro un termine stabilito dal
-Consiglio di Stato ai requisiti per ottenere il finanziamento (art. 29 della presente legge).
+all’art. 3 cpv. 2 lett. a della presente legge devono adeguarsi entro un termine stabilito dal Consiglio
+di Stato ai requisiti per ottenere il finanziamento (art. 29 della presente legge).
 B. Norma abrogativa
 Art. 49
-La Legge sull’assistenza e cura a domicilio del 16 dicembre 1997 è abrogata.
+La legge sull’assistenza e cura a domicilio del 16 dicembre 1997 è abrogata.
 C. Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 50
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne stabilisce l’entrata in vigore.13
+2Il Consiglio di Stato ne stabilisce l’entrata in vigore.16
 Pubblicata nel BU 2011, 60.
 
 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476.
-12 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
-13 Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
-10
-11
+15 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 476 e 481.
+16 Entrata in vigore: 1° gennaio 2011 - BU 2011, 55.
+13
+14
 
 9
