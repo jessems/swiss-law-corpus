@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/3207/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/3349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la loi fédérale sur les allocations familiales
 
 (LALAFam)
 
-du 11.09.2008 (état 01.01.2023)
+du 11.09.2008 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -132,7 +132,7 @@ ordonne:[^1]
 
 ###### Art. 12 Adaptation au renchérissement
 
-<sup>1</sup> Le Conseil d'Etat adapte les montants des allocations familiales prévues à l'article 4 alinéa 2 au même terme et dans le même pourcentage que le Conseil fédéral, tel que prévu à l'article 5 alinéa 3 LAFam.
+<sup>1</sup> Le Conseil d'Etat adapte, par voie d'ordonnance, les montants des allocations familiales prévues à l'article 4 alinéa 2 au même terme et dans le même pourcentage que le Conseil fédéral, tel que prévu à l'article 5 alinéa 3 LAFam. \*
 
 ###### Art. 13 Cumul - Concours de droit - Contribution d'entretien
 
@@ -444,6 +444,22 @@ ordonne:[^1]
 - a) l'enfant donne droit au supplément pour enfant selon la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (LACI);
 - b) pour ce même enfant, aucune autre personne ne peut faire valoir de droit à une allocation de naissance ou d'adoption.
 
+###### Art. 45c \* Aide financière aux soins dentaires
+
+<sup>1</sup> Une aide financière aux soins dentaires est accordée annuellement aux ménages ayant enregistré des frais dentaires.
+
+<sup>2</sup> Peuvent bénéficier de l'aide financière aux soins dentaires les bénéficiaires de l’allocation unique de ménage qui présentent des factures de traitements dentaires survenus l'année suivant la décision d'octroi d'allocation du Fonds cantonal pour la famille.
+
+<sup>3</sup> Le montant de l’aide annuel correspond au montant total des factures encourues par les membres de la famille durant la période déterminante et ne peut dépasser un plafond annuel maximum par ménage déterminé par le Conseil d’Etat.
+
+<sup>4</sup> Le Conseil d’Etat fixe annuellement les limites de revenu donnant droit à l’aide aux soins dentaires.
+
+<sup>5</sup> Les aides sont versées sous réserve des limites budgétaires validées par le Grand Conseil.
+
+<sup>6</sup> La loi sur l’harmonisation du financement des régimes sociaux et d’insertion socio-professionnelle est applicable à l’aide financière aux soins dentaires.
+
+<sup>7</sup> Le versement de l'aide aux soins dentaires est confié à la Caisse de compensation du canton du Valais qui est indemnisée pour cette tâche déléguée.
+
 ###### Art. 46 Financement
 
 <sup>1</sup> Le Fonds cantonal pour la famille est financé par:
@@ -620,6 +636,8 @@ RCV RO/AGS 2009 f 34, 308 | d 36, 324
 | 12.03.2020 | 01.01.2023 | Art. 25 al. 3 | modifié | RO/AGS 2022-098 |
 | 12.03.2020 | 01.01.2023 | Art. 25 al. 4 | modifié | RO/AGS 2022-098 |
 | 13.03.2020 | 01.01.2023 | Art. 25 al. 8 | modifié | RO/AGS 2020-101, 2020-102 |
+| 14.03.2024 | 01.01.2025 | Art. 12 al. 1 | modifié | RO/AGS 2024-101 |
+| 14.03.2024 | 01.01.2025 | Art. 45c | introduit | RO/AGS 2024-101 |
 
 # Tableau des modifications par disposition
 
@@ -640,6 +658,7 @@ RCV RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 10 al. 4 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 10 al. 5 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 10 al. 6 | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
+| Art. 12 al. 1 | 14.03.2024 | 01.01.2025 | modifié | RO/AGS 2024-101 |
 | Art. 21 al. 1 | 06.05.2010 | 01.01.2011 | modifié | BO/Abl. 27/2010 |
 | Art. 21 al. 2 | 06.05.2010 | 01.01.2011 | modifié | BO/Abl. 27/2010 |
 | Art. 21 al. 3 | 06.05.2010 | 01.01.2011 | modifié | BO/Abl. 27/2010 |
@@ -660,6 +679,7 @@ RCV RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 45 al. 1 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2018-062, 2018-063 |
 | Art. 45a | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
 | Art. 45b | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2018-062, 2018-063 |
+| Art. 45c | 14.03.2024 | 01.01.2025 | introduit | RO/AGS 2024-101 |
 | Art. 46 al. 1, a) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
 | Art. 46 al. 1, b) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 3/2013 |
 | Art. 46 al. 2 | 12.03.2020 | 01.01.2020 | modifié | RO/AGS 2020-065, 2020-066 |
