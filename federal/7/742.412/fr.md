@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordonnance du 31 octobre 2012 sur le transport de marchandises dangereuses par chemin de fer et par installation à câbles (RSD)"
 short: "RSD"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-785-20230101-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-785-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur le transport de marchandises dangereuses par chemin de fer et
 
 (RSD)
 
-du 31 octobre 2012 (État le 1<sup>er</sup> janvier 2023)
+du 31 octobre 2012 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -118,7 +118,7 @@ Annexe 1
 
 # Version applicable du RID
 
-Sont applicables les prescriptions du RID 2023[^8].
+Sont applicables les prescriptions du RID 2025[^8].
 
 Annexe
 
@@ -190,7 +190,7 @@ Les ordonnances ci-après sont modifiées comme suit:
 [^5]: RS 0.742.403.1
 [^6]: RS 0.742.403.12
 [^7]: RS 930.111.4
-[^8]: Le contenu du RID 2023 (annexe de l’appendice C à la Convention relative aux transports internationaux ferroviaires dans la teneur du protocole de modification du 3 juin 1999; COTIF; RS 0.742.403.12) est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté sur le site Internet de l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF), www.otif.org > Textes de référence > RID 2023.
+[^8]: Le contenu du RID 2025 (annexe de l’appendice C à la Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999; COTIF; RS 0.742.403.12) est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté sur le site Internet de l’Organisation intergouvernementale pour les transports internationaux ferroviaires (OTIF), www.otif.org > Textes de référence > RID 2025.
 [^9]: RS 741.621
 [^10]: RS 941.411
 [^11]: RS 0.741.621

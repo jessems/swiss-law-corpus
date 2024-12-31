@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/785"
 title: "Ordinanza del 31 ottobre 2012 concernente il trasporto di merci pericolose per ferrovia e tramite impianti di trasporto a fune (RSD)"
 short: "RSD"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2012-785-20230101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/785/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2012-785-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente il trasporto di merci pericolose per ferrovia<br>e tram
 
 (RSD)
 
-del 31 ottobre 2012 (Stato 1° gennaio 2023)
+del 31 ottobre 2012 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -118,7 +118,7 @@ Allegato 1
 
 # Versione applicabile del RID
 
-Si applicano le prescrizioni del RID 2023[^8].
+Si applicano le prescrizioni del RID 2025[^8].
 
 Allegato 2.1
 
@@ -177,12 +177,12 @@ Le ordinanze qui appresso sono modificate come segue:
 
 [^1]: RS 742.41
 [^2]: RS 172.010
-[^3]: Nuovo testo giusta l’all. n. II 6 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^3]: Nuovo testo giusta l’all. cifra II n. 6 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
 [^4]: RS 741.622
 [^5]: RS 0.742.403.1
 [^6]: RS 0.742.403.12
 [^7]: RS 930.111.4
-[^8]: Il contenuto del RID 2023 (allegato dell’appendice C alla Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999, COTIF; RS 0.742.403.12) è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato sul sito Internet dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF) all’indirizzo www.otif.org > Textes de référence > RID 2023.
+[^8]: Il contenuto del RID 2025 (all. dell’appendice C alla Conv. relativa ai transporti internazionali ferroviari nel tenore del Prot. di mod. del 3 giu. 1999, COTIF; RS 0.742.403.12) è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato sul sito Internet dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF) all’indirizzo www.otif.org > Textes de référence > RID 2025.
 [^9]: RS 741.621
 [^10]: RS 941.411
 [^11]: RS 0.741.621
