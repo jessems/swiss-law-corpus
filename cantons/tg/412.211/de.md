@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.211"
 title: "Verordnung über die Organisation des Berufsbildungswesens"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/2728/show_as_json"
+version: "2025-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/412.211/versions/2834/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18349"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Berufsbildungswesens \*
 
 (BbO)
 
-vom 25.11.2014 (Stand 01.01.2024)
+vom 25.11.2014 (Stand 01.01.2025)
 
 # 1. Kantonale Organisation
 
@@ -34,16 +34,25 @@ vom 25.11.2014 (Stand 01.01.2024)
 
 ###### § 2 Berufsbildungskommission
 
-<sup>1</sup> Die Berufsbildungskommission setzt sich aus Vertretern und Vertreterinnen von Ausbildungsbetrieben, Schulen und Prüfungskommissionen, welche zusammen sämtliche Ausbildungssektoren abdecken, zusammen. Mindestens 80 % der Mitglieder haben in ihrem Verantwortungsbereich Lernende.
+<sup>1</sup> Die Berufsbildungskommission setzt sich aus neun bis elf Mitgliedern zusammen, die unter anderem folgende Bereiche und Organisationen vertreten: \*
 
-<sup>2</sup> Sie unterstützt das Departement in seinen strategischen Prozessen bezüglich dualer Berufsbildung als Kombination von Bildung in beruflicher Praxis und von allgemeiner und berufskundlicher schulischer Bildung. Sie kann Anträge an das Departement stellen.
+- 1. \* Ausbildungsbetriebe
+- 2. \* Sekundarstufe I
+- 3. \* Berufsfachschule
+- 4. \* höhere Berufsbildung
+- 5. \* Prüfungskommission Thurgau
+- 6. \* Industrie- und Handelskammer Thurgau
+- 7. \* Thurgauer Gewerbeverband
+- 8. \* Verband Thurgauer Landwirtschaft
 
-<sup>3</sup> Sie fördert die duale Berufsbildung durch deren Pflege, ständige Weiterentwicklung und Ausrichtung auf die Bedürfnisse des Wirtschaftsraumes Thurgau.
+<sup>2</sup> Sie unterstützt das Departement in seinen strategischen Prozessen bezüglich beruflicher Grundbildung und höherer Berufsbildung. Sie kann Anträge an das Departement stellen. \*
+
+<sup>3</sup> Sie fördert die berufliche Grundbildung und höhere Berufsbildung durch deren Pflege, ständige Weiterentwicklung und Ausrichtung auf die Bedürfnisse des Wirtschaftsraums Thurgau. \*
 
 <sup>4</sup> Sie nimmt insbesondere folgende Aufgaben wahr:
 
 - 1. Erfahrungsaustausch zwischen Ausbildungs- und Schulbetrieben
-- 2. Beobachtung von Bedürfnissen und Entwicklungen bezüglich Berufsberatung und dualer Berufsbildung
+- 2. \* Beobachtung von Bedürfnissen und Entwicklungen bezüglich Berufsberatung und Berufsbildung
 - 3. Beratung des Departementes betreffend Verbesserungs- und Innovationspotential sowie erkannten Herausforderungen
 
 ###### § 3 Amt für Berufsbildung und Berufsberatung
@@ -60,7 +69,7 @@ vom 25.11.2014 (Stand 01.01.2024)
 - 2. Lehraufsicht:
   -  Überwachung der Ausbildungsverhältnisse, insbesondere der Einhaltung der Jugendschutzvorschriften
   -  Beratung und Unterstützung der an der beruflichen Bildung Beteiligten
-  -  Sicherstellung der Qualifikationsverfahren in Zusammenarbeit mit den Prüfungskommissionen und den Berufsverbänden
+  -  Sicherstellung der Qualifikationsverfahren in Zusammenarbeit mit der Prüfungskommission Thurgau und den Berufsverbänden
   -  Überwachung der Qualitätssicherungsmassnahmen in den Betrieben und überbetrieblichen Kursen
 - 3. Gesamtführung der Bildungszentren:
   -  finanzielle, personelle und administrative Gesamtführung der Bildungszentren
@@ -202,6 +211,19 @@ vom 25.11.2014 (Stand 01.01.2024)
 |---|---|---|---|---|
 | Erlass | 25.11.2014 | 01.01.2015 | Erstfassung | 48/2014 |
 | Erlasstitel | 05.12.2023 | 01.01.2024 | geändert | 49/2023 |
+| § 2 Abs. 1 | 22.10.2024 | 01.01.2025 | geändert | 43/2024 |
+| § 2 Abs. 1, 1. | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024 |
+| § 2 Abs. 1, 2. | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024 |
+| § 2 Abs. 1, 3. | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024 |
+| § 2 Abs. 1, 4. | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024 |
+| § 2 Abs. 1, 5. | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024 |
+| § 2 Abs. 1, 6. | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024 |
+| § 2 Abs. 1, 7. | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024 |
+| § 2 Abs. 1, 8. | 22.10.2024 | 01.01.2025 | eingefügt | 43/2024 |
+| § 2 Abs. 2 | 22.10.2024 | 01.01.2025 | geändert | 43/2024 |
+| § 2 Abs. 3 | 22.10.2024 | 01.01.2025 | geändert | 43/2024 |
+| § 2 Abs. 4, 2. | 22.10.2024 | 01.01.2025 | geändert | 43/2024 |
+| § 3 Abs. 3, 2., 2.3 | 22.10.2024 | 01.01.2025 | geändert | 43/2024 |
 | § 3 Abs. 4 | 21.12.2021 | 01.01.2022 | eingefügt | 51/2021 |
 | § 5 Abs. 2 | 05.12.2023 | 01.01.2024 | geändert | 49/2023 |
 | § 5 Abs. 3 | 08.08.2016 | 01.08.2016 | geändert | 32/2016 |
