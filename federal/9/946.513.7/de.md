@@ -5,45 +5,45 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/177"
 title: "Verordnung vom 10. März 2006 über die Gebühren des Staatssekretariats für Wirtschaft im Bereich der Akkreditierung (GebV-Akk)"
 short: "GebV-Akk"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2006-177-20120101-de-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/177/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2006-177-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
 946.513.7
 
-Verordnung<br>über die Gebühren des Staatssekretariats für <br>Wirtschaft im Bereich der Akkreditierung
+Verordnung<br>über die Gebühren der <br>Schweizerischen Akkreditierungsstelle[^1]
 
 (GebV-Akk)
 
-vom 10. März 2006 (Stand am 1. Januar 2012)
+vom 10. März 2006 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 16 des Bundesgesetzes vom 6. Oktober 1995[^1] über <br>die technischen Handelshemmnisse (THG),
+gestützt auf Artikel 16 des Bundesgesetzes vom 6. Oktober 1995[^2] über <br>die technischen Handelshemmnisse (THG),
 
 verordnet:
 
 ###### Art. 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des Staatssekretariats für Wirtschaft (SECO) bzw. der Schweizerischen Akkreditierungsstelle (SAS) auf dem Gebiet der Akkreditierung.[^2]
+<sup>1</sup> Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen der Schweizerischen Akkreditierungsstelle (SAS).[^3]
 
-<sup>2</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^3].
+<sup>2</sup> Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^4].
 
-###### Art. 1a[^4] Gebührenpflicht
+###### Art. 1a[^5] Gebührenpflicht
 
-<sup>1</sup> Wer im Bereich der Akkreditierung eine Verfügung veranlasst oder eine Dienstleistung beansprucht, muss eine Gebühr bezahlen.[^5]
+<sup>1</sup> Wer im Bereich der Akkreditierung eine Verfügung veranlasst oder eine Dienstleistung beansprucht, muss eine Gebühr bezahlen.[^6]
 
 <sup>2</sup> Die Gebührenpflicht gilt auch für Kantone und Gemeinden.
 
 ###### Art. 2 Gebührenzuschlag
 
-Das SECO kann folgende Gebührenzuschläge zum ordentlichen Gebührensatz erheben:
+Die SAS[^7] kann folgende Gebührenzuschläge zum ordentlichen Gebührensatz erheben:
 
 - a. bis zu 50 Prozent für Tätigkeiten, die auf Ersuchen hin dringlich oder ausserhalb der normalen Arbeitszeit verrichtet werden; und
 - b. bis zu 100 Prozent für Tätigkeiten, zu deren Erledigung besondere Erfahrungen aus früheren Tätigkeiten genutzt werden, so dass die gebührenpflichtige Person ohne Gebührenzuschlag im Vergleich zu Vorgängern einen ungerechtfertigten Gebührenvorteil hätte.
 
-###### Art. 3[^6] Auslagen
+###### Art. 3[^8] Auslagen
 
 <sup>1</sup> Auslagen sind Bestandteil der Gebühr und werden gesondert berechnet.
 
@@ -53,38 +53,38 @@ Das SECO kann folgende Gebührenzuschläge zum ordentlichen Gebührensatz erhebe
 
 ###### Art. 4 Voranschlag
 
-Das SECO unterrichtet die gebührenpflichtige Person vorgängig über die voraussichtlich anfallenden Kosten.
+Die SAS unterrichtet die gebührenpflichtige Person vorgängig über die voraussichtlich anfallenden Kosten.
 
 ###### Art. 5 Teilrechnungen
 
-<sup>1</sup> Für länger dauernde Arbeiten kann das SECO Teilleistungen in Rechnung stellen.
+<sup>1</sup> Für länger dauernde Arbeiten kann die SAS Teilleistungen in Rechnung stellen.
 
 <sup>2</sup> Verursacht die gebührenpflichtige Person einen Unterbruch oder Abbruch der gebührenpflichtigen Tätigkeit, so werden die bereits angefallenen Gebühren in Rechnung gestellt.
 
 <sup>3</sup> Bei Zahlungsrückstand kann die Ausführung der gebührenpflichtigen Tätigkeit abgebrochen werden.
 
-###### Art. 6[^7] Gebühren nach Zeitaufwand
+###### Art. 6[^9] Gebühren nach Zeitaufwand
 
 Der Gebührenansatz für eine Arbeitsstunde beträgt:
 
-|  |  | Franken |
-|---|---|---|
-| a. | für Mitarbeiterinnen und Mitarbeiter des Administrativbereichs | 130.– |
-| b. | für leitende Begutachterinnen und Begutachter des Akkreditierungsbereichs | 220.– |
+|  | Franken |
+|---|---|
+| a. für Mitarbeiterinnen und Mitarbeiter des Administrativbereichs | 140.– |
+| b. für leitende Begutachterinnen und Begutachter des Akkreditierungsbereichs | 235.– |
 
 ###### Art. 7 Einschreibegebühr
 
-<sup>1</sup> Mit dem Akkreditierungsantrag hat die antragstellende Person für die anfallenden Arbeiten (Eröffnung des Dossiers, Information, Dokumentation, Auskünfte) eine Einschreibegebühr von 1500 Franken zu bezahlen.[^8]
+<sup>1</sup> Mit dem Akkreditierungsantrag hat die antragstellende Person für die anfallenden Arbeiten (Eröffnung des Dossiers, Information, Dokumentation, Auskünfte) eine Einschreibegebühr von 1500 Franken zu bezahlen.[^10]
 
 <sup>2</sup> Die Gebühr wird unmittelbar nach dem Eingang der Anmeldung in Rechnung gestellt.
 
 <sup>3</sup> Bei Abbruch des Akkreditierungsverfahrens bleibt die volle Einschreibegebühr geschuldet.
 
-###### Art. 8[^9] Jahresgebühren
+###### Art. 8[^11] Jahresgebühren
 
 <sup>1</sup>
 
-Für jährlich wiederkehrende administrative Arbeiten zugunsten der akkreditierten Stellen erhebt das SECO jährlich eine Gebühr, namentlich für:
+Für jährlich wiederkehrende administrative Arbeiten zugunsten der akkreditierten Stellen erhebt die SAS jährlich eine Gebühr, namentlich für:
 
 - a. die Nachführung der Dossiers der akkreditierten Stellen;
 - b. die Vertretung der Interessen der akkreditierten Stellen im In- und Ausland;
@@ -92,38 +92,53 @@ Für jährlich wiederkehrende administrative Arbeiten zugunsten der akkreditiert
 
 <sup>2</sup> Die Jahresgebühr beträgt für:
 
-|  |  | Franken |
-|---|---|---|
-| a. | Inspektions- und Zertifizierungsstellen für Produkte und Personen sowie Hersteller von Referenzmaterialien | 3850.– |
-| b. | Kalibrierstellen und Prüfstellen Typ A | 2000.– |
-| c. | Prüfstellen Typ B | 2450.– |
-| d. | Prüfstellen Typ C, Anbieter von Eignungsprüfungen sowie Personalzertifizierungsstellen | 3100.– |
-| e. | Zertifizierungsstellen für Managementsysteme | 2000.– |
-| f. | und zusätzlich für jedes gültige Zertifikat der Stelle | 25.– |
+|  | Franken |
+|---|---|
+| a. Prüflaboratorien Typ A | 2400.– |
+| b. Prüflaboratorien Typ B | 3100.– |
+| c. Prüflaboratorien Typ C | 3800.– |
+| d. Kalibrierlaboratorien | 2400.– |
+| e. medizinische Laboratorien Typ A | 2400.– |
+| f. medizinische Laboratorien Typ B | 3100.– |
+| g. medizinische Laboratorien Typ C | 3800.– |
+| h. Hersteller von Referenzmaterialien | 3800.– |
+| i. Anbieter von Eignungsprüfungen Typ A | 3100.– |
+| j. Anbieter von Eignungsprüfungen Typ B | 3800.– |
+| k. Inspektionsstellen | 3800.– |
+| l. Zertifizierungsstellen für Managementsysteme | 3800.– |
+| und zusätzlich für jedes gültige Zertifikat der Zertifizierungsstelle für Managementsysteme | 10.– |
+| m. Zertifizierungsstellen für Personen | 3800.– |
+| n. Zertifizierungsstellen für Produkte, Prozesse und Dienstleistungen | 3800.– |
+| o. Biobanken | 3800.– |
+| p. Validierungs- und Verifizierungsstellen | 3800.– |
 
-<sup>3</sup> Kalibrier-, Prüf-, Inspektions- und Zertifizierungsstellen für Produkte und Personen bezahlen für jede Geschäftsstelle zusätzlich eine Jahresgebühr von 500 Franken.
+<sup>3</sup> Verfügt eine akkreditierte Stelle über mehrere Geschäftsstellen, so wird für jede zusätzliche Geschäftsstelle eine Jahresgebühr von 500 Franken erhoben.
 
-<sup>4</sup>
+<sup>4</sup> Wird die Akkreditierung gestützt auf Artikel 21 der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^12] (AkkBV) suspendiert, so werden die Jahresgebühren vollumfänglich in Rechnung gestellt.
 
-Organisationen mit mehreren akkreditierten Stellen nach Absatz 2 Buchstaben a–d erhalten folgende Rabatte:
+<sup>5</sup> Verzichtet eine Stelle auf ihre Akkreditierung oder wird ihr diese entzogen, so werden die Gebühren für das laufende Jahr *pro rata temporis* erhoben. Die Gebühren sind innerhalb von 60 Tagen nach Verzicht auf die Akkreditierung beziehungsweise nach rechtskräftigem Entzug der Akkreditierung zu entrichten.
 
-- a. 20 Prozent der Jahresgebühren, wenn sie zwei akkreditierte Stellen haben;
-- b. 30 Prozent der Jahresgebühren, wenn sie drei oder mehr akkreditierte Stellen haben.
+###### Art. 8a[^13] Anpassung der Gebühren und der Akkreditierungstypen
 
-<sup>5</sup> Die Jahresgebühren dürfen pro Organisation 35 000 Franken nicht überschreiten.
+<sup>1</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung kann die Gebühren nach den Artikeln 6, 7 und 8 jeweils auf den nächstfolgenden Jahresanfang an den Landesindex der Konsumentenpreise anpassen, sofern dieser seit der letzten Anpassung eine Teuerung von mindestens 5 Prozent erfahren hat.
 
-<sup>6</sup> Verzichtet eine Stelle auf ihre Akkreditierung oder wird ihr diese entzogen, so muss sie die Gebühren für das laufende Jahr *pro rata temporis* innerhalb von 60 Tagen nach Verzicht auf die Akkreditierung beziehungsweise nach rechtskräftigem Entzug der Akkreditierung entrichten.
+<sup>2</sup> Es kann die Akkreditierungstypen nach Artikel 8 Absatz 2 an die Akkreditierungstypen nach Anhang 2 AkkBV[^14] anpassen und die Jahresgebühren für neu hinzugekommene Akkreditierungstypen festlegen.
 
 ###### Art. 9 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2006 in Kraft.
 
-[^1]: SR 946.51
-[^2]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
-[^3]: SR 172.041.1
-[^4]: Eingefügt durch Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Dez. 2007 (AS 2007 5757).
-[^5]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
+[^1]: Fassung gemäss Ziff. I der V vom 23. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 649).
+[^2]: SR 946.51
+[^3]: Fassung gemäss Ziff. I der V vom 23. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 649).
+[^4]: SR 172.041.1
+[^5]: Eingefügt durch Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Dez. 2007 (AS 2007 5757).
 [^6]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
-[^7]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
+[^7]: Ausdruck gemäss Ziff. I der V vom 23. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 649). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^8]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
-[^9]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
+[^9]: Fassung gemäss Ziff. I der V vom 23. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 649).
+[^10]: Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3463).
+[^11]: Fassung gemäss Ziff. I der V vom 23. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 649).
+[^12]: SR 946.512
+[^13]: Eingefügt durch Ziff. I der V vom 23. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 649).
+[^14]: SR 946.512
