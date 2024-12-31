@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.22"
 title: "Gesetz über das Zentrum für Labormedizin"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.22/versions/2854/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.22/versions/3673/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16950"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Zentrum für Labormedizin
 
 (GZL)
 
-vom 26.01.2010 (Stand 01.01.2020)
+vom 26.01.2010 (Stand 01.01.2025)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -58,10 +58,10 @@ als Gesetz:[^2]
 
 ###### Art. 4 Verwaltungsrat a) Zusammensetzung und Wahl\*
 
-<sup>1</sup> Der Verwaltungsrat setzt sich zusammen aus:
+<sup>1</sup> Dem Verwaltungsrat gehören höchstens sieben nach fachlichen Kriterien gewählte Mitglieder an. Mitglieder anderer Organe des Zentrums für Labormedizin sowie Mitglieder der Regierung sind nicht wählbar.\*
 
-- a)\* höchstens sechs nach fachlichen Kriterien gewählten Mitgliedern. Mitglieder anderer Organe des Zentrums für Labormedizin sind nicht wählbar;
-- b)\* einer Vertreterin oder einem Vertreter des zuständigen Departementes, ausgenommen die Vorsteherin oder der Vorsteher.
+- a)\* …
+- b)\* …
 
 <sup>2</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.\*
 
@@ -96,7 +96,9 @@ als Gesetz:[^2]
 
 ###### Art. 7 Revisionsstelle
 
-<sup>1</sup> Die Finanzkontrolle des Kantons St.Gallen ist Revisionsstelle.
+<sup>1</sup> Die Regierung wählt als Revisionsstelle die kantonale Finanzkontrolle oder eine externe Revisionsstelle.\*
+
+<sup>2</sup> Die Revisionsstelle prüft Rechnungswesen und Jahresrechnung des Zentrums für Labormedizin.\*
 
 ## (2.2.) 2. Regierung und Kantonsrat
 
@@ -222,13 +224,18 @@ nGS 45–88
 |---|---|---|---|---|
 | Erlass | Grunderlass | 45–88 | 26.01.2010 | 01.01.2011 |
 | Art. 4 | Artikeltitel geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 4, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Art. 4, Abs. 1, a) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 4, Abs. 1, a) | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Art. 4, Abs. 1, b) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
+| Art. 4, Abs. 1, b) | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Art. 4, Abs. 2 | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
 | Art. 5, Abs. 1, g) | geändert | 2019-094 | 13.08.2019 | 01.01.2020 |
 | Art. 5, Abs. 1, h<sup>bis</sup>) | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
 | Art. 5, Abs. 1, k) | geändert | 2019-094 | 13.08.2019 | 01.01.2020 |
 | Art. 5, Abs. 1, l) | eingefügt | 2019-094 | 13.08.2019 | 01.01.2020 |
+| Art. 7, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 7, Abs. 2 | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Art. 8, Abs. 1, d) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
 | Art. 8, Abs. 1, e) | geändert | 2016-048 | 04.08.2015 | 01.06.2016 |
 | Art. 8, Abs. 1, k) | geändert | 2019-094 | 13.08.2019 | 01.01.2020 |
@@ -277,6 +284,11 @@ nGS 45–88
 | 13.08.2019 | 01.01.2020 | Art. 12d | eingefügt | 2019-094 |
 | 13.08.2019 | 01.01.2020 | Art. 13 | aufgehoben | 2019-094 |
 | 13.08.2019 | 01.01.2020 | Art. 19 | eingefügt | 2019-094 |
+| 25.06.2024 | 01.01.2025 | Art. 4, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 4, Abs. 1, a) | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 4, Abs. 1, b) | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 7, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 7, Abs. 2 | eingefügt | 2024-028 |
 
 [^1]: ABl 2009, 1649 ff.
 [^2]: Abgekürzt GZL. Vom Kantonsrat erlassen am 1. Dezember 2009; nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Januar 2010; in Vollzug ab 1. Januar 2011.
