@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "811.110"
 title: "Beschluss über die Befugnisse von Bezirksärztinnen und Bezirksärzten"
 lang: "fr"
-version: "2019-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.110/versions/2560/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.110/versions/3461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19599"
 format: "lexwork"
 ---
@@ -13,23 +13,23 @@ format: "lexwork"
 
 Arrêté<br>concernant les attributions des médecins de district
 
-du 27.08.2014 (état 01.10.2019)
+du 27.08.2014 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 
 vu l’article 57 alinéa 3 de la Constitution cantonale;
 
-vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme du 18 décembre 1970 (Loi sur les épidémies);
+vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme du 28 septembre 2012 (Loi sur les épidémies, LEp);
 
-vu l’article 8 alinéa 2 de la loi sur la santé publique du 14 février 2008;
+vu l’article 10 alinéa 2 de la loi sur la santé publique du 12 mars 2020 (LS);
 
-vu l’article 4 de l’ordonnance sur la lutte contre les maladies transmissibles du 4 mars 2009;
+vu l’article 6 de l’ordonnance sur la lutte contre les maladies transmissibles du 17 février 2016;
 
-vu les articles 4, 5, 7, 8, 9 et 10 alinéa 5 de l’ordonnance sur la constatation des décès et les interventions sur les cadavres humains du 17 mars 1999 ;
+vu les articles 5, 6, 8, 9 et 10 de l’ordonnance sur la constatation des décès et les interventions sur les cadavres humains du 27 août 2014 (OCD);
 
-vu l’article 253 du Code de procédure pénale suisse du 5 octobre 2007;
+vu l’article 253 du Code de procédure pénale suisse du 5 octobre 2007 (CPP);
 
-sur proposition du Département de la santé, des affaires sociales et de la culture,
+sur la proposition du département en charge de la santé, \*
 
 arrête:
 
@@ -55,7 +55,13 @@ arrête:
 
 <sup>1</sup> Les médecins de district collaborent avec le Service de la santé publique.
 
-<sup>2</sup> Dans l'exercice des tâches médico-légales, le médecin cantonal peut mettre les médecins de district à disposition du service de médecine légale de l'Institut central des hôpitaux valaisans (ICH). \*
+<sup>2</sup> Dans l'exercice des tâches médico-légales, le médecin cantonal peut mettre les médecins de district à disposition du Service de Médecine Légale de l'Institut Central des Hôpitaux valaisans (ICH). \*
+
+<sup>3</sup> En cas de mort suspecte ou violente (mort non naturelle) ou de mort d’origine indéterminée (circonstances du décès inconnues), le Ministère public peut requérir l’assistance du Service de Médecine Légale de l’ICH, lequel peut exceptionnellement déléguer certaines tâches aux médecins de district. \*
+
+<sup>4</sup> En cas de suicide assisté, le Ministère public requiert en priorité les médecins de districts pour le constat de décès et la levée de corps. \*
+
+<sup>5</sup> Dans tous les cas mandatés par l’autorité de poursuite pénale, levée de corps et examen externe, un rapport par écrit doit être adressé au Ministère public et au Service de Médecine Légale de l’ICH. \*
 
 ###### Art. 4
 
@@ -67,7 +73,7 @@ arrête:
 
 ###### Art. 6
 
-<sup>1</sup> Les médecins de districts collaborent avec le médecin cantonal et, avec l'accord de ce dernier, avec le service de médecine légale de l’Institut central des hôpitaux valaisans (ICH) en matière de constatations de décès et d’interventions sur les cadavres humains. \*
+<sup>1</sup> Les médecins de districts collaborent avec le médecin cantonal et, avec l'accord de ce dernier, avec le Service de Médecine Légale de l’Institut central des hôpitaux valaisans (ICH) en matière de constatations de décès et d’interventions sur les cadavres humains. \*
 
 ###### Art. 7
 
@@ -115,14 +121,28 @@ RCV BO/Abl. 36/2014
 | 28.08.2019 | 01.10.2019 | Art. 5 al. 1 | modifié | RO/AGS 2019-075 |
 | 28.08.2019 | 01.10.2019 | Art. 6 al. 1 | modifié | RO/AGS 2019-075 |
 | 28.08.2019 | 01.10.2019 | Art. 9 al. 1 | modifié | RO/AGS 2019-075 |
+| 15.01.2025 | 01.01.2025 | Préambule | modifié | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 3 al. 2 | modifié | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 3 al. 3 | introduit | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 3 al. 4 | introduit | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 3 al. 5 | introduit | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 5 al. 1 | modifié | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 6 al. 1 | modifié | RO/AGS 2025-006 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 27.08.2014 | 05.09.2014 | première version | BO/Abl. 36/2014 |
+| Préambule | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
 | Art. 1 al. 3 | 28.08.2019 | 01.10.2019 | abrogé | RO/AGS 2019-075 |
 | Art. 3 al. 2 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
+| Art. 3 al. 2 | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
+| Art. 3 al. 3 | 15.01.2025 | 01.01.2025 | introduit | RO/AGS 2025-006 |
+| Art. 3 al. 4 | 15.01.2025 | 01.01.2025 | introduit | RO/AGS 2025-006 |
+| Art. 3 al. 5 | 15.01.2025 | 01.01.2025 | introduit | RO/AGS 2025-006 |
 | Art. 5 al. 1 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
+| Art. 5 al. 1 | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
 | Art. 6 al. 1 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
+| Art. 6 al. 1 | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
 | Art. 9 al. 1 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
