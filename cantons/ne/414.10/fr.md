@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.10"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235025/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11135"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la formation professionnelle (LFP)
 
 Etat au
-1er janvier 2024
+1er janvier 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -1346,7 +1346,7 @@ professionnelle et de la formation continue.
 9)
 10)
 
-Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
+Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022
 Introduit par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022
 
 17
@@ -1453,7 +1453,7 @@ selon les dispositions en matière de formation professionnelle, elle devrait
 18
 
 Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022
-Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er janvier 2022
+Teneur selon L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1 er janvier 2022
 
 414.10
 effectuer cette formation dans le canton, elle prend en charge financièrement,
@@ -1476,9 +1476,9 @@ formation et le
 perfectionnement
 professionnels
 
-Art. 72 1Le fonds pour la formation et le perfectionnement professionnels est
-réglé par la loi sur le fonds pour la formation et le perfectionnement
-professionnels, du 17 août 199913), et la réglementation y relative.
+Art. 7213) 1Le fonds pour l’apprentissage et le perfectionnement professionnel
+est réglé par la loi instituant un fonds pour l’apprentissage et le perfectionnement
+professionnel ainsi que la réglementation y relative.
 2
 
 Le versement à ce fonds libère les entreprises ou institutions des prestations
@@ -1500,58 +1500,8 @@ Abrogation
 Art. 74 Sont abrogées:
 a) la loi sur la formation professionnelle, du 23 juin 198116);
 b) la loi sur la formation professionnelle élémentaire, du 24 mars 198217).
+Art. 7518)
 
-Modifications de la Art. 75 La loi sur le fonds pour la formation et le
-loi sur le fonds
-professionnels, du 17 août 1999, est modifiée comme suit:
-pour la formation
-et le
-perfectionnement
-Article premier
-professionnels
-
-perfectionnement
-
-Il est constitué un fonds pour l'encouragement de la formation et du
-perfectionnement professionnels en entreprise ou en institution, doté de la
-personnalité juridique.
-Art. 2, al. 1, let. c, e, f, et al. 3
-
-13)
-
-RSN 414.111
-Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°5)
-avec effet au 1er janvier 2011
-15) RSN 152.130
-16) RLN VIII 30
-17) RLN VIII 258
-14)
-
-19
-
-414.10
-c) répartir la charge liée à la formation entre toutes les entreprises et
-institutions du canton;
-e) promouvoir et soutenir la formation en entreprise ou en institution;
-f) encourager les entreprises ou institutions qui forment des personnes
-en formation professionnelle initiale;
-3
-
-Le fonds ne se substitue pas au régime ordinaire de la participation
-financière fédérale ou cantonale.
-Art. 3, let. a, b, c, e, g et h
-a) allocation d'une indemnité forfaitaire à l'engagement des personnes en
-formation professionnelle initiale dans une entreprise ou une institution;
-b) cours interentreprises et autres lieux de formation comparables donnés
-aux personnes neuchâteloises en formation professionnelle initiale;
-c) part de la durée supplémentaire des cours interentreprises et autres
-lieux de formation comparables;
-e) frais de matériel pour les procédures de qualifications;
-g) participation aux frais d'organisation des cours de préparation à la
-procédure de qualifications des personnes sans formation
-professionnelle (notamment article 32 de l'ordonnance fédérale sur la
-formation professionnelle, du 19 novembre 2003);
-h) participation aux cours pour formateur-trice-s;
 Dispositions
 transitoires
 
@@ -1568,6 +1518,20 @@ par les personnes en formation au sortir de l'école obligatoire sont maintenues
 La participation financière fédérale et cantonale selon la nouvelle loi fédérale
 sera adaptée progressivement conformément à la loi et aux ordonnances
 fédérales.
+13)
+
+Teneur selon L du 26 mars 2024 (RSN 414.111; FO 2024 N° 16) avec effet au 1er janvier 2025
+Teneur selon L du 7 novembre 2007 (FO 2007 N° 86) et L du 27 janvier 2010 (FO 2010 N°5)
+avec effet au 1er janvier 2011
+15) RSN 152.130
+16) RLN VIII 30
+17) RLN VIII 258
+18) Abrogé par L du 26 mars 2024 (RSN 414.111; FO 2024 N° 16) avec effet au 1er janvier 2025
+14)
+
+19
+
+414.10
 4
 
 Hormis les dispositions financières, le canton dispose d'un délai de deux ans
@@ -1829,63 +1793,45 @@ Formation modulaire ……………………………………………………
 b) formation continue à des fins professionnelles et en général ………..
 Formation continue pour l’obtention d’un titre de formation
 professionnelle ……………………………………………………………….
-Modalités de financement
-..............................................................................................................
+Modalités de financement ....................................................................
 Participation financière des personnes en formation
-a) écolages, finances de cours et émoluments
-..........................................................................................................
-b) supports didactiques et moyens d'enseignement
-..........................................................................................................
-Procédures de reconnaissance et de validation des acquis
-..............................................................................................................
+a) écolages, finances de cours et émoluments ....................................
+b) supports didactiques et moyens d'enseignement ............................
+Procédures de reconnaissance et de validation des acquis .................
+Cours interentreprises et autres participations financières du canton en
+faveur d'entreprises ou institutions .......................................................
+Autres efforts en faveur de la formation ...............................................
+Contributions intercantonales ...............................................................
+Fonds pour la formation et le perfectionnement professionnels ............
 
 63
 63a
 64
 64a
 65
-
 66
 67
 68
-
-23
-
-414.10
-Cours interentreprises et autres participations financières du canton en
-faveur d'entreprises ou institutions
-..............................................................................................................
-Autres efforts en faveur de la formation
-..............................................................................................................
-Contributions intercantonales
-..............................................................................................................
-Fonds pour la formation et le perfectionnement professionnels
-..............................................................................................................
-
 69
 70
 71
 72
 
+23
+
+414.10
 TITRE IX
 Dispositions transitoires et finales
-Voies de droit
-..............................................................................................................
-Abrogation
-..............................................................................................................
-Modifications de la loi sur le fonds pour la formation et le
-perfectionnement professionnels
-..............................................................................................................
-Dispositions transitoires
-..............................................................................................................
+Voies de droit .......................................................................................
+Abrogation ...........................................................................................
+Abrogé .................................................................................................
+Dispositions transitoires .......................................................................
 Référendum et entrée en vigueur
-..............................................................................................................
 
 24
 
 73
 74
-
 75
 76
 77
