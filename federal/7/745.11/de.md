@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Verordnung vom 4. November 2009 über die Personenbeförderung (VPB)"
 short: "VPB"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2009-739-20230901-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2009-739-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Personenbeförderung
 
 (VPB)
 
-vom 4. November 2009 (Stand am 1. September 2023)
+vom 4. November 2009 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -63,17 +63,31 @@ Konzessionen und Bewilligungen für die regelmässige und gewerbsmässige Person
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 5 Erschliessungsfunktion (Art. 3 PBG)
+###### Art. 5[^3] Erschliessungsfunktion
 
-<sup>1</sup> Die Erschliessungsfunktion ist gegeben, wenn sich an mindestens einem Linienende ein Verknüpfungspunkt mit dem übergeordneten Netz des öffentlichen Verkehrs und am anderen Ende oder zwischen den Linienenden eine Ortschaft befindet.
+<sup>1</sup> Eine Linie hat Erschliessungsfunktion, wenn sie der Groberschliessung oder im Ortsverkehr der Feinerschliessung einer Ortschaft dient.
 
 <sup>2</sup>
 
-Als Ortschaften gelten Siedlungsgebiete, in denen das ganze Jahr über mindestens 100 Personen wohnen in:
+Als Ortschaften gelten Siedlungsgebiete, in denen das ganze Jahr über mindestens 100 Personen wohnen:
 
-- a. zusammenhängenden Bauzonen nach dem Raumplanungsgesetz vom 22. Juni 1979[^3], einschliesslich Schutzzonen für Gewässer, bedeutender Ortsbilder, geschichtlicher Stätten und Kulturdenkmäler;
-- b. traditionellen Streusiedlungen;
-- c. Talschaften im Berggebiet, die von einem gemeinsamen Punkt aus erschlossen werden.
+- a. in einem Umkreis von höchstens 1,5 km Radius;
+- b. in traditionellen Streusiedlungen; oder
+- c. in Talschaften im Berggebiet, die von einem gemeinsamen Punkt aus erschlossen werden.
+
+<sup>3</sup>
+
+Der Groberschliessung dient eine Linie, die:
+
+- a. Ortschaften untereinander oder mit dem übergeordneten Netz des öffentlichen Verkehrs verbindet;
+- b. innerhalb einer Ortschaft Siedlungsteile, in denen das ganze Jahr über mindestens 100 Personen wohnen, erschliesst, die mehr als 1,5 km von Haltestellen anderer Linien entfernt sind, die der Groberschliessung dienen.
+
+<sup>4</sup>
+
+Der Feinerschliessung dient eine Linie, wenn:
+
+- a. die Haltestellen nicht mehr als rund 1,5 km von Haltestellen der Linien entfernt sind, die der Groberschliessung dienen; und
+- b. die Abstände zwischen den Haltestellen klein sind.
 
 ###### Art. 6 Personenbeförderungen mit Konzessionspflicht (Art. 6 PBG)
 
@@ -119,7 +133,7 @@ Vom Personenbeförderungsregal sind ausgenommen:
 
 <sup>1</sup> Konzessionen und Bewilligungen werden für die Personenbeförderung auf bestimmten Linien erteilt.
 
-<sup>2</sup> Als Linie gelten alle durchgehenden Fahrten von Kursen mit gleichen Anfangs- und Endpunkten, einschliesslich Verstärkungs-, Früh- und Spätkursen auf Teilstrecken. Als Anfangs- und Endpunkte können auch Knotenpunkte gelten und Punkte, an denen die Erschliessungsfunktion ändert.
+<sup>2</sup> Als Linie gelten alle durchgehenden Fahrten von Kursen mit gleichen Anfangs- und Endpunkten, einschliesslich Verstärkungs-, Früh- und Spätkursen auf Teillinien. Als Anfangs- und Endpunkte können auch Knotenpunkte gelten und Punkte, an denen die Erschliessungsfunktion ändert.[^6]
 
 <sup>3</sup> Angebote mit unterschiedlicher Erschliessungsfunktion auf derselben Strecke gelten als eigene Linie.
 
@@ -136,45 +150,46 @@ Konzessionen und Bewilligungen können für die Personenbeförderung innerhalb e
 
 ## 2. Abschnitt: Konzessionen
 
-###### Art. 11[^6] Flughafentransfers (Art. 9 Abs. 2 PBG)
+###### Art. 11[^7] Flughafentransfers (Art. 9 Abs. 2 PBG)
 
 Bei der Prüfung des Gesuchs für ein Angebot von Flughafentransfers wird vermutet, dass für das bestehende Angebot anderer öffentlicher Transportunternehmen keine volkswirtschaftlich nachteiligen Wettbewerbsverhältnisse entstehen.
 
-###### Art. 12[^7] Konzessionsgesuch
+###### Art. 12[^8] Konzessionsgesuch
 
-<sup>1</sup> Das Unternehmen muss das Konzessionsgesuch frühestens zehn und spätestens drei Monate vor dem Zeitpunkt, auf den die Fahrten aufgenommen oder erweitert werden sollen, beim BAV einreichen. Wird das Gesuch im Rahmen einer Ausschreibung nach Artikel 32 PBG eingereicht, so richten sich die Fristen nach Artikel 27*e* Absatz 2 der Verordnung vom 11. November 2009[^8] über die Abgeltung des regionalen Personenverkehrs.
+<sup>1</sup> Das Unternehmen muss das Konzessionsgesuch frühestens zehn und spätestens drei Monate vor dem Zeitpunkt, auf den die Fahrten aufgenommen oder erweitert werden sollen, beim BAV einreichen. Wird das Gesuch im Rahmen einer Ausschreibung nach Artikel 32 PBG eingereicht, so richten sich die Fristen nach Artikel 15 Absatz 2 der Verordnung vom 16. Oktober 2024[^9] über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr.[^10]
 
 <sup>2</sup> Das Gesuch muss begründet sein und die im Anhang genannten Angaben enthalten. Das BAV kann insbesondere bei Erneuerungen und Änderungen auf einzelne Angaben verzichten.
 
-<sup>3</sup> Das Gesuch ist mit rechtsgültiger Unterschrift einzureichen. Das Gesuch und die Gesuchsunterlagen können in elektronischer Form eingereicht werden. Das BAV kann weitere Exemplare des Gesuchs und der Gesuchsunterlagen auf Papier verlangen.[^9]
+<sup>3</sup> Das Gesuch ist mit rechtsgültiger Unterschrift einzureichen. Das Gesuch und die Gesuchsunterlagen können in elektronischer Form eingereicht werden. Das BAV kann weitere Exemplare des Gesuchs und der Gesuchsunterlagen auf Papier verlangen.[^11]
 
-<sup>4</sup> Bei einer Ausschreibung müssen die Unternehmen das Gesuch zusammen mit der Ausschreibungsofferte einreichen. Das Gesuch muss die Angaben nach Anhang Ziffer I Buchstaben a, d, f, i, k, l und n sowie Anhang Ziffer II Buchstabe a enthalten. Die Besteller können vom Unternehmen mit dem wirtschaftlich günstigsten Angebot nach Artikel 32*g* Absatz 1 PBG vor Beginn der Anhörung zusätzliche Angaben verlangen.
+<sup>4</sup> Bei einer Ausschreibung nach Artikel 32 PBG müssen die Unternehmen das Gesuch zusammen mit der Ausschreibungsofferte einreichen. Das Gesuch muss die Angaben nach Anhang Ziffer I Buchstaben a, d, f, i, k, l und n sowie Anhang Ziffer II Buchstabe a enthalten. Der Bund kann vom Unternehmen mit der vorteilhaftesten Offerte nach Artikel 32*g* Absatz 1 PBG vor Beginn der Anhörung zusätzliche Angaben verlangen.[^12]
 
 ###### Art. 13 Anhörung (Art. 6 Abs. 1 PBG)
 
-<sup>1</sup> Das BAV hört vor der Erteilung einer Konzession die betroffenen Kantone, Verkehrsverbünde, Transportunternehmen und Infrastrukturbetreiberinnen an.[^10]
+<sup>1</sup> Das BAV hört vor der Erteilung einer Konzession die betroffenen Kantone, Verkehrsverbünde, Transportunternehmen und Infrastrukturbetreiberinnen an.[^13]
 
 <sup>2</sup> Die Anhörung von Gemeinden, anderen Behörden sowie weiteren interessierten Kreisen ist Sache der Kantone.
 
-###### Art. 14[^11] Koordination innerhalb des öffentlichen Verkehrs
+###### Art. 14[^14] Koordination innerhalb des öffentlichen Verkehrs
 
 Das BAV berücksichtigt bei der Erteilung der Konzession die Koordination innerhalb des öffentlichen Verkehrs.
 
-###### Art. 15[^12] Dauer der Konzession (Art. 6 Abs. 3 PBG)
+###### Art. 15[^15] Dauer der Konzession (Art. 6 Abs. 3 PBG)
 
-<sup>1</sup> Die Konzession wird für zehn Jahre erteilt oder erneuert.
+<sup>1</sup> Die Konzession wird für zwölf Jahre erteilt oder erneuert.[^16]
 
 <sup>2</sup>
 
 Sie kann insbesondere dann für eine kürzere Dauer erteilt oder erneuert werden, wenn:
 
 - a. das Transportunternehmen dies beantragt;
-- b. zum Zeitpunkt des Gesuchs die Ausschreibung der betreffenden Linie in den Ausschreibungsplanungen der bestellenden Kantone vorgesehen ist; oder
-- c. eine Ausschreibung eine kürzere Geltungsdauer vorgesehen hat.
+- b. zum Zeitpunkt des Gesuchs die Ausschreibung der betreffenden Linie in den Ausschreibungsplanungen der bestellenden Kantone vorgesehen ist;
+- c. eine Ausschreibung eine kürzere Geltungsdauer vorgesehen hat; oder
+- d.[^17] dies der Harmonisierung der Konzessionsdauern mehrerer bestellter Angebote eines Unternehmens dient.
 
 <sup>3</sup> Bei längerer Amortisationsdauer der Betriebsmittel kann die Konzession für eine längere Dauer, jedoch höchstens für 25 Jahre erteilt oder erneuert werden.
 
-<sup>4</sup> ...[^13]
+<sup>4</sup> …[^18]
 
 ###### Art. 16 Erneuerung der Konzession (Art. 9 Abs. 1 und 2 PBG)
 
@@ -182,7 +197,7 @@ Die Konzession kann erneuert werden, wenn die Voraussetzungen für die Erteilung
 
 ###### Art. 17 Änderung der Konzession
 
-<sup>1</sup> Das BAV kann die Konzession während ihrer Dauer ändern.[^14]
+<sup>1</sup> Das BAV kann die Konzession während ihrer Dauer ändern.[^19]
 
 <sup>2</sup> Geringfügige Abweichungen von der Konzession, insbesondere betreffend die Linienbezeichnung, bedürfen keiner Änderung der Konzession.
 
@@ -194,31 +209,31 @@ Die Konzession kann erneuert werden, wenn die Voraussetzungen für die Erteilung
 
 Die Konzession kann auf Gesuch der beteiligten Unternehmen auf eine Drittperson übertragen werden.
 
-###### Art. 19 Betriebsvertrag
+###### Art. 19[^20] Verfahren bei der Änderung oder der Übertragung der Konzession (Art. 9 Abs. 1 und 2 PBG)[^21]
+
+Die Artikel 11–14 gelten bei der Änderung und der Übertragung von Konzessionen sinngemäss.
+
+###### Art. 20[^22] Betriebsvertrag
 
 <sup>1</sup> Einzelne Rechte und Pflichten, insbesondere der Fahrbetrieb, können mit einem Betriebsvertrag auf eine Drittperson übertragen werden.
 
 <sup>2</sup> Das konzessionierte Unternehmen ist gegenüber dem Bund weiterhin für die Erfüllung der Pflichten verantwortlich.
 
-<sup>3</sup> Werden Rechte und Pflichten eines von der öffentlichen Hand durch Betriebs- oder Investitionsbeiträge mitfinanzierten Verkehrsangebotes übertragen, so stellt das konzessionierte Unternehmen sicher, dass für das übertragene Angebot die Vorschriften über die Rechnungslegung nach Artikel 35 PBG eingehalten werden.[^15]
+<sup>3</sup> Werden Rechte und Pflichten eines von der öffentlichen Hand durch Betriebs- oder Investitionsbeiträge mitfinanzierten Angebotes[^23] übertragen, so stellt das konzessionierte Unternehmen sicher, dass für das übertragene Angebot die Vorschriften über die Rechnungslegung nach Artikel 35 PBG eingehalten werden.[^24]
 
 <sup>4</sup> Die Betriebsverträge sind dem BAV zur Kenntnisnahme zuzustellen.
-
-###### Art. 20 Verfahren bei der Änderung oder der Übertragung der Konzession (Art. 9 Abs. 1 und 2 PBG)[^16]
-
-Die Artikel 11–14 gelten bei der Änderung und der Übertragung von Konzessionen sinngemäss.
 
 ###### Art. 21 Aufhebung der Konzession
 
 Will die Inhaberin der Konzession ihre Tätigkeit aufgeben, so muss sie beim BAV ein Gesuch um Aufhebung der Konzession stellen. Sie darf vor der Aufhebung der Konzession den Betrieb nicht einstellen.
 
-###### Art. 22[^17]
+###### Art. 22[^25]
 
-###### Art. 23 Amtliche Bezeichnung
+###### Art. 23[^26] Amtliche Bezeichnungen
 
-Das BAV legt nach Rücksprache mit dem Unternehmen dessen amtliche Bezeichnung und Initialen fest. Diese sind für Fahrplan- und Tarifpublikationen verbindlich.
+Das BAV legt nach Rücksprache mit dem Unternehmen dessen amtliche Bezeichnung und Initialen sowie die Liniennummern und Linienbezeichnungen fest. Diese Festlegungen sind für Fahrplan- und Tarifpublikationen verbindlich.
 
-## 3. Abschnitt: Zulassung von Fahrzeugen für konzessionierte Verkehrsangebote
+## 3. Abschnitt: Zulassung von Fahrzeugen für konzessionierte Angebote
 
 ###### Art. 24 Fahrzeugprüfung vor der Zulassung
 
@@ -226,7 +241,7 @@ Das BAV legt nach Rücksprache mit dem Unternehmen dessen amtliche Bezeichnung u
 
 <sup>2</sup> Für Strassenfahrzeuge kann das BAV die Prüfung im Einzelfall den kantonalen Zulassungsbehörden oder den von diesen autorisierten Betrieben und Organisationen übertragen, wenn sie für die vorschriftsgemässe Durchführung Gewähr bieten. Sie erstatten dem BAV Bericht über die vorgenommenen Prüfungen.
 
-###### Art. 25[^18] Zulassung der Fahrzeuge
+###### Art. 25[^27] Zulassung der Fahrzeuge
 
 <sup>1</sup> Das BAV erteilt die Zulassung zum konzessionierten Betrieb, wenn die Zulassungsprüfung ergeben hat, dass das Strassenfahrzeug oder das Schiff den massgebenden Vorschriften entspricht.
 
@@ -254,9 +269,9 @@ Die zuständige Behörde kann Änderungen oder Ergänzungen an zugelassenen Stra
 
 ## 4. Abschnitt: Kantonale Bewilligungen
 
-###### Art. 30[^19]
+###### Art. 30[^28]
 
-###### Art. 30a[^20] Befreiung von den Grundpflichten (Art. 7 Abs. 3 PBG)
+###### Art. 30a[^29] Befreiung von den Grundpflichten (Art. 7 Abs. 3 PBG)
 
 Für die Personenbeförderung von geringer Bedeutung nach Artikel 7 PBG ist das Unternehmen von den Grundpflichten nach den Artikeln 12–16 PBG befreit.
 
@@ -329,7 +344,7 @@ Bewilligungen werden ausschliesslich für Linien und nicht für Gebiete erteilt.
 
 ###### Art. 41 Fahrtenblatt im Strassenverkehr
 
-<sup>1</sup> Im Strassenverkehr ist bei grenzüberschreitenden Rundfahrten und Pendelfahrten mit Unterbringung nach Artikel 39 Buchstaben f und g ein Fahrtenblatt mit der zugehörigen Übersetzungssammlung mitzuführen. Es muss jeweils vor Antritt der Fahrt ausgefüllt werden.
+<sup>1</sup> Im Strassenverkehr ist bei grenzüberschreitenden Pendelfahrten mit Unterbringung und Rundfahrten nach Artikel 39 Buchstaben f und g ein Fahrtenblatt mit der zugehörigen Übersetzungssammlung mitzuführen. Es muss jeweils vor Antritt der Fahrt ausgefüllt werden.[^30]
 
 <sup>2</sup>
 
@@ -350,7 +365,7 @@ Das Fahrtenblatt muss mindestens folgende Angaben enthalten:
 
 <sup>3</sup> Vorbehalten bleiben abweichende Bestimmungen in internationalen Abkommen.
 
-<sup>4</sup> Die Kantone sorgen für geeignete Haltestellen und stellen deren Anbindung an den öffentlichen Verkehr sicher.
+<sup>4</sup> Die Kantone sorgen für geeignete Haltestellen und deren Anbindung an den öffentlichen Verkehr.[^31]
 
 <sup>5</sup> Das BAV kann in Absprache mit den betroffenen Behörden festlegen, welche Grenzübergänge verwendet werden.
 
@@ -365,12 +380,12 @@ Schweizerische und ausländische Verkehrsunternehmen müssen die Verkehrsleistun
 Die Bewilligung darf nur erteilt werden, wenn:
 
 - a. die Unternehmen für die Einhaltung der gesetzlichen Bestimmungen Gewähr bieten;
-- b.[^21] ...
-- c.[^22] die Funktionsfähigkeit eines vergleichbaren Verkehrsangebotes im Rahmen eines oder mehrerer öffentlichen Dienstleistungsaufträge mit gemeinwirtschaftlichen Verpflichtungen auf den betreffenden direkten Teilstrecken nicht ernsthaft beeinträchtigt wird;
-- d.[^23] ...
+- b.[^32] …
+- c.[^33] die Funktionsfähigkeit eines vergleichbaren Angebotes im Rahmen eines oder mehrerer öffentlichen Dienstleistungsaufträge mit gemeinwirtschaftlichen Verpflichtungen auf den betreffenden direkten Teilstrecken nicht ernsthaft beeinträchtigt wird;
+- d.[^34] …
 - e. die Fahrten mit Fahrzeugen durchgeführt werden, die dem Transportunternehmen unmittelbar zur Verfügung stehen;
 - f. im Verkehr eine Kooperation zwischen schweizerischen und ausländischen Unternehmen besteht; vorbehalten bleiben abweichende Bestimmungen in internationalen Abkommen;
-- g. sämtliche beteiligten Unternehmen über eine Mindestversicherung nach Artikel 3 der Verkehrsversicherungsverordnung vom 20. November 1959[^24] verfügen, die in sämtlichen betroffenen Staaten gilt;
+- g. sämtliche beteiligten Unternehmen über eine Mindestversicherung nach Artikel 3 der Verkehrsversicherungsverordnung vom 20. November 1959[^35] verfügen, die in sämtlichen betroffenen Staaten gilt;
 - h. sämtliche beteiligten Unternehmen im Register der mehrwertsteuerpflichtigen Personen eingetragen sind;
 - i. der Verkehrsdienst im Einklang mit den Bestimmungen über die Lenk- und Ruhezeiten der Fahrerinnen und Fahrer betrieben werden kann.
 
@@ -394,7 +409,7 @@ Artikel 44 gilt für die Erneuerung und die Änderung von Bewilligungen sinngem�
 
 <sup>4</sup> Das Unternehmen hat die Einstellung des Verkehrsdienstes den Kundinnen und Kunden sowie der Öffentlichkeit bekannt zu machen.
 
-###### Art. 47[^25] Entzug der Bewilligung (Art. 9 Abs. 3 Bst. b PBG)
+###### Art. 47[^36] Entzug der Bewilligung (Art. 9 Abs. 3 Bst. b PBG)
 
 Das UVEK entzieht die Bewilligung, wenn ihre Voraussetzungen weggefallen sind.
 
@@ -452,9 +467,9 @@ Die Liste muss mindestens folgende Angaben enthalten:
 
 <sup>2</sup> Sie müssen die Streckenführung am Fahrzeug gut sichtbar anschreiben.
 
-###### Art. 52a[^26] Rechte von Menschen mit Behinderungen oder eingeschränkter Mobilität im bewilligten grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
+###### Art. 52a[^37] Rechte von Menschen mit Behinderungen oder eingeschränkter Mobilität im bewilligten grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
 
-Die Rechte von Menschen mit Behinderungen oder eingeschränkter Mobilität im bewilligten grenzüberschreitenden Linienbusverkehr richten sich nach den Artikeln 9–17 der Verordnung (EU) Nr. 181/2011[^27].
+Die Rechte von Menschen mit Behinderungen oder eingeschränkter Mobilität im bewilligten grenzüberschreitenden Linienbusverkehr richten sich nach den Artikeln 9–17 der Verordnung (EU) Nr. 181/2011[^38].
 
 ###### Art. 53 Fahrzeuge
 
@@ -464,9 +479,9 @@ Die Rechte von Menschen mit Behinderungen oder eingeschränkter Mobilität im be
 
 ###### Art. 54 Schiffe
 
-Die Bestimmungen über die Zulassung von Fahrzeugen für konzessionierte Verkehrsangebote nach den Artikeln 24–29 gelten für die Verkehrsangebote mit Schiffen im grenzüberschreitenden Verkehr sinngemäss.
+Die Bestimmungen über die Zulassung von Fahrzeugen für konzessionierte Angebote nach den Artikeln 24–29 gelten für die Angebote mit Schiffen im grenzüberschreitenden Verkehr sinngemäss.
 
-###### Art. 55[^28] Zuständigkeit
+###### Art. 55[^39] Zuständigkeit
 
 <sup>1</sup> Für die Erteilung, den Widerruf und den Entzug von Bewilligungen ist das UVEK zuständig.
 
@@ -476,7 +491,7 @@ Die Bestimmungen über die Zulassung von Fahrzeugen für konzessionierte Verkehr
 
 ## 1. Abschnitt: Personentransport im konzessionierten Verkehr und <br>im bewilligten grenzüberschreitenden Verkehr
 
-###### Art. 55a[^29] Tarifpflicht (Art. 15 PBG)
+###### Art. 55a[^40] Tarifpflicht (Art. 15 PBG)
 
 <sup>1</sup> Für die Bestimmung der Tarifhöhe sind insbesondere die Reisedistanz, der Komfort der Fahrzeuge sowie die Attraktivität des Angebotes und der Anschlussverbindungen massgebend.
 
@@ -484,7 +499,7 @@ Die Bestimmungen über die Zulassung von Fahrzeugen für konzessionierte Verkehr
 
 <sup>3</sup> Bei streckenbezogenen Fahrausweisen, die an einen oder mehrere Kurse gebunden sind, muss die Bindung durch einen angemessenen Aufpreis aufgehoben werden können.
 
-###### Art. 55b[^30] Informationspflicht (Art. 15a PBG)
+###### Art. 55b[^41] Informationspflicht (Art. 15a PBG)
 
 <sup>1</sup>
 
@@ -511,13 +526,15 @@ Im konzessionierten Verkehr müssen die Unternehmen während der Fahrt folgende 
 - d. wichtigste Anschlussverbindungen;
 - e. Sicherheitshinweise.
 
-###### Art. 55c[^31] Beschwerden (Art. 18 Abs. 1 Bst. c PBG)
+<sup>3</sup> Die Unternehmen müssen gemeinsam einen Branchenstandard zur Informationspflicht erarbeiten und diesen dem BAV zur Genehmigung unterbreiten.[^42]
+
+###### Art. 55c[^43] Beschwerden (Art. 18 Abs. 1 Bst. c PBG)
 
 <sup>1</sup> Die Unternehmen richten ein Verfahren zur Beschwerdebearbeitung im Zusammenhang mit ihren Pflichten und den Rechten der Reisenden ein. Sie geben den Reisenden bekannt, wie diese eine Beschwerde einreichen können.
 
 <sup>2</sup> Reisende können ihre Beschwerden bei jedem an der Reise beteiligten Unternehmen einreichen. Das von der Beschwerde betroffene Unternehmen gibt innerhalb eines Monats ab Einreichung der Beschwerde eine begründete Antwort. In begründeten Ausnahmefällen teilt es den Reisenden mit, wann sie innerhalb von höchstens drei Monaten ab Einreichung der Beschwerde mit einer Antwort rechnen können.
 
-###### Art. 55d[^32] Bericht über die Servicequalität (Art. 18 Abs. 1 Bst. c PBG)
+###### Art. 55d[^44] Bericht über die Servicequalität (Art. 18 Abs. 1 Bst. c PBG)
 
 Die Unternehmen veröffentlichen jährlich zusammen mit ihrem Geschäftsbericht einen Bericht über die Servicequalität im grenzüberschreitenden Personenverkehr auf der Schiene. Darin berichten sie insbesondere über:
 
@@ -528,20 +545,25 @@ Die Unternehmen veröffentlichen jährlich zusammen mit ihrem Geschäftsbericht 
 - e. die Kundenzufriedenheit;
 - f. die Beschwerdebearbeitung, Fahrpreiserstattungen und Fahrpreisentschädigungen.
 
-###### Art. 56[^33] Direkter Verkehr im konzessionierten Verkehr (Art. 16 PBG)
+###### Art. 56[^45] Direkter Verkehr im konzessionierten Verkehr (Art. 16 PBG)
 
 <sup>1</sup> Ein direkter Verkehr kann sich auch nur über Teile der Schweiz oder über einzelne Agglomerationen und Regionen inner- und ausserhalb von Organisationen nach Artikel 17 PBG erstrecken.
 
 <sup>2</sup> Im gestützt auf Artikel 28 Absatz 1 PBG bestellten regionalen Personenverkehr sowie im Fernverkehr müssen die Unternehmen direkten Verkehr anbieten.
 
-<sup>3</sup>
-
-Im übrigen konzessionierten Verkehr müssen die Unternehmen direkten Verkehr anbieten, wenn:
-
-- a. die technischen Bedingungen es erlauben;
-- b. der Nutzen für die Reisenden gegenüber dem wirtschaftlichen Aufwand der Unternehmen überwiegt.
+<sup>3</sup> Im übrigen konzessionierten Verkehr müssen die Unternehmen direkten Verkehr anbieten, wenn der Nutzen für die Reisenden gegenüber dem wirtschaftlichen Aufwand der Unternehmen überwiegt.[^46]
 
 <sup>4</sup> In der Konzession wird festgelegt, für welche Linien des Fernverkehrs, des Regionalverkehrs und des Ortsverkehrs kein direkter Verkehr angeboten werden muss.
+
+###### Art. 56a[^47] Gemeinsame Vertriebsinfrastruktur (Art. 17a PBG)
+
+<sup>1</sup> Die Unternehmen nach Artikel 17*a* Absatz 1 PBG betreiben gemeinsam die für die Erbringung von Reservations-, Verkaufs-, Abrechnungs- und Einnahmeverteilungsleistungen sowie für Kontrollfunktionen erforderlichen Systeme (Vertriebsinfrastruktur) und entwickeln diese bedürfnisgerecht weiter.
+
+<sup>2</sup> Unternehmen, die den direkten Verkehr nach Artikel 16 PBG anbieten, müssen sich der Vertriebsinfrastruktur anschliessen. Weiteren Unternehmen ist der Anschluss zu diskriminierungsfreien Bedingungen zu gewähren.
+
+<sup>3</sup> Die Vertriebsinfrastruktur umfasst mindestens das Fahrausweissortiment des direkten Verkehrs nach Artikel 16 Absatz 1 PBG.
+
+<sup>4</sup> Zu den für den Vertrieb erforderlichen Sach- und Personendaten gehören insbesondere Fahrausweissortimente, Tarife, Kundendaten, beanspruchte Leistungen der Kundinnen und Kunden sowie Kontrolldaten.
 
 ###### Art. 57 Fahrausweis (Art. 19 und 20 PBG)
 
@@ -567,23 +589,46 @@ Im grenzüberschreitenden Linienbusverkehr mit eidgenössischer Bewilligung muss
 
 <sup>2</sup> Vorbehalten bleiben abweichende Bestimmungen in internationalen Abkommen.
 
-###### Art. 58a[^34] Informationssysteme über Reisende ohne gültigen Fahrausweis: Datenbearbeitung, Zugang und Datensicherheit (Art. 20a PBG)
+###### Art. 58a[^48] Informationssysteme über Reisende ohne gültigen Fahrausweis: Datenbearbeitung, Zugang und Datensicherheit (Art. 20, 20a PBG)
 
-<sup>1</sup> In Informationssystemen über Reisende ohne gültigen Fahrausweis können zur Identifizierung dieser Reisenden deren Name, Vorname, Geburtsdatum, Heimat- oder Geburtsort, Adresse sowie die zur Identifizierung notwendigen Daten aus den vorgelegten Dokumenten bearbeitet werden.
+<sup>1</sup>
 
-<sup>2</sup> Die Daten dürfen nur von den Personen eingesehen und bearbeitet werden, die sie für die Erhebung eines Zuschlags oder zur Identifizierung von Reisenden benötigen.
+Unternehmen dürfen soweit erforderlich in Informationssystemen folgende Personendaten über Reisende ohne gültigen Fahrausweis zur Sicherung des Zuschlags nach Artikel 20 PBG, zum Inkasso und zur Missbrauchsbekämpfung bearbeiten:
 
-<sup>3</sup> Wer über Mutationen informiert wird, muss seine Daten unverzüglich berichtigen.
+- a. Name;
+- b. Vorname;
+- c. Geburtsdatum;
+- d. Heimat- oder Geburtsort;
+- e. Sprache und Nationalität;
+- f. Ausweisart und Ausweisnummer;
+- g. Telefonnummer;
+- h. die Daten nach den Buchstaben a–g aus Fotografien der von den Reisenden vorgelegten Dokumente;
+- i. Wohnadresse;
+- j. E-Mail-Adresse;
+- k. Daten über die Bonität von Reisenden, welche die Zuschlagsforderung nicht binnen 30 Tagen beglichen haben, wie Mahnstufe, Stand der Betreibung, Vorhandensein von Verlustscheinen;
+- l. Zahlungsmittel;
+- m. Fahrausweis-Kontrollprotokolle mit Ort und Zeitpunkt der Kontrolle;
+- n. Dokumente, die zum Nachweis einer Straftat dienen.
 
-<sup>4</sup> Werden Daten im Abrufverfahren zugänglich gemacht, so müssen der Betreiber des Informationssystems und das abrufende Unternehmen sicherstellen, dass nur Personen Daten abrufen können, die diese für die Erhebung des Zuschlags oder zur Identifizierung von Reisenden benötigen.
+<sup>2</sup> Zur Missbrauchsbekämpfung dürfen Daten über den Reiseweg längstens 30 Tage bearbeitet werden, soweit dies erforderlich ist, um eine unzulässige Mehrfachnutzung entdecken zu können.
 
-###### Art. 58b[^35] Informationssysteme über Reisende ohne gültigen Fahrausweis: Auskunft und Berichtigung (Art. 20a PBG)
+<sup>3</sup> Sind Reisende minderjährig oder nicht handlungsfähig, dürfen die Daten nach Absatz 1 der gesetzlichen Vertreterin oder des gesetzlichen Vertreters bearbeitet werden.
 
-<sup>1</sup> Verlangt eine Person Auskunft über ihre Daten in einem Informationssystem über Reisende ohne gültigen Fahrausweis, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^36] ein Gesuch beim Betreiber des Informationssystems einreichen. Die Geltendmachung des Berichtigungsrechts durch die betroffene Person richtet sich nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^37].[^38]
+<sup>4</sup> Zu den Daten nach Artikel 20*a* Absatz 2 Buchstabe e PBG gehören auch rechtskräftige Urteile über strafrechtliche Verfolgungen oder Sanktionen betreffend das Reisen ohne gültigen Fahrausweis, soweit diese für die Durchsetzung von Ansprüchen erforderlich sind.
+
+<sup>5</sup> Die Daten nach Absatz 1 dürfen nur von Personen eingesehen und bearbeitet werden, die sie für die Erhebung eines Zuschlags oder zur Identifizierung von Reisenden benötigen.
+
+<sup>6</sup> Wer über Mutationen von Daten informiert wird, muss diese unverzüglich berichtigen.
+
+<sup>7</sup> Werden Daten im Abrufverfahren zugänglich gemacht, so müssen der Betreiber des Informationssystems und das abrufende Unternehmen sicherstellen, dass nur Personen Daten abrufen können, die diese für die Erhebung des Zuschlags oder zur Identifizierung von Reisenden benötigen.
+
+###### Art. 58b[^49] Informationssysteme über Reisende ohne gültigen Fahrausweis: Auskunft und Berichtigung (Art. 20a PBG)
+
+<sup>1</sup> Verlangt eine Person Auskunft über ihre Daten in einem Informationssystem über Reisende ohne gültigen Fahrausweis, so muss sie in der Form nach Artikel 16 der Datenschutzverordnung vom 31. August 2022[^50] ein Gesuch beim Betreiber des Informationssystems einreichen. Die Geltendmachung des Berichtigungsrechts durch die betroffene Person richtet sich nach Artikel 41 des Datenschutzgesetzes vom 25. September 2020[^51].[^52]
 
 <sup>2</sup> Der Betreiber des Informationssystems muss mindestens monatlich prüfen, welche Daten nach Artikel 20*a* Absatz 4 Buchstabe b PBG zu löschen sind.
 
-###### Art. 59 Ausschluss vom Transport im Allgemeinen (Art. 12 Abs. 2 PBG)[^39]
+###### Art. 59 Ausschluss vom Transport im Allgemeinen (Art. 12 Abs. 2 PBG)[^53]
 
 <sup>1</sup>
 
@@ -610,7 +655,7 @@ Eine Gefährdung Dritter kann namentlich darin bestehen, dass die betreffende Pe
 - c. Weisungs- und Verbotstafeln, die der Sicherheit dienen, missachtet hat;
 - d. sich den Sicherheitsanordnungen des Aufsichts- und des Rettungsdienstes widersetzt hat.
 
-###### Art. 61[^40] Fahrpreisentschädigung (Art. 8 Abs. 2 und Art. 21b PBG)
+###### Art. 61[^54] Fahrpreisentschädigung (Art. 8 Abs. 2 und Art. 21b PBG)
 
 <sup>1</sup> Die Entschädigung im konzessionierten Verkehr und im bewilligten grenzüberschreitenden Eisenbahnverkehr beträgt mindestens 25 Prozent des bezahlten Fahrpreises, wenn die Verspätung mehr als 60 Minuten beträgt, und mindestens 50 Prozent des bezahlten Fahrpreises, wenn die Verspätung mehr als 120 Minuten beträgt.
 
@@ -629,7 +674,7 @@ Keinen Anspruch auf Entschädigung haben Reisende, die:
 
 <sup>6</sup> Für Verspätungen im konzessionierten Seilbahn- oder Schifffahrtsverkehr kann keine Entschädigung verlangt werden.
 
-###### Art. 61a[^41] Unterstützung der Reisenden (Art. 8 Abs. 2 und Art. 21c PBG)
+###### Art. 61a[^55] Unterstützung der Reisenden (Art. 8 Abs. 2 und Art. 21c PBG)
 
 <sup>1</sup> Bei verspäteter Abfahrt oder Ankunft im konzessionierten Verkehr und im bewilligten grenzüberschreitenden Eisenbahnverkehr muss das Unternehmen die Reisenden umgehend über die Situation und die geschätzte Abfahrts- oder Ankunftszeit informieren.
 
@@ -642,7 +687,7 @@ Bei einer Verspätung von mehr als 60 Minuten ist den Reisenden Folgendes kosten
 
 <sup>3</sup> Ist der Zug auf der Strecke blockiert oder besteht aus anderen Gründen keine Möglichkeit zur Fortsetzung der Reise, so organisiert das Unternehmen so rasch wie möglich eine Beförderung der Reisenden zu einem alternativen Abfahrtsort oder zum Zielort des Kurses.
 
-###### Art. 61b[^42] Anspruch auf Weiterfahrt und Fahrpreiserstattung im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
+###### Art. 61b[^56] Anspruch auf Weiterfahrt und Fahrpreiserstattung im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
 
 <sup>1</sup>
 
@@ -659,18 +704,18 @@ Muss ein Unternehmen im grenzüberschreitenden Linienbusverkehr vernünftigerwei
 
 <sup>5</sup> Das Unternehmen muss den Fahrpreis binnen 14 Tagen erstatten, nachdem der Anspruch auf Erstattung geltend gemacht worden ist. Es muss den vollen Fahrpreis für die gesamte Fahrt erstatten, falls diese nach den ursprünglichen Reiseplänen der Reisenden zwecklos geworden ist. Die Kosten für Abonnemente werden anteilsmässig erstattet. Die Erstattung erfolgt in Geld, es sei denn, die Reisenden sind mit einer anderen Erstattungsform einverstanden.
 
-###### Art. 61c[^43] Hilfeleistung bei Unfällen im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
+###### Art. 61c[^57] Hilfeleistung bei Unfällen im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
 
 Im grenzüberschreitenden Linienbusverkehr muss das Unternehmen bei Unfällen im Hinblick auf die unmittelbaren praktischen Bedürfnisse der Reisenden nach dem Unfall angemessene und verhältnismässige Hilfe leisten. Diese Hilfe umfasst bei Bedarf die Unterbringung, Verpflegung, Kleidung, Beförderung und Bereitstellung erster Hilfe. Das Unternehmen kann die Gesamtkosten der Unterbringung pro reisende Person auf 100 Franken pro Nacht und die Dauer auf höchstens zwei Nächte beschränken.
 
-###### Art. 61d[^44] Hilfeleistung bei Annullierung der Fahrt oder Verzögerung der Abfahrt im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
+###### Art. 61d[^58] Hilfeleistung bei Annullierung der Fahrt oder Verzögerung der Abfahrt im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2 PBG)
 
 Im grenzüberschreitenden Linienbusverkehr muss das Unternehmen bei Fahrten mit einer planmässigen Dauer von über drei Stunden den Reisenden bei einer Annullierung der Fahrt sowie bei einer Verzögerung der Abfahrt um mehr als 90 Minuten kostenlos Folgendes anbieten:
 
 - a. Verpflegung in angemessenem Verhältnis zur Wartezeit, sofern sie im Bus oder in der Station verfügbar oder in zumutbarer Weise zu beschaffen ist;
 - b. ein Hotelzimmer oder eine andere Unterbringungsmöglichkeit sowie Hilfe bei der Organisation der Beförderung zwischen der Station und dem Ort der Unterbringung, sofern ein Aufenthalt von einer oder mehreren Nächten notwendig ist. Das Unternehmen kann die Gesamtkosten der Unterbringung pro reisende Person auf 100 Franken pro Nacht und die Dauer auf höchstens zwei Nächte beschränken.
 
-###### Art. 61e[^45] Vorschuss im Todesfall (Art. 44a PBG)
+###### Art. 61e[^59] Vorschuss im Todesfall (Art. 44a PBG)
 
 Der Vorschuss im Todesfall beträgt mindestens 40 000 Franken je reisende Person.
 
@@ -678,13 +723,17 @@ Der Vorschuss im Todesfall beträgt mindestens 40 000 Franken je reisende Person
 
 Die Tarife regeln, welche Gegenstände als Handgepäck mitgenommen werden dürfen.
 
+###### Art. 62a[^60] Mitnahme von Fahrrädern im internationalen Eisenbahnverkehr (Art. 23a PBG)
+
+Die Bestimmungen über die Mitnahme von Fahrrädern im grenzüberschreitenden Eisenbahn-Personenfernverkehr richten sich nach Artikel 6 der Verordnung (EU) 2021/782[^61].
+
 ###### Art. 63 Von der Mitnahme ausgeschlossenes Handgepäck (Art. 23 Abs. 1 PBG)
 
 <sup>1</sup>
 
 Als Handgepäck dürfen nicht mitgenommen werden:
 
-- a.[^46] Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der Verordnung vom 29. November 2002[^47] über die Beförderung gefährlicher Güter auf der Strasse (SDR);
+- a.[^62] Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der Verordnung vom 29. November 2002[^63] über die Beförderung gefährlicher Güter auf der Strasse (SDR);
 - b. Sachen, die den Tarifbestimmungen über Masse, Umfang und Verpackung nicht entsprechen;
 - c. lebende Tiere; vorbehalten bleibt Absatz 3;
 - d. Sachen, die den Mitreisenden lästig fallen oder einen Schaden verursachen können.
@@ -701,7 +750,7 @@ Als Handgepäck dürfen nicht mitgenommen werden:
 
 Als Reisegepäck dürfen nicht gesendet werden:
 
-- a.[^48] Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der SDR[^49];
+- a.[^64] Stoffe und Gegenstände, deren Transport verboten ist, insbesondere nach der SDR[^65];
 - b. Sachen, die den Tarifbestimmungen über Masse, Umfang und Verpackung nicht entsprechen;
 - c. lebende Tiere.
 
@@ -713,7 +762,7 @@ Als Reisegepäck dürfen nicht gesendet werden:
 
 <sup>2</sup> Das Unternehmen kann den Transport von Reisegepäck mit bestimmten Kursen ausschliessen.
 
-###### Art. 66 Transport von Gepäck im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2)[^50]
+###### Art. 66 Transport von Gepäck im grenzüberschreitenden Linienbusverkehr (Art. 8 Abs. 2)[^66]
 
 <sup>1</sup> Im grenzüberschreitenden Linienbusverkehr mit eidgenössischer Bewilligung darf nur Hand- und Reisegepäck von Reisenden transportiert werden, die an der gleichen Fahrt teilnehmen.
 
@@ -730,7 +779,7 @@ Als Reisegepäck dürfen nicht gesendet werden:
 Im grenzüberschreitenden Linienbusverkehr haben Reisende Anspruch auf Entschädigung, wenn ihr Gepäck bei Unfällen verloren geht oder beschädigt wird. Das Unternehmen schuldet ausschliesslich Ersatz für:
 
 - a. den nachgewiesenen Sachschaden, jedoch höchstens 2000 Franken je Gepäckstück; und
-- b. den Transportpreis, Zölle und sonstige Beträge, die die reisende Person für das verlorene Reisegepäck bezahlt hat.[^51]
+- b. den Transportpreis, Zölle und sonstige Beträge, die die reisende Person für das verlorene Reisegepäck bezahlt hat.[^67]
 
 ###### Art. 67 Lieferfrist im konzessionierten Verkehr (Art. 26 Abs. 3 PBG)
 
@@ -858,9 +907,9 @@ Die Unternehmen lassen Kontrollen zur Feststellung der ordnungsgemässen Durchf�
 
 <sup>4</sup> Muss der Betrieb wegen unvorhergesehener Ereignisse, insbesondere wegen Naturereignissen oder Unfällen, unterbrochen werden, so muss das Unternehmen dies unverzüglich dem BAV sowie den betroffenen Kundinnen und Kunden mitteilen.
 
-<sup>5</sup> Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 2000[^52].
+<sup>5</sup> Im Übrigen gilt die Unfalluntersuchungsverordnung vom 28. Juni 2000[^68].
 
-###### Art. 78a[^53] Berichterstattung über die Durchsetzung der Fahrgastrechte im grenzüberschreitenden Linienbusverkehr (Art. 52 PBG)
+###### Art. 78a[^69] Berichterstattung über die Durchsetzung der Fahrgastrechte im grenzüberschreitenden Linienbusverkehr (Art. 52 PBG)
 
 Das BAV veröffentlicht alle zwei Jahre einen Bericht über die Durchsetzung der Artikel 52*a*, 55*b*, 61*b–*61*d* und 66 in den vorangegangenen zwei Kalenderjahren. Der Bericht enthält insbesondere Statistiken über Beschwerden und verhängte Sanktionen.
 
@@ -875,9 +924,36 @@ Zum Zweck der Verkehrsplanung kann das BAV von den Unternehmen folgende Daten zu
 - c. Abfahrts- und Zielorte der Reisenden;
 - d. Anzahl Fahrten;
 - e. Art der Fahrzeuge;
-- f. räumliche Verteilung der Abonnemente.
+- f.[^70] räumliche Verteilung der Fahrausweise.
 
 <sup>2</sup> Die Daten dürfen auch von anderen Ämtern des Bundes und von den Kantonen für eigene Studien und Statistiken verwendet werden.
+
+###### Art. 79a[^71] Datenbearbeitung durch Unternehmen (Art. 54 PBG)
+
+<sup>1</sup>
+
+Unternehmen dürfen neben den Daten nach Artikel 54 Absatz 2 PBG folgende Personendaten von Reisenden mit einem persönlichen Fahrausweis zur Sicherung der Einnahme des Fahrpreises nach Artikel 54 PBG bearbeiten:
+
+- a. Name;
+- b. Vornamen;
+- c. Geburtsdatum;
+- d. Foto;
+- e. aus der Wohnsitzbestätigung oder dem Zivilstandsdokument: Wohnadresse;
+- f. Kinds- oder Pflegekindsverhältnis;
+- g. Telefonnummer, sofern diese den Unternehmen von den Reisenden freiwillig bekanntgegeben wurde;
+- h. E-Mail-Adresse, sofern diese den Unternehmen von den Reisenden freiwillig bekanntgegeben wurde;
+- i. Daten über die Bonität, sofern eine Einwilligung der Reisenden vorliegt;
+- j. Zahlungsmittel.
+
+<sup>2</sup> Sind Reisende minderjährig oder nicht handlungsfähig, dürfen die Daten nach Absatz 1 der gesetzlichen Vertreterin oder des gesetzlichen Vertreters bearbeitet werden.
+
+<sup>3</sup>
+
+Die Unternehmen müssen die Bearbeitung von Personendaten protokollieren:
+
+- a. im Bereich, in dem ihnen Verfügungsbefugnisse zukommen;
+- b. im Zusammenhang mit der Zuschlagserhebung nach den Artikeln 20 und 20*a* PBG;
+- c. im Anwendungsbereich der Richtlinie (EU) 2016/680[^72].
 
 ###### Art. 80 Verzeichnisse
 
@@ -914,12 +990,12 @@ Es kann insbesondere:
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 25. November 1998[^54] über die Personenbeförderungskonzession;
-- 2. Verordnung vom 5. November 1986[^55] über den Transport im öffentlichen Verkehr.
+- 1. Verordnung vom 25. November 1998[^73] über die Personenbeförderungskonzession;
+- 2. Verordnung vom 5. November 1986[^74] über den Transport im öffentlichen Verkehr.
 
 ###### Art. 83 Änderung bisherigen Rechts
 
-...[^56]
+…[^75]
 
 ###### Art. 84 Übergangsbestimmungen
 
@@ -978,7 +1054,7 @@ Konzessionsgesuche für Schiffe müssen zusätzlich zu Ziffer I Angaben über di
 
 Konzessionsgesuche für Eisenbahnen müssen zusätzlich zu Ziffer I enthalten:
 
-- a. den Nachweis des Rechts zur Benützung der Eisenbahninfrastruktur nach den Artikeln 8*c* und 8*d* des Eisenbahngesetzes vom 20. Dezember 1957[^57] oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 1998[^58];
+- a. den Nachweis des Rechts zur Benützung der Eisenbahninfrastruktur nach den Artikeln 8*c* und 8*d* des Eisenbahngesetzes vom 20. Dezember 1957[^76] oder nach Artikel 3 der Eisenbahn-Netzzugangsverordnung vom 25. November 1998[^77];
 - b. den Umsatzanteil, den das Unternehmen als Deckungsbeitrag nach Artikel 20 Absatz 2 Buchstabe b der Eisenbahn-Netzzugangsverordnung vom 25. November 1998 zu zahlen bereit ist.
 
 # VI
@@ -1006,59 +1082,78 @@ Konzessionsgesuche für Eisenbahnen müssen zusätzlich zu Ziffer I enthalten:
 
 [^1]: SR 745.1
 [^2]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3217).
-[^3]: SR 700
+[^3]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
 [^4]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
 [^5]: Die Berichtigung vom 5. April 2016 betrifft nur den französischen Text (AS 2016 1077).
-[^6]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^7]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
-[^8]: SR 745.16
-[^9]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^10]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
-[^11]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
-[^12]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
-[^13]: Aufgehoben durch Ziff. III der V vom 2. Sept. 2015, mit Wirkung seit 1. Okt. 2015 (AS 2015 3167).
+[^6]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^7]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^8]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
+[^9]: SR 945.16
+[^10]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^11]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^12]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^13]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
 [^14]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
 [^15]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
-[^16]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^17]: Aufgehoben durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1915).
-[^18]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
-[^19]: Aufgehoben durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1915).
-[^20]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
-[^21]: Aufgehoben durch Ziff. I der V vom 2. Sept. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 3217).
-[^22]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3217).
-[^23]: Aufgehoben durch Ziff. I der V vom 2. Sept. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 3217).
-[^24]: SR 741.31
-[^25]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
-[^26]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^27]: Verordnung (EU) Nr. 181/2011 des Europäischen Parlaments und des Rates vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, Fassung gemäss ABl. L 55 vom 28.2.2011, S. 1.
-[^28]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^16]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^17]: Eingefügt durch Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^18]: Aufgehoben durch Ziff. III der V vom 2. Sept. 2015, mit Wirkung seit 1. Okt. 2015 (AS 2015 3167).
+[^19]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
+[^20]: Ursprünglich: Art. 20.
+[^21]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^22]: Ursprünglich: Art. 19.
+[^23]: Ausdruck gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^24]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
+[^25]: Aufgehoben durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1915).
+[^26]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^27]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
+[^28]: Aufgehoben durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 1915).
 [^29]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
-[^30]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^31]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^32]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^33]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
-[^34]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3217).
-[^35]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3217).
-[^36]: SR 235.11
-[^37]: SR 235.1
-[^38]: Fassung gemäss Anhang 2 Ziff. II 83 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^39]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^40]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^30]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^31]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^32]: Aufgehoben durch Ziff. I der V vom 2. Sept. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 3217).
+[^33]: Fassung gemäss Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3217).
+[^34]: Aufgehoben durch Ziff. I der V vom 2. Sept. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 3217).
+[^35]: SR 741.31
+[^36]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^37]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^38]: Verordnung (EU) Nr. 181/2011 des Europäischen Parlaments und des Rates vom 16. Februar 2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, Fassung gemäss ABl. L 55 vom 28.2.2011, S. 1.
+[^39]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
+[^40]: Eingefügt durch Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
 [^41]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^42]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^42]: Eingefügt durch Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
 [^43]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
 [^44]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^45]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^46]: Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
-[^47]: SR 741.621
-[^48]: Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
-[^49]: SR 741.621
-[^50]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^51]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^52]: [AS 2000 2103, 2006 4705 Ziff. II 68, 2011 4573 Art. 2 Bst. b 4575. AS 2015 215 Art. 59 Ziff. 2]. Siehe heute: V vom 17. Dezember 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen (SR 742.161).
-[^53]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
-[^54]: [AS 1999 721, 2000 2103 Anhang Ziff. II 5, 2005 1167 Anhang Ziff. II 5, 2008 3547]
-[^55]: [AS 1986 1991, 1994 1848 2714, 1996 3035, 1999 719, 2004 2697]
-[^56]: Die Änderung kann unter AS 2009 6027 konsultiert werden.
-[^57]: SR 742.101
-[^58]: SR 742.122
+[^45]: Fassung gemäss Ziff. I der V vom 29. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1695).
+[^46]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^47]: Eingefügt durch Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^48]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015 (AS 2015 3217). Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^49]: Eingefügt durch Ziff. I der V vom 2. Sept. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 3217).
+[^50]: SR 235.11
+[^51]: SR 235.1
+[^52]: Fassung gemäss Anhang 2 Ziff. II 83 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^53]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^54]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^55]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^56]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^57]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^58]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^59]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^60]: Eingefügt durch Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^61]: Verordnung (EU) 2021/782 des Europäischen Parlaments und des Rates vom 29. April 2021 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr (Neufassung), ABl. L 172 vom 17.5.2021, S. 1.
+[^62]: Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
+[^63]: SR 741.621
+[^64]: Fassung gemäss Anhang Ziff. II 7 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
+[^65]: SR 741.621
+[^66]: Fassung gemäss Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^67]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^68]: [AS 2000 2103; 2006 4705 Ziff. II 68; 2011 4573 Art. 2 Bst. b, 4575. AS 2015 215 Art. 59 Ziff. 2]. Siehe heute: V vom 17. Dezember 2014 über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen (SR 742.161).
+[^69]: Eingefügt durch Ziff. I 8 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 1915).
+[^70]: Fassung gemäss Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^71]: Eingefügt durch Anhang 4 Ziff. II 5 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, in Kraft seit 1. Jan. 2025 (AS 2024 609).
+[^72]: Richtlinie (EU) 2016/680 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die zuständigen Behörden zum Zwecke der Verhütung, Ermittlung, Aufdeckung oder Verfolgung von Straftaten oder der Strafvollstreckung sowie zum freien Datenverkehr und zur Aufhebung des Rahmenbeschlusses 2008/977/JI des Rates, Fassung gemäss ABl. L 119 vom 4.5.2016, S. 89.
+[^73]: [AS 1999 721; 2000 2103 Anhang Ziff. II 5; 2005 1167 Anhang Ziff. II 5; 2008 3547]
+[^74]: [AS 1986 1991; 1994 1848, 2714; 1996 3035; 1999 719; 2004 2697]
+[^75]: Die Änderung kann unter AS 2009 6027 konsultiert werden.
+[^76]: SR 742.101
+[^77]: SR 742.122
