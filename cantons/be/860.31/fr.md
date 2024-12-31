@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.31"
 title: "Verordnung über die Leistungen für Menschen mit Behinderungen"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242850/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34463"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les prestations de soutien aux personnes en situation de handicap
 (OPHand)
-du 22.11.2023 (état au 01.01.2024)
+du 22.11.2023 (état au 01.01.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 4, alinéa 4, l’article 5, alinéa 4, l’article 8, alinéas 2 et 3, l’article 14,
@@ -126,14 +126,12 @@ les prestataires d’assistance occasionnels.
 860.31
 
 1.3 Définitions et notions
-Art. 3
-Besoins de soutien
+Art. 3 Besoins de soutien
 1
 Les besoins de soutien au sens de la présente ordonnance correspondent
 aux besoins particuliers de soutien liés au handicap relevés lors de l’évaluation
 individuelle des besoins.
-Art. 4
-Catégories de prestations individuelles
+Art. 4 Catégories de prestations individuelles
 1
 Les prestations de catégorie A habilitent des personnes en situation de handicap à gérer leur quotidien de manière autonome et autodéterminée.
 2
@@ -144,8 +142,7 @@ personnes en situation de handicap ne sont pas en mesure d’effectuer de maniè
 
 Les prestations de catégorie C compensent des activités simples que des
 personnes en situation de handicap ne sont pas en mesure d’effectuer de manière autonome.
-Art. 5
-Heures de prestations corrigées et pondérées
+Art. 5 Heures de prestations corrigées et pondérées
 1
 Les heures de prestations relevées lors de l’évaluation individuelle des besoins font l’objet d’une correction et d’une pondération.
 2
@@ -160,14 +157,12 @@ référence, les heures de prestations associées aux diverses qualifications.
 
 Les heures ainsi définies sont qualifiées d’heures de prestations corrigées et
 pondérées.
-Art. 6
-Prestations de préparation et de suivi
+Art. 6 Prestations de préparation et de suivi
 1
 Les prestations de préparation et de suivi comprennent des prestations qui
 sont en lien avec la fourniture des prestations individuelles aux personnes en
 situation de handicap sans constituer une tâche directe de prise en charge.
-Art. 7
-Personnes qualifiées
+Art. 7 Personnes qualifiées
 1
 Sont réputées personnes qualifiées au sens de la présente ordonnance les
 collaboratrices et les collaborateurs des homes et du SEVA formés à l’évaluation individuelle des besoins.
@@ -176,13 +171,11 @@ collaboratrices et les collaborateurs des homes et du SEVA formés à l’évalu
 
 4
 
-Art. 8
-Autres formes de logement collectif avec encadrement
+Art. 8 Autres formes de logement collectif avec encadrement
 1
 Les autres formes de logement collectif avec encadrement selon la présente
 ordonnance sont les ménages privés au sens de l’article 34, alinéa 2 de l’ordonnance du 24 novembre 2021 sur les programmes d’action sociale (OPASoc)2).
-Art. 9
-Proches
+Art. 9 Proches
 1
 Sont réputés proches au sens de l’article 5, alinéa 4 LPHand
 a
@@ -211,8 +204,7 @@ font ménage commun depuis au moins deux ans sans interruption en
 constituant une communauté de vie ou
 cohabitent avec au moins un enfant commun.
 
-Art. 10
-Prestataires d’assistance
+Art. 10 Prestataires d’assistance
 1
 Sont réputés prestataires d’assistance réguliers au sens de la présente ordonnance les prestataires d'assistance qui fournissent des prestations d’assistance de manière répétée et habituelle.
 2
@@ -221,8 +213,7 @@ Sont réputés prestataires d’assistance occasionnels au sens de la présente
 ordonnance les prestataires d'assistance qui fournissent des prestations d’assistance exceptionnellement ou sporadiquement.
 
 1.4 Exigences à remplir par le SEVA et par le SEB
-Art. 11
-Exigences à remplir par le SEVA
+Art. 11 Exigences à remplir par le SEVA
 1
 Le SEVA répond aux exigences suivantes:
 a
@@ -261,8 +252,7 @@ d'une expérience pratique dans l’application ou dans les possibilités d’ap
 d’une expérience du conseil dans le secteur social ou dans le domaine de
 la santé.
 
-Art. 12
-Exigences à remplir par le SEB
+Art. 12 Exigences à remplir par le SEB
 1
 Le SEB répond aux exigences suivantes:
 a
@@ -295,8 +285,7 @@ d'une expérience pratique dans l’application ou les possibilités d’applica
 
 2 Procédure
 2.1 Demandes d’admission et de garantie de prestations
-Art. 13
-Demande d’admission
+Art. 13 Demande d’admission
 1
 Les personnes en situation de handicap déposent la demande d’admission
 auprès de l’OIAS par voie électronique ou postale.
@@ -315,8 +304,7 @@ indications relatives au droit à une rente selon la loi fédérale du 19 juin
 1992 sur l’assurance militaire (LAM)6) ou à une allocation pour impotence
 selon la LAI, la LAA ou la LAM.
 
-Art. 14
-Demande de garantie de prestations
+Art. 14 Demande de garantie de prestations
 1
 Les personnes en situation de handicap déposent la demande de garantie de
 prestations auprès de l’OIAS au plus tard trois mois après l’admission.
@@ -349,14 +337,12 @@ RS 833.1
 860.31
 
 2.2 Contributions provisionnelles
-Art. 15
-Principe
+Art. 15 Principe
 1
 Des contributions provisionnelles peuvent être octroyées sur demande si des
 personnes en situation de handicap nécessitent un soutien immédiat durant la
 procédure de demande.
-Art. 16
-Conditions
+Art. 16 Conditions
 1
 Les personnes en situation de handicap doivent se trouver dans une situation
 d’urgence en raison d’un événement imprévu et présenter les documents suivants:
@@ -370,8 +356,7 @@ suivants pour le soutien immédiat:
 2. un centre de jour,
 3. un prestataire d’assistance régulier.
 
-Art. 17
-Décision
+Art. 17 Décision
 1
 Les contributions provisionnelles sont allouées par voie de décision sous
 forme de forfait.
@@ -381,8 +366,7 @@ Le forfait est octroyé pour une période limitée à l’entrée en force de la
 3
 
 L’OIAS verse le forfait mensuellement, directement aux fournisseurs de prestations prévus à l’article 16, alinéa 1, lettre b.
-Art. 18
-Participation à l’évaluation individuelle des besoins
+Art. 18 Participation à l’évaluation individuelle des besoins
 1
 La décision fixe le délai dans lequel la personne en situation de handicap doit
 participer à l’évaluation individuelle des besoins.
@@ -395,8 +379,7 @@ l’alinéa 1.
 
 8
 
-Art. 19
-Recours aux prestations
+Art. 19 Recours aux prestations
 1
 Les contributions provisionnelles peuvent être utilisées pour financer des
 prestations individuelles fournies dans des homes, d’autres formes de logement collectif avec encadrement, des centres de jour ou par des prestataires
@@ -407,14 +390,13 @@ Elles ne peuvent pas être utilisées pour financer des prestations individuelle
 fournies par du personnel d’assistance.
 
 2.3 Évaluation individuelle des besoins
-Art. 20
-Méthode
+Art. 20 Méthode
 1
 L’évaluation individuelle des besoins est réalisée au moyen du plan d’aide individuel (IHP; individueller Hilfeplan).
 2
 
-La personne qualifiée qui remplit le formulaire IHP y relèvent également les
-comportements dangereux pour soi-même ou pour autrui.
+La personne qualifiée qui remplit le formulaire IHP y relève également les
+comportements dangereux pour soi-même ou pour autrui. *
 3
 
 a
@@ -426,8 +408,7 @@ définit la participation individuelle visée par ces dernières sous différent
 perspectives et détermine les mesures et les prestations requises pour y
 parvenir.
 
-Art. 21
-Évaluation par les homes
+Art. 21 Évaluation par les homes
 1
 Pour les personnes en situation de handicap vivant en home, l’évaluation individuelle des besoins est réalisée par une personne qualifiée de l’institution.
 Dans des cas exceptionnels motivés, elle peut être réalisée selon les modalités
@@ -442,8 +423,7 @@ Les homes sont libres de faire réaliser les évaluations individuelles des beso
 4
 
 Les personnes qualifiées visées aux alinéas 1 et 3 doivent répondre aux exigences énoncées à l’article 11, alinéa 2.
-Art. 22
-Évaluation par le SEVA
+Art. 22 Évaluation par le SEVA
 1
 Pour les personnes en situation de handicap vivant dans une autre forme de
 logement collectif avec encadrement ou en logement privé, l’évaluation individuelle des besoins est réalisée par une personne qualifiée du SEVA.
@@ -452,8 +432,7 @@ logement collectif avec encadrement ou en logement privé, l’évaluation indiv
 
 860.31
 
-Art. 23
-Procédure
+Art. 23 Procédure
 1
 Si les personnes en situation de handicap le souhaitent, des personnes de
 confiance ainsi que des conseillères ou des conseillers peuvent participer à
@@ -468,21 +447,17 @@ Une fois le formulaire IHP finalisé, elle le transmet au SEB.
 
 2.4 Vérification spécialisée, contrôle de subsidiarité, pondération, calcul
 et recommandation du SEB
-Art. 24
-
-Vérification spécialisée des résultats de l’évaluation individuelle
-des besoins
+Art. 24 Vérification spécialisée des résultats de l’évaluation individuelle des
+besoins
 1
 Le SEB vérifie si les résultats de l’évaluation individuelle des besoins sont
 adéquats et cohérents.
-Art. 25
-Contrôle du respect du principe de subsidiarité
+Art. 25 Contrôle du respect du principe de subsidiarité
 1
 Le SEB corrige les heures de prestations vérifiées en déduisant toutes les
 prestations liées au handicap financées par des tiers des besoins validés après
 le contrôle de plausibilité.
-Art. 26
-Pondération
+Art. 26 Pondération
 1
 Le SEB pondère les heures de prestations vérifiées et corrigées en les multipliant par les taux de référence suivants:
 a
@@ -497,8 +472,7 @@ pour les prestations de catégorie A,
 pour les prestations de catégorie B,
 pour les prestations de catégorie C.
 
-Art. 27
-Calcul des besoins de soutien et recommandation
+Art. 27 Calcul des besoins de soutien et recommandation
 1
 Après avoir vérifié les résultats de l’évaluation individuelle des besoins, effectué les corrections et procédé à la pondération, le SEB calcule les besoins de
 soutien.
@@ -511,33 +485,27 @@ Il communique le résultat à l’OIAS et lui remet une recommandation concernan
 10
 
 2.5 Garantie de prestations
-Art. 28
-Principe
+Art. 28 Principe
 1
 L’OIAS statue par voie de décision sur la garantie de prestations en se fondant en principe sur la recommandation du SEB.
-Art. 29
-Degrés de besoins
+Art. 29 Degrés de besoins
 1
 L’OIAS associe les heures de prestations recommandées aux degrés de besoins selon les annexes 1 et 2.
-Art. 30
-Besoin minimal
+Art. 30 Besoin minimal
 1
 Le besoin minimal au sens de l’article 8, alinéa 2 LPHand correspond à
 quatre heures de prestations corrigées et pondérées par mois.
-Art. 31
-Volume maximal de prestations
+Art. 31 Volume maximal de prestations
 1
 La garantie de prestations est en principe limitée à 160 heures de prestations
 corrigées et pondérées par mois.
-Art. 32
-Dépassement du volume maximal de prestations
+Art. 32 Dépassement du volume maximal de prestations
 1
 Si l’évaluation individuelle des besoins aboutit à des besoins de soutien plus
 élevés, dont le SEB recommande la prise en compte, l’OIAS examine, au
 moyen d’une procédure standardisée, si un dépassement du volume maximal
 de prestations fixé à l’article 31 peut exceptionnellement être accordé.
-Art. 33
-Garantie de prestations
+Art. 33 Garantie de prestations
 1
 La garantie de prestations permettant le recours à des prestations fournies
 dans des homes, d’autres formes de logement collectif avec encadrement et
@@ -570,8 +538,7 @@ le nombre d’heures de prestations fournies par des proches et pouvant
 
 3 Recours aux prestations
 3.1 Restriction de la liberté de choix
-Art. 34
-Limitation du recours à des prestations d’assistance
+Art. 34 Limitation du recours à des prestations d’assistance
 1
 Des prestations d’assistance ne sont en principe financées que jusqu’au coût
 du recours à des prestations équivalentes auprès d’un home, d’une autre
@@ -579,22 +546,18 @@ forme de logement collectif avec encadrement ou d’un centre de jour.
 2
 
 Des exceptions sont possibles compte tenu du cas particulier et d’une couverture appropriée des besoins.
-Art. 35
-
-Limitation des prestations d’assistance qui peuvent être fournies
-par des proches et qui sont financées par l’OIAS
+Art. 35 Limitation des prestations d’assistance qui peuvent être fournies par
+des proches et qui sont financées par l’OIAS
 1
 L’OIAS finance les prestations fournies par des proches au maximum jusqu’au tiers des heures de prestations relevées lors de l’évaluation individuelle
 des besoins.
-Art. 36
-
-Limitation du recours à des prestations individuelles en cas de domiciliation récente dans le canton
+Art. 36 Limitation du recours à des prestations individuelles en cas de domiciliation récente dans le canton
 1
 Les personnes en situation de handicap nouvellement domiciliées dans le
 canton peuvent, pendant les cinq premières années suivant leur arrivée dans
-le canton, recourir uniquement aux prestations individuelles fournies par des
+le canton, recourir uniquement aux prestations individuelles fournies dans des
 homes, d’autres formes de logement collectif avec encadrement et des centres
-de jour.
+de jour. *
 2
 
 Si les besoins de soutien ne sont survenus qu’après la domiciliation dans le
@@ -602,8 +565,7 @@ canton, le recours aux services de personnel d’assistance et de prestataires
 d’assistance doit être motivé dans la demande de garantie de prestations.
 
 3.2 Changements dans le recours aux prestations
-Art. 37
-Changement soudain ou temporaire
+Art. 37 Changement soudain ou temporaire
 1
 Tout changement soudain ou temporaire dans le recours aux catégories de
 prestations individuelles définies dans la décision doit être annoncé à l’OIAS
@@ -613,8 +575,7 @@ par voie électronique ou postale.
 
 12
 
-Art. 38
-Changement majeur
+Art. 38 Changement majeur
 1
 Tout changement majeur au sens de l’article 24, alinéa 2 LPHand doit être
 annoncé à l’OIAS par voie électronique ou postale.
@@ -652,8 +613,7 @@ l’article 26 LPHand si la violation de l'une des obligations mentionnées a é
 causée par négligence et que le remboursement mettrait les personnes en situation de handicap concernées dans une situation difficile.
 
 4 Prestations d’assistance
-Art. 41
-Exigences en matière de formation
+Art. 41 Exigences en matière de formation
 1
 Les prestations de catégorie A peuvent être fournies uniquement par des personnes ayant en principe achevé une formation spécifique du degré tertiaire.
 
@@ -680,8 +640,7 @@ aussi être fournies par des personnes qui n’ont pas achevé de formation
 spécifique mais disposent de formations continues correspondantes ou
 d’une expérience professionnelle suffisante.
 
-Art. 42
-Attestations de formation
+Art. 42 Attestations de formation
 1
 Les prestataires d’assistance réguliers sont tenus de présenter à l’OIAS les
 certificats attestant du respect des exigences en matière de formation prévues
@@ -699,10 +658,7 @@ par le personnel d’assistance qu’elles emploient;
 par les prestataires d’assistance occasionnels qu’elles mandatent;
 par les proches qu'elles emploient.
 
-Art. 43
-
-Extrait du casier judiciaire et extrait spécial du casier judiciaire
-destinés aux particuliers des prestataires d’assistance
+Art. 43 Extrait du casier judiciaire et extrait spécial du casier judiciaire destinés aux particuliers des prestataires d’assistance
 1
 Les prestataires d’assistance réguliers doivent exiger des personnes employées par leurs soins qui fournissent des prestations individuelles un extrait
 du casier judiciaire destiné aux particuliers et un extrait spécial du casier judiciaire destiné aux particuliers selon les articles 54 et 55 de la loi fédérale du
@@ -726,36 +682,27 @@ Art. 44
 1
 Les prestations d’assistance sont rétribuées par heure effective de prestation
 fournie selon les tarifs suivants:
-a
-b
-c
-d
-
-CHF 64.10
+a * CHF 65.15
 pour les prestations de catégorie A,
-CHF 51.50
+b * CHF 52.95
 pour les prestations de catégorie B,
-CHF 34.30
+c * CHF 35.30
 pour les prestations de catégorie C,
+d
 CHF 25.00
 pour les prestations fournies par des proches.
 2
 Les prestations de préparation et de suivi fournies par des prestataires d’assistance sont rétribuées de manière forfaitaire comme suit:
-a
-b
-c
-
-11,9 % de CHF 64.10
-12,8 % de CHF 51.50
-15,1 % de CHF 34.30
+a * 11,9 % de CHF 65.15
+b * 12,7 % de CHF 52.95
+c * 14,9 % de CHF 35.30
 
 pour les prestations de catégorie A,
 pour les prestations de catégorie B,
 pour les prestations de catégorie C.
 
 5.1.2 Degrés de besoins
-Art. 45
-Homes et autres formes de logement collectif avec encadrement
+Art. 45 Homes et autres formes de logement collectif avec encadrement
 1
 Les prestations individuelles fournies dans des homes et d’autres formes de
 logement collectif avec encadrement sont rétribuées de manière forfaitaire, par
@@ -764,8 +711,7 @@ journée de séjour, en fonction des degrés de besoins figurant à l’annexe 1
 
 Les prestations de préparation et de suivi fournies dans des homes et
 d’autres formes de logement collectif avec encadrement sont rétribuées de manière forfaitaire, par journée de séjour, à hauteur de 45 pour cent de la contribution par degré de besoins figurant à l’annexe 1.
-Art. 46
-Centres de jour
+Art. 46 Centres de jour
 1
 Les prestations individuelles fournies dans des centres de jour sont rétribuées
 de manière forfaitaire, par journée ou demi-journée de présence, en fonction
@@ -785,15 +731,11 @@ Art. 47
 1
 Les tarifs des prestations indirectes fournies par des prestataires d’assistance
 réguliers se montent à
-a
-b
-c
-
-7,8 % de CHF 64.10
+a * 7,7 % de CHF 65.15
 pour les prestations de catégorie A,
-9,7 % de CHF 51.50
+b * 9,4 % de CHF 52.95
 pour les prestations de catégorie B,
-14,6 % de CHF 34.30
+c * 14,2 % de CHF 35.30
 pour les prestations de catégorie C.
 2
 Aucune prestation indirecte n’est payée aux prestataires d’assistance occasionnels.
@@ -802,42 +744,37 @@ Aucune prestation indirecte n’est payée aux prestataires d’assistance occas
 encadrement
 5.2.2.1 Tarifs applicables aux personnes en situation de handicap
 bénéficiant de prestations complémentaires annuelles
-Art. 48
-Places reconnues en home
+Art. 48 Places reconnues en home
 1
 Les tarifs des prestations indirectes fournies pour des places reconnues en
 home se montent à
-a
-b
-c
-d
-
-CHF 84.60
+a * CHF 85.70
 pour un tiers de journée de séjour,
-CHF 104.10
+b * CHF 106.40
 pour deux tiers de journée de séjour,
-CHF 123.60
+c * CHF 127.10
 pour une journée complète de séjour,
+d
 CHF 65.00
 pour une journée d’absence.
 2
 Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de
-33.60 francs, à utiliser conformément à son affectation et à inscrire séparément
-dans la comptabilité.
+34.90 francs, à utiliser conformément à son affectation et à inscrire séparément
+dans la comptabilité. *
 3
 
 Les tarifs des prestations indirectes fournies pour des places reconnues en
 home figurant sur la liste des établissements médico-sociaux (EMS) se
 montent à
-a
-b
-c
-d
+a*
+b*
+c*
+d*
 
-CHF 142.70
-CHF 155.45
-CHF 168.20
-CHF 129.95
+CHF 146.10
+CHF 158.70
+CHF 171.25
+CHF 133.55
 
 pour un tiers de journée de séjour,
 pour deux tiers de journée de séjour,
@@ -851,74 +788,58 @@ pour une journée d’absence.
 4
 
 Les tarifs selon l’alinéa 3 comprennent un forfait d’infrastructure de
-33.60 francs, à utiliser conformément à son affectation et à inscrire séparément
-dans la comptabilité.
-Art. 49
-Places non reconnues en home
+34.90 francs, à utiliser conformément à son affectation et à inscrire séparément
+dans la comptabilité. *
+Art. 49 Places non reconnues en home
 1
 Les tarifs des prestations indirectes fournies pour des places non reconnues
 en home se montent à
-a
-b
-c
-d
-
-CHF 77.90
+a * CHF 78.80
 pour un tiers de journée de séjour,
-CHF 95.75
+b * CHF 97.60
 pour deux tiers de journée de séjour,
-CHF 113.60
+c * CHF 116.40
 pour une journée complète de séjour,
+d
 CHF 60.00
 pour une journée d’absence.
 2
 Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de
-28.60 francs, à utiliser conformément à son affectation et à inscrire séparément
-dans la comptabilité.
+29.90 francs, à utiliser conformément à son affectation et à inscrire séparément
+dans la comptabilité. *
 3
 
 Les tarifs des prestations indirectes fournies pour des places non reconnues
 en home mais figurant sur la liste des EMS se montent à
-a
-b
-c
-d
-
-CHF 142.70
+a * CHF 146.10
 pour un tiers de journée de séjour,
-CHF 155.45
+b * CHF 158.70
 pour deux tiers de journée de séjour,
-CHF 168.20
+c * CHF 171.25
 pour une journée complète de séjour,
-CHF 129.95
+d * CHF 133.55
 pour une journée d’absence.
 4
 Les tarifs selon l’alinéa 3 comprennent un forfait d’infrastructure de
-33.60 francs, à utiliser conformément à son affectation et à inscrire séparément
-dans la comptabilité.
-Art. 50
-
-Places dans d’autres formes de logement collectif avec encadrement
+34.90 francs, à utiliser conformément à son affectation et à inscrire séparément
+dans la comptabilité. *
+Art. 50 Places dans d’autres formes de logement collectif avec encadrement
 1
 Les tarifs des prestations indirectes fournies pour des places dans d’autres
 formes de logement collectif avec encadrement se montent à
-a
-b
-c
-d
-
-CHF 66.70
+a * CHF 67.60
 pour un tiers de journée de séjour,
-CHF 78.45
+b * CHF 80.10
 pour deux tiers de journée de séjour,
-CHF 90.15
+c * CHF 92.70
 pour une journée complète de séjour,
+d
 CHF 55.00
 pour une journée d’absence.
 2
 Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de
-23.60 francs, à utiliser conformément à son affectation et à inscrire séparément
-dans la comptabilité.
+24.90 francs, à utiliser conformément à son affectation et à inscrire séparément
+dans la comptabilité. *
 
 17
 
@@ -934,42 +855,33 @@ peuvent fixer librement les tarifs des prestations indirectes fournies aux perso
 
 Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure du montant
 minimal suivant, à utiliser conformément à son affectation et à inscrire séparément dans la comptabilité:
-a
-b
-c
-d
-e
-
-CHF 33.60
+a * CHF 34.90
 pour les places reconnues en home,
-CHF 33.60
+b * CHF 34.90
 pour les places reconnues en home figurant sur la liste des
 EMS,
-CHF 28.60
+c * CHF 29.90
 pour les places non reconnues en home,
-CHF 33.60
+d * CHF 34.90
 pour les places non reconnues en home figurant sur la liste
 des EMS,
-CHF 23.60
+e * CHF 24.90
 pour les places dans d’autres formes de logement collectif
 avec encadrement.
 
 5.2.3 Tarifs des centres de jour reconnus
 Art. 52
 1
-Les tarifs des prestations indirectes fournies par des centres de jour reconnus
-se montent à 49.70 francs par journée complète de présence et à 24.85 francs
-par demi-journée de présence.
+Les tarifs des prestations indirectes fournies dans des centres de jour reconnus se montent à 50.90 francs par journée complète de présence et à
+25.45 francs par demi-journée de présence. *
 2
 
 Les tarifs selon l’alinéa 1 comprennent un forfait d’infrastructure de
-18.40 francs par journée complète de présence et de 9.20 francs par demijournée de présence, à utiliser conformément à son affectation et à inscrire séparément dans la comptabilité.
+19.15 francs par journée complète de présence et de 9.60 francs par demijournée de présence, à utiliser conformément à son affectation et à inscrire séparément dans la comptabilité. *
 
 6 Décompte des prestations individuelles
 6.1 Modalités de décompte
-Art. 53
-
-Prestataires d’assistance réguliers, homes, autres formes de logement collectif avec encadrement et centres de jour
+Art. 53 Prestataires d’assistance réguliers, homes, autres formes de logement collectif avec encadrement et centres de jour
 1
 Les prestataires d’assistance réguliers effectuent un décompte mensuel des
 prestations fournies, par heure.
@@ -985,8 +897,7 @@ Les homes et les autres formes de logement collectif avec encadrement effectuent
 
 Les centres de jour effectuent un décompte mensuel des prestations fournies,
 par journée ou demi-journée de présence.
-Art. 54
-Personnel d’assistance et prestataires d’assistance occasionnels
+Art. 54 Personnel d’assistance et prestataires d’assistance occasionnels
 1
 Les personnes en situation de handicap effectuent un décompte mensuel, par
 heure, des prestations fournies par le personnel d’assistance qu’elles emploient et par les prestataires d’assistance occasionnels qu’elles mandatent.
@@ -1045,8 +956,7 @@ prestataires d’assistance occasionnels auxquels elles recourent.
 
 7 Versement
 7.1 Prestations individuelles
-Art. 58
-Versement pour les prestations effectivement fournies
+Art. 58 Versement pour les prestations effectivement fournies
 1
 L’OIAS verse mensuellement aux personnes en situation de handicap le montant dû pour les prestations effectivement fournies par des proches, le personnel d’assistance ou des prestataires d’assistance occasionnels.
 2
@@ -1054,9 +964,8 @@ L’OIAS verse mensuellement aux personnes en situation de handicap le montant d
 Il verse mensuellement aux prestataires d’assistance réguliers, aux homes,
 aux autres formes de logement collectif avec encadrement et aux centres de
 jour le montant dû pour les prestations effectivement fournies.
-Art. 59
-
-Versement pour des prestations non fournies pour cause d’absence imprévue de personnes en situation de handicap
+Art. 59 Versement pour des prestations non fournies pour cause d’absence
+imprévue de personnes en situation de handicap
 1
 En cas d’absence imprévue de personnes en situation de handicap, l’OIAS
 paie aux homes, aux autres formes de logement collectif avec encadrement et
@@ -1073,11 +982,8 @@ d’exécuter les prestations planifiées.
 
 20
 
-Art. 60
-
-Versement pour des prestations n’ayant pas été fournies en cas
-d’empêchement de travailler du personnel d’assistance sans faute
-de sa part
+Art. 60 Versement pour des prestations n’ayant pas été fournies en cas
+d’empêchement de travailler du personnel d’assistance sans faute de sa part
 1
 Si, sans faute de sa part, une personne d’assistance est empêchée de fournir
 la prestation, l’OIAS verse aux personnes en situation de handicap, pour la durée du droit au salaire selon l’article 324a du Code des obligations (CO) 8) mais
@@ -1087,9 +993,7 @@ pendant trois mois au plus, le montant moyen payé pour les prestations fournies
 Il déduit les éventuelles prestations d’assurances versées aux personnes en
 situation de handicap pour compenser les conséquences économiques de cet
 empêchement de travailler.
-Art. 61
-
-Versement en cas de décès de personnes en situation de handicap
+Art. 61 Versement en cas de décès de personnes en situation de handicap
 1
 En cas de décès de personnes en situation de handicap, l’OIAS verse aux
 homes, aux autres formes de logement collectif avec encadrement, aux
@@ -1117,8 +1021,7 @@ RS 220
 
 860.31
 
-Art. 62
-Versement en cas de décès d'une personne d’assistance
+Art. 62 Versement en cas de décès d'une personne d’assistance
 1
 En cas de décès d’une personne d’assistance, l’OIAS verse aux personnes
 en situation de handicap, pour un mois et, si les rapports de travail ont duré au
@@ -1132,9 +1035,7 @@ L’OIAS verse pendant un mois aux personnes en situation de handicap le
 montant dû pour les prestations effectivement fournies par une personne d’assistance supplémentaire.
 
 7.2 Prestations indirectes
-Art. 63
-
-Versement pour les prestations individuelles effectivement fournies
+Art. 63 Versement pour les prestations individuelles effectivement fournies
 1
 L’OIAS paie aux prestataires d’assistance réguliers les tarifs définis à l’article 47 selon le décompte de leurs prestations individuelles effectivement fournies.
 2
@@ -1146,8 +1047,7 @@ effectivement fournies.
 3
 
 L’OIAS paie aux centres de jour les tarifs définis à l’article 52 selon le décompte de leurs prestations individuelles effectivement fournies.
-Art. 64
-Versement pour des prestations individuelles non fournies
+Art. 64 Versement pour des prestations individuelles non fournies
 1
 En cas d’absence imprévue de personnes en situation de handicap, ces dernières paient aux homes et aux autres formes de logement collectif avec encadrement les tarifs correspondant à deux tiers de journée de séjour définis aux
 articles 48 à 50 pour les prestations qui étaient planifiées.
@@ -1164,9 +1064,7 @@ La durée de versement correspond à celle définie à l’article 59, alinéa 1
 
 22
 
-Art. 65
-
-Versement en cas de décès de personnes en situation de handicap
+Art. 65 Versement en cas de décès de personnes en situation de handicap
 1
 En cas de décès de personnes en situation de handicap, l’OIAS paie aux
 prestataires d’assistance réguliers, pendant les sept jours suivant le décès, les
@@ -1174,11 +1072,10 @@ tarifs définis à l’article 47 pour les prestations qui étaient planifiées.
 2
 
 En cas de décès de personnes en situation de handicap, l'OIAS paie aux
-centres de jour pendant les sept jours suivants le décès les tarifs définis à l’article 52 pour les prestations qui étaient planifiées.
+centres de jour pendant les sept jours suivant le décès les tarifs définis à l’article 52 pour les prestations qui étaient planifiées. *
 
 7.3 Avances
-Art. 66
-Principe
+Art. 66 Principe
 1
 Les personnes en situation de handicap qui recourent aux prestations de personnel d’assistance peuvent demander une avance à l’OIAS.
 2
@@ -1193,15 +1090,13 @@ il est attesté que les fonds propres disponibles et les sources primaires de
 financement ne couvrent pas le coût des prestations individuelles;
 les contrats signés avec le personnel d’assistance sont disponibles.
 
-Art. 67
-Remboursement
+Art. 67 Remboursement
 1
 En cas de décès de la personne en situation de handicap, l’OIAS exige le
 remboursement de l’avance versée.
 
 8 Planification de l'offre de prestations
-Art. 68
-Principes
+Art. 68 Principes
 1
 La DSSI veille à la mise en place du dispositif de soutien que le canton est tenu de fournir, en vertu de la législation fédérale, aux personnes en situation de
 handicap domiciliées sur son territoire.
@@ -1233,8 +1128,7 @@ de l’offre ainsi qu’une prévision des besoins.
 
 Elle prend en considération les besoins régionaux, en particulier ceux des
 parties francophone ou bilingue du canton.
-Art. 69
-Période de planification
+Art. 69 Période de planification
 1
 La planification de l'offre de prestations est révisée périodiquement, après
 quatre ans au plus tôt et après dix ans au plus tard.
@@ -1243,12 +1137,10 @@ quatre ans au plus tôt et après dix ans au plus tard.
 Elle peut être divisée en plusieurs domaines et être révisée de manière échelonnée.
 
 9 Reconnaissance
-Art. 70
-Demande
+Art. 70 Demande
 1
 La demande d’octroi d’une reconnaissance doit être déposée par voie électronique au moyen du formulaire officiel mis à disposition par l’OIAS.
-Art. 71
-Exigences à remplir par les homes
+Art. 71 Exigences à remplir par les homes
 1
 Les homes doivent répondre aux exigences suivantes:
 a
@@ -1281,8 +1173,7 @@ https://ch-sodk.s3.amazonaws.com/media/files/06_17.04.01_Qualit%C3%A4tsrichtlini
 
 24
 
-Art. 72
-Exigences à remplir par les centres de jour et les ateliers
+Art. 72 Exigences à remplir par les centres de jour et les ateliers
 1
 Les centres de jour et les ateliers doivent répondre aux exigences suivantes:
 a
@@ -1301,8 +1192,7 @@ Direction concernant le programme des locaux et la construction sans
 obstacles.
 2
 Ces exigences doivent être remplies pour chaque site.
-Art. 73
-Date, annonce et vérification
+Art. 73 Date, annonce et vérification
 1
 Les exigences énoncées aux articles 71 et 72 doivent être remplies au moment du dépôt de la demande.
 2
@@ -1313,8 +1203,7 @@ Tout changement en la matière doit être annoncé à l’OIAS.
 
 L’OIAS vérifie périodiquement le respect des exigences.
 
-Art. 74
-Besoin attesté
+Art. 74 Besoin attesté
 1
 L’OIAS détermine si l’offre de l’institution répond à un besoin attesté du canton (nécessité pour la couverture des besoins).
 2
@@ -1335,8 +1224,7 @@ recours aux offres existantes,
 prestations utilisées attestées,
 situation géographique.
 
-Art. 75
-Documents requis
+Art. 75 Documents requis
 1
 Sont à joindre à la demande de reconnaissance l’ensemble des documents
 nécessaires à son examen, en particulier les justificatifs attestant
@@ -1362,21 +1250,18 @@ c
 d
 e
 
-Art. 76
-Octroi de la reconnaissance
+Art. 76 Octroi de la reconnaissance
 1
 La reconnaissance est octroyée par voie de décision pour une durée limitée
 s’étendant au maximum jusqu'à la prochaine période de planification.
 2
 
 En cas d’extension ou de réduction de l’offre, une nouvelle demande de reconnaissance doit être déposée.
-Art. 77
-Obligation d'annoncer
+Art. 77 Obligation d'annoncer
 1
 Le service de l’OIAS compétent pour l’octroi des autorisations d’exploiter des
 homes annonce automatiquement tout retrait ou toute extinction d’une autorisation d’exploiter au service de l’OIAS compétent pour les reconnaissances.
-Art. 78
-Retrait de la reconnaissance
+Art. 78 Retrait de la reconnaissance
 1
 L’OIAS retire la reconnaissance par voie de décision si une ou plusieurs
 conditions d’octroi ne sont plus remplies ou s’il constate, sur la base de faits,
@@ -1486,16 +1371,14 @@ prestations indirectes.
 14 Dispositions transitoires
 14.1 Transfert
 14.1.1 Personnes en situation de handicap vivant en home
-Art. 83
-Principe
+Art. 83 Principe
 1
 Les premières évaluations individuelles des besoins des personnes en situation de handicap vivant en home à l’entrée en vigueur de la LPHand sont en
 principe réalisées durant la phase de transfert définie dans le contrat de prestations du home.
 2
 
 Nul ne peut prétendre à une réalisation anticipée de la première évaluation individuelle des besoins.
-Art. 84
-Catégories de homes et phases de transfert
+Art. 84 Catégories de homes et phases de transfert
 1
 Les homes sont classés dans diverses catégories selon le nombre de places
 proposées au moment de l’entrée en vigueur de la LPHand et attribués à la
@@ -1506,19 +1389,15 @@ phase de transfert définie dans leur contrat de prestations.
 28
 
 14.1.2 Personnes en situation de handicap ne vivant pas en home
-Art. 85
-Attribution
+Art. 85 Attribution
 1
 L’OIAS répartit les personnes en situation de handicap en fonction des trimestres disponibles après réception de la demande de garantie de prestations.
 2
 
 Si des capacités se libèrent, il peut proposer une date antérieure au trimestre
 attribué pour la première évaluation des besoins.
-Art. 86
-
-Personnes en situation de handicap recourant à des prestations
-ambulatoires dans le cadre du projet pilote «Budget d’assistance
-du canton de Berne»
+Art. 86 Personnes en situation de handicap recourant à des prestations ambulatoires dans le cadre du projet pilote «Budget d’assistance du canton de
+Berne»
 1
 Les premières évaluations individuelles des besoins des personnes en situation de handicap recourant à des prestations ambulatoires dans le cadre du
 projet pilote "Budget d’assistance du canton de Berne" sont réalisées durant
@@ -1530,16 +1409,14 @@ Les personnes en situation de handicap doivent déposer la demande de garantie d
 
 Les garanties de participation aux frais octroyées dans le cadre de ce projet
 pilote sont valables jusqu’à l’entrée en force de la décision concernant la garantie de prestations, mais au maximum jusqu’au terme de la période d’introduction.
-Art. 87
-Centres de jour
+Art. 87 Centres de jour
 1
 Les premières évaluations individuelles des besoins des personnes en situation de handicap qui, au moment de l’entrée en vigueur de la LPHand, recourent aux prestations d’un centre de jour sans vivre en home sont réalisées
 durant la phase de transfert définie dans le contrat de prestations du centre de
 jour.
 
 14.2 Cas de rigueur pendant la période d’introduction
-Art. 88
-Prêt
+Art. 88 Prêt
 1
 Si un home, un centre de jour ou un atelier n’est pas en mesure de financer
 un investissement urgent pendant la période d’introduction faute de fonds
@@ -1553,8 +1430,7 @@ Le prêt est à rembourser avec des intérêts.
 
 860.31
 
-Art. 89
-Subvention d’investissement
+Art. 89 Subvention d’investissement
 1
 Si le prêt ne suffit pas à financer l’investissement, le Conseil-exécutif peut octroyer une subvention d’investissement en complément.
 2
@@ -1565,10 +1441,8 @@ jour ou l’atelier doit attester que celle-ci est indispensable pour couvrir de
 
 La subvention d’investissement est limitée à 20 pour cent du coût total des
 travaux.
-Art. 90
-
-Personnes en situation de handicap recourant à des prestations
-ambulatoires dans le cadre des projets pilotes "Budget d’assistance du canton de Berne" ou "Modèle bernois"
+Art. 90 Personnes en situation de handicap recourant à des prestations ambulatoires dans le cadre des projets pilotes "Budget d’assistance du canton de
+Berne" ou "Modèle bernois"
 1
 Les personnes en situation de handicap recourant à des prestations ambulatoires dans le cadre des projets pilotes "Budget d’assistance du canton de
 Berne" ou "Modèle bernois" qui, en vertu de la garantie de prestations entrée
@@ -1608,8 +1482,7 @@ L’indemnité est versée après l’entrée en force de la décision concernan
 garantie de prestations.
 
 15 Dispositions finales
-Art. 93
-Modification d’actes législatifs
+Art. 93 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 a
@@ -1619,17 +1492,14 @@ ordonnance du 22 février 1995 fixant les émoluments de l’administration
 cantonale (ordonnance sur les émoluments, OEmo)14),
 ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc)15).
 
-Art. 94
-Entrée en vigueur
+Art. 94 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2024.
 
 A1 Annexe 1 aux articles 29 et 45
 Art. A1-1
-
-Degrés de besoins déterminants pour les prestations individuelles
-fournies dans des homes et d’autres formes de logement collectif
-avec encadrement (centres de jour internes inclus)
+Degrés de besoins déterminants pour les prestations individuelles fournies dans des homes et d’autres formes de logement collectif avec
+encadrement (centres de jour internes inclus)
 1
 Les prestations individuelles fournies dans des homes et d’autres formes de
 logement collectif avec encadrement sont rétribuées mensuellement par journée de séjour, en fonction des degrés de besoins, comme suit:
@@ -1647,11 +1517,8 @@ Heures de prestations par mois
 
 Heures de prestations par mois
 
-Contribution
-maximale par
-mois
-
-Contribution
+Contribution par Contribution
+mois *
 maximale par
 jour
 
@@ -1681,11 +1548,8 @@ Heures de prestations par mois
 
 Heures de prestations par mois
 
-Contribution
-maximale par
-mois
-
-Contribution
+Contribution par Contribution
+mois *
 maximale par
 jour
 
@@ -1695,9 +1559,9 @@ jour
 
 7,9
 
-381
+388 *
 
-12.70
+12.90 *
 
 2
 
@@ -1705,9 +1569,9 @@ jour
 
 11,9
 
-638
+648 *
 
-21.25
+21.60 *
 
 3
 
@@ -1715,9 +1579,9 @@ jour
 
 15,9
 
-894
+909 *
 
-29.80
+30.30 *
 
 4
 
@@ -1725,9 +1589,9 @@ jour
 
 19,9
 
-1151
+1169 *
 
-38.35
+39.00 *
 
 5
 
@@ -1735,9 +1599,9 @@ jour
 
 23,9
 
-1407
+1430 *
 
-46.90
+47.65 *
 
 6
 
@@ -1745,9 +1609,9 @@ jour
 
 27,9
 
-1663
+1691 *
 
-55.45
+56.35 *
 
 7
 
@@ -1755,9 +1619,9 @@ jour
 
 33,9
 
-1984
+2016 *
 
-66.15
+67.20 *
 
 8
 
@@ -1765,9 +1629,9 @@ jour
 
 39,9
 
-2368
+2407 *
 
-78.95
+80.25 *
 
 9
 
@@ -1775,9 +1639,9 @@ jour
 
 45,9
 
-2753
+2798 *
 
-91.75
+93.25 *
 
 10
 
@@ -1785,9 +1649,9 @@ jour
 
 51,9
 
-3138
+3189 *
 
-104.60
+106.30 *
 
 11
 
@@ -1795,9 +1659,9 @@ jour
 
 57,9
 
-3522
+3580 *
 
-117.40
+119.35 *
 
 12
 
@@ -1805,9 +1669,9 @@ jour
 
 63,9
 
-3907
+3971 *
 
-130.25
+132.35 *
 
 13
 
@@ -1815,9 +1679,9 @@ jour
 
 75,9
 
-4484
+4557 *
 
-149.45
+151.90 *
 
 14
 
@@ -1825,9 +1689,9 @@ jour
 
 87,9
 
-5253
+5339 *
 
-175.10
+177.95 *
 
 15
 
@@ -1835,9 +1699,9 @@ jour
 
 99,9
 
-6022
+6121 *
 
-200.75
+204.05 *
 
 16
 
@@ -1845,9 +1709,9 @@ jour
 
 111,9
 
-6791
+6903 *
 
-226.40
+230.10 *
 
 17
 
@@ -1855,9 +1719,9 @@ jour
 
 123,9
 
-7561
+7684 *
 
-252.00
+256.15 *
 
 18
 
@@ -1865,9 +1729,9 @@ jour
 
 135,9
 
-8330
+8466 *
 
-277.65
+282.20 *
 
 19
 
@@ -1875,9 +1739,9 @@ jour
 
 147,9
 
-9099
+9248 *
 
-303.30
+308.25 *
 
 20
 
@@ -1885,9 +1749,9 @@ jour
 
 160
 
-9870
+10'033 *
 
-329.00
+334.40 *
 
 860.31
 
@@ -1895,21 +1759,19 @@ jour
 
 A2 Annexe 2 aux articles 29 et 46
 Art. A2-1
-
-Degrés de besoins déterminants pour les prestations individuelles
-fournies dans des centres de jour
+Degrés de besoins déterminants pour les prestations individuelles fournies dans des centres de jour
 1
 Les prestations individuelles fournies dans des centres de jour sont rétribuées
 mensuellement par journée de présence, en fonction des degrés de besoins,
 comme suit:
-Degrés de besoins
+Degré de besoins
 
 Heures de prestations par mois
 
 Heures de prestations par mois
 
-Contribution maximale par journée de
-présence
+Contribution par
+journée de présence *
 
 de
 
@@ -1931,7 +1793,7 @@ en CHF
 
 7,9
 
-17.60
+17.90 *
 
 2
 
@@ -1939,7 +1801,7 @@ en CHF
 
 11,9
 
-29.40
+29.90 *
 
 3
 
@@ -1947,7 +1809,7 @@ en CHF
 
 15,9
 
-41.30
+42.00 *
 
 4
 
@@ -1955,7 +1817,7 @@ en CHF
 
 22,9
 
-57.50
+58.50 *
 
 5
 
@@ -1963,7 +1825,7 @@ en CHF
 
 29,9
 
-78.20
+79.50 *
 
 6
 
@@ -1971,7 +1833,7 @@ en CHF
 
 36,9
 
-99.00
+100.60 *
 
 7
 
@@ -1979,7 +1841,7 @@ en CHF
 
 43,9
 
-119.70
+121.60 *
 
 8
 
@@ -1987,7 +1849,7 @@ en CHF
 
 55,9
 
-147.80
+150.20 *
 
 9
 
@@ -1995,7 +1857,7 @@ en CHF
 
 67,9
 
-183.30
+186.30 *
 
 10
 
@@ -2003,7 +1865,7 @@ en CHF
 
 80
 
-218.90
+222.50 *
 
 Berne, le 22 novembre 2023
 
@@ -2018,9 +1880,89 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 22.11.2023
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 Entrée en vigueur
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elément
 
@@ -2029,14 +1971,858 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 20 al. 2
+Art. 36 al. 1
+Art. 44 al. 1, a
+Art. 44 al. 1, b
+Art. 44 al. 1, c
+Art. 44 al. 2, a
+Art. 44 al. 2, b
+Art. 44 al. 2, c
+Art. 47 al. 1, a
+Art. 47 al. 1, b
+Art. 47 al. 1, c
+Art. 48 al. 1, a
+Art. 48 al. 1, b
+Art. 48 al. 1, c
+Art. 48 al. 2
+Art. 48 al. 3, a
+Art. 48 al. 3, b
+Art. 48 al. 3, c
+Art. 48 al. 3, d
+Art. 48 al. 4
+Art. 49 al. 1, a
+Art. 49 al. 1, b
+Art. 49 al. 1, c
+Art. 49 al. 2
+Art. 49 al. 3, a
+Art. 49 al. 3, b
+Art. 49 al. 3, c
+Art. 49 al. 3, d
+Art. 49 al. 4
+Art. 50 al. 1, a
+Art. 50 al. 1, b
+Art. 50 al. 1, c
+Art. 50 al. 2
+Art. 51 al. 2, a
+Art. 51 al. 2, b
+Art. 51 al. 2, c
+Art. 51 al. 2, d
+Art. 51 al. 2, e
+Art. 52 al. 1
+Art. 52 al. 2
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 23-087
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+
+860.31
+Décision
+
+34
+
+20.11.2024
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 65 al. 2
+Art. A1-1 al. 1,
+Tableau, "Contribution par mois"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution par
+mois"
+
+modifié
+renommé
+
+24-057
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+35
+Décision
 
 860.31
 
-34
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution par
+mois"
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+860.31
+Décision
+
+36
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution par
+mois"
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+37
+Décision
+
+860.31
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution par
+mois"
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+860.31
+Décision
+
+38
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution
+maximale par
+jour"
+Art. A2-1 al. 1,
+Tableau, "Contribution par journée
+de présence"
+Art. A2-1 al. 1,
+Tableau, "1" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "2" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "3" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "4" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "5" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "6" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "7" /
+"Contribution par
+journée de présence"
+
+modifié
+
+24-057
+
+renommé
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+39
+Décision
+
+860.31
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "9" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "10" /
+"Contribution par
+journée de présence"
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+modifié
+
+24-057
+
+860.31
+
+40
 
 Tableau des modifications par disposition
 Elément
@@ -2044,16 +2830,946 @@ Elément
 Décision
 
 Texte législatif
+Art. 20 al. 2
+Art. 36 al. 1
+Art. 44 al. 1, a
+Art. 44 al. 1, b
+Art. 44 al. 1, c
+Art. 44 al. 2, a
+Art. 44 al. 2, b
+Art. 44 al. 2, c
+Art. 47 al. 1, a
+Art. 47 al. 1, b
+Art. 47 al. 1, c
+Art. 48 al. 1, a
+Art. 48 al. 1, b
+Art. 48 al. 1, c
+Art. 48 al. 2
+Art. 48 al. 3, a
+Art. 48 al. 3, b
+Art. 48 al. 3, c
+Art. 48 al. 3, d
+Art. 48 al. 4
+Art. 49 al. 1, a
+Art. 49 al. 1, b
+Art. 49 al. 1, c
+Art. 49 al. 2
+Art. 49 al. 3, a
+Art. 49 al. 3, b
+Art. 49 al. 3, c
+Art. 49 al. 3, d
+Art. 49 al. 4
+Art. 50 al. 1, a
+Art. 50 al. 1, b
+Art. 50 al. 1, c
+Art. 50 al. 2
+Art. 51 al. 2, a
+Art. 51 al. 2, b
+Art. 51 al. 2, c
+Art. 51 al. 2, d
+Art. 51 al. 2, e
+Art. 52 al. 1
+Art. 52 al. 2
 
 22.11.2023
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 Entrée en vigueur
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 23-087
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+
+41
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+01.01.2025
+
+Art. 65 al. 2
+Art. A1-1 al. 1,
+Tableau, "Contribution par mois"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "1" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "2" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "3" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "4" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution par
+mois"
+
+modifié
+renommé
+
+24-057
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+860.31
+
+42
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A1-1 al. 1,
+Tableau, "5" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "6" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "7" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "8" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "9" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution par
+mois"
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+43
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A1-1 al. 1,
+Tableau, "10" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "11" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "12" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "13" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "14" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution par
+mois"
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+860.31
+
+44
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A1-1 al. 1,
+Tableau, "15" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "16" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "17" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "18" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution par
+mois"
+Art. A1-1 al. 1,
+Tableau, "19" /
+"Contribution
+maximale par
+jour"
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution par
+mois"
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+45
+
+860.31
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A1-1 al. 1,
+Tableau, "20" /
+"Contribution
+maximale par
+jour"
+Art. A2-1 al. 1,
+Tableau, "Contribution par journée
+de présence"
+Art. A2-1 al. 1,
+Tableau, "1" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "2" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "3" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "4" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "5" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "6" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "7" /
+"Contribution par
+journée de présence"
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+renommé
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+860.31
+
+46
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.11.2024
+
+Entrée en vigueur
+01.01.2025
+
+Art. A2-1 al. 1,
+Tableau, "8" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "9" /
+"Contribution par
+journée de présence"
+Art. A2-1 al. 1,
+Tableau, "10" /
+"Contribution par
+journée de présence"
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+modifié
+
+24-057
