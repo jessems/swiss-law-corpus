@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.43"
 title: "Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235048/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10648"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les émoluments perçus par le service cantonal
 des automobiles et de la navigation
 
 Etat au
-1er janvier 2024
+1er janvier 2025
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 19581);
@@ -84,9 +84,9 @@ FO 2010 No 26
 3) RSN 766.10; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier 2018
 4) RSN 761.400; teneur selon A du 4 octobre 2017 (FO 2017 N° 40) avec effet au 1 er janvier
 2018
-5) Teneur selon A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er janvier 2020, A du 20
-décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022 et A du 13 décembre 2023 (FO
-2023 N° 51) avec effet au 1er janvier 2024
+5) Teneur selon A du 20 décembre 2021 (FO 2021 N° 51) avec effet au 1 er janvier 2022, A du 13
+décembre 2023 (FO 2023 N° 51) avec effet au 1er janvier 2024 et A du 3 juillet 2024 (FO 2024
+N° 27) avec effet au 1er janvier 2025
 
 1
 
@@ -251,18 +251,16 @@ cyclomoteurs
 d'assurance, reprise plaques interchangeables, fusion ou
 regroupement d'entités publiques ou privées, etc….........
 - Ajout, suppression ou modification d'un chiffre …….....…
+- Changement d’adresse …….....……………………………….
 
 4.2.
 
 Permis de circulation pour cyclomoteurs
 - Etablissement ..................................................................
-- Duplicata .........................................................................
+- Duplicata, changement de nom .......................................
+- Changement d’adresse …….........…………………………
 - Pour véhicules contrôlés par groupe, par unité Fr. 5.-,
 mais au minimum, par liste
-
-50.-
-
-28.20.30.20.50.-
 
 4.3.
 
@@ -276,6 +274,25 @@ Permis pour véhicules de remplacement ...........................
 4.5.
 
 Inscription du chiffre 178 "leasing", radiation comprise
+
+4.6
+
+Renseignements en lien avec un permis de circulation ou
+un véhicule:
+- Existence d'une attestation d'assurance électronique ….
+- Existence d'un code d'inscription ou de radiation du
+chiffre 178 "leasing"………………………………....……...
+- Donnée technique d'un véhicule qui figure dans une
+fiche de données techniques électronique en accès
+gratuit en ligne …………………………………………..…..
+
+50.-
+
+28.20.10.30.20.10.50.40.à 200.20.-
+
+10.10.-
+
+10.-
 
 5.
 
@@ -323,17 +340,12 @@ Tricycles, quadricycles à moteur et monoaxes...................
 
 60.-
 
-5.8.
-
-Véhicules dont la vitesse est égale ou inférieure à 45 km/h,
-tracteurs, chariots à moteur, chariots de travail, machines
-de travail, camions (y compris véhicules agricoles)
-- jusqu'à 3500 kg ...............................................................
-- plus de 3500 kg ...............................................................
-
 5.2.
 
-40.à 200.20.-
+3
+
+761.43
+5.8.
 
 5.9.
 
@@ -353,9 +365,6 @@ réceptionnés suisses, ou modifiés .....................................
 Supplément pour véhicules spéciaux ou avec équipement
 ADR, et/ou certificat ADR ..................................................
 
-50.3
-
-761.43
 5.12.
 
 Lors d'un contrôle après renvoi, un émolument de base sera
@@ -380,6 +389,10 @@ techniques diverses et/ou de mutations.
 5.17.
 
 5.18
+
+50.-
+
+d'adjonctions
 
 Contrôle ou visa pour authentification de documents (divers
 rapports d'expertises, etc.) .................................................
@@ -460,6 +473,21 @@ plaque..........................................................................
 
 25.-
 
+6.7
+
+4
+
+Véhicules dont la vitesse est égale ou inférieure à 45 km/h,
+tracteurs, chariots à moteur, chariots de travail, machines
+de travail, camions (y compris véhicules agricoles)
+- jusqu'à 3500 kg ...............................................................
+- plus de 3500 kg ...............................................................
+
+761.43
+6.8
+
+6.9.
+
 Prolongation du stockage des plaques après achat d'un
 numéro à prix fixe ou aux enchères, par
 année..................................................................................
@@ -475,15 +503,6 @@ plaque:
 1.0.20
 10.-
 
-6.7
-6.8
-
-6.9.
-
-4
-
-d'adjonctions
-
 7.
 
 Dispositions concernant les conducteurs de bateaux
@@ -493,9 +512,6 @@ Dispositions concernant les conducteurs de bateaux
 Etablissement d'un permis de conduire nouvelle forme en
 échange d'un ancien ..........................................................
 
-30.-
-
-761.43
 7.2.
 
 Etablissement d'un permis de conduire ou d'un nouveau
@@ -503,6 +519,8 @@ permis de conduire en échange d'un permis d'un autre
 canton ou d'un office fédéral ou par suite de changement de
 nom, etc.............................................................................
 - Duplicata .........................................................................
+
+30.-
 
 7.3.
 
@@ -545,6 +563,8 @@ pour bateaux
 
 Délivrance d'un permis de conduire suisse, sans examen,
 au vu d'un permis militaire .................................................
+
+60.-
 
 8.
 
@@ -589,18 +609,17 @@ Disposition concernant les bateaux
 
 Etablissement d'un permis de navigation
 - lors de l'immatriculation, toutes catégories ......................
-- duplicata, changement de nom ou raison sociale,
-changement de moteur, changement de lieu de
-stationnement, etc. sans inspection ................................
 
-60.-
-
-60.-
-
-70.-
+60.70.-
 
 40.-
 
+5
+
+761.43
+- duplicata, changement de nom ou raison sociale,
+changement de moteur, changement de lieu de
+stationnement, etc. sans inspection ................................
 9.2.
 
 Remise ou échange de plaques de contrôle, la paire.........
@@ -618,10 +637,6 @@ utilisés ......................................................................
 
 Contrôle des bateaux (inspection d'admission ou inspection
 périodique)
-
-5
-
-761.43
 9.4.
 
 9.5
@@ -644,6 +659,11 @@ particulière
 Selon temps consacré et appareils utilisés. Frais de
 déplacement en sus...........................................................
 
+180.15.-
+
+100.- à
+1.000.-
+
 9.9.
 
 Supprimé ...........................................................................
@@ -656,26 +676,6 @@ les appareils utilisés (frais de déplacement non compris)
 par heure ...........................................................................
 
 9.11.
-9.12.
-
-9.13.
-
-6
-
-Bateaux de sport et de plaisance
-L’émolument du contrôle est calculé selon deux critères:
-- part fixe pour la gestion administrative du contrôle et le
-déplacement de l’inspecteur ..............................................
-- part variable facturée selon temps du contrôle par heure
-part fixe pour la gestion administrative du contrôle et le
-déplacement de l’inspecteur ..............................................
-
-180.15.-
-
-100.- à
-1.000.-
-
-180.-
 
 Enquête et inspection locale en vue de l'attribution de
 plaques professionnelles, au dépôt de la demande ...........
@@ -692,6 +692,20 @@ Autorisation pour bateau ayant son port d'attache à
 l'étranger (assurance non comprise) ..................................
 
 70.-
+
+9.12.
+
+9.13.
+
+6
+
+Bateaux de sport et de plaisance
+L’émolument du contrôle est calculé selon deux critères:
+- part fixe pour la gestion administrative du contrôle et le
+déplacement de l’inspecteur ..............................................
+- part variable facturée selon temps du contrôle par heure
+part fixe pour la gestion administrative du contrôle et le
+déplacement de l’inspecteur ..............................................
 
 10
 
@@ -714,6 +728,11 @@ prises par la commission administrative du service
 cantonal des automobiles et de la navigation à l'égard
 des conducteurs de véhicules et de bateaux
 
+180.-
+
+300.30.60.-
+
+761.43
 11.1
 
 Mesures administratives selon type de décision ou de
@@ -734,21 +753,13 @@ d’un cours d’éducation routière .......................................
 
 - Retrait du permis ou interdiction de conduire à titre
 préventif ..........................................................................
-
-180.-
-
-300.30.60.-
-
-230.-
-
-761.43
 - Supplément en cas de saisie provisoire du permis de
 conduire ou d’interdiction provisoire de conduire.............
 - Refus de délivrer un permis de conduire ou un permis
 d’élève ............................................................................
 - Prolongation d’un délai d’attente......................................
 
-50.200.150.-
+230.180.50.200.150.-
 
 - Supplément pour l’obtention de la sentence pénale.........
 
@@ -822,12 +833,16 @@ l'article 79 OCR
 
 Transports exceptionnels dont les poids et dimensions
 excèdent les normes fixées par l'article 79 OCR
-Autorisation unique
 
 300.-
 
 50.- à
 300.-
+
+7
+
+761.43
+Autorisation unique
 
 Validité jusqu'à 6 Validité
 mois ou unique jusqu'à 1
@@ -881,9 +896,6 @@ Fr.
 
 200.-
 
-7
-
-761.43
 12.6.
 
 100.-
@@ -964,9 +976,7 @@ présent ACE, seront perçus en sus des émoluments ci-dessus.
 
 14.2.
 
-14.3.
-
-15.
+8
 
 24 h
 
@@ -992,6 +1002,15 @@ présent ACE, seront perçus en sus des émoluments ci-dessus.
 
 100.-
 
+Pour véhicules automobiles lourds et remorques qui
+peuvent y être attelés, permis à court terme compris
+
+761.43
+
+14.3.
+
+15.
+
 72 h
 
 120.-
@@ -999,9 +1018,6 @@ présent ACE, seront perçus en sus des émoluments ci-dessus.
 96 h
 
 140.-
-
-Pour véhicules automobiles lourds et remorques qui
-peuvent y être attelés, permis à court terme compris
 
 Dépôt de garantie pour plaque(s) en prêt selon le genre et la
 durée .................................................................................
@@ -1014,10 +1030,6 @@ Frais de déplacement, d'enquête et travaux divers
 Les frais de déplacement et d'enquête sont supportés par les intéressés.
 En ce qui concerne les contrôles hors des locaux ou installations du service
 cantonal des automobiles et de la navigation, le tarif suivant est appliqué.
-
-8
-
-761.43
 15.1.
 
 Déplacement:
@@ -1116,6 +1128,13 @@ professionnel ..................................................................
 20.- à
 50.-
 
+16.8.
+
+16.9.
+
+9
+
+761.43
 16.11 Travaux de balisage des plans d'eau ou autres activités
 avec un bateau du SCAN
 Facturation à l’heure selon les tarifs suivants :
@@ -1133,13 +1152,12 @@ blocage des véhicules du même type qui sont horscirculation) .................
 
 60.-
 
-16.8.
+16.13 Déplacement d'un rendez-vous d'expertise périodique sur le site
 
-16.9.
+de Malvilliers ……………………………………………….................
 
-9
+10.-
 
-761.43
 Art. 26) 1La décision de séquestre des plaques, signes distinctifs, permis de
 circulation ou de navigation est assujettie à un émolument de 50 francs.
 2
@@ -1183,6 +1201,14 @@ un tel procédé, la plaque de contrôle est retirée et mise aux enchères.
 5Les ventes effectuées font l'objet d'une rubrique détaillée dans la comptabilité
 
 du service.
+
+6)
+
+10
+
+Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1er janvier 2012
+
+761.43
 Art. 4 Les émoluments sont payés, en général, sur facture mais peuvent être
 réclamés d’avance, comptant ou contre remboursement.
 Art. 57) 1Le délai de paiement des factures est de 30 jours. Des frais sont
@@ -1196,27 +1222,20 @@ Des frais de 10 francs à 30 francs sont facturés en cas de paiement échelonn�
 Les frais de recherches facturés au service suite à un paiement comprenant
 des informations erronées ou insuffisantes peuvent être mis à la charge de
 l'administré.
-
-6)
-7)
-
-10
-
-Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1er janvier 2012
-Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1 er janvier 2012 et A du 12
-décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
-
-761.43
 Art. 6 Les décisions fondées sur le présent arrêté sont assimilées à un
 jugement exécutoire conformément à l’article 80 de la loi fédérale sur la
 poursuite pour dettes et faillite.
 Art. 7 Les frais postaux peuvent être mis à la charge de l’administré.
 Art. 8 Le service peut facturer des frais aux administrés.
+Art. 8a8) Les factures envoyées sous forme électronique bénéficient d'une
+réduction, à l'exception des factures liées à la taxe annuelle et aux cartes de
+parcage.
+Art. 8b9) Les prestations ou renseignements demandés par le Guichet sécurisé
+unique peuvent bénéficier d'un émolument réduit ou de la gratuité.
 Art. 9 Les plaques de contrôle déposées restent à la disposition du détenteur
 durant une période limitée d’une année.
-Art. 108) 1L'usager qui ne se présente pas pour une prestation sur rendez-vous
-doit s'acquitter de l'émolument y relatif à moins qu'il n'ait informé le service par
-écrit dans les délais suivants:
+Art. 1010) 1L'usager qui ne se présente pas pour une prestation sur rendezvous doit s'acquitter de l'émolument y relatif à moins qu'il n'ait informé le service
+par écrit dans les délais suivants:
 - pour les examens pratiques: 10 jours ouvrables à l'avance;
 - pour les autres prestations: 3 jours ouvrables à l'avance.
 2
@@ -1228,10 +1247,22 @@ l'émolument y relatif.
 Art. 11 Une avance de frais est exigée des clients ayant des dettes vis-à-vis
 du SCAN.
 Art. 12 Sont abrogés:
+
+7)
+
+Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1 er janvier 2012 et A du 12
+décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
+8) Introduit par A du 3 juillet 2024 (FO 2024 N° 27) avec effet au 1 er janvier 2025
+9) Introduit par A du 3 juillet 2024 (FO 2024 N° 27) avec effet au 1 er janvier 2025
+10) Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
+
+11
+
+761.43
 - l'arrêté concernant les émoluments perçus par le service cantonal des
-automobiles et de la navigation, du 2 avril 20039);
+automobiles et de la navigation, du 2 avril 200311);
 - toutes autres dispositions contraires.
-Art. 1310) Le Département du développement territorial et de l'environnement
+Art. 1312) Le Département du développement territorial et de l'environnement
 est chargé de l'application du présent arrêté qui entre en vigueur le 1er
 septembre 2010.
 2
@@ -1239,13 +1270,12 @@ septembre 2010.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
+11)
+12)
 
-Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
+12
+
 FO 2003 N° 28
-10) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 (FO 2013 N° 31), avec effet au 1er août 2013.
-9)
-
-11
