@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "831.301"
 title: "Verordnung über Ergänzungsleistungen zur AHV und IV"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246583/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249384/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14435"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Schaffhausen
 
 Verordnung über Ergänzungsleistungen zur
 AHV und IV
-Vom 27. November 2007 (Stand 1. Januar 2024)
+Vom 27. November 2007 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf das Gesetz über Ergänzungsleistungen zur AHV und IV vom
 4. Juni 20071),
@@ -27,7 +27,7 @@ beschliesst:
 Begrenzung der Heim- und Spitaltaxen *
 
 Für Bewohnerinnen und Bewohner von Heimen, die kantonale Betriebsbeiträge im Sinne von Art. 49 des Gesetzes über die öffentliche Sozialhilfe und
-sozialen Einrichtungen (SHEG, SHR 850.100) erhalten, werden die anrechenbaren Tagestaxen auf maximal Fr. 131.00 pro Tag festgelegt. *
+sozialen Einrichtungen (SHEG, SHR 850.100) erhalten, werden die anrechenbaren Tagestaxen auf maximal Fr. 134.00 pro Tag festgelegt. *
 1
 
 Bei Personen, die in anerkannten Pflegeheimen nach KVG wohnen, gelten
@@ -63,18 +63,20 @@ Kanton Schaffhausen
 Für Heime, die nicht als Pflegeheime im Sinne des KVG anerkannt sind
 und keine Beiträge gemäss SHEG beziehen, gilt die maximale Tagestaxe
 gemäss Abs. 1. Bei nachgewiesenen höheren Kosten kann das kantonale
-Sozialamt auf begründetes Gesuch des betroffenen Heims höhere anrechenbare Taxen bis maximal Fr. 141.00 pro Tag festlegen. *
+Sozialamt auf begründetes Gesuch des betroffenen Heims höhere anrechenbare Taxen bis maximal Fr. 145.00 pro Tag festlegen. *
 4
 
 § 2*
 
 Persönliche Auslagen
 
-Beim Aufenthalt in einem Heim oder Spital werden für persönliche Auslagen Fr. 536.00 pro Monat angerechnet. *
+Beim Aufenthalt in einem Heim oder Spital werden für persönliche Auslagen 32 Prozent des allgemeinen Lebensbedarfs für Alleinstehende gemäss
+Art. 10 Abs. 1 lit. a ELG angerechnet. *
 1
 
-Bei Personen in Pflegeheimen mit einem Pflegebedarf von mehr als 80 Minuten pro Tag (Pflegestufen e–l gemäss Art. 7a Abs. 2 KLV) sind die anrechenbaren persönlichen Auslagen in Abweichung von Abs. 1 auf Fr. 419.00
-pro Monat begrenzt. *
+Bei Personen in Pflegeheimen mit einem Pflegebedarf von mehr als 80 Minuten pro Tag (Pflegestufen e – l gemäss Art. 7a Abs. 2 KLV) sind die anre chenbaren persönlichen Auslagen in Abweichung von Abs. 1 auf 25 Prozent
+des allgemeinen Lebensbedarfs für Alleinstehende gemäss Art. 10 Abs. 1 lit.
+a ELG begrenzt. *
 2
 
 2 Krankheits- und Behinderungskosten
@@ -770,6 +772,46 @@ geändert
 
 Abl. 2023, S. 2239
 
+26.11.2024
+
+01.01.2025
+
+§ 1 Abs. 1
+
+geändert
+
+2024-06
+
+26.11.2024
+
+01.01.2025
+
+§ 1 Abs. 4
+
+geändert
+
+2024-06
+
+26.11.2024
+
+01.01.2025
+
+§ 2 Abs. 1
+
+geändert
+
+2024-06
+
+26.11.2024
+
+01.01.2025
+
+§ 2 Abs. 2
+
+geändert
+
+2024-06
+
 11
 
 831.301
@@ -827,6 +869,16 @@ geändert
 
 Abl. 2022, S. 2228
 
+§ 1 Abs. 1
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-06
+
 § 1 Abs. 2
 
 10.11.2020
@@ -867,6 +919,16 @@ geändert
 
 Abl. 2022, S. 2228
 
+§ 1 Abs. 4
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-06
+
 §2
 
 04.11.2014
@@ -887,6 +949,16 @@ eingefügt
 
 Abl. 2022, S. 2228
 
+§ 2 Abs. 1
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-06
+
 § 2 Abs. 2
 
 10.11.2020
@@ -906,6 +978,16 @@ Abl. 2020, S. 1964
 eingefügt
 
 Abl. 2022, S. 2228
+
+§ 2 Abs. 2
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-06
 
 § 9 Abs. 4
 
