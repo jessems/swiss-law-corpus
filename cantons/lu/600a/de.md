@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "600a"
 title: "Verordnung zum Gesetz über die Steuerung der Finanzen und Leistungen"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/231888/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11784"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuerung der Finanzen und
 Leistungen
 (FLV)
-vom 17. Dezember 2010 (Stand 1. September 2023)
+vom 17. Dezember 2010 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 9 Absatz 1, 20f Absatz 2, 20h Absatz 3, 20i Absatz 5, 23 Absatz 2,
@@ -30,13 +30,14 @@ beschliesst:
 Geltungsbereich
 Die Verordnung gilt für den Finanzhaushalt des Kantons.
 
+2
+
 Auf die Universität, die Pädagogische Hochschule Luzern, die Lustat Statistik Luzern
 und die Landwirtschaftliche Kreditkasse des Kantons Luzern kommt die Verordnung
 sinngemäss zur Anwendung. *
-2
+3
 
 Für die Luzerner Kantonsspital Gruppe, die Luzerner Psychiatrie AG und den Verkehrsverbund Luzern gilt Teil 4 der Verordnung, soweit dies für die Erstellung der konsolidierten Rechnung erforderlich ist. *
-3
 
 1
 
@@ -58,22 +59,23 @@ Alle mit der Haushaltführung betrauten Organe stellen in ihrem Zuständigkeitsb
 sicher, dass die Ausgaben und Einnahmen auf einer genügenden Rechtsgrundlage beruhen.
 1
 
+2
+
 Die Haushaltmittel sind so einzusetzen, dass sie die grösstmögliche Wirkung erzielen.
 Kann das Ziel eines Vorhabens auf verschiedene Weise erreicht werden, ist die
 wirtschaftlich günstigste Lösung zu wählen.
-2
+3
 
 Ausgabenbegehren sind stets auf die Notwendigkeit und die Tragbarkeit der Ausgabe
 hin zu überprüfen.
-3
-
 4
 
 Die Ausgaben sind in der Reihenfolge ihrer Wichtigkeit und Dringlichkeit zu tätigen.
 
+5
+
 Bei Kostenüberwälzungen wird insbesondere auf die sozialen und wirtschaftlichen
 Verhältnisse Rücksicht genommen.
-5
 
 2 Steuerung
 2.0 Controlling *
@@ -85,12 +87,13 @@ den Departementen, der Staatskanzlei, dem Kantonsgericht und der Finanzkontrolle
 pflegt den Fachaustausch über diese Themen.
 1
 
-Es setzt sich aus einem Vertreter oder einer Vertreterin der Dienststelle Finanzen, den
-Departementscontrollerinnen und -controllern sowie je einem Vertreter oder einer Vertreterin der Staatskanzlei, des Kantonsgerichtes und der Finanzkontrolle zusammen.
 2
 
-Der Dienststelle Finanzen obliegt die Organisation und die Leitung des Controller-Gremiums sowie die Information der Konferenz der Departementssekretärinnen und -sekretäre über wichtige Themen.
+Es setzt sich aus einem Vertreter oder einer Vertreterin der Dienststelle Finanzen, den
+Departementscontrollerinnen und -controllern sowie je einem Vertreter oder einer Vertreterin der Staatskanzlei, des Kantonsgerichtes und der Finanzkontrolle zusammen.
 3
+
+Der Dienststelle Finanzen obliegt die Organisation und die Leitung des Controller-Gremiums sowie die Information der Konferenz der Departementssekretärinnen und -sekretäre über wichtige Themen.
 
 2.1 Finanzpolitische Steuerung
 § 3
@@ -104,9 +107,10 @@ Nr. 600a
 
 3
 
+2
+
 Die Schuldenziele werden im Legislaturprogramm unter Berücksichtigung der Schuldengrenze gemäss § 6a Absatz 1 des Gesetzes über die Steuerung der Finanzen und
 Leistungen vom 13. September 20102 (FLG; im Folgenden: Gesetz) festgelegt. *
-2
 
 § 4
 
@@ -195,6 +199,8 @@ Aufgabenbereiche
 Der Regierungsrat ordnet den Hauptaufgaben insgesamt höchstens 50 Aufgabenbereiche zu.
 1
 
+2
+
 Die Darstellung der Aufgabenbereiche basiert auf der mehrjährigen Leistungsplanung
 und enthält insbesondere *
 a.
@@ -207,7 +213,6 @@ d.
 die Massnahmen und die Projekte mit finanziellen Konsequenzen,
 e.
 die Entwicklung der Finanzen.
-2
 
 2.3 Voranschlag
 2.3.1 Allgemeines
@@ -217,10 +222,10 @@ Verfahren
 Der Regierungsrat beschliesst auf Antrag des Finanzdepartementes jährlich die Vorgaben für die Erstellung des Voranschlagsentwurfs.
 1
 
-Das Kantonsgericht und die Finanzkontrolle erstellen ihre Globalbudgets nach dem
-gleichen Verfahren wie die Organisationseinheiten der Verwaltung. Bei inhaltlichen Differenzen stellen der Regierungsrat, das Kantonsgericht oder die Finanzkontrolle ihre unterschiedlichen Positionen im Voranschlagsentwurf kurz dar. *
 2
 
+Das Kantonsgericht und die Finanzkontrolle erstellen ihre Globalbudgets nach dem
+gleichen Verfahren wie die Organisationseinheiten der Verwaltung. Bei inhaltlichen Differenzen stellen der Regierungsrat, das Kantonsgericht oder die Finanzkontrolle ihre unterschiedlichen Positionen im Voranschlagsentwurf kurz dar. *
 3
 
 Das Finanzdepartement koordiniert die Erstellung des Voranschlags.
@@ -263,6 +268,8 @@ Kreditübertragung
 Nachtragskredit
 Der Nachtragskredit erhöht den Voranschlagskredit.
 
+2
+
 Der Antrag für einen Nachtragskredit muss mindestens die folgenden Angaben enthalten:
 a.
 die Höhe des zusätzlichen Kreditbedarfs,
@@ -275,14 +282,13 @@ allfällige Änderungen bei den Leistungen.
 3
 Ist für ein Vorhaben, für das ein Nachtragskredit beantragt wird, ein Sonder- oder Zusatzkredit notwendig, wird dieser dem Kantonsrat spätestens mit dem Nachtragskredit
 beantragt.
-2
+4
 
 Über Ausgaben, die in die Zuständigkeit des Regierungsrates fallen, beschliesst dieser
 spätestens im Zeitpunkt des Nachtragskreditantrags.
-4
+5
 
 Reicht ein Voranschlagskredit nicht aus, weil Erträge oder Einnahmen tiefer als budgetiert ausfallen, ist kein Nachtragskredit erforderlich. *
-5
 
 § 15
 1
@@ -293,6 +299,8 @@ Die bewilligte Kreditüberschreitung erhöht den Voranschlagskredit nicht.
 6
 
 Nr. 600a
+
+2
 
 Der Antrag für die Bewilligung einer Kreditüberschreitung muss mindestens die folgenden Angaben enthalten:
 a.
@@ -306,10 +314,9 @@ allfällige Änderungen bei den Leistungen.
 3
 Die Bewilligung einer Kreditüberschreitung ist vor der Tätigung der entsprechenden
 Ausgabe einzuholen.
-2
+4
 
 Zusammen mit der Kreditüberschreitung ist über die Ausgabenbewilligung zu beschliessen.
-4
 
 § 16
 
@@ -318,8 +325,10 @@ Eine Kreditübertragung erhöht den Voranschlagskredit des Folgejahrs im gleiche
 Umfang, wie sie den Voranschlagskredit des laufenden Jahres reduziert. Sie ist höchstens im Umfang des nicht ausgeschöpften Voranschlagskredits möglich.
 1
 
-Das Finanzdepartement kann auf begründetes Gesuch hin die Übertragung nicht beanspruchter Mittel auf die neue Rechnung bewilligen.
 2
+
+Das Finanzdepartement kann auf begründetes Gesuch hin die Übertragung nicht beanspruchter Mittel auf die neue Rechnung bewilligen.
+3
 
 Das Gesuch um eine Kreditübertragung enthält insbesondere
 a.
@@ -329,17 +338,17 @@ die Begründung.
 4
 Verzögert sich ein Vorhaben weiter, ist im Folgejahr erneut ein entsprechendes Gesuch
 zu stellen.
-3
 
 2.4 Berichterstattung
 § 17
+1
+
 Die Berichterstattung über die Aufgabenbereiche orientiert sich an der Darstellung im
 Aufgaben- und Finanzplan.
-1
+2
 
 Die Jahresrechnung stellt die Rechnungswerte den Voranschlagskrediten, ergänzt um
 Nachtragskredite und Kreditübertragungen, gegenüber.
-2
 
 Nr. 600a
 
@@ -370,6 +379,8 @@ den Finanzen.
 
 2.5.2 Betrieblicher Leistungsauftrag
 § 20
+1
+
 Der betriebliche Leistungsauftrag enthält
 a.
 den Bezug zum Aufgaben- und Finanzplan,
@@ -383,13 +394,13 @@ weitere Vorgaben.
 2
 Die Organisationseinheiten erstatten dem zuständigen Departement beziehungsweise
 dem Gericht oder der Staatskanzlei mindestens einmal jährlich Bericht über die Umsetzung des betrieblichen Leistungsauftrages. *
-1
 
 2.5.3 Interne Verrechnungen
 § 21
+1
+
 Das Finanzdepartement erlässt Weisungen zum Verfahren der internen Verrechnung
 und zu den intern zu verrechnenden, zentral erbrachten Lieferungen und Leistungen.
-1
 
 8
 
@@ -402,13 +413,14 @@ Inhalt
 Die Departemente, die Staatskanzlei und die Gerichte verfügen über ein dokumentiertes branchenübliches Qualitätsmanagement.
 1
 
+2
+
 Das Qualitätsmanagement ermöglicht klare Aussagen über die Qualität der Strukturen,
 Arbeitsabläufe und Dienstleistungen. Es gewährleistet die Sicherung und Weiterentwicklung der Qualität im Tätigkeitsgebiet der Organisationseinheit. Durch Planung und
 Umsetzung von Verbesserungsmassnahmen wird die Qualität kontinuierlich gesteigert.
-2
+3
 
 Der Regierungsrat beschliesst auf Antrag des Finanzdepartementes die minimalen Anforderungen an das Qualitätsmanagement.
-3
 
 § 23
 
@@ -446,8 +458,9 @@ Die Departemente, die Staatskanzlei und das Kantonsgericht sind in ihrem Aufgabe
 Zuständigkeit geeignete Massnahmen und sorgen für deren Finanzierung. *
 1
 
-Die Departemente stellen sicher, dass die ihnen zugeordneten verselbständigten Einheiten über ein geeignetes Risikomanagement verfügen.
 2
+
+Die Departemente stellen sicher, dass die ihnen zugeordneten verselbständigten Einheiten über ein geeignetes Risikomanagement verfügen.
 
 Nr. 600a
 
@@ -471,8 +484,9 @@ Zuständig für den Abschluss der Versicherungsverträge für die Organisationse
 im Finanzhaushalt des Kantons Luzern ist die Dienststelle Finanzen.
 1
 
-Kantonale Anstalten und Körperschaften sowie juristische Personen mit Mehrheitsbeteiligung des Kantons Luzern können auf Gesuch hin in den kantonalen Rahmenverträgen mitversichert werden; Gesuche sind an die Dienststelle Finanzen zu richten.
 3
+
+Kantonale Anstalten und Körperschaften sowie juristische Personen mit Mehrheitsbeteiligung des Kantons Luzern können auf Gesuch hin in den kantonalen Rahmenverträgen mitversichert werden; Gesuche sind an die Dienststelle Finanzen zu richten.
 
 2.5.6 Internes Kontrollsystem
 § 27
@@ -480,13 +494,14 @@ Kantonale Anstalten und Körperschaften sowie juristische Personen mit Mehrheits
 
 Jede Dienststelle verfügt über ein dokumentiertes internes Kontrollsystem (IKS).
 
+2
+
 Insbesondere sind die Zuständigkeiten, die Abläufe und die Instrumente für das IKS
 der Dienststelle zu regeln. Die Dienststellenleiterinnen und -leiter sind verantwortlich
 für die Einführung, den Einsatz und die Überwachung des Kontrollsystems in ihrem Zuständigkeitsbereich.
-2
+3
 
 Das IKS ist in das Führungssystem der Dienststelle eingebunden. Es unterliegt der regelmässigen Kontrolle und Berichterstattung.
-3
 
 2.6 Steuerung von Organisationen mit kantonaler
 Beteiligung *
@@ -498,12 +513,15 @@ deren Wichtigkeit für den Kanton, nach dem Stellenwert der zu erfüllenden Aufg
 die Bevölkerung und nach dem politischen Interesse daran.
 1
 
-Das Risiko einer Organisation, an welcher der Kanton beteiligt ist, ist nach § 24 Unterabsatz b zu bewerten. Der Regierungsrat bewertet das Risiko auf Antrag des Finanzdepartementes und weist die Risikobewertung im Beteiligungsspiegel aus.
 2
+
+Das Risiko einer Organisation, an welcher der Kanton beteiligt ist, ist nach § 24 Unterabsatz b zu bewerten. Der Regierungsrat bewertet das Risiko auf Antrag des Finanzdepartementes und weist die Risikobewertung im Beteiligungsspiegel aus.
 
 10
 
 Nr. 600a
+
+3
 
 Als Organisationen von grosser Bedeutung oder mit hohem Risiko gemäss § 20f Absatz 2 und § 20i Absatz 5 des Gesetzes über die Steuerung der Finanzen und Leistungen
 gelten
@@ -514,9 +532,10 @@ die Hochschule Luzern,
 3.
 die Luzerner Kantonalbank AG,
 4. * die Luzerner Kantonsspital AG.
-3
 
 § 27b * Intensität der Steuerung
+1
+
 Die Ausgestaltung der Steuerungsinstrumente gemäss den §§ 27c–e ist wie folgt abgestuft:
 a.
 bei Organisationen von grosser Bedeutung oder mit hohem Risiko detailliert,
@@ -525,7 +544,6 @@ bei Organisationen von mittlerer Bedeutung oder mit mittlerem Risiko standardisi
 c.
 bei Organisationen von geringer Bedeutung und mit tiefem Risiko punktuell nach
 Bedarf.
-1
 
 § 27c *
 
@@ -534,14 +552,15 @@ Bei der Erstellung der Beteiligungsstrategie werden zur Schilderung der Ausgangs
 die geltenden Eignerstrategien für die einzelnen Organisationen mit kantonaler Beteiligung zusammengefasst.
 1
 
-Das Finanzdepartement koordiniert die Erstellung der Beteiligungsstrategie mit den
-fachlich zuständigen Departementen.
 2
 
+Das Finanzdepartement koordiniert die Erstellung der Beteiligungsstrategie mit den
+fachlich zuständigen Departementen.
+
 § 27d * Bericht über die Umsetzung der Beteiligungsstrategie
-Der Bericht über die Umsetzung der Beteiligungsstrategie orientiert sich in der Darstellung an der Beteiligungsstrategie.
 1
 
+Der Bericht über die Umsetzung der Beteiligungsstrategie orientiert sich in der Darstellung an der Beteiligungsstrategie.
 2
 
 Das Finanzdepartement koordiniert die Erstellung des Berichts.
@@ -552,12 +571,13 @@ Das Finanzdepartement koordiniert die Erstellung des Berichts.
 Eignerstrategie
 Die Eignerstrategie für jede Beteiligung wird mindestens alle vier Jahre überprüft.
 
-Das fachlich zuständige Departement ist zuständig für den Entwurf, die regelmässige
-Überprüfung und den Antrag an den Regierungsrat für die Aktualisierung der Eignerstrategie. Es berücksichtigt dabei die Vorgaben des Finanzdepartementes bezüglich Mindestinhalt und Aufbau.
 2
 
-Das Finanzdepartement verfasst zu jedem Entwurf zu einer Eignerstrategie einen Mitbericht. Zu Entwürfen von Eignerstrategien für Organisationen, die dem Finanzdepartement zugeordnet sind, werden die Mitberichte vom Bau-, Umwelt und Wirtschaftsdepartement verfasst.
+Das fachlich zuständige Departement ist zuständig für den Entwurf, die regelmässige
+Überprüfung und den Antrag an den Regierungsrat für die Aktualisierung der Eignerstrategie. Es berücksichtigt dabei die Vorgaben des Finanzdepartementes bezüglich Mindestinhalt und Aufbau.
 3
+
+Das Finanzdepartement verfasst zu jedem Entwurf zu einer Eignerstrategie einen Mitbericht. Zu Entwürfen von Eignerstrategien für Organisationen, die dem Finanzdepartement zugeordnet sind, werden die Mitberichte vom Bau-, Umwelt und Wirtschaftsdepartement verfasst.
 
 Nr. 600a
 
@@ -569,6 +589,8 @@ Anforderungsprofil
 Das Anforderungsprofil des Regierungsrates für das strategische Leitungsorgan von
 Organisationen mit kantonaler Beteiligung kann sich auf das Gesamtgremium, die einzelnen Mitglieder oder das Präsidium im Besonderen beziehen.
 1
+
+2
 
 Kriterien zur Festlegung des Anforderungsprofils sind
 a.
@@ -586,7 +608,6 @@ Diversität der Mitglieder zur Begünstigung eines kritischen Gedankenaustausche
 im Interesse einer nachhaltig erfolgreichen Unternehmensführung.
 3
 Interessenkonflikte sind möglichst zu vermeiden. Sie sind vor einer Wahl offenzulegen.
-2
 
 § 27g *
 
@@ -594,13 +615,15 @@ Geschäftsberichte
 Bei Organisationen von grosser Bedeutung oder mit hohem Risiko, deren Geschäftsberichte der Regierungsrat gemäss § 20h Absatz 2 des Gesetzes über die Steuerung der Finanzen und Leistungen zur Kenntnis nimmt, verfasst das Finanzdepartement einen Mitbericht zum Geschäftsbericht.
 1
 
-Die übrigen Geschäftsberichte nehmen die fachlich zuständigen Departemente zur
-Kenntnis.
 2
 
+Die übrigen Geschäftsberichte nehmen die fachlich zuständigen Departemente zur
+Kenntnis.
+
 § 27h * Leistungsvereinbarung
-Bei Organisationen von grosser Bedeutung oder mit hohem Risiko verfasst das Finanzdepartement im Hinblick auf die Genehmigung durch den Regierungsrat einen Mitbericht zum Entwurf der Leistungsvereinbarung.
 1
+
+Bei Organisationen von grosser Bedeutung oder mit hohem Risiko verfasst das Finanzdepartement im Hinblick auf die Genehmigung durch den Regierungsrat einen Mitbericht zum Entwurf der Leistungsvereinbarung.
 
 3 Ausgaben
 3.1 Allgemeines
@@ -632,14 +655,15 @@ Betrifft ein Vorhaben sowohl die Erfolgsrechnung als auch die Investitionsrechnu
 ist eine einzige Ausgabenbewilligung einzuholen.
 1
 
+2
+
 Freibestimmbare und gebundene Ausgaben für das gleiche Vorhaben werden in der
 Regel getrennt bewilligt.
-2
+3
 
 Ist dasselbe Organ für freibestimmbare und gebundene Ausgaben zuständig, werden
 die Ausgaben im gleichen Beschluss bewilligt. Sind verschiedene Organe zuständig, beschliesst das Organ mit der niedrigsten Ausgabenkompetenz die Ausgabe in seinem Zuständigkeitsbereich unter dem Vorbehalt der Zustimmung der übrigen Organe und stellt
 diesen gleichzeitig Antrag auf Bewilligung der Ausgaben.
-3
 
 § 30
 
@@ -725,6 +749,8 @@ Die Ausgaben der Departemente, der Staatskanzlei und der Dienststellen werden
 schriftlich durch die zuständige Stelle bewilligt. *
 1
 
+2
+
 In folgenden Fällen gilt die eigenhändige Unterzeichnung oder die elektronische Freigabe des Rechnungsbelegs durch die berechtigten Personen als Ausgabenbewilligung: *
 a.
 Ausgaben bis zum Betrag von 10 000 Franken,
@@ -742,7 +768,6 @@ g.
 Kapitalrückzahlungen und Zahlungen von Zinsen,
 h.
 interne nicht pagatorische Verrechnungen.
-2
 
 14
 
@@ -754,9 +779,10 @@ Verwendung von Krediten
 Über die Bewilligung und die Verwendung einer Ausgabe kann gleichzeitig beschlossen werden.
 1
 
+2
+
 Die Zuständigkeit für den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere für die Vergabe von Aufträgen an Dritte, richtet sich nach den
 Ausgabenkompetenzen für gebundene Ausgaben. *
-2
 
 3.3 Sonder- und Zusatzkredit
 § 36
@@ -767,9 +793,10 @@ Basis des Landesindexes der Konsumentenpreise, bei Bauvorhaben auf der Basis des
 Schweizerischen Baupreisindexes des Bundesamtes für Statistik berechnet.
 1
 
+2
+
 Für die Zeitspanne zwischen Vertragsabschluss und Abrechnung sind jene teuerungsbedingten Mehrausgaben massgebend, zu deren Übernahme sich der Kanton vertraglich
 verpflichtet hat.
-2
 
 4 Rechnungslegung
 4.1 Normen
@@ -779,13 +806,14 @@ Massgebliches Regelwerk
 Das anzuwendende Regelwerk gemäss § 33 Absatz 2 des Gesetzes sind die International Public Sector Accounting Standards (IPSAS).
 1
 
+2
+
 Soweit IPSAS-Normen fehlen, werden andere anerkannte Normen oder Teile davon
 sinngemäss angewendet.
-2
+3
 
 Die für die Rechnungslegung massgeblichen Normen und die Abweichungen davon
 sind im Anhang 1 aufgeführt.
-3
 
 § 38
 
@@ -806,8 +834,9 @@ Vorräte und angefangene Arbeiten
 Vorräte sind zu Herstellkosten oder Anschaffungskosten zu bewerten. Wenn der Verkehrswert tiefer liegt, ist dieser einzusetzen.
 1
 
-Angefangene Arbeiten sind zu Herstellkosten oder nach Leistungsfortschritt zu bewerten.
 2
+
+Angefangene Arbeiten sind zu Herstellkosten oder nach Leistungsfortschritt zu bewerten.
 
 § 40
 
@@ -826,11 +855,14 @@ sind gleichzeitig neu zu bewerten.
 § 41
 
 Aktivierungsgrenze
-Die Aktivierungsgrenze für Sachanlagen beträgt 50 000 Franken, für immaterielle Anlagen 200 000 Franken. Eine tiefere Aktivierungsgrenze ist zulässig, wenn übergeordnetes Recht dies verlangt.
+Die Aktivierungsgrenze für Sachanlagen und immaterielle Anlagen beträgt 50 000
+Franken. Eine tiefere Aktivierungsgrenze ist zulässig, wenn übergeordnetes Recht dies
+verlangt. *
 1
 
-Die Aktivierungsgrenze bezieht sich auf ein Anlagegut in Form einer funktionalen Einheit. Ausnahmen regelt das Finanzdepartement in Weisungen.
 2
+
+Die Aktivierungsgrenze bezieht sich auf ein Anlagegut in Form einer funktionalen Einheit. Ausnahmen regelt das Finanzdepartement in Weisungen.
 
 § 42
 
@@ -850,11 +882,11 @@ wenn die Voraussetzungen von § 45 Absatz 1 des Gesetzes erfüllt sind.
 1
 
 2
+3
 
 Mobile Kulturgüter und Beiträge an Kulturgüter werden nicht bilanziert.
 
 Unproduktive Flächen und Gewässer, wie Biotope, werden im Anschaffungsjahr vollständig abgeschrieben.
-3
 
 16
 
@@ -884,8 +916,9 @@ Ist eine Zweckentfremdung des Investitionsgutes ausgeschlossen, wird der Beitrag
 
 Investitionsbeiträge von Dritten werden passiviert.
 
-Aktivierte und passivierte Investitionsbeiträge werden über die Nutzungsdauer des finanzierten Investitionsgutes oder einer allfälligen kürzeren befristeten Auflage abgeschrieben oder aufgelöst.
 4
+
+Aktivierte und passivierte Investitionsbeiträge werden über die Nutzungsdauer des finanzierten Investitionsgutes oder einer allfälligen kürzeren befristeten Auflage abgeschrieben oder aufgelöst.
 
 § 46
 
@@ -895,8 +928,9 @@ Buchwert. Wenn seit dem letzten Abschlussstichtag offensichtliche erhebliche Wer
 über die Neubewertung liegt beim Finanzdepartement.
 1
 
-Bei der Übertragung werden allfällige Neubewertungsreserven erfolgswirksam realisiert.
 2
+
+Bei der Übertragung werden allfällige Neubewertungsreserven erfolgswirksam realisiert.
 
 § 47
 
@@ -905,10 +939,11 @@ Die Übertragung einer Anlage aus dem Verwaltungsvermögen in das Finanzvermöge
 erfolgt zum Buchwert.
 1
 
+2
+
 Wird die Anlage bis zum nächsten Bilanzstichtag verkauft, ist der Gewinn oder der
 Verlust dem Geldfluss der Investitionstätigkeit in das Verwaltungsvermögen zuzuordnen. Wird die Anlage bis zum nächsten Bilanzstichtag nicht verkauft, wird die Anlage
 am nächsten Bilanzstichtag zum Verkehrswert neu bewertet.
-2
 
 § 48
 
@@ -916,17 +951,18 @@ Abschreibungen und dauernde Wertminderungen
 Die Departemente, die Staatskanzlei und das Kantonsgericht prüfen die Bilanzpositionen des Verwaltungsvermögens mindestens einmal jährlich auf dauernde Wertminderungen. *
 1
 
-Wird bei dieser Prüfung oder in anderem Zusammenhang eine dauernde Wertminderung festgestellt, ist eine ausserplanmässige Abschreibung vorzunehmen.
 2
+
+Wird bei dieser Prüfung oder in anderem Zusammenhang eine dauernde Wertminderung festgestellt, ist eine ausserplanmässige Abschreibung vorzunehmen.
 
 Nr. 600a
 
 17
 
-Die Verbuchung einer ausserplanmässigen Abschreibung benötigt die Zustimmung des
-Finanzdepartementes.
 3
 
+Die Verbuchung einer ausserplanmässigen Abschreibung benötigt die Zustimmung des
+Finanzdepartementes.
 4
 
 Das Finanzdepartement erlässt Weisungen zur Nutzungsdauer je Anlagekategorie.
@@ -945,12 +981,13 @@ Rückstellungen werden ab 100 000 Franken pro Ereignis gebildet. Ausnahmen regel
 das Finanzdepartement.
 1
 
-Rückstellungen dürfen nur für das Vorhaben verwendet werden, für das sie gebildet
-wurden.
 3
 
-Rückstellungen sind aufzulösen, wenn sie die Passivierungskriterien gemäss § 45 Absatz 2 des Gesetzes nicht mehr erfüllen.
+Rückstellungen dürfen nur für das Vorhaben verwendet werden, für das sie gebildet
+wurden.
 4
+
+Rückstellungen sind aufzulösen, wenn sie die Passivierungskriterien gemäss § 45 Absatz 2 des Gesetzes nicht mehr erfüllen.
 
 § 50
 
@@ -959,12 +996,13 @@ Massgebend für die Bilanzierung von Vorsorgeverpflichtungen ist die Wahrscheinl
 wirtschaftlichen Nutzens.
 1
 
-Bei einer Unterdeckung besteht eine wirtschaftliche Verpflichtung, wenn die Bedingungen für die Bildung einer Rückstellung erfüllt sind.
 2
+
+Bei einer Unterdeckung besteht eine wirtschaftliche Verpflichtung, wenn die Bedingungen für die Bildung einer Rückstellung erfüllt sind.
+3
 
 Bei einer Überdeckung besteht ein wirtschaftlicher Nutzen, wenn es zulässig und beabsichtigt ist, diese zur Senkung der Arbeitgeberbeiträge einzusetzen oder ausserhalb von
 reglementarischen Leistungen für einen anderen wirtschaftlichen Nutzen des Arbeitgebers zu verwenden.
-3
 
 § 51
 
@@ -973,9 +1011,10 @@ Fonds sind zweckgebundene Mittel zur Sicherstellung der Finanzierung bestimmter 
 der Mittel bedürfen grundsätzlich einer gesetzlichen Grundlage. Treuhänderisch verwaltete Mittel (Legate und Stiftungen) bedürfen keiner gesetzlichen Grundlage.
 1
 
+2
+
 Die Bestandesveränderungen von Fonds im Fremdkapital werden brutto über die Erfolgsrechnung verbucht. Die Bestandesveränderungen von Fonds im Eigenkapital sind
 Teil des Jahresergebnisses und werden anschliessend den Fondskonti zugeordnet.
-2
 
 18
 
@@ -987,6 +1026,8 @@ Nr. 600a
 Staatssteuerertrag
 Der in der Erfolgsrechnung des Jahres n ausgewiesene Staatssteuerertrag setzt sich zusammen aus den zu veranlagenden Staatssteuern gemäss Absatz 2 und den im Rechnungsjahr n vereinnahmten Quellensteuern. *
 1
+
+2
 
 Die zu veranlagenden und in der Erfolgsrechnung n auszuweisenden Staatssteuern setzen sich zusammen aus
 a. * den im Jahr n den natürlichen und juristischen Personen für die Steuerperiode n in
@@ -1002,7 +1043,6 @@ e. * den im Jahr n in Rechnung gestellten Nach- und Strafsteuern sowie den Sonde
 Die gemäss Absatz 2b zu erwartenden Nach- und Rückträge für die Steuerperiode n ergeben sich aus dem Durchschnitt der tatsächlichen Nach- und Rückträge in den Jahren
 n–7 bis n. Die zu erwartenden Nach- und Rückträge sind tiefer anzusetzen, wenn das geschätzte Wachstum des nationalen Bruttoinlandprodukts im Jahr n mindestens 0,5 Prozentpunkte unter dem Durchschnitt der Jahre n–8 bis n–1 liegt. Ist infolge Änderungen
 des Steuergesetzes oder der Staatssteuereinheiten mit einer erheblichen Ab- oder Zunahme der Nach- und Rückträge zu rechnen, sind diese entsprechend anzupassen. *
-2
 
 § 53
 
@@ -1010,14 +1050,15 @@ Ausserordentlicher Aufwand und Ertrag
 Ausserordentlicher Aufwand und ausserordentlicher Ertrag gelten ab 3 Millionen Franken als wesentlich.
 1
 
+2
+
 Die Departemente, die Staatskanzlei und das Kantonsgericht melden dem Finanzdepartement Ereignisse, die für eine Verbuchung als ausserordentlichen Aufwand oder Ertrag
 in Betracht kommen. *
-2
+3
 
 Das Finanzdepartement entscheidet, ob die Voraussetzungen für eine Verbuchung im
 ausserordentlichen Ergebnis gegeben sind, und nimmt gegebenenfalls die Verbuchung
 als ausserordentlichen Aufwand oder Ertrag vor.
-3
 
 Nr. 600a
 
@@ -1025,19 +1066,20 @@ Nr. 600a
 
 4.2.3 Geldflussrechnung
 § 54
-Die Geldflussrechnung zeigt die Ursachen der Veränderung der flüssigen und der geldnahen Mittel.
 1
 
+Die Geldflussrechnung zeigt die Ursachen der Veränderung der flüssigen und der geldnahen Mittel.
 2
 
 Der Geldfluss aus betrieblicher Tätigkeit wird nach der indirekten Methode ermittelt.
 
-Beim Geldfluss aus Investitionstätigkeit werden im Finanzvermögen und im Verwaltungsvermögen die Investitionseinnahmen den Investitionsausgaben gegenübergestellt.
 3
+
+Beim Geldfluss aus Investitionstätigkeit werden im Finanzvermögen und im Verwaltungsvermögen die Investitionseinnahmen den Investitionsausgaben gegenübergestellt.
+4
 
 Mit dem Geldfluss aus Finanzierungstätigkeit wird die Bildung und Rückzahlung von
 kurz- und langfristigen Finanzverbindlichkeiten ohne die passivierten Investitionsbeiträge aufgezeigt.
-4
 
 4.2.4 Anhang der Jahresrechnung
 § 55
@@ -1098,12 +1140,13 @@ Das fachlich zuständige Departement ist in Bezug auf die Konsolidierung gegenü
 den zu konsolidierenden Einheiten weisungsberechtigt. Es hält sich dabei an die Weisungen des Finanzdepartementes.
 1
 
-Die zu konsolidierende Einheit liefert die Daten dem fachlich zuständigen Departement. Dieses gibt sie zuhanden des Finanzdepartementes frei.
 2
+
+Die zu konsolidierende Einheit liefert die Daten dem fachlich zuständigen Departement. Dieses gibt sie zuhanden des Finanzdepartementes frei.
+3
 
 Die Anteile an der Luzerner Kantonalbank im Verwaltungsvermögen werden nach der
 Equity-Methode konsolidiert.
-3
 
 5 Schlussbestimmungen
 § 58
@@ -1159,6 +1202,7 @@ Titel 2.6
 § 34 Abs. 1
 § 34 Abs. 2
 § 35 Abs. 2
+§ 41 Abs. 1
 § 48 Abs. 1
 § 52 Abs. 1
 § 52 Abs. 2, a.
@@ -1171,6 +1215,8 @@ Titel 2.6
 § 55 Abs. 1, f.
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
@@ -1217,6 +1263,7 @@ Beschlussdatum
 04.07.2017
 04.07.2017
 04.07.2017
+10.12.2024
 30.04.2013
 27.09.2022
 27.09.2022
@@ -1229,9 +1276,11 @@ Beschlussdatum
 19.12.2017
 19.12.2017
 27.09.2022
+10.12.2024
 21.05.2013
 27.11.2015
 23.05.2023
+10.12.2024
 
 Inkrafttreten
 01.01.2011
@@ -1275,6 +1324,7 @@ Inkrafttreten
 01.09.2017
 01.09.2017
 01.09.2017
+01.01.2025
 01.06.2013
 01.11.2022
 01.11.2022
@@ -1287,9 +1337,11 @@ Inkrafttreten
 30.12.2017
 30.12.2017
 01.11.2022
+01.01.2025
 01.08.2013
 01.01.2016
 01.09.2023
+01.01.2025
 
 Änderung
 Erstfassung
@@ -1337,12 +1389,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
 aufgehoben
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1391,6 +1446,7 @@ G 2013 187
 G 2017-086
 G 2017-086
 G 2017-086
+G 2024-098
 G 2013 187
 G 2022-054
 G 2022-054
@@ -1403,9 +1459,11 @@ G 2013 187
 G 2017-119
 G 2017-119
 G 2022-054
+G 2024-098
 G 2013 266
 G 2015 348
 G 2023-061
+G 2024-098
 
 22
 
@@ -1469,6 +1527,9 @@ Beschlussdatum
 27.09.2022
 23.05.2023
 29.08.2023
+10.12.2024
+10.12.2024
+10.12.2024
 
 Inkrafttreten
 01.01.2011
@@ -1527,6 +1588,9 @@ Inkrafttreten
 01.11.2022
 01.09.2023
 01.09.2023
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -1585,6 +1649,9 @@ Anhang 1
 Anhang 1
 Anhang 2
 § 1 Abs. 3
+§ 41 Abs. 1
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -1643,6 +1710,9 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 geändert
+geändert
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2010 371
@@ -1701,12 +1771,19 @@ G 2022-054
 G 2022-054
 G 2023-061
 G 2023-079
+G 2024-098
+G 2024-098
+G 2024-098
+
+Nr. 600a
+
+23
 
 Nr. 600a-A1
 
 1
 Anhang 1
-(Stand 01.11.2022)
+(Stand 01.01.2025)
 
 Liste der massgeblichen Rechnungslegungsnormen
 und der Abweichungen davon (§ 37 Abs. 3)
@@ -1722,7 +1799,8 @@ Leistungen), Stand November 2020
 IPSAS 10, Rechnungslegung in Hochinflationsländern, Stand Oktober 2018
 IPSAS 11, Bau- und Fertigungsaufträge, April 2016
 IPSAS 12, Vorräte, Stand Januar 2022
-IPSAS 13, Leasingverhältnisse, Stand Januar 2020
+IPSAS 13, Leasingverhältnisse, Stand Januar 2020; die Anwendung des Standards wird
+anstelle von IPSAS 43 (Einführungsdatum: 1. Januar 2025) sinngemäss weitergeführt.
 IPSAS 14, Ereignisse nach dem Abschlussstichtag, Stand November 2020
 IPSAS 16, Als Finanzinvestition gehaltene Immobilien, Stand Januar 2022; Abweichung: Änderungen des Verkehrswerts über dem Anschaffungswert werden erfolgsneutral verbucht.
 IPSAS 17, Sachanlagen, Stand Januar 2022
@@ -1783,7 +1861,7 @@ Nr. 600a-A2
 
 1
 Anhang 2
-(Stand 01.09.2023)
+(Stand 01.01.2025)
 
 Bestimmungen gemäss § 32 Absatz 1c
 1. Zuständigkeitsbereich Bau-, Umwelt- und Wirtschaftsdepartement
@@ -1794,9 +1872,8 @@ und Kosten für weitere Massnahmen zugunsten des öffentlichen Verkehrs; Verwalt
 2. Zuständigkeitsbereich Bildungs- und Kulturdepartement
 2.1 Gesetz über die Volksschulbildung (SRL Nr. 400a)
 
-Betriebskostenbeiträge an die Gemeinden; pauschale Pro-Kopf-Beiträge für Lernende der
-Kindergartenstufe, der Primarstufe und der Sekundarstufe I sowie für Lernende fremder
-Sprache und Lernende in schul- und familienergänzenden Tagesstrukturen; Betriebskostenbeiträge an das Sonderschulangebot; Beiträge an die in kantonalem Auftrag tätigen Trägerschaften (§ 62 Abs. 1–4).
+Betriebskostenbeiträge an die Gemeinden; pauschale Pro-Kopf-Beiträge für das kommunale
+Musikschulangebot (§ 56 Abs. 3 und 3bis), für Lernende der Kindergartenstufe, der Primarstufe und der Sekundarstufe I sowie für Lernende fremder Sprache und Lernende in schulund familienergänzenden Tagesstrukturen; Betriebskostenbeiträge an das Sonderschulangebot; Beiträge an die in kantonalem Auftrag tätigen Trägerschaften (§ 62 Abs. 1–4).
 
 2.2 Kulturförderungsgesetz (SRL Nr. 402)
 
@@ -1858,8 +1935,7 @@ Beiträge pro Studierenden und Studierende und Semester (Art. 4).
 für Hochbegabte vom 20. Februar 2003
 Beiträge pro Schüler und Schülerin und Semester (Art. 7).
 
-2.16 Vereinbarung über die Finanzierung von Studienplätzen der Interkantonalen
-Hochschule für Heilpädagogik vom 13. Juni 2023
+2.16 Vereinbarung über die Finanzierung von Studienplätzen der Interkantonalen Hochschule für Heilpädagogik vom 13. Juni 2023
 Vollkosten pro Studienplatz und Semester (Ziff. 3).
 
 2.17 Vereinbarung zwischen dem Kanton Luzern und dem Kanton Zug über die Aufnahme von Volksschülerinnen und -schülern aus der Gemeinde Meierskappel in die
