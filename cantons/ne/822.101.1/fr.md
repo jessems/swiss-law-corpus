@@ -1,83 +1,62 @@
 ---
 jurisdiction: "NE"
 number: "822.101.1"
-title: "Arrêté fixant le montant des allocations familiales"
+title: "Arrêté fixant les montants des allocations familiales"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/226237/fr"
+version: "2025-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/822.101.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11225"
-format: "pdf"
+format: "portal-html"
 ---
 
-822.101.1
-17
-septembre
-2014
+25 septembre 2024
 
-Arrêté
-fixant le montant des allocations familiales
+Arrêté fixant les montants des allocations familiales
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
-vu la loi d’introduction de la loi fédérale sur les allocations familiales
-(LILAFam), du 3 septembre 20082);
-vu le règlement d’exécution de la loi d’introduction de la loi fédérale sur les
-allocations familiales (RELILAFam), du 15 décembre 20083);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie et
-de l'action sociale,
-arrête:
+[^1]
 
-Allocation de
-naissance et
-d'adoption
+État au 1<sup>er</sup> janvier 2025
 
-Article premier L’allocation unique de naissance et d’adoption s’élève à
-1.200 francs.
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-Allocation pour
-enfant
+vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 2006[^2] ;
 
-Art. 2 Le montant minimum de l’allocation pour enfant par mois de travail
-payé et par enfant est fixé comme il suit:
-– pour le premier et le deuxième enfant ...............................
+vu la loi d'introduction de la loi fédérale sur les allocations familiales (LILAFam), du 3 septembre 2008[^3] ;
 
-220 francs
+vu le règlement d'exécution de la loi d'introduction de la loi fédérale sur les allocations familiales (RELILAFam), du 15 décembre 2008[^4] ;
 
-– pour le troisième enfant et les suivants ..............................
+sur la proposition de la conseillère d’État, cheffe du Département de l’emploi et de la cohésion sociale,
 
-250 francs
+arrête :
 
-Allocation de
-formation
-professionnelle
+###### Article premier Allocation de naissance et d’adoption
 
-Art. 3 Le montant minimum de l’allocation de formation professionnelle
-comprend l’allocation pour enfant prévue à l’article 2 du présent arrêté,
-augmentée d’un supplément de formation de 80 francs.
+L’allocation unique de naissance et d’adoption s’élève à 1.200 francs.
 
-Abrogation
+###### Art. 2 Allocation pour enfant
 
-Art. 4 L’arrêté fixant les montants des allocations familiales, du 19 novembre
-20084), est abrogé.
+Le montant minimum de l’allocation pour enfant par mois de travail payé et par enfant est fixé comme il suit :
 
-Entrée en vigueur
-et publication
+| –.. pour le premier et le deuxième enfant................................. | 240 francs |
+|---|---|
+| –.. pour le troisième enfant et les suivants............................... | 270 francs |
 
-Art. 5
+###### Art. 3
 
-1
+Le montant minimum de l’allocation de formation professionnelle comprend l’allocation pour enfant prévue à l’article 2 du présent arrêté, augmenté d’un supplément de formation de 80 francs.
 
-Le présent arrêté entre en vigueur le 1er janvier 2015.
+###### Art. 4 Abrogation
 
-2
+L’arrêté fixant les montants des allocations familiales, du 17 septembre 2014[^5], est abrogé.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+###### Art. 5 Entrée en vigueur et publication
 
-FO 2014 No 38
-1) RS 836.2
-2) RSN 822.10
-3) RSN 822.101
-4) FO 2008 N°53
+Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2025.
 
-1
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2024 No 39
+[^2]: RS 836.2
+[^3]: RSN 822.10
+[^4]: RSN 822.101
+[^5]: FO 2014 N° 38
