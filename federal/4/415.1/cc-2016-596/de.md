@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/596"
 title: "Bundesgesetz vom 19. Juni 2015 über die Informationssysteme des Bundes im Bereich Sport (IBSG)"
 short: "IBSG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2016-596-20230901-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-596-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die Informationssysteme des Bundes <br>im Bereich Sport
 
 (IBSG)
 
-vom 19. Juni 2015 (Stand am 1. September 2023)
+vom 19. Juni 2015 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -129,9 +129,11 @@ Das BASPO kann die Daten durch ein Abrufverfahren zugänglich machen:
 - b. den nationalen Sport- und Jugendverbänden sowie deren Mitglied- oder Unterorganisationen und weiteren Organisationen, soweit sie nach dem SpoFöG[^13] direkt oder indirekt unterstützt werden, am Vollzug von «Jugend und Sport» oder an Programmen der allgemeinen Sport- und Bewegungsförderung mitwirken: Daten nach Artikel 9 Buchstaben a–d und g;
 - c. Schulen, Hochschulen oder Universitäten, soweit sie am Vollzug von «Jugend und Sport» mitwirken: Daten nach Artikel 9 Buchstaben a–d und g;
 - d. der Gruppe Verteidigung für den Bereich Sport in der Armee: Daten nach Artikel 9 Buchstaben a–d und g;
-- e. der Zentralen Ausgleichstelle zur Verhinderung von Missbräuchen der Erwerbsersatzordnung: Daten nach Artikel 9 Buchstaben a–d.
+- e.[^14] …
 
-<sup>2</sup> Die Zentrale Ausgleichstelle kann die nach Absatz 1 Buchstabe e erhaltenen Daten an die zuständigen AHV-Ausgleichskassen weitergeben.
+<sup>1bis</sup> Es übermittelt der Zentralen Ausgleichsstelle für die Durchführung der Erwerbsersatzordnung die Daten nach Artikel 9 Buchstaben a–c.[^15]
+
+<sup>2</sup> …[^16]
 
 <sup>3</sup> Das BASPO kann Stellen und Personen nach Absatz 1 sowie im Einzelfall weiteren Dritten auf Gesuch Daten nach Artikel 9 Buchstaben a–d und g in Form von elektronischen Datensätzen oder Listen bekannt gegeben, soweit die Stellen, Personen oder Dritten Aufgaben wahrnehmen, die den Zielen des SpoFöG entsprechen. Die Daten dürfen nicht zu kommerziellen Zwecken verwendet und nicht weitergeben werden.
 
@@ -147,7 +149,7 @@ Das Informationssystem für medizinische Daten dient der Gewährleistung des Arz
 
 ###### Art. 14 Daten
 
-Das Informationssystem für medizinische Daten enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die zur Erfüllung der Aufgaben nach Artikel 13 notwendig sind, insbesondere:[^14]
+Das Informationssystem für medizinische Daten enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die zur Erfüllung der Aufgaben nach Artikel 13 notwendig sind, insbesondere:[^17]
 
 - a. Personalien;
 - b. Daten über den Gesundheitszustand;
@@ -182,7 +184,7 @@ Das Informationssystem für leistungsdiagnostische Daten unterstützt die Durchf
 
 ###### Art. 18 Daten
 
-Das Informationssystem für leistungsdiagnostische Daten enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die zur Erfüllung der Aufgaben nach Artikel 17 notwendig sind, insbesondere:[^15]
+Das Informationssystem für leistungsdiagnostische Daten enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die zur Erfüllung der Aufgaben nach Artikel 17 notwendig sind, insbesondere:[^18]
 
 - a. Personalien;
 - b. Daten der Leistungsdiagnostik;
@@ -226,7 +228,7 @@ Das Informationssystem der Eidgenössischen Hochschule für Sport Magglingen (EH
 
 ###### Art. 22 Daten
 
-Das Informationssystem der EHSM enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die zur Erfüllung der Aufgaben nach Artikel 21 notwendig sind, insbesondere:[^16]
+Das Informationssystem der EHSM enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die zur Erfüllung der Aufgaben nach Artikel 21 notwendig sind, insbesondere:[^19]
 
 - a.
   Daten zu Dozentinnen und Dozenten und Lehrbeauftragten:
@@ -273,7 +275,7 @@ Das Informationssystem zur Kursevaluation dient dem BASPO zur Evaluation von Kur
 
 ###### Art. 26 Daten
 
-Das Informationssystem zur Kursevaluation enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die für die Evaluation der Kurse und Lehrveranstaltungen notwendig sind, insbesondere:[^17]
+Das Informationssystem zur Kursevaluation enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die für die Evaluation der Kurse und Lehrveranstaltungen notwendig sind, insbesondere:[^20]
 
 - a. Daten der einzelnen Kurse und Lehrveranstaltungen;
 - b. Personalien der Teilnehmerinnen und Teilnehmer, der Kursleiterinnen und Kursleiter sowie der Dozentinnen und Dozenten;
@@ -305,7 +307,7 @@ Das System kann zum Zweck der Übernahme von Kurs- und Lehrveranstaltungsdaten s
 
 ###### Art. 30 Zweck
 
-Das Informationssystem der nationalen Agentur zur Bekämpfung von Doping dient zur Erfüllung der Aufgaben nach dem SpoFöG[^18] im Bereich der Dopingbekämpfung, namentlich der:
+Das Informationssystem der nationalen Agentur zur Bekämpfung von Doping dient zur Erfüllung der Aufgaben nach dem SpoFöG[^21] im Bereich der Dopingbekämpfung, namentlich der:
 
 - a. Ausbildung, Beratung, Dokumentation, Forschung und Information;
 - b. Kontrolle und Ermittlung;
@@ -325,10 +327,10 @@ Das Informationssystem der nationalen Agentur zur Bekämpfung von Doping dient z
 
 ###### Art. 32 Daten
 
-Das Informationssystem der nationalen Agentur zur Bekämpfung von Doping enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die für die Dopingbekämpfung notwendig sind, insbesondere:[^19]
+Das Informationssystem der nationalen Agentur zur Bekämpfung von Doping enthält alle Personendaten und Informationen, einschliesslich besonders schützenswerter Personendaten, die für die Dopingbekämpfung notwendig sind, insbesondere:[^22]
 
 - a. Personalien der Sportlerin oder des Sportlers und Angaben zur Zugehörigkeit zu Sportverbänden;
-- b. Angaben zum Aufenthaltsort der Sportlerin oder des Sportlers, sofern sie oder er in einem Kontrollpool der nationalen Agentur zur Bekämpfung von Doping nach Artikel 19 Absatz 2 SpoFöG[^20] eingeteilt ist;
+- b. Angaben zum Aufenthaltsort der Sportlerin oder des Sportlers, sofern sie oder er in einem Kontrollpool der nationalen Agentur zur Bekämpfung von Doping nach Artikel 19 Absatz 2 SpoFöG[^23] eingeteilt ist;
 - c. Hinweise über Aktivitäten und Funktionen der Sportlerin oder des Sportlers sowie von Personen, die die Sportlerin oder den Sportler betreuen, trainieren oder behandeln;
 - d. medizinische Daten;
 - e. Ermittlungsdaten und Analysedaten von Dopingproben;
@@ -367,7 +369,7 @@ Die nationale Agentur zur Bekämpfung von Doping gibt Daten bekannt:
 - a. der betroffenen Person: die sie betreffenden Daten;
 - b. den behandelnden oder begutachtenden Personen;
 - c. nationalen und internationalen Sportorganisationen zur Durchführung und Auswertung von Kontrollen und zur Sanktionierung dopender Personen;
-- d. ausländischen oder internationalen Dopingbekämpfungsstellen im Rahmen von Artikel 25 SpoFöG[^21];
+- d. ausländischen oder internationalen Dopingbekämpfungsstellen im Rahmen von Artikel 25 SpoFöG[^24];
 - e. den zuständigen Polizei-, Strafverfolgungs- und Gerichtsbehörden im Zusammenhang mit Tatbeständen nach Artikel 22 SpoFöG.
 
 <sup>2</sup> Sie kann Daten, namentlich Daten für biologische Profile, für die Strafverfolgung nach Artikel 22 SpoFöG und für die privatrechtliche Sanktionierung von Dopingverstössen, zurückbehalten oder verzögert bekannt geben, sofern sie dies für die Dopingbekämpfung als notwendig erachtet.
@@ -381,7 +383,7 @@ Die nationale Agentur zur Bekämpfung von Doping gibt Daten bekannt:
 Die Daten des Systems dürfen so lange aufbewahrt werden, wie es der Bearbeitungszweck erfordert, längstens aber:
 
 - a. für Daten von Personen, die über eine Lizenz eines Sportverbands zur Teilnahme an Sportwettkämpfen verfügen: während zehn Jahren nach dem unwiderruflichen Verlust der Wettkampflizenz, längstens aber bis die betroffene Person das 70. Altersjahr vollendet hat;
-- b. für Daten aus Strafverfahren wegen Verstösse gegen das SpoFöG[^22], die aus dem Strafregister entfernt worden sind: bis die betroffene Person die Vernichtung der Daten verlangt;
+- b. für Daten aus Strafverfahren wegen Verstösse gegen das SpoFöG[^25], die aus dem Strafregister entfernt worden sind: bis die betroffene Person die Vernichtung der Daten verlangt;
 - c. für alle übrigen Daten: während zehn Jahren nach der letzten Bearbeitung.
 
 <sup>2</sup> Nicht mehr benötigte Daten werden mit den dazugehörigen Unterlagen dem Bundesarchiv angeboten. Vom Bundesarchiv als nicht archivwürdig beurteilte Daten und Unterlagen werden vernichtet.
@@ -400,7 +402,7 @@ Der Bundesrat erlässt die erforderlichen Bestimmungen über:
 
 ###### Art. 37 Aufhebung eines anderen Erlasses
 
-Das Bundesgesetz vom 17. Juni 2011[^23] über die Informationssysteme des Bundes im Bereich Sport wird aufgehoben.
+Das Bundesgesetz vom 17. Juni 2011[^26] über die Informationssysteme des Bundes im Bereich Sport wird aufgehoben.
 
 ###### Art. 38 Inkrafttreten
 
@@ -408,7 +410,7 @@ Das Bundesgesetz vom 17. Juni 2011[^23] über die Informationssysteme des Bundes
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. November 2016[^24]
+Datum des Inkrafttretens: 1. November 2016[^27]
 
 [^1]: SR 101
 [^2]: BBl 2014 9587
@@ -423,14 +425,17 @@ Datum des Inkrafttretens: 1. November 2016[^24]
 [^11]: SR 415.0
 [^12]: SR 415.0
 [^13]: SR 415.0
-[^14]: Fassung gemäss Anhang 1 Ziff. II 34 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^15]: Fassung gemäss Anhang 1 Ziff. II 34 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^16]: Fassung gemäss Anhang 1 Ziff. II 34 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^14]: Aufgehoben durch Anhang Ziff. 2 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), mit Wirkung seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^15]: Eingefügt durch Anhang Ziff. 2 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^16]: Aufgehoben durch Anhang Ziff. 2 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), mit Wirkung seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
 [^17]: Fassung gemäss Anhang 1 Ziff. II 34 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^18]: SR 415.0
+[^18]: Fassung gemäss Anhang 1 Ziff. II 34 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^19]: Fassung gemäss Anhang 1 Ziff. II 34 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^20]: SR 415.0
+[^20]: Fassung gemäss Anhang 1 Ziff. II 34 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^21]: SR 415.0
-[^22]: SR 415.0
-[^23]: [AS 2012 4639]
-[^24]: BRB vom 12. Oktober 2016
+[^22]: Fassung gemäss Anhang 1 Ziff. II 34 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^23]: SR 415.0
+[^24]: SR 415.0
+[^25]: SR 415.0
+[^26]: [AS 2012 4639]
+[^27]: BRB vom 12. Oktober 2016
