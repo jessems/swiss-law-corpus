@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/802"
 title: "Ordonnance de l’OFAG du 30 novembre 2021 sur l’estimation et la classification des animaux des espèces bovine, porcine, chevaline, ovine et caprine (OESC-OFAG)"
 short: "OESC-OFAG"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-802-20220101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-802-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OFAG<br>sur l’estimation et la classification des animaux<br
 
 (OESC-OFAG)
 
-du 30 novembre 2021 (Etat le 1<sup>er</sup> janvier 2022)
+du 30 novembre 2021 (État le 1<sup>er</sup> janvier 2025)
 
 L’Office fédéral de l’agriculture (OFAG),
 
@@ -108,14 +108,13 @@ Compte tenu de l’âge, du sexe et des possibilités de mise en valeur des demi
 
 | Catégorie | Abréviation |
 |---|---|
-| taureaux sans pelles | MT |
-| taureaux plus âgés à partir de 1 pelle et bœufs à partir de 5 pelles | MA |
-| bœufs jusqu’à 4 pelles au maximum | OB |
-| génisses jusqu’à 4 pelles au maximum | RG |
-| génisses/jeunes vaches, vaches jusqu’à 4 pelles au maximum et génisses à partir de 5 pelles | RV |
-| vaches | VK |
-| jeune bétail | JB |
-| veaux | KV |
+| veaux jusqu’à 240 jours | KV |
+| jeune bétail jusqu’à 300 jours, si les animaux sont destinés à l’engraissement; catégorisation valable seulement pour les marchés publics surveillés | JB |
+| taureaux, de 241 à 540 jours | MT |
+| taureaux de plus de 540 jours et bœufs de plus de 730 jours | MA |
+| bœufs, de 241 à 730 jours | OB |
+| génisses n’ayant pas encore vêlé, de 241 à 900 jours | RG |
+| vaches et génisses de plus de 900 jours et génisses ayant vêlé, jusqu’à 900 jours | VK |
 
 ### 2.2 Détermination de la classe commerciale
 
@@ -289,10 +288,9 @@ Compte tenu de l’âge, du sexe et des possibilités de mise en valeur des demi
 
 | Catégorie | Abréviation |
 |---|---|
-| agneaux sans pelles | LA |
-| moutons avec 2 pelles | SM 2 |
-| moutons avec 4 pelles et sujets plus âgés | SM 4-8 |
-| agneaux de pâturage sans pelles (seulement valable pour les marchés publics surveillés) | WP |
+| agneaux jusqu’à 420 jours | LA |
+| moutons de plus de 420 jours | SM |
+| agneaux de pâturage, si les animaux sont destinés à l’engraissement; catégorisation valable seulement pour les marchés publics surveillés | WP |
 
 ### 2.2 Détermination de la classe commerciale
 
@@ -390,7 +388,7 @@ Annexe 6
 |---|---|---|
 | Veaux | KV | 347 |
 | Animaux d’étal | MT/OB/RG | 373 |
-| Animaux destinés à la transformation | MA/RV/VK | 275 |
+| Animaux destinés à la transformation | MA/VK | 275 |
 | Total | – | 995 |
 
 - 4. Gradation de la comparaison des valeurs mesurées
@@ -420,7 +418,7 @@ Annexe 6
 | ≥ 2 degrés de différence | –30 | –15 |
 
 - 6. Exigences minimales pour la comparaison des valeurs mesurées
-- 6.1 Dans les trois groupes d’évaluation validés, les veaux (KV), les animaux d’étal (MT/OB/RG) et les animaux destinés à la transformation (MA/RV/VK), le score minimum pour la charnure et le tissu gras doit être atteint pour que la validation soit obtenue.
+- 6.1 Dans les trois groupes d’évaluation validés, les veaux (KV), les animaux d’étal (MT/OB/RG) et les animaux destinés à la transformation (MA/VK), le score minimum pour la charnure et le tissu gras doit être atteint pour que la validation soit obtenue.
 - 6.2 Le score minimum additionné pour la validation de l’appareil est:
 
 | Charnure | au moins 75 % du nombre maximum de points issus de la comparaison des valeurs mesurées |
