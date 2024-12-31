@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Ordonnance du 23 septembre 2016 sur le système électronique de gestion de personnes, de dossiers et d'affaires de l'Office fédéral de la justice (Ordonnance GPDA)"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-555-20240101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-555-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système électronique de gestion de personnes, de dossiers
 
 (Ordonnance GPDA)
 
-du 23 septembre 2016 (État le 1<sup>er</sup> janvier 2024)
+du 23 septembre 2016 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -120,7 +120,7 @@ L’OFJ peut régler la conversion de documents dans le règlement de traitement
 
 Les unités organisationnelles ci-après du Secrétariat d’État aux migrations ont accès en ligne aux données d’identité des personnes qui font l’objet de la part de l’OFJ d’un traitement des données dans le domaine de l’entraide judiciaire internationale en matière pénale:
 
-- a. domaine de direction Immigration et intégration: dans la division Nationalité, les sections Naturalisation Suisse alémanique 1 et 2, et la section Naturalisation Suisse romande et Tessin; dans la division Entrée, la section Identification et Consultation des visas;
+- a.[^9] domaine de direction Immigration et intégration: division Nationalité et division Identification et vérification de sécurité;
 - b. domaine de direction Planification et ressources: dans la section Gestion des documents, les services Gestion des données Immigration et intégration et Gestion des données Asile et retour;
 - c. domaine de direction Asile.
 
@@ -140,7 +140,7 @@ Les unités organisationnelles ci-après de l’Office fédéral de la police on
 
 ###### Art. 11 Service de renseignement de la Confédération
 
-Les unités organisationnelles du Service de renseignement de la Confédération qui sont compétentes pour l’exécution de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^9] ont accès en ligne à l’identité des personnes qui font l’objet de la part de l’OFJ d’un traitement des données dans le domaine de l’entraide judiciaire internationale en matière pénale.
+Les unités organisationnelles du Service de renseignement de la Confédération qui sont compétentes pour l’exécution de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^10] ont accès en ligne à l’identité des personnes qui font l’objet de la part de l’OFJ d’un traitement des données dans le domaine de l’entraide judiciaire internationale en matière pénale.
 
 # Section 5 Communication de données à d’autres autorités
 
@@ -152,7 +152,7 @@ Les unités organisationnelles du Service de renseignement de la Confédération
 
 <sup>3</sup> Toute communication de données doit être consignée dans le système.
 
-# Section 6 Exactitude des données, sécurité de l’information, durée de conservation, archivage et statistique[^10]
+# Section 6 Exactitude des données, sécurité de l’information, durée de conservation, archivage et statistique[^11]
 
 ###### Art. 13 Exactitude des données
 
@@ -160,23 +160,23 @@ Les unités organisationnelles du Service de renseignement de la Confédération
 
 <sup>2</sup> Les données inexactes sont rectifiées d’office.
 
-###### Art. 14 Sécurité des données et de l’information[^11]
+###### Art. 14 Sécurité des données et de l’information[^12]
 
 <sup>1</sup>
 
-La sécurité des données et de l’information est régie par:[^12]
+La sécurité des données et de l’information est régie par:[^13]
 
-- a.[^13] l’ordonnance du 31 août 2022 sur la protection des données[^14];
-- b.[^15] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^16];
-- c.[^17] …
+- a.[^14] l’ordonnance du 31 août 2022 sur la protection des données[^15];
+- b.[^16] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^17];
+- c.[^18] …
 
-<sup>2</sup> En dérogation à l’art. 12, al. 2, de l’ordonnance GEVER du 30 novembre 2012[^18], les documents enregistrés dans le système ne sont pas chiffrés; ils sont cependant techniquement protégés contre les accès non autorisés.
+<sup>2</sup> En dérogation à l’art. 12, al. 2, de l’ordonnance GEVER du 30 novembre 2012[^19], les documents enregistrés dans le système ne sont pas chiffrés; ils sont cependant techniquement protégés contre les accès non autorisés.
 
 ###### Art. 15 Journalisation
 
 <sup>1</sup> Tout accès à des données ou traitement de données dans le système doit faire l’objet d’une journalisation électronique.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant deux ans, séparément du système dans lequel les données personnelles sont traitées.[^19]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant deux ans, séparément du système dans lequel les données personnelles sont traitées.[^20]
 
 ###### Art. 16 Durée de conservation et archivage
 
@@ -186,7 +186,7 @@ La sécurité des données et de l’information est régie par:[^12]
 
 ###### Art. 17 Statistiques
 
-<sup>1</sup> L’utilisation à des fins de statistique de données personnelles enregistrées dans le système est régie par l’art. 39 de la loi fédérale du 25 septembre 2020 sur la protection des données[^20].[^21]
+<sup>1</sup> L’utilisation à des fins de statistique de données personnelles enregistrées dans le système est régie par l’art. 39 de la loi fédérale du 25 septembre 2020 sur la protection des données[^21].[^22]
 
 <sup>2</sup> Les données utilisées et publiées à des fins de statistique doivent être présentées sous une forme qui empêche toute identification des personnes concernées.
 
@@ -194,7 +194,7 @@ La sécurité des données et de l’information est régie par:[^12]
 
 ###### Art. 18 Abrogation d’un autre acte
 
-L’ordonnance PAGIRUS du 16 décembre 2009[^22] est abrogée.
+L’ordonnance PAGIRUS du 16 décembre 2009[^23] est abrogée.
 
 ###### Art. 19 Dispositions transitoires
 
@@ -207,11 +207,11 @@ Les données suivantes sont saisies dans le nouveau système en vertu de la pré
 - a. toutes les données électroniques de PAGIRUS;
 - b. les documents papier nécessaires à la poursuite d’une procédure.
 
-<sup>3</sup> Les documents relevant des dossiers PAGIRUS qui sont saisis dans le nouveau système sont soumis au nouveau droit. La numérisation des documents papier est notamment régie par l’art. 10 de l’ordonnance GEVER du 30 novembre 2012[^23] et par les dispositions du règlement de traitement relatives à la conversion de documents.
+<sup>3</sup> Les documents relevant des dossiers PAGIRUS qui sont saisis dans le nouveau système sont soumis au nouveau droit. La numérisation des documents papier est notamment régie par l’art. 10 de l’ordonnance GEVER du 30 novembre 2012[^24] et par les dispositions du règlement de traitement relatives à la conversion de documents.
 
 <sup>4</sup> Les autres dossiers papier PAGIRUS et les documents qu’ils contiennent restent soumis à l’ancien droit.
 
-###### Art. 19a[^24] Disposition transitoire relative à la modification du 2 novembre 2022
+###### Art. 19a[^25] Disposition transitoire relative à la modification du 2 novembre 2022
 
 Les données de l’ancien registre des donneurs de sperme sont migrées dans le système et sont ensuite détruites dans l’ancien registre.
 
@@ -227,19 +227,20 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2016.
 [^6]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).
 [^7]: RS 810.112.2
 [^8]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
-[^9]: RS 120
-[^10]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 717).
+[^10]: RS 120
 [^11]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
 [^12]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^13]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^14]: RS 235.11
-[^15]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^16]: RS 128.1
-[^17]: Abrogée par l’annexe ch. 16 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
-[^18]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
-[^19]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^20]: RS 235.1
-[^21]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^22]: [RO 2010 1, 2012 6731 annexe ch. 5, 2014 3789 ch. I 3]
-[^23]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
-[^24]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).
+[^13]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^14]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^15]: RS 235.11
+[^16]: Nouvelle teneur selon l’annexe 2 ch. II 16 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^17]: RS 128.1
+[^18]: Abrogée par l’annexe ch. 16 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^19]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^20]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^21]: RS 235.1
+[^22]: Nouvelle teneur selon l’annexe 2 ch. II 39 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^23]: [RO 2010 1, 2012 6731 annexe ch. 5, 2014 3789 ch. I 3]
+[^24]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^25]: Introduit par le ch. I de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 648).

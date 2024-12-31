@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Ordinanza del 23 settembre 2016 sul sistema elettronico di gestione delle persone, degli atti e delle pratiche dell'Ufficio federale di giustizia (Ordinanza EGPAP)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2016-555-20240101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2016-555-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema elettronico di gestione delle persone, degli atti<br>e 
 
 (Ordinanza EGPAP)
 
-del 23 settembre 2016 (Stato 1° gennaio 2024)
+del 23 settembre 2016 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -120,7 +120,7 @@ L’UFG può disciplinare il cambio del supporto nel regolamento sul trattamento
 
 Le seguenti unità organizzative della Segreteria di Stato della migrazione possono accedere in linea alle generalità delle persone i cui dati sono trattati dall’UFG nell’ambito dell’assistenza giudiziaria internazionale in materia penale:
 
-- a. ambito direzionale Immigrazione e integrazione: divisione Cittadinanza, sezione Cittadinanza Svizzera tedesca 1, sezione Cittadinanza Svizzera tedesca 2 e sezione Cittadinanza Svizzera francese e Ticino; divisione Entrata, sezione Identificazione e Consultazione Visti;
+- a.[^9] ambito direzionale Immigrazione e integrazione: divisione Cittadinanza e divisione Identificazione e controlli di sicurezza;
 - b. ambito direzionale Pianificazione e risorse: sezione Gestione dei documenti, servizio Gestione dei documenti Immigrazione e integrazione,servizio Gestione dei dati Asilo e ritorno;
 - c. ambito direzionale Asilo.
 
@@ -140,7 +140,7 @@ Le seguenti unità organizzative dell’Ufficio federale di polizia possono acce
 
 ###### Art. 11 Servizio delle attività informative della Confederazione
 
-Le unità organizzative del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 21 marzo 1997[^9] sulle misure per la salvaguardia della sicurezza interna possono accedere in linea alle generalità delle persone i cui dati sono trattati dall’UFG nel campo d’applicazione dell’assistenza giudiziaria internazionale in materia penale.
+Le unità organizzative del Servizio delle attività informative della Confederazione competenti per l’esecuzione della legge federale del 21 marzo 1997[^10] sulle misure per la salvaguardia della sicurezza interna possono accedere in linea alle generalità delle persone i cui dati sono trattati dall’UFG nel campo d’applicazione dell’assistenza giudiziaria internazionale in materia penale.
 
 # Sezione 5: Comunicazione di dati ad altre autorità
 
@@ -152,7 +152,7 @@ Le unità organizzative del Servizio delle attività informative della Confedera
 
 <sup>3</sup> Ogni forma di comunicazione va indicata nel sistema.
 
-# Sezione 6: Correttezza dei dati, sicurezza delle informazioni, durata di conservazione, archiviazione e statistica[^10]
+# Sezione 6: Correttezza dei dati, sicurezza delle informazioni, durata di conservazione, archiviazione e statistica[^11]
 
 ###### Art. 13 Correttezza dei dati
 
@@ -160,23 +160,23 @@ Le unità organizzative del Servizio delle attività informative della Confedera
 
 <sup>2</sup> I dati inesatti sono rettificati d’ufficio.
 
-###### Art. 14 Sicurezza dei dati e delle informazioni[^11]
+###### Art. 14 Sicurezza dei dati e delle informazioni[^12]
 
 <sup>1</sup>
 
-La sicurezza dei dati e delle informazioni è retta:[^12]
+La sicurezza dei dati e delle informazioni è retta:[^13]
 
-- a.[^13] dall’ordinanza del 31 agosto 2022<sup>[^14]</sup> sulla protezione dei dati;
-- b.[^15] dall’ordinanza dell’8 novembre 2023[^16] sulla sicurezza delle informazioni;
-- c.[^17] ...
+- a.[^14] dall’ordinanza del 31 agosto 2022<sup>[^15]</sup> sulla protezione dei dati;
+- b.[^16] dall’ordinanza dell’8 novembre 2023[^17] sulla sicurezza delle informazioni;
+- c.[^18] ...
 
-<sup>2</sup> In deroga all’articolo 12 capoverso 2 dell’ordinanza GEVER del 30 novembre 2012[^18] i documenti nel sistema non sono criptati; sono tuttavia protetti da accessi non autorizzati mediante misure tecniche.
+<sup>2</sup> In deroga all’articolo 12 capoverso 2 dell’ordinanza GEVER del 30 novembre 2012[^19] i documenti nel sistema non sono criptati; sono tuttavia protetti da accessi non autorizzati mediante misure tecniche.
 
 ###### Art. 15 Verbalizzazione
 
 <sup>1</sup> Ogni accesso e trattamento di dati nel sistema deve essere verbalizzato elettronicamente.
 
-<sup>2</sup> I verbali sono conservati per due anni separatamente dal sistema in cui sono trattati i dati personali.[^19]
+<sup>2</sup> I verbali sono conservati per due anni separatamente dal sistema in cui sono trattati i dati personali.[^20]
 
 ###### Art. 16 Durata di conservazione e archiviazione
 
@@ -186,7 +186,7 @@ La sicurezza dei dati e delle informazioni è retta:[^12]
 
 ###### Art. 17 Statistica
 
-<sup>1</sup> L’utilizzazione dei dati personali rilevati nel sistema per scopi statistici è retto dall’articolo 39 della legge federale del 25 settembre 2020[^20] sulla protezione dei dati.[^21]
+<sup>1</sup> L’utilizzazione dei dati personali rilevati nel sistema per scopi statistici è retto dall’articolo 39 della legge federale del 25 settembre 2020[^21] sulla protezione dei dati.[^22]
 
 <sup>2</sup> I dati utilizzati e pubblicati per scopi statistici devono essere trattati in modo da rendere impossibile risalire alle persone in questione.
 
@@ -194,7 +194,7 @@ La sicurezza dei dati e delle informazioni è retta:[^12]
 
 ###### Art. 18 Abrogazione di un altro atto normativo
 
-L’ordinanza PAGIRUS del 16 dicembre 2009[^22] è abrogata.
+L’ordinanza PAGIRUS del 16 dicembre 2009[^23] è abrogata.
 
 ###### Art. 19 Disposizioni transitorie
 
@@ -207,11 +207,11 @@ Sono rilevati elettronicamente nel sistema secondo la presente ordinanza e cance
 - a. tutti i dati disponibili in PAGIRUS in formato elettronico;
 - b. i documenti cartacei necessari per l’ulteriore trattamento di un caso.
 
-<sup>3</sup> I documenti dei dossier PAGIRUS rilevati elettronicamente nel sistema soggiacciono al nuovo diritto. Al rilevamento elettronico di documenti cartacei si applicano in particolare l’articolo 10 dell’ordinanza GEVER del 30 novembre 2012[^23] e le pertinenti disposizioni del regolamento sul trattamento concernenti il cambio di supporto.
+<sup>3</sup> I documenti dei dossier PAGIRUS rilevati elettronicamente nel sistema soggiacciono al nuovo diritto. Al rilevamento elettronico di documenti cartacei si applicano in particolare l’articolo 10 dell’ordinanza GEVER del 30 novembre 2012[^24] e le pertinenti disposizioni del regolamento sul trattamento concernenti il cambio di supporto.
 
 <sup>4</sup> I rimanenti dossier cartacei PAGIRUS con i documenti che ancora contengono continuano a essere assoggettati al diritto anteriore.
 
-###### Art. 19a[^24] Disposizione transitoria della modifica del 2 novembre 2022
+###### Art. 19a[^25] Disposizione transitoria della modifica del 2 novembre 2022
 
 I dati contenuti nel precedente registro dei donatori di sperma sono trasferiti nel sistema e successivamente eliminati dal precedente registro.
 
@@ -222,24 +222,25 @@ La presente ordinanza entra in vigore il 1° novembre 2016.
 [^1]: RS 172.010
 [^2]: RS 351.1
 [^3]: RS 810.11
-[^4]: Nuovo testo giusta l’all. 2 n. II 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568, 648).
+[^4]: Nuovo testo giusta l’all. 2 cifra II n. 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568, 648).
 [^5]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
-[^6]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
+[^6]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
 [^7]: RS 810.112.2
 [^8]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
-[^9]: RS 120
-[^10]: Nuovo testo giusta l’all. 2 n. II 16 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^11]: Nuovo testo giusta l’all. 2 n. II 16 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^12]: Nuovo testo giusta l’all. 2 n. II 16 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^13]: Nuovo testo giusta l’all. 2 n. II 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^14]: RS 235.11
-[^15]: Nuovo testo giusta l’all. 2 n. II 16 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^16]: RS 128.1
-[^17]: Abrogata dall’all. n. 16 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^18]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
-[^19]: Nuovo testo giusta l’all. 2 n. II 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^20]: RS 235.1
-[^21]: Nuovo testo giusta l’all. 2 n. II 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^22]: [RU 2010 1, 2012 6731 all. n. 5, 2014 3789 I 3]
-[^23]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
-[^24]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
+[^9]: Nuovo testo giusta la cifra I dell’O del 27 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 717).
+[^10]: RS 120
+[^11]: Nuovo testo giusta l’all. 2 cifra II n. 16 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^12]: Nuovo testo giusta l’all. 2 cifra II n. 16 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^13]: Nuovo testo giusta l’all. 2 cifra II n. 16 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^14]: Nuovo testo giusta l’all. 2 cifra II n. 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^15]: RS 235.11
+[^16]: Nuovo testo giusta l’all. 2 cifra II n. 16 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^17]: RS 128.1
+[^18]: Abrogata dall’all. n. 16 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^19]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^20]: Nuovo testo giusta l’all. 2 cifra II n. 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^21]: RS 235.1
+[^22]: Nuovo testo giusta l’all. 2 cifra II n. 39 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^23]: [RU 2010 1, 2012 6731 all. n. 5, 2014 3789 I 3]
+[^24]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^25]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 648).
