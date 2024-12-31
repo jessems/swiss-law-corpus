@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/560"
 title: "Verordnung vom 22. September 2023 über die Militärluftfahrt (Militärluftfahrtverordnung, MLFV)"
 short: "MLFV"
 lang: "de"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/560/20231101/de/xml/fedlex-data-admin-ch-eli-cc-2023-560-20231101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/560/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2023-560-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,9 +15,7 @@ Verordnung<br>über die Militärluftfahrt
 
 (Militärluftfahrtverordnung, MLFV)
 
-vom 22. September 2023
-
-(Stand am 1. November 2023)
+vom 22. September 2023 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -304,9 +302,9 @@ Die MAA richtet ein Meldesystem für Meldungen von Ereignissen ein, für die kei
 
 # 7. Abschnitt: Sicherheitsuntersuchung von Zwischenfällen
 
-###### Art. 40 Zweck und Gegenstand der Sicherheitsuntersuchung
+###### Art. 40[^10] Zweck und Gegenstand der Sicherheitsuntersuchung
 
-Bei Unfällen und schweren Vorfällen in der Militärluftfahrt wird eine Sicherheitsuntersuchung durchgeführt. Diese umfasst die technischen, betrieblichen, menschlichen, organisatorischen und systemischen Umstände, die zum Unfall oder schweren Vorfall geführt haben.
+Bei Unfällen und schweren Vorfällen in der Militärluftfahrt wird eine Sicherheitsuntersuchung durchgeführt. Diese dient der Verhütung von weiteren Zwischenfällen und umfasst die technischen, betrieblichen, menschlichen, organisatorischen und systemischen Umstände, die zum Unfall oder schweren Vorfall geführt haben.
 
 ###### Art. 41 Zuständige Stelle
 
@@ -314,7 +312,7 @@ Die zuständige Stelle für die Sicherheitsuntersuchung von Unfällen und schwer
 
 ###### Art. 42 Koordination mit anderen Behörden
 
-<sup>1</sup> Die Untersuchung erfolgt unabhängig von einem Verfahren der militärischen oder zivilen Strafbehörden oder einem Administrativverfahren.
+<sup>1</sup> Die Sicherheitsuntersuchung erfolgt unabhängig von einem Verfahren der militärischen oder zivilen Strafbehörden oder einem Administrativverfahren.[^11]
 
 <sup>2</sup> Das DASIB und die Strafverfolgungs- sowie die Administrativbehörden koordinieren ihre Tätigkeiten.
 
@@ -328,30 +326,34 @@ Die von einer Person im Rahmen einer Sicherheitsuntersuchung erteilten Auskünft
 
 Das DASIB hat folgende Aufgaben:
 
-- a. es untersucht Unfälle und schwere Vorfälle in der Militärluftfahrt;
-- b. es kann andere Zwischenfälle untersuchen, wenn zu vermuten ist, dass eine Untersuchung wichtige Erkenntnisse zur Verhütung von weiteren Zwischenfällen bringen kann;
+- a.[^12] es untersucht Unfälle und schwere Vorfälle von Militärluftfahrzeugen, sofern die Sicherheitsuntersuchung der Verhütung von weiteren Zwischenfällen dienen kann;
+- b.[^13] es kann andere Zwischenfälle untersuchen, wenn zu vermuten ist, dass eine Sicherheitsuntersuchung wichtige Erkenntnisse zur Verhütung von weiteren Zwischenfällen bringen kann;
 - c. es bestimmt die Ziele und Schwerpunkte seiner Tätigkeiten;
 - d. es sorgt für ein wirksames Qualitätssicherungssystem.
 
-###### Art. 45 Untersuchungshandlungen
+###### Art. 45[^14] Untersuchungshandlungen
 
-<sup>1</sup> Das DASIB nimmt die notwendigen Untersuchungshandlungen vor. Es kann darauf verzichten, wenn diese unverhältnismässig hohe Kosten verursachen würden.
+<sup>1</sup> Das DASIB leitet eine Voruntersuchung ein. Mit der Voruntersuchung wird abgeklärt, ob eine Untersuchung der Verhütung von weiteren Zwischenfällen dienen kann.
 
-<sup>2</sup> Es kann externe Sachverständige mit der Bearbeitung von besonderen Fachfragen beauftragen.
+<sup>2</sup> Wird eine Sicherheitsuntersuchung eröffnet, nimmt das DASIB die notwendigen Untersuchungshandlungen vor. Es kann darauf verzichten, wenn diese unverhältnismässig hohe Kosten verursachen würden.
 
-<sup>3</sup> Es kann von den am Vorfall beteiligten Unternehmen oder den Organen der Flugsicherung elektronische Aufzeichnungen in einer Form verlangen, in der sie ohne besonderen technischen Aufwand lesbar sind.
+<sup>3</sup> Es kann externe Sachverständige mit der Bearbeitung von besonderen Fachfragen beauftragen.
 
-<sup>4</sup> Es kann eine Untersuchung abschliessen, wenn aufgrund der ersten Untersuchungshandlungen feststeht, dass weitere Untersuchungshandlungen keine zweckdienlichen Erkenntnisse erbringen.
+<sup>4</sup> Es kann von den am Vorfall beteiligten Unternehmen oder den Organen der Flugsicherung elektronische Aufzeichnungen in einer Form verlangen, in der sie ohne besonderen technischen Aufwand lesbar sind.
 
-###### Art. 46 Untersuchungsbericht
+<sup>5</sup> Stellt das DASIB während der Sicherheitsuntersuchung fest, dass mit dieser keine weiteren Zwischenfälle verhütet werden können, stellt es sie ein. Es hält die Gründe dafür fest und publiziert diese.
 
-<sup>1</sup> Das DASIB fasst die Ergebnisse der Untersuchung in einem Schlussbericht zusammen. Wurden Sicherheitsmängel festgestellt, so enthält der Schlussbericht entsprechende Sicherheitsempfehlungen.
+###### Art. 46[^15] Untersuchungsbericht
 
-<sup>2</sup> Es kann Untersuchungen nach Artikel 45 Absatz 4 mit einem summarischen Bericht abschliessen, welcher Auskunft über den Hergang des Zwischenfalls, allfällige weitere Abklärungen und Schlussfolgerungen gibt.
+<sup>1</sup> Wird eine Sicherheitsuntersuchung eröffnet, erstattet das DASIB einen Vorbericht.
+
+<sup>2</sup> Das DASIB kann vor Abschluss der Sicherheitsuntersuchung wesentliche Untersuchungsergebnisse, die für die Verhütung von Zwischenfällen von Bedeutung sind und Sofortmassnahmen erfordern könnten, den für die Aufsicht zuständigen Stellen sowie den direkt Betroffenen kommunizieren.
+
+<sup>3</sup> Das DASIB fasst nach Abschluss der Sicherheitsuntersuchung die Untersuchungsergebnisse in einem Abschlussbericht zusammen. Wurden Sicherheitsdefizite festgestellt, so enthält der Abschlussbericht entsprechende Sicherheitsempfehlungen. Das DASIB kann in den Abschlussberichten Sicherheitshinweise an die betroffenen Unternehmen und Organisationen richten.
 
 ###### Art. 47 Zwangsmassnahmen
 
-Das DASIB kann die Massnahmen nach den Artikeln 31–34 und 36 der Verordnung vom 17. Dezember 2014[^10] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen anordnen.
+Das DASIB kann die Massnahmen nach den Artikeln 31–34 und 36 der Verordnung vom 17. Dezember 2014[^16] über die Sicherheitsuntersuchung von Zwischenfällen im Verkehrswesen anordnen.
 
 # 8. Abschnitt: Schlussbestimmungen
 
@@ -377,7 +379,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^11]
+...[^17]
 
 [^1]: SR 748.0
 [^2]: Die Artikel werden zu einem späteren Zeitpunkt in Kraft gesetzt (Art. 50, Abs. 2).
@@ -388,5 +390,11 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: SR 748.131.1
 [^8]: Der Artikel wird zu einem späteren Zeitpunkt in Kraft gesetzt (Art. 50, Abs. 2).
 [^9]: European Defence Agency: European Military Airworthiness Document (EMAD) on the use of EASA’s General Acceptable Means of Compliance for Airworthiness of Products Parts and Appliances (AMC 20) in the Military Environment. (EMAD 20, Edition 2.0 vom 28.01.2022).
-[^10]: SR 742.161
-[^11]: Die Änd. können unter AS 2023 560 konsultiert werden.
+[^10]: Fassung gemäss Anhang Ziff. 2 der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^11]: Fassung gemäss Anhang Ziff. 2 der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^12]: Fassung gemäss Anhang Ziff. 2 der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^13]: Fassung gemäss Anhang Ziff. 2 der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^14]: Fassung gemäss Anhang Ziff. 2 der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^15]: Fassung gemäss Anhang Ziff. 2 der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^16]: SR 742.161
+[^17]: Die Änd. können unter AS 2023 560 konsultiert werden.
