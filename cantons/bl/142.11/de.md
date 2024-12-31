@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/248418/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252399/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Finanz- und Kirchendirektion (Do FKD)
-Vom 10. Mai 2022 (Stand 1. Juli 2024)
+Vom 10. Mai 2022 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und auf das Gesetz über die Organisation des Regierungsrats
@@ -159,20 +159,30 @@ und c.
 
 GS 2022.051
 
+4
+
 142.11
 
-4
 2 Organisation der Dienststellen
 2.1 Generalsekretariat (GS FKD) *
 § 8
 Organisation
 1
-Das Generalsekretariat ist wie folgt gegliedert:
-a. * Stab
-b. * Personal;
-c. * Stabsstelle Gemeinden;
-d. * Digitale Transformation.
-
+Das Generalsekretariat ist in folgende Fachbereiche gegliedert:
+a.
+Kommunikation;
+b.
+Recht und Finanzen;
+c.
+Personal;
+d.
+Gemeinden, bestehend aus dem Kompetenzzentrum Gemeindefinanzen
+und dem Kompetenzzentrum Gemeinderecht;
+e.
+Digitale Transformation.
+2
+Die Generalsekretärin bzw. der Generalsekretär bildet zusammen mit den
+Leitungen Kommunikation und Recht und Finanzen den Stab. *
 § 9
 Aufgaben
 1
@@ -193,9 +203,20 @@ f.
 Wahrnehmung der Aufgaben im Zusammenhang mit den Landeskirchen
 und Religionsgemeinschaften sowie der Aufsicht über die «Stiftung Kirchengut» im Auftrag des Regierungsrats;
 g. * Kompetenzzentrum für Kommunikation und Medienpolitik;
-h. * Digitale Transformation und Organisationsentwicklung in der Direktion.
+h. * digitale Transformation und Organisationsentwicklung in der Direktion;
+i. * Kompetenzzentrum für Gemeindefinanzen (Finanzausgleich und Aufgabenteilung, Gemeinderechnungslegung und Gemeindefinanzaufsicht);
+j. * Weiterentwicklung der Ergänzungsleistungen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+142.11
+
+5
 2.2 Gleichstellung BL *
 2.2.1 Fachstelle für Gleichstellung von Frau und Mann (GfFM) *
+
 § 10
 Organisation
 1
@@ -209,25 +230,14 @@ Aufgaben
 Die Fachstelle hat insbesondere folgende Aufgaben:
 a.
 Erarbeitung der Grundsätze für die Gleichstellungspolitik;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.051
-
-5
-
-142.11
-
 b.
-
 Beratung und Unterstützung der Direktionen, der Gerichte und Dritter
 beim Vollzug;
+c.
 Entwicklung von Programmen und Massnahmen zur Förderung der
 Gleichstellung durch Dritte;
-Koordination und Monitoring.
-
-c.
 d.
-
+Koordination und Monitoring.
 2.2.2 Anlaufstelle für die Rechte von Menschen mit Behinderungen
 (BehiF) *
 § 11a * Organisation
@@ -246,6 +256,15 @@ b.
 Verwaltung;
 c.
 Förderung des Bewusstseins für die Rechte von Menschen mit Behinderungen in Staat, Wirtschaft und Gesellschaft.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+6
+
+142.11
+
 2.2.3 Gemeinsame Bestimmungen *
 § 11c * Koordination und Synergien
 1
@@ -261,14 +280,6 @@ a.
 Regierungscontrolling;
 b.
 Finanz- und Volkswirtschaft;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.051
-
-6
-
-142.11
-
 c.
 Finanzen und Tresorerie;
 d.
@@ -296,6 +307,15 @@ Nationaler Finanzausgleich;
 f.
 Führung der Tresorerie;
 g. * Betrieb und Weiterentwicklung der direktionsübergreifenden Finanzfachapplikationen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+7
+
+142.11
+
 2.4 Steuerverwaltung (STV) *
 § 14
 Organisation
@@ -321,22 +341,18 @@ d.
 Juristische Personen;
 e.
 Revisorat;
-f. * Services und Projekte:
+*
+f.
+Services und Projekte:
 1.
 Kanzlei,
 2.
 Registratur,
 3.
 Stammdatenbewirtschaftung,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.051
-
-7
-
-142.11
-
-4. * Informatik;
+*
+4.
+Informatik;
 g.
 Spezialsteuern;
 h.
@@ -349,7 +365,9 @@ Inkasso,
 Buchhaltung,
 4.
 Verlustscheinbewirtschaftung,
-5. * Erlasswesen (administrative Unterstellung);
+*
+5.
+Erlasswesen (administrative Unterstellung);
 i.
 Quellensteuer.
 2
@@ -365,23 +383,35 @@ Prüfen der Steuererklärungen und Veranlagen von natürlichen und juristischen 
 c.
 Veranlagen der Grundstückgewinn- und Handänderungssteuer sowie der
 Erbschafts- und Schenkungssteuer (Spezialsteuern);
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+8
+
+142.11
+
 d.
+
 Bezug der Staatssteuer, der direkten Bundessteuer, der Spezialsteuern
 sowie der Gemeindesteuer im Auftrag von Gemeinden;
-e.
 zentrale Bewirtschaftung der Verlustscheine für alle Dienststellen des
 Kantons;
-f.
 Bearbeiten und Bezug der Quellensteuer;
-g.
 Bearbeiten des Meldewesens und Verkehr mit Amtsstellen sowie mit der
 Eidgenössischen Steuerverwaltung;
-h.
 Weiterentwicklung und Anpassung der Steuergesetze;
-i.
 Betreuen und Unterstützen der Gemeindesteuerämter;
-j.
 Ausbau und Weiterentwicklung der Dienstleistungen mit Fokus auf Digitalisierung des Angebots und der Prozesse.
+
+e.
+f.
+g.
+h.
+i.
+j.
+
 2.5 Personalamt (PA) *
 § 16
 Organisation
@@ -395,14 +425,6 @@ Dienstleistungszentrum:
 Leitung Dienstleistungszentrum,
 2.
 Lohn- und Sozialversicherungen,
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.051
-
-8
-
-142.11
-
 3.
 HR-Support,
 4.
@@ -429,7 +451,16 @@ Das Personalamt hat folgende Aufgaben:
 a.
 strategische Beratung des Regierungsrats in der Weiterentwicklung der
 Personalpolitik sowie der Personalmanagementstrategie;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+142.11
+
+9
 b.
+
 Erarbeitung der Grundsätze und Umsetzung der Personalpolitik sowie der
 Personalmanagementstrategie in Zusammenarbeit mit den Direktionen
 sowie den Besonderen Behörden;
@@ -444,16 +475,43 @@ Durchführung der administrativen HR-Prozesse und des Lohnlaufs.
 2
 Der Leitung des Personalamts obliegt die starke Fachführung gemäss Verordnung über die Personalorganisation des Kantons Basel-Landschaft (Personalorganisationsverordnung) vom 21. Juni 20227). *
 2.6 Amt für Daten und Statistik (AfDS) *
-§ 18
+§ 18 *
 Organisation
 1
 Das Amt für Daten und Statistik ist wie folgt gegliedert:
 a.
-Stabsaufgaben:
+Abteilung Softwareentwicklung/Data Engineering;
+b.
+Data Services;
+c.
+Fachstelle Register (Stammdaten):
 1.
-Kompetenzteam Datenmanagement,
+Kantonales Personenregister arbo;
 2.
-Softwareentwicklung/Data Engineering;
+Kantonales Gebäude- und Wohnungsregister (kGWR);
+d.
+Fach- und Koordinationsstelle Open Government Data (OGD);
+e.
+Abteilung Statistik:
+1.
+Data Science;
+2.
+Fachbereich Demografie;
+3.
+Fachbereich Raum und Umwelt;
+4.
+Fachbereich Boden;
+5.
+Fachbereich Wirtschaft;
+6.
+Fachbereich Bau- und Wohnungswesen;
+7.
+Fachbereich Soziales;
+8.
+Fachbereich Gesundheit;
+9.
+Fachbereich Bildung;
+10. Fachbereich Finanzen.
 
 7) SGS 150.12
 
@@ -461,43 +519,9 @@ Softwareentwicklung/Data Engineering;
 
 GS 2022.051
 
+10
+
 142.11
-
-9
-b.
-
-c.
-d.
-
-e.
-
-Fachstelle Register (Stammdaten):
-1.
-Kantonales Personenregister arbo,
-2.
-Kantonales Gebäude- und Wohnungsregister (kGWR);
-Fach- und Koordinationsstelle Open Government Data (OGD);
-Abteilung Statistik:
-1.
-Data Science,
-2.
-Fachbereich Demografie,
-3.
-Fachbereich Raum und Umwelt,
-4.
-Fachbereich Boden,
-5.
-Fachbereich Wirtschaft,
-6.
-Fachbereich Bau- und Wohnungswesen,
-7.
-Fachbereich Soziales,
-8.
-Fachbereich Gesundheit,
-9.
-Fachbereich Bildung,
-10. Fachbereich Finanzen;
-Abteilung Gemeindefinanzen.
 
 § 19
 Aufgaben
@@ -517,32 +541,11 @@ Vollzug der kantonalen Statistikaufgaben gemäss Statistikgesetz vom
 e.
 Vollzug von Bundesstatistiken gemäss Bundesstatistikgesetz (BStatG)
 vom 9. Oktober 199210);
+*
 f.
-Aufsicht über die Gemeindefinanzen, insbesondere über die Budgets und
-die Jahresrechnungen gemäss Gemeindegesetz (GemG) vom
-28. Mai 197011);
-
-8) SGS 111
-9) SGS 107
-10) SR 431.01
-11) SGS 180
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.051
-
-10
-
-142.11
-
-g.
-
-Berechnung und Durchführung des Finanzausgleichs unter den Gemeinden inkl. Härtebeiträge gemäss Finanzausgleichsgesetz (FAG) vom
-25. Juni 200912);
-Überwachung und Weiterentwicklung Ergänzungsleistungen in der ELKommission gemäss Ergänzungsleistungsgesetz (ELG) vom 15. Februar 197313).
-
-h.
-
+…
+g. * …
+h. * …
 2.7 Kantonales Sozialamt (KSA) *
 § 20
 Organisation
@@ -568,7 +571,22 @@ Aufsicht über die kommunalen Sozialhilfebehörden;
 c. * Vollzug der kantonalen Aufgaben in den Bereichen Sozialhilfe, Mietzinsbeiträge, Bevorschussung und Vollstreckung für Unterhaltsbeiträge und
 Asyl- und Flüchtlingswesen.
 d. * Bereitstellung von präventiven, der Sozialhilfe vorgelagerten Angeboten;
-e. * Bearbeitung von übergreifenden Fragen im Querschnittsbereich der Armutspolitik.
+8) SGS 111
+9) SGS 107
+10) SR 431.01
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+11
+
+142.11
+
+e. *
+
+Bearbeitung von übergreifenden Fragen im Querschnittsbereich der Armutspolitik.
+
 2.8 Zentrale Informatik (ZI) *
 § 22
 Organisation
@@ -584,23 +602,12 @@ d.
 Platform Services;
 e.
 Management Services.
-12) SGS 185
-13) SGS 833
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.051
-
-11
-
-142.11
-
 § 23
 Aufgaben
 1
-Die Aufgaben der Zentralen Informatik sind in der Verordnung über die Informatik (Informatikverordnung) vom 24. Januar 201714), in der Verordnung zum
-Gesetz über die elektronische Geschäftsabwicklung und Kommunikation (EGovernment-Verordnung, Vo E-GovG) vom 14. Dezember 202115) sowie in der
-Verordnung über die Informationssicherheit (VIS) vom 11. März 200816) geregelt. *
+Die Aufgaben der Zentralen Informatik sind in der Verordnung über die Informatik (Informatikverordnung) vom 24. Januar 201711), in der Verordnung zum
+Gesetz über die elektronische Geschäftsabwicklung und Kommunikation (EGovernment-Verordnung, Vo E-GovG) vom 14. Dezember 202112) sowie in der
+Verordnung über die Informationssicherheit (VIS) vom 11. März 200813) geregelt. *
 2.9 Dienststelle Digitale Transformation (DiDiT) *
 § 24 *
 Organisation
@@ -614,15 +621,15 @@ Services.
 Aufgaben
 1
 Die Aufgaben der Dienststelle Digitale Transformation sind in der Verordnung
-Digitale Transformation (VoDiT) vom 23. Januar 2024 17) und in der Verordnung
-zum Projekt- und Projektportfolio-Management (VPPM) vom 24. Januar 201718)
+Digitale Transformation (VoDiT) vom 23. Januar 2024 14) und in der Verordnung
+zum Projekt- und Projektportfolio-Management (VPPM) vom 24. Januar 201715)
 geregelt.
 
-14) SGS 140.51
-15) SGS 164.11
-16) SGS 162.51
-17) SGS140.50
-18) SGS140.15
+11) SGS 140.51
+12) SGS 164.11
+13) SGS 162.51
+14) SGS140.50
+15) SGS140.15
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -632,8 +639,8 @@ GS 2022.051
 
 12
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -678,26 +685,6 @@ GS 2023.049
 01.07.2023
 
 § 2 Abs. 1, Bst. m.
-
-eingefügt
-
-GS 2023.049
-
-27.06.2023
-
-01.07.2023
-
-§ 8 Abs. 1, Bst. c.
-
-geändert
-
-GS 2023.049
-
-27.06.2023
-
-01.07.2023
-
-§ 8 Abs. 1, Bst. d.
 
 eingefügt
 
@@ -977,16 +964,6 @@ GS 2024.006
 
 01.02.2024
 
-§ 18 Abs. 1
-
-totalrevidiert
-
-GS 2024.006
-
-23.01.2024
-
-01.02.2024
-
 § 19 Abs. 1
 
 totalrevidiert
@@ -1023,23 +1000,6 @@ eingefügt
 
 GS 2024.006
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.051
-
-142.11
-
-13
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 23.01.2024
 
 01.02.2024
@@ -1069,6 +1029,23 @@ GS 2024.006
 eingefügt
 
 GS 2024.006
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+142.11
+
+13
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 23.01.2024
 
@@ -1184,36 +1161,6 @@ GS 2024.026
 
 01.07.2024
 
-§ 8 Abs. 1, Bst. a.
-
-geändert
-
-GS 2024.026
-
-11.06.2024
-
-01.07.2024
-
-§ 8 Abs. 1, Bst. b.
-
-geändert
-
-GS 2024.026
-
-11.06.2024
-
-01.07.2024
-
-§ 8 Abs. 1, Bst. d.
-
-geändert
-
-GS 2024.026
-
-11.06.2024
-
-01.07.2024
-
 Titel 2.2
 
 geändert
@@ -1300,6 +1247,96 @@ eingefügt
 
 GS 2024.026
 
+03.12.2024
+
+01.01.2025
+
+§ 8 Abs. 1
+
+totalrevidiert
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 8 Abs. 2
+
+eingefügt
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 9 Abs. 1, Bst. h.
+
+geändert
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 9 Abs. 1, Bst. i.
+
+eingefügt
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 9 Abs. 1, Bst. j.
+
+eingefügt
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 18
+
+totalrevidiert
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 19 Abs. 1, Bst. f.
+
+aufgehoben
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 19 Abs. 1, Bst. g.
+
+aufgehoben
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 19 Abs. 1, Bst. h.
+
+aufgehoben
+
+GS 2024.060
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
@@ -1308,10 +1345,10 @@ GS 2022.051
 
 14
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1449,55 +1486,25 @@ geändert
 
 GS 2024.006
 
-§ 8 Abs. 1, Bst. a.
+§ 8 Abs. 1
 
-11.06.2024
+03.12.2024
 
-01.07.2024
+01.01.2025
 
-geändert
+totalrevidiert
 
-GS 2024.026
+GS 2024.060
 
-§ 8 Abs. 1, Bst. b.
+§ 8 Abs. 2
 
-11.06.2024
+03.12.2024
 
-01.07.2024
-
-geändert
-
-GS 2024.026
-
-§ 8 Abs. 1, Bst. c.
-
-27.06.2023
-
-01.07.2023
-
-geändert
-
-GS 2023.049
-
-§ 8 Abs. 1, Bst. d.
-
-27.06.2023
-
-01.07.2023
+01.01.2025
 
 eingefügt
 
-GS 2023.049
-
-§ 8 Abs. 1, Bst. d.
-
-11.06.2024
-
-01.07.2024
-
-geändert
-
-GS 2024.026
+GS 2024.060
 
 § 9 Abs. 1, Bst. g.
 
@@ -1518,6 +1525,36 @@ GS 2023.049
 eingefügt
 
 GS 2023.049
+
+§ 9 Abs. 1, Bst. h.
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
+
+§ 9 Abs. 1, Bst. i.
+
+03.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.060
+
+§ 9 Abs. 1, Bst. j.
+
+03.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.060
 
 Titel 2.2
 
@@ -1708,7 +1745,7 @@ GS 2022.051
 15
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1816,15 +1853,15 @@ geändert
 
 GS 2023.049
 
-§ 18 Abs. 1
+§ 18
 
-23.01.2024
+03.12.2024
 
-01.02.2024
+01.01.2025
 
 totalrevidiert
 
-GS 2024.006
+GS 2024.060
 
 § 19 Abs. 1
 
@@ -1835,6 +1872,36 @@ GS 2024.006
 totalrevidiert
 
 GS 2024.006
+
+§ 19 Abs. 1, Bst. f.
+
+03.12.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024.060
+
+§ 19 Abs. 1, Bst. g.
+
+03.12.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024.060
+
+§ 19 Abs. 1, Bst. h.
+
+03.12.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024.060
 
 Titel 2.7
 
