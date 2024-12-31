@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.311"
-title: "Studienordnung für die Bachelorstudiengänge Applied Digital Life Sciences, Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Applied Digital Life Sciences, Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Food Science und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229758/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "pdf"
 ---
@@ -17,9 +17,9 @@ Studienordnung
 für die Bachelorstudiengänge Applied Digital Life
 Sciences, Biomedizinische Labordiagnostik,
 Biotechnologie, Chemie, Facility Management,
-Lebensmitteltechnologie und Umweltingenieurwesen
+Food Science und Umweltingenieurwesen
 an der Zürcher Hochschule für Angewandte
-Wissenschaften18
+Wissenschaften25
 (vom 12. November 2009)1
 Die Hochschulleitung,
 gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20082,
@@ -32,9 +32,9 @@ der ZHAW vom 29. Januar 2008 (RPO)2 die Bachelorstudiengänge des
 Departements Life Sciences und Facility Management.
 § 2.15 Einzelheiten zu den Studiengängen, zu den zu belegenden Anhang
 Modulen, den Modulgruppen, den Modultypen und der Anzahl ECTSCredits pro Modul, werden in einem Anhang geregelt.
-§ 3.18 1 Am Departement Life Sciences und Facility Management Studiengänge
+§ 3. 1 Am Departement Life Sciences und Facility Management Studiengänge
 der ZHAW werden die Bachelorstudiengänge Applied Digital Life und StudienSciences, Biomedizinische Labordiagnostik, Biotechnologie, Chemie, form
-Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen angeboten.
+Facility Management, Food Science und Umweltingenieurwesen angeboten.25
 2 In den nachfolgend aufgeführten Bachelorstudiengängen können
 folgende Vertiefungen angeboten werden:
 a. Applied Digital Life Sciences
@@ -42,7 +42,7 @@ a. Applied Digital Life Sciences
 – Digital Health,
 – Digital Labs and Production,
 
-1. 4. 23 - 120
+1. 1. 25 - 127
 
 1
 
@@ -61,7 +61,7 @@ d.10 Facility Management
 – Gebäudesysteme,
 – Services und Events,
 – Workplace,
-e.13 Lebensmitteltechnologie
+e.25 Food Science
 – Food Safety and Quality,
 – Food Management and Sustainability,
 – Food Processing and Automation,
@@ -128,7 +128,7 @@ arbeit zusätzlich zum Dozierenden und von diesem unabhängig.
 2 Weichen die Noten der beiden Beurteilungen um mehr als 0,5 Notenpunkte voneinander ab, so haben sich Expertin bzw. Experte und
 Dozentin bzw. Dozent auf eine Note zu einigen. Bei Uneinigkeit wird
 wie in § 9 verfahren.
-1. 4. 23 - 120
+1. 1. 25 - 127
 
 3
 
@@ -178,7 +178,7 @@ Studienordnung für Bachelorstudiengänge an der ZHAW
 414.253.311
 
 F. Studienabschluss und Bachelordiplom
-§ 16.19 Die Bachelorstudiengänge werden mit folgenden Titeln ab- Titel
+§ 16.25 Die Bachelorstudiengänge werden mit folgenden Titeln ab- Titel
 geschlossen:
 – Bachelor of Science ZHAW in Applied Digital Life Sciences mit
 Vertiefung in [gewählte Vertiefungsrichtung],
@@ -189,7 +189,7 @@ Vertiefung in [gewählte Vertiefungsrichtung],
 Vertiefungsrichtung],
 – Bachelor of Science ZHAW in Facility Management mit Vertiefung
 in [gewählte Vertiefungsrichtung],
-– Bachelor of Science ZHAW in Lebensmitteltechnologie mit Vertiefung in [gewählte Vertiefungsrichtung],
+– Bachelor of Science ZHAW in Food Science mit Vertiefung in [gewählte Vertiefungsrichtung],
 – Bachelor of Science ZHAW in Umweltingenieurwesen mit Vertiefung in [gewählte Vertiefungsrichtung].
 § 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahl- Bestehenspflichtmodulen des Studienganges gemäss Anhang 180 ECTS-Credits15 voraussetzungen
 erworben oder anerkannt wurden.
@@ -210,7 +210,7 @@ Inkrafttreten
 § 20. 1 Studierende, die ihr Studium im Herbst 2009 oder früher Übergangsaufgenommen haben, setzen es nach der Studien- und Prüfungsordnung bestimmungen
 für Bachelorstudiengänge der Hochschule Wädenswil vom 1. September 2006 fort.
 
-1. 4. 23 - 120
+1. 1. 25 - 127
 
 5
 
@@ -285,25 +285,29 @@ nicht beendet haben, mit den Vertiefungstiteln gemäss der nach der
 Vertiefungstiteln gemäss der nach der Änderung vom 20. August 2020
 geltenden Regelung ab.
 
+1. 1. 25 - 127
+
+7
+
+414.253.311
+
+Studienordnung für Bachelorstudiengänge an der ZHAW
+
+M. Übergangsbestimmung zur Änderung vom 5. September 202424
+§ 26.24 Studierende im Studiengang Lebensmitteltechnologie, die
+ihr Studium bis Ende Herbstsemester 2025/2026 erfolgreich beendet
+haben, schliessen mit dem Titel «Bachelor of Science ZHAW in Lebensmitteltechnologie mit Vertiefung in [gewählte Vertiefungsrichtung]»
+ab. Alle anderen Studierenden im selben Studiengang schliessen mit
+dem Titel «Bachelor of Science ZHAW in Food Science mit Vertiefung
+in [gewählte Vertiefung]» ab.
+
 1
 
 OS 65, 31. Vom Fachhochschulrat genehmigt am 15. Dezember 2009.
 LS 414.252.3.
 3 Eingefügt durch B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
 seit 1. August 2014.
-2
-
-1. 4. 23 - 120
-
-7
-
-414.253.311
-
-4
-
-Studienordnung für Bachelorstudiengänge an der ZHAW
-
-Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
+4 Fassung gemäss B vom 20. März 2014 (OS 69, 276; ABl 2014-04-25). In Kraft
 seit 1. August 2014.
 5 Eingefügt durch B vom 26. März 2015 (OS 70, 173; ABl 2015-04-24). In Kraft
 seit 1. August 2015.
@@ -327,7 +331,17 @@ seit 1. April 2020.
 seit 1. Januar 2021.
 15 Fassung gemäss B vom 20. August 2020 (OS 75, 574; ABl 2020-10-23). In Kraft
 seit 1. Januar 2021.
-16 Eingefügt durch B vom 20. August 2020 (OS 76, 234; ABl 2021-04-30). In Kraft
+2
+
+8
+
+Studienordnung für Bachelorstudiengänge an der ZHAW
+
+414.253.311
+
+16
+
+Eingefügt durch B vom 20. August 2020 (OS 76, 234; ABl 2021-04-30). In Kraft
 seit 1. September 2021.
 17 Fassung gemäss B vom 20. August 2020 (OS 76, 234; ABl 2021-04-30). In Kraft
 seit 1. September 2021.
@@ -343,30 +357,34 @@ Kraft seit 1. Januar 2023.
 1. April 2023.
 23 Aufgehoben durch B vom 2. Juni 2022 (OS 77, 497; ABl 2022-08-19). In Kraft
 seit 1. April 2023.
+24 Eingefügt durch B vom 5. September 2024 (OS 79, 446; ABl 2024-10-25). In
+Kraft seit 1. Januar 2025.
+25 Fassung gemäss B vom 5. September 2024 (OS 79, 446; ABl 2024-10-25). In
+Kraft seit 1. Januar 2025.
+1. 1. 25 - 127
 
-8
-
-Studienordnung für Bachelorstudiengänge an der ZHAW
+9
 
 414.253.311
 
-Anhang19
-zur Studienordnung für die Bachelorstudiengänge Applied
-Digital Life Sciences, Biomedizinische Labordiagnostik,
-Biotechnologie, Chemie, Facility Management,
-Lebensmitteltechnologie und Umweltingenieurwesen
-an der Zürcher Hochschule für Angewandte Wissenschaften
+Studienordnung für Bachelorstudiengänge an der ZHAW
+
+Anhang25
+zur Studienordnung für die Bachelorstudiengänge
+Applied Digital Life Sciences, Biomedizinische
+Labordiagnostik, Biotechnologie, Chemie,
+Facility Management, Food Science und Umweltingenieurwesen an der Zürcher Hochschule
+für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für die Bachelorstudiengänge Applied
 Digital Life Sciences, Biomedizinische Labordiagnostik, Biotechnologie,
-Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
-die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+Chemie, Facility Management, Food Science und Umweltingenieurwesen
+an der Zürcher Hochschule für Angewandte Wissenschaften wird weder
+in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 Zürcher Hochschule für Angewandte Wissenschaften
 Ressort Bildung
 Gertrudstrasse 15
 Postfach
 8400 Winterthur
-bezogen oder unter www.zhaw.ch eingesehen werden.
+bezogen oder unter (www.zhaw.ch) eingesehen werden.
 
-1. 4. 23 - 120
-
-9
+10
