@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.31"
 title: "Verordnung über die Leistungen für Menschen mit Behinderungen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242850/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253911/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Leistungen für Menschen mit Behinderungen (BLV)
-vom 22.11.2023 (Stand 01.01.2024)
+vom 22.11.2023 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 4 Absatz 4, Artikel 5 Absatz 4, Artikel 8 Absatz 2 und 3,
@@ -120,8 +120,7 @@ Assistenzpersonen,
 gelegentliche Assistenzdienstleistende.
 
 1.3 Definitionen und Begriffe
-Art. 3
-Unterstützungsbedarf
+Art. 3 Unterstützungsbedarf
 1
 Als Unterstützungsbedarf im Sinne dieser Verordnung gilt der mit der individuellen Bedarfsermittlung erhobene individuelle behinderungsbedingte Unterstützungsbedarf.
 
@@ -129,8 +128,7 @@ Als Unterstützungsbedarf im Sinne dieser Verordnung gilt der mit der individuel
 
 860.31
 
-Art. 4
-Kategorien personaler Leistungen
+Art. 4 Kategorien personaler Leistungen
 1
 A-Leistungen befähigen Menschen mit Behinderungen zur selbstbestimmten
 und eigenständigen Alltagsbewältigung.
@@ -140,8 +138,7 @@ B-Leistungen kompensieren komplexe Handlungen, die Menschen mit Behinderungen ni
 3
 
 C-Leistungen kompensieren einfache Handlungen, die Menschen mit Behinderungen nicht eigenständig durchführen können.
-Art. 5
-Bereinigte und gewichtete Leistungsstunden
+Art. 5 Bereinigte und gewichtete Leistungsstunden
 1
 Die durch die individuelle Bedarfsermittlung erhobenen Leistungsstunden
 werden bereinigt und gewichtet.
@@ -155,23 +152,19 @@ Ansatz umgerechnet.
 4
 
 Die so ermittelten Stunden werden als bereinigte und gewichtete Leistungsstunden bezeichnet.
-Art. 6
-Vor- und nachgelagerte Leistungen
+Art. 6 Vor- und nachgelagerte Leistungen
 1
 Vor- und nachgelagerte Leistungen umfassen Leistungen, die mit der Erbringung der personalen Leistungen zusammenhängen, jedoch keine direkte
 Betreuungsleistung für Menschen mit Behinderungen darstellen.
-Art. 7
-Fachpersonen
+Art. 7 Fachpersonen
 1
 Als Fachpersonen im Sinne dieser Verordnung gelten Fachpersonen von
 Wohnheimen und der FiB, die individuelle Bedarfsermittlungen durchführen.
-Art. 8
-Andere betreute kollektive Wohnformen
+Art. 8 Andere betreute kollektive Wohnformen
 1
 Andere betreute kollektive Wohnformen im Sinne dieser Verordnung sind private Haushalte nach Artikel 34 Absatz 2 der Verordnung vom 24. November
 2021 über die sozialen Leistungsangebote (SLV)2).
-Art. 9
-Angehörige
+Art. 9 Angehörige
 1
 Als Angehörige im Sinne von Artikel 5 Absatz 4 BLG gelten
 a
@@ -208,8 +201,7 @@ seit mindestens zwei Jahren ununterbrochen in Lebensgemeinschaft mit
 gemeinsamem Haushalt leben oder
 die mit mindestens einem gemeinsamen Kind zusammenleben.
 
-Art. 10
-Assistenzdienstleistende
+Art. 10 Assistenzdienstleistende
 1
 Als reguläre Assistenzdienstleistende im Sinne der vorliegenden Verordnung
 gelten Assistenzdienstleistende, die wiederholt und regelmässig Assistenzdienstleistungen erbringen.
@@ -219,8 +211,7 @@ Als gelegentliche Assistenzdienstleistende im Sinne der vorliegenden Verordnung 
 Assistenzdienstleistungen erbringen.
 
 1.4 Anforderungen an die FiB und die BPS
-Art. 11
-Anforderungen an die FiB
+Art. 11 Anforderungen an die FiB
 1
 Die FiB erfüllt folgende Anforderungen:
 a
@@ -258,8 +249,7 @@ d
 
 e
 
-Art. 12
-Anforderungen an die BPS
+Art. 12 Anforderungen an die BPS
 1
 Die BPS erfüllt folgende Anforderungen:
 a
@@ -287,8 +277,7 @@ praktische Erfahrung in der Anwendung oder den Anwendungsmöglichkeiten der ICF.
 
 2 Verfahren
 2.1 Gesuche um Zulassung und Leistungsgutsprache
-Art. 13
-Gesuch um Zulassung
+Art. 13 Gesuch um Zulassung
 1
 Menschen mit Behinderungen reichen das Gesuch um Zulassung elektronisch oder postalisch beim AIS ein.
 2
@@ -310,8 +299,7 @@ Informationen zu einer Rente nach dem Bundesgesetz vom 19. Juni 1959
 20. März 1981 über die Unfallversicherung (UVG)5) oder nach dem Bundesgesetz vom 19. Juni 1992 über die Militärversicherung (MVG)6) oder
 zu einer Hilflosenentschädigung nach IVG, UVG oder MVG.
 
-Art. 14
-Gesuch um eine Leistungsgutsprache
+Art. 14 Gesuch um eine Leistungsgutsprache
 1
 Menschen mit Behinderungen reichen das Gesuch um eine Leistungsgutsprache spätestens drei Monate nach der Zulassung beim AIS ein.
 2
@@ -329,12 +317,10 @@ Leistungserbringer, bei denen bereits Leistungen bezogen werden.
 Bei Belegen, die älter als fünfjährig sind, ist eine Bestätigung über die Aktualität des Inhalts des Belegs von der ausstellenden Stelle einzureichen.
 
 2.2 Vorsorgliche Beiträge
-Art. 15
-Grundsatz
+Art. 15 Grundsatz
 1
 Vorsorgliche Beiträge können auf Gesuch hin gewährt werden, wenn Menschen mit Behinderungen während des Gesuchsverfahrens auf sofortige Unterstützung angewiesen sind.
-Art. 16
-Voraussetzungen
+Art. 16 Voraussetzungen
 1
 Menschen mit Behinderungen müssen sich aufgrund eines unvorhergesehenen Ereignisses in einer dringlichen Lage befinden und Folgendes vorweisen:
 a
@@ -360,8 +346,7 @@ SR 833.1
 
 860.31
 
-Art. 17
-Verfügung
+Art. 17 Verfügung
 1
 Vorsorgliche Beiträge werden als Pauschale verfügt.
 2
@@ -372,16 +357,14 @@ ist.
 
 Das AIS richtet die Pauschale monatlich direkt den Leistungserbringern nach
 Artikel 16 Absatz 1 Buchstabe b aus.
-Art. 18
-Teilnahme an der individuellen Bedarfsermittlung
+Art. 18 Teilnahme an der individuellen Bedarfsermittlung
 1
 In der Verfügung wird eine Frist festgelegt, bis wann Menschen mit Behinderungen spätestens an der individuellen Bedarfsermittlung teilnehmen müssen.
 2
 
 Nehmen Menschen mit Behinderungen nicht innert der Frist nach Absatz 1 an
 der individuellen Bedarfsermittlung teil, wird die Zahlung der Pauschale eingestellt.
-Art. 19
-Leistungsbezug
+Art. 19 Leistungsbezug
 1
 Vorsorgliche Beiträge können zur Finanzierung personaler Leistungen in
 Wohnheimen, anderen betreuten kollektiven Wohnformen, Tagesstätten oder
@@ -391,14 +374,13 @@ bei regulären Assistenzdienstleistenden verwendet werden.
 Sie können nicht zur Finanzierung personaler Leistungen von Assistenzpersonen verwendet werden.
 
 2.3 Individuelle Bedarfsermittlung
-Art. 20
-Methodik
+Art. 20 Methodik
 1
 Die individuelle Bedarfsermittlung erfolgt mit dem Individuellen Hilfeplan
 (IHP).
 2
 
-Selbst- oder fremdverletzendes Verhalten wird von der Fachperson im IHPBogen ebenfalls erfasst.
+Selbst- oder fremdverletzendes Verhalten wird von der Fachperson im IHPBogen ebenfalls erfasst. *
 3
 
 a
@@ -412,8 +394,7 @@ ermittelt unter Berücksichtigung verschiedener Perspektiven deren individuelle 
 
 8
 
-Art. 21
-Durchführung durch Wohnheime
+Art. 21 Durchführung durch Wohnheime
 1
 Mit Menschen mit Behinderungen, die in einem Wohnheim leben, wird die individuelle Bedarfsermittlung von einer Fachperson des Wohnheims durchgeführt. In begründeten Ausnahmefällen kann die individuelle Bedarfsermittlung
 nach Artikel 22 durchgeführt werden.
@@ -427,14 +408,12 @@ angestellten oder von ihnen beauftragten Fachpersonen durchführen zu lassen.
 4
 
 Fachpersonen nach Absatz 1 und 3 müssen die Voraussetzungen nach Artikel 11 Absatz 2 erfüllen.
-Art. 22
-Durchführung durch die FiB
+Art. 22 Durchführung durch die FiB
 1
 Mit Menschen mit Behinderungen, die in einer anderen betreuten kollektiven
 Wohnform oder privat leben, wird die individuelle Bedarfsermittlung von einer
 Fachperson der FiB durchgeführt.
-Art. 23
-Verfahren
+Art. 23 Verfahren
 1
 Auf Wunsch der Menschen mit Behinderungen können an der individuellen
 Bedarfsermittlung Vertrauens- und Beratungspersonen teilnehmen.
@@ -448,13 +427,10 @@ Nach Fertigstellung des IHP-Bogens übermittelt sie diesen der BPS.
 
 2.4 Fachliche Prüfung, Subsidiaritätsprüfung, Gewichtung sowie
 Bemessung und Empfehlung durch die BPS
-Art. 24
-
-Fachliche Prüfung der Ergebnisse der individuellen Bedarfsermittlung
+Art. 24 Fachliche Prüfung der Ergebnisse der individuellen Bedarfsermittlung
 1
 Die BPS prüft, ob die Ergebnisse der individuellen Bedarfsermittlung angemessen und nachvollziehbar sind.
-Art. 25
-Subsidiaritätsprüfung
+Art. 25 Subsidiaritätsprüfung
 1
 Die BPS bereinigt die geprüften Leistungsstunden, indem sämtliche durch
 Dritte finanzierten behinderungsbedingten Leistungen vom fachlich plausibilisierten Bedarf abgezogen werden.
@@ -463,8 +439,7 @@ Dritte finanzierten behinderungsbedingten Leistungen vom fachlich plausibilisier
 
 860.31
 
-Art. 26
-Gewichtung
+Art. 26 Gewichtung
 1
 Die BPS gewichtet die geprüften und bereinigten Leistungsstunden, indem sie
 diese mit folgenden Referenzansätzen multipliziert:
@@ -480,8 +455,7 @@ C-Leistungen mit dem Referenzansatz
 0,8
 0,54
 
-Art. 27
-Bemessung des Unterstützungsbedarfs und Empfehlung
+Art. 27 Bemessung des Unterstützungsbedarfs und Empfehlung
 1
 Nach der Prüfung der Ergebnisse der individuellen Bedarfsermittlung sowie
 der Bereinigung und Gewichtung dieses Ergebnisses bemisst die BPS den Unterstützungsbedarf.
@@ -491,27 +465,22 @@ Die BPS stellt dem AIS das Ergebnis zu und gibt eine Empfehlung bezüglich
 der zu verfügenden Leistungsstunden ab.
 
 2.5 Leistungsgutsprache
-Art. 28
-Grundsatz
+Art. 28 Grundsatz
 1
 Das AIS verfügt die Leistungsgutsprache grundsätzlich basierend auf der
 Empfehlung der BPS.
-Art. 29
-Bedarfsstufen
+Art. 29 Bedarfsstufen
 1
 Das AIS ordnet die empfohlenen Leistungsstunden den Bedarfsstufen nach
 Anhang 1 und 2 zu.
-Art. 30
-Minimalbedarf
+Art. 30 Minimalbedarf
 1
 Der Minimalbedarf nach Artikel 8 Absatz 2 BLG beträgt vier bereinigte und
 gewichtete Leistungsstunden pro Monat.
-Art. 31
-Maximaler Leistungsbezug
+Art. 31 Maximaler Leistungsbezug
 1
 Die Leistungsgutsprache wird grundsätzlich auf 160 bereinigte und gewichtete Leistungsstunden pro Monat begrenzt.
-Art. 32
-Überschreitung des maximalen Leistungsbezugs
+Art. 32 Überschreitung des maximalen Leistungsbezugs
 1
 Ergibt die individuelle Bedarfsermittlung einen höheren Unterstützungsbedarf
 und entspricht dieser der Empfehlung der BPS, prüft das AIS anhand eines
@@ -522,8 +491,7 @@ Artikel 31 festgelegten maximalen Leistungsbezugs verfügt wird.
 
 10
 
-Art. 33
-Leistungsgutsprache
+Art. 33 Leistungsgutsprache
 1
 Die Leistungsgutsprache für den Leistungsbezug in Wohnheimen, anderen
 betreuten kollektiven Wohnformen und Tagesstätten beinhaltet
@@ -548,8 +516,7 @@ AIS finanziert werden können.
 
 3 Leistungsbezug
 3.1 Einschränkung der Wahlfreiheit
-Art. 34
-Beschränkung des Bezugs von Assistenzleistungen
+Art. 34 Beschränkung des Bezugs von Assistenzleistungen
 1
 Assistenzleistungen werden grundsätzlich nur bis zu jenem Betrag finanziert,
 der für gleichwertige Leistungen beim Leistungsbezug in einem Wohnheim, einer anderen betreuten kollektiven Wohnform oder einer Tagesstätte anfallen
@@ -558,9 +525,7 @@ würde.
 
 Ausnahmen sind unter Berücksichtigung des Einzelfalls und mit Blick auf eine
 angemessene Bedarfsdeckung möglich.
-Art. 35
-
-Beschränkung der Assistenzleistungen, die durch Angehörige erbracht werden können und finanziert werden
+Art. 35 Beschränkung der Assistenzleistungen, die durch Angehörige erbracht werden können und finanziert werden
 1
 Das AIS finanziert Leistungen, die durch Angehörige erbracht werden, höchstens bis zu einem Drittel der durch die individuelle Bedarfsermittlung erhobenen Leistungsstunden.
 
@@ -568,14 +533,11 @@ Das AIS finanziert Leistungen, die durch Angehörige erbracht werden, höchstens
 
 860.31
 
-Art. 36
-
-Beschränkung des Bezugs personaler Leistungen bei neuer
-Wohnsitznahme im Kanton
+Art. 36 Beschränkung des Bezugs personaler Leistungen bei neuer Wohnsitznahme im Kanton
 1
 Menschen mit Behinderungen, die neu im Kanton Wohnsitz nehmen, können
 in den ersten fünf Jahren nach Wohnsitznahme personale Leistungen ausschliesslich in Wohnheimen, anderen betreuten kollektiven Wohnformen und
-Tagesstätten beziehen.
+Tagesstätten beziehen. *
 2
 
 Ist erst nach Wohnsitznahme ein Unterstützungsbedarf entstanden, so ist der
@@ -583,13 +545,11 @@ Bezug von Leistungen bei Assistenzpersonen und Assistenzdienstleistenden
 im Rahmen des Gesuchs um eine Leistungsgutsprache zu begründen.
 
 3.2 Änderungen beim Leistungsbezug
-Art. 37
-Kurzfristige und vorübergehende Änderungen
+Art. 37 Kurzfristige und vorübergehende Änderungen
 1
 Kurzfristige und vorübergehende Änderungen des Bezugs der verfügten Kategorien personaler Leistungen müssen dem AIS elektronisch oder postalisch
 gemeldet werden.
-Art. 38
-Wesentliche Änderungen
+Art. 38 Wesentliche Änderungen
 1
 Wesentliche Änderungen nach Artikel 24 Absatz 2 BLG müssen dem AIS
 elektronisch oder postalisch gemeldet werden.
@@ -630,8 +590,7 @@ werden, wenn die Pflichtverletzung fahrlässig erfolgte und den betroffenen
 Menschen mit Behinderungen dadurch eine grosse Härte entsteht.
 
 4 Assistenzleistungen
-Art. 41
-Anforderungen an die Ausbildung
+Art. 41 Anforderungen an die Ausbildung
 1
 A-Leistungen können nur Personen erbringen, die grundsätzlich eine
 einschlägige Ausbildung auf Tertiärstufe abgeschlossen haben.
@@ -654,8 +613,7 @@ die einschlägigen Ausbildungen nach Absatz 1 und 2,
 wann A- und B-Leistungen auch von Personen ohne die einschlägige
 Ausbildung erbracht werden können, wenn sie über entsprechende Weiterbildungen oder genügend Berufserfahrung verfügen.
 
-Art. 42
-Ausbildungsnachweise
+Art. 42 Ausbildungsnachweise
 1
 Reguläre Assistenzdienstleistende sind verpflichtet, die Ausbildungsnachweise nach Artikel 41 Absatz 1 und 2 der von ihnen angestellten Personen dem
 AIS vorzulegen.
@@ -674,10 +632,7 @@ angestellten Angehörigen.
 
 860.31
 
-Art. 43
-
-Privat- und Sonderprivatauszug aus dem Strafregister bei
-Assistenzdienstleistenden
+Art. 43 Privat- und Sonderprivatauszug aus dem Strafregister bei Assistenzdienstleistenden
 1
 Reguläre Assistenzdienstleistende müssen von den von ihnen angestellten
 Personen, die personale Leistungen erbringen, einen Privat- und einen
@@ -693,37 +648,28 @@ Art. 44
 1
 Assistenzleistungen werden pro effektiv bezogene Leistungsstunde wie folgt
 entschädigt:
-a
-b
-c
+a * A-Leistungen zu
+CHF 65.15
+b * B-Leistungen zu
+CHF 52.95
+c * C-Leistungen zu
+CHF 35.30
 d
-
-A-Leistungen zu
-CHF 64.10
-B-Leistungen zu
-CHF 51.50
-C-Leistungen zu
-CHF 34.30
 Leistungen, die durch Angehörige erbracht werden, zu
 CHF 25.00
 2
 Vor- und nachgelagerte Leistungen bei Assistenzdienstleistenden werden
 pauschalisiert und wie folgt entschädigt:
-a
-b
-c
+a * für A-Leistungen
+b * für B-Leistungen
+c * für C-Leistungen
 
-für A-Leistungen
-für B-Leistungen
-für C-Leistungen
-
-11,9 % von CHF 64.10
-12,8 % von CHF 51.50
-15,1 % von CHF 34.30
+11,9 % von CHF 65.15
+12,7 % von CHF 52.95
+14,9 % von CHF 35.30
 
 5.1.2 Bedarfsstufen
-Art. 45
-Wohnheime und andere betreute kollektive Wohnformen
+Art. 45 Wohnheime und andere betreute kollektive Wohnformen
 1
 Personale Leistungen in Wohnheimen und anderen betreuten kollektiven
 Wohnformen werden pauschalisiert und gemäss den Bedarfsstufen im Anhang 1 pro Aufenthaltstag entschädigt.
@@ -740,8 +686,7 @@ SR 330
 
 14
 
-Art. 46
-Tagesstätten
+Art. 46 Tagesstätten
 1
 Personale Leistungen in Tagesstätten werden pauschalisiert gemäss den Bedarfsstufen im Anhang 2 pro halbem oder ganzem Präsenztag entschädigt.
 2
@@ -755,16 +700,12 @@ oder ganzem Präsenztag entschädigt.
 Art. 47
 1
 Die Tarife der nicht-personalen Leistungen für reguläre Assistenzdienstleistende betragen bei
-a
-b
-c
-
-A-Leistungen
-7,8 % von CHF 64.10
-B-Leistungen
-9,7 % von CHF 51.50
-C-Leistungen
-14,6 % von CHF 34.30
+a * A-Leistungen
+7,7 % von CHF 65.15
+b * B-Leistungen
+9,4 % von CHF 52.95
+c * C-Leistungen
+14,2 % von CHF 35.30
 2
 Gelegentlichen Assistenzdienstleistenden werden keine nicht-personalen
 Leistungen ausgerichtet.
@@ -773,25 +714,20 @@ Leistungen ausgerichtet.
 Wohnformen
 5.2.2.1 Tarife für Menschen mit Behinderungen, die jährliche
 Ergänzungsleistungen beziehen
-Art. 48
-Anerkannte Plätze in Wohnheimen
+Art. 48 Anerkannte Plätze in Wohnheimen
 1
 Die Tarife für nicht-personale Leistungen für Plätze eines Wohnheims, die anerkannt sind, betragen pro
-a
-b
-c
+a * einem Drittel eines Aufenthaltstags
+CHF 85.70
+b * zwei Dritteln eines Aufenthaltstags
+CHF 106.40
+c * ganzem Aufenthaltstag
+CHF 127.10
 d
-
-einem Drittel eines Aufenthaltstags
-CHF 84.60
-zwei Dritteln eines Aufenthaltstags
-CHF 104.10
-ganzem Aufenthaltstag
-CHF 123.60
 Abwesenheitstag
 CHF 65.00
 2
-Von den Tarifen nach Absatz 1 müssen jeweils 33.60 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden.
+Von den Tarifen nach Absatz 1 müssen jeweils 34.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
 
 15
 
@@ -800,67 +736,51 @@ Von den Tarifen nach Absatz 1 müssen jeweils 33.60 Franken als Infrastrukturpau
 3
 
 Die Tarife für nicht-personale Leistungen für Plätze eines Wohnheims, die anerkannt und auf der Pflegeheimliste sind, betragen pro
-a
-b
-c
-d
-
-einem Drittel eines Aufenthaltstags
-CHF 142.70
-zwei Dritteln eines Aufenthaltstags
-CHF 155.45
-ganzem Aufenthaltstag
-CHF 168.20
-Abwesenheitstag
-CHF 129.95
+a * einem Drittel eines Aufenthaltstags
+CHF 146.10
+b * zwei Dritteln eines Aufenthaltstags
+CHF 158.70
+c * ganzem Aufenthaltstag
+CHF 171.25
+d * Abwesenheitstag
+CHF 133.55
 4
-Von den Tarifen nach Absatz 3 müssen jeweils 33.60 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden.
-Art. 49
-Nicht anerkannte Plätze in Wohnheimen
+Von den Tarifen nach Absatz 3 müssen jeweils 34.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
+Art. 49 Nicht anerkannte Plätze in Wohnheimen
 1
 Die Tarife für nicht-personale Leistungen für Plätze eines Wohnheims, die
 nicht anerkannt sind, betragen pro
-a
-b
-c
+a * einem Drittel eines Aufenthaltstags
+CHF 78.80
+b * zwei Dritteln eines Aufenthaltstags
+CHF 97.60
+c * ganzem Aufenthaltstag
+CHF 116.40
 d
-
-einem Drittel eines Aufenthaltstags
-CHF 77.90
-zwei Dritteln eines Aufenthaltstags
-CHF 95.75
-ganzem Aufenthaltstag
-CHF 113.60
 Abwesenheitstag
 CHF 60.00
 2
-Von den Tarifen nach Absatz 1 müssen jeweils 28.60 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden.
+Von den Tarifen nach Absatz 1 müssen jeweils 29.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
 3
 
 Die Tarife für nicht-personale Leistungen für Plätze eines Wohnheims, die
 nicht anerkannt, aber auf der Pflegeheimliste sind, betragen pro
-a
-b
-c
-d
-
-einem Drittel eines Aufenthaltstags
-CHF 142.70
-zwei Dritteln eines Aufenthaltstags
-CHF 155.45
-ganzem Aufenthaltstag
-CHF 168.20
-Abwesenheitstag
-CHF 129.95
+a * einem Drittel eines Aufenthaltstags
+CHF 146.10
+b * zwei Dritteln eines Aufenthaltstags
+CHF 158.70
+c * ganzem Aufenthaltstag
+CHF 171.25
+d * Abwesenheitstag
+CHF 133.55
 4
-Von den Tarifen nach Absatz 3 müssen jeweils 33.60 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden.
-Art. 50
-Plätze in anderen betreuten kollektiven Wohnformen
+Von den Tarifen nach Absatz 3 müssen jeweils 34.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
+Art. 50 Plätze in anderen betreuten kollektiven Wohnformen
 1
 Die Tarife für nicht-personale Leistungen für Plätze anderer betreuter kollektiver Wohnformen betragen pro
-a
-b
-c
+a*
+b*
+c*
 d
 
 einem Drittel eines Aufenthaltstags
@@ -868,9 +788,9 @@ zwei Dritteln eines Aufenthaltstags
 ganzem Aufenthaltstag
 Abwesenheitstag
 
-CHF 66.70
-CHF 78.45
-CHF 90.15
+CHF 67.60
+CHF 80.10
+CHF 92.70
 CHF 55.00
 
 860.31
@@ -879,7 +799,7 @@ CHF 55.00
 
 2
 
-Von den Tarifen nach Absatz 1 müssen jeweils 23.60 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden.
+Von den Tarifen nach Absatz 1 müssen jeweils 24.90 Franken als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
 
 5.2.2.2 Tarife für Menschen mit Behinderungen, die keine jährlichen
 Ergänzungsleistungen beziehen
@@ -890,33 +810,27 @@ Wohnheime und andere betreute kollektive Wohnformen die Tarife der nichtpersonal
 2
 
 Von den Tarifen nach Absatz 1 müssen mindestens folgende Beträge als Infrastrukturpauschale zweckgebunden verwendet und in der Buchhaltung separat verbucht werden:
-a
-b
-c
-d
-e
-
-bei Plätzen in Wohnheimen, die anerkannt sind:
-CHF 33.60
-bei Plätzen in Wohnheimen, die anerkannt und auf der Pflegeheimliste
+a * bei Plätzen in Wohnheimen, die anerkannt sind:
+CHF 34.90
+b * bei Plätzen in Wohnheimen, die anerkannt und auf der Pflegeheimliste
 sind:
-CHF 33.60
-bei Plätzen in Wohnheimen, die nicht anerkannt sind:
-CHF 28.60
-bei Plätzen in Wohnheimen, die nicht anerkannt, aber auf der Pflegeheimliste sind:
-CHF 33.60
-bei Plätzen in anderen betreuten kollektiven Wohnformen:
-CHF 23.60
+CHF 34.90
+c * bei Plätzen in Wohnheimen, die nicht anerkannt sind:
+CHF 29.90
+d * bei Plätzen in Wohnheimen, die nicht anerkannt, aber auf der Pflegeheimliste sind:
+CHF 34.90
+e * bei Plätzen in anderen betreuten kollektiven Wohnformen:
+CHF 24.90
 
 5.2.3 Tarife in anerkannten Tagesstätten
 Art. 52
 1
-Die Tarife der nicht-personalen Leistungen für anerkannte Tagesstätten betragen pro ganzem Präsenztag 49.70 Franken und pro halbem Präsenztag
-24.85 Franken.
+Die Tarife der nicht-personalen Leistungen für anerkannte Tagesstätten betragen pro ganzem Präsenztag 50.90 Franken und pro halbem Präsenztag
+25.45 Franken. *
 2
 
-Von den Tarifen nach Absatz 1 müssen pro ganzem Präsenztag 18.40 Franken und pro halbem Präsenztag 9.20 Franken als Infrastrukturpauschale
-zweckgebunden verwendet und in der Buchhaltung separat verbucht werden.
+Von den Tarifen nach Absatz 1 müssen pro ganzem Präsenztag 19.15 Franken und pro halbem Präsenztag 9.60 Franken als Infrastrukturpauschale
+zweckgebunden verwendet und in der Buchhaltung separat verbucht werden. *
 
 17
 
@@ -924,9 +838,7 @@ zweckgebunden verwendet und in der Buchhaltung separat verbucht werden.
 
 6 Abrechnung der personalen Leistungen
 6.1 Abrechnungsmodalitäten
-Art. 53
-
-Reguläre Assistenzdienstleistende, Wohnheime, andere betreute
+Art. 53 Reguläre Assistenzdienstleistende, Wohnheime, andere betreute
 kollektive Wohnformen, Tagesstätten
 1
 Reguläre Assistenzdienstleistende rechnen die von ihnen erbrachten Leistungen monatlich pro Stunde ab.
@@ -936,8 +848,7 @@ Wohnheime und andere betreute kollektive Wohnformen rechnen die von ihnen erbrac
 3
 
 Tagesstätten rechnen die von ihnen erbrachten Leistungen monatlich pro halbem oder ganzem Präsenztag ab.
-Art. 54
-Assistenzpersonen und gelegentliche Assistenzdienstleistende
+Art. 54 Assistenzpersonen und gelegentliche Assistenzdienstleistende
 1
 Menschen mit Behinderungen rechnen die von den von ihnen angestellten
 Assistenzpersonen und beauftragten gelegentlichen Assistenzdienstleistenden
@@ -992,8 +903,7 @@ Assistenzdienstleistenden muss vom Menschen mit Behinderungen auf Nachfrage bele
 
 7 Auszahlung
 7.1 Personale Leistungen
-Art. 58
-Auszahlung bei effektiv erbrachten Leistungen
+Art. 58 Auszahlung bei effektiv erbrachten Leistungen
 1
 Das AIS richtet Menschen mit Behinderungen monatlich den Betrag für die
 durch Angehörige, Assistenzpersonen sowie durch gelegentliche Assistenzdienstleistende effektiv erbrachten Leistungen aus.
@@ -1002,9 +912,8 @@ durch Angehörige, Assistenzpersonen sowie durch gelegentliche Assistenzdienstle
 Es richtet den regulären Assistenzdienstleistenden, Wohnheimen, anderen
 betreuten kollektiven Wohnformen sowie Tagesstätten monatlich den Betrag
 für die effektiv erbrachten Leistungen aus.
-Art. 59
-
-Auszahlung bei nicht erbrachten Leistungen aufgrund nicht geplanter Abwesenheit von Menschen mit Behinderungen
+Art. 59 Auszahlung bei nicht erbrachten Leistungen aufgrund nicht geplanter
+Abwesenheit von Menschen mit Behinderungen
 1
 Das AIS richtet Wohnheimen, anderen betreuten kollektiven Wohnformen und
 Tagesstätten aufgrund einer nicht geplanten Abwesenheit der Menschen mit
@@ -1019,17 +928,14 @@ Jahr.
 
 Es richtet den Menschen mit Behinderungen während höchstens drei Monaten den durchschnittlichen Betrag für die von der Assistenzperson in den letzten zwölf Monaten erbrachten Leistungen aus, wenn die Assistenzperson die
 Leistung nicht erbringen konnte.
-Art. 60
-
-Auszahlung bei nicht erbrachten Leistungen aufgrund nicht verschuldeter Verhinderung der Assistenzpersonen
+Art. 60 Auszahlung bei nicht erbrachten Leistungen aufgrund nicht verschuldeter Verhinderung der Assistenzpersonen
 1
 Ist die Assistenzperson ohne ihr Verschulden am Erbringen der Leistung verhindert, richtet das AIS Menschen mit Behinderungen für die Dauer des Lohnanspruchs nach Artikel 324a des Obligationenrechts (OR)8), jedoch höchstens
 während drei Monaten, den Betrag des Durchschnitts der von der Assistenzperson in den letzten zwölf Monaten erbrachten Leistungen weiter aus.
 2
 
 Allfällige, den Menschen mit Behinderungen als Ausgleich für die wirtschaftlichen Folgen dieser Arbeitsverhinderung ausgerichtete Versicherungsleistungen werden abgezogen.
-Art. 61
-Auszahlung im Todesfall der Menschen mit Behinderungen
+Art. 61 Auszahlung im Todesfall der Menschen mit Behinderungen
 1
 Im Todesfall der Menschen mit Behinderungen richtet das AIS den Wohnheimen, anderen betreuten kollektiven Wohnformen, Tagesstätten und regulären
 Assistenzdienstleistenden während sieben Tagen nach dem Todeszeitpunkt
@@ -1052,8 +958,7 @@ SR 220
 
 20
 
-Art. 62
-Auszahlung im Todesfall der Assistenzperson
+Art. 62 Auszahlung im Todesfall der Assistenzperson
 1
 Im Todesfall der Assistenzperson richtet das AIS Menschen mit Behinderungen während eines Monats und nach fünfjähriger Dienstdauer während zwei
 weiteren Monaten den durchschnittlichen Betrag für die von der Assistenzperson in den letzten zwölf Monaten erbrachten Leistungen aus, sofern die
@@ -1065,8 +970,7 @@ hat.
 Das AIS richtet Menschen mit Behinderungen während eines Monats den Betrag für die von einer zusätzlichen Assistenzperson effektiv erbrachten Leistungen aus.
 
 7.2 Nicht-personale Leistungen
-Art. 63
-Auszahlung bei effektiv erbrachten personalen Leistungen
+Art. 63 Auszahlung bei effektiv erbrachten personalen Leistungen
 1
 Das AIS richtet den regulären Assistenzdienstleistenden die Tarife nach Artikel 47 nach Abrechnung der von ihnen effektiv erbrachten personalen Leistung
 aus.
@@ -1078,8 +982,7 @@ Leistung aus.
 
 Das AIS richtet den Tagesstätten die Tarife nach Artikel 52 nach Abrechnung
 der von ihnen effektiv erbrachten personalen Leistungen aus.
-Art. 64
-Auszahlung bei nicht erbrachten personalen Leistungen
+Art. 64 Auszahlung bei nicht erbrachten personalen Leistungen
 1
 Menschen mit Behinderungen richten den Wohnheimen und anderen betreuten kollektiven Wohnformen bei nicht geplanten Abwesenheiten jeweils den Tarif für zwei Drittel eines Aufenthaltstags nach Artikel 48 bis 50 für Leistungen
 aus, die geplant gewesen sind.
@@ -1094,8 +997,7 @@ Die Dauer richtet sich nach Artikel 59 Absatz 1.
 
 860.31
 
-Art. 65
-Auszahlung im Todesfall der Menschen mit Behinderungen
+Art. 65 Auszahlung im Todesfall der Menschen mit Behinderungen
 1
 Im Todesfall der Menschen mit Behinderungen richtet das AIS den regulären
 Assistenzdienstleistenden während sieben Tagen nach dem Todeszeitpunkt
@@ -1104,11 +1006,10 @@ die Tarife nach Artikel 47 für Leistungen aus, die geplant gewesen sind.
 
 Im Todesfall der Menschen mit Behinderungen richtet es den Tagesstätten
 während sieben Tagen nach dem Todeszeitpunkt die Tarife nach Artikel 52 für
-Leistungen aus, die geplant gewesen sind.
+Leistungen aus, die geplant gewesen sind. *
 
 7.3 Vorschuss
-Art. 66
-Grundsatz
+Art. 66 Grundsatz
 1
 Beziehen Menschen mit Behinderungen Leistungen von Assistenzpersonen,
 können sie beim AIS einen Vorschuss beantragen.
@@ -1125,14 +1026,12 @@ Primärfinanziererinnen und Primärfinanzierer die Kosten der personalen
 Leistungen nicht decken,
 die unterzeichneten Verträge mit den Assistenzpersonen vorliegen.
 
-Art. 67
-Rückforderung
+Art. 67 Rückforderung
 1
 Im Todesfall der Menschen mit Behinderungen fordert das AIS einen allfälligen Vorschuss zurück.
 
 8 Versorgungsplanung
-Art. 68
-Grundsätze
+Art. 68 Grundsätze
 1
 Die GSI stellt die nach der Bundesgesetzgebung den Kantonen obliegende
 Versorgung für Menschen mit Behinderungen mit Wohnsitz im Kanton sicher.
@@ -1163,8 +1062,7 @@ Die Versorgungsplanung beinhaltet eine Analyse zur Bedarfs- und Angebotslage sow
 4
 
 Die regionalen Bedürfnisse insbesondere der französisch- und zweisprachigen Kantonsteile werden berücksichtigt.
-Art. 69
-Versorgungsperiode
+Art. 69 Versorgungsperiode
 1
 Die Versorgungsplanung wird periodisch frühestens alle vier und spätestens
 alle zehn Jahre überarbeitet.
@@ -1173,13 +1071,11 @@ alle zehn Jahre überarbeitet.
 Sie kann in Teilbereiche aufgeteilt und gestaffelt überarbeitet werden.
 
 9 Anerkennung
-Art. 70
-Gesuch
+Art. 70 Gesuch
 1
 Das Gesuch um Erteilung einer Anerkennung ist auf dem amtlichen Formular,
 das vom AIS zur Verfügung gestellt wird, elektronisch einzureichen.
-Art. 71
-Voraussetzungen für Wohnheime
+Art. 71 Voraussetzungen für Wohnheime
 1
 Wohnheime müssen die folgenden Voraussetzungen erfüllen:
 a
@@ -1210,8 +1106,7 @@ https://ch-sodk.s3.amazonaws.com/media/files/06_17.04.01_Qualit%C3%A4tsrichtlini
 
 860.31
 
-Art. 72
-Voraussetzungen für Tages- und Werkstätten
+Art. 72 Voraussetzungen für Tages- und Werkstätten
 1
 Tages- und Werkstätten müssen die folgenden Voraussetzungen erfüllen:
 a
@@ -1229,8 +1124,7 @@ Sie halten die von der GSI durch Direktionsverordnung zu erlassenden
 Vorschriften betreffend Raumprogramm und Hindernisfreiheit ein.
 2
 Die Voraussetzungen müssen für jeden einzelnen Standort erfüllt werden.
-Art. 73
-Zeitpunkt, Meldung und Überprüfung
+Art. 73 Zeitpunkt, Meldung und Überprüfung
 1
 Die Voraussetzungen der Artikel 71 und 72 müssen zum Zeitpunkt der Einreichung des Gesuchs erfüllt sein.
 2
@@ -1241,8 +1135,7 @@ Jede Veränderung der Voraussetzungen muss dem AIS gemeldet werden.
 
 Das Einhalten der Voraussetzungen wird periodisch durch das AIS überprüft.
 
-Art. 74
-Ausgewiesener Bedarf
+Art. 74 Ausgewiesener Bedarf
 1
 Das AIS legt fest, ob das Angebot einer Institution einem ausgewiesenen Bedarf des Kantons entspricht (Versorgungsnotwendigkeit).
 2
@@ -1263,8 +1156,7 @@ Auslastung der bestehenden Angebote,
 Nachweis der bezogenen Leistungen,
 geografische Lage.
 
-Art. 75
-Erforderliche Unterlagen
+Art. 75 Erforderliche Unterlagen
 1
 Zusammen mit dem Gesuch um Anerkennung sind alle zur Beurteilung des
 Gesuchs erforderlichen Unterlagen einzureichen, insbesondere
@@ -1287,8 +1179,7 @@ der Nachweis, dass die IVSE-Rahmenrichtlinie zu den Qualitätsanforderungen erf�
 der Nachweis, dass das Wohnheim über genügend Fachpersonen für die
 Durchführung der individuellen Bedarfsermittlungen verfügt.
 
-Art. 76
-Anerkennungserteilung
+Art. 76 Anerkennungserteilung
 1
 Die Anerkennung wird befristet durch Verfügung längstens bis zur nächsten
 Versorgungsperiode erteilt.
@@ -1296,13 +1187,11 @@ Versorgungsperiode erteilt.
 
 Soll das Angebot erweitert oder reduziert werden, so ist ein neues Gesuch
 um Anerkennung einzureichen.
-Art. 77
-Meldepflicht
+Art. 77 Meldepflicht
 1
 Die für die Erteilung der Betriebsbewilligung von Wohnheimen zuständige
 Stelle des AIS meldet der für die Anerkennung zuständigen Stelle des AIS automatisch jeden Entzug und jedes Erlöschen einer Betriebsbewilligung.
-Art. 78
-Entzug der Anerkennung
+Art. 78 Entzug der Anerkennung
 1
 Fallen eine oder mehrere Anerkennungsvoraussetzungen weg oder werden
 Tatsachen festgestellt, aufgrund derer die Anerkennung hätte verweigert werden müssen, entzieht das AIS die Anerkennung durch Verfügung.
@@ -1409,8 +1298,7 @@ Die GSI bewilligt die Ausgaben für die personalen und nicht-personalen Leistung
 14 Übergangsbestimmungen
 14.1 Überführung
 14.1.1 Menschen mit Behinderungen, die in Wohnheimen leben
-Art. 83
-Grundsatz
+Art. 83 Grundsatz
 1
 Die erstmaligen individuellen Bedarfsermittlungen von Menschen mit Behinderungen, die zum Zeitpunkt des Inkrafttretens des BLG in Wohnheimen leben,
 werden grundsätzlich in den im Leistungsvertrag ihres Wohnheims festgehaltenen Überführungsphase durchgeführt.
@@ -1418,16 +1306,14 @@ werden grundsätzlich in den im Leistungsvertrag ihres Wohnheims festgehaltenen 
 
 Ein Rechtsanspruch auf vorherige Durchführung der erstmaligen individuellen
 Bedarfsermittlung besteht nicht.
-Art. 84
-Kategorien und Überführungsphasen der Wohnheime
+Art. 84 Kategorien und Überführungsphasen der Wohnheime
 1
 Wohnheime werden anhand ihrer zum Zeitpunkt des Inkrafttretens des BLG
 angebotenen Anzahl Plätze in Kategorien eingeteilt und in ihrem Leistungsvertrag festgehaltenen Überführungsphase zugeordnet.
 
 14.1.2 Menschen mit Behinderungen, die ausserhalb von Wohnheimen
 leben
-Art. 85
-Zuteilung
+Art. 85 Zuteilung
 1
 Das AIS teilt Menschen mit Behinderungen nach Eingang des Gesuchs um
 eine Leistungsgutsprache in den zur Verfügung stehenden Quartalen zu.
@@ -1440,9 +1326,8 @@ eine Leistungsgutsprache in den zur Verfügung stehenden Quartalen zu.
 
 Es kann Menschen mit Behinderungen bei freier Kapazität die Durchführung
 der erstmaligen individuellen Bedarfsermittlungen abweichend von ihrem zugeteilten Quartal anbieten.
-Art. 86
-
-Menschen mit Behinderungen, die ambulante Leistungen im Rahmen des Pilotmodells «Assistenzbudget des Kantons Bern ABBE» beziehen
+Art. 86 Menschen mit Behinderungen, die ambulante Leistungen im Rahmen
+des Pilotmodells «Assistenzbudget des Kantons Bern ABBE» beziehen
 1
 Mit Menschen mit Behinderungen, die ambulante Leistungen im Rahmen des
 Pilotmodells «Assistenzbudget des Kantons Bern ABBE» beziehen, werden die
@@ -1454,16 +1339,14 @@ Menschen mit Behinderungen müssen das Gesuch um eine Leistungsgutsprache bis am
 
 Die Kostengutsprachen dieses Pilotmodells verlieren mit rechtskräftig verfügter Leistungsgutsprache, spätestens aber mit Ablauf der Einführungszeit, ihre
 Gültigkeit.
-Art. 87
-Tagesstätten
+Art. 87 Tagesstätten
 1
 Die erstmaligen individuellen Bedarfsermittlungen von Menschen mit Behinderungen, die zum Zeitpunkt des Inkrafttretens des BLG Leistungen in einer
 Tagesstätte beziehen und nicht in einem Wohnheim leben, werden in den im
 Leistungsvertrag ihrer Tagesstätte festgehaltenen Überführungsphasen durchgeführt.
 
 14.2 Härtefälle während der Einführungszeit
-Art. 88
-Darlehen
+Art. 88 Darlehen
 1
 Können Wohnheime, Tages- oder Werkstätten während der Einführungszeit
 eine dringliche Investition aufgrund unzureichender Eigenmittel und aufgrund
@@ -1473,26 +1356,24 @@ ein Darlehen gewähren.
 
 Das Darlehen wird verzinslich und rückzahlbar gewährt.
 
-Art. 89
-Investitionsbeitrag
+Art. 89 Investitionsbeitrag
 1
 Kann die Investition trotz des Darlehens nicht ausreichend finanziert werden,
 kann der Regierungsrat zusätzlich einen Investitionsbeitrag gewähren.
-
-860.31
-
-28
-
 2
 
 Damit der Investitionsbeitrag gewährt wird, müssen die Wohnheime, Tagesund Werkstätten nachweisen, dass es sich um ungedeckte zwingende Mehrkosten handelt, die nicht anderweitig finanziert werden können.
+
+860.31
 3
+
+28
 
 Der Investitionsbeitrag ist auf 20 Prozent der gesamten Bausumme begrenzt.
 
-Art. 90
-
-Menschen mit Behinderungen, die ambulante Leistungen im Rahmen der Pilotmodelle «Assistenzbudgets des Kantons Bern ABBE» und «Berner Modell» beziehen
+Art. 90 Menschen mit Behinderungen, die ambulante Leistungen im Rahmen
+der Pilotmodelle «Assistenzbudgets des Kantons Bern ABBE» und «Berner
+Modell» beziehen
 1
 Menschen mit Behinderungen, die ambulante Leistungen im Rahmen der Pilotmodelle «Assistenzbudgets des Kantons Bern ABBE» und «Berner Modell»
 beziehen und die aufgrund der rechtskräftig verfügten Leistungsgutsprache
@@ -1532,8 +1413,7 @@ Die Auszahlung erfolgt, nachdem die Leistungsgutsprache rechtskräftig verfügt 
 860.31
 
 15 Schlussbestimmungen
-Art. 93
-Änderung von Erlassen
+Art. 93 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 a
@@ -1542,14 +1422,12 @@ b
 Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)14),
 Verordnung vom 24. Oktober 2001 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)15).
 
-Art. 94
-Inkrafttreten
+Art. 94 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2024 in Kraft.
 
 A1 Anhang 1 zu Artikel 29 und 45
 Art. A1-1
-
 Bedarfsstufen für personale Leistungen in Wohnheimen und
 anderen betreuten kollektiven Wohnformen einschliesslich integrierter Tagesstätte
 1
@@ -1562,8 +1440,9 @@ Leistungsstunden pro Monat
 
 Leistungsstunden pro Monat
 
-max. Beitrag pro max. Beitrag pro
-Monat
+Beitrag pro Monat *
+
+max. Beitrag pro
 Tag
 
 von
@@ -1590,9 +1469,9 @@ in CHF
 
 7,9
 
-381
+388 *
 
-12.70
+12.90 *
 
 2
 
@@ -1600,9 +1479,9 @@ in CHF
 
 11,9
 
-638
+648 *
 
-21.25
+21.60 *
 
 3
 
@@ -1610,9 +1489,9 @@ in CHF
 
 15,9
 
-894
+909 *
 
-29.80
+30.30 *
 
 4
 
@@ -1620,9 +1499,9 @@ in CHF
 
 19,9
 
-1151
+1169 *
 
-38.35
+39.00 *
 
 5
 
@@ -1630,9 +1509,9 @@ in CHF
 
 23,9
 
-1407
+1430 *
 
-46.90
+47.65 *
 
 6
 
@@ -1640,9 +1519,9 @@ in CHF
 
 27,9
 
-1663
+1691 *
 
-55.45
+56.35 *
 
 7
 
@@ -1650,9 +1529,9 @@ in CHF
 
 33,9
 
-1984
+2016 *
 
-66.15
+67.20 *
 
 14)
 15)
@@ -1670,8 +1549,9 @@ Leistungsstunden pro Monat
 
 Leistungsstunden pro Monat
 
-max. Beitrag pro max. Beitrag pro
-Monat
+Beitrag pro Monat *
+
+max. Beitrag pro
 Tag
 
 8
@@ -1680,9 +1560,9 @@ Tag
 
 39,9
 
-2368
+2407 *
 
-78.95
+80.25 *
 
 9
 
@@ -1690,9 +1570,9 @@ Tag
 
 45,9
 
-2753
+2798 *
 
-91.75
+93.25 *
 
 10
 
@@ -1700,9 +1580,9 @@ Tag
 
 51,9
 
-3138
+3189 *
 
-104.60
+106.30 *
 
 11
 
@@ -1710,9 +1590,9 @@ Tag
 
 57,9
 
-3522
+3580 *
 
-117.40
+119.35 *
 
 12
 
@@ -1720,9 +1600,9 @@ Tag
 
 63,9
 
-3907
+3971 *
 
-130.25
+132.35 *
 
 13
 
@@ -1730,9 +1610,9 @@ Tag
 
 75,9
 
-4484
+4557 *
 
-149.45
+151.90 *
 
 14
 
@@ -1740,9 +1620,9 @@ Tag
 
 87,9
 
-5253
+5339 *
 
-175.10
+177.95 *
 
 15
 
@@ -1750,9 +1630,9 @@ Tag
 
 99,9
 
-6022
+6121 *
 
-200.75
+204.05 *
 
 16
 
@@ -1760,9 +1640,9 @@ Tag
 
 111,9
 
-6791
+6903 *
 
-226.40
+230.10 *
 
 17
 
@@ -1770,9 +1650,9 @@ Tag
 
 123,9
 
-7561
+7684 *
 
-252.00
+256.15 *
 
 18
 
@@ -1780,9 +1660,9 @@ Tag
 
 135,9
 
-8330
+8466 *
 
-277.65
+282.20 *
 
 19
 
@@ -1790,9 +1670,9 @@ Tag
 
 147,9
 
-9099
+9248 *
 
-303.30
+308.25 *
 
 20
 
@@ -1800,12 +1680,13 @@ Tag
 
 160
 
-9870
+10'033 *
 
-329.00
+334.40 *
 
 A2 Anhang 2 zu Artikel 29 und 46
-Art. A2-1 Bedarfsstufen für personale Leistungen in Tagesstätten
+Art. A2-1
+Bedarfsstufen für personale Leistungen in Tagesstätten
 1
 Personale Leistungen in Tagesstätten werden wie folgt nach Bedarfsstufen
 pro Präsenztag monatlich entschädigt:
@@ -1817,7 +1698,7 @@ pro Monat
 Leistungsstunden
 pro Monat
 
-Beitrag pro Präsenztag
+Beitrag pro Präsenztag *
 
 von
 
@@ -1839,7 +1720,7 @@ in CHF
 
 7,9
 
-17.60
+17.90 *
 
 2
 
@@ -1847,7 +1728,7 @@ in CHF
 
 11,9
 
-29.40
+29.90 *
 
 31
 
@@ -1861,7 +1742,7 @@ pro Monat
 Leistungsstunden
 pro Monat
 
-Beitrag pro Präsenztag
+Beitrag pro Präsenztag *
 
 3
 
@@ -1869,7 +1750,7 @@ Beitrag pro Präsenztag
 
 15,9
 
-41.30
+42.00 *
 
 4
 
@@ -1877,7 +1758,7 @@ Beitrag pro Präsenztag
 
 22,9
 
-57.50
+58.50 *
 
 5
 
@@ -1885,7 +1766,7 @@ Beitrag pro Präsenztag
 
 29,9
 
-78.20
+79.50 *
 
 6
 
@@ -1893,7 +1774,7 @@ Beitrag pro Präsenztag
 
 36,9
 
-99.00
+100.60 *
 
 7
 
@@ -1901,7 +1782,7 @@ Beitrag pro Präsenztag
 
 43,9
 
-119.70
+121.60 *
 
 8
 
@@ -1909,7 +1790,7 @@ Beitrag pro Präsenztag
 
 55,9
 
-147.80
+150.20 *
 
 9
 
@@ -1917,7 +1798,7 @@ Beitrag pro Präsenztag
 
 67,9
 
-183.30
+186.30 *
 
 10
 
@@ -1925,7 +1806,7 @@ Beitrag pro Präsenztag
 
 80
 
-218.90
+222.50 *
 
 Bern, 22. November 2023
 
@@ -1940,35 +1821,1683 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 22.11.2023
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 Inkrafttreten
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
+Art. 20 Abs. 2
+Art. 36 Abs. 1
+Art. 44 Abs. 1, a
+Art. 44 Abs. 1, b
+Art. 44 Abs. 1, c
+Art. 44 Abs. 2, a
+Art. 44 Abs. 2, b
+Art. 44 Abs. 2, c
+Art. 47 Abs. 1, a
+Art. 47 Abs. 1, b
+Art. 47 Abs. 1, c
+Art. 48 Abs. 1, a
+Art. 48 Abs. 1, b
+Art. 48 Abs. 1, c
+Art. 48 Abs. 2
+Art. 48 Abs. 3, a
+Art. 48 Abs. 3, b
+Art. 48 Abs. 3, c
+Art. 48 Abs. 3, d
+Art. 48 Abs. 4
+Art. 49 Abs. 1, a
+Art. 49 Abs. 1, b
+Art. 49 Abs. 1, c
+Art. 49 Abs. 2
+Art. 49 Abs. 3, a
+Art. 49 Abs. 3, b
+Art. 49 Abs. 3, c
+Art. 49 Abs. 3, d
+Art. 49 Abs. 4
+Art. 50 Abs. 1, a
+Art. 50 Abs. 1, b
+Art. 50 Abs. 1, c
+Art. 50 Abs. 2
+Art. 51 Abs. 2, a
+Art. 51 Abs. 2, b
+Art. 51 Abs. 2, c
+Art. 51 Abs. 2, d
+Art. 51 Abs. 2, e
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 65 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 23-087
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
 
 33
 
 860.31
 
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "Beitrag
+pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "1" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "3" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "4" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "5" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "6" /
+"max. Beitrag pro
+Tag"
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+860.31
+
+34
+
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "7" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "8" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "9" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"max. Beitrag pro
+Tag"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+35
+
+860.31
+
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"max. Beitrag pro
+Tag"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+860.31
+
+36
+
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"max. Beitrag pro
+Tag"
+Art. A2-1 Abs. 1,
+Tabelle, "Beitrag
+pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Präsenztag"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+umbenannt
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+37
+
+860.31
+
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+20.11.2024
+
+01.01.2025
+
+Element
+Art. A2-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Präsenztag"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+geändert
+
+24-057
+
+geändert
+
+24-057
+
+860.31
+
+38
+
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 20 Abs. 2
+Art. 36 Abs. 1
+Art. 44 Abs. 1, a
+Art. 44 Abs. 1, b
+Art. 44 Abs. 1, c
+Art. 44 Abs. 2, a
+Art. 44 Abs. 2, b
+Art. 44 Abs. 2, c
+Art. 47 Abs. 1, a
+Art. 47 Abs. 1, b
+Art. 47 Abs. 1, c
+Art. 48 Abs. 1, a
+Art. 48 Abs. 1, b
+Art. 48 Abs. 1, c
+Art. 48 Abs. 2
+Art. 48 Abs. 3, a
+Art. 48 Abs. 3, b
+Art. 48 Abs. 3, c
+Art. 48 Abs. 3, d
+Art. 48 Abs. 4
+Art. 49 Abs. 1, a
+Art. 49 Abs. 1, b
+Art. 49 Abs. 1, c
+Art. 49 Abs. 2
+Art. 49 Abs. 3, a
+Art. 49 Abs. 3, b
+Art. 49 Abs. 3, c
+Art. 49 Abs. 3, d
+Art. 49 Abs. 4
+Art. 50 Abs. 1, a
+Art. 50 Abs. 1, b
+Art. 50 Abs. 1, c
+Art. 50 Abs. 2
+Art. 51 Abs. 2, a
+Art. 51 Abs. 2, b
+Art. 51 Abs. 2, c
+Art. 51 Abs. 2, d
+Art. 51 Abs. 2, e
+Art. 52 Abs. 1
+Art. 52 Abs. 2
+Art. 65 Abs. 2
 
 Beschluss
 22.11.2023
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 Inkrafttreten
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 23-087
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+24-057
+
+39
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "Beitrag
+pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "1" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "2" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "3" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "4" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "5" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "6" /
+"max. Beitrag pro
+Tag"
+
+860.31
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+umbenannt
+
+BAG-Fundstelle
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+860.31
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "7" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "8" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "9" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "10" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "11" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "12" /
+"max. Beitrag pro
+Tag"
+
+40
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+41
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "13" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "14" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "15" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "16" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "17" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "18" /
+"max. Beitrag pro
+Tag"
+
+860.31
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+860.31
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "19" /
+"max. Beitrag pro
+Tag"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"Beitrag pro Monat"
+Art. A1-1 Abs. 1,
+Tabelle, "20" /
+"max. Beitrag pro
+Tag"
+Art. A2-1 Abs. 1,
+Tabelle, "Beitrag
+pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "1" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "2" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "3" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "4" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "5" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "6" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "7" / "Beitrag pro Präsenztag"
+
+42
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+umbenannt
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+43
+Element
+Art. A2-1 Abs. 1,
+Tabelle, "8" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "9" / "Beitrag pro Präsenztag"
+Art. A2-1 Abs. 1,
+Tabelle, "10" /
+"Beitrag pro Präsenztag"
+
+860.31
+Beschluss
+20.11.2024
+
+Inkrafttreten
+01.01.2025
+
+Änderung
+geändert
+
+BAG-Fundstelle
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
+
+20.11.2024
+
+01.01.2025
+
+geändert
+
+24-057
