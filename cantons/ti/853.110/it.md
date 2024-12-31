@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.110"
 title: "Regolamento della legge di applicazione della legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/247950/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249451/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20948"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 della legge di applicazione della legge federale sull’assicurazione malattie
 (RLCAMal)1
-del 29 maggio 2012 (stato 1° dicembre 2024)
+del 29 maggio 2012 (stato 1° gennaio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge di applicazione della legge federale sull’assicurazione malattie del 26 giugno 1997
@@ -494,22 +494,20 @@ morosi ed escussi beneficiari di assegni familiari integrativi e di prima infanz
 2Essi convocano l’assicurato interessato e, verificato il motivo del mancato pagamento dei crediti
 relativi all’assicurazione obbligatoria delle cure medico-sanitarie, comunicano alla Cassa cantonale
 di compensazione AVS/AI/IPG l’esito della valutazione.
-III. Convocazione, comminatoria penale e segnalazione
-Art. 38a26 1I Comuni inviano un richiamo scritto assortito della comminatoria dell'azione penale
-giusta l'art. 292 del codice penale svizzero del 21 dicembre 1937 nei confronti degli assicurati morosi
+III. Convocazione e possibilità di segnalazione previa comminatoria penale
+
 25
-26
 
 8
 
 Nota marginale modificata dal R 23.8.2023; in vigore dal 1.10.2023 - BU 2023, 280.
-Art. introdotto dal R 23.8.2023; in vigore dal 1.10.2023 - BU 2023, 280.
 
 853.110
-ed escussi che non si sono presentati alla prima convocazione o non hanno fornito le informazioni
-richieste.
-2I Comuni segnalano immediatamente all'autorità penale gli assicurati che non danno seguito al
-richiamo e ne informano la Cassa cantonale di compensazione AVS/AI/IPG.
+Art. 38a26 1I Comuni possono inviare un richiamo scritto assortito della comminatoria dell'azione
+penale giusta l'art. 292 del Codice penale nei confronti degli assicurati morosi ed escussi che non
+si sono presentati alla prima convocazione o non hanno fornito le informazioni richieste.
+2I Comuni possono segnalare all'autorità penale gli assicurati che non danno seguito al richiamo e
+ne informano la Cassa cantonale di compensazione AVS/AI/IPG.
 B. Valutazione dei Comuni
 (art. 22g cpv. 2 LCAMal)
 I. Modalità
@@ -572,6 +570,15 @@ medico-sanitarie, il Comune preavvisa la sospensione.
 sospensione.
 AVS/AI/ IPG: termine adeguato
 (art. 22g cpv. 3 e 22n cpv. 3 LCAMal)
+
+Art. modificato dal R 18.12.2024; in vigore dal 1.1.2025 - BU 2024, 347; precedente modifica: BU 2023,
+280.
+
+26
+
+9
+
+853.110
 1L’esito dell’accertamento è comunicato entro 40 giorni a decorrere dalla segnalazione
 Art. 44
 dell’assicurato interessato al suo Comune da parte della Cassa cantonale di compensazione
@@ -579,9 +586,6 @@ AVS/AI/IPG.
 2Il Comune preavvisa la sospensione, se l’assicurato moroso non si presenta o non fornisce la
 documentazione richiesta nei tempi indicati.
 
-9
-
-853.110
 D. Indennizzo
 (art. 22p LCAMal)
 Art. 45
@@ -627,36 +631,29 @@ socialità, sulla base delle codifiche inviate ogni anno all’Ufficio federale 
 all’art. 48g.
 3Variazioni oltre la soglia sono remunerate a costi variabili.
 Determinazione dei costi variabili
-Art. 48c31 I costi variabili rappresentano una percentuale dei costi totali di ogni Istituto e si
-riferiscono alle seguenti categorie di costo riprese dal piano contabile REKOLE:
-a) gruppi 30-39 Costi del personale: per il settore somatico-acuto si considera la variazione del
-costo totale degli ultimi due consuntivi; per la psichiatria e la riabilitazione si considerano il 75%
-del costo del personale curante e il 25% del costo del personale terapeutico del consuntivo
-dell’anno del contributo;
+
 Titolo introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 382.
 Sottotitolo modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 29 Art. modificato dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76; precedente modifica: BU 2016,
 382.
 30 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-31 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 27
 28
 
 10
 
 853.110
-b)
-c)
-d)
-e)
-f)
-
-gruppo 38 Onorari medici;
-gruppo 40 Fabbisogno medico;
-gruppo 41 Prodotti alimentari;
-gruppo 42 Economia domestica;
-gruppo 48 Altre prestazioni ai pazienti.
-
+Art. 48c31 I costi variabili rappresentano una percentuale dei costi totali di ogni Istituto e si
+riferiscono alle seguenti categorie di costo riprese dal piano contabile REKOLE:
+a) gruppi 30-39 Costi del personale: per il settore somatico-acuto si considera la variazione del
+costo totale degli ultimi due consuntivi; per la psichiatria e la riabilitazione si considerano il 75%
+del costo del personale curante e il 25% del costo del personale terapeutico del consuntivo
+dell’anno del contributo;
+b) gruppo 38 Onorari medici;
+c) gruppo 40 Fabbisogno medico;
+d) gruppo 41 Prodotti alimentari;
+e) gruppo 42 Economia domestica;
+f) gruppo 48 Altre prestazioni ai pazienti.
 Ammontare dell’adeguamento
 Art. 48d32 1La percentuale di costi variabili determinata secondo i parametri dell’art. 48c è applicata
 alla quota parte di tariffa a carico dello Stato (tariffa degressiva).
@@ -705,23 +702,22 @@ disposizioni LAMal.
 2L’USS può richiedere eventuali statistiche supplementari connesse al controllo dei mandati di
 prestazione.
 Risultato d’esercizio dell’attività finanziata con contributo globale
+Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+33 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+34 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+35 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+31
+32
+
+11
+
+853.110
 Art. 48h36 1Gli Istituti predispongono la propria contabilità al fine di determinare il risultato
 d’esercizio dell’attività finanziata con contributo globale, conformemente alle disposizioni federali in
 materia.
 2Gli Istituti presentano il risultato di cui al capoverso 1 certificato dall’Ufficio di revisione o
 autocertificato dalla Direzione.
-
-Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-34 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-35 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-36 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
-32
-33
-
-11
-
-853.110
 TITOLO IVb37
 Ospedalizzazioni fuori Cantone
 Verifica dei requisiti e competenza decisionale
@@ -762,26 +758,24 @@ pubblicata dall’Ufficio federale della sanità pubblica.
 3Non sono sottoposte alla limitazione le istanze complete inoltrate all’Ufficio di sanità prima
 dell’entrata in vigore del presente articolo.
 Vigilanza
-(art. 38 LAMal)
-Art. 48o43 L’Ufficio di sanità vigila sui fornitori di prestazioni al beneficio dell’autorizzazione ad
-esercitare a carico dell’AOMS, al fine di garantire l’osservanza delle condizioni formali e pronuncia
-se del caso le necessarie misure.
-
-Titolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+Titolo introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
+38 Art. introdotto dal R 5.4.2017; in vigore dal 7.4.2017 - BU 2017, 76.
 39 Titolo introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 40 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 41 Art. introdotto dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 359.
 42 Art. modificato dal R 27.11.2024; in vigore dal 1.12.2024 - BU 2024, 320; precedente modifica: BU
 2021, 359.
-43 Art. modificato dal R 27.11.2024; in vigore dal 1.12.2024 - BU 2024, 320; precedente modifica: BU
-2021, 359.
+36
 37
-38
 
 12
 
 853.110
+(art. 38 LAMal)
+Art. 48o43 L’Ufficio di sanità vigila sui fornitori di prestazioni al beneficio dell’autorizzazione ad
+esercitare a carico dell’AOMS, al fine di garantire l’osservanza delle condizioni formali e pronuncia
+se del caso le necessarie misure.
 Tasse
 Art. 48p44 1Per l’istruzione delle pratiche amministrative, come pure per i compiti speciali di visita,
 di controllo, di ispezione e di consulenza sono percepite tasse e spese fino a un massimo di 2'000
@@ -827,22 +821,23 @@ anni precedenti.
 Art. 50a47 Il decreto esecutivo che designa l’istanza deputata a verificare se sono adempiuti i
 requisiti per l’assunzione da parte del Cantone dei costi di cui all’art. 41 cpv. 3 LAMal del 10
 dicembre 2002, è abrogato.
-B. Entrata in vigore
-Art. 51
-Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore immediatamente,48 tranne gli articoli 21 e 48 che entreranno in vigore il
-1° gennaio 2013.
+43 Art. modificato dal R 27.11.2024; in vigore dal 1.12.2024 - BU 2024, 320; precedente modifica: BU
+2021, 359.
 44 Art. modificato dal R 27.11.2024; in vigore dal 1.12.2024 - BU 2024, 320; precedente modifica: BU
 2021, 359.
 45 Art. introdotto dal R 27.11.2024; in vigore dal 1.12.2024 - BU 2024, 320.
 46 Gli articoli seguenti sono riportati alla fine del regolamento.
 47 Art. introdotto dal R 23.8.2016; in vigore dal 26.8.2016 - BU 2016, 382.
-48 Entrata in vigore: 1° giugno 2012 - BU 2012, 206.
 
 13
 
 853.110
 
+B. Entrata in vigore
+Art. 51
+Il presente regolamento è pubblicato nel Bollettino Ufficiale delle leggi e degli atti
+esecutivi ed entra in vigore immediatamente,48 tranne gli articoli 21 e 48 che entreranno in vigore il
+1° gennaio 2013.
 Pubblicato nel BU 2012, 206.
 DISPOSIZIONI PREVIGENTI
 
@@ -892,18 +887,20 @@ AI/IPG procede immediatamente al pagamento dei crediti scoperti riguardanti gli 
 minorenni.
 2Nel contempo:
 a) richiama i genitori ai doveri di legge relativi all’assicurazione obbligatoria delle cure medicosanitarie;
+48
+
+14
+
+Entrata in vigore: 1° giugno 2012 - BU 2012, 206.
+
+853.110
 b) segnala la situazione al Comune di domicilio o di residenza.
 3Anche in caso di pagamenti da parte del Cantone, l’assicuratore mantiene la procedura di incasso
 forzato, nei confronti dei genitori, per crediti scoperti riguardanti assicurati minorenni.
 4In caso di realizzazione nell’ambito della procedura di esecuzione, l’assicuratore restituisce
 immediatamente alla Cassa cantonale di compensazione AVS/AI/IPG, in via prioritaria, quanto già
 anticipato dal Cantone per assicurati minorenni.
-
-14
-
-853.110
 5L’assicuratore è tenuto a dar seguito immediatamente a ogni richiesta della Cassa cantonale di
-
 compensazione AVS/AI/IPG riguardante crediti scoperti per assicurati minorenni, in particolare per
 quanto attiene alla presentazione dei medesimi per i pagamenti.
 D. Doveri degli assicuratori
@@ -957,15 +954,21 @@ a) gli ospedali extracantonali, nei casi in cui l’intervento sia suffragato da
 di cui alla LAMal;
 b) le cliniche private per cure somatiche o psichiatriche, operanti nel Cantone Ticino, previa
 richiesta formale al Dipartimento della sanità e della socialità e impegno di principio, espressi
-in forma scritta, a limitare le richieste di pagamento, o le prescrizioni di medicamenti, alle
-situazioni di cura di prima necessità;
-c) le cliniche per cure di riabilitazione non praticata da EOC, previa prescrizione dei fornitori di
-prestazioni di cui all’art. 44 lett. a) e b), e solo per interventi di prima necessità;
-d) servizi di autoambulanza.
-C. Cliniche private e istituti di riabilitazione ammessi
+
 15
 
 853.110
+
+c)
+d)
+
+in forma scritta, a limitare le richieste di pagamento, o le prescrizioni di medicamenti, alle
+situazioni di cura di prima necessità;
+le cliniche per cure di riabilitazione non praticata da EOC, previa prescrizione dei fornitori di
+prestazioni di cui all’art. 44 lett. a) e b), e solo per interventi di prima necessità;
+servizi di autoambulanza.
+
+C. Cliniche private e istituti di riabilitazione ammessi
 Art. 46
 Per ogni pagamento richiesto, le cliniche di cui all’art. 45 lett. b) e c) devono fornire
 indicazioni di dettaglio dei motivi per i quali le cure fatturate sono da rapportare a situazioni di prima
@@ -1017,6 +1020,9 @@ della legge di applicazione della legge federale sull’assicurazione malattie
 Capitolo II
 Riduzione individuale di premio nell’assicurazione malattie
 Sezione I
+16
+
+853.110
 Premio riconosciuto e quota media cantonale ponderata
 A. Premio riconosciuto
 1Il Consiglio di Stato approva il premio riconosciuto per ogni singolo assicuratore per il
@@ -1024,11 +1030,7 @@ Art. 8
 calcolo della riduzione di premio.
 2Il premio riconosciuto è stabilito per gli assicurati minorenni, per gli assicurati di età compresa tra
 18 e 25 anni e per gli assicurati di età superiore a 25 anni.
-16
-
-853.110
 3All’assicuratore malattie è dato un termine di 30 giorni dalla notifica della decisione di approvazione
-
 del premio riconosciuto per presentare eventuali osservazioni.
 B. Quota media cantonale ponderata
 Art. 9
@@ -1079,23 +1081,21 @@ decisione con cui l’istanza è stata respinta.
 Sezione III
 Diritto alla riduzione di premio e calcolo
 A. In generale
+17
+
+853.110
 Art. 15
 Posto il diritto alla riduzione di premio, di principio l’importo della medesima è calcolato
 sulla base dei dati fiscali dell’istante.
 B. Persone sole con reddito imponibile nullo o totale dei redditi registrati nella tassazione
 applicabile inferiore a 6’000.-- franchi
 I. in generale
-
-17
-
-853.110
 1Le persone sole con reddito imponibile nullo o totale dei redditi registrati nella
 Art. 16
 tassazione applicabile inferiore a 6’000.-- franchi, che ritengono di aver diritto alla riduzione di
 premio, devono indicare il nucleo primario di riferimento.
 2Il diritto alla riduzione di premio e l’importo della stessa sono stabiliti in base al reddito determinante
 del nucleo primario di riferimento (reddito di riferimento).
-
 II. persone nel frattempo economicamente autosufficienti
 1Le persone sole con reddito imponibile nullo o totale dei redditi registrati nella
 Art. 17
@@ -1145,15 +1145,14 @@ Art. 24
 L’istituto delle assicurazioni sociali comunica agli assicuratori i dati relativi ai singoli
 assicurati interessati al fine dell’applicazione della riduzione di premio.
 Sezione IV
+18
+
+853.110
 Versamento della riduzione di premio
 A. Versamento della riduzione di premio all’assicuratore
 Art. 25
 Di regola la riduzione di premio è corrisposta all’assicurato tramite l’assicuratore presso
 cui è iscritto.
-
-18
-
-853.110
 B. Versamento diretto all’assicurato
 1Il versamento diretto dell’importo di riduzione di premio all’assicurato avviene quando:
 Art. 26
@@ -1208,17 +1207,16 @@ a) persone soggette all’imposta alla fonte;
 b) decesso del coniuge o del partner registrato;
 c) matrimonio, divorzio o separazione per sentenza giudiziaria o di fatto, scioglimento dell’unione
 domestica registrata, nel caso di assenza di tassazione applicabile;
-d) persone sole che esercitano un’attività lucrativa o conducono esistenza autonoma, con reddito
-imponibile nullo o totale dei redditi registrati nella tassazione applicabile inferiore a 6’000.-franchi, secondo il periodo fiscale determinante;
-e) persone domiciliate che al momento dell’istanza non dispongono di alcuna tassazione fiscale
-e per le quali non sarà emessa una tassazione relativa al periodo fiscale determinante;
-
 19
 
 853.110
-f)
+d)
 
-persone al beneficio di misure ai sensi della legge sull’assicurazione contro la disoccupazione,
+persone sole che esercitano un’attività lucrativa o conducono esistenza autonoma, con reddito
+imponibile nullo o totale dei redditi registrati nella tassazione applicabile inferiore a 6’000.-franchi, secondo il periodo fiscale determinante;
+e) persone domiciliate che al momento dell’istanza non dispongono di alcuna tassazione fiscale
+e per le quali non sarà emessa una tassazione relativa al periodo fiscale determinante;
+f) persone al beneficio di misure ai sensi della legge sull’assicurazione contro la disoccupazione,
 dopo almeno sei mesi di inattività lucrativa;
 g) persone al beneficio di prestazioni ai sensi della legge sull’assistenza sociale, d’intesa con il
 competente Ufficio;
@@ -1274,20 +1272,18 @@ partner registrati e quella per i figli a carico, in analogia con i disposti del
 3Per le persone non residenti in Svizzera, assicurate obbligatoriamente in Svizzera in ragione degli
 Accordi bilaterali CH/CE o della Convenzione istitutiva dell’AELS, si richiamano le disposizioni
 federali specifiche relative al calcolo del reddito determinante.
-G. Rinuncia a sostanza
-Art. 36a50 1In caso di rinuncia a sostanza, per donazione o cessione in usufrutto durante il periodo
-fiscale di riferimento, sul medesimo sono riportati i valori antecedenti la rinuncia.
 49
-50
 
 20
 
 Lett. introdotta dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
-Art. introdotto dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 
 853.110
-2Tali valori sono riportati anche sui periodi fiscali successivi. L’ammontare è ridotto annualmente di
 
+G. Rinuncia a sostanza
+Art. 36a50 1In caso di rinuncia a sostanza, per donazione o cessione in usufrutto durante il periodo
+fiscale di riferimento, sul medesimo sono riportati i valori antecedenti la rinuncia.
+2Tali valori sono riportati anche sui periodi fiscali successivi. L’ammontare è ridotto annualmente di
 10’000.-- franchi.
 Capitolo III
 Pagamento dei premi per assicurati beneficiari di PC AVS AI
@@ -1314,7 +1310,9 @@ a) si tratta di un caso di reintegrazione di cui agli art. 42, 45 e 47;
 b) è comprovata l’impossibilità di un pagamento in proprio da parte dell’assicurato, o per il tramite
 di enti o associazioni specifici, oppure di altre fonti.
 
+50
 51
 
+Art. introdotto dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 Art. modificato dal R 9.7.2008; in vigore dal 1.1.2008 - BU 2008, 478.
 21
