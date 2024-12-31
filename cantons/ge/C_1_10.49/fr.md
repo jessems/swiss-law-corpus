@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.49"
 title: "Règlement du centre de formation pré-professionnelle"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245438/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32009"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.49: Règlement du centre de formation pré-professionnelle(1) (RCFPP
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement du centre de
 formation pré-professionnelle
@@ -138,7 +138,7 @@ k) l'Institut fédéral des hautes études en formation professionnelle;
 l) le cycle d’orientation;
 m) l’office médico-pédagogique;
 n) le service de santé de l'enfance et de la jeunesse;
-o) l’office de l’enfance et de la jeunesse;
+o) l’office cantonal de l’enfance et de la jeunesse;(4)
 p) le service de protection des mineurs.
 
 Chapitre V
@@ -234,6 +234,7 @@ Modifications :
 2. n.t. : 11; a. : 10
 3. n.t. : rectification selon 7C/1, B 2 05 (8/a,
 8/j)
+4. n.t. : 8/o
 
 Date
 d'adoption
@@ -254,5 +255,9 @@ vigueur
 
 21.04.2021
 27.08.2024
+
+18.12.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 4
