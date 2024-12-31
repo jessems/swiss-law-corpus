@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Ordinanza del 9 maggio 1990 concernente la locazione e l'affitto di locali d'abitazione o commerciali (OLAL)"
 short: "OLAL"
 lang: "it"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20200601/it/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20200601-it-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la locazione e l’affitto di locali <br>d’abitazione
 
 (OLAL)
 
-del 9 maggio 1990 (Stato 1° giugno 2020)
+del 9 maggio 1990 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -79,9 +79,9 @@ Se il locatore si procura energia per il riscaldamento o acqua calda da una cent
 
 ###### Art. 6b[^5] Fornitura di energia nell’ambito di un raggruppamento ai fini del consumo proprio
 
-Nell’ambito di un raggruppamento secondo l’articolo 17 LEne il locatore può addebitare come spese accessorie i costi di cui all’articolo 16 OEn.
+Nell’ambito di un raggruppamento secondo l’articolo 17 della legge del 30 settembre 2016[^6] sull’energia il locatore può addebitare come spese accessorie i costi di cui agli articoli 16*a* e 16*b* dell’ordinanza del 1° novembre 2017[^7] sull’energia.
 
-###### Art. 6c[^6] Contratto di rendimento energetico
+###### Art. 6c[^8] Contratto di rendimento energetico
 
 <sup>1</sup> Un contratto di rendimento energetico impegna un prestatore di servizi, dietro compenso, a ridurre i consumi energetici di un immobile mediante opportune misure di risparmio energetico.
 
@@ -150,15 +150,15 @@ Il modulo per la notificazione della disdetta previsto dall’articolo 266*l* ca
 
 ###### Art. 12 Rincaro dei costi (art. 269a lett. b CO)
 
-<sup>1</sup> Per rincaro dei costi ai sensi dell’articolo 269*a* lettera b CO si intendono gli aumenti del tasso ipotecario, delle tasse, delle imposte sugli immobili, dei canoni del diritto di superficie, dei premi d’assicurazione, come pure gli aumenti delle spese di manutenzione.[^7]
+<sup>1</sup> Per rincaro dei costi ai sensi dell’articolo 269*a* lettera b CO si intendono gli aumenti del tasso ipotecario, delle tasse, delle imposte sugli immobili, dei canoni del diritto di superficie, dei premi d’assicurazione, come pure gli aumenti delle spese di manutenzione.[^9]
 
 <sup>2</sup> Le spese derivanti dall’alienazione dell’immobile fanno parte dei costi d’acquisto e non del rincaro.
 
-###### Art. 12a[^8] Tasso d’interesse di riferimento
+###### Art. 12a[^10] Tasso d’interesse di riferimento
 
-<sup>1</sup> Per gli adeguamenti delle pigioni in seguito a variazioni del tasso ipotecario è determinante il tasso d’interesse di riferimento. Il tasso d’interesse di riferimento si basa sul tasso d’interesse medio ponderato dei crediti ipotecari in Svizzera stabilito trimestralmente ed è espresso in un quarto di punto percentuale secondo le regole dell’arrotondamento commerciale.[^9]
+<sup>1</sup> Per gli adeguamenti delle pigioni in seguito a variazioni del tasso ipotecario è determinante il tasso d’interesse di riferimento. Il tasso d’interesse di riferimento si basa sul tasso d’interesse medio ponderato dei crediti ipotecari in Svizzera stabilito trimestralmente ed è espresso in un quarto di punto percentuale secondo le regole dell’arrotondamento commerciale.[^11]
 
-<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^10] comunica trimestralmente il tasso d’interesse di riferimento.[^11]
+<sup>2</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^12] comunica trimestralmente il tasso d’interesse di riferimento.[^13]
 
 <sup>3</sup> Il DEFR può assegnare a terzi l’esecuzione tecnica del rilevamento dei dati e il calcolo del tasso d’interesse medio per crediti ipotecari in Svizzera.
 
@@ -182,7 +182,7 @@ Se i tassi ipotecari diminuiscono, le pigioni devono essere ridotte in proporzio
 
 <sup>4</sup> Nel caso la pigione debba essere modificata in seguito a un cambiamento del tasso ipotecario, si deve inoltre considerare se e in quale misura precedenti modificazioni del tasso ipotecario abbiano comportato un adeguamento della pigione.
 
-###### Art. 14[^12] Prestazioni suppletive del locatore
+###### Art. 14[^14] Prestazioni suppletive del locatore
 
 <sup>1</sup> Sono prestazioni suppletive del locatore ai sensi dell’articolo 269*a* lett. b CO gli investimenti per migliorie di valorizzazione, l’ingrandimento della cosa locata, come pure le prestazioni accessorie suppletive. Di regola, le spese per revisioni importanti contano, in ragione del 50–70 per cento, come investimenti di valorizzazione.
 
@@ -198,7 +198,7 @@ Sono inoltre considerate prestazioni suppletive le seguenti migliorie energetich
 
 <sup>3</sup> Può essere considerata prestazione suppletiva soltanto la parte dei costi eccedente i costi per il ripristino o il mantenimento dello stato preesistente.
 
-<sup>3bis</sup> I contributi accordati per migliorie di valorizzazione vanno detratti dall’importo della prestazione suppletiva.[^13]
+<sup>3bis</sup> I contributi accordati per migliorie di valorizzazione vanno detratti dall’importo della prestazione suppletiva.[^15]
 
 <sup>4</sup> Gli aumenti di pigione per investimenti di valorizzazione e migliorie energetiche non sono abusivi quando non superino l’adeguata aliquota che permetta la rimunerazione del capitale investito, l’ammortamento e la manutenzione dell’investimento.
 
@@ -214,15 +214,15 @@ Sono inoltre considerate prestazioni suppletive le seguenti migliorie energetich
 
 L’aumento di pigione tendente a garantire ai sensi dell’articolo 269*a* lett. e CO il potere d’acquisto del capitale sopportante i rischi, non può superare il 40 per cento dell’incremento dell’indice nazionale dei prezzi al consumo.
 
-###### Art. 17 Pigioni indicizzate[^14] (art. 269b CO)
+###### Art. 17 Pigioni indicizzate[^16] (art. 269b CO)
 
-<sup>1</sup> Se le parti hanno pattuito che la pigione dovuta per la locazione di un’abitazione sia adeguata a un indice, l’aumento di pigione non può superare l’incremento dell’indice nazionale dei prezzi al consumo.[^15]
+<sup>1</sup> Se le parti hanno pattuito che la pigione dovuta per la locazione di un’abitazione sia adeguata a un indice, l’aumento di pigione non può superare l’incremento dell’indice nazionale dei prezzi al consumo.[^17]
 
 <sup>2</sup> In caso di diminuzione dell’indice nazionale dei prezzi al consumo, la pigione deve essere diminuita in proporzione.
 
-<sup>3</sup> Previo il rispetto di un termine di almeno 30 giorni, gli aumenti di pigione basati sull’indice nazionale dei prezzi al consumo possono essere notificati per la fine di un mese.[^16]
+<sup>3</sup> Previo il rispetto di un termine di almeno 30 giorni, gli aumenti di pigione basati sull’indice nazionale dei prezzi al consumo possono essere notificati per la fine di un mese.[^18]
 
-<sup>4</sup> Un contratto di locazione è concluso per cinque anni ai sensi dell’articolo 269*b* CO se non può essere disdetto dal locatore per una durata di almeno cinque anni.[^17]
+<sup>4</sup> Un contratto di locazione è concluso per cinque anni ai sensi dell’articolo 269*b* CO se non può essere disdetto dal locatore per una durata di almeno cinque anni.[^19]
 
 ###### Art. 18 Adattamento parziale della pigione
 
@@ -234,13 +234,13 @@ Se il locatore non esercita interamente il diritto di adattare la pigione, deve 
 
 Il modulo previsto dall’articolo 269*d* CO per la notificazione al conduttore di aumenti di pigione e di altre modificazioni unilaterali di contratto deve contenere:
 
-- a.[^18]
+- a.[^20]
   Per gli aumenti di pigione:
   - 1. l’ammontare attuale della pigione e l’onere attuale del conduttore per le spese accessorie;
   - 2. l’ammontare della nuova pigione e il nuovo onere del conduttore per le spese accessorie;
   - 3. la data dell’entrata in vigore dell’aumento;
   - 4. i motivi precisi dell’aumento. Se invoca più motivi di aumento, il locatore è tenuto a dimostrare separatamente gli importi relativi a ciascuno di essi;
-  - 5.[^19] in caso di prestazioni suppletive, l’indicazione secondo cui il locatore riceve contributi per migliorie di valorizzazione.
+  - 5.[^21] in caso di prestazioni suppletive, l’indicazione secondo cui il locatore riceve contributi per migliorie di valorizzazione.
 - b.
   Per le altre modificazioni unilaterali di contratto:
   - 1. la designazione di tale pretesa;
@@ -251,11 +251,11 @@ Il modulo previsto dall’articolo 269*d* CO per la notificazione al conduttore 
   - 1. l’indicazione delle condizioni legali per contestare la pretesa;
   - 2. l’elenco delle autorità di conciliazione e la loro competenza territoriale.
 
-<sup>1bis</sup> Se i motivi sono esposti in uno scritto accompagatorio, il locatore lo indica espressamente sul modulo.[^20]
+<sup>1bis</sup> Se i motivi sono esposti in uno scritto accompagatorio, il locatore lo indica espressamente sul modulo.[^22]
 
-<sup>2</sup> Inoltre, i capoversi 1 e 1<sup>bis</sup> si applicano per analogia se il locatore adegua la pigione a un indice pattuito o l’aumenta in base a una scala pattuita. Per le pigioni indicizzate, la notificazione può essere fatta solo dopo la pubblicazione del nuovo valore dell’indice. Per le pigioni scalari, la notificazione può essere fatta al più presto quattro mesi prima dell’inizio dell’aumento di pigione. In questo caso i Cantoni possono dichiarare modulo legalmente sufficiente ai sensi del presente articolo la copia delle pattuizioni di pigione.[^21]
+<sup>2</sup> Inoltre, i capoversi 1 e 1<sup>bis</sup> si applicano per analogia se il locatore adegua la pigione a un indice pattuito o l’aumenta in base a una scala pattuita. Per le pigioni indicizzate, la notificazione può essere fatta solo dopo la pubblicazione del nuovo valore dell’indice. Per le pigioni scalari, la notificazione può essere fatta al più presto quattro mesi prima dell’inizio dell’aumento di pigione. In questo caso i Cantoni possono dichiarare modulo legalmente sufficiente ai sensi del presente articolo la copia delle pattuizioni di pigione.[^23]
 
-<sup>3</sup> I capoversi 1 e 1<sup>bis</sup> si applica per analogia qualora i Cantoni dichiarino obbligatorio ai sensi dell’articolo 270 capoverso 2 CO l’uso del modulo ufficiale per la conclusione di un nuovo contratto di locazione.[^22]
+<sup>3</sup> I capoversi 1 e 1<sup>bis</sup> si applica per analogia qualora i Cantoni dichiarino obbligatorio ai sensi dell’articolo 270 capoverso 2 CO l’uso del modulo ufficiale per la conclusione di un nuovo contratto di locazione.[^24]
 
 <sup>4</sup> I Cantoni provvedono affinché nei Comuni vi siano a disposizione moduli in numero sufficiente. A tal fine, possono depositare presso le cancellerie comunali i propri moduli.
 
@@ -265,15 +265,15 @@ Il modulo previsto dall’articolo 269*d* CO per la notificazione al conduttore 
 
 <sup>2</sup> Nella procedura di conciliazione, il conduttore può esigere che ogni motivo addotto per l’aumento venga documentato.
 
-###### Art. 21 Compiti dell’autorità di conciliazione (art. 201 e 208 CPC[^23])[^24]
+###### Art. 21 Compiti dell’autorità di conciliazione (art. 201 e 208 CPC[^25])[^26]
 
-<sup>1</sup> Nella procedura di conciliazione, l’autorità di conciliazione deve tendere a un accordo delle parti che possa estendersi all’intero rapporto di locazione (ammontare della pigione, durata del contratto, termine di disdetta, ecc.).[^25]
+<sup>1</sup> Nella procedura di conciliazione, l’autorità di conciliazione deve tendere a un accordo delle parti che possa estendersi all’intero rapporto di locazione (ammontare della pigione, durata del contratto, termine di disdetta, ecc.).[^27]
 
 <sup>2</sup> L’autorità di conciliazione è tenuta a prestare consulenza a conduttori e locatori indipendentemente da una procedura di consultazione, segnatamente prima della conclusione di un contratto di locazione. Essa deve in particolare aiutare conduttori e locatori a determinare da sé se una pigione è abusiva.
 
 <sup>3</sup> Essa può affidare questi compiti a singoli membri o alla segreteria.
 
-###### Art. 22[^26] Composizione dell’autorità di conciliazione (art. 200 cpv. 1 CPC[^27])
+###### Art. 22[^28] Composizione dell’autorità di conciliazione (art. 200 cpv. 1 CPC[^29])
 
 I Cantoni sono tenuti a pubblicare periodicamente la composizione delle autorità di conciliazione e la loro competenza territoriale.
 
@@ -291,7 +291,7 @@ Il DEFR è incaricato dell’esecuzione.
 
 ###### Art. 25 Abrogazione del diritto previgente
 
-L’Ordinanza del 10 luglio 1972[^28] concernente provvedimenti contro gli abusi in materia di locazione è abrogata.
+L’Ordinanza del 10 luglio 1972[^30] concernente provvedimenti contro gli abusi in materia di locazione è abrogata.
 
 ###### Art. 26 Disposizioni transitorie
 
@@ -301,50 +301,52 @@ L’Ordinanza del 10 luglio 1972[^28] concernente provvedimenti contro gli abusi
 
 <sup>3</sup> Contratti di locazione con pigione indicizzata o scalare, che entrano in vigore dopo il 1 luglio 1990, sono retti dal nuovo diritto; i contratti di locazione con pigione indicizzata o scalare, entrati in vigore prima del 1° luglio 1990 ma destinati a aver fine dopo questa data, sono retti dal diritto previgente.
 
-<sup>4</sup> Se al 1° luglio 1990 una pigione non risulta calcolata sulla base di un tasso ipotecario inferiore al 6 per cento, il locatore è autorizzato ad aumentarla, anche in epoca successiva, del 3,5 per cento per ogni quarto di per cento del tasso ipotecario inferiore al 6 per cento.[^29]
+<sup>4</sup> Se al 1° luglio 1990 una pigione non risulta calcolata sulla base di un tasso ipotecario inferiore al 6 per cento, il locatore è autorizzato ad aumentarla, anche in epoca successiva, del 3,5 per cento per ogni quarto di per cento del tasso ipotecario inferiore al 6 per cento.[^31]
 
 ###### Art. 27 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1990.
 
-# Disposizioni finali della modifica del 26 giugno 1996[^30]
+# Disposizioni finali della modifica del 26 giugno 1996[^32]
 
 È possibile pattuire un’indicizzazione integrale ai sensi dell’articolo 17 capoverso 1 prima dell’entrata in vigore della presente modifica dell’ordinanza, nella misura in cui essa produce i suoi effetti soltanto dopo l’entrata in vigore della modifica.
 
-# Disposizioni transitorie della modifica del 28 novembre 2007[^31]
+# Disposizioni transitorie della modifica del 28 novembre 2007[^33]
 
 <sup>1</sup> Fino alla prima pubblicazione del tasso d’interesse di riferimento, per l’adeguamento della pigione in seguito a variazioni del tasso ipotecario vale il diritto vigente.
 
 <sup>2</sup> Richieste concernenti l’aumento o la riduzione della pigione conseguenti a variazioni del tasso ipotecario avvenute prima della pubblicazione del tasso d’interesse di riferimento di cui al capoverso 1, possono essere fatte valere anche dopo la pubblicazione.
 
 [^1]: RS 220
-[^2]: Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^3]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^4]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^5]: Introdotto dal n. II 1 dell’all. 7 all’O del 1° nov. 2017 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6889).
-[^6]: Introdotto dal n. I dell’O del 29 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1511).
-[^7]: Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
-[^8]: Introdotto dal n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
-[^9]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° dic. 2011 (RU 2011 4907).
-[^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^11]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° dic. 2011 (RU 2011 4907).
-[^12]: Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
-[^13]: Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 1° lug. 2014 (RU 2014 417).
-[^14]: Nuovo testo giusta il n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
-[^15]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^16]: Introdotto dal n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
-[^17]: Introdotto dal n. I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
-[^18]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^19]: Introdotto dal n. I dell’O del 15 gen. 2014, in vigore dal 1° lug. 2014 (RU 2014 417).
-[^20]: Introdotto dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^21]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^22]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
-[^23]: RS 272. Codice di diritto processuale civile svizzero del 19 dic. 2008.
-[^24]: Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^25]: Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^26]: Nuovo testo giusta il n. II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
-[^27]: RS 272
-[^28]: [RU 1972 1762, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
-[^29]: RU 1994 2623
-[^30]: RU 1996 2120
-[^31]: RU 2007 7021
+[^2]: Nuovo testo giusta la cifra II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^3]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
+[^4]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
+[^5]: Introdotto dalla cifra II 1 dell’all. 7 all’O del 1° nov. 2017 sull’energia (RU 2017 6889). Nuovo testo giusta l’all. n. 1 dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
+[^6]: RS 730.0
+[^7]: RS 730.01
+[^8]: Introdotto dalla cifra I dell’O del 29 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1511).
+[^9]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
+[^10]: Introdotto dalla cifra I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
+[^11]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° dic. 2011 (RU 2011 4907).
+[^12]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^13]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2011, in vigore dal 1° dic. 2011 (RU 2011 4907).
+[^14]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
+[^15]: Introdotto dalla cifra I dell’O del 15 gen. 2014, in vigore dal 1° lug. 2014 (RU 2014 417).
+[^16]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
+[^17]: Nuovo testo giusta la cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^18]: Introdotto dalla cifra I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
+[^19]: Introdotto dalla cifra I dell’O del 28 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 7021).
+[^20]: Nuovo testo giusta la cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
+[^21]: Introdotto dalla cifra I dell’O del 15 gen. 2014, in vigore dal 1° lug. 2014 (RU 2014 417).
+[^22]: Introdotto dalla cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
+[^23]: Nuovo testo giusta la cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
+[^24]: Nuovo testo giusta la cifra I dell’O del 26 giu. 1996, in vigore dal 1° ago 1996 (RU 1996 2120).
+[^25]: RS 272. Codice di diritto processuale civile svizzero del 19 dic. 2008.
+[^26]: Nuovo testo giusta la cifra II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^27]: Nuovo testo giusta la cifra II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^28]: Nuovo testo giusta la cifra II 4 dell’O del 18 giu. 2010 che adegua ordinanze al Codice di procedura civile, in vigore dal 1° gen. 2011 (RU 2010 3053).
+[^29]: RS 272
+[^30]: [RU 1972 1762, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
+[^31]: RU 1994 2623
+[^32]: RU 1996 2120
+[^33]: RU 2007 7021
