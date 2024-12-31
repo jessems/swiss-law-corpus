@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Swiss Criminal Code of 21 December 1937"
 short: "SCC"
 lang: "en"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20240701/en/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20240701-en-xml-18.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20250101/en/xml/fedlex-data-admin-ch-eli-cc-54-757_781_799-20250101-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Swiss Criminal Code
 
-of 21 December 1937 (Status as of 1 July 2024)
+of 21 December 1937 (Status as of 1 January 2025)
 
 The Federal Assembly the Swiss Confederation,
 
@@ -1133,7 +1133,7 @@ By way of exception, the court may choose not to impose a prohibition order unde
 
 <sup>1</sup> Professional activities within the meaning of Article 67 are activities in exercise of a principal or secondary profession or trade or of a commercial enterprise. Organised non-professional activities are activities that are not or not primarily carried on for pecuniary gain and which are carried on in the context of an association or other organisation.
 
-<sup>2</sup> The prohibition from carrying on an activity under Article 67 includes activities that the offender carries on on a self-employed basis, as a governing officer of a legal entity or commercial enterprise, or as the agent or representative of another person or which he arranges to be carried on by a person dependent on his instructions.
+<sup>2</sup> The prohibition from carrying on an activity under Article 67 includes activities that the offender carries on on a self-employed basis, as a governing officer of a legal entity or commercial enterprise or in another capacity that must be recorded in the commercial register, or as the agent or representative of another person or which he arranges to be carried on by a person dependent on his instructions.[^106]
 
 <sup>3</sup> If there is a risk that the offender will also misuse his activity in order to commit offences if he is subject to the orders and control of a superior or supervisor, he shall be totally prohibited from carrying on the activity.
 
@@ -1154,13 +1154,13 @@ The following are deemed to be activities with regular contact with minors or wi
   - 7. preparing and serving meals,
   - 8. transport,
   - 9. the direct sale or loan of objects intended specifically for minors or other particularly vulnerable persons, and acting as a direct intermediary in such sales or loans, where this is the main activity of the person concerned;
-- b. other activities that are primarily or repeatedly carried on in institutions that offer the services listed under letter a, with the exception of activities where it is ensured at the location or time concerned that no contact with minors or other especially vulnerable persons can take place.[^106]
+- b. other activities that are primarily or repeatedly carried on in institutions that offer the services listed under letter a, with the exception of activities where it is ensured at the location or time concerned that no contact with minors or other especially vulnerable persons can take place.[^107]
 
-<sup>6</sup> Especially vulnerable persons are persons who because of their age, an illness or long-term physical, mental or psychological impairment are dependent on help from others in their daily activities or way of living.[^107]
+<sup>6</sup> Especially vulnerable persons are persons who because of their age, an illness or long-term physical, mental or psychological impairment are dependent on help from others in their daily activities or way of living.[^108]
 
 ##### b. Contact prohibition and exclusion order
 
-###### Art. 67b[^108]
+###### Art. 67b[^109]
 
 <sup>1</sup> If a person has committed a felony or misdemeanour against one or more specific persons or against persons in a specific group, and if there is a risk that he will commit further felonies or misdemeanours in the event of having contact with such persons, the court may impose a contact prohibition and exclusion order of up to five years.
 
@@ -1182,7 +1182,7 @@ By means of a contact prohibition and exclusion order the court may prohibit the
 
 ##### Enforcement of prohibition orders
 
-###### Art. 67c[^109]
+###### Art. 67c[^110]
 
 <sup>1</sup> A prohibition order comes into effect on the day on which the judgment takes full legal effect.
 
@@ -1198,16 +1198,16 @@ The offender may apply to the competent authority for a modification of the cond
 
 - a. in the case of a prohibition order under Article 67 paragraph 1 or under Article 67*b*: after the order has been in force for two years;
 - b. in the case of a limited prohibition order under Article 67 paragraph 2: after half of the term of the prohibition order, provided the order has been in force for at least three years;
-- c.[^110] ...
-- d.[^111] in the case of a lifelong prohibition order under Article 67 paragraph 2<sup>bis</sup>: after the order has been in force for ten years.
+- c.[^111] ...
+- d.[^112] in the case of a lifelong prohibition order under Article 67 paragraph 2<sup>bis</sup>: after the order has been in force for ten years.
 
 <sup>6</sup> If it is considered unlikely that the offender will commit any further felonies or misdemeanours by misusing an activity or by having contact with specific persons of a specific group to and the offender has provided reasonable compensation for the loss, damage or injury caused, the competent authority shall revoke the prohibition order in cases falling under paragraph 4 or 5.
 
-<sup>6bis</sup> Prohibition orders under Article 67 paragraphs 3 or 4 may not revoked.[^112]
+<sup>6bis</sup> Prohibition orders under Article 67 paragraphs 3 or 4 may not revoked.[^113]
 
 <sup>7</sup> If the offender breaches an activity prohibition order or a contact prohibition and exclusion order or if he fails to comply with the associated probation assistance, or if such assistance cannot be provided or is no longer required, the competent authority shall submit a report to the court or the executive authority. The court or the executive authority may revoke or make a new order for probation assistance.
 
-<sup>7bis</sup> The executive authority may order probation assistance for the entire duration of the prohibition from carrying on an activity or the contact and exclusion order.[^113]
+<sup>7bis</sup> The executive authority may order probation assistance for the entire duration of the prohibition from carrying on an activity or the contact and exclusion order.[^114]
 
 <sup>8</sup> If the offender fails to comply with the probation assistance during a probationary period, Article 95 paragraphs 4 and 5 apply.
 
@@ -1215,7 +1215,7 @@ The offender may apply to the competent authority for a modification of the cond
 
 ##### Modification of a prohibition order or subsequent imposition of a prohibition order
 
-###### Art. 67d[^114]
+###### Art. 67d[^115]
 
 <sup>1</sup> If it becomes apparent during the term of an activity prohibition order or a contact prohibition and exclusion order that in the offender’s case an extension of the prohibition order or an additional such prohibition order is required, the court may on application from the executive authority extend the prohibition order or impose an additional prohibition order.
 
@@ -1223,11 +1223,11 @@ The offender may apply to the competent authority for a modification of the cond
 
 ##### 3. Disqualification from driving
 
-###### Art. 67e[^115]
+###### Art. 67e[^116]
 
 If the offender has used a motor vehicle in order to commit a felony or misdemeanour and where there is a risk of re-offending, the court, in addition to imposing a sentence or measure under Articles 59–64, may order that the offender forfeit his provisional or full driving licence for a period of between one month and five years.
 
-###### Art. 67f[^116]
+###### Art. 67f[^117]
 
 ##### 4. Publication of the judgment
 
@@ -1275,11 +1275,11 @@ If the offender has used a motor vehicle in order to commit a felony or misdemea
 
 <sup>2</sup> The court may dismiss an equivalent claim in its entirety or in part if the claim is likely to be unrecoverable or if the claim would seriously hinder the rehabilitation of the person concerned.
 
-<sup>3</sup> …[^117]
+<sup>3</sup> …[^118]
 
 ##### Forfeiture of assets of a criminal or terrorist organisation
 
-###### Art. 72[^118]
+###### Art. 72[^119]
 
 The court shall order the forfeiture of all assets that are subject to the power of disposal of a criminal or terrorist organisation. In the case of the assets of a person who participates in or supports such an organisation (Art. 260<sup>ter</sup>), it is presumed that the assets are subject to the power of disposal of the organisation until the contrary is proven.
 
@@ -1316,7 +1316,7 @@ The human dignity of the prison inmates or of the inmates of an institution for 
 
 <sup>1</sup> The execution of sentences must encourage an improvement in the social behaviour of the prison inmates, and in particular their ability to live their lives without offending again. The conditions under which sentences are executed must correspond as far as possible with those of normal life, guarantee the supervision of the prison inmates, counteract the harmful consequences of the deprivation of liberty and take appropriate account of the need to protect the general public, the institution staff and other inmates.
 
-<sup>2</sup> ...[^119]
+<sup>2</sup> ...[^120]
 
 <sup>3</sup> The institution rules shall provide that a sentence management plan be drawn up in consultation with the prison inmate. This plan in particular contains details of the supervision offered, the opportunities to work and receive basic or advanced training, making reparation, relations with the outside world and preparations for release.
 
@@ -1334,7 +1334,7 @@ If the prison inmate is released on parole or granted final release and it subse
 
 ##### Special security measures
 
-###### Art. 75a[^120]
+###### Art. 75a[^121]
 
 <sup>1</sup>
 
@@ -1373,7 +1373,7 @@ The prison inmate normally spends his working, rest and leisure time in the inst
 
 ##### Semi-detention
 
-###### Art. 77b[^121]
+###### Art. 77b[^122]
 
 <sup>1</sup>
 
@@ -1397,13 +1397,13 @@ Solitary confinement in the form of uninterrupted separation from other prison i
 - a. for a maximum of one week at the start of the sentence in order to initiate the execution of the sentence;
 - b. for the protection of the prison inmate or of third parties;
 - c. as a disciplinary sanction;
-- d.[^122] to prevent other prison inmates from being influenced by ideas that may encourage them to carry out terrorist activities, provided there is specific evidence of such an influence.
+- d.[^123] to prevent other prison inmates from being influenced by ideas that may encourage them to carry out terrorist activities, provided there is specific evidence of such an influence.
 
-###### Art. 79[^123]
+###### Art. 79[^124]
 
 ##### Community service
 
-###### Art. 79a[^124]
+###### Art. 79a[^125]
 
 <sup>1</sup>
 
@@ -1425,7 +1425,7 @@ If it is not anticipated that the offender will abscond or commit further offenc
 
 ##### Electronic monitoring
 
-###### Art. 79b[^125]
+###### Art. 79b[^126]
 
 <sup>1</sup>
 
@@ -1500,9 +1500,9 @@ Where he shows the required aptitude and the possibility exists, the prison inma
 
 <sup>6</sup> The prison inmate shall be granted release on temporary licence to an appropriate extent in order to cultivate relations with the outside world, prepare for his release or where there are special circumstances, provided his conduct in custody does not preclude this and there is no risk that he will abscond or commit further offences.
 
-<sup>6bis</sup> Offenders subject to indefinite incarceration are not granted release on temporary licence or other relaxations of the execution of the sentence during the sentence served prior to incarceration.[^126]
+<sup>6bis</sup> Offenders subject to indefinite incarceration are not granted release on temporary licence or other relaxations of the execution of the sentence during the sentence served prior to incarceration.[^127]
 
-<sup>7</sup> Article 36 of the Vienna Convention of 24 April 1963[^127] on Consular Relations and other regulations under international law on visits and correspondence that are binding on Switzerland are reserved.
+<sup>7</sup> Article 36 of the Vienna Convention of 24 April 1963[^128] on Consular Relations and other regulations under international law on visits and correspondence that are binding on Switzerland are reserved.
 
 ##### Searches and inspections
 
@@ -1573,19 +1573,19 @@ A person subject to the execution of a measure under Articles 59–61, may only 
 - a. as a temporary therapeutic measure;
 - b. for the protection of other inmates of the institution or of third parties;
 - c. as a disciplinary sanction;
-- d.[^128] to prevent other prison inmates from being influenced by ideas that may encourage them to carry out terrorist activities, provided there is specific evidence of such an influence.
+- d.[^129] to prevent other prison inmates from being influenced by ideas that may encourage them to carry out terrorist activities, provided there is specific evidence of such an influence.
 
 <sup>2</sup> At the start of the execution of the measure, a sentence management plan is drawn up in consultation with the inmate or his legal representative. This includes in particular details of the treatment of the inmate's mental disorder, dependence or developmental disorder and on measures to prevent the endangerment of others.
 
-<sup>2bis</sup> Measures under Articles 59–61 and 64 may be executed in the form of external accommodation and day release employment if there is a justified opinion that this will significantly contribute to the aim of the measure being achieved, and if there is no risk that the inmate will abscond or will commit further offences. Article 77*a* paragraphs 2 and 3 applies by analogy.[^129]
+<sup>2bis</sup> Measures under Articles 59–61 and 64 may be executed in the form of external accommodation and day release employment if there is a justified opinion that this will significantly contribute to the aim of the measure being achieved, and if there is no risk that the inmate will abscond or will commit further offences. Article 77*a* paragraphs 2 and 3 applies by analogy.[^130]
 
 <sup>3</sup> If the inmate is able to work, he is required to work to the extent that his in-patient treatment or care requires or permits. Articles 81–83 apply in an analogous manner.
 
 <sup>4</sup> Article 84 applies by analogy to the relations of the inmates of an institution for the execution of measures with the outside world, unless additional restrictions are required for reasons relating to the in-patient treatment.
 
-<sup>4bis</sup> Article 75*a* applies by analogy to admission to an open institution and to the authorisation of a relaxation in the measures regime.[^130]
+<sup>4bis</sup> Article 75*a* applies by analogy to admission to an open institution and to the authorisation of a relaxation in the measures regime.[^131]
 
-<sup>4ter</sup> During lifelong incarceration, it is not permitted to authorise release on temporary licence or a relaxation of the sentence regime.[^131]
+<sup>4ter</sup> During lifelong incarceration, it is not permitted to authorise release on temporary licence or a relaxation of the sentence regime.[^132]
 
 <sup>5</sup> Article 85 applies by analogy to searches and inspections.
 
@@ -1603,8 +1603,8 @@ Disciplinary sanctions are:
 
 - a. a reprimand;
 - b. the temporary withdrawal or restriction of the right to use money, participate in recreational activities or have external contacts;
-- c.[^132] a fine; and
-- d.[^133] solitary confinement as an additional restriction of liberty.
+- c.[^133] a fine; and
+- d.[^134] solitary confinement as an additional restriction of liberty.
 
 <sup>3</sup> The cantons shall enact disciplinary regulations applicable to the execution of sentences and measures. The regulations detail the disciplinary offences, the sanctions and how they are fixed, and regulate the procedure.
 
@@ -1616,11 +1616,11 @@ The execution of sentences and measures may be interrupted for good cause.
 
 ##### Right to information
 
-###### Art. 92a[^134]
+###### Art. 92a[^135]
 
 <sup>1</sup>
 
-Victims and relatives of victims as defined in Article 1 paragraphs 1 and 2 of the Victim Support Act of 23 March 2007[^135] (VSA) and third parties who have a legitimate interest may make a written request to the executive authority for the following information:
+Victims and relatives of victims as defined in Article 1 paragraphs 1 and 2 of the Victim Support Act of 23 March 2007[^136] (VSA) and third parties who have a legitimate interest may make a written request to the executive authority for the following information:
 
 - a. the time of execution of the sentence or measure imposed on the offender, institution responsible for execution, the form of execution if it differs from normal, interruptions and relaxations in the sentence or measure, (Art. 75*a* para. 2), parole and final release, and the reactivation of the execution of a sentence or measure;
 - b. immediate notification of the escape of an offender and of his or her recapture.
@@ -1645,7 +1645,7 @@ Victims and relatives of victims as defined in Article 1 paragraphs 1 and 2 of t
 
 #### Conduct orders
 
-###### Art. 94[^136]
+###### Art. 94[^137]
 
 <sup>1</sup> The conduct orders that the court or the executive authority may impose on the offender for duration of the probationary period relate in particular to the practice of a profession, place of residence, driving motor vehicles, reparation and medical and psychological therapy.
 
@@ -1655,7 +1655,7 @@ Victims and relatives of victims as defined in Article 1 paragraphs 1 and 2 of t
 
 ###### Art. 95
 
-<sup>1</sup> Prior to making their decision on probation assistance and conduct orders, the court and the executive authority may obtain a report from the authority responsible for supervising the probation assistance and the conduct orders or for enforcing activity prohibition orders or contact prohibition and exclusion orders.[^137] The person concerned may state his opinion on the report. Differences of opinion must be recorded in the report.
+<sup>1</sup> Prior to making their decision on probation assistance and conduct orders, the court and the executive authority may obtain a report from the authority responsible for supervising the probation assistance and the conduct orders or for enforcing activity prohibition orders or contact prohibition and exclusion orders.[^138] The person concerned may state his opinion on the report. Differences of opinion must be recorded in the report.
 
 <sup>2</sup> The ordering of probation assistance and conduct orders must be noted and justified in the judgment or the decision.
 
@@ -1692,13 +1692,13 @@ The right to prosecute is subject to a time limit of:
 - a. 30 years if the offence carries a custodial sentence of life;
 - b. 15 years if the offence carries a custodial sentence of more than three years;
 - c. 10 years if the offence carries a custodial sentence of three years;
-- d. seven years if the offence carries a different penalty.[^138]
+- d. seven years if the offence carries a different penalty.[^139]
 
-<sup>2</sup> In the case of sexual acts with children (Art. 187) and in the case offences under Articles 111, 113, 122, 124, 182, 189–191, 193, 193*a*, 195 and 197 paragraph 3 involving a child under 16, the limitation period in each case runs at least until the victim has attained the age of 25.[^139]
+<sup>2</sup> In the case of sexual acts with children (Art. 187) and in the case offences under Articles 111, 113, 122, 124, 182, 189–191, 193, 193*a*, 195 and 197 paragraph 3 involving a child under 16, the limitation period in each case runs at least until the victim has attained the age of 25.[^140]
 
 <sup>3</sup> If a judgment is issued by a court of first instance before expiry of the limitation period, the time limit no longer applies.
 
-<sup>4</sup> The limitation of the right to prosecute in the case of sexual acts with children (Art. 187) and dependent minors (Art. 188) and offences under Articles 111–113, 122, 182, 189–191 and 195 involving a child under 16 is governed by paragraphs 1–3 if the offence was committed before the amendment of 5 October 2001[^140] came into force and the limitation of the right to prosecute had not yet taken effect.[^141]
+<sup>4</sup> The limitation of the right to prosecute in the case of sexual acts with children (Art. 187) and dependent minors (Art. 188) and offences under Articles 111–113, 122, 182, 189–191 and 195 involving a child under 16 is governed by paragraphs 1–3 if the offence was committed before the amendment of 5 October 2001[^141] came into force and the limitation of the right to prosecute had not yet taken effect.[^142]
 
 ##### Commencement
 
@@ -1751,11 +1751,11 @@ There is no statute of limitations for the offences of:
 - b. crimes against humanity (Art. 264*a* para. 1 and 2);
 - c. war crimes (Art. 264*c* para. 1–3, 264*d* para. 1 and 2, 264*e* para. 1 and 2, 264*f*, 264*g* para. 1 and 2 and 264*h*);
 - d. felonies that have caused or threatened to cause danger to life and limb to a large number of persons as a method of extortion or duress, in particular through the use of means of mass destruction, the causing of catastrophes, or as part of a hostage taking offence;
-- e.[^142] sexual acts with children (Art. 187 Nos 1 and 1<sup>bis</sup>), sexual abuse and indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of proper judgement or resistance (Art. 191), exploitation of a person in a position of need or dependency (Art. 193) and deception as to the sexual character of an act (Art. 193*a*) if committed against children under the age of 12.[^143]
+- e.[^143] sexual acts with children (Art. 187 Nos 1 and 1<sup>bis</sup>), sexual abuse and indecent assault (Art. 189), rape (Art. 190), sexual acts with persons incapable of proper judgement or resistance (Art. 191), exploitation of a person in a position of need or dependency (Art. 193) and deception as to the sexual character of an act (Art. 193*a*) if committed against children under the age of 12.[^144]
 
 <sup>2</sup> If the right to prosecute the offence would have become time barred had Articles 97 and 98 applied, the court may in its discretion impose a more lenient penalty.
 
-<sup>3</sup> Paragraphs 1 letters a, c and d and paragraph 2 apply if the right to prosecute or execute the sentence had not become time barred by 1 January 1983 in accordance with the law applicable until that point in time. Paragraph 1 letter b applies if the right to prosecute or execute the penalty has not become time barred under the previous law when the Amendment of 18 June 2010 to this Code comes into force. Paragraph 1 letter e applies if the prosecution or the sentence has not become time barred by 30 November 2008 in accordance with the law applicable until that point in time.[^144] [^145]
+<sup>3</sup> Paragraphs 1 letters a, c and d and paragraph 2 apply if the right to prosecute or execute the sentence had not become time barred by 1 January 1983 in accordance with the law applicable until that point in time. Paragraph 1 letter b applies if the right to prosecute or execute the penalty has not become time barred under the previous law when the Amendment of 18 June 2010 to this Code comes into force. Paragraph 1 letter e applies if the prosecution or the sentence has not become time barred by 30 November 2008 in accordance with the law applicable until that point in time.[^145] [^146]
 
 ### Title Seven: Corporate Criminal Liability
 
@@ -1765,7 +1765,7 @@ There is no statute of limitations for the offences of:
 
 <sup>1</sup> If a felony or misdemeanour is committed in an undertaking in the exercise of commercial activities in accordance with the objects of the undertaking and if it is not possible to attribute this act to any specific natural person due to the inadequate organisation of the undertaking, then the felony or misdemeanour is attributed to the undertaking. In such cases, the undertaking shall be liable to a fine not exceeding 5 million francs.
 
-<sup>2</sup> If the offence committed falls under Articles 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 322<sup>ter</sup>, 322<sup>quinquies</sup>, 322<sup>septies</sup> paragraph 1 or 322<sup>octies</sup>, the undertaking is penalised irrespective of the criminal liability of any natural persons, provided the undertaking has failed to take all the reasonable organisational measures that are required in order to prevent such an offence.[^146]
+<sup>2</sup> If the offence committed falls under Articles 260<sup>ter</sup>, 260<sup>quinquies</sup>, 305<sup>bis</sup>, 322<sup>ter</sup>, 322<sup>quinquies</sup>, 322<sup>septies</sup> paragraph 1 or 322<sup>octies</sup>, the undertaking is penalised irrespective of the criminal liability of any natural persons, provided the undertaking has failed to take all the reasonable organisational measures that are required in order to prevent such an offence.[^147]
 
 <sup>3</sup> The court assesses the fine in particular in accordance with the seriousness of the offence, the seriousness of the organisational inadequacies and of the loss or damage caused, and based on the economic ability of the undertaking to pay the fine.
 
@@ -1776,9 +1776,9 @@ Undertakings within the meaning of this title are:
 - a. any legal entity under private law;
 - b. any legal entity under public law with exception of local authorities;
 - c. companies;
-- d. sole proprietorships[^147].
+- d. sole proprietorships[^148].
 
-###### Art. 102a[^148]
+###### Art. 102a[^149]
 
 ## Part Two: Contraventions
 
@@ -1798,11 +1798,11 @@ The provisions of the First Part also apply to contraventions, subject to the fo
 
 ###### Art. 105
 
-<sup>1</sup> The provisions on suspended and partially suspended sentences (Art. 42 and 43), on expulsion (Art. 66*a*–66*d*) and on corporate criminal liability (Art. 102) do not apply to contraventions.[^149]
+<sup>1</sup> The provisions on suspended and partially suspended sentences (Art. 42 and 43), on expulsion (Art. 66*a*–66*d*) and on corporate criminal liability (Art. 102) do not apply to contraventions.[^150]
 
 <sup>2</sup> Attempt and complicity are offences only in the cases expressly mentioned in this Code.
 
-<sup>3</sup> Custodial measures (Art. 59–61 and 64), activity prohibition orders (Art. 67), contact prohibition and exclusion orders (Art. 67*b*) and the publication of the judgment (Art. 68) are permitted only in the cases expressly mentioned in this Code.[^150]
+<sup>3</sup> Custodial measures (Art. 59–61 and 64), activity prohibition orders (Art. 67), contact prohibition and exclusion orders (Art. 67*b*) and the publication of the judgment (Art. 68) are permitted only in the cases expressly mentioned in this Code.[^151]
 
 ### Fines
 
@@ -1816,11 +1816,11 @@ The provisions of the First Part also apply to contraventions, subject to the fo
 
 <sup>4</sup> On retrospective payment of the fine, the offender is released from the alternative custodial sentence.
 
-<sup>5</sup> Articles 35 and 36 paragraph 2 apply by analogy to the collection and conversion of the fine.[^151]
+<sup>5</sup> Articles 35 and 36 paragraph 2 apply by analogy to the collection and conversion of the fine.[^152]
 
-###### Art. 107[^152]
+###### Art. 107[^153]
 
-###### Art. 108[^153]
+###### Art. 108[^154]
 
 ### Limitation
 
@@ -1832,13 +1832,13 @@ The right to prosecute and to execute a sentence is subject to a limitation peri
 
 ###### Art. 110
 
-<sup>1</sup> *Close relatives* of a person are his or her spouse, registered partner, relatives of direct lineage, full siblings and half siblings, adoptive parents, adoptive siblings and adoptive children.[^154]
+<sup>1</sup> *Close relatives* of a person are his or her spouse, registered partner, relatives of direct lineage, full siblings and half siblings, adoptive parents, adoptive siblings and adoptive children.[^155]
 
 <sup>2</sup> *Family members* are persons who live in the same household.
 
 <sup>3</sup> *Public officials*are the officials and employees of a public administrative authority or of an authority for the administration of justice as well as persons who hold office temporarily or are employed temporarily by a public administrative authority or by an authority for the administration of justice or who carry out official functions temporarily.
 
-<sup>3bis</sup> If a provision refers to the term "property", it also applies to animals.[^155]
+<sup>3bis</sup> If a provision refers to the term "property", it also applies to animals.[^156]
 
 <sup>4</sup> *Official documents*are written works intended and designed to prove a fact of legal relevance, or indications that are intended to prove such a fact. Recordings on image and data carriers are equivalent to a written document, provided that they serve the same purpose.
 
@@ -1858,35 +1858,35 @@ The right to prosecute and to execute a sentence is subject to a limitation peri
 
 ###### Art. 111
 
-Any person who kills a person intentionally, but without fulfilling the special requirements of the following articles, shall be liable to a custodial sentence[^156] of not less than five years.
+Any person who kills a person intentionally, but without fulfilling the special requirements of the following articles, shall be liable to a custodial sentence[^157] of not less than five years.
 
 #### Murder
 
-###### Art. 112[^157]
+###### Art. 112[^158]
 
-Where the offender acts in a particularly unscrupulous manner, in which the motive, the objective or the method of commission is particularly depraved, a custodial sentence for life or a custodial sentence of not less than ten years shall be imposed.[^158]
+Where the offender acts in a particularly unscrupulous manner, in which the motive, the objective or the method of commission is particularly depraved, a custodial sentence for life or a custodial sentence of not less than ten years shall be imposed.[^159]
 
 #### Manslaughter
 
-###### Art. 113[^159]
+###### Art. 113[^160]
 
-Where the offender acts in a state of extreme emotion that is excusable in the circumstances, or in a state of profound psychological stress, a custodial sentence of from one to ten years shall be imposed.[^160]
+Where the offender acts in a state of extreme emotion that is excusable in the circumstances, or in a state of profound psychological stress, a custodial sentence of from one to ten years shall be imposed.[^161]
 
 #### Homicide at the request of the victim
 
-###### Art. 114[^161]
+###### Art. 114[^162]
 
-Any person who for commendable motives, and in particular out of compassion for the victim, causes the death of a person at that person’s own genuine and insistent request shall be liable to a custodial sentence not exceeding three years or to a monetary penalty[^162] .
+Any person who for commendable motives, and in particular out of compassion for the victim, causes the death of a person at that person’s own genuine and insistent request shall be liable to a custodial sentence not exceeding three years or to a monetary penalty[^163] .
 
 #### Inciting and assisting suicide
 
 ###### Art. 115
 
-Any person who for selfish motives incites or assists another to commit or attempt to commit suicide shall, if that other person thereafter commits or attempts to commit suicide, be liable to a custodial sentence not exceeding five years or to a monetary penalty[^163] .
+Any person who for selfish motives incites or assists another to commit or attempt to commit suicide shall, if that other person thereafter commits or attempts to commit suicide, be liable to a custodial sentence not exceeding five years or to a monetary penalty[^164] .
 
 #### Infanticide
 
-###### Art. 116[^164]
+###### Art. 116[^165]
 
 If a mother kills her child either during delivery or while she is under the influence of the effects of giving birth, sa custodial sentence not exceeding three years or a monetary penalty shall be imposed.
 
@@ -1900,19 +1900,19 @@ Any person who causes the death of another through negligence or recklessness sh
 
 #### Illegal abortion
 
-###### Art. 118[^165]
+###### Art. 118[^166]
 
 <sup>1</sup> Any person who terminates a pregnancy with the consent of the pregnant woman or incites or assists a pregnant woman to terminate her pregnancy without the requirements of Article 119 being fulfilled shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> Any person who terminates a pregnancy without the consent of the pregnant woman shall be liable to a custodial sentence of from one[^166] to ten years.
+<sup>2</sup> Any person who terminates a pregnancy without the consent of the pregnant woman shall be liable to a custodial sentence of from one[^167] to ten years.
 
 <sup>3</sup> Any woman who has her pregnancy terminated or otherwise participates in the termination of her pregnancy following the end of the twelfth week since her last period and without the requirements of Article 119 being fulfilled shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>4</sup> Cases falling under paragraphs 1 and 3 above are subject to a limitation period of three years.[^167]
+<sup>4</sup> Cases falling under paragraphs 1 and 3 above are subject to a limitation period of three years.[^168]
 
 #### Legal abortion
 
-###### Art. 119[^168]
+###### Art. 119[^169]
 
 <sup>1</sup> The termination of a pregnancy is exempt from penalty in the event that the termination is, in the judgment of a physician, necessary in order to be able to prevent the pregnant woman from sustaining serious physical injury or serious psychological distress. The risk must be greater the more advanced the pregnancy is.
 
@@ -1926,7 +1926,7 @@ Any person who causes the death of another through negligence or recklessness sh
 
 #### Contraventions by physicians
 
-###### Art. 120[^169]
+###### Art. 120[^170]
 
 <sup>1</sup>
 
@@ -1939,17 +1939,17 @@ Any physician who terminates a pregnancy in terms of Article 119 paragraph 2 and
   - 2. a list of associations and agencies that offer moral and material support, and
   - 3. information on the possibility of having the child adopted;
 - c. to satisfy himself that a pregnant woman under 16 years of age has been in contact with a counselling agency specialised in dealing with young people.
-- [tab] shall be liable to a fine[^170].
+- [tab] shall be liable to a fine[^171].
 
 <sup>2</sup> Any physician who fails to report the termination of a pregnancy to the competent authority in accordance with Article 119 paragraph 5 shall be liable to the same penalty.
 
-###### Art. 121[^171]
+###### Art. 121[^172]
 
 ### 3. Assault
 
 #### Serious assault
 
-###### Art. 122[^172]
+###### Art. 122[^173]
 
 Any person who wilfully:
 
@@ -1961,29 +1961,29 @@ shall be liable to a custodial sentence of from one year to ten years.
 
 #### Common assault
 
-###### Art. 123[^173]
+###### Art. 123[^174]
 
 <sup>1.</sup> Any person who wilfully causes injury to the person or the health of another in any other way shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
-…[^174] [^175]
+…[^175] [^176]
 
-<sup>2.</sup> The offender shall be prosecuted *ex officio*,[^176]
+<sup>2.</sup> The offender shall be prosecuted *ex officio*,[^177]
 
 if he uses poison, a weapon or a dangerous object,
 
 if he commits the act on a person, and in particular on a child, who is unable to defend himself, or is under his protection or in his care.
 
-if he is the spouse of the victim and the act was committed during the marriage or up to one year after divorce,[^177]
+if he is the spouse of the victim and the act was committed during the marriage or up to one year after divorce,[^178]
 
-if he is the registered partner of the victim and the offence was committed during the period of the registered partnership or up to a year after its dissolution,[^178] or
+if he is the registered partner of the victim and the offence was committed during the period of the registered partnership or up to a year after its dissolution,[^179] or
 
-if he is the heterosexual or homosexual partner of the victim provided they have at any time cohabited and the act was committed at that time or up to one year after separation.[^179]
+if he is the heterosexual or homosexual partner of the victim provided they have at any time cohabited and the act was committed at that time or up to one year after separation.[^180]
 
 #### Female genital mutilation
 
-###### Art. 124[^180]
+###### Art. 124[^181]
 
-<sup>1</sup> Any person who mutilates the genitals of a female person, impairs their natural function seriously and permanently or damages them in some other way shall be liable to a custodial sentence of from six months to ten years or to a monetary penalty.[^181]
+<sup>1</sup> Any person who mutilates the genitals of a female person, impairs their natural function seriously and permanently or damages them in some other way shall be liable to a custodial sentence of from six months to ten years or to a monetary penalty.[^182]
 
 <sup>2</sup> Any person who has committed the offence abroad but is now in Switzerland and is not extradited shall be liable to the foregoing penalties. Article 7 paragraphs 4 and 5 apply.
 
@@ -1991,7 +1991,7 @@ if he is the heterosexual or homosexual partner of the victim provided they have
 
 ###### Art. 125
 
-<sup>1</sup> Any person who causes injury to the person or the health of another through negligence shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.[^182]
+<sup>1</sup> Any person who causes injury to the person or the health of another through negligence shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.[^183]
 
 <sup>2</sup> If the injury is serious, the offender shall be prosecuted *ex officio*.
 
@@ -2007,20 +2007,20 @@ The offender is prosecuted *ex officio* if he commits the offence repeatedly:
 
 - a. on a person under his protection or in his care, and in particular on a child;
 - b. on his spouse during the marriage or up to a year after divorce; or
-- b<sup>bis</sup>.[^183] on his registered partner during the period of the registered partnership or up to a year after its dissolution; or
-- c. on his heterosexual or homosexual partner provided they have at any time cohabited and the act was committed at that time or up to one year after separation.[^184]
+- b<sup>bis</sup>.[^184] on his registered partner during the period of the registered partnership or up to a year after its dissolution; or
+- c. on his heterosexual or homosexual partner provided they have at any time cohabited and the act was committed at that time or up to one year after separation.[^185]
 
 ### 4. Endangering the life or health of another
 
 #### Abandonment
 
-###### Art. 127[^185]
+###### Art. 127[^186]
 
 Any person who exposes a helpless person under his protection or care to a life-threatening danger or to a serious and immediate danger to health, or abandons the person to such a danger shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
 #### Failure to offer aid in an emergency
 
-###### Art. 128[^186]
+###### Art. 128[^187]
 
 Any person who fails to offer aid to another whom he has injured or to another who is in immediate life-threatening danger, in circumstances where the person either could reasonably have been expected to offer aid,
 
@@ -2030,21 +2030,21 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 #### False alarm
 
-###### Art. 128<sup>bis</sup>[^187]
+###### Art. 128<sup>bis</sup>[^188]
 
 Any person who wilfully and without good reason alerts a public or charitable security, rescue or emergency service, and in particular the police, fire or ambulance services shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 #### Endangering life
 
-###### Art. 129[^188]
+###### Art. 129[^189]
 
 Any person who unscrupulously places another in immediate life-threatening danger shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-###### Art. 130–132[^189]
+###### Art. 130–132[^190]
 
 #### Brawling
 
-###### Art. 133[^190]
+###### Art. 133[^191]
 
 <sup>1</sup> Any person who participates in a brawl that results in the death of or in an assault causing injury shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -2052,13 +2052,13 @@ Any person who unscrupulously places another in immediate life-threatening dange
 
 #### Attack
 
-###### Art. 134[^191]
+###### Art. 134[^192]
 
-Any person who participates in an attack on one or more other persons which causes death or injury to a person attacked or another shall be liable to a custodial sentence not exceeding five years or to a monetary penalty[^192].
+Any person who participates in an attack on one or more other persons which causes death or injury to a person attacked or another shall be liable to a custodial sentence not exceeding five years or to a monetary penalty[^193].
 
 #### Representations of acts of violence
 
-###### Art. 135[^193]
+###### Art. 135[^194]
 
 <sup>1</sup> Any person who produces, imports, stores, markets, promotes, exhibits, offers, shows, makes accessible, acquires, procures or possesses by electronic means or otherwise or makes available sound, film or video recordings or other items or representations in which acts of extreme violence towards adults or animals or simulated acts of cruelty towards minors are portrayed, without reasonable cultural or scientific grounds therefor, and in doing so seriously offends basic human dignity shall be liable to a custodial sentence not exceeding three years or to a monetary penalty. If the items or representations have genuine acts of cruelty towards minors as their content, a custodial sentence not exceeding five years or a monetary penalty shall be imposed.
 
@@ -2068,11 +2068,11 @@ Any person who participates in an attack on one or more other persons which caus
 
 #### Administering substances capable of causing injury to children
 
-###### Art. 136[^194]
+###### Art. 136[^195]
 
 Any person who administers or makes available for consumption to children under the age of 16 alcoholic beverages or other substances in such quantities as may endanger their health shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-## Title Two:[^195] Offences against Property
+## Title Two:[^196] Offences against Property
 
 ### 1. Offences against property
 
@@ -2102,7 +2102,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 Misappropriation to the detriment of a relative or family member is prosecuted only on complaint.
 
-<sup>2.</sup> Any person who commits the foregoing offence in his capacity as a member of a public authority, or as a public official, guardian, adviser, professional asset manager, or in the practice of a profession or a trade or the execution of a commercial transaction for which he has been authorised by a public authority, shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.[^196]
+<sup>2.</sup> Any person who commits the foregoing offence in his capacity as a member of a public authority, or as a public official, guardian, adviser, professional asset manager, or in the practice of a profession or a trade or the execution of a commercial transaction for which he has been authorised by a public authority, shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.[^197]
 
 #### Theft
 
@@ -2110,7 +2110,7 @@ Misappropriation to the detriment of a relative or family member is prosecuted o
 
 <sup>1.</sup> Any person who for his own or for another's unlawful gain, appropriates moveable property belonging to another person with the object of permanently depriving the owner of it shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2.</sup> …[^197]
+<sup>2.</sup> …[^198]
 
 <sup>3.</sup>
 
@@ -2119,7 +2119,7 @@ The offender shall be liable to a custodial sentence of at least six months and 
 - a. steals for commercial gain;
 - b. commits theft as a member of a group that has been formed for the purpose of carrying out repeated acts of robbery or theft;
 - c. carries a firearm or other dangerous weapon for the purpose of committing theft or causes an explosion; or
-- d. otherwise reveals a particular danger due to the manner in which he commits the theft.[^198]
+- d. otherwise reveals a particular danger due to the manner in which he commits the theft.[^199]
 
 <sup>4.</sup> Theft to the detriment of a relative or family member shall be prosecuted only on complaint.
 
@@ -2127,11 +2127,11 @@ The offender shall be liable to a custodial sentence of at least six months and 
 
 ###### Art. 140
 
-<sup>1.</sup> Any person who commits theft by using force on another, threatening another with imminent danger to life or limb, or making another incapable of resistance shall be liable to a custodial sentence of at least six months and no more than ten years.[^199]
+<sup>1.</sup> Any person who commits theft by using force on another, threatening another with imminent danger to life or limb, or making another incapable of resistance shall be liable to a custodial sentence of at least six months and no more than ten years.[^200]
 
 Any person who, when caught in the act of committing theft, commits any of the coercive acts mentioned in the foregoing paragraph in order to retain the stolen property shall be liable the same penalties.
 
-<sup>2.</sup> The offender shall be liable to a custodial sentence of not less than one year[^200] if he carries with him a firearm or other dangerous weapon for the purpose of committing robbery.
+<sup>2.</sup> The offender shall be liable to a custodial sentence of not less than one year[^201] if he carries with him a firearm or other dangerous weapon for the purpose of committing robbery.
 
 <sup>3.</sup> The offender shall be liable to a custodial sentence of not less than two years,
 
@@ -2171,7 +2171,7 @@ Any person who for his own or another's benefit unlawfully uses financial assets
 
 #### Unauthorised access to a data processing system
 
-###### Art. 143<sup>bis</sup>[^201]
+###### Art. 143<sup>bis</sup>[^202]
 
 <sup>1</sup> Any person who obtains unauthorised access by means of data transmission equipment to a data processing system that has been specially secured to prevent his access shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -2185,7 +2185,7 @@ Any person who for his own or another's benefit unlawfully uses financial assets
 
 <sup>2</sup> If the offender has committed criminal damage in the course of a public riot, he shall be prosecuted *ex officio*.
 
-<sup>3</sup> If the offender has caused major damage, a custodial sentence not exceeding five years or a monetary penalty shall be imposed. The offence is prosecuted *ex officio*.[^202]
+<sup>3</sup> If the offender has caused major damage, a custodial sentence not exceeding five years or a monetary penalty shall be imposed. The offence is prosecuted *ex officio*.[^203]
 
 #### Damage to data
 
@@ -2193,11 +2193,11 @@ Any person who for his own or another's benefit unlawfully uses financial assets
 
 <sup>1.</sup> Any person who without authority alters, deletes or renders unusable data that is stored or transmitted electronically or in some other similar way shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
-If the offender has caused major damage, a custodial sentence not exceeding five years or a monetary penalty shall be imposed. The offence is prosecuted *ex officio*.[^203]
+If the offender has caused major damage, a custodial sentence not exceeding five years or a monetary penalty shall be imposed. The offence is prosecuted *ex officio*.[^204]
 
 <sup>2.</sup> Any person who manufactures, imports, markets, advertises, offers or otherwise makes accessible programs that he knows or must assume will be used for the purposes described in paragraph 1 above, or provides instructions on the manufacture of such programs shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^204]
+If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^205]
 
 #### Misappropriation and removal of property subject to a pledge or lien
 
@@ -2211,7 +2211,7 @@ Any debtor who, with the intention of causing loss to his creditors, appropriate
 
 <sup>1</sup> Any person who with a view to securing an unlawful gain for himself or another wilfully induces an erroneous belief in another person by false pretences or concealment of the truth, or wilfully reinforces an erroneous belief, and thus causes that person to act to the prejudice of his or another's financial interests, shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^205]
+<sup>2</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^206]
 
 <sup>3</sup> Fraud to the detriment of a relative or family member is prosecuted only on complaint.
 
@@ -2221,7 +2221,7 @@ Any debtor who, with the intention of causing loss to his creditors, appropriate
 
 <sup>1</sup> Any person who with a view to his own or another's unlawful gain, by the incorrect, incomplete or unauthorised use of data, or in a similar way, influences the electronic or similar processing or transmission of data and as a result causes the transfer of financial assets, thus occasioning loss to another, or immediately thereafter conceals such a transfer shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^206]
+<sup>2</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^207]
 
 <sup>3</sup> Computer fraud to the detriment of a relative or family member is prosecuted only on complaint.
 
@@ -2231,11 +2231,11 @@ Any debtor who, with the intention of causing loss to his creditors, appropriate
 
 <sup>1</sup> Any person who with a view to obtaining services of a financial value and although incapable of making or unwilling to make payment uses a cheque card or credit card or similar means of payment that has been entrusted to him by the issuer thereof and thus causes loss to the issuer, shall be liable, provided the issuer and the contracting enterprise have taken reasonable measures in order to prevent the abuse of the card, to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^207]
+<sup>2</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^208]
 
 #### Unlawful claim for social insurance or social assistance benefits
 
-###### Art. 148a[^208]
+###### Art. 148a[^209]
 
 <sup>1</sup> Any person who misleads a another by providing false or incomplete information, failing to disclose information or in any other way or who compounds an existing error so that he or an associate obtains social insurance or social assistance benefits to which he or his associate is not entitled shall be liable to a custodial sentence not exceeding one year or to monetary penalty.
 
@@ -2263,9 +2263,9 @@ shall be liable on complaint to a custodial sentence not exceeding three years o
 
 #### Production and marketing of equipment for the unauthorised decoding of encoded services
 
-###### Art. 150<sup>bis</sup>[^209]
+###### Art. 150<sup>bis</sup>[^210]
 
-<sup>1</sup> Any person who manufactures, imports, exports, transports, markets or installs equipment, the components or data processing programs of which are designed and are suitable for the unauthorised decoding of encoded television or radio programmes or telecommunications services shall be liable on complaint to a fine.[^210]
+<sup>1</sup> Any person who manufactures, imports, exports, transports, markets or installs equipment, the components or data processing programs of which are designed and are suitable for the unauthorised decoding of encoded television or radio programmes or telecommunications services shall be liable on complaint to a fine.[^211]
 
 <sup>2</sup> An attempt to commit the foregoing offence or complicity in the same is also an offence.
 
@@ -2293,15 +2293,15 @@ Any person who causes an authority responsible for the Commercial Register to ma
 
 #### Criminal liability of members of the board of directors and the executive board of companies whose shares are listed on a stock exchange
 
-###### Art. 154[^211]
+###### Art. 154[^212]
 
-<sup>1</sup> Any person who, as a member of the board of directors or the executive board of a company whose shares are listed on a stock exchange, pays or accepts remuneration that is not permitted in terms of Article 735*c* letters 1, 5 and 6 of the Code of Obligations (CO)[^212], if applicable in conjunction with Article 735*d* number 1 CO, shall be liable to a custodial sentence not exceeding three years and to a monetary penalty.
+<sup>1</sup> Any person who, as a member of the board of directors or the executive board of a company whose shares are listed on a stock exchange, pays or accepts remuneration that is not permitted in terms of Article 735*c* letters 1, 5 and 6 of the Code of Obligations (CO)[^213], if applicable in conjunction with Article 735*d* number 1 CO, shall be liable to a custodial sentence not exceeding three years and to a monetary penalty.
 
 <sup>2</sup>
 
 Any person who, as a member of the board of directors of a company whose shares are listed on a stock exchange, carries out any of the following acts shall be liable to a custodial sentence not exceeding three years or to a monetary penalty:
 
-- a.[^213] delegating the management of business wholly or partly to a legal entity in violation of Article 716*b* paragraph 2 first sentence CO;
+- a.[^214] delegating the management of business wholly or partly to a legal entity in violation of Article 716*b* paragraph 2 first sentence CO;
 - b. delegating the voting rights of corporate bodies or delegating voting rights to custodian banks (Art. 689*b*para. 2 CO);
 - c.
   preventing:
@@ -2326,7 +2326,7 @@ or imports, stores or markets such a product,
 
 shall be liable, provided the act is not subject to a more severe penalty under another provision hereof, to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2.</sup> If the offender acts for commercial gain, unless the act is subject to a more severe penalty under another provision hereof, a custodial sentence not exceeding five years or a monetary penalty shall be imposed.[^214]
+<sup>2.</sup> If the offender acts for commercial gain, unless the act is subject to a more severe penalty under another provision hereof, a custodial sentence not exceeding five years or a monetary penalty shall be imposed.[^215]
 
 #### Extortion
 
@@ -2334,11 +2334,11 @@ shall be liable, provided the act is not subject to a more severe penalty under 
 
 <sup>1.</sup> Any person who, with a view to securing an unlawful gain for himself or for another, induces another person by using violence or the threat of seriously detrimental consequences to behave in such a way that he or another sustains financial loss shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2.</sup> If the offender acts for commercial gain, or if he repeatedly commits the offence against the same person, a custodial sentence of from six months to ten years shall be imposed.[^215]
+<sup>2.</sup> If the offender acts for commercial gain, or if he repeatedly commits the offence against the same person, a custodial sentence of from six months to ten years shall be imposed.[^216]
 
 <sup>3.</sup> If the offender uses violence against another or if he threatens another with an immediate danger to life and limb, a penalty in accordance with Article 140 hereof shall be imposed.
 
-<sup>4.</sup> If the offender threatens to endanger the life and limb of a large number of persons or to cause serious damage to property in which there is a substantial public interest, he shall be liable to a custodial sentence of not less than one year[^216].
+<sup>4.</sup> If the offender threatens to endanger the life and limb of a large number of persons or to cause serious damage to property in which there is a substantial public interest, he shall be liable to a custodial sentence of not less than one year[^217].
 
 #### Profiteering
 
@@ -2350,7 +2350,7 @@ any person who acquires a debt originating from an act of profiteering and sells
 
 shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2.</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^217]
+<sup>2.</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^218]
 
 #### Criminal mismanagement
 
@@ -2360,7 +2360,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 Any person who acts in the same manner in his capacity as the manager of a business but without specific instructions shall be liable to the same penalty.
 
-If the offender acts with a view to securing an unlawful financial gain for himself or another, a custodial sentence not exceeding five years or to monetary penalty shall be imposed.[^218]
+If the offender acts with a view to securing an unlawful financial gain for himself or another, a custodial sentence not exceeding five years or to monetary penalty shall be imposed.[^219]
 
 <sup>2.</sup> Any person who, with a view to securing an unlawful gain for himself or another, abuses the authority granted to him by statute, an official order or a legal transaction to act on behalf of another and as a result causes that other person to sustain financial loss shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
@@ -2382,11 +2382,11 @@ The offender shall be liable to the penalty applicable to the original offence i
 
 If the original offence is prosecuted only on complaint, the handling of stolen goods is prosecuted only if a complaint has been made in respect of the original offence.
 
-<sup>2.</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^219]
+<sup>2.</sup> If the offender acts for commercial gain, a custodial sentence of from six months to ten years shall be imposed.[^220]
 
-###### Art. 161[^220]
+###### Art. 161[^221]
 
-###### Art. 161<sup>bis</sup>[^221]
+###### Art. 161<sup>bis</sup>[^222]
 
 ### 2. Breach of manufacturing or trade secrecy
 
@@ -2442,7 +2442,7 @@ causes or aggravates his excessive indebtedness, causes his insolvency or, in th
 
 shall be liable, if bankruptcy proceedings are commenced against him or a certificate of unsatisfied claims is issued in his respect, to a custodial sentence not exceeding five years or to a monetary penalty.
 
-1<sup>bis</sup>. If the debtor receives official support to avert imminent over-indebtedness or insolvency, he shall be liable to the same penalty.[^222]
+1<sup>bis</sup>. If the debtor receives official support to avert imminent over-indebtedness or insolvency, he shall be liable to the same penalty.[^223]
 
 <sup>2.</sup> Any debtor whose assets have been seized is prosecuted solely on the complaint of a creditor who has obtained a certificate of unsatisfied claims against him.
 
@@ -2454,7 +2454,7 @@ Any creditor who has induced a debtor to incur irresponsible debts, unreasonable
 
 ###### Art. 166
 
-Any debtor who fails to comply with a statutory obligation to which he is subject to keep and preserve business accounts or draw up a balance sheet, with the result that his financial position is not or not fully ascertainable, shall be liable, if bankruptcy proceedings are commenced against him or a certificate of unsatisfied claims has been issued in his respect following a seizure of assets in accordance with Article 43 of the Federal Act of 11 April 1889[^223] on Debt Enforcement and Bankruptcy (DEBA), to a custodial sentence not exceeding three years or to a monetary penalty.
+Any debtor who fails to comply with a statutory obligation to which he is subject to keep and preserve business accounts or draw up a balance sheet, with the result that his financial position is not or not fully ascertainable, shall be liable, if bankruptcy proceedings are commenced against him or a certificate of unsatisfied claims has been issued in his respect following a seizure of assets in accordance with Article 43 of the Federal Act of 11 April 1889[^224] on Debt Enforcement and Bankruptcy (DEBA), to a custodial sentence not exceeding three years or to a monetary penalty.
 
 #### Undue preference to creditors
 
@@ -2464,7 +2464,7 @@ Any debtor who, in the knowledge of his inability to pay and with a view to show
 
 #### Subornation in enforcement proceedings
 
-###### Art. 168[^224]
+###### Art. 168[^225]
 
 Any person who:
 
@@ -2506,17 +2506,17 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 <sup>1</sup> Articles 163 paragraph 1, 164 paragraph 1, 165 paragraph 1, 166 and 167 also apply in the event that a judicial composition agreement has been approved and adopted.
 
-<sup>2</sup> …[^225]
+<sup>2</sup> …[^226]
 
-###### Art. 171<sup>bis</sup>[^226]
+###### Art. 171<sup>bis</sup>[^227]
 
 ### 4. General provisions
 
 #### …
 
-###### Art. 172[^227]
+###### Art. 172[^228]
 
-###### Art. 172<sup>bis</sup>[^228]
+###### Art. 172<sup>bis</sup>[^229]
 
 #### Minor offences against property
 
@@ -2524,21 +2524,21 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 <sup>1</sup> Where the offence relates only to a minor asset value or where only a minor loss is incurred, the offender shall be liable on complaint to a fine.
 
-<sup>2</sup> This provision does not apply to aggravated theft (Art. 139 nos 2[^229] and 3), robbery or extortion.
+<sup>2</sup> This provision does not apply to aggravated theft (Art. 139 nos 2[^230] and 3), robbery or extortion.
 
-## Title Three: Offences against Personal Honour and in Breach of Secrecy or Privacy[^230]
+## Title Three: Offences against Personal Honour and in Breach of Secrecy or Privacy[^231]
 
 ### 1. Offence against personal honour
 
 #### Defamation
 
-###### Art. 173[^231]
+###### Art. 173[^232]
 
 <sup>1.</sup> Any person who in addressing a third party, makes an accusation against or casts suspicion on another of dishonourable conduct or of other conduct that shall be liable to damage another's reputation,
 
 any person who disseminates such accusations or suspicions,
 
-shall be liable on complaint to a monetary penalty.[^232]
+shall be liable on complaint to a monetary penalty.[^233]
 
 <sup>2.</sup> If the accused proves that the statement made or disseminated by him corresponds to the truth or that he had substantial grounds to hold an honest belief that it was true, he is not liable to a penalty.
 
@@ -2558,7 +2558,7 @@ any person who disseminates such accusations or suspicions, knowing them to be u
 
 shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2.</sup> If the offender has acted systematically to undermine the good reputation of another, a custodial sentence of from one month to three years or a monetary penalty of not less than 30 daily penalty units shall be imposed.[^233]
+<sup>2.</sup> If the offender has acted systematically to undermine the good reputation of another, a custodial sentence of from one month to three years or a monetary penalty of not less than 30 daily penalty units shall be imposed.[^234]
 
 <sup>3.</sup> If the offender recants his statement before the court on the grounds that it is untrue, the court may impose a more lenient penalty. The court must provide the person harmed with a document confirming the recantation.
 
@@ -2580,7 +2580,7 @@ Verbal defamation, whether wilful or not, is regarded as the equivalent of defam
 
 ###### Art. 177
 
-<sup>1</sup> Any person who attacks the honour of another verbally, in writing, in pictures, through gestures or through acts of aggression shall be liable on complaint to a monetary penalty not exceeding 90 daily penalty units.[^234]
+<sup>1</sup> Any person who attacks the honour of another verbally, in writing, in pictures, through gestures or through acts of aggression shall be liable on complaint to a monetary penalty not exceeding 90 daily penalty units.[^235]
 
 <sup>2</sup> If the insulted party has directly provoked the insult by improper behaviour, the court may dispense with imposing a penalty on the offender.
 
@@ -2590,11 +2590,11 @@ Verbal defamation, whether wilful or not, is regarded as the equivalent of defam
 
 ###### Art. 178
 
-<sup>1</sup> The right to prosecute misdemeanours against personal honour is subject to a limitation period of four years.[^235]
+<sup>1</sup> The right to prosecute misdemeanours against personal honour is subject to a limitation period of four years.[^236]
 
-<sup>2</sup> Article 31 applies to the expiry of the right to file a complaint.[^236]
+<sup>2</sup> Article 31 applies to the expiry of the right to file a complaint.[^237]
 
-### 2.<sup>[^237]</sup> Offences in breach of privacy or secrecy
+### 2.<sup>[^238]</sup> Offences in breach of privacy or secrecy
 
 #### Breach of the privacy of a sealed document
 
@@ -2608,7 +2608,7 @@ shall be liable on complaint to a fine.
 
 #### Listening in on and recording the conversations of others
 
-###### Art. 179<sup>bis</sup>[^238]
+###### Art. 179<sup>bis</sup>[^239]
 
 Any person who by using a listening device and without the permission of all those participating, listens in on a private conversation between other persons, or records such a conversation on a recording device,
 
@@ -2620,7 +2620,7 @@ shall be liable on complaint to a custodial sentence not exceeding three years o
 
 #### Unauthorised recording of conversations
 
-###### Art. 179<sup>ter</sup>[^239]
+###### Art. 179<sup>ter</sup>[^240]
 
 Any person who, as a participant in a private conversation, records the conversation on a recording device without the permission of the other participants,
 
@@ -2630,7 +2630,7 @@ shall be liable on complaint to a custodial sentence not exceeding one year or t
 
 #### Breach of secrecy or privacy through the use of an image-carrying device
 
-###### Art. 179<sup>quater</sup>[^240]
+###### Art. 179<sup>quater</sup>[^241]
 
 Any person who observes with a recording device or records with an image-carrying device information from the secret domain of another or information which is not automatically accessible from the private domain of another,
 
@@ -2642,7 +2642,7 @@ shall be liable on complaint to a custodial sentence not exceeding three years o
 
 #### Legal recordings
 
-###### Art. 179<sup>quinquies</sup>[^241]
+###### Art. 179<sup>quinquies</sup>[^242]
 
 <sup>1</sup>
 
@@ -2655,11 +2655,11 @@ are not liable to a penalty under Article 179<sup>bis</sup> paragraph 1 or Artic
 
 <sup>2</sup> Article 179<sup>bis</sup> paragraphs 2 and 3 and 179<sup>ter</sup> paragraph 2 apply by analogy to the use of.
 
-<sup>2</sup> Recordings in accordance with paragraph 1 above may only be used for the purpose of providing evidence.[^242]
+<sup>2</sup> Recordings in accordance with paragraph 1 above may only be used for the purpose of providing evidence.[^243]
 
 #### Marketing and promotion of devices for unlawful listening or sound or image recording
 
-###### Art. 179<sup>sexies</sup>[^243]
+###### Art. 179<sup>sexies</sup>[^244]
 
 <sup>1.</sup> Any person who manufactures, imports, exports, acquires, stores, possesses, transports, passes on to another, sells, leases, lends or in any other manner markets, promotes or provides instruction on the manufacture of technical devices which are in particular intended for unlawful listening or the unlawful making of sound or image recordings,
 
@@ -2667,31 +2667,31 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 <sup>2.</sup> If the offender acts on behalf of a third party, that third party shall be liable to the same penalty as the offender provided he was aware that the offence was being committed and failed to use his best efforts to prevent the commission of the offence.
 
-If the third party is a legal entity, a general or limited partnership or a sole proprietorship[^244], paragraph 1 above applies to those persons who acted or should have acted on behalf of that entity.
+If the third party is a legal entity, a general or limited partnership or a sole proprietorship[^245], paragraph 1 above applies to those persons who acted or should have acted on behalf of that entity.
 
 #### Misuse of a telecommunications installation
 
-###### Art. 179<sup>septies</sup>[^245]
+###### Art. 179<sup>septies</sup>[^246]
 
 Any person who uses a telecommunications installation in order to cause distress to or harass another, shall be liable on complaint to a custodial sentence not exceeding one year or to a monetary penalty.
 
 #### Official surveillance, exempted acts
 
-###### Art. 179<sup>octies</sup>[^246]
+###### Art. 179<sup>octies</sup>[^247]
 
 <sup>1</sup> Any person who, in the exercise of express statutory powers, orders or carries out the surveillance of the post or telecommunications of another or makes use of technical surveillance devices (Art. 179<sup>bis</sup> ff.) does not commit an offence provided that the approval of the appropriate court is obtained without delay.
 
-<sup>2</sup> …[^247]
+<sup>2</sup> …[^248]
 
 #### Obtaining personal data without authorisation
 
-###### Art. 179<sup>novies</sup>[^248]
+###### Art. 179<sup>novies</sup>[^249]
 
 Any person who without authorisation obtains personal data that are particularly sensitive and that are not publicly accessible shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
 #### Identity theft
 
-###### Art. 179<sup>decies</sup>[^249]
+###### Art. 179<sup>decies</sup>[^250]
 
 Any person who uses the identity of another person without his or her consent in order to harm that person or in order to obtain an unlawful advantage for himself or herself or another shall be liable on complaint to a custodial sentence not exceeding one year or to a monetary penalty.
 
@@ -2708,8 +2708,8 @@ Any person who uses the identity of another person without his or her consent in
 The offender is prosecuted *ex officio* if he:
 
 - a. is the spouse of the victim and the threat was made during the marriage or within one year of divorce; or
-- a<sup>bis</sup>.[^250] is the registered partner of the victim and the threat was made during the registered partnership or within one year of its dissolution; or
-- b. is the heterosexual or homosexual partner of the victim, provided they are cohabiting for an unlimited period and the threat was made during this time or within one year of separation.[^251]
+- a<sup>bis</sup>.[^251] is the registered partner of the victim and the threat was made during the registered partnership or within one year of its dissolution; or
+- b. is the heterosexual or homosexual partner of the victim, provided they are cohabiting for an unlimited period and the threat was made during this time or within one year of separation.[^252]
 
 ### Coercion
 
@@ -2719,27 +2719,27 @@ Any person who, by the use of force or the threat of serious detriment or other 
 
 ### Forced marriage, forced registered partnership
 
-###### Art. 181a[^252]
+###### Art. 181a[^253]
 
-<sup>1</sup> Any person who, by the use of force or the threat of serious detriment or other restriction of another's freedom to act compels another to enter into a marriage or to have a same-sex partnership registered shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
+<sup>1</sup> Any person who, by the use of force or the threat of serious detriment or other restriction of another's freedom to act compels another to enter into a civil or religious marriage or to have a same-sex partnership registered shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^254]
 
 <sup>2</sup> Any person who commits the foregoing offence abroad but is now in Switzerland and is not being extradited shall be liable to the same penalty. Article 7 paragraphs 4 and 5 apply.
 
 ### Trafficking in human beings
 
-###### Art. 182[^253]
+###### Art. 182[^255]
 
 <sup>1</sup> Any person who as a supplier, intermediary or customer engages in the trafficking of a human being for the purpose of sexual exploitation, exploitation of his or her labour or for the purpose of removing an organ shall be liable to a custodial sentence or to a monetary penalty. The soliciting of a person for these purposes is equivalent to trafficking.
 
-<sup>2</sup> If the victim is a minor[^254] or if the offender acts for commercial gain, the penalty is a custodial sentence of not less than one year.
+<sup>2</sup> If the victim is a minor[^256] or if the offender acts for commercial gain, the penalty is a custodial sentence of not less than one year.
 
-<sup>3</sup> …[^255]
+<sup>3</sup> …[^257]
 
 <sup>4</sup> Any person who commits the act abroad is also guilty of an offence. Articles 5 and 6 apply.
 
 ### False imprisonment and abduction
 
-###### Art. 183[^256]
+###### Art. 183[^258]
 
 <sup>1.</sup> Any person who unlawfully arrests or holds another prisoner or otherwise unlawfully deprives another of his liberty,
 
@@ -2751,7 +2751,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 ### Aggravating circumstances
 
-###### Art. 184[^257]
+###### Art. 184[^259]
 
 The penalty for false imprisonment and abduction is a custodial sentence of not less than one year,
 
@@ -2765,7 +2765,7 @@ if the health of the victim is seriously endangered.
 
 ### Hostage taking
 
-###### Art. 185[^258]
+###### Art. 185[^260]
 
 <sup>1.</sup> Any person who deprives another of his liberty, or abducts or otherwise seizes another in order to coerce a third party to carry out an act, abstain from carrying out an act or tolerate an act,
 
@@ -2777,13 +2777,13 @@ shall be liable to a custodial sentence of not less than one year.
 
 <sup>3.</sup> In particularly serious cases, and in particular if the act involves several victims, the offender shall be liable to a custodial sentence of life.
 
-<sup>4.</sup> If the offender abandons the coercion and releases the victim, a reduced penalty may be imposed (Art. 48*a*).[^259]
+<sup>4.</sup> If the offender abandons the coercion and releases the victim, a reduced penalty may be imposed (Art. 48*a*).[^261]
 
-<sup>5.</sup> Any person who commits the offence abroad is also liable to the foregoing penalties provided he is arrested in Switzerland and not extradited. Article 7 paragraphs 4 and 5 apply.[^260]
+<sup>5.</sup> Any person who commits the offence abroad is also liable to the foregoing penalties provided he is arrested in Switzerland and not extradited. Article 7 paragraphs 4 and 5 apply.[^262]
 
 ### Enforced disappearance
 
-###### Art. 185<sup>bis</sup> [^261]
+###### Art. 185<sup>bis</sup> [^263]
 
 <sup>1</sup>
 
@@ -2802,9 +2802,9 @@ shall be liable to a custodial sentence of not less than one year.
 
 Any person who, against the will of the lawful occupants enters a building, an apartment, a self-contained room within a building, an enclosed area, courtyard or garden forming a direct part of a building, or a clearly demarcated workplace or, despite requests from the lawful occupants to leave, remains in such a location, shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
-## Title Five:[^262] Offences against Sexual Integrity
+## Title Five:[^264] Offences against Sexual Integrity
 
-### 1. Sexual acts with children[^263]
+### 1. Sexual acts with children[^265]
 
 ###### Art. 187
 
@@ -2814,25 +2814,25 @@ incites a child to commit such an act, or
 
 involves a child in a such an act,
 
-shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^264]
+shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^266]
 
-1<sup>bis</sup>. If the child is under the age of 12 and if the offender engages in a sexual act with the child or causes the child to engage in a sexual act with another person or with an animal, a custodial sentence of between one and five years shall be imposed.[^265]
+1<sup>bis</sup>. If the child is under the age of 12 and if the offender engages in a sexual act with the child or causes the child to engage in a sexual act with another person or with an animal, a custodial sentence of between one and five years shall be imposed.[^267]
 
 <sup>2.</sup> No penalty may be imposed if the difference in age between the persons involved does not exceed three years.
 
-<sup>3.</sup> If the offender has not reached the age of 20 at the time of the act or the first of the acts, and if there are special circumstances, the responsible authority may dispense with prosecution, referral to court or the imposition of a penalty.[^266]
+<sup>3.</sup> If the offender has not reached the age of 20 at the time of the act or the first of the acts, and if there are special circumstances, the responsible authority may dispense with prosecution, referral to court or the imposition of a penalty.[^268]
 
 <sup>4.</sup> If the offender acts under the misconception that the child is 16 years of age or older, but they would not have made this error had they exercised due care, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
 
-<sup>5.</sup> ...[^267]
+<sup>5.</sup> ...[^269]
 
-<sup>6.</sup> ...[^268]
+<sup>6.</sup> ...[^270]
 
 ### 2. Offences against sexual liberty and integrity.
 
 #### Sexual acts with dependent persons
 
-###### Art. 188[^269]
+###### Art. 188[^271]
 
 Any person who commits a sexual act by exploiting his or her relationship with a minor of at least 16 years of age who is dependent on them due to a relationship arising from the minor's education, care or employment or another form of dependent relationship,
 
@@ -2842,7 +2842,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 #### Sexual abuse and indecent assault
 
-###### Art. 189[^270]
+###### Art. 189[^272]
 
 <sup>1</sup> Any person who, against the will of another person, performs a sexual act on that person or has that person perform such an act on them or who exploits that person’s state of shock to that end shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -2852,7 +2852,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 #### Rape
 
-###### Art. 190[^271]
+###### Art. 190[^273]
 
 <sup>1</sup> Any person who, against the will of another person, has sexual intercourse with that person, commits an act with that person similar to sexual intercourse involving penetration of the body, or who has that person perform such an act or who exploits that person’s state of shock to that end shall be liable to a custodial sentence not exceeding five years.
 
@@ -2862,27 +2862,27 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 #### Abuse of persons incapable of proper judgement or resistance
 
-###### Art. 191[^272]
+###### Art. 191[^274]
 
 Any person who has sexual intercourse with, or commits an act similar to sexual intercourse or any other sexual act with a person who is incapable of proper judgement or resistance shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.
 
-###### Art. 192[^273]
+###### Art. 192[^275]
 
 #### Exploitation of a person in a position of need or dependency
 
-###### Art. 193[^274]
+###### Art. 193[^276]
 
 Any person who induces another to commit or submit to a sexual act by exploiting a position of need or a dependent relationship based on employment or another dependent relationship shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 #### Deception as to the sexual character of an act
 
-###### Art. 193a[^275]
+###### Art. 193a[^277]
 
 Any person who, in exercising a professional or organised extra-professional activity in the health sector, performs a sexual act on a person or has a person perform a sexual act on them and deceives them as to the nature of the act or exploits their misconception about the nature of the act shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
 #### Indecent conduct
 
-###### Art. 194[^276]
+###### Art. 194[^278]
 
 <sup>1</sup> Any person who engages in an act of indecent conduct shall be liable on complaint to a fine.
 
@@ -2894,7 +2894,7 @@ Any person who, in exercising a professional or organised extra-professional act
 
 #### Encouraging prostitution
 
-###### Art. 195[^277]
+###### Art. 195[^279]
 
 Any person who:
 
@@ -2907,13 +2907,13 @@ shall be liable to a custodial sentence not exceeding ten years or to a monetary
 
 #### Sexual acts with minors against payment
 
-###### Art. 196[^278]
+###### Art. 196[^280]
 
 Any person who carries out sexual acts with a minor or induces a minor to carry out such acts and who makes or promises payment in return shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 ### 4. Pornography
 
-###### Art. 197[^279]
+###### Art. 197[^281]
 
 <sup>1</sup> Any person who offers, shows, passes on or makes accessible to a person under the age of 16 pornographic documents, sound or visual recordings, depictions or other items of a similar nature or pornographic performances, or broadcasts any of the same on radio or television shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -2923,15 +2923,15 @@ Any person who carries out sexual acts with a minor or induces a minor to carry 
 
 <sup>4</sup> Any person who produces, imports, stores, markets, advertises, exhibits, offers, shows, passes on or makes accessible to others, acquires, or procures or possesses via electronic media or otherwise items or recordings as described in paragraph 1 above that contain sexual acts involving animals or non-genuine sexual acts with minors shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-If the items or recordings contain genuine sexual acts with minors, the penalty is a custodial sentence not exceeding five years or a monetary penalty.[^280]
+If the items or recordings contain genuine sexual acts with minors, the penalty is a custodial sentence not exceeding five years or a monetary penalty.[^282]
 
 <sup>5</sup> Any person who consumes or who for their own consumption produces, imports, stores, acquires or procures or possesses via electronic media or otherwise items or recordings as described in paragraph 1 above that contain sexual acts involving animals or non-genuine sexual acts with minors shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.
 
-If the items or recordings contain genuine sexual acts with minors, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.[^281]
+If the items or recordings contain genuine sexual acts with minors, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.[^283]
 
 <sup>6</sup> In the case of offences under paragraphs 4 and 5, the items shall be forfeited.
 
-<sup>7</sup> …[^282]
+<sup>7</sup> …[^284]
 
 <sup>8</sup>
 
@@ -2939,7 +2939,7 @@ Any person who produces, possesses or consumes items or recordings as described 
 
 - a. the minor has consented;
 - b. the person producing the image or performance does not make or promise to make any payment therefor; and
-- c. the difference in age between the participants does not exceed three years.[^283]
+- c. the difference in age between the participants does not exceed three years.[^285]
 
 <sup>8bis</sup> It shall not be an offence for a minor to produce, possess or consume items or recordings as described in paragraph 1 or to make the same accessible to another person with that person’s consent.
 
@@ -2947,13 +2947,13 @@ The person who makes these items or recordings accessible shall not commit an of
 
 - a. they do not make or promise to make payment therefor;
 - b. the participants know each other; and
-- c. the participants are adults or, if at least one of them is a minor, the difference in age between them does not exceed three years.[^284]
+- c. the participants are adults or, if at least one of them is a minor, the difference in age between them does not exceed three years.[^286]
 
 <sup>9</sup> Items or recordings as described in paragraphs 1–5 above are not regarded as pornographic if they have a cultural or scientific value that justifies their protection by law.
 
 ### 5. Unauthorised passing on of private sexual content
 
-###### Art. 197a[^285]
+###### Art. 197a[^287]
 
 <sup>1</sup> Any person who passes on private sexual content, in particular documents, sound or visual recordings, depictions or other items or performances, without the consent of the person recognisable therein, shall on complaint be liable to a custodial sentence not exceeding one year or to a monetary penalty.
 
@@ -2963,7 +2963,7 @@ The person who makes these items or recordings accessible shall not commit an of
 
 #### Sexual harassment
 
-###### Art. 198[^286]
+###### Art. 198[^288]
 
 <sup>1</sup> Any person who causes offence by performing a sexual act in the presence of another who does not expect it,
 
@@ -2983,29 +2983,29 @@ Any person who violates the cantonal regulations on the permitted locations or t
 
 ### 7. Joint commission
 
-###### Art. 200[^287]
+###### Art. 200[^289]
 
 Where any person commits an offence under this Title jointly with one or more others, the court shall increase the penalty imposed, but may not exceed the standard maximum penalty for the offence by more than an additional half. The court, in imposing the penalty, is bound by the statutory maximum penalty for the type offence in question.
 
-###### Art. 201–212[^288]
+###### Art. 201–212[^290]
 
 ## Title Six: Felonies and Misdemeanours against the Family
 
 ### Incest
 
-###### Art. 213[^289]
+###### Art. 213[^291]
 
 <sup>1</sup> Any person who has sexual intercourse with a blood relative in direct line or with a brother or sister, or a half-brother or half-sister shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 <sup>2</sup> Minors are not liable to any penalty provided they have been induced to commit the act.
 
-<sup>3</sup> ...[^290]
+<sup>3</sup> ...[^292]
 
-###### Art. 214[^291]
+###### Art. 214[^293]
 
 ### Bigamy
 
-###### Art. 215[^292]
+###### Art. 215[^294]
 
 Any person who marries or enters into a registered same-sex partnership when he is already married or living in a registered same-sex partnership,
 
@@ -3013,29 +3013,29 @@ any person who marries or enters into a registered same-sex partnership with a p
 
 shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-###### Art. 216[^293]
+###### Art. 216[^295]
 
 ### Neglect of duty to support the family
 
-###### Art. 217[^294]
+###### Art. 217[^296]
 
 <sup>1</sup> Any person who fails to fulfil his or her family law duties to provide maintenance or support although he or she has or could have the means to do so, shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
 <sup>2</sup> The authorities and agencies appointed by the cantons also have the right to file a complaint. In exercising this right, they shall take account of the interests of the family.
 
-###### Art. 218[^295]
+###### Art. 218[^297]
 
 ### Neglect of duties of care, supervision or education
 
-###### Art. 219[^296]
+###### Art. 219[^298]
 
 <sup>1</sup> Any person who violates or neglects his or her duties of supervision and education towards a minor and thus endangers the minor's physical or mental development, shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2</sup> If the offence is committed through negligence, a monetary penalty shall be imposed. [^297]
+<sup>2</sup> If the offence is committed through negligence, a monetary penalty shall be imposed. [^299]
 
 ### Abduction of minors
 
-###### Art. 220[^298]
+###### Art. 220[^300]
 
 Any person who removes a minor from or refuses to return a minor to the person holding the right to decide on the minor's place of residence shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -3055,7 +3055,7 @@ Any person who removes a minor from or refuses to return a minor to the person h
 
 ###### Art. 222
 
-<sup>1</sup> Any person who causes a fire through negligence and thus does damage to another or causes a danger to the public shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.[^299]
+<sup>1</sup> Any person who causes a fire through negligence and thus does damage to another or causes a danger to the public shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.[^301]
 
 <sup>2</sup> If the offender through negligence endangers the life and limb of others, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
 
@@ -3077,9 +3077,9 @@ If only minor loss, damage or injury is caused, a custodial sentence not exceedi
 
 <sup>2</sup> If only an insignificant danger to property is caused, a custodial sentence not exceeding three years or a monetary penalty may be imposed.
 
-### Misuse of explosives or toxic gases without criminal intent or through negligence[^300]
+### Misuse of explosives or toxic gases without criminal intent or through negligence[^302]
 
-###### Art. 225[^301]
+###### Art. 225[^303]
 
 <sup>1</sup> Any person who wilfully but without criminal intent endangers the life and limb or the property of others through the use of explosives or toxic gases shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
@@ -3089,15 +3089,15 @@ If only minor loss, damage or injury is caused, a custodial sentence not exceedi
 
 ###### Art. 226
 
-<sup>1</sup> Any person who manufactures explosives or toxic gases that he knows or must assume are intended to be used to commit a felony shall be liable to a custodial sentence of at least six months and no more than ten years.[^302]
+<sup>1</sup> Any person who manufactures explosives or toxic gases that he knows or must assume are intended to be used to commit a felony shall be liable to a custodial sentence of at least six months and no more than ten years.[^304]
 
-<sup>2</sup> Any person who procures, passes on to another, accepts from another, safeguards, conceals or transports explosives, toxic gases or substances suitable for their manufacture shall be liable, if he knows or must assume that they are intended to be used to commit a felony, to a custodial sentence of from one month to five years or to a monetary penalty of not less than 30 daily penalty units.[^303]
+<sup>2</sup> Any person who procures, passes on to another, accepts from another, safeguards, conceals or transports explosives, toxic gases or substances suitable for their manufacture shall be liable, if he knows or must assume that they are intended to be used to commit a felony, to a custodial sentence of from one month to five years or to a monetary penalty of not less than 30 daily penalty units.[^305]
 
-<sup>3</sup> Any person who instructs another person on how to manufacture explosives or toxic gases when he knows or must assume that that person is planning to use the explosives or toxic gases to commit a felony shall be liable to a custodial sentence of from one month to five years or to a monetary penalty of not less than 30 daily penalty units.[^304]
+<sup>3</sup> Any person who instructs another person on how to manufacture explosives or toxic gases when he knows or must assume that that person is planning to use the explosives or toxic gases to commit a felony shall be liable to a custodial sentence of from one month to five years or to a monetary penalty of not less than 30 daily penalty units.[^306]
 
 ### Causing danger by means of nuclear energy, radioactivity or ionising radiation
 
-###### Art. 226<sup>bis</sup>[^305]
+###### Art. 226<sup>bis</sup>[^307]
 
 <sup>1</sup> Any person who wilfully causes serious danger to the life or the health of people or to the property of others by means of nuclear energy, radio-active substances or ionising radiation shall be liable to a custodial sentence or a monetary penalty.
 
@@ -3105,7 +3105,7 @@ If only minor loss, damage or injury is caused, a custodial sentence not exceedi
 
 ### Preparatory offences
 
-###### Art. 226<sup>ter</sup>[^306]
+###### Art. 226<sup>ter</sup>[^308]
 
 <sup>1</sup> Any person who systematically carries out specific technical or organisational preparations for acts intended to cause danger to the life or the health of people or to the property of others by means of nuclear energy, radioactive substances or ionising radiation of substantial value shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
@@ -3127,7 +3127,7 @@ If only minor loss, damage or injury is caused, a custodial sentence not exceedi
 
 ###### Art. 228
 
-<sup>1.</sup> Any person who wilfully damages or destroys electrical installations, hydraulic structures such as dams, weirs, dikes, and floodgates, or structures erected to provide protection against natural forces such as landslides or avalanches, and thus knowingly endangers the life and limb of people or the property of others, shall be liable to a custodial sentence of not less than one year.[^307]
+<sup>1.</sup> Any person who wilfully damages or destroys electrical installations, hydraulic structures such as dams, weirs, dikes, and floodgates, or structures erected to provide protection against natural forces such as landslides or avalanches, and thus knowingly endangers the life and limb of people or the property of others, shall be liable to a custodial sentence of not less than one year.[^309]
 
 If only minor loss, damage or injury is caused, a custodial sentence not exceeding three years or a monetary penalty may be imposed.
 
@@ -3137,7 +3137,7 @@ If only minor loss, damage or injury is caused, a custodial sentence not exceedi
 
 ###### Art. 229
 
-<sup>1</sup> Any person engaged in the management or execution of construction or demolition work who wilfully disregards the accepted rules of construction and as a result knowingly endangers the life and limb of others shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^308]
+<sup>1</sup> Any person engaged in the management or execution of construction or demolition work who wilfully disregards the accepted rules of construction and as a result knowingly endangers the life and limb of others shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^310]
 
 <sup>2</sup> If the offender disregards the accepted rules of construction through negligence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
 
@@ -3151,7 +3151,7 @@ any person who wilfully fails to install such a device in violation of the regul
 
 and thus knowingly endangers the life and limb of others,
 
-shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^309]
+shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^311]
 
 <sup>2.</sup> If the offence is committed through negligence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
 
@@ -3159,7 +3159,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 ### Causing danger by means of genetically modified or pathogenic organisms
 
-###### Art. 230<sup>bis</sup>[^310]
+###### Art. 230<sup>bis</sup>[^312]
 
 <sup>1</sup>
 
@@ -3172,7 +3172,7 @@ Any person who wilfully releases genetically modified or pathogenic organisms or
 
 ### Transmission of human diseases
 
-###### Art. 231[^311]
+###### Art. 231[^313]
 
 Any person who maliciously transmits a dangerous communicable human disease shall be liable to a custodial sentence of from one to five years.
 
@@ -3200,7 +3200,7 @@ If the offender maliciously causes serious loss, damage or injury, the penalty i
 
 ###### Art. 234
 
-<sup>1</sup> Any person who wilfully contaminates drinking water intended for people or domestic animals with substances that are damaging to health shall be liable to a custodial sentence of from one month to five years or to a monetary penalty of not less than 30 daily penalty units.[^312]
+<sup>1</sup> Any person who wilfully contaminates drinking water intended for people or domestic animals with substances that are damaging to health shall be liable to a custodial sentence of from one month to five years or to a monetary penalty of not less than 30 daily penalty units.[^314]
 
 <sup>2</sup> If the offence is committed through negligence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
 
@@ -3210,9 +3210,9 @@ If the offender maliciously causes serious loss, damage or injury, the penalty i
 
 <sup>1.</sup> Any person who wilfully produces or treats animal feed or feedstuffs for domestic animals in such a way that they constitute a danger to the health of animals shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-If the offender carries on a commercial operation to produce or treat animal feed that is harmful to animals, the penalty is a custodial sentence of from one month to three years or a monetary penalty of not less than 30 daily penalty units. In such cases, public notice shall be given of the conviction.[^313]
+If the offender carries on a commercial operation to produce or treat animal feed that is harmful to animals, the penalty is a custodial sentence of from one month to three years or a monetary penalty of not less than 30 daily penalty units. In such cases, public notice shall be given of the conviction.[^315]
 
-<sup>2.</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^314]
+<sup>2.</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^316]
 
 <sup>3.</sup> The products shall be forfeited. They may be rendered harmless or destroyed.
 
@@ -3222,7 +3222,7 @@ If the offender carries on a commercial operation to produce or treat animal fee
 
 <sup>1</sup> Any person who wilfully imports, stores, offers for sale or markets animal feed or animal feedstuffs that constitute a danger to animals shall be liable to a custodial sentence not exceeding three years or to a monetary penalty. Public notice is given of the conviction.
 
-<sup>2</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^315]
+<sup>2</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^317]
 
 <sup>3</sup> The products are forfeited. They may be rendered harmless or destroyed.
 
@@ -3234,13 +3234,13 @@ If the offender carries on a commercial operation to produce or treat animal fee
 
 <sup>1.</sup> Any person who wilfully obstructs, disrupts or endangers public traffic, in particular traffic on the roads, on water, in the air or on rail and as a result knowingly causes danger to the life and limb or property of other people shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-If the offender thus knowingly endangers the life and limb of a large number of people, a custodial sentence not exceeding ten years or a monetary penalty shall be imposed.[^316]
+If the offender thus knowingly endangers the life and limb of a large number of people, a custodial sentence not exceeding ten years or a monetary penalty shall be imposed.[^318]
 
 <sup>2.</sup> If the offence is committed through negligence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.<br>
 
-###### Art. 238[^317]
+###### Art. 238[^319]
 
-### Disruption of public services[^318]
+### Disruption of public services[^320]
 
 ###### Art. 239
 
@@ -3250,7 +3250,7 @@ any person who wilfully obstructs, disrupts or endangers the operation of a publ
 
 shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2.</sup> If the offence is committed through negligence, a custodial sentence not exceeding one year or a monetary penalty shall be imposed.[^319]
+<sup>2.</sup> If the offence is committed through negligence, a custodial sentence not exceeding one year or a monetary penalty shall be imposed.[^321]
 
 ## Title Ten: Counterfeiting of Money, Official Stamps, Official Marks, Weights and Measures
 
@@ -3268,7 +3268,7 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 ###### Art. 241
 
-<sup>1</sup> Any person who alters coins, paper money or bank notes in order to pass these off at a value higher than their true value shall be liable to a custodial sentence of at least six months and no more than five years.[^320]
+<sup>1</sup> Any person who alters coins, paper money or bank notes in order to pass these off at a value higher than their true value shall be liable to a custodial sentence of at least six months and no more than five years.[^322]
 
 <sup>2</sup> In particularly minor cases, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
 
@@ -3276,13 +3276,13 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 ###### Art. 242
 
-<sup>1</sup> Any person who passes or tenders counterfeit or falsified coins, paper money or bank notes as genuine money shall be liable to a custodial sentence not exceeding three years or to a monetary penalty[^321].
+<sup>1</sup> Any person who passes or tenders counterfeit or falsified coins, paper money or bank notes as genuine money shall be liable to a custodial sentence not exceeding three years or to a monetary penalty[^323].
 
 <sup>2</sup> If the offender, the person instructing him or his agent accepted the coins or banknotes on the understanding that they were genuine or not falsified, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.
 
 ### Imitation of bank notes, coins or official stamps without intent to commit forgery
 
-###### Art. 243[^322]
+###### Art. 243[^324]
 
 <sup>1</sup> Any person who, without the intention of committing the offence of forgery, reproduces or imitates bank notes and thus creates the risk that persons or machines will confuse such notes with genuine notes, in particular if the overall appearance, one side or the greater part of one side of a bank note reproduces or imitates a material and a size that is identical or similar to the material and size of the original,
 
@@ -3292,21 +3292,21 @@ any person who, without the intention of committing the offence of forgery repro
 
 any person who imports, offers or puts into circulation such objects articles,
 
-shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^323]
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^325]
 
-<sup>2</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^324]
+<sup>2</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^326]
 
 ### Import, acquisition and storage of counterfeit money
 
 ###### Art. 244
 
-<sup>1</sup> Any person who imports, acquires or stores counterfeit or falsified coins, paper money or bank notes in order to pass these off as genuine or non-falsified shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^325]
+<sup>1</sup> Any person who imports, acquires or stores counterfeit or falsified coins, paper money or bank notes in order to pass these off as genuine or non-falsified shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^327]
 
 <sup>2</sup> Any person who imports, acquires or stores such money on a large scale shall be liable to a custodial sentence of from one to five years.
 
 ### Forgery of official stamps
 
-###### Art. 245[^326]
+###### Art. 245[^328]
 
 <sup>1.</sup> Any person who forges or falsifies official stamps, and in particular postage stamps, revenue stamps or fee stamps, in order to pass these off as genuine or non-falsified,
 
@@ -3320,7 +3320,7 @@ The offender is also liable to the foregoing penalties if he committed the act a
 
 ### Forgery of official marks
 
-###### Art. 246[^327]
+###### Art. 246[^329]
 
 Any person who forges or falsifies an official mark which the authorities affix to an object to confirm the result of an inspection or the granting of approval such as hallmarks, or marks stamped on goods by meat inspectors, marks stamped by the Federal Office for Customs and Border Security, with the intention of passing the mark off as genuine,
 
@@ -3354,7 +3354,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 ### Forfeiture
 
-###### Art. 249[^328]
+###### Art. 249[^330]
 
 <sup>1</sup> Forged or falsified coins, paper money, banknotes, official stamps, official marks, weights and measures, scales or other measuring instruments as well as the counterfeiting equipment is forfeited and rendered unusable or destroyed.
 
@@ -3370,7 +3370,7 @@ The provisions this Title also apply in the case of foreign coins, paper money, 
 
 ### Forgery of a document
 
-###### Art. 251[^329]
+###### Art. 251[^331]
 
 <sup>1.</sup> Any person who with a view to causing financial loss or damage to the rights of another or in order to obtain an unlawful advantage for himself or another,
 
@@ -3380,11 +3380,11 @@ makes use of a false or falsified document in order to deceive,
 
 shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2.</sup> …[^330]
+<sup>2.</sup> …[^332]
 
 ### Forgery of certificates
 
-###### Art. 252[^331]
+###### Art. 252[^333]
 
 Any person who with the intention of furthering his own position or that of another,
 
@@ -3436,19 +3436,19 @@ Any person who removes, moves, renders unrecognisable or falsely positions a pub
 
 ### Causing fear and alarm among the general public
 
-###### Art. 258[^332]
+###### Art. 258[^334]
 
 Any person who causes fear and alarm among the general public by threatening or feigning a danger to life, limb or property shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 ### Public incitement to commit a felony or act of violence
 
-###### Art. 259[^333]
+###### Art. 259[^335]
 
-<sup>1</sup> Any person who publicly incites others to commit a misdemeanour that involves violence against other persons or property or a felony shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^334]
+<sup>1</sup> Any person who publicly incites others to commit a misdemeanour that involves violence against other persons or property or a felony shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^336]
 
-<sup>1bis</sup> Public incitement to commit genocide (Art. 264), where the intention is for the act to be carried out exclusively or partly in Switzerland, is also an offence if the incitement occurs outside Switzerland.[^335]
+<sup>1bis</sup> Public incitement to commit genocide (Art. 264), where the intention is for the act to be carried out exclusively or partly in Switzerland, is also an offence if the incitement occurs outside Switzerland.[^337]
 
-<sup>2</sup> …[^336]
+<sup>2</sup> …[^338]
 
 ### Rioting
 
@@ -3460,7 +3460,7 @@ Any person who causes fear and alarm among the general public by threatening or 
 
 ### Acts preparatory to the commission of an offence
 
-###### Art. 260<sup>bis</sup>[^337]
+###### Art. 260<sup>bis</sup>[^339]
 
 <sup>1</sup>
 
@@ -3469,23 +3469,23 @@ Any person who, in accordance with a plan, carries out specific technical or org
 - a. intentional homicide (Art. 111);
 - b. murder (Art. 112);
 - c. serious assault (Art. 122);
-- c<sup>bis</sup>.[^338] female genital mutilation (Art. 124);
+- c<sup>bis</sup>.[^340] female genital mutilation (Art. 124);
 - d. robbery (Art. 140);
 - e. false imprisonment and abduction (Art. 183);
 - f. hostage taking (Art. 185);
-- f<sup>bis</sup>.[^339] enforced disappearance (Art. 185<sup>bis</sup>);
+- f<sup>bis</sup>.[^341] enforced disappearance (Art. 185<sup>bis</sup>);
 - g. arson (Art. 221);
 - h. genocide (Art. 264);
 - i. crimes against humanity (Art. 264*a*);
-- j. war crimes (Art. 264*c*–264*h*)*.*[^340]
+- j. war crimes (Art. 264*c*–264*h*)*.*[^342]
 
 <sup>2</sup> If the offender, of his own volition, does not complete the preparatory act, he is not liable to any penalty.
 
-<sup>3</sup> It is also an offence for any person to carry out a preparatory act abroad, provided it was intended to commit the offences in Switzerland. Article 3 paragraph 2 applies.[^341]
+<sup>3</sup> It is also an offence for any person to carry out a preparatory act abroad, provided it was intended to commit the offences in Switzerland. Article 3 paragraph 2 applies.[^343]
 
 ### Criminal or terrorist organisation
 
-###### Art. 260<sup>ter</sup>[^342]
+###### Art. 260<sup>ter</sup>[^344]
 
 <sup>1</sup>
 
@@ -3499,7 +3499,7 @@ Any person who:
 
 shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.
 
-<sup>2</sup> Paragraph 1 letter b does not apply to humanitarian services provided by an impartial humanitarian organisation, such as the International Committee of the Red Cross, in accordance with the common Article 3 of the Geneva Conventions of 12 August 1949[^343].
+<sup>2</sup> Paragraph 1 letter b does not apply to humanitarian services provided by an impartial humanitarian organisation, such as the International Committee of the Red Cross, in accordance with the common Article 3 of the Geneva Conventions of 12 August 1949[^345].
 
 <sup>3</sup> If the offender exercises a decisive influence within the organisation, a custodial sentence of not less than three years shall be imposed.
 
@@ -3509,13 +3509,13 @@ shall be liable to a custodial sentence not exceeding ten years or to a monetary
 
 ### Endangering public safety with weapons
 
-###### Art. 260<sup>quater</sup>[^344]
+###### Art. 260<sup>quater</sup>[^346]
 
-Any person who sells, hires, gifts, hands over or procures firearms, weapons prohibited by law, essential components of weapons, weapons accessories, ammunition or components of ammunition, although he knows or must assume that the weapons are intended to be used to commit a felony or misdemeanour shall be liable, provided his activities do not constitute a more serious offence, to a custodial sentence not exceeding five years or to a monetary penalty.[^345]
+Any person who sells, hires, gifts, hands over or procures firearms, weapons prohibited by law, essential components of weapons, weapons accessories, ammunition or components of ammunition, although he knows or must assume that the weapons are intended to be used to commit a felony or misdemeanour shall be liable, provided his activities do not constitute a more serious offence, to a custodial sentence not exceeding five years or to a monetary penalty.[^347]
 
 ### Financing terrorism
 
-###### Art. 260<sup>quinquies</sup>[^346]
+###### Art. 260<sup>quinquies</sup>[^348]
 
 <sup>1</sup> Any person who collects or provides funds with a view to financing a violent crime that is intended to intimidate the public or to coerce a state or international organisation into carrying out or not carrying out an act shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
@@ -3527,7 +3527,7 @@ Any person who sells, hires, gifts, hands over or procures firearms, weapons pro
 
 ### Recruiting, training and travelling with a view to committing a terrorist offence
 
-###### Art. 260<sup>sexies</sup> [^347]
+###### Art. 260<sup>sexies</sup> [^349]
 
 <sup>1</sup>
 
@@ -3553,11 +3553,11 @@ any person who maliciously prevents, disrupts or publicly mocks an act of worshi
 
 any person who maliciously desecrates a place or object that is intended for a religious ceremony or an act of worship the conduct of which is guaranteed by the Constitution,
 
-shall be liable to a monetary penalty.[^348]
+shall be liable to a monetary penalty.[^350]
 
 ### Discrimination and incitement to hatred
 
-###### Art. 261<sup>bis</sup>[^349]
+###### Art. 261<sup>bis</sup>[^351]
 
 Any person who publicly incites hatred or discrimination against a person or a group of persons on the grounds of their race, ethnic origin, religion or sexual orientation,
 
@@ -3589,11 +3589,11 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 ###### Art. 263
 
-<sup>1</sup> Any person who is incapable of forming criminal intent as a result of voluntarily induced intoxication through alcohol or drugs, and while in this state commits an act punishable as a felony or misdemeanour shall be liable to a monetary penalty.[^350]
+<sup>1</sup> Any person who is incapable of forming criminal intent as a result of voluntarily induced intoxication through alcohol or drugs, and while in this state commits an act punishable as a felony or misdemeanour shall be liable to a monetary penalty.[^352]
 
-<sup>2</sup> If the offender has, in this self-induced state, committed an act for which the only penalty is a custodial sentence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.[^351]
+<sup>2</sup> If the offender has, in this self-induced state, committed an act for which the only penalty is a custodial sentence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.[^353]
 
-## Title Twelve<sup>bis</sup>:[^352] Genocide and Crimes against Humanity
+## Title Twelve<sup>bis</sup>:[^354] Genocide and Crimes against Humanity
 
 ### Genocide
 
@@ -3643,7 +3643,7 @@ The penalty is a custodial sentence of not less than five years for any person w
   - 1. on behalf of or with the acquiescence of a State or political organisation, deprives that person of his or her liberty, and thereafter refuses to give information on his or her fate or whereabouts, or
   - 2. on behalf of or with the acquiescence of a State or political organisation or in violation of a legal duty refuses to give information on the fate or whereabouts of the person concerned;
 - f. inflicts severe pain or suffering or serious injury, whether physical or mental, on a person in his or her custody or under his or her control;
-- g.[^353] commits rape in accordance with Article 190 paragraph 2 or 3 or an indecent assault in accordance with Article 189 paragraph 2 or 3 of comparable severity on a person, abuses that person by committing a sexual act of comparable severity, or forces a person into prostitution or to be sterilised or, after she has been forcibly made pregnant, confines her unlawfully with the intent of affecting the ethnic composition of a population;
+- g.[^355] commits rape in accordance with Article 190 paragraph 2 or 3 or an indecent assault in accordance with Article 189 paragraph 2 or 3 of comparable severity on a person, abuses that person by committing a sexual act of comparable severity, or forces a person into prostitution or to be sterilised or, after she has been forcibly made pregnant, confines her unlawfully with the intent of affecting the ethnic composition of a population;
 - h. expels or by other coercive acts displaces persons from an area in which they are lawfully present;
 - i. in violation of international law and for political, racist, ethnic, religious, social or other reasons, severely denies or deprives a group of people of fundamental rights in connection with an offence under Title Twelve<sup>bis</sup> or Title Twelve<sup>ter</sup> or for the purpose of the systematic oppression or domination of an ethnic group;
 - j. commits any other act of a comparable seriousness to the felonies mentioned in this paragraph and thereby causes severe pain or suffering or serious injury, whether physical or mental, to a person.
@@ -3652,7 +3652,7 @@ The penalty is a custodial sentence of not less than five years for any person w
 
 <sup>3</sup> In less serious cases under paragraph 1 letters c–j, a custodial sentence of not less than one year may be imposed.
 
-## Title Twelve<sup>ter</sup>:[^354] War Crimes
+## Title Twelve<sup>ter</sup>:[^356] War Crimes
 
 ### 1. Scope of application
 
@@ -3666,7 +3666,7 @@ Articles 264*d*–264*j* apply in connection with international armed conflicts 
 
 <sup>1</sup>
 
-The penalty is a custodial sentence of not less than five years for any person who commits a serious violation of the Geneva Conventions of 12 August 1949[^355] in connection with an international armed conflict by carrying out any of the following acts against persons or property protected under the Conventions:
+The penalty is a custodial sentence of not less than five years for any person who commits a serious violation of the Geneva Conventions of 12 August 1949[^357] in connection with an international armed conflict by carrying out any of the following acts against persons or property protected under the Conventions:
 
 - a. intentional homicide;
 - b. hostage taking;
@@ -3693,7 +3693,7 @@ The penalty is a custodial sentence of not less than five years for any person w
 The penalty is a custodial sentence of not less than three years for any person who in connection with an armed conflict directs an attack:
 
 - a. against the civilian population as such or against individual civilians not taking direct part in hostilities;
-- b. against personnel, installations, material or vehicles involved in a humanitarian assistance or peacekeeping mission in accordance with the Charter of the United Nations of 26 June 1945[^356], as long as they are entitled to the protection of international humanitarian law;
+- b. against personnel, installations, material or vehicles involved in a humanitarian assistance or peacekeeping mission in accordance with the Charter of the United Nations of 26 June 1945[^358], as long as they are entitled to the protection of international humanitarian law;
 - c. against civilian objects, undefended settlements or buildings or demilitarised zones that are not military objectives;
 - d. against medical units, material or vehicles using a distinctive emblem under international humanitarian law or whose protected character is recognisable even without a distinctive emblem, hospitals and places where the sick and wounded are collected;
 - e. against cultural property or persons entrusted with its protection or vehicles for its transport, against buildings dedicated to religion, education, art, science or charitable purposes, provided they are protected by international humanitarian law.
@@ -3711,7 +3711,7 @@ The penalty is a custodial sentence of not less than three years for any person 
 The penalty is a custodial sentence of not less than three years for any person who, in connection with an armed conflict:
 
 - a. causes severe pain or suffering or serious injury or danger, whether physical or mental, to a person protected by international humanitarian law by subjecting that person to a medical procedure that is not justified by the state of his or her health and which does comply with generally recognised medical principles;
-- b.[^357] commits rape in accordance with Article 190 paragraph 2 or 3 or an indecent assault in accordance with Article 189 paragraph 2 or 3 of comparable severity on a person protected by international humanitarian law, abuses that person by committing a sexual act of comparable severity, or forces that person into prostitution or to be sterilised or, after she has been forcibly made pregnant, confines her unlawfully with the intent of affecting the ethnic composition of a population;
+- b.[^359] commits rape in accordance with Article 190 paragraph 2 or 3 or an indecent assault in accordance with Article 189 paragraph 2 or 3 of comparable severity on a person protected by international humanitarian law, abuses that person by committing a sexual act of comparable severity, or forces that person into prostitution or to be sterilised or, after she has been forcibly made pregnant, confines her unlawfully with the intent of affecting the ethnic composition of a population;
 - c. subjects a person protected by international humanitarian law to especially humiliating and degrading treatment.
 
 <sup>2</sup> In especially serious cases, and in particular where the offence affects a number of persons or the offender acts in a cruel manner, a custodial sentence of life may be imposed.
@@ -3781,7 +3781,7 @@ The penalty is a custodial sentence not exceeding three years or a monetary pena
 
 The penalty is a custodial sentence not exceeding three years or a monetary penalty for any person who in connection with an armed conflict violates a provision of international humanitarian law other than those mentioned in Articles 264*c*–264*i*, where such a violation is declared to be an offence under customary international law or an international treaty recognised as binding by Switzerland.
 
-## Title Twelve<sup>quater</sup>:[^358] Common Provisions for Title Twelve<sup>bis</sup> and Title Twelve<sup>ter</sup>
+## Title Twelve<sup>quater</sup>:[^360] Common Provisions for Title Twelve<sup>bis</sup> and Title Twelve<sup>ter</sup>
 
 ### Criminal liability of superiors
 
@@ -3818,14 +3818,14 @@ Where the victim of the act carried out abroad is not Swiss and the perpetrator 
 
 The prosecution offences under Title Twelve<sup>bis</sup>, Title Twelve<sup>ter</sup> and under Article 264*k* does not require authorisation in accordance with any of the following provisions:
 
-- a. Article 7 paragraph 2 letter b of the Criminal Procedure Code[^359];
-- b. Article 14 and 15 of the Government Liability Act of 14 March 1958[^360];
-- c. Article 17 of the Parliament Act of 13 December 2002[^361];
-- d. Article 61*a* of the Government and Administration Organisation Act of 21 March 1997[^362];
-- e. Article 11 of the Federal Supreme Court Act of 17 June 2005[^363];
-- f. Article 12 of the Federal Administrative Court Act of 17 June 2005[^364];
-- g. Article 16 of the Patent Court Act of 20. March 2009[^365];
-- h. Article 50 of the Criminal Justice Authorities Act of 19 March 2010[^366].
+- a. Article 7 paragraph 2 letter b of the Criminal Procedure Code[^361];
+- b. Article 14 and 15 of the Government Liability Act of 14 March 1958[^362];
+- c. Article 17 of the Parliament Act of 13 December 2002[^363];
+- d. Article 61*a* of the Government and Administration Organisation Act of 21 March 1997[^364];
+- e. Article 11 of the Federal Supreme Court Act of 17 June 2005[^365];
+- f. Article 12 of the Federal Administrative Court Act of 17 June 2005[^366];
+- g. Article 16 of the Patent Court Act of 20. March 2009[^367];
+- h. Article 50 of the Criminal Justice Authorities Act of 19 March 2010[^368].
 
 ## Title Thirteen: Felonies and Misdemeanours against the State and National Security
 
@@ -3837,13 +3837,13 @@ The prosecution offences under Title Twelve<sup>bis</sup>, Title Twelve<sup>ter<
 
 Any person who carries out an act with the aim, through the use of violence,
 
-of changing the constitution of the Confederation[^367] or of a canton[^368],
+of changing the constitution of the Confederation[^369] or of a canton[^370],
 
 of deposing the constitutionally appointed state authorities or rendering them unable to exercise their powers, or
 
 of severing an area of Swiss territory from the Confederation or a part of cantonal territory from a canton,
 
-shall be liable to a custodial sentence of not less than one year[^369].
+shall be liable to a custodial sentence of not less than one year[^371].
 
 #### Attacks on the independence of the Confederation
 
@@ -3859,21 +3859,21 @@ shall be liable to a custodial sentence of not less than one year.
 
 <sup>2.</sup> Any person who enters into a relationship with the government of a foreign state or its agents with the aim of bringing about a war against the Confederation shall be liable to a custodial sentence of not less than three years.
 
-In serious cases a life sentence may be imposed.[^370]
+In serious cases a life sentence may be imposed.[^372]
 
 #### Foreign operations and activities directed against the security of Switzerland
 
-###### Art. 266<sup>bis</sup>[^371]
+###### Art. 266<sup>bis</sup>[^373]
 
 <sup>1</sup> Any person who with a view to bringing about or supporting foreign operations or activities directed against the security of Switzerland, contacts a foreign state, foreign parties, or other foreign organisations or their agents, or issues or disseminates false or distorted information shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> In serious cases, a custodial sentence of not less than one year shall be imposed.[^372]<br>
+<sup>2</sup> In serious cases, a custodial sentence of not less than one year shall be imposed.[^374]<br>
 
 #### Diplomatic treason
 
 ###### Art. 267
 
-<sup>1.</sup> Any person who wilfully makes known or makes accessible to a foreign state or its agents or to the general public a secret, the preservation of which is necessary in the interests of the Confederation,[^373]
+<sup>1.</sup> Any person who wilfully makes known or makes accessible to a foreign state or its agents or to the general public a secret, the preservation of which is necessary in the interests of the Confederation,[^375]
 
 any person who falsifies, destroys, disposes of or steals documents or evidence relating to legal relations between the Confederation or a canton and a foreign state and thus endangers the interests of the Confederation or the canton, or
 
@@ -3881,9 +3881,9 @@ any person who, as the authorised representative of the Confederation, conducts 
 
 shall be liable to a custodial sentence of not less than one year.
 
-<sup>2.</sup> Any person who wilfully makes known or makes accessible to the general public a secret, the preservation of which is necessary in the interests of the Confederation shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^374]
+<sup>2.</sup> Any person who wilfully makes known or makes accessible to the general public a secret, the preservation of which is necessary in the interests of the Confederation shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^376]
 
-<sup>3.</sup> If the offence is committed through negligence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.[^375]
+<sup>3.</sup> If the offence is committed through negligence, a custodial sentence not exceeding three years or a monetary penalty shall be imposed.[^377]
 
 #### Moving of national boundary markers
 
@@ -3905,7 +3905,7 @@ Any person who maliciously removes, damages or acts in an insulting manner towar
 
 #### Unlawful activities on behalf of a foreign state
 
-###### Art. 271[^376]
+###### Art. 271[^378]
 
 <sup>1.</sup> Any person who carries out activities on behalf of a foreign state on Swiss territory without lawful authority, where such activities are the responsibility of a public authority or public official,
 
@@ -3913,7 +3913,7 @@ any person who carries out such activities for a foreign party or organisation,
 
 any person who facilitates such activities,
 
-shall be liable to a custodial sentence not exceeding three years or to a monetary penalty, or in serious cases to a custodial sentence of not less than one year.[^377]
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty, or in serious cases to a custodial sentence of not less than one year.[^379]
 
 <sup>2.</sup> Any person who abducts another by using violence, false pretences or threats and takes him abroad in order to hand him over to a foreign authority, party or other organisation or to expose him to a danger to life or limb shall be liable to a custodial sentence of not less than one year.
 
@@ -3923,7 +3923,7 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 #### Political espionage
 
-###### Art. 272[^378]
+###### Art. 272[^380]
 
 <sup>1.</sup> Any person who provides political intelligence-gathering services or organises such services in the interest of a foreign state, a foreign party or any other foreign organisation, to the detriment of Switzerland or its citizens, inhabitants or organisations,
 
@@ -3941,11 +3941,11 @@ Any person who seeks to obtain a manufacturing or trade secret in order to make 
 
 any person who makes a manufacturing or trade secret available to an foreign official agency, a foreign organisation, a private enterprise, or the agents of any of these,
 
-shall be liable to a custodial sentence not exceeding three years or to a monetary penalty, or in serious cases to a custodial sentence of not less than one year.[^379]
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty, or in serious cases to a custodial sentence of not less than one year.[^381]
 
 #### Military espionage
 
-###### Art. 274[^380]
+###### Art. 274[^382]
 
 <sup>1.</sup> Any person who conducts or organises military intelligence-gathering services on behalf of a foreign state and to the detriment of Switzerland,
 
@@ -3953,7 +3953,7 @@ any person who recruits others to conduct or facilitates such services,
 
 shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-In serious cases, a custodial sentence of not less than one year shall be imposed.[^381]
+In serious cases, a custodial sentence of not less than one year shall be imposed.[^383]
 
 <sup>2.</sup> Any correspondence and materials shall be confiscated.
 
@@ -3961,11 +3961,11 @@ In serious cases, a custodial sentence of not less than one year shall be impose
 
 #### Attacks on the constitutional order
 
-###### Art. 275[^382]
+###### Art. 275[^384]
 
-Any person who carries out an act which is intended to disrupt or alter the constitutional order of the Confederation[^383] or the cantons[^384] in an unlawful manner shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
+Any person who carries out an act which is intended to disrupt or alter the constitutional order of the Confederation[^385] or the cantons[^386] in an unlawful manner shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-###### Art. 275<sup>bis</sup>and 275<sup>ter</sup>[^385]
+###### Art. 275<sup>bis</sup>and 275<sup>ter</sup>[^387]
 
 ### 4. Disruption of military security
 
@@ -3983,7 +3983,7 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 #### Forgery of military orders or instructions
 
-###### Art. 277[^386]
+###### Art. 277[^388]
 
 <sup>1.</sup> Any person who wilfully forges, falsifies, suppresses or removes a call-up order, mobilisation order or marching order, or instructions intended for those obliged to perform military service, and
 
@@ -3997,7 +3997,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 ###### Art. 278
 
-Any person who prevents a member of the armed forces from carrying out his military service or obstructs him in the course of his service shall be liable to a monetary penalty.[^387]
+Any person who prevents a member of the armed forces from carrying out his military service or obstructs him in the course of his service shall be liable to a monetary penalty.[^389]
 
 ## Title Fourteen: Misdemeanours against the Will of the People
 
@@ -4043,11 +4043,11 @@ any person who falsifies the results of an election or vote or a petition reques
 
 shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2.</sup> If the offender acts in official capacity, a custodial sentence of from one month to three years or a monetary penalty of not less than 30 daily penalty units shall be imposed.[^388]
+<sup>2.</sup> If the offender acts in official capacity, a custodial sentence of from one month to three years or a monetary penalty of not less than 30 daily penalty units shall be imposed.[^390]
 
 ### Vote catching
 
-###### Art. 282<sup>bis</sup>[^389]
+###### Art. 282<sup>bis</sup>[^391]
 
 Any person who systematically collects, completes or alters ballot papers, or distributes ballot papers which have been completed or altered in this way shall be liable to a fine.
 
@@ -4057,7 +4057,7 @@ Any person who systematically collects, completes or alters ballot papers, or di
 
 Any person who obtains knowledge by unlawful means of how individuals have voted shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-###### Art. 284[^390]
+###### Art. 284[^392]
 
 ## Title Fifteen: Offences against Official Powers
 
@@ -4065,23 +4065,23 @@ Any person who obtains knowledge by unlawful means of how individuals have voted
 
 ###### Art. 285
 
-<sup>1.</sup> Any person who by the use of violence or threats prevents an authority, one of its members or a public official from carrying out an official act, or coerces them to carry out such an act, or attacks them while they are carrying out such an act shall be liable to a custodial sentence not exceeding three years. In minor cases, a monetary penalty may be imposed.[^391]
+<sup>1.</sup> Any person who by the use of violence or threats prevents an authority, one of its members or a public official from carrying out an official act, or coerces them to carry out such an act, or attacks them while they are carrying out such an act shall be liable to a custodial sentence not exceeding three years. In minor cases, a monetary penalty may be imposed.[^393]
 
-Public officials also include employees of undertakings in terms of the Railways Act of 20 December 1957[^392], the Passenger Transport Act of 20 March 2009[^393] and the Goods Transport Act of 19 December 2008[^394], as well as employees of organisations operating with a licence from the Federal Office of Transport under the Federal Act of 18 June 2010[^395] on the Security Units of Public Transport Companies.[^396]
+Public officials also include employees of undertakings in terms of the Railways Act of 20 December 1957[^394], the Passenger Transport Act of 20 March 2009[^395] and the Goods Transport Act of 19 December 2008[^396], as well as employees of organisations operating with a licence from the Federal Office of Transport under the Federal Act of 18 June 2010[^397] on the Security Units of Public Transport Companies.[^398]
 
 <sup>2.</sup> If the offence is committed by a mob, any person who participates in the mob shall be liable to a custodial sentence not exceeding three years. In minor cases, a monetary penalty may be imposed.
 
 Any participant who uses violence against persons or property shall be liable to custodial sentence of from one month to three years
 
-Any participant who uses violence against property shall be liable to custodial sentence of from one month to three years or to a monetary penalty of not less than 90 daily penalty units.[^397]
+Any participant who uses violence against property shall be liable to custodial sentence of from one month to three years or to a monetary penalty of not less than 90 daily penalty units.[^399]
 
 ### Prevention of an official act
 
-###### Art. 286[^398]
+###### Art. 286[^400]
 
 Any person who prevents a public authority, one of its members or a public official from carrying out an act which is one of their official duties shall be liable to a monetary penalty not exceeding 30 daily penalty units.
 
-Public officials also include employees of undertakings in terms of the Railways Act of 20 December 1957[^399], the Passenger Transport Act of 20 March 2009[^400] and the Goods Transport Act of 19 December 2008[^401], as well as employees of organisations operating with a licence from the Federal Office of Transport under the Federal Act of 18 June 2010[^402] on the Security Units of Public Transport Companies.[^403]
+Public officials also include employees of undertakings in terms of the Railways Act of 20 December 1957[^401], the Passenger Transport Act of 20 March 2009[^402] and the Goods Transport Act of 19 December 2008[^403], as well as employees of organisations operating with a licence from the Federal Office of Transport under the Federal Act of 18 June 2010[^404] on the Security Units of Public Transport Companies.[^405]
 
 ### Usurpation office
 
@@ -4089,7 +4089,7 @@ Public officials also include employees of undertakings in terms of the Railways
 
 Any person who with unlawful intention usurps the exercise of an official function or military command shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-###### Art. 288[^404]
+###### Art. 288[^406]
 
 ### Removal of seized property
 
@@ -4121,23 +4121,23 @@ Any person who fails to comply with an official order that has been issued to hi
 
 ###### Art. 293
 
-<sup>1</sup> Any person who publishes information from the files, proceedings or official investigations of a public authority which have been declared secret by that authority by law or by a lawful order issued by the authority shall be liable to a fine.[^405]
+<sup>1</sup> Any person who publishes information from the files, proceedings or official investigations of a public authority which have been declared secret by that authority by law or by a lawful order issued by the authority shall be liable to a fine.[^407]
 
 <sup>2</sup> Complicity is also a criminal offence.
 
-<sup>3</sup> The act does not carry a penalty unless publication is contrary to an overriding public or private interest.[^406]
+<sup>3</sup> The act does not carry a penalty unless publication is contrary to an overriding public or private interest.[^408]
 
 ### Breach of an activity prohibition order or a contact prohibition and exclusion order
 
-###### Art. 294[^407]
+###### Art. 294[^409]
 
-<sup>1</sup> Any person who carries on an activity that he is prohibited from carrying on by a prohibition order under Article 67 hereof, Article 50 of the Military Criminal Code of 13 June 1927[^408] (MCC) or Article 16*a* JCLA[^409] shall be liable to a custodial sentence not exceeding one year or monetary penalty.
+<sup>1</sup> Any person who carries on an activity that he is prohibited from carrying on by a prohibition order under Article 67 hereof, Article 50 of the Military Criminal Code of 13 June 1927[^410] (MCC) or Article 16*a* JCLA[^411] shall be liable to a custodial sentence not exceeding one year or monetary penalty.
 
 <sup>2</sup> Any person who contacts or approaches one or more specific persons or persons in a specific group or is present in a specific location when he is prohibited from doing so by a contact prohibition and exclusion order under Article 67*b* hereof, Article 50*b* MCC or Article 16*a* JCLA shall be liable to a custodial sentence not exceeding one year or monetary penalty.
 
 ### Failure to comply with probation assistance or instructions
 
-###### Art. 295[^410]
+###### Art. 295[^412]
 
 Any person who fails to comply with probation assistance ordered by the court or the executive authority or with instructions issued by the court or the executive authority shall be liable to a fine.
 
@@ -4145,13 +4145,13 @@ Any person who fails to comply with probation assistance ordered by the court or
 
 ### Insulting a foreign state
 
-###### Art. 296[^411]
+###### Art. 296[^413]
 
 Any person who publicly insults a foreign state in the person of its head of state, the members of its government, its diplomatic representatives, its official delegates to a diplomatic conference taking place in Switzerland, or one of its official representatives to an international organisation or department thereof based or sitting in Switzerland shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 ### Insulting an international organisation
 
-###### Art. 297[^412]
+###### Art. 297[^414]
 
 Any person who publicly insults an international organisation or department thereof based or sitting in Switzerland in the person of one of its official representatives shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -4197,19 +4197,19 @@ shall be liable to a custodial sentence not exceeding three years or to a moneta
 
 ### Prosecution
 
-###### Art. 302[^413]
+###### Art. 302[^415]
 
 <sup>1</sup> Felonies and misdemeanours under this Title are only prosecuted on the authority of the Federal Council.
 
 <sup>2</sup> The Federal Council shall order a prosecution only if a request to do so is received from the government of the foreign state in the case of Article 296 or from a governing officer of the international organisation in the case of Article 297. In times of active service, the Federal Council may also order a prosecution in the absence of a request.
 
-<sup>3</sup> In the case of Articles 296 and 297, the right to prosecute is subject to a limitation period of two years.[^414]
+<sup>3</sup> In the case of Articles 296 and 297, the right to prosecute is subject to a limitation period of two years.[^416]
 
 ## Title Seventeen: Felonies and Misdemeanours against the Administration of Justice
 
 ### False accusation
 
-###### Art. 303[^415]
+###### Art. 303[^417]
 
 <sup>1.</sup> Any person who makes an accusation to the authorities that a person whom he knows to be innocent has committed a felony or a misdemeanour, with the intention of causing a criminal prosecution to be brought against that person,
 
@@ -4229,43 +4229,43 @@ any person who falsely reports to the judicial authorities that he has himself c
 
 shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2.</sup> …[^416]
+<sup>2.</sup> …[^418]
 
 ### Assisting offenders
 
 ###### Art. 305
 
-<sup>1</sup> Any person who assists another to evade prosecution, the execution of a sentence, or the execution of any of the measures provided for in Articles 59–61, 63 and 64[^417] shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
+<sup>1</sup> Any person who assists another to evade prosecution, the execution of a sentence, or the execution of any of the measures provided for in Articles 59–61, 63 and 64[^419] shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>1bis</sup> Any person who assists a person who is being prosecuted or has been convicted outside Switzerland in respect of a felony in accordance with Article 101 to evade prosecution or the execution of a custodial sentence or a measure within the meaning of Articles 59–61, 63 or 64 in that place shall be liable to the same penalties as in paragraph 1.[^418]
+<sup>1bis</sup> Any person who assists a person who is being prosecuted or has been convicted outside Switzerland in respect of a felony in accordance with Article 101 to evade prosecution or the execution of a custodial sentence or a measure within the meaning of Articles 59–61, 63 or 64 in that place shall be liable to the same penalties as in paragraph 1.[^420]
 
-<sup>2</sup> If the person assists a relative or another person to whom he is so closely related that his conduct is excusable, he shall not be liable to any penalty.[^419]
+<sup>2</sup> If the person assists a relative or another person to whom he is so closely related that his conduct is excusable, he shall not be liable to any penalty.[^421]
 
 ### Money laundering
 
-###### Art. 305<sup>bis</sup>[^420]
+###### Art. 305<sup>bis</sup>[^422]
 
-<sup>1.</sup> Any person who carries out an act that is aimed at frustrating the identification of the origin, the tracing or the forfeiture of assets which he knows or must assume originate from a felony or aggravated tax misdemeanour shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^421]
+<sup>1.</sup> Any person who carries out an act that is aimed at frustrating the identification of the origin, the tracing or the forfeiture of assets which he knows or must assume originate from a felony or aggravated tax misdemeanour shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^423]
 
-1<sup>bis</sup>. An aggravated tax misdemeanour is any of the offences set out in Article 186 of the Federal Act of 14 December 1990[^422] on Direct Federal Taxation and Article 59 paragraph 1 clause one of the Federal Act of 14 December 1990[^423] on the Harmonisation of Direct Federal Taxation at Cantonal and Communal Levels, if the tax evaded in any tax period exceeds 300 000 francs.[^424]
+1<sup>bis</sup>. An aggravated tax misdemeanour is any of the offences set out in Article 186 of the Federal Act of 14 December 1990[^424] on Direct Federal Taxation and Article 59 paragraph 1 clause one of the Federal Act of 14 December 1990[^425] on the Harmonisation of Direct Federal Taxation at Cantonal and Communal Levels, if the tax evaded in any tax period exceeds 300 000 francs.[^426]
 
-<sup>2.</sup> In serious cases, the penalty is a custodial sentence not exceeding five years or a monetary penalty.[^425]
+<sup>2.</sup> In serious cases, the penalty is a custodial sentence not exceeding five years or a monetary penalty.[^427]
 
 A serious case is constituted, in particular, where the offender:
 
-- a.[^426] acts as a member of a criminal or terrorist organisation;
+- a.[^428] acts as a member of a criminal or terrorist organisation;
 - b. acts as a member of a group that has been formed for the purpose of the continued conduct of money laundering activities; or
 - c. achieves a large turnover or substantial profit through commercial money laundering.
 
-<sup>3.</sup> The offender is also liable to the foregoing penalties where the main offence was committed abroad, provided such an offence is also liable to prosecution at the place of commission.[^427]
+<sup>3.</sup> The offender is also liable to the foregoing penalties where the main offence was committed abroad, provided such an offence is also liable to prosecution at the place of commission.[^429]
 
-### Insufficient diligence in financial transactions and right to report <sup>[^428]</sup>
+### Insufficient diligence in financial transactions and right to report <sup>[^430]</sup>
 
-###### Art. 305<sup>ter</sup>[^429]
+###### Art. 305<sup>ter</sup>[^431]
 
-<sup>1</sup> Any person who as part of his profession accepts, holds on deposit, or assists in investing or transferring outside assets and fails to ascertain the identity of the beneficial owner of the assets with the care that is required in the circumstances shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.[^430]
+<sup>1</sup> Any person who as part of his profession accepts, holds on deposit, or assists in investing or transferring outside assets and fails to ascertain the identity of the beneficial owner of the assets with the care that is required in the circumstances shall be liable to a custodial sentence not exceeding one year or to a monetary penalty.[^432]
 
-<sup>2</sup> The persons included in paragraph 1 above are entitled to report to the Money Laundering Reporting Office in the Federal Office of Police any observations that indicate that assets originate from a felony or an aggravated tax misdemeanour in terms of Article 305<sup>bis</sup> number 1<sup>bis</sup>.[^431]
+<sup>2</sup> The persons included in paragraph 1 above are entitled to report to the Money Laundering Reporting Office in the Federal Office of Police any observations that indicate that assets originate from a felony or an aggravated tax misdemeanour in terms of Article 305<sup>bis</sup> number 1<sup>bis</sup>.[^433]
 
 ### Perjury by a party to civil proceedings
 
@@ -4273,9 +4273,9 @@ A serious case is constituted, in particular, where the offender:
 
 <sup>1</sup> Any person who is a party to civil proceedings and, following an express caution by the judge that he must tell the truth and notification of the penalties for failure to do so, gives false evidence in relation to the case shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2</sup> …[^432]
+<sup>2</sup> …[^434]
 
-<sup>3</sup> If the false statement relates to matters that are irrelevant to the judicial decision, the penalty is a monetary penalty.[^433]
+<sup>3</sup> If the false statement relates to matters that are irrelevant to the judicial decision, the penalty is a monetary penalty.[^435]
 
 ### Perjury. Perjury by an expert witness. False translation
 
@@ -4283,13 +4283,13 @@ A serious case is constituted, in particular, where the offender:
 
 <sup>1</sup> Any person who appears in judicial proceedings as a witness, expert witness, translator or interpreter and gives false evidence or provides a false report, a false expert opinion or a false translation in relation to the case shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> …[^434]
+<sup>2</sup> …[^436]
 
-<sup>3</sup> If the false statement relates to matters that are irrelevant to the court’s decision, a monetary penalty shall be imposed.[^435]
+<sup>3</sup> If the false statement relates to matters that are irrelevant to the court’s decision, a monetary penalty shall be imposed.[^437]
 
 ### Mitigation of the sentence and exempted acts
 
-###### Art. 308[^436]
+###### Art. 308[^438]
 
 <sup>1</sup> If the offender makes his false accusation (Art. 303), false report of an offence (Art. 304) or a false statement (Art. 306 and 307) of his own accord and before it has caused any legal detriment to others, the court may reduce the sentence (Art. 48*a*) or waive a penalty.
 
@@ -4302,7 +4302,7 @@ The offender shall not be liable to a penalty if he has made a false statement (
 
 ### Administrative cases and proceedings before international courts
 
-###### Art. 309[^437]
+###### Art. 309[^439]
 
 Articles 306–308 also apply to:
 
@@ -4317,7 +4317,7 @@ Articles 306–308 also apply to:
 
 <sup>2.</sup> If the act is committed by a mob, any person who participates in the mob shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-Any participants who commit acts of violence against persons or property shall be liable to a custodial sentence of from three months to three years or to a monetary penalty of not less than 90 daily penalty units.[^438]
+Any participants who commit acts of violence against persons or property shall be liable to a custodial sentence of from three months to three years or to a monetary penalty of not less than 90 daily penalty units.[^440]
 
 ### Prison mutiny
 
@@ -4331,9 +4331,9 @@ to coerce these persons by force or the threat of force to carry out acts or abs
 
 to break out of the institution by using force,
 
-are liable to a custodial sentence of from one month to three years or to a monetary penalty of not less than 30 daily penalty units.[^439]
+are liable to a custodial sentence of from one month to three years or to a monetary penalty of not less than 30 daily penalty units.[^441]
 
-<sup>2.</sup> Any participant who commits acts of violence against persons or property shall be liable to a custodial sentence of from three months to five years or to a monetary penalty of not less than 90 daily penalty units.[^440]
+<sup>2.</sup> Any participant who commits acts of violence against persons or property shall be liable to a custodial sentence of from three months to five years or to a monetary penalty of not less than 90 daily penalty units.[^442]
 
 ## Title Eighteen: Offences against Official or Professional Duty
 
@@ -4345,21 +4345,21 @@ Any member of an authority or a public official who abuses his official powers i
 
 ### Overcharging of taxes
 
-###### Art. 313[^441]
+###### Art. 313[^443]
 
 Any public official who with a view to his own or another's gain levies taxes, fees or other charges which are not due or which exceed the statutory rates shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 ### Misconduct in public office
 
-###### Art. 314 [^442]
+###### Art. 314 [^444]
 
 Any member of an authority or public official who, in the course of a legal transaction and with a view to obtaining an unlawful advantage for himself or another, damages the public interests that he has a duty to safeguard shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.<br>
 
-###### Art. 315–316[^443]
+###### Art. 315–316[^445]
 
 ### Forgery of a document by a public official
 
-###### Art. 317[^444]
+###### Art. 317[^446]
 
 <sup>1.</sup> Any public official or person acting in an official capacity who wilfully forges or falsifies a document or uses the genuine signature or handwriting of another to produce a false document,
 
@@ -4367,17 +4367,17 @@ any public official or person acting in an official capacity who wilfully falsel
 
 shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2.</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^445]
+<sup>2.</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^447]
 
 ### Exempted acts
 
-###### Art. 317<sup>bis</sup>[^446]
+###### Art. 317<sup>bis</sup>[^448]
 
-<sup>1</sup> Any person who, as part of a covert investigation, produces, amends or uses documents with the approval of a court in order to construct or maintain his cover story or produces, amends or uses documents with the authorisation of the Federal Intelligence Service (FIS) under Article 17 IntelSA[^447] or the authorisation of the Head of the Federal Department of Defence, Civil Protection and Sport (DDPS) in accordance with Article 18 IntelSA in order to create or maintain his cover story or assumed identity does not commit an offence under Articles 251, 252, 255 and 317.[^448]
+<sup>1</sup> Any person who, as part of a covert investigation, produces, amends or uses documents with the approval of a court in order to construct or maintain his cover story or produces, amends or uses documents with the authorisation of the Federal Intelligence Service (FIS) under Article 17 IntelSA[^449] or the authorisation of the Head of the Federal Department of Defence, Civil Protection and Sport (DDPS) in accordance with Article 18 IntelSA in order to create or maintain his cover story or assumed identity does not commit an offence under Articles 251, 252, 255 and 317.[^450]
 
-<sup>2</sup> Any person who, with authorisation for a covert investigation or as instructed by the competent authority under Article 17 or 18 IntelSA, produces or amends official documents for the purposes of cover stories or assumed identities does not commit an offence under Articles 251, 252, 255 and 317.[^449]
+<sup>2</sup> Any person who, with authorisation for a covert investigation or as instructed by the competent authority under Article 17 or 18 IntelSA, produces or amends official documents for the purposes of cover stories or assumed identities does not commit an offence under Articles 251, 252, 255 and 317.[^451]
 
-<sup>3</sup> Any person who produces, amends or uses official documents under the Federal Act of 23 December 2011[^450] on Extra-Procedural Witness Protection does not commit an offence under Articles 251, 252, 255 and 317.[^451]
+<sup>3</sup> Any person who produces, amends or uses official documents under the Federal Act of 23 December 2011[^452] on Extra-Procedural Witness Protection does not commit an offence under Articles 251, 252, 255 and 317.[^453]
 
 ### Issuing a false medical certificate
 
@@ -4385,9 +4385,9 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 <sup>1.</sup> Any doctor, dentist, veterinary surgeon or midwife who wilfully issues a certificate, the content of which is untrue, for the purpose of being produced to the authorities or to obtain an unlawful advantage, or which may prejudice the substantial and lawful interests of third parties shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-If the offender has requested, accepted or secured the promise of recompense, a custodial sentence not exceeding five years or to monetary penalty shall be imposed.[^452]
+If the offender has requested, accepted or secured the promise of recompense, a custodial sentence not exceeding five years or to monetary penalty shall be imposed.[^454]
 
-<sup>2.</sup> …[^453]
+<sup>2.</sup> …[^455]
 
 ### Assistance by a public official in the escape of prisoners
 
@@ -4397,7 +4397,7 @@ Any public official who assists or allows a person under arrest, a convicted pri
 
 ### Breach of official secrecy
 
-###### Art. 320[^454]
+###### Art. 320[^456]
 
 <sup>1.</sup> Any person who discloses secret information that has been confided to him in his capacity as a member of an authority or as a public official or which has come to his knowledge in the execution of his official duties or as an auxiliary to a public official or an authority shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -4409,7 +4409,7 @@ A breach of official secrecy remains an offence following termination of employm
 
 ###### Art. 321
 
-<sup>1.</sup> Any person who in his capacity as a member of the clergy, lawyer, defence lawyer, notary, patent attorney, auditor subject to a duty of confidentiality under the Code of Obligations (CO)[^455], doctor, dentist, chiropractor, pharmacist, midwife, psychologist, nurse, physiotherapist, occupational therapist, dietician, optometrist, osteopath or as an assistant to any of the foregoing persons discloses confidential information that has been confided to him in his professional capacity or which has come to his knowledge in the practice of his profession shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.[^456]
+<sup>1.</sup> Any person who in his capacity as a member of the clergy, lawyer, defence lawyer, notary, patent attorney, auditor subject to a duty of confidentiality under the Code of Obligations (CO)[^457], doctor, dentist, chiropractor, pharmacist, midwife, psychologist, nurse, physiotherapist, occupational therapist, dietician, optometrist, osteopath or as an assistant to any of the foregoing persons discloses confidential information that has been confided to him in his professional capacity or which has come to his knowledge in the practice of his profession shall be liable on complaint to a custodial sentence not exceeding three years or to a monetary penalty.[^458]
 
 A student who discloses confidential information that has come to his knowledge in the course of his studies is also liable to the foregoing penalties.
 
@@ -4417,19 +4417,19 @@ A breach of professional confidentiality remains an offence following the termin
 
 <sup>2.</sup> The person disclosing the information is not liable to any penalty if he does so with the consent of the person to whom the information pertains or on the basis of written authorisation issued in response to his application by a superior authority or supervisory authority.
 
-<sup>3.</sup> The federal and cantonal provisions on the duties to report and cooperate, the duty to testify and on the obligation to provide information to an authority are reserved.[^457]
+<sup>3.</sup> The federal and cantonal provisions on the duties to report and cooperate, the duty to testify and on the obligation to provide information to an authority are reserved.[^459]
 
 ### Breach of professional confidentiality in research involving human beings
 
-###### Art. 321<sup>bis</sup>[^458]
+###### Art. 321<sup>bis</sup>[^460]
 
-<sup>1</sup> Any person who discloses without authorisation a professional secret that has come to his knowledge in the course of his research activities involving human beings in accordance with the Human Research Act of 30 September 2011[^459] shall be liable to a penalty in accordance with Article 321.
+<sup>1</sup> Any person who discloses without authorisation a professional secret that has come to his knowledge in the course of his research activities involving human beings in accordance with the Human Research Act of 30 September 2011[^461] shall be liable to a penalty in accordance with Article 321.
 
 <sup>2</sup> Professional secrets may be disclosed for the purpose of research into human diseases and concerning the structure and function of the human body if the requirements of Article 34 of the Human Research Act of 30 September 2011 are met and authorisation for disclosure has been obtained from the responsible ethics committee.
 
 ### Breach of postal or telecommunications secrecy
 
-###### Art. 321<sup>ter</sup>[^460]
+###### Art. 321<sup>ter</sup>[^462]
 
 <sup>1</sup> Any person who in his capacity as a public official, employee or auxiliary of an organisation providing postal or telecommunications services reveals to a third party details of customers' post, payments or telecommunications, opens sealed mail or tries to find out its content, or allows a third party the opportunity to carry out such an act shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -4437,23 +4437,23 @@ A breach of professional confidentiality remains an offence following the termin
 
 <sup>3</sup> A breach of postal or telecommunications secrecy remains an offence even after termination of employment as a public official, employee or auxiliary of an organisation providing postal or telecommunication services.
 
-<sup>4</sup> A breach of postal or telecommunications secrecy does not carry a penalty if it is carried out in order to determine the identity of the entitled person.[^461]
+<sup>4</sup> A breach of postal or telecommunications secrecy does not carry a penalty if it is carried out in order to determine the identity of the entitled person.[^463]
 
 <sup>5</sup> Article 179<sup>octies</sup> is reserved, together with the federal and cantonal provisions on the obligations to give evidence or provide information to a public authority.
 
 ### Breach of the media duty to provide information
 
-###### Art. 322[^462]
+###### Art. 322[^464]
 
-<sup>1</sup> Media organisations are obliged, at the request of any person, to reveal immediately and in writing their place of business and the identity of those responsible for their publications (Art. 28 para. 2 and 3).[^463]
+<sup>1</sup> Media organisations are obliged, at the request of any person, to reveal immediately and in writing their place of business and the identity of those responsible for their publications (Art. 28 para. 2 and 3).[^465]
 
 <sup>2</sup> Newspapers, magazines or periodicals must indicate in an imprint the place of business of their media organisation, significant holdings in other organisations and the editor responsible. If the editor is responsible only for part of the newspaper, magazine or periodical, it must be indicated that he is the editor responsible for that part. Details of the editors responsible must be given for each part of the newspaper, magazine or periodical.
 
-<sup>3</sup> In the event of any violation of the provisions of this Article, the manager of the media organisation shall be liable to a fine. If the person indicated as editor (Art. 28 para. 2 and 3) does not in fact hold such a position, this also constitutes an offence.[^464]
+<sup>3</sup> In the event of any violation of the provisions of this Article, the manager of the media organisation shall be liable to a fine. If the person indicated as editor (Art. 28 para. 2 and 3) does not in fact hold such a position, this also constitutes an offence.[^466]
 
 ### Failure to prevent an illegal publication
 
-###### Art. 322<sup>bis</sup> [^465]
+###### Art. 322<sup>bis</sup> [^467]
 
 <sup>1</sup> Any person who, as the person responsible in terms of Article 28 paragraphs 2 and 3, wilfully fails to prevent the publication of material, the publication of which constitutes an offence shall be liable to a custodial sentence not exceeding three years or to a monetary penalty. If the offence is committed through negligence, the penalty is a fine.
 
@@ -4461,7 +4461,7 @@ A breach of professional confidentiality remains an offence following the termin
 
 <sup>3</sup> If the offence committed by the author is only prosecuted on complaint, the offence under paragraph 1 shall only be prosecuted if a complaint has been made against the author.
 
-## Title Nineteen:[^466] Bribery
+## Title Nineteen:[^468] Bribery
 
 ### 1. Bribery of Swiss public officials
 
@@ -4483,13 +4483,13 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 #### Granting an advantage
 
-###### Art. 322<sup>quinquies</sup>[^467]
+###### Art. 322<sup>quinquies</sup>[^469]
 
 Any person who offers, promises or gives a member of a judicial or other authority, a public official, an officially-appointed expert, translator or interpreter, an arbitrator or a member of the armed forces an undue advantage for that person or for a third party in order that the person carries out his official duties shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 #### Acceptance of an advantage
 
-###### Art. 322<sup>sexies</sup>[^468]
+###### Art. 322<sup>sexies</sup>[^470]
 
 Any person who as a member of a judicial or other authority, as a public official, officially-appointed expert, translator or interpreter, or as an arbitrator, demands, secures the promise of, or accepts an undue advantage for himself or for a third party in order that he carries out his official duties shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -4499,7 +4499,7 @@ Any person who as a member of a judicial or other authority, as a public officia
 
 Any person who offers, promises or gives a member of a judicial or other authority, a public official, an officially-appointed expert, translator or interpreter, an arbitrator, or a member of the armed forces who is acting for a foreign state or international organisation an undue advantage, or gives such an advantage to a third party, in order that the person carries out or fails to carry out an act in connection with his official activities which is contrary to his duties or dependent on his discretion,
 
-any person who as a member of a judicial or other authority, a public official, an officially-appointed expert, translator or interpreter, an arbitrator, or a member of the armed forces of a foreign state or of an international organisation demands, secures the promise of, or accepts an undue advantage for himself or for a third party in order that he carries out or fails to carry out an act in connection with his official activity which is contrary to his duty or dependent on his discretion[^469]
+any person who as a member of a judicial or other authority, a public official, an officially-appointed expert, translator or interpreter, an arbitrator, or a member of the armed forces of a foreign state or of an international organisation demands, secures the promise of, or accepts an undue advantage for himself or for a third party in order that he carries out or fails to carry out an act in connection with his official activity which is contrary to his duty or dependent on his discretion[^471]
 
 shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
@@ -4507,7 +4507,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 #### Bribery
 
-###### Art. 322<sup>octies</sup>[^470]
+###### Art. 322<sup>octies</sup>[^472]
 
 <sup>1.</sup> Any person who offers, promises or gives an employee, partner, agent or any other auxiliary of a third party in the private sector an undue advantage for that person or a third party in order that the person carries out or fails to carry out an act in connection with his official activities which is contrary to his duties or dependent on his discretion shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -4515,7 +4515,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 #### Accepting bribes
 
-###### Art. 322<sup>novies</sup> [^471]
+###### Art. 322<sup>novies</sup> [^473]
 
 <sup>1</sup> Any person who as an employee, partner, agent or any other auxiliary of a third party in the private sector demands, secures the promise of, or accepts an undue advantage for himself or for a third party in order that the person carries out or fails to carry out an act in connection with his official activities which is contrary to his duties or dependent on his discretion shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -4523,7 +4523,7 @@ shall be liable to a custodial sentence not exceeding five years or to a monetar
 
 ### 4. General provisions
 
-###### Art. 322<sup>decies</sup> [^472]
+###### Art. 322<sup>decies</sup> [^474]
 
 <sup>1</sup>
 
@@ -4534,19 +4534,19 @@ The following are not undue advantages:
 
 <sup>2</sup> Private individuals who fulfil official duties are subject to the same provisions as public officials.
 
-## Title Twenty:[^473] Contraventions of Federal Law
+## Title Twenty:[^475] Contraventions of Federal Law
 
 ### Failure of a debtor to comply with the regulations governing Debt Enforcement and Bankruptcy proceedings
 
-###### Art. 323[^474]
+###### Art. 323[^476]
 
 The following persons are liable to a fine:
 
-<sup>1.</sup> a debtor who is not present or has not appointed a representative to be present at the seizure of or the recording of an inventory of his assets of which he has been given lawful notice (Art. 91 para. 1 no 1, 163 para. 2 and 341 para. 1 DEBA[^475]);[^476]
+<sup>1.</sup> a debtor who is not present or has not appointed a representative to be present at the seizure of or the recording of an inventory of his assets of which he has been given lawful notice (Art. 91 para. 1 no 1, 163 para. 2 and 341 para. 1 DEBA[^477]);[^478]
 
 <sup>2.</sup> a debtor who fails to disclose his assets including those not in his possession, or his claims and rights against third parties to the extent required to obtain satisfaction by seizure or to implement an attachment (Art. 91 para. 1 para. 2 and 275 DEBA);
 
-<sup>3.</sup> a debtor who fails to fully disclose his assets including those not in his possession, or his claims and rights against third parties on the recording of an inventory of assets (Art. 163 para. 2, 341 para. 1 DEBA);[^477]
+<sup>3.</sup> a debtor who fails to fully disclose his assets including those not in his possession, or his claims and rights against third parties on the recording of an inventory of assets (Art. 163 para. 2, 341 para. 1 DEBA);[^479]
 
 <sup>4.</sup> a debtor who fails to disclose or make available all his assets to the Bankruptcy Office (Art. 222 para. 1 DEBA);
 
@@ -4554,11 +4554,11 @@ The following persons are liable to a fine:
 
 ### Failure of third parties to comply with the regulations governing debt collection, bankruptcy and composition proceedings
 
-###### Art. 324[^478]
+###### Art. 324[^480]
 
 The following persons are liable to a fine:
 
-<sup>1.</sup> any adult person who shared a household with a debtor who is deceased or has absconded and who fails to disclose full details of that debtor's assets and to make themselves available to the Bankruptcy Office (Art. 222 para. 2 DEBA[^479]);
+<sup>1.</sup> any adult person who shared a household with a debtor who is deceased or has absconded and who fails to disclose full details of that debtor's assets and to make themselves available to the Bankruptcy Office (Art. 222 para. 2 DEBA[^481]);
 
 <sup>2.</sup> any debtor of a bankrupt who fails to report to the Bankruptcy Office within the time limit (Art. 232 para. 2 para. 3 DEBA);
 
@@ -4566,7 +4566,7 @@ The following persons are liable to a fine:
 
 <sup>4.</sup> any person who possesses items belonging to a debtor as a pledgee and fails to deliver such items to the liquidators after expiry of the time limit for realisation (Art. 324 para. 2 DEBA);
 
-<sup>5.</sup> any third party who fails to comply with his duty to provide information and to deliver assets in accordance with Articles 57*a*paragraph 1, 91 paragraph 4, 163 paragraph 2, 222 paragraph 4 and 341 paragraph 1 of the DEBA.[^480]
+<sup>5.</sup> any third party who fails to comply with his duty to provide information and to deliver assets in accordance with Articles 57*a*paragraph 1, 91 paragraph 4, 163 paragraph 2, 222 paragraph 4 and 341 paragraph 1 of the DEBA.[^482]
 
 ### Failure to comply with accounting regulations
 
@@ -4580,57 +4580,57 @@ shall be liable to a fine.
 
 ### Infringement of the regulations on reporting payments to state bodies
 
-###### Art. 325<sup>bis</sup>[^481]
+###### Art. 325<sup>bis</sup>[^483]
 
 A person shall be liable to a fine if he or she wilfully commits any of the following acts:
 
-- a. provides false information in the report on payments made to state bodies in accordance with Article 964*d* CO[^482] or wholly or partly fails to make the required report;
+- a. provides false information in the report on payments made to state bodies in accordance with Article 964*d* CO[^484] or wholly or partly fails to make the required report;
 - b. fails to comply with the obligation to keep and retain reports on payments to state bodies in accordance with Article 964*h* CO.
 
 ### Infringement of other reporting obligations
 
-###### Art. 325<sup>ter</sup> [^483]
+###### Art. 325<sup>ter</sup> [^485]
 
 <sup>1</sup>
 
 A person shall be liable to a fine not exceeding 100 000 francs if he or she wilfully commits any of the following acts:
 
-- a. provides false information in the reports in accordance with Articles 964*a*, 964*b* and 964*l* CO[^484] or fails to make the required reports;
+- a. provides false information in the reports in accordance with Articles 964*a*, 964*b* and 964*l* CO[^486] or fails to make the required reports;
 - b. fails to comply with the statutory obligation to retain and document the reports in accordance with Articles 964*c* and 964*l* CO.
 
 <sup>2</sup> A person who acts through negligence shall be liable to a fine not exceeding 50 000 francs.
 
 ### Failure to comply with the regulations governing the protection of tenants of domestic and commercial properties
 
-###### Art. 325<sup>quater</sup>[^485]
+###### Art. 325<sup>quater</sup>[^487]
 
 Any person who prevents or attempts to prevent a tenant by the threat of detrimental consequences, and in particular the termination of the lease, from contesting the level of rent or other claims of the landlord,
 
-any person who serves notice of termination on the tenant because the tenant asserts or wishes to assert his rights under the CO[^486], or
+any person who serves notice of termination on the tenant because the tenant asserts or wishes to assert his rights under the CO[^488], or
 
 any person who unlawfully demands or attempts to demand payment of rent or other claims after the failure of an attempt to reach agreement thereon or following a court judgment thereon,
 
 shall be liable on complaint by the tenant to a fine.
 
-### Application to legal entities, trading companies and sole proprietorships<sup>[^487]</sup>
+### Application to legal entities, trading companies and sole proprietorships<sup>[^489]</sup>
 
 #### 1. ...
 
-###### Art. 326[^488]
+###### Art. 326[^490]
 
-#### 2. In cases falling under Article 325<sup>quater</sup>[^489]
+#### 2. In cases falling under Article 325<sup>quater</sup>[^491]
 
-###### Art. 326<sup>bis</sup>[^490]
+###### Art. 326<sup>bis</sup>[^492]
 
-<sup>1</sup> Where the acts constituting offences under Article 325<sup>quater</sup> are committed while attending to the affairs of a legal entity, general or limited partnership or sole proprietorship[^491] or otherwise in the provision of commercial or business services to another, the criminal provisions apply to those natural persons who have committed the acts.[^492]
+<sup>1</sup> Where the acts constituting offences under Article 325<sup>quater</sup> are committed while attending to the affairs of a legal entity, general or limited partnership or sole proprietorship[^493] or otherwise in the provision of commercial or business services to another, the criminal provisions apply to those natural persons who have committed the acts.[^494]
 
 <sup>2</sup> An employer or principal who is aware of the offence or becomes aware of the offence subsequently and who, although he is in a position to do so, fails to prevent the offence or to remedy its consequences shall be liable to the same penalties as the offender.
 
-<sup>3</sup> If the employer or principal is a legal entity, general or limited partnership, sole proprietorship[^493] or corporate body without legal personality, paragraph 2 applies to the culpable management bodies, members of the management bodies, executive partners, de facto managers or liquidators.
+<sup>3</sup> If the employer or principal is a legal entity, general or limited partnership, sole proprietorship[^495] or corporate body without legal personality, paragraph 2 applies to the culpable management bodies, members of the management bodies, executive partners, de facto managers or liquidators.
 
 ### Contravention of the law on business and other names
 
-###### Art. 326<sup>ter</sup>[^494]
+###### Art. 326<sup>ter</sup>[^496]
 
 Any person who uses a name for a legal entity or branch entered in the Commercial Register that does not correspond to the name entered in the Commercial Register and which may be misleading,
 
@@ -4638,38 +4638,38 @@ any person who uses a misleading name for a legal entity or branch not entered i
 
 any person who gives the impression that a foreign legal entity not entered in the Commercial Register has its registered office or a branch in Switzerland,
 
-shall be liable to a fine[^495].
+shall be liable to a fine[^497].
 
 ### Provision of false information by an employee benefits institution
 
-###### Art. 326<sup>quater</sup>[^496]
+###### Art. 326<sup>quater</sup>[^498]
 
 Any person who as a management officer of an employee benefits institution is under a statutory obligation to provide information to beneficiaries and supervisory bodies but fails to provide any information or provides false information shall be liable to a fine.
 
 ### Violation of obligations to give notice of the beneficial owner of shares or capital contributions
 
-###### Art. 327[^497]
+###### Art. 327[^499]
 
-Any person who wilfully fails to comply with obligations under Article 697*j* paragraphs 1–4 or Article 790*a* paragraphs 1–4 of the CO[^498] to give notice of beneficial owner of shares or capital contributions shall be liable to a fine.
+Any person who wilfully fails to comply with obligations under Article 697*j* paragraphs 1–4 or Article 790*a* paragraphs 1–4 of the CO[^500] to give notice of beneficial owner of shares or capital contributions shall be liable to a fine.
 
 ### Violation of company law obligations on keeping registers
 
-###### Art. 327a[^499]
+###### Art. 327a[^501]
 
 A person shall be liable to a fine if he or she wilfully fails to keep any of the following registers in accordance with the regulations or if he or she infringes associated company law obligations:
 
-- a. in the case of a company limited by shares: the share register in accordance with Article 686 paragraphs 1–3 and 5 CO[^500] or the register of the beneficial owners of the shares in accordance with Article 697*l* CO;
+- a. in the case of a company limited by shares: the share register in accordance with Article 686 paragraphs 1–3 and 5 CO[^502] or the register of the beneficial owners of the shares in accordance with Article 697*l* CO;
 - b. in the case of a limited liability company: the register of contributions in accordance with Article 790 paragraphs 1–3 and 5 CO or the register of the beneficial owners of the capital contributions in accordance with Article 790*a* paragraph 5 CO in conjunction with Article 697*l* CO;
 - c. in the case of a cooperative: the register of cooperative members in accordance with Article 837 paragraphs 1 and 2 CO;
-- d. in the case of an investment company with variable capital (Art. 36 of the Collective Investment Schemes Act of 23 June 2006[^501]); the share register recording the company shareholders or the register of the beneficial owners of the shares held by the company shareholders in accordance with Article 46 paragraph 3 of the Collective Investment Schemes Act of 23 June 2006.
+- d. in the case of an investment company with variable capital (Art. 36 of the Collective Investment Schemes Act of 23 June 2006[^503]); the share register recording the company shareholders or the register of the beneficial owners of the shares held by the company shareholders in accordance with Article 46 paragraph 3 of the Collective Investment Schemes Act of 23 June 2006.
 
 ### Failure to comply with the statutory obligations of associations
 
-###### Art. 327b[^502]
+###### Art. 327b[^504]
 
-Any person who wilfully fails to comply with the any of obligations for associations specified in Articles 61*a* and 69 paragraph 2 of the Civil Code[^503] shall be liable to a fine.
+Any person who wilfully fails to comply with the any of obligations for associations specified in Articles 61*a* and 69 paragraph 2 of the Civil Code[^505] shall be liable to a fine.
 
-###### Art. 328[^504]
+###### Art. 328[^506]
 
 ### Breach of military secrecy
 
@@ -4685,17 +4685,17 @@ shall be liable to a fine.
 
 <sup>2.</sup> Attempts and complicity are also offences.
 
-###### Art. 330[^505]
+###### Art. 330[^507]
 
 ### Unauthorised wearing of the military uniform
 
 ###### Art. 331
 
-Any person who wears the uniform of the Swiss armed forces without authority shall be liable to a fine.[^506]
+Any person who wears the uniform of the Swiss armed forces without authority shall be liable to a fine.[^508]
 
-###### Art. 332[^507]
+###### Art. 332[^509]
 
-# Book Three:[^508] Introduction and Application of the Code
+# Book Three:[^510] Introduction and Application of the Code
 
 ## Title One: Relationship between this Code and other Federal and Cantonal Acts
 
@@ -4713,15 +4713,15 @@ In the other federal acts, the terms below are replaced as follows:
 - b. imprisonment by a custodial sentence not exceeding three years or by a monetary penalty;
 - c. imprisonment for less than six months by a monetary penalty, whereby a one-month custodial sentence corresponds to a monetary penalty of 30 daily penalty units up to a maximum of 3000 francs.
 
-<sup>3</sup> An offence that carries a maximum penalty of detention or a fine or of a fine only is a contravention. Articles 106 and 107 apply. Article 8 of the Federal Act of 22 March 1974[^509] on Administrative Criminal Law is reserved. An offence is also a contravention if, in terms of another Federal Act that came into force before 1942, it carries a term of imprisonment not exceeding three months.
+<sup>3</sup> An offence that carries a maximum penalty of detention or a fine or of a fine only is a contravention. Articles 106 and 107 apply. Article 8 of the Federal Act of 22 March 1974[^511] on Administrative Criminal Law is reserved. An offence is also a contravention if, in terms of another Federal Act that came into force before 1942, it carries a term of imprisonment not exceeding three months.
 
 <sup>4</sup> Sentences of lengths differing from those mentioned in paragraph 2 and Article 41 as well as fines of amounts differing from those mentioned in Article 106 are reserved.
 
 <sup>5</sup> If another federal act provides for a fine to be imposed for a felony or misdemeanour, Article 34 applies. Rules on determining a penalty that differ from Article 34 do not apply. Article 8 of the Federal Act of 22 March 1974 on Administrative Criminal Law remains reserved. If the fine is limited to a sum under 1 080 000 francs, this limit no longer applies. If the fine is limited to a sum exceeding 1 080 000 francs, this limit continues to apply. In this case, the maximum number of daily penalty units equals the current maximum fine divided by 3000.
 
-<sup>6</sup> …[^510]
+<sup>6</sup> …[^512]
 
-<sup>6bis</sup> If an offence carries a custodial sentence or a monetary penalty with a minimum number of daily penalty units, the lower limit also applies to the minimum number of days in custody.[^511]
+<sup>6bis</sup> If an offence carries a custodial sentence or a monetary penalty with a minimum number of daily penalty units, the lower limit also applies to the minimum number of days in custody.[^513]
 
 <sup>7</sup> The contraventions provided for in other federal acts are offences, even if they have been committed through negligence, unless only intentional commission is an offence in terms of the provision concerned.
 
@@ -4741,30 +4741,30 @@ If reference is made in federal legislation to provisions being amended or repea
 
 ## Title Two: ...
 
-###### Art. 336–338[^512]
+###### Art. 336–338[^514]
 
 ## Title Three: ...
 
-###### Art. 339–348[^513]
+###### Art. 339–348[^515]
 
-## Title Four: Administrative Assistance on Police Matters[^514]
+## Title Four: Administrative Assistance on Police Matters[^516]
 
-###### Art. 349[^515]
+###### Art. 349[^517]
 
 ### 1. Protection of personal data.
 
 #### a. Legal basis
 
-###### Art. 349a[^516]
+###### Art. 349a[^518]
 
-The competent federal authorities may only disclose personal data if there is a legal basis for doing so under Article 36 paragraph 1 of the Data Protection Act of 25 September 2020[^517] (FADP) or if:[^518]
+The competent federal authorities may only disclose personal data if there is a legal basis for doing so under Article 36 paragraph 1 of the Data Protection Act of 25 September 2020[^519] (FADP) or if:[^520]
 
 - a. disclosure of personal data is required to protect the life or physical integrity of the person concerned or of a third party;
 - b. the person concerned has made their personal data general accessible and has not expressly prohibited the disclosure of the data.
 
 #### b. Equal treatment
 
-###### Art. 349b[^519]
+###### Art. 349b[^521]
 
 <sup>1</sup> For the disclosure of personal data to the competent authorities of states linked to Switzerland by one of the Schengen association agreements (Schengen States), no stricter data protection rules may apply than for the disclosure of personal data to Swiss criminal authorities.
 
@@ -4772,7 +4772,7 @@ The competent federal authorities may only disclose personal data if there is a 
 
 #### c. Disclosure of personal data to a third country or an international body
 
-###### Art. 349c[^520]
+###### Art. 349c[^522]
 
 <sup>1</sup> Personal data may not be disclosed to the competent authority of a state which is not linked to Switzerland by one of the Schengen association agreements (third country), or to an international body if this would seriously endanger the privacy of the data subjects, in particular due to a lack of adequate protection.
 
@@ -4784,7 +4784,7 @@ Adequate protection shall be ensured by:
 - b. an international treaty;
 - c. specific guarantees.
 
-<sup>3</sup> If the disclosing authority is a federal authority, it shall inform the Federal Data Protection and Information Commissioner (FDPIC) of the categories of disclosures of personal data made on the basis of specific guarantees pursuant to paragraph 2 letter c. Every disclosure is documented.[^521]
+<sup>3</sup> If the disclosing authority is a federal authority, it shall inform the Federal Data Protection and Information Commissioner (FDPIC) of the categories of disclosures of personal data made on the basis of specific guarantees pursuant to paragraph 2 letter c. Every disclosure is documented.[^523]
 
 <sup>4</sup>
 
@@ -4795,11 +4795,11 @@ By way of derogation from paragraph 1, personal data may be disclosed to the com
 - c. to prevent, detect or prosecute a criminal offence, provided that disclosure does not conflict with the overriding legitimate interests of the data subject;
 - d. to exercise or enforce legal claims against an authority responsible for the prevention, detection or prosecution of a criminal offence, provided that disclosure does not conflict with the overriding legitimate interests of the data subject.
 
-<sup>5</sup> If the disclosing authority is a federal authority, it shall inform the FDPIC[^522] of the disclosures pursuant to paragraph 4.
+<sup>5</sup> If the disclosing authority is a federal authority, it shall inform the FDPIC[^524] of the disclosures pursuant to paragraph 4.
 
 #### d. Disclosure of personal data by a Schengen State to a third country or an international body
 
-###### Art. 349d[^523]
+###### Art. 349d[^525]
 
 <sup>1</sup>
 
@@ -4820,7 +4820,7 @@ By way of derogation from paragraph 1 letter b, personal data may be disclosed i
 
 #### e. Disclosure of personal data to a recipient established in a third country
 
-###### Art. 349e[^524]
+###### Art. 349e[^526]
 
 <sup>1</sup>
 
@@ -4839,7 +4839,7 @@ Where it is not possible, in particular in cases of emergency, to disclose perso
 
 #### f. Accuracy of personal data
 
-###### Art. 349f[^525]
+###### Art. 349f[^527]
 
 <sup>1</sup> The competent authority shall correct incorrect personal data without delay.
 
@@ -4858,19 +4858,19 @@ It shall also provide the recipient with any further information that can be use
 
 #### g. Verification of the legality of the data processing
 
-###### Art. 349g[^526]
+###### Art. 349g[^528]
 
 <sup>1</sup>
 
 The data subject may request the FDPIC to check whether any data relating to the data subject is being processed lawfully if:
 
-- a. the data subject’s right to information about the exchange of data about them is restricted or deferred (Art. 19 and 20 FADP[^527]);
+- a. the data subject’s right to information about the exchange of data about them is restricted or deferred (Art. 19 and 20 FADP[^529]);
 - b. his or her right to information is denied, restricted or deferred (Art. 25 and 26 FADP); or
-- c. his or her right to request the rectification, destruction or deletion of data relating to him or her is partially or completely denied (Art. 41 para. 2 let. a FADP).[^528]
+- c. his or her right to request the rectification, destruction or deletion of data relating to him or her is partially or completely denied (Art. 41 para. 2 let. a FADP).[^530]
 
 <sup>2</sup> Only a federal authority under the supervision of the FDPIC may be examined.
 
-<sup>3</sup> The Commissioner shall complete the verification; he shall notify the data subject that either no data relating to him or her has been unlawfully processed, or that he has opened an investigation pursuant to Article 49 FADP in the case of errors in the processing of personal data.[^529]
+<sup>3</sup> The Commissioner shall complete the verification; he shall notify the data subject that either no data relating to him or her has been unlawfully processed, or that he has opened an investigation pursuant to Article 49 FADP in the case of errors in the processing of personal data.[^531]
 
 <sup>4</sup> If the FDPIC finds errors in the processing of the data, he shall order the competent federal authority to correct them.
 
@@ -4878,19 +4878,19 @@ The data subject may request the FDPIC to check whether any data relating to the
 
 #### h. Investigation
 
-###### Art. 349h[^530]
+###### Art. 349h[^532]
 
-<sup>1</sup> If a data subject credibly demonstrates that an exchange of personal data concerning him or her could violate the provisions on the protection of personal data, he or she may request the FDPIC to open an investigation pursuant to Article 49 FADP[^531].[^532]
+<sup>1</sup> If a data subject credibly demonstrates that an exchange of personal data concerning him or her could violate the provisions on the protection of personal data, he or she may request the FDPIC to open an investigation pursuant to Article 49 FADP[^533].[^534]
 
 <sup>2</sup> An investigation may only be opened against a federal authority that is under the supervision of the FDPIC.
 
 <sup>3</sup> The parties are the data subject and the federal authority against which the investigation has been opened.
 
-<sup>4</sup> Articles 50 and 51 FADP also apply.[^533]
+<sup>4</sup> Articles 50 and 51 FADP also apply.[^535]
 
 ### 2. Cooperation with INTERPOL
 
-#### a. Jurisdiction[^534]
+#### a. Jurisdiction[^536]
 
 ###### Art. 350
 
@@ -4898,7 +4898,7 @@ The data subject may request the FDPIC to check whether any data relating to the
 
 <sup>2</sup> It is responsible for coordinating the exchange of information between the federal and cantonal prosecution services on the one hand and the National Central Bureaus of other states and the General Secretariat of INTERPOL on the other.<br>
 
-#### b. Tasks[^535]
+#### b. Tasks[^537]
 
 ###### Art. 351
 
@@ -4910,17 +4910,17 @@ The data subject may request the FDPIC to check whether any data relating to the
 
 <sup>4</sup> In the interest of preventing and investigating offences, the Federal Office of Police may receive and provide information from and to private individuals if this is in the interests of the persons concerned and their consent has been given or may be assumed in the circumstances.
 
-#### c. Data protection[^536]
+#### c. Data protection[^538]
 
 ###### Art. 352
 
-<sup>1</sup> The exchange of police information is governed by the principles of the Mutual Assistance Act of 20 March 1981[^537] as well as the Constitution and General Regulations of INTERPOL declared to be applicable by the Federal Council.
+<sup>1</sup> The exchange of police information is governed by the principles of the Mutual Assistance Act of 20 March 1981[^539] as well as the Constitution and General Regulations of INTERPOL declared to be applicable by the Federal Council.
 
-<sup>2</sup> The FADP[^538] applies to the exchange of information in connection with searches for missing persons and the identification of unknown persons and for administrative purposes.[^539]
+<sup>2</sup> The FADP[^540] applies to the exchange of information in connection with searches for missing persons and the identification of unknown persons and for administrative purposes.[^541]
 
 <sup>3</sup> The Federal Office may provide information directly to the Central Bureaus of other states provided the recipient state is subject to the INTERPOL data protection regulations.
 
-#### d. Financial aid and other payments[^540]
+#### d. Financial aid and other payments[^542]
 
 ###### Art. 353
 
@@ -4928,7 +4928,7 @@ The Confederation may provide financial aid and make payments to INTERPOL.
 
 ### 3. Cooperation in connection with the identification of persons
 
-###### Art. 354[^541]
+###### Art. 354[^543]
 
 <sup>1</sup> The responsible department shall register and store biometric criminal records data recorded and transmitted to the department by cantonal, federal and foreign authorities in connection with criminal proceedings or in fulfilment of other statutory duties. This data may be used for comparison purposes to identify a wanted or unknown person.
 
@@ -4939,94 +4939,94 @@ The following authorities may use and process data in terms of paragraph 1:
 - a. the Federal Office of Police;
 - b. the State Secretariat for Migration (SEM);
 - c. the Federal Office of Justice;
-- d. the Federal Office for Customs and Border Security[^542];
+- d. the Federal Office for Customs and Border Security[^544];
 - e. the Swiss representations abroad responsible for issuing visas;
 - f. the Federal Intelligence Service;
 - g. the cantonal police authorities;
-- h. the cantonal migration authorities.[^543]
+- h. the cantonal migration authorities.[^545]
 
-<sup>3</sup> Personal data that relates data in accordance with paragraph 1 shall be processed in separate information systems; the procedure is subject to the provisions of the Federal Act of 13 June 2008[^544] on Federal Police Information Systems, the Asylum Act of 26 June 1998[^545] and the Foreign Nationals and Integration Act of 16 December 2005[^546] and the Customs Act of 18 March 2005[^547].
+<sup>3</sup> Personal data that relates data in accordance with paragraph 1 shall be processed in separate information systems; the procedure is subject to the provisions of the Federal Act of 13 June 2008[^546] on Federal Police Information Systems, the Asylum Act of 26 June 1998[^547] and the Foreign Nationals and Integration Act of 16 December 2005[^548] and the Customs Act of 18 March 2005[^549].
 
 <sup>4</sup>
 
 The data may be used:
 
-- a. until the expiry of the deadlines for the deletion of DNA profiles specified in Articles 16–19 des DNA Profiling Act of 20 June 2003[^548]; or
-- b.[^549] in the case of a conviction for a contravention: for up to five years from the date of the judgment, provided the judgment is final.[^550]
+- a. until the expiry of the deadlines for the deletion of DNA profiles specified in Articles 16–19 des DNA Profiling Act of 20 June 2003[^550]; or
+- b.[^551] in the case of a conviction for a contravention: for up to five years from the date of the judgment, provided the judgment is final.[^552]
 
-<sup>5</sup> The Federal Council shall regulate the details, and in particular the retention period for data that is recorded outside criminal proceedings, the deletion procedure and cooperation with the cantons. It shall regulate the transmission of criminal records data by the competent federal authorities and the cantons.[^551]
+<sup>5</sup> The Federal Council shall regulate the details, and in particular the retention period for data that is recorded outside criminal proceedings, the deletion procedure and cooperation with the cantons. It shall regulate the transmission of criminal records data by the competent federal authorities and the cantons.[^553]
 
-<sup>6</sup> SEM or the Federal Office of Police (fedpol) may transmit the data in an automated procedure to the national section of the Schengen Information System (SIS) for the purpose of issuing alerts.[^552]
+<sup>6</sup> SEM or the Federal Office of Police (fedpol) may transmit the data in an automated procedure to the national section of the Schengen Information System (SIS) for the purpose of issuing alerts.[^554]
 
 ### 4. ...
 
-###### Art. 355[^553]
+###### Art. 355[^555]
 
 ### 5. Cooperation with Europol
 
-#### a. Exchange of data[^554]
+#### a. Exchange of data[^556]
 
-###### Art. 355a[^555]
+###### Art. 355a[^557]
 
-<sup>1</sup> fedpol and the Federal Intelligence Service (FIS) may pass on personal data, including sensitive personal data to the European Police Office (Europol).[^556]<br>
+<sup>1</sup> fedpol and the Federal Intelligence Service (FIS) may pass on personal data, including sensitive personal data to the European Police Office (Europol).[^558]<br>
 
-<sup>2</sup> The passing on of such data is subject in particular to the requirements of Articles 3 and 10–13 of the Agreement of 24 September 2004[^557] between the Swiss Confederation and the European Police Office.
+<sup>2</sup> The passing on of such data is subject in particular to the requirements of Articles 3 and 10–13 of the Agreement of 24 September 2004[^559] between the Swiss Confederation and the European Police Office.
 
 <sup>3</sup> At the same time as passing on data, the Federal Office of Police shall notify Europol of the purpose for which the data is provided as well as of any restrictions with regard to its processing to which it is itself subject in accordance with federal or cantonal legislation.
 
-<sup>4</sup> The exchange of personal data with Europol is regarded as equivalent to an exchange with a competent authority of a Schengen State (Art. 349*b*).[^558]
+<sup>4</sup> The exchange of personal data with Europol is regarded as equivalent to an exchange with a competent authority of a Schengen State (Art. 349*b*).[^560]
 
-#### b. Extension of mandate[^559]
+#### b. Extension of mandate[^561]
 
-###### Art. 355b[^560]
+###### Art. 355b[^562]
 
-The Federal Council is authorised to agree with Europol amendments to the scope of its mandate in accordance with Article 3 paragraph 3 of the Agreement of 24 September 2004[^561] between the Swiss Confederation and the European Police Office.
+The Federal Council is authorised to agree with Europol amendments to the scope of its mandate in accordance with Article 3 paragraph 3 of the Agreement of 24 September 2004[^563] between the Swiss Confederation and the European Police Office.
 
 ### 5<sup>bis</sup>. Cooperation under the Schengen Association Agreement.
 
 #### Jurisdiction
 
-###### Art. 355c[^562]
+###### Art. 355c[^564]
 
-The federal and cantonal police authorities shall implement the provisions of the Schengen Association Agreement[^563] in accordance with domestic law.
+The federal and cantonal police authorities shall implement the provisions of the Schengen Association Agreement[^565] in accordance with domestic law.
 
 ### 5<sup>ter</sup>. ...
 
-###### Art. 355d[^564]
+###### Art. 355d[^566]
 
 ### 5<sup>quater</sup>. SIRENE Office
 
-###### Art. 355e[^565]
+###### Art. 355e[^567]
 
-<sup>1</sup> fedpol manages the central office for the exchange of supplementary information with the Schengen states (SIRENE Office).[^566]
+<sup>1</sup> fedpol manages the central office for the exchange of supplementary information with the Schengen states (SIRENE Office).[^568]
 
 <sup>2</sup> Das SIRENE Office is the contact, coordination and consultation point for the exchange of information in connection with the alerts in the SIS. It reviews the formal admissibility of Swiss and foreign alerts in the SIS.
 
-###### Art. 355f–355g[^567]
+###### Art. 355f–355g[^569]
 
-###### Art. 356–361[^568]
+###### Art. 356–361[^570]
 
 ### 6. Notification in relation to pornography
 
-###### Art. 362[^569]
+###### Art. 362[^571]
 
 If an investigating authority establishes that pornographic articles (Art. 197 para. 4) have been produced in or imported from a foreign state, it shall immediately notify the Federal Central Office for Combating Pornography.
 
 ## Title Five: ...
 
-###### Art. 363[^570]
+###### Art. 363[^572]
 
-###### Art. 364[^571]
+###### Art. 364[^573]
 
 ## Title Six: …
 
-###### Art. 365–369[^572]
+###### Art. 365–369[^574]
 
-###### Art. 369a[^573]
+###### Art. 369a[^575]
 
-###### Art. 370 and 371[^574]
+###### Art. 370 and 371[^576]
 
-###### Art. 371a[^575]
+###### Art. 371a[^577]
 
 ## Title Seven: Execution of Sentences and Measures, Probation Assistance, Institutions and Facilities
 
@@ -5038,7 +5038,7 @@ If an investigating authority establishes that pornographic articles (Art. 197 p
 
 <sup>2</sup> Decisions in criminal cases made by police authorities and other competent authorities and the decisions of prosecution services are deemed equivalent to court judgments.
 
-<sup>3</sup> The cantons shall guarantee the uniform execution of criminal sanctions.[^576]
+<sup>3</sup> The cantons shall guarantee the uniform execution of criminal sanctions.[^578]
 
 ### 2. Monetary penalties, fines, costs and forfeitures
 
@@ -5054,11 +5054,11 @@ Legally binding decisions issued on the basis of federal or cantonal criminal la
 
 <sup>1</sup> The cantons are entitled to the monetary penalties and fines imposed and the property and assets forfeited in accordance with this Code.
 
-<sup>2</sup> The Confederation is entitled to the proceeds of the cases judged by the Criminal or Appeals Chamber of the Federal Criminal Court.[^577]
+<sup>2</sup> The Confederation is entitled to the proceeds of the cases judged by the Criminal or Appeals Chamber of the Federal Criminal Court.[^579]
 
 <sup>3</sup> The use of proceeds for the benefit of persons harmed in accordance with Article 73 is reserved.
 
-<sup>4</sup> The provisions of the Federal Act of 19 March 2004[^578] on the Division of Forfeited Assets are reserved.[^579]
+<sup>4</sup> The provisions of the Federal Act of 19 March 2004[^580] on the Division of Forfeited Assets are reserved.[^581]
 
 ### 3. Community service
 
@@ -5129,19 +5129,19 @@ The offender shall contribute in an appropriate manner to the costs:
 
 - a. by performing work while serving a sentence or undergoing a measure;
 - b. in accordance with his income or assets if he refuses to perform work assigned to him even though the work satisfies the requirements of Articles 81 or 90 paragraph 3; or
-- c.[^580] by deduction of part of the income due to him as payment for an activity while in semi-detention, while subject to electronic monitoring, while on day release employment or while in external accommodation combined with day release employment.
+- c.[^582] by deduction of part of the income due to him as payment for an activity while in semi-detention, while subject to electronic monitoring, while on day release employment or while in external accommodation combined with day release employment.
 
 <sup>3</sup> The cantons shall issue detailed regulations on offenders' contributions to costs.
 
-## Title 7a:[^581] Liability in Cases of Discharge from Lifelong Incarceration
+## Title 7a:[^583] Liability in Cases of Discharge from Lifelong Incarceration
 
 ###### Art. 380a
 
 <sup>1</sup> If a person subject to lifelong incarceration is released on parole or discharged from incarceration and commits a felony mentioned in Article 64 paragraph 1<sup>bis</sup>, the responsible body politic shall be liable for the resultant injury and loss.
 
-<sup>2</sup> In relation to rights of recourse against the offender and the time limits for filing claims for damages or satisfaction, the provisions of the CO[^582] on unlawful acts apply.
+<sup>2</sup> In relation to rights of recourse against the offender and the time limits for filing claims for damages or satisfaction, the provisions of the CO[^584] on unlawful acts apply.
 
-<sup>3</sup> In relation to rights of recourse against the members of the authority issuing the order, cantonal law or the Government Liability Act of 14 March 1958[^583] applies.
+<sup>3</sup> In relation to rights of recourse against the members of the authority issuing the order, cantonal law or the Government Liability Act of 14 March 1958[^585] applies.
 
 ## Title Eight: Pardons, Amnesties, Re-opening of Cases
 
@@ -5153,14 +5153,14 @@ The offender shall contribute in an appropriate manner to the costs:
 
 The right to grant a pardon in relation to convictions based on this Code or any other federal act is exercised:
 
-- a.[^584] by the Federal Assembly in cases in which the Criminal or Appeals Chamber of the Federal Criminal Court or an administrative authority of the Confederation has passed judgment;
+- a.[^586] by the Federal Assembly in cases in which the Criminal or Appeals Chamber of the Federal Criminal Court or an administrative authority of the Confederation has passed judgment;
 - b. by the pardons authority of the Canton in cases in which a cantonal authority has passed judgment.
 
 #### Pardon petition
 
 ###### Art. 382
 
-<sup>1</sup> The petition for a pardon may be filed by the offender, his legal representative or, with consent of the offender, by his defence agent, spouse or registered partner.[^585]
+<sup>1</sup> The petition for a pardon may be filed by the offender, his legal representative or, with consent of the offender, by his defence agent, spouse or registered partner.[^587]
 
 <sup>2</sup> In the case of political felonies and misdemeanours and in the case offences connected with political felonies or misdemeanours, the Federal Council or the cantonal government is also entitled to initiate the pardon procedure.
 
@@ -5192,7 +5192,7 @@ In the case of convictions based on this Code or any other federal act, where im
 
 ### 1. Preventive measures
 
-###### Art. 386[^586]
+###### Art. 386[^588]
 
 <sup>1</sup> The Confederation may employ investigative, educational and further measures aimed at preventing specific offences and crime in general.
 
@@ -5216,11 +5216,11 @@ The Federal Council has the power person, after consulting the cantons, to enact
 - d. the execution of sentences and measures in cases under Article 80 involving women;
 - e. the wages paid to prison inmates in accordance with Article 83.
 
-<sup>1bis</sup> The Federal Council enacts the required provisions on the establishment of the Federal Commission for the Assessment of the Treatability of Offenders subject to Lifelong Incarceration (Art. 64*c* para. 1) relating to the appointment of members of the Commission and their remuneration, procedures and the organisation of the Commission.[^587]
+<sup>1bis</sup> The Federal Council enacts the required provisions on the establishment of the Federal Commission for the Assessment of the Treatability of Offenders subject to Lifelong Incarceration (Art. 64*c* para. 1) relating to the appointment of members of the Commission and their remuneration, procedures and the organisation of the Commission.[^589]
 
 <sup>2</sup> The Federal Council may at the request of the responsible cantonal authority issue special provisions on the separation of the institutions of the Canton of the Ticino.
 
-<sup>3</sup> …[^588]
+<sup>3</sup> …[^590]
 
 <sup>4</sup>
 
@@ -5273,42 +5273,42 @@ The cantons shall notify the Confederation of the required transitional provisio
 
 This Code comes into force on 1 January 1942.
 
-# Final Provisions of the Amendment of 18 March 1971[^589]
+# Final Provisions of the Amendment of 18 March 1971[^591]
 
-# Final Provisions of the Amendment of 13 December 2002[^590]
+# Final Provisions of the Amendment of 13 December 2002[^592]
 
 1. Execution of sentences
 
 <sup>1</sup> Article 46 applies to the revocation of the suspended execution of a sentence ordered under the previous law. The court may impose a monetary penalty (Art. 34–36) or community service (Art. 37–39) instead of a custodial sentence.
 
-<sup>2</sup> The secondary penalties imposed under the previous law of disqualification from holding public office (prev. Art. 51[^591]), revocation of parental authority and placing under guardianship (prev. Art. 53[^592]), expulsion due to conviction for an offence (prev. Art.. 55[^593]), prohibition from entering premises licensed to sell alcohol (prev. Art.. 56[^594]) are repealed when the new law comes into force.
+<sup>2</sup> The secondary penalties imposed under the previous law of disqualification from holding public office (prev. Art. 51[^593]), revocation of parental authority and placing under guardianship (prev. Art. 53[^594]), expulsion due to conviction for an offence (prev. Art.. 55[^595]), prohibition from entering premises licensed to sell alcohol (prev. Art.. 56[^596]) are repealed when the new law comes into force.
 
 <sup>3</sup> The provisions of the new law on the execution of custodial sentences (Art. 74–85, 91 and 92) and on probation assistance, conduct orders and the voluntary social supervision (Art. 93–96) also apply to offenders who were convicted under the previous law.
 
-2.[^595] Imposition and execution of measures
+2.[^597] Imposition and execution of measures
 
 <sup>1</sup> The provisions of the new law on measures (Art. 56–65) and on the execution of measures (Art. 90) also apply to offenders who committed an offence or were convicted before the new law comes into force. However the following also applies:
 
 - a. The retrospective ordering of indefinite incarceration in accordance with Article 65 paragraph 2 is permitted only if indefinite incarceration would have been possible on the basis of Article 42 or 43 number 1 paragraph 2 of the previous law.
-- b. The detention of young adults in a vocational training institution (Art. 100<sup>bis</sup> in its version of 18 March 1971[^596]) and any measure for young adults (Art. 61) may not be for a period in excess of four years.
+- b. The detention of young adults in a vocational training institution (Art. 100<sup>bis</sup> in its version of 18 March 1971[^598]) and any measure for young adults (Art. 61) may not be for a period in excess of four years.
 
 <sup>2</sup> Until twelve months at the latest after the new law comes into force, the court shall assess whether persons indefinitely incarcerated under Articles 42 or 43 number 1 paragraph 2 of the previous law fulfil the requirements for imposing a therapeutic measure (Art. 59–61 or 63). If they do, the court shall impose the relevant; if not, indefinite incarceration is continued in accordance with the new law.
 
-3.[^597] …
+3.[^599] …
 
 4. Institutions for the execution of measures
 
 The cantons shall establish institutions for the implementation of measures under Articles 59 paragraph 3 and 64 paragraph 3 within ten years at the latest of these amendments coming into force.
 
-# Transitional Provision to the Amendment of 26 September 2014[^598]
+# Transitional Provision to the Amendment of 26 September 2014[^600]
 
 The right to information under Article 92*a* also applies to the execution of sentences and measures that was ordered under the previous law.
 
-# Transitional Provision to the Amendment of 12 December 2014[^599]
+# Transitional Provision to the Amendment of 12 December 2014[^601]
 
 Article 305<sup>bis</sup> does not apply to aggravated tax misdemeanours as defined in Article 305<sup>bis</sup> number 1<sup>bis</sup> that were committed before the amendment of 12 December 2014 comes into force.
 
-# Transitional Provision to the Amendment of 19 June 2015[^600]
+# Transitional Provision to the Amendment of 19 June 2015[^602]
 
 If the offender was sentenced under the previous law to a monetary penalty of more than 180 daily penalty units within the five years prior to the offence the sentence may only be suspended (Art. 42 para. 1) where the circumstances are especially favourable.
 
@@ -5417,498 +5417,500 @@ If the offender was sentenced under the previous law to a monetary penalty of mo
 [^103]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
 [^104]: Repealed by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), with effect from 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
 [^105]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^106]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+[^106]: Amended by No I 3 of the FA of 18 March 2022 on Combating Bankruptcy Fraud, in force since 1 Jan. 2025 (AS 2023 628; BBl 2019 5193).
 [^107]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
-[^108]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^108]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
 [^109]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^110]: Repealed by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), with effect from 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
-[^111]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
-[^112]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+[^110]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^111]: Repealed by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), with effect from 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+[^112]: Amended by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
 [^113]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
-[^114]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^115]: Originally: Art. 67b.
-[^116]: No longer required as a result of No IV 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^117]: Repealed by Annex 1 No 4 of the FA of 17 June 2022, with effect from 1 Jan. 2024 (AS 2023 468; BBl 2019 6697).
-[^118]: Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^119]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^120]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-[^121]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^122]: Inserted by No I 6 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in Force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^123]: Repealed by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^124]: Inserted by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^114]: Inserted by No I 1 of the FA of 16 March 2018 (Implementation of Art. 123c Cst.), in force since 1 Jan. 2019 (AS 2018 3803; BBl 2016 6115).
+[^115]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^116]: Originally: Art. 67b.
+[^117]: No longer required as a result of No IV 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^118]: Repealed by Annex 1 No 4 of the FA of 17 June 2022, with effect from 1 Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^119]: Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^120]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^121]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+[^122]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^123]: Inserted by No I 6 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in Force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^124]: Repealed by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 [^125]: Inserted by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^126]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
-[^127]: SR 0.191.02
-[^128]: Inserted by No I 6 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in Force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^129]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+[^126]: Inserted by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^127]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
+[^128]: SR 0.191.02
+[^129]: Inserted by No I 6 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in Force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
 [^130]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-[^131]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
-[^132]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-[^133]: Originally let. c.
-[^134]: Inserted by No I 1 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913). See also the transitional provision to this amendment at the end of the text.
-[^135]: SR 312.5
-[^136]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^137]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^138]: Amended by No I 1 of the FA of 21 June 2013 (Extension of Prosecution Time Limits), in force since 1 Jan. 2014 (AS 2013 4417; BBl 2012 9253).
-[^139]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^140]: AS 2002 2993
-[^141]: Amended by Art. 2 No 1 of the FedD of 24 March 2006 on the Approval and Implementation of the Optional Protocol of 25 May 2000 to the Convention on the Rights of the Child, on the Sale of Children, Child Prostitution and Child Pornography, in force since 1 Dec. 2006 (AS 2006 5437 5440; BBl 2005 2807).
-[^142]: Inserted by No I 1 of the FA of 15 June 2012 (Non-applicability of Limitation to Sexual or Pornography Offences against Prepubescent Children), (AS 2012 5951; BBl 2011 5977). Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^143]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^144]: Third sentence inserted by No I 1 of the FA of 15 June 2012 (Non-applicability of Limitation to Sexual or Pornography Offences against Prepubescent Children), in force since 1 Jan. 2013 (AS 2012 5951; BBl 2011 5977).
-[^145]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^146]: Amended by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
-[^147]: Terminological footnote relevant to German only.
-[^148]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^149]: Amended by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^150]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^151]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^152]: Repealed by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^153]: This Article contains no provisions for technical drafting reasons. Corrected by the Drafting Committee of the Federal Assembly (Art. 58 para. 1 ParlA; SR 171.10).
-[^154]: Amended by Art. 37 No 1 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^155]: AS 2006 3583
-[^156]: Term in accordance with No II 1 para. 1 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^157]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^158]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^159]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^160]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^161]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^162]: Term in accordance with No II 1 para. 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^163]: Term in accordance with No II 1 para. 3 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^164]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^165]: Amended by No I of the FA of 23 March 2001 (Abortion), in force since 1 Oct. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
-[^166]: Term in accordance with No II 1 para. 4 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^167]: Amended by No I of the FA of 22 March 2002 (Limitation of the Right to Prosecute), in force since 1 Oct. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
-[^168]: Amended by No I of the FA of 23 March 2001 (Abortion), in force since 1 Oct. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
+[^131]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+[^132]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
+[^133]: Inserted by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+[^134]: Originally let. c.
+[^135]: Inserted by No I 1 of the FA of 26 Sept. 2014 on Victims’ Right to Information, in force since 1 Jan. 2016 (AS 2015 1623; BBl 2014 889 913). See also the transitional provision to this amendment at the end of the text.
+[^136]: SR 312.5
+[^137]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^138]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^139]: Amended by No I 1 of the FA of 21 June 2013 (Extension of Prosecution Time Limits), in force since 1 Jan. 2014 (AS 2013 4417; BBl 2012 9253).
+[^140]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^141]: AS 2002 2993
+[^142]: Amended by Art. 2 No 1 of the FedD of 24 March 2006 on the Approval and Implementation of the Optional Protocol of 25 May 2000 to the Convention on the Rights of the Child, on the Sale of Children, Child Prostitution and Child Pornography, in force since 1 Dec. 2006 (AS 2006 5437 5440; BBl 2005 2807).
+[^143]: Inserted by No I 1 of the FA of 15 June 2012 (Non-applicability of Limitation to Sexual or Pornography Offences against Prepubescent Children), (AS 2012 5951; BBl 2011 5977). Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^144]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^145]: Third sentence inserted by No I 1 of the FA of 15 June 2012 (Non-applicability of Limitation to Sexual or Pornography Offences against Prepubescent Children), in force since 1 Jan. 2013 (AS 2012 5951; BBl 2011 5977).
+[^146]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^147]: Amended by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
+[^148]: Terminological footnote relevant to German only.
+[^149]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^150]: Amended by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^151]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^152]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^153]: Repealed by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^154]: This Article contains no provisions for technical drafting reasons. Corrected by the Drafting Committee of the Federal Assembly (Art. 58 para. 1 ParlA; SR 171.10).
+[^155]: Amended by Art. 37 No 1 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^156]: AS 2006 3583
+[^157]: Term in accordance with No II 1 para. 1 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^158]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^159]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^160]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^161]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^162]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^163]: Term in accordance with No II 1 para. 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^164]: Term in accordance with No II 1 para. 3 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^165]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^166]: Amended by No I of the FA of 23 March 2001 (Abortion), in force since 1 Oct. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
+[^167]: Term in accordance with No II 1 para. 4 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^168]: Amended by No I of the FA of 22 March 2002 (Limitation of the Right to Prosecute), in force since 1 Oct. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
 [^169]: Amended by No I of the FA of 23 March 2001 (Abortion), in force since 1 Oct. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
-[^170]: Term in accordance with No II 1 para. 5 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^171]: Repealed by No I of the FA of 23 March 2001 (Abortion), with effect from 1 Oct. 2002 (AS 2002 2989; BBl 1998 3005 5376).
-[^172]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^173]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^174]: Second paragraph repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^175]: Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^176]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^177]: Inserted by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-[^178]: Inserted by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^179]: Originally para. 4. Inserted by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-[^180]: Amended by No I of the FA of 30 Sept. 2011, in force since 1 July 2012 (AS 2012 2575; BBl 2010 5651 5677).
-[^181]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^182]: Term in accordance with No II 1 para. 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^183]: Inserted by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^184]: Inserted by No I of the FA of 23 June 1989 (AS 1989 2449; BBl 1985 II 1009). Amended by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-[^185]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^170]: Amended by No I of the FA of 23 March 2001 (Abortion), in force since 1 Oct. 2002 (AS 2002 2989 2992; BBl 1998 3005 5376).
+[^171]: Term in accordance with No II 1 para. 5 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^172]: Repealed by No I of the FA of 23 March 2001 (Abortion), with effect from 1 Oct. 2002 (AS 2002 2989; BBl 1998 3005 5376).
+[^173]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^174]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^175]: Second paragraph repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^176]: Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^177]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^178]: Inserted by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
+[^179]: Inserted by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^180]: Originally para. 4. Inserted by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
+[^181]: Amended by No I of the FA of 30 Sept. 2011, in force since 1 July 2012 (AS 2012 2575; BBl 2010 5651 5677).
+[^182]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^183]: Term in accordance with No II 1 para. 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^184]: Inserted by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^185]: Inserted by No I of the FA of 23 June 1989 (AS 1989 2449; BBl 1985 II 1009). Amended by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
 [^186]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^187]: Inserted by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
-[^188]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^189]: Repealed by No I of the FA of 23 June 1989, with effect from 1 Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
-[^190]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^187]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^188]: Inserted by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
+[^189]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^190]: Repealed by No I of the FA of 23 June 1989, with effect from 1 Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
 [^191]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^192]: Term in accordance with No II 1 para. 6 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^193]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^194]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^195]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
-[^196]: Term in accordance with No II 1 para. 8 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^197]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^198]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^199]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^200]: Term in accordance with No II 1 para. 12 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^201]: Amended by Art. 2 No 1 of the FedD of 18 March 2011 (Council of Europe Convention on Cybercrime), in force since 1 Jan. 2012 (AS 2011 6293; BBl 2010 4697).
-[^202]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^203]: Second paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^192]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^193]: Term in accordance with No II 1 para. 6 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^194]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^195]: Amended by No I of the FA of 20 March 2008, in force since 1 July 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^196]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
+[^197]: Term in accordance with No II 1 para. 8 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^198]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^199]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^200]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^201]: Term in accordance with No II 1 para. 12 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^202]: Amended by Art. 2 No 1 of the FedD of 18 March 2011 (Council of Europe Convention on Cybercrime), in force since 1 Jan. 2012 (AS 2011 6293; BBl 2010 4697).
+[^203]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^204]: Second paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^205]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^205]: Second paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^206]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^207]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^208]: Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^209]: Inserted by Annex No 2 of the Telecommunications Act of 30 April 1997, in force since 1 Jan. 1998 (AS 1997 2187; BBl 1996 III 1405).
-[^210]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^211]: Amended by Annex No 5 of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109, 110; BBl 2017 399).
-[^212]: SR 220
-[^213]: Correction by the Federal Assembly Drafting Committee of 22 Nov. 2023, published on 6 Dec. 2023 (AS 2023 739).
-[^214]: Amended by No I 1 of the FA of 3 Oct. 2008 on the Implementation of the Revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361 367; BBl 2007 6269).
-[^215]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^216]: Term in accordance with No II 1 para. 12 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^217]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^218]: Third para. amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^219]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^220]: Repealed by No II 3 of the FA of 28 Sept. 2012, with effect from 1 May 2013 (AS 2013 1103; BBl 2011 6873).
-[^221]: Inserted by Art. 46 of the Stock Exchange Act of 24 March 1995 (AS 1997 68; BBl 1993 I 1369). Repealed by No II 3 of the FA of 28 Sept. 2012, with effect from 1 May 2013 (AS 2013 1103; BBl 2011 6873).
-[^222]: Inserted by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^223]: SR 281.1
-[^224]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^225]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^208]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^209]: Inserted by No I 1 of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^210]: Inserted by Annex No 2 of the Telecommunications Act of 30 April 1997, in force since 1 Jan. 1998 (AS 1997 2187; BBl 1996 III 1405).
+[^211]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^212]: Amended by Annex No 5 of the FA of 19 June 2020 (Company Law), in force since 1 Jan. 2023 (AS 2020 4005; 2022 109, 110; BBl 2017 399).
+[^213]: SR 220
+[^214]: Correction by the Federal Assembly Drafting Committee of 22 Nov. 2023, published on 6 Dec. 2023 (AS 2023 739).
+[^215]: Amended by No I 1 of the FA of 3 Oct. 2008 on the Implementation of the Revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361 367; BBl 2007 6269).
+[^216]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^217]: Term in accordance with No II 1 para. 12 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^218]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^219]: Third para. amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^220]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^221]: Repealed by No II 3 of the FA of 28 Sept. 2012, with effect from 1 May 2013 (AS 2013 1103; BBl 2011 6873).
+[^222]: Inserted by Art. 46 of the Stock Exchange Act of 24 March 1995 (AS 1997 68; BBl 1993 I 1369). Repealed by No II 3 of the FA of 28 Sept. 2012, with effect from 1 May 2013 (AS 2013 1103; BBl 2011 6873).
+[^223]: Inserted by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^224]: SR 281.1
+[^225]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^226]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^227]: Repealed by No II 3 of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^228]: Repealed by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^229]: This number is now repealed.
-[^230]: Amended by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
-[^231]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 I 1249).
-[^232]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^233]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^234]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^235]: Amended by No I of the FA of 22 March 2002 (Limitation of the Right to Prosecute), in force since 1 Oct. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
-[^236]: Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^237]: Amended by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
-[^238]: Inserted by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
-[^239]: Inserted by No I of the FA of 20 Dec. 1968 (AS 1969 319; BBl 1968 I 585). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^240]: Inserted by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
-[^241]: Inserted by No I of the FA of 20 Dec. 1968 (AS 1969 319; BBl 1968 I 585). Amended by No I of the FA of 3 Oct. 2003, in force since 1 March 2004 (AS 2004 823 824; BBl 2001 2632 5816).
-[^242]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^243]: Inserted by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
-[^244]: Terminological amendment relevant only to the German text.
-[^245]: Inserted by No I of the FA of 20 Dec. 1968 (AS 1969 319; BBl 1968 I 585). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^246]: Inserted by No VII of the FA of 23 March 1979 on the Protection of Personal Privacy (AS 1979 1170; BBl 1976 I 529 II 1569). Amended by Annex No 1 of the FA of 6 Oct. 2000 on the Surveillance of Post and Telecommunications, in force since 1 Jan. 2002 (AS 2001 3096; BBl 1998 4241).
-[^247]: Repealed by Annex 2 No 1 of the FA of 17 June 2022, with effect from 1 Jan. 2024 (AS 2023 468; BBl 2019 6697).
-[^248]: Inserted by Annex No 4 of the FA of 19 June 1992 on Data Protection, (AS 1993 1945; BBl 1988 II 413). Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^249]: Inserted by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^250]: Inserted by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^251]: Inserted by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
-[^252]: Inserted by No I 6 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-[^253]: Amended by Art. 2 No 1 of the FedD of 24 March 2006 on the Approval and Implementation of the Optional Protocol of 25 May 2000 to the Convention on the Rights of the Child, on the Sale of Children, Child Prostitution and Child Pornography, in force since 1 Dec. 2006 (AS 2006 5437 5440; BBl 2005 2807).
-[^254]: AS 2012 7501
-[^255]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^256]: Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
-[^257]: Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
+[^227]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^228]: Repealed by No II 3 of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^229]: Repealed by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^230]: This number is now repealed.
+[^231]: Amended by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
+[^232]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 I 1249).
+[^233]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^234]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^235]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^236]: Amended by No I of the FA of 22 March 2002 (Limitation of the Right to Prosecute), in force since 1 Oct. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
+[^237]: Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^238]: Amended by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
+[^239]: Inserted by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
+[^240]: Inserted by No I of the FA of 20 Dec. 1968 (AS 1969 319; BBl 1968 I 585). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^241]: Inserted by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
+[^242]: Inserted by No I of the FA of 20 Dec. 1968 (AS 1969 319; BBl 1968 I 585). Amended by No I of the FA of 3 Oct. 2003, in force since 1 March 2004 (AS 2004 823 824; BBl 2001 2632 5816).
+[^243]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^244]: Inserted by No I of the FA of 20 Dec. 1968, in force since 1 May 1969 (AS 1969 319 322; BBl 1968 I 585).
+[^245]: Terminological amendment relevant only to the German text.
+[^246]: Inserted by No I of the FA of 20 Dec. 1968 (AS 1969 319; BBl 1968 I 585). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^247]: Inserted by No VII of the FA of 23 March 1979 on the Protection of Personal Privacy (AS 1979 1170; BBl 1976 I 529 II 1569). Amended by Annex No 1 of the FA of 6 Oct. 2000 on the Surveillance of Post and Telecommunications, in force since 1 Jan. 2002 (AS 2001 3096; BBl 1998 4241).
+[^248]: Repealed by Annex 2 No 1 of the FA of 17 June 2022, with effect from 1 Jan. 2024 (AS 2023 468; BBl 2019 6697).
+[^249]: Inserted by Annex No 4 of the FA of 19 June 1992 on Data Protection, (AS 1993 1945; BBl 1988 II 413). Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^250]: Inserted by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^251]: Inserted by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^252]: Inserted by No I of the FA of 3 Oct. 2003 (Prosecution of Offences within Marriage or Registered Partnerships), in force since 1 April 2004 (AS 2004 1403 1407; BBl 2003 1909 1937).
+[^253]: Inserted by No I 6 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+[^254]: Amended by Annex No 5 of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^255]: Amended by Art. 2 No 1 of the FedD of 24 March 2006 on the Approval and Implementation of the Optional Protocol of 25 May 2000 to the Convention on the Rights of the Child, on the Sale of Children, Child Prostitution and Child Pornography, in force since 1 Dec. 2006 (AS 2006 5437 5440; BBl 2005 2807).
+[^256]: AS 2012 7501
+[^257]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^258]: Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
-[^259]: Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^260]: Second sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^261]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2015 on the Approval and Implementation of the International Convention for the Protection of All Persons from Enforced Disappearance, in force since 1 Jan. 2017 (AS 2016 4687; BBl 2014 453).
-[^262]: Amended by No 1 of the FA of 21 June 1991, in force since 1 Oct. 1992 (AS 1992 1670 1678; BBl 1985 II 1009).
-[^263]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^264]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^265]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^259]: Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
+[^260]: Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
+[^261]: Amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^262]: Second sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^263]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2015 on the Approval and Implementation of the International Convention for the Protection of All Persons from Enforced Disappearance, in force since 1 Jan. 2017 (AS 2016 4687; BBl 2014 453).
+[^264]: Amended by No 1 of the FA of 21 June 1991, in force since 1 Oct. 1992 (AS 1992 1670 1678; BBl 1985 II 1009).
+[^265]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
 [^266]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^267]: Repealed by No I of the FA of 21 March 1997, with effect from 1 Sept. 1997 (AS 1997 1626; BBl 1996 IV 1318 1322).
-[^268]: Inserted by No I of the FA of 21 March 1997 (AS 1997 1626; BBl 1996 IV 1318 1322). Repealed by No I of the FA of 5 Oct. 2001 (Limitation of Right to Prosecute in general and in cases of Sexual Offences against Children), with effect from 1 Oct. 2002 (AS 2002 2993; BBl 2000 2943).
-[^269]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^270]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^267]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^268]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^269]: Repealed by No I of the FA of 21 March 1997, with effect from 1 Sept. 1997 (AS 1997 1626; BBl 1996 IV 1318 1322).
+[^270]: Inserted by No I of the FA of 21 March 1997 (AS 1997 1626; BBl 1996 IV 1318 1322). Repealed by No I of the FA of 5 Oct. 2001 (Limitation of Right to Prosecute in general and in cases of Sexual Offences against Children), with effect from 1 Oct. 2002 (AS 2002 2993; BBl 2000 2943).
 [^271]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
 [^272]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^273]: Repealed by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, with effect from 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^273]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
 [^274]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^275]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^275]: Repealed by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, with effect from 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
 [^276]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^277]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
-[^278]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
+[^277]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^278]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
 [^279]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
-[^280]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^281]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^282]: Repealed by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, with effect from 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^280]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
+[^281]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
+[^282]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
 [^283]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^284]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^285]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^286]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^287]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^288]: These repealed articles have (with the exception of Art. 211) been replaced by Articles 195, 196, 197, 198, 199 (see Commentary on Dispatch No 23; BBl 1985 II 1009). Art. 211 has been deleted without replacement.
-[^289]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^290]: Repealed by No I of the FA of 5 Oct. 2001 (Limitation of Right to Prosecute in general and in cases of Sexual Offences against Children; AS 2002 2993; BBl 2000 2943).
-[^291]: Repealed by No I of the FA of 23 June 1989, with effect from 1 Oct. 2002 (AS 1989 2449; BBl 1985 II 1009).
-[^292]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^293]: Repealed by No I of the FA of 23 June 1989, with effect from 1 Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).Repealed by No I of the FA of 23 June 1989 (AS 1989 2449; BBl 1985 II 1009).
-[^294]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^295]: Repealed by No I of the FA of 23 June 1989, with effect from 1 Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^284]: Repealed by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, with effect from 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^285]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^286]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^287]: Inserted by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^288]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^289]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^290]: These repealed articles have (with the exception of Art. 211) been replaced by Articles 195, 196, 197, 198, 199 (see Commentary on Dispatch No 23; BBl 1985 II 1009). Art. 211 has been deleted without replacement.
+[^291]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
+[^292]: Repealed by No I of the FA of 5 Oct. 2001 (Limitation of Right to Prosecute in general and in cases of Sexual Offences against Children; AS 2002 2993; BBl 2000 2943).
+[^293]: Repealed by No I of the FA of 23 June 1989, with effect from 1 Oct. 2002 (AS 1989 2449; BBl 1985 II 1009).
+[^294]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^295]: Repealed by No I of the FA of 23 June 1989, with effect from 1 Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).Repealed by No I of the FA of 23 June 1989 (AS 1989 2449; BBl 1985 II 1009).
 [^296]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
-[^297]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^298]: Amended by Annex No 4 of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077).
+[^297]: Repealed by No I of the FA of 23 June 1989, with effect from 1 Jan. 1990 (AS 1989 2449; BBl 1985 II 1009).
+[^298]: Amended by No I of the FA of 23 June 1989, in force since 1 Jan. 1990 (AS 1989 2449 2456; BBl 1985 II 1009).
 [^299]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^300]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^300]: Amended by Annex No 4 of the FA of 21 June 2013 (Parental Responsibility), in force since 1 July 2014 (AS 2014 357; BBl 2011 9077).
 [^301]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^302]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^302]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^303]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^304]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^305]: Inserted by Annex No II 2 of the Nuclear Energy Act of 21 March 2003 (AS 2004 4719; BBl 2001 2665). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^306]: Inserted by Annex No II 2 of the Nuclear Energy Act of 21 March 2003 (AS 2004 4719; BBl 2001 2665). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^307]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^308]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^304]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^305]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^306]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^307]: Inserted by Annex No II 2 of the Nuclear Energy Act of 21 March 2003 (AS 2004 4719; BBl 2001 2665). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^308]: Inserted by Annex No II 2 of the Nuclear Energy Act of 21 March 2003 (AS 2004 4719; BBl 2001 2665). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^309]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^310]: Inserted by Annex No 1 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^311]: Amended by Art. 86 No 1 of the Epidemics Act of 28 Sept. 2012, in force since 1 Jan. 2016 (AS 2015 1435; BBl 2011 311).
-[^312]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^313]: Second paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^310]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^311]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^312]: Inserted by Annex No 1 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^313]: Amended by Art. 86 No 1 of the Epidemics Act of 28 Sept. 2012, in force since 1 Jan. 2016 (AS 2015 1435; BBl 2011 311).
 [^314]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^315]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^315]: Second paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^316]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^317]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^317]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^318]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^319]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^320]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^321]: Term in accordance with No II 1 para. 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^322]: Amended by Annex No 3 of the FA of 22 Dec. 1999 on Currency and Payment Instruments, in force since 1 May 2000 (AS 2000 1144; BBl 1999 7258).
-[^323]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^324]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^325]: Amended by Annex No 3 of the FA of 22 Dec. 1999 on Currency and Payment Instruments, in force since 1 May 2000 (AS 2000 1144; BBl 1999 7258).
+[^319]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^320]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^321]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^322]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^323]: Term in accordance with No II 1 para. 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^324]: Amended by Annex No 3 of the FA of 22 Dec. 1999 on Currency and Payment Instruments, in force since 1 May 2000 (AS 2000 1144; BBl 1999 7258).
+[^325]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 [^326]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^327]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^328]: Amended by Annex No 3 of the FA of 22 Dec. 1999 on Currency and Payment Instruments, in force since 1 May 2000 (AS 2000 1144; BBl 1999 7258).
-[^329]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
-[^330]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^327]: Amended by Annex No 3 of the FA of 22 Dec. 1999 on Currency and Payment Instruments, in force since 1 May 2000 (AS 2000 1144; BBl 1999 7258).
+[^328]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^329]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^330]: Amended by Annex No 3 of the FA of 22 Dec. 1999 on Currency and Payment Instruments, in force since 1 May 2000 (AS 2000 1144; BBl 1999 7258).
 [^331]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
-[^332]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
-[^333]: Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
-[^334]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^335]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^336]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^337]: Inserted by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
-[^338]: Inserted by No I of the FA of 30 Sept. 2011 in force since 1 July 2012 (AS 2012 2575; BBl 2010 5651 5677).
-[^339]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2015 on the Approval and Implementation of the International Convention for the Protection of All Persons from Enforced Disappearance, in force since 1 Jan. 2017 (AS 2016 4687; BBl 2014 453).
-[^340]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^341]: Wording of the sentence in accordance with No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^342]: Inserted by No I of the FA of 18 March 1994 (AS 1994 1614 1618; BBl 1993 III 277). Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^343]: SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
-[^344]: Inserted by Art. 41 of the Weapons Act of 20 June 1997, in force since 1 Jan. 1999 (AS 1998 2535; BBl 1996 I 1053).
-[^345]: New designation of criminal penalties in accordance with No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^346]: Inserted by No I 1 of the FA of 21 March 2003 (Financing of Terrorism), in force since 1 Oct. 2003 (AS 2003 3043 3047; BBl 2002 5390).
-[^347]: Inserted by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^348]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^349]: Inserted by Art. 1 of the FA of 18 June 1993 (AS 1994 2887; BBl 1992 III 269). Amended by No I 1 of the FA of 14 Dec. 2018 (Discrimination and Incitement to Hatred on the Grounds of Sexual Orientation), in force since 1 July 2020 (AS 2020 1609; BBl 2018 3773 5231).
+[^332]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^333]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
+[^334]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
+[^335]: Amended by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
+[^336]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^337]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^338]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^339]: Inserted by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
+[^340]: Inserted by No I of the FA of 30 Sept. 2011 in force since 1 July 2012 (AS 2012 2575; BBl 2010 5651 5677).
+[^341]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2015 on the Approval and Implementation of the International Convention for the Protection of All Persons from Enforced Disappearance, in force since 1 Jan. 2017 (AS 2016 4687; BBl 2014 453).
+[^342]: Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^343]: Wording of the sentence in accordance with No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^344]: Inserted by No I of the FA of 18 March 1994 (AS 1994 1614 1618; BBl 1993 III 277). Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^345]: SR 0.518.12, 0.518.23, 0.518.42, 0.518.51
+[^346]: Inserted by Art. 41 of the Weapons Act of 20 June 1997, in force since 1 Jan. 1999 (AS 1998 2535; BBl 1996 I 1053).
+[^347]: New designation of criminal penalties in accordance with No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^348]: Inserted by No I 1 of the FA of 21 March 2003 (Financing of Terrorism), in force since 1 Oct. 2003 (AS 2003 3043 3047; BBl 2002 5390).
+[^349]: Inserted by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
 [^350]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^351]: Amended by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^352]: Inserted by No I of the FA of 24 March 2000 (AS 2000 2725; BBl 1999 5327). Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^353]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^354]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^355]: Geneva Convention of 12 Aug. 1949 for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field (GA I), SR 0.518.12; Geneva Convention of 12 Aug. 1949 for the Amelioration of the Condition of the Wounded and Sick and Shipwrecked Members of Armed Forces at Sea (GA II), SR 0.518.23; Geneva Convention of 12 Aug. 1949 relative to the Treatment of Prisoners of War (GA III), SR 0.518.42; Geneva Convention of 12 Aug. 1949 relative to the Protection of Civilian Persons in Time of War (GA IV), SR 0.518.51.
-[^356]: SR 0.120
-[^357]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
-[^358]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^359]: SR 312.0
-[^360]: SR 170.32
-[^361]: SR 171.10
-[^362]: SR 172.010
-[^363]: SR 173.110
-[^364]: SR 173.32
-[^365]: SR 173.41
-[^366]: SR 173.71
-[^367]: SR 101
-[^368]: SR 131.211/.235
-[^369]: Term in accordance with No II 1 para. 11 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
-[^370]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
-[^371]: Inserted by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 I 1249).
-[^372]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^373]: Amended by No I of the FA of 10 Oct. 1997, in force since 1 April 1998 (AS 1998 852 856; BBl 1996 IV 525).
-[^374]: Inserted by No I of the FA of 10 Oct. 1997, in force since 1 April 1998 (AS 1998 852 856; BBl 1996 IV 525).
-[^375]: Originally No 2.
-[^376]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
-[^377]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^351]: Inserted by Art. 1 of the FA of 18 June 1993 (AS 1994 2887; BBl 1992 III 269). Amended by No I 1 of the FA of 14 Dec. 2018 (Discrimination and Incitement to Hatred on the Grounds of Sexual Orientation), in force since 1 July 2020 (AS 2020 1609; BBl 2018 3773 5231).
+[^352]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^353]: Amended by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^354]: Inserted by No I of the FA of 24 March 2000 (AS 2000 2725; BBl 1999 5327). Amended by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^355]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^356]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^357]: Geneva Convention of 12 Aug. 1949 for the Amelioration of the Condition of the Wounded and Sick in Armed Forces in the Field (GA I), SR 0.518.12; Geneva Convention of 12 Aug. 1949 for the Amelioration of the Condition of the Wounded and Sick and Shipwrecked Members of Armed Forces at Sea (GA II), SR 0.518.23; Geneva Convention of 12 Aug. 1949 relative to the Treatment of Prisoners of War (GA III), SR 0.518.42; Geneva Convention of 12 Aug. 1949 relative to the Protection of Civilian Persons in Time of War (GA IV), SR 0.518.51.
+[^358]: SR 0.120
+[^359]: Amended by No I 1 of the FA of 16 June 2023 on a Revision of the Law on Sex Offences, in force since 1 July 2024 (AS 2024 27; BBl 2018 2827; 2022 687, 1011).
+[^360]: Inserted by No I 1 of the FA of 18 June 2010 on the Amendment of Federal Legislation in Implementation of the Rome Statue of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^361]: SR 312.0
+[^362]: SR 170.32
+[^363]: SR 171.10
+[^364]: SR 172.010
+[^365]: SR 173.110
+[^366]: SR 173.32
+[^367]: SR 173.41
+[^368]: SR 173.71
+[^369]: SR 101
+[^370]: SR 131.211/.235
+[^371]: Term in accordance with No II 1 para. 11 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979). This amendment has been taken into account throughout the Second Book.
+[^372]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
+[^373]: Inserted by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 I 1249).
+[^374]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^375]: Amended by No I of the FA of 10 Oct. 1997, in force since 1 April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^376]: Inserted by No I of the FA of 10 Oct. 1997, in force since 1 April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^377]: Originally No 2.
 [^378]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
-[^379]: Third paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^379]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
 [^380]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
-[^381]: Fourth paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^381]: Third paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^382]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
-[^383]: SR 101
-[^384]: SR 131.211/.235
-[^385]: Inserted by No I of the FA of 5 Oct 1950 (AS 1951 1; BBl 1949 I 1249). Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^386]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^387]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^383]: Fourth paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^384]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
+[^385]: SR 101
+[^386]: SR 131.211/.235
+[^387]: Inserted by No I of the FA of 5 Oct 1950 (AS 1951 1; BBl 1949 I 1249). Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^388]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^389]: Inserted by Art. 88 No I of the FA of 17 Dec. 1976 on Political Rights, in force since 1 July 1978 (AS 1978 688; BBl 1975 I 1317).
-[^390]: Repealed by No I of the FA of 18 March 1971, with effect from 1 July 1971 (AS 1971 777; BBl 1965 I 561).
-[^391]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^392]: SR 742.101
-[^393]: SR 745.1
-[^394]: [AS 2009 5597, 6019; 2012 5619 No I 5; 2013 1603. AS 2016 1845 Annex No I 1]. See now: the FA of 25 Sept. 2015 (SR 742.41).
-[^395]: SR 745.2
-[^396]: Second paragraph amended by Art. 11 para. 2 of the FA of 18 June 2010 on the Security Units of Public Transport Companies, in force since 1 Oct. 2011 (AS 2011 3961; BBl 2010 891 915).
-[^397]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^398]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
-[^399]: SR 742.101
-[^400]: SR 745.1
-[^401]: [AS 2009 5597, 6019; 2012 5619 No I 5; 2013 1603. AS 2016 1845 Annex No I 1]. See now: the FA of 25 Sept. 2015 (SR 742.41).
-[^402]: SR 745.2
-[^403]: Amended by Art. 11 para. 2 of the FA of 18 June 2010 on the Security Units of Public Transport Companies, in force since 1 Oct. 2011 (AS 2011 3961; BBl 2010 891 915).
-[^404]: Repealed by No I 1 of the FA of 22 Dec. 1999, with effect from 1 May 2000 (Revision of the Criminal Law on Corruption; AS 2000 1121; BBl 1999 5497).
-[^405]: Amended by No I of the FA of 16 June 2017 (Publication of Official Secret Proceedings), in force since 1 March 2018 (AS 2018 567; BBl 2016 7329 7575).
-[^406]: Inserted by No I of the FA of 10 Oct. 1997 (AS 1998 852; BBl 1996 IV 525). Amended by No I of the FA of 16 June 2017 (Publication of Official Secret Proceedings), in force since 1 March 2018 (AS 2018 567; BBl 2016 7329 7575).
-[^407]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^408]: SR 321.0
-[^409]: SR 311.1
-[^410]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
-[^411]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
-[^412]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
-[^413]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 19491 1249).
-[^414]: Amended by No I of the FA of 22 March 2002 (Limitation of the Right to Prosecute), in force since 1 Oct. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
-[^415]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^416]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^417]: Part of sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^418]: Inserted by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
-[^419]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^420]: Inserted by No I of the FA of 23 March 1990, in force since 1 Aug. 1990 (AS 1990 1077 1078; BBl 1989 II 1061).
-[^421]: Amended by No I 4 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^422]: SR 642.11
-[^423]: SR 642.14
-[^424]: Inserted by No I 4 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605). See also the transitional provision to this amendment at the end of the text.
-[^425]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^426]: Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^427]: Corrected by the Drafting Committee of the Federal Assembly (Art. 33 ParlPA; AS 1974 1051).
-[^428]: Amended by No I of the FA of 18 March 1994, in force since 1 Aug. 1994 (AS 1994 1614 1618; BBl 1993 III 277).
-[^429]: Inserted by No I of the FA of 23 March 1990, in force since 1 Aug. 1990 (AS 1990 1077 1078; BBl 1989 II 1061).
-[^430]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^431]: Inserted by No I of the FA of 18 March 1994 (AS 1994 1614; BBl 1993 III 277). Amended by No I 4 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^432]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^433]: Inserted by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^389]: Penalties revised by No II 1 of the FA of 19 June 2015 (Amendment to the Law on Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^390]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^391]: Inserted by Art. 88 No I of the FA of 17 Dec. 1976 on Political Rights, in force since 1 July 1978 (AS 1978 688; BBl 1975 I 1317).
+[^392]: Repealed by No I of the FA of 18 March 1971, with effect from 1 July 1971 (AS 1971 777; BBl 1965 I 561).
+[^393]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^394]: SR 742.101
+[^395]: SR 745.1
+[^396]: [AS 2009 5597, 6019; 2012 5619 No I 5; 2013 1603. AS 2016 1845 Annex No I 1]. See now: the FA of 25 Sept. 2015 (SR 742.41).
+[^397]: SR 745.2
+[^398]: Second paragraph amended by Art. 11 para. 2 of the FA of 18 June 2010 on the Security Units of Public Transport Companies, in force since 1 Oct. 2011 (AS 2011 3961; BBl 2010 891 915).
+[^399]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^400]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
+[^401]: SR 742.101
+[^402]: SR 745.1
+[^403]: [AS 2009 5597, 6019; 2012 5619 No I 5; 2013 1603. AS 2016 1845 Annex No I 1]. See now: the FA of 25 Sept. 2015 (SR 742.41).
+[^404]: SR 745.2
+[^405]: Amended by Art. 11 para. 2 of the FA of 18 June 2010 on the Security Units of Public Transport Companies, in force since 1 Oct. 2011 (AS 2011 3961; BBl 2010 891 915).
+[^406]: Repealed by No I 1 of the FA of 22 Dec. 1999, with effect from 1 May 2000 (Revision of the Criminal Law on Corruption; AS 2000 1121; BBl 1999 5497).
+[^407]: Amended by No I of the FA of 16 June 2017 (Publication of Official Secret Proceedings), in force since 1 March 2018 (AS 2018 567; BBl 2016 7329 7575).
+[^408]: Inserted by No I of the FA of 10 Oct. 1997 (AS 1998 852; BBl 1996 IV 525). Amended by No I of the FA of 16 June 2017 (Publication of Official Secret Proceedings), in force since 1 March 2018 (AS 2018 567; BBl 2016 7329 7575).
+[^409]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^410]: SR 321.0
+[^411]: SR 311.1
+[^412]: Amended by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders, in force since 1 Jan. 2015 (AS 2014 2055; BBl 2012 8819).
+[^413]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
+[^414]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 1949 1 1249).
+[^415]: Amended by No I of the FA of 5 Oct. 1950, in force since 5 Jan. 1951 (AS 1951 1 16; BBl 19491 1249).
+[^416]: Amended by No I of the FA of 22 March 2002 (Limitation of the Right to Prosecute), in force since 1 Oct. 2002 (AS 2002 2986 2988; BBl 2002 2673 1649).
+[^417]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^418]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^419]: Part of sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^420]: Inserted by No I of the FA of 9 Oct. 1981, in force since 1 Oct. 1982 (AS 1982 1530 1534; BBl 1980 I 1241).
+[^421]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^422]: Inserted by No I of the FA of 23 March 1990, in force since 1 Aug. 1990 (AS 1990 1077 1078; BBl 1989 II 1061).
+[^423]: Amended by No I 4 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^424]: SR 642.11
+[^425]: SR 642.14
+[^426]: Inserted by No I 4 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605). See also the transitional provision to this amendment at the end of the text.
+[^427]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^428]: Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^429]: Corrected by the Drafting Committee of the Federal Assembly (Art. 33 ParlPA; AS 1974 1051).
+[^430]: Amended by No I of the FA of 18 March 1994, in force since 1 Aug. 1994 (AS 1994 1614 1618; BBl 1993 III 277).
+[^431]: Inserted by No I of the FA of 23 March 1990, in force since 1 Aug. 1990 (AS 1990 1077 1078; BBl 1989 II 1061).
+[^432]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^433]: Inserted by No I of the FA of 18 March 1994 (AS 1994 1614; BBl 1993 III 277). Amended by No I 4 of the FA of 12 Dec. 2014 on the Implementation of the 2012 Revision of the Recommendations of the Financial Action Task Force, in force since 1 Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^434]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^435]: Inserted by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^436]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^437]: Amended by No I 1 of the FA of 22 June 2001 (Offences against the Administration of Justice before International Courts), in force since 1 July 2002 (AS 2002 1491 1492; BBl 2001 391).
-[^438]: Second paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^439]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^440]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^436]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^437]: Inserted by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^438]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^439]: Amended by No I 1 of the FA of 22 June 2001 (Offences against the Administration of Justice before International Courts), in force since 1 July 2002 (AS 2002 1491 1492; BBl 2001 391).
+[^440]: Second paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^441]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^442]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^443]: Repealed by No I 1 of the FA of 22 Dec. 1999, with effect from 1 May 2000 (Revision of the Criminal Law on Corruption; AS 2000 1121; BBl 1999 5497).
-[^444]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
-[^445]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^446]: Inserted by Art. 24 No 1 of the FA of 20 June 2003 on Covert Investigations, in force since 1 Jan. 2005 (AS 2004 1409; BBl 1998 4241). Amended by Annex No 3 of the FA of 23 Dec. 2011, in force since 16 July 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841).
-[^447]: SR 121
-[^448]: Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
-[^449]: Amended by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^450]: SR 312.2
-[^451]: Inserted by Annex No 3 of the FA of 23 Dec. 2011 on Extra-Procedural Witness Protection, in force since 1 Jan. 2013 (AS 2012 6715; BBl 2011 1).
-[^452]: Second paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^453]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^454]: Amended by Annex 1 No 7 of the Information Security Act of 18 Dec. 2020, in force since 1 Jan. 2023 (AS 2022 232, 750; BBl 2017 2953).
-[^455]: SR 220
-[^456]: Amended by Annex No 1 of the Healthcare Occupations Act of 30 Sept. 2016, in force since 1 Feb. 2020 (AS 2020 57; BBl 2015 8715).
-[^457]: Amended by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^458]: Inserted by Annex No 4 of the FA of 19 June 1992 on Data Protection (AS 1993 1945; BBl 1988 II 413). Amended by Annex No 2 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^459]: SR 810.30
-[^460]: Inserted by Annex No 2 of the Telecommunications Act of 30 April 1997, in force since 1 Jan. 1998 (AS 1997 2187; BBl 1996 III 1405).
-[^461]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^462]: Amended by No I of the FA of 10 Oct. 1997, in force since 1 April 1998 (AS 1998 852 856; BBl 1996 IV 525).
-[^463]: Part of sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^464]: Part of sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^465]: Inserted by No I of the FA of 10 Oct. 1997 (AS 1998 852 856; BBl 1996 IV 525). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^466]: Inserted by No I 1 of the FA of 22 Dec. 1999 (Revision of the Criminal Law on Corruption), in force since 1 May 2000 (AS 2000 1121 1126; BBl 1999 5497).
-[^467]: Amended by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
-[^468]: Amended by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
-[^469]: Paragraph inserted by Art. 2 No 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Criminal Law Convention and the Additional Protocol of the Council of Europe on Corruption, in force since 1 July 2006 (AS 2006 2371 2374; BBl 2004 6983).
+[^443]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^444]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^445]: Repealed by No I 1 of the FA of 22 Dec. 1999, with effect from 1 May 2000 (Revision of the Criminal Law on Corruption; AS 2000 1121; BBl 1999 5497).
+[^446]: Amended by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
+[^447]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^448]: Inserted by Art. 24 No 1 of the FA of 20 June 2003 on Covert Investigations, in force since 1 Jan. 2005 (AS 2004 1409; BBl 1998 4241). Amended by Annex No 3 of the FA of 23 Dec. 2011, in force since 16 July 2012 (AS 2012 3745; BBl 2007 5037, 2010 7841).
+[^449]: SR 121
+[^450]: Amended by Annex No II 2 of the FedD of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^451]: Amended by Annex No II 5 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^452]: SR 312.2
+[^453]: Inserted by Annex No 3 of the FA of 23 Dec. 2011 on Extra-Procedural Witness Protection, in force since 1 Jan. 2013 (AS 2012 6715; BBl 2011 1).
+[^454]: Second paragraph amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^455]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^456]: Amended by Annex 1 No 7 of the Information Security Act of 18 Dec. 2020, in force since 1 Jan. 2023 (AS 2022 232, 750; BBl 2017 2953).
+[^457]: SR 220
+[^458]: Amended by Annex No 1 of the Healthcare Occupations Act of 30 Sept. 2016, in force since 1 Feb. 2020 (AS 2020 57; BBl 2015 8715).
+[^459]: Amended by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), in force since 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^460]: Inserted by Annex No 4 of the FA of 19 June 1992 on Data Protection (AS 1993 1945; BBl 1988 II 413). Amended by Annex No 2 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^461]: SR 810.30
+[^462]: Inserted by Annex No 2 of the Telecommunications Act of 30 April 1997, in force since 1 Jan. 1998 (AS 1997 2187; BBl 1996 III 1405).
+[^463]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^464]: Amended by No I of the FA of 10 Oct. 1997, in force since 1 April 1998 (AS 1998 852 856; BBl 1996 IV 525).
+[^465]: Part of sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^466]: Part of sentence amended by No II 2 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^467]: Inserted by No I of the FA of 10 Oct. 1997 (AS 1998 852 856; BBl 1996 IV 525). Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^468]: Inserted by No I 1 of the FA of 22 Dec. 1999 (Revision of the Criminal Law on Corruption), in force since 1 May 2000 (AS 2000 1121 1126; BBl 1999 5497).
+[^469]: Amended by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
 [^470]: Amended by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
-[^471]: Inserted by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
-[^472]: Inserted by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
-[^473]: Originally Title 19.
-[^474]: Amended by Annex No 8 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
-[^475]: SR 281.1
-[^476]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^477]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^478]: Amended by Annex No 8 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
-[^479]: SR 281.1
-[^480]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^481]: Inserted by No III 2 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
-[^482]: SR 220
+[^471]: Paragraph inserted by Art. 2 No 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Criminal Law Convention and the Additional Protocol of the Council of Europe on Corruption, in force since 1 July 2006 (AS 2006 2371 2374; BBl 2004 6983).
+[^472]: Amended by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
+[^473]: Inserted by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
+[^474]: Inserted by No I of the FA of 25 Sept. 2015 (Criminal Law on Corruption), in force since 1 July 2016 (AS 2016 1287; BBl 2014 3591).
+[^475]: Originally Title 19.
+[^476]: Amended by Annex No 8 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
+[^477]: SR 281.1
+[^478]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^479]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^480]: Amended by Annex No 8 of the FA of 16 Dec. 1994, in force since 1 Jan. 1997 (AS 1995 1227 1307; BBl 1991 III 1).
+[^481]: SR 281.1
+[^482]: Amended by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^483]: Inserted by No III 2 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
 [^484]: SR 220
-[^485]: Originally Article 325bis. Inserted by No II Art. 4 of the FA of 15 Dec. 1989 on the Amendment of the CO (Leases and Tenancies) (AS 1990 802; BBl 1985 I 1389 at the end, final provisions on Titles VIII and VIIIbis). Amended by No III 2 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
+[^485]: Inserted by No III 2 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
 [^486]: SR 220
-[^487]: Footnote relevant to German text only.
-[^488]: Repealed by No II 3 of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^489]: Amended by No III 2 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
-[^490]: Inserted by No II Art. 4 of the FA of 15 Dec. 1989 on the Amendment of the CO (Leases and Tenancies), in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1389 at the end, final provisions on Titles VIII and VIIIbis).
-[^491]: Footnote relevant to German text only.
-[^492]: Amended by No III 2 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
+[^487]: Originally Article 325bis. Inserted by No II Art. 4 of the FA of 15 Dec. 1989 on the Amendment of the CO (Leases and Tenancies) (AS 1990 802; BBl 1985 I 1389 at the end, final provisions on Titles VIII and VIIIbis). Amended by No III 2 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
+[^488]: SR 220
+[^489]: Footnote relevant to German text only.
+[^490]: Repealed by No II 3 of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^491]: Amended by No III 2 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
+[^492]: Inserted by No II Art. 4 of the FA of 15 Dec. 1989 on the Amendment of the CO (Leases and Tenancies), in force since 1 July 1990 (AS 1990 802; BBl 1985 I 1389 at the end, final provisions on Titles VIII and VIIIbis).
 [^493]: Footnote relevant to German text only.
-[^494]: Inserted by No I of the FA of 17 June 1994 (AS 1994 2290; BBl 1991 II 969). Amended by Annex No 5 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies Limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^495]: Corrected by the Drafting Committee of the Federal Assembly (Art. 58 para. 2 ParlA; SR 171.10).
-[^496]: Inserted by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
-[^497]: Amended by No I 2 of the FA of 21 June 2019 on Implementing the Recommendations of the Global Forum on Transparency and Transfer of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^498]: SR 220
-[^499]: Inserted by No I 2 of the FA of 21 June 2019 on Implementing the Recommendations of the Global Forum on Transparency and Transfer of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^494]: Amended by No III 2 of the FA of 19 June 2020 (Indirect Counter-Proposal to the Popular Initiative "For responsible businesses – protecting human rights and the environment"), in force since 1 Jan. 2022 (AS 2021 846; BBl 2017 399).
+[^495]: Footnote relevant to German text only.
+[^496]: Inserted by No I of the FA of 17 June 1994 (AS 1994 2290; BBl 1991 II 969). Amended by Annex No 5 of the FA of 16 Dec. 2005 (Law on Limited Liability Companies and Amendments to the Law on Companies Limited by Shares, Cooperatives, the Commercial Register and Business Names), in force since 1 Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^497]: Corrected by the Drafting Committee of the Federal Assembly (Art. 58 para. 2 ParlA; SR 171.10).
+[^498]: Inserted by No I of the FA of 17 June 1994, in force since 1 Jan. 1995 (AS 1994 2290 2307; BBl 1991 II 969).
+[^499]: Amended by No I 2 of the FA of 21 June 2019 on Implementing the Recommendations of the Global Forum on Transparency and Transfer of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
 [^500]: SR 220
-[^501]: SR 951.31
-[^502]: Inserted by Annex 1 No 2 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^503]: RS 210
-[^504]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^505]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^506]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^501]: Inserted by No I 2 of the FA of 21 June 2019 on Implementing the Recommendations of the Global Forum on Transparency and Transfer of Information for Tax Purposes, in force since 1 Nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^502]: SR 220
+[^503]: SR 951.31
+[^504]: Inserted by Annex 1 No 2 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^505]: RS 210
+[^506]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^507]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^508]: Amended by No III of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^509]: SR 313.0
-[^510]: Repealed by No I 5 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, with effect from 1 July 2023 (AS 2023 254; BBl 2018 2827).
-[^511]: Inserted by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^512]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^513]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^514]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^515]: Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^516]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^517]: SR 235.1
-[^518]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^519]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^520]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^521]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^522]: Abbreviation in accordance with Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941). This amendment has been made in the provisions specified in the AS.
-[^523]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^524]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^508]: Penalties revised by No II 1 para. 16 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^509]: Repealed by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^510]: Amended by No III of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^511]: SR 313.0
+[^512]: Repealed by No I 5 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, with effect from 1 July 2023 (AS 2023 254; BBl 2018 2827).
+[^513]: Inserted by No I 1 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^514]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^515]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^516]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^517]: Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+[^518]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^519]: SR 235.1
+[^520]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^521]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^522]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^523]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^524]: Abbreviation in accordance with Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941). This amendment has been made in the provisions specified in the AS.
 [^525]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
 [^526]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^527]: SR 235.1
-[^528]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^529]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^530]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^531]: SR 235.1
-[^532]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^533]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^534]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^535]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^527]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^528]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^529]: SR 235.1
+[^530]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^531]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^532]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^533]: SR 235.1
+[^534]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^535]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^536]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^537]: SR 351.1
-[^538]: SR 235.1
-[^539]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^540]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^541]: Amended by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^542]: The name of this administrative unit was changed in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
-[^543]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23 Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^544]: SR 361
-[^545]: SR 142.31
-[^546]: SR 142.20
-[^547]: SR 631.0
-[^548]: SR 363
-[^549]: Amended by Annex No 1 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
-[^550]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^551]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^552]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
-[^553]: Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^554]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^555]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
-[^556]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 1 Sept. 2023 (AS 2021 365; 2022 491; BBl 2020 3465).
-[^557]: SR 0.360.268.2
-[^558]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^559]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^560]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
-[^561]: SR 0.360.268.2
-[^562]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965).
-[^563]: Agreement of 26 Oct. 2004 between the Swiss Confederation, the European Union and the European Community on the Association of that State with the Implementation, Application and Development of the Schengen Acquis (SR 0.362.31); Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of Denmark on the Establishment of Rights and Obligations between these two States with a view to Cooperation on Schengen (SR 0.362.33); Agreement of 17 Dec. 2004 between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway (SR 0.362.32).
-[^564]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin (AS 2008 447 2179; BBl 2004 5965). Repealed by Annex 2 No II of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^565]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965).
-[^566]: Amended by Annex 1 No 4 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365, 2022 638; BBl 2020 3465).
-[^567]: Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters (AS 2010 3387; BBl 2009 6749). Repealed by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, with effect from 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^568]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^569]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
-[^570]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). Revised by the Federal Assembly Drafting Committee on 20 Feb. 2013 (AS 2013 845).
-[^571]: Repealed by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), with effect from 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^572]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^573]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders (AS 2014 2055; BBl 2012 8819). Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^537]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^538]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^539]: SR 351.1
+[^540]: SR 235.1
+[^541]: Amended by Annex 1 No II 26 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^542]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^543]: Amended by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, in force since 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^544]: The name of this administrative unit was changed in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
+[^545]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23 Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^546]: SR 361
+[^547]: SR 142.31
+[^548]: SR 142.20
+[^549]: SR 631.0
+[^550]: SR 363
+[^551]: Amended by Annex No 1 of the FA of 17 Dec. 2021, in force since 1 Aug. 2023 (AS 2023 309; BBl 2021 44).
+[^552]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^553]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^554]: Inserted by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 23. Jan. 2023 (AS 2021 365; 2022 638; BBl 2020 3465).
+[^555]: Repealed by Annex 1 No 5 of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+[^556]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^557]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
+[^558]: Amended by Annex 2 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 1 Sept. 2023 (AS 2021 365; 2022 491; BBl 2020 3465).
+[^559]: SR 0.360.268.2
+[^560]: Inserted by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^561]: Amended by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^562]: Inserted by Art. 2 of the FedD of 7 Oct. 2005 on the Approval and Implementation of the Agreement between Switzerland and Europol, in force since 1 April 2006 (AS 2006 1017 1018; BBl 2005 983).
+[^563]: SR 0.360.268.2
+[^564]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965).
+[^565]: Agreement of 26 Oct. 2004 between the Swiss Confederation, the European Union and the European Community on the Association of that State with the Implementation, Application and Development of the Schengen Acquis (SR 0.362.31); Agreement of 28 April 2005 between the Swiss Confederation and the Kingdom of Denmark on the Establishment of Rights and Obligations between these two States with a view to Cooperation on Schengen (SR 0.362.33); Agreement of 17 Dec. 2004 between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway (SR 0.362.32).
+[^566]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin (AS 2008 447 2179; BBl 2004 5965). Repealed by Annex 2 No II of the FA of 13 June 2008 on the Federal Police Information System, with effect from 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+[^567]: Inserted by Art. 3 No 4 of the FedD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 1 June 2008 (AS 2008 447 2179; BBl 2004 5965).
+[^568]: Amended by Annex 1 No 4 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365, 2022 638; BBl 2020 3465).
+[^569]: Inserted by No 4 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters (AS 2010 3387; BBl 2009 6749). Repealed by No II 2 of the FA of 28 Sept. 2018 on the implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, with effect from 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^570]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^571]: Amended by Annex No 1 of the FedD of 27 Sept. 2013 (Lanzarote Convention), in force since 1 July 2014 (AS 2014 1159; BBl 2012 7571).
+[^572]: Repealed by Annex 1 No II 8 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085). Revised by the Federal Assembly Drafting Committee on 20 Feb. 2013 (AS 2013 845).
+[^573]: Repealed by Annex No 1 of the FA of 15 Dec. 2017 (Child Protection), with effect from 1 Jan. 2019 (AS 2018 2947; BBl 2015 3431).
 [^574]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
 [^575]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders (AS 2014 2055; BBl 2012 8819). Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^576]: Inserted by No II 2 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and the Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
-[^577]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^578]: SR 312.4
-[^579]: Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^580]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^581]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
-[^582]: SR 220
-[^583]: SR 170.32
-[^584]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
-[^585]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^586]: In force since 1 Jan. 2006 in accordance with the Ordinance of 2 Dec. 2005 (AS 2005 5723)
-[^587]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
-[^588]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^589]: FA of 18 March 1971, in force since 1 July 1971 (AS 1971 777 807; BBl 1965 I 561) and for Art. 49 No 4 para. 2, 82–99, 370, 372, 373, 379 No 1 para. 2, 385 and 391 in force since 1 Jan. 1974 (AS 1973 1840). Repealed by No IV of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
-[^590]: AS 2006 3459 3535; BBl 1999 1979
-[^591]: AS 1971 777
-[^592]: BS 3 203
-[^593]: AS 1951 1
+[^576]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^577]: Inserted by No I 1 of the FA of 13 Dec. 2013 on Activity Prohibition Orders and Contact Prohibition and Exclusion Orders (AS 2014 2055; BBl 2012 8819). Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^578]: Inserted by No II 2 of the FA of 6 Oct. 2006 on the New System of Financial Equalisation and the Division of Tasks between the Confederation and the Cantons (NFA), in force since 1 Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+[^579]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^580]: SR 312.4
+[^581]: Inserted by Annex No 1 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^582]: Amended by No I 1 of the FA of 19 June 2015 (Amendments to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^583]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
+[^584]: SR 220
+[^585]: SR 170.32
+[^586]: Amended by No II 2 of the FA of 17 March 2017 (Creation of an Appeals Chamber in the Federal Criminal Court), in force since 1 Jan. 2019 (AS 2017 5769; BBl 2013 7109, 2016 6199).
+[^587]: Amended by Annex No 18 of the Same-Sex Partnership Act of 18 June 2004, in force since 1 Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^588]: In force since 1 Jan. 2006 in accordance with the Ordinance of 2 Dec. 2005 (AS 2005 5723)
+[^589]: Inserted by No I of the FA of 21 Dec. 2007 (Indefinite Incarceration of Extremely Dangerous Offenders), in force since 1 Aug. 2008 (AS 2008 2961 2964; BBl 2006 889).
+[^590]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^591]: FA of 18 March 1971, in force since 1 July 1971 (AS 1971 777 807; BBl 1965 I 561) and for Art. 49 No 4 para. 2, 82–99, 370, 372, 373, 379 No 1 para. 2, 385 and 391 in force since 1 Jan. 1974 (AS 1973 1840). Repealed by No IV of the FA of 13 Dec. 2002, with effect from 1 Jan. 2007 (AS 2006 3459 3535; BBl 1999 1979).
+[^592]: AS 2006 3459 3535; BBl 1999 1979
+[^593]: AS 1971 777
 [^594]: BS 3 203
-[^595]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
-[^596]: AS 1971 777
-[^597]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
-[^598]: AS 2015 1623; BBl 2014 889 913
-[^599]: AS 2015 1389; BBl 2014 605
-[^600]: AS 2016 1249; BBl 2012 4721
+[^595]: AS 1951 1
+[^596]: BS 3 203
+[^597]: Amended by No I of the FA of 24 March 2006 (Revision of the Law on Sanctions and the Register of Convictions), in force since 1 Jan. 2007 (AS 2006 3539 3544; BBl 2005 4689).
+[^598]: AS 1971 777
+[^599]: Repealed by Annex 1 No 3 of the Criminal Records Register Act of 17 June 2016, with effect from 23 Jan. 2023 (AS 2022 600; BBl 2014 5713).
+[^600]: AS 2015 1623; BBl 2014 889 913
+[^601]: AS 2015 1389; BBl 2014 605
+[^602]: AS 2016 1249; BBl 2012 4721
