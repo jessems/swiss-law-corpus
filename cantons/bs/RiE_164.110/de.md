@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 164.110"
 title: "Reglement über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/240910/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4914"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ RiE 164.110
 Reglement über das Gehalt der Mitarbeiterinnen und Mitarbeiter der
 Gemeinde Riehen
 (Lohnreglement)
-Vom 9. Dezember 2008 (Stand 1. Januar 2024)
+Vom 9. Dezember 2008 (Stand 1. Januar 2025)
 Der Gemeinderat Riehen,
 gestützt auf die Lohnordnung vom 24. September 2008 1),
 erlässt folgendes Reglement:
@@ -678,8 +678,8 @@ b)
 die Aufbewahrung der Leistungsbeurteilungen und Akteneinsicht;
 c)
 die Ausrichtung von Anerkennungsprämien für betriebliche Verbesserungsvorschläge;
-d)
-die Vergünstigung der Dienstwohnungen.
+d) *
+…
 1
 
 VI. Rechtsmittel und Verfahren
@@ -1711,6 +1711,16 @@ aufgehoben
 
 KB 16.12.2023
 
+17.12.2024
+
+01.01.2025
+
+§ 38 Abs. 1, lit. d)
+
+aufgehoben
+
+KB 21.12.2024
+
 16
 
 RiE 164.110
@@ -2168,6 +2178,16 @@ geändert
 
 KB 29.06.2016
 
+§ 38 Abs. 1, lit. d)
+
+17.12.2024
+
+01.01.2025
+
+aufgehoben
+
+KB 21.12.2024
+
 § 40 Abs. 1
 
 07.12.2021
@@ -2188,16 +2208,6 @@ aufgehoben
 
 KB 16.12.2023
 
-Titel a)
-
-07.07.2015
-
-01.08.2015
-
-eingefügt
-
-KB 18.07.2015
-
 17
 
 RiE 164.110
@@ -2212,6 +2222,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Titel a)
+
+07.07.2015
+
+01.08.2015
+
+eingefügt
+
+KB 18.07.2015
 
 § 53 Abs. 1
 
