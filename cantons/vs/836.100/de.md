@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.100"
 title: "Kantonale Verordnung über die Familienzulagen"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.100/versions/3104/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.100/versions/3394/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18938"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung über die Familienzulagen
 
 (kFamZV)
 
-vom 14.01.2009 (Stand 01.01.2023)
+vom 14.01.2009 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -23,9 +23,9 @@ eingesehen das Bundesgesetz über die Familienzulagen vom 24. März 2006 (FamZG)
 
 eingesehen das Ausführungsgesetz zum Bundesgesetz über die Familienzulagen vom 11. September 2008 (AGFamZG);
 
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
+auf auf Antrag des für die Gesundheit zuständigen Departements, \*
 
-beschliesst:
+verordnet:
 
 # 1 Allgemeine Bestimmungen
 
@@ -314,6 +314,8 @@ beschliesst:
 - a) die zur Verfügung stehenden finanziellen Mittel;
 - b) die familiären Verhältnisse der betreffenden Personen.
 
+<sup>3</sup> Die Bezüger von Ergänzungsleistungen haben keinen Anspruch auf eine Haushaltszulage. \*
+
 ###### Art. 45a \* Bezüger der einmaligen Hilfe für kranke oder verletzte Kinder
 
 <sup>1</sup> Anspruch auf die einmalige Hilfe haben die im Kanton wohnhaften Eltern, deren erforderliche Anwesenheit bei einem kranken oder verletzen Kind durch eine deutliche Lohnreduzierung oder zusätzliche Lasten finanzielle Schwierigkeiten für die Familie mit sich bringt.
@@ -325,6 +327,12 @@ beschliesst:
 ###### Art. 45b \* Bezüger der Geburts- oder Adoptionszulage für arbeitslose Personen
 
 <sup>1</sup> Anspruch auf die Geburts- oder Adoptionszulage haben die im Kanton wohnhaften Eltern mit Bezugsberechtigung auf Arbeitslosengeld, von denen keine der Personen das Anrecht auf eine Geburts- oder Adoptionszulage für das Kind geltend machen kann.
+
+###### Art. 45c \* Bezüger für die Unterstützung bei Zahnarztkosten
+
+<sup>1</sup> Anspruch auf Unterstützung bei Zahnarztkosten haben im Kanton wohnhafte Bezüger von Haushaltszulagen, welche die vom Staatsrat festgelegten Einkommensgrenzen nicht überschreiten, sofern sie nicht Sozialhilfe beziehen.
+
+<sup>2</sup> Der Staatsrat legt jährlich die Einkommensgrenzen fest, welche zum Bezug der Unterstützung berechtigen, wobei er sich auf die in Artikel 45 Absatz 2 erwähnten Kriterien bezieht.
 
 ###### Art. 46 \* …
 
@@ -355,6 +363,14 @@ beschliesst:
 
 <sup>3</sup> Die Hilfe ist einmalig erneuerbar, wenn die Pflege oder die Krankenhausbehandlung eine Dauer von 3 Monaten übersteigt.
 
+###### Art. 49b \*
+
+<sup>1</sup> Der Höchstbetrag pro Familie der Unterstützung darf die Grenze nicht überschreiten, die jedes Jahr vom Staatsrat unter den in Artikel 45c Absatz 3 AGFamZG genannten Bedingungen festgelegt wird.
+
+<sup>2</sup> Es können nur Zahnbehandlungen in der Schweiz berücksichtigt werden, die von den Haushaltsmitgliedern im Jahr nach dem Entscheid über die Gewährung des kantonalen Fonds (massgebliche Periode) vorgenommen wurden. Massgeblich ist die Familiensituation, welche bei der Gewährung der Haushaltshilfe vorherrscht.
+
+<sup>3</sup> Die Frist für die Einreichung der Kosten ist der 31. Dezember des Jahres, welche auf die Mitteilung des Anspruchs auf Haushaltszulage folgt.
+
 ###### Art. 50 Meldepflicht
 
 <sup>1</sup> Der Anspruchsberechtigte oder sein gesetzlicher Vertreter hat der Fondsverwaltung jede dauernde Änderung der persönlichen oder wirtschaftlichen Verhältnisse des Bezugsberechtigten mitzuteilen.
@@ -375,6 +391,12 @@ beschliesst:
 
 <sup>1</sup> Die Familien müssen bei der Fondsverwaltung ein Gesuch hinterlegen.
 
+###### Art. 52b \* Modalitäten für die Unterstützung bei Zahnarztkosten
+
+<sup>1</sup> Der Anspruch auf Unterstützung bei Zahnarztkosten wird auf der Grundlage der massgeblichen Einkommen ermittelt, welche bei der Bestimmung der Haushaltszulage berücksichtigt werden.
+
+<sup>2</sup> Haushalte, welche die vom Staatsrat festgelegten Einkommensgrenzen gemäss Artikel 45c Absatz 2 nicht überschreiten, werden ab 1. Januar nach der Mitteilung an den kantonalen Fonds über die Möglichkeit informiert, die entstandenen Zahnarztkosten einzureichen.
+
 ###### Art. 53 Zustellung
 
 <sup>1</sup> Werden Leistungen aus dem Fonds zugesprochen, erhält der Bezüger von der ausführenden Behörde eine schriftliche Mitteilung.
@@ -384,6 +406,12 @@ beschliesst:
 ###### Art. 54 Zahlung der Haushaltungszulage \*
 
 <sup>1</sup> Sofern der Anspruch auf die Leistung festgesetzt werden konnte, wird die jährliche Haushaltungszulage im Dezember ausbezahlt. Sie wird nur auf ein Post- oder Bankkonto in der Schweiz überwiesen. Wenn die Angaben des Zahlungskontos fehlen, werden die daraus entstehenden Kosten von der Zulage abgezogen.
+
+<sup>2</sup> Der Anspruch auf Leistungen erlischt zwei Jahre nach dem Ende des Jahres, für welches die Leistung geschuldet war. \*
+
+###### Art. 54a \* Auszahlung für die Unterstützung bei Zahnarztkosten
+
+<sup>1</sup> Nach der Festsetzung wird die Unterstützung bei Zahnarztkosten an dieselbe Zahlungsadresse ausbezahlt, welche in Artikel 54 für die Haushaltszulage angegeben ist.
 
 ###### Art. 55 Beiträge zur Finanzierung und Kostenentschädigung \*
 
@@ -582,12 +610,20 @@ CSW BO/Abl. 5/2009
 | 31.10.2018 | 01.01.2019 | Art. 55 Abs. 6 | eingefügt | RO/AGS 2018-064 |
 | 31.10.2018 | 01.01.2019 | Art. 70 Abs. 7 | eingefügt | RO/AGS 2018-064 |
 | 07.12.2022 | 01.01.2023 | Art. 24 Abs. 2 | eingefügt | RO/AGS 2022-100 |
+| 06.11.2024 | 01.01.2025 | Ingress | geändert | RO/AGS 2024-122 |
+| 06.11.2024 | 01.01.2025 | Art. 45 Abs. 3 | eingefügt | RO/AGS 2024-122 |
+| 06.11.2024 | 01.01.2025 | Art. 45c | eingefügt | RO/AGS 2024-122 |
+| 06.11.2024 | 01.01.2025 | Art. 49b | eingefügt | RO/AGS 2024-122 |
+| 06.11.2024 | 01.01.2025 | Art. 52b | eingefügt | RO/AGS 2024-122 |
+| 06.11.2024 | 01.01.2025 | Art. 54 Abs. 2 | eingefügt | RO/AGS 2024-122 |
+| 06.11.2024 | 01.01.2025 | Art. 54a | eingefügt | RO/AGS 2024-122 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 14.01.2009 | 01.01.2009 | Erstfassung | BO/Abl. 5/2009 |
+| Ingress | 06.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-122 |
 | Art. 4 Abs. 2 | 10.01.2013 | 01.01.2013 | eingefügt | BO/Abl. 3/2013 |
 | Art. 20 | 23.06.2010 | 01.01.2011 | totalrevidiert | BO/Abl. 27/2010 |
 | Art. 23 Abs. 1 | 10.01.2013 | 01.01.2013 | geändert | BO/Abl. 3/2013 |
@@ -602,8 +638,10 @@ CSW BO/Abl. 5/2009
 | Art. 36 Abs. 2 | 31.10.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-064 |
 | Art. 45 | 31.10.2018 | 01.01.2019 | Titel geändert | RO/AGS 2018-064 |
 | Art. 45 Abs. 1 | 31.10.2018 | 01.01.2019 | geändert | RO/AGS 2018-064 |
+| Art. 45 Abs. 3 | 06.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-122 |
 | Art. 45a | 31.10.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-064 |
 | Art. 45b | 31.10.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-064 |
+| Art. 45c | 06.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-122 |
 | Art. 46 | 23.05.2012 | 08.06.2012 | aufgehoben | BO/Abl. 23/2012 |
 | Art. 47 | 23.05.2012 | 08.06.2012 | aufgehoben | BO/Abl. 23/2012 |
 | Art. 48 | 23.05.2012 | 08.06.2012 | aufgehoben | BO/Abl. 23/2012 |
@@ -611,9 +649,13 @@ CSW BO/Abl. 5/2009
 | Art. 49 Abs. 1 | 23.05.2012 | 08.06.2012 | geändert | BO/Abl. 23/2012 |
 | Art. 49 Abs. 1 | 31.10.2018 | 01.01.2019 | geändert | RO/AGS 2018-064 |
 | Art. 49a | 31.10.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-064 |
+| Art. 49b | 06.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-122 |
 | Art. 52 | 31.10.2018 | 01.01.2019 | Titel geändert | RO/AGS 2018-064 |
 | Art. 52a | 31.10.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-064 |
+| Art. 52b | 06.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-122 |
 | Art. 54 | 31.10.2018 | 01.01.2019 | Titel geändert | RO/AGS 2018-064 |
+| Art. 54 Abs. 2 | 06.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-122 |
+| Art. 54a | 06.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-122 |
 | Art. 55 | 31.10.2018 | 01.01.2019 | Titel geändert | RO/AGS 2018-064 |
 | Art. 55 Abs. 1 | 10.01.2013 | 01.01.2013 | geändert | BO/Abl. 3/2013 |
 | Art. 55 Abs. 5 | 31.10.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-064 |
