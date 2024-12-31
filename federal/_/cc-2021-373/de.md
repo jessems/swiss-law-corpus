@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/373"
 title: "Bundesgesetz vom 19. Juni 2020 über Überbrückungsleistungen für ältere Arbeitslose (ÜLG)"
 short: "ÜLG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-373-20240101-de-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/373/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2021-373-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über Überbrückungsleistungen für ältere Arbeitslose
 
 (ÜLG)
 
-vom 19. Juni 2020 (Stand am 1. Januar 2024)
+vom 19. Juni 2020 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -120,19 +120,19 @@ Als Ausgaben werden anerkannt:
 
 - a.[^14]
   als Betrag für den allgemeinen Lebensbedarf pro Jahr:
-  - 1. bei alleinstehenden Personen: 20 100 Franken,
-  - 2. bei Ehepaaren: 30 150 Franken,
-  - 3. bei Kindern, die das 11. Altersjahr vollendet haben, aber noch minderjährig sind, oder die noch in Ausbildung stehen und weniger als 25 Jahre alt sind: 10 515 Franken; dabei gilt für die ersten zwei Kinder der volle Betrag, für zwei weitere Kinder je zwei Drittel und für die übrigen Kinder je ein Drittel dieses Betrags,
-  - 4. bei Kindern, die das 11. Altersjahr noch nicht vollendet haben: 7380 Franken; dabei gilt für das erste Kind der volle Betrag; für jedes weitere Kind reduziert er sich um einen Sechstel des vorangehenden Betrags; der Betrag für das fünfte Kind gilt auch für weitere Kinder;
+  - 1. bei alleinstehenden Personen: 20 670 Franken,
+  - 2. bei Ehepaaren: 31 005 Franken,
+  - 3. bei Kindern, die das 11. Altersjahr vollendet haben, aber noch minderjährig sind, oder die noch in Ausbildung stehen und weniger als 25 Jahre alt sind: 10 815 Franken; dabei gilt für die ersten zwei Kinder der volle Betrag, für zwei weitere Kinder je zwei Drittel und für die übrigen Kinder je ein Drittel dieses Betrags,
+  - 4. bei Kindern, die das 11. Altersjahr noch nicht vollendet haben: 7590 Franken; dabei gilt für das erste Kind der volle Betrag; für jedes weitere Kind reduziert er sich um einen Sechstel des vorangehenden Betrags; der Betrag für das fünfte Kind gilt auch für weitere Kinder;
 - b.[^15]
   der Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten; wird eine Schlussabrechnung für die Nebenkosten erstellt, so ist weder eine Nach- noch eine Rückzahlung zu berücksichtigen; als jährlicher Höchstbetrag werden anerkannt:
-  - 1. für eine allein lebende Person: 17 580 Franken in der Region 1, 17 040 Franken in der Region 2 und 15 540 Franken in der Region 3,
+  - 1. für eine allein lebende Person: 18 900 Franken in der Region 1, 18 300 Franken in der Region 2 und 16 680 Franken in der Region 3,
   - 2.
     bei mehreren im gleichen Haushalt lebenden Personen zusätzlich:
-    - – für die zweite Person: 3240 Franken in der Region 1, 3180 Franken in der Region 2 und 3240 Franken in der Region 3
-    - – für die dritte Person: 2280 Franken in der Region 1 und 1920 Franken in den Regionen 2 und 3
-    - – für die vierte Person: 2100 Franken in der Region 1, 1980 Franken in der Region 2 und 1680 Franken in der Region 3,
-  - 3. bei Notwendigkeit der Miete einer rollstuhlgängigen Wohnung: zusätzlich 6420 Franken;
+    - – für die zweite Person: 3420 Franken in der Region 1, 3420 Franken in der Region 2 und 3480 Franken in der Region 3
+    - – für die dritte Person: 2460 Franken in der Region 1 und 2040 Franken in den Regionen 2 und 3
+    - – für die vierte Person: 2280 Franken in der Region 1, 2160 Franken in der Region 2 und 1800 Franken in der Region 3,
+  - 3. bei Notwendigkeit der Miete einer rollstuhlgängigen Wohnung: zusätzlich 6900 Franken;
 - c. anstelle des Mietzinses der Mietwert der Liegenschaft bei Personen, die eine Liegenschaft bewohnen, an der sie oder eine andere Person, die in die Berechnung der Überbrückungsleistung eingeschlossen ist, das Eigentum, die Nutzniessung oder ein Wohnrecht haben; Buchstabe b gilt sinngemäss;
 - d. Gewinnungskosten bis zur Höhe des Bruttoerwerbseinkommens;
 - e. Gebäudeunterhaltskosten und Hypothekarzinsen bis zur Höhe des Bruttoertrages der Liegenschaft;
@@ -164,20 +164,20 @@ Für Personen, die in gemeinschaftlichen Wohnformen leben und bei denen keine ge
 
 Als Einnahmen werden angerechnet:
 
-- a. zwei Drittel der Erwerbseinkünfte in Geld oder Naturalien, soweit sie bei alleinstehenden Personen jährlich 1000 Franken und bei Ehepaaren und Personen mit minderjährigen oder noch in Ausbildung stehenden und weniger als 25 Jahre alten Kindern 1500 Franken übersteigen; das Erwerbseinkommen von Ehegatten ohne Anspruch auf Überbrückungsleistungen wird zu 80 Prozent angerechnet;
+- a.[^17] zwei Drittel der Erwerbseinkünfte in Geld oder Naturalien, soweit sie bei alleinstehenden Personen jährlich 1300 Franken und bei Ehepaaren und Personen mit minderjährigen oder noch in Ausbildung stehenden und weniger als 25 Jahre alten Kindern 1950 Franken übersteigen; das Erwerbseinkommen von Ehegatten ohne Anspruch auf Überbrückungsleistungen wird zu 80 Prozent angerechnet;
 - b. Einkünfte aus beweglichem und unbeweglichem Vermögen einschliesslich des Jahreswerts einer Nutzniessung oder eines Wohnrechts oder des Jahresmietwerts einer Liegenschaft, an der die Bezügerin oder der Bezüger oder eine andere Person, die in die Berechnung der Überbrückungsleistung eingeschlossen ist, Eigentum hat und die von mindestens einer dieser Personen bewohnt wird;
-- c. ein Fünfzehntel des Reinvermögens, soweit es bei alleinstehenden Personen 30 000 Franken, bei Ehepaaren 50 000 Franken und bei minderjährigen oder noch in Ausbildung stehenden und weniger als 25 Jahre alten Kindern 15 000 Franken übersteigt; gehört der Bezügerin oder dem Bezüger oder einer anderen Person, die in die Berechnung der Überbrückungsleistung eingeschlossen ist, eine Liegenschaft, die mindestens von einer dieser Personen bewohnt wird, so ist nur der 112 500 Franken übersteigende Wert der Liegenschaft beim Vermögen zu berücksichtigen; Solidaritätsbeiträge nach Artikel 4 Absatz 1 des Bundesgesetzes vom 30. September 2016[^17] über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 sind beim Vermögen nicht zu berücksichtigen;
+- c. ein Fünfzehntel des Reinvermögens, soweit es bei alleinstehenden Personen 30 000 Franken, bei Ehepaaren 50 000 Franken und bei minderjährigen oder noch in Ausbildung stehenden und weniger als 25 Jahre alten Kindern 15 000 Franken übersteigt; gehört der Bezügerin oder dem Bezüger oder einer anderen Person, die in die Berechnung der Überbrückungsleistung eingeschlossen ist, eine Liegenschaft, die mindestens von einer dieser Personen bewohnt wird, so ist nur der 112 500 Franken übersteigende Wert der Liegenschaft beim Vermögen zu berücksichtigen; Solidaritätsbeiträge nach Artikel 4 Absatz 1 des Bundesgesetzes vom 30. September 2016[^18] über die Aufarbeitung der fürsorgerischen Zwangsmassnahmen und Fremdplatzierungen vor 1981 sind beim Vermögen nicht zu berücksichtigen;
 - d. Renten, Pensionen und andere wiederkehrende Leistungen;
 - e. Leistungen aus Verpfründungsvertrag und ähnlichen Vereinbarungen;
 - f. Familienzulagen;
 - g. familienrechtliche Unterhaltsbeiträge;
-- h. die individuelle Prämienverbilligung nach Artikel 65 Absatz 1 des Bundesgesetzes vom 18. März 1994[^18] über die Krankenversicherung (KVG).
+- h. die individuelle Prämienverbilligung nach Artikel 65 Absatz 1 des Bundesgesetzes vom 18. März 1994[^19] über die Krankenversicherung (KVG).
 
 <sup>2</sup>
 
 Nicht angerechnet werden:
 
-- a. Verwandtenunterstützungen nach den Artikeln 328–330 des Zivilgesetzbuches[^19];
+- a. Verwandtenunterstützungen nach den Artikeln 328–330 des Zivilgesetzbuches[^20];
 - b. Unterstützungen der öffentlichen Sozialhilfe;
 - c. Hilflosenentschädigungen der Sozialversicherungen;
 - d. Stipendien und andere Ausbildungsbeihilfen für Kinder in Ausbildung unter 25 Jahre.
@@ -194,7 +194,7 @@ Der Bundesrat bestimmt:
 
 ###### Art. 12 Anpassung der Höhe der anerkannten Ausgaben und der anrechenbaren Einnahmen
 
-Bei der Neufestsetzung der Renten nach Artikel 33<sup>ter</sup> AHVG[^20] kann der Bundesrat die Höhe der anerkannten Ausgaben und der anrechenbaren Einnahmen in angemessener Weise anpassen.
+Bei der Neufestsetzung der Renten nach Artikel 33<sup>ter</sup> AHVG[^21] kann der Bundesrat die Höhe der anerkannten Ausgaben und der anrechenbaren Einnahmen in angemessener Weise anpassen.
 
 ###### Art. 13 Verzicht auf Einkünfte und Vermögenswerte
 
@@ -210,7 +210,7 @@ Bei der Neufestsetzung der Renten nach Artikel 33<sup>ter</sup> AHVG[^20] kann d
 
 <sup>2</sup> Der Anspruch auf Überbrückungsleistungen erlischt am Ende des Monats, in dem eine der Voraussetzungen nicht mehr erfüllt ist.
 
-<sup>3</sup> Der Anspruch auf Überbrückungsleistungen erlischt zudem, wenn im frühestmöglichen Zeitpunkt des Vorbezugs der Altersrente absehbar ist, dass bei Erreichen des Referenzalters ein Anspruch auf Ergänzungsleistungen gemäss ELG[^21] bestehen wird.[^22]
+<sup>3</sup> Der Anspruch auf Überbrückungsleistungen erlischt zudem, wenn im frühestmöglichen Zeitpunkt des Vorbezugs der Altersrente absehbar ist, dass bei Erreichen des Referenzalters ein Anspruch auf Ergänzungsleistungen gemäss ELG[^22] bestehen wird.[^23]
 
 ###### Art. 15 Zwangsvollstreckung und Verrechnung
 
@@ -224,13 +224,13 @@ Rückforderungen können mit folgenden Leistungen verrechnet werden:
 - b. fälligen Leistungen aufgrund anderer Sozialversicherungsgesetze, soweit diese Gesetze eine Verrechnung vorsehen;
 - c. fälligen Leistungen der beruflichen Vorsorge.
 
-<sup>3</sup> Vor der Verrechnung ist von Amtes wegen zu prüfen, ob der Erlass der Rückforderung nach Artikel 25 Absatz 1 ATSG[^23] zu gewähren ist.
+<sup>3</sup> Vor der Verrechnung ist von Amtes wegen zu prüfen, ob der Erlass der Rückforderung nach Artikel 25 Absatz 1 ATSG[^24] zu gewähren ist.
 
 <sup>4</sup> Hat eine mit der Durchführung betraute Stelle einem anderen Sozialversicherer oder einer Vorsorgeeinrichtung die Verrechnung einer fälligen Leistung angezeigt, so kann dieser Träger seine Leistung im Umfang der Verrechnung nicht mehr befreiend an die versicherte Person bezahlen.
 
 ###### Art. 16 Ausschluss des Rückgriffs
 
-Die Artikel 72–75 ATSG[^24] sind nicht anwendbar.
+Die Artikel 72–75 ATSG[^25] sind nicht anwendbar.
 
 # 5. Abschnitt: Vergütung von Krankheits- und Behinderungskosten
 
@@ -244,7 +244,7 @@ Personen, die eine jährliche Überbrückungsleistung beziehen, haben Anspruch a
 - b. Diät;
 - c. Transporte zur nächstgelegenen Behandlungsstelle;
 - d. Hilfsmittel;
-- e. die Kostenbeteiligung nach Artikel 64 KVG[^25].
+- e. die Kostenbeteiligung nach Artikel 64 KVG[^26].
 
 <sup>2</sup>
 
@@ -266,7 +266,7 @@ Krankheits- und Behinderungskosten werden vergütet, wenn:
 
 ###### Art. 19 Zuständige Organe
 
-<sup>1</sup> Für die Entgegennahme und die Prüfung der Gesuche, die Festsetzung und die Auszahlung der Überbrückungsleistungen sind die Organe gemäss Artikel 21 Absatz 2 ELG[^26] des Kantons zuständig, in dem die Bezügerin oder der Bezüger den Wohnsitz hat.
+<sup>1</sup> Für die Entgegennahme und die Prüfung der Gesuche, die Festsetzung und die Auszahlung der Überbrückungsleistungen sind die Organe gemäss Artikel 21 Absatz 2 ELG[^27] des Kantons zuständig, in dem die Bezügerin oder der Bezüger den Wohnsitz hat.
 
 <sup>2</sup> Die Buchführung, die Revision und die Haftung für Schäden durch die Organe nach Artikel 21 Absatz 2 ELG richten sich nach den jeweiligen Bestimmungen des ELG.
 
@@ -274,9 +274,9 @@ Krankheits- und Behinderungskosten werden vergütet, wenn:
 
 <sup>1</sup>
 
-Die folgenden Bestimmungen des AHVG[^27] mit ihren allfälligen Abweichungen von ATSG[^28] gelten sinngemäss für:
+Die folgenden Bestimmungen des AHVG[^28] mit ihren allfälligen Abweichungen von ATSG[^29] gelten sinngemäss für:
 
-- a. das Bearbeiten von Personendaten: Artikel 49*a**[^29]* AHVG;
+- a. das Bearbeiten von Personendaten: Artikel 49*a**[^30]* AHVG;
 - b. die Datenbekanntgabe: Artikel 50*a* AHVG;
 - c. die Zuweisung der Versichertennummer: Artikel 50*c* AHVG;
 - d. die systematische Verwendung der Versichertennummer als Sozialversicherungsnummer: Artikel 50*d* AHVG;
@@ -287,18 +287,18 @@ Die folgenden Bestimmungen des AHVG[^27] mit ihren allfälligen Abweichungen von
 
 ###### Art. 21 Meldung der Überbrückungsleistungen und Erfassung <br>im EL-Informationssystem
 
-Die Organe nach Artikel 21 Absatz 2 ELG[^30] melden die Bezügerinnen und Bezüger und die Höhe der Überbrückungsleistungen der Zentralen Ausgleichstelle nach Artikel 71 AHVG[^31] zuhanden des EL-Informationssystems nach Artikel 26*b* ELG.
+Die Organe nach Artikel 21 Absatz 2 ELG[^31] melden die Bezügerinnen und Bezüger und die Höhe der Überbrückungsleistungen der Zentralen Ausgleichstelle nach Artikel 71 AHVG[^32] zuhanden des EL-Informationssystems nach Artikel 26*b* ELG.
 
 ###### Art. 22 Zugriff auf das EL-Informationssystem
 
 Zugriff mittels Abrufverfahren auf die Daten nach Artikel 21 im EL-Informationssystem haben:
 
-- a. die Stellen nach Artikel 21 Absatz 2 ELG[^32];
+- a. die Stellen nach Artikel 21 Absatz 2 ELG[^33];
 - b. das Bundesamt für Sozialversicherungen.
 
 ###### Art. 23 Aufschiebende Wirkung
 
-Die Organe nach Artikel 21 Absatz 2 ELG[^33] können in ihrer Verfügung einer allfälligen Beschwerde die aufschiebende Wirkung entziehen, auch wenn die Verfügung auf eine Geldleistung gerichtet ist; im Übrigen gilt Artikel 55 Absätze 2–4 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^34].
+Die Organe nach Artikel 21 Absatz 2 ELG[^34] können in ihrer Verfügung einer allfälligen Beschwerde die aufschiebende Wirkung entziehen, auch wenn die Verfügung auf eine Geldleistung gerichtet ist; im Übrigen gilt Artikel 55 Absätze 2–4 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^35].
 
 ###### Art. 24 Aufsicht des Bundes
 
@@ -322,12 +322,12 @@ Die Organe nach Artikel 21 Absatz 2 ELG[^33] können in ihrer Verfügung einer a
 
 <sup>1</sup>
 
-Sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen gemäss Strafgesetzbuch[^35] vorliegt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft, wer:
+Sofern nicht ein mit höherer Strafe bedrohtes Verbrechen oder Vergehen gemäss Strafgesetzbuch[^36] vorliegt, wird mit Geldstrafe bis zu 180 Tagessätzen bestraft, wer:
 
 - a. durch unwahre oder unvollständige Angaben oder in anderer Weise von einem Kanton oder einer gemeinnützigen Institution für sich oder eine andere Person eine Leistung aufgrund dieses Gesetzes erwirkt, die ihm oder der anderen Person nicht zukommt;
 - b. durch unwahre oder unvollständige Angaben oder in anderer Weise unrechtmässig einen Beitrag aufgrund dieses Gesetzes erwirkt;
 - c. die Schweigepflicht verletzt oder bei der Durchführung dieses Gesetzes seine amtliche oder berufliche Stellung zum Nachteil Dritter oder zum eigenen Vorteil missbraucht;
-- d. die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG[^36]) verletzt.
+- d. die ihm obliegende Meldepflicht (Art. 31 Abs. 1 ATSG[^37]) verletzt.
 
 <sup>2</sup>
 
@@ -336,7 +336,7 @@ Falls nicht ein Tatbestand gemäss Absatz 1 vorliegt, wird mit Busse bis zu 5000
 - a. in Verletzung der Auskunftspflicht wissentlich unwahre Auskunft erteilt <br> oder die Auskunft verweigert;
 - b. sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder diese auf andere Weise verunmöglicht.
 
-<sup>3</sup> Artikel 90 AHVG[^37] findet Anwendung.
+<sup>3</sup> Artikel 90 AHVG[^38] findet Anwendung.
 
 # 9. Abschnitt: Verhältnis zum europäischen Recht
 
@@ -344,16 +344,16 @@ Falls nicht ein Tatbestand gemäss Absatz 1 vorliegt, wird mit Busse bis zu 5000
 
 <sup>1</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^38] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz oder eines oder mehrerer EU-Mitgliedstaaten gelten oder galten und die Staatsangehörige der Schweiz oder eines EU-Mitgliedstaates sind, auf Flüchtlinge oder Staatenlose mit Wohnort in der Schweiz oder einem EU-Mitgliedstaat sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anhang II, Abschnitt A, des Abkommens vom 21. Juni 1999[^39] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) anwendbar:
 
-- a. Verordnung (EG) Nr. 883/2004[^39];
-- b. Verordnung (EG) Nr. 987/2009[^40];
-- c. Verordnung (EWG) Nr. 1408/71[^41];
-- d. Verordnung (EWG) Nr. 574/72[^42].
+- a. Verordnung (EG) Nr. 883/2004[^40];
+- b. Verordnung (EG) Nr. 987/2009[^41];
+- c. Verordnung (EWG) Nr. 1408/71[^42];
+- d. Verordnung (EWG) Nr. 574/72[^43].
 
 <sup>2</sup>
 
-In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^43] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
+In Bezug auf Personen, für die die Rechtsvorschriften der sozialen Sicherheit der Schweiz, Islands, Norwegens oder Liechtensteins gelten oder galten und die Staatsangehörige der Schweiz, Islands, Norwegens oder Liechtensteins sind oder die als Flüchtlinge oder Staatenlose Wohnort in der Schweiz oder auf dem Gebiet Islands, Norwegens oder Liechtensteins haben, sowie auf die Familienangehörigen und Hinterlassenen dieser Personen sind auf die Leistungen im Geltungsbereich des vorliegenden Gesetzes folgende Erlasse in der für die Schweiz verbindlichen Fassung von Anlage 2 zu Anhang K des Übereinkommens vom 4. Januar 1960[^44] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) anwendbar:
 
 - a. Verordnung (EG) Nr. 883/2004;
 - b. Verordnung (EG) Nr. 987/2009;
@@ -380,7 +380,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 <sup>1</sup> Personen, die vor dem Inkrafttreten dieses Gesetzes ausgesteuert wurden, haben keinen Anspruch auf Überbrückungsleistungen.
 
-<sup>1bis</sup> …[^44]
+<sup>1bis</sup> …[^45]
 
 <sup>2</sup> Artikel 10 Absatz 1 Buchstabe c letzter Teilsatz gilt auch für Solidaritätsbeiträge, die vor dem Inkrafttreten dieses Gesetzes ausbezahlt worden sind.
 
@@ -390,7 +390,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 2021[^45]
+Datum des Inkrafttretens: 1. Juli 2021[^46]
 
 Anhang
 
@@ -400,7 +400,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^46]
+…[^47]
 
 [^1]: SR 101
 [^2]: BBl 2019 8251
@@ -415,36 +415,37 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^11]: SR 831.40
 [^12]: SR 837.0
 [^13]: SR 831.30
-[^14]: Beträge angepasst gemäss Art. 1 der V 23 vom 12. Okt. 2022 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose, in Kraft seit 1. Jan. 2023 (AS 2022 608).
-[^15]: Beträge angepasst gemäss Art. 2 der V 23 vom 12. Okt. 2022 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose, in Kraft seit 1. Jan. 2023 (AS 2022 608).
+[^14]: Beträge angepasst gemäss Art. 1 der V vom 28. Aug. 2024 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose ab dem Jahr 2025, in Kraft seit 1. Jan. 2025 (AS 2024 468).
+[^15]: Beträge angepasst gemäss Art. 2 der V vom 28. Aug. 2024 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose ab dem Jahr 2025, in Kraft seit 1. Jan. 2025 (AS 2024 468).
 [^16]: SR 831.40
-[^17]: SR 211.223.13
-[^18]: SR 832.10
-[^19]: SR 210
-[^20]: SR 831.10
-[^21]: SR 831.30
-[^22]: Fassung gemäss Anhang Ziff. 10 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305).
-[^23]: SR 830.1
+[^17]: Beträge angepasst gemäss Art. 3 Abs. 2 der V vom 28. Aug. 2024 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose ab dem Jahr 2025, in Kraft seit 1. Jan. 2025 (AS 2024 468).
+[^18]: SR 211.223.13
+[^19]: SR 832.10
+[^20]: SR 210
+[^21]: SR 831.10
+[^22]: SR 831.30
+[^23]: Fassung gemäss Anhang Ziff. 10 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305).
 [^24]: SR 830.1
-[^25]: SR 832.10
-[^26]: SR 831.30
-[^27]: SR 831.10
-[^28]: SR 830.1
-[^29]: Siehe heute: Art. 49f.
-[^30]: SR 831.30
-[^31]: SR 831.10
-[^32]: SR 831.30
+[^25]: SR 830.1
+[^26]: SR 832.10
+[^27]: SR 831.30
+[^28]: SR 831.10
+[^29]: SR 830.1
+[^30]: Siehe heute: Art. 49f.
+[^31]: SR 831.30
+[^32]: SR 831.10
 [^33]: SR 831.30
-[^34]: SR 172.021
-[^35]: SR 311.0
-[^36]: SR 830.1
-[^37]: SR 831.10
-[^38]: SR 0.142.112.681
-[^39]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit ABl. L 166 vom 30.4. 2004, S. 1; eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.1.
-[^40]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (mit Anhängen); ABl. L 284 vom 30.10.2009, S. 1; eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.11.
-[^41]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121; 2008 4219, 4273; 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
-[^42]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909; 2008 4273; 2009 621, 4845) bzw. des revidierten EFTA-Übereinkommens.
-[^43]: SR 0.632.31
-[^44]: Eingefügt durch Ziff. II 2 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Juli bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^45]: BRB vom 11. Juni 2021
-[^46]: Die Änderungen können unter AS 2021 373 konsultiert werden.
+[^34]: SR 831.30
+[^35]: SR 172.021
+[^36]: SR 311.0
+[^37]: SR 830.1
+[^38]: SR 831.10
+[^39]: SR 0.142.112.681
+[^40]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit ABl. L 166 vom 30.4. 2004, S. 1; eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.1.
+[^41]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (mit Anhängen); ABl. L 284 vom 30.10.2009, S. 1; eine unverbindliche, konsolidierte Fassung dieser Verordnung ist veröffentlicht in SR 0.831.109.268.11.
+[^42]: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2004 121; 2008 4219, 4273; 2009 4831) bzw. des revidierten EFTA-Übereinkommens.
+[^43]: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (AS 2005 3909; 2008 4273; 2009 621, 4845) bzw. des revidierten EFTA-Übereinkommens.
+[^44]: SR 0.632.31
+[^45]: Eingefügt durch Ziff. II 2 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Juli bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^46]: BRB vom 11. Juni 2021
+[^47]: Die Änderungen können unter AS 2021 373 konsultiert werden.
