@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.100/versions/1967/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/641.100/versions/2022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32115"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die direkten Steuern
 
-Vom 20.03.2000 (Stand 01.01.2024)
+Vom 20.03.2000 (Stand 01.01.2025)
 
 Der Kantonsrat Schaffhausen,
 
@@ -356,7 +356,15 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 <sup>2</sup> Als Einkünfte aus der beruflichen Vorsorge gelten insbesondere Leistungen aus Vorsorgekassen, aus Spar- und Gruppenversicherungen sowie aus Freizügigkeitspolicen.
 
-<sup>3</sup> Leibrenten sowie Einkünfte aus Verpfründung sind zu 40% steuerbar.
+<sup>3</sup> Leibrentenversicherungen sowie Leibrenten- und Verpfründungsverträge sind im Umfang ihres Ertragsanteils steuerbar. Dieser bestimmt sich wie folgt: \*
+
+- a) \* Bei garantierten Leistungen aus Leibrentenversicherungen, die dem Versicherungsvertragsgesetz vom 2. April 1908 (VVG) unterstehen, ist der im Zeitpunkt des Vertragsabschlusses auf der Grundlage von Art. 36 Abs. 1 des Versicherungsaufsichtsgesetzes vom 17. Dezember 2004 bestimmte maximale technische Zinssatz (m) während der gesamten Vertragsdauer massgebend:
+  -  Ist dieser Zinssatz grösser als null, so berechnet sich der Ertragsanteil, auf den nächstliegenden ganzen Prozentwert auf- oder abgerundet, wie folgt: Ertragsanteil = [1 - ((1 + m)^22 - 1) / (22 × m × (1 + m)^23)] × 100%
+  -  Ist dieser Zinssatz negativ oder null, so beträgt der Ertragsanteil null Prozent.
+- b) \* Bei Überschussleistungen aus Leibrentenversicherungen, die dem VVG unterstehen, entspricht der Ertragsanteil 70 Prozent dieser Leistungen.
+- c) \* Bei Leistungen aus ausländischen Leibrentenversicherungen, aus Leibrenten- und aus Verpfründungsverträgen ist die Höhe der um 0.5 Prozentpunkte erhöhten annualisierten Rendite zehnjähriger Bundesobligationen (r) während des betreffenden Steuerjahres und der neun vorangegangenen Jahre massgebend:
+  -  Ist diese Rendite grösser als null, so berechnet sich der Ertragsanteil, auf den nächstliegenden ganzen Prozentwert auf- oder abgerundet, wie folgt: Ertragsanteil = [1 - ((1 + r)^22 - 1) / (22 × r × (1 + r)^23)] × 100%
+  -  Ist diese Rendite negativ oder null, so beträgt der Ertragsanteil null Prozent.
 
 ##### 1.2.2.1.7 Übrige Einkünfte
 
@@ -461,6 +469,10 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 <sup>2</sup> Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag zugerechnet, soweit sie nicht mehr begründet sind.
 
+###### Art. 31a \* Forschungs- und Entwicklungsaufwand
+
+<sup>1</sup> Für den Abzug von Forschungs- und Entwicklungsaufwand bei selbstständiger Erwerbstätigkeit ist Art. 66a sinngemäss anwendbar.
+
 ###### Art. 32 Ersatzbeschaffungen
 
 <sup>1</sup> Werden Gegenstände des betriebsnotwendigen Anlagevermögens ersetzt, so können die stillen Reserven auf die als Ersatz erworbenen Anlagegüter übertragen werden, wenn diese ebenfalls betriebsnotwendig sind und sich in der Schweiz befinden. Vorbehalten bleibt die Besteuerung beim Ersatz von Liegenschaften durch Gegenstände des beweglichen Vermögens. \*
@@ -496,7 +508,7 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 <sup>1</sup> Von den Einkünften werden abgezogen:
 
 - a) \* die privaten Schuldzinsen im Umfang des nach den Art. 22, 22a und 23 steuerbaren Vermögensertrages und weiterer Fr. 50'000.00. Nicht abzugsfähig sind Schuldzinsen für Darlehen, die eine Kapitalgesellschaft einer an ihrem Kapital massgeblich beteiligten oder ihr sonstwie nahestehenden natürlichen Person zu Bedingungen gewährt, die erheblich von den im Geschäftsverkehr unter Dritten üblichen Bedingungen abweichen
-- b) die dauernden Lasten sowie 40% der bezahlten Leibrenten
+- b) \* die dauernden Lasten sowie der Ertragsanteil nach Art. 24 Abs. 3 lit. c der Leistungen aus Leibrenten- und aus Verpfründungsverträgen
 - c) die periodischen Unterhaltsbeiträge an Geschiedene, gerichtlich oder tatsächlich Getrenntlebende sowie die periodischen Unterhaltsbeiträge an einen Elternteil für die unter dessen elterlicher Sorge stehenden Kinder, nicht jedoch andere Leistungen in Erfüllung familienrechtlicher Unterhalts- oder Unterstützungspflichten, wie beispielsweise Kapitalabfindungen, selbst wenn diese in Raten bezahlt werden
 - d) \* die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen, Prämien und Beiträge an die Alters-, Hinterlassenen- und Invalidenversicherung und an Einrichtungen der beruflichen Vorsorge
 - e) Einlagen, Prämien und Beiträge zum Erwerb von vertraglichen Ansprüchen aus anerkannten Formen der gebundenen Selbstvorsorge (Art. 82 BVG)
@@ -832,7 +844,7 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 <sup>3</sup> Die Abgrenzung der Steuerpflicht für Geschäftsbetriebe, Betriebsstätten und Grundstücke erfolgt im Verhältnis zum Ausland nach den Grundsätzen des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung. Verluste aus ausländischen Grundstücken können nur dann berücksichtigt werden, wenn im betreffenden Land auch eine Betriebsstätte unterhalten wird. Vorbehalten bleiben Abs. 4–7.
 
-<sup>4</sup> Wenn ein schweizerisches Unternehmen Verluste aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnet hat, innert der folgenden sieben Jahre aber aus dieser Betriebsstätte Gewinne zu verzeichnen sind, so ist im Ausmass dieser Gewinne eine Revision der ursprünglichen Veranlagung vorzunehmen; die Verluste aus dieser Betriebsstätte werden in der Folge in der Schweiz nachträglich nur satzbestimmend berücksichtigt. Die Revision unterbleibt, soweit der Steuerpflichtige nachweist, dass er die Verluste im Betriebsstättestaat nicht mit den Gewinnen verrechnen konnte.
+<sup>4</sup> Ein schweizerisches Unternehmen kann Verluste aus einer ausländischen Betriebsstätte mit inländischen Gewinnen verrechnen, soweit diese Verluste im Betriebsstättenstaat nicht bereits berücksichtigt wurden. Verzeichnet diese Betriebsstätte innert der folgenden sieben Geschäftsjahre Gewinne, so erfolgt in diesen Geschäftsjahren im Ausmass der im Betriebsstättenstaat verrechneten Verlustvorträge eine Besteuerung. \*
 
 <sup>5</sup> Verluste aus ausländischen Liegenschaften können nur dann berücksichtigt werden, wenn im betreffenden Land auch eine Betriebsstätte unterhalten wird. In allen übrigen Fällen sind Auslandsverluste ausschliesslich satzbestimmend zu berücksichtigen.
 
@@ -945,7 +957,7 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 <sup>2</sup> Der Reingewinn aus Patenten und vergleichbaren Rechten, die in Produkten enthalten sind, ermittelt sich, indem der Reingewinn aus diesen Produkten jeweils um 6 Prozent der diesen Produkten zugewiesenen Kosten sowie um das Markenentgelt vermindert wird.
 
-<sup>3</sup> Die ermässigte Besteuerung der Reingewinne aus Patenten und vergleichbaren Rechten erfolgt, soweit diese Reingewinne den gesamten für diese Rechte bis zur Einbringung entstandenen und steuerwirksam abgezogenen Forschungs- und Entwicklungsaufwand übersteigen. Am Ende des fünften Jahres seit der Einbringung ist der noch nicht verrechnete Forschungs- und Entwicklungsaufwand zum steuerbaren Gewinn hinzuzurechnen. Die steuerpflichtige Person hat jederzeit das Recht, den noch nicht verrechneten Forschungs- und Entwicklungsaufwand sofort zum steuerbaren Reingewinn hinzuzurechnen. Im Umfang des hinzugerechneten Betrags ist eine versteuerte stille Reserve zu bilden.
+<sup>3</sup> Die ermässigte Besteuerung der Reingewinne aus Patenten und vergleichbaren Rechten erfolgt, soweit diese Reingewinne den gesamten für diese Rechte bis zur Einbringung entstandenen und steuerwirksam abgezogenen Forschungs- und Entwicklungsaufwand sowie die nach Art. 66a vorgenommenen Abzüge übersteigen. Am Ende des fünften Jahres seit der Einbringung sind der noch nicht verrechnete Forschungs- und Entwicklungsaufwand und die noch nicht verrechneten Abzüge nach Art. 66a zum steuerbaren Gewinn hinzuzurechnen. Die steuerpflichtige Person hat jederzeit das Recht, den noch nicht verrechneten Forschungs- und Entwicklungsaufwand und die nach Art. 66a vorgenommenen Abzüge sofort zum steuerbaren Reingewinn hinzuzurechnen. Im Umfang des hinzugerechneten Betrags ist eine versteuerte stille Reserve zu bilden. \*
 
 <sup>4</sup> Im Übrigen gelten die vom Bundesrat gestützt auf Art. 24b Abs. 4 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden erlassenen Bestimmungen.
 
@@ -971,6 +983,17 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 - a) die Sanktion gegen den schweizerischen ordre public verstösst oder
 - b) die steuerpflichtige Person glaubhaft darlegt, dass sie alles Zumutbare unternommen hat, um sich rechtskonform zu verhalten
+
+###### Art. 66a \* Zusätzlicher Abzug von Forschungs- und Entwicklungsaufwand
+
+<sup>1</sup> Der Aufwand für Forschung und Entwicklung im Sinne von Art. 25a Abs. 2 des Bundesgesetzes über die Harmonisierung der direkten Steuern der Kantone und Gemeinden, welcher der steuerpflichtigen Person direkt oder durch Dritte im Inland indirekt entstanden ist, wird auf Antrag um 25 Prozent über den geschäftsmässig begründeten Forschungs- und Entwicklungsaufwand hinaus zum Abzug zugelassen.
+
+<sup>2</sup> Ein erhöhter Abzug ist zulässig auf:
+
+- a) dem direkt zurechenbaren Personalaufwand für Forschung und Entwicklung, zuzüglich eines Zuschlags von 35 Prozent dieses Personalaufwands, höchstens aber bis zum gesamten Aufwand der steuerpflichtigen Person
+- b) 80 Prozent des Aufwands für durch Dritte in Rechnung gestellte Forschung und Entwicklung
+
+<sup>3</sup> Ist der Auftraggeber der Forschung und Entwicklung abzugsberechtigt, so steht dem Auftragnehmer dafür kein Abzug zu.
 
 ###### Art. 67 Erfolgsneutrale Vorgänge
 
@@ -1066,12 +1089,13 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 ###### Art. 74a \* Entlastungsbegrenzung
 
-<sup>1</sup> Die gesamte steuerliche Ermässigung nach Art. 65a Abs. 1 und 2 darf nicht höher sein als 70 Prozent des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag nach Art. 76 und 77 ausgeklammert wird, und vor Abzug der vorgenommenen Ermässigungen; es dürfen weder aus den einzelnen Ermässigungen noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren. \*
+<sup>1</sup> Die gesamte steuerliche Ermässigung nach Art. 65a Abs. 1 und 2 und Art. 66a darf nicht höher sein als 70 Prozent des steuerbaren Gewinns vor Verlustverrechnung, wobei der Nettobeteiligungsertrag nach Art. 76 und 77 ausgeklammert wird, und vor Abzug der vorgenommenen Ermässigungen; es dürfen weder aus den einzelnen Ermässigungen noch aus der gesamten steuerlichen Ermässigung Verlustvorträge resultieren. \*
 
 <sup>2</sup> Allfällige Abzugsüberschüsse gemäss Abs. 1 sind in folgender Reihenfolge zu kürzen:
 
-- 1. Abschreibungen auf aufgedeckten stillen Reserven (Art. 238 Abs. 4)
-- 2. Ermässigung des Reingewinns aus Patenten und vergleichbaren Rechten (Art. 65a)
+- 1. \* Zusätzlicher Abzug für Forschungs- und Entwicklungsaufwand (Art. 66a)
+- 2. \* Abschreibungen auf aufgedeckten stillen Reserven (Art. 238 Abs. 4)
+- 3. \* Ermässigung des Reingewinns aus Patenten und vergleichbaren Rechten (Art. 65a)
 
 #### 1.3.2.2 Steuerberechnung
 
@@ -1644,6 +1668,12 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 <sup>2</sup> Eine Auskunft ist zulässig, soweit hierfür eine gesetzliche Grundlage im kantonalen Recht oder im Bundesrecht gegeben ist. Das Finanzdepartement ist in den übrigen Fällen befugt, gegenüber inländischen Gerichts- und Verwaltungsbehörden Auskünfte aus den Steuerakten zu erteilen oder die kantonale Steuerverwaltung dazu zu ermächtigen, soweit ein öffentliches Interesse besteht. Diese Behörden unterliegen der Schweigepflicht gemäss Abs. 1, soweit die Verwendung von Steuerfaktoren zur Begründung rechtsmittelfähiger Entscheide nicht unabdingbar ist.
 
+###### Art. 127a \* Meldung an Sozialhilfebehörden und Auskunftserteilung an Stipendienbehörden
+
+<sup>1</sup> Die kantonale Steuerverwaltung kann den zuständigen Sozialhilfebehörden Fälle melden, bei denen Verdacht auf einen ungerechtfertigten Bezug von Sozialhilfeleistungen besteht.
+
+<sup>2</sup> Sie kann den Stipendienbehörden von Kantonen, die der Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen vom 18. Juni 2009 beigetreten sind, auf deren Gesuch Auskunft über das steuerpflichtige Einkommen und das steuerpflichtige Vermögen (einschliesslich deren Zusammensetzung) jedes Elternteils erteilen, der sich im Verfahren zur Festsetzung des Stipendienanspruchs seines Kindes weigert, diese Angaben offenzulegen.
+
 ###### Art. 128 Amtshilfe unter Steuerbehörden
 
 <sup>1</sup> Die Steuerbehörden erteilen den Steuerbehörden des Bundes und der andern Kantone kostenlos die benötigten Auskünfte, gewähren ihnen auf Verlangen Einsicht in amtliche Akten und geben ihnen die Daten weiter, die für die Erfüllung ihrer Aufgaben dienlich sein können. Ist eine Person mit Wohnsitz oder Sitz im Kanton aufgrund der Steuererklärung auch in einem andern Kanton steuerpflichtig, gibt die Steuerbehörde des Kantons Schaffhausen der Steuerbehörde des andern Kantons Kenntnis von der Veranlagung durch Zustellung der Steuerausscheidung. \*
@@ -1835,7 +1865,7 @@ Eine wesentliche Änderung der betrieblichen Tätigkeit kann einer Neueröffnung
 
 - a) Arbeitgeber bzw. Arbeitgeberinnen über ihre Leistungen an Arbeitnehmer bzw. Arbeitnehmerinnen
 - b) Gläubiger bzw. Gläubigerinnen und Schuldner bzw. Schuldnerinnen über Bestand, Höhe, Verzinsung und Sicherstellung von Forderungen
-- c) Versicherungsinstitute über den Rückkaufswert von Versicherungen und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen
+- c) \* Versicherer über den Rückkaufswert von Versicherungen und über die aus dem Versicherungsverhältnis ausbezahlten oder geschuldeten Leistungen; bei Leibrentenversicherungen, die dem VVG unterstehen, müssen sie zusätzlich das Abschlussjahr, die Höhe der garantierten Leibrente, den gesamten steuerbaren Ertragsanteil nach Art. 24 Abs. 3 sowie die Überschussleistungen und den Ertragsanteil aus diesen Leistungen nach Art. 24 Abs. 3 lit. b ausweisen
 - d) Personen, die Vermögen des Steuerpflichtigen in Besitz oder in Verwaltung haben oder hatten, über dieses Vermögen und dessen Erträgnisse
 - e) Personen, die mit der steuerpflichtigen Person Geschäfte tätigen oder getätigt haben, über die beiderseitigen Ansprüche und Leistungen
 
@@ -2638,11 +2668,11 @@ wird mit Busse bestraft.
 
 ###### Art. 239 \* Lastenausgleich für Gemeinden
 
-<sup>1</sup> Die Gemeinden erhalten während 10 Jahren seit dem Inkrafttreten der Änderung vom 1. Juli 2019 45 Prozent des Kantonsanteils an der direkten Bundessteuer der juristischen Personen, der sich aus dessen Erhöhung von 17 auf 21.2 Prozent ergibt.
+<sup>1</sup> Die Gemeinden erhalten ab dem Inkrafttreten der Änderung vom 1. Juli 2019 bis und mit 2024 45 Prozent und in den Jahren 2025 bis 2029 52 Prozent des Kantonsanteils an der direkten Bundessteuer der juristischen Personen, der sich aus dessen Erhöhung von 17 auf 21.2 Prozent ergibt. \*
 
 <sup>2</sup> Die Beteiligung nach Abs. 1 wird den Gemeinden entsprechend ihrem Anteil an den Mindereinnahmen zugeteilt. Massgebend für die Berechnung des Anteils einer Gemeinde an den Mindereinnahmen sind die durchschnittlichen ordentlichen Gemeindesteuereinnahmen der juristischen Personen während der letzten fünf Jahre vor dem Inkrafttreten der Änderung vom 1. Juli 2019 im Vergleich zum jeweiligen Steuerjahr nach deren Inkrafttreten. \*
 
-<sup>3</sup> Sind die Mindereinnahmen der Gemeinden nach Abs. 2 ausgeglichen, wird ein allfälliger Überschuss nach Abs. 1 im Verhältnis der Gemeindesteuereinnahmen der juristischen Personen des jeweiligen Jahres unter den Gemeinden aufgeteilt.
+<sup>3</sup> Sind die Mindereinnahmen der Gemeinden nach Abs. 2 ausgeglichen, wird ein allfälliger Überschuss nach Abs. 1 ab Inkrafttreten der Änderung vom 1. Juli 2019 bis und mit 2024 im Verhältnis der Gemeindesteuereinnahmen der juristischen Personen des jeweiligen Jahres und in den Jahren 2025 bis 2029 52 Prozent im Verhältnis der Einwohnerzahl unter den Gemeinden aufgeteilt. Für die Einwohnerzahl ist die Statistik des zuständingen Departementes masgebend. \*
 
 <sup>4</sup> Der Regierungsrat unterbreitet dem Kantonsrat vor Ablauf der Frist nach Abs. 1 Bericht und Antrag über die weitere Beteiligung der Gemeinden am Kantonsanteil an der direkten Bundessteuer der juristischen Personen.
 
@@ -2877,10 +2907,12 @@ Abl. 2000, S. 1243
 | 01.07.2019 | 01.01.2020 | Art. 22 Abs. 7 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | 01.07.2019 | 01.01.2020 | Art. 22a Abs. 1 | geändert | Abl. 2019, S. 1135, S. 1734 |
 | 01.07.2019 | 01.01.2020 | Art. 22a Abs. 1, b) | geändert | Abl. 2019, S. 1135, S. 1734 |
+| 01.07.2019 | 01.01.2025 | Art. 31a | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | 01.07.2019 | 01.01.2020 | Art. 38 Abs. 3a | aufgehoben | Abl. 2019, S. 1135, S. 1734 |
 | 01.07.2019 | 01.01.2020 | Art. 42 Abs. 4 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | 01.07.2019 | 01.01.2020 | Art. 65 Abs. 1, c) | geändert | Abl. 2019, S. 1135, S. 1734 |
 | 01.07.2019 | 01.01.2020 | Art. 65a | eingefügt | Abl. 2019, S. 1135, S. 1734 |
+| 01.07.2019 | 01.01.2025 | Art. 66a | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | 01.07.2019 | 01.01.2020 | Art. 68 Abs. 3 | geändert | Abl. 2019, S. 1135, S. 1734 |
 | 01.07.2019 | 01.01.2020 | Art. 68a | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | 01.07.2019 | 01.01.2020 | Art. 68b | eingefügt | Abl. 2019, S. 1135, S. 1734 |
@@ -3015,6 +3047,21 @@ Abl. 2000, S. 1243
 | 04.12.2023 | 01.01.2024 | Art. 142 Abs. 1 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
 | 04.12.2023 | 01.01.2024 | Art. 142 Abs. 2 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
 | 04.12.2023 | 01.01.2024 | Art. 187 Abs. 5 | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | Art. 24 Abs. 3 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | Art. 24 Abs. 3, a) | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | Art. 24 Abs. 3, b) | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | Art. 24 Abs. 3, c) | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | Art. 35 Abs. 1, b) | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | Art. 58 Abs. 4 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | Art. 127a | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| 12.03.2024 | 01.01.2025 | Art. 145 Abs. 1, c) | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| 14.05.2024 | 01.01.2025 | Art. 65a Abs. 3 | geändert | Abl. 17.5.2024, S. 9 |
+| 14.05.2024 | 01.01.2025 | Art. 74a Abs. 1 | geändert | Abl. 17.5.2024, S. 9 |
+| 14.05.2024 | 01.01.2025 | Art. 74a Abs. 2, 1. | geändert | Abl. 17.5.2024, S. 9 |
+| 14.05.2024 | 01.01.2025 | Art. 74a Abs. 2, 2. | geändert | Abl. 17.5.2024, S. 9 |
+| 14.05.2024 | 01.01.2025 | Art. 74a Abs. 2, 3. | eingefügt | Abl. 17.5.2024, S. 9 |
+| 05.05.2025 | 01.01.2025 | Art. 239 Abs. 1 | geändert | Abl. 9.5.2025, S. 10, Abl. 3.10.2025, S. 10 |
+| 05.05.2025 | 01.01.2025 | Art. 239 Abs. 3 | geändert | Abl. 9.5.2025, S. 10, Abl. 3.10.2025, S. 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -3066,6 +3113,10 @@ Abl. 2000, S. 1243
 | Art. 22a Abs. 1, b) | 01.07.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1135, S. 1734 |
 | Art. 23 Abs. 2 | 15.09.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1821, S. 1820 |
 | Art. 23 Abs. 3 | 26.10.2015 | 01.01.2016 | eingefügt | Abl. 2015, S. 1505, 2016, S. 210 |
+| Art. 24 Abs. 3 | 12.03.2024 | 01.01.2025 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| Art. 24 Abs. 3, a) | 12.03.2024 | 01.01.2025 | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| Art. 24 Abs. 3, b) | 12.03.2024 | 01.01.2025 | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
+| Art. 24 Abs. 3, c) | 12.03.2024 | 01.01.2025 | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
 | Art. 25 Abs. 1, e) | 19.08.2019 | 01.01.2020 | aufgehoben | Abl. 2019, S. 1405, 1993 |
 | Art. 26 Abs. 1, d) | 15.09.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1821, S. 1820 |
 | Art. 26 Abs. 1, e) | 15.09.2003 | 01.01.2004 | aufgehoben | Abl. 2003, S. 1821, S. 1820 |
@@ -3085,12 +3136,14 @@ Abl. 2000, S. 1243
 | Art. 29 Abs. 3 | 05.07.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 1296, S. 2246 |
 | Art. 29 Abs. 4 | 05.07.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 1296, S. 2246 |
 | Art. 30 Abs. 1 | 05.07.2021 | 01.01.2023 | geändert | Abl. 2021, S. 1296, S. 2246, 2022, S. 309 |
+| Art. 31a | 01.07.2019 | 01.01.2025 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | Art. 32 Abs. 1 | 05.12.2011 | 01.01.2012 | geändert | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 32 Abs. 3 | 05.12.2011 | 01.01.2012 | eingefügt | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 34 Abs. 2 | 05.12.2011 | 01.01.2012 | geändert | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 34 Abs. 2 | 19.08.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1405, 1993 |
 | Art. 34 Abs. 2a | 19.08.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1405, 1993 |
 | Art. 35 Abs. 1, a) | 05.12.2011 | 01.01.2012 | geändert | Abl. 2011, S. 1669, 2012, S. 382 |
+| Art. 35 Abs. 1, b) | 12.03.2024 | 01.01.2025 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
 | Art. 35 Abs. 1, d) | 05.09.2005 | 01.01.2006 | geändert | Abl. 2005, S. 1157, S. 1710 |
 | Art. 35 Abs. 1, g) | 13.09.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1704, Abl. 2022, S. 350 |
 | Art. 35 Abs. 1, h) | 05.09.2005 | 01.01.2006 | geändert | Abl. 2005, S. 1157, S. 1710 |
@@ -3141,6 +3194,7 @@ Abl. 2000, S. 1243
 | Art. 55 Abs. 2 | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 57 Abs. 1, d) | 19.08.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1405, 1993 |
 | Art. 57 Abs. 2, b) | 19.08.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1405, 1993 |
+| Art. 58 Abs. 4 | 12.03.2024 | 01.01.2025 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
 | Art. 60 Abs. 4 | 27.10.2008 | 01.01.2009 | geändert | Abl. 2009, S. 282, S. 283 |
 | Art. 60 Abs. 5 | 15.09.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1821, S. 1820 |
 | Art. 62 Abs. 1, i) | 05.12.2011 | 01.01.2012 | geändert | Abl. 2011, S. 1669, 2012, S. 382 |
@@ -3149,12 +3203,14 @@ Abl. 2000, S. 1243
 | Art. 62 Abs. 2 | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 65 Abs. 1, c) | 01.07.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1135, S. 1734 |
 | Art. 65a | 01.07.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
+| Art. 65a Abs. 3 | 14.05.2024 | 01.01.2025 | geändert | Abl. 17.5.2024, S. 9 |
 | Art. 66 Abs. 1, a) | 05.07.2021 | 01.01.2022 | geändert | Abl. 2021, S. 1296, S. 2246 |
 | Art. 66 Abs. 1, c) | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 66 Abs. 1, e) | 26.10.2015 | 01.01.2016 | eingefügt | Abl. 2015, S. 1505, 2016, S. 210 |
 | Art. 66 Abs. 1, f) | 05.07.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 1296, S. 2246 |
 | Art. 66 Abs. 2 | 05.07.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 1296, S. 2246 |
 | Art. 66 Abs. 3 | 05.07.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 1296, S. 2246 |
+| Art. 66a | 01.07.2019 | 01.01.2025 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | Art. 68 | 05.09.2005 | 01.01.2006 | totalrevidiert | Abl. 2005, S. 1157, S. 1710 |
 | Art. 68 Abs. 3 | 01.07.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1135, S. 1734 |
 | Art. 68a | 01.07.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
@@ -3169,6 +3225,10 @@ Abl. 2000, S. 1243
 | Art. 73a | 19.08.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1405, 1993 |
 | Art. 74a | 01.07.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | Art. 74a Abs. 1 | 11.09.2023 | 01.01.2024 | geändert | Abl. 2023, S. 1599, S. 2118 |
+| Art. 74a Abs. 1 | 14.05.2024 | 01.01.2025 | geändert | Abl. 17.5.2024, S. 9 |
+| Art. 74a Abs. 2, 1. | 14.05.2024 | 01.01.2025 | geändert | Abl. 17.5.2024, S. 9 |
+| Art. 74a Abs. 2, 2. | 14.05.2024 | 01.01.2025 | geändert | Abl. 17.5.2024, S. 9 |
+| Art. 74a Abs. 2, 3. | 14.05.2024 | 01.01.2025 | eingefügt | Abl. 17.5.2024, S. 9 |
 | Art. 75 | 01.07.2019 | 01.01.2020 | totalrevidiert | Abl. 2019, S. 1135, S. 1734 |
 | Art. 75 Abs. 1 | 11.09.2023 | 01.01.2024 | geändert | Abl. 2023, S. 1599, S. 2118 |
 | Art. 75 Abs. 2 | 05.07.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 1296, S. 2246 |
@@ -3250,6 +3310,7 @@ Abl. 2000, S. 1243
 | Art. 118 Abs. 1 | 02.07.2018 | 01.01.2019 | geändert | Abl. 2018, S. 1147, S. 2126 |
 | Art. 122 Abs. 2 | 15.09.2003 | 01.01.2004 | geändert | Abl. 2003, S. 1821, S. 1820 |
 | Art. 126 Abs. 1, b) | 03.07.2006 | 01.01.2007 | geändert | Abl. 2006, S. 929, S. 1547 |
+| Art. 127a | 12.03.2024 | 01.01.2025 | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
 | Art. 128 Abs. 1 | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 129 Abs. 1 | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 129a | 04.12.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
@@ -3265,6 +3326,7 @@ Abl. 2000, S. 1243
 | Art. 143 Abs. 3 | 01.07.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1135, S. 1734 |
 | Art. 144 Abs. 3 | 26.10.2015 | 01.01.2016 | geändert | Abl. 2015, S. 1505, 2016, S. 210 |
 | Art. 144a | 07.09.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 1531, S. 2242 |
+| Art. 145 Abs. 1, c) | 12.03.2024 | 01.01.2025 | geändert | Abl. 2023, S. 2123, 15.03.2024, S. 11 |
 | Art. 147 Abs. 1, d) | 05.12.2011 | 01.01.2013 | eingefügt | Abl. 2011, S. 1669, 2012, S. 382 |
 | Art. 147 Abs. 3 | 17.09.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1383, 2008, S. 33 |
 | Art. 149 Abs. 2 | 01.07.2013 | 01.01.2014 | geändert | Abl. 2013, S. 956, S. 1870 |
@@ -3347,8 +3409,10 @@ Abl. 2000, S. 1243
 | Art. 237 | 01.07.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | Art. 238 | 01.07.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
 | Art. 239 | 01.07.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 1135, S. 1734 |
+| Art. 239 Abs. 1 | 05.05.2025 | 01.01.2025 | geändert | Abl. 9.5.2025, S. 10, Abl. 3.10.2025, S. 10 |
 | Art. 239 Abs. 2 | 01.07.2019 | 01.01.2020 | geändert | Abl. 2019, S. 1135, S. 1734 |
 | Art. 239 Abs. 2 | 26.02.2020 | 01.01.2020 | geändert | Abl. 2020, S. 383 |
+| Art. 239 Abs. 3 | 05.05.2025 | 01.01.2025 | geändert | Abl. 9.5.2025, S. 10, Abl. 3.10.2025, S. 10 |
 | Titel 4.8 | 08.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2025, 2022, S. 349 |
 | Art. 240 | 08.11.2021 | 01.01.2022 | eingefügt | Abl. 2021, S. 2025, 2022, S. 349 |
 | Art. 240 Abs. 2 | 11.09.2023 | 01.01.2024 | geändert | Abl. 2023, S. 1599, S. 2118 |
