@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/763"
 title: "Ordonnance du 6 novembre 2019 sur les établissements financiers (OEFin)"
 short: "OEFin"
 lang: "fr"
-version: "2024-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20240301/fr/xml/fedlex-data-admin-ch-eli-cc-2019-763-20240301-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/763/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-763-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les établissements financiers
 
 (OEFin)
 
-du 6 novembre 2019 (État le 1<sup>er</sup> mars 2024)
+du 6 novembre 2019 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -816,7 +816,7 @@ Le capital minimal des directions de fonds doit s’élever à 1 million de fran
 
 ###### Art. 59 Montant des fonds propres (art. 37 LEFin)
 
-<sup>1</sup> Les fonds propres prescrits à l’art. 37 LEFin doivent être maintenus en permanence. Ils s’élèvent à 20 millions de francs au plus, y compris les fonds propres visés à l’al. 5.
+<sup>1</sup> Les fonds propres prescrits à l’art. 37 LEFin doivent être maintenus en permanence. Ils s’élèvent à 20 millions de francs au maximum, y compris les fonds propres visés aux al. 3 et 5.[^29]
 
 <sup>2</sup>
 
@@ -828,7 +828,7 @@ Ils sont calculés en pourcentage de la fortune totale des placements collectifs
 - d. ¼ % de la partie dépassant 150, mais n’excédant pas 250 millions de francs;
 - e. ⅛ % de la partie excédant 250 millions de francs.
 
-<sup>3</sup> Si la direction de fonds fournit d’autres prestations au sens de l’art. 34 LEFin, les risques opérationnels liés à ces activités doivent être pris en compte selon l’approche de l’indicateur de base, conformément à l’art. 92 de l’ordonnance du 1<sup>er</sup> juin 2012 sur les fonds propres (OFR)[^29].
+<sup>3</sup> Si la direction de fonds fournit d’autres prestations au sens de l’art. 34 LEFin, elle doit, pour couvrir les risques opérationnels liés à ces prestations, détenir des fonds propres supplémentaires s’élevant à 15 % des revenus qu’elle a tirés de ces prestations au cours des trois années précédentes. Ne sont prises en considération que les années bénéficiaires.[^30]
 
 <sup>4</sup> Si la direction de fonds est chargée d’administrer la fortune et de gérer le portefeuille d’une SICAV, le calcul des fonds propres au sens de l’al. 2 doit tenir compte de la fortune totale de la SICAV.
 
@@ -870,9 +870,9 @@ Doivent être déduits lors du calcul des fonds propres:
 
 ###### Art. 62 Établissement des comptes et rapport de gestion (art. 9, 33, 36 et 37 LEFin)
 
-<sup>1</sup> Les directions de fonds sont soumises aux dispositions du CO[^30] régissant l’établissement des comptes. Si elles sont également soumises à des prescriptions en matière d’établissement des comptes plus strictes prévues par une législation spéciale, celles-ci priment.
+<sup>1</sup> Les directions de fonds sont soumises aux dispositions du CO[^31] régissant l’établissement des comptes. Si elles sont également soumises à des prescriptions en matière d’établissement des comptes plus strictes prévues par une législation spéciale, celles-ci priment.
 
-<sup>2</sup> La direction de fonds remet à la FINMA son rapport de gestion, le rapport de révision synthétique à l’intention de l’assemblée générale et le rapport de révision détaillé destiné à l’organe responsable de la haute direction, de la surveillance et du contrôle dans les six mois qui suivent la clôture de l’exercice financier. Elle joint au rapport de gestion un état des fonds propres nécessaires et de ceux disponibles à la date de clôture du bilan.[^31]
+<sup>2</sup> La direction de fonds remet à la FINMA son rapport de gestion, le rapport de révision synthétique à l’intention de l’assemblée générale et le rapport de révision détaillé destiné à l’organe responsable de la haute direction, de la surveillance et du contrôle dans les six mois qui suivent la clôture de l’exercice financier. Elle joint au rapport de gestion un état des fonds propres nécessaires et de ceux disponibles à la date de clôture du bilan.[^32]
 
 ###### Art. 63 Documentation interne (art. 9 et 33 LEFin)
 
@@ -880,7 +880,7 @@ La documentation interne des directions de fonds doit permettre à la société 
 
 ###### Art. 64 Changement de direction de fonds (art. 39 LEFin)
 
-Les art. 27 LPCC[^32] et 41 de l’ordonnance du 22 novembre 2006 sur les placements collectifs[^33] s’appliquent par analogie au changement de direction de fonds.
+Les art. 27 LPCC[^33] et 41 de l’ordonnance du 22 novembre 2006 sur les placements collectifs[^34] s’appliquent par analogie au changement de direction de fonds.
 
 ## Section 4 Maisons de titres
 
@@ -902,7 +902,7 @@ Ne sont pas considérés comme des clients au sens de l’art. 41, let. a, LEFin
 
 <sup>5</sup> Quiconque est admis comme participant direct à une plate-forme de négociation opère en tant que membre d’une plate-forme de négociation au sens de l’art. 41, let. b, ch. 2, LEFin.
 
-<sup>6</sup> Une maison de titres propose au public un cours au sens de l’art. 41, let. c, LEFin lorsque celui-ci fait partie, selon l’art. 3, let. g et h, LSFin[^34], d’une offre qui s’adresse au public. Les offres qui s’adressent à des institutions ou des personnes visées aux al. 2 et 3 ne sont pas considérées comme des offres au public.
+<sup>6</sup> Une maison de titres propose au public un cours au sens de l’art. 41, let. c, LEFin lorsque celui-ci fait partie, selon l’art. 3, let. g et h, LSFin[^35], d’une offre qui s’adresse au public. Les offres qui s’adressent à des institutions ou des personnes visées aux al. 2 et 3 ne sont pas considérées comme des offres au public.
 
 <sup>7</sup> Les directions de fonds ne sont pas considérées comme des maisons de titres.
 
@@ -915,6 +915,8 @@ Ne sont pas considérés comme des clients au sens de l’art. 41, let. a, LEFin
 <sup>3</sup> Les négociants agissant pour le compte de clients et les teneurs de marché au sens de l’art. 41, let. a et c, LEFin doivent se doter d’un organe particulier chargé de la haute direction, de la surveillance et du contrôle. Les membres de celui-ci ne peuvent pas faire partie de l’organe responsable de la gestion.
 
 <sup>4</sup> La FINMA peut décider d’assouplir ou de renforcer ces exigences si les circonstances le justifient.
+
+<sup>5</sup> La FINMA définit les exigences applicables à la publication d’informations sur l’organisation, y compris d’informations sur les rémunérations.[^36]
 
 ###### Art. 67 Tâches (art. 44 LEFin)
 
@@ -935,6 +937,8 @@ Ne sont pas considérés comme des clients au sens de l’art. 41, let. a, LEFin
 <sup>4</sup> Les négociants agissant pour le compte de clients et les teneurs de marché au sens de l’art. 41, let. a et c, LEFin mettent en place une révision interne indépendante de la direction. La révision interne doit disposer de ressources suffisantes et de droits d’examen illimités.
 
 <sup>5</sup> La FINMA peut décider d’assouplir ou de renforcer ces exigences si les circonstances le justifient.
+
+<sup>6</sup> La FINMA définit les exigences applicables à la publication d’informations sur les risques, concernant notamment la gestion de ceux-ci.[^37]
 
 ###### Art. 69 Capital minimal et garanties (art. 45 LEFin)
 
@@ -980,9 +984,9 @@ Sont considérés comme des frais fixes:
 
 <sup>3</sup> La part des charges de personnel qui dépend exclusivement du résultat de l’exploitation ou qui ne peut faire l’objet d’aucune prétention doit être déduite des charges de personnel.
 
-<sup>4</sup> Les maisons de titres qui gèrent elles-mêmes des comptes au sens de l’art. 44, al. 1, let. a, LEFin doivent respecter les dispositions de l’OFR[^35].
+<sup>4</sup> Les maisons de titres qui gèrent elles-mêmes des comptes au sens de l’art. 44, al. 1, let. a, LEFin doivent respecter les dispositions de l’OFR[^38].
 
-###### Art. 70a[^36] Fonds propres pris en compte (art. 46 LEFin)
+###### Art. 70a[^39] Fonds propres pris en compte (art. 46 LEFin)
 
 <sup>1</sup>
 
@@ -996,7 +1000,7 @@ Les maisons de titres peuvent imputer sur les fonds propres visés à l’art. 7
 
 <sup>2</sup> Les fonds visés à l’al. 1, let. a à c, peuvent être entièrement pris en compte.
 
-<sup>3</sup> Le bénéfice trimestriel peut être pris en compte à 70 %, après déduction de la part prévisible des bénéfices distribués, dans la mesure où un compte de résultat complet au sens des dispositions d’exécution de la FINMA fondées sur l’art. 42 de l’ordonnance sur les banques du 30 avril 2014[^37] ou au sens d’un standard international reconnu par la FINMA est disponible, même si ce compte de résultat n’a pas été soumis à une revue succincte. La FINMA peut exiger une attestation dans des cas justifiés.
+<sup>3</sup> Le bénéfice trimestriel peut être pris en compte à 70 %, après déduction de la part prévisible des bénéfices distribués, dans la mesure où un compte de résultat complet au sens des dispositions d’exécution de la FINMA fondées sur l’art. 42 de l’ordonnance sur les banques du 30 avril 2014[^40] ou au sens d’un standard international reconnu par la FINMA est disponible, même si ce compte de résultat n’a pas été soumis à une revue succincte. La FINMA peut exiger une attestation dans des cas justifiés.
 
 <sup>4</sup>
 
@@ -1013,11 +1017,11 @@ Doivent être intégralement déduits des fonds propres pris en compte visés à
 
 <sup>1</sup> Les maisons de titres qui ne gèrent pas elles-mêmes de comptes au sens de l’art. 44, al. 1, let. a, LEFin doivent placer leurs fonds de manière à ce que leur niveau de liquidités soit à tout moment suffisant.
 
-<sup>2</sup> Les maisons de titres qui gèrent elles-mêmes des comptes au sens de l’art. 44, al. 1, let. a, LEFin doivent respecter les dispositions de l’ordonnance du 30 novembre 2012 sur les liquidités[^38].
+<sup>2</sup> Les maisons de titres qui gèrent elles-mêmes des comptes au sens de l’art. 44, al. 1, let. a, LEFin doivent respecter les dispositions de l’ordonnance du 30 novembre 2012 sur les liquidités[^41].
 
 ###### Art. 72 Établissement des comptes (art. 45 à 48 LEFin)
 
-Les dispositions relatives à l’établissement des comptes de l’ordonnance du 30 avril 2014 sur les banques[^39] s’appliquent par analogie.
+Les dispositions relatives à l’établissement des comptes de l’ordonnance du 30 avril 2014 sur les banques[^42] s’appliquent par analogie.
 
 ###### Art. 73 Documentation interne (art. 9 LEFin)
 
@@ -1027,7 +1031,7 @@ La documentation interne des maisons de titres doit permettre à la société d�
 
 <sup>1</sup> La maison de titres enregistre tous les ordres placés auprès d’elle et toutes les opérations sur valeurs mobilières qu’elle effectue.
 
-<sup>2</sup> L’obligation d’enregistrer s’applique également aux ordres et aux opérations sur dérivés découlant de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou un système de négociation fondé sur la TRD[^40].
+<sup>2</sup> L’obligation d’enregistrer s’applique également aux ordres et aux opérations sur dérivés découlant de valeurs mobilières admises à la négociation sur une plate-forme de négociation ou un système de négociation fondé sur la TRD[^43].
 
 <sup>3</sup> Elle s’applique tant aux opérations effectuées pour compte propre qu’à celles effectuées pour le compte de clients.
 
@@ -1053,7 +1057,7 @@ La maison de titres déclare toutes les opérations qu’elle effectue sur des v
 Ne doivent pas être déclarées les opérations effectuées à l’étranger énumérées ci‑après:
 
 - a.
-  les opérations sur valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse ainsi que les dérivés qui en découlent, pour autant que les faits soumis à déclaration soient communiqués régulièrement à la plate-forme de négociation en vertu d’un accord conforme à l’art. 32, al. 3, LIMF[^41] ou dans le cadre d’un échange de renseignements entre la FINMA et l’autorité de surveillance étrangère compétente, dès lors:
+  les opérations sur valeurs mobilières admises à la négociation sur une plate-forme de négociation en Suisse ainsi que les dérivés qui en découlent, pour autant que les faits soumis à déclaration soient communiqués régulièrement à la plate-forme de négociation en vertu d’un accord conforme à l’art. 32, al. 3, LIMF[^44] ou dans le cadre d’un échange de renseignements entre la FINMA et l’autorité de surveillance étrangère compétente, dès lors:
   - 1. qu’elles sont conclues par la succursale d’une maison de titres suisse ou par un participant étranger agréé, et
   - 2. que la succursale ou le participant étranger sont autorisés par l’autorité de surveillance étrangère compétente à pratiquer la négociation ou sont soumis à l’obligation de déclarer dans le pays concerné ou dans leur propre pays;
 - b. les opérations sur valeurs mobilières étrangères admises à la négociation sur une plate-forme de négociation ou un système de négociation fondé sur la TRD en Suisse de même que sur les dérivés qui en découlent, qui sont effectuées sur une plate-forme de négociation ou un système de négociation fondé sur la TRD étranger reconnu.
@@ -1072,7 +1076,7 @@ Est considéré comme un établissement financier étranger toute entreprise org
 - b. fait figurer dans la raison sociale, dans la description de son but social ou dans des documents professionnels les termes mentionnés à l’art. 13, al. 2, LEFin ou un terme ayant la même signification, ou qui
 - c. exerce en qualité d’établissement financier au sens de l’art. 2, al. 1, LEFin.
 
-<sup>2</sup> Si la direction effective de l’établissement financier étranger se situe en Suisse ou si ce dernier exerce son activité exclusivement ou de manière prépondérante en Suisse ou depuis la Suisse, l’établissement financier doit être organisé selon le droit suisse et il est soumis aux dispositions légales applicables aux établissements financiers suisses.[^42]
+<sup>2</sup> Si la direction effective de l’établissement financier étranger se situe en Suisse ou si ce dernier exerce son activité exclusivement ou de manière prépondérante en Suisse ou depuis la Suisse, l’établissement financier doit être organisé selon le droit suisse et il est soumis aux dispositions légales applicables aux établissements financiers suisses.[^45]
 
 ###### Art. 77 Obligation d’obtenir une autorisation et conditions d’autorisation (art. 52, al. 1, et 53 LEFin)
 
@@ -1091,7 +1095,7 @@ L’établissement financier étranger doit:
 
 La succursale doit:
 
-- a. respecter les dispositions de la LSFin[^43] si elle fournit les services financiers visés à l’art. 3, let. c, LSFin;
+- a. respecter les dispositions de la LSFin[^46] si elle fournit les services financiers visés à l’art. 3, let. c, LSFin;
 - b. remplir les conditions fixées à l’art. 20 LEFin dans les cas d’établissements financiers étrangers qui gèrent des valeurs patrimoniales ou exercent une activité de trustee (art. 52, al. 1, let. a, LEFin);
 - c.
   être soumise à une surveillance:
@@ -1156,22 +1160,22 @@ La société d’audit remet son rapport:
 
 L’établissement financier étranger qui souhaite dissoudre une succursale en demande préalablement l’autorisation à la FINMA.
 
-## Section 6[^44] Représentations (art. 58, al. 1 et 2, et 59 LEFin)
+## Section 6[^47] Représentations (art. 58, al. 1 et 2, et 59 LEFin)
 
 ###### Art. 82
 
 <sup>1</sup>
 
-La représentation d’un établissement financier étranger qui fournit des services financiers visés à l’art. 3, let. c, LSFin[^45] doit:
+La représentation d’un établissement financier étranger qui fournit des services financiers visés à l’art. 3, let. c, LSFin[^48] doit:
 
 - a. respecter les dispositions de la LSFin;
 - b. inscrire ses conseillers à la clientèle dans le registre des conseillers prévu à l’art. 28 LSFin lorsque les services qu’ils fournissent en Suisse ne sont pas exclusivement destinés à des clients professionnels ou à des clients institutionnels au sens de l’art. 4 LSFin.
 
-<sup>2</sup> L’interdiction visée à l’art. 58, al. 2, LEFin[^46] d’établir une représentation en Suisse pour une direction de fonds étrangère s’applique exclusivement aux activités de représentation afférentes à la direction et à l’administration de fonds de placement.
+<sup>2</sup> L’interdiction visée à l’art. 58, al. 2, LEFin[^49] d’établir une représentation en Suisse pour une direction de fonds étrangère s’applique exclusivement aux activités de représentation afférentes à la direction et à l’administration de fonds de placement.
 
-<sup>3</sup> Lorsqu’un établissement financier étranger établit plusieurs représentations en Suisse, il doit demander une autorisation pour chaque représentation.[^47]
+<sup>3</sup> Lorsqu’un établissement financier étranger établit plusieurs représentations en Suisse, il doit demander une autorisation pour chaque représentation.[^50]
 
-<sup>4</sup> L’établissement financier étranger qui souhaite dissoudre une représentation doit en demande préalablement l’autorisation à la FINMA.[^48]
+<sup>4</sup> L’établissement financier étranger qui souhaite dissoudre une représentation doit en demande préalablement l’autorisation à la FINMA.[^51]
 
 # Chapitre 3 Surveillance
 
@@ -1190,19 +1194,19 @@ La représentation d’un établissement financier étranger qui fournit des ser
 L’organisme de surveillance contrôle de manière continue si les assujettis, en particulier:
 
 - a. satisfont aux exigences de la LEFin;
-- b. respectent les obligations inscrites dans la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^49];
-- c. respectent les obligations inscrites dans la LSFin[^50] s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
-- d respectent les obligations inscrites dans la LPCC[^51] s’ils exercent des activités soumises à la LPCC.
+- b. respectent les obligations inscrites dans la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)[^52];
+- c. respectent les obligations inscrites dans la LSFin[^53] s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
+- d respectent les obligations inscrites dans la LPCC[^54] s’ils exercent des activités soumises à la LPCC.
 
 <sup>2</sup> La FINMA fixe des prescriptions en matière d’audit et de surveillance à l’intention des organismes de surveillance. Elle leur prescrit en particulier un système d’évaluation des risques ainsi que des exigences minimales relatives au modèle de surveillance. Elle consulte au préalable les organismes de surveillance.
 
-<sup>3</sup> Les travaux d’audit et leurs résultats doivent être consignés dans les rapports d’audit. Ces rapports doivent être rédigés dans une langue officielle. Les exceptions liées aux sociétés d’audit au sens de l’art. 43*k* LFINMA[^52] requièrent l’accord de l’organisme de surveillance.
+<sup>3</sup> Les travaux d’audit et leurs résultats doivent être consignés dans les rapports d’audit. Ces rapports doivent être rédigés dans une langue officielle. Les exceptions liées aux sociétés d’audit au sens de l’art. 43*k* LFINMA[^55] requièrent l’accord de l’organisme de surveillance.
 
 <sup>4</sup> S’il surveille un établissement financier dont l’activité requiert une autorisation d’un niveau plus élevé dès lors qu’elle dépasse les seuils, l’organisme de surveillance contrôle le respect de ce seuil et, en cas de dépassement, en informe la FINMA et l’établissement financier.
 
 <sup>5</sup> Seule la FINMA est habilitée à rendre des décisions. Elle intervient dans la surveillance courante exercée par l’organisme de surveillance lorsque c’est nécessaire pour assurer l’application des lois sur les marchés financiers énumérées à l’art. 1, al. 1, LFINMA.
 
-<sup>6</sup> Lorsque des gestionnaires de fortune collective ou des directions de fonds opèrent en tant que trustees, la FINMA exerce la surveillance courante de cette activité. La société chargée de l’audit doit être la même que celle qui contrôle l’activité de gestionnaire de fortune collective ou de direction de fonds en vertu de l’art. 63, al. 1, LEFin.[^53]
+<sup>6</sup> Lorsque des gestionnaires de fortune collective ou des directions de fonds opèrent en tant que trustees, la FINMA exerce la surveillance courante de cette activité. La société chargée de l’audit doit être la même que celle qui contrôle l’activité de gestionnaire de fortune collective ou de direction de fonds en vertu de l’art. 63, al. 1, LEFin.[^56]
 
 ###### Art. 85 Coordination des activités de surveillance (art. 5 et 62 LEFin)
 
@@ -1212,7 +1216,7 @@ La FINMA et les organismes de surveillance coordonnent leurs activités de surve
 
 S’il n’effectue pas lui-même les audits des assujettis, l’organisme de surveillance doit s’assurer:
 
-- a. que la société d’audit à laquelle il a recours est mandatée correctement et agréée conformément à l’art. 43*k* LFINMA[^54];
+- a. que la société d’audit à laquelle il a recours est mandatée correctement et agréée conformément à l’art. 43*k* LFINMA[^57];
 - b. que la société d’audit à laquelle il a recours respecte les prescriptions de la FINMA;
 - c. que les domaines d’audit ainsi que l’étendue des audits de l’évaluation des risques sont conformes à son propre modèle de surveillance, et
 - d. que la société d’audit à laquelle il a recours l’informe immédiatement de toute irrégularité.
@@ -1236,9 +1240,9 @@ S’il n’effectue pas lui-même les audits des assujettis, l’organisme de su
 La société d’audit contrôle si les assujettis, en particulier:
 
 - a. satisfont aux exigences de la LEFin;
-- b. respectent les obligations inscrites dans la LBA[^55];
-- c. respectent les obligations inscrites dans la LSFin[^56] s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
-- d. respectent les obligations inscrites dans la LPCC[^57] s’ils exercent des activités soumises à la LPCC.
+- b. respectent les obligations inscrites dans la LBA[^58];
+- c. respectent les obligations inscrites dans la LSFin[^59] s’ils fournissent les services financiers visés à l’art. 3, let. c, LSFin;
+- d. respectent les obligations inscrites dans la LPCC[^60] s’ils exercent des activités soumises à la LPCC.
 
 <sup>2</sup> Les assujettis pour lesquels la société d’audit dépose une analyse des risques annuelle sont exemptés de l’obligation d’établir un rapport sur la conformité de leurs activités selon l’art. 63, al. 3, LEFin.
 
@@ -1250,7 +1254,7 @@ Les sociétés d’audit des assujettis qui coopèrent en vertu des art. 14, 27 
 
 ###### Art. 90
 
-L’art. 24 LB[^58] s’applique par analogie aux directions de fonds et aux maisons de titres.
+L’art. 24 LB[^61] s’applique par analogie aux directions de fonds et aux maisons de titres.
 
 # Chapitre 4 Dispositions finales
 
@@ -1262,7 +1266,7 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>1</sup>
 
-Les gestionnaires de fortune et les trustees qui, jusqu’à l’entrée en vigueur de la LEFin, étaient directement soumis à la surveillance de la FINMA en tant qu’intermédiaires financiers au sens de la LBA[^59] ne sont plus tenus de s’affilier à un organisme d’autorégulation au sens de l’art. 24 LBA si, dans l’année suivant l’entrée en vigueur de la LEFin, ils:
+Les gestionnaires de fortune et les trustees qui, jusqu’à l’entrée en vigueur de la LEFin, étaient directement soumis à la surveillance de la FINMA en tant qu’intermédiaires financiers au sens de la LBA[^62] ne sont plus tenus de s’affilier à un organisme d’autorégulation au sens de l’art. 24 LBA si, dans l’année suivant l’entrée en vigueur de la LEFin, ils:
 
 - a. reçoivent l’approbation d’un organisme de surveillance qu’ils peuvent lui être assujettis conformément à l’art. 7, al. 2, LEFin, et qu’ils
 - b. déposent une demande d’autorisation auprès de la FINMA.
@@ -1278,7 +1282,7 @@ Ils présentent un rapport sur la conformité de leurs activités avec les presc
 
 <sup>1</sup> L’art. 5, al. 2, LEFin ne s’applique pas aux établissements financiers déjà inscrits au registre du commerce au moment de l’entrée en vigueur de la LEFin.
 
-<sup>2</sup> Les établissements financiers qui fournissent des services financiers au sens de la LSFin[^60] sont tenus de s’affilier à l’organe de médiation compétent pour eux dans les six mois à compter du moment où le Département fédéral des finances a reconnu ou institué cet organe conformément à l’art. 84 LSFin. Le délai est respecté avec le dépôt de la demande.
+<sup>2</sup> Les établissements financiers qui fournissent des services financiers au sens de la LSFin[^63] sont tenus de s’affilier à l’organe de médiation compétent pour eux dans les six mois à compter du moment où le Département fédéral des finances a reconnu ou institué cet organe conformément à l’art. 84 LSFin. Le délai est respecté avec le dépôt de la demande.
 
 <sup>3</sup> Les établissements financiers ayant leur siège à l’étranger et qui, du fait qu’ils ont une succursale ou une représentation en Suisse, disposent déjà d’une autorisation ne doivent pas demander de nouvelle autorisation. Ils doivent satisfaire aux exigences légales dans le délai d’un an à compter de leur entrée en vigueur.
 
@@ -1286,7 +1290,7 @@ Ils présentent un rapport sur la conformité de leurs activités avec les presc
 
 <sup>5</sup> L’art. 77, al. 3, ne s’applique pas aux succursales déjà inscrites au registre du commerce au moment de l’entrée en vigueur de la LEFin.
 
-<sup>6</sup> Les dispenses que la FINMA a accordées aux gestionnaires de placements collectifs sur la base de l’art. 18, al. 3, LPCC[^61] dans sa version du 28 septembre 2012[^62] sont toujours valables dans le cadre de l’art. 7 de la présente ordonnance.
+<sup>6</sup> Les dispenses que la FINMA a accordées aux gestionnaires de placements collectifs sur la base de l’art. 18, al. 3, LPCC[^64] dans sa version du 28 septembre 2012[^65] sont toujours valables dans le cadre de l’art. 7 de la présente ordonnance.
 
 ###### Art. 94 Entrée en vigueur
 
@@ -1300,13 +1304,13 @@ Annexe 1
 
 I
 
-L’ordonnance du 2 décembre 1996 sur les bourses[^63] est abrogée.
+L’ordonnance du 2 décembre 1996 sur les bourses[^66] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^64]
+…[^67]
 
 [^1]: RS 954.1
 [^2]: RS 210
@@ -1336,39 +1340,42 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^26]: Introduit par l’annexe ch. 8 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
 [^27]: RS 220
 [^28]: RS 951.31
-[^29]: RS 952.03
-[^30]: RS 220
-[^31]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^32]: RS 951.31
-[^33]: RS 951.311
-[^34]: RS 950.1
-[^35]: RS 952.03
-[^36]: Introduit par le ch. I 7 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
-[^37]: RS 952.02
-[^38]: RS 952.06
-[^39]: RS 952.02
-[^40]: Nouvelle expression selon le ch. I 7 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^41]: RS 958.1
-[^42]: Erratum du 26 août 2022 (RO 2022 470).
-[^43]: RS 950.1
-[^44]: Nouvelle teneur selon le ch. I 7 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
-[^45]: RS 950.1
-[^46]: RS 954.1
-[^47]: Introduit par l’annexe ch. 8 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^48]: Introduit par l’annexe ch. 8 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^49]: RS 955.0
-[^50]: RS 950.1
-[^51]: RS 951.31
-[^52]: RS 956.1
-[^53]: Introduit par l’annexe ch. 8 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
-[^54]: RS 956.1
-[^55]: RS 955.0
-[^56]: RS 950.1
-[^57]: RS 951.31
-[^58]: RS 952.0
-[^59]: RS 955.0
-[^60]: RS 950.1
-[^61]: SR 951.31
-[^62]: RO 2013 585
-[^63]: [RO 1997 85 2044 art. 2, 2004 2781, 2005 4849 ch. III, 2006 4307 annexe 7 ch. 2, 2008 5363 annexe ch. 9, 2012 5441 annexe 6 ch. 3, 2013 1111, 2014 1269 annexe 2 ch. 6 2321 annexe 4 ch. 2 4295 annexe ch. 4, 2015 5413 annexe 1 ch. 12, 2017 3715 ch. III]
-[^64]: Les mod. peuvent être consultées au RO 2019 4633.
+[^29]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^30]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^31]: RS 220
+[^32]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^33]: RS 951.31
+[^34]: RS 951.311
+[^35]: RS 950.1
+[^36]: Introduit par l’annexe ch. 4 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^37]: Introduit par l’annexe ch. 4 de l’O du 29 nov. 2023, en vigueur depuis le 1er janv. 2025 (RO 2024 13).
+[^38]: RS 952.03
+[^39]: Introduit par le ch. I 7 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^40]: RS 952.02
+[^41]: RS 952.06
+[^42]: RS 952.02
+[^43]: Nouvelle expression selon le ch. I 7 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
+[^44]: RS 958.1
+[^45]: Erratum du 26 août 2022 (RO 2022 470).
+[^46]: RS 950.1
+[^47]: Nouvelle teneur selon le ch. I 7 de l’O du 18 juin 2021 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1er août 2021 (RO 2021 400).
+[^48]: RS 950.1
+[^49]: RS 954.1
+[^50]: Introduit par l’annexe ch. 8 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^51]: Introduit par l’annexe ch. 8 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^52]: RS 955.0
+[^53]: RS 950.1
+[^54]: RS 951.31
+[^55]: RS 956.1
+[^56]: Introduit par l’annexe ch. 8 de l’O du 31 janv. 2024, en vigueur depuis le 1er mars 2024 (RO 2024 73).
+[^57]: RS 956.1
+[^58]: RS 955.0
+[^59]: RS 950.1
+[^60]: RS 951.31
+[^61]: RS 952.0
+[^62]: RS 955.0
+[^63]: RS 950.1
+[^64]: SR 951.31
+[^65]: RO 2013 585
+[^66]: [RO 1997 85 2044 art. 2, 2004 2781, 2005 4849 ch. III, 2006 4307 annexe 7 ch. 2, 2008 5363 annexe ch. 9, 2012 5441 annexe 6 ch. 3, 2013 1111, 2014 1269 annexe 2 ch. 6 2321 annexe 4 ch. 2 4295 annexe ch. 4, 2015 5413 annexe 1 ch. 12, 2017 3715 ch. III]
+[^67]: Les mod. peuvent être consultées au RO 2019 4633.
