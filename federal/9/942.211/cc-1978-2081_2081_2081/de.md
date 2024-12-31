@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Verordnung vom 11. Dezember 1978 über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV)"
 short: "PBV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20220701/de/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20220701-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung <br>über die Bekanntgabe von Preisen
 
-(Preisbekanntgabeverordnung, PBV)**<sup>[^1]</sup>**
+(Preisbekanntgabeverordnung, PBV)<sup>[^1]</sup>
 
-vom 11. Dezember 1978 (Stand am 1. Juli 2022)
+vom 11. Dezember 1978 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -281,13 +281,18 @@ Die Bestimmungen über die irreführende Preisbekanntgabe (Art. 16–18) gelten 
 
 Neben dem tatsächlich zu bezahlenden Preis darf der Anbieter einen Vergleichspreis bekanntgeben, wenn:
 
-- a. er die Ware oder die Dienstleistung unmittelbar vorher tatsächlich zu diesem Preis angeboten hat (Selbstvergleich);
+- a.[^61]
+  er die Ware oder die Dienstleistung zu folgenden Zeitspannen tatsächlich zum Vergleichspreis angeboten hat (Selbstvergleich):
+  - 1. bis unmittelbar vor der Bekanntgabe des tatsächlich zu bezahlenden Preises, oder
+  - 2. während mindestens 30 aufeinanderfolgender Tage;
 - b. er die Ware oder die Dienstleistung unmittelbar danach tatsächlich zu diesem Preis anbieten wird (Einführungspreis); oder
 - c. andere Anbieter im zu berücksichtigenden Marktgebiet die überwiegende Menge gleicher Waren oder Dienstleistungen tatsächlich zu diesem Preis anbieten (Konkurrenzvergleich).
 
-<sup>2</sup> Aus der Ankündigung muss beim Einführungspreis und Konkurrenzvergleich die Art des Preisvergleichs hervorgehen. Die Voraussetzungen für die Verwendung von Vergleichspreisen gemäss Absatz 1 sind vom Anbieter auf Verlangen glaubhaft zu machen.[^61]
+<sup>2</sup> Aus der Ankündigung muss beim Einführungspreis und Konkurrenzvergleich die Art des Preisvergleichs hervorgehen. Die Voraussetzungen für die Verwendung von Vergleichspreisen gemäss Absatz 1 sind vom Anbieter auf Verlangen glaubhaft zu machen.[^62]
 
-<sup>3</sup> Der Vergleichspreis nach Absatz 1 Buchstaben a und b darf während der Hälfte der Zeit bekanntgegeben werden, während der er gehandhabt wurde beziehungsweise gehandhabt werden wird, längstens jedoch während zwei Monaten.
+<sup>3</sup> Der Vergleichspreis nach Absatz 1 Buchstaben a Ziffer 1 und b darf nur halb so lange bekanntgegeben werden, wie er gehandhabt wurde beziehungsweise gehandhabt werden wird, höchstens jedoch zwei Monate lang. Der Vergleichspreis nach Absatz 1 Buchstaben a Ziffer 2 darf zeitlich unbegrenzt bekanntgegeben und für alle nachträglichen, aufeinanderfolgenden Preissenkungen verwendet werden.[^63]
+
+<sup>3bis</sup> Falls der Anbieter die Ware oder die Dienstleistung temporär aus seinem Angebot entfernt und danach wieder anbietet, darf er weiterhin den letzten, vor der Entfernung verwendeten Vergleichspreis nach Absatz 1 Buchstabe a Ziffer 2 bekanntgeben.[^64]
 
 <sup>4</sup> Preise für schnell verderbliche Waren dürfen, wenn sie während eines halben Tages gehandhabt wurden, noch während des folgenden Tages als Vergleichspreis bekanntgegeben werden.
 
@@ -295,19 +300,19 @@ Neben dem tatsächlich zu bezahlenden Preis darf der Anbieter einen Vergleichspr
 
 ###### Art. 17 Hinweise auf Preisreduktionen
 
-<sup>1</sup> Bezifferte Hinweise auf Preisreduktionen, Zugaben, Eintausch- und Rücknahmeangebote sowie auf Geschenke und dergleichen werden wie die Bekanntgabe weiterer Preise neben dem tatsächlich zu bezahlenden Preis beurteilt.[^62]
+<sup>1</sup> Bezifferte Hinweise auf Preisreduktionen, Zugaben, Eintausch- und Rücknahmeangebote sowie auf Geschenke und dergleichen werden wie die Bekanntgabe weiterer Preise neben dem tatsächlich zu bezahlenden Preis beurteilt.[^65]
 
-<sup>2</sup> Für solche Hinweise gilt die Pflicht zur Preisbekanntgabe sowie zur Spezifizierung im Sinne dieser Verordnung. Ausgenommen sind Hinweise auf mehrere Produkte, verschiedene Produkte, Produktegruppen oder Sortimente, soweit für sie der gleiche Reduktionssatz oder -betrag gilt.[^63]
+<sup>2</sup> Für solche Hinweise gilt die Pflicht zur Preisbekanntgabe sowie zur Spezifizierung im Sinne dieser Verordnung. Ausgenommen sind Hinweise auf mehrere Produkte, verschiedene Produkte, Produktegruppen oder Sortimente, soweit für sie der gleiche Reduktionssatz oder -betrag gilt.[^66]
 
-<sup>3</sup> Absatz 2 gilt für Dienstleistungen sinngemäss.[^64]
+<sup>3</sup> Absatz 2 gilt für Dienstleistungen sinngemäss.[^67]
 
-###### Art. 18[^65] Hersteller, Importeure und Grossisten
+###### Art. 18[^68] Hersteller, Importeure und Grossisten
 
 <sup>1</sup> Die Bestimmungen über die irreführende Preisbekanntgabe gelten auch für Hersteller, Importeure und Grossisten.
 
-<sup>2</sup> Hersteller, Importeure und Grossisten dürfen Konsumentinnen und Konsumenten Preise oder Richtpreise bekanntgeben oder für Konsumentinnen und Konsumenten bestimmte Preislisten, Preiskataloge und dergleichen zur Verfügung stellen. Sofern es sich um unverbindlich empfohlene Preise handelt, muss darauf deutlich hingewiesen werden. Vorbehalten bleibt die Gesetzgebung des Bundes über Kartelle und andere Wettbewerbsbeschränkungen.[^66]
+<sup>2</sup> Hersteller, Importeure und Grossisten dürfen Konsumentinnen und Konsumenten Preise oder Richtpreise bekanntgeben oder für Konsumentinnen und Konsumenten bestimmte Preislisten, Preiskataloge und dergleichen zur Verfügung stellen. Sofern es sich um unverbindlich empfohlene Preise handelt, muss darauf deutlich hingewiesen werden. Vorbehalten bleibt die Gesetzgebung des Bundes über Kartelle und andere Wettbewerbsbeschränkungen.[^69]
 
-###### Art. 19[^67]
+###### Art. 19[^70]
 
 # 6. Kapitel: Bekanntgabepflichtige
 
@@ -317,7 +322,7 @@ Die Pflicht zur vorschriftsgemässen Bekanntgabe von Preisen und zur vorschrifts
 
 # 7. Kapitel: Strafbestimmungen
 
-###### Art. 21[^68]
+###### Art. 21[^71]
 
 Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Bundesgesetzes vom 19. Dezember 1986 gegen den unlauteren Wettbewerb bestraft.
 
@@ -329,9 +334,9 @@ Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Bundesge
 
 <sup>2</sup> Das Verfahren richtet sich nach kantonalem Recht.
 
-###### Art. 23[^69] Oberaufsicht durch den Bund
+###### Art. 23[^72] Oberaufsicht durch den Bund
 
-<sup>1</sup> Der Bund führt die Oberaufsicht. Sie wird im Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^70] durch das Staatssekretariat für Wirtschaft (SECO) ausgeübt.
+<sup>1</sup> Der Bund führt die Oberaufsicht. Sie wird im Eidgenössische Departement für Wirtschaft, Bildung und Forschung[^73] durch das Staatssekretariat für Wirtschaft (SECO) ausgeübt.
 
 <sup>2</sup> Das SECO kann Weisungen und Kreisschreiben gegenüber den Kantonen erlassen, von den Kantonen Informationen und Unterlagen einverlangen und Verstösse bei den zuständigen kantonalen Instanzen anzeigen.
 
@@ -339,13 +344,13 @@ Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Bundesge
 
 ###### Art. 24 Änderung bisherigen Rechts
 
-…[^71]
+…[^74]
 
 ###### Art. 25 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1979 in Kraft.
 
-# Schlussbestimmung zur Änderung vom 21. Januar 2004[^72]
+# Schlussbestimmung zur Änderung vom 21. Januar 2004[^75]
 
 Bis zum Inkrafttreten von Artikel 4 Absatz 1 sind vorgezogene Entsorgungsbeiträge, die nicht im Detailpreis inbegriffen sind, im Laden, im Schaufenster und in der Werbung gesondert und gut lesbar bekannt zu geben.
 
@@ -409,15 +414,18 @@ Bis zum Inkrafttreten von Artikel 4 Absatz 1 sind vorgezogene Entsorgungsbeiträ
 [^58]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 1. Juli 2021 (AS 2021 340).
 [^59]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
 [^60]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^61]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959). Die Berichtigung vom 27. April 2021 betrifft nur den italienischen Text (AS 2021 245).
-[^62]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
-[^63]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^64]: Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
-[^65]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
+[^61]: Fassung gemäss Ziff. I der V vom 30. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 621).
+[^62]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959). Die Berichtigung vom 27. April 2021 betrifft nur den italienischen Text (AS 2021 245).
+[^63]: Fassung gemäss Ziff. I der V vom 30. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 621).
+[^64]: Eingefügt durch Ziff. I der V vom 30. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 621).
+[^65]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
 [^66]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^67]: Aufgehoben durch Ziff. I der V vom 23. Aug. 1995, mit Wirkung seit 1. Nov. 1995 (AS 1995 4186).
-[^68]: Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
+[^67]: Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
+[^68]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
 [^69]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
-[^70]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^71]: Die Änderungen können unter AS 1978 2081 konsultiert werden.
-[^72]: AS 2004 827
+[^70]: Aufgehoben durch Ziff. I der V vom 23. Aug. 1995, mit Wirkung seit 1. Nov. 1995 (AS 1995 4186).
+[^71]: Fassung gemäss Ziff. II der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4161).
+[^72]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
+[^73]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^74]: Die Änderungen können unter AS 1978 2081 konsultiert werden.
+[^75]: AS 2004 827
