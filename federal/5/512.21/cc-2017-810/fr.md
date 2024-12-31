@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi)"
 short: "OMi"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-810-20240101-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-810-20250101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les obligations militaires
 
 (OMi)
 
-du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2024)
+du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1561,7 +1561,7 @@ Il peut ordonner:
 - a. la réduction ou la prolongation des services d’instruction en cas de force majeure;
 - b. l’accomplissement d’autres services de durée égale ou inférieure en cas de besoins particuliers de l’instruction.
 
-<sup>3</sup> Le Groupement Défense peut, en accord avec le DDPS, conclure de manière autonome des traités internationaux pour mettre en œuvre les accords-cadres existants relevant du domaine de la collaboration militaire en matière d’instruction, conformément à l’art. 48*a* LAAM.
+<sup>3</sup> Le Groupement Défense peut, en accord avec le Secrétariat d’État à la politique de sécurité (SEPOS), conclure seul des traités internationaux de portée mineure visés à l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^140] pour mettre en œuvre les accords-cadres existants relevant du domaine de la collaboration militaire en matière d’instruction, conformément à l’art. 48*a* LAAM.[^141]
 
 ## Section 2 Abrogation et modification d’autres actes
 
@@ -1577,27 +1577,27 @@ L’abrogation et la modification d’autres actes sont réglées à l’annexe 
 
 <sup>2</sup> Dès le 1<sup>er</sup> janvier 2018, sur demande du militaire et du commandement compétent, les officiers subalternes, les capitaines et les officiers spécialistes incorporés dans une fonction d’officier subalterne ou de capitaine peuvent prolonger leurs obligations militaires jusqu’au 31 décembre 2022 au plus tard, dès lors que les conditions de prolongation visées à l’art. 21, al. 1, sont remplies.
 
-###### Art. 109 Durée totale des services d’instruction lors d’une promotion ou d’une prise de fonction avant le 1<sup>er</sup> janvier 2018 (art. 42 LAAM)[^140]
+###### Art. 109 Durée totale des services d’instruction lors d’une promotion ou d’une prise de fonction avant le 1<sup>er</sup> janvier 2018 (art. 42 LAAM)[^142]
 
 <sup>1</sup>
 
-Pour les militaires désignés ci-après qui ont été promus avant le 1<sup>er</sup> janvier 2018 à leur grade actuel, le nombre de jours de service d’instruction à accomplir s’élève à:[^141]
+Pour les militaires désignés ci-après qui ont été promus avant le 1<sup>er</sup> janvier 2018 à leur grade actuel, le nombre de jours de service d’instruction à accomplir s’élève à:[^143]
 
 - a. pour les appointés-chefs: 245 jours;
-- a<sup>bis</sup>.[^142] pour les appointés-chefs grenadiers: 280 jours;
+- a<sup>bis</sup>.[^144] pour les appointés-chefs grenadiers: 280 jours;
 - b. pour les caporaux: 260 jours;
 - c. pour les sergents: 400 jours;
-- d.[^143] pour les sergents grenadiers: 425 jours;
-- d<sup>bis</sup>.[^144] pour les sergents éclaireurs parachutistes: 865 jours;
+- d.[^145] pour les sergents grenadiers: 425 jours;
+- d<sup>bis</sup>.[^146] pour les sergents éclaireurs parachutistes: 865 jours;
 - e. pour les sergents-chefs: 430 jours;
-- e<sup>bis</sup>.[^145] pour les sergents-chefs éclaireurs parachutistes: 865 jours;
+- e<sup>bis</sup>.[^147] pour les sergents-chefs éclaireurs parachutistes: 865 jours;
 - f. pour les sergents-majors: 450 jours;
 - g. pour les sergents-majors chefs et les fourriers: 500 jours;
 - h. pour les adjudants sous-officiers: 620 jours;
 - i. pour les adjudants d’état-major: 630 jours;
 - j. pour les adjudants-majors et les adjudants-chefs: 730 jours;
 - k. pour les officiers subalternes: 600 jours;
-- k<sup>bis</sup>.[^146] pour les officiers subalternes éclaireurs parachutistes: 1105 jours.
+- k<sup>bis</sup>.[^148] pour les officiers subalternes éclaireurs parachutistes: 1105 jours.
 
 <sup>2</sup>
 
@@ -1605,7 +1605,7 @@ Pour les militaires désignés ci-après qui ont effectué leur école d’offic
 
 - a. pour les médecins militaires et les pharmaciens: 456 jours;
 - b. pour les dentistes: 538 jours;
-- c.[^147] pour les vétérinaires et les inspecteurs des denrées alimentaires de l’armée: 536 jours.[^148]
+- c.[^149] pour les vétérinaires et les inspecteurs des denrées alimentaires de l’armée: 536 jours.[^150]
 
 <sup>2bis</sup>
 
@@ -1613,11 +1613,11 @@ Pour les membres du service de vol militaire désignés ci-après qui ont été 
 
 - a. pour les capitaines en tant que pilotes militaires, opérateurs de bord ou opérateurs de drone: 1311 jours;
 - b. pour les majors en tant que pilotes militaires, opérateurs de bord ou opérateurs de drone: 1368 jours;
-- c. pour les lieutenants-colonels en tant que pilotes militaires, opérateurs de bord ou opérateurs de drone: 1380 jours.[^149]
+- c. pour les lieutenants-colonels en tant que pilotes militaires, opérateurs de bord ou opérateurs de drone: 1380 jours.[^151]
 
-<sup>3</sup> Les capitaines et les officiers supérieurs qui ont été promus à leur grade actuel ou incorporés dans leur fonction actuelle avant le 1<sup>er</sup> janvier 2018 et pour lesquels aucun perfectionnement n’est prévu accomplissent des services d’instruction pendant quatre à huit ans.[^150]
+<sup>3</sup> Les capitaines et les officiers supérieurs qui ont été promus à leur grade actuel ou incorporés dans leur fonction actuelle avant le 1<sup>er</sup> janvier 2018 et pour lesquels aucun perfectionnement n’est prévu accomplissent des services d’instruction pendant quatre à huit ans.[^152]
 
-###### Art. 109a[^151] Durée totale des services d’instruction pour les militaires non incorporés dans l’armée active pour des raisons d’effectifs (art. 60 LAAM)
+###### Art. 109a[^153] Durée totale des services d’instruction pour les militaires non incorporés dans l’armée active pour des raisons d’effectifs (art. 60 LAAM)
 
 Les militaires qui n’avaient pas encore accompli la durée totale des services d’instruction au 31 décembre 2017 et n’étaient pas incorporés dans l’armée active pour des raisons d’effectifs se voient imputer 19 jours sur la durée totale des services d’instruction pour chaque année civile passée dans cette situation, sous déduction des jours de service d’instruction effectivement accomplis ou déplacés pour des raisons personnelles.
 
@@ -1641,7 +1641,7 @@ Les sous-officiers, sous-officiers supérieurs et officiers subalternes qui ont 
 - b. sergents-majors, sergents-majors chefs et fourriers: 500 jours;
 - c. officiers subalternes: 600 jours.
 
-<sup>3</sup> Les militaires en service long visés aux al. 1 et 2 ne sont plus convoqués à des services d’instruction et la durée totale de leurs services d’instruction conformément à l’art. 54*a* LAAM est considérée comme accomplie si le nombre de jours de service imputables à la durée totale des services d’instruction qu’il leur reste à accomplir ne dépasse pas la part visée à l’art. 63, al. 2<sup>bis</sup>.[^152]
+<sup>3</sup> Les militaires en service long visés aux al. 1 et 2 ne sont plus convoqués à des services d’instruction et la durée totale de leurs services d’instruction conformément à l’art. 54*a* LAAM est considérée comme accomplie si le nombre de jours de service imputables à la durée totale des services d’instruction qu’il leur reste à accomplir ne dépasse pas la part visée à l’art. 63, al. 2<sup>bis</sup>.[^154]
 
 ###### Art. 112 École de sous-officiers pendant la première semaine de janvier 2018
 
@@ -1839,7 +1839,7 @@ Annexe 3
 | 7.2 | Lt col EMG | Col EMG | X |  |  |  |  | 42 | Stage de formation d’état-major général IV** et V** |  |  |  |
 | Officiers généraux (brigadier, divisionnaire, commandant de corps) | Approbation par le chef du DDPS | Nomination par le Conseil fédéral |  |  |  |  |  |  |  |  |  |  |
 
-| Légende:1 Les conditions d’octroi de la proposition ne s’appliquent pas au personnel militaire* Promotion en cours de service d’instruction, avec effet administratif au premier jour suivant ledit service d’instruction** Promotion trimestrielle au 01.01 / 01.04 / 01.07 / 01.10 avec incorporation dans la fonction[tab]Adj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant-majorAdj sof adjudant sous-officierApp appointéCap capitaineCC cours préparatoire de cadres | CdA chef de l’ArméeCdt U commandant d’unité sous les ordres duquel les militaires accomplissent du serviceCdt U SIB commandant d’unité pour le service d’instruction de baseCdt S instr commandant du service d’instruction cadres des cadresCR cours de répétitionEMG état-major généralFour fourrierIAE instruction axée sur l’engagementLt lieutenantLt col lieutenant-colonelMaj majorMil SL militaire en service long | Plt premier-lieutenantRecr recrueSdt soldatSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSIF service d’instruction des formationsSIF mil SL service d’instruction des formationspour militaires en service long (solde des jours de service effectués sans interruption)Sof sous-officierSof sup sous-officier supérieurSPP service de promotion de la paix |
+| Légende:1 Les conditions d’octroi de la proposition ne s’appliquent pas au personnel militaire* Promotion en cours de service d’instruction, avec effet administratif au premier jour suivant ledit service d’instruction** Promotion trimestrielle au 01.01 / 01.04 / 01.07 / 01.10 avec incorporation dans la fonctionAdj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant-majorAdj sof adjudant sous-officierApp appointéCap capitaineCC cours préparatoire de cadres | CdA chef de l’ArméeCdt U commandant d’unité sous les ordres duquel les militaires accomplissent du serviceCdt U SIB commandant d’unité pour le service d’instruction de baseCdt S instr commandant du service d’instruction cadres des cadresCR cours de répétitionEMG état-major généralFour fourrierIAE instruction axée sur l’engagementLt lieutenantLt col lieutenant-colonelMaj majorMil SL militaire en service long | Plt premier-lieutenantRecr recrueSdt soldatSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSIF service d’instruction des formationsSIF mil SL service d’instruction des formationspour militaires en service long (solde des jours de service effectués sans interruption)Sof sous-officierSof sup sous-officier supérieurSPP service de promotion de la paix |
 |---|---|---|
 
 Annexe 4
@@ -1971,7 +1971,7 @@ Annexe 4
 | 4.0 | Lt | 33 |  |  | Au lieu du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) |  |
 | 5.0 | Cap |  | 12–16 | 33 | Au lieu du stage de formation technique (de 5 à 26 jours), ainsi que du cours préparatoire de cadres et du service pratique durant une école de recrues (131 jours) |  |
 
-| Légende:X Stages de formation professionnelle accomplis dans le cadre des rapports de travail non imputés sur la durée totale des services d’instruction.* Dans sa fonction de milice, le sous-officier de carrière ne peut pas être promu au-delà du grade directement supérieur à celui qu’il revêt dans sa fonction professionnelle.[tab]Adj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant majorAdj sof adjudant sous-officierAEME autorisation d’engager des munitions explosivesApp appointéApp chef appointé-chefBACl *Battle Area Clearance*Cap capitaineCC cours préparatoire de cadresCMD *Conventional Munitions Disposal*DEMUNEX déminage et élimination de munitions non exploséesEOD Explosive Ordnance DisposalEMG état-major généralEMUNEX élimination de munitions non exploséesFour fourrierHMA *Humanitarian Mine Action*IEDD Improvised*Explosive Device Disposal* | ISP Institut suisse de policeLt lieutenantLt col lieutenant-colonelMaj majorOf carr officier de carrièrePlt premier-lieutenantPM police militaireRecr recrueSdt soldatSFB ESCA stage de formation de base de l’École des sous-officiers de carrière de l’arméeSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSIF service d’instruction des formationsSof carr sous-officier de carrièreSP stage de perfectionnement |
+| Légende:X Stages de formation professionnelle accomplis dans le cadre des rapports de travail non imputés sur la durée totale des services d’instruction.* Dans sa fonction de milice, le sous-officier de carrière ne peut pas être promu au-delà du grade directement supérieur à celui qu’il revêt dans sa fonction professionnelle.Adj chef adjudant-chefAdj EM adjudant d’état-majorAdj maj adjudant majorAdj sof adjudant sous-officierAEME autorisation d’engager des munitions explosivesApp appointéApp chef appointé-chefBACl *Battle Area Clearance*Cap capitaineCC cours préparatoire de cadresCMD *Conventional Munitions Disposal*DEMUNEX déminage et élimination de munitions non exploséesEOD Explosive Ordnance DisposalEMG état-major généralEMUNEX élimination de munitions non exploséesFour fourrierHMA *Humanitarian Mine Action*IEDD Improvised*Explosive Device Disposal* | ISP Institut suisse de policeLt lieutenantLt col lieutenant-colonelMaj majorOf carr officier de carrièrePlt premier-lieutenantPM police militaireRecr recrueSdt soldatSFB ESCA stage de formation de base de l’École des sous-officiers de carrière de l’arméeSgt sergentSgt chef sergent-chefSgtm sergent-majorSgtm chef sergent-major chefSIF service d’instruction des formationsSof carr sous-officier de carrièreSP stage de perfectionnement |
 |---|---|
 
 Annexe 5
@@ -2049,18 +2049,18 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 10 avril 2002 sur le recrutement[^153];
-- 2. l’ordonnance du DDPS du 16 avril 2002 sur le recrutement[^154];
-- 3. l’ordonnance du 24 septembre 2004 concernant les obligations militaires des Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux[^155];
-- 4. l’ordonnance du 10 décembre 2004 sur les contrôles militaires[^156];
-- 5. l’ordonnance du 19 novembre 2003 concernant les obligations militaires[^157];
-- 6. l’ordonnance du DDPS du 5 septembre 2013 concernant les services volontaires[^158].
+- 1. l’ordonnance du 10 avril 2002 sur le recrutement[^155];
+- 2. l’ordonnance du DDPS du 16 avril 2002 sur le recrutement[^156];
+- 3. l’ordonnance du 24 septembre 2004 concernant les obligations militaires des Suisses et des Suissesses de l’étranger ainsi que des doubles nationaux[^157];
+- 4. l’ordonnance du 10 décembre 2004 sur les contrôles militaires[^158];
+- 5. l’ordonnance du 19 novembre 2003 concernant les obligations militaires[^159];
+- 6. l’ordonnance du DDPS du 5 septembre 2013 concernant les services volontaires[^160].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^159]
+…[^161]
 
 [^1]: RS 510.10
 [^2]: RS 520.1
@@ -2201,23 +2201,25 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^137]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
 [^138]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
 [^139]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
-[^140]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^141]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^142]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^143]: Nouvelle teneur selon l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
-[^144]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
-[^145]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^140]: RS 172.010
+[^141]: Nouvelle teneur selon l’art. 17 ch. 1 de l’O du 13 nov. 2024 concernant la coopération militaire internationale, en vigueur depuis le 1er janv. 2025 (RO 2024 685).
+[^142]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^143]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^144]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^145]: Nouvelle teneur selon l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
 [^146]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
-[^147]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
-[^148]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^149]: Introduit par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^147]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^148]: Introduite par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^149]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 820).
 [^150]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^151]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^152]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^153]: [RO 2002 723; 2003 4599 art. 9 ch. 1, 5179 art. 24; 2004 4357 art. 7, 4955 annexe 3, 5299 art. 44; 2005 5099 ch. III 2; 2006 4705 ch. II 35; 2007 389 ch. II; 2009 6667 annexe 36 ch. 3; 2010 5971 ch. I 6; 2011 5227 ch. I 4.5; 2017 487 ch. I 2]
-[^154]: [RO 2002 892; 2010 6099 ch. I 2]
-[^155]: [RO 2004 4357;2009 4291 app. ch. 3; 2010 5971 ch. I 8]
-[^156]: [RO 2004 5299; 2007 6751 app. 2 ch. 2; 2008 4943 ch. I 15; 2009 4291 app. ch. 4, 6667 annexe 36 ch. 5; 2010 5971 ch. I 9]
-[^157]: [RO 2003 4609; 2004 5319; 2005 5099; 2007 6751; 2008 5747 annexe ch. 9; 2009 5887; 2010 5971 ch. I 10; 2011 6183; 2012 3415, 6493 annexe 2 ch. 2; 2013 2735, 2761 ch. II 3037; 2014 2849; 2017 487 ch. I 3]
-[^158]: [RO 2013 3023]
-[^159]: Les mod. peuvent être consultées au RO 2017 7405.
+[^151]: Introduit par l’app. 2 ch. 2 de l’O du 18 mars 2022 sur le service de vol militaire, en vigueur depuis le 1er juil. 2022 (RO 2022 213).
+[^152]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^153]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^154]: Introduit par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^155]: [RO 2002 723; 2003 4599 art. 9 ch. 1, 5179 art. 24; 2004 4357 art. 7, 4955 annexe 3, 5299 art. 44; 2005 5099 ch. III 2; 2006 4705 ch. II 35; 2007 389 ch. II; 2009 6667 annexe 36 ch. 3; 2010 5971 ch. I 6; 2011 5227 ch. I 4.5; 2017 487 ch. I 2]
+[^156]: [RO 2002 892; 2010 6099 ch. I 2]
+[^157]: [RO 2004 4357;2009 4291 app. ch. 3; 2010 5971 ch. I 8]
+[^158]: [RO 2004 5299; 2007 6751 app. 2 ch. 2; 2008 4943 ch. I 15; 2009 4291 app. ch. 4, 6667 annexe 36 ch. 5; 2010 5971 ch. I 9]
+[^159]: [RO 2003 4609; 2004 5319; 2005 5099; 2007 6751; 2008 5747 annexe ch. 9; 2009 5887; 2010 5971 ch. I 10; 2011 6183; 2012 3415, 6493 annexe 2 ch. 2; 2013 2735, 2761 ch. II 3037; 2014 2849; 2017 487 ch. I 3]
+[^160]: [RO 2013 3023]
+[^161]: Les mod. peuvent être consultées au RO 2017 7405.
