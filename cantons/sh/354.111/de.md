@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.111"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/354.111/versions/1738/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/354.111/versions/1902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14565"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Polizeiverordnung
 
 (PolV)
 
-Vom 23.10.2012 (Stand 01.01.2024)
+Vom 23.10.2012 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -284,6 +284,51 @@ beschliesst:
 
 <sup>2</sup> Die Aufsicht obliegt dem Finanzdepartement.
 
+# 6-1 Bedrohungsmanagement \*
+
+###### § 30b \* Aufgaben der Fachstelle Bedrohungsmanagement
+
+<sup>1</sup> Die Fachstelle ist für die Koordination von Massnahmen zur Prävention und Bewältigung von Bedrohungssituationen zuständig. Sie unterstützt und fördert die Zusammenarbeit der verschiedenen Behörden und Institutionen.
+
+<sup>2</sup> Sie holt zur umfassenden Sachverhaltsaufklärung sowohl entlastende als auch belastende Auskünfte ein. Hierzu sind alle relevanten Informationen und Unterlagen, die zur Beurteilung des Sachverhalts beitragen können, zu dokumentieren.
+
+###### § 30c \* Wahl und Entschädigung der Koordinationsgruppe Bedrohungsmanagement
+
+<sup>1</sup> Der Regierungsrat wählt die Mitglieder der Koordinationsgruppe und deren Stellvertretung auf Vorschlag der jeweiligen Behörden und Organisationen gemäss Art. 3<sup>ter</sup> Abs. 2 PolG für die Dauer einer Amtsperiode, wobei die Wiederwahl zulässig ist.
+
+<sup>2</sup> Die Mitglieder erhalten den Zeitaufwand für die Teilnahme an Sitzungen, die Sitzungsvorbereitung sowie für Sonderaufgaben Fr. 50.00 pro Stunde. Davon ausgenommen sind Mitarbeitende gemäss Art. 3<sup>ter</sup> Abs. 2 lit. a, b und d PolG während der üblichen Arbeitszeit.
+
+<sup>3</sup> Für alle Mitglieder der Koordinationsgruppe ist die Verordnung über die Spesenvergütungen beim Kanton Schaffhausen vom 19. Dezember 2006 (SHR 180.112) anwendbar.
+
+###### § 30d \* Zweck der Datenbearbeitung und Datenaustausch
+
+<sup>1</sup> Die Fachstelle kann stets personenbezogene Daten, Identifikations-, Kontakt- und Gesundheitsdaten, Daten zur finanziellen und beruflichen Situation sowie frühere Meldungen von Bedrohungen und Einträge in frei einsehbaren sozialen Netzwerken abfragen und für den Datenaustausch verwenden.
+
+###### § 30e \* Massnahmen gegenüber der gefährdeten Person
+
+<sup>1</sup> Die Fachstelle weist auf Beratungsdienstleistungen hin. Die Inanspruchnahme sämtlicher Beratungs- und Vernetzungsangebote ist freiwillig.
+
+###### § 30f \* Massnahmen gegenüber der gefährdenden Person
+
+<sup>1</sup> Die Fachstelle weist auf Beratungsdienstleistungen hin. Die Inanspruchnahme sämtlicher Beratungs- und Vernetzungsangebote ist freiwillig.
+
+<sup>2</sup> Die Vorladung muss namentlich folgende Informationen enthalten:
+
+- a) Grund der Gefährderansprache
+- b) Ort, Datum und Uhrzeit der Gefährderansprache
+- c) Recht, eine Vertrauensperson mitzubringen
+- d) Anspruch auf eine Übersetzung, falls ungenügende Kenntnisse der deutschen Sprache vorliegen, wobei die Notwendigkeit einer Übersetzung im Voraus mitzuteilen ist
+- e) Schriftlich ist darauf hinzuweisen, dass bei Nichterscheinen ohne hinreichenden Grund die Fachstelle berechtigt ist, die gefährdende Person zwangsweise durch die Polizei vorführen zu lassen
+
+<sup>3</sup> Die Anspracheverfügung muss namentlich folgende Informationen enthalten:
+
+- a) Hinweis zur Datenbearbeitung
+- b) keine weiteren Mitwirkungspflichten
+- c) Weiterleitung von Aussagen
+- d) Rechtsmittelbelehrung
+
+<sup>4</sup> Die Fachstelle verzichtet ausnahmsweise auf eine Gefährderansprache, insbesondere wenn diese aufgrund des Wohnsitzes der gefährdenden Person im Ausland oder wegen deren schwerwiegenden gesundheitlichen Beeinträchtigung innert nützlicher Frist nicht durchführbar ist.
+
 # 7 Gefahrenabwehr durch Private
 
 ###### § 31 \* …
@@ -506,6 +551,12 @@ Abl. 2012, S. 1567
 | 07.11.2023 | 01.01.2024 | § 11 Abs. 1 | geändert | Abl. 2023, S. 1923 |
 | 07.11.2023 | 01.01.2024 | § 11 Abs. 3 | aufgehoben | Abl. 2023, S. 1923 |
 | 07.11.2023 | 01.01.2024 | § 17 Abs. 1, d) | geändert | Abl. 2023, S. 1923 |
+| 01.10.2024 | 01.01.2025 | Titel 6-1 | eingefügt | 2024-02 |
+| 01.10.2024 | 01.01.2025 | § 30b | eingefügt | 2024-02 |
+| 01.10.2024 | 01.01.2025 | § 30c | eingefügt | 2024-02 |
+| 01.10.2024 | 01.01.2025 | § 30d | eingefügt | 2024-02 |
+| 01.10.2024 | 01.01.2025 | § 30e | eingefügt | 2024-02 |
+| 01.10.2024 | 01.01.2025 | § 30f | eingefügt | 2024-02 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -523,6 +574,12 @@ Abl. 2012, S. 1567
 | § 30 Abs. 4 | 19.05.2015 | 01.06.2015 | eingefügt | Abl. 2015, S. 717 |
 | § 30 Abs. 5 | 19.05.2015 | 01.06.2015 | eingefügt | Abl. 2015, S. 717 |
 | § 30a | 21.06.2022 | 01.06.2022 | eingefügt | Abl. 2022, S. 1156 |
+| Titel 6-1 | 01.10.2024 | 01.01.2025 | eingefügt | 2024-02 |
+| § 30b | 01.10.2024 | 01.01.2025 | eingefügt | 2024-02 |
+| § 30c | 01.10.2024 | 01.01.2025 | eingefügt | 2024-02 |
+| § 30d | 01.10.2024 | 01.01.2025 | eingefügt | 2024-02 |
+| § 30e | 01.10.2024 | 01.01.2025 | eingefügt | 2024-02 |
+| § 30f | 01.10.2024 | 01.01.2025 | eingefügt | 2024-02 |
 | § 31 | 22.10.2013 | 01.11.2013 | aufgehoben | Abl. 2013, S. 1547 |
 | § 31a | 22.10.2013 | 01.11.2013 | eingefügt | Abl. 2013, S. 1547 |
 | § 31b | 22.10.2013 | 01.11.2013 | eingefügt | Abl. 2013, S. 1547 |
