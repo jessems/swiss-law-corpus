@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.1"
 title: "Kantonales Arbeitsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/822.1/versions/2907/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/822.1/versions/3363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19148"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonales Arbeitsgesetz
 
 (kArG)
 
-vom 12.05.2016 (Stand 01.01.2021)
+vom 12.05.2016 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -405,7 +405,7 @@ verordnet:[^1]
 
 <sup>2</sup> Die Tätigkeit der Schlichtungsbehörde wird durch die Artikel 197 und folgende ZPO geregelt.
 
-<sup>3</sup> Die Schlichtungsbehörde entscheidet über ihre Zuständigkeit (Art. 59 ZPO) sowie über Gesuche um unentgeltliche Rechtspflege und über Beweismittel in den Fällen, in denen sie für den Urteilsvorschlag oder Entscheid zuständig ist (Art. 210 und 212 ZPO).
+<sup>3</sup> Die Schlichtungsbehörde entscheidet über ihre Zuständigkeit (Art. 59 ZPO) sowie über Gesuche um unentgeltliche Rechtspflege und über Beweismittel in den Fällen, in denen sie zuständig ist, einen Entscheid zu treffen oder vorzuschlagen (Art. 210 und 212 ZPO). \*
 
 ### 5.1.1 Kantonale Schlichtungskommission für Streitigkeiten nach dem Gleichstellungsgesetz
 
@@ -722,6 +722,7 @@ CSW BO/Abl. 23/2016, 39/2016
 | 12.12.2019 | 01.01.2021 | Art. 46 | Titel geändert | RO/AGS 2020-074, 2020-075 |
 | 12.12.2019 | 01.01.2021 | Art. 46 Abs. 1 | geändert | RO/AGS 2020-074, 2020-075 |
 | 12.03.2020 | 01.01.2021 | Art. 27 Abs. 4 | eingefügt | RO/AGS 2020-133 |
+| 16.11.2023 | 01.01.2025 | Art. 35 Abs. 3 | geändert | RO/AGS 2024-095 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -729,6 +730,7 @@ CSW BO/Abl. 23/2016, 39/2016
 |---|---|---|---|---|
 | Erlass | 12.05.2016 | 01.10.2016 | Erstfassung | BO/Abl. 23/2016, 39/2016 |
 | Art. 27 Abs. 4 | 12.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-133 |
+| Art. 35 Abs. 3 | 16.11.2023 | 01.01.2025 | geändert | RO/AGS 2024-095 |
 | Art. 46 | 12.12.2019 | 01.01.2021 | Titel geändert | RO/AGS 2020-074, 2020-075 |
 | Art. 46 Abs. 1 | 12.12.2019 | 01.01.2021 | geändert | RO/AGS 2020-074, 2020-075 |
 
