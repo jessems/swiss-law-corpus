@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordinanza del 23 novembre 2005 concernente la produzione primaria (OPPrim)"
 short: "OPPrim"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2005-752-20200701-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2005-752-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la produzione primaria
 
 (OPPrim)
 
-del 23 novembre 2005 (Stato 1° luglio 2020)
+del 23 novembre 2005 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -37,28 +37,38 @@ Essa si applica altresì:
 - c. alla manipolazione di prodotti primari destinati a essere utilizzati come alimenti per animali all’interno dell’azienda che li ha prodotti;
 - d. al trasporto di prodotti primari per la consegna al primo acquirente.
 
-<sup>3</sup> …[^4]
+<sup>3</sup>
+
+Essa non si applica:
+
+- a. alla caccia;
+- b. alla pesca;
+- c. alla raccolta di prodotti selvatici.[^4]
 
 ###### Art. 2 Definizioni
+
+<sup>1</sup>
 
 Nella presente ordinanza si intende per:
 
 - a. *produzione primaria:* la produzione, l’allevamento e la coltivazione di prodotti primari, compresi il raccolto, la mungitura, l’allevamento e la detenzione di animali da reddito agricoli prima della macellazione.
-- b. *prodotti primari*: vegetali, animali e prodotti della produzione primaria di origine vegetale o animale destinati a essere utilizzati come derrate alimentari o alimenti per animali.
+- b.[^5] *prodotti primari**:* vegetali, alghe e microalghe, funghi, animali e tutti i prodotti della produzione primaria di origine vegetale o animale destinati all’alimentazione umana o animale.
+
+<sup>2</sup> Alle microalghe e ai funghi si applicano le disposizioni d’esecuzione sulla produzione vegetale emanate secondo la presente ordinanza.[^6]
 
 ###### Art. 3 Registrazione
 
-<sup>1</sup> Le aziende dedite alla produzione primaria devono notificare la propria attività al competente servizio cantonale, qualora non siano già registrate conformemente all’ordinanza del 23 ottobre 2013[^5] sui sistemi d’informazione nel campo dell’agricoltura. I competenti servizi cantonali trasmettono la notifica all’Ufficio federale dell’agricoltura (UFAG).[^6]
+<sup>1</sup> Le aziende dedite alla produzione primaria devono notificare la propria attività al competente servizio cantonale, qualora non siano già registrate conformemente all’ordinanza del 23 ottobre 2013[^7] sui sistemi d’informazione nel campo dell’agricoltura. I competenti servizi cantonali trasmettono la notifica all’Ufficio federale dell’agricoltura (UFAG).[^8]
 
 <sup>2</sup>
 
 L’obbligo di notifica di cui al capoverso 1 non si applica alle aziende che soddisfano i seguenti criteri:
 
-- a. la cui superficie è inferiore a un ettaro di superficie agricola utile, 30 are di colture speciali secondo lʼarticolo 15 dellʼordinanza del 7 dicembre 1998[^7] sulla terminologia agricola e sul riconoscimento delle forme di azienda (OTerm) e 10 are di colture protette secondo lʼarticolo 14 capoverso 1 lettera e OTerm;
-- b. per le quali non sussiste l’obbligo di registrazione ai sensi degli articoli 7, 18*a* o 21 dell’ordinanza del 27 giugno 1995[^8] sulle epizoozie;
-- c. che forniscono ai consumatori, direttamente o per il tramite di esercizi di commercio al dettaglio locali, esclusivamente prodotti primari di propria produzione in piccole quantità.[^9]
+- a. la cui superficie è inferiore a un ettaro di superficie agricola utile, 30 are di colture speciali secondo lʼarticolo 15 dellʼordinanza del 7 dicembre 1998[^9] sulla terminologia agricola e sul riconoscimento delle forme di azienda (OTerm) e 10 are di colture protette secondo lʼarticolo 14 capoverso 1 lettera e OTerm;
+- b.[^10] per le quali non sussiste l’obbligo di registrazione ai sensi degli articoli 7, 18*a* o 21 dell’ordinanza del 27 giugno 1995[^11] sulle epizoozie; e
+- c. che forniscono ai consumatori, direttamente o per il tramite di esercizi di commercio al dettaglio locali, esclusivamente prodotti primari di propria produzione in piccole quantità.[^12]
 
-<sup>3</sup> L’UFAG[^10] tiene un registro delle aziende notificate. Esso emana direttive a destinazione dei Cantoni in merito alle modalità di rilevazione dei dati.
+<sup>3</sup> L’UFAG[^13] tiene un registro delle aziende notificate. Esso emana direttive a destinazione dei Cantoni in merito alle modalità di rilevazione dei dati.
 
 ###### Art. 4 Obblighi delle aziende
 
@@ -72,14 +82,14 @@ Esse provvedono affinché:
 
 - a. il personale non soffra di alcuna malattia acuta trasmessa da derrate alimentari;
 - b. il personale sia informato sulle misure sanitarie;
-- c. le contaminazioni attraverso animali, parassiti, scarti, componenti nocive dell’aria, dell’acqua e del suolo nonché attraverso residui di sostanze chimiche e materiale d’imballaggio di alimenti per animali siano evitate;
+- c.[^14] le contaminazioni attraverso animali, parassiti, scarti, componenti nocive dell’aria, dell’acqua e del suolo nonché attraverso residui di sostanze chimiche, concimi e alimenti per animali nonché i loro imballaggi siano evitate;
 - d. i prodotti primari siano fabbricati, immagazzinati, manipolati e trasportati in modo da non pregiudicarne la qualità igienica e la pulizia;
 - e. i risultati delle analisi effettuate su campioni di materiale vegetale, animale o di altro genere che abbiano rilevanza per la salute dell’uomo e degli animali siano considerati;
 - f. al momento dell’introduzione di nuovi animali in un effettivo, siano previste particolari misure di sicurezza per prevenire la contaminazione da malattie.
 
 <sup>4</sup>
 
-Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^11] fissa le esigenze in materia di:
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^15] fissa le esigenze in materia di:
 
 - a. produzione di prodotti primari;
 - b. tracciabilità.
@@ -108,29 +118,29 @@ Chiunque constati o abbia motivo di presumere di aver consegnato prodotti primar
 
 <sup>2</sup> I Cantoni provvedono affinché i controlli della produzione primaria effettuati ai sensi della presente ordinanza siano integrati in quelli previsti dalla legislazione sull’agricoltura, sulle epizoozie e sugli agenti terapeutici.
 
-<sup>3</sup> e<sup>4</sup> ...[^12]
+<sup>3 e<sup>4</sup></sup> ...[^16]
 
-###### Art. 8[^13] Esigenze relative ai controlli
+###### Art. 8[^17] Esigenze relative ai controlli
 
-<sup>1</sup> I controlli si basano sull’ordinanza del 27 maggio 2020[^14] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^15]
+<sup>1</sup> I controlli si basano sull’ordinanza del 27 maggio 2020[^18] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^19]
 
-<sup>1bis</sup> ...[^16]
+<sup>1bis</sup> ...[^20]
 
-<sup>2</sup> I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di cui all’articolo 10 della legge federale del 20 dicembre 1968[^17] sulla procedura amministrativa devono ricusarsi.
+<sup>2</sup> I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di cui all’articolo 10 della legge federale del 20 dicembre 1968[^21] sulla procedura amministrativa devono ricusarsi.
 
 <sup>3</sup> I servizi cantonali competenti ordinano misure adeguate in caso di inosservanza delle disposizioni della presente ordinanza.
 
-###### Art. 9[^18] Competenze degli Uffici federali
+###### Art. 9[^22] Competenze degli Uffici federali
 
-<sup>1</sup> LʼUFAG, in collaborazione con lʼUfficio federale della sicurezza alimentare e di veterinaria (USAV), vigila sullʼesecuzione delle prescrizioni relative alla produzione primaria nei Cantoni. Può emanare istruzioni sul controllo dopo aver consultato le competenti autorità cantonali. Sono fatte salve le disposizioni dellʼarticolo 16 dellʼordinanza del 20 ottobre 2010[^19] sul controllo del latte.[^20]
+<sup>1</sup> LʼUFAG, in collaborazione con lʼUfficio federale della sicurezza alimentare e di veterinaria (USAV), vigila sull’esecuzione delle prescrizioni relative alla produzione primaria nei Cantoni. L’UFAG e l’USAV possono emanare istruzioni sul controllo dopo aver consultato le competenti autorità cantonali. Sono fatte salve le disposizioni dell’articolo 16 dell’ordinanza del 20 ottobre 2010[^23] sul controllo del latte.[^24]
 
-<sup>2</sup> LʼUFAG, dopo aver sentito le competenti autorità cantonali e dʼintesa con lʼUSAV[^21], allestisce un piano di controllo nazionale pluriennale.
+<sup>2</sup> LʼUFAG, dopo aver sentito le competenti autorità cantonali e dʼintesa con lʼUSAV[^25], allestisce un piano di controllo nazionale pluriennale.
 
 ###### Art. 10 Piani d’emergenza
 
 <sup>1</sup>
 
-LʼUFAG, dopo aver sentito le competenti autorità cantonali e la Direzione generale delle dogane e dʼintesa con lʼUSAV, allestisce piani dʼemergenza per la gestione delle situazioni di crisi. Questi piani contengono in particolare informazioni riguardanti:[^22]
+LʼUFAG, dopo aver sentito le competenti autorità cantonali e la Direzione generale delle dogane e dʼintesa con lʼUSAV, allestisce piani dʼemergenza per la gestione delle situazioni di crisi. Questi piani contengono in particolare informazioni riguardanti:[^26]
 
 - a. i servizi ufficiali e le organizzazioni da coinvolgere;
 - b. i rispettivi compiti in situazioni di crisi;
@@ -138,7 +148,7 @@ LʼUFAG, dopo aver sentito le competenti autorità cantonali e la Direzione gene
 
 <sup>2</sup> I piani d’emergenza devono essere se necessario adeguati, in particolare in caso di riorganizzazione delle competenti autorità o sulla base delle conoscenze acquisite fra l’altro nell’ambito di esercitazioni in preparazione a situazioni di crisi.
 
-###### Art. 11[^23] Linee direttive per una buona prassi procedurale
+###### Art. 11[^27] Linee direttive per una buona prassi procedurale
 
 <sup>1</sup> I rappresentanti dei settori della produzione primaria possono elaborare linee direttive per una buona prassi procedurale per le aziende.
 
@@ -147,7 +157,7 @@ LʼUFAG, dopo aver sentito le competenti autorità cantonali e la Direzione gene
 LʼUFAG approva le linee direttive dʼintesa con lʼUSAV se:
 
 - a. sono state elaborate in accordo con le cerchie interessate;
-- b. rispettano le pertinenti regole procedurali del *Codex Ali**mentarius*[^24];
+- b. rispettano le pertinenti regole procedurali del *Codex Alimentarius*[^28];
 - c. sono attuabili nei settori citati; e
 - d. possono essere applicate nellʼambito delle disposizioni di cui agli articoli 4–6.
 
@@ -162,24 +172,28 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 [^1]: RS 817.0
 [^2]: RS 910.1
 [^3]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^4]: Abrogato dal n. II dell’O del 29 ott. 2008, con effetto dal 1° gen. 2009 (RU 2008 5169).
-[^5]: RS 817.0
-[^6]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^7]: RS 910.91
-[^8]: RS 916.401
-[^9]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^10]: Nuova espressione giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441). Di detta mod. è tenuto conto in tutto il presente testo.
-[^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^12]: Abrogati dall’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
-[^13]: Nuovo testo giusta l’all. 2 n. 6 dell’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
-[^14]: RS 817.032
-[^15]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^16]: Introdotto dall’all. 3 n. 3 dell’O del 23 ott. 2013 sul coordinamento dei controlli delle aziende agricole (RU 2013 3867). Abrogato dall’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
-[^17]: RS 172.021
-[^18]: Nuovo testo giusta il n. I 11 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
-[^19]: RS 916.351.0
-[^20]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^21]: Nuova espressione giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441). Di detta mod. è tenuto conto in tutto il presente testo.
-[^22]: Nuovo testo giusta il n. I 11 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
-[^23]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^24]: www.fao.org/fao-who-codexalimentarius > Codex Texts > Codes of Practice > CXC 1-1969 General Principles of Food Hygiene, modificato da ultimo nel 2003 (disponibile soltanto in inglese, francese, spagnolo, arabao e cinese).
+[^4]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 638).
+[^5]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 638).
+[^6]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 638).
+[^7]: RS 817.0
+[^8]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^9]: RS 910.91
+[^10]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 638).
+[^11]: RS 916.401
+[^12]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^13]: Nuova espr. giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441). Di detta mod. è tenuto conto in tutto il presente testo.
+[^14]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 638).
+[^15]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^16]: Abrogati dall’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
+[^17]: Nuovo testo giusta l’all. 2 n. 6 dell’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+[^18]: RS 817.032
+[^19]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^20]: Introdotto dall’all. 3 n. 3 dell’O del 23 ott. 2013 sul coordinamento dei controlli delle aziende agricole (RU 2013 3867). Abrogato dall’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
+[^21]: RS 172.021
+[^22]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 638).
+[^23]: RS 916.351.0
+[^24]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^25]: Nuova espr. giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441). Di detta mod. è tenuto conto in tutto il presente testo.
+[^26]: Nuovo testo giusta la cifra I n. 11 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+[^27]: Nuovo testo giusta l’all. 4 n. 5 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^28]: www.fao.org/fao-who-codexalimentarius > Codex Texts > Codes of Practice > CXC 1-1969 General Principles of Food Hygiene, modificato da ultimo nel 2003 (disponibile soltanto in inglese, francese, spagnolo, arabao e cinese).

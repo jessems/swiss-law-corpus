@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-752-20200701-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-752-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la production primaire
 
 (OPPr)
 
-du 23 novembre 2005 (Etat le 1<sup>er</sup> juillet 2020)
+du 23 novembre 2005 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -37,28 +37,38 @@ Elle s’applique également:
 - c. au traitement de produits primaires destinés à être utilisés comme aliments pour animaux dans l’exploitation qui les a produits;
 - d. au transport de produits primaires jusque chez le premier acquéreur.
 
-<sup>3</sup> …[^4]
+<sup>3</sup>
+
+Elle ne s’applique pas:
+
+- a. à la chasse;
+- b. à la pêche;
+- c. à la cueillette de produits sauvages.[^4]
 
 ###### Art. 2 Définitions
+
+<sup>1</sup>
 
 Dans la présente ordonnance, on entend par:
 
 - a. *production primaire*: la production, l’élevage et la culture de produits primaires, y compris la récolte, la traite et la production d’animaux de rente avant l’abattage.
-- b. *produits primaires*: les plantes, les animaux et les produits issus de la production primaire d’origine végétale ou animale qui sont destinés à la consommation humaine ou à la consommation animale.
+- b.[^5] *produits primaires:* les plantes, les algues et microalgues, les champignons, les animaux et tout produit issu de la production primaire d’origine végétale ou animale qui sont destinés à l’alimentation humaine ou animale.
+
+<sup>2</sup> Les dispositions d’exécution sur la production végétale édictées en vertu de la présente ordonnance s’appliquent aux microalgues et aux champignons.[^6]
 
 ###### Art. 3 Enregistrement
 
-<sup>1</sup> Les exploitations actives dans la production primaire doivent notifier leur activité au service cantonal compétent, pour autant qu’elles ne soient pas déjà enregistrées en vertu de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture<sup>[^5]</sup>. Les services cantonaux compétents transmettent la notification à l’Office fédéral de l’agriculture (OFAG).[^6]
+<sup>1</sup> Les exploitations actives dans la production primaire doivent notifier leur activité au service cantonal compétent, pour autant qu’elles ne soient pas déjà enregistrées en vertu de l’ordonnance du 23 octobre 2013 sur les systèmes d’information dans le domaine de l’agriculture<sup>[^7]</sup>. Les services cantonaux compétents transmettent la notification à l’Office fédéral de l’agriculture (OFAG).[^8]
 
 <sup>2</sup>
 
 La notification obligatoire visée à l’al. 1 n’est pas applicable aux exploitations qui remplissent les critères suivants:
 
-- a. la surface de l’exploitation est inférieure à 1 hectare de surface agricole utile, 30 ares de cultures spéciales au sens de l’art. 15 de l’ordonnance du 7 décembre 1998 sur la terminologie agricole (OTerm)[^7] ou 10 ares de surfaces cultivées toute l’année sous abri au sens de l’art. 14, al. 1, let. e, OTerm;
-- b. l’exploitation ne doit pas être enregistrée selon les art. 7, 18*a* ou 21 de l’ordonnance du 27 juin 1995 sur les épizooties[^8];
-- c. l’exploitation remet exclusivement ses produits primaires en petites quantités à des consommateurs directement ou par l’intermédiaire de commerces locaux pratiquant la vente au détail.[^9]
+- a.[^9] la surface de l’exploitation est inférieure à 1 hectare de surface agricole utile, 30 ares de cultures spéciales au sens de l’art. 15 de l’ordonnance du 7 décembre 1998 sur la terminologie agricole (OTerm)[^10] et 10 ares de surfaces cultivées toute l’année sous abri au sens de l’art. 14, al. 1, let. e, OTerm;
+- b.[^11] l’exploitation ne doit pas être enregistrée selon les art. 7, 18*a* ou 21 de l’ordonnance du 27 juin 1995 sur les épizooties[^12], et
+- c. l’exploitation remet exclusivement ses produits primaires en petites quantités à des consommateurs directement ou par l’intermédiaire de commerces locaux pratiquant la vente au détail.[^13]
 
-<sup>3</sup> L’OFAG[^10] tient un registre des exploitations annoncées. Il édicte à l’intention des cantons des directives concernant la manière de recueillir les données.
+<sup>3</sup> L’OFAG[^14] tient un registre des exploitations annoncées. Il édicte à l’intention des cantons des directives concernant la manière de recueillir les données.
 
 ###### Art. 4 Obligations des exploitations
 
@@ -72,14 +82,14 @@ Elles veillent à ce que:
 
 - a. le personnel ne souffre pas d’une maladie aiguë, transmise par des denrées alimentaires;
 - b. le personnel soit informé en matière de mesures sanitaires;
-- c. des contaminations par les animaux, les parasites, les déchets, l’air, l’eau et le sol ainsi que par des résidus de substances chimiques et les emballages des aliments pour animaux soient évitées;
+- c.[^15] des contaminations par les animaux, les parasites, les déchets, l’air, l’eau et le sol ainsi que par les résidus de substances chimiques, les engrais et les aliments pour animaux et leurs emballages soient évitées;
 - d. les produits primaires soient produits, entreposés, traités et transportés de manière à ce que leur qualité hygiénique et leur propreté ne soient pas altérées;
 - e. les résultats des analyses effectuées sur des échantillons de matériel végétal, animal ou de toute autre nature et revêtant une importance pour la santé humaine ou animale soient pris en considération;
 - f. lors de l’arrivée de nouveaux animaux dans un cheptel, des mesures de sécurité soient prises contre la contamination par des maladies.
 
 <sup>4</sup>
 
-Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^11] établit les exigences concernant:
+Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^16] établit les exigences concernant:
 
 - a. la production de produits primaires;
 - b. la traçabilité.
@@ -108,29 +118,29 @@ Quiconque constate ou a des raisons d’admettre qu’il a cédé des produits p
 
 <sup>2</sup> Ils veillent à ce que les contrôles de la production primaire effectués en vertu de la présente ordonnance soient intégrés aux contrôles effectués en vertu des législations sur l’agriculture, les épizooties et les produits thérapeutiques.
 
-<sup>3</sup> et <sup>4</sup> ...[^12]
+<sup>3 et <sup>4</sup></sup> ...[^17]
 
-###### Art. 8[^13] Exigences auxquelles les contrôles doivent satisfaire
+###### Art. 8[^18] Exigences auxquelles les contrôles doivent satisfaire
 
-<sup>1</sup> Les contrôles sont régis par l’ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels[^14].[^15]
+<sup>1</sup> Les contrôles sont régis par l’ordonnance du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels[^19].[^20]
 
-<sup>1bis</sup> ...[^16]
+<sup>1bis</sup> ...[^21]
 
-<sup>2</sup> Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^17], ils doivent se récuser.
+<sup>2</sup> Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^22], ils doivent se récuser.
 
 <sup>3</sup> Les services cantonaux compétents ordonnent des mesures appropriées lorsque les dispositions de la présente ordonnance ne sont pas respectées.
 
-###### Art. 9[^18] Compétence des offices fédéraux
+###### Art. 9[^23] Compétence des offices fédéraux
 
-<sup>1</sup> L’OFAG, en collaboration avec l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV), surveille l’exécution des prescriptions sur la production primaire dans les cantons. Il peut édicter des instructions sur les contrôles après avoir consulté les autorités cantonales compétentes. Les dispositions figurant à l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait[^19] sont réservées.[^20]
+<sup>1</sup> L’OFAG, en collaboration avec l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV), surveille l’exécution des prescriptions sur la production primaire dans les cantons. L’OFAG et l’OSAV peuvent édicter des instructions sur les contrôles après avoir consulté les autorités cantonales compétentes. Les dispositions figurant à l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait[^24] sont réservées.[^25]
 
-<sup>2</sup> Après avoir consulté les autorités cantonales compétentes, l’OFAG établit avec l’OSAV[^21] un programme de contrôle national pluriannuel.
+<sup>2</sup> Après avoir consulté les autorités cantonales compétentes, l’OFAG établit avec l’OSAV[^26] un programme de contrôle national pluriannuel.
 
 ###### Art. 10 Plans d’urgence
 
 <sup>1</sup>
 
-Après avoir consulté les autorités cantonales compétentes et la Direction générale des douanes, l’OFAG établit avec l’OSAV des plans d’urgence pour la gestion des crises. Ces plans contiennent notamment des informations sur:[^22]
+Après avoir consulté les autorités cantonales compétentes et la Direction générale des douanes, l’OFAG établit avec l’OSAV des plans d’urgence pour la gestion des crises. Ces plans contiennent notamment des informations sur:[^27]
 
 - a. les services officiels et les organisations à associer;
 - b. leurs tâches respectives en cas de crise;
@@ -138,7 +148,7 @@ Après avoir consulté les autorités cantonales compétentes et la Direction g�
 
 <sup>2</sup> Les plans d’urgence doivent être adaptés, en particulier en cas de réorganisation des autorités compétentes ou sur la base des résultats d’exercices de préparation aux situations de crise.
 
-###### Art. 11[^23] Guides de bonnes pratiques
+###### Art. 11[^28] Guides de bonnes pratiques
 
 <sup>1</sup> Les représentants des secteurs de la production primaire peuvent élaborer des guides de bonnes pratiques pour les exploitations.
 
@@ -147,7 +157,7 @@ Après avoir consulté les autorités cantonales compétentes et la Direction g�
 L’OFAG approuve ces guides, en accord avec l’OSAV, aux conditions suivantes:
 
 - a. ils ont été élaborés en concertation avec les milieux concernés;
-- b. ils respectent les codes d’usages pertinents du *Codex Alimentarius*[^24];
+- b. ils respectent les codes d’usages pertinents du *Codex Alimentarius*[^29];
 - c. ils peuvent être mis en pratique dans les secteurs indiqués;
 - d. ils sont applicables dans le respect des dispositions des art. 4 à 6.
 
@@ -162,24 +172,29 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2006.
 [^1]: RS 817.0
 [^2]: RS 910.1
 [^3]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^4]: Abrogé par le ch. II de l’O du 29 oct. 2008, avec effet au 1er janv. 2009 (RO 2008 5169).
-[^5]: RS 919.117.71
-[^6]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^7]: RS 910.91
-[^8]: RS 916.401
-[^9]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^10]: Nouvelle expression selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441). Il a été tenu compte de cette mod. dans tout le texte.
-[^11]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^12]: Abrogés par l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020 (RO 2020 2441).
-[^13]: Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 26 oct. 2011 sur la coordination des contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
-[^14]: RS 817.032
-[^15]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^16]: Introduit par l’annexe 3 ch. 3 de l’O du 23 oct. 2013 sur la coordination des contrôles dans les exploitations agricoles (RO 2013 3867). Abrogé par l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020 (RO 2020 2441).
-[^17]: RS 172.021
-[^18]: Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
-[^19]: RS 916.351.0
+[^4]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 638).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 638).
+[^6]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 638).
+[^7]: RS 919.117.71
+[^8]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 638).
+[^10]: RS 910.91
+[^11]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 638).
+[^12]: RS 916.401
+[^13]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^14]: Nouvelle expression selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441). Il a été tenu compte de cette mod. dans tout le texte.
+[^15]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 638).
+[^16]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^17]: Abrogés par l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020 (RO 2020 2441).
+[^18]: Nouvelle teneur selon l’annexe 2 ch. 6 de l’O du 26 oct. 2011 sur la coordination des contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+[^19]: RS 817.032
 [^20]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^21]: Nouvelle expression selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441). Il a été tenu compte de cette mod. dans tout le texte.
-[^22]: Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
-[^23]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^24]: www.fao.org/fao-who-codexalimentarius > Textes du Codex > Code d’usages > Principes généraux d’hygiène alimentaire, modifié en dernier lieu en 2003
+[^21]: Introduit par l’annexe 3 ch. 3 de l’O du 23 oct. 2013 sur la coordination des contrôles dans les exploitations agricoles (RO 2013 3867). Abrogé par l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, avec effet au 1er juil. 2020 (RO 2020 2441).
+[^22]: RS 172.021
+[^23]: Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
+[^24]: RS 916.351.0
+[^25]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 638).
+[^26]: Nouvelle expression selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441). Il a été tenu compte de cette mod. dans tout le texte.
+[^27]: Nouvelle teneur selon le ch. I 11 de l’O du 4 sept. 2013 (Réorganisation de la sécurité alimentaire et des affaires vétérinaires), en vigueur depuis le 1er janv. 2014 (RO 2013 3041).
+[^28]: Nouvelle teneur selon l’annexe 4 ch. 5 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^29]: www.fao.org/fao-who-codexalimentarius > Textes du Codex > Code d’usages > Principes généraux d’hygiène alimentaire, modifié en dernier lieu en 2003
