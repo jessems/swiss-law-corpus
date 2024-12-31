@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Codice di diritto processuale civile svizzero del 19 dicembre 2008 (Codice di procedura civile, CPC)"
 short: "CPC"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2010-262-20230901-it-xml-16.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2010-262-20250101-it-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Codice di diritto processuale civile svizzero
 
 (Codice di procedura civile, CPC)
 
-del 19 dicembre 2008 (Stato 1° settembre 2023)
+del 19 dicembre 2008 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -66,10 +66,10 @@ Il diritto cantonale designa il tribunale competente a decidere, in istanza cant
 - c. controversie vertenti sull’uso di una ditta commerciale;
 - d. controversie secondo la legge federale del 19 dicembre 1986[^4] contro la concorrenza sleale, in quanto il valore litigioso ecceda 30 000 franchi o in quanto la Confederazione eserciti il suo diritto d’azione;
 - e.[^5] controversie secondo la legge federale del 13 giugno 2008[^6] sulla responsabilità civile in materia nucleare;
-- f. azioni giudiziali contro la Confederazione;
-- g.[^7] controversie riguardo all’istituzione e all’esecuzione di una verifica speciale secondo gli articoli 697*c–*697*h*<sup>bis</sup> del Codice delle obbligazioni (CO)[^8];
-- h.[^9] controversie secondo la legge del 23 giugno 2006[^10] sugli investimenti collettivi, la legge del 19 giugno 2015[^11] sull’infrastruttura finanziaria e la legge del 15 giugno 2018[^12] sugli istituti finanziari;
-- i.[^13] controversie secondo la legge del 21 giugno 2013[^14] sulla protezione degli stemmi, la legge federale del 25 marzo 1954[^15] concernente la protezione dell’emblema e del nome della Croce Rossa e la legge federale del 15 dicembre 1961[^16] concernente la protezione dei nomi e degli emblemi dell’Organizzazione delle Nazioni Unite e d’altre organizzazioni intergovernative.
+- f.[^7] azioni giudiziali contro la Confederazione, in quanto il valore litigioso ecceda 30 000 franchi;
+- g.[^8] controversie riguardo all’istituzione e all’esecuzione di una verifica speciale secondo gli articoli 697*c–*697*h*<sup>bis</sup> del Codice delle obbligazioni (CO)[^9];
+- h.[^10] controversie secondo la legge del 23 giugno 2006[^11] sugli investimenti collettivi, la legge del 19 giugno 2015[^12] sull’infrastruttura finanziaria e la legge del 15 giugno 2018[^13] sugli istituti finanziari;
+- i.[^14] controversie secondo la legge del 21 giugno 2013[^15] sulla protezione degli stemmi, la legge federale del 25 marzo 1954[^16] concernente la protezione dell’emblema e del nome della Croce Rossa e la legge federale del 15 dicembre 1961[^17] concernente la protezione dei nomi e degli emblemi dell’Organizzazione delle Nazioni Unite e d’altre organizzazioni intergovernative.
 
 <sup>2</sup> Questo tribunale è parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.
 
@@ -82,29 +82,38 @@ Il diritto cantonale designa il tribunale competente a decidere, in istanza cant
 Vi è contenzioso commerciale se:
 
 - a. la controversia si riferisce all’attività commerciale di una parte almeno;
-- b. la decisione del tribunale è impugnabile con ricorso in materia civile al Tribunale federale; e
-- c. le parti risultano iscritte nel registro svizzero di commercio o in un analogo registro estero.
+- b.[^18] il valore litigioso eccede 30 000 franchi o si tratta di una controversia non patrimoniale;
+- c.[^19] le parti risultano iscritte come enti giuridici nel registro svizzero di commercio o in un analogo registro estero; e
+- d.[^20] non si tratta di una controversia derivante da un rapporto di lavoro, di una controversia secondo la legge del 6 ottobre 1989[^21] sul collocamento o la legge del 24 marzo 1995[^22] sulla parità dei sessi, né di una controversia in materia di locazione e affitto di abitazioni e locali commerciali o di affitto agricolo.
 
-<sup>3</sup> Se soltanto il convenuto è iscritto nel registro svizzero di commercio o in un analogo registro estero, ma le altre condizioni risultano adempiute, l’attore può scegliere tra il tribunale commerciale e il giudice ordinario.
+<sup>3</sup> Se soltanto il convenuto è iscritto come ente giuridico nel registro svizzero di commercio o in un analogo registro estero, ma le altre condizioni risultano adempiute, l’attore può scegliere tra il tribunale commerciale e il giudice ordinario.[^23]
 
 <sup>4</sup>
 
 I Cantoni possono altresì attribuire al tribunale commerciale il giudizio su:
 
 - a. le controversie di cui all’articolo 5 capoverso 1;
-- b. le controversie in materia di società commerciali e cooperative.
+- b. le controversie in materia di società commerciali e cooperative;
+- c.[^24]
+  le controversie che adempiono le seguenti condizioni:
+  - 1. la controversia si riferisce all’attività commerciale di una parte almeno,
+  - 2. il valore litigioso raggiunge almeno 100 000 franchi,
+  - 3. le parti acconsentono all’attribuzione del giudizio della controversia al tribunale commerciale, e
+  - 4. al momento del consenso almeno una parte ha domicilio, dimora abituale o sede all’estero.
 
 <sup>5</sup> Il tribunale commerciale è parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.
 
+<sup>6</sup> Qualora, in caso di litisconsorzio, non tutti i litisconsorti siano iscritti come enti giuridici nel registro svizzero di commercio o in un analogo registro estero, il tribunale commerciale è competente soltanto se lo è per tutte le azioni.[^25]
+
 ###### Art. 7 Tribunale per le controversie derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie
 
-I Cantoni possono designare un tribunale competente a decidere, in istanza cantonale unica, le controversie derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^17] sull’assicurazione malattie.
+I Cantoni possono designare un tribunale competente a decidere, in istanza cantonale unica, le controversie derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^26] sull’assicurazione malattie.
 
 ###### Art. 8 Azione diretta davanti all’autorità giudiziaria superiore
 
 <sup>1</sup> Nelle controversie patrimoniali in cui il valore litigioso raggiunga almeno 100 000 franchi l’attore, con l’accordo del convenuto, può deferire la causa direttamente all’autorità giudiziaria superiore.
 
-<sup>2</sup> L’autorità giudiziaria superiore giudica in istanza cantonale unica.
+<sup>2</sup> L’autorità giudiziaria superiore giudica in istanza cantonale unica. È parimenti competente per l’emanazione di provvedimenti cautelari prima della pendenza della causa.[^27]
 
 ### Capitolo 2: Competenza per territorio
 
@@ -124,10 +133,10 @@ Salvo che il presente Codice disponga altrimenti, le azioni si propongono:
 
 - a. contro una persona fisica, al giudice del suo domicilio;
 - b. contro una persona giuridica, enti o istituti di diritto pubblico oppure società in nome collettivo o in accomandita, al giudice della loro sede;
-- c. contro la Confederazione, alla Corte suprema del Cantone di Berna o al tribunale cantonale del Cantone di domicilio, sede o dimora abituale dell’attore;
+- c.[^28] contro la Confederazione, al giudice della città di Berna o al giudice del domicilio, della sede o della dimora abituale dell’attore;
 - d. contro un Cantone, a un tribunale del capoluogo cantonale.
 
-<sup>2</sup> Il domicilio si determina secondo il Codice civile[^18] (CC). L’articolo 24 CC non è tuttavia applicabile.
+<sup>2</sup> Il domicilio si determina secondo il Codice civile[^29] (CC). L’articolo 24 CC non è tuttavia applicabile.
 
 ###### Art. 11 Luogo di dimora
 
@@ -187,11 +196,11 @@ Per le seguenti azioni e istanze è competente il giudice del domicilio o della 
 - a. azioni per lesione della personalità;
 - b. istanze nell’ambito del diritto di risposta;
 - c. azioni di protezione del nome e di contestazione del cambiamento di nome;
-- d.[^19] azioni e istanze secondo la legge federale del 25 settembre 2020[^20] sulla protezione dei dati (LPD).
+- d.[^30] azioni e istanze secondo la legge federale del 25 settembre 2020[^31] sulla protezione dei dati (LPD).
 
 ###### Art. 21 Dichiarazione di morte e di scomparsa
 
-Per le istanze di dichiarazione di morte o di scomparsa (art. 34–38 CC[^21]) è imperativo il foro dell’ultimo domicilio conosciuto della persona scomparsa.
+Per le istanze di dichiarazione di morte o di scomparsa (art. 34–38 CC[^32]) è imperativo il foro dell’ultimo domicilio conosciuto della persona scomparsa.
 
 ###### Art. 22 Rettificazione dei registri dello stato civile
 
@@ -280,7 +289,7 @@ Per le azioni in materia di locazione e di affitto di beni immobili è competent
 
 <sup>1</sup> Per le azioni in materia di diritto del lavoro è competente il giudice del domicilio o della sede del convenuto o il giudice del luogo in cui il lavoratore svolge abitualmente il lavoro.
 
-<sup>2</sup> Per le azioni fondate sulla legge del 6 ottobre 1989[^22] sul collocamento, proposte da una persona in cerca di impiego o da un lavoratore, oltre al giudice di cui al capoverso 1 è competente anche il giudice del luogo del domicilio d’affari del collocatore o del prestatore con cui è stato concluso il contratto.
+<sup>2</sup> Per le azioni fondate sulla legge del 6 ottobre 1989[^33] sul collocamento, proposte da una persona in cerca di impiego o da un lavoratore, oltre al giudice di cui al capoverso 1 è competente anche il giudice del luogo del domicilio d’affari del collocatore o del prestatore con cui è stato concluso il contratto.
 
 ###### Art. 35 Rinuncia ai fori legali
 
@@ -309,9 +318,9 @@ Per le azioni di risarcimento del danno in caso di provvedimenti cautelari ingiu
 
 <sup>1</sup> Per le azioni in materia di incidenti di veicoli a motore e di cicli è competente il giudice del domicilio o della sede del convenuto o il giudice del luogo dell’incidente.
 
-<sup>2</sup> Se l’azione è diretta contro l’Ufficio nazionale di assicurazione (art. 74 della LF del 19 dic. 1958[^23] sulla circolazione stradale, LCStr) o contro il Fondo nazionale di garanzia (art. 76 LCStr), oltre al giudice di cui al capoverso 1 è competente anche il giudice del luogo di una delle loro succursali.
+<sup>2</sup> Se l’azione è diretta contro l’Ufficio nazionale di assicurazione (art. 74 della LF del 19 dic. 1958[^34] sulla circolazione stradale, LCStr) o contro il Fondo nazionale di garanzia (art. 76 LCStr), oltre al giudice di cui al capoverso 1 è competente anche il giudice del luogo di una delle loro succursali.
 
-###### Art. 38a[^24] Danni nucleari
+###### Art. 38a[^35] Danni nucleari
 
 <sup>1</sup> Per le azioni in materia di incidenti nucleari è imperativo il foro del Cantone in cui si è prodotto il sinistro.
 
@@ -325,17 +334,17 @@ Per le azioni di risarcimento del danno in caso di provvedimenti cautelari ingiu
 
 #### Sezione 8: Diritto commerciale
 
-###### Art. 40 Diritto societario e registro di commercio[^25]
+###### Art. 40 Diritto societario e registro di commercio[^36]
 
 <sup>1</sup> Per le azioni di responsabilità in materia di diritto societario è competente il giudice del domicilio o della sede del convenuto o il giudice della sede della società.
 
-<sup>2</sup> Per la reiscrizione nel registro di commercio di un ente giuridico cancellato è imperativamente competente il giudice dell’ultima sede iscritta dell’ente giuridico cancellato.[^26]
+<sup>2</sup> Per la reiscrizione nel registro di commercio di un ente giuridico cancellato è imperativamente competente il giudice dell’ultima sede iscritta dell’ente giuridico cancellato.[^37]
 
-###### Art. 41[^27]
+###### Art. 41[^38]
 
 ###### Art. 42 Fusioni, scissioni, trasformazioni e trasferimenti di patrimonio
 
-Per le azioni fondate sulla legge del 3 ottobre 2003[^28] sulla fusione è competente il giudice della sede di uno dei soggetti giuridici coinvolti.
+Per le azioni fondate sulla legge del 3 ottobre 2003[^39] sulla fusione è competente il giudice della sede di uno dei soggetti giuridici coinvolti.
 
 ###### Art. 43 Ammortamento di titoli di credito e di polizze assicurative; divieto di pagamento
 
@@ -349,7 +358,7 @@ Per le azioni fondate sulla legge del 3 ottobre 2003[^28] sulla fusione è compe
 
 ###### Art. 44 Prestiti in obbligazioni
 
-Per l’autorizzazione a convocare l’assemblea degli obbligazionisti la competenza per territorio è retta dall’articolo 1165 CO[^29].
+Per l’autorizzazione a convocare l’assemblea degli obbligazionisti la competenza per territorio è retta dall’articolo 1165 CO[^40].
 
 ###### Art. 45 Investimenti collettivi
 
@@ -359,7 +368,7 @@ Per le azioni degli investitori e del rappresentante della comunità degli inves
 
 ###### Art. 46
 
-Per le azioni fondate sulla legge federale dell’11 aprile 1889[^30] sulla esecuzione e sul fallimento (LEF) la competenza per territorio è determinata dal presente capitolo, in quanto la LEF non preveda un altro foro.
+Per le azioni fondate sulla legge federale dell’11 aprile 1889[^41] sulla esecuzione e sul fallimento (LEF) la competenza per territorio è determinata dal presente capitolo, in quanto la LEF non preveda un altro foro.
 
 ### Capitolo 3: Ricusazione
 
@@ -382,7 +391,7 @@ Non è in sé motivo di ricusazione segnatamente la partecipazione:
 
 - a. alla decisione circa il gratuito patrocinio;
 - b. alla procedura di conciliazione;
-- c. al rigetto dell’opposizione secondo gli articoli 80–84 LEF[^31];
+- c. al rigetto dell’opposizione secondo gli articoli 80–84 LEF[^42];
 - d. all’emanazione di provvedimenti cautelari;
 - e. alla procedura a tutela dell’unione coniugale.
 
@@ -408,7 +417,7 @@ Chi opera in seno a un’autorità giudiziaria e si trova in un caso di possibil
 
 <sup>2</sup> Le prove già esperite ma non più ripetibili possono essere nondimeno prese in considerazione.
 
-<sup>3</sup> Se il motivo di ricusazione è scoperto soltanto dopo la chiusura del procedimento, si applicano le disposizioni sulla revisione.
+<sup>3</sup> Se il motivo di ricusazione è scoperto soltanto dopo la chiusura del procedimento e non è più disponibile alcun altro mezzo d’impugnazione, si applicano le disposizioni sulla revisione.[^43]
 
 ## Titolo terzo: Principi di procedura e presupposti processuali
 
@@ -416,13 +425,17 @@ Chi opera in seno a un’autorità giudiziaria e si trova in un caso di possibil
 
 ###### Art. 52 Comportamento secondo buona fede
 
-Tutte le persone che partecipano al procedimento devono comportarsi secondo buona fede.
+<sup>1</sup> Tutte le persone che partecipano al procedimento devono comportarsi secondo buona fede.
+
+<sup>2</sup> Le indicazioni errate riguardo ai mezzi di impugnazione possono essere fatte valere nei confronti di qualsiasi giudice in quanto comportino un vantaggio per la parte che se ne prevale.[^44]
 
 ###### Art. 53 Diritto di essere sentiti
 
 <sup>1</sup> Le parti hanno il diritto di essere sentite.
 
 <sup>2</sup> Le parti hanno segnatamente il diritto di consultare gli atti e di farsene rilasciare copia, sempre che preponderanti interessi pubblici o privati non vi si oppongano.
+
+<sup>3</sup> Hanno il diritto di esprimersi su tutti gli atti di causa della controparte. A tal fine il giudice impartisce loro un termine di almeno dieci giorni. Decorso infruttuosamente tale termine, si considera che vi abbiano rinunciato.[^45]
 
 ###### Art. 54 Pubblicità del procedimento
 
@@ -493,11 +506,11 @@ Se le parti hanno pattuito di sottoporre ad arbitrato una controversia compromet
 
 ###### Art. 63 Pendenza della causa in caso di incompetenza e di errato tipo di procedura
 
-<sup>1</sup> Se l’atto ritirato o respinto per incompetenza del giudice o dell’autorità di conciliazione aditi è riproposto entro un mese davanti al giudice o all’autorità competenti, la causa si considera pendente dal giorno in cui l’atto fu proposto la prima volta.
+<sup>1</sup> Se l’atto ritirato o respinto per incompetenza del giudice o dell’autorità di conciliazione aditi è riproposto entro un mese davanti al giudice o all’autorità competenti, o inoltrato conformemente all’articolo 143 capoverso 1<sup>bis</sup>, la causa si considera pendente dal giorno in cui l’atto fu proposto la prima volta.[^46]
 
 <sup>2</sup> Lo stesso vale se l’azione fu promossa in errato tipo di procedura.
 
-<sup>3</sup> Sono fatti salvi gli speciali termini legali d’azione previsti dalla LEF[^32].
+<sup>3</sup> Sono fatti salvi gli speciali termini legali d’azione previsti dalla LEF[^47].
 
 ###### Art. 64 Effetti della pendenza della causa
 
@@ -545,9 +558,9 @@ Se capace di discernimento, chi non ha l’esercizio dei diritti civili può:
 
 Sono autorizzati a esercitare la rappresentanza professionale in giudizio:
 
-- a. in tutti i procedimenti, gli avvocati legittimati ad esercitare la rappresentanza dinanzi a un tribunale svizzero giusta la legge del 23 giugno 2000[^33] sugli avvocati;
+- a. in tutti i procedimenti, gli avvocati legittimati ad esercitare la rappresentanza dinanzi a un tribunale svizzero giusta la legge del 23 giugno 2000[^48] sugli avvocati;
 - b. dinanzi all’autorità di conciliazione, nelle controversie patrimoniali in procedura semplificata, nonché nelle pratiche evase in procedura sommaria, i commissari e agenti giuridici patentati, se il diritto cantonale lo prevede;
-- c. nelle pratiche evase in procedura sommaria secondo l’articolo 251 del presente Codice, i rappresentanti professionali a tenore dell’articolo 27 LEF[^34];
+- c. nelle pratiche evase in procedura sommaria secondo l’articolo 251 del presente Codice, i rappresentanti professionali a tenore dell’articolo 27 LEF[^49];
 - d. dinanzi al giudice della locazione e al giudice del lavoro, i rappresentanti professionalmente qualificati, se il diritto cantonale lo prevede.
 
 <sup>3</sup> Il rappresentante deve legittimarsi mediante procura.
@@ -558,7 +571,7 @@ Sono autorizzati a esercitare la rappresentanza professionale in giudizio:
 
 <sup>1</sup> Se una parte non è manifestamente in grado di condurre la propria causa, il giudice può ingiungerle di far capo a un rappresentante. Se la parte non ottempera a tale ingiunzione entro il termine impartito, il giudice le designa un rappresentante d’ufficio.
 
-<sup>2</sup> Il giudice avvisa l’autorità di protezione degli adulti e quella di protezione dei minori se reputa che si debbano adottare misure protettive.[^35]
+<sup>2</sup> Il giudice avvisa l’autorità di protezione degli adulti e quella di protezione dei minori se reputa che si debbano adottare misure protettive.[^50]
 
 ### Capitolo 3: Litisconsorzio
 
@@ -568,13 +581,17 @@ Sono autorizzati a esercitare la rappresentanza professionale in giudizio:
 
 <sup>2</sup> Gli atti processuali tempestivi di un litisconsorte vincolano anche i litisconsorti rimasti silenti; sono eccettuate le impugnazioni.
 
-###### Art. 71 Litisconsorzio facoltativo
+###### Art. 71[^51] Litisconsorzio facoltativo
 
-<sup>1</sup> Più persone possono agire o essere convenute congiuntamente se si tratta di statuire su diritti o obblighi che si fondano su fatti o titoli giuridici simili.
+<sup>1</sup>
 
-<sup>2</sup> Il litisconsorzio facoltativo è escluso se alle singole azioni non è applicabile lo stesso tipo di procedura.
+Più persone possono agire o essere convenute congiuntamente se:
 
-<sup>3</sup> Ciascun litisconsorte può condurre la propria causa indipendentemente dagli altri.
+- a. si tratta di statuire su diritti o obblighi che si fondano su fatti o titoli giuridici simili;
+- b. alle singole azioni è applicabile lo stesso tipo di procedura; e
+- c. il giudice adito è competente per materia per ciascuna pretesa.
+
+<sup>2</sup> Ciascun litisconsorte può condurre la propria causa indipendentemente dagli altri.
 
 ###### Art. 72 Rappresentante comune
 
@@ -644,15 +661,21 @@ Si applica per analogia l’articolo 77.
 
 ###### Art. 81 Principi
 
-<sup>1</sup> La parte che denuncia la lite può far valere davanti al giudice adito con l’azione principale le pretese che in caso di soccombenza ritiene di avere contro il terzo chiamato in causa.
+<sup>1</sup>
+
+La parte che denuncia la lite può chiedere al giudice adito con l’azione principale di statuire sulle pretese che, in caso di soccombenza, ritiene di avere contro il terzo chiamato in causa, o teme che questi faccia valere nei suoi confronti, se:
+
+- a. le pretese sono materialmente connesse con l’azione principale;
+- b. il giudice adito è competente per materia per tali pretese; e
+- c. l’azione principale e le pretese vanno giudicate in procedura ordinaria.[^52]
 
 <sup>2</sup> Il terzo non può a sua volta chiamare altri in causa.
 
-<sup>3</sup> L’azione di chiamata in causa è improponibile in procedura semplificata o sommaria.
+<sup>3</sup> ...[^53]
 
 ###### Art. 82 Procedura
 
-<sup>1</sup> La parte che intende proporre azione di chiamata in causa deve farne istanza nell’ambito della risposta alla petizione o nell’ambito della replica nel processo principale. Le conclusioni ch’essa si propone di opporre al terzo denunciato devono essere indicate e succintamente motivate.
+<sup>1</sup> La parte che intende proporre azione di chiamata in causa deve farne istanza nell’ambito della risposta alla petizione o nell’ambito della replica nel processo principale. Le conclusioni ch’essa si propone di opporre al terzo denunciato devono essere indicate e succintamente motivate. Non devono essere quantificate se riguardano la prestazione ch’essa sarebbe condannata a fornire nel processo principale.[^54]
 
 <sup>2</sup> Il giudice dà alla controparte e al terzo denunciato l’opportunità di presentare le proprie osservazioni.
 
@@ -684,7 +707,7 @@ Si applica per analogia l’articolo 77.
 
 <sup>1</sup> Se non è possibile o non si può ragionevolmente esigere che l’entità della pretesa sia precisata già all’inizio del processo, l’attore può promuovere un’azione creditoria senza quantificare il valore litigioso. Deve tuttavia indicare un valore minimo quale valore litigioso provvisorio.
 
-<sup>2</sup> L’attore deve precisare l’entità della pretesa appena sia in grado di farlo dopo l’assunzione delle prove o dopo che il convenuto ha fornito informazioni in merito. Il giudice adito rimane competente anche se il valore litigioso eccede la sua competenza per materia.
+<sup>2</sup> Dopo l’assunzione delle prove o dopo che le parti o terzi hanno fornito informazioni in merito, il giudice impartisce alle parti un termine per precisare l’entità della pretesa.[^55] Il giudice adito rimane competente anche se il valore litigioso eccede la sua competenza per materia.
 
 ###### Art. 86 Azione parziale
 
@@ -714,10 +737,14 @@ Con tale azione collettiva si può chiedere al giudice di:
 
 ###### Art. 90 Cumulo di azioni
 
+<sup>1</sup>
+
 L’attore può riunire in un’unica azione più pretese contro una medesima parte se:
 
 - a. per ciascuna di esse è competente per materia il giudice adito; e
 - b. risulta applicabile la stessa procedura.
+
+<sup>2</sup> Il cumulo di azioni è pure ammesso quando la competenza per materia o il tipo di procedura differiscono soltanto a causa del valore litigioso. Se risultano applicabili procedure diverse, le pretese sono giudicate in procedura ordinaria.[^56]
 
 ## Titolo settimo: Valore litigioso
 
@@ -744,6 +771,12 @@ L’attore può riunire in un’unica azione più pretese contro una medesima pa
 <sup>1</sup> Se all’azione è contrapposta una domanda riconvenzionale, il valore litigioso è determinato dalla più elevata delle due pretese.
 
 <sup>2</sup> Per la determinazione delle spese giudiziarie, i valori litigiosi vengono sommati, eccetto che azione e domanda riconvenzionale si escludano vicendevolmente.
+
+<sup>3</sup> Se l’azione principale è un’azione parziale, le spese giudiziarie sono determinate esclusivamente in base al valore litigioso dell’azione principale.[^57]
+
+###### Art. 94a[^58] Azione collettiva
+
+In caso di azione collettiva, se le parti non si accordano in merito al valore litigioso oppure le loro indicazioni in proposito sono manifestamente errate, il giudice determina il valore litigioso secondo il proprio apprezzamento, in funzione degli interessi dei singoli membri del gruppo di persone in questione e dell’importanza della causa.
 
 ## Titolo ottavo: Spese giudiziarie e gratuito patrocinio
 
@@ -776,17 +809,28 @@ Sono spese ripetibili:
 - b. le spese per la rappresentanza professionale in giudizio;
 - c. in casi motivati, un’adeguata indennità d’inconvenienza qualora una parte non sia rappresentata professionalmente in giudizio.
 
-###### Art. 96 Tariffe
+###### Art. 96[^59] Tariffe e distrazione delle spese ripetibili
 
-I Cantoni stabiliscono le tariffe per le spese giudiziarie.
+<sup>1</sup> I Cantoni stabiliscono le tariffe per le spese giudiziarie. È fatta salva la normativa in materia di tasse ai sensi dell’articolo 16 capoverso 1 LEF[^60].
+
+<sup>2</sup> I Cantoni possono prevedere che l’avvocato ha un diritto esclusivo agli onorari e spese assegnati a titolo di spese ripetibili.
 
 ###### Art. 97 Informazione circa le spese giudiziarie
 
 Il giudice informa la parte non patrocinata da un avvocato sull’importo presumibile delle spese giudiziarie, nonché sul gratuito patrocinio.
 
-###### Art. 98 Anticipazione delle spese
+###### Art. 98[^61] Anticipazione delle spese
 
-Il giudice può esigere che l’attore anticipi un importo a copertura parziale o totale delle spese processuali presumibili.
+<sup>1</sup> Il giudice e l’autorità di conciliazione possono esigere che l’attore anticipi un importo a copertura della metà al massimo delle spese processuali presumibili.
+
+<sup>2</sup>
+
+Possono esigere l’anticipazione di un importo a copertura della totalità delle spese processuali presumibili:
+
+- a. nei procedimenti di cui all’articolo 6 capoverso 4 lettera c e all’articolo 8;
+- b. nella procedura di conciliazione;
+- c. nella procedura sommaria, eccettuati i provvedimenti cautelari di cui all’articolo 248 lettera d e le cause del diritto di famiglia di cui agli articoli 271, 276, 302 e 305;
+- d. nella procedura di ricorso.
 
 ###### Art. 99 Cauzione per le spese ripetibili
 
@@ -808,7 +852,7 @@ Non vi è obbligo di prestare cauzione:
 - a. nella procedura semplificata, tranne nelle controversie patrimoniali secondo l’articolo 243 capoverso 1;
 - b. nella procedura di divorzio;
 - c. nella procedura sommaria, eccettuata la tutela giurisdizionale nei casi manifesti (art. 257);
-- d.[^36] nella procedura relativa a una controversia secondo la LPD[^37].
+- d.[^62] nella procedura relativa a una controversia secondo la LPD[^63].
 
 ###### Art. 100 Genere e entità della cauzione
 
@@ -860,7 +904,7 @@ Le decisioni in materia di anticipazione delle spese e di prestazione della cauz
 
 <sup>2</sup> In caso di soccombenza parziale reciproca, le spese giudiziarie sono ripartite secondo l’esito della procedura.
 
-<sup>3</sup> Se al processo partecipano più persone come parti principali o parti accessorie, il giudice ne determina la rispettiva quota di spese giudiziarie. Può anche decidere che tutte rispondano solidalmente.
+<sup>3</sup> Se al processo partecipano più persone come parti principali o parti accessorie, il giudice ne determina la rispettiva quota di spese giudiziarie in ragione della loro partecipazione. In caso di litisconsorzio necessario, può anche decidere che tutte rispondano solidalmente.[^64]
 
 ###### Art. 107 Ripartizione secondo equità
 
@@ -875,7 +919,7 @@ Il giudice può prescindere dai principi di ripartizione e ripartire le spese gi
 - e. la causa è stralciata dal ruolo in quanto priva di oggetto e la legge non prevede altrimenti;
 - f. altre circostanze speciali fanno apparire iniqua una ripartizione secondo l’esito della procedura.
 
-<sup>1bis</sup> In caso di reiezione di un’azione in materia di diritto societario volta a ottenere una prestazione a favore della società, il giudice può ripartire le spese giudiziarie secondo equità tra la società e l’attore.[^38]
+<sup>1bis</sup> In caso di reiezione di un’azione in materia di diritto societario volta a ottenere una prestazione a favore della società, il giudice può ripartire le spese giudiziarie secondo equità tra la società e l’attore.[^65]
 
 <sup>2</sup> Per motivi d’equità, le spese processuali non causate né da una parte né da terzi possono essere poste a carico del Cantone.
 
@@ -900,9 +944,9 @@ La decisione in materia di spese è impugnabile a titolo indipendente soltanto m
 
 ###### Art. 111 Liquidazione delle spese giudiziarie
 
-<sup>1</sup> Le spese processuali sono compensate con gli anticipi prestati dalle parti. L’eventuale scoperto è a carico di chi è condannato a pagare le spese.
+<sup>1</sup> Le spese processuali sono compensate con gli anticipi prestati dalle parti nei casi in cui la parte che ha prestato un anticipo è condannata a pagare le spese. Negli altri casi, l’anticipo è rimborsato. L’importo che non fosse coperto dagli anticipi è a carico della parte condannata a pagare le spese.[^66]
 
-<sup>2</sup> La parte condannata a pagare le spese deve rimborsare all’altra gli anticipi prestati e pagarle le ripetibili assegnate dal giudice.
+<sup>2</sup> La parte condannata a pagare le spese deve pagare all’altra le ripetibili assegnate dal giudice.[^67]
 
 <sup>3</sup> Sono fatte salve le disposizioni sul gratuito patrocinio.
 
@@ -924,31 +968,31 @@ La decisione in materia di spese è impugnabile a titolo indipendente soltanto m
 
 Nella procedura di conciliazione non sono addossate spese processuali per le controversie:
 
-- a. secondo la legge federale del 24 marzo 1995[^39] sulla parità dei sessi;
-- b. secondo la legge del 13 dicembre 2002[^40] sui disabili;
+- a. secondo la legge federale del 24 marzo 1995[^68] sulla parità dei sessi;
+- b. secondo la legge del 13 dicembre 2002[^69] sui disabili;
 - c. in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo;
-- d. derivanti da un rapporto di lavoro come pure secondo la legge del 6 ottobre 1989[^41] sul collocamento, fino a un valore litigioso di 30 000 franchi;
-- e. secondo la legge del 17 dicembre 1993[^42] sulla partecipazione;
-- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^43] sull’assicurazione malattie;
-- g.[^44] secondo la LPD[^45].
+- d. derivanti da un rapporto di lavoro come pure secondo la legge del 6 ottobre 1989[^70] sul collocamento, fino a un valore litigioso di 30 000 franchi;
+- e. secondo la legge del 17 dicembre 1993[^71] sulla partecipazione;
+- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^72] sull’assicurazione malattie;
+- g.[^73] secondo la LPD[^74].
 
 ###### Art. 114 Procedura decisionale
 
 Nella procedura decisionale non sono addossate spese processuali per le controversie:
 
-- a. secondo la legge federale del 24 marzo 1995[^46] sulla parità dei sessi;
-- b. secondo la legge del 13 dicembre 2002[^47] sui disabili;
-- c. derivanti da un rapporto di lavoro come pure secondo la legge del 6 ottobre 1989[^48] sul collocamento, fino a un valore litigioso di 30 000 franchi;
-- d. secondo la legge del 17 dicembre 1993[^49] sulla partecipazione;
-- e. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^50] sull’assicurazione malattie;
-- f.[^51] per violenze, minacce o insidie secondo l’articolo 28*b* CC[^52] o riguardanti la sorveglianza elettronica secondo l’articolo 28*c* CC;
-- g.[^53] secondo la LPD[^54].
+- a. secondo la legge federale del 24 marzo 1995[^75] sulla parità dei sessi;
+- b. secondo la legge del 13 dicembre 2002[^76] sui disabili;
+- c. derivanti da un rapporto di lavoro come pure secondo la legge del 6 ottobre 1989[^77] sul collocamento, fino a un valore litigioso di 30 000 franchi;
+- d. secondo la legge del 17 dicembre 1993[^78] sulla partecipazione;
+- e. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^79] sull’assicurazione malattie;
+- f.[^80] per violenze, minacce o insidie secondo l’articolo 28*b* CC[^81] o riguardanti la sorveglianza elettronica secondo l’articolo 28*c* CC;
+- g.[^82] secondo la LPD[^83].
 
 ###### Art. 115 Condanna alle spese
 
 <sup>1</sup> In caso di malafede o temerarietà processuali, le spese processuali possono essere addossate a una parte anche nelle procedure gratuite.
 
-<sup>2</sup> Per le controversie di cui all’articolo 114 lettera f le spese processuali possono essere addossate alla parte soccombente se contro di essa è stato ordinato un divieto secondo l’articolo 28*b* CC[^55] o una sorveglianza elettronica secondo l’articolo 28*c* CC.[^56]
+<sup>2</sup> Per le controversie di cui all’articolo 114 lettera f le spese processuali possono essere addossate alla parte soccombente se contro di essa è stato ordinato un divieto secondo l’articolo 28*b* CC[^84] o una sorveglianza elettronica secondo l’articolo 28*c* CC.[^85]
 
 ###### Art. 116 Esenzione dalle spese secondo il diritto cantonale
 
@@ -975,7 +1019,7 @@ Il gratuito patrocinio comprende:
 - b. l’esenzione dalle spese processuali;
 - c. la designazione di un patrocinatore d’ufficio, se necessario per tutelare i diritti dell’interessato, segnatamente se la controparte è patrocinata da un avvocato; il patrocinatore può essere designato già per la preparazione del processo.
 
-<sup>2</sup> Il gratuito patrocinio può essere concesso integralmente o in parte.
+<sup>2</sup> Il gratuito patrocinio può essere concesso integralmente o in parte. Può essere concesso anche per l’assunzione di prove a titolo cautelare.[^86]
 
 <sup>3</sup> Il gratuito patrocinio non esenta dal pagamento delle ripetibili alla controparte.
 
@@ -1069,17 +1113,24 @@ Per semplificare il processo il giudice può segnatamente:
 
 ###### Art. 129
 
-Il procedimento si svolge nella lingua ufficiale del Cantone. In presenza di più lingue ufficiali i Cantoni emanano le necessarie disposizioni.
+<sup>1</sup> Il procedimento si svolge nella lingua ufficiale del Cantone. In presenza di più lingue ufficiali i Cantoni emanano le necessarie disposizioni.
+
+<sup>2</sup>
+
+Il diritto cantonale può prevedere che, su richiesta di tutte le parti, siano utilizzate le seguenti lingue:
+
+- a. un’altra lingua nazionale, fermo restando che nessuna parte può rinunciare a priori alla lingua del procedimento ai sensi del capoverso 1;
+- b. l’inglese davanti al tribunale commerciale, o davanti al giudice ordinario, nel contenzioso commerciale internazionale ai sensi dell’articolo 6 capoverso 4 lettera c.[^87]
 
 #### Sezione 2: Atti scritti delle parti
 
-###### Art. 130[^57] Forma
+###### Art. 130[^88] Forma
 
 <sup>1</sup> Gli atti di causa devono essere trasmessi al giudice in forma cartacea o elettronica. Devono essere firmati.
 
 <sup>2</sup>
 
-In caso di trasmissione per via elettronica, l’atto scritto deve essere munito di una firma elettronica qualificata secondo la legge del 18 marzo 2016<sup>[^58]</sup> sulla firma elettronica. Il Consiglio federale disciplina:
+In caso di trasmissione per via elettronica, l’atto scritto deve essere munito di una firma elettronica qualificata secondo la legge del 18 marzo 2016<sup>[^89]</sup> sulla firma elettronica. Il Consiglio federale disciplina:
 
 - a. il formato dell’atto scritto e dei relativi allegati;
 - b. le modalità di trasmissione;
@@ -1106,7 +1157,7 @@ La citazione contiene:
 - a. il nome e l’indirizzo della persona citata;
 - b. l’oggetto della causa e le parti;
 - c. la qualità nella quale la persona è citata;
-- d. il luogo, la data e l’ora della prevista comparizione;
+- d.[^90] il luogo, la data e l’ora in cui la persona citata deve comparire, o essere dispo-nibile in caso d’impiego di strumenti elettronici di trasmissione audiovisiva;
 - e. l’atto processuale per il quale la persona è citata;
 - f. le conseguenze in caso di mancata comparizione;
 - g. la data della citazione medesima e la firma dell’autorità citante.
@@ -1151,9 +1202,9 @@ La notificazione è pure considerata avvenuta:
 
 <sup>4</sup> Se non si tratta di citazioni, ordinanze o decisioni, la notificazione può avvenire anche per invio postale ordinario.
 
-###### Art. 139[^59] Notificazione per via elettronica
+###### Art. 139[^91] Notificazione per via elettronica
 
-<sup>1</sup> Con il consenso del diretto interessato, le citazioni, le ordinanze e le decisioni possono essere notificate per via elettronica. Devono essere munite di una firma elettronica secondo la legge del 18 marzo 2016<sup>[^60]</sup> sulla firma elettronica.
+<sup>1</sup> Con il consenso del diretto interessato, le citazioni, le ordinanze e le decisioni possono essere notificate per via elettronica. Devono essere munite di una firma elettronica secondo la legge del 18 marzo 2016<sup>[^92]</sup> sulla firma elettronica.
 
 <sup>2</sup>
 
@@ -1180,6 +1231,30 @@ La notificazione è fatta mediante pubblicazione nel Foglio ufficiale cantonale 
 
 <sup>2</sup> La notificazione è considerata avvenuta il giorno della pubblicazione.
 
+#### Sezione 5:[^93] Impiego di strumenti elettronici di trasmissione audiovisiva
+
+###### Art. 141a Principi
+
+<sup>1</sup> Il giudice può, su richiesta o d’ufficio, compiere atti processuali orali mediante strumenti elettronici di trasmissione audiovisiva, segnatamente mediante videoconferenza, o permettere alle persone che partecipano al procedimento di farlo mediante tali strumenti, sempre che la legge non disponga altrimenti e che tutte le parti vi acconsentano.
+
+<sup>2</sup> In quanto il presente Codice esiga la comparizione personale delle parti, l’impiego degli strumenti elettronici è ammesso soltanto se queste vi acconsentono e preponderanti interessi pubblici o privati non vi si oppongono.
+
+<sup>3</sup> In quanto il presente Codice preveda che un’udienza è pubblica, il giudice deve consentire a chi ne fa richiesta di seguirla in loco. Può anche consentire di seguirla mediante strumenti elettronici senza previa richiesta.
+
+###### Art. 141b Condizioni
+
+<sup>1</sup>
+
+L’impiego degli strumenti elettronici di trasmissione audiovisiva è ammesso soltanto se:
+
+- a. il suono e l’immagine pervengono simultaneamente a tutti i partecipanti all’atto processuale;
+- b. gli esami testimoniali, l’interrogatorio e le deposizioni delle parti e l’audizione di altre persone sono registrati, fermo restando che negli altri casi l’udienza può eccezionalmente essere registrata su richiesta o d’ufficio in quanto non serva esclusivamente a esporre liberamente l’oggetto litigioso o a tentare un’intesa tra le parti; e
+- c. sono garantite la protezione e la sicurezza dei dati.
+
+<sup>2</sup> Con il consenso dei diretti interessati, si può eccezionalmente rinunciare alla trasmissione dell’immagine se un’urgenza particolare o altre circostanze speciali del caso specifico lo esigono.
+
+<sup>3</sup> Il Consiglio federale disciplina le condizioni tecniche e i requisiti in materia di protezione e sicurezza dei dati.
+
 ### Capitolo 3: Termini, inosservanza e restituzione
 
 #### Sezione 1: Termini
@@ -1187,6 +1262,8 @@ La notificazione è fatta mediante pubblicazione nel Foglio ufficiale cantonale 
 ###### Art. 142 Decorrenza e computo
 
 <sup>1</sup> I termini la cui decorrenza dipende da una comunicazione o dal verificarsi di un evento decorrono a partire dal giorno successivo.
+
+<sup>1bis</sup> Se una notificazione avviene per invio postale ordinario ai sensi dell’articolo 138 capoverso 4 un sabato, una domenica o un giorno che nel luogo del tribunale è riconosciuto festivo dal diritto federale o cantonale, la comunicazione secondo il capoverso 1 è considerata avvenuta il primo giorno feriale seguente.[^94]
 
 <sup>2</sup> Il termine fissato in mesi scade, nell’ultimo mese, il giorno corrispondente per numero a quello della decorrenza. Mancando tale giorno nell’ultimo mese, il termine scade l’ultimo giorno di detto mese.
 
@@ -1196,7 +1273,9 @@ La notificazione è fatta mediante pubblicazione nel Foglio ufficiale cantonale 
 
 <sup>1</sup> Gli atti scritti devono essere consegnati al tribunale oppure, all’indirizzo di questo, alla posta svizzera o a una rappresentanza diplomatica o consolare svizzera il più tardi l’ultimo giorno del termine.
 
-<sup>2</sup> In caso di trasmissione per via elettronica, per l’osservanza di un termine fa stato il momento in cui è rilasciata la ricevuta attestante che la parte ha eseguito tutte le operazioni necessarie per la trasmissione.[^61]
+<sup>1bis</sup> Gli atti scritti consegnati entro il termine ma indirizzati per errore a un tribunale svizzero incompetente sono considerati consegnati tempestivamente. Se è competente un altro tribunale svizzero, il tribunale incompetente gli inoltra d’ufficio gli atti scritti.[^95]
+
+<sup>2</sup> In caso di trasmissione per via elettronica, per l’osservanza di un termine fa stato il momento in cui è rilasciata la ricevuta attestante che la parte ha eseguito tutte le operazioni necessarie per la trasmissione.[^96]
 
 <sup>3</sup> Il termine per un pagamento al tribunale è osservato se l’importo dovuto è versato alla posta svizzera, oppure addebitato a un conto postale o bancario in Svizzera, in favore del tribunale, il più tardi l’ultimo giorno del termine.
 
@@ -1225,7 +1304,7 @@ Questa sospensione dei termini non vale per:
 
 <sup>3</sup> Le parti sono rese attente alle eccezioni di cui al capoverso 2.
 
-<sup>4</sup> Sono fatte salve le disposizioni della LEF[^62] sulle ferie e sospensioni.
+<sup>4</sup> Le disposizioni del presente Codice sulla sospensione dei termini si applicano alle azioni fondate sulla LEF[^97] che devono essere proposte al giudice. Non si applicano al ricorso all’autorità di vigilanza.[^98]
 
 ###### Art. 146 Effetti della sospensione dei termini
 
@@ -1251,9 +1330,9 @@ Questa sospensione dei termini non vale per:
 
 <sup>3</sup> Se vi è è già stata pronuncia del giudice, la restituzione del termine non può più essere domandata trascorsi sei mesi dal passaggio in giudicato.
 
-###### Art. 149 Procedura di restituzione
+###### Art. 149[^99] Procedura di restituzione
 
-Il giudice dà alla controparte l’opportunità di presentare le proprie osservazioni e decide definitivamente.
+Il giudice dà alla controparte l’opportunità di presentare le proprie osservazioni e decide definitivamente, eccetto che il rifiuto della restituzione comporti la perdita definitiva del diritto in questione.
 
 ## Titolo decimo: Prova
 
@@ -1327,7 +1406,7 @@ Se una persona giuridica è parte, nella procedura probatoria i suoi organi sono
 Le parti e i terzi sono tenuti a cooperare all’assunzione delle prove. Devono in particolare:
 
 - a. in qualità di parte o testimone, dire la verità;
-- b.[^63] produrre documenti; sono eccettuati i documenti inerenti ai contatti tra una parte o un terzo e un avvocato autorizzato a esercitare la rappresentanza professionale in giudizio o un consulente in brevetti ai sensi dell’articolo 2 della legge del 20 marzo 2009[^64] sui consulenti in brevetti;
+- b.[^100] produrre documenti; sono eccettuati i documenti inerenti ai contatti tra una parte o un terzo e un avvocato autorizzato a esercitare la rappresentanza professionale in giudizio o un consulente in brevetti ai sensi dell’articolo 2 della legge del 20 marzo 2009[^101] sui consulenti in brevetti;
 - c. tollerare l’ispezione oculare della loro persona o dei loro beni da parte di un consulente tecnico.
 
 <sup>2</sup> Il giudice decide secondo il proprio apprezzamento in merito all’obbligo di cooperazione dei minori. Prende in considerazione il bene del minore.
@@ -1353,7 +1432,7 @@ Dal legittimo rifiuto di cooperare di una parte o di un terzo il giudice non pu�
 Una parte può rifiutarsi di cooperare qualora:
 
 - a. esponesse al rischio di essere sottoposta a un procedimento penale o di dover rispondere civilmente una persona a lei vicina ai sensi dell’articolo 165;
-- b. si rendesse colpevole di violazione di un segreto secondo l’articolo 321 del Codice penale[^65] (CP); sono eccettuati i revisori; l’articolo 166 capoverso 1 lettera b, terza frase, si applica per analogia.
+- b. si rendesse colpevole di violazione di un segreto secondo l’articolo 321 del Codice penale[^102] (CP); sono eccettuati i revisori; l’articolo 166 capoverso 1 lettera b, terza frase, si applica per analogia.
 
 <sup>2</sup> I depositari di altri segreti legalmente protetti possono rifiutarsi di cooperare qualora rendano verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento della verità.
 
@@ -1373,7 +1452,7 @@ Possono rifiutarsi di prestare qualsivoglia cooperazione:
 - b. chi ha figli in comune con una parte;
 - c. chi è in rapporto di parentela o affinità in linea retta, o in linea collaterale fino al terzo grado incluso, con una parte;
 - d. i genitori affilianti, gli affiliati e i fratelli o sorelle affiliati di una parte;
-- e.[^66] il tutore o curatore di una parte.
+- e.[^103] il tutore o curatore di una parte.
 
 <sup>2</sup> L’unione domestica registrata è equiparata al matrimonio.
 
@@ -1386,9 +1465,9 @@ Possono rifiutarsi di prestare qualsivoglia cooperazione:
 Un terzo può rifiutarsi di cooperare:
 
 - a. all’accertamento di fatti che potessero esporre lui stesso oppure una persona a lui vicina ai sensi dell’articolo 165 al rischio di essere sottoposto a un procedimento penale o di dover rispondere civilmente;
-- b. nella misura in cui si rendesse colpevole della violazione di un segreto secondo l’articolo 321 CP[^67]; sono eccettuati i revisori; tranne gli avvocati e gli ecclesiastici, è tuttavia tenuto a cooperare il terzo che sottostà a un obbligo di denuncia o è stato liberato dal segreto, salvo che renda verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento della verità;
-- c.[^68] all’accertamento di fatti confidatigli nella sua qualità ufficiale o di cui è venuto a conoscenza nell’esercizio della sua funzione, se è un funzionario ai sensi dell’articolo 110 capoverso 3 CP o membro di un’autorità, oppure di cui è venuto a conoscenza nell’esercizio della sua attività ausiliaria per un funzionario o un’autorità; egli è però tenuto a deporre se sottostà a un obbligo di denuncia o è stato autorizzato a deporre dall’autorità a lui preposta;
-- d.[^69] quando fosse chiamato a deporre in merito a fatti di cui è venuto a conoscenza nell’ambito della sua attività di difensore civico, di consulente matrimoniale o familiare, oppure di mediatore;
+- b. nella misura in cui si rendesse colpevole della violazione di un segreto secondo l’articolo 321 CP[^104]; sono eccettuati i revisori; tranne gli avvocati e gli ecclesiastici, è tuttavia tenuto a cooperare il terzo che sottostà a un obbligo di denuncia o è stato liberato dal segreto, salvo che renda verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento della verità;
+- c.[^105] all’accertamento di fatti confidatigli nella sua qualità ufficiale o di cui è venuto a conoscenza nell’esercizio della sua funzione, se è un funzionario ai sensi dell’articolo 110 capoverso 3 CP o membro di un’autorità, oppure di cui è venuto a conoscenza nell’esercizio della sua attività ausiliaria per un funzionario o un’autorità; egli è però tenuto a deporre se sottostà a un obbligo di denuncia o è stato autorizzato a deporre dall’autorità a lui preposta;
+- d.[^106] quando fosse chiamato a deporre in merito a fatti di cui è venuto a conoscenza nell’ambito della sua attività di difensore civico, di consulente matrimoniale o familiare, oppure di mediatore;
 - e. all’accertamento dell’identità dell’autore o all’accertamento del contenuto e delle fonti delle sue proprie informazioni, se è una persona che si occupa professionalmente della pubblicazione di informazioni nella parte redazionale di un periodico oppure un suo ausiliare.
 
 <sup>2</sup> I detentori di altri segreti protetti dalla legge possono rifiutarsi di cooperare se rendono verosimile che l’interesse al mantenimento del segreto prevale su quello all’accertamento della verità.
@@ -1402,13 +1481,31 @@ Un terzo può rifiutarsi di cooperare:
 Se il terzo si rifiuta indebitamente di cooperare, il giudice può:
 
 - a. infliggergli una multa disciplinare fino a 1000 franchi;
-- b. pronunciare la comminatoria penale secondo l’articolo 292 CP[^70];
+- b. pronunciare la comminatoria penale secondo l’articolo 292 CP[^107];
 - c. ordinare l’esecuzione coattiva;
 - d. addossargli le spese giudiziarie causate dal rifiuto.
 
 <sup>2</sup> L’inosservanza di un termine o la mancata comparizione ha le stesse conseguenze del rifiuto indebito di cooperare.
 
 <sup>3</sup> Il terzo può impugnare la decisione del giudice mediante reclamo.
+
+#### Sezione 4:[^108] Rifiuto di cooperare riguardo all’attività del servizio giuridico interno di un’impresa
+
+###### Art. 167a
+
+<sup>1</sup>
+
+Una parte può rifiutarsi di cooperare e di produrre documenti riguardo all’attività del proprio servizio giuridico interno se:
+
+- a. è iscritta quale ente giuridico nel registro svizzero di commercio o in un analogo registro estero;
+- b. il servizio giuridico è diretto da una persona titolare di una patente cantonale di avvocato o che soddisfa nel proprio Stato di provenienza i requisiti professionali richiesti per l’esercizio dell’avvocatura; e
+- c. l’attività in questione, qualora fosse svolta da un avvocato, sarebbe considerata come specifica dell’esercizio della sua professione.
+
+<sup>2</sup> Un terzo può rifiutarsi di cooperare e di produrre documenti riguardo alla propria attività in seno al servizio giuridico interno di un’impresa alle condizioni di cui al capoverso 1.
+
+<sup>3</sup> Le parti e i terzi possono impugnare le decisioni sul rifiuto di cooperare di cui ai capoversi 1 e 2 mediante reclamo.
+
+<sup>4</sup> Le spese per le controversie concernenti il diritto di rifiutarsi di cooperare di cui ai capoversi 1 e 2 sono addossate alla parte o al terzo che si prevale di tale diritto.
 
 ### Capitolo 3: Mezzi di prova
 
@@ -1443,9 +1540,13 @@ Chi non è parte può testimoniare sui fatti che ha percepito in modo diretto.
 
 <sup>3</sup> La testimonianza può essere assunta nel luogo di dimora del testimone. Le parti ne sono tempestivamente informate.
 
+###### Art. 170a[^109] Esame testimoniale mediante videoconferenza
+
+Il giudice può procedere a un esame testimoniale mediante videoconferenza o altri strumenti elettronici di trasmissione audiovisiva se preponderanti interessi pubblici o privati, segnatamente la sicurezza del testimone, non vi si oppongono; il giudice e gli altri partecipanti al procedimento possono sia essere fisicamente presenti alla relativa udienza sia collegarsi singolarmente anch’essi mediante tali strumenti elettronici di trasmissione.
+
 ###### Art. 171 Forma dell’esame testimoniale
 
-<sup>1</sup> Prima dell’audizione il testimone è esortato a dire la verità; se ha già compiuto i 14 anni, è inoltre reso attento alle conseguenze penali della falsa testimonianza (art. 307 CP[^71]).
+<sup>1</sup> Prima dell’audizione il testimone è esortato a dire la verità; se ha già compiuto i 14 anni, è inoltre reso attento alle conseguenze penali della falsa testimonianza (art. 307 CP[^110]).
 
 <sup>2</sup> Il giudice esamina ogni testimone singolarmente, senza la presenza degli altri; è fatta salva la procedura del confronto.
 
@@ -1475,17 +1576,25 @@ A un testimone con conoscenze peritali il giudice può altresì porre domande at
 
 ###### Art. 176 Verbale
 
-<sup>1</sup> Le deposizioni sono verbalizzate nel loro contenuto essenziale e quindi lette o date da leggere al testimone e da questi firmate. Se una parte lo chiede, sono messe a verbale anche le domande completive proposte dalle parti, ma non ammesse dal giudice.[^72]
+<sup>1</sup> Le deposizioni sono verbalizzate nel loro contenuto essenziale e quindi lette o date da leggere al testimone e da questi firmate. Se una parte lo chiede, sono messe a verbale anche le domande completive proposte dalle parti, ma non ammesse dal giudice.[^111]
 
 <sup>2</sup> Le deposizioni possono inoltre essere registrate anche su supporto sonoro o video oppure mediante altri strumenti tecnici appropriati.
 
-<sup>3</sup> Se durante un’udienza le deposizioni sono registrate mediante strumenti tecnici secondo il capoverso 2, il giudice unico, il collegio giudicante o il membro dello stesso che procede all’esame testimoniale può rinunciare a leggere o a dare da leggere il verbale al testimone e a farglielo firmare. Le registrazioni sono acquisite agli atti e conservate assieme al verbale.[^73]
+<sup>3</sup> ...[^112]
+
+###### Art. 176a[^113] Verbalizzazione in caso di registrazione
+
+Se durante un’udienza le deposizioni sono registrate mediante strumenti tecnici, alla verbalizzazione si applicano le seguenti deroghe:
+
+- a. il verbale può essere redatto successivamente, in base alle registrazioni;
+- b. il giudice unico, il collegio giudicante o il membro dello stesso che procede all’esame testimoniale può rinunciare a leggere o a dare da leggere il verbale al testimone e a farglielo firmare;
+- c. le registrazioni sono acquisite agli atti.
 
 #### Sezione 3: Documenti
 
-###### Art. 177 Definizione
+###### Art. 177[^114] Definizione
 
-Sono documenti gli atti come scritti, disegni, piani, fotografie, film, registrazioni sonore, archivi elettronici e simili, idonei a provare fatti giuridicamente rilevanti.
+Sono documenti gli atti idonei a provare fatti giuridicamente rilevanti, come scritti, disegni, piani, fotografie, film, registrazioni sonore, archivi elettronici e simili, nonché le perizie private delle parti.
 
 ###### Art. 178 Autenticità
 
@@ -1529,7 +1638,7 @@ L’ispezione è verbalizzata. Se del caso il verbale è completato con piani, d
 
 <sup>1</sup> Il perito è tenuto alla verità e deve presentare tempestivamente la propria perizia.
 
-<sup>2</sup> Il giudice rende attento il perito sulla punibilità di una falsa perizia in base all’articolo 307 CP[^74] e sulla punibilità della violazione del segreto d’ufficio in base all’articolo 320 CP, nonché sulle conseguenze dell’inosservanza dei termini assegnatigli e sulle conseguenze del carente adempimento del mandato.
+<sup>2</sup> Il giudice rende attento il perito sulla punibilità di una falsa perizia in base all’articolo 307 CP[^115] e sulla punibilità della violazione del segreto d’ufficio in base all’articolo 320 CP, nonché sulle conseguenze dell’inosservanza dei termini assegnatigli e sulle conseguenze del carente adempimento del mandato.
 
 <sup>3</sup> Il perito ha diritto d’essere remunerato. La decisione del giudice sulla remunerazione del perito è impugnabile mediante reclamo.
 
@@ -1549,9 +1658,9 @@ L’ispezione è verbalizzata. Se del caso il verbale è completato con piani, d
 
 ###### Art. 187 Presentazione della perizia
 
-<sup>1</sup> Il giudice può ordinare la presentazione di una perizia orale o scritta. Può inoltre far obbligo al perito di illustrare nel corso di un’udienza la perizia scritta.
+<sup>1</sup> Il giudice può ordinare la presentazione di una perizia orale o scritta. Può inoltre far obbligo al perito di illustrare nel corso di un’udienza la perizia scritta. L’articolo 170*a* si applica per analogia.[^116]
 
-<sup>2</sup> La perizia orale è verbalizzata in applicazione analogica dell’articolo 176.
+<sup>2</sup> La perizia orale è verbalizzata in applicazione analogica degli articoli 176 e 176*a*.[^117]
 
 <sup>3</sup> Se sono stati nominati più periti, ciascuno di essi presenta una propria perizia, salvo che il giudice disponga altrimenti.
 
@@ -1573,7 +1682,7 @@ L’ispezione è verbalizzata. Se del caso il verbale è completato con piani, d
 
 La perizia dell’arbitratore vincola il giudice riguardo ai fatti ivi accertati se:
 
-- a. le parti possono disporre liberamente circa il rapporto giuridico;
+- a. le parti possono disporre liberamente circa il rapporto giuridico;<br>
 - b. nei confronti dell’arbitratore non erano dati motivi di ricusazione; e
 - c. la perizia è stata allestita in modo imparziale e non è manifestamente errata.
 
@@ -1597,11 +1706,11 @@ La perizia dell’arbitratore vincola il giudice riguardo ai fatti ivi accertati
 
 <sup>1</sup> Il giudice può, d’ufficio e con comminatoria di pena, obbligare a deporre una o entrambe le parti.
 
-<sup>2</sup> Prima della deposizione, la parte è esortata a dire la verità e resa attenta alle conseguenze penali di una falsa dichiarazione in giudizio (art. 306 CP[^75]).
+<sup>2</sup> Prima della deposizione, la parte è esortata a dire la verità e resa attenta alle conseguenze penali di una falsa dichiarazione in giudizio (art. 306 CP[^118]).
 
-###### Art. 193 Verbale
+###### Art. 193[^119] Verbale e videoconferenza
 
-Alla verbalizzazione dell’interrogatorio e delle deposizioni delle parti si applica per analogia l’articolo 176.
+All’interrogatorio e alle deposizioni delle parti si applicano per analogia gli articoli 170*a*, 176 e 176*a*.
 
 ## Titolo undicesimo: Assistenza giudiziaria tra tribunali svizzeri
 
@@ -1609,7 +1718,7 @@ Alla verbalizzazione dell’interrogatorio e delle deposizioni delle parti si ap
 
 <sup>1</sup> I tribunali sono tenuti a prestarsi assistenza giudiziaria.
 
-<sup>2</sup> Essi comunicano direttamente tra loro[^76].
+<sup>2</sup> Essi comunicano direttamente tra loro[^120].
 
 ###### Art. 195 Atti processuali eseguiti direttamente in un altro Cantone
 
@@ -1638,13 +1747,13 @@ La procedura decisionale è preceduta da un tentativo di conciliazione davanti a
 La procedura di conciliazione non ha luogo:
 
 - a. nella procedura sommaria;
-- a<sup>bis</sup>.[^77] nelle azioni per violenze, minacce o insidie secondo l’articolo 28*b* CC[^78] o riguardanti una sorveglianza elettronica secondo l’articolo 28*c* CC;
+- a<sup>bis</sup>.[^121] in caso di azioni per violenze, minacce o insidie secondo l’articolo 28*b* CC[^122] o riguardanti una sorveglianza elettronica secondo l’articolo 28*c* CC;
 - b. nelle cause sullo stato delle persone;
-- b<sup>bis</sup>.[^79] nelle cause sul mantenimento e sulle altre questioni riguardanti i figli, se uno dei genitori si è rivolto all’autorità di protezione dei minori prima che fosse promossa la causa (art. 298*b* e 298*d* CC[^80]);
+- b<sup>bis</sup>.[^123] nelle cause sul mantenimento dei figli minorenni e maggiorenni e sugli altri interessi dei figli;
 - c. nelle cause di divorzio;
-- d.[^81] nelle cause di scioglimento e di annullamento dell’unione domestica registrata;
+- d.[^124] nelle cause di scioglimento e di annullamento dell’unione domestica registrata;
 - e.
-  nelle seguenti cause rette dalla LEF[^82]:
+  nelle seguenti cause rette dalla LEF[^125]:
   - 1. azione di disconoscimento del debito (art. 83 cpv. 2 LEF),
   - 2. azione d’accertamento (art. 85*a* LEF),
   - 3. azione di rivendicazione (art. 106–109 LEF),
@@ -1653,9 +1762,10 @@ La procedura di conciliazione non ha luogo:
   - 6. azione di contestazione della graduatoria (art. 148 e 250 LEF),
   - 7. azione d’accertamento del ritorno a miglior fortuna (art. 265*a* LEF),
   - 8. azione di reintegrazione di oggetti vincolati al diritto di ritenzione (art. 284 LEF);
-- f. nelle controversie per cui gli articoli 5 e 6 del presente Codice prevedono il giudizio in istanza cantonale unica;
+- f.[^126] nelle controversie per cui l’articolo 7 del presente Codice prevede il giudizio in istanza cantonale unica;
 - g. in caso di intervento principale, di domanda riconvenzionale e di azione di chiamata in causa;
-- h. allorché il giudice ha impartito un termine per proporre azione.
+- h.[^127] in caso di azione da proporre entro un termine impartito dal giudice, né di azioni riunite e materialmente connesse con la stessa;
+- i.[^128] in caso di azioni davanti al Tribunale federale dei brevetti.
 
 ###### Art. 199 Rinuncia delle parti
 
@@ -1667,13 +1777,15 @@ L’attore può inoltre rinunciare unilateralmente alla procedura di conciliazio
 
 - a. in caso di domicilio o sede all’estero del convenuto;
 - b. quando il convenuto è di ignota dimora;
-- c. nelle controversie secondo la legge federale del 24 marzo 1995[^83] sulla parità dei sessi.
+- c. nelle controversie secondo la legge federale del 24 marzo 1995[^129] sulla parità dei sessi.
+
+<sup>3</sup> Nelle controversie per cui gli articoli 5, 6 e 8 prevedono il giudizio in istanza cantonale unica l’attore può proporre direttamente azione al giudice.[^130]
 
 ###### Art. 200 Autorità paritetiche di conciliazione
 
 <sup>1</sup> Nelle controversie in materia di locazione e affitto di abitazioni e di locali commerciali l’autorità di conciliazione è composta di un presidente e di una rappresentanza paritetica.
 
-<sup>2</sup> Nelle controversie secondo la legge federale del 24 marzo 1995[^84] sulla parità dei sessi l’autorità di conciliazione è composta di un presidente e di una rappresentanza paritetica di datori di lavoro e lavoratori, del settore pubblico e privato; ambo i sessi vi devono essere pariteticamente rappresentati.
+<sup>2</sup> Nelle controversie secondo la legge federale del 24 marzo 1995[^131] sulla parità dei sessi l’autorità di conciliazione è composta di un presidente e di una rappresentanza paritetica di datori di lavoro e lavoratori, del settore pubblico e privato; ambo i sessi vi devono essere pariteticamente rappresentati.
 
 ###### Art. 201 Compiti dell’autorità di conciliazione
 
@@ -1691,13 +1803,13 @@ L’attore può inoltre rinunciare unilateralmente alla procedura di conciliazio
 
 <sup>3</sup> L’autorità di conciliazione notifica senza indugio l’istanza alla controparte e nel contempo cita le parti all’udienza di conciliazione.
 
-<sup>4</sup> Nelle controversie di cui all’articolo 200, qualora entri in linea di conto una proposta di giudizio ai sensi dell’articolo 210 o una sua decisione nel merito secondo l’articolo 212, l’autorità di conciliazione può eccezionalmente disporre che si proceda a uno scambio di scritti.
+<sup>4</sup> Nelle controversie di cui all’articolo 200, qualora entri in linea di conto una proposta di decisione[^132] ai sensi dell’articolo 210 o una sua decisione nel merito secondo l’articolo 212, l’autorità di conciliazione può eccezionalmente disporre che si proceda a uno scambio di scritti.
 
 ###### Art. 203 Udienza
 
 <sup>1</sup> L’udienza di conciliazione ha luogo entro due mesi dal ricevimento dell’istanza o dalla chiusura dello scambio di scritti.
 
-<sup>2</sup> L’autorità di conciliazione prende visione degli eventuali documenti e può procedere a un’ispezione oculare. Se entra in linea di conto una proposta di giudizio ai sensi dell’articolo 210 o una sua decisione nel merito secondo l’articolo 212, può avvalersi anche degli altri mezzi di prova, sempre che il procedimento non ne risulti eccessivamente ritardato.
+<sup>2</sup> L’autorità di conciliazione prende visione degli eventuali documenti e può procedere a un’ispezione oculare. Se entra in linea di conto una proposta di decisione ai sensi dell’articolo 210 o una sua decisione nel merito secondo l’articolo 212, può avvalersi anche degli altri mezzi di prova, sempre che il procedimento non ne risulti eccessivamente ritardato.
 
 <sup>3</sup> L’udienza non è pubblica. Se sussiste un interesse pubblico, nelle controversie secondo l’articolo 200 l’autorità di conciliazione può tuttavia, in tutto o in parte, disporre altrimenti.
 
@@ -1705,17 +1817,18 @@ L’attore può inoltre rinunciare unilateralmente alla procedura di conciliazio
 
 ###### Art. 204 Comparizione personale
 
-<sup>1</sup> Le parti devono comparire personalmente all’udienza di conciliazione.
+<sup>1</sup> Le parti devono comparire personalmente all’udienza di conciliazione. Se una persona giuridica è parte, devono comparire per lei un organo oppure una persona con mandato commerciale, autorizzata a condurre la causa e a concludere transazioni e con una buona conoscenza dell’oggetto litigioso.[^133]
 
-<sup>2</sup> Possono farsi assistere da patrocinatori o da persone di fiducia.
+<sup>2</sup> Le parti possono farsi assistere da patrocinatori o da persone di fiducia.[^134]
 
 <sup>3</sup>
 
-Non è tenuto a comparire personalmente e può farsi rappresentare:
+Non sono tenuti a comparire personalmente e possono farsi rappresentare: [^135]
 
-- a. chi è domiciliato fuori Cantone o all’estero;
+- a.[^136] chi ha domicilio o sede fuori Cantone o all’estero;
 - b. chi è impedito a seguito di malattia, età avanzata o per altri motivi gravi;
-- c. nelle controversie secondo l’articolo 243, il datore di lavoro o assicuratore che delega un suo dipendente oppure il locatore che delega l’amministratore dell’immobile, a condizione che tali delegati siano stati autorizzati per scritto a concludere una transazione.
+- c. nelle controversie secondo l’articolo 243, il datore di lavoro o assicuratore che delega un suo dipendente oppure il locatore che delega l’amministratore dell’immobile, a condizione che tali delegati siano stati autorizzati per scritto a concludere una transazione;
+- d. [^137] in caso di pluralità di attori o convenuti, se uno di essi compare ed è autorizzato a rappresentare gli altri e a concludere una transazione in loro nome, gli altri attori o convenuti..
 
 <sup>4</sup> La controparte dev’essere previamente informata della rappresentanza.
 
@@ -1723,7 +1836,7 @@ Non è tenuto a comparire personalmente e può farsi rappresentare:
 
 <sup>1</sup> Le dichiarazioni delle parti non possono essere verbalizzate, né utilizzate nella susseguente procedura decisionale.
 
-<sup>2</sup> È eccettuato il caso di proposta di giudizio o di decisione nel merito dell’autorità di conciliazione.
+<sup>2</sup> È eccettuato il caso di proposta di decisione (art. 210) o di decisione nel merito (art. 212) dell’autorità di conciliazione.[^138]
 
 ###### Art. 206 Mancata comparizione delle parti
 
@@ -1732,6 +1845,8 @@ Non è tenuto a comparire personalmente e può farsi rappresentare:
 <sup>2</sup> Se il convenuto ingiustificatamente non compare, l’autorità di conciliazione procede come in caso di mancata conciliazione (art. 209–212).
 
 <sup>3</sup> Se entrambe le parti ingiustificatamente non compaiono, la causa è stralciata dal ruolo in quanto priva d’oggetto.
+
+<sup>4</sup> La parte che ingiustificatamente non compare può essere punita con la multa disciplinare fino a 1000 franchi.[^139]
 
 ###### Art. 207 Spese della procedura di conciliazione
 
@@ -1775,42 +1890,44 @@ L’autorizzazione ad agire contiene:
 
 <sup>3</sup> L’autorizzazione ad agire permette di inoltrare la causa al tribunale entro tre mesi dalla notificazione.
 
-<sup>4</sup> Nelle controversie in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo il termine di inoltro della causa è di 30 giorni. Sono fatti salvi gli altri termini speciali d’azione previsti dalla legge o dal giudice.
+<sup>4</sup> Nelle controversie in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo il termine di inoltro della causa è di 30 giorni.[^140]
 
-### Capitolo 4: Proposta di giudizio e decisione
+### Capitolo 4: Proposta di decisione e decisione
 
-###### Art. 210 Proposta di giudizio
+###### Art. 210 Proposta di decisione
 
 <sup>1</sup>
 
-L’autorità di conciliazione può sottoporre alle parti una proposta di giudizio:
+L’autorità di conciliazione può sottoporre alle parti una proposta di decisione:[^141]
 
-- a. nelle controversie secondo la legge federale del 24 marzo 1995[^85] sulla parità dei sessi;
+- a. nelle controversie secondo la legge federale del 24 marzo 1995[^142] sulla parità dei sessi;
 - b. nelle controversie in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo, se vertenti sul deposito di pigioni o fitti, sulla protezione da pigioni o fitti abusivi, sulla protezione dalla disdetta o sulla protrazione del rapporto di locazione o d’affitto;
-- c. nelle altre controversie patrimoniali fino a un valore litigioso di 5000 franchi.
+- c.[^143] nelle altre controversie patrimoniali fino a un valore litigioso di 10 000 franchi.
 
-<sup>2</sup> La proposta di giudizio può contenere una breve motivazione; per il resto si applica per analogia l’articolo 238.
+<sup>2</sup> La proposta di decisione può contenere una breve motivazione; per il resto si applica per analogia l’articolo 238.
 
 ###### Art. 211 Effetti
 
-<sup>1</sup> Se nessuna delle parti la rifiuta entro 20 giorni dalla comunicazione scritta, la proposta di giudizio è considerata accettata e ha l’effetto di una decisione passata in giudicato. Il rifiuto non abbisogna d’essere motivato.
+<sup>1</sup> Se nessuna delle parti la rifiuta entro 20 giorni dalla comunicazione scritta, la proposta di decisione è considerata accettata e ha l’effetto di una decisione passata in giudicato. Il rifiuto non abbisogna d’essere motivato.
 
 <sup>2</sup>
 
 Preso atto del rifiuto, l’autorità di conciliazione rilascia l’autorizzazione ad agire:
 
-- a. nelle controversie di cui all’articolo 210 capoverso 1 lettera b, alla parte che ha rifiutato la proposta di giudizio;
+- a. nelle controversie di cui all’articolo 210 capoverso 1 lettera b, alla parte che ha rifiutato la proposta di decisione;
 - b. negli altri casi, all’attore.
 
-<sup>3</sup> Nelle controversie di cui all’articolo 210 capoverso 1 lettera b, se l’azione non è promossa tempestivamente la proposta di giudizio è considerata accettata e ha l’effetto di una decisione passata in giudicato.
+<sup>3</sup> Nelle controversie di cui all’articolo 210 capoverso 1 lettera b, se l’azione non è promossa tempestivamente la proposta di decisione è considerata accettata e ha l’effetto di una decisione passata in giudicato.
 
-<sup>4</sup> Nella proposta di giudizio le parti sono rese attente alle conseguenze di cui ai capoversi 1–3.
+<sup>4</sup> Nella proposta di decisione le parti sono rese attente alle conseguenze di cui ai capoversi 1–3.
 
 ###### Art. 212 Decisione
 
 <sup>1</sup> Se l’attore ne fa richiesta, l’autorità di conciliazione può giudicare essa stessa le controversie patrimoniali con un valore litigioso fino a 2000 franchi.
 
 <sup>2</sup> La procedura è orale.
+
+<sup>3</sup> In caso di decisione ai sensi del capoverso 1, l’autorità di conciliazione statuisce sulle spese processuali e assegna le ripetibili.[^144]
 
 ## Titolo secondo: Mediazione
 
@@ -1850,7 +1967,7 @@ Le parti possono congiuntamente chiedere al giudice di approvare l’accordo rag
 
 <sup>2</sup>
 
-Nelle cause in materia di filiazione le parti hanno diritto alla gratuità della mediazione, se:[^86]
+Nelle cause in materia di filiazione le parti hanno diritto alla gratuità della mediazione, se:[^145]
 
 - a. non dispongono dei mezzi necessari; e
 - b. la mediazione è raccomandata dal giudice.
@@ -1915,6 +2032,13 @@ Alla petizione devono essere allegati:
 
 <sup>1</sup> Nella risposta, il convenuto può proporre una domanda riconvenzionale se la pretesa addotta è giudicabile secondo la procedura applicabile all’azione principale.
 
+<sup>1bis</sup>
+
+La domanda riconvenzionale è pure ammissibile e dev’essere giudicata in procedura ordinaria assieme all’azione principale se:
+
+- a. la pretesa addotta dev’essere giudicata in procedura semplificata soltanto a causa del valore litigioso, mentre l’azione principale è giudicata in procedura ordinaria; o
+- b. con la domanda riconvenzionale si chiede che sia accertata l’inesistenza di un diritto o di un rapporto giuridico determinato, mentre l’azione principale verte unicamente su una parte della pretesa derivante da tale diritto o rapporto giuridico e deve quindi essere giudicata in procedura semplificata soltanto a causa del valore litigioso.[^146]
+
 <sup>2</sup> Se il valore litigioso della domanda riconvenzionale eccede la competenza per materia del giudice adito, questi rimette l’azione principale e la domanda riconvenzionale al giudice competente per il maggior valore.
 
 <sup>3</sup> Se il convenuto propone domanda riconvenzionale, il giudice assegna all’attore un termine per presentare una risposta scritta. L’attore non può però rispondere con una sua propria domanda riconvenzionale.
@@ -1954,14 +2078,16 @@ La mutazione dell’azione è ammissibile se la nuova o ulteriore pretesa deve e
 
 ###### Art. 229 Nuovi fatti e nuovi mezzi di prova
 
-<sup>1</sup>
+<sup>1</sup> Se non vi sono stati né un secondo scambio di scritti né un’udienza di istruzione della causa, nuovi fatti e nuovi mezzi di prova possono essere addotti nel dibattimento, senza alcuna limitazione, durante le prime arringhe ai sensi dell’articolo 228 capoverso 1.[^147]
 
-Nel dibattimento nuovi fatti e nuovi mezzi di prova sono considerati soltanto se vengono immediatamente addotti e:
+<sup>2</sup>
 
-- a.[^87] sono sorti soltanto dopo la chiusura dello scambio di scritti o dopo l’ultima udienza di istruzione della causa; oppure
-- b. sussistevano già prima della chiusura dello scambio di scritti o prima dell’ultima udienza di istruzione della causa, ma non era possibile addurli nemmeno con la diligenza ragionevolmente esigibile tenuto conto delle circostanze.
+Negli altri casi, nuovi fatti e nuovi mezzi di prova possono essere addotti entro un termine impartito dal giudice o, in mancanza di tale termine, il più tardi durante le prime arringhe ai sensi dell’articolo 228 capoverso 1, se:
 
-<sup>2</sup> Se non vi sono stati né un secondo scambio di scritti né un’udienza di istruzione della causa, nuovi fatti e nuovi mezzi di prova possono essere addotti all’inizio del dibattimento, senza alcuna limitazione.
+- a. sono sorti soltanto dopo la chiusura dello scambio di scritti o dopo l’ultima udienza di istruzione della causa; oppure
+- b. sussistevano già prima della chiusura dello scambio di scritti o prima dell’ultima udienza di istruzione della causa, ma non era possibile addurli nemmeno con la diligenza ragionevolmente esigibile tenuto conto delle circostanze.[^148]
+
+<sup>2bis</sup> Dopo le prime arringhe, nuovi fatti e nuovi mezzi di prova secondo il capoverso 2 lettere a e b sono considerati soltanto se vengono addotti entro un termine impartito dal giudice o, in mancanza di tale termine, se vengono addotti il più tardi nell’udienza successiva.[^149]
 
 <sup>3</sup> Quando deve chiarire d’ufficio i fatti, il giudice considera i nuovi fatti e i nuovi mezzi di prova fino alla deliberazione della sentenza.
 
@@ -1972,7 +2098,7 @@ Nel dibattimento nuovi fatti e nuovi mezzi di prova sono considerati soltanto se
 Durante il dibattimento, la mutazione dell’azione è ancora ammissibile se:
 
 - a. sono date le premesse di cui all’articolo 227 capoverso 1; e
-- b.[^88] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
+- b.[^150] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
 
 <sup>2</sup> L’articolo 227 capoversi 2 e 3 è applicabile.
 
@@ -2041,27 +2167,27 @@ La decisione contiene:
 - d. il dispositivo;
 - e. l’indicazione delle persone e autorità cui la decisione deve essere comunicata;
 - f. l’indicazione dei mezzi di impugnazione, se le parti non hanno rinunciato all’impugnazione medesima;
-- g. se del caso, i motivi su cui si fonda;
+- g.[^151] se del caso, i motivi essenziali di fatto e di diritto su cui si fonda;
 - h. la firma del tribunale.
 
 ###### Art. 239 Notificazione e motivazione
 
 <sup>1</sup>
 
-Il giudice può notificare la sua decisione senza motivazione scritta:
+Il giudice notifica di regola la sua decisione senza motivazione scritta:[^152]
 
 - a. al dibattimento, consegnando alle parti il dispositivo scritto, con una breve motivazione orale;
-- b. recapitando il dispositivo alle parti.
+- b.[^153] recapitando rapidamente il dispositivo alle parti.
 
 <sup>2</sup> La motivazione scritta è fatta pervenire in un secondo tempo se una parte lo chiede entro dieci giorni dalla comunicazione della decisione. L’omessa richiesta di motivazione si ha per rinuncia all’impugnazione della decisione mediante appello o reclamo.
 
-<sup>3</sup> Sono fatte salve le disposizioni della legge del 17 giugno 2005[^89] sul Tribunale federale concernenti la notificazione di decisioni che possono essere impugnate davanti al Tribunale federale.
+<sup>3</sup> Sono fatte salve le disposizioni della legge del 17 giugno 2005[^154] sul Tribunale federale concernenti la notificazione di decisioni che possono essere impugnate davanti al Tribunale federale.
 
 ###### Art. 240 Comunicazione e pubblicazione della decisione
 
 Se la legge lo prevede o ai fini dell’esecuzione, la decisione è comunicata ad autorità e terzi interessati oppure pubblicata.
 
-### Capitolo 6: Fine del procedimento senza decisione del giudice
+### Capitolo 6: Fine del procedimento senza decisione di merito[^155]
 
 ###### Art. 241 Transazione, acquiescenza e desistenza
 
@@ -2071,9 +2197,9 @@ Se la legge lo prevede o ai fini dell’esecuzione, la decisione è comunicata a
 
 <sup>3</sup> Il giudice stralcia la causa dal ruolo.
 
-###### Art. 242 Causa divenuta priva d’oggetto per altri motivi
+###### Art. 242[^156] Causa divenuta priva d’oggetto per altri motivi
 
-La causa è parimenti stralciata dal ruolo se il procedimento termina per altri motivi senza decisione del giudice.
+Il giudice pronuncia parimenti lo stralcio della causa dal ruolo se il procedimento termina senza decisione di merito per altri motivi.
 
 ## Titolo quarto: Procedura semplificata
 
@@ -2085,12 +2211,12 @@ La causa è parimenti stralciata dal ruolo se il procedimento termina per altri 
 
 Senza riguardo al valore litigioso, la procedura semplificata si applica nelle controversie:
 
-- a. secondo la legge federale del 24 marzo 1995[^90] sulla parità dei sessi;
-- b.[^91] per violenze, minacce o insidie secondo l’articolo 28*b* CC[^92] o riguardanti una sorveglianza elettronica secondo l’articolo 28*c* CC;
+- a. secondo la legge federale del 24 marzo 1995[^157] sulla parità dei sessi;
+- b.[^158] per violenze, minacce o insidie secondo l’articolo 28*b* CC[^159] o riguardanti una sorveglianza elettronica secondo l’articolo 28*c* CC;
 - c. in materia di locazione e affitto di abitazioni e di locali commerciali come pure di affitto agricolo, se vertenti sul deposito di pigioni o fitti, sulla protezione da pigioni o fitti abusivi, sulla protezione dalla disdetta o sulla protrazione del rapporto di locazione o d’affitto;
-- d.[^93] intese a dare esecuzione al diritto d’accesso secondo l’articolo 25 LPD[^94];
-- e. secondo la legge del 17 dicembre 1993[^95] sulla partecipazione;
-- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^96] sull’assicurazione malattie.
+- d.[^160] intese a dare esecuzione al diritto d’accesso secondo l’articolo 25 LPD[^161];
+- e. secondo la legge del 17 dicembre 1993[^162] sulla partecipazione;
+- f. derivanti da assicurazioni complementari all’assicurazione sociale contro le malattie secondo la legge federale del 18 marzo 1994[^163] sull’assicurazione malattie.
 
 <sup>3</sup> La procedura semplificata non si applica nelle controversie giudicate in istanza cantonale unica secondo gli articoli 5 e 8 o deferite al tribunale commerciale secondo l’articolo 6.
 
@@ -2118,9 +2244,9 @@ Vanno allegati:
 
 ###### Art. 245 Citazione al dibattimento e osservazioni del convenuto
 
-<sup>1</sup> Se la petizione non contiene una motivazione, il giudice la notifica al convenuto e nel contempo cita le parti al dibattimento.
+<sup>1</sup> Se la petizione non contiene una motivazione, il giudice la notifica al convenuto e nel contempo cita le parti al dibattimento. Se una parte ingiustificatamente non compare, il giudice cita senza indugio ancora un’unica volta le parti al dibattimento rendendole attente alle conseguenze di un’eventuale loro nuova mancata comparizione. La nuova udienza si svolge entro 30 giorni dalla prima.[^164]
 
-<sup>2</sup> Se la petizione contiene una motivazione, il giudice assegna dapprima al convenuto un termine per presentare per scritto le proprie osservazioni.
+<sup>2</sup> Se la petizione contiene una motivazione, il giudice assegna dapprima al convenuto un termine per presentare per scritto le proprie osservazioni. Se il giudice cita le parti al dibattimento, l’articolo 234 si applica per analogia in caso di mancata comparizione.[^165]
 
 ###### Art. 246 Disposizioni ordinatorie processuali
 
@@ -2158,15 +2284,16 @@ La procedura sommaria è applicabile:
 
 ###### Art. 249 Codice civile
 
-La procedura sommaria si applica segnatamente nelle seguenti questioni:
+La procedura sommaria si applica nelle seguenti questioni:[^166]
 
 - a.
   diritto delle persone:
   - 1. fissazione di un termine per la ratifica di un negozio giuridico di un minorenne o di una persona sotto curatela generale (art. 19*a* CC),
   - 2. diritto di risposta (art. 28*l* CC),
   - 3. dichiarazione di scomparsa (art. 35–38 CC),
-  - 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC);[^97]
-- b.[^98] …
+  - 4. rettificazione di un’iscrizione nel registro dello stato civile (art. 42 CC),
+  - 5.[^167] misure in caso di lacune nell’organizzazione di un’associazione (art. 69*c* CC);[^168]
+- b.[^169] …
 - c.
   diritto successorio:
   - 1. ricezione di un testamento orale (art. 507 CC),
@@ -2182,21 +2309,21 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
   - 6. fissazione del termine per la prestazione di garanzie in caso di usufrutto e revoca del possesso (art. 760 e 762 CC),
   - 7. domanda di liquidazione della sostanza oggetto di usufrutto (art. 766 CC),
   - 8. provvedimenti a garanzia dei creditori garantiti da pegno immobiliare (art. 808 cpv. 1 e 2 come pure 809–811 CC),
-  - 9.[^99] designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3 CC),
-  - 10.[^100] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
+  - 9.[^170] designazione del rappresentante di cartelle ipotecarie (art. 850 cpv. 3 CC),
+  - 10.[^171] annullamento di cartelle ipotecarie (art. 856 e 865 CC),
   - 11. annotazione di restrizioni della facoltà di disporre e iscrizioni provvisorie, se contenziose (art. 960 cpv. 1 n. 1, 961 cpv. 1 n. 1 e 966 cpv. 2 CC).
 
 ###### Art. 250 Codice delle obbligazioni
 
-La procedura sommaria si applica segnatamente nelle seguenti questioni:
+La procedura sommaria si applica nelle seguenti questioni:[^172]
 
 - a.
   parte generale:
-  - 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^101]),
+  - 1. deposito giudiziale, dopo la cessazione del mandato, di un titolo comprovante il mandato (art. 36 cpv. 1 CO[^173]),
   - 2. assegnazione di un congruo termine per la prestazione della garanzia (art. 83 cpv. 2 CO),
   - 3. deposito e vendita della cosa dovuta in caso di mora del creditore (art. 92 cpv. 2 e 93 cpv. 2 CO),
   - 4. autorizzazione a eseguire la prestazione a spese del debitore (art. 98 CO),
-  - 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^102] CO),
+  - 5. fissazione del termine per l’adempimento del contratto (art. 107 cpv. 1[^174] CO),
   - 6. deposito dell’importo contestato in caso di cessione (art. 168 cpv. 1 CO);
 - b.
   singoli contratti:
@@ -2210,22 +2337,23 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
   - 8. sospensione degli atti esecutivi contro il fideiussore in caso di prestazione di garanzie reali (art. 501 cpv. 2 CO),
   - 9. garanzie del debitore principale e liberazione dalla fideiussione (art. 506 CO);
 - c.
-  diritto societario e registro di commercio:[^103]
+  diritto societario e registro di commercio:[^175]
   - 1. revoca provvisoria della facoltà di rappresentanza (art. 565 cpv. 2, 603 e 767 cpv. 1 CO),
   - 2. designazione di un rappresentante comune (art. 690 cpv. 1, 764 cpv. 2, 792 n. 1 e 847 cpv. 4 CO),
   - 3. nomina, revoca e sostituzione di liquidatori (art. 583 cpv. 2, 619, 740, 741, 770, 826 cpv. 2 e 913 CO),
   - 4. vendita in blocco e modalità di vendita di immobili (art. 585 cpv. 3 e 619 CO),
   - 5. designazione di un perito per l’esame del conto dei profitti e delle perdite e del bilancio di una società in accomandita (art. 600 cpv. 3 CO),
-  - 6.[^104] fissazione del termine in caso di numero insufficiente di membri o mancanza di organi (art. 731*b*, 819, 908 e 941*a*CO),
-  - 7.[^105] ordine di fornire ragguagli a creditori e azionisti, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697*b*, 802 cpv. 4, 857 cpv. 3 e 958*e* CO),
-  - 8.[^106] verifica speciale (art. 697*c–*697*h*<sup>bis</sup> CO),
-  - 9.[^107] convocazione dell’assemblea generale, iscrizione di un oggetto all’ordine del giorno e iscrizione di proposte e delle relative motivazioni nella convocazione dell’assemblea generale (art. 699 cpv. 5, 699*b*cpv. 4, 805 cpv. 5 n. 2 e 3 e 881 cpv. 3 CO),
-  - 10.[^108] designazione di un rappresentante della società o della società cooperativa in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706*a* cpv. 2, 808*c* e 891 cpv. 1 CO),
-  - 11.[^109] nomina e revoca dell’ufficio di revisione (art. 731*b*, 819 e 908 CO),
+  - 6.[^176] misure in caso di lacune nell’organizzazione di una società (art. 731*b*, 819 e 908 CO),
+  - 7.[^177] ordine di fornire ragguagli a creditori e azionisti, a soci di una società a garanzia limitata e a soci di una società cooperativa (art. 697*b*, 802 cpv. 4, 857 cpv. 3 e 958*e* CO),
+  - 8.[^178] verifica speciale (art. 697*c–*697*h*<sup>bis</sup> CO),
+  - 9.[^179] convocazione dell’assemblea generale, iscrizione di un oggetto all’ordine del giorno e iscrizione di proposte e delle relative motivazioni nella convocazione dell’assemblea generale (art. 699 cpv. 5, 699*b*cpv. 4, 805 cpv. 5 n. 2 e 3 e 881 cpv. 3 CO),
+  - 10.[^180] designazione di un rappresentante della società o della società cooperativa in caso di contestazione delle deliberazioni assembleari da parte dell’amministrazione (art. 706*a* cpv. 2, 808*c* e 891 cpv. 1 CO),
+  - 11.[^181] ...
   - 12. deposito degli importi dovuti in caso di liquidazione (art. 744, 770, 826 cpv. 2 e 913 CO),
   - 13. revoca dell’amministrazione e dell’ufficio di revisione di una società cooperativa (art. 890 cpv. 2 CO),
-  - 14.[^110] la reiscrizione nel registro di commercio di un ente giuridico cancellato (art. 935 CO),
-  - 15.[^111] pronuncia dello scioglimento della società e della sua liquidazione secondo le prescrizioni applicabili al fallimento (art. 731*b*, 819 e 908 CO);
+  - 14.[^182] la reiscrizione nel registro di commercio di un ente giuridico cancellato (art. 935 CO),
+  - 15.[^183] pronuncia dello scioglimento della società e della sua liquidazione secondo le prescrizioni applicabili al fallimento (art. 731*b*, 819 e 908 CO),
+  - 16.[^184] cancellazione di un ente giuridico dal registro di commercio (art. 934 cpv. 3 CO);
 - d.
   titoli di credito:
   - 1. ammortamento di titoli (art. 981 CO),
@@ -2235,25 +2363,29 @@ La procedura sommaria si applica segnatamente nelle seguenti questioni:
 
 ###### Art. 251 Legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento
 
-La procedura sommaria si applica segnatamente nelle seguenti questioni:
+La procedura sommaria si applica nelle seguenti questioni:[^185]
 
 - a. decisioni del giudice preposto al rigetto dell’opposizione, al fallimento, al sequestro e al concordato;
-- b. autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF[^112]) e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
+- b. autorizzazione dell’opposizione tardiva (art. 77 cpv. 3 LEF[^186]) e dell’opposizione nell’esecuzione cambiaria (art. 181 LEF);
 - c. annullamento o sospensione dell’esecuzione (art. 85 LEF);
 - d. decisione d’accertamento del ritorno a miglior fortuna (art. 265*a* cpv. 1–3 LEF);
 - e. pronuncia della separazione dei beni (art. 68*b* LEF).
 
-###### Art. 251a[^113] Legge federale del 18 dicembre 1987 sul diritto internazionale privato
+###### Art. 251a[^187] Legge federale del 18 dicembre 1987 sul diritto internazionale privato
 
-La procedura sommaria si applica segnatamente nelle seguenti questioni:
+<sup>1</sup>
 
-- a. nomina e sostituzione degli arbitri (art. 179 cpv. 2–5 LDIP[^114]);
+La procedura sommaria si applica nelle seguenti questioni:[^188]
+
+- a. nomina e sostituzione degli arbitri (art. 179 cpv. 2–5 LDIP[^189]);
 - b. ricusazione e destituzione di un arbitro (art. 180*a* cpv. 2 e 180*b* cpv. 2 LDIP);
 - c. collaborazione del giudice all’attuazione di provvedimenti cautelari (art. 183 cpv. 2 LDIP) e all’assunzione di prove (art. 184 cpv. 2 LDIP);
 - d. ulteriore collaborazione del giudice nel procedimento arbitrale (art. 185 LDIP);
 - e. collaborazione del giudice in procedimenti arbitrali esteri (art. 185*a* LDIP);
 - f. deposito del lodo ed emissione dell’attestazione dell’esecutività (art. 193 LDIP);
 - g. riconoscimento ed esecuzione di lodi stranieri (art. 194 LDIP).
+
+<sup>2</sup> Il diritto cantonale può prevedere che, su richiesta di tutte le parti, l’inglese sia utilizzato come lingua della procedura se la lingua inglese è impiegata nel patto di arbitrato, nella clausola di arbitrato o quale lingua del procedimento arbitrale.[^190]
 
 ### Capitolo 2: Procedura e decisione
 
@@ -2374,7 +2506,7 @@ Se la causa di merito non è ancora pendente, il giudice assegna all’instante 
 
 Nei confronti dei mass media periodici il giudice può ordinare un provvedimento cautelare soltanto se:
 
-- a. l’incombente lesione dei diritti dell’instante è tale da potergli causare un pregiudizio particolarmente grave;
+- a.[^191] l’attuale o incombente lesione dei diritti dell’instante è tale da causargli o da potergli causare un pregiudizio grave;
 - b. manifestamente non vi è alcun motivo che giustifichi la lesione; e
 - c. il provvedimento non appare sproporzionato.
 
@@ -2392,15 +2524,15 @@ Il giudice che ordina il provvedimento cautelare prende anche le necessarie misu
 
 Sono fatte salve le disposizioni:
 
-- a. della LEF[^115], sulle misure conservative in caso di esecuzione di crediti pecuniari;
-- b. del CC[^116], sulle misure a tutela della successione;
-- c. della legge del 25 giugno 1954[^117] sui brevetti, in caso di azione per la concessione di una licenza.
+- a. della LEF[^192], sulle misure conservative in caso di esecuzione di crediti pecuniari;
+- b. del CC[^193], sulle misure a tutela della successione;
+- c. della legge del 25 giugno 1954[^194] sui brevetti, in caso di azione per la concessione di una licenza.
 
 #### Sezione 2: Memoria difensiva
 
 ###### Art. 270
 
-<sup>1</sup> Chi ha motivo di ritenere che, senza previa audizione, sarà oggetto di un provvedimento giudiziale quale segnatamente un provvedimento superprovvisionale o un sequestro secondo gli articoli 271–281 LEF[^118] può cautelativamente esporre il suo punto di vista in una memoria difensiva.[^119]
+<sup>1</sup> Chi ha motivo di ritenere che, senza previa audizione, sarà oggetto di un provvedimento giudiziale quale segnatamente un provvedimento superprovvisionale o un sequestro secondo gli articoli 271–281 LEF[^195] può cautelativamente esporre il suo punto di vista in una memoria difensiva.[^196]
 
 <sup>2</sup> La memoria difensiva è comunicata alla controparte soltanto se la relativa procedura è stata da lei promossa.
 
@@ -2414,7 +2546,7 @@ Sono fatte salve le disposizioni:
 
 Fatti salvi gli articoli 272 e 273, la procedura sommaria è applicabile alle misure a tutela dell’unione coniugale, segnatamente a:
 
-- a. misure secondo gli articoli 172–179 CC[^120];
+- a. misure secondo gli articoli 172–179 CC[^197];
 - b. estensione a un coniuge della facoltà di rappresentanza dell’unione coniugale (art. 166 cpv. 2 n. 1 CC);
 - c. autorizzazione a un coniuge a disporre dell’abitazione familiare (art. 169 cpv. 2 CC);
 - d. obbligo d’informazione dei coniugi sui rispettivi redditi, sostanza e debiti (art. 170 cpv. 2 CC);
@@ -2478,30 +2610,30 @@ Le parti devono comparire personalmente alle udienze, eccetto che il giudice le 
 
 <sup>1</sup>
 
-Il giudice omologa la convenzione sul conguaglio delle pretese di previdenza professionale se:[^121]
+Il giudice omologa la convenzione sul conguaglio delle pretese di previdenza professionale se:[^198]
 
-- a.[^122] i coniugi si sono accordati sul conguaglio e sulle relative modalità d’esecuzione;
-- b.[^123] i coniugi producono un attestato degli istituti di previdenza professionale interessati che confermi l’attuabilità di quanto convenuto e l’importo degli averi determinanti o delle rendite da dividere; e
+- a.[^199] i coniugi si sono accordati sul conguaglio e sulle relative modalità d’esecuzione;
+- b.[^200] i coniugi producono un attestato degli istituti di previdenza professionale interessati che confermi l’attuabilità di quanto convenuto e l’importo degli averi determinanti o delle rendite da dividere; e
 - c. il giudice si è convinto che la convenzione corrisponde alla legge.
 
 <sup>2</sup> Il giudice comunica agli istituti di previdenza le disposizioni che li concernono della decisione passata in giudicato, comprese le indicazioni necessarie al trasferimento della somma concordata. La decisione è vincolante anche per essi.
 
-<sup>3</sup> Qualora i coniugi decidano per convenzione di derogare alla divisione per metà o di rinunciare al conguaglio della previdenza professionale, il giudice verifica d’ufficio se rimane garantita un’adeguata previdenza per la vecchiaia e per l’invalidità.[^124]
+<sup>3</sup> Qualora i coniugi decidano per convenzione di derogare alla divisione per metà o di rinunciare al conguaglio della previdenza professionale, il giudice verifica d’ufficio se rimane garantita un’adeguata previdenza per la vecchiaia e per l’invalidità.[^201]
 
-###### Art. 281 Mancata intesa sul conguaglio della previdenza professionale[^125]
+###### Art. 281 Mancata intesa sul conguaglio della previdenza professionale[^202]
 
-<sup>1</sup> Se i coniugi non giungono a un’intesa, ma gli averi e le rendite determinanti sono certi, il giudice decide sul modo di ripartizione attenendosi alle disposizioni del CC[^126] e della legge del 17 dicembre 1993[^127] sul libero passaggio (LFLP) (art. 122−124*e* CC in combinato disposto con gli art. 22−22*f* LFLP), stabilisce l’importo che dovrà essere versato e chiede agli istituti di previdenza professionale interessati di fargli pervenire entro un dato termine un attestato che confermi l’attuabilità di quanto convenuto.[^128]
+<sup>1</sup> Se i coniugi non giungono a un’intesa, ma gli averi e le rendite determinanti sono certi, il giudice decide sul modo di ripartizione attenendosi alle disposizioni del CC[^203] e della legge del 17 dicembre 1993[^204] sul libero passaggio (LFLP) (art. 122−124*e* CC in combinato disposto con gli art. 22−22*f* LFLP), stabilisce l’importo che dovrà essere versato e chiede agli istituti di previdenza professionale interessati di fargli pervenire entro un dato termine un attestato che confermi l’attuabilità di quanto convenuto.[^205]
 
 <sup>2</sup> Si applica per analogia l’articolo 280 capoverso 2.
 
 <sup>3</sup>
 
-Negli altri casi in cui i coniugi non giungono a un’intesa, appena la decisione sul modo di ripartizione è passata in giudicato il giudice rimette d’ufficio la causa al giudice competente secondo la LFLP, comunicandogli in particolare:[^129]
+Negli altri casi in cui i coniugi non giungono a un’intesa, appena la decisione sul modo di ripartizione è passata in giudicato il giudice rimette d’ufficio la causa al giudice competente secondo la LFLP, comunicandogli in particolare:[^206]
 
 - a. la decisione sul modo di ripartizione;
 - b. la data del matrimonio e la data del divorzio;
-- c.[^130] gli istituti di previdenza professionale presso i quali i coniugi probabilmente detengono averi e l’importo di tali averi;
-- d.[^131] gli istituti di previdenza professionale che versano rendite ai coniugi, gli importi di queste ultime e le parti di rendita assegnate.
+- c.[^207] gli istituti di previdenza professionale presso i quali i coniugi probabilmente detengono averi e l’importo di tali averi;
+- d.[^208] gli istituti di previdenza professionale che versano rendite ai coniugi, gli importi di queste ultime e le parti di rendita assegnate.
 
 ###### Art. 282 Contributi di mantenimento
 
@@ -2522,11 +2654,11 @@ La convenzione o la decisione che fissa contributi di mantenimento deve menziona
 
 <sup>2</sup> Per motivi gravi, la liquidazione del regime dei beni può essere rinviata a un apposito procedimento.
 
-<sup>3</sup> Il conguaglio delle pretese di previdenza professionale può essere complessivamente rinviato a un apposito procedimento, se all’estero sussistono pretese di previdenza ed è possibile ottenere una decisione sul loro conguaglio nello Stato interessato. Il giudice può sospendere l’apposito procedimento fino alla decisione straniera; può già stabilire il modo di ripartizione.[^132]
+<sup>3</sup> Il conguaglio delle pretese di previdenza professionale può essere complessivamente rinviato a un apposito procedimento, se all’estero sussistono pretese di previdenza ed è possibile ottenere una decisione sul loro conguaglio nello Stato interessato. Il giudice può sospendere l’apposito procedimento fino alla decisione straniera; può già stabilire il modo di ripartizione.[^209]
 
 ###### Art. 284 Modifica delle conseguenze del divorzio stabilite con decisione passata in giudicato
 
-<sup>1</sup> Le condizioni e la competenza per materia per una modifica della decisione sono rette dagli articoli 124*e* capoverso 2, 129 e 134 CC[^133].[^134]
+<sup>1</sup> Le condizioni e la competenza per materia per una modifica della decisione sono rette dagli articoli 124*e* capoverso 2, 129 e 134 CC[^210].[^211]
 
 <sup>2</sup> Le modifiche incontestate possono essere oggetto di un semplice accordo scritto fra le parti; sono fatte salve le disposizioni del CC inerenti agli interessi dei figli (art. 134 cpv. 3 CC).
 
@@ -2553,17 +2685,17 @@ In caso d’intesa totale, l’istanza congiunta dei coniugi contiene:
 
 <sup>3</sup> Per il resto si applica per analogia l’articolo 285.
 
-###### Art. 287[^135] Audizione delle parti
+###### Art. 287[^212] Audizione delle parti
 
-Se l’istanza è completa, il giudice convoca le parti. L’audizione è retta dalle disposizioni del CC[^136].
+Se l’istanza è completa, il giudice convoca le parti. L’audizione è retta dalle disposizioni del CC[^213].
 
 ###### Art. 288 Seguito della procedura e decisione
 
 <sup>1</sup> Se le condizioni del divorzio su richiesta comune sono soddisfatte, il giudice pronuncia il divorzio e omologa la convenzione.
 
-<sup>2</sup> Se le conseguenze del divorzio permangono controverse, la procedura prosegue in contraddittorio relativamente alle stesse.[^137] Il giudice può ripartire i ruoli di parte.
+<sup>2</sup> Se le conseguenze del divorzio permangono controverse, la procedura prosegue in contraddittorio relativamente alle stesse.[^214] Si applica la procedura semplificata.[^215] Il giudice può ripartire i ruoli di parte.
 
-<sup>3</sup> Se le condizioni del divorzio su richiesta comune non sono soddisfatte, il giudice respinge la richiesta comune di divorzio e nel contempo impartisce un termine a ogni coniuge per proporre azione di divorzio.[^138] Durante tale termine, la causa rimane pendente e i provvedimenti cautelari eventualmente disposti permangono validi.
+<sup>3</sup> Se le condizioni del divorzio su richiesta comune non sono soddisfatte, il giudice respinge la richiesta comune di divorzio e nel contempo impartisce un termine a ogni coniuge per proporre azione di divorzio.[^216] Durante tale termine, la causa rimane pendente e i provvedimenti cautelari eventualmente disposti permangono validi.
 
 ###### Art. 289 Impugnazione
 
@@ -2576,7 +2708,7 @@ Il divorzio è impugnabile mediante appello soltanto per vizi della volontà.
 L’azione di divorzio può essere proposta anche con petizione non corredata di motivazione scritta. La petizione contiene:
 
 - a. i nomi e gli indirizzi dei coniugi, nonché la designazione dei loro eventuali rappresentanti;
-- b. la richiesta di divorzio e il motivo (art. 114 o 115 CC[^139]);
+- b. la richiesta di divorzio e il motivo (art. 114 o 115 CC[^217]);
 - c. le conclusioni relative alle conseguenze patrimoniali del divorzio;
 - d. le conclusioni relative ai figli;
 - e. i documenti giustificativi;
@@ -2588,7 +2720,7 @@ L’azione di divorzio può essere proposta anche con petizione non corredata di
 
 <sup>2</sup> Se sussiste il motivo di divorzio, il giudice cerca di conseguire un’intesa fra i coniugi in merito alle conseguenze del divorzio.
 
-<sup>3</sup> Se non sussiste il motivo di divorzio o se l’intesa non è raggiunta, il giudice impartisce all’attore un termine per motivare per scritto l’azione. In caso di inosservanza del termine, la causa è stralciata dal ruolo in quanto priva di oggetto.
+<sup>3</sup> Se non sussiste il motivo di divorzio o se l’intesa non è raggiunta, il giudice dà all’attore l’opportunità di motivare l’azione o di completare la motivazione. La procedura prosegue in contraddittorio. Si applica la procedura semplificata.[^218]
 
 ###### Art. 292 Passaggio alla procedura del divorzio su richiesta comune
 
@@ -2617,9 +2749,9 @@ L’azione di divorzio può essere mutata in azione di separazione fintanto che 
 
 ### Capitolo 1: Disposizioni generali
 
-###### Art. 295 Principio
+###### Art. 295[^219] Principio
 
-Le azioni indipendenti si svolgono in procedura semplificata.
+Le azioni indipendenti riguardanti il mantenimento dei figli minorenni e maggiorenni e gli altri interessi dei figli si svolgono in procedura semplificata.
 
 ###### Art. 296 Principio inquisitorio e non vincolatività delle conclusioni delle parti
 
@@ -2639,6 +2771,8 @@ Le azioni indipendenti si svolgono in procedura semplificata.
 
 <sup>1</sup> I figli sono personalmente e appropriatamente sentiti dal giudice o da un terzo incaricato, eccetto che la loro età o altri motivi gravi vi si oppongano.
 
+<sup>1bis</sup> Non è ammesso l’impiego di strumenti elettronici di trasmissione audiovisiva.[^220]
+
 <sup>2</sup> Nel verbale dell’audizione sono registrate soltanto le risultanze essenziali per la decisione. I genitori e il curatore vengono informati su tali risultanze.
 
 <sup>3</sup> Il figlio capace di discernimento può interporre reclamo contro la negata audizione.
@@ -2651,22 +2785,22 @@ Le azioni indipendenti si svolgono in procedura semplificata.
 
 Il giudice esamina se occorra disporre una rappresentanza in particolare nei seguenti casi:
 
-- a.[^140]
+- a.[^221]
   i genitori propongono conclusioni differenti in merito:
   - 1. all’attribuzione dell’autorità parentale,
   - 2. all’attribuzione della custodia,
   - 3. a questioni importanti inerenti alle relazioni personali,
   - 4. alla partecipazione alla cura,
   - 5. al contributo di mantenimento;
-- b.[^141] l’autorità di protezione dei minori o un genitore la chiede;
+- b.[^222] l’autorità di protezione dei minori o un genitore la chiede;
 - c.
   l’audizione dei genitori o del figlio oppure altri motivi:
-  - 1.[^142] fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni dei genitori circa le questioni di cui alla lettera a, oppure
+  - 1.[^223] fanno sorgere notevoli dubbi sull’adeguatezza delle conclusioni comuni dei genitori circa le questioni di cui alla lettera a, oppure
   - 2. inducono a prospettare misure di protezione del figlio.
 
 <sup>3</sup> La rappresentanza è ordinata in ogni caso se il figlio capace di discernimento la chiede. Il figlio può interporre reclamo contro il diniego di istituirla.
 
-###### Art. 300[^143] Competenze del curatore
+###### Art. 300[^224] Competenze del curatore
 
 Il curatore del figlio può proporre conclusioni e presentare impugnazioni ove si tratti delle seguenti questioni:
 
@@ -2683,7 +2817,7 @@ La decisione è comunicata:
 
 - a. ai genitori;
 - b. al figlio, se ha già compiuto i 14 anni;
-- c.[^144]
+- c.[^225]
   all’eventuale curatore, per quanto si tratti di una delle seguenti questioni:
   - 1. attribuzione dell’autorità parentale,
   - 2. attribuzione della custodia,
@@ -2692,7 +2826,7 @@ La decisione è comunicata:
   - 5. contributo di mantenimento,
   - 6. misure di protezione del figlio.
 
-###### Art. 301a[^145] Contributi di mantenimento
+###### Art. 301a[^226] Contributi di mantenimento
 
 Il contratto di mantenimento o la decisione che fissa contributi di mantenimento deve menzionare:
 
@@ -2701,21 +2835,21 @@ Il contratto di mantenimento o la decisione che fissa contributi di mantenimento
 - c. quale importo manca per coprire il debito mantenimento di ciascun figlio;
 - d. se e in quale misura i contributi di mantenimento devono essere adattati alle variazioni del costo della vita.
 
-### Capitolo 2: Procedura sommaria: campo d’applicazione[^146]
+### Capitolo 2: Procedura sommaria: campo d’applicazione[^227]
 
-###### Art. 302 …[^147]
+###### Art. 302 …[^228]
 
 <sup>1</sup>
 
 La procedura sommaria è applicabile segnatamente per:
 
-- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980[^148] sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980[^149] sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
-- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC[^150]);
+- a. le decisioni previste dalla Convenzione dell’Aia del 25 ottobre 1980[^229] sugli aspetti civili del rapimento internazionale dei minori e dalla Convenzione europea del 20 maggio 1980[^230] sul riconoscimento e l’esecuzione delle decisioni in materia di affidamento di minori e sul ristabilimento dell’affidamento;
+- b. il versamento di un contributo speciale per bisogni straordinari e imprevisti del figlio (art. 286 cpv. 3 CC[^231]);
 - c. la diffida ai debitori e la prestazione di garanzie per il mantenimento del figlio, al di fuori di un processo concernente l’obbligo di mantenimento da parte dei genitori (art. 291 e 292 CC).
 
-<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 21 dicembre 2007[^151] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti.
+<sup>2</sup> Sono fatte salve le disposizioni della legge federale del 21 dicembre 2007[^232] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti.
 
-### Capitolo 3: Azione di mantenimento e di paternità[^152]
+### Capitolo 3: Azione di mantenimento e di paternità[^233]
 
 ###### Art. 303 Provvedimenti cautelari
 
@@ -2732,7 +2866,7 @@ Se l’azione di mantenimento è stata promossa assieme a quella di paternità, 
 
 <sup>1</sup> Il giudice competente per l’azione decide anche sul deposito, sul pagamento provvisorio, sul versamento dei contributi depositati e sulla restituzione dei pagamenti provvisori.
 
-<sup>2</sup> Il giudice competente per l’azione di mantenimento decide anche sull’autorità parentale e sulle altre questioni riguardanti i figli.[^153]
+<sup>2</sup> Il giudice competente per l’azione di mantenimento decide anche sull’autorità parentale e sugli altri interessi dei figli. Se il rapporto di filiazione è accertato, i genitori hanno qualità di parte. Il giudice può ripartire i ruoli di parte.[^234]
 
 ## Titolo ottavo: Procedura in materia di unione domestica registrata
 
@@ -2740,9 +2874,9 @@ Se l’azione di mantenimento è stata promossa assieme a quella di paternità, 
 
 ###### Art. 305 Campo d’applicazione
 
-La procedura sommaria è applicabile segnatamente per:[^154]
+La procedura sommaria è applicabile per:[^235]
 
-- a. la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 2004[^155] sull’unione domestica registrata, LUD);
+- a. la determinazione dei contributi pecuniari per il mantenimento e l’ordine ai debitori di un partner di fare i loro pagamenti all’altro (art. 13 cpv. 2 e 3 della legge del 18 giu. 2004[^236] sull’unione domestica registrata, LUD);
 - b. l’autorizzazione a un partner a disporre dell’abitazione comune (art. 14 cpv. 2 LUD);
 - c. l’estensione o la privazione del potere di un partner di rappresentare l’unione domestica (art. 15 cpv. 2 lett. a e 4 LUD);
 - d. l’obbligo d’informazione dei partner sui rispettivi redditi, sostanza e debiti (art. 16 cpv. 2 LUD);
@@ -2761,7 +2895,7 @@ Alla procedura si applicano per analogia gli articoli 272 e 273.
 
 Alla procedura di scioglimento e di annullamento dell’unione domestica registrata si applicano per analogia le disposizioni sulla procedura di divorzio.
 
-### Capitolo 3:[^156] Interessi dei figli nella procedura in materia di unione domestica registrata
+### Capitolo 3:[^237] Interessi dei figli nella procedura in materia di unione domestica registrata
 
 ###### Art. 307a
 
@@ -2790,14 +2924,14 @@ L’appello è improponibile:
 
 - a. contro le decisioni del giudice dell’esecuzione;
 - b.
-  nelle seguenti pratiche a tenore della LEF[^157]:
+  nelle seguenti pratiche a tenore della LEF[^238]:
   - 1. revoca della sospensione (art. 57*d* LEF),
   - 2. ammissione dell’opposizione tardiva (art. 77 LEF),
   - 3. rigetto dell’opposizione (art. 80–84 LEF),
   - 4. annullamento o sospensione dell’esecuzione (art. 85 LEF),
   - 5. ammissione dell’opposizione nell’esecuzione cambiaria (art. 185 LEF),
-  - 6.[^158] sequestro (art. 272 e 278 LEF),
-  - 7.[^159] decisioni che secondo la LEF sono di competenza del giudice del fallimento o del concordato.
+  - 6.[^239] sequestro (art. 272 e 278 LEF),
+  - 7.[^240] decisioni che secondo la LEF sono di competenza del giudice del fallimento o del concordato.
 
 ###### Art. 310 Motivi d’appello
 
@@ -2829,14 +2963,14 @@ Con l’appello possono essere censurati:
 L’appello incidentale decade se:
 
 - a. l’autorità giudiziaria superiore non entra nel merito dell’appello principale;
-- b. l’appello principale è respinto in quanto manifestamente infondato;
+- b.[^241] ...
 - c. l’appello principale è ritirato prima che il giudice inizi a deliberare.
 
 ###### Art. 314 Procedura sommaria
 
-<sup>1</sup> Se è appellata una decisione pronunciata in procedura sommaria, il termine di appello e il termine di risposta sono entrambi di dieci giorni.
+<sup>1</sup> Se è appellata una decisione pronunciata in procedura sommaria, il termine di appello e il termine di risposta sono entrambi di dieci giorni. L’appello incidentale è improponibile.[^242]
 
-<sup>2</sup> L’appello incidentale è improponibile.
+<sup>2</sup> Nelle cause del diritto di famiglia di cui agli articoli 271, 276, 302 e 305 il termine di appello e il termine di risposta sono entrambi di 30 giorni. L’appello incidentale è proponibile.[^243]
 
 #### Sezione 3: Effetti e procedura dell’appello
 
@@ -2844,18 +2978,25 @@ L’appello incidentale decade se:
 
 <sup>1</sup> L’appello preclude, limitatamente alle conclusioni, l’efficacia e l’esecutività della decisione impugnata.
 
-<sup>2</sup> L’autorità giudiziaria superiore può autorizzare l’esecuzione anticipata della decisione impugnata. Se del caso, ordina provvedimenti conservativi o la prestazione di garanzie.
-
-<sup>3</sup> L’effetto sospensivo non può essere tolto se è appellata una decisione costitutiva.
-
-<sup>4</sup>
+<sup>2</sup>
 
 L’appello non ha effetto sospensivo se è appellata una decisione in materia di:
 
 - a. diritto di risposta;
-- b. provvedimenti cautelari.
+- b. provvedimenti cautelari;
+- c. diffida ai debitori;
+- d. prestazione di garanzie per i contributi di mantenimento.[^244]
 
-<sup>5</sup> L’esecuzione di provvedimenti cautelari può essere eccezionalmente sospesa se la parte interessata rischia di subire un pregiudizio difficilmente riparabile.
+<sup>3</sup> L’appello ha sempre effetto sospensivo se è appellata una decisione costitutiva.[^245]
+
+<sup>4</sup>
+
+Se la parte interessata rischia di subire un pregiudizio difficilmente riparabile, l’autorità giudiziaria superiore può, su richiesta:
+
+- a. dichiarare la decisione impugnata eseguibile anticipatamente e, se del caso, ordinare provvedimenti conservativi o la prestazione di garanzie; oppure
+- b. nei casi di cui al capoverso 2, sospendere eccezionalmente l’esecutività della decisione impugnata.[^246]
+
+<sup>5</sup> L’autorità giudiziaria superiore può pronunciarsi già prima della proposizione dell’appello. La sua decisione decade se non è chiesta la motivazione della decisione di prima istanza o se il termine d’impugnazione decorre infruttuosamente.[^247]
 
 ###### Art. 316 Procedura davanti all’autorità giudiziaria superiore
 
@@ -2874,12 +3015,14 @@ Nuovi fatti e nuovi mezzi di prova sono considerati soltanto se:
 - a. vengono immediatamente addotti; e
 - b. dinanzi alla giurisdizione inferiore non era possibile addurli nemmeno con la diligenza ragionevolmente esigibile tenuto conto delle circostanze.
 
+<sup>1bis</sup> Se deve esaminare i fatti d’ufficio, l’autorità giudiziaria superiore considera i nuovi fatti e i nuovi mezzi di prova fino alla deliberazione della sentenza.[^248]
+
 <sup>2</sup>
 
 Una mutazione dell’azione è ammissibile soltanto se:
 
 - a. sono date le premesse di cui all’articolo 227 capoverso 1; e
-- b.[^160] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
+- b.[^249] la mutazione è fondata su nuovi fatti o su nuovi mezzi di prova.
 
 ###### Art. 318 Decisione
 
@@ -2894,7 +3037,7 @@ L’autorità giudiziaria superiore può:
   - 1. non è stata giudicata una parte essenziale dell’azione, oppure
   - 2. i fatti devono essere completati in punti essenziali.
 
-<sup>2</sup> L’autorità giudiziaria superiore notifica la sua decisione con motivazione scritta.
+<sup>2</sup> L’autorità giudiziaria superiore notifica e motiva la sua decisione in applicazione analogica dell’articolo 239.[^250]
 
 <sup>3</sup> Se statuisce essa stessa, l’autorità giudiziaria superiore pronuncia anche sulle spese giudiziarie della procedura di prima istanza.
 
@@ -2922,7 +3065,7 @@ Con il reclamo possono essere censurati:
 
 <sup>1</sup> Il reclamo, scritto e motivato, dev’essere proposto all’autorità giudiziaria superiore entro 30 giorni dalla notificazione della decisione impugnata motivata o dalla notificazione a posteriori della motivazione (art. 239).
 
-<sup>2</sup> Se è impugnata una decisione pronunciata in procedura sommaria o una disposizione ordinatoria processuale, il termine di reclamo è di dieci giorni, salvo che la legge disponga altrimenti.
+<sup>2</sup> Se è impugnata una decisione pronunciata in procedura sommaria o un’altra decisione o disposizione ordinatoria processuale di prima istanza, il termine di reclamo è di dieci giorni, salvo che la legge disponga altrimenti.[^251]
 
 <sup>3</sup> Se è in possesso della parte, la decisione o disposizione impugnata dev’essere allegata.
 
@@ -2946,7 +3089,7 @@ L’autorità giudiziaria superiore può chiedere alla giurisdizione inferiore d
 
 <sup>1</sup> Il reclamo non preclude l’efficacia e l’esecutività della decisione impugnata.
 
-<sup>2</sup> L’autorità giudiziaria superiore può rinviare l’esecuzione della decisione impugnata. Se del caso, ordina provvedimenti conservativi o la prestazione di garanzie.
+<sup>2</sup> L’autorità giudiziaria superiore può, su richiesta, sospendere l’esecutività della decisione impugnata se la parte interessata rischia di subire un pregiudizio difficilmente riparabile. L’autorità giudiziaria superiore può pronunciarsi già prima della proposizione del reclamo. Se del caso, ordina provvedimenti conservativi o la prestazione di garanzie. La sua decisione decade se non è chiesta la motivazione della decisione di prima istanza o se il termine d’impugnazione decorre infruttuosamente.[^252]
 
 ###### Art. 326 Nuove conclusioni, nuovi fatti e nuovi mezzi di prova
 
@@ -2969,13 +3112,13 @@ Se accoglie il reclamo, l’autorità giudiziaria superiore:
 
 <sup>4</sup> Se il reclamo è accolto per ritardata giustizia, l’autorità giudiziaria superiore può impartire alla giurisdizione inferiore un termine per la trattazione della causa.
 
-<sup>5</sup> L’autorità giudiziaria superiore notifica la sua decisione con motivazione scritta.
+<sup>5</sup> L’autorità giudiziaria superiore notifica e motiva la sua decisione in applicazione analogica dell’articolo 239.[^253]
 
-###### Art. 327a[^161] Dichiarazione di esecutività secondo la Convenzione di Lugano
+###### Art. 327a[^254] Dichiarazione di esecutività secondo la Convenzione di Lugano
 
-<sup>1</sup> Se il reclamo è diretto contro una decisione del giudice dell’esecuzione secondo gli articoli 38–52 della Convenzione del 30 ottobre 2007[^162] concernente la competenza giurisdizionale, il riconoscimento e l’esecuzione delle decisioni in materia civile e commerciale (Convenzione di Lugano), l’autorità giudiziaria superiore esamina con cognizione piena i motivi di diniego previsti dalla Convenzione di Lugano.
+<sup>1</sup> Se il reclamo è diretto contro una decisione del giudice dell’esecuzione secondo gli articoli 38–52 della Convenzione del 30 ottobre 2007[^255] concernente la competenza giurisdizionale, il riconoscimento e l’esecuzione delle decisioni in materia civile e commerciale (Convenzione di Lugano), l’autorità giudiziaria superiore esamina con cognizione piena i motivi di diniego previsti dalla Convenzione di Lugano.
 
-<sup>2</sup> Il reclamo ha effetto sospensivo. Sono fatti salvi i provvedimenti conservativi, segnatamente il sequestro secondo l’articolo 271 capoverso 1 numero 6 LEF[^163].
+<sup>2</sup> Il reclamo ha effetto sospensivo. Sono fatti salvi i provvedimenti conservativi, segnatamente il sequestro secondo l’articolo 271 capoverso 1 numero 6 LEF[^256].
 
 <sup>3</sup> Il termine per la proposizione del reclamo contro la dichiarazione di esecutività è retto dall’articolo 43 paragrafo 5 della Convenzione di Lugano.
 
@@ -2987,15 +3130,16 @@ Se accoglie il reclamo, l’autorità giudiziaria superiore:
 
 Una parte può chiedere al giudice che ha statuito sulla causa in ultima istanza la revisione della decisione passata in giudicato se:
 
-- a. ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura, esclusi i fatti e mezzi di prova sorti dopo la decisione;
+- a.[^257] ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura nonostante abbia usato la dovuta attenzione, esclusi i fatti e mezzi di prova sorti dopo la decisione;
 - b. da un procedimento penale risulta che la decisione a lei sfavorevole è stata influenzata da un crimine o da un delitto; non occorre che sia stata pronunciata una condanna dal giudice penale; se il procedimento penale non può essere esperito, la prova può essere addotta in altro modo;
-- c. fa valere che l’acquiescenza, la desistenza o la transazione giudiziaria è inefficace.
+- c.[^258] fa valere che l’acquiescenza, la desistenza o la transazione giudiziaria è inefficace per vizi formali o materiali;
+- d.[^259] ha scoperto un motivo di ricusazione soltanto dopo la chiusura del procedi-mento e non dispone di nessun altro mezzo di impugnazione.
 
 <sup>2</sup>
 
-La revisione può essere chiesta per violazione della Convenzione europea del 4 novembre 1950[^164] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
+La revisione può essere chiesta per violazione della Convenzione europea del 4 novembre 1950[^260] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) se:
 
-- a.[^165] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
+- a.[^261] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimuovere la violazione.
 
@@ -3013,7 +3157,7 @@ Se la domanda di revisione non risulta manifestamente inammissibile o manifestam
 
 <sup>1</sup> La domanda di revisione non preclude l’efficacia e l’esecutività della decisione impugnata.
 
-<sup>2</sup> Il giudice può differire l’esecuzione della decisione impugnata. Se del caso ordina provvedimenti conservativi o la prestazione di garanzie.
+<sup>2</sup> Il giudice può sospendere l’esecutività della decisione impugnata.[^262] Se del caso ordina provvedimenti conservativi o la prestazione di garanzie.
 
 ###### Art. 332 Decisione sulla domanda di revisione
 
@@ -3047,9 +3191,9 @@ La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 
 <sup>1</sup> Le decisioni sono eseguite secondo le disposizioni del presente capitolo.
 
-<sup>2</sup> Se concernono pagamenti in denaro o la prestazione di garanzie, le decisioni sono eseguite secondo le disposizioni della LEF[^166].
+<sup>2</sup> Se concernono pagamenti in denaro o la prestazione di garanzie, le decisioni sono eseguite secondo le disposizioni della LEF[^263].
 
-<sup>3</sup> Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni straniere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la LDIP[^167] dispongano altrimenti.
+<sup>3</sup> Il riconoscimento, la dichiarazione di esecutività e l’esecuzione di decisioni straniere sono regolati dal presente capitolo, eccetto che un trattato internazionale o la LDIP[^264] dispongano altrimenti.
 
 ###### Art. 336 Esecutività
 
@@ -3057,10 +3201,12 @@ La decisione sulla domanda di revisione è impugnabile mediante reclamo.
 
 Una decisione è esecutiva se:
 
-- a. è passata in giudicato e il giudice non ha sospeso l’esecuzione (art. 325 cpv. 2 e 331 cpv. 2); oppure
+- a.[^265] è passata in giudicato e il giudice non ne ha sospeso l’esecutività (art. 315 cpv. 4, 325 cpv. 2 e 331 cpv. 2); oppure
 - b. pur non essendo ancora passata in giudicato, è stata dichiarata eseguibile anticipatamente.
 
 <sup>2</sup> A richiesta, il giudice che ha preso la decisione da eseguire ne attesta l’esecutività.
+
+<sup>3</sup> Una decisione notificata senza motivazione scritta (art. 239) è esecutiva alle condizioni di cui al capoverso 1.[^266]
 
 ###### Art. 337 Esecuzione diretta
 
@@ -3086,7 +3232,7 @@ Una decisione è esecutiva se:
 
 <sup>2</sup> Il giudice decide in procedura sommaria.
 
-###### Art. 340[^168] Provvedimenti conservativi
+###### Art. 340[^267] Provvedimenti conservativi
 
 Il giudice dell’esecuzione può ordinare provvedimenti conservativi, se necessario anche senza sentire preventivamente la controparte.
 
@@ -3108,13 +3254,13 @@ La decisione in merito a una prestazione condizionata o dipendente da una contro
 
 Se la decisione impone un obbligo di fare, omettere o tollerare, il giudice dell’esecuzione può ordinare:
 
-- a. una comminatoria penale secondo l’articolo 292 CP[^169];
+- a. una comminatoria penale secondo l’articolo 292 CP[^268];
 - b. una multa disciplinare fino a 5000 franchi;
 - c. una multa disciplinare fino a 1000 franchi per ogni giorno d’inadempimento;
 - d. misure coercitive come il ritiro di una cosa mobile o lo sgombero di un fondo; oppure
 - e. l’adempimento sostitutivo.
 
-<sup>1bis</sup> Se la decisione prevede un divieto secondo l’articolo 28*b*CC[^170], il giudice dell’esecuzione può, ad istanza dell’attore, ordinare una sorveglianza elettronica secondo l’articolo 28*c* CC.[^171]
+<sup>1bis</sup> Se la decisione prevede un divieto secondo l’articolo 28*b*CC[^269], il giudice dell’esecuzione può, ad istanza dell’attore, ordinare una sorveglianza elettronica secondo l’articolo 28*c* CC.[^270]
 
 <sup>2</sup> La parte soccombente e i terzi devono fornire le necessarie informazioni e tollerare le necessarie ispezioni.
 
@@ -3159,15 +3305,15 @@ Un documento pubblico avente per oggetto prestazioni di qualsiasi genere può es
 
 Non sono direttamente esecutivi i documenti concernenti prestazioni:
 
-- a. secondo la legge del 24 marzo 1995[^172] sulla parità dei sessi;
+- a. secondo la legge del 24 marzo 1995[^271] sulla parità dei sessi;
 - b. inerenti alla locazione o all’affitto di locali d’abitazione e commerciali, nonché all’affitto agricolo;
-- c. secondo la legge del 17 dicembre 1993[^173] sulla partecipazione;
-- d. inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989[^174] sul collocamento;
+- c. secondo la legge del 17 dicembre 1993[^272] sulla partecipazione;
+- d. inerenti a rapporti di lavoro e alla legge del 6 ottobre 1989[^273] sul collocamento;
 - e. inerenti a contratti conclusi con consumatori (art. 32).
 
 ###### Art. 349 Documenti concernenti prestazioni in denaro
 
-I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF[^175].
+I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli definitivi di rigetto dell’opposizione secondo gli articoli 80 e 81 LEF[^274].
 
 ###### Art. 350 Documenti concernenti prestazioni non pecuniarie
 
@@ -3191,9 +3337,9 @@ I documenti esecutivi concernenti prestazioni in denaro sono considerati titoli 
 
 ###### Art. 353 Campo d’applicazione
 
-<sup>1</sup> Le disposizioni del presente titolo si applicano ai procedimenti davanti ai tribunali arbitrali con sede in Svizzera, per quanto non siano applicabili le disposizioni del capitolo 12 LDIP[^176].
+<sup>1</sup> Le disposizioni del presente titolo si applicano ai procedimenti davanti ai tribunali arbitrali con sede in Svizzera, per quanto non siano applicabili le disposizioni del capitolo 12 LDIP[^275].
 
-<sup>2</sup> Le parti possono escludere l’applicabilità delle presenti disposizioni sull’arbitrato mediante una dichiarazione nel patto d’arbitrato o in un accordo successivo e convenire di applicare le disposizioni del capitolo 12 LDIP. Tale dichiarazione richiede la forma di cui all’articolo 358.[^177]
+<sup>2</sup> Le parti possono escludere l’applicabilità delle presenti disposizioni sull’arbitrato mediante una dichiarazione nel patto d’arbitrato o in un accordo successivo e convenire di applicare le disposizioni del capitolo 12 LDIP. Tale dichiarazione richiede la forma di cui all’articolo 358.[^276]
 
 ###### Art. 354 Arbitrabilità
 
@@ -3226,9 +3372,9 @@ Un altro tribunale o un tribunale composto in altro modo, designato dal Cantone 
 - b. prorogare il mandato del tribunale arbitrale;
 - c. prestare concorso al tribunale arbitrale per procedere ad atti procedurali.
 
-<sup>3</sup> Il tribunale statale competente decide in procedura sommaria, salvo nei casi di cui al capoverso 1 lettera a.[^178]
+<sup>3</sup> Il tribunale statale competente decide in procedura sommaria, salvo nei casi di cui al capoverso 1 lettera a.[^277] L’articolo 251*a* capoverso 2 è applicabile.[^278]
 
-## Titolo secondo: Patto e clausole d’arbitrato[^179]
+## Titolo secondo: Patto e clausole d’arbitrato[^279]
 
 ###### Art. 357 Oggetto
 
@@ -3240,7 +3386,7 @@ Un altro tribunale o un tribunale composto in altro modo, designato dal Cantone 
 
 <sup>1</sup> Il patto d’arbitrato dev’essere stipulato per scritto o in un’altra forma che consenta la prova per testo.
 
-<sup>2</sup> Alle clausole di arbitrato previste in negozi giuridici unilaterali o in statuti si applicano per analogia le disposizioni della presente Parte.[^180]
+<sup>2</sup> Alle clausole di arbitrato previste in negozi giuridici unilaterali o in statuti si applicano per analogia le disposizioni della presente Parte.[^280]
 
 ###### Art. 359 Contestata competenza del tribunale arbitrale
 
@@ -3321,7 +3467,7 @@ Un arbitro può essere ricusato se:
 - b. vi è un motivo di ricusazione contemplato dall’ordinamento procedurale convenuto dalle parti; oppure
 - c. sussistono dubbi legittimi quanto alla sua indipendenza o imparzialità.
 
-<sup>2</sup> Una parte può ricusare un arbitro da lei designato, o alla cui designazione ha partecipato, soltanto per motivi di cui è venuta a conoscenza dopo la designazione nonostante abbia usato la dovuta attenzione.[^181] Il motivo di ricusazione dev’essere comunicato senza indugio al tribunale arbitrale e all’altra parte.
+<sup>2</sup> Una parte può ricusare un arbitro da lei designato, o alla cui designazione ha partecipato, soltanto per motivi di cui è venuta a conoscenza dopo la designazione nonostante abbia usato la dovuta attenzione.[^281] Il motivo di ricusazione dev’essere comunicato senza indugio al tribunale arbitrale e all’altra parte.
 
 ###### Art. 368 Ricusazione del tribunale arbitrale
 
@@ -3335,9 +3481,9 @@ Un arbitro può essere ricusato se:
 
 <sup>1</sup> Le parti possono accordarsi liberamente sulla procedura di ricusazione.
 
-<sup>2</sup> Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusazione, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui la parte instante è venuta a conoscenza del motivo di ricusazione o avrebbe potuto venirne a conoscenza usando la dovuta attenzione.[^182]
+<sup>2</sup> Salvo diversa pattuizione delle parti e purché il procedimento arbitrale non sia ancora concluso, l’istanza di ricusazione, scritta e motivata, dev’essere proposta all’arbitro ricusato e comunicata agli altri arbitri entro 30 giorni dal momento in cui la parte instante è venuta a conoscenza del motivo di ricusazione o avrebbe potuto venirne a conoscenza usando la dovuta attenzione.[^282]
 
-<sup>3</sup> La parte instante può, entro 30 giorni dal deposito dell’istanza di ricusazione, rivolgersi all’ente designato dalle parti oppure, se un tale ente non è stato previsto, chiedere di pronunciarsi al tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^183]
+<sup>3</sup> La parte instante può, entro 30 giorni dal deposito dell’istanza di ricusazione, rivolgersi all’ente designato dalle parti oppure, se un tale ente non è stato previsto, chiedere di pronunciarsi al tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^283]
 
 <sup>4</sup> Se le parti non hanno pattuito altrimenti, durante l’esame dell’istanza di ricusazione il tribunale arbitrale può continuare la procedura fino e compresa la pronuncia del lodo, senza escludere l’arbitro ricusato.
 
@@ -3345,9 +3491,9 @@ Un arbitro può essere ricusato se:
 
 ###### Art. 370 Destituzione
 
-<sup>1</sup> Ciascun arbitro può essere destituito per accordo scritto tra le parti.
+<sup>1</sup> Ciascun arbitro può essere destituito per accordo tra le parti. L’accordo soggiace alla forma richiesta per il patto d’arbitrato.[^284]
 
-<sup>2</sup> Salvo diversa pattuizione delle parti, se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, su richiesta di una parte questi può essere destituito dall’ente designato dalle parti oppure, se un tale ente non è stato previsto, dal tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^184]
+<sup>2</sup> Salvo diversa pattuizione delle parti, se un arbitro non si dimostra in grado di adempiere i suoi compiti in un termine utile o di agire con la cura richiesta dalle circostanze, su richiesta di una parte questi può essere destituito dall’ente designato dalle parti oppure, se un tale ente non è stato previsto, dal tribunale statale competente ai sensi dell’articolo 356 capoverso 2.[^285]
 
 <sup>3</sup> All’impugnazione di una tale decisione si applica l’articolo 369 capoverso 5.
 
@@ -3372,7 +3518,7 @@ Il procedimento arbitrale è pendente:
 - a. appena una parte adisce il tribunale arbitrale designato nel patto d’arbitrato; oppure
 - b. in mancanza di tale designazione, appena una parte avvia la procedura di costituzione del tribunale arbitrale oppure la preventiva procedura di conciliazione pattuita dalle parti.
 
-<sup>2</sup> Se davanti a un tribunale statale e a un tribunale arbitrale sono pendenti, tra le medesime parti, cause concernenti il medesimo oggetto litigioso, il tribunale successivamente adito sospende la procedura finché il tribunale preventivamente adito abbia deciso sulla sua competenza.
+<sup>2</sup> ...[^286]
 
 ###### Art. 373 Regole generali di procedura
 
@@ -3392,13 +3538,13 @@ Le parti possono regolare la procedura arbitrale:
 
 <sup>5</sup> Ogni parte può farsi rappresentare.
 
-<sup>6</sup> Le violazioni di regole di procedura devono essere eccepite non appena siano state accertate o sia possibile accertarle usando la dovuta attenzione, pena la perenzione.[^185]
+<sup>6</sup> Le violazioni di regole di procedura devono essere eccepite non appena siano state accertate o sia possibile accertarle usando la dovuta attenzione, pena la perenzione.[^287]
 
 ###### Art. 374 Provvedimenti cautelari, garanzie e risarcimento dei danni
 
 <sup>1</sup> Il tribunale statale o, salvo diversa pattuizione delle parti, il tribunale arbitrale può, ad istanza di parte, ordinare provvedimenti cautelari, compresi quelli per assicurare i mezzi di prova.
 
-<sup>2</sup> Se la persona contro cui è ordinato il provvedimento del tribunale arbitrale non vi si sottopone spontaneamente, il tribunale statale, su richiesta del tribunale arbitrale o ad istanza di parte, prende le necessarie disposizioni; l’istanza di parte richiede il consenso del tribunale arbitrale.
+<sup>2</sup> Se la parte contro cui è ordinato il provvedimento del tribunale arbitrale non vi si sottopone spontaneamente, il tribunale statale, su richiesta del tribunale arbitrale o ad istanza di parte, prende le necessarie disposizioni.[^288]
 
 <sup>3</sup> Se vi è da temere un danno per l’altra parte, il tribunale arbitrale o statale può subordinare i provvedimenti cautelari alla prestazione di garanzie.
 
@@ -3518,7 +3664,7 @@ Ogni parte può chiedere al tribunale arbitrale di:
 
 <sup>2</sup> La richiesta dev’essere presentata al tribunale arbitrale entro 30 giorni dalla scoperta dell’errore o dell’esigenza di interpretazione o di completamento di alcune parti del lodo, in ogni caso però entro un anno dalla notificazione del lodo.
 
-<sup>3</sup> La richiesta non sospende i termini d’impugnazione. Per la parte del lodo rettifi-cata, interpretata o completata decorre un nuovo termine d’impugnazione.[^186]
+<sup>3</sup> La richiesta non sospende i termini d’impugnazione. Per la parte del lodo rettifi-cata, interpretata o completata decorre un nuovo termine d’impugnazione.[^289]
 
 ## Titolo settimo: Mezzi d’impugnazione
 
@@ -3528,7 +3674,7 @@ Ogni parte può chiedere al tribunale arbitrale di:
 
 <sup>1</sup> Il lodo è impugnabile mediante ricorso al Tribunale federale.
 
-<sup>2</sup> La procedura è retta dalle disposizioni della legge del 17 giugno 2005[^187] sul Tribunale federale, salvo che il presente capitolo disponga altrimenti.
+<sup>2</sup> La procedura è retta dalle disposizioni della legge del 17 giugno 2005[^290] sul Tribunale federale, salvo che il presente capitolo disponga altrimenti.
 
 ###### Art. 390 Ricorso al tribunale cantonale
 
@@ -3566,7 +3712,7 @@ L’autorità di ricorso, sentite le parti, può rinviare il lodo al tribunale a
 
 <sup>1</sup> Se il lodo non è rinviato al tribunale arbitrale oppure se non è rettificato o completato da quest’ultimo nel termine assegnatogli, l’autorità di ricorso pronuncia sul ricorso e, se l’accoglie, annulla il lodo.
 
-<sup>2</sup> Se il lodo è annullato, il tribunale arbitrale decide di nuovo fondandosi sui considerandi del giudizio di rinvio. Se il tribunale arbitrale non è più al completo, è applicabile l’articolo 371.[^188]
+<sup>2</sup> Se il lodo è annullato, il tribunale arbitrale decide di nuovo fondandosi sui considerandi del giudizio di rinvio. Se il tribunale arbitrale non è più al completo, è applicabile l’articolo 371.[^291]
 
 <sup>3</sup> L’annullamento può limitarsi a singole parti del lodo, salvo che le altre dipendano da queste.
 
@@ -3580,16 +3726,16 @@ L’autorità di ricorso, sentite le parti, può rinviare il lodo al tribunale a
 
 Una parte può chiedere la revisione del lodo al tribunale statale competente secondo l’articolo 356 capoverso 1 se:
 
-- a. ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura, esclusi i fatti e mezzi di prova sorti dopo la pronuncia del lodo;
+- a.[^292] ha successivamente appreso fatti rilevanti o trovato mezzi di prova decisivi che non ha potuto allegare nella precedente procedura nonostante abbia usato la dovuta attenzione, esclusi i fatti e mezzi di prova sorti dopo la pronuncia del lodo;
 - b. da un procedimento penale risulta che il lodo a lei sfavorevole è stato influenzato da un crimine o da un delitto; non occorre che sia stata pronunciata una condanna dal giudice penale; se il procedimento penale non può essere esperito, la prova può essere addotta in altro modo;
 - c. fa valere che l’acquiescenza, la desistenza o la transazione arbitrale è inefficace;
-- d.[^189] un motivo di ricusazione ai sensi dell’articolo 367 capoverso 1 lettera c è stato scoperto, nonostante sia stata usata la dovuta attenzione, soltanto dopo la chiusura del procedimento arbitrale, sempre che non si disponga di un altro mezzo d’impugnazione.
+- d.[^293] un motivo di ricusazione ai sensi dell’articolo 367 capoverso 1 lettera c è stato scoperto, nonostante sia stata usata la dovuta attenzione, soltanto dopo la chiusura del procedimento arbitrale, sempre che non si disponga di un altro mezzo d’impugnazione.
 
 <sup>2</sup>
 
-La revisione può essere chiesta per violazione della CEDU[^190] se:
+La revisione può essere chiesta per violazione della CEDU[^294] se:
 
-- a.[^191] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
+- a.[^295] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva (art. 44 CEDU) che la CEDU o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU);
 - b. un indennizzo è inadatto a compensare le conseguenze della violazione; e
 - c. la revisione è necessaria per rimuovere la violazione.
 
@@ -3619,13 +3765,19 @@ Alla procedura si applicano gli articoli 330 e 331.
 
 <sup>2</sup> Esso mette a disposizione i moduli per i documenti giudiziari e per gli atti scritti delle parti. I moduli per gli atti scritti delle parti devono essere concepiti in modo da poter essere compilati anche da una parte non esperta in fatto di diritto.
 
-<sup>3</sup> Il Consiglio federale può delegare all’Ufficio federale di giustizia l’emanazione di norme amministrative e tecniche.
+<sup>2bis</sup> Mette a disposizione del pubblico informazioni sulle spese giudiziarie, nonché sulle possibilità di gratuito patrocinio e di finanziamento del processo.[^296]
+
+<sup>3</sup> Il Consiglio federale può delegare all’Ufficio federale di giustizia la competenza di emanare norme amministrative e tecniche, nonché quella di informare il pubblico e di mettere moduli a sua disposizione. [^297]
 
 ###### Art. 401 Progetti pilota
 
 <sup>1</sup> Con il benestare del Consiglio federale i Cantoni possono attuare progetti pilota nel settore del diritto processuale civile.
 
 <sup>2</sup> Il Consiglio federale può delegare la competenza di concedere il benestare all’Ufficio federale di giustizia.
+
+###### Art. 401a[^298] Statistiche e numero di casi
+
+La Confederazione e i Cantoni provvedono assieme ai tribunali all’allestimento di statistiche sufficienti sul numero di casi e sugli indicatori relativi all’applicazione della presente legge, segnatamente sul numero, la natura, la materia, la durata e i costi dei procedimenti.
 
 ## Titolo secondo: Adeguamento di leggi
 
@@ -3639,7 +3791,7 @@ Il coordinamento di disposizioni di altri nuovi atti normativi con il presente C
 
 ## Titolo terzo: Disposizioni transitorie
 
-### Capitolo 1: Disposizioni transitorie del 19 dicembre 2008[^192]
+### Capitolo 1: Disposizioni transitorie del 19 dicembre 2008[^299]
 
 ###### Art. 404 Applicabilità del diritto previgente
 
@@ -3667,13 +3819,13 @@ La validità di una proroga di foro si determina in base al diritto in vigore al
 
 <sup>4</sup> Ai procedimenti davanti al tribunale statale competente ai sensi dell’articolo 356, se già pendenti al momento dell’entrata in vigore del presente Codice, continua ad applicarsi il diritto previgente.
 
-### Capitolo 2:[^193] Disposizione transitoria della modifica del 28 settembre 2012
+### Capitolo 2:[^300] Disposizione transitoria della modifica del 28 settembre 2012
 
 ###### Art. 407a
 
 Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del 28 settembre 2012 del presente Codice gli atti procedurali compiuti dall’entrata in vigore della stessa sono retti dal nuovo diritto.
 
-### Capitolo 3:[^194] Disposizione transitoria della modifica del 20 marzo 2015
+### Capitolo 3:[^301] Disposizione transitoria della modifica del 20 marzo 2015
 
 ###### Art. 407b
 
@@ -3681,7 +3833,7 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della decisione che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-### Capitolo 4:[^195] Disposizione transitoria della modifica del 19 giugno 2015
+### Capitolo 4:[^302] Disposizione transitoria della modifica del 19 giugno 2015
 
 ###### Art. 407c
 
@@ -3689,17 +3841,23 @@ Nei procedimenti pendenti al momento dell’entrata in vigore della modifica del
 
 <sup>2</sup> Le parti possono presentare nuove conclusioni sulle questioni toccate dal cambiamento del diritto applicabile; i punti della sentenza che non sono stati impugnati rimangono vincolanti, a meno che siano così strettamente connessi con le conclusioni non ancora giudicate da giustificare una decisione complessiva.
 
-### Capitolo 5:[^196] Disposizione transitoria della modifica del 14 dicembre 2018
+### Capitolo 5:[^303] Disposizione transitoria della modifica del 14 dicembre 2018
 
 ###### Art. 407d
 
 I procedimenti pendenti al momento dell’entrata in vigore della modifica del 14 dicembre 2018 sono retti dal nuovo diritto.
 
-### Capitolo 6:[^197] Disposizione transitoria della modifica del 25 settembre 2020
+### Capitolo 6:[^304] Disposizione transitoria della modifica del 25 settembre 2020
 
 ###### Art. 407e
 
 Le procedure pendenti al momento dell’entrata in vigore della modifica del 25 settembre 2020 sono rette dal nuovo diritto.
+
+### Capitolo 7:[^305] Disposizione transitoria della modifica del 17 marzo 2023
+
+###### Art. 407f
+
+Gli articoli 8 capoverso 2 secondo periodo, 63 capoverso 1, 118 capoverso 2 secondo periodo, 141*a*, 141*b*, 143 capoverso 1<sup>bis</sup>, 149, 167*a*, 170*a*, 176 capoverso 3, 176*a*, 177, 187 capoversi 1 terzo periodo e 2, 193, 198 lettere b<sup>bis</sup>, f, h e i, 199 capoverso 3, 206 capoverso 4, 210 capoverso 1, frase introduttiva e lettera c, 239 capoverso 1, 298 capoverso 1<sup>bis</sup>, 315 capoversi 2–5, 317 capoverso 1<sup>bis</sup>, 318 capoverso 2, 325 capoverso 2, 327 capoverso 5 e 336 capoversi 1 e 3 si applicano anche ai procedimenti pendenti al momento dell’entrata in vigore della modifica del 17 marzo 2023.
 
 ## Titolo quarto: Referendum ed entrata in vigore
 
@@ -3709,7 +3867,7 @@ Le procedure pendenti al momento dell’entrata in vigore della modifica del 25 
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2011[^198]
+Data dell’entrata in vigore: 1° gennaio 2011[^306]
 
 Allegato 1
 
@@ -3719,13 +3877,13 @@ Allegato 1
 
 ## I. Abrogazione
 
-La legge del 24 marzo 2000[^199] sul foro è abrogata.
+La legge del 24 marzo 2000[^307] sul foro è abrogata.
 
 ## II. Modifica
 
 Le leggi federali qui appresso sono modificate come segue:
 
-…[^200]
+…[^308]
 
 Allegato 2
 
@@ -3735,222 +3893,330 @@ Allegato 2
 
 ## 1. Coordinamento del Codice di procedura civile con la nuova legge federale sulla responsabilità civile in materia nucleare
 
-*Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 giugno 2008*[^201]*sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008* *(CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la legge federale del 13 giugno 2008*[^309]*sulla responsabilità civile in materia nucleare (nuova LRCN) o il Codice di procedura civile del 19 dicembre 2008* *(CPC), alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
 
-… [^202]
+… [^310]
 
 ## 2. Coordinamento del numero 19 dell’allegato 1 CPC con la nuova LRCN
 
-*Indipendentemente dal fatto che entri prima in vigore la nuova LRCN*[^203]*o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.*
+*Indipendentemente dal fatto che entri prima in vigore la nuova LRCN*[^311]*o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il numero 19 dell’allegato 1 CPC diverrà privo d’oggetto e la nuova LRCN risulterà modificata conformemente al numero 20 dell’allegato 1 CPC.*
 
 ## 3. Coordinamento con la modifica del CC del 19 dicembre 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione)
 
-*Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008*[^204]*(Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
+*Indipendentemente dal fatto che entri prima in vigore la modifica del CC del 19 dicembre 2008*[^312]*(Protezione degli adulti, diritto delle persone e diritto della filiazione) o il CPC, alla seconda di queste entrate in vigore o in caso di entrata in vigore simultanea delle due leggi, il CPC sarà modificato come segue:*
 
-… [^205]
+… [^313]
 
 [^1]: RS 101
 [^2]: FF 2006 6593
 [^3]: RS 291
 [^4]: RS 241
 [^5]: Nuovo testo giusta l’all. 2 n. 1, in vigore dal 1° gen. 2022 (RU 2010 1739; FF 2006 6593; RU 2022 43; FF 2007 5397).
-[^6]: RS 732.44; FF 2008 4673
-[^7]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
-[^8]: RS 220
-[^9]: Nuovo testo giusta l’all. n. II 4 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
-[^10]: RS 951.31
-[^11]: RS 958.1
-[^12]: RS 954.1
-[^13]: Introdotta dall’all. 3 n. II 3 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425).
-[^14]: RS 232.21
-[^15]: RS 232.22
-[^16]: RS 232.23
-[^17]: RS 832.10
-[^18]: RS 210
-[^19]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^20]: RS 235.1
-[^21]: RS 210
-[^22]: RS 823.11
-[^23]: RS 741.01
-[^24]: Introdotto dall’all. 2 n. 1, in vigore dal 1° gen. 2022 (RU 2010 1739; FF 2006 6593; RU 2022 43; FF 2007 5397).
-[^25]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^26]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^27]: Abrogato dal n. II 1 della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109).
-[^28]: RS 221.301
-[^29]: RS 220
-[^30]: RS 281.1
-[^31]: RS 281.1
-[^32]: RS 281.1
-[^33]: RS 935.61
-[^34]: RS 281.1
-[^35]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-[^36]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^37]: RS 235.1
-[^38]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^39]: RS 151.1
-[^40]: RS 151.3
-[^41]: RS 823.11
-[^42]: RS 822.14
-[^43]: RS 832.10
-[^44]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^45]: RS 235.1
-[^46]: RS 151.1
-[^47]: RS 151.3
-[^48]: RS 823.11
-[^49]: RS 822.14
-[^50]: RS 832.10
-[^51]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
-[^52]: RS 210
-[^53]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^54]: RS 235.1
-[^55]: RS 210
-[^56]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
-[^57]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
-[^58]: RS 943.03
-[^59]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
-[^60]: RS 943.03
-[^61]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
-[^62]: RS 281.1
-[^63]: Nuovo testo giusta n. I 4 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
-[^64]: RS 935.62
-[^65]: RS 311.0
-[^66]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-[^67]: RS 311.0
-[^68]: Nuovo testo giusta l’all. 1 n. 5 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 (RU 2022 232, 750; FF 2017 2563).
-[^69]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^70]: RS 311.0
-[^71]: RS 311.0
-[^72]: Nuovo testo giusta il n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^73]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^74]: RS 311.0
-[^75]: RS 311.0
-[^76]: L’autorità giudiziaria svizzera territorialmente competente per le commissioni rogatorie può essere trovata in internet al seguente indirizzo: www.elorge.admin.ch.
-[^77]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
-[^78]: RS 210
-[^79]: Introdotta dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^80]: RS 210
-[^81]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
-[^82]: RS 281.1
-[^83]: RS 151.1
-[^84]: RS 151.1
-[^85]: RS 151.1
-[^86]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^87]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
-[^88]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
-[^89]: RS 173.110
-[^90]: RS 151.1
-[^91]: Nuovo testo giusta il n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
-[^92]: RS 210
-[^93]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^94]: RS 235.1
-[^95]: RS 822.14
-[^96]: RS 832.10
-[^97]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-[^98]: Abrogata dall’all. 2 n. 3, con effetto dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-[^99]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^100]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
-[^101]: RS 220
-[^102]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^103]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^104]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
-[^105]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
-[^106]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
-[^107]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
-[^108]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
-[^109]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
-[^110]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
-[^111]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109, 110; FF 2017 325).
-[^112]: RS 281.1
-[^113]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^114]: RS 291
-[^115]: RS 281.1
-[^116]: RS 210
-[^117]: RS 232.14
-[^118]: RS 281.1
-[^119]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^120]: RS 210
-[^121]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^122]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^123]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^124]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^125]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^126]: RS 210
-[^127]: RS 831.42
-[^128]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^129]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^130]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^131]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^132]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^133]: RS 210
-[^134]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^135]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
-[^136]: RS 210
-[^137]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
-[^138]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
-[^139]: RS 210
-[^140]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^141]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
-[^142]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^143]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^144]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^145]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^146]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^147]: Abrogata dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^148]: RS 0.211.230.02
-[^149]: RS 0.211.230.01
-[^150]: RS 210
-[^151]: RS 211.222.32
-[^152]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^153]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^154]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
-[^155]: RS 211.231
-[^156]: Introdotto dall’all. n. 2 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^157]: RS 281.1
-[^158]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^159]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^160]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
-[^161]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^162]: RS 0.275.12
-[^163]: RS 281.1
-[^164]: RS 0.101
-[^165]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
-[^166]: RS 281.1
-[^167]: RS 291
-[^168]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-[^169]: RS 311.0
-[^170]: RS 210
-[^171]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° gen. 2022 (RU 2019 2273; FF 2017 6267).
-[^172]: RS 151.1
-[^173]: RS 822.14
-[^174]: RS 823.11
-[^175]: RS 281.1
-[^176]: RS 291
-[^177]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^178]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^179]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^180]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^181]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^182]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^183]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^184]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^185]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^186]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^187]: RS 173.110
-[^188]: Per. introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^189]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
-[^190]: RS 0.101
-[^191]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
-[^192]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^193]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
-[^194]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
-[^195]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
-[^196]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
-[^197]: Introdotto dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^198]: DCF del 31 mar. 2010.
-[^199]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2]
-[^200]: Le mod. possono essere consultate alla RU 2010 1739.
-[^201]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
-[^202]: Le mod. possono essere consultate alla RU 2010 1739.
-[^203]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
-[^204]: RS 210
-[^205]: Le mod. possono essere consultate alla RU 2010 1739.
+[^6]: RS 732.44
+[^7]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^8]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^9]: RS 220
+[^10]: Nuovo testo giusta l’all. n. II 4 della LF del 15 giu. 2018 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2018 5247, 2019 4631; FF 2015 7293).
+[^11]: RS 951.31
+[^12]: RS 958.1
+[^13]: RS 954.1
+[^14]: Introdotta dall’all. 3 n. II 3 della L del 21 giu. 2013 sulla protezione degli stemmi, in vigore dal 1° gen. 2017 (RU 2015 3679; FF 2009 7425).
+[^15]: RS 232.21
+[^16]: RS 232.22
+[^17]: RS 232.23
+[^18]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^19]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^20]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^21]: RS 823.11
+[^22]: RS 151.1
+[^23]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^24]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^25]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^26]: RS 832.10
+[^27]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^28]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^29]: RS 210
+[^30]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^31]: RS 235.1
+[^32]: RS 210
+[^33]: RS 823.11
+[^34]: RS 741.01
+[^35]: Introdotto dall’all. 2 n. 1, in vigore dal 1° gen. 2022 (RU 2010 1739; FF 2006 6593; RU 2022 43; FF 2007 5397).
+[^36]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
+[^37]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
+[^38]: Abrogato dal n. II 1 della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103; FF 2011 6109).
+[^39]: RS 221.301
+[^40]: RS 220
+[^41]: RS 281.1
+[^42]: RS 281.1
+[^43]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^44]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^45]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^46]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^47]: RS 281.1
+[^48]: RS 935.61
+[^49]: RS 281.1
+[^50]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
+[^51]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^52]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^53]: Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^54]: Terzo per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^55]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^56]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^57]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^58]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^59]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^60]: RS 281.1
+[^61]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^62]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^63]: RS 235.1
+[^64]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^65]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
+[^66]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^67]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^68]: RS 151.1
+[^69]: RS 151.3
+[^70]: RS 823.11
+[^71]: RS 822.14
+[^72]: RS 832.10
+[^73]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^74]: RS 235.1
+[^75]: RS 151.1
+[^76]: RS 151.3
+[^77]: RS 823.11
+[^78]: RS 822.14
+[^79]: RS 832.10
+[^80]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^81]: RS 210
+[^82]: Introdotta dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^83]: RS 235.1
+[^84]: RS 210
+[^85]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^86]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^87]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^88]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^89]: RS 943.03
+[^90]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^91]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^92]: RS 943.03
+[^93]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^94]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^95]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^96]: Nuovo testo giusta l’all. n. II 5 della L del 18 mar. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4651; FF 2014 913).
+[^97]: RS 281.1
+[^98]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^99]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^100]: Nuovo testo giusta n. I 4 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
+[^101]: RS 935.62
+[^102]: RS 311.0
+[^103]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
+[^104]: RS 311.0
+[^105]: Nuovo testo giusta l’all. 1 n. 5 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 (RU 2022 232, 750; FF 2017 2563).
+[^106]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^107]: RS 311.0
+[^108]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^109]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^110]: RS 311.0
+[^111]: Nuovo testo giusta il n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^112]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione) (RU 2013 851; FF 2012 5043 5055). Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^113]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^114]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^115]: RS 311.0
+[^116]: Terzo per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^117]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^118]: RS 311.0
+[^119]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^120]: L’autorità giudiziaria svizzera territorialmente competente per le commissioni rogatorie può essere trovata in internet al seguente indirizzo: www.elorge.admin.ch.
+[^121]: Introdotta dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza (RU 2019 2273; FF 2017 6267). Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^122]: RS 210
+[^123]: Introdotta dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio) (RU 2015 4299; FF 2014 489). Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^124]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
+[^125]: RS 281.1
+[^126]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^127]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^128]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^129]: RS 151.1
+[^130]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^131]: RS 151.1
+[^132]: Nuova espr. giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407). Di detta mod. é tenuto conto in tutto il presente testo.
+[^133]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^134]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^135]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^136]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^137]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^138]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^139]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^140]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^141]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^142]: RS 151.1
+[^143]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^144]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^145]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^146]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^147]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^148]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^149]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^150]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
+[^151]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^152]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^153]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^154]: RS 173.110
+[^155]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^156]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^157]: RS 151.1
+[^158]: Nuovo testo giusta il n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^159]: RS 210
+[^160]: Nuovo testo giusta l’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^161]: RS 235.1
+[^162]: RS 822.14
+[^163]: RS 832.10
+[^164]: Secondo e terzo per. introdotti dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^165]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^166]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^167]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^168]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
+[^169]: Abrogata dall’all. 2 n. 3, con effetto dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
+[^170]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^171]: Nuovo testo giusta il n. II 3 della LF dell’11 dic. 2009 (Cartella ipotecaria registrale e diritti reali), in vigore dal 1° gen. 2012 (RU 2011 4637; FF 2007 4845).
+[^172]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^173]: RS 220
+[^174]: Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+[^175]: Nuovo testo giusta l’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
+[^176]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^177]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^178]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^179]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^180]: Nuovo testo giusta l’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109; FF 2017 325).
+[^181]: Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^182]: Introdotto dall’all. n. 2 della LF del 17 mar. 2017 (Diritto del registro di commercio), in vigore dal 1° gen. 2021 (RU 2020 957; FF 2015 2849).
+[^183]: Introdotto dall’all. n. 3 della LF del 19 giu. 2020 (Diritto della società anonima), in vigore dal 1° gen. 2023 (RU 2020 4005; 2022 109, 110; FF 2017 325).
+[^184]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; 2024 235; FF 2020 2407).
+[^185]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^186]: RS 281.1
+[^187]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^188]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^189]: RS 291
+[^190]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^191]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^192]: RS 281.1
+[^193]: RS 210
+[^194]: RS 232.14
+[^195]: RS 281.1
+[^196]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^197]: RS 210
+[^198]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^199]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^200]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^201]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^202]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^203]: RS 210
+[^204]: RS 831.42
+[^205]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^206]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^207]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^208]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^209]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^210]: RS 210
+[^211]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^212]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
+[^213]: RS 210
+[^214]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
+[^215]: Secondo per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^216]: Nuovo testo giusta il n. II della LF del 25 set. 2009 (Periodo di riflessione nella procedura di divorzio su richiesta comune), in vigore dal 1° gen. 2011 (RU 2010 281 1861; FF 2008 1667 1683).
+[^217]: RS 210
+[^218]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^219]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^220]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^221]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^222]: Nuovo testo giusta l’all. 2 n. 3, in vigore dal 1° gen. 2013 (RU 2010 1739; FF 2006 6593; RU 2011 725; FF 2006 6391).
+[^223]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^224]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^225]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^226]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^227]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^228]: Abrogata dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), con effetto dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^229]: RS 0.211.230.02
+[^230]: RS 0.211.230.01
+[^231]: RS 210
+[^232]: RS 211.222.32
+[^233]: Nuovo testo giusta l’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^234]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio (RU 2015 4299; FF 2014 489). Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^235]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^236]: RS 211.231
+[^237]: Introdotto dall’all. n. 2 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^238]: RS 281.1
+[^239]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^240]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^241]: Abrogata dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^242]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^243]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^244]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^245]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^246]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^247]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^248]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^249]: Nuovo testo giusta il n. II della LF del 25 set. 2015 (Rappresentanza professionale nel procedimento esecutivo), in vigore dal 1° gen. 2018 (RU 2016 3643; FF 2014 7505).
+[^250]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^251]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^252]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^253]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^254]: Introdotto dall’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^255]: RS 0.275.12
+[^256]: RS 281.1
+[^257]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^258]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^259]: Introdotta dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^260]: RS 0.101
+[^261]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^262]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^263]: RS 281.1
+[^264]: RS 291
+[^265]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^266]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^267]: Nuovo testo giusta l’art. 3 n. 1 del DF dell’11 dic. 2009 (approvazione ed esecuzione della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+[^268]: RS 311.0
+[^269]: RS 210
+[^270]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° gen. 2022 (RU 2019 2273; FF 2017 6267).
+[^271]: RS 151.1
+[^272]: RS 822.14
+[^273]: RS 823.11
+[^274]: RS 281.1
+[^275]: RS 291
+[^276]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^277]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^278]: Per. introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^279]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^280]: Introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^281]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^282]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^283]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^284]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^285]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^286]: Abrogato dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), con effetto dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^287]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^288]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^289]: Nuovo testo giusta l’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^290]: RS 173.110
+[^291]: Per. introdotto dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^292]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^293]: Introdotta dall’all. n. 2 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4179; FF 2018 6019).
+[^294]: RS 0.101
+[^295]: Nuovo testo giusta l’all. n. 2 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^296]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^297]: Nuovo testo giusta il n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^298]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^299]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^300]: Introdotto dal n. I 1 della LF del 28 set. 2012 (Disposizioni sulla verbalizzazione), in vigore dal 1° mag. 2013 (RU 2013 851; FF 2012 5043 5055).
+[^301]: Introdotto dall’all. n. 2 della LF del 20 mar. 2015 (Mantenimento del figlio), in vigore dal 1° gen. 2017 (RU 2015 4299; FF 2014 489).
+[^302]: Introdotto dall’all. n. 2 della LF del 19 giu. 2015 (Conguaglio della previdenza professionale in caso di divorzio), in vigore dal 1° gen. 2017 (RU 2016 2313; FF 2013 4151).
+[^303]: Introdotto dal n. I 2 della LF del 14 dic. 2018 intesa a migliorare la protezione delle vittime di violenza, in vigore dal 1° lug. 2020 (RU 2019 2273; FF 2017 6267).
+[^304]: Introdotto dall’all. 1 n. II 24 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^305]: Introdotto dal n. I della LF del 17 mar. 2023 (Migliorare la praticabilità e l’applicazione del diritto), in vigore dal 1° gen. 2025 (RU 2023 491; FF 2020 2407).
+[^306]: DCF del 31 mar. 2010.
+[^307]: [RU 2000 2355, 2004 2617 all. n. 3, 2005 5685 all. n. 14, 2006 5379 all. n. II 2]
+[^308]: Le mod. possono essere consultate alla RU 2010 1739.
+[^309]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
+[^310]: Le mod. possono essere consultate alla RU 2010 1739.
+[^311]: RS 732.44. In vigore dal 1° gen. 2022; RU 2022 43, pubblicata il 27 gen. 2022.
+[^312]: RS 210
+[^313]: Le mod. possono essere consultate alla RU 2010 1739.
