@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "rm"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/251083/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251184/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart lieus da scolaziun en ils
 fatgs da la sanadad e socials (OtLLSS)
-dals 14-12-2004 (versiun dals 01-09-2020)
+dals 14-12-2004 (versiun dals 01-01-2025)
 
 sa basond sin l'art. 19 da la lescha davart lieus da scolaziun en ils fatgs da la sanadad
 e socials1)
@@ -240,8 +240,8 @@ l'approvaziun dal departament.
 Art. 16
 Calculaziun da la contribuziun
 1
-La fixaziun da la contribuziun chantunala vegn fatga da l'uffizi fin mez avrigl da
-l'onn suandant.
+La fixaziun da la contribuziun chantunala vegn fatga tras l'Uffizi per la furmaziun
+media-superiura (uffizi) fin mez avrigl da l'onn suandant. *
 2
 La contribuziun chantunala cuvra il deficit da gestiun imputabel a 100 pertschient.
 3
@@ -287,6 +287,17 @@ l'approvaziun fin mez matg da l'onn suandant.
 Els vegnan rendids enconuschents al cussegl grond en la sessiun da zercladur da
 l'onn suandant.
 
+2.4.A ULTERIURAS CONTRIBUZIUNS *
+Art. 20a *
+Procedura e pajament
+1
+Il CFSS propona a l'uffizi mesiras per promover la scolaziun dal persunal da la
+medischina umana. A l'uffizi suttametta el annualmain in rapport davart la
+realisaziun da questas mesiras.
+2
+Las contribuziuns ch'il chantun conceda al CFSS a favur da mesiras per promover
+la scolaziun èn cuntegnidas en sia contribuziun globala.
+
 2.5. ACQUISIZIUN DA SPAZI
 Art. 21
 Affittaziun da localitads
@@ -312,21 +323,132 @@ Lieus da scolaziun che survegnivan contribuziuns chantunalas avant l'entrada en
 vigur da questa ordinaziun ston far ina cunvegna da prestaziun fin la fin da l'onn
 2006.
 
+6
+
+432.010
+3a. Contribuziuns a persunas en scolaziun da la scola
+spezialisada superiura (SSS) ed a studentas e students da la scola
+auta spezialisada (SAS) *
+Art. 22a *
+Dretg da survegnir contribuziuns
+1
+Il dretg da survegnir contribuziuns ha, tgi che:
+a)
+è immatriculà per ina scolaziun da tgira SSS u per in studi da bachelor da tgira
+SAS; e
+b)
+ha, al cumenzament da l'onn da scolaziun u da studi, ses domicil civil en il
+chantun u è burgaisa u burgais d'in stadi commember da la UE/AECL ed ha in
+punct da referiment en il chantun (cunfinaria u cunfinari).
+2
+Nagin dretg da survegnir contribuziuns n'ha, tgi che ha gia terminà ina scolaziun da
+tgira SSS, in studi da bachelor da tgira SAS ubain ina scolaziun a l'exteriur ch'è
+renconuschida sco equivalenta.
+Art. 22b *
+Cumposiziun da la contribuziun ed autezza da la contribuziun
+1
+La contribuziun ch'è da pajar sa cumpona da la contribuziun da sustegn tenor
+l'alinea 2 ed eventualmain da la pauschala per l'obligaziun da mantegniment dals
+geniturs tenor l'alinea 3.
+2
+L'autezza da la contribuziun da sustegn è fixada en l'agiunta 1.
+3
+Per mintga uffant che la persuna en scolaziun u en studi sto assister u sustegnair,
+vegn pajada ina pauschala annuala da 2760 francs.
+Art. 22c *
+Durada dal dretg da survegnir contribuziuns
+1
+La durada dal dretg da survegnir contribuziuns sa drizza tenor la durada regulara da
+la scolaziun u dal studi tschernì confurm al dretg federal.
+2
+En cas che la scolaziun u il studi vegn sistì u interrut, en cas che la persuna
+pertutgada banduna il chantun u en cas ch'il punct da referiment tenor
+l'artitgel 22a alinea 1 litera b croda davent, scada il dretg da survegnir contribuziuns
+a partir dal mais che suonda.
+Art. 22d *
+Dumonda da survegnir contribuziuns e modalitads
+1
+La dumonda da survegnir contribuziuns è d'inoltrar a l'uffizi suenter il
+cumenzament da la scolaziun u dal studi cun las indicaziuns ed ils documents
+necessaris. La dumonda è d'inoltrar fin ils 15 da favrer, sch'i vegn cumenzà il
+semester da primavaira, e fin ils 15 d'october, sch'i vegn cumenzà il semester d'atun.
+2
+La contribuziun vegn mintgamai concedida per in onn da scolaziun respectivamain
+da studi. Suenter la fin da l'onn da scola respectivamain da studi sto vegnir inoltrada
+ina nova dumonda.
+
+7
+
+432.010
+3
+
+Sche la dumonda vegn inoltrada memia tard, vegn la contribuziun pajada pir a
+partir dal mais che suonda l'inoltraziun da la dumonda fin a la fin da l'onn da
+scolaziun respectivamain da studi.
+4
+In pajament retroactiv da contribuziuns è exclus.
+Art. 22e *
+Annunziar midadas
+1
+Ina persuna che survegn contribuziuns sto annunziar a l'uffizi entaifer 14 dis,
+sch'ella ha bandunà il chantun, sch'ella ha pers la permissiun d'exercitar in'activitad
+da gudogn sco cunfinaria u cunfinari e sch'ella ha sistì la scolaziun u il studi.
+2
+Mintga autra midada da las relaziuns ch'è d'impurtanza per il pajament da
+contribuziuns, sto vegnir annunziada a l'uffizi entaifer 30 dis.
+Art. 22f *
+Modalitads da pajament
+1
+La contribuziun tenor l'artitgel 22b vegn pajada mintga mez onn e mo en Svizra.
+Art. 22g *
+Restituziun e dumonda da restituir contribuziuns
+1
+La contribuziun tenor l'artitgel 22b sto vegnir restituida dal tuttafatg u per part:
+a)
+sche las obligaziuns da cooperar èn vegnidas violadas gravantamain u
+repetidamain;
+b)
+sche la contribuziun è vegnida obtegnida cun far indicaziuns nunvairas u cun
+tegnair dascus fatgs relevants;
+c)
+en cas d'ina exclusiun da la scolaziun u dal studi per motivs disciplinars;
+d)
+sche la scolaziun u il studi vegn sistì.
+2
+D'ina dumonda da restituziun poi vegnir desistì dal tuttafatg u per part, sche:
+a)
+la scolaziun u il studi vegn sistì per motivs da sanadad;
+b)
+la nunreussida da la scolaziun u dal studi è definitiva.
+
 4. Disposiziuns finalas
 Art. 23
 
 Midadas dal dretg vertent3)
 
+Art. 23a *
+Emprima inoltraziun da la dumonda e pajament
+1
+Sche la scolaziun u il studi è vegnì cumenzà il semester d'atun 2024, sto la
+dumonda da contribuziun tenor l'artitgel 22d per l'onn da scolaziun respectivamain
+da studi 2024/2025 vegnir inoltrada a l'uffizi fin ils 31 da mars 2025.
+2
+La contribuziun cumpletta per l'onn da scolaziun respectivamain da studi
+2024/2025 vegn pajada fin la fin da l'onn da scola 2024/2025.
+
+3)
+
+8
+
+Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+432.010
 Art. 24
 Entrada en vigur
 1
 Questa ordinaziun entra en vigur retroactivamain per il 1. da december 2004.
 
-3)
-
-6
-
-Las midadas dal dretg vertent na vegnan betg inditgadas.
+9
 
 432.010
 
@@ -354,6 +476,21 @@ Conclus
 18-08-2020
 18-08-2020
 18-08-2020
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+
+10
 
 Entrada en vigur
 01-12-2004
@@ -378,6 +515,19 @@ Entrada en vigur
 01-09-2020
 01-09-2020
 01-09-2020
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 
 Element
 relasch
@@ -402,6 +552,19 @@ Art. 10 al. 2
 Art. 10 al. 3
 Art. 10 al. 4
 Art. 10 al. 5
+Art. 16 al. 1
+Titel 2.4.a
+Art. 20a
+Titel 3a.
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 22d
+Art. 22e
+Art. 22f
+Art. 22g
+Art. 23a
+Agiunta 1
 
 Modificaziun
 emprima versiun
@@ -426,6 +589,19 @@ midada
 midada
 integraziun
 integraziun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 5027
@@ -439,8 +615,19 @@ Publicaziun en la CUL
 2020-039
 2020-039
 2020-039
-
-7
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
 
 432.010
 
@@ -467,9 +654,20 @@ Art. 10 al. 5
 Art. 11 al. 1
 Art. 13 al. 1
 Art. 13 al. 2
+Art. 16 al. 1
 Art. 17 al. 2
-
-8
+Titel 2.4.a
+Art. 20a
+Titel 3a.
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 22d
+Art. 22e
+Art. 22f
+Art. 22g
+Art. 23a
+Agiunta 1
 
 Conclus
 14-12-2004
@@ -493,7 +691,20 @@ Conclus
 25-09-2012
 25-09-2012
 25-09-2012
+25-02-2025
 25-09-2012
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
+25-02-2025
 
 Entrada en vigur
 01-12-2004
@@ -517,7 +728,20 @@ Entrada en vigur
 01-12-2012
 01-12-2012
 01-12-2012
+01-01-2025
 01-12-2012
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 
 Modificaziun
 emprima versiun
@@ -542,6 +766,19 @@ midada
 midada
 midada
 midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 5027
@@ -555,4 +792,64 @@ Publicaziun en la CUL
 2020-039
 2020-039
 2020-039
--
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+
+11
+
+432.010-A1
+
+Agiunta 1: Autezza da la contribuziun da sustegn (art. 22b)
+(Versiun dal 1. da schaner 2025)
+
+1. Chaussas generalas
+Art. 1 Princip
+1 Las contribuziuns da sustegn che vegnan fixadas en questa agiunta, sa drizzan tenor
+la recumandaziun da la branscha «Mindestlöhne für Studierende HF Pflege in Graubünden» per il 1. da schaner 2024.
+2 La chareschia vala sco gulivada fin ad in stadi da l'index da 108,5 puncts (basa da
+l'index: december 2005 = 100 puncts). Las contribuziuns da sustegn vegnan adattadas
+tenor ils conclus da la Regenza dal chantun Grischun per il persunal chantunal.
+Art. 2
+
+Calculaziun da la contribuziun da sustegn
+
+1 Sco contribuziun da sustegn vegn definida la differenza tranter ils imports numnads
+
+en l'alinea 2 ed il salari annual brut da la petenta u dal petent.
+2 Sch'il salari annual brut da la petenta u dal petent correspunda a main che dus terzs
+
+da l'import qua sutvart u sche la persuna frequenta actualmain il studi da tgira SAS,
+vegn la contribuziun da sustegn reducida sin in terz.
+Vegliadetgna al cumenzament
+da l'onn da scolaziun
+23 onns
+24 onns
+25 onns
+26 onns
+27 onns
+28 onns
+29 onns
+30 onns e dapli
+
+Per onn da scolaziun
+34 250.– francs
+35 740.– francs
+37 230.– francs
+38 720.– francs
+40 210.– francs
+41 700.– francs
+43 180.– francs
+44 670.– francs
+
+1

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "it"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/251083/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251184/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza relativa alla legge sugli istituti di formazione in
 ambito sanitario e sociale (OLISS)
-del 14 dicembre 2004 (stato 1 settembre 2020)
+del 14 dicembre 2004 (stato 1 gennaio 2025)
 
 emanata dal Governo il 14 dicembre 2004
 visto l'art. 19 della legge sugli istituti di formazione in ambito sanitario e sociale1)
@@ -211,8 +211,7 @@ del Dipartimento.
 Art. 16
 Calcolo del sussidio
 1
-Il calcolo del sussidio cantonale viene effettuato dall'ufficio entro metà aprile
-dell'anno seguente.
+Il calcolo del sussidio cantonale viene effettuato dall'Ufficio della formazione medio-superiore (Ufficio) entro metà aprile dell'anno seguente. *
 2
 Il sussidio cantonale copre al cento percento il disavanzo d'esercizio computabile.
 3
@@ -253,6 +252,16 @@ Il resoconto annuale e il conto annuale riveduto devono essere presentati al Gov
 Essi vengono portati a conoscenza del Gran Consiglio nella sessione di giugno
 dell'anno seguente.
 
+2.4.A ALTRI SUSSIDI *
+Art. 20a *
+Procedura e indennizzo
+1
+Il CFSS sottopone all'Ufficio proposte per misure volte a promuovere la formazione di personale attivo nel settore della medicina umana. Esso presenta annualmente
+all'Ufficio un rapporto relativo alla loro attuazione.
+2
+I sussidi concessi dal Cantone a favore del CFSS per misure volte a promuovere la
+formazione sono inclusi nel contributo globale.
+
 2.5. ACQUISIZIONE DEGLI SPAZI
 Art. 21
 Affitto di locali
@@ -271,11 +280,104 @@ Gli istituti di formazione ai quali il Cantone versa già ora sussidi verranno s
 Gli istituti di formazione che ricevevano sussidi cantonali prima dell'entrata in vi gore della presente ordinanza devono concludere un accordo di prestazioni entro la
 fine del 2006.
 
+6
+
+432.010
+3a. Contributi a favore di persone in formazione della scuola
+specializzata superiore (SSS) e di studenti della scuola
+universitaria professionale (SUP) *
+Art. 22a *
+Diritto a contributi
+1
+Ha diritto a contributi chi:
+a)
+è iscritto a un ciclo di formazione in cure infermieristiche SSS o a un ciclo di
+studio bachelor in cure infermieristiche SUP; e
+b)
+all'inizio dell'anno di formazione o di studi ha il proprio domicilio civile nel
+Cantone oppure quale cittadino di uno Stato membro dell'UE/AELS dispone
+di un punto di collegamento nel Cantone (frontaliere).
+2
+Non ha diritto a contributi chi ha già concluso un ciclo di formazione in cure infermieristiche SSS, un ciclo di studio bachelor in cure infermieristiche SUP o una formazione estera riconosciuta come equivalente.
+Art. 22b *
+Composizione e ammontare dei contributi
+1
+Il contributo da versare si compone del contributo di sostegno conformemente al
+capoverso 2 e se del caso della forfetaria per l'obbligo di mantenimento parentale
+conformemente al capoverso 3.
+2
+L'ammontare del contributo di sostegno è stabilito nell'allegato 1.
+3
+Per ogni figlio per il cui mantenimento la persona in formazione o in corso di studi
+è soggetta a un obbligo di assistenza o di sostegno viene versata una forfetaria annua
+di 2760 franchi.
+Art. 22c *
+Durata del diritto a contributi
+1
+La durata del diritto a contributi si conforma alla durata ordinaria del ciclo di formazione o degli studi scelti prevista dal diritto federale.
+2
+In caso di interruzione della formazione o degli studi, in caso di sospensione e trasferimento o se viene meno il punto di collegamento secondo l'articolo 22a capoverso 1 lettera b, il diritto a contributi si estingue con l'inizio del mese successivo.
+Art. 22d *
+Domanda di contributo e modalità
+1
+La domanda di contributo, corredata delle indicazioni e della documentazione necessarie, deve essere presentata all'Ufficio dopo l'inizio della formazione o degli studi. Il termine di inoltro è il 15 febbraio in caso di inizio nel semestre primaverile e il
+15 ottobre in caso di inizio nel semestre autunnale.
+2
+Il contributo viene concesso per anno di formazione o di studi. Al termine dell'anno
+di formazione o di studi deve essere presentata una nuova domanda.
+3
+In caso di presentazione tardiva della domanda, il contributo viene versato soltanto
+a partire dal mese successivo a quello della presentazione della domanda fino al termine dell'anno di formazione o di studi.
+7
+
+432.010
+4
+
+Un versamento di contributi con effetto retroattivo è escluso.
+
+Art. 22e *
+Notifica di modifiche
+1
+Un beneficiario di contributi deve notificare all'Ufficio entro 14 giorni una partenza, la perdita del permesso per l'esercizio dell'attività lucrativa quale frontaliere non ché l'interruzione della formazione o degli studi.
+2
+Ogni ulteriore modifica delle condizioni rilevante per il versamento del contributo
+deve essere notificata all'Ufficio entro 30 giorni.
+Art. 22f *
+Modalità di versamento
+1
+Il contributo secondo l'articolo 22b viene versato semestralmente e solo in Svizzera.
+Art. 22g *
+Restituzione e rimborso di contributi
+1
+Il contributo secondo l'articolo 22b deve essere restituito del tutto o in parte:
+a)
+se gli obblighi di collaborare vengono violati in modo grave o ripetuto;
+b)
+se è stato ottenuto fornendo dichiarazioni non veritiere oppure tacendo fatti rilevanti;
+c)
+in caso di esclusione dalla formazione o dagli studi per motivi disciplinari;
+d)
+in caso di interruzione della formazione o degli studi.
+2
+È possibile rinunciare del tutto o in parte al rimborso:
+a)
+in caso di interruzione della formazione o degli studi per motivi di salute;
+b)
+in caso di mancato superamento definitivo della formazione o degli studi.
+
 4. Disposizioni finali
 Art. 23
 
 Modifiche al diritto previgente3)
 
+Art. 23a *
+Prima presentazione della domanda e versamento
+1
+La domanda di contributo conformemente all'articolo 22d per l'anno di formazione
+o di studi 2024/2025 con inizio nel semestre autunnale 2024 deve essere presentata
+all'Ufficio entro il 31 marzo 2025.
+2
+Il versamento complessivo per l'anno di formazione o di studi 2024/2025 sarà effettuato entro la fine dell'anno scolastico 2024/2025.
 Art. 24
 Entrata in vigore
 1
@@ -283,7 +385,7 @@ La presente ordinanza entra in vigore retroattivamente il 1° dicembre 2004.
 
 3)
 
-6
+8
 
 Le modifiche del diritto previgente non vengono indicate.
 
@@ -313,6 +415,19 @@ Decisione
 18.08.2020
 18.08.2020
 18.08.2020
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
 
 Entrata in vigore
 01.12.2004
@@ -337,6 +452,19 @@ Entrata in vigore
 01.09.2020
 01.09.2020
 01.09.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elemento
 atto normativo
@@ -361,6 +489,19 @@ Art. 10 cpv. 2
 Art. 10 cpv. 3
 Art. 10 cpv. 4
 Art. 10 cpv. 5
+Art. 16 cpv. 1
+Titolo 2.4.a
+Art. 20a
+Titolo 3a.
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 22d
+Art. 22e
+Art. 22f
+Art. 22g
+Art. 23a
+Allegato 1
 
 Cambiamento
 prima versione
@@ -385,6 +526,19 @@ modifica
 modifica
 introduzione
 introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2006, 5027
@@ -398,8 +552,21 @@ Rimando AGS
 2020-039
 2020-039
 2020-039
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
 
-7
+9
 
 432.010
 
@@ -426,9 +593,22 @@ Art. 10 cpv. 5
 Art. 11 cpv. 1
 Art. 13 cpv. 1
 Art. 13 cpv. 2
+Art. 16 cpv. 1
 Art. 17 cpv. 2
+Titolo 2.4.a
+Art. 20a
+Titolo 3a.
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 22d
+Art. 22e
+Art. 22f
+Art. 22g
+Art. 23a
+Allegato 1
 
-8
+10
 
 Decisione
 14.12.2004
@@ -452,7 +632,20 @@ Decisione
 25.09.2012
 25.09.2012
 25.09.2012
+25.02.2025
 25.09.2012
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
 
 Entrata in vigore
 01.12.2004
@@ -476,7 +669,20 @@ Entrata in vigore
 01.12.2012
 01.12.2012
 01.12.2012
+01.01.2025
 01.12.2012
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Cambiamento
 prima versione
@@ -501,6 +707,19 @@ modifica
 modifica
 modifica
 modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2006, 5027
@@ -514,4 +733,61 @@ Rimando AGS
 2020-039
 2020-039
 2020-039
--
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+
+432.010-A1
+
+Allegato 1: Ammontare del contributo di sostegno
+(art. 22b)
+(Stato 1° gennaio 2025)
+
+1. In generale
+Art. 1 Principio
+1 I contributi di sostegno fissati nel presente allegato si conformano alla raccomandazione settoriale «Mindestlöhne für Studierende HF Pflege in Graubünden», stato
+1° gennaio 2024.
+2 Il rincaro è da considerarsi compensato fino a uno stato dell'indice di 108,5 punti
+(base dell'indice dicembre 2005 = 100 punti). I contributi di sostegno vengono adeguati in conformità ai decreti del Governo del Cantone dei Grigioni per il personale
+cantonale.
+Art. 2
+
+Calcolo del contributo di sostegno
+
+1 Per contributo di sostegno si intende la differenza tra gli importi indicati al capo-
+
+verso 2 e il salario annuo lordo della persona richiedente.
+2 Se il salario annuo lordo della persona richiedente è inferiore a due terzi dell'importo
+
+seguente o se la persona sta seguendo gli studi in cure infermieristiche SUP il contributo di sostegno è ridotto a un terzo.
+Età all'inizio dell'anno di formazione
+23 anni
+24 anni
+25 anni
+26 anni
+27 anni
+28 anni
+29 anni
+30 anni e oltre
+
+per anno di formazione
+fr. 34 250.–
+fr. 35 740.–
+fr. 37 230.–
+fr. 38 720.–
+fr. 40 210.–
+fr. 41 700.–
+fr. 43 180.–
+fr. 44 670.–
+
+1

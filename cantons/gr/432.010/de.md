@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "432.010"
 title: "Verordnung zum Gesetz über Ausbildungsstätten im Gesundheits- und Sozialwesen"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/251083/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251184/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über Ausbildungsstätten im
 Gesundheits- und Sozialwesen (VOzAGSG)
-Vom 14. Dezember 2004 (Stand 1. September 2020)
+Vom 14. Dezember 2004 (Stand 1. Januar 2025)
 
 Gestützt auf Art. 19 des Gesetzes über Ausbildungsstätten im Gesundheits- und
 Sozialwesen1)
@@ -216,7 +216,8 @@ einzuholen.
 Art. 16
 Beitragsbemessung
 1
-Die Bemessung des Kantonsbeitrags erfolgt durch das Amt bis Mitte April des Folgejahres.
+Die Bemessung des Kantonsbeitrags erfolgt durch das Amt für Höhere Bildung
+(Amt) bis Mitte April des Folgejahres. *
 2
 Der Kantonsbeitrag deckt das anrechenbare Betriebsdefizit zu hundert Prozent.
 3
@@ -258,6 +259,17 @@ Jahres der Regierung zur Genehmigung zu unterbreiten.
 2
 Sie werden dem Grossen Rat in der Junisession des Folgejahres zur Kenntnis gebracht.
 
+2.4.A WEITERE BEITRÄGE *
+Art. 20a *
+Verfahren und Abgeltung
+1
+Das BGS unterbreitet dem Amt Vorschläge für Massnahmen zur Förderung der
+Ausbildung von humanmedizinischem Personal. Es erstattet dem Amt über deren
+Umsetzung jährlich Bericht.
+2
+Die vom Kanton gewährten Beiträge an das BGS für Massnahmen zur Förderung
+der Ausbildung sind in dessen Globalbeitrag enthalten.
+
 2.5. RAUMBESCHAFFUNG
 Art. 21
 Einmietung in Räumlichkeiten
@@ -278,21 +290,121 @@ Kanton nach bisheriger Regelung subventioniert.
 2
 Ausbildungsstätten, die vor In-Kraft-Treten dieser Verordnung Kantonsbeiträge erhielten, haben bis Ende des Jahres 2006 eine Leistungsvereinbarung abzuschliessen.
 
+6
+
+432.010
+3a. Beiträge an Auszubildende der Höheren Fachschule (HF)
+und an Studierende der Fachhochschule (FH) *
+Art. 22a *
+Beitragsberechtigung
+1
+Beitragsberechtigt ist, wer:
+a)
+in einem Bildungsgang Pflege HF oder in einem Bachelorstudiengang Pflege
+FH eingeschrieben ist; und
+b)
+zu Beginn des Ausbildungs- oder Studienjahres den zivilrechtlichen Wohnsitz
+im Kanton hat oder als Staatsangehörige oder Staatsangehöriger eines EU/
+EFTA-Mitgliedstaates über einen Anknüpfungspunkt im Kanton verfügt
+(Grenzgängerin oder Grenzgänger).
+2
+Nicht beitragsberechtigt ist, wer bereits den Bildungsgang Pflege HF, den Bachelorstudiengang Pflege FH oder eine als gleichwertig anerkannte ausländische Ausbildung abgeschlossen hat.
+Art. 22b *
+Beitragszusammensetzung und Beitragshöhe
+1
+Der zu entrichtende Beitrag setzt sich zusammen aus dem Unterstützungsbeitrag
+gemäss Absatz 2 und gegebenenfalls aus der Pauschale für die elterliche Unterhaltspflicht gemäss Absatz 3.
+2
+Die Höhe des Unterstützungsbeitrags ist in Anhang 1 festgelegt.
+3
+Für jedes Kind, für dessen Unterhalt die Person in Ausbildung oder im Studium
+betreuungs- oder unterstützungspflichtig ist, wird eine jährliche Pauschale von 2760
+Franken ausgerichtet.
+Art. 22c *
+Dauer der Beitragsberechtigung
+1
+Die Dauer der Beitragsberechtigung richtet sich nach der regulären Dauer des
+gewählten Ausbildungsganges oder Studiums gemäss Bundesrecht.
+2
+Bei Ausbildungs- oder Studienabbruch, bei Unterbruch und Wegzug oder Wegfall
+des Anknüpfungspunkts nach Artikel 22a Absatz 1 Litera b erlischt die Beitragsberechtigung ab Beginn des Folgemonats.
+Art. 22d *
+Beitragsgesuch und Modalitäten
+1
+Das Beitragsgesuch ist mit den erforderlichen Angaben und Unterlagen nach Beginn der Ausbildung oder des Studiums beim Amt einzureichen. Der Eingabeschluss
+ist der 15. Februar für den Beginn im Frühjahrssemester und der 15. Oktober für den
+Beginn im Herbstsemester.
+2
+Der Beitrag wird jeweils pro Ausbildungs- beziehungsweise Studienjahr zugesprochen. Nach Ablauf des Ausbildungs- beziehungsweise Studienjahres muss ein neues
+Gesuch eingereicht werden.
+
+7
+
+432.010
+3
+
+Bei verspäteter Gesuchseinreichung wird der Beitrag erst ab dem auf die Gesuchseinreichung folgenden Monat bis zum Ende des Ausbildungs- beziehungsweise
+Studienjahres ausgerichtet.
+4
+Eine rückwirkende Ausrichtung von Beiträgen ist ausgeschlossen.
+Art. 22e *
+Meldung von Änderungen
+1
+Eine beitragsempfangende Person hat einen Wegzug, den Verlust der Bewilligung
+zur Ausübung der Erwerbstätigkeit als Grenzgängerin oder als Grenzgänger sowie
+den Ausbildungs- oder Studienabbruch innert 14 Tagen dem Amt zu melden.
+2
+Jede weitere Änderung der Verhältnisse, die für die Beitragsausrichtung von Bedeutung ist, ist dem Amt innert 30 Tagen zu melden.
+Art. 22f *
+Auszahlungsmodalitäten
+1
+Der Beitrag nach Artikel 22b wird halbjährlich und nur in der Schweiz ausbezahlt.
+Art. 22g *
+Rückerstattung und Rückforderung von Beiträgen
+1
+Der Beitrag nach Artikel 22b ist ganz oder teilweise zurückzuerstatten:
+a)
+wenn die Mitwirkungspflichten in grober Weise oder wiederholt verletzt werden;
+b)
+wenn dieser durch unwahre Angaben oder Verheimlichung erheblicher Tatsachen erwirkt wurde;
+c)
+bei einem Ausschluss von der Ausbildung oder dem Studium aus disziplinarischen Gründen;
+d)
+bei Abbruch der Ausbildung oder des Studiums.
+2
+Auf eine Rückforderung kann ganz oder teilweise verzichtet werden:
+a)
+bei Abbruch der Ausbildung oder des Studiums aus gesundheitlichen Gründen;
+b)
+bei definitivem Nichtbestehen der Ausbildung oder des Studiums.
+
 4. Schlussbestimmungen
 Art. 23
 
 Änderungen bisherigen Rechts3)
 
+Art. 23a *
+Erstmalige Gesuchseinreichung und Auszahlung
+1
+Das Beitragsgesuch gemäss Artikel 22d ist für das Ausbildungs- beziehungsweise
+Studienjahr 2024/2025 mit Beginn im Herbstsemester 2024 bis zum 31. März 2025
+beim Amt einzureichen.
+2
+Die Gesamtauszahlung für das Ausbildungs- beziehungsweise Studienjahr
+2024/2025 erfolgt bis zum Ende des Schuljahres 2024/2025.
+3)
+
+8
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+432.010
 Art. 24
 In-Kraft-Treten
 1
 Diese Verordnung tritt rückwirkend am 1. Dezember 2004 in Kraft.
 
-3)
-
-6
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
+9
 
 432.010
 
@@ -320,6 +432,21 @@ Beschluss
 18.08.2020
 18.08.2020
 18.08.2020
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+
+10
 
 Inkrafttreten
 01.12.2004
@@ -344,6 +471,19 @@ Inkrafttreten
 01.09.2020
 01.09.2020
 01.09.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -368,6 +508,19 @@ Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 10 Abs. 4
 Art. 10 Abs. 5
+Art. 16 Abs. 1
+Titel 2.4.a
+Art. 20a
+Titel 3a.
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 22d
+Art. 22e
+Art. 22f
+Art. 22g
+Art. 23a
+Anhang 1
 
 Änderung
 Erstfassung
@@ -392,6 +545,19 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 5027
@@ -405,8 +571,19 @@ AGS Fundstelle
 2020-039
 2020-039
 2020-039
-
-7
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
 
 432.010
 
@@ -433,9 +610,20 @@ Art. 10 Abs. 5
 Art. 11 Abs. 1
 Art. 13 Abs. 1
 Art. 13 Abs. 2
+Art. 16 Abs. 1
 Art. 17 Abs. 2
-
-8
+Titel 2.4.a
+Art. 20a
+Titel 3a.
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 22d
+Art. 22e
+Art. 22f
+Art. 22g
+Art. 23a
+Anhang 1
 
 Beschluss
 14.12.2004
@@ -459,7 +647,20 @@ Beschluss
 25.09.2012
 25.09.2012
 25.09.2012
+25.02.2025
 25.09.2012
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
+25.02.2025
 
 Inkrafttreten
 01.12.2004
@@ -483,7 +684,20 @@ Inkrafttreten
 01.12.2012
 01.12.2012
 01.12.2012
+01.01.2025
 01.12.2012
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Änderung
 Erstfassung
@@ -508,6 +722,19 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 5027
@@ -521,4 +748,57 @@ AGS Fundstelle
 2020-039
 2020-039
 2020-039
--
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+2025-026
+
+11
+
+432.010-A1
+
+Anhang 1: Höhe des Unterstützungsbeitrags (Art. 22b)
+(Stand 1. Januar 2025)
+
+1. Allgemeines
+Art. 1 Grundsatz
+1 Die in diesem Anhang fixierten Unterstützungsbeiträge richten sich nach der Branchenempfehlung «Mindestlöhne für Studierende HF Pflege in Graubünden» mit Stand
+vom 1. Januar 2024.
+2 Die Teuerung gilt bis zu einem Indexstand von 108,5 Punkten als ausgeglichen (Indexbasis Dezember 2005 = 100 Punkte). Die Unterstützungsbeiträge werden gemäss
+den Beschlüssen der Regierung des Kantons Graubünden für das kantonale Personal
+angepasst.
+Art. 2 Berechnung Unterstützungsbeitrag
+1 Als Unterstützungsbeitrag wird die Differenz zwischen den in Absatz 2 genannten
+Beträgen und dem Bruttojahreslohn der gesuchstellenden Person definiert.
+2 Entspricht der Bruttojahreslohn der gesuchstellenden Person weniger als zwei Drittel des nachfolgenden Betrags oder befindet sich die Person im Studium Pflege FH,
+so wird der Unterstützungsbeitrag auf einen Drittel gekürzt.
+Alter zu Beginn des Ausbildungsjahres
+23 Jahre
+24 Jahre
+25 Jahre
+26 Jahre
+27 Jahre
+28 Jahre
+29 Jahre
+30 Jahre und älter
+
+pro Ausbildungsjahr
+Fr. 34 250.–
+Fr. 35 740.–
+Fr. 37 230.–
+Fr. 38 720.–
+Fr. 40 210.–
+Fr. 41 700.–
+Fr. 43 180.–
+Fr. 44 670.–
+
+1
