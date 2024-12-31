@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.21"
 title: "Verordnung über die Konsultativkommission Sozialhilfe"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.21/versions/2312/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.21/versions/4057/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4207"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Konsultativkommission Sozialhilfe
 
-Vom 04.12.2018 (Stand 01.01.2019)
+Vom 04.12.2018 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### § 4 Zusammensetzung
 
-<sup>1</sup> Die KKSH setzt sich zusammen aus der Vorsteherin oder dem Vorsteher der Finanz- und Kirchendirektion, je 1 Vertretung des Verbands Basellandschaftlicher Gemeinden («VBLG») und des Verbands für Sozialhilfe des Kantons Basel-Landschaft («VSO»), maximal 12 Vertretungen der Einwohnergemeinden, 3 Vertretungen des Kantonalen Sozialamtes sowie 1 Vertretung der Stabsstelle Gemeinden oder der Abteilung Gemeindefinanzen.
+<sup>1</sup> Die KKSH setzt sich zusammen aus der Vorsteherin oder dem Vorsteher der Finanz- und Kirchendirektion, je 1 Vertretung des Verbands Basellandschaftlicher Gemeinden («VBLG») und des Verbands für Sozialhilfe des Kantons Basel-Landschaft («VSO»), maximal 12 Vertretungen der Einwohnergemeinden, 3 Vertretungen des Kantonalen Sozialamts sowie 1 Vertretung des Fachbereichs Gemeinden. \*
 
 <sup>2</sup> Sie kann zu spezifischen Themen zuständige Personen der Kantonsverwaltung sowie weitere Personen zuziehen.
 
@@ -82,11 +82,13 @@ GS 2018.077
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 04.12.2018 | 01.01.2019 | Erlass | Erstfassung | GS 2018.077 |
+| 03.12.2024 | 01.01.2025 | § 4 Abs. 1 | geändert | GS 2024.060 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 04.12.2018 | 01.01.2019 | Erstfassung | GS 2018.077 |
+| § 4 Abs. 1 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.060 |
 
 [^1]: GS 29.276, SGS 100
