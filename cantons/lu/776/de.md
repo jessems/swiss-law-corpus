@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "776"
 title: "Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/776/versions/3503/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/776/versions/4335/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11237"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes
 
-vom 15.03.1994 (Stand 01.01.2020)
+vom 15.03.1994 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -46,7 +46,7 @@ beschliesst:
 - a. \* der Eidgenossenschaft, des Kantons und der Gemeinden des Kantons Luzern (Einwohnergemeinden, Kirchgemeinden sowie Gemeindeverbände), sofern sie ausschliesslich im öffentlichen Dienst verwendet werden,
 - b. der öffentlichen und privaten Transportunternehmungen, mit denen fahrplanmässig konzessionierte Fahrten ausgeführt werden; bei nur teilweiser Verwendung für solche Fahrten wird die Steuer anteilsmässig festgesetzt.
 
-<sup>2</sup> Der Regierungsrat kann besonders emissionsarme und umweltfreundliche Fahrzeuge sowie Fahrzeuge mit einem ausserordentlich geringen Treibstoffverbrauch teilweise von der Verkehrssteuer befreien.
+<sup>2</sup> Der Regierungsrat kann besonders emissionsarme und umweltfreundliche Fahrzeuge teilweise von der Verkehrssteuer befreien. \*
 
 ###### § 6 Steuererlass oder -ermässigung
 
@@ -92,57 +92,62 @@ beschliesst:
 
 <sup>1</sup> Als Bemessungsgrundlagen dienen
 
-- a. die Steuerpferdestärke (PS) des Motors von Personenwagen und Motorrädern,
-- b. die Zahl der Sitzplätze von Kleinbussen und Gesellschaftswagen,
-- c. \* das gemäss Fahrzeugausweis zulässige Gesamtgewicht aller übrigen Motorwagen und Anhänger. Ist dieses höher als das national zulässige Gesamtgewicht, gilt Letzteres für die Steuerberechnung.
+- a. \* bei Personenwagen und schweren Personenwagen das Gesamtgewicht in Kilogramm (kg) und die Leistung in Kilowatt (kW),
+- b. \* bei Motorrädern die Leistung in kW,
+- c. \* bei Lieferwagen, leichten Motorwagen, Sattelschleppern bis 3,5 t, leichten Sattelmotorfahrzeugen und Kleinbussen das Gesamtgewicht,
+- d. \* bei Gesellschaftswagen und Gelenkbussen die Zahl der Sitzplätze,
+- e. \* bei allen übrigen Motorwagen und Anhängern das Gesamtgewicht.
 
 ###### § 13 Steueransätze
 
 <sup>1</sup> Die jährlichen Verkehrssteuern betragen für
 
-- a. Personenwagen
-  -  bis 2 PS
-  -  bis 3 PS
-  -  bis 4 PS
-  -  bis 5 PS
-  -  bis 6 PS
-  -  bis 7 PS
-  -  bis 8 PS
-  -  bis 9 PS
-  -  bis 10 PS
-  -  bis 11 PS
-  -  bis 12 PS
-  -  bis 13 PS
-  -  bis 14 PS
-  -  bis 15 PS
-  -  bis 16 PS
-  -  bis 17 PS
-  -  bis 18 PS
-  -  bis 19 PS
-  -  bis 20 PS
-  -  bis 21 PS
-  -  bis 22 PS
-  -  bis 23 PS
-  -  bis 24 PS
-  -  bis 25 PS
-  -  bis 26 PS
-  -  bis 27 PS
-  -  bis 28 PS
-  -  bis 29 PS
-  -  bis 30 PS
-  -  bis 31 PS
-  -  bis 32 PS
-  -  bis 33 PS
-  -  für jede weitere PS beträgt die Verkehrssteuer
-  -  Bruchteile bis 0,5 PS fallen ausser Betracht; dagegen werden solche über 0,5 PS als volle PS berechnet.
+- a. \* Personenwagen und schwere Personenwagen
+  -  pro kg Gewicht
+
+  -
+
+  -  für die ersten 75 kW, pro kW
+  -  für die nächsten 75 kW, pro kW
+  -  für jedes weitere kW
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
+  -  …
 - b. zweirädrige Motorräder
-  -  mit und ohne Sozius bis 1 PS
-  -  für jede weitere PS beträgt die Verkehrssteuer
-  -  Bruchteile bis 0,5 PS fallen ausser Betracht, Bruchteile über 0,5 PS werden als volle PS berechnet.
+  -  mit und ohne Sozius bis 13 kW
+  -  für jedes weitere kW
+  -  Bruchteile unter 0,5 kW fallen ausser Betracht, Bruchteile ab 0,5 kW werden als volles kW gezählt.
   -  Für dreirädrige Motorräder und Motorräder mit Seitenwagen wird ein Zuschlag von Fr. 61.– erhoben.
-- c. Gesellschaftswagen und Kleinbusse
+- c. \* Gesellschaftswagen und Gelenkbusse
   -  für jeden im Fahrzeugausweis eingetragenen Fahrgast-Sitzplatz
-- d. \* Lieferwagen, Lastwagen, Sattelschlepper (ohne Sattelanhänger), Sattelmotorfahrzeuge, Motorwagen mit aufgebautem Nutzraum
+- d. \* Kleinbusse, Lieferwagen, Lastwagen, Sattelschlepper (ohne Sattelanhänger), Sattelmotorfahrzeuge, Motorwagen mit aufgebautem Nutzraum
   -  bis 1500 kg Gesamtgewicht
   -  bis 2000 kg Gesamtgewicht
   -  bis 2500 kg Gesamtgewicht
@@ -204,11 +209,22 @@ beschliesst:
   -  bis 32 000 kg Gesamtgewicht
   -  über 32 000 kg Gesamtgewicht
 
+<sup>2</sup> Zur Kompensation des Mehrgewichts und der Mehrleistung wird allen rein elektrischen (batterieelektrischen oder wasserstoffelektrischen) Fahrzeugen der folgenden Fahrzeugarten ein Abzug von höchstens 20 Prozent auf die jährliche Verkehrssteuer gewährt: Personenwagen und schweren Personenwagen, Kleinbussen, Lieferwagen, leichten Motorwagen, Sattelschleppern bis 3,5 t, leichten Sattelmotorfahrzeugen und Motorrädern mit weissen Schildern. \*
+
+<sup>3</sup> Der Regierungsrat legt den prozentualen Kompensationsabzug für rein elektrische Fahrzeuge nach Absatz 2 fest und kann ihn der technischen Entwicklung anpassen. \*
+
 ###### § 14 Steuerzuschlag
 
-<sup>1</sup> Der Regierungsrat kann die Verkehrssteuer für Motorfahrzeuge, welche um drei oder mehr Euro-Emissionskategorien schlechter eingestuft sind als die aktuell geltende, bis höchstens 30 Prozent erhöhen. Anpassungen erfolgen auf die nächste Steuerperiode. \*
+<sup>1</sup> Der Regierungsrat kann die Verkehrssteuer um höchstens 30 Prozent erhöhen für Personenwagen und schwere Personenwagen, \*
 
-<sup>2</sup> Der Steuerzuschlag darf nur bei einem Halterwechsel oder bei erster Inverkehrsetzung im Kanton Luzern erhoben werden.
+- a. \* die in der Euro-3-Emissionskategorie oder schlechter eingestuft sind oder
+- b. \* deren CO₂-Emissionen mindestens doppelt so hoch sind wie der jeweils aktuelle Zielwert des Bundes gemäss Anhang 4a der Verordnung über die Reduktion der CO₂-Emissionen vom 30. November 2012[^5].
+
+<sup>1<sup>bis</sup></sup> Übersteigen die Erträge aus dem Steuerzuschlag den Einnahmenausfall aufgrund der teilweisen Steuerbefreiung für emissionsarme und umweltfreundliche Fahrzeuge nach § 5 Absatz 2, kann der Regierungsrat den gemäss Absatz 1b massgebenden CO₂-Emissionswert erhöhen. \*
+
+<sup>1<sup>ter</sup></sup> Anpassungen des prozentualen Steuerzuschlages und des massgebenden CO₂-Emissionswertes erfolgen jeweils auf die nächste Steuerperiode. \*
+
+<sup>2</sup> … \*
 
 <sup>3</sup> Bei der Bemessung des Steuerzuschlages gemäss Absatz 1 für Fahrzeuge mit Wechselschildern ist von den Steueransätzen gemäss § 13 auszugehen.
 
@@ -224,7 +240,7 @@ beschliesst:
 - d. Loipenfahrzeuge, sofern sie ausschliesslich zur Herstellung von Langlaufspuren verwendet werden,
 - e. Motorfahrräder.
 
-<sup>2</sup> Für neue Fahrzeugarten bestimmt der Regierungsrat eine angemessene Verkehrssteuer im Rahmen der durch dieses Gesetz festgelegten Ansätze.
+<sup>2</sup> Für weitere Fahrzeugarten bestimmt der Regierungsrat eine angemessene Verkehrssteuer im Rahmen der durch dieses Gesetz festgelegten Ansätze. \*
 
 ###### § 16 Fahrzeuge mit Händlerschildern
 
@@ -257,11 +273,11 @@ beschliesst:
 
 ###### § 20 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 13. September 1983[^5] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 13. September 1983[^6] wird aufgehoben.
 
 ###### § 21 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Oktober 1994 in Kraft. Es unterliegt dem fakultativen Referendum.[^6]
+<sup>1</sup> Das Gesetz tritt am 1. Oktober 1994 in Kraft. Es unterliegt dem fakultativen Referendum.[^7]
 
 K 1994 705 | G 1994 81
 
@@ -272,49 +288,96 @@ K 1994 705 | G 1994 81
 | Erlass | 15.03.1994 | 01.10.1994 | Erstfassung | K 1994 705 \| G 1994 81 |
 | Ingress | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 5 Abs. 1, a. | 28.04.2008 | 01.08.2008 | geändert | G 2008 294 |
+| § 5 Abs. 2 | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 7 Abs. 2 | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 7a | 28.01.2002 | 01.05.2002 | eingefügt | G 2002 96 |
 | § 9 | 22.06.2009 | 01.01.2010 | geändert | G 2009 295 |
 | § 9 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-027 |
 | § 9 Abs. 1 | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
+| § 12 Abs. 1, a. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
+| § 12 Abs. 1, b. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 12 Abs. 1, c. | 28.01.2002 | 01.05.2002 | geändert | G 2002 96 |
+| § 12 Abs. 1, c. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
+| § 12 Abs. 1, d. | 04.12.2023 | 01.01.2025 | eingefügt | G 2024-063 |
+| § 12 Abs. 1, e. | 04.12.2023 | 01.01.2025 | eingefügt | G 2024-063 |
+| § 13 Abs. 1, a. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 13 Abs. 1, a., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 1. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
+| § 13 Abs. 1, a., und zusätzlich | 04.12.2023 | 01.01.2025 | eingefügt | G 2024-063 |
 | § 13 Abs. 1, a., 2. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 2. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 13 Abs. 1, a., 3. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 3. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 13 Abs. 1, a., 4. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 4. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 13 Abs. 1, a., 5. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 5. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 6. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 6. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 7. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 7. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 8. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 8. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 9. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 9. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 10. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 10. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 11. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 11. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 12. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 12. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 13. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 13. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 14. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 14. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 15. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 15. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 16. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 16. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 17. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 17. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 18. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 18. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 19. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 19. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 20. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 20. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 21. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 21. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 22. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 22. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 23. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 23. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 24. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 24. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 25. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 25. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 26. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 26. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 27. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 27. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 28. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 28. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 29. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 29. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 30. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 30. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 31. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 31. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 32. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 32. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, a., 33. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, a., 33. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
+| § 13 Abs. 1, a., 34. | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 13 Abs. 1, b., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, b., 1. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
+| § 13 Abs. 1, b., 2. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
+| § 13 Abs. 1, b., 3. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 13 Abs. 1, b., 4. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 1, c. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 13 Abs. 1, c., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 13 Abs. 1, d. | 28.01.2002 | 01.05.2002 | geändert | G 2002 96 |
+| § 13 Abs. 1, d. | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 13 Abs. 1, d., 1. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 13 Abs. 1, d., 2. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 13 Abs. 1, d., 3. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
@@ -374,8 +437,17 @@ K 1994 705 | G 1994 81
 | § 13 Abs. 1, h., 5. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 13 Abs. 1, h., 6. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 13 Abs. 1, h., 7. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 13 Abs. 2 | 04.12.2023 | 01.01.2025 | eingefügt | G 2024-063 |
+| § 13 Abs. 3 | 04.12.2023 | 01.01.2025 | eingefügt | G 2024-063 |
 | § 14 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 14 Abs. 1 | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
+| § 14 Abs. 1, a. | 04.12.2023 | 01.01.2025 | eingefügt | G 2024-063 |
+| § 14 Abs. 1, b. | 04.12.2023 | 01.01.2025 | eingefügt | G 2024-063 |
+| § 14 Abs. 1<sup>bis</sup> | 04.12.2023 | 01.01.2025 | eingefügt | G 2024-063 |
+| § 14 Abs. 1<sup>ter</sup> | 04.12.2023 | 01.01.2025 | eingefügt | G 2024-063 |
+| § 14 Abs. 2 | 04.12.2023 | 01.01.2025 | aufgehoben | G 2024-063 |
 | § 15 Abs. 1 | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
+| § 15 Abs. 2 | 04.12.2023 | 01.01.2025 | geändert | G 2024-063 |
 | § 16 Abs. 1, a. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 16 Abs. 1, b. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
 | § 16 Abs. 1, c. | 12.12.2016 | 01.03.2017 | geändert | G 2017-022 |
@@ -500,10 +572,67 @@ K 1994 705 | G 1994 81
 | 12.12.2016 | 01.03.2017 | § 17 Abs. 2 | geändert | G 2017-022 |
 | 12.12.2016 | 01.03.2017 | § 18 Abs. 1 | geändert | G 2017-022 |
 | 18.02.2019 | 01.01.2020 | § 9 Abs. 1 | geändert | G 2019-017 |
+| 04.12.2023 | 01.01.2025 | § 5 Abs. 2 | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 12 Abs. 1, a. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 12 Abs. 1, b. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 12 Abs. 1, c. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 12 Abs. 1, d. | eingefügt | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 12 Abs. 1, e. | eingefügt | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 1. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., und zusätzlich | eingefügt | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 2. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 3. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 4. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 5. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 6. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 7. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 8. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 9. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 10. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 11. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 12. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 13. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 14. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 15. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 16. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 17. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 18. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 19. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 20. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 21. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 22. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 23. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 24. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 25. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 26. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 27. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 28. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 29. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 30. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 31. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 32. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 33. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, a., 34. | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, b., 1. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, b., 2. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, b., 3. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, c. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 1, d. | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 2 | eingefügt | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 13 Abs. 3 | eingefügt | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 14 Abs. 1 | geändert | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 14 Abs. 1, a. | eingefügt | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 14 Abs. 1, b. | eingefügt | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 14 Abs. 1<sup>bis</sup> | eingefügt | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 14 Abs. 1<sup>ter</sup> | eingefügt | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 14 Abs. 2 | aufgehoben | G 2024-063 |
+| 04.12.2023 | 01.01.2025 | § 15 Abs. 2 | geändert | G 2024-063 |
 
 [^1]: GR 1993 1016
 [^2]: SRL Nr. 755
 [^3]: SRL Nr. 775
 [^4]: SRL Nr. 40
-[^5]: G 1983 197 (SRL Nr. 776)
-[^6]: Die Referendumsfrist lief am 20. Mai 1994 unbenützt ab (K 1994 1444).
+[^5]: SR 641.711
+[^6]: G 1983 197 (SRL Nr. 776)
+[^7]: Die Referendumsfrist lief am 20. Mai 1994 unbenützt ab (K 1994 1444).
