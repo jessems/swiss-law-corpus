@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "958.31"
 title: "Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.31/versions/6691/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/958.31/versions/8034/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5699"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Verteilung der Nettogewinne der Gesellschaft der Loterie Romande
 
-vom 09.12.2020 (Fassung in Kraft getreten am 01.01.2021)
+vom 09.12.2020 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -43,9 +43,9 @@ beschliesst:
 
 <sup>1</sup> Die LORO-Gewinne werden von den Verteilorganen, die in dieser Verordnung bestimmt werden, zugesprochen.
 
-<sup>2</sup> Ein Anteil von 7 % dieser Gewinne wird allerdings vom Staatsrat sowie über den kantonalen Kulturfonds, den kantonalen Sozialfonds und den kantonalen Sportfonds zugesprochen.
+<sup>2</sup> Ein Anteil von 9 % dieser Gewinne wird allerdings vom Staatsrat sowie über den kantonalen Kulturfonds, den kantonalen Sozialfonds und den kantonalen Sportfonds zugesprochen.
 
-<sup>3</sup> Dieser Anteil wird bis zum Betrag von je 500'000 Franken pro Jahr unter diesen drei Bereichen (Kultur, Soziales und Sport) aufgeteilt, und der Restbetrag dem Staatsrat zur Verfügung gestellt.
+<sup>3</sup> Dieser Anteil wird wie folgt aufgeteilt: 1/7 pro Jahr zur Verfügung des Staatsrats, 1,75/7 zugunsten des Kulturfonds, 1,75/7 zugunsten des Sozialfonds und 2,5/7 zugunsten des Sportfonds.
 
 ###### Art. 3 Verbuchung
 
@@ -198,9 +198,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 09.12.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_179 |
+| 04.06.2024 | Art. 2 Abs. 2 | geändert | 01.01.2025 | 2024_041 |
+| 04.06.2024 | Art. 2 Abs. 3 | geändert | 01.01.2025 | 2024_041 |
+| 27.06.2024 | Art. 2 Abs. 3 | geändert | 01.01.2025 | 2024_050 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 09.12.2020 | 01.01.2021 | 2020_179 |
+| Art. 2 Abs. 2 | geändert | 04.06.2024 | 01.01.2025 | 2024_041 |
+| Art. 2 Abs. 3 | geändert | 04.06.2024 | 01.01.2025 | 2024_041 |
+| Art. 2 Abs. 3 | geändert | 27.06.2024 | 01.01.2025 | 2024_050 |
