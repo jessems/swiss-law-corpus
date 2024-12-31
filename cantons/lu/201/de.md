@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "201"
 title: "Verordnung über das Zivilstandswesen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/237009/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10572"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 201
 Verordnung
 über das Zivilstandswesen
-vom 25. September 2001 (Stand 1. Januar 2021)
+vom 25. September 2001 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 98 Absatz 2a des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 20001,
@@ -207,6 +207,7 @@ Erlass
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschlussdatum
 25.09.2001
@@ -227,6 +228,7 @@ Beschlussdatum
 04.12.2012
 20.08.2019
 09.12.2020
+07.01.2025
 
 Inkrafttreten
 01.01.2002
@@ -247,6 +249,7 @@ Inkrafttreten
 01.01.2013
 01.01.2020
 01.01.2021
+01.01.2025
 
 Änderung
 Erstfassung
@@ -264,6 +267,7 @@ eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -287,6 +291,7 @@ G 2003 383
 G 2012 349
 G 2019-036
 G 2020-099
+G 2025-002
 
 Nr. 201
 
@@ -312,6 +317,7 @@ Beschlussdatum
 14.03.2017
 20.08.2019
 09.12.2020
+07.01.2025
 
 Inkrafttreten
 01.01.2002
@@ -332,6 +338,7 @@ Inkrafttreten
 01.04.2017
 01.01.2020
 01.01.2021
+01.01.2025
 
 Element
 Erlass
@@ -350,6 +357,7 @@ Erlass
 Anhang 1
 § 1c
 § 4 Abs. 1
+Anhang 1
 Anhang 1
 Anhang 1
 
@@ -372,6 +380,7 @@ eingefügt
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 G 2001 437
@@ -392,12 +401,13 @@ G 2015 237
 G 2017-049
 G 2019-036
 G 2020-099
+G 2025-002
 
 Nr. 201-A1
 
 1
 Anhang 1
-(Stand 01.01.2021)
+(Stand 01.01.2025)
 
 Luzerner Zivilstandskreise (§ 1a)
 Im Kanton Luzern bestehen die folgenden Zivilstandskreise und Zivilstandsämter:
@@ -423,7 +433,7 @@ Ebikon
 Ebikon
 
 Adligenswil, Buchrain, Dierikon, Ebikon,
-Gisikon, Honau, Meierskappel, Root, Udligenswil
+Gisikon, Meierskappel, Root, Udligenswil
 
 Emmen
 
