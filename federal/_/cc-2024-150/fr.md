@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/150"
 title: "Ordonnance du 27 mars 2024 concernant la redevance sur le trafic des poids lourds (ORPL)"
 short: "ORPL"
 lang: "fr"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20240501/fr/xml/fedlex-data-admin-ch-eli-cc-2024-150-20240501-fr-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-150-20250101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>concernant la redevance sur le trafic des poids lourds
 
 (ORPL)
 
-du 27 mars 2024 (État le 1<sup>er</sup> mai 2024)
+du 27 mars 2024 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -149,13 +149,13 @@ Pour les véhicules ci-après, le poids suivant est déterminant:
 
 Pour les véhicules soumis à la redevance liée aux prestations, la redevance, par kilomètre parcouru et par tonne de poids déterminant, se monte à:
 
-- a. 3,10 centimes pour la catégorie de redevance 1;
-- b. 2,69 centimes pour la catégorie de redevance 2;
-- c. 2,28 centimes pour la catégorie de redevance 3.
+- a. 3,26 centimes pour la catégorie de redevance 1;
+- b. 2,82 centimes pour la catégorie de redevance 2;
+- c. 2,39 centimes pour la catégorie de redevance 3.[^14]
 
 <sup>2</sup> L’annexe 1 est déterminante pour l’attribution aux catégories de redevance. Si l’appartenance d’un véhicule à l’une des catégories de redevance 2 ou 3 ne peut pas être prouvée, c’est la catégorie de redevance 1 qui s’applique.
 
-<sup>3</sup> Les véhicules qui sont attribués à la catégorie de redevance 3 restent classés dans cette catégorie pendant au moins sept ans. Le délai commence à courir au moment où, en application des annexes 2 et 5 OETV[^14] et de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les voitures automobiles de transport et leurs remorques[^15], la classe d’émission correspondante devient obligatoire lors de la première mise en circulation des véhicules neufs de cette catégorie.
+<sup>3</sup> Les véhicules qui sont attribués à la catégorie de redevance 3 restent classés dans cette catégorie pendant au moins sept ans. Le délai commence à courir au moment où, en application des annexes 2 et 5 OETV[^15] et de l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les voitures automobiles de transport et leurs remorques[^16], la classe d’émission correspondante devient obligatoire lors de la première mise en circulation des véhicules neufs de cette catégorie.
 
 ## Chapitre 3 <br>Règles particulières applicables aux véhicules à usage spécial
 
@@ -390,7 +390,7 @@ Les détenteurs de véhicules à moteur étrangers équipés d’un système d�
 
 ###### Art. 32 Transmission d’informations sur les véhicules de remplacement suisses
 
-Quiconque met à disposition ou possède un véhicule de remplacement suisse au sens de l’art. 9, al. 4, OAV[^16] doit transmettre à l’OFDF les informations suivantes avant chaque utilisation du véhicule:
+Quiconque met à disposition ou possède un véhicule de remplacement suisse au sens de l’art. 9, al. 4, OAV[^17] doit transmettre à l’OFDF les informations suivantes avant chaque utilisation du véhicule:
 
 - a. les données visées à l’art. 31, al. 1;
 - b. le numéro d’identification des entreprises (IDE) de l’utilisateur ou le numéro de partenaire commercial de l’OFDF si l’utilisateur ne dispose pas d’un IDE;
@@ -564,7 +564,7 @@ Si les kilomètres sont établis manuellement en raison d’une défectuosité o
 
 ## Chapitre 5 ...
 
-###### Art. 45 et 46[^17]
+###### Art. 45 et 46[^18]
 
 ## Chapitre 6 Détermination et perception de la redevance
 
@@ -647,7 +647,7 @@ L’OFDF peut exiger une garantie pour couvrir les redevances, les intérêts et
 - a. le paiement semble compromis;
 - b. l’assujetti est en retard de paiement pour ce qui est de la redevance et d’éventuels intérêts.
 
-<sup>2</sup> La décision relative à la fourniture d’une sûreté doit indiquer la cause de cette mesure, le montant à garantir et l’office qui accepte les sûretés; elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^18].
+<sup>2</sup> La décision relative à la fourniture d’une sûreté doit indiquer la cause de cette mesure, le montant à garantir et l’office qui accepte les sûretés; elle est réputée ordonnance de séquestre au sens de l’art. 274 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^19].
 
 <sup>3</sup> Le recours contre des décisions relatives à la fourniture d’une sûreté est régi par l’art. 23 LRPL. Le recours n’a pas d’effet suspensif.
 
@@ -789,7 +789,7 @@ L’OFDF peut exiger du prestataire du SET qu’il fournisse des sûretés si de
 
 ###### Art. 67
 
-Pour l’adjudication du mandat au prestataire visé à l’art. 11*a*, al. 1, LRPL, c’est la loi fédérale du 21 juin 2019 sur les marchés publics[^19] qui s’applique.
+Pour l’adjudication du mandat au prestataire visé à l’art. 11*a*, al. 1, LRPL, c’est la loi fédérale du 21 juin 2019 sur les marchés publics[^20] qui s’applique.
 
 ## Chapitre 6 <br>Délai de transmission des données par les prestataires du NETS
 
@@ -803,9 +803,104 @@ Les prestataires du NETS doivent transmettre à l’OFDF les données qui lui so
 
 L’OFDF vérifie le montant de la compensation en faveur du prestataire agréé périodiquement, mais au moins tous les cinq ans. Si nécessaire, il propose au DFF de modifier le montant de la compensation.
 
-# Titre 4 ...
+# Titre 4 Perception forfaitaire de la redevance (art. 4, al. 2 et 9, LRPL)
 
-###### Art. 70 à 81[^20]
+## Chapitre 1 Véhicules suisses
+
+### Section 1 Dispositions générales
+
+###### Art. 70 Période fiscale
+
+La période fiscale pour les véhicules suisses soumis à la redevance forfaitaire commence le premier jour de l’année civile et se termine le dernier jour de l’année civile.
+
+###### Art. 71 Paiement de la redevance
+
+<sup>1</sup> La redevance forfaitaire doit être payée avant le début de la période fiscale.
+
+<sup>2</sup> Elle devient exigible au moment de l’immatriculation officielle du véhicule puis au début de chaque année.
+
+<sup>3</sup> Le délai et le mode de paiement sont réglés par les dispositions cantonales régissant la perception de l’impôt sur les véhicules à moteur.
+
+###### Art. 72 Compétences en matière de perception de la redevance
+
+<sup>1</sup> La redevance forfaitaire sur le trafic des poids lourds pour les véhicules suisses est prélevée par le canton dans lequel le véhicule est immatriculé (canton de stationnement).
+
+<sup>2</sup> En cas de changement du lieu de stationnement, le nouveau canton de stationnement est compétent pour la perception de la redevance dès le jour au cours duquel le lieu de stationnement du véhicule est transféré dans un autre canton. L’ancien canton doit rembourser les redevances qu’il a perçues pour la période relevant de la compétence du nouveau canton de stationnement.
+
+###### Art. 73 Paiement de la redevance pour les véhicules à plaques interchangeables
+
+Pour les véhicules munis de plaques interchangeables, la redevance forfaitaire ne doit être payée que pour le véhicule soumis au taux de redevance le plus élevé.
+
+###### Art. 74 Remboursement de la redevance lors de la mise hors circulation du véhicule
+
+<sup>1</sup> Si un véhicule est mis hors circulation pendant une période fiscale, la redevance est remboursée au détenteur du véhicule au prorata.
+
+<sup>2</sup> La procédure de remboursement est régie par les dispositions cantonales régissant la perception de la taxe sur les véhicules à moteur.
+
+<sup>3</sup> Les montants inférieurs à 50 francs ne sont pas remboursés.
+
+###### Art. 75 Remboursement pour les courses à l’étranger
+
+<sup>1</sup> Pour chaque jour au cours duquel il est prouvé qu’un véhicule circule exclusivement à l’étranger, un montant de 1/360 de la redevance annuelle est remboursé au détenteur du véhicule sur demande. Il n’y a aucun droit au remboursement pour chaque jour durant lequel le véhicule circule aussi bien à l’étranger que sur le territoire douanier.
+
+<sup>2</sup> Les demandes de remboursement doivent être présentées à l’OFDF dans un délai d’une année après l’expiration de la période fiscale. L’OFDF peut exiger des moyens de preuve.
+
+<sup>3</sup> Les montants inférieurs à 50 francs par demande ne sont pas remboursés.
+
+### Section 2 Déclaration des véhicules du trafic de ligne
+
+###### Art. 76 Principe
+
+<sup>1</sup> Une déclaration doit être remise pour les véhicules de ligne.
+
+<sup>2</sup> Elle doit être remise pour chaque véhicule.
+
+###### Art. 77 Contenu de la déclaration
+
+La déclaration comprend les données suivantes:
+
+- a. le numéro de châssis;
+- b. la période de la mise en circulation;
+- c. le kilométrage au moment de la mise en circulation ou au début de l’année;
+- d. le kilométrage lors de la mise hors circulation ou en fin d’année;
+- e. les kilomètres parcourus dans le cadre et en dehors du trafic de ligne.
+
+###### Art. 78 Délai de remise de la déclaration
+
+<sup>1</sup> La déclaration doit être remise avant la fin du deuxième trimestre de l’année suivant la période fiscale.
+
+<sup>2</sup> Si le détenteur dépose dans les délais une demande de remboursement de l’impôt sur les huiles minérales en vertu de l’art. 18, al. 1<sup>bis</sup>, de la loi du 21 juin 1996 sur l’imposition des huiles minérales[^21], cette demande est considérée comme une déclaration.
+
+<sup>3</sup> Si la déclaration fait défaut, l’OFDF perçoit la redevance selon l’art. 3 pour la période entière.
+
+## Chapitre 2 Véhicules étrangers
+
+###### Art. 79 Paiement de la redevance
+
+<sup>1</sup> Pour les véhicules étrangers pour lesquels la redevance est forfaitaire, celle-ci doit être payée avant le début de l’assujettissement.
+
+<sup>2</sup> L’assujetti doit indiquer la date d’entrée sur le territoire douanier et la date prévue de sortie du territoire douanier lors du paiement de la redevance.
+
+<sup>3</sup> Après le paiement de la redevance, l’OFDF établit une quittance. Celle-ci sert de preuve de paiement. Une décision de taxation est notifiée si l’assujetti en fait la demande dans les 30 jours à compter de l’établissement de la quittance.
+
+###### Art. 80 Montant de la redevance lorsque l’assujettissement est inférieure à un an
+
+<sup>1</sup>
+
+Si l’assujettissement est inférieur à un an, la redevance est calculée proportionnellement. Exprimée en pour cent des taux selon l’art. 3, elle se monte à:
+
+- a. si le véhicule se trouve un mois ou plusieurs mois consécutifs sur le territoire douanier: 9 % par mois complet et 0,5 % par jour pour les mois qui n’ont pas été entièrement passés sur le territoire douanier;
+- b. si le véhicule se trouve moins d’un mois sur le territoire douanier 0,5 % par jour, mais au moins 25 francs par véhicule;
+
+<sup>2</sup> La redevance calculée par jour se monte au plus au taux mensuel de redevance pour la catégorie de véhicule concernée.
+
+<sup>3</sup> Si le justificatif de paiement est restitué à l’OFDF avant la fin du dernier jour pour lequel la redevance a été payée, un remboursement proportionnel de la redevance est possible.
+
+<sup>4</sup> Les montants inférieurs à 50 francs ne sont pas remboursés.
+
+###### Art. 81 Système d’information
+
+Les informations visées à l’art. 79, al. 2, doivent être remises via le système d’information mis à disposition par l’OFDF.
 
 # Titre 5 Moyens de paiement acceptés
 
@@ -853,7 +948,7 @@ Par produit net, on entend les recettes courantes provenant de la perception de 
 - d. les contributions aux contrôles des poids lourds par les cantons (art. 99);
 - e. les pertes sur débiteurs.
 
-<sup>2</sup> Par recettes courantes, on entend les rentrées brutes provenant de la perception de la redevance moins les remboursements de la redevance ainsi que la part de la Principauté de Liechtenstein visée à l’art. 6, al. 2, du Traité du 11 avril 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein[^21].
+<sup>2</sup> Par recettes courantes, on entend les rentrées brutes provenant de la perception de la redevance moins les remboursements de la redevance ainsi que la part de la Principauté de Liechtenstein visée à l’art. 6, al. 2, du Traité du 11 avril 2000 entre la Confédération suisse et la Principauté de Liechtenstein relatif à la redevance sur le trafic des poids lourds liée aux prestations dans la Principauté de Liechtenstein[^22].
 
 ###### Art. 85 Répartition de la part du produit net destinée aux cantons
 
@@ -882,7 +977,7 @@ La part de 76,5 % de la part des cantons est répartie entre les cantons comme s
 Sont déterminants pour établir la longueur des routes les chiffres les plus récents concernant:
 
 - a. les routes nationales selon les relevés de l’Office fédéral de la statistique;
-- b. le réseau des routes principales selon l’annexe 2 de l’ordonnance du 7 novembre 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)[^22];
+- b. le réseau des routes principales selon l’annexe 2 de l’ordonnance du 7 novembre 2007 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)[^23];
 - c. les routes cantonales, sans les routes principales et les autres routes ouvertes au trafic motorisé selon les relevés de l’Office fédéral de la statistique.
 
 <sup>3</sup> L’art. 30 OUMin s’applique aux charges routières.
@@ -1051,7 +1146,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 102 Appareils servant à établir les kilomètres parcourus
 
-<sup>1</sup> L’OFDF peut délivrer des appareils de saisie servant à établir les kilomètres parcourus en vertu de l’art. 15 de l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds[^23] (ancienne ORPL) jusqu’à la mise hors service de l’infrastructure nécessaire à l’installation de ces appareils, mais au plus tard jusqu’au 31 décembre 2024.
+<sup>1</sup> L’OFDF peut délivrer des appareils de saisie servant à établir les kilomètres parcourus en vertu de l’art. 15 de l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds[^24] (ancienne ORPL) jusqu’à la mise hors service de l’infrastructure nécessaire à l’installation de ces appareils, mais au plus tard jusqu’au 31 décembre 2024.
 
 <sup>2</sup> Les appareils de saisie servant à établir les kilomètres parcourus qui sont délivrés par l’OFDF sur la base de l’ancienne ORPL peuvent encore être utilisés pour établir les kilomètres parcourus jusqu’à la mise en place d’un système de saisie embarqué d’un prestataire du NETS ou du SET, mais au plus tard jusqu’au 31 décembre 2025. Ces appareils doivent ensuite être restitués à l’OFDF à sa demande.
 
@@ -1109,7 +1204,7 @@ Annexe 1
 
 # Catégories de redevances
 
-Les titres complets et les références du droit de l’UE ainsi que les titres des règlements UNECE et leurs compléments sont mentionnés à l’annexe 2 OETV[^24].
+Les titres complets et les références du droit de l’UE ainsi que les titres des règlements UNECE et leurs compléments sont mentionnés à l’annexe 2 OETV[^25].
 
 Le service où peuvent être consultés et obtenus les règlements de l’UNECE est mentionné à l’art. 3*a*, al. 2, OETV.
 
@@ -1282,7 +1377,7 @@ Annexe 3
 |  | Longueur des routes (20 %) |  |  |  |  | Charges routières (15 %) |  | Population (60 %) |  | Imposition des véhicules à moteur (5 %) |  |  |  | Quote-part cantonale totale selon coefficient (76,5 %) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Canton | Routes nationales et principales en km | Quote-part du canton en 1000 fr. | Routes cantonales et communales en km | Quote-part du canton en 1000 fr. | Quote-part totale du canton en 1000 fr. | Dépenses routières nettes en 1000 fr. | Quote-part du canton en 1000 fr. | Population résidente moyenne | Quote-part du canton en 1000 fr. | Nombre de véhicules à moteur et de remorques | Impôts sur les vhc. à moteur en 1000 fr. | Indice charge fiscale impôt sur véhicules à moteur | Rapport flotte/charges | Quote-part du canton en 1000 fr. | en 1000 fr. |
-| ZH[^25] | 245.21 | 452[^26] | 8138.1 | 779[^27] | 1231[^28] | 2 826 939 | 1856[^29] | 1 545 171 | 8209[^30] | 1 029 419 | 334 571 | 95.31[^31] | 98 114 596[^32] | 554[^33] | 11 850[^34] |
+| ZH[^26] | 245.21 | 452[^27] | 8138.1 | 779[^28] | 1231[^29] | 2 826 939 | 1856[^30] | 1 545 171 | 8209[^31] | 1 029 419 | 334 571 | 95.31[^32] | 98 114 596[^33] | 554[^34] | 11 850[^35] |
 | Total de tous les cantons | 4 151 | 7650 | 79 963 | 7650 | 17 000 | 17 481 938 | 11 475 | 8 639 331 | 45 900 | 6 771 267 | 2 308 452 | 100 | 676 965 286 | 3825 | 76 500 |
 | Source de données: | Routes nationales, cantonales et communales: Office fédéral de la statistique (OFS) Routes principales: Office fédéral des routes (OFROU) | Achèvement du réseau, contributions fédérales pour les routes principales et les cantons sans route nationale: OFROU. Dépenses cantonales pour les routes cantonales et communales: OFS. Protection contre le bruit: OFEV | OFS | OFS |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -1333,15 +1428,15 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds[^35];
-- 2. l’ordonnance du 1<sup>er</sup> septembre 2000 sur le remboursement de la redevance sur le trafic des poids lourds pour les transports effectués sur les parcours initiaux et terminaux du trafic combiné non accompagné[^36];
-- 3. l’ordonnance du 16 octobre 2000 sur le remboursement de la redevance sur le trafic des poids lourds pour les transports de bois brut[^37].
+- 1. l’ordonnance du 6 mars 2000 relative à une redevance sur le trafic des poids lourds[^36];
+- 2. l’ordonnance du 1<sup>er</sup> septembre 2000 sur le remboursement de la redevance sur le trafic des poids lourds pour les transports effectués sur les parcours initiaux et terminaux du trafic combiné non accompagné[^37];
+- 3. l’ordonnance du 16 octobre 2000 sur le remboursement de la redevance sur le trafic des poids lourds pour les transports de bois brut[^38].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^38]
+…[^39]
 
 [^1]: RS 641.81
 [^2]: RS 631.0
@@ -1356,28 +1451,29 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^11]: RS 741.41
 [^12]: RS 631.01
 [^13]: RS 741.41
-[^14]: RS 741.41
-[^15]: RS 741.412
-[^16]: RS 741.31
-[^17]: En vigueur le 1er oct. 2025.
-[^18]: RS 281.1
-[^19]: RS 172.056.1
-[^20]: En vigueur le 1er janv. 2025.
-[^21]: RS 0.641.851.41
-[^22]: RS 725.116.21
-[^23]: [RO 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 annexe ch. II 2, 3275; 2017 2649 ch. II, 6789; 2018 1521; 2019 237; 2021 55, 589; 2023 803]
-[^24]: RS 741.41
-[^25]: Exemple basé sur les données du canton de Zurich pour l’année 2022.
-[^26]: Quote-part totale du canton en 1000 fr. divisée par le nombre total de km de routes nationales et principales, multiplié par le nombre de km de routes nationales et principales sur le territoire cantonal.
-[^27]: Quote-part totale du canton en 1000 fr. divisée par le nombre total de km de routes nationales et communales, multiplié par le nombre de km de routes nationales et communales sur le territoire cantonal.
-[^28]: Quote-part du canton en 1000 fr. (routes nationales et principales) additionnée à la quote-part du canton en 1000 fr. (routes cantonales et communales).
-[^29]: Quote-part totale du canton en 1000 fr. divisée par les dépenses routières totales en 1000 fr., multiplié par les dépenses routières du canton en 1000 fr.
-[^30]: Quote-part totale du canton en 1000 fr. divisée par la population moyenne totale, multiplié par la population moyenne du canton.
-[^31]: (Impôts sur les véhicules à moteur du canton multiplié par 1000, divisé par le nombre de véhicules à moteur et de remorques du canton) divisé par (total des impôts sur les véhicules à moteur multiplié par 1000, divisé par le nombre total de véhicules à moteur et de remorques), multiplié par 100.
-[^32]: Nombre de véhicules à moteur et de remorques du canton multiplié par l’indice de charge des véhicules à moteur du canton.
-[^33]: Quote-part totale du canton en 1000 fr. divisée par le total des rapports flotte/charges, multiplié par le rapport flotte/charges du canton.
-[^34]: Quote-part totale des cantons en 1000 fr.
-[^35]: [RO 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 annexe ch. II 2, 3275; 2017 2649 ch. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
-[^36]: [RO 2000 2621]
-[^37]: [RO 2000 2739]
-[^38]: Les mod. peuvent être consultées au RO 2024 150.
+[^14]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 522).
+[^15]: RS 741.41
+[^16]: RS 741.412
+[^17]: RS 741.31
+[^18]: En vigueur le 1er oct. 2025.
+[^19]: RS 281.1
+[^20]: RS 172.056.1
+[^21]: RS 641.61
+[^22]: RS 0.641.851.41
+[^23]: RS 725.116.21
+[^24]: [RO 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 annexe ch. II 2, 3275; 2017 2649 ch. II, 6789; 2018 1521; 2019 237; 2021 55, 589; 2023 803]
+[^25]: RS 741.41
+[^26]: Exemple basé sur les données du canton de Zurich pour l’année 2022.
+[^27]: Quote-part totale du canton en 1000 fr. divisée par le nombre total de km de routes nationales et principales, multiplié par le nombre de km de routes nationales et principales sur le territoire cantonal.
+[^28]: Quote-part totale du canton en 1000 fr. divisée par le nombre total de km de routes nationales et communales, multiplié par le nombre de km de routes nationales et communales sur le territoire cantonal.
+[^29]: Quote-part du canton en 1000 fr. (routes nationales et principales) additionnée à la quote-part du canton en 1000 fr. (routes cantonales et communales).
+[^30]: Quote-part totale du canton en 1000 fr. divisée par les dépenses routières totales en 1000 fr., multiplié par les dépenses routières du canton en 1000 fr.
+[^31]: Quote-part totale du canton en 1000 fr. divisée par la population moyenne totale, multiplié par la population moyenne du canton.
+[^32]: (Impôts sur les véhicules à moteur du canton multiplié par 1000, divisé par le nombre de véhicules à moteur et de remorques du canton) divisé par (total des impôts sur les véhicules à moteur multiplié par 1000, divisé par le nombre total de véhicules à moteur et de remorques), multiplié par 100.
+[^33]: Nombre de véhicules à moteur et de remorques du canton multiplié par l’indice de charge des véhicules à moteur du canton.
+[^34]: Quote-part totale du canton en 1000 fr. divisée par le total des rapports flotte/charges, multiplié par le rapport flotte/charges du canton.
+[^35]: Quote-part totale des cantons en 1000 fr.
+[^36]: [RO 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 annexe ch. II 2, 3275; 2017 2649 ch. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
+[^37]: [RO 2000 2621]
+[^38]: [RO 2000 2739]
+[^39]: Les mod. peuvent être consultées au RO 2024 150.
