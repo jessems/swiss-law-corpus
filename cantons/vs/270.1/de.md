@@ -3,425 +3,200 @@ jurisdiction: "VS"
 number: "270.1"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/244726/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/270.1/versions/3361/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18627"
-format: "pdf"
+format: "lexwork"
 ---
 
 270.1
 
-Einführungsgesetz zur Schweizerischen
-Zivilprozessordnung
+Einführungsgesetz zur Schweizerischen Zivilprozessordnung
+
 (EGZPO)
-vom 11.02.2009 (Stand 01.01.2018)
+
+vom 11.02.2009 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen den Artikel 46 Absätze 1 und 2 der Bundesverfassung;
+
 eingesehen die Schweizerische Zivilprozessordnung (ZPO);
+
 eingesehen die Artikel 31 und 42 Absatz 1 und 2 der Kantonsverfassung;
+
 auf Vorschlag des Staatsrates,
+
 verordnet:
 
-1 Gegenstand des Gesetzes
-Art. 1
+# 1 Gegenstand des Gesetzes
 
-Ziel
+###### Art. 1 Ziel
 
-Unter Vorbehalt der Bestimmungen des Bundesrechts bestimmt das vorliegende Gesetz die sachliche Zuständigkeit der mit den Zivilsachen betrauten
-Behörden und regelt die Anwendung der Schweizerischen Zivilprozessordnung.
-1
+<sup>1</sup> Unter Vorbehalt der Bestimmungen des Bundesrechts bestimmt das vorliegende Gesetz die sachliche Zuständigkeit der mit den Zivilsachen betrauten Behörden und regelt die Anwendung der Schweizerischen Zivilprozessordnung.
 
-Die Bestimmungen des Gesetzes über die Rechtspflege, des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, des Arbeitsgesetzes und
-der Spezialgesetzgebung bleiben vorbehalten.
-2
+<sup>2</sup> Die Bestimmungen des Gesetzes über die Rechtspflege, des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch, des Arbeitsgesetzes und der Spezialgesetzgebung bleiben vorbehalten.
 
-Art. 2
+###### Art. 2 Gleichstellung zwischen Mann und Frau
 
-Gleichstellung zwischen Mann und Frau
+<sup>1</sup> Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann oder Frau.
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder
-der Funktion in gleicher Weise für Mann oder Frau.
-1
+# 2 Sachliche Zuständigkeit der mit den Zivilsachen be-auftragten Behörden
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Gemeinderichter
 
-1
+<sup>1</sup> Der Gemeinderichter ist zuständig um:
 
-270.1
-2 Sachliche Zuständigkeit der mit den Zivilsachen be-auftragten
-Behörden
-Art. 3
-1
+- a) einen Schlichtungsversuch zu unternehmen (Art. 201 Abs. 1 ZPO);
+- b) \* bei vermögensrechtlichen Streitigkeiten mit einem Streitwert bis zu 10'000 Franken einen Entscheidvorschlag zu unterbreiten (Art. 210 Abs. 1 Bst. c ZPO);
+- c) bei vermögensrechtlichen Streitigkeiten mit einem Streitwert bis zu 2'000 Franken auf Antrag der klagenden Partei ein Sachurteil zu fällen (Art. 212 ZPO).
 
-Der Gemeinderichter ist zuständig um:
+<sup>2</sup> Vorbehalten bleibt die Zuständigkeit:
 
-a)
-b)
+- a) der durch das kantonale Arbeitsgesetz eingesetzten Schlichtungsbehören;
+- b) der durch das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vorgesehenen Schlichtungskommission im Miet- und Pachtrecht.
 
-c)
+###### Art. 4 Bezirksgericht
 
-2
+<sup>1</sup> Das Bezirksgericht beurteilt Zivilsachen und entscheidet über vorsorgliche Massnahmen, ausser wenn das Gesetz ausdrücklich die Zuständigkeit einer anderen Behörde vorsieht.
 
-Gemeinderichter
+<sup>2</sup> Ausserdem beurteilt das Bezirksgericht:
 
-einen Schlichtungsversuch zu unternehmen (Art. 201 Abs. 1 ZPO);
-bei vermögensrechtlichen Streitigkeiten mit einem Streitwert bis zu
-5'000 Franken einen Urteilsvorschlag zu unterbreiten (Art. 210 Abs. 1
-Bst. c ZPO);
-bei vermögensrechtlichen Streitigkeiten mit einem Streitwert bis zu
-2'000 Franken auf Antrag der klagenden Partei ein Sachurteil zu fällen
-(Art. 212 ZPO).
+- a) die Vollstreckungsgesuche;
+- b) in Sachen der Schiedsgerichtsbarkeit die in Artikel 356 Absatz 2 der Schweizerischen Zivilprozessordnung vorgesehenen Fälle.
 
-Vorbehalten bleibt die Zuständigkeit:
+###### Art. 5 Kantonsgericht
 
-a)
-b)
+<sup>1</sup> Das Kantonsgericht beurteilt:
 
-der durch das kantonale Arbeitsgesetz eingesetzten Schlichtungsbehören;
-der durch das Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vorgesehenen Schlichtungskommission im Miet- und Pachtrecht.
+- a) als einzige kantonale Instanz in Zivilsachen aus Artikel 5, 7 oder 8 der Schweizerischen Zivilprozessordnung;
+- b) als Rechtsmittelinstanz für Berufungen und Beschwerden, die im 9. Titel der zweiten Teil der Schweizerischen Zivilprozessordnung vorgesehen sind.
 
-Art. 4
+<sup>2</sup> In Angelegenheiten, die dem Kantonsgericht obliegen, ist ein einzelner Kantonsrichter zuständig:
 
-Bezirksgericht
+- a) die in Artikel 5 Absatz 1 des vorliegenden Gesetzes vorgesehenen Angelegenheiten zu untersuchen;
+- b) über einen Antrag zu vorsorglichen Massnahmen oder zur Bewilligung einer vorzeitigen Vollstreckung zu entscheiden oder die Vollstreckbarkeit zu hemmen;
+- c) über die Berufung oder die Beschwerde zu entscheiden, wenn das vereinfachte oder summarische Verfahren erstinstanzlich anwendbar war; der bezeichnete Richter kann den Fall jedoch an einen Gerichtshof zuweisen.
 
-Das Bezirksgericht beurteilt Zivilsachen und entscheidet über vorsorgliche
-Massnahmen, ausser wenn das Gesetz ausdrücklich die Zuständigkeit einer
-anderen Behörde vorsieht.
-1
+<sup>3</sup> Ausserdem entscheidet das Kantonsgericht in Schiedssachen in den in Artikel 356 Absatz 1 der Schweizerischen Zivilprozessordnung vorgesehenen Fällen.
 
-2
+# 3 Andere Bestimmungen
 
-Ausserdem beurteilt das Bezirksgericht:
+###### Art. 6 Zwangsvollstreckungsverfahren
 
-a)
-b)
+<sup>1</sup> Die zuständige Behörde im Sinne von Artikel 343 Absatz 3 der Schweizerischen Zivilprozessordnung ist die Kantonspolizei.
 
-die Vollstreckungsgesuche;
-in Sachen der Schiedsgerichtsbarkeit die in Artikel 356 Absatz 2 der
-Schweizerischen Zivilprozessordnung vorgesehenen Fälle.
+###### Art. 7 Verfahrenssprache
 
-Art. 5
-1
+<sup>1</sup> Ausser vor dem Gemeinderichter, wo die Sprache des Gerichtsortes gilt, können Schriften und mündliche Vorstösse der Parteien oder ihrer Beauftragten auf Deutsch oder Französisch erfolgen.
 
-Das Kantonsgericht beurteilt:
+<sup>2</sup> Der Gemeinderichter und das Bezirksgericht stellen ihre Mitteilungen, Entscheide und Urteile in der Sprache des Gerichtsortes zu.
 
-a)
-b)
+<sup>3</sup> Das Kantonsgericht stellt seine Mitteilungen, Entscheide und Urteile auf Deutsch oder Französisch zu, grundsätzlich in der von der erstinstanzlichen Behörde oder im verfahrenseinleitenden Schriftstück verwendeten Sprache.
 
-2
+###### Art. 8 Öffentlichkeit der Verhandlungen
 
-Kantonsgericht
+<sup>1</sup> Die im zivilrechtlichen Bereich Recht sprechenden Behörden verhandeln unter Ausschluss der Öffentlichkeit.
 
-als einzige kantonale Instanz in Zivilsachen aus Artikel 5, 7 oder 8 der
-Schweizerischen Zivilprozessordnung;
-als Rechtsmittelinstanz für Berufungen und Beschwerden, die im 9. Titel der zweiten Teil der Schweizerischen Zivilprozessordnung vorgesehen sind.
+###### Art. 8a \* Gerichtliches Verbot
 
-270.1
-In Angelegenheiten, die dem Kantonsgericht obliegen, ist ein einzelner
-Kantonsrichter zuständig:
-2
+<sup>1</sup> Auf Anruf des Berechtigten oder im Auftrag des Polizeigerichts ist die Gemeindepolizei oder andernfalls die Kantonspolizei zuständig, die Missachtung des gerichtlichen Verbots (Art. 258 ZPO) festzustellen und abzuklären.
 
-a)
-b)
+<sup>2</sup> Sie verzeigt den Fehlbaren beim Polizeigericht, das die Schweizerische Strafprozessordnung und das Einführungsgesetz zur Schweizerischen Strafprozessordnung anwendet.
 
-c)
+###### Art. 9 Anpassung des kantonalen Rechts
 
-die in Artikel 5 Absatz 1 des vorliegenden Gesetzes vorgesehenen
-Angelegenheiten zu untersuchen;
-über einen Antrag zu vorsorglichen Massnahmen oder zur Bewilligung
-einer vorzeitigen Vollstreckung zu entscheiden oder die Vollstreckbarkeit zu hemmen;
-über die Berufung oder die Beschwerde zu entscheiden, wenn das
-vereinfachte oder summarische Verfahren erstinstanzlich anwendbar
-war; der bezeichnete Richter kann den Fall jedoch an einen Gerichtshof zuweisen.
+<sup>1</sup> Die kantonalen Bestimmungen über das Zivilverfahren werden wie folgt angepasst:
 
-Ausserdem entscheidet das Kantonsgericht in Schiedssachen in den in Artikel 356 Absatz 1 der Schweizerischen Zivilprozessordnung vorgesehenen
-Fällen.
-3
+- a) die Rechtsmittel der Nichtigkeitsklage und der Berufung entsprechen der Beschwerde und der Berufung im Sinne der Zivilprozessordnung;
+- b) jeder Bezug zur kantonalen Zivilprozessordnung betrifft die entsprechende Bestimmung der Zivilprozessordnung.
 
-3 Andere Bestimmungen
-Art. 6
+###### Art. 9a \* Finanzielle Unterstützung zugunsten der mittellosen Partei im Mediationsverfahren
 
-Zwangsvollstreckungsverfahren
+<sup>1</sup> In Zivilsachen leistet der Staat für die Mediation Kostenvorschuss für die Parteien, die nicht über die notwendigen Mittel verfügen und sofern die Gerichtsbehörde den Weg der Mediation empfiehlt.
 
-Die zuständige Behörde im Sinne von Artikel 343 Absatz 3 der Schweizerischen Zivilprozessordnung ist die Kantonspolizei.
-1
+<sup>2</sup> Der Staatsrat erlässt dazu die notwendigen Vollzugsbestimmungen. Er setzt namentlich den Stundentarif des Mediators im Falle einer finanziellen Unterstützung fest, bezeichnet die zuständige Behörde für die Finanzierung der gewährten Leistungen und regelt die Rückzahlung, wenn sich die wirtschaftliche Situation der unterstützten Partei verbessert hat.
 
-Art. 7
+###### Art. 10 Änderungen des geltenden Rechts
 
-Verfahrenssprache
+<sup>1</sup> Das Gesetz über die Anwendung des Grundsatzes der Gleichstellung von Mann und Frau vom 19. Juni 1996 wird abgeändert.
 
-Ausser vor dem Gemeinderichter, wo die Sprache des Gerichtsortes gilt,
-können Schriften und mündliche Vorstösse der Parteien oder ihrer Beauftragten auf Deutsch oder Französisch erfolgen.
-1
+<sup>2</sup> Das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger vom 10. Mai 1978 wird abgeändert.
 
-Der Gemeinderichter und das Bezirksgericht stellen ihre Mitteilungen, Entscheide und Urteile in der Sprache des Gerichtsortes zu.
-2
+<sup>3</sup> Das Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 wird abgeändert.
 
-Das Kantonsgericht stellt seine Mitteilungen, Entscheide und Urteile auf
-Deutsch oder Französisch zu, grundsätzlich in der von der erstinstanzlichen
-Behörde oder im verfahrenseinleitenden Schriftstück verwendeten Sprache.
-3
+<sup>4</sup> Das Gemeindegesetz vom 5. Februar 2004 wird abgeändert.
 
-Art. 8
+<sup>5</sup> Das Notariatsgesetz vom 1 Dezember 2004 wird abgeändert.
 
-Öffentlichkeit der Verhandlungen
+<sup>6</sup> Das Gesetz betreffend die Anwendung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 3. Januar 1991 wird abgeändert.
 
-Die im zivilrechtlichen Bereich Recht sprechenden Behörden verhandeln
-unter Ausschluss der Öffentlichkeit.
-1
+<sup>7</sup> Das Gesetz über die amtliche Vermessung und Geoinformation vom 16. März 2006 wird abgeändert.
 
-3
+<sup>8</sup> Die Verordnung betreffend die Einführung des Grundbuches im Kanton Wallis vom 19. Dezember 1919 wird abgeändert.
 
-270.1
-Art. 8a *
+<sup>9</sup> Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs vom 20. Juni 1996 wird abgeändert.
 
-Gerichtliches Verbot
+<sup>10</sup> Das Vollziehungsreglement zum Gesetz, welches das Bundesgesetz über die Berufsbildung vollzieht vom 20. Februar 1985 wird abgeändert.
 
-Auf Anruf des Berechtigten oder im Auftrag des Polizeigerichts ist die
-Gemeindepolizei oder andernfalls die Kantonspolizei zuständig, die Missachtung des gerichtlichen Verbots (Art. 258 ZPO) festzustellen und abzuklären.
-1
+<sup>11</sup> Das Ausführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz vom Februar 2005 wird abgeändert.
 
-Sie verzeigt den Fehlbaren beim Polizeigericht, das die Schweizerische
-Strafprozessordnung und das Einführungsgesetz zur Schweizerischen Strafprozessordnung anwendet.
-2
+<sup>12</sup> Die Verordnung über die Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen vom 13. Februar 1951 wird abgeändert.
 
-Art. 9
+<sup>13</sup> Das Kantonale Arbeitsgesetz vom 16. November 1966 wird geändert.
 
-Anpassung des kantonalen Rechts
+<sup>14</sup> Die Verordnung zur Bezeichnung der Behörden und Verfahren im Krankenversicherungswesen vom 13. März 1996 wird abgeändert.
 
-Die kantonalen Bestimmungen über das Zivilverfahren werden wie folgt
-angepasst:
-1
+<sup>15</sup> Das Gesetz über die Eingliederung und die Sozialhilfe vom 29. März 1996 wird abgeändert.
 
-a)
-b)
+<sup>16</sup> Die Verordnung betreffend verschiedene Einrichtungen für die Jugend vom 9. Mai 2001 wird abgeändert.
 
-die Rechtsmittel der Nichtigkeitsklage und der Berufung entsprechen
-der Beschwerde und der Berufung im Sinne der Zivilprozessordnung;
-jeder Bezug zur kantonalen Zivilprozessordnung betrifft die entsprechende Bestimmung der Zivilprozessordnung.
+###### Art. 11 Schluss- und Übergangsbestimmungen
 
-Art. 9a *
+<sup>1</sup> Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
 
-Finanzielle Unterstützung zugunsten der mittellosen Partei im
-Mediationsverfahren
+- a) die Zivilprozessordnung vom 24. März 1998;
+- b) das Gesetz betreffend der Anwendung des Lugano-Übereinkommens vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen;
+- c) das Gesetz betreffend den Beitritt zum interkantonalen Konkordat über die Schiedsgerichtsbarkeit vom 23. Juni 1971;
+- d) das Gesetz betreffend den Beitritt zum Konkordat über die Vollstreckung von Zivilurteilen vom 15. November 1978;
+- e) Artikel 22 Absatz 3 der allgemeinen Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 4. Oktober 2000.
 
-In Zivilsachen leistet der Staat für die Mediation Kostenvorschuss für die
-Parteien, die nicht über die notwendigen Mittel verfügen und sofern die Gerichtsbehörde den Weg der Mediation empfiehlt.
-1
+<sup>2</sup> Mit Ausnahme der Vorschriften über die sachliche Zuständigkeit, welche nach Inkrafttreten des Gesetzes Anwendung finden, gelten die Übergangsbestimmungen der Schweizerischen Zivilprozessordnung sinngemäss für das vorliegende Gesetz.
 
-Der Staatsrat erlässt dazu die notwendigen Vollzugsbestimmungen. Er
-setzt namentlich den Stundentarif des Mediators im Falle einer finanziellen
-Unterstützung fest, bezeichnet die zuständige Behörde für die Finanzierung
-der gewährten Leistungen und regelt die Rückzahlung, wenn sich die
-wirtschaftliche Situation der unterstützten Partei verbessert hat.
-2
+<sup>3</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 
-Art. 10
+<sup>4</sup> Der Staatsrat ist für den Vollzug des vorliegenden Gesetzes zuständig und erlässt die Ausführungsbestimmungen zu den Verordnungen des Bundesrates zur Anwendung der Schweizerischen Zivilprozessordnung.
 
-Änderungen des geltenden Rechts
+<sup>5</sup> Er setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
 
-Das Gesetz über die Anwendung des Grundsatzes der Gleichstellung von
-Mann und Frau vom 19. Juni 1996 wird abgeändert.
-1
+# T1 Übergangsbestimmung der Änderung vom 15.11.2013 \*
 
-Das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und
-ihrer Amtsträger vom 10. Mai 1978 wird abgeändert.
-2
+###### Art. T1-1 \*
 
-Das Gesetz über die Organisation der Räte und die Beziehungen zwischen
-den Gewalten vom 28. März 1996 wird abgeändert.
-3
+<sup>1</sup> Das vorliegende Gesetz kommt bei Mediationsverfahren in Zivilsachen zur Anwendung, die von den Bestimmungen der Schweizerischen Zivilprozessordnung oder von jenen der ehemaligen Kantonalen Zivilprozessordnung geleitet werden.
 
-4
+<sup>2</sup> Das vorliegende Gesetz kommt bei Mediationsverfahren jugendstrafrechtlicher Fälle, die beim Inkrafttreten dieses Gesetzes bereits hängig sind, nicht zur Anwendung.
 
-4
+CSW BO/Abl. 26/2010
 
-Das Gemeindegesetz vom 5. Februar 2004 wird abgeändert.
+# Änderungstabelle - Nach Beschluss
 
-270.1
-5
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 11.02.2009 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 26/2010 |
+| 15.11.2013 | 01.06.2014 | Art. 9a | eingefügt | BO/Abl. 51/2013, 14/2014 |
+| 15.11.2013 | 01.06.2014 | Titel T1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
+| 15.11.2013 | 01.06.2014 | Art. T1-1 | eingefügt | BO/Abl. 51/2013, 14/2014 |
+| 11.11.2016 | 01.01.2018 | Art. 8a | eingefügt | BO/Abl. 49/2016, 49/2017 |
+| 16.11.2023 | 01.01.2025 | Art. 3 Abs. 1, b) | geändert | RO/AGS 2024-095 |
 
-Das Notariatsgesetz vom 1 Dezember 2004 wird abgeändert.
+# Änderungstabelle - Nach Artikel
 
-Das Gesetz betreffend die Anwendung des Bundesgesetzes über den Erwerb von Grundstücken durch Personen im Ausland vom 3. Januar 1991
-wird abgeändert.
-6
-
-Das Gesetz über die amtliche Vermessung und Geoinformation vom 16.
-März 2006 wird abgeändert.
-7
-
-Die Verordnung betreffend die Einführung des Grundbuches im Kanton
-Wallis vom 19. Dezember 1919 wird abgeändert.
-8
-
-Das Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
-Konkurs vom 20. Juni 1996 wird abgeändert.
-9
-
-Das Vollziehungsreglement zum Gesetz, welches das Bundesgesetz über
-die Berufsbildung vollzieht vom 20. Februar 1985 wird abgeändert.
-10
-
-Das Ausführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz
-und den Zivilschutz vom Februar 2005 wird abgeändert.
-11
-
-Die Verordnung über die Aufhebung der Sicherungsbeschlagnahme von
-Luftfahrzeugen vom 13. Februar 1951 wird abgeändert.
-12
-
-13
-
-Das Kantonale Arbeitsgesetz vom 16. November 1966 wird geändert.
-
-Die Verordnung zur Bezeichnung der Behörden und Verfahren im Krankenversicherungswesen vom 13. März 1996 wird abgeändert.
-14
-
-Das Gesetz über die Eingliederung und die Sozialhilfe vom 29. März
-1996 wird abgeändert.
-15
-
-Die Verordnung betreffend verschiedene Einrichtungen für die Jugend
-vom 9. Mai 2001 wird abgeändert.
-16
-
-Art. 11
-
-Schluss- und Übergangsbestimmungen
-
-Alle mit diesem Gesetz in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
-1
-
-a)
-b)
-
-c)
-
-die Zivilprozessordnung vom 24. März 1998;
-das Gesetz betreffend der Anwendung des Lugano-Übereinkommens
-vom 16. September 1988 über die gerichtliche Zuständigkeit und die
-Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen;
-das Gesetz betreffend den Beitritt zum interkantonalen Konkordat über
-die Schiedsgerichtsbarkeit vom 23. Juni 1971;
-
-5
-
-270.1
-d)
-e)
-
-das Gesetz betreffend den Beitritt zum Konkordat über die Vollstreckung von Zivilurteilen vom 15. November 1978;
-Artikel 22 Absatz 3 der allgemeinen Ausführungsverordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch vom 4. Oktober
-2000.
-
-Mit Ausnahme der Vorschriften über die sachliche Zuständigkeit, welche
-nach Inkrafttreten des Gesetzes Anwendung finden, gelten die Übergangsbestimmungen der Schweizerischen Zivilprozessordnung sinngemäss für
-das vorliegende Gesetz.
-2
-
-3
-
-Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
-
-Der Staatsrat ist für den Vollzug des vorliegenden Gesetzes zuständig und
-erlässt die Ausführungsbestimmungen zu den Verordnungen des Bundesrates zur Anwendung der Schweizerischen Zivilprozessordnung.
-4
-
-5
-
-Er setzt den Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes fest.
-
-T1 Übergangsbestimmung der Änderung vom 15.11.2013 *
-Art. T1-1 *
-Das vorliegende Gesetz kommt bei Mediationsverfahren in Zivilsachen zur
-Anwendung, die von den Bestimmungen der Schweizerischen Zivilprozessordnung oder von jenen der ehemaligen Kantonalen Zivilprozessordnung
-geleitet werden.
-1
-
-Das vorliegende Gesetz kommt bei Mediationsverfahren jugendstrafrechtlicher Fälle, die beim Inkrafttreten dieses Gesetzes bereits hängig sind, nicht
-zur Anwendung.
-2
-
-6
-
-270.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-11.02.2009
-15.11.2013
-15.11.2013
-15.11.2013
-11.11.2016
-
-Inkrafttreten
-01.01.2011
-01.06.2014
-01.06.2014
-01.06.2014
-01.01.2018
-
-Element
-Erlass
-Art. 9a
-Titel T1
-Art. T1-1
-Art. 8a
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 26/2010
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 49/2016, 49/2017
-
-7
-
-270.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 8a
-Art. 9a
-Titel T1
-Art. T1-1
-
-8
-
-Beschluss
-11.02.2009
-11.11.2016
-15.11.2013
-15.11.2013
-15.11.2013
-
-Inkrafttreten
-01.01.2011
-01.01.2018
-01.06.2014
-01.06.2014
-01.06.2014
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 26/2010
-BO/Abl. 49/2016, 49/2017
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 51/2013, 14/2014
-BO/Abl. 51/2013, 14/2014
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 11.02.2009 | 01.01.2011 | Erstfassung | BO/Abl. 26/2010 |
+| Art. 3 Abs. 1, b) | 16.11.2023 | 01.01.2025 | geändert | RO/AGS 2024-095 |
+| Art. 8a | 11.11.2016 | 01.01.2018 | eingefügt | BO/Abl. 49/2016, 49/2017 |
+| Art. 9a | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
+| Titel T1 | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
+| Art. T1-1 | 15.11.2013 | 01.06.2014 | eingefügt | BO/Abl. 51/2013, 14/2014 |
