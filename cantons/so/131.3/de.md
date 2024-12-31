@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/245972/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 131.3
 Verzeichnis der solothurnischen
 Gemeinden
-Vom 28. Oktober 1997 (Stand 1. Januar 2024)
+Vom 28. Oktober 1997 (Stand 1. Januar 2025)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 47, 49, 51, 54 und 55 der Kantonsverfassung vom 8. Juni 1986
@@ -66,15 +66,14 @@ Beinwil
 Nunningen
 4.*
 Himmelried
-e)
-Bezirk Gösgen
-1.*
-Stüsslingen
+5.*
+Bärschwil
 GS 94, 269
 
 1
 
 131.3
+e)
 
 f)
 
@@ -83,6 +82,9 @@ g)*
 h)*
 i)*
 
+Bezirk Gösgen
+1.*
+Stüsslingen
 2.*
 …
 3.*
@@ -123,6 +125,8 @@ Bezirk Olten
 Rickenbach
 2.*
 Fulenbach
+3.*
+Däniken
 
 2. Einwohnergemeinden
 § 2
@@ -153,19 +157,20 @@ Langendorf
 9.
 Lommiswil
 10.* …
+2
+
+131.3
+
+c)
+
+d)
+
 11.
 Oberdorf
 12.
 Riedholz
 13.
 Rüttenen
-2
-
-131.3
-c)
-
-d)
-
 14.
 Selzach
 Bezirk Bucheggberg
@@ -235,11 +240,6 @@ Obergerlafingen
 18.
 Recherswil
 19.* …
-20.
-Subingen
-21.
-Zuchwil
-
 3
 
 131.3
@@ -253,6 +253,10 @@ h)
 
 4
 
+20.
+Subingen
+21.
+Zuchwil
 Bezirk Thal
 1.*
 …
@@ -290,8 +294,8 @@ Wolfwil
 Bezirk Olten
 1.
 Boningen
-2.
-Däniken
+2.*
+…
 3.
 Dulliken
 4.
@@ -333,16 +337,17 @@ Niedergösgen
 Obergösgen
 8.*
 …
-9.*
-…
-10.
-Trimbach
 
 131.3
+
 i)
 
 k)
 
+9.*
+…
+10.
+Trimbach
 11.
 Winznau
 12.
@@ -370,8 +375,8 @@ Rodersdorf
 11.
 Witterswil
 Bezirk Thierstein
-1.
-Bärschwil
+1.*
+…
 2.*
 …
 3.
@@ -418,10 +423,6 @@ Günsberg
 …
 8.
 Langendorf
-9.
-Lommiswil
-10.
-Niederwil
 5
 
 131.3
@@ -432,6 +433,10 @@ d)
 
 6
 
+9.
+Lommiswil
+10.
+Niederwil
 11.
 Oberdorf
 12.
@@ -508,9 +513,6 @@ Horriwil
 Lohn
 16.
 Luterbach
-17.
-Obergerlafingen
-18.* …
 
 131.3
 
@@ -522,6 +524,9 @@ g)
 
 h)
 
+17.
+Obergerlafingen
+18.* …
 19.
 Recherswil
 20.* …
@@ -568,8 +573,8 @@ Wolfwil
 Bezirk Olten
 1.
 Boningen
-2.
-Däniken
+2.*
+…
 3.
 Dulliken
 4.
@@ -601,10 +606,6 @@ Hauenstein-Ifenthal
 …
 3.
 Lostorf
-4.*
-…
-5.
-Niedergösgen
 7
 
 131.3
@@ -613,6 +614,10 @@ i)
 
 k)
 
+4.*
+…
+5.
+Niedergösgen
 6.
 Obererlinsbach
 7.
@@ -650,8 +655,8 @@ Rodersdorf
 11.
 Witterswil
 Bezirk Thierstein
-1.
-Bärschwil
+1.*
+…
 2.*
 …
 3.
@@ -681,13 +686,11 @@ a)
 Bezirke Solothurn und Lebern
 1.*
 Solothurn (Solothurn: exkl. Ortsteil Steingrubenquartier)
-2.
-Bellach (Bellach)
-3.
-Bettlach (Bettlach)
 8
 
 131.3
+2.
+3.
 4.*
 
 b)
@@ -696,8 +699,8 @@ c)
 
 d)
 
-e)
-
+Bellach (Bellach)
+Bettlach (Bettlach)
 Flumenthal-Hubersdorf (Flumenthal, Hubersdorf, Kammersrohr: exkl. Ortsteile vorderer und hinterer Mattenhof)
 5.
 Grenchen (Grenchen)
@@ -770,19 +773,10 @@ Oberbuchsiten (Oberbuchsiten)
 Oensingen (Oensingen)
 8.
 Wolfwil (Wolfwil)
-Bezirk Olten
-1.
-Dulliken (Dulliken)
 9
 
 131.3
-2.
-3.*
-4.
-5.*
-6.*
-7.*
-8.*
+e)
 
 f)
 
@@ -792,12 +786,22 @@ h)
 
 10
 
+Bezirk Olten
+1.
+Dulliken (Dulliken)
+2.
 Fulenbach (Fulenbach)
+3.*
 Gretzenbach-Däniken (Däniken, Gretzenbach)
+4.
 Gunzgen (Gunzgen)
+5.*
 Hägendorf-Rickenbach (Hägendorf, Rickenbach)
+6.*
 Kappel-Boningen (Boningen, Kappel)
+7.*
 Olten/Starrkirch-Wil (Olten, Starrkirch-Wil)
+8.*
 Schönenwerd-Eppenberg-Wöschnau (Eppenberg-Wöschnau,
 Schönenwerd)
 9.*
@@ -866,10 +870,12 @@ Himmelried (Himmelried: exkl. Ortsteil Schindelboden)
 Kleinlützel (Kleinlützel)
 9.
 Meltingen (Meltingen)
-10.
-Oberkirch (Nunningen, Zullwil)
 
 131.3
+10.
+
+Oberkirch (Nunningen, Zullwil)
+
 4.2. Christkatholische Kirchgemeinden
 § 5
 1
@@ -913,12 +919,10 @@ Bezirk Bucheggberg
 1.*
 Aetingen-Mühledorf (Buchegg: Ortsteile Aetigkofen, Aetingen, Brügglen, Hessigkofen, Küttigkofen, Kyburg-Buchegg,
 Mühledorf und Tscheppach, Unterramsern)
-2.*
-Lüsslingen (Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil)
-
 11
 
 131.3
+2.*
 3.*
 
 c)
@@ -931,6 +935,9 @@ f)
 
 g)
 
+12
+
+Lüsslingen (Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil)
 Messen (Bernische Gemeinden Fraubrunnen: Ortsteile Etzelkofen und Mülchi, Rapperswil: Ortsteil Ruppoldsried; solothurnische Gemeinden Buchegg: Ortsteil Gächliwil, Messen)
 4.*
 Oberwil (Bernische Gemeinde Oberwil bei Büren; solothurnische Gemeinden Biezwil, Buchegg: Ortsteile Bibern, Gossliwil
@@ -979,13 +986,11 @@ Zullwil)
 2.
 Kleinlützel (Kleinlützel)
 
+131.3
 5. Inkrafttreten und Referendum
 § 7
 1
 Dieser Beschluss tritt rückwirkend auf den 1. Januar 1997 in Kraft und unterliegt dem fakultativen Referendum.
-12
-
-131.3
 Die Referendumsfrist ist am 19. Februar 1998 unbenutzt abgelaufen.
 
 13
@@ -2674,6 +2679,28 @@ Inkrafttreten
 
 01.01.2024
 
+11.09.2024
+
+01.01.2025
+
+11.09.2024
+11.09.2024
+
+01.01.2025
+01.01.2025
+
+11.09.2024
+
+01.01.2025
+
+11.09.2024
+
+01.01.2025
+
+11.09.2024
+
+01.01.2025
+
 20
 
 Element
@@ -2717,6 +2744,17 @@ Element
 3.
 § 6 Abs. 1, b),
 4.
+§ 1 Abs. 1, d),
+5.
+§ 1 Abs. 1, i), 3.
+§ 2 Abs. 1, g),
+2.
+§ 2 Abs. 1, k),
+1.
+§ 3 Abs. 1, g),
+2.
+§ 3 Abs. 1, k),
+1.
 
 Änderung
 geändert
@@ -2800,6 +2838,28 @@ geändert
 
 GS 2023, 39
 
+eingefügt
+
+GS 2024, 29
+
+eingefügt
+aufgehoben
+
+GS 2024, 29
+GS 2024, 29
+
+aufgehoben
+
+GS 2024, 29
+
+aufgehoben
+
+GS 2024, 29
+
+aufgehoben
+
+GS 2024, 29
+
 131.3
 * Änderungstabelle - Nach Artikel
 Element
@@ -2826,6 +2886,8 @@ Element
 3.
 § 1 Abs. 1, d),
 4.
+§ 1 Abs. 1, d),
+5.
 § 1 Abs. 1, e),
 1.
 § 1 Abs. 1, e),
@@ -2851,8 +2913,6 @@ Element
 2.
 § 1 Abs. 1, g),
 2.
-§ 1 Abs. 1, g),
-3.
 
 Beschluss
 08.05.2001
@@ -2945,6 +3005,14 @@ GS 2019, 28
 eingefügt
 
 GS 2020, 97
+
+11.09.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024, 29
 
 11.11.1998
 
@@ -3039,18 +3107,12 @@ aufgehoben
 
 GS 2011, 46
 
-11.03.2008
-
-01.01.2008
-
-eingefügt
-
--
-
 21
 
 131.3
 Element
+§ 1 Abs. 1, g),
+3.
 § 1 Abs. 1, g),
 3.
 § 1 Abs. 1, g),
@@ -3065,6 +3127,7 @@ Element
 § 1 Abs. 1, i)
 § 1 Abs. 1, i), 1.
 § 1 Abs. 1, i), 2.
+§ 1 Abs. 1, i), 3.
 § 2 Abs. 1, b),
 3.
 § 2 Abs. 1, b),
@@ -3101,21 +3164,27 @@ Element
 10.
 § 2 Abs. 1, d),
 12.
-§ 2 Abs. 1, d),
-13.
 
 22
 
 Beschluss
-19.06.2012
+11.03.2008
 
 Inkrafttreten
-01.01.2013
+01.01.2008
 
 Änderung
-aufgehoben
+eingefügt
 
 GS Fundstelle
+-
+
+19.06.2012
+
+01.01.2013
+
+aufgehoben
+
 GS 2012, 40
 
 15.12.2021
@@ -3156,19 +3225,23 @@ eingefügt
 24.06.2009
 24.06.2009
 04.09.2012
+11.09.2024
 08.05.2001
 
 01.01.2010
 01.01.2010
 01.01.2013
+01.01.2025
 01.01.2001
 
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
 
 GS 2012, 60
+GS 2024, 29
 -
 
 29.01.2003
@@ -3305,16 +3378,10 @@ aufgehoben
 
 GS 2023, 33
 
-15.12.2021
-
-01.01.2022
-
-aufgehoben
-
-GS 2021, 65
-
 131.3
 Element
+§ 2 Abs. 1, d),
+13.
 § 2 Abs. 1, d),
 17.
 § 2 Abs. 1, d),
@@ -3330,6 +3397,8 @@ Element
 § 2 Abs. 1, e),
 8.
 § 2 Abs. 1, f), 6.
+§ 2 Abs. 1, g),
+2.
 § 2 Abs. 1, g),
 5.
 § 2 Abs. 1, g),
@@ -3354,6 +3423,8 @@ Element
 § 2 Abs. 1, i),
 10.
 § 2 Abs. 1, k),
+1.
+§ 2 Abs. 1, k),
 2.
 § 2 Abs. 1, k),
 8.
@@ -3363,12 +3434,6 @@ Element
 10.
 § 3 Abs. 1, b),
 3.
-§ 3 Abs. 1, b),
-7.
-§ 3 Abs. 1, c),
-11.
-§ 3 Abs. 1, c),
-15.
 
 Beschluss
 15.12.2021
@@ -3380,6 +3445,14 @@ Inkrafttreten
 aufgehoben
 
 GS Fundstelle
+GS 2021, 65
+
+15.12.2021
+
+01.01.2022
+
+aufgehoben
+
 GS 2021, 65
 
 15.05.2007
@@ -3431,12 +3504,20 @@ aufgehoben
 GS 2020, 88
 
 11.03.2008
-04.09.2012
+11.09.2024
 
 01.01.2008
-01.01.2013
+01.01.2025
 
 aufgehoben
+aufgehoben
+
+GS 2024, 29
+
+04.09.2012
+
+01.01.2013
+
 aufgehoben
 
 GS 2012, 60
@@ -3520,6 +3601,14 @@ aufgehoben
 
 -
 
+11.09.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024, 29
+
 29.01.2003
 
 01.01.2003
@@ -3560,34 +3649,16 @@ aufgehoben
 
 -
 
-29.01.2003
-
-01.01.2003
-
-aufgehoben
-
--
-
-24.01.2006
-
-01.01.2006
-
-aufgehoben
-
--
-
-24.06.2009
-
-01.01.2010
-
-geändert
-
--
-
 23
 
 131.3
 Element
+§ 3 Abs. 1, b),
+7.
+§ 3 Abs. 1, c),
+11.
+§ 3 Abs. 1, c),
+15.
 § 3 Abs. 1, c),
 17.
 § 3 Abs. 1, c),
@@ -3614,6 +3685,8 @@ Element
 6.
 § 3 Abs. 1, f), 6.
 § 3 Abs. 1, g),
+2.
+§ 3 Abs. 1, g),
 5.
 § 3 Abs. 1, g),
 11.
@@ -3632,27 +3705,43 @@ Element
 § 3 Abs. 1, i), 6.
 § 3 Abs. 1, i), 7.
 § 3 Abs. 1, i), 8.
-§ 3 Abs. 1, i),
-10.
-§ 3 Abs. 1, k),
-2.
-§ 3 Abs. 1, k),
-8.
-§ 3 Abs. 1, k),
-9.
 
 24
 
 Beschluss
-15.05.2007
+29.01.2003
 
 Inkrafttreten
-01.01.2007
+01.01.2003
 
 Änderung
 aufgehoben
 
 GS Fundstelle
+-
+
+24.01.2006
+
+01.01.2006
+
+aufgehoben
+
+-
+
+24.06.2009
+
+01.01.2010
+
+geändert
+
+-
+
+15.05.2007
+
+01.01.2007
+
+aufgehoben
+
 -
 
 26.06.2013
@@ -3744,12 +3833,20 @@ aufgehoben
 -
 
 11.03.2008
-04.09.2012
+11.09.2024
 
 01.01.2008
-01.01.2013
+01.01.2025
 
 aufgehoben
+aufgehoben
+
+GS 2024, 29
+
+04.09.2012
+
+01.01.2013
+
 aufgehoben
 
 GS 2012, 60
@@ -3807,16 +3904,13 @@ aufgehoben
 26.01.2010
 06.05.2003
 11.05.2005
-26.03.2002
 
 01.01.2005
 01.01.2001
 01.01.2010
 01.01.2003
 01.01.2005
-01.01.2001
 
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3824,33 +3918,19 @@ aufgehoben
 aufgehoben
 
 -
-
-29.01.2003
-
-01.01.2003
-
-aufgehoben
-
--
-
-16.12.2020
-
-01.01.2021
-
-aufgehoben
-
-GS 2020, 97
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
 
 131.3
 Element
+§ 3 Abs. 1, i),
+10.
+§ 3 Abs. 1, k),
+1.
+§ 3 Abs. 1, k),
+2.
+§ 3 Abs. 1, k),
+8.
+§ 3 Abs. 1, k),
+9.
 § 3 Abs. 1, k),
 10.
 § 4 Abs. 1, a),
@@ -3894,28 +3974,57 @@ Element
 5.
 § 4 Abs. 1, e),
 6.
-§ 4 Abs. 1, e),
-7.
-§ 4 Abs. 1, e),
-7.
-§ 4 Abs. 1, e),
-8.
-§ 4 Abs. 1, e),
-9.
-§ 4 Abs. 1, e),
-10.
-§ 4 Abs. 1, f), 1.
 
 Beschluss
-03.09.2019
+26.03.2002
 
 Inkrafttreten
-01.01.2020
+01.01.2001
 
 Änderung
 aufgehoben
 
 GS Fundstelle
+-
+
+11.09.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024, 29
+
+29.01.2003
+
+01.01.2003
+
+aufgehoben
+
+-
+
+16.12.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020, 97
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+03.09.2019
+
+01.01.2020
+
+aufgehoben
+
 GS 2019, 28
 
 12.12.2017
@@ -4082,58 +4191,21 @@ geändert
 
 GS 2023, 14
 
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
-10.05.2023
-
-01.09.2023
-
-geändert
-
-GS 2023, 14
-
-10.05.2023
-
-01.09.2023
-
-geändert
-
-GS 2023, 14
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
-10.05.2023
-
-01.09.2023
-
-geändert
-
-GS 2023, 14
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
 25
 
 131.3
 Element
+§ 4 Abs. 1, e),
+7.
+§ 4 Abs. 1, e),
+7.
+§ 4 Abs. 1, e),
+8.
+§ 4 Abs. 1, e),
+9.
+§ 4 Abs. 1, e),
+10.
+§ 4 Abs. 1, f), 1.
 § 4 Abs. 1, f), 7.
 § 4 Abs. 1, f), 8.
 § 4 Abs. 1, f),
@@ -4175,37 +4247,69 @@ Element
 4.
 § 5 Abs. 1, b),
 5.
-§ 6 Abs. 1, a),
-1.
-§ 6 Abs. 1, a),
-2.
-§ 6 Abs. 1, b),
-1.
-§ 6 Abs. 1, b),
-2.
-§ 6 Abs. 1, b),
-3.
-§ 6 Abs. 1, b),
-3.
 
 26
 
 Beschluss
-01.07.2020
-12.12.2017
 12.12.2017
 
 Inkrafttreten
-01.01.2021
-01.01.2018
 01.01.2018
 
 Änderung
 geändert
+
+GS Fundstelle
+GS 2017, 57
+
+10.05.2023
+
+01.09.2023
+
+geändert
+
+GS 2023, 14
+
+10.05.2023
+
+01.09.2023
+
+geändert
+
+GS 2023, 14
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+10.05.2023
+
+01.09.2023
+
+geändert
+
+GS 2023, 14
+
+12.12.2017
+01.07.2020
+12.12.2017
+12.12.2017
+
+01.01.2018
+01.01.2021
+01.01.2018
+01.01.2018
+
+geändert
+geändert
 geändert
 aufgehoben
 
-GS Fundstelle
+GS 2017, 57
 GS 2020, 40
 GS 2017, 57
 GS 2017, 57
@@ -4358,56 +4462,20 @@ aufgehoben
 
 -
 
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
-12.12.2017
-
-01.01.2018
-
-geändert
-
-GS 2017, 57
-
-07.05.2019
-
-01.01.2020
-
-geändert
-
-GS 2019, 16
-
 131.3
 Element
+§ 6 Abs. 1, a),
+1.
+§ 6 Abs. 1, a),
+2.
+§ 6 Abs. 1, b),
+1.
+§ 6 Abs. 1, b),
+2.
+§ 6 Abs. 1, b),
+3.
+§ 6 Abs. 1, b),
+3.
 § 6 Abs. 1, b),
 3.
 § 6 Abs. 1, b),
@@ -4450,15 +4518,63 @@ Element
 § 6 Abs. 1, f), 4.
 
 Beschluss
-13.09.2023
+12.12.2017
 
 Inkrafttreten
-01.01.2024
+01.01.2018
 
 Änderung
 geändert
 
 GS Fundstelle
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+12.12.2017
+
+01.01.2018
+
+geändert
+
+GS 2017, 57
+
+07.05.2019
+
+01.01.2020
+
+geändert
+
+GS 2019, 16
+
+13.09.2023
+
+01.01.2024
+
+geändert
+
 GS 2023, 39
 
 12.12.2017
