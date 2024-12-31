@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de pesticides présents dans ou sur les produits d'origine végétale ou animale (OPOVA)"
 short: "OPOVA"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-151-20240701-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-151-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les limites maximales applicables aux résidus de pesti
 
 (OPOVA)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2024)
+du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -193,6 +193,10 @@ Les denrées alimentaires non conformes à la modification du 31 mai 2023 peuven
 
 Les denrées alimentaires contenant des substances actives pour lesquelles une limite maximale plus faible est fixée par la modification du 29 mai 2024 peuvent encore être importées et fabriquées dans le respect des limites maximales définies selon l’ancien droit jusqu’au 1<sup>er</sup> janvier 2025 et remises au consommateur jusqu’à épuisement des stocks.
 
+###### Art. 13g[^26] Disposition transitoire de la modification du 13 novembre 2024
+
+Les denrées alimentaires contenant des substances actives pour lesquelles une limite maximale plus faible est fixée par la modification du 13 novembre 2024 peuvent encore être importées et fabriquées dans le respect des limites maximales définies selon l’ancien droit jusqu’au 1<sup>er</sup> juillet 2025 et remises au consommateur jusqu’à épuisement des stocks.
+
 ###### Art. 14 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2017.
@@ -205,7 +209,7 @@ Annexe 1
 
 ## 1 Remarque explicative
 
-La liste des produits d’origine végétale ou animale selon l’annexe I, parties A et B, du règlement (CE) n<sup>o</sup> 396/2005<sup>[^26]</sup> s’applique. Les produits non répertoriés dans cette liste sont mentionnés dans le tableau de la présente annexe.
+La liste des produits d’origine végétale ou animale selon l’annexe I, parties A et B, du règlement (CE) n<sup>o</sup> 396/2005<sup>[^27]</sup> s’applique. Les produits non répertoriés dans cette liste sont mentionnés dans le tableau de la présente annexe.
 
 ## 2 Remarque explicative concernant l’annexe I du règlement (CE) n<sup>o</sup> 396/2005
 
@@ -227,7 +231,7 @@ Annexe 2
 
 (art. 3, al. 3 et 5, 8, al. 1, let. a, et 3, let. c)
 
-# Limites maximales autorisées pour les résidus de pesticides[^27]
+# Limites maximales autorisées pour les résidus de pesticides[^28]
 
 Annexe 3
 
@@ -357,7 +361,7 @@ Annexe 4
 
 (art. 8, al. 3, let. a)
 
-# Combinaisons substance active – produit selon l’art. 11, al. 4 (fumigants)
+# Combinaisons substance active – produit selon l’art. 8, al. 3, let. a (fumigants)
 
 ## 1 Remarque explicative
 
@@ -431,5 +435,6 @@ Ce tableau présente les combinaisons substance active – produit pour lesquell
 [^23]: Introduit par le ch. I de l’O de l’OSAV du 31 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 289).
 [^24]: Introduit par le ch. I de l’O de l’OSAV du 24 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 789).
 [^25]: Introduit par le ch. I de l’O de l’OSAV du 29 mai 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 247).
-[^26]: Règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1049, JO L 189 du 26.7.2018, p. 9.
-[^27]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/247 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^26]: Introduit par le ch. I de l’O de l’OSAV du 13 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024754).
+[^27]: Règlement (CE) no 396/2005 du Parlement européen et du Conseil du 23 février 2005 concernant les limites maximales applicables aux résidus de pesticides présents dans ou sur les denrées alimentaires et les aliments pour animaux d’origine végétale et animale et modifiant la directive 91/414/CEE du Conseil, JO L 70 du 16.3.2005, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1049, JO L 189 du 26.7.2018, p. 9.
+[^28]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/754 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
