@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2024"
+title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2025"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.31/versions/7901/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.31/versions/8107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "lexwork"
 ---
 
 122.72.31
 
-Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2024
+Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2025
 
-vom 12.12.2023 (Fassung in Kraft getreten am 01.01.2024)
+vom 10.12.2024 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -21,7 +21,7 @@ gestützt auf Artikel 81 des Gesetzes vom 17. Oktober 2001 über das Staatsperso
 
 in Erwägung:
 
-Der Landesindex der Konsumentenpreise, der als Bezugsgrösse für die Berechnung des Teuerungsausgleichs für die Löhne des Staatspersonals dient, lag im November 2023 bei 114,2 Punkten (Basis Mai 2000 = 100 Punkte). Gegenüber November 2022 (112,6 Punkte) ist er somit um 1,6 Punkte, also um 1,42 % gestiegen. Die Löhne des Staatspersonals werden also per 1. Januar 2024 mit einer Erhöhung um 1,42 % der Teuerung angepasst.
+Der Staatsrat hat im Rahmen des Staatsvoranschlags 2025 beschlossen, die Löhne nicht an die Teuerung anzupassen. Damit werden die 2024 geltenden Lohnskalen 2025 unverändert beibehalten.
 
 Auf Antrag der Finanzdirektion,
 
@@ -29,11 +29,11 @@ beschliesst:
 
 ###### Art. 1 Anpassung der Lohnskalen
 
-<sup>1</sup> Die allgemeine Lohnskala und die Sonderlohnskala (Lohnskalen) werden um 1,42 % erhöht.
+<sup>1</sup> Die 2024 geltenden Lohnskalen werden 2025 unverändert beibehalten.
 
-###### Art. 2 Allgemeine Lohnskala per 1. Januar 2024
+###### Art. 2 Allgemeine Lohnskala per 1. Januar 2025
 
-<sup>1</sup> Für die Festsetzung des Grundlohns des Staatspersonals per 1. Januar 2024 gilt folgende allgemeine Lohnskala:
+<sup>1</sup> Für die Festsetzung des Grundlohns des Staatspersonals per 1. Januar 2025 gilt folgende allgemeine Lohnskala:
 
 | Klasse | Minimum in Fr. | Minimum in Fr. (einschl. 13. Monatslohn) | Maximum in Fr. | Maximum in Fr. (einschl. 13. Monatslohn) |
 |---|---|---|---|---|
@@ -74,11 +74,11 @@ beschliesst:
 | 35 | 143'647.80 | 155'618.45 | 203'233.20 | 220'169.30 |
 | 36 | 148'999.20 | 161'415.80 | 210'147.00 | 227'659.25 |
 
-<sup>2</sup> Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von November 2023, also 114,2 Punkten (Mai 2000 = 100 Punkte).
+<sup>2</sup> Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von November 2023, d, h. 114,2 Punkten (Mai 2000 = 100 Punkte).
 
-###### Art. 3 Sonderlohnskala per 1. Januar 2024
+###### Art. 3 Sonderlohnskala per 1. Januar 2025
 
-<sup>1</sup> Für die Festsetzung des Grundlohns gewisser Personalkategorien per 1. Januar 2024 gilt folgende Sonderlohnskala:
+<sup>1</sup> Für die Festsetzung des Grundlohns gewisser Personalkategorien per 1. Januar 2025 gilt folgende Sonderlohnskala:
 
 | Klasse | Minimum in Fr. | Minimum in Fr. (einschl. 13. Monatslohn) | Maximum | Maximum in Fr. (einschl. 13. Monatslohn) |
 |---|---|---|---|---|
@@ -87,22 +87,22 @@ beschliesst:
 | H03 | 166'119.00 | 179'962.25 | 231'816.00 | 251'134.00 |
 | H04 | 172'132.80 | 186'477.20 | 239'419.20 | 259'370.80 |
 
-<sup>2</sup> Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von November 2023, also 114,2 Punkten (Mai 2000 = 100 Punkte).
+<sup>2</sup> Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von November 2023, d. h. 114,2 Punkten (Mai 2000 = 100 Punkte).
 
 ###### Art. 4 Subventionierte Sektoren
 
 <sup>1</sup> Subventioniert der Staat die Lohnkosten gewisser Sektoren, so werden die entsprechenden Subventionen im gleichen Verhältnis wie die Löhne des Staatspersonals angepasst.
 
-2023_117
+2025_001
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 12.12.2023 | Erlass | Grunderlass | 01.01.2024 | 2023_117 |
+| 10.12.2024 | Erlass | Grunderlass | 01.01.2025 | 2025_001 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 12.12.2023 | 01.01.2024 | 2023_117 |
+| Erlass | Grunderlass | 10.12.2024 | 01.01.2025 | 2025_001 |
