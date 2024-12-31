@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 32.01"
 title: "Règlement d’application de la loi sur l'accueil à journée continue"
 lang: "fr"
-version: "2020-11-24"
-source: "https://www.lexfind.ch/tolv/218749/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33047"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 6 32.01: Règlement d’application de la loi sur l'accueil à journée c
 
 Source SILGENEVE PUBLIC
 
-Nouveau règlement
+Dernières modifications au 1er janvier 2025
 
 Règlement d’application de la loi
 sur l'accueil à journée continue
@@ -57,8 +57,8 @@ Entités chargées de l'encadrement des enfants
 2 Les communes non-membres du groupement peuvent déléguer l'encadrement des enfants, par la voie d'un
 contrat, à des entités.
 3 Conformément à l'ordonnance fédérale sur le placement d'enfants, du 19 octobre 1977 (ci-après :
-l'ordonnance fédérale), et à l'article 32 de la loi sur l'enfance et la jeunesse, du 1er mars 2018, ces entités sont
-agréées par le département, soit pour lui l'office de l'enfance et de la jeunesse.
+l'ordonnance fédérale), et à l'article 32 de la loi sur l'enfance et la jeunesse, du 1 er mars 2018, ces entités sont
+agréées par le département, soit pour lui l'office cantonal de l'enfance et de la jeunesse. (1)
 Art. 5
 Prestation des repas de midi
 Les modalités de la délégation de la prestation des repas de midi sont définies par la voie d'un règlement
@@ -69,12 +69,12 @@ Conformément au règlement relatif à la construction, à la rénovation et à 
 l'enseignement primaire régulier et spécialisé, du 23 mai 2018, les communes doivent fournir les installations
 scolaires ainsi que les équipements fixes et mobiles destinés aux activités de l'accueil à journée continue et au
 repas de midi. Le programme est défini dans l'annexe du règlement précité. Pour le surplus, les équipements
-
+subsidiaires devant être mis à disposition de chaque unité parascolaire par les communes sont précisés dans
+le cadre de référence, défini à l’article 8 du présent règlement.
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 6 32.01: Règlement d’application de la loi sur l'accueil à journée continue (RAJC)
-subsidiaires devant être mis à disposition de chaque unité parascolaire par les communes sont précisés dans
-le cadre de référence, défini à l’article 8 du présent règlement.
+
 Art. 7
 Transmission d’informations
 1 Tout au long de l'année scolaire, les établissements scolaires et les autres entités du département ainsi que
@@ -128,19 +128,18 @@ carence.
 carence devant être, le cas échéant, observé.
 
 Chapitre II
-Art. 12
 
 Accueil à journée continue pour les élèves du degré secondaire I
 (cycle d’orientation)
 
+Art. 12
 Organisation
-
-Source SILGENEVE PUBLIC, 2
-
-rsGE J 6 32.01: Règlement d’application de la loi sur l'accueil à journée continue (RAJC)
 La mise en place des prestations de repas et d'accueil durant la pause de midi dépend des besoins collectifs
 identifiés. Cette analyse est conduite par la direction de l'établissement scolaire et soumise à la direction
 générale de l'enseignement obligatoire.
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 6 32.01: Règlement d’application de la loi sur l'accueil à journée continue (RAJC)
 Art. 13
 Modalités d'accueil
 1 La direction de l'établissement scolaire concerné est responsable de la mise en place du dispositif d'accueil
@@ -196,23 +195,25 @@ les familles des barèmes d'exonération et des rabais ainsi que des modalités 
 4 Ces informations sont publiées sur le site Internet du département.
 
 Chapitre III
+
+Autorité de surveillance
+
 Art. 20
-
 Autorité de surveillance
+1 Le département, soit pour lui l'office cantonal de l'enfance et de la jeunesse, est l'autorité de surveillance de
+l'accueil à journée continue.(1)
 
-Autorité de surveillance
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 6 32.01: Règlement d’application de la loi sur l'accueil à journée continue (RAJC)
-1 Le département, soit pour lui l'office de l'enfance et de la jeunesse, est l'autorité de surveillance de l'accueil à
-
-journée continue.
 2 Les entités chargées de l'encadrement des enfants dans les communes non-membres du groupement sont
+
 agréées sur la base des conditions fixées dans l'ordonnance fédérale et du cadre de référence défini à l'article
 8 du présent règlement.
 3 L'entité agréée est la personne morale qui est mandatée pour l'encadrement des enfants.
-4 Si, dans le cadre de la surveillance, l'office de l'enfance et de la jeunesse constate que le cadre de référence
-met en péril les enfants, il applique les dispositions de l'ordonnance fédérale. Il en informe les communes nonmembres du groupement et soumet des propositions de mesures pour y remédier.
+4 Si, dans le cadre de la surveillance, l'office cantonal de l'enfance et de la jeunesse constate que le cadre de
+référence met en péril les enfants, il applique les dispositions de l'ordonnance fédérale. Il en informe les
+communes non-membres du groupement et soumet des propositions de mesures pour y remédier. (1)
 
 Chapitre IV
 
@@ -232,7 +233,8 @@ Intitulé
 
 J 6 32.01 R d’application de la loi sur
 l'accueil à journée continue
-Modification : néant
+Modifications :
+1. n.t. : 4/3, 20/1, 20/4
 
 Date
 d'adoption
@@ -243,5 +245,9 @@ vigueur
 18.11.2020
 
 24.11.2020
+
+18.12.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 4
