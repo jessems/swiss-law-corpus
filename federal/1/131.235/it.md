@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Costituzione della Repubblica e Cantone del Giura, del 20 marzo 1977"
 lang: "it"
-version: "2023-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20230618/it/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20230618-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione <br>della Repubblica e Cantone del Giura
 
-del 20 marzo 1977 (Stato 18 giugno 2023)[^2]
+del 20 marzo 1977 (Stato 1° gennaio 2025)[^2]
 
 Il Popolo giurassiano,
 
@@ -860,7 +860,7 @@ La legge disciplina le modalità di elezione, l’organizzazione e le competenze
 
 ###### Art. 109 Numero e estensione
 
-<sup>1</sup> Il territorio del Cantone è suddiviso in tre distretti: Delémont, Les Franches-Montagnes, Porrentruy.
+<sup>1</sup> Il territorio del Cantone è suddiviso in quattro distretti: Delémont, Les Franches-Montagnes, Porrentruy, Moutier.[^34]
 
 <sup>2</sup> I distretti sono delimitati dalla legge.
 
@@ -982,7 +982,7 @@ I contribuenti partecipano solidalmente, secondo la loro capacità economica, ag
 
 <sup>5</sup> Lo Stato organizza il controllo delle finanze cantonali e comunali.
 
-###### Art. 123a[^34] Freno all’indebitamento
+###### Art. 123a[^35] Freno all’indebitamento
 
 <sup>1</sup> Il bilancio preventivo dello Stato deve presentare un grado di autofinanziamento superiore o pari all’80 per cento.
 
@@ -1068,7 +1068,7 @@ Laregalìa delle miniere e quella del sale sono di esclusiva dello Stato.
 
 <sup>2</sup> Lo Stato e i Comuni collaborano alla riscossione dell’imposta di culto per mezzo dei loro servizi amministrativi.
 
-<sup>3</sup> Le decisioni delle Chiese riconosciute o delle loro parrocchie in materia di imposte possono essere impugnate conformemente alla legge. [^35]
+<sup>3</sup> Le decisioni delle Chiese riconosciute o delle loro parrocchie in materia di imposte possono essere impugnate conformemente alla legge. [^36]
 
 <sup>4</sup> La legge disciplina i casi in cui lo Stato versa sussidi alle Chiese.
 
@@ -1096,11 +1096,9 @@ Laregalìa delle miniere e quella del sale sono di esclusiva dello Stato.
 
 <sup>3</sup> Se l’aggiunta costituzionale è respinta, il Parlamento sottopone al Popolo un nuovo progetto nel termine di un anno.
 
-###### Art. 138[^36]
+###### Art. 138[^37]
 
-###### Art. 139[^37] Procedura di creazione di un nuovo Cantone
-
-Nel rispetto del diritto federale e del diritto dei Cantoni interessati, il Governo è autorizzato ad avviare una procedura di creazione di un nuovo Cantone che comprenda la regione del Giura bernese e quella del Cantone del Giura.
+###### Art. 139[^38]
 
 # Disposizioni finali e transitorie
 
@@ -1110,7 +1108,7 @@ La Costituente decreta l’entrata in vigore simultanea o graduale delle disposi
 
 ###### Art. 2
 
-La Costituzione giurassiana sostituisce quella del Cantone di Berna[^38] sul territorio della Repubblica e Cantone del Giura.
+La Costituzione giurassiana sostituisce quella del Cantone di Berna[^39] sul territorio della Repubblica e Cantone del Giura.
 
 ###### Art. 3
 
@@ -1134,7 +1132,7 @@ La Costituzione giurassiana sostituisce quella del Cantone di Berna[^38] sul ter
 
 ###### Art. 6
 
-<sup>1</sup> ... [^39]
+<sup>1</sup> ... [^40]
 
 <sup>2</sup> Il Parlamento si costituisce il terzo lunedì dopo la sua elezione e il Governo l’indomani.
 
@@ -1146,7 +1144,7 @@ I deputati al Consiglio degli Stati sono eletti per un periodo di tempo che term
 
 ###### Art. 8
 
-In deroga all’articolo 62 capoverso 4 della presente Costituzione[^40], nessun membro del Governo può far parte dell’Assemblea federale negli otto anni dopo l’elezione del primo Governo.
+In deroga all’articolo 62 capoverso 4 della presente Costituzione[^41], nessun membro del Governo può far parte dell’Assemblea federale negli otto anni dopo l’elezione del primo Governo.
 
 ###### Art. 9
 
@@ -1160,9 +1158,9 @@ In deroga all’articolo 62 capoverso 4 della presente Costituzione[^40], nessun
 
 <sup>2</sup> L’Ufficio della Costituente, poi il Governo, possono stipulare accordi con il Cantone di Berna affinché certe pratiche pendenti vengano concluse dinanzi alle autorità bernesi, fermo restando il consenso delle persone in causa.
 
-###### Art. 11[^41]
+###### Art. 11[^42]
 
-<sup>1</sup> Il Governo determina l’entrata in vigore della presente modifica[^42].
+<sup>1</sup> Il Governo determina l’entrata in vigore della presente modifica[^43].
 
 <sup>2</sup> La legge può prevedere un periodo transitorio per l’attuazione della nuova organizzazione giudiziaria.
 
@@ -1170,17 +1168,17 @@ In deroga all’articolo 62 capoverso 4 della presente Costituzione[^40], nessun
 
 <sup>4</sup> Fino all’entrata in vigore della modifica della legge sull’organizzazione giudiziaria, il Governo può emanare le disposizioni necessarie in via di ordinanza.
 
-###### Art. 12[^43]
+###### Art. 12[^44]
 
-Il Governo determina l’entrata in vigore della presente modifica[^44].
+Il Governo determina l’entrata in vigore della presente modifica[^45].
 
-###### Art. 13[^45]
+###### Art. 13[^46]
 
-Il Governo determina l’entrata in vigore della presente modifica [^46].
+Il Governo determina l’entrata in vigore della presente modifica[^47].
 
-###### Art. 14[^47]
+###### Art. 14[^48]
 
-<sup>1</sup> Il Governo determina l’entrata in vigore della presente modifica[^48].
+<sup>1</sup> Il Governo determina l’entrata in vigore della presente modifica[^49].
 
 <sup>2</sup> I deputati, i membri del Governo, i giudici, i procuratori pubblici e i membri delle autorità distrettuali e comunali eletti prima dell’entrata in vigore della presente modifica lo rimangono sino alla fine del quadriennio per il quale sono stati eletti.
 
@@ -1265,7 +1263,6 @@ Cantone
 - [tab] – collaborazione con Cantoni della Confederazione Svizzera 4
 - [tab] – compiti del Comune politico 114
 - [tab] – consorzi intercomunali 113
-- [tab] – creazione di un nuovo 139
 - [tab] – del Giura preambolo
 - [tab] – distretti del Cantone 108
 - [tab] – elettori 70
@@ -1831,10 +1828,6 @@ Popolo
 - [tab] – revisione della Costituzione 135
 - [tab] – sovranità del 2
 
-Procedura
-
-- [tab] – di creazione di un nuovo Cantone 139
-
 Progetti
 
 - [tab] – duplice lettura dei progetti di
@@ -2034,7 +2027,6 @@ Voto
   - [tab] – obbligatorio 77
   - [tab] – per decisione del Parlamento 79
 - [tab] – revisione della Costituzione 135
-- [tab]
 
 [^1]: Dal testo originale francese.
 [^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
@@ -2069,18 +2061,19 @@ Voto
 [^31]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
 [^32]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
 [^33]: Abrogato nella votazione popolare del 29 nov. 1998, con effetto dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^34]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
-[^35]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
-[^36]: L’art. 138 non ha ottenuto la garanzia federale.
-[^37]: Accettato nella votazione popolare del 24 nov. 2013, in vigore dal 24 nov. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 10, 2014 7845).
-[^38]: RS 131.212
-[^39]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
-[^40]: Si trattava del cpv. 4 nel testo del 20 mar. 1977.
-[^41]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^42]: Si tratta della modifica degli art. 69, 70, 74, 102 e 108 (Riforma dell’organizzazione giudiziaria), in vigore dal 1° gen. 2001.
-[^43]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° gen. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 7 2579).
-[^44]: Si tratta della modifica dell’art. 26 cpv. 2 (Trasferimento degli oneri sanitari al Cantone), in vigore dal 1° gen. 2005.
-[^45]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
-[^46]: Si tratta della modifica: degli art. 75 cpv. 1 e 3, nonché 76 cpv. 1 e 4 (Introduzione di un’iniziativa redatta in forma di progetto elaborato), in vigore dal 1° set. 2006; degli art. 102 cpv. 1, 103, 104 cpv. 1, 106, 107, 134 cpv. 3 e dell’ abrogazione dell’ art. 10 (Trasposizione dei nuovi Codici svizzeri di procedura penale e di procedura civile), in vigore dal 1° gen. 2011; e degli art. 77 lett. g e 123a (Introduzione di un freno alle spese), in vigore dal 1° gen. 2011.
-[^47]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
-[^48]: Si tratta della modifica degli art. 65 cpv. 1, 66 cpv. 2 e dell’abrogazione dell’art. 6 cpv. 1 disp. fin. e trans. (Modifica della durata delle legislature e rielezione dei membri del Governo), in vigore dal 1° lug. 2010.
+[^34]: Accettato nella votazione popolare del 24 nov. 2024, in vigore dal 1° gen. 2025. Garanzia dell’AF del 16 giu. 2026 (FF 2026 1668 art. 5, 771).
+[^35]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
+[^36]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
+[^37]: L’art. 138 non ha ottenuto la garanzia federale.
+[^38]: Abrogato nella votazione popolare del 22 set. 2024, in vigore dal 1° gen. 2025. Garanzia dell’AF il 10 mar. 2025 (FF 2025 942 art. 1, 2024 3173).
+[^39]: RS 131.212
+[^40]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
+[^41]: Si trattava del cpv. 4 nel testo del 20 mar. 1977.
+[^42]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
+[^43]: Si tratta della modifica degli art. 69, 70, 74, 102 e 108 (Riforma dell’organizzazione giudiziaria), in vigore dal 1° gen. 2001.
+[^44]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° gen. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 7 2579).
+[^45]: Si tratta della modifica dell’art. 26 cpv. 2 (Trasferimento degli oneri sanitari al Cantone), in vigore dal 1° gen. 2005.
+[^46]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
+[^47]: Si tratta della modifica degli art. 77 lett. g e 123a (Introduzione di un freno alle spese), in vigore dal 1° gen. 2011.
+[^48]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
+[^49]: Si tratta della modifica degli art. 65 cpv. 1, 66 cpv. 2 e dell’abrogazione dell’art. 6 cpv. 1 disp. fin. e trans. (Modifica della durata delle legislature e rielezione dei membri del Governo), in vigore dal 1° lug. 2010.
