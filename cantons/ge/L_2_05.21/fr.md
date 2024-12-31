@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.21"
 title: "Règlement relatif aux taxes d'assainissement des eaux"
 lang: "fr"
-version: "2019-07-24"
-source: "https://www.lexfind.ch/tolv/246962/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31356"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 05.21: Règlement relatif aux taxes d'assainissement des eaux (RTAss)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 24 juillet 2019
+Dernières modifications au 1er janvier 2025
 
 Règlement relatif aux taxes
 d'assainissement des eaux
@@ -95,11 +95,11 @@ raccordés au réseau de distribution d'eau potable. Il en va de même pour les 
 eaux polluées rejetées dans le réseau public d'assainissement ne proviennent pas entièrement du réseau de
 distribution. Pour ce faire, le département peut fixer la taxe annuelle d'épuration sur la base d'une estimation
 du coût du traitement de ces eaux polluées.(3)
-Art. 3A(1) Taxe fédérale sur les eaux usées
+Art. 3A(4) Taxe fédérale sur les eaux usées
 En application de l'article 60b de la loi fédérale sur la protection des eaux, du 24 janvier 1991, et des articles
 51a et suivants de l’ordonnance fédérale sur la protection des eaux, du 28 octobre 1998, qui instaurent une
 taxe pour financer l'indemnisation des mesures destinées à éliminer les composés traces organiques, la taxe
-annuelle d'épuration est majorée de 11 centimes par m 3.
+annuelle d'épuration est majorée de 10 centimes par m 3.
 Art. 4
 Exonération
 1 Ne sont pas soumises à une taxe annuelle d’épuration pour autant que leur débit soit mesuré par un compteur
@@ -107,7 +107,7 @@ faisant l’objet d’un relevé séparé des services et entreprises de distrib
 a) les eaux destinées exclusivement à l'usage agricole, ainsi qu'à l'arrosage des parcs et promenades publics
 et lieux assimilés;(3)
 b) les eaux des fontaines publiques et des purges du réseau d'eau potable, pour autant qu’elles ne soient
-pas évacuées dans un réseau aboutissant dans une station d’épuration des eaux usées;(3)
+pas évacuées dans un réseau aboutissant dans une station d’épuration des eaux usées; (3)
 c) les eaux subissant une épuration dans des installations privées conformes aux directives du département
 et à la législation en vigueur;
 d) les eaux incorporées dans un produit commercial ou industriel, ou dont la gestion contribue à une plusvalue environnementale pour autant qu’elles ne soient pas évacuées dans un réseau aboutissant dans
@@ -281,6 +281,7 @@ Modifications :
 1. n. : 3A; n.t. : cons.
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 3. n.t. : 3/2, 3/3, 4/1 phr. 1, 4/1a, 4/1b, 4/2
+4. n.t. : 3A
 
 Date
 d'adoption
@@ -295,9 +296,11 @@ vigueur
 02.12.2015
 04.09.2018
 17.07.2019
+13.11.2024
 
 01.01.2016
 04.09.2018
 24.07.2019
+01.01.2025
 
 Source SILGENEVE PUBLIC, 4
