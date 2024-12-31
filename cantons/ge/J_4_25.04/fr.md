@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 25.04"
 title: "Règlement relatif aux prestations complémentaires familiales"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224707/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31906"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 1er janvier 2025
 
 Règlement relatif aux prestations
 complémentaires familiales
@@ -48,15 +48,13 @@ l'exercice du droit, l'obligation de renseigner et la compensation des créances
 2 Les articles 16 et 20, alinéa 1, de la loi, s'appliquent au paiement des prestations.
 3 Dans les limites des renvois prévus par la loi, les directives concernant les prestations complémentaires à
 l'AVS et à l'AI de l'Office fédéral des assurances sociales sont applicables par analogie.
-Art. 3
+Art. 3(9)
 Compétence
 1 Le service des prestations complémentaires (ci-après : service) est l'organe compétent pour verser aux
-familles entrant dans le champ d'application du présent règlement les prestations complémentaires familiales
-et les prestations d'aide sociale en vertu de l'article 3, alinéa 2, lettre c, de la loi sur l'insertion et l'aide sociale
-individuelle, du 22 mars 2007.
+familles entrant dans le champ d'application du présent règlement les prestations complémentaires familiales.
 2 Les personnes qui en font la demande peuvent être orientées vers l'Hospice général en vue de solliciter des
 mesures d'insertion professionnelle mises en place par l'Etat dans le cadre des dispositifs prévus par la loi sur
-l'insertion et l'aide sociale individuelle, du 22 mars 2007.
+l'aide sociale et la lutte contre la précarité, du 23 juin 2023.
 Art. 4
 Composantes des prestations
 1 Les prestations se composent :
@@ -74,13 +72,13 @@ Art. 5
 Principe
 1 Dans une famille monoparentale, les conditions personnelles doivent être remplies par le parent qui demande
 les prestations.
+2 Dans une famille biparentale, les conditions personnelles doivent être remplies par l'un ou l'autre des parents
+du groupe familial.
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
-2 Dans une famille biparentale, les conditions personnelles doivent être remplies par l'un ou l'autre des parents
-
-du groupe familial.
 3 Lorsque deux parents exercent la garde partagée au sens de l'article 36C, alinéa 4, de la loi, les prestations
+
 doivent être demandées individuellement par chacun des parents, qui est traité comme une famille
 monoparentale au sens de l'alinéa 1.
 Art. 6
@@ -96,7 +94,7 @@ où l'intéressé conserve le centre de tous ses intérêts à Genève.
 Art. 7
 Ménage commun
 Sont considérées comme faisant ménage commun au sens de l'article 36A, alinéa 1, lettre b, de la loi les
-personnes domiciliées à la même adresse, inscrites à l'office cantonal de la population et des migrations (2).
+personnes domiciliées à la même adresse, inscrites à l'office cantonal de la population et des migrations(2).
 Art. 8
 Suspension temporaire du ménage commun
 1 En cas de changement provisoire du lieu de résidence de l'ayant droit ou d'un membre du groupe familial, le
@@ -138,13 +136,13 @@ demande de prestations est déterminant.
 3 Pour un contrat de travail de durée déterminée, lorsque les taux d'activité lucrative prévus à l'article 36A, alinéa
 4, de la loi ne sont pas réalisés au moment du dépôt de la demande, le taux d'activité annualisé réalisé au cours
 des 6 mois qui précèdent la demande de prestations est pris en compte.
+4 Le taux d'activité déterminé en vertu de l'alinéa 3 est valable jusqu'à l'échéance fixée dans le contrat de travail
+en vigueur au moment du dépôt de la demande. Dès l'entrée en vigueur d'un nouveau contrat de travail de
+durée déterminée, le taux est recalculé en application de l'alinéa 3.
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
-4 Le taux d'activité déterminé en vertu de l'alinéa 3 est valable jusqu'à l'échéance fixée dans le contrat de travail
 
-en vigueur au moment du dépôt de la demande. Dès l'entrée en vigueur d'un nouveau contrat de travail de
-durée déterminée, le taux est recalculé en application de l'alinéa 3.
 Art. 12
 Taux d'activité des personnes considérées comme exerçant une activité lucrative
 1 Le taux d'activité des personnes considérées comme exerçant une activité lucrative, au sens de l'article 36A,
@@ -206,12 +204,12 @@ Art. 17
 
 Gain hypothétique en cas d'augmentation du revenu de l'activité lucrative sans modification
 du taux d'activité
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
 En application de l'article 36E, alinéa 4, de la loi, en cas d'augmentation du revenu de l'activité lucrative d'un
 bénéficiaire de prestations, sans modification du taux d'activité, le gain hypothétique est déterminé sur la base
 du salaire avant ladite augmentation, pour une durée de 12 mois.
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
 Art. 18
 
 Gain hypothétique des personnes considérées comme exerçant une activité lucrative
@@ -241,13 +239,14 @@ b) un montant équivalent aux allocations de formation professionnelle lorsqu'un
 Art. 20
 Montants destinés à couvrir les besoins vitaux
 1 En application de l’article 36B de la loi, le revenu minimum cantonal d’aide sociale garanti s’élève à
-26 739 francs par année.(7)
+27 497 francs par année.(8)
 2 Ce montant est multiplié par :
-a) 1,53 pour 2 personnes;
-b) 1,86 pour 3 personnes;
-c) 2,14 pour 4 personnes;
-d) 2,42 pour 5 personnes;
+a) 1,53 s’il s’agit de 2 personnes;
+b) 1,86 s’il s’agit de 3 personnes;
+c) 2,19 s’il s’agit de 4 personnes;
+d) 2,52 s’il s’agit de 5 personnes;
 e) 0,28 par personne supplémentaire au-delà de 5 personnes.
+Le résultat est arrondi au franc supérieur.(9)
 Art. 21
 Loyer et charges
 1 Le loyer et les charges locatives sont pris en compte, par année, jusqu'à concurrence des montants maximaux
@@ -270,13 +269,14 @@ a) les familles d'accueil à la journée;
 b) les garderies ou jardins d'enfants;
 c) les crèches familiales;
 d) les crèches et autres lieux d'accueil agréés;
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
 e) les frais d'animation parascolaire, y compris les repas, après réception de la décision de réduction accordée
 par l'organisme chargé du parascolaire;
 f) les camps de vacances, à concurrence de 500 francs par année et par enfant.
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
 2 Les frais mentionnés aux lettres a à d, de l'année civile en cours, sont pris en charge selon les tarifs de
+
 référence indiqués par les services compétents pour les prestations agréées.
 3 Un droit au remboursement n'existe que dans la mesure où ces frais ne sont pas pris en charge par une autre
 entité publique ou privée.
@@ -328,48 +328,33 @@ Chapitre IV
 
 Coordination avec d'autres prestations sociales
 
-Art. 26
-Prestations d'aide sociale
-1 La demande de prestations, prévue à l'article 10 de la loi, vaut également demande de prestations d'aide
-sociale, dues par le service en vertu de l'article 3, alinéa 2, lettre c, de la loi sur l'insertion et l'aide sociale
-individuelle, du 22 mars 2007.
-2 Au moment de la notification d'une décision, le service examine si le groupe familial remplit les conditions lui
-permettant de toucher les prestations d'aide sociale prévues par l'article 3, alinéa 2, lettre c, de la loi sur
-l'insertion et l'aide sociale individuelle, du 22 mars 2007.
-Source SILGENEVE PUBLIC, 5
-
-rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
-3 Le
-
-service est compétent pour le versement des prestations d'aide sociale durant les 6 mois suivant la
-notification d'une décision mettant fin aux prestations complémentaires familiales au motif que les conditions
-de l'article 36A, alinéas 1, lettres c et d, 4 et 5, de la loi ne sont plus réalisées.
-4 L'Hospice général est compétent pour le versement des prestations d'aide sociale après la notification d'une
-décision mettant fin aux prestations complémentaires familiales au motif que les conditions de l'article 36A,
-alinéa 1, lettre b, ne sont plus réalisées.
-Art. 27
-Prime d'assurance-maladie obligatoire des soins
+Art. 26(9) Prime d'assurance-maladie obligatoire des soins
 1 La part de l'excédent de dépenses, après déduction du subside défini selon l'article 11B du règlement
 d'exécution de la loi d'application de la loi fédérale sur l'assurance-maladie, du 15 décembre 1997, destinée à
 la couverture de la prime de l'assurance obligatoire des soins, est versée par le service au bénéficiaire. (5)
 2 Il incombe au bénéficiaire de payer la prime des personnes prises en compte dans le calcul des prestations
 délivrées par le service, sous déduction du subside mentionné à l'alinéa 1. En cas de primes impayées, il est
-mis fin aux prestations complémentaires familiales, y compris celles d'aide sociale dues en vertu de l'article 3,
-alinéa 2, lettre c, de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007.
+mis fin aux prestations complémentaires familiales.(9)
 3 L'acte de défaut de biens constate le non-paiement des primes.
 4 En cas d'exclusion liée au non-paiement des primes, le bénéficiaire ne peut prétendre à des prestations
 complémentaires familiales pour une période de 12 mois dès la suppression du droit.
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 4 25.04: Règlement relatif aux prestations complémentaires familiales (RPCFam)
+Personnes bénéficiaires de prestations complémentaires familiales et d'un complément
+d'aide sociale
+5 Pour les personnes bénéficiaires de prestations complémentaires familiales et d'un complément d'aide
+sociale, la prime d'assurance-maladie obligatoire des soins est prise en charge par le biais de l'Hospice général,
+en application de la législation sur l'aide sociale.(9)
 
 Chapitre V
 
 Dispositions finales et transitoires
 
-Art. 28
-Entrée en vigueur
+Art. 27(9) Entrée en vigueur
 Le présent règlement entre en vigueur simultanément à la loi 10600 modifiant la loi sur les prestations
 cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 11 février 2011.
-Art. 29
-Dispositions transitoires
+Art. 28(9) Dispositions transitoires
 1 Les familles au bénéfice de prestations d'aide sociale au moment de l'entrée en vigueur de la loi 10600 et qui
 demandent des prestations complémentaires familiales continuent à percevoir les prestations de l'Hospice
 général jusqu'à l'établissement de la décision du service.
@@ -392,6 +377,10 @@ Modifications :
 5. n.t. : 27/1
 6. n.t. : 20/1
 7. n.t. : 20/1
+8. n.t. : 20/1
+9. n. : 26/5;
+n.t. : 3, 20/2, 26/2;
+a. : 26 (d. : 27-29 >> 26-28)
 
 Date
 d'adoption
@@ -414,11 +403,15 @@ vigueur
 04.12.2019
 09.12.2020
 07.12.2022
+06.11.2024
+04.12.2024
 
 01.01.2015
 01.01.2019
 01.01.2020
 01.01.2021
 01.01.2023
+01.01.2025
+01.01.2025
 
 Source SILGENEVE PUBLIC, 6
