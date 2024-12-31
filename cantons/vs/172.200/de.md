@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "de"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/244784/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über das Personal des Staates Wallis
 (kVPers)
-vom 22.06.2011 (Stand 01.11.2022)
+vom 22.06.2011 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
@@ -335,15 +335,13 @@ Folgende Kategorien können als Unterbereiche des Angestelltenstatuts
 betrachtet werden:
 2
 
-a)
+a) * das Statut der Lernenden, definiert im Reglement über die Lernenden
+der kantonalen Verwaltung;
 b)
-c)
-
-das Statut des Lehrlings, definiert im Lehrlingsreglement der kantonalen Verwaltung;
 das Statut des Praktikanten, definiert durch einen Staatsratsentscheid;
+c)
 das Statut des halbgeschützten Beschäftigten, definiert durch eine
 Weisung des Staatsrats.
-
 Alle Angestellten, welche ein Pauschalgehalt oder einen Stundenlohn erhalten, sind nicht dem Beurteilungsprozess und dem System der leistungsorientierten Lohnerhöhung unterstellt.
 3
 
@@ -405,11 +403,12 @@ Die Departementsvorsteher stellen die Angestellten in den Endlohnklassen
 
 172.200
 Die Dienstchefs stellen die halbgeschützten Beschäftigten, die Praktikanten sowie Angestellten für eine befristete Dauer an, sofern die maximale Anstellungsdauer ein Jahr beträgt, mit der Möglichkeit einer Verlängerung von
-höchstens einem Jahr.
+höchstens einem Jahr unter Vorbehalt der Anwendung von Artikel 21 Absatz
+2. *
 3
 
-Die DPM stellt die Lehrlinge an, mit der Vormeinung der betroffenen
-Dienststellen.
+Die DPM stellt die Lernenden an, mit der Vormeinung der betroffenen
+Dienststellen. *
 4
 
 Die Angestellten können grundsätzlich nur im Rahmen des jährlich festgelegten Personalbudgets und im Rahmen des im Organigramm der Dienststelle festgelegten Beschäftigungsgrades angestellt werden.
@@ -461,19 +460,18 @@ Anstellung der Angestellten ohne Stellenausschreibung kann ohne externe
 Stellenausschreibung nicht länger als ein Jahr verlängert werden.
 2
 
-Im Rahmen der beruflichen Mobilität werden die zu besetzenden Stellen in
-den Lohnklassen 11 bis 26 innerhalb der Kantonsverwaltung mittels Intranet
-der DPM (Interne Mobilitätsbörse) ausgeschrieben oder können auf Anfrage
-der zuständigen Anstellungsinstanz und im Einvernehmen mit der DPM, lediglich innerhalb und durch die Dienststelle ausgeschrieben werden. Für die
-internen Stellenausschreibungen können lediglich diejenigen Angestellten
-berücksichtigt werden, welche bereits aufgrund einer externen Stellenausschreibung durch die zuständige Anstellungsinstanz angestellt worden sind.
+Um die berufliche Mobilität zu fördern, können die zu besetzenden Stellen
+in den Lohnklassen 11 bis 26 der Lohntabelle auch nur intern innerhalb der
+Dienststelle oder der kantonalen Verwaltung ausgeschrieben werden. Wenn
+in einer Dienststelle keine Stelle frei ist, kann eine Funktion unabhängig von
+der Lohnklasse immer intern in der Dienststelle ausgeschrieben werden. Bei
+internen Stellenausschreibungen können jedoch nur Angestellte berücksichtigt werden, die von der zuständigen Behörde durch eine externe Stellenausschreibung eingestellt wurden. *
 3
 
-Die neu zu besetzenden Stellen werden von der DPM im Amtsblatt und in
-der kantonalen elektronischen Stellenbörse ausgeschrieben. Vorbehalten
-bleibt die Veröffentlichung der Ausschreibung mit anderen Mitteln. Die DPM
-kann, auf Anfrage, Einzelinserate finanzieren, insbesondere wenn es sich
-um eine Kader- oder Spezialistenfunktion handelt oder es die Arbeitsmarktlage erfordert.
+Die extern neu zu besetzenden Stellen werden von der DPM im Amtsblatt
+und in der kantonalen elektronischen Stellenbörse ausgeschrieben. Vorbehalten bleibt die Veröffentlichung der Ausschreibung mit anderen Mitteln. Die
+DPM kann, auf Anfrage, Einzelinserate finanzieren, insbesondere wenn es
+sich um eine Kader- oder Spezialistenfunktion handelt oder es die Arbeitsmarktlage erfordert. *
 4
 
 In ausserordentlichen Fällen und im Rahmen der finanziellen Mittel der gesuchstellenden Departemente und Dienststellen kann die DPM für die Rekrutierung eines neuen Angestellten spezialisierte Unternehmen beauftragen.
@@ -1157,6 +1155,11 @@ Beschluss
 18.12.2019
 26.10.2022
 26.10.2022
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 22
 
@@ -1201,6 +1204,11 @@ Inkrafttreten
 01.09.2020
 01.11.2022
 01.11.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -1243,6 +1251,11 @@ Art. 44a
 Art. 45a
 Art. 29a
 Art. 34a
+Art. 17 Abs. 2, a)
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 21 Abs. 3
+Art. 21 Abs. 4
 
 Änderung
 Erstfassung
@@ -1285,6 +1298,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 26/2011
@@ -1327,6 +1345,11 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2022-078
 RO/AGS 2022-078
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
 
 172.200
 
@@ -1337,7 +1360,12 @@ Art. 6 Abs. 2
 Art. 7 Abs. 1
 Art. 7 Abs. 4
 Art. 11 Abs. 2, d)
+Art. 17 Abs. 2, a)
 Art. 18a
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 21 Abs. 3
+Art. 21 Abs. 4
 Art. 22 Abs. 1
 Art. 22 Abs. 4
 Art. 23a
@@ -1379,7 +1407,12 @@ Beschluss
 18.12.2019
 18.12.2019
 18.12.2019
+20.11.2024
 18.12.2019
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 18.12.2019
 18.12.2019
 18.12.2019
@@ -1421,7 +1454,12 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2025
 01.01.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1463,7 +1501,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1505,7 +1548,12 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
+RO/AGS 2024-133
 RO/AGS 2020-011
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/244784/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur le personnel de l'Etat du Valais
 (OcPers)
-du 22.06.2011 (état 01.11.2022)
+du 22.06.2011 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -340,14 +340,11 @@ droit public pour une durée indéterminée ou déterminée, rémunérée mensue
 Sont considérés comme des subdivisions du statut de l'employé les catégories suivantes:
 2
 
-a)
+a) * le statut d'apprenti défini dans le règlement sur les apprentis de l'administration cantonale;
 b)
-c)
-
-le statut d'apprenti défini dans le règlement sur les apprentis de l'administration cantonale;
 le statut de stagiaire défini par une décision du Conseil d'Etat;
+c)
 le statut de semi-protégé défini par une directive du Conseil d'Etat.
-
 Les employés payés avec un salaire forfaitaire et les employés payés à
 l’heure ne sont pas soumis à la procédure d’appréciation et au système de
 l’augmentation salariale liée à la prestation.
@@ -411,12 +408,12 @@ de traitement d’aboutissement 11 à 26.
 
 Les chefs de services engagent les semi-protégés, les stagiaires et les employés pour une durée déterminée, si la durée maximale de l'engagement
 est d'une année, avec possibilité de prolongation pour une nouvelle année
-au maximum sous réserve de l’application de l’article 21 alinéa 2.
+au maximum sous réserve de l’application de l’article 21 alinéa 2. *
 3
 
 4
 
-Le SRH engage les apprentis avec préavis des services concernés.
+Le SRH engage les apprentis avec préavis des services concernés. *
 
 Les employés ne peuvent en principe être engagés que dans la limite du
 budget annuel alloué pour les dépenses du personnel et dans le cadre du
@@ -472,20 +469,17 @@ Pour une durée d'engagement maximum d'une année, lors notamment de
 remplacement ou de travaux urgents, aucune mise au concours n'est nécessaire. L’engagement des employés sans mise au concours ne peut être prolongé au-delà d’une année, sans mise au concours externe.
 2
 
-Dans le cadre de la mobilité professionnelle, les postes à repourvoir rangés
-dans les classes de traitement 11 à 26 sont mis au concours à l’interne de
-l'Administration cantonale via l’intranet du SRH (bourse de mobilité interne)
-ou peuvent, sur demande de l'autorité d'engagement concernée et d'entente
-avec le SRH, être seulement mis au concours à l’interne du et par le service.
-Seuls les employés qui ont été engagés par l’autorité compétente au moyen
-d'une mise au concours externe peuvent être pris en considération pour les
-mises au concours internes.
+Afin d'encourager la mobilité professionnelle, les postes à repourvoir rangés dans les classes 11 à 26 de l’échelle des salaires, peuvent être mis au
+concours seulement en interne du service ou de l'administration cantonale.
+Lorsqu’aucun poste n’est vacant au sein d’un service, une mise au concours
+d’une fonction peut toujours être faite à l’interne du service, indépendamment de la classe salariale. Toutefois, seuls les employés qui ont été engagés par l’autorité compétente au moyen d’une mise au concours externe
+peuvent être pris en considération pour les mises aux concours internes. *
 3
 
 Les postes à repourvoir en externe sont mis au concours par le SRH dans
 le Bulletin officiel et dans la Bourse de l’emploi électronique du canton. Demeure réservée la publication de la mise au concours dans d'autres moyens
 de parution. Le SRH peut, sur demande, financer des annonces individuelles notamment quand il s’agit d’une fonction de cadre, de spécialiste ou
-si le marché du travail le nécessite.
+si le marché du travail le nécessite. *
 4
 
 9
@@ -1169,6 +1163,11 @@ Adoption
 18.12.2019
 26.10.2022
 26.10.2022
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 22
 
@@ -1213,6 +1212,11 @@ Entrée en vigueur
 01.09.2020
 01.11.2022
 01.11.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elément
 Acte législatif
@@ -1255,6 +1259,11 @@ Art. 44a
 Art. 45a
 Art. 29a
 Art. 34a
+Art. 17 al. 2, a)
+Art. 19 al. 3
+Art. 19 al. 4
+Art. 21 al. 3
+Art. 21 al. 4
 
 Modification
 première version
@@ -1297,6 +1306,11 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Source publication
 BO/Abl. 26/2011
@@ -1339,6 +1353,11 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2022-078
 RO/AGS 2022-078
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
 
 172.200
 
@@ -1349,7 +1368,12 @@ Art. 6 al. 2
 Art. 7 al. 1
 Art. 7 al. 4
 Art. 11 al. 2, d)
+Art. 17 al. 2, a)
 Art. 18a
+Art. 19 al. 3
+Art. 19 al. 4
+Art. 21 al. 3
+Art. 21 al. 4
 Art. 22 al. 1
 Art. 22 al. 4
 Art. 23a
@@ -1391,7 +1415,12 @@ Adoption
 18.12.2019
 18.12.2019
 18.12.2019
+20.11.2024
 18.12.2019
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 18.12.2019
 18.12.2019
 18.12.2019
@@ -1433,7 +1462,12 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2025
 01.01.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1475,7 +1509,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 introduit
@@ -1517,7 +1556,12 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
+RO/AGS 2024-133
 RO/AGS 2020-011
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
+RO/AGS 2024-133
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
