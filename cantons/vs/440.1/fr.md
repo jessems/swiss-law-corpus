@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "fr"
-version: "2021-04-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/440.1/versions/2880/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.1/versions/3433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la promotion de la culture
 
 (LPrC)
 
-du 15.11.1996 (état 01.04.2021)
+du 15.11.1996 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -124,10 +124,10 @@ ordonne:
 
 ###### Art. 14 Fonds cantonal de la culture
 
-<sup>1</sup> L'Etat crée un fonds cantonal de la culture qui est alimenté par:
+<sup>1</sup> L'Etat crée un fonds cantonal de la culture qui est alimenté par: \*
 
 - a) les legs, les dons et toutes les autres ressources qui peuvent lui être affectées;
-- b) \* le produit de la fortune du fonds.
+- b) \* …
 
 ###### Art. 15 Intervention artistique sur les constructions \*
 
@@ -485,6 +485,8 @@ RCV RO/AGS 1997 f 43, 336 | d 46, 345
 | 15.06.2018 | 01.04.2021 | Art. 15 al. 2 | modifié | RO/AGS 2021-048, 2021-049 |
 | 15.06.2018 | 01.04.2021 | Art. 15 al. 3 | modifié | RO/AGS 2021-048, 2021-049 |
 | 15.06.2018 | 01.04.2021 | Art. 15 al. 4 | introduit | RO/AGS 2021-048, 2021-049 |
+| 14.11.2024 | 01.01.2025 | Art. 14 al. 1 | modifié | RO/AGS 2024-147 |
+| 14.11.2024 | 01.01.2025 | Art. 14 al. 1, b) | abrogé | RO/AGS 2024-147 |
 
 # Tableau des modifications par disposition
 
@@ -497,8 +499,10 @@ RCV RO/AGS 1997 f 43, 336 | d 46, 345
 | Art. 1 al. 2, b) | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2019-006, 2019-007 |
 | Art. 3 al. 2 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2019-006, 2019-007 |
 | Art. 6 al. 3 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2019-006, 2019-007 |
+| Art. 14 al. 1 | 14.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-147 |
 | Art. 14 al. 1, b) | 12.03.2014 | 01.01.2015 | abrogé | BO/Abl. 15/2014 |
 | Art. 14 al. 1, b) | 10.11.2016 | 01.01.2018 | remis en vigueur | BO/Abl. 49/2016, 34/2017 |
+| Art. 14 al. 1, b) | 14.11.2024 | 01.01.2025 | abrogé | RO/AGS 2024-147 |
 | Art. 15 | 15.06.2018 | 01.04.2021 | titre modifié | RO/AGS 2021-048, 2021-049 |
 | Art. 15 al. 1 | 15.06.2018 | 01.04.2021 | modifié | RO/AGS 2021-048, 2021-049 |
 | Art. 15 al. 2 | 15.06.2018 | 01.04.2021 | modifié | RO/AGS 2021-048, 2021-049 |
