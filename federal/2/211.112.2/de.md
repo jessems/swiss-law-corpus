@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Zivilstandsverordnung vom 28. April 2004 (ZStV)"
 short: "ZStV"
 lang: "de"
-version: "2024-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20241118/de/xml/fedlex-data-admin-ch-eli-cc-2004-362-20241118-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2004-362-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Zivilstandsverordnung
 
 (ZStV)
 
-vom 28. April 2004 (Stand am 18. November 2024)
+vom 28. April 2004 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -946,17 +946,17 @@ Ist kein Formular vorgesehen oder ist dessen Verwendung nicht zweckmässig, so e
 - e. mündlich an Zivilstandsämter und Aufsichtsbehörden, wenn die anfragende Person zweifelsfrei identifiziert werden kann;
 - f. durch eine nicht beglaubigte Kopie aus den Zivilstandsregistern, die als Archivgut gemäss Artikel 6*a* Absatz 3 gelten.
 
-<sup>3</sup> Für Behörden ausserhalb des Zivilstandswesens richtet sich der Zugriff im Abrufverfahren auf Daten, die im Personenstandsregister geführt werden, nach Artikel 43*a* Absatz 4 ZGB.
+<sup>3</sup> Für Behörden ausserhalb des Zivilstandswesens richtet sich der Zugriff im Abrufverfahren auf Daten, die im Personenstandsregister geführt werden, nach Artikel 43*a* Absätze 4 und 5 ZGB.[^193]
 
-###### Art. 47a[^193] Urkunden in Papierform und Beglaubigungen von Dokumenten in Papierform
+###### Art. 47a[^194] Urkunden in Papierform und Beglaubigungen von Dokumenten in Papierform
 
 <sup>1</sup> Die in Papierform ausgefertigten öffentlichen Urkunden und Beglaubigungen sind zu datieren, durch die Unterschrift der Zivilstandsbeamtin oder des Zivilstandsbeamten als richtig zu bescheinigen und mit dem Amtsstempel zu versehen.
 
 <sup>2</sup> Das EAZW erlässt Weisungen zur Papierqualität und zur Beschriftung von Zivilstandsdokumenten. Für die Bekanntgabe von Zivilstandsereignissen, Zivilstandstatsachen sowie Personenstandsdaten ist das vom EAZW definierte Sicherheitspapier zu verwenden.
 
-<sup>3</sup> Für die Beglaubigung gemäss Artikel 18*a* Absatz 2 gilt bei elektronischen Ausgangsdokumenten die Verordnung vom 8. Dezember 2017[^194] über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (EÖBV), insbesondere deren Artikel 17 EÖBV.
+<sup>3</sup> Für die Beglaubigung gemäss Artikel 18*a* Absatz 2 gilt bei elektronischen Ausgangsdokumenten die Verordnung vom 8. Dezember 2017[^195] über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (EÖBV), insbesondere deren Artikel 17 EÖBV.
 
-###### Art. 47b[^195] Elektronische Urkunden und elektronische Beglaubigungen
+###### Art. 47b[^196] Elektronische Urkunden und elektronische Beglaubigungen
 
 <sup>1</sup> Die als Zivilstandsbeamtin oder Zivilstandsbeamter ernannte oder gewählte Person ist ermächtigt, Zivilstandsdokumente in elektronischer Form zu erstellen, einschliesslich öffentlicher Urkunden und Beglaubigungen.
 
@@ -964,36 +964,36 @@ Ist kein Formular vorgesehen oder ist dessen Verwendung nicht zweckmässig, so e
 
 <sup>3</sup> Das EAZW kann seine Mitarbeiterinnen und Mitarbeiter ermächtigen, Zivilstandsdokumente einschliesslich öffentlicher Urkunden und Beglaubigungen im Bereich von Artikel 92*b* Absatz 1<sup>bis</sup> elektronisch zu erstellen.
 
-<sup>4</sup> Die EÖBV[^196] ist anwendbar.
+<sup>4</sup> Die EÖBV[^197] ist anwendbar.
 
-<sup>5</sup> Für die elektronische Übermittlung von Zivilstandsdokumenten gilt Artikel 89 Absatz 4.[^197]
+<sup>5</sup> Für die elektronische Übermittlung von Zivilstandsdokumenten gilt Artikel 89 Absatz 4.[^198]
 
 ###### Art. 48 Beweiskraft
 
 Die Dokumente nach Artikel 47 haben die gleiche Beweiskraft wie die Datenträger (Personenstandsregister und Belege), aus denen Personenstandsdaten bekannt gegeben werden.
 
-## 2. Abschnitt: Bekanntgabe von Amtes wegen[^198]
+## 2. Abschnitt: Bekanntgabe von Amtes wegen[^199]
 
-###### Art. 48a[^199] Zeitpunkt der Bekanntgabe
+###### Art. 48a[^200] Zeitpunkt der Bekanntgabe
 
 Die Bekanntgabe von Amtes wegen erfolgt unverzüglich.
 
-###### Art. 49[^200] An die Gemeindeverwaltung des Wohnsitzes oder Aufenthaltsortes
+###### Art. 49[^201] An die Gemeindeverwaltung des Wohnsitzes oder Aufenthaltsortes
 
 <sup>1</sup>
 
 Das für die Beurkundung zuständige Zivilstandsamt teilt der Gemeindeverwaltung des aktuellen oder des letzten bekannten Wohnsitzes oder Aufenthaltsortes der betroffenen Person im Hinblick auf die Führung des Einwohnerregisters insbesondere die folgenden Angaben mit:
 
-- a.[^201] die Geburt, den Tod, die Verschollenerklärung sowie deren Aufhebung;
-- b.[^202] jede Änderung von Name, Zivilstand, Bürgerrecht, Abstammung oder Geschlecht;
+- a.[^202] die Geburt, den Tod, die Verschollenerklärung sowie deren Aufhebung;
+- b.[^203] jede Änderung von Name, Zivilstand, Bürgerrecht, Abstammung oder Geschlecht;
 - c. die Bereinigung von Personenstandsdaten, soweit diese Auswirkungen auf die aktuellen Daten der Person haben;
-- d.[^203] …
+- d.[^204] …
 
-<sup>2</sup> Die Mitteilung enthält die AHV-Nummer[^204], sofern sie von der ZAS der betroffenen Person zugewiesen worden ist (Art. 8*a*).
+<sup>2</sup> Die Mitteilung enthält die AHV-Nummer[^205], sofern sie von der ZAS der betroffenen Person zugewiesen worden ist (Art. 8*a*).
 
 <sup>3</sup> Die Datenlieferungen erfolgen automatisiert und in elektronischer Form.
 
-###### Art. 49a[^205] An das Zivilstandsamt des Heimatortes
+###### Art. 49a[^206] An das Zivilstandsamt des Heimatortes
 
 <sup>1</sup> Das für die Beurkundung zuständige Zivilstandsamt teilt den Zivilstandsämtern der bisherigen Heimatorte den Erwerb des Gemeindebürgerrechts durch Einbürgerung mit.
 
@@ -1005,50 +1005,50 @@ Besitzt eine Person an ihrem Heimatort ein Burger- oder Korporationsrecht und ve
 - b. jede Änderung von Name, Zivilstand oder Bürgerrecht;
 - c. die Bereinigung von Personenstandsdaten.
 
-###### Art. 50 An die Kindesschutzbehörde[^206]
+###### Art. 50 An die Kindesschutzbehörde[^207]
 
 <sup>1</sup>
 
-Das für die Beurkundung zuständige Zivilstandsamt teilt der Kindesschutzbehörde des Wohnsitzes des Kindes mit:[^207]
+Das für die Beurkundung zuständige Zivilstandsamt teilt der Kindesschutzbehörde des Wohnsitzes des Kindes mit:[^208]
 
-- a.[^208] die Geburt eines Kindes, wenn zum Zeitpunkt der Geburt nur zu einem Elternteil ein Kindesverhältnis besteht;
+- a.[^209] die Geburt eines Kindes, wenn zum Zeitpunkt der Geburt nur zu einem Elternteil ein Kindesverhältnis besteht;
 - b. die Geburt eines innert 300 Tagen nach dem Tod oder der Verschollenerklärung des Ehemannes der Mutter geborenen Kindes;
-- c.[^209] die Anerkennung eines minderjährigen Kindes;
-- c<sup>bis</sup>.[^210] die zusammen mit der Anerkennung abgegebene Erklärung über die gemeinsame elterliche Sorge sowie die Vereinbarung über die Anrechnung von Erziehungsgutschriften;
-- c<sup>ter</sup>.[^211] die nachträgliche Anmeldung einer zweiten Mutter gemäss Artikel 35 Absatz 6<sup>bis</sup>;
+- c.[^210] die Anerkennung eines minderjährigen Kindes;
+- c<sup>bis</sup>.[^211] die zusammen mit der Anerkennung abgegebene Erklärung über die gemeinsame elterliche Sorge sowie die Vereinbarung über die Anrechnung von Erziehungsgutschriften;
+- c<sup>ter</sup>.[^212] die nachträgliche Anmeldung einer zweiten Mutter gemäss Artikel 35 Absatz 6<sup>bis</sup>;
 - d. den Tod eines die elterliche Sorge ausübenden Elternteils;
-- d<sup>bis</sup>.[^212] den Tod innerhalb des ersten Lebensjahres eines Kindes, wenn kein Kindesverhältnis zu einem zweiten Elternteil besteht;
+- d<sup>bis</sup>.[^213] den Tod innerhalb des ersten Lebensjahres eines Kindes, wenn kein Kindesverhältnis zu einem zweiten Elternteil besteht;
 - e. das Auffindeneines Findelkindes;
-- f.[^213] die Adoption eines Kindes im Ausland.
+- f.[^214] die Adoption eines Kindes im Ausland.
 
-<sup>2</sup> …[^214]
+<sup>2</sup> …[^215]
 
-<sup>3</sup> Die Aufsichtsbehörde teilt den Eingang eines Gesuchs um Anerkennung einer im Ausland mit einer minderjährigen Person geschlossenen Ehe der Kindesschutzbehörde an deren Wohnsitz mit.[^215]
+<sup>3</sup> Die Aufsichtsbehörde teilt den Eingang eines Gesuchs um Anerkennung einer im Ausland mit einer minderjährigen Person geschlossenen Ehe der Kindesschutzbehörde an deren Wohnsitz mit.[^216]
 
-###### Art. 51[^216] An das Staatssekretariat für Migration[^217]
+###### Art. 51[^217] An das Staatssekretariat für Migration[^218]
 
 <sup>1</sup>
 
-Das für die Beurkundung zuständige Zivilstandsamt meldet dem Staatssekretariat für Migration folgende Zivilstandsereignisse und Änderungen von Personenstandsdaten, die eine schutzbedürftige, eine asylsuchende, eine abgewiesene asylsuchende oder eine vorläufig aufgenommene Person oder einen vorläufig aufgenommenen Flüchtling oder einen Flüchtling mit einer Aufenthalts- oder Niederlassungsbewilligung betreffen:[^218]
+Das für die Beurkundung zuständige Zivilstandsamt meldet dem Staatssekretariat für Migration folgende Zivilstandsereignisse und Änderungen von Personenstandsdaten, die eine schutzbedürftige, eine asylsuchende, eine abgewiesene asylsuchende oder eine vorläufig aufgenommene Person oder einen vorläufig aufgenommenen Flüchtling oder einen Flüchtling mit einer Aufenthalts- oder Niederlassungsbewilligung betreffen:[^219]
 
 - a. Geburten;
-- b.[^219] Entstehung und Aufhebung von Kindesverhältnissen;
-- c.[^220] Eheschliessungen, eingetragene Partnerschaften und deren Umwandlungen in eine Ehe sowie Auflösungen von Ehen und eingetragenen Partnerschaften;
+- b.[^220] Entstehung und Aufhebung von Kindesverhältnissen;
+- c.[^221] Eheschliessungen, eingetragene Partnerschaften und deren Umwandlungen in eine Ehe sowie Auflösungen von Ehen und eingetragenen Partnerschaften;
 - d. Todesfälle.
 
-<sup>2</sup> Das für die Vorbereitung der Eheschliessung zuständige Zivilstandsamt nimmt zudem die Mitteilungen nach den Artikeln 67 Absatz 5 und 74*a* Absätze 6 Buchstaben b und c sowie 7 vor.[^221]
+<sup>2</sup> Das für die Vorbereitung der Eheschliessung zuständige Zivilstandsamt nimmt zudem die Mitteilungen nach den Artikeln 67 Absatz 5 und 74*a* Absätze 6 Buchstaben b und c sowie 7 vor.[^222]
 
 ###### Art. 52 An das Bundesamt für Statistik
 
-<sup>1</sup> Das Bundesamt für Statistik erhält die statistischen Angaben nach der Verordnung vom 30. Juni 1993[^222] über die Durchführung von statistischen Erhebungen des Bundes.
+<sup>1</sup> Das Bundesamt für Statistik erhält die statistischen Angaben nach der Verordnung vom 30. Juni 1993[^223] über die Durchführung von statistischen Erhebungen des Bundes.
 
-<sup>2</sup> Die Datenlieferungen erfolgen automatisiert und in elektronischer Form.[^223]
+<sup>2</sup> Die Datenlieferungen erfolgen automatisiert und in elektronischer Form.[^224]
 
-###### Art. 52a[^224] An das Bundesamt für Polizei
+###### Art. 52a[^225] An das Bundesamt für Polizei
 
-Das elektronische Personenstandsregister übermittelt der Datenbank RIPOL nach Artikel 15 des Bundesgesetzes vom 13. Juni 2008[^225] über die polizeilichen Informationssysteme des Bundes bei einer Änderung von RIPOL-Personendaten, auf die das Bundesamt für Polizei gemäss der Tabelle im Anhang Zugriff hat, automatisch einen entsprechenden elektronischen Hinweis.
+Das elektronische Personenstandsregister übermittelt der Datenbank RIPOL nach Artikel 15 des Bundesgesetzes vom 13. Juni 2008[^226] über die polizeilichen Informationssysteme des Bundes bei einer Änderung von RIPOL-Personendaten, auf die das Bundesamt für Polizei gemäss der Tabelle im Anhang Zugriff hat, automatisch einen entsprechenden elektronischen Hinweis.
 
-###### Art. 53[^226] An die AHV-Behörde
+###### Art. 53[^227] An die AHV-Behörde
 
 <sup>1</sup>
 
@@ -1066,11 +1066,11 @@ Das für die Beurkundung zuständige Zivilstandsamt meldet der ZAS für jede Per
 
 <sup>2</sup> Fehlt eine solche Vereinbarung, so kann eine Meldung grundsätzlich nur durch die berechtigten Personen (Art. 59) erfolgen. Vorbehalten bleibt in Ausnahmefällen die amtliche Zustellung eines Auszuges auf Gesuch einer ausländischen Behörde (Art. 61).
 
-<sup>3</sup> Mitteilungen nach Absatz 1 übermittelt das Zivilstandsamt direkt dem FIS zuhanden der ausländischen Vertretung, sofern die internationale Vereinbarung keine abweichende Regelung vorsieht.[^227]
+<sup>3</sup> Mitteilungen nach Absatz 1 übermittelt das Zivilstandsamt direkt dem FIS zuhanden der ausländischen Vertretung, sofern die internationale Vereinbarung keine abweichende Regelung vorsieht.[^228]
 
 ###### Art. 55 Todesmeldungen an ausländische Vertretungen
 
-<sup>1</sup> Das Zivilstandsamt des Todesortes meldet alle von ihm zu beurkundenden Todesfälle von ausländischen Staatsangehörigen der Vertretung des Heimatstaates, in deren Konsularkreis der Todesfall eingetreten ist (Art. 37 Bst. a des Wiener Übereink. vom 24. April 1963[^228] über konsularische Beziehungen).
+<sup>1</sup> Das Zivilstandsamt des Todesortes meldet alle von ihm zu beurkundenden Todesfälle von ausländischen Staatsangehörigen der Vertretung des Heimatstaates, in deren Konsularkreis der Todesfall eingetreten ist (Art. 37 Bst. a des Wiener Übereink. vom 24. April 1963[^229] über konsularische Beziehungen).
 
 <sup>2</sup>
 
@@ -1086,11 +1086,11 @@ Die Meldung erfolgt unverzüglich und enthält die folgenden Angaben, soweit sie
 
 <sup>1</sup> Vorbehalten bleiben weitere Mitteilungs- und Meldepflichten der Zivilstandsämter auf Grund des Rechts des Bundes oder der Kantone.
 
-<sup>2</sup> Personen mit einem Burger- oder Korporationsrecht werden im Register auf Grund der Angaben der zuständigen kantonalen Stellen als solche gekennzeichnet.[^229]
+<sup>2</sup> Personen mit einem Burger- oder Korporationsrecht werden im Register auf Grund der Angaben der zuständigen kantonalen Stellen als solche gekennzeichnet.[^230]
 
-<sup>3</sup> Für die Behörden, welche die Mitteilungen oder Meldungen erhalten, gelten die Grundsätze der Geheimhaltung ebenfalls (Art. 44).[^230]
+<sup>3</sup> Für die Behörden, welche die Mitteilungen oder Meldungen erhalten, gelten die Grundsätze der Geheimhaltung ebenfalls (Art. 44).[^231]
 
-###### Art. 57[^231]
+###### Art. 57[^232]
 
 ## 3. Abschnitt: Bekanntgabe auf Anfrage
 
@@ -1098,13 +1098,13 @@ Die Meldung erfolgt unverzüglich und enthält die folgenden Angaben, soweit sie
 
 <sup>1</sup> Die Zivilstandsbehörden sind verpflichtet,**s**chweizerischen Gerichten und Verwaltungsbehörden die zur Erfüllung ihrer gesetzlichen Aufgaben unerlässlichen Personenstandsdaten auf Verlangen bekannt zu geben.
 
-<sup>2</sup> Anfragen von schweizerischen Gerichten und Verwaltungsbehörden gleichgestellt sind Anfragen des Schweizerischen Roten Kreuzes im Rahmen der Erfüllung seiner Aufgaben, namentlich bei der Herkunftssuche und bei der Suche nach vermissten Personen.[^232]
+<sup>2</sup> Anfragen von schweizerischen Gerichten und Verwaltungsbehörden gleichgestellt sind Anfragen des Schweizerischen Roten Kreuzes im Rahmen der Erfüllung seiner Aufgaben, namentlich bei der Herkunftssuche und bei der Suche nach vermissten Personen.[^233]
 
 ###### Art. 59 An Private
 
 Privaten, die ein unmittelbares und schutzwürdiges Interesse nachweisen, werden Personenstandsdaten bekannt gegeben, wenn die Beschaffung bei den direkt betroffenen Personen nicht möglich oder offensichtlich nicht zumutbar ist.
 
-###### Art. 60[^233] An Forschende
+###### Art. 60[^234] An Forschende
 
 <sup>1</sup> Forschenden werden Personenstandsdaten bekanntgegeben, wenn deren Beschaffung bei den betroffenen Personen nicht möglich oder offensichtlich nicht zumutbar ist; die Datenbekanntgabe erfolgt gestützt auf eine Bewilligung der Aufsichtsbehörde.
 
@@ -1133,7 +1133,7 @@ Die ausländische Vertretung muss nachweisen, dass:
 - c. für sie datenschutzrechtliche Vorschriften gelten, die mit jenen der Schweiz vergleichbar sind;
 - d. sie den Grundsatz der Gegenseitigkeit beachtet.
 
-<sup>4</sup> Ist der Nachweis erbracht oder handelt es sich um eine Todesurkunde, die von einer Behörde eines Vertragsstaates des Wiener Übereinkommens vom 24. April 1963[^234] über die konsularischen Beziehungen für einen eigenen Staatsangehörigen verlangt wird, so bestellt das EAZW den entsprechenden Auszug direkt beim Zivilstandsamt. Dieses übermittelt das Dokument direkt dem Eidgenössischen Amt zuhanden der ausländischen Vertretung.
+<sup>4</sup> Ist der Nachweis erbracht oder handelt es sich um eine Todesurkunde, die von einer Behörde eines Vertragsstaates des Wiener Übereinkommens vom 24. April 1963[^235] über die konsularischen Beziehungen für einen eigenen Staatsangehörigen verlangt wird, so bestellt das EAZW den entsprechenden Auszug direkt beim Zivilstandsamt. Dieses übermittelt das Dokument direkt dem Eidgenössischen Amt zuhanden der ausländischen Vertretung.
 
 <sup>5</sup> Es werden keine Gebühren erhoben.
 
@@ -1147,12 +1147,12 @@ Die ausländische Vertretung muss nachweisen, dass:
 
 Zuständig für die Durchführung des Vorbereitungsverfahrens ist:
 
-- a.[^235] das Zivilstandsamt des schweizerischen Wohnsitzes einer oder eines der Verlobten;
+- a.[^236] das Zivilstandsamt des schweizerischen Wohnsitzes einer oder eines der Verlobten;
 - b. das Zivilstandsamt, das die Trauung durchführen soll, wenn beide Verlobten im Ausland wohnen.
 
 <sup>2</sup> Ein nachträglicher Wohnsitzwechsel hebt die einmal begründete Zuständigkeit nicht auf.
 
-<sup>3</sup> Schwebt eine verlobte Person in Todesgefahr, so kann die Zivilstandsbeamtin oder der Zivilstandsbeamte an ihrem Aufenthaltsort auf ärztliche Bestätigung hin das Vorbereitungsverfahren durchführen und die Trauung vornehmen.[^236]
+<sup>3</sup> Schwebt eine verlobte Person in Todesgefahr, so kann die Zivilstandsbeamtin oder der Zivilstandsbeamte an ihrem Aufenthaltsort auf ärztliche Bestätigung hin das Vorbereitungsverfahren durchführen und die Trauung vornehmen.[^237]
 
 ###### Art. 63 Einreichung des Gesuchs
 
@@ -1160,14 +1160,14 @@ Zuständig für die Durchführung des Vorbereitungsverfahrens ist:
 
 <sup>2</sup> Verlobte, die sich im Ausland aufhalten, können das Gesuch durch Vermittlung der zuständigen Vertretung der Schweiz einreichen.
 
-###### Art. 64[^237] Dokumente
+###### Art. 64[^238] Dokumente
 
 <sup>1</sup>
 
 Die Verlobten legen dem Gesuch folgende Dokumente bei:
 
 - a. Ausweise über den aktuellen Wohnsitz;
-- b.[^238] Dokumente über Geburt, Geschlecht, Namen, Abstammung, Zivilstand (Verlobte, die verheiratet gewesen sind oder in eingetragener Partnerschaft mit einer Drittperson gelebt haben: Datum der Eheauflösung oder der Auflösung der eingetragenen Partnerschaft) sowie Heimatorte und Staatsangehörigkeit, wenn die Angaben über den aktuellen Personenstand noch nicht beurkundet worden sind oder wenn die abrufbaren Daten nicht richtig, nicht vollständig oder nicht auf dem neusten Stand sind;
+- b.[^239] Dokumente über Geburt, Geschlecht, Namen, Abstammung, Zivilstand (Verlobte, die verheiratet gewesen sind oder in eingetragener Partnerschaft mit einer Drittperson gelebt haben: Datum der Eheauflösung oder der Auflösung der eingetragenen Partnerschaft) sowie Heimatorte und Staatsangehörigkeit, wenn die Angaben über den aktuellen Personenstand noch nicht beurkundet worden sind oder wenn die abrufbaren Daten nicht richtig, nicht vollständig oder nicht auf dem neusten Stand sind;
 - c. Dokumente über Geburt, Geschlecht, Namen und Abstammung gemeinsamer Kinder, wenn das Kindesverhältnis noch nicht beurkundet worden ist oder wenn die abrufbaren Daten nicht richtig, nicht vollständig oder nicht auf dem neusten Stand sind.
 
 <sup>2</sup> Verlobte, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, legen zusätzlich ein Dokument zum Nachweis der Rechtmässigkeit ihres Aufenthaltes in der Schweiz bis zum voraussichtlichen Zeitpunkt der Trauung bei.
@@ -1179,25 +1179,25 @@ Die Verlobten legen dem Gesuch folgende Dokumente bei:
 Die Verlobten erklären vor der Zivilstandsbeamtin oder dem Zivilstandsbeamten, dass:
 
 - a. die Angaben im Gesuch und die vorgelegten Dokumente auf dem neuesten Stand, vollständig und richtig sind;
-- b.[^239] …
-- c.[^240] sie weder durch leibliche Abstammung noch durch Adoption miteinander in gerader Linie verwandt und nicht Geschwister oder Halbgeschwister sind;
-- d.[^241] sie keine bestehende Ehe oder eingetragene Partnerschaft mit einer Drittperson verschwiegen haben.
+- b.[^240] …
+- c.[^241] sie weder durch leibliche Abstammung noch durch Adoption miteinander in gerader Linie verwandt und nicht Geschwister oder Halbgeschwister sind;
+- d.[^242] sie keine bestehende Ehe oder eingetragene Partnerschaft mit einer Drittperson verschwiegen haben.
 
-<sup>1bis</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte macht die Verlobten darauf aufmerksam, dass die Eheschliessung ihren freien Willen voraussetzt.[^242]
+<sup>1bis</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte macht die Verlobten darauf aufmerksam, dass die Eheschliessung ihren freien Willen voraussetzt.[^243]
 
 <sup>2</sup>
 
 Die Zivilstandsbeamtin oder der Zivilstandsbeamte ermahnt die Verlobten zur Wahrheit und informiert sie über die Straffolgen:
 
-- a. einer Zwangsheirat (Art. 181*a* des Strafgesetzbuches[^243]; StGB);
+- a. einer Zwangsheirat (Art. 181*a* des Strafgesetzbuches[^244]; StGB);
 - b. einer strafbaren Handlung gegen die sexuelle Integrität (Art. 187–200 StGB);
 - c. eines Verbrechens oder Vergehens gegen die Familie (Art. 213–220 StGB);
 - d. einer Urkundenfälschung (Art. 251–257 StGB);
-- e. einer Widerhandlung gegen die Artikel 115–122 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^244] (AIG)[^245].[^246]
+- e. einer Widerhandlung gegen die Artikel 115–122 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^245] (AIG)[^246].[^247]
 
-<sup>2bis</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte beglaubigt die Unterschriften.[^247]
+<sup>2bis</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte beglaubigt die Unterschriften.[^248]
 
-<sup>3</sup> In begründeten Fällen kann die Erklärung nach Absatz 1 ausserhalb der Amtsräume entgegengenommen werden.[^248]
+<sup>3</sup> In begründeten Fällen kann die Erklärung nach Absatz 1 ausserhalb der Amtsräume entgegengenommen werden.[^249]
 
 ###### Art. 66 Prüfung des Gesuchs
 
@@ -1210,31 +1210,31 @@ Zusätzlich prüft es, ob:
 - a. das Gesuch in der richtigen Form eingereicht worden ist;
 - b. die nötigen Dokumente und Erklärungen vorliegen;
 - c. die Ehefähigkeit beider Verlobten feststeht (Art. 94 ZGB);
-- d.[^249] keine Ehehindernisse vorliegen (Art. 95 und 96 ZGB);
-- e.[^250] die Verlobten, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, ihren rechtmässigen Aufenthalt in der Schweiz während des Vorbereitungsverfahrens nachgewiesen haben (Art. 98 Abs. 4 ZGB);
-- f.[^251] kein Umstand erkennen lässt, dass das Gesuch offensichtlich nicht dem freien Willen der Verlobten entspricht (Art. 99 Abs. 1 Ziff. 3 ZGB).
+- d.[^250] keine Ehehindernisse vorliegen (Art. 95 und 96 ZGB);
+- e.[^251] die Verlobten, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, ihren rechtmässigen Aufenthalt in der Schweiz während des Vorbereitungsverfahrens nachgewiesen haben (Art. 98 Abs. 4 ZGB);
+- f.[^252] kein Umstand erkennen lässt, dass das Gesuch offensichtlich nicht dem freien Willen der Verlobten entspricht (Art. 99 Abs. 1 Ziff. 3 ZGB).
 
-<sup>3</sup> Das Zivilstandsamt kann die Rechtmässigkeit des Aufenthaltes gestützt auf das Zentrale Migrationsinformationssystem überprüfen. Im Zweifelsfall kann es sie durch Rückfrage bei der zuständigen Ausländerbehörde am Wohnsitz oder Aufenthaltsort der Verlobten überprüfen lassen. Diese Behörde ist verpflichtet, die Auskunft gebührenfrei und unverzüglich zu erteilen.[^252]
+<sup>3</sup> Das Zivilstandsamt kann die Rechtmässigkeit des Aufenthaltes gestützt auf das Zentrale Migrationsinformationssystem überprüfen. Im Zweifelsfall kann es sie durch Rückfrage bei der zuständigen Ausländerbehörde am Wohnsitz oder Aufenthaltsort der Verlobten überprüfen lassen. Diese Behörde ist verpflichtet, die Auskunft gebührenfrei und unverzüglich zu erteilen.[^253]
 
-###### Art. 67[^253] Abschluss des Vorbereitungsverfahrens
+###### Art. 67[^254] Abschluss des Vorbereitungsverfahrens
 
 <sup>1</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte stellt das Ergebnis des Vorbereitungsverfahrens fest.
 
-<sup>2</sup> Sind die Voraussetzungen nach Artikel 66 Absatz 2 erfüllt, so eröffnet das Zivilstandsamt den Verlobten den Entscheid, dass die Trauung stattfinden kann. Es vereinbart die Einzelheiten des Vollzugs oder verweist die Verlobten an das Zivilstandsamt, das sie für die Trauung gewählt haben. Wenn diese sofort nach Abschluss des Vorbereitungsverfahren stattfindet, so erfolgt die Mitteilung mündlich.[^254]
+<sup>2</sup> Sind die Voraussetzungen nach Artikel 66 Absatz 2 erfüllt, so eröffnet das Zivilstandsamt den Verlobten den Entscheid, dass die Trauung stattfinden kann. Es vereinbart die Einzelheiten des Vollzugs oder verweist die Verlobten an das Zivilstandsamt, das sie für die Trauung gewählt haben. Wenn diese sofort nach Abschluss des Vorbereitungsverfahren stattfindet, so erfolgt die Mitteilung mündlich.[^255]
 
-<sup>3</sup> Sind die Ehevoraussetzungen nicht erfüllt oder bleiben erhebliche Zweifel bestehen, so verweigert das Zivilstandsamt die Trauung.[^255]
+<sup>3</sup> Sind die Ehevoraussetzungen nicht erfüllt oder bleiben erhebliche Zweifel bestehen, so verweigert das Zivilstandsamt die Trauung.[^256]
 
 <sup>4</sup> Der Entscheid der Zivilstandsbeamtin oder des Zivilstandsbeamten über die Verweigerung der Eheschliessung wird den Verlobten schriftlich mitgeteilt; er enthält eine Rechtsmittelbelehrung.
 
 <sup>5</sup> Das Zivilstandsamt teilt der zuständigen Ausländerbehörde am Aufenthaltsort der betroffenen Person die Identität von Verlobten mit, die ihren rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.
 
-<sup>6</sup> Die Anzeige der festgestellten Widerhandlungen und die Schutzmassnahmen richten sich nach Artikel 16 Absatz 7.[^256]
+<sup>6</sup> Die Anzeige der festgestellten Widerhandlungen und die Schutzmassnahmen richten sich nach Artikel 16 Absatz 7.[^257]
 
-###### Art. 68[^257] Frist
+###### Art. 68[^258] Frist
 
 Die Trauung kann nach Mitteilung des Entscheids über das positive Ergebnis des Vorbereitungsverfahrens innerhalb von drei Monaten stattfinden.
 
-###### Art. 69[^258] Mitwirkung
+###### Art. 69[^259] Mitwirkung
 
 <sup>1</sup> Ist es für die Verlobte oder den Verlobten offensichtlich unzumutbar, im Vorbereitungsverfahren persönlich beim zuständigen Zivilstandsamt zu erscheinen, so kann insbesondere für die Entgegennahme der Erklärung nach Artikel 65 Absatz 1 die Mitwirkung des Zivilstandsamtes am Aufenthaltsort verlangt werden.
 
@@ -1248,17 +1248,17 @@ Die Trauung kann nach Mitteilung des Entscheids über das positive Ergebnis des 
 
 <sup>2</sup> Weisen die Verlobten nach, dass es für sie offensichtlich unzumutbar ist, sich in das Trauungslokal zu begeben, so kann die Zivilstandsbeamtin oder der Zivilstandsbeamte die Trauung in einem andern Lokal durchführen.
 
-<sup>3</sup> Wurde das Vorbereitungsverfahren in einem anderen Zivilstandskreis durchgeführt, so haben die Verlobten die Trauungsermächtigung vorzulegen.[^259]
+<sup>3</sup> Wurde das Vorbereitungsverfahren in einem anderen Zivilstandskreis durchgeführt, so haben die Verlobten die Trauungsermächtigung vorzulegen.[^260]
 
 ###### Art. 71 Form der Trauung
 
-<sup>1</sup> Die Trauung ist öffentlich und findet in Anwesenheit von zwei volljährigen und urteilsfähigen Zeuginnen und Zeugen statt. Diese müssen von den Verlobten gestellt werden.[^260]
+<sup>1</sup> Die Trauung ist öffentlich und findet in Anwesenheit von zwei volljährigen und urteilsfähigen Zeuginnen und Zeugen statt. Diese müssen von den Verlobten gestellt werden.[^261]
 
 <sup>2</sup> Die Trauung wird vollzogen, indem die Zivilstandsbeamtin oder der Zivilstandsbeamte an die Verlobten einzeln die Frage richtet:
 
 «N. N., ich richte an Sie die Frage: Wollen Sie mit M. M. die Ehe eingehen?»
 
-«M. M., ich richte an Sie die Frage: Wollen Sie mit N. N. die Ehe eingehen?»[^261]
+«M. M., ich richte an Sie die Frage: Wollen Sie mit N. N. die Ehe eingehen?»[^262]
 
 <sup>3</sup> Haben beide die Frage bejaht, so erklärt die Zivilstandsbeamtin oder der Zivilstandsbeamte:
 
@@ -1266,7 +1266,7 @@ Die Trauung kann nach Mitteilung des Entscheids über das positive Ergebnis des 
 
 <sup>4</sup> Unmittelbar nach der Trauung wird der vorbereitete Beleg für die Erfassung der Trauung von den Ehegatten, den Zeuginnen oder Zeugen und der Zivilstandsbeamtin oder dem Zivilstandsbeamten unterzeichnet.
 
-<sup>5</sup> Lassen die Umstände erkennen, dass das Eheschliessungsgesuch offensichtlich nicht dem freien Willen der Verlobten entspricht, so verweigert die Zivilstandsbeamtin oder der Zivilstandsbeamte die Trauung und hebt die Trauungsermächtigung durch schriftliche Eröffnung des Entscheids an die Verlobten und an die Zivilstandsbeamtin oder den Zivilstandsbeamten auf, die oder der das Vorbereitungsverfahren durchgeführt hat. Sie oder er zeigt die Tatsachen den Strafverfolgungsbehörden an (Art. 16 Abs. 7).[^262]
+<sup>5</sup> Lassen die Umstände erkennen, dass das Eheschliessungsgesuch offensichtlich nicht dem freien Willen der Verlobten entspricht, so verweigert die Zivilstandsbeamtin oder der Zivilstandsbeamte die Trauung und hebt die Trauungsermächtigung durch schriftliche Eröffnung des Entscheids an die Verlobten und an die Zivilstandsbeamtin oder den Zivilstandsbeamten auf, die oder der das Vorbereitungsverfahren durchgeführt hat. Sie oder er zeigt die Tatsachen den Strafverfolgungsbehörden an (Art. 16 Abs. 7).[^263]
 
 ###### Art. 72 Besondere organisatorische Vorschriften
 
@@ -1280,20 +1280,20 @@ Die Trauung kann nach Mitteilung des Entscheids über das positive Ergebnis des 
 
 ###### Art. 73 Wohnsitz im Ausland
 
-<sup>1</sup> Die Aufsichtsbehörde entscheidet über Gesuche um Bewilligung der Eheschliessung zwischen ausländischen Verlobten, die beide nicht in der Schweiz wohnen (Art. 43 Abs. 2 IPRG[^263]).
+<sup>1</sup> Die Aufsichtsbehörde entscheidet über Gesuche um Bewilligung der Eheschliessung zwischen ausländischen Verlobten, die beide nicht in der Schweiz wohnen (Art. 43 Abs. 2 IPRG[^264]).
 
 <sup>2</sup>
 
 Das Gesuch ist beim Zivilstandsamt einzureichen, das die Trauung durchführen soll. Beizulegen sind:
 
 - a. die Eheanerkennungserklärung des Heimat- oder Wohnsitzstaates beider Verlobten (Art. 43 Abs. 2 IPRG);
-- b.[^264] die Dokumente nach Artikel 64.
+- b.[^265] die Dokumente nach Artikel 64.
 
-<sup>3</sup> Gleichzeitig mit dem Entscheid über das Gesuch entscheidet die Aufsichtsbehörde über die schriftliche Durchführung des Vorbereitungsverfahrens (Art. 69).[^265]
+<sup>3</sup> Gleichzeitig mit dem Entscheid über das Gesuch entscheidet die Aufsichtsbehörde über die schriftliche Durchführung des Vorbereitungsverfahrens (Art. 69).[^266]
 
-###### Art. 74[^266]
+###### Art. 74[^267]
 
-###### Art. 74a[^267] Umgehung des Ausländerrechts
+###### Art. 74a[^268] Umgehung des Ausländerrechts
 
 <sup>1</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte, die oder der für die Durchführung des Ehevorbereitungsverfahrens oder für die Trauung zuständig ist, tritt auf das Gesuch nicht ein, wenn die Braut oder der Bräutigam offensichtlich keine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will (Art. 97a ZGB).
 
@@ -1311,11 +1311,11 @@ Die Zivilstandsbeamtin oder der Zivilstandsbeamte teilt den Entscheid, dass auf 
 
 - a. den Verlobten; der Entscheid enthält eine Rechtsmittelbelehrung;
 - b. der Aufsichtsbehörde des Heimatkantons, wenn eine der verlobten Personen das Schweizer Bürgerrecht besitzt;
-- c. der Aufsichtsbehörde des Wohnsitzkantons der Braut und des Bräutigams.[^268]
+- c. der Aufsichtsbehörde des Wohnsitzkantons der Braut und des Bräutigams.[^269]
 
-<sup>7</sup> Das Zivilstandsamt meldet der kantonalen Ausländerbehörde am Aufenthaltsort der betroffenen Person Tatsachen, die darauf hindeuten, dass mit der beabsichtigten oder erfolgten Eheschliessung eine Umgehung der Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern bezweckt wird (Art. 82*a* VZAE[^269]). Zudem teilt es ihr das Resultat allfälliger Abklärungen, seinen Entscheid und den allfälligen Rückzug des Gesuchs mit.[^270]
+<sup>7</sup> Das Zivilstandsamt meldet der kantonalen Ausländerbehörde am Aufenthaltsort der betroffenen Person Tatsachen, die darauf hindeuten, dass mit der beabsichtigten oder erfolgten Eheschliessung eine Umgehung der Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern bezweckt wird (Art. 82*a* VZAE[^270]). Zudem teilt es ihr das Resultat allfälliger Abklärungen, seinen Entscheid und den allfälligen Rückzug des Gesuchs mit.[^271]
 
-<sup>8</sup> Die Anzeige der festgestellten Widerhandlungen und die Schutzmassnahmen richten sich nach Artikel 16 Absatz 7.[^271]
+<sup>8</sup> Die Anzeige der festgestellten Widerhandlungen und die Schutzmassnahmen richten sich nach Artikel 16 Absatz 7.[^272]
 
 ## 4. Abschnitt: Ehefähigkeitszeugnisse
 
@@ -1323,9 +1323,9 @@ Die Zivilstandsbeamtin oder der Zivilstandsbeamte teilt den Entscheid, dass auf 
 
 <sup>1</sup> Ein für die Trauung einer Schweizer Bürgerin oder eines Schweizer Bürgers im Ausland notwendiges Ehefähigkeitszeugnis wird auf Gesuch beider Verlobten ausgestellt.
 
-<sup>2</sup> Zuständigkeit und Verfahren richten sich sinngemäss nach den Vorschriften über das Vorbereitungsverfahren für eine Eheschliessung in der Schweiz (Art. 62–67, 69 und 74*a*). Besteht kein Wohnsitz in der Schweiz, so ist das Zivilstandsamt des Heimatortes einer oder eines der Verlobten zuständig.[^272]
+<sup>2</sup> Zuständigkeit und Verfahren richten sich sinngemäss nach den Vorschriften über das Vorbereitungsverfahren für eine Eheschliessung in der Schweiz (Art. 62–67, 69 und 74*a*). Besteht kein Wohnsitz in der Schweiz, so ist das Zivilstandsamt des Heimatortes einer oder eines der Verlobten zuständig.[^273]
 
-# 7a. Kapitel:[^273] Umwandlung der eingetragenen Partnerschaft in eine Ehe
+# 7a. Kapitel:[^274] Umwandlung der eingetragenen Partnerschaft in eine Ehe
 
 ###### Art. 75a–75m
 
@@ -1353,9 +1353,9 @@ Wird die Umwandlungserklärung auf gemeinsamen Antrag der eingetragenen Partneri
 
 <sup>2</sup> Im Übrigen sind die Artikel 72 und 75*n* Absatz 2 sinngemäss anwendbar.
 
-# 8. Kapitel: Zentrales Personen-Informationssystem[^274]
+# 8. Kapitel: Zentrales Personen-Informationssystem[^275]
 
-###### Art. 76[^275] Verantwortliche Organe
+###### Art. 76[^276] Verantwortliche Organe
 
 <sup>1</sup> Das BJ ist verantwortlich für den Betrieb sowie die Neu- und Weiterentwicklung (Entwicklung) des zentralen Personen-Informationssystems (System).
 
@@ -1363,7 +1363,7 @@ Wird die Umwandlungserklärung auf gemeinsamen Antrag der eingetragenen Partneri
 
 <sup>3</sup> Die Stellen, die das System benutzen, sind in ihrem Bereich für die Gewährleistung des Datenschutzes und der Datensicherheit verantwortlich.
 
-###### Art. 77[^276] Finanzierung, Leistungen und Gebühren
+###### Art. 77[^277] Finanzierung, Leistungen und Gebühren
 
 <sup>1</sup> Der Bund finanziert den Betrieb und die Entwicklung des Systems. Er stellt den Applikationsbetrieb und die fachtechnische Unterstützung der Kantone sicher.
 
@@ -1371,13 +1371,13 @@ Wird die Umwandlungserklärung auf gemeinsamen Antrag der eingetragenen Partneri
 
 <sup>3</sup> Die Kantone erbringen ihre Leistungen nach den Artikeln 78–78*b* ohne Entschädigung durch den Bund.
 
-###### Art. 78[^277] Einbezug der Kantone in die Entwicklung
+###### Art. 78[^278] Einbezug der Kantone in die Entwicklung
 
 <sup>1</sup> Die Kantone werden in die Entwicklung des Systems einbezogen, soweit es Zivilstandszwecke betrifft.
 
 <sup>2</sup> Der Einbezug erfolgt im Rahmen einer Fachkommission und durch den Beizug von Fachpersonen.
 
-###### Art. 78a[^278] Fachkommission
+###### Art. 78a[^279] Fachkommission
 
 <sup>1</sup> Zum Zweck der Mitwirkung der Kantone bei der Entwicklung des Systems wird eine Fachkommission eingesetzt.
 
@@ -1392,7 +1392,7 @@ Die Fachkommission hat insbesondere folgende Aufgaben:
 
 <sup>4</sup> Das BJ kann die Einzelheiten der Organisation der Fachkommission in einem Reglement regeln.
 
-###### Art. 78b[^279] Fachpersonen
+###### Art. 78b[^280] Fachpersonen
 
 <sup>1</sup> Die Kantone stellen dem BJ für die Entwicklung des Systems unentgeltlich Fachpersonen zur Verfügung.
 
@@ -1407,21 +1407,21 @@ Die Fachpersonen wirken insbesondere bei folgenden Aufgaben mit:
 
 ###### Art. 79 Zugriffsrechte
 
-<sup>1</sup> Die Zugriffsrechte richten sich nach den in dieser Verordnung festgelegten Rechten und Pflichten der beteiligten Behörden.[^280]
+<sup>1</sup> Die Zugriffsrechte richten sich nach den in dieser Verordnung festgelegten Rechten und Pflichten der beteiligten Behörden.[^281]
 
 <sup>2</sup> Sie sind im Anhang tabellarisch dargestellt.
 
-<sup>3</sup> Der Zugang wird durch den FIS eingerichtet, geändert und aufgehoben.[^281]
+<sup>3</sup> Der Zugang wird durch den FIS eingerichtet, geändert und aufgehoben.[^282]
 
-<sup>4</sup> Gesuche um Zugriff im Abrufverfahren nach Artikel 43*a* Absatz 4 ZGB sind an das BJ zu richten.[^282]
+<sup>4</sup> Gesuche um Zugriff im Abrufverfahren nach Artikel 43*a* Absatz 4 ZGB sind an das BJ zu richten.[^283]
 
-###### Art. 79a[^283] Sicherung der Daten
+###### Art. 79a[^284] Sicherung der Daten
 
 Das BJ ist für die Sicherung der Daten des Systems verantwortlich.
 
-###### Art. 80[^284] Zeichensatz
+###### Art. 80[^285] Zeichensatz
 
-Die Daten werden nach dem hinterlegten Standardzeichensatz erfasst (ISO-Norm 8859-1 + Latin Extended-A[^285]).
+Die Daten werden nach dem hinterlegten Standardzeichensatz erfasst (ISO-Norm 8859-1 + Latin Extended-A[^286]).
 
 # 9. Kapitel: Datenschutz und Datensicherheit
 
@@ -1429,7 +1429,7 @@ Die Daten werden nach dem hinterlegten Standardzeichensatz erfasst (ISO-Norm 885
 
 <sup>1</sup> Jede Person kann beim Zivilstandsamt des Ereignis- oder Heimatortes Auskunft über die Daten verlangen, die über sie geführt werden.
 
-<sup>2</sup> Die Auskunft wird nach Artikel 47 erteilt. Die Kosten richten sich nach der Verordnung vom 27. Oktober 1999[^286] über die Gebühren im Zivilstandswesen.[^287]
+<sup>2</sup> Die Auskunft wird nach Artikel 47 erteilt. Die Kosten richten sich nach der Verordnung vom 27. Oktober 1999[^287] über die Gebühren im Zivilstandswesen.[^288]
 
 ###### Art. 82 Datensicherheit
 
@@ -1443,17 +1443,17 @@ Die Daten werden nach dem hinterlegten Standardzeichensatz erfasst (ISO-Norm 885
 
 <sup>1</sup> Die Aufsichtsbehörden und das EAZW überwachen die Einhaltung des Datenschutzes und die Gewährleistung der Datensicherheit im Rahmen ihrer Aufsichts- und Inspektionstätigkeit (Art. 84 und 85). Sie sorgen dafür, dass Mängel beim Datenschutz und bei der Datensicherheit so rasch als möglich behoben werden.
 
-<sup>2</sup> Das EAZW zieht den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten sowie das Bundesamt für Cybersicherheit bei.[^288]
+<sup>2</sup> Das EAZW zieht den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten sowie das Bundesamt für Cybersicherheit bei.[^289]
 
-<sup>3</sup> Es zieht das Nationale Zentrum für Cybersicherheit bei.[^289]
+<sup>3</sup> Es zieht das Nationale Zentrum für Cybersicherheit bei.[^290]
 
-<sup>4</sup> Der EDÖB koordiniert sich im Rahmen seiner Aufsicht mit dem EAZW und bei Bedarf mit den kantonalen Datenschutzbehörden.[^290]
+<sup>4</sup> Der EDÖB koordiniert sich im Rahmen seiner Aufsicht mit dem EAZW und bei Bedarf mit den kantonalen Datenschutzbehörden.[^291]
 
-# 10. Kapitel: Aufsicht und Zuständigkeiten der Bundesbehörden[^291]
+# 10. Kapitel: Aufsicht und Zuständigkeiten der Bundesbehörden[^292]
 
 ###### Art. 84 Behörden
 
-<sup>1</sup> Das EAZW übt die Oberaufsicht über das schweizerische Zivilstandswesen aus und sorgt für die korrekte und einheitliche Anwendung des Bundesrechts.[^292]
+<sup>1</sup> Das EAZW übt die Oberaufsicht über das schweizerische Zivilstandswesen aus und sorgt für die korrekte und einheitliche Anwendung des Bundesrechts.[^293]
 
 <sup>2</sup> Die Aufsichtsbehörden sind für den fachlich zuverlässigen Vollzug des Zivilstandswesens in ihrem Kanton besorgt. Mehrere Kantone können eine Aufgabenteilung vorsehen oder ihre Aufsichtsbehörden zusammenlegen. Sie treffen im Einvernehmen mit dem EAZW die nötigen Vereinbarungen.
 
@@ -1471,11 +1471,11 @@ Das EAZW übt die Oberaufsicht namentlich durch folgende Mittel aus:
 - h. Ausbildung der konsularischen Mitarbeiterinnen und Mitarbeiter in Zivilstandssachen;
 - i. Sicherstellung der Konformität des Personenstandsregisters mit den rechtlichen Vorgaben des Bundesrechts;
 - j. Wahrnehmung der Interessen der Schweiz bei der Internationalen Kommission für das Zivilstandswesen (CIEC);
-- k. Prüfung von Gesuchen um Bekanntgabe von Zivilstandsdaten an ausländische Behörden (Art. 61).[^293]
+- k. Prüfung von Gesuchen um Bekanntgabe von Zivilstandsdaten an ausländische Behörden (Art. 61).[^294]
 
 <sup>4</sup> Es kann für den Austausch und die Beschaffung von Zivilstandsurkunden direkt mit Vertretungen der Schweiz im Ausland sowie mit ausländischen Behörden und Amtsstellen verkehren.
 
-<sup>5</sup> Das BJ[^294] kann völkerrechtliche Verträge von beschränkter Tragweite im Bereich des Austauschs und der Beschaffung von Personenstandsdaten selbstständig abschliessen.[^295]
+<sup>5</sup> Das BJ[^295] kann völkerrechtliche Verträge von beschränkter Tragweite im Bereich des Austauschs und der Beschaffung von Personenstandsdaten selbstständig abschliessen.[^296]
 
 <sup>6</sup>
 
@@ -1485,7 +1485,7 @@ Der FIS ist für die technischen Aspekte des Betriebs, der Entwicklung und der A
 - b. Durchführung von fachtechnischen Inspektionen;
 - c. Pflege der Register der Gemeinden und Heimatorte;
 - d. Austausch und Beschaffung von Zivilstandsurkunden;
-- e. Harmonisierung der Register mit der AHV-Nummer.[^296]
+- e. Harmonisierung der Register mit der AHV-Nummer.[^297]
 
 ###### Art. 85 Inspektion und Berichterstattung
 
@@ -1493,22 +1493,22 @@ Der FIS ist für die technischen Aspekte des Betriebs, der Entwicklung und der A
 
 <sup>2</sup>
 
-Die Aufsichtsbehörden berichten dem EAZW jährlich über:[^297]
+Die Aufsichtsbehörden berichten dem EAZW jährlich über:[^298]
 
 - a. die Erfüllung ihrer Aufgaben (Art. 45 Abs. 2 ZGB);
 - b. Erlass und Änderung kantonaler Vorschriften und Weisungen;
 - c. die Geschäftsführung der Zivilstandsämter, insbesondere über die Ergebnisse der Inspektionen und die getroffenen Massnahmen;
 - d. die grundsätzliche Rechtsprechung im Zivilstandswesen;
-- e. die Erfüllung von Aufgaben, für die eine besondere Pflicht zur Berichterstattung besteht, wie die Einhaltung des Datenschutzes, die Gewährleistung der Datensicherheit sowie Massnahmen zur Integration Behinderter (Art. 18 des Behindertengleichstellungsgesetzes vom 13. Dez. 2002[^298]);
+- e. die Erfüllung von Aufgaben, für die eine besondere Pflicht zur Berichterstattung besteht, wie die Einhaltung des Datenschutzes, die Gewährleistung der Datensicherheit sowie Massnahmen zur Integration Behinderter (Art. 18 des Behindertengleichstellungsgesetzes vom 13. Dez. 2002[^299]);
 - f. Erkenntnisse zur Optimierung der Aufgabenerledigung.
 
-<sup>3</sup> …[^299]
+<sup>3</sup> …[^300]
 
 ###### Art. 86 Einschreiten von Amtes wegen
 
 <sup>1</sup> Die Aufsichtsbehörden schreiten von Amtes wegen gegen die vorschriftswidrige Amtsführung der ihnen untergeordneten Amtsstellen ein und treffen die erforderlichen Massnahmen, gegebenenfalls auf Kosten der Gemeinden, der Bezirke oder des Kantons.
 
-<sup>2</sup> Die gleichen Befugnisse stehen dem EAZW zu, wenn die kantonale Aufsichtsbehörde trotz Aufforderung keine oder ungenügende Massnahmen trifft.[^300]
+<sup>2</sup> Die gleichen Befugnisse stehen dem EAZW zu, wenn die kantonale Aufsichtsbehörde trotz Aufforderung keine oder ungenügende Massnahmen trifft.[^301]
 
 <sup>3</sup> Das Verfahren und die Rechtsmittel richten sich nach den Artikeln 89 und 90.
 
@@ -1518,7 +1518,7 @@ Die Aufsichtsbehörden berichten dem EAZW jährlich über:[^297]
 
 <sup>2</sup> Das Verfahren und die Rechtsmittel richten sich nach den Artikeln 89 und 90.
 
-###### Art. 88[^301] Registertechnische Anpassung von Gruppen von Personenstandsdaten
+###### Art. 88[^302] Registertechnische Anpassung von Gruppen von Personenstandsdaten
 
 Besteht bei einer Gruppe beurkundeter Personenstandsdaten ein gleichartiger und ausschliesslich registertechnischer Anpassungsbedarf, so kann das EAZW den FIS durch schriftliche Verfügung anweisen, diese im Personenstandsregister anzupassen.
 
@@ -1528,39 +1528,39 @@ Besteht bei einer Gruppe beurkundeter Personenstandsdaten ein gleichartiger und 
 
 <sup>1</sup> Soweit der Bund keine abschliessende Regelung vorsieht, richtet sich das Verfahren vor den Zivilstandsämtern und den kantonalen Aufsichtsbehörden nach kantonalem Recht.
 
-<sup>2</sup> Das Verfahren vor den Bundesbehörden richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^302]
+<sup>2</sup> Das Verfahren vor den Bundesbehörden richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.[^303]
 
 <sup>3</sup>
 
-Mitarbeiterinnen und Mitarbeiter der Zivilstandsämter und ihre Hilfspersonen, insbesondere sprachlich vermittelnde Personen, die bei Amtshandlungen mitwirken oder Dokumente übersetzen (Art. 3 Abs. 2–6), oder Ärztinnen und Ärzte, die Bescheinigungen über den Tod oder die Totgeburt ausstellen (Art. 35 Abs. 5), treten in den Ausstand, wenn:[^303]
+Mitarbeiterinnen und Mitarbeiter der Zivilstandsämter und ihre Hilfspersonen, insbesondere sprachlich vermittelnde Personen, die bei Amtshandlungen mitwirken oder Dokumente übersetzen (Art. 3 Abs. 2–6), oder Ärztinnen und Ärzte, die Bescheinigungen über den Tod oder die Totgeburt ausstellen (Art. 35 Abs. 5), treten in den Ausstand, wenn:[^304]
 
 - a. sie persönlich betroffen sind;
-- b.[^304] ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner oder eine Person betroffen ist, mit der sie eine faktische Lebensgemeinschaft führen;
+- b.[^305] ihr Ehegatte, ihre eingetragene Partnerin oder ihr eingetragener Partner oder eine Person betroffen ist, mit der sie eine faktische Lebensgemeinschaft führen;
 - c. Verwandte und Verschwägerte in gerader Linie oder bis zum dritten Grade in der Seitenlinie betroffen sind;
 - d. eine Person betroffen ist, die sie als gesetzliche Vertreterin oder gesetzlicher Vertreter oder im Rahmen eines privatrechtlichen Auftragsverhältnisses vertreten oder unterstützt haben;
-- e. sie aus anderen Gründen Unabhängigkeit und Unparteilichkeit nicht gewährleisten können, namentlich im Fall einer engen Freundschaft oder persönlichen Feindschaft.[^305]
+- e. sie aus anderen Gründen Unabhängigkeit und Unparteilichkeit nicht gewährleisten können, namentlich im Fall einer engen Freundschaft oder persönlichen Feindschaft.[^306]
 
 <sup>4</sup>
 
 Verfahren zwischen Privaten und Zivilstandsbehörden können unter den folgenden Voraussetzungen auf elektronischem Weg durchgeführt werden:
 
 - a. die Identität des Urhebers muss eindeutig feststehen;
-- b. die Unterschriften müssen die Anforderungen an eine qualifizierte elektronische Signatur nach dem Bundesgesetz vom 18. März 2016[^306] über die elektronische Signatur erfüllen;
-- c. die Integrität und die Vertraulichkeit der Übermittlung müssen gewährleistet sein.[^307]
+- b. die Unterschriften müssen die Anforderungen an eine qualifizierte elektronische Signatur nach dem Bundesgesetz vom 18. März 2016[^307] über die elektronische Signatur erfüllen;
+- c. die Integrität und die Vertraulichkeit der Übermittlung müssen gewährleistet sein.[^308]
 
-<sup>5</sup> Mit dem Einverständnis der Partei können Verfügungen elektronisch eröffnet werden.[^308]
+<sup>5</sup> Mit dem Einverständnis der Partei können Verfügungen elektronisch eröffnet werden.[^309]
 
 ###### Art. 90 Rechtsmittel
 
 <sup>1</sup> Gegen Verfügungen der Zivilstandsbeamtin oder des Zivilstandsbeamten kann bei der Aufsichtsbehörde Beschwerde geführt werden.
 
-<sup>2</sup> Gegen Verfügungen und Beschwerdeentscheide der Aufsichtsbehörde kann bei den zuständigen kantonalen Behörden Beschwerde geführt werden.[^309]
+<sup>2</sup> Gegen Verfügungen und Beschwerdeentscheide der Aufsichtsbehörde kann bei den zuständigen kantonalen Behörden Beschwerde geführt werden.[^310]
 
 <sup>3</sup> Die Beschwerde gegen Verfügungen und Beschwerdeentscheide von Bundesbehörden oder letzten kantonalen Instanzen richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-<sup>4</sup> Das BJ kann gegen Entscheide in Zivilstandssachen bei den kantonalen Rechtsmittelinstanzen Beschwerde führen, gegen letztinstanzliche kantonale Entscheide Beschwerde beim Bundesgericht.[^310]
+<sup>4</sup> Das BJ kann gegen Entscheide in Zivilstandssachen bei den kantonalen Rechtsmittelinstanzen Beschwerde führen, gegen letztinstanzliche kantonale Entscheide Beschwerde beim Bundesgericht.[^311]
 
-<sup>5</sup> Kantonale Beschwerdeentscheide sind dem EAZW zuhanden des BJ zu eröffnen. Auf Verlangen dieser Behörden sind erstinstanzliche Verfügungen ebenso zu eröffnen.[^311]
+<sup>5</sup> Kantonale Beschwerdeentscheide sind dem EAZW zuhanden des BJ zu eröffnen. Auf Verlangen dieser Behörden sind erstinstanzliche Verfügungen ebenso zu eröffnen.[^312]
 
 # 12. Kapitel: Strafbestimmung
 
@@ -1574,32 +1574,32 @@ Verfahren zwischen Privaten und Zivilstandsbehörden können unter den folgenden
 
 # 13. Kapitel: Schlussbestimmungen
 
-###### Art. 92[^312] Weiterverwendung bisheriger Informatikmittel
+###### Art. 92[^313] Weiterverwendung bisheriger Informatikmittel
 
 Nach der Einführung des Beurkundungssystems Infostar dürfen für die Beurkundung keine anderen Informatikmittel mehr eingesetzt werden. Das EAZW regelt deren übergangsrechtliche Verwendung.
 
-###### Art. 92a[^313] Zugang zu den in Papierform geführten Zivilstandsregistern
+###### Art. 92a[^314] Zugang zu den in Papierform geführten Zivilstandsregistern
 
 <sup>1</sup>
 
 Die Originale der für jeden Zivilstandskreis geführten Zivilstandsregister müssen dem nach kantonalem Recht zuständigen Zivilstandsamt mindestens für folgende Zeiträume zugänglich sein:
 
-- a.[^314] Geburtsregister 110 Jahre;
-- b.[^315] Eheregister 80 Jahre;
-- c.[^316] Todesregister 50 Jahre;
+- a.[^315] Geburtsregister 110 Jahre;
+- b.[^316] Eheregister 80 Jahre;
+- c.[^317] Todesregister 50 Jahre;
 - d. Familienregister und Anerkennungsregister ab ihrer Einführung.
 
-<sup>1bis</sup> Die Originale der Register, die von den durch das EJPD mit zivilstandsamtlichen Funktionen betrauten schweizerischen Vertretungen im Ausland geführt wurden, müssen dem EAZW für die in Absatz 1 aufgeführten Zeiträume zugänglich sein.[^317]
+<sup>1bis</sup> Die Originale der Register, die von den durch das EJPD mit zivilstandsamtlichen Funktionen betrauten schweizerischen Vertretungen im Ausland geführt wurden, müssen dem EAZW für die in Absatz 1 aufgeführten Zeiträume zugänglich sein.[^318]
 
 <sup>2</sup> Anstelle der Originale können elektronische Datenträger oder lesbare Kopien auf Mikrofilm benützt werden.
 
 <sup>3</sup> Ist ein Zugriff auf elektronische Datenträger für die Bekanntgabe der Daten möglich, so müssen die Hinweise nach Artikel 93 Absatz 1 und die Änderungen nach Artikel 98 nur in der elektronischen Registerversion nachgeführt werden.
 
-###### Art. 92b[^318] Bekanntgabe von Daten aus den in Papierform <br>geführten Zivilstandsregistern und den Belegen
+###### Art. 92b[^319] Bekanntgabe von Daten aus den in Papierform <br>geführten Zivilstandsregistern und den Belegen
 
-<sup>1</sup> Die Daten aus den in Papierform geführten Zivilstandsregistern und Belegen werden in der Form nach den Artikeln 47–47*b* bekannt gegeben.[^319]
+<sup>1</sup> Die Daten aus den in Papierform geführten Zivilstandsregistern und Belegen werden in der Form nach den Artikeln 47–47*b* bekannt gegeben.[^320]
 
-<sup>1bis</sup> Die Daten aus den Registern nach Artikel 92*a* Absatz 1<sup>bis</sup> werden vom EAZW in der Form nach den Artikeln 47–47*b* bekannt gegeben.[^320]
+<sup>1bis</sup> Die Daten aus den Registern nach Artikel 92*a* Absatz 1<sup>bis</sup> werden vom EAZW in der Form nach den Artikeln 47–47*b* bekannt gegeben.[^321]
 
 <sup>2</sup> Zivilstandsurkunden, die gestützt auf elektronisch gespeicherte Daten ausgefertigt werden, sind vor der Unterzeichnung auf ihre Übereinstimmung mit den Angaben in den in Papierform geführten Registern zu überprüfen. Vorbehalten bleiben die Hinweise und Änderungen nach Artikel 92*a* Absatz 3.
 
@@ -1607,11 +1607,11 @@ Die Originale der für jeden Zivilstandskreis geführten Zivilstandsregister mü
 
 <sup>4</sup> Interessierte können eigene Daten in den in Papierform geführten Registern und Belegen einsehen, sofern eine andere Form der Bekanntgabe offensichtlich nicht zumutbar ist.
 
-###### Art. 92c[^321] Sicherung der in Papierform geführten Zivilstandsregister
+###### Art. 92c[^322] Sicherung der in Papierform geführten Zivilstandsregister
 
-<sup>1</sup> Die Kantone sorgen bis spätestens am 31. Dezember 2020 für die definitive Sicherung der seit dem 1. Januar 1929 in den Familienregistern beurkundeten Daten in Form lesbarer Kopien auf Mikrofilm.[^322]
+<sup>1</sup> Die Kantone sorgen bis spätestens am 31. Dezember 2020 für die definitive Sicherung der seit dem 1. Januar 1929 in den Familienregistern beurkundeten Daten in Form lesbarer Kopien auf Mikrofilm.[^323]
 
-<sup>1bis</sup> Sie können die Mikrofilme durch Techniken der digitalen Archivierung ersetzen. In diesem Fall stellen sie sicher, dass die digitalisierten Daten bis zur Ablieferung an die kantonalen Archive langfristig lesbar sind.[^323]
+<sup>1bis</sup> Sie können die Mikrofilme durch Techniken der digitalen Archivierung ersetzen. In diesem Fall stellen sie sicher, dass die digitalisierten Daten bis zur Ablieferung an die kantonalen Archive langfristig lesbar sind.[^324]
 
 <sup>2</sup> Sie stellen sicher, dass die Zivilstandsregister, die nicht mehr im Besitz der Zivilstandsämter sind, an einem geeigneten Ort dauerhaft und geschützt vor unbefugtem Zugriff, vor unbefugter Veränderung und Vernichtung sowie vor Entwendung aufbewahrt werden.
 
@@ -1619,36 +1619,36 @@ Die Originale der für jeden Zivilstandskreis geführten Zivilstandsregister mü
 
 ###### Art. 93 Rückerfassung von Personenstandsdaten
 
-<sup>1</sup> Personenstandsdaten aus dem Familienregister werden in die zentrale Datenbank Infostar übertragen.[^324]
+<sup>1</sup> Personenstandsdaten aus dem Familienregister werden in die zentrale Datenbank Infostar übertragen.[^325]
 
 <sup>2</sup> Das EAZW erlässt die nötigen Weisungen.
 
-###### Art. 94[^325]
+###### Art. 94[^326]
 
-###### Art. 95 Eidgenössischer Fachausweis[^326]
+###### Art. 95 Eidgenössischer Fachausweis[^327]
 
-<sup>1</sup> Zivilstandsbeamtinnen und Zivilstandsbeamte, die vor Inkrafttreten dieser Verordnung ernannt oder gewählt worden sind, müssen den Fachausweis nur dann erwerben (Art. 4 Abs. 3 Bst. c), wenn sie das Amt nach dem 30. Juni 2001 angetreten haben.[^327]
+<sup>1</sup> Zivilstandsbeamtinnen und Zivilstandsbeamte, die vor Inkrafttreten dieser Verordnung ernannt oder gewählt worden sind, müssen den Fachausweis nur dann erwerben (Art. 4 Abs. 3 Bst. c), wenn sie das Amt nach dem 30. Juni 2001 angetreten haben.[^328]
 
 <sup>2</sup> Die Frist für den Erwerb beträgt drei Jahre ab Inkrafttreten dieser Verordnung.
 
 <sup>3</sup> In begründeten Ausnahmefällen kann die Aufsichtsbehörde die Frist nach Absatz 2 verlängern, wenn der fachlich zuverlässige Vollzug gewährleistet ist.
 
-###### Art. 96 Trauung durch Mitglieder einer Gemeindeexekutive[^328]
+###### Art. 96 Trauung durch Mitglieder einer Gemeindeexekutive[^329]
 
 <sup>1</sup>
 
-Das kantonale Recht kann vorsehen, dass bestimmte Mitglieder einer Gemeindeexekutive zu ausserordentlichen Zivilstandsbeamtinnen oder ausserordentlichen Zivilstandsbeamten mit der ausschliesslichen Befugnis, Trauungen zu vollziehen und die Erklärungen über die Umwandlung der eingetragenen Partnerschaft in eine Ehe entgegenzunehmen, ernannt werden, wenn:[^329]
+Das kantonale Recht kann vorsehen, dass bestimmte Mitglieder einer Gemeindeexekutive zu ausserordentlichen Zivilstandsbeamtinnen oder ausserordentlichen Zivilstandsbeamten mit der ausschliesslichen Befugnis, Trauungen zu vollziehen und die Erklärungen über die Umwandlung der eingetragenen Partnerschaft in eine Ehe entgegenzunehmen, ernannt werden, wenn:[^330]
 
 - a. die Trauung durch diese Personen der Tradition entspricht und in der Bevölkerung fest verankert ist; und
 - b. die erforderliche Aus- und Weiterbildung sichergestellt ist.
 
-<sup>1bis</sup> …[^330]
+<sup>1bis</sup> …[^331]
 
-<sup>2</sup> Die Aufsichtsbehörde berichtet dem EAZW im Rahmen ihrer Berichterstattungspflicht (Art. 85 Abs. 2) über die ernannten Personen.[^331]
+<sup>2</sup> Die Aufsichtsbehörde berichtet dem EAZW im Rahmen ihrer Berichterstattungspflicht (Art. 85 Abs. 2) über die ernannten Personen.[^332]
 
-###### Art. 97[^332]
+###### Art. 97[^333]
 
-###### Art. 98[^333] Randanmerkungen und Löschungen
+###### Art. 98[^334] Randanmerkungen und Löschungen
 
 <sup>1</sup>
 
@@ -1660,7 +1660,7 @@ Im Geburtsregister sind von Amtes wegen als Randanmerkung einzutragen:
 - d. nachträgliche Eheschliessungen der Eltern;
 - e. Aufhebungen des Kindesverhältnisses zum Ehemann der Mutter;
 - f. Familiennamensänderungen;
-- f<sup>bis</sup>.[^334] Anpassungen der Namensschreibweise aufgrund von Anträgen nach Artikel 99*f*;
+- f<sup>bis</sup>.[^335] Anpassungen der Namensschreibweise aufgrund von Anträgen nach Artikel 99*f*;
 - g. Vornamensänderungen;
 - h. Geschlechtsänderungen.
 
@@ -1691,7 +1691,7 @@ Anlässlich der Beurkundung der folgenden Zivilstandsereignisse im Personenstand
 
 <sup>6</sup> Das für die Beurkundung zuständige Zivilstandsamt meldet die Zivilstandsereignisse und Zivilstandstatsachen nach den Absätzen 1–4 dem für die Nachführung der in Papierform geführten Zivilstandsregister zuständigen Zivilstandsamt.
 
-<sup>7</sup> Die Zivilstandsregister, die als Archivgut gelten (Art. 6*a* Abs. 3), werden nicht nachgeführt.[^335]
+<sup>7</sup> Die Zivilstandsregister, die als Archivgut gelten (Art. 6*a* Abs. 3), werden nicht nachgeführt.[^336]
 
 ###### Art. 99 Aufhebung und Änderung bisherigen Rechts
 
@@ -1699,32 +1699,32 @@ Anlässlich der Beurkundung der folgenden Zivilstandsereignisse im Personenstand
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 22. Dezember 1980[^336] über den Heimatschein;
-- 2. Zivilstandsverordnung vom 1. Juni 1953[^337] mit Ausnahme der Artikel 130–132. Die Artikel 130–132 der Zivilstandsverordnung vom 1. Juni 1953 werden mit der Inkraftsetzung der Artikel 22 und 43 Absätze 1–3 der Zivilstandsverordnung vom 28. April 2004 durch das EJPD aufgehoben (Art. 100 Abs. 3).
+- 1. Verordnung vom 22. Dezember 1980[^337] über den Heimatschein;
+- 2. Zivilstandsverordnung vom 1. Juni 1953[^338] mit Ausnahme der Artikel 130–132. Die Artikel 130–132 der Zivilstandsverordnung vom 1. Juni 1953 werden mit der Inkraftsetzung der Artikel 22 und 43 Absätze 1–3 der Zivilstandsverordnung vom 28. April 2004 durch das EJPD aufgehoben (Art. 100 Abs. 3).
 
-<sup>2</sup> …[^338]
+<sup>2</sup> …[^339]
 
-###### Art. 99a[^339] Übergangsbestimmung zur Änderung vom 21. November 2007
+###### Art. 99a[^340] Übergangsbestimmung zur Änderung vom 21. November 2007
 
 <sup>1</sup> Im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe der AHV-Nummer nach Artikel 8*a* werden die im Personenstandsregister geführten Personen der ZAS gemeldet.
 
 <sup>2</sup> Nach dieser Meldung wird jede nach Artikel 93 Absatz 1 oder 2 rückerfasste Person der ZAS gemeldet.
 
-<sup>3</sup> Das Verfahren für die Zuweisung, Verifizierung und Bekanntgabe der AHV-Nummer richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^340] über die Alters und Hinterlassenenversicherung.
+<sup>3</sup> Das Verfahren für die Zuweisung, Verifizierung und Bekanntgabe der AHV-Nummer richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^341] über die Alters und Hinterlassenenversicherung.
 
-###### Art. 99b[^341] Übergangsbestimmung zur Änderung vom 7. November 2012
+###### Art. 99b[^342] Übergangsbestimmung zur Änderung vom 7. November 2012
 
 Fehlen bei der Gemeindeverwaltung des Wohnsitzes oder Aufenthaltsortes der betroffenen Person die Voraussetzungen für die Datenlieferung nach Artikel 49 Absatz 3, so werden die Angaben bis 31. Dezember 2014 noch in Papierform mitgeteilt.
 
-###### Art. 99c[^342]
+###### Art. 99c[^343]
 
-###### Art. 99d[^343] Übergangsbestimmung zur Änderung vom 31. Oktober 2018
+###### Art. 99d[^344] Übergangsbestimmung zur Änderung vom 31. Oktober 2018
 
 Die Person, die eine Fehlgeburt erlitten hat oder schriftlich erklärt, der Erzeuger zu sein, kann eine vor dem Inkrafttreten dieser Änderung erlittene Fehlgeburt innert fünf Jahren nach Inkrafttreten der Änderung dem Zivilstandsamt melden und sich eine Bestätigung ausstellen lassen.
 
-###### Art. 99e[^344]
+###### Art. 99e[^345]
 
-###### Art. 99f[^345] Übergangsbestimmungen zur Änderung vom 26. Juni 2024
+###### Art. 99f[^346] Übergangsbestimmungen zur Änderung vom 26. Juni 2024
 
 <sup>1</sup> Eine Person, deren Daten vor dem Inkrafttreten dieser Änderung im Zivilstandsregister erfasst worden sind, kann bei jedem Zivilstandsamt in der Schweiz und im Ausland gegenüber der zuständigen Schweizer Vertretung das Gesuch stellen, dass ihre Namen mit dem Zeichensatz nach Artikel 80 in der Fassung dieser Änderung geschrieben werden.
 
@@ -1747,7 +1747,7 @@ Das Gesuch kann gestellt werden:
 
 <sup>2</sup> Artikel 9 Absatz 2 tritt am 1. Januar 2005 in Kraft.
 
-<sup>3</sup> Das EJPD bestimmt das Datum des Inkrafttretens der Artikel 22 und 43 Absätze 1–3.[^346]
+<sup>3</sup> Das EJPD bestimmt das Datum des Inkrafttretens der Artikel 22 und 43 Absätze 1–3.[^347]
 
 Anhang
 
@@ -1775,7 +1775,7 @@ Zugriffsrechte
 | 1.1 | Systemnummern | A | A | A | A |
 | 1.2 | Eintragungsart | U | E | A | A |
 | 1.3 | Eintragungsstatus | U | E | A | A |
-| 1.4 | Verzeichnisse (Gemeinden, Zivilstandskreise, Staaten, Adressen) | A[^347] | A[^348] | A[^349] | E |
+| 1.4 | Verzeichnisse (Gemeinden, Zivilstandskreise, Staaten, Adressen) | A[^348] | A[^349] | A[^350] | E |
 | **2** | **Personenidentifikationsnummer** | **A** | **A** | **A** | **A** |
 | **3.** | **Namen** |  |  |  |  |
 | 3.1 | Familienname | U | E | A | A |
@@ -2018,160 +2018,161 @@ Zugriffsrechte
 [^190]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
 [^191]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
 [^192]: Fassung gemäss Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^193]: Eingefügt durch Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^194]: SR 211.435.1
-[^195]: Eingefügt durch Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^196]: SR 211.435.1
-[^197]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
-[^198]: Ursprünglich vor Art. 49
-[^199]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^200]: Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
-[^201]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^193]: Fassung gemäss Anhang Ziff. 1 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^194]: Eingefügt durch Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
+[^195]: SR 211.435.1
+[^196]: Eingefügt durch Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
+[^197]: SR 211.435.1
+[^198]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
+[^199]: Ursprünglich vor Art. 49
+[^200]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^201]: Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
 [^202]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^203]: Aufgehoben durch Ziff. I der V vom 26. Juni 2024, mit Wirkung seit 11. Nov. 2024 (AS 2024 335).
-[^204]: Ausdruck gemäss Anhang Ziff. II 8 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^205]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679). Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^206]: Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
-[^207]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
-[^208]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
-[^209]: Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
-[^210]: Eingefügt durch Ziff. I der V vom 14. Mai 2014, in Kraft seit 1. Juli 2014, zweiter Satzteil seit 1. Jan. 2015 (AS 2014 1327).
-[^211]: Eingefügt durch Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^203]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^204]: Aufgehoben durch Ziff. I der V vom 26. Juni 2024, mit Wirkung seit 11. Nov. 2024 (AS 2024 335).
+[^205]: Ausdruck gemäss Anhang Ziff. II 8 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^206]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005 (AS 2005 5679). Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^207]: Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
+[^208]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
+[^209]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^210]: Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
+[^211]: Eingefügt durch Ziff. I der V vom 14. Mai 2014, in Kraft seit 1. Juli 2014, zweiter Satzteil seit 1. Jan. 2015 (AS 2014 1327).
 [^212]: Eingefügt durch Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
-[^213]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^214]: Aufgehoben durch Ziff. I der V vom 27. Okt. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 666).
-[^215]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^216]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^217]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^218]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
+[^213]: Eingefügt durch Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^214]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^215]: Aufgehoben durch Ziff. I der V vom 27. Okt. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 666).
+[^216]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^217]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^218]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^219]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
-[^220]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^220]: Fassung gemäss Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
 [^221]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^222]: SR 431.012.1
-[^223]: Eingefügt durch Anhang Ziff. 2 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^224]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016 (AS 2016 3925). Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
-[^225]: SR 361
-[^226]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^227]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
-[^228]: SR 0.191.02
-[^229]: Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5679).
-[^230]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5679).
-[^231]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2016, mit Wirkung seit 1. Juli 2017 (AS 2016 3925).
-[^232]: Eingefügt durch Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
-[^233]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^234]: SR 0.191.02
-[^235]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^236]: Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2923).
-[^237]: Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^238]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^239]: Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6463).
-[^240]: Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5679).
-[^241]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^242]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^243]: SR 311.0
-[^244]: SR 142.20
-[^245]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^246]: Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^247]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^248]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^249]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^250]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^251]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^252]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^253]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^254]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^255]: Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^256]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^257]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3815).
-[^258]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^259]: Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2923).
-[^260]: Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
-[^261]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^262]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^263]: SR 291
-[^264]: Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^222]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^223]: SR 431.012.1
+[^224]: Eingefügt durch Anhang Ziff. 2 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^225]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016 (AS 2016 3925). Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
+[^226]: SR 361
+[^227]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^228]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
+[^229]: SR 0.191.02
+[^230]: Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5679).
+[^231]: Eingefügt durch Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5679).
+[^232]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2016, mit Wirkung seit 1. Juli 2017 (AS 2016 3925).
+[^233]: Eingefügt durch Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^234]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^235]: SR 0.191.02
+[^236]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^237]: Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2923).
+[^238]: Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^239]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^240]: Aufgehoben durch Ziff. I der V vom 7. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6463).
+[^241]: Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5679).
+[^242]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^243]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^244]: SR 311.0
+[^245]: SR 142.20
+[^246]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^247]: Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^248]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^249]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^250]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^251]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^252]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^253]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^254]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^255]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^256]: Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^257]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^258]: Fassung gemäss Ziff. I der V vom 20. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3815).
+[^259]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^260]: Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2923).
+[^261]: Fassung gemäss Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
+[^262]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^263]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^264]: SR 291
 [^265]: Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^266]: Aufgehoben durch Ziff. I der V vom 27. März 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1045).
-[^267]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5625).
-[^268]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^269]: SR 142.201
-[^270]: Eingefügt durch Ziff. I der V vom 4. Juni 2010 (AS 2010 3061). Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
-[^271]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
-[^272]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^273]: Eingefügt durch Ziff. I der V vom 28. Juni 2006 (AS 2006 2923). Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^274]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
+[^266]: Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^267]: Aufgehoben durch Ziff. I der V vom 27. März 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1045).
+[^268]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5625).
+[^269]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^270]: SR 142.201
+[^271]: Eingefügt durch Ziff. I der V vom 4. Juni 2010 (AS 2010 3061). Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
+[^272]: Eingefügt durch Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013 (AS 2013 1045).
+[^273]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^274]: Eingefügt durch Ziff. I der V vom 28. Juni 2006 (AS 2006 2923). Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
 [^275]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
 [^276]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
 [^277]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
-[^278]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
+[^278]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
 [^279]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
-[^280]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
+[^280]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
 [^281]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
-[^282]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
+[^282]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
 [^283]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
-[^284]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
-[^285]: Die Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. Sie kann auch im Internet auf der Homepage der Internationalen Organisation für Normung unter: www.iso.org kostenlos abgerufen werden.
-[^286]: SR 172.042.110
-[^287]: Fassung gemäss Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^288]: Fassung gemäss Ziff. II 6 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^289]: Eingefügt durch Anhang 2 Ziff. II 27 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^284]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
+[^285]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^286]: Die Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch. Sie kann auch im Internet auf der Homepage der Internationalen Organisation für Normung unter: www.iso.org kostenlos abgerufen werden.
+[^287]: SR 172.042.110
+[^288]: Fassung gemäss Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
+[^289]: Fassung gemäss Ziff. II 6 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
 [^290]: Eingefügt durch Anhang 2 Ziff. II 27 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^291]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^292]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^291]: Eingefügt durch Anhang 2 Ziff. II 27 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^292]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
 [^293]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
-[^294]: Ausdruck gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^295]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^296]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
-[^297]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^298]: SR 151.3
-[^299]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2016, mit Wirkung seit 1. Juli 2017 (AS 2016 3925).
-[^300]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^301]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
-[^302]: Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^303]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2923).
+[^294]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^295]: Ausdruck gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^296]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^297]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309).
+[^298]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^299]: SR 151.3
+[^300]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2016, mit Wirkung seit 1. Juli 2017 (AS 2016 3925).
+[^301]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^302]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^303]: Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 [^304]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2923).
-[^305]: Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5679).
-[^306]: SR 943.03
-[^307]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
+[^305]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Jan. 2007 (AS 2006 2923).
+[^306]: Fassung gemäss Ziff. I der V vom 9. Dez. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5679).
+[^307]: SR 943.03
 [^308]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
-[^309]: Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^309]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 666).
 [^310]: Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
 [^311]: Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^312]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^313]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^314]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^312]: Fassung gemäss Ziff. II 17 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^313]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^314]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
 [^315]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
 [^316]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
-[^317]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^318]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^319]: Fassung gemäss Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^320]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016 (AS 2016 3925). Fassung gemäss Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
-[^321]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^322]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^323]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^324]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^325]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3061).
-[^326]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^317]: Fassung gemäss Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^318]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^319]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^320]: Fassung gemäss Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
+[^321]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016 (AS 2016 3925). Fassung gemäss Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen, in Kraft seit 1. Febr. 2018 (AS 2018 89).
+[^322]: Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^323]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^324]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^325]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^326]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3061).
 [^327]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^328]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^328]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
 [^329]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
-[^330]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018 (AS 2018 4309). Aufgehoben durch Ziff. I der V vom 30. März 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 243).
-[^331]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^332]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3061).
-[^333]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^334]: Eingefügt durch Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
-[^335]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
-[^336]: [AS 1981 34; 2000 2028]
-[^337]: [AS 1953 797; 1977 265; 1987 285; 1988 2030; 1991 1594; 1994 1384; 1997 2006; 1999 3028, 3480 Art. 17 Ziff. 3; 2001 3068; 2004 2915 Art. 99 Abs. 1 Ziff. 2. AS 2005 1823]
-[^338]: Die Änderungen können unter AS 2004 2915 konsultiert werden.
-[^339]: Eingefügt durch Anhang Ziff. 2 der Registerharmonisierungsverordnung vom 21. Nov. 2007 (AS 2007 6719). Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
-[^340]: SR 831.101
-[^341]: Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
-[^342]: Eingefügt durch Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (AS 2018 89). Aufgehoben durch Ziff. I der V vom 27. Okt. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 666).
-[^343]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309, 5447).
-[^344]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021 (AS 2021 666). Aufgehoben durch Ziff. I der V vom 26. Juni 2024, mit Wirkung seit 11. Nov. 2024 (AS 2024 335).
-[^345]: Eingefügt durch Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
-[^346]: Die Art. 22 und 43 Abs. 1–3 traten am 1. Juli 2005 in Kraft (V des EJPD vom 11. April 2005, AS 2005 1823).
-[^347]: E für Adressen auf Stufe ZA.
+[^330]: Fassung gemäss Ziff. I der V vom 30. März 2022, in Kraft seit 1. Juli 2022 (AS 2022 243).
+[^331]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018 (AS 2018 4309). Aufgehoben durch Ziff. I der V vom 30. März 2022, mit Wirkung seit 1. Juli 2022 (AS 2022 243).
+[^332]: Fassung gemäss Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^333]: Aufgehoben durch Ziff. I der V vom 4. Juni 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 3061).
+[^334]: Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^335]: Eingefügt durch Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^336]: Eingefügt durch Ziff. I der V vom 26. Okt. 2016, in Kraft seit 1. Juli 2017 (AS 2016 3925).
+[^337]: [AS 1981 34; 2000 2028]
+[^338]: [AS 1953 797; 1977 265; 1987 285; 1988 2030; 1991 1594; 1994 1384; 1997 2006; 1999 3028, 3480 Art. 17 Ziff. 3; 2001 3068; 2004 2915 Art. 99 Abs. 1 Ziff. 2. AS 2005 1823]
+[^339]: Die Änderungen können unter AS 2004 2915 konsultiert werden.
+[^340]: Eingefügt durch Anhang Ziff. 2 der Registerharmonisierungsverordnung vom 21. Nov. 2007 (AS 2007 6719). Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3061).
+[^341]: SR 831.101
+[^342]: Eingefügt durch Ziff. I der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
+[^343]: Eingefügt durch Anhang Ziff. II 2 der V vom 8. Dez. 2017 über die Erstellung elektronischer öffentlicher Urkunden und elektronischer Beglaubigungen (AS 2018 89). Aufgehoben durch Ziff. I der V vom 27. Okt. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 666).
+[^344]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4309, 5447).
+[^345]: Eingefügt durch Ziff. I der V vom 27. Okt. 2021 (AS 2021 666). Aufgehoben durch Ziff. I der V vom 26. Juni 2024, mit Wirkung seit 11. Nov. 2024 (AS 2024 335).
+[^346]: Eingefügt durch Ziff. I der V vom 26. Juni 2024, in Kraft seit 11. Nov. 2024 (AS 2024 335).
+[^347]: Die Art. 22 und 43 Abs. 1–3 traten am 1. Juli 2005 in Kraft (V des EJPD vom 11. April 2005, AS 2005 1823).
 [^348]: E für Adressen auf Stufe ZA.
-[^349]: E für Adressen auf Stufe KAB.
+[^349]: E für Adressen auf Stufe ZA.
+[^350]: E für Adressen auf Stufe KAB.
