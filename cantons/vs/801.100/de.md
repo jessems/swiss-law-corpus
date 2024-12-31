@@ -3,25 +3,27 @@ jurisdiction: "VS"
 number: "801.100"
 title: "Verordnung über die Gesundheitsförderung und die Verhütung von Krankheiten und Unfällen"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/801.100/versions/2060/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/801.100/versions/3393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19421"
 format: "lexwork"
 ---
 
 801.100
 
-Verordnung<br>über die Gesundheitsförderung und die Verhütung von Krankheiten und Unfällen
+Verordnung<br>über die Gesundheitsförderung und die Verhütung von Krankheiten und Unfällen \*
 
-vom 04.03.2009 (Stand 01.01.2012)
+(VVGF)
+
+vom 04.03.2009 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen die Bestimmungen des Gesundheitsgesetzes vom 14. Februar 2008, insbesondere die Artikel 93 bis 108;
+eingesehen die Bestimmungen des Gesundheitsgesetzes vom 12. März 2020 (GG), insbesondere die Artikel 110 bis 139;
 
-eingesehen die Bestimmungen des Gesetzes über die Krankenanstalten und -institutionen vom 12. Oktober 2006, insbesondere die Artikel 1, 3 bis 9, 43 und 44;
+eingesehen die Bestimmungen des Gesetzes über die Krankenanstalten und -institutionen vom 13. März 2014 (GKAI), insbesondere die Artikel 1, 3 bis 9, 43 und 44;
 
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie,
+auf Antrag des für die Gesundheit zuständigen Departements, \*
 
 verordnet:
 
@@ -29,7 +31,7 @@ verordnet:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des Gesundheitsgesetzes vom 14. Februar 2008 (nachfolgend: GG) und des Gesetzes über die Krankenanstalten und -institutionen vom 12. Oktober 2006 (nachfolgend: GKAI) hinsichtlich der Gesundheitsförderung und der Verhütung von Krankheiten und Unfällen.
+<sup>1</sup> Die vorliegende Verordnung präzisiert und ergänzt die Bestimmungen des Gesundheitsgesetzes (GG) und des Gesetzes über die Krankenanstalten und -institutionen (GKAI) hinsichtlich der Gesundheitsförderung und der Verhütung von Krankheiten und Unfällen. \*
 
 <sup>2</sup> Sie hat namentlich zum Inhalt:
 
@@ -200,7 +202,7 @@ verordnet:
 
 <sup>2</sup> Die Eltern, die sich dafür entscheiden, ihre Kinder im Rahmen der Schulzahnpflege entsprechend der Pflegeorganisation in der Region behandeln zu lassen, übernehmen 60 Prozent der Kosten, die durch die konservierende Zahnpflege und die Zahnkorrekturen entstehen, sowie ferner allfällige Franchisen und Höchstgrenzen. Die restlichen Kosten werden von den Gemeinden übernommen. Diesen steht es frei, ihre Beteiligung zu erhöhen. \*
 
-<sup>3</sup> Die Subventionen werden für die Behandlungen bezahlt, die von der Geburt an und bis zum Ende der obligatorischen Schulzeit vorgenommen werden. Die Zahlungsmodalitäten und die Subventionsbedingungen werden mit einer Vereinbarung zwischen den Gemeinden und der Vereinigung bestimmt. \*
+<sup>3</sup> Die Subventionen für konservierende Zahnpflege werden für die Behandlungen bezahlt, die von der Geburt an und bis zum 31. Dezember der 18. Lebensjahre des Kindes. Die Subventionen für Zahnkorrekturen werden vom Beginn des Behandlung und bis zum Ende der obligatorischen Schulzeit vorgenommen werden. Die Zahlungsmodalitäten und die Subventionsbedingungen werden mit einer Vereinbarung zwischen den Gemeinden und der Vereinigung bestimmt. \*
 
 <sup>4</sup> … \*
 
@@ -252,12 +254,19 @@ CSW RO/AGS 2009 f 190, 347 | d 200, 363
 | 21.12.2011 | 01.01.2012 | Art. 18 Abs. 3 | geändert | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 18 Abs. 4 | aufgehoben | BO/Abl. 52/2011 |
 | 21.12.2011 | 01.01.2012 | Art. 19 | aufgehoben | BO/Abl. 52/2011 |
+| 06.11.2024 | 01.01.2025 | Erlasstitel | geändert | RO/AGS 2024-121 |
+| 06.11.2024 | 01.01.2025 | Ingress | geändert | RO/AGS 2024-121 |
+| 06.11.2024 | 01.01.2025 | Art. 1 Abs. 1 | geändert | RO/AGS 2024-121 |
+| 06.11.2024 | 01.01.2025 | Art. 18 Abs. 3 | geändert | RO/AGS 2024-121 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 04.03.2009 | 01.07.2009 | Erstfassung | RO/AGS 2009 f 190, 347 \| d 200, 363 |
+| Erlasstitel | 06.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-121 |
+| Ingress | 06.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-121 |
+| Art. 1 Abs. 1 | 06.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-121 |
 | Art. 7 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 9 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 17 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
@@ -265,5 +274,6 @@ CSW RO/AGS 2009 f 190, 347 | d 200, 363
 | Art. 18 Abs. 1 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 18 Abs. 2 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
 | Art. 18 Abs. 3 | 21.12.2011 | 01.01.2012 | geändert | BO/Abl. 52/2011 |
+| Art. 18 Abs. 3 | 06.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-121 |
 | Art. 18 Abs. 4 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 52/2011 |
 | Art. 19 | 21.12.2011 | 01.01.2012 | aufgehoben | BO/Abl. 52/2011 |
