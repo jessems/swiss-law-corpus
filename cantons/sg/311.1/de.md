@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/238170/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249341/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 311.1
 
 Gesundheitsgesetz
-vom 28. Juni 1979 (Stand 1. Juni 2020)
+vom 28. Juni 1979 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 4. April 19781 Kenntnis genommen
@@ -269,15 +269,15 @@ und Tier obliegen, arbeiten zusammen.
 II. Öffentliche Gesundheitspflege
 1. Aufgabenteilung
 Art. 18*
-1
 
 (2.)
 (2.1.)
 
 Staat
-a) Spitäler, Laboratorien, Institute
+a) Spitäler, Laboratorien, Gesundheits- oder Notfallzentren, Institute*
 
-Der Staat kann Spitäler, Laboratorien und medizinische Institute errichten.
+Der Staat kann Spitäler, Laboratorien, Gesundheits- oder Notfallzentren und medizinische Institute errichten.*
+1
 
 Er kann sich daran beteiligen oder nach Massgabe des Bundesrechts Errichtung
 und Betrieb durch Beiträge unterstützen.
@@ -359,6 +359,34 @@ Kosten.
 Der Staat kann Schutzdienstpflichtige und Laien für die Unterstützung des Pflegepersonals ausbilden und einsetzen.
 2
 
+Art. 21ter*
+
+ebis) Gesundheits- oder Notfallzentren
+
+Zur Sicherstellung der Gesundheits- und Notfallversorgung in den Regionen bestehen Gesundheits- oder Notfallzentren in Wattwil, Flawil, Rorschach und Altstätten oder jeweils in einer anderen politischen Gemeinde des entsprechenden
+Wahlkreises.
+1
+
+Als Gesundheits- oder Notfallzentren gelten Gesundheitszentren, Notfallzentren
+sowie Gesundheits- und Notfallzentren.
+2
+
+Die Gesundheits- oder Notfallzentren stellen in den Regionen versorgungspolitisch notwendige Leistungen im Bereich der ambulanten und kurzstationären Gesundheits- und Notfallversorgung sicher.
+3
+
+Sie werden durch private oder öffentliche Leistungserbringer betrieben, wobei
+private Trägerschaften angemessen zu berücksichtigen sind. Soweit das Angebot
+nicht hinreichend sichergestellt ist, kann die Regierung den Spitalverbund zum
+Betrieb verpflichten.
+4
+
+6
+
+311.1
+Der Kantonsrat kann beschliessen, dass in den Wahlkreisen nach Abs. 1 dieser
+Bestimmung auf den Betrieb von Gesundheits- oder Notfallzentren allenfalls verzichtet wird.
+5
+
 Art. 22*
 
 f) gemeinsame Vorschriften
@@ -378,11 +406,8 @@ Aufgabe nicht durch andere öffentlich-rechtliche Körperschaften, öffentlich-r
 
 Art. 24*
 
-6
-
 …
 
-311.1
 Art. 25
 
 c) Gesundheitsvorsorge
@@ -411,16 +436,18 @@ Private können Aufgaben der öffentlichen Gesundheitspflege erfüllen.
 2. Einrichtungen der Gesundheitspflege
 Art. 28*
 
+(2.2.)
+
 …
 
+7
+
+311.1
 Art. 29*
+1
 
 Staatliche Einrichtungen
 a) Bestand
-
-1
-
-(2.2.)
 
 Der Staat führt das Kantonale Laboratorium.
 
@@ -452,9 +479,6 @@ Spitäler auf der Spitalliste des Kantons müssen im Rahmen ihrer Leistungsauftr
 Behandlung unaufschiebbar ist.
 1
 
-7
-
-311.1
 2
 
 Über die Unaufschiebbarkeit entscheidet die ärztliche Leitung.
@@ -483,6 +507,17 @@ Die Kindes- und Erwachsenenschutzbehörde ist für die Zustimmung zur Entnahme r
 200414 zuständig.
 1
 
+12
+13
+14
+
+8
+
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+sGS 962.1.
+SR 810.21.
+
+311.1
 Art. 36
 
 Benützungsgebühren
@@ -502,6 +537,8 @@ Staat Betriebsbeiträge gewährt.*
 2bis. Hilfe und Pflege zu Hause*
 Art. 36bis*
 
+(2.2bis.)
+
 Begriffe
 
 Die Hilfe und Pflege zu Hause umfasst:
@@ -510,19 +547,6 @@ b) Pflege zu Hause;
 c) ergänzende Dienstleistungen.
 1
 
-12
-13
-14
-
-8
-
-Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-sGS 962.1.
-SR 810.21.
-
-(2.2bis.)
-
-311.1
 Die Hilfe zu Hause umfasst:
 1. die stellvertretende Haushaltsführung;
 2. die sozial-begleitende Unterstützung;
@@ -545,6 +569,14 @@ c) …
 1
 
 Art. 36quater* …
+
+15
+
+SR 832.
+
+9
+
+311.1
 3. Gesundheitsvorsorge
 Art. 37
 
@@ -572,15 +604,6 @@ d) Zusammenarbeit mit Dritten, insbesondere mit freipraktizierenden Ärzten,
 Zahnärzten und Apothekern.
 1
 
-15
-16
-
-SR 832.
-Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
-
-9
-
-311.1
 Er führt keine Krankenbehandlungen durch. Vorbehalten bleiben Gruppentherapien im Einvernehmen mit den behandelnden Ärzten.
 2
 
@@ -607,6 +630,13 @@ Wo sie fehlen, fördert die politische Gemeinde ihre Gründung oder errichtet si
 selbst.
 2
 
+16
+
+10
+
+Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
+
+311.1
 4. Palliative Care*
 Art. 40bis*
 
@@ -637,13 +667,6 @@ Medizinische Berufe sind die universitären Medizinalberufe nach der Bundesgeset
 Medizinalperson.*
 1
 
-17
-
-10
-
-BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
-
-311.1
 Art. 42*
 
 b) andere Berufe der Gesundheitspflege
@@ -667,6 +690,16 @@ b) die Geburtshilfe;
 c) die Abgabe von Arzneimitteln im Detailhandel.18
 1
 
+17
+18
+
+BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
+Art. 30 Abs. 2 des BG über Arzneimittel und Medizinprodukte vom 1. Dezember 2000, SR
+812.21.
+
+11
+
+311.1
 Die Regierung kann durch Verordnung Ausnahmen von der Bewilligungspflicht
 vorsehen.
 2
@@ -703,16 +736,6 @@ b) vertrauenswürdig ist sowie insbesondere physisch und psychisch Gewähr für
 eine einwandfreie Berufsausübung bietet.
 1
 
-18
-19
-
-Art. 30 Abs. 2 des BG über Arzneimittel und Medizinprodukte vom 1. Dezember 2000, SR
-812.21.
-BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
-
-11
-
-311.1
 Die Regierung regelt durch Verordnung Tätigkeitsbereiche, fachliche Voraussetzungen und Berufspflichten für die einzelnen Berufe. Sie kann Regelungen von Behörden und privaten Fachorganisationen allgemeinverbindlich erklären.
 2
 
@@ -733,11 +756,17 @@ Art. 49*
 
 …
 
+19
+
+12
+
+BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
+
+311.1
 Art. 50*
+1
 
 Beistandspflicht*
-
-1
 
 Medizinalpersonen leisten in dringenden Fällen Beistand.*
 
@@ -770,14 +799,6 @@ Die Ersatzabgabe beträgt höchstens 2,5 Prozent des AHV-pflichtigen Jahreseinko
 jedoch Fr. 5'000.– je Jahr.
 2
 
-20
-
-12
-
-Siehe auch Art. 2 des BG über die universitären Medizinalberufe vom 23. Juni 2006, SR
-811.11.
-
-311.1
 Die Ersatzabgaben werden zur Organisation und Sicherstellung des Notfalldienstes verwendet und fliessen zu diesem Zweck an den Notfalldienstfonds der Standesorganisation.
 3
 
@@ -787,6 +808,14 @@ und Pflichten, insbesondere Dispensation und Ersatzabgabe, durch Reglement
 und bringt dieses dem zuständigen Departement zur Kenntnis.
 1
 
+20
+
+Siehe auch Art. 2 des BG über die universitären Medizinalberufe vom 23. Juni 2006, SR
+811.11.
+
+13
+
+311.1
 Die kantonale Standesorganisation kann die Regelung und den Vollzug des Notfalldienstes an ihre regionalen Organisationen delegieren. Die Entscheide der regionalen Standesorganisationen betreffend die Notfalldienstpflicht und die Leistung von Ersatzabgaben können im Streitfall der kantonalen Standesorganisation
 unterbreitet werden. Kommt keine Einigung zustande, erlässt die kantonale Standesorganisation eine Verfügung.
 2
@@ -818,19 +847,19 @@ sind und eine gute Betriebsführung gewährleistet ist. Sind diese Voraussetzung
 nicht mehr erfüllt, so wird die Bewilligung nach Verwarnung entzogen.
 2
 
-21
-
-sGS 951.1.
-
-13
-
-311.1
 Im Übrigen regelt die Regierung Erteilung und Entzug durch Verordnung. Von
 der Bewilligungspflicht kann sie Einrichtungen ausnehmen, die der Kanton durch
 Beiträge unterstützt oder die über einen Leistungsauftrag einer politischen
 Gemeinde verfügen.
 3
 
+21
+
+14
+
+sGS 951.1.
+
+311.1
 3. Übertragbare Krankheiten
 Art. 52
 
@@ -881,24 +910,32 @@ ausgenommen in Rauchzimmern. Räume gelten als allgemein zugänglich, wenn
 sie nicht nur einem bestimmten, eng umgrenzten Personenkreis offenstehen.
 1
 
-14
-
-311.1
 Als allgemein zugänglich gelten insbesondere:
 a) Gebäude der öffentlichen Verwaltung;
 b) Spitäler und andere Gesundheitseinrichtungen;
 c) Kinder- und Jugendheime, Behinderteneinrichtungen sowie Betagten- und
 Pflegeheime;
-d) Schulen und andere Bildungseinrichtungen;
-e) Museen, Theater und Kinos;
-f) Sportstätten;
-g) Geschäfte und Einkaufszentren;
-h) gastgewerbliche Betriebe, einschliesslich Bars, Diskotheken, Kantinen und Besenbeizen;
-i) Messe- und Ausstellungsräume;
-j) Festzelte und Festwirtschaften.
 2
 
+15
+
+311.1
+d)
+e)
+f)
+g)
+h)
+i)
+j)
 3
+
+Schulen und andere Bildungseinrichtungen;
+Museen, Theater und Kinos;
+Sportstätten;
+Geschäfte und Einkaufszentren;
+gastgewerbliche Betriebe, einschliesslich Bars, Diskotheken, Kantinen und Besenbeizen;
+Messe- und Ausstellungsräume;
+Festzelte und Festwirtschaften.
 
 …*
 
@@ -928,15 +965,6 @@ Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz des
 Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.23
 1
 
-22
-
-Im ursprünglichen Erlasstext des XII. Nachtrags zum Gesundheitsgesetz (nGS 214-011) war
-diese Bestimmung mit Art. 52quinquies bezeichnet. Da die erneute Verwendung einer aufgehobenen Bestimmung aus technischen Gründen seit Oktober 2013 nicht mehr möglich ist,
-wird sie hier als Art. 52sexies bezeichnet und mit einem nächsten Nachtrag formell umbenannt.
-
-15
-
-311.1
 Art. 54
 
 Örtliche Vorkehren
@@ -944,6 +972,19 @@ Art. 54
 Die politische Gemeinde trifft durch Reglement die in ihrem Bereich notwendigen Vorkehren gegen Gesundheitsschädigungen.
 1
 
+22
+
+23
+
+16
+
+Im ursprünglichen Erlasstext des XII. Nachtrags zum Gesundheitsgesetz (nGS 214-011) war
+diese Bestimmung mit Art. 52quinquies bezeichnet. Da die erneute Verwendung einer aufgehobenen Bestimmung aus technischen Gründen seit Oktober 2013 nicht mehr möglich ist,
+wird sie hier als Art. 52sexies bezeichnet und mit einem nächsten Nachtrag formell umbenannt.
+EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden
+Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
+
+311.1
 5. Heilmittel*
 Art. 54bis*
 
@@ -977,9 +1018,12 @@ Zum Detailhandel gehören:
 1. öffentliche Apotheken;
 2. ärztliche und zahnärztliche Privatapotheken zur Abgabe von Arzneimitteln an
 Patienten;
+3. tierärztliche Privatapotheken zur Abgabe von Arzneimitteln an Tiere und
+Tiergruppen;
+4. Spital- und Heimapotheken zur Abgabe an Spitalpatienten oder Heimbewohner;
+5. Drogerien.
 2
 
-23
 24
 25
 26
@@ -990,10 +1034,6 @@ Patienten;
 31
 32
 
-16
-
-EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden
-Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
 SR 812.2.
 Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
 SR 812.2.
@@ -1007,16 +1047,9 @@ Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 20
 Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR
 812.21.
 
+17
+
 311.1
-3.
-4.
-5.
-
-tierärztliche Privatapotheken zur Abgabe von Arzneimitteln an Tiere und
-Tiergruppen;
-Spital- und Heimapotheken zur Abgabe an Spitalpatienten oder Heimbewohner;
-Drogerien.
-
 Die Regierung kann durch Verordnung zur Gewährleistung der Arzneimittelsicherheit und -versorgung bauliche und betriebliche Anforderungen für Detailhandelsbetriebe festlegen.
 3
 
@@ -1049,18 +1082,16 @@ Art. 54sexies* Verordnungsrecht
 Die Regierung regelt durch Verordnung:
 a) die für Meldungen, Kontrollen und Massnahmen zuständigen Behörden;
 b) den Inhalt der Meldung. Diese umfasst namentlich Sorte der Pflanze, Herkunft des Saatguts, zu erwartender THC-Gehalt, Ort und Grösse der Anbaufläche, verantwortlicher Produzent, Verwendungszweck sowie Abnehmer;
+c) den Austausch von Informationen über Hanfanpflanzungen zwischen den zuständigen Behörden und den Strafverfolgungsbehörden.
 1
 
 33
 
+18
+
 SR 812.121.
 
-17
-
 311.1
-c)
-
-den Austausch von Informationen über Hanfanpflanzungen zwischen den zuständigen Behörden und den Strafverfolgungsbehörden.
 
 IV. Schlussbestimmungen
 Art. 55*
@@ -1108,14 +1139,16 @@ d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14.
 Mai 1945.39
 1
 
+Art. 58
 34
 35
 36
 37
 38
 39
+40
 
-18
+40
 
 Gesundheitsdepartement; Art. 26bis GeschR, sGS 141.3.
 sGS 962.
@@ -1123,12 +1156,11 @@ bGS 2, 3 (sGS 311.1).
 bGS 2, 14 (sGS 311.11).
 bGS 2, 55 (sGS 313.3).
 bGS 2, 15 (sGS 311.15).
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+19
 
 311.1
-Art. 58
-
-40
-
 Art. 59
 
 41
@@ -1172,15 +1204,13 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.*
 
-40
 41
 42
 
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
+20
 
-19
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 311.1
 
@@ -1201,10 +1231,13 @@ Art. 14
 Art. 15
 Art. 16, Abs. 3
 Art. 18
+Art. 18
+Art. 18, Abs. 1
 Art. 18bis
 Art. 19bis
 Art. 21a
 Art. 21bis
+Art. 21ter
 Art. 22
 Art. 23
 Art. 24
@@ -1222,12 +1255,6 @@ Art. 36, Abs. 2
 Art. 36, Abs. 3
 Gliederungstitel 2.2bis.
 Art. 36bis
-Art. 36ter
-Art. 36quater
-Gliederungstitel 2.4.
-Art. 40bis
-
-20
 
 Änderungstyp
 Grunderlass
@@ -1245,9 +1272,12 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-eingefügt
+Artikeltitel geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1266,10 +1296,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 15–33
@@ -1287,31 +1313,7 @@ nGS-Fundstelle
 31–79
 2019-045
 47–44
-39–117
-43–40
-2019-006
-39–117
-47-44
-43–40
-26–126
-47–44
-47–44
-46–108
-46–108
-43–57
-46–108
-47–44
-47–44
-43–95
-47-149
-33–68
-33–68
-43–40
-43–40
-46–7
-46–71
-2019-006
-2019-006
+2024-028
 
 Erlassdatum
 28.06.1979
@@ -1329,31 +1331,7 @@ Erlassdatum
 09.06.1996
 14.08.2018
 31.01.2012
-29.06.2004
-23.09.2007
-20.11.2018
-29.06.2004
-31.01.2012
-23.09.2007
-02.06.1991
-31.01.2012
-31.01.2012
-25.01.2011
-25.01.2011
-22.01.2008
-25.01.2011
-31.01.2012
-31.01.2012
-15.04.2008
-24.04.2012
-18.06.1998
-18.06.1998
-23.09.2007
-23.09.2007
-14.12.2010
-13.02.2011
-20.11.2018
-20.11.2018
+25.06.2024
 
 Vollzugsbeginn
 01.07.1980
@@ -1371,10 +1349,62 @@ keine Angabe
 keine Angabe
 01.06.2020
 keine Angabe
+01.01.2025
+
+2024-028
+39–117
+43–40
+2019-006
+39–117
+2024-028
+47-44
+43–40
+26–126
+47–44
+47–44
+46–108
+46–108
+43–57
+46–108
+47–44
+47–44
+43–95
+47-149
+33–68
+33–68
+43–40
+43–40
+
+25.06.2024
+29.06.2004
+23.09.2007
+20.11.2018
+29.06.2004
+25.06.2024
+31.01.2012
+23.09.2007
+02.06.1991
+31.01.2012
+31.01.2012
+25.01.2011
+25.01.2011
+22.01.2008
+25.01.2011
+31.01.2012
+31.01.2012
+15.04.2008
+24.04.2012
+18.06.1998
+18.06.1998
+23.09.2007
+23.09.2007
+
+01.01.2025
 keine Angabe
 keine Angabe
 01.01.2019
 keine Angabe
+01.01.2025
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1392,13 +1422,15 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-01.01.2019
-01.01.2019
+
+21
 
 311.1
 Bestimmung
+Art. 36ter
+Art. 36quater
+Gliederungstitel 2.4.
+Art. 40bis
 Art. 41
 Art. 41, Abs. 1
 Art. 42
@@ -1437,7 +1469,13 @@ Art. 55
 Art. 63, Abs. 1
 Art. 64, Abs. 1
 
+22
+
 Änderungstyp
+geändert
+aufgehoben
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1477,6 +1515,10 @@ geändert
 geändert
 
 nGS-Fundstelle
+46–7
+46–71
+2019-006
+2019-006
 44–81
 2017-060
 44–81
@@ -1491,6 +1533,10 @@ nGS-Fundstelle
 2017-060
 
 Erlassdatum
+14.12.2010
+13.02.2011
+20.11.2018
+20.11.2018
 28.07.2009
 27.06.2017
 28.07.2009
@@ -1505,6 +1551,10 @@ Erlassdatum
 27.06.2017
 
 Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.01.2019
+01.01.2019
 keine Angabe
 01.01.2018
 keine Angabe
@@ -1596,22 +1646,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-15–33
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-28.06.1979
-01.07.1980
-Erlass
-
-21
-
 311.1
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
+28.06.1979
 21.06.1990
 02.06.1991
 09.06.1996
@@ -1653,14 +1691,9 @@ Erlassdatum
 28.07.2009
 28.07.2009
 28.07.2009
-28.07.2009
-28.07.2009
-
-22
 
 Vollzugsbeginn
-keine Angabe
-keine Angabe
+01.07.1980
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1704,6 +1737,7 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Erlass
 Ingress
 Art. 24
 Art. 12, Abs. 1
@@ -1745,10 +1779,9 @@ Gliederungstitel 3.5.
 Art. 54bis
 Art. 54ter
 Gliederungstitel 3.6.
-Art. 54quater
-Art. 54quinquies
 
 Änderungstyp
+Grunderlass
 geändert
 aufgehoben
 geändert
@@ -1790,10 +1823,9 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
+15–33
 25–47
 26–126
 31–79
@@ -1835,11 +1867,13 @@ nGS-Fundstelle
 44–81
 44–81
 44-81
-44–81
-44–81
+
+23
 
 311.1
 Erlassdatum
+28.07.2009
+28.07.2009
 28.07.2009
 27.09.2009
 27.09.2009
@@ -1880,6 +1914,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2014
 01.01.2014
@@ -1890,6 +1926,8 @@ keine Angabe
 01.01.2018
 
 Bestimmung
+Art. 54quater
+Art. 54quinquies
 Art. 54sexies
 Art. 52quater
 Art. 52quinquies
@@ -1924,6 +1962,7 @@ Art. 50
 20.11.2018
 20.11.2018
 20.11.2018
+25.06.2024
 
 01.01.2018
 01.01.2018
@@ -1935,6 +1974,7 @@ Art. 50
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2025
 
 Art. 50, Abs. 1
 Art. 50bis
@@ -1946,8 +1986,22 @@ Art. 16, Abs. 3
 Art. 21a
 Gliederungstitel 2.4.
 Art. 40bis
+Art. 18
+
+25.06.2024
+25.06.2024
+
+01.01.2025
+01.01.2025
+
+Art. 18, Abs. 1
+Art. 21ter
+
+24
 
 Änderungstyp
+eingefügt
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -1981,8 +2035,13 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
+44–81
+44–81
 44–81
 45–44
 45–44
@@ -2016,5 +2075,6 @@ nGS-Fundstelle
 2019-006
 2019-006
 2019-006
-
-23
+2024-028
+2024-028
+2024-028
