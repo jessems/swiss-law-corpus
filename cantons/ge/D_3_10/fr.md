@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 10"
 title: "Loi sur les estimations fiscales de certains immeubles"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/218387/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31678"
 format: "pdf"
 ---
@@ -21,8 +21,8 @@ de certains immeubles
 
 D 3 10
 
-du 22 novembre 2018
-(Entrée en vigueur : 1er janvier 2019)
+du 4 novembre 2022
+(Entrée en vigueur : 1er janvier 2025)
 
 Le GRAND CONSEIL de la République et canton de Genève,
 vu la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (ci-après : la loi sur l’imposition des
@@ -35,36 +35,67 @@ Prorogation des estimations
 
 Art. 1
 Principe
-La durée de validité des estimations de la valeur fiscale des immeubles visés à l’article 50, lettres b à e, de la
-loi sur l’imposition des personnes physiques est prorogée jusqu’au 31 décembre 2028.
+La durée de validité des estimations de la valeur fiscale des immeubles visés à l’article 50, lettres b, d et e, de
+la loi sur l’imposition des personnes physiques est prorogée pour une durée indéterminée.
 Art. 2
+
+Majoration et indexation
 Majoration
-La valeur fiscale actuelle de ces immeubles au 31 décembre 2018 est majorée de 7% et reconduite jusqu’au
-31 décembre 2028, sans nouvelle estimation par la commission d’experts.
+1
+La valeur fiscale actuelle de ces immeubles au 31 décembre de l’année qui précède l’entrée en vigueur de la
+présente loi est majorée de 12% et reconduite pour la 1re période fiscale qui suit l’entrée en vigueur de la
+présente loi.
+Indexation
+2
+A compter de la 2e période fiscale qui suit l’entrée en vigueur de la présente loi, la valeur fiscale visée à l’alinéa
+1 est indexée, chaque année, à l’indice genevois des prix à la consommation. L’indexation annuelle ne peut
+toutefois pas excéder 1%.
 Art. 3
 Valeur fiscale actuelle
-La valeur fiscale actuelle au sens de l'article 2 est celle qui est déterminante au 31 décembre 2018. Elle
-comprend, le cas échéant, la majoration prévue par la loi prorogeant jusqu’à fin décembre 1984 la durée de
-validité des estimations actuelles de certains immeubles, du 21 mars 1974, et celles figurant dans les lois sur
-les estimations fiscales de certains immeubles, du 12 mars 1981 et du 14 janvier 1993.
+La valeur fiscale actuelle au sens de l’article 2, alinéa 1, est celle qui est déterminante au 31 décembre de
+l’année qui précède l’entrée en vigueur de la présente loi. Elle comprend, le cas échéant, la majoration prévue
+par la loi prorogeant jusqu’à fin décembre 1984 la durée de validité des estimations actuelles de certains
+immeubles, du 21 mars 1974, et celles figurant dans les lois sur les estimations fiscales de certains immeubles,
+du 12 mars 1981, du 14 janvier 1993 et du 22 novembre 2018.
 Art. 4
 Exceptions
-La majoration ne s'applique pas aux valeurs fiscales actuelles suivantes :
-a) celles qui ont été estimées par expert à la valeur vénale après le 31 décembre 2008;
+La majoration de l’article 2, alinéa 1, ne s’applique pas aux valeurs fiscales actuelles suivantes :
+a) celles qui ont été estimées par expert à la valeur vénale après le 31 décembre de la 11e année qui précède
+l’entrée en vigueur de la présente loi;
 b) celles qui ont été fixées selon le coût de la construction, pour les constructions faites après le 31 décembre
-2008;
-c) celles qui ont été fixées en application de l'article 52, alinéa 3, de la loi sur l’imposition des personnes
-physiques, à la suite d'une aliénation ou d'une dévolution intervenues après le 31 décembre 2008;
-d) celles dont l'adaptation au sens de la lettre c ci-dessus a été suspendue pour le reste de la période
-décennale en application de l'article 52, alinéa 4, de la loi sur l’imposition des personnes physiques.
+de la 11e année qui précède l’entrée en vigueur de la présente loi;
+c) celles qui ont été fixées en application de l’article 52, alinéa 3, dans son ancienne teneur du 27 septembre
+2009, de la loi sur l’imposition des personnes physiques, à la suite d’une aliénation ou d’une dévolution
+intervenues après le 31 décembre de la 11e année qui précède l’entrée en vigueur de la présente loi;
+d) celles dont l’adaptation au sens de la lettre c ci-dessus a été suspendue en application de l’article 52,
+alinéa 4, dans son ancienne teneur du 27 septembre 2009, de la loi sur l’imposition des personnes
+physiques.
 Art. 5
+
 Réclamation et recours
-1 Lorsque la valeur de l'immeuble n'a pas augmenté de manière correspondante, le contribuable peut demander
-la réduction ou la suppression de la majoration visée à l'article 2 par la voie de la réclamation et des recours
-prévus aux articles 39 à 54 de la loi de procédure fiscale, du 4 octobre 2001.
-2 Cette procédure doit être dirigée contre la première taxation fondée sur la valeur fiscale reconduite, mais au
-plus tard contre la taxation portant sur l'impôt immobilier complémentaire calculé au 31 décembre 2019 (art. 76,
-al. 6, de la loi générale sur les contributions publiques, du 9 novembre 1887).
+Majoration
+Source SILGENEVE PUBLIC, 1
+
+rsGE D 3 10: Loi sur les estimations fiscales de certains immeubles (LEFI)
+1
+
+Lorsque la valeur de l’immeuble n’a pas augmenté de manière correspondante, le contribuable peut demander
+la réduction ou la suppression de la majoration visée à l’article 2, alinéa 1, par la voie de la réclamation et des
+recours prévus aux articles 39 à 54 de la loi de procédure fiscale, du 4 octobre 2001.
+2
+Cette procédure doit être dirigée contre la première taxation fondée sur la valeur fiscale reconduite avec la
+majoration visée à l’article 2, alinéa 1, mais au plus tard contre la taxation portant sur l’impôt immobilier
+complémentaire calculé au 31 décembre de la 1re période fiscale qui suit l’entrée en vigueur de la présente loi
+(art. 76, al. 7, de la loi générale sur les contributions publiques, du 9 novembre 1887).
+Indexation
+3
+Lorsque la valeur de l’immeuble n’a pas augmenté de manière correspondante, le contribuable peut demander
+la réduction ou la suppression de l’indexation visée à l’article 2, alinéa 2, par la voie de la réclamation et des
+recours prévus aux articles 39 à 54 de la loi de procédure fiscale, du 4 octobre 2001.
+4
+Cette procédure doit être dirigée contre la 1re taxation fondée sur la valeur fiscale indexée, mais au plus tard
+contre la taxation portant sur l’impôt immobilier complémentaire calculé au 31 décembre de l’année de
+l’indexation (art. 76, al. 7, de la loi générale sur les contributions publiques, du 9 novembre 1887).
 
 Chapitre II
 
@@ -72,13 +103,12 @@ Dispositions finales et transitoires
 
 Art. 6
 Clause abrogatoire
-La loi sur les estimations fiscales de certains immeubles, du 28 août 2014, est abrogée.
-Source SILGENEVE PUBLIC, 1
-
-rsGE D 3 10: Loi sur les estimations fiscales de certains immeubles (LEFI)
+Sont abrogées :
+a) la loi sur les estimations fiscales de certains immeubles, du 22 novembre 2018;
+b) la loi relative à la préparation de l’estimation des immeubles, du 14 mars 2014.
 Art. 7
 Entrée en vigueur
-La présente loi entre en vigueur avec effet au 1er janvier 2019.
+Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 RSG
 D 3 10
@@ -95,8 +125,8 @@ d'adoption
 Entrée en
 vigueur
 
-22.11.2018
+04.11.2022
 
-01.01.2019
+01.01.2025
 
 Source SILGENEVE PUBLIC, 2
