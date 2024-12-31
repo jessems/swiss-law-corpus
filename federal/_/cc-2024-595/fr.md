@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/595"
 title: "Ordonnance du 16 octobre 2024 sur le traitement des données dans le système d’information automatisé du service civil"
 lang: "fr"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/595/20241201/fr/xml/fedlex-data-admin-ch-eli-cc-2024-595-20241201-fr-xml-1.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/595/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-595-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>sur le traitement des données dans le système d’information automatisé du service civil
 
-du 16 octobre 2024 (État le 1<sup>er</sup> décembre 2024)
+du 16 octobre 2024 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -63,7 +63,8 @@ Les services et organismes suivants peuvent être connectés en ligne à Zivicon
   le logiciel SAP standard «S4/Hana» ainsi que le système de gestion des données de base de l’Administration fédérale des finances:
   - 1. pour la facturation des émoluments selon l’art. 111*b* de l’ordonnance du 11 septembre 1996 sur le service civil (OSCi)[^3] ainsi que des amendes selon l’art. 68 LSC,
   - 2. pour la facturation des contributions conformément à l’art. 46 LSC,
-  - 3. pour l’octroi des aides financières prévues à l’art. 47 LSC.
+  - 3. pour l’octroi des aides financières prévues à l’art. 47 LSC;
+- g.[^4] le système d’information de la Centrale de compensation, par lequel les personnes qui effectuent un service peuvent faire valoir leur droit à l’indemnisation: pour l’exécution du régime des allocations pour perte de gain.
 
 # Section 2 Principes régissant le traitement des données
 
@@ -113,7 +114,7 @@ Le CIVI communique des données personnelles provenant de Ziviconnect aux organe
   - 1. de garantir la sécurité de la personne astreinte lors d’affectations à l’étranger,
   - 2. d’examiner les demandes de reconnaissance d’établissements d’affectation souhaitant proposer des affectations à l’étranger ou dans le domaine de l’agriculture,
   - 3. d’examiner les demandes d’aide financière d’établissements d’affectation;
-- d. aux employeurs des personnes accomplissant leur service civil, en vue de constater l’impossibilité de résilier le contrat de travail pendant les délais de protection prévus à l’art 336*c*, al. 1, let. a, du code des obligations[^4];
+- d. aux employeurs des personnes accomplissant leur service civil, en vue de constater l’impossibilité de résilier le contrat de travail pendant les délais de protection prévus à l’art 336*c*, al. 1, let. a, du code des obligations[^5];
 - e. aux caisses-maladie, en vue de la suspension de l’obligation de s’assurer pour les personnes accomplissant leur service civil;
 - f. à l’opérateur de la boutique en ligne du CIVI, en vue de l’administration et de la remise des effets d’équipement destinés à identifier les personnes accomplissant leur service civil;
 - g. à l’Office fédéral des constructions et de la logistique, en vue de l’exécution de mandats d’impression;
@@ -175,7 +176,7 @@ Les données suivantes sont conservées cinq ans:
 
 ###### Art. 12 Abrogation d’un autre acte
 
-L’ordonnance du 20 août 2014 sur le système d’information du service civil[^5] est abrogée.
+L’ordonnance du 20 août 2014 sur le système d’information du service civil[^6] est abrogée.
 
 ###### Art. 13 Disposition transitoire
 
@@ -250,7 +251,7 @@ Annexe
 - 1.3.5 Convocation aux affectations et cours de formation
 - 1.3.6 Décompte des jours de service
 - 1.3.7 Traitement des demandes de congé, de report de service, d’interruption d’une affectation, de libération de l’astreinte au service, de réincorporation dans l’armée ou de congé à l’étranger.
-- 1.3.8 Conventions relatives à la prolongation du service civil et au report de la libération au sens de l’art. 15 OSCi[^6]
+- 1.3.8 Conventions relatives à la prolongation du service civil et au report de la libération au sens de l’art. 15 OSCi[^7]
 - 1.3.9 Signalement dans le système de recherches informatisées de police (RIPOL) en cas de lieu de séjour inconnu
 - 1.3.10 Coordonnées du formateur
 - 1.3.11 Cours de formation
@@ -272,7 +273,7 @@ Annexe
 - 1.5.3 Recours contre les ordonnances de non-entrée en matière et les ordonnances de classement selon l’art. 78*a*, al. 2, LSC
 - 1.5.4 Données du casier judiciaire, condamnations pénales, pièces du dossier et informations complémentaires concernant une procédure pénale, aux fins d’examen d’une interdiction provisoire ou d’une exclusion du service civil selon l’art. 12, al. 1 et 2, LSC
 - 1.5.5 Données du casier judiciaire aux fins de vérification de la bonne réputation au sens de l’art. 19, al. 4, LSC, dans la mesure où le cahier des charges le prévoit
-- 1.5.6 Procédure pénale en rapport avec des crimes ou des délits poursuivis d’office et devant être dénoncés en vertu de l’art. 22*a*, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération[^7]
+- 1.5.6 Procédure pénale en rapport avec des crimes ou des délits poursuivis d’office et devant être dénoncés en vertu de l’art. 22*a*, al. 1, de la loi du 24 mars 2000 sur le personnel de la Confédération[^8]
 
 ## 2 Données des institutions requérantes et des établissements d’affectation reconnus
 
@@ -315,7 +316,8 @@ Annexe
 [^1]: RS 824.0
 [^2]: RS 235.1
 [^3]: RS 824.01
-[^4]: RS 220
-[^5]: [RO 2014 2781; 2016 1927; 2017 6699; 2021 132 annexe ch. 31, 800 annexe ch. II 34; 2022 568 annexe 2 ch. II 115 ; 2023 735 annexe 2 ch. II 39]
-[^6]: RS 824.01
-[^7]: RS 172.220.1
+[^4]: Introduite par l’annexe ch. 4 de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^5]: RS 220
+[^6]: [RO 2014 2781; 2016 1927; 2017 6699; 2021 132 annexe ch. 31, 800 annexe ch. II 34; 2022 568 annexe 2 ch. II 115; 2023 735 annexe 2 ch. II 39]
+[^7]: RS 824.01
+[^8]: RS 172.220.1
