@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Bundesgesetz vom 21. März 1969 über die Tabakbesteuerung (Tabaksteuergesetz, TStG)"
 short: "TStG"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20241001/de/xml/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20241001-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Tabakbesteuerung
 
 (Tabaksteuergesetz, TStG)<sup>[^1]</sup>
 
-vom 21. März 1969 (Stand am 1. Oktober 2024)
+vom 21. März 1969 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -686,12 +686,13 @@ Anhang II
 
 # Steuertarif für Zigarren und Zigarillos
 
-Die Steuer beträgt 0,56 Rappen je Stück und 1 Prozent des Kleinhandelspreises.
+Die Steuer beträgt 0,76 Rappen je Stück und 1 Prozent des Kleinhandelspreises.
 
 Anmerkungen
 
 - 1. Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe b zustehende Befugnis, die Steuersätze um 300 Prozent zu erhöhen, bezieht sich auf die nach der Stückzahl bemessene Steuer, nicht aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
 - 2. Der Gesamtsteuersatz je 1000 Stück, der sich aus dem nach der Stückzahl und dem nach dem Kleinhandelspreis bemessenen Steueranteil ergibt, ist auf die nächsten 5 Rappen aufzurunden. Bruchteile von Rappen zählen nicht.
+- [tab]
 
 Anhang III
 
@@ -699,12 +700,13 @@ Anhang III
 
 # Steuertarif für Feinschnitttabak und Wasserpfeifentabak
 
-Die Steuer beträgt Fr. 38.00 je kg und 25 Prozent des Kleinhandelspreises, mindestens Fr. 80.00 je kg.
+Die Steuer für Feinschnitttabak und Wasserpfeifentabak beträgt Fr. 46.00 je Kilogramm und 25 Prozent des Kleinhandelspreises, mindestens Fr. 90.00 je Kilogramm.
 
 Anmerkungen
 
 - 1. Die dem Bundesrat nach Artikel 11 Absatz 2 Buchstabe c zustehende Befugnis, die Steuersätze um 80 Prozent zu erhöhen, bezieht sich auf die nach Kilogramm bemessene Steuer sowie auf die Mindeststeuer je Kilogramm, nicht aber auf den nach dem Kleinhandelspreis bemessenen Steueranteil.
 - 2. Der Gesamtsteuersatz je Kilogramm, der sich aus dem nach Kilogramm und dem nach dem Kleinhandelspreis bemessenen Steueranteil ergibt, ist auf die nächsten 5 Rappen aufzurunden. Bruchteile von Rappen zählen nicht.
+- [tab]
 
 Anhang IV
 
@@ -715,9 +717,10 @@ Anhang IV
 Die Steuer beträgt:
 
 - a. für anderen Rauchtabak als Feinschnitttabak und übrige Tabakfabrikate (Rollentabak, Zigarrenabschnitte und andere):
-- 12 Prozent des Kleinhandelspreises;
+- 16 Prozent des Kleinhandelspreises;
 - b. für Kau- und Schnupftabak:
-- 6 Prozent des Kleinhandelspreises.
+- 10 Prozent des Kleinhandelspreises.
+- [tab]
 
 Anhang V
 
