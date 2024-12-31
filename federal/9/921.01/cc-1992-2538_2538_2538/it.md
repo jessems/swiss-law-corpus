@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordinanza del 30 novembre 1992 sulle foreste (Ofo)"
 short: "OFo"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20210701/it/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20210701-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle foreste
 
 (OFo)
 
-del 30 novembre 1992 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
+del 30 novembre 1992 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -869,9 +869,9 @@ Le domande di dissodamento per le opere di competenza cantonale, pendenti il 1°
 
 # Disposizione transitoria della modifica del 17 agosto 2016[^110]
 
-<sup>1</sup> L’ammontare delle indennità per provvedimenti contro i danni alla foresta al di fuori della foresta di protezione realizzati prima del 31 dicembre 2019 può essere stabilito in base all’entità e alla qualità dei provvedimenti invece che secondo il criterio di cui all’articolo 40*a* capoverso 1.
+<sup>1</sup> Invece dei criteri di cui all’articolo 40*a* capoverso 1, l’ammontare delle indennità destinate a provvedimenti contro i danni alla foresta al di fuori della foresta di protezione realizzati prima del 31 dicembre 2028 può essere stabilito in funzione dell’entità e della qualità dei provvedimenti.[^111]
 
-<sup>2</sup> L’ammontare degli aiuti finanziari per le strutture di raccordo adattate o ripristinate prima del 31 dicembre 2024 può essere stabilito in base all’entità e alla qualità dei provvedimenti invece che secondo i criteri di cui all’articolo 43 capoverso 1 lettera j.[^111]
+<sup>2</sup> L’ammontare degli aiuti finanziari per le strutture di raccordo adattate o ripristinate prima del 31 dicembre 2024 può essere stabilito in base all’entità e alla qualità dei provvedimenti invece che secondo i criteri di cui all’articolo 43 capoverso 1 lettera j.[^112]
 
 Allegato
 
@@ -966,7 +966,7 @@ Allegato
 [^89]: Abrogato dal n. I dell’O del 17 ago. 2016, con effetto dal 1° gen. 2017 (RU 2016 3215).
 [^90]: RS 616.1
 [^91]: RS 616.1
-[^92]: [RU 1962 1323, 1967 806, 1972 2532, 1977 2249 n. I 961, 1991 362 n. II 52 857 all. n. 27, 1992 288 all. n. 47 2104. RU 1998 3033 all. lett. f]
+[^92]: [RU 1962 1323; 1967 806; 1972 2532; 1977 2249 n. I 961; 1991 362 n. II 52, 857 all. n. 27; 1992 288 all. n. 47, 2104. RU 1998 3033 all. lett. f]
 [^93]: [RU 1975 392, 1980 1798, 1985 387, 1991 857 all. n. 24, 1992 288 all. n. 43. RU 1997 2995 art. 25]. Vedi ora: la LF del 6 ott. 2006 sulla politica regionale (RS 901.0)
 [^94]: Abrogato dal n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, con effetto dal 1° gen. 2008 (RU 2007 5823).
 [^95]: Nuovo testo giusta il n. I 21 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
@@ -976,13 +976,14 @@ Allegato
 [^99]: Introdotto dal n. II 17 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani), in vigore dal 1° mar. 2000 (RU 2000 703).
 [^100]: Introdotto dall’all. 2 n. 13 dell’O del 21 mag. 2008 sulla geoinformazione, in vigore dal 1° lug. 2008 (RU 2008 2809).
 [^101]: RS 510.620
-[^102]: [RU 1965 862, 1971 1192, 1977 n. I 18.1, 1985 670 n. I 3, 685 n. I 6, 2022]
+[^102]: [RU 1965 862; 1971 1192; 1977 n. I 18.1; 1985 670 n. I 3, 685 n. I 6, 2022]
 [^103]: [RU 1973 964, 1987 608 art. 16 cpv. 1 lett. e]
-[^104]: [RU 1988 2057, 1990 874 n. I, II]
+[^104]: [RU 1988 2057 1990 874 n. I, II]
 [^105]: [RU 1956 1317, 1959 1680, 1977 2325 n. I 19, 1986 1254 art. 70 n. 3, 1987 2538, 1989 1124 art. 2 n. 2, 1992 1749 n. II 4. RU 1993 104 art. 42 lett. a]
 [^106]: [RU 1956 1325, 1959 1682, 1975 402 n. I 15, 1987 2538]
 [^107]: [RU 1970 764, 1978 1819]
 [^108]: Le mod. possono essere consultate alla RU 1992 2538.
 [^109]: RU 2000 703
 [^110]: RU 2016 3215
-[^111]: Nuovo testo giusta il n. I 2 dell’O del 17 aprile 2019 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2020–2024, in vigore dal 1° gen. 2020 (RU 2019 1487).
+[^111]: Nuovo testo giusta il n. I 2 dell’O del 31 mag. 2024 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2025–2028, in vigore dal 1° gen. 2025 (RU 2024 252).
+[^112]: Nuovo testo giusta il n. I 2 dell’O del 17 apr. 2019 che adegua ordinanze in materia ambientale all’ulteriore sviluppo degli accordi programmatici del periodo programmatico 2020–2024, in vigore dal 1° gen. 2020 (RU 2019 1487).

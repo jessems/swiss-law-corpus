@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538"
 title: "Ordonnance du 30 novembre 1992 sur les forêts (OFo)"
 short: "OFo"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20210701-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2538_2538_2538/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1992-2538_2538_2538-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les forêts
 
 (OFo)
 
-du 30 novembre 1992 (Etat le 1<sup>er</sup> juillet 2021)
+du 30 novembre 1992 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -733,7 +733,7 @@ En matière de compte rendu et de contrôle l’art. 49 s’applique par analogi
 
 ###### Art. 55 à 59
 
-Abrogés
+*Abrogés*
 
 # Chapitre 7 Crédits d’investissement
 
@@ -863,9 +863,9 @@ Les demandes de défrichement pendantes le 1<sup>er</sup> janvier 2000 qui porte
 
 # Disposition transitoire de la modification du 17 août 2016[^107]
 
-<sup>1</sup> En lieu et place du critère défini à l’art. 40*a*, al. 1, le montant des indemnités pour mesures de lutte contre les dégâts aux forêts hors forêts protectrices réalisées avant le 31 décembre 2019 peut être déterminé en fonction de l’ampleur et de la qualité des mesures.
+<sup>1</sup> En lieu et place des critères définis à l’art. 40*a*, al. 1, le montant des insdemnités pour des mesures de lutte contre les dégâts aux forêts hors forêts protectrices réalisées avant le 31 décembre 2028 peut être déterminé en fonction de l’ampleur et de la qualité des mesures.[^108]
 
-<sup>2</sup> En lieu et place des critères définis à l’art. 43, al. 1, let. j, le montant des aides financières pour les équipements de desserte adaptés ou remis en état avant le 31 décembre 2024 peut être déterminé en fonction de l’ampleur et de la qualité des mesures.[^108]
+<sup>2</sup> En lieu et place des critères définis à l’art. 43, al. 1, let. j, le montant des aides financières pour les équipements de desserte adaptés ou remis en état avant le 31 décembre 2024 peut être déterminé en fonction de l’ampleur et de la qualité des mesures.[^109]
 
 Annexe
 
@@ -976,4 +976,5 @@ Annexe
 [^105]: Les mod. peuvent être consultées au RO 1992 2538.
 [^106]: RO 2000 703
 [^107]: RO 2016 3215
-[^108]: Nouvelle teneur selon le ch. I 2 de l’O du 17 avr. 2019 sur les adaptations d’ordonnances au développement des conventions-programmes dans le domaine de l’environnement pour la période 2020-2024, en vigueur depuis le 1er janv. 2020 (RO 2019 1487).
+[^108]: Nouvelle teneur selon le ch. I 2 de l’O du 31 mai 2024 concernant l’adaptation d’ordonnances au développement des conventions-programmes dans le domaine de l’environnement pour la période 2025-2028, en vigueur depuis le 1er janv. 2025 (RO 2024 252).
+[^109]: Nouvelle teneur selon le ch. I 2 de l’O du 17 avr. 2019 sur les adaptations d’ordonnances au développement des conventions-programmes dans le domaine de l’environnement pour la période 2020-2024, en vigueur depuis le 1er janv. 2020 (RO 2019 1487).
