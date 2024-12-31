@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/697"
 title: "Ordinanza del 14 ottobre 2015 sulle concessioni, sulla pianificazione e sul finanziamento dell'infrastruttura ferroviaria (OCPF)"
 short: "OCPF"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2015-697-20210101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/697/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2015-697-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,13 @@ Ordinanza<br>sulle concessioni, sulla pianificazione e sul finanziamento <br>del
 
 (OCPF)
 
-del 14 ottobre 2015 (Stato 1° gennaio 2021)
+del 14 ottobre 2015 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 1 capoverso 3, 6, 8, 9*b*, 57 capoverso 3 e 97 della legge federale del 20 dicembre 1957[^1] sulle ferrovie (Lferr),[^2]
+visti gli articoli 1 capoverso 3, 6, 8, 9*b*, 57 capoverso 3 e 97 della legge federale del 20 dicembre 1957[^1] sulle ferrovie (Lferr);
+
+visto l’articolo 35 capoverso 3 della legge del 20 marzo 2009[^2] sul trasporto di viaggiatori (LTV),[^3]
 
 ordina:
 
@@ -35,23 +37,34 @@ La presente ordinanza disciplina:
 - c. la pianificazione del mantenimento della qualità dell’infrastruttura;
 - d. la pianificazione dell’ampliamento dell’infrastruttura;
 - e. il finanziamento dell’esercizio, del mantenimento della qualità e dell’ampliamento dell’infrastruttura;
+- e<sup>bis</sup>.[^4] la presentazione dei conti;
 - f. il finanziamento degli investimenti in impianti a fune;
 - g. la concessione di aiuti finanziari per gravi danni causati da calamità naturali;
-- h.[^3] il finanziamento della ricerca.
+- h.[^5] il finanziamento della ricerca.
 
-###### Art. 2 Separazione tra trasporti e infrastruttura: portata della separazione
+###### Art. 2 Separazione del settore dell’infrastruttura dagli altri settori: portata della separazione[^6]
 
 <sup>1</sup> Nel bilancio del gestore dell’infrastruttura gli impianti dell’infrastruttura e il relativo finanziamento devono essere esposti separatamente dagli altri settori.
 
 <sup>2</sup> L’Ufficio federale dei trasporti (UFT) può obbligare il gestore dell’infrastruttura a separare i fondi di investimento per l’infrastruttura dalle altre liquidità.
 
-###### Art. 3 Separazione tra trasporti e infrastruttura: conto per settori
+<sup>3</sup> Nel conto delle immobilizzazioni e degli ammortamenti e nel conto degli investimenti il settore dell’infrastruttura deve essere completamente separato dagli altri settori dell’impresa o essere nettamente distinto con l’ausilio di totali intermedi.[^7]
+
+<sup>4</sup> I valori d’acquisto e contabili del settore dell’infrastruttura devono essere documentati separatamente nel bilancio o nell’allegato del conto annuale. [^8]
+
+<sup>5</sup> Gli ammortamenti del settore dell’infrastruttura devono essere documentati separatamente nel conto economico o nell’allegato del conto annuale. Le imprese che non tengono un conto dei costi d’esercizio e delle prestazioni devono strutturare il proprio conto economico assicurando la separazione o distinzione di cui al capoverso 3.[^9]
+
+<sup>6</sup> Il conto delle immobilizzazioni e degli ammortamenti deve essere strutturato almeno secondo i generi d’impianto e i tipi d’impianto principali.[^10]
+
+###### Art. 3 Separazione del settore dell’infrastruttura dagli altri settori: conto per settori[^11]
 
 <sup>1</sup> L’UFT può obbligare il gestore dell’infrastruttura a suddividere il settore dell’infrastruttura per tratte e nodi ferroviari.
 
 <sup>2</sup> Le rimunerazioni per prestazioni fornite al di fuori del regime di accesso alla rete con personale e impianti dell’infrastruttura sono considerate ricavi. Devono coprire almeno i costi marginali. Sono parimenti considerate ricavi accessori dell’infrastruttura le rimunerazioni per l’utilizzazione di costruzioni, impianti, in particolare terreni, e installazioni ai sensi degli articoli 34 e 35 Lferr.
 
 <sup>3</sup> Se le esigenze stabilite ai capoversi 1 e 2 non possono essere soddisfatte diversamente, il gestore dell’infrastruttura deve tenere un conto dei costi di esercizio e un conto delle prestazioni. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) disciplina i dettagli della tenuta dei conti.
+
+<sup>3bis</sup> Se l’impresa tiene una rubrica settoriale per l’infrastruttura nel conto dei costi d’esercizio e delle prestazioni, l’articolo 66 capoverso 3 Lferr è considerato rispettato.[^12]
 
 <sup>4</sup> L’UFT può esonerare i gestori dell’infrastruttura esteri dall’obbligo di tenere un conto per settori, se i costi non coperti delle tratte interessate possono essere documentati in altro modo.
 
@@ -68,14 +81,20 @@ Gli investimenti nel mantenimento della qualità servono:
 - a. a rinnovare in modo pianificato l’infrastruttura;
 - b. a rispettare le prescrizioni e gli standard determinanti;
 - c. a garantire la capacità di trasporto, la stabilità dell’orario e l’efficienza della manutenzione esistenti;
-- d. ad assorbire l’evoluzione della domanda senza treni-chilometri supplementari nel traffico viaggiatori e nel trasporto di merci[^4];
+- d.[^13]
+  ad assorbire l’evoluzione della domanda:
+  - 1. nel traffico viaggiatori senza treni-chilometri supplementari,
+  - 2. nel trasporto di merci senza tracce supplementari;
 - e. ad adeguare l’alimentazione elettrica, i sistemi di informazione e le installazioni per la comunicazione alle esigenze del traffico.
 
 <sup>2</sup>
 
 Gli investimenti nell’ampliamento servono:
 
-- a. ad aumentare la capacità ai fini della produzione di treni-chilometri supplementari nel traffico viaggiatori e nel trasporto di merci;
+- a.[^14]
+  ad aumentare la capacità:
+  - 1. per treni-chilometri supplementari nel traffico viaggiatori,
+  - 2. per tracce supplementari nel trasporto di merci;
 - b. a ridurre i tempi di percorrenza.
 
 <sup>3</sup> Se le misure previste per il flusso degli utenti in una delle stazioni indicate nell’allegato richiedono investimenti superiori a dieci milioni di franchi, tali misure sono considerate un ampliamento.
@@ -99,7 +118,7 @@ Il processo di gestione comprende in particolare:
 
 <sup>1</sup> Le convenzioni sulle prestazioni, i rapporti sullo stato della rete come pure i piani di investimento dei gestori dell’infrastruttura e delle società costruttrici sono pubblici.
 
-<sup>2</sup> L’UFT rende accessibili questi documenti in forma adeguata. Per la pubblicazione dei piani di investimento dei gestori dell’infrastruttura si coordina con il Servizio di assegnazione delle tracce.[^5]
+<sup>2</sup> L’UFT rende accessibili questi documenti in forma adeguata. Per la pubblicazione dei piani di investimento dei gestori dell’infrastruttura si coordina con il Servizio di assegnazione delle tracce.[^15]
 
 <sup>3</sup> Può pubblicare gli atti e i documenti di cui agli articoli 27 e 31.
 
@@ -130,7 +149,7 @@ Le domande per il rilascio o l’estensione della concessione devono comprendere
   - 2. profilo longitudinale in scala 1:25 000 con l’indicazione delle stazioni e delle fermate e il chilometraggio,
   - 3. dati sullo scartamento, sul numero di binari, sulla declività, sul raggio minimo, sul genere di trazione e sul sistema di corrente;
 - c. indicazioni sui legami fra il progetto e i piani settoriali e le strategie della Confederazione, i piani direttori cantonali, i piani direttori e i piani d’utilizzazione comunali nonché, se del caso, i piani di sviluppo regionali;
-- d. un rapporto concernente l’impatto dell’impianto sull’ambiente di cui agli articoli 7–11 dell’ordinanza del 19 ottobre 1988[^6] concernente l’esame dell’impatto sull’ambiente (1° grado);
+- d. un rapporto concernente l’impatto dell’impianto sull’ambiente di cui agli articoli 7–11 dell’ordinanza del 19 ottobre 1988[^16] concernente l’esame dell’impatto sull’ambiente (1° grado);
 - e.
   un calcolo della redditività comprendente:
   - 1. un piano di investimento,
@@ -200,7 +219,7 @@ Sono determinanti in particolare:
 
 - a. i costi e i ricavi dell’infrastruttura;
 - b. i costi e i ricavi dei trasporti;
-- c. i criteri di cui all’articolo 31*a* capoverso 3 della legge del 20 marzo 2009[^7] sul trasporto di viaggiatori (LTV);
+- c. i criteri di cui all’articolo 31*a* capoverso 3 della legge del 20 marzo 2009[^17] sul trasporto di viaggiatori (LTV);
 - d. il grado di sfruttamento delle linee negli orari di punta;
 - e. le ripercussioni sulla qualità del collegamento nel traffico viaggiatori e nel trasporto di merci.
 
@@ -222,7 +241,7 @@ Sono determinanti in particolare:
 
 <sup>4</sup> L’UFT coordina i programmi d’offerta, li adegua per quanto necessario e incarica le imprese ferroviarie di sviluppare le misure necessarie per l’infrastruttura e il materiale rotabile. Valuta le singole misure, ne stabilisce l’ordine di priorità e le classifica in livelli di urgenza.
 
-<sup>5</sup> Sulla base di misure scelte dal primo livello di urgenza, elabora un programma d’offerta per il traffico viaggiatori e il trasporto di merci. Le necessarie misure infrastrutturali rappresentano la relativa fase di ampliamento.[^8]
+<sup>5</sup> Sulla base di misure scelte dal primo livello di urgenza, elabora un programma d’offerta per il traffico viaggiatori e il trasporto di merci. Le necessarie misure infrastrutturali rappresentano la relativa fase di ampliamento.[^18]
 
 ###### Art. 17 Modifica di misure
 
@@ -232,18 +251,18 @@ Misure già decise, ma non ancora attuate, possono essere modificate in una fase
 
 Il rapporto sulla successiva fase di ampliamento pianificata comprende in particolare:
 
-- a.[^9] il programma d’offerta di cui all’articolo 16 capoverso 5, comprese una rappresentazione grafica dell’utilizzazione prevista della rete ferroviaria nelle ore con il maggior numero di tracce sull’arco della giornata e della settimana e le informazioni supplementari determinanti per ogni tratta;
+- a.[^19] il programma d’offerta di cui all’articolo 16 capoverso 5, comprese una rappresentazione grafica dell’utilizzazione prevista della rete ferroviaria nelle ore con il maggior numero di tracce sull’arco della giornata e della settimana e le informazioni supplementari determinanti per ogni tratta;
 - b. dati sulle condizioni generali di trasporto, in particolare scenari demografici, previsioni del traffico, criteri d’idoneità e di valutazione;
 - c. dati sull’evoluzione del traffico a lunga distanza, regionale e del trasporto di merci;
 - d. un elenco delle misure di ampliamento dell’infrastruttura con dati su costi e utilità.
 
-# Sezione 4a: Programma di utilizzazione della rete[^10]
+# Sezione 4a: Programma di utilizzazione della rete[^20]
 
-###### Art. 19[^11] Base
+###### Art. 19[^21] Base
 
 Il programma di utilizzazione della rete di cui all’articolo 9*b* Lferr si fonda sulle fasi di ampliamento stabilite.
 
-###### Art. 19a[^12] Contenuto
+###### Art. 19a[^22] Contenuto
 
 <sup>1</sup> Il programma di utilizzazione della rete stabilisce, per una determinata fase di ampliamento, l’utilizzazione delle tracce prevista per un’ora modello.
 
@@ -262,15 +281,15 @@ Distingue l’utilizzazione delle tracce da parte dei seguenti tipi di trasporto
 
 <sup>5</sup> Può altresì contenere per determinate tratte istruzioni specifiche importanti per l’utilizzazione di una traccia.
 
-###### Art. 19b[^13] Carattere vincolante
+###### Art. 19b[^23] Carattere vincolante
 
 Il programma di utilizzazione della rete è vincolante per i gestori dell’infrastruttura e per le autorità.
 
-###### Art. 19c[^14] Adeguamenti di ampiezza limitata
+###### Art. 19c[^24] Adeguamenti di ampiezza limitata
 
 L’UFT può apportare adeguamenti di ampiezza limitata al programma di utilizzazione della rete.
 
-###### Art. 19d[^15] Pubblicazione
+###### Art. 19d[^25] Pubblicazione
 
 L’UFT pubblica il programma di utilizzazione della rete in forma elettronica.
 
@@ -293,7 +312,7 @@ Possono essere altresì oggetto del finanziamento:
 
 <sup>2</sup> Il finanziamento dell’ampliamento è disciplinato da convenzioni di attuazione di cui all’articolo 48*f* Lferr. Queste convenzioni sono valide fino alla conclusione dei relativi progetti.
 
-<sup>3</sup> I fondi sono prelevati dal Fondo per l’infrastruttura ferroviaria secondo la legge del 21 giugno 2013[^16] sul Fondo per l’infrastruttura ferroviaria. I progetti i cui lavori di costruzione sono già iniziati sono prioritari rispetto ai nuovi progetti.
+<sup>3</sup> I fondi sono prelevati dal Fondo per l’infrastruttura ferroviaria secondo la legge del 21 giugno 2013[^26] sul Fondo per l’infrastruttura ferroviaria. I progetti i cui lavori di costruzione sono già iniziati sono prioritari rispetto ai nuovi progetti.
 
 ###### Art. 22 Tratte per il collegamento capillare
 
@@ -301,8 +320,8 @@ Possono essere altresì oggetto del finanziamento:
 
 Sono considerate tratte per il collegamento capillare, e come tali escluse dalle prestazioni federali secondo l’articolo 49 Lferr, le tratte:
 
-- a. sulle quali sono effettuati per la maggior parte servizi di trasporto di cui all’articolo 3 o 7 capoverso 7 dell’ordinanza dell’11 novembre 2009[^17] sulle indennità per il traffico regionale;
-- b. le cui fermate non distano, per la maggior parte, più di 1,5 km una dall’altra e che non servono al collegamento con altre località.
+- a. destinate prevalentemente alle offerte secondo l’articolo 5 capoverso 4 dell’ordinanza del 4 novembre 2009[^27] sul trasporto di viaggiatori o l’articolo 8 capoverso 7 dell’ordinanza del 16 ott. 2024[^28] sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori (OITRV); oppure
+- b. le cui fermate non distano, per la maggior parte, più di 1,5 km una dall’altra e non servono al collegamento di altre località alla rete ferroviaria.[^29]
 
 <sup>2</sup> Le tratte per il collegamento capillare sono determinate al rilascio della concessione o, su domanda di un Cantone, prima della stipula della convenzione sulle prestazioni.
 
@@ -310,11 +329,11 @@ Sono considerate tratte per il collegamento capillare, e come tali escluse dalle
 
 <sup>1</sup> La chiave per il calcolo delle partecipazioni cantonali al versamento di cui all’articolo 57 capoverso 1 Lferr pondera al 50 per cento sia per la Confederazione sia per i Cantoni i viaggiatori-chilometri e i treni-chilometri ordinati congiuntamente nel traffico regionale viaggiatori.
 
-<sup>2</sup> L’UFT calcola ogni anno le partecipazioni per l’anno successivo sulla base dei dati previsionali delle convenzioni sull’offerta di cui all’articolo 31*a* LTV[^18] concluse per l’anno precedente. Nel calcolo tiene conto delle offerte di trasporto su tratte e tronchi per la cui infrastruttura vengono erogati contributi dal Fondo per l’infrastruttura ferroviaria. Comunica ai Cantoni il risultato del calcolo per l’anno seguente alla fine di febbraio.
+<sup>2</sup> L’UFT calcola ogni anno le partecipazioni per l’anno successivo sulla base dei dati previsionali delle convenzioni sull’offerta di cui all’articolo 31*a* LTV[^30] concluse per l’anno precedente. Nel calcolo tiene conto delle offerte di trasporto su tratte e tronchi per la cui infrastruttura vengono erogati contributi dal Fondo per l’infrastruttura ferroviaria. Comunica ai Cantoni il risultato del calcolo per l’anno seguente alla fine di febbraio.
 
 <sup>3</sup> Il versamento viene addebitato trimestralmente sul conto corrente di ogni Cantone presso la Banca nazionale svizzera.
 
-###### Art. 24 Piano di investimento e partecipazione[^19]
+###### Art. 24 Piano di investimento e partecipazione[^31]
 
 <sup>1</sup> Il gestore dell’infrastruttura presenta ogni anno all’UFT il piano di investimento aggiornato e concordato con l’impresa di trasporto ferroviario. Tale piano comprende le informazioni per almeno i cinque anni successivi.
 
@@ -322,25 +341,25 @@ Sono considerate tratte per il collegamento capillare, e come tali escluse dalle
 
 <sup>3</sup> I costi dei progetti devono essere esposti per i generi di impianti prestabiliti. L’UFT può ammettere semplificazioni.
 
-<sup>4</sup> Il gestore dell’infrastruttura fornisce alle imprese che intendono esercitare il diritto di partecipazione di cui all’articolo 37*a* Lferr le necessarie indicazioni sui progetti contenuti nel piano di investimento. Su richiesta spiega loro perché determinati investimenti non sono stati integrati nel piano di investimento.[^20]
+<sup>4</sup> Il gestore dell’infrastruttura fornisce alle imprese che intendono esercitare il diritto di partecipazione di cui all’articolo 37*a* Lferr le necessarie indicazioni sui progetti contenuti nel piano di investimento. Su richiesta spiega loro perché determinati investimenti non sono stati integrati nel piano di investimento. Le risposte alle richieste devono essere trasmesse per scritto a tutte le imprese di trasporto ferroviario interessate e a tutti i raccordati interessati.[^32]
 
-<sup>5</sup> Le imprese possono sottoporre all’UFT per decisione le proprie esigenze di cui il gestore dell’infrastruttura non ha tenuto conto. L’UFT decide definitivamente.[^21]
+<sup>5</sup> Le imprese possono sottoporre all’UFT per decisione le proprie esigenze di cui il gestore dell’infrastruttura non ha tenuto conto. L’UFT decide definitivamente.[^33]
 
-<sup>6</sup> Se la controversia verte sulla violazione del diritto di partecipazione, è escluso l’esame di merito dei progetti d’investimento. La Commissione del trasporto ferroviario (ComFerr) decide definitivamente.[^22]
+<sup>6</sup> Se la controversia verte sulla violazione del diritto di partecipazione, è escluso l’esame di merito dei progetti d’investimento. La Commissione del trasporto ferroviario (ComFerr) decide definitivamente.[^34]
 
 ###### Art. 25 Forme di finanziamento
 
 <sup>1</sup> Alla fine di ogni anno la parte dei fondi di investimento di cui agli articoli 51*b*e 58*a* Lferr corrispondente agli ammortamenti effettivi, inclusi gli ammortamenti diretti, viene imputata alle indennità. Il 31 dicembre i fondi restanti sono convertiti in mutui senza interessi condizionalmente rimborsabili.
 
-<sup>2</sup> Nei casi previsti dall’articolo 51*b* capoverso 2 Lferr e dall’articolo 29 della legge del 5 ottobre 1990[^23] sui sussidi, l’UFT esige il rimborso dei mutui.
+<sup>2</sup> Nei casi previsti dall’articolo 51*b* capoverso 2 Lferr e dall’articolo 29 della legge del 5 ottobre 1990[^35] sui sussidi, l’UFT esige il rimborso dei mutui.
 
 <sup>3</sup> L’UFT decide sulla rinuncia al rimborso dei mutui o alla loro conversione in capitale proprio di cui all’articolo 51*b* capoverso 3 Lferr. In caso di importi superiori a dieci milioni di franchi l’UFT agisce d’intesa con l’Amministrazione federale delle finanze (AFF).
 
 ###### Art. 26 Convenzioni sulla collaborazione tra imprese di trasporto
 
-<sup>1</sup> Nelle convenzioni sulla rimunerazione per l’utilizzazione di costruzioni, impianti e installazioni (art. 34 cpv. 2 e 35 Lferr), in particolare terreni e punti di vendita, le imprese di trasporto prendono in considerazione gli interessi dei committenti delle offerte di trasporto secondo l’articolo 28 LTV[^24].
+<sup>1</sup> Nelle convenzioni sulla rimunerazione per l’utilizzazione di costruzioni, impianti e installazioni (art. 34 cpv. 2 e 35 Lferr), in particolare terreni e punti di vendita, le imprese di trasporto prendono in considerazione gli interessi dei committenti delle offerte di trasporto secondo l’articolo 28 LTV[^36].
 
-<sup>2</sup> In particolare convengono rimunerazioni che, oltre all’imputazione dei costi finanziari, prevedono un interesse calcolato. Questo generalmente non supera cinque franchi per metro quadrato e per anno.
+<sup>2</sup> Convengono rimunerazioni che coprono i costi integrali secondo l’articolo 64 Lferr. Le rimunerazioni non devono comprendere un interesse calcolato.[^37]
 
 # Sezione 6: Finanziamento dell’esercizio e del mantenimento della qualità
 
@@ -356,11 +375,13 @@ All’offerta vanno allegati in particolare i seguenti documenti:
 - b. la pianificazione a medio termine e il piano di investimento;
 - c. i valori di riferimento proposti per gli indicatori ai fini della misurazione delle prestazioni;
 - d. se del caso, le motivazioni delle differenze rispetto alle pianificazioni precedenti e all’ultimo conto annuale;
-- e. il rapporto annuale sullo stato della rete;
-- f. il riepilogo dei costi pianificati;
+- e.[^38] ...
+- f.[^39] il riepilogo dei ricavi e dei costi pianificati;
 - g. una dichiarazione che confermi il rispetto delle direttive finanziarie e funzionali.
 
 <sup>3</sup> I documenti vanno inoltrati in formato elettronico.
+
+<sup>4</sup> L’UFT disciplina il grado di dettaglio dei documenti. Nel singolo caso può esigere una strutturazione più dettagliata o concedere agevolazioni.[^40]
 
 ###### Art. 28 Contenuto della convenzione sulle prestazioni
 
@@ -389,7 +410,7 @@ I Cantoni o terzi possono convenire con un’impresa ferroviaria di anticipare u
 
 <sup>1</sup> L’UFT ha il diritto di consultare i documenti e i dati dei gestori dell’infrastruttura concernenti il settore infrastruttura.
 
-<sup>2</sup> I gestori dell’infrastruttura presentano periodicamente all’UFT un rapporto riguardante il raggiungimento degli obiettivi, lo stato della rete, il volume di traffico e il grado di sfruttamento dell’infrastruttura nonché lo stato degli investimenti e il coinvolgimento delle imprese di trasporto ferroviario. L’UFT disciplina i dettagli del rendiconto.
+<sup>2</sup> I gestori dell’infrastruttura presentano periodicamente all’UFT un rapporto riguardante il raggiungimento degli obiettivi, lo stato della rete, il volume di traffico e il grado di sfruttamento dell’infrastruttura nonché lo stato degli investimenti e il coinvolgimento delle imprese di trasporto ferroviario. L’UFT disciplina i dettagli del rendiconto. Nel singolo caso può esigere una strutturazione più dettagliata o concedere agevolazioni.[^41]
 
 <sup>3</sup> L’UFT può pubblicare i rapporti.
 
@@ -473,19 +494,46 @@ Le convenzioni per il prefinanziamento di misure già decise devono rispettare i
 
 <sup>3</sup> Redige annualmente un rapporto sullo stato dei lavori di ampliamento.
 
-# Sezione 7a:[^25] Convenzione su compiti sistemici
+# Sezione 7a:[^42] Convenzione su compiti sistemici
 
-**Art. 37**a
+###### Art. 37a
 
 La convenzione su compiti sistemici di cui all’articolo 37 Lferr ha durata illimitata. Può essere denunciata con un preavviso di 12 mesi per la fine di un anno civile.
+
+# Sezione 7b:[^43] Presentazione dei conti
+
+###### Art. 37b Modifica della durata di utilizzazione
+
+<sup>1</sup> Al settore dell’infrastruttura possono essere imputati ammortamenti solo fino a un valore contabile pari a zero.
+
+<sup>2</sup> Se la durata di utilizzazione di un impianto è oggetto di una rivalutazione, il valore contabile residuo deve essere ammortizzato in base alla durata di utilizzazione residua ridefinita.
+
+<sup>3</sup> In caso di liquidazioni di impianti (risultati di alienazioni), i ricavi e i costi, comprensivi dei valori contabili residui, devono essere contabilizzati nel settore che ha assunto i costi degli impianti.
+
+<sup>4</sup> I ricavi presumibili di alienazioni nel settore dell’infrastruttura direttamente connesse con rinnovi, ampliamenti o sostituzioni previsti devono essere iscritti separatamente nel piano di investimento.
+
+###### Art. 37c Strutturazione dei ricavi e dei costi
+
+<sup>1</sup> L’UFT prescrive la strutturazione dei ricavi e dei costi per il conto dei costi d’esercizio e delle prestazioni come pure per la presentazione dell’offerta.
+
+<sup>2</sup>
+
+Nel settore dell’infrastruttura le indennità e gli eventuali utili da attività accessorie accreditati all’infrastruttura devono essere documentati almeno secondo i seguenti criteri:
+
+- a. indennità ai sensi dell’articolo 51*b* Lferr;
+- b. utili da attività accessorie accreditati all’infrastruttura
+
+###### Art. 37d Gestori dell’infrastruttura in senso stretto
+
+Per i gestori dell’infrastruttura in senso stretto si applicano le disposizioni sulla presentazione dei conti di cui agli articoli 2, 32 capoversi 1 e 5, 35, 59, 60 capoversi 3, 5 e 6, 61–63, 64 capoversi 2–3 e 66 OITRV[^44].
 
 # Sezione 8: Investimenti in impianti a fune
 
 ###### Art. 38
 
-<sup>1</sup> In caso di investimenti in impianti a fune beneficiari di indennità della Confederazione e dei Cantoni secondo gli articoli 28–31*c* LTV[^26], si possono concludere convenzioni di finanziamento. Esse sono valide fino alla conclusione del progetto.
+<sup>1</sup> In caso di investimenti in impianti a fune beneficiari di indennità della Confederazione e dei Cantoni secondo gli articoli 28–31*c* LTV[^45], si possono concludere convenzioni di finanziamento. Esse sono valide fino alla conclusione del progetto.
 
-<sup>2</sup> Sono considerati investimenti nell’infrastruttura di impianti a fune ai sensi dell’articolo 18*a* lettera b della legge del 23 giugno 2006[^27] sugli impianti a fune il 50 per cento degli investimenti complessivi. I contributi agli investimenti sono concessi a fondo perso.
+<sup>2</sup> Sono considerati investimenti nell’infrastruttura di imprese di trasporto a fune ai sensi dell’articolo 16 capoverso 3 della legge del 23 giugno 2006[^46] sugli impianti a fune il 50 per cento degli investimenti complessivi. I contributi agli investimenti sono concessi a fondo perso.[^47]
 
 # Sezione 9: Danni causati dalle forze della natura
 
@@ -505,21 +553,21 @@ Nel determinare l’importo dell’aiuto finanziario si tiene conto dei contribu
 
 <sup>3</sup> Vigila affinché i contributi federali siano impiegati secondo le disposizioni ed esamina e approva i conteggi. Può concedere anticipi in caso d’urgenza.
 
-# Sezione 10: Ricerca[^28]
+# Sezione 10: Ricerca[^48]
 
 ###### Art. 42
 
-<sup>1</sup> L’UFT decide in merito a domande di finanziamento di ricerche. A tal fine tiene conto dei benefici per il mantenimento del valore e per l’efficienza e la sicurezza dell’esercizio dell’infrastruttura ferroviaria, nonché della delimitazione rispetto ad altri strumenti di promozione.[^29]
+<sup>1</sup> L’UFT decide in merito a domande di finanziamento di ricerche. A tal fine tiene conto dei benefici per il mantenimento del valore e per l’efficienza e la sicurezza dell’esercizio dell’infrastruttura ferroviaria, nonché della delimitazione rispetto ad altri strumenti di promozione.[^49]
 
 <sup>2</sup> I lavori di pianificazione e progettazione di cui agli articoli 48*a*–48*e* Lferr non sono considerati lavori di ricerca.
 
-<sup>3</sup> Sono applicabili i principi generali di promozione di cui all’articolo 9 della legge federale del 14 dicembre 2012[^30] sulla promozione della ricerca e dell’innovazione.
+<sup>3</sup> Sono applicabili i principi generali di promozione di cui all’articolo 9 della legge federale del 14 dicembre 2012[^50] sulla promozione della ricerca e dell’innovazione.
 
 # Sezione 11: Disposizioni finali
 
 ###### Art. 43 Abrogazione di un altro atto normativo
 
-L’ordinanza del 4 novembre 2009[^31] sulle concessioni e sul finanziamento dell’infrastruttura ferroviaria è abrogata.
+L’ordinanza del 4 novembre 2009[^51] sulle concessioni e sul finanziamento dell’infrastruttura ferroviaria è abrogata.
 
 ###### Art. 44 Disposizioni transitorie
 
@@ -610,33 +658,53 @@ St. Gallen
 Stettbach
 
 [^1]: RS 742.101
-[^2]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^3]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^4]: Nuova espr. giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159). Di detta mod. é tenuto conto in tutto il presente testo.
-[^5]: Per. introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^6]: RS 814.011
-[^7]: RS 745.1
-[^8]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^9]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^10]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^11]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^12]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^13]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^14]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^15]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^16]: RS 742.140
-[^17]: RS 745.16
-[^18]: RS 745.1
-[^19]: Nuovo testo giusta il n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^20]: Introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^21]: Introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^22]: Introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^23]: RS 616.1
-[^24]: RS 745.1
-[^25]: Introdotta dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^26]: RS 745.1
-[^27]: RS 743.01
-[^28]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^29]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
-[^30]: RS 420.1
-[^31]: [RU 2009 5981, 2013 1649]
+[^2]: RS 745.1
+[^3]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^4]: Introdotta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^5]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^6]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^7]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^8]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^9]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^10]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^11]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^12]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^13]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^14]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^15]: Per. introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^16]: RS 814.011
+[^17]: RS 745.1
+[^18]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^19]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^20]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^21]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^22]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^23]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^24]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^25]: Introdotto dal n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^26]: RS 742.140
+[^27]: RS 745.11
+[^28]: RS 745.16
+[^29]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^30]: RS 745.1
+[^31]: Nuovo testo giusta il n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^32]: Introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria (RU 2020 1915). Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^33]: Introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^34]: Introdotto dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^35]: RS 616.1
+[^36]: RS 745.1
+[^37]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^38]: Abrogata l’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, con effetto dal 1° gen. 2025 (RU 2024 609).
+[^39]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^40]: Introdotto dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^41]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^42]: Introdotta dal n. I 3 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^43]: Introdotta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^44]: RS 745.16
+[^45]: RS 745.1
+[^46]: RS 743.01
+[^47]: Nuovo testo giusta dall’all. 4 n. II 2 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^48]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^49]: Nuovo testo giusta il n. I dell’O del 16 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4159).
+[^50]: RS 420.1
+[^51]: [RU 2009 5981, 2013 1649]
