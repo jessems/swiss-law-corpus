@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "171.311"
 title: "Kantonale Verordnung über die Anrechnung ausländischer Quellensteuern"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230373/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17426"
 format: "pdf-layout"
 ---
@@ -31,13 +31,13 @@ Zuständig für die Durchführung der Anrechnung ausländischer Quellensteuern i
 
 Der Antrag auf Anrechnung ausländischer Quellensteuern ist auf einem besonderen Formular zusammen mit den entsprechenden Belegen und der Steuererklärung der kantonalen Steuerverwaltung einzureichen.
 
-###### § 4 Rückerstattungsart
+###### § 4[^9] Rückerstattungsart
 
-<sup>1</sup> Die Rückerstattung erfolgt in der Regel mittels Bank- oder Postüberweisung.
+<sup>1</sup> Die Rückerstattung erfolgt in der Regel durch Verrechnung mit den kantonalen Steuern oder mit der direkten Bundessteuer.
 
-<sup>2</sup> Die kantonale Steuerverwaltung kann die Verrechnung mit den kantonalen Steuern oder mit der direkten Bundessteuer anordnen.
+<sup>2</sup> Die kantonale Steuerverwaltung kann stattdessen die Rückerstattung mittels Bank- oder Postüberweisung vornehmen.
 
-###### § 5[^9] Abrechnung zwischen den Gemeinwesen
+###### § 5[^10] Abrechnung zwischen den Gemeinwesen
 
 <sup>1</sup> Soweit nach Belastung des Bundes gemäss Art. 20 VStA ein anzurechnender Betrag verbleibt, wird er bei den natürlichen Personen auf den Kanton, den Bezirk und die Wohnsitzgemeinde im Verhältnis der erhobenen Steuerfüsse verteilt.
 
@@ -45,23 +45,23 @@ Der Antrag auf Anrechnung ausländischer Quellensteuern ist auf einem besonderen
 
 ###### § 6 Verweis auf die kantonale Verrechnungssteuerverordnung
 
-Im Übrigen finden die Bestimmungen der kantonalen Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 13. Februar 2001 (KVStV)[^10] sinngemäss Anwendung.
+Im Übrigen finden die Bestimmungen der kantonalen Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer vom 13. Februar 2001 (KVStV)[^11] sinngemäss Anwendung.
 
-###### § 7[^11] Aufhebung des bisherigen Rechts
+###### § 7[^12] Aufhebung des bisherigen Rechts
 
-<sup>1</sup> Die kantonale Verordnung über die pauschale Steueranrechnung vom 7. November 1968[^12] wird aufgehoben.
+<sup>1</sup> Die kantonale Verordnung über die pauschale Steueranrechnung vom 7. November 1968[^13] wird aufgehoben.
 
-###### § 7a[^13] Übergangsbestimmung zur Teilrevision 2022
+###### § 7a[^14] Übergangsbestimmung zur Teilrevision 2022
 
 Die Bestimmung von § 5 Abs. 2 findet Anwendung auf Erträge mit Fälligkeit ab dem Jahr 2020.
 
-###### § 8[^14] Inkrafttreten
+###### § 8[^15] Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.[^15]
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. Januar 2001 in Kraft.[^16]
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-103 mit Änderungen vom 16. November 2004 (GS 20-603), vom 30. November 2021 (GS 26-59) und vom 20. Dezember 2022 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 26-100b).
+[^1]: GS 20-103 mit Änderungen vom 16. November 2004 (GS 20-603), vom 30. November 2021 (GS 26-59), vom 20. Dezember 2022 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 26-100b) und vom 10. Dezember 2024 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 27-53b).
 [^2]: Erlasstitel in der Fassung vom 30. November 2021.
 [^3]: SR 672.201.
 [^4]: SRSZ 172.200.
@@ -69,10 +69,11 @@ Die Bestimmung von § 5 Abs. 2 findet Anwendung auf Erträge mit Fälligkeit ab 
 [^6]: Fassung vom 30. November 2021.
 [^7]: Fassung vom 30. November 2021.
 [^8]: Fassung vom 30. November 2021; Abs. 2 aufgehoben am 16. November 2004.
-[^9]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 20. Dezember 2022.
-[^10]: SRSZ 171.211.
-[^11]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 20. Dezember 2022.
-[^12]: GS 15-546.
-[^13]: Neu eingefügt am 20. Dezember 2022.
-[^14]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 20. Dezember 2022.
-[^15]: 1. Januar 2001 (Abl 2001 1068); Änderungen vom 16. November 2004 am 1. Januar 2005 (Abl 2004 1970), vom 30. November 2021 am 1. Januar 2022 (Abl 2021 3253) und vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168) in Kraft getreten.
+[^9]: Abs. 1 und 2 in der Fassung vom 10. Dezember 2024.
+[^10]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 20. Dezember 2022.
+[^11]: SRSZ 171.211.
+[^12]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 20. Dezember 2022.
+[^13]: GS 15-546.
+[^14]: Neu eingefügt am 20. Dezember 2022.
+[^15]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 neu eingefügt am 20. Dezember 2022.
+[^16]: 1. Januar 2001 (Abl 2001 1068); Änderungen vom 16. November 2004 am 1. Januar 2005 (Abl 2004 1970), vom 30. November 2021 am 1. Januar 2022 (Abl 2021 3253), vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168) und vom 10. Dezember 2024 am 1. Januar 2025 (Abl 2024 3120) in Kraft getreten.
