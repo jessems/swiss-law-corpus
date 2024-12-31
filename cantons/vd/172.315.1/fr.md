@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.315.1"
 title: "RÈGLEMENT relatif à la classification des fonctions"
 lang: "fr"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/248062/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24199"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.07.2024 jusqu'au 31.12.2024 (Actuelle)
-Document généré le : 10.12.2024
+Entrée en vigueur dès le 01.01.2025 (Actuelle)
+Document généré le : 01.01.2025
 
 RÈGLEMENT
 relatif à la classification des fonctions
@@ -45,29 +45,29 @@ Entrée en vigueur
 
 règlement qui entre en vigueur le 1er décembre 2008.
 
-Annexes 1, 2, 3, 4, 5, 6, 7, 8, 9
+Annexes 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
 1. Fonctions hors périmètre
 2. Grille des fonctions
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-
 Modifié par le règlement du 19.05.2010 entré en vigueur le 01.01.2011
 Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+3
 Modifié par le règlement du 04.07.2018 entré en vigueur le 01.07.2018
+4
 Modifié par le règlement du 15.09.2021 entré en vigueur le 01.07.2021
+5
 Modifié par le règlement du 15.06.2022 entré en vigueur le 01.07.2022
+6
 Modifié par le règlement du 02.11.2022 entré en vigueur le 01.02.2023
+7
 Modifié par le règlement du 28.02.2024 entré en vigueur le 01.03.2024
+8
 Modifié par le règlement du 17.04.2024 entré en vigueur le 01.06.2024
+9
 Modifié par le règlement du 19.06.2024 entré en vigueur le 01.07.2024
+10 Modifié par le règlement du 04.12.2024 entré en vigueur le 01.01.2025
+1
+2
 
 1
 
@@ -120,22 +120,23 @@ Grille des fonctions
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -170,12 +171,6 @@ DGRH
 17
 
 18
-
-aî
-
-ne
-
-1
 
 1 PRESTATIONS A LA POPULATION
 1 SECURITE
@@ -237,7 +232,7 @@ Encadrement de détenus
 
 2 Conduite
 
-Version 07.2024
+Version 01.2025
 
 Secteur
 
@@ -251,22 +246,23 @@ Domaine
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -302,13 +298,11 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
-3 Inspection et protection
+1 PRESTATIONS
+A LA
+3 Inspection
+et POPULATION
+protection
 1 Traitement
 
 Contrôle - Inspection
@@ -365,7 +359,7 @@ Procureur
 
 Préfet
 
-Version 07.2024
+Version 01.2025
 
 139
 
@@ -373,22 +367,23 @@ Version 07.2024
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -424,13 +419,10 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
-3 ENSEIGNEMENT - RECHERCHE - BIBLIOTHEQUE ET DOCUMENTATION
+1 PRESTATIONS
+A LA POPULATION
+3 ENSEIGNEMENT
+- RECHERCHE - BIBLIOTHEQUE ET DOCUMENTATION
 1 Enseignement
 1 Enseignement obligatoire et postobligatoire
 
@@ -511,7 +503,7 @@ Constitution de fond documentaire
 
 2 Conduite
 
-Version 07.2024
+Version 01.2025
 
 Equipe
 
@@ -529,22 +521,23 @@ Domaine
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -580,13 +573,10 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
-4 INTERVENTIONS ET SOUTIENS EDUCATIFS, PSYCHOLOGIQUE ET SOCIAL - INSERTION PROFESSIONNELLE
+1 PRESTATIONS
+A LA POPULATION
+4 INTERVENTIONS
+ET SOUTIENS EDUCATIFS, PSYCHOLOGIQUE ET SOCIAL - INSERTION PROFESSIONNELLE
 1 Accueil de l'enfance
 1 Intervention
 
@@ -649,7 +639,7 @@ Conseil
 
 Secteur
 
-Version 07.2024
+Version 01.2025
 
 212
 
@@ -657,22 +647,23 @@ Version 07.2024
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -708,12 +699,8 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
+1 PRESTATIONS
+A LA POPULATION
 5 SANTE - LABORATOIRES
 1 Soins, réhabilitation et diagnostic
 1 Support
@@ -800,7 +787,7 @@ Profil expert
 
 4 Conduite
 
-Version 07.2024
+Version 01.2025
 
 Equipe
 
@@ -817,22 +804,28 @@ Secteur
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
+
+1 PRESTATIONS A LA POPULATION
+Domaine
+
+Version 01.2025
 
 2
 
@@ -867,16 +860,6 @@ DGRH
 17
 
 18
-
-aî
-
-ne
-
-1
-
-Domaine
-
-Version 07.2024
 
 241
 
@@ -884,22 +867,23 @@ Version 07.2024
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -935,13 +919,12 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
-6 TERRITOIRE - ENVIRONNEMENT - PATRIMOINE
+1 PRESTATIONS
+A LA
+POPULATION
+6 TERRITOIRE
+- ENVIRONNEMENT
+- PATRIMOINE
 1 Entretien, construction et exploitation
 1 Support
 
@@ -1012,7 +995,7 @@ Profil expert
 
 3 Conduite
 
-Version 07.2024
+Version 01.2025
 
 Domaine
 
@@ -1026,22 +1009,23 @@ Musées et archives
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -1077,13 +1061,11 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
-7 FISCALITE - POURSUITES ET FAILLITES - ETAT CIVIL
+1 PRESTATIONS
+LA POPULATION
+7 FISCALITE A
+- POURSUITES
+ET FAILLITES - ETAT CIVIL
 1 Fiscalité
 1 Taxation - Finances - Inspection
 
@@ -1160,6 +1142,7 @@ Traitement
 291
 
 3 Etat civil
+
 1
 
 1
@@ -1178,7 +1161,7 @@ Traitement
 
 2
 
-Version 07.2024
+Version 01.2025
 
 Secteur
 
@@ -1190,22 +1173,23 @@ Secteur
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -1241,13 +1225,11 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
-2 SUPPORT INTERNE
+1 SUPPORT
+PRESTATIONS
+A LA POPULATION
+2
+INTERNE
 1 LOGISTIQUE
 1 Logistique
 1 Support
@@ -1286,7 +1268,7 @@ Conciergerie
 
 6 Conduite
 
-Version 07.2024
+Version 01.2025
 
 Equipe
 
@@ -1304,22 +1286,23 @@ Secteur
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -1355,13 +1338,10 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
-2 TECHNOLOGIES DE L'INFORMATION
+1 PRESTATIONS
+A LA POPULATION
+2 TECHNOLOGIES
+DE L'INFORMATION
 1 Informatique
 1 Production, exploitation et support
 
@@ -1418,7 +1398,7 @@ Domaine
 2 Communication
 1 Médias
 
-Version 07.2024
+Version 01.2025
 
 Travaux techniques
 
@@ -1436,22 +1416,23 @@ Conception
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -1487,13 +1468,10 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
-3 ADMINISTRATION GENERALE - GESTION, CONSEIL ET CONTROLE
+1 PRESTATIONS
+A LA POPULATION
+3 ADMINISTRATION
+GENERALE - GESTION, CONSEIL ET CONTROLE
 1 Administration générale
 1 Support
 
@@ -1567,7 +1545,7 @@ Domaine
 
 Assistance
 
-Version 07.2024
+Version 01.2025
 
 401
 
@@ -1575,22 +1553,23 @@ Version 07.2024
 
 Grille des fonctions
 
-C
-at
-é
-D go
-om ri
-e
-B a in
-ra e
-nc
-G h
+Ca
+té
+Do go
+m rie
+Br ain
+an e
+G ch
 ro e
 u
-C pe
-h
+Ch pe
 
 DGRH
+
+aî
+ne
+
+1
 
 2
 
@@ -1626,18 +1605,16 @@ DGRH
 
 18
 
-aî
-
-ne
-
-1
-
-3 CADRES DIRIGEANTS
+1 CADRES
+PRESTATIONS
+A LA POPULATION
+3
+DIRIGEANTS
 1 DIRECTION GENERALE
 1 Direction générale
 1 Management
 
-Version 07.2024
+Version 01.2025
 
 Profil cadre de direction
 
