@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/889"
 title: "Ordonnance du 11 novembre 2020 sur la protection de la population (OProP)"
 short: "OProP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/889/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-889-20210101-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/889/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-889-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection de la population
 
 (OProP)
 
-du 11 novembre 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 11 novembre 2020 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -747,6 +747,12 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>4</sup> Les cantons et les communes sont responsables de la résiliation des contrats de maintenance de leurs sirènes.
 
+###### Art. 63a[^10] Disposition transitoire relative à la modification du 13 décembre 2024
+
+<sup>1</sup> L’OFPP indemnise les cantons conformément à l’art. 99, al. 1<sup>bis</sup>, LPPCi, pour les dépenses en matière d’exploitation et d’entretien des sirènes fixes. Il peut édicter des prescriptions techniques.
+
+<sup>2</sup> Le transfert de la propriété des sirènes à l’OFPP intervient au plus tard le 31 décembre 2028. Les modalités du transfert doivent être fixées en accord avec l’OFPP au moins 18 mois auparavant.
+
 ###### Art. 64 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
@@ -791,7 +797,7 @@ Annexe 2
 # Plan de mesures à prendre en fonction des doses
 
 - 1. La CENAL se fonde sur le plan de mesures à prendre en fonction des doses (PMD) pour ordonner des mesures d’urgence en cas de danger imminent pour la population dû à un événement provoquant une augmentation de la radioactivité. Ces mesures visent à réduire le plus possible le risque pour la santé de la population.
-- 2. Des mesures d’urgence doivent être prises lorsqu’il est probable, en cas d’événement provoquant une augmentation de la radioactivité, que les valeurs de référence applicables au public pour les situations d’exposition d’urgence (art. 133 de l’ordonnance du 26 avril 2017 sur la radioprotection [ORaP][^10]) soient dépassées. Si les valeurs de référence ne sont pas dépassées, l’exposition du public aux rayonnements doit être réduite autant qu’il est raisonnablement possible (art. 4 ORaP).
+- 2. Des mesures d’urgence doivent être prises lorsqu’il est probable, en cas d’événement provoquant une augmentation de la radioactivité, que les valeurs de référence applicables au public pour les situations d’exposition d’urgence (art. 133 de l’ordonnance du 26 avril 2017 sur la radioprotection [ORaP][^11]) soient dépassées. Si les valeurs de référence ne sont pas dépassées, l’exposition du public aux rayonnements doit être réduite autant qu’il est raisonnablement possible (art. 4 ORaP).
 - 3. Les mesures d’urgence prévues dans les tableaux 1 ou 2 sont prises aussitôt après le début de l’événement. Dans un premier temps, elles sont strictes; elles peuvent être assouplies par la suite si la situation le permet. L’efficacité des mesures d’urgence est vérifiée; les mesures sont corrélées dans le cadre du PMD avec les bilans de dose, prévisions et valeurs les plus récents relatifs aux événements, puis adaptées aux nouvelles données en cas de nécessité.
 - 4. Si la dose prévisible des personnes les plus exposées parmi la population en l’absence de mesures de protection (dose individuelle effective ou dose à la thyroïde) dépasse les seuils fixés dans le tableau 1, les mesures d’urgence correspondantes sont ordonnées.
 - 5. La population est informée si la dose de 1 mSv est dépassée. Cette information s’accompagne de recommandations de comportement visant en particulier à protéger les groupes vulnérables de la population.
@@ -827,7 +833,7 @@ Tableau 2: mesures d’urgence sans doses seuils
 | Événement affectant une installation nucléaire | Accident soudain | Zone 1: séjour protégé |
 |  | Fusion présumée du combustible nucléaire** | Zone 1: évacuation à titre préventif ou séjour protégé et prise de comprimés d’iode Zone 2: séjour protégé et prise de comprimés d’iode |
 | Explosion d’une arme nucléaire | Explosion dans une région étrangère limitrophe ou en Suisse | Séjour protégé dans les zones situées dans la direction du vent (ensemble du territoire suisse) |
-| * Outre les critères énumérés, il y a lieu de tenir compte de toutes les autres informations disponibles, en particulier les données météorologiques et les premières valeurs mesurées. Dès que de meilleurs facteurs de décision sont disponibles, les mesures d’urgence sont réexaminées et au besoin adaptées.** Les compétences d’appréciation sont régies par l’ordonnance du 14 novembre 2018 sur la protection d’urgence[^11]. |  |  |
+| * Outre les critères énumérés, il y a lieu de tenir compte de toutes les autres informations disponibles, en particulier les données météorologiques et les premières valeurs mesurées. Dès que de meilleurs facteurs de décision sont disponibles, les mesures d’urgence sont réexaminées et au besoin adaptées.** Les compétences d’appréciation sont régies par l’ordonnance du 14 novembre 2018 sur la protection d’urgence[^12]. |  |  |
 
 Annexe 3
 
@@ -839,17 +845,17 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 18 août 2010 sur l’alarme et le réseau radio de sécurité[^12];
-- 2. l’ordonnance du DDPS du 27 janvier 2017 sur l’exécution des tests des systèmes de transmission de l’alarme à la population[^13];
-- 3. l’ordonnance du 17 octobre 2007 sur la Centrale nationale d’alarme[^14];
-- 4. l’ordonnance du 9 novembre 2011 sur la coordination de la télématique des autorités et organisations chargées du sauvetage et de la sécurité[^15];
-- 5. l’ordonnance du 14 décembre 1995 concernant l’engagement de moyens militaires dans le cadre de la protection AC coordonnée et au profit de la Centrale nationale d’alarme[^16].
+- 1. l’ordonnance du 18 août 2010 sur l’alarme et le réseau radio de sécurité[^13];
+- 2. l’ordonnance du DDPS du 27 janvier 2017 sur l’exécution des tests des systèmes de transmission de l’alarme à la population[^14];
+- 3. l’ordonnance du 17 octobre 2007 sur la Centrale nationale d’alarme[^15];
+- 4. l’ordonnance du 9 novembre 2011 sur la coordination de la télématique des autorités et organisations chargées du sauvetage et de la sécurité[^16];
+- 5. l’ordonnance du 14 décembre 1995 concernant l’engagement de moyens militaires dans le cadre de la protection AC coordonnée et au profit de la Centrale nationale d’alarme[^17].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^17]
+...[^18]
 
 [^1]: RS 520.1
 [^2]: RS 814.50
@@ -860,11 +866,12 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^7]: RS 732.33
 [^8]: RS 721.101
 [^9]: RS 784.10
-[^10]: RS 814.501
-[^11]: RS 732.33
-[^12]: [RO 2010 5179 5191 art. 20 ch. 2, 2013 4475, 2017 605, 2018 4953 annexe 5 ch. II 1]
-[^13]: [RO 2017 609]
-[^14]: [RO 2007 4953, 2010 5395 annexe 2 ch. II 2, 2018 1093 annexe 2 ch. II 2 4953 annexe 5 ch. II 2]
-[^15]: [RO 2011 5247]
-[^16]: [RO 1996 440]
-[^17]: Les mod. peuvent être consultées au RO 2020 5087.
+[^10]: Introduit par le ch. I de l’O du 13 déc. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 775).
+[^11]: RS 814.501
+[^12]: RS 732.33
+[^13]: [RO 2010 5179 5191 art. 20 ch. 2, 2013 4475, 2017 605, 2018 4953 annexe 5 ch. II 1]
+[^14]: [RO 2017 609]
+[^15]: [RO 2007 4953, 2010 5395 annexe 2 ch. II 2, 2018 1093 annexe 2 ch. II 2 4953 annexe 5 ch. II 2]
+[^16]: [RO 2011 5247]
+[^17]: [RO 1996 440]
+[^18]: Les mod. peuvent être consultées au RO 2020 5087.
