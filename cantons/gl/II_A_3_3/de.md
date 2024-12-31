@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2024-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2446/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2498/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2024)
+Vom 21.03.2006 (Stand 01.01.2025)
 
 Der Regierungsrat,
 
@@ -427,6 +427,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - d. Strassenbau und -unterhalt,
 - e. Signalisation National- und Kantonsstrassen,
 - f. Fuss- und Wanderwege,
+- f1. \* Velowege
 - g. Wasserbau und Hochwasserschutz,
 - h. Wasserwirtschaft,
 - i. öffentlicher Verkehr,
@@ -598,7 +599,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Abteilung Mobilität
   -  Öffentlicher Verkehr
   -  Wanderwege
-  -  Radroute
+  -  Velowege
   -  Abteilung Tiefbau
   -  Tiefbauten
   -  Wasserbau
@@ -890,6 +891,8 @@ SBE IX/6 318
 | 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, b. | geändert | SBE 2023 34 |
 | 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, c. | geändert | SBE 2023 34 |
 | 31.10.2023 | 01.01.2024 | Art. 26 Abs. 4, d. | geändert | SBE 2023 34 |
+| 27.08.2024 | 01.01.2025 | Art. A1-4 Abs. 1, f1. | eingefügt | SBE 2024 24 |
+| 27.08.2024 | 01.01.2025 | Art. A2-4 Abs. 1, b., 1.3. | geändert | SBE 2024 24 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -934,6 +937,7 @@ SBE IX/6 318
 | Art. A1-3 Abs. 1, e. | 29.03.2022 | 01.08.2022 | geändert | SBE 2022 15 |
 | Art. A1-3 Abs. 1, q. | 02.07.2015 | 01.08.2015 | eingefügt | SBE 2015 25 |
 | Art. A1-3 Abs. 1, r. | 29.03.2022 | 01.08.2022 | eingefügt | SBE 2022 15 |
+| Art. A1-4 Abs. 1, f1. | 27.08.2024 | 01.01.2025 | eingefügt | SBE 2024 24 |
 | Art. A1-5 Abs. 1, e. | 16.12.2014 | 01.01.2015 | geändert | SBE 2014 69 |
 | Art. A1-5 Abs. 1, f. | 17.09.2013 | 01.01.2014 | aufgehoben | SBE 2013 35 |
 | Art. A1-5 Abs. 1, l. | 23.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 16 |
@@ -995,6 +999,7 @@ SBE IX/6 318
 | Art. A2-4 Abs. 1, b., 1.1. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
 | Art. A2-4 Abs. 1, b., 1.2. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
 | Art. A2-4 Abs. 1, b., 1.3. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
+| Art. A2-4 Abs. 1, b., 1.3. | 27.08.2024 | 01.01.2025 | geändert | SBE 2024 24 |
 | Art. A2-4 Abs. 1, b., 2. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
 | Art. A2-4 Abs. 1, b., 2.1. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
 | Art. A2-4 Abs. 1, b., 2.2. | 07.12.2021 | 01.01.2022 | eingefügt | SBE 2021 33 |
