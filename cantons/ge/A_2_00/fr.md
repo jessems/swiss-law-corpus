@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2024-07-06"
-source: "https://www.lexfind.ch/tolv/246797/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 juillet 2024
+Dernières modifications au 1er janvier 2025
 
 Constitution de la République et
 canton de Genève
@@ -78,7 +78,7 @@ Armoiries et devise
 couronnée sur fond jaune et de la clé d’or sur fond rouge. Le cimier représente un soleil
 apparaissant sur le bord supérieur et portant le trigramme IHS en lettres grecques.
 2 La devise est « Post tenebras lux ».
-Art. 7A(19) Hymne
+Art. 7A(20) Hymne
 L’hymne officiel de la République et canton de Genève est le « Cé qu’è lainô » en arpitan genevois.
 
 Art. 8
@@ -157,7 +157,7 @@ Protection de la sphère privée
 1 Toute personne a droit au respect de sa vie privée et familiale, de son domicile, de sa correspondance et de
 ses communications.
 2 Toute personne a le droit d’être protégée contre l’emploi abusif des données qui la concernent.
-Art. 21A(15) Droit à l’intégrité numérique
+Art. 21A(16) Droit à l’intégrité numérique
 1 Toute personne a le droit à la sauvegarde de son intégrité numérique.
 2 L’intégrité numérique inclut notamment le droit d’être protégé contre le traitement abusif des données liées à
 sa vie numérique, le droit à la sécurité dans l’espace numérique, le droit à une vie hors ligne ainsi que le droit
@@ -262,7 +262,7 @@ Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 
-Art. 38A(14) Droit à l’alimentation
+Art. 38A(15) Droit à l’alimentation
 Le droit à l’alimentation est garanti. Toute personne a droit à une alimentation adéquate, ainsi que d’être à l’abri
 de la faim.
 Art. 39
@@ -404,7 +404,7 @@ Initiative populaire cantonale
 Art. 56
 Initiative constitutionnelle
 1 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale
-ou partielle de la constitution.(18)
+ou partielle de la constitution.(19)
 2 La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en termes généraux et
 susceptible de formulation par une révision de la constitution (initiative non formulée). Une initiative
 partiellement formulée est considérée comme non formulée.
@@ -413,7 +413,7 @@ de son lancement.
 Art. 57
 Initiative législative
 1 1,5% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans
-toutes les matières de la compétence de ses membres.(18)
+toutes les matières de la compétence de ses membres.(19)
 2 L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme
 non formulée.
 Art. 58
@@ -482,7 +482,7 @@ une double acceptation à l’alternative proposée.
 Art. 67
 Référendum facultatif
 1 Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral
-si le référendum est demandé par 1,5% des titulaires des droits politiques. (18)
+si le référendum est demandé par 1,5% des titulaires des droits politiques. (19)
 2 Sont également soumises au corps électoral si le référendum est demandé par 500 titulaires des droits
 politiques :
 a) les lois qui ont pour objet un nouvel impôt ou qui portent sur la modification du taux ou de l’assiette d’un
@@ -497,7 +497,7 @@ Délai
 1 Les signatures à l’appui d’une demande de référendum doivent être déposées dans un délai de 40 jours dès
 la publication de l’acte.
 2 Ce délai est suspendu jusqu'au 15 e jour qui suit Pâques inclus, du 15 juillet au 15 août inclus et du 23
-décembre au 3 janvier inclus.(17)
+décembre au 3 janvier inclus.(18)
 Art. 69
 Budget
 Le référendum est exclu contre la loi annuelle sur les dépenses et les recettes prise dans son ensemble, sauf
@@ -527,7 +527,7 @@ Source SILGENEVE PUBLIC, 8
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 c) 3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les
-communes de plus de 30 000 titulaires des droits politiques.(18)
+communes de plus de 30 000 titulaires des droits politiques.(19)
 2 La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer.
 3 Les articles 58 et 59 sont applicables.
 Art. 72
@@ -578,7 +578,7 @@ politiques;
 b) 5% des titulaires des droits politiques, mais au moins 300 d’entre eux, dans les communes de 5 000 à
 30 000 titulaires des droits politiques;
 c) 3% des titulaires des droits politiques, mais au moins 1 800 et au plus 2 400 d’entre eux, dans les
-communes de plus de 30 000 titulaires des droits politiques.(18)
+communes de plus de 30 000 titulaires des droits politiques.(19)
 2 L’article 68 est applicable.
 Art. 78
 Budget
@@ -1237,17 +1237,18 @@ leurs investissements et dans l’utilisation de leurs droits sociaux.
 Art. 168 Services industriels
 1 L’approvisionnement et la distribution d’eau et d’électricité, ainsi que l’évacuation et le traitement des eaux
 usées, constituent un monopole cantonal dans la mesure permise par le droit fédéral.
-
+2 L’énergie thermique distribuée et fournie par les réseaux thermiques structurants, ainsi que le déploiement de
+ces derniers, constituent également un monopole cantonal dans la mesure permise par le droit fédéral.(14)
 Source SILGENEVE PUBLIC, 19
 
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
-2 Ce monopole peut être délégué à une institution de droit public. Celle-ci offre également d’autres prestations
+3 Ces monopoles peuvent être délégués à une institution de droit public. Celle-ci offre également d’autres
 
-en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique, ainsi que le
-traitement des déchets.
-3 Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des
-entreprises.
-4 Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’Etat.
+prestations en matière de services industriels, notamment la fourniture du gaz et de l’énergie thermique dans
+les réseaux non structurants, ainsi que le traitement des déchets. (14)
+4 Elle rachète à des conditions adéquates l’énergie renouvelable produite par des particuliers ou des
+entreprises.(14)
+5 Elle ne pratique pas de tarifs dégressifs non conformes aux objectifs de la politique énergétique de l’Etat. (14)
 Art. 169 Energie nucléaire
 Les autorités cantonales s’opposent par tous les moyens à leur disposition et dans la limite de leurs
 compétences aux installations de centrales nucléaires, de dépôts de déchets radioactifs et d’usines de
@@ -1482,7 +1483,7 @@ Section 11
 
 Cohésion sociale
 
-Art. 205(16) Famille
+Art. 205(17) Famille
 1 L'Etat met en œuvre une politique familiale. Il reconnaît le rôle social, éducatif et économique des familles.
 2 Il fixe les allocations familiales minimales.
 3 Il garantit, en complément de la législation fédérale, une assurance financée à part égale par les employeurs
@@ -1513,7 +1514,7 @@ Art. 210 Population étrangère
 1 L’Etat facilite l’accueil, la participation et l’intégration des personnes étrangères.
 2 Il facilite leur naturalisation. La procédure est simple et rapide. Elle ne peut donner lieu qu’à un émolument
 destiné à la couverture des frais.
-Art. 210A(20) Lutte contre les discriminations et la haine
+Art. 210A(21) Lutte contre les discriminations et la haine
 1 L’Etat met en œuvre une politique de lutte contre les discriminations et la haine.
 2 L’exhibition ou le port de symboles, d’emblèmes et de tout autre objet de haine, notamment nazi, est interdit
 dans les espaces publics. La loi règle les exceptions et prévoit des sanctions.
@@ -1595,7 +1596,7 @@ Source SILGENEVE PUBLIC, 25
 rsGE A 2 00: Constitution de la République et canton de Genève (Cst-GE)
 Art. 222 Contrôle externe et révision
 1 Le contrôle externe de l’Etat est assuré par la Cour des comptes.
-2 La révision des comptes de l’Etat est assurée par la Cour des comptes.(1)
+2 La révision des comptes de l’Etat est assurée par la Cour des comptes. (1)
 Art. 223 Secret de fonction
 L’article 131 s’applique par analogie au contrôle et à l’audit internes, ainsi qu’à la révision des comptes de l’Etat.
 
@@ -1760,13 +1761,15 @@ vigueur)
 13. n. : 46/2e, section 5 du chap. II du titre
 IV, 115A, 115B;
 n.t. : 65
-14. n. : 38A
-15. n. : 21A
-16. n.t. : 205
-17. n.t. : 68/2
-18. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1
-19. n. : 7A
-20. n. : 210A
+14. n. : (d. : 168/2-4 >> 168/3-5) 168/2;
+n.t. : 168/3
+15. n. : 38A
+16. n. : 21A
+17. n.t. : 205
+18. n.t. : 68/2
+19. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1
+20. n. : 7A
+21. n. : 210A
 
 14.10.2012
 
@@ -1801,6 +1804,10 @@ n.t. : 65
 28.11.2021
 
 01.06.2023
+
+13.02.2022
+
+01.01.2025
 
 18.06.2023
 18.06.2023
