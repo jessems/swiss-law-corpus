@@ -4,14 +4,14 @@ sr: "0.641.295.142.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/486"
 title: "Accordo del 12 luglio 2012 tra la Confederazione Svizzera e il Principato del Liechtenstein relativo al Trattato concernente l'imposta sul valore aggiunto nel Principato del Liechtenstein (con all.)"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-486-20220101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/486/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2012-486-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
 0.641.295.142.1
 
-RU **2012** 4147
+<sup></sup>RU **2012** 4147
 
 Traduzione
 
@@ -19,7 +19,7 @@ Accordo<br>tra la Confederazione Svizzera e il Principato del <br>Liechtenstein 
 
 Concluso il 12 luglio 2012<br>Entrato in vigore il mediante scambio di note il 17 agosto 2012
 
-(Stato 1° gennaio 2022)
+(Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero <br>e<br>il Governo del Principato del Liechtenstein,
 
@@ -150,7 +150,7 @@ Allegato I
 
 # Legislazione svizzera applicabile in materia d’IVA
 
-Articolo 1 capoversi 1, 2 lettere a e b e 3; articolo 3; articoli 5–14; articolo 15 capoversi 1, 2, 4 e 5; articoli 16 e 17; articolo 18 capoversi 1 e 2 lettere a, b e d–1; articoli 19 e 20; articolo 21 capoversi 1, 2 numeri 1–24 e 26–30, nonché capoversi 3–7; articoli 22 e 23; articolo 24 capoversi 1–5 e 6 lettere a–c; articoli 24*a*–36; articolo 37 capoversi 1, 2, 3 primo periodo, 4 e 5; articoli 38–49; articolo 63; articoli 107 e 108; articolo 112 capoversi 1, 2 prima parte del periodo e 3; articoli 113–115*a* nonché articolo 116 capoverso 2 della legge federale del 12 giugno 2009[^15] concernente l’imposta sul valore aggiunto, comprese le relative ordinanze d’esecuzione.
+Articolo 1 capoversi 1, 2 lettere a e b e 3; articolo 3; articoli 5–14; articolo 15 capoversi 1, 2 e 4–5; articoli 16 e 17; articolo 18 capoversi 1, 2 lettere a, b e d–1 e 3; articoli 19–20*a*; articolo 21 capoversi 1, 2 numeri 2–24 e 26–31, nonché capoversi 3–7; articoli 22 e 23; articolo 24 capoversi 1–5 e 6 lettere a–c; articoli 24*a*–36; articolo 37 capoversi 1, 2, 3 primo periodo, 4 e 5; articoli 38–49; articolo 63; articoli 107 e 108; articolo 112 capoversi 1, 2 prima parte del periodo e 3; articoli 113–115*b* nonché articolo 116 capoverso 2 della legge federale del 12 giugno 2009[^15] concernente l’imposta sul valore aggiunto, comprese le relative ordinanze d’esecuzione.
 
 Allegato II
 
