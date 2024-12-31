@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "de"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/3275/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/3359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Verwaltungsverfahren und die Verwaltungsrechtspflege
 
 (VVRG)
 
-vom 06.10.1976 (Stand 01.01.2024)
+vom 06.10.1976 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -467,7 +467,7 @@ beschliesst:
 
 <sup>1</sup> Verfügungen auf Geldzahlung oder Sicherheitsleistung sind auf dem Weg der Schuldbetreibung nach dem Bundesgesetz über Schuldbetreibung und Konkurs zu vollstrecken. Sie stehen vollstreckbaren Urteilen im Sinne von Artikel 80 jenes Gesetzes gleich.
 
-<sup>2</sup> Die Vorschriften des interkantonalen Konkordates über die Gewährung der gegenseitigen Rechtshilfe zur Vollstreckung öffentlichrechtlicher Ansprüche bleiben vorhanden. \*
+<sup>2</sup> … \*
 
 ###### Art. 38 b) andere Zwangsmittel
 
@@ -1239,6 +1239,7 @@ CSW RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | 11.03.2022 | 01.01.2024 | Titel 5.2.2 | geändert | RO/AGS 2022-102 |
 | 11.03.2022 | 01.01.2024 | Art. 81a Abs. 1 | geändert | RO/AGS 2022-102 |
 | 11.03.2022 | 01.01.2024 | Art. 81a Abs. 3 | geändert | RO/AGS 2022-102 |
+| 16.11.2023 | 01.01.2025 | Art. 37 Abs. 2 | aufgehoben | RO/AGS 2024-095 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1341,6 +1342,7 @@ CSW RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Art. 36 Abs. 1 | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Art. 36a | 16.05.1991 | 01.01.1993 | eingefügt | RO/AGS 1992 f 17 \| d 17 |
 | Art. 37 Abs. 2 | 16.05.1991 | 01.01.1993 | eingefügt | RO/AGS 1992 f 17 \| d 17 |
+| Art. 37 Abs. 2 | 16.11.2023 | 01.01.2025 | aufgehoben | RO/AGS 2024-095 |
 | Art. 38 Abs. 1 | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Art. 38 Abs. 1, a) | 16.05.1991 | 01.01.1993 | geändert | RO/AGS 1992 f 17 \| d 17 |
 | Art. 38 Abs. 1, d) | 16.05.1991 | 01.01.1993 | eingefügt | RO/AGS 1992 f 17 \| d 17 |

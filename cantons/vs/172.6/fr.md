@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.6"
 title: "Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/3275/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.6/versions/3359/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19105"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la procédure et la juridiction administratives
 
 (LPJA)
 
-du 06.10.1976 (état 01.01.2024)
+du 06.10.1976 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -467,7 +467,7 @@ arrête:
 
 <sup>1</sup> Les décisions portant condamnation à payer une somme d'argent ou à fournir des sûretés sont exécutées par la voie de la poursuite, conformément à la loi fédérale sur la poursuite pour dettes et la faillite. Elles sont assimilées aux jugements exécutoires au sens de l'article 80 de ladite loi.
 
-<sup>2</sup> Demeurent réservées les dispositions du concordat intercantonal sur l'entraide judiciaire pour l'exécution des prétentions de droit public. \*
+<sup>2</sup> … \*
 
 ###### Art. 38 b) Autres moyens
 
@@ -1239,6 +1239,7 @@ RCV RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | 11.03.2022 | 01.01.2024 | Titre 5.2.2 | modifié | RO/AGS 2022-102 |
 | 11.03.2022 | 01.01.2024 | Art. 81a al. 1 | modifié | RO/AGS 2022-102 |
 | 11.03.2022 | 01.01.2024 | Art. 81a al. 3 | modifié | RO/AGS 2022-102 |
+| 16.11.2023 | 01.01.2025 | Art. 37 al. 2 | abrogé | RO/AGS 2024-095 |
 
 # Tableau des modifications par disposition
 
@@ -1341,6 +1342,7 @@ RCV RO/AGS 1976 f 285 | d 291, 1977 f 175 | d 138
 | Art. 36 al. 1 | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Art. 36a | 16.05.1991 | 01.01.1993 | introduit | RO/AGS 1992 f 17 \| d 17 |
 | Art. 37 al. 2 | 16.05.1991 | 01.01.1993 | introduit | RO/AGS 1992 f 17 \| d 17 |
+| Art. 37 al. 2 | 16.11.2023 | 01.01.2025 | abrogé | RO/AGS 2024-095 |
 | Art. 38 al. 1 | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Art. 38 al. 1, a) | 16.05.1991 | 01.01.1993 | modifié | RO/AGS 1992 f 17 \| d 17 |
 | Art. 38 al. 1, d) | 16.05.1991 | 01.01.1993 | introduit | RO/AGS 1992 f 17 \| d 17 |
