@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2023-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/275/versions/4063/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/275/versions/4363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Staatsanwaltschaft
 
-vom 14.12.2010 (Stand 01.04.2023)
+vom 14.12.2010 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -214,7 +214,7 @@ In den übrigen Fällen kann die Staatsanwaltschaft die Polizei auf Anfrage hin 
 
 ###### § A1-2 Abteilung 2 (Sitz Emmen)
 
-<sup>1</sup> Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Malters, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Schwarzenberg, Udligenswil, Vitznau, Weggis. \*
+<sup>1</sup> Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Horw, Inwil, Kriens, Malters, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Schwarzenberg, Udligenswil, Vitznau, Weggis. \*
 
 ###### § A1-3 Abteilung 3 (Sitz Sursee)
 
@@ -250,6 +250,7 @@ G 2010 350
 | § 14 Abs. 1, d. | 27.11.2012 | 01.01.2013 | eingefügt | G 2012 319 |
 | § 14 Abs. 3 | 21.01.2011 | 01.02.2011 | eingefügt | G 2011 47 |
 | § A1-2 Abs. 1 | 09.12.2020 | 01.01.2021 | geändert | G 2020-099 |
+| § A1-2 Abs. 1 | 07.01.2025 | 01.01.2025 | geändert | G 2025-002 |
 | § A1-3 Abs. 1 | 20.08.2019 | 01.01.2020 | geändert | G 2019-036 |
 | § A1-3 Abs. 1 | 09.12.2020 | 01.01.2021 | geändert | G 2020-099 |
 
@@ -283,6 +284,7 @@ G 2010 350
 | 28.02.2023 | 01.04.2023 | Ingress | geändert | G 2023-026 |
 | 28.02.2023 | 01.04.2023 | § 12 Abs. 1 | geändert | G 2023-026 |
 | 28.02.2023 | 01.04.2023 | § 12 Abs. 3 | geändert | G 2023-026 |
+| 07.01.2025 | 01.01.2025 | § A1-2 Abs. 1 | geändert | G 2025-002 |
 
 [^1]: SRL Nr. 260
 [^2]: SR 311.0
