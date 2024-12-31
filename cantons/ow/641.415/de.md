@@ -3,269 +3,133 @@ jurisdiction: "OW"
 number: "641.415"
 title: "Ausführungsbestimmungen über die zeitliche Bemessung der Steuer bei juristischen Personen"
 lang: "de"
-version: "1995-10-01"
-source: "https://www.lexfind.ch/tolv/227755/de"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.415/versions/1937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13494"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.415
-Ausführungsbestimmungen
-über die zeitliche Bemessung der Steuer bei
-juristischen Personen
-vom 30. Mai 1995 (Stand 1. Oktober 1995)
+
+Ausführungsbestimmungen<br>über die zeitliche Bemessung der Steuer bei juristischen Personen
+
+vom 30.05.1995 (Stand 01.01.2025)
+
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 69 der Vollziehungsverordnung zum Steuergesetz
-vom 18. November 19941),
+
+gestützt auf Artikel 69 der Vollziehungsverordnung zum Steuergesetz vom 18. November 1994[^1],
+
 beschliesst:
-1. Einjährige Veranlagung mit Gegenwartsbemessung
-Art. 1
 
-Steuerperiode, Geschäftsjahr
+# 1. Einjährige Veranlagung mit Gegenwartsbemessung
 
-Die Steuerperiode für juristische Personen entspricht gemäss Art. 102
-des Steuergesetzes2) (StG) unabhängig vom Kalenderjahr dem Geschäftsjahr, für welches ein Abschluss erstellt worden ist.
-1
+###### Art. 1 Steuerperiode, Geschäftsjahr
 
-In jedem Kalenderjahr muss ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden; eine Ausnahme ist im Gründungsjahr, in
-dem die Geschäftstätigkeit weniger als zwölf Monate umfasst, zulässig.
-2
+<sup>1</sup> Die Steuerperiode für juristische Personen entspricht gemäss Art. 102 des Steuergesetzes[^2] (StG) unabhängig vom Kalenderjahr dem Geschäftsjahr, für welches ein Abschluss erstellt worden ist.
 
-Ein solcher Geschäftsabschluss ist auch einzureichen, wenn die Steuerpflicht einer juristischen Person kraft persönlicher oder wirtschaftlicher Zugehörigkeit erlischt. Wird bei Fortführung der bisherigen Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit ein Geschäftsbetrieb oder eine Betriebsstätte ins Ausland verlegt, so genügt ein Zwischenabschluss (Art. 102 Abs. 3 sowie Art. 103 Abs. 3 StG).
-3
+<sup>2</sup> In jedem Kalenderjahr muss ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden; eine Ausnahme ist im Gründungsjahr, in dem die Geschäftstätigkeit weniger als zwölf Monate umfasst, zulässig.
 
-Art. 2
+<sup>3</sup> Ein solcher Geschäftsabschluss ist auch einzureichen, wenn die Steuerpflicht einer juristischen Person kraft persönlicher oder wirtschaftlicher Zugehörigkeit erlischt. Wird bei Fortführung der bisherigen Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit ein Geschäftsbetrieb oder eine Betriebsstätte ins Ausland verlegt, so genügt ein Zwischenabschluss (Art. 102 Abs. 3 sowie Art. 103 Abs. 3 StG).
 
-Veranlagung
+###### Art. 2 Veranlagung
 
-Die juristischen Personen werden in jedem Kalenderjahr veranlagt; ausgenommen davon ist das Gründungsjahr, sofern gemäss Art. 1 Abs. 2
-dieser Ausführungsbestimmungen kein Geschäftsabschluss erstellt wird.
-Bei Beendigung der Steuerpflicht ist in jedem Fall eine Veranlagung vorzunehmen.
-1
+<sup>1</sup> Die juristischen Personen werden in jedem Kalenderjahr veranlagt; ausgenommen davon ist das Gründungsjahr, sofern gemäss Art. 1 Abs. 2 dieser Ausführungsbestimmungen kein Geschäftsabschluss erstellt wird. Bei Beendigung der Steuerpflicht ist in jedem Fall eine Veranlagung vorzunehmen.
 
-1)
-2)
+<sup>2</sup> Für jede Steuerperiode erfolgt die Veranlagung aufgrund des massgeblichen Geschäftsabschlusses, der mit der Steuererklärung einzureichen ist.
 
-GDB 641.41
-GDB 641.4
+###### Art. 3 Bemessung des Reingewinns
 
-OGS 1995, 80
+<sup>1</sup> Die Steuer vom Reingewinn wird nach dem in der Steuerperiode (Geschäftsjahr) erzielten Reingewinn bemessen.
 
-641.415
-Für jede Steuerperiode erfolgt die Veranlagung aufgrund des massgeblichen Geschäftsabschlusses, der mit der Steuererklärung einzureichen ist.
-2
+<sup>2</sup> Ordentliche und ausserordentliche Gewinne und Verluste (Art. 103 StG) werden auch bei Beginn und Ende der Steuerpflicht bzw. bei jedem über- oder unterjährigen Geschäftsjahr in ihrem tatsächlichen Umfang, ohne Umrechnung auf zwölf Monate, zusammengerechnet. In diesen Fällen sind für die Satzbestimmung die ordentlichen Gewinne auf zwölf Monate umzurechnen; die Umrechnung erfolgt aufgrund der Dauer der Steuerpflicht (Geschäftsjahr). Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und buchmässig realisierte Wertvermehrungen) werden dagegen auch für die Satzbestimmung nicht umgerechnet.
 
-Art. 3
+<sup>3</sup> Beim gänzlichen oder teilweisen Wegfall der Steuerpflicht (Art. 103 Abs. 3 StG) sind alle davon betroffenen, bisher unversteuert gebliebenen stillen Reserven zusammen mit dem Reingewinn des betreffenden Geschäftsjahres zu versteuern. \*
 
-Bemessung des Reingewinns
+###### Art. 4 Bemessung des Eigenkapitals
 
-Die Steuer vom Reingewinn wird nach dem in der Steuerperiode (Geschäftsjahr) erzielten Reingewinn bemessen.
-1
+<sup>1</sup> Die Steuer vom Eigenkapital wird nach dem Stand am Ende der Steuerperiode bemessen. Massgeblich hiefür ist das Eigenkapital im Sinne der Art. 94 und 95 StG am Bilanzstichtag des jeweiligen Geschäftsabschlusses nach Gewinnverwendung.
 
-Ordentliche und ausserordentliche Gewinne und Verluste (Art. 103 StG)
-werden auch bei Beginn und Ende der Steuerpflicht bzw. bei jedem überoder unterjährigen Geschäftsjahr in ihrem tatsächlichen Umfang, ohne
-Umrechnung auf zwölf Monate, zusammengerechnet. In diesen Fällen
-sind für die Satzbestimmung die ordentlichen Gewinne auf zwölf Monate
-umzurechnen; die Umrechnung erfolgt aufgrund der Dauer der Steuerpflicht (Geschäftsjahr). Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und buchmässig realisierte Wertvermehrungen) werden dagegen auch für die Satzbestimmung nicht umgerechnet.
-2
+<sup>2</sup> Bei über- oder unterjährigen Geschäftsabschlüssen bestimmt sich die Höhe der Kapitalsteuer nach der Dauer des Geschäftsjahres (Art. 104 StG).
 
-Beim gänzlichen oder teilweisen Wegfall der Steuerpflicht (Art. 103
-Abs. 2 StG) sind alle davon betroffenen, bisher unversteuert gebliebenen
-stillen Reserven zusammen mit dem Reingewinn des betreffenden Geschäftsjahres zu versteuern.
-3
+###### Art. 5 Rechnungstellung, Fälligkeit, Steuersätze und Steuerfüsse
 
-Art. 4
+<sup>1</sup> Die Rechnungstellung für juristische Personen erfolgt für die jeweilige Steuerperiode (das Geschäftsjahr).
 
-Bemessung des Eigenkapitals
+<sup>2</sup> Die Steuern der juristischen Personen werden am 31. Oktober desjenigen Kalenderjahres fällig, in dem die Steuerperiode (das Geschäftsjahr) endet (Art. 245 StG). \*
 
-Die Steuer vom Eigenkapital wird nach dem Stand am Ende der Steuerperiode bemessen. Massgeblich hiefür ist das Eigenkapital im Sinne der
-Art. 94 und 95 StG am Bilanzstichtag des jeweiligen Geschäftsabschlusses nach Gewinnverwendung.
-1
+<sup>3</sup> Anwendbar sind die am Ende der Steuerperiode geltenden Steuersätze und Steuerfüsse (Art. 105 StG).
 
-Bei über- oder unterjährigen Geschäftsabschlüssen bestimmt sich die
-Höhe der Kapitalsteuer nach der Dauer des Geschäftsjahres (Art. 104
-StG).
-2
+###### Art. 5a \* Wechsel des Sitzes innerhalb des Kantons
 
-Art. 5
+<sup>1</sup> Verlegt eine juristische Person ihren Sitz innerhalb des Kantons, so bleibt die primäre Steuerpflicht bis Ende der Steuerperiode bei derjenigen Gemeinde bestehen, in der die juristische Person am 1. Januar der Steuerperiode ihren Sitz hatte.
 
-Rechnungstellung, Fälligkeit, Steuersätze und Steuerfüsse
+# 2. Wechsel zur einjährigen Veranlagung, Übergangsbestimmungen
 
-Die Rechnungstellung für juristische Personen erfolgt für die jeweilige
-Steuerperiode (das Geschäftsjahr).
-1
+###### Art. 6 Kapitalgesellschaften und Genossenschaften
 
-Die Steuern der juristischen Personen werden am 31. Oktober desjenigen Kalenderjahres fällig, in dem die Steuerperiode (das Geschäftsjahr)
-endet (Art. 245 StG). *
-2
+<sup>1</sup> Die in den beiden letzten Jahren vor dem Wechsel erzielten ausserordentlichen Erträge einer Kapitalgesellschaft oder Genossenschaft (erzielte Kapitalgewinne, buchmässige Aufwertungen von Vermögensgegenständen, die Auflösung von Rückstellungen und die Unterlassung geschäftsmässig begründeter Abschreibungen und Rückstellungen; Art. 298 Abs. 3 StG) werden stets einer nach Art. 87 StG bemessenen Sondersteuer (Jahressteuer) unterstellt, soweit sie nicht zur Deckung von verrechenbaren Verlusten aus drei Vorperioden und von Verlusten der betreffenden zweijährigen Bemessungsperiode verwendet worden sind.
 
-Anwendbar sind die am Ende der Steuerperiode geltenden Steuersätze
-und Steuerfüsse (Art. 105 StG).
-3
+<sup>2</sup> Unter Ausklammerung der ausserordentlichen Erträge gemäss Absatz 1 wird die Reingewinnsteuer für die erste, ein Geschäftsjahr umfassende Steuerperiode nach dem Wechsel zuerst nach den Bestimmungen des alten Rechts (insbesondere unter Berücksichtigung der zweijährigen Vergangenheitsbemessung und des alten Tarifs) und danach gemäss dem neuen Recht entsprechend der einjährigen Gegenwartsbemessung veranlagt; geschuldet ist jedoch allein der sich daraus ergebende höhere der beiden Steuerbeträge (Art. 298 Abs. 1 StG).
 
-2
+<sup>3</sup> Beide Veranlagungen nach Absatz 2 werden gemäss Art. 205 StG gemeinsam oder auch einzeln eröffnet und sind einsprache-, rekurs- und beschwerdefähig. Auf die Eröffnung beider Veranlagungen kann verzichtet werden, wenn eindeutig feststeht, welche der beiden Veranlagungen zum höhern Ergebnis führt und die steuerpflichtige juristische Person nicht verlangt, dass ihr beide Veranlagungen eröffnet werden.
 
-641.415
-2. Wechsel zur einjährigen Veranlagung, Übergangsbestimmungen
-Art. 6
+<sup>4</sup> Die Kapitalsteuer wird ausschliesslich nach dem neuen Recht veranlagt.
 
-Kapitalgesellschaften und Genossenschaften
+###### Art. 7 Vereine, Stiftungen und übrige juristische Personen
 
-Die in den beiden letzten Jahren vor dem Wechsel erzielten ausserordentlichen Erträge einer Kapitalgesellschaft oder Genossenschaft (erzielte Kapitalgewinne, buchmässige Aufwertungen von Vermögensgegenständen, die Auflösung von Rückstellungen und die Unterlassung geschäftsmässig begründeter Abschreibungen und Rückstellungen; Art. 298
-Abs. 3 StG) werden stets einer nach Art. 87 StG bemessenen Sondersteuer (Jahressteuer) unterstellt, soweit sie nicht zur Deckung von verrechenbaren Verlusten aus drei Vorperioden und von Verlusten der betreffenden zweijährigen Bemessungsperiode verwendet worden sind.
-1
+<sup>1</sup> Bei Vereinen, Stiftungen und übrigen juristischen Personen nach Art. 69 Abs. 1 Bst. b StG ist Art. 6 dieser Ausführungsbestimmungen sinngemäss anwendbar.
 
-Unter Ausklammerung der ausserordentlichen Erträge gemäss Absatz 1
-wird die Reingewinnsteuer für die erste, ein Geschäftsjahr umfassende
-Steuerperiode nach dem Wechsel zuerst nach den Bestimmungen des alten Rechts (insbesondere unter Berücksichtigung der zweijährigen Vergangenheitsbemessung und des alten Tarifs) und danach gemäss dem
-neuen Recht entsprechend der einjährigen Gegenwartsbemessung veranlagt; geschuldet ist jedoch allein der sich daraus ergebende höhere der
-beiden Steuerbeträge (Art. 298 Abs. 1 StG).
-2
+<sup>2</sup> Die im Sinne von Art. 6 Abs. 1 dieser Ausführungsbestimmungen zu erhebende Sondersteuer (Jahressteuer) auf ausserordentlichen Erträgen berechnet sich in analoger Anwendung von Art. 298 Abs. 3 StG nach Art. 91 StG.
 
-Beide Veranlagungen nach Absatz 2 werden gemäss Art. 205 StG
-gemeinsam oder auch einzeln eröffnet und sind einsprache-, rekurs- und
-beschwerdefähig. Auf die Eröffnung beider Veranlagungen kann verzichtet werden, wenn eindeutig feststeht, welche der beiden Veranlagungen
-zum höhern Ergebnis führt und die steuerpflichtige juristische Person
-nicht verlangt, dass ihr beide Veranlagungen eröffnet werden.
-3
+<sup>3</sup> Für die Vergleichsrechnung im Sinne von Art. 6 Abs. 2 dieser Ausführungsbestimmungen sind zuerst die Vorschriften des Steuergesetzes vom 21. Oktober 1979[^3] massgebend (einschliesslich des Tarifs für natürliche Personen) und danach die Bestimmungen des Steuergesetzes vom 30. Oktober 1994[^4] (Art. 91 StG).
 
-4
+<sup>4</sup> Die Kapitalsteuer wird ausschliesslich nach dem Steuergesetz vom 30. Oktober 1994[^5] (insbesondere unter Berücksichtigung der Art. 97 und 100 StG) veranlagt.
 
-Die Kapitalsteuer wird ausschliesslich nach dem neuen Recht veranlagt.
+###### Art. 8 Überschneidung der Steuerjahre
 
-Art. 7
+<sup>1</sup> Die Art. 6 und 7 dieser Ausführungsbestimmungen sind auch dann sinngemäss anzuwenden, wenn nach dem Wechsel zur einjährigen Veranlagung mit Gegenwartsbemessung die Steuerperiode nicht mehr mit dem Kalenderjahr 1995 übereinstimmt (Art. 102 Abs. 2 StG), weil sie in das Kalenderjahr 1994 zurückreicht. Davon ausgenommen sind juristische Personen, die im Jahr 1994 gegründet wurden und in diesem Jahr keinen Geschäftsabschluss vornahmen; in diesen Fällen gilt ausschliesslich neues Recht.
 
-Vereine, Stiftungen und übrige juristische Personen
+<sup>2</sup> Von der gemäss Art. 6 Abs. 2 dieser Ausführungsbestimmungen geschuldeten Steuer ist der Anteil zu ermitteln, der auf das Kalenderjahr 1994 entfällt. Diesem Teilbetrag ist jener dem gleichen Zeitraum entsprechende Anteil gegenüberzustellen, der mit der Steuer für 1994 bereits bezahlt wurde. Anrechenbar an die Steuer des ersten Steuerjahres nach dem Systemwechsel ist nur der kleinere der beiden Teilsteuerbeträge (Art. 298 Abs. 4 StG).
 
-Bei Vereinen, Stiftungen und übrigen juristischen Personen nach Art. 69
-Abs. 1 Bst. b StG ist Art. 6 dieser Ausführungsbestimmungen sinngemäss
-anwendbar.
-1
+<sup>3</sup> Bezüglich der Kapitalsteuer ist Absatz 2 sinngemäss anwendbar.
 
-Die im Sinne von Art. 6 Abs. 1 dieser Ausführungsbestimmungen zu erhebende Sondersteuer (Jahressteuer) auf ausserordentlichen Erträgen
-berechnet sich in analoger Anwendung von Art. 298 Abs. 3 StG nach
-Art. 91 StG.
-2
+# 3. Schlussbestimmung
 
-3
+###### Art. 9 Inkrafttreten
 
-641.415
-Für die Vergleichsrechnung im Sinne von Art. 6 Abs. 2 dieser Ausführungsbestimmungen sind zuerst die Vorschriften des Steuergesetzes vom
-21. Oktober 19793) massgebend (einschliesslich des Tarifs für natürliche
-Personen) und danach die Bestimmungen des Steuergesetzes vom
-30. Oktober 19944) (Art. 91 StG).
-3
+<sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar 1995 in Kraft.
 
-Die Kapitalsteuer wird ausschliesslich nach dem Steuergesetz vom
-30. Oktober 19945) (insbesondere unter Berücksichtigung der Art. 97
-und 100 StG) veranlagt.
-4
+**Informationen zum Erlass**
 
-Art. 8
-
-Überschneidung der Steuerjahre
-
-Die Art. 6 und 7 dieser Ausführungsbestimmungen sind auch dann sinngemäss anzuwenden, wenn nach dem Wechsel zur einjährigen Veranlagung mit Gegenwartsbemessung die Steuerperiode nicht mehr mit dem
-Kalenderjahr 1995 übereinstimmt (Art. 102 Abs. 2 StG), weil sie in das
-Kalenderjahr 1994 zurückreicht. Davon ausgenommen sind juristische
-Personen, die im Jahr 1994 gegründet wurden und in diesem Jahr keinen
-Geschäftsabschluss vornahmen; in diesen Fällen gilt ausschliesslich neues Recht.
-1
-
-Von der gemäss Art. 6 Abs. 2 dieser Ausführungsbestimmungen geschuldeten Steuer ist der Anteil zu ermitteln, der auf das Kalenderjahr
-1994 entfällt. Diesem Teilbetrag ist jener dem gleichen Zeitraum entsprechende Anteil gegenüberzustellen, der mit der Steuer für 1994 bereits bezahlt wurde. Anrechenbar an die Steuer des ersten Steuerjahres nach
-dem Systemwechsel ist nur der kleinere der beiden Teilsteuerbeträge
-(Art. 298 Abs. 4 StG).
-2
-
-3
-
-Bezüglich der Kapitalsteuer ist Absatz 2 sinngemäss anwendbar.
-
-3. Schlussbestimmung
-Art. 9
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
-1995 in Kraft.
-1
-
-3)
-4)
-5)
-
-4
-
-OGS 1980, 28
-GDB 641.4
-GDB 641.4
-
-641.415
-Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1995, 80
+
 geändert durch
-- Nachtrag vom 6. Mai 1996, in Kraft rückwirkend seit 1. Oktober 1995
-(OGS 1997, 13)
 
-5
-
-641.415
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-30.05.1995
-06.05.1996
-
-01.01.1995
-01.10.1995
-
-Erlass
-Art. 5 Abs. 2
-
-Erstfassung
-geändert
+- Nachtrag vom 6. Mai 1996, in Kraft rückwirkend seit 1. Oktober 1995 (OGS 1997, 13),
+- Mantelerlass über die Anpassung von Ausführungsbestimmungen im Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 38)
 
 OGS 1995, 80
-OGS 1997, 13
 
-6
+# Änderungstabelle - Nach Beschluss
 
-641.415
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 30.05.1995 | 01.01.1995 | Erlass | Erstfassung | OGS 1995, 80 |
+| 06.05.1996 | 01.10.1995 | Art. 5 Abs. 2 | geändert | OGS 1997, 13 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 3 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 5a | eingefügt | OGS 2024, 38 |
 
-Änderungstabelle - Nach Artikel
-Element
+# Änderungstabelle - Nach Artikel
 
-Beschluss
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.05.1995 | 01.01.1995 | Erstfassung | OGS 1995, 80 |
+| Art. 3 Abs. 3 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 5 Abs. 2 | 06.05.1996 | 01.10.1995 | geändert | OGS 1997, 13 |
+| Art. 5a | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
 
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 5 Abs. 2
-
-30.05.1995
-06.05.1996
-
-01.01.1995
-01.10.1995
-
-Erstfassung
-geändert
-
-OGS 1995, 80
-OGS 1997, 13
-
-7
+[^1]: GDB 641.41
+[^2]: GDB 641.4
+[^3]: OGS 1980, 28
+[^4]: GDB 641.4
+[^5]: GDB 641.4
