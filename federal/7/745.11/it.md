@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/739"
 title: "Ordinanza del 4 novembre 2009 sul trasporto di viaggiatori (OTV)"
 short: "OTV"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2009-739-20230901-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/739/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2009-739-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul trasporto di viaggiatori
 
 (OTV)
 
-del 4 novembre 2009 (Stato 1° settembre 2023)
+del 4 novembre 2009 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -63,17 +63,31 @@ Le concessioni e le autorizzazioni per il trasporto regolare e professionale di 
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 5 Funzione di collegamento (art. 3 LTV)
+###### Art. 5[^3] Funzione di collegamento (art. 3 LTV)
 
-<sup>1</sup> Vi è funzione di collegamento quando ad almeno un’estremità della linea si trova un punto di raccordo con la rete interregionale, nazionale o internazionale dei trasporti pubblici e all’altra estremità o tra le due estremità della linea una località.
+<sup>1</sup> Una linea ha funzione di collegamento se serve al collegamento generale o, nel traffico locale, al collegamento capillare di una località.
 
 <sup>2</sup>
 
-Sono considerate località gli agglomerati in cui tutto l’anno almeno 100 abitanti risiedono in:
+Sono considerate località le aree d’insediamento in cui tutto l’anno almeno 100 abitanti risiedono in:
 
-- a. zone edificabili adiacenti secondo la legge del 22 giugno 1979[^3] sulla pianificazione del territorio, comprese le zone di protezione delle acque, i siti caratteristici, i luoghi storici e i monumenti culturali;
-- b. insediamenti sparsi tradizionali;
+- a. un raggio di massimo 1,5 chilometri;
+- b. insediamenti sparsi tradizionali; oppure
 - c. valli nelle regioni di montagna, il cui collegamento è effettuato da un punto comune.
+
+<sup>3</sup>
+
+Una linea serve al collegamento generale se:
+
+- a. collega località tra loro o con la rete interregionale, nazionale o internazionale dei trasporti pubblici;
+- b. all’interno di una località collega parti dell’insediamento in cui risiedono tutto l’anno almeno 100 abitanti, lontane oltre 1,5 chilometri da fermate di altre linee che servono al collegamento generale.
+
+<sup>4</sup>
+
+Una linea serve al collegamento capillare se:
+
+- a. le fermate non distano più di 1,5 chilometri circa da fermate delle linee che servono al collegamento generale; e
+- b. le distanze tra le fermate sono brevi.
 
 ###### Art. 6 Trasporto di viaggiatori soggetto a concessione (art. 6 LTV)
 
@@ -125,7 +139,10 @@ Non sottostanno alla privativa sul trasporto di viaggiatori:
 
 ###### Art. 10 Concessioni e autorizzazioni di zona
 
-- [tab] <sup>1</sup> Per il trasporto di viaggiatori con veicoli a guida non vincolata all’interno di una determinata zona possono essere rilasciate concessioni e autorizzazioni per:
+<sup>1</sup>
+
+Per il trasporto di viaggiatori con veicoli a guida non vincolata all’interno di una determinata zona possono essere rilasciate concessioni e autorizzazioni per:
+
 - a. il trasporto su richiesta e le corse collettive;
 - b. le reti del traffico locale.
 
@@ -139,27 +156,27 @@ Nell’esaminare la domanda per un’offerta di trasferimenti da un aeroporto si
 
 ###### Art. 12[^7] Domanda di concessione
 
-<sup>1</sup> L’impresa deve presentare una domanda di concessione all’UFT al più presto dieci mesi e al più tardi tre mesi prima dell’inizio o dell’ampliamento delle corse. Se la domanda è inoltrata nell’ambito di una messa a concorso secondo l’articolo 32 LTV, i termini sono retti dall’articolo 27*e* capoverso 2 dell’ordinanza dell’11 novembre 2009[^8] sulle indennità per il traffico regionale viaggiatori.
+<sup>1</sup> L’impresa deve presentare una domanda di concessione all’UFT al più presto dieci mesi e al più tardi tre mesi prima dell’inizio o dell’ampliamento delle corse. Se la domanda è inoltrata nell’ambito di una messa a concorso secondo l’articolo 32 LTV, i termini sono retti dall’articolo 15 capoverso 2 dell’ordinanza del 16 ott. 2024[^8] sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori.[^9]
 
 <sup>2</sup> La domanda deve essere motivata e contenere le indicazioni menzionate nell’allegato. In caso di rinnovo o di modifica della concessione l’UFT può rinunciare a singoli documenti.
 
-<sup>3</sup> La domanda dev’essere inoltrata con firma giuridicamente valida. La domanda e la documentazione possono essere inoltrate in forma elettronica. L’UFT può esigere altre copie della domanda e della documentazione in forma cartacea.[^9]
+<sup>3</sup> La domanda dev’essere inoltrata con firma giuridicamente valida. La domanda e la documentazione possono essere inoltrate in forma elettronica. L’UFT può esigere altre copie della domanda e della documentazione in forma cartacea.[^10]
 
-<sup>4</sup> In caso di messa a concorso l’impresa inoltra la domanda di concessione unitamente all’offerta. La domanda deve contenere le informazioni di cui all’allegato, numero I lettere a, d, f, i, k, l e n nonché all’allegato, numero II lettera a. Prima dell’inizio della consultazione, i committenti possono esigere informazioni supplementari dall’impresa che ha presentato l’offerta economicamente più favorevole secondo l’articolo 32*g* capoverso 1 LTV.
+<sup>4</sup> In caso di messa a concorso secondo l’articolo 32 LTV l’impresa inoltra la domanda di concessione unitamente all’offerta. La domanda deve contenere le informazioni di cui all’allegato, numero I lettere a, d, f, i, k, l e n nonché all’allegato, numero II lettera a. Prima dell’inizio della consultazione, la Confederazione può esigere informazioni supplementari dall’impresa che ha presentato l’offerta più vantaggiosa secondo l’articolo 32*g* capoverso 1 LTV.[^11]
 
 ###### Art. 13 Consultazione (art. 6 cpv. 1 LTV)
 
-<sup>1</sup> Prima del rilascio di una concessione, l’UFT sente i Cantoni, le associazioni di trasporto, le imprese di trasporto e i gestori dell’infrastruttura interessati.[^10]
+<sup>1</sup> Prima del rilascio di una concessione, l’UFT sente i Cantoni, le associazioni di trasporto, le imprese di trasporto e i gestori dell’infrastruttura interessati.[^12]
 
 <sup>2</sup> Spetta ai Cantoni sentire i Comuni nonché altre autorità e cerchie interessati.
 
-###### Art. 14[^11] Coordinamento all’interno dei trasporti pubblici
+###### Art. 14[^13] Coordinamento all’interno dei trasporti pubblici
 
 Per il rilascio della concessione, l’UFT tiene conto delle esigenze di coordinamento all’interno dei trasporti pubblici.
 
-###### Art. 15[^12] Durata della concessione (art. 6 cpv. 3 LTV)
+###### Art. 15[^14] Durata della concessione (art. 6 cpv. 3 LTV)
 
-<sup>1</sup> La concessione è rilasciata o rinnovata per dieci anni.
+<sup>1</sup> La concessione è rilasciata o rinnovata per 12 anni.[^15]
 
 <sup>2</sup>
 
@@ -167,11 +184,12 @@ La concessione può essere rilasciata o rinnovata per una durata inferiore in pa
 
 - a. l’impresa di trasporto lo richiede;
 - b. al momento della domanda la pianificazione delle messe a concorso dei Cantoni committenti prevede una messa a concorso per la linea in questione; oppure
-- c. una messa a concorso prevede una durata di validità inferiore.
+- c. una messa a concorso prevede una durata di validità inferiore;
+- d.[^16] ciò serve ad armonizzare le durate di concessione di più offerte ordinate di una stessa impresa.
 
 <sup>3</sup> Nel caso di una durata d’ammortamento più lunga dei mezzi d’esercizio, la concessione può essere rilasciata o rinnovata per un periodo più lungo, ma non superiore a 25 anni.
 
-<sup>4</sup> ...[^13]
+<sup>4</sup> ...[^17]
 
 ###### Art. 16 Rinnovo della concessione (art. 9 cpv. 1 e 2 LTV)
 
@@ -179,7 +197,7 @@ La concessione può essere rinnovata se sono adempiute le condizioni applicabili
 
 ###### Art. 17 Modifica della concessione
 
-<sup>1</sup> L’UFT può modificare la concessione durante il suo periodo di validità.[^14]
+<sup>1</sup> L’UFT può modificare la concessione durante il suo periodo di validità.[^18]
 
 <sup>2</sup> Le deroghe alla concessione di lieve entità, in particolare per quanto concerne la denominazione della linea, non richiedono una modifica della concessione.
 
@@ -191,29 +209,29 @@ La concessione può essere rinnovata se sono adempiute le condizioni applicabili
 
 La concessione può essere trasferita a un terzo su domanda delle imprese partecipanti.
 
-###### Art. 19 Contratto d’esercizio
+###### Art. 19[^19] Procedura in caso di modifica o trasferimento della concessione (art. 9 cpv. 1 e 2 LTV)[^20]
+
+In caso di modifica o trasferimento della concessione, si applicano per analogia gli articoli 11–14.
+
+###### Art. 20[^21] Contratto d’esercizio
 
 <sup>1</sup> Singoli diritti e obblighi, soprattutto relativi all’esecuzione di corse, possono essere trasferiti a un terzo mediante un contratto d’esercizio.
 
 <sup>2</sup> L’impresa concessionaria continua a essere responsabile nei confronti della Confederazione per quanto concerne l’adempimento degli obblighi.
 
-<sup>3</sup> Se sono trasferiti diritti e obblighi di un’offerta di trasporto cofinanziata dall’ente pubblico mediante contributi d’esercizio o d’investimento, l’impresa concessionaria garantisce l’osservanza delle prescrizioni relative alla presentazione dei conti di cui all’articolo 35 LTV.[^15]
+<sup>3</sup> Se sono trasferiti diritti e obblighi di un’offerta[^22] cofinanziata dall’ente pubblico mediante contributi d’esercizio o d’investimento, l’impresa concessionaria garantisce l’osservanza delle prescrizioni relative alla presentazione dei conti di cui all’articolo 35 LTV.[^23]
 
 <sup>4</sup> I contratti d’esercizio sono inviati all’UFT per informazione.
-
-###### Art. 20 Procedura in caso di modifica o trasferimento della concessione (art. 9 cpv. 1 e 2 LTV)[^16]
-
-In caso di modifica o trasferimento della concessione, si applicano per analogia gli articoli 11–14.
 
 ###### Art. 21 Ritiro della concessione
 
 Se intende rinunciare alla sua attività, il titolare della concessione deve presentare una domanda di ritiro all’UFT. Esso non può cessare l’esercizio prima del ritiro della concessione.
 
-###### Art. 22[^17]
+###### Art. 22[^24]
 
-###### Art. 23 Designazione ufficiale
+###### Art. 23[^25] Designazione ufficiale
 
-D’intesa con l’impresa, l’UFT stabilisce la sua designazione ufficiale e le sue iniziali. Queste sono vincolanti per le pubblicazioni degli orari e delle tariffe.
+D’intesa con l’impresa, l’UFT stabilisce la designazione ufficiale e le iniziali di quest’ultima come pure i numeri di linea e le designazioni delle linee. Questi sono vincolanti per le pubblicazioni degli orari e delle tariffe.
 
 ## Sezione 3: Immatricolazione di veicoli per le offerte di trasporto concessionarie
 
@@ -223,7 +241,7 @@ D’intesa con l’impresa, l’UFT stabilisce la sua designazione ufficiale e l
 
 <sup>2</sup> Per i veicoli stradali, in singoli casi l’UFT può affidare l’esame alle autorità di immatricolazione cantonali o alle aziende e organizzazioni da queste abilitate e che garantiscono un’esecuzione conforme alle prescrizioni. Esse rendono conto all’UFT delle verifiche effettuate.
 
-###### Art. 25[^18] Immatricolazione dei veicoli
+###### Art. 25[^26] Immatricolazione dei veicoli
 
 <sup>1</sup> L’UFT approva l’immatricolazione nell’ambito di una concessione se dal relativo esame risulta che il veicolo stradale o il battello soddisfa le prescrizioni determinanti.
 
@@ -251,9 +269,9 @@ Se la sicurezza del traffico o altri importanti motivi lo richiedono, l’autori
 
 ## Sezione 4: Autorizzazioni cantonali
 
-###### Art. 30[^19]
+###### Art. 30[^27]
 
-###### Art. 30a[^20] Esonerazione dagli obblighi fondamentali (art. 7 cpv. 3 LTV)
+###### Art. 30a[^28] Esonerazione dagli obblighi fondamentali (art. 7 cpv. 3 LTV)
 
 In caso di trasporto di viaggiatori scarsamente rilevante secondo l’articolo 7 LTV l’impresa è esonerata dagli obblighi fondamentali di cui agli articoli 12–16 LTV.
 
@@ -328,7 +346,7 @@ Le autorizzazioni sono rilasciate esclusivamente per linee e non per zone.
 
 ###### Art. 41 Foglio di viaggio per il trasporto stradale
 
-<sup>1</sup> Nell’ambito del trasporto stradale, per le corse circolari internazionali e le corse pendolari con alloggio di cui all’articolo 39 lettere f e g è obbligatorio munirsi del foglio di viaggio e delle relative traduzioni. Il foglio deve essere compilato prima dell’inizio della corsa.
+<sup>1</sup> Nell’ambito del trasporto stradale, per le corse internazionali pendolari con alloggio e le corse internazionali circolari di cui all’articolo 39 lettere f e g è obbligatorio munirsi del foglio di viaggio e delle relative traduzioni. Il foglio deve essere compilato prima dell’inizio della corsa.[^29]
 
 <sup>2</sup>
 
@@ -349,7 +367,7 @@ Il foglio di viaggio deve contenere almeno le seguenti indicazioni:
 
 <sup>3</sup> Sono fatte salve le deroghe previste dagli accordi internazionali.
 
-<sup>4</sup> I Cantoni provvedono a istituire fermate adeguate e ne assicurano il collegamento al trasporto pubblico.
+<sup>4</sup> I Cantoni provvedono a istituire fermate adeguate e a collegarle al trasporto pubblico.[^30]
 
 <sup>5</sup> D’intesa con le autorità interessate, l’UFT può stabilire i valichi di frontiera che devono essere utilizzati.
 
@@ -364,12 +382,12 @@ Le imprese di trasporto svizzere ed estere devono ripartire fra di loro la prest
 L’autorizzazione può essere rilasciata soltanto se:
 
 - a. l’impresa garantisce il rispetto delle disposizioni legali;
-- b.[^21] ...
-- c.[^22] non è gravemente pregiudicata l’esistenza, sui tratti diretti interessati, di un’offerta di trasporto comparabile coperta da uno o più contratti di pubblico servizio;
-- d.[^23] ...
+- b.[^31] ...
+- c.[^32] non è gravemente pregiudicata l’esistenza, sui tratti diretti interessati, di un’offerta comparabile coperta da uno o più contratti di pubblico servizio;
+- d.[^33] ...
 - e. le corse sono effettuate con i veicoli direttamente a disposizione dell’impresa;
 - f. nel trasporto esiste una cooperazione tra le imprese svizzere e quelle estere; sono fatte salve le deroghe previste dagli accordi internazionali;
-- g. tutte le imprese partecipanti dispongono di un’assicurazione minima conformemente all’articolo 3 dell’ordinanza del 20 novembre 1959[^24] sull’assicurazione dei veicoli, che si applica in tutti gli Stati interessati;
+- g. tutte le imprese partecipanti dispongono di un’assicurazione minima conformemente all’articolo 3 dell’ordinanza del 20 novembre 1959[^34] sull’assicurazione dei veicoli, che si applica in tutti gli Stati interessati;
 - h. tutte le imprese partecipanti sono iscritte nel registro delle persone soggette all’imposta sul valore aggiunto;
 - i. l’effettuazione del servizio di trasporto può avvenire in conformità con le disposizioni concernenti i tempi di guida e di riposo dei conducenti.
 
@@ -393,7 +411,7 @@ L’articolo 44 si applica per analogia al rinnovo e alla modifica delle autoriz
 
 <sup>4</sup> L’impresa deve comunicare alla clientela e al pubblico la cessazione del servizio di trasporto.
 
-###### Art. 47[^25] Ritiro dell’autorizzazione (art. 9 cpv. 3 lett. b LTV)
+###### Art. 47[^35] Ritiro dell’autorizzazione (art. 9 cpv. 3 lett. b LTV)
 
 Il DATEC ritira l’autorizzazione se non sono più soddisfatte le condizioni per il rilascio.
 
@@ -451,9 +469,9 @@ La lista deve contenere almeno le seguenti indicazioni:
 
 <sup>2</sup> Le imprese appongono l’itinerario in modo ben visibile sul veicolo.
 
-###### Art. 52a[^26] Diritti dei disabili e delle persone a mobilità ridotta nel servizio di linea internazionale con autobus autorizzato (art. 8 cpv. 2 LTV)
+###### Art. 52a[^36] Diritti dei disabili e delle persone a mobilità ridotta nel servizio di linea internazionale con autobus autorizzato (art. 8 cpv. 2 LTV)
 
-I diritti dei disabili e delle persone a mobilità ridotta nel servizio di linea internazionale con autobus autorizzato sono retti dagli articoli 9–17 del regolamento (UE) n. 181/2011[^27].
+I diritti dei disabili e delle persone a mobilità ridotta nel servizio di linea internazionale con autobus autorizzato sono retti dagli articoli 9–17 del regolamento (UE) n. 181/2011[^37].
 
 ###### Art. 53 Veicoli
 
@@ -465,7 +483,7 @@ I diritti dei disabili e delle persone a mobilità ridotta nel servizio di linea
 
 Le disposizioni concernenti l’immatricolazione di veicoli per le offerte di trasporto concessionarie di cui agli articoli 24–29 si applicano per analogia alle offerte di trasporto internazionale con i battelli.
 
-###### Art. 55[^28] Competenza
+###### Art. 55[^38] Competenza
 
 <sup>1</sup> Il DATEC è competente per il rilascio, la revoca e il ritiro delle autorizzazioni.
 
@@ -475,7 +493,7 @@ Le disposizioni concernenti l’immatricolazione di veicoli per le offerte di tr
 
 ## Sezione 1: Trasporto di viaggiatori nel traffico concessionario e nel trasporto internazionale autorizzato
 
-###### Art. 55a[^29] Obblighi relativi alle tariffe (art. 15 LTV)
+###### Art. 55a[^39] Obblighi relativi alle tariffe (art. 15 LTV)
 
 <sup>1</sup> Le tariffe sono determinate in particolare in base alla distanza, al comfort dei veicoli, all’attrattiva dell’offerta e alle coincidenze.
 
@@ -483,7 +501,7 @@ Le disposizioni concernenti l’immatricolazione di veicoli per le offerte di tr
 
 <sup>3</sup> Nel caso di titoli di trasporto validi solo su determinate tratte e vincolati a una o più corse, dev’essere possibile modificarne la validità mediante il pagamento di un adeguato supplemento.
 
-###### Art. 55b[^30] Obbligo d’informazione (art. 15a LTV)
+###### Art. 55b[^40] Obbligo d’informazione (art. 15a LTV)
 
 <sup>1</sup>
 
@@ -510,13 +528,15 @@ Nel traffico concessionario le imprese forniscono le seguenti informazioni duran
 - d. principali coincidenze;
 - e. indicazioni sulla sicurezza.
 
-###### Art. 55c[^31] Reclami (art. 18 cpv. 1 lett. c LTV)
+<sup>3</sup> Le imprese devono elaborare congiuntamente uno standard settoriale relativo all’obbligo d’informazione e sottoporlo all’UFT per approvazione.[^41]
+
+###### Art. 55c[^42] Reclami (art. 18 cpv. 1 lett. c LTV)
 
 <sup>1</sup> Le imprese istituiscono una procedura per il trattamento dei reclami connessi con i loro obblighi e con i diritti dei viaggiatori. Indicano ai viaggiatori come possono presentare un reclamo.
 
 <sup>2</sup> Il viaggiatore può presentare il reclamo a una qualsiasi impresa coinvolta nel viaggio. Entro un mese dalla presentazione del reclamo l’impresa interessata fornisce una risposta motivata. In casi eccezionali giustificati informa il viaggiatore della data alla quale può aspettarsi la risposta; quest’ultima deve allora essere fornita entro tre mesi dalla presentazione del reclamo.
 
-###### Art. 55d[^32] Rapporto sulla qualità del servizio (art. 18 cpv. 1 lett. c LTV)
+###### Art. 55d[^43] Rapporto sulla qualità del servizio (art. 18 cpv. 1 lett. c LTV)
 
 Le imprese pubblicano ogni anno, congiuntamente alla relazione annuale, un rapporto sulla qualità del servizio nel trasporto internazionale di viaggiatori. Nel rapporto riferiscono su:
 
@@ -527,20 +547,25 @@ Le imprese pubblicano ogni anno, congiuntamente alla relazione annuale, un rappo
 - e. grado di soddisfazione della clientela;
 - f. trattamento dei reclami, rimborsi e indennizzi per il prezzo del trasporto.
 
-###### Art. 56[^33] Trasporto diretto nel traffico concessionario (art. 16 LTV)
+###### Art. 56[^44] Servizio diretto[^45] nel traffico concessionario (art. 16 LTV)
 
-<sup>1</sup> Il trasporto diretto può estendersi anche solo a parti del territorio nazionale o a singoli agglomerati e regioni all’interno e all’esterno di organizzazioni ai sensi dell’articolo 17 LTV.
+<sup>1</sup> Il servizio diretto può estendersi anche solo a parti del territorio nazionale o a singoli agglomerati e regioni all’interno e all’esterno di organizzazioni ai sensi dell’articolo 17 LTV.
 
-<sup>2</sup> Le imprese devono offrire il trasporto diretto nel traffico regionale viaggiatori ordinato in virtù dell’articolo 28 capoverso 1 LTV e nel traffico a lunga distanza.
+<sup>2</sup> Le imprese devono offrire il servizio diretto o nel traffico regionale viaggiatori ordinato in virtù dell’articolo 28 capoverso 1 LTV e nel traffico a lunga distanza.
 
-<sup>3</sup>
+<sup>3</sup> Nell’ambito del restante traffico concessionario, le imprese devono offrire il servizio diretto se il vantaggio per i viaggiatori supera il dispendio economico per le imprese.[^46]
 
-Nell’ambito del restante traffico concessionario, le imprese devono offrire il trasporto diretto se:
+<sup>4</sup> La concessione stabilisce per quali linee dei trasporti a lunga distanza, regionali e locali non deve essere offerto il servizio diretto.
 
-- a. le condizioni tecniche lo permettono;
-- b. il vantaggio per i viaggiatori supera il dispendio economico per le imprese.
+###### Art. 56a[^47] Piattaforma comune di distribuzione (art. 17a LTV)
 
-<sup>4</sup> La concessione stabilisce per quali linee dei trasporti a lunga distanza, regionali e locali non deve essere offerto il trasporto diretto.
+<sup>1</sup> Le imprese di cui all’articolo 17*a* capoverso 1 LTV gestiscono congiuntamente i sistemi necessari per la fornitura di prestazioni di prenotazione, vendita, conteggio e ripartizione delle entrate come pure per le funzioni di controllo (piattaforma di distribuzione) e li sviluppano ulteriormente in funzione delle esigenze.
+
+<sup>2</sup> Le imprese che offrono il servizio diretto secondo l’articolo 16 LTV devono aderire alla piattaforma di distribuzione. Ad altre imprese va concessa l’adesione a condizioni non discriminatorie.
+
+<sup>3</sup> La piattaforma di distribuzione comprende almeno la gamma di titoli di trasporto del servizio diretto di cui all’articolo 16 capoverso 1 LTV.
+
+<sup>4</sup> I dati tecnici e personali necessari per la distribuzione comprendono in particolare gamme di titoli di trasporto, tariffe, dati della clientela, prestazioni richieste dalla stessa e dati di controllo.
 
 ###### Art. 57 Titolo di trasporto (art. 19 e 20 LTV)
 
@@ -566,23 +591,46 @@ Nel servizio di linea internazionale con autobus soggetto ad autorizzazione fede
 
 <sup>2</sup> Sono fatte salve le deroghe previste dagli accordi internazionali.
 
-###### Art. 58a[^34] Sistemi d’informazione sui viaggiatori senza titolo di trasporto valido: trattamento dei dati, accesso e sicurezza dei dati (art. 20a LTV)
+###### Art. 58a[^48] Sistemi d’informazione sui viaggiatori senza titolo di trasporto valido: trattamento di dati, accesso e sicurezza dei dati (art. 20, 20a LTV)
 
-<sup>1</sup> Nei sistemi d’informazione sui viaggiatori senza titolo di trasporto valido possono essere trattati nome e cognome, data di nascita, luogo d’origine o di nascita, indirizzo e qualsiasi altro dato risultante dai documenti presentati e necessario per l’identificazione dei viaggiatori stessi.
+<sup>1</sup>
 
-<sup>2</sup> I dati possono essere consultati e trattati soltanto dalle persone che li necessitano per riscuotere un supplemento o identificare un viaggiatore.
+Nei sistemi d’informazione, per quanto necessario per garantire il supplemento secondo l’articolo 20 LTV, la riscossione e il contrasto degli abusi le imprese possono trattare i seguenti dati personali di viaggiatori senza titolo di trasporto valido:
 
-<sup>3</sup> Chiunque è messo a conoscenza di mutazioni, deve rettificare senza indugio i dati in suo possesso.
+- a. cognome;
+- b. nome;
+- c. data di nascita;
+- d. luogo d’origine o di nascita;
+- e. lingua e nazionalità;
+- f. tipo e numero di documento d’identificazione;
+- g. numero di telefono;
+- h. dati di cui alle lettere a–g risultanti da foto dei documenti presentati dai viaggiatori;
+- i. indirizzo;
+- j. indirizzo e-mail;
+- k. dati sulla solvibilità dei viaggiatori che non pagano entro 30 giorni il supplemento richiesto, come la fase di diffida, lo stato dell’esecuzione, la presenza di attestati di carenza beni;
+- l. mezzo di pagamento;
+- m. verbali di controllo del titolo di trasporto, luogo e momento del controllo;
+- n. documenti utili a dimostrare un reato.
 
-<sup>4</sup> Se i dati sono resi accessibili mediante procedura di richiamo, il gestore del sistema d’informazione e l’impresa richiamante devono garantire che i dati stessi possano essere richiamati soltanto dalle persone che li necessitano per riscuotere il supplemento o identificare un viaggiatore.
+<sup>2</sup> Al fine di contrastare gli abusi il trattamento dei dati sul percorso è consentito per un massimo di 30 giorni se ciò è necessario per individuare usi plurimi non ammessi.
 
-###### Art. 58b[^35] Sistemi d’informazione sui viaggiatori senza titolo di trasporto valido: accesso e rettifica (art. 20a LTV)
+<sup>3</sup> Nel caso di viaggiatori minorenni o privi dell’esercizio della capacità civile possono essere trattati i dati di cui al capoverso 1 del rappresentante legale.
 
-<sup>1</sup> Se una persona chiede l’accesso ai propri dati contenuti in un sistema d’informazione sui viaggiatori senza titolo di trasporto valido, deve presentare una domanda al gestore del sistema d’informazione nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022[^36] sulla protezione dei dati. La pretesa del diritto alla rettifica è retta dall’articolo 41 della legge federale del 25 settembre 2020[^37] sulla protezione dei dati.[^38]
+<sup>4</sup> I dati di cui all’articolo 20*a* capoverso 2 lettera e LTV comprendono anche le sentenze cresciute in giudicato concernenti procedimenti penali o sanzioni riguardanti viaggi senza titolo di trasporto valido, se necessarie per far valere una pretesa.
+
+<sup>5</sup> I dati di cui al capoverso 1 possono essere consultati e trattati soltanto dalle persone che li necessitano per riscuotere un supplemento o identificare un viaggiatore.
+
+<sup>6</sup> Chiunque è messo a conoscenza di mutazioni di dati, deve rettificare senza indugio quelli in suo possesso.
+
+<sup>7</sup> Se i dati sono resi accessibili mediante procedura di richiamo, il gestore del sistema d’informazione e l’impresa richiamante devono garantire che i dati stessi possano essere richiamati soltanto dalle persone che li necessitano per riscuotere il supplemento o identificare un viaggiatore.
+
+###### Art. 58b[^49] Sistemi d’informazione sui viaggiatori senza titolo di trasporto valido: accesso e rettifica (art. 20a LTV)
+
+<sup>1</sup> Se una persona chiede l’accesso ai propri dati contenuti in un sistema d’informazione sui viaggiatori senza titolo di trasporto valido, deve presentare una domanda al gestore del sistema d’informazione nella forma prevista dall’articolo 16 dell’ordinanza del 31 agosto 2022[^50] sulla protezione dei dati. La pretesa del diritto alla rettifica è retta dall’articolo 41 della legge federale del 25 settembre 2020[^51] sulla protezione dei dati.[^52]
 
 <sup>2</sup> Il gestore del sistema d’informazione deve verificare almeno una volta al mese se vi sono dati da cancellare secondo l’articolo 20*a* capoverso 4 lettera b LTV.
 
-###### Art. 59 Esclusione dal trasporto in generale (art. 12 cpv. 2 LTV)[^39]
+###### Art. 59 Esclusione dal trasporto in generale (art. 12 cpv. 2 LTV)[^53]
 
 <sup>1</sup>
 
@@ -608,11 +656,8 @@ Un pericolo per terzi può essere dato in particolare dal fatto che la persona i
 - b. ha percorso un pendio esposto al pericolo di valanghe;
 - c. non ha rispettato i segnali di istruzione e di divieto relativi alla sicurezza;
 - d. si è opposta agli ordini sulla sicurezza degli agenti dei servizi di vigilanza e di soccorso.
-- b. chiedere il trasporto gratuito per sé e per i bagagli fino alla stazione di partenza con la prima corsa adatta come pure il rimborso degli importi pagati;
-- c. proseguire il viaggio con la prossima corsa adatta; se necessario, l’impresa deve modificare il titolo di trasporto (proroga della validità, cambiamento d’itinerario, validazione per una classe superiore o una categoria diversa di veicoli), senza chiedere un sovrapprezzo;
-- d. acconsentire al proseguimento del viaggio con un altro vettore di trasporto.
 
-###### Art. 61[^40] Indennizzo per il prezzo del trasporto (art. 8 cpv. 2 e art. 21b LTV)
+###### Art. 61[^54] Indennizzo per il prezzo del trasporto (art. 8 cpv. 2 e art. 21b LTV)
 
 <sup>1</sup> L’indennizzo nel traffico concessionario e nel traffico internazionale ferroviario autorizzato ammonta almeno al 25 per cento del prezzo del trasporto pagato in caso di ritardo superiore a 60 minuti e almeno al 50 per cento in caso di ritardo superiore a 120 minuti.
 
@@ -631,7 +676,7 @@ I viaggiatori non hanno diritto all’indennizzo se:
 
 <sup>6</sup> Il ritardo nel trasporto a fune o nella navigazione concessionari non dà diritto a un indennizzo.
 
-###### Art. 61a[^41] Assistenza ai viaggiatori (art. 8 cpv. 2 e art. 21c LTV)
+###### Art. 61a[^55] Assistenza ai viaggiatori (art. 8 cpv. 2 e art. 21c LTV)
 
 <sup>1</sup> In caso di ritardo alla partenza o all’arrivo nel traffico concessionario e nel traffico internazionale ferroviario autorizzato l’impresa informa senza indugio i viaggiatori della situazione e dell’orario previsto di partenza e di arrivo.
 
@@ -644,7 +689,7 @@ In caso di ritardo superiore a 60 minuti i viaggiatori ricevono inoltre gratuita
 
 <sup>3</sup> Se il treno è bloccato sui binari o se per altri motivi il viaggio non può più essere proseguito, l’impresa organizza quanto prima un trasporto dei viaggiatori a un luogo di partenza alternativo o alla destinazione finale della corsa.
 
-###### Art. 61b[^42] Diritto a proseguire il viaggio e al rimborso del prezzo del trasporto nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
+###### Art. 61b[^56] Diritto a proseguire il viaggio e al rimborso del prezzo del trasporto nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
 
 <sup>1</sup>
 
@@ -661,18 +706,18 @@ L’impresa che nel servizio di linea internazionale con autobus prevede ragione
 
 <sup>5</sup> L’impresa rimborsa il prezzo del trasporto entro 14 giorni dal momento in cui è stato fatto valere il diritto. Rimborsa il prezzo del trasporto integrale se il viaggio non serve più allo scopo originario del viaggiatore. In caso di abbonamenti il rimborso è pari alla corrispondente percentuale del costo completo dell’abbonamento. Il rimborso è corrisposto in denaro, salvo che il viaggiatore accetti un’altra forma.
 
-###### Art. 61c[^43] Assistenza in caso d’incidente nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
+###### Art. 61c[^57] Assistenza in caso d’incidente nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
 
 Nel servizio di linea internazionale con autobus in caso d’incidente l’impresa presta assistenza ragionevole e proporzionata alle esigenze pratiche immediate del viaggiatore a seguito dell’incidente stesso. Tale assistenza comprende, ove necessario, alloggio, vitto, indumenti, trasporto e prima assistenza. Per ciascun viaggiatore, l’impresa può limitare il costo complessivo dell’alloggio a 100 franchi a notte, per un massimo di due notti.
 
-###### Art. 61d[^44] Assistenza in caso di cancellazione della corsa o ritardo alla partenza nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
+###### Art. 61d[^58] Assistenza in caso di cancellazione della corsa o ritardo alla partenza nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)
 
 Nel servizio di linea internazionale con autobus, in caso di cancellazione o ritardo alla partenza superiore a 90 minuti di una corsa la cui durata prevista supera le tre ore, l’impresa offre al viaggiatore gratuitamente:
 
 - a. vitto in quantità adeguata in funzione dei tempi di attesa, sempre che sia disponibile sull’autobus o nella stazione o fermata o possa essere ragionevolmente fornito;
 - b. sistemazione in albergo o in altro alloggio, nonché assistenza nell’organizzazione del trasporto tra la stazione o fermata e il luogo di alloggio, qualora risulti necessario un soggiorno di una o più notti. Per ciascun viaggiatore, l’impresa può limitare il costo complessivo dell’alloggio a 100 franchi a notte, per un massimo di due notti.
 
-###### Art. 61e[^45] Pagamento anticipato in caso di decesso (art. 44a LTV)
+###### Art. 61e[^59] Pagamento anticipato in caso di decesso (art. 44a LTV)
 
 Il pagamento anticipato in caso di decesso ammonta a un minimo di 40 000 franchi per viaggiatore.
 
@@ -680,13 +725,17 @@ Il pagamento anticipato in caso di decesso ammonta a un minimo di 40 000 franchi
 
 Le tariffe disciplinano quali oggetti possono essere portati come bagagli a mano.
 
+###### Art. 62a[^60] Biciclette a bordo nel trasporto ferroviario internazionale (art. 23a LTV)
+
+Le disposizioni che consentono ai viaggiatori di portare a bordo biciclette nel traffico viaggiatori ferroviario transfrontaliero a lunga distanza si rifanno all’articolo 6 del regolamento (UE) 2021/782[^61].
+
 ###### Art. 63 Bagagli a mano esclusi (art. 23 cpv. 1 LTV)
 
 <sup>1</sup>
 
 Non possono essere portati come bagagli a mano:
 
-- a.[^46] le materie e gli oggetti il cui trasporto è vietato, in particolare in base all’ordinanza del 29 novembre 2002[^47] concernente il trasporto di merci pericolose su strada (SDR);
+- a.[^62] le materie e gli oggetti il cui trasporto è vietato, in particolare in base all’ordinanza del 29 novembre 2002[^63] concernente il trasporto di merci pericolose su strada (SDR);
 - b. le cose che non soddisfano le disposizioni tariffali su massa, dimensioni e imballaggio;
 - c. animali viventi; è fatto salvo il capoverso 3;
 - d. le cose che recano incomodo agli altri viaggiatori o che possono provocare danni.
@@ -703,7 +752,7 @@ Non possono essere portati come bagagli a mano:
 
 Non possono essere inviati come bagagli:
 
-- a. [^48] le materie e gli oggetti il cui trasporto è vietato, in particolare in base alla SDR[^49];
+- a. [^64] le materie e gli oggetti il cui trasporto è vietato, in particolare in base alla SDR[^65];
 - b. le cose che non soddisfano le disposizioni tariffali su massa, dimensioni e imballaggio;
 - c. animali viventi.
 
@@ -715,7 +764,7 @@ Non possono essere inviati come bagagli:
 
 <sup>2</sup> L’impresa può escludere il trasporto di bagagli da determinate corse.
 
-###### Art. 66 Trasporto di bagagli nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)[^50]
+###### Art. 66 Trasporto di bagagli nel servizio di linea internazionale con autobus (art. 8 cpv. 2 LTV)[^66]
 
 <sup>1</sup> Nel servizio di linea internazionale con autobus soggetto ad autorizzazione federale possono essere trasportati solo i bagagli a mano e i bagagli dei passeggeri che viaggiano con la stessa corsa.
 
@@ -732,7 +781,7 @@ Non possono essere inviati come bagagli:
 Nel servizio di linea internazionale con autobus i viaggiatori hanno diritto a un risarcimento o rimborso per la perdita o il danneggiamento del bagaglio in seguito a un incidente. L’impresa risarcisce o rimborsa esclusivamente:
 
 - a. il danno comprovato, tuttavia per un massimo di 2000 franchi per unità di bagaglio; e
-- b. il prezzo di trasporto, i dazi ed eventuali altri importi pagati dal viaggiatore per i bagagli persi.[^51]
+- b. il prezzo di trasporto, i dazi ed eventuali altri importi pagati dal viaggiatore per i bagagli persi.[^67]
 
 ###### Art. 67 Termine di riconsegna nel traffico concessionario (art. 26 cpv. 3 LTV)
 
@@ -860,9 +909,9 @@ Le imprese permettono lo svolgimento di controlli intesi a garantire che i trasp
 
 <sup>4</sup> Le interruzioni dell’esercizio impreviste, segnatamente in caso di calamità naturali o incidenti, devono essere annunciate immediatamente all’UFT e alla clientela interessata.
 
-<sup>5</sup> Per il resto, si applica l’ordinanza del 28 giugno 2000[^52] concernente le inchieste sugli infortuni.
+<sup>5</sup> Per il resto, si applica l’ordinanza del 28 giugno 2000[^68] concernente le inchieste sugli infortuni.
 
-###### Art. 78a[^53] Relazione sull’applicazione dei diritti dei passeggeri nel servizio di linea internazionale con autobus (art. 52 LTV)
+###### Art. 78a[^69] Relazione sull’applicazione dei diritti dei passeggeri nel servizio di linea internazionale con autobus (art. 52 LTV)
 
 L’UFT pubblica ogni due anni un rapporto sull’applicazione degli articoli 52*a*, 55*b*, 61*b–*61*d* e 66 nei due anni civili precedenti. Il rapporto contiene in particolare statistiche relative ai reclami e alle sanzioni irrogate.
 
@@ -877,9 +926,36 @@ Ai fini della pianificazione dei trasporti, l’UFT può chiedere alle imprese i
 - c. luoghi di partenza e di destinazione dei viaggiatori;
 - d. numero di corse;
 - e. tipo di veicoli;
-- f. ripartizione territoriale degli abbonamenti.
+- f. ripartizione territoriale dei titoli di trasporto.[^70]
 
 <sup>2</sup> I dati possono essere utilizzati anche da altri Uffici federali e dai Cantoni a fini statistici e di studio.
+
+###### Art. 79a[^71] Trattamento dei dati da parte delle imprese (art. 54 LTV)
+
+<sup>1</sup>
+
+Per garantire i ricavi del prezzo del trasporto secondo l’articolo 54 LTV, oltre ai dati di cui all’articolo 54 capoverso 2 LTV le imprese possono trattare i seguenti dati personali di viaggiatori con un titolo di trasporto personale:
+
+- a. cognome;
+- b. nome;
+- c. data di nascita;
+- d. foto;
+- e. indirizzo, dal certificato di domicilio o dall’atto dello stato civile;
+- f. rapporto di filiazione o affiliazione;
+- g. numero di telefono, se il viaggiatore lo ha reso noto all’impresa su base volontaria;
+- h. indirizzo e-mail, se il viaggiatore lo ha reso noto all’impresa su base volontaria;
+- i. dati sulla solvibilità, previo consenso del viaggiatore;
+- j. mezzo di pagamento.
+
+<sup>2</sup> Nel caso di viaggiatori minorenni o privi dell’esercizio della capacità civile possono essere trattati i dati personali di cui al capoverso 1 del rappresentante legale.
+
+<sup>3</sup>
+
+Le imprese devono verbalizzare il trattamento dei dati personali:
+
+- a. nell’ambito in cui hanno potere di disporre;
+- b. in relazione alla riscossione del supplemento secondo gli articoli 20 e 20*a* LTV;
+- c. nel campo di applicazione della direttiva (UE) 2016/680[^72].
 
 ###### Art. 80 Elenchi
 
@@ -916,12 +992,12 @@ L’UFT può in particolare:
 
 Sono abrogate le seguenti ordinanze:
 
-- 1. ordinanza del 25 novembre 1998[^54] sulla concessione per il trasporto di viaggiatori,
-- 2. ordinanza del 5 novembre 1986[^55] sul trasporto pubblico.
+- 1. ordinanza del 25 novembre 1998[^73] sulla concessione per il trasporto di viaggiatori,
+- 2. ordinanza del 5 novembre 1986[^74] sul trasporto pubblico.
 
 ###### Art. 83 Modifica del diritto vigente
 
-...[^56]
+...[^75]
 
 ###### Art. 84 Disposizioni transitorie
 
@@ -980,7 +1056,7 @@ Le domande di concessione per i battelli devono contenere, oltre a quanto menzio
 
 Le domande di concessione per le ferrovie devono contenere, oltre a quanto menzionato nel numero I:
 
-- a. l’attestazione del diritto di utilizzare l’infrastruttura ferroviaria conformemente agli articoli 8*c* e 8*d* della legge federale del 20 dicembre 1957[^57] sulle ferrovie o all’articolo 3 dell’ordinanza del 25 novembre 1998[^58] concernente l’accesso alla rete ferroviaria;
+- a. l’attestazione del diritto di utilizzare l’infrastruttura ferroviaria conformemente agli articoli 8*c* e 8*d* della legge federale del 20 dicembre 1957[^76] sulle ferrovie o all’articolo 3 dell’ordinanza del 25 novembre 1998[^77] concernente l’accesso alla rete ferroviaria;
 - b. la quota del fatturato che l’impresa è disposta a versare come contributo di copertura conformemente all’articolo 20 capoverso 2 lettera b dell’ordinanza del 25 novembre 1998 concernente l’accesso alla rete ferroviaria.
 
 # VI
@@ -1008,59 +1084,78 @@ Le domande di concessione per le ferrovie devono contenere, oltre a quanto menzi
 
 [^1]: RS 745.1
 [^2]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
-[^3]: RS 700
+[^3]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
 [^4]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
 [^5]: La correzione del 5 apr. 2016 concerne soltanto il testo francese (RU 2016 1077).
 [^6]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
 [^7]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
 [^8]: RS 745.16
-[^9]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^10]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-[^11]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
+[^9]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^10]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^11]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
 [^12]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-[^13]: Abrogato dal n. III dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
+[^13]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
 [^14]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-[^15]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-[^16]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^17]: Abrogato dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, con effetto dal 1° lug. 2020 (RU 2020 1915).
+[^15]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^16]: Introdotta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, con effetto dal 1° gen. 2025 (RU 2024 609).
+[^17]: Abrogato dal n. III dell’O del 2 set. 2015, con effetto dal 1° ott. 2015 (RU 2015 3167).
 [^18]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-[^19]: Abrogato dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, con effetto dal 1° lug. 2020 (RU 2020 1915).
-[^20]: Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-[^21]: Abrogata dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3217).
-[^22]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
-[^23]: Abrogata dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3217).
-[^24]: RS 741.31
-[^25]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^26]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^27]: Regolamento (UE) n. 181/2011 del Parlamento europeo e del Consiglio, del 16 febbraio 2011, relativo ai diritti dei passeggeri nel trasporto effettuato con autobus e che modifica il regolamento (CE) n. 2006/2004, versione della GU L 55 del 28.2.2011, pag. 1.
-[^28]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
-[^29]: Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-[^30]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^31]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^32]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^33]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
-[^34]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
-[^35]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
-[^36]: RS 235.11
-[^37]: RS 235.1
-[^38]: Nuovo testo giusta l’all. 2 n. II 83 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^39]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512)
-[^40]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^41]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^19]: Originario art. 20.
+[^20]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^21]: Originario art. 19.
+[^22]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609). Di detta mod. é tenuto conto in tutto il presente testo.
+[^23]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
+[^24]: Abrogato dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, con effetto dal 1° lug. 2020 (RU 2020 1915).
+[^25]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^26]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
+[^27]: Abrogato dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, con effetto dal 1° lug. 2020 (RU 2020 1915).
+[^28]: Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
+[^29]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, con effetto dal 1° gen. 2025 (RU 2024 609).
+[^30]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^31]: Abrogata dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3217).
+[^32]: Nuovo testo giusta il n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
+[^33]: Abrogata dal n. I dell’O del 2 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3217).
+[^34]: RS 741.31
+[^35]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^36]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^37]: Regolamento (UE) n. 181/2011 del Parlamento europeo e del Consiglio, del 16 febbraio 2011, relativo ai diritti dei passeggeri nel trasporto effettuato con autobus e che modifica il regolamento (CE) n. 2006/2004, versione della GU L 55 del 28.2.2011, pag. 1.
+[^38]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° lug. 2020 (RU 2020 1915).
+[^39]: Introdotto dal n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
+[^40]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^41]: Introdotto dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
 [^42]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
 [^43]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^44]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^45]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^46]: Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
-[^47]: RS 741.621
-[^48]: Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
-[^49]: RS 741.621
-[^50]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^51]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^52]: [RU 2000 2103, 2006 4705 II 68, 2011 4573 art. 2 lett. b 4575. RU 2015 215 art. 59. n. 2]. Vedi ora l’O del 17 dic. 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti (RS 742.161).
-[^53]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
-[^54]: [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547]
-[^55]: [RU 1986 1991; 1994 1848, 2714; 1996 3035; 1999 719; 2004 2697]
-[^56]: La mod. può essere consultata alla RU 2009 6027.
-[^57]: RS 742.101
-[^58]: RS 742.122
+[^44]: Nuovo testo giusta il n. I dell’O del 29 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1695).
+[^45]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609). Di detta mod. é tenuto conto in tutto il presente testo.
+[^46]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la pre-sentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^47]: Introdotto dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^48]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217). Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^49]: Introdotto dal n. I dell’O del 2 set. 2015, in vigore dal 1° gen. 2016 (RU 2015 3217).
+[^50]: RS 235.11
+[^51]: RS 235.1
+[^52]: Nuovo testo giusta l’all. 2 n. II 83 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^53]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512)
+[^54]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^55]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^56]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^57]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^58]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^59]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^60]: Introdotto dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^61]: Regolamento (UE) 2021/782 del Parlamento europeo e del Consiglio, del 29 aprile 2021, relativo ai diritti e agli obblighi dei passeggeri nel trasporto ferroviario (rifusione), GU L 172 del 17.05.21, pag. 1
+[^62]: Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^63]: RS 741.621
+[^64]: Nuovo testo giusta l’all. n. II 7 dell’O del 25 mag. 2016 sul trasporto di merci, in vigore dal 1° lug. 2016 (RU 2016 1859).
+[^65]: RS 741.621
+[^66]: Nuovo testo giusta il n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^67]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^68]: [RU 2000 2103, 2006 4705 II 68, 2011 4573 art. 2 lett. b 4575. RU 2015 215 art. 59. n. 2]. Vedi ora l’O del 17 dic. 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti (RS 742.161).
+[^69]: Introdotto dal n. I 8 dell’O del 13 mag. 2020 sull’organizzazione dell’infrastruttura ferroviaria, in vigore dal 1° gen. 2021 (RU 2020 1915).
+[^70]: Nuovo testo giusta dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazione dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^71]: Introdotto dall’all.4 n. II 1 dell’O del 16 ott. 2024 sulle indennità e la presentazio-ne dei conti nel traffico regionale viaggiatori, in vigore dal 1° gen. 2025 (RU 2024 609).
+[^72]: Direttiva (UE) 2016/680 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativa alla protezione delle persone fisiche con riguardo al trattamento dei dati personali da parte delle autorità competenti a fini di prevenzione, indagine, accertamento e perseguimento di reati o esecuzione di sanzioni penali, nonché alla libera circolazione di tali dati e che abroga la decisione quadro 2008/977/GAI del Consiglio, versione della GU L 119 del 4.5.2016, pag. 89.
+[^73]: [RU 1999 721, 2000 2103 all. n. II 5, 2005 1167 all. n. II 5, 2008 3547]
+[^74]: [RU 1986 1991; 1994 1848, 2714; 1996 3035; 1999 719; 2004 2697]
+[^75]: La mod. può essere consultata alla RU 2009 6027.
+[^76]: RS 742.101
+[^77]: RS 742.122
