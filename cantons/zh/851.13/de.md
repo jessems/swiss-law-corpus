@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.13"
 title: "Asylfürsorgeverordnung"
 lang: "de"
-version: "2020-08-01"
-source: "https://zh.odat.ch/cc/851.13-110.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/851.13-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -51,6 +51,8 @@ Als Asylsuchende im Sinne dieser Verordnung gelten
 - c. das Verhalten der oder des Asylsuchenden im Asylverfahren,
 - d. das Verhalten der oder des Asylsuchenden gegenüber den zuständigen Behörden und Organisationen.
 
+<sup>3</sup> Für Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene beträgt der Grundbedarf für den Lebensunterhalt mindestens 70% des Grundbedarfs der einheimischen Bevölkerung.[^7]
+
 ###### § 4 Vollzug
 
 Das kantonale Sozialamt vollzieht die dem Kanton in der Betreuung, Unterbringung und Unterstützung der Asylsuchenden übertragenen Aufgaben. Vorbehalten bleibt die Zuständigkeit des Amtes für Jugend und Berufsberatung gemäss § 13.
@@ -77,7 +79,7 @@ Die Sicherheitsdirektion[^6] ist für die Aufsicht über die Betreuung, Unterbri
 
 <sup>4</sup> Der Zuweisungsentscheid kann von den Asylsuchenden nur mit der Begründung angefochten werden, er verletze den Grundsatz der Einheit der Familie.
 
-###### § 8[^7] Aufnahmequote
+###### § 8[^8] Aufnahmequote
 
 <sup>1</sup> Für Asylsuchende legt die Sicherheitsdirektion eine Aufnahmequote für die Gemeinden in Prozenten ihrer Bevölkerungszahl fest.
 
@@ -95,13 +97,13 @@ Kommt eine Gemeinde ihren Pflichten nicht nach, so ordnet das kantonale Sozialam
 
 <sup>3</sup> Die Beiträge für vorläufig Aufgenommene werden während längstens sieben Jahren ab der Einreise in die Schweiz vergütet.[^5]
 
-###### § 11[^8] Gesundheitsversorgung
+###### § 11[^9] Gesundheitsversorgung
 
 <sup>1</sup> Der Kanton sorgt für die Gesundheitsversorgung, insbesondere die Kranken- und Unfallversicherung der ganz oder teilweise sozialhilfeabhängigen Personen gemäss § 1 lit. a und b.
 
 <sup>2</sup> Die Gemeinden sorgen für die Gesundheitsversorgung, insbesondere die Kranken- und Unfallversicherung der ganz oder teilweise sozialhilfeabhängigen vorläufig Aufgenommenen.
 
-<sup>3</sup> Der Kanton und die Gemeinden können die Wahl der Versicherer und der Leistungserbringer gemäss Art. 82 a des Asylgesetzes vom 26. Juni 1998[^9] einschränken.
+<sup>3</sup> Der Kanton und die Gemeinden können die Wahl der Versicherer und der Leistungserbringer gemäss Art. 82 a des Asylgesetzes vom 26. Juni 1998[^10] einschränken.
 
 ###### § 12 Asylsuchende mit besonderen Bedürfnissen
 
@@ -109,9 +111,9 @@ Kommt eine Gemeinde ihren Pflichten nicht nach, so ordnet das kantonale Sozialam
 
 <sup>2</sup> Die Unterbringung und Betreuung in einer Einrichtung für besondere Bedürfnisse bewirkt keine Änderung in der Sozialhilfezuständigkeit.
 
-###### § 13[^10] Unbegleitete minderjährige Asylsuchende
+###### § 13[^11] Unbegleitete minderjährige Asylsuchende
 
-Das Amt für Jugend und Berufsberatung erfüllt die Aufgaben nach Art. 7 Abs. 2<sup>quater</sup> und 2<sup>quinquies</sup> der Asylverordnung 1[^11]. Entscheide in der Kompetenz der Kindes- und Erwachsenenschutzbehörde sind vorbehalten.
+Das Amt für Jugend und Berufsberatung erfüllt die Aufgaben nach Art. 7 Abs. 2<sup>quater</sup> und 2<sup>quinquies</sup> der Asylverordnung 1[^12]. Entscheide in der Kompetenz der Kindes- und Erwachsenenschutzbehörde sind vorbehalten.
 
 ###### § 14 Aufgabenübertragung
 
@@ -191,16 +193,23 @@ Das Kantonale Sozialamt und die Gemeinden können die Leistungen an die vorläuf
 - I. Die Gemeinden können die Unterstützungsleistungen zugunsten der vorläufig Aufgenommenen noch längstens bis 30. Juni 2018 nach § 17 der Verordnung zum Sozialhilfegesetz vom 21. Oktober 1981 bemessen.
 - II. Die Leistungen des Kantons an die Gemeinden für Unterstützungsleistungen zugunsten von vorläufig Aufgenommenen richten sich bis zum 30. Juni 2018 nach §§ 44 und 45 des Sozialhilfegesetzes vom 14. Juni 1981.
 
+# Übergangsbestimmung zur Änderung vom 25. September 2024
+
+(OS 79, 470)
+
+Die Gemeinden wenden den Mindestbetrag für den Grundbedarf für den Lebensunterhalt gemäss § 3 Abs. 3 spätestens nach drei Monaten nach Inkrafttreten der Verordnungsänderung an.
+
 [^1]: OS 60, 168.
 [^2]: LS 851.1.
 [^3]: Fassung gemäss RRB vom 26. Oktober 2011 (OS 66, 926; ABl 2011, 3171). In Kraft seit 1. Januar 2012.
 [^4]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 500; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
 [^5]: Eingefügt durch RRB vom 25. Oktober 2017 (OS 73, 10; ABl 2017-11-03). In Kraft seit 1. März 2018.
 [^6]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^7]: Fassung gemäss RRB vom 22. August 2018 (OS 73, 442; ABl 2018-08-31). In Kraft seit 1. März 2019.
-[^8]: Fassung gemäss RRB vom 25. Oktober 2017 (OS 73, 10; ABl 2017-11-03). In Kraft seit 1. März 2018.
-[^9]: SR 142.31.
-[^10]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 380; ABl 2020-06-05). In Kraft seit 1. August 2020.
-[^11]: SR 142.311.
-[^12]: Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In Kraft seit 1. Januar 2007.
-[^13]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 620; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^7]: Eingefügt durch RRB vom 25. September 2024 (OS 79, 470; ABl 2024-11-01). In Kraft seit 1. Januar 2025.
+[^8]: Fassung gemäss RRB vom 22. August 2018 (OS 73, 442; ABl 2018-08-31). In Kraft seit 1. März 2019.
+[^9]: Fassung gemäss RRB vom 25. Oktober 2017 (OS 73, 10; ABl 2017-11-03). In Kraft seit 1. März 2018.
+[^10]: SR 142.31.
+[^11]: Fassung gemäss RRB vom 27. Mai 2020 (OS 75, 380; ABl 2020-06-05). In Kraft seit 1. August 2020.
+[^12]: SR 142.311.
+[^13]: Fassung gemäss RRB vom 25. Oktober 2006 (OS 61, 371; ABl 2006, 1493). In Kraft seit 1. Januar 2007.
+[^14]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 620; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
