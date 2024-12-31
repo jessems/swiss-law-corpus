@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "851.220"
-title: "Decreto esecutivo concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità per l’anno 2024"
+title: "Decreto esecutivo concernente la legge federale sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità per l’anno 2025"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235217/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251258/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21116"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 851.220
 Decreto esecutivo
 concernente la legge federale sulle prestazioni complementari
-all’assicurazione per la vecchiaia, i superstiti e l’invalidità per l’anno 2024
-del 6 dicembre 2023 (stato 1° gennaio 2024)
+all’assicurazione per la vecchiaia, i superstiti e l’invalidità per l’anno 2025
+del 27 novembre 2024 (stato 1° gennaio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti gli articoli 9 capoverso 1 e 10 capoverso 2 della legge federale sulle prestazioni complementari
@@ -39,12 +39,11 @@ Le spese personali degli assicurati ospiti in istituto di cura per anziani o in 
 per invalidi ammontano a:
 a) 190 franchi mensili per i beneficiari di rendita, degenti in istituto di cura per anziani;
 b) 300 franchi mensili per i beneficiari di rendita, degenti in istituto di cura per invalidi.
-Importo minimo della prestazione complementare
 Art. 4
 L'importo minimo della prestazione complementare annua ammonta a:
-a) 5'409.60 franchi per gli adulti;
-b) 4'023.60 franchi per i giovani adulti;
-c) 1'304.40 franchi per i minorenni.
+a) 5'874.00 franchi per gli adulti;
+b) 4'386.00 franchi per i giovani adulti;
+c) 1'404.00 franchi per i minorenni.
 Letti elettrici
 1I letti azionati elettricamente sono consegnati in prestito ai beneficiari di prestazioni
 Art. 5
@@ -67,11 +66,12 @@ beneficiario di prestazione complementare.
 Entrata in vigore e durata di validità
 Art. 7
 Ottenuta l’approvazione federale, il presente decreto esecutivo entra in vigore il 1°
-gennaio 2024 e resta in vigore fino al 31 dicembre 2024.
+gennaio 2025 e resta in vigore fino al 31 dicembre 2025.
+
 1
 
 851.220
 
-Pubblicato nel BU 2024, 26.
+Pubblicato nel BU 2025, 51.
 
 2
