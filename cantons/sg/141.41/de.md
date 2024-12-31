@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/248133/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Delegationsverordnung*
-vom 4. Januar 2011 (Stand 1. Juli 2024)
+vom 4. Januar 2011 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -401,6 +401,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 4
@@ -428,12 +429,12 @@ Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
-Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -476,11 +477,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
-2019-048
 2019-047
+2019-048
 2020-017
 2020-028
 2020-054
@@ -491,6 +491,7 @@ nGS-Fundstelle
 2022-059
 2022-075
 2023-072
+2024-068
 2015-020
 2018-001
 2023-072
@@ -521,6 +522,7 @@ Erlassdatum
 22.11.2022
 13.12.2022
 21.11.2023
+10.12.2024
 03.02.2015
 05.12.2017
 21.11.2023
@@ -551,6 +553,7 @@ Vollzugsbeginn
 01.12.2022
 01.03.2023
 01.01.2024
+01.01.2025
 01.01.2015
 01.01.2018
 01.01.2024
@@ -582,7 +585,6 @@ Vollzugsbeginn
 2017-017
 2018-001
 2019-089
-2020-042
 
 09.11.2021
 21.11.2023
@@ -598,7 +600,6 @@ Vollzugsbeginn
 13.12.2016
 05.12.2017
 03.12.2019
-19.05.2020
 
 01.01.2022
 01.01.2024
@@ -614,12 +615,13 @@ Vollzugsbeginn
 01.06.2017
 01.01.2018
 01.01.2020
-01.06.2020
 
 5
 
 141.41
 Bestimmung
+Anhang 8
+Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
@@ -634,30 +636,38 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-042
 2021-042
 2021-046
 2021-077
 2022-005
 2022-081
 2024-048
+2024-068
 
 Erlassdatum
+19.05.2020
 11.05.2021
 01.06.2021
 28.09.2021
 18.01.2022
 20.12.2022
 19.11.2024
+10.12.2024
 
 Vollzugsbeginn
+01.06.2020
 01.06.2021
 02.06.2021
 01.10.2021
 20.01.2022
 01.01.2023
 01.07.2024
+01.01.2025
 
 Änderungstyp
 Grunderlass
@@ -689,8 +699,6 @@ geändert
 eingefügt
 Artikeltitel geändert
 geändert
-eingefügt
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -814,16 +822,10 @@ Art. 5a
 Art. 6
 
 05.12.2017
-05.12.2017
-05.12.2017
 
-01.01.2018
-01.01.2018
 01.01.2018
 
 Art. 6, Abs. 1
-Art. 6a
-Anhang 2
 
 6
 
@@ -831,11 +833,11 @@ Anhang 2
 2018-001
 2018-001
 2018-001
-2018-001
-2018-001
 
 141.41
 Erlassdatum
+05.12.2017
+05.12.2017
 05.12.2017
 05.12.2017
 05.12.2017
@@ -881,6 +883,8 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2018
+01.01.2018
 01.07.2018
 01.01.2019
 01.01.2019
@@ -912,6 +916,8 @@ Vollzugsbeginn
 01.10.2021
 
 Bestimmung
+Art. 6a
+Anhang 2
 Anhang 3
 Anhang 3
 Anhang 4
@@ -954,26 +960,22 @@ Anhang 6
 09.11.2021
 16.11.2021
 18.01.2022
-28.06.2022
-22.11.2022
 
 01.08.2021
 01.10.2021
 01.01.2022
 01.12.2021
 20.01.2022
-01.09.2022
-01.12.2022
 
 Anhang 5
 Anhang 8
 Anhang 6
 Anhang 3
 Anhang 8
-Anhang 2
-Anhang 3
 
 Änderungstyp
+eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1015,10 +1017,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
+2018-001
+2018-001
 2018-017
 2018-001
 2018-001
@@ -1060,13 +1062,13 @@ nGS-Fundstelle
 2021-084
 2021-085
 2022-005
-2022-041
-2022-059
 
 7
 
 141.41
 Erlassdatum
+28.06.2022
+22.11.2022
 13.12.2022
 20.12.2022
 25.04.2023
@@ -1080,10 +1082,14 @@ Erlassdatum
 21.11.2023
 21.11.2023
 19.11.2024
+10.12.2024
+10.12.2024
 
 8
 
 Vollzugsbeginn
+01.09.2022
+01.12.2022
 01.03.2023
 01.01.2023
 01.06.2023
@@ -1097,8 +1103,12 @@ Vollzugsbeginn
 01.01.2024
 01.01.2024
 01.07.2024
+01.01.2025
+01.01.2025
 
 Bestimmung
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 8
 Art. 5, Abs. 1
@@ -1112,13 +1122,19 @@ Anhang 5
 Anhang 6
 Anhang 7
 Anhang 8
+Anhang 3
+Anhang 8
 
 Änderungstyp
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 geändert
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1129,6 +1145,8 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2022-041
+2022-059
 2022-075
 2022-081
 2023-031
@@ -1142,6 +1160,8 @@ nGS-Fundstelle
 2023-072
 2023-072
 2024-048
+2024-068
+2024-068
 
 141.41
 Anhang
@@ -3441,54 +3461,23 @@ Amtes für Soziales
 
 DI.A.2526
 
-Departement
-des Innern
+…
 
-Erteilung und
-Widerruf der
-Betriebsbewilligung
-für private
-Betagten- und
-Pflegeheime
+…
 
-Art. 32 des
-Sozialhilfegesetzes;
-Art. 2 und 5
-der Verordnung
-über private
-Betagten- und
-Pflegeheime
+…
 
-Leiterin oder
-Leiter der
-Abteilung
-Alter des Amtes
-für Soziales
+…
 
 DI.A.2626
 
-Departement
-des Innern
+…
 
-Erteilung und
-Entzug der
-Zulassung von
-Tages- und
-Nachtstrukturen
+…
 
-Art. 22 des
-Gesetzes über
-die Pflegefinanzierung;
-Verordnung über
-die Zulassung
-von Tages- und
-Nachtstrukturen
+…
 
-Leiterin oder
-Leiter der
-Abteilung
-Alter des Amtes
-für Soziales
+…
 
 DI.A.27
 
@@ -3526,27 +3515,6 @@ Zivilgesetzbuch
 Leiterin oder
 Leiter Rechtsdienst
 
-25	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-26 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
 DI.A.29
 
 Departement
@@ -3573,6 +3541,25 @@ im Ausland
 
 Leiterin oder
 Leiter Rechtsdienst
+
+25	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
+26	Aufgehoben durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und
+Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
 
 DI.A.3027
 
@@ -3637,27 +3624,6 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-27	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
-28	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
 DI.A.3329
 
 Departement
@@ -3681,7 +3647,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.A.3430
+DI.A.3428
 
 Departement
 des Innern
@@ -3702,7 +3668,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.A.3531
+DI.A.3530
 
 Departement
 des Innern
@@ -3718,7 +3684,33 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.A.36 29
+Nr.
+
+27	Geändert durch Art. 10 der V über die Entschädigung und den Spesenersatz bei Beistandschaften vom 11. Dezember 2012, nGS 48–47 (sGS 912.51).
+28	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
+29 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+30	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+48–37 (sGS 381.11).
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.A.36 31
 
 Departement
 des Innern
@@ -3757,30 +3749,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-29 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-30	Eingefügt durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
-Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-31	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
-48–37 (sGS 381.11).
-32	Eingefügt durch Abschnitt II des V. Nachtrags zur V über die Vergütung von Krankheitsund Behinderungskosten bei den Ergänzungsleistungen vom 13. Oktober 2020, nGS 2020084 (sGS 351.53).
-
-141.41
-Zuständige
-Dienststelle
-
-Nr.
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-DI.A.3833
+DI.A.3831
 
 Departement
 des Innern
@@ -3802,7 +3771,7 @@ Leiterin oder Leiter
 des Stabs des
 Amtes für Soziales
 
-DI.A.39 34
+DI.A.39 33
 
 Departement
 des Innern
@@ -3826,7 +3795,27 @@ und Stv. Leiterin
 oder Stv. Leiter des
 Amtes für Kultur
 
-DI.A.40 35
+31 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+32	Eingefügt durch Abschnitt II des V. Nachtrags zur V über die Vergütung von Krankheitsund Behinderungskosten bei den Ergänzungsleistungen vom 13. Oktober 2020, nGS 2020084 (sGS 351.53).
+33 Eingefügt durch XIX. Nachtrag vom 15. Juni 2021, nGS 2021-049.
+
+141.41
+Zuständige
+Dienststelle
+
+Nr.
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+DI.A.40 34
 
 Departement
 des Innern
@@ -3849,7 +3838,7 @@ Integration und
 Gleichstellung des
 Amtes für Soziales
 
-DI.A.4135
+DI.A.4134
 
 Departement
 des Innern
@@ -3869,31 +3858,10 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-33
-34
-35
-
-Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-Eingefügt durch XIX. Nachtrag vom 15. Juni 2021, nGS 2021-049.
-Eingefügt durch XXII. Nachtrag vom 22. November 2022, nGS 2022-059.
-
-141.41
-Zuständige
-Dienststelle
-
-Nr.
-
-DI.A.4236
-
-36
+DI.A.4235
 
 Departement
 des Innern
-
-Angelegenheit
-Umschreibung
-
-Grundlage
 
 Entscheid über
 Kostenbeteiligungen
@@ -3912,15 +3880,15 @@ der Eingliederung
 von invaliden
 Personen
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
 Leiterin oder Leiter
 der Abteilung
 Behinderung des
 Amtes für Soziales
 
+34
+35
+
+Eingefügt durch XXII. Nachtrag vom 22. November 2022, nGS 2022-059.
 Eingefügt durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
 
 141.41
@@ -4315,23 +4283,13 @@ Behinderung
 
 DI.B.03.05 9
 
-Amt für
-Soziales
+…
 
-Schliessung von
-Betagten- und
-Pflegeheimen
+…
 
-Art. 12 Abs. 1
-Bst. d der
-Verordnung
-über private
-Betagten- und
-Pflegeheime
+…
 
-Leiterin oder
-Leiter der
-Abteilung Alter
+…
 
 DI.B.03.06 10
 
@@ -4369,8 +4327,8 @@ Familie und
 Sozialhilfe
 
 8	Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-9
-Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
+9	Aufgehoben durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und
+Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
 10 Aufgehoben durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
 11	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
 4. Dezember 2012, nGS 48–46 (sGS 912.3).
@@ -9769,16 +9727,16 @@ Kantonschemiker:
 Lebensmittel und
 Gebrauchsgegenstände
 
-GD.A.09
+GD.A.095
 
 Gesundheitsdepartement
 
 Befreiung vom
-ärztlichen Berufsgeheimnis bei
-Angestellten der
-kantonalen Spitäler,
-der Psychiatrieverbunde und des
-Zentrums für
+Berufsgeheimnis
+bei Angestellten
+des Spitalverbundes
+und des Psychiatrieverbundes sowie
+des Zentrums für
 Labormedizin
 
 Art. 321 des
@@ -9789,7 +9747,10 @@ Art. 6 Abs. 1 Bst. a
 des Gesundheitsgesetzes
 
 Leiterin oder Leiter
-Rechtsdienst
+sowie juristische
+Mitarbeiterinnen
+und Mitarbeiter
+des Rechtsdienstes
 
 GD.A.104
 
@@ -9845,7 +9806,7 @@ Amtliche
 Tierärztin oder
 amtlicher Tierarzt
 
-GD.A.134
+GD.A.135
 
 Gesundheitsdepartement
 
@@ -9861,20 +9822,36 @@ die Ausübung von
 Berufen der
 Gesundheitspflege
 
-Leiterin oder
-Leiter Rechtsdienst
+Leiterin oder Leiter
+sowie juristische
+Mitarbeiterinnen
+und Mitarbeiter
+des Rechtsdienstes
+
+GD.A.146
+
+…
+
+…
+
+…
+
+…
 
 Nr.
 
 4
-
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+5	Geändert durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
+6	Aufgehoben durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und
+Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
 
 141.41
-Zuständige
-Dienststelle
 
 Nr.
+
+Zuständige
+Dienststelle
 
 Angelegenheit
 
@@ -9886,24 +9863,7 @@ Umschreibung
 
 Grundlage
 
-GD.A.145
-
-Gesundheitsdepartement
-
-Entbindung von der
-Schweigepflicht bei
-Chiropraktoren
-
-Art. 19 der
-Verordnung über
-die Ausübung der
-medizinischen
-Berufe
-
-Leiterin oder
-Leiter Rechtsdienst
-
-GD.A.156
+GD.A.157
 
 Gesundheits­
 departement
@@ -9922,7 +9882,7 @@ gesetzes
 Leiterin oder Leiter
 Rechtsdienst
 
-GD.A.166
+GD.A.167
 
 Gesundheitsdepartement
 
@@ -9940,7 +9900,7 @@ Psychologieberufegesetzes
 Leiterin oder Leiter
 Rechtsdienst
 
-GD.A.176
+GD.A.177
 
 Gesundheitsdepartement
 
@@ -9964,7 +9924,7 @@ gesetzes
 Leiterin oder Leiter
 Rechtsdienst
 
-GD.A.187
+GD.A.188
 
 Gesundheitsdepartement
 
@@ -9981,30 +9941,7 @@ Generalsekretärin
 oder General­
 sekretär
 
-5
-6
-7
-
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-Geändert durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
-Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
+GD.A.19 9
 
 Gesundheitsdepartement
 
@@ -10026,7 +9963,31 @@ Mitarbeiterinnen
 und Mitarbeiter
 des Rechtsdienstes
 
-GD.A.19.019 Gesundheitsdepartement
+7
+Geändert durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
+8
+Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+9	Geändert durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
+über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+GD.A.19.0110 Gesundheitsdepartement
 
 Erteilung von
 Berufsausübungs­
@@ -10043,7 +10004,7 @@ Kantonstierärztin
 oder
 Kantonstierarzt
 
-GD.A.20 8
+GD.A.2011
 
 Gesundheitsdepartement
 
@@ -10070,7 +10031,7 @@ Mitarbeiterinnen
 und Mitarbeiter
 des Rechtsdienstes
 
-GD.A.218
+GD.A.2112
 
 Gesundheitsdepartement
 
@@ -10078,9 +10039,9 @@ Erteilung von
 Berufsausübungs­
 bewilligungen für
 Personen, die einen
-Beruf der
-Gesund-heitspflege
-ausüben
+Beruf der Gesundheitspflege ausüben.
+Vorbehalten ist
+GD.A.21.01.
 
 Art. 11 des
 eidgenössischen
@@ -10095,33 +10056,39 @@ Mitarbeiterinnen
 und Mitarbeiter
 des Rechtsdienstes
 
-GD.A.228
-
-Gesundheitsdepartement
-
 Erteilung von
-Betriebsbewilligungen für medizinische Laboratorien,
-medizinische
-Institute, Rettungsund Transportdienste sowie
-Organisationen der
-Hilfe und Pflege zu
-Hause
+Berufsausübungs­
+bewilligungen für
+Personen, die den
+Beruf der Pflegefachfrau oder des
+Pflegefachmanns
+ausüben
 
-Art. 51 des
-Gesundheits­gesetzes
+Art. 11 des
+eidgenössischen
+Gesundheitsberufegesetzes
 
-Leiterin oder Leiter
-sowie juristische
-Mitarbeiterinnen
-und Mitarbeiter
-des Rechtsdienstes
+– Leiterin oder
+Leiter sowie
+juristische Mitarbeiterinnen und
+Mitarbeiter des
+Rechtsdienstes
+– Leiterin oder
+Leiter sowie
+Fachmitarbeiterinnen und
+Fachmitarbeiter
+des Dienstes
+für Pflege und
+Entwicklung
 
-GD.A.19 8
+GD.A.21.0113 Gesundheitsdepartement
 
-8	Geändert durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
-über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
-9	Eingefügt durch Abschnitt II des Nachtrags zur V über die Ausübung der medizinischen
+10	Eingefügt durch Abschnitt II des Nachtrags zur V über die Ausübung der medizinischen
 Berufe vom 11. Mai 2021, nGS 2021-042 (sGS 312.0).
+11	Geändert durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
+über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
+12	Geändert durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
+13	Eingefügt durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
 
 141.41
 
@@ -10140,7 +10107,26 @@ Umschreibung
 
 Grundlage
 
-GD.A.22.0110 Gesundheitsdepartement
+Gesundheitsdepartement
+
+Erteilung von
+Betriebsbewilligungen für medizinische
+Laboratorien,
+medizinische
+Institute sowie
+Rettungs- und
+Transportdienste
+
+Art. 51 des
+Gesundheits­gesetzes
+
+Leiterin oder Leiter
+sowie juristische
+Mitarbeiterinnen
+und Mitarbeiter
+des Rechtsdienstes
+
+GD.A.22.0115 Gesundheitsdepartement
 
 Erteilen von Betriebsbewilligungen
 für medizinische
@@ -10157,79 +10143,59 @@ Gesundheits­gesetzes
 Kantonsärztin
 oder Kantonsarzt
 
-GD.A.2311
+GD.A.22.0216 Gesundheitsdepartement
 
-…
-
-…
-
-…
-
-…
-
-GD.A.2412
-
-Gesundheitsdepartement
-
-Bewilligung von
-Erleichterungen
-oder Ausnahmen
-von der Test- und
-Quarantänepflicht
-
-Art. 9a Abs. 4 der
-eidgenössischen
-Covid-19-Verordnung internationaler Personenverkehr
+Erteilung von
+Art. 51 des
+Betriebsbewilligun- Gesundheitsgen für Organisa­
+gesetzes
+tionen der Hilfe
+und Pflege zu Hause
 
 Leiterin oder Leiter
-sowie juristische
-Mitarbeiterinnen
-und Mitarbeiter
-des Rechtsdienstes
+sowie Fachmitarbeiterinnen und
+Fachmitarbeiter
+des Dienstes
+für Pflege und
+Entwicklung
 
-GD.A.25 13
+GD.A.22.0316 Gesundheitsdepartement
 
-Gesundheitsdepartement
+Erteilung der
+Betriebsbewilligung
+für private
+Betagten- und
+Pflegeheime
 
-Zulassung als
-Leistungserbringer
-zulasten der
-obligatorischen
-Krankenpflege­
-versicherung
-
-Art. 36 des Bundesgesetzes über die
-Krankenversicherung
+Art. 32 des
+Sozialhilfegesetzes;
+Art. 2 und 5 der
+Verordnung über
+private Betagtenund Pflegeheime
 
 Leiterin oder Leiter
-sowie juristische
-Mitarbeiterinnen
-und Mitarbeiter
-des Rechtsdienstes
+sowie Fachmitarbeiterinnen und
+Fachmitarbeiter
+des Dienstes für
+Pflege und
+Entwicklung
 
-GD.A.26 13
+GD.A.2317
 
-Gesundheitsdepartement
+…
 
-Verfügen von
-aufsichtsrechtlichen
-Massnahmen
-gegenüber Leistungserbringern der
-obligatorischen
-Krankenpflege­
-versicherung
+…
 
-Art. 38 des Bundes- Leiterin oder Leiter
-gesetzes über die
-Rechtsdienst
-Krankenversicherung
+…
 
-10 Eingefügt durch XXIII. Nachtrag vom 20. Dezember 2022, nGS 2022-081.
-11	Aufgehoben durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
-über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
-12	
-Geändert durch Abschnitt II des Nachtrags zur VV zu den eidg Covid-19-Verordnungen besondere Lage und Massnahmen im Bereich des internationalen Personenverkehrs vom 28. September 2021, nGS 2021-077 (sGS 313.2).
-13	Eingefügt durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
+GD.A.2214
+
+…
+
+14	Geändert durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
+15 Eingefügt durch XXIII. Nachtrag vom 20. Dezember 2022, nGS 2022-081.
+16	Eingefügt durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
+17	Aufgehoben durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
 über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
 
 141.41
@@ -10249,7 +10215,64 @@ Umschreibung
 
 Grundlage
 
-GD.A.2714
+GD.A.2418
+
+Gesundheitsdepartement
+
+Bewilligung von
+Erleichterungen
+oder Ausnahmen
+von der Test- und
+Quarantänepflicht
+
+Art. 9a Abs. 4 der
+eidgenössischen
+Covid-19-Verordnung internationaler Personenverkehr
+
+GD.A.25 19
+
+Gesundheitsdepartement
+
+Zulassung als
+Leistungserbringer
+zulasten der
+obligatorischen
+Krankenpflege­
+versicherung
+
+Art. 36 des Bundes- – Leiterin oder
+gesetzes über die
+Leiter sowie
+Krankenversichejuristische Mitarrung
+beiterinnen und
+Mitarbeiter des
+Rechtsdienstes
+– Leiterin oder
+Leiter sowie
+Fachmitarbeiterinnen und
+Fachmitarbeiter
+des Dienstes
+für Pflege und
+Entwicklung
+
+GD.A.26 20
+
+Gesundheitsdepartement
+
+Verfügen von
+aufsichtsrechtlichen
+Massnahmen
+gegenüber Leistungserbringern der
+obligatorischen
+Krankenpflege­
+versicherung
+
+Art. 38 des Bundes- Leiterin oder Leiter
+gesetzes über die
+Rechtsdienst
+Krankenversicherung
+
+GD.A.27 21
 
 Gesundheitsdepartement
 
@@ -10266,13 +10289,39 @@ der Ausbildung im
 Bereich der Pflege
 
 Leiterin oder Leiter
+sowie juristische
+Mitarbeiterinnen
+und Mitarbeiter
+des Rechtsdienstes
+
+Leiterin oder Leiter
 sowie Fachmit­
 arbeiterinnen und
 Fachmitarbeiter
 des Dienstes für
 Pflege und Ent­wicklung
 
-GD.A.2814
+18	Geändert durch Abschnitt II des Nachtrags zur VV zu den eidg Covid-19-Verordnungen besondere Lage und Massnahmen im Bereich des internationalen Personenverkehrs vom 28. September 2021, nGS 2021-077 (sGS 313.2).
+19	Geändert durch Abschnitt II Ziff. 1 des II. Nachtrags zur V über private Betagten- und Pflegeheime vom 10. Dezember 2024, nGS 2024-068 (sGS 381.18).
+20	Eingefügt durch Abschnitt II des XXX. Nachtrags zur V zum EG zur Bundesgesetzgebung
+über die Krankenversicherung vom 18. Januar 2022, nGS 2022-005 (sGS 331.111).
+21	Eingefügt durch Abschnitt II der V zum EG zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege 19. November 2024, nGS 2024-048 (sGS 312.21).
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+GD.A.28 22
 
 Gesundheitsdepartement
 
@@ -10292,7 +10341,7 @@ des Dienstes für
 Pflege und
 Entwicklung
 
-GD.A.2914
+GD.A.29 22
 
 Gesundheitsdepartement
 
@@ -10317,7 +10366,9 @@ des Dienstes für
 Pflege und
 Entwicklung
 
-14	Eingefügt durch Abschnitt II der V zum EG zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege 19. November 2024, nGS 2024-048 (sGS 312.21).
+Nr.
+
+22	Eingefügt durch Abschnitt II der V zum EG zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege 19. November 2024, nGS 2024-048 (sGS 312.21).
 
 141.41
 Angelegenheit
@@ -10592,8 +10643,8 @@ Veterinärwesen
 
 Verfügung
 betreffend
-Einschränkung der
-Hundehaltung
+Einschränkung
+der Hundehaltung
 
 Art. 17 ff. des
 Hundegesetzes
