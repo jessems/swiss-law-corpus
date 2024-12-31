@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/810"
 title: "Ordinanza del 22 novembre 2017 concernente l'obbligo di prestare servizio militare (OOPSM)"
 short: "OOPSM"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2017-810-20240101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/810/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2017-810-20250101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’obbligo di prestare servizio militare
 
 (OOPSM)
 
-del 22 novembre 2017 (Stato 1° gennaio 2024)
+del 22 novembre 2017 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -547,7 +547,7 @@ Se è stata pronunciata una sentenza penale per un crimine o un delitto, il cons
   - 1. una pena pecuniaria di oltre 60 aliquote giornaliere, senza la condizionale,
   - 2. una pena pecuniaria con la condizionale parziale, con una parte da eseguire di oltre 60 aliquote giornaliere,
   - 3. una pena detentiva senza condizionale o con la condizionale parziale,
-  - [tab] 4. e 5.[^61] ...
+  - [tab] 4. e 5.[^61] …
   - 6. una misura privativa della libertà.
 
 <sup>2</sup>
@@ -652,8 +652,8 @@ Il tiro obbligatorio è retto dall’ordinanza del 5 dicembre 2003[^68] sul tiro
 
 Le convocazioni ufficiali sono rilasciate:
 
-- a. dal Cdo Istr per audizioni personali nel caso di controlli di sicurezza relativi alle persone concernenti le persone soggette all’obbligo di leva e i militari;
-- b. dal Servizio medico militare per visite mediche nel caso di un nuovo esame dell’idoneità al servizio.
+- dal Cdo Istr per audizioni personali nel caso di controlli di sicurezza relativi alle persone concernenti le persone soggette all’obbligo di leva e i militari;
+- dal Servizio medico militare per visite mediche nel caso di un nuovo esame dell’idoneità al servizio.
 
 <sup>2</sup> Le convocazioni ufficiali non danno diritto al soldo e non vengono computate sul totale obbligatorio di giorni di servizio d’istruzione.
 
@@ -706,7 +706,7 @@ Il numero complessivo di giorni di servizio d’istruzione computabili da presta
   - 5.[^81] come dentisti: 538 giorni, senza carriera normale di medici militari: 658 giorni,
   - 6.[^82] come veterinari o ispettori delle derrate alimentari: 536 giorni, senza carriera normale di veterinari: 656 giorni.
 
-<sup>2</sup> ...[^83]
+<sup>2</sup> …[^83]
 
 <sup>3</sup>
 
@@ -822,7 +822,7 @@ Ai militari che prestano servizio di promovimento della pace è computato sul to
 
 Presentando domanda al Cdo Istr, i militari possono essere chiamati a prestare servizi d’istruzione volontari dei quadri per conseguire un grado di sottufficiale, di sottufficiale superiore, di ufficiale subalterno o il grado di capitano se:[^88]
 
-- [tab] a. e b.[^89] ...
+- a. e b.[^89] …
 - c. in base ai giorni di servizio d’istruzione già prestati non potrebbero più prestare quattro corsi di ripetizione nella nuova funzione da esercitare; e
 - d. il loro datore di lavoro o l’ufficio regionale di collocamento competente ha dato il suo consenso scritto.
 
@@ -1561,7 +1561,7 @@ Può ordinare:
 - a. la riduzione o il prolungamento della durata di servizi d’istruzione in casi di forza maggiore;
 - b. in singoli casi, servizi della medesima durata o di durata inferiore se vi sono particolari esigenze d’istruzione.
 
-<sup>3</sup> L’Aggruppamento Difesa può concludere autonomamente, d’intesa con il DDPS, trattati internazionali per l’attuazione di accordi quadro vigenti nell’ambito della cooperazione internazionale in materia d’istruzione militare secondo l’articolo 48*a* LM.
+<sup>3</sup> Per l’attuazione di accordi quadro vigenti nell’ambito della cooperazione internazionale in materia d’istruzione militare secondo l’articolo 48*a*LM, l’Aggruppamento Difesa può concludere autonomamente, d’intesa con la Segreteria di Stato della politica di sicurezza (SEPOS), trattati internazionali di portata limitata ai sensi dell’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^128] sull’organizzazione del Governo e dell’Amministrazione.[^129]
 
 ## Sezione 2: Abrogazione e modifica di altri atti normativi
 
@@ -1577,27 +1577,27 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>2</sup> Dopo il 1° gennaio 2018, su domanda del militare e del comando competente, gli ufficiali subalterni e i capitani, nonché gli ufficiali specialisti incorporati in una funzione d’ufficiale prevista per ufficiali subalterni o capitani, possono essere autorizzati a prorogare l’obbligo di prestare servizio militare sino al 31 dicembre 2022 al più tardi, se sono adempiute le condizioni per la proroga di tale obbligo secondo l’articolo 21 capoverso 1.
 
-###### Art. 109 Totale obbligatorio di giorni di servizio d’istruzione in caso di promozione o assunzione della funzione prima del 1° gennaio 2018 (art. 42 LM)[^128]
+###### Art. 109 Totale obbligatorio di giorni di servizio d’istruzione in caso di promozione o assunzione della funzione prima del 1° gennaio 2018 (art. 42 LM)[^130]
 
 <sup>1</sup>
 
-I seguenti militari promossi al loro grado attuale prima del 1° gennaio 2018 devono prestare il seguente numero complessivo di giorni computabili di servizio d’istruzione:[^129]
+I seguenti militari promossi al loro grado attuale prima del 1° gennaio 2018 devono prestare il seguente numero complessivo di giorni computabili di servizio d’istruzione:[^131]
 
 - a. gli appuntati capi: 245 giorni;
-- a<sup>bis</sup>.[^130] gli appuntati capi granatieri: 280 giorni;
+- a<sup>bis</sup>.[^132] gli appuntati capi granatieri: 280 giorni;
 - b. i caporali: 260 giorni;
 - c. i sergenti: 400 giorni;
-- d.[^131] i sergenti granatieri: 425 giorni;
-- [tab] d<sup>bis</sup>.[^132]i sergenti esploratori paracadutisti: 865 giorni;
+- d.[^133] i sergenti granatieri: 425 giorni;
+- d<sup>bis</sup>.[^134] i sergenti esploratori paracadutisti: 865 giorni;
 - e. i sergenti capi: 430 giorni;
-- e<sup>bis</sup>.[^133] i sergenti capi esploratori paracadutisti: 865 giorni;
+- e<sup>bis</sup>.[^135] i sergenti capi esploratori paracadutisti: 865 giorni;
 - f. i sergenti maggiori: 450 giorni;
 - g. i sergenti maggiori capi e i furieri: 500 giorni;
 - h. gli aiutanti sottufficiali: 620 giorni;
 - i. gli aiutanti di stato maggiore: 630 giorni;
 - j. gli aiutanti maggiori e gli aiutanti capi: 730 giorni;
 - k. gli ufficiali subalterni: 600 giorni;
-- k<sup>bis</sup>.[^134] gli ufficiali subalterni esploratori paracadutisti: 1105 giorni;
+- k<sup>bis</sup>.[^136] gli ufficiali subalterni esploratori paracadutisti: 1105 giorni;
 
 <sup>2</sup>
 
@@ -1605,7 +1605,7 @@ I seguenti militari che hanno assolto la scuola ufficiali prima del 31 dicembre 
 
 - a. medici militari e farmacisti: 456 giorni;
 - b. dentisti: 538 giorni;
-- c.[^135] veterinari e ispettori delle derrate alimentari: 536 giorni.[^136]
+- c.[^137] veterinari e ispettori delle derrate alimentari: 536 giorni.[^138]
 
 <sup>2bis</sup>
 
@@ -1613,11 +1613,11 @@ I seguenti membri del servizio di volo militare promossi al loro grado attuale p
 
 - a. capitani piloti militari, operatori di bordo o operatori di ricognitori telecomandati: 1311 giorni;
 - b. maggiori piloti militari, operatori di bordo o operatori di ricognitori telecomandati: 1368 giorni;
-- c. tenenti colonnelli piloti militari, operatori di bordo o operatori di ricognitori telecomandati: 1380 giorni.[^137]
+- c. tenenti colonnelli piloti militari, operatori di bordo o operatori di ricognitori telecomandati: 1380 giorni.[^139]
 
-<sup>3</sup> I capitani e gli ufficiali superiori promossi al loro grado attuale o attribuiti alla loro funzione attuale prima del 1° gennaio 2018 e per i quali non è previsto alcun avanzamento, prestano servizi d’istruzione durante un periodo da quattro a otto anni.[^138]
+<sup>3</sup> I capitani e gli ufficiali superiori promossi al loro grado attuale o attribuiti alla loro funzione attuale prima del 1° gennaio 2018 e per i quali non è previsto alcun avanzamento, prestano servizi d’istruzione durante un periodo da quattro a otto anni.[^140]
 
-###### Art. 109a[^139] Totale obbligatorio di giorni di servizio d’istruzione per i militari non incorporati nell’esercito attivo per motivi d’effettivo (art. 60 LM)
+###### Art. 109a[^141] Totale obbligatorio di giorni di servizio d’istruzione per i militari non incorporati nell’esercito attivo per motivi d’effettivo (art. 60 LM)
 
 Ai militari che prima del 31 dicembre 2017 non avevano ancora adempiuto il totale obbligatorio di giorni di servizio d’istruzione e che per motivi d’effettivo non erano incorporati nell’esercito attivo sono computati per ogni anno civile della mancata incorporazione 19 giorni sul totale obbligatorio di giorni di servizio d’istruzione, dedotti i giorni di servizio d’istruzione effettivamente prestati o differiti per motivi personali nel corrispondente anno.
 
@@ -1641,7 +1641,7 @@ Per i sottufficiali, i sottufficiali superiori e gli ufficiali subalterni in fer
 - b. per sergenti maggiori, sergenti maggiori capi e furieri: 500 giorni;
 - c. per ufficiali subalterni: 600 giorni.
 
-<sup>3</sup> I militari in ferma continuata di cui ai capoversi 1 e 2 non sono più chiamati a prestare servizi d’istruzione e il loro totale obbligatorio di giorni di servizio d’istruzione è considerato adempiuto ai sensi dell’articolo 54*a* LM se devono prestare ancora al massimo la percentuale indicata all’articolo 63 capoverso 2<sup>bis</sup> del numero complessivo di giorni di servizio d’istruzione da prestare computabili.[^140]
+<sup>3</sup> I militari in ferma continuata di cui ai capoversi 1 e 2 non sono più chiamati a prestare servizi d’istruzione e il loro totale obbligatorio di giorni di servizio d’istruzione è considerato adempiuto ai sensi dell’articolo 54*a* LM se devono prestare ancora al massimo la percentuale indicata all’articolo 63 capoverso 2<sup>bis</sup> del numero complessivo di giorni di servizio d’istruzione da prestare computabili.[^142]
 
 ###### Art. 112 Scuola sottufficiali nella prima settimana di gennaio 2018
 
@@ -1837,7 +1837,7 @@ Allegato 3
 | 7.2 | Ten col SMG | Col SMG | X |  |  |  |  | 42 | Corso di formazione di stato maggiore generale IV** e V** |  |  |
 | Alti ufficiali superiori (brigadiere, divisionario, comandante di corpo) | Approvazione da parte del capo del DDPS | Nomina da parte del Consiglio federale |  |  |  |  |  |  |  |  |  |
 
-| Legenda 1 Le condizioni per l’assegnazione della proposta non si applicano al personale militare* Promozione durante il servizio d’istruzione, dal punto di vista amministrativo per il primo giorno successivo al compimento del servizio d’istruzione** Promozione trimestrale per il giorno 01.01/01.04/01.07/01.10 con incorporazione nella funzione[tab]I ten PrimotenenteAiut capo Aiutante capoAiut magg Aiutante maggioreAiut SM Aiutante di stato maggioreAiut suff Aiutante sottufficialeApp Appuntato | Cap CapitanoCdt SIQ Comandante del servizio d’istruzione dei quadriCdt U Comandante d’unità sotto i cui ordini prestano servizio i militariCdt U SIB Comandante d’unità nel servizio d’istruzione di baseCEs Capo dell’esercitoCR Corso di ripetizioneFur FuriereISI Istruzione specifica all’impiegoMagg MaggioreMFC Militare in ferma continuataRecl Recluta | S prom pace Servizio di promovimento della paceSdt SoldatoSgt ergenteSgt capo Sergente capoSgtm Sergente maggioreSgtm capo Sergente maggiore capoSIF Servizi d’istruzione delle formazioniSIF MFC Servizi d’istruzione delle formazioni per militari in ferma continuata (giorni di servizio rimanenti senza interruzione)SMG di stato maggiore generaleSuff SottufficialeSuff sup Sottufficiale superioreTen TenenteTen col Tenente colonnello |
+| Legenda 1 Le condizioni per l’assegnazione della proposta non si applicano al personale militare* Promozione durante il servizio d’istruzione, dal punto di vista amministrativo per il primo giorno successivo al compimento del servizio d’istruzione** Promozione trimestrale per il giorno 01.01/01.04/01.07/01.10 con incorporazione nella funzioneI ten PrimotenenteAiut capo Aiutante capoAiut magg Aiutante maggioreAiut SM Aiutante di stato maggioreAiut suff Aiutante sottufficialeApp Appuntato | Cap CapitanoCdt SIQ Comandante del servizio d’istruzione dei quadriCdt U Comandante d’unità sotto i cui ordini prestano servizio i militariCdt U SIB Comandante d’unità nel servizio d’istruzione di baseCEs Capo dell’esercitoCR Corso di ripetizioneFur FuriereISI Istruzione specifica all’impiegoMagg MaggioreMFC Militare in ferma continuataRecl Recluta | S prom pace Servizio di promovimento della paceSdt SoldatoSgt ergenteSgt capo Sergente capoSgtm Sergente maggioreSgtm capo Sergente maggiore capoSIF Servizi d’istruzione delle formazioniSIF MFC Servizi d’istruzione delle formazioni per militari in ferma continuata (giorni di servizio rimanenti senza interruzione)SMG di stato maggiore generaleSuff SottufficialeSuff sup Sottufficiale superioreTen TenenteTen col Tenente colonnello |
 |---|---|---|
 
 Allegato 4
@@ -1969,7 +1969,7 @@ Allegato 4
 | 4.0 | Ten | 33 |  |  | Invece del corso preparatorio dei quadri e del servizio pratico in una scuola reclute (131 giorni). |  |
 | 5.0 | Cap |  | 12–16 | 33 | Invece del corso di formazione tecnica (5–26 giorni) come pure del corso preparatorio dei quadri e del servizio pratico in una scuola reclute (131 giorni) |  |
 
-| Legenda X Corsi di formazione professionale nel quadro del rapporto d’assunzione senza computabilità sul totale obbligatorio di giorni di servizio d’istruzione.* Nella funzione di milizia il grado di un sottufficiale di professione può superare al massimo di un grado il suo grado nella funzione professionale. [tab]I ten Primotenente AIME Autorizzazione per l’impiego di munizioni esplosiveAiut capo Aiutante capoAiut magg Aiutante maggioreAiut SM Aiutante di stato maggioreAiut suff Aiutante sottufficialeApp AppuntatoApp capo Appuntato capoBACI Battle Area ClearanceCap CapitanoCfo base SSPE Corso di formazione di base della Scuola per sottufficiali di professione dell’esercitoCfo avanz Corso di formazione per l’avanzamentoCMD Conventional Munitions DisposalEOD Explosive Ordnance DisposalFur FuriereHMA Humanitarian Mine Action | IEDD Improvised Explosive Device DisposalKAMIBES Eliminazione di munizioni inesploseKAMIR Eliminazione di munizioni inesplose e sminamentoMagg MaggiorePM Polizia militareRecl ReclutaSdt SoldatoSgt capo Sergente capoSgt SergenteSgtm capo Sergente maggiore capoSgtm Sergente maggioreSMG di stato maggiore generaleSuff prof Sottufficiale di professioneTen col Tenente colonnelloTen TenenteUff prof Ufficiale di professione |
+| Legenda X Corsi di formazione professionale nel quadro del rapporto d’assunzione senza computabilità sul totale obbligatorio di giorni di servizio d’istruzione.* Nella funzione di milizia il grado di un sottufficiale di professione può superare al massimo di un grado il suo grado nella funzione professionale. I ten Primotenente AIME Autorizzazione per l’impiego di munizioni esplosiveAiut capo Aiutante capoAiut magg Aiutante maggioreAiut SM Aiutante di stato maggioreAiut suff Aiutante sottufficialeApp AppuntatoApp capo Appuntato capoBACI Battle Area ClearanceCap CapitanoCfo base SSPE Corso di formazione di base della Scuola per sottufficiali di professione dell’esercitoCfo avanz Corso di formazione per l’avanzamentoCMD Conventional Munitions DisposalEOD Explosive Ordnance DisposalFur FuriereHMA Humanitarian Mine Action | IEDD Improvised Explosive Device DisposalKAMIBES Eliminazione di munizioni inesploseKAMIR Eliminazione di munizioni inesplose e sminamentoMagg MaggiorePM Polizia militareRecl ReclutaSdt SoldatoSgt capo Sergente capoSgt SergenteSgtm capo Sergente maggiore capoSgtm Sergente maggioreSMG di stato maggiore generaleSuff prof Sottufficiale di professioneTen col Tenente colonnelloTen TenenteUff prof Ufficiale di professione |
 |---|---|
 
 Allegato 5
@@ -2047,18 +2047,18 @@ I
 
 I seguenti atti normativi sono abrogati:
 
-- 1. ordinanza del 10 aprile 2002[^141] sul reclutamento;
-- 2. ordinanza del DDPS del 16 aprile 2002[^142] sul reclutamento;
-- 3. ordinanza del 24 settembre 2004[^143] sull’obbligo di prestare servizio militare degli Svizzeri all’estero e delle persone con doppia cittadinanza;
-- 4. ordinanza del 10 dicembre 2004[^144] sui controlli militari;
-- 5. ordinanza del 19 novembre 2003[^145] concernente l’obbligo di prestare servizio militare;
-- 6. ordinanza del DDPS del 5 settembre 2013[^146] sui servizi volontari.
+- 1. ordinanza del 10 aprile 2002[^143] sul reclutamento;
+- 2. ordinanza del DDPS del 16 aprile 2002[^144] sul reclutamento;
+- 3. ordinanza del 24 settembre 2004[^145] sull’obbligo di prestare servizio militare degli Svizzeri all’estero e delle persone con doppia cittadinanza;
+- 4. ordinanza del 10 dicembre 2004[^146] sui controlli militari;
+- 5. ordinanza del 19 novembre 2003[^147] concernente l’obbligo di prestare servizio militare;
+- 6. ordinanza del DDPS del 5 settembre 2013[^148] sui servizi volontari.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^147]
+…[^149]
 
 [^1]: RS 510.10
 [^2]: RS 520.1
@@ -2187,23 +2187,25 @@ I seguenti atti normativi sono modificati come segue:
 [^125]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
 [^126]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
 [^127]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
-[^128]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^129]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^130]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^131]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
-[^132]: Introdotta dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
-[^133]: Introdotta dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^128]: RS 172.010
+[^129]: Nuovo testo giusta l’art. 17 n. 1 dell’O del 13 nov. 2024 sulla cooperazione militare internazionale , in vigore dal 1° gen. 2024 (RU 2024 685).
+[^130]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^131]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^132]: Introdotta dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^133]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
 [^134]: Introdotta dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
-[^135]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
-[^136]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^137]: Introdotto dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^135]: Introdotta dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^136]: Introdotta dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^137]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 820).
 [^138]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^139]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^140]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^141]: [RU 2002 723, 2003 4599 art. 9 n. 1 5179 art. 24, 2004 4357 art. 7 4955 all. 3 5299 art. 44, 2005 5099 n. III 2, 2006 4705 n. II 35, 2007 389 II, 2009 6667 all. 36 n. 3, 2010 5971 n. I 6, 2011 5227 n. I 4.5, 2017 487 n. I 2]
-[^142]: [RU 2002 892, 2010 6099 n. I 2]
-[^143]: [RU 2004 4357,2009 4291 appendice n. 3, 2010 5971 n. I 8]
-[^144]: [RU 2004 5299; 2007 6751 appendice 2 n. 2; 2008 4943 n. I 15; 2009 4291 appendice n. 4, 6667 all. 36 n. 5; 2010 5971 n. I 9]
-[^145]: [RU 2003 4609; 2004 5319; 2005 5099; 2007 6751; 2008 5747 all. n. 9; 2009 5887; 2010 5971 n. I 10; 2011 6183; 2012 3415, 6493 all. 2 n. 2; 2013 2735, 2761 n. II, 3037; 2014 2849; 2017 487 n. I 3]
-[^146]: [RU 2013 3023]
-[^147]: Le mod. possono essere consultate alla RU 2017 7405.
+[^139]: Introdotto dall’all. 2 n. 2 dell’O del 18 mar. 2022 sul servizio di volo militare, in vigore dal 1° lug. 2022 (RU 2022 213).
+[^140]: Nuovo testo giusta il n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^141]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^142]: Introdotto dal n. I dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^143]: [RU 2002 723, 2003 4599 art. 9 n. 1 5179 art. 24, 2004 4357 art. 7 4955 all. 3 5299 art. 44, 2005 5099 n. III 2, 2006 4705 n. II 35, 2007 389 II, 2009 6667 all. 36 n. 3, 2010 5971 n. I 6, 2011 5227 n. I 4.5, 2017 487 n. I 2]
+[^144]: [RU 2002 892, 2010 6099 n. I 2]
+[^145]: [RU 2004 4357,2009 4291 appendice n. 3, 2010 5971 n. I 8]
+[^146]: [RU 2004 5299; 2007 6751 appendice 2 n. 2; 2008 4943 n. I 15; 2009 4291 appendice n. 4, 6667 all. 36 n. 5; 2010 5971 n. I 9]
+[^147]: [RU 2003 4609; 2004 5319; 2005 5099; 2007 6751; 2008 5747 all. n. 9; 2009 5887; 2010 5971 n. I 10; 2011 6183; 2012 3415, 6493 all. 2 n. 2; 2013 2735, 2761 n. II, 3037; 2014 2849; 2017 487 n. I 3]
+[^148]: [RU 2013 3023]
+[^149]: Le mod. possono essere consultate alla RU 2017 7405.
