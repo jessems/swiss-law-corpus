@@ -1,10 +1,10 @@
 ---
 jurisdiction: "OW"
 number: "851.12"
-title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2024"
+title: "Kantonsratsbeschluss über den Selbstbehalt bei der Individuellen Prämienverbilligung in der Krankenversicherung für das Jahr 2025"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/238708/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251552/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13784"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 Kantonsratsbeschluss
 über den Selbstbehalt bei der Individuellen
 Prämienverbilligung in der Krankenversicherung
-für das Jahr 2024
-vom 14. März 2023 (Stand 1. Januar 2024)
+für das Jahr 2025
+vom 20. März 2025 (Stand 1. Januar 2025)
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 70 Ziffer 4, 5 und 14 der Kantonsverfassung vom 19.
 Mai 19681) sowie Artikel 2 Absatz 2 des Einführungsgesetzes zum Krankenversicherungsgesetz vom 28. Januar 19992),
@@ -24,7 +24,7 @@ Ziff. 1
 1
 
 Der Selbstbehalt gemäss Art. 2 Abs. 2 des Einführungsgesetzes zum
-Krankenversicherungsgesetz beträgt für 2024 bis Fr. 35 000.– anrechenbares Einkommen 10,00 Prozent, danach steigt der Selbstbehalt pro
+Krankenversicherungsgesetz beträgt für 2025 bis Fr. 35 000.– anrechenbares Einkommen 9,50 Prozent, danach steigt der Selbstbehalt pro
 Fr. 100.– anrechenbares Einkommen um je 0,01 Prozent.
 Ziff. 2
 1
@@ -37,7 +37,7 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 GDB 101.0
 GDB 851.1
 
-OGS 2024, 3
+OGS 2025, 3
 
 851.12
 
@@ -52,15 +52,15 @@ Element
 
 Fundstelle
 
-14.03.2023
+20.03.2025
 
-01.01.2024
+01.01.2025
 
 Erlass
 
 Erstfassung
 
-OGS 2024, 3
+OGS 2025, 3
 
 2
 
@@ -79,12 +79,12 @@ Fundstelle
 
 Erlass
 
-14.03.2023
+20.03.2025
 
-01.01.2024
+01.01.2025
 
 Erstfassung
 
-OGS 2024, 3
+OGS 2025, 3
 
 3
