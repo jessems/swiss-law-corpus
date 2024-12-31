@@ -4,8 +4,8 @@ sr: "916.307.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/323"
 title: "Ordinanza dell'UFAG del 21 maggio 2014 concernente la lista degli alimenti OGM per animali"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/323/20150101/it/xml/fedlex-data-admin-ch-eli-cc-2014-323-20150101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/323/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2014-323-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFAG <br>concernente la lista degli alimenti OGM per animali
 
-del 21 maggio 2014 (Stato 1° gennaio 2015)
+del 21 maggio 2014 (Stato 1° gennaio 2025)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -57,17 +57,16 @@ Allegato
 
 # Lista degli alimenti OGM per animali
 
-| Organismi geneticamente modificati autorizzati per la produzione di materie prime e additivi |  | Materie prime e additivi nei quali possono essere utilizzati gli organismi della colonna 1 |  | Data dell’autorizzazione |  | Data della proroga dell’autorizzazione |  | Data della revoca dell’autorizzazione |  | Revoca dell’autorizzazione per motivi di sicurezza |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Soia GTS 40-3-2 (Monsanto) |  | tutti |  | 20.12.1997 |  | 01.01.2015 |  |  |  |  |
-| Granturco Bt 11 (Syngenta) |  | tutti |  | 14.10.1998 |  | 01.01.2015 |  |  |  |  |
-| Granturco Bt 176 (Syngenta) |  | tutti |  | 06.01.1998 |  |  |  | 01.01.2015 |  | No |
-| Granturco MON810 (Monsanto) |  | tutti |  | 27.07.2000 |  | 01.01.2015 |  |  |  |  |
-| Granturco 1507 (Pioneer HiBred) |  | tutti |  | 01.07.2014 |  |  |  |  |  |  |
-| Tutti gli organismi geneticamente modificati che in virtù degli articoli 19–23 del regolamento (CE) 1829/2003<sup>[^4]</sup> possono essere immessi sul mercato dell’UE |  | Glutine di granturco Alimenti di glutine di granturco Farina di fuso di granturco Germi di granturco Fiocchi di granturco Farina di granturco per l'alimentazione animale Tritello di spiga di granturco essiccato Amido di granturco Amido gonfiato di granturco Borlande essiccate di granturco Fave di soia estruse Baccelli di fave di soia |  |  |  |  |  |  |  |  |
-|  |  | Farina o fiocchi di patate Fecola di patate Proteine di patate Melassa di barbabietole da zucchero Polpa di barbabietole da zucchero Olio, panelli oleosi e altri sottoprodotti<br>dell’estrazione di olio di colza, soia, semi di cotone e granturco |  |  |  |  |  |  |  |  |
+| Organismi geneticamente modificati autorizzati <br>per la produzione di materie prime e additivi | Materie prime e additivi nei quali possono <br>essere utilizzati gli organismi della colonna 1 | Data <br>dell’autorizzazione | Data della proroga dell’autorizzazione | Data della revoca dell’autorizzazione | Revoca dell’autorizzazione <br>per motivi di sicurezza |
+|---|---|---|---|---|---|
+| Soia GTS 40-3-2 (Monsanto) | tutti | 20.12.1997 | 01.01.2015 | 01.01.2025 | no |
+| Granturco Bt 11 (Syngenta) | tutti | 14.10.1998 | 01.01.2015 | 01.01.2025 | no |
+| Granturco MON810 (Monsanto) | tutti | 27.07.2000 | 01.01.2015 | 01.01.2025 | no |
+| Granturco 1507 (Pioneer HiBred) | tutti | 01.07.2014 |  | 01.07.2024 | no |
+| Tutti gli organismi geneticamente modificati che in virtù degli articoli 19–23 del regolamento (CE) n. 1829/2003[^4] possono essere immessi sul mercato dell’UE | Glutine di granturco Alimenti di glutine di granturco Farina di fuso di granturco Germi di granturco Fiocchi di granturco Farina di granturco per l’alimentazione animale Tritello di spiga di granturco essiccato Amido di granturco Amido gonfiato di granturco Borlande essiccate di granturco Fave di soia estruse Baccelli di fave di soia |  |  |  |  |
+|  | Farina o fiocchi di patate Fecola di patate Proteine di patate Melassa di barbabietole da zucchero Polpa di barbabietole da zucchero Olio, panelli oleosi e altri sottoprodotti dell’estrazione di olio di colza, soia, semi di cotone e granturco |  |  |  |  |
 
 [^1]: RS 916.307
-[^2]: Nuovo testo giusta il n. I dell’O dell’UFAG del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4045).
+[^2]: Nuovo testo giusta la cifra I dell’O dell’UFAG del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 4045).
 [^3]: [RU 2005 985]
-[^4]: Regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio del 22 set. 2003 relativo agli alimenti e ai mangimi geneticamente modificati, GU L 268 del 18.10.2003, pag. 1; modificato da ultimo dal regolamento (CE) n. 298/2008 GU L 97 del 9.4.2008, pag. 64.
+[^4]: Regolamento (CE) n. 1829/2003 del Parlamento europeo e del Consiglio del 22 settembre 2003 relativo agli alimenti e ai mangimi geneticamente modificati, GU L 268 del 18.10.2003, pag. 1; modificato da ultimo dal regolamento (UE) 2019/1381, GU L 231 del 6.9.2019, pag. 1.
