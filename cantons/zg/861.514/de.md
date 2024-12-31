@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.514"
 title: "Reglement über die Eigenleistungen im Rahmen des Gesetzes über Leistungen für Menschen mit Behinderung und Betreuungsbedarf"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/2515/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.514/versions/2644/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21289"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Eigenleistungen im Rahmen des Gesetzes über Leistungen f
 
 (Reglement Eigenleistung, RegE)
 
-Vom 2. Februar 2011 (Stand 1. Januar 2024)
+Vom 2. Februar 2011 (Stand 1. Januar 2025)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -58,9 +58,9 @@ beschliesst:
 
 ###### § 4 Erwachsene mit Anspruch auf Ergänzungsleistungen mit Aufenthalt in einer stationären Einrichtung \*
 
-<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer stationären Einrichtung für Personen mit Behinderung (Behindertenwohnheime) beträgt Fr. 191.10 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
+<sup>1</sup> Die Eigenleistung für den Aufenthalt in einer stationären Einrichtung für Personen mit Behinderung (Behindertenwohnheime) beträgt Fr. 196.50 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
 
-<sup>1a</sup> Die Eigenleistung für den Aufenthalt in einer anderen stationären Einrichtung beträgt Fr. 137.65 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
+<sup>1a</sup> Die Eigenleistung für den Aufenthalt in einer anderen stationären Einrichtung beträgt Fr. 141.60 pro Kalendertag zuzüglich einer allfälligen Hilflosenentschädigung (HE) pro Aufenthaltstag. \*
 
 <sup>2</sup> Die Herabsetzung der Eigenleistung bei Abwesenheit beträgt Fr. 30.– pro Tag.
 
@@ -137,6 +137,8 @@ GS 31, 49
 | 15.12.2023 | 01.01.2024 | § 1a Abs. 1, a) | aufgehoben | GS 2023/080 |
 | 15.12.2023 | 01.01.2024 | § 1a Abs. 1, b) | aufgehoben | GS 2023/080 |
 | 15.12.2023 | 01.01.2024 | § 9 Abs. 1 | geändert | GS 2023/080 |
+| 29.11.2024 | 01.01.2025 | § 4 Abs. 1 | geändert | GS 2024/069 |
+| 29.11.2024 | 01.01.2025 | § 4 Abs. 1a | geändert | GS 2024/069 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -174,8 +176,10 @@ GS 31, 49
 | § 4 Abs. 1 | 19.12.2018 | 01.01.2019 | geändert | GS 2019/008 |
 | § 4 Abs. 1 | 21.12.2020 | 01.01.2021 | geändert | GS 2020/097 |
 | § 4 Abs. 1 | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
+| § 4 Abs. 1 | 29.11.2024 | 01.01.2025 | geändert | GS 2024/069 |
 | § 4 Abs. 1a | 21.12.2020 | 01.01.2021 | eingefügt | GS 2020/097 |
 | § 4 Abs. 1a | 14.12.2022 | 01.01.2023 | geändert | GS 2022/072 |
+| § 4 Abs. 1a | 29.11.2024 | 01.01.2025 | geändert | GS 2024/069 |
 | § 5 | 19.12.2012 | 01.01.2013 | aufgehoben | GS 2013/002 |
 | § 6 | 19.12.2012 | 01.01.2013 | Titel geändert | GS 2013/002 |
 | § 6 | 19.12.2018 | 01.01.2019 | Titel geändert | GS 2019/008 |
