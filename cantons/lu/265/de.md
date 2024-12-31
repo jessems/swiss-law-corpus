@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "265"
 title: "Verordnung über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2022-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/265/versions/3869/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/265/versions/4348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Kosten in Zivil-, Straf- und verwaltungsgerichtlichen Ve
 
 (Justiz-Kostenverordnung, JusKV)
 
-vom 26.03.2013 (Stand 01.01.2022)
+vom 26.03.2013 (Stand 01.01.2025)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -279,6 +279,16 @@ beschliesst:
 
 <sup>2</sup> Für die Rechnungsstellung kann keine Gebühr beansprucht werden.
 
+###### § 30a \* Akontozahlungen bei amtlicher Verteidigung oder unentgeltlicher Rechtsverbeiständung
+
+<sup>1</sup> Die Entschädigung für die amtliche Verteidigung oder die unentgeltliche Rechtsverbeiständung wird am Ende des Verfahrens festgelegt. Hat ein Mandat im Rahmen der amtlichen Verteidigung oder der unentgeltlichen Rechtsverbeiständung eine Dauer von zwölf Monaten überschritten und steht das Verfahren nicht vor dem Abschluss, so können auf Gesuch hin Akontozahlungen gewährt werden.
+
+<sup>2</sup> Die Entscheidung über die Auszahlung von Akontozahlungen obliegt der Verfahrensleitung.
+
+<sup>3</sup> In Ausnahmefällen, insbesondere wenn für die amtliche Verteidigung oder die unentgeltliche Rechtsverbeiständung bereits innerhalb eines kürzeren Zeitraums ein erheblicher Aufwand erforderlich war, kann die Verfahrensleitung auf Gesuch hin unabhängig von der genannten Dauer eine Akontozahlung anordnen.
+
+<sup>4</sup> Eine geleistete Akontozahlung ist zurückzuerstatten, wenn der unentgeltlich vertretenen Partei eine Parteientschädigung zugesprochen wird. Etwas anderes gilt, wenn die Parteientschädigung bei der Gegenpartei nicht oder voraussichtlich nicht einbringlich ist und der Rechtsbeistand durch den Kanton entschädigt wird.
+
 ###### § 31 Verfahren nach der ZPO und nach dem VRG
 
 <sup>1</sup> Im Verfahren vor der Schlichtungsbehörde, vor erster Instanz oder vor der einzigen kantonalen Instanz beträgt die ordentliche Gebühr 75 bis 150 Prozent der Gebühr nach den §§ 4–8 und 12–13.
@@ -380,6 +390,7 @@ G 2013 116
 | § 20 Abs. 1, b. | 12.06.2017 | 01.07.2017 | geändert | G 2017-069 |
 | § 23 | 12.06.2017 | 01.07.2017 | Titel geändert | G 2017-069 |
 | § 23 Abs. 5 | 12.06.2017 | 01.07.2017 | eingefügt | G 2017-069 |
+| § 30a | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-082 |
 | § 32 Abs. 4 | 12.06.2017 | 01.07.2017 | eingefügt | G 2017-069 |
 | § 36 Abs. 1, b. | 23.11.2021 | 01.01.2022 | geändert | G 2021-081 |
 | § 36 Abs. 1, b., 1. | 23.11.2021 | 01.01.2022 | eingefügt | G 2021-081 |
@@ -408,6 +419,7 @@ G 2013 116
 | 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c. | geändert | G 2021-081 |
 | 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 1. | eingefügt | G 2021-081 |
 | 23.11.2021 | 01.01.2022 | § 36 Abs. 1, c., 2. | eingefügt | G 2021-081 |
+| 12.11.2024 | 01.01.2025 | § 30a | eingefügt | G 2024-082 |
 
 [^1]: SRL Nr. 260, in der Fassung vom 14. Mai 2012 (G 2012 189)
 [^2]: SRL Nr. 40
