@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2024"
+title: "Regierungsbeschluss über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr 2025"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233529/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Lohnansätze für die Volksschul-Lehrpersonen im Jahr
-2024
-vom 5. Dezember 2023 (Stand 1. Januar 2024)
+2025
+vom 10. Dezember 2024 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -26,16 +26,16 @@ Art. 1
 
 Lohnansätze
 
-Für den Lohn der Volksschul-Lehrpersonen im Jahr 2024 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
+Für den Lohn der Volksschul-Lehrpersonen im Jahr 2025 gelten die Ansätze gemäss Anhang zu diesem Beschluss.
 1
 
 1
 2
 
 sGS 213.51.
-In Vollzug ab 1. Januar 2024.
+In Vollzug ab 1. Januar 2025.
 
-nGS 2023-078
+nGS 2024-062
 
 213.513
 
@@ -47,16 +47,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2023-078
+2024-062
 
 Erlassdatum Vollzugsbeginn
-05.12.2023
-01.01.2024
+10.12.2024
+01.01.2025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-05.12.2023
-01.01.2024
+10.12.2024
+01.01.2025
 Erlass
 
 2
@@ -65,12 +65,12 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2023-078
+2024-062
 
 213.513
 Anhang
 
-Lohnansätze der Volksschul-Lehrpersonen im Jahr 2024
+Lohnansätze der Volksschul-Lehrpersonen im Jahr 2025
 1. Jahreslohn (inkl. 13. Monatslohn)
 Oberstufe
 Integrierte
@@ -136,89 +136,89 @@ Kindergarten oder Regelklasse)
 
 Fr.
 
-74'763.901
-78'382.051
-82'000.10
-82'000.10
-85'375.30
-88'751.85
-92'128.65
-95'505.30
-98'881.95
-98'881.95
-98'881.95
-98'881.95
-102'017.15
-105'152.50
-108'287.85
-111'423.10
-114'558.30
-114'558.30
-114'558.30
-114'558.30
-114'558.30
-115'763.90
-117'090.15
-118'295.60
-119'502.65
-120'828.90
-122'034.45
+75'212.501
+78'852.351
+82'492.10
+82'492.10
+85'887.55
+89'284.35
+92'681.40
+96'078.35
+99'475.25
+99'475.25
+99'475.25
+99'475.25
+102'629.25
+105'783.40
+108'937.60
+112'091.65
+115'245.65
+115'245.65
+115'245.65
+115'245.65
+115'245.65
+116'458.50
+117'792.70
+119'005.35
+120'219.65
+121'553.85
+122'766.65
 
 Fr.
 
-83'205.60
-86'220.20
-89'234.80
-89'234.80
-94'058.45
-98'881.95
-103'705.65
-108'529.25
-113'352.90
-113'352.90
-113'352.90
-113'352.90
-116'367.45
-119'382.00
-122'396.55
-125'411.30
-128'425.85
-128'425.85
-128'425.85
-128'425.85
-128'425.85
-129'631.25
-130'836.80
-132'043.85
-133'249.35
+83'704.85
+86'737.50
+89'770.20
+89'770.20
+94'622.80
+99'475.25
+104'327.90
+109'180.45
+114'033.00
+114'033.00
+114'033.00
+114'033.00
+117'065.65
+120'098.30
+123'130.95
+126'163.75
+129'196.40
+129'196.40
+129'196.40
+129'196.40
+129'196.40
+130'409.05
+131'621.80
+132'836.10
+134'048.85
 
 Fr.
 
-94'903.35
-99'002.75
-103'102.20
-103'102.20
-107'322.15
-111'543.80
-115'763.90
-119'985.65
-119'985.65
-119'985.65
-119'985.65
-123'964.20
-127'942.80
-131'923.15
-135'901.80
-139'881.95
-139'881.95
-139'881.95
-139'881.95
-139'881.95
-139'881.95
-140'484.05
-141'087.55
-141'691.10
-142'293.15
+95'472.75
+99'596.75
+103'720.80
+103'720.80
+107'966.10
+112'213.05
+116'458.50
+120'705.55
+120'705.55
+120'705.55
+120'705.55
+124'708.00
+128'710.45
+132'714.70
+136'717.20
+140'721.25
+140'721.25
+140'721.25
+140'721.25
+140'721.25
+140'721.25
+141'326.95
+141'934.10
+142'541.25
+143'146.90
 
 1	Seit 1. August 2016 wird der Lohn für Junglehrpersonen (Kindergarten und Primarschule)
 
@@ -232,14 +232,14 @@ Klassenlehrerzulage Oberstufe / Kleinklassen
 
 Fr.
 
-2'023.40
-2'543.55
+2'035.55
+2'558.80
 Fr.
 
 Jährliche Kinder- und Ausbildungszulagen
 für in der Schweiz wohnhafte Kinder:
-– Kinderzulage2'760.00
-– Ausbildungszulage3'360.00
+– Kinderzulage2'940.00
+– Ausbildungszulage3'576.00
 Geburtszulage1'360.00
 4. Ausserordentliche Leistungsprämien
-Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2023.
+Für ausserordentliche Leistungsprämien stehen 0,2 Prozent der Lohnsumme zur Verfügung. Massgebend ist die Rechnung 2024.
