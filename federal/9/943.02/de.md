@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738"
 title: "Bundesgesetz vom 6. Oktober 1995 über den Binnenmarkt (Binnenmarktgesetz, BGBM)"
 short: "BGBM"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20210101-de-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Binnenmarkt
 
 (Binnenmarktgesetz, BGBM)
 
-vom 6. Oktober 1995 (Stand am 1. Januar 2021)
+vom 6. Oktober 1995 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -57,9 +57,9 @@ Es soll insbesondere:
 
 <sup>6</sup> Hat eine zuständige kantonale Vollzugsbehörde festgestellt, dass der Marktzugang für eine Ware, Dienstleistung oder Arbeitsleistung mit dem Bundesrecht übereinstimmt, oder hat sie den Marktzugang bewilligt, so gilt dieser Entscheid für die ganze Schweiz. Der für den einheitlichen Gesetzesvollzug zuständigen Bundesbehörde steht das Beschwerderecht zu. Sie kann von der kantonalen Behörde die Eröffnung der Verfügung verlangen.[^8]
 
-<sup>7</sup> Die Übertragung der Nutzung kantonaler und kommunaler Monopole auf Private hat auf dem Weg der Ausschreibung zu erfolgen und darf Personen mit Niederlassung oder Sitz in der Schweiz nicht diskriminieren.[^9]
+<sup>7</sup> Die Übertragung der Nutzung kantonaler und kommunaler Monopole auf Private hat auf dem Weg der Ausschreibung zu erfolgen und darf Personen mit Niederlassung oder Sitz in der Schweiz nicht diskriminieren.[^9] Spezialgesetzliche Bestimmungen gehen vor.[^10]
 
-###### Art. 3[^10] Beschränkung des freien Zugangs zum Markt
+###### Art. 3[^11] Beschränkung des freien Zugangs zum Markt
 
 <sup>1</sup>
 
@@ -86,17 +86,17 @@ Nicht verhältnismässig sind Beschränkungen insbesondere, wenn:
 
 <sup>1</sup> Kantonale oder kantonal anerkannte Fähigkeitsausweise zur Ausübung einer Erwerbstätigkeit gelten auf dem gesamten Gebiet der Schweiz, sofern sie nicht Beschränkungen nach Artikel 3 unterliegen.
 
-<sup>2</sup> ... [^11]
+<sup>2</sup> ... [^12]
 
 <sup>3</sup> Erfüllt der Fähigkeitsausweis die Anforderungen des Bestimmungsortes nur teilweise, so kann die betroffene Person den Nachweis erbringen, dass sie die erforderlichen Kenntnisse im Rahmen einer Ausbildung oder einer praktischen Tätigkeit anderweitig erworben hat.
 
-<sup>3bis</sup> Die Anerkennung von Fähigkeitsausweisen für Erwerbstätigkeiten, die unter das Abkommen vom 21. Juni 1999[^12] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit fallen, erfolgt nach Massgabe dieses Abkommens.[^13]
+<sup>3bis</sup> Die Anerkennung von Fähigkeitsausweisen für Erwerbstätigkeiten, die unter das Abkommen vom 21. Juni 1999[^13] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit fallen, erfolgt nach Massgabe dieses Abkommens.[^14]
 
 <sup>4</sup> Soweit die Kantone in einer interkantonalen Vereinbarung die gegenseitige Anerkennung von Fähigkeitsausweisen vorsehen, gehen deren Vorschriften diesem Gesetz vor.
 
 ###### Art. 5 Öffentliche Beschaffungen
 
-<sup>1</sup> Die öffentlichen Beschaffungen durch Kantone, Gemeinden und andere Träger kantonaler oder kommunaler Aufgaben richten sich nach kantonalem oder interkantonalem Recht. Diese Vorschriften und darauf gestützte Verfügungen dürfen Personen mit Niederlassung oder Sitz in der Schweiz nicht in einer Weise benachteiligen, welche Artikel 3 widerspricht. Stützt sich eine Beschaffung oder die Übertragung einer Monopolnutzung auf die Interkantonale Vereinbarung, welche die Kantone aufgrund des Protokolls vom 30. März 2012[^14] zur Änderung des Übereinkommens über das öffentliche Beschaffungswesen[^15] abschliessen, so wird vermutet, dass die Anforderungen dieses Gesetzes eingehalten werden.[^16]
+<sup>1</sup> Die öffentlichen Beschaffungen durch Kantone, Gemeinden und andere Träger kantonaler oder kommunaler Aufgaben richten sich nach kantonalem oder interkantonalem Recht. Diese Vorschriften und darauf gestützte Verfügungen dürfen Personen mit Niederlassung oder Sitz in der Schweiz nicht in einer Weise benachteiligen, welche Artikel 3 widerspricht. Stützt sich eine Beschaffung oder die Übertragung einer Monopolnutzung auf die Interkantonale Vereinbarung, welche die Kantone aufgrund des Protokolls vom 30. März 2012[^15] zur Änderung des Übereinkommens über das öffentliche Beschaffungswesen[^16] abschliessen, so wird vermutet, dass die Anforderungen dieses Gesetzes eingehalten werden.[^17]
 
 <sup>2</sup> Kantone und Gemeinden sowie andere Träger kantonaler und kommunaler Aufgaben sorgen dafür, dass die Vorhaben für umfangreiche öffentliche Einkäufe, Dienstleistungen und Bauten sowie die Kriterien für Teilnahme und Zuschlag amtlich publiziert werden. Sie berücksichtigen dabei die vom Bund eingegangenen staatsvertraglichen Verpflichtungen.
 
@@ -108,9 +108,9 @@ Nicht verhältnismässig sind Beschränkungen insbesondere, wenn:
 
 <sup>3</sup> Im Binnenverhältnis gilt Absatz 2 sinngemäss auch für interkantonale Vereinbarungen.
 
-# 3. Abschnitt:[^17] ...
+# 3. Abschnitt: ...
 
-###### Art. 7
+###### Art. 7[^18]
 
 # 4. Abschnitt: Empfehlungen und Rechtsschutz
 
@@ -122,25 +122,25 @@ Nicht verhältnismässig sind Beschränkungen insbesondere, wenn:
 
 <sup>3</sup> Sie kann Untersuchungen durchführen und den betreffenden Behörden Empfehlungen abgeben.
 
-<sup>4</sup> Sie stellt in Zusammenarbeit mit den Kantonen und den betroffenen Bundesstellen den Vollzug von Artikel 4 Absatz 3<sup>bis</sup> sicher und kann zu diesem Zweck Empfehlungen erlassen.[^18]
+<sup>4</sup> Sie stellt in Zusammenarbeit mit den Kantonen und den betroffenen Bundesstellen den Vollzug von Artikel 4 Absatz 3<sup>bis</sup> sicher und kann zu diesem Zweck Empfehlungen erlassen.[^19]
 
-###### Art. 8a[^19] Amtshilfe
+###### Art. 8a[^20] Amtshilfe
 
 Amtsstellen des Bundes, der Kantone und der Gemeinden wirken an den Abklärungen der Wettbewerbskommission auf Anfrage hin mit und stellen die notwendigen Unterlagen zur Verfügung.
 
-###### Art. 8b[^20] Auskunftspflicht
+###### Art. 8b[^21] Auskunftspflicht
 
 Betroffene Personen sind verpflichtet, der Wettbewerbskommission alle für deren Abklärungen erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.
 
-###### Art. 8c[^21] Verletzung der Auskunftspflicht
+###### Art. 8c[^22] Verletzung der Auskunftspflicht
 
-<sup>1</sup> Wer die Auskunftspflicht nach Artikel 8*b* nicht oder nicht richtig erfüllt, wird mit Busse bestraft.[^22]
+<sup>1</sup> Wer die Auskunftspflicht nach Artikel 8*b* nicht oder nicht richtig erfüllt, wird mit Busse bestraft.[^23]
 
-<sup>2</sup> Die Wettbewerbskommission verfolgt und beurteilt die Verletzung der Auskunftspflicht nach den Verfahrensvorschriften des Bundesgesetzes vom 22. März 1974[^23] über das Verwaltungsstrafrecht.
+<sup>2</sup> Die Wettbewerbskommission verfolgt und beurteilt die Verletzung der Auskunftspflicht nach den Verfahrensvorschriften des Bundesgesetzes vom 22. März 1974[^24] über das Verwaltungsstrafrecht.
 
 ###### Art. 9 Rechtsschutz
 
-<sup>1</sup> Beschränkungen des freien Zugangs zum Markt sind in Form einer Verfügung zu erlassen.[^24]
+<sup>1</sup> Beschränkungen des freien Zugangs zum Markt sind in Form einer Verfügung zu erlassen.[^25]
 
 <sup>2</sup>
 
@@ -148,11 +148,11 @@ Das kantonale Recht sieht wenigstens ein Rechtsmittel an eine verwaltungsunabhä
 
 - a. wenn der Wert eines Auftrags den Schwellenwert für das Einladungsverfahren gemäss kantonalem oder interkantonalem Recht über das öffentliche Beschaffungswesen erreicht oder überschreitet;
 - b. bei Aufnahme und Streichung einer Anbieterin oder eines Anbieters aus einem Verzeichnis und bei der Verhängung einer Sanktion;
-- c. wenn geltend gemacht wird, der Auftrag sei nach den massgebenden Vorschriften öffentlich auszuschreiben.[^25]
+- c. wenn geltend gemacht wird, der Auftrag sei nach den massgebenden Vorschriften öffentlich auszuschreiben.[^26]
 
-<sup>2bis</sup> Die Wettbewerbskommission kann Beschwerde erheben, um feststellen zu lassen, ob ein Entscheid den Zugang zum Markt in unzulässiger Weise beschränkt.[^26]
+<sup>2bis</sup> Die Wettbewerbskommission kann Beschwerde erheben, um feststellen zu lassen, ob ein Entscheid den Zugang zum Markt in unzulässiger Weise beschränkt.[^27]
 
-<sup>3</sup> Erweist sich ein Rechtsmittel im Bereich des öffentlichen Beschaffungswesens als begründet und ist mit der Anbieterin oder dem Anbieter bereits ein Vertrag abgeschlossen worden, so stellt die Rechtsmittelinstanz lediglich fest, inwiefern die angefochtene Verfügung das massgebende Recht verletzt.[^27]
+<sup>3</sup> Erweist sich ein Rechtsmittel im Bereich des öffentlichen Beschaffungswesens als begründet und ist mit der Anbieterin oder dem Anbieter bereits ein Vertrag abgeschlossen worden, so stellt die Rechtsmittelinstanz lediglich fest, inwiefern die angefochtene Verfügung das massgebende Recht verletzt.[^28]
 
 <sup>4</sup> Für Verfügungen von Organen des Bundes gelten die allgemeinen Bestimmungen über die Bundesverwaltungsrechtspflege.
 
@@ -162,7 +162,7 @@ Das kantonale Recht sieht wenigstens ein Rechtsmittel an eine verwaltungsunabhä
 
 <sup>2</sup> Sie kann im Verfahren vor Bundesgericht angehört werden.
 
-###### Art. 10a[^28] Veröffentlichung von Empfehlungen, Gutachten, Verfügungen und Urteilen
+###### Art. 10a[^29] Veröffentlichung von Empfehlungen, Gutachten, Verfügungen und Urteilen
 
 <sup>1</sup> Die Wettbewerbskommission kann ihre Empfehlungen und Gutachten veröffentlichen.
 
@@ -182,7 +182,7 @@ Das kantonale Recht sieht wenigstens ein Rechtsmittel an eine verwaltungsunabhä
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^29]<sup><br></sup>Artikel 9 Absatz 1: 1. Juli 1998<br>alle übrigen Bestimmungen: 1. Juli 1996
+Datum des Inkrafttretens:[^30]<sup><br></sup>Artikel 9 Absatz 1: 1. Juli 1998<br>alle übrigen Bestimmungen: 1. Juli 1996
 
 [^1]: Abs. 1 und Abs. 2 Satz 2 dieser Bestimmung entsprechen den Art. 31bis Abs. 2 und 33 Abs. 2 aBV vom 29. Mai 1874 [BS 1 3].
 [^2]: SR 101
@@ -193,23 +193,24 @@ Datum des Inkrafttretens:[^29]<sup><br></sup>Artikel 9 Absatz 1: 1. Juli 1998<br
 [^7]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
 [^8]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
 [^9]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
-[^10]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
-[^11]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
-[^12]: SR 0.142.112.681
-[^13]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
-[^14]: BBl 2017 2175
-[^15]: SR 0.632.231.422
-[^16]: Dritter Satz eingefügt durch Anhang 7 Ziff. II 7 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
-[^17]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
-[^18]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
+[^10]: Zweiter Satz eingefügt durch Anhang Ziff. 5 des BG vom 15. März 2024, in Kraft seit 1. Jan. 2025 (AS 2024 376; BBl 2022 2651).
+[^11]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
+[^12]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
+[^13]: SR 0.142.112.681
+[^14]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
+[^15]: BBl 2017 2175
+[^16]: SR 0.632.231.422
+[^17]: Dritter Satz eingefügt durch Anhang 7 Ziff. II 7 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^18]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
 [^19]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
 [^20]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
 [^21]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
-[^22]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^23]: SR 313.0
-[^24]: Fassung gemäss Anhang 7 Ziff. II 7 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^22]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
+[^23]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^24]: SR 313.0
 [^25]: Fassung gemäss Anhang 7 Ziff. II 7 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
-[^26]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
-[^27]: Fassung gemäss Anhang Ziff. 138 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^28]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
-[^29]: BRB vom 17. Juni 1996.
+[^26]: Fassung gemäss Anhang 7 Ziff. II 7 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^27]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
+[^28]: Fassung gemäss Anhang Ziff. 138 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^29]: Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006 (AS 2006 2363 2366; BBl 2005 465).
+[^30]: BRB vom 17. Juni 1996.
