@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/316"
 title: "Ordonnance du 25 avril 2018 sur les aides financières à l'accueil extra-familial pour enfants (OAAcc)"
 short: "OAAcc"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-316-20230201-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-316-20250101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les aides financières à l’accueil extra-familial <br>pour 
 
 (OAAcc)
 
-du 25 avril 2018 (État le 1<sup>er</sup> février 2023)
+du 25 avril 2018 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -40,10 +40,10 @@ La présente ordonnance règle pour les aides financières visées à l’art. 1
 
 La présente ordonnance s’applique:
 
-- a. aux structures visées au chapitre 2 qui ouvrent, augmentent leur offre ou commencent la réalisation d’une mesure au plus tard le 31 décembre 2024;
-- b. aux projets à caractère novateur visés au chapitre 3 qui débutent au plus tard le 31 décembre 2024;
-- c. aux augmentations de subventions visées au chapitre 4 prenant effet au plus tard le 31 décembre 2024;
-- d. aux projets visés au chapitre 5 dont l’élaboration du concept détaillé débute au plus tard le 31 décembre 2024.
+- a. aux structures visées au chap. 2 qui ouvrent, augmentent leur offre de façon significative ou commencent la réalisation d’une mesure au plus tard le 31 décembre 2026;
+- b. aux projets à caractère novateur visés au chap. 3 qui débutent au plus tard le 31 décembre 2026;
+- c. aux augmentations de subventions visées au chap. 4 prenant effet au plus tard le 31 décembre 2026;
+- d. aux projets visés au chap. 5 dont l’élaboration du concept détaillé débute au plus tard le 31 décembre 2026.
 
 # Chapitre 2 Aides financières à la création de places d’accueil extra-familial pour enfants
 
@@ -481,28 +481,37 @@ L’ordonnance du 9 décembre 2002 sur les aides financières à l’accueil ext
 
 ## Section 2 Dispositions transitoires
 
-###### Art. 40[^13] Aides financières prévues aux chapitres 2 et 3
+###### Art. 40[^13] Aides financières prévues aux chap. 2 et 3
 
 <sup>1</sup>
 
-Peuvent être déposées jusqu’au 28 février 2023:
+Peuvent être déposées jusqu’au 31 mars 2025:
 
-- a. les demandes d’aides financières pour les structures (chap. 2) qui ouvrent, augmentent leur offre ou commencent la réalisation d’une mesure entre le 1<sup>er</sup> février 2023 et le 28 février 2023;
-- b. les demandes d’aides financières pour les projets à caractère novateur (chap. 3) qui débutent entre le 1<sup>er</sup> février 2023 et le 28 février 2023.
+- a. les demandes d’aides financières pour les structures (chap. 2) qui ouvrent, augmentent leur offre de façon significative ou commencent la réalisation d’une mesure entre le 1<sup>er</sup> janvier 2025 et le 31 mars 2025;
+- b. les demandes d’aides financières pour les projets à caractère novateur (chap. 3) qui débutent entre le 1<sup>er</sup> janvier 2025 et le 31 mars 2025.
 
 <sup>2</sup>
 
-Peuvent être déposées jusqu’au 30 décembre 2024:
+Peuvent être déposées jusqu’au 30 décembre 2026:
 
-- a. les demandes d’aides financières pour les structures (chap. 2) qui ouvrent, augmentent leur offre ou commencent la réalisation d’une mesure au plus tard le 31 décembre 2024;
-- b. les demandes d’aides financières pour les projets à caractère novateur (chap. 3) qui débutent au plus tard le 31 décembre 2024.
+- a. les demandes d’aides financières pour les structures (chap. 2) qui ouvrent, augmentent leur offre de façon significative ou commencent la réalisation d’une mesure au plus tard le 31 décembre 2026;
+- b. les demandes d’aides financières pour les projets à caractère novateur (chap. 3) qui débutent au plus tard le 31 décembre 2026.
 
-###### Art. 41[^14] Aides financières prévues aux chapitres 4 et 5
+###### Art. 41[^14] Aides financières prévues aux chap. 4 et 5
 
-Peuvent être déposées jusqu’au 30 décembre 2024 :
+<sup>1</sup>
 
-- a. les demandes d’aides financières pour les augmentations de subventions (chap. 4) prenant effet au plus tard le 31 décembre 2024;
-- b. les demandes d’aides financières pour les projets (chap. 5) dont l’élaboration du concept détaillé débute au plus tard le 31 décembre 2024.
+Peuvent être déposées jusqu’au 31 mars 2025:
+
+- a. les demandes d’aides financières pour les augmentations de subventions (chap. 4) prenant effet entre le 1<sup>er</sup> janvier 2025 et le 31 mars 2025;
+- b. les demandes d’aides financières pour les projets (chap. 5) dont l’élaboration du concept détaillé débute entre le 1<sup>er</sup> janvier 2025 et le 31 mars 2025.
+
+<sup>2</sup>
+
+Peuvent être déposées jusqu’au 30 décembre 2026:
+
+- a. les demandes d’aides financières pour les augmentations de subventions (chap. 4) prenant effet au plus tard le 31 décembre 2026;
+- b. les demandes d’aides financières pour les projets (chap. 5) dont l’élaboration du concept détaillé débute au plus tard le 31 décembre 2026.
 
 ## Section 3 Entrée en vigueur et durée de validité
 
@@ -515,6 +524,8 @@ Peuvent être déposées jusqu’au 30 décembre 2024 :
 <sup>3</sup> La durée de validité selon l’al. 2 est prolongée jusqu’au 31 janvier 2023.
 
 <sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2024.[^16]
+
+<sup>5</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 31 décembre 2026.[^17]
 
 Annexe 1
 
@@ -588,7 +599,7 @@ Légende:
 - ∑ = somme du nombre de places par bloc horaire et par semaine
 
 [^1]: RS 861
-[^2]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 101).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
@@ -599,7 +610,8 @@ Légende:
 [^10]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
 [^12]: [RO 2003 258; 2011 189; 2015 25]
-[^13]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
-[^14]: Nouvelle teneur selon le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 101).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 29 janv. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 101).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 339).
 [^16]: Introduit par le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2022 868).
+[^17]: Introduit par le ch. I de l’O du 29 janv. 2025, en vigueur depuis le 1er janv. 2025 (RO 2025 101).
