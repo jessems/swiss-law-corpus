@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordonnance du 17 novembre 1999 sur l'organisation du Département fédéral de justice et police (Org DFJP)"
 short: "Org DFJP"
 lang: "fr"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20240501/fr/xml/fedlex-data-admin-ch-eli-cc-2000-57-20240501-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-57-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de justice et polic
 
 (Org DFJP)
 
-du 17 novembre 1999 (État le 1<sup>er</sup> mai 2024)
+du 17 novembre 1999 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -176,7 +176,7 @@ En collaboration avec les autres offices concernés, l’OFJ prépare les actes 
 
 <sup>1</sup> L’OFJ exécute les conventions relatives au droit international privé et au droit international de procédure civile, sous réserve de la compétence d’autres offices fédéraux.
 
-<sup>2</sup> ...[^27]
+<sup>2</sup> Il prépare les formulaires pour les actes du tribunal et des parties et fournit des renseignements sur les frais, l’assistance judiciaire et les possibilités d’obtenir un financement pour mener le procès, conformément au code de procédure civile (CPC)[^27].
 
 <sup>3</sup> Il a la compétence d’approuver, dans les cas non litigieux, les projets pilotes des cantons prévus à l’art. 401 CPC.
 
@@ -490,8 +490,8 @@ Les actes législatifs suivants sont modifiés comme suit:
 [^23]: Introduit par le ch. I de l’O du 27 mars 2024, en vigueur depuis le 1er mai 2024 (RO 2024 133).
 [^24]: RS 0.351.6
 [^25]: RS 351.6
-[^26]: Introduit par le ch. I de l’O du 27 mars 2024, en vigueur depuis le 1er mai 2024 (RO 2024 133).
-[^27]: En vigueur le 1er janv. 2025.
+[^26]: Introduit par le ch. I de l’O du 27 mars 2024, en vigueur depuis le 1er mai 2024, sous réserve de l’al. 2, en vigueur depuis le 1er janv. 2025 (RO 2024 133).
+[^27]: RS 272
 [^28]: RS 221.214.1
 [^29]: Nouvelle teneur selon le ch. I de l’O du 27 mars 2024, en vigueur depuis le 1er mai 2024 (RO 2024 133).
 [^30]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004 (RO 2004 433).

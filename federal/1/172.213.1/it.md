@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP)"
 short: "Org-DFGP"
 lang: "it"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20240501/it/xml/fedlex-data-admin-ch-eli-cc-2000-57-20240501-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2000-57-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale<br>di giustizia e p
 
 (Org-DFGP)
 
-del 17 novembre 1999 (Stato 1° maggio 2024)
+del 17 novembre 1999 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -176,7 +176,7 @@ Nei settori elencati qui di seguito, l’UFG prepara gli atti in collaborazione 
 
 <sup>1</sup> L’UFG esegue le convenzioni in materia di diritto internazionale privato e di procedura civile, nella misura in cui non siano di competenza di altri uffici federali.
 
-<sup>2</sup> ...[^29]
+<sup>2</sup> Mette a disposizione i moduli per i documenti giudiziari e per gli atti scritti delle parti, nonché informazioni sulle spese giudiziarie e sulle possibilità di gratuito patrocinio e di finanziamento del processo in procedure civili secondo il Codice di procedura civile[^29] (CPC).
 
 <sup>3</sup> In casi non controversi è competente per l’approvazione di progetti pilota cantonali secondo l’articolo 401 CPC.
 
@@ -492,8 +492,8 @@ Gli atti normativi seguenti sono modificati come segue:
 [^25]: Introdotto dal n. I dell’O del 27 mar. 2024, in vigore dal 1° mag. 2024 (RU 2024 133).
 [^26]: RS 0.351.6
 [^27]: RS 351.6
-[^28]: Introdotto dal n. I dell’O del 27 mar. 2024, in vigore dal 1° mag. 2024 (RU 2024 133).
-[^29]: In vigore il 1° gen. 2025.
+[^28]: Introdotto dal n. I dell’O del 27 mar. 2024, in vigore dal 1° mag. 2024, cpv. 2 il 1° gen. 2025 (RU 2024 133).
+[^29]: RS 272
 [^30]: RS 221.214.1
 [^31]: Nuovo testo giusta il n. I dell’O del 27 mar. 2024, in vigore dal 1° mag. 2024 (RU 2024 133).
 [^32]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° feb. 2004 (RU 2004 433).
