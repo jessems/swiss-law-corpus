@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "630"
 title: "Gesetz betreffend die Erbschaftssteuern"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/51607/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249259/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9774"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 630
 Gesetz
 betreffend die Erbschaftssteuern
 (EStG)
-vom 27. Mai 1908 (Stand 1. Januar 2020)
+vom 27. Mai 1908 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Luzern,
 in teilweiser Abänderung des Finanzgesetzes vom 9. März 18591, des Armengesetzes
@@ -24,7 +24,8 @@ beschliesst:
 § 1
 1
 
-Von den im Kanton Luzern fallenden Verlassenschaften ist, soweit die §§ 3 und 11 keine Ausnahme machen, eine Erbschaftssteuer zu entrichten.
+Von den im Kanton Luzern fallenden Verlassenschaften ist, soweit die §§ 3 und 11
+keine Ausnahme machen, eine Erbschaftssteuer zu entrichten.
 2
 
 Eine Erbschaftssteuer ist auch zu entrichten auf Ansprüchen aus Versicherungen, die in
@@ -123,8 +124,8 @@ Erblassers stattgefunden haben, ebenso Leistungen, welche der Erblasser durch Er
 des erbschaftssteuerpflichtigen Vermögens mitberechnet.
 2
 
-Für die Entrichtung dieses Teiles der Steuer sind die Erben mit und neben dem Bedachten oder dessen Rechtsnachfolger solidarisch haftbar, jedoch nur bis auf den Betrag des
-Nachlasses. Dem Zahlenden bleibt das Regressrecht gewahrt.
+Für die Entrichtung dieses Teiles der Steuer sind die Erben mit und neben dem Bedachten oder dessen Rechtsnachfolger solidarisch haftbar, jedoch nur bis auf den Betrag
+des Nachlasses. Dem Zahlenden bleibt das Regressrecht gewahrt.
 
 Nr. 630
 
@@ -203,9 +204,7 @@ d.
 Erbteile, Vermächtnisse und Schenkungen, welche den Betrag von Fr. 1000.–
 nicht übersteigen, sofern der Bedachte nicht ein Vermögen von über Fr. 10 000.–
 oder einen Erwerb von über Fr. 4000.– versteuert,
-e. * Erbteile, Vermächtnisse und Schenkungen an den Ehegatten, an den eingetragenen
-Partner sowie an den Lebenspartner, sofern dieser mit der verstorbenen Person
-während mindestens zwei Jahren in einer eheähnlichen Beziehung zusammengelebt hat.
+e. * Erbteile, Vermächtnisse und Schenkungen an den Ehegatten, an den eingetragenen Partner sowie an den Lebenspartner, sofern dieser mit der verstorbenen Person während mindestens zwei Jahren in einer eheähnlichen Beziehung zusammengelebt hat.
 2
 ... *
 
@@ -217,8 +216,11 @@ und zu 30 Prozent an die Einwohnergemeinde, welche die Erbschaftssteuern veranla
 (§ 15 Abs. 1). *
 2
 
-Es ist den Gemeinden freigestellt, von dem ihnen zufallenden Anteile einen Teil dem
-Schulfonds zuzuwenden.
+Der am Monatsende bestehende Saldo der Steuerbeträge ist innert 15 Tagen an den
+Kanton zu überweisen. Bei verspäteter Ablieferung wird ein vom Regierungsrat festgelegter Zins erhoben. *
+3
+
+Die Einwohnergemeinde, welche die Veranlagung und den Bezug vornimmt, erhält eine vom Regierungsrat festzulegende Veranlagungs- und Bezugsprovision. *
 
 § 13 *
 
@@ -237,16 +239,17 @@ Die Erbschaftssteuern veranlagt die Gemeinde:
 a. * im Falle von § 2 Absatz 1a am letzten Wohnsitz des Erblassers oder am Ort, an
 dem der Erbgang im Kanton eröffnet wurde,
 b. * im Falle von § 2 Absatz 1b am Ort der gelegenen Sache,
-c. * im Falle von § 2 Absatz 1c am letzten luzernischen Wohnsitz des Erblassers oder,
-wenn dieser im Kanton Luzern keinen Wohnsitz hatte, an seinem luzernischen
-Heimatort.
 
 Nr. 630
 
 5
 
-2
+c. *
 
+im Falle von § 2 Absatz 1c am letzten luzernischen Wohnsitz des Erblassers oder,
+wenn dieser im Kanton Luzern keinen Wohnsitz hatte, an seinem luzernischen
+Heimatort.
+2
 Die Gemeinde kann zur Erfüllung von Aufgaben, die ihr übertragen werden, eine Verwaltungsstelle bezeichnen. Mehrere Gemeinden können eine gemeinsame Verwaltungsstelle bezeichnen.
 3
 
@@ -275,51 +278,49 @@ Sie erlässt die für dessen richtige und einheitliche Anwendung erforderlichen 
 und bestimmt die Steuerformulare. *
 4
 
-Erlässt sie einen Vorbescheid, ist dieser für die Veranlagungsbehörde verbindlich. *
-
-§ 17
-Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 1859 6,
-§ 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 18797 und § 99 des Erziehungsgesetzes vom 29. November 18988 sowie die einschlägigen Bestimmungen des
-§ 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 18899 aufgehoben.
-1
-
 4
 
 5
 
-6
-7
-8
-9
+Erlässt sie einen Vorbescheid, ist dieser für die Veranlagungsbehörde verbindlich. *
 
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni
-2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
 Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
 der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
 2007 (G 2007 33), wurde die Bezeichnung «kantonale Steuerverwaltung» durch «Dienststelle Steuern
 des Kantons» ersetzt.
-G III 231 und Z II 341
-G VI 314
-G VIII 26
-G VII 102
 
 6
 
 Nr. 630
 
+§ 17
+Durch dieses Gesetz werden die §§ 51–53 des Finanzgesetzes vom 9. März 18596,
+§ 179 Ziff. 2–3 des Erziehungsgesetzes vom 26. September 18797 und § 99 des Erziehungsgesetzes vom 29. November 18988 sowie die einschlägigen Bestimmungen des
+§ 26 Ziff. 2 und des § 32 Ziff. 2 des Armengesetzes vom 21. November 18899 aufgehoben.
+1
+
 § 18
 1
 
 Dieses Gesetz ist urschriftlich ins Staatsarchiv niederzulegen und – vorbehältlich einer
-allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung 10 und Vollziehung mitzuteilen.
+allfälligen Volksabstimmung – dem Regierungsrate zur Bekanntmachung10 und Vollziehung mitzuteilen.
 2
 
+6
+7
+8
+9
 10
 
 11
 
-Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt. 11
+Der Zeitpunkt des Inkrafttretens des Gesetzes wird vom Regierungsrate festgesetzt.11
 
+G III 231 und Z II 341
+G VI 314
+G VIII 26
+G VII 102
 Dieses Gesetz wurde am 4. Juni 1908 im Kantonsblatt veröffentlicht (K 1908 557). Die Referendumsfrist lief am 14. Juli 1908 unbenützt ab (K 1908 715).
 Das Gesetz wurde auf den 1. Oktober 1908 in Kraft erklärt (K 1908 715).
 
@@ -341,6 +342,8 @@ Erlass
 § 11 Abs. 2
 § 12 Abs. 1
 § 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
 § 13
 § 15
 § 15 Abs. 1, a.
@@ -364,6 +367,8 @@ Beschlussdatum
 09.03.2009
 10.09.2007
 18.02.2019
+18.03.2024
+18.03.2024
 15.05.1945
 19.03.2007
 12.12.2016
@@ -387,6 +392,8 @@ Inkrafttreten
 01.01.2011
 01.01.2008
 01.01.2020
+01.01.2025
+01.01.2025
 01.07.1945
 01.01.2008
 01.01.2018
@@ -410,6 +417,8 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -433,6 +442,8 @@ G 2017-035
 G 2009 321
 G 2007 342
 G 2019-017
+G 2024-074
+G 2024-074
 G XIII 154
 G 2007 108
 G 2017-035
@@ -470,6 +481,8 @@ Beschlussdatum
 12.12.2016
 12.12.2016
 18.02.2019
+18.03.2024
+18.03.2024
 
 Inkrafttreten
 01.10.1908
@@ -493,6 +506,8 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2020
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -516,6 +531,8 @@ Erlass
 § 15 Abs. 1, b.
 § 15 Abs. 1, c.
 § 12 Abs. 1
+§ 12 Abs. 2
+§ 12 Abs. 3
 
 Änderung
 Erstfassung
@@ -539,6 +556,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
 Fundstelle G
 G IX 50
@@ -562,3 +581,5 @@ G 2017-035
 G 2017-035
 G 2017-035
 G 2019-017
+G 2024-074
+G 2024-074
