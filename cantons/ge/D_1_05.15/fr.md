@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2023-09-06"
-source: "https://www.lexfind.ch/tolv/232241/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249887/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 septembre 2023
+Dernières modifications au 1er janvier 2025
 
 Règlement sur l'établissement
 des états financiers
@@ -131,7 +131,9 @@ c) les mises à disposition de moyens à titre gratuit ou à des conditions pré
 comptabilisées dans les états financiers (IPSAS 23 et 41);(17)
 d) les moins-values réalisées lors d'aliénations d'immeubles au titre d'apports en nature effectués par l'Etat
 dans le cadre de projets d'investissement d'utilité publique régis par une loi sont amorties sur la durée
-appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 17).(12)
+appropriée définie en fonction de la durée d'utilité des actifs (IPSAS 45);(22)
+e) les loyers versés par l'Etat pour l'usage de choses mobilières ou de biens immobiliers ne sont pas
+comptabilisés selon la norme IPSAS 43, mais selon la norme IPSAS 13.(22)
 Art. 7A(2) Information financière liée aux dérogations
 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée :
 a) l'incidence de la dérogation à la norme IPSAS 39 se basant sur les données produites par les caisses de
@@ -139,14 +141,15 @@ pension (taux de couverture, capitaux de prévoyance, découvert). (8) Les autre
 de mentionner l'incidence de cette dérogation dans leurs états financiers. Elles peuvent néanmoins en faire
 mention, pour autant qu'elles se fondent sur des données produites par les caisses de pension et que
 l'information fournie n'induise pas en erreur l'utilisateur des états financiers;
-b) l'incidence de la dérogation aux normes IPSAS 23 et 29, évaluée selon les modalités définies à l'article 8,
-alinéa 2. Les autres entités sont également tenues de mentionner l'incidence de cette dérogation dans
-leurs états financiers;(6)
+
 Source SILGENEVE PUBLIC, 2
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
-c) l'incidence de la dérogation à la norme IPSAS 17, selon les moins-values non comptabilisées l'année en
-cours.(6)
+b) l'incidence de la dérogation aux normes IPSAS 23 et 41, évaluée selon les modalités définies à l'article 8,
+alinéa 2. Les autres entités sont également tenues de mentionner l'incidence de cette dérogation dans
+leurs états financiers;(22)
+c) l'incidence de la dérogation à la norme IPSAS 45, selon les moins-values non comptabilisées l'année en
+cours.(22)
 
 Section 2
 
@@ -202,14 +205,14 @@ Art. 13C(3) Financements spéciaux et fonds affectés
 1 Les fonds affectés et financements spéciaux énumérés à l'annexe IV, faisant partie intégrante du présent
 règlement, sont gérés au bilan sans passage par les comptes de résultat ou d'investissement de l'Etat (approche
 dite « bilan/bilan »). Ils font l'objet d'une comptabilité distincte.
-2 Les fonds affectés et financements spéciaux énumérés à l'annexe IV font l'objet d'une publication séparée
-selon les règles édictées par le département des finances, des ressources humaines et des affaires
-extérieures(20).
 Source SILGENEVE PUBLIC, 3
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
-3 Lorsqu'un fonds ou un financement spécial est dissous en raison de l'abrogation de la loi qui l'instituait, son
+2 Les fonds affectés et financements spéciaux énumérés à l'annexe IV font l'objet d'une publication séparée
 
+selon les règles édictées par le département des finances, des ressources humaines et des affaires
+extérieures(20).
+3 Lorsqu'un fonds ou un financement spécial est dissous en raison de l'abrogation de la loi qui l'instituait, son
 produit éventuel est liquidé.(6)
 Art. 13D(3) Libéralités de tiers affectées
 1 On entend par libéralités de tiers au sens du présent article les dispositions à titre gratuit effectuées par des
@@ -267,12 +270,14 @@ ressources humaines et des affaires extérieures (20) ainsi qu'au département c
 minimum une fois par année, leur plan financier à moyen terme, approuvé par leurs organes compétents.
 2 Le département chargé de la surveillance de l'entité peut fixer à cette dernière un délai de transmission du
 plan financier à moyen terme, approuvé par les organes compétents.
-3 Les estimations effectuées dans le plan financier de l'entité doivent être cohérentes avec celles du plan
-financier quadriennal de l'Etat.
-4 Il revient au département chargé de la surveillance de l'entité concernée de s'assurer de cette cohérence.
 Source SILGENEVE PUBLIC, 4
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
+3 Les estimations effectuées dans le plan financier
+
+de l'entité doivent être cohérentes avec celles du plan
+financier quadriennal de l'Etat.
+4 Il revient au département chargé de la surveillance de l'entité concernée de s'assurer de cette cohérence.
 
 Chapitre V
 
@@ -301,7 +306,7 @@ par le Conseil d'Etat avant le 31 mars. Les états financiers et le rapport de l
 au projet de loi approuvant les états financiers.
 2 Les départements chargés de la surveillance des entités visées par l'article 58, lettre h, de la loi sur la gestion
 administrative et financière de l'Etat, du 4 octobre 2013, préparent les projets de loi approuvant les états
-financiers de l'entité de manière à ce qu'ils soient approuvés par le Conseil d'Etat avant le 30 avril.(3) Les états
+financiers de l'entité de manière à ce qu'ils soient approuvés par le Conseil d'Etat avant le 30 avril. (3) Les états
 financiers dûment approuvés par l’organe d'administration et le rapport de l'organe de révision sont annexés au
 projet de loi approuvant les états financiers.
 3 La publication des états financiers individuels et consolidés de l’Etat intervient le jour de leur présentation par
@@ -340,41 +345,38 @@ Entités consolidées
 1
 2
 3
-4
-5
-6
 
 Etablissements de droit public
 Services industriels de Genève (SIG)
 Hôpitaux universitaires de Genève (HUG)
 Aéroport international de Genève (AIG)
-Transports publics genevois (TPG)
-Université de Genève (UNIGE)
-Hospice général (HG)
 
 Méthode de
 consolidation
 Intégration globale
 Intégration globale
 Intégration globale
-Intégration globale
-Intégration globale
-Intégration globale
 Source SILGENEVE PUBLIC, 5
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
+4
+5
+6
 7
 
+8
+9
+10
+
+Transports publics genevois (TPG)
+Université de Genève (UNIGE)
+Hospice général (HG)
 Institution genevoise de maintien à
 domicile(14) (IMAD)
 Fondations de droit public
 Etablissements publics pour l’intégration
 (EPI)
 Fondation des parkings (FdP)
-
-8
-9
-10
 
 13
 
@@ -423,6 +425,9 @@ Ports Francs et Entrepôts de Genève SA
 18
 
 Intégration globale
+Intégration globale
+Intégration globale
+Intégration globale
 Intégration
 globale(12)
 Intégration
@@ -455,80 +460,51 @@ Cas particulier : motif d'exclusion de la Banque cantonale de Genève (BCGe)
 La Banque cantonale de Genève est exclue du périmètre de consolidation du fait que ses prestations ne font
 pas partie de l'une des politiques publiques publiées au budget (art. 14, al. 1, lettre b).
 Annexe II
-
 N°
-
-Tableau des normes IPSAS applicables (sous réserve des dérogations édictées par voie
-légale et par le présent règlement)(6)
-Libellé
-
+de la
+norme
+IPSAS
 1
 2
 3
 4
 5
-6(6)
-7(6)
-8(6)
 9
-10
 
+Tableau des normes IPSAS applicables (sous réserve des dérogations édictées par voie
+légale et par le présent règlement)(6)
+
+Libellé de la norme IPSAS
 Présentation des états financiers
 Tableau des flux de trésorerie
 Méthodes comptables, changements d'estimations
 comptables et erreurs
 Effets des variations des cours des monnaies étrangères
 Coûts d'emprunts
-
 Produit des opérations avec contrepartie directe
-Information financière dans les économies
-hyperinflationnistes
 Source SILGENEVE PUBLIC, 6
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
-
 N°
-
-Libellé
-
+de la
+norme
+IPSAS
+10
 11
 12
 13
 14
-15
 16
-17
 18
 19
 20
 21
 22
-
-Contrats de construction
-Stocks
-Contrats de location
-Evénements postérieurs à la date de reporting
-–
-Immeubles de placement
-Immobilisations corporelles
-Information sectorielle
-Provisions, passifs éventuels et actifs éventuels
-Information relative aux parties liées
-Dépréciation d'actifs non générateurs de trésorerie
-Présentation d'informations financières sur le secteur des
-administrations publiques
-Produits des opérations sans contrepartie directe (impôts et
-transferts)
-Présentation de l'information budgétaire dans les états
-financiers
-
 23
 24
-25(8)
 26
 27
 28
-29(17)
 30
 31
 32
@@ -542,7 +518,33 @@ financiers
 40
 41
 42
+44
+45
+46
+Annexe III
+N°
+1
+2
+3
 
+Libellé de la norme IPSAS
+Information financière dans les économies
+hyperinflationnistes
+Contrats de construction
+Stocks
+Contrats de location
+Evénements postérieurs à la date de reporting
+Immeubles de placement
+Information sectorielle
+Provisions, passifs éventuels et actifs éventuels
+Information relative aux parties liées
+Dépréciation d'actifs non générateurs de trésorerie
+Présentation d'informations financières sur le secteur des
+administrations publiques
+Produits des opérations sans contrepartie directe (impôts
+et transferts)
+Présentation de l'information budgétaire dans les états
+financiers
 Dépréciation d'actifs générateurs de trésorerie
 Agriculture
 Instruments financiers : présentation
@@ -553,25 +555,19 @@ Première adoption des normes IPSAS basées sur la
 comptabilité d'exercice
 Etats financiers individuels
 Etats financiers consolidés
-Participations dans les sociétés associées et les entreprises
-conjointes
+Participations dans les sociétés associées et les
+entreprises conjointes
 Accords conjoints
 Informations à fournir sur les participations dans d'autres
 entités
 Avantages du personnel
 Regroupements d'entreprises dans le secteur public
-Instruments financiers(17)
-Prestations sociales(19)
-
-Annexe III
-N°
-1
-2
-3
-4
-5
-6
-
+Instruments financiers
+Prestations sociales
+Actifs non courants détenus en vue de la vente et activités
+abandonnées
+Immobilisations corporelles
+Evaluation(22)
 Référentiels comptables applicables aux entités
 Entités
 
@@ -579,30 +575,28 @@ Etablissements de droit public
 Services industriels de Genève (SIG)
 Hôpitaux universitaires de Genève (HUG)
 Aéroport international de Genève (AIG)
-Transports publics genevois (TPG)
-Université de Genève (UNIGE)
-Hospice général (HG)
 
 Référentiel
 comptable
 IFRS
 IPSAS*
 IFRS
-IPSAS*
-IPSAS*
-IPSAS*
 Source SILGENEVE PUBLIC, 7
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
-Référentiel
-comptable
 
 N°
 
 Entités
 
+4
+5
+6
 7
 
+Transports publics genevois (TPG)
+Université de Genève (UNIGE)
+Hospice général (HG)
 Institution genevoise de maintien à domicile(14)
 (IMAD)
 Fondations de droit public
@@ -643,6 +637,11 @@ Ports Francs et Entrepôts de Genève SA
 19
 20
 
+Référentiel
+comptable
+IPSAS*
+IPSAS*
+IPSAS*
 IPSAS*
 IPSAS*(12)
 IPSAS*(12)
@@ -661,7 +660,7 @@ IPSAS*(15)
 IPSAS*(15)
 IFRS pour
 les PME(15)
-IPSAS* : IPSAS à l’exception des dérogations édictées par voie légale et par le présent règlement (6)
+IPSAS* : IPSAS à l’exception des dérogations édictées par voie légale et par le présent règlement(6)
 Annexe IV(3) Fonds affectés et financements spéciaux(15)
 N°
 
@@ -688,11 +687,6 @@ Fonds de rééquipement des
 centres de formation
 professionnelle
 
-5
-
-Fonds de course des centres de
-formation professionnelle
-
 L 1 20
 Loi sur la gestion des
 déchets (LGD), du 20
@@ -711,11 +705,7 @@ pour chaque centre de
 formation professionnelle
 (LFPCFP), du
 14 novembre 2014
-C 1 11
-Loi sur la création de 2
-fonds propres affectés
-pour chaque centre de
-formation professionnelle
+
 Source SILGENEVE PUBLIC, 8
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
@@ -723,6 +713,13 @@ rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 N°
 
 Dénomination
+
+Référence légale
+
+5
+
+Fonds de course des centres de
+formation professionnelle
 
 6
 
@@ -759,7 +756,11 @@ arbres
 
 Fonds scolaire
 
-Référence légale
+C 1 11
+Loi sur la création de 2
+fonds propres affectés
+pour chaque centre de
+formation professionnelle
 (LFPCFP), du
 14 novembre 2014
 L 1 30
@@ -803,37 +804,33 @@ Loi sur l’instruction
 publique (LIP), du
 17 septembre 2015(18)
 
+RSG
+
+Intitulé
+
+D 1 05.15 R sur l'établissement des états
+financiers
+Modifications :
+
 Date
 d'adoption
 
 Entrée en
 vigueur
 
-D 1 05.15 R sur l'établissement des états
 10.12.2014
-financiers
-Modifications :
+
+17.12.2014
+
+Source SILGENEVE PUBLIC, 9
+
+rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 1. n. : (d. : 7/1b-c >> 7/1c-d) 7/1b, 13A,
-11.03.2015
 annexe II (ch. 33, 34, 35, 36. 37, 38);
 n.t. : 2, 6/2, 7/3b, annexe II (intitulé, barre
 de titre)
 2. n. : 7/1e, 7/1f, 7A, 13B, annexe III
-24.02.2016
 (ch. 18);
-
-17.12.2014
-
-RSG
-
-Intitulé
-
-01.04.2015
-
-02.03.2016
-Source SILGENEVE PUBLIC, 9
-
-rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe
 III (5e sous-titre);
 a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
@@ -887,12 +884,14 @@ a. : 6/2 (d. : 6/3 >> 6/2), annexe II
 (d. : annexe IV (ch. 7-12) >> annexe IV
 (ch. 6-11))
 16. n.t. : annexe IV (ch. 9)
-17. n. : 4/7, (d. : 14/3 >> 14/4) 14/3,
-annexe II (ch. 41);
-n.t. : 4/6, 6, 7/c, 14/2 phr. 1, 14/4, 15/1;
-a. : annexe II (ch. 29, 3e colonne)
-18. n. : annexe IV (ch. 12)
-19. n. : annexe II (ch. 42)
+
+11.03.2015
+
+01.04.2015
+
+24.02.2016
+
+02.03.2016
 
 11.01.2017
 
@@ -937,29 +936,38 @@ a. : annexe II (ch. 29, 3e colonne)
 08.12.2021
 
 19.10.2022
-08.02.2023
 
 01.11 2022
+Source SILGENEVE PUBLIC, 10
+
+rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
+17. n. : 4/7, (d. : 14/3 >> 14/4) 14/3,
+annexe II (ch. 41);
+n.t. : 4/6, 6, 7/c, 14/2 phr. 1, 14/4, 15/1;
+a. : annexe II (ch. 29, 3e colonne)
+18. n. : annexe IV (ch. 12)
+19. n. : annexe II (ch. 42)
+20. n.t. : rectification selon 7C/1, B 2 05 (3/3,
+13C/2, 17/1, 18/2, 20/1, 21/2 phr. 1)
+21. n.t. : 4/3, 4/4
+22. n. : 7/e; n.t. : 7/d, 7A/b, 7A/c, annexe II
+
+08.02.2023
+
 15.02.2023
 
 01.03.2023
 03.05.2023
+29.08.2023
 
 08.03.2023
 10.05.2023
-Source SILGENEVE PUBLIC, 10
-
-rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
-20. n.t. : rectification selon 7C/1, B 2 05 (3/3,
-13C/2, 17/1, 18/2, 20/1, 21/2 phr. 1)
-21. n.t. : 4/3, 4/4
-
-29.08.2023
-
 29.08.2023
 
 30.08.2023
+04.12.2024
 
 06.09.2023
+01.01.2025
 
 Source SILGENEVE PUBLIC, 11
