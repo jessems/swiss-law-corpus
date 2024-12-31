@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/3/versions/2377/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/3/versions/2505/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7309"
 format: "lexwork"
 ---
 
 VIII E/21/3
 
-Gesetz über die öffentliche Sozialhilfe
+Gesetz über die öffentliche Sozialhilfe \*
 
-(Sozialhilfegesetz)
+(Sozialhilfegesetz; SHG)
 
-Vom 07.05.1995 (Stand 01.01.2023)
+Vom 07.05.1995 (Stand 01.01.2025)
 
 Die Landsgemeinde,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>2</sup> Die Sozialhilfe ist nur so lange zu gewähren, bis die Hilfesuchenden wirtschaftlich und sozial wieder selbstständig sind.
 
-<sup>3</sup> Sie umfasst die Sicherung einer menschenwürdigen Existenz der Hilfe suchenden, unabhängig von den Ursachen der Notlage, von Alter, Geschlecht, Religion oder Staatsangehörigkeit.
+<sup>3</sup> Sie umfasst die Sicherung einer menschenwürdigen Existenz, unabhängig von den Ursachen der Notlage, von Alter, Geschlecht, Religion oder Staatsangehörigkeit. \*
 
 ###### Art. 4 Grundsätze der Hilfeleistung
 
@@ -98,7 +98,7 @@ beschliesst:
 
 ###### Art. 6c \* Ansprüche unterstützter Personen
 
-<sup>1</sup> Stehen der unterstützten Person Ansprüche gegenüber Dritten zu, so gelten diese im Umfang der für sie erbrachten Leistungen als an die Gemeinde abgetreten. Artikel 26 Absätze 2–4 gelten sinngemäss.
+<sup>1</sup> Stehen der unterstützten Person Ansprüche gegenüber Dritten zu, so gelten diese im Umfang der für sie erbrachten Leistungen als an den Kanton abgetreten. Artikel 26 Absätze 2–4 gelten sinngemäss. \*
 
 ###### Art. 7–8 \* …
 
@@ -112,15 +112,17 @@ beschliesst:
 
 ###### Art. 11 \* Zuständiges Departement
 
-<sup>1</sup> Das zuständige Departement übt die Aufsicht über Heime und heimähnliche Einrichtungen aus, insbesondere über Alters-, Pflege- und Behindertenheime. Vorbehalten bleiben die Zuständigkeiten gemäss der Bildungs- und der Gesundheitsgesetzgebung.
+<sup>1</sup> Der Regierungsrat bezeichnet das für die Aufsicht über Heime und heimähnliche Einrichtungen zuständige Departement. \*
 
-<sup>2</sup> Es beaufsichtigt den Vollzug der Sozialhilfe und ist Beschwerdeinstanz gemäss Artikel 54.
+<sup>2</sup> Das zuständige Departement beaufsichtigt den Vollzug der Sozialhilfe und ist Beschwerdeinstanz gemäss Artikel 54. \*
 
-###### Art. 12 \* Stützpunkte, Vollzugsorgane
+<sup>3</sup> Vorbehalten bleiben die Zuständigkeiten gemäss der Bildungs-, der Gesundheits- und der Pflege- und Betreuungsgesetzgebung. \*
 
-<sup>1</sup> In jeder Gemeinde besteht ein Stützpunkt zur Erbringung eines Grundangebots der öffentlichen Sozialhilfe. Das zuständige Departement bestimmt dieses Grundangebot.
+###### Art. 12 \* Vollzugsorgane \*
 
-<sup>2</sup> Der Regierungsrat bezeichnet die Vollzugsorgane in der Zentralverwaltung und in den Stützpunkten.
+<sup>1</sup> … \*
+
+<sup>2</sup> Der Regierungsrat bezeichnet die Vollzugsorgane. \*
 
 ###### Art. 13 \* …
 
@@ -150,15 +152,17 @@ beschliesst:
 
 # 3. Sozialhilfeleistungen
 
-## 3.1. Vorbeugende Massnahmen
+## 3.1. Präventive Massnahmen \*
 
-###### Art. 17 Vorbeugende Hilfe
+###### Art. 17 Präventive Hilfe \*
 
-<sup>1</sup> Die vorbeugende Hilfe dient zur Abwendung sozialer Notlagen sowie zur Bekämpfung der Ursachen derselben.
+<sup>1</sup> Die präventive Hilfe dient zur Abwendung sozialer Notlagen sowie zur Bekämpfung der Ursachen derselben. \*
 
-<sup>2</sup> Die vorbeugende Hilfe erfolgt durch Information, Beratung oder Schulung, durch allgemeine Öffentlichkeitsarbeit sowie durch Beiträge.
+<sup>2</sup> Die präventive Hilfe erfolgt durch aufsuchende Sozialarbeit in den Gemeinden, Information, Beratung oder Schulung, durch allgemeine Öffentlichkeitsarbeit sowie durch Beiträge. \*
 
-<sup>3</sup> Der Kanton koordiniert die vorbeugende Hilfe der öffentlichen und privaten Organisationen.
+<sup>3</sup> Der Kanton koordiniert die präventive Hilfe der öffentlichen und privaten Organisationen. \*
+
+<sup>4</sup> Der Kanton und die Gemeinden fördern präventive Massnahmen im Rahmen ihrer Zuständigkeiten. \*
 
 ###### Art. 18 \* …
 
@@ -168,7 +172,7 @@ beschliesst:
 
 <sup>1</sup> Wer sich in einer Notlage befindet, kann bei der zuständigen Sozialhilfestelle um persönliche Hilfe nachsuchen. \*
 
-<sup>2</sup> Die zuständige Stelle gewährt die persönliche Hilfe selbst oder vermittelt die Dienstleistungen anderer öffentlicher oder privater Institutionen. \*
+<sup>2</sup> Diese gewährt die persönliche Hilfe selbst oder vermittelt die Dienstleistungen anderer öffentlicher oder privater Institutionen. \*
 
 <sup>3</sup> Die persönliche Hilfe ist durch geeignetes Personal zu erbringen. Sie ist in der Regel an kein bestimmtes Verfahren gebunden und kostenlos, sofern keine speziellen Behandlungen und Abklärungen durch Dritte notwendig sind.
 
@@ -224,7 +228,7 @@ beschliesst:
 
 <sup>2</sup> Art und Dauer der Unterbringung, Betreuung und Zugang zum Arbeitsmarkt bestimmen sich aufgrund des Verfahrensstands, des Status sowie des Verhaltens der betreffenden Person.
 
-<sup>3</sup> Die um Sozial- und Nothilfe ansuchenden ausländischen Personen haben insbesondere ihren Mitwirkungspflichten im Asylverfahren nach zukommen und die Anordnungen der zuständigen Behörden zu befolgen.
+<sup>3</sup> Die um Sozial- und Nothilfe ansuchenden ausländischen Personen haben insbesondere ihren Mitwirkungspflichten im Asylverfahren nachzukommen und die Anordnungen der zuständigen Behörden zu befolgen. \*
 
 <sup>4</sup> Der Regierungsrat erlässt die nötigen Ausführungsvorschriften, namentlich über die Zuständigkeiten, die Platzierung, die Unterbringung und Betreuung, die Gesundheitsversorgung, die Ausbildung und Beschäftigung sowie den Zugang zum Arbeitsmarkt.
 
@@ -302,7 +306,7 @@ beschliesst:
 
 <sup>1</sup> Die Unterstützungspflicht von Verwandten unterstützter Personen richtet sich nach den Bestimmungen des ZGB.
 
-<sup>2</sup> Der Kanton kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. In Bezug auf die ungedeckten Kosten der stationären Betreuung in Alters- und Pflegeheimen steht diese Befugnis der pflichtigen Gemeinde (Art. 6a) zu; die Gemeinden können dem Kanton entsprechende Mandate erteilen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen. \*
+<sup>2</sup> Der Kanton kann den Anspruch auf Unterstützung bei den Verwandten geltend machen. Die Auswirkungen auf die Betroffenen sind jeweils angemessen zu berücksichtigen. \*
 
 <sup>3</sup> In Streitfällen ist Klage beim nach Artikel 329 ZGB zuständigen Gericht einzureichen. \*
 
@@ -318,9 +322,9 @@ beschliesst:
 
 ###### Art. 33 Geltendmachung des Anspruchs, Verjährung
 
-<sup>1</sup> Rückerstattungen sind mittels anfechtbarer Verfügung geltend zu machen. \*
+<sup>1</sup> Rückerstattungsforderungen sind mit anfechtbarer Verfügung geltend zu machen. \*
 
-<sup>2</sup> Rückerstattungsforderungen unterliegen keiner Zinspflicht, ausgenommen bei unrechtmässigem Bezug.
+<sup>2</sup> Sie unterliegen keiner Zinspflicht, ausgenommen bei unrechtmässigem Bezug. \*
 
 <sup>3</sup> Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person innert 15 Jahren, gegenüber den Erben innert 20 Jahren seit dem letzten Bezug der Hilfe.
 
@@ -350,7 +354,7 @@ beschliesst:
 
 <sup>2</sup> Diese Stelle leistet auf Gesuch hin bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise Inkassohilfe (Art. 131 Abs. 1 und 290 ZGB).
 
-<sup>3</sup> Sie richtet auf begründetes Gesuch hin der erziehungsberechtigten Person Vorschüsse für den Unterhalt des Kindes aus, wenn Vater oder Mutter oder beide ihrer Unterhaltspflicht nicht nachkommen (Art. 293 Abs. 2 ZGB). \*
+<sup>3</sup> Sie richtet auf begründetes Gesuch hin Vorschüsse für den Unterhalt des Kindes aus, wenn Vater oder Mutter oder beide ihrer Unterhaltspflicht nicht nachkommen (Art. 293 Abs. 2 ZGB). \*
 
 <sup>4</sup> Der Landrat erlässt eine Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen[^6]. Er regelt insbesondere Gegenstand, Umfang, Voraussetzungen, Verfahren, Kostentragung und Gebührenerhebung.
 
@@ -404,19 +408,19 @@ beschliesst:
 
 ###### Art. 40 \* Wirtschaftliche Hilfe
 
-<sup>1</sup> Der Kanton sorgt für rasche und genügende Sozialhilfe für suchtgefährdete und suchtkranke Hilfesuchende und ihre Angehörigen. Er kann mit aussen stehenden Beratungsstellen zusammenarbeiten.
+<sup>1</sup> Der Kanton sorgt für rasche und genügende Sozialhilfe für suchtgefährdete und suchtkranke Hilfesuchende und ihre Angehörigen. Er kann mit aussenstehenden Beratungsstellen zusammenarbeiten. \*
 
-<sup>2</sup> Der Kanton trägt die Kosten für anerkannte ambulante und stationäre Entzugsbehandlungen, Entzugstherapien und Nachbehandlungen, soweit sie von den Suchterkrankten nicht selber getragen werden können.
+<sup>2</sup> Der Kanton trägt auf Gesuch hin die Kosten für anerkannte ambulante und stationäre Entzugsbehandlungen, Entzugstherapien und Nachbehandlungen, soweit sie von den Suchterkrankten nicht selber getragen werden können. \*
 
 ###### Art. 41 Beratung, Betreuung, Beiträge \*
 
-<sup>1</sup> Der Kanton koordiniert die Tätigkeiten der Suchthilfe mit aussen stehenden Beratungsstellen. Er arbeitet dabei mit anderen Kantonen zusammen. \*
+<sup>1</sup> Der Kanton koordiniert die Tätigkeiten der Suchthilfe mit aussenstehenden Beratungsstellen. Er arbeitet dabei mit anderen Kantonen zusammen. \*
 
 <sup>2</sup> Der Kanton betreibt Beratungs- und Betreuungseinrichtungen für Suchterkrankte oder Suchtgefährdete. Er kann diese Aufgaben gemeinnützigen Institutionen übertragen.
 
-<sup>3</sup> Der Kanton kann öffentlichen oder privaten gemeinnützigen Institutionen der Suchthilfe Beiträge gewähren. \*
+<sup>3</sup> Der Kanton kann öffentlichen oder privaten gemeinnützigen Institutionen der Suchthilfe Beiträge gewähren. Sie können mit Auflagen und Bedingungen verbunden werden. \*
 
-<sup>4</sup> Beiträge an Heime und heimähnliche Einrichtungen richten sich nach den Artikeln 50 und 51. Die Beiträge können mit Auflagen und Bedingungen verbunden werden.
+<sup>4</sup> … \*
 
 # 5. Aus- und Weiterbildung
 
@@ -424,7 +428,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat fördert die Aus- und Weiterbildung der im Bereich der Sozialhilfe Tätigen. Er kann dafür Beiträge gewähren.
 
-<sup>2</sup> Der Regierungsrat erstellt eine Liste der als beitragsberechtigt anerkannten Ausbildungen. Er kann mit ausserkantonalen Ausbildungsinstitutionen Vereinbarungen über Aufnahme und Kostenbeteiligung von Glarner Schülerinnen und Schülern treffen.
+<sup>2</sup> Der Regierungsrat erstellt eine Liste der als beitragsberechtigt anerkannten Ausbildungen. Er kann mit ausserkantonalen Ausbildungsinstitutionen Vereinbarungen über Aufnahme und Kostenbeteiligung von Glarner Studierenden treffen. \*
 
 # 6. Heimaufsicht
 
@@ -474,15 +478,13 @@ beschliesst:
 
 <sup>1</sup> Soweit dieses Gesetz keine abweichenden Bestimmungen enthält, richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz.
 
-###### Art. 53 Gesuch
-
-<sup>1</sup> Ein Gesuch ist beim örtlich zuständigen Stützpunkt gemäss Artikel 13 einzureichen. \*
-
-<sup>2</sup> Jede kantonale oder kommunale Behörde oder Verwaltungsstelle ist verpflichtet, hilfesuchende Personen auf die Möglichkeiten eines Unterstützungsgesuches hinzuweisen.
+###### Art. 53 \* …
 
 ###### Art. 54 \* Rechtsschutz
 
 <sup>1</sup> Gegen Verfügungen der dem zuständigen Departement nachgeordneten Verwaltungsbehörden kann bei der verfügenden Stelle innert 30 Tagen Einsprache erhoben werden. \*
+
+<sup>1a</sup> Bei Verfügungen zu Leistungseinstellungen kann die Einspracheinstanz dem Rechtsmittel die aufschiebende Wirkung aus wichtigen Gründen entziehen. \*
 
 <sup>2</sup> Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz.
 
@@ -679,12 +681,43 @@ SBE VI/1 59
 | 05.09.2021 | 01.01.2023 | Art. 39d Abs. 1 | geändert | SBE 2022 53 |
 | 05.09.2021 | 01.01.2023 | Art. 43 Abs. 1 | geändert | SBE 2022 53 |
 | 05.09.2021 | 01.01.2023 | Art. 51a | aufgehoben | SBE 2022 53 |
+| 05.05.2024 | 01.01.2025 | Erlasstitel | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 3 Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 6c Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 11 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 11 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 11 Abs. 3 | eingefügt | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 12 | Sachüberschrift geänd. | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 12 Abs. 1 | aufgehoben | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 12 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Titel 3.1. | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 | Sachüberschrift geänd. | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 17 Abs. 4 | eingefügt | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 19 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 24a Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 31 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 33 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 33 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 36 Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 40 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 40 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 41 Abs. 1 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 41 Abs. 3 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 41 Abs. 4 | aufgehoben | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 42 Abs. 2 | geändert | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 53 | aufgehoben | SBE 2024 27 |
+| 05.05.2024 | 01.01.2025 | Art. 54 Abs. 1a | eingefügt | SBE 2024 27 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.1995 | 01.01.1996 | Erstfassung | SBE VI/1 59 |
+| Erlasstitel | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 3 Abs. 3 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 5 | 05.09.2021 | 01.01.2023 | Sachüberschrift geänd. | SBE 2022 47 |
 | Art. 5 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 5 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 47 |
@@ -707,6 +740,7 @@ SBE VI/1 59
 | Art. 6b Abs. 1, 1a. | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 21 |
 | Art. 6b Abs. 1, 2. | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 21 |
 | Art. 6c | 01.05.2011 | 01.05.2011 | eingefügt | SBE XII/2 97 |
+| Art. 6c Abs. 1 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 7 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 294 |
 | Art. 8 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 294 |
 | Titel 2.1. | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 294 |
@@ -716,21 +750,35 @@ SBE VI/1 59
 | Art. 11 | 06.05.2001 | 01.07.2001 | totalrevidiert | SBE VII/9 482 |
 | Art. 11 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
 | Art. 11 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 283 |
+| Art. 11 Abs. 1 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 11 Abs. 2 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 11 Abs. 3 | 05.05.2024 | 01.01.2025 | eingefügt | SBE 2024 27 |
 | Art. 12 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
 | Art. 12 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 283 |
+| Art. 12 | 05.05.2024 | 01.01.2025 | Sachüberschrift geänd. | SBE 2024 27 |
+| Art. 12 Abs. 1 | 05.05.2024 | 01.01.2025 | aufgehoben | SBE 2024 27 |
+| Art. 12 Abs. 2 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 13 | 04.05.2003 | 04.05.2003 | totalrevidiert | SBE VIII/8 425 |
 | Art. 13 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
 | Art. 13 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 283 |
 | Art. 14 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 283 |
 | Art. 15 Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
 | Art. 16 Abs. 3 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 294 |
+| Titel 3.1. | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 17 | 05.05.2024 | 01.01.2025 | Sachüberschrift geänd. | SBE 2024 27 |
+| Art. 17 Abs. 1 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 17 Abs. 2 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 17 Abs. 3 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 17 Abs. 4 | 05.05.2024 | 01.01.2025 | eingefügt | SBE 2024 27 |
 | Art. 18 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
 | Art. 19 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
 | Art. 19 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 19 Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
+| Art. 19 Abs. 2 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 20 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 23 Abs. 3 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 40 |
 | Art. 24a | 04.05.2008 | 01.07.2008 | eingefügt | SBE X/7 478 |
+| Art. 24a Abs. 3 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 26 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 26 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 27 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
@@ -741,10 +789,13 @@ SBE VI/1 59
 | Art. 31 Abs. 2 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 332 |
 | Art. 31 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 31 Abs. 2 | 03.05.2015 | 01.01.2016 | geändert | SBE 2015 21 |
+| Art. 31 Abs. 2 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 31 Abs. 3 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
 | Art. 31 Abs. 3 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 32 Abs. 4 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
 | Art. 33 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
+| Art. 33 Abs. 1 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 33 Abs. 2 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 34 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
 | Art. 34 Abs. 1 | 06.05.2012 | 01.08.2013 | geändert | SBE XII/4 287 |
 | Art. 34 Abs. 2 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
@@ -760,6 +811,7 @@ SBE VI/1 59
 | Art. 36 Abs. 1 | 06.05.2001 | 01.07.2001 | geändert | SBE VII/9 482 |
 | Art. 36 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 36 Abs. 3 | 06.05.2001 | 01.07.2001 | geändert | SBE VII/9 482 |
+| Art. 36 Abs. 3 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 37 | 06.05.2012 | 01.08.2013 | Sachüberschrift geänd. | SBE XII/4 287 |
 | Art. 37 Abs. 1 | 06.05.2012 | 01.08.2013 | geändert | SBE XII/4 287 |
 | Art. 37 Abs. 2 | 06.05.2012 | 01.08.2013 | aufgehoben | SBE XII/4 287 |
@@ -781,9 +833,15 @@ SBE VI/1 59
 | Art. 39d | 04.05.2014 | 01.07.2014 | eingefügt | SBE 2014 29 |
 | Art. 39d Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
 | Art. 40 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
+| Art. 40 Abs. 1 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 40 Abs. 2 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 41 | 06.05.2007 | 01.01.2008 | Sachüberschrift geänd. | SBE X/5 294 |
 | Art. 41 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
+| Art. 41 Abs. 1 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 41 Abs. 3 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
+| Art. 41 Abs. 3 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
+| Art. 41 Abs. 4 | 05.05.2024 | 01.01.2025 | aufgehoben | SBE 2024 27 |
+| Art. 42 Abs. 2 | 05.05.2024 | 01.01.2025 | geändert | SBE 2024 27 |
 | Art. 43 Abs. 1 | 05.09.2021 | 01.01.2023 | geändert | SBE 2022 53 |
 | Art. 44 Abs. 1 | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 283 |
 | Art. 46 | 06.05.2007 | 01.01.2008 | aufgehoben | SBE X/5 294 |
@@ -797,10 +855,12 @@ SBE VI/1 59
 | Art. 51a | 03.05.2015 | 01.01.2016 | eingefügt | SBE 2015 21 |
 | Art. 51a | 05.09.2021 | 01.01.2023 | aufgehoben | SBE 2022 53 |
 | Titel 8. | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
+| Art. 53 | 05.05.2024 | 01.01.2025 | aufgehoben | SBE 2024 27 |
 | Art. 53 Abs. 1 | 06.05.2007 | 01.01.2008 | geändert | SBE X/5 294 |
 | Art. 54 | 06.05.2007 | 01.01.2008 | totalrevidiert | SBE X/5 294 |
 | Art. 54 | 06.05.2012 | 01.01.2013 | totalrevidiert | SBE XII/4 283 |
 | Art. 54 Abs. 1 | 06.05.2001 | 01.07.2001 | geändert | SBE VII/9 482 |
+| Art. 54 Abs. 1a | 05.05.2024 | 01.01.2025 | eingefügt | SBE 2024 27 |
 | Art. 54a | 06.05.2012 | 01.01.2013 | eingefügt | SBE XII/4 283 |
 | Art. 57 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 283 |
 | Art. 58 | 06.05.2012 | 01.01.2013 | aufgehoben | SBE XII/4 283 |
