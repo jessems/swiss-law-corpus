@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/633/5"
 title: "Verordnung über die Viehsteuer"
 lang: "de"
-version: "2024-06-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/5/versions/2455/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20D/633/5/versions/2551/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7566"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Viehsteuer \*
 
 (Viehsteuerverordnung, ViehStV)
 
-Vom 22.04.2014 (Stand 01.06.2024)
+Vom 22.04.2014 (Stand 01.01.2025)
 
 Der Regierungsrat,
 
@@ -27,8 +27,8 @@ verordnet:
 
 <sup>1</sup> Der Tierhalter oder die Tierhalterin respektive der Alpbewirtschafter oder die Alpbewirtschafterin (nachfolgend: Tierhalter) haben pro Tier zu entrichten:
 
-- a. Pferd, Maulesel, Maultier
-- b. Pony, Kleinpferde, Esel
+- a. \* Equiden
+- b. \* …
 - c. \* Rindvieh
 - d. Schwein (ohne Saugferkel)
 - e. \* Schaf und Ziegen
@@ -42,9 +42,13 @@ verordnet:
 
 ###### Art. 2 Einzug
 
-<sup>1</sup> Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig mit den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung[^3] vom kantonstierärztlichen Dienst in Rechnung gestellt. Für die Berechnung gelten als Stichtage die Viehzählung gemäss landwirtschaftlicher Betriebsdatenerhebung und für ausserkantonale Alptiere der Tag der Alpfahrt. \*
+<sup>1</sup> Die Viehsteuern werden dem Tierhalter oder der Tierhalterin gleichzeitig mit den Entsorgungsbeiträgen gemäss Artikel 13 Absatz 3 der Veterinärverordnung[^3] vom kantonstierärztlichen Dienst in Rechnung gestellt. \*
 
 <sup>2</sup> Viehsteuern gemäss Artikel 1 und Entsorgungsbeiträge gemäss Absatz 1, die sich zusammen auf weniger als 20 Franken belaufen, werden nicht bezogen. \*
+
+<sup>3</sup> Für die Berechnung der Viehsteuern und Entsorgungsbeiträge wird die durchschnittliche Anzahl der im Vorjahr in der Tierverkehrsdatenbank «Agate» registrierten Tiere herangezogen. Falls diese Zahlen nicht vorliegen, wird der am 1. Januar des aktuellen Jahres in der Strukturdatenerhebung der Abteilung Landwirtschaft erfasste Tierbestand verwendet. \*
+
+<sup>4</sup> Für die Berechnung der Viehsteuern und Entsorgungsbeiträge von ausserkantonalen Alptieren ist der am 25. Juli des aktuellen Jahres in der Tierverkehrsdatenbank erfasste Bestand massgebend. Liegen diese Zahlen nicht vor, wird bei den Alpwirten nachgefragt. \*
 
 ###### Art. 3 Kostentragung im Schadenfall
 
@@ -71,6 +75,11 @@ SBE 2014 10
 | 24.01.2023 | 01.01.2023 | Art. 1 Abs. 1, e. | geändert | SBE 2023 06 |
 | 14.11.2023 | 01.06.2024 | Art. 1 Abs. 3 | eingefügt | SBE 2023 40 |
 | 14.11.2023 | 01.06.2024 | Art. 2 Abs. 2 | eingefügt | SBE 2023 40 |
+| 25.03.2025 | 01.01.2025 | Art. 1 Abs. 1, a. | geändert | SBE 2025 7 |
+| 25.03.2025 | 01.01.2025 | Art. 1 Abs. 1, b. | aufgehoben | SBE 2025 7 |
+| 25.03.2025 | 01.01.2025 | Art. 2 Abs. 1 | geändert | SBE 2025 7 |
+| 25.03.2025 | 01.01.2025 | Art. 2 Abs. 3 | eingefügt | SBE 2025 7 |
+| 25.03.2025 | 01.01.2025 | Art. 2 Abs. 4 | eingefügt | SBE 2025 7 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -79,12 +88,17 @@ SBE 2014 10
 | Erlass | 22.04.2014 | 01.05.2014 | Erstfassung | SBE 2014 10 |
 | Erlasstitel | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
 | Erlasstitel | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 06 |
+| Art. 1 Abs. 1, a. | 25.03.2025 | 01.01.2025 | geändert | SBE 2025 7 |
+| Art. 1 Abs. 1, b. | 25.03.2025 | 01.01.2025 | aufgehoben | SBE 2025 7 |
 | Art. 1 Abs. 1, c. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 06 |
 | Art. 1 Abs. 1, e. | 24.01.2023 | 01.01.2023 | geändert | SBE 2023 06 |
 | Art. 1 Abs. 2 | 26.06.2018 | 01.01.2018 | geändert | SBE 2018 18 |
 | Art. 1 Abs. 3 | 14.11.2023 | 01.06.2024 | eingefügt | SBE 2023 40 |
 | Art. 2 Abs. 1 | 26.01.2016 | 01.03.2016 | geändert | SBE 2016 04 |
+| Art. 2 Abs. 1 | 25.03.2025 | 01.01.2025 | geändert | SBE 2025 7 |
 | Art. 2 Abs. 2 | 14.11.2023 | 01.06.2024 | eingefügt | SBE 2023 40 |
+| Art. 2 Abs. 3 | 25.03.2025 | 01.01.2025 | eingefügt | SBE 2025 7 |
+| Art. 2 Abs. 4 | 25.03.2025 | 01.01.2025 | eingefügt | SBE 2025 7 |
 
 [^1]: GS IV G/3/2
 [^2]: SR 916.401
