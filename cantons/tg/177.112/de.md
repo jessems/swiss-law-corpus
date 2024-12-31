@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "177.112"
-title: "Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals"
+title: "Rechtsstellungsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/2572/show_as_json"
+version: "2025-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/177.112/versions/2883/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18147"
 format: "lexwork"
 ---
 
 177.112
 
-Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals
+Rechtsstellungsverordnung \*
 
 (RSV)
 
-vom 09.12.2003 (Stand 01.01.2023)
+vom 09.12.2003 (Stand 01.01.2025)
 
 # 1. Allgemeine Bestimmungen
 
@@ -439,6 +439,18 @@ vom 09.12.2003 (Stand 01.01.2023)
 - 4. \* 27 Arbeitstage bis zum Kalenderjahr, in dem das 59. Altersjahr vollendet wird
 - 5. 30 Arbeitstage ab dem Kalenderjahr, in dem das 60. Altersjahr vollendet wird
 
+###### § 42a \* Ferienkauf
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter ab vollendetem 21. Altersjahr, die sich nicht mehr in Ausbildung befinden, können ihren jährlichen Ferienanspruch pro Kalenderjahr nach Ablauf der Probezeit um 5 oder 10 Arbeitstage erhöhen, wenn dies betrieblich möglich ist und ihre laufenden Ferienguthaben gemäss den geltenden Bezugsregelungen abgebaut sind.
+
+<sup>2</sup> Befristet angestellte Mitarbeiterinnen und Mitarbeiter sowie Mitarbeiterinnen und Mitarbeiter im gekündigten Dienstverhältnis können keine zusätzlichen Ferien erwerben.
+
+<sup>3</sup> Das Gesuch für den Erwerb der zusätzlichen Ferien ist von der vorgesetzten Stelle zu bewilligen. Es ist wenigstens drei Monate vor dem geplanten Bezug der zusätzlichen Ferien einzureichen.
+
+<sup>4</sup> Der Wert der zusätzlich erworbenen Ferien wird unter Berücksichtigung des individuellen Ferienanspruchs gemäss § 42 in der Regel im Folgemonat des Bezugs von der Besoldung in Abzug gebracht.
+
+<sup>5</sup> Die zusätzlich erworbenen Ferien sind von der Ferienkürzung gemäss § 46 ausgenommen. Im Übrigen gelten die Bestimmungen von § 43 bis § 45.
+
 ###### § 43 Ferienbezug
 
 <sup>1</sup> Ferien werden von der vorgesetzten Person unter Berücksichtigung der betrieblichen Gegebenheiten und in Absprache mit der Mitarbeiterin oder dem Mitarbeiter festgelegt.
@@ -570,9 +582,9 @@ vom 09.12.2003 (Stand 01.01.2023)
 
 <sup>1</sup> Für die Leistungs- und Gesamtbeurteilung werden folgende fünf Qualifikationen eingesetzt: \*
 
-- 1. \* «sehr gut erfüllt»
-- 2. \* «gut erfüllt»
-- 3. \* «erfüllt»
+- 1. \* «deutlich übertroffen»
+- 2. \* «übertroffen»
+- 3. \* «umfassend erfüllt»
 - 4. \* «teilweise erfüllt»
 - 5. \* «nicht erfüllt»
 
@@ -899,6 +911,7 @@ ABl. 50/2003
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 09.12.2003 | 01.06.2004 | Erstfassung | ABl. 50/2003 |
+| Erlasstitel | 10.09.2024 | 01.01.2025 | geändert | 38/2024 |
 | § 1 Abs. 2 | 29.04.2014 | 01.06.2014 | geändert | ABl. 19/2014 |
 | § 4a | 16.01.2006 | 01.01.2006 | eingefügt | ABl. 3/2006 |
 | § 6 Abs. 1 | 23.11.2010 | 01.01.2011 | geändert | ABl. 47/2010 |
@@ -939,6 +952,7 @@ ABl. 50/2003
 | § 42 Abs. 1, 3. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
 | § 42 Abs. 1, 3. | 06.12.2022 | 01.01.2023 | geändert | 49/2022 |
 | § 42 Abs. 1, 4. | 27.11.2007 | 01.01.2008 | geändert | ABl. 48/2007 |
+| § 42a | 10.09.2024 | 01.01.2025 | eingefügt | 38/2024 |
 | § 46 Abs. 2 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 47 Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 49 Abs. 3 | 25.09.2012 | 01.01.2013 | geändert | ABl. 40/2012 |
@@ -953,9 +967,12 @@ ABl. 50/2003
 | § 53 Abs. 1 | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 53 Abs. 1, 1. | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
 | § 53 Abs. 1, 1. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 53 Abs. 1, 1. | 25.02.2025 | 01.01.2025 | geändert | 9/2025 |
 | § 53 Abs. 1, 2. | 15.03.2016 | 01.01.2018 | geändert | ABl. 39/2016 |
 | § 53 Abs. 1, 2. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 53 Abs. 1, 2. | 25.02.2025 | 01.01.2025 | geändert | 9/2025 |
 | § 53 Abs. 1, 3. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
+| § 53 Abs. 1, 3. | 25.02.2025 | 01.01.2025 | geändert | 9/2025 |
 | § 53 Abs. 1, 4. | 30.11.2021 | 01.01.2022 | geändert | ABl. 48/2021 |
 | § 53 Abs. 1, 5. | 30.11.2021 | 01.01.2022 | eingefügt | ABl. 48/2021 |
 | § 53 Abs. 2 | 15.03.2016 | 01.01.2018 | eingefügt | ABl. 39/2016 |
