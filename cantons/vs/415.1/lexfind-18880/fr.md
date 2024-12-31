@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "415.1"
 title: "Gesetz über den Sport"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/415.1/versions/2434/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/415.1/versions/3432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18880"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>sur le sport
 
-du 14.09.2012 (état 01.01.2018)
+du 14.09.2012 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -194,7 +194,7 @@ ordonne:[^1]
 
 ###### Art. 17 Constitution et but
 
-<sup>1</sup> Le Fonds du sport est constitué de la part du bénéfice annuel attribué pour lesport par la Loterie romande au canton du Valais, de dons, de legs éventuels, des intérêts ainsi que de toute autre ressource.
+<sup>1</sup> Le Fonds du sport est constitué de la part du bénéfice annuel attribué pour le sport par la Loterie romande au canton du Valais, de dons, de legs éventuels, ainsi que de toute autre ressource. \*
 
 <sup>2</sup> Il est destiné à soutenir le développement des activités sportives et physiques.
 
@@ -339,11 +339,13 @@ RCV BO/Abl. 41/2012, 17/2018
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 14.09.2012 | 01.01.2018 | Acte législatif | première version | BO/Abl. 41/2012, 17/2018 |
+| 14.11.2024 | 01.01.2025 | Art. 17 al. 1 | modifié | RO/AGS 2024-147 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 14.09.2012 | 01.01.2018 | première version | BO/Abl. 41/2012, 17/2018 |
+| Art. 17 al. 1 | 14.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-147 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme, ainsi que les personnes valides et les personnes en situation de handicap.
