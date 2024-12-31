@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.14"
 title: "Verordnung über die Tagesfamilien und Kindertagesstätten"
 lang: "de"
-version: "2020-08-01"
-source: "https://zh.odat.ch/cc/852.14-110.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/852.14-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32852"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -40,14 +40,18 @@ Die regelmässige Betreuung eines Kindes in einer Tagesfamilie oder Kita darf 60
 
 <sup>3</sup> Die Meldung ist innerhalb dreier Monate seit Aufnahme der meldepflichtigen Tätigkeit zu machen.
 
-###### § 4 Persönliche Eignung
+###### § 4[^5] Persönliche Eignung
 
-<sup>1</sup> Die betreuenden Personen reichen mit der Meldung und danach mindestens alle vier Jahre folgende Auszüge aus dem Strafregister ein:
+<sup>1</sup> Die betreuenden Personen reichen mit der Meldung und danach alle zwei Jahre folgende Auszüge aus dem Strafregister ein:
 
-- a. für sich und ihre volljährigen Hausgenossinnen und Hausgenossen je einen aktuellen Privat- und Sonderprivatauszug,
+- a. für ihre volljährigen Hausgenossinnen und Hausgenossen einen aktuellen Privatauszug und soweit möglich einen aktuellen Sonderprivatauszug,
 - b. für Minderjährige, die in ihrem Haushalt angestellt sind, einen aktuellen Sonderprivatauszug.
 
 <sup>2</sup> Kommt eine neue Hausgenossin oder ein neuer Hausgenosse hinzu, sind die Auszüge gemäss Abs. 1 innerhalb dreier Monate einzureichen.
+
+<sup>3</sup> Die Gemeinde kann von den betreuenden Personen für diese und deren Hausgenossinnen und Hausgenossen einen aktuellen Strafregisterauszug aus dem Heimat- oder Herkunftsstaat oder andere für die Prüfung der persönlichen Eignung geeignete Dokumente verlangen.
+
+<sup>4</sup> Sie kann von den betreuenden Personen eine Übersetzung dieser Dokumente ins Deutsche verlangen.
 
 # C. Kindertagesstätten
 
@@ -120,12 +124,11 @@ Die Trägerschaft bestätigt, dass für die pädagogische und personelle Leitung
 
 <sup>3</sup> Die Bestätigung für eine Aus- oder Weiterbildung im Sinne von Abs. 2 kann durch einen Nachweis, dass als Kitaleitung tätige Personen aufgrund langjähriger Führungserfahrung über das erforderliche Fachwissen in Personalführung verfügen, ersetzt werden.
 
-###### § 11 Persönliche Eignung
+###### § 11[^5] Persönliche Eignung
 
-Mit dem Bewilligungsgesuch bestätigt die Trägerschaft, dass sie für alle in der Kita tätigen Personen, bevor diese ihre Tätigkeit aufnehmen, und anschliessend mindestens alle vier Jahre die folgenden Auszüge aus dem Strafregister überprüft:
+<sup>1</sup> Die Gemeinde kann von der Trägerschaft für die Leiterin oder den Leiter sowie für die Mitarbeitenden einen aktuellen Strafregisterauszug aus dem Heimat- oder Herkunftsstaat oder andere für die Prüfung der persönlichen Eignung geeignete Dokumente verlangen.
 
-- a. aktueller Privatauszug und Sonderprivatauszug bei volljährigen Mitarbeitenden,
-- b. aktueller Sonderprivatauszug bei minderjährigen Mitarbeitenden.
+<sup>2</sup> Sie kann von der Trägerschaft eine Übersetzung dieser Dokumente ins Deutsche verlangen.
 
 ###### § 12 Räumlichkeiten – a. Allgemeines
 
@@ -134,7 +137,7 @@ Mit dem Bewilligungsgesuch bestätigt die Trägerschaft, dass sie für alle in d
 - a. kindgerecht sind,
 - b. den Bau- und Brandschutzvorschriften entsprechen.
 
-<sup>2</sup> Zudem weist die Trägerschaft nach, dass die Kita beim zuständigen Lebensmittelinspektorat gemeldet ist.
+<sup>2</sup> Zudem weist die Trägerschaft nach, dass die Kita beim zuständigen Lebensmittelinspektorat und bei der kantonalen Fachstelle für Radon gemeldet ist.[^5]
 
 <sup>3</sup> Die Gemeinde nimmt einen Augenschein vor.
 
@@ -180,6 +183,12 @@ Private Trägerschaften weisen mit dem Bewilligungsgesuch nach, dass sie für di
 - a. letzte Jahresrechnung der Trägerschaft,
 - b. Kostenrechnung für die Kita.
 
+# Übergangsbestimmung zur Änderung vom 18. September 2024
+
+(OS 79, 439)
+
+Die Trägerschaften von Kitas, die bei Inkrafttreten dieser Änderung über eine Bewilligung verfügen, müssen die Kitas innerhalb eines Jahres gemäss § 12 Abs. 2 bei der kantonalen Fachstelle für Radon melden.
+
 # Anhang
 
 ## 1. Inländische Abschlüsse gemäss § 9 Abs. 1
@@ -201,3 +210,4 @@ Staatlich anerkannte Erzieherin bzw. staatlich anerkannter Erzieher (Deutschland
 [^2]: Inkrafttreten: 1. August 2020.
 [^3]: LS 852.1.
 [^4]: SR 211.222.338.
+[^5]: Fassung gemäss RRB vom 18. September 2024 (OS 79, 439; ABl 2024-10-04). In Kraft seit 1. Januar 2025.
