@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.010"
 title: "Verordnung zum Jagdgesetz"
 lang: "de"
-version: "2023-08-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/922.010/versions/2236/show_as_json"
+version: "2025-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/922.010/versions/2342/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/833"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Jagdgesetz \*
 
 (JaV)
 
-vom 13.06.1989 (Stand 01.08.2023)
+vom 13.06.1989 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -40,7 +40,7 @@ beschliesst:
 - i) die Ausscheidung von Jagdbann- und Schongebieten (Art. 11 Abs. 4 JSG);
 - k) den Erlass von Befahrungsverboten für die Jäger während der Jagdzeit;
 - l) den Erlass von Kontrollvorschriften;
-- m) tierseuchenpolizeiliche Massnahmen;
+- m) \* …
 - n) den Erlass aller weiteren Vorkehren und Massnahmen, die angetan sind, einen weidmännischen Jagdbetrieb unter Berücksichtigung der Artenvielfalt und der Lebensräume der wildlebenden Säugetiere und Vögel zu gewährleisten (Art. 3 Abs. 1 JSG).
 
 <sup>2</sup> Die unter den Buchstaben d–n aufgeführten Obliegenheiten ordnet die Standeskommission in den jährlichen Jagdvorschriften, soweit nicht besondere Umstände eine sofortige Regelung erfordern.
@@ -535,7 +535,7 @@ cGS -
 
 # Anhänge
 
-- [Anhang E922.010: Anhang Karte Drohnenflugverbot AI](https://ai.clex.ch/api/annex_document_dictionaries/2689)
+- [Anhang E922.010: Anhang Karte Drohnenflugverbot AI](https://ai.clex.ch/api/annex_document_dictionaries/2842)
 
 # Änderungstabelle – Nach Beschluss
 
@@ -698,6 +698,7 @@ cGS -
 | 19.06.2023 | 01.08.2023 | Art. 55 | Titel geändert | 2023-8 |
 | 19.06.2023 | 01.08.2023 | Art. 55 Abs. 2 | geändert | 2023-8 |
 | 19.06.2023 | 01.08.2023 | Art. 58 Abs. 1 | aufgehoben | 2023-8 |
+| 02.12.2024 | 01.01.2025 | Art. 1 Abs. 1, m) | aufgehoben | 2025-5 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -713,6 +714,7 @@ cGS -
 | Art. 1 Abs. 1, d) | 25.03.2002 | 25.03.2002 | geändert | - |
 | Art. 1 Abs. 1, e) | 25.10.2004 | 25.10.2004 | geändert | - |
 | Art. 1 Abs. 1, h) | 25.03.2002 | 25.03.2002 | geändert | - |
+| Art. 1 Abs. 1, m) | 02.12.2024 | 01.01.2025 | aufgehoben | 2025-5 |
 | Art. 2 Abs. 1 | 13.09.1999 | 01.01.2000 | geändert | - |
 | Art. 2 Abs. 2 | 25.03.2002 | 25.03.2002 | geändert | - |
 | Art. 2 Abs. 2, a) | 22.06.2015 | 22.06.2015 | geändert | - |
