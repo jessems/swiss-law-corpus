@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.110"
 title: "Dekret über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/832.110/versions/1312/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/832.110/versions/1927/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14173"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret über den Vollzug des Krankenversicherungsgesetzes
 
-Vom 10.06.1996 (Stand 01.01.2024)
+Vom 10.06.1996 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Schaffhausen
 
@@ -134,11 +134,13 @@ beschliesst:
 
 ###### § 14 \* Ermittlung der Beitragsberechtigung
 
-<sup>1</sup> Die kantonale Steuerbehörde stellt der AHV-Ausgleichskasse die zur Ermittlung der Beitragsberechtigung benötigten Steuer- und Personendaten derjenigen Personen, die nach ihrem Kenntnisstand Anspruch auf Prämienverbilligung haben, zur Verfügung. So weit erforderlich kann sie dazu andere betroffenen Stellen des Kantons und der Gemeinden heranziehen.
+<sup>1</sup> Die AHV-Ausgleichskasse bezieht von der kantonalen Steuerverwaltung die zur Ermittlung der Beitragsberechtigten benötigten Steuer- und Personendaten. \*
 
-<sup>2</sup> Die AHV-Ausgleichskasse prüft und bearbeitet diese Daten und ermittelt die Höhe der Beiträge. Sie nimmt bei Bedarf zusätzliche Abklärungen vor und fordert bei den Versicherten die für die Auszahlung erforderlichen Angaben ein.
+<sup>1<sup>bis</sup></sup> Von der Bekanntgabe ausgenommen sind Daten, wenn der Anspruch einer Person auf Prämienverbilligung aufgrund ihrer Einkommens- und Vermögensverhältnisse ausser Betracht fällt, wobei der Regierungsrat den Schwellenwert festlegt, der gewährleistet, dass alle, die einen möglichen Anspruch auf Prämienverbilligung haben, ein Antragsformular zugestellt erhalten. \*
 
-<sup>3</sup> Werden die für die Berechnung bzw. die Auszahlung der Beiträge erforderlichen Angaben durch die Versicherten nicht innert der angesetzten Frist eingereicht, so ist der Anspruch verwirkt.
+<sup>2</sup> Die AHV-Ausgleichskasse prüft und bearbeitet diese Daten und ermittelt die Beitragsberechtigten. Sie nimmt bei Bedarf zusätzliche Abklärungen vor und fordert bei den Versicherten die für Auszahlung erforderlichen Angaben ein. \*
+
+<sup>3</sup> Werden die für die Berechnung bzw. Auszahlung der Beiträge erforderlichen Angaben durch die Versicherten nicht innert der angesetzten Frist eingereicht, so ist der Anspruch verwirkt. Die Frist kann bis 10 Tage nach Ablauf der regulären Frist wiederhergestellt werden. \*
 
 ###### § 15 \* Antragsverfahren
 
@@ -299,6 +301,10 @@ Abl. 1996, S. 797
 | 04.12.2023 | 01.01.2024 | § 12 Abs. 2 | geändert | Abl. 2023, S. 2120 |
 | 04.12.2023 | 01.01.2024 | § 12 Abs. 3 | geändert | Abl. 2023, S. 2120 |
 | 04.12.2023 | 01.01.2024 | § 12 Abs. 4 | geändert | Abl. 2023, S. 2120 |
+| 02.12.2024 | 01.01.2025 | § 14 Abs. 1 | geändert | 2024-08 |
+| 02.12.2024 | 01.01.2025 | § 14 Abs. 1<sup>bis</sup> | eingefügt | 2024-08 |
+| 02.12.2024 | 01.01.2025 | § 14 Abs. 2 | geändert | 2024-08 |
+| 02.12.2024 | 01.01.2025 | § 14 Abs. 3 | geändert | 2024-08 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -326,6 +332,10 @@ Abl. 1996, S. 797
 | § 13 Abs. 3 | 31.10.2011 | 01.01.2012 | geändert | Abl. 2011, S. 1471 |
 | § 13<sup>bis</sup> | 14.12.2020 | 01.01.2021 | eingefügt | Abl. 2020, S. 2259 |
 | § 14 | 13.12.2004 | 01.01.2005 | totalrevidiert | Abl. 2004, S. 1877 |
+| § 14 Abs. 1 | 02.12.2024 | 01.01.2025 | geändert | 2024-08 |
+| § 14 Abs. 1<sup>bis</sup> | 02.12.2024 | 01.01.2025 | eingefügt | 2024-08 |
+| § 14 Abs. 2 | 02.12.2024 | 01.01.2025 | geändert | 2024-08 |
+| § 14 Abs. 3 | 02.12.2024 | 01.01.2025 | geändert | 2024-08 |
 | § 15 | 13.12.2004 | 01.01.2005 | totalrevidiert | Abl. 2004, S. 1877 |
 | § 16 | 13.12.2004 | 01.01.2005 | totalrevidiert | Abl. 2004, S. 1877 |
 | § 17 | 02.12.2013 | 01.01.2014 | totalrevidiert | Abl. 2013, S. 1795 |
