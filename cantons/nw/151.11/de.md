@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.11"
 title: "Reglement über die Geschäftsordnung des Landrates"
 lang: "de"
-version: "2024-02-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/151.11/versions/1253/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/151.11/versions/1393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13281"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Geschäftsordnung des Landrates \*
 
 (Landratsreglement, LRR)
 
-vom 16.09.1998 (Stand 01.02.2024)
+vom 16.09.1998 (Stand 01.01.2025)
 
 Der Landrat von Nidwalden,
 
@@ -447,6 +447,23 @@ Das Wort wird aufgrund der Anmeldungen erteilt; Sprecherinnen und Sprecher der K
 
 <sup>3</sup> Über Anmerkungen beschliesst der Landrat vor der Schlussabstimmung. Wird die Vorlage zur Kenntnis genommen, beschliesst er nach Abschluss der Beratung der Vorlage über die Anmerkungen. \*
 
+###### § 56b \* Planungsberichte; Anmerkung und Stellungnahme
+
+<sup>1</sup> Planungsberichte beinhalten:
+
+- 1. Strategien oder Konzepte;
+- 2. Vorentscheidungen zur Vorbereitung einer Verfassungs- oder Gesetzesänderung oder eines in die Zuständigkeit des Landrates fallenden Beschlusses.
+
+<sup>2</sup> Der Regierungsrat legt gestützt auf eine gutgeheissene Motion dem Landrat einen Planungsbericht vor. Er kann auch von sich aus einen Planungsbericht vorlegen.
+
+<sup>3</sup> Für Anmerkungen gilt § 56a.
+
+<sup>4</sup> Der Landrat kann dem Regierungsrat Aufträge im Zusammenhang mit der Planung erteilen. Für Aufträge gilt § 56a Abs. 2 und 3 sinngemäss.
+
+<sup>5</sup> Der Regierungsrat berücksichtigt die Anmerkungen und setzt die Aufträge um. Er kann begründet davon abweichen und setzt den Landrat darüber in Kenntnis.
+
+<sup>6</sup> Der Landrat beschliesst mit der Schlussabstimmung, ob er zum Planungsbericht zustimmend oder ablehnend Stellung nimmt.
+
 ###### § 57 Schlussabstimmung
 
 <sup>1</sup> Die Schlussabstimmung findet in der Regel unmittelbar nach dem Abschluss der Beratung einer Vorlage statt.
@@ -458,7 +475,7 @@ Das Wort wird aufgrund der Anmeldungen erteilt; Sprecherinnen und Sprecher der K
 <sup>2</sup> Der Landrat nimmt insbesondere Kenntnis:
 
 - 1. vom Legislaturprogramm und der Jahreszielplanung;
-- 2. von Berichten des Regierungsrates, die dieser dem Landrat aufgrund eines parlamentarischen Vorstosses erstattet.
+- 2. \* von Berichten des Regierungsrates, die dieser dem Landrat aufgrund eines parlamentarischen Vorstosses erstattet. Ausgenommen sind Planungsberichte.
 
 ## 3.5 Beschlussfassung
 
@@ -857,7 +874,8 @@ Das Wort wird aufgrund der Anmeldungen erteilt; Sprecherinnen und Sprecher der K
 
 - 1. eine Änderung der Kantonsverfassung einzuleiten;
 - 2. den Erlass, die Aufhebung oder die Änderung eines Gesetzes einzuleiten;
-- 3. eine Verfügung oder einen Beschluss vorzubereiten, soweit der Landrat hierfür zuständig ist.
+- 3. \* einen Beschluss vorzubereiten, soweit der Landrat hierfür zuständig ist;
+- 4. \* einen Planungsbericht zu wichtigen Planungen der Staatstätigkeit zu verfassen.
 
 <sup>2</sup> Unzulässig sind Motionen über:
 
@@ -960,7 +978,7 @@ Das Wort wird aufgrund der Anmeldungen erteilt; Sprecherinnen und Sprecher der K
 
 ###### § 115 \* …
 
-###### § 115a \* Übergangsbestimmung zur Änderung vom ...
+###### § 115a \* Übergangsbestimmung zur Änderung vom 29. März 2023
 
 <sup>1</sup> Für Motionen und Postulate, die zum Zeitpunkt des Inkrafttretens dieser Änderung gutgeheissen sind, gelten die bisherigen Bestimmungen.
 
@@ -1028,6 +1046,10 @@ A 1998, 1731
 | 29.03.2023 | 01.05.2023 | § 114 Abs. 3 | geändert | 2023-017 |
 | 29.03.2023 | 01.05.2023 | § 115a | eingefügt | 2023-017 |
 | 27.09.2023 | 01.02.2024 | § 87a | eingefügt | 2024-002 |
+| 25.09.2024 | 01.01.2025 | § 56b | eingefügt | 2024-050 |
+| 25.09.2024 | 01.01.2025 | § 58 Abs. 2, 2. | geändert | 2024-050 |
+| 25.09.2024 | 01.01.2025 | § 104 Abs. 1, 3. | geändert | 2024-050 |
+| 25.09.2024 | 01.01.2025 | § 104 Abs. 1, 4. | eingefügt | 2024-050 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1051,7 +1073,9 @@ A 1998, 1731
 | § 52 Abs. 2 | 30.01.2013 | 01.03.2013 | geändert | A 2013, 197 |
 | § 56a | 22.10.2003 | 01.07.2004 | eingefügt | A 2003, 1475 |
 | § 56a Abs. 3 | 30.01.2013 | 01.03.2013 | geändert | A 2013, 197 |
+| § 56b | 25.09.2024 | 01.01.2025 | eingefügt | 2024-050 |
 | § 58 | 30.01.2013 | 01.03.2013 | totalrevidiert | A 2013, 197 |
+| § 58 Abs. 2, 2. | 25.09.2024 | 01.01.2025 | geändert | 2024-050 |
 | § 60 Abs. 2 | 30.01.2013 | 01.03.2013 | geändert | A 2013, 197 |
 | § 61 | 30.01.2013 | 01.03.2013 | totalrevidiert | A 2013, 197 |
 | § 63 Abs. 1, 1. | 28.02.2018 | 15.03.2018 | aufgehoben | A 2018, 432 |
@@ -1073,6 +1097,8 @@ A 1998, 1731
 | § 95 | 22.10.2003 | 01.07.2004 | totalrevidiert | A 2003, 1475 |
 | § 96 | 22.10.2003 | 01.07.2004 | totalrevidiert | A 2003, 1475 |
 | § 97 | 22.10.2003 | 01.07.2004 | totalrevidiert | A 2003, 1475 |
+| § 104 Abs. 1, 3. | 25.09.2024 | 01.01.2025 | geändert | 2024-050 |
+| § 104 Abs. 1, 4. | 25.09.2024 | 01.01.2025 | eingefügt | 2024-050 |
 | § 107 | 30.01.2013 | 01.03.2013 | totalrevidiert | A 2013, 197 |
 | § 110 Abs. 2 | 30.01.2013 | 01.03.2013 | geändert | A 2013, 197 |
 | § 112 Abs. 1 | 29.03.2023 | 01.05.2023 | geändert | 2023-017 |
