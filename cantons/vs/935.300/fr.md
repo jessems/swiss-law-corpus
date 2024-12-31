@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.300"
 title: "Verordnung betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "fr"
-version: "2022-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.300/versions/3042/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.300/versions/3389/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19137"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Ordonnance<br>concernant la loi sur l'hébergement, la restauration et le commer
 
 (OHR)
 
-du 03.11.2004 (état 01.09.2022)
+du 03.11.2004 (état 01.01.2025)
 
-Le Conseil d'Etat du Canton du Valais
+Le Conseil d'Etat du canton du Valais
 
-vu les articles 6 alinéa 3, 8 alinéa 2, 17, 20 alinéa 2, 23 alinéa 3, 25 alinéa 4, 28, 29 alinéa 3 et 34 alinéa 3 de la loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées du 8 avril 2004;
+vu les articles 6 alinéa 3, 8 alinéa 2, 20 alinéa 2, 23 alinéa 3, 25 alinéa 4, 28, 29 alinéa 3 et 34 alinéa 3 de la loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées du 8 avril 2004 (LHR);
 
-sur la proposition du Département de l'économie, des institutions et de la sécurité,
+sur la proposition du département en charge de l'économie, \*
 
 ordonne:
 
@@ -263,9 +263,13 @@ ordonne:
 
 <sup>1</sup> Le chiffre d'affaires à prendre en compte pour le calcul de la redevance annuelle est celui réalisé durant l'année précédente (TVA et taxe de séjour déduites).
 
-<sup>2</sup> Le titulaire de l'autorisation d'exploiter doit communiquer le chiffre d'affaires annuel pour le 31 mars au plus tard à la commune, au moyen de la formule officielle. Les communes doivent transmettre au Service les formules remplies pour le 31 mai au plus tard.
+<sup>2</sup> Le titulaire de l'autorisation d'exploiter communique au Service le chiffre d'affaires annuel pour le 31 mars au plus tard. Il le fait, en principe, au moyen du logiciel prévu par le Service pour cette procédure. \*
 
-<sup>3</sup> Le titulaire de l'autorisation pour le commerce de détail de boissons alcoolisées doit communiquer le chiffre d'affaires annuel pour le 31 mars au plus tard au Service, au moyen de la formule officielle.
+<sup>3</sup> Le titulaire de l'autorisation pour le commerce de détail de boissons alcoolisées communique au Service le chiffre d'affaires annuel pour le 31 mars au plus tard. Il le fait, en principe, au moyen du logiciel prévu par le Service pour cette procédure. \*
+
+<sup>4</sup> Le Service peut autoriser d'autres modes de transmission du chiffre d'affaires annuel, en particulier par voie postale. \*
+
+<sup>5</sup> Le Service transmet aux communes les chiffres d'affaires communiqués, pour leur information. \*
 
 ###### Art. 30 Nouvelle autorisation
 
@@ -346,6 +350,11 @@ RCV RO/AGS 2004 f 265, 383 | d 276, 291
 | 22.06.2022 | 01.09.2022 | Art. 33 | abrogé | RO/AGS 2022-045 |
 | 22.06.2022 | 01.09.2022 | Art. 34 | abrogé | RO/AGS 2022-045 |
 | 22.06.2022 | 01.09.2022 | Art. 35 | abrogé | RO/AGS 2022-045 |
+| 16.10.2024 | 01.01.2025 | Préambule | modifié | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 al. 2 | modifié | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 al. 3 | modifié | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 al. 4 | introduit | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 al. 5 | introduit | RO/AGS 2024-119 |
 
 # Tableau des modifications par disposition
 
@@ -353,6 +362,7 @@ RCV RO/AGS 2004 f 265, 383 | d 276, 291
 |---|---|---|---|---|
 | Acte législatif | 03.11.2004 | 01.01.2005 | première version | RO/AGS 2004 f 265, 383 \| d 276, 291 |
 | Titre de l'acte législatif | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
+| Préambule | 16.10.2024 | 01.01.2025 | modifié | RO/AGS 2024-119 |
 | Art. 2 al. 1, d) | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
 | Art. 2 al. 1, f) | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
 | Art. 2 al. 1, g) | 22.06.2022 | 01.09.2022 | introduit | RO/AGS 2022-045 |
@@ -369,6 +379,10 @@ RCV RO/AGS 2004 f 265, 383 | d 276, 291
 | Art. 8 al. 2, d) | 22.06.2022 | 01.09.2022 | modifié | RO/AGS 2022-045 |
 | Art. 8 al. 2, e) | 22.06.2022 | 01.09.2022 | introduit | RO/AGS 2022-045 |
 | Art. 8 al. 2, f) | 22.06.2022 | 01.09.2022 | introduit | RO/AGS 2022-045 |
+| Art. 29 al. 2 | 16.10.2024 | 01.01.2025 | modifié | RO/AGS 2024-119 |
+| Art. 29 al. 3 | 16.10.2024 | 01.01.2025 | modifié | RO/AGS 2024-119 |
+| Art. 29 al. 4 | 16.10.2024 | 01.01.2025 | introduit | RO/AGS 2024-119 |
+| Art. 29 al. 5 | 16.10.2024 | 01.01.2025 | introduit | RO/AGS 2024-119 |
 | Art. 33 | 22.06.2022 | 01.09.2022 | abrogé | RO/AGS 2022-045 |
 | Art. 34 | 22.06.2022 | 01.09.2022 | abrogé | RO/AGS 2022-045 |
 | Art. 35 | 22.06.2022 | 01.09.2022 | abrogé | RO/AGS 2022-045 |

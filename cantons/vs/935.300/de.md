@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.300"
 title: "Verordnung betreffend das Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "de"
-version: "2022-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.300/versions/3042/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.300/versions/3389/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19137"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Verordnung<br>betreffend das Gesetz über die Beherbergung, die Bewirtung und de
 
 (VBB)
 
-vom 03.11.2004 (Stand 01.09.2022)
+vom 03.11.2004 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen die Artikel 6 Absatz 3, 8 Absatz 2, 17, 20 Absatz 2, 23 Absatz 3, 25 Absatz 4, 28, 29 Absatz 3 und 34 Absatz 3 des Gesetzes über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken vom 8. April 2004;
+eingesehen die Artikel 6 Absatz 3, 8 Absatz 2, 20 Absatz 2, 23 Absatz 3, 25 Absatz 4, 28, 29 Absatz 3 und 34 Absatz 3 des Gesetzes über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken vom 8. April 2004 (GBB);
 
-auf Antrag des Departements für Volkswirtschaft, Institutionen und Sicherheit,
+auf Antrag des für die Volkswirtschaft zuständigen Departements, \*
 
 verordnet:
 
@@ -263,9 +263,13 @@ verordnet:
 
 <sup>1</sup> Der für die Berechnung der jährlichen Abgabe zu berücksichtigende Umsatz ist jener, welcher im vorangehenden Jahr (abzüglich MwSt. und Kurtaxe) erzielt wurde.
 
-<sup>2</sup> Der Inhaber der Betriebsbewilligung muss der Gemeinde den Jahresumsatz bis spätestens am 31. März mittels offiziellen Formulars mitteilen. Die Gemeinden müssen bis spätestens am 31. Mai die ausgefüllten Formulare der Dienststelle zustellen.
+<sup>2</sup> Der Inhaber der Betriebsbewilligung teilt der Dienststelle den Jahresumsatz bis spätestens am 31. März mit. Dies geschieht grundsätzlich mit Hilfe der von der Dienststelle für dieses Verfahren vorgesehenen Software. \*
 
-<sup>3</sup> Der Inhaber der Bewilligung für den Kleinhandel mit alkoholischen Getränken muss der Dienststelle den Jahresumsatz bis spätestens am 31. März mittels offiziellen Formulars mitteilen.
+<sup>3</sup> Der Inhaber einer Bewilligung für den Kleinhandel mit alkoholischen Getränken teilt der Dienststelle den Jahresumsatz bis spätestens am 31. März mit. Dies geschieht grundsätzlich mit Hilfe der von der Dienststelle für dieses Verfahren vorgesehenen Software. \*
+
+<sup>4</sup> Die Dienststelle kann andere Wege für die Übermittlung des Jahresumsatzes genehmigen, insbesondere den Postweg. \*
+
+<sup>5</sup> Die Dienststelle leitet die gemeldeten Umsätze zu Informationszwecken an die Gemeinden weiter. \*
 
 ###### Art. 30 Neue Bewilligung
 
@@ -346,6 +350,11 @@ CSW RO/AGS 2004 f 265, 383 | d 276, 291
 | 22.06.2022 | 01.09.2022 | Art. 33 | aufgehoben | RO/AGS 2022-045 |
 | 22.06.2022 | 01.09.2022 | Art. 34 | aufgehoben | RO/AGS 2022-045 |
 | 22.06.2022 | 01.09.2022 | Art. 35 | aufgehoben | RO/AGS 2022-045 |
+| 16.10.2024 | 01.01.2025 | Ingress | geändert | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 Abs. 2 | geändert | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 Abs. 3 | geändert | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 Abs. 4 | eingefügt | RO/AGS 2024-119 |
+| 16.10.2024 | 01.01.2025 | Art. 29 Abs. 5 | eingefügt | RO/AGS 2024-119 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -353,6 +362,7 @@ CSW RO/AGS 2004 f 265, 383 | d 276, 291
 |---|---|---|---|---|
 | Erlass | 03.11.2004 | 01.01.2005 | Erstfassung | RO/AGS 2004 f 265, 383 \| d 276, 291 |
 | Erlasstitel | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
+| Ingress | 16.10.2024 | 01.01.2025 | geändert | RO/AGS 2024-119 |
 | Art. 2 Abs. 1, d) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
 | Art. 2 Abs. 1, f) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
 | Art. 2 Abs. 1, g) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
@@ -369,6 +379,10 @@ CSW RO/AGS 2004 f 265, 383 | d 276, 291
 | Art. 8 Abs. 2, d) | 22.06.2022 | 01.09.2022 | geändert | RO/AGS 2022-045 |
 | Art. 8 Abs. 2, e) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
 | Art. 8 Abs. 2, f) | 22.06.2022 | 01.09.2022 | eingefügt | RO/AGS 2022-045 |
+| Art. 29 Abs. 2 | 16.10.2024 | 01.01.2025 | geändert | RO/AGS 2024-119 |
+| Art. 29 Abs. 3 | 16.10.2024 | 01.01.2025 | geändert | RO/AGS 2024-119 |
+| Art. 29 Abs. 4 | 16.10.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-119 |
+| Art. 29 Abs. 5 | 16.10.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-119 |
 | Art. 33 | 22.06.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-045 |
 | Art. 34 | 22.06.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-045 |
 | Art. 35 | 22.06.2022 | 01.09.2022 | aufgehoben | RO/AGS 2022-045 |
