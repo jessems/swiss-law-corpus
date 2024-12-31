@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248183/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Grossen Rates über die Besoldung des
 Staatspersonals (Besoldungsverordnung; BesVO)
-vom 18. November 1998 (Stand 1. Januar 2024)
+vom 18. November 1998 (Stand 1. Januar 2025)
 
 1. Allgemeine Bestimmungen
 1.1. Grundlagen
@@ -1057,7 +1057,7 @@ Anhang 2: Lohntabelle gemäss § 9 Abs. 2
 
 1)
 
-Stand: 2024
+Stand: 2025
 Lohnklasse
 27
 26
@@ -1090,60 +1090,60 @@ Lohnklasse
 Jahresgrundbesoldung inklusive 13. Monatslohn
 Minimum
 Maximum
-Fr. 153'859
-Fr. 227'710
-Fr. 147'390
-Fr. 218'138
-Fr. 138'799
-Fr. 205'416
-Fr. 128'260
-Fr. 189'826
-Fr. 116'567
-Fr. 172'521
-Fr. 108'944
-Fr. 161'233
-Fr. 101'913
-Fr. 150'835
-Fr. 95'427
-Fr. 141'232
-Fr. 89'456
-Fr. 132'392
-Fr. 83'968
-Fr. 124'269
-Fr. 78'917
-Fr. 116'801
-Fr. 74'302
-Fr. 109'973
-Fr. 70'218
-Fr. 103'924
-Fr. 66'476
-Fr. 98'389
-Fr. 63'031
-Fr. 93'291
-Fr. 59'897
-Fr. 88'645
-Fr. 57'075
-Fr. 84'467
-Fr. 54'440
-Fr. 80'570
-Fr. 52'071
-Fr. 77'062
-Fr. 50'029
-Fr. 74'037
-Fr. 48'126
-Fr. 71'231
-Fr. 46'411
-Fr. 68'690
-Fr. 44'900
-Fr. 66'445
-Fr. 43'559
-Fr. 64'465
-Fr. 42'374
-Fr. 62'719
-Fr. 41'345
-Fr. 61'191
-Fr. 40'503
-Fr. 59'944
+Fr. 154'629
+Fr. 228'849
+Fr. 148'126
+Fr. 219'228
+Fr. 139'493
+Fr. 206'443
+Fr. 128'902
+Fr. 190'775
+Fr. 117'150
+Fr. 173'383
+Fr. 109'489
+Fr. 162'039
+Fr. 102'422
+Fr. 151'589
+Fr. 95'904
+Fr. 141'937
+Fr. 89'904
+Fr. 133'053
+Fr. 84'388
+Fr. 124'891
+Fr. 79'312
+Fr. 117'386
+Fr. 74'674
+Fr. 110'523
+Fr. 70'569
+Fr. 104'443
+Fr. 66'808
+Fr. 98'881
+Fr. 63'346
+Fr. 93'757
+Fr. 60'197
+Fr. 89'089
+Fr. 57'361
+Fr. 84'890
+Fr. 54'713
+Fr. 80'973
+Fr. 52'331
+Fr. 77'447
+Fr. 50'278
+Fr. 74'408
+Fr. 48'367
+Fr. 71'587
+Fr. 46'644
+Fr. 69'033
+Fr. 45'124
+Fr. 66'777
+Fr. 43'776
+Fr. 64'788
+Fr. 42'586
+Fr. 63'033
+Fr. 41'551
+Fr. 61'497
+Fr. 40'705
+Fr. 60'243
 
 1) Es handelt sich um die vom Grossen Rat am 18. November 1998 festgelegten Be-
 
