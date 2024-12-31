@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/237039/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. September 2023)
+vom 6. April 2004 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 4sexies Absatz 3, 4septies Absatz 4, 4octies Absatz 3,
@@ -411,8 +411,7 @@ b. * Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
 2.
 Ebikon: Ebikon, Buchrain, Dierikon
 3. * Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
-4.
-Root: Root, Gisikon, Honau
+4. * Root: Root, Gisikon
 5.
 Weggis: Weggis, Greppen, Vitznau
 c. * Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
@@ -685,6 +684,7 @@ Ingress
 § 9 Abs. 1, b.
 § 9 Abs. 1, b., 1.
 § 9 Abs. 1, b., 3.
+§ 9 Abs. 1, b., 4.
 § 9 Abs. 1, c.
 § 9 Abs. 1, c., 3.
 § 9 Abs. 1, c., 3.
@@ -694,7 +694,6 @@ Ingress
 § 9 Abs. 1, e., 3.
 § 9 Abs. 1, e., 3.
 § 9 Abs. 1, f., 2.
-§ 9 Abs. 1, f., 6.
 
 Beschlussdatum
 06.04.2004
@@ -747,6 +746,7 @@ Beschlussdatum
 22.03.2016
 10.11.2020
 10.11.2020
+07.01.2025
 22.03.2016
 15.12.2009
 22.03.2016
@@ -756,7 +756,6 @@ Beschlussdatum
 09.12.2008
 09.12.2020
 04.12.2012
-09.12.2008
 
 Inkrafttreten
 01.05.2004
@@ -809,6 +808,7 @@ Inkrafttreten
 01.06.2016
 01.01.2021
 01.01.2021
+01.01.2025
 01.06.2016
 01.01.2010
 01.06.2016
@@ -818,7 +818,6 @@ Inkrafttreten
 01.01.2009
 01.01.2021
 01.01.2013
-01.01.2009
 
 Änderung
 Erstfassung
@@ -933,6 +932,7 @@ G 2009 369
 G 2016 69
 G 2020-085
 G 2020-085
+G 2025-002
 G 2016 69
 G 2009 460
 G 2016 69
@@ -942,10 +942,10 @@ G 2016 69
 G 2008 476
 G 2020-099
 G 2012 349
-G 2008 476
 
 12
 Element
+§ 9 Abs. 1, f., 6.
 § 9 Abs. 1, g., 1.
 § 9 Abs. 1, g., 1.
 § 9 Abs. 1, g., 3.
@@ -962,6 +962,7 @@ Titel 5
 
 Nr. 351
 Beschlussdatum
+09.12.2008
 09.12.2020
 25.04.2023
 04.12.2012
@@ -977,6 +978,7 @@ Beschlussdatum
 14.12.2010
 
 Inkrafttreten
+01.01.2009
 01.01.2021
 01.07.2023
 01.01.2013
@@ -996,6 +998,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1007,6 +1010,7 @@ eingefügt
 eingefügt
 
 Fundstelle G
+G 2008 476
 G 2020-099
 G 2023-040
 G 2012 349
@@ -1351,6 +1355,7 @@ Beschlussdatum
 25.04.2023
 25.04.2023
 25.04.2023
+07.01.2025
 
 Nr. 351
 Inkrafttreten
@@ -1367,6 +1372,7 @@ Inkrafttreten
 01.09.2023
 01.09.2023
 01.09.2023
+01.01.2025
 
 Element
 § 3b
@@ -1382,6 +1388,7 @@ Element
 § 9 Abs. 1, h., 1.
 § 9 Abs. 1, h., 2.
 § 9 Abs. 1, h., 3.
+§ 9 Abs. 1, b., 4.
 
 Änderung
 eingefügt
@@ -1397,6 +1404,7 @@ aufgehoben
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 Fundstelle G
 G 2022-081
@@ -1412,3 +1420,4 @@ G 2023-040
 G 2023-040
 G 2023-040
 G 2023-040
+G 2025-002
