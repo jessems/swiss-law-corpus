@@ -3,233 +3,146 @@ jurisdiction: "VS"
 number: "811.110"
 title: "Beschluss über die Befugnisse von Bezirksärztinnen und Bezirksärzten"
 lang: "fr"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/244143/fr"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.110/versions/3461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19599"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.110
 
-Arrêté
-concernant les attributions des médecins de
-district
-du 27.08.2014 (état 01.10.2019)
+Arrêté<br>concernant les attributions des médecins de district
+
+du 27.08.2014 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l’article 57 alinéa 3 de la Constitution cantonale;
-vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme
-du 18 décembre 1970 (Loi sur les épidémies);
-vu l’article 8 alinéa 2 de la loi sur la santé publique du 14 février 2008;
-vu l’article 4 de l’ordonnance sur la lutte contre les maladies transmissibles
-du 4 mars 2009;
-vu les articles 4, 5, 7, 8, 9 et 10 alinéa 5 de l’ordonnance sur la constatation
-des décès et les interventions sur les cadavres humains du 17 mars 1999 ;
-vu l’article 253 du Code de procédure pénale suisse du 5 octobre 2007;
-sur proposition du Département de la santé, des affaires sociales et de la
-culture,
+
+vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme du 28 septembre 2012 (Loi sur les épidémies, LEp);
+
+vu l’article 10 alinéa 2 de la loi sur la santé publique du 12 mars 2020 (LS);
+
+vu l’article 6 de l’ordonnance sur la lutte contre les maladies transmissibles du 17 février 2016;
+
+vu les articles 5, 6, 8, 9 et 10 de l’ordonnance sur la constatation des décès et les interventions sur les cadavres humains du 27 août 2014 (OCD);
+
+vu l’article 253 du Code de procédure pénale suisse du 5 octobre 2007 (CPP);
+
+sur la proposition du département en charge de la santé, \*
+
 arrête:
-Art. 1
-1
 
-Les médecins de district sont soumis à l’autorité du médecin cantonal.
+###### Art. 1
 
-Un médecin de district peut avoir à sa charge le territoire de plusieurs districts.
-2
+<sup>1</sup> Les médecins de district sont soumis à l’autorité du médecin cantonal.
 
-3
+<sup>2</sup> Un médecin de district peut avoir à sa charge le territoire de plusieurs districts.
 
-…*
+<sup>3</sup> … \*
 
-4
+<sup>4</sup> Ses actes sont couverts par la responsabilité subsidiaire de l'Etat.
 
-Ses actes sont couverts par la responsabilité subsidiaire de l'Etat.
+###### Art. 2
 
-Art. 2
-Les médecins de district n'ont pas la qualité d’employés au sens de la loi
-sur le personnel de l'Etat du Valais du 19 novembre 2010.
-1
+<sup>1</sup> Les médecins de district n'ont pas la qualité d’employés au sens de la loi sur le personnel de l'Etat du Valais du 19 novembre 2010.
 
-Ils sont nommés par le Conseil d'Etat pour la durée de la période administrative.
-2
+<sup>2</sup> Ils sont nommés par le Conseil d'Etat pour la durée de la période administrative.
 
-* Tableaux des modifications à la fin du document
+<sup>3</sup> Toute démission en cours de période doit être transmise au Conseil d'Etat.
 
-1
+###### Art. 3
 
-811.110
-3
+<sup>1</sup> Les médecins de district collaborent avec le Service de la santé publique.
 
-Toute démission en cours de période doit être transmise au Conseil d'Etat.
+<sup>2</sup> Dans l'exercice des tâches médico-légales, le médecin cantonal peut mettre les médecins de district à disposition du Service de Médecine Légale de l'Institut Central des Hôpitaux valaisans (ICH). \*
 
-Art. 3
-1
+<sup>3</sup> En cas de mort suspecte ou violente (mort non naturelle) ou de mort d’origine indéterminée (circonstances du décès inconnues), le Ministère public peut requérir l’assistance du Service de Médecine Légale de l’ICH, lequel peut exceptionnellement déléguer certaines tâches aux médecins de district. \*
 
-Les médecins de district collaborent avec le Service de la santé publique.
+<sup>4</sup> En cas de suicide assisté, le Ministère public requiert en priorité les médecins de districts pour le constat de décès et la levée de corps. \*
 
-Dans l'exercice des tâches médico-légales, le médecin cantonal peut
-mettre les médecins de district à disposition du service de médecine légale
-de l'Institut central des hôpitaux valaisans (ICH). *
-2
+<sup>5</sup> Dans tous les cas mandatés par l’autorité de poursuite pénale, levée de corps et examen externe, un rapport par écrit doit être adressé au Ministère public et au Service de Médecine Légale de l’ICH. \*
 
-Art. 4
-Sur demande du médecin cantonal, les médecins de district prennent ou
-ordonnent les mesures d'urgence dictées par la protection de la santé publique, notamment en cas de sinistres, maladies contagieuses, intoxications,
-contaminations présumées du réseau d'eau potable.
-1
+###### Art. 4
 
-Art. 5
-Les médecins de districts collaborent avec le médecin cantonal et l’unité
-cantonale des maladies transmissibles de l’Institut central des hôpitaux valaisans (ICHV) en matière de déclarations et de lutte contre les maladies
-transmissibles. *
-1
+<sup>1</sup> Sur demande du médecin cantonal, les médecins de district prennent ou ordonnent les mesures d'urgence dictées par la protection de la santé publique, notamment en cas de sinistres, maladies contagieuses, intoxications, contaminations présumées du réseau d'eau potable.
 
-Art. 6
-Les médecins de districts collaborent avec le médecin cantonal et, avec
-l'accord de ce dernier, avec le service de médecine légale de l’Institut central des hôpitaux valaisans (ICH) en matière de constatations de décès et
-d’interventions sur les cadavres humains. *
-1
+###### Art. 5
 
-Art. 7
-Les médecins de district peuvent être chargés par le Service de la santé
-publique de tâches spéciales telles qu'enquêtes, contrôles ou/et expertises.
-1
+<sup>1</sup> Les médecins de districts collaborent avec le médecin cantonal et l’unité cantonale des maladies transmissibles de l’Institut central des hôpitaux valaisans (ICHV) en matière de déclarations et de lutte contre les maladies transmissibles. \*
 
-Art. 8
-Le médecin de district assiste aux exhumations autorisées par le médecin
-cantonal et veille à l'application des mesures sanitaires dans de tels cas.
-1
+###### Art. 6
 
-Il peut occasionnellement se faire représenter par un de ses confrères médecins.
-2
+<sup>1</sup> Les médecins de districts collaborent avec le médecin cantonal et, avec l'accord de ce dernier, avec le Service de Médecine Légale de l’Institut central des hôpitaux valaisans (ICH) en matière de constatations de décès et d’interventions sur les cadavres humains. \*
 
-2
+###### Art. 7
 
-811.110
-3
+<sup>1</sup> Les médecins de district peuvent être chargés par le Service de la santé publique de tâches spéciales telles qu'enquêtes, contrôles ou/et expertises.
 
-Les frais sont à la charge du requérant.
+###### Art. 8
 
-Art. 9
-Le médecin cantonal peut déléguer aux médecins de district des compétences particulières, notamment en matière de lutte contre les maladies
-transmissibles en vertu des dispositions de la loi fédérale sur la lutte contre
-les maladies transmissibles de l’homme du 28 septembre 2012 (Loi sur les
-épidémies, LEp) et en matière médico-légale pour effectuer certaines
-tâches. *
-1
+<sup>1</sup> Le médecin de district assiste aux exhumations autorisées par le médecin cantonal et veille à l'application des mesures sanitaires dans de tels cas.
 
-Art. 10
-En cas d'absence prolongée, le médecin de district se fait remplacer, d'entente avec le médecin cantonal, par un confrère autorisé et établi sur le territoire du district, ou du canton.
-1
+<sup>2</sup> Il peut occasionnellement se faire représenter par un de ses confrères médecins.
 
-Art. 11
-Le médecin cantonal peut réunir les médecins de district dans des situations particulières.
-1
+<sup>3</sup> Les frais sont à la charge du requérant.
 
-Art. 12
-Les médecins de district sont indemnisés sur la base de la décision du
-Conseil d'Etat concernant les tarifs des vacations des experts en vigueur.
-1
+###### Art. 9
 
-Art. 13
+<sup>1</sup> Le médecin cantonal peut déléguer aux médecins de district des compétences particulières, notamment en matière de lutte contre les maladies transmissibles en vertu des dispositions de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme du 28 septembre 2012 (Loi sur les épidémies, LEp) et en matière médico-légale pour effectuer certaines tâches. \*
 
-Dispositions abrogatoires et entrée en vigueur
+###### Art. 10
 
-Sont abrogées toutes les dispositions contraires au présent arrêté, notamment l'arrêté concernant les attributions des médecins de districts du 9 janvier 1968.
-1
+<sup>1</sup> En cas d'absence prolongée, le médecin de district se fait remplacer, d'entente avec le médecin cantonal, par un confrère autorisé et établi sur le territoire du district, ou du canton.
 
-Le département en charge de la santé est chargé de l'exécution du présent
-arrêté qui entre en vigueur au moment de sa publication au Bulletin officiel.
-2
+###### Art. 11
 
-3
+<sup>1</sup> Le médecin cantonal peut réunir les médecins de district dans des situations particulières.
 
-811.110
+###### Art. 12
 
-Tableau des modifications par date de décision
-Adoption
-27.08.2014
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
+<sup>1</sup> Les médecins de district sont indemnisés sur la base de la décision du Conseil d'Etat concernant les tarifs des vacations des experts en vigueur.
 
-4
+###### Art. 13 Dispositions abrogatoires et entrée en vigueur
 
-Entrée en vigueur
-05.09.2014
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
+<sup>1</sup> Sont abrogées toutes les dispositions contraires au présent arrêté, notamment l'arrêté concernant les attributions des médecins de districts du 9 janvier 1968.
 
-Elément
-Acte législatif
-Art. 1 al. 3
-Art. 3 al. 2
-Art. 5 al. 1
-Art. 6 al. 1
-Art. 9 al. 1
+<sup>2</sup> Le département en charge de la santé est chargé de l'exécution du présent arrêté qui entre en vigueur au moment de sa publication au Bulletin officiel.
 
-Modification
-première version
-abrogé
-modifié
-modifié
-modifié
-modifié
+RCV BO/Abl. 36/2014
 
-Source publication
-BO/Abl. 36/2014
-RO/AGS 2019-075
-RO/AGS 2019-075
-RO/AGS 2019-075
-RO/AGS 2019-075
-RO/AGS 2019-075
+# Tableau des modifications par date de décision
 
-811.110
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 27.08.2014 | 05.09.2014 | Acte législatif | première version | BO/Abl. 36/2014 |
+| 28.08.2019 | 01.10.2019 | Art. 1 al. 3 | abrogé | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 3 al. 2 | modifié | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 5 al. 1 | modifié | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 6 al. 1 | modifié | RO/AGS 2019-075 |
+| 28.08.2019 | 01.10.2019 | Art. 9 al. 1 | modifié | RO/AGS 2019-075 |
+| 15.01.2025 | 01.01.2025 | Préambule | modifié | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 3 al. 2 | modifié | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 3 al. 3 | introduit | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 3 al. 4 | introduit | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 3 al. 5 | introduit | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 5 al. 1 | modifié | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 6 al. 1 | modifié | RO/AGS 2025-006 |
 
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 1 al. 3
-Art. 3 al. 2
-Art. 5 al. 1
-Art. 6 al. 1
-Art. 9 al. 1
+# Tableau des modifications par disposition
 
-Adoption
-27.08.2014
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-28.08.2019
-
-Entrée en vigueur
-05.09.2014
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-01.10.2019
-
-Modification
-première version
-abrogé
-modifié
-modifié
-modifié
-modifié
-
-Source publication
-BO/Abl. 36/2014
-RO/AGS 2019-075
-RO/AGS 2019-075
-RO/AGS 2019-075
-RO/AGS 2019-075
-RO/AGS 2019-075
-
-5
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 27.08.2014 | 05.09.2014 | première version | BO/Abl. 36/2014 |
+| Préambule | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
+| Art. 1 al. 3 | 28.08.2019 | 01.10.2019 | abrogé | RO/AGS 2019-075 |
+| Art. 3 al. 2 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
+| Art. 3 al. 2 | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
+| Art. 3 al. 3 | 15.01.2025 | 01.01.2025 | introduit | RO/AGS 2025-006 |
+| Art. 3 al. 4 | 15.01.2025 | 01.01.2025 | introduit | RO/AGS 2025-006 |
+| Art. 3 al. 5 | 15.01.2025 | 01.01.2025 | introduit | RO/AGS 2025-006 |
+| Art. 5 al. 1 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
+| Art. 5 al. 1 | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
+| Art. 6 al. 1 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
+| Art. 6 al. 1 | 15.01.2025 | 01.01.2025 | modifié | RO/AGS 2025-006 |
+| Art. 9 al. 1 | 28.08.2019 | 01.10.2019 | modifié | RO/AGS 2019-075 |
