@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.16"
 title: "Verordnung über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/220479/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249139/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6110"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.16
 Ordonnance concernant les subventions cantonales aux
 forêts et à la protection contre les catastrophes naturelles
-du 30.03.2004 (version entrée en vigueur le 01.01.2020)
+du 30.03.2004 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 4 octobre 1991 sur les forêts et son ordonnance d'exécution du 30 novembre 1992;
@@ -135,8 +135,11 @@ A1
 ANNEXE 1 – Mesures subventionnées, formes et critères de
 subventionnement, taux des subventions (art. 7 al. 1)
 
-A1-A Mesures soutenues par la Confédération et le canton
+A1-A
+
+Mesures soutenues par la Confédération et le canton
 (art. 64b à 64f LFCN)
+
 Art. A1-1 Produits fédéraux – Protection contre les catastrophes naturelles
 (art. 64b LFCN)
 1
@@ -476,10 +479,14 @@ pour la régénération des
 forêts
 
 Montant forfaitaire selon
-5 à 80 francs par mètre
-les caractéristiques du peu- cube de bois
-plement et du terrain et le
+15 à 100 francs par mètre
+les caractéristiques du peu- cube de bois, dont 10 à 20
+plement et du terrain et le francs par mètre cube à
 moyen de débardage
+titre de frais de gestion par
+le propriétaire (en fonction
+des moyens financiers à
+disposition)
 
 Création de jeune peuplement forestier
 
@@ -735,6 +742,7 @@ Elément touché
 03.03.2020
 03.03.2020
 03.03.2020
+18.11.2024
 
 Acte
 Annexe 1
@@ -775,6 +783,10 @@ Art. A1-11
 Art. A1-12
 Art. A1-13
 Annexe 1
+Art. A1-5 al. 1, Tableau, "Coupe de bois
+déficitaire pour la régénération des forêts"
+/ "Taux ou montant
+forfaitaire cantonal"
 
 Type de
 modification
@@ -817,6 +829,9 @@ introduit
 introduit
 introduit
 abrogé
+modifié
+
+12
 
 Entrée en
 vigueur
@@ -859,16 +874,9 @@ vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2025
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.04.2004
-01.01.2020
-
-Source (ROF depuis 2002)
-
 2004_046
 2004_151
 2008_137
@@ -908,30 +916,15 @@ Source (ROF depuis 2002)
 2020_024
 2020_024
 2020_024
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-Art. 1
-
-Type de
-modification
-acte de base
-titre modifié
-
-Adoption
-30.03.2004
-03.03.2020
-
-12
-
-2004_046
-2020_024
+2024_092
 
 921.16
 
 Forêts et protection contre les catastrophes naturelles, subventions – O
+Tableau des modifications – Par article
 Elément touché
+Acte
+Art. 1
 Art. 2
 Art. 2
 Art. 3
@@ -957,6 +950,10 @@ Art. A1-3
 Art. A1-4
 Section A1-B
 Art. A1-5
+Art. A1-5 al. 1, Tableau, "Coupe de bois
+déficitaire pour la régénération des forêts"
+/ "Taux ou montant
+forfaitaire cantonal"
 Art. A1-6
 Art. A1-7
 Art. A1-8
@@ -972,6 +969,8 @@ Annexe 1
 
 Type de
 modification
+acte de base
+titre modifié
 modifié
 modifié
 modifié
@@ -997,20 +996,14 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-contenu modifié
-contenu modifié
-contenu modifié
-abrogé
+modifié
 
 Adoption
+
+Source (ROF depuis 2002)
+
+30.03.2004
+03.03.2020
 25.11.2008
 23.08.2011
 25.11.2008
@@ -1036,23 +1029,12 @@ Adoption
 03.03.2020
 03.03.2020
 03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-07.12.2004
-25.11.2008
-23.08.2011
-03.03.2020
-
-13
+18.11.2024
 
 Entrée en
 vigueur
+01.04.2004
+01.01.2020
 01.01.2008
 01.01.2012
 01.01.2008
@@ -1078,6 +1060,34 @@ vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2025
+
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+contenu modifié
+contenu modifié
+contenu modifié
+abrogé
+
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+07.12.2004
+25.11.2008
+23.08.2011
+03.03.2020
+
 01.01.2020
 01.01.2020
 01.01.2020
@@ -1091,7 +1101,23 @@ vigueur
 01.01.2012
 01.01.2020
 
-Source (ROF depuis 2002)
+2020_024
+2020_024
+2020_024
+2020_024
+2020_024
+2020_024
+2020_024
+2020_024
+2004_151
+2008_137
+2011_070
+2020_024
+
+13
+
+2004_046
+2020_024
 2008_137
 2011_070
 2008_137
@@ -1117,15 +1143,4 @@ Source (ROF depuis 2002)
 2020_024
 2020_024
 2020_024
-2020_024
-2020_024
-2020_024
-2020_024
-2020_024
-2020_024
-2020_024
-2020_024
-2004_151
-2008_137
-2011_070
-2020_024
+2024_092

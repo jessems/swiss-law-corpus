@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.16"
 title: "Verordnung über die Kantonsbeiträge für den Wald und den Schutz vor Naturereignissen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/220479/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6110"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 921.16
 Verordnung über die Kantonsbeiträge für den Wald und
 den Schutz vor Naturereignissen
-vom 30.03.2004 (Fassung in Kraft getreten am 01.01.2020)
+vom 30.03.2004 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 4. Oktober 1991 über den Wald und die
@@ -129,8 +129,11 @@ A1
 ANHANG 1 – Subventionierte Massnahmen, Beitragsarten und
 -kriterien, Beitragssätze (Art. 7 Abs. 1)
 
-A1-A Von Bund und Kanton unterstützte Massnahmen (Art. 64b–64f
+A1-A
+
+Von Bund und Kanton unterstützte Massnahmen (Art. 64b–64f
 WSG)
+
 Art. A1-1 Produkte des Bundes – Schutz vor Naturereignissen (Art. 64b
 WSG)
 1
@@ -317,9 +320,8 @@ des Reservats
 
 20–120 Franken pro Hektare und pro Jahr
 
-Ausscheidung von Altholzinseln
-
-Pauschalbetrag gemäss
+Ausscheidung von Althol- Pauschalbetrag gemäss
+zinseln
 geografischer Region,
 Fruchtbarkeit und Grösse
 des Reservats
@@ -328,11 +330,11 @@ des Reservats
 
 Ausscheidung von Habitatbäumen
 
-Pauschalbetrag gemäss
-ökologischem Wert
-
 200–300 Franken pro
 Baum
+
+Pauschalbetrag gemäss
+ökologischem Wert
 
 Für Subventionen für die Waldbehandlung zur Erhaltung der biologischen
 Vielfalt sind folgende Massnahmen, Kriterien und Beträge massgebend:
@@ -466,7 +468,13 @@ Pauschalbetrag gemäss
 Bestandes- und Geländebesonderheiten sowie
 Bringungsmittel
 
-5–80 Franken pro m³ Holz
+15-100 Franken pro m³
+Holz, davon 10-20 Franken pro m³ für Kosten für
+die Bewirtschaftung durch
+die Eigentümerin oder den
+Eigentümer (je nach den
+verfügbaren finanziellen
+Mitteln)
 
 Jungwaldbegründung
 
@@ -720,6 +728,7 @@ Beschluss
 03.03.2020
 03.03.2020
 03.03.2020
+18.11.2024
 
 Berührtes Element
 Erlass
@@ -761,6 +770,9 @@ Art. A1-11
 Art. A1-12
 Art. A1-13
 Anhang 1
+Art. A1-5 Abs. 1, Tabelle, "Defizitäre
+Holzernte zur Waldverjüngung" / "Kantonaler Satz oder
+Pauschalbetrag"
 
 Änderungstyp
 Grunderlass
@@ -802,6 +814,9 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+
+12
 
 Inkrafttreten
 01.04.2004
@@ -843,6 +858,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2025
 
 Quelle (ASF seit 2002)
 2004_046
@@ -884,42 +900,17 @@ Quelle (ASF seit 2002)
 2020_024
 2020_024
 2020_024
+2024_092
 
-Inkrafttreten
-01.04.2004
-01.01.2020
-01.01.2008
-01.01.2012
+921.16
 
-Quelle (ASF seit 2002)
-2004_046
-2020_024
-2008_137
-2011_070
-
+Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
 Art. 2
 Art. 2
-
-Änderungstyp
-Grunderlass
-Titel geändert
-geändert
-geändert
-
-Beschluss
-30.03.2004
-03.03.2020
-25.11.2008
-23.08.2011
-
-12
-
-Wald und Schutz vor Naturereignissen, Kantonsbeiträge – V
-Berührtes Element
 Art. 3
 Art. 4
 Art. 4 Abs. 1
@@ -943,6 +934,9 @@ Art. A1-3
 Art. A1-4
 Abschnitt A1-B
 Art. A1-5
+Art. A1-5 Abs. 1, Tabelle, "Defizitäre
+Holzernte zur Waldverjüngung" / "Kantonaler Satz oder
+Pauschalbetrag"
 Art. A1-6
 Art. A1-7
 Art. A1-8
@@ -957,6 +951,10 @@ Anhang 1
 Anhang 1
 
 Änderungstyp
+Grunderlass
+Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -980,20 +978,13 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-aufgehoben
+geändert
 
 Beschluss
+30.03.2004
+03.03.2020
+25.11.2008
+23.08.2011
 25.11.2008
 25.11.2008
 03.03.2020
@@ -1017,22 +1008,13 @@ Beschluss
 03.03.2020
 03.03.2020
 03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-03.03.2020
-07.12.2004
-25.11.2008
-23.08.2011
-03.03.2020
-
-13
+18.11.2024
 
 Inkrafttreten
+01.04.2004
+01.01.2020
+01.01.2008
+01.01.2012
 01.01.2008
 01.01.2008
 01.01.2020
@@ -1056,21 +1038,13 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2005
-01.01.2008
-01.01.2012
-01.01.2020
+01.01.2025
 
-921.16
 Quelle (ASF seit 2002)
+2004_046
+2020_024
+2008_137
+2011_070
 2008_137
 2008_137
 2020_024
@@ -1094,6 +1068,47 @@ Quelle (ASF seit 2002)
 2020_024
 2020_024
 2020_024
+2024_092
+
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+03.03.2020
+07.12.2004
+25.11.2008
+23.08.2011
+03.03.2020
+
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2005
+01.01.2008
+01.01.2012
+01.01.2020
+
 2020_024
 2020_024
 2020_024
@@ -1106,3 +1121,5 @@ Quelle (ASF seit 2002)
 2008_137
 2011_070
 2020_024
+
+13
