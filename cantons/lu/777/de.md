@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/3464/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/777/versions/4345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenös
 
 (Strassenverkehrsverordnung)
 
-vom 09.12.1986 (Stand 01.01.2020)
+vom 09.12.1986 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^1] sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^2],
+gestützt auf die §§ 5, 7, 13, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^1] sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993[^2],
 
 auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,[^3] \*
 
@@ -57,15 +57,23 @@ beschliesst:
 - c. \* Arbeitsanhänger, landwirtschaftliche Anhänger sowie Anhänger an Motorrädern, Kleinmotorrädern, Leicht-, Klein- und dreirädrigen Motorfahrzeugen
 - d. \* Motorfahrräder
 
-<sup>2</sup> Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge bis 1 PS beträgt die Steuer Fr. 122.–; jede weitere PS beträgt Fr. 24.–. \*
+<sup>2</sup> Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge mit einer Leistung bis 13 Kilowatt beträgt die Steuer Fr. 165.–, für jedes weitere Kilowatt zusätzlich Fr. 1.90. \*
 
 <sup>3</sup> Für Fahrräder wird keine Steuer erhoben. \*
 
 ###### § 4a \* Reduzierte Steuer
 
-<sup>1</sup> Die Verkehrssteuer für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb der Fahrzeugarten gemäss § 13 Absatz 1d und 1h des Gesetzes beträgt 80 Prozent des entsprechenden Steueransatzes. \*
+<sup>1</sup> Die Verkehrssteuer für Personenwagen und schwere Personenwagen wird für das Jahr der ersten Inverkehrsetzung sowie für die vier darauffolgenden Jahre um 80 Prozent reduziert, wenn sie \*
 
-<sup>2</sup> Fahrzeughalter, welche die Steuervergünstigung beanspruchen, haben nachzuweisen, dass die Voraussetzungen erfüllt sind.
+- a. \* bei der ersten Inverkehrsetzung der Kategorie A oder B gemäss Energieetikette angehören und
+- b. \* einen tieferen CO₂-Emissionswert aufweisen als die Hälfte des jeweils aktuellen Zielwertes des Bundes gemäss Anhang 4a der Verordnung über die Reduktion der CO₂-Emissionen vom 30. November 2012[^7].
+
+<sup>1<sup>bis</sup></sup> Die Verkehrssteuer für Kleinbusse, Lieferwagen, leichte Motorwagen, Sattelschlepper bis 3,5 t, leichte Sattelmotorfahrzeuge und Motorräder mit weissen Schildern wird für das Jahr der ersten Inverkehrsetzung sowie für die vier darauffolgenden Jahre um 80 Prozent reduziert, wenn \*
+
+- a. sie rein elektrisch (batterieelektrisch oder wasserstoffelektrisch) betrieben sind und
+- b. bei der ersten Inverkehrsetzung der Anteil der rein elektrischen Fahrzeuge an den in der entsprechenden Kategorie zugelassenen Fahrzeugen noch nicht 20 Prozent erreicht hat.
+
+<sup>2</sup> Halterinnen und Halter von Fahrzeugen, die eine reduzierte Steuer beanspruchen, haben den Nachweis zu erbringen, dass ihr Fahrzeug die Voraussetzungen erfüllt. \*
 
 ###### § 4b \* Wechselschilder
 
@@ -111,7 +119,13 @@ beschliesst:
 
 ###### § 4f \* Steuerzuschlag
 
-<sup>1</sup> Der Steuerzuschlag nach § 14 des Gesetzes wird für leichte Motorwagen auf 30 Prozent festgelegt.
+<sup>1</sup> Der Steuerzuschlag nach § 14 des Gesetzes wird für Personenwagen und schwere Personenwagen auf 15 Prozent festgelegt. \*
+
+<sup>2</sup> Als CO₂-Emissionswert wird der Wert des Fahrzeuges gemäss dem WLTP[^8] verwendet. Für ein Fahrzeug ohne WLTP-Wert, aber mit NEFZ-Wert[^9], wird der NEFZ-Wert mit einem Umrechnungsfaktor von 1,24 in WLTP-Einheiten umgerechnet. Für Fahrzeuge ohne Angaben werden die CO₂-Emissionen nach Anhang 4 der Verordnung des Bundes über die Reduktion der CO₂-Emissionen vom 30. November 2012[^10] berechnet. \*
+
+###### § 4g \* Abzug zur Kompensation von Mehrgewicht und Mehrleistung
+
+<sup>1</sup> Der Kompensationsabzug für rein elektrische Fahrzeuge nach § 13 Absatz 3 des Gesetzes beträgt 20 Prozent.
 
 ###### § 5 \* Steuererlass oder Steuerermässigung
 
@@ -131,15 +145,9 @@ beschliesst:
 
 <sup>1</sup> Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben berechnet.
 
-<sup>2</sup> 1000 cm³ Hubraum entsprechen 5,093 Steuer-PS. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Bei Personenwagen, Motorrädern, Kleinmotorfahrzeugen und dreirädrigen Motorfahrzeugen mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb entspricht die Motorleistung in Kilowatt multipliziert mit einem Faktor der Anzahl Steuer-PS. Der Faktor beträgt: \*
-
-- a. für die ersten 75 kW
-- b. für die nächsten 75 kW
-- c. für die weiteren kW
-
-Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert, gilt Letzterer für die Steuerberechnung.
+<sup>3</sup> … \*
 
 ###### § 8 \* Bezug
 
@@ -197,7 +205,7 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 15 Anordnung der Teilnahme
 
-<sup>1</sup> Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, die Teilnahme am Verkehrsunterricht anordnen.
+<sup>1</sup> Das Strassenverkehrsamt kann für Fahrzeugführerinnen und -führer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, die Teilnahme am Verkehrsunterricht anordnen. \*
 
 ###### § 16 Durchführung
 
@@ -209,11 +217,11 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 <sup>1</sup> Kontrollschilder dürfen nur vom Strassenverkehrsamt bezogen werden. Sie werden leihweise abgegeben und bleiben im Eigentum des Staates, ausgenommen befristete Schilder.
 
-<sup>2</sup> Unleserliche oder verbogene Kontrollschilder werden auf Kosten des Fahrzeughalters ersetzt.
+<sup>2</sup> Unleserliche oder verbogene Kontrollschilder werden auf Kosten des Fahrzeughalters oder der Fahrzeughalterin ersetzt. \*
 
 ###### § 16b \* Hinterlegung
 
-<sup>1</sup> Werden Kontrollschilder hinterlegt, bleiben sie für mindestens ein Jahr auf den Namen des Halters reserviert.
+<sup>1</sup> Werden Kontrollschilder hinterlegt, bleiben sie für mindestens ein Jahr auf den Namen des Halters oder der Halterin reserviert. \*
 
 ###### § 16c \* Übertragung
 
@@ -221,10 +229,10 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 <sup>2</sup> Davon ausgenommen ist die Übertragung von solchen Kontrollschildern
 
-- a. auf Geschwister sowie auf Personen, die in gerader Linie mit dem alten Halter verwandt sind,
+- a. \* auf Geschwister sowie auf Personen, die in gerader Linie mit dem alten Halter oder der alten Halterin verwandt sind,
 - b. \* auf Ehegatten und auf eingetragene Partner,
-- c. bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namensänderung eines Unternehmens und dergleichen, sofern der neue Halter im Handelsregister eingetragen ist,
-- d. bei Firmengründungen, wenn der Gründer sein privates Fahrzeug in die Firma einbringt und diese im Handelsregister eingetragen ist.
+- c. \* bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namensänderung eines Unternehmens und dergleichen, sofern der neue Halter oder die neue Halterin im Handelsregister eingetragen ist,
+- d. \* bei Firmengründungen, wenn der Gründer oder die Gründerin das private Fahrzeug in die Firma einbringt und diese im Handelsregister eingetragen ist.
 
 # 7 Strassensignalisation \*
 
@@ -282,7 +290,7 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 26a \* Beschwerden
 
-<sup>1</sup> Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht[^7] angefochten werden. \*
+<sup>1</sup> Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht[^11] angefochten werden. \*
 
 <sup>2</sup> Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der Gemeinden anzufechten.
 
@@ -296,11 +304,11 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 26d \* Gebühren
 
-<sup>1</sup> Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeit- und Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
+<sup>1</sup> Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeit- und Arbeitsaufwand, wobei von einem Stundenansatz von 80 bis 180 Franken ausgegangen wird. \*
 
-<sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^8] sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
+<sup>2</sup> Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^12] sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 
-<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^9] zur Anwendung gelangt.
+<sup>3</sup> Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege[^13] zur Anwendung gelangt.
 
 ###### § 27 \* …
 
@@ -308,7 +316,7 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 27a \*
 
-<sup>1</sup> Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995[^10] (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981[^11] (ARV 2).
+<sup>1</sup> Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni 1995[^14] (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren Personenwagen vom 6. Mai 1981[^15] (ARV 2).
 
 <sup>2</sup> Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
 
@@ -316,7 +324,7 @@ Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert,
 
 ###### § 28 \* Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983[^12] wird aufgehoben.
+<sup>1</sup> Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 1983[^16] wird aufgehoben.
 
 ###### § 29 \* Inkrafttreten
 
@@ -331,6 +339,7 @@ G 1986 262
 | Erlass | 09.12.1986 | 01.01.1987 | Erstfassung | G 1986 262 |
 | Erlasstitel | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
 | Ingress | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
+| Ingress | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | § 1 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
 | § 1 Abs. 3 | 02.12.2003 | 01.01.2004 | geändert | G 2003 381 |
 | § 1 Abs. 3 | 26.11.2019 | 01.01.2020 | geändert | G 2019-066 |
@@ -348,10 +357,16 @@ G 1986 262
 | § 4 Abs. 1, d. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4 Abs. 2 | 19.12.1995 | 01.01.1996 | eingefügt | G 1995 544 |
 | § 4 Abs. 2 | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
+| § 4 Abs. 2 | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | § 4 Abs. 3 | 21.06.2002 | 01.01.2003 | eingefügt | G 2002 177 |
 | § 4 Abs. 3 | 22.03.2016 | 01.01.2017 | geändert | G 2016-49 |
 | § 4a | 21.06.2002 | 01.01.2003 | geändert | G 2002 177 |
 | § 4a Abs. 1 | 22.03.2016 | 01.01.2017 | geändert | G 2016-49 |
+| § 4a Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
+| § 4a Abs. 1, a. | 15.10.2024 | 01.01.2025 | eingefügt | G 2024-064 |
+| § 4a Abs. 1, b. | 15.10.2024 | 01.01.2025 | eingefügt | G 2024-064 |
+| § 4a Abs. 1<sup>bis</sup> | 15.10.2024 | 01.01.2025 | eingefügt | G 2024-064 |
+| § 4a Abs. 2 | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | § 4b | 09.08.1994 | 01.10.1994 | eingefügt | G 1994 175 |
 | § 4b Abs. 1, a. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4b Abs. 1, b. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
@@ -367,13 +382,18 @@ G 1986 262
 | § 4e Abs. 1, b. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4e Abs. 1, c. | 24.01.2017 | 01.03.2017 | geändert | G 2017-011 |
 | § 4f | 21.06.2002 | 01.01.2003 | eingefügt | G 2002 177 |
+| § 4f Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
+| § 4f Abs. 2 | 15.10.2024 | 01.01.2025 | eingefügt | G 2024-064 |
+| § 4g | 15.10.2024 | 01.01.2025 | eingefügt | G 2024-064 |
 | § 5 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
 | Titel 3 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
 | § 6 | 21.02.2003 | 01.04.2003 | geändert | G 2003 25 |
 | § 7 | 09.08.1994 | 01.10.1994 | geändert | G 1994 175 |
 | § 7 Abs. 2 | 22.03.2016 | 01.01.2017 | geändert | G 2016-49 |
+| § 7 Abs. 2 | 15.10.2024 | 01.01.2025 | aufgehoben | G 2024-064 |
 | § 7 Abs. 3 | 22.03.2016 | 01.01.2017 | eingefügt | G 2016-49 |
 | § 7 Abs. 3 | 23.05.2017 | 01.01.2017 | geändert | G 2017-059 |
+| § 7 Abs. 3 | 15.10.2024 | 01.01.2025 | aufgehoben | G 2024-064 |
 | § 8 | 12.12.2000 | 01.01.2001 | geändert | G 2000 408 |
 | § 8 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 539 |
 | § 8 Abs. 3 | 16.12.2003 | 01.01.2004 | aufgehoben | G 2003 442 |
@@ -395,11 +415,17 @@ G 1986 262
 | § 14a | 06.12.2016 | 01.01.2017 | aufgehoben | G 2016-62 |
 | § 14b | 11.12.2007 | 01.01.2008 | eingefügt | G 2007 539 |
 | § 14b | 06.12.2016 | 01.01.2017 | aufgehoben | G 2016-62 |
+| § 15 Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | Titel 6 | 12.12.2000 | 01.01.2001 | eingefügt | G 2000 408 |
 | § 16a | 12.12.2000 | 01.01.2001 | eingefügt | G 2000 408 |
+| § 16a Abs. 2 | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | § 16b | 04.12.2012 | 01.01.2013 | geändert | G 2012 373 |
+| § 16b Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | § 16c | 12.12.2000 | 01.01.2001 | eingefügt | G 2000 408 |
+| § 16c Abs. 2, a. | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | § 16c Abs. 2, b. | 01.12.2006 | 01.01.2007 | geändert | G 2006 377 |
+| § 16c Abs. 2, c. | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
+| § 16c Abs. 2, d. | 15.10.2024 | 01.01.2025 | geändert | G 2024-064 |
 | Titel 7 | 27.11.1987 | 01.01.1988 | eingefügt | G 1987 300 |
 | Titel 7.1 | 27.11.1987 | 01.01.1988 | eingefügt | G 1987 300 |
 | § 17 | 07.12.1999 | 01.01.2000 | geändert | G 1999 338 |
@@ -429,6 +455,7 @@ G 1986 262
 | § 26c | 07.12.1999 | 01.01.2000 | eingefügt | G 1999 338 |
 | § 26c Abs. 1 | 15.10.2019 | 01.01.2020 | geändert | G 2019-046 |
 | § 26d | 07.12.1999 | 01.01.2000 | eingefügt | G 1999 338 |
+| § 26d Abs. 1 | 10.12.2024 | 01.01.2025 | geändert | G 2024-094 |
 | § 27 | 07.12.1999 | 01.01.2000 | aufgehoben | G 1999 338 |
 | Titel 8 | 05.02.1999 | 01.03.1999 | eingefügt | G 1999 17 |
 | § 27a | 05.02.1999 | 01.03.1999 | eingefügt | G 1999 17 |
@@ -545,6 +572,25 @@ G 1986 262
 | 26.11.2019 | 01.01.2020 | § 1 Abs. 3 | geändert | G 2019-066 |
 | 26.11.2019 | 01.01.2020 | § 1 Abs. 3, a. | eingefügt | G 2019-066 |
 | 26.11.2019 | 01.01.2020 | § 1 Abs. 3, b. | eingefügt | G 2019-066 |
+| 15.10.2024 | 01.01.2025 | Ingress | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 4 Abs. 2 | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 4a Abs. 1 | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 4a Abs. 1, a. | eingefügt | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 4a Abs. 1, b. | eingefügt | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 4a Abs. 1<sup>bis</sup> | eingefügt | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 4a Abs. 2 | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 4f Abs. 1 | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 4f Abs. 2 | eingefügt | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 4g | eingefügt | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 7 Abs. 2 | aufgehoben | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 7 Abs. 3 | aufgehoben | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 15 Abs. 1 | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 16a Abs. 2 | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 16b Abs. 1 | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 16c Abs. 2, a. | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 16c Abs. 2, c. | geändert | G 2024-064 |
+| 15.10.2024 | 01.01.2025 | § 16c Abs. 2, d. | geändert | G 2024-064 |
+| 10.12.2024 | 01.01.2025 | § 26d Abs. 1 | geändert | G 2024-094 |
 
 [^1]: SRL Nr. 776. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 680. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -552,9 +598,13 @@ G 1986 262
 [^4]: Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April 2004 (G 2004 76), wurde in den §§ 1, 17, 23b, 26a, 26c und 26d die Bezeichnung «Verkehrs- und Tiefbauamt» durch «Dienststelle Verkehr und Infrastruktur» ersetzt.
 [^5]: SR 741.21. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 [^6]: SR 741.01
-[^7]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-[^8]: SRL Nr. 681
-[^9]: SRL Nr. 40
-[^10]: SR 822.221
-[^11]: SR 822.222
-[^12]: G 1983 253
+[^7]: SR 641.711
+[^8]: Worldwide harmonized Light vehicles Test Procedure
+[^9]: Neuer europäischer Fahrzyklus
+[^10]: SR 641.711
+[^11]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^12]: SRL Nr. 681
+[^13]: SRL Nr. 40
+[^14]: SR 822.221
+[^15]: SR 822.222
+[^16]: G 1983 253
