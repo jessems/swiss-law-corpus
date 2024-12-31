@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/595"
 title: "Ordinanza del 16 ottobre 2024 sul trattamento dei dati nel sistema automatizzato d’informazione del servizio civile"
 lang: "it"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/595/20241201/it/xml/fedlex-data-admin-ch-eli-cc-2024-595-20241201-it-xml-1.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/595/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-595-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>sul trattamento dei dati nel sistema automatizzato d’informazione del servizio civile
 
-del 16 ottobre 2024 (Stato 1° dicembre 2024)
+del 16 ottobre 2024 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -63,7 +63,8 @@ I seguenti servizi e organi possono essere collegati in linea a Ziviconnect per 
   il software standard SAP «S4/HANA» e il sistema di gestione dei dati di base dell’Amministrazione federale delle finanze:
   - 1. per la fatturazione delle tasse di cui all’articolo 111*b* dell’ordinanza dell’11 settembre 1996[^3] sul servizio civile (OSCi) e delle multe di cui all’articolo 68 LSC,
   - 2. per la fatturazione dei tributi di cui all’articolo 46 LSC,
-  - 3. per la concessione di aiuti finanziari di cui all’articolo 47 LSC.
+  - 3. per la concessione di aiuti finanziari di cui all’articolo 47 LSC;
+- g.[^4] il sistema d’informazione dell’Ufficio centrale di compensazione tramite il quale le persone che prestano servizio possono esercitare il loro diritto alle indennità, per l’esecuzione dell’ordinamento delle indennità per perdita di guadagno.
 
 # Sezione 2: Principi del trattamento dei dati
 
@@ -113,7 +114,7 @@ Il CIVI comunica dati personali di Ziviconnect ai seguenti organi e alle seguent
   - 1. per la garanzia della sicurezza delle persone che devono prestare servizio civile nell’ambito degli impieghi all’estero,
   - 2. per il trattamento delle domande di riconoscimento degli istituti d’impiego che intendono proporre impieghi all’estero o nell’agricoltura,
   - 3. per il trattamento delle domande di aiuto finanziario degli istituti d’impiego;
-- d. ai datori di lavoro delle persone che prestano servizio civile, per constatare l’impossibilità di disdire il contratto di lavoro durante i periodi di cui all’articolo 336*c* capoverso 1 lettera a del Codice delle obbligazioni[^4];
+- d. ai datori di lavoro delle persone che prestano servizio civile, per constatare l’impossibilità di disdire il contratto di lavoro durante i periodi di cui all’articolo 336*c* capoverso 1 lettera a del Codice delle obbligazioni[^5];
 - e. alle casse malati, per la sospensione dell’obbligo di assicurazione delle persone che prestano servizio civile;
 - f. al gestore dell’e-shop del CIVI, per l’amministrazione e la consegna dell’equipaggiamento destinato a contraddistinguere le persone che prestano servizio civile;
 - g. all’Ufficio federale delle costruzioni e della logistica, per gli ordini di stampa;
@@ -175,7 +176,7 @@ Sono conservati per cinque anni i dati riguardanti:
 
 ###### Art. 12 Abrogazione di un altro atto normativo
 
-L’ordinanza del 20 agosto 2014[^5] sul sistema d’informazione del servizio civile è abrogata.
+L’ordinanza del 20 agosto 2014[^6] sul sistema d’informazione del servizio civile è abrogata.
 
 ###### Art. 13 Disposizioni transitorie
 
@@ -250,7 +251,7 @@ Allegato
 - 1.3.5 Convocazioni a impieghi e corsi di formazione
 - 1.3.6 Computo dei giorni di servizio
 - 1.3.7 Elaborazione delle richieste di congedo, differimento del servizio, interruzione di un impiego, esonero dal servizio, reincorporazione nell’esercito e congedo all’estero
-- 1.3.8 Convenzioni relative al prolungamento del servizio civile e al licenziamento posticipato secondo l’articolo 15 OSCi[^6]
+- 1.3.8 Convenzioni relative al prolungamento del servizio civile e al licenziamento posticipato secondo l’articolo 15 OSCi[^7]
 - 1.3.9 Segnalazione nel sistema di ricerca informatizzato di polizia in caso di luogo di dimora ignoto
 - 1.3.10 Dati relativi al responsabile del corso
 - 1.3.11 Corsi di formazione
@@ -272,7 +273,7 @@ Allegato
 - 1.5.3 Ricorsi contro decreti di non luogo a procedere e decreti di abbandono del procedimento secondo l’articolo 78*a* capoverso 2 LSC
 - 1.5.4 Dati del casellario giudiziale, condanne, atti di causa e informazioni supplementari su procedimenti penali, per valutare l’esclusione temporanea da prestazioni di servizio civile o l’esclusione dal servizio civile di cui all’articolo 12 capoversi 1 e 2 LSC
 - 1.5.5 Dati del casellario giudiziale per la verifica della reputazione di cui all’articolo 19 capoverso 4 LSC, se previsto dal mansionario
-- 1.5.6 Procedimenti penali in relazione a crimini o delitti che devono essere perseguiti d’ufficio e denunciati in virtù dell’articolo 22*a* capoverso 1 della legge del 24 marzo 2000[^7] sul personale federale
+- 1.5.6 Procedimenti penali in relazione a crimini o delitti che devono essere perseguiti d’ufficio e denunciati in virtù dell’articolo 22*a* capoverso 1 della legge del 24 marzo 2000[^8] sul personale federale
 
 ## 2 Dati relativi alle istituzioni richiedenti e agli istituti d’impiego riconosciuti
 
@@ -315,7 +316,8 @@ Allegato
 [^1]: RS 824.0
 [^2]: RS 235.1
 [^3]: RS 824.01
-[^4]: RS 220
-[^5]: [RU 2014 2781; 2016 1927; 2017 6699 n. I, II; 2021 132 all. n. 31, 800 all. n. II 34; 2022 568 all. 2 n. II 115; 2023 735 all. 2 n. II 39]
-[^6]: RS 824.01
-[^7]: RS 172.220.1
+[^4]: Introdotta dall’all. n. 4 dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^5]: RS 220
+[^6]: [RU 2014 2781; 2016 1927; 2017 6699 cifre I, II; 2021 132 all. n. 31, 800 all. cifra II 34; 2022 568 all. 2 cifra II n. 115; 2023 735 all. 2 cifra II n. 39]
+[^7]: RS 824.01
+[^8]: RS 172.220.1

@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/595"
 title: "Verordnung vom 16. Oktober 2024 über die Datenbearbeitung im automatisierten Informationssystem des Zivildiensts"
 lang: "de"
-version: "2024-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/595/20241201/de/xml/fedlex-data-admin-ch-eli-cc-2024-595-20241201-de-xml-1.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/595/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2024-595-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über die Datenbearbeitung im automatisierten Informationssystem des Zivildiensts
 
-vom 16. Oktober 2024 (Stand am 1. Dezember 2024)
+vom 16. Oktober 2024 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -63,7 +63,8 @@ An das Ziviconnect können zu den nachstehenden Zwecken die folgenden Dienste un
   die SAP-Standardsoftware «S4/HANA» sowie das Stammdatenverwaltungssystem der Eidgenössischen Finanzverwaltung zur:
   - 1. Fakturierung der Gebühren nach Artikel 111*b* der Zivildienstverordnung vom 11. September 1996[^3] (ZDV) sowie der Bussen nach Artikel 68 ZDG,
   - 2. Fakturierung der Abgaben nach Artikel 46 ZDG,
-  - 3. Gewährung der Finanzhilfen nach Artikel 47 ZDG.
+  - 3. Gewährung der Finanzhilfen nach Artikel 47 ZDG;
+- g.[^4] das Informationssystem der Zentralen Ausgleichsstelle, über das Dienstleistende ihren Entschädigungsanspruch geltend machen können: zur Durchführung der Erwerbsersatzordnung.
 
 # 2. Abschnitt: Grundsätze der Datenbearbeitung
 
@@ -113,7 +114,7 @@ Das ZIVI gibt den folgenden Stellen und Personen zu den nachstehenden Zwecken Pe
   - 1. zur Gewährleistung der Sicherheit zivildienstpflichtiger Personen im Zusammenhang mit Auslandeinsätzen,
   - 2. zur Bearbeitung von Anerkennungsgesuchen von Einsatzbetrieben, die Einsätze im Ausland oder in der Landwirtschaft anbieten wollen,
   - 3. zur Bearbeitung von Finanzhilfegesuchen von Einsatzbetrieben;
-- d. den Arbeitgeberinnen und Arbeitgebern der zivildienstleistenden Personen: zur Feststellung der Unkündbarkeit des Arbeitsvertrags während der Sperrfristen nach Artikel 336*c* Absatz 1 Buchstabe a des Obligationenrechts[^4];
+- d. den Arbeitgeberinnen und Arbeitgebern der zivildienstleistenden Personen: zur Feststellung der Unkündbarkeit des Arbeitsvertrags während der Sperrfristen nach Artikel 336*c* Absatz 1 Buchstabe a des Obligationenrechts[^5];
 - e. den Krankenkassen: zur Sistierung der Versicherungspflicht der zivildienstleistenden Personen;
 - f. dem Betreiber des E-Shops des ZIVI: zur Administration und Abgabe der für die Kennzeichnung der zivildienstleistenden Personen vorgesehenen Ausrüstungsgegenstände;
 - g. dem Bundesamt für Bauten und Logistik: für Druckaufträge;
@@ -175,7 +176,7 @@ Die folgenden Daten werden fünf Jahre aufbewahrt:
 
 ###### Art. 12 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 20. August 2014[^5] über das Informationssystem des Zivildienstes wird aufgehoben.
+Die Verordnung vom 20. August 2014[^6] über das Informationssystem des Zivildienstes wird aufgehoben.
 
 ###### Art. 13 Übergangsbestimmungen
 
@@ -250,7 +251,7 @@ Anhang
 - 1.3.5 Aufgebote zu Einsätzen und Ausbildungskursen
 - 1.3.6 Abrechnung von Diensttagen
 - 1.3.7 Behandlung von Gesuchen um Urlaub, um Dienstverschiebung, um Abbruch von Einsätzen, um Dienstbefreiung um Wiedereinteilung in die Armee sowie um Auslandurlaub
-- 1.3.8 Vereinbarungen über längere Dienstleistungen und das spätere Ende der Zivildienstpflicht nach Art. 15 ZDV[^6]
+- 1.3.8 Vereinbarungen über längere Dienstleistungen und das spätere Ende der Zivildienstpflicht nach Art. 15 ZDV[^7]
 - 1.3.9 Ausschreibung im automatisierten Polizeifahndungssystem bei unbekanntem Aufenthalt
 - 1.3.10 Personalien Kursleiter/-in
 - 1.3.11 Ausbildungskurse
@@ -272,7 +273,7 @@ Anhang
 - 1.5.3 Beschwerdeverfahren gegen Nichtanhandnahme- und Einstellungsverfügungen nach Art. 78*a* Abs. 2 ZDG
 - 1.5.4 Strafregisterdaten, Strafurteile, Strafakten und ergänzende Auskünfte zu Strafverfahren, zur Prüfung des vorübergehenden Ausschlusses von der Zivildienstleistungen sowie des Ausschlusses aus dem Zivildienst nach Art. 12 Abs. 1 und 2 ZDG
 - 1.5.5 Strafregisterdaten für die Prüfung des Leumunds nach Art. 19 Abs. 4 ZDG, wenn das Pflichtenheft dies vorsieht
-- 1.5.6 Strafverfahren im Zusammenhang mit Verbrechen oder Vergehen, die von Amtes wegen zu verfolgen und gestützt auf Art. 22*a* Abs. 1 des Bundespersonalgesetzes vom 24. März 2000[^7] anzuzeigen sind
+- 1.5.6 Strafverfahren im Zusammenhang mit Verbrechen oder Vergehen, die von Amtes wegen zu verfolgen und gestützt auf Art. 22*a* Abs. 1 des Bundespersonalgesetzes vom 24. März 2000[^8] anzuzeigen sind
 
 ## 2. Daten der gesuchstellenden Institutionen und der anerkannten Einsatzbetriebe
 
@@ -315,7 +316,8 @@ Anhang
 [^1]: SR 824.0
 [^2]: SR 235.1
 [^3]: SR 824.01
-[^4]: SR 220
-[^5]: [AS 2014 2781; 2016 1927; 2017 6699; 2021 132 Anhang Ziff. 31, 800 Anhang Ziff. II 34; 2022 568 Anhang 2 Ziff. II 115; 2023 735 Anhang 2 Ziff. II 39]
-[^6]: SR 824.01
-[^7]: SR 172.220.1
+[^4]: Eingefügt durch Anhang Ziff. 4 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^5]: SR 220
+[^6]: [AS 2014 2781; 2016 1927; 2017 6699; 2021 132 Anhang Ziff. 31, 800 Anhang Ziff. II 34; 2022 568 Anhang 2 Ziff. II 115; 2023 735 Anhang 2 Ziff. II 39]
+[^7]: SR 824.01
+[^8]: SR 172.220.1
