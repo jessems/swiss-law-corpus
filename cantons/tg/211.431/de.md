@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "211.431"
-title: "Verordnung des Regierungsrates über das Grundbuch- und Notariatswesen"
+title: "Verordnung über das Grundbuch- und Notariatswesen"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.431/versions/2475/show_as_json"
+version: "2025-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.431/versions/2850/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18380"
 format: "lexwork"
 ---
 
 211.431
 
-Verordnung des Regierungsrates über das Grundbuch- und Notariatswesen \*
+Verordnung über das Grundbuch- und Notariatswesen \*
 
 (GNV)
 
-vom 03.12.1991 (Stand 01.06.2016)
+vom 03.12.1991 (Stand 01.01.2025)
 
 # 1. Allgemeines
 
@@ -31,9 +31,9 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 <sup>1</sup> Die Grundbuchämter und Notariate der Bezirke haben ihren Sitz in Arbon, Frauenfeld, Kreuzlingen, Aadorf und Weinfelden.
 
-<sup>2</sup> Das Grundbuchamt und Notariat Frauenfeld führt eine Aussenstelle in Diessenhofen, und das Grundbuchamt und Notariat Weinfelden führt eine Aussenstelle in Bischofszell.
+<sup>2</sup> Das Grundbuchamt und Notariat Weinfelden führt eine Aussenstelle in Bischofszell. \*
 
-<sup>3</sup> Die Aussenstellen haben die gleichen Befugnisse wie das Grundbuchamt und Notariat des Bezirks. Sie führen Beglaubigungen, öffentliche Beurkundungen und Beratungen durch.
+<sup>3</sup> Die Aussenstelle hat die gleichen Befugnisse wie das Grundbuchamt und Notariat des Bezirks. Sie führt Beglaubigungen, öffentliche Beurkundungen und Beratungen durch. \*
 
 ###### § 3 Amtsübergabe
 
@@ -77,11 +77,11 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 <sup>1</sup> Die Urkunde hat zu enthalten:
 
-- 1. die Bezeichnung der Beteiligten;
-- 2. die Beschreibung des zu beurkundenden Geschäfts;
-- 3. den Ort und das Datum der Errichtung;
-- 4. die Unterschriften der Beteiligten;
-- 5. die Beurkundungserklärung der Urkundsperson sowie deren Unterschrift.
+- 1. die Bezeichnung der Beteiligten
+- 2. die Beschreibung des zu beurkundenden Geschäfts
+- 3. den Ort und das Datum der Errichtung
+- 4. die Unterschriften der Beteiligten
+- 5. die Beurkundungserklärung der Urkundsperson sowie deren Unterschrift
 
 <sup>2</sup> Die beteiligten natürlichen Personen sind mit Name, Vorname, Geburtsdatum, Bürgerort und Wohnadresse aufzuführen.
 
@@ -213,7 +213,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 ###### § 30 Altrechtliche Pfandurkunden
 
-<sup>1</sup> Sofern keine andere Form verlangt wird, sind altrechtliche Pfandtitel im Sinne von § 77 EG ZGB[^4] als Namenschuldbriefe umzuschreiben und auszufertigen.
+<sup>1</sup> Sofern keine andere Form verlangt wird, sind altrechtliche Pfandtitel im Sinne von § 77 EG ZGB als Namenschuldbriefe umzuschreiben und auszufertigen.
 
 ###### § 31 Miteintrag
 
@@ -245,12 +245,12 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 <sup>1</sup> Die folgenden Eigentumsübertragungen von Grundstücken sind nicht zu veröffentlichen:
 
-- 1. kleine Flächen bis zu 200 m² ohne Gebäude;
-- 2. Mit- oder Gesamteigentumsanteile von höchstens 20 Prozent;
-- 3. kleine Einheiten im Stockwerkeigentum, wie Garageboxen, Abstellplätze, Bastelräume und ähnliches sowie geringfügige Wertquotenänderungen;
-- 4. Landabtretungen für Strassenkorrektion ohne Gebäude;
-- 5. Landumlegungen.
-- 6. \* Handänderungen infolge Güter- und Erbrecht.
+- 1. kleine Flächen bis zu 200 m² ohne Gebäude
+- 2. Mit- oder Gesamteigentumsanteile von höchstens 20 Prozent
+- 3. kleine Einheiten im Stockwerkeigentum, wie Garageboxen, Abstellplätze, Bastelräume und ähnliches sowie geringfügige Wertquotenänderungen
+- 4. Landabtretungen für Strassenkorrektion ohne Gebäude
+- 5. Landumlegungen
+- 6. \* Handänderungen infolge Güter- und Erbrecht
 
 ###### § 34b \* Öffentliches Bereinigungsverfahren
 
@@ -260,7 +260,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 <sup>3</sup> Das Grundbuchamt eröffnet die Verzeichnisse den Berechtigten und Belasteten aus den zu bereinigenden Dienstbarkeiten sowie Vor- und Anmerkungen und teilt mit, dass die Bereinigung erfolgt, sofern nicht innert 30 Tagen beim Grundbuchamt schriftlich und begründet Einsprache erhoben wird.
 
-<sup>4</sup> Wird keine Einsprache erhoben, bereinigt das Grundbuchamt die Dienstbarkeiten sowie Vor- und Anmerkungen von Amtes wegen ohne weitere Mitteilung. Wird Einsprache erhoben, gilt das Verfahren nach Art. 976b ZGB sinngemäss. Das Grundbuchamt kann Einspracheverhandlungen durchführen.
+<sup>4</sup> Wird keine Einsprache erhoben, bereinigt das Grundbuchamt die Dienstbarkeiten sowie Vor- und Anmerkungen von Amtes wegen ohne weitere Mitteilung. Wird Einsprache erhoben, gilt das Verfahren nach Art. 976b des Schweizerischen Zivilgesetzbuches (ZGB)[^4] sinngemäss. Das Grundbuchamt kann Einspracheverhandlungen durchführen.
 
 <sup>5</sup> Nach Abschluss des Verfahrens löscht das Grundbuchamt die Anmerkung der Anordnung auf den betroffenen Grundstücken von Amtes wegen.
 
@@ -278,7 +278,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 ###### § 36 Aufruf
 
-<sup>1</sup> Nach Anordnung der Grundbucheinführung (§ 73 EG ZGB[^5]) und Erstellung allfälliger Güterzettel erlässt das Grundbuchamt einen öffentlichen Aufruf, mit dem die Grundeigentümer aufgefordert werden, nicht eingetragene Rechtsverhältnisse an Grundstücken sowie Änderungen und Löschungen eingetragener Rechte und Lasten beim Grundbuchamt schriftlich anzumelden. Die Frist zur Anmeldung beträgt drei bis sechs Monate.
+<sup>1</sup> Nach Anordnung der Grundbucheinführung (§ 73 EG ZGB) und Erstellung allfälliger Güterzettel erlässt das Grundbuchamt einen öffentlichen Aufruf, mit dem die Grundeigentümer aufgefordert werden, nicht eingetragene Rechtsverhältnisse an Grundstücken sowie Änderungen und Löschungen eingetragener Rechte und Lasten beim Grundbuchamt schriftlich anzumelden. Die Frist zur Anmeldung beträgt drei bis sechs Monate.
 
 <sup>2</sup> Der Aufruf wird im kantonalen Amtsblatt und in den amtlichen Publikationsorganen der Gemeinde veröffentlicht. Er ist vor Ablauf eines Monats zu wiederholen. Vom erstmaligen Aufruf ist den Grundeigentümern oder ihren Vertretern ein Separatabdruck zuzustellen.
 
@@ -286,11 +286,11 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 <sup>1</sup> Die Anmeldung hat zu enthalten:
 
-- 1. die Umschreibung des Anspruchs;
-- 2. die Angabe des Rechtstitels, auf den sich der Anspruch stützt, oder im Falle seines Fehlens die Angabe, seit wann das Recht nachweisbar ausgeübt wird;
-- 3. die Nennung des belasteten und des berechtigten Grundstückes oder der berechtigten Person;
-- 4. die Angabe über den mutmasslichen Gesamtwert bei einer Grundlast;
-- 5. die Unterschrift des Ansprechers.
+- 1. die Umschreibung des Anspruchs
+- 2. die Angabe des Rechtstitels, auf den sich der Anspruch stützt, oder im Falle seines Fehlens die Angabe, seit wann das Recht nachweisbar ausgeübt wird
+- 3. die Nennung des belasteten und des berechtigten Grundstückes oder der berechtigten Person
+- 4. die Angabe über den mutmasslichen Gesamtwert bei einer Grundlast
+- 5. die Unterschrift des Ansprechers
 
 ###### § 38 Verfahren
 
@@ -312,9 +312,9 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 <sup>1</sup> Im kantonalen Grundbuch sind von Amtes wegen zu löschen:
 
-- 1. befristete Dienstbarkeiten und Grundlasten zufolge Zeitablaufes;
-- 2. Nutzniessungen und Wohnrechte zufolge Ablebens des Berechtigten;
-- 3. Vormerkungen gemäss den Vorschriften der eidgenössischen Verordnung betreffend das Grundbuch (Art. 72 und Art. 76)[^6].
+- 1. befristete Dienstbarkeiten und Grundlasten zufolge Zeitablaufes
+- 2. Nutzniessungen und Wohnrechte zufolge Ablebens des Berechtigten
+- 3. Vormerkungen gemäss den Vorschriften der eidgenössischen Verordnung betreffend das Grundbuch (Art. 72 und Art. 76)[^5]
 
 <sup>2</sup> Im Verfahren ist darauf hinzuwirken, dass Eintragungen, die offensichtlich überflüssig sind oder jede rechtliche Bedeutung verloren haben, gelöscht werden.
 
@@ -328,7 +328,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 ###### § 44 Publikation
 
-<sup>1</sup> Die öffentliche Bekanntmachung des Abschlusses der Vorarbeiten (§ 76 EG ZGB[^7]) erfolgt im kantonalen Amtsblatt und in den Publikationsorganen, in denen der Aufruf vor Beginn der Bereinigungsarbeiten veröffentlicht worden ist.
+<sup>1</sup> Die öffentliche Bekanntmachung des Abschlusses der Vorarbeiten (§ 76 EG ZGB) erfolgt im kantonalen Amtsblatt und in den Publikationsorganen, in denen der Aufruf vor Beginn der Bereinigungsarbeiten veröffentlicht worden ist.
 
 ###### § 45 Grundbuchanlage
 
@@ -350,7 +350,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 ###### § 47 Stiftungen
 
-<sup>1</sup> Die Errichtung einer Stiftung (Art. 80 folgende und Art. 335 ZGB[^8]) bedarf der Beurkundung als Willenserklärung.
+<sup>1</sup> Die Errichtung einer Stiftung (Art. 80 folgende und Art. 335 ZGB) bedarf der Beurkundung als Willenserklärung.
 
 <sup>2</sup> In der Stiftungsurkunde sind Art und Umfang des Vermögens anzugeben und der Stiftungszweck ist zu umschreiben. Über die Organisation sind in der Urkunde mindestens die wesentlichen Grundsätze festzulegen. Nötigenfalls ist auf die Eintragungspflicht der Stiftung im Handelsregister hinzuweisen.
 
@@ -360,7 +360,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 ###### § 49 Eheverträge, Vermögensverträge \*
 
-<sup>1</sup> Der Ehevertrag (Art. 182 ff. ZGB) und der Vermögensvertrag (Art. 25 Partnerschaftsgesetz[^9]) sind als Willenserklärungen zu beurkunden. \*
+<sup>1</sup> Der Ehevertrag (Art. 182 ff. ZGB) und der Vermögensvertrag (Art. 25 Partnerschaftsgesetz[^6]) sind als Willenserklärungen zu beurkunden. \*
 
 <sup>2</sup> Die Beteiligten haben bei der Beurkundung persönlich anwesend zu sein; sie können sich nicht durch Vollmacht vertreten lassen. Bei der gesetzlichen Vertretung muss der Vertreter nebst der vertretenen Person mitwirken.
 
@@ -368,7 +368,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 ###### § 50 Inventar
 
-<sup>1</sup> Die Beurkundung eines Inventars über die Vermögenswerte der Ehegatten (Art. 195a ZGB[^10]) oder der Partnerinnen oder Partner in eingetragener Partnerschaft (Art. 20 Partnerschaftsgesetz[^11]) erfolgt auch dann als Willenserklärung, wenn die Urkundsperson das Inventar selber aufnimmt. \*
+<sup>1</sup> Die Beurkundung eines Inventars über die Vermögenswerte der Ehegatten (Art. 195a ZGB) oder der Partnerinnen oder Partner in eingetragener Partnerschaft (Art. 20 Partnerschaftsgesetz) erfolgt auch dann als Willenserklärung, wenn die Urkundsperson das Inventar selber aufnimmt. \*
 
 <sup>2</sup> Die Urkundsperson hat darauf hinzuwirken, dass die Vermögenswerte in der Regel nach Zahl, Art und Wert der Gegenstände aufgenommen werden.
 
@@ -412,7 +412,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 ###### § 57 Form
 
-<sup>1</sup> Die Bürgschaftserklärung natürlicher Personen (Art. 493 Abs. 2 OR[^12]) ist als Willenserklärung zu beurkunden.
+<sup>1</sup> Die Bürgschaftserklärung natürlicher Personen (Art. 493 Abs. 2 des Obligationenrechts, OR[^7]) ist als Willenserklärung zu beurkunden.
 
 ###### § 58 \* Zustimmung
 
@@ -444,7 +444,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 ###### § 63a \* Vollstreckbare öffentliche Urkunde
 
-<sup>1</sup> Die vollstreckbare öffentliche Urkunde (Art. 347 der Schweizerischen Zivilprozessordnung, ZPO[^13]) bedarf der Beurkundung als Willenserklärung.
+<sup>1</sup> Die vollstreckbare öffentliche Urkunde (Art. 347 der Schweizerischen Zivilprozessordnung, ZPO[^8]) bedarf der Beurkundung als Willenserklärung.
 
 <sup>2</sup> Wenn Grundstücke betroffen sind, kann die Beurkundung auch vom zuständigen Grundbuchamt vorgenommen werden.
 
@@ -456,7 +456,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 ###### § 65 Verspätetes Begehren
 
-<sup>1</sup> Die Zahlungsaufforderung ist auch bei verspätetem Eingang des Protestbegehrens vorzunehmen. In diesem Falle ist unter Vorbehalt von Art. 1051 OR[^14] keine Protesturkunde, sondern lediglich eine Bestätigung auszustellen.
+<sup>1</sup> Die Zahlungsaufforderung ist auch bei verspätetem Eingang des Protestbegehrens vorzunehmen. In diesem Falle ist unter Vorbehalt von Art. 1051 OR[^9] keine Protesturkunde, sondern lediglich eine Bestätigung auszustellen.
 
 ###### § 66 Domizilwechsel
 
@@ -478,10 +478,10 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 <sup>1</sup> Beim Notariat können aufbewahrt werden:
 
-- 1. öffentliche letztwillige Verfügungen (Art. 499 folgende ZGB);
-- 2. eigenhändige letztwillige Verfügungen (Art. 505 ZGB);
-- 3. \* vom Einzelrichter des Bezirksgerichts entgegengenommene mündliche Verfügungen (Art. 506 und Art. 507 ZGB);
-- 4. Erbverträge (Art. 512 folgende ZGB);
+- 1. öffentliche letztwillige Verfügungen (Art. 499 folgende ZGB)
+- 2. eigenhändige letztwillige Verfügungen (Art. 505 ZGB)
+- 3. \* vom Einzelrichter des Bezirksgerichts entgegengenommene mündliche Verfügungen (Art. 506 und Art. 507 ZGB)
+- 4. Erbverträge (Art. 512 folgende ZGB)
 
 <sup>2</sup> Wird dem Amt eine eigenhändige letztwillige Verfügung offen zur Aufbewahrung übergeben, hat der Notar im Einvernehmen mit dem Verfügenden zu prüfen, ob die gesetzlich vorgeschriebenen Formvorschriften erfüllt sind. \*
 
@@ -517,14 +517,14 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 <sup>2</sup> Über die Eröffnung ist ein Protokoll zu erstellen. Dieses hat zu enthalten:
 
-- 1. den Ort und die Zeit der Eröffnung;
-- 2. das Verzeichnis der eingeladenen Erben;
-- 3. die Erwähnung der anwesenden und vertretenen Erben;
-- 4. die Bezeichnung der eröffneten Verfügung, allenfalls mit kurzer Inhaltsangabe und Beurteilung;
-- 5. den Hinweis auf die den Erben zustehenden Klagerechte (Art. 519 folgende ZGB;
-- 6. den Hinweis auf den persönlichen Anspruch des Vermächtnisnehmers gegenüber gesetzlichen oder eingesetzten Erben (Art. 562 ZGB);
-- 7. den Hinweis auf ein Willensvollstreckermandat;
-- 8. allfällige Erklärungen anwesender Erben über die Anerkennung oder Nichtanerkennung der eröffneten Verfügung.
+- 1. den Ort und die Zeit der Eröffnung
+- 2. das Verzeichnis der eingeladenen Erben
+- 3. die Erwähnung der anwesenden und vertretenen Erben
+- 4. die Bezeichnung der eröffneten Verfügung, allenfalls mit kurzer Inhaltsangabe und Beurteilung
+- 5. den Hinweis auf die den Erben zustehenden Klagerechte (Art. 519 folgende ZGB
+- 6. den Hinweis auf den persönlichen Anspruch des Vermächtnisnehmers gegenüber gesetzlichen oder eingesetzten Erben (Art. 562 ZGB)
+- 7. den Hinweis auf ein Willensvollstreckermandat
+- 8. allfällige Erklärungen anwesender Erben über die Anerkennung oder Nichtanerkennung der eröffneten Verfügung
 
 <sup>3</sup> Das Protokoll ist vom Notar und den anwesenden Erben oder Vertretern zu unterzeichnen. Letzteren ist eine beglaubigte Kopie der Verfügung und eine Kopie des Protokolls zu übergeben. \*
 
@@ -714,9 +714,7 @@ vom 03.12.1991 (Stand 01.06.2016)
 
 <sup>1</sup> Bis das eidgenössische Grundbuch eingeführt ist, müssen Tagebuch und Belege für das eidgenössische und kantonale Grundbuch getrennt geführt werden.
 
-###### § 106 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Bund auf den 1. Juni 1992 in Kraft[^15].
+###### § 106 \* …
 
 ABl. 6/1992
 
@@ -726,7 +724,10 @@ ABl. 6/1992
 |---|---|---|---|---|
 | Erlass | 03.12.1991 | 01.06.1992 | Erstfassung | ABl. 6/1992 |
 | Erlasstitel | 12.01.2016 | 01.06.2016 | geändert | ABl. 2/2016 |
+| Erlasstitel | 22.10.2024 | 01.01.2025 | geändert | ABl. 43/2024 |
 | § 2a | 12.01.2016 | 01.06.2016 | eingefügt | ABl. 2/2016 |
+| § 2a Abs. 2 | 22.10.2024 | 01.01.2025 | geändert | ABl. 43/2024 |
+| § 2a Abs. 3 | 22.10.2024 | 01.01.2025 | geändert | ABl. 43/2024 |
 | § 3 Abs. 1 | 12.01.2016 | 01.06.2016 | geändert | ABl. 2/2016 |
 | § 3 Abs. 2 | 23.01.2001 | 05.03.2001 | geändert | ABl. 4/2001 |
 | § 3 Abs. 2 | 12.01.2016 | 01.06.2016 | geändert | ABl. 2/2016 |
@@ -785,19 +786,14 @@ ABl. 6/1992
 | § 103 | 23.01.2001 | 05.03.2001 | geändert | ABl. 4/2001 |
 | § 104 | 23.01.2001 | 05.03.2001 | geändert | ABl. 4/2001 |
 | § 105a | 24.10.1995 | 23.12.1995 | eingefügt | ABl. 51/1995 |
+| § 106 | 22.10.2024 | 01.01.2025 | aufgehoben | ABl. 43/2024 |
 
 [^1]: SR 221.301
 [^2]: RB 210.1
 [^3]: SR 211.432.1
-[^4]: RB 210.1
-[^5]: RB 210.1
-[^6]: SR 211.432.1
-[^7]: RB 210.1
-[^8]: SR 210
-[^9]: SR 211.231
-[^10]: SR 210
-[^11]: SR 211.231
-[^12]: SR 220
-[^13]: SR 272
-[^14]: SR 220
-[^15]: Vom Bund genehmigt.
+[^4]: SR 210
+[^5]: SR 211.432.1
+[^6]: SR 211.231
+[^7]: SR 220
+[^8]: SR 272
+[^9]: SR 220
