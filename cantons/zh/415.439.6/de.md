@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.439.6"
 title: "Gebührenverordnung für das Psychotherapeutische Zentrum des Psychologischen Instituts der Universität Zürich"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/415.439.6-072.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/415.439.6-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23803"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,42 +12,55 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Gebührenverordnung für das Psychotherapeutische Zentrum des Psychologischen Instituts der Universität Zürich
 
-(vom 13. Dezember 2010)[^1][^2]
+(vom 3. Oktober 2024)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
-###### § 1 Geltungsbereich
+###### § 1 Grundsatz
 
-Die Gebührenverordnung gilt für sämtliche psychologisch-psychotherapeutischen und ärztlichen Untersuchungen und Leistungen mit Ausnahme von Leistungen von Professorinnen und Professoren im Rahmen ihrer Nebenbeschäftigungen.
+Das Psychotherapeutische Zentrum des Psychologischen Instituts der Universität Zürich (Psychotherapeutisches Zentrum) erhebt für seine Dienstleistungen Gebühren.
 
-###### § 2 Gebühren
+###### § 2 Psychologisch-psychotherapeutische Leistungen
 
-<sup>1</sup> Das Psychotherapeutische Zentrum erhebt von der Patientin oder dem Patienten bzw. bei unmündigen Personen von deren Eltern pro 50-minütige Untersuchung oder Beratung – mit Ausnahme von den in Abs. 2 genannten Untersuchungen und Leistungen – die folgende einkommensabhängige Gebühr:
+<sup>1</sup> Die Gebühren für psychologisch-psychotherapeutische Leistungen richten sich nach dem jeweils anwendbaren Tarif gemäss Art. 11 b der Krankenpflege-Leistungsverordnung vom 29. September 1995 (KLV)[^3].
 
-- a. Einzeltherapie: 2% des durchschnittlichen Bruttomonatseinkommens, mindestens jedoch Fr. 80 und maximal Fr. 200,
-- b. Paar- und Familientherapie: 3% des durchschnittlichen Bruttomonatseinkommens des Paares, mindestens jedoch Fr. 120 und maximal Fr. 250.
+<sup>2</sup> Für Behandlungen nach dem Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung (IVG)[^4], dem Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)[^5] und dem Bundesgesetz vom 19. Juni 1992 über die Militärversicherung (MVG)[^6] kommt der für die jeweilige Versicherungsart anwendbare Tarif zur Anwendung.
 
-<sup>2</sup> Die Gebühr bei Gruppentherapien wird pro 50-minütige Untersuchung oder Beratung aufgrund der Anzahl teilnehmenden Personen festgelegt und beträgt:
+<sup>3</sup> Für psychologisch-psychotherapeutische Leistungen bei Patientinnen und Patienten ohne Wohnsitz in der Schweiz kann das Psychotherapeutische Zentrum Pauschalen festlegen.
 
-- a. Fr. 40 pro teilnehmende Person bei Gruppen ab 10 Personen,
-- b. Fr. 60 pro teilnehmende Person bei Gruppen von 6–9 Personen,
-- c. Fr. 80 pro teilnehmende Person bei Gruppen von 3–5 Personen.
+###### § 3 Ärztliche Leistungen
 
-<sup>3</sup> Die vorstehenden Gebühren gemäss Abs. 1 und 2 basieren auf dem Landesindex der Konsumentenpreise von 103,8 Punkten (Dezember 2005 = 100). Sie können jeweils auf den 1. Januar jedes Jahres dem Stand des Indexes per Ende November des Vorjahres angepasst werden.
+<sup>1</sup> Die Gebühren für die am Psychotherapeutischen Zentrum durchgeführten ärztlichen Leistungen für Patientinnen oder Patienten bestimmen sich nach der jeweils gültigen Tarifstruktur TARMED.
 
-<sup>4</sup> Treten Krankenkassen, Kranken-, Unfall-, Haftpflicht- oder Invalidenversicherungen als direkte oder indirekte Kostenträger oder Teilkostenträger in Erscheinung, so müssen die diesbezüglich anerkannten Tarife angewendet werden. Für Fürsorgeinstitutionen gilt der mit den Sozialversicherungen vereinbarte Ansatz. Auf diese Behandlungen finden die Reduktionen gemäss §§ 3 und 4 keine Anwendung.
+<sup>2</sup> Die Höhe der Gebühr errechnet sich durch Multiplikation mit dem jeweils im Kanton Zürich gültigen Taxpunktwert.
 
-###### § 3 Leistungen der Studierenden
+<sup>3</sup> Die Gebühren für ärztliche Leistungen, die nicht im TARMED aufgeführt sind, werden vom Psychotherapeutischen Zentrum marktkonform festgelegt.
 
-Die durch Bachelor- und Masterstudierende im Rahmen ihres Studiums und unter Aufsicht von erfahrenen Psychotherapeutinnen und Psychotherapeuten zu Lehr- und Forschungszwecken durchgeführten psychologisch-psychotherapeutischen Untersuchungen und Leistungen sind gebührenfrei.
+<sup>4</sup> Für ärztliche Leistungen bei Patientinnen und Patienten ohne Wohnsitz in der Schweiz kann das Psychotherapeutische Zentrum Pauschalen festlegen.
 
-###### § 4 Reduktion der Gebühren
+###### § 4 Weitere Leistungen
 
-Wenn die Interessen des Psychotherapeutischen Zentrums, insbesondere Forschung und Lehre, dies rechtfertigen, kann der Lenkungsausschuss des Psychotherapeutischen Zentrums auf Antrag einer Patientin oder eines Patienten bzw. eines Mitglieds des Lenkungsausschusses eine Reduktion der Gebühren gewähren.
+Die Gebühren für weitere Leistungen werden vom Psychotherapeutischen Zentrum marktkonform festgelegt.
 
-###### § 5 Schlussbestimmung
+###### § 5 Besondere Leistungen
 
-Die im Zeitpunkt des Inkrafttretens dieser Gebührenverordnung begonnenen Behandlungen werden gemäss den bisher geltenden Tarifen abgeschlossen.
+<sup>1</sup> Für Leistungen im Rahmen von institutsinternen wissenschaftlichen Studien oder Forschungsprojekten werden keine Gebühren erhoben.
 
-[^1]: OS 66, 127; Begründung siehe ABl 2010, 3128.
-[^2]: Inkrafttreten: 1. März 2011.
+<sup>2</sup> Abs. 1 gilt nicht, wenn Daten aus Leistungen zu Studien- oder Forschungsz wecken weiterverwendet werden.
+
+###### § 6 Rechnungstellung
+
+<sup>1</sup> Die Rechnungen werden grundsätzlich den Patientinnen und Patienten gestellt, bei Einwilligung der Patientin oder des Patienten kann auch nach dem System tiers payant abgerechnet werden. Vorbehalten bleibt die Rechnungstellung an die zuständige Krankenkasse oder Versicherung oder an die zuweisende Institution bei entsprechender Anweisung.
+
+<sup>2</sup> Bei vorliegender Kostengutsprache erfolgt die Rechnungstellung wenn möglich direkt an die betreffende Krankenkasse, Invaliden-, Unfall oder Militärversicherung oder Behörde.
+
+<sup>3</sup> Das Psychotherapeutische Zentrum kann die Erbringungen von Leistungen gemäss dieser Verordnung von einer Kostengutsprache oder von einer Vorauszahlung abhängig machen.
+
+<sup>4</sup> Allfällig anfallende Mehrwertsteuer wird erhoben.
+
+[^1]: OS 79, 459; Begründung siehe ABl 2024-10-11.
+[^2]: Inkrafttreten: 1. Januar 2025.
+[^3]: SR 832.112.31.
+[^4]: SR 831.20.
+[^5]: SR 832.20.
+[^6]: SR 833.1.
