@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "120.111"
 title: "Wahl- und Abstimmungsverordnung"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/230360/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17379"
 format: "pdf-layout"
 ---
@@ -29,11 +29,7 @@ beschliesst:
 
 <sup>3</sup> Haben Stimmberechtigte das Stimmmaterial nicht erhalten, händigt ihnen der Stimmregisterführer die fehlenden Unterlagen gegen Quittung, die auf die Straffolgen einer Wahlfälschung (Art. 282 StGB) verweist, aus.
 
-###### § 2 Stimmzettel für Initiative mit Gegenvorschlag
-
-<sup>1</sup> Ist Gegenstand der Abstimmung eine Initiative mit Gegenvorschlag und Stichfrage, werden die drei Teilfragen auf einem perforierten Papier aneinander gefügt.
-
-<sup>2</sup> Finden gleichzeitig weitere Abstimmungen statt, werden die Stimmzettel dafür auf einem separaten perforierten Papier aneinander gefügt.
+###### § 2[^5]
 
 ###### § 3 Wahrung des Wahl- und Abstimmungsgeheimnisses
 
@@ -63,7 +59,7 @@ Stimmberechtigte, die das Stimmrecht brieflich ausüben, gehen wie folgt vor:
 - b) sie identifizieren sich, indem sie die eigenhändige Unterschrift auf dem Stimmrechtsausweis anbringen und stecken diesen ebenfalls ins Rücksendekuvert;
 - c) sie geben das Rücksendekuvert verschlossen der Gemeindekanzlei ab, werfen es in deren Briefkasten oder geben es frankiert bei einer Poststelle auf. Es kann auch dem Wahl- und Abstimmungsbüro abgegeben werden.
 
-###### § 7 Ungültige Stimmabgabe
+###### § 7[^6] Ungültige Stimmabgabe
 
 <sup>1</sup> Gesondert beiseitegelegt und nicht geöffnet werden:
 
@@ -73,7 +69,8 @@ Stimmberechtigte, die das Stimmrecht brieflich ausüben, gehen wie folgt vor:
 <sup>2</sup> Zudem werden gesondert beiseitegelegt:
 
 - a) rechtzeitig eingegangene briefliche Stimmabgaben, die ungültig sind (§ 30a Abs. 1 WAG);
-- b) offen in der Urne liegende Wahl- und/oder Stimmzettel.
+- b) offen in der Urne liegende Wahl- und/oder Stimmzettel;
+- c) Stimmzettel zu Initiative und Gegenvorschlag, die nicht mehr vollständig sind.
 
 <sup>3</sup> Der Ungültigkeitsgrund ist auf den Unterlagen zu vermerken (§ 29 Abs. 3 WAG).
 
@@ -127,11 +124,11 @@ Stimmberechtigte, die das Stimmrecht brieflich ausüben, gehen wie folgt vor:
 
 <sup>2</sup> Bei Nationalratswahlen kann ein Wahlvorschlag nach seiner Einreichung, bei den übrigen Wahlen nach Ablauf des Wahlanmeldeschlusses nicht mehr zurückgezogen werden.
 
-###### § 14[^5] Einsicht in Wahlvorschläge
+###### § 14[^7] Einsicht in Wahlvorschläge
 
 Bis zum Wahltag kann jedermann auf Anfrage die Wahlvorschläge mit den vorgeschlagenen Personen und den Unterzeichnern bei der Einreichungsstelle des Wahlkreises einsehen.
 
-###### § 15[^6] Majorzwahlen – a) Wahlvorschläge
+###### § 15[^8] Majorzwahlen – a) Wahlvorschläge
 
 <sup>1</sup> Die Wahlvorschläge müssen zum festgesetzten Zeitpunkt bei der Einreichungsstelle eingegangen sein.
 
@@ -139,7 +136,7 @@ Bis zum Wahltag kann jedermann auf Anfrage die Wahlvorschläge mit den vorgeschl
 
 <sup>3</sup> Nach Bereinigung der Wahlvorschläge werden diese im Amtsblatt oder in den örtlichen Publikationsorganen veröffentlicht.
 
-###### § 16[^7] b) Kandidatur auf mehreren Wahlvorschlägen
+###### § 16[^9] b) Kandidatur auf mehreren Wahlvorschlägen
 
 <sup>1</sup> Bei Majorzwahlen kann eine Person nur einen Wahlvorschlag als Kandidat unterzeichnen.
 
@@ -147,7 +144,7 @@ Bis zum Wahltag kann jedermann auf Anfrage die Wahlvorschläge mit den vorgeschl
 
 <sup>3</sup> Ohne fristgerechte Erklärung entscheidet der Präsident des Wahl- und Abstimmungsbüros durch Los. Er gibt der betroffenen Person den Zeitpunkt der Losziehung bekannt.
 
-###### § 16a[^8] c) Amtliche Wahlzettel
+###### § 16a[^10] c) Amtliche Wahlzettel
 
 <sup>1</sup> Die Einreichungsstelle ist dafür besorgt, dass die amtlichen Wahlzettel für alle Kandidaten die Angaben gemäss § 23d Abs. 2 WAG enthalten.
 
@@ -184,21 +181,23 @@ Bis zum Wahltag kann jedermann auf Anfrage die Wahlvorschläge mit den vorgeschl
 
 ###### § 20 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung zum Wahl- und Abstimmungsgesetz vom 19. Oktober 1999[^9] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung zum Wahl- und Abstimmungsgesetz vom 19. Oktober 1999[^11] aufgehoben.
 
 ###### § 21 Veröffentlichung, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 2017 in Kraft.[^10]
+<sup>2</sup> Sie tritt am 1. Januar 2017 in Kraft.[^12]
 
-[^1]: GS 24-83 mit Änderungen vom 28. März 2023 (GS 27-4).
+[^1]: GS 24-83 mit Änderungen vom 28. März 2023 (GS 27-4) und vom 3. September 2024 (GS 27-45).
 [^2]: SRSZ 120.100.
 [^3]: SRSZ 120.200.
 [^4]: Abs. 1 in der Fassung vom 28. März 2023.
-[^5]: Überschrift und Abs. 1 in der Fassung vom 28. März 2023.
-[^6]: Überschrift und Abs. 1 bis 3 in der Fassung vom 28. März 2023.
-[^7]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 28. März 2023.
-[^8]: Neu eingefügt am 28. März 2023.
-[^9]: GS 19-449.
-[^10]: Abl 2016 2675, von der Bundeskanzlei am 16. Dezember 2016 genehmigt; Änderungen vom 28. März 2023 am 1. April 2023 (Abl 2023 741) in Kraft getreten.
+[^5]: Aufgehoben am 3. September 2024.
+[^6]: Abs. 2 Bst. c neu eingefügt am 3. September 2024.
+[^7]: Überschrift und Abs. 1 in der Fassung vom 28. März 2023.
+[^8]: Überschrift und Abs. 1 bis 3 in der Fassung vom 28. März 2023.
+[^9]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 28. März 2023.
+[^10]: Neu eingefügt am 28. März 2023.
+[^11]: GS 19-449.
+[^12]: Abl 2016 2675, von der Bundeskanzlei am 16. Dezember 2016 genehmigt; Änderungen vom 28. März 2023 am 1. April 2023 (Abl 2023 741) und vom 3. September 2024 am 1. Januar 2025 (Abl 2024 2194) in Kraft getreten.
