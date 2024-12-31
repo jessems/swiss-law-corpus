@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "113.13"
 title: "Verordnung betreffend die Regelung des Kleingrenzverkehrs zwischen der Bundesrepublik Deutschland und dem Kanton Basel-Landschaft"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/113.13/versions/2242/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/113.13/versions/4116/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3235"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Regelung des Kleingrenzverkehrs zwischen der Bundesrepublik Deutschland und dem Kanton Basel-Landschaft
 
-Vom 13.10.1998 (Stand 01.01.2019)
+Vom 13.10.1998 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### § 3 \* Gebühren
 
-<sup>1</sup> Das Amt für Migration und Bürgerrecht und die Leitung der Polizei Basel-Landschaft erheben folgende Gebühren: \*
+<sup>1</sup> Das Amt für Migration, Integration und Bürgerrecht und die Leitung der Polizei Basel-Landschaft erheben folgende Gebühren: \*
 
 - a. für das Ausstellen einer Grenzkarte
 - b. für das Verlängern einer Grenzkarte
@@ -73,6 +73,7 @@ GS 33.0283
 | 04.06.2013 | 01.07.2013 | § 4 Abs. 1 | geändert | GS 38.138 |
 | 04.06.2013 | 01.07.2013 | § 4 Abs. 1 | geändert | GS 38.138 |
 | 05.06.2018 | 01.01.2019 | § 3 Abs. 1 | geändert | GS 2018.040 |
+| 17.12.2024 | 01.01.2025 | § 3 Abs. 1 | geändert | GS 2024.076 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -82,6 +83,7 @@ GS 33.0283
 | § 2 Abs. 1 | 20.05.2003 | 01.06.2003 | aufgehoben | GS 34.1050 |
 | § 3 | 20.05.2003 | 01.06.2003 | totalrevidiert | GS 34.1050 |
 | § 3 Abs. 1 | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 3 Abs. 1 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.076 |
 | § 4 Abs. 1 | 04.06.2013 | 01.07.2013 | geändert | GS 38.138 |
 | § 4 Abs. 1 | 04.06.2013 | 01.07.2013 | geändert | GS 38.138 |
 
