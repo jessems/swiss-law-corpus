@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Federal Act of 15 December 2000 on Medicinal Products and Medical Devices (Therapeutic Products Act, TPA)"
 short: "TPA"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20240101/en/xml/fedlex-data-admin-ch-eli-cc-2001-422-20240101-en-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20250101/en/xml/fedlex-data-admin-ch-eli-cc-2001-422-20250101-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Medicinal Products and Medical Devices
 
 (Therapeutic Products Act, TPA)
 
-of 15 December 2000 (Status as of 1 January 2024)
+of 15 December 2000 (Status as of 1 January 2025)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -82,7 +82,7 @@ This Act applies to:
 
 In this Act:
 
-- a. *Medicinal products*means products of chemical or biological origin which are intended or claimed to have a medicinal effect on the human or animal organism, in particular in the diagnosis, prevention or treatment of diseases, injuries and handicaps; blood and blood products are also considered to be medicinal products;
+- *Medicinal products*means products of chemical or biological origin which are intended or claimed to have a medicinal effect on the human or animal organism, in particular in the diagnosis, prevention or treatment of diseases, injuries and handicaps; blood and blood products are also considered to be medicinal products;
 - a<sup>bis</sup>.[^9] *Medicinal products with indications*means medicinal products with an officially authorised indication in a specific field of application which are intended for use in accordance with the rules of the medical and pharmaceutical sciences;
 - a<sup>ter</sup>.[^10] *Complementary medicines with indications*means medicinal products with an officially authorised indication in a specific field of application which are manufactured according to the manufacturing regulations for complementary therapies such as homeopathy, anthroposophic medicine or traditional Asian medicine and whose field of application is determined according to the principles of the corresponding therapy approach;
 - [tab] a<sup>quater</sup>.[^11] *Complementary medicines without indications* means complementary medicines without an officially authorised indication in a specific field of application which are intended for use in individual therapies;
@@ -375,7 +375,7 @@ The following may be placed on the market following notification to the Agency:
 
 The marketing authorisation is issued for the first time for a period of five years. The Agency shall order a shorter period of authorisation if:
 
-- a. the authorisations are limited in accordance with Article 9*a*; or
+- the authorisations are limited in accordance with Article 9*a*; or
 - b. this is necessary for the protection of health.[^61]
 
 <sup>3</sup> The authorisation of medicinal products on the basis of a notification shall be valid for an unlimited period.[^62]
@@ -660,9 +660,21 @@ Advertising directed at the general public shall be deemed unlawful for medicina
 
 ## Section 6 Special Provisions on Blood and Blood Products
 
+###### Art. 33a[^99] Ban on payment for blood donations
+
+<sup>1</sup> It is prohibited to offer, grant, claim or accept a financial gain or other advantage in exchange for a human blood donation.
+
+<sup>2</sup>
+
+The following are not regarded as a financial gain or other advantage:
+
+- a. compensation for any loss of earnings or expenses directly incurred by the donor;
+- b. damages for any injury sustained by the donor as a result of the blood donation;
+- c. a subsequent symbolic gesture of gratitude.
+
 ###### Art. 34 Operating licence
 
-<sup>1</sup> Anyone drawing blood from persons for the purpose of transfusion or the manufacture of therapeutic products or for supply to a third party must possess an operating licence issued by the Agency.
+<sup>1</sup> Any person drawing blood from persons for the purpose of transfusion or the manufacture of therapeutic products or for supply to a third party must possess an operating licence issued by the Agency.
 
 <sup>2</sup>
 
@@ -679,6 +691,8 @@ The licence shall be issued if:
 
 <sup>1</sup> An import licence is required for each individual batch of imported blood and blood products. Storage in a customs warehouse shall be deemed to be importing.
 
+<sup>1bis</sup> Blood and labile blood products imported for transfusions must meet the requirements of the ban on payment for blood donations specified in Article 33*a*.[^100]
+
 <sup>2</sup> The Federal Council may make provision for exemptions from an import licence if all danger to persons is excluded.
 
 ###### Art. 36 Fitness of the donor to give blood
@@ -691,6 +705,8 @@ Persons excluded from donating blood shall be those:
 
 - a. whose health could suffer from the extraction of blood;
 - b. whose blood may transmit pathogens.
+
+<sup>2bis</sup> The exclusion criteria must not discriminate against anyone. Insofar as the criteria are linked to the risk behaviour of persons who are willing to donate, they shall relate to individual behaviour and must be scientifically justified.[^101]
 
 <sup>3</sup> The Federal Council shall lay down the requirements relating to the donor’s fitness to give blood, the competence to establish this fitness and the data which must be recorded at the time of the blood donation.
 
@@ -753,7 +769,7 @@ For a person to whom blood or blood products are to be administered, the followi
 
 ###### Art. 40 Obligation to archive
 
-<sup>1</sup> The information recorded under Article 39 and all important documents must be archived for 30 years.[^99]
+<sup>1</sup> The information recorded under Article 39 and all important documents must be archived for 30 years.[^102]
 
 <sup>2</sup>
 
@@ -762,7 +778,7 @@ The Federal Council shall regulate the details. In particular, it may:
 - a. make provision for the transfer to the Agency, or the archiving, of the records referred to in Article 39 and any important documents, should the establishment cease its activity prior to the expiry of the archiving period;
 - b. grant exemptions from the obligation to archive in the case of autologous transfusions.
 
-###### Art. 41 Further regulations
+###### Art. 41 Further safety provisions[^103]
 
 The Federal Council may prescribe additional safety precautions; in particular it may determine that the procedures for the removal or the inactivation of possible pathogens may only be applied after the Agency has given authorisation.
 
@@ -774,9 +790,9 @@ The Federal Council may prescribe additional safety precautions; in particular i
 
 <sup>2</sup> If the medicinal product is intended for production animals, the prescriber must also know the state of health of the animal.
 
-<sup>3</sup> The Federal Council may prohibit the prescription and dispensing of medicinal products or the application of medicinal products that need no authorisation in accordance with Article 9 paragraph 2 for production animals. It may also restrict the prescription, dispensing or application of these products.[^100]
+<sup>3</sup> The Federal Council may prohibit the prescription and dispensing of medicinal products or the application of medicinal products that need no authorisation in accordance with Article 9 paragraph 2 for production animals. It may also restrict the prescription, dispensing or application of these products.[^104]
 
-###### Art. 42a[^101] Measures to reduce antimicrobial resistance
+###### Art. 42a[^105] Measures to reduce antimicrobial resistance
 
 <sup>1</sup>
 
@@ -799,7 +815,7 @@ The Federal Council may impose measures for enforcement on the cantons and oblig
 
 ###### Art. 45 Requirements
 
-<sup>1</sup> A medical device used in accordance with its intended use must not endanger the health of the user, the consumer, the patient or a third party. The intended performance must be demonstrated.<sup>[^102]</sup>
+<sup>1</sup> A medical device used in accordance with its intended use must not endanger the health of the user, the consumer, the patient or a third party. The intended performance must be demonstrated.<sup>[^106]</sup>
 
 <sup>2</sup> Any person placing a medical device on the market must be able to prove that the device satisfies the fundamental requirements.
 
@@ -807,18 +823,18 @@ The Federal Council may impose measures for enforcement on the cantons and oblig
 
 The Federal Council shall lay down the requirements that medical devices must satisfy. In particular it shall lay down:
 
-- a<sup>[^103]</sup>. the fundamental safety and performance requirements;
+- a<sup>[^107]</sup>. the fundamental safety and performance requirements;
 - b. the rules of their classification;
 - c. the languages used for the product information;
-- d.[^104] the product labelling.
+- d.[^108] the product labelling.
 
-<sup>4</sup> The Agency shall, in consultation with the State Secretariat for Economic Affairs, designate technical standards and common specifications which are appropriate for giving concrete form to the fundamental requirements. It shall designate, as far as possible, internationally harmonised standards. It shall publish in the Federal Gazette the titles of the designated technical standards and common specifications, also indicating the references or where they may be obtained.[^105]
+<sup>4</sup> The Agency shall, in consultation with the State Secretariat for Economic Affairs, designate technical standards and common specifications which are appropriate for giving concrete form to the fundamental requirements. It shall designate, as far as possible, internationally harmonised standards. It shall publish in the Federal Gazette the titles of the designated technical standards and common specifications, also indicating the references or where they may be obtained.[^109]
 
 <sup>5</sup> The Federal Council shall lay down the requirements for medical devices intended for use in clinical trials.
 
-<sup>6</sup> It may provide for the relaxation of requirements for medical devices produced and used only within health institutions.[^106]
+<sup>6</sup> It may provide for the relaxation of requirements for medical devices produced and used only within health institutions.[^110]
 
-<sup>7</sup> It may provide for the permissibility of reprocessing and further use of single-use devices. It shall specify the relevant conditions.[^107]
+<sup>7</sup> It may provide for the permissibility of reprocessing and further use of single-use devices. It shall specify the relevant conditions.[^111]
 
 ###### Art. 46 Procedures for assessing conformity
 
@@ -837,9 +853,9 @@ The Federal Council shall regulate the prescribed procedures for assessing confo
 It may:
 
 - a. require clinical trials for certain medical devices, which will form an integral part of the proof of conformity;
-- b. permit exemptions from the conformity assessment for certain medical devices or medical device groups.[^108]
+- b. permit exemptions from the conformity assessment for certain medical devices or medical device groups.[^112]
 
-###### Art. 47[^109] Registration and device identification
+###### Art. 47[^113] Registration and device identification
 
 <sup>1</sup> The manufacturer must register medical devices in the information system specified in Article 62*c* or in the European database on medical devices (Eudamed). It must also ensure that a unique device identifier is assigned to the medical device.
 
@@ -858,7 +874,7 @@ The following are deemed to be economic operators:
 - e. the natural and legal persons who combine medical devices in order to place them on the market in the form of a system or a procedure pack;
 - f. the natural and legal persons who sterilise devices as specified in letter e before they are placed on the market.
 
-###### Art. 47a[^110] Documentation requirements
+###### Art. 47a[^114] Documentation requirements
 
 <sup>1</sup> The manufacturer must produce technical documentation.
 
@@ -868,13 +884,13 @@ The following are deemed to be economic operators:
 
 <sup>4</sup> The Federal Council shall specify for what medical devices what data and information must be included in the technical documentation, and how this documentation must be made available.
 
-###### Art. 47b[^111] Quality management
+###### Art. 47b[^115] Quality management
 
 <sup>1</sup> The manufacturer must establish and maintain a quality management system which is appropriate to the risk class and type of medical device and ensures compliance with the requirements of this Act.
 
 <sup>2</sup> The quality management system shall include, in particular, a risk management system and a post-market surveillance system.
 
-###### Art. 47c[^112] Disclosure requirements
+###### Art. 47c[^116] Disclosure requirements
 
 <sup>1</sup>
 
@@ -886,13 +902,13 @@ The economic operators shall disclose to the competent authority, on request:
 
 <sup>2</sup> The Federal Council shall specify for how long the information has to be kept.
 
-###### Art. 47d[^113] Financial coverage and liability
+###### Art. 47d[^117] Financial coverage and liability
 
 <sup>1</sup> The manufacturer or the authorised representative must have sufficient financial coverage to compensate for damage caused by defective medical devices.
 
 <sup>2</sup> The authorised representative shall be jointly and severally liable with the manufacturer vis-à-vis the injured party.
 
-###### Art. 47e[^114] Additional obligations
+###### Art. 47e[^118] Additional obligations
 
 <sup>1</sup>
 
@@ -919,7 +935,7 @@ For the protection of health, the Federal Council may, for certain medical devic
 - b. lay down the necessary technical and operational conditions or a mandatory notification for their dispensing and use;
 - c. attach to the dispensing of products the condition that the devices concerned must be traceable between their manufacture and their use and vice versa.
 
-<sup>2</sup> Article 26 applies by analogy to medical devices.[^115]
+<sup>2</sup> Article 26 applies by analogy to medical devices.[^119]
 
 ###### Art. 49 Obligation of maintenance
 
@@ -937,9 +953,9 @@ The Federal Council may:
 
 <sup>1</sup> If required for the protection of health, the Federal Council may restrict or prohibit the import or export of certain medical devices.
 
-<sup>2</sup> If another state requests export certificates and attestations for medical devices which are to be imported, the Agency may, on request, issue these documents to the manufacturer or to the authorised representative with a registered office in Switzerland.[^116]
+<sup>2</sup> If another state requests export certificates and attestations for medical devices which are to be imported, the Agency may, on request, issue these documents to the manufacturer or to the authorised representative with a registered office in Switzerland.[^120]
 
-<sup>3</sup> Anyone exporting a medical device to a state with which Switzerland has concluded an agreement under international law for the mutual recognition of conformity assessments and procedures for medical devices must be able to demonstrate that the fundamental requirements referred to in Article 45 paragraph 2 are fulfilled.[^117]
+<sup>3</sup> Any person exporting a medical device to a state with which Switzerland has concluded an agreement under international law for the mutual recognition of conformity assessments and procedures for medical devices must be able to demonstrate that the fundamental requirements referred to in Article 45 paragraph 2 are fulfilled.[^121]
 
 ###### Art. 51 Advertising
 
@@ -961,44 +977,44 @@ The Federal Council may, in order to protect health and prevent fraud, restrict 
 
 ## Section 2 Clinical Trials
 
-###### Art. 53[^118] Principle
+###### Art. 53[^122] Principle
 
-For clinical trials of therapeutic products in humans, the Human Research Act of 30 September 2011[^119] applies in addition to the provisions of this Act.
+For clinical trials of therapeutic products in humans, the Human Research Act of 30 September 2011[^123] applies in addition to the provisions of this Act.
 
-###### Art. 54[^120] Mandatory authorisation
+###### Art. 54[^124] Mandatory authorisation
 
 <sup>1</sup> Clinical trials of therapeutic products require authorisation from the Agency in advance.
 
-<sup>2</sup> Exempted from mandatory authorisation are clinical trials involving authorised medicinal products used in accordance with the product information.[^121]
+<sup>2</sup> Exempted from mandatory authorisation are clinical trials involving authorised medicinal products used in accordance with the product information.[^125]
 
 <sup>3</sup>
 
 The Federal Council may:
 
-- a. for other trials, grant an exemption from mandatory authorisation or specify mandatory notification;
+- for other trials, grant an exemption from mandatory authorisation or specify mandatory notification;
 - b. for clinical trials of veterinary therapeutic products, specify mandatory authorisation or notification;
-- c.[^122] make modifications to clinical trials subject to mandatory authorisation.
+- c.[^126] make modifications to clinical trials subject to mandatory authorisation.
 
 <sup>4</sup>
 
 As part of the authorisation procedure, the Agency shall verify:
 
-- a. in the case of medicinal products, whether they comply with the rules of Good Manufacturing Practice and of medicinal product safety;
-- b.
+- in the case of medicinal products, whether they comply with the rules of Good Manufacturing Practice and of medicinal product safety;
+-
   in the case of medical devices, whether:
   - 1. the medical devices meet the requirements specified in Article 45, insofar as compliance with these requirements is not the subject of the clinical trial,
   - 2. the risks associated with a medical device are duly considered in the clinical trial,
-  - 3. the information on the medical device is in line with current scientific knowledge and is correctly indicated in the protocol.[^123]
+  - 3. the information on the medical device is in line with current scientific knowledge and is correctly indicated in the protocol.[^127]
 
-<sup>5</sup> …[^124]
+<sup>5</sup> …[^128]
 
-<sup>6</sup> The Federal Council shall regulate the authorisation procedure. It may define the required form of the application and stipulate that the submission of applications, correspondence and the publication of decisions must be effected electronically.[^125]
+<sup>6</sup> The Federal Council shall regulate the authorisation procedure. It may define the required form of the application and stipulate that the submission of applications, correspondence and the publication of decisions must be effected electronically.[^129]
 
-<sup>7</sup> …<sup>[^126]</sup>
+<sup>7</sup> …<sup>[^130]</sup>
 
-<sup>8</sup> In issuing regulations in accordance with paragraphs 3 and 6, the Federal Council shall have regard to the recognised international regulations.<sup>[^127]</sup>
+<sup>8</sup> In issuing regulations in accordance with paragraphs 3 and 6, the Federal Council shall have regard to the recognised international regulations.<sup>[^131]</sup>
 
-###### Art. 54a[^128] Paediatric investigation plan
+###### Art. 54a[^132] Paediatric investigation plan
 
 <sup>1</sup> For each medicinal product, a paediatric investigation plan shall be drawn up with a view to its marketing authorisation which sets out the requirements for the development of the medicinal product in paediatrics and which must be submitted to the Agency.
 
@@ -1011,9 +1027,9 @@ The Federal Council shall regulate:
 
 <sup>3</sup> It may waive the obligation to prepare a paediatric investigation plan, in particular for medicinal products for the treatment of diseases that occur only in adults. It may provide for a paediatric investigation plan assessed by a foreign authority to be taken into account.
 
-###### Art. 54b[^129] Supervision
+###### Art. 54b[^133] Supervision
 
-<sup>1</sup> The Agency may at any time carry out an inspection to determine whether the conduct of the clinical trial meets the requirements specified in this Act and in the Human Research Act of 30 September 2011[^130].
+<sup>1</sup> The Agency may at any time carry out an inspection to determine whether the conduct of the clinical trial meets the requirements specified in this Act and in the Human Research Act of 30 September 2011[^134].
 
 <sup>2</sup>
 
@@ -1025,9 +1041,9 @@ The Federal Council may, having regard to recognised international regulations, 
 
 <sup>3</sup> It shall regulate the notification procedure and the exchange of information. It may stipulate that notification and the exchange of information must be effected electronically.
 
-## Section 2a Integrity and Transparency[^131]
+## Section 2a Integrity and Transparency[^135]
 
-###### Art. 55[^132] Integrity
+###### Art. 55[^136] Integrity
 
 <sup>1</sup> Persons who prescribe, dispense, use or purchase for this purpose prescription medicinal products, and organisations employing such persons shall not claim, be promised or accept any undue advantage for themselves or for the benefit of a third party. Similarly, it is forbidden to offer, promise or grant an undue advantage to any such person or organisation for their benefit or for the benefit of a third party.
 
@@ -1042,7 +1058,7 @@ The following are not regarded as undue advantages:
 
 <sup>3</sup> The Federal Council shall regulate the details. It may extend the applicability of paragraphs 1 and 2 to other categories of therapeutic products.
 
-###### Art. 56[^133] Duty of transparency
+###### Art. 56[^137] Duty of transparency
 
 <sup>1</sup> All discounts and rebates granted on purchases of medicinal products shall be shown on the receipts and invoices and in the accounts of both the selling and the purchasing persons and organisations and shall be disclosed to the competent authorities on request.
 
@@ -1050,21 +1066,21 @@ The following are not regarded as undue advantages:
 
 <sup>3</sup> It may provide for exceptions to the requirement laid down in paragraph 1 in the case of therapeutic products with a low risk potential.
 
-###### Art. 57[^134]
+###### Art. 57[^138]
 
 ## Section 3 Market Surveillance and Inspection Procedures
 
 ###### Art. 58 Official market surveillance
 
-<sup>1</sup> The Agency and the other authorities entrusted with the enforcement of this Act shall monitor, within the limits of their powers, whether the manufacture, distribution, dispensing and maintenance of, and claims relating to therapeutic products are lawful. For this purpose, they may carry out announced and unannounced inspections.<sup>[^135]</sup>
+<sup>1</sup> The Agency and the other authorities entrusted with the enforcement of this Act shall monitor, within the limits of their powers, whether the manufacture, distribution, dispensing and maintenance of, and claims relating to therapeutic products are lawful. For this purpose, they may carry out announced and unannounced inspections.<sup>[^139]</sup>
 
 <sup>2</sup> The Agency shall verify the therapeutic products placed on the market. It shall verify that the medicinal products conform to the marketing authorisation and that the medical devices satisfy the legal requirements.
 
 <sup>3</sup> The Agency shall be responsible for monitoring the safety of therapeutic products. To this effect, it shall in particular collect the notifications referred to in Article 59, evaluate them, and take the necessary administrative measures.
 
-<sup>4</sup> The Agency and the other authorities entrusted with the implementation of this Act may take samples, request essential information and documents, and ask for any help necessary for this purpose. Neither the samples nor any other kind of help will be compensated for.[^136]
+<sup>4</sup> The Agency and the other authorities entrusted with the implementation of this Act may take samples, request essential information and documents, and ask for any help necessary for this purpose. Neither the samples nor any other kind of help will be compensated for.[^140]
 
-<sup>5</sup> In the course of their monitoring services, the cantons shall notify the Agency or the Federal Office of Public Health (FOPH) in accordance with their respective responsibilities of any events, findings or complaints. The Agency or the FOPH shall take the necessary administrative measures. The cantons may also take the necessary administrative measures in the case of a serious direct threat to health.[^137]
+<sup>5</sup> In the course of their monitoring services, the cantons shall notify the Agency or the Federal Office of Public Health (FOPH) in accordance with their respective responsibilities of any events, findings or complaints. The Agency or the FOPH shall take the necessary administrative measures. The cantons may also take the necessary administrative measures in the case of a serious direct threat to health.[^141]
 
 ###### Art. 59 Mandatory notification, notification system and the right to notify
 
@@ -1077,17 +1093,17 @@ Any person manufacturing or distributing ready-to-use therapeutic products must 
 
 <sup>2</sup> Any person manufacturing or distributing therapeutic products must furthermore notify the Agency of any quality defects and any further findings and assessments which could influence the basis of evaluation.
 
-<sup>3</sup> Any person who professionally dispenses therapeutic products or administers them to humans or animals or who is entitled to do so as medical personnel must notify the Agency of any serious or previously unknown adverse effects and incidents, observations of other serious or previously unknown facts or quality defects that are of significance for drug safety.[^138]
+<sup>3</sup> Any person who professionally dispenses therapeutic products or administers them to humans or animals or who is entitled to do so as medical personnel must notify the Agency of any serious or previously unknown adverse effects and incidents, observations of other serious or previously unknown facts or quality defects that are of significance for drug safety.[^142]
 
-3<sup>bis</sup> Any person who manufactures or places on the market therapeutic products must report to the Agency any suspicion of illegal trading in therapeutic products by third parties that come to its knowledge in connection with its activities, its products or their components.[^139]
+3<sup>bis</sup> Any person who manufactures or places on the market therapeutic products must report to the Agency any suspicion of illegal trading in therapeutic products by third parties that come to its knowledge in connection with its activities, its products or their components.[^143]
 
 <sup>4</sup> Consumers, patients and their organisations as well as interested third parties, may notify the Agency for adverse events and reactions with therapeutic products.
 
-<sup>5</sup> The notifications referred to in paragraphs 1–3 shall be made in accordance with the recognised rules of good vigilance practice.[^140]
+<sup>5</sup> The notifications referred to in paragraphs 1–3 shall be made in accordance with the recognised rules of good vigilance practice.[^144]
 
-<sup>6</sup> The Federal Council shall define the recognised rules of good vigilance practice. It shall take into account internationally recognised guidelines and standards.[^141]
+<sup>6</sup> The Federal Council shall define the recognised rules of good vigilance practice. It shall take into account internationally recognised guidelines and standards.[^145]
 
-<sup>7</sup> Employees of persons and organisations who manufacture, distribute, prescribe or dispense therapeutic products are entitled to notify the competent authorities of observations that indicate a violation of the provisions of this Act.[^142]
+<sup>7</sup> Employees of persons and organisations who manufacture, distribute, prescribe or dispense therapeutic products are entitled to notify the competent authorities of observations that indicate a violation of the provisions of this Act.[^146]
 
 ###### Art. 60 Competence for conducting inspections
 
@@ -1107,7 +1123,7 @@ It is responsible for the inspections specified in Articles 6, 19 and 28 in the 
 
 <sup>5</sup> The cantons may involve regional or other cantonal inspectorates or the Agency in, or ask them to carry out the inspections referred to in paragraph 3.
 
-## Section 4 Obligation of Secrecy and Data Processing[^143]
+## Section 4 Obligation of Secrecy and Data Processing[^147]
 
 ###### Art. 61 Obligation of secrecy
 
@@ -1119,18 +1135,18 @@ Persons responsible for the execution of this Act are obliged to maintain profes
 
 <sup>2</sup> The Federal Council may determine the data which are disclosed by the competent authority.
 
-###### Art. 62a[^144] Processing of personal data
+###### Art. 62a[^148] Processing of personal data
 
 <sup>1</sup>
 
-Federal and cantonal authorities, regional centres and third parties entrusted with enforcement tasks may, to the extent necessary to fulfil their duties under this Act, process the following sensitive personal data:<sup>[^145]</sup>
+Federal and cantonal authorities, regional centres and third parties entrusted with enforcement tasks may, to the extent necessary to fulfil their duties under this Act, process the following sensitive personal data:<sup>[^149]</sup>
 
 - a.
   data on health:
-  - 1.<sup>[^146]</sup> for official market surveillance,
+  - 1.<sup>[^150]</sup> for official market surveillance,
   - 2. to exercise vigilance in connection with incoming notifications on adverse effects and events and on quality defects,
   - 3. to verify clinical trials on the basis of incoming notifications and inspections, or
-  - 4.<sup>[^147]</sup> in connection with applications for temporary authorisations as specified in Article 9*b* paragraph 1 and for exemptions for medical devices as specified in Article 46 paragraph 3 letter b;
+  - 4.<sup>[^151]</sup> in connection with applications for temporary authorisations as specified in Article 9*b* paragraph 1 and for exemptions for medical devices as specified in Article 46 paragraph 3 letter b;
 - b.
   data on administrative or criminal prosecutions and sanctions:
   - 1. within the framework of procedures for granting establishment licences, or
@@ -1148,13 +1164,13 @@ The Federal Council shall issue implementing provisions on:
 - d. the archiving and destruction of data;
 - e. data security.
 
-###### Art. 62b[^148] Cooperation with the private sector
+###### Art. 62b[^152] Cooperation with the private sector
 
-<sup>1</sup> The Agency and the Federal Office for Customs and Border Security (FOCBS), after weighing up the interests, are entitled on a case-by-case basis to disclose confidential data collected in accordance with this Act to the holder of an operating licence or of a marketing authorisation for medicinal products or to any person who places a medical device on the market, including sensitive personal data in accordance with Article 5 letter c number 5 of the Data Protection Act of 25 September 2020[^149], provided this measure is regarded as necessary in order to uncover or combat suspected illegal trading in therapeutic products.[^150]
+<sup>1</sup> The Agency and the Federal Office for Customs and Border Security (FOCBS), after weighing up the interests, are entitled on a case-by-case basis to disclose confidential data collected in accordance with this Act to the holder of an operating licence or of a marketing authorisation for medicinal products or to any person who places a medical device on the market, including sensitive personal data in accordance with Article 5 letter c number 5 of the Data Protection Act of 25 September 2020[^153], provided this measure is regarded as necessary in order to uncover or combat suspected illegal trading in therapeutic products.[^154]
 
 <sup>2</sup> Personal data relating to patients may not be disclosed.
 
-###### Art. 62c<sup>[^151]</sup> Medical devices information system
+###### Art. 62c<sup>[^155]</sup> Medical devices information system
 
 <sup>1</sup> The Agency, to fulfil its tasks, shall operate a medical devices information system; this shall serve in particular to ensure the safety of medical devices, as well as vigilance and surveillance.
 
@@ -1179,9 +1195,9 @@ The Federal Council shall regulate:
 
 <sup>2</sup> The Federal Council may make provision for the disclosure of data to other authorities or organisations should this be necessary for the enforcement of this Act.
 
-<sup>3</sup> It may make provision for the Agency to disclose data to other federal authorities if this is necessary for the enforcement of federal legislation relating to health.[^152]
+<sup>3</sup> It may make provision for the Agency to disclose data to other federal authorities if this is necessary for the enforcement of federal legislation relating to health.[^156]
 
-###### Art. 64<sup>[^153]</sup> Conditions for the disclosure of data and information abroad
+###### Art. 64<sup>[^157]</sup> Conditions for the disclosure of data and information abroad
 
 <sup>1</sup>
 
@@ -1219,7 +1235,7 @@ The Agency is entitled to disclose the following information to the World Health
 - a. information which is not publicly accessible and personal data relating to health, together with the data subject’s initials, sex and year of birth;
 - b. a report on the adverse reactions.
 
-###### Art. 64a[^154] Cross-border inspections
+###### Art. 64a[^158] Cross-border inspections
 
 <sup>1</sup>
 
@@ -1232,9 +1248,9 @@ Competent foreign authorities shall, on notifying the Agency, be entitled to ins
 
 <sup>2</sup> The Agency may accompany the foreign authority during its inspection.
 
-<sup>3</sup> It may in consultation with the competent authorities carry out inspections of establishments abroad that operate in the therapeutic products sector, if this is required to guarantee the protection of health. In addition, it may participate in inspections carried out by competent foreign authorities.[^155]
+<sup>3</sup> It may in consultation with the competent authorities carry out inspections of establishments abroad that operate in the therapeutic products sector, if this is required to guarantee the protection of health. In addition, it may participate in inspections carried out by competent foreign authorities.[^159]
 
-## Section 4a[^156] Information System on Antibiotics in Veterinary Medicine
+## Section 4a[^160] Information System on Antibiotics in Veterinary Medicine
 
 ###### Art. 64b Processing of personal data
 
@@ -1265,7 +1281,7 @@ The Antibiotics Information System contains personal data including:
 The Antibiotics Information System obtains:
 
 - a. data from other applications of the joint central information system along the food chain as referred to in Article 64*c* paragraph 2;
-- b. personal data from the Register of Medical Professions in accordance with Articles 51–54 of the Medical Professions Act of 23 June 2006[^157].
+- b. personal data from the Register of Medical Professions in accordance with Articles 51–54 of the Medical Professions Act of 23 June 2006[^161].
 
 ###### Art. 64e Access to the Antibiotics Information System
 
@@ -1281,7 +1297,7 @@ As part of their statutory duties, the following authorities may process data on
 In order to fulfil their statutory duties, the following authorities or persons may retrieve data online from the Antibiotics Information System:
 
 - a. the FSVO and the cantonal enforcement authorities: distribution, prescription, dispensing and application data;
-- b. the FSVO: distribution, prescription, dispensing and application data to fulfil the tasks assigned to it in accordance with the Agriculture Act of 29 April 1998[^158];
+- b. the FSVO: distribution, prescription, dispensing and application data to fulfil the tasks assigned to it in accordance with the Agriculture Act of 29 April 1998[^162];
 - c. livestock holders: data concerning themselves;
 - d. veterinarians and other persons subject to the obligation to report under Article 64*f* letter h: data concerning them and data which they have reported.
 
@@ -1297,37 +1313,37 @@ The Federal Council regulates the following for the Antibiotics Information Syst
 - f. storage and destruction periods;
 - g. archiving;
 - h. the reporting obligations of persons who market, prescribe, dispense and use antibiotics; livestock holders are exempt from the obligation to report;
-- i. obtaining data on the veterinary profession from the Register of Medical Professions in accordance with Articles 51–54 of the Medical Professions Act of 23 June 2006[^159].
+- i. obtaining data on the veterinary profession from the Register of Medical Professions in accordance with Articles 51–54 of the Medical Professions Act of 23 June 2006[^163].
 
 ###### Art. 64g Use of the Antibiotics Information System by the cantons
 
 The cantons that use the Antibiotics Information System for their own enforcement purposes are obliged to issue equivalent data protection provisions for their own areas and to designate a body to monitor compliance with these provisions.
 
-## Section 5 Fees and Supervision Fee[^160]
+## Section 5 Fees and Supervision Fee[^164]
 
 ###### Art. 65
 
 <sup>1</sup> The Agency and other authorities entrusted with enforcing this Act shall levy fees for the licences, controls and the services that they provide. Furthermore, the Agency may levy fees for the receipt of notifications.
 
-<sup>2</sup> It shall levy a supervision fee on the marketing authorisation holders for the financing of costs it incurs in the field of medicinal products which are not covered by fees in accordance with paragraph 1 or by payments from the Confederation in accordance with Article 77 paragraph 2a.[^161]
+<sup>2</sup> It shall levy a supervision fee on the marketing authorisation holders for the financing of costs it incurs in the field of medicinal products which are not covered by fees in accordance with paragraph 1 or by payments from the Confederation in accordance with Article 77 paragraph 2a.[^165]
 
-<sup>3</sup> The supervision fee shall be levied on the ex-factory price of the authorised ready-to-use medicinal products sold in Switzerland. The maximum fee is 1.5 per cent of the ex-factory price. The income from the fee may not exceed a total of 1 per cent of the proceeds from all medicinal products sold in the respective levy year.[^162]
+<sup>3</sup> The supervision fee shall be levied on the ex-factory price of the authorised ready-to-use medicinal products sold in Switzerland. The maximum fee is 1.5 per cent of the ex-factory price. The income from the fee may not exceed a total of 1 per cent of the proceeds from all medicinal products sold in the respective levy year.[^166]
 
-<sup>4</sup> The Federal Council shall regulate the details of the supervision fee, in particular the fee rate applicable to the individual price categories.[^163]
+<sup>4</sup> The Federal Council shall regulate the details of the supervision fee, in particular the fee rate applicable to the individual price categories.[^167]
 
-<sup>5</sup> The Agency Council shall set its fees in accordance with paragraph 1 in the Agency’s Fees Ordinance. The Fees Ordinance shall be submitted to the Federal Council for approval.[^164]
+<sup>5</sup> The Agency Council shall set its fees in accordance with paragraph 1 in the Agency’s Fees Ordinance. The Fees Ordinance shall be submitted to the Federal Council for approval.[^168]
 
-<sup>6</sup> The Federal Council may, under the strategic objectives, request that the Agency relinquish all or part of the fees for certain licences, provisions of service or controls.[^165]
+<sup>6</sup> The Federal Council may, under the strategic objectives, request that the Agency relinquish all or part of the fees for certain licences, provisions of service or controls.[^169]
 
 ## Section 6 Administrative Measures
 
 ###### Art. 66 In general
 
-<sup>1</sup> The Agency and the other authorities entrusted with the enforcement of this Act may within their jurisdiction take all administrative measures necessary to enforce this Act.[^166]
+<sup>1</sup> The Agency and the other authorities entrusted with the enforcement of this Act may within their jurisdiction take all administrative measures necessary to enforce this Act.[^170]
 
 <sup>2</sup>
 
-In particular they may:[^167]
+In particular they may:[^171]
 
 - a. raise objections and set an appropriate time period for restoring the state of law;
 - b. suspend or revoke licences and marketing authorisations;
@@ -1342,42 +1358,42 @@ In particular they may:[^167]
 They may order therapeutic products from a person under a fictitious name if:
 
 - a. they suspect that the person is manufacturing, importing or exporting therapeutic products illegally or placing them on the market illegally; and
-- b. previous enquiries have been unsuccessful or further enquiries would otherwise be futile or would be disproportionately difficult.[^168]
+- b. previous enquiries have been unsuccessful or further enquiries would otherwise be futile or would be disproportionately difficult.[^172]
 
-<sup>4</sup> The customs authorities shall be entitled to hold back shipments of therapeutic products at the border, in a free port or in a customs warehouse if they suspect that the recipient or sender in Switzerland is in breach of the provisions governing the import, manufacture, placing on the market or export of therapeutic products with the contents of the shipment.[^169]
+<sup>4</sup> The customs authorities shall be entitled to hold back shipments of therapeutic products at the border, in a free port or in a customs warehouse if they suspect that the recipient or sender in Switzerland is in breach of the provisions governing the import, manufacture, placing on the market or export of therapeutic products with the contents of the shipment.[^173]
 
-<sup>5</sup> They may call in the enforcement authorities. The latter shall make any further enquiries and take the necessary measures. In particular, they may ask postal service providers for the name and address of the holder of a post office box. In this case, the providers are obliged to provide information.[^170]
+<sup>5</sup> They may call in the enforcement authorities. The latter shall make any further enquiries and take the necessary measures. In particular, they may ask postal service providers for the name and address of the holder of a post office box. In this case, the providers are obliged to provide information.[^174]
 
 <sup>6</sup>
 
 The enforcement authorities shall inform the persons concerned at the latest after the completion of the procedure of:
 
 - a. the order under a fictitious name;
-- b. the request for information and the reason for it.[^171]
+- b. the request for information and the reason for it.[^175]
 
 ###### Art. 67 Informing the general public
 
-<sup>1</sup> The Agency shall ensure that the public is informed of occurrences specifically relating to therapeutic products which endanger health, and shall issue appropriate recommendations. It shall publish information of general interest about the therapeutic products sector, in particular regarding authorisation and revocation decisions as well as about findings within the framework of market surveillance.[^172]
+<sup>1</sup> The Agency shall ensure that the public is informed of occurrences specifically relating to therapeutic products which endanger health, and shall issue appropriate recommendations. It shall publish information of general interest about the therapeutic products sector, in particular regarding authorisation and revocation decisions as well as about findings within the framework of market surveillance.[^176]
 
-<sup>1</sup> <sup>bis</sup><sup></sup>The professional information contains all the active substances and excipients of a medicinal product.[^173]
+<sup>1<sup>bis</sup><sup></sup></sup> The professional information contains all the active substances and excipients of a medicinal product.[^177]
 
 <sup>2</sup> The competent federal offices may inform the public on the correct use of therapeutic products for the purpose of protecting health and combating the abuse of such products.
 
-<sup>3</sup> The marketing authorisation holders, representatives of the interested medical professions, persons with independent dispensing rights in accordance with Article 25 and patients or their associations shall jointly maintain an institution in the form of a foundation which operates an electronic register with the legally prescribed information on medicinal products in the human and veterinary fields.[^174]
+<sup>3</sup> The marketing authorisation holders, representatives of the interested medical professions, persons with independent dispensing rights in accordance with Article 25 and patients or their associations shall jointly maintain an institution in the form of a foundation which operates an electronic register with the legally prescribed information on medicinal products in the human and veterinary fields.[^178]
 
-<sup>4</sup> The institution shall publish in the electronic register referred to in paragraph 3 in a suitable and structured form the full and up-to-date information on medicinal products of the marketing authorisation holders at their expense. A simple register with the full and up-to-date information on medicinal products shall be publicly accessible and free of charge for all.[^175]
+<sup>4</sup> The institution shall publish in the electronic register referred to in paragraph 3 in a suitable and structured form the full and up-to-date information on medicinal products of the marketing authorisation holders at their expense. A simple register with the full and up-to-date information on medicinal products shall be publicly accessible and free of charge for all.[^179]
 
-<sup>5</sup> The marketing authorisation holders shall provide the institution with the legally prescribed information on the medicinal products in the form intended for this purpose. If the marketing authorisation holders fail to comply with this obligation, the institution shall structure the information at their expense.[^176]
+<sup>5</sup> The marketing authorisation holders shall provide the institution with the legally prescribed information on the medicinal products in the form intended for this purpose. If the marketing authorisation holders fail to comply with this obligation, the institution shall structure the information at their expense.[^180]
 
-<sup>6</sup> The institution shall establish, with the involvement of the institution and the persons with independent dispensing rights in accordance with Article 25, the requirements as to the scope and structure of the data referred to in paragraph 4 and their supply in accordance with paragraph<sup></sup>5. It shall, as far as possible, take into account the relevant international standards.[^177]
+<sup>6</sup> The institution shall establish, with the involvement of the institution and the persons with independent dispensing rights in accordance with Article 25, the requirements as to the scope and structure of the data referred to in paragraph 4 and their supply in accordance with paragraph<sup></sup>5. It shall, as far as possible, take into account the relevant international standards.[^181]
 
-<sup>7</sup> The competent federal authorities may make further officially published information accessible via the register service.[^178]
+<sup>7</sup> The competent federal authorities may make further officially published information accessible via the register service.[^182]
 
-<sup>8</sup> If the institution does not fulfil its task, the Agency shall publish the legally prescribed information on medicinal products at the expense of the marketing authorisation holders in the form of an electronic register. The Agency may delegate the creation and operation of the register to third parties.[^179]
+<sup>8</sup> If the institution does not fulfil its task, the Agency shall publish the legally prescribed information on medicinal products at the expense of the marketing authorisation holders in the form of an electronic register. The Agency may delegate the creation and operation of the register to third parties.[^183]
 
-<sup>9</sup> As soon as it has received an application for marketing authorisation for a medicinal product, the Agency shall publish the indication, the active substances in the medicinal product and the name and address of the applicant, provided the publication does not conflict with any interests of secrecy worth protecting.[^180]
+<sup>9</sup> As soon as it has received an application for marketing authorisation for a medicinal product, the Agency shall publish the indication, the active substances in the medicinal product and the name and address of the applicant, provided the publication does not conflict with any interests of secrecy worth protecting.[^184]
 
-###### Art. 67a[^181] Provision of information about the use of medicinal products in certain population groups
+###### Art. 67a[^185] Provision of information about the use of medicinal products in certain population groups
 
 <sup>1</sup> In order to improve safety in the use of medicinal products in paediatrics, the Federal Council may allow for the collection, harmonisation, evaluation and publication of data relating to the prescription, supply and use of medicinal products.
 
@@ -1394,7 +1410,7 @@ The Federal Council:
 
 <sup>5</sup> The Federal Council may extend the activities under paragraphs 1 and 2 to include further specific population groups. It may provide for the establishment of advisory committees or the consultation of experts.
 
-###### Art. 67b[^182] Publication of clinical trial results
+###### Art. 67b[^186] Publication of clinical trial results
 
 <sup>1</sup> The Federal Council may, taking into account internationally recognised regulations, provide that the results of clinical trials carried out with a view to developing a medicinal product for human use shall be published after the authorisation decision.
 
@@ -1426,21 +1442,21 @@ The Federal Council:
 
 <sup>5</sup> It may appoint advisory committees and experts.
 
-## Section 2 Tasks and Strategic Objectives[^183]
+## Section 2 Tasks and Strategic Objectives[^187]
 
 ###### Art. 69 Tasks
 
-<sup>1</sup> The Agency shall accomplish the tasks assigned to it under this Act and other federal acts.[^184]
+<sup>1</sup> The Agency shall accomplish the tasks assigned to it under this Act and other federal acts.[^188]
 
-<sup>1bis</sup> The Federal Council may, against payment, delegate other tasks to the Agency which are closely related to the tasks assigned to it by law and which do not impair its performance.[^185]
+<sup>1bis</sup> The Federal Council may, against payment, delegate other tasks to the Agency which are closely related to the tasks assigned to it by law and which do not impair its performance.[^189]
 
-<sup>2</sup> The Agency may, in return for payment, provide services to other authorities and international organisations within the scope of its tasks under this Act, provided that such services do not jeopardise the independence of the Agency.[^186]
+<sup>2</sup> The Agency may, in return for payment, provide services to other authorities and international organisations within the scope of its tasks under this Act, provided that such services do not jeopardise the independence of the Agency.[^190]
 
 <sup>3</sup> The Federal Council may ask the Agency to participate in the drafting of legislation in the therapeutic products sector.
 
-<sup>4</sup> The Agency is the national central and contact point pursuant to Articles 17 paragraph 3 and 22 paragraph 2 of the Council of Europe Convention of 28 October 2011[^187] on the counterfeiting of medical products and similar crimes involving threats to public health. It shall maintain contacts with the designated contact points in other countries.[^188]
+<sup>4</sup> The Agency is the national central and contact point pursuant to Articles 17 paragraph 3 and 22 paragraph 2 of the Council of Europe Convention of 28 October 2011[^191] on the counterfeiting of medical products and similar crimes involving threats to public health. It shall maintain contacts with the designated contact points in other countries.[^192]
 
-###### Art. 70[^189] Strategic objectives
+###### Art. 70[^193] Strategic objectives
 
 <sup>1</sup> The Federal Council shall approve the Agency’s strategic objectives for a period of four years at the recommendation of the Agency Council.
 
@@ -1448,7 +1464,7 @@ The Federal Council:
 
 ## Section 3 Governing Bodies and Responsibilities
 
-###### Art. 71[^190] Governing bodies
+###### Art. 71[^194] Governing bodies
 
 <sup>1</sup>
 
@@ -1462,7 +1478,7 @@ The governing bodies of the Agency are:
 
 <sup>3</sup> The Federal Council may remove one or more members of the Agency Council for good cause.
 
-###### Art. 71a[^191] Disclosure of the vested interests of the members of the Agency Council
+###### Art. 71a[^195] Disclosure of the vested interests of the members of the Agency Council
 
 <sup>1</sup> The members of the Agency Council shall disclose their vested interests to the Federal Council prior to their election.
 
@@ -1472,11 +1488,11 @@ The governing bodies of the Agency are:
 
 <sup>4</sup> The Agency shall update the register and publish the vested interests.
 
-<sup>5</sup> Professional secrecy within the meaning of the Criminal Code[^192] shall remain reserved.
+<sup>5</sup> Professional secrecy within the meaning of the Criminal Code[^196] shall remain reserved.
 
 <sup>6</sup> A member of the Agency Council may be removed if they have not fully disclosed their vested interested at the time of the election or if they have not reported changes in their vested interests during their term of office, and if they fail to do so even after being requested to do so by the Federal Office of Home Affairs.
 
-###### Art. 72[^193] Composition and election of the Agency Council
+###### Art. 72[^197] Composition and election of the Agency Council
 
 <sup>1</sup> The Agency Council shall comprise a maximum of seven members.
 
@@ -1484,7 +1500,7 @@ The governing bodies of the Agency are:
 
 <sup>3</sup> The election shall be for a term of four years. Re-election is possible for two further terms of office.
 
-###### Art. 72a[^194] Function and duties of the Agency Council
+###### Art. 72a[^198] Function and duties of the Agency Council
 
 <sup>1</sup>
 
@@ -1508,7 +1524,7 @@ The Agency Council is the strategic body of the Agency and safeguards its intere
 
 <sup>2</sup> The members of the Agency Council shall fulfil their duties and obligations with all due care and shall safeguard the interests of the Agency in good faith. The Agency Council shall take organisational precautions to safeguard the interests of the Agency and to prevent conflicts of interest.
 
-###### Art. 73[^195] Management Board
+###### Art. 73[^199] Management Board
 
 <sup>1</sup> The Management Board is the operative body of the Agency. It is headed by an executive director.
 
@@ -1524,11 +1540,11 @@ The Management Board has the following duties:
 - f. to decide on establishment, amendment and termination of the employment relationship of Agency staff; the foregoing is without prejudice to Article 72*a* paragraph 1 letter h;
 - g. to carry out the tasks not assigned to any other Agency body.
 
-###### Art. 74[^196] Review body
+###### Art. 74[^200] Review body
 
 <sup>1</sup> The Federal Council appoints the review body for a period of four years. It may be re-appointed for a further term of office.
 
-<sup>2</sup> The provisions of the Swiss Code of Obligations[^197] concerning the review body of companies limited by shares apply by analogy to the auditor.
+<sup>2</sup> The provisions of the Swiss Code of Obligations[^201] concerning the review body of companies limited by shares apply by analogy to the auditor.
 
 <sup>3</sup> The review body shall conduct a statutory audit and submit comprehensive reports to the Federal Council and the Agency Council on the results of their audit.
 
@@ -1538,29 +1554,29 @@ The Management Board has the following duties:
 
 ## Section 4 Staff
 
-###### Art. 75 Compensation of the Agency Council and employment conditions[^198]
+###### Art. 75 Compensation of the Agency Council and employment conditions[^202]
 
-<sup>1</sup> The Agency shall employ its staff under public law. In justified cases, contracts may be concluded in accordance with the Code of Obligations[^199].
+<sup>1</sup> The Agency shall employ its staff under public law. In justified cases, contracts may be concluded in accordance with the Code of Obligations[^203].
 
-<sup>2</sup> The Agency Council issues the Agency’s staff regulations subject to approval by the Federal Council.[^200]
+<sup>2</sup> The Agency Council issues the Agency’s staff regulations subject to approval by the Federal Council.[^204]
 
-<sup>3</sup> With regard to the salaries of the members of the Management Board and other persons who are remunerated in a comparable way, and with regard to the other contractual conditions agreed with these persons, Article 6*a* paragraphs 1–5 of the Federal Personnel Act of 24 March 2000[^201] apply by analogy.[^202]
+<sup>3</sup> With regard to the salaries of the members of the Management Board and other persons who are remunerated in a comparable way, and with regard to the other contractual conditions agreed with these persons, Article 6*a* paragraphs 1–5 of the Federal Personnel Act of 24 March 2000[^205] apply by analogy.[^206]
 
-<sup>4</sup> The Federal Council shall determine the compensation of the members of the Agency Council. Article 6*a* paragraphs 1–5 of the Federal Personnel Act apply to the remuneration of the members of the Agency Council and to the other contractual conditions agreed with these persons.[^203]
+<sup>4</sup> The Federal Council shall determine the compensation of the members of the Agency Council. Article 6*a* paragraphs 1–5 of the Federal Personnel Act apply to the remuneration of the members of the Agency Council and to the other contractual conditions agreed with these persons.[^207]
 
-###### Art. 75a[^204] Obligation to notify, right to report and protection
+###### Art. 75a[^208] Obligation to notify, right to report and protection
 
 <sup>1</sup> Employees shall notify the prosecution authorities, their superiors, the Agency Council or the Swiss Federal Audit Office of any felony or misdemeanour which they have discovered or has been reported to them in the course of their official duties.
 
 <sup>2</sup> The obligations to notify arising from other federal acts are reserved.
 
-<sup>3</sup> The obligation to notify does not apply to persons entitled to refuse to testify or give evidence under Articles 113 paragraph 1, 168 and 169 of the Criminal Procedure Code[^205].
+<sup>3</sup> The obligation to notify does not apply to persons entitled to refuse to testify or give evidence under Articles 113 paragraph 1, 168 and 169 of the Criminal Procedure Code[^209].
 
 <sup>4</sup> Employees are entitled to report to their superiors, the Agency Council or the Swiss Federal Audit Office any other irregularities discovered or reported to them in the course of their official duties.
 
 <sup>5</sup> Any person who has submitted a notification or a report in good faith or who has testified as a witness may not be disadvantaged in their professional status as a consequence.
 
-###### Art. 75b[^206] Data processing
+###### Art. 75b[^210] Data processing
 
 <sup>1</sup>
 
@@ -1599,13 +1615,13 @@ It shall issue implementing provisions on:
 
 <sup>6</sup> It may provide for the disclosure of non-sensitive data through retrieval procedures. It shall issue implementing provisions for this purpose.
 
-###### Art. 76[^207] Pension fund
+###### Art. 76[^211] Pension fund
 
 The staff of the Agency are insured by the Federal Pension Fund.
 
-## Section 5 Budget and Annual Report[^208]
+## Section 5 Budget and Annual Report[^212]
 
-###### Art. 77[^209] Financial resources
+###### Art. 77[^213] Financial resources
 
 <sup>1</sup> The Confederation and the cantons may allocate an interest-free endowment fund to the Agency.
 
@@ -1613,7 +1629,7 @@ The staff of the Agency are insured by the Federal Pension Fund.
 
 The Agency shall finance its expenditure, in particular, from:
 
-- a.[^210] federal remuneration for tasks referred to in Article 69 paragraph 1, where these are not covered by charges and fees;
+- a.[^214] federal remuneration for tasks referred to in Article 69 paragraph 1, where these are not covered by charges and fees;
 - b. charges and fees referred to in Article 65;
 - c. charges for services provided to other authorities and international organisations referred to in Article 69 paragraph 2.
 
@@ -1623,13 +1639,13 @@ The following tasks and activities of the Agency shall be fully financed from fe
 
 - a. legislation;
 - b. enforcement of criminal provisions;
-- c. surveillance of medical devices.[^211]
+- c. surveillance of medical devices.[^215]
 
-<sup>3</sup> The task-specific use of the funds referred to in paragraph 2 letters a and b and the adjustments to be made in the event of over- or underfinancing of the tasks and activities referred to in paragraph 2<sup>bis</sup> shall be determined within the framework of the approval of strategic objectives.[^212]
+<sup>3</sup> The task-specific use of the funds referred to in paragraph 2 letters a and b and the adjustments to be made in the event of over- or underfinancing of the tasks and activities referred to in paragraph 2<sup>bis</sup> shall be determined within the framework of the approval of strategic objectives.[^216]
 
 <sup>4</sup> *<sup></sup>*The fines and income from sanctions shall go to the Confederation.
 
-###### Art. 78[^213] Accounting
+###### Art. 78[^217] Accounting
 
 <sup>1</sup> The financial statements of the Agency shall present its financial position and performance in accordance with the actual circumstances.
 
@@ -1639,7 +1655,7 @@ The following tasks and activities of the Agency shall be fully financed from fe
 
 <sup>4</sup> The Federal Council may issue accounting regulations for the Agency.
 
-###### Art. 78a[^214] Annual report
+###### Art. 78a[^218] Annual report
 
 <sup>1</sup> The annual report contains the annual accounts, the confirmation of audit of the annual accounts and the financial report.
 
@@ -1647,13 +1663,13 @@ The following tasks and activities of the Agency shall be fully financed from fe
 
 <sup>3</sup> The annual accounts shall be audited by the auditor.
 
-###### Art. 79[^215] Reserves
+###### Art. 79[^219] Reserves
 
 <sup>1</sup> If reserves are formed, they shall serve to finance future investments by the Agency and cover any losses.
 
 <sup>2</sup> Should the reserves exceed the amount of an annual budget, the charges and fees shall be reduced.
 
-###### Art. 79a[^216] Treasury
+###### Art. 79a[^220] Treasury
 
 <sup>1</sup> At the request of the Agency, the Federal Finance Administration may manage its liquid assets as part of its central treasury.
 
@@ -1661,9 +1677,9 @@ The following tasks and activities of the Agency shall be fully financed from fe
 
 <sup>3</sup> The Federal Finance Administration and the Agency shall agree on the details of this cooperation.
 
-###### Art. 80[^217] Liability
+###### Art. 80[^221] Liability
 
-<sup>1</sup> The responsibilities of the Agency, its governing bodies, staff and agents are governed, subject to paragraph 2, by the Government Liability Act of 14 March 1958[^218].
+<sup>1</sup> The responsibilities of the Agency, its governing bodies, staff and agents are governed, subject to paragraph 2, by the Government Liability Act of 14 March 1958[^222].
 
 <sup>2</sup>
 
@@ -1683,7 +1699,7 @@ This shall be without prejudice to the federal law governing:
 - a. value added tax on remunerations;
 - b. withholding tax and stamp duties.
 
-## Section 6[^219] Independence and Oversight
+## Section 6[^223] Independence and Oversight
 
 ###### Art. 81a
 
@@ -1711,13 +1727,13 @@ The Federal Council shall carry out its supervisory and control functions in par
 
 ###### Art. 82 Federal government
 
-<sup>1</sup> The Federal Council and the Agency shall enforce this Act insofar as the Act states that the Confederation is competent to do so. The Agency is the enforcement authority for products specified in Article 2*a*. The FOPH is responsible for the enforcement of Chapter 4 Section 2*a*. The Federal Council may delegate certain of the Agency’s or the FOPH’s tasks to other authorities.[^220]
+<sup>1</sup> The Federal Council and the Agency shall enforce this Act insofar as the Act states that the Confederation is competent to do so. The Agency is the enforcement authority for products specified in Article 2*a*. The FOPH is responsible for the enforcement of Chapter 4 Section 2*a*. The Federal Council may delegate certain of the Agency’s or the FOPH’s tasks to other authorities.[^224]
 
 <sup>2</sup> The Federal Council shall enact the implementing provisions unless this Act states that the Agency is competent to do so, or when it has not allocated the enactment of provisions of a technical nature or of minor importance to the Agency.
 
-<sup>3</sup> Insofar as certain delegated acts and implementing acts of the European Commission in the area of medical devices concern technical or administrative details that are regulated on an ongoing basis and generally amended at short notice, the Federal Council may determine that the relevant acts in the version binding for EU member states are also to be applicable in Switzerland.[^221]
+<sup>3</sup> Insofar as certain delegated acts and implementing acts of the European Commission in the area of medical devices concern technical or administrative details that are regulated on an ongoing basis and generally amended at short notice, the Federal Council may determine that the relevant acts in the version binding for EU member states are also to be applicable in Switzerland.[^225]
 
-###### Art. 82a[^222] International cooperation
+###### Art. 82a[^226] International cooperation
 
 <sup>1</sup> The federal authorities responsible for the enforcement of this Act shall cooperate with foreign authorities and international organisations.
 
@@ -1741,21 +1757,21 @@ The cantons shall carry out the enforcement tasks:
 
 # Chapter 7 Administrative Procedure and Rights of Appeal
 
-###### Art. 84 …[^223]
+###### Art. 84 …[^227]
 
-<sup>1</sup> Unless this Act provides otherwise, the administrative procedure and rights of appeal are regulated by the Federal Act of 20 December 1968[^224] on Administrative Procedure and by the Federal Administrative Court Act of 17 June 2005[^225], and the Federal Supreme Court Act of 17 June 2005[^226].[^227]
+<sup>1</sup> Unless this Act provides otherwise, the administrative procedure and rights of appeal are regulated by the Federal Act of 20 December 1968[^228] on Administrative Procedure and by the Federal Administrative Court Act of 17 June 2005[^229], and the Federal Supreme Court Act of 17 June 2005[^230].[^231]
 
-<sup>1bis</sup> In administrative proceedings involving the Agency, the consent of assessors and scientific advisors is required before their names may be disclosed to the parties.[^228]
+<sup>1bis</sup> In administrative proceedings involving the Agency, the consent of assessors and scientific advisors is required before their names may be disclosed to the parties.[^232]
 
-<sup>2</sup> The Agency is entitled to exercise the rights of appeal under cantonal and federal law against rulings of the cantonal authorities and the Federal Administrative Court in application of this Act and its implementing provisions.[^229]
+<sup>2</sup> The Agency is entitled to exercise the rights of appeal under cantonal and federal law against rulings of the cantonal authorities and the Federal Administrative Court in application of this Act and its implementing provisions.[^233]
 
-<sup>3</sup> It is also entitled to appeal against decisions made by the highest cantonal authorities in application of the Human Research Act of 30 September 2011[^230] (Art. 89 para. 2 let. a of the Federal Supreme Court Act of 17 June 2005).[^231]
+<sup>3</sup> It is also entitled to appeal against decisions made by the highest cantonal authorities in application of the Human Research Act of 30 September 2011[^234] (Art. 89 para. 2 let. a of the Federal Supreme Court Act of 17 June 2005).[^235]
 
-###### Art. 85[^232]
+###### Art. 85[^236]
 
 # Chapter 8 Criminal Provisions
 
-###### Art. 86[^233] Felonies and misdemeanours
+###### Art. 86[^237] Felonies and misdemeanours
 
 <sup>1</sup>
 
@@ -1763,15 +1779,15 @@ Any person who wilfully:
 
 - a. manufactures, places on the market, uses, prescribes, imports or exports, or trades in a foreign country medicinal products without the required marketing authorisation or licence, or contrary to the due diligence requirements stipulated in Articles 3, 7, 21, 22, 26, 29 and 42;
 - b. uses antibiotic substances contrary to the restrictions or prohibitions laid down in Article 42*a* paragraph 2;
-- c. violates, when handling blood or blood products, the provisions on the fitness of the donor to give blood, on the obligation to test, on the obligation to record or archive or due diligence requirements in accordance with Article 37, or fails to take the necessary protections and safeguards;
-- d.[^234] places on the market, exports or uses medical devices which do not satisfy the requirements of this Act, or uses medical devices without the necessary technical or operational requirements being fulfilled;
+- c.[^238] violates, when handling blood or blood products, the ban on payment for blood donations, on the fitness of the donor to give blood, on the obligation to test, on the obligation to record or archive or due diligence requirements in accordance with Article 37, or fails to take the necessary protections and safeguards;
+- d.[^239] places on the market, exports or uses medical devices which do not satisfy the requirements of this Act, or uses medical devices without the necessary technical or operational requirements being fulfilled;
 - e. violates the due diligence requirement pursuant to Article 48 or the obligation to maintain medical devices;
 - f. performs a clinical trial on a human being which does not satisfy the requirements of this Act, or allows the same to be performed;
 - g. unlawfully copies, falsifies or incorrectly names medicinal products or medical devices, or places on the market, uses, imports or exports, or trades in a foreign country, unlawfully copied, falsified or incorrectly named medicinal products or medical devices;
 - h. violates a prohibition under Article 55.
-- i.[^235] places on the market products which do not meet the requirements specified by the Federal Council in accordance with Article 2*a*;
-- j.[^236] offers, grants, demands or accepts a financial gain or other advantage for human tissue or human cells or uses such tissues or cells for the manufacture of products as specified in Article 2*a*;
-- k.[^237] removes or uses human tissue or human cells for the manufacture of products as specified in Article 2*a* in the absence of consent for removal.
+- i.[^240] places on the market products which do not meet the requirements specified by the Federal Council in accordance with Article 2*a*;
+- j.[^241] offers, grants, demands or accepts a financial gain or other advantage for human tissue or human cells or uses such tissues or cells for the manufacture of products as specified in Article 2*a*;
+- k.[^242] removes or uses human tissue or human cells for the manufacture of products as specified in Article 2*a* in the absence of consent for removal.
 - [tab] shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 <sup>2</sup>
@@ -1781,30 +1797,30 @@ Any person who, in the cases referred to in paragraph 1 letters a–g and i–k:
 - a. knows or must assume that the violation specifically endangers human health;
 - b. achieves a high turnover or makes substantial profits through commercial activity.
 
-shall be liable to a custodial sentence not exceeding ten years or a monetary penalty.[^238]
+shall be liable to a custodial sentence not exceeding ten years or a monetary penalty.[^243]
 
-<sup>3</sup> Any person acting as a member of a gang involved in the illicit trade in therapeutic products in the cases referred to in paragraph 1 letters a, c, d, f, g and i–k shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.[^239]
+<sup>3</sup> Any person acting as a member of a gang involved in the illicit trade in therapeutic products in the cases referred to in paragraph 1 letters a, c, d, f, g and i–k shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.[^244]
 
-<sup>4</sup> If the person concerned acts through negligence, he or she shall be liable to a monetary penalty. In minor cases, a fine may be imposed.[^240]
+<sup>4</sup> If the person concerned acts through negligence, he or she shall be liable to a monetary penalty. In minor cases, a fine may be imposed.[^245]
 
-###### Art. 87 Other offences[^241]
+###### Art. 87 Other offences[^246]
 
 <sup>1</sup>
 
-A fine not exceeding 50,000 Swiss francs shall be imposed on any person who wilfully:[^242]
+A fine not exceeding 50,000 Swiss francs shall be imposed on any person who wilfully:[^247]
 
 - a. manufactures, places on the market, imports or exports, or trades in a foreign country therapeutic products or excipients which do not conform to the requirements stated in the Pharmacopoeia;
 - b. contravenes the regulations on the advertising of medicinal products;
-- c.[^243] violates an obligation under this Act to notify, register or disclose;
+- c.[^248] violates an obligation under this Act to notify, register or disclose;
 - d. violates the obligations to label, keep records, to archive or to cooperate;
-- e. violates the obligation of secrecy, unless there is a violation of Article 162, 320 or 321 of the Criminal Code[^244];
-- f.[^245] commits an offence referred to in Article 86 paragraph 1 letters a–g where the therapeutic product is intended exclusively for personal use or involves an over-the-counter medicinal product or a Class I medical device in accordance with Annex IX to Directive 93/42/EEC[^246] concerning medical devices;
-- [tab] g.[^247]fails to comply with a ruling against him or her which refers to the penalties provided for in this article;
-- h.[^248] infringes the obligation of transparency laid down in Article 56.
+- e. violates the obligation of secrecy, unless there is a violation of Article 162, 320 or 321 of the Criminal Code[^249];
+- f.[^250] commits an offence referred to in Article 86 paragraph 1 letters a–g where the therapeutic product is intended exclusively for personal use or involves an over-the-counter medicinal product or a Class I medical device in accordance with Annex IX to Directive 93/42/EEC[^251] concerning medical devices;
+- [tab] g.[^252]fails to comply with a ruling against him or her which refers to the penalties provided for in this article;
+- h.[^253] infringes the obligation of transparency laid down in Article 56.
 
-<sup>2</sup> If the person concerned acts in a professional capacity in the cases referred to in paragraph 1 letter a, b, e or f, he or she shall be liable to a monetary penalty.[^249]
+<sup>2</sup> If the person concerned acts in a professional capacity in the cases referred to in paragraph 1 letter a, b, e or f, he or she shall be liable to a monetary penalty.[^254]
 
-<sup>3</sup> If the person concerned acts through negligence, the penalty shall be a fine not exceeding 20,000 Swiss francs.[^250]
+<sup>3</sup> If the person concerned acts through negligence, the penalty shall be a fine not exceeding 20,000 Swiss francs.[^255]
 
 <sup>4</sup> Attempts and aiding and abetting are also offences.
 
@@ -1814,17 +1830,17 @@ A fine not exceeding 50,000 Swiss francs shall be imposed on any person who wilf
 
 ###### Art. 88 Application of other criminal provisions
 
-The criminal provisions of the Federal Act of 6 October 1995[^251] on Technical Barriers to Trade apply to forgeries, to false certificates, to obtaining a false certificate by fraudulent means, to the use of false or inaccurate attestations, to the unauthorised issuing of declarations of conformity, to the unauthorised attachment and use of marks of conformity, and to securing unlawful financial advantages under Articles 23 to 29 of the aforementioned Act.
+The criminal provisions of the Federal Act of 6 October 1995[^256] on Technical Barriers to Trade apply to forgeries, to false certificates, to obtaining a false certificate by fraudulent means, to the use of false or inaccurate attestations, to the unauthorised issuing of declarations of conformity, to the unauthorised attachment and use of marks of conformity, and to securing unlawful financial advantages under Articles 23 to 29 of the aforementioned Act.
 
-###### Art. 89[^252] Offences committed within a company
+###### Art. 89[^257] Offences committed within a company
 
-<sup>1</sup> If a fine not exceeding 20,000 Swiss francs may be imposed and if the investigation of persons suspected of an offence under Article 6 of the Federal Act of 22 March 1974[^253] on Administrative Criminal Law (ACLA) would result in *investigative* measures which would be disproportionate to the penalty imposed, the company (Art. 7 ACLA) may be ordered to pay the fine instead of prosecuting such persons.
+<sup>1</sup> If a fine not exceeding 20,000 Swiss francs may be imposed and if the investigation of persons suspected of an offence under Article 6 of the Federal Act of 22 March 1974[^258] on Administrative Criminal Law (ACLA) would result in *investigative* measures which would be disproportionate to the penalty imposed, the company (Art. 7 ACLA) may be ordered to pay the fine instead of prosecuting such persons.
 
 <sup>2</sup> Articles 6 and 7 of the ACLA apply to criminal proceedings carried out by cantonal authorities.
 
-###### Art. 90[^254] Prosecution
+###### Art. 90[^259] Prosecution
 
-<sup>1</sup> Prosecutions conducted at federal level shall be conducted by the Agency and by the FOPH in accordance with the ACLA[^255]. If the import, transit and export of therapeutic products also involves a violation of the Customs Act of 18 March 2005[^256] or the Value Added Tax Act of 12 June 2009[^257], the FOCBS[^258] shall prosecute and judge the offences.
+<sup>1</sup> Prosecutions conducted at federal level shall be conducted by the Agency and by the FOPH in accordance with the ACLA[^260]. If the import, transit and export of therapeutic products also involves a violation of the Customs Act of 18 March 2005[^261] or the Value Added Tax Act of 12 June 2009[^262], the FOCBS[^263] shall prosecute and judge the offences.
 
 <sup>2</sup> If two or more federal authorities are competent to prosecute under this or another federal act, they may agree to bring the prosecution under one authority, provided the facts of the case are the same or are closely related.
 
@@ -1832,9 +1848,9 @@ The criminal provisions of the Federal Act of 6 October 1995[^251] on Technical 
 
 <sup>4</sup> If both the Confederation and the cantons have jurisdiction over a criminal matter that falls within the scope of application of this Act, the competent authorities may agree to unify the proceedings under federal jurisdiction.
 
-###### Art. 90a[^259] Covert surveillance measures
+###### Art. 90a[^264] Covert surveillance measures
 
-<sup>1</sup> The Agency or the FOCBS may order covert surveillance measures pursuant to Articles 282 and 283 or 298*a*–298*d* CrimPC[^260].
+<sup>1</sup> The Agency or the FOCBS may order covert surveillance measures pursuant to Articles 282 and 283 or 298*a*–298*d* CrimPC[^265].
 
 <sup>2</sup> Where a measure under paragraph 1 lasts for more than 30 days, approval is required from the director of the ordering authority.
 
@@ -1844,13 +1860,13 @@ The criminal provisions of the Federal Act of 6 October 1995[^251] on Technical 
 
 <sup>5</sup> In cases under paragraph 4, the Agency or the FOCBS with the agreement of the OAG shall apply to the compulsory measures court. If the court approves the measures, the OAG shall take over the proceedings in accordance with the CrimPC.
 
-###### Art. 90b[^261] Offences committed abroad and complex proceedings
+###### Art. 90b[^266] Offences committed abroad and complex proceedings
 
-Where proceedings conducted by the Agency or the FOCBS relate primarily to offences committed abroad or if the proceedings prove to be so complex or time-consuming that they cannot be concluded at all or within a reasonable time using the resources available to the Agency or the FOCBS, the Agency or the FOCBS may request the OAG to take over the proceedings. The OAG shall conduct the proceedings in accordance with the CrimPC[^262].
+Where proceedings conducted by the Agency or the FOCBS relate primarily to offences committed abroad or if the proceedings prove to be so complex or time-consuming that they cannot be concluded at all or within a reasonable time using the resources available to the Agency or the FOCBS, the Agency or the FOCBS may request the OAG to take over the proceedings. The OAG shall conduct the proceedings in accordance with the CrimPC[^267].
 
-###### Art. 90c[^263] Involvement of third parties
+###### Art. 90c[^268] Involvement of third parties
 
-The Agency and the FOPH may instruct independent specialists to secure, save, analyse and retain data seized in the course of administrative criminal proceedings. When acting on behalf of the Agency or the FOPH, such specialists shall be subject to the obligations that apply to employees of the Agency or the Federal Administration. The compensation paid to the specialists is deemed to be cash outlays in terms of Article 94 paragraph 1 ACLA[^264].
+The Agency and the FOPH may instruct independent specialists to secure, save, analyse and retain data seized in the course of administrative criminal proceedings. When acting on behalf of the Agency or the FOPH, such specialists shall be subject to the obligations that apply to employees of the Agency or the Federal Administration. The compensation paid to the specialists is deemed to be cash outlays in terms of Article 94 paragraph 1 ACLA[^269].
 
 # Chapter 9 Final Provisions
 
@@ -1868,7 +1884,7 @@ The Agency and the FOPH may instruct independent specialists to secure, save, an
 
 <sup>2</sup> The Federal Department of Home Affairs shall carry out the first appointment of the other members of the management. Their appointment shall be ratified by the Agency Council in accordance with Article 72 paragraph 1 letter h within 18 months of the Agency commencing its activity.
 
-<sup>3</sup> The contract service conditions of the staff transferred to the Agency from the FOPH[^265] and the Intercantonal Office for the Control of Medicinal Products shall be subject to the conditions of employment of the Agency from the time it commences its activity.
+<sup>3</sup> The contract service conditions of the staff transferred to the Agency from the FOPH[^270] and the Intercantonal Office for the Control of Medicinal Products shall be subject to the conditions of employment of the Agency from the time it commences its activity.
 
 ###### Art. 93 Deficit of the Federal Pension Fund
 
@@ -1876,7 +1892,7 @@ At the time the Agency is set up, the Confederation shall take over the deficit 
 
 ###### Art. 94 Pending procedures
 
-<sup>1</sup> Procedures which on the commencement of this Act are pending before the FOPH, the FSVO[^266], the Intercantonal Office for the Control of Medicinal Products, the organs of the Intercantonal Union for the Control of Medicinal Products as well as before the cantonal authorities of first instance shall be completed in accordance with the provisions of this Act and by the competent authorities designated by it.
+<sup>1</sup> Procedures which on the commencement of this Act are pending before the FOPH, the FSVO[^271], the Intercantonal Office for the Control of Medicinal Products, the organs of the Intercantonal Union for the Control of Medicinal Products as well as before the cantonal authorities of first instance shall be completed in accordance with the provisions of this Act and by the competent authorities designated by it.
 
 <sup>2</sup> Procedural acts carried out by authorities deemed competent before the commencement of this Act shall remain valid unless they contradict the material provisions of this Act.
 
@@ -1886,7 +1902,7 @@ At the time the Agency is set up, the Confederation shall take over the deficit 
 
 <sup>2</sup>
 
-Cantonal authorisations for medicinal products are valid until 31 December 2017; medicinal products may be authorised by the Agency within two years of the expiry of the transitional period.[^267] The foregoing is without prejudice to:
+Cantonal authorisations for medicinal products are valid until 31 December 2017; medicinal products may be authorised by the Agency within two years of the expiry of the transitional period.[^272] The foregoing is without prejudice to:
 
 - a. the revocation of an authorisation by the canton;
 - b. the replacement, on request, of a cantonal authorisation by a marketing authorisation issued by the Agency.
@@ -1901,11 +1917,11 @@ Cantonal authorisations for medicinal products are valid until 31 December 2017;
 
 <sup>7</sup> The administrative measures taken by the Agency and referred to in Article 66 are reserved.
 
-###### Art. 95a[^268] Transitional provisions to the amendment of 13 June 2008
+###### Art. 95a[^273] Transitional provisions to the amendment of 13 June 2008
 
 For medicinal products which are authorised when the amendment of 13 June 2008 comes into force, the periods mentioned under Article 16a paragraph 1 start from the date on which this amendment comes into force.
 
-###### Art. 95b[^269] Transitional provisions to the amendment of 18 March 2016
+###### Art. 95b[^274] Transitional provisions to the amendment of 18 March 2016
 
 As long as there is no full list in accordance with Article 67 paragraphs 3 and 4, the Agency shall publish the information on medicinal products in the form of an electronic directory at the expense of the marketing authorisation holders. It may delegate the establishment and operation of the directory to third parties.
 
@@ -1917,7 +1933,7 @@ As long as there is no full list in accordance with Article 67 paragraphs 3 and 
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date:[^270] 1 January 2002<br>Art. 71 and 72: 1 October 2001
+Commencement date:[^275] 1 January 2002<br>Art. 71 and 72: 1 October 2001
 
 Annex
 
@@ -1925,13 +1941,13 @@ Annex
 
 I
 
-The Pharmacopoeia Law of 6 October 1989[^271] is repealed.
+The Pharmacopoeia Law of 6 October 1989[^276] is repealed.
 
 II
 
 The following enactments are amended as follows:
 
-…[^272]
+…[^277]
 
 [^1]: SR 101
 [^2]: BBl 1999 3453
@@ -2031,177 +2047,182 @@ The following enactments are amended as follows:
 [^96]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^97]: SR 812.121
 [^98]: Repealed by No I of the FA of 18 March 2016, with effect from 1 Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^99]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^100]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^101]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^102]: Second sentence amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^103]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^104]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^105]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^106]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^107]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^108]: Amended by No I of the FA of 22 March 2019, in force since 1 Aug. 2020 (AS 2020 2961; BBl 2019 1).
+[^99]: Inserted by No I of the FA of 29 Sept. 2023 (Amendments to the Provisions on Blood Donation), in force since 1 Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^100]: Inserted by No I of the FA of 29 Sept. 2023 (Amendments to the Provisions on Blood Donation), in force since 1 Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^101]: Inserted by No I of the FA of 29 Sept. 2023 (Amendments to the Provisions on Blood Donation), in force since 1 Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^102]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^103]: Amended by No I of the FA of 29 Sept. 2023 (Amendments to the Provisions on Blood Donation), in force since 1 Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^104]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^105]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^106]: Second sentence amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^107]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^108]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^109]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^110]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^111]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^112]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^113]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^112]: Amended by No I of the FA of 22 March 2019, in force since 1 Aug. 2020 (AS 2020 2961; BBl 2019 1).
+[^113]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^114]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^115]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^116]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^115]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^116]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^117]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^118]: Amended by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^119]: SR 810.30
-[^120]: Amended by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^121]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^122]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^123]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^124]: Repealed by No I of the FA of 22 March 2019, with effect from 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^118]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^119]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^120]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^121]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^122]: Amended by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^123]: SR 810.30
+[^124]: Amended by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
 [^125]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^126]: Repealed by No I of the FA of 22 March 2019, with effect from 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^126]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^127]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^128]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^129]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^130]: SR 810.30
-[^131]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^132]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^133]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^134]: Repealed by Annex No 6 of the Human Research Act of 30 Sept. 2011, with effect from 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^135]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^136]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^137]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^138]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^139]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^140]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^141]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^142]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^143]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^128]: Repealed by No I of the FA of 22 March 2019, with effect from 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^129]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^130]: Repealed by No I of the FA of 22 March 2019, with effect from 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^131]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^132]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^133]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^134]: SR 810.30
+[^135]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
+[^136]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
+[^137]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
+[^138]: Repealed by Annex No 6 of the Human Research Act of 30 Sept. 2011, with effect from 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^139]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^140]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^141]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^142]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^143]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 [^144]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^145]: Amended by Annex 1 No II 74 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^146]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^147]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^148]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^149]: SR 235.1
-[^150]: Amended by Annex 1 No II 74 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^145]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^146]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^147]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^148]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^149]: Amended by Annex 1 No II 74 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^150]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^151]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^152]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^153]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^154]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2017 2745; BBl 2013 1).
-[^155]: Second sentence inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^152]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^153]: SR 235.1
+[^154]: Amended by Annex 1 No II 74 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^155]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^156]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^157]: SR 811.11
-[^158]: SR 910.1
-[^159]: SR 811.11
-[^160]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^161]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^162]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^163]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^157]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^158]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2017 2745; BBl 2013 1).
+[^159]: Second sentence inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^160]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^161]: SR 811.11
+[^162]: SR 910.1
+[^163]: SR 811.11
 [^164]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^165]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^166]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^167]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^168]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^169]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^170]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^171]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^170]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^171]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^172]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^173]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^173]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^174]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^175]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^176]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^176]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^177]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^178]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^179]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^180]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^181]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2017 2745; BBl 2013 1).
+[^181]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^182]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^183]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^184]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^185]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^186]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^187]: SR 0.812.41
-[^188]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^189]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^183]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^184]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^185]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2018 (AS 2017 2745; BBl 2013 1).
+[^186]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^187]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^188]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^189]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^190]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^191]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^192]: SR 311.0
+[^191]: SR 0.812.41
+[^192]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 [^193]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^194]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^195]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^196]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^197]: SR 220
-[^198]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^199]: SR 220
+[^194]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^195]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^196]: SR 311.0
+[^197]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^198]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^199]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^200]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^201]: SR 172.220.1
-[^202]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^203]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^204]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^205]: SR 312.0
-[^206]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^207]: Amended by Annex No 3 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
-[^208]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^209]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^210]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^211]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^212]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^201]: SR 220
+[^202]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^203]: SR 220
+[^204]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^205]: SR 172.220.1
+[^206]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^207]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^208]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^209]: SR 312.0
+[^210]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^211]: Amended by Annex No 3 of the FA of 14 Dec. 2012, in force since 1 July 2013 (AS 2013 1493; BBl 2011 6703).
+[^212]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^213]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^214]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^215]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^216]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^214]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^215]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^216]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^217]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^218]: SR 170.32
-[^219]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^220]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^221]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^222]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^223]: Repealed by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^224]: SR 172.021
-[^225]: SR 173.32
-[^226]: SR 173.110
-[^227]: Amended by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^228]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^229]: Amended by No 1 12 of the Federal Assembly O of 20 Dec. 2006 on the Amendment of Legislation in accordance with the provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, in force since 1 Jan. 2007 (AS 2006 5599; BBl 2006 7759).
-[^230]: SR 810.30
-[^231]: Inserted by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^232]: Repealed by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^233]: Amended by No I of the FA of 18 March 2016 with the exception of paragraph 1 letter h in force since 1 Jan. 2020 (AS 2017 2745, 2018 3575, 2019 1393; BBl 2013 1).
-[^234]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^235]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^236]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^237]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^238]: Amended by No I 30 of the FA of 17. Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^239]: Amended by No I 30 of the FA of 17. Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^240]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^241]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^242]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^243]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^244]: SR 311.0
-[^245]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^246]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169 of 12.7.1993, p. 1; last amended by Directive 2007/47/ECD, OJ L 247 of 21.9.2007, p. 21.
+[^218]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^219]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^220]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^221]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^222]: SR 170.32
+[^223]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^224]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^225]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^226]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^227]: Repealed by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^228]: SR 172.021
+[^229]: SR 173.32
+[^230]: SR 173.110
+[^231]: Amended by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^232]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^233]: Amended by No 1 12 of the Federal Assembly O of 20 Dec. 2006 on the Amendment of Legislation in accordance with the provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, in force since 1 Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+[^234]: SR 810.30
+[^235]: Inserted by Annex No 6 of the Human Research Act of 30 Sept. 2011, in force since 1 Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^236]: Repealed by Annex No 89 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^237]: Amended by No I of the FA of 18 March 2016 with the exception of paragraph 1 letter h in force since 1 Jan. 2020 (AS 2017 2745, 2018 3575, 2019 1393; BBl 2013 1).
+[^238]: Amended by No I of the FA of 29 Sept. 2023 (Amendments to the Provisions on Blood Donation), in force since 1 Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^239]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^240]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^241]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^242]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^243]: Amended by No I 30 of the FA of 17. Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^244]: Amended by No I 30 of the FA of 17. Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^245]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^246]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^247]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^248]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^249]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^248]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^249]: SR 311.0
 [^250]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^251]: SR 946.51
+[^251]: Council Directive 93/42/EEC of 14 June 1993 concerning medical devices, OJ L 169 of 12.7.1993, p. 1; last amended by Directive 2007/47/ECD, OJ L 247 of 21.9.2007, p. 21.
 [^252]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^253]: SR 313.0
-[^254]: Amended by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^255]: SR 313.0
-[^256]: SR 631.0
-[^257]: SR 641.20
-[^258]: Name in accordance with No I 30 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This change has been made throughout the text.
-[^259]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^260]: SR 312.0
-[^261]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^262]: SR 312.0
-[^263]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^264]: SR 313.0
-[^265]: Name in accordance with No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1). The change has been made throughout the text.
-[^266]: Name in accordance with No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1). The change has been made throughout the text.
-[^267]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2014 (AS 2013 4137; BBl 2013 3281 3289).
-[^268]: Inserted by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010 (AS 2008 4873, 2010 4027; BBl 2007 2393).
-[^269]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^270]: FCD of 28 Sept. 2001.
-[^271]: [AS 1990 570]
-[^272]: The amendments may be consulted under AS 2001 2790..
+[^253]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^254]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^255]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^256]: SR 946.51
+[^257]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^258]: SR 313.0
+[^259]: Amended by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^260]: SR 313.0
+[^261]: SR 631.0
+[^262]: SR 641.20
+[^263]: Name in accordance with No I 30 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This change has been made throughout the text.
+[^264]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^265]: SR 312.0
+[^266]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^267]: SR 312.0
+[^268]: Inserted by Annex No 2 of the FD of 29 Sept. 2017 (Medicrime Convention), in force since 1 Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^269]: SR 313.0
+[^270]: Name in accordance with No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1). The change has been made throughout the text.
+[^271]: Name in accordance with No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1). The change has been made throughout the text.
+[^272]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2014 (AS 2013 4137; BBl 2013 3281 3289).
+[^273]: Inserted by No 1 of the FA of 13 June 2008, in force since 1 Oct. 2010 (AS 2008 4873, 2010 4027; BBl 2007 2393).
+[^274]: Inserted by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^275]: FCD of 28 Sept. 2001.
+[^276]: [AS 1990 570]
+[^277]: The amendments may be consulted under AS 2001 2790.
