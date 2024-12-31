@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2023-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4b851353-8d3c-4644-803c-f397781af836/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/850.01?id=f297eb49-bbd1-467c-8406-c7b66e735f61"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "portal-html"
 ---
@@ -225,7 +225,9 @@ décrète
 
 ###### Art. 17a Adaptations de la participation à la cohésion sociale[^23]
 
-<sup>1</sup> Dès l'année 2016 et pour les années suivantes, le montant qui dépasse les dépenses de l'Etat engagées en vertu de l'article 15 de la présente loi par rapport au décompte de l'année 2015 n'est à la charge des communes qu'à raison d'un tiers (33,3%).
+<sup>1</sup> Dès l'année 2016 et jusqu'en 2025, le montant qui dépasse les dépenses de l'Etat engagées en vertu de l'article 15 de la présente loi par rapport au décompte de l'année 2015 n'est à la charge des communes qu'à raison d'un tiers (33,3%).
+
+<sup>1bis</sup> Dès l'année 2026 et pour les années suivantes, le montant qui dépasse les dépenses de l'Etat engagées en vertu de l'article 15 de la présente loi par rapport au décompte de l'année 2025 n'est à la charge des communes qu'à raison de 17%.
 
 <sup>2</sup> ...
 
@@ -237,7 +239,7 @@ décrète
 
 ###### Art. 17b Rééquilibrage financier en faveur des communes[^24]
 
-<sup>1</sup> Il est procédé à un rééquilibrage financier d'un montant de 150 millions de francs en faveur des communes.
+<sup>1</sup> Il est procédé à un rééquilibrage financier d'un montant de 160 millions de francs en faveur des communes.
 
 <sup>2</sup> Sont inclus dans ce rééquilibrage financier :
 
@@ -246,31 +248,28 @@ décrète
   - 2. des diverses dépenses visées à l'article 15, alinéa 1, lettres g et h, dans sa teneur en vigueur jusqu'au 31 décembre 2020 ;
   - 3. en dérogation à l'article 15, alinéa 1, lettre e, de la totalité de la subvention à l'association Appartenances.
 - b. le financement complet par l'Etat des charges de fonctionnement des agences d'assurances sociales, dans la mesure où ces charges se rapportent à l'exécution des missions sociales cantonales (hors activités spécifiquement communales) ;
-- c. les effets pour les communes de la révision du mode de calcul des coûts pour l'exercice des missions générales de police, conformément à l'article 45, alinéa 1<sup>er</sup> de la loi sur l'organisation policière vaudoise.
+- c. ...
+- d. la contribution verticale à la péréquation prévue à l'article 17 de la loi du 4 juin 2024 sur la péréquation intercommunale.
 
 <sup>3</sup> Compte tenu de ces diverses mesures, la participation des communes à la cohésion sociale au sens des articles 17 et 17a de la présente loi sera réduite de manière à ce que le rééquilibrage global atteigne le montant mentionné à l'alinéa 1<sup>er</sup>.
 
 ###### Art. 18 Répartition entre communes[^25]
 
-<sup>1</sup> La contribution annuelle de chaque commune est calculée conformément aux articles 2, 3, 4, 5 et 6 de la loi du 15 juin 2010 sur les péréquations intercommunales[^26] .
+<sup>1</sup> La contribution annuelle de chaque commune est fixée en francs par habitant.
 
-###### Art. 19 …[^27]
+###### Art. 19 …[^26]
 
 # Chapitre V Dispositions finales
 
-###### Art. 19a Dispositions transitoires de la loi du 8 décembre 2020[^28]
+###### Art. 19a ...[^27]
 
-<sup>1</sup> Le rééquilibrage financier prévu à l'article 17b est mis en œuvre progressivement à partir de 2021 et jusqu'en 2028 selon le calendrier suivant :
+<sup>1</sup> ...
 
-| Année | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 |
-|---|---|---|---|---|---|---|---|---|
-| Montant du rééquilibrage | 25 mio | 60 mio | 70 mio | 80 mio | 90 mio | 100 mio | 125 mio | 150 mio |
+<sup>2</sup> ...
 
-<sup>2</sup> Si, au budget 2021, l'augmentation de la participation à la cohésion sociale est supérieure à CHF 25 millions, le montant du rééquilibrage sera augmenté d'autant, mais au maximum jusqu'à CHF 30 millions.
+<sup>3</sup> ...
 
-<sup>3</sup> En cas de résultat positif des comptes annuels de l'Etat, le Conseil d'Etat est autorisé, conformément à l'engagement pris dans le Protocole d'accord entre l'Etat de Vaud et l'Union des communes vaudoises du 25 août 2020, à accélérer la progression du rééquilibrage financier, de manière à atteindre le montant-cible prévu à l'article 17b dès 2026.
-
-<sup>4</sup> Dans tous les cas, si les comptes de l'Etat présentent un déficit qui contraint celui-ci à prendre des mesures d'assainissement au sens de l'article 165 de la Constitution cantonale, le Conseil d'Etat pourra proposer des dérogations au mécanisme de rééquilibrage financier prévu à l'article 17b.
+<sup>4</sup> ...
 
 ###### Art. 20 Entrée en vigueur
 
@@ -298,9 +297,9 @@ décrète
 [^20]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
 [^21]: Historique: Modif. 6 du 02.06.2009 (Modification Al. 2 c; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Modification Al. 2 c; entrée en vigueur au 01.01.2011)
 [^22]: Historique: Modif. 13 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021)
-[^23]: Historique: Modif. 6 du 02.06.2009 (Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 10 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Al. 2-5; entrée en vigueur au 01.01.2014) / Modif. 13 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 2-5; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025)
-[^24]: Historique: Modif. 13 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Abrogation Al. 2, c; entrée en vigueur au 01.01.2025; Introduction Al. 2, d; entrée en vigueur au 01.01.2025)
-[^25]: Historique: Modif. 2 du 28.06.2005 (Modification Art. 18; entrée en vigueur au 01.01.2006) / Modif. 7 du 15.06.2010 (Modification Art. 18; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025)
-[^26]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
-[^27]: Historique: Modif. 1 du 24.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.01.2006)
-[^28]: Historique: Modif. 13 du 08.12.2020 (Introduction Art. 19a; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025; Abrogation tArt; entrée en vigueur au 01.01.2025; Abrogation Al. 1-4; entrée en vigueur au 01.01.2025)
+[^23]: Historique: Modif. 6 du 02.06.2009 (Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 10 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Al. 2-5; entrée en vigueur au 01.01.2014) / Modif. 13 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 2-5; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 1bis; entrée en vigueur au 01.01.2025)
+[^24]: Historique: Modif. 13 du 08.12.2020 (Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Al. 2; entrée en vigueur au 01.01.2022; Introduction Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025; Abrogation Al. 2, c; entrée en vigueur au 01.01.2025; Introduction Al. 2, d; entrée en vigueur au 01.01.2025)
+[^25]: Historique: Modif. 2 du 28.06.2005 (Modification Art. 18; entrée en vigueur au 01.01.2006) / Modif. 7 du 15.06.2010 (Modification Art. 18; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.06.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025)
+[^26]: Historique: Modif. 1 du 24.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.01.2006)
+[^27]: Historique: Modif. 13 du 08.12.2020 (Introduction Art. 19a; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Abrogation tArt; entrée en vigueur au 01.01.2025; Abrogation Al. 1-4; entrée en vigueur au 01.01.2025)
+[^28]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
