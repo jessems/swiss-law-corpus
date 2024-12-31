@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "831.301"
 title: "Verordnung über Ergänzungsleistungen zur AHV und IV"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/831.301/versions/1024/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/831.301/versions/1922/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14435"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über Ergänzungsleistungen zur AHV und IV
 
-Vom 27.11.2007 (Stand 01.01.2024)
+Vom 27.11.2007 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 \* Begrenzung der Heim- und Spitaltaxen \*
 
-<sup>1</sup> Für Bewohnerinnen und Bewohner von Heimen, die kantonale Betriebsbeiträge im Sinne von Art. 49 des Gesetzes über die öffentliche Sozialhilfe und sozialen Einrichtungen (SHEG, SHR 850.100) erhalten, werden die anrechenbaren Tagestaxen auf maximal Fr. 131.00 pro Tag festgelegt. \*
+<sup>1</sup> Für Bewohnerinnen und Bewohner von Heimen, die kantonale Betriebsbeiträge im Sinne von Art. 49 des Gesetzes über die öffentliche Sozialhilfe und sozialen Einrichtungen (SHEG, SHR 850.100) erhalten, werden die anrechenbaren Tagestaxen auf maximal Fr. 134.00 pro Tag festgelegt. \*
 
 <sup>2</sup> Bei Personen, die in anerkannten Pflegeheimen nach KVG wohnen, gelten unter Einschluss allfälliger Zuschläge für Hauswirtschafts- und Betreuungsleistungen folgende Obergrenzen: \*
 
@@ -35,13 +35,13 @@ beschliesst:
 
 <sup>3</sup> Die nach den Bestimmungen von Art. 25a KVG zulässigen Patientenbeiträge an die Pflegekosten (maximal Fr. 23.00 pro Tag) sind zusätzlich anrechenbar. \*
 
-<sup>4</sup> Für Heime, die nicht als Pflegeheime im Sinne des KVG anerkannt sind und keine Beiträge gemäss SHEG beziehen, gilt die maximale Tagestaxe gemäss Abs. 1. Bei nachgewiesenen höheren Kosten kann das kantonale Sozialamt auf begründetes Gesuch des betroffenen Heims höhere anrechenbare Taxen bis maximal Fr. 141.00 pro Tag festlegen. \*
+<sup>4</sup> Für Heime, die nicht als Pflegeheime im Sinne des KVG anerkannt sind und keine Beiträge gemäss SHEG beziehen, gilt die maximale Tagestaxe gemäss Abs. 1. Bei nachgewiesenen höheren Kosten kann das kantonale Sozialamt auf begründetes Gesuch des betroffenen Heims höhere anrechenbare Taxen bis maximal Fr. 145.00 pro Tag festlegen. \*
 
 ###### § 2 \* Persönliche Auslagen
 
-<sup>1</sup> Beim Aufenthalt in einem Heim oder Spital werden für persönliche Auslagen Fr. 536.00 pro Monat angerechnet. \*
+<sup>1</sup> Beim Aufenthalt in einem Heim oder Spital werden für persönliche Auslagen 32 Prozent des allgemeinen Lebensbedarfs für Alleinstehende gemäss Art. 10 Abs. 1 lit. a ELG angerechnet. \*
 
-<sup>2</sup> Bei Personen in Pflegeheimen mit einem Pflegebedarf von mehr als 80 Minuten pro Tag (Pflegestufen e–l gemäss Art. 7a Abs. 2 KLV) sind die anrechenbaren persönlichen Auslagen in Abweichung von Abs. 1 auf Fr. 419.00 pro Monat begrenzt. \*
+<sup>2</sup> Bei Personen in Pflegeheimen mit einem Pflegebedarf von mehr als 80 Minuten pro Tag (Pflegestufen e – l gemäss Art. 7a Abs. 2 KLV) sind die anrechenbaren persönlichen Auslagen in Abweichung von Abs. 1 auf 25 Prozent des allgemeinen Lebensbedarfs für Alleinstehende gemäss Art. 10 Abs. 1 lit. a ELG begrenzt. \*
 
 # 2 Krankheits- und Behinderungskosten
 
@@ -264,6 +264,10 @@ Abl. 2007, S. 1773
 | 19.12.2023 | 01.01.2024 | § 15 Abs. 2 | geändert | Abl. 2023, S. 2239 |
 | 19.12.2023 | 01.01.2024 | § 17 Abs. 1, a) | geändert | Abl. 2023, S. 2239 |
 | 19.12.2023 | 01.01.2024 | § 17 Abs. 3 | geändert | Abl. 2023, S. 2239 |
+| 26.11.2024 | 01.01.2025 | § 1 Abs. 1 | geändert | 2024-06 |
+| 26.11.2024 | 01.01.2025 | § 1 Abs. 4 | geändert | 2024-06 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 1 | geändert | 2024-06 |
+| 26.11.2024 | 01.01.2025 | § 2 Abs. 2 | geändert | 2024-06 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -273,14 +277,18 @@ Abl. 2007, S. 1773
 | § 1 | 19.10.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1527 |
 | § 1 | 27.11.2012 | 01.01.2013 | Titel geändert | Abl. 2012, S. 1777 |
 | § 1 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | Abl. 2022, S. 2228 |
+| § 1 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | 2024-06 |
 | § 1 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | Abl. 2020, S. 1964 |
 | § 1 Abs. 2 | 28.11.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2065 |
 | § 1 Abs. 3 | 14.01.2020 | 01.01.2020 | geändert | Abl. 2020, S. 105 |
 | § 1 Abs. 4 | 06.12.2022 | 01.01.2023 | geändert | Abl. 2022, S. 2228 |
+| § 1 Abs. 4 | 26.11.2024 | 01.01.2025 | geändert | 2024-06 |
 | § 2 | 04.11.2014 | 01.01.2015 | totalrevidiert | Abl. 2014, S. 1613 |
 | § 2 Abs. 1 | 06.12.2022 | 01.01.2023 | eingefügt | Abl. 2022, S. 2228 |
+| § 2 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | 2024-06 |
 | § 2 Abs. 2 | 10.11.2020 | 01.01.2021 | geändert | Abl. 2020, S. 1964 |
 | § 2 Abs. 2 | 06.12.2022 | 01.01.2023 | eingefügt | Abl. 2022, S. 2228 |
+| § 2 Abs. 2 | 26.11.2024 | 01.01.2025 | geändert | 2024-06 |
 | § 9 Abs. 4 | 24.11.2009 | 01.01.2010 | aufgehoben | Abl. 2009, S. 1772 |
 | § 10 | 02.12.2008 | 01.01.2009 | totalrevidiert | Abl. 2008, S. 1787 |
 | § 14 Abs. 4 | 19.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2239 |
