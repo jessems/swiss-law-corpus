@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/274"
 title: "Ordonnance du DFF du 11 avril 2018 sur l'imposition à la source dans le cadre de l'impôt fédéral direct (Ordonnance sur l'imposition à la source, OIS)"
 short: "OIS"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-274-20240101-fr-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/274/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-274-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur l’imposition à la source dans le cadre<br>de l’imp
 
 (Ordonnance sur l’imposition à la source, OIS)
 
-du 11 avril 2018 (État le 1<sup>er</sup> janvier 2024)
+du 11 avril 2018 (État le 1<sup>er</sup> janvier 2025)
 
 Le Département fédéral des finances (DFF),
 
@@ -87,6 +87,18 @@ Le contribuable est cependant imposé à la source en Suisse dans les cas suivan
 
 <sup>3</sup> Les employés doivent annoncer à leur employeur tout changement d’un état de fait déterminant pour la perception de l’impôt à la source. L’employeur transmet l’information à l’autorité fiscale compétente dans les délais fixés aux al. 1 et 2.
 
+###### Art. 5a[^14] Attestation en cas de résiliation en cours d’année des rapports de travail des employés domiciliés en France
+
+En cas de résiliation en cours d’année des rapports de travail d’un employé domicilié en France, l’employeur concerné lui délivre sur demande l’attestation visée à l’art. 127, al. 3, LIFD. L’attestation doit contenir les informations suivantes:
+
+- a. nom, prénom et adresse de l’employé au moment du départ;
+- b. période de l’assujettissement limité pendant l’emploi au cours de l’année civile;
+- c. taux d’occupation moyen, en pour cent, au cours de la période visée à la let. b;
+- d. nombre de jours de travail liés à des missions temporaires réalisées dans l’État du domicile au cours de la période visée à la let. b;
+- e. nombre de jours de travail liés à des missions temporaires réalisées dans des États tiers au cours de la période visée à la let. b;
+- f. nombre de jours de télétravail ou taux de télétravail, en pour cent, sans prise en compte des missions temporaires visées aux let. e et f, dans l’État du domicile au cours de la période visée à la let. b;
+- g. nombre de nuitées en Suisse pour les employés soumis à l’accord du 11 avril 1983 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à l’imposition des rémunérations des travailleurs frontaliers[^15].
+
 ###### Art. 6 Commission de perception
 
 <sup>1</sup> Les cantons fixent le taux et les modalités de la commission de perception. Ils peuvent échelonner la commission de perception en fonction de la nature et du montant des recettes imposables, d’une part, et de la procédure de décompte choisie par le débiteur de la prestation imposable, d’autre part.
@@ -154,7 +166,7 @@ Une personne soumise jusqu’alors à l’impôt à la source est imposée selon
 
 <sup>2</sup> L’autorité fiscale vérifie, dans le cadre de la procédure de taxation, si la personne soumise à l’impôt à la source remplit les conditions de la quasi-résidence durant l’année fiscale. À cet effet, elle détermine tout d’abord les revenus bruts réalisés à l’échelle mondiale d’après les art. 16 à 18 et 20 à 23 LIFD et, ensuite, la part des revenus bruts imposables en Suisse.
 
-<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure en cas de quasi-résidence.[^14]
+<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure en cas de quasi-résidence.[^16]
 
 ###### Art. 15 Taxation ordinaire ultérieure d’office
 
@@ -162,7 +174,7 @@ Une personne soumise jusqu’alors à l’impôt à la source est imposée selon
 
 <sup>2</sup> Le lancement d’une procédure de taxation ordinaire ultérieure d’office est régi par l’art. 120 LIFD.
 
-<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure d’office.[^15]
+<sup>3</sup> Les frontaliers au sens de l’art. 2, let. b, de l’accord CH-IT sur l’imposition des frontaliers ne peuvent pas faire l’objet d’une taxation ordinaire ultérieure d’office.[^17]
 
 ###### Art. 16 Artistes, sportifs et conférenciers
 
@@ -217,7 +229,7 @@ L’impôt est prélevé sur la base du salaire brut déclaré par l’employeur
 
 ###### Art. 23 Paiement de l’impôt à la source par l’employeur
 
-<sup>1</sup> Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^16] relatives à la procédure simplifiée s’appliquent par analogie au décompte et au versement de l’impôt à la source à la caisse de compensation AVS compétente.
+<sup>1</sup> Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants[^18] relatives à la procédure simplifiée s’appliquent par analogie au décompte et au versement de l’impôt à la source à la caisse de compensation AVS compétente.
 
 <sup>2</sup> Si, après sommation de la caisse de compensation AVS, l’employeur ne verse pas l’impôt, la caisse en informe l’autorité fiscale du canton dans lequel l’employeur a son siège ou son domicile. L’autorité fiscale recouvre alors l’impôt conformément à la législation sur les impôts.
 
@@ -229,11 +241,11 @@ Après déduction de la provision à laquelle elle a droit, la caisse de compens
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du 19 octobre 1993 sur l’imposition à la source[^17] est abrogée.
+L’ordonnance du 19 octobre 1993 sur l’imposition à la source[^19] est abrogée.
 
 ###### Art. 26 Modification d’un autre acte
 
-…[^18]
+…[^20]
 
 ###### Art. 27 Entrée en vigueur
 
@@ -248,21 +260,21 @@ Annexe
 - 1. L’impôt à la source des personnes soumises au barème D est égal à 1 % des revenus bruts.
 - 2. L’impôt à la source sur les revenus acquis en compensation qui sont soumis au barème G s’élève à:
 
-| 0,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 18 000 francs, puis à |
+| 0.00 francs | pour des revenus bruts annuels inférieurs ou égaux à 18 000 francs, puis à |
 |---|---|
-| 0,80 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 144,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 36 000 francs, puis à |
-| 2,35 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 708,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 60 000 francs, puis à |
-| 4,25 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 1983,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 90 000 francs, puis à |
-| 7,45 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 4218,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 120 000 francs, puis à |
-| 10,30 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 10 398,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 180 000 francs, puis à |
-| 13,05 francs | pour chaque tranche de 100 francs supplémentaire; |
-| 88 698,00 francs | pour des revenus bruts annuels inférieurs ou égaux à 780 000 francs, puis à |
-| 11,50 francs | pour chaque tranche de 100 francs supplémentaire. |
+| 0.80 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 144.00 francs | pour des revenus bruts annuels inférieurs ou égaux à 36 000 francs, puis à |
+| 2.35 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 708.00 francs | pour des revenus bruts annuels inférieurs ou égaux à 60 000 francs, puis à |
+| 4.20 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 1 968.00 francs | pour des revenus bruts annuels inférieurs ou égaux à 90 000 francs, puis à |
+| 7.35 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 4 173.00 francs | pour des revenus bruts annuels inférieurs ou égaux à 120 000 francs, puis à |
+| 10.20 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 10 293.00 francs | pour des revenus bruts annuels inférieurs ou égaux à 180 000 francs, puis à |
+| 12.85 francs | pour chaque tranche de 100 francs supplémentaire; |
+| 87 393.00 francs | pour des revenus bruts annuels inférieurs ou égaux à 780 000 francs, puis à |
+| 11.50 francs | pour chaque tranche de 100 francs supplémentaire. |
 
 - 3. a. Pour les personnes seules, l’impôt à la source perçu sur le montant brut des prestations en capital au sens de l’art. 19, al. 1, s’élève à:
 
@@ -270,7 +282,7 @@ Annexe
 |---|---|---|
 | 0,35 % | pour les montants supérieurs à 25 000 et allant jusqu’à | 50 000 francs |
 | 0,55 % | pour les montants supérieurs à 50 000 et allant jusqu’à | 75 000 francs |
-| 1,30 % | pour les montants supérieurs à 75 000 et allant jusqu’à | 100 000 francs |
+| 1,25 % | pour les montants supérieurs à 75 000 et allant jusqu’à | 100 000 francs |
 | 1,60 % | pour les montants supérieurs à 100 000 et allant jusqu’à | 125 000 francs |
 | 1,95 % | pour les montants supérieurs à 125 000 et allant jusqu’à | 150 000 francs |
 | 2,60 % | pour les montants supérieurs à 150 000 et allant jusqu’à | 750 000 francs |
@@ -282,13 +294,19 @@ Annexe
 |---|---|---|
 | 0,15 % | pour les montants supérieurs à 25 000 et allant jusqu’à | 50 000 francs |
 | 0,50 % | pour les montants supérieurs à 50 000 et allant jusqu’à | 75 000 francs |
-| 0,85 % | pour les montants supérieurs à 75 000 et allant jusqu’à | 100 000 francs |
-| 1,20 % | pour les montants supérieurs à 100 000 et allant jusqu’à | 125 000 francs |
+| 0,80 % | pour les montants supérieurs à 75 000 et allant jusqu’à | 100 000 francs |
+| 1,15 % | pour les montants supérieurs à 100 000 et allant jusqu’à | 125 000 francs |
 | 1,75 % | pour les montants supérieurs à 125 000 et allant jusqu’à | 150 000 francs |
 | 2,60 % | pour les montants supérieurs à 150 000 et allant jusqu’à | 900 000 francs |
 | 2,30 % | pour les montants supérieurs à | 900 000 francs |
 
-- [tab]
+- 4. En application des dispositions de l’art. 20, l’impôt à la source n’est pas prélevé lorsque les revenus bruts imposables sont inférieurs à:
+
+| – pour les artistes, sportifs et conférenciers (art. 92 LIFD) | 300 francs en ce qui concerne les prestations versées par le débiteur de la prestation imposable pour un événement; |
+|---|---|
+| – pour les administrateurs (art. 93 LIFD) | 300 francs en ce qui concerne le total des prestations versées par le débiteur de la prestation imposable pendant l’année fiscale; |
+| – pour les créanciers hypothécaires (art. 94 LIFD) | 300 francs par année fiscale; |
+| – pour les bénéficiaires de rentes (art. 95 et 96 LIFD) | 1000 francs par année fiscale. |
 
 [^1]: RS 642.11
 [^2]: RS 642.118
@@ -303,8 +321,10 @@ Annexe
 [^11]: Introduite par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
 [^12]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
 [^13]: RS 823.11
-[^14]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
-[^15]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
-[^16]: RS 831.101
-[^17]: [RO 1993 3324, 1994 1788, 2001 1055,2007 373 annexe ch. 1, 2010 4481, 2011 4329, 2013 783]
-[^18]: La mod. peut être consultée au RO 2018 1829.
+[^14]: Introduit par le ch. I de l’O du DFF du 16 oct. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 586).
+[^15]: FF 1983 II 559
+[^16]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^17]: Introduit par le ch. I de l’O du DFF du 31 oct. 2022, en vigueur depuis le 1er janv. 2024 (RO 2023 398).
+[^18]: RS 831.101
+[^19]: [RO 1993 3324, 1994 1788, 2001 1055,2007 373 annexe ch. 1, 2010 4481, 2011 4329, 2013 783]
+[^20]: La mod. peut être consultée au RO 2018 1829.
