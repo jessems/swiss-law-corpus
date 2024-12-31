@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "560.110"
 title: "Verordnung zum Hundegesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/560.110/versions/2152/show_as_json"
+version: "2025-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/560.110/versions/2339/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1282"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Hundegesetz
 
 (HuV)
 
-vom 21.11.2005 (Stand 01.01.2020)
+vom 21.11.2005 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -100,6 +100,10 @@ beschliesst:
 
 <sup>3</sup> Der Bezirk leitet die Meldungen an das Veterinäramt weiter und orientiert es über seine Massnahmen bei solchen Vorfällen.
 
+###### Art. 8b \* Strafverfahren
+
+<sup>1</sup> Entscheide, Strafbefehle, Verfügungen und Urteile von Strafbehörden, die sich auf die kantonale Hundegesetzgebung stützen oder den Vollzug derselben betreffen, sind dem Veterinäramt zu eröffnen.
+
 ###### Art. 9 Vorschriften der Alp- sowie Jagdgesetzgebung
 
 <sup>1</sup> Zusätzlich zu den Vorschriften der Hundegesetzgebung sind von den Hundehaltern insbesondere Art. 5 der Verordnung zum Alpgesetz vom 12. Februar 1996 und Art. 41 der Verordnung zum Jagdgesetz vom 13. Juni 1989 zu beachten, wonach Hunde während der Alpzeit an der Leine zu führen sind, bzw. Hunde, die unberechtigt dem Wild nachstellen, vom Wildhüter und von diesem Beauftragten erlegt werden dürfen.
@@ -159,6 +163,7 @@ cGS -
 | 02.12.2019 | 01.01.2020 | Art. 8 Abs. 1, b) | eingefügt | 2019-46 |
 | 02.12.2019 | 01.01.2020 | Art. 8 Abs. 1, c) | eingefügt | 2019-46 |
 | 02.12.2019 | 01.01.2020 | Art. 8a | eingefügt | 2019-46 |
+| 02.12.2024 | 01.01.2025 | Art. 8b | eingefügt | 2025-5 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -196,6 +201,7 @@ cGS -
 | Art. 8 Abs. 1, b) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
 | Art. 8 Abs. 1, c) | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
 | Art. 8a | 02.12.2019 | 01.01.2020 | eingefügt | 2019-46 |
+| Art. 8b | 02.12.2024 | 01.01.2025 | eingefügt | 2025-5 |
 | Art. 11 | 12.09.2006 | 12.09.2006 | aufgehoben | - |
 | Art. 12 | 12.09.2006 | 12.09.2006 | aufgehoben | - |
 | Art. 13 | 12.09.2006 | 12.09.2006 | geändert | - |
