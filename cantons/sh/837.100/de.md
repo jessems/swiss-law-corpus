@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "837.100"
 title: "Arbeitslosenhilfegesetz"
 lang: "de"
-version: "2019-12-31"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/837.100/versions/1704/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/837.100/versions/1915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14483"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Arbeitslosenhilfegesetz
 
 (AHG)
 
-Vom 17.02.1997 (Stand 31.12.2019)
+Vom 17.02.1997 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Schaffhausen,
 
@@ -164,7 +164,7 @@ beschliesst:
 - c) die Beiträge, die der Kanton aufgrund der obligatorischen Arbeitslosenversicherung übernehmen muss
 - d) \* …
 - e) \* die Beiträge an die Erwerbsersatzleistungen gemäss Art. 32 des Familien- und Sozialzulagengesetzes
-- f) \* die Beiträge, die der Kanton gemäss Bundesgesetz über die Familienzulage in der Landwirtschaft übernehmen muss
+- f) \* ...
 
 ###### Art. 17 Finanzierung des Sozialfonds
 
@@ -186,7 +186,7 @@ beschliesst:
 
 <sup>1</sup> Kosten, die der Sozialfonds gemäss Art. 16 trägt, werden zur Hälfte von den Arbeitgeberinnen und Arbeitgebern, zu einem Viertel von den Arbeitnehmerinnen und Arbeitnehmern und zu je einem Achtel vom Kanton und von den Gemeinden getragen. \*
 
-<sup>2</sup> Liegt der Beitrag der Arbeitgeberinnen und Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer über der Höchstgrenze gemäss Art. 17 Abs. 1 lit. d oder Abs. 2, tragen Kanton und Gemeinden diese überschiessenden Kosten je zur Hälfte. Die Kosten für die Beiträge an die obligatorische Arbeitslosenversicherung, die Kosten für die Leistungen gemäss Art. 32 des Familien- und Sozialzulagengesetzes sowie die Kosten für die Beiträge, die der Kanton gemäss Bundesgesetz über die Familienzulagen in der Landwirtschaft übernehmen muss, werden dabei mitberücksichtigt. \*
+<sup>2</sup> Liegt der Beitrag der Arbeitgeberinnen und Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer über der Höchstgrenze gemäss Art. 17 Abs. 1 lit. d oder Abs. 2, tragen Kanton und Gemeinden diese überschiessenden Kosten je zur Hälfte. Die Kosten für die Beiträge an die obligatorische Arbeitslosenversicherung sowie die Kosten für die Leistungen gemäss Art. 32 des Familien- und Sozialzulagengesetzes werden dabei berücksichtigt.» \*
 
 <sup>3</sup> Liegt der Beitrag der Arbeitgeberinnen und Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer über der Höchstgrenze gemäss Art. 17 Abs. 2, kann der Grosse Rat den Anspruch auf Anschlusstaggelder gemäss Art. 6 einschränken oder aufheben.
 
@@ -286,6 +286,8 @@ Abl. 1997, S. 1331
 | 11.01.2016 | 01.09.2016 | Art. 18 Abs. 2 | geändert | Abl. 2016, S. 61, S. 1317 |
 | 02.12.2019 | 31.12.2019 | Art. 8 Abs. 5 | eingefügt | Abl. 2019, S. 2046, 2020, S. 476 |
 | 02.12.2019 | 31.12.2019 | Art. 17 Abs. 4 | eingefügt | Abl. 2019, S. 2046, 2020, S. 476 |
+| 25.10.2024 | 01.01.2025 | Art. 16 Abs. 1, f) | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
+| 25.10.2024 | 01.01.2025 | Art. 18 Abs. 2 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -299,9 +301,11 @@ Abl. 1997, S. 1331
 | Art. 16 Abs. 1, d) | 11.01.2016 | 01.09.2016 | aufgehoben | Abl. 2016, S. 61, S. 1317 |
 | Art. 16 Abs. 1, e) | 22.09.2008 | 01.01.2009 | geändert | Abl. 2008, S. 1857 |
 | Art. 16 Abs. 1, f) | 11.01.2016 | 01.09.2016 | eingefügt | Abl. 2016, S. 61, S. 1317 |
+| Art. 16 Abs. 1, f) | 25.10.2024 | 01.01.2025 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
 | Art. 17 Abs. 4 | 02.12.2019 | 31.12.2019 | eingefügt | Abl. 2019, S. 2046, 2020, S. 476 |
 | Art. 18 Abs. 1 | 21.06.1999 | 01.01.2000 | geändert | Abl. 1999, S. 1413 |
 | Art. 18 Abs. 2 | 11.01.2016 | 01.09.2016 | geändert | Abl. 2016, S. 61, S. 1317 |
+| Art. 18 Abs. 2 | 25.10.2024 | 01.01.2025 | geändert | Abl. 05.07.2024, S. 13, Abl. 25.10.2024, S. 13 |
 | Art. 22 | 20.03.2006 | 01.07.2006 | totalrevidiert | Abl. 2006, S. 395, S. 848 |
 | Art. 23 | 20.03.2006 | 01.07.2006 | Titel geändert | Abl. 2006, S. 395, S. 848 |
 | Art. 23 Abs. 2 | 20.03.2006 | 01.07.2006 | geändert | Abl. 2006, S. 395, S. 848 |
