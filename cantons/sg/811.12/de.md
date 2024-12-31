@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "811.12"
 title: "Verordnung über den Ausgleich der Folgen der kalten Progression"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.12/versions/3548/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/811.12/versions/3688/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34473"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Ausgleich der Folgen der kalten Progression
 
-vom 31.10.2023 (Stand 01.01.2024)
+vom 15.10.2024 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -27,19 +27,19 @@ als Verordnung:[^2]
 
 <sup>1</sup> Dieser Erlass regelt die Anpassung der Tarifstufen und Abzüge der Einkommenssteuer der natürlichen Personen an den Landesindex der Konsumentenpreise.
 
-nGS 2023-061
+nGS 2024-038
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 2023-061 | 31.10.2023 | 01.01.2024 |
+| Erlass | Grunderlass | 2024-038 | 15.10.2024 | 01.01.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 31.10.2023 | 01.01.2024 | Erlass | Grunderlass | 2023-061 |
+| 15.10.2024 | 01.01.2025 | Erlass | Grunderlass | 2024-038 |
 
-[^1]: sGS 811.1; in der Fassung gemäss XIX. Nachtrag.
-[^2]: In Vollzug ab 1. Januar 2024.
+[^1]: sGS 811.1.
+[^2]: In Vollzug ab 1. Januar 2025.
