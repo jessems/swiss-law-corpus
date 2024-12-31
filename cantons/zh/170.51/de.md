@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.51"
 title: "Publikationsverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://zh.odat.ch/cc/170.51-105.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/170.51-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22886"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -179,11 +179,9 @@ Richtet sich ein Erlass an einen kleinen Kreis von Personen, kann er in der gedr
 
 <sup>1</sup> Das Behördenverzeichnis wird von der Staatskanzlei herausgegeben.
 
-<sup>2</sup> Die Staatskanzlei gibt den Staatskalender jährlich in gedruckter Form heraus.
+<sup>2</sup> . . .[^6]
 
-###### § 21 Nicht amtliche Anzeigen
-
-Nicht amtliche Anzeigen können in den Staatskalender aufgenommen werden, wenn sie weder rechts- noch sittenwidrig sind und überdies keine politische Werbung enthalten.
+###### § 21[^6]
 
 # 3. Abschnitt: Betrieb der amtlichen Publikationsorgane und des Behördenverzeichnisses
 
@@ -216,8 +214,8 @@ Bei der Kantonalen Drucksachen- und Materialzentrale können als Jahresabonnemen
 
 - a. die OS als gebundene Jahresausgabe,
 - b. die LS als vollständige Sammlung und ihre regelmässigen Nachträge,
-- c. Separatdrucke gemäss § 6,
-- d. der Staatskalender.
+- c. Separatdrucke gemäss § 6.
+- d. . . .[^6]
 
 ###### § 26 Gebührenpflicht
 
@@ -225,8 +223,8 @@ Bei der Kantonalen Drucksachen- und Materialzentrale können als Jahresabonnemen
 
 - a. die Veröffentlichung amtlicher Texte im Amtsblatt,
 - b. den Bezug einer Gesetzessammlung in gedruckter Form,
-- c. den Bezug von Separatdrucken oder des Staatskalenders,
-- d. die Veröffentlichung von nicht amtlichen Anzeigen im Amtsblatt oder im Staatskalender.
+- c. [^7] den Bezug von Separatdrucken,
+- d. [^7] die Veröffentlichung von nicht amtlichen Anzeigen im Amtsblatt.
 
 <sup>2</sup> Für Veröffentlichungen in der Rubrik «Rechtsetzung und politische Rechte» des Amtsblattes werden keine Gebühren erhoben.
 
@@ -234,19 +232,16 @@ Bei der Kantonalen Drucksachen- und Materialzentrale können als Jahresabonnemen
 
 *Gebührenansätze*
 
-| § 27. <sup>1</sup>Die Gebühren betragen: |  |
+| § 27.<sup>[^7]</sup> <sup>1</sup>Die Gebühren betragen: |  |
 |---|---|
 |  | Fr. |
 | a. Veröffentlichung einer amtlichen Meldung oder einer amtlichen Anzeige im Amtsblatt | 30 |
 | b. gebundene Ausgabe der OS, pro Jahresband | 200 |
 | c. Loseblattsammlung | 680 |
 | d. Nachträge der Loseblattsammlung | Gebühr gemäss den Kosten |
-| e. Staatskalender | 25 |
-| f. Separatdrucke, nach Umfang | 5 bis 20 |
+| e. Separatdrucke, nach Umfang | 5 bis 20 |
 
-<sup>2</sup> Sofern die Leistung mehrwertsteuerpflichtig ist, ist die Mehrwertsteuer in der Gebühr gemäss Abs.
-
-1 lit. a enthalten, während sie zu denjenigen gemäss lit. b–f hinzugerechnet wird.
+<sup>2</sup> Sofern die Leistung mehrwertsteuerpflichtig ist, ist die Mehrwertsteuer in der Gebühr gemäss Abs. 1 lit. a enthalten, während sie zu denjenigen gemäss lit. b–e hinzugerechnet wird.
 
 <sup>3</sup> Für nicht amtliche Anzeigen richtet sich die Gebühr nach dem aktuellen Marktpreis für Inserate in anderen Druckerzeugnissen.
 
@@ -266,7 +261,7 @@ Die Verwertung amtlicher Texte der amtlichen Publikationsorgane und des Behörde
 
 ###### § 29
 
-Die Staatskanzlei ist Einsichtnahmestelle gemäss Art. 18 des Bundesgesetzes vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt[^6] und gemäss § 21 Abs. 2 PublG.
+Die Staatskanzlei ist Einsichtnahmestelle gemäss Art. 18 des Bundesgesetzes vom 18. Juni 2004 über die Sammlungen des Bundesrechts und das Bundesblatt[^8] und gemäss § 21 Abs. 2 PublG.
 
 # 7. Abschnitt: Übergangsbestimmung
 
@@ -279,4 +274,6 @@ Bis zur Inbetriebnahme der vom Staatssekretariat für Wirtschaft betriebenen neu
 [^3]: LS 170.5.
 [^4]: Inkrafttreten: 1. Juli 2019 (OS 74, 257).
 [^5]: SR 221.415.
-[^6]: SR 170.512.
+[^6]: Aufgehoben durch RRB vom 23. Oktober 2024 (OS 79, 441; ABl 2024-11-08). In Kraft seit 1. Januar 2025.
+[^7]: Fassung gemäss RRB vom 23. Oktober 2024 (OS 79, 441; ABl 2024-11-08). In Kraft seit 1. Januar 2025.
+[^8]: SR 170.512.
