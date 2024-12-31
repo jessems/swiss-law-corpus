@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.111"
 title: "Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung"
 lang: "de"
-version: "2024-06-01"
-source: "https://www.lexfind.ch/tolv/241450/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13627"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regierungsratsbeschluss
 über das Inkrafttreten der Planungs- und
 Baugesetzgebung
-vom 12. Dezember 2023 (Stand 1. Juni 2024)
+vom 12. Dezember 2023 (Stand 1. Januar 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 178
@@ -92,7 +92,7 @@ noch nicht in Kraft
 
 Stans
 
-noch nicht in Kraft
+1. Januar 2025 *
 
 Stansstad
 
@@ -100,7 +100,7 @@ Stansstad
 
 Wolfenschiessen
 
-noch nicht in Kraft
+1. Januar 2025 *
 
 Die Bestimmungen des BauG7) und der BauV8) treten im gleichen Zeitpunkt gemeindeweise ausser Kraft.
 2
@@ -136,6 +136,21 @@ geändert
 
 2024-020
 
+12.11.2024 01.01.2025
+
+Ziff. 2 Abs. 1, Tabelle, "Stans" / "Inkrafttreten"
+
+geändert
+
+2024-036
+
+07.01.2025 01.01.2025
+
+Ziff. 2 Abs. 1, Tabelle, "Wolfenschiessen" / "In- geändert
+krafttreten"
+
+2025-003
+
 3
 
 611.111
@@ -157,7 +172,23 @@ Ziff. 2 Abs. 1, Tabelle, "Ennetmoos" / "Inkrafttreten"
 
 geändert
 
+2024-020
+
+Ziff. 2 Abs. 1, Tabelle, "Stans" / "Inkrafttreten"
+
+12.11.2024 01.01.2025
+
+geändert
+
+2024-036
+
+Ziff. 2 Abs. 1, Tabelle, "Wolfenschiessen" / "In- 07.01.2025 01.01.2025
+krafttreten"
+
+geändert
+
+2025-003
+
 4
 
 Fundstelle
-2024-020
