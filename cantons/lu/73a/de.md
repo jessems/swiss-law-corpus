@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/247984/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249248/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. März 2024)
+vom 24. September 2002 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und
@@ -411,11 +411,11 @@ Sonntagsarbeit ist die Arbeit, welche an Sonntagen und den arbeitsfreien Tagen g
 
 2
 
-Die Vergütung für eine Stunde Nachtarbeit beträgt 6 Franken. Zusätzlich wird eine
-Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt.
+Die Vergütung für eine Stunde Nachtarbeit beträgt 8 Franken. Zusätzlich wird eine
+Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt. *
 3
 
-Die Vergütung für eine Stunde Sonntagsarbeit beträgt 8 Franken.
+Die Vergütung für eine Stunde Sonntagsarbeit beträgt 10 Franken. *
 
 8
 4
@@ -482,8 +482,9 @@ Nr. 73a
 2
 
 Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch
-Weisung einen pauschalen Spesenersatz festlegen. Zuvor ist die Stellungnahme der
-Dienststelle Personal einzuholen.
+Weisung einen pauschalen Spesenersatz aufgrund tatsächlich anfallender Auslagen festlegen. Zuvor ist die Stellungnahme der Dienststelle Personal einzuholen. Der pauschale
+Spesenersatz beträgt höchstens 6'000 Franken pro Jahr. Die Dienststelle Personal erlässt
+Weisungen dazu. *
 3
 
 Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
@@ -520,9 +521,8 @@ die Kosten für die Benützung eines Privatfahrzeuges ersetzt.
 
 Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie
 folgt ersetzt:
-a)
-Auto
-Fr. –.65/km
+a) * Auto
+Fr. –.70/km
 b)
 Motorräder bis 125 cm³
 Fr. –.30/km
@@ -540,21 +540,22 @@ Kosten für den Arbeitsweg und Parkgebühren am Arbeitsort werden nicht vergüte
 einer Dienstreise ist nur die kürzestmögliche Wegstrecke anrechenbar. Parkkosten, die
 auf einer Dienstreise anfallen, werden vergütet. Für die Privatfahrzeuge auf Dienstreisen
 besteht eine vom Kanton abgeschlossene Vollkaskoversicherung.
+
+10
+
+Nr. 73a
+
 4
 
 Muss das Privatfahrzeug regelmässig für Dienstreisen mitgebracht werden, kann die
 zuständige Behörde in begründeten Fällen für die Kosten des Arbeitsweges und die
 Parkkosten eine pauschale Entschädigung zusprechen.
 
-10
-
-Nr. 73a
-
 § 25
 
 Ersatz der Kosten für auswärtige Verpflegung
 Auslagen für Mahlzeiten (Mittagessen, Abendessen) ausserhalb des Arbeits- oder
-Wohnortes werden mit je maximal 24 Franken ersetzt.
+Wohnortes werden mit je maximal 27 Franken ersetzt. *
 1
 
 2
@@ -607,17 +608,16 @@ Dienstpflichten entfallende Teil der allgemeinen Geschäftsunkosten der Angestel
 beachten. Insbesondere sind zu berücksichtigen: *
 a.
 die Benützung von eigenen Geschäftsräumen,
-b.
-die Benützung von eigenen technischen Hilfsmitteln,
-c.
-die Erledigung von Sekretariatsarbeiten durch eigenes Personal.
 
 Nr. 73a
 
 11
 
+b.
+die Benützung von eigenen technischen Hilfsmitteln,
+c.
+die Erledigung von Sekretariatsarbeiten durch eigenes Personal.
 3
-
 Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte
 berufliche Tätigkeiten bezeichnen, für die eine pauschale Kanzleientschädigung von 60
 Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser
@@ -842,8 +842,13 @@ Ingress
 § 14
 § 14a
 § 15
+§ 18 Abs. 2
+§ 18 Abs. 3
 § 21
+§ 22 Abs. 2
 § 22 Abs. 4
+§ 24 Abs. 2, a)
+§ 25 Abs. 1
 § 28
 § 29
 § 30 Abs. 1
@@ -863,11 +868,6 @@ Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2a
-Anhang 3
-Anhang 3
-Anhang 3
-Anhang 3
-Anhang 3
 Anhang 3
 Anhang 3
 
@@ -904,8 +904,13 @@ Beschlussdatum
 31.03.2015
 31.03.2015
 14.10.2008
+10.12.2024
+10.12.2024
 22.11.2011
+10.12.2024
 04.12.2012
+10.12.2024
+10.12.2024
 04.12.2012
 04.12.2012
 04.12.2012
@@ -927,11 +932,6 @@ Beschlussdatum
 18.02.2014
 22.11.2011
 22.11.2011
-27.11.2012
-16.04.2013
-30.04.2013
-15.12.2015
-11.06.2019
 
 Inkrafttreten
 01.01.2003
@@ -966,8 +966,13 @@ Inkrafttreten
 01.07.2015
 01.07.2015
 01.01.2009
+01.01.2025
+01.01.2025
 01.01.2012
+01.01.2025
 01.01.2013
+01.01.2025
+01.01.2025
 01.01.2013
 01.01.2013
 01.01.2013
@@ -989,11 +994,6 @@ Inkrafttreten
 01.07.2014
 01.01.2012
 01.01.2012
-01.01.2012
-01.04.2013
-01.06.2013
-01.01.2016
-01.07.2019
 
 Änderung
 Erstfassung
@@ -1028,8 +1028,13 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -1049,11 +1054,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
@@ -1090,8 +1090,13 @@ G 2015 116
 G 2015 116
 G 2015 116
 G 2008 375
+G 2024-099
+G 2024-099
 G 2011 319
+G 2024-099
 G 2012 380
+G 2024-099
+G 2024-099
 G 2012 380
 G 2012 380
 G 2012 380
@@ -1113,14 +1118,14 @@ G 2022-025
 G 2014 81
 G 2011 319
 G 2011 340
-G 2012 318
-G 2013 164
-G 2013 187
-G 2015 367
-G 2019-020
 
 16
 Element
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -1133,6 +1138,11 @@ Anhang 6
 
 Nr. 73a
 Beschlussdatum
+27.11.2012
+16.04.2013
+30.04.2013
+15.12.2015
+11.06.2019
 05.01.2021
 03.05.2022
 28.03.2023
@@ -1144,6 +1154,11 @@ Beschlussdatum
 22.11.2011
 
 Inkrafttreten
+01.01.2012
+01.04.2013
+01.06.2013
+01.01.2016
+01.07.2019
 01.01.2021
 01.01.2023
 01.06.2023
@@ -1159,6 +1174,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 aufgehoben
 Inhalt geändert
 Inhalt geändert
@@ -1166,6 +1186,11 @@ Inhalt geändert
 aufgehoben
 
 Fundstelle G
+G 2012 318
+G 2013 164
+G 2013 187
+G 2015 367
+G 2019-020
 G 2021-005
 G 2022-025
 G 2023-031
@@ -1502,6 +1527,11 @@ Beschlussdatum
 12.12.2023
 12.12.2023
 05.11.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 Nr. 73a
 Inkrafttreten
@@ -1514,6 +1544,11 @@ Inkrafttreten
 01.03.2024
 01.03.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 § 7 Abs. 2
@@ -1525,6 +1560,11 @@ Element
 Titel 8
 § 40a
 Anhang 3
+§ 18 Abs. 2
+§ 18 Abs. 3
+§ 22 Abs. 2
+§ 24 Abs. 2, a)
+§ 25 Abs. 1
 
 Änderung
 eingefügt
@@ -1536,6 +1576,11 @@ geändert
 geändert
 eingefügt
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2023-099
@@ -1547,6 +1592,11 @@ G 2023-099
 G 2023-099
 G 2023-099
 G 2024-071
+G 2024-099
+G 2024-099
+G 2024-099
+G 2024-099
+G 2024-099
 
 Nr. 73a-A1
 
