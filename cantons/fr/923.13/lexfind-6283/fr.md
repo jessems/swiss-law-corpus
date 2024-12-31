@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "923.13"
-title: "Verordnung über die Finanzhilfe für Berufsfischer für die Jahre 2023 und 2024"
+title: "Verordnung über die Finanzhilfe für Berufsfischer für die Jahre 2025, 2026 und 2027"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.13/versions/7674/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/923.13/versions/8043/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6283"
 format: "lexwork"
 ---
 
 923.13
 
-Ordonnance sur l'aide financière aux pêcheurs professionnels pour les années 2023 et 2024
+Ordonnance sur l'aide financière aux pêcheurs professionnels pour les années 2025, 2026 et 2027
 
-du 12.12.2022 (version entrée en vigueur le 01.01.2023)
+du 27.08.2024 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -25,13 +25,11 @@ Vu le concordat du 19 mai 2003 sur la pêche dans le lac de Morat;
 
 Considérant:
 
-Le 28 avril 2020, le Conseil d'Etat a adopté l'ordonnance sur l'aide financière d'urgence aux pêcheurs professionnels pour les années 2020, 2021 et 2022 afin de mettre en application la volonté du Grand Conseil de soutenir la pêche professionnelle. Une durée limitée à trois ans avait été fixée afin de suivre l'évolution de la pêche professionnelle dans les grands lacs.
+Le 28 avril 2020, le Conseil d'Etat a adopté l'ordonnance sur l'aide financière d'urgence aux pêcheurs professionnels pour les années 2020, 2021 et 2022.
 
-En janvier 2021, une modification de la loi sur la pêche a introduit une base légale pour permettre un soutien à la pêche professionnelle à l'aide de mesures techniques et financières.
+Le 12 décembre 2022, il a prolongé l'aide pour les années 2023 et 2024.
 
-La situation actuelle de la pêche professionnelle dans le lac de Neuchâtel est encore inquiétante, les captures de poissons sont toujours au plus bas et la cause reste inexpliquée.
-
-Il convient ainsi de poursuivre le soutien financier par l'Etat au moyen du versement d'une aide financière aux pêcheurs professionnels comme cela est prévu dans la loi sur la pêche.
+Le 21 juin 2024, la Commission intercantonale de la pêche dans le lac Neuchâtel a décidé de prolonger les aides d'urgence aux pêcheurs professionnels de trois années supplémentaires.
 
 Sur la proposition de la Direction des institutions, de l'agriculture et des forêts,
 
@@ -71,16 +69,16 @@ Arrête:
 
 <sup>3</sup> Le montant des aides financières émarge au budget du Service.
 
-2022_134
+2024_057
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 12.12.2022 | Acte | acte de base | 01.01.2023 | 2022_134 |
+| 27.08.2024 | Acte | acte de base | 01.01.2025 | 2024_057 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 12.12.2022 | 01.01.2023 | 2022_134 |
+| Acte | acte de base | 27.08.2024 | 01.01.2025 | 2024_057 |
