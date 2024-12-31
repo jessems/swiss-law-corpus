@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/821"
 title: "Ordonnance du DEFR du 23 novembre 2005 concernant l'hygiène dans la production primaire (OHyPPr)"
 short: "OHyPPr"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-821-20230101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/821/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-821-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DEFR<br>concernant l’hygiène dans la production primaire
 
 (OHyPPr)
 
-du 23 novembre 2005 (État le 1<sup>er</sup> janvier 2023)
+du 23 novembre 2005 (État le 1<sup>er</sup> janvier 2025)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^1],
 
@@ -56,21 +56,21 @@ arrête:
 
 <sup>7</sup> On prendra toutes les mesures nécessaires concernant la santé des animaux, notamment celles qui ont une incidence sur les zoonoses.
 
-<sup>8</sup> Les aliments pour animaux et l’eau d’abreuvement ne doivent altérer ni la santé des animaux, ni la qualité des denrées alimentaires qui en sont issues. On ne distribuera que des aliments pour animaux propres, irréprochables du point de vue l’hygiène et non avariés.
+<sup>8</sup> Les aliments pour animaux et l’eau d’abreuvement ne doivent altérer ni la santé des animaux, ni la qualité des denrées alimentaires qui en sont issues. On ne distribuera que des aliments pour animaux propres, irréprochables du point de vue l’hygiène, non avariés et respectant les dispositions de l’art. 8 et du chap. 4 de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux.[^9]
 
 ###### Art. 3 Production laitière
 
-La production laitière est régie par les dispositions de l’ordonnance du DFI*[^9]* du 23 novembre 2005 sur l’hygiène dans la production laitière[^10].
+La production laitière est régie par les dispositions de l’ordonnance du DFI*[^10]* du 23 novembre 2005 sur l’hygiène dans la production laitière[^11].
 
 ###### Art. 4 Production d’œufs
 
 Les œufs doivent être conservés dans l’exploitation, au propre, au sec et à l’abri de toutes odeurs étrangères; ils doivent être protégés efficacement des chocs et du rayonnement solaire.
 
-###### Art. 5 Traçabilité et registre dans la production végétale[^11]
+###### Art. 5 Traçabilité et registre dans la production végétale[^12]
 
 <sup>1</sup>
 
-Les exploitations actives dans la production végétale tiennent à la disposition de l’autorité compétente un registre concernant:[^12]
+Les exploitations actives dans la production végétale tiennent à la disposition de l’autorité compétente un registre concernant:[^13]
 
 - a. l’utilisation des produits phytosanitaires et des biocides;
 - b. l’utilisation de semences génétiquement modifiées.
@@ -79,11 +79,11 @@ Les exploitations actives dans la production végétale tiennent à la dispositi
 
 <sup>3</sup> Elles conservent les résultats des analyses d’échantillons sur des végétaux qui revêtent une importance pour la santé humaine et que les exploitations reçoivent dans le cadre d’autres dispositions.
 
-###### Art. 6 Traçabilité et registre dans la production animale[^13]
+###### Art. 6 Traçabilité et registre dans la production animale[^14]
 
 <sup>1</sup> Les exploitations actives dans la production animale doivent à tout moment être en mesure de renseigner, par des documents écrits, sur le type et la provenance des aliments pour animaux utilisés.
 
-<sup>2</sup> Lors de l’utilisation de médicaments vétérinaires, les dispositions de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^14] sont applicables.
+<sup>2</sup> Lors de l’utilisation de médicaments vétérinaires, les dispositions de l’ordonnance du 18 août 2004 sur les médicaments vétérinaires[^15] sont applicables.
 
 <sup>3</sup> Les exploitations tiennent à la disposition de l’autorité compétente les résultats des analyses d’échantillons et les rapports d’examen sur des animaux ou des produits d’origine animale qui revêtent une importance pour la santé humaine et que les exploitations reçoivent dans le cadre d’autres dispositions.
 
@@ -99,9 +99,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2006.
 [^6]: Introduit par le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
 [^7]: RS 817.022.16
 [^8]: Introduit par le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
-[^9]: La dénomination de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^10]: RS 916.351.021.1
-[^11]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
+[^9]: Nouvelle teneur selon le ch. I de l’O du DEFR du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 627).
+[^10]: La dénomination de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^11]: RS 916.351.021.1
 [^12]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
 [^13]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
-[^14]: RS 812.212.27
+[^14]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 744).
+[^15]: RS 812.212.27
