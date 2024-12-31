@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.21"
 title: "LOI sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2021-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/da57b4ca-531c-4db9-8e59-ffe1a6fc8809/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/831.21?id=6e0918d1-9c59-4b02-8cc5-2cd9be0582b8"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18532"
 format: "portal-html"
 ---
@@ -62,11 +62,12 @@ décrète
 
 ###### Art. 3a Montant reconnu pour les dépenses personnelles[^12]
 
-<sup>1</sup> Le montant mensuel reconnu pour les dépenses personnelles selon l'article 10, alinéa 2, lettre b, LPC[^1], s'élève au moins à :
+<sup>1</sup> Le montant mensuel reconnu pour les dépenses personnelles selon l'article 10, alinéa 2, lettre b, LPC, que la personne séjourne en institution vaudoise ou sise hors du canton de Vaud, s'élève au moins à :
 
-- a. Fr. 400.- pour une personne séjournant dans un établissement socio-éducatif s'occupant du handicap physique, handicap psychique, handicap mental ou polyhandicap ;
-- b. Fr. 400.- pour une personne séjournant dans un établissement médico-social ou home non médicalisé à mission psychiatrique ;
-- c. Fr. 275.- pour une personne séjournant dans un établissement médico-social ou home non médicalisé à mission gériatrique et/ou psychiatrique de l'âge avancé.
+- a. Fr. 400.- pour une personne majeure séjournant dans un établissement socio-éducatif s'occupant du handicap physique, handicap psychique, handicap mental ou polyhandicap ;
+- b. Fr. 400.- pour une personne majeure séjournant dans un établissement médico-social ou home non médicalisé à mission psychiatrique ;
+- c. Fr. 275.- pour une personne majeure séjournant dans un établissement médico-social ou home non médicalisé à mission gériatrique et/ou psychiatrique de l'âge avancé.
+- d. Fr. 360.- pour une personne mineure, et pour une personne majeure si celle-ci est encore suivie par la direction générale en charge de l'enfance et de la jeunesse. Le Conseil d'Etat fixe dans le règlement les modalités d'application pour ces deux catégories de bénéficiaires.
 
 <sup>2</sup> Le Conseil d'Etat peut adapter le montant pour dépenses personnelles, sans excéder toutefois 30% des montants fixés à l'alinéa premier.
 
@@ -90,19 +91,23 @@ décrète
 
 <sup>3</sup> L'Office vaudois de l'assurance maladie (OVAM) est habilité à communiquer à la Caisse le montant des primes d'assurance-maladie des personnes bénéficiaires PC ou ayant déposé une demande PC. Le règlement fixe les modalités de cette communication.
 
-###### Art. 7 Répartition des frais[^15]
+###### Art. 7 Prise en charge des frais[^15]
 
-<sup>1</sup> Les frais d'administration de la Caisse pour l'exécution de la présente loi sont à la charge de l'Etat. Les frais des agences d'assurances sociales sont supportés par les communes.
+<sup>1</sup> Les frais d'administration de la Caisse pour l'exécution de la présente loi sont à la charge de l'Etat. La couverture des frais des agences d'assurances sociales est régie par un règlement du Conseil d'Etat.
 
-###### Art. 8 Procédure et voie de droit[^16]
+###### Art. 9b Disposition transitoire de la loi du 4 novembre 2025[^16]
+
+<sup>1</sup> La modification du 4 novembre 2025 des articles 3a et 7 porte effet dès le 1<sup>er</sup> janvier 2025.
+
+###### Art. 8 Procédure et voie de droit[^17]
 
 <sup>1</sup> Les décisions sur opposition de la Caisse peuvent faire l'objet d'un recours au Tribunal cantonal.
 
 ###### Art. 9 Répartition des dépenses et des revenus
 
-<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^17] .
+<sup>1</sup> La répartition entre l'Etat et les communes des dépenses et des revenus engagés en vertu de la loi s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique sociale[^18] .
 
-###### Art. 9a Dispositions transitoires de la loi du 23.09.2014[^18]
+###### Art. 9a Dispositions transitoires de la loi du 23.09.2014[^19]
 
 <sup>1</sup> Entre le 1er janvier et le 31 décembre 2015, le montant mensuel pour les dépenses personnelles au sens de l'article 3a, alinéa 1, lettres a et b LVPC s'élève au moins à :
 
@@ -130,10 +135,11 @@ décrète
 [^9]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 [^10]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
 [^11]: Historique: Modif. 2 du 23.09.2014 (Modification Al. 1 d; entrée en vigueur au 01.01.2015) / Modif. 3 du 11.12.2018 (Introduction Al. 2; entrée en vigueur au 01.01.2019) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1, d; entrée en vigueur au 01.03.2021; Introduction Al. 1, g; entrée en vigueur au 01.03.2021; Modification Al. 2; entrée en vigueur au 01.03.2021)
-[^12]: Historique: Modif. 2 du 23.09.2014 (Introduction Al. 1 c; entrée en vigueur au 01.01.2015; Introduction Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021) / Modif. 5 du 04.11.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Modification Al. 1, a-c; entrée en vigueur au 01.01.2025; Introduction Al. 1, d; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
+[^12]: Historique: Modif. 2 du 23.09.2014 (Introduction Al. 1 c; entrée en vigueur au 01.01.2015; Introduction Al. 1 a-b; entrée en vigueur au 01.01.2016) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021) / Modif. 5 du 04.11.2025 (Modification Al. 1; entrée en vigueur au 01.01.2025; Modification Al. 1, a-c; entrée en vigueur au 01.01.2025; Introduction Al. 1, d; entrée en vigueur au 01.01.2025)
 [^13]: Règlement du 09.01.2008 d'application de la loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité ( BLV 831.21.1)
 [^14]: Historique: Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Introduction Al. 3; entrée en vigueur au 01.03.2021)
-[^15]: Historique: Modif. 5 du 04.11.2025 (Introduction Art. 3a, Al. 1, d; entrée en vigueur au 01.01.2025; Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
-[^16]: Historique: Modif. 1 du 06.05.2008 (Modification Art. 8; entrée en vigueur au 01.01.2009) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1; entrée en vigueur au 01.03.2021)
-[^17]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
-[^18]: Correspond à l'article 2 de la loi modifiante du 23.09.2014
+[^15]: Historique: Modif. 5 du 04.11.2025 (Modification tArt; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025)
+[^16]: Historique: Modif. 5 du 04.11.2025 (Introduction tArt; entrée en vigueur au 01.01.2025; Introduction Al. 1; entrée en vigueur au 01.01.2025; Introduction Art. 9b; entrée en vigueur au 01.01.2025)
+[^17]: Historique: Modif. 1 du 06.05.2008 (Modification Art. 8; entrée en vigueur au 01.01.2009) / Modif. 4 du 08.12.2020 (Modification tArt; entrée en vigueur au 01.03.2021; Modification Al. 1; entrée en vigueur au 01.03.2021)
+[^18]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+[^19]: Correspond à l'article 2 de la loi modifiante du 23.09.2014
