@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/792"
 title: "Ordinanza del 7 novembre 2007 concernente la perequazione finanziaria e la compensazione degli oneri (OPFC)"
 short: "OPFC"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2007-792-20240101-it-xml-9.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/792/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2007-792-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la perequazione finanziaria <br>e la compensazione degl
 
 (OPFC)
 
-del 7 novembre 2007 (Stato 1° gennaio 2024)
+del 7 novembre 2007 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -40,7 +40,7 @@ Il potenziale di risorse di un determinato Cantone è stabilito nell’allegato 
 - b. dei redditi determinanti tassati alla fonte;
 - c. delle sostanze determinanti delle persone fisiche;
 - d.[^2] degli utili determinanti delle persone giuridiche;
-- [tab] e .[^3] ...
+- e .[^3] ...
 - f. dei riparti fiscali determinanti dell’imposta federale diretta.
 
 <sup>2</sup> Il potenziale di risorse della Svizzera corrisponde alla somma dei potenziali di risorse di tutti i Cantoni.
@@ -625,7 +625,7 @@ Il bilancio globale della NPC illustra l’aggravio o lo sgravio finanziario net
 
 <sup>2</sup> Per quanto riguarda l’utile di queste persone giuridiche, il calcolo della quota di utili di cui all’articolo 57*b* capoverso 1 moltiplicato per il relativo fattore beta si basa sulla media ponderata degli ultimi tre anni in cui la persona giuridica aveva uno statuto fiscale speciale.
 
-<sup>2</sup> <sup>bis</sup> Per le società non tassate definitivamente negli anni di calcolo 2020–2024, la quota di utili calcolata secondo il capoverso 2 è considerata di qualità equivalente a quella dei dati tassati definitivamente secondo l’articolo 19 capoversi 5 e 6 nella versione del 1° gennaio 2016[^71].[^72]
+<sup>2bis</sup> Per le società non tassate definitivamente negli anni di calcolo 2020–2024, la quota di utili calcolata secondo il capoverso 2 è considerata di qualità equivalente a quella dei dati tassati definitivamente secondo l’articolo 19 capoversi 5 e 6 nella versione del 1° gennaio 2016[^71].[^72]
 
 <sup>3</sup> Se una persona giuridica con statuto fiscale speciale è oggetto di una ristrutturazione, la ponderazione di cui all’articolo 57*b* è considerata in misura proporzionale.
 
@@ -675,37 +675,37 @@ Allegato 1
 
 ## 1. Potenziale delle risorse
 
-Valori cantonali per l’anno di riferimento 2024
+Valori cantonali per l’anno di riferimento 2025
 
-| Cantone | Potenziale <br>di risorse<br><br>(in 1000 fr.) | Popolazione residente <br>permanente e non <br>permanente media <br>(valore medio 2018–2020) | Potenziale di <br>risorse <br>pro capite (in fr.) | Indice delle <br>risorse |
+| Cantone | Potenziale<br>di risorse<br><br>(in 1000 fr.) | Popolazione residente<br>permanente e non<br>permanente media<br>(valore medio 2018–2020) | Potenziale di<br>risorse<br>pro capite<br>(in fr.) | Indice delle<br>risorse |
 |---|---|---|---|---|
-| Zurigo | 66 282 603 | 1 540 569 | 43 025 | 121.2 |
-| Berna | 27 768 683 | 1 043 168 | 26 620 | 75.0 |
-| Lucerna | 13 573 498 | 414 145 | 32 775 | 92.3 |
-| Uri | 925 732 | 36 918 | 25 075 | 70.6 |
-| Svitto | 10 104 117 | 160 525 | 62 944 | 177.3 |
-| Obvaldo | 1 490 413 | 38 183 | 39 033 | 109.9 |
-| Nidvaldo | 2 458 213 | 43 409 | 56 630 | 159.5 |
-| Glarona | 1 051 280 | 40 847 | 25 737 | 72.5 |
-| Zugo | 12 245 279 | 128 918 | 94 985 | 267.5 |
-| Friburgo | 8 188 413 | 321 956 | 25 433 | 71.6 |
-| Soletta | 7 053 088 | 276 439 | 25 514 | 71.9 |
-| Basilea Città | 10 978 574 | 198 357 | 55 347 | 155.9 |
-| Basilea Campagna | 10 139 351 | 290 430 | 34 912 | 98.3 |
-| Sciaffusa | 2 942 991 | 82 901 | 35 500 | 100.0 |
-| Appenzello Esterno | 1 682 319 | 55 416 | 30 358 | 85.5 |
-| Appenzello Interno | 600 227 | 16 229 | 36 986 | 104.2 |
-| San Gallo | 15 040 548 | 512 156 | 29 367 | 82.7 |
-| Grigioni | 6 319 603 | 205 848 | 30 700 | 86.5 |
-| Argovia | 19 951 648 | 686 825 | 29 049 | 81.8 |
-| Turgovia | 8 117 240 | 279 920 | 28 998 | 81.7 |
-| Ticino | 11 585 845 | 355 030 | 32 633 | 91.9 |
-| Vaud | 28 737 137 | 811 648 | 35 406 | 99.7 |
-| Vallese | 8 170 361 | 352 781 | 23 160 | 65.2 |
-| Neuchâtel | 4 861 447 | 177 977 | 27 315 | 76.9 |
-| Ginevra | 25 097 699 | 504 889 | 49 709 | 140.0 |
-| Giura | 1 738 477 | 73 716 | 23 583 | 66.4 |
-| Totale Cantoni | 307 104 787 | 8 649 199 | 35 507 | 100.0 |
+| Zurigo | 64 374 049 | 1 554 507 | 41 411 | 119.0 |
+| Berna | 26 826 871 | 1 046 974 | 25 623 | 73.6 |
+| Lucerna | 13 437 575 | 417 392 | 32 194 | 92.5 |
+| Uri | 910 200 | 37 056 | 24 563 | 70.6 |
+| Svitto | 10 406 533 | 162 029 | 64 226 | 184.5 |
+| Obvaldo | 1 481 215 | 38 368 | 38 605 | 110.9 |
+| Nidvaldo | 2 425 216 | 43 584 | 55 645 | 159.8 |
+| Glarona | 1 030 745 | 41 058 | 25 105 | 72.1 |
+| Zugo | 12 682 566 | 129 803 | 97 707 | 280.7 |
+| Friburgo | 8 148 885 | 325 470 | 25 037 | 71.9 |
+| Soletta | 6 956 460 | 278 410 | 24 986 | 71.8 |
+| Basilea Città | 11 112 319 | 198 795 | 55 898 | 160.6 |
+| Basilea Campagna | 10 039 277 | 291 882 | 34 395 | 98.8 |
+| Sciaffusa | 3 005 269 | 83 477 | 36 001 | 103.4 |
+| Appenzello Esterno | 1 656 532 | 55 486 | 29 855 | 85.8 |
+| Appenzello Interno | 597 491 | 16 284 | 36 693 | 105.4 |
+| San Gallo | 14 480 323 | 515 450 | 28 093 | 80.7 |
+| Grigioni | 6 439 989 | 206 404 | 31 201 | 89.6 |
+| Argovia | 19 534 676 | 694 710 | 28 119 | 80.8 |
+| Turgovia | 8 040 343 | 283 003 | 28 411 | 81.6 |
+| Ticino | 11 154 091 | 354 247 | 31 487 | 90.4 |
+| Vaud | 28 511 972 | 818 813 | 34 821 | 100.0 |
+| Vallese | 8 212 177 | 355 492 | 23 101 | 66.4 |
+| Neuchâtel | 4 550 918 | 177 572 | 25 629 | 73.6 |
+| Ginevra | 25 458 118 | 508 151 | 50 099 | 143.9 |
+| Giura | 1 685 788 | 73 840 | 22 830 | 65.6 |
+| Totale Cantoni | 303 159 599 | 8 708 254 | 34 813 | 100.0 |
 
 ## 2. Gettito fiscale standardizzato
 
@@ -715,9 +715,9 @@ Il gettito fiscale standardizzato della Svizzera corrisponde alla media delle en
 
 L’aliquota d’imposta standardizzata è uguale per tutti i Cantoni e si basa sul potenziale delle risorse e le entrate fiscali della totalità dei Cantoni.
 
-Valore dell’aliquota d’imposta standardizzata per l’anno di riferimento 2024
+Valore dell’aliquota d’imposta standardizzata per l’anno di riferimento 2025
 
-Aliquota d’imposta standardizzata per l’anno di riferimento 2024 = 27,0 %
+Aliquota d’imposta standardizzata per l’anno di riferimento 2025 = 28,1 %
 
 Allegato 2
 
@@ -725,37 +725,37 @@ Allegato 2
 
 # Reddito determinante delle persone fisiche
 
-Valori cantonali per l’anno di riferimento 2024
+Valori cantonali per l’anno di riferimento 2025
 
 | Cantone | Reddito determinante delle <br>persone fisiche (in 1000 fr.) |
 |---|---|
-| Zurigo | 42 807 298 |
-| Berna | 18 924 223 |
-| Lucerna | 8 471 054 |
-| Uri | 616 051 |
-| Svitto | 6 409 002 |
-| Obvaldo | 971 821 |
-| Nidvaldo | 1 386 601 |
-| Glarona | 674 031 |
-| Zugo | 6 085 714 |
-| Friburgo | 5 824 996 |
-| Soletta | 5 322 016 |
-| Basilea Città | 5 522 288 |
-| Basilea Campagna | 7 447 618 |
-| Sciaffusa | 1 544 259 |
-| Appenzello Esterno | 1 109 802 |
-| Appenzello Interno | 368 949 |
-| San Gallo | 9 197 600 |
-| Grigioni | 3 884 014 |
-| Argovia | 14 334 723 |
-| Turgovia | 5 445 716 |
-| Ticino | 7 198 435 |
-| Vaud | 18 937 854 |
-| Vallese | 5 737 818 |
-| Neuchâtel | 3 055 776 |
-| Ginevra | 13 853 851 |
-| Giura | 1 090 763 |
-| Totale Cantoni | 196 222 273 |
+| Zurigo | 44 197 630 |
+| Berna | 19 222 601 |
+| Lucerna | 8 718 224 |
+| Uri | 631 593 |
+| Svitto | 6 704 724 |
+| Obvaldo | 999 743 |
+| Nidvaldo | 1 431 541 |
+| Glarona | 691 086 |
+| Zugo | 6 502 190 |
+| Friburgo | 5 984 464 |
+| Soletta | 5 428 692 |
+| Basilea Città | 5 685 725 |
+| Basilea Campagna | 7 573 594 |
+| Sciaffusa | 1 594 920 |
+| Appenzello Esterno | 1 138 118 |
+| Appenzello Interno | 385 318 |
+| San Gallo | 9 414 163 |
+| Grigioni | 4 038 176 |
+| Argovia | 14 606 068 |
+| Turgovia | 5 539 957 |
+| Ticino | 7 277 564 |
+| Vaud | 19 351 591 |
+| Vallese | 5 950 265 |
+| Neuchâtel | 3 107 995 |
+| Ginevra | 14 554 249 |
+| Giura | 1 108 520 |
+| Totale Cantoni | 201 838 710 |
 
 Allegato 3
 
@@ -807,22 +807,22 @@ Allegato 3
 
 [Bild]
 
-## 3. Valori parametrici per l’anno di riferimento 2024
+## 3. Valori parametrici per l’anno di riferimento 2025
 
 | Parametro | Valore |
 |---|---|
-| γ<sub>2018</sub> | 0.381 |
 | γ<sub>2019</sub> | 0.385 |
 | γ<sub>2020</sub> | 0.392 |
+| γ<sub>2021</sub> | 0.398 |
 | δ | 0.750 |
-| SST<sub>2021</sub> | 0.259 |
 | SST<sub>2022</sub> | 0.258 |
 | SST<sub>2023</sub> | 0.255 |
+| SST<sub>2024</sub> | 0.270 |
 | TC | 0.125 |
 | TD | 0.045 |
 | TE | 0.035 |
 | TF | 0.045 |
-| TG | 0.4 |
+| TG | 0.400 |
 
 ## 4. Commento del calcolo
 
@@ -837,37 +837,37 @@ Allegato 3
 - 4.4.4 *Formula (6), frontalieri della Francia (esclusi i frontalieri della Francia a Ginevra)*: l’imposizione ha luogo da parte della Francia; la Svizzera riceve al massimo il 4,5 per cento del reddito lordo. La quota di reddito imponibile in Svizzera è calcolata dividendo il gettito fiscale, TF ⋅ δ ⋅ BQF, per la relativa aliquota d’imposta standardizzata, SST<sub>t+3</sub>.
 - 4.4.5 *Formula (7), frontalieri dell’Italia*: rimborso del 40 per cento delle entrate fiscali all’Italia. Il reddito imponibile determinante, γ ⋅ δ ⋅ BQG, è corretto della quota che spetta all’Italia, TG.
 
-## 5. Valori cantonali per l’anno di riferimento 2024
+## 5. Valori cantonali per l’anno di riferimento 2025
 
-| Cantone | Reddito determinante tassato alla fonte <br>(in 1000 fr.) |
+| Cantone | Reddito determinante tassato alla fonte<br>(in 1000 fr.) |
 |---|---|
-| Zurigo | 2 160 107 |
-| Berna | 668 051 |
-| Lucerna | 334 314 |
-| Uri | 33 484 |
-| Svitto | 171 374 |
-| Obvaldo | 42 087 |
-| Nidvaldo | 46 063 |
-| Glarona | 48 847 |
-| Zugo | 254 713 |
-| Friburgo | 268 349 |
-| Soletta | 225 005 |
-| Basilea Città | 834 651 |
-| Basilea Campagna | 437 653 |
-| Sciaffusa | 155 579 |
-| Appenzello Esterno | 21 279 |
-| Appenzello Interno | 9 963 |
-| San Gallo | 523 094 |
-| Grigioni | 443 477 |
-| Argovia | 785 262 |
-| Turgovia | 355 947 |
-| Ticino | 1 166 005 |
-| Vaud | 1 374 625 |
-| Vallese | 431 066 |
-| Neuchâtel | 287 351 |
-| Ginevra | 2 755 968 |
-| Giura | 111 329 |
-| Totale Cantoni | 13 945 643 |
+| Zurigo | 2 057 665 |
+| Berna | 673 135 |
+| Lucerna | 329 474 |
+| Uri | 33 258 |
+| Svitto | 168 365 |
+| Obvaldo | 40 728 |
+| Nidvaldo | 44 196 |
+| Glarona | 50 221 |
+| Zugo | 267 840 |
+| Friburgo | 264 640 |
+| Soletta | 224 089 |
+| Basilea Città | 836 196 |
+| Basilea Campagna | 430 050 |
+| Sciaffusa | 142 501 |
+| Appenzello Esterno | 24 478 |
+| Appenzello Interno | 10 011 |
+| San Gallo | 539 569 |
+| Grigioni | 451 607 |
+| Argovia | 801 840 |
+| Turgovia | 360 585 |
+| Ticino | 1 145 590 |
+| Vaud | 1 342 135 |
+| Vallese | 431 427 |
+| Neuchâtel | 275 271 |
+| Ginevra | 2 773 349 |
+| Giura | 109 943 |
+| Totale Cantoni | 13 828 163 |
 
 Allegato 4
 
@@ -882,12 +882,9 @@ Allegato 4
 - <sub>[Bild]</sub> Entrate dell’imposta sul reddito dei Cantoni e dei Comuni
 - <sub>[Bild]</sub> Entrate dell’imposta alla fonte dei Cantoni e dei Comuni
 - <sub>[Bild]</sub> Quota cantonale delle entrate dell’imposta federale diretta secondo l’articolo 196 capoverso 1 LIFD[^77]
-
-<sub>[Bild]</sub> Entrate dell’imposta federale diretta sul reddito
-
-<sub>[Bild]</sub> Redditi determinanti delle persone fisiche
-
-<sub>[Bild]</sub> Redditi determinanti tassati alla fonte delle persone fisiche
+- <sub>[Bild]</sub> Entrate dell’imposta federale diretta sul reddito
+- <sub>[Bild]</sub> Redditi determinanti delle persone fisiche
+- <sub>[Bild]</sub> Redditi determinanti tassati alla fonte delle persone fisiche
 
 ## 2. Calcolo del fattore alfa
 
@@ -897,9 +894,9 @@ Allegato 4
 
 - 2.2 Il fattore alfa è calcolato annualmente sulla base degli ultimi sei anni di calcolo disponibili.
 
-## 3. Fattore alfa per gli anni di calcolo 2018–2020
+## 3. Fattore alfa per gli anni di calcolo 2019–2021
 
-|  | 2018 | 2019 | 2020 |
+|  | 2019 | 2020 | 2021 |
 |---|---|---|---|
 | Fattore alfa | 0.015 | 0.015 | 0.015 |
 
@@ -907,37 +904,37 @@ Allegato 4
 
 Il fattore alfa si calcola dividendo lo sfruttamento fiscale della sostanza per lo sfruttamento fiscale dei redditi. Lo sfruttamento fiscale della sostanza corrisponde al totale delle entrate dell’imposta sulla sostanza dei Cantoni e dei Comuni, diviso per il totale della sostanza netta della Svizzera. Lo sfruttamento fiscale dei redditi si calcola sommando le entrate complessive dell’imposta sul reddito e dell’imposta alla fonte realizzate dai Cantoni e dai Comuni, compresa la quota cantonale alle entrate dell’imposta federale diretta sul reddito, e dividendo tale somma per i redditi determinanti delle persone fisiche secondo l’allegato 2 e i redditi determinanti tassati alla fonte secondo l’allegato 3.
 
-## 5. Valori cantonali per l’anno di riferimento 2024
+## 5. Valori cantonali per l’anno di riferimento 2025
 
-| Cantone | Sostanza determinante delle persone fisiche (in 1000 fr.) |
+| Cantone | Sostanza determinante delle persone fisiche<br>(in 1000 fr.) |
 |---|---|
-| Zurigo | 6 808 256 |
-| Berna | 2 972 653 |
-| Lucerna | 1 588 851 |
-| Uri | 118 664 |
-| Svitto | 2 002 912 |
-| Obvaldo | 235 831 |
-| Nidvaldo | 593 311 |
-| Glarona | 126 431 |
-| Zugo | 1 269 242 |
-| Friburgo | 511 650 |
-| Soletta | 449 714 |
-| Basilea Città | 1 014 084 |
-| Basilea Campagna | 726 751 |
-| Sciaffusa | 238 810 |
-| Appenzello Esterno | 239 535 |
-| Appenzello Interno | 104 461 |
-| San Gallo | 1 859 931 |
-| Grigioni | 1 057 076 |
-| Argovia | 1 987 817 |
-| Turgovia | 994 216 |
-| Ticino | 1 209 986 |
-| Vaud | 2 411 939 |
-| Vallese | 904 880 |
-| Neuchâtel | 305 994 |
-| Ginevra | 2 293 556 |
-| Giura | 116 119 |
-| Totale Cantoni | 32 142 671 |
+| Zurigo | 7 253 957 |
+| Berna | 3 246 073 |
+| Lucerna | 1 685 071 |
+| Uri | 125 055 |
+| Svitto | 2 183 432 |
+| Obvaldo | 249 781 |
+| Nidvaldo | 629 752 |
+| Glarona | 130 223 |
+| Zugo | 1 395 041 |
+| Friburgo | 537 084 |
+| Soletta | 485 352 |
+| Basilea Città | 1 104 561 |
+| Basilea Campagna | 761 944 |
+| Sciaffusa | 250 157 |
+| Appenzello Esterno | 260 802 |
+| Appenzello Interno | 110 107 |
+| San Gallo | 1 964 412 |
+| Grigioni | 1 148 803 |
+| Argovia | 2 079 307 |
+| Turgovia | 1 055 299 |
+| Ticino | 1 259 364 |
+| Vaud | 2 539 864 |
+| Vallese | 969 674 |
+| Neuchâtel | 317 267 |
+| Ginevra | 2 480 629 |
+| Giura | 120 613 |
+| Totale Cantoni | 34 343 625 |
 
 Allegato 5
 
@@ -945,40 +942,39 @@ Allegato 5
 
 # Utili determinanti delle persone giuridiche senza statuto fiscale speciale
 
-Valori cantonali per gli anni di calcolo 2018 e 2019
+Valori cantonali per l’anno di calcolo 2019
 
-Secondo l’articolo 57*a* capoverso 1, agli anni di calcolo fino al 2019 si applicano le disposizioni del titolo 1 capitolo 1 sezioni 5 e 6, agli anni di calcolo dal 2020 le disposizioni della sezione 6*a*. Nella tabella seguente figurano gli utili determinanti delle persone giuridiche senza statuto fiscale speciale per gli anni di calcolo 2018 e 2019. Gli utili determinanti delle persone giuridiche per l’anno di riferimento 2024 (anni di calcolo 2018–2020) sono esposti nell’allegato 6*a*.
+Secondo l’articolo 57*a* capoverso 1, agli anni di calcolo fino al 2019 si applicano le disposizioni del titolo 1 capitolo 1 sezioni 5 e 6, agli anni di calcolo dal 2020 le disposizioni della sezione 6*a*. Nella tabella seguente figurano gli utili determinanti delle persone giuridiche senza statuto fiscale speciale per l’anno di calcolo 2019. Gli utili determinanti delle persone giuridiche per l’anno di riferimento 2025 (anni di calcolo 2019–2021) sono esposti nell’allegato 6*a*.
 
-| Cantone | Utili determinanti delle persone giuridiche <br>senza statuto fiscale speciale (in 1000 fr.) |  |
-|---|---|---|
-|  | 2018 | 2019 |
-| Zurigo | 17 853 573 | 17 150 562 |
-| Berna | 7 025 131 | 6 723 569 |
-| Lucerna | 3 528 199 | 3 494 293 |
-| Uri | 210 594 | 196 490 |
-| Svitto | 1 553 410 | 1 793 220 |
-| Obvaldo | 277 942 | 281 630 |
-| Nidvaldo | 549 725 | 506 449 |
-| Glarona | 200 329 | 202 392 |
-| Zugo | 3 376 925 | 3 515 711 |
-| Friburgo | 1 446 486 | 1 636 853 |
-| Soletta | 1 253 999 | 1 247 246 |
-| Basilea Città | 2 811 921 | 4 697 037 |
-| Basilea Campagna | 1 322 943 | 1 410 179 |
-| Sciaffusa | 425 183 | 550 981 |
-| Appenzello Esterno | 380 825 | 371 589 |
-| Appenzello Interno | 135 906 | 152 018 |
-| San Gallo | 4 182 776 | 3 850 521 |
-| Grigioni | 920 816 | 868 681 |
-| Argovia | 3 322 451 | 3 380 977 |
-| Turgovia | 1 495 355 | 1 717 035 |
-| Ticino | 2 599 792 | 2 188 955 |
-| Vaud | 4 162 810 | 4 986 300 |
-| Vallese | 1 221 589 | 1 294 116 |
-| Neuchâtel | 1 055 234 | 1 083 771 |
-| Ginevra | 5 184 689 | 5 134 010 |
-| Giura | 487 032 | 516 233 |
-| Totale Cantoni | 66 985 633 | 68 950 817 |
+| Cantone | Utili determinanti delle persone giuridiche<br>senza statuto fiscale speciale (in 1000 fr.) |
+|---|---|
+| Zurigo | 17 150 562 |
+| Berna | 6 723 569 |
+| Lucerna | 3 494 293 |
+| Uri | 196 490 |
+| Svitto | 1 793 220 |
+| Obvaldo | 281 630 |
+| Nidvaldo | 506 449 |
+| Glarona | 202 392 |
+| Zugo | 3 515 711 |
+| Friburgo | 1 636 853 |
+| Soletta | 1 247 246 |
+| Basilea Città | 4 697 037 |
+| Basilea Campagna | 1 410 179 |
+| Sciaffusa | 550 981 |
+| Appenzello Esterno | 371 589 |
+| Appenzello Interno | 152 018 |
+| San Gallo | 3 850 521 |
+| Grigioni | 868 681 |
+| Argovia | 3 380 977 |
+| Turgovia | 1 717 035 |
+| Ticino | 2 188 955 |
+| Vaud | 4 986 300 |
+| Vallese | 1 294 116 |
+| Neuchâtel | 1 083 771 |
+| Ginevra | 5 134 010 |
+| Giura | 516 233 |
+| Totale Cantoni | 68 950 817 |
 
 Allegato 6
 
@@ -1023,40 +1019,39 @@ I fattori di supplemento di cui all’articolo 20 capoverso 2 sono calcolati sec
 
 I fattori beta si calcolano partendo da un fattore di base β* e da un fattore di supplemento. Il fattore di supplemento è calcolato nel seguente modo: in una prima fase l’aliquota dell’imposta federale diretta riscossa sull’utile, TDBG, è moltiplicata per la quota cantonale, π, (TDBG ‧ π). Successivamente ha luogo una correzione pari alla parte già contenuta nel fattore di base (1–β*). Con un’ulteriore correzione (1–ϖ) si tiene conto del fatto che la quota cantonale delle entrate dell’imposta federale diretta equivale almeno in parte a un emolumento di riscossione destinato ai Cantoni. In un’ultima fase, questa aliquota d’imposta rettificata è divisa per l’aliquota d’imposta standardizzata dell’anno 2019, SST<sub>2019</sub>. In tal modo si ottiene per estrapolazione un fattore applicabile agli utili.
 
-## 6. Valori cantonali per gli anni di calcolo 2018 e 2019
+## 6. Valori cantonali per l’anno di calcolo 2019
 
-Secondo l’articolo 57*a* capoverso 1, agli anni di calcolo fino al 2019 si applicano le disposizioni del titolo 1 capitolo 1 sezioni 5 e 6, agli anni di calcolo dal 2020 le disposizioni della sezione 6*a*. Nella tabella seguente figurano gli utili determinanti delle persone giuridiche con statuto fiscale speciale per gli anni di calcolo 2018 e 2019. Gli utili determinanti delle persone giuridiche per l’anno di riferimento 2024 (anni di calcolo 2018–2020) sono esposti nell’allegato 6*a*.
+Secondo l’articolo 57*a* capoverso 1, agli anni di calcolo fino al 2019 si applicano le disposizioni del titolo 1 capitolo 1 sezioni 5 e 6, agli anni di calcolo dal 2020 le disposizioni della sezione 6*a*. Nella tabella seguente figurano gli utili determinanti delle persone giuridiche con statuto fiscale speciale per l’anno di calcolo 2019. Gli utili determinanti delle persone giuridiche per l’anno di riferimento 2025 (anni di calcolo 2019–2021) sono esposti nell’allegato 6*a*.
 
-| Cantone | Utili determinanti delle persone giuridiche <br>con statuto fiscale speciale (in 1000 fr.) |  |
-|---|---|---|
-|  | 2018 | 2019 |
-| Zurigo | 822 325 | 1 694 879 |
-| Berna | 226 844 | 413 092 |
-| Lucerna | 345 082 | 713 242 |
-| Uri | 1 057 | 1 005 |
-| Svitto | 180 659 | 227 045 |
-| Obvaldo | 15 580 | 25 919 |
-| Nidvaldo | 31 057 | 35 289 |
-| Glarona | 37 752 | 44 902 |
-| Zugo | 1 755 699 | 2 423 292 |
-| Friburgo | 384 056 | 374 020 |
-| Soletta | 27 857 | 41 504 |
-| Basilea Città | 527 460 | 967 721 |
-| Basilea Campagna | 368 216 | 689 403 |
-| Sciaffusa | 580 303 | 640 753 |
-| Appenzello Esterno | 25 042 | 21 551 |
-| Appenzello Interno | 638 | 552 |
-| San Gallo | 345 626 | 386 582 |
-| Grigioni | 106 290 | 91 778 |
-| Argovia | 115 605 | 39 947 |
-| Turgovia | 10 782 | 17 797 |
-| Ticino | 99 948 | 140 314 |
-| Vaud | 2 798 601 | 2 346 761 |
-| Vallese | 7 921 | 7 244 |
-| Neuchâtel | 443 248 | 98 567 |
-| Ginevra | 1 851 934 | 2 296 165 |
-| Giura | 6 104 | 26 437 |
-| Totale Cantoni | 11 115 685 | 13 765 760 |
+| Cantone | Utili determinanti delle persone giuridiche<br>con statuto fiscale speciale (in 1000 fr.) |
+|---|---|
+| Zurigo | 1 694 879 |
+| Berna | 413 092 |
+| Lucerna | 713 242 |
+| Uri | 1 005 |
+| Svitto | 227 045 |
+| Obvaldo | 25 919 |
+| Nidvaldo | 35 289 |
+| Glarona | 44 902 |
+| Zugo | 2 423 292 |
+| Friburgo | 374 020 |
+| Soletta | 41 504 |
+| Basilea Città | 967 721 |
+| Basilea Campagna | 689 403 |
+| Sciaffusa | 640 753 |
+| Appenzello Esterno | 21 551 |
+| Appenzello Interno | 552 |
+| San Gallo | 386 582 |
+| Grigioni | 91 778 |
+| Argovia | 39 947 |
+| Turgovia | 17 797 |
+| Ticino | 140 314 |
+| Vaud | 2 346 761 |
+| Vallese | 7 244 |
+| Neuchâtel | 98 567 |
+| Ginevra | 2 296 165 |
+| Giura | 26 437 |
+| Totale Cantoni | 13 765 760 |
 
 Allegato 6a
 
@@ -1112,13 +1107,13 @@ I fattori zeta servono a ponderare gli utili delle persone giuridiche nel potenz
 
 [Bild]
 
-## 3. Fattori zeta e ponderazione delle spese di ricerca e sviluppo per l’anno di calcolo 2020
+## 3. Fattori zeta e ponderazione delle spese di ricerca e sviluppo per gli anni di calcolo 2020–2021
 
-|  | 2018 | 2019 | 2020 |
+|  | 2019 | 2020 | 2021 |
 |---|---|---|---|
-| <sub>[Bild]</sub> | – | – | 34,0 % |
-| [Bild] | – | – | 31,6 % |
-| Ponderazione spese R+S | – | – | 68,4 % |
+| ζ1 | – | 34,0 % | 33,6 % |
+| ζ2 | – | 31,6 % | 34,5 % |
+| Ponderazione spese R+S | – | 68,4 % | 65,5 % |
 
 ## 4. Continuazione dell’applicazione dei fattori beta negli anni di calcolo 2017–2024
 
@@ -1132,7 +1127,7 @@ I fattori zeta servono a ponderare gli utili delle persone giuridiche nel potenz
 |---|---|---|---|---|---|
 | [Bild] | 0 % | 20 % | 40 % | 60 % | 80 % |
 
-- **4.3** **Fattori beta nel periodo di transizione:**
+- 4.3 Fattori beta nel periodo di transizione:
 
 |  | Fattore di base β* | Fattore <br>di supplemento | Fattore β |
 |---|---|---|---|
@@ -1140,37 +1135,37 @@ I fattori zeta servono a ponderare gli utili delle persone giuridiche nel potenz
 | Società di domicilio | 9.9 % | 2.5 % | 12.4 % |
 | Società miste | 10.0 % | 2.5 % | 12.5 % |
 
-## 5. Valori cantonali per l’anno di riferimento 2024
+## 5. Valori cantonali per l’anno di riferimento 2025
 
-| Cantone | Utili determinanti delle persone giuridiche <br>(in 1000 fr.) |
+| Cantone | Utili determinanti delle persone giuridiche<br>(in 1000 fr.) |
 |---|---|
-| Zurigo | 14 495 404 |
-| Berna | 5 575 086 |
-| Lucerna | 3 235 776 |
-| Uri | 156 650 |
-| Svitto | 1 530 169 |
-| Obvaldo | 238 471 |
-| Nidvaldo | 436 683 |
-| Glarona | 196 447 |
-| Zugo | 4 671 541 |
-| Friburgo | 1 635 447 |
-| Soletta | 1 022 808 |
-| Basilea Città | 3 707 085 |
-| Basilea Campagna | 1 537 285 |
-| Sciaffusa | 986 888 |
-| Appenzello Esterno | 312 613 |
-| Appenzello Interno | 116 429 |
-| San Gallo | 3 446 686 |
-| Grigioni | 840 836 |
-| Argovia | 2 680 720 |
-| Turgovia | 1 316 393 |
-| Ticino | 1 953 401 |
-| Vaud | 6 067 625 |
-| Vallese | 982 380 |
-| Neuchâtel | 1 022 756 |
-| Ginevra | 6 125 229 |
-| Giura | 407 035 |
-| Totale Cantoni | 64 697 843 |
+| Zurigo | 10 891 580 |
+| Berna | 4 036 354 |
+| Lucerna | 2 747 618 |
+| Uri | 120 651 |
+| Svitto | 1 360 137 |
+| Obvaldo | 191 568 |
+| Nidvaldo | 333 854 |
+| Glarona | 153 555 |
+| Zugo | 4 517 153 |
+| Friburgo | 1 400 737 |
+| Soletta | 797 718 |
+| Basilea Città | 3 534 213 |
+| Basilea Campagna | 1 289 407 |
+| Sciaffusa | 1 001 158 |
+| Appenzello Esterno | 240 955 |
+| Appenzello Interno | 91 782 |
+| San Gallo | 2 549 007 |
+| Grigioni | 706 028 |
+| Argovia | 1 966 528 |
+| Turgovia | 1 080 495 |
+| Ticino | 1 407 858 |
+| Vaud | 5 299 123 |
+| Vallese | 748 506 |
+| Neuchâtel | 699 730 |
+| Ginevra | 5 604 426 |
+| Giura | 334 496 |
+| Totale Cantoni | 53 104 638 |
 
 Allegato 7
 
@@ -1178,37 +1173,37 @@ Allegato 7
 
 # Riparti fiscali determinanti dell’imposta federale diretta
 
-Valori cantonali per l’anno di riferimento 2024
+Valori cantonali per l’anno di riferimento 2025
 
-| Cantone | Riparti fiscali determinanti dell’imposta <br>federale diretta (in 1000 fr.) |
+| Cantone | Riparti fiscali determinanti dell’imposta<br>federale diretta (in 1000 fr.) |
 |---|---|
-| Zurigo | 11 538 |
-| Berna | –371 330 |
-| Lucerna | –56 496 |
-| Uri | 882 |
-| Svitto | –9 340 |
-| Obvaldo | 2 203 |
-| Nidvaldo | –4 445 |
-| Glarona | 5 525 |
-| Zugo | –35 931 |
-| Friburgo | –52 029 |
-| Solothurn | 33 544 |
-| Basilea Città | –99 534 |
-| Basilea Campagna | –9 955 |
-| Sciaffusa | 17 456 |
-| Appenzello Esterno | –910 |
-| Appenzello Interno | 425 |
-| San Gallo | 13 236 |
-| Grigioni | 94 200 |
-| Argovia | 163 126 |
-| Turgovia | 4 967 |
-| Ticino | 58 018 |
-| Vaud | –54 907 |
-| Vallese | 114 216 |
-| Neuchâtel | 189 570 |
-| Ginevra | 69 096 |
-| Giura | 13 231 |
-| Totale Cantoni | 96 357 |
+| Zurigo | –26 784 |
+| Berna | –351 292 |
+| Lucerna | –42 812 |
+| Uri | –358 |
+| Svitto | –10 124 |
+| Obvaldo | –604 |
+| Nidvaldo | –14 127 |
+| Glarona | 5 661 |
+| Zugo | 342 |
+| Friburgo | –38 039 |
+| Soletta | 20 608 |
+| Basilea Città | –48 376 |
+| Basilea Campagna | –15 717 |
+| Sciaffusa | 16 533 |
+| Appenzello Esterno | –7 821 |
+| Appenzello Interno | 272 |
+| San Gallo | 13 171 |
+| Grigioni | 95 374 |
+| Argovia | 80 933 |
+| Turgovia | 4 007 |
+| Ticino | 63 714 |
+| Vaud | –20 741 |
+| Vallese | 112 305 |
+| Neuchâtel | 150 656 |
+| Ginevra | 45 465 |
+| Giura | 12 216 |
+| Totale Cantoni | 44 463 |
 
 Allegato 7a
 
@@ -1236,50 +1231,50 @@ Allegato 7a
 
 [Bild]
 
-## 3. Valori parametrici per l’anno di riferimento 2024
+## 3. Valori parametrici per l’anno di riferimento 2025
 
 | Parametro | Valore |
 |---|---|
-| [Bild] | 9 594 |
-| [Bild] | 86.5 |
+| sseCH | 9 768 |
+| M | 86.5 |
 
 ## 4. Commento del calcolo
 
 - 4.1 Il calcolo si fonda sul valore dell’indice delle risorse. Se l’indice delle risorse è inferiore a 70 punti, l’importo di compensazione è fissato in modo che, dopo la perequazione, il Cantone raggiunga esattamente la dotazione minima garantita *M*.
 - 4.2 Se l’indice delle risorse è superiore a 70 punti, l’indice risultante dopo la perequazione aumenta progressivamente. Se l’indice delle risorse corrisponde esattamente a 70 punti, l’aumento di un’unità del gettito fiscale standardizzato deve ridurre l’importo di compensazione del 90 per cento di questa unità (prelievo marginale). L’entità della progressione è definita dai parametri *p* e *t*, che dipendono dalla quota della dotazione minima garantita *M*, dal limite di 70 punti da cui inizia la progressione e da un tasso di prelievo marginale del 90 per cento.
 
-## 5. Versamento per l’anno 2024
+## 5. Versamento per l’anno 2025
 
-| Cantone | Indice delle <br>risorse |  | Perequazione delle risorse in franchi |  |
+| Cantone | Indice delle<br>risorse | Perequazione delle risorse in franchi |  |  |
 |---|---|---|---|---|
 |  |  | orizzontale | verticale | totale |
-| Zurigo | 121.2 | 0 | 0 | 0 |
-| Berna | 75.0 | –491 105 240 | –736 657 861 | –1 227 763 101 |
-| Lucerna | 92.3 | –28 293 587 | –42 440 381 | –70 733 968 |
-| Uri | 70.6 | –22 589 398 | –33 884 098 | –56 473 496 |
-| Svitto | 177.3 | 0 | 0 | 0 |
-| Obvaldo | 109.9 | 0 | 0 | 0 |
-| Nidvaldo | 159.5 | 0 | 0 | 0 |
-| Glarona | 72.5 | –22 453 481 | –33 680 222 | –56 133 703 |
-| Zugo | 267.5 | 0 | 0 | 0 |
-| Friburgo | 71.6 | –186 061 245 | –279 091 867 | –465 153 112 |
-| Soletta | 71.9 | –157 667 191 | –236 500 786 | –394 167 977 |
-| Basilea Città | 155.9 | 0 | 0 | 0 |
-| Basilea Campagna | 98.3 | –1 639 185 | –2 458 778 | –4 097 963 |
-| Sciaffusa | 100.0 | –300 | –450 | –750 |
-| Appenzello Esterno | 85.5 | –10 678 045 | –16 017 067 | –26 695 112 |
-| Appenzello Interno | 104.2 | 0 | 0 | 0 |
-| San Gallo | 82.7 | –131 638 569 | –197 457 854 | –329 096 423 |
-| Grigioni | 86.5 | –35 444 258 | –53 166 387 | –88 610 645 |
-| Argovia | 81.8 | –191 743 536 | –287 615 304 | –479 358 840 |
-| Turgovia | 81.7 | –79 151 940 | –118 727 910 | –197 879 850 |
-| Ticino | 91.9 | –26 340 949 | –39 511 423 | –65 852 372 |
-| Vaud | 99.7 | –250 678 | –376 016 | –626 694 |
-| Vallese | 65.2 | –288 008 536 | –432 012 804 | –720 021 340 |
-| Neuchâtel | 76.9 | –73 327 884 | –109 991 826 | –183 319 710 |
-| Ginevra | 140.0 | 0 | 0 | 0 |
-| Giura | 66.4 | –56 807 868 | –85 211 801 | –142 019 669 |
-| Totale Cantoni | 100.0 | –1 803 201 890 | –2 704 802 835 | –4 508 004 725 |
+| Zurigo | 119.0 | 0 | 0 | 0 |
+| Berna | 73.6 | –547 463 353 | –821 195 030 | –1 368 658 383 |
+| Lucerna | 92.5 | –27 977 064 | –41 965 596 | –69 942 660 |
+| Uri | 70.6 | –23 168 397 | –34 752 596 | –57 920 993 |
+| Svitto | 184.5 | 0 | 0 | 0 |
+| Obvaldo | 110.9 | 0 | 0 | 0 |
+| Nidvaldo | 159.8 | 0 | 0 | 0 |
+| Glarona | 72.1 | –23 486 802 | –35 230 202 | –58 717 004 |
+| Zugo | 280.7 | 0 | 0 | 0 |
+| Friburgo | 71.9 | –188 302 395 | –282 453 592 | –470 755 987 |
+| Soletta | 71.8 | –162 450 537 | –243 675 806 | –406 126 343 |
+| Basilea Città | 160.6 | 0 | 0 | 0 |
+| Basilea Campagna | 98.8 | –971 291 | –1 456 937 | –2 428 228 |
+| Sciaffusa | 103.4 | 0 | 0 | 0 |
+| Appenzello Esterno | 85.8 | –10 569 689 | –15 854 534 | –26 424 223 |
+| Appenzello Interno | 105.4 | 0 | 0 | 0 |
+| San Gallo | 80.7 | –161 512 066 | –242 268 099 | –403 780 165 |
+| Grigioni | 89.6 | –23 414 959 | –35 122 439 | –58 537 398 |
+| Argovia | 80.8 | –216 275 041 | –324 412 561 | –540 687 602 |
+| Turgovia | 81.6 | –81 909 092 | –122 863 638 | –204 772 730 |
+| Ticino | 90.4 | –35 115 218 | –52 672 826 | –87 788 044 |
+| Vaud | 100.0 | 0 | 0 | 0 |
+| Vallese | 66.4 | –279 773 060 | –419 659 590 | –699 432 650 |
+| Neuchâtel | 73.6 | –92 763 333 | –139 145 000 | –231 908 333 |
+| Ginevra | 143.9 | 0 | 0 | 0 |
+| Giura | 65.6 | –60 354 489 | –90 531 733 | –150 886 222 |
+| Totale Cantoni | 100.0 | –1 935 506 786 | –2 903 260 179 | –4 838 766 965 |
 
 Allegato 8
 
@@ -1289,15 +1284,11 @@ Allegato 8
 
 ## 1. Definizione delle variabili e dei parametri
 
-A contributo complessivo dei Cantoni finanziariamente forti
-
-A<sub>q</sub> contributo di un Cantone finanziariamente forte *q*
-
-e<sub>q</sub> media della popolazione residente permanente e non permanente media di un Cantone finanziariamente forte q durante gli anni di calcolo
-
-RI<sub>q</sub> indice delle risorse di un Cantone finanziariamente forte *q*
-
-n numero di Cantoni finanziariamente forti
+- A contributo complessivo dei Cantoni finanziariamente forti
+- A<sub>q</sub> contributo di un Cantone finanziariamente forte *q*
+- e<sub>q</sub> media della popolazione residente permanente e non permanente media di un Cantone finanziariamente forte q durante gli anni di calcolo
+- RI<sub>q</sub> indice delle risorse di un Cantone finanziariamente forte *q*
+- n numero di Cantoni finanziariamente forti
 
 ## 2. Calcolo
 
@@ -1313,37 +1304,37 @@ Per determinare il contributo di un Cantone finanziariamente forte q, il suo ind
 
 Ne risulta la quota dei Cantoni finanziariamente forti al contributo globale, A.
 
-## 4. Contributo per l’anno 2024
+## 4. Contributo per l’anno 2025
 
-| Cantone | Indice delle risorse | Contributi <br>in franchi |
+| Cantone | Indice delle risorse | Contributi<br>in franchi |
 |---|---|---|
-| Zurigo | 121.2 | 582 784 556 |
-| Berna | 75.0 | 0 |
-| Lucerna | 92.3 | 0 |
+| Zurigo | 119.0 | 546 363 165 |
+| Berna | 73.6 | 0 |
+| Lucerna | 92.5 | 0 |
 | Uri | 70.6 | 0 |
-| Svitto | 177.3 | 221 620 237 |
-| Obvaldo | 109.9 | 6 775 175 |
-| Nidvaldo | 159.5 | 46 137 214 |
-| Glarona | 72.5 | 0 |
-| Zugo | 267.5 | 385 829 747 |
-| Friburgo | 71.6 | 0 |
-| Soletta | 71.9 | 0 |
-| Basilea Città | 155.9 | 198 029 144 |
-| Basilea Campagna | 98.3 | 0 |
-| Sciaffusa | 100.0 | 0 |
-| Appenzello Esterno | 85.5 | 0 |
-| Appenzello Interno | 104.2 | 1 207 938 |
-| San Gallo | 82.7 | 0 |
-| Grigioni | 86.5 | 0 |
-| Argovia | 81.8 | 0 |
-| Turgovia | 81.7 | 0 |
-| Ticino | 91.9 | 0 |
-| Vaud | 99.7 | 0 |
-| Vallese | 65.2 | 0 |
-| Neuchâtel | 76.9 | 0 |
-| Ginevra | 140.0 | 360 817 879 |
-| Giura | 66.4 | 0 |
-| Totale Cantoni | 100.0 | 1 803 201 890 |
+| Svitto | 184.5 | 253 858 705 |
+| Obvaldo | 110.9 | 7 750 697 |
+| Nidvaldo | 159.8 | 48 362 591 |
+| Glarona | 72.1 | 0 |
+| Zugo | 280.7 | 434 854 926 |
+| Friburgo | 71.9 | 0 |
+| Soletta | 71.8 | 0 |
+| Basilea Città | 160.6 | 223 276 280 |
+| Basilea Campagna | 98.8 | 0 |
+| Sciaffusa | 103.4 | 5 283 633 |
+| Appenzello Esterno | 85.8 | 0 |
+| Appenzello Interno | 105.4 | 1 630 738 |
+| San Gallo | 80.7 | 0 |
+| Grigioni | 89.6 | 0 |
+| Argovia | 80.8 | 0 |
+| Turgovia | 81.6 | 0 |
+| Ticino | 90.4 | 0 |
+| Vaud | 100.0 | 357 391 |
+| Vallese | 66.4 | 0 |
+| Neuchâtel | 73.6 | 0 |
+| Ginevra | 143.9 | 413 768 660 |
+| Giura | 65.6 | 0 |
+| Totale Cantoni | 100.0 | 1 935 506 786 |
 
 Allegato 9
 
@@ -1353,11 +1344,9 @@ Allegato 10
 
 # Definizione del concetto di territorio dell’agglomerato principale e di base dei dati
 
-Nell’ambito della compensazione dell’aggravio geotopografico si considerano territorio dell’agglomerato principale i quartieri contigui con una popolazione minima di 200 persone.
-
-La base dei dati è costituita dai dati per ettaro del censimento.
-
-Sono considerati quartieri contigui gli ettari abitati limitrofi.
+- 1. Nell’ambito della compensazione dell’aggravio geotopografico si considerano territorio dell’agglomerato principale i quartieri contigui con una popolazione minima di 200 persone.
+- 2. La base dei dati è costituita dai dati per ettaro del censimento.
+- 3. Sono considerati quartieri contigui gli ettari abitati limitrofi.
 
 Allegato 11
 
@@ -1365,38 +1354,38 @@ Allegato 12
 
 (art. 33)
 
-# Compensazione dell’aggravio geotopografico: versamenti di compensazione 2024
+# Compensazione dell’aggravio geotopografico: versamenti di compensazione 2025
 
-| Cantone |  |  | Importi di compensazione in franchi |  |  |
+| Cantone | Importi di compensazione in franchi |  |  |  |  |
 |---|---|---|---|---|---|
-|  | Altitudine degli <br>insediamenti | Declività <br>del terreno | Struttura <br>dell’insediamento | Bassa densità <br>demografica | Totale |
+|  | Altitudine degli<br>insediamenti | Declività<br>del terreno | Struttura<br>dell’insediamento | Bassa densità<br>demografica | Totale |
 | Zurigo | 0 | 0 | 0 | 0 | 0 |
-| Berna | 2 059 355 | 1 199 345 | 22 144 396 | 4 419 897 | 29 822 993 |
-| Lucerna | 0 | 0 | 5 874 062 | 0 | 5 874 062 |
-| Uri | 572 696 | 5 954 088 | 1 681 555 | 3 946 385 | 12 154 725 |
-| Svitto | 2 669 995 | 2 182 423 | 1 592 479 | 589 126 | 7 034 023 |
-| Obvaldo | 537 786 | 2 971 591 | 1 533 204 | 1 352 292 | 6 394 872 |
-| Nidvaldo | 0 | 546 714 | 624 960 | 299 611 | 1 471 285 |
-| Glarona | 0 | 3 436 393 | 0 | 2 147 849 | 5 584 243 |
+| Berna | 2 115 617 | 1 215 606 | 22 381 530 | 4 582 683 | 30 295 435 |
+| Lucerna | 0 | 0 | 5 824 200 | 0 | 5 824 200 |
+| Uri | 587 701 | 6 036 076 | 1 698 002 | 3 995 669 | 12 317 449 |
+| Svitto | 2 705 837 | 2 223 216 | 1 666 083 | 599 002 | 7 194 139 |
+| Obvaldo | 569 869 | 3 006 580 | 1 612 856 | 1 370 273 | 6 559 579 |
+| Nidvaldo | 0 | 551 146 | 706 160 | 300 548 | 1 557 853 |
+| Glarona | 0 | 3 477 237 | 66 331 | 2 175 899 | 5 719 467 |
 | Zugo | 0 | 0 | 0 | 0 | 0 |
-| Friburgo | 2 302 536 | 0 | 6 675 441 | 497 994 | 9 475 972 |
+| Friburgo | 2 408 819 | 0 | 6 916 798 | 472 038 | 9 797 655 |
 | Soletta | 0 | 0 | 0 | 0 | 0 |
 | Basilea Città | 0 | 0 | 0 | 0 | 0 |
 | Basilea Campagna | 0 | 0 | 0 | 0 | 0 |
 | Sciaffusa | 0 | 0 | 0 | 0 | 0 |
-| Appenzello Esterno | 19 036 887 | 195 703 | 2 347 639 | 0 | 21 580 229 |
-| Appenzello Interno | 5 664 949 | 387 512 | 3 120 670 | 416 563 | 9 589 695 |
-| San Gallo | 0 | 0 | 2 057 680 | 0 | 2 057 680 |
-| Grigioni | 40 486 621 | 66 289 826 | 9 398 894 | 26 937 032 | 143 112 373 |
+| Appenzello Esterno | 19 443 621 | 198 398 | 2 413 302 | 0 | 22 055 321 |
+| Appenzello Interno | 5 687 374 | 390 537 | 2 970 118 | 423 502 | 9 471 531 |
+| San Gallo | 0 | 0 | 2 186 367 | 0 | 2 186 367 |
+| Grigioni | 41 007 883 | 67 202 638 | 10 236 545 | 27 281 512 | 145 728 578 |
 | Argovia | 0 | 0 | 0 | 0 | 0 |
-| Turgovia | 0 | 0 | 3 507 048 | 0 | 3 507 048 |
-| Ticino | 0 | 10 437 840 | 0 | 5 026 367 | 15 464 207 |
-| Vaud | 141 727 | 0 | 0 | 0 | 141 727 |
-| Vallese | 31 105 267 | 30 921 084 | 851 545 | 15 568 773 | 78 446 670 |
-| Neuchâtel | 21 112 278 | 2 170 593 | 142 835 | 0 | 23 425 707 |
+| Turgovia | 0 | 0 | 3 201 669 | 0 | 3 201 669 |
+| Ticino | 0 | 10 581 623 | 0 | 5 113 967 | 15 695 591 |
+| Vaud | 133 900 | 0 | 0 | 0 | 133 900 |
+| Vallese | 31 559 988 | 31 383 278 | 497 706 | 15 735 254 | 79 176 226 |
+| Neuchâtel | 21 232 994 | 2 200 483 | 169 171 | 0 | 23 602 648 |
 | Ginevra | 0 | 0 | 0 | 0 | 0 |
-| Giura | 1 003 017 | 0 | 1 794 147 | 2 144 668 | 4 941 832 |
-| Totale Cantoni | 126 693 114 | 126 693 114 | 63 346 557 | 63 346 557 | 380 079 343 |
+| Giura | 1 013 213 | 0 | 1 686 571 | 2 183 061 | 4 882 846 |
+| Totale Cantoni | 128 466 818 | 128 466 818 | 64 233 409 | 64 233 409 | 385 400 454 |
 
 Allegato 13
 
@@ -1450,12 +1439,12 @@ dove
 - λZS Valore proprio massimo della matrice di correlazione degli indicatori parziali standardizzati
 - xZS Vettore proprio del valore proprio λZS
 
-e) Fattori di ponderazione per l’anno 2024:
+e) Fattori di ponderazione per l’anno 2025:
 
-| μ<sub>ZSA</sub> | 0.56 |
+| μ<sub>ZSA</sub> | 0.55 |
 |---|---|
-| μ<sub>ZSS</sub> | 0.03 |
-| μ<sub>ZSI</sub> | 0.55 |
+| μ<sub>ZSS</sub> | –0.01 |
+| μ<sub>ZSI</sub> | 0.56 |
 
 Allegato 14
 
@@ -1509,7 +1498,7 @@ dove
 - λ<sub>ZF</sub> Valore proprio massimo della matrice di correlazione degli indicatori parziali standardizzati
 - x<sub>ZF</sub> Vettore proprio del valore proprio λ<sub>ZF</sub>
 
-e) Fattori di ponderazione per l’anno 2024:
+e) Fattori di ponderazione per l’anno 2025:
 
 | μ<sub>ZFG</sub> | 0.48 |
 |---|---|
@@ -1536,12 +1525,12 @@ Allegato 15
 
 (art. 40)
 
-# Compensazione dell’aggravio sociodemografico: versamenti di compensazione 2024
+# Compensazione dell’aggravio sociodemografico: versamenti di compensazione 2025
 
-| Cantone |  | Importi di compensazione in franchi |  |
+| Cantone | Importi di compensazione in franchi |  |  |
 |---|---|---|---|
-|  | Oneri speciali dovuti <br>alla struttura demografica | Oneri speciali <br>delle città polo | Totale |
-| Zurigo | 33 545 920 | 97 906 544 | 131 452 464 |
+|  | Oneri speciali dovuti alla<br>struttura demografica | Oneri speciali<br>delle città polo | Totale |
+| Zurigo | 37 510 639 | 99 450 560 | 136 961 199 |
 | Berna | 0 | 0 | 0 |
 | Lucerna | 0 | 0 | 0 |
 | Uri | 0 | 0 | 0 |
@@ -1549,12 +1538,12 @@ Allegato 15
 | Obvaldo | 0 | 0 | 0 |
 | Nidvaldo | 0 | 0 | 0 |
 | Glarona | 0 | 0 | 0 |
-| Zugo | 3 784 024 | 0 | 3 784 024 |
-| Friburgo | 511 131 | 0 | 511 131 |
-| Soletta | 9 372 030 | 0 | 9 372 030 |
-| Basilea Città | 42 034 747 | 24 477 534 | 66 512 281 |
+| Zugo | 4 579 633 | 0 | 4 579 633 |
+| Friburgo | 2 279 785 | 0 | 2 279 785 |
+| Soletta | 10 649 266 | 0 | 10 649 266 |
+| Basilea Città | 37 461 005 | 24 456 647 | 61 917 652 |
 | Basilea Campagna | 0 | 0 | 0 |
-| Sciaffusa | 0 | 0 | 0 |
+| Sciaffusa | 83 746 | 0 | 83 746 |
 | Appenzello Esterno | 0 | 0 | 0 |
 | Appenzello Interno | 0 | 0 | 0 |
 | San Gallo | 0 | 0 | 0 |
@@ -1562,12 +1551,12 @@ Allegato 15
 | Argovia | 0 | 0 | 0 |
 | Turgovia | 0 | 0 | 0 |
 | Ticino | 0 | 0 | 0 |
-| Vaud | 116 985 807 | 5 167 994 | 122 153 801 |
-| Vallese | 8 420 585 | 0 | 8 420 585 |
-| Neuchâtel | 12 476 367 | 0 | 12 476 367 |
-| Ginevra | 119 588 951 | 45 807 709 | 165 396 660 |
+| Vaud | 118 170 263 | 5 357 055 | 123 527 318 |
+| Vallese | 10 126 240 | 0 | 10 126 240 |
+| Neuchâtel | 11 431 173 | 0 | 11 431 173 |
+| Ginevra | 117 975 219 | 45 869 223 | 163 844 442 |
 | Giura | 0 | 0 | 0 |
-| Totale Cantoni | 346 719 562 | 173 359 781 | 520 079 343 |
+| Totale Cantoni | 350 266 969 | 175 133 485 | 525 400 454 |
 
 Allegato 16
 
@@ -1633,7 +1622,7 @@ Allegato 17
 
 # Rapporto sull’efficacia
 
-## Criteri e ordini di grandezza per la valutazione dell’efficacia
+**Criteri e ordini di grandezza per la valutazione dell’efficacia**
 
 - – Rapporto tra i trasferimenti a destinazione vincolata e i trasferimenti a destinazione libera dalla Confederazione ai Cantoni
 - – Trasferimenti dai Cantoni alla Confederazione
@@ -1766,40 +1755,40 @@ Il fattore ε e i Cantoni *z* sono stabiliti con un processo iterativo.
 | Giura | 66.5 | -2.4 % | 3.7 % | 6.1 % | 19 387 554 |
 | Totale Cantoni | 100.0 |  |  |  | 430 454 285 |
 
-## 7. Contributi per l’anno 2024: appuramento del diritto sulla base dell’indice delle risorse 2024
+## 7. Contributi per l’anno 2025: appuramento del diritto sulla base dell’indice delle risorse 2025
 
 + = Aggravio; – = Sgravio dei Cantoni
 
-| Cantone | Indice delle <br>risorse |  | Compensazione dei casi di rigore appurata in franchi |  |
+| Cantone | Indice delle<br>risorse | Compensazione dei casi di rigore appurata in franchi |  |  |
 |---|---|---|---|---|
 |  |  | Versamento | Contributo | Saldo |
-| Zurigo | 121.2 | 0 | 10 845 139 | 10 845 139 |
-| Berna | 75.0 | –28 674 063 | 8 461 940 | –20 212 123 |
-| Lucerna | 92.3 | –13 030 638 | 3 068 103 | –9 962 535 |
-| Uri | 70.6 | 0 | 307 554 | 307 554 |
-| Svitto | 177.3 | 0 | 1 135 405 | 1 135 405 |
-| Obvaldo | 109.9 | 0 | 285 732 | 285 732 |
-| Nidvaldo | 159.5 | 0 | 327 724 | 327 724 |
-| Glarona | 72.5 | –4 492 816 | 340 438 | –4 152 378 |
-| Zugo | 267.5 | 0 | 871 808 | 871 808 |
-| Friburgo | 71.6 | –75 504 016 | 2 106 692 | –73 397 324 |
-| Soletta | 71.9 | 0 | 2 155 006 | 2 155 006 |
-| Basilea Città | 155.9 | 0 | 1 709 646 | 1 709 646 |
-| Basilea Campagna | 98.3 | 0 | 2 283 650 | 2 283 650 |
-| Sciaffusa | 100.0 | 0 | 650 940 | 650 940 |
-| Appenzello Esterno | 85.5 | 0 | 474 277 | 474 277 |
-| Appenzello Interno | 104.2 | 0 | 129 988 | 129 988 |
-| San Gallo | 82.7 | 0 | 3 983 302 | 3 983 302 |
-| Grigioni | 86.5 | 0 | 1 675 147 | 1 675 147 |
-| Argovia | 81.8 | 0 | 4 802 090 | 4 802 090 |
-| Turgovia | 81.7 | 0 | 2 020 431 | 2 020 431 |
-| Ticino | 91.9 | 0 | 2 727 137 | 2 727 137 |
-| Vaud | 99.7 | 0 | 5 580 277 | 5 580 277 |
-| Vallese | 65.2 | 0 | 2 425 379 | 2 425 379 |
-| Neuchâtel | 76.9 | –59 858 000 | 1 480 226 | –58 377 774 |
-| Ginevra | 140.0 | 0 | 3 626 436 | 3 626 436 |
-| Giura | 66.4 | –10 663 155 | 599 762 | –10 063 393 |
-| Totale Cantoni | 100.0 | –192 222 688 | 64 074 229 | –128 148 459 |
+| Zurigo | 119.0 | 0 | 9 859 217 | 9 859 217 |
+| Berna | 73.6 | –26 067 330 | 7 692 673 | –18 374 657 |
+| Lucerna | 92.5 | –11 846 034 | 2 789 185 | –9 056 849 |
+| Uri | 70.6 | 0 | 279 595 | 279 595 |
+| Svitto | 184.5 | 0 | 1 032 186 | 1 032 186 |
+| Obvaldo | 110.9 | 0 | 259 756 | 259 756 |
+| Nidvaldo | 159.8 | 0 | 297 931 | 297 931 |
+| Glarona | 72.1 | –4 084 379 | 309 489 | –3 774 890 |
+| Zugo | 280.7 | 0 | 792 552 | 792 552 |
+| Friburgo | 71.9 | –68 640 015 | 1 915 174 | –66 724 841 |
+| Soletta | 71.8 | 0 | 1 959 097 | 1 959 097 |
+| Basilea Città | 160.6 | 0 | 1 554 224 | 1 554 224 |
+| Basilea Campagna | 98.8 | 0 | 2 076 045 | 2 076 045 |
+| Sciaffusa | 103.4 | 0 | 591 764 | 591 764 |
+| Appenzello Esterno | 85.8 | 0 | 431 161 | 431 161 |
+| Appenzello Interno | 105.4 | 0 | 118 171 | 118 171 |
+| San Gallo | 80.7 | 0 | 3 621 184 | 3 621 184 |
+| Grigioni | 89.6 | 0 | 1 522 861 | 1 522 861 |
+| Argovia | 80.8 | 0 | 4 365 536 | 4 365 536 |
+| Turgovia | 81.6 | 0 | 1 836 756 | 1 836 756 |
+| Ticino | 90.4 | 0 | 2 479 215 | 2 479 215 |
+| Vaud | 100.0 | 0 | 5 072 979 | 5 072 979 |
+| Vallese | 66.4 | 0 | 2 204 890 | 2 204 890 |
+| Neuchâtel | 73.6 | –54 416 363 | 1 345 660 | –53 070 703 |
+| Ginevra | 143.9 | 0 | 3 296 760 | 3 296 760 |
+| Giura | 65.6 | –9 693 777 | 545 238 | –9 148 539 |
+| Totale Cantoni | 100.0 | –174 747 898 | 58 249 299 | –116 498 599 |
 
 Allegato 19
 
@@ -1812,37 +1801,37 @@ Allegato 19
 - 1.1 Hanno diritto ai versamenti di compensazione tutti i Cantoni che negli anni compresi tra il 2021 e l’attuale anno di riferimento non hanno mai raggiunto un indice delle risorse maggiore o uguale a 100 punti.
 - 1.2 Tutti i Cantoni che hanno diritto ai versamenti di compensazione ricevono negli anni 2021–2025 un contributo uniforme per abitante. Questo contributo è calcolato in modo che la somma totale corrisponda ai mezzi finanziari di cui all’articolo 19*c* capoverso 2 LPFC.
 
-## 2. Contributi per l’anno 2024
+## 2. Contributi per l’anno 2025
 
-| Cantone | Popolazione <br>determinante | Misure di attenuazione <br>in franchi |
+| Cantone | Popolazione<br>determinante | Misure di attenuazione<br>in franchi |
 |---|---|---|
 | Zurigo | 0 | 0 |
-| Berna | 1 043 168 | 24 043 186 |
-| Lucerna | 414 145 | 9 545 312 |
-| Uri | 36 918 | 850 891 |
+| Berna | 1 046 974 | 16 249 654 |
+| Lucerna | 417 392 | 6 478 162 |
+| Uri | 37 056 | 575 134 |
 | Svitto | 0 | 0 |
 | Obvaldo | 0 | 0 |
 | Nidvaldo | 0 | 0 |
-| Glarona | 40 847 | 941 459 |
+| Glarona | 41 058 | 637 242 |
 | Zugo | 0 | 0 |
-| Friburgo | 321 956 | 7 420 518 |
-| Soletta | 276 439 | 6 371 439 |
+| Friburgo | 325 470 | 5 051 481 |
+| Soletta | 278 410 | 4 321 085 |
 | Basilea Città | 0 | 0 |
-| Basilea Campagna | 290 430 | 6 693 899 |
-| Sciaffusa | 82 901 | 1 910 722 |
-| Appenzello Esterno | 55 416 | 1 277 230 |
+| Basilea Campagna | 291 882 | 4 530 186 |
+| Sciaffusa | 0 | 0 |
+| Appenzello Esterno | 55 486 | 861 175 |
 | Appenzello Interno | 0 | 0 |
-| San Gallo | 512 156 | 11 804 285 |
-| Grigioni | 205 848 | 4 744 429 |
-| Argovia | 686 825 | 15 830 113 |
-| Turgovia | 279 920 | 6 451 662 |
-| Ticino | 355 030 | 8 182 804 |
+| San Gallo | 515 450 | 8 000 080 |
+| Grigioni | 206 404 | 3 203 504 |
+| Argovia | 694 710 | 10 782 306 |
+| Turgovia | 283 003 | 4 392 366 |
+| Ticino | 354 247 | 5 498 117 |
 | Vaud | 0 | 0 |
-| Vallese | 352 781 | 8 130 972 |
-| Neuchâtel | 177 977 | 4 102 048 |
+| Vallese | 355 492 | 5 517 451 |
+| Neuchâtel | 177 572 | 2 756 017 |
 | Ginevra | 0 | 0 |
-| Giura | 73 716 | 1 699 031 |
-| Totale Cantoni | 5 206 472 | 120 000 000 |
+| Giura | 73 840 | 1 146 040 |
+| Totale Cantoni | 5 154 443 | 80 000 000 |
 
 Allegato 20
 
@@ -1872,122 +1861,122 @@ Allegato 20
 
 [Bild]
 
-- 2.5 Se la somma del gettito fiscale standardizzato per abitante del Cantone *r* nel 2023 <sub>[Bild]</sub> e dei versamenti di compensazione per abitante nell’attuale anno di riferimento <sub>[Bild]</sub> è inferiore al valore mirato del contributo complementare, <sub>[Bild]</sub>, il contributo complementare per abitante <sub>[Bild]</sub> corrisponde alla differenza tra tale somma e il valore mirato. In caso contrario, il contributo complementare è uguale a zero.
+- 2.5 Se la somma del gettito fiscale standardizzato per abitante del Cantone <sub>[Bild]</sub> nel 2023 <sub>[Bild]</sub> e dei versamenti di compensazione per abitante nell’attuale anno di riferimento <sub>[Bild]</sub> è inferiore al valore mirato del contributo complementare, <sub>[Bild]</sub>, il contributo complementare per abitante <sub>[Bild]</sub> corrisponde alla differenza tra tale somma e il valore mirato. In caso contrario, il contributo complementare è uguale a zero.
 
 [Bild]
 
 - 2.6 Il limite del contributo complementare, <sub>[Bild]</sub>, è stabilito annualmente in modo che il totale dei contributi di tutti i Cantoni ammonti esattamente a 180 milioni di franchi.
 
-## 3. Contributi per l’anno 2024
+## 3. Contributi per l’anno 2025
 
-| Cantone | Contributo complementare <br>in franchi |
+| Cantone | Contributo complementare<br>in franchi |
 |---|---|
 | Zurigo | 0 |
 | Berna | 0 |
 | Lucerna | 0 |
-| Uri | 1 445 726 |
+| Uri | 0 |
 | Svitto | 0 |
 | Obvaldo | 0 |
 | Nidvaldo | 0 |
-| Glarona | 377 843 |
+| Glarona | 0 |
 | Zugo | 0 |
-| Friburgo | 61 108 748 |
-| Soletta | 42 771 397 |
+| Friburgo | 49 922 816 |
+| Soletta | 24 238 874 |
 | Basilea Città | 0 |
 | Basilea Campagna | 0 |
 | Sciaffusa | 0 |
 | Appenzello Esterno | 0 |
 | Appenzello Interno | 0 |
 | San Gallo | 0 |
-| Grigioni | 0 |
+| Grigioni | 20 052 360 |
 | Argovia | 0 |
 | Turgovia | 0 |
 | Ticino | 0 |
 | Vaud | 0 |
-| Vallese | 71 484 522 |
+| Vallese | 85 785 950 |
 | Neuchâtel | 0 |
 | Ginevra | 0 |
-| Giura | 2 811 764 |
+| Giura | 0 |
 | Totale Cantoni | 180 000 000 |
 
 [^1]: RS 613.2
-[^2]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
-[^3]: Abrogata dal n. I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2024 (RU 2019 3823).
-[^4]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
-[^5]: Abrogato dal n. I dell’O del 30 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3809).
-[^6]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
-[^7]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
-[^8]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^2]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
+[^3]: Abrogata dalla cifra I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2024 (RU 2019 3823).
+[^4]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
+[^5]: Abrogato dalla cifra I dell’O del 30 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3809).
+[^6]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
+[^7]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
+[^8]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
 [^9]: RS 431.012.1
 [^10]: RS 642.11
-[^11]: Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
+[^11]: Introdotto dalla cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
 [^12]: RS 642.11
-[^13]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^13]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
 [^14]: RS 642.11
 [^15]: RS 642.11
 [^16]: RS 642.11
-[^17]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^18]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^17]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^18]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
 [^19]: RS 642.11
 [^20]: RS 642.14
 [^21]: RS 642.11
 [^22]: RS 642.14
-[^23]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
-[^24]: Introdotto dal n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
+[^23]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
+[^24]: Introdotto dalla cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
 [^25]: RS 642.14
-[^26]: Introdotta dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
+[^26]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
 [^27]: RS 642.11
 [^28]: RS 642.14
 [^29]: RS 642.14
-[^30]: Nuovo testo giuta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
-[^31]: Introdotto dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^32]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^33]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^34]: Abrogati dal n. I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3823).
+[^30]: Nuovo testo giuta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
+[^31]: Introdotto dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^32]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^33]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^34]: Abrogati dalla cifra I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3823).
 [^35]: RS 431.01
 [^36]: [RU 1999 917. RU 2007 6743 art. 16]. Vedi ora la L del 22 giu. 2007 (RS 431.112).
-[^37]: Nuovo testo giusta il n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3809).
-[^38]: Nuovo testo giusta il n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3809).
-[^39]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
-[^40]: Abrogato dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
-[^41]: Nuovo testo giusta il n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3809).
-[^42]: Nuovo testo giusta il n. I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3809).
-[^43]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
-[^44]: Abrogato dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
-[^45]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^46]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
+[^37]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3809).
+[^38]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3809).
+[^39]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
+[^40]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
+[^41]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3809).
+[^42]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3809).
+[^43]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
+[^44]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
+[^45]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^46]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 4753).
 [^47]: RS 431.012.1
 [^48]: RS 831.30
-[^49]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2017 (RU 2015 4753).
-[^50]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^51]: Nuovo testo giusta il n. I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2017 (RU 2015 4753).
-[^52]: Abrogato dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
-[^53]: Abrogato dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
-[^54]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^55]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
-[^56]: Nuovo testo giusta il n. I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4653).
-[^57]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^58]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
-[^59]: Abrogati dal n. I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3823).
-[^60]: Abrogato dal n. I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
+[^49]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2017 (RU 2015 4753).
+[^50]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^51]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2015, in vigore dal 1° gen. 2017 (RU 2015 4753).
+[^52]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
+[^53]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
+[^54]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^55]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5823).
+[^56]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4653).
+[^57]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^58]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^59]: Abrogati dalla cifra I dell’O del 6 nov. 2019, con effetto dal 1° gen. 2020 (RU 2019 3823).
+[^60]: Abrogato dalla cifra I dell’O del 4 nov. 2015, con effetto dal 1° gen. 2016 (RU 2015 4753).
 [^61]: RU 2007 5765
 [^62]: RU 2007 5779
-[^63]: Introdotta dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2021 (RU 2019 3823).
-[^64]: Nuovo testo giusta il n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^63]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2021 (RU 2019 3823).
+[^64]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
 [^65]: RU 2019 2395
-[^66]: Introdotta dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
+[^66]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3823).
 [^67]: In vigore dal 1° gen. 2024 (RU 2019 3823).
 [^68]: RS 642.14
 [^69]: In vigore dal 1° gen. 2024 (RU 2019 3823).
 [^70]: In vigore dal 1° gen. 2024 (RU 2019 3823).
 [^71]: RU 2015 4753
-[^72]: Introdotto dal n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 761).
+[^72]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 761).
 [^73]: In vigore dal 1° gen. 2024 (RU 2019 3823).
-[^74]: Introdotta dal n. I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
+[^74]: Introdotta dalla cifra I dell’O del 6 nov. 2019, in vigore dal 1° gen. 2024 (RU 2019 3823).
 [^75]: [RU 1974 146]
 [^76]: [RU 1989 2470, 2002 3069]
 [^77]: RS 642.11
 [^78]: RS 642.11
 [^79]: RS 642.14
-[^80]: [RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301. RU 2007 681 all. n. I 4]. Vedi ora la LF del 6 ott. 2006 sulla politica regionale (RS 901.0).
+[^80]: [RU 1996 1918, 2001 1911, 2006 2197 all. n. 144 4301. RU 2007 681 all. cifra I n. 4]. Vedi ora la LF del 6 ott. 2006 sulla politica regionale (RS 901.0).
 [^81]: RS 642.14
