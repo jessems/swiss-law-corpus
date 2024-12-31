@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.611"
 title: "Verordnung zum Gesetz über Beitragsleistungen an die Schulgemeinden"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233571/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17853"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Gesetz über Beitragsleistungen an die
 Schulgemeinden * (Beitragsverordnung)
-vom 28. September 2010 (Stand 1. Januar 2024)
+vom 28. September 2010 (Stand 1. Januar 2025)
 
 1. Beiträge an den Besoldungsaufwand
 1.1. Besoldungspauschale
@@ -23,7 +23,7 @@ Durchschnittliche Lehrerbesoldung pro Lektion
 Lektion dient die gesamte Bruttolohnsumme des Kantons pro Stufe. Die entsprechende Besoldung wird durch das erteilte Pensum pro Stufe dividiert.
 2 Der Regierungsrat legt die durchschnittliche Lehrerbesoldung pro Lektion jährlich
 fest.
-3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19.6 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
+3 Die durchschnittliche Lehrerbesoldung pro Lektion erhöht sich um 19.5 % zur Deckung der Besoldungsnebenkosten und um weitere 2 % zur Finanzierung der Stellvertretung. *
 § 2
 Lektionenfaktor
 1 Zur Berechnung des Lektionenfaktors werden folgende Grössen verwendet:
@@ -78,7 +78,7 @@ Beitrag aufgrund der Grösse einer Sekundarschule
 0.40
 2. * Schulen ab 121 bis 180 Schülerinnen und Schüler:
 0.23
-2 Schulgemeinden, bei welchen der Wechsel zur nächsten Kategorie zu einer Reduktion der Anzahl Lektionen führt, wird die Differenz zum Faktor aufgerechnet. Aus gangspunkt ist die Situation vor dem Wechsel der Kategorie.
+2 Schulgemeinden, bei welchen der Wechsel zur nächsten Kategorie zu einer Reduktion der Anzahl Lektionen führt, wird die Differenz zum Faktor aufgerechnet. Ausgangspunkt ist die Situation vor dem Wechsel der Kategorie.
 § 7
 Anzahl ausländische Schülerinnen und Schüler
 1 Die Bestimmung der Anzahl ausländischer Schülerinnen und Schüler aus fremdsprachigen Ländern richtet sich nach deren Nationalität. Doppelbürgerinnen und bürger mit Schweizer Bürgerrecht gelten als Schweizer.
@@ -136,17 +136,13 @@ pro anerkannte Schülerin oder anerkannten Schüler aus. *
 3
 
 411.611
-§ 13a *
 
 Beitragsverordnung
 
-Integrationsklassen
-
-Der Kanton leistet für Mehrkosten, die mit der Führung der Integrationskurse im
+§ 13a * Integrationsklassen
+1 Der Kanton leistet für Mehrkosten, die mit der Führung der Integrationskurse im
 Rahmen des kantonalen Integrationsprogramms anfallen, eine jährliche Pauschale
 von Fr. 70'000 pro Integrationsklasse. Das Departement schliesst mit den verantwortlichen Schulgemeinden Leistungsvereinbarungen ab.
-1
-
 § 14
 Abgangsentschädigung
 1 Abgangsentschädigungen nach § 22 der Verordnung über die Rechtsstellung der
@@ -225,6 +221,7 @@ Erlasstitel
 § 1 Abs. 3
 § 1 Abs. 3
 § 1 Abs. 3
+§ 1 Abs. 3
 § 2 Abs. 1, 3.
 § 2 Abs. 2
 § 2 Abs. 2, 2.
@@ -260,7 +257,6 @@ Erlasstitel
 § 13
 § 13a
 § 15
-§ 16 Abs. 2
 
 6
 
@@ -273,6 +269,7 @@ Beschluss
 15.12.2020
 20.12.2022
 12.12.2023
+10.12.2024
 12.08.2014
 20.12.2011
 06.12.2016
@@ -308,7 +305,6 @@ Beschluss
 12.08.2014
 06.12.2016
 06.12.2016
-06.12.2016
 
 Inkrafttreten
 01.01.2011
@@ -319,6 +315,7 @@ Inkrafttreten
 01.01.2021
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2015
 01.01.2012
 01.01.2017
@@ -354,10 +351,10 @@ Inkrafttreten
 01.01.2015
 01.01.2017
 01.01.2017
-01.01.2017
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -400,7 +397,6 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
-geändert
 
 Amtsblatt
 ABl. 39/2010
@@ -411,6 +407,7 @@ ABl. 39/2010
 51/2020
 51/2022
 50/2023
+50/2024
 33/2014
 51/2011
 49/2016
@@ -446,13 +443,13 @@ ABl. 39/2010
 33/2014
 49/2016
 49/2016
-49/2016
 
 411.611
 
 Beitragsverordnung
 
 Element
+§ 16 Abs. 2
 § 18 Abs. 1
 § 18 Abs. 2
 § 18 Abs. 3
@@ -472,6 +469,7 @@ Titel 5.
 § 25
 
 Beschluss
+06.12.2016
 17.12.2013
 17.12.2013
 15.12.2020
@@ -491,6 +489,7 @@ Beschluss
 15.12.2020
 
 Inkrafttreten
+01.01.2017
 01.01.2014
 01.01.2014
 01.01.2021
@@ -513,6 +512,7 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -529,6 +529,7 @@ aufgehoben
 aufgehoben
 
 Amtsblatt
+49/2016
 51/2013
 51/2013
 51/2020
