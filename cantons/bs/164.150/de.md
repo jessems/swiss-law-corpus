@@ -1,21 +1,21 @@
 ---
 jurisdiction: "BS"
 number: "164.150"
-title: "Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt"
+title: "Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeitenden des Kantons Basel-Stadt"
 lang: "de"
-version: "2015-11-15"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.150/versions/4769/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.150/versions/6457/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3208"
 format: "lexwork"
 ---
 
 164.150
 
-Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeiterinnen und Mitarbeitern des Kantons Basel-Stadt \*
+Verordnung über die Einreihung von Stellen sowie die Einstufung von Mitarbeitenden des Kantons Basel-Stadt \*
 
 (Einreihungsverordnung, EVO)
 
-Vom 31. Oktober 1995 (Stand 15. November 2015)
+Vom 31. Oktober 1995 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -115,26 +115,38 @@ beschliesst:
 
 ###### § 10 Einstufung nach Lebensalter bei Stellen ohne Ausbildungsvoraussetzungen \*
 
-<sup>1</sup> Bei Eintritt in den Staatsdienst werden die Mitarbeiterinnen und Mitarbeiter in Stellen, welche nach den massgebenden Modellumschreibungen keine Ausbildungsvoraussetzungen benötigen, wie folgt nach Lebensalter eingestuft:
+<sup>1</sup> Bei Eintritt in den Staatsdienst werden die Mitarbeitenden in Stellen, welche nach den massgebenden Modellumschreibungen keine Ausbildungsvoraussetzungen benötigen, wie folgt nach Lebensalter eingestuft:
 
 \*
 
 | Lebensalter | Lohnstufe |
 |---|---|
-| 16–18 | spezielle Regelung für Jugendliche |
-| 18–20 | Anlaufstufe C |
-| bis 23 | 1 |
-| bis 26 | 2 |
-| bis 29 | 3 |
-| bis 32 | 4 |
-| bis 35 | 5 |
-| bis 38 | 6 |
-| bis 41 | 7 |
-| bis 44 | 8 |
-| bis 47 | 9 |
-| bis 50 | 10 |
-| bis 53 | 11 |
-| 54 und älter | 12 |
+| 16 \* | Anlaufstufe B \* |
+| 17 \* | Anlaufstufe C |
+| 18 und 19 \* | 1 |
+| 20 und 21 \* | 2 |
+| 22 und 23 \* | 3 |
+| 24 und 25 \* | 4 |
+| 26 und 27 \* | 5 |
+| 28 und 29 \* | 6 |
+| 30 und 31 \* | 7 |
+| 32 und 33 \* | 8 |
+| 34 und 35 \* | 9 |
+| 36 und 37 \* | 10 |
+| 38 und 39 \* | 11 |
+| 40 und 41 \* | 12 |
+| 42 und 43 \* | 13 |
+| 44 und 45 \* | 14 |
+| 46 und 47 \* | 15 |
+| 48 und 49 \* | 16 |
+| 50 und 51 \* | 17 |
+| 52 und 53 \* | 18 |
+| 54 und 55 \* | 19 |
+| 56 und 57 \* | 20 |
+| 58 und 59 \* | 21 |
+| 60 und 61 \* | 22 |
+| 62 und 63 \* | 23 |
+| 64 und 65 \* | 24 |
 
 <sup>2</sup> Mitarbeiterinnen und Mitarbeiter mit einer Unterhaltspflicht werden, unter Berücksichtigung der Familien- und Unterhaltszulagen, in der Lohnstufe soweit angehoben, dass sie bei einer Vollbeschäftigung eine Einkommensuntergrenze von brutto CHF 4'000 pro Monat erreichen. In der Folge wird der Stufenverlauf eingefroren, bis die gewährte Lohnstufe regulär erreicht wird. \*
 
@@ -259,6 +271,35 @@ KB 25.11.1995
 | 10.11.2015 | 15.11.2015 | Erlasstitel | geändert | KB 14.11.2015 |
 | 10.11.2015 | 15.11.2015 | § 1 Abs. 3 | geändert | KB 14.11.2015 |
 | 10.11.2015 | 15.11.2015 | § 4 Abs. 1 | geändert | KB 14.11.2015 |
+| 18.06.2024 | 01.01.2025 | Erlasstitel | geändert | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1 | geändert | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "16" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "16" / "Lohnstufe" | geändert | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "17" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "18 und 19" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "20 und 21" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "22 und 23" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "24 und 25" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "26 und 27" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "28 und 29" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "30 und 31" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "32 und 33" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "34 und 35" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "36 und 37" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "38 und 39" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "40 und 41" | umbenannt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "42 und 43" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "44 und 45" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "46 und 47" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "48 und 49" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "50 und 51" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "52 und 53" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "54 und 55" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "56 und 57" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "58 und 59" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "60 und 61" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "62 und 63" | eingefügt | KB 29.06.2024 |
+| 18.06.2024 | 01.01.2025 | § 10 Abs. 1, Tabelle, "64 und 65" | eingefügt | KB 29.06.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -266,6 +307,7 @@ KB 25.11.1995
 |---|---|---|---|---|
 | Erlass | 31.10.1995 | 01.07.1995 | Erstfassung | KB 25.11.1995 |
 | Erlasstitel | 10.11.2015 | 15.11.2015 | geändert | KB 14.11.2015 |
+| Erlasstitel | 18.06.2024 | 01.01.2025 | geändert | KB 29.06.2024 |
 | § 1 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
 | § 1 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
 | § 1 Abs. 2 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
@@ -302,6 +344,34 @@ KB 25.11.1995
 | § 9 Abs. 3 | 27.01.2015 | 01.02.2015 | aufgehoben | KB 31.01.2015 |
 | § 10 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
 | § 10 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
+| § 10 Abs. 1 | 18.06.2024 | 01.01.2025 | geändert | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "16" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "16" / "Lohnstufe" | 18.06.2024 | 01.01.2025 | geändert | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "17" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "18 und 19" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "20 und 21" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "22 und 23" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "24 und 25" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "26 und 27" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "28 und 29" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "30 und 31" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "32 und 33" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "34 und 35" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "36 und 37" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "38 und 39" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "40 und 41" | 18.06.2024 | 01.01.2025 | umbenannt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "42 und 43" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "44 und 45" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "46 und 47" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "48 und 49" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "50 und 51" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "52 und 53" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "54 und 55" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "56 und 57" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "58 und 59" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "60 und 61" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "62 und 63" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
+| § 10 Abs. 1, Tabelle, "64 und 65" | 18.06.2024 | 01.01.2025 | eingefügt | KB 29.06.2024 |
 | § 10 Abs. 2 | 07.08.2012 | 12.08.2012 | eingefügt | - |
 | § 11 | 27.01.2015 | 01.02.2015 | Titel geändert | KB 31.01.2015 |
 | § 11 Abs. 1 | 27.01.2015 | 01.02.2015 | geändert | KB 31.01.2015 |
