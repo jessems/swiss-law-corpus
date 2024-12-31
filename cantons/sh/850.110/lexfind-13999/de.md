@@ -3,122 +3,45 @@ jurisdiction: "SH"
 number: "850.110"
 title: "Beschluss über die Genehmigung der Änderungen beim Grundbedarf für den Lebensunterhalt gemäss Art. 25 Abs. 3 des Gesetzes über die öffentliche Sozialhilfe und soziale Einrichtungen (SHEG)"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/246782/de"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/850.110/versions/1933/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13999"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 850.110
 
-Beschluss über die Genehmigung der
-Änderungen beim Grundbedarf für den
-Lebensunterhalt gemäss Art. 25 Abs. 3 des
-Gesetzes über die öffentliche Sozialhilfe und
-soziale Einrichtungen (SHEG)
-Vom 19. Dezember 2022 (Stand 1. Januar 2023)
+Beschluss über die Genehmigung der Änderungen beim Grundbedarf für den Lebensunterhalt gemäss Art. 25 Abs. 3 des Gesetzes über die öffentliche Sozialhilfe und soziale Einrichtungen (SHEG)
+
+Vom 16.12.2024 (Stand 01.01.2025)
+
 Der Kantonsrat Schaffhausen,
-gestützt auf Art. 25 Abs. 3 des Gesetzes über die öffentliche Sozialhilfe und
-soziale Einrichtungen vom 28. Oktober 2013 (SHR 850.100),
+
+gestützt auf Art. 25 Abs. 3 des Gesetzes über die öffentliche Sozialhilfe und soziale Einrichtungen vom 28. Oktober 2013 (SHR 850.100),
+
 beschliesst:
-§ 1
-Folgende Änderungen beim Grundbedarf für den Lebensunterhalt werden
-genehmigt:
-1
 
-a)
-b)
-c)
-d)
-e)
-f)
+###### § 1
 
-Der Grundbedarf bei einem Einpersonenhaushalt beträgt Fr. 1'031.00
-pro Monat
-Der Grundbedarf bei den Haushalten mit 2 Personen beträgt
-Fr. 1'577.00 pro Monat (Fr. 789.00 pro Person)
-Der Grundbedarf bei den Haushalten mit 3 Personen beträgt
-Fr. 1'918.00 pro Monat (Fr. 639.00 pro Person)
-Der Grundbedarf bei den Haushalten mit 4 Personen beträgt
-Fr. 2'206.00 pro Monat (Fr. 552.00 pro Person)
-Der Grundbedarf bei den Haushalten mit 5 Personen beträgt
-Fr. 2'495.00 pro Monat (Fr. 499.00 pro Person)
-Erhöhung des Grundbedarfs bei den Haushalten ab 6 Personen um
-Fr. 209.00 pro Person und Monat
+<sup>1</sup> Folgende Änderungen beim Grundbedarf für den Lebensunterhalt werden genehmigt:
 
-§ 2
-1
+- a) Der Grundbedarf bei einem Einpersonenhaushalt beträgt Fr. 1'061.00 pro Monat
+- b) Der Grundbedarf bei den Haushalten mit 2 Personen beträgt Fr. 1'624.00 pro Monat (Fr. 812.00 pro Person)
+- c) Der Grundbedarf bei den Haushalten mit 3 Personen beträgt Fr. 1'974.00 pro Monat (Fr. 658.00 pro Person)
+- d) Der Grundbedarf bei den Haushalten mit 4 Personen beträgt Fr. 2'271.00 pro Monat (Fr. 568.00 pro Person)
+- e) Der Grundbedarf bei den Haushalten mit 5 Personen beträgt Fr. 2'568.00 pro Monat (Fr. 514.00 pro Person)
+- f) Erhöhung des Grundbedarfs bei den Haushalten ab 6 Personen um Fr. 216.00 pro Person und Monat
 
-Dieser Beschluss tritt am 1. Januar 2023 in Kraft.
+2024-10
 
-1
-* Änderungstabellen am Schluss des Erlasses
+# Änderungstabelle - Nach Beschluss
 
-850.110
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 16.12.2024 | 01.01.2025 | Erlass | Erstfassung | 2024-10 |
 
-Kanton Schaffhausen
+# Änderungstabelle - Nach Artikel
 
-Er ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-
-1)
-
-2
-
-Amtsblatt 2022, S. 2381.
-
-850.110
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-19.12.2022
-
-01.01.2023
-
-Erlass
-
-Erstfassung
-
-Abl. 2022, S. 2381
-
-3
-
-850.110
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-19.12.2022
-
-01.01.2023
-
-Erstfassung
-
-Abl. 2022, S. 2381
-
-4
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.2024 | 01.01.2025 | Erstfassung | 2024-10 |
