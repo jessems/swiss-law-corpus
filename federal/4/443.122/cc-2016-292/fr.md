@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Ordonnance du DFI du 21 avril 2016 sur les mesures d'encouragement de la présence internationale de la cinématographie suisse et les mesures compensatoires MEDIA (OPICin)"
 short: "OPICin"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-292-20230101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-292-20250101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les mesures d’encouragement de la présence internati
 
 (OPICin)
 
-du 21 avril 2016 (État le 1<sup>er</sup> janvier 2023)
+du 21 avril 2016 (État le 1<sup>er</sup> janvier 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -73,8 +73,7 @@ Les tâches suivantes sont assignées à la fondation «Swiss Films»:
 - a. informer la branche cinématographique des mesures d’aide à l’exportation et des aides à la participation à des festivals de films, à des marchés cinématographiques et à des remises de distinctions;
 - b. recevoir les demandes d’aides financières et les soumettre à un examen préliminaire;
 - c. organiser les expertises pour les demandes d’aide à l’exportation;
-
-d. faire un examen préliminaire des décomptes et vérifier que les obligations découlant du droit des subventions ont été respectées.
+- d. faire un examen préliminaire des décomptes et vérifier que les obligations découlant du droit des subventions ont été respectées.
 
 <sup>3</sup> L’étendue des tâches, l’indemnité ainsi que les modalités de la collaboration et du contrôle exercé par l’État sont réglées dans une convention de prestations passée entre la fondation «Swiss Films» et l’OFC.
 
@@ -1247,6 +1246,8 @@ La nouvelle base de calcul pour les bonifications de l’aide liée au succès p
 
 <sup>3</sup> Les annexes ont effet jusqu’au 31 décembre 2024.[^112]
 
+<sup>4</sup> La durée de validité des annexes est prolongée jusqu’au 31 décembre 2025.[^113]
+
 Annexe 1
 
 (art. 4, al. 2, et 26, al. 2)
@@ -1490,3 +1491,4 @@ Annexe 3
 [^110]: Introduit par le ch. I de l’O du DFI du 19 déc. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 847).
 [^111]: Abrogé par le ch. I de l’O du DFI du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 5985).
 [^112]: Introduit par le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5985).
+[^113]: Introduit par le ch. I de l’O du DFI du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 762).
