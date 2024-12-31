@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "rm"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242176/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249198/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun davart la procedura d'admissiun a las scolas
 medias (ordinaziun d'admissiun a las scolas medias)
-dals 02-09-2008 (versiun dals 01-08-2024)
+dals 02-09-2008 (versiun dals 01-01-2025)
 
 sa basond sin l'art. 45 da la constituziun chantunala1) sco er sin l'art. 19 da la lescha
 davart las scolas medias2)
@@ -185,7 +185,7 @@ Art. 4e *
 1
 Suenter che la procedura da meds legals entaifer la scola è exaurida, pon decisiuns
 davart examens en scrit betg reussids e davart la procedura d'admissiun betg reussida
-vegnir contestadas tar la dretgira administrativa entaifer 10 dis.
+vegnir contestadas tar la Dretgira superiura entaifer 10 dis. *
 
 2. Organisaziun da l'examen d'admissiun chantunal *
 Art. 5
@@ -1181,6 +1181,7 @@ Conclus
 25-06-2019
 25-06-2019
 25-06-2019
+04-04-2023
 29-04-2024
 29-04-2024
 29-04-2024
@@ -1225,6 +1226,7 @@ Entrada en vigur
 01-08-2019
 01-08-2019
 01-08-2019
+01-01-2025
 01-08-2024
 01-08-2024
 01-08-2024
@@ -1269,6 +1271,7 @@ Art. 22 al. 1, 3.
 Art. 23 al. 2
 Art. 25
 Art. 28a
+Art. 4e al. 1
 Art. 1 al. 1
 Art. 3 al. 1
 Art. 4 al. 1, 4.
@@ -1323,6 +1326,7 @@ midada
 midada
 midada
 midada
+midada
 
 Publicaziun en la CUL
 2019-009
@@ -1357,6 +1361,7 @@ Publicaziun en la CUL
 2019-009
 2019-009
 2019-009
+2023-009
 2024-009
 2024-009
 2024-009
@@ -1424,6 +1429,7 @@ Art. 4b al. 4
 Art. 4c
 Art. 4d
 Art. 4e
+Art. 4e al. 1
 Titel 2.
 Art. 6 al. 1
 Art. 6 al. 1
@@ -1432,7 +1438,6 @@ Art. 6 al. 3
 Art. 6 al. 3
 Art. 6 al. 3
 Art. 6 al. 4
-Art. 7
 Art. 7
 Art. 7
 
@@ -1489,6 +1494,7 @@ Conclus
 25-06-2019
 25-06-2019
 25-06-2019
+04-04-2023
 27-06-2017
 21-06-2011
 30-06-2015
@@ -1499,7 +1505,6 @@ Conclus
 25-06-2019
 21-06-2011
 30-06-2015
-27-06-2017
 
 Entrada en vigur
 01-09-2008
@@ -1552,6 +1557,7 @@ Entrada en vigur
 01-08-2019
 01-08-2019
 01-08-2019
+01-01-2025
 01-08-2017
 01-08-2011
 01-08-2015
@@ -1562,7 +1568,6 @@ Entrada en vigur
 01-08-2019
 01-08-2011
 01-08-2015
-01-08-2017
 
 Modificaziun
 emprima versiun
@@ -1619,13 +1624,13 @@ midada
 midada
 midada
 midada
+midada
 integraziun
 midada
 midada
 integraziun
 revisiun totala
 midada dal titel
-aboliziun
 
 Publicaziun en la CUL
 2015-029
@@ -1675,6 +1680,7 @@ Publicaziun en la CUL
 2019-009
 2019-009
 2019-009
+2023-009
 2017-027
 2015-029
 2015-029
@@ -1682,10 +1688,10 @@ Publicaziun en la CUL
 2017-027
 2019-009
 2015-029
-2017-027
 
 425.060
 Element
+Art. 7
 Art. 7 al. 1
 Art. 7 al. 1, 1.
 Art. 7 al. 1, 2.
@@ -1751,9 +1757,9 @@ Art. 17 al. 1
 Art. 17 al. 1
 Art. 17 al. 1
 Art. 17 al. 1
-Art. 17 al. 1, 1.
 
 Conclus
+27-06-2017
 30-06-2015
 30-06-2015
 30-06-2015
@@ -1819,9 +1825,9 @@ Conclus
 19-06-2018
 25-06-2019
 29-04-2024
-25-06-2019
 
 Entrada en vigur
+01-08-2017
 01-08-2015
 01-08-2015
 01-08-2015
@@ -1887,9 +1893,9 @@ Entrada en vigur
 01-08-2018
 01-08-2019
 01-08-2024
-01-08-2019
 
 Modificaziun
+aboliziun
 midada
 aboliziun
 aboliziun
@@ -1955,9 +1961,9 @@ midada
 midada
 midada
 midada
-integraziun
 
 Publicaziun en la CUL
+2017-027
 2015-029
 2015-029
 2015-029
@@ -2016,12 +2022,12 @@ Publicaziun en la CUL
 2018-008
 2019-009
 2024-009
-2019-009
 
 15
 
 425.060
 Element
+Art. 17 al. 1, 1.
 Art. 17 al. 1, 2.
 Art. 17 al. 1, 3.
 Art. 17 al. 1, 4.
@@ -2073,6 +2079,7 @@ Conclus
 25-06-2019
 25-06-2019
 25-06-2019
+25-06-2019
 27-06-2017
 30-06-2015
 12-05-2009
@@ -2112,6 +2119,7 @@ Conclus
 25-06-2019
 
 Entrada en vigur
+01-08-2019
 01-08-2019
 01-08-2019
 01-08-2019
@@ -2161,6 +2169,7 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
 midada
 midada
 midada
@@ -2200,6 +2209,7 @@ integraziun
 aboliziun
 
 Publicaziun en la CUL
+2019-009
 2019-009
 2019-009
 2019-009
