@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "212.1"
 title: "Vollziehungsverordnung über das Zivilstandswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/212.1/versions/1097/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/212.1/versions/2623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20551"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung über das Zivilstandswesen
 
 (Kantonale Zivilstandsverordnung, kant. ZStV)
 
-Vom 28. April 1981 (Stand 1. Januar 2013)
+Vom 28. April 1981 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -141,6 +141,12 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden bezeichnen eine Amtsstelle, bei welcher die Todesfälle anzuzeigen sind. Diese hat den Todesfall unverzüglich dem Zivilstandsamt ihres Kreises schriftlich mitzuteilen. Die ärztliche Todesbescheinigung und die hinterlegten Dokumente sind der Meldung beizulegen.
 
+###### § 24a \* Leichentransport ins Ausland
+
+<sup>1</sup> Für die Ausstellung einer Bewilligung für einen Leichentransport ins Ausland (Leichenpass) ist das Zivilstandsamt der Wohngemeinde zuständig. Hatte die verstorbene Person keinen Wohnsitz im Kanton, ist das Zivilstandsamt des Ereignisorts zuständig.
+
+<sup>2</sup> Die Einhaltung der Einsargungsvorschriften wird anhand einer schriftlichen Bestätigung einer Bestatterin oder eines Bestatters mit eidgenössischem Fachausweis, die oder der bei der Einsargung anwesend war, überprüft.
+
 ###### § 24<sup>bis</sup> \* Inländische Gerichtsurteile Verwaltungsverfügungen und Einbürgerungen
 
 <sup>1</sup> Im Kanton erlassene, für das Zivilstandswesen relevante Gerichtsurteile, Verwaltungsverfügungen und Einbürgerungen oder entsprechende Mitteilungen sind der Direktion des Innern im Dispositiv zuzustellen.
@@ -212,6 +218,7 @@ GS 22, 49
 | 08.07.2008 | 01.01.2009 | § 2 | totalrevidiert | GS 29, 847 |
 | 27.11.2012 | 01.01.2013 | § 21 Abs. 1 | geändert | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 21 Abs. 2 | geändert | GS 31, 687 |
+| 01.10.2024 | 01.01.2025 | § 24a | eingefügt | GS 2024/054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -248,6 +255,7 @@ GS 22, 49
 | § 22 Abs. 2 | 11.07.2000 | 26.08.2000 | geändert | GS 26, 699 |
 | § 23 | 02.10.2007 | 01.01.2008 | totalrevidiert | GS 29, 349 |
 | § 24 | 18.05.2004 | 01.07.2004 | totalrevidiert | GS 28, 121 |
+| § 24a | 01.10.2024 | 01.01.2025 | eingefügt | GS 2024/054 |
 | § 24<sup>bis</sup> | 18.05.2004 | 01.07.2004 | eingefügt | GS 28, 121 |
 | § 25 | 11.07.2000 | 26.08.2000 | aufgehoben | GS 26, 699 |
 | § 26 Abs. 1 | 18.05.2004 | 01.07.2004 | geändert | GS 28, 121 |
