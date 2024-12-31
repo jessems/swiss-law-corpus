@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.22"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden und des Personals der Evangelischen Landeskirche"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/237255/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17559"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung der Evangelischen Synode des Kantons
 Thurgau über die Besoldung der ordinierten Amtsträger
 und Amtsträgerinnen in den Kirchgemeinden und des
 Personals der Evangelischen Landeskirche
-vom 6. Dezember 2021 (Stand 1. Januar 2022)
+vom 6. Dezember 2021 (Stand 1. Januar 2025)
 
 I. Allgemeine Bestimmungen
 § 1
@@ -56,7 +56,7 @@ Sozialzulagen (Familien-, Kinder- und Ausbildungszulage)
 
 187.22
 
-V der Evang. Synode - Besoldung
+Besoldungsverordnung Evangelische Synode
 
 § 4
 Besoldungsklassen
@@ -92,7 +92,7 @@ bei einer Ausgangsstufe von 116% bis 119,5%: 2%
 
 2
 
-V der Evang. Synode - Besoldung
+Besoldungsverordnung Evangelische Synode
 
 187.22
 
@@ -130,7 +130,7 @@ Besoldungsklassen, Einreihung
 
 187.22
 
-V der Evang. Synode - Besoldung
+Besoldungsverordnung Evangelische Synode
 
 § 14
 Teilzeitämter
@@ -151,10 +151,21 @@ die Amtswohnung bezieht, obwohl diese für den aktuellen Bedarf deutlich zu gros
 ist, kann bei der ersten Festlegung des Mietpreises durch den Pfarrer oder die Pfarrerin Unternutzung geltend gemacht werden.
 § 17
 Religions- und Konfirmationsunterricht
-1 Im Gemeindepfarramt ist grundsätzlich die Erteilung des gesamten Konfirmationsunterrichtes sowie von vier Wochenlektionen Religionsunterricht inbegriffen.
-2 Eine Wochenlektion entspricht 3,75 Lohnprozenten. Die Aufsichtskommission
-kann bei einem tieferen Pensum entsprechende Lohnkürzungen vornehmen oder ohne Besoldungsfolgen durch die Festlegung anderer Arbeitsschwerpunkte von der
-Richtzahl abweichen.
+1 Im Gemeindepfarramt ist die Erteilung des Konfirmationsunterrichts und von vier
+Wochenlektionen Religionsunterricht inbegriffen. *
+2 Der Konfirmationsunterricht entspricht mit einem Lager/Wochenende 10-15 Stellenprozenten. Eine Wochenlektion Religionsunterricht entspricht 3.75 Stellenprozenten. *
+3 Die Aufsichtskommission kann ohne Besoldungsfolgen durch die Festlegung anderer Arbeitsschwerpunkte von der Richtzahl abweichen. *
+4 Die Aufsichtskommission kann bei einem tieferen Pensum eine Lohnkürzung vornehmen. *
+5 Bei gewählten Pfarrpersonen ist eine Lohnkürzung nur auf den Beginn einer neuen
+Amtszeit mit einer Frist von sechs Monaten vor Ablauf der Amtszeit möglich. Bei
+angestellten Pfarrpersonen ist eine Lohnkürzung jederzeit mit einer Frist von 6 Monaten möglich. *
+
+4
+
+Besoldungsverordnung Evangelische Synode
+
+187.22
+
 § 18
 Studienurlaub
 1 Gemeindepfarrer und Gemeindepfarrerinnen haben, wenn die entsprechenden
@@ -163,14 +174,7 @@ höchstens sechs und einen weiteren von höchstens vier Monaten Dauer. Der erste
 Studienurlaub kann nach mindestens 10 Dienstjahren, der zweite nach mindestens
 weiteren 10 Dienstjahren bezogen werden, sofern die Tätigkeit in der gleichen
 Gemeinde oder im gleichen Amt mindestens drei Jahre umfasst hat.
-
-4
-
-V der Evang. Synode - Besoldung
-
-187.22
-
-Haben Gemeindepfarrer oder Gemeindepfarrerinnen vor ihrer Tätigkeit in der
+2 Haben Gemeindepfarrer oder Gemeindepfarrerinnen vor ihrer Tätigkeit in der
 Thurgauer Landeskirche schon in einer andern Schweizer Landeskirche gewirkt, so
 wird diese Zeit, gegebenenfalls ab dem Zeitpunkt eines Studienurlaubs in jener
 Landeskirche, angerechnet. Der Mindestabstand zum allfälligen Studienurlaub in der
@@ -180,8 +184,6 @@ höchstens vier Monate.
 3 Ein Studienurlaub kann spätestens sieben Jahre vor dem Erreichen des vorsorgerechtlichen Pensionsalters angetreten werden.
 4 Die Landeskirche trägt 80% der während eines Studienurlaubes notwendigen Stellvertretungskosten.
 5 Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
-2
-
 § 19
 Ferien
 1 Gemeindepfarrer und Gemeindepfarrerinnen haben Anspruch auf jährlich fünf Wochen Ferien bis zum vollendeten 49., auf sechs Wochen bis zum vollendeten 59. und
@@ -199,17 +201,19 @@ Ziff. 2 und Ziff. 4
 § 21
 Besoldungsklassen, Einreihung
 1 Für die Zuordnung der Stellen für Diakone oder Diakoninnen im Bereich der Besoldungsklassen 6 bis 8 sind die Aufgaben gemäss Pflichtenheft massgebend.
-2 Die Aufsichtskommission trifft die Zuordnung der Stellen.
-§ 22
-Stellen und Stellenumfang
-1 Über die Schaffung, Änderung des Umfangs oder Aufhebung von Diakonaten entscheidet der Kirchenrat nach Rücksprache mit den Beteiligten.
 
 5
 
 187.22
+2
 
-V der Evang. Synode - Besoldung
+Besoldungsverordnung Evangelische Synode
 
+Die Aufsichtskommission trifft die Zuordnung der Stellen.
+
+§ 22
+Stellen und Stellenumfang
+1 Über die Schaffung, Änderung des Umfangs oder Aufhebung von Diakonaten entscheidet der Kirchenrat nach Rücksprache mit den Beteiligten.
 § 23
 Studienurlaub
 1 Gewählte oder angestellte Diakone oder Diakoninnen haben, wenn die entsprechenden Dienstjahre erfüllt sind, Anspruch auf einen bezahlten Studienurlaub von
@@ -232,6 +236,13 @@ die Synode die Pensen fest.
 2 Sie kann für den Kirchenrat sowie für einzelne Dienste die Summen der Teilpensen
 festlegen. Der Kirchenrat legt in diesem Rahmen die einzelnen Beschäftigungsgrade
 fest.
+
+6
+
+Besoldungsverordnung Evangelische Synode
+
+187.22
+
 § 26
 Studienurlaub
 1 Der Kirchenrat kann für leitende Angestellte der Landeskirche, die in der Landeskirche, ggf. zusammen mit einem Pensum bei einer Kirchgemeinde, ein Mindestpensum von 60% haben und mindestens zehn Jahre im Dienst der Landeskirche stehen,
@@ -241,16 +252,7 @@ eines Studienurlaubs inhaltliche Impulse im Blick auf die Weiterarbeit bekommen
 zu können.
 2 Der Studienurlaub kann spätestens sieben Jahre vor dem Erreichen des vorsorgerechtlichen Pensionsalters angetreten werden.
 3 Keinen Anspruch auf Studienurlaub haben die Inhaber oder Inhaberinnen von Präsidium, Aktuariat und Quästorat.
-
-6
-
-V der Evang. Synode - Besoldung
-
-4
-
-187.22
-
-Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
+4 Der Kirchenrat regelt die Einzelheiten in einer Verordnung.
 
 III. Besoldung unter besonderen Umständen
 § 27
@@ -267,6 +269,13 @@ Mutter- und Vaterschaftsurlaub
 § 29
 Militär- und Zivildienst
 1 Die Regelungen betreffend Militär- und Zivildienst entsprechen jenen des Staatspersonals.
+
+7
+
+187.22
+
+Besoldungsverordnung Evangelische Synode
+
 § 30
 Nichtwiederwahl
 1 Bei Erneuerungswahlen nach Ablauf der Amtsdauer abgewählte ordinierte Amtsträger oder Amtsträgerinnen der Kirchgemeinden, Kirchenräte oder Kirchenrätinnen
@@ -274,12 +283,6 @@ erhalten die bisherige Besoldung während drei Monaten nach Ablauf der ordentlic
 2 Erfolgt die Abwahl während der Amtszeit, wird die Besoldung unter den gleichen
 Bedingungen noch während sechs Monaten nach der Abwahl ausgerichtet.
 3 Ersatzeinkünfte aus Erwerbstätigkeit oder Sozialversicherung werden an die Besoldung angerechnet.
-
-7
-
-187.22
-
-V der Evang. Synode - Besoldung
 
 IV. Besoldungsadministration
 § 31
@@ -303,23 +306,48 @@ für das Staatspersonal analog anzuwenden.
 
 187.22
 
-V der Evang. Synode - Besoldung
+Besoldungsverordnung Evangelische Synode
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 17 Abs. 1
+§ 17 Abs. 2
+§ 17 Abs. 3
+§ 17 Abs. 4
+§ 17 Abs. 5
 
 Beschluss
 06.12.2021
+24.06.2024
+24.06.2024
+24.06.2024
+24.06.2024
+24.06.2024
 
 Inkrafttreten
 01.01.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Amtsblatt
 51/2021
+41/2024
+41/2024
+41/2024
+41/2024
+41/2024
 
 9
 
