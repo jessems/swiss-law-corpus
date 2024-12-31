@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI E/331/3"
 title: "Ausführungsbestimmungen über die Fischerei im Linthkanal"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/243436/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249148/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7143"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VI E/331/3
 Ausführungsbestimmungen über die Fischerei im
 Linthkanal
-Vom 14. Juni 2010 (Stand 1. Januar 2018)
+Vom 14. Juni 2010 (Stand 1. Januar 2025)
 
 Die Fischereikommission für den Zürichsee, Linthkanal und Walensee,
 gestützt auf die Übereinkunft vom 10. September 1993 zwischen den Kantonen Zürich, Schwyz, Glarus und St. Gallen über die Fischerei im Zürichsee,
@@ -94,11 +94,12 @@ Fanggeräte und Hilfsmittel
 Für die Fischerei sind folgende Fanggeräte und Hilfsmittel erlaubt:
 a.
 eine Angelrute;
-b.
-höchstens zwei Köder;
-c.
-natürliche und künstliche Köder mit maximal zwei Anbissstellen
-pro Köder (ein Einfach- oder ein Mehrfachhaken gilt als eine Anbissstelle);
+b. *
+höchstens ein Köder, der am Ende der Montage befestigt sein
+muss;
+c. *
+natürliche und künstliche Köder mit höchstens zwei Anbissstellen
+(ein Einfach- oder ein Mehrfachhaken gilt als eine Anbissstelle);
 d.
 tote Köderfische, Köderfisch-Imitationen (Löffel, Spinner, Wobler,
 Gummifische und in ihrer Wirkung vergleichbare Köder) sind nur in
@@ -178,8 +179,8 @@ Art. 11
 
 Fangzahlbeschränkung
 
-Fischerinnen und Fischer dürfen an einem Tag höchstens vier Forellen
-oder Äschen sowie höchstens sechs Felchen fangen.
+Fischereiberechtigte dürfen an einem Tag höchstens eine Forelle und eine
+Äsche sowie höchstens sechs Felchen entnehmen. *
 2
 Fischerinnen und Fischer dürfen in einem Kalenderjahr höchstens 100
 Edelfische (Forellen, Äschen und Felchen) fangen.
@@ -189,7 +190,8 @@ Art. 12
 
 Schongebiete
 
-Die Fischereikommission kann Schongebiete festlegen. Sie setzt die Fischereiberechtigten in geeigneter Weise darüber in Kenntnis.
+Die Fischereikommission kann Schongebiete festlegen (vgl. Anhang). Sie
+setzt die Fischereiberechtigten in geeigneter Weise darüber in Kenntnis. *
 1
 
 Art. 13
@@ -327,6 +329,56 @@ geändert
 
 SBE 2017 24
 
+13.06.2024
+
+01.01.2025
+
+Art. 5 Abs. 1, b.
+
+geändert
+
+SBE 2024 40
+
+13.06.2024
+
+01.01.2025
+
+Art. 5 Abs. 1, c.
+
+geändert
+
+SBE 2024 40
+
+13.06.2024
+
+01.01.2025
+
+Art. 11 Abs. 1
+
+geändert
+
+SBE 2024 40
+
+13.06.2024
+
+01.01.2025
+
+Art. 12 Abs. 1
+
+geändert
+
+SBE 2024 40
+
+13.06.2024
+
+01.01.2025
+
+Anhang VI E/331/3-A1
+
+eingefügt
+
+SBE 2024 40
+
 6
 
 VI E/331/3
@@ -341,6 +393,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 5 Abs. 1, b.
+
+13.06.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 40
+
+Art. 5 Abs. 1, c.
+
+13.06.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 40
 
 Art. 8 Abs. 1, b.
 
@@ -362,4 +434,57 @@ geändert
 
 SBE 2017 24
 
+Art. 11 Abs. 1
+
+13.06.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 40
+
+Art. 12 Abs. 1
+
+13.06.2024
+
+01.01.2025
+
+geändert
+
+SBE 2024 40
+
+Anhang VI E/331/3-A1
+
+13.06.2024
+
+01.01.2025
+
+eingefügt
+
+SBE 2024 40
+
 7
+
+VI E/331/3-A1
+
+Anhang 1: Ganzjährige Schongebiete im Linthkanal
+(Stand 1. Januar 2025)
+
+Die Fischereiausübung vom Ufer aus oder im Wasser stehend ist an folgenden
+Linthkanalabschnitten verboten:
+a)
+
+Linksufrig von der Strassenbrücke Schwärzistrasse Weesen bis zur Mündung des Rautibaches;
+
+b)
+
+Linksufrig vom Beginn der neuen Fluss-Aufweitung beim Hänggelgiessen
+bis zur Kantonsgrenze Glarus/St. Gallen (ca. 200 m flussabwärts der
+Wildtierunterführung);
+
+c)
+
+Rechtsufrig vom Beginn der neuen Flussaufweitung beim Hänggelgiessen bis auf die Höhe des oberen Endes der gegenüberliegenden Wildtierunterführung.
+
+1
