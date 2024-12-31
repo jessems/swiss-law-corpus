@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.152"
 title: "Personalreglement des Universitätsspitals Zürich"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/232459/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249579/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23617"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Personalreglement des Universitätsspitals Zürich (PR-USZ)
 
 813.152
 
-Personalreglement
+Personalreglement
 des Universitätsspitals Zürich (PR-USZ)
 (vom 19. November 2008)1
 Der Spitalrat des Universitätsspitals Zürich,
@@ -22,7 +22,7 @@ Zürich (USZG) vom 19. September 20058,
 beschliesst:
 
 A. Allgemeines
-§ 1. 1 Diesem Reglement untersteht das Personal, das in einem Gegenstand und
+§ 1. 1 Diesem Reglement untersteht das Personal, das in einem Gegenstand und
 öffentlich-rechtlichen Arbeitsverhältnis zum Universitätsspital Zürich Geltungsbereich
 steht.
 2 Soweit dieses Reglement keine abweichenden Regelungen trifft,
@@ -34,23 +34,18 @@ und die betrieblichen Weisungen zu verpflichten. Dazu schliesst die
 Spitaldirektion mit diesen Personen persönlich oder mit deren Arbeitgebern entsprechende Vereinbarungen ab.12
 § 1 a.11 Der Spitalrat bestimmt die Personalpolitik im Rahmen der Personalpolitik
 Eigentümerstrategie sowie der gesetzlichen Vorgaben.
-a.
-
-b.
-
-c.
-d.
-
 § 2.12 1 Der Spitalrat ist zuständig für:
 Zuständigkeiten
-den Erlass einer Kompetenzordnung betreffend Anstellung, Beför- a. Spitalrat
-derung, Versetzung und Entlassung sowie Genehmigung des Rücktritts von Angestellten,
-die Genehmigung von Richtlinien der Spitaldirektion betreffend die
-Anstellung von Personal mittels öffentlich-rechtlichen oder privatrechtlichen Vertrags,
-die Anstellung von Personal des Spitalrates,
-die Ernennung der Mitglieder der Spitaldirektion,
-
-1. 10. 23 - 122
+a. den Erlass einer Kompetenzordnung betreffend Anstellung, Be- a. Spitalrat
+förderung, Versetzung und Entlassung sowie Genehmigung des
+Rücktritts von Angestellten,
+b. die Genehmigung von Richtlinien der Spitaldirektion betreffend
+die Anstellung von Personal mittels öffentlich-rechtlichen oder
+privatrechtlichen Vertrags,
+c. die Anstellung von Personal des Spitalrates,
+d.17 die Ernennung der Mitglieder der Spitaldirektion, wobei er die
+Spitaldirektion bei der Evaluation von Kandidatinnen und Kandidaten miteinbezieht,
+1. 1. 25 - 127
 
 1
 
@@ -58,9 +53,13 @@ die Ernennung der Mitglieder der Spitaldirektion,
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
 
-e. die Schaffung von neuen Stellen, für die das Personalrecht des Kantons Zürich keine Richtposition vorsieht, sowie von neuen Stellen
-ab Lohnklasse 27,
-f. die Anerkennung von Personalverbänden als Verhandlungspartner
+e.
+
+die Schaffung von neuen Stellen, für die das Personalrecht des
+Kantons Zürich keine Richtposition vorsieht, sowie von neuen
+Stellen ab Lohnklasse 27,
+f.
+die Anerkennung von Personalverbänden als Verhandlungspartner
 von Gesamtarbeitsverträgen für Personal des Universitätsspitals,
 g. den Abschluss und die Änderung von sowie den Beitritt zu Gesamtarbeitsverträgen,
 h. weitere Aufgaben gemäss diesem Reglement.
@@ -73,7 +72,7 @@ Pikett- und Präsenzdienst gemäss § 12,
 c. des Prämienanteils des Personals an einer allfälligen Krankentaggeldversicherung gemäss § 14,
 d. der Beiträge an die Verpflegung und die Abonnemente des öffentlichen Verkehrs für Mitarbeitende, die an mehreren Standorten
 tätig sind,
-e.15
+e.18
 f.
 von Sozialplänen gemäss § 27 PG4.
 b. Spitaldirektion
@@ -132,7 +131,7 @@ unbefristet.
 7 Ist eine Mitarbeiterin am Ende eines befristeten Anstellungsverhältnisses schwanger oder im Mutterschaftsurlaub, verlängert sich das
 Anstellungsverhältnis bis zum Ende des Mutterschaftsurlaubs.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 3
 
@@ -140,19 +139,24 @@ Anstellungsverhältnis bis zum Ende des Mutterschaftsurlaubs.
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
 
-Sachlich
+Sachlich 
 zureichende
 Kündigungsgründe
 a. allgemein
 
-§ 7.12 1 Sachlich zureichende Gründe für die Auflösung des Arbeitsverhältnisses gemäss § 18 Abs. 2 PG sind insbesondere:
+§ 7.12 1 Sachlich zureichende Gründe für die Auflösung des Arbeitsverhältnisses gemäss § 18 Abs. 2 PG4 sind insbesondere:
 a. die Auflösung der Vereinbarung über eine Drittmittelfinanzierung
 und der Abbruch des finanzierten Projekts,
 b. das Auslaufen der Drittmittel, mit denen die Stelle finanziert wird,
 c. die Auflösung des Arbeitsverhältnisses zwischen der Universität Zürich und einer Person, die auch am Universitätsspital angestellt ist.
 2 Die ordentlichen Kündigungsfristen sind einzuhalten.
+3 Kann sich die mangelnde Leistung oder das unbefriedigende Verhalten der Mitarbeiterin oder des Mitarbeiters auf die Sicherheit der
+Patientinnen und Patienten auswirken, so kann auf eine schriftliche
+Mahnung und die Ansetzung einer Frist zur Verbesserung gemäss
+§ 19 PG4 verzichtet werden. Dieser Verzicht bedarf der Zustimmung
+einer dafür von der Direktion HRM bezeichneten internen Stelle.16
 
-b. ärztliches
+b. ärztliches 
 Kader
 
 § 7 a.11 1 Für das ärztliche Kader sind erhebliche Mängel insbesondere in den folgenden Bereichen sachlich zureichende Gründe für die
@@ -162,15 +166,13 @@ b. in der Zusammenarbeit im Team oder mit anderen Angestellten des
 Universitätsspitals,
 c. in der Qualität, Dokumentation oder Abrechnung der Behandlung
 von Patientinnen und Patienten.
-2 Bei erheblichen Mängeln wird in der Regel keine Bewährungsfrist
-gewährt.
+2 Bei erheblichen Mängeln wird in der Regel keine Frist zur Verbesserung gewährt.17
 
-Anstellung nach
-der ordentlichen
-Pensionierung
-
+Anstellung nach
 § 8.12 1 In besonderen Fällen, insbesondere bei Personalgruppen mit
-Fachkräftemangel, ist eine befristete Verlängerung des Anstellungsverhältnisses oder eine befristete Wiederanstellung nach Vollendung
+der ordentlichen Fachkräftemangel, ist eine befristete Verlängerung des AnstellungsPensionierung
+
+verhältnisses oder eine befristete Wiederanstellung nach Vollendung
 des 65. Altersjahres sowie eine Verlängerung dieser Befristung bis zum
 70. Altersjahr über ein Jahr hinaus möglich.
 2 Die Kündigungsfrist beträgt zwei Monate, soweit nichts anderes
@@ -183,20 +185,21 @@ a. Festsetzung
 
 § 9.12 1 Die Einreihung der Stellen des Universitätsspitals richtet
 sich nach den Grundsätzen und dem Lohnsystem des kantonalen Personalrechts. Die Lohnfestsetzung im Einzelfall erfolgt durch die Anstellungsbehörde.
-2 Die Vergütung des ärztlichen Kaders richtet sich nach den Vorgaben gemäss § 14 USZG8.
-3 Personal, das gleichzeitig in einem Arbeitsverhältnis zum Universitätsspital und zur Universität Zürich steht, hat in der Regel einen
-Lohnanspruch nur gegenüber der Universität.
 4
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
 
 813.152
 
+2 Die Vergütung des ärztlichen Kaders richtet sich nach den Vorgaben gemäss § 14 USZG8.
+3 Personal, das gleichzeitig in einem Arbeitsverhältnis zum Universitätsspital und zur Universität Zürich steht, hat in der Regel einen
+Lohnanspruch nur gegenüber der Universität.
+
 § 9 a.14 1 Der Spitalrat entscheidet auf Antrag der Spitaldirektion b. Entwicklung
 über die jährliche Lohnentwicklung und den Teuerungsausgleich.
 2 Er kann für einzelne Personalgruppen unterschiedliche Lohnentwicklungen vorsehen.
 3 Die Lohnentwicklung orientiert sich am Arbeitsmarkt im Gesundheitswesen und berücksichtigt die finanzielle Situation des Universitätsspitals.
-§ 10.12 1 Die Vergütung der Mitglieder der Spitaldirektion und des c. variabler
+§ 10.12 1 Die Vergütung der Mitglieder der Spitaldirektion und des c. variabler 
 mit öffentlich-rechtlichem Vertrag angestellten Personals kann einen Vergütungsbestandteil
 variablen Bestandteil enthalten.
 2 Der variable Bestandteil beträgt höchstens 30% der Gesamtvergütung.
@@ -206,7 +209,7 @@ messbare Jahresziele fest. In gleicher Weise verfahren die zuständigen
 Mitglieder der Spitaldirektion gegenüber den direkt unterstellten Kadern sowie die Vorgesetzten gegenüber anderen Angestellten mit variablem Vergütungsbestandteil.
 4 Der variable Vergütungsbestandteil wird jährlich in Abhängigkeit
 der Erreichung der Jahresziele festgelegt.
-§ 11.12 1 Die Vergütung des ärztlichen Kaders besteht aus den fes- d. ärztliches
+§ 11.12 1 Die Vergütung des ärztlichen Kaders besteht aus den fes- d. ärztliches 
 ten Bestandteilen Grundlohn und Marktkomponente. Sie wird nicht Kader
 nach dem Lohnsystem des Kantons Zürich festgelegt.
 2 Die Vergütung des ärztlichen Kaders ab Stufe Oberärztin oder
@@ -215,26 +218,43 @@ Oberarzt mit erweiterter Verantwortung enthält zusätzlich einen variablen Best
 höchstens 1 Mio. Franken pro Jahr. Sie umfasst insbesondere allfällige
 Entschädigungen der Universität Zürich und Einnahmen, die mit Gutachten, Zeugnissen und Berichten für Patientinnen und Patienten oder
 Dritte erzielt werden.
-4 Der Grundlohn wird in der Regel bei der BVK Personalvorsorge
-des Kantons Zürich versichert. Die übrigen Vergütungsbestandteile können bei anderen Vorsorgeeinrichtungen versichert werden. Die Versicherung der Vergütung der Oberärztinnen und Oberärzte richtet sich nach
-§ 15 Abs. 2 USZG.
-5 Der Spitalrat erlässt ein Vergütungsreglement.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 5
 
 813.152
-Nacht- und
-Wochenendarbeit, Pikettund Präsenzdienst
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
+
+4 Der Grundlohn wird in der Regel bei der BVK Personalvorsorge
+des Kantons Zürich versichert. Die übrigen Vergütungsbestandteile können bei anderen Vorsorgeeinrichtungen versichert werden. Die Versicherung der Vergütung der Oberärztinnen und Oberärzte richtet sich nach
+§ 15 Abs. 2 USZG8.
+5 Der Spitalrat erlässt ein Vergütungsreglement.
+
+Nacht- und
+Wochenendarbeit, Pikettund Präsenzdienst
 
 § 12.12 1 Der Spitalrat regelt die Entschädigung für Nacht- und Wochenendarbeit gemäss § 132 der Vollzugsverordnung zum Personalgesetz
 vom 19. Mai 1999 (VVO)5 sowie für Pikett- und Präsenzdienst gemäss
 § 133 VVO.
 2 Die Entschädigung entspricht mindestens dem kantonalen Ansatz.
-§ 13.13
+
+Arbeitszeit
+Assistenzärztinnen
+und -ärzte
+
+§ 13.13, 16 Unter Beachtung der Übergangsbestimmung beträgt die
+Wochenarbeitszeit für Assistenzärztinnen und -ärzte 46 Stunden. Sie
+setzt sich zusammen aus 42 Stunden klinischer Arbeitszeit und vier
+Stunden strukturierter Weiterbildung.
+
+Dokumentation
+der Arbeitszeit
+
+§ 13 a.16 1 Die Mitarbeitenden dokumentieren die geleistete Arbeitszeit.
+2 Die Spitaldirektion bezeichnet die Funktionen, die lediglich zur
+Erfassung ihrer Abwesenheiten verpflichtet sind.
 
 Versicherungen
 
@@ -255,21 +275,27 @@ Diskriminierung wegen Geschlecht, Religion, Ethnie, Nationalität, sexueller Ori
 3 Die Spitaldirektion erlässt Führungsgrundsätze, die vom Spitalrat
 zu genehmigen sind.
 
-D. Nebenbeschäftigungen und öffentliche Ämter12
-Begriffe
-
-§ 16.12 1 Als Nebenbeschäftigung gilt jede Ausübung einer selbstständigen oder unselbstständigen Tätigkeit neben der Anstellung am
-Universitätsspital, insbesondere Beratungstätigkeiten, Lehrverpflichtungen oder die Wahrnehmung von Organfunktionen bei Dritten.
-2 Als öffentliches Amt gilt die Mitgliedschaft in einem Parlament
-oder einer Exekutive, die Tätigkeit an einem Gericht oder in einer Kommission der Eidgenossenschaft, eines Kantons, einer Gemeinde, einer
-Kirchgemeinde oder einer anderen Körperschaft des öffentlichen Rechts.
-
 6
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
 
 813.152
 
+D. Nebenbeschäftigungen, öffentliche Ämter und Interessen-
+bindungen17
+§ 16.12 1 Als Nebenbeschäftigung gilt jede Ausübung einer selbst- Begriffe
+ständigen oder unselbstständigen Tätigkeit neben der Anstellung am
+Universitätsspital, insbesondere Beratungstätigkeiten, Lehrverpflichtungen oder die Wahrnehmung von Organfunktionen bei Dritten.
+2 Als öffentliches Amt gilt die Mitgliedschaft in einem Parlament
+oder einer Exekutive, die Tätigkeit an einem Gericht oder in einer Kommission der Eidgenossenschaft, eines Kantons, einer Gemeinde, einer
+Kirchgemeinde oder einer anderen Körperschaft des öffentlichen Rechts.
+3 Eine Interessenbindung gemäss § 15 a USZG8 liegt vor, wenn eine
+Mitarbeiterin oder ein Mitarbeiter aufgrund einer der nachfolgend aufgeführten Umstände in einen Konflikt mit den Interessen des Universitätsspitals geraten kann:16
+a. Ausübung einer Nebenbeschäftigung oder eines öffentlichen
+Amtes,
+b. Beteiligung an einem Unternehmen.
+4 Einzelheiten regeln die Weisung über Nebenbeschäftigungen und
+öffentliche Ämter sowie die Weisung über den Umgang mit den Interessenkonflikten und die Offenlegung von Interessenbindungen.16
 § 17.12 1 Nebenbeschäftigungen sind nur zulässig, wenn
 Nebena. die Aufgabenerfüllung der oder des Angestellten nicht beeinträch- beschäftigungen
 a. Zulässigkeit
@@ -285,21 +311,8 @@ f. die Interessen anderer Angestellter des Universitätsspitals nicht beeinträc
 § 18.12 Für Nebenbeschäftigungen ist eine Bewilligung der Spital- b. Bewilligung
 direktion erforderlich, wenn Arbeitszeit, Infrastruktur oder Personal
 des Universitätsspitals beansprucht oder eine Organfunktion bei Dritten übernommen wird.
-§ 19.12 Vor der Übernahme einer Nebenbeschäftigung informiert c. Information
-die oder der Angestellte die Spitaldirektion. Diese entscheidet in Ab- und Entscheid
-sprache mit der vorgesetzten Stelle der oder des Angestellten, ob eine
-Bewilligung eingeholt werden muss. Sie kann auch nachträglich und
-von sich aus das Einholen einer Bewilligung verlangen.
-§ 20.12 1 Professorinnen und Professoren, die auch von der Univer- d. Professoren
-sität Zürich angestellt sind, informieren die Spitaldirektion über ihre der Universität
-Nebenbeschäftigungen.
-2 Beanspruchen sie Infrastruktur oder Personal des Universitätsspitals, holen sie eine Bewilligung der Spitaldirektion ein. Im Übrigen
-sind sie vom Bewilligungserfordernis entbunden, soweit die Nebenbeschäftigungen von der Universität bewilligt worden sind.
-3 Die Spitaldirektion kann die Bewilligungen gemäss §§ 57 der Personalverordnung der Universität Zürich vom 29. November 20147 einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
-4 Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach
-Abs. 2 unter Auflagen erteilen.
 
-1. 10. 23 - 122
+1. 1. 25 - 127
 
 7
 
@@ -307,10 +320,39 @@ Abs. 2 unter Auflagen erteilen.
 
 Personalreglement des Universitätsspitals Zürich (PR-USZ)
 
-Öffentliche
+c. Information
+und Entscheid
+
+§ 19.12 Vor der Übernahme einer Nebenbeschäftigung informiert
+die oder der Angestellte die Spitaldirektion. Diese entscheidet in Absprache mit der vorgesetzten Stelle der oder des Angestellten, ob eine
+Bewilligung eingeholt werden muss. Sie kann auch nachträglich und
+von sich aus das Einholen einer Bewilligung verlangen.
+
+d. Professoren
+der Universität
+
+§ 20.12 1 Professorinnen und Professoren, die auch von der Universität Zürich angestellt sind, informieren die Spitaldirektion über ihre
+Nebenbeschäftigungen.
+2 Beanspruchen sie Infrastruktur oder Personal des Universitätsspitals, holen sie eine Bewilligung der Spitaldirektion ein. Im Übrigen
+sind sie vom Bewilligungserfordernis entbunden, soweit die Nebenbeschäftigungen von der Universität bewilligt worden sind.
+3 Die Spitaldirektion kann die Bewilligungen gemäss §§ 57 der Personalverordnung der Universität Zürich vom 29. November 20147 einfordern. Sie kann bei den Betroffenen und der Universität weitere Auskünfte einholen.
+4 Sie kann die Abgeltung der Infrastruktur- und Personalkosten verlangen. In Absprache mit der Universität kann sie einen Teil der erzielten Nebeneinkünfte als Abgabe einfordern und Bewilligungen nach
+Abs. 2 unter Auflagen erteilen.
+
+Öffentliche 
 Ämter
 
 § 21.12 Die Ausübung öffentlicher Ämter richtet sich nach dem Personalgesetz.
+
+Offenlegung 
+Interessenbindungen
+
+§ 21 a.16 1 Die Interessenbindungen der Mitglieder der Spitaldirektion sowie der Führungspersonen, die den Mitgliedern der Spitaldirektion direkt unterstellt sind, werden in einem öffentlich zugänglichen
+Register geführt. Die Unterstellungsverhältnisse ergeben sich aus dem
+jeweils per 1. März gültigen Organigramm.
+2 Des Weiteren werden die Interessenbindungen der Klinik- und
+Institutsdirektoren, der Chefärztinnen und Chefärzte sowie der Leitenden Ärztinnen und Ärzte in einem öffentlich zugänglichen Register
+aufgeführt.
 
 Ausführungsbestimmungen
 
@@ -320,15 +362,17 @@ die Nebenbeschäftigungen und die Tätigkeit im Rahmen öffentlicher
 Abgeltungen und die Abgaben.12
 2 Sie achtet auf eine weitgehende Harmonisierung mit den Vorschriften der Universität Zürich. Sie kann mit den zuständigen Organen der Universität ein gemeinsames Reglement erlassen.
 
+8
+
+Personalreglement des Universitätsspitals Zürich (PR-USZ)
+
+813.152
+
 E. Erfindungen und urheberrechtlich geschützte Werke
-Grundsatz
-
-§ 23. Das Universitätsspital unterstützt die Entwicklung und Verwertung von Erfindungen und setzt sich für den Schutz des geistigen
+§ 23. Das Universitätsspital unterstützt die Entwicklung und Ver- Grundsatz
+wertung von Erfindungen und setzt sich für den Schutz des geistigen
 Eigentums ein.
-
-Erfindungen
-
-§ 24.12 1 Erfindungen, die Angestellte des Universitätsspitals bei
+§ 24.12 1 Erfindungen, die Angestellte des Universitätsspitals bei Erfindungen
 Ausübung ihrer dienstlichen Tätigkeit machen oder an denen sie mitwirken, stehen im Eigentum des Universitätsspitals, soweit keine anderslautenden Vereinbarungen getroffen wurden.
 2 Die Spitaldirektion kann den Angestellten die Auswertung oder
 das Verwendungsrecht überlassen. Angestellte, denen die Auswertung
@@ -337,24 +381,13 @@ Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung
 3 Für Erfindungen im Bereich der universitären Forschung und Lehre
 gelten die Bestimmungen der Verordnung über die Forschung und Lehre
 der Universität im Gesundheitsbereich vom 16. April 20036.
-
-Urheberrechtlich geschützte
-Werke
-
-§ 25. 1 Die Verwertungsrechte an einem urheberrechtlich geschützten Werk, das in Ausübung der dienstlichen Tätigkeit geschaffen
-wurde, stehen dem Universitätsspital zu, soweit keine anderslautenden
+§ 25. 1 Die Verwertungsrechte an einem urheberrechtlich geschütz- Urheberrechtten Werk, das in Ausübung der dienstlichen Tätigkeit geschaffen lich geschützte
+wurde, stehen dem Universitätsspital zu, soweit keine anderslautenden Werke
 Vereinbarungen getroffen wurden.
 2 Die Spitaldirektion kann den Angestellten die Verwertung überlassen. Angestellte, denen die Verwertung eines urheberrechtlich
 geschützten Werkes von erheblicher wirtschaftlicher oder technischer
 Bedeutung nicht überlassen wird, haben Anspruch auf eine angemessene Vergütung. Das Obligationenrecht gilt sinngemäss.
-
-8
-
-Personalreglement des Universitätsspitals Zürich (PR-USZ)
-
-813.152
-
-§ 25 a.11 1 Vorbehältlich §§ 24 und 25 stehen sämtliche in Ausübung Weitere
+§ 25 a.11 1 Vorbehältlich §§ 24 und 25 stehen sämtliche in Ausübung Weitere 
 der dienstlichen Tätigkeit geschaffenen Ergebnisse, insbesondere Proto- Arbeitskolle, Skizzen, Laborbücher und Produkte, im Eigentum des Universi- ergebnisse
 tätsspitals.
 2 Vorbehalten sind anderslautende vertragliche Vereinbarungen.
@@ -363,8 +396,31 @@ F. Schluss- und Übergangsbestimmungen
 § 26. Die Spitaldirektion passt Bewilligungen, Auflagen und an- Bestehende
 dere, im Zeitpunkt des Inkrafttretens dieses Reglements bestehende Arbeitsverhältnisse
 Dauerrechtsverhältnisse an die Vorgaben dieses Reglements an.
-§ 27. Dieses Personalreglement tritt am ersten Tag des zweiten Inkrafttreten
+
+1. 1. 25 - 127
+
+9
+
+813.152
+Inkrafttreten
+
+Personalreglement des Universitätsspitals Zürich (PR-USZ)
+
+§ 27. Dieses Personalreglement tritt am ersten Tag des zweiten
 Monats nach seiner Genehmigung durch den Regierungsrat2 in Kraft3.
+
+Übergangsbestimmungen zur Änderung vom 18. September 2024
+(OS 79, 465)
+1. Die klinische Arbeitszeit der Assistenzärztinnen und -ärzte wird
+etappenweise auf den Wert von § 13 Satz 2 reduziert. Sie beträgt:
+a. bis 31. Dezember 2024: 46 Stunden pro Woche,
+b. von 1. Januar 2025 bis 31. Dezember 2025: 45 Stunden pro Woche,
+c. von 1. Januar 2026 bis 31. Dezember 2026: 44 Stunden pro Woche,
+d. von 1. Januar 2027 bis 31. Dezember 2027: 43 Stunden pro Woche,
+e. ab 1. Januar 2028: 42 Stunden pro Woche.
+2. Die Assistenzärztinnen und -ärzte unterstützen das Universitätsspital bei der Feststellung und Umsetzung von Massnahmen, um
+die Reduktion der Arbeitszeit mit einer entsprechenden Effizienzsteigerung zu kompensieren.
+3. Bei Übertreffen der jährlichen Effizienzziele kann die Spitaldirektion auch eine raschere Reduktion der klinischen Arbeitszeit beschliessen.
 
 1
 
@@ -381,15 +437,29 @@ Vom Regierungsrat genehmigt am 3. Dezember 2008.
 10 Obsolet.
 11 Eingefügt durch B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft
 seit 1. August 2022 (ABl 2022-08-19).
-12 Fassung gemäss B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft
+2
+
+10
+
+Personalreglement des Universitätsspitals Zürich (PR-USZ)
+
+813.152
+
+12
+
+Fassung gemäss B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft
 seit 1. August 2022 (ABl 2022-08-19).
 13 Aufgehoben durch B vom 9. März 2022 (OS 77, 438; ABl 2022-04-08). In Kraft
 seit 1. August 2022 (ABl 2022-08-19).
 14 Inkrafttreten: 1. Oktober 2023 (OS 78, 377; ABl 2023-09-15).
-15 Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN.
+15 Aufgehoben durch Urteil des Verwaltungsgerichts vom 2. März 2023 (AN.
 2022.00006).
-2
+16 Eingefügt durch B vom 18. September 2024 (OS 79, 465; ABl 2024-11-01). In
+Kraft seit 1. Januar 2025.
+17 Fassung gemäss B vom 18. September 2024 (OS 79, 465; ABl 2024-11-01). In
+Kraft seit 1. Januar 2025.
+18 Aufgehoben durch B vom 18. September 2024 (OS 79, 465; ABl 2024-11-01). In
+Kraft seit 1. Januar 2025.
+1. 1. 25 - 127
 
-1. 10. 23 - 122
-
-9
+11
