@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "890a"
 title: "Verordnung über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds"
 lang: "de"
-version: "2024-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/890a/versions/4249/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/890a/versions/4366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10969"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Arbeitslosenversicherung und den Arbeitslosenhilfsfonds
 
-vom 05.11.2002 (Stand 01.09.2024)
+vom 05.11.2002 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -43,7 +43,7 @@ beschliesst:
 <sup>1</sup> Der Kanton ist in drei Arbeitsvermittlungsregionen eingeteilt: \*
 
 - a. \*
-- b. \* Arbeitsvermittlungsregion I: bestehend aus den Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Luzern, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau, Weggis
+- b. \* Arbeitsvermittlungsregion I: bestehend aus den Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Horw, Inwil, Kriens, Luzern, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau, Udligenswil, Vitznau, Weggis
 - c. \* …
 - d. \* Arbeitsvermittlungsregion II: bestehend aus den Gemeinden Altishofen, Beromünster, Büron, Dagmersellen, Egolzwil, Eich, Ettiswil, Geuensee, Hildisrieden, Knutwil, Mauensee, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Schenkon, Schlierbach, Schötz, Sempach, Sursee, Triengen, Wauwil, Wikon
 - e. \* Arbeitsvermittlungsregion III: bestehend aus den Gemeinden Alberswil, Altbüron, Buttisholz, Doppleschwand, Entlebuch, Escholzmatt-Marbach, Fischbach, Flühli, Grossdietwil, Grosswangen, Hasle, Hergiswil, Luthern, Malters, Menznau, Romoos, Ruswil, Schüpfheim, Schwarzenberg, Ufhusen, Werthenstein, Willisau, Wolhusen, Zell
@@ -122,6 +122,7 @@ G 2002 548
 | § 2 Abs. 1, b. | 09.12.2020 | 01.01.2021 | geändert | G 2020-099 |
 | § 2 Abs. 1, b. | 28.02.2023 | 01.01.2023 | geändert | G 2023-027 |
 | § 2 Abs. 1, b. | 02.07.2024 | 01.09.2024 | geändert | G 2024-048 |
+| § 2 Abs. 1, b. | 07.01.2025 | 01.01.2025 | geändert | G 2025-002 |
 | § 2 Abs. 1, c. | 16.03.2007 | 01.04.2007 | geändert | G 2007 40 |
 | § 2 Abs. 1, c. | 28.02.2023 | 01.01.2023 | aufgehoben | G 2023-027 |
 | § 2 Abs. 1, d. | 04.12.2012 | 01.01.2013 | geändert | G 2012 349 |
@@ -198,6 +199,7 @@ G 2002 548
 | 02.07.2024 | 01.09.2024 | § 2 Abs. 1, b. | geändert | G 2024-048 |
 | 02.07.2024 | 01.09.2024 | § 2 Abs. 1, d. | geändert | G 2024-048 |
 | 02.07.2024 | 01.09.2024 | § 2 Abs. 1, e. | geändert | G 2024-048 |
+| 07.01.2025 | 01.01.2025 | § 2 Abs. 1, b. | geändert | G 2025-002 |
 
 [^1]: SRL Nr. 890
 [^2]: SR 837.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
