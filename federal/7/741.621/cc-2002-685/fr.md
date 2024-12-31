@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordonnance du 29 novembre 2002 relative au transport des marchandises dangereuses par route (SDR)"
 short: "SDR"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-685-20230101-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-685-20250101-fr-xml-26.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative au transport des marchandises dangereuses par route
 
 (SDR)
 
-du 29 novembre 2002 (État le 1<sup>er</sup> janvier 2023)
+du 29 novembre 2002 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -240,8 +240,8 @@ Appendice 1
 |---|---|---|
 | Partie 1: Dispositions générales |  |  |
 | Chap. 1.1: Champ d’application et applicabilité 1.1.3 Exemptions 1.1.3.1 Exemptions liées à la nature de l’opération de transport |  |  |
-| 1.1.3.1 let. a | 1.1.3.1 a) | Le ch. 1.1.3.1 a) ADR s’applique uniquement aux quantités maximales totales par unité de transport fixées au tableau A figurant à la fin du présent appendice. Dans le tableau A, par «quantité maximale totale par unité de transport», on entend:– pour les objets: la masse totale en kilogrammes sans leur emballage;– pour les objets de la classe 1: la masse nette en kilogrammes de la matière explosible;– pour les matières solides, les gaz liquéfiés, les gaz liquéfiés réfrigérés et les gaz dissous: la masse nette en kilogrammes;– pour les matières liquides: la quantité totale des marchandises dangereuses contenues, en litres;– pour les gaz comprimés et les produits chimiques sous pression: la contenance en eau du récipient en litres. Lorsque des marchandises dangereuses appartenant à des catégories de transport différentes, telles que définies dans le tableau A, sont transportées dans la même unité de transport, la somme des quatre éléments suivants ne doit pas dépasser 300: |
-|  |  | – la quantité de matières et d’objets de quantité maximale totale 1 multipliée par 300,– la quantité de matières et d’objets de quantité maximale totale 5 multipliée par 60,– la quantité de matières et d’objets de quantité maximale totale 100 multipliée par 3, et– la quantité de matières et d’objets de quantité maximale totale 300. |
+| 1.1.3.1, let. a | 1.1.3.1 a) | Le ch. 1.1.3.1 a) ADR s’applique uniquement aux quantités maximales totales par unité de transport fixées ci-après:– catégorie de transport 0: 0– catégorie de transport 1: 1– catégorie de transport 2: 100– catégories de transport 3 et 4: 300– quantités maximales dérogeant à la catégorie de transport: Classe 4.3: 0 matières appartenant au groupe d’emballage I Classe 1: 1 matières des divisions 1.1C–1.5D et objets des divisions 1.1B et 1.2B Classe 4.2: matières appartenant au groupe d’emballage II Classe 4.3: matières appartenant aux groupes d’emballage II et III et ne figurant pas <br>dans la quantité maximale autorisée 0 Classe 1: 5 objets des divisions 1.1C–1.1J, 1.2C–1.2J, 1.3C–1.3J, 1.4B–1.4S, 1.6N Classe 4.1: n<sup>os</sup> ONU 3225–3230, 3531 et 3532 Classe 5.1: matières appartenant au groupe d’emballage II Classe 5.2: n<sup>os</sup> ONU 3105–3110 Par «quantité maximale totale par unité de transport», on entend:– pour les objets, la masse totale en kilogrammes sans leur emballage (pour les objets de la classe 1, la masse nette en kilogrammes de la matière explosible; pour les marchandises dangereuses transportées dans des appareils et équipements décrits plus en détail dans l’annexe A de l’ADR, la quantité totale des marchandises dangereuses contenues en kilogrammes ou en litres);– pour les matières solides, les gaz liquéfiés, les gaz liquéfiés réfrigérés et les gaz dissous, la masse nette en kilogrammes;– pour les matières liquides, la quantité totale des marchandises dangereuses contenues, en litres;– pour les gaz comprimés, les gaz adsorbés et les produits chimiques sous pression, la contenance en eau du récipient en litres. Lorsque des marchandises dangereuses appartenant à des catégories de transport différentes sont trans- portées dans la même unité de transport, la somme de:– la quantité de matières et d’objets de quantité maximale totale 1 multipliée par 300,– la quantité de matières et d’objets de quantité maximale totale 5 multipliée par 60,– la quantité de matières et d’objets de quantité maximale totale 100 multipliée par 3, et– la quantité de matières et d’objets de quantité maximale 300,<br>ne doit pas dépasser une valeur calculée de 300. |
+| Tableau A relatif au ch. 1.1.3.1, let. a |  | *Abrogé* |
 | 1.1.3.1 let. c | 1.1.3.1 c) | Les emballages énumérés au ch. 1.1.3.1 c) ADR, y compris les grands récipients pour vrac (GRV) et les grands emballages, dont la contenance est supérieure à 450 litres, doivent être conformes aux dispositions des parties 4 et 6 ADR pour ce qui est de l’emballage, des épreuves, de l’homologation et du marquage. |
 | 1.1.3.6 Exemptions en fonction des quantités transportées par unité de transport |  |  |
 | 1.1.3.6.2 | 1.1.3.6.2 | Les prescriptions suivantes ne s’appliquent pas aux transports concernés par les exemptions visées au ch. 1.1.3.6 ADR:– l’assurance responsabilité civile augmentée,– les dispositions du présent appendice relatives à l’arrêt et au stationnement (ch. 8.4.3); les restrictions de circulation (art. 13) doivent toutefois être appliquées. |
@@ -258,7 +258,7 @@ Appendice 1
 | Chap. 1.5: Dérogations 1.5.3 Dérogation pour les envois militaires |  |  |
 |  |  | Les dispositions relatives aux transports routiers militaires sont applicables aux envois militaires. |
 | Chap. 1.6: Mesures transitoires 1.6.1 Divers |  |  |
-| 1.6.1.1 | 1.6.1.1 | Les matières et objets peuvent être transportés jusqu’au 30 juin 2023 selon les prescriptions en vigueur jusqu’au 31 décembre 2022. |
+| 1.6.1.1 | 1.6.1.1 | Les matières et objets peuvent être transportés jusqu’au 30 juin 2025 selon les prescriptions en vi- gueur jusqu’au 31 décembre 2024. |
 | 1.6.1.44 | 1.6.1.44 | *Abrogé* |
 | 1.6.3 Citernes fixes (véhicules citernes), citernes démontables et véhicules-batteries |  |  |
 | 1.6.3.30*a* |  | Les citernes à déchets opérant sous vide au sens du ch. 1.2.1 ADR prévues pour le transport de déchets dangereux, construites avant le 1<sup>er</sup> janvier 1999 et qui correspondaient aux directives EMPA en vigueur jusqu’au 31 décembre 1998, mais qui ne sont pas conformes aux prescriptions du chap. 6.10 ADR applicables à partir du 1<sup>er</sup> janvier 1999, peuvent encore être utilisées après cette date. Elles seront assujetties aux prescriptions techniques des directives EMPA[^42], à l’exception des prescriptions concernant les intervalles entre les contrôles périodiques. Elles seront soumises aux fréquences de contrôles périodiques prescrites au ch. 6.10.4 ADR. |
@@ -268,7 +268,7 @@ Appendice 1
 | 1.6.5.1*a* |  | En dérogation aux remarques d) et g) du tableau du ch. 9.2.1 ADR, il n’existe pas d’obligation d’équiper après coup d’un système ABS et d’un dispositif de frein d’endurance les véhicules visés au ch. 9.2.3.1 ADR, si tant est qu’ils aient été immatriculés pour la première fois avant le 1<sup>er</sup> janvier 1994. |
 | 1.6.14 Conteneurs-citernes de chantier |  |  |
 | 1.6.14.1 |  | Les conteneurs-citernes de chantier construits avant le 1<sup>er</sup> janvier 2013 et équipés d’une collerette de protection avec un jeu de moins de 25 mm au-dessus de la plus haute des parties à protéger peuvent continuer à être utilisés. |
-| 1.6.14.2 |  | Les agréments de type pour les conteneurs-citernes de chantier d’une capacité maximale de 3000 litres qui ont été délivrés avant le 1<sup>er</sup> juillet 2019 conformément aux dispositions en vigueur jusqu’au 31 décembre 2018 ne sont pas retirés, en dérogation au ch. 6.8.2.3.3 ADR. |
+| 1.6.14.2 |  | Les agréments de type pour les conteneurs-citernes de chantier d’une capacité maximale de 3000 litres qui ont été délivrés avant le 1<sup>er</sup> juillet 2019 conformément aux dispositions en vigueur jusqu’au 31 décembre 2018 ne sont pas retirés, en dérogation au ch. 1.8.7.2.2.2 ADR. |
 | 1.6.14.3 |  | Les conteneurs-citernes d’une capacité maximale de 3000 litres ayant fait l’objet d’un agrément de type conformément aux dispositions en vigueur jusqu’au 31 décembre 2018, peuvent continuer d’être utilisés. Ils sont soumis aux contrôles et inspections visés au ch. 6.14.1.1.2 ainsi qu’aux prescriptions d’utilisation prévues au ch. 4.8 du présent appendice. |
 | 1.6.14.4 |  | Le transport de 1150 litres, au maximum, de carburant diesel (n<sup>o</sup> ONU 1202) dans des conteneurs-citernes de chantier d’une capacité du réservoir maximale de 1210 litres bénéficie des exemptions selon le ch. 1.1.3.6.2 ADR, comme les colis. La signalisation des conteneurs-citernes de chantier se fonde sur le chap. 5.3 ADR. Les véhicules transporteurs avec lesquels les conteneurs-citernes de chantier sont transportés ne doivent pas porter de signalisation. Pour ce qui est du passage dans les tunnels, les conteneurs-citernes de chantier sont soumis aux mêmes restrictions que les unités de transport qui doivent être signalées. |
 | 1.6.14.5 |  | Pour les conteneurs-citernes de chantier construits jusqu’au 30 juin 2023 selon la norme mentionnée au ch. 6.14.1.3, aucune obligation d’équipement n’est prévue concernant l’estampillage du numéro de série de la citerne sur le réservoir et la fixation de la plaque. |
@@ -317,16 +317,16 @@ Appendice 1
 | Chap. 7.5: Prescriptions relatives au chargement, au déchargement et à la manutention 7.5.2 Interdiction du chargement en commun |  |  |
 | 7.5.2.2 Remarque a | 7.5.2.2 Remarque a) | **Chargement en commun de moyens de mise à feu et de matières explosibles dans un même véhicule** Les titulaires d’un permis de minage (art. 57 et 58 OExpl) sont autorisés à charger dans le même véhicule des colis contenant des objets du groupe de compatibilité B (détonateurs) et des colis contenant des matériaux et des objets du groupe de compatibilité D (matières explosibles et objets contenant des matières explosibles) aux conditions suivantes:a. Le transport s’effectue exclusivement selon le ch. 1.1.3.6 ADR: exemptions liées aux quantités transportées par unité de transport.b. La masse nette de matières explosibles ne dépasse pas 20 kg par unité de transport.c. Il n’est possible d’utiliser comme détonateurs que les articles du groupe de compatibilité B autorisés par l’Office fédéral de la police, Office central pour les explosifs et la pyrotechnique, à raison d’une quantité totale ne dépassant pas 50 articles par unité de transport.d. Les détonateurs doivent se trouver sur le sol du véhicule. Les matières explosibles et les objets contenant des matières explosibles doivent se trouver dans le coffre s’il s’agit d’une voiture de tourisme ou sur la surface de chargement s’il s’agit d’une voiture de livraison.e. Une copie de l’agrément relatif au compartiment de protection ou système spécial de contenant de protection selon les ch. 5.4.1.2.1, let. d, et 8.1.2.2, let. c, ADR, n’est pas nécessaire. |
 | 7.5.11 Dispositions supplémentaires relatives à des classes ou à des marchandises particulières |  |  |
-| CV 36 | CV 36 | ... |
+| CV 36 | CV 36 | … |
 | Partie 8: Prescriptions relatives aux équipages, à l’équipement et à l’exploitation des véhicules et à la documentation |  |  |
 | Chap. 8.1: Prescriptions générales relatives aux unités de transport et au matériel de bord 8.1.2 Documents de bord |  |  |
 | 8.1.2.1 let. a | 8.1.2.1 a) | Le transport sans document de transport est autorisé pour:– les emballages vides non nettoyés appartenant à la catégorie de transport 4, à l’exception du n<sup>o</sup> ONU 3509;– les bouteilles à gaz remplies ou vides pour les appareils respiratoires des services d’urgence et pour les appareils de plongée (Cl. 2, n<sup>o</sup> ONU 1002, code de classification 1A et n<sup>o</sup> ONU 3156, code de classification 1O). |
 | 8.1.2.1 let. d | 8.1.2.1 d) | Le document d’identification que chaque membre de l’équipage est tenu d’avoir sur lui selon le ch. 1.10.1.4 ADR doit être un document officiel. |
 | Chap. 8.2: Prescriptions relatives à la formation de l’équipage du véhicule 8.2.1 Champ d’application et prescriptions générales relatives à la formation des conducteurs |  |  |
-|  | 8.2.1 | Les courses avec des véhicules qui doivent être signalés ne sont autorisées sans certificat de formation ADR que s’il s’agit:a. de courses de transfert de véhicules en panne;b. de courses d’essai liées à une réparation ou à une panne;c. de courses effectuées avec des véhicules-citernes pour se rendre à un contrôle de véhicule ou de citerne prescrit;d. de courses effectuées avec des véhicules-citernes par des experts de la circulation pendant le contrôle du véhicule. |
+|  | 8.2.1 | Les courses avec des véhicules qui doivent être signalés ne sont autorisées sans certificat de formation ADR que s’il s’agit:a. de courses de transfert de véhicules en panne;b. de courses d’essai liées à une réparation ou à une panne;c. de courses effectuées avec des véhicules-citernes pour se rendre à un contrôle de véhicule ou de citerne prescrit et de courses effectuées avec des véhicules munis de batteries fixes fournissant de l’énergie hors de l’engin de transport pour se rendre à un contrôle de véhicule;d. de courses effectuées avec des véhicules-citernes ou des véhicules munis de batteries fixes fournissant de l’énergie hors de l’engin de transport par des experts de la circulation pendant le contrôle du véhicule. |
 | 8.2.1.7 Formation spéciale des conducteurs de la classe 7 |  |  |
 | 8.2.1.7.1 |  | Les prescriptions du ch. 8.2.1 ADR s’appliquent aux conducteurs de véhicules transportant des matières radioactives des numéros ONU 2912 à 2919, 2977, 2978 et 3321 à 3333. |
-| 8.2.1.7.2 |  | Les conducteurs de véhicules transportant exclusivement des matières de la classe 7, et cela uniquement à l’intérieur de la Suisse, peuvent être dispensés de participer au cours de formation de base. Ils doivent suivre un cours de radioprotection et un cours de spécialisation pour le transport de matières radioactives et réussir l’examen. Le cours de radioprotection et le cours de spécialisation doivent comprendre chacun au moins 8 séances d’enseignement. La participation au cours et la réussite de l’examen sont attestées dans le certificat de formation SDR[^46] par la mention «Transport de matières radioactives selon le ch. 8.2.1.7.2, appendice 1, SDR, valable uniquement pour le transport en Suisse». Le certificat est renouvelé pour cinq ans si le candidat participe à un cours de recyclage et réussit l’examen dans les douze mois précédant la date d’échéance dudit certificat. |
+| 8.2.1.7.2 |  | En lieu et place du cours de formation de base et du cours de spécialisation sur la classe 7 selon l’ADR, les conducteurs de véhicules transportant exclusivement des matières de la classe 7, et cela uniquement à l’intérieur de la Suisse, peuvent suivre un cours de radioprotection (champ d’application I 16, conducteurs de véhicules transportant des matières radioactives selon la SDR, tableau 1, annexe 4 de l’ordonnance du DFI du 26 avril 2017 sur les formations, les formations continues et les activités autorisées en matière de radioprotection[^46]) et passer un examen. Ce cours doit comprendre le cours de spécialisation sur la classe 7 ainsi que des exercices pratiques individuels couvrant au minimum les premiers secours, la lutte contre les incendies et les mesures à prendre en cas d’incident. Si l’examen est réussi, le conducteur se verra délivrer un certificat de formation SDR avec la mention «Transport de matières radioactives selon le ch. 8.2.1.7.2, appendice 1, SDR, valable uniquement pour le transport en Suisse». Le certificat est renouvelé pour cinq ans si le candidat participe à nouveau au cours de radioprotection et réussit l’examen dans les douze mois précédant la date d’échéance dudit certificat. |
 | 8.2.1.8 Formation des conducteurs titulaires d’un permis de minage ou d’emploi |  |  |
 |  |  | Les titulaires d’une autorisation valable d’emploi avec mention FWB ou HA ou d’une autorisation valable de minage (art. 51 et 52 OExpl) sont autorisés à transporter, sans certificat de formation ADR, des marchandises dangereuses de la classe 1. Cette autorisation est cependant limitée aux explosifs et engins pyrotechniques pour lesquels les permis ont été délivrés. |
 | Chap. 8.4: Prescriptions relatives à la surveillance des véhicules 8.4.3 Arrêt et stationnement 8.4.3.1 Arrêt et stationnement – généralités |  |  |
@@ -340,46 +340,6 @@ Appendice 1
 | Partie 9: Prescriptions relatives à la construction et à l’agrément des véhicules |  |  |
 | Chap. 9.1: Champ d’application, définitions et prescriptions relatives à l’agrément des véhicules 9.1.2 Agrément des véhicules EX/II, EX/III, FL et AT ainsi que des MEMU |  |  |
 |  |  | Les chariots à moteur destinés au transport de marchandises dangereuses dans des citernes conformément au ch. 7.4.1 du présent appendice doivent être conformes aux prescriptions des chap. 9.1, 9.2 et 9.7 ADR, à l’exception de celles des ch. 9.2.3, 9.2.5 et 9.7.5.2 ADR. Le certificat d’agrément selon le ch. 9.1.3.5 ADR attestera de la conformité auxdites prescriptions; à cet égard, la désignation du véhicule (AT) sera indiquée au ch. 7 du certificat d’agrément, tandis que la mention «Autorisation en tant que véhicule AT conformément au ch. 7.4.1, appendice 1, SDR» et le secteur de circulation autorisé seront inscrits au ch. 11. |
-
-Tableau A relatif au ch. 1.1.3.1, let. a:
-
-| Matières ou objets | Quantité maximale totale par unité de transport |
-|---|---|
-| Classe 1: 1.1A, 1.1L, 1.2L, 1.3L, 1.4L, N<sup>o</sup> ONU 0190 | 0 |
-| Classe 3: N<sup>o</sup> ONU 3343 |  |
-| Classe 4.2: matières appartenant au groupe d’emballage I |  |
-| Classe 4.3: matières appartenant au groupe d’emballage I |  |
-| Classe 5.1: N<sup>o</sup> ONU 2426 |  |
-| Classe 6.1: N<sup>os</sup> 1051, 1600, 1613, 1614, 2312, 3250 et 3294 |  |
-| Classe 6.2: N<sup>os</sup> 2814, 2900 et 3549 |  |
-| Classe 7: N<sup>o</sup> ONU 2912–2919, 2977, 2978, 3321–3333 |  |
-| Classe 8: N<sup>o</sup> ONU 2215 (ANHYDRIDE MALEIQUE FONDU) |  |
-| Classe 9: N<sup>os</sup> ONU 2315, 3151, 3152 et 3432 ainsi que les appareils qui contiennent de telles matières ou des mélanges de celles-ci |  |
-| ainsi que les emballages vides non nettoyés ayant contenu des matières figurant dans cette catégorie de transport, à l’exception de ceux classés sous le N<sup>o</sup> ONU 2908. |  |
-| Classe 1: matières des divisions 1.1C–1.5D et objets des divisions 1.1B et 1.2B | 1 |
-| Classe 4.1: N<sup>os</sup> ONU 3221–3224 et 3231–3240, 3533, 3534 et matières appartenant au groupe d’emballage I |  |
-| Classe 4.2: matières appartenant au groupe d’emballage II |  |
-| Classe 4.3: matières appartenant au groupe d’emballage II ou III |  |
-| Classe 5.1: matières appartenant au groupe d’emballage I |  |
-| Classe 5.2: N<sup>os</sup> ONU 3101–3104, 3111–3120 |  |
-| Matières et objets appartenant au groupe d’emballage I et ne figurant pas dans les quantités maximales autorisées 0 ou 1 ainsi que les matières et objets appartenant aux classes ou groupes suivants: | 5 |
-| Classe 1: Objets des divisions 1.1C–1.1J, 1.2C–1.2J, 1.3C–1.3J, <br>1.4B–1.4S, 1.6N |  |
-| Classe 2: groupes T, TC, TO, TF, TOC et TFC aérosols: groupes C, CO, FC, T, TF, TC, TO, TFC et TOC Produit chimique sous pression: N<sup>os</sup> ONU 3502, 3503, 3504 et 3505 |  |
-| Classe 4.1: N<sup>os</sup> ONU 3225–3230, 3531 et 3532 |  |
-| Classe 5.1: matières appartenant au groupe d’emballage II |  |
-| Classe 5.2: N<sup>os</sup> ONU 3105–3110 |  |
-| Matières et objets appartenant au groupe d’emballage II et ne figurant pas dans les quantités maximales autorisées 0, 1 ou 5 ainsi que les matières et objets appartenant aux classes ou groupes suivants: | 100 |
-| Classe 2: groupe F aérosols: groupe F produits chimiques sous pression: N<sup>o</sup> ONU 3501 |  |
-| Classe 5.1: matières appartenant au groupe d’emballage III |  |
-| Classe 6.1: matières appartenant au groupe d’emballage III |  |
-| Classe 9: N<sup>os</sup> ONU 3090, 3091, 3245, 3480, 3481 et 3536 |  |
-| Matières et objets appartenant au groupe d’emballage III et ne figurant pas dans les quantités maximales autorisées 0, 1, 5 ou 100 ainsi que les matières et objets appartenant aux classes ou groupes suivants: | 300 |
-| Classe 2: groupes A et O aérosols: groupes A et O produits chimiques sous pression: N<sup>o</sup> ONU 3500 |  |
-| Classe 3: N<sup>o</sup> ONU 3473 |  |
-| Classe 4.3: N<sup>o</sup> ONU 3476 |  |
-| Classe 7: N<sup>os</sup> ONU 2908–2911 |  |
-| Classe 8: N<sup>os</sup> ONU 2794, 2795, 2800, 3028, 3477 et 3506 |  |
-| Classe 9: N<sup>os</sup> ONU 2990 et UN 3072 |  |
 
 Appendice 2
 
@@ -463,7 +423,6 @@ Il y a lieu d’observer les dispositions plus restrictives des appendices 1 et 
 | 1017 | CHLORE | 2 | 2TOC |  | 2.3+5.1+8 | Poids net maximal autorisé: 1000 kg par récipient de transport |
 | 1076 | PHOSGÈNE | 2 | 2TC |  | 2.3+8 | Poids net maximal autorisé: 1000 kg par récipient de transport |
 | 1079 | DIOXYDE DE SOUFRE | 2 | 2TC |  | 2.3+8 | Poids net maximal autorisé: 1000 kg par récipient de transport |
-| 3375 | NITRATE D’AMMONIUM, EN EMULSION, SUSPENSION ou GEL, servant à la fabrication des explosifs de mine, liquide ou solide | 5.1 | O2 | II | 5.1 | En cas de transport sur des unités mobiles de fabrication d’explosifs («Mobile Explosives Manufacturing Units», MEMU) conformément au chap. 6.12 ADR dans des citernes en acier:– non autorisé avec capacité ≥ 1000 l;– autorisé avec capacité < 1000 l, pour autant que les dispositifs d’aération soient des cols de cygne, conformément au ch. 6.12.4.4 ADR |
 |  | Matières explosibles et objets contenant des matières explosibles |  |  |  |  | En cas de transport sur des MEMU: autorisation de l’OFROU conformément au ch. 7.5.5.2.3 ADR |
 
 [^1]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
@@ -511,7 +470,7 @@ Il y a lieu d’observer les dispositions plus restrictives des appendices 1 et 
 [^43]: RS 941.411
 [^44]: RS 930.11
 [^45]: RS 741.41
-[^46]: Cf. instructions de l’OFROU concernant les caractéristiques du certificat de formation SDR.
+[^46]: RS 814.501.261
 [^47]: RS 741.11
 [^48]: RS 0.741.621
 [^49]: Le renvoi a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
