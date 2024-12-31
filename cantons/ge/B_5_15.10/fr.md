@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.10"
 title: "Règlement relatif au traitement des membres du personnel enseignant non nommé"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245401/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249875/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseig
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement relatif au traitement
 des membres du personnel
@@ -77,6 +77,7 @@ professionnelles.(12)
 Source SILGENEVE PUBLIC, 1
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
+
 Art. 3
 Absence de titres requis
 En principe, seuls les candidates et candidats qualifiés peuvent être engagés. Toutefois, la candidate ou le
@@ -138,12 +139,10 @@ annuel élaboré sous la responsabilité générale de la direction à laquelle 
 administratif.
 2 Demeure réservée la résiliation des rapports de service selon les dispositions du statut des membres du corps
 enseignant.(12)
-Art. 7A(9)
-
-Prolongation de la période probatoire
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
+Art. 7A(9) Prolongation de la période probatoire
 La période probatoire peut être prolongée :
 a) d'un an au maximum en cas d'absence, quels qu'en soient les motifs, dépassant 180 jours civils durant les
 2 années scolaires précédentes. La nomination ne sera possible, en principe, que si les absences, quels
@@ -169,7 +168,8 @@ Enseignement primaire
 
 Art. 9(15) Catégories de maîtresses et maîtres non nommés
 Les différentes catégories de maîtresses et maîtres (28 périodes d’enseignement), rattachés à l’enseignement
-primaire, à l’office médico-pédagogique ou à l’office de l'enfance et de la jeunesse, sont les suivantes :
+primaire, à l’office médico-pédagogique ou à l’office cantonal de l'enfance et de la jeunesse, sont les
+suivantes :(18)
 a) chargées et chargés d'enseignement généralistes de l'enseignement primaire au bénéfice d'un
 baccalauréat universitaire et d'un certificat complémentaire d'une année, mention « enseignement
 primaire », délivré par l'Institut universitaire de formation pour l'enseignement (17) ou d'un titre jugé
@@ -179,13 +179,13 @@ l'enseignement primaire décerné jusqu'en 1995, ou le diplôme d'enseignement d
 conformément à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février
 1993;
 b) chargées et chargés d'enseignement généralistes de l’enseignement spécialisé au bénéfice d'une maîtrise
-en enseignement spécialisé (MESP) délivré par l'Institut universitaire de formation pour l'enseignement (17)
+en enseignement spécialisé (MESP) délivré par l'Institut universitaire de formation pour l'enseignement(17)
 ou d'un titre jugé équivalent, notamment un brevet genevois d'aptitude à l'enseignement primaire décerné
 jusqu'en 1995 ou le diplôme d'enseignement d'un autre canton reconnu conformément à l'accord
 intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993;
 c) chargées et chargés d’enseignement spécialistes en éducation physique au bénéfice d’un baccalauréat
 universitaire en sciences du mouvement et du sport (SMS) et d'un diplôme de formation continue (DAS)
-de la discipline, délivré par l'Institut universitaire de formation pour l'enseignement(17) ou d’un titre jugé
+de la discipline, délivré par l'Institut universitaire de formation pour l'enseignement (17) ou d’un titre jugé
 équivalent;
 d) chargées et chargés d’enseignement spécialistes d'autres disciplines au bénéfice d’un baccalauréat délivré
 par une haute école spécialisée ou d'un brevet fédéral dans la discipline d’enseignement concernée et
@@ -201,24 +201,22 @@ a) chargées et chargés d'enseignement :
 primaire et spécialisé :
 classe 18
 2° spécialistes en éducation physique
-et en santé sexuelle et bien-être :
 classe 18
+et en santé sexuelle et bien-être :
 3° spécialistes dans les domaines
 artistiques, de l'alimentation, du
 classe 16
 textile et des travaux manuels :
-b) suppléantes et suppléants :
-1° généralistes :
-classe 16
 Source SILGENEVE PUBLIC, 3
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
-2°
-3°
+b)
 
-spécialistes en éducation physique
+suppléantes et suppléants :
+1° généralistes :
+2° spécialistes en éducation physique
 et en santé sexuelle et bien-être :
-spécialistes dans les domaines
+3° spécialistes dans les domaines
 artistiques, de l'alimentation, du
 textile et des travaux manuels :
 
@@ -226,6 +224,7 @@ Chapitre III
 
 (15)
 
+classe 16
 classe 16
 
 classe 14
@@ -248,9 +247,9 @@ pour faire face à une pénurie de candidats formés et qui suivent régulièrem
 cours d'emploi, une formation pédagogique conforme à la législation fédérale sur la formation
 professionnelle;
 c) maîtresses et maîtres stagiaires en responsabilité au bénéfice du grade universitaire exigé et inscrits à la
-formation dispensée par l'Institut universitaire de formation pour l'enseignement(17) ou dans tout institut de
+formation dispensée par l'Institut universitaire de formation pour l'enseignement (17) ou dans tout institut de
 formation d'enseignantes et d'enseignants ayant conclu une convention de partenariat avec le département
-de l’instruction publique, de la formation et de la jeunesse(13), en vue d'obtenir un diplôme d'enseignement
+de l’instruction publique, de la formation et de la jeunesse (13), en vue d'obtenir un diplôme d'enseignement
 requis par le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de
 maturité, du 4 juin 1998, et le règlement concernant la reconnaissance des diplômes de hautes écoles
 pour les enseignantes et enseignants du degré secondaire I, du 26 août 1999, adoptés par la Conférence
@@ -288,17 +287,17 @@ classe 17(12)
 c) maîtresses et maîtres stagiaires en responsabilité :
 1° maîtresses et maîtres d'enseignement général :
 classe 18
-2° maîtresses et maîtres de disciplines spéciales :
-– éducation physique :
-classe 17
 Source SILGENEVE PUBLIC, 4
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
+2°
 
 d)
 
 e)
 
+maîtresses et maîtres de disciplines spéciales :
+– éducation physique :
 – autres disciplines (économie familiale, alimentation,
 textile, travaux manuels et expression orale) :
 suppléantes et suppléants dans l'enseignement secondaire :
@@ -320,6 +319,7 @@ textile, travaux manuels et expression orale) :
 
 Chapitre IV
 
+classe 17
 classe 14(15)
 
 classe 18(12)
@@ -372,8 +372,6 @@ membres du personnel
 enseignant non nommé
 Modifications :
 1. n.t. : 5/2
-2. n.t. : 12/a 1°, 12/a 2°, 12/b 1°, 12/b 2°,
-12/c 2°
 
 Date
 d'adoption
@@ -386,13 +384,13 @@ vigueur
 01.01.2003
 
 22.10.2003
-29.11.2004
 
 30.10.2003
-01.09.2003
 Source SILGENEVE PUBLIC, 5
 
 rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
+2. n.t. : 12/a 1°, 12/a 2°, 12/b 1°, 12/b 2°,
+12/c 2°
 3. n.t. : 10
 4. n.t. : chap. I, 2/3, 4/4, 5/3
 5. n.t. : rectification selon 7C/1, B 2 05
@@ -418,6 +416,11 @@ chap. III, 11 phr. 1, 12 phr. 1, 12/a 3°,
 16. n. : 8/3
 17. n.t. : rectification selon 7C/1, B 2 05 (9/a,
 9/b, 9/c, 9/d, 11/c)
+18. n.t. : 9 phr. 1
+
+29.11.2004
+
+01.09.2003
 
 27.06.2007
 18.12.2008
@@ -462,5 +465,9 @@ chap. III, 11 phr. 1, 12 phr. 1, 12/a 3°,
 
 03.04.2024
 27.08.2024
+
+18.12.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 6
