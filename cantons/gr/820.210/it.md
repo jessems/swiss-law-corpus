@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.210"
 title: "Energieverordnung des Kantons Graubünden"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/245066/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249238/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7894"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.210
 
 Ordinanza sull'energia del Cantone dei Grigioni (OGE)
-del 19 ottobre 2020 (stato 1 gennaio 2021)
+del 19 ottobre 2020 (stato 1 gennaio 2025)
 
 emanata dal Governo il 19 ottobre 2020
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -718,38 +718,44 @@ risanamento parziale o totale.
 2
 Hanno diritto a sussidi componenti edilizie della superficie di tamponamento termico, per le quali è richiesto in particolare che soddisfino i requisiti energetici conformemente all'allegato 12. Le finestre hanno diritto a sussidi soltanto se viene risanata contemporaneamente la superficie circostante della facciata o del tetto.
 3
-Per risanamenti completi il Cantone può concedere un bonus sul sussidio. È dato
-un risanamento totale quando tutte e tre le superfici principali di un edificio (facciata, finestre, tetto/solaio) vengono rinnovate contemporaneamente e soddisfano le
-condizioni di promozione.
+…*
 4
 Quale condizione per il versamento di sussidi promozionali può essere richiesto un
 certificato energetico cantonale degli edifici con obbligo di consulenza (CECE Plus).
 Art. 46
 Pompe di calore, riscaldamenti a legna e impianti solari termici
 1
-Tra gli impianti tecnici aventi diritto a sussidi conformemente all'articolo 20 e
-all'articolo 22 della legge rientrano impianti per il riscaldamento di locali e per
-l'acqua calda sanitaria in edifici esistenti, come in particolare pompe di calore, ri scaldamenti a legna e impianti solari termici. Per reti di teleriscaldamento valgono le
-prescrizioni previste dall'articolo 48.
+Tra gli impianti tecnici aventi diritto a sussidi conformemente all'articolo 20 della
+legge rientrano impianti per il riscaldamento di locali e per l'acqua calda sanitaria in
+edifici esistenti, come in particolare riscaldamenti a legna, impianti solari termici,
+pompe di calore salamoia/acqua, pompe di calore acqua/acqua fino a 70 kW di potenza nominale e pompe di calore aria/acqua indipendentemente dalla potenza nominale. Per reti di teleriscaldamento valgono le prescrizioni previste dall'articolo 48. *
 2
-Nel caso di impianti per la produzione di calore, solo il sistema di riscaldamento
-principale ha diritto a sussidi. La quantità di calore deve essere prodotta per almeno
-il 75 per cento con energia rinnovabile e deve essere sostituito un riscaldamento a
-olio, a gas naturale oppure a resistenza elettrica.
-3
-Per le installazioni ex novo di sistemi di distribuzione del calore possono essere
-versati sussidi supplementari, se queste avvengono contemporaneamente all'installazione di impianti per la produzione di calore aventi diritto a sussidi.
+Le pompe di calore e i riscaldamenti a legna conformemente al capoverso 1 hanno
+diritto a sussidi se viene sostituito un riscaldamento a olio, a gas oppure a resistenza
+elettrica. Nel caso di tali impianti con una potenza nominale fino a 100 kW, il
+100 per cento del fabbisogno termico complessivo per il riscaldamento di locali e
+per l'acqua calda sanitaria deve essere prodotto con energia rinnovabile. Nel caso di
+tali impianti a partire da 100 kW, il 90 per cento del fabbisogno termico complessivo
+per il riscaldamento di locali e per l'acqua calda sanitaria deve essere prodotto con
+energia rinnovabile. *
+
 16
 
 820.210
-4
+2bis
 
+Nel caso di impianti per la produzione di calore bivalenti conformemente al capoverso 1, la combinazione con un sistema di riscaldamento rinnovabile ha diritto a
+sussidi promozionali. *
+3
+Nel caso di pompe di calore e riscaldamenti a legna conformemente al capoverso 1
+il sussidio promozionale viene calcolato con al massimo 50 W di potenza nominale
+installata per m² di superficie di riferimento energetico (prima del risanamento). *
+4
 Per impianti solari termici per la produzione di acqua calda sanitaria nonché quale
 supporto al riscaldamento possono essere versati sussidi, se si tratta di un'installazione ex novo di un impianto avente una potenza termica nominale del collettore di almeno 2 kW o di un ampliamento dell'impianto, la cui potenza termica nominale supplementare del collettore ammonta ad almeno 2 kW.
 5
 Possono beneficiare di sostegno solo impianti che corrispondono allo stato della
-tecnica. Quale condizione per il versamento di sussidi promozionali può essere richiesta una comprova della garanzia della qualità. Per impianti con una potenza termica superiore ai 70 kW può essere richiesto in aggiunta un sistema di gestione della
-qualità.
+tecnica. Quale condizione per il versamento di sussidi promozionali può essere richiesta una comprova della garanzia della qualità. *
 Art. 47
 Pompe di calore aria/acqua
 1
@@ -771,21 +777,32 @@ per il riscaldamento di locali e per la produzione di acqua calda sanitaria in e
 esistenti.
 2
 Le reti di teleriscaldamento hanno diritto a sussidi se l'impianto per la produzione
-di calore fornisce una potenza termica di almeno 70 kW e la quantità di calore viene
-prodotta per almeno il 75 per cento con energie rinnovabili. Se la rete di teleriscaldamento viene alimentata tramite calore residuo di un termovalorizzatore, affinché
-possano essere versati sussidi la quantità di calore deve essere prodotta per almeno il
-50 per cento con energie rinnovabili.
-3
-Per il calcolo della potenza termica secondo il capoverso 2 è determinante il consumo di calore degli edifici esistenti nei quali grazie all'allacciamento alla rete di tele riscaldamento vengono sostituiti riscaldamenti esistenti a olio, a gas naturale oppure
-a resistenza elettrica.
-4
-Per allacciamenti a reti di teleriscaldamento in funzione possono essere versati sussidi se in tal modo vengono sostituiti riscaldamenti esistenti a olio, a gas naturale oppure a resistenza elettrica e non si verifica un ampliamento di reti di teleriscaldamento ai sensi del capoverso 1.
-
+di calore fornisce una potenza nominale di almeno 70 kW. Nel caso di impianti per
+la produzione di calore con una potenza nominale fino a 100 kW, il 100 per cento
+del fabbisogno termico complessivo per il riscaldamento di locali e per l'acqua calda
+sanitaria deve essere prodotto con energia rinnovabile. Nel caso di impianti a partire
+da 100 kW, il 90 per cento del fabbisogno termico complessivo per il riscaldamento
+di locali e per l'acqua calda sanitaria deve essere prodotto con energia rinnovabile.
+La quantità di calore nella rete di riscaldamento prodotta con energia rinnovabile deve essere pari almeno al 75 per cento. Se la rete di teleriscaldamento viene alimentata tramite calore residuo di un termovalorizzatore, affinché possano essere versati
+sussidi la quantità di calore prodotta con energia rinnovabile deve essere pari almeno
+al 50 per cento. *
 17
 
 820.210
-5
+3
 
+Per il calcolo della potenza termica secondo il capoverso 2 è determinante il consumo di calore degli edifici esistenti nei quali grazie all'allacciamento alla rete di tele riscaldamento vengono sostituiti riscaldamenti esistenti a olio, a gas naturale oppure
+a resistenza elettrica.
+4
+Per allacciamenti fino a 70 kW di potenza nominale a reti di riscaldamento in funzione conformemente al capoverso 2 possono essere versati sussidi se in tal modo
+vengono sostituiti riscaldamenti esistenti a olio, a gas naturale oppure a resistenza
+elettrica e non si verifica un ampliamento della rete di teleriscaldamento ai sensi del
+capoverso 1. Nel caso di impianti bivalenti la combinazione con un sistema di riscaldamento rinnovabile ha diritto a sussidi promozionali. *
+4bis
+Nel caso di allacciamenti a una rete di riscaldamento, il sussidio promozionale
+viene calcolato con una potenza nominale installata pari al massimo a 50 W per m²
+di superficie di riferimento energetico. *
+5
 Possono beneficiare di sostegno solo impianti che corrispondono allo stato della
 tecnica. Quale condizione per il versamento di sussidi promozionali può essere richiesta una comprova della garanzia della qualità e in aggiunta un sistema di gestione della qualità.
 Art. 49
@@ -813,7 +830,11 @@ Conformemente all'articolo 23a della legge vengono concessi sussidi per impianti
 fotovoltaici su edifici e infrastrutture a condizione che presentino un angolo di inclinazione di 60° o più e che siano rivolti verso est, sud od ovest.
 2
 Non vengono concessi sussidi per impianti rialzati su tetti a falde.
+18
+
+820.210
 3
+
 Gli impianti fotovoltaici bifacciali sono esonerati dal requisito relativo all'orientamento conformemente al capoverso 1.
 Art. 53
 Limiti contributivi
@@ -821,29 +842,23 @@ Limiti contributivi
 Conformemente all'articolo 18 della legge, ai nuovi edifici con carattere esemplare
 vengono versati sussidi fino a 100 000 franchi.
 2
-Conformemente all'articolo 19 della legge, per provvedimenti che interessano la
-superficie di tamponamento vengono versati sussidi fino a 200 000 franchi (compreso un eventuale bonus per risanamento completo).
-
-18
-
-820.210
+Conformemente all'articolo 19 della legge e conformemente all'articolo 54a capoverso 1 lettera c dell'ordinanza federale sull'energia6), per misure che interessano la
+superficie di tamponamento vengono versati sussidi fino a 200 000 franchi (compreso un eventuale bonus per risanamento completo). *
 3
-
-Conformemente all'articolo 20 e all'articolo 22 della legge vengono versati i seguenti sussidi per misure a impianti tecnici:
-a)
-per riscaldamenti a legna e pompe di calore fino a 200 000 franchi (compreso
-un eventuale sussidio supplementare per il sistema di distribuzione del calore);
-b)
-per impianti solari termici fino a 50 000 franchi;
+Conformemente all'articolo 20 della legge e conformemente all'articolo 54a capoverso 1 lettera a dell'ordinanza federale sull'energia7) vengono versati i seguenti sussidi per misure a impianti tecnici: *
+a) * per riscaldamenti a legna e pompe di calore monovalenti fino a 200 000 franchi, per impianti bivalenti complessivamente fino a 200 000 franchi;
+b) * per impianti solari termici fino a 100 000 franchi;
 c)
 per reti di teleriscaldamento fino a 200 000 franchi per la rete di riscaldamento;
-d)
-per allacciamenti a una rete di teleriscaldamento in funzione fino a 100 000
-franchi (compreso un eventuale sussidio supplementare per il sistema di distribuzione del calore);
+d) * per allacciamenti a una rete di teleriscaldamento in funzione fino a 100 000
+franchi;
 e)
 per impianti di aerazione controllata fino a 100 000 franchi.
 4
 Conformemente all'articolo 21 della legge, ai miglioramenti dell'indice di utilizzazione vengono versati sussidi fino a 100 000 franchi.
+4bis
+Conformemente all'articolo 54a capoverso 1 lettera b dell'ordinanza federale
+sull'energia8), per l'installazione ex novo di sistemi idraulici di distribuzione del calore vengono versati sussidi fino a 100 000 franchi. *
 5
 Conformemente all'articolo 23a della legge, per impianti di produzione di elettricità
 invernale vengono concessi sussidi fino a 200 000 franchi.
@@ -854,8 +869,21 @@ Se una misura sostenuta finanziariamente dal Cantone permette di conseguire un
 effetto sotto forma di riduzione delle emissioni di CO ₂, il Cantone fa valere nei con fronti della Confederazione questo effetto di riduzione del CO ₂ per il calcolo dei
 contributi globali. L'effetto di riduzione del CO₂ non può essere suddiviso o ceduto
 ad altre organizzazioni.
+
+6)
+7)
+8)
+
+RS 730.01
+RS 730.01
+RS 730.01
+
+19
+
+820.210
 2
-Le imprese esentate dalla tassa sul CO₂ secondo quanto previsto dalla legge fede rale sulla riduzione delle emissioni di CO₂6) non hanno diritto a sussidi promozionali, se si tratta di programmi di promozione che vengono cofinanziati dalla Confederazione mediante contributi globali.
+
+Le imprese esentate dalla tassa sul CO₂ secondo quanto previsto dalla legge fede rale sulla riduzione delle emissioni di CO₂9) non hanno diritto a sussidi promozionali, se si tratta di programmi di promozione che vengono cofinanziati dalla Confederazione mediante contributi globali.
 Art. 55
 Disposizioni esecutive
 1
@@ -867,16 +895,7 @@ Art. 56
 Compiti dell'Ufficio
 1
 L'Ufficio provvede a informare l'opinione pubblica in merito a questioni energetiche e assicura la consulenza in materia energetica, come pure la formazione e il perfezionamento professionale degli specialisti conformemente all'articolo 32 della legge.
-
-6)
-
-RS 641.71
-
-19
-
-820.210
 2
-
 Su richiesta esso fornisce consulenza ai comuni nell'esecuzione delle disposizioni
 sull'energia, nell'istituzione e nella gestione di centri regionali di consulenza energetica nonché in questioni energetiche generali.
 
@@ -885,7 +904,9 @@ Art. 57
 Competenze
 1
 Il Dipartimento competente decide in merito alla concessione di sussidi secondo le
-disposizioni di promozione della legge.
+disposizioni di promozione della legge. Inoltre decide in merito alla concessione di
+sussidi secondo l'ordinanza federale sull'energia10), nella misura in cui l'esecuzione
+sia stata delegata al Cantone. *
 2
 Il Dipartimento competente stipula accordi sugli obiettivi con grandi consumatori
 ed emana disposizioni secondo l'articolo 14 della legge, nella misura in cui non sia
@@ -897,7 +918,17 @@ Contenuto della domanda di costruzione
 1
 Insieme alla domanda di costruzione devono essere inoltrati i certificati energetici
 sulla base degli aiuti per l'esecuzione di cui all'allegato 1.
+9)
+10)
+
+20
+
+RS 641.71
+RS 730.01
+
+820.210
 2
+
 La domanda di costruzione deve contenere i dati energetici per l'accertamento del
 fabbisogno energetico atteso rilevanti per l'oggetto. Per i risanamenti energetici occorre inoltre indicare il cambiamento atteso del fabbisogno energetico.
 3
@@ -916,12 +947,7 @@ Art. 60
 2. Collaudo
 1
 Dopo la conclusione dei lavori autorizzati, i comuni procedono a un collaudo.
-
-20
-
-820.210
 2
-
 Essi possono far verificare i certificati energetici richiesti dall'articolo 58, nonché
 quanto constatato riguardo all'edificio. Il richiedente deve assumersi le spese per la
 verifica da lui cagionate.
@@ -944,52 +970,216 @@ Le autorità competenti per il rilascio della licenza edilizia raccolgono i dati
 Esse inoltrano periodicamente i dati raccolti all'Ufficio.
 3
 Il Dipartimento competente stabilisce i dettagli.
+
+21
+
+820.210
 Art. 63
 Trasferimento di compiti esecutivi a terzi
 1
 Gli incarichi del Cantone a terzi allo scopo di trasferire compiti esecutivi, in particolare nei settori del monitoraggio energetico, dell'esame di domande di promozione, della consulenza energetica nonché della formazione e del perfezionamento professionale vengono conferiti dall'Ufficio.
 
-21
+22
 
 820.210
 
 Tabella modifiche - Secondo decisione
 Decisione
 19.10.2020
-
-22
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 Entrata in vigore
 01.01.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elemento
 atto normativo
+Art. 45 cpv. 3
+Art. 46 cpv. 1
+Art. 46 cpv. 2
+Art. 46 cpv. 2bis
+Art. 46 cpv. 3
+Art. 46 cpv. 5
+Art. 48 cpv. 2
+Art. 48 cpv. 4
+Art. 48 cpv. 4bis
+Art. 53 cpv. 2
+Art. 53 cpv. 3
+Art. 53 cpv. 3, a)
+Art. 53 cpv. 3, b)
+Art. 53 cpv. 3, d)
+Art. 53 cpv. 4bis
+Art. 57 cpv. 1
 
 Cambiamento
 prima versione
+abrogazione
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
 
 Rimando AGS
 2020-044
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+
+23
 
 820.210
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 45 cpv. 3
+Art. 46 cpv. 1
+Art. 46 cpv. 2
+Art. 46 cpv. 2bis
+Art. 46 cpv. 3
+Art. 46 cpv. 5
+Art. 48 cpv. 2
+Art. 48 cpv. 4
+Art. 48 cpv. 4bis
+Art. 53 cpv. 2
+Art. 53 cpv. 3
+Art. 53 cpv. 3, a)
+Art. 53 cpv. 3, b)
+Art. 53 cpv. 3, d)
+Art. 53 cpv. 4bis
+Art. 57 cpv. 1
+
+24
 
 Decisione
 19.10.2020
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
+10.12.2024
 
 Entrata in vigore
 01.01.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Cambiamento
 prima versione
+abrogazione
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
 
 Rimando AGS
 2020-044
-
-23
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
 
 820.210-A1
 
