@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28m"
 title: "Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle"
 lang: "de"
-version: "2023-12-31"
-source: "https://www.lexfind.ch/tolv/233157/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11656"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ Nr. 28m
 Verordnung
 über die Errichtung, Organisation und Finanzierung
 der zentralen Statistikstelle
-vom 15. Juni 2007 (Stand 31. Dezember 2023)
+vom 15. Juni 2007 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 7 Absatz 2 des Statistikgesetzes vom 13. Februar 2006 1,
+gestützt auf § 7 Absatz 2 des Statistikgesetzes vom 13. Februar 20061,
 auf Antrag des Finanzdepartementes,
 beschliesst:
 
@@ -65,10 +65,12 @@ Nr. 28m
 b.
 
 die Koordination, die Durchführung und die Qualitätskontrolle der Registerharmonisierung und die Führung der kantonalen Register gemäss § 2 des Gesetzes
-über die Harmonisierung amtlicher Register (Registergesetz) vom 25. Mai 2009 2,
+über die Harmonisierung amtlicher Register (Registergesetz) vom 25. Mai 20092,
 die Berechnung der Finanzausgleichsleistungen gemäss § 1 Absatz 2 der Verordnung über den Finanzausgleich vom 3. Dezember 20023,
+die Berechnung der Verteilung des Gemeindeanteils am Ertrag der Mindestbesteuerung grosser Unternehmensgruppen auf die Einwohnergemeinden.
 
 c.
+d. *
 
 2 Organisation
 2.1 Kantonale Behörden
@@ -149,8 +151,9 @@ Der Direktor oder die Direktorin hat direkten Zugang zu den Verwaltungsstellen d
 Kantons.
 1
 
-Er oder sie nimmt in der Regel an den Sitzungen des Statistikrates mit beratender Stimme teil und hat das Recht, Anträge zu stellen.
 3
+
+Er oder sie nimmt in der Regel an den Sitzungen des Statistikrates mit beratender Stimme teil und hat das Recht, Anträge zu stellen.
 
 4
 
@@ -171,9 +174,9 @@ Der Kanton stellt der Lustat ein Dotationskapital zur Verfügung. Dieses kann au
 und mit zusätzlichen 25 Basispunkten verzinst.
 1
 
-Der Regierungsrat legt im Rahmen des bewilligten Voranschlagskredites die Aufteilung des Dotationskapitals in Bar- und Sacheinlagen fest.
 2
 
+Der Regierungsrat legt im Rahmen des bewilligten Voranschlagskredites die Aufteilung des Dotationskapitals in Bar- und Sacheinlagen fest.
 3
 
 Die Lustat kann die Bareinlage ganz oder teilweise beziehen.
@@ -183,7 +186,7 @@ Die Lustat kann die Bareinlage ganz oder teilweise beziehen.
 Finanzierung der Leistungen
 Die Lustat finanziert ihre Leistungen mit
 a.
-Gebühren, Vergütungen und Auslagenersatz gemäss der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle 5,
+Gebühren, Vergütungen und Auslagenersatz gemäss der Verordnung über die Gebühren für statistische Dienstleistungen der zentralen Statistikstelle5,
 b. * den jährlichen Abgeltungen gemäss den Leistungsvereinbarungen,
 c.
 Dotationskapital (vom Kanton zur Verfügung gestelltes verzinsliches Kapital),
@@ -200,6 +203,8 @@ Abgeltung *
 
 …*
 
+2
+
 Die Leistungsvereinbarung für die Aufgaben der kantonalen Statistik berücksichtigt bei
 der Abgeltung insbesondere die Kosten für *
 a. * die Durchführung der vom Regierungsrat angeordneten und der Lustat übertragenen Erhebungen,
@@ -210,8 +215,6 @@ e. * die Koordination der statistischen Aktivitäten gemäss Statistikgesetz,
 f. * die methodische Beratung der kantonalen Dienststellen,
 g. * …
 h. * die Zusammenarbeit mit den Statistikstellen des Bundes und der Kantone,
-2
-
 4
 5
 
@@ -246,8 +249,9 @@ Die Lustat erstellt einen Finanzplan. Dieser umfasst alle Bereiche, die in die J
 der Leistungen und der Ressourcen. Der Finanzplan ist jährlich zu aktualisieren. *
 1
 
-Die Lustat bringt dem Finanzdepartement den Finanzplan im Hinblick auf den Aufgaben- und Finanzplan des Kantons rechtzeitig zur Kenntnis. *
 2
+
+Die Lustat bringt dem Finanzdepartement den Finanzplan im Hinblick auf den Aufgaben- und Finanzplan des Kantons rechtzeitig zur Kenntnis. *
 
 § 12
 
@@ -278,9 +282,10 @@ SRL Nr. 610
 
 Nr. 28m
 
+2
+
 Ersatz- und Neuinvestitionen sowie der Unterhalt der Betriebseinrichtungen sind Sache
 der Lustat.
-2
 
 § 14
 
@@ -318,6 +323,7 @@ Nr. 28m
 Element
 Erlass
 § 2a
+§ 2a Abs. 1, d.
 § 3 Abs. 1, a.
 § 3 Abs. 1, c.
 § 3 Abs. 1, cbis.
@@ -356,6 +362,7 @@ Erlass
 Beschlussdatum
 15.06.2007
 27.11.2018
+12.11.2024
 27.11.2018
 27.11.2018
 27.11.2018
@@ -394,6 +401,7 @@ Beschlussdatum
 Inkrafttreten
 01.01.2008
 01.01.2019
+01.01.2025
 01.01.2019
 01.01.2019
 01.01.2019
@@ -431,6 +439,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
 eingefügt
 geändert
 geändert
@@ -470,6 +479,7 @@ aufgehoben
 Fundstelle G
 G 2007 208
 G 2018-098
+G 2024-075
 G 2018-098
 G 2018-098
 G 2018-098
@@ -547,6 +557,7 @@ Beschlussdatum
 27.11.2018
 27.11.2018
 19.12.2023
+12.11.2024
 
 Inkrafttreten
 01.01.2008
@@ -585,6 +596,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 31.12.2023
+01.01.2025
 
 Element
 Erlass
@@ -623,6 +635,7 @@ Erlass
 § 11 Abs. 2
 § 12 Abs. 2
 § 10 Abs. 1
+§ 2a Abs. 1, d.
 
 Änderung
 Erstfassung
@@ -661,6 +674,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 Fundstelle G
 G 2007 208
@@ -699,3 +713,4 @@ G 2018-098
 G 2018-098
 G 2018-098
 G 2023-108
+G 2024-075
