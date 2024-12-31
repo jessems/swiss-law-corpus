@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/889"
 title: "Ordinanza dell' 11 novembre 2020 sulla protezione della popolazione (OPPop)"
 short: "OPPop"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/889/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-889-20210101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/889/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2020-889-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione della popolazione
 
 (OPPop)
 
-dell’11 novembre 2020 (Stato 1° gennaio 2021)
+dell’11 novembre 2020 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -747,6 +747,12 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>4</sup> I Cantoni e i Comuni sono responsabili della disdetta dei contratti di manutenzione conclusi per le sirene entro i termini prestabiliti.
 
+###### Art. 63a[^10] Disposizione transitoria della modifica del 13 dicembre 2024
+
+<sup>1</sup> Ai sensi dell’articolo 99 capoverso 1<sup>bis</sup> LPPC, l’UFPP rimborsa ai Cantoni al massimo le spese per l’esercizio e la manutenzione delle sirene fisse. Può emanare direttive tecniche.
+
+<sup>2</sup> Il trasferimento della proprietà delle sirene all’UFPP avviene entro il 31 dicembre 2028. Il trasferimento deve essere convenuto con l’UFPP almeno 18 mesi prima.
+
 ###### Art. 64 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2021.
@@ -791,7 +797,7 @@ Allegato 2
 # Strategia dei provvedimenti in funzione delle dosi
 
 - 1. La strategia dei provvedimenti in funzione delle dosi (SPD) funge da base per la CENAL per ordinare provvedimenti d’urgenza in caso di un imminente pericolo per la popolazione dovuto a un evento con aumento della radioattività. L’obiettivo dei provvedimenti d’urgenza è contenere il più possibile i rischi per la salute della popolazione.
-- 2. I provvedimenti d’urgenza devono essere adottati se, in caso di un evento con aumento della radioattività, è probabile che i livelli di riferimento per le situazioni di esposizione di emergenza della popolazione (art. 133 dell’ordinanza del 26 aprile 2017[^10] sulla radioprotezione; ORaP) vengano superati. Se i livelli di riferimento non vengono superati, l’esposizione della popolazione alle radiazioni deve essere ridotta per quanto ragionevolmente possibile (art. 4 ORaP).
+- 2. I provvedimenti d’urgenza devono essere adottati se, in caso di un evento con aumento della radioattività, è probabile che i livelli di riferimento per le situazioni di esposizione di emergenza della popolazione (art. 133 dell’ordinanza del 26 aprile 2017[^11] sulla radioprotezione; ORaP) vengano superati. Se i livelli di riferimento non vengono superati, l’esposizione della popolazione alle radiazioni deve essere ridotta per quanto ragionevolmente possibile (art. 4 ORaP).
 - 3. Quando subentra un simile evento, sono ordinati i provvedimenti d’urgenza di cui nelle tabelle 1 o 2. In una prima fase sono ordinati provvedimenti drastici, che possono successivamente essere allentati in funzione della situazione. I provvedimenti d’urgenza sono verificati nell’ottica di un controllo dell’efficacia, correlati nel quadro della SPD con i più recenti bilanci dosimetrici, previsioni e dati concernenti l’evento e, all’occorrenza, adeguati alle nuove circostanze.
 - 4. Se la dose prevedibile a prescindere da misure di protezione per gli individui più esposti della popolazione (dose individuale efficace o dose tiroidea) supera i valori soglia indicati nella tabella 1, sono ordinati corrispondenti provvedimenti d’urgenza.
 - 5. La popolazione viene informata se la dose di 1 mSv è stata superata. L’informazione deve essere corredata di raccomandazioni sul comportamento da adottare, in particolare per proteggere i gruppi vulnerabili della popolazione.
@@ -827,7 +833,7 @@ Tabella 2: Provvedimenti d’urgenza in assenza di dosi soglia
 | Evento in un impianto nucleare | Incidente con decorso rapido | Zona 1: permanenza in luogo protetto |
 |  | Sospetto di fusione del nocciolo** | Zona 1: evacuazione preventiva o permanenza in luogo protetto e assunzione di compresse allo iodio Zona 2: permanenza in luogo protetto e assunzione di compresse allo iodio |
 | Esplosione di un ordigno nucleare | Esplosione vicino al confine o in Svizzera | Permanenza in un luogo protetto e sottovento (intera Svizzera) |
-| * Oltre ai criteri sopraelencati, occorre prendere in considerazione tutte le altre informazioni disponibili (in particolare la meteorologia, i primi valori misurati). Non appena sono disponibili basi migliori, i provvedimenti d’urgenza sono riesaminati e, se necessario, adeguati.** Le competenze per la valutazione sono disciplinate nell’ordinanza del 14 novembre 2018[^11] sulla protezione d’emergenza. |  |  |
+| * Oltre ai criteri sopraelencati, occorre prendere in considerazione tutte le altre informazioni disponibili (in particolare la meteorologia, i primi valori misurati). Non appena sono disponibili basi migliori, i provvedimenti d’urgenza sono riesaminati e, se necessario, adeguati.** Le competenze per la valutazione sono disciplinate nell’ordinanza del 14 novembre 2018[^12] sulla protezione d’emergenza. |  |  |
 
 Allegato 3
 
@@ -839,17 +845,17 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 18 agosto 2010[^12] sull’allarme e sulla rete radio di sicurezza;
-- 2. l’ordinanza del DDPS del 27 gennaio 2017[^13] sullo svolgimento delle prove dei sistemi per dare l’allarme alla popolazione;
-- 3. l’ordinanza del 17 ottobre 2007[^14] sulla Centrale nazionale d’allarme;
-- 4. l’ordinanza del 9 novembre 2011[^15] sul coordinamento della telematica delle autorità e delle organizzazioni attive nel campo del salvataggio e della sicurezza;
-- 5. l’ordinanza del 14 dicembre 1995[^16] concernente l’impiego di mezzi militari nell’ambito della protezione AC coordinata e a favore della Centrale nazionale d’allarme.
+- 1. l’ordinanza del 18 agosto 2010[^13] sull’allarme e sulla rete radio di sicurezza;
+- 2. l’ordinanza del DDPS del 27 gennaio 2017[^14] sullo svolgimento delle prove dei sistemi per dare l’allarme alla popolazione;
+- 3. l’ordinanza del 17 ottobre 2007[^15] sulla Centrale nazionale d’allarme;
+- 4. l’ordinanza del 9 novembre 2011[^16] sul coordinamento della telematica delle autorità e delle organizzazioni attive nel campo del salvataggio e della sicurezza;
+- 5. l’ordinanza del 14 dicembre 1995[^17] concernente l’impiego di mezzi militari nell’ambito della protezione AC coordinata e a favore della Centrale nazionale d’allarme.
 
 II
 
 I seguenti atti normativi sono modificati some segue:
 
-...[^17]
+...[^18]
 
 [^1]: RS 520.1
 [^2]: RS 814.50
@@ -860,11 +866,12 @@ I seguenti atti normativi sono modificati some segue:
 [^7]: RS 732.33
 [^8]: RS 721.101
 [^9]: RS 784.10
-[^10]: RS 814.501
-[^11]: RS 732.33
-[^12]: [RU 2010 5179 5191 art. 20 n. 2, 2013 4475, 2017 605, 2018 4953 all. 5 n. II 1]
-[^13]: [RU 2017 609]
-[^14]: [RU 2007 4953, 2010 5395 all. 2 n. II 2, 2018 1093 all. 2 n. II 2 4953 all. 5 n. II 2]
-[^15]: [RU 2011 5247]
-[^16]: [RU 1996 440]
-[^17]: Le mod. possono essere consultate alla RU 2020 5087.
+[^10]: Introdotto dalla cifra I dell’O del 13 dic. 2024, in vigore dal 1° gen. 2025 (RU 2024 775).
+[^11]: RS 814.501
+[^12]: RS 732.33
+[^13]: [RU 2010 5179, 5191 art. 20 n. 2; 2013 4475; 2017 605; 2018 4953 all. 5 n. II 1]
+[^14]: [RU 2017 609]
+[^15]: [RU 2007 4953; 2010 5395 all. 2 n. II 2; 2018 1093 all. 2 n. II 2, 4953 all. 5 n. II 2]
+[^16]: [RU 2011 5247]
+[^17]: [RU 1996 440]
+[^18]: Le mod. possono essere consultate alla RU 2020 5087.
