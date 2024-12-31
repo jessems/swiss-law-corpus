@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Gebührenverordnung vom 25. November 1998 für den öffentlichen Verkehr (GebV-öV)"
 short: "GebV-öV"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20200701/de/xml/fedlex-data-admin-ch-eli-cc-1999-116-20200701-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1999-116-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Gebührenverordnung <br>für den öffentlichen Verkehr
 
-(GebV-öV)**[^1]**
+(GebV-öV)[^1]
 
-vom 25. November 1998 (Stand am 1. Juli 2020)
+vom 25. November 1998 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -49,11 +49,11 @@ Eine Gebühr muss bezahlen, wer eine Dienstleistung oder Verfügung nach Artikel
 
 <sup>2</sup> Behörden der Kantone und der Gemeinden müssen keine Gebühren bezahlen, wenn sie die Dienstleistung für sich selbst in Anspruch nehmen. Sie sind jedoch gebührenpflichtig, wenn sie um eine Konzession oder Bewilligung des Bundes ersuchen oder die Dienstleistung als Inhaber der Konzession oder Bewilligung veranlassen.
 
-<sup>3</sup> ...[^15]
+<sup>3</sup> …[^15]
 
-<sup>4</sup> ...[^16]
+<sup>4</sup> …[^16]
 
-###### Art. 4 Gebühren- und Abgabenarten [^17]
+###### Art. 4 Gebühren- und Abgabenarten[^17]
 
 In dieser Verordnung gelten als:
 
@@ -62,10 +62,10 @@ In dieser Verordnung gelten als:
   Aufsichtsgebühren:
   - 1. Plangenehmigungsgebühr: die Gebühr für die Behandlung und die Genehmigung der Pläne und Planänderungen für Bauten und Anlagen, einschliesslich elektrischer Anlagen und Einrichtungen, der konzessionierten Verkehrsunternehmungen sowie für die Typenzulassung der Bauelemente, Anlagen, Fahrzeuge oder deren Teile,
   - 2. Betriebsbewilligungsgebühr: die Gebühr für die Erprobung, die Abnahme, die Erteilung und die Änderung der Bewilligung zur Eröffnung des Betriebes für Bauten, Anlagen und Fahrzeuge, einschliesslich elektrischer Anlagen und Einrichtungen, der konzessionierten Verkehrsunternehmungen sowie für die Bewilligung zur Inverkehrsetzung umgebauter oder von anderen Unternehmen übernommener Fahrzeuge,
-  - 3.[^19] ...
+  - 3.[^19] …
   - 4.[^20] Gebühr für Fahrzeugkontrollen: die Gebühr für regelmässige technisch-betriebliche Kontrollen und Nachkontrollen sowie für Inspektionen von Fahrzeugen der konzessionierten Automobil- und Trolleybusunternehmungen;
 - c.[^21] besondere Verwaltungsgebühren: die übrigen Gebühren für Verwaltungsverfahren sowie für die übrigen Dienstleistungen und Verfügungen in Konzessions-, Genehmigungs-, Zustimmungs-, Aufsichts- und anderen Verwaltungssachen, insbesondere für schriftliche Beanstandungen bei Audits und für Abklärungen, Gutachten, Unfalluntersuchungen, umfangreiche Beratungen und Akteneinsicht;
-- d.[^22] ...
+- d.[^22] …
 - e.[^23] Regalabgabe: die Abgabe für das mit der Konzession bzw. Bewilligung erteilte oder erneuerte Recht zur regelmässigen und gewerbsmässigen Personenbeförderung.
 
 ###### Art. 5[^24]
@@ -209,7 +209,7 @@ Keine Regalabgabe wird erhoben bei Erteilung und Erneuerung der Konzession für:
 
 <sup>3</sup> Die Gebühr für den Widerruf wird nach Zeitaufwand berechnet.
 
-###### Art. 21[^51] Gebühren für die Sicherheitsgenehmigung und<br>die Sicherheitsbescheinigung
+###### Art. 21[^51] Gebühren für die Sicherheitsgenehmigung und <br>die Sicherheitsbescheinigung
 
 <sup>1</sup> Die Grundgebühr für die Erteilung der Sicherheitsgenehmigung nach der Eisenbahnverordnung vom 23. November 1983[^52] (EBV) beträgt 1000 Franken.
 
@@ -234,13 +234,13 @@ Keine Regalabgabe wird erhoben bei Erteilung und Erneuerung der Konzession für:
 
 |  | Franken |
 |---|---|
-| a.[^55] ... |  |
+| a.[^55] … |  |
 | b.[^56] die erstmalige Ausstellung des Ausweises | 150 |
 | c. die Änderung oder die Erneuerung des Ausweises | 100 |
 
 <sup>1bis</sup> Für die Genehmigung einer Spezialkategorie wird eine Gebühr nach Zeitaufwand erhoben.[^57]
 
-<sup>2</sup> ...[^58]
+<sup>2</sup> …[^58]
 
 <sup>3</sup> Für die vom BAV organisierte oder in seinem Auftrag durchgeführte Ausbildung der Prüfungsexperten wird ein angemessener Kostenanteil erhoben.
 
@@ -262,7 +262,7 @@ Die Gebühr für die Betriebsbewilligung bemisst sich nach dem Zeitaufwand sowie
 
 <sup>1</sup> Die Gebühr für die Prüfung und die Genehmigung von Pflichtenheften und Typenskizzen bei Fahrzeugen bzw. von Anlagenplänen bei Sicherungsanlagen nach Artikel 18*w* Absatz 2 EBG wird nach Zeitaufwand berechnet, beträgt jedoch mindestens 400 Franken.[^66]
 
-<sup>2</sup> ...[^67]
+<sup>2</sup> …[^67]
 
 <sup>3</sup> Die Gebühr für die Typenzulassung nach Artikel 7 EBV[^68] bemisst sich nach dem Zeitaufwand.[^69]
 
@@ -338,7 +338,7 @@ Die Gebühr wird nach Zeitaufwand berechnet.
 | b. Gelenktrolleybus | 130 |
 | c. Personentransportanhänger | 100 |
 
-<sup>3</sup> ...[^78]
+<sup>3</sup> …[^78]
 
 # 6. Abschnitt: Schifffahrt
 
@@ -458,9 +458,7 @@ Wird eine besondere Dienstleistung im Zusammenhang mit der durch Bau und Betrieb
 
 Die Gebühr für die Anhörung des BAV vor der Bewilligung einer Nebenanlage nach Artikel 18*m* Absatz 2 EBG[^99] bemisst sich nach dem Zeitaufwand. Sie beträgt jedoch mindestens 500 und höchstens 10 000 Franken.
 
-###### Art. 42[^100] Rechnungsprüfung
-
-Für die Prüfung und die Genehmigung von Rechnungen und Bilanzen nach Artikel 37 PBG werden Gebühren nach Zeitaufwand erhoben.
+###### Art. 42[^100]
 
 ###### Art. 43[^101] Streitigkeiten nach Artikel 40 EBG
 
@@ -523,7 +521,7 @@ Anhang
 
 ## 1. Die Gebührenverordnung BAV vom 1. Juli 1987[^107] wird aufgehoben.
 
-## 2.–7. ...[^108]
+## 2.–7. …[^108]
 
 [^1]: Fassung gemäss Ziff. I 2 der OBI-Verordnung vom 13. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 1915).
 [^2]: SR 742.101
@@ -624,12 +622,12 @@ Anhang
 [^97]: Aufgehoben durch Ziff. I der V vom 28. Febr. 2007, mit Wirkung seit 15. März 2007 (AS 2007 617).
 [^98]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5197).
 [^99]: SR 742.101
-[^100]: Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4509).
+[^100]: Aufgehoben durch Anhang 4 Ziff. II 1 der V vom 16. Okt. 2024 über die Abgeltung und die Rechnungslegung im regionalen Personenverkehr, mit Wirkung seit 1. Jan. 2025 (AS 2024 609).
 [^101]: Fassung gemäss Ziff. I der V vom 16. März 2001, in Kraft seit 1. April 2001 (AS 2001 1081).
 [^102]: SR 172.041.0
 [^103]: Fassung gemäss Anhang Ziff. II 4 der Gütertransportverordnung vom 25. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1859).
 [^104]: Fassung gemäss Ziff. I der V vom 16. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4509).
 [^105]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5197).
 [^106]: Fassung gemäss Ziff. I der V vom 15. Sept. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5197).
-[^107]: [AS 1987 1052,1992 573 Art. 25. Abs. 3, 1993 1375 Art. 7 2599, 1996 146 Ziff. I 3 470 Art. 55 Abs. 3]
+[^107]: [AS 1987 1052;1992 573 Art. 25. Abs. 3; 1993 1375 Art. 7, 2599; 1996 146 Ziff. I 3, 470 Art. 55 Abs. 3]
 [^108]: Die Änderungen können unter AS 1999 754 konsultiert werden.
