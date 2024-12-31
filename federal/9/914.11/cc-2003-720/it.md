@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Ordinanza del 26 novembre 2003 concernente le misure sociali collaterali nell'agricoltura (OMSC)"
 short: "OMSC"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2003-720-20230101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2003-720-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le misure sociali collaterali<br>nell’agricoltura
 
 (OMSC)
 
-del 26 novembre 2003 (Stato 1° gennaio 2023)
+del 26 novembre 2003 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -51,13 +51,15 @@ Nei seguenti casi sono sufficienti dimensioni dell’azienda di almeno 0,60 USM:
 - a. per mutui a titolo di aiuto per la conduzione aziendale nelle zone di montagna III e IV a garanzia della gestione;
 - b. per mutui a titolo di aiuto per la conduzione aziendale nelle aree della regione di montagna e di quella collinare a garanzia di una sufficiente densità d’insediamento.
 
+<sup>2bis</sup> Per i mutui a titolo di aiuto per la conduzione aziendale secondo l’articolo 1 capoverso 1 lettera c non sono richieste dimensioni minime dell’azienda.[^7]
+
 <sup>3</sup> I criteri per valutare se è a rischio la densità d’insediamento secondo il capoverso 2 lettera b sono stabiliti nell’allegato.
 
-<sup>4</sup> Per determinare le dimensioni dell’azienda, oltre ai coefficienti USM secondo l’articolo 3 dell’ordinanza del 7 dicembre 1998[^7] sulla terminologia agricola, si applicano anche i coefficienti USM secondo l’articolo 2*a* dell’ordinanza del 4 ottobre 1993[^8] sul diritto fondiario rurale.
+<sup>4</sup> Per determinare le dimensioni dell’azienda, oltre ai coefficienti USM secondo l’articolo 3 dell’ordinanza del 7 dicembre 1998[^8] sulla terminologia agricola, si applicano anche i coefficienti USM secondo l’articolo 2*a* dell’ordinanza del 4 ottobre 1993[^9] sul diritto fondiario rurale.
 
-**Art. 3**[^9]
+###### Art. 3[^10]
 
-###### Art. 4[^10] Requisiti personali
+###### Art. 4[^11] Requisiti personali
 
 <sup>1</sup> I mutui a titolo di aiuto per la conduzione aziendale sono accordati a persone fisiche che gestiscono personalmente l’azienda.
 
@@ -69,7 +71,7 @@ Nei seguenti casi sono sufficienti dimensioni dell’azienda di almeno 0,60 USM:
 
 Per mutui a titolo di aiuto per la conduzione aziendale conformemente all’articolo 1 capoverso 1 lettere a e b il gestore di un’azienda agricola deve possedere una delle seguenti qualifiche:
 
-- a. una formazione professionale di base come agricoltore con attestato federale di capacità conformemente all’articolo 38 della legge del 13 dicembre 2002[^11] sulla formazione professionale (LFPr);
+- a. una formazione professionale di base come agricoltore con attestato federale di capacità conformemente all’articolo 38 della legge del 13 dicembre 2002[^12] sulla formazione professionale (LFPr);
 - b. una formazione professionale come contadina/responsabile d’economia domestica rurale con un attestato professionale conformemente all’articolo 43 LFPR; o
 - c. una qualifica equivalente in una professione agricola speciale.
 
@@ -79,25 +81,25 @@ Per mutui a titolo di aiuto per la conduzione aziendale conformemente all’arti
 
 <sup>7</sup> L’UFAG stabilisce i contenuti e i criteri di valutazione per la gestione efficace dell’azienda.
 
-###### Art. 5[^12] Sostanza
+###### Art. 5[^13] Sostanza
 
 <sup>1</sup> Se la sostanza imponibile tassata del richiedente supera 600 000 franchi, non è accordato alcun mutuo a titolo di aiuto per la conduzione aziendale conformemente all’articolo 1 capoverso 1 lettere a e b.
 
-<sup>2</sup> In caso di persone giuridiche, società di persone, nonché di richiedenti coniugati o in unione domestica registrata, è determinante la media aritmetica della sostanza imponibile tassata delle persone fisiche partecipanti.[^13]
+<sup>2</sup> In caso di persone giuridiche, società di persone, nonché di richiedenti coniugati o in unione domestica registrata, è determinante la media aritmetica della sostanza imponibile tassata delle persone fisiche partecipanti.[^14]
 
-###### Art. 6[^14] Condizioni per la conversione dei debiti
+###### Art. 6[^15] Condizioni per la conversione dei debiti
 
 <sup>1</sup> Dopo la realizzazione di un consistente investimento, un mutuo secondo l’articolo 1 capoverso 1 lettera b può essere accordato soltanto al termine di un periodo di attesa di tre anni.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> ...[^16]
 
-<sup>3</sup> ...[^16]
+<sup>3</sup> ...[^17]
 
-<sup>4</sup> L’ultima conversione dei debiti deve risalire ad almeno tre anni prima.[^17]
+<sup>4</sup> L’ultima conversione dei debiti deve risalire ad almeno tre anni prima.[^18]
 
-###### Art. 6a[^18] Condizioni per l’ottenimento di un mutuo in vista della cessazione della gestione di un’azienda
+###### Art. 6a[^19] Condizioni per l’ottenimento di un mutuo in vista della cessazione della gestione di un’azienda
 
-<sup>1</sup> I mutui secondo l’articolo 1 capoverso 1 lettera c possono essere concessi soltanto se i terreni che si liberano sono venduti, ovvero affittati per almeno 12 anni, a una o più aziende ubicate a una distanza di percorso di al massimo 15 km conformemente agli articoli 5 e 7 della legge federale del 4 ottobre 1991[^19] sul diritto fondiario rurale (LDFR).[^20]
+<sup>1</sup> I mutui secondo l’articolo 1 capoverso 1 lettera c possono essere concessi soltanto se i terreni che si liberano sono venduti, ovvero affittati per almeno 12 anni, a una o più aziende ubicate a una distanza di percorso di al massimo 15 km conformemente agli articoli 5 e 7 della legge federale del 4 ottobre 1991[^20] sul diritto fondiario rurale (LDFR).[^21]
 
 <sup>2</sup> Il richiedente può mantenere gli edifici e una superficie agricola utile di 100 are al massimo, di cui al massimo 30 are di terreni coltivi a vigna o di terreni adibiti alla frutticoltura.
 
@@ -115,9 +117,9 @@ L’onere è sopportabile se il richiedente è in grado di:
 - d. effettuare gli investimenti futuri necessari; e
 - e. rimanere solvibile.
 
-<sup>3</sup> Per i mutui a titolo di aiuto per la conduzione aziendale i Cantoni possono fissare un importo massimo per azienda. Questo importo massimo non può essere inferiore a 200 000 franchi.[^21]
+<sup>3</sup> Per i mutui a titolo di aiuto per la conduzione aziendale i Cantoni possono fissare un importo massimo per azienda. Questo importo massimo non può essere inferiore a 200 000 franchi.[^22]
 
-###### Art. 8[^22]
+###### Art. 8[^23]
 
 ###### Art. 9 Domanda, esame e decisione
 
@@ -125,19 +127,19 @@ L’onere è sopportabile se il richiedente è in grado di:
 
 <sup>2</sup> Il Cantone esamina la domanda, ne valuta la necessità, decide in merito alla stessa e fissa le condizioni e gli oneri per il singolo caso. Può rinunciare alla concessione di mutui inferiori a 20 000 franchi.
 
-<sup>3</sup> Per le domande che non superano l’importo limite di cui all’articolo 10 capoverso 2, contemporaneamente alla notifica della decisione al richiedente il Cantone trasmette all’UFAG i dati pertinenti in formato elettronico. La decisione cantonale non deve essere notificata all’UFAG.[^23]
+<sup>3</sup> Per le domande che non superano l’importo limite di cui all’articolo 10 capoverso 2, contemporaneamente alla notifica della decisione al richiedente il Cantone trasmette all’UFAG i dati pertinenti in formato elettronico. La decisione cantonale non deve essere notificata all’UFAG.[^24]
 
-<sup>4</sup> Per le domande che superano l’importo limite, il Cantone sottopone la sua decisione all’UFAG. Trasmette i dati pertinenti in formato elettronico. Notifica la decisione al richiedente dopo che l’UFAG l’ha approvata.[^24]
+<sup>4</sup> Per le domande che superano l’importo limite, il Cantone sottopone la sua decisione all’UFAG. Trasmette i dati pertinenti in formato elettronico. Notifica la decisione al richiedente dopo che l’UFAG l’ha approvata.[^25]
 
 ###### Art. 10 Procedura di approvazione
 
-<sup>1</sup> Il termine di approvazione di 30 giorni decorre dal giorno della trasmissione in formato elettronico del fascicolo completo all’UFAG.[^25]
+<sup>1</sup> Il termine di approvazione di 30 giorni decorre dal giorno della trasmissione in formato elettronico del fascicolo completo all’UFAG.[^26]
 
-<sup>2</sup> L’importo limite ammonta a 500 000 franchi, compreso il saldo di precedenti crediti di investimento e mutui a titolo di aiuto per la conduzione aziendale.[^26]
+<sup>2</sup> L’importo limite ammonta a 500 000 franchi.[^27]
 
 <sup>3</sup> Se la decisone nel merito è presa dall’UFAG, esso stabilisce le condizioni e gli oneri nel singolo caso.
 
-###### Art. 11[^27] Obbligo di tenere la contabilità
+###### Art. 11[^28] Obbligo di tenere la contabilità
 
 Su richiesta del Cantone, nel corso della durata del mutuo deve essere presentata la contabilità..
 
@@ -145,9 +147,9 @@ Su richiesta del Cantone, nel corso della durata del mutuo deve essere presentat
 
 <sup>1</sup> I mutui devono essere accordati se possibile con garanzie reali.
 
-<sup>2</sup> Se il mutuatario non può trasferire al Cantone un pegno immobiliare esistente, il Cantone è autorizzato a ordinare, con la decisione di assegnazione del mutuo, la costituzione di un’ipoteca o di una cartella ipotecaria registrale. Tale decisione vale come prova per l’Ufficio del registro fondiario ai fini dell’iscrizione dell’ipoteca o della cartella ipotecaria registrale nel registro fondiario.[^28]
+<sup>2</sup> Se il mutuatario non può trasferire al Cantone un pegno immobiliare esistente, il Cantone è autorizzato a ordinare, con la decisione di assegnazione del mutuo, la costituzione di un’ipoteca o di una cartella ipotecaria registrale. Tale decisione vale come prova per l’Ufficio del registro fondiario ai fini dell’iscrizione dell’ipoteca o della cartella ipotecaria registrale nel registro fondiario.[^29]
 
-<sup>3</sup> Il Cantone può computare i rimborsi annui con le prestazioni della Confederazione al mutuatario giunte a scadenza.[^29]
+<sup>3</sup> Il Cantone può computare i rimborsi annui con le prestazioni della Confederazione al mutuatario giunte a scadenza.[^30]
 
 ###### Art. 13 Revoca dei mutui
 
@@ -157,7 +159,7 @@ Sono considerati in particolare motivi importanti per la revoca del mutuo:
 
 - a. l’alienazione dell’azienda;
 - b. l’edificazione o l’utilizzazione del suolo per scopi diversi dall’utilizzazione agricola;
-- c. la cessazione della gestione in proprio secondo l’articolo 9 LDFR[^30], tranne in caso di affitto a un discendente;
+- c. la cessazione della gestione in proprio secondo l’articolo 9 LDFR[^31], tranne in caso di affitto a un discendente;
 - d. l’utilizzazione duratura di parti essenziali dell’azienda per scopi non agricoli;
 - e. l’inosservanza di condizioni e di oneri stabiliti nella decisione;
 - f. l’apporto di capitali di terzi senza previa consultazione del Cantone;
@@ -165,11 +167,11 @@ Sono considerati in particolare motivi importanti per la revoca del mutuo:
 - h. il mancato pagamento, nonostante diffida, di una quota d’ammortamento entro sei mesi dall’esigibilità;
 - i. l’ottenimento di un mutuo sulla base di dati errati o fuorvianti.
 
-<sup>2</sup> Trattandosi di mutui concessi in vista della cessazione della gestione dell’azienda, sono considerati motivi importanti soltanto quelli di cui al capoverso 1 lettere e, h ed i.[^31]
+<sup>2</sup> Trattandosi di mutui concessi in vista della cessazione della gestione dell’azienda, sono considerati motivi importanti soltanto quelli di cui al capoverso 1 lettere e, h ed i.[^32]
 
-<sup>3</sup> Al posto di una revoca giusta il capoverso 1 lettera a o c, in caso di affitto al di fuori della famiglia o di vendita dell’azienda, il Cantone può trasferire il mutuo a titolo di aiuto per la conduzione aziendale alle stesse condizioni al successore, purché questi soddisfi le esigenze di cui all’articolo 7 capoverso 2 e offra la garanzia richiesta e purché non si tratti di un’alienazione con utile.[^32]
+<sup>3</sup> Al posto di una revoca giusta il capoverso 1 lettera a o c, in caso di affitto al di fuori della famiglia o di vendita dell’azienda, il Cantone può trasferire il mutuo a titolo di aiuto per la conduzione aziendale alle stesse condizioni al successore, purché questi soddisfi le esigenze di cui all’articolo 7 capoverso 2 e offra la garanzia richiesta e purché non si tratti di un’alienazione con utile.[^33]
 
-###### Art. 14[^33] Rimborso
+###### Art. 14[^34] Rimborso
 
 <sup>1</sup> I mutui devono essere rimborsati al più tardi entro 20 anni, quelli concessi in virtù della cessazione della gestione dell’azienda al più tardi entro 10 anni dopo il pagamento finale. Il termine inizia al più tardi 2 anni dopo il primo pagamento parziale.
 
@@ -179,7 +181,7 @@ Sono considerati in particolare motivi importanti per la revoca del mutuo:
 
 <sup>4</sup> Se le condizioni economiche del mutuatario sono migliorate considerevolmente, il Cantone può aumentare adeguatamente il tasso di ammortamento durante il periodo di durata del contratto o esigere il rimborso anticipato del mutuo residuo.
 
-###### Art. 15[^34] Alienazione con utile
+###### Art. 15[^35] Alienazione con utile
 
 <sup>1</sup> Se l’azienda o parte di essa è alienata con utile, deve essere restituita la quota del mutuo non ancora rimborsata.
 
@@ -187,7 +189,7 @@ Sono considerati in particolare motivi importanti per la revoca del mutuo:
 
 ###### Art. 16 Finanziamento
 
-<sup>1</sup> La prestazione del Cantone ammonta al 100 per cento della prestazione federale.[^35]
+<sup>1</sup> La prestazione del Cantone ammonta al 100 per cento della prestazione federale.[^36]
 
 <sup>2</sup> Il Cantone chiede i fondi federali all’UFAG in funzione delle sue necessità.
 
@@ -198,9 +200,9 @@ Sono considerati in particolare motivi importanti per la revoca del mutuo:
 In deroga al capoverso 3, la Confederazione, su richiesta, può anticipare la prestazione cantonale se:
 
 - a. in una o più regioni si sono verificati eventi straordinari; e
-- b. i fondi ordinari del Fondo cantonale di rotazione degli aiuti per la conduzione aziendale non sono sufficienti per la concessione di mutui.[^36]
+- b. i fondi ordinari del Fondo cantonale di rotazione degli aiuti per la conduzione aziendale non sono sufficienti per la concessione di mutui.[^37]
 
-<sup>5</sup> Il Cantone versa la prestazione cantonale di cui al capoverso 1 nel Fondo di rotazione degli aiuti per la conduzione aziendale. In caso contrario, deve rimborsare l’anticipo e la prestazione della Confederazione entro sei anni dal pagamento dell’anticipo.[^37]
+<sup>5</sup> Il Cantone versa la prestazione cantonale di cui al capoverso 1 nel Fondo di rotazione degli aiuti per la conduzione aziendale. In caso contrario, deve rimborsare l’anticipo e la prestazione della Confederazione entro sei anni dal pagamento dell’anticipo.[^38]
 
 ###### Art. 17 Gestione dei fondi federali
 
@@ -208,67 +210,67 @@ In deroga al capoverso 3, la Confederazione, su richiesta, può anticipare la pr
 
 <sup>2</sup>
 
-Esso notifica all’UFAG entro il 10 gennaio i seguenti saldi al 31 dicembre dell’esercizio contabile precedente:
+Esso notifica all’UFAG entro il 10 gennaio, tramite il sistema d’informazione di cui all’articolo 17 dell’ordinanza del 23 ottobre 2013[^39] sui sistemi d’informazione nel campo dell’agricoltura, i seguenti saldi al 31 dicembre dell’esercizio contabile precedente corredati dei documenti pertinenti:[^40]
 
 - a. il saldo totale dei fondi federali;
 - b. il saldo totale dei fondi cantonali;
 - c. gli interessi maturati dei fondi federali e cantonali;
 - d. l’utilizzo degli interessi secondo l’articolo 85 capoverso 2 LAgr;
 - e. la liquidità;
-- f. la somma degli aiuti per la conduzione aziendale concessi, tuttavia non ancora versati.[^38]
+- f. la somma degli aiuti per la conduzione aziendale concessi, tuttavia non ancora versati.[^41]
 
 <sup>3</sup>
 
 Esso notifica all’UFAG entro il 15 luglio i seguenti saldi al 30 giugno:
 
 - a. la liquidità;
-- b. la somma degli aiuti per la conduzione aziendale concessi, tuttavia non ancora versati.[^39]
+- b. la somma degli aiuti per la conduzione aziendale concessi, tuttavia non ancora versati.[^42]
 
-###### Art. 18[^40] Termine di disdetta per la restituzione dei fondi federali
+###### Art. 18[^43] Termine di disdetta per la restituzione dei fondi federali
 
 Il termine di disdetta per i fondi federali da restituire è di tre mesi.
 
-###### Art. 18a[^41] Alta vigilanza
+###### Art. 18a[^44] Alta vigilanza
 
 <sup>1</sup> L’UFAG esercita l’alta vigilanza. Può effettuare controlli in loco.
 
 <sup>2</sup> Se nell’ambito della sua alta vigilanza l’UFAG constata violazioni di prescrizioni giuridiche, mutui a titolo di aiuto per la conduzione aziendale indebitamente concessi o altri motivi di revoca, può ordinare che il Cantone gli restituisca l’importo indebitamente concesso.
 
-# Sezione 2: Aiuti per la riqualificazione[^42]
+# Sezione 2: Aiuti per la riqualificazione[^45]
 
-###### Art. 19–27[^43]
+###### Art. 19–27[^46]
 
-###### Art. 28[^44] Menzione nel registro fondiario
+###### Art. 28[^47] Menzione nel registro fondiario
 
-<sup>1</sup> Se sono stati concessi aiuti alla riqualificazione ai sensi dell’articolo 86° LAgr, all’atto della cessazione della gestione dell’azienda è notificata al registro fondiario una menzione di una restrizione della proprietà di diritto pubblico, la quale vieta che la superficie e l’edificio rimasti al richiedente costituiscano elementi di un’azienda giusta l’ordinanza del 7 dicembre 1998[^45] sulla terminologia agricola.
+<sup>1</sup> Se sono stati concessi aiuti alla riqualificazione ai sensi dell’articolo 86° LAgr, all’atto della cessazione della gestione dell’azienda è notificata al registro fondiario una menzione di una restrizione della proprietà di diritto pubblico, la quale vieta che la superficie e l’edificio rimasti al richiedente costituiscano elementi di un’azienda giusta l’ordinanza del 7 dicembre 1998[^48] sulla terminologia agricola.
 
 <sup>2</sup> La menzione è valida per la durata di vent’anni dalla cessazione della gestione dell’azienda. I costi sono a carico del richiedente. Una cancellazione di tale restrizione della prorietà prima della scadenza di tale termine è possibile solo con il consenso dell’UFAG.
 
-###### Art. 29[^46] Rimborso di aiuti
+###### Art. 29[^49] Rimborso di aiuti
 
 <sup>1</sup> Se la cessazione della gestione dell’azienda di un richiedente non avviene al più tardi entro due anni dal versamento degli ultimi aiuti, gli aiuti devono essere rimborsati interamente entro due anni. Viene fatturato un importo di 1000 franchi per le spese amministrative.
 
 <sup>2</sup> Se la riqualificazione viene interrotta, gli aiuti ricevuti vanno rimborsati, sempre che l’azienda continui a essere gestita. Inoltre, viene riscosso un importo di 1000 franchi per le spese amministrative. In caso di difficoltà finanziarie non imputabili al gestore, l’UFAG può rinunciare parzialmente o interamente al necessario rimborso.
 
-<sup>3</sup> Chi, dopo aver ricevuto aiuti di riqualificazione e aver cessato la gestione dell’azienda, entro vent’anni dall’ultimo versamento riprende un’azienda e riceve contributi giusta l’ordinanza del 23 ottobre 2013[^47] concernente i pagamenti diretti all’agricoltura deve rimborsare gli aiuti di riqualificazione. Il termine per il rimborso e le spese amministrative si basano sul capoverso 1. L’importo da pagare viene dedotto dai pagamenti diretti.
+<sup>3</sup> Chi, dopo aver ricevuto aiuti di riqualificazione e aver cessato la gestione dell’azienda, entro vent’anni dall’ultimo versamento riprende un’azienda e riceve contributi giusta l’ordinanza del 23 ottobre 2013[^50] concernente i pagamenti diretti all’agricoltura deve rimborsare gli aiuti di riqualificazione. Il termine per il rimborso e le spese amministrative si basano sul capoverso 1. L’importo da pagare viene dedotto dai pagamenti diretti.
 
-###### Art. 30[^48]
+###### Art. 30[^51]
 
 # Sezione 3: Disposizioni finali
 
 ###### Art. 31 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 1998[^49] concernente gli aiuti per la conduzione aziendale quale misura sociale nell’agricoltura è abrogata.
+L’ordinanza del 7 dicembre 1998[^52] concernente gli aiuti per la conduzione aziendale quale misura sociale nell’agricoltura è abrogata.
 
-###### Art. 32[^50]
+###### Art. 32[^53]
 
 ###### Art. 33 Entrata in vigore
 
 <sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2004.
 
-<sup>2</sup> La sezione 2 (art. 19–30) entra in vigore il 1° gennaio 2004 con effetto sino al 31 dicembre 2015.[^51]
+<sup>2</sup> La sezione 2 (art. 19–30) entra in vigore il 1° gennaio 2004 con effetto sino al 31 dicembre 2015.[^54]
 
-<sup>3</sup> La durata di validità della sezione 2 (art. 19–30) è prorogata sino al 31 dicembre 2019.[^52]
+<sup>3</sup> La durata di validità della sezione 2 (art. 19–30) è prorogata sino al 31 dicembre 2019.[^55]
 
 Allegato
 
@@ -304,54 +306,57 @@ La densità d’insediamento in un’area della regione di montagna e di quella 
 | Punteggio minimo necessario per il sostegno finanziario dell’azienda in virtù dell’articolo 80 capoverso 2 LAgr | 26 |  |  |  |  |  |
 
 [^1]: RS 910.1
-[^2]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^3]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
-[^4]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^5]: Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6211).
-[^6]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
-[^7]: RS 910.91
-[^8]: RS 211.412.110
-[^9]: Abrogato dal n. I dell’O del del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 735).
-[^10]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
-[^11]: RS 412.10
-[^12]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^13]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
-[^14]: Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6353).
-[^15]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3927).
-[^16]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5517).
-[^17]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
-[^18]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
-[^19]: RS 211.412.11
-[^20]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 6103).
-[^22]: Abrogato dal n. I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5517).
-[^23]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^24]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^25]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^26]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 6103).
-[^27]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
-[^28]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^29]: Introdotto dal n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6353).
-[^30]: RS 211.412.11
-[^31]: Introdotto dal n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
-[^32]: Introdotto dal n. I dell’O del 23 ott. 2013 (RU 2013 3927). Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
-[^33]: Nuovo testo giusta il n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
-[^34]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^35]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
-[^36]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 6103).
-[^37]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 6103).
-[^38]: Introdotto dal n. I dell’O del 14 nov. 2007 (RU 2007 6211). Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
-[^39]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
-[^40]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
-[^41]: Introdotto dal n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^42]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^43]: Vedi art. 33 cpv. 3
-[^44]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^45]: RS 910.91
-[^46]: Nuovo testo giusta il n. I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
-[^47]: RS 910.13
-[^48]: Vedi art. 33 cpv. 3
-[^49]: [RU 1998 312, 2001 169]
-[^50]: Abrogato dal n. IV 60 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^51]: Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
-[^52]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
+[^2]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^3]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^5]: Abrogato dalla cifra I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6211).
+[^6]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
+[^7]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° dic. 2025 (RU 2024 682).
+[^8]: RS 910.91
+[^9]: RS 211.412.110
+[^10]: Abrogato dalla cifra I dell’O del del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 735).
+[^11]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
+[^12]: RS 412.10
+[^13]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^14]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
+[^15]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6353).
+[^16]: Abrogato dalla cifra I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3927).
+[^17]: Abrogato dalla cifra I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5517).
+[^18]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
+[^19]: Introdotto dalla cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
+[^20]: RS 211.412.11
+[^21]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
+[^22]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 6103).
+[^23]: Abrogato dalla cifra I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5517).
+[^24]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^25]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^26]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^27]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° dic. 2025 (RU 2024 682).
+[^28]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
+[^29]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^30]: Introdotto dalla cifra I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6353).
+[^31]: RS 211.412.11
+[^32]: Introdotto dalla cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
+[^33]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3927). Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
+[^34]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 735).
+[^35]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^36]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
+[^37]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 6103).
+[^38]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° dic. 2017 (RU 2017 6103).
+[^39]: RS 919.117.71
+[^40]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° dic. 2025 (RU 2024 682).
+[^41]: Introdotto dalla cifra I dell’O del 14 nov. 2007 (RU 2007 6211). Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
+[^42]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
+[^43]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
+[^44]: Introdotto dalla cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^45]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^46]: Vedi art. 33 cpv. 3.
+[^47]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^48]: RS 910.91
+[^49]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5517).
+[^50]: RS 910.13
+[^51]: Vedi art. 33 cpv. 3.
+[^52]: [RU 1998 312, 2001 169]
+[^53]: Abrogato dalla cifra IV n. 60 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^54]: Nuovo testo giusta la cifra I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6211).
+[^55]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3927).
