@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/153"
 title: "Accordo europeo del 26 maggio 2000 sul trasporto internazionale di merci pericolose per via navigabile interna (ADN) (con R)"
 short: "ADN"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2011-153-20230101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/153/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2011-153-20250101-it-xml.xml"
 format: "akn"
 ---
 
@@ -22,7 +22,7 @@ Accordo europeo<br>sul trasporto internazionale di merci pericolose<br>per via n
 
 Concluso a Ginevra il 26 maggio 2000<br>Approvato dall’Assemblea federale il 1° ottobre 2010[^1]<br>Ratificato dalla Svizzera con strumento depositato l’8 febbraio 2011<br>Entrato in vigore per la Svizzera l’8 marzo 2011
 
-(Stato 1° gennaio 2023)
+(Stato 1° gennaio 2025)
 
 Le Parti Contraenti,
 
@@ -319,7 +319,7 @@ La Svizzera dichiara che il presente Accordo non si applica:
 La Svizzera dichiara che l’applicazione del presente Accordo al Reno a valle del ponte «Mittlere Rheinbrücke» di Basilea è subordinata alla conformità con le procedure previste dallo statuto della Commissione centrale per la navigazione sul Reno. Di conseguenza le disposizioni dell’Accordo e dei suoi allegati nonché le relative modifiche devono essere attuate conformemente alla Convenzione riveduta per la navigazione sul Reno, firmata a Mannheim il 17 ottobre 1868[^6], tra il Granducato di Baden, la Baviera, la Francia, il Granducato di Hessen, i Paesi Bassi e la Prussia.
 
 [^1]: Art. 1 cpv. 1 del DF del 1° ott. 2010 (RU 2011 1013).
-[^2]: Il testo di questo R non é pubblicato nella RU. In applicazione dell’art. 20 è stato modificato dalle Dec. del Segretario Generale delle NU dei 2 ott. 2012 (RU 2012 7483), 2 ott. 2014 (RU 2014 4709), 7 ott. 2016 (RU 2016 3865), 15 ott. 2018 (RU 2018 5393) e del 7 dic. 2022 messo in vigore dal 1° gen. 2023 (RU 2024 278). La Svizzera, la Germania ed i Paesi Bassi hanno convenuto deroghe applicabili dal 19 ago. 2016 al 31 dic. 2019 (RU 2016 3097) e dal 10 nov. 2016 al 31 dic. 2021 (RU 2016 5303). Svizzera, Germania, Lussemburgo ed i Paesi Bassi hanno convenuto deroghe, in vigore dal 1° giu. 2017 al 31 dic. 2018 (RU 2017 3537). Il testo può essere consultato gratuitamente presso l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dai siti Internet www min.ch > Diritto > Altre basi giuridiche e prescrizioni > Accordi internazionali > Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN 2023) (soltanto in tedesco o francese) o www.ccr-zkr.org > Documents > Conventions, accords et Règlement intérieur > Autres conventions intéressant la CCNR > Accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) [2023] (soltanto in tedesco o francese).
+[^2]: Il testo di questo R non é pubblicato nella RU. In applicazione dell’art. 20 è stato modificato dalle Dec. del Segretario Generale delle NU dei 2 ott. 2012 (RU 2012 7483), 2 ott. 2014 (RU 2014 4709), 7 ott. 2016 (RU 2016 3865), 15 ott. 2018 (RU 2018 5393), 7 dic. 2022 (RU 2024 278) e dell’11 dic. 2024, in vigore dal 1° gen. 2025 (RU 2025 381). La Svizzera, la Germania ed i Paesi Bassi hanno convenuto deroghe applicabili dal 19 ago. 2016 al 31 dic. 2019 (RU 2016 3097) e dal 10 nov. 2016 al 31 dic. 2021 (RU 2016 5303). Svizzera, Germania, Lussemburgo ed i Paesi Bassi hanno convenuto deroghe, in vigore dal 1° giu. 2017 al 31 dic. 2018 (RU 2017 3537). Il testo può essere consultato gratuitamente presso l’Ufficio federale dei trasporti, Mühlestrasse 6, 3063 Ittigen, o scaricato dai siti Internet www min.ch > Diritto > Altre basi giuridiche e prescrizioni > Accordi internazionali > Accord européen du 26 mai 2000 relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN 2023) (soltanto in tedesco o francese) o www.ccr-zkr.org > Documents > Conventions, accords et Règlement intérieur > Autres conventions intéressant la CCNR > Accord européen relatif au transport international des marchandises dangereuses par voies de navigation intérieures (ADN) [2023] (soltanto in tedesco o francese).
 [^3]: Vedi nota all’art. 2 par. 1.
 [^4]: RS 0.747.207
 [^5]: RU 2011 1013
