@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/238113/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14880"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 381.1
 
 Sozialhilfegesetz
-vom 27. September 1998 (Stand 1. Dezember 2022)
+vom 27. September 1998 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 5. August 19971 Kenntnis genommen
@@ -192,6 +192,21 @@ Die Regierung regelt in Abstimmung mit den Gemeinden die Zuständigkeiten,
 die Finanzierung und den Vollzug von Aufgaben des Kantons betreffend Sozialhilfe im Asylbereich.
 2
 
+Art. 6a*
+
+Fach- und Anlaufstelle Radikalisierung und Extremismus
+
+Für Früherkennung sowie zur Beratung und Unterstützung von Jugendlichen,
+Erwachsenen und Fachpersonen besteht eine Fach- und Anlaufstelle Radikalisierung und Extremismus.
+1
+
+Die Regierung legt die zuständige Stelle fest und schliesst eine Leistungsvereinbarung ab.
+2
+
+Die Fach- und Anlaufstelle Radikalisierung und Extremismus steht unter der
+Aufsicht des Departementes des Innern.
+3
+
 2. Betreuende Sozialhilfe
 Art. 7
 
@@ -229,6 +244,13 @@ Die Unterhaltspflichtigen werden bei einer sozialpädagogischen Familienbegleitu
 beteiligt.*
 2
 
+5
+
+4
+
+Vgl. insbesondere Art. 40b Abs. 4 dieses Erlasses sowie Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE, sGS 381.31.
+
+381.1
 Art. 8a*
 
 Soziale und berufliche Integration
@@ -237,15 +259,6 @@ a) interinstitutionelle Zusammenarbeit
 Die mit dem Vollzug dieses Gesetzes betrauten Organe beteiligen sich zur Förderung der beruflichen Integration der betroffenen Personen an der interinstitutionellen Zusammenarbeit6.
 1
 
-5
-6
-
-4
-
-Vgl. insbesondere Art. 40b Abs. 4 dieses Erlasses sowie Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE, sGS 381.31.
-Art. 85f des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982, SR 837.0; Art. 68bis des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
-
-381.1
 Art. 8b*
 
 b) Bekanntgabe von Personendaten
@@ -253,7 +266,7 @@ b) Bekanntgabe von Personendaten
 Die mit dem Vollzug dieses Gesetzes betrauten Organe geben Personendaten,
 einschliesslich besonders schützenswerter Personendaten, im Einzelfall ohne
 Einwilligung der betroffenen Person bekannt, wenn:
-a) die Daten für den Empfänger zur Erfüllung seiner gesetzlichen Aufgabe unentbehrlich sind und
+a)* die Daten für die Empfängerin oder den Empfänger zur Erfüllung der gesetzlichen Aufgabe unentbehrlich sind und
 b) die Bekanntgabe dazu dient, die soziale oder berufliche Integration zu fördern, und
 c) der Bekanntgabe keine überwiegenden Interessen entgegenstehen.
 1
@@ -266,8 +279,8 @@ Art. 9
 Anspruch
 a) Grundsatz*
 
-Wer für seinen Lebensunterhalt nicht hinreichend oder nicht rechtzeitig aus
-eigenen Mitteln aufkommen kann, hat Anspruch auf finanzielle Sozialhilfe.
+Wer für den eigenen Lebensunterhalt nicht hinreichend oder nicht rechtzeitig
+aus eigenen Mitteln aufkommen kann, hat Anspruch auf finanzielle Sozialhilfe.*
 1
 
 Der Anspruch auf finanzielle Sozialhilfe fällt dahin, wenn der Nachweis der Bedürftigkeit nicht erbracht wird.*
@@ -286,6 +299,15 @@ Unter Vorbehalt abweichender staatsvertraglicher Verpflichtungen haben Auslände
 keine Aufenthaltsbewilligung verfügen.
 1
 
+6
+7
+
+Art. 85f des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom 25. Juni 1982, SR 837.0; Art. 68bis des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959, SR 831.20.
+SR 142.3.
+
+5
+
+381.1
 Art. 9b*
 
 Nothilfe
@@ -299,14 +321,8 @@ c) keine oder nicht rechtzeitig Hilfeleistung durch Dritte erhalten.
 
 2
 
-7
-
 Die Nothilfe umfasst die zeitlich befristete, minimale Grundversorgung.
-SR 142.3.
 
-5
-
-381.1
 Art. 9c*
 
 b) Zuständigkeit*
@@ -349,9 +365,12 @@ eigenen Mitteln decken kann. Schulden können berücksichtigt werden, wenn dadur
 kann.*
 1
 
+6
+
+381.1
 Die Bemessung orientiert sich an den Richtlinien der St.Gallischen Konferenz
 der Sozialhilfe. Die Regierung erklärt diese Richtlinien für allgemein verbindlich,
-wenn sie von der Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten anerkannt sind und:*
+wenn sie vom Verband St.Galler Gemeindepräsidien anerkannt sind und:*
 a) wenigstens zwei Drittel der Räte der politischen Gemeinden dies beantragen
 oder
 b) die Räte von politischen Gemeinden, die zusammen wenigstens zwei Drittel
@@ -360,9 +379,6 @@ c) wenigstens ein Zehntel der politischen Gemeinden die Ansätze nach diesen
 Richtlinien grundsätzlich unterschreitet.
 1bis
 
-6
-
-381.1
 2
 
 …*
@@ -407,6 +423,13 @@ c) Beratungen;
 d) gemeinnützige Tätigkeiten. Unentgeltliche Betreuungsarbeit gilt als gemeinnützige Tätigkeit.
 1
 
+8
+
+sGS 151.2.
+
+7
+
+381.1
 Die Teilnahme an Massnahmen nach Abs. 1 dieser Bestimmung wird bei der Bemessung der finanziellen Sozialhilfe angemessen berücksichtigt.
 2
 
@@ -418,21 +441,10 @@ Die Ausrichtung der finanziellen Sozialhilfe kann mit Bedingungen und Auflagen
 verbunden werden, die:
 a) sich auf die zweckmässige Verwendung der Leistungen beziehen oder
 b) geeignet sind, die Hilfebedürftigkeit zu beseitigen oder zu mildern, oder
+c) geeignet sind, die Selbsthilfe der hilfebedürftigen Person und ihrer Familienangehörigen sowie ihre soziale und berufliche Integration zu fördern.
 1
 
-8
-
-sGS 151.2.
-
-7
-
-381.1
-c)
-
-geeignet sind, die Selbsthilfe der hilfebedürftigen Person und ihrer Familienangehörigen sowie ihre soziale und berufliche Integration zu fördern.
-
-Wer sein Kind selbst betreut, kann während sechs Monaten seit der Geburt nicht
-zur Annahme einer Arbeit oder zu Massnahmen zur beruflichen Integration verpflichtet werden.
+Wer ein eigenes Kind selbst betreut, kann während sechs Monaten seit der Geburt nicht zur Annahme einer Arbeit oder zu Massnahmen zur beruflichen Integration verpflichtet werden.*
 2
 
 Art. 13
@@ -472,6 +484,9 @@ a) erteilt wahrheitsgetreu und vollständig Auskunft;
 b) ermächtigt Amtsstellen und Dritte, Auskünfte zu erteilen.
 1
 
+8
+
+381.1
 Wer finanzielle Sozialhilfe bezieht, meldet umgehend Tatsachen, die Anspruch
 oder Berechnung verändern.
 2
@@ -484,20 +499,18 @@ Dritte geben dem mit dem Vollzug dieses Gesetzes betrauten Organ ohne Ermächtig
 a) das mit dem Vollzug dieses Gesetzes betraute Organ begründete Zweifel an
 der Richtigkeit oder Vollständigkeit der Auskunft der hilfesuchenden Person
 hat und
+b) die Auskunft für die Feststellung oder Überprüfung des Anspruchs auf finanzielle Sozialhilfe notwendig ist.
 1
 
-8
-
-381.1
-b) die Auskunft für die Feststellung oder Überprüfung des Anspruchs auf finanzielle Sozialhilfe notwendig ist.
 Art. 16ter*
 
 c) weitere Massnahmen zur Abklärung des Sachverhalts
 
 Das mit dem Vollzug dieses Gesetzes betraute Organ kann ohne Ermächtigung
 der hilfesuchenden Person Mitarbeitende des mit dem Vollzug dieses Gesetzes
-betrauten Organs, die Polizei oder Dritte, insbesondere Privatdetektive, mit Abklärungen über die hilfesuchende Person und ihre wirtschaftliche Situation betrauen,
-wenn:
+betrauten Organs, die Polizei oder Dritte, insbesondere Privatdetektivinnen oder
+Privatdetektive, mit Abklärungen über die hilfesuchende Person und ihre
+wirtschaftliche Situation betrauen, wenn:*
 a) das mit dem Vollzug dieses Gesetzes betraute Organ begründete Zweifel an
 der Richtigkeit oder Vollständigkeit der Auskunft der hilfesuchenden Person
 hat und
@@ -525,14 +538,14 @@ d)* ihren Fähigkeiten entsprechende Arbeit ablehnt;
 e)* zumutbare Massnahmen zur sozialen und beruflichen Integration nach Art.
 12a dieses Erlasses ablehnt;
 f)* Leistungen zweckwidrig verwendet;
-g)* ein ihr zustehendes Einkommen nicht geltend macht oder die Veräusserung
-von Vermögenswerten verweigert;
-h)* die Abhängigkeit von der finanziellen Sozialhilfe durch vorsätzliche Vermögensminderung oder Misswirtschaft herbeigeführt hat.
 1
 
 9
 
 381.1
+g)* ein ihr zustehendes Einkommen nicht geltend macht oder die Veräusserung
+von Vermögenswerten verweigert;
+h)* die Abhängigkeit von der finanziellen Sozialhilfe durch vorsätzliche Vermögensminderung oder Misswirtschaft herbeigeführt hat.
 Von einer Kürzung nach Abs. 1 dieser Bestimmung wird der Bedarf für minderjährige Kinder ausgenommen, die keinen eigenständigen Unterstützungswohnsitz
 nach Art. 7 Abs. 2 und 3 des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 24. Juni 19779 haben.*
 2
@@ -561,18 +574,14 @@ a) durch die unterstützte Person
 1. bei rechtmässigem Bezug
 
 Wer für sich, für Familienangehörige, für eine Person, die mit ihm in eingetragener Partnerschaft11 lebt, oder für ein Kind, das in der Gemeinschaft der eingetragenen Partnerschaft lebt, finanzielle Sozialhilfe bezogen hat, erstattet diese zurück,
-wenn sich seine finanzielle Lage gebessert hat und die Rückerstattung zumutbar
-ist.
+wenn sich die eigene finanzielle Lage gebessert hat und die Rückerstattung zumutbar ist.*
 1
 
 Nicht zur Rückerstattung verpflichtet ist, wer:*
-nach der Geburt seines Kindes Sozialhilfe bezieht, wobei die Rückerstattungspflicht für sechs Monate seit Geburt des Kindes entfällt;
-b)* sein Kind betreut, für das kein oder ein den gebührenden Unterhalt nicht deckender Unterhaltsbeitrag festgelegt wurde;
-c) für sich während der Minderjährigkeit oder bis zum Abschluss einer in dieser
-Zeit begonnenen Ausbildung, längstens jedoch bis zur Vollendung des 25. Altersjahres, finanzielle Sozialhilfe bezogen hat.
+a)* nach der Geburt des eigenen Kindes Sozialhilfe bezieht, wobei die Rückerstattungspflicht für sechs Monate seit Geburt des Kindes entfällt;
+b)* das eigene Kind betreut, für das kein oder ein den gebührenden Unterhalt
+nicht deckender Unterhaltsbeitrag festgelegt wurde;
 1bis
-
-a)
 
 9
 10
@@ -586,6 +595,11 @@ Bundesgesetz über die eingetragene Partnerschaft gleichgeschlechtlicher Paare v
 2004, SR 211.231.
 
 381.1
+c)
+
+für sich während der Minderjährigkeit oder bis zum Abschluss einer in dieser
+Zeit begonnenen Ausbildung, längstens jedoch bis zur Vollendung des 25. Altersjahres, finanzielle Sozialhilfe bezogen hat.
+
 Die Rückerstattung erstreckt sich nicht auf:*
 a)* die Kosten für die Teilnahme an Massnahmen zur beruflichen oder sozialen
 Integration nach Art. 12a dieses Erlasses;
@@ -607,10 +621,9 @@ Zins nach den Bestimmungen des Obligationenrechts12 zurück.*
 
 Art. 20
 
-b) durch Erben der unterstützten Person
+b) durch Erbinnen oder Erben der unterstützten Person*
 
-Erben erstatten die vom Erblasser bezogene finanzielle Sozialhilfe zurück, soweit
-sie aus dem Nachlass bereichert sind.
+Erbinnen oder Erben erstatten die von der Erblasserin oder dem Erblasser bezogene finanzielle Sozialhilfe zurück, soweit sie aus dem Nachlass bereichert sind.*
 1
 
 Art. 21
@@ -766,11 +779,11 @@ SR 220.
 13
 
 381.1
-1bis. Stationäre Einrichtungen für Betagte und Sterbehospiz-Einrichtungen*
+1bis. Stationäre Einrichtungen für Betagte und spezialisierte
+Pflegeeinrichtungen*
+Art. 28*
 
 (3.1.)
-
-Art. 28*
 
 Grundsatz
 
@@ -785,34 +798,52 @@ b) mit Leistungsvereinbarung an die Ortsgemeinde oder an private Institutionen
 c) …
 2
 
-Der Kanton fördert die Bereitstellung eines bedarfsgerechten Angebots an Plätzen in Sterbehospiz-Einrichtungen.*
+Der Kanton fördert die Bereitstellung eines bedarfsgerechten Angebots an Plätzen in spezialisierten Pflegeeinrichtungen für:*
+a)* Gerontopsychiatrie;
+b)* Schwerst- und komplexe Pflege;
+c)* spezialisierte palliative Pflege.
 3
+
+Er kann dazu Leistungsvereinbarungen mit öffentlichen oder privaten Institutionen abschliessen.*
+4
+
+Als spezialisierte Pflegeeinrichtungen gelten auch Plätze für die spezialisierte
+Pflege nach Abs. 3 dieser Bestimmung in stationären Einrichtungen zur Betreuung
+und Pflege von Betagten.*
+5
 
 Art. 29
 
 Angebotsplanung*
 
 Die politische Gemeinde erstellt gestützt auf die Bedarfsermittlung eine
-Angebotsplanung für stationäre Einrichtungen zur Betreuung und Pflege von Betagten. Sie passt sie periodisch an.*
+Angebotsplanung für stationäre Einrichtungen zur Betreuung und Pflege von Betagten. Der Kanton erstellt gestützt auf die Bedarfsermittlung eine Angebotsplanung für spezialisierte Pflegeeinrichtungen. Sie passen diese periodisch an.*
 1
 
-In der Angebotsplanung werden Art, Grösse, Leistungsumfang und Einzugsgebiet der stationären Einrichtungen festgelegt.*
+In der Angebotsplanung werden Art, Grösse, Leistungsumfang und Einzugsgebiet der Einrichtungen festgelegt.*
 2
 
 Die Regierung legt Planungsrichtwerte für Plätze in stationären Einrichtungen
-zur Betreuung und Pflege von Betagten sowie für Plätze in Sterbehospiz-Einrichtungen fest.*
+zur Betreuung und Pflege von Betagten sowie für spezialisierte Pflegeeinrichtungen fest. Das zuständige Departement führt gestützt auf die Planungsrichtwerte
+die Pflegeheimliste nach Art. 39 Abs. 1 Bst. e in Verbindung mit Abs. 3 des
+Bundesgesetzes über die Krankenversicherung vom 18. März 199416.*
 3
 
 Art. 30*
+16
+
+14
+
+SR 832.10.
 
 …
 
+381.1
 Art. 30a*
 
 Qualitätsanforderungen
 
-Stationäre Einrichtungen für Betagte und Sterbehospiz-Einrichtungen erfüllen
-qualitative Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen.*
+Stationäre Einrichtungen für Betagte und spezialisierte Pflegeeinrichtungen erfüllen qualitative Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen.*
 1
 
 Sie erfüllen die qualitativen Mindestanforderungen an Pflege und Betreuung,
@@ -822,50 +853,57 @@ Führung und Organisation verfügt, welche:
 1. auf die Sicherstellung des Wohls der betreuten Person ausgerichtet sind;
 2. die Qualitätsentwicklung und -sicherung unterstützen;
 b) Leitung und Personal persönlich und fachlich geeignet sind;
-2
-
-14
-
-381.1
-c)
-
-die Zahl der Mitarbeitenden den Anforderungen der Pflege und Betreuung
+c) die Zahl der Mitarbeitenden den Anforderungen der Pflege und Betreuung
 entspricht;
 d) Bauten und Ausstattung zweckmässig sind und den Bedürfnissen der betreuten Personen entsprechen;
 e) der Betrieb wirtschaftlich gesichert erscheint;
 f) die interne Aufsicht sichergestellt ist.
+2
+
+3
+
+Spezialisierte Pflegeeinrichtungen erfüllen zusätzliche Qualitätsanforderungen.*
+
 Art. 30b*
 
 Finanzierung
 
-Die Finanzierung der Pflegeleistungen in stationären Einrichtungen zur Betreuung und Pflege von Betagten sowie in Sterbehospiz-Einrichtungen richtet sich
-nach dem Gesetz über die Pflegefinanzierung vom 13. Februar 201116.
+Die Finanzierung der Pflegeleistungen in stationären Einrichtungen zur Betreuung und Pflege von Betagten sowie in spezialisierten Pflegeeinrichtungen richtet
+sich nach dem Gesetz über die Pflegefinanzierung vom 13. Februar 201117.*
 1
 
-Der Kanton leistet Beiträge an die Bereitstellung von nicht als Pflegeleistungen
-erfassten Betreuungsleistungen in Sterbehospiz-Einrichtungen, wenn diese als
-Leistungserbringer auf der Pflegeheimliste17 aufgeführt sind und eine Leistungsvereinbarung mit dem zuständigen Departement besteht.
+Der Kanton leistet Beiträge an die Zusatzaufwände in spezialisierten Pflegeeinrichtungen, wenn diese als spezialisierte Leistungserbringer auf der Pflegeheimliste18 aufgeführt sind und eine Leistungsvereinbarung mit dem zuständigen Departement besteht.*
 2
 
-Die Beitragsleistung nach Abs. 2 dieser Bestimmung wird nach Aufenthaltstagen
-von Personen mit Wohnsitz im Kanton St.Gallen bemessen. Das zuständige Departement legt das Verhältnis von Beitragsleistung zum anrechenbaren Nettoaufwand fest.
+Die Beitragsleistung nach Abs. 2 dieser Bestimmung richtet sich nach Aufenthaltstagen von Personen mit Wohnsitz im Kanton St.Gallen. Die Regierung legt
+die Höhe der Beiträge an die Zusatzaufwände durch Verordnung fest.*
 3
 
-Die Beitragsleistung nach Abs. 2 dieser Bestimmung kann auf begründeten Antrag zur Deckung von Debitorenverlusten erhöht werden, die der Einrichtung
-trotz gebotener Sorgfalt entstanden sind.
+Die Beitragsleistung nach Abs. 2 dieser Bestimmung kann für Leistungserbringer
+der spezialisierten palliativen Pflege nach Art. 28 Abs. 3 Bst. c dieses Erlasses auf
+begründeten Antrag zur Deckung von Debitorenverlusten erhöht werden, die der
+Einrichtung trotz gebotener Sorgfalt entstanden sind.*
 4
 
 Art. 31*
+17
+18
 
 …
 
+sGS 331.2.
+sGS 381.181.
+
+15
+
+381.1
 Art. 32*
 
 Private Betagten- und Pflegeheime
 a) Betriebsbewilligung
 
 Wer ein privates Betagten- oder Pflegeheim mit mehr als fünf Plätzen betreibt,
-bedarf einer Betriebsbewilligung des zuständigen Departementes18, soweit keine
+bedarf einer Betriebsbewilligung des zuständigen Departementes19, soweit keine
 Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Gesetzes vorliegt.
 1
 
@@ -873,20 +911,9 @@ Art. 33*
 
 b) Aufsicht
 
-Die zuständige Stelle der Gemeinde beaufsichtigt die Heime, soweit eine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Erlasses vorliegt. Die zuständige Stelle des Kantons beaufsichtigt die übrigen Heime.*
+Die zuständige Stelle der Gemeinde beaufsichtigt die Heime, soweit eine Leistungsvereinbarung nach Art. 28 Abs. 2 Bst. b dieses Erlasses vorliegt. Die zuständige Stelle des Kantons beaufsichtigt die übrigen Heime und die in der Pflegeheimliste als spezialisierte Pflegeeinrichtungen aufgeführten Einrichtungen.*
 1
 
-16
-17
-18
-
-sGS 331.2.
-sGS 381.181.
-Departement des Inneres; Art. 22 Bst. h GeschR, sGS 141.3.
-
-15
-
-381.1
 Die für die Aufsicht zuständige Stelle überprüft die Einhaltung der qualitativen
 Mindestanforderungen nach Art. 30a dieses Erlasses.*
 2
@@ -905,7 +932,7 @@ Art. 35
 Fachkommission für Altersfragen
 a) Aufgaben*
 
-Das zuständige Departement19 setzt eine Fachkommission für Altersfragen ein.
+Das zuständige Departement20 setzt eine Fachkommission für Altersfragen ein.
 Vertreten sind insbesondere politische Gemeinden und stationäre Einrichtungen
 für Betagte.*
 1
@@ -919,6 +946,15 @@ einer ganzheitlichen Alterspolitik;
 c)* erarbeitet Richtlinien zu den Qualitätsanforderungen an Pflege und Betreuung nach Art. 30a dieses Erlasses.
 2
 
+19
+20
+
+16
+
+Departement des Inneres; Art. 22 Bst. h GeschR, sGS 141.3.
+Departement des Innern; Art. 22 lit. h GeschR, sGS 141.3.
+
+381.1
 Art. 35a*
 
 Qualitative Mindestanforderungen
@@ -926,6 +962,10 @@ Qualitative Mindestanforderungen
 Die Regierung erlässt qualitative Mindestanforderungen an Pflege und Betreuung
 durch Verordnung.
 1
+
+Die Regierung legt zusätzliche Qualitätsanforderungen für spezialisierte Pflegeeinrichtungen fest. Diese umfassen insbesondere konzeptionelle Grundlagen,
+Qualifikation des Personals, Stellenetat und Infrastruktur.*
+2
 
 2. Notunterkünfte für Opfer häuslicher Gewalt und deren Kinder*
 Art. 36
@@ -938,18 +978,11 @@ Der Kanton richtet Beiträge an den anrechenbaren Betriebsaufwand von anerkannte
 mit Wohnsitz im Kanton St.Gallen Unterkunft, Schutz und Betreuung anbieten.*
 1
 
-19
-
-16
-
-Departement des Innern; Art. 22 lit. h GeschR, sGS 141.3.
-
-381.1
 Anrechenbar ist der Betriebsaufwand:
 a)* wenn er zur Erfüllung der Aufgaben notwendig und durch wirtschaftliche
-Betriebsführung gerechtfertigt ist. Massgeblich sind die anrechenbaren Aufenthaltstage nach Art. 30a des Einführungsgesetzes zur Schweizerischen Strafund Jugendstrafprozessordnung vom 3. August 201020;
+Betriebsführung gerechtfertigt ist. Massgeblich sind die anrechenbaren Aufenthaltstage nach Art. 30a des Einführungsgesetzes zur Schweizerischen Strafund Jugendstrafprozessordnung vom 3. August 201021;
 b)* soweit er die Einnahmen aus der Kostenbeteiligung der betroffenen Person
-nach Art. 16 des eidgenössischen Opferhilfegesetzes vom 23. März 200721
+nach Art. 16 des eidgenössischen Opferhilfegesetzes vom 23. März 200722
 übersteigt.
 2
 
@@ -965,7 +998,7 @@ Die Regierung anerkennt beitragsberechtigte Notunterkünfte und legt den Leistun
 oder Zwangsprostitution.*
 1
 
-Das zuständige Departement:22
+Das zuständige Departement:23
 a)* genehmigt Budget und Betriebsrechnung;
 b)* bestimmt den anrechenbaren Tagessatz für Personen mit Wohnsitz ausserhalb des Kantons St.Gallen und das anrechenbare Kostgeld für Personen ohne
 Anspruch auf Opferhilfe. Das anrechenbare Kostgeld entspricht den durchschnittlichen Kosten für Unterkunft und Verpflegung;
@@ -973,6 +1006,17 @@ c)* …
 d)* beaufsichtigt Qualität und Wirtschaftlichkeit der Leistungserbringung.
 2
 
+21
+22
+23
+
+sGS 962.1.
+SR 312.5.
+Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
+
+17
+
+381.1
 3
 
 Die Finanzkontrolle prüft die Betriebsrechnung.
@@ -997,17 +1041,6 @@ a) ohne Obdach sein wird und
 b) nicht selbst in der Lage ist, die persönliche Notlage zu beheben.
 2
 
-20
-21
-22
-
-sGS 962.1.
-SR 312.5.
-Departement für Inneres und Militär; Art. 22 lit. h GeschR, sGS 141.3.
-
-17
-
-381.1
 3. Andere stationäre Einrichtungen
 Art. 39*
 
@@ -1020,19 +1053,31 @@ Jugendlichen und Erwachsenen, die der stationären Sozialhilfe bedürfen.*
 1
 
 Vorbehalten bleiben die Bestimmungen der Gesetzgebung über das Kindes- und
-Erwachsenenschutzrecht23, über die soziale Sicherung und Integration von Menschen mit Behinderung24, über die Suchthilfe25 und des Volksschulgesetzes zu den
-sonderpädagogischen Massnahmen26.*
+Erwachsenenschutzrecht24, über die soziale Sicherung und Integration von Menschen mit Behinderung25, über die Suchthilfe26 und des Volksschulgesetzes zu den
+sonderpädagogischen Massnahmen27.*
 2
 
+24
+25
+26
+27
+
+18
+
+sGS 912.5.
+sGS 381.4.
+sGS 311.2.
+sGS 213.1.
+
+381.1
 Art. 39a*
 
 Gemischte Einrichtungen
 a) Begriff
 
 Eine natürliche oder juristische Person gilt als gemischte Einrichtung, wenn sie:
-a)* wenigstens drei Personen aufnehmen kann, deren Betreuung, Pflege oder Beschäftigung nach der besonderen Gesetzgebung über Einrichtungen für Menschen mit Behinderung27, Betagten- und Pflegeheime28, Kinder- und Jugendheime29 oder die Aufnahme von Pflegekindern30 einer Bewilligung bedarf und
-bis
-a )* Leistungen für wenigstens zwei verschiedene Zielgruppen nach Bst. a dieser
+a)* wenigstens drei Personen aufnehmen kann, deren Betreuung, Pflege oder Beschäftigung nach der besonderen Gesetzgebung über Einrichtungen für Menschen mit Behinderung28, Betagten- und Pflegeheime29, Kinder- und Jugendheime30 oder die Aufnahme von Pflegekindern31 einer Bewilligung bedarf und
+abis)* Leistungen für wenigstens zwei verschiedene Zielgruppen nach Bst. a dieser
 Bestimmung anbietet und
 b) nicht unter eine Bewilligungspflicht der besonderen Gesetzgebung nach Bst. a
 dieser Bestimmung fällt.
@@ -1053,28 +1098,6 @@ c) Aufsicht
 
 Die zuständige Stelle des Kantons beaufsichtigt die gemischten Einrichtungen.
 
-23
-24
-25
-26
-27
-28
-29
-30
-
-18
-
-sGS 912.5.
-sGS 381.4.
-sGS 311.2.
-sGS 213.1.
-Art. 8 des Gesetzes über die Förderung der sozialen Sicherung und Integration von Menschen mit Behinderung, sGS 381.4.
-Art. 32 des Sozialhilfegesetzes, sGS 381.1.
-Art. 2 der Verordnung über Kinder- und Jugendheime, sGS 912.4.
-Art. 4 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR
-211.222.338.
-
-381.1
 Art. 39d*
 
 d) Verordnung
@@ -1095,12 +1118,26 @@ Grundsatz
 
 Der Kanton kann Beiträge an Institutionen ausrichten, die im öffentlichen Interesse und aufgrund einer Leistungsvereinbarung:*
 a) Beratung und Betreuung anbieten;
+1
+
+28
+29
+30
+31
+
+Art. 8 des Gesetzes über die Förderung der sozialen Sicherung und Integration von Menschen mit Behinderung, sGS 381.4.
+Art. 32 des Sozialhilfegesetzes, sGS 381.1.
+Art. 2 der Verordnung über Kinder- und Jugendheime, sGS 912.4.
+Art. 4 der eidgV über die Aufnahme von Pflegekindern vom 19. Oktober 1977, SR
+211.222.338.
+
+19
+
+381.1
 b)* …
 c)* in der Sozialhilfe oder in der Sozialberatung tätige Personen aus- und weiterbilden;
 d)* Tätigkeiten ausüben, die geeignet sind, der Hilfebedürftigkeit vorzubeugen;
 e)* Freiwilligenarbeit und Selbsthilfe fördern.
-1
-
 2
 
 …*
@@ -1126,9 +1163,6 @@ a) die Erziehungs- und Familienberatung nach Art. 3a dieses Erlasses oder
 b) die Kindes- und Erwachsenenschutzbehörde oder die von ihr beauftragte Beistandsperson.
 2
 
-19
-
-381.1
 Art. 40b*
 
 Kostentragung bei Unterbringung in eine Pflegefamilie oder in ein
@@ -1150,6 +1184,9 @@ wenn die Unterbringung vor Eintritt der Volljährigkeit erfolgt ist und ein Ausb
 Die Beteiligung der Unterhaltspflichtigen richtet sich nach ihrer Leistungsfähigkeit.
 4
 
+20
+
+381.1
 Art. 40c*
 
 b) anrechenbare Kosten
@@ -1173,17 +1210,10 @@ a) Beitragsberechtigung
 Das zuständige Departement anerkennt Kinder- und Jugendheime im Kanton als
 beitragsberechtigt, wenn sie:
 a) zur Sicherstellung eines bedarfsgerechten Angebots notwendig sind;
-b) über eine Bewilligung für Heimpflege nach der eidgenössischen Pflegekinderverordnung31 verfügen;
+b) über eine Bewilligung für Heimpflege nach der eidgenössischen Pflegekinderverordnung32 verfügen;
 c) einen gemeinnützigen Zweck verfolgen und ihre Mittel zweckgebunden verwenden.
 1
 
-31
-
-20
-
-SR 211.222.338.
-
-381.1
 Kinder- und Jugendheime, die der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE unterstellt sind, können von der Regierung als Notunterkunft für
 Minderjährige anerkannt werden, soweit das Angebot bedarfsgerecht ist.
 2
@@ -1204,8 +1234,15 @@ Bestimmungen der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE.
 
 Art. 42*
 
+32
+
 …
 
+SR 211.222.338.
+
+21
+
+381.1
 Art. 42a*
 
 c) pauschale Leistungsabgeltung
@@ -1237,9 +1274,6 @@ Private Kinder- und Jugendheime errichten bei pauschaler Leistungsabgeltung
 einen Schwankungsfonds.
 1
 
-21
-
-381.1
 Das Kapital des Schwankungsfonds wird zum Ausgleich des in Erfüllung der
 Leistungsvereinbarung erzielten Betriebsergebnisses verwendet. Die Regierung
 legt durch Verordnung die erforderliche Deckung sowie die höchstens zulässige
@@ -1258,16 +1292,23 @@ d) Kostenträger
 Die zuständige politische Gemeinde trägt bei Unterbringung in ein beitragsberechtigtes Kinder- oder Jugendheim:*
 a)* zwei Drittel der Leistungsabgeltung auf Basis der erteilten Kostenübernahmegarantie und nach Abzug der Beiträge der Unterhaltspflichtigen sowie der
 weiteren gesetzlichen Kostenträger;
-b) die Beiträge der Unterhaltspflichtigen nach Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE32, wenn diese nicht leistungsfähig
+b) die Beiträge der Unterhaltspflichtigen nach Art. 22 der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE33, wenn diese nicht leistungsfähig
 sind.
 1
 
+33
+
+22
+
+sGS 381.31.
+
+381.1
 Der Kanton trägt einen Drittel der pauschalierten Leistungsabgeltung oder den
 verbleibenden Betrag der effektiven Leistungsabgeltung einschliesslich eines allfälligen Defizits.*
 2
 
 Die Kostentragung bei strafrechtlicher Unterbringung richtet sich nach der
-Schweizerischen Jugendstrafprozessordnung33.
+Schweizerischen Jugendstrafprozessordnung34.
 3
 
 Art. 43a*
@@ -1289,23 +1330,33 @@ d) Verordnungsvorschriften
 
 Die Regierung regelt durch Verordnung insbesondere:
 a) Anerkennung st.gallischer Heime und Einrichtungen nach der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE und nach diesem Gesetz;
-1
-
-32
-33
-
-22
-
-sGS 381.31.
-SR 312.1.
-
-381.1
 b)* Aufsicht über die fachgerechte und wirtschaftliche Führung st.gallischer
 Heime und Einrichtungen, die nicht vom Kanton oder von politischen
 Gemeinden geführt werden;
 c) Geltendmachung der Leistungsabgeltung gegenüber anderen Kantonen und
 Kostenübernahmegarantien;
 d) Berechnung von Beiträgen der Unterhaltspflichtigen und Leistungsabgeltungen.
+1
+
+3. Beiträge an Pilotprojekte*
+Art. 45bis*
+
+(4.3.)
+
+Integrierte Angebotsgestaltung
+
+Die Regierung kann im Rahmen der bewilligten Kredite Beiträge an befristete Pilotprojekte ausrichten, die der Weiterentwicklung im Bereich der integrierten
+Angebotsgestaltung unter Einbezug ambulanter, teilstationärer und stationärer
+Leistungserbringer dienen.
+1
+
+34
+
+SR 312.1.
+
+23
+
+381.1
 
 IVbis. Weitere Beiträge*
 Art. 45a*
@@ -1316,10 +1367,10 @@ Integrationspauschalen
 a) Grundsatz
 
 Der Kanton und die politischen Gemeinden sorgen im Rahmen ihrer jeweiligen
-Zuständigkeiten und im Sinn der Grundsätze der Integrationsförderung34 für
+Zuständigkeiten und im Sinn der Grundsätze der Integrationsförderung35 für
 einen möglichst zielgruppenspezifischen und wirkungsvollen Einsatz der Integrationspauschalen, die der Bund nach Art. 58 Abs. 2 des Bundesgesetzes über die
 Ausländerinnen und Ausländer und über die Integration vom 16. Dezember
-200535 ausrichtet.
+200536 ausrichtet.
 1
 
 Die Hauptverantwortung für die Erfüllung der Aufgaben, die mit den Integrationspauschalen finanziert werden, liegt bei den politischen Gemeinden.
@@ -1337,21 +1388,9 @@ des Kantons.
 1
 
 Sie stellen für die in ihrer Zuständigkeit liegenden Personen nach Art. 58 Abs. 2
-des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 200536 eine durchgehende Fallführung, in der Regel gestützt auf einen individuellen Integrationsplan, sicher.
+des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 200537 eine durchgehende Fallführung, in der Regel gestützt auf einen individuellen Integrationsplan, sicher.
 2
 
-34
-35
-36
-
-Art. 53 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration
-vom 16. Dezember 2005, SR 142.20.
-SR 142.20.
-SR 142.20.
-
-23
-
-381.1
 Sie beachten bei der Verwendung der Mittel aus den Integrationspauschalen die
 Vorgaben der Gesetzgebung über das öffentliche Beschaffungswesen, soweit diese
 im Rahmen der Aufgaben, die mit den Integrationspauschalen finanziert werden,
@@ -1366,12 +1405,24 @@ Das zuständige Departement ist insbesondere zuständig für:
 a) die Mitteilung über die jährliche Zuweisung und Auszahlung der Mittel aus
 den Integrationspauschalen an die einzelnen politischen Gemeinden. Die Zuweisung richtet sich insbesondere nach der Zahl vorläufig Aufgenommener
 und Flüchtlinge je politischer Gemeinde;
+1
+
+35
+36
+37
+
+24
+
+Art. 53 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration
+vom 16. Dezember 2005, SR 142.20.
+SR 142.20.
+SR 142.20.
+
+381.1
 b) die Aufsicht über die Mittelverwendung im Rahmen der bundesrechtlichen
 Vorgaben und der Vereinbarung nach Art. 45f dieses Erlasses;
 c) die Berichterstattung über die Verwendung der Integrationspauschalen an
 den Bund.
-1
-
 Bei der Wahrnehmung seiner Zuständigkeiten trägt das zuständige Departement
 der Hauptverantwortung der politischen Gemeinden für die Erfüllung der Aufgaben, die mit den Integrationspauschalen finanziert werden, Rechnung.
 2
@@ -1397,20 +1448,12 @@ Art. 45f*
 Vereinbarung
 
 Zur Umsetzung der Bestimmungen dieses Abschnitts schliessen die Regierung
-und die Vereinigung St.Galler Gemeindepräsidentinnen und Gemeindepräsidenten eine Vereinbarung ab. Darin werden insbesondere festgelegt:
+und der Verband St.Galler Gemeindepräsidien eine Vereinbarung ab. Darin werden insbesondere festgelegt: *
 a) grundlegende Kriterien, die Angebote erfüllen müssen, damit sie mit den Integrationspauschalen finanziert werden können;
 b) Einzelheiten der Finanzierung, insbesondere:
 1. Verteilschlüssel für die Zuweisung der Mittel aus den Integrationspauschalen an die einzelnen politischen Gemeinden sowie Auszahlungsmodalitäten;
-1
-
-24
-
-381.1
-2.
-3.
-
-Anrechenbarkeit von Kosten für die durchgehende Fallführung;
-Massnahmen bei nicht korrekter Mittelverwendung durch die politischen
+2. Anrechenbarkeit von Kosten für die durchgehende Fallführung;
+3. Massnahmen bei nicht korrekter Mittelverwendung durch die politischen
 Gemeinden;
 c) Massnahmen zur Qualitätssicherung und Qualitätsentwicklung;
 d) Vorgaben für die Berichterstattung der politischen Gemeinden über die Verwendung der Mittel aus den Integrationspauschalen an die zuständige Stelle
@@ -1419,89 +1462,102 @@ e) Einzelheiten zur Wahrnehmung der Aufsicht über die Mittelverwendung
 durch das zuständige Departement;
 f) soweit erforderlich Übergangsbestimmungen für den Wechsel vom bisherigen
 Finanzierungssystem für die Verwendung der Mittel aus den Integrationspauschalen zum Finanzierungssystem nach Art. 45a ff. dieses Erlasses.
+1
+
+25
+
+381.1
 Die Vereinbarung wird unbefristet abgeschlossen. Sie kann im gegenseitigen Einvernehmen geändert werden.
 2
 
 V. Schlussbestimmungen
 Art. 46
 
-37
+38
 
 Art. 47
 
-38
+39
 
 Art. 48
 
-39
+40
 
 Art. 49
 
-40
+41
 
 Art. 50
 
-41
+42
 
 Art. 51
 
-42
+43
 
 Art. 52
 
-43
+44
 
 Art. 53
 
-44
+45
 
-37
-38
-39
-40
-41
-42
-43
-44
-
-(5.)
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-25
-
-381.1
 Art. 54
 
-45
+46
 
 Art. 55
 
 Aufhebung bisherigen Rechts
 
+(5.)
+
 Aufgehoben werden:
 a) Einführungsgesetz zur Bundesgesetzgebung über die Familienzulagen in der
-Landwirtschaft vom 8. Juni 1953;46
-b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;47
+Landwirtschaft vom 8. Juni 1953;47
+b) Gesetz über die öffentliche Fürsorge vom 18. Mai 1964;48
 c) Grossratsbeschluss über Beiträge an das Frauenhaus St.Gallen vom 14. Januar
-1993;48
-d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom
-8. Januar 1987.49
+1993;49
 1
 
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+
+26
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 19–81 (sGS 373.1).
+nGS 28–48 (sGS 381.1).
+nGS 28–17 (sGS 382.1).
+
+381.1
+d) Grossratsbeschluss über die Übergangsregelung zur Heimvereinbarung vom
+8. Januar 1987.50
 Art. 56
 
 Übergangsbestimmungen
 a) laufende Unterstützung
 
-Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 196450 ausgerichtet.
+Bei Vollzugsbeginn dieses Gesetzes laufende Unterstützung wird nach dem Gesetz über die öffentliche Fürsorge vom 18. Mai 196451 ausgerichtet.
 1
 
 Die Rückerstattung richtet sich nach neuem Recht. Die Frist nach Art. 21 Abs. 2
@@ -1512,7 +1568,7 @@ Art. 57
 
 b) Gemeindebeitrag an die Invalidenversicherung
 
-Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 199451 in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
+Die politische Gemeinde bezahlt den Beitrag nach Art. 15 des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 199452 in der Fassung vor Aufhebung durch das Sozialhilfegesetz innert vier Jahren seit Vollzugsbeginn des Sozialhilfegesetzes.
 1
 
 2
@@ -1523,25 +1579,6 @@ Sie bestimmt Zahl und Höhe der Raten.
 
 Ein Verzugszins wird nicht erhoben.
 
-45
-46
-47
-48
-49
-50
-51
-
-26
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 19–81 (sGS 373.1).
-nGS 28–48 (sGS 381.1).
-nGS 28–17 (sGS 382.1).
-nGS 27–24 (sGS 387.2).
-nGS 28–48 (sGS 381.1).
-sGS 350.1.
-
-381.1
 Art. 57a*
 
 c) des IV. Nachtrags vom 25. April 2017
@@ -1556,7 +1593,7 @@ Kommt innert zwei Jahren seit Vollzugsbeginn dieses Erlasses keine Vereinbarung 
 
 Art. 57b*
 
-d) des V. Nachtrags vom 29. Januar 201952
+d) des V. Nachtrags vom 29. Januar 201953
 
 Die bei Vollzugsbeginn dieses Nachtrags dem Bereich A der Interkantonalen
 Vereinbarung über soziale Einrichtungen IVSE unterstellten Einrichtungen gelten
@@ -1564,9 +1601,21 @@ als beitragsberechtigte Einrichtungen nach Art. 40d dieses Erlasses.
 1
 
 Art. 58*
+50
+51
+52
+53
 
 …
 
+nGS 27–24 (sGS 387.2).
+nGS 28–48 (sGS 381.1).
+sGS 350.1.
+nGS 2019-024.
+
+27
+
+381.1
 Art. 59
 
 Vollzugsvorschriften
@@ -1586,15 +1635,13 @@ Vollzugsbeginn
 
 Finanzreferendum
 
-Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.53
+Dieses Gesetz untersteht dem obligatorischen Finanzreferendum.54
 
-52
-53
+54
 
-nGS 2019-024.
+28
+
 Art. 6 RIG, sGS 125.1.
-
-27
 
 381.1
 
@@ -1616,6 +1663,7 @@ Art. 6bis, Abs. 1
 Art. 6bis, Abs. 1, b)
 Art. 6bis, Abs. 1, c)
 Art. 6ter
+Art. 6a
 Art. 7, Abs. 1
 Art. 7, Abs. 1, a)
 Art. 7, Abs. 1, b)
@@ -1630,16 +1678,14 @@ Art. 8, Abs. 1, e)
 Art. 8, Abs. 2
 Art. 8a
 Art. 8b
+Art. 8b, Abs. 1, a)
 Art. 9
+Art. 9, Abs. 1
 Art. 9, Abs. 1bis
 Art. 9, Abs. 2
 Art. 9a
 Art. 9b
 Art. 9c
-Art. 9c
-Art. 9c, Abs. 1
-
-28
 
 Änderungstyp
 Grunderlass
@@ -1658,6 +1704,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1672,14 +1719,14 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-Artikeltitel geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 Artikeltitel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 33–104
@@ -1698,6 +1745,7 @@ nGS-Fundstelle
 2017-064
 2017-064
 2019-024
+2024-026
 2017-064
 2017-064
 2017-064
@@ -1712,6 +1760,7 @@ nGS-Fundstelle
 2019-024
 2017-064
 2017-064
+2024-051
 2017-064
 
 Erlassdatum
@@ -1731,6 +1780,7 @@ Erlassdatum
 25.04.2017
 25.04.2017
 29.01.2019
+25.06.2024
 25.04.2017
 25.04.2017
 25.04.2017
@@ -1745,6 +1795,7 @@ Erlassdatum
 29.01.2019
 25.04.2017
 25.04.2017
+24.11.2024
 25.04.2017
 
 Vollzugsbeginn
@@ -1764,6 +1815,7 @@ keine Angabe
 01.01.2018
 01.01.2018
 01.01.2019
+01.01.2025
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1778,37 +1830,36 @@ keine Angabe
 01.04.2019
 01.01.2018
 01.01.2018
+01.01.2025
 01.01.2018
 
+2024-051
 2017-064
 2017-064
 2017-064
 2017-064
 2017-064
-2019-024
 
+24.11.2024
 25.04.2017
 25.04.2017
 25.04.2017
 25.04.2017
 25.04.2017
-29.01.2019
 
+01.01.2025
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
-01.04.2019
 
-2019-024
-
-29.01.2019
-
-01.04.2019
+29
 
 381.1
 Bestimmung
+Art. 9c
+Art. 9c, Abs. 1
 Art. 9c, Abs. 1, a)
 Art. 9c, Abs. 2
 Art. 9c, Abs. 2, a)
@@ -1818,14 +1869,17 @@ Art. 10, Abs. 3
 Art. 11
 Art. 11, Abs. 1
 Art. 11, Abs. 1bis
+Art. 11, Abs. 1bis
 Art. 11, Abs. 2
 Art. 11, Abs. 3
 Art. 11a
 Art. 12a
 Art. 12b
+Art. 12b, Abs. 2
 Art. 16
 Art. 16bis
 Art. 16ter
+Art. 16ter, Abs. 1
 Art. 17
 Art. 17, Abs. 1
 Art. 17, Abs. 1, d)
@@ -1837,21 +1891,19 @@ Art. 17, Abs. 2
 Art. 17a
 Art. 18
 Art. 18
+Art. 18, Abs. 1
 Art. 18, Abs. 1bis
+Art. 18, Abs. 1bis, a)
+Art. 18, Abs. 1bis, b)
 Art. 18, Abs. 1bis, b)
 Art. 18, Abs. 2
 Art. 18, Abs. 2, a)
-Art. 18, Abs. 2, b)
-Art. 18, Abs. 3
-Art. 19, Abs. 1
-Art. 22a
-Art. 24, Abs. 1
-Art. 24, Abs. 2
-Art. 24, Abs. 2
-Art. 25a
-Gliederungstitel 3.0.
+
+30
 
 Änderungstyp
+Artikeltitel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -1861,14 +1913,17 @@ geändert
 Artikeltitel geändert
 geändert
 eingefügt
+geändert
 aufgehoben
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 Artikeltitel geändert
 eingefügt
 eingefügt
+geändert
 Artikeltitel geändert
 geändert
 geändert
@@ -1880,22 +1935,23 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
 geändert
 eingefügt
 geändert
 geändert
-aufgehoben
-eingefügt
+geändert
+geändert
 eingefügt
 
 nGS-Fundstelle
 2019-024
+
+Erlassdatum Vollzugsbeginn
+29.01.2019
+01.04.2019
+
+2019-024
+2019-024
 2019-024
 2019-024
 2019-024
@@ -1903,7 +1959,7 @@ nGS-Fundstelle
 2017-064
 2017-064
 
-Erlassdatum
+29.01.2019
 29.01.2019
 29.01.2019
 29.01.2019
@@ -1912,7 +1968,7 @@ Erlassdatum
 25.04.2017
 25.04.2017
 
-Vollzugsbeginn
+01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
@@ -1923,41 +1979,50 @@ Vollzugsbeginn
 
 2017-064
 2017-064
+2024-051
 2017-064
 2017-064
 2017-064
 2017-064
 2017-064
+2024-051
 2013-005
 
 25.04.2017
 25.04.2017
+24.11.2024
 25.04.2017
 25.04.2017
 25.04.2017
 25.04.2017
 25.04.2017
+24.11.2024
 06.08.2013
 
 01.01.2018
 01.01.2018
+01.01.2025
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
+01.01.2025
 01.10.2013
 
 2013-005
 2013-005
+2024-051
 2017-064
 
 06.08.2013
 06.08.2013
+24.11.2024
 25.04.2017
 
 01.10.2013
 01.10.2013
+01.01.2025
 01.01.2018
 
 2017-064
@@ -1970,19 +2035,13 @@ Vollzugsbeginn
 2017-064
 42–55
 47–149
+2024-051
 2017-064
+2024-051
 2019-024
+2024-051
 2017-064
 2017-064
-2017-064
-2017-064
-2017-064
-2017-064
-2014-037
-2014-037
-2017-064
-2017-064
-2019-024
 
 25.04.2017
 25.04.2017
@@ -1994,19 +2053,13 @@ Vollzugsbeginn
 25.04.2017
 23.01.2007
 24.04.2012
+24.11.2024
 25.04.2017
+24.11.2024
 29.01.2019
+24.11.2024
 25.04.2017
 25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-28.01.2014
-28.01.2014
-25.04.2017
-25.04.2017
-29.01.2019
 
 01.01.2018
 01.01.2018
@@ -2018,40 +2071,247 @@ Vollzugsbeginn
 01.01.2018
 keine Angabe
 01.01.2013
+01.01.2025
 01.01.2018
+01.01.2025
 01.04.2019
+01.01.2025
 01.01.2018
 01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2014
-01.01.2014
-01.01.2018
-01.01.2018
-01.04.2019
-
-29
 
 381.1
 Bestimmung
+Art. 18, Abs. 2, b)
+Art. 18, Abs. 3
+Art. 19, Abs. 1
+Art. 20
+Art. 20, Abs. 1
+Art. 22a
+Art. 24, Abs. 1
+Art. 24, Abs. 2
+Art. 24, Abs. 2
+Art. 25a
+Gliederungstitel 3.0.
 Art. 27a
 Art. 27b
 Gliederungstitel 3.1.
+Gliederungstitel 3.1.
 Art. 28
 Art. 28, Abs. 3
+Art. 28, Abs. 3
+Art. 28, Abs. 3, a)
+Art. 28, Abs. 3, b)
+Art. 28, Abs. 3, c)
+Art. 28, Abs. 4
+Art. 28, Abs. 5
 Art. 29
 Art. 29, Abs. 1
+Art. 29, Abs. 1
 Art. 29, Abs. 2
+Art. 29, Abs. 2
+Art. 29, Abs. 3
 Art. 29, Abs. 3
 Art. 30
 Art. 30a
 Art. 30a, Abs. 1
+Art. 30a, Abs. 1
+Art. 30a, Abs. 3
 Art. 30b
+Art. 30b, Abs. 1
+Art. 30b, Abs. 2
+Art. 30b, Abs. 3
+Art. 30b, Abs. 4
 Art. 31
 Art. 32
+
+Änderungstyp
+eingefügt
+aufgehoben
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+
+nGS-Fundstelle
+2017-064
+2017-064
+2017-064
+2024-051
+
+Erlassdatum
+25.04.2017
+25.04.2017
+25.04.2017
+24.11.2024
+
+Vollzugsbeginn
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2025
+
+2024-051
+2017-064
+2014-037
+2014-037
+2017-064
+2017-064
+2019-024
+2019-024
+2019-024
+2019-024
+2024-051
+46–7
+2019-024
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2019-024
+
+24.11.2024
+25.04.2017
+28.01.2014
+28.01.2014
+25.04.2017
+25.04.2017
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+24.11.2024
+14.12.2010
+29.01.2019
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+29.01.2019
+
+01.01.2025
+01.01.2018
+01.01.2014
+01.01.2014
+01.01.2018
+01.01.2018
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2025
+keine Angabe
+01.04.2019
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.04.2019
+
+2019-024
+2024-051
+2019-024
+2024-051
+2019-024
+2024-051
+43–38
+2014-028
+2019-024
+2024-051
+2024-051
+2019-024
+2024-051
+2024-051
+2024-051
+2024-051
+2014-028
+47–149
+
+29.01.2019
+24.11.2024
+29.01.2019
+24.11.2024
+29.01.2019
+24.11.2024
+23.09.2007
+28.01.2014
+29.01.2019
+24.11.2024
+24.11.2024
+29.01.2019
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+28.01.2014
+24.04.2012
+
+01.04.2019
+01.01.2025
+01.04.2019
+01.01.2025
+01.04.2019
+01.01.2025
+keine Angabe
+01.01.2014
+01.04.2019
+01.01.2025
+01.01.2025
+01.04.2019
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2014
+01.01.2013
+
+31
+
+381.1
+Bestimmung
 Art. 33
+Art. 33, Abs. 1
 Art. 33, Abs. 1
 Art. 33, Abs. 1
 Art. 33, Abs. 2
@@ -2062,6 +2322,7 @@ Art. 35, Abs. 2, a)
 Art. 35, Abs. 2, b)
 Art. 35, Abs. 2, c)
 Art. 35a
+Art. 35a, Abs. 2
 Gliederungstitel 3.2.
 Art. 36, Abs. 1
 Art. 36, Abs. 2, a)
@@ -2078,193 +2339,6 @@ Art. 39
 Art. 39, Abs. 1
 Art. 39, Abs. 2
 Art. 39a
-
-30
-
-Änderungstyp
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-
-nGS-Fundstelle
-2019-024
-2019-024
-2019-024
-46–7
-2019-024
-2019-024
-
-Erlassdatum
-29.01.2019
-29.01.2019
-29.01.2019
-14.12.2010
-29.01.2019
-29.01.2019
-
-Vollzugsbeginn
-01.04.2019
-01.04.2019
-01.04.2019
-keine Angabe
-01.04.2019
-01.04.2019
-
-2019-024
-2019-024
-2019-024
-43–38
-2014-028
-2019-024
-2019-024
-2014-028
-47–149
-47–149
-2014-028
-2019-024
-2014-028
-2014-028
-
-29.01.2019
-29.01.2019
-29.01.2019
-23.09.2007
-28.01.2014
-29.01.2019
-29.01.2019
-28.01.2014
-24.04.2012
-24.04.2012
-28.01.2014
-29.01.2019
-28.01.2014
-28.01.2014
-
-01.04.2019
-01.04.2019
-01.04.2019
-keine Angabe
-01.01.2014
-01.04.2019
-01.04.2019
-01.01.2014
-01.01.2013
-01.01.2013
-01.01.2014
-01.04.2019
-01.01.2014
-01.01.2014
-
-2014-028
-2014-028
-2014-028
-2014-028
-2014-028
-2014-028
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-47–139
-2019-024
-2019-024
-47–139
-
-28.01.2014
-28.01.2014
-28.01.2014
-28.01.2014
-28.01.2014
-28.01.2014
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-07.08.2012
-29.01.2019
-29.01.2019
-07.08.2012
-
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2013
-01.04.2019
-01.04.2019
-01.01.2013
-
-381.1
-Bestimmung
 Art. 39a, Abs. 1, a)
 Art. 39a, Abs. 1, abis)
 Art. 39b
@@ -2279,6 +2353,194 @@ Art. 40, Abs. 1, e)
 Art. 40, Abs. 2
 Art. 40, Abs. 3
 Gliederungstitel 4.2.
+
+32
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+
+nGS-Fundstelle
+47–149
+2014-028
+2019-024
+2024-051
+2014-028
+2014-028
+
+Erlassdatum
+24.04.2012
+28.01.2014
+29.01.2019
+24.11.2024
+28.01.2014
+28.01.2014
+
+Vollzugsbeginn
+01.01.2013
+01.01.2014
+01.04.2019
+01.01.2025
+01.01.2014
+01.01.2014
+
+2014-028
+2014-028
+2014-028
+2014-028
+2014-028
+2014-028
+2024-051
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+47–139
+2019-024
+2019-024
+47–139
+2019-024
+2019-024
+47–139
+47–139
+47–139
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+
+28.01.2014
+28.01.2014
+28.01.2014
+28.01.2014
+28.01.2014
+28.01.2014
+24.11.2024
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+07.08.2012
+29.01.2019
+29.01.2019
+07.08.2012
+29.01.2019
+29.01.2019
+07.08.2012
+07.08.2012
+07.08.2012
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2025
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2013
+01.04.2019
+01.04.2019
+01.01.2013
+01.04.2019
+01.04.2019
+01.01.2013
+01.01.2013
+01.01.2013
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+
+381.1
+Bestimmung
 Art. 40a
 Art. 40b
 Art. 40c
@@ -2304,25 +2566,22 @@ Art. 44
 Art. 44
 Art. 45
 Art. 45, Abs. 1, b)
+Gliederungstitel 4.3.
+Art. 45bis
 Gliederungstitel 4bis
 Art. 45a
 Art. 45b
+Art. 45c
+Art. 45d
+Art. 45e
+Art. 45f
+Art. 45f, Abs. 1
+Art. 57a
+Art. 57b
+Art. 58
+Art. 59, Abs. 1
 
 Änderungstyp
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2351,22 +2610,19 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 
 nGS-Fundstelle
-2019-024
-2019-024
-47–139
-47–139
-47–139
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
 2019-024
 2019-024
 2019-024
@@ -2377,40 +2633,12 @@ nGS-Fundstelle
 Erlassdatum
 29.01.2019
 29.01.2019
-07.08.2012
-07.08.2012
-07.08.2012
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
 29.01.2019
 29.01.2019
 24.01.2006
 29.01.2019
 
 Vollzugsbeginn
-01.04.2019
-01.04.2019
-01.01.2013
-01.01.2013
-01.01.2013
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
 01.04.2019
 01.01.2020
 01.01.2020
@@ -2462,9 +2690,20 @@ keine Angabe
 47–139
 41–27
 2019-024
+2024-051
+2024-051
 2022-060
 2022-060
 2022-060
+2022-060
+2022-060
+2022-060
+2022-060
+2024-051
+2017-064
+2019-024
+41–27
+41–27
 
 29.01.2019
 29.01.2019
@@ -2474,9 +2713,20 @@ keine Angabe
 07.08.2012
 24.01.2006
 29.01.2019
+24.11.2024
+24.11.2024
 15.11.2022
 15.11.2022
 15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+24.11.2024
+25.04.2017
+29.01.2019
+24.01.2006
+24.01.2006
 
 01.01.2020
 01.01.2020
@@ -2486,122 +2736,24 @@ keine Angabe
 01.01.2013
 keine Angabe
 01.04.2019
-01.12.2022
-01.12.2022
-01.12.2022
-
-31
-
-381.1
-Bestimmung
-Art. 45c
-Art. 45d
-Art. 45e
-Art. 45f
-Art. 57a
-Art. 57b
-Art. 58
-Art. 59, Abs. 1
-
-Änderungstyp
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-
-nGS-Fundstelle
-2022-060
-2022-060
-2022-060
-2022-060
-2017-064
-2019-024
-41–27
-41–27
-
-Erlassdatum
-15.11.2022
-15.11.2022
-15.11.2022
-15.11.2022
-25.04.2017
-29.01.2019
-24.01.2006
-24.01.2006
-
-Vollzugsbeginn
+01.01.2025
+01.01.2025
 01.12.2022
 01.12.2022
 01.12.2022
 01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
+01.01.2025
 01.01.2018
 01.01.2020
 keine Angabe
 keine Angabe
 
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-Artikeltitel geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
+33
 
-nGS-Fundstelle
-33–104
-41–27
-41–27
-41–27
-41–27
-41–27
-41–27
-42–55
-43–38
-44–37
-46–7
-47–54
-47–149
-47–149
-47–149
-47–139
-47–139
-47–139
-47–139
-47–139
-47–139
-47–139
-47–139
-2013-005
-2013-005
-
+381.1
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 27.09.1998
@@ -2689,9 +2841,17 @@ Art. 16
 28.01.2014
 28.01.2014
 28.01.2014
+28.01.2014
+28.01.2014
+28.01.2014
+28.01.2014
 
 01.10.2013
 01.10.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -2701,29 +2861,6 @@ Art. 16ter
 Art. 24, Abs. 1
 Art. 24, Abs. 2
 Art. 30a
-
-32
-
-2013-005
-2013-005
-2014-037
-2014-037
-2014-028
-
-381.1
-Erlassdatum
-28.01.2014
-28.01.2014
-28.01.2014
-28.01.2014
-
-Vollzugsbeginn
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-
-Bestimmung
 Art. 31
 Art. 33, Abs. 1
 Art. 33, Abs. 2
@@ -2735,22 +2872,6 @@ Art. 35
 28.01.2014
 28.01.2014
 28.01.2014
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
 
 01.01.2014
 01.01.2014
@@ -2758,22 +2879,6 @@ Art. 35
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
 
 Art. 35, Abs. 1
 Art. 35, Abs. 2
@@ -2781,6 +2886,131 @@ Art. 35, Abs. 2, a)
 Art. 35, Abs. 2, b)
 Art. 35, Abs. 2, c)
 Art. 35a
+
+34
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+Artikeltitel geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+33–104
+41–27
+41–27
+41–27
+41–27
+41–27
+41–27
+42–55
+43–38
+44–37
+46–7
+47–54
+47–149
+47–149
+47–149
+47–139
+47–139
+47–139
+47–139
+47–139
+47–139
+47–139
+47–139
+2013-005
+2013-005
+2013-005
+2013-005
+2014-037
+2014-037
+2014-028
+2014-028
+2014-028
+2014-028
+2014-028
+2014-028
+2014-028
+2014-028
+2014-028
+2014-028
+2014-028
+
+381.1
+Erlassdatum
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+
+Vollzugsbeginn
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Bestimmung
 Art. 2, Abs. 1
 Art. 2, Abs. 1, a)
 Art. 2, Abs. 1, b)
@@ -2832,7 +3062,9 @@ Art. 11
 25.04.2017
 25.04.2017
 25.04.2017
+25.04.2017
 
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -2848,18 +3080,39 @@ Art. 11, Abs. 3
 Art. 11a
 Art. 12a
 Art. 12b
+Art. 17
+
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+25.04.2017
+
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+
+Art. 17, Abs. 1
+Art. 17, Abs. 1, d)
+Art. 17, Abs. 1, e)
+Art. 17, Abs. 1, f)
+Art. 17, Abs. 1, g)
+Art. 17, Abs. 1, h)
+Art. 17, Abs. 2
+Art. 17a
+Art. 18, Abs. 1bis
 
 Änderungstyp
-aufgehoben
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
@@ -2887,22 +3140,32 @@ Artikeltitel geändert
 geändert
 eingefügt
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 nGS-Fundstelle
-2014-028
-2014-028
-2014-028
-2014-028
-2014-028
-2014-028
-2014-028
-2014-028
-2014-028
-2014-028
+2017-064
+2017-064
+2017-064
+2017-064
+2017-064
+2017-064
+2017-064
+2017-064
+2017-064
+2017-064
 2017-064
 2017-064
 2017-064
@@ -2935,22 +3198,10 @@ nGS-Fundstelle
 2017-064
 2017-064
 
-33
+35
 
 381.1
-Erlassdatum Vollzugsbeginn Bestimmung
-25.04.2017
-01.01.2018
-Art. 17
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
-25.04.2017
+Erlassdatum
 25.04.2017
 25.04.2017
 25.04.2017
@@ -2974,15 +3225,7 @@ Art. 17
 29.01.2019
 29.01.2019
 
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2018
+Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.01.2018
@@ -3006,15 +3249,7 @@ Art. 17
 01.04.2019
 01.04.2019
 
-Art. 17, Abs. 1
-Art. 17, Abs. 1, d)
-Art. 17, Abs. 1, e)
-Art. 17, Abs. 1, f)
-Art. 17, Abs. 1, g)
-Art. 17, Abs. 1, h)
-Art. 17, Abs. 2
-Art. 17a
-Art. 18, Abs. 1bis
+Bestimmung
 Art. 18, Abs. 2
 Art. 18, Abs. 2, a)
 Art. 18, Abs. 2, b)
@@ -3048,7 +3283,11 @@ Art. 9c
 29.01.2019
 29.01.2019
 29.01.2019
+29.01.2019
+29.01.2019
 
+01.04.2019
+01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
@@ -3070,20 +3309,39 @@ Gliederungstitel 3.0.
 Art. 27a
 Art. 27b
 Gliederungstitel 3.1.
+Art. 28, Abs. 3
+Art. 29
 
-34
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
+
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.04.2019
+01.01.2020
+01.01.2020
+
+Art. 29, Abs. 1
+Art. 29, Abs. 2
+Art. 29, Abs. 3
+Art. 30a, Abs. 1
+Art. 30b
+Art. 33, Abs. 1
+Gliederungstitel 3.2.
+Art. 36, Abs. 1
+
+36
 
 Änderungstyp
-Artikeltitel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
@@ -3115,6 +3373,16 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 
 nGS-Fundstelle
@@ -3127,16 +3395,16 @@ nGS-Fundstelle
 2017-064
 2017-064
 2017-064
-2017-064
-2017-064
-2017-064
-2017-064
-2017-064
-2017-064
-2017-064
-2017-064
-2017-064
-2017-064
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
 2019-024
 2019-024
 2019-024
@@ -3162,21 +3430,7 @@ nGS-Fundstelle
 2019-024
 
 381.1
-Erlassdatum Vollzugsbeginn Bestimmung
-29.01.2019
-01.04.2019
-Art. 28, Abs. 3
-29.01.2019
-01.04.2019
-Art. 29
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
-29.01.2019
+Erlassdatum
 29.01.2019
 29.01.2019
 29.01.2019
@@ -3206,14 +3460,7 @@ Art. 29
 29.01.2019
 29.01.2019
 
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.04.2019
-01.01.2020
-01.01.2020
+Vollzugsbeginn
 01.01.2020
 01.01.2020
 01.01.2020
@@ -3243,14 +3490,7 @@ Art. 29
 01.01.2020
 01.01.2020
 
-Art. 29, Abs. 1
-Art. 29, Abs. 2
-Art. 29, Abs. 3
-Art. 30a, Abs. 1
-Art. 30b
-Art. 33, Abs. 1
-Gliederungstitel 3.2.
-Art. 36, Abs. 1
+Bestimmung
 Art. 36, Abs. 2, a)
 Art. 36, Abs. 2, b)
 Art. 36, Abs. 3
@@ -3284,7 +3524,13 @@ Art. 41
 29.01.2019
 29.01.2019
 29.01.2019
+29.01.2019
+29.01.2019
+29.01.2019
 
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -3294,109 +3540,6 @@ Art. 41, Abs. 1
 Art. 41, Abs. 1, a)
 Art. 41, Abs. 1, b)
 Art. 42
-
-Änderungstyp
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-nGS-Fundstelle
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-2019-024
-
-35
-
-381.1
-Erlassdatum
-29.01.2019
-29.01.2019
-29.01.2019
-
-Vollzugsbeginn
-01.01.2020
-01.01.2020
-01.01.2020
-
-Bestimmung
 Art. 42a
 Art. 42b
 Art. 43
@@ -3408,12 +3551,6 @@ Art. 43
 29.01.2019
 29.01.2019
 15.11.2022
-15.11.2022
-15.11.2022
-15.11.2022
-15.11.2022
-15.11.2022
-15.11.2022
 
 01.01.2020
 01.01.2020
@@ -3421,12 +3558,6 @@ Art. 43
 01.01.2020
 01.04.2019
 01.01.2020
-01.12.2022
-01.12.2022
-01.12.2022
-01.12.2022
-01.12.2022
-01.12.2022
 01.12.2022
 
 Art. 43, Abs. 1
@@ -3436,16 +3567,40 @@ Art. 43a
 Art. 45, Abs. 1, b)
 Art. 57b
 Gliederungstitel 4bis
-Art. 45a
-Art. 45b
-Art. 45c
-Art. 45d
-Art. 45e
-Art. 45f
-
-36
 
 Änderungstyp
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 eingefügt
 Artikeltitel geändert
@@ -3454,12 +3609,6 @@ geändert
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 
@@ -3473,10 +3622,244 @@ nGS-Fundstelle
 2019-024
 2019-024
 2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2019-024
+2022-060
+
+37
+
+381.1
+Erlassdatum
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+15.11.2022
+25.06.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+
+Vollzugsbeginn
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
+01.12.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Bestimmung
+Art. 45a
+Art. 45b
+Art. 45c
+Art. 45d
+Art. 45e
+Art. 45f
+Art. 6a
+Art. 8b, Abs. 1, a)
+Art. 9, Abs. 1
+Art. 11, Abs. 1bis
+Art. 12b, Abs. 2
+Art. 16ter, Abs. 1
+Art. 18, Abs. 1
+Art. 18, Abs. 1bis, a)
+Art. 18, Abs. 1bis, b)
+Art. 20
+
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+24.11.2024
+
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Art. 20, Abs. 1
+Gliederungstitel 3.1.
+Art. 28, Abs. 3
+Art. 28, Abs. 3, a)
+Art. 28, Abs. 3, b)
+Art. 28, Abs. 3, c)
+Art. 28, Abs. 4
+Art. 28, Abs. 5
+Art. 29, Abs. 1
+Art. 29, Abs. 2
+Art. 29, Abs. 3
+Art. 30a, Abs. 1
+Art. 30a, Abs. 3
+Art. 30b, Abs. 1
+Art. 30b, Abs. 2
+Art. 30b, Abs. 3
+Art. 30b, Abs. 4
+Art. 33, Abs. 1
+Art. 35a, Abs. 2
+Gliederungstitel 4.3.
+Art. 45bis
+Art. 45f, Abs. 1
+
+38
+
+Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+nGS-Fundstelle
 2022-060
 2022-060
 2022-060
 2022-060
 2022-060
 2022-060
-2022-060
+2024-026
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
+2024-051
