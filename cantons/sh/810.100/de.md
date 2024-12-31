@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "810.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/810.100/versions/1602/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/810.100/versions/1910/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14017"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21.05.2012 (Stand 01.01.2017)
+Vom 21.05.2012 (Stand 01.01.2025)
 
 Der Kantonsrat Schaffhausen,
 
@@ -159,6 +159,10 @@ beschliesst:
 - c) in Bezug auf Wahrnehmungen, die auf ein verübtes oder drohendes Verbrechen oder Vergehen gegen die öffentliche Gesundheit, gegen Leib und Leben oder gegen die sexuelle Integrität schliessen lassen, gegenüber den Strafverfolgungsbehörden
 - d) soweit sie aufgrund einer gesetzlichen Bestimmung zu einer Anzeige oder Meldung verpflichtet sind
 - e) in Bezug auf Angaben, die der Durchsetzung von Forderungen aus dem Behandlungsverhältnis dienen, gegenüber einer zur Eintreibung der Forderungen beauftragten Stelle und gegenüber den gesetzlich vorgesehenen Instanzen
+
+<sup>3</sup> Personen, die zur Verschwiegenheit verpflichtet sind, sowie deren Hilfspersonen haben gegenüber der Fachstelle Bedrohungsmanagement der Schaffhauser Polizei ein Melderecht gemäss Art. 25a Abs. 1 und ein Auskunftsrecht gemäss Art. 25b Abs. 3 lit. c des Polizeigesetzes vom 21. Februar 2000, wenn das Verhalten oder Äusserungen einer von ihr betreuten Person auf eine Neigung zu Gewalt gegen Dritte hindeutet und diese mutmasslich imstande ist, die physische, psychische oder sexuelle Integrität von anderen Personen schwer zu beeinträchtigen. \*
+
+<sup>4</sup> Wer beim Kanton Schaffhausen oder bei einer Schaffhauser Gemeinde angestellt ist, hat nach Art. 25b Abs. 6 Satz 2 des Polizeigesetzes vom 21. Februar 2000 zudem eine Auskunftspflicht. \*
 
 ###### Art. 16 Anzeigepflicht
 
@@ -506,12 +510,16 @@ Abl. 2012, S. 1929
 | 21.05.2012 | 01.01.2013 | Erlass | Erstfassung | Abl. 2012, S. 1929 |
 | 20.01.2014 | 01.08.2014 | Art. 28 Abs. 1 | geändert | Abl. 2014, S. 131, S. 856 |
 | 22.08.2016 | 01.01.2017 | Art. 27 | totalrevidiert | Abl. 2016, S. 1307, S. 1899 |
+| 20.08.2024 | 01.01.2025 | Art. 15 Abs. 3 | eingefügt | Abl. 08.03.2024, S. 9, Abl. 23.08.2024, S. 11 |
+| 20.08.2024 | 01.01.2025 | Art. 15 Abs. 4 | eingefügt | Abl. 08.03.2024, S. 9, Abl. 23.08.2024, S. 11 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.05.2012 | 01.01.2013 | Erstfassung | Abl. 2012, S. 1929 |
+| Art. 15 Abs. 3 | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S. 9, Abl. 23.08.2024, S. 11 |
+| Art. 15 Abs. 4 | 20.08.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S. 9, Abl. 23.08.2024, S. 11 |
 | Art. 27 | 22.08.2016 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 1307, S. 1899 |
 | Art. 28 Abs. 1 | 20.01.2014 | 01.08.2014 | geändert | Abl. 2014, S. 131, S. 856 |
 
