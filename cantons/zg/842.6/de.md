@@ -3,17 +3,19 @@ jurisdiction: "ZG"
 number: "842.6"
 title: "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/842.6/versions/1687/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.6/versions/2661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20130"
 format: "lexwork"
 ---
 
 842.6
 
-Gesetz<br>betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung
+Gesetz<br>betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung \*
 
-Vom 15. Dezember 1994 (Stand 1. Januar 2018)
+(Prämienverbilligungsgesetz; IPVG)
+
+Vom 15. Dezember 1994 (Stand 1. Januar 2025)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -144,9 +146,9 @@ beschliesst:
 
 <sup>1</sup> Personen, welche Anspruch auf Prämienverbilligung erheben, reichen die Bescheinigung zusammen mit dem Versicherungsnachweis bis 30. April bei jener Gemeinde ein, wo sie am 1. Januar des Jahres Wohnsitz hatten. \*
 
-<sup>1<sup>bis</sup></sup> Für Personen, die auf der Liste nach Art. 64a Abs. 7 KVG verzeichnet sind, kann die zuständige Gemeinde[^9] das Gesuch stellvertretend einreichen. \*
+<sup>1<sup>bis</sup></sup> … \*
 
-<sup>2</sup> Die Frist zur Gesuchstellung kann im Einzelfall durch die zuständige Gemeindestelle aus wichtigen Gründen bis 30. Juni des Jahres, für welches der Anspruch geltend gemacht wird, mit dem schriftlichen Hinweis verlängert werden, dass Ansprüche verwirken, wenn sie nach Ablauf dieser Frist geltend gemacht werden.
+<sup>2</sup> Verspätet eingereichte Gesuche können berücksichtigt werden, wenn sie bis 30. September gestellt werden und wichtige Gründe vorliegen. \*
 
 ###### § 12 Vorprüfung des Gesuches
 
@@ -192,7 +194,7 @@ beschliesst:
 
 ###### § 19 Strafbestimmung
 
-<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz sind gemäss Übertretungsstrafgesetz[^10] strafbar. \*
+<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz sind gemäss Übertretungsstrafgesetz[^9] strafbar. \*
 
 # 4. Rechtspflege
 
@@ -202,17 +204,13 @@ beschliesst:
 
 <sup>2</sup> Gegen Einspracheentscheide der Ausgleichskasse kann innert 30 Tagen seit der Mitteilung beim Verwaltungsgericht des Kantons Zug schriftlich und begründet Beschwerde geführt werden.
 
-# 5. Schlussbestimmungen
+# 5. … \*
 
-###### § 21 Aufhebung bisherigen Rechts
+###### § 21 \* …
 
-<sup>1</sup> Mit diesem Gesetz werden die §§ 18 und 19 des Einführungsgesetzes zum Bundesgesetz über die Kranken- und Unfallversicherung vom 19. November 1970[^11] aufgehoben.
+###### § 22 \* …
 
-###### § 22 Änderung bisherigen Rechts[^12]
-
-###### § 23 Inkrafttreten und Vollzug
-
-<sup>1</sup> Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der Kantonsverfassung am 1. Januar 1995 in Kraft.
+###### § 23 \* …
 
 GS 25, 31
 
@@ -252,12 +250,20 @@ GS 25, 31
 | 31.08.2017 | 01.01.2018 | § 7<sup>ter</sup> Abs. 1, b) | aufgehoben | GS 2017/065 |
 | 31.08.2017 | 01.01.2018 | § 7<sup>ter</sup> Abs. 1, c) | aufgehoben | GS 2017/065 |
 | 31.08.2017 | 01.01.2018 | § 17 | aufgehoben | GS 2017/065 |
+| 11.04.2024 | 01.01.2025 | Erlasstitel | geändert | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 11 Abs. 1<sup>bis</sup> | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 11 Abs. 2 | geändert | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | Titel 5. | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 21 | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 22 | aufgehoben | GS 2024/083 |
+| 11.04.2024 | 01.01.2025 | § 23 | aufgehoben | GS 2024/083 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.12.1994 | 01.01.1995 | Erstfassung | GS 25, 31 |
+| Erlasstitel | 11.04.2024 | 01.01.2025 | geändert | GS 2024/083 |
 | Ingress | 31.08.2017 | 01.01.2018 | geändert | GS 2017/065 |
 | § 2 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 2 Abs. 3 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 380 |
@@ -287,8 +293,14 @@ GS 25, 31
 | § 10 Abs. 3 | 27.05.2004 | 01.01.2005 | geändert | GS 28, 191 |
 | § 11 Abs. 1 | 27.05.2004 | 01.01.2005 | geändert | GS 28, 191 |
 | § 11 Abs. 1<sup>bis</sup> | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
+| § 11 Abs. 1<sup>bis</sup> | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
+| § 11 Abs. 2 | 11.04.2024 | 01.01.2025 | geändert | GS 2024/083 |
 | § 17 | 31.08.2017 | 01.01.2018 | aufgehoben | GS 2017/065 |
 | § 19 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| Titel 5. | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
+| § 21 | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
+| § 22 | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
+| § 23 | 11.04.2024 | 01.01.2025 | aufgehoben | GS 2024/083 |
 
 [^1]: SR 832.112
 [^2]: SR 832.112.4
@@ -298,7 +310,4 @@ GS 25, 31
 [^6]: BGS 861.4
 [^7]: BGS 826.25
 [^8]: BGS 632.1
-[^9]: § 5 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (BGS 842.1)
-[^10]: BGS 312.1
-[^11]: GS 20, 125
-[^12]: GS 15, 469; die Änderung ist mit dem StG vom 25. Mai 2000 obsolet.
+[^9]: BGS 312.1
