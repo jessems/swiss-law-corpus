@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "rm"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/242169/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251660/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart las scolas popularas dal chantun Grischun
 (lescha da scola)
-dals 21-03-2012 (versiun dals 01-03-2021)
+dals 21-03-2012 (versiun dals 01-01-2025)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 e sin l'art. 89 al. 2 da la constituziun chantunala2),
@@ -167,7 +167,9 @@ Lieu da scola
 Mintga uffant frequenta la scola da quella vischnanca, en la quala el ha – cun il
 consentiment da las persunas cun la pussanza dals geniturs – dimora permanenta.
 Art. 12
-Entrada en scola, spustament e suspensiun da l'obligaziun d'ir a scola
+
+Entrada en scola, anticipaziun e suspensiun da l'obligaziun d'ir a
+scola
 1
 Uffants che han cumplenì il 5avel onn da vegliadetgna fin ils 31 da december pon
 entrar en il stgalim da scolina cun il cumenzament da l'onn da scola dal medem onn
@@ -1260,12 +1262,11 @@ insatge auter.
 Cunter decisiuns d'assegnaziun negativas e cunter disposiziuns che concernan la
 nunpromoziun respectivamain la promoziun poi vegnir fatg recurs tar l'uffizi entaifer
 10 dis. L'uffizi po prevair ina procedura speziala per giuditgar ils recurs. Cunter
-decisiuns da l'uffizi poi vegnir fatg recurs tar la dretgira administrativa entaifer 10
-dis.
+decisiuns da l'uffizi poi vegnir fatg recurs tar la Dretgira superiura entaifer 10 dis. *
 4
 Cunter disposiziuns da l'uffizi che concernan l'ordinaziun e l'aboliziun da mesiras
-da la pedagogia speziala en il sectur pretensius poi vegnir fatg recurs tar la dretgira
-administrativa entaifer 10 dis.
+da la pedagogia speziala en il sectur pretensius poi vegnir fatg recurs tar la Dretgira
+superiura entaifer 10 dis. *
 Art. 96
 Disposiziun penala
 1
@@ -1420,6 +1421,8 @@ Conclus
 18-11-2014
 18-11-2014
 19-10-2020
+14-06-2022
+14-06-2022
 
 26
 
@@ -1446,6 +1449,8 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-03-2021
+01-01-2025
+01-01-2025
 
 Element
 relasch
@@ -1470,6 +1475,8 @@ Art. 85 al. 1
 Art. 85 al. 2
 Art. 85 al. 3
 Art. 72 al. 3
+Art. 95 al. 3
+Art. 95 al. 4
 
 Modificaziun
 emprima versiun
@@ -1494,6 +1501,8 @@ midada
 aboliziun
 aboliziun
 aboliziun
+midada
+midada
 
 Publicaziun en la CUL
 2014-031
@@ -1517,6 +1526,8 @@ Publicaziun en la CUL
 2014-031
 2014-031
 2021-005
+2023-008
+2023-008
 
 421.000
 
@@ -1544,6 +1555,8 @@ Art. 83 al. 2
 Art. 85 al. 1
 Art. 85 al. 2
 Art. 85 al. 3
+Art. 95 al. 3
+Art. 95 al. 4
 
 Conclus
 21-03-2012
@@ -1568,6 +1581,8 @@ Conclus
 18-11-2014
 18-11-2014
 18-11-2014
+14-06-2022
+14-06-2022
 
 Entrada en vigur
 01-08-2013
@@ -1592,6 +1607,8 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2025
+01-01-2025
 
 Modificaziun
 emprima versiun
@@ -1616,6 +1633,8 @@ midada
 midada
 aboliziun
 aboliziun
+midada
+midada
 
 Publicaziun en la CUL
 2014-031
@@ -1639,5 +1658,7 @@ Publicaziun en la CUL
 2014-031
 2014-031
 2014-031
+2023-008
+2023-008
 
 27

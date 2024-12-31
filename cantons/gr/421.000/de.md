@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/242169/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251660/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz für die Volksschulen des Kantons Graubünden
 (Schulgesetz)
-Vom 21. März 2012 (Stand 1. März 2021)
+Vom 21. März 2012 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 und Art. 89 Abs. 2 der Kantonsverfassung2),
@@ -1060,10 +1060,11 @@ zehn Tagen an das Departement weitergezogen werden, sofern das Gesetz nichts
 anderes bestimmt.
 3
 Negative Zuweisungsentscheide und Verfügungen betreffend Nichtpromotion beziehungsweise Promotion können innert zehn Tagen an das Amt weitergezogen werden. Das Amt kann ein besonderes Verfahren zur Einsprachebeurteilung vorsehen.
-Entscheide des Amtes können innert zehn Tagen an das Verwaltungsgericht weitergezogen werden.
+Entscheide des Amtes können innert zehn Tagen an das Obergericht weitergezogen
+werden. *
 4
 Verfügungen des Amtes über die Anordnung und Aufhebung von sonderpädagogischen Massnahmen im hochschwelligen Bereich können innert zehn Tagen an das
-Verwaltungsgericht weitergezogen werden.
+Obergericht weitergezogen werden. *
 Art. 96
 Strafbestimmung
 1
@@ -1214,6 +1215,8 @@ Beschluss
 18.11.2014
 18.11.2014
 19.10.2020
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.08.2013
@@ -1238,6 +1241,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.03.2021
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -1262,6 +1267,8 @@ Art. 85 Abs. 1
 Art. 85 Abs. 2
 Art. 85 Abs. 3
 Art. 72 Abs. 3
+Art. 95 Abs. 3
+Art. 95 Abs. 4
 
 Änderung
 Erstfassung
@@ -1286,6 +1293,8 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
 2014-031
@@ -1309,6 +1318,8 @@ AGS Fundstelle
 2014-031
 2014-031
 2021-005
+2023-008
+2023-008
 
 25
 
@@ -1338,6 +1349,8 @@ Art. 83 Abs. 2
 Art. 85 Abs. 1
 Art. 85 Abs. 2
 Art. 85 Abs. 3
+Art. 95 Abs. 3
+Art. 95 Abs. 4
 
 26
 
@@ -1364,6 +1377,8 @@ Beschluss
 18.11.2014
 18.11.2014
 18.11.2014
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.08.2013
@@ -1388,6 +1403,8 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2025
+01.01.2025
 
 Änderung
 Erstfassung
@@ -1412,6 +1429,8 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
 2014-031
@@ -1435,3 +1454,5 @@ AGS Fundstelle
 2014-031
 2014-031
 2014-031
+2023-008
+2023-008
