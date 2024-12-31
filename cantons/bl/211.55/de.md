@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.55"
 title: "Verordnung über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung"
 lang: "de"
-version: "2024-02-16"
-source: "https://www.lexfind.ch/tolv/248546/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2892"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Gebühren für die Nachführungsarbeiten in der
 amtlichen Vermessung
-Vom 25. November 1997 (Stand 16. Februar 2024)
+Vom 25. November 1997 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 174 des Gesetzes vom 16. November 20061) über die Einführung des Zivilgesetzbuches (EG ZGB), *
 beschliesst:
@@ -121,7 +121,7 @@ Die Gebühren für das Material (§ 2 Abs. 2) werden vom Regierungsrat periodisc
 Die übrigen Gebühren betragen ein teuerungsbedingtes Vielfaches der Preistarife der HO33, die auf der Preisbasis von 1992 beruhen. Das Vielfache wird
 durch den Anwendungsfaktor bestimmt, der von der Kommission Preisbasis
 IGS und KGK periodisch gemäss der Preisentwicklung angepasst wird. Der
-Anwendungsfaktor beträgt 1,25. *
+Anwendungsfaktor beträgt 1,26. *
 3
 Die Mehrwertsteuer ist in den Gebühren nicht eingerechnet.
 § 5
@@ -141,8 +141,8 @@ GS 32.947
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -539,7 +539,7 @@ GS 32.947
 211.55
 
 5
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -699,6 +699,16 @@ geändert
 
 GS 2024.010
 
+17.12.2024
+
+01.01.2025
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2024.078
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.947
@@ -707,10 +717,10 @@ GS 32.947
 
 6
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1107,7 +1117,7 @@ GS 32.947
 7
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1234,6 +1244,16 @@ GS 2022.012
 geändert
 
 GS 2024.010
+
+§ 4 Abs. 2
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.078
 
 Anhang 1
 
