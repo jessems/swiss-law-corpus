@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Internationales Übereinkommen vom 19. Oktober 2005 gegen Doping im Sport (mit Anhängen und Anlagen)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2009-95-20240101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2009-95-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen <br>gegen Doping im Sport
 
 Abgeschlossen in Paris am 19. Oktober 2005 <br>Von der Bundesversammlung genehmigt am 13. Juni 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. Oktober 2008 <br>In Kraft getreten für die Schweiz am 1. Dezember 2008
 
-(Stand am 1. Januar 2024)
+(Stand am 1. Januar 2025)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur, im Folgenden als «UNESCO» bezeichnet, die vom <br>3. bis zum 21. Oktober 2005 in Paris zu ihrer 33. Tagung zusammengetreten ist,
 
@@ -632,7 +632,7 @@ Geltungsbereich am 15. Februar 2023
 | Vietnam | 2. Oktober | 2009 B | 1. Dezember | 2009 |
 | Zentralafrikanische Republik | 8. Juni | 2016 | 1. August | 2016 |
 | Zypern | 8. September | 2009 | 1. November | 2009 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ > Français > Ressources > Documents et publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland und die Färöer Inseln.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland und die Färöer Inseln.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: AS 2009 519
 [^2]: Die Anhänge 1-3 zu diesem Übereink. sind in der AS nicht veröffentlicht. Sie können im Internet unter www.unesco.de eingesehen werden.
