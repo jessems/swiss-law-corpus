@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/596"
 title: "Loi fédérale du 19 juin 2015 sur les systèmes d'information de la Confédération dans le domaine du sport (LSIS)"
 short: "LSIS"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-596-20230901-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/596/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-596-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*sur les systèmes d’information de la Confédération dans
 
 (LSIS)
 
-du 19 juin 2015 (État le 1<sup>er</sup> septembre 2023)
+du 19 juin 2015 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -129,9 +129,11 @@ L’OFSPO peut donner un accès en ligne aux données:
 - b. aux fédérations sportives et associations de jeunesse nationales, aux organisations qui leur sont affiliées ou subordonnées et à d’autres organisations dans la mesure où elles bénéficient d’un soutien direct ou indirect en vertu de la LESp[^13], participent à la mise en œuvre du programme «Jeunesse et sport» ou à des programmes d’encouragement général du sport et de l’activité physique, pour les données visées à l’art. 9, let. a à d et g;
 - c. aux écoles, hautes écoles ou universités dans la mesure où elles participent à la mise en œuvre du programme «Jeunesse et sport», pour les données visées à l’art. 9, let. a à d et g;
 - d. au Groupement Défense pour le domaine du sport dans l’armée, pour les données visées à l’art. 9, let. a à d et g;
-- e. à la Centrale de compensation pour prévenir les abus en matière d’allocations pour perte de gain, pour les données visées à l’art. 9, let. a à d.
+- e.[^14] …
 
-<sup>2</sup> La Centrale de compensation peut transmettre les données visées à l’al. 1, let. e, aux caisses de compensation AVS compétentes.
+<sup>1bis</sup> Il transmet les données visées à l’art. 9, let. a à c, à la Centrale de compensation pour l’exécution du régime des allocations pour perte de gain.[^15]
+
+<sup>2</sup> …[^16]
 
 <sup>3</sup> Sur demande, l’OFSPO peut communiquer aux services et personnes visés à l’al. 1, et exceptionnellement à d’autres tiers, les données visées à l’art. 9, let. a à d et g, sous forme de fichiers électroniques ou de listes, pour autant que ces services, personnes ou tiers assument des tâches répondant aux buts de la LESp. L’utilisation des données à des fins commerciales ou leur transmission est interdite.
 
@@ -147,7 +149,7 @@ Le système d’information pour les données médicales sert à assurer le serv
 
 ###### Art. 14 Données
 
-Le système d’information pour les données médicales contient toutes les données personnelles et informations nécessaires à l’accomplissement des tâches visées à l’art. 13, y compris des données sensibles, notamment:[^14]
+Le système d’information pour les données médicales contient toutes les données personnelles et informations nécessaires à l’accomplissement des tâches visées à l’art. 13, y compris des données sensibles, notamment:[^17]
 
 - a. l’identité;
 - b. l’état de santé;
@@ -182,7 +184,7 @@ Le système d’information pour les résultats du diagnostic de performance ser
 
 ###### Art. 18 Données
 
-Le système d’information pour les résultats du diagnostic de performance contient toutes les données personnelles et informations nécessaires à l’accomplissement des tâches visées à l’art. 17, y compris des données sensibles, notamment:[^15]
+Le système d’information pour les résultats du diagnostic de performance contient toutes les données personnelles et informations nécessaires à l’accomplissement des tâches visées à l’art. 17, y compris des données sensibles, notamment:[^18]
 
 - a. l’identité;
 - b. des données relatives au diagnostic de performance;
@@ -226,7 +228,7 @@ Le système d’information de la Haute école fédérale de sport de Macolin (H
 
 ###### Art. 22 Données
 
-Le système d’information de la HEFSM contient toutes les données personnelles et informations nécessaires à l’accomplissement des tâches visées à l’art. 21, y compris des données sensibles, notamment:[^16]
+Le système d’information de la HEFSM contient toutes les données personnelles et informations nécessaires à l’accomplissement des tâches visées à l’art. 21, y compris des données sensibles, notamment:[^19]
 
 - a.
   les données suivantes concernant le personnel enseignant et les chargés de cours:
@@ -273,7 +275,7 @@ Le système d’information pour l’évaluation des cours sert à l’OFSPO à 
 
 ###### Art. 26 Données
 
-Le système d’information pour l’évaluation des cours contient toutes les données personnelles et informations nécessaires à l’évaluation des cours et des prestations d’enseignement, y compris des données sensibles, notamment:[^17]
+Le système d’information pour l’évaluation des cours contient toutes les données personnelles et informations nécessaires à l’évaluation des cours et des prestations d’enseignement, y compris des données sensibles, notamment:[^20]
 
 - a. des données relatives aux différents cours et prestations d’enseignement;
 - b. l’identité des participants, des chefs de cours et des enseignants;
@@ -305,7 +307,7 @@ Le système peut être relié au système d’information national pour le sport
 
 ###### Art. 30 But
 
-Le système d’information de l’agence nationale de lutte contre le dopage sert à accomplir les tâches prévues par la LESp[^18] en matière de lutte contre le dopage, notamment:
+Le système d’information de l’agence nationale de lutte contre le dopage sert à accomplir les tâches prévues par la LESp[^21] en matière de lutte contre le dopage, notamment:
 
 - a. la formation, le conseil, la documentation, la recherche et l’information;
 - b. le contrôle et l’investigation;
@@ -325,10 +327,10 @@ Le système d’information de l’agence nationale de lutte contre le dopage se
 
 ###### Art. 32 Données
 
-Le système d’information de l’agence nationale de lutte contre le dopage contient toutes les données personnelles et informations nécessaires à la lutte contre le dopage, y compris des données sensibles, notamment:[^19]
+Le système d’information de l’agence nationale de lutte contre le dopage contient toutes les données personnelles et informations nécessaires à la lutte contre le dopage, y compris des données sensibles, notamment:[^22]
 
 - a. l’identité du sportif et des indications sur son appartenance à une fédération sportive;
-- b. des indications sur le lieu de séjour du sportif s’il fait partie d’un groupe cible de l’agence nationale de lutte contre le dopage au sens de l’art. 19, al. 2, LESp[^20];
+- b. des indications sur le lieu de séjour du sportif s’il fait partie d’un groupe cible de l’agence nationale de lutte contre le dopage au sens de l’art. 19, al. 2, LESp[^23];
 - c. des indications sur les activités et les fonctions du sportif ainsi que des personnes qui l’accompagnent, l’entraînent ou le traitent;
 - d. des données médicales;
 - e. des données d’investigation et des données relatives à l’analyse d’échantillons;
@@ -367,7 +369,7 @@ L’agence nationale de lutte contre le dopage communique les données:
 - a. à la personne concernée, pour ses propres données;
 - b. aux personnes assurant des traitements ou des expertises;
 - c. aux organisations sportives nationales et internationales pour réaliser et évaluer les contrôles et sanctionner les personnes qui se dopent;
-- d. aux organes de lutte contre le dopage étrangers ou internationaux dans le cadre prévu à l’art. 25 LESp[^21];
+- d. aux organes de lutte contre le dopage étrangers ou internationaux dans le cadre prévu à l’art. 25 LESp[^24];
 - e. aux autorités de police, aux autorités de poursuite pénale et aux autorités judiciaires compétentes dans le cadre des infractions visées à l’art. 22 LESp.
 
 <sup>2</sup> L’agence peut refuser ou retarder la communication de données, notamment des données relatives aux profils biologiques, aux poursuites pénales visées à l’art. 22 LESp et aux sanctions de droit privé infligées pour cause de dopage si elle le juge nécessaire pour accomplir ses tâches de lutte contre le dopage.
@@ -381,7 +383,7 @@ L’agence nationale de lutte contre le dopage communique les données:
 Les données du système peuvent être conservées aussi longtemps que le but de leur traitement le requiert, mais au plus pour les durées suivantes:
 
 - a. données de personnes titulaires d’une licence qui les autorise à participer à des compétitions sportives: dix ans après le retrait irréversible de la licence, au plus tard jusqu’à ce que la personne concernée ait 70 ans;
-- b. données concernant les poursuites pénales pour infraction à la LESp[^22] qui ont été éliminées du casier judiciaire: jusqu’à ce que la personne concernée exige leur destruction;
+- b. données concernant les poursuites pénales pour infraction à la LESp[^25] qui ont été éliminées du casier judiciaire: jusqu’à ce que la personne concernée exige leur destruction;
 - c. autres données: dix ans à compter de leur dernier traitement.
 
 <sup>2</sup> Les données qui ne sont plus nécessaires et les documents qui s’y rattachent sont proposés aux Archives fédérales. Les données et les documents que les Archives fédérales jugent sans valeur archivistique sont détruits.
@@ -400,7 +402,7 @@ Le Conseil fédéral arrête les dispositions réglant:
 
 ###### Art. 37 Abrogation d’un autre acte
 
-La loi du 17 juin 2011 sur les systèmes d’information dans le domaine du sport[^23] est abrogée.
+La loi du 17 juin 2011 sur les systèmes d’information dans le domaine du sport[^26] est abrogée.
 
 ###### Art. 38 Entrée en vigueur
 
@@ -408,7 +410,7 @@ La loi du 17 juin 2011 sur les systèmes d’information dans le domaine du spor
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> novembre 2016[^24]
+Date de l’entrée en vigueur: 1<sup>er</sup> novembre 2016[^27]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -423,14 +425,17 @@ Date de l’entrée en vigueur: 1<sup>er</sup> novembre 2016[^24]
 [^11]: RS 415.0
 [^12]: RS 415.0
 [^13]: RS 415.0
-[^14]: Nouvelle teneur selon l’annexe 1 ch. II 34 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^15]: Nouvelle teneur selon l’annexe 1 ch. II 34 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^16]: Nouvelle teneur selon l’annexe 1 ch. II 34 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^14]: Abrogée par l’annexe ch. 2 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), avec effet au 1er janv. 2025 (RO 2024 681; FF 2023 2245).
+[^15]: Introduit par l’annexe ch. 2 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), en vigueur depuis le 1er janv. 2025 (RO 2024 681; FF 2023 2245).
+[^16]: Abrogé par l’annexe ch. 2 de la LF du 14 juin 2024 (Numérisation dans le régime des APG), avec effet au 1er janv. 2025 (RO 2024 681; FF 2023 2245).
 [^17]: Nouvelle teneur selon l’annexe 1 ch. II 34 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^18]: RS 415.0
+[^18]: Nouvelle teneur selon l’annexe 1 ch. II 34 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^19]: Nouvelle teneur selon l’annexe 1 ch. II 34 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^20]: RS 415.0
+[^20]: Nouvelle teneur selon l’annexe 1 ch. II 34 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^21]: RS 415.0
-[^22]: RS 415.0
-[^23]: [RO 2012 4639]
-[^24]: ACF du 12 oct. 2016.
+[^22]: Nouvelle teneur selon l’annexe 1 ch. II 34 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^23]: RS 415.0
+[^24]: RS 415.0
+[^25]: RS 415.0
+[^26]: [RO 2012 4639]
+[^27]: ACF du 12 oct. 2016.
