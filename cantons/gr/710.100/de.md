@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245027/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249223/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über den Finanzhaushalt des Kantons Graubünden
 (Finanzhaushaltsgesetz, FHG)
-Vom 19. Oktober 2011 (Stand 1. Januar 2017)
+Vom 19. Oktober 2011 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 31 Abs. 1 der Kantonsverfassung2),
@@ -279,7 +279,8 @@ b)
 für jährliche Mehrausgaben bis 20 Prozent eines Verpflichtungskredites;
 c)
 für Mehrausgaben, soweit sie durch sachbezogene Mehreinnahmen oder Minderausgaben im gleichen Rechnungsjahr ausgeglichen werden;
-d) * für Kreditumlagerungen innerhalb der Ausbaukredite der einzelnen Strassenkategorien sowie zwischen gleich lautenden Beitragskonten der Erfolgsrechnung und der Investitionsrechnung.
+d) * für Kreditumlagerungen innerhalb der Ausbaukredite der einzelnen Strassenkategorien sowie zwischen gleich lautenden Beitragskonten der Erfolgsrechnung und der Investitionsrechnung;
+e) * für unerlässliche Ausgaben der richterlichen und justiznahen Behörden in unmittelbarem Zusammenhang mit der Rechtsprechung.
 Art. 22
 Spezialfinanzierungen
 1
@@ -308,12 +309,13 @@ Art. 24
 Zweck und Standards
 1
 Die Rechnungslegung vermittelt ein Bild des Finanzhaushalts, welches der tatsächlichen Vermögens-, Finanz- und Ertragslage entspricht.
-2
-Die Exekutive kann für Institutionen, welche in wesentlichem Umfang Betriebsbeiträge erhalten, die für sie geltenden allgemein anerkannten Grundsätze der Rechnungslegung festlegen.
 
 6
 
 710.100
+2
+
+Die Exekutive kann für Institutionen, welche in wesentlichem Umfang Betriebsbeiträge erhalten, die für sie geltenden allgemein anerkannten Grundsätze der Rechnungslegung festlegen.
 Art. 25
 Grundsätze
 1
@@ -355,15 +357,14 @@ Zusätzliche Abschreibungen für Gemeinden
 Die Gemeinden können Ertragsüberschüsse in der Erfolgsrechnung für zusätzliche
 Abschreibungen verwenden.
 
+7
+
+710.100
 5. Rechnungs- und Verwaltungsführung
 Art. 29
 Grundsätze der Buchführung
 1
 Die Buchführung richtet sich nach den Grundsätzen der Vollständigkeit, der Wesentlichkeit, der Richtigkeit, der Rechtzeitigkeit und der Nachprüfbarkeit.
-
-7
-
-710.100
 Art. 30
 Kosten und Leistungsrechnung für die kantonale Verwaltung
 1
@@ -397,6 +398,9 @@ Gemeinwesen verschiedener Ebenen vergleichbar sein.
 2
 Die politischen Gemeinden, die Regional- und Gemeindeverbände sowie die Bürgergemeinden sind verpflichtet, dem Kanton die für eine zweckmässige Finanzstatistik benötigten Daten zu liefern.
 
+8
+
+710.100
 7. Kantonale Zuständigkeiten
 Art. 33
 Ausgabenkompetenzen des Grossen Rates
@@ -405,12 +409,7 @@ Ohne Rechtsgrundlage kann der Grosse Rat:
 a)
 wiederkehrende Ausgaben bis 50 000 Franken pro Einheit und Jahr und einmalige Ausgaben bis 100 000 Franken beschliessen, sofern sie der Erfüllung
 einer verfassungsmässigen Aufgabe dienen;
-
-8
-
-710.100
 b)
-
 Ausgaben im Rahmen der interkantonalen Zusammenarbeit und Koordination
 beschliessen, sofern mindestens die Hälfte der betroffenen Kantone mitwirken;
 c)
@@ -448,15 +447,14 @@ b)
 Kredite von Ausgaben- und Einnahmen-Rubriken ausserhalb der Dienststellen;
 c)
 Investitionsausgaben für kantonseigene Hochbauten und für den Strassenbau;
+9
+
+710.100
 d)
 Darlehen und Beteiligungen.
 3
 Über Nachtragskreditanträge entscheidet grundsätzlich die Geschäftsprüfungskommission des Grossen Rates. Sie kann Anträge dem Grossen Rat zum Beschluss vorlegen. Sie orientiert den Grossen Rat in jeder Session über die von ihr beschlossenen
 Nachtragskredite.
-
-9
-
-710.100
 Art. 37
 
 Programm- und Leistungsvereinbarungen mit Bund, Kantonen und
@@ -485,23 +483,19 @@ Landeslotterie. Der Kantonsanteil steht bei Bedarf zu mindestens je 30 Prozent f
 die Förderung der Kultur sowie für den Natur- und Heimatschutz zur Verfügung.
 Über die Höhe dieser beiden Anteile sowie über den Restbetrag entscheidet die Regierung abschliessend. *
 Art. 39
-Kantons- und Verwaltungsgericht
+Richterliche Behörden *
 1
-Das Kantons- und das Verwaltungsgericht sind bezüglich der kreditmässigen Entscheidkompetenzen der Regierung gleichgestellt.
+Das Obergericht und das Justizgericht sind bezüglich der kreditmässigen Entscheidkompetenzen der Regierung gleichgestellt. *
 2
-Für unerlässliche Ausgaben im unmittelbaren Zusammenhang mit der materiellen
-Rechtsprechung ist kein Nachtragskredit nötig.
+…*
 3
-Soweit dies für den Justizbereich nötig ist, können das Kantons- und das Verwaltungsgericht nach Anhörung des Departementes für Finanzen und Gemeinden und
-der Finanzkontrolle durch Verordnung abweichende finanzrechtliche Bestimmungen
-erlassen.
+Soweit dies für den Justizbereich nötig ist, kann das Obergericht nach Anhörung
+des Departementes für Finanzen und Gemeinden und der Finanzkontrolle durch Verordnung abweichende finanzrechtliche Bestimmungen erlassen. *
 Art. 39a *
-Regionalgerichte und Schlichtungsbehörden
-1
-Das Kantonsgericht regelt in einer Verordnung die kreditmässige Entscheidkompetenz sowie weitere finanzrechtliche Bestimmungen bezüglich der Regionalgerichte
-und Schlichtungsbehörden nach Anhörung des Departementes für Finanzen und
-Gemeinden, der Finanzkontrolle, der Regionalgerichte und der Schlichtungsbehörden.
+
 10
+
+…
 
 710.100
 8. Kantonsbeiträge
@@ -717,6 +711,13 @@ Beschluss
 15.12.2015
 02.02.2016
 02.02.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.12.2012
@@ -733,6 +734,13 @@ Inkrafttreten
 01.01.2016
 01.01.2017
 01.01.2017
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -748,6 +756,13 @@ Art. 47 Abs. 2
 Art. 53a
 Art. 53b
 Art. 1 Abs. 1
+Art. 39a
+Art. 21 Abs. 1, d)
+Art. 21 Abs. 1, e)
+Art. 39
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
 Art. 39a
 
 Änderung
@@ -765,6 +780,13 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
 
 AGS Fundstelle
 2015-005
@@ -778,6 +800,13 @@ AGS Fundstelle
 2015-049
 2016-001
 2016-001
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 15
 
@@ -790,9 +819,16 @@ Art. 1 Abs. 1
 Art. 1 Abs. 4
 Art. 3 Abs. 2
 Art. 21 Abs. 1, d)
+Art. 21 Abs. 1, d)
+Art. 21 Abs. 1, e)
 Art. 25 Abs. 3
 Art. 38 Abs. 1
 Art. 38 Abs. 2
+Art. 39
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 39a
 Art. 39a
 Art. 40 Abs. 2
 Art. 47 Abs. 1
@@ -808,10 +844,17 @@ Beschluss
 13.01.2015
 15.12.2015
 15.12.2015
+14.06.2022
+14.06.2022
 15.12.2015
 04.12.2012
 04.12.2012
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 02.02.2016
+14.06.2022
 15.12.2015
 15.12.2015
 15.12.2015
@@ -824,10 +867,17 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2025
+01.01.2025
 31.12.2015
 01.01.2013
 01.01.2013
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2017
+01.01.2025
 01.01.2016
 01.01.2016
 01.01.2016
@@ -840,10 +890,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -855,8 +912,15 @@ AGS Fundstelle
 2015-005
 2015-049
 2015-049
+2023-008
+2023-008
 2015-049
+2023-008
+2023-008
+2023-008
+2023-008
 2016-001
+2023-008
 2015-049
 2015-049
 2015-049
