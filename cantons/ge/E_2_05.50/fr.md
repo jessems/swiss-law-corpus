@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.50"
 title: "Règlement du personnel du pouvoir judiciaire"
 lang: "fr"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/247983/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/262229/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33282"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er décembre 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement du personnel du
 pouvoir judiciaire
@@ -164,7 +164,7 @@ Suisse.
 prud'hommes.
 3 Il peut être dérogé à l'alinéa 1, lettres f et h, pour les greffières-juristes vacataires et greffiers-juristes vacataires
 et, en cas de résiliation des rapports de service, lorsque le membre du personnel a été libéré de son obligation
-de travailler. Il peut également être dérogé à l'alinéa 1, lettre h, pour les greffières-juristes auxiliaires et greffiersjuristes auxiliaires engagés pour une durée maximale de 6 mois.(2)
+de travailler. Il peut également être dérogé à l'alinéa 1, lettre h, pour les greffières-juristes auxiliaires et greffiersjuristes auxiliaires engagés pour une durée maximale de 6 mois. (2)
 Art. 12
 Autres activités
 1 Les membres du personnel ne peuvent exercer une activité ou un mandat électif susceptible de nuire au bon
@@ -851,7 +851,7 @@ d’évaluation tous les 6 mois à compter de la dernière évaluation et, dans 
 de la période probatoire;
 e) après la nomination du membre du personnel fonctionnaire, lors d’entretiens d’évaluation annuels;
 f) pendant les 1re et 2e années de service du membre du personnel agent spécialisé, lors d’entretiens
-d’évaluation conduits à 9 et 20 mois à compter de l’engagement et, dès la 3e année de service, lors
+d’évaluation conduits à 9 et 20 mois à compter de l’engagement et, dès la 3 e année de service, lors
 d’entretiens d’évaluation annuels.
 2 Pendant toute la durée des rapports de service, des entretiens d’évaluation additionnels peuvent avoir lieu en
 tout temps, si la situation ou les prestations du membre du personnel l’exigent.
@@ -1168,8 +1168,8 @@ grossesse, en cas de maladie ou en cas d’accident pendant 30 jours civils cons
 période limitée de droit à la rémunération n'est pas écoulée.
 Art. 109
 
-Durée et quotité du droit à la rémunération en cas de raisons médicales liées à la grossesse,
-de maladie et d'accident de plus de 30 jours civils consécutifs
+Durée et quotité du droit à la rémunération en cas de raisons médicales liées à la
+grossesse, de maladie et d'accident de plus de 30 jours civils consécutifs
 1 Le droit à la rémunération est de 30 jours civils durant la 2 e année d’activité, 60 jours civils durant la 3 e et la
 4e année d’activité, 90 jours civils de la 5e à la 9e année d’activité, 120 jours civils dès la 10 e année d’activité,
 150 jours civils dès la 15e année d’activité, 180 jours civils dès la 20e année d’activité et, après chaque 5 années
@@ -1258,7 +1258,7 @@ a) le solde de compensation est l’addition des écarts cumulés entre le nouve
 pour chaque membre du personnel au 31 décembre 2008, pour ses années de service antérieures, comme
 si le nouveau système était en vigueur depuis son engagement, en tenant compte des décisions du Grand
 Conseil et du Conseil d’Etat concernant les annuités, la progression de la prime de fidélité et l’indexation;
-b) le calcul du solde de compensation est effectué sur la base du salaire équivalent à un plein temps, puis
+b) le calcul du solde de compensation est effectué sur la base du salaire équivalent à un plein-temps, puis
 ramené, le cas échéant, aux taux d’activité effectifs du membre du personnel durant ses années de service
 dès le 1er janvier 2009;
 c) chaque année où le nouveau système lui est moins favorable que l’ancien, le membre du personnel perçoit
@@ -1313,7 +1313,7 @@ rsGE E 2 05.50: Règlement du personnel du pouvoir judiciaire (RPPJ)
 1 Le pouvoir judiciaire participe à l’achat d’un abonnement annuel des transports publics genevois à raison de
 
 80 francs par année.
-2 Il prend en charge les frais de déplacement professionnel à concurrence du prix d'un billet de 2e classe en
+2 Il prend en charge les frais de déplacement professionnel à concurrence du prix d'un billet de 2 e classe en
 transports publics et, pour les cadres, à concurrence du prix d'un billet de 1 re classe en transports publics.
 3 Il participe à l'achat d'un abonnement CFF demi-tarif, par tranches correspondant au coût des déplacements
 professionnels effectués avec ledit abonnement, à concurrence du prix du renouvellement dudit abonnement.
@@ -1354,12 +1354,12 @@ Divers
 
 Art. 126 Evénements
 1 Le pouvoir judiciaire participe financièrement à l'organisation d'événements pour une occasion particulière.
-2 Il finance notamment, à raison de 20 francs par personne invitée, la manifestation organisée à l'occasion du
+2 Il finance notamment, à raison de 50 francs par personne invitée, la manifestation organisée à l'occasion du
 départ d’un membre du personnel à la retraite à laquelle sont invité·e·s les magistrat·e·s titulaires, les membres
-du personnel de la juridiction, respectivement ou de la direction de support et 20 invité·e·s externes.
-3 Il participe aux frais des manifestations annuelles des juridictions et services à raison de 35 francs par
+du personnel de la juridiction ou de la direction de support et 20 invité·e·s externes. (5)
+3 Il participe aux frais des manifestations annuelles des juridictions et services à raison de 50 francs par
 personne et par année. Les entités concernées peuvent organiser plusieurs manifestations dans l’année dans
-les limites du budget annuel disponible.
+les limites du budget annuel disponible.(5)
 4 Le pouvoir judiciaire prend également en charge financièrement les repas et événements de nature
 protocolaire.
 Art. 127 Décès
@@ -2148,6 +2148,7 @@ a. : 46/3, 47/4, 47/5, 47/6, 47/7, 48/3,
 n.t. : 202/3;
 a. : 204/2
 4. n. : 163A, 209/10
+5. n.t. : 126/2, 126/3
 
 05.11.2020
 
@@ -2166,7 +2167,9 @@ a. : 204/2
 01.07.2024
 
 05.11.2024
+05.11.2024
 
 01.12.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 33
