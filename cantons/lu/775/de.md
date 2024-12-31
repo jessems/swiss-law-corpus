@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "775"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/775/versions/3501/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/775/versions/4333/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den öffentlichen Verkehr
 
 (öVG)
 
-vom 22.06.2009 (Stand 01.01.2020)
+vom 22.06.2009 (Stand 01.01.2025)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -30,6 +30,26 @@ beschliesst:
 <sup>1</sup> Das Gesetz regelt den öffentlichen Personenverkehr und den Schienengüterverkehr von Kanton und Gemeinden. Es ergänzt die Vorschriften des Bundes, welche auch für den danach nicht abgeltungsberechtigten öffentlichen Personenverkehr sinngemäss Anwendung finden.
 
 <sup>2</sup> Das Gesetz enthält Regelungen zur Organisation, zur Planung, zu den Massnahmen für Infrastruktur und Betrieb sowie zur Finanzierung des öffentlichen Personenverkehrs und des Schienengüterverkehrs von Kanton und Gemeinden.
+
+###### § 1a \* Programm Gesamtmobilität
+
+<sup>1</sup> Das Programm Gesamtmobilität umfasst die verkehrsmittelübergreifende Strategie sowie ein Massnahmenprogramm zur Steuerung und Entwicklung der Mobilität im Kanton Luzern (Massnahmenprogramm Mobilität).
+
+###### § 1b \* Verkehrsmittelübergreifende Strategie
+
+<sup>1</sup> In der verkehrsmittelübergreifenden Strategie werden die aktuellen Herausforderungen im Bereich der Mobilität aufgezeigt, die Leitlinien zur weiteren Entwicklung bestimmt und die mittel- und langfristigen verkehrspolitischen Ziele festgelegt.
+
+<sup>2</sup> Der Kantonsrat beschliesst die verkehrsmittelübergreifende Strategie mindestens vor jeder Totalrevision des kantonalen Richtplans. Haben sich die Verhältnisse geändert oder stellen sich neue Aufgaben, wird die Strategie nötigenfalls vorzeitig angepasst.
+
+<sup>3</sup> Die betroffenen Gemeinden, die regionalen Entwicklungsträger und die weiteren interessierten Kreise können sich vernehmen lassen.
+
+###### § 1c \* Massnahmenprogramm Mobilität
+
+<sup>1</sup> Das Massnahmenprogramm Mobilität enthält die Massnahmen des Kantons, die in der Programmperiode geplant, ausgeführt oder fortgesetzt werden. Diese umfassen insbesondere Bauvorhaben für die Verkehrsinfrastruktur, Planungsvorgaben für das Angebot des öffentlichen Verkehrs und weitere Massnahmen zur Steuerung der Gesamtmobilität. Die Massnahmen werden im Programm beschrieben und ihre mutmasslichen Kosten aufgeführt. Massnahmen können in Sammelrubriken zusammengefasst werden. Der Regierungsrat legt den Mindestinhalt in der Verordnung fest.
+
+<sup>2</sup> Die betroffenen Gemeinden, die regionalen Entwicklungsträger und die weiteren interessierten Kreise können sich vernehmen lassen.
+
+<sup>3</sup> Das Massnahmenprogramm Mobilität ist mindestens alle vier Jahre zu überarbeiten und dem Kantonsrat zur Beschlussfassung vorzulegen.
 
 ###### § 2 Ziele und Grundsätze
 
@@ -69,7 +89,7 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsrat
 
-- a. behandelt den öV-Bericht gemäss § 13,
+- a. \* beschliesst den verkehrsmittelübergreifenden Strategieteil sowie das Massnahmenprogramm Mobilität gemäss den §§ 1b und 1c,
 - b. stellt gestützt auf einen Budgetbericht im Voranschlag die in § 25 genannten finanziellen Mittel bereit,
 - c. beschliesst über die Sonder- und Zusatzkredite für Infrastrukturmassnahmen nach § 17 Absatz 2, wenn die Ausgaben im Einzelfall 3 Millionen Franken oder mehr betragen.
 
@@ -77,7 +97,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat
 
-- a. erstellt die in § 5 Unterabsätze a und b genannten Berichte und unterbreitet sie dem Kantonsrat,
+- a. \* erstellt den in § 5 Absatz 1b genannten Bericht und unterbreitet ihn dem Kantonsrat,
 - b. plant in Zusammenarbeit mit dem Verkehrsverbund Luzern die Infrastrukturvorhaben für den öffentlichen Personenverkehr und den Schienengüterverkehr,
 - c. beschliesst, sofern dafür nicht der Kantonsrat zuständig ist (§ 5 Unterabs. c), im Rahmen der verfügbaren Mittel über die Sonder- und Zusatzkredite für Infrastrukturmassnahmen nach § 17 Absatz 2,
 - d. genehmigt das Reglement für den Verkehrsverbund,
@@ -135,7 +155,7 @@ beschliesst:
 - c. die Aufsicht auszuüben,
 - d. die Leistungsvereinbarung mit dem Kanton abzuschliessen,
 - e. den Geschäftsbericht zuhanden des Regierungsrates zu verabschieden,
-- f. die in § 5 Unterabsätze a und b genannten Berichte zuhanden des Regierungsrates zu verabschieden,
+- f. \* den in § 5 Absatz 1b genannten Bericht zuhanden des Regierungsrates zu verabschieden,
 - g. das Tarifverbundsgebiet zu bestimmen,
 - h. die tarifarischen Massnahmen zu beschliessen,
 - i. alle ihm sonst im Gesetz, in der Verordnung, im Reglement oder in der Leistungsvereinbarung übertragenen Aufgaben wahrzunehmen.
@@ -156,21 +176,7 @@ beschliesst:
 
 # 3 Planung
 
-###### § 13 öV-Bericht
-
-<sup>1</sup> Der Bericht über die mittel- und langfristige Entwicklung des Angebots für den öffentlichen Personenverkehr (öV-Bericht) ist ein besonderer Planungsbericht gemäss § 77 Absatz 1c des Kantonsratsgesetzes vom 28. Juni 1976[^2].
-
-<sup>2</sup> Er gibt Auskunft über das bestehende Angebot, die geplanten Infrastrukturvorhaben und Angebotsveränderungen, den Zeitpunkt ihrer Verwirklichung und die damit verbundenen Kosten und hält die Tarifgrundsätze fest.
-
-<sup>3</sup> Der öV-Bericht berücksichtigt bei der Infrastruktur- und Angebotsplanung
-
-- a. die in § 2 genannten Ziele und Grundsätze,
-- b. die Funktion der Linien, das Erschliessungspotenzial sowie die Siedlungsstruktur und -entwicklung,
-- c. die Wirtschaftlichkeit und die Kostenentwicklung.
-
-<sup>4</sup> Die Gemeinden, die regionalen Entwicklungsträger, die Transportunternehmen und weitere Interessierte sind anzuhören.
-
-<sup>5</sup> Der öV-Bericht ist dem Kantonsrat alle vier Jahre vorzulegen. \*
+###### § 13 \* …
 
 ###### § 14 Angebotsstufen
 
@@ -178,7 +184,7 @@ beschliesst:
 
 ###### § 15 Angebotsfestsetzung
 
-<sup>1</sup> Der Verbundrat setzt das Angebot des öffentlichen Personenverkehrs jährlich nach den Vorgaben des öV-Berichts und unter Berücksichtigung der vom Kantonsrat für den Betrieb des öffentlichen Personenverkehrs bereitgestellten Mittel fest.
+<sup>1</sup> Der Verbundrat setzt das Angebot des öffentlichen Personenverkehrs jährlich nach den im Massnahmenprogramm Mobilität enthaltenen Planungsvorgaben und unter Berücksichtigung der vom Kantonsrat für den Betrieb des öffentlichen Personenverkehrs bereitgestellten Mittel fest. \*
 
 <sup>2</sup> Die Linienführung, die Haltestellen, das Angebot und die Transportmittel sind so zu wählen, dass die Kosten der Massnahmen in einem möglichst günstigen Verhältnis zu den gefahrenen Personenkilometern stehen.
 
@@ -194,11 +200,11 @@ beschliesst:
 
 ###### § 17 Bauten und Anlagen
 
-<sup>1</sup> Der Bau, die Änderung und der Unterhalt von Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr sind Sache der dafür konzessionierten Transportunternehmen. Es gelten die Vorschriften des Bundes, namentlich des Eisenbahngesetzes vom 20. Dezember 1957[^3]. Vorbehalten bleibt Absatz 3.
+<sup>1</sup> Der Bau, die Änderung und der Unterhalt von Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr sind Sache der dafür konzessionierten Transportunternehmen. Es gelten die Vorschriften des Bundes, namentlich des Eisenbahngesetzes vom 20. Dezember 1957[^2]. Vorbehalten bleibt Absatz 3.
 
 <sup>2</sup> Der Kanton kann an den Bau, die Änderung und den Unterhalt solcher Bauten und Anlagen Beiträge ausrichten oder dafür Darlehen gewähren. Er kann die Ausführung selber und die Finanzierung als Vorleistung übernehmen, wenn es im Einzelfall gerechtfertigt ist.
 
-<sup>3</sup> Für Bauten und Anlagen, die Strassenbestandteile sind, finden die Vorschriften des Strassengesetzes vom 21. März 1995[^4] Anwendung. Fahrleitungen und Geleise gelten nicht als Strassenbestandteile.
+<sup>3</sup> Für Bauten und Anlagen, die Strassenbestandteile sind, finden die Vorschriften des Strassengesetzes vom 21. März 1995[^3] Anwendung. Fahrleitungen und Geleise gelten nicht als Strassenbestandteile.
 
 <sup>4</sup> Kanton und Gemeinden können für den Bau und die Änderung von Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr Nutzungspläne zur Freihaltung der erforderlichen Flächen erlassen. Die Bestimmungen des Strassengesetzes zum Strassenplan finden sinngemäss Anwendung.
 
@@ -232,7 +238,7 @@ beschliesst:
 
 <sup>2</sup> Bauten und Anlagen mit grossem Verkehrsaufkommen im Sinn von Absatz 1 sind namentlich:
 
-- a. Einkaufs- und Fachmarktzentren mit einer Nettofläche gemäss § 169 Absatz 4 des Planungs- und Baugesetzes vom 7. März 1989[^5] von mehr als 7500 m² ,
+- a. Einkaufs- und Fachmarktzentren mit einer Nettofläche gemäss § 169 Absatz 4 des Planungs- und Baugesetzes vom 7. März 1989[^4] von mehr als 7500 m² ,
 - b. Sportstätten mit Zuschaueranlagen für mehr als 20 000 Zuschauerinnen und Zuschauer,
 - c. Freizeiteinrichtungen wie Vergnügungsparks, Multiplexkinos und Erlebnisbäder mit Kapazitäten für mehr als 4000 Besucherinnen und Besucher.
 
@@ -279,11 +285,11 @@ beschliesst:
 
 <sup>1</sup> Der Kanton verwendet zur Finanzierung seiner Aufwendungen für den öffentlichen Personenverkehr und den Schienengüterverkehr folgende Mittel:
 
-- a. \* 35 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe vom 19. Dezember 1997[^6],
-- b. \* 35 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^7].
+- a. \* 35 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige Schwerverkehrsabgabe vom 19. Dezember 1997[^5],
+- b. \* 35 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^6].
 - c. weitere dafür bereitgestellte Beträge.
 
-<sup>2</sup> Für Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr verwendet der Kanton zudem Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen vom 6. Oktober 2006[^8].
+<sup>2</sup> Für Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr verwendet der Kanton zudem Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen vom 6. Oktober 2006[^7].
 
 <sup>3</sup> Die Programmbeiträge gemäss Absatz 2 werden als ein auf die nächsten Jahre übertragbarer Investitionskredit in den Voranschlag eingestellt. In den Kreditbeschlüssen über die Infrastrukturmassnahmen nach § 17 Absatz 2 wird festgelegt, welcher Betrag dem Investitionskredit zur Finanzierung der im Agglomerationsprogramm enthaltenen Vorhaben für den öffentlichen Personenverkehr und den Schienengüterverkehr entnommen wird.
 
@@ -332,23 +338,27 @@ beschliesst:
 
 <sup>3</sup> In den ersten drei Fahrplanjahren nach Inkrafttreten dieses Gesetzes haben die Gemeinden nebst dem von ihnen gemäss § 29 geschuldeten Beitrag an die Kosten für Massnahmen zugunsten des öffentlichen Personenverkehrs und des Schienengüterverkehrs den nach bisherigem Recht noch verbleibenden, nachschüssig zu leistenden Kostenanteil für das dem Inkrafttreten des Gesetzes vorausgehende Fahrplanjahr zu bezahlen.
 
+###### § 32a \* Übergangsbestimmung zur Änderung vom 19. Juni 2023
+
+<sup>1</sup> Ist bis Ende 2026 das Massnahmenprogramm Mobilität gemäss § 1c noch nicht beschlossen, so bleibt bis zu dessen Beschluss für die Planung des Angebots und der Infrastrukturbauten des öffentlichen Verkehrs die Planung gemäss dem öV-Bericht 2023–2026 gültig.
+
 ###### § 33 Aufhebung eines Erlasses
 
-<sup>1</sup> Das Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996[^9] wird aufgehoben.
+<sup>1</sup> Das Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 21. Mai 1996[^8] wird aufgehoben.
 
 ###### § 34 Änderung von Erlassen
 
-<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^10] geändert:
+<sup>1</sup> Folgende Erlasse werden gemäss Anhang[^9] geändert:
 
-- a. Finanzhaushaltgesetz vom 13. September 1977[^11],
-- b. Strassengesetz vom 21. März 1995[^12],
-- c. Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^13].
+- a. Finanzhaushaltgesetz vom 13. September 1977[^10],
+- b. Strassengesetz vom 21. März 1995[^11],
+- c. Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 1994[^12].
 
 ###### § 35 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^14]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^13]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^15]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^14]
 
 K 2009 1757 | G 2009 295
 
@@ -357,14 +367,23 @@ K 2009 1757 | G 2009 295
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.06.2009 | 01.01.2010 | Erstfassung | K 2009 1757 \| G 2009 295 |
+| § 1a | 19.06.2023 | 01.01.2025 | eingefügt | G 2024-056 |
+| § 1b | 19.06.2023 | 01.01.2025 | eingefügt | G 2024-056 |
+| § 1c | 19.06.2023 | 01.01.2025 | eingefügt | G 2024-056 |
+| § 5 Abs. 1, a. | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
+| § 6 Abs. 1, a. | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
 | § 6 Abs. 1, f. | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 | § 10 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
+| § 10 Abs. 2, f. | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
+| § 13 | 19.06.2023 | 01.01.2025 | aufgehoben | G 2024-056 |
 | § 13 Abs. 5 | 01.12.2014 | 01.07.2015 | geändert | G 2015 64 |
+| § 15 Abs. 1 | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
 | § 22 | 01.12.2014 | 01.07.2015 | geändert | G 2015 64 |
 | § 26 Abs. 1, a. | 12.12.2016 | 01.03.2017 | geändert | G 2017-027 |
 | § 26 Abs. 1, a. | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
 | § 26 Abs. 1, b. | 12.12.2016 | 01.03.2017 | geändert | G 2017-027 |
 | § 26 Abs. 1, b. | 18.02.2019 | 01.01.2020 | geändert | G 2019-017 |
+| § 32a | 19.06.2023 | 01.01.2025 | eingefügt | G 2024-056 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -379,19 +398,27 @@ K 2009 1757 | G 2009 295
 | 12.12.2016 | 01.03.2017 | § 26 Abs. 1, b. | geändert | G 2017-027 |
 | 18.02.2019 | 01.01.2020 | § 26 Abs. 1, a. | geändert | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 26 Abs. 1, b. | geändert | G 2019-017 |
+| 19.06.2023 | 01.01.2025 | § 1a | eingefügt | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 1b | eingefügt | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 1c | eingefügt | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 5 Abs. 1, a. | geändert | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 6 Abs. 1, a. | geändert | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 10 Abs. 2, f. | geändert | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 13 | aufgehoben | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 15 Abs. 1 | geändert | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 32a | eingefügt | G 2024-056 |
 
 [^1]: KR 2009 973
-[^2]: SRL Nr. 30
-[^3]: SR 742.101
-[^4]: SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^5]: SRL Nr. 735
-[^6]: SR 641.81
-[^7]: SRL Nr. 776
-[^8]: SR 725.13
-[^9]: G 1996 229 (SRL Nr. 775)
-[^10]: Die Erlassänderungen, die der Kantonsrat am 22. Juni 2009 zusammen mit dem Gesetz über den öffentlichen Verkehr beschlossen hat, bilden gemäss § 34 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Oktober 2009 in der Gesetzessammlung veröffentlicht wurde (G 2009 307). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^11]: SRL Nr. 600
-[^12]: SRL Nr. 755
-[^13]: SRL Nr. 776
-[^14]: Der Regierungsrat setzte die §§ 5 Unterabsatz b, 6 Unterabsätze d, e, g und h, 9 Absätze 1 und 2a, d und e sowie 10 auf den 1. November 2009 und die übrigen Bestimmungen auf den 1. Januar 2010 in Kraft (K 2009 2912).
-[^15]: Die Referendumsfrist lief am 26. August 2009 unbenützt ab (K 2009 2353).
+[^2]: SR 742.101
+[^3]: SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^4]: SRL Nr. 735
+[^5]: SR 641.81
+[^6]: SRL Nr. 776
+[^7]: SR 725.13
+[^8]: G 1996 229 (SRL Nr. 775)
+[^9]: Die Erlassänderungen, die der Kantonsrat am 22. Juni 2009 zusammen mit dem Gesetz über den öffentlichen Verkehr beschlossen hat, bilden gemäss § 34 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Oktober 2009 in der Gesetzessammlung veröffentlicht wurde (G 2009 307). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^10]: SRL Nr. 600
+[^11]: SRL Nr. 755
+[^12]: SRL Nr. 776
+[^13]: Der Regierungsrat setzte die §§ 5 Unterabsatz b, 6 Unterabsätze d, e, g und h, 9 Absätze 1 und 2a, d und e sowie 10 auf den 1. November 2009 und die übrigen Bestimmungen auf den 1. Januar 2010 in Kraft (K 2009 2912).
+[^14]: Die Referendumsfrist lief am 26. August 2009 unbenützt ab (K 2009 2353).
