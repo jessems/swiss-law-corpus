@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "921.11"
 title: "Reglement über den Wald und den Schutz vor Naturereignissen"
 lang: "fr"
-version: "2024-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/7979/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/921.11/versions/8083/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4320"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les forêts et la protection contre les catastrophes naturelles
 
 (RFCN)
 
-du 11.12.2001 (version entrée en vigueur le 01.03.2024)
+du 11.12.2001 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -173,7 +173,7 @@ Arrête:
 
 <sup>1</sup> La répartition des coûts liés aux tâches d'autorité confiées au forestier ou à la forestière de triage fait l'objet d'une convention entre la Direction et l'unité de gestion.
 
-<sup>2</sup> Les tâches relevant de l'Etat et le système forfaitaire applicable sont fixés dans l'Annexe 1.
+<sup>2</sup> Les tâches relevant de l'Etat et le système forfaitaire applicable sont fixés dans l'Annexe 2.
 
 ###### Art. 16 Forestier ou forestière de triage
 
@@ -660,6 +660,10 @@ Arrête:
 
 <sup>2</sup> L'article 11a est applicable à compter de l'exercice comptable 2022 y compris.
 
+###### Art. 70b Droit transitoire relatif à la modification du 26 novembre 2024
+
+<sup>1</sup> Les conventions établies entre la Direction et l'employeur du forestier ou de la forestière avant l'entrée en vigueur de la modification du 26 novembre 2024 demeurent soumises au système forfaitaire applicable au moment de leur établissement. A l'expiration de la durée de cinq ans pour lesquelles ces conventions ont été conclues ou, antérieurement, lors d'un changement de forestier ou de forestière de triage, la nouvelle convention établie est soumise au système prévu par la modification concernant l'article 15 et l'Annexe 2.
+
 ###### Art. 71 Abrogations
 
 <sup>1</sup> Sont abrogés:
@@ -794,111 +798,147 @@ Arrête:
 
 <sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2002.
 
-# A1 ANNEXE 1 Système forfaitaire (art. 15 al. 2)
+# A1 …
 
-## A1.1 Procédure
+## A1.1 …
 
-###### Art. A1-1
+###### Art. A1-1 …
+
+## A1.2 …
+
+###### Art. A1-2 …
+
+###### Art. A1-3 …
+
+## A1.3 …
+
+###### Art. A1-4 …
+
+###### Art. A1-5 …
+
+###### Art. A1-6 …
+
+## A1.4 …
+
+###### Art. A1-7 …
+
+## A1.5 …
+
+###### Art. A1-8 …
+
+###### Art. A1-9 …
+
+## A1.6 …
+
+###### Art. A1-10 …
+
+## A1.7 …
+
+###### Art. A1-11 …
+
+# A2 ANNEXE 2 – Système forfaitaire (art. 15 al. 2)
+
+## A2.1 Procédure
+
+###### Art. A2-1
 
 <sup>1</sup> Les prestations de l'Etat, dont la description détaillée figure dans le cahier des charges du forestier ou de la forestière de triage, sont indemnisées selon différents éléments de calcul. Le cumul de ces éléments détermine le quota annuel d'heures à indemniser.
 
 <sup>2</sup> Le tarif horaire (fr./h) est fixé dans la convention établie entre la Direction des institutions, de l'agriculture et des forêts et l'employeur du forestier ou de la forestière. Il s'oriente sur l'échelle des traitements appliqués à l'Etat de Fribourg pour la fonction de forestier ou forestière de triage.
 
-## A1.2 Conservation et protection des forêts
+## A2.2 Forêt et dangers naturels
 
-###### Art. A1-2 Conservation des forêts – Eléments de calcul
+### A2.2.1 Conservation des forêts
+
+###### Art. A2-2 Conservation des forêts – Eléments de calcul
 
 <sup>1</sup> La surface forestière est modulée en fonction d'un facteur démographique.
 
-<sup>2</sup> Le temps de base annuel est de 0,02 heure par hectare.
+<sup>2</sup> Le temps de base annuel est de 0,05 heure par hectare.
 
 <sup>3</sup> Le facteur de pondération appliqué par commune dépend du nombre d'habitants par hectare de forêt sise sur le territoire communal:
 
-- a) dès 30 habitants (population résidante)
-- b) dès 17 habitants (population résidante)
-- c) avec moins de 17 habitants (population résidante)
+- a) avec moins de 15 habitants (population résidante)
+- b) dès 15 habitants (population résidante)
+- c) dès 30 habitants (population résidante)
 
-###### Art. A1-3 Protection des forêts – Eléments de calcul
+### A2.2.2 Protection des forêts
+
+###### Art. A2-3 Protection des forêts – Eléments de calcul
 
 <sup>1</sup> La surface forestière est modulée en fonction des conditions de propriété. Les réserves forestières totales ne sont pas prises en considération dans le calcul de la surface.
 
-<sup>2</sup> Le temps de base annuel est de 0,04 heure par hectare.
+<sup>2</sup> Le temps de base annuel est de 0,02 heure par hectare.
 
 <sup>3</sup> Le facteur de pondération appliqué dépend du pourcentage de forêt privée:
 
-- a) moins de 20 % de forêt privée
-- b) de 20 à 35 % de forêt privée
-- c) de 36 à 45 % de forêt privée
-- d) de 46 à 50 % de forêt privée
-- e) plus de 50 % de forêt privée
+- a) moins de 25 % de forêt privée
+- b) de 25 à 50 % de forêt privée
+- c) plus de 50 % de forêt privée
 
-## A1.3 Appui à la gestion de la forêt
+### A2.2.3 Appui à la gestion de la forêt
 
-###### Art. A1-4 Forêts publiques – Eléments de calcul
-
-<sup>1</sup> Il est tenu compte de la possibilité des forêts publiques (sylves/an).
-
-<sup>2</sup> Le temps de base annuel est de 0,06 heure par sylve.
-
-###### Art. A1-5 Forêts privées – Eléments de calcul
-
-<sup>1</sup> Il est tenu compte de la possibilité des forêts privées exploitables (sylves/an), pondérée par la surface moyenne de forêt exploitable par propriétaire.
-
-<sup>2</sup> Le temps de base annuel est de 0,06 heure par sylve.
-
-<sup>3</sup> Le facteur de pondération appliqué dépend du nombre de propriétaires par hectare de forêt:
-
-- a) moyenne inférieure ou égale à 1 ha/propriétaire
-- b) moyenne supérieure à 1 ha/propriétaire et inférieure ou égale à 3 ha/propriétaire
-- c) moyenne supérieure à 3 ha/propriétaire
-
-###### Art. A1-6 Supplément – Eléments de calcul
-
-<sup>1</sup> Un supplément est prévu pour la protection de la nature et du paysage.
-
-<sup>2</sup> Le temps de base annuel est de 0,1 heure par hectare.
-
-<sup>3</sup> Il ne doit être tenu compte que de la surface des forêts ayant un rôle reconnu de protection de la nature et du paysage.
-
-## A1.4 Promotion de la forêt et du bois
-
-###### Art. A1-7 Eléments de calcul
+###### Art. A2-4 Forêts situées en dessous de 1200 mètres d'altitude – Eléments de calcul
 
 <sup>1</sup> La surface forestière sert de base de calcul.
+
+<sup>2</sup> Le temps de base annuel est de 0,65 heure par hectare.
+
+###### Art. A2-5 Forêts situées en dessus de 1200 mètres d'altitude – Eléments de calcul
+
+<sup>1</sup> La surface forestière sert de base de calcul.
+
+<sup>2</sup> Le temps de base annuel est de 0,10 heure par hectare.
+
+###### Art. A2-6 Biodiversité en forêt – Eléments de calcul
+
+<sup>1</sup> La surface forestière ayant un rôle reconnu de protection de la nature et du paysage sert de base de calcul.
+
+<sup>2</sup> Le temps de base annuel est de 0,09 heure par hectare.
+
+### A2.2.4 Promotion de la forêt et du bois
+
+###### Art. A2-7 Eléments de calcul
+
+<sup>1</sup> La surface forestière sert de base de calcul.
+
+<sup>2</sup> Le temps de base annuel est de 0,05 heure par hectare.
+
+### A2.2.5 Protection contre les dangers naturels
+
+###### Art. A2-8 Surface forestière protectrice – Eléments de calcul
+
+<sup>1</sup> La surface forestière ayant un rôle reconnu de protection sert de base de calcul.
 
 <sup>2</sup> Le temps de base annuel est de 0,04 heure par hectare.
 
-## A1.5 Protection contre les dangers naturels
+###### Art. A2-9 Conseiller ou conseillère local-e en matière de dangers naturels – Eléments de calcul
 
-###### Art. A1-8 Eléments de calcul
+<sup>1</sup> La nomination en tant que conseiller ou conseillère local-e en matière de dangers naturels sert de base de calcul.
 
-<sup>1</sup> La surface forestière sert de base de calcul.
+<sup>2</sup> Le temps de base annuel est de 42 heures.
 
-<sup>2</sup> Le temps de base annuel est de 0,02 heure par hectare.
+## A2.3 Protection de la nature et du paysage
 
-###### Art. A1-9 Supplément – Eléments de calcul
+### A2.3.1 Surveillance générale, biotopes et paysages
 
-<sup>1</sup> Un supplément est prévu pour la surface de forêt protectrice.
+###### Art. A2-10 Surveillance générale – Eléments de calcul
 
-<sup>2</sup> Le temps de base annuel est de 0,06 heure par hectare.
+<sup>1</sup> Le nombre de forestier ou forestière engagé-e à qui sont confiées des tâches étatiques sert de base de calcul.
 
-## A1.6 Vulgarisation
+<sup>2</sup> Le temps de base annuel est de 20 heures par forestier ou forestière.
 
-###### Art. A1-10 Eléments de calcul
+###### Art. A2-11 Surface du triage – Eléments de calcul
 
-<sup>1</sup> La surface forestière sert de base de calcul.
+<sup>1</sup> La surface du triage forestier, sans les lacs ni les réserves cantonales de la rive sud du lac de Neuchâtel, sert de base de calcul.
 
-<sup>2</sup> Le temps de base annuel est de 0,02 heure par hectare.
+<sup>2</sup> Le temps de base annuel est de 0,005 heure par hectare.
 
-## A1.7 Suppléments divers pour tâches nominatives
+## A2.4 Suppléments divers pour tâches nominatives
 
-###### Art. A1-11 Eléments de calcul
+###### Art. A2-12 Eléments de calcul
 
-<sup>1</sup> Un supplément, fixé de cas en cas, est prévu pour des tâches nominatives, notamment les suivantes:
-
-- a) participation particulière à la mise en œuvre de la planification directrice des forêts;
-- b) lors de dégâts d'ouragan;
-- c) activité de conseiller ou conseillère local‑e en matière de dangers naturels.
+<sup>1</sup> Un supplément, fixé de cas en cas, est prévu pour des tâches nominatives.
 
 **Approbation**
 
@@ -1111,6 +1151,50 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | 08.11.2022 | Art. 33 al. 1 | modifié | 01.12.2022 | 2022_113 |
 | 20.02.2024 | Art. 22 al. 2 | modifié | 01.03.2024 | 2024_016 |
 | 20.02.2024 | Art. 40 al. 3 | modifié | 01.03.2024 | 2024_016 |
+| 26.11.2024 | Art. 15 al. 2 | modifié | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. 70b | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A1 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A1.1 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-1 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A1.2 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-2 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-3 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A1.3 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-4 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-5 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-6 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A1.4 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-7 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A1.5 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-8 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-9 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A1.6 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-10 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A1.7 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A1-11 | abrogé | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.1 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-1 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.2 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.2.1 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-2 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.2.2 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-3 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.2.3 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-4 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-5 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-6 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.2.4 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-7 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.2.5 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-8 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-9 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.3 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.3.1 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-10 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-11 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Section A2.4 | introduit | 01.01.2025 | 2024_100 |
+| 26.11.2024 | Art. A2-12 | introduit | 01.01.2025 | 2024_100 |
 
 # Tableau des modifications – Par article
 
@@ -1180,6 +1264,7 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | Art. 13 | titre modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 15 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 15 al. 2 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 15 al. 2 | modifié | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. 16 al. 1 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 16 al. 2 | modifié | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 16 al. 3 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
@@ -1285,27 +1370,70 @@ La modification du 30.09.2008 relative à l'article 33a a été approuvée par l
 | Art. 69a | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 70 | abrogé | 22.09.2020 | 01.10.2020 | 2020_114 |
 | Art. 70a | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. 70b | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. 89 | titre modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 89 al. 1 | modifié | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Section A1 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Section A1 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Section A1.1 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Section A1.1 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-1 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-1 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Section A1.2 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Section A1.2 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-2 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-2 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-3 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-3 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Section A1.3 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Section A1.3 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-4 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-4 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-5 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-5 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-6 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-6 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Section A1.4 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Section A1.4 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-7 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-7 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Section A1.5 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Section A1.5 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-8 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-8 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-9 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-9 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Section A1.6 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Section A1.6 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-10 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-10 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Section A1.7 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Section A1.7 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Art. A1-11 | introduit | 22.09.2020 | 01.10.2020 | 2020_114 |
+| Art. A1-11 | abrogé | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.1 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-1 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.2 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.2.1 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-2 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.2.2 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-3 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.2.3 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-4 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-5 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-6 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.2.4 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-7 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.2.5 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-8 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-9 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.3 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.3.1 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-10 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-11 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Section A2.4 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
+| Art. A2-12 | introduit | 26.11.2024 | 01.01.2025 | 2024_100 |
 | Annexe 1 | contenu modifié | 25.02.2003 | 01.01.2003 | 2003_043 |
 | Annexe 1 | contenu modifié | 30.11.2004 | 01.06.2005 | 2004_144 |
 | Annexe 1 | abrogé | 22.09.2015 | 01.03.2016 | 2015_092 |
