@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234562/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement d’exécution de la loi
 sur les allocations familiales
@@ -224,8 +224,8 @@ Couverture financière
 
 Art. 12
 Taux de contribution et taux de frais de gestion (art. 27 de la loi)
-1 Le taux de contribution s'élève à 2,28% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa
-3, du présent règlement est réservé.(22)
+1 Le taux de contribution s'élève à 2,25% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa
+3, du présent règlement est réservé.(23)
 2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS, à l'exception
 de celui de la caisse d'allocations familiales des administrations et institutions publiques (CAFAC), qui s'élève
 à 0,075% des salaires et/ou revenus soumis à cotisation AVS, de celui du service cantonal d'allocations
@@ -399,6 +399,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 20. n.t. : 3A
 21. n.t. : 3A
 22. n.t. : 12/1
+23. n.t. : 12/1
 
 15.02.2014
 12.11.2014
@@ -413,6 +414,7 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 09.11.2022
 05.07.2023
 01.11.2023
+16.10.2024
 
 15.02.2014
 01.01.2015
@@ -427,5 +429,6 @@ rsGE J 5 10.01: Règlement d’exécution de la loi sur les allocations familial
 12.11.2022
 12.07.2023
 01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 6
