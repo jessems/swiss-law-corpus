@@ -3,175 +3,91 @@ jurisdiction: "BL"
 number: "191.21"
 title: "Verordnung über die Rechnungslegung der Stiftung Kirchengut"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/248841/de"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/191.21/versions/4092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4168"
-format: "pdf"
+format: "lexwork"
 ---
 
 191.21
 
-1
+Verordnung<br>über die Rechnungslegung der Stiftung Kirchengut
 
-Verordnung
-über die Rechnungslegung der Stiftung Kirchengut
-Vom 23. Januar 2018 (Stand 1. Januar 2019)
+Vom 23.01.2018 (Stand 01.01.2025)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 4 des Dekrets vom 8. Juni 20061) über die Stiftung Kirchengut,
+
+gestützt auf § 4 des Dekrets vom 8. Juni 2006[^1] über die Stiftung Kirchengut,
+
 beschliesst:
-§ 1
-Grundsätze
-1
-Die Rechnungslegung der Stiftung folgt den Grundsätzen der Verständlichkeit, der Wesentlichkeit, der Zuverlässigkeit, der Vergleichbarkeit, der Stetigkeit, der Fortführung, der Bruttodarstellung und der Periodengerechtigkeit.
-2
-Die Jahresrechnung umfasst die Erfolgsrechnung und die Bilanz.
-3
-Soweit diese Verordnung keine eigene Regelung trifft, sind die Bestimmungen des Finanzhaushaltsgesetzes2) anzuwenden.
-§ 2
-Erfolgsrechnung
-1
-Die Erfolgsrechnung enthält den Aufwand und den Ertrag des Rechnungsjahres.
-2
-Ihr Saldo verändert das Stiftungskapital.
-§ 3
-Bilanz
-1
-Die Bilanz weist die Aktiven und Passiven aus.
-2
-Die Aktiven umfassen das Umlaufvermögen und das Anlagevermögen.
-3
-Die Passiven umfassen das Fremdkapital und das Eigenkapital.
-§ 4
-Bewertungsgrundsätze für die Aktiven
-1
-Die Aktiven werden zu ihrem Beschaffungs-, Herstellungs-, Übertragungsoder Marktwert bilanziert. Dabei sind die Abschreibungen sowie allfällige Wertberichtigungen zu berücksichtigen.
-2
-Sämtliche Liegenschaften und sämtliche Mobilien werden zu einem promemoria-Wert bilanziert. *
-3
-Die Stiftung führt ein Liegenschafts- und Mobilieninventar. *
-1) SGS 191.2
-2) SGS 310
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 1 Grundsätze
 
-GS 2018.003
+<sup>1</sup> Die Rechnungslegung der Stiftung folgt den Grundsätzen der Verständlichkeit, der Wesentlichkeit, der Zuverlässigkeit, der Vergleichbarkeit, der Stetigkeit, der Fortführung, der Bruttodarstellung und der Periodengerechtigkeit.
 
-2
+<sup>2</sup> Die Jahresrechnung umfasst die Erfolgsrechnung und die Bilanz.
 
-191.21
+<sup>3</sup> Soweit diese Verordnung keine eigene Regelung trifft, sind die Bestimmungen des Finanzhaushaltsgesetzes[^2] anzuwenden.
 
-Die Wertschriften werden unter Berücksichtigung einer Wertschwankungsreserve zu Marktwerten bilanziert.
-4
+###### § 2 Erfolgsrechnung
 
-§ 5
-Jahresrechnung
-1
-Der Stiftungsrat beschliesst die Jahresrechnung innert 6 Monaten nach der
-vergangenen Jahresperiode.
-2
-Die kantonale Finanzkontrolle revidiert die Jahresrechnung gemäss dem
-Standard der eingeschränkten Revision.
-3
-Die Jahresrechnungen sind während 11 Jahren aufzubewahren.
+<sup>1</sup> Die Erfolgsrechnung enthält den Aufwand und den Ertrag des Rechnungsjahres.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Ihr Saldo verändert das Stiftungskapital.
+
+###### § 3 Bilanz
+
+<sup>1</sup> Die Bilanz weist die Aktiven und Passiven aus.
+
+<sup>2</sup> Die Aktiven umfassen das Umlaufvermögen und das Anlagevermögen.
+
+<sup>3</sup> Die Passiven umfassen das Fremdkapital und das Eigenkapital.
+
+###### § 4 Bewertungsgrundsätze für die Aktiven
+
+<sup>1</sup> Die Aktiven werden zu ihrem Beschaffungs-, Herstellungs-, Übertragungs- oder Marktwert bilanziert. Dabei sind die Abschreibungen sowie allfällige Wertberichtigungen zu berücksichtigen.
+
+<sup>2</sup> Sämtliche Liegenschaften und sämtliche Mobilien werden zu einem pro-memoria-Wert bilanziert. \*
+
+<sup>3</sup> Die Stiftung führt ein Liegenschafts- und Mobilieninventar. \*
+
+<sup>4</sup> Die Wertschriften werden unter Berücksichtigung einer Wertschwankungsreserve zu Marktwerten bilanziert.
+
+###### § 5 Jahresrechnung
+
+<sup>1</sup> Der Stiftungsrat beschliesst die Jahresrechnung innert 6 Monaten nach der vergangenen Jahresperiode.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Jahresrechnungen sind während 11 Jahren aufzubewahren.
+
+###### § 6 \* Revisionsstelle
+
+<sup>1</sup> Der Regierungsrat ernennt eine Revisionsstelle.
+
+<sup>2</sup> Die Revisionsstelle prüft jährlich die Jahresrechnung gemäss dem Standard der eingeschränkten Revision.
 
 GS 2018.003
 
-191.21
+# Änderungstabelle - Nach Beschlussdatum
 
-3
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 23.01.2018 | 01.01.2018 | Erlass | Erstfassung | GS 2018.003 |
+| 25.06.2019 | 01.01.2019 | § 4 Abs. 2 | geändert | GS 2019.039 |
+| 25.06.2019 | 01.01.2019 | § 4 Abs. 3 | geändert | GS 2019.039 |
+| 10.12.2024 | 01.01.2025 | § 5 Abs. 2 | aufgehoben | GS 2024.068 |
+| 10.12.2024 | 01.01.2025 | § 6 | eingefügt | GS 2024.068 |
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+# Änderungstabelle - Nach Paragraf
 
-Inkraft seit
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 23.01.2018 | 01.01.2018 | Erstfassung | GS 2018.003 |
+| § 4 Abs. 2 | 25.06.2019 | 01.01.2019 | geändert | GS 2019.039 |
+| § 4 Abs. 3 | 25.06.2019 | 01.01.2019 | geändert | GS 2019.039 |
+| § 5 Abs. 2 | 10.12.2024 | 01.01.2025 | aufgehoben | GS 2024.068 |
+| § 6 | 10.12.2024 | 01.01.2025 | eingefügt | GS 2024.068 |
 
-Element
-
-Wirkung
-
-Publiziert mit
-
-23.01.2018
-
-01.01.2018
-
-Erlass
-
-Erstfassung
-
-GS 2018.003
-
-25.06.2019
-
-01.01.2019
-
-§ 4 Abs. 2
-
-geändert
-
-GS 2019.039
-
-25.06.2019
-
-01.01.2019
-
-§ 4 Abs. 3
-
-geändert
-
-GS 2019.039
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.003
-
-191.21
-
-4
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-23.01.2018
-
-01.01.2018
-
-Erstfassung
-
-GS 2018.003
-
-§ 4 Abs. 2
-
-25.06.2019
-
-01.01.2019
-
-geändert
-
-GS 2019.039
-
-§ 4 Abs. 3
-
-25.06.2019
-
-01.01.2019
-
-geändert
-
-GS 2019.039
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.003
+[^1]: SGS 191.2
+[^2]: SGS 310
