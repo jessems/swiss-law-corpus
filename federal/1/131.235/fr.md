@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Constitution de la République et canton du Jura, du 20 mars 1977"
 lang: "fr"
-version: "2023-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20230618/fr/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20230618-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Constitution <br>de la République et Canton du Jura
 
-du 20 mars 1977 (État le 18 juin 2023)[^1]
+du 20 mars 1977 (État le 1<sup>er</sup> janvier 2025)[^1]
 
 Le peuple jurassien
 
@@ -858,7 +858,7 @@ La loi règle les modalités d’élection des autorités judiciaires, leur orga
 
 ###### Art. 109 Nombre et étendue
 
-<sup>1</sup> Le territoire du canton est divisé en trois districts: Delémont, Les Franches-Montagnes, Porrentruy.
+<sup>1</sup> Le territoire du canton est divisé en quatre districts: Delémont, Les Franches-Montagnes, Porrentruy, Moutier.[^33]
 
 <sup>2</sup> Les districts sont délimités par la loi.
 
@@ -980,7 +980,7 @@ Les contribuables participent solidairement, selon leur capacité économique, a
 
 <sup>5</sup> L’État organise le contrôle des finances cantonales et communales.
 
-###### Art. 123a[^33] Frein à l’endettement
+###### Art. 123a[^34] Frein à l’endettement
 
 <sup>1</sup> Le budget de l’État doit présenter un degré d’autofinancement supérieur ou égal à 80 %.
 
@@ -1066,7 +1066,7 @@ Larégale des mines et la régale des sels sont réservées à l’État.
 
 <sup>2</sup> L’État et les communes collaborent à la perception de l’impôt ecclésiastique par l’entremise de leurs services administratifs.
 
-<sup>3</sup> Les décisions des Églises reconnues ou de leurs paroisses en matière d’impôts sont susceptibles de recours conformément à la loi.[^34]
+<sup>3</sup> Les décisions des Églises reconnues ou de leurs paroisses en matière d’impôts sont susceptibles de recours conformément à la loi.[^35]
 
 <sup>4</sup> La loi règle les cas dans lesquels l’État verse des subsides aux Églises.
 
@@ -1094,11 +1094,9 @@ Larégale des mines et la régale des sels sont réservées à l’État.
 
 <sup>3</sup> Si l’additif constitutionnel est rejeté, le Parlement soumet au peuple un nouveau projet dans le délai d’un an.
 
-###### Art. 138[^35]
+###### Art. 138[^36]
 
-###### Art. 139[^36] Processus tendant à la création d’un nouveau canton
-
-Le Gouvernement est habilité à engager un processus tendant à la création d’un nouveau canton couvrant les territoires du Jura bernois et de la République et Canton du Jura, dans le respect du droit fédéral et des cantons concernés.
+###### Art. 139[^37]
 
 # Dispositions finales et transitoires
 
@@ -1108,7 +1106,7 @@ L’Assemblée constituante décrète l’entrée en vigueur simultanée ou succ
 
 ###### Art. 2
 
-La Constitution jurassienne remplace celle du canton de Berne[^37] sur le territoire de la République et Canton du Jura.
+La Constitution jurassienne remplace celle du canton de Berne[^38] sur le territoire de la République et Canton du Jura.
 
 ###### Art. 3
 
@@ -1132,7 +1130,7 @@ La Constitution jurassienne remplace celle du canton de Berne[^37] sur le territ
 
 ###### Art. 6
 
-<sup>1</sup> …[^38]
+<sup>1</sup> …[^39]
 
 <sup>2</sup> Le Parlement se constitue le troisième lundi après son élection et le Gouvernement, le lendemain.
 
@@ -1144,7 +1142,7 @@ Les députés au Conseil des États sont élus pour une période qui prend fin e
 
 ###### Art. 8
 
-En dérogation à l’art. 62, al. 4[^39] de la Constitution, aucun membre du Gouvernement ne peut siéger à l’Assemblée fédérale dans les huit ans qui suivent l’élection du premier Gouvernement.
+En dérogation à l’art. 62, al. 4[^40] de la Constitution, aucun membre du Gouvernement ne peut siéger à l’Assemblée fédérale dans les huit ans qui suivent l’élection du premier Gouvernement.
 
 ###### Art. 9
 
@@ -1158,9 +1156,9 @@ En dérogation à l’art. 62, al. 4[^39] de la Constitution, aucun membre du Go
 
 <sup>2</sup> Le Bureau de l’Assemblée constituante, puis le Gouvernement, peuvent passer des accords avec le canton de Berne pour que certaines affaires pendantes s’achèvent devant les autorités bernoises, le consentement des personnes en cause étant réservé.
 
-###### Art. 11[^40]
+###### Art. 11[^41]
 
-<sup>1</sup> Le Gouvernement fixe l’entrée en vigueur de la présente modification[^41].
+<sup>1</sup> Le Gouvernement fixe l’entrée en vigueur de la présente modification[^42].
 
 <sup>2</sup> La loi peut prévoir une période transitoire pour la mise en place de la nouvelle organisation judiciaire.
 
@@ -1168,17 +1166,17 @@ En dérogation à l’art. 62, al. 4[^39] de la Constitution, aucun membre du Go
 
 <sup>4</sup> Jusqu’à l’entrée en vigueur de la modification de la loi d’organisation judiciaire, le Gouvernement peut arrêter les dispositions nécessaires par voie d’ordonnance.
 
-###### Art. 12[^42]
+###### Art. 12[^43]
 
-Le Gouvernement fixe l’entrée en vigueur de la présente modification[^43].
+Le Gouvernement fixe l’entrée en vigueur de la présente modification[^44].
 
-###### Art. 13[^44]
+###### Art. 13[^45]
 
-Le Gouvernement fixe l’entrée en vigueur de la présente modification[^45].
+Le Gouvernement fixe l’entrée en vigueur de la présente modification[^46].
 
-###### Art. 14[^46]
+###### Art. 14[^47]
 
-<sup>1</sup> Le Gouvernement fixe l’entrée en vigueur de la présente modification[^47].
+<sup>1</sup> Le Gouvernement fixe l’entrée en vigueur de la présente modification[^48].
 
 <sup>2</sup> Les députés, les membres du Gouvernement, les juges, les procureurs et les membres des autorités de district et de commune qui sont élus avant l’entrée en vigueur de la présente modification le restent jusqu’à la fin de la période de quatre ans pour laquelle ils ont été élus.
 
@@ -1297,7 +1295,6 @@ Budget et comptes
 Canton
 
 - – canton souverain de la Confédération 1<sup>2</sup>
-- – création d’un nouveau canton 139
 - – droit de cité cantonal 16
 - – électeurs en matière cantonale 70<sup>1</sup>
 - – organe cantonal de conciliation et d’arbitrage 21
@@ -1774,7 +1771,6 @@ Gouvernement
 - – réélection
   - – des membres du Gouvernement 66<sup>2</sup>, 14 disp. fin. et trans.
   - – du président et du vice-président 66<sup>3</sup>
-- [tab] – processus création d’un nouveau canton 139
 - – réunion du Parlement 87 c
 - – séparation des pouvoirs 55
 - – siège du Gouvernement 69<sup>2</sup>
@@ -2245,18 +2241,19 @@ Votes populaires
 [^30]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
 [^31]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
 [^32]: Abrogé en votation populaire du 29 nov. 1998, avec effet au 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
-[^33]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5; 2010 4463).
-[^34]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
-[^35]: L’art. 138 n’a pas obtenu la garantie fédérale.
-[^36]: Accepté en votation populaire du 24 nov. 2013, en vigueur depuis le 24 nov. 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 10; 2014 8899).
-[^37]: RS 131.212
-[^38]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er juil. 2010. Garantie de l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 5; 2010 7239).
-[^39]: Il s’agissait de l’al. 4 dans sa teneur du 20 mars 1977.
-[^40]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
-[^41]: Il s’agit de la mod. des art. 69, 70, 74, 102 et 108 (Réformede l’organisation judiciaire), en vigueur depuis le 1er janv. 2001.
-[^42]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7, 2715).
-[^43]: Il s’agit de la mod. de l’art. 26 al. 2 (Transfert des charges de santé au canton), en vigueur depuis le 1er janv. 2005.
-[^44]: Acceptée en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5; 2010 4463).
-[^45]: Il s’agit de la mod.: - des art. 75, al. 1 et 3, et 76, al. 1 et 4 (Introduction de l’initiative populaire rédigée de toutes pièces), en vigueur depuis le 1er sept. 2006; - des art. 102 al. 1, 103, 104 al. 1, 106, 107, 134 al. 3 et de l’abrogation de l’art. 10 (Mise en oeuvre des codes suisses de procédure pénale et civile), en vigueur depuis le 1er janv. 2011. - des art. 77, let. g et 123a (Introduction d’un mécanisme de frein à l’endettement), en vigueur depuis le 1er janv. 2011.
-[^46]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er juil. 2010. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 5; 2010 7239).
-[^47]: Il s’agit de la mod. des art. 65 al. 1, 66 al. 2 et de l’abrogation de l’art. 6 al. 1 disp. fin. et trans. (Mod. de la durée des législatures et réélection des membres du Gouvernement), en vigueur depuis le 1er juil. 2010.
+[^33]: Accepté en votation populaire du 24 nov. 2024, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 16 juin 2026 (FF 2026 1668 art. 5, 771).
+[^34]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5; 2010 4463).
+[^35]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
+[^36]: L’art. 138 n’a pas obtenu la garantie fédérale.
+[^37]: Abrogé en votation populaire du 22 sept. 2024, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 10 mars 2025 (FF 2025 942 art. 1; 2024 3173).
+[^38]: RS 131.212
+[^39]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er juil. 2010. Garantie de l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 5; 2010 7239).
+[^40]: Il s’agissait de l’al. 4 dans sa teneur du 20 mars 1977.
+[^41]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
+[^42]: Il s’agit de la mod. des art. 69, 70, 74, 102 et 108 (Réformede l’organisation judiciaire), en vigueur depuis le 1er janv. 2001.
+[^43]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7, 2715).
+[^44]: Il s’agit de la mod. de l’art. 26 al. 2 (Transfert des charges de santé au canton), en vigueur depuis le 1er janv. 2005.
+[^45]: Acceptée en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5; 2010 4463).
+[^46]: Il s’agit de la mod. des art. 77, let. g et 123a (Introduction d’un mécanisme de frein à l’endettement), en vigueur depuis le 1er janv. 2011.
+[^47]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er juil. 2010. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 5; 2010 7239).
+[^48]: Il s’agit de la mod. des art. 65 al. 1, 66 al. 2 et de l’abrogation de l’art. 6 al. 1 disp. fin. et trans. (Mod. de la durée des législatures et réélection des membres du Gouvernement), en vigueur depuis le 1er juil. 2010.
