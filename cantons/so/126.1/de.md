@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2019-06-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/4821/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/5478/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.06.2019)
+Vom 27.09.1992 (Stand 01.01.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -161,7 +161,7 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat beziehungsweise das zuständige Organ nach § 2<sup>bis</sup> ist Anstellungsbehörde.\*
 
-<sup>3</sup> Der Regierungsrat kann Anstellungen an die Departemente, an das Personalamt oder an die Solothurner Spitäler AG delegieren.\*
+<sup>3</sup> Der Regierungsrat kann Anstellungen an die Departemente, an das Personalamt sowie an die Solothurner Spitäler AG und an die Solothurnische Gebäudeversicherung delegieren.\*
 
 <sup>4</sup> Die Gerichtsverwaltungskommission ist Anstellungsbehörde nach Massgabe des Gesetzes über die Gerichtsorganisation. Sie kann Anstellungen an das kantonale Personalamt delegieren.\*
 
@@ -376,7 +376,7 @@ Einzelheiten regelt der Regierungsrat in der Verordnung.
 
 <sup>3</sup> Das gleiche gilt für gerichtliche Aufforderungen zur Herausgabe von Verwaltungsakten.
 
-<sup>4</sup> Der Regierungsrat kann die Ermächtigung an die zuständigen Departemente und an die Solothurner Spitäler AG delegieren.\*
+<sup>4</sup> Der Regierungsrat kann die Ermächtigung an die zuständigen Departemente sowie an die Solothurner Spitäler AG und an die Solothurnische Gebäudeversicherung delegieren.\*
 
 <sup>4<sup>bis</sup></sup> Die Ermächtigung von Angestellten der Pensionskasse Kanton Solothurn obliegt dem zuständigen Organ nach § 2<sup>bis</sup>.\*
 
@@ -827,6 +827,8 @@ GS 92, 594
 | 09.05.2017 | 01.10.2017 | § 50<sup>ter</sup> Abs. 4 | eingefügt | GS 2017, 19 |
 | 09.05.2017 | 01.10.2017 | § 50<sup>quater</sup> Abs. 3 | eingefügt | GS 2017, 19 |
 | 19.12.2018 | 01.06.2019 | § 28 Abs. 4, a) | geändert | GS 2018, 36 |
+| 20.03.2024 | 01.01.2025 | § 19 Abs. 3 | geändert | GS 2024, 8 |
+| 20.03.2024 | 01.01.2025 | § 39 Abs. 4 | geändert | GS 2024, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -855,6 +857,7 @@ GS 92, 594
 | § 19 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 19 Abs. 2 | 09.05.2017 | 01.10.2017 | geändert | GS 2017, 19 |
 | § 19 Abs. 3 | 31.01.2007 | 25.05.2007 | geändert | - |
+| § 19 Abs. 3 | 20.03.2024 | 01.01.2025 | geändert | GS 2024, 8 |
 | § 19 Abs. 4 | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 20 | 08.11.2000 | 01.08.2001 | Sachüberschrift geändert | - |
 | § 21 | 08.11.2000 | 01.08.2001 | aufgehoben | - |
@@ -899,6 +902,7 @@ GS 92, 594
 | § 37 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 38 Abs. 4 | 21.02.2001 | 01.01.2005 | eingefügt | - |
 | § 39 Abs. 4 | 31.01.2007 | 25.05.2007 | geändert | - |
+| § 39 Abs. 4 | 20.03.2024 | 01.01.2025 | geändert | GS 2024, 8 |
 | § 39 Abs. 4<sup>bis</sup> | 09.05.2017 | 01.10.2017 | eingefügt | GS 2017, 19 |
 | § 42 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
 | § 43 | 31.01.2007 | 25.05.2007 | totalrevidiert | - |
