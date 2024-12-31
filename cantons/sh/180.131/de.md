@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.131"
 title: "Verordnung über die Ausrichtung einer Übergangsrente bei vorzeitigem Rücktritt aus dem Staatsdienst"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246099/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14844"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung über die Ausrichtung einer
 Übergangsrente bei vorzeitigem Rücktritt aus
 dem Staatsdienst
 (Übergangsrentenverordnung, ÜRV)
-Vom 17. Februar 2015 (Stand 1. Januar 2024)
+Vom 17. Februar 2015 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 39 Abs. 2 und 4 des Personalgesetzes vom 3. Mai 2004,
 beschliesst:
@@ -63,35 +63,35 @@ Die Übergangsrente entspricht bei voller Beschäftigung grundsätzlich 75%
 der minimalen einfachen AHV-Altersrente.
 1
 
-Bei Personen mit einer Bruttojahresbesoldung ab Fr. 169'983.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) entspricht die Übergangsrente 50% der minimalen einfachen AHV-Altersrente. *
+Bei Personen mit einer Bruttojahresbesoldung ab Fr. 172'193.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) entspricht die Übergangsrente 50% der minimalen einfachen AHV-Altersrente. *
 2
 
-Personen mit einer Bruttojahresbesoldung unter Fr. 70'751.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) erhalten folgende jährliche Zulage: *
+Personen mit einer Bruttojahresbesoldung unter Fr. 71'671.00 (aufgerechnet auf einen Beschäftigungsgrad von 100%) erhalten folgende jährliche Zulage: *
 3
 
 Aufgerechnete Bruttojahresbesoldung
 
 jährliche Zulage
 
-Fr. 51'564.00
+Fr. 52'234.00 *
 
-Fr. 5'995.00
+Fr. 6'073.00 *
 
-Fr. 51'565.00–Fr. 56'359.00
+Fr. 52'235.00–Fr. 57'092.00 *
 
-Fr. 4'796.00
+Fr. 4'858.00 *
 
-Fr. 56'360.00–Fr. 61'156.00
+Fr. 57'093.00–Fr. 61'951.00 *
 
-Fr. 3'598.00
+Fr. 3'645.00 *
 
-Fr. 61'157.00–Fr. 65'952.00
+Fr. 61'952.00–Fr. 66'809.00 *
 
-Fr. 2'399.00
+Fr. 2'430.00 *
 
-Fr. 65'953.00–Fr. 70'749.00
+Fr. 66'810.00–Fr. 71'669.00 *
 
-Fr. 1'199.00
+Fr. 1'215.00 *
 
 Die Frankenbeträge in den Abs. 2 und 3 werden bei generellen Lohnanpassungen gemäss § 9 der Lohnverordnung analog angepasst. Die Anpassungen werden in der Verordnung jeweils nachgeführt.
 4
@@ -175,67 +175,140 @@ Amtsblatt 2015, S. 425.
 Kanton Schaffhausen
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
-Fundstelle
-
-17.02.2015
-
-01.04.2015
+17.02.2015 01.04.2015
 
 Erlass
 
-Erstfassung
+Erstfassung Abl. 2015, S. 425
 
-Abl. 2015, S. 425
-
-12.12.2023
-
-01.01.2024
+12.12.2023 01.01.2024
 
 §1
 
-totalrevidiert
+totalrevidiert Abl. 2023, S.
+2194
 
-Abl. 2023, S. 2194
-
-12.12.2023
-
-01.01.2024
+12.12.2023 01.01.2024
 
 § 2 Abs. 2
 
 geändert
 
-Abl. 2023, S. 2194
+Abl. 2023, S.
+2194
 
-12.12.2023
-
-01.01.2024
+12.12.2023 01.01.2024
 
 § 3 Abs. 2
 
 geändert
 
-Abl. 2023, S. 2194
+Abl. 2023, S.
+2194
 
-12.12.2023
-
-01.01.2024
+12.12.2023 01.01.2024
 
 § 3 Abs. 3
 
 geändert
 
-Abl. 2023, S. 2194
+Abl. 2023, S.
+2194
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 2
+
+geändert
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3
+
+geändert
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle, "Fr. 52'234.00" umbenannt
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle,
+"Fr. 52'234.00" / "jährliche Zulage"
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle, "Fr. 52'235.00– umbenannt
+Fr. 57'092.00"
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle, "Fr. 52'235.00– geändert
+Fr. 57'092.00" / "jährliche Zulage"
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle, "Fr. 57'093.00– umbenannt
+Fr. 61'951.00"
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle, "Fr. 57'093.00– geändert
+Fr. 61'951.00" / "jährliche Zulage"
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle, "Fr. 61'952.00– umbenannt
+Fr. 66'809.00"
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle, "Fr. 61'952.00– geändert
+Fr. 66'809.00" / "jährliche Zulage"
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle, "Fr. 66'810.00– umbenannt
+Fr. 71'669.00"
+
+2025-02
+
+25.02.2025 01.01.2025
+
+§ 3 Abs. 3, Tabelle, "Fr. 66'810.00– geändert
+Fr. 71'669.00" / "jährliche Zulage"
+
+2025-02
 
 4
+
+geändert
+
+Fundstelle
 
 180.131
 
@@ -244,62 +317,135 @@ Kanton Schaffhausen
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
+Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
 Erlass
 
-17.02.2015
+17.02.2015 01.04.2015
 
-01.04.2015
-
-Erstfassung
-
-Abl. 2015, S. 425
+Erstfassung Abl. 2015, S. 425
 
 §1
 
-12.12.2023
+12.12.2023 01.01.2024
 
-01.01.2024
-
-totalrevidiert
-
-Abl. 2023, S. 2194
+totalrevidiert Abl. 2023, S.
+2194
 
 § 2 Abs. 2
 
-12.12.2023
-
-01.01.2024
+12.12.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2194
+Abl. 2023, S.
+2194
 
 § 3 Abs. 2
 
-12.12.2023
-
-01.01.2024
+12.12.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2194
+Abl. 2023, S.
+2194
+
+§ 3 Abs. 2
+
+25.02.2025 01.01.2025
+
+geändert
+
+2025-02
 
 § 3 Abs. 3
 
-12.12.2023
-
-01.01.2024
+12.12.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2194
+Abl. 2023, S.
+2194
+
+§ 3 Abs. 3
+
+25.02.2025 01.01.2025
+
+geändert
+
+2025-02
+
+§ 3 Abs. 3, Tabelle, "Fr. 52'234.00" 25.02.2025 01.01.2025
+
+umbenannt
+
+2025-02
+
+§ 3 Abs. 3, Tabelle,
+"Fr. 52'234.00" / "jährliche Zulage"
+
+geändert
+
+2025-02
+
+§ 3 Abs. 3, Tabelle, "Fr. 52'235.00– 25.02.2025 01.01.2025
+Fr. 57'092.00"
+
+umbenannt
+
+2025-02
+
+§ 3 Abs. 3, Tabelle, "Fr. 52'235.00– 25.02.2025 01.01.2025
+Fr. 57'092.00" / "jährliche Zulage"
+
+geändert
+
+2025-02
+
+§ 3 Abs. 3, Tabelle, "Fr. 57'093.00– 25.02.2025 01.01.2025
+Fr. 61'951.00"
+
+umbenannt
+
+2025-02
+
+§ 3 Abs. 3, Tabelle, "Fr. 57'093.00– 25.02.2025 01.01.2025
+Fr. 61'951.00" / "jährliche Zulage"
+
+geändert
+
+2025-02
+
+§ 3 Abs. 3, Tabelle, "Fr. 61'952.00– 25.02.2025 01.01.2025
+Fr. 66'809.00"
+
+umbenannt
+
+2025-02
+
+§ 3 Abs. 3, Tabelle, "Fr. 61'952.00– 25.02.2025 01.01.2025
+Fr. 66'809.00" / "jährliche Zulage"
+
+geändert
+
+2025-02
+
+§ 3 Abs. 3, Tabelle, "Fr. 66'810.00– 25.02.2025 01.01.2025
+Fr. 71'669.00"
+
+umbenannt
+
+2025-02
+
+§ 3 Abs. 3, Tabelle, "Fr. 66'810.00– 25.02.2025 01.01.2025
+Fr. 71'669.00" / "jährliche Zulage"
+
+geändert
+
+2025-02
+
+25.02.2025 01.01.2025
 
 5
