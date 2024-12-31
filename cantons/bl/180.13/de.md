@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180.13"
 title: "Verordnung über die Rechnungslegung der Bürgergemeinden und der Burgergemeinden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/248506/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252496/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2948"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Rechnungslegung der Bürgergemeinden und der
 Burgergemeinden *
 (Bürgergemeinderechnungsverordnung)
-Vom 12. Oktober 1999 (Stand 1. Januar 2014)
+Vom 12. Oktober 1999 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung vom 17. Mai 19841) sowie auf
 die §§ 100 Abs. 4 und 165 Abs. 2 Satz 1 des Gesetzes über die Organisation
@@ -368,7 +368,7 @@ verwendet werden.
 Passation der Jahresrechnung *
 1
 Die Bürgergemeinden reichen die Jahresrechnung mit sämtlichen Verzeichnissen spätestens 2 Wochen nach dem Gemeindeversammlungsbeschluss
-dem Amt ein. *
+dem Generalsekretariat der Finanz- und Kirchendirektion ein. *
 2
 Fristgerecht eingereichte Jahresrechnungen, zu denen die Direktion bis zum
 30. September keinen Bericht erstattet hat, haben passiert.
@@ -550,8 +550,8 @@ GS 33.0801
 
 11
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -948,7 +948,7 @@ GS 33.0801
 180.13
 
 12
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -968,6 +968,16 @@ totalrevidiert
 
 GS 37.993
 
+03.12.2024
+
+01.01.2025
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2024.060
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0801
@@ -976,10 +986,10 @@ GS 33.0801
 
 13
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1327,6 +1337,16 @@ geändert
 
 GS 37.993
 
+§ 29 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
+
 § 30
 
 26.06.2012
@@ -1357,16 +1377,6 @@ totalrevidiert
 
 GS 37.993
 
-§ 34
-
-26.06.2012
-
-01.01.2014
-
-totalrevidiert
-
-GS 37.993
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0801
@@ -1376,13 +1386,23 @@ GS 33.0801
 14
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 34
+
+26.06.2012
+
+01.01.2014
+
+totalrevidiert
+
+GS 37.993
 
 § 35
 
