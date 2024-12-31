@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Ordinanza del DFI del 21 aprile 2016 sulla promozione della presenza internazionale della cinematografia svizzera e sulle misure compensative MEDIA (OPICin)"
 short: "OPICin"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2016-292-20230101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2016-292-20250101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulla promozione della presenza internazionale <br>della ci
 
 (OPICin)
 
-del 21 aprile 2016 (Stato 1° gennaio 2023)
+del 21 aprile 2016 (Stato 1° gennaio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -392,7 +392,7 @@ Possono essere concessi aiuti finanziari per:
 Non sono concessi aiuti finanziari per i progetti seguenti:
 
 - a. riprese dal vivo, game show, talk show e reality show televisivi;
-- [tab] a<sup>bis</sup>.[^34] video musicali, videogiochi e libri interattivi;
+- a<sup>bis</sup>.[^34] video musicali, videogiochi e libri interattivi;
 - b. programmi d’informazione, servizi televisivi, reportage su viaggi, natura, paesaggi e animali e «docu-soap»;
 - c. film realizzati su ordinazione o a scopo pubblicitario, film con una finalità essenzialmente didattica, film che ledono la dignità umana, sono discriminanti, esaltano o minimizzano la violenza o hanno un carattere pornografico (art. 16 LCin);
 - d. progetti che, dopo essere stati respinti una prima volta, non sono stati rielaborati nei punti essenziali;
@@ -1246,6 +1246,8 @@ Il calcolo degli accrediti della promozione della distribuzione legata al succes
 
 <sup>3</sup> Gli allegati hanno effetto sino al 31 dicembre 2024.[^107]
 
+<sup>4</sup> Il periodo di validità degli allegati è prorogato fino al 31 dicembre 2025.[^108]
+
 Allegato 1
 
 (art. 4 cpv. 2 e 26 cpv. 2)
@@ -1380,108 +1382,109 @@ Allegato 3
 
 [^1]: RS 443.1
 [^2]: RS 443.11
-[^3]: Introdotta dal n. I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
+[^3]: Introdotta dalla cifra I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
 [^4]: Regolamento (UE) n. 1295/2013 del Parlamento europeo e del Consiglio, dell’11 dicembre 2013, che istituisce il programma Europa creativa (2014–2020) e che abroga le decisioni n. 1718/2006/CE, n. 1855/2006/CE e n. 1041/2009/CE, versione della GU L 347 del 20.12.2013, pagg. 221–237.
 [^5]: RS 443.113
-[^6]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^7]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^8]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^11]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^12]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^13]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^14]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^15]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^16]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^17]: Introdotto dal n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^18]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^19]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^20]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^21]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^22]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^23]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^24]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^25]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^26]: Introdotta dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^27]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^28]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^6]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^7]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^8]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^11]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^12]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^16]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^17]: Introdotto dalla cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^18]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^19]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^20]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^21]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^22]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^23]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^24]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^25]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^26]: Introdotta dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^27]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^28]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
 [^29]: RS 0.443.2
 [^30]: RS 0.443.3
-[^31]: Nuovo testo giusta il n. I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
-[^32]: Introdotta dal n. I dell’O del DFI dell’8 giu. 2018 (RU 2018 2353). Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^33]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^34]: Introdotta dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^35]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^36]: Nuovo testo giusta il n. I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
-[^37]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^31]: Nuovo testo giusta la cifra I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
+[^32]: Introdotta dalla cifra I dell’O del DFI dell’8 giu. 2018 (RU 2018 2353). Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^33]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^34]: Introdotta dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^35]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^36]: Nuovo testo giusta la cifra I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
+[^37]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^38]: RS 0.443.2
 [^39]: RS 0.443.3
-[^40]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^41]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^42]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^43]: Introdotto dal n. I dell’O del DFI dell’8 giu. 2018 (RU 2018 2353). Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^40]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^41]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^42]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^43]: Introdotto dalla cifra I dell’O del DFI dell’8 giu. 2018 (RU 2018 2353). Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^44]: RS 0.443.2
 [^45]: RS 0.443.3
-[^46]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^47]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^48]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^49]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^50]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^51]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^46]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^47]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^48]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^49]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^50]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^51]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^52]: RS 221.302
-[^53]: Nuovo testo giusta il n. I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
-[^54]: Nuovo testo giusta il n. I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
-[^55]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^56]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^57]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^58]: Abrogata dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5985).
-[^59]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^53]: Nuovo testo giusta la cifra I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
+[^54]: Nuovo testo giusta la cifra I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
+[^55]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^56]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^57]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^58]: Abrogata dalla cifra I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5985).
+[^59]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
 [^60]: Règles 2017–2018 – Programme de soutien à la distribution del 13 marzo 2017, disponibile gratuitamente su Internet all’indirizzo: www.coe.int/ > FR > Democratie > Eurimages > Programmes > Distribution > Réglementation en vigueur.
-[^61]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^62]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^63]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^64]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^65]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^66]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^67]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^68]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^69]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^70]: Nuovo testo giusta il n. I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
-[^71]: Nuovo testo giusta il n. I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
+[^61]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^62]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^63]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^64]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^65]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^66]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^67]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^68]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^69]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^70]: Nuovo testo giusta la cifra I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
+[^71]: Nuovo testo giusta la cifra I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
 [^72]: RS 443.113
-[^73]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^74]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^75]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^76]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^77]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^78]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^73]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^74]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^75]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^76]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^77]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^78]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^79]: RS 443.113
-[^80]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^81]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^82]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^83]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^80]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^81]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^82]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^83]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^84]: RS 443.113
-[^85]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^86]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^87]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^88]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^89]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^90]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^85]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^86]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^87]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^88]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^89]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^90]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
 [^91]: RS 443.113
-[^92]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^93]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^94]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^95]: Introdotta dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^92]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^93]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^94]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^95]: Introdotta dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
 [^96]: RS 443.113
-[^97]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^98]: Introdotto dal n. I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
+[^97]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^98]: Introdotto dalla cifra I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
 [^99]: RS 443.113
-[^100]: Nuovo testo giusta il n. I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
-[^101]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
-[^102]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^103]: Nuovo testo giusta il n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^104]: Introdotto dal n. I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
-[^105]: Introdotto dal n. I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
-[^106]: Abrogato dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5985).
-[^107]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^100]: Nuovo testo giusta la cifra I dell’O del DFI dell’8 giu. 2018, in vigore dal 1° lug. 2018 (RU 2018 2353).
+[^101]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^102]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^103]: Nuovo testo giusta la cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^104]: Introdotto dalla cifra I dell’O del DFI del 18 feb. 2022, in vigore dal 1° gen. 2022 (RU 2022 136).
+[^105]: Introdotto dalla cifra I dell’O del DFI del 19 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 847).
+[^106]: Abrogato dalla cifra I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5985).
+[^107]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5985).
+[^108]: Introdotto dalla cifra I dell’O del DFI del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 762).

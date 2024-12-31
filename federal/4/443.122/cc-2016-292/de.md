@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/292"
 title: "Verordnung des EDI vom 21. April 2016 über die Förderung der internationalen Präsenz des Schweizer Filmschaffens und die MEDIA-Ersatz-Massnahmen (IPFiV)"
 short: "IPFiV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2016-292-20230101-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/292/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-292-20250101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI über die Förderung der internationalen Präsenz <br>des Sch
 
 (IPFiV)
 
-vom 21. April 2016 (Stand am 1. Januar 2023)
+vom 21. April 2016 (Stand am 1. Januar 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -1246,6 +1246,8 @@ Die Berechnung der Gutschriften der erfolgsabhängigen Verleihförderung (Art. 5
 
 <sup>3</sup> Die Anhänge gelten bis zum 31. Dezember 2024.[^108]
 
+<sup>4</sup> Die Geltungsdauer der Anhänge wird bis zum 31. Dezember 2025 verlängert.[^109]
+
 Anhang 1
 
 (Art. 4 Abs. 2 und 26 Abs. 2)
@@ -1487,3 +1489,4 @@ Anhang 3
 [^106]: Eingefügt durch Ziff. I der V des EDI vom 19. Dez. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 847).
 [^107]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5985).
 [^108]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5985).
+[^109]: Eingefügt durch Ziff. I der V des EDI vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 762).
