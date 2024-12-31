@@ -3,27 +3,29 @@ jurisdiction: "GL"
 number: "IX C/1/2"
 title: "Verordnung zum Tourismusentwicklungsgesetz"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20C/1/2/versions/1529/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20C/1/2/versions/2517/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7105"
 format: "lexwork"
 ---
 
 IX C/1/2
 
-Verordnung zum Tourismusentwicklungsgesetz
+Verordnung zum Tourismusentwicklungsgesetz \*
 
-Vom 20.11.2007 (Stand 01.09.2014)
+(Tourismusentwicklungsverordnung, TEV)
+
+Vom 20.11.2007 (Stand 01.01.2025)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 15 des Gesetzes vom 6. Mai 2007 zur Entwicklung des Tourismus (Tourismusentwicklungsgesetz, TEG)[^1],
+gestützt auf Artikel 99 Absatz 1 Buchstabe b der Verfassung des Kantons Glarus[^1], Artikel 2d Absatz 2 sowie Artikel 15 Absatz 4 des Tourismusentwicklungsgesetzes (TEG)[^2], \*
 
 verordnet:
 
 # 1. Allgemeines
 
-###### Art. 1 Beirat zur Entwicklung des Tourismus
+###### Art. 1 Beirat \*
 
 <sup>1</sup> Der Regierungsrat bestellt einen Beirat zur Entwicklung des Tourismus.
 
@@ -33,7 +35,9 @@ verordnet:
 
 ###### Art. 2 Kantonale Verwaltungsbehörde
 
-<sup>1</sup> Zuständige kantonale Verwaltungsbehörde im Sinne von Artikel 4 Absatz 2 und Artikel 9 Buchstabe a des Gesetzes ist das Departement Volkswirtschaft und Inneres (Departement).
+<sup>1</sup> Zuständige kantonale Verwaltungsbehörde im Sinne von Artikel 4 Absatz 2 und Artikel 9 Absatz 1 Buchstabe a des Gesetzes ist das Departement Volkswirtschaft und Inneres (Departement). \*
+
+<sup>2</sup> Die Kontaktstelle für Wirtschaft ist Vollzugsbehörde, soweit das Gesetz oder diese Verordnung nichts anderes bestimmen. \*
 
 ###### Art. 3 Mitgliedschaften
 
@@ -41,15 +45,63 @@ verordnet:
 
 <sup>2</sup> Das Departement entscheidet über Mitgliedschaft und Beiträge im Rahmen seiner Ausgabenkompetenzen und des Budgets.
 
+# 1a Förderung einer Tourismusorganisation \*
+
+###### Art. 3a \* Prüfung und Entscheid
+
+<sup>1</sup> Das vollständige Gesuch ist spätestens sechs Monate vor Ablauf der bestehenden Leistungsvereinbarung beim zuständigen Departement einzureichen.
+
+<sup>2</sup> Der Regierungsrat entscheidet über die eingereichten Gesuche. Er kann zur Beurteilung des Gesuches die Gemeinden, touristische Leistungsträger und den Beirat anhören.
+
+<sup>3</sup> Das Gesuch umfasst mindestens eine Strategie zur Erfüllung des Auftrags, einen Businessplan und eine Mehrjahresplanung. Die Planung beinhaltet mindestens:
+
+- a. die Definition von Schlüsselkennzahlen und Planwerten;
+- b. Schlüsselprojekte;
+- c. das Controlling der eigenen Tätigkeiten und Aktivitäten für die operativen und strategischen Zielsetzungen.
+
+<sup>4</sup> Es können weitere Unterlagen eingefordert werden.
+
+###### Art. 3b \* Leistungsvereinbarung
+
+<sup>1</sup> Der Regierungsrat definiert zusammen mit der Tourismusorganisation die Bestandteile der Leistungsvereinbarung. Er kann hierzu die Gemeinden und touristischen Leistungsträger in geeigneter Form anhören.
+
+<sup>2</sup> Sie umfasst mindestens nachfolgende Aufgaben und Ziele:
+
+- a. die strategische Führung, Kommunikation und Vermarktung der Destination und der Dachmarke Glarnerland;
+- b. die Steigerung der Wertschöpfung, der Logiernächte und des Bekanntheitsgrads des Glarnerlands;
+- c. die Bündelung, Vermarktung und Qualitätssicherung der Angebotspalette;
+- d. mögliche Mitarbeit bei Auf- und Ausbau von Produkten, Angeboten und Dienstleistungen in den Bereichen Freizeit und Tourismus;
+- e. die Kommunikation nach innen (Tourismusverständnis).
+
+###### Art. 3c \* Leistungs- und Wirksamkeitsnachweis
+
+<sup>1</sup> Der Regierungsrat legt zusammen mit der Tourismusorganisation die Kriterien und Bestandteile sowie das Verfahren des Leistungs- und Wirksamkeitsnachweises in der Leistungsvereinbarung fest.
+
+<sup>2</sup> Die Tourismusorganisation hat den Leistungs- und Wirksamkeitsnachweis mindestens einmal pro Jahr beim zuständigen Departement einzureichen.
+
+###### Art. 3d \* Neuausschreibung
+
+<sup>1</sup> Bei Nichtverlängerung der Leistungsvereinbarung oder ausserordentlicher Kündigung wird öffentlich zur Einreichung neuer Gesuche eingeladen.
+
 # 2. Finanzhilfen
 
 ###### Art. 4 Gesuchsunterlagen
 
-<sup>1</sup> Das Departement legt fest, welche notwendigen Unterlagen (Pläne, Kostenvoranschlag, Umweltverträglichkeitsprüfung, Baubeschrieb, Finanzierungsnachweis usw.) zur Behandlung der Beitragsgesuche eingereicht werden müssen.
+<sup>1</sup> Dem Gesuch sind namentlich beizulegen: \*
+
+- a. \* Projektbeschrieb;
+- b. \* Businessplan;
+- c. \* Planerfolgsrechnung;
+- d. \* detaillierte Kostenzusammenstellung;
+- e. \* Finanzierungsnachweis.
+
+<sup>2</sup> Die Kontaktstelle für Wirtschaft kann weitere Unterlagen verlangen oder auf einzelne verzichten. \*
 
 ###### Art. 5 Prüfung und Entscheid
 
-<sup>1</sup> Das Departement prüft die Gesuche, holt Mitberichte ein und unterbreitet sie dem Beirat. \*
+<sup>1</sup> Die Kontaktstelle für Wirtschaft prüft die Gesuche, holt Mitberichte ein und unterbreitet sie dem Beirat. \*
+
+<sup>1<sup>bis</sup></sup> Die Gesuche um Finanzhilfen müssen vor Projektumsetzung respektive vor dem Baubeginn gestellt worden sein. Das Departement bestimmt die Eingabefristen. \*
 
 <sup>2</sup> Der Beirat tagt in der Regel einmal pro Quartal. Er stellt Antrag an den Regierungsrat.
 
@@ -57,37 +109,51 @@ verordnet:
 
 ###### Art. 6 Ausschluss
 
-<sup>1</sup> An Vorhaben mit weniger als 20'000 Franken Gesamtkosten wird keine Finanzhilfe gewährt (Art. 8 Bst. d TEG).
+<sup>1</sup> An Vorhaben mit weniger als 20'000 Franken Gesamtkosten wird keine Finanzhilfe gewährt (Art. 8 Abs. 1 Bst. d TEG). \*
 
 ###### Art. 7 Auszahlung von Beiträgen
 
-<sup>1</sup> Das Departement erstellt allfällige Leistungsvereinbarungen und Verträge und zahlt die gewährten Finanzhilfen aus.
+<sup>1</sup> Das Departement erstellt allfällige Leistungsvereinbarungen und Verträge und gibt die gewährten Finanzhilfen zur Auszahlung frei. \*
 
-<sup>2</sup> Die Beitragsempfänger haben dem Departement eine Schlussabrechnung einzureichen.
+<sup>2</sup> Die Auszahlung der gewährten Finanzhilfen erfolgt bei Projekten und Veranstaltungen grundsätzlich nach Vorlage der Schlussabrechnung. \*
 
-# 3. Kurtaxe und Tourismusförderungsabgabe
+<sup>3</sup> In begründeten Fällen kann die Auszahlung für bereits angefallene Kosten nach einem gutheissenden Entscheid vor Projekt- oder Veranstaltungsabschluss erfolgen. \*
 
-###### Art. 8 Kurtaxen
+###### Art. 7a \* Kontrolle
 
-<sup>1</sup> Die Höchstpauschale, die von Eigentümern und Eigentümerinnen und Dauermietenden von Ferienhäusern und Ferienwohnungen, Wohnzelten, Mobilhomes und dergleichen erhoben werden darf, beträgt pro Jahr 360 Franken. \*
+<sup>1</sup> Die Kontaktstelle für Wirtschaft kontrolliert mit geeigneten Massnahmen die Verwendung der geleisteten Finanzhilfen.
 
-<sup>2</sup> Die Tageshöchsttaxe für Gäste darf 4 Franken nicht übersteigen.
+###### Art. 7b \* Mitwirkungspflichten
 
-###### Art. 9 Dauermietende \*
+<sup>1</sup> Massgebliche Projektänderungen nach Gesucheinreichung oder nach erfolgtem Entscheid über die Finanzhilfe sind der Kontaktstelle für Wirtschaft unverzüglich mitzuteilen.
 
-<sup>1</sup> Als dauermietend gilt, wer einen Mietvertrag über mindestens drei aufeinander folgende Monate abgeschlossen hat. \*
+<sup>2</sup> Die Gesuchstellenden sind verpflichtet, der Kontaktstelle für Wirtschaft nach Umsetzung ihres Projektes Auskunft über das Erreichte zu erteilen.
+
+<sup>3</sup> Die Gesuchstellenden gewähren der Kontaktstelle für Wirtschaft auf Nachfrage Zugang zu den für das Controlling notwendigen Unterlagen.
+
+# 3. Kurtaxe \*
+
+###### Art. 8 \* …
+
+###### Art. 9 Pauschalen bei Dauermiete \*
+
+<sup>1</sup> Als dauermietend im Sinne von Artikel 15 Absatz 3 TEG gilt, wer einen Mietvertrag über mindestens drei aufeinander folgende Monate abgeschlossen hat. \*
 
 <sup>2</sup> Falls mehrere Dauermietende innerhalb eines Jahres für jeweils mehr als drei Monate dasselbe Objekt mieten, sind alle verpflichtet, Pauschalen zu bezahlen. \*
 
-<sup>3</sup> Soweit das Überlassen länger als einen Monat dauert, können die kommunalen Regelungen Pauschalen vorsehen (Art. 12 Abs. 1 und 15 Abs. 4 TEG).
+<sup>3</sup> Soweit das Überlassen länger als einen Monat dauert, können die kommunalen Regelungen Pauschalen vorsehen (Art. 15 Abs. 4 TEG). \*
+
+###### Art. 9a \* Pauschalen für Stellplätze
+
+<sup>1</sup> Die Gemeinden können für Wohnmobil-Stellplätze und dergleichen Pauschalen von maximal sechs Franken pro Stellplatz und Belegungstag festlegen (Art. 15 Abs. 4 TEG).
 
 ###### Art. 10 Familienangehörige
 
-<sup>1</sup> Als Familienangehörige (Art. 15 Abs. 3 TEG) des Beherbergers oder der Beherbergerin gelten Eltern und Kinder, Stiefkinder, Ehegatte oder Ehegattin, eingetragener Partner oder eingetragene Partnerin sowie Konkubinatspartner oder -partnerin, voll- und halbbürtige Geschwister, Grosseltern und Enkelkinder.
+<sup>1</sup> Als Familienangehörige der beherbergenden Person gelten Eltern und Kinder, Stiefkinder, Ehegattin oder Ehegatte, eingetragene Partnerin oder eingetragener Partner sowie Konkubinatspartnerin oder -partner, voll- und halbbürtige Geschwister, Grosseltern und Enkelkinder (Art. 15 Abs. 3 TEG). \*
 
 ###### Art. 11 Veranlagung und Bezug
 
-<sup>1</sup> Die Gemeinden werden im Sinne von Artikel 12 TEG mit dem Vollzug beauftragt. \*
+<sup>1</sup> Die Gemeinden werden mit dem Vollzug beauftragt (Art. 12 Abs. 1 TEG). \*
 
 <sup>2</sup> Als Grundlage für die Veranlagung dienen die vom Kanton abgegebenen Meldeformulare oder entsprechende Formulare der Gemeinden.
 
@@ -97,9 +163,7 @@ verordnet:
 
 <sup>2</sup> Die Gemeinden legen die Meldetermine fest.
 
-###### Art. 13 Bezahlung
-
-<sup>1</sup> Die Kurtaxen und die Tourismusförderungsabgaben sind nach den Bestimmungen der Gemeinde an diese oder an die von ihr beauftragte Tourismusorganisation abzuliefern.
+###### Art. 13 \* …
 
 ###### Art. 14 Amtliche Veranlagung
 
@@ -128,19 +192,88 @@ SBE X/6 385
 | 22.04.2014 | 01.09.2014 | Art. 9 Abs. 2 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 11 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 14 Abs. 1 | geändert | SBE 2014 26 |
+| 05.11.2024 | 01.01.2025 | Erlasstitel | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Ingress | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 1 | Sachüberschrift geänd. | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 2 Abs. 1 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 2 Abs. 2 | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Titel 1a | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 3a | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 3b | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 3c | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 3d | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 4 Abs. 1 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 4 Abs. 1, a. | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 4 Abs. 1, b. | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 4 Abs. 1, c. | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 4 Abs. 1, d. | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 4 Abs. 1, e. | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 4 Abs. 2 | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 5 Abs. 1 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 5 Abs. 1<sup>bis</sup> | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 6 Abs. 1 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 7 Abs. 1 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 7 Abs. 2 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 7 Abs. 3 | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 7a | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 7b | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Titel 3. | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 8 | aufgehoben | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 9 | Sachüberschrift geänd. | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 9 Abs. 1 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 9 Abs. 3 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 9a | eingefügt | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 10 Abs. 1 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 11 Abs. 1 | geändert | SBE 2024 37 |
+| 05.11.2024 | 01.01.2025 | Art. 13 | aufgehoben | SBE 2024 37 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2007 | 01.01.2008 | Erstfassung | SBE X/6 385 |
+| Erlasstitel | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Ingress | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 1 | 05.11.2024 | 01.01.2025 | Sachüberschrift geänd. | SBE 2024 37 |
 | Art. 1 Abs. 3 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 2 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 2 Abs. 2 | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Titel 1a | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 3a | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 3b | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 3c | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 3d | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 4 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 4 Abs. 1, a. | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 4 Abs. 1, b. | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 4 Abs. 1, c. | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 4 Abs. 1, d. | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 4 Abs. 1, e. | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 4 Abs. 2 | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
 | Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 5 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 5 Abs. 1<sup>bis</sup> | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 6 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 7 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 7 Abs. 2 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 7 Abs. 3 | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 7a | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 7b | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Titel 3. | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 8 | 05.11.2024 | 01.01.2025 | aufgehoben | SBE 2024 37 |
 | Art. 8 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 9 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 9 | 05.11.2024 | 01.01.2025 | Sachüberschrift geänd. | SBE 2024 37 |
 | Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 9 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
 | Art. 9 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 9 Abs. 3 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 9a | 05.11.2024 | 01.01.2025 | eingefügt | SBE 2024 37 |
+| Art. 10 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
 | Art. 11 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 11 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | SBE 2024 37 |
+| Art. 13 | 05.11.2024 | 01.01.2025 | aufgehoben | SBE 2024 37 |
 | Art. 14 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
-[^1]: GS IX C/1/1
+[^1]: GS I A/1/1
+[^2]: GS IX C/1/1
