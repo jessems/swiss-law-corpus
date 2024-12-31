@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.405"
 title: "Richtlinien zur Freiwilligenarbeit"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/181.405-115.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/181.405-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23968"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -154,15 +154,7 @@ Die Freiwilligen unterstehen hinsichtlich ihrer Tätigkeit der Schweigepflicht g
 
 ###### § 20a[^8] d. Privatauszug und Sonderprivatauszug
 
-<sup>1</sup> Volljährige Freiwillige, die regelmässig mit Minderjährigen oder anderen besonders schutzbedürftigen Personen tätig sind, reichen dem personalverantwortlichen Mitglied der Kirchenpflege oder der von der Kirchenpflege bezeichneten Person vor Aufnahme ihrer Tätigkeit und jeweils auf Beginn der Amtsdauer der Pfarrerinnen und Pfarrer einen Privatauszug und einen Sonderprivatauszug aus dem Strafregister ein.
-
-<sup>2</sup> Der Privatauszug und der Sonderprivatauszug gemäss Abs. 1 dürfen nicht älter als ein Jahr sein.
-
-<sup>3</sup> Die Verpflichtung gemäss Abs. 1 entfällt, wenn sich beim personalverantwortlichen Mitglied der Kirchenpflege oder bei der von der Kirchenpflege bezeichneten Person ein Privatauszug und ein Sonderprivatauszug finden, die nicht älter als zwei Jahre sind.
-
-<sup>4</sup> Die Kirchenpflege kann Freiwillige in begründeten Fällen jederzeit verpflichten, einen aktuellen Privat- und Sonderprivatauszug einzureichen.
-
-<sup>5</sup> Die Kirchgemeinde trägt die Kosten des Privatauszugs und des Sonderprivatauszugs, den Freiwillige gemäss Abs. 1 und 4 einzureichen haben.
+Die Kirchgemeinde trägt die Kosten des Privatauszugs und des Sonderprivatauszugs, den Freiwillige gemäss § 87 b der Personalverordnung[^6] einzureichen haben.
 
 # D. Schlussbestimmung
 
@@ -177,4 +169,5 @@ Diese Richtlinien treten am 1. April 2014 in Kraft.
 [^5]: Fassung gemäss B vom 25. August 2021 (OS 76, 469; ABl 2021-09-03). In Kraft seit 1. Januar 2022.
 [^6]: LS 181.40.
 [^7]: LS 181.401.
-[^8]: Eingefügt durch B vom 25. August 2021 (OS 76, 469; ABl 2021-09-03). In Kraft seit 1. Januar 2022.
+[^8]: Fassung gemäss B vom 12. Juni 2024 (OS 79, 391; ABl 2024-06-28). In Kraft seit 1. Januar 2025.
+[^9]: Eingefügt durch B vom 25. August 2021 (OS 76, 469; ABl 2021-09-03). In Kraft seit 1. Januar 2022.
