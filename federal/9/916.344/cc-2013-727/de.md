@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/727"
 title: "Verordnung vom 23. Oktober 2013 über Höchstbestände in der Fleisch- und Eierproduktion (Höchstbestandesverordnung, HBV)"
 short: "HBV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2013-727-20240101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2013-727-20250101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Höchstbestände in der Fleisch- und Eierproduktion
 
 (Höchstbestandesverordnung, HBV)
 
-vom 23. Oktober 2013 (Stand am 1. Januar 2024)
+vom 23. Oktober 2013 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -55,8 +55,9 @@ Betriebe müssen folgende Höchstbestände einhalten:
   - 5. 18 000 Legehennen über 18 Wochen alt,
   - 6. 9 000 Masttruten bis zum 42. Masttag (Trutenvormast),
   - 7. 4 500 Masttruten ab dem 43. Masttag (Trutenausmast);
-- c. bei Tieren der Rindergattung:
-- 300 Mastkälber, die mit Vollmilch oder Milchersatz gemästet werden.
+- c.
+  bei Tieren der Rindergattung:
+  - 300 Mastkälber, die mit Vollmilch oder Milchersatz gemästet werden.
 
 <sup>2</sup> In der Poulet- und Trutenmast zählen auch der Einstalltag und der Ausstalltag als Masttage.
 
@@ -97,41 +98,42 @@ Die Bewilligung gilt für 15 Jahre. Reicht der Bewirtschafter oder die Bewirtsch
 
 Ein Entzug der Bewilligung ist jederzeit möglich, wenn Vorschriften des Tier- oder Gewässerschutzes missachtet und die Missstände nicht innert der vom BLW gesetzten Frist behoben werden.
 
-# 4. Abschnitt: Betriebe mit Schweinehaltung, die Nebenprodukte von Milch- und Lebensmittelverarbeitungsbetrieben verwerten, sowie Betriebe mit Versuchs- und Forschungstätigkeit
+# 4. Abschnitt: Betriebe mit Schweinehaltung, die Nebenprodukte von Milch- und Lebensmittelverarbeitungsbetrieben oder Lebensmittelabfälle verwerten, sowie Betriebe mit Versuchs- und Forschungstätigkeit [^6]
 
-###### Art. 10 Zulässige Bestände für Betriebe mit Schweinehaltung, die <br>Nebenprodukte von Milch- und Lebensmittelverarbeitungsbetrieben verwerten
+###### Art. 10[^7] Zulässige Bestände für Betriebe mit Schweinehaltung, die Nebenprodukte von Milch- und Lebensmittelverarbeitungsbetrieben oder Lebensmittelabfälle verwerten
 
 <sup>1</sup>
 
-Das BLW bewilligt Betrieben mit Schweinehaltung, die Nebenprodukte von Milch- oder Lebensmittelverarbeitungsbetrieben verwerten, auf Gesuch hin höhere Bestände als diejenigen nach Artikel 2, wenn sie im Durchschnitt eines Jahres:
+Das BLW bewilligt Betrieben mit Schweinehaltung, die im Anhang genannte Nebenprodukte aus der Milch- und Lebensmittelverarbeitung oder Lebensmittelabfälle verwerten, auf Gesuch hin höhere Bestände als diejenigen nach Artikel 2, wenn eine der folgenden Voraussetzungen erfüllt ist:
 
-- a. mindestens 25 Prozent des Energiebedarfs der Schweine mit Nebenprodukten aus der Milchverarbeitung decken;
-- b. mindestens 40 Prozent des Energiebedarfs der Schweine mit Lebensmittelnebenprodukten decken, die nicht aus der Milchverarbeitung stammen; oder
-- c. mindestens 40 Prozent des Energiebedarfs der Schweine mit Nebenprodukten aus der Milchverarbeitung sowie mit Lebensmittelnebenprodukten, die nicht aus der Milchverarbeitung stammen, decken.
+- a. Mindestens 25 Prozent des Energiebedarfs der Schweine wird im Durchschnitt eines Jahres mit Nebenprodukten aus der Milchverarbeitung gedeckt.
+- b. Wird der Energiebedarf zu weniger als 25 Prozent mit Nebenprodukten aus der Milchverarbeitung gedeckt, so wird mindestens 40 Prozent des Energiebedarfs mit Nebenprodukten oder Lebensmittelabfällen gedeckt.
 
 <sup>2</sup>
 
 Die Bewilligung wird nur erteilt, wenn:
 
-- a. der Kanton, auf dessen Gebiet die Nebenprodukte anfallen, schriftlich bestätigt, dass die Entsorgungsaufgabe im öffentlichen Interesse liegt und von regionaler Bedeutung ist;
-- b. der Milch- oder Lebensmittelverarbeitungsbetrieb, von dem die Nebenprodukte stammen, in einer Fahrdistanz von höchstens 75 km liegt;
-- c. die Nebenprodukte bisher nicht von anderen Betrieben übernommen wurden oder diese nicht bereit sind, die Nebenprodukte weiterhin zu übernehmen;
-- d. die Abnahme der Nebenprodukte in einem schriftlichen Vertrag zwischen dem Gesuchsteller oder der Gesuchstellerin und dem Milch- oder Lebensmittelverarbeitungsbetrieb, von dem die Nebenprodukte stammen, vereinbart ist; der Vertrag muss Angaben zum Gehalt der Nebenprodukte und der Menge der pro Jahr verwerteten Nebenprodukte beinhalten;
+- a. der Kanton, auf dessen Gebiet die Nebenprodukte oder Lebensmittelabfälle anfallen, schriftlich bestätigt, dass die Entsorgungsaufgabe im öffentlichen Interesse liegt und von regionaler Bedeutung ist;
+- b. der Betrieb, von dem die Nebenprodukte oder Lebensmittelabfälle stammen, in einer Fahrdistanz von höchstens 100 km liegt;
+- c. die Nebenprodukte oder Lebensmittelabfälle noch nicht von anderen Betrieben übernommen wurden oder nicht mehr von anderen Betrieben übernommen werden;
+- d. die Abnahme der Nebenprodukte oder Lebensmittelabfälle in einem schriftlichen Vertrag zwischen dem Gesuchsteller oder der Gesuchstellerin und dem Betrieb, von dem die zu verfütternden Nebenprodukte oder Lebensmittelabfälle stammen, vereinbart ist; der Vertrag muss Angaben zum Gehalt der Nebenprodukte oder Lebensmittelabfälle und der Menge der pro Jahr verwerteten Nebenprodukte oder Lebensmittelabfälle enthalten;
 - e. der Gesuchsteller oder die Gesuchstellerin neben Schweinen keine anderen Tiere hält, für die diese Verordnung gilt, es sei denn, die Tiere werden als Nutztiere für den ausschliesslich persönlichen Gebrauch oder als Heimtiere gehalten;
 - f.
   der Kanton, in dem die Produktionsstätte liegt, schriftlich bestätigt, dass:
   - 1. mit den bestehenden Beständen die Tierschutzvorschriften erfüllt sind, und
   - 2. mit den beantragten Beständen die Gewässervorschriften eingehalten werden können.
 
-<sup>3</sup> Das BLW erteilt die Bewilligung entsprechend der Menge der verwerteten Nebenprodukte.
+<sup>3</sup> Das BLW erteilt die Bewilligung entsprechend den Mengen an Nebenprodukten und Lebensmittelabfällen, deren Übernahme vertraglich vereinbart ist.
 
-###### Art. 11 Liste der Nebenprodukte
+###### Art. 11 Liste der Nebenprodukte und Lebensmittelabfälle sowie anrechenbarer Energiegehalt[^8]
 
-<sup>1</sup> Die Nebenprodukte von Milch- oder Lebensmittelverarbeitungsbetrieben, die für die Erteilung einer Bewilligung nach Artikel 10 berücksichtigt werden, sind im Anhang aufgeführt.
+<sup>1</sup> Die Nebenprodukte und Lebensmittelabfälle, die für die Erteilung einer Bewilligung nach Artikel 10 berücksichtigt werden, sind im Anhang aufgeführt.[^9]
+
+<sup>1bis</sup> Für die Berechnung des Umfangs, in dem die Nebenprodukte und Lebensmittelabfälle den Energiebedarf der Schweine decken, wird höchstens der im Anhang angegebene Energiegehalt berücksichtigt.[^10]
 
 <sup>2</sup>
 
-Das BLW kann den Anhang ändern. Es nimmt Nebenprodukte in den Anhang auf, wenn diese die folgenden Anforderungen erfüllen:
+Das BLW nimmt Nebenprodukte und Lebensmittelabfälle in den Anhang auf, wenn diese die folgenden Anforderungen erfüllen:[^11]
 
 - a. Sie werden nicht eigens für die Fütterung von Schweinen hergestellt.
 - b. Sie sind stark wasserhaltig und verderben ohne Konservierungszusatz innerhalb von höchstens 30 Tagen.
@@ -141,7 +143,14 @@ Das BLW kann den Anhang ändern. Es nimmt Nebenprodukte in den Anhang auf, wenn 
 
 ###### Art. 12 Zulässige Bestände für Betriebe mit Versuchs- und <br>Forschungstätigkeit
 
-<sup>1</sup> Das BLW bewilligt den Versuchsbetrieben des Bundes und den landwirtschaftlichen Forschungsanstalten des Bundes, dem Aviforum in Zollikofen sowie der Mast- und Schlachtleistungsprüfungsanstalt in Sempach auf Gesuch hin höhere Bestände als diejenigen nach Artikel 2, soweit dies zur Durchführung der Versuche und Prüfungen erforderlich ist.
+<sup>1</sup> Das BLW bewilligt der landwirtschaftlichen Forschungsanstalt des Bundes und den Versuchsbetrieben auf Gesuch hin höhere Bestände als diejenigen nach Artikel 2, soweit dies zur Durchführung der Versuche erforderlich ist.[^12]
+
+<sup>1bis</sup>
+
+Den Versuchsbetrieben wird die Bewilligung erteilt, wenn sie nachweisen, dass:
+
+- a. ihre Versuchstätigkeit auf einer wissenschaftlichen Grundlage basiert; und
+- b. sie die Versuchsergebnisse zur Unterstützung der Schweizer Tierproduktion einsetzten.[^13]
 
 <sup>2</sup>
 
@@ -176,7 +185,7 @@ Ein Entzug der Bewilligung ist jederzeit möglich, wenn Vorschriften des Tier- o
 
 ###### Art. 18
 
-<sup>1</sup> Betriebe, die im Jahr 1994 Beiträge nach der Betriebs-Stilllegungsverordnung vom 13. Januar 1993[^6] erhalten haben, dürfen während 20 Jahren nach dem Abbau der Bestände oder der Stilllegung der Produktion, die Bestände nur aufstocken beziehungsweise die Produktion nur wieder aufnehmen, wenn das BLW dies bewilligt hat.
+<sup>1</sup> Betriebe, die im Jahr 1994 Beiträge nach der Betriebs-Stilllegungsverordnung vom 13. Januar 1993[^14] erhalten haben, dürfen während 20 Jahren nach dem Abbau der Bestände oder der Stilllegung der Produktion, die Bestände nur aufstocken beziehungsweise die Produktion nur wieder aufnehmen, wenn das BLW dies bewilligt hat.
 
 <sup>2</sup> Das BLW kann eine Bewilligung zur Wiederaufstockung der Bestände oder zur Wiederaufnahme der Produktion erteilen, sobald der bei der Stilllegung ausgerichtete Beitrag für die Baukonstruktion anteilsmässig zurückerstattet ist. Dabei werden pro Jahr, das seit der Auszahlung des Beitrages vergangen ist, 5 Prozent erlassen.
 
@@ -218,7 +227,7 @@ Die Abgabe beträgt pro Jahr je zu viel gehaltenes Tier:
 
 # 7. Abschnitt: Bewilligung von Neu- und Umbauten
 
-###### Art. 21[^7]
+###### Art. 21[^15]
 
 Die zuständigen kantonalen Behörden dürfen Neu- und Umbauten für Bestände, die die Bestände nach den Artikeln 2 und 3 oder, bei einer Betriebsgemeinschaft oder einer Betriebszweiggemeinschaft, jene nach Artikel 4 übersteigen, nur soweit bewilligen, als das BLW vorgängig gestützt auf Artikel 5, 10 oder 12 höhere Bestände bewilligt hat.
 
@@ -232,11 +241,11 @@ Die zuständigen kantonalen Behörden dürfen Neu- und Umbauten für Bestände, 
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
-Die Höchstbestandesverordnung vom 26. November 2003<sup>[^8]</sup> wird aufgehoben.
+Die Höchstbestandesverordnung vom 26. November 2003<sup>[^16]</sup> wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen
 
-<sup>1</sup> Die Ausnahmebewilligungen von Betrieben, die aufgrund der Verfütterung von Schlacht- und Metzgereinebenprodukten sowie Speiseresten gestützt auf die Höchstbestandesverordnung vom 26. November 2003[^9] Bestände halten dürfen, die höher sind als diejenigen nach Artikel 2, bleiben bis zu ihrem Ablauf gültig.
+<sup>1</sup> Die Ausnahmebewilligungen von Betrieben, die aufgrund der Verfütterung von Schlacht- und Metzgereinebenprodukten sowie Speiseresten gestützt auf die Höchstbestandesverordnung vom 26. November 2003[^17] Bestände halten dürfen, die höher sind als diejenigen nach Artikel 2, bleiben bis zu ihrem Ablauf gültig.
 
 <sup>2</sup> Betriebe, die aufgrund des Verbots der Fütterung von Schlacht- und Metzgereinebenprodukten sowie Speiseresten nicht genügend Lebensmittelnebenprodukte gemäss Anhang für die Erteilung einer neuen Bewilligung für die bisherigen Bestände beschaffen können, müssen die Bestände bis zum 31. Dezember 2015 auf die Bestände nach den Artikeln 2 und 3 oder auf die Limiten einer neuen Bewilligung abbauen.
 
@@ -248,11 +257,11 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 Anhang
 
-(Art. 11 und 24 Abs. 2)
+(Art. 11)
 
-# Liste der Lebensmittelnebenprodukte nach Artikel 11
+# Liste der Nebenprodukte und Lebensmittelabfälle <br>nach Artikel 11
 
-| Bezeichnung |  | Nebenprodukt der … | TS <br>(g/kg) | VES<br>(MJ/kg) |
+| Bezeichnung | Nebenprodukt der … | Trocken<br>substanz <br>(g/kg) | Maximal berücksichtigter Energiegehalt<br>(MJ VES/kg) |  |
 |---|---|---|---|---|
 | 1. Nebenprodukte der Milchverarbeitung: |  |  |  |  |
 | 1.1 | Buttermilch | Butterherstellung | 65 | 1,1 |
@@ -269,25 +278,33 @@ Anhang
 |  | – 25 % |  | 250 | 3,7 |
 | 1.6 | Permeat | Proteingewinnung aus <br>Magermilch oder Molke | 40 | 0,6 |
 | 1.7 | Spülmilch | Milchverarbeitung | 80 | 1,6 |
-| 2. Lebensmittelnebenprodukte, die nicht aus der Milchverarbeitung stammen: |  |  |  |  |
-| 2.1 | Weizenstärke flüssig | Stärkeproduktion | 170 | 2,7 |
-| 2.2 | Nebenprodukt der<br>Tofu-Herstellung | Tofu-Herstellung | 200 | 2,6 |
-| 2.3 | Biertreber frisch | Brauerei | 220 | 2.2 |
-| 2.4 | Gemüseabfälle / <br>Gemüseabfallsuppe | Gemüseverarbeitung | 120 | 1,7 |
-| 2.5 | Teige | Herstellung von Teig | 675 | 11.3 |
-| 2.6 | Brotabfälle | Herstellung von Backwaren | 770 | 13.4 |
-| 2.7 | Biskuitabfälle und<br>Bäckereinebenprodukte | Herstellung von Backwaren | 940 | 17.8 |
-| 2.8 | Kartoffelabfälle | Kartoffelverarbeitung | 150 | 1,9 |
-| 2.9 | Hefen | Brauerei/Bäckerei | 100 | 1,4 |
-| 2.10 | Getränkereste mit <br>Milchpermeat | Getränkeherstellung mit<br>Milchpermeat | 100 | 1,7 |
-| TS = Trockensubstanz VES = Verdauliche Energie Schwein |  |  |  |  |
+| 2. Nebenprodukte, die nicht aus der Milchverarbeitung stammen, <br>und Lebensmittelabfälle: |  |  |  |  |
+| 2.1 | Weizenstärke flüssig |  | 170 | 2,7 |
+| 2.2 | Nebenprodukt der<br>Tofu-Herstellung |  | 200 | 2,6 |
+| 2.3 | Biertreber frisch |  | 220 | 2.2 |
+| 2.4 | Gemüseabfälle oder <br>Gemüseabfallsuppe |  | 120 | 1,7 |
+| 2.5 | Teige |  | 675 | 11.3 |
+| 2.6 | Brotabfälle |  | 770 | 13.4 |
+| 2.7 | Biskuitabfälle und<br>Bäckereinebenprodukte |  | 940 | 17.8 |
+| 2.8 | Kartoffelabfälle |  | 150 | 1,9 |
+| 2.9 | Hefen |  | 100 | 1,4 |
+| 2.10 | Getränkereste mit <br>Milchpermeat |  | 100 | 1,7 |
+| VES = Verdauliche Energie Schwein |  |  |  |  |
 
 [^1]: SR 910.1
 [^2]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4571).
 [^3]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 704).
 [^4]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 704).
 [^5]: SR 910.13
-[^6]: [AS 1993 865, 1598 Anhang 2 Ziff. 5; 1994 784. AS 1995 217 Ziff. I 2]
-[^7]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 704).
-[^8]: [AS 2003 4933, 2010 5881, 2011 2407, 2013 679]
-[^9]: AS 2003 4933
+[^6]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 688).
+[^7]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 688).
+[^8]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 688).
+[^9]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 688).
+[^10]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 688).
+[^11]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 688).
+[^12]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 688).
+[^13]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 688).
+[^14]: [AS 1993 865, 1598 Anhang 2 Ziff. 5; 1994 784. AS 1995 217 Ziff. I 2]
+[^15]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 704).
+[^16]: [AS 2003 4933, 2010 5881, 2011 2407, 2013 679]
+[^17]: AS 2003 4933

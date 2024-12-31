@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/727"
 title: "Ordonnance du 23 octobre 2013 sur les effectifs maximums dans la production de viande et d'ufs (Ordonnance sur les effectifs maximums, OEM)"
 short: "OEM"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-727-20240101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/727/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-727-20250101-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les effectifs maximums dans la production de viande<br>et d’
 
 (Ordonnance sur les effectifs maximums, OEM)
 
-du 23 octobre 2013 (État le 1<sup>er</sup> janvier 2024)
+du 23 octobre 2013 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -98,41 +98,42 @@ L’exploitant doit signaler à l’OFAG tout changement des faits pertinents po
 
 Un retrait de l’autorisation est possible en tout temps si les prescriptions en matière de protection des animaux ou de protection des eaux sont violées et qu’il n’est pas remédié aux dysfonctionnements dans le délai imparti par l’OFAG.
 
-# Section 4 Exploitations élevant des porcs qui mettent en valeur les sous-produits issus de la transformation du lait et de la fabrication de denrées alimentaires et exploitations procédant à des essais et à des recherches
+# Section 4 Exploitations élevant des porcs qui mettent en valeur des sous-produits issus de la transformation du lait et de la fabrication de denrées alimentaires des déchets alimentaires et exploitations procédant à des essais et à des recherches[^6]
 
-###### Art. 10 Effectifs autorisés pour les exploitations élevant des porcs qui mettent en valeur des sous-produits issus de la transformation du lait et de la fabrication de denrées alimentaires
+###### Art. 10[^7] Effectifs autorisés pour les exploitations élevant des porcs qui mettent en valeur des sous-produits issus de la transformation du lait et de la fabrication de denrées alimentaires ou des déchets alimentaires
 
 <sup>1</sup>
 
-Sur demande, l’OFAG autorise des effectifs plus élevés que ceux qui sont prévus à l’art. 2 aux exploitations élevant des porcs qui mettent en valeur les sous-produits issus de la transformation du lait ou de la fabrication de denrées alimentaires, à condition que, chaque année en moyenne:
+Sur demande, l’OFAG autorise des effectifs plus élevés que ceux prévus à l’art. 2 aux exploitations élevant des porcs qui mettent en valeur des sous-produits figurant dans la liste en annexe, issus de la transformation du lait et de la fabrication de denrées alimentaires, ou des déchets alimentaires, à condition que l’une des conditions suivantes soit remplie:
 
-- a. 25 % au moins des besoins énergétiques des porcs soient couverts grâce à des sous-produits issus de la transformation du lait;
-- b. 40 % au moins des besoins énergétiques des porcs soient couverts grâce à des sous-produits alimentaires non issus de la transformation du lait; ou
-- c. les sous-produits, issus ou non de la transformation du lait, soient utilisés pour l’alimentation des porcs et couvrent au moins 40 % des besoins énergétiques des porcs.
+- a. 25 % au moins des besoins énergétiques des porcs sont couverts en moyenne annuelle grâce à des sous-produits issus de la transformation du lait;
+- b. si moins de 25 % des besoins énergétiques des porcs sont couverts grâce à des sous-produits issus de la transformation du lait, 40 % au moins des besoins énergétiques sont couverts grâce à des sous-produits ou des déchets alimentaires.
 
 <sup>2</sup>
 
-L’autorisation n’est accordée que si:
+L’autorisation n’est accordée que si les conditions suivantes sont réunies:
 
-- a. le canton sur le territoire duquel les sous-produits sont créés atteste par écrit que l’élimination de ces sous-produits est une tâche d’utilité publique d’importance régionale;
-- b. la distance de l’entreprise de transformation du lait ou de fabrication de denrées alimentaires d’où sont issus les sous-produits est de 75 km au plus, par la route;
-- c. les sous-produits n’ont pas déjà été pris en charge par d’autres exploitations existantes ou ces dernières ne sont pas en mesure de continuer à les prendre en charge;
-- d. l’acquisition des sous-produits est garantie par un contrat écrit entre le demandeur et l’entreprise de transformation du lait ou de fabrication de denrées alimentaires d’où sont issus les sous-produits; le contrat doit comprendre des indications sur la teneur des sous-produits et la quantité de sous-produits mis en valeur par année;
+- a. le canton sur le territoire duquel les sous-produits ou les déchets alimentaires sont créés atteste par écrit que leur élimination est une tâche d’utilité publique d’importance régionale;
+- b. la distance de l’entreprise d’où sont issus les sous-produits ou les déchets alimentaires est de 100 km au plus, par la route;
+- c. les sous-produits ou les déchets alimentaires n’ont pas encore été pris en charge ou ne sont plus pris en charge par d’autres exploitations;
+- d. l’acquisition des sous-produits ou des déchets alimentaires est garantie par un contrat écrit entre le demandeur et l’entreprise d’où sont issus les sous-produits ou les déchets alimentaires destinés à nourrir les animaux; le contrat doit comprendre des indications sur la teneur des sous-produits ou des déchets alimentaires et la quantité de sous-produits ou de déchets alimentaires mis en valeur par année;
 - e. outre les porcs, le demandeur ne garde pas d’autres animaux pour lesquelles la présente ordonnance est valable; font exception les animaux de rente qui ne sont gardés que pour l’usage personnel ou les animaux de compagnie;
 - f.
   le canton dans lequel se situe l’unité de production confirme par écrit que:
   - 1. les effectifs existants sont conformes aux prescriptions en matière de protection des animaux, et que
   - 2. les effectifs demandés permettent de respecter les prescriptions en matière de protection des eaux.
 
-<sup>3</sup> L’OFAG accorde l’autorisation en tenant compte de la quantité de sous-produits mis en valeur.
+<sup>3</sup> L’OFAG accorde l’autorisation en tenant compte de la quantité de sous-produits et de déchets alimentaires dont la prise en charge a été réglée par contrat.
 
-###### Art. 11 Liste des sous-produits
+###### Art. 11 Liste des sous-produits et des déchets alimentaires et valeur énergétique imputable[^8]
 
-<sup>1</sup> Les sous-produits issus de la transformation du lait ou de la fabrication de denrées alimentaires qui sont pris en compte pour l’octroi d’une autorisation en vertu de l’art. 10 sont mentionnés dans l’annexe.
+<sup>1</sup> Les sous-produits et les déchets alimentaires pris en compte pour l’octroi d’une autorisation en vertu de l’art. 10 sont mentionnés en annexe.[^9]
+
+<sup>1bis</sup> Pour calculer la mesure dans laquelle les sous-produits et les déchets alimentaires couvrent les besoins énergétiques des porcs, c’est au plus la valeur énergétique indiquée en annexe qui est prise en compte.[^10]
 
 <sup>2</sup>
 
-L’OFAG peut modifier l’annexe. Il ajoute des sous-produits dans l’annexe lorsque ceux-ci remplissent les conditions suivantes:
+L’OFAG ajoute en annexe les sous-produits et les déchets alimentaires qui remplissent les conditions suivantes:[^11]
 
 - a. ils ne sont pas spécialement produits pour l’alimentation des porcs;
 - b. ils ont une forte teneur en eau et s’avarient en l’espace de 30 jours au maximum sans l’ajout de conservateurs;
@@ -142,7 +143,14 @@ L’OFAG peut modifier l’annexe. Il ajoute des sous-produits dans l’annexe l
 
 ###### Art. 12 Effectifs autorisés pour les exploitations procédant à des essais et à des recherches
 
-<sup>1</sup> L’OFAG autorise sur demande des effectifs plus élevés que ceux qui sont prévus à l’art. 2 pour les exploitations d’essais de la Confédération et les stations fédérales de recherches agronomiques, l’Aviforum, de Zollikofen, et le Centre d’épreuves d’engraissement et d’abattage du porc, de Sempach, dans la mesure où les activités d’essais et de recherches l’exigent.
+<sup>1</sup> L’OFAG autorise sur demande des effectifs plus élevés que ceux prévus à l’art. 2 pour la station fédérale de recherches agronomiques et les exploitations d’essais, dans la mesure où les activités d’essais l’exigent.[^12]
+
+<sup>1bis</sup>
+
+Une autorisation est octroyée aux exploitations d’essais si celles-ci peuvent démontrer:
+
+- a. que leur activité d’essais est scientifiquement fondée, et
+- b. qu’elles utilisent les résultats des tests pour soutenir la production animale suisse.[^13]
 
 <sup>2</sup>
 
@@ -177,7 +185,7 @@ Un retrait de l’autorisation est possible en tout temps si les prescriptions e
 
 ###### Art. 18
 
-<sup>1</sup> Les exploitations qui ont reçu en 1994 des contributions en vertu de l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitation<sup>[^6]</sup> n’ont le droit, durant 20 ans après la réduction des effectifs ou la cessation de leur activité, de les accroître à nouveau ou de reprendre la production qu’avec l’autorisation de l’OFAG.
+<sup>1</sup> Les exploitations qui ont reçu en 1994 des contributions en vertu de l’ordonnance du 13 janvier 1993 sur l’abandon d’exploitation<sup>[^14]</sup> n’ont le droit, durant 20 ans après la réduction des effectifs ou la cessation de leur activité, de les accroître à nouveau ou de reprendre la production qu’avec l’autorisation de l’OFAG.
 
 <sup>2</sup> L’OFAG peut autoriser une exploitation à accroître à nouveau ses effectifs ou à reprendre sa production dès que le montant versé à l’époque a été proportionnellement remboursé. En outre, une remise de 5 % par an est accordée à compter de la date du versement.
 
@@ -193,29 +201,33 @@ Un retrait de l’autorisation est possible en tout temps si les prescriptions e
 
 ###### Art. 20 Montant de la taxe
 
-<sup>1</sup> La taxe perçue par animal en surnombre et par année se monte à:
+<sup>1</sup>
 
-| a. concernant les porcins: |  |
-|---|---|
-| 1. truies d’élevage âgées de plus de 6 mois, allaitantes ou non alaitantes | 450.— |
-| 2. porcelets sevrés jusqu’à 35 kg | 75.— |
-| 3. porcs de renouvellement et porcs à l’engrais mâles et femelles de plus de 35 kg | 75.— |
-| b. concernant la volaille de rente: |  |
-| 1. poules pondeuses de plus de 18 semaines | 12.— |
-| 2. poulet de chair (plus de 42 jours d’engraissement) | 5.— |
-| 3. poulet de chair (jusqu’à 42 jours d’engraissement) | 4.30 |
-| 4. poulet de chair (jusqu’à 35 jours d’engraissement) | 3.80 |
-| 5. poulet de chair (jusqu’à 28 jours d’engraissement) | 3.40 |
-| 6. dindes à l’engrais de plus de 6 semaines (engraissement) | 15.— |
-| 7. dindes à l’engrais jusqu’à 6 semaines (pré-engraissement) | 5.— |
-| c. concernant les bovins: |  |
-| [tab]veaux à l’engrais (engraissement au lait entier ou à l’aide de succédanés) | 200.— |
+La taxe perçue par animal en surnombre et par année se monte à:
+
+- a.
+  concernant les porcins:
+  - 1. truies d’élevage âgées de plus de 6 mois, allaitantes<br> ou non alaitantes 450.—
+  - 2. porcelets sevrés jusqu’à 35 kg 75.—
+  - 3. porcs de renouvellement et porcs à l’engrais mâles et femelles <br> de plus de 35 kg 75.—
+- b.
+  concernant la volaille de rente:
+  - 1. poules pondeuses de plus de 18 semaines 12.—
+  - 2. poulet de chair (plus de 42 jours d’engraissement) 5.—
+  - 3. poulet de chair (jusqu’à 42 jours d’engraissement) 4.30
+  - 4. poulet de chair (jusqu’à 35 jours d’engraissement) 3.80
+  - 5. poulet de chair (jusqu’à 28 jours d’engraissement) 3.40
+  - 6. dindes à l’engrais de plus de 6 semaines (engraissement) 15.—
+  - 7. dindes à l’engrais jusqu’à 6 semaines (pré-engraissement) 5.—
+- c.
+  concernant les bovins:
+  - veaux à l’engrais (engraissement au lait entier ou à l’aide de succédanés) 200.—
 
 <sup>2</sup> Si l’exploitant détient des animaux de plusieurs catégories, le calcul de la taxe se fonde sur le cas de figure le plus favorable pour lui.
 
 # Section 7 Autorisation de construction et de transformation de bâtiments
 
-###### Art. 21[^7]
+###### Art. 21[^15]
 
 Les autorités cantonales compétentes ne peuvent autoriser la construction et la transformation de bâtiments pour des effectifs excédant ceux visés aux art. 2 et 3 ou, dans le cas des communautés d’exploitation ou des communautés partielles d’exploitation, ceux visés à l’art. 4 que dans la limite des effectifs supérieurs préalablement approuvés par l’OFAG en vertu des art. 5, 10 ou 12.
 
@@ -229,11 +241,11 @@ Les autorités cantonales compétentes ne peuvent autoriser la construction et l
 
 ###### Art. 23 Abrogation du droit en vigueur
 
-L’ordonnance du 26 novembre 2003 sur les effectifs maximums[^8] est abrogée.
+L’ordonnance du 26 novembre 2003 sur les effectifs maximums[^16] est abrogée.
 
 ###### Art. 24 Dispositions transitoires
 
-<sup>1</sup> Les autorisations d’exception accordées aux exploitations qui, en vertu de l’ordonnance du 26 novembre 2003 sur les effectifs maximums[^9], peuvent détenir des effectifs supérieurs à ceux visés à l’art. 2, du fait que celles-ci utilisent des sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas, restent valables jusqu’à leur échéance.
+<sup>1</sup> Les autorisations d’exception accordées aux exploitations qui, en vertu de l’ordonnance du 26 novembre 2003 sur les effectifs maximums[^17], peuvent détenir des effectifs supérieurs à ceux visés à l’art. 2, du fait que celles-ci utilisent des sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas, restent valables jusqu’à leur échéance.
 
 <sup>2</sup> Les exploitations qui, en raison de l’interdiction d’utiliser des sous-produits d’abattage, de boucherie, des déchets de cuisine et restes de repas ne peuvent pas acquérir de sous-produits alimentaires visés à l’annexe en quantité suffisante pour obtenir une nouvelle autorisation portant sur les effectifs existants, doivent réduire leurs effectifs d’ici au 31 décembre 2015, jusqu’à atteindre les effectifs visés aux art. 2 et 3 ou l’effectif maximum fixé dans une nouvelle autorisation.
 
@@ -245,47 +257,54 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
 
 Annexe
 
-(art. 11 et 24, al. 2)
+(art. 11)
 
-# Liste des sous-produits alimentaires visés à l’art. 11
+# Liste des sous-produits et des déchets alimentaires visés à l’art. 11
 
-| Dénomination | Sous-produit de … | MS <br>(g/kg) | EDP<br>(MJ/kg) |
-|---|---|---|---|
-| 1. Sous-produits issus de la transformation du lait: |  |  |  |
-| 1.1 Babeurre | Fabrication du beurre | 65 | 1,1 |
-| 1.2 Babeurre 20 % | Fabrication du beurre | 200 | 3,4 |
-| 1.3 Babeurre 30 % | Fabrication du beurre | 300 | 5,1 |
-| 1.4 Déchets de fromage | Fabrication du fromage | 700 | 17,5 |
-| 1.5 Lactosérum (= petit-lait) | Fabrication du fromage |  |  |
-| 1.5.1 Fromage à pâte dure |  | 60 | 0,9 |
-| 1.5.2 Fromage à pâte molle |  | 53 | 0,8 |
-| 1.5.3 Sérac |  | 60 | 0,9 |
-| 1.5.4 Lactosérum concentré |  |  |  |
-| – 12 % |  | 120 | 1,8 |
-| – 18 % |  | 180 | 2,6 |
-| – 25 % |  | 250 | 3,7 |
-| 1.6 Perméat | Production de protéines à partir de lait écrémé ou de lactosérum | 40 | 0,6 |
-| 1.7 Lait de rinçage | Transformation du lait | 80 | 1,6 |
-| 2. Sous-produits alimentaires non issus de la transformation du lait: |  |  |  |
-| 2.1 Amidon de blé liquide | Production d’amidon | 170 | 2,7 |
-| 2.2 Sous-produit de la production de tofu | Production de tofu | 200 | 2,6 |
-| 2.3 Drêches de brasserie fraîches | Brasserie | 220 | 2,2 |
-| 2.4 Déchets de légumes/soupe de déchets de légumes | Production de conserves de légumes | 120 | 1,7 |
-| 2.5 Pâte | Fabrication de pâte | 675 | 11,3 |
-| 2.6 Déchets de pain | Fabrication de produits de boulangerie | 770 | 13,4 |
-| 2.7 Déchets de biscuits et sous-produits de boulangerie | Fabrication de produits de boulangerie | 940 | 17,8 |
-| 2.8 Déchets de pommes de terre | Transformation des pommes de terre | 150 | 1,9 |
-| 2.9 Levures | Brasserie/Boulangerie | 100 | 1,4 |
-| 2.10 Restes de boissons avec perméat de lait | Production de boissons avec perméat de lait | 100 | 1,7 |
-| MS = Matière sèche |  |  |  |
-| EDP = Energie digestible porc |  |  |  |
+| Dénomination | Sous-produit de … | Matière sèche <br>(g/kg) | Valeur <br>énergétique <br>maximale <br>imputable<br>(MJ EDP/kg) |  |
+|---|---|---|---|---|
+| 1. Sous-produits issus de la transformation du lait: |  |  |  |  |
+| 1.1 | Babeurre | Fabrication du beurre | 65 | 1,1 |
+| 1.2 | Babeurre 20 % | Fabrication du beurre | 200 | 3,4 |
+| 1.3 | Babeurre 30 % | Fabrication du beurre | 300 | 5,1 |
+| 1.4 | Déchets de fromage | Fabrication du fromage | 700 | 17,5 |
+| 1.5 | Lactosérum (= petit-lait) | Fabrication du fromage |  |  |
+| [tab]1.5.1 | [tab]Fromage à pâte dure |  | 60 | 0,9 |
+| [tab]1.5.2 | [tab]Fromage à pâte molle |  | 53 | 0,8 |
+| [tab]1.5.3 | [tab]Sérac |  | 60 | 0,9 |
+| [tab]1.5.4 | [tab]Lactosérum concentré |  |  |  |
+|  | – 12 % |  | 120 | 1,8 |
+|  | – 18 % |  | 180 | 2,6 |
+|  | – 25 % |  | 250 | 3,7 |
+| 1.6 | Perméat | Production de protéines <br>à partir de lait écrémé ou <br>de lactosérum | 40 | 0,6 |
+| 1.7 | Lait de rinçage | Transformation du lait | 80 | 1,6 |
+| 2. Sous-produits non issus de la transformation du lait et déchets alimentaires: |  |  |  |  |
+| 2.1 | Amidon de blé liquide |  | 170 | 2,7 |
+| 2.2 | Sous-produit de la <br>production de tofu |  | 200 | 2,6 |
+| 2.3 | Drêches de brasserie fraîches |  | 220 | 2.2 |
+| 2.4 | Déchets de légumes ou soupe de déchets <br>de légumes |  | 120 | 1,7 |
+| 2.5 | Pâte |  | 675 | 11.3 |
+| 2.6 | Déchets de pain |  | 770 | 13.4 |
+| 2.7 | Déchets de biscuits et <br>sous-produits <br>de boulangerie |  | 940 | 17.8 |
+| 2.8 | Déchets de pommes de terre |  | 150 | 1,9 |
+| 2.9 | Levures |  | 100 | 1,4 |
+| 2.10 | Restes de boissons <br>avec perméat de lait |  | 100 | 1,7 |
+| EDP = Energie digestible porc |  |  |  |  |
 
 [^1]: RS 910.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4571).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 704).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 704).
 [^5]: RS 910.13
-[^6]: [RO 1993 865, 1598 annexe 2 ch. 5; 1994 784. RO 1995 217 I ch. 2]
-[^7]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 704).
-[^8]: [RO 2003 4933; 2010 5881; 2011 2407; 2013 679]
-[^9]: RO 2003 4933
+[^6]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 688).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 688).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 688).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 688).
+[^10]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 688).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 688).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 688).
+[^13]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 688).
+[^14]: [RO 1993 865, 1598 annexe 2 ch. 5; 1994 784. RO 1995 217 I ch. 2]
+[^15]: Nouvelle teneur selon le ch. I de l’O du 1er nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 704).
+[^16]: [RO 2003 4933; 2010 5881; 2011 2407; 2013 679]
+[^17]: RO 2003 4933
