@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.19"
 title: "Verordnung über die qualitativen Mindestanforderungen an Pflege und Betreuung in stationären Einrichtungen für Betagte"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.19/versions/2268/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.19/versions/3734/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die qualitativen Mindestanforderungen an Pflege und Betreuun
 
 (PQV)
 
-vom 10.11.2015 (Stand 01.01.2016)
+vom 10.11.2015 (Stand 01.01.2025)
 
 Die Regierung des Kantons St.Gallen
 
@@ -32,7 +32,7 @@ als Verordnung:[^2]
 <sup>1</sup> Die qualitativen Mindestanforderungen nach diesem Erlass gelten für stationäre Einrichtungen für Betagte, die betrieben werden von:
 
 - a) öffentlich-rechtlichen Körperschaften;
-- b) privaten Institutionen mit Leistungsvereinbarung einer politischen Gemeinde oder Bewilligung des Departementes des Innern.
+- b)\* privaten Institutionen mit Leistungsvereinbarung einer politischen Gemeinde oder Bewilligung des Departementes des Innern oder des Gesundheitsdepartementes.
 
 ###### Art. 2 Zulassung
 
@@ -190,12 +190,14 @@ nGS 2016-012
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2016-012 | 10.11.2015 | 01.01.2016 |
+| Art. 1, Abs. 1, b) | geändert | 2024-068 | 10.12.2024 | 01.01.2025 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 10.11.2015 | 01.01.2016 | Erlass | Grunderlass | 2016-012 |
+| 10.12.2024 | 01.01.2025 | Art. 1, Abs. 1, b) | geändert | 2024-068 |
 
 [^1]: sGS 381.1.
 [^2]: Abgekürzt PQV. Im Amtsblatt veröffentlicht am 23. November 2015, ABl 2015, 3360 ff.; in Vollzug ab 1. Januar 2016.
