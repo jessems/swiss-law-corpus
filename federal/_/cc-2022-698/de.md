@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/698"
 title: "Verordnung vom 19. Oktober 2022 über das Strafregister-Informationssystem VOSTRA (Strafregisterverordnung, StReV)"
 short: "StReV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2022-698-20240101-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/698/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2022-698-20250101-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Strafregister-Informationssystem VOSTRA
 
 (Strafregisterverordnung, StReV)
 
-vom 19. Oktober 2022 (Stand am 1. Januar 2024)
+vom 19. Oktober 2022 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -873,6 +873,37 @@ Die Meldung enthält die folgenden Daten:
 
 <sup>5</sup> Die registerführende Stelle leitet die Meldung mindestens monatlich manuell an die zuständige Behörde des Heimatstaats weiter.
 
+###### Art. 61a[^36] Meldung an die Oberaufsichtsbehörde des Bundes über das Handelsregister (Art. 64a StReG)
+
+<sup>1</sup> Die zentrale Datenbank Personen nach Artikel 928*b* des Obligationenrechts[^37] meldet an VOSTRA über eine elektronische Schnittstelle alle drei Monate eine aktualisierte Liste mit den AHV-Nummern derjenigen Personen, die in diesem Informationssystem mit ihrer AHV-Nummer erfasst sind.
+
+<sup>2</sup>
+
+Basierend auf dieser Liste meldet VOSTRA am nächsten Tag folgende Daten über dieselbe Schnittstelle in strukturierter Form an die Oberaufsichtsbehörde des Bundes über das Handelsregister:
+
+- a.
+  die allgemeinen Angaben zur Kennzeichnung der Meldung:
+  - 1. Titel der Meldung (Anhang 5 Ziff. 1.2),
+  - 2. Beschreibung des Auftrags (Anhang 5 Ziff. 1.3),
+  - 3. Zeitpunkt der Erstellung der Meldung (Anhang 5 Ziff. 1.4),
+  - 4. Empfänger der Meldung (Anhang 5 Ziff. 1.5.1);
+- b.
+  die Angaben, die sich auf ein gültiges Tätigkeitsverbot von relevanten Personen beziehen:
+  - 1.
+    personenbezogene Angaben:
+    - – AHV-Nummer (Anhang 1 Ziff. 1.1.1)
+    - – Dossier-ID (Anhang 1 Ziff. 1.4.1),
+  - 2.
+    Angaben zum Grundurteil oder zum nachträglichen Entscheid, in dem das Tätigkeitsverbot angeordnet worden ist:
+    - – Urteilsdatum (Anhang 2 Ziff. 1.1) und Aktenzeichen (Anhang 2 Ziff. 1.3) oder
+    - – Entscheiddatum (Anhang 3 Ziff. 1.1) und Aktenzeichen (Anhang 3 Ziff. 1.3),
+  - 3.
+    Angaben zum Tätigkeitsverbot:
+    - – Bezeichnung des Verbots (Anhang 2 Ziff. 3.1 oder Anhang 3 Ziff. 9.1)
+    - – gültiger Inhalt des Verbots gemäss dem Entscheiddispositiv (Anhang 2 Ziff. 3.4.4.1.2 oder Anhang 3 Ziff. 9.2, 24.2 und 25.2)
+    - – voraussichtliches Enddatum des Verbots (Anhang 2 Ziff. 3.4.4.2.5 oder Anhang 3 Ziff. 9.2)
+    - – Datum und Uhrzeit der Erfassung des Verbots (Anhang 2 Ziff. 1.9.1.1 oder Anhang 3 Ziff. 1.6.1.1).
+
 # 7. Kapitel: Meldung von Todesfällen an VOSTRA (Art. 66 StReG)
 
 ###### Art. 62
@@ -1143,10 +1174,10 @@ Anhang 2
 | 3.3.4.2 Zusätzliche Anordnungen während Probezeit<br>mit Angabe, ob Bewährungshilfe, Begleitperson, Weisung oder ambulante Behandlung | — | B1–B4 | alle Auszüge |
 | 3.3.5 Zusätzlich nur bei teilbedingten Strafen:<br>Höhe des bedingten Teils der Strafe (analog Gesamthöhe nach Ziff. 3.3.1 und 3.3.2) | — | B1–B4 | alle Auszüge |
 | 3.3.6 Zusätzlich nur bei Bussen:<br>im GU verhängte Ersatzfreiheitsstrafe mit Gesamthöhe nach Ziff. 3.3.1 | — | B1–B4 | alle Auszüge |
-| 3.3.7 Zusätzlich nur beim qualifizierten Verweis nach Art. 22 Abs. 1 JStG[^36]:<br>Angaben zur Probezeit nach Ziff. 3.3.4.1 sowie<br>Angabe, ob Begleitperson oder Weisung | — | B1–B4 | alle Auszüge |
-| 3.3.7 Zusätzlich nur bei Berufsverbot nach Art. 54 Abs. 1 StGB in der Fassung vom 5. Okt. 1950[^37]:<br>Angaben nach Ziff. 3.4.4 | — | B1–B4 | alle Auszüge |
+| 3.3.7 Zusätzlich nur beim qualifizierten Verweis nach Art. 22 Abs. 1 JStG[^38]:<br>Angaben zur Probezeit nach Ziff. 3.3.4.1 sowie<br>Angabe, ob Begleitperson oder Weisung | — | B1–B4 | alle Auszüge |
+| 3.3.7 Zusätzlich nur bei Berufsverbot nach Art. 54 Abs. 1 StGB in der Fassung vom 5. Okt. 1950[^39]:<br>Angaben nach Ziff. 3.4.4 | — | B1–B4 | alle Auszüge |
 | 3.4 Zusätzliche Angaben bei Massnahmen<br>(neben den in Ziff. 3.1 gemachten Angaben): |  |  |  |
-| 3.4.1 Bei allen therapeutischen Erwachsenenmassnahmen, bei der Verwahrung nach Art. 43 Ziff. 1 Abs. 2 StGB in der Fassung vom 18. März 1971[^38] sowie bei Jugendmassnahmen nach Art. 12–15 JStG:<br>Angabe, ob «Aufschub des Vollzugs der Strafe zugunsten dieser Massnahme» | — | B1–B4 | alle Auszüge |
+| 3.4.1 Bei allen therapeutischen Erwachsenenmassnahmen, bei der Verwahrung nach Art. 43 Ziff. 1 Abs. 2 StGB in der Fassung vom 18. März 1971[^40] sowie bei Jugendmassnahmen nach Art. 12–15 JStG:<br>Angabe, ob «Aufschub des Vollzugs der Strafe zugunsten dieser Massnahme» | — | B1–B4 | alle Auszüge |
 | 3.4.2 Bei der ambulanten Behandlung:<br>Angabe, ob Bewährungshilfe, Begleitperson, Weisung | — | B1–B4 | alle Auszüge |
 | 3.4.3 Beim Fahrverbot:<br>Dauer des Fahrverbots (Anzahl Jahre, Monate, Tage) | — | B1–B4 | alle Auszüge |
 | 3.4.4 Beim Tätigkeitsverbot (TV) sowie Kontakt- und Rayonverbot (KRV): |  |  |  |
@@ -1156,7 +1187,7 @@ Anhang 2
 | 3.4.4.2 Angaben zur Dauer des TV und KRV: |  |  |  |
 | 3.4.4.2.1 Grunddauer gemäss Urteilsdispositiv<br>mit Anzahl Jahre, Monate, Wochen, Tage, Stunden oder <br>lebenslänglich oder unbestimmte Dauer | — | B1–B4 | alle Auszüge |
 | 3.4.4.2.2 Angaben zur Wirksamkeit des Verbots<br>mit Datum, ab wann Verbot wirksam ist (Rechtskraftdatum)<br>mit Datum gemäss Urteilsdispositiv, bis wann Verbot wirksam ist | — | B1–B4 | alle Auszüge |
-| 3.4.4.2.3 Ev. Angaben zum Ruhen des Verbots nach Art. 67*c* Abs. 2 StGB bzw. Art. 50*c* Abs. 2 MStG[^39]<br>mit Datum des Antritts des Vollzugs, Datum des Austritts aus dem Vollzug, erfassende Behörde | — | B1<br>(Relevante Ruhezeiten sind auch via die Rubrik Zusatzinformationen der HI nach Anhang 1 Ziff. 1.4.7.3.2 ersichtlich.) | nicht auszugsrelevant |
+| 3.4.4.2.3 Ev. Angaben zum Ruhen des Verbots nach Art. 67*c* Abs. 2 StGB bzw. Art. 50*c* Abs. 2 MStG[^41]<br>mit Datum des Antritts des Vollzugs, Datum des Austritts aus dem Vollzug, erfassende Behörde | — | B1<br>(Relevante Ruhezeiten sind auch via die Rubrik Zusatzinformationen der HI nach Anhang 1 Ziff. 1.4.7.3.2 ersichtlich.) | nicht auszugsrelevant |
 | 3.4.4.2.4 Ev. berechnungsrelevanter Neubeginn des Verbots nach Art. 67*c* Abs. 3 StGB bzw. Art. 50*c* Abs. 3 MStG<br>mit Datum | X | —<br>(via die Rubrik Zusatzinformationen der HI nach Anhang 1 Ziff. 1.4.7.3.1 ersichtlich) | nicht auszugsrelevant |
 | 3.4.4.2.5 Voraussichtliches Enddatum des Verbots<br>mit Datum, an dem Verbot, unter Berücksichtigung sämtlicher vorhandener Angaben, nicht mehr gültig ist <br>oder Angabe, dass Enddatum nicht berechnet werden kann | X | —<br>(via die Rubrik Zusatzinformationen der HI nach Anhang 1 Ziff. 1.4.7.3.3 ersichtlich) | alle Auszüge |
 | 3.4.4.3 Zusätzliche Anordnungen (während der Verbotsdauer)<br>mit Angabe, ob Bewährungshilfe, Begleitperson, Weisung | — | B1–B4 | alle Auszüge |
@@ -1252,7 +1283,7 @@ Anhang 3
 | 2.1 Falls Reststrafe im NEN ausgewiesen ist:<br>Dauer der Reststrafe<br>mit Angabe der Jahre, Monate, Wochen, Tage | — | B1–B4 | alle Auszüge |
 | 2.2 Falls keine Reststrafe im NEN ausgewiesen ist:<br>Vermerk, dass keine Angaben vorhanden sind | — | B1–B4 | nicht auszugsrelevant |
 | 3. **Beim NEN «Amnestie»:** |  |  |  |
-| 3.1 Angabe, ob Amnestie zur direkten Entlassung aus dem Strafvollzug führt<br>(zur Berechnung des Neubeginns des Fristenlaufs nach Art. 67*c* Abs. 3 StGB[^40]) | — | B1–B4 | alle Auszüge |
+| 3.1 Angabe, ob Amnestie zur direkten Entlassung aus dem Strafvollzug führt<br>(zur Berechnung des Neubeginns des Fristenlaufs nach Art. 67*c* Abs. 3 StGB[^42]) | — | B1–B4 | alle Auszüge |
 | 4. **Beim NEN «Änderung der Massnahme»:****<br>**(zur gleichzeitigen Aufhebung und Neuanordnung von Massnahmen; nicht für Tätigkeits-, Kontakt- und Rayonverbote geeignet) |  |  |  |
 | 4.1 Bezeichnung der aufgehobenen Massnahme | — | B1–B4 | alle Auszüge |
 | 4.2 Bezeichnung der neu angeordneten Massnahme | — | B1–B4 | alle Auszüge |
@@ -1357,7 +1388,7 @@ Anhang 3
 | 27.1 Bezeichnung der neu angeordneten Massnahme | — | B1–B4 | alle Auszüge |
 | 27.2 Auswirkungen auf Vollzug der Reststrafe<br>mit Angabe, ob Aufschub des Vollzugs der Reststrafe zu Gunsten dieser Massnahme, Absehen vom Vollzug der Reststrafe, Vollzug der Reststrafe, keine Angaben vorhanden | — | B1–B4 | alle Auszüge<br>(ausser wenn: «keine Angaben vorhanden») |
 | 27.3 Zusätzliche Anordnungen<br>Angabe, ob Bewährungshilfe, Begleitperson, Weisung | — | B1–B4 | alle Auszüge |
-| 28. **Beim NEN «Nachträgliche Anordnung einer Strafe nach Art. 100****<sup>ter</sup>****Ziff. 4 StGB****in der Fassung****vom 18. März 1971**[^41]**»**:<br>(altrechtlicher NEN) |  |  |  |
+| 28. **Beim NEN «Nachträgliche Anordnung einer Strafe nach Art. 100****<sup>ter</sup>****Ziff. 4 StGB****in der Fassung****vom 18. März 1971**[^43]**»**:<br>(altrechtlicher NEN) |  |  |  |
 | 28.1 Dauer der altrechtlichen, unbedingt vollziehbaren Freiheitsstrafe<br>mit Angabe von Jahren, Monaten, Wochen, Tagen | — | B1–B4 | alle Auszüge |
 | 29. **Beim NEN «Nicht widerrufen»:**<br>(bezieht sich auf Verzicht auf Widerruf des bedingten bzw. teilbedingten Straf- oder Massnahmenvollzugs trotz Nichtbewährung) |  |  |  |
 | 29.1 Bezeichnung der Sanktion, auf die Bezug genommen wird | — | B1–B4 | alle Auszüge |
@@ -1771,13 +1802,13 @@ Anhang 10
 
 I
 
-Die Verordnung vom 29. September 2006[^42] über das Strafregister wird aufgehoben.
+Die Verordnung vom 29. September 2006[^44] über das Strafregister wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^43]
+…[^45]
 
 [^1]: SR 330
 [^2]: SR 311.0
@@ -1814,11 +1845,13 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^33]: SR 311.0
 [^34]: SR 321.0
 [^35]: SR 514.54
-[^36]: SR 311.1
-[^37]: AS 1951 1
-[^38]: AS 1971 777
-[^39]: SR 321.0
-[^40]: SR 311.0
-[^41]: AS 1971 777
-[^42]: [AS 2006 4503; 2008 51, 6305 Anhang Ziff. 13; 2009 6937 Anhang 4 Ziff. II 13; 2010 5971 Ziff. I 2; 2011 1031 Anhang 3 Ziff. 3, 3637 Anhang Ziff. II 2; 2012 6071 Ziff. II; 2014 4461; 2017 563 Ziff. I 10, 4151 Anhang 4 Ziff. II 4; 2018 4779; 2020 2929 Art. 55; 2021 132 Anhang Ziff. 15]
-[^43]: Die Änderungen können unter AS 2022 698 eingesehen werden.
+[^36]: Eingefügt durch Anhang der V vom 25. Okt. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 634).
+[^37]: SR 220
+[^38]: SR 311.1
+[^39]: AS 1951 1
+[^40]: AS 1971 777
+[^41]: SR 321.0
+[^42]: SR 311.0
+[^43]: AS 1971 777
+[^44]: [AS 2006 4503; 2008 51, 6305 Anhang Ziff. 13; 2009 6937 Anhang 4 Ziff. II 13; 2010 5971 Ziff. I 2; 2011 1031 Anhang 3 Ziff. 3, 3637 Anhang Ziff. II 2; 2012 6071 Ziff. II; 2014 4461; 2017 563 Ziff. I 10, 4151 Anhang 4 Ziff. II 4; 2018 4779; 2020 2929 Art. 55; 2021 132 Anhang Ziff. 15]
+[^45]: Die Änderungen können unter AS 2022 698 eingesehen werden.
