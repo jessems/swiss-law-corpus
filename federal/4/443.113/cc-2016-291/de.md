@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/291"
 title: "Verordnung des EDI vom 21. April 2016 über die Filmförderung (FiFV)"
 short: "FiFV"
 lang: "de"
-version: "2021-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20210129/de/xml/fedlex-data-admin-ch-eli-cc-2016-291-20210129-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2016-291-20250101-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Filmförderung
 
 (FiFV)
 
-vom 21. April 2016 (Stand am 29. Januar 2021)
+vom 21. April 2016 (Stand am 1. Januar 2025)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -113,7 +113,7 @@ Dieser Bereich umfasst insbesondere folgende Förderungsinstrumente:
 - c. Herstellungsförderung;
 - d. Förderung der Postproduktion;
 - e.[^10] Verleih- und Vertriebsförderung;
-- f.[^11] ...
+- f.[^11] …
 
 <sup>3</sup> Die Ziele und die Indikatoren für die Evaluation der Förderungsinstrumente sind in den Anhängen 1 und 2 Ziffer 1 festgehalten.[^12]
 
@@ -179,7 +179,7 @@ Finanzhilfen der selektiven Filmförderung werden nach den in Anhang 2 Ziffer 2.
 
 Als zu einem wesentlichen Teil in der Schweiz hergestellt gelten Spielfilme, die:
 
-- a. als Schweizer Film hergestellt werden und mindestens 5 Drehtage in der Schweiz sowie anrechenbare Kosten von mindestens 2 000 000 Franken aufweisen;
+- a.[^17] …
 - b. unter der Verantwortung eines Schweizer Produktionsunternehmens international koproduziert werden und mindestens 5 Drehtage in der Schweiz sowie anrechenbare Kosten von mindestens 1 200 000 Franken aufweisen;
 - c. unter der Verantwortung eines ausländischen Produktionsunternehmens mit einem Schweizer Produktionsunternehmen koproduziert werden und mindestens 5 Drehtage in der Schweiz sowie anrechenbare Kosten von mindestens 300 000 Franken aufweisen.
 
@@ -187,20 +187,15 @@ Als zu einem wesentlichen Teil in der Schweiz hergestellt gelten Spielfilme, die
 
 Als zu einem wesentlichen Teil in der Schweiz hergestellt gelten Dokumentarfilme, die:
 
-- a. als Schweizer Film hergestellt werden und anrechenbare Kosten von mindestens 350 000 Franken aufweisen;
+- a.[^18] …
 - b. unter der Verantwortung eines Schweizer Produktionsunternehmens international koproduziert werden und anrechenbare Kosten von mindestens 250 000 Franken aufweisen;
 - c. unter der Verantwortung eines ausländischen Produktionsunternehmens mit einem Schweizer Produktionsunternehmen koproduziert werden und anrechenbare Kosten von mindestens 150 000 Franken aufweisen.
 
-<sup>4</sup>
+<sup>4</sup> Schweizer Filme sind nicht zur Standortförderung zugelassen.[^19]
 
-Schweizer Filme müssen zudem die folgenden Voraussetzungen erfüllen:
+<sup>5</sup> Fernsehfilme und Serien sind nicht zur Standortförderung zugelassen.[^20]
 
-- a. Bei Spielfilmen müssen mindestens 80 Prozent des Herstellungsbudgets in der Schweiz ausgegeben werden.
-- b. Bei Dokumentarfilmen müssen mindestens 60 Prozent des Herstellungsbudgets in der Schweiz ausgegeben werden.
-
-<sup>5</sup> Fernsehfilme sind nicht zur Standortförderung zugelassen.
-
-## 2a. Kapitel:[^17] Förderung der Vielfalt und der Qualität des Filmangebots
+## 2a. Kapitel:[^21] Förderung der Vielfalt und der Qualität des Filmangebots
 
 ###### Art. 14a Förderungsinstrumente
 
@@ -225,7 +220,7 @@ Gefördert werden:
 - b.
   der Verleih von Filmen ohne Schweizer Regie:
   - 1. deren Herstellungskosten unter 10 Millionen Franken liegen,
-  - 2. die nicht nach den Artikeln 45 oder 53 IPFiV[^18] oder durch das Förderprogramm des Europarats förderbar sind, und
+  - 2. die nicht nach den Artikeln 45 oder 53 IPFiV[^22] oder durch das Förderprogramm des Europarats förderbar sind, und
   - 3. die 2000−60 000 Kinoeintritte erzielen;
 - c. vielfältige Kinoprogramme in ländlichen Regionen und in mittleren und grösseren Städten;
 - d. Massnahmen und Initiativen, die das Kino als Ort der Begegnung und der kulturellen Teilhabe stärken, namentlich auch ausserhalb der städtischen Zentren.
@@ -251,11 +246,11 @@ Von der Förderung nach Artikel 14*b* Absatz 1 Buchstabe c ausgeschlossen sind:
 - a. Vorführunternehmen mit mehr als 25 Sälen; wirtschaftlich miteinander verbundene Unternehmen oder Säle gelten als ein Unternehmen;
 - b. Säle, die zum Förderungsprogramm «Europas Cinemas» des Europarats zugelassen sind.
 
-## 3. Kapitel: Förderung der Filmkultur und der Weiterbildung[^19]
+## 3. Kapitel: Förderung der Filmkultur und der Weiterbildung[^23]
 
 ###### Art. 15 Förderungsinstrumente
 
-<sup>1</sup> ...[^20]
+<sup>1</sup> …[^24]
 
 <sup>2</sup>
 
@@ -267,7 +262,7 @@ Der Bund fördert die Filmkultur in der Schweiz durch selektive Finanzhilfen an 
 
 <sup>3</sup> Der Bund fördert die Weiterbildung der in der Schweizer Filmbranche Beschäftigten über Strukturbeiträge an die Weiterbildungsstiftung «FOCAL».
 
-<sup>4</sup> Die Ziele und die Indikatoren für die Evaluation der Förderungsinstrumente sind in den Anhängen 1 und 4 Ziffer 1 festgehalten.[^21]
+<sup>4</sup> Die Ziele und die Indikatoren für die Evaluation der Förderungsinstrumente sind in den Anhängen 1 und 4 Ziffer 1 festgehalten.[^25]
 
 ###### Art. 16 Förderbare Projekte und Tätigkeiten
 
@@ -275,20 +270,20 @@ Der Bund fördert die Filmkultur in der Schweiz durch selektive Finanzhilfen an 
 
 Gefördert werden können Projekte und Tätigkeiten, die dazu beitragen, dass die gesetzlichen Ziele in der Schweiz verwirklicht werden. Darunter fallen insbesondere Projekte und Tätigkeiten zur:
 
-- a.[^22] Vermittlung ausgewählter Filme des aktuellen Filmschaffens und des Filmerbes sowie zur Förderung des Austauschs zwischen Filmschaffenden und dem Publikum an Filmfestivals;
+- a.[^26] Vermittlung ausgewählter Filme des aktuellen Filmschaffens und des Filmerbes sowie zur Förderung des Austauschs zwischen Filmschaffenden und dem Publikum an Filmfestivals;
 - b. kritischen Auseinandersetzung mit dem Medium Film;
 - c. Sensibilisierung von Kindern und Jugendlichen;
 - d. Erleichterung des Zugangs zu Schweizer Filmen sowie zu Informationen über das aktuelle Schweizer Filmschaffen und das Schweizer Filmerbe;
 - e. Stärkung der Innovation und Entwicklungsfähigkeit im Bereich des Schweizer Filmschaffens;
 - f. professionellen Weiterbildung im Bereich der audiovisuellen Berufe.
 
-<sup>2</sup> Die Finanzhilfen werden nach den in Anhang 4 Ziffer 2 festgehaltenen Qualitätskriterien vergeben.[^23]
+<sup>2</sup> Die Finanzhilfen werden nach den in Anhang 4 Ziffer 2 festgehaltenen Qualitätskriterien vergeben.[^27]
 
 ###### Art. 17 Förderbare Institutionen und Unternehmen
 
-<sup>1</sup> Finanzhilfen zur Förderung der Filmkultur oder der Weiterbildung können nur von privaten Institutionen und Unternehmen beantragt werden.[^24]
+<sup>1</sup> Finanzhilfen zur Förderung der Filmkultur oder der Weiterbildung können nur von privaten Institutionen und Unternehmen beantragt werden.[^28]
 
-<sup>2</sup> Strukturbeiträge können nur von Institutionen und Unternehmen beantragt werden, die regelmässig Aufgaben im öffentlichen Interesse erfüllen. Sie müssen gewährleisten, dass allfällige Gewinne zweckgebunden in die subventionierte Tätigkeit reinvestiert werden.[^25]
+<sup>2</sup> Strukturbeiträge können nur von Institutionen und Unternehmen beantragt werden, die regelmässig Aufgaben im öffentlichen Interesse erfüllen. Sie müssen gewährleisten, dass allfällige Gewinne zweckgebunden in die subventionierte Tätigkeit reinvestiert werden.[^29]
 
 <sup>3</sup>
 
@@ -297,7 +292,7 @@ Finanzhilfen zur Förderung der Filmkultur können nur von Institutionen und Unt
 - a. bei ihrer Tätigkeit programminhaltlich und redaktionell unabhängig sind von Unternehmen, die Filme oder audiovisuelle Medieninhalte produzieren, mitfinanzieren, bewerben oder auswerten; und
 - b. selber keine zur Auswertung bestimmten Filme oder audiovisuelle Medieninhalte produzieren, mitfinanzieren oder bewerben.
 
-###### Art. 18[^26] Erhaltung des Schweizer Filmerbes
+###### Art. 18[^30] Erhaltung des Schweizer Filmerbes
 
 <sup>1</sup>
 
@@ -326,7 +321,7 @@ Die vorausgesetzten Eigenleistungen bemessen sich nach:
 - a. der Zumutbarkeit für die gesuchstellende Person, insbesondere nach ihren wirtschaftlichen Verhältnissen; und
 - b. dem Nutzen, der für die gesuchstellende Person aus der Verwertung des Vorhabens entsteht.
 
-###### Art. 20[^27] Koordination von Projekt- und Strukturbeiträgen
+###### Art. 20[^31] Koordination von Projekt- und Strukturbeiträgen
 
 Wer für eine Aufgabe im öffentlichen Interesse vom BAK Strukturbeiträge erhält, kann keine anderen Gesuche für Finanzhilfen nach dieser Verordnung stellen.
 
@@ -338,10 +333,10 @@ Wer für eine Aufgabe im öffentlichen Interesse vom BAK Strukturbeiträge erhä
 
 <sup>3</sup>
 
-Folgende Förderungsinstrumente nach dieser Verordnung können im Rahmen der anwendbaren Höchstbeiträge mit Förderungsinstrumenten nach der IPFiV[^28] kumuliert werden:
+Folgende Förderungsinstrumente nach dieser Verordnung können im Rahmen der anwendbaren Höchstbeiträge mit Förderungsinstrumenten nach der IPFiV[^32] kumuliert werden:
 
 - a. Finanzhilfen der selektiven Filmförderung und Reinvestitionen von Gutschriften der erfolgsabhängigen Filmförderung nach dieser Verordnung mit Finanzhilfen der selektiven Projektentwicklungsförderung nach der IPFiV;
-- b.[^29] Struktur- oder Projektbeiträge zur Förderung der Filmkultur und der Weiterbildung nach dieser Verordnung mit Finanzhilfen nach der IPFiV.
+- b.[^33] Struktur- oder Projektbeiträge zur Förderung der Filmkultur und der Weiterbildung nach dieser Verordnung mit Finanzhilfen nach der IPFiV.
 
 ###### Art. 22 Verfahren bei Gesuchen mit unzulässiger Kumulierung
 
@@ -359,7 +354,7 @@ Folgende Förderungsinstrumente nach dieser Verordnung können im Rahmen der anw
 
 <sup>2</sup> Es publiziert jährlich die Höchstbeiträge, die in den einzelnen Förderungsbereichen und -instrumenten bewilligt werden können.
 
-<sup>3</sup> ...[^30]
+<sup>3</sup> …[^34]
 
 ###### Art. 24 Anteil der Bundesfinanzierung
 
@@ -373,7 +368,7 @@ Die Bestimmung über den Bundesanteil nach Absatz 1 gilt nicht für:
 
 - a. Finanzhilfen, die vom BAK im Rahmen von Leistungsvereinbarungen an Institutionen und Organisationen bezahlt werden, die Vollzugsaufgaben nach Artikel 34 Absatz 2 FiG erfüllen;
 - b. Strukturbeiträge an die Stiftungen «FOCAL» und «Cinémathèque Suisse»;
-- c.[^31] Vielfaltsprämien nach den Artikeln 14*a*−14*c*.
+- c.[^35] Vielfaltsprämien nach den Artikeln 14*a*−14*c*.
 
 ###### Art. 25 Finanzhilfen der selektiven Filmförderung
 
@@ -388,7 +383,7 @@ Die Bestimmung über den Bundesanteil nach Absatz 1 gilt nicht für:
 Eine Finanzhilfe der Standortförderung beträgt:
 
 - a. bei Filmen ohne verantwortliche Schweizer Produktion und ohne Schweizer Regie: 40 Prozent der anrechenbaren Kosten, ausgenommen der Kosten nach Artikel 29 Absatz 3;
-- b. bei den übrigen Filmen: 20 Prozent der anrechenbaren Kosten sowie der Kosten nach Artikel 29 Absatz 3.[^32]
+- b. bei den übrigen Filmen: 20 Prozent der anrechenbaren Kosten sowie der Kosten nach Artikel 29 Absatz 3.[^36]
 
 <sup>2</sup>
 
@@ -397,7 +392,7 @@ Bei den folgenden Aufwendungen für Technik und Postproduktion beträgt die Fina
 - a. Verleih von Kamera-, Ton-, Licht- und Bühnenmaterial;
 - b. Bild- und Tonpostproduktion einschliesslich Spezialeffekte.
 
-###### Art. 26a[^33] Finanzhilfen der Vielfaltsförderung
+###### Art. 26a[^37] Finanzhilfen der Vielfaltsförderung
 
 <sup>1</sup> Die Finanzhilfen der Vielfaltsförderung werden nach pauschalisierten Ansätzen bemessen. Die Ansätze sind so zu bemessen, dass die Finanzhilfe 50 Prozent der durchschnittlichen Kosten nicht überschreitet, die mit der geförderten Tätigkeit notwendigerweise verbunden sind.
 
@@ -421,15 +416,15 @@ Bei den folgenden Aufwendungen für Technik und Postproduktion beträgt die Fina
 
 ###### Art. 28 Förderung des Schweizer Filmschaffens
 
-Bei der selektiven und erfolgsabhängigen Förderung des Schweizer Filmschaffens sind die für die jeweilige Projektphase notwendigen Kosten der Entwicklung und der Herstellung des Filmprojekts sowie der Verwertung des Films anrechenbar, insbesondere:[^34]
+Bei der selektiven und erfolgsabhängigen Förderung des Schweizer Filmschaffens sind die für die jeweilige Projektphase notwendigen Kosten der Entwicklung und der Herstellung des Filmprojekts sowie der Verwertung des Films anrechenbar, insbesondere:[^38]
 
 - a. für das Treatment- und Drehbuchschreiben: die Abgeltung vorbestehender Rechte, die Honorare und Löhne der Autorin oder des Autors sowie die damit zusammenhängenden Auslagen;
 - b. für die Projektentwicklung: die Vorkosten, die Honorare und Löhne für die künstlerische und produktionelle Entwicklung des Filmprojekts auf Basis eines Drehbuchs oder einer Drehvorlage bis zur Herstellungsreife sowie die damit zusammenhängenden Auslagen;
 - c. für die Drehvorbereitung: die Honorare und Löhne der künstlerischen und produktionellen Mitarbeitenden unmittelbar vor Drehbeginn;
 - d. für die Herstellung: die Vorkosten, die Honorare, Löhne und Auslagen, die für Vorbereitung und Durchführung der Dreharbeiten notwendig sind, die Kosten für den Rohschnitt sowie die künstlerische und technische Nachbearbeitung und Fertigstellung bis und mit der Kopie der Endfassung in den vorgesehenen Originalsprachen sowie der Kopie für die Hinterlegung bei der Stiftung «Cinémathèque Suisse»;
 - e. für die Postproduktion: die Kosten ab Rohschnitt, die für die technische Fertigstellung durch Dritte noch notwendig sind;
-- f.[^35] für den Verleih und den Vertrieb: die Auslagen für Promotions- und zielgruppenspezifische Vermittlungsmassnahmen, namentlich für Werbung, für sonstige Massnahmen im Hinblick auf die Auswertung wie Untertitelung und Audiodeskription oder für Rahmenanlässe wie begleitete Vorführungen;
-- g.[^36] ...
+- f.[^39] für den Verleih und den Vertrieb: die Auslagen für Promotions- und zielgruppenspezifische Vermittlungsmassnahmen, namentlich für Werbung, für sonstige Massnahmen im Hinblick auf die Auswertung wie Untertitelung und Audiodeskription oder für Rahmenanlässe wie begleitete Vorführungen;
+- g.[^40] …
 
 ###### Art. 29 Standortförderung
 
@@ -451,7 +446,7 @@ Es sind nur Kosten für Leistungen anrechenbar, die:
 Wird der Film ohne selektive Finanzhilfen für die Herstellung produziert und sind die Bedingungen in den Absätzen 1 und 2 Buchstaben b und c erfüllt, so sind zudem anrechenbar:
 
 - a. Drehbuchhonorare von bis zu 3 Prozent der Herstellungskosten, höchstens aber 50 000 Franken;
-- b. angefallene Vorbereitungskosten von bis zu 5 Prozent der Herstellungskosten, höchstens aber 50 000 Franken.[^37]
+- b. angefallene Vorbereitungskosten von bis zu 5 Prozent der Herstellungskosten, höchstens aber 50 000 Franken.[^41]
 
 <sup>4</sup>
 
@@ -487,7 +482,7 @@ Reichen die bewilligten Kredite für die beantragten Finanzhilfen der selektiven
 
 <sup>4</sup> Übersteigen die auszurichtenden Restbeträge den vorhandenen Kredit, so werden sie anteilmässig gekürzt.
 
-###### Art. 32a[^38] Vielfaltsförderung
+###### Art. 32a[^42] Vielfaltsförderung
 
 <sup>1</sup> Die Vielfaltsprämien für Verleihunternehmen werden in der Reihenfolge der Gesuchseinreichung zugesichert und im Rahmen der bewilligten Kredite ausbezahlt.
 
@@ -512,9 +507,9 @@ Die Ausschreibung nennt:
 - c. die Frist für die Gesuchseinreichung;
 - d. weitere Angaben zum Verfahren und zum Zeitplan.
 
-<sup>3</sup> Finanzhilfen zur Förderung von Filmkultur und Weiterbildung werden vom BAK nur dann öffentlich ausgeschrieben, wenn mehrere Institutionen oder Unternehmen für eine Förderung in Frage kommen.[^39]
+<sup>3</sup> Finanzhilfen zur Förderung von Filmkultur und Weiterbildung werden vom BAK nur dann öffentlich ausgeschrieben, wenn mehrere Institutionen oder Unternehmen für eine Förderung in Frage kommen.[^43]
 
-<sup>4</sup> Finanzhilfen der erfolgsabhängigen Filmförderung werden nicht ausgeschrieben.[^40]
+<sup>4</sup> Finanzhilfen der erfolgsabhängigen Filmförderung werden nicht ausgeschrieben.[^44]
 
 ### 2. Abschnitt: Gesuch
 
@@ -540,7 +535,7 @@ Die Gesuche müssen alle zur Beurteilung notwendigen Angaben, insbesondere Budge
 
 <sup>2</sup> Die Frist für die Gesuchseinreichung ist gewahrt, wenn das Gesuch mit Beilagen am Eingabetermin beim BAK eingereicht oder zu dessen Handen der schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben worden ist.
 
-<sup>3</sup> Wird ein Gesuchsformular elektronisch eingereicht, so muss es persönlich unterschrieben werden.[^41]
+<sup>3</sup> Wird ein Gesuchsformular elektronisch eingereicht, so muss es persönlich unterschrieben werden.[^45]
 
 ###### Art. 38 Kommunikationsmittel bei elektronischer Einreichung
 
@@ -574,7 +569,7 @@ Das BAK prüft ferner, ob:
 
 ###### Art. 41 Zuständigkeit
 
-<sup>1</sup> Die Prüfung der Gesuche erfolgt durch das BAK.[^42]
+<sup>1</sup> Die Prüfung der Gesuche erfolgt durch das BAK.[^46]
 
 <sup>2</sup> Wo ein Ausschuss der Fachkommission Filmförderung zuständig ist, lässt es die Gesuche von diesem begutachten.
 
@@ -586,7 +581,7 @@ Das BAK prüft ferner, ob:
 
 <sup>1</sup>
 
-Expertinnen und Experten gelten in Bezug auf ein bestimmtes Gesuch insbesondere als befangen im Sinne von Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^43] (VwVG), wenn sie:
+Expertinnen und Experten gelten in Bezug auf ein bestimmtes Gesuch insbesondere als befangen im Sinne von Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^47] (VwVG), wenn sie:
 
 - a. von einem zu treffenden Entscheid unmittelbar persönlich betroffen sind;
 - b. in einer anderen Funktion berechtigt sind, über das Projekt oder die zu fördernde Aufgabe zu entscheiden; oder
@@ -613,20 +608,20 @@ Für die Begutachtung von Gesuchen um selektive Finanzhilfen zur Förderung des 
 - a. «Spielfilm»: Begutachtung von Gesuchen um einen Förderungsbeitrag an das Drehbuchschreiben, die Projektentwicklung oder die Herstellung eines Spielfilms;
 - b. «Dokumentarfilm»: Begutachtung von Gesuchen um einen Förderungsbeitrag an die Projektentwicklung oder die Herstellung eines Dokumentarfilms;
 - c. «Animationsfilm»: Begutachtung von Gesuchen um einen Förderungsbeitrag an das Drehbuchschreiben, die Projektentwicklung oder die Herstellung eines Animationsfilms;
-- d.[^44] «Auswertung und Vielfalt»: Begutachtung von Gesuchen um einen Förderungsbeitrag an die Auswertung von Filmen.
+- d.[^48] «Auswertung und Vielfalt»: Begutachtung von Gesuchen um einen Förderungsbeitrag an die Auswertung von Filmen.
 
 ###### Art. 44 Fachkommission Filmförderung: Zusammensetzung der Ausschüsse und Anforderungen
 
 <sup>1</sup> Die Ausschüsse «Spielfilm» und «Dokumentarfilm» werden zweimal aus jeweils fünf Personen zusammengesetzt und der Ausschuss «Animationsfilm» wird zweimal aus drei Personen zusammengesetzt. Alle zwei Jahre werden die Ausschüsse neu besetzt.
 
-<sup>2</sup> Die Ausschüsse «Spielfilm», «Dokumentarfilm» und «Animationsfilm» tagen jedes zweite Mal in gleicher Besetzung, soweit dies unter Einhaltung der Ausstandsvorschriften und aufgrund von Verhinderungen möglich ist.[^45]
+<sup>2</sup> Die Ausschüsse «Spielfilm», «Dokumentarfilm» und «Animationsfilm» tagen jedes zweite Mal in gleicher Besetzung, soweit dies unter Einhaltung der Ausstandsvorschriften und aufgrund von Verhinderungen möglich ist.[^49]
 
 <sup>3</sup>
 
 Bei der Zusammensetzung der Ausschüsse «Spielfilm», «Dokumentarfilm» und «Animationsfilm» achtet das BAK insbesondere darauf, dass Fachkompetenzen und Erfahrung in den folgenden Bereichen vertreten sind:
 
 - a. Produktion: Kompetenzen und Erfahrung in der Produktion von Filmen des jeweiligen Genres auf nationaler und internationaler Ebene;
-- b.[^46] Regie und Drehbuch: Kompetenz und Erfahrung in der Regie von Filmen des jeweiligen Genres, in Dramaturgie und im Schreiben von Drehbüchern und Drehvorlagen;
+- b.[^50] Regie und Drehbuch: Kompetenz und Erfahrung in der Regie von Filmen des jeweiligen Genres, in Dramaturgie und im Schreiben von Drehbüchern und Drehvorlagen;
 - c. Technik: Kompetenzen und Erfahrung in der filmtechnischen Umsetzung und Organisation;
 - d. Auswertung: Kompetenzen und Erfahrung in Verleih, Vertrieb oder Programmation von Filmen und in Festivals.
 
@@ -648,13 +643,13 @@ Bei der Zusammensetzung der Ausschüsse «Spielfilm», «Dokumentarfilm» und «
 
 ###### Art. 46 Einzelexpertisen
 
-<sup>1</sup> Gesuche um selektive Finanzhilfen für die Entwicklung transmedialer Projekte, für die Herstellung von Koproduktionen ohne verantwortliches Schweizer Produktionsunternehmen sowie für die Postproduktion von Filmen werden von Einzelexpertinnen oder -experten begutachtet.[^47]
+<sup>1</sup> Gesuche um selektive Finanzhilfen für die Entwicklung transmedialer Projekte, für die Herstellung von Koproduktionen ohne verantwortliches Schweizer Produktionsunternehmen sowie für die Postproduktion von Filmen werden von Einzelexpertinnen oder -experten begutachtet.[^51]
 
 <sup>2</sup> Einzelexpertinnen und ‑experten müssen über Fachkompetenzen und Erfahrung in den Bereichen der Regie, Produktion, Technik und Auswertung des jeweiligen Filmgenres und über die erforderliche Sprachkompetenz verfügen.
 
 <sup>3</sup> Das BAK holt bei der beauftragen Expertin oder dem beauftragten Experten einen schriftlichen Bericht mit den Empfehlungen ein.
 
-###### Art. 46a[^48] Umschreibung des Begutachtungsauftrags
+###### Art. 46a[^52] Umschreibung des Begutachtungsauftrags
 
 Das BAK kann für einzelne Förderungsbereiche oder Projektarten ein Vorgehensraster oder ein Punktesystem vorgeben, um die Bewertung der Projekte, die Gewichtung der massgeblichen Kriterien und die Vorgehensweise bei der Begutachtung zu standardisieren. Bestehen solche Vorgaben, so sind sie in der Ausschreibung zu nennen.
 
@@ -698,7 +693,7 @@ Das BAK gewährt die in Aussicht gestellte Finanzhilfe, wenn die gesuchstellende
 
 ###### Art. 51 Form des Entscheids
 
-<sup>1</sup> Ein befürwortender Entscheid ergeht in Form einer Verfügung. Ist die Gutheissung des Gesuchs an keine Bedingungen und Auflagen gebunden, so wird gemäss Artikel 35 Absatz 3 VwVG[^49] auf die Begründung und Rechtsmittelbelehrung verzichtet.
+<sup>1</sup> Ein befürwortender Entscheid ergeht in Form einer Verfügung. Ist die Gutheissung des Gesuchs an keine Bedingungen und Auflagen gebunden, so wird gemäss Artikel 35 Absatz 3 VwVG[^53] auf die Begründung und Rechtsmittelbelehrung verzichtet.
 
 <sup>2</sup> Heisst das BAK das Gesuch nur teilweise gut oder lehnt es dieses ab, so kann die gesuchstellende Person innert 30 Tagen ab Erhalt der Mitteilung den Erlass einer Verfügung verlangen.
 
@@ -720,7 +715,7 @@ Das BAK gewährt die in Aussicht gestellte Finanzhilfe, wenn die gesuchstellende
 
 <sup>1</sup> Das BAK informiert die Öffentlichkeit periodisch darüber, welchen Personen für welche Projekte, Tätigkeiten und Aufgaben Finanzhilfen des Bundes in Aussicht gestellt oder ausgezahlt wurden.
 
-<sup>2</sup> Ist die dem Entscheid des BAK zugrundeliegende Begutachtung anhand eines Punktesystems (Art. 46*a*) erfolgt, so sind die von den geförderten Projekten, Tätigkeiten und Aufgaben erzielten Punkte zu veröffentlichen.[^50]
+<sup>2</sup> Ist die dem Entscheid des BAK zugrundeliegende Begutachtung anhand eines Punktesystems (Art. 46*a*) erfolgt, so sind die von den geförderten Projekten, Tätigkeiten und Aufgaben erzielten Punkte zu veröffentlichen.[^54]
 
 ### 5. Abschnitt: Nachträgliche Änderungen
 
@@ -784,7 +779,7 @@ Wird die Finanzhilfe in Form eines Darlehens gewährt, so werden die Darlehensbe
 
 <sup>2</sup> Auf Werkexemplaren, auf Programmheften und bei Auftritten in der Öffentlichkeit ist zudem das Logo des BAK gut sichtbar anzubringen.
 
-###### Art. 62a[^51] Statistische Angaben
+###### Art. 62a[^55] Statistische Angaben
 
 Wer eine Finanzhilfe des Bundes erhält, ist verpflichtet, folgende Angaben zu machen:
 
@@ -801,9 +796,9 @@ Wer eine Finanzhilfe des Bundes erhält, ist verpflichtet, folgende Angaben zu m
 
 <sup>1</sup> Wird die Herstellung eines langen Spielfilms gefördert, so ist mindestens ein Ausbildungsplatz für einen oder eine Stagiaire anzubieten.
 
-<sup>2</sup> Bei Filmen, die mit mehr als 500 000 Franken gefördert werden, sind mindestens zwei Ausbildungsplätze, davon mindestens einer für eine Stagiaire, anzubieten.[^52]
+<sup>2</sup> Bei Filmen, die mit mehr als 500 000 Franken gefördert werden, sind mindestens zwei Ausbildungsplätze, davon mindestens einer für eine Stagiaire, anzubieten.[^56]
 
-###### Art. 64a[^53] Bezug von Filmtechnik aus der Schweiz
+###### Art. 64a[^57] Bezug von Filmtechnik aus der Schweiz
 
 <sup>1</sup> Wird die Herstellung eines langen Schweizer Spiel- oder Animationsfilms mit einer selektiven Finanzhilfe gefördert, so sind mindestens 60 Prozent der Ausgaben, die auf filmtechnische Leistungen entfallen, bei Unternehmen mit Sitz in der Schweiz zu beziehen.
 
@@ -829,12 +824,12 @@ Filme, deren Herstellung mit einer Finanzhilfe des Bundes gefördert wurde, müs
 
 <sup>3</sup>
 
-Die in einer Landessprache gesprochenen oder synchronisierten Filme müssen zudem Audiodeskriptionen in mindestens einer weiteren Landessprache aufweisen:[^54]
+Die in einer Landessprache gesprochenen oder synchronisierten Filme müssen zudem Audiodeskriptionen in mindestens einer weiteren Landessprache aufweisen:[^58]
 
 - a. lange Dokumentarfilme, die vom Bund mit mehr als 125 000 Franken gefördert wurden;
 - b. lange Spielfilme, die vom Bund mit mehr als 300 000 Franken gefördert wurden.
 
-###### Art. 65a[^55] Zugänglichkeit desFilmerbes
+###### Art. 65a[^59] Zugänglichkeit desFilmerbes
 
 Filme, deren Herstellung mit einer Finanzhilfe des Bundes gefördert wurde, müssen nach ihrer kommerziellen Auswertung der Öffentlichkeit zugänglich bleiben. Das BAK kann zu diesem Zweck nichtexklusive Lizenzen abschliessen.
 
@@ -860,9 +855,9 @@ Filme, deren Herstellung mit einer Finanzhilfe des Bundes gefördert wurde, müs
 
 <sup>2</sup> Stellt es Unstimmigkeiten fest, so kann es eine vollständige Revision der Abrechnung veranlassen.
 
-<sup>3</sup> Übersteigt der Förderungsbeitrag 100 000 Franken, so ist eine von einer unabhängigen und als Revisorin nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^56] zugelassenen Person oder Treuhandfirma geprüfte Abrechnung einzureichen.
+<sup>3</sup> Übersteigt der Förderungsbeitrag 100 000 Franken, so ist eine von einer unabhängigen und als Revisorin nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^60] zugelassenen Person oder Treuhandfirma geprüfte Abrechnung einzureichen.
 
-###### Art. 68a[^57] Kosten der Revision
+###### Art. 68a[^61] Kosten der Revision
 
 Stellt sich heraus, dass die Abrechnung unrichtig oder unvollständig ist, so sind die Kosten der vom BAK veranlassten Revision durch die Finanzhilfeempfängerin oder den Finanzhilfeempfänger zu tragen.
 
@@ -879,11 +874,11 @@ Liegen die tatsächlichen Kosten unter den Angaben im Gesuch oder haben sich and
 
 ###### Art. 70 Berichterstattung
 
-<sup>1</sup> Wer einen Projektbeitrag erhalten hat, übergibt dem BAK zusammen mit der Abrechnung ein Belegexemplar auf einem gängigen Datenträger oder weist in anderer Weise nach, dass das Projekt planmässig realisiert wurde.[^58]
+<sup>1</sup> Wer einen Projektbeitrag erhalten hat, übergibt dem BAK zusammen mit der Abrechnung ein Belegexemplar auf einem gängigen Datenträger oder weist in anderer Weise nach, dass das Projekt planmässig realisiert wurde.[^62]
 
 <sup>2</sup> Wer einen Strukturbeitrag erhalten hat, reicht dem BAK zusammen mit der Jahresrechnung einen Geschäftsbericht sowie einen Tätigkeitsbericht ein, der Auskunft gibt über die Aufgabenerfüllung im Berichtsjahr und eine Selbstevaluation enthält, ob und in welchem Ausmass die in der Leistungsvereinbarung aufgeführten Ziele und Massnahmen umgesetzt wurden. Eigene Publikationen und Presseberichte über die Tätigkeiten der geförderten Institution oder des geförderten Unternehmens sind beizulegen.
 
-###### Art. 70a[^59] Offenlegung von Zahlungen und Rechtsgeschäften bei Interessenbindungen
+###### Art. 70a[^63] Offenlegung von Zahlungen und Rechtsgeschäften bei Interessenbindungen
 
 <sup>1</sup> Wer eine Finanzhilfe in Form eines Projekt- oder eines Strukturbeitrages erhält, muss Zahlungen und Rechtsgeschäfte gegenüber Personen und Unternehmen, mit denen eine Interessenbindung besteht, offenlegen.
 
@@ -935,11 +930,11 @@ Gutschriften aus der Kinoauswertung erhalten die folgenden Personen:
 
 <sup>2</sup> Als Referenzeintritte gelten die von den Vorführunternehmen gegenüber dem Verleih brutto abgerechneten Eintritte pro Woche und pro Leinwand. Werden pro Eintritt durchschnittlich weniger als 10 Franken abgerechnet, so werden zur Berechnung der Referenzeintritte die für die Eintritte abgerechneten Einnahmen durch zehn geteilt.
 
-<sup>3</sup> Eintritte, die anlässlich von Filmfestivals in der Schweiz erzielt werden, sind anrechenbar, wenn sie nach einem vom BAK anerkannten System erfasst werden und dem BAK Einsicht in alle für die Eintritte relevanten Buchhaltungsunterlagen gewährt wird.[^60]
+<sup>3</sup> Eintritte, die anlässlich von Filmfestivals in der Schweiz erzielt werden, sind anrechenbar, wenn sie nach einem vom BAK anerkannten System erfasst werden und dem BAK Einsicht in alle für die Eintritte relevanten Buchhaltungsunterlagen gewährt wird.[^64]
 
 <sup>4</sup> Eintritte, die von Vorführunternehmen der öffentlichen Hand und von Freiluftkinos gegenüber dem Verleih abgerechnet werden, sind anrechenbar.
 
-<sup>5</sup> Bietet ein Vorführunternehmen die von ihm vorgeführten Filme auch im Internet zum Kauf an, so gilt jeder Filmkauf als ein Referenzeintritt. Im Übrigen gilt Artikel 73 Absatz 2.[^61]
+<sup>5</sup> Bietet ein Vorführunternehmen die von ihm vorgeführten Filme auch im Internet zum Kauf an, so gilt jeder Filmkauf als ein Referenzeintritt. Im Übrigen gilt Artikel 73 Absatz 2.[^65]
 
 ###### Art. 74 Auswertungsdauer
 
@@ -947,7 +942,7 @@ Gutschriften aus der Kinoauswertung erhalten die folgenden Personen:
 
 <sup>2</sup> Referenzeintritte eines Kalenderjahres, die bis zum 31. Januar des Folgejahres nicht gemeldet worden sind, werden nicht mehr berücksichtigt.
 
-<sup>3</sup> Eintritte nach Artikel 73 Absatz 3 sind anrechenbar, auch wenn sie vor dem Kinostart erfolgt sind.[^62]
+<sup>3</sup> Eintritte nach Artikel 73 Absatz 3 sind anrechenbar, auch wenn sie vor dem Kinostart erfolgt sind.[^66]
 
 ###### Art. 75 Sprachregionale Gewichtung
 
@@ -955,9 +950,9 @@ Gutschriften aus der Kinoauswertung erhalten die folgenden Personen:
 
 <sup>2</sup> Für Spielfilme werden höchstens 120 000 Referenzeintritte und für Dokumentarfilme höchstens 40 000 Referenzeintritte pro Sprachregion angerechnet.
 
-<sup>3</sup> Festivaleintritte werden nicht sprachregional gewichtet.[^63]
+<sup>3</sup> Festivaleintritte werden nicht sprachregional gewichtet.[^67]
 
-###### Art. 76[^64] Mindestanzahl an Referenzeintritten
+###### Art. 76[^68] Mindestanzahl an Referenzeintritten
 
 <sup>1</sup>
 
@@ -987,7 +982,7 @@ Bei der Berechnung der Gutschriften für Drehbuch, Regie und Produktion werden d
 
 <sup>1</sup> Bei der Berechnung der Gutschriften für den Verleih entfällt die sprachregionale Gewichtung, sobald die Mindestanzahl an Referenzeintritten erreicht wird.
 
-<sup>2</sup> Filme ohne Schweizer Regie, die zur Berechnung von Gutschriften nach Artikel 52 IPFiV[^65] zugelassen sind, werden bei der Berechnung von Gutschriften für den Verleih nach der vorliegenden Verordnung nicht als Referenzfilme zugelassen.[^66]
+<sup>2</sup> Filme ohne Schweizer Regie, die zur Berechnung von Gutschriften nach Artikel 52 IPFiV[^69] zugelassen sind, werden bei der Berechnung von Gutschriften für den Verleih nach der vorliegenden Verordnung nicht als Referenzfilme zugelassen.[^70]
 
 ###### Art. 80 Besondere Bestimmungen: Gutschriften für die Vorführung
 
@@ -1035,9 +1030,9 @@ Die Festivalpunkte sind wie folgt abgestuft:
 
 <sup>3</sup> Die Punktzahl für den Gewinn eines Preises beträgt das Doppelte der Punktezahl für die Teilnahme.
 
-<sup>4</sup> Das BAK veröffentlicht jährlich eine Liste, die für die Festivals, die Sektionen, die Wettbewerbe und die Preise nach Massgabe ihrer internationalen Bedeutung angibt, welcher Kategorie nach Absatz 2 sie zugeordnet sind.[^67]
+<sup>4</sup> Das BAK veröffentlicht jährlich eine Liste, die für die Festivals, die Sektionen, die Wettbewerbe und die Preise nach Massgabe ihrer internationalen Bedeutung angibt, welcher Kategorie nach Absatz 2 sie zugeordnet sind.[^71]
 
-### 3. Abschnitt:[^68] Grundlagen für die Berechnung von Gutschriften
+### 3. Abschnitt:[^72] Grundlagen für die Berechnung von Gutschriften
 
 ###### Art. 84 Anmeldung der berechtigten Personen
 
@@ -1079,11 +1074,11 @@ Ist die Mindestanzahl an Referenzeintritten nach Artikel 76 erreicht, so werden 
 
 - a. 70 Rappen für das Drehbuch, maximal 100 000 Franken pro Film;
 - b. 70 Rappen für die Regie, maximal 100 000 Franken pro Film;
-- c.[^69] 4.40 Franken für die Produktion, maximal 660 000 Franken pro Film;
+- c.[^73] 4.40 Franken für die Produktion, maximal 660 000 Franken pro Film;
 - d. 2.00 Franken für den Verleih, maximal 200 000 Franken pro Kalenderjahr;
 - e. 3.50 Franken für die Vorführung, maximal 6000 Franken pro Vorführunternehmen, Film und Kinoregion, insgesamt maximal 125 000 Franken pro Jahr und Vorführunternehmen.
 
-<sup>2</sup> Bei Kurzfilmen werden den berechtigten Personen für jeden Festivalpunkt 15 Prozent der Beträge nach Absatz 1 gutgeschrieben.[^70]
+<sup>2</sup> Bei Kurzfilmen werden den berechtigten Personen für jeden Festivalpunkt 15 Prozent der Beträge nach Absatz 1 gutgeschrieben.[^74]
 
 <sup>3</sup> Die Gutschriften für Produktion, Verleih und Vorführung werden um 50 Prozent gekürzt, wenn der Film keine Schweizer Regie oder keine verantwortliche Schweizer Produktion aufweist.
 
@@ -1112,7 +1107,7 @@ Für die Berechnung der Gutschriften werden pro Film höchstens angerechnet:
 
 <sup>2</sup> Die Berechnung der Gutschriften erfolgt pro Kalenderjahr und wird den Berechtigten mitgeteilt.
 
-###### Art. 93[^71] Verfall
+###### Art. 93[^75] Verfall
 
 <sup>1</sup> Die Gültigkeitsdauer der Gutschriften beträgt 2 Jahre.
 
@@ -1124,7 +1119,7 @@ Für die Berechnung der Gutschriften werden pro Film höchstens angerechnet:
 
 <sup>2</sup> Die Gutschriften für Vorführunternehmen werden direkt ausbezahlt; Gutschriften unter 500 Franken pro Vorführunternehmen werden nicht ausbezahlt.
 
-###### Art. 95[^72] Verwendung der Gutschriften
+###### Art. 95[^76] Verwendung der Gutschriften
 
 <sup>1</sup>
 
@@ -1139,7 +1134,7 @@ Die Gutschriften der erfolgsabhängigen Filmförderung müssen von den berechtig
 
 ### 5. Abschnitt: Reinvestition der Gutschriften
 
-###### Art. 96[^73] Reinvestitionsgesuch
+###### Art. 96[^77] Reinvestitionsgesuch
 
 <sup>1</sup> Wer sich Gutschriften auszahlen lassen will, muss beim BAK ein Reinvestitionsgesuch stellen.
 
@@ -1192,9 +1187,9 @@ Im Gesuch um eine Finanzhilfe der Standortförderung muss die die gesuchstellend
 
 <sup>1</sup>
 
-Es werden bis zu 70 Prozent des zugesicherten Betrags bei Drehbeginn ausbezahlt, wenn der Nachweis erbracht ist, dass:[^74]
+Es werden bis zu 70 Prozent des zugesicherten Betrags bei Drehbeginn ausbezahlt, wenn der Nachweis erbracht ist, dass:[^78]
 
-- a. eine vorläufige Prüfung den Film als Schweizer Film qualifiziert oder eine vorläufige Anerkennung als schweizerisch-ausländische Koproduktion der zuständigen Behörden vorliegt;
+- a.[^79] eine vorläufige Anerkennung als schweizerisch-ausländische Koproduktion der zuständigen Behörden vorliegt;
 - b. die anrechenbaren Kosten zu mindestens 70 Prozent durch Verträge oder gleichwertige Dokumente belegt sind;
 - c. die Realisierung des Projekts finanziell vollständig gesichert ist, wobei der nicht garantierte Anteil der Finanzhilfe vorläufig durch zurückgestellte Eigenleistungen der Produktion zu substituieren ist.
 
@@ -1208,7 +1203,7 @@ Es werden bis zu 70 Prozent des zugesicherten Betrags bei Drehbeginn ausbezahlt,
 
 <sup>2</sup> Der Anteil der anrechenbaren Kosten, für die der höhere Beitragssatz nach Artikel 26 Absatz 2 gilt, ist gesondert auszuweisen.
 
-<sup>3</sup> ...[^75]
+<sup>3</sup> …[^80]
 
 ###### Art. 103 Korrektur und Widerruf aufgrund der Abrechnung
 
@@ -1222,11 +1217,11 @@ Die nicht garantierte letzte Rate der Standortförderung wird im Rahmen der verf
 
 ###### Art. 105 Auftrag an Dritte
 
-<sup>1</sup> Das BAK beauftragt eine geeignete Stelle mit der Prüfung der Abrechnungen und der Belege. Im Übrigen gilt Artikel 68*a*.[^76]
+<sup>1</sup> Das BAK beauftragt eine geeignete Stelle mit der Prüfung der Abrechnungen und der Belege. Im Übrigen gilt Artikel 68*a*.[^81]
 
 <sup>2</sup> Der Umfang des Auftrags, die Vergütung sowie die Art und Weise der Zusammenarbeit und der staatlichen Kontrolle werden in einem Vertrag zwischen dem BAK und der beauftragten Stelle geregelt.
 
-## 4. Kapitel:[^77] Besondere Verfahrensbestimmungen der Vielfaltsförderung
+## 4. Kapitel:[^82] Besondere Verfahrensbestimmungen der Vielfaltsförderung
 
 ###### Art. 105a Verfahren für Verleihunternehmen
 
@@ -1242,7 +1237,7 @@ Die nicht garantierte letzte Rate der Standortförderung wird im Rahmen der verf
 
 <sup>1</sup> Vorführunternehmen, die eine Kino-Vielfaltsprämie nach Artikel 14*a* Absatz 1 Buchstaben c und d beantragen, müssen sich nach Ablauf des Kalenderjahres, für das die Förderung beantragt wird, beim BAK anmelden. Das BAK publiziert die Anmeldefrist auf seiner Homepage.
 
-<sup>3</sup> Die Berechnung der Vielfaltsprämien erfolgt nach Ablauf des Kalenderjahres. Das BAK kann zusätzliche Angaben einholen.
+<sup>2</sup> Die Berechnung der Vielfaltsprämien erfolgt nach Ablauf des Kalenderjahres. Das BAK kann zusätzliche Angaben einholen.
 
 # 5. Titel: Ursprungszeugnisse und Anerkennungen
 
@@ -1339,7 +1334,7 @@ Das BAK vollzieht diese Verordnung.
 
 ###### Art. 116 Aufhebung eines anderen Erlasses
 
-Die Verordnung des EDI vom 20. Dezember 2002[^78] über die Filmförderung wird aufgehoben.
+Die Verordnung des EDI vom 20. Dezember 2002[^83] über die Filmförderung wird aufgehoben.
 
 ###### Art. 117 Übergangsbestimmung
 
@@ -1347,7 +1342,7 @@ Die Verordnung des EDI vom 20. Dezember 2002[^78] über die Filmförderung wird 
 
 <sup>2</sup> Zur Standortförderung nach Artikel 14 sind nur Filme zugelassen, deren Dreharbeiten nach dem 1. Juli 2016 beginnen.
 
-###### Art. 117a[^79] Übergangsbestimmungen zur Änderung vom 18. November 2020
+###### Art. 117a[^84] Übergangsbestimmungen zur Änderung vom 18. November 2020
 
 <sup>1</sup> Für die Berechnung der Gutschriften der erfolgsabhängigen Filmförderung werden Referenzeintritte nach Artikel 73 Absatz 5 rückwirkend ab dem 1. Januar 2020 berücksichtigt.
 
@@ -1377,13 +1372,19 @@ Auf Gesuche um Verleihförderung von Filmen mit Kinostart ab 1. Januar 2021 find
 - b. von 25 auf 20 Vorstellungen an zwei Orten in der französischen Schweiz;
 - c. von 14 auf 7 Vorstellungen in der italienischen Schweiz.
 
+###### Art. 117b[^85] Übergangsbestimmungen zur Änderung vom 20. November 2024
+
+Auf Schweizer Filme, für deren Herstellung vor dem 1. Januar 2025 eine Absichtserklärung zur Standortförderung abgegeben wurde, ist das bisherige Recht anwendbar.
+
 ###### Art. 118 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt am 1. Juli 2016 in Kraft.
 
-<sup>2</sup> ...[^80]
+<sup>2</sup> …[^86]
 
-<sup>3</sup> Die Anhänge gelten bis zum 31. Dezember 2024.[^81]
+<sup>3</sup> Die Anhänge gelten bis zum 31. Dezember 2024.[^87]
+
+<sup>4</sup> Die Geltungsdauer der Anhänge wird bis zum 31. Dezember 2025 verlängert.[^88]
 
 Anhang 1
 
@@ -1399,7 +1400,8 @@ Die Filmförderung des Bundes:
 - – stärkt die Sichtbarkeit des Schweizer Filmschaffens und des Filmerbes im In- und Ausland;
 - – berücksichtigt in allen Förderbereichen den Grundsatz der Diversität beim Zugang zur Förderung; dabei achtet er insbesondere auf eine ausgewogene Förderung von Projekten von Frauen und Männern, von Projekten in den verschiedenen Sprachregionen sowie von Projekten und Organisationen;
 - – berücksichtigt den Grundsatz der Angebotsvielfalt und des barrierefreien Zugangs zu Filmen;
-- – berücksichtigt in allen Förderbereichen den Grundsatz des schonenden Umgangs mit den Ressourcen.
+- – berücksichtigt in allen Förderbereichen den Grundsatz des schonenden Umgangs mit den Ressourcen;
+- – setzt sich für Nachhaltigkeit, Chancengleichheit, Diversität und eine angemessene Entschädigung der professionellen Kultur-schaffenden ein.
 
 Anhang 2
 
@@ -1576,9 +1578,10 @@ Anhang 2
   - a. Filmprogramme für Kinder und Jugendliche;
   - b. Filme, die in einer Festivalsektion nach Artikel 83 Absatz 2 Buchstabe a teilgenommen oder mit einem Preis nach Artikel 83 Absatz 2 Buchstaben b oder c ausgezeichnet wurden;
   - c. Projekte, die besonders nachhaltig mit Ressourcen umgehen.
-- 2.1.5.2 Zugelassen sind:
-- a. lange Schweizer Filme und anerkannte schweizerisch-ausländische Koproduktionen mit Schweizer Regie;
-- b. Filmprogramme von mindestens 40 Minuten Dauer, die mehrheitlich aus Schweizer Filmen oder anerkannten Koproduktionen mit Schweizer Regie bestehen.
+- 2.1.5.2
+  Zugelassen sind:
+  - a. lange Schweizer Filme und anerkannte schweizerisch-ausländische Koproduktionen mit Schweizer Regie;
+  - b. Filmprogramme von mindestens 40 Minuten Dauer, die mehrheitlich aus Schweizer Filmen oder anerkannten Koproduktionen mit Schweizer Regie bestehen.
 - 2.1.5.3
   Bei der Verleihförderung sind insbesondere folgende Kriterien massgebend:
   - a. Qualität und Originalität des Auswertungskonzepts;
@@ -1589,7 +1592,7 @@ Anhang 2
 - 2.1.6 *Nicht geldwerte Massnahmen*
 - Das BAK kann zur Unterstützung der unabhängigen Filmproduktion auch nicht geldwerte Massnahmen ergreifen wie Beratung, Empfehlungen oder Patronate (Art. 13 Abs. 2 FiG).
 - 2.1.7 *Filmpreis*
-- Das BAK richtet Finanzhilfen für Filme aus, die für den Filmpreis nominiert werden. Das Verfahren richtet sich nach den Bestimmungen der Verordnung des EDI vom 30. September 2004[^82] über den Schweizer Filmpreis.
+- Das BAK richtet Finanzhilfen für Filme aus, die für den Filmpreis nominiert werden. Das Verfahren richtet sich nach den Bestimmungen der Verordnung des EDI vom 30. September 2004[^89] über den Schweizer Filmpreis.
 
 ### 2.2 Kriterien für die Reinvestition von Gutschriften <br>der erfolgsabhängigen Filmförderung
 
@@ -1603,7 +1606,7 @@ Anhang 2
 - 2.2.5 *Verleih- und Vertrieb*
 - Die Gutschriften der erfolgsabhängigen Filmförderung können für den Verleih und die Promotion von Schweizer Filmen und von Koproduktionen verwendet werden. Gesuche stellen können Produktions- und Verleihunternehmen.
 - 2.2.6 Verleihunternehmen können im Rahmen von Rechteankäufen (Minimumgarantien) Gutschriften bis zu 75 Prozent der bezahlten Garantiesumme für das Drehbuchschreiben durch Schweizer Autorinnen und Autoren sowie für die Herstellung und die Postproduktion von Schweizer Filmen oder Koproduktionen verwenden.
-- 2.2.7 Ausgeschlossen ist eine Reinvestition in den Verleih, den Vertrieb oder den Rechteankauf von Filmen ohne Schweizer Regie und von Filmen, deren Verleih nach Artikel 45 IPFiV[^83] oder deren Verleih und Rechteankauf nach Artikel 53 IPFiV gefördert werden kann.
+- 2.2.7 Ausgeschlossen ist eine Reinvestition in den Verleih, den Vertrieb oder den Rechteankauf von Filmen ohne Schweizer Regie und von Filmen, deren Verleih nach Artikel 45 IPFiV[^90] oder deren Verleih und Rechteankauf nach Artikel 53 IPFiV gefördert werden kann.
 
 Anhang 3
 
@@ -1673,8 +1676,8 @@ Anhang 3
   - c. Standort der Kinos (grössere Stadt / mittlere Stadt / Land);
 - 2.2.2 *Vielfaltsprämien für Kinos mit Spezialprogrammen*
 - 2.2.2.1 Registrierte Vorführunternehmen, die einen wesentlichen Beitrag zur Bedeutung der Kinos als kulturelle Begegnungsorte leisten, namentlich indem sie Podiumsdiskussionen organisieren und weiteren zielgruppenspezifischen Massnahmen durchführen, können eine Finanzhilfe beantragen. Diese werden im Rahmen der bewilligten Kredite aufgrund der Anzahl der im Vorjahr durchgeführter Massnahmen, der damit zusammenhängenden Eintritte und der Art der Filme berechnet. Für grössere Städte gelten höhere Anforderungen als für mittlere Städte oder Landregionen.
-- [tab]
-  2.2.2.2 Für die Berechnung der Vielfaltsprämien sind folgende Kriterien massgeblich:
+- 2.2.2.2
+  Für die Berechnung der Vielfaltsprämien sind folgende Kriterien massgeblich:
   - a. Anzahl zielgruppenorientierter Massnahmen und Spezialprogramme insgesamt;
   - b. Anteile dieser Spezialprogramme am Gesamtprogramm des Kinos;
   - c. Anteile von Spezialprogrammen für ein junges Publikum und für Filme mit Schweizer Regie;
@@ -1772,7 +1775,7 @@ Anhang 4
 - 2.2.3 *Nicht geldwerte Massnahmen*
 - Das BAK kann zur Unterstützung filmkultureller Bestrebungen, insbesondere zur Sensibilisierung der Bevölkerung für die Schweizer Filmkultur und das Schweizer Filmschaffen, auch nicht geldwerte Massnahmen ergreifen wie Beratung, Empfehlungen oder Patronate (Art. 13 Abs. 2 FiG).
 - 2.2.4 *Filmpreis*
-- Das BAK fördert die Auszeichnung von Abschlussfilmen und richtet Finanzhilfen an Filmschaffende aus, deren Abschlussfilm für den Filmpreis nominiert ist. Das Verfahren richtet sich nach den Bestimmungen der Verordnung des EDI vom 30. September 2004[^84] über den Schweizer Filmpreis.
+- Das BAK fördert die Auszeichnung von Abschlussfilmen und richtet Finanzhilfen an Filmschaffende aus, deren Abschlussfilm für den Filmpreis nominiert ist. Das Verfahren richtet sich nach den Bestimmungen der Verordnung des EDI vom 30. September 2004[^91] über den Schweizer Filmpreis.
 
 ### 2.3 Kriterien der Förderung der Weiterbildung
 
@@ -1836,71 +1839,78 @@ Anhang 5
 [^14]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^15]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^16]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^17]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^18]: SR 443.122
-[^19]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^20]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5949).
-[^21]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^22]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^17]: Aufgehoben durch Ziff. I der V des EDI vom 20. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 761).
+[^18]: Aufgehoben durch Ziff. I der V des EDI vom 20. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 761).
+[^19]: Fassung gemäss Ziff. I der V des EDI vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 761).
+[^20]: Fassung gemäss Ziff. I der V des EDI vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 761).
+[^21]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^22]: SR 443.122
 [^23]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^24]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^24]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5949).
 [^25]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^26]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^27]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^28]: SR 443.122
+[^28]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^29]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^30]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5949).
-[^31]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^32]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^33]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^34]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^35]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^36]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5949).
-[^37]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^38]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^30]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^31]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^32]: SR 443.122
+[^33]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^34]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5949).
+[^35]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^36]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^37]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^38]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^39]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^40]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^40]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5949).
 [^41]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^42]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^43]: SR 172.021
+[^42]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^43]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^44]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^45]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^46]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^47]: Fassung gemäss Ziff. I der V des EDI vom 1. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4323).
-[^48]: Eingefügt durch Ziff. I der V des EDI vom 1. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4323).
-[^49]: SR 172.021
-[^50]: Eingefügt durch Ziff. I der V des EDI vom 1. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4323).
-[^51]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^52]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^53]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^54]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^47]: SR 172.021
+[^48]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^49]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^50]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^51]: Fassung gemäss Ziff. I der V des EDI vom 1. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4323).
+[^52]: Eingefügt durch Ziff. I der V des EDI vom 1. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4323).
+[^53]: SR 172.021
+[^54]: Eingefügt durch Ziff. I der V des EDI vom 1. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4323).
 [^55]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^56]: SR 221.302
+[^56]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^57]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^58]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^59]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^60]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^60]: SR 221.302
 [^61]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^62]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^62]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^63]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^64]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^65]: SR 443.122
-[^66]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^67]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^65]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^66]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^67]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^68]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^69]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^69]: SR 443.122
 [^70]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^71]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^72]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^73]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^74]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^75]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5949).
+[^75]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
 [^76]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^77]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^78]: [AS 2003 305, 2006 2643, 2008 5071, 2011 6431, 2013 3543 4357, 2015 2939]
-[^79]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^77]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^78]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^79]: Fassung gemäss Ziff. I der V des EDI vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 761).
 [^80]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5949).
-[^81]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
-[^82]: SR 443.116
-[^83]: SR 443.122
-[^84]: SR 443.116
+[^81]: Fassung gemäss Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^82]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^83]: [AS 2003 305; 2006 2643; 2008 5071; 2011 6431; 2013 3543, 4357; 2015 2939]
+[^84]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^85]: Eingefügt durch Ziff. I der V des EDI vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 761).
+[^86]: Aufgehoben durch Ziff. I der V des EDI vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5949).
+[^87]: Eingefügt durch Ziff. I der V des EDI vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5949).
+[^88]: Eingefügt durch Ziff. I der V des EDI vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 761).
+[^89]: SR 443.116
+[^90]: SR 443.122
+[^91]: SR 443.116
