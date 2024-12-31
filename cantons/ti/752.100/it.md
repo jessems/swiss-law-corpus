@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "752.100"
 title: "Legge sui trasporti pubblici"
 lang: "it"
-version: "2024-12-20"
-source: "https://www.lexfind.ch/tolv/248185/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250085/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19994"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Legge
 sui trasporti pubblici
 (LTPub)1
-del 6 dicembre 1994 (stato 20 dicembre 2024)
+del 6 dicembre 1994 (stato 1° gennaio 2025)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamate:
@@ -112,10 +112,9 @@ la coordina per l’intero Cantone e ne verifica periodicamente l’efficacia.
 2Il Consiglio di Stato procede autonomamente all’allestimento dell’offerta se le Commissioni
 regionali non provvedono a formulare le loro proposte nei termini stabiliti.
 c) adozione, intimazione e opposizioni
-1L’offerta di trasporto è poi adottata dal Consiglio di Stato ed intimata ai Comuni
+1L’offerta di trasporto è poi adottata dal Consiglio di Stato e intimata ai Comuni
 Art. 11
-interessati ed alle persone private, a carico delle quali è previsto il prelievo di una tassa di
-collegamento (art. 35).
+interessati.9
 2I Comuni possono presentare opposizione al Gran Consiglio nel termine di 30 giorni
 dall’intimazione.
 d) approvazione e decisione sulle opposizioni dei Comuni
@@ -129,6 +128,7 @@ e) modifiche
 Art. introdotto dalla L 10.3.1998; in vigore dal 1.5.1998 - BU 1998, 155.
 Art. modificato dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
 8 Art. abrogati dalla L 12.3.1997; in vigore dal 25.4.1997 - BU 1997, 185.
+9 Cpv. modificato dalla L 14.12.2015; in vigore dal 1.1.2025 - BU 2016, 322 e BU 2022, 98.
 6
 7
 
@@ -170,7 +170,7 @@ Consiglio di Stato con le imprese interessate.
 Facilitazioni tariffali
 Art. 18
 Il Cantone può adottare facilitazioni tariffali finalizzate all’acquisizione di utenti regolari.
-Art. 18a9 Il Consiglio di Stato può decidere e finanziare facilitazioni tariffali, che possono andare
+Art. 18a10 Il Consiglio di Stato può decidere e finanziare facilitazioni tariffali, che possono andare
 sino alla gratuità dei trasporti pubblici, in caso d’inquinamento molto forte in una regione,
 principalmente nei giorni feriali.
 B. Linee d’importanza locale
@@ -190,7 +190,7 @@ riservate per i servizi di linea, aree attrezzate per le fermate, posteggi per g
 pubblici e, nei limiti riservati dalla legislazione federale sulla circolazione stradale, misure di
 disciplinamento della circolazione.
 
-9
+10
 
 Art. introdotto dalla L 11.5.2004; in vigore dal 2.7.2004 - BU 2004, 271.
 3
@@ -198,7 +198,7 @@ Art. introdotto dalla L 11.5.2004; in vigore dal 2.7.2004 - BU 2004, 271.
 752.100
 3Per interventi infrastrutturali che modificano il sedime stradale, il finanziamento è disciplinato dalle
 rispettive norme della legge sulle strade; per interventi a favore di linee d’importanza cantonale su
-strade comunali, il finanziamento avviene in base all’articolo 30.10
+strade comunali, il finanziamento avviene in base all’articolo 30.11
 
 Studi, ricerche, promozione
 1Il Cantone collabora con le imprese di trasporto nello svolgimento di rilievi dell’utenza e
@@ -215,11 +215,11 @@ CAPITOLO I
 Generalità
 Campo d’applicazione:
 a) in generale
-Art. 2211 Il Cantone e i Comuni, per attuare l’offerta di trasporto approvata, accordano alle imprese
+Art. 2212 Il Cantone e i Comuni, per attuare l’offerta di trasporto approvata, accordano alle imprese
 di trasporto o ad altri enti pubblici o privati, contributi finanziari per gli investimenti e la gestione
 attraverso la sottoscrizione di un mandato di prestazioni.
 b) investimenti e spese di gestione
-Art. 2312 1Sono considerati investimenti:
+Art. 2313 1Sono considerati investimenti:
 a) la realizzazione di infrastrutture per aumentare la capacità e razionalizzare l’esercizio della rete
 ferroviaria regionale e per migliorarne la sicurezza e/o l’accessibilità agli utenti;
 b) la costruzione di punti di interscambio, piazze di giro e fermate;
@@ -247,15 +247,15 @@ conferisce il diritto ad una proporzionale rappresentanza nei loro Consigli di a
 2Il Consiglio di Stato nomina i rappresentanti dello Stato nei Consigli di amministrazione delle
 imprese di trasporto.
 Competenza
-1...13
+1...14
 Art. 26
 2Il contributo comunale è accordato secondo le competenze stabilite dalla legge organica comunale.
 Cpv. introdotto dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-12 Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-13 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
-10
+13 Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+14 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
 11
+12
 
 4
 
@@ -263,7 +263,7 @@ Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 
 Imprese di trasporto:
 a) obblighi
-Art. 2714 1Le imprese di trasporto beneficiarie dei contributi devono adottare tutte le disposizioni
+Art. 2715 1Le imprese di trasporto beneficiarie dei contributi devono adottare tutte le disposizioni
 necessarie per assicurare un servizio attrattivo per l’utenza ed una sua gestione economica.
 2Sono inoltre tenute a fornire in ogni tempo tutte le informazioni richieste dall’Autorità preposta al
 finanziamento, in particolare quelle relative allo stato tecnico dei loro impianti. La medesima autorità
@@ -280,7 +280,7 @@ in riserva per la copertura di futuri disavanzi.
 e salvaguardando gli obiettivi aziendali, danno la precedenza alle persone residenti, purché idonee
 a occupare il posto di lavoro offerto.
 Esse tengono in debita considerazione candidature di chi si trova in disoccupazione o al beneficio
-dell’assistenza.15
+dell’assistenza.16
 b) condizioni
 1Le imprese beneficiarie del contributo, in sintonia con l’offerta stabilita, possono essere
 Art. 28
@@ -293,7 +293,7 @@ stabilita.
 CAPITOLO II
 Linee d’importanza cantonale
 Modalità di finanziamento
-Art. 2916 1Il Cantone contribuisce al finanziamento dell’offerta di trasporto pubblico per le linee
+Art. 2917 1Il Cantone contribuisce al finanziamento dell’offerta di trasporto pubblico per le linee
 d’importanza cantonale e richiede la partecipazione dei Comuni.
 2Tutti i Comuni del Cantone partecipano al finanziamento del costo non coperto delle spese di
 gestione delle linee regionali secondo le normative federali, delle linee che servono località
@@ -309,16 +309,16 @@ all’inizio della legislatura.
 sensi del cpv. 5, il contributo versato per il finanziamento dell’offerta di trasporto pubblico.
 Tassi di partecipazione dei Comuni:
 a) regola generale
-Art. 3017 1Per le prestazioni richieste di cui all’art. 23 cpv. 2 lett. a:
+Art. 3018 1Per le prestazioni richieste di cui all’art. 23 cpv. 2 lett. a:
 
 Art. modificato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
 Cpv. introdotto dalla L 21.2.2018; in vigore dal 13.4.2018 - BU 2018, 120.
-16 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80; precedenti modifiche: BU 2003,
+17 Art. modificato dalla L 17.12.2008; in vigore dal 1.1.2009 - BU 2009, 80; precedenti modifiche: BU 2003,
 154; BU 2005, 53.
-17 Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; precedente modifica: BU 2003,
+18 Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 53; precedente modifica: BU 2003,
 154.
-14
 15
+16
 
 5
 
@@ -327,7 +327,7 @@ a)
 
 tutti i Comuni del Cantone partecipano fino ad un massimo del 27.5% alla quota netta a carico
 del Cantone, dopo deduzione della partecipazione federale. Il riparto tra i Comuni è calcolato
-sulla base della chiave di riparto fissata per la Comunità tariffale;18
+sulla base della chiave di riparto fissata per la Comunità tariffale;19
 b) i Comuni serviti dalle linee di cui all’art. 29 cpv. 3 partecipano nella misura del 50% al
 finanziamento del costo non coperto lordo.
 2Dedotti i contributi federali e/o di terzi, la partecipazione finanziaria dei Comuni sull’onere residuo
@@ -337,13 +337,15 @@ b) del 50% per le spese di gestione di cui all’art. 23 cpv. 2 lett. b) e c);
 c) fino al 50% per le spese di gestione di cui all’art. 23 cpv. 2 lett. d) ed e);
 d) fino al 50% per interventi infrastrutturali a favore di linee d’importanza cantonale su strade
 comunali, di cui all’art. 20 cpv. 3.
-3Il contributo dei Comuni per gli investimenti è stabilito in funzione dei vantaggi loro derivanti, come,
-ad esempio, il miglioramento dell’accessibilità e della sicurezza locali, la riduzione delle immissioni,
-la migliore sistemazione urbanistica. Nello stabilire il contributo si tiene pure conto della capacità
-economica dei Comuni stessi.
+3Il contributo dei Comuni per gli investimenti è stabilito dal Consiglio di Stato in funzione dei vantaggi
+loro derivanti, come, ad esempio, il miglioramento dell’accessibilità e della sicurezza locali, la
+riduzione delle immissioni, la migliore sistemazione urbanistica. Nello stabilire il contributo si tiene
+pure conto della capacità economica dei Comuni stessi.20
+4Contro la decisione del Consiglio di Stato, i Comuni hanno la facoltà di ricorso al Gran Consiglio; è
+applicabile la legge sulla procedura amministrativa del 24 settembre 2013 (LPAmm).21
 Art. 31
 
-…19
+…22
 
 Ripartizione della partecipazione tra i Comuni
 1I Comuni stabiliscono consensualmente le rispettive quote di partecipazione.
@@ -354,9 +356,9 @@ alla forza finanziaria.
 Convenzioni con Cantoni o regioni confinanti
 1I rapporti con i Cantoni o le regioni confinanti che hanno per oggetto servizi di reciproco
 Art. 33
-interesse, vengono regolati con apposite Convenzioni, che devono in particolare specificare le
+interesse, vengono regolati con apposite convenzioni, che devono in particolare specificare le
 rispettive partecipazioni finanziarie.
-2Le Convenzioni sono stipulate dalle Autorità competenti a decidere sul finanziamento secondo
+2Le convenzioni sono stipulate dalle Autorità competenti a decidere sul finanziamento secondo
 l’articolo 26.
 CAPITOLO III
 Linee d’importanza locale
@@ -365,40 +367,37 @@ Art. 34
 
 Le spese per le linee d’importanza locale competono ai Comuni.
 CAPITOLO IV
-…20
+…23
 
 Art. 35
 
-…21
+…24
 CAPITOLO V
-…22
+…25
 
-Art. 35a
-
-…23
-
-18 Lett. modificata dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71; precedente modifica: BU 2009,
+19 Lett. modificata dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 71; precedente modifica: BU 2009,
 80.
-19 Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
-20 Capitolo abrogato dalla L 14.12.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche:
+20 Cpv. modificato dalla L 14.12.2015; in vigore dal 1.1.2025 - BU 2016, 322 e BU 2022, 98.
+21 Cpv. introdotto dalla L 14.12.2015; in vigore dal 1.1.2025 - BU 2016, 322 e BU 2022, 98.
+22 Art. abrogato dalla L 25.2.2003; in vigore dal 25.4.2003 - BU 2003, 154.
+23 Capitolo abrogato dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche:
 BU 2016, 322 e BU 2022, 98.
-21 Art. abrogato dalla L 14.12.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche: BU
+24 Art. abrogato dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche: BU
 2006, 233; BU 2015, 34.
-22 Capitolo abrogato dalla L 14.12.2015; in vigore dal 1.8.2016 - BU 2016, 322; precedente modifica: BU
+25 Capitolo abrogato dalla L 14.10.2015; in vigore dal 1.8.2016 - BU 2016, 322; precedente modifica: BU
 1998, 155.
-23 Art. abrogato dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche: BU
-1998, 155; BU 2005, 53; BU 2016, 322 e BU 2022, 98.
 
 6
 
 752.100
-Art. 35b-35t
+Art. 35a
 
-…24
+…26
 
+Art. 35b-35t …27
 Art. 35u
 
-…25
+…28
 TITOLO V
 Servizi integrativi
 
@@ -432,8 +431,8 @@ Convenzione
 1I rapporti con i beneficiari dei contributi sono regolati da convenzioni che indicano in
 Art. 40
 particolare la loro durata, il servizio prestato, le modalità d’esecuzione ed il contributo concesso.
-2La convenzione è stipulata dal Consiglio di Stato.
-3A livello comunale la convenzione è stipulata dal Municipio con la ratifica del suo legislativo.
+2La Convenzione è stipulata dal Consiglio di Stato.
+3A livello comunale la Convenzione è stipulata dal Municipio con la ratifica del suo legislativo.
 Rapporti e controlli
 1I beneficiari del contributo sono tenuti a sottoporre al Consiglio di Stato rispettivamente
 Art. 41
@@ -447,24 +446,24 @@ Art. 42
 Contro le decisioni del Consiglio di Stato che impongono la revoca o la restituzione totale
 o parziale dei contributi da parte del beneficiario, è dato ricorso al Tribunale cantonale
 amministrativo.
-Disposizioni speciali:
-a) Commissioni regionali
-
-Art. abrogati dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche: BU
+Art. abrogato dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche: BU
+1998, 155; BU 2005, 53; BU 2016, 322 e BU 2022, 98.
+27 Art. abrogati dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedenti modifiche: BU
 2016, 322 e BU 2022, 98.
-25 Art. abrogato dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedente modifica: BU
+28 Art. abrogato dalla L 14.10.2024; in vigore dal 20.12.2024 - BU 2024, 327; precedente modifica: BU
 2022, 98.
-24
+26
 
 7
 
 752.100
+Disposizioni speciali:
+a) Commissioni regionali
 1Se le Commissioni regionali non sono ancora costituite, la pianificazione cantonale,
 Art. 43
 l’offerta di trasporto e la costituzione di comunità tariffali, sono elaborate dal Consiglio di Stato in
 collaborazione con i Comuni e le imprese interessate.
 2Le altre disposizioni in materia rimangono invariate.
-
 b) Comunità tariffali
 1Per motivi d’opportunità o d’urgenza, il Cantone può decidere la costituzione di comunità
 Art. 44
@@ -479,8 +478,8 @@ Entrata in vigore
 1Decorsi i termini per l’esercizio del diritto di referendum la presente legge è pubblicata
 Art. 46
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.26
-Disposizione transitoria delle modifica del 17 dicembre 201427
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.29
+Disposizione transitoria delle modifica del 17 dicembre 201430
 Il Consiglio di Stato presenta al Gran Consiglio, durante il 2015, previa un’apposita consultazione
 dei diretti interessati, un messaggio e il relativo disegno di modifica della legge sui trasporti pubblici
 del 6 dicembre 1994, concernente le disposizioni sulla tassa di collegamento di cui al principio
@@ -489,8 +488,8 @@ conseguenti, segnatamente il conteggio dei parcheggi privati potenzialmente ogge
 collegamento.
 Pubblicata nel BU 1995, 39.
 
-26
-27
+29
+30
 
 8
 
