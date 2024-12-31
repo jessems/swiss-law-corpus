@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinaziun dals 16 da schaner 2019 davart las multas disciplinaras (OMD)"
 short: "OMD"
 lang: "rm"
-version: "2024-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20241209/rm/xml/fedlex-data-admin-ch-eli-cc-2019-93-20241209-rm-xml-1.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-2019-93-20250101-rm-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun davart las multas disciplinaras
 
 (OMD)
 
-dals 16 da schaner 2019 (versiun dals 9 da december 2024)
+dals 16 da schaner 2019 (versiun dals 1. da schaner 2025 )
 
 Il Cussegl federal svizzer,
 
@@ -372,8 +372,8 @@ Agiunta 1
 | 2. las glischs da tschajera davosvart | 40 |
 | 3. las glischs da tschertga | 40 |
 | 4. las glischs da lavur | 40 |
-| 326. 1. Prestgaudar nunnecessariamain il motor d’in vehichel fermà (art. 33 lit. a ORT) | 60 |
-| 2. Laschar ir nunnecessariamain il motor d’in vehichel fermà (art. 33 lit. a ORT) | 60 |
+| 326. 1. Prestgaudar nunnecessariamain il motor d’in vehichel fermà (art. 33 lit. a ORT) | 80 |
+| 2. Laschar ir nunnecessariamain il motor d’in vehichel fermà (art. 33 lit. a ORT) | 80 |
 | 327. 1. Utilisar in’autostrada u in’autovia cun ina moto cun ina cilindrada fin 50 cm<sup>3</sup> u cun ina prestaziun fin 4 kW (art. 35 al. 2 ORT) | 100 |
 | 2. Utilisar in’autostrada u in’autovia cun in auter vehichel a motor che n’è betg admess sin l’autostrada u sin l’autovia (art. 35 al. 1, 2 e 4 ORT) | 140 |
 | 3. Utilisar in’autostrada u in’autovia cun pneus cun guttas (art. 35 al. 2 ORT) | 60 |
@@ -576,27 +576,30 @@ Agiunta 2
 | 2001. Violar l’obligaziun da dar infurmaziuns, cun refusar da far indicaziuns (art. 116 lit. a LAsil) | [tab]200 |
 | III. Lescha federala dals 19 da december 1986[^17] davart la concurrenza illoiala (LCI) |  |
 | 3001. Violar l’obligaziun d’inditgar ils pretschs u ils pretschs da basa (art. 24 al. 1 lit. a ed al. 2 LCI) | [tab]200 |
-| IV. Lescha federala dal 1. da fanadur 1966[^18] davart la protecziun da la natira e da la patria (LPNP) |  |
-| 4001. Cleger, chavar ora, strair ora, manar davent, offrir, vender, cumprar u destruir, nunautorisadamain, betg dapli che tschintg plantas selvadias da las spezias che figureschan en l’agiunta 2 da la OPNP[^19] (art. 24*a* al. 1 lit. b LPNP, art. 20 al. 1 e 5 OPNP) | [tab]100 |
-| V. Lescha d’armas dals 20 da zercladur 1997[^20] (LArm) |  |
+| III<sup>bis</sup>. Lescha federala dals 29 da settember 2023[^18] davart il scumond da cuvrir la fatscha (LSCF) |  |
+| 3001<sup>bis</sup>. Cuvrir u zuppentar la fatscha en lieus publics u privats ch’èn accessibels a la publicitad gratuitamain u cunter pajament, senza ch’i saja avant maun in’excepziun tenor l’artitgel 2 alinea 2 LSCF (art. 2 al. 1 e 2 sco er art. 3 al. 1 LSCF) | 100 |
+| 3002<sup>bis</sup>. Cuvrir la fatscha senza permissiun en lieus publics (art. 2 al. 1 e 3 sco er art. 3 al. 1 LSCF) | 100 |
+| IV. Lescha federala dal 1. da fanadur 1966[^19] davart la protecziun da la natira e da la patria (LPNP) |  |
+| 4001. Cleger, chavar ora, strair ora, manar davent, offrir, vender, cumprar u destruir, nunautorisadamain, betg dapli che tschintg plantas selvadias da las spezias che figureschan en l’agiunta 2 da la OPNP[^20] (art. 24*a* al. 1 lit. b LPNP, art. 20 al. 1 e 5 OPNP) | [tab]100 |
+| V. Lescha d’armas dals 20 da zercladur 1997[^21] (LArm) |  |
 | 5001. Betg avair cun sai la permissiun da purtar in’arma (art. 34 al. 1 lit. h LArm) | [tab]20 |
 | 5002. Transportar armas da fieu senza separar l’arma da la muniziun (art. 34 al. 1 lit. n LArm) | [tab]300 |
-| VI. Lescha dals 19 da mars 2010[^21] davart la taxa da las vias naziunalas (LUVN) |  |
+| VI. Lescha dals 19 da mars 2010[^22] davart la taxa da las vias naziunalas (LUVN) |  |
 | 6001. Utilisar ina via naziunala d’emprima u da segunda classa senza la vignetta ch’è prescritta per la perioda da taxaziun (art. 14 al. 1 en cumbinaziun cun ils art. 6*a*–7*a* ed 8 LUVN). | 200 |
 | 6002. Utilisar ina via naziunala d’emprima u da segunda classa cun ina vignetta collanta ch’è prescritta per la perioda da taxaziun, la quala n’è betg tatgada directamain vi dal vehichel, n’è betg tatgada al lieu prescrit u è donnegiada (art. 14 al. 1 en cumbinaziun cun ils art. 6*a*, 7 ed 8 LUVN). | 200 |
-| VII. Lescha federala dals 3 d’october 1975[^22] davart la navigaziun interna (LNI) |  |
+| VII. Lescha federala dals 3 d’october 1975[^23] davart la navigaziun interna (LNI) |  |
 | **1.****Disposiziuns administrativas** | [tab] |
-| 7100. Betg avair cun sai ils documents prescrits (art. 45 e 46 LNI, art. 8 ONI[^23], art. 1.06 RNC[^24]) |  |
+| 7100. Betg avair cun sai ils documents prescrits (art. 45 e 46 LNI, art. 8 ONI[^24], art. 1.06 RNC[^25]) |  |
 | 1. Betg avair cun sai il permiss da manischar prescrit u la patenta da navigaziun prescritta (art. 45 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
 | 2. Betg avair cun sai il document da la bartga u il document d’admissiun (art. 46 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
-| 3. Betg avair cun sai il document davart la regulaziun da la svapur (art. 48 LNI, art. 14 al. 3 DE-OMBast[^25]) | 20 |
+| 3. Betg avair cun sai il document davart la regulaziun da la svapur (art. 48 LNI, art. 14 al. 3 DE-OMBast[^26]) | 20 |
 | 7101. 1. Annunziar memia tard fatgs che pretendan da midar, da cumplettar, da remplazzar u d’emetter in nov document da legitimaziun u in nov document d’admissiun (art. 48 LNI, art. 85 al. 2 e 98 al. 2 ONI, art. 14.07 RNC) | [tab]20 |
 | 2. Annunziar memia tard ina midada da domicil al nov domicil svizzer (art. 48 LNI, art. 84 al. 3 ONI, art. 12.07 RNC) | 20 |
 | 7102. Manar u surlaschar – senza document da la bartga u document d’admissiun, senza numers d’immatriculaziun u cun fauss numers d’immatriculaziun – ina bartga che stuess avair numers d’immatriculaziun, dentant betg in’assicuranza (art. 48 e 46 LNI, art. 16 al. 1, 92 e 157 ONI, art. 2.01 e 14.01 al. 1 e 4 RNC) | [tab]100 |
 | 7103. Betg montar ils numers d’immatriculaziun u betg montar ils numers tenor las prescripziuns (art. 48 LNI, art. 16 al. 1 e 17 ONI, art. 2.01 e 2.02 RNC) | [tab]40 |
 | 7104. Betg inscriver u betg inscriver tenor las prescripziuns bartgas ch’èn pli curtas che 2,50 m, bartgas da riva e bartgas sumegliantas, bartgas a pala, bartgas da cursa da remblar, aissas a vela e kitesurfs sco er ulteriuras bartgas che na ston betg avair numers d’immatriculaziun (art. 48 LNI, art. 16 al. 3 ed art. 163 al. 3 ONI; art. 2.01 al. 1 RNC) | [tab]40 |
 | 7105. Utilisar u staziunar senza permissiun ina bartga cun lieu da domicil a l’exteriur (art. 46 LNI, art. 105 ONI) | [tab]50 |
-| 7106. Laschar passar il termin da la controlla posteriura obligatorica da la svapur u da la controlla periodica dal sistem dals filters da particlas per passa 3 mais, dentant per betg pli ditg che 6 mais (art. 48 LNI, art. 17 lit. a cifra 4 OMBast[^26], art. 8 al. 2 DE-OMBast) | [tab]100 |
+| 7106. Laschar passar il termin da la controlla posteriura obligatorica da la svapur u da la controlla periodica dal sistem dals filters da particlas per passa 3 mais, dentant per betg pli ditg che 6 mais (art. 48 LNI, art. 17 lit. a cifra 4 OMBast[^27], art. 8 al. 2 DE-OMBast) | [tab]100 |
 | 2. Reglas per il staziunament |  |
 | 7200. Staziunament |  |
 | 1. en il sectur da plantas d’aua, sco channa, schervettas u rosas da l’aua (art. 48 LNI, art. 59 al. 1 ONI) | 100 |
@@ -661,21 +664,21 @@ Agiunta 2
 | 7504. Sfunsar en passadis marcads (art. 40 al. 1 LNI, art. 11.04 al. 2 RNC) | 100 |
 | 7505. Betg resguardar il segn da scumond A14 tenor l’agiunta 4 ONI (art. 40 al. 1 LNI en cumbinaziun cun l’art. 36 al. 1 ONI) | 50 |
 | 7506. Utilisar nunautorisadamain in scooter da sfunsar (art. 40 al. 1 LNI, art. 54*a* al. 1 e 2 ONI) | 100 |
-| VIII. Lescha da narcotics dals 3 d’october 1951[^27] (LNarc) |  |
+| VIII. Lescha da narcotics dals 3 d’october 1951[^28] (LNarc) |  |
 | 8001. Consum intenziunà nunautorisà da narcotics che han effects dal tip da cannabis (art. 19*a* cifra 1 LNarc) | [tab]100 |
-| IX. Lescha dals 7 d’october 1983[^28] davart la protecziun da l’ambient (LPAmb) |  |
+| IX. Lescha dals 7 d’october 1983[^29] davart la protecziun da l’ambient (LPAmb) |  |
 | 9001. Utilisar in post da rimnada public per materias reciclablas ordaifer las uras da manaschi prescrittas (art. 61 al. 1 lit. a, art. 12 al. 1 lit. c LPAmb) | [tab]50 |
-| 9002. Betg avair cun sai il fegl accumpagnant durant il transport da ruments (art. 61 al. 1 lit. k LPAmb, art. 31 al. 4<sup>bis</sup> e 6 OTrR[^29]) | [tab]100 |
-| X. Lescha federala dals 3 d’october 2008[^30] davart la protecziun cunter il fimar passiv |  |
+| 9002. Betg avair cun sai il fegl accumpagnant durant il transport da ruments (art. 61 al. 1 lit. k LPAmb, art. 31 al. 4<sup>bis</sup> e 6 OTrR[^30]) | [tab]100 |
+| X. Lescha federala dals 3 d’october 2008[^31] davart la protecziun cunter il fimar passiv |  |
 | 10001. Fimar en localitads serradas ch’èn accessiblas al public (art. 2 al. 1, art. 5 al. 1 lit. a da la Lescha federala davart la protecziun cunter il fimar passiv) | [tab]80 |
-| XI. Lescha dal guaud dals 4 d’october 1991[^31] (LG) |  |
+| XI. Lescha dal guaud dals 4 d’october 1991[^32] (LG) |  |
 | 11001. Betg resguardar las restricziuns d’access en tscherts territoris da guaud (art. 14 al. 2 lit. a ed art. 43 al. 1 lit. c LG) | [tab]100 |
 | 11002. Charrar nunautorisadamain en il guaud u sin vias forestalas cun vehichels a motor (art. 15 ed art. 43 al. 1 lit. d LG) | [tab]100 |
-| XII. Lescha da chatscha dals 20 da zercladur 1986[^32] (LChP) |  |
+| XII. Lescha da chatscha dals 20 da zercladur 1986[^33] (LChP) |  |
 | 12001. Entrar, senza motiv suffizient, cun in’arma da fieu en in territori da chatscha (art. 18 al. 1 lit. b ed al. 3 LChP) | [tab]200 |
 | 12002. Laschar chatschar chauns (art. 18 al. 1 lit. d ed al. 3 LChP) | [tab]150 |
-| 12003. Entrar u charrar en zonas da paus per animals selvadis ordaifer las rutas e sendas designadas (art. 18 al. 1 lit. e ed al. 3 LChP, art. 4<sup>ter</sup> OChP[^33]) | [tab]150 |
-| 12004. Betg resguardar l’obligaziun da tegnair ils chauns a la tschinta en asils federals da selvaschina (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. c OAFS[^34]) ed en reservats d’utschels da l’aua e d’utschels migrants (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. c ORUAM[^35]) | [tab]150 |
+| 12003. Entrar u charrar en zonas da paus per animals selvadis ordaifer las rutas e sendas designadas (art. 18 al. 1 lit. e ed al. 3 LChP, art. 4<sup>ter</sup> OChP[^34]) | [tab]150 |
+| 12004. Betg resguardar l’obligaziun da tegnair ils chauns a la tschinta en asils federals da selvaschina (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. c OAFS[^35]) ed en reservats d’utschels da l’aua e d’utschels migrants (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. c ORUAM[^36]) | [tab]150 |
 | 12005. Far tenda u campar libramain en asils federals da selvaschina (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. e OAFS) | [tab]150 |
 | 12006. Laschar sgular eromobils civils nunequipads en asils federals da selvaschina (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. f<sup>bis</sup> OAFS) ed en reservats d’utschels da l’aua e d’utschels migrants (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. f<sup>bis</sup> ORUAM) | [tab]150 |
 | 12007. Ir cun skis ordaifer pistas, rutas u loipas marcadas en asils federals da selvaschina (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. g OAFS) | [tab]150 |
@@ -683,11 +686,11 @@ Agiunta 2
 | 12009. Utilisar kitesurfs u utensils sumegliants e laschar ir bartgas da model en reservats d’utschels da l’aua e d’utschels migrants (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. g ORUAM) | [tab]150 |
 | 12010. Pavlar animals selvadis ed endrizzar salinas en asils federals da selvaschina (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. b<sup>bis</sup> OAFS) ed en reservats d’utschels da l’aua e d’utschels migrants (art. 18 al. 1 lit. e ed al. 3 LChP, art. 5 al. 1 lit. b<sup>bis</sup> ORUAM) | [tab]150 |
 | 12011. Betg avair cun sai durant la chatscha ils documents prescrits (art. 18 al. 4 LChP), per mintga document mancant | [tab]20 |
-| XIII. Lescha federala dals 21 da zercladur 1991[^36] davart la pestga (LFP) |  |
-| 13001. Pigliar peschs u giombers durant il temp da schanetg (art. 17 al. 1 lit. a ed al. 3 LFP, art. 1 al. 1–3 OLFP[^37]), per pesch u giomber | [tab]100 |
+| XIII. Lescha federala dals 21 da zercladur 1991[^37] davart la pestga (LFP) |  |
+| 13001. Pigliar peschs u giombers durant il temp da schanetg (art. 17 al. 1 lit. a ed al. 3 LFP, art. 1 al. 1–3 OLFP[^38]), per pesch u giomber | [tab]100 |
 | 13002. Sutpassar las mesiras minimalas da peschs u da giombers (art. 17 al. 1 lit. a ed al. 3 LFP, art. 2 al. 1 e 4 OLFP), per pesch u giomber | [tab]100 |
 | 13003. Betg resguardar ils scumonds da pestga (art. 17 al. 1 lit. a ed al. 3 LFP, art. 2*a* OLFP), per pesch u giomber | [tab]150 |
-| XIV. Lescha federala dals 23 da mars 2001[^38] davart il commerzi ambulant |  |
+| XIV. Lescha federala dals 23 da mars 2001[^39] davart il commerzi ambulant |  |
 | 14001. Pratitgar il commerzi ambulant senza permissiun (art. 14 al. 1 lit. b ed al. 2 da la Lescha federala davart il commerzi ambulant) | [tab]200 |
 | 14002. Offrir rauba u servetschs, sche la vendita da questa rauba u da quests servetschs en il commerzi ambulant cuntrafa a restricziuns u a scumonds (art. 14 al. 1 lit. e ed al. 2 da la Lescha federala davart il commerzi ambulant) | [tab]200 |
 | 14003. Betg avair cun sai la permissiun durant pratitgar il commerzi ambulant (art. 14 al. 1 lit. f ed al. 2 da la Lescha federala davart il commerzi ambulant) | [tab]20 |
@@ -700,7 +703,7 @@ Agiunta 3
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-…[^39]
+…[^40]
 
 [^1]: SR 314.1
 [^2]: SR 741.01
@@ -719,25 +722,26 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^15]: SR 142.20
 [^16]: SR 142.31
 [^17]: SR 241
-[^18]: SR 451
-[^19]: O dals 16 da schan. 1991 davart la protecziun da la natira e da la patria (SR 451.1)
-[^20]: SR 514.54
-[^21]: SR 741.71
-[^22]: SR 747.201
-[^23]: O dals 8 da nov. 1978 davart la navigaziun interna (SR 747.201.1)
-[^24]: O dals 17 da mars 1976 davart la navigaziun sin il Lai da Constanza (SR 747.223.1)
-[^25]: Disposiziuns executivas dal DATEC dals 28 d’avust 2017 tar l’O davart las exigenzas per ils motors da bartgas sin las auas svizras (SR 747.201.31)
-[^26]: O dals 14 d’oct. 2015 davart las exigenzas per ils motors da bartgas sin las auas svizras (SR 747.201.3)
-[^27]: SR 812.121
-[^28]: SR 814.01
-[^29]: O dals 22 da zer. 2005 davart il traffic da ruments (SR 814.610)
-[^30]: SR 818.31
-[^31]: SR 921.0
-[^32]: SR 922.0
-[^33]: O da chatscha dals 29 da favr. 1988 (SR 922.01)
-[^34]: O dals 30 da sett. 1991 davart ils asils federals da selvaschina (SR 922.31)
-[^35]: O dals 21 da schan. 1991 davart ils reservats d’utschels da l’aua e d’utschels migrants d’impurtanza internaziunala e naziunala (SR 922.32)
-[^36]: SR 923.0
-[^37]: O dals 24 da nov. 1993 tar la LF davart la pestga (SR 923.01)
-[^38]: SR 943.1
-[^39]: Las midadas pon vegnir consultadas en la AS 2019 529.
+[^18]: SR 311.6
+[^19]: SR 451
+[^20]: O dals 16 da schan. 1991 davart la protecziun da la natira e da la patria (SR 451.1)
+[^21]: SR 514.54
+[^22]: SR 741.71
+[^23]: SR 747.201
+[^24]: O dals 8 da nov. 1978 davart la navigaziun interna (SR 747.201.1)
+[^25]: O dals 17 da mars 1976 davart la navigaziun sin il Lai da Constanza (SR 747.223.1)
+[^26]: Disposiziuns executivas dal DATEC dals 28 d’avust 2017 tar l’O davart las exigenzas per ils motors da bartgas sin las auas svizras (SR 747.201.31)
+[^27]: O dals 14 d’oct. 2015 davart las exigenzas per ils motors da bartgas sin las auas svizras (SR 747.201.3)
+[^28]: SR 812.121
+[^29]: SR 814.01
+[^30]: O dals 22 da zer. 2005 davart il traffic da ruments (SR 814.610)
+[^31]: SR 818.31
+[^32]: SR 921.0
+[^33]: SR 922.0
+[^34]: O da chatscha dals 29 da favr. 1988 (SR 922.01)
+[^35]: O dals 30 da sett. 1991 davart ils asils federals da selvaschina (SR 922.31)
+[^36]: O dals 21 da schan. 1991 davart ils reservats d’utschels da l’aua e d’utschels migrants d’impurtanza internaziunala e naziunala (SR 922.32)
+[^37]: SR 923.0
+[^38]: O dals 24 da nov. 1993 tar la LF davart la pestga (SR 923.01)
+[^39]: SR 943.1
+[^40]: Las midadas pon vegnir consultadas en la AS 2019 529.
