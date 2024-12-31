@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20240101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20250101-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1993** 1238; BBl **1992** II 1345
 
 Abgeschlossen in Strassburg am 16. November 1989 <br>Von der Bundesversammlung genehmigt am 22. September 1992[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992 <br>In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2024)
+(Stand am 1. Januar 2025)
 
 *Präambel*
 
@@ -248,13 +248,13 @@ Der Generalsekretär des Europarats notifiziert den Vertragsparteien, den andere
 
 *Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 
-Geschehen zu Strassburg am 16. November 1989 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens, den Nichtmitgliedstaaten, die an der Ausarbeitung <br>dieses Übereinkommens beteiligt waren, und allen zum Beitritt zu dem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
+Geschehen zu Strassburg am 16. November 1989 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den anderen Vertragsstaaten des Europäischen Kulturabkommens, den Nichtmitgliedstaaten, die an der Ausarbeitung dieses Übereinkommens beteiligt waren, und allen zum Beitritt zu dem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
 
 *(Es folgen die Unterschriften)*
 
 Anhang
 
-# Liste der verbotenen Wirkstoffe und Methoden 2024/Welt-Anti-Doping-Code: Jederzeit verbotene Wirkstoffe und Methoden (in und ausserhalb von Wettkämpfen)[^5]
+# Liste der verbotenen Wirkstoffe und Methoden 2025/Welt-Anti-Doping-Code: Jederzeit verbotene Wirkstoffe und Methoden (in und ausserhalb von Wettkämpfen)[^5]
 
 Geltungsbereich am 30. November 2017
 
@@ -323,4 +323,4 @@ Geltungsbereich am 30. November 2017
 [^2]: SR 0.440.1
 [^3]: Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur.
 [^4]: SR 0.192.030
-[^5]: Dieser Anhang wird in der AS nicht publiziert; die «Liste der verbotenen Wirkstoffe und Methoden 2024/Welt-Anti-Doping-Code: Jederzeit verbotene Wirkstoffe und Methoden (in und ausserhalb von Wettkämpfen)» kann gemäss Artikel 19 des Sportförderungsgesetzes vom 17. Juni 2011 (SR 415.0) für Massnahmen gegen Doping bei der zuständigen Stelle (Antidoping Schweiz) auf französisch und deutsch kostenlos unter www.antidoping.ch abgerufen werden.
+[^5]: Dieser Anhang wird in der AS nicht publiziert; die «Liste der verbotenen Wirkstoffe und Methoden 2025 / Welt-Anti-Doping-Code: Jederzeit verbotene Wirkstoffe und Methoden (in und ausserhalb von Wettkämpfen)» kann gemäss Artikel 19 des Sportförderungsgesetzes vom 17. Juni 2011 (SR 415.0) für Massnahmen gegen Doping bei der zuständigen Stelle (Antidoping Schweiz) auf französisch und deutsch kostenlos unter: www.antidoping.ch abgerufen werden.
