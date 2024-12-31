@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/5424/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/5487/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 04.04.1954 (Stand 01.01.2024)
+Vom 04.04.1954 (Stand 01.01.2025)
 
 Der Kantonsrat von Solothurn
 
@@ -1369,7 +1369,7 @@ beschliesst:
 
 <sup>1</sup> Bis zur Unterzeichnung des Inventars durch die Erben und den Amtschreiber kann der Amtschreiber auf Antrag der Erben anstelle der Schätzung des Gemeindepräsidenten eine neue Schätzung anordnen.
 
-<sup>2</sup> Grundstücke sind in jedem Falle durch die Bezirksschätzungskommission nach dem Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 1972[^69], die Wertschriften und Beweglichkeiten durch einen oder mehrere vom Amtschreiber bezeichnete Experten neu zu schätzen.
+<sup>2</sup> Grundstücke, Wertschriften und Beweglichkeiten sind durch einen oder mehrere vom Amtschreiber bezeichnete Experten neu zu schätzen.\*
 
 <sup>3</sup> Können sich die Erben über den Wert trotz neuer Schätzung nicht einigen, sind sie durch den Amtschreiber an den Richter zu weisen.
 
@@ -1377,7 +1377,7 @@ beschliesst:
 
 ###### § 192<sup>bis</sup>\* 7. Errichtungsgebühr
 
-<sup>1</sup> Der Kantonsrat bestimmt im Gebührentarif die Gebühr für die Errichtung des Inventars.[^70]
+<sup>1</sup> Der Kantonsrat bestimmt im Gebührentarif die Gebühr für die Errichtung des Inventars.[^69]
 
 ###### § 193 8. Schätzungsgrundsätze
 
@@ -1443,7 +1443,7 @@ beschliesst:
 
 ###### § 205 A. Bewilligung Art. 580 ZGB
 
-<sup>1</sup> Das Begehren um Bewilligung eines öffentlichen Inventars ist innert der bundesrechtlichen[^71] Monatsfrist beim zuständigen Amtschreiber einzureichen.
+<sup>1</sup> Das Begehren um Bewilligung eines öffentlichen Inventars ist innert der bundesrechtlichen[^70] Monatsfrist beim zuständigen Amtschreiber einzureichen.
 
 <sup>2</sup> Der Amtschreiber teilt seinen Entscheid den Erben und der Kindes- und Erwachsenenschutzbehörde am letzten Wohnsitz des Erblassers mit.\*
 
@@ -1527,7 +1527,7 @@ beschliesst:
 
 <sup>1</sup> Der Amtschreiber hat Verträge über angefallene Erbanteile, die bei ihm angemeldet werden, in den betreffenden Inventaren anzumerken. Dem Erwerber, soweit er nicht selbst Erbe ist, hat der Amtschreiber den Tag einer allfälligen Teilung anzuzeigen.
 
-###### § 221 D. Ortsgebrauch Art. 5, 611, 613 und 621[^72] ZGB
+###### § 221 D. Ortsgebrauch Art. 5, 611, 613 und 621[^71] ZGB
 
 <sup>1</sup> Es gilt als Ortsgebrauch, dass aus dem elterlichen Nachlass die Söhne die Waffen, Kleider und Kleinodien des Vaters, die Töchter die Kleider und Kleinodien der Mutter erhalten. Ihr Wert ist anzurechnen, wenn die Anrechnung von einem der Erben verlangt wird.
 
@@ -1565,9 +1565,9 @@ beschliesst:
 
 <sup>1</sup> Die Tätigkeit des Willensvollstreckers im Erbgangsverfahren unterliegt der Aufsicht des Amtsgerichtspräsidenten.
 
-<sup>2</sup> Gegen Anordnungen und Unterlassungen des Willensvollstreckers (Art. 517 und 518 ZGB[^73]) kann beim Amtsgerichtspräsidenten Beschwerde geführt werden. Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Schweizerischen Zivilprozessordnung[^74] über das summarische Verfahren, wobei der Untersuchungsgrundsatz gilt.
+<sup>2</sup> Gegen Anordnungen und Unterlassungen des Willensvollstreckers (Art. 517 und 518 ZGB[^72]) kann beim Amtsgerichtspräsidenten Beschwerde geführt werden. Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Schweizerischen Zivilprozessordnung[^73] über das summarische Verfahren, wobei der Untersuchungsgrundsatz gilt.
 
-<sup>3</sup> Gegen Entscheide des Amtsgerichtspräsidenten kann beim Obergericht innert 10 Tagen seit der Zustellung des begründeten Entscheides Beschwerde geführt werden. Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Schweizerischen Zivilprozessordnung[^75] über die Beschwerde.
+<sup>3</sup> Gegen Entscheide des Amtsgerichtspräsidenten kann beim Obergericht innert 10 Tagen seit der Zustellung des begründeten Entscheides Beschwerde geführt werden. Das Verfahren richtet sich sinngemäss nach den Bestimmungen der Schweizerischen Zivilprozessordnung[^74] über die Beschwerde.
 
 # 5. Vierter Teil: Das Sachenrecht
 
@@ -1625,7 +1625,7 @@ beschliesst:
 
 ###### § 231 IV. Entschädigung 1. Arten
 
-<sup>1</sup> Die Enteigneten haben Anspruch auf volle Entschädigung, die mangels Verständigung durch die Kantonale Schätzungskommission, im Rekursfall durch das Obergericht[^76] ausgemittelt wird.
+<sup>1</sup> Die Enteigneten haben Anspruch auf volle Entschädigung, die mangels Verständigung durch die Kantonale Schätzungskommission, im Rekursfall durch das Obergericht[^75] ausgemittelt wird.
 
 <sup>2</sup> Die Enteignungsentschädigung soll in der Regel in Geld bestehen. Anstelle der Geldleistung kann mit Zustimmung des Enteigneten ganz oder teilweise eine Sachleistung treten. Über die Pflicht zur Leistung von Realersatz und über den Anrechnungswert entscheiden die kantonalen Schätzungsorgane.
 
@@ -1639,7 +1639,7 @@ beschliesst:
 - b) den Verkehrswert des enteigneten Rechtes, inbegriffen den Minderwert der verbleibenden Rechte;
 - c) irgendwelche dem Enteigneten in diesem Zusammenhang erwachsenden Nachteile.
 
-<sup>1<sup>bis</sup></sup> Bei der Enteignung von Kulturland im Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991[^77] ist als Verkehrswert zusätzlich zum ermittelten Höchstpreis nach Artikel 66 BGBB[^78] der betriebswirtschaftliche Verlust nach kantonsüblicher Bewirtschaftung zu entschädigen, soweit nicht Realersatz geleistet wird. Der Regierungsrat regelt die Einzelheiten in einer Verordnung und kann sich in dieser auf die Berechnungshilfe der Konferenz der Landwirtschaftsämter oder eine andere anerkannte und gleichwertige Publikation stützen.\*
+<sup>1<sup>bis</sup></sup> Bei der Enteignung von Kulturland im Geltungsbereich des Bundesgesetzes über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991[^76] ist als Verkehrswert zusätzlich zum ermittelten Höchstpreis nach Artikel 66 BGBB[^77] der betriebswirtschaftliche Verlust nach kantonsüblicher Bewirtschaftung zu entschädigen, soweit nicht Realersatz geleistet wird. Der Regierungsrat regelt die Einzelheiten in einer Verordnung und kann sich in dieser auf die Berechnungshilfe der Konferenz der Landwirtschaftsämter oder eine andere anerkannte und gleichwertige Publikation stützen.\*
 
 <sup>2</sup> Die besonderen Vorteile, die dem Enteigneten aus dem Unternehmen erwachsen, sind dabei anzurechnen.
 
@@ -1692,7 +1692,7 @@ beschliesst:
 
 <sup>4</sup> Der Anspruch auf Rückübertragung des Eigentums verjährt ein Jahr nach Ablauf der Frist, im Falle von Absatz 1 litera b in einem Jahr, nachdem der Enteignete von der geplanten Zweckentfremdung Kenntnis erhalten hat.
 
-<sup>5</sup> Über die Rückübertragung und Fristverlängerung entscheidet diejenige Behörde, die die Enteignung bewilligt hat[^79].
+<sup>5</sup> Über die Rückübertragung und Fristverlängerung entscheidet diejenige Behörde, die die Enteignung bewilligt hat[^78].
 
 ###### § 237\* VIII. Materielle Enteignung 1. Grundsatz
 
@@ -1824,7 +1824,7 @@ beschliesst:
 
 ###### § 257 b) Bestehende Waldungen
 
-<sup>1</sup> Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement[^80] verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei Gemeidestrassen der Gemeinderat.\*
+<sup>1</sup> Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement[^79] verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei Gemeidestrassen der Gemeinderat.\*
 
 <sup>2</sup> Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung zu entrichten, die mangels Einigung im Schätzungsverfahren festgelegt wird.\*
 
@@ -1998,7 +1998,7 @@ beschliesst:
 
 <sup>1</sup> Nach kantonalem Recht entsteht mit Fälligkeit der zugrunde liegenden Forderung ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht:\*
 
-- a)\* zugunsten des Staates für die Handänderungssteuer[^81], die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten der Grundbuchvermessung und der Katasterschätzung;
+- a)\* zugunsten des Staates für die Handänderungssteuer[^80], die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten der Grundbuchvermessung und der Katasterschätzung;
 - b)\* zugunsten der Gemeinden, der Wasserversorgungsunternehmen sowie der Abwasserbeseitigungsunternehmen für die letzten verfallenen jährlichen Benützungsgebühren;
 - c) in den von der Spezialgesetzgebung bezeichneten Fällen.
 
@@ -2103,7 +2103,7 @@ beschliesst:
 
 <sup>2</sup> Gegen eine vom Grundbuchamt erlassene Verfügung kann innert 30 Tagen seit Zustellung Beschwerde beim Obergericht erhoben werden.\*
 
-<sup>3</sup> Das Beschwerdeverfahren richtet sich unter Vorbehalt abweichender Vorschriften des Bundesrechts nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 15. November 1970[^82] über das Verfahren vor den Verwaltungsgerichtsbehörden.\*
+<sup>3</sup> Das Beschwerdeverfahren richtet sich unter Vorbehalt abweichender Vorschriften des Bundesrechts nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 15. November 1970[^81] über das Verfahren vor den Verwaltungsgerichtsbehörden.\*
 
 ###### § 299 D. Anmerkung öffentlich-rechtlicher Beschränkungen Art. 962 ZGB\*
 
@@ -2173,7 +2173,7 @@ beschliesst:
 
 <sup>1</sup> Forderungen für Wirtszeche und Forderungen aus dem Kleinverkauf geistiger Getränke sind nach Ablauf von 30 Tagen nicht mehr klagbar; ausgenommen sind die Forderungen für Gastmähler und an logierende Durchreisende sowie an Pensionäre.
 
-###### § 311 [^83]
+###### § 311 [^82]
 
 ###### § 312 B. Grundstückkauf Art. 216 OR I. Öffentliche Beurkundung
 
@@ -2187,7 +2187,7 @@ beschliesst:
 
 ###### § 314 C. Freiwillige Versteigerung Art. 236 OR I. Grundstücke, Handelswaren und Vieh 1. Bewilligung
 
-<sup>1</sup> Wer Handelswaren oder Viehware zur freiwilligen Versteigerung bringen will, bedarf der Bewilligung des Amtschreibers[^84].
+<sup>1</sup> Wer Handelswaren oder Viehware zur freiwilligen Versteigerung bringen will, bedarf der Bewilligung des Amtschreibers[^83].
 
 <sup>2</sup> Die Bewilligung wird erteilt, wenn der Versteigerer sein Handelsgeschäft oder seinen Landwirtschaftsbetrieb aufgeben will oder wenn die Versteigerung aus anderen Gründen notwendig erscheint.
 
@@ -2269,7 +2269,7 @@ beschliesst:
 
 ###### § 328 A. Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 
-<sup>1</sup> Vereinbarungen zwischen Verbänden der Arbeitgeber und Arbeitnehmer über Fragen des Arbeitsverhältnisses können nach Massgabe bundesrechtlicher Vorschriften[^85] allgemeinverbindlich erklärt werden.
+<sup>1</sup> Vereinbarungen zwischen Verbänden der Arbeitgeber und Arbeitnehmer über Fragen des Arbeitsverhältnisses können nach Massgabe bundesrechtlicher Vorschriften[^84] allgemeinverbindlich erklärt werden.
 
 <sup>2</sup> Für den Vollzug der bundesrechtlichen Bestimmungen über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen sind der Regierungsrat und das Volkswirtschaftsdepartement zuständig.
 
@@ -2279,7 +2279,7 @@ beschliesst:
 
 ###### § 330 C. Lehrvertrag, Aufsicht über Ausführung
 
-<sup>1</sup> Die Aufsicht über die Ausführung der Bestimmungen über den Lehrvertrag wird durch den Regierungsrat oder das von ihm bezeichnete Departement ausgeübt.[^86]
+<sup>1</sup> Die Aufsicht über die Ausführung der Bestimmungen über den Lehrvertrag wird durch den Regierungsrat oder das von ihm bezeichnete Departement ausgeübt.[^85]
 
 ###### § 331 D. Schlichtung von Streitigkeiten
 
@@ -2427,21 +2427,21 @@ beschliesst:
 
 ###### § 355 A. Zuständigkeit I. Amtsgerichtspräsident
 
-<sup>1</sup> Der Amtsgerichtspräsident ist im summarischen Verfahren zuständig:\*
+<sup>1</sup> Der Amtsgerichtspräsident ist zuständig:\*
 
 - a)\* zur Entziehung oder Beschränkung der Geschäftsführungs- oder Vertretungsbefugnis (Art. 565, 603, 767 Abs. 1 und 815 Abs. 2 OR);
-- b) zum Entscheid bei Widerspruch eines Gesellschafters gegen einen von den Liquidatoren beschlossenen Verkauf von Grundstücken zu einem Gesamtübernahmepreis, gegen die Ablehnung eines solchen oder gegen die beschlossene Art der Veräusserung (Art. 585 Abs. 3 und 619 OR);
-- c)\* zum Erlass der Verfügung über Auskunft und Einsicht an Gesellschafter, Aktionäre, Gläubiger und Genossenschafter (Art. 697 Abs. 4, 697h Abs. 2, 802 Abs. 4 und 857 Abs. 3 OR);
+- b)\* …
+- c)\* …
 - c<sup>bis</sup>)\* …
-- d)\* zur Einberufung der Generalversammlung bei der Aktiengesellschaft und der Genossenschaft und der Gesellschaftsversammlung bei der Gesellschaft mit beschränkter Haftung im Falle der Weigerung oder Säumnis der Verwaltung (Art. 699 Abs. 4, 805 Abs. 5 und 881 Abs. 3 OR);
-- e)\* zur Ernennung und Abberufung eines Organs einer Gesellschaft (Art. 731b Abs. 1-3, 890 Abs. 2 und 941a Abs. 1 und 3 OR);
-- f) zur Ernennung des Sachverständigen im Falle des Artikels 600 Absatz 3 OR);
-- g)\* zur Bestimmung eines Vertreters für die Aktiengesellschaft, die Gesellschaft mit beschränkter Haftung oder die Genossenschaft im Falle der Anfechtung von Beschlüssen der Generalversammlung durch die Verwaltung (Art. 706 Abs. 2, 808c und 891 Abs. 1 OR);
-- h)\* zum Erlass der erforderlichen Verfügungen im Falle eines privatrechtlichen Einspruches gegen eine vollzogene oder noch nicht vollzogene Eintragung im Handelsregister (Art. 162 Abs. 5 der Handelsregisterverordnung);
-- i)\* zu vorsorglichen Massnahmen bei Klage auf Auflösung einer Kollektivgesellschaft (Art. 574 Abs. 3 OR);
-- j)\* zur Bestellung und Abberufung der Liquidatoren bei den Handelsgesellschaften und bei der Genossenschaft (Art. 583 Abs. 2, 619 Abs. 1, 740 Abs. 4, 741 Abs. 2 und 913 Abs. 1 OR);
-- k)\* zur Anordnung der Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister (Art. 164 Abs. 1 der Handelsregisterverordnung);
-- l)\* zum Entscheid über die Aufrechterhaltung der Eintragung einer Gesellschaft im Handelsregister (Art. 938a Abs. 2 OR und Art. 155 Abs. 4 der Handelsregisterverordnung);
+- d)\* …
+- e)\* …
+- f)\* …
+- g)\* …
+- h)\* …
+- i)\* …
+- j)\* …
+- k)\* …
+- l)\* …
 - m)\* zur Bestimmung des wirklichen Werts von Stammanteilen (Art. 789 OR).
 
 ###### § 356 II. Amtsgericht
@@ -2529,7 +2529,7 @@ beschliesst:
 
 <sup>1</sup> Auf die im Zeitpunkt des Inkrafttretens des neuen Rechtes hängigen Verfahren finden die neuen Bestimmungen Anwendung.
 
-<sup>2</sup> Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952[^87] ist der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
+<sup>2</sup> Zuständige Behörde nach Artikel 57 Absatz 6 des Bundesgesetzes über Erwerb und Verlust des Schweizerbürgerrechts vom 29. September 1952[^86] ist der Regierungsrat. Er entscheidet auf Antrag des Bau- und Justizdepartementes.
 
 ###### § 368<sup>ter</sup>\* B. Aufhebung von Vorschriften
 
@@ -2537,8 +2537,8 @@ beschliesst:
 
 <sup>2</sup> Namentlich sind aufgehoben:
 
-- a) die §§ 72-106 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^88];
-- b) die Verordnung zur Einführung des Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches (Revision des Adoptionsrechts; Bezeichnung der zuständigen kantonalen Behörden) vom 14. November 1972[^89];
+- a) die §§ 72-106 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 1954[^87];
+- b) die Verordnung zur Einführung des Bundesgesetzes über die Änderung des Schweizerischen Zivilgesetzbuches (Revision des Adoptionsrechts; Bezeichnung der zuständigen kantonalen Behörden) vom 14. November 1972[^88];
 - c) die Weisung des Obergerichtes vom 20. August 1973 über die Anwendung des summarischen Verfahrens für Begehren nach Artikel 321, 321a und 321b des Bundesgesetzes vom 30. Juni 1972 über die Änderung des Schweizerischen Zivilgesetzbuches, in Kraft seit 1. April 1973, das Adoptionswesens betreffend.
 
 ###### § 368<sup>quater</sup>\* C. Änderung und Ergänzung der ZPO
@@ -2593,7 +2593,7 @@ beschliesst:
 
 ###### § 370 B. Eisenbahntransportgesetz
 
-<sup>1</sup> Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893[^90].
+<sup>1</sup> Die Zuständigkeitsbestimmungen der §§ 340 und 341 dieses Gesetzes über die Feststellung des Zustandes des Frachtgutes, die Mitwirkung bei dessen Verkauf und die Anordnung der Hinterlegung des Gutes gelten auch für die Fälle der Artikel 24 (Ablieferungshindernisse) und 25 Absätze 3 und 4 (Verlust und Beschädigung des Gutes) des Bundesgesetzes über den Transport auf Eisenbahnen und Dampfschiffen vom 29. März 1893[^89].
 
 <sup>2</sup> Mit der Feststellung des Tatbestandes nach Artikel 24 des Transportgesetzes kann der Amtsgerichtspräsident in geringfügigen Fällen den Friedensrichter betrauen.
 
@@ -2613,10 +2613,10 @@ beschliesst:
 
 - a) das Gesetz vom 10. Dezember 1911 über die Einführung des Schweizerischen Zivilgesetzbuches mit den durch das Gesetz vom 2. Mai 1926 vorgenommenen Änderungen, unter Vorbehalt von § 363 dieses Gesetzes und mit Ausnahme der Bestimmungen über das summarische Verfahren (§§ 3-5), die besonderen Prozessverfahren für Ehescheidung (§§ 46-60), Feststellung der Vaterschaft (§§ 100-114 und 116) und Entmündigung (§§ 136-143), die bis zum Inkrafttreten der neuen Zivilprozessordnung in Kraft bleiben, und der in § 363 Absatz 3 dieses Gesetzes genannten Bestimmungen;
 - b) das Gesetz über den Betrieb von Geld- und Betreibungsgeschäften (Wuchergesetz) vom 19. Januar 1879;
-- c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906[^91];
+- c) § 21 des Gesetzes über das Bauwesen vom 10. Juni 1906[^90];
 - d) die Verordnung des Kantonsrates vom 1. Juni 1937 über die Einführung des Bundesgesetzes vom 18. Dezember 1936 über die Revision der Titel XXIV bis XXXIII des Obligationenrechtes;
-- e) die Verordnung des Regierungsrates vom 30. Juni 1942[^92] über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und 9;
-- f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919.[^93]
+- e) die Verordnung des Regierungsrates vom 30. Juni 1942[^91] über die Einführung des revidierten Bürgschaftsrechtes mit Ausnahme der §§ 8 und 9;
+- f) § 3 Satz 2 des Gesetzes über den Bezug von Handänderungsgebühren beim Eigentumsübergang an Liegenschaften vom 23. Februar 1919.[^92]
 
 ###### § 374 F. Inkrafttreten
 
@@ -3240,6 +3240,19 @@ GS 79, 186
 | 09.09.2020 | 01.01.2021 | § 352 | aufgehoben | GS 2020, 53 |
 | 06.09.2023 | 01.01.2024 | § 232 Abs. 1<sup>bis</sup> | eingefügt | GS 2023, 37 |
 | 06.09.2023 | 01.01.2024 | § 283 Abs. 1, b) | geändert | GS 2023, 37 |
+| 20.03.2024 | 01.01.2025 | § 192 Abs. 2 | geändert | GS 2024, 8 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1 | geändert | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, b) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, c) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, d) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, e) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, f) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, g) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, h) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, i) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, j) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, k) | aufgehoben | GS 2024, 19 |
+| 25.06.2024 | 01.01.2025 | § 355 Abs. 1, l) | aufgehoben | GS 2024, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -3693,6 +3706,7 @@ GS 79, 186
 | § 191 Abs. 2 | 25.01.2012 | 01.01.2013 | aufgehoben | GS 2012, 8 |
 | § 191 Abs. 3 | 29.01.1995 | 01.01.1996 | aufgehoben | - |
 | § 192 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
+| § 192 Abs. 2 | 20.03.2024 | 01.01.2025 | geändert | GS 2024, 8 |
 | § 192<sup>bis</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
 | § 194 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 194 Abs. 2 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
@@ -3808,17 +3822,29 @@ GS 79, 186
 | Titel 6.2.11. | 09.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 53 |
 | § 352 | 09.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 53 |
 | § 355 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 355 Abs. 1 | 25.06.2024 | 01.01.2025 | geändert | GS 2024, 19 |
 | § 355 Abs. 1, a) | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 355 Abs. 1, b) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, c) | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 355 Abs. 1, c) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, c<sup>bis</sup>) | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 355 Abs. 1, d) | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 355 Abs. 1, d) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, e) | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 355 Abs. 1, e) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
+| § 355 Abs. 1, f) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, g) | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 355 Abs. 1, g) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, h) | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 355 Abs. 1, h) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, i) | 20.05.1979 | 01.01.1980 | eingefügt | - |
+| § 355 Abs. 1, i) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, j) | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 355 Abs. 1, j) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, k) | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 355 Abs. 1, k) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, l) | 10.03.2010 | 01.01.2011 | eingefügt | - |
+| § 355 Abs. 1, l) | 25.06.2024 | 01.01.2025 | aufgehoben | GS 2024, 19 |
 | § 355 Abs. 1, m) | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | § 356 Abs. 1, a) | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 356 Abs. 1, b) | 10.03.2010 | 01.01.2011 | geändert | - |
@@ -3922,28 +3948,27 @@ GS 79, 186
 [^66]: SR 210.
 [^67]: SR 272.
 [^68]: SR 272.
-[^69]: BGS 618.111.
-[^70]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185. Die am 20. Mai 1979 eingefügten §§ 192<sup>bis</sup> und 192<sup>quater</sup> wurden durch § 260 Absatz 2 StG am 1. Dezember 1985 aufgehoben.
-[^71]: Fassung vom 20. Mai 1979; GS 88, 102.
-[^72]: Art. 621 ZGB lässt in der Neufassung vom 6. Oktober 1972 keinen Raum mehr für den Ortsgebrauch, so dass die Verweisung auf die Bestimmung hinfällig geworden ist.
-[^73]: SR 210.
+[^69]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185. Die am 20. Mai 1979 eingefügten §§ 192<sup>bis</sup> und 192<sup>quater</sup> wurden durch § 260 Absatz 2 StG am 1. Dezember 1985 aufgehoben.
+[^70]: Fassung vom 20. Mai 1979; GS 88, 102.
+[^71]: Art. 621 ZGB lässt in der Neufassung vom 6. Oktober 1972 keinen Raum mehr für den Ortsgebrauch, so dass die Verweisung auf die Bestimmung hinfällig geworden ist.
+[^72]: SR 210.
+[^73]: SR 272.
 [^74]: SR 272.
-[^75]: SR 272.
-[^76]: Heute das Verwaltungsgericht.
+[^75]: Heute das Verwaltungsgericht.
+[^76]: SR 211.412.11.
 [^77]: SR 211.412.11.
-[^78]: SR 211.412.11.
-[^79]: Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
-[^80]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-[^81]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
-[^82]: BGS 124.11
-[^83]: Aufgehoben durch Art. 227 a-i OR.
-[^84]: Fassung vom 20. Mai 1979.
-[^85]: Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 (SR 221.215.311).
-[^86]: Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. § 33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
-[^87]: SR 141.0.
-[^88]: GS 79, 186.
-[^89]: GS 85, 1063.
-[^90]: Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11. März 1948 (SR 742.40).
-[^91]: Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
-[^92]: GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
-[^93]: Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
+[^78]: Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
+[^79]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+[^80]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
+[^81]: BGS 124.11
+[^82]: Aufgehoben durch Art. 227 a-i OR.
+[^83]: Fassung vom 20. Mai 1979.
+[^84]: Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 (SR 221.215.311).
+[^85]: Heute durch das Kantonale Amt für Berufsbildung und Berufsberatung; vgl. § 33 G über die Berufsbildung vom 1. Dezember 1985 (BGS 416. 111).
+[^86]: SR 141.0.
+[^87]: GS 79, 186.
+[^88]: GS 85, 1063.
+[^89]: Aufgehoben durch BG über den Transport auf Eisenbahnen und Schiffen vom 11. März 1948 (SR 742.40).
+[^90]: Gänzlich aufgehoben durch das Baugesetz vom 3. Dezember 1978.
+[^91]: GS 75, 521; die §§ 8 und 9 sind durch den Gebührentarif aufgehoben worden.
+[^92]: Vollständig aufgehoben durch § 259 StG vom 1. Dezember 1985; GS 90, 185.
