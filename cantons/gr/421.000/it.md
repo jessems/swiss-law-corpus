@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "421.000"
 title: "Gesetz für die Volksschulen des Kantons Graubünden"
 lang: "it"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/242169/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251660/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8989"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge per le scuole popolari del Cantone dei Grigioni
 (Legge scolastica)
-del 21 marzo 2012 (stato 1 marzo 2021)
+del 21 marzo 2012 (stato 1 gennaio 2025)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 31 cpv. 1 e 89 cpv. 2 della Costituzione cantonale2), visto il messaggio
@@ -1071,10 +1071,10 @@ non stabilisce altrimenti.
 Decisioni di attribuzione negative e decisioni concernenti la mancata promozione e
 la promozione possono essere impugnate entro dieci giorni dinanzi all'Ufficio.
 L'Ufficio può prevedere una procedura di riesame speciale. Le decisioni dell'Ufficio
-possono essere impugnate entro dieci giorni dinanzi al Tribunale amministrativo.
+possono essere impugnate entro dieci giorni dinanzi al Tribunale d'appello. *
 4
 Le decisioni dell'Ufficio sulla disposizione e sulla revoca di provvedimenti di pedagogia specializzata nel settore ad alta soglia possono essere impugnate entro dieci
-giorni dinanzi al Tribunale amministrativo.
+giorni dinanzi al Tribunale d'appello. *
 Art. 96
 Disposizione penale
 1
@@ -1222,6 +1222,8 @@ Decisione
 18.11.2014
 18.11.2014
 19.10.2020
+14.06.2022
+14.06.2022
 
 Entrata in vigore
 01.08.2013
@@ -1246,6 +1248,8 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.03.2021
+01.01.2025
+01.01.2025
 
 Elemento
 atto normativo
@@ -1270,6 +1274,8 @@ Art. 85 cpv. 1
 Art. 85 cpv. 2
 Art. 85 cpv. 3
 Art. 72 cpv. 3
+Art. 95 cpv. 3
+Art. 95 cpv. 4
 
 Cambiamento
 prima versione
@@ -1294,6 +1300,8 @@ modifica
 abrogazione
 abrogazione
 abrogazione
+modifica
+modifica
 
 Rimando AGS
 2014-031
@@ -1317,6 +1325,8 @@ Rimando AGS
 2014-031
 2014-031
 2021-005
+2023-008
+2023-008
 
 25
 
@@ -1346,6 +1356,8 @@ Art. 83 cpv. 2
 Art. 85 cpv. 1
 Art. 85 cpv. 2
 Art. 85 cpv. 3
+Art. 95 cpv. 3
+Art. 95 cpv. 4
 
 26
 
@@ -1372,6 +1384,8 @@ Decisione
 18.11.2014
 18.11.2014
 18.11.2014
+14.06.2022
+14.06.2022
 
 Entrata in vigore
 01.08.2013
@@ -1396,6 +1410,8 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2025
+01.01.2025
 
 Cambiamento
 prima versione
@@ -1420,6 +1436,8 @@ modifica
 modifica
 abrogazione
 abrogazione
+modifica
+modifica
 
 Rimando AGS
 2014-031
@@ -1443,3 +1461,5 @@ Rimando AGS
 2014-031
 2014-031
 2014-031
+2023-008
+2023-008
