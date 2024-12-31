@@ -3,17 +3,19 @@ jurisdiction: "LU"
 number: "849"
 title: "Verordnung über das Halten von Hunden"
 lang: "de"
-version: "2023-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/849/versions/3992/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/849/versions/4337/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11061"
 format: "lexwork"
 ---
 
 849
 
-Verordnung<br>über das Halten von Hunden
+Verordnung<br>über das Halten von Hunden \*
 
-vom 10.12.1973 (Stand 01.01.2023)
+(HuV)
+
+vom 10.12.1973 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -23,9 +25,9 @@ beschliesst:
 
 # 1 Hundehaltung
 
-###### § 1 Wartung
+###### § 1 Führung und Betreuung \*
 
-<sup>1</sup> Die Halterinnen und Halter sowie die Inhaberinnen und Inhaber von Hundezwingern und Hundeheimen haben ihre Hunde so zu warten und zu beaufsichtigen, dass sie \*
+<sup>1</sup> Die Halterinnen und Halter sowie die Inhaberinnen und Inhaber von Hundezwingern und Hundeheimen haben ihre Hunde so zu führen und zu betreuen, dass sie \*
 
 - a. keine Personen durch unzumutbares Gebell, Geheul oder auf andere Weise belästigen;
 - b. \* keine Strassen, Gehwege, Trottoirs, Parkanlagen, fremde Gärten oder landwirtschaftliche Kulturen verunreinigen.
@@ -59,7 +61,7 @@ beschliesst:
 <sup>2</sup> Davon ausgenommen sind
 
 - a. Halterinnen und Halter von Hunden, die als Übersiedlungsgut in die Schweiz eingeführt werden,
-- b. Halterinnen und Halter von Blindenführ- oder Diensthunden,
+- b. \* Halterinnen und Halter von Assistenz- oder Diensthunden,
 - c. Halterinnen und Halter von Hunden, die innert 18 Monaten nach Erwerb des Hundes eine anerkannte Prüfung der Technischen Kommission für das Gebrauchs- und Sporthundewesen der Schweizerischen Kynologischen Gesellschaft bestehen.
 
 <sup>3</sup> Bei Nichtbestehen des NHB oder einer als gleichwertig anerkannten Prüfung innert 18 Monaten nach Erwerb eines Hundes prüft der Veterinärdienst die Anordnung von Massnahmen nach § 7a Absatz 2 dieser Verordnung.
@@ -109,7 +111,7 @@ beschliesst:
 
 ###### § 7c \* Registrierung der Hunde
 
-<sup>1</sup> Die kennzeichnenden Tierärztinnen und Tierärzte melden die erhobenen Daten innert zehn Tagen der Identitas AG. Diese registriert die Hunde mit diesen Daten in einer zentralen Datenbank (Hundedatenbank). \*
+<sup>1</sup> Die kennzeichnenden Tierärztinnen und Tierärzte melden die bei der Kennzeichnung oder deren Überprüfung erhobenen Daten innert zehn Tagen der Identitas AG. Diese registriert die Hunde mit diesen Daten in der nationalen Hundedatenbank. \*
 
 ###### § 7d \* Meldepflicht
 
@@ -132,9 +134,9 @@ beschliesst:
 - a. für Diensthunde, die von den Polizeiorganen oder andern öffentlichen Diensten benötigt werden, eine Bescheinigung der vorgesetzten Amtsstelle;
 - b. für Militärhunde ein Verbal für Militärhunde sowie eine Marke für Militärhunde;
 - c. für ausgebildete Schutz-, Sanitäts-, Katastrophen- und Lawinenhunde ein Leistungsheft der Schweizerischen Kynologischen Gesellschaft bzw. des Schweizerischen Alpen-Clubs sowie ein Ausweis über Einsatzverpflichtungen, die im öffentlichen Interesse liegen;
-- d. für Schweisshunde der Ausweis über eine kantonale Schweisshundeprüfung;
-- e. \* für Blindenführhunde der Nachweis, dass der Halter oder die Halterin blind ist;
-- f. \* für die in § 8 Absatz 1f bis h des Gesetzes[^3] aufgezählten Hunde ein entsprechender Nachweis des Halters oder der Halterin, wonach die vorgeschriebenen Erfordernisse für die Steuerbefreiung erfüllt sind.
+- d. \* für zur Nachsuche geprüfte Hunde gemäss § 8 Absatz 1d des Gesetzes[^3] ein Nachweis über eine mit einer Prüfung erfolgreich abgeschlossene Ausbildung gemäss § 20 Absätze 1 und 2 der kantonalen Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel[^4];
+- e. \* für Assistenzhunde ein Nachweis über eine entsprechende Ausbildung des Hundes sowie eine Bescheinigung der zuständigen IV-Stelle oder eines Arztes oder einer Ärztin über den Nutzen und die Zweckmässigkeit der Hundehaltung;
+- f. \* für die in § 8 Absatz 1f bis h des Gesetzes[^5] aufgezählten Hunde ein entsprechender Nachweis des Halters oder der Halterin, wonach die vorgeschriebenen Erfordernisse für die Steuerbefreiung erfüllt sind.
 
 # 4 Straf- und Schlussbestimmungen
 
@@ -142,13 +144,13 @@ beschliesst:
 
 <sup>1</sup> Widerhandlungen gegen die §§ 1, 2, 3, 4, 4a, 6, 7 und 7a Absatz 3 dieser Verordnung werden mit Busse bestraft. Vorbehalten bleibt das Ordnungsbussenverfahren. \*
 
-<sup>1<sup>bis</sup></sup> Bei Widerhandlungen gegen § 2 Absatz 1 und § 3 Absatz 1 erhebt die Luzerner Polizei Ordnungsbussen. Bei Widerhandlungen gegen den § 3 Absatz 1 in Naturschutzgebieten, welche die Wildhüterinnen und -hüter nach § 47 des Kantonalen Jagdgesetzes[^4] bei ihrer Tätigkeit feststellen, erheben diese wie die Luzerner Polizei Ordnungsbussen. \*
+<sup>1<sup>bis</sup></sup> Bei Widerhandlungen gegen § 2 Absatz 1 und § 3 Absatz 1 erhebt die Luzerner Polizei Ordnungsbussen. Bei Widerhandlungen gegen den § 3 Absatz 1 in Naturschutzgebieten, welche die Wildhüterinnen und -hüter nach § 47 des Kantonalen Jagdgesetzes[^6] bei ihrer Tätigkeit feststellen, erheben diese wie die Luzerner Polizei Ordnungsbussen. \*
 
 <sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
 
 ###### § 12 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Versehen derselben mit Zeichen vom 26. Juni 1828[^5] aufgehoben.
+<sup>1</sup> Mit dieser Verordnung wird die Verordnung über das Halten der Hunde und das Versehen derselben mit Zeichen vom 26. Juni 1828[^7] aufgehoben.
 
 ###### § 13 Inkrafttreten
 
@@ -161,7 +163,10 @@ V XVIII 795
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 10.12.1973 | 01.01.1974 | Erstfassung | V XVIII 795 |
+| Erlasstitel | 26.11.2024 | 01.01.2025 | geändert | G 2024-086 |
+| § 1 | 26.11.2024 | 01.01.2025 | Titel geändert | G 2024-086 |
 | § 1 Abs. 1 | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
+| § 1 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | G 2024-086 |
 | § 1 Abs. 1, b. | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 2 Abs. 2 | 15.11.2022 | 01.01.2023 | eingefügt | G 2022-068 |
 | § 2 Abs. 3 | 15.11.2022 | 01.01.2023 | eingefügt | G 2022-068 |
@@ -172,6 +177,7 @@ V XVIII 795
 | § 4 Abs. 1 | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 4 Abs. 2 | 15.11.2022 | 01.01.2023 | geändert | G 2022-068 |
 | § 4a | 15.11.2022 | 01.01.2023 | eingefügt | G 2022-068 |
+| § 4a Abs. 2, b. | 26.11.2024 | 01.01.2025 | geändert | G 2024-086 |
 | § 5 | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 7 | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 7a | 04.12.2001 | 01.01.2002 | eingefügt | G 2001 476 |
@@ -183,13 +189,16 @@ V XVIII 795
 | § 7c | 01.12.2006 | 01.01.2007 | eingefügt | G 2006 373 |
 | § 7c Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | G 2015 319 |
 | § 7c Abs. 1 | 15.11.2022 | 01.01.2023 | geändert | G 2022-068 |
+| § 7c Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | G 2024-086 |
 | § 7d | 01.12.2006 | 01.01.2007 | eingefügt | G 2006 373 |
 | § 7d Abs. 1 | 10.11.2015 | 01.01.2016 | geändert | G 2015 319 |
 | § 7d Abs. 1 | 15.11.2022 | 01.01.2023 | geändert | G 2022-068 |
 | § 7d Abs. 2 | 15.11.2022 | 01.01.2023 | eingefügt | G 2022-068 |
 | § 8 | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 9 | 01.12.2006 | 01.01.2007 | aufgehoben | G 2006 373 |
+| § 10 Abs. 1, d. | 26.11.2024 | 01.01.2025 | geändert | G 2024-086 |
 | § 10 Abs. 1, e. | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
+| § 10 Abs. 1, e. | 26.11.2024 | 01.01.2025 | geändert | G 2024-086 |
 | § 10 Abs. 1, f. | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 11 | 01.12.2006 | 01.01.2007 | geändert | G 2006 373 |
 | § 11 Abs. 1 | 26.11.2019 | 01.01.2020 | geändert | G 2019-070 |
@@ -237,9 +246,18 @@ V XVIII 795
 | 15.11.2022 | 01.01.2023 | § 7d Abs. 2 | eingefügt | G 2022-068 |
 | 15.11.2022 | 01.01.2023 | § 11 Abs. 1 | geändert | G 2022-068 |
 | 15.11.2022 | 01.01.2023 | § 11 Abs. 1<sup>bis</sup> | geändert | G 2022-068 |
+| 26.11.2024 | 01.01.2025 | Erlasstitel | geändert | G 2024-086 |
+| 26.11.2024 | 01.01.2025 | § 1 | Titel geändert | G 2024-086 |
+| 26.11.2024 | 01.01.2025 | § 1 Abs. 1 | geändert | G 2024-086 |
+| 26.11.2024 | 01.01.2025 | § 4a Abs. 2, b. | geändert | G 2024-086 |
+| 26.11.2024 | 01.01.2025 | § 7c Abs. 1 | geändert | G 2024-086 |
+| 26.11.2024 | 01.01.2025 | § 10 Abs. 1, d. | geändert | G 2024-086 |
+| 26.11.2024 | 01.01.2025 | § 10 Abs. 1, e. | geändert | G 2024-086 |
 
 [^1]: SRL Nr. 848
 [^2]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in § 7a die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
 [^3]: SRL Nr. 848
-[^4]: SRL Nr. 725
-[^5]: Nullband 249 und Z III 185
+[^4]: SRL Nr. 725a
+[^5]: SRL Nr. 848
+[^6]: SRL Nr. 725
+[^7]: Nullband 249 und Z III 185
