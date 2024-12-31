@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.211"
 title: "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.211/versions/2517/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.211/versions/2637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19814"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersona
 
 (Personalverordnung, PVO)
 
-Vom 12. Dezember 1994 (Stand 1. Januar 2024)
+Vom 12. Dezember 1994 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -117,6 +117,8 @@ beschliesst:
 ###### § 5 Personalgewinnung \*
 
 <sup>1</sup> Offene Stellen sind in der Regel zur freien Bewerbung über das Personalamt in den geeigneten Medien veröffentlichen zu lassen. Sind geeignete Bewerberinnen und Bewerber bekannt, so kann auf eine öffentliche Ausschreibung verzichtet werden und die Anstellung auf dem Berufungswege erfolgen. \*
+
+<sup>1a</sup> Bei den Leiterinnen und Leitern der Ämter, deren Stellvertretungen und Führungspersonen, welche direkt den Amtsleitenden unterstellt sind, ist eine Anstellung auf dem Berufungsweg vorgängig dem Regierungsrat anzuzeigen. \*
 
 <sup>2</sup> Stellenausschreibungen und Personalwerbung sind so zu gestalten, dass sie sich an beide Geschlechter richten.
 
@@ -250,6 +252,14 @@ beschliesst:
 <sup>2</sup> Öffentliche Nebenämter und Nebenerwerbstätigkeiten sind bei der Anstellung offen zu legen und von den Mitarbeiterinnen und Mitarbeitern während der Anstellung unaufgefordert der zuständigen Stelle zwecks Bewilligung zu melden. \*
 
 <sup>3</sup> In besonderen Fällen, namentlich bei Lehrpersonen und beim Reinigungspersonal mit einem Beschäftigungsumfang von weniger als 50 %, können die Direktionen von der unaufgeforderten Pflicht zur Meldung von Nebenerwerbstätigkeiten absehen und eine periodische Meldepflicht einführen. \*
+
+<sup>4</sup> Mitarbeiterinnen und Mitarbeiter melden der vorgesetzten Stelle zuhanden der Direktionsvorsteherin oder des Direktionsvorstehers bzw. der Landschreiberin oder des Landschreibers eine private Beziehung zu anderen Mitarbeitenden, wenn sie: \*
+
+- a) zueinander in einem Hierarchie- oder Abhängigkeitsverhältnis stehen;
+- b) gemeinsam Entscheide vorbereiten oder fällen; oder
+- c) ein- oder gegenseitige Kontrolle ausüben.
+
+<sup>5</sup> Die Vorstehenden der Direktionen und der Gerichte sehen bei bestehenden oder sich abzeichnenden Konflikten aufgrund privater Beziehungen geeignete Massnahmen vor. \*
 
 ###### § 17 Urheberrecht
 
@@ -534,6 +544,9 @@ GS 24, 591
 | 22.11.2022 | 01.01.2024 | § 20 Abs. 1 | geändert | GS 2023/082 |
 | 22.11.2022 | 01.01.2024 | § 28 | aufgehoben | GS 2023/082 |
 | 22.11.2022 | 01.01.2024 | § 29a Abs. 3 | eingefügt | GS 2023/082 |
+| 19.11.2024 | 01.01.2025 | § 5 Abs. 1a | eingefügt | GS 2024/064 |
+| 19.11.2024 | 01.01.2025 | § 16 Abs. 4 | eingefügt | GS 2024/064 |
+| 19.11.2024 | 01.01.2025 | § 16 Abs. 5 | eingefügt | GS 2024/064 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -584,6 +597,7 @@ GS 24, 591
 | § 4 Abs. 2, c) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 5 | 07.07.2015 | 18.07.2015 | Titel geändert | GS 2015/033 |
 | § 5 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 5 Abs. 1a | 19.11.2024 | 01.01.2025 | eingefügt | GS 2024/064 |
 | § 5 Abs. 3 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 6 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
 | § 7 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
@@ -624,6 +638,8 @@ GS 24, 591
 | § 16 Abs. 1 | 22.11.2022 | 01.01.2024 | geändert | GS 2023/082 |
 | § 16 Abs. 2 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 16 Abs. 3 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 16 Abs. 4 | 19.11.2024 | 01.01.2025 | eingefügt | GS 2024/064 |
+| § 16 Abs. 5 | 19.11.2024 | 01.01.2025 | eingefügt | GS 2024/064 |
 | § 17 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
 | Titel 4.1a. | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 17a | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
