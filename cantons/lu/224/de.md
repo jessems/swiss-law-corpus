@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "224"
 title: "Kantonsratsbeschluss über die Grundbuchkreise"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/224/versions/3656/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/224/versions/4328/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11880"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Grundbuchkreise
 
-vom 03.11.2014 (Stand 01.01.2021)
+vom 03.11.2014 (Stand 01.01.2025)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Grundbuchkreis Luzern Ost
 
-<sup>1</sup> Der Grundbuchkreis Luzern Ost umfasst die Gemeinden Aesch, Adligenswil, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Rain, Römerswil, Rothenburg, Root, Schongau, Schwarzenberg, Udligenswil, Vitznau und Weggis. \*
+<sup>1</sup> Der Grundbuchkreis Luzern Ost umfasst die Gemeinden Aesch, Adligenswil, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Rain, Römerswil, Rothenburg, Root, Schongau, Schwarzenberg, Udligenswil, Vitznau und Weggis. \*
 
 <sup>2</sup> Die Grundbuchverwaltung des Grundbuchkreises hat ihren Sitz im Raum Luzern.
 
@@ -49,6 +49,7 @@ K 2014 3131 | G 2015 12
 | § 1 Abs. 1 | 18.06.2019 | 01.01.2020 | geändert | G 2019-026 |
 | § 1 Abs. 1 | 22.06.2020 | 01.01.2021 | geändert | G 2020-058 |
 | § 2 Abs. 1 | 22.06.2020 | 01.01.2021 | geändert | G 2020-056 |
+| § 2 Abs. 1 | 17.06.2024 | 01.01.2025 | geändert | G 2024-028 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -58,6 +59,7 @@ K 2014 3131 | G 2015 12
 | 18.06.2019 | 01.01.2020 | § 1 Abs. 1 | geändert | G 2019-026 |
 | 22.06.2020 | 01.01.2021 | § 1 Abs. 1 | geändert | G 2020-058 |
 | 22.06.2020 | 01.01.2021 | § 2 Abs. 1 | geändert | G 2020-056 |
+| 17.06.2024 | 01.01.2025 | § 2 Abs. 1 | geändert | G 2024-028 |
 
 [^1]: SRL Nr. 200 (G 2015 1)
 [^2]: KR 2015 1301
