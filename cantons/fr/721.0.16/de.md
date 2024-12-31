@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "721.0.16"
 title: "Verordnung über die Gebühren des Amts für Wald und Natur"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.16/versions/7264/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/721.0.16/versions/8116/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6635"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren des Amts für Wald und Natur
 
-vom 31.01.2022 (Fassung in Kraft getreten am 01.02.2022)
+vom 31.01.2022 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,7 +41,9 @@ beschliesst:
 - f) die Bewilligungen und Ausnahmen bei der Anwendung der eidgenössischen und kantonalen Bestimmungen im Bereich des Natur- und Landschaftsschutzes;
 - g) die Bewilligungen und Entscheide bei der Anwendung der eidgenössischen und kantonalen Bestimmungen im Bereich der Fischerei;
 - h) die Bewilligungen und Entscheide bei der Anwendung der eidgenössischen und kantonalen Bestimmungen im Bereich der terrestrischen Fauna und der Jagd;
-- i) die Arbeiten im Rahmen einer Wiederherstellung des rechtmässigen Zustands im Sinne des Gesetzes über den Natur- und Landschafts-schutz.
+- i) die Arbeiten im Rahmen einer Wiederherstellung des rechtmässigen Zustands im Sinne des Gesetzes über den Natur- und Landschafts-schutz;
+- j) die Interventionen aufgrund einer Gewässerverschmutzung;
+- k) die übrigen Dienstleistungen, die hauptsächlich im Interesse von Privatpersonen erbracht werden.
 
 <sup>2</sup> Für Leistungen infolge eines Auskunftsbegehrens wird keine Gebühr erhoben. Bei Dossiers mit einem Vorgesuch oder einer Vorprüfung wird die Grundgebühr lediglich einmal, bei der Schlussprüfung, erhoben. Personalkosten und andere Kosten werden zusammengerechnet.
 
@@ -52,7 +54,8 @@ beschliesst:
 - a) einer Grundgebühr;
 - b) den Personalkosten gemäss einem durchschnittlichen Stundentarif;
 - c) den Kosten für Ortsbesichtigungen;
-- d) den Kosten für die Ausarbeitung besonderer Dokumente.
+- d) den Kosten für die Ausarbeitung besonderer Dokumente;
+- e) den Materialkosten.
 
 ###### Art. 3 Grundgebühr – Zusammensetzung
 
@@ -103,9 +106,17 @@ beschliesst:
 
 <sup>1</sup> Die Personalkosten werden nach dem tatsächlichen Zeitaufwand für sämtliche Leistungen berechnet, die nicht in der Grundgebühr enthalten sind.
 
-<sup>2</sup> Der Stundentarif beträgt 80 Franken.
+<sup>2</sup> Der Stundentarif beträgt 85 Franken.
 
-<sup>3</sup> Die Kosten einer Ortsbesichtigung betragen 100 Franken pro Mitarbeiter/in und Ortsbesichtigung.
+<sup>3</sup> Die Kosten einer Ortsbesichtigung betragen 150 Franken pro Mitarbeiter/in und Ortsbesichtigung.
+
+###### Art. 7a Materialkosten
+
+<sup>1</sup> Das vom WNA verwendete Material wird zum Selbstkostenpreis in Rechnung gestellt; die Pauschale nach Absatz 2 bleibt vorbehalten.
+
+<sup>2</sup> Für Material, welches das WNA bei Abschüssen im Rahmen des Wildtiermanagements verwendet, wird Folgendes verrechnet:
+
+- a) Spritzen-Pfeil für Betäubungsgewehr, pro erfolgreichen Schuss
 
 ###### Art. 8 Auslagen
 
@@ -131,9 +142,21 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 31.01.2022 | Erlass | Grunderlass | 01.02.2022 | 2022_007 |
+| 10.12.2024 | Art. 1 Abs. 1, j) | eingefügt | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 1 Abs. 1, k) | eingefügt | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 2 Abs. 1, e) | eingefügt | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 7 Abs. 2 | geändert | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 7 Abs. 3 | geändert | 01.01.2025 | 2024_104 |
+| 10.12.2024 | Art. 7a | eingefügt | 01.01.2025 | 2024_104 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 31.01.2022 | 01.02.2022 | 2022_007 |
+| Art. 1 Abs. 1, j) | eingefügt | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 1 Abs. 1, k) | eingefügt | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 2 Abs. 1, e) | eingefügt | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 7 Abs. 2 | geändert | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 7 Abs. 3 | geändert | 10.12.2024 | 01.01.2025 | 2024_104 |
+| Art. 7a | eingefügt | 10.12.2024 | 01.01.2025 | 2024_104 |
