@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "770.310"
 title: "Regolamento concernente le funivie e le sciovie esonerate dalla concessione federale"
 lang: "it"
-version: "2023-01-13"
-source: "https://www.lexfind.ch/tolv/225079/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249450/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23119"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 concernente le funivie e le sciovie esonerate dalla concessione federale
 (RLFun)1
-del 14 dicembre 1982 (stato 13 gennaio 2023)
+del 14 dicembre 1982 (stato 1° gennaio 2025)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge federale sugli impianti a fune adibiti al trasporto di persone del 23 giugno 2006 (LIFT);
@@ -143,68 +143,36 @@ Art. modificato dal R 11.1.2023; in vigore dal 13.1.2023 - BU 2023, 3; precedent
 
 Pubblicato nel BU 1982, 300.
 Allegato17
-IMPIANTI PER IL TRASPORTO DI PERSONE CON AUTORIZZAZIONE
-CANTONALE
-Il genere degli impianti sottoposti, il principio dei controlli e quello del recupero
-delle spese sono sanciti dagli articoli 2, 6 e 13 del concordato concernente gli
-impianti di trasporto a fune e le sciovie esonerati dalla concessione federale
-del 15 ottobre 1951 e dal presente regolamento.
-FATTURAZIONE SPESE E TASSE
-GENERE *
-TASSE (franchi)
+Impianti per il trasporto di persone con autorizzazione cantonale
+Il genere degli impianti sottoposti, il principio dei controlli e quello del recupero delle spese sono
+sanciti dagli articoli 2, 6 e 13 del concordato concernente gli impianti di trasporto a fune e le sciovie
+esonerati dalla concessione federale del 15 ottobre 1951 e dal presente regolamento.
+Fatturazione spese e tasse
+Tasse (franchi)
 di
 di
 autorizzazione cancelleria
-50.– esame progetti
-(per categoria)
-150.– collaudi
+50.–
+150.–
 x 5 anni
 
-SPESE DI ESAME E FREQUENZA
-DI CONTROLLO ***
-CONTROLLI
-(franchi)
+150.–
+x 5 anni
+
 50.–
-**
 
 150.–
 x 10 anni
-
-50.– Mini sciovie
-Sciovie
-
-320.–
-
 500.–
 600.–
 800.–
 1’000.–
+
+50.–
+
 1’100.–
 1’200.–
 x 15 anni
-
-80.–
-80.–
-80.–
-80.–
-80.–
-80.–
-
-Categoria 1
-Categoria 2
-Categoria 3
-Categoria 4
-Categoria 5
-Categoria 6
-Funivie
-
-480.–
-730.–
-980.–
-1’240.–
-1’500.–
-1’750.–
-
 800.–
 1’000.–
 1’200.–
@@ -212,30 +180,6 @@ Funivie
 1’700.–
 2’000.–
 x 15 anni
-
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-
-Categoria 1
-Categoria 2
-Categoria 3
-Categoria 4
-Categoria 5
-Categoria 6
-Funicolari – ex
-esercizi ausiliari
-
-620.–
-1’130.–
-1’640.–
-2’140.–
-2’660.–
-3’160.–
-
 800.–
 1’000.–
 1’200.–
@@ -244,29 +188,8 @@ esercizi ausiliari
 2’000.–
 x 5 anni
 
-100.–
-100.–
-100.–
-100.–
-100.–
-100.–
-
-Categoria 1
-Categoria 2
-Categoria 3
-Categoria 4
-Categoria 5
-Categoria 6
-Impianti privati
-(ascensori
-inclinati, ecc.)
-
-620.–
-1’130.–
-1’640.–
-2’140.–
-2’660.–
-3’160.–
+80.–
+80.–
 
 200.–
 250.–
@@ -275,6 +198,24 @@ inclinati, ecc.)
 400.–
 450.–
 
+80.–
+80.–
+80.–
+80.–
+
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+100.–
+
 50.–
 50.–
 50.–
@@ -282,6 +223,44 @@ inclinati, ecc.)
 50.–
 50.–
 
+Genere (*)
+Esame progetto
+(per categoria)
+Collaudo
+Mini sciovie
+(installate presso
+comprensori
+sciistici)
+Tappeti mobili
+(installati presso
+comprensori
+sciistici)
+Sciovie
+Categoria 1
+Categoria 2
+Categoria 3
+Categoria 4
+Categoria 5
+Categoria 6
+Funivie
+Categoria 1
+Categoria 2
+Categoria 3
+Categoria 4
+Categoria 5
+Categoria 6
+Funicolari
+Categoria 1
+Categoria 2
+Categoria 3
+Categoria 4
+Categoria 5
+Categoria 6
+Funicolari private
+(ascensori inclinati
+non conformi alla
+OAsc rispett. alla
+SN EN81-22)
 Categoria 1
 Categoria 2
 Categoria 3
@@ -289,32 +268,70 @@ Categoria 4
 Categoria 5
 Categoria 6
 
-480.–
-730.–
-980.–
-1’240.–
-1’500.–
-1’750.–
+Spese di esame e
+di controllo
+(franchi)
+50.–
+
+Frequenza controlli
+
+(**)
+
+320.–
 
 4 anni
 
+320.–
+
+4 anni
+
+435.–
+665.–
+895.–
+1’130.–
+
 biennale
 
-annuale
+1’360.–
+1’590.–
+565.–
+1’025.–
+1’490.–
+1’950.–
+2’415.–
+2’875.–
+565.–
+1’025.–
+1’490.–
+1’950.–
+2’415.–
+2’875.–
 
-annuale
+435.–
+665.–
+895.–
+1’130.–
+1’360.–
+1’590.–
+
+annuale/biennale (***)
+
+annuale/biennale (***)
 
 biennale
 
-(*) Ogni impianto è classificato con un determinato numero di punti varianti da 1 a 6 a seconda di
+* Ogni impianto è classificato con un determinato numero di punti varianti da 1 a 6 a seconda di
 genere e importanza dello stesso; le sciovie secondo la potenza del motore (vedi la categoria
 indicata sui rapporti dell’Organo di controllo).
-(**) Calcolo particolare e fattura direttamente dal concordato.
-(***) Per il quadriennio 2021-2024 le spese per le ispezioni sono ridotte del 6.25%.
-
-Allegato modificato dal R 24.2.2021; in vigore dal 26.2.2021 - BU 2021, 80; precedente modifica: BU
-2014, 397.
+** Calcolo particolare e fattura direttamente dal concordato.
+Allegato modificato dal R 27.11.2024; in vigore dal 1.1.2025 - BU 2024, 321; precedenti modifiche: BU
+2014, 397; BU 2021, 80.
 
 17
 
 3
+
+770.310
+*** Ispezione biennale possibile con esercizio non superiore a 40 ore/anno.
+
+4
