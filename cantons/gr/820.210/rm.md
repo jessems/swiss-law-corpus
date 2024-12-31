@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.210"
 title: "Energieverordnung des Kantons Graubünden"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/245066/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249238/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7894"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.210
 
 Ordinaziun d'energia dal chantun Grischun (OEG)
-dals 19-10-2020 (versiun dals 01-01-2021)
+dals 19-10-2020 (versiun dals 01-01-2025)
 
 Sa basond sin l'art. 45 al. 1 da la Constituziun chantunala1)
 relaschada da la Regenza ils 19 d'october 2020
@@ -836,10 +836,7 @@ vegn pretendì en spezial ch'ellas adempleschian las pretensiuns energeticas ten
 l'agiunta 12. Las fanestras èn subvenziunablas mo, sch'i vegn sanada a medem temp
 la surfatscha da la fatschada u dal tetg che las circumdescha.
 3
-Per sanaziuns totalas po il chantun conceder in bonus da contribuziun. D'ina
-sanaziun totala sa tracti, sche tut las trais surfatschas principalas da l'edifizi
-(fatschada, fanestras, tetg/palantschieu dal surchombras) vegnan renovadas a medem
-temp e sch'ellas adempleschan las premissas da promoziun.
+…*
 4
 Sco premissa per survegnir contribuziuns da promoziun po vegnir pretendì in
 certificat energetic chantunal dals edifizis cun obligaziun da cussegliaziun (CECE
@@ -847,35 +844,42 @@ plus).
 Art. 46
 Pumpas da chalur, stgaudaments da laina ed implants solars termics
 1
-Tar la tecnica da chasa subvenziunabla tenor l'artitgel 20 e l'artitgel 22 da la lescha
-tutgan ils indrizs per stgaudar locals e l'aua da diever en edifizis existents, sco en
-spezial pumpas da chalur, stgaudaments da laina ed implants solars termics. Per
-corporaziuns da chalur valan las prescripziuns da l'artitgel 48.
+Tar la tecnica da chasa subvenziunabla tenor l'artitgel 20 da la lescha tutgan ils
+indrizs per stgaudar ils locals e l'aua da diever en edifizis existents, sco en spezial
+stgaudaments da laina, implants solars termics, pumpas da stgaudar cun aua da sal
+ed aua e pumpas da stgaudar cun aua sutterrana cun ina prestaziun nominala fin
+70 kW sco er pumpas da stgaudar cun aria ed aua independentamain da la prestaziun
+nominala. Per corporaziuns da chalur valan las prescripziuns da l'artitgel 48. *
 2
-En cas d'indrizs per producir chalur è subvenziunabel mo il sistem da stgaudar
-principal. Almain 75 pertschient da la quantitad da chalur ston vegnir producids cun
-energia regenerabla ed i sto vegnir remplazzà in stgaudament dad ieli, in
-stgaudament da gas natiral u in stgaudament electric da resistenza existent.
+Las pumpas da stgaudar ed ils stgaudaments da laina tenor l'alinea 1 èn
+subvenziunabels, sch'els remplazzan in stgaudament dad ieli, da gas u electric da
+resistenza. Ils indrizs cun ina prestaziun nominala fin 100 kW ston producir cun
+energia regenerabla 100 pertschient da la chalur totala ch'els dovran per stgaudar ils
+locals e l'aua da diever. Ils indrizs cun ina prestaziun nominala a partir da 100 kW
+ston producir cun energia regenerabla 90 pertschient da la chalur totala ch'els dovran
+per stgaudar ils locals e l'aua da diever. *
+2bis
+En cas d'indrizs bivalents da producziun termica tenor l'alinea 1 è la cumbinaziun
+cun in sistem da stgaudar regenerabel subvenziunabla. *
 3
-Per emprimas installaziuns da sistems per distribuir chalur pon vegnir pajadas
-contribuziuns supplementaras, sche quellas vegnan fatgas ensemen cun la montascha
-d'indrizs subvenziunabels per producir chalur.
+La contribuziun da promoziun a favur da pumpas da stgaudar e da stgaudaments da
+laina tenor l'alinea 1 vegn calculada cun ina prestaziun nominala installada da
+maximalmain 50 W per m² surfatscha che retira energia (avant la sanaziun). *
+
+16
+
+820.210
 4
+
 Per implants solars termics per producir aua chauda da diever sco er per sustegnair
 il stgaudament pon vegnir pajadas contribuziuns, sch'i sa tracta da l'emprima
 installaziun d'in implant cun ina prestaziun nominala per collectur termic d'almain
 2 kW u da l'engrondiment d'in implant, tar il qual la prestaziun nominala
 supplementara dal collectur termic importa almain 2 kW.
-
-16
-
-820.210
 5
-
 Promovids vegnan mo indrizs che correspundan al stadi da la tecnica. Sco premissa
 per survegnir contribuziuns da promoziun po vegnir pretendida ina cumprova davart
-la garanzia da qualitad. En cas d'indrizs cun ina prestaziun da stgaudar da passa
-70 kW po ultra da quai vegnir pretendì in manaschament da qualitad.
+la garanzia da qualitad. *
 Art. 47
 Pumpas da chalur sin basa da l'aria e da l'aua
 1
@@ -896,31 +900,42 @@ installar da nov u per amplifitgar corporaziuns da chalur (indriz per producir c
 rait da chalur), sche la chalur distribuida vegn duvrada per stgaudar locals e l'aua da
 diever en edifizis existents.
 2
-Corporaziuns da chalur èn subvenziunablas, sche l'indriz che producescha chalur
-ha ina prestaziun da stgaudar d'almain 70 kW e sche almain 75 pertschient da la
-quantitad da chalur vegnan producids cun energia regenerabla. Sche la corporaziun
-da chalur vegn furnida cun chalur persa d'in stabiliment per arder ruments, sto la
-quantitad da chalur vegnir producida per almain 50 pertschient cun energia
-regenerabla, per ch'ella survegnia contribuziuns.
+Corporaziuns da chalur èn subvenziunablas, sche l'indriz da producziun termica ha
+ina prestaziun nominala d'almain 70 kW. Ils indrizs da producziun termica cun ina
+prestaziun nominala fin 100 kW ston producir cun energia regenerabla
+100 pertschient da la chalur totala ch'els dovran per stgaudar ils locals e l'aua da
+diever. Ils indrizs cun ina prestaziun nominala a partir da 100 kW ston producir cun
+energia regenerabla 90 pertschient da la chalur totala ch'els dovran per stgaudar ils
+locals e l'aua da diever. Almain 75 pertschient da la chalur entaifer la rait da chalur
+ston vegnir producids cun energia regenerabla. Sche la corporaziun da chalur vegn
+furnida cun chalur persa d'in stabiliment per arder ruments, ston almain
+50 pertschient da la chalur vegnir producids cun energia regenerabla, per ch'i
+vegnian pajadas contribuziuns. *
 3
 Decisiv per calcular la prestaziun da stgaudar tenor l'alinea 2 è il consum da chalur
 d'edifizis existents, en ils quals vegnan remplazzads stgaudaments dad ieli,
 stgaudaments da gas natiral u stgaudaments electrics da resistenza en consequenza
 da la colliaziun cun ina rait da chalur.
-4
-Per colliaziuns cun corporaziuns da chalur existentas pon vegnir pajadas
-contribuziuns, sch'i vegnan remplazzads tras quai stgaudaments dad ieli,
-stgaudaments da gas natiral u stgaudaments electrics da resistenza existents e sch'i
-na sa tracta betg d'ina amplificaziun da la corporaziun da chalur en il senn da
-l'alinea 1.
-5
-Promovids vegnan mo indrizs che correspundan al stadi da la tecnica. Sco premissa
-per survegnir contribuziuns da promoziun pon vegnir pretendidas ina cumprova
-davart la garanzia da qualitad e supplementarmain in manaschament da qualitad.
 
 17
 
 820.210
+4
+
+Per colliaziuns d'ina prestaziun nominala da fin 70 kW cun raits da chalur
+existentas tenor l'alinea 2 pon vegnir pajadas contribuziuns, sche questas colliaziuns
+servan a remplazzar stgaudaments dad ieli, stgaudaments da gas natiral u
+stgaudaments electrics da resistenza existents e sch'i na sa tracta betg d'ina
+amplificaziun da la corporaziun da chalur en il senn da l'alinea 1. En cas d'indrizs
+bivalents è la cumbinaziun cun in sistem da stgaudar regenerabel subvenziunabla. *
+4bis
+La contribuziun da promoziun a favur da colliaziuns cun ina rait da chalur vegn
+calculada cun ina prestaziun nominala installada da maximalmain 50 W per m²
+surfatscha che retira energia. *
+5
+Promovids vegnan mo indrizs che correspundan al stadi da la tecnica. Sco premissa
+per survegnir contribuziuns da promoziun pon vegnir pretendidas ina cumprova
+davart la garanzia da qualitad e supplementarmain in manaschament da qualitad.
 Art. 49
 Indrizs da ventilaziun da confort
 1
@@ -956,39 +971,38 @@ contribuziuns.
 3
 Implants fotovoltaics bifacials èn deliberads da la pretensiun da l'orientaziun tenor
 l'alinea 1.
+
+18
+
+820.210
 Art. 53
 Rom da las contribuziuns
 1
 Tenor l'artitgel 18 da la lescha vegnan pajadas contribuziuns fin a 100 000 francs
 per edifizis novs che han in caracter exemplaric.
 2
-Tenor l'artitgel 19 da la lescha vegnan pajadas contribuziuns fin a 200 000 francs
-per mesiras vi dals mirs exteriurs d'edifizis (inclusiv in eventual bonus per sanaziuns
-totalas).
+Tenor l'artitgel 19 da la lescha e tenor l'artitgel 54a alinea 1 litera c da l'Ordinaziun
+federala d'energia6) vegnan pajadas contribuziuns fin a 200 000 francs per mesiras vi
+dals mirs exteriurs d'edifizis (inclusiv in eventual bonus per sanaziuns totalas). *
 3
-Tenor l'artitgel 20 e l'artitgel 22 da la lescha vegnan pajadas las suandantas
-contribuziuns per mesiras vi d'indrizs da la tecnica da chasa:
-a)
-per stgaudaments da laina e pumpas da chalur: fin a 200 000 francs (inclusiv
-in'eventuala contribuziun supplementara per il sistem per distribuir chalur);
-b)
-per implants solars termics: fin a 50 000 francs;
+Tenor l'artitgel 20 da la lescha e tenor l'artitgel 54a alinea 1 litera a da l'Ordinaziun
+federala d'energia7) vegnan pajadas las suandantas contribuziuns per mesiras vi
+d'indrizs da la tecnica da chasa: *
+a) * per pumpas da stgaudar e stgaudaments da laina monovalents: fin a 200 000
+francs; per indrizs bivalents: totalmain fin a 200 000 francs;
+b) * per implants solars termics: fin a 100 000 francs;
 c)
 per corporaziuns da chalur: fin a 200 000 francs per la rait da chalur;
-
-18
-
-820.210
-d)
-
-per colliaziuns cun ina corporaziun da chalur existenta: fin a 100 000 francs
-(inclusiv in'eventuala contribuziun supplementara per il sistem per distribuir
-chalur);
+d) * per colliaziuns cun ina corporaziun da chalur existenta: fin a 100 000 francs;
 e)
 per indrizs da ventilaziun da confort: fin a 100 000 francs.
 4
 Tenor l'artitgel 21 da la lescha vegnan pajadas contribuziuns fin a 100 000 francs
 per augmentar il grad d'utilisaziun.
+4bis
+Tenor l'artitgel 54a alinea 1 litera b da l'Ordinaziun federala d'energia8) vegnan
+pajadas contribuziuns fin a 100 000 francs per l'emprima installaziun da sistems
+idraulics per distribuir chalur. *
 5
 Tenor l'artitgel 23a da la lescha vegnan pajadas contribuziuns fin a 200 000 francs
 per implants che produceschan electricitad durant l'enviern.
@@ -1001,7 +1015,7 @@ contribuziuns globalas envers la Confederaziun. La reducziun da l'emissiun da CO
 na po betg vegnir dividida u cedida ad autras organisaziuns.
 2
 Las interpresas ch'èn deliberadas da la taxa da CO₂ tenor la Lescha federala davart
-la reducziun da las emissiuns da CO₂6) n'èn betg subvenziunablas, sch'i sa tracta da
+la reducziun da las emissiuns da CO₂9) n'èn betg subvenziunablas, sch'i sa tracta da
 programs da promoziun che vegnan cofinanziads da la Confederaziun cun
 contribuziuns globalas.
 Art. 55
@@ -1009,6 +1023,19 @@ Directivas d'execuziun
 1
 Il departament cumpetent fixescha ils detagls dal program da promoziun.
 
+6)
+7)
+8)
+9)
+
+CS 730.01
+CS 730.01
+CS 730.01
+CS 641.71
+
+19
+
+820.210
 3.3. INFURMAZIUN, CUSSEGLIAZIUN, FURMAZIUN
 SUPPLEMENTARA
 Art. 56
@@ -1027,16 +1054,10 @@ Art. 57
 Cumpetenzas
 1
 Il departament cumpetent decida davart la concessiun da contribuziuns tenor las
-disposiziuns da promoziun da la lescha.
-6)
-
-CS 641.71
-
-19
-
-820.210
+disposiziuns da promoziun da la lescha. Plinavant decida el davart la concessiun da
+contribuziuns tenor l'Ordinaziun federala d'energia 10), uschenavant che l'execuziun è
+vegnida delegada als chantuns. *
 2
-
 Il departament cumpetent fa cunvegnas da finamiras cun las consumentas ed ils
 consuments gronds e relascha ordinaziuns tenor l'artitgel 14 da la lescha, nun ch'i
 saja fixà insatge auter.
@@ -1054,6 +1075,14 @@ per l'object per eruir il basegn d'energia spetgà. En cas da sanaziuns energeti
 ultra da quai vegnir cumprovada la midada spetgada dal basegn d'energia.
 3
 Il departament cumpetent fixescha ils detagls.
+
+10)
+
+20
+
+CS 730.01
+
+820.210
 Art. 59
 
 Incumbensas executivas communalas
@@ -1090,11 +1119,7 @@ privata, sto er la collaudaziun correspundenta vegnir confermada a la vischnanca
 d'ina persuna autorisada per la controlla privata.
 2
 Las vischnancas fan controllas casualas ensemen cun l'uffizi.
-20
-
-820.210
 3
-
 Ils nums e las adressas da terzas persunas ch'èn vegnidas consultadas per
 l'execuziun vegnan publitgadas periodicamain da l'uffizi.
 Art. 62
@@ -1107,6 +1132,10 @@ e che las petentas ed ils petents las communitgeschan tenor l'artitgel 58 alinea
 Ellas transmettan periodicamain las datas registradas a l'uffizi.
 3
 Il departament cumpetent fixescha ils detagls.
+
+21
+
+820.210
 Art. 63
 Delegaziun d'incumbensas d'execuziun a terzas persunas
 1
@@ -1115,47 +1144,207 @@ incumbensas d'execuziun, en spezial en ils secturs dal monitoring d'energia, da
 l'examinaziun da dumondas da promoziun, da la cussegliaziun d'energia sco er da la
 scolaziun e da la furmaziun supplementara.
 
-21
+22
 
 820.210
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 19-10-2020
-
-22
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
 
 Entrada en vigur
 01-01-2021
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 
 Element
 relasch
+Art. 45 al. 3
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 2bis
+Art. 46 al. 3
+Art. 46 al. 5
+Art. 48 al. 2
+Art. 48 al. 4
+Art. 48 al. 4bis
+Art. 53 al. 2
+Art. 53 al. 3
+Art. 53 al. 3, a)
+Art. 53 al. 3, b)
+Art. 53 al. 3, d)
+Art. 53 al. 4bis
+Art. 57 al. 1
 
 Modificaziun
 emprima versiun
+aboliziun
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
 
 Publicaziun en la CUL
 2020-044
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+
+23
 
 820.210
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 45 al. 3
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 46 al. 2bis
+Art. 46 al. 3
+Art. 46 al. 5
+Art. 48 al. 2
+Art. 48 al. 4
+Art. 48 al. 4bis
+Art. 53 al. 2
+Art. 53 al. 3
+Art. 53 al. 3, a)
+Art. 53 al. 3, b)
+Art. 53 al. 3, d)
+Art. 53 al. 4bis
+Art. 57 al. 1
+
+24
 
 Conclus
 19-10-2020
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
+10-12-2024
 
 Entrada en vigur
 01-01-2021
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 
 Modificaziun
 emprima versiun
+aboliziun
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+integraziun
+midada
+midada
+midada
+midada
+midada
+integraziun
+midada
 
 Publicaziun en la CUL
 2020-044
-
-23
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
+2024-048
 
 820.210-A1
 
