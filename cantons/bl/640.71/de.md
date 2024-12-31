@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.71"
 title: "Verordnung über die Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung"
 lang: "de"
-version: "2024-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/3864/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640.71/versions/4004/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2061"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Spezielle Förderung, die Sonderschulung und die heilpä
 
 (Verordnung Sonderpädagogik, Vo SoPä)
 
-Vom 22.06.2021 (Stand 01.08.2024)
+Vom 22.06.2021 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -131,7 +131,10 @@ beschliesst:
 
 <sup>6</sup> Die Abteilungsgrösse im Textilen Gestalten, im Nichttextilen Gestalten und im Musikalischen Grundkurs in der Primarschule bzw. im Textilen Gestalten, im Werken und in Hauswirtschaft in der Sekundarschule beträgt maximal 9 Schülerinnen und Schüler.
 
-<sup>7</sup> Den Kleinklassen der Sekundarschule stehen für individuelle Betreuungsaufgaben wie Hausaufgabenhilfe und Berufswahlvorbereitung 5 Lektionen pro Kleinklasse zur Verfügung.
+<sup>7</sup> Den Kleinklassen der Sekundarschule stehen für individuelle Betreuungsaufgaben wie beispielsweise Hausaufgabenhilfe und Berufswahlvorbereitung bis zu 5 Lektionen pro Kleinklasse zur Verfügung. Voraussetzungen für die Inanspruchnahme sind: \*
+
+- a. \* Es handelt sich um eine Mehrjahrgangsklasse oder eine Kleinklasse der 3. Sekundarklasse.
+- b. \* In der Kleinklasse werden mindestens 8 Schülerinnen und Schüler unterrichtet.
 
 ###### § 9 Logopädie
 
@@ -851,6 +854,9 @@ GS 2021.058
 | 05.12.2023 | 01.01.2024 | § 20 Abs. 6 | eingefügt | GS 2023.095 |
 | 05.12.2023 | 01.01.2024 | § 22 Abs. 9 | eingefügt | GS 2023.095 |
 | 19.12.2023 | 01.08.2024 | § 22 Abs. 3 | geändert | GS 2024.003 |
+| 19.11.2024 | 01.01.2025 | § 8 Abs. 7 | geändert | GS 2024.054 |
+| 19.11.2024 | 01.01.2025 | § 8 Abs. 7, Bst. a. | eingefügt | GS 2024.054 |
+| 19.11.2024 | 01.01.2025 | § 8 Abs. 7, Bst. b. | eingefügt | GS 2024.054 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -860,6 +866,9 @@ GS 2021.058
 | § 1 Abs. 1 | 05.12.2023 | 01.01.2024 | geändert | GS 2023.095 |
 | § 4 Abs. 7 | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
 | § 4 Abs. 8 | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
+| § 8 Abs. 7 | 19.11.2024 | 01.01.2025 | geändert | GS 2024.054 |
+| § 8 Abs. 7, Bst. a. | 19.11.2024 | 01.01.2025 | eingefügt | GS 2024.054 |
+| § 8 Abs. 7, Bst. b. | 19.11.2024 | 01.01.2025 | eingefügt | GS 2024.054 |
 | § 13a | 05.12.2023 | 01.01.2024 | eingefügt | GS 2023.095 |
 | § 14 Abs. 1, Bst. a., 1. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
 | § 14 Abs. 1, Bst. a., 2. | 25.01.2022 | 01.08.2022 | geändert | GS 2022.020 |
