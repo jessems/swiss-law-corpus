@@ -3,23 +3,25 @@ jurisdiction: "VS"
 number: "818.400"
 title: "Verordnung über die Todesfeststellung und den Umgang mit Leichen"
 lang: "de"
-version: "2014-09-05"
-source: "https://lex.vs.ch/api/fr/texts_of_law/818.400/versions/2101/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/818.400/versions/3462/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19209"
 format: "lexwork"
 ---
 
 818.400
 
-Verordnung<br>über die Todesfeststellung und den Umgang mit Leichen
+Verordnung<br>über die Todesfeststellung und den Umgang mit Leichen \*
 
-vom 27.08.2014 (Stand 05.09.2014)
+(VTF)
+
+vom 27.08.2014 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen die Artikel 52, 58, 59, 129, 133 bis 137 des Gesundheitsgesetzes vom 14. Februar 2008;
+eingesehen die Artikel 103, 108, 109, 133, 154 bis 159 des Gesundheitsgesetzes vom 12. März 2020 (GG);
 
-auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+auf Antrag des für die Gesundheit zuständigen Departements, \*
 
 verordnet:
 
@@ -33,9 +35,11 @@ verordnet:
 
 ###### Art. 2 b) Aussergewöhnlicher Todesfall
 
-<sup>1</sup> Bestehen Anzeichen für einen unnatürlichen Tod (gewaltsamer Tod oder Tod unbekannten Ursprungs) und kann nach der Legalinspektion nicht eindeutig auf einen natürlichen Todesfall geschlossen werden, muss der Arzt beziehungsweisedie Ärztin den Todesfall gemäss Artikel 253 der Strafprozessordnung unverzüglich der Polizei und den weiteren zuständigen Behörden melden.
+<sup>1</sup> Bestehen Anzeichen für einen aussergewöhnlichen oder gewaltsamen Tod (unnatürlicher Tod) oder einen Tod unbekannten Ursprungs (unklare Todesart) und kann nach der Legalinspektion nicht eindeutig auf einen natürlichen Todesfall geschlossen werden, muss der Arzt beziehungsweise die Ärztin den Todesfall gemäss Artikel 253 der Strafprozessordnung unverzüglich der Polizei und den zuständigen Behörden melden. \*
 
 <sup>2</sup> Der Arzt oder die Ärztin folgt den Anordnungen der Strafverfolgungsbehörden und hält sich im Übrigen an die Richtlinien des Kantonsarztes.
+
+<sup>3</sup> Bestehen Zweifel am eindeutigen Tod der Person, muss unverzüglich die Notrufzentrale 144 kontaktiert werden, welche über einen allfälligen Notfalleinsatz entscheidet \*
 
 # 2 Erdbestattung
 
@@ -53,7 +57,7 @@ verordnet:
 
 <sup>1</sup> Eine Bestattung darf frühestens 36 Stunden und muss spätestens 120 Stunden nach dem Tod erfolgen.
 
-<sup>2</sup> Der Kantonsarzt oder in Vertretung der Bezirksarzt oder der vom Kanton beauftragte Rechtsmediziner (nachfolgend: der Rechtsmediziner) können in begründeten Fällen Ausnahmen gewähren. Die Bewilligung kann mit besonderen Auflagen verbunden werden.
+<sup>2</sup> In Absprache mit dem Kantonsarzt kann die Abteilung für Rechtsmedizin in begründeten Fällen Ausnahmen gewähren. Die Bewilligung kann mit besonderen Auflagen verbunden werden \*
 
 ###### Art. 6 Beerdigungsort
 
@@ -164,9 +168,19 @@ CSW BO/Abl. 36/2014
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 27.08.2014 | 05.09.2014 | Erlass | Erstfassung | BO/Abl. 36/2014 |
+| 15.01.2025 | 01.01.2025 | Erlasstitel | geändert | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Ingress | geändert | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 2 Abs. 1 | geändert | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 2 Abs. 3 | eingefügt | RO/AGS 2025-006 |
+| 15.01.2025 | 01.01.2025 | Art. 5 Abs. 2 | geändert | RO/AGS 2025-006 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 27.08.2014 | 05.09.2014 | Erstfassung | BO/Abl. 36/2014 |
+| Erlasstitel | 15.01.2025 | 01.01.2025 | geändert | RO/AGS 2025-006 |
+| Ingress | 15.01.2025 | 01.01.2025 | geändert | RO/AGS 2025-006 |
+| Art. 2 Abs. 1 | 15.01.2025 | 01.01.2025 | geändert | RO/AGS 2025-006 |
+| Art. 2 Abs. 3 | 15.01.2025 | 01.01.2025 | eingefügt | RO/AGS 2025-006 |
+| Art. 5 Abs. 2 | 15.01.2025 | 01.01.2025 | geändert | RO/AGS 2025-006 |
