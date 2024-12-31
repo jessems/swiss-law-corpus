@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "fr"
-version: "2023-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/3165/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/3370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur les constructions
 
 (OC)
 
-du 22.03.2017 (état 01.02.2023)
+du 22.03.2017 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -243,11 +243,13 @@ Dans ces zones, les installations solaires couvrant intégralement la toiture du
 
 <sup>6</sup> Les plans et autres documents à joindre à l’annonce ainsi que le nombre d’exemplaires sont fixés par une directive élaborée par le département en charge des constructions (ci-après: département). Les documents comprennent les éléments d’information utiles et nécessaires pour vérifier le respect des conditions de dispense d’autorisation.
 
-###### Art. 20 Renouvellement et remplacement des installations de combustion
+###### Art. 20 Renouvellement et remplacement des installations de combustion \*
 
-<sup>1</sup> Le renouvellement et le remplacement des chaudières à mazout, à gaz et à bois, sans changement d’emplacement de la cheminée, doit être annoncé avant le début des travaux à l’autorité délivrant les autorisations de construire. L’annonce doit être faite au format papier ou au format numérique sur la plateforme, au choix de celui qui est tenu d’annoncer, dans un délai de 30 jours avant le début des travaux. \*
+<sup>1</sup> Le renouvellement d’une chaudière à bois par une nouvelle chaudière d’une puissance inférieure à 70 kW et alimentées aux pellets et le remplacement de chaudières à mazout ou à gaz par des chaudières à bois d’une puissance inférieure à 70 kW et alimentées aux pellets sans changement d’emplacement de la cheminée, doivent être annoncés avant le début des travaux à l’autorité délivrant les autorisations de construire. L’annonce doit être faite au format papier ou au format numérique sur la plateforme, au choix de celui qui est tenu d’annoncer, dans un délai de 30 jours avant le début des travaux. \*
 
 <sup>2</sup> Les plans et autres documents à joindre à l’annonce ainsi que le nombre d’exemplaires sont fixés par une directive élaborée par le département. Les documents comprennent les éléments d’information utiles et nécessaires pour vérifier le respect des conditions de la législation spéciale.
+
+<sup>3</sup> Le renouvellement ou le remplacement d’une installation de combustion, quel que soit son type, par une installation de combustion à énergie fossile est toujours soumise à autorisation de construire. \*
 
 ### 3.1.2 Organes cantonaux
 
@@ -758,6 +760,9 @@ RCV BO/Abl. 31/2017
 | 16.09.2022 | 01.02.2023 | Art. 44 al. 4 | introduit | RO/AGS 2023-013 |
 | 16.09.2022 | 01.02.2023 | Titre T3 | introduit | RO/AGS 2023-013 |
 | 16.09.2022 | 01.02.2023 | Art. T3-1 | introduit | RO/AGS 2023-013 |
+| 20.03.2024 | 01.01.2025 | Art. 20 | titre modifié | RO/AGS 2024-089 |
+| 20.03.2024 | 01.01.2025 | Art. 20 al. 1 | modifié | RO/AGS 2024-089 |
+| 20.03.2024 | 01.01.2025 | Art. 20 al. 3 | introduit | RO/AGS 2024-089 |
 
 # Tableau des modifications par disposition
 
@@ -768,7 +773,10 @@ RCV BO/Abl. 31/2017
 | Art. 2a | 16.09.2022 | 01.02.2023 | introduit | RO/AGS 2023-013 |
 | Art. 12 al. 1 | 28.02.2018 | 01.06.2018 | modifié | BO/Abl. 22/2018 |
 | Art. 19 al. 5 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 20 | 20.03.2024 | 01.01.2025 | titre modifié | RO/AGS 2024-089 |
 | Art. 20 al. 1 | 16.09.2022 | 01.02.2023 | modifié | RO/AGS 2023-013 |
+| Art. 20 al. 1 | 20.03.2024 | 01.01.2025 | modifié | RO/AGS 2024-089 |
+| Art. 20 al. 3 | 20.03.2024 | 01.01.2025 | introduit | RO/AGS 2024-089 |
 | Art. 23 al. 3 | 28.02.2018 | 01.01.2022 | introduit | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 24 | 28.02.2018 | 01.01.2022 | titre modifié | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 24 | 16.09.2022 | 01.02.2023 | titre modifié | RO/AGS 2023-013 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.100"
 title: "Bauverordnung"
 lang: "de"
-version: "2023-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/3165/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/705.100/versions/3370/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19110"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bauverordnung
 
 (BauV)
 
-vom 22.03.2017 (Stand 01.02.2023)
+vom 22.03.2017 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -243,11 +243,13 @@ Ebenfalls als genügend angepasst gelten in diesen Zonen Solaranlagen, die das F
 
 <sup>6</sup> Das für das Bauwesen zuständige Departement legt in einer Richtlinie fest, welche Pläne und weitere Unterlagen in welcher Anzahl Exemplaren der Meldung beizulegen sind. Die Unterlagen haben die Informationen zu enthalten, derer es bedarf, um zu prüfen, ob alle Voraussetzungen für die Befreiung von der Bewilligungspflicht gegeben sind.
 
-###### Art. 20 Erneuerung und Ersatz einer Verbrennungsanlage
+###### Art. 20 Erneuerung und Ersatz von Feuerungsanlagen \*
 
-<sup>1</sup> Die Erneuerung und der Ersatz eines Öl-, Gaskessels oder einer Holzheizung, ohne Änderung des Standorts des Kamins, sind vor Baubeginn der für Baubewilligungen zuständigen Behörde zu melden. Die Meldung hat spätestens 30 Tage vor Baubeginn nach Wahl des Meldepflichtigen im Papierformat oder im digitalen Format über die Plattform zu erfolgen. \*
+<sup>1</sup> Die Erneuerung eines Holzkessels durch einen neuen, mit Pellets beschickten Kessel mit einer Leistung von weniger als 70 kW und der Ersatz von Öl- oder Gaskesseln durch Holzkessel mit einer Leistung von weniger als 70 kW, die mit Pellets befeuert werden, ohne dass der Standort des Kamins geändert wird, müssen vor Baubeginn der für Baubewilligungen zuständigen Behörde gemeldet werden. Die Meldung muss nach Wahl des Meldepflichtigen innerhalb von 30 Tagen vor Baubeginn in Papierform oder in digitaler Form auf der Plattform erfolgen. \*
 
 <sup>2</sup> Das für das Bauwesen zuständige Departement legt in einer Richtlinie fest, welche Pläne und weitere Unterlagen in welcher Anzahl Exemplaren der Meldung beizulegen sind. Die Unterlagen haben die Informationen zu enthalten, deren es bedarf um zu prüfen, ob die Bedingungen der Spezialgesetzgebung eingehalten sind.
+
+<sup>3</sup> Die Erneuerung oder der Ersatz einer Feuerungsanlage, gleich welcher Art, durch eine mit fossiler Energie betriebene Feuerungsanlage ist immer baubewilligungspflichtig. \*
 
 ### 3.1.2 Kantonale Organe
 
@@ -758,6 +760,9 @@ CSW BO/Abl. 31/2017
 | 16.09.2022 | 01.02.2023 | Art. 44 Abs. 4 | eingefügt | RO/AGS 2023-013 |
 | 16.09.2022 | 01.02.2023 | Titel T3 | eingefügt | RO/AGS 2023-013 |
 | 16.09.2022 | 01.02.2023 | Art. T3-1 | eingefügt | RO/AGS 2023-013 |
+| 20.03.2024 | 01.01.2025 | Art. 20 | Titel geändert | RO/AGS 2024-089 |
+| 20.03.2024 | 01.01.2025 | Art. 20 Abs. 1 | geändert | RO/AGS 2024-089 |
+| 20.03.2024 | 01.01.2025 | Art. 20 Abs. 3 | eingefügt | RO/AGS 2024-089 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -768,7 +773,10 @@ CSW BO/Abl. 31/2017
 | Art. 2a | 16.09.2022 | 01.02.2023 | eingefügt | RO/AGS 2023-013 |
 | Art. 12 Abs. 1 | 28.02.2018 | 01.06.2018 | geändert | BO/Abl. 22/2018 |
 | Art. 19 Abs. 5 | 16.09.2022 | 01.02.2023 | geändert | RO/AGS 2023-013 |
+| Art. 20 | 20.03.2024 | 01.01.2025 | Titel geändert | RO/AGS 2024-089 |
 | Art. 20 Abs. 1 | 16.09.2022 | 01.02.2023 | geändert | RO/AGS 2023-013 |
+| Art. 20 Abs. 1 | 20.03.2024 | 01.01.2025 | geändert | RO/AGS 2024-089 |
+| Art. 20 Abs. 3 | 20.03.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-089 |
 | Art. 23 Abs. 3 | 28.02.2018 | 01.01.2022 | eingefügt | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 24 | 28.02.2018 | 01.01.2022 | Titel geändert | RO/AGS 2021-182, 2021-183, 2021-184 |
 | Art. 24 | 16.09.2022 | 01.02.2023 | Titel geändert | RO/AGS 2023-013 |
