@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "777"
 title: "Verordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/237136/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11230"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ zum Gesetz über die Verkehrsabgaben und den
 Vollzug des eidgenössischen
 Strassenverkehrsrechtes *
 (Strassenverkehrsverordnung)
-vom 9. Dezember 1986 (Stand 1. Januar 2020)
+vom 9. Dezember 1986 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 5, 7, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben
-und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19941 sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 19932,
+gestützt auf die §§ 5, 7, 13, 14, 15, 17, 18 und 19 des Gesetzes über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19941
+sowie § 13 Absatz 1 des Gebührengesetzes vom 14. September 19932,
 auf Antrag des Militär-, Polizei- und Umweltschutzdepartementes,3 *
 beschliesst:
 
@@ -91,24 +91,18 @@ Fr. 31.–
 d. * Motorfahrräder
 Fr. 31.–
 2
-Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge bis 1 PS beträgt die Steuer
-Fr. 122.–; jede weitere PS beträgt Fr. 24.–. *
+Für dreirädrige Motorfahrzeuge und Kleinmotorfahrzeuge mit einer Leistung bis 13
+Kilowatt beträgt die Steuer Fr. 165.–, für jedes weitere Kilowatt zusätzlich Fr. 1.90. *
 1
 
 3
-
-Für Fahrräder wird keine Steuer erhoben. *
-
-§ 4a *
-
-Reduzierte Steuer
-Die Verkehrssteuer für Fahrzeuge mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellenoder Hybridantrieb der Fahrzeugarten gemäss § 13 Absatz 1d und 1h des Gesetzes beträgt 80 Prozent des entsprechenden Steueransatzes. *
-1
 
 4
 
 5
 6
+
+Für Fahrräder wird keine Steuer erhoben. *
 
 Gemäss Änderung vom 13. Februar 2004 der Verordnung über die Aufgaben der Departemente und
 der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. April
@@ -121,10 +115,30 @@ Nr. 777
 
 3
 
-2
+§ 4a *
 
-Fahrzeughalter, welche die Steuervergünstigung beanspruchen, haben nachzuweisen,
-dass die Voraussetzungen erfüllt sind.
+Reduzierte Steuer
+Die Verkehrssteuer für Personenwagen und schwere Personenwagen wird für das Jahr
+der ersten Inverkehrsetzung sowie für die vier darauffolgenden Jahre um 80 Prozent reduziert, wenn sie *
+a. * bei der ersten Inverkehrsetzung der Kategorie A oder B gemäss Energieetikette
+angehören und
+b. * einen tieferen CO₂-Emissionswert aufweisen als die Hälfte des jeweils aktuellen
+Zielwertes des Bundes gemäss Anhang 4a der Verordnung über die Reduktion der
+CO₂-Emissionen vom 30. November 20127.
+1bis
+Die Verkehrssteuer für Kleinbusse, Lieferwagen, leichte Motorwagen, Sattelschlepper bis 3,5 t, leichte Sattelmotorfahrzeuge und Motorräder mit weissen Schildern wird
+für das Jahr der ersten Inverkehrsetzung sowie für die vier darauffolgenden Jahre um 80
+Prozent reduziert, wenn *
+a.
+sie rein elektrisch (batterieelektrisch oder wasserstoffelektrisch) betrieben sind
+und
+b.
+bei der ersten Inverkehrsetzung der Anteil der rein elektrischen Fahrzeuge an den
+in der entsprechenden Kategorie zugelassenen Fahrzeugen noch nicht 20 Prozent
+erreicht hat.
+2
+Halterinnen und Halter von Fahrzeugen, die eine reduzierte Steuer beanspruchen, haben den Nachweis zu erbringen, dass ihr Fahrzeug die Voraussetzungen erfüllt. *
+1
 
 § 4b *
 
@@ -159,8 +173,15 @@ werden, wird keine Steuer erhoben.
 1
 
 § 4d *
+7
 
 …
+
+SR 641.711
+
+4
+
+Nr. 777
 
 § 4e *
 
@@ -196,14 +217,20 @@ Monat hinaus bezahlte Abgaben zurückerstattet.
 
 Bei Fahrzeugwechsel werden bereits bezahlte Abgaben angerechnet.
 
-4
-
-Nr. 777
-
 § 4f *
 
 Steuerzuschlag
-Der Steuerzuschlag nach § 14 des Gesetzes wird für leichte Motorwagen auf 30 Prozent festgelegt.
+Der Steuerzuschlag nach § 14 des Gesetzes wird für Personenwagen und schwere Personenwagen auf 15 Prozent festgelegt. *
+1
+
+Als CO₂-Emissionswert wird der Wert des Fahrzeuges gemäss dem WLTP8 verwendet. Für ein Fahrzeug ohne WLTP-Wert, aber mit NEFZ-Wert9, wird der NEFZ-Wert
+mit einem Umrechnungsfaktor von 1,24 in WLTP-Einheiten umgerechnet. Für Fahrzeuge ohne Angaben werden die CO₂-Emissionen nach Anhang 4 der Verordnung des Bundes über die Reduktion der CO₂-Emissionen vom 30. November 201210 berechnet. *
+2
+
+§ 4g *
+
+Abzug zur Kompensation von Mehrgewicht und Mehrleistung
+Der Kompensationsabzug für rein elektrische Fahrzeuge nach § 13 Absatz 3 des Gesetzes beträgt 20 Prozent.
 1
 
 § 5*
@@ -212,6 +239,18 @@ Steuererlass oder Steuerermässigung
 Anspruch auf Erlass oder Ermässigung der Verkehrssteuer nach § 6 Absatz 1a und b
 des Gesetzes haben Personen, deren steuerbares Einkommen 60 000 Franken nicht übersteigt.
 1
+
+8
+9
+10
+
+Worldwide harmonized Light vehicles Test Procedure
+Neuer europäischer Fahrzyklus
+SR 641.711
+
+Nr. 777
+
+5
 
 2
 
@@ -238,25 +277,11 @@ Die Steuer wird nach den im nationalen Fahrzeugausweis eingetragenen Angaben ber
 
 2
 
-1000 cm³ Hubraum entsprechen 5,093 Steuer-PS. *
+…*
 
 3
 
-Bei Personenwagen, Motorrädern, Kleinmotorfahrzeugen und dreirädrigen
-Motorfahrzeugen mit Elektro-, Gas-, Wasserstoff-, Brennstoffzellen- oder Hybridantrieb
-entspricht die Motorleistung in Kilowatt multipliziert mit einem Faktor der Anzahl
-Steuer-PS. Der Faktor beträgt: *
-a.
-für die ersten 75 kW
-0,075
-b.
-für die nächsten 75 kW
-0,065
-c.
-für die weiteren kW
-0,055
-Ist dieser Steuer-PS-Wert höher als der nach Hubraum berechnete Steuer-PS-Wert, gilt
-Letzterer für die Steuerberechnung.
+…*
 
 § 8*
 
@@ -264,10 +289,6 @@ Bezug
 Das Strassenverkehrsamt stellt für die Bezahlung der Abgaben Rechnung und legt die
 Zahlungsfristen fest. In Härtefällen kann die Frist auf Gesuch hin erstreckt werden. *
 1
-
-Nr. 777
-
-5
 
 2
 
@@ -290,6 +311,10 @@ und Abgaben erteilt.
 2
 
 Das Strassenverkehrsamt kann von der abgabepflichtigen Person in weiteren begründeten Fällen (wie ausserkantonaler Wohnsitz, Zahlungsrückstände, Minderjährigkeit) Barzahlung verlangen.
+
+6
+
+Nr. 777
 
 § 9*
 
@@ -332,10 +357,6 @@ geworden sind.
 Irrtümlich bezahlte Verkehrssteuern, Abgaben und Gebühren kann der Pflichtige innert
 fünf Jahren zurückfordern.
 
-6
-
-Nr. 777
-
 4 Verkehrsmedizinische und verkehrspsychologische
 Untersuchungen *
 § 13 *
@@ -351,6 +372,10 @@ Das Strassenverkehrsamt kann die anerkannten Stufenärztinnen und -ärzte sowie 
 anerkannten Verkehrspsychologinnen und -psychologen verpflichten, alle Informationen
 im Zusammenhang mit verkehrsmedizinischen Untersuchungsergebnissen und Abklärungen auf einer elektronischen Plattform mit dem Amt auszutauschen. Das Strassenverkehrsamt kann dafür eine angemessene Übergangsfrist festlegen. *
 
+Nr. 777
+
+7
+
 § 14 *
 
 …
@@ -365,7 +390,9 @@ im Zusammenhang mit verkehrsmedizinischen Untersuchungsergebnissen und Abklärun
 § 15
 
 Anordnung der Teilnahme
-Das Strassenverkehrsamt kann für Fahrzeugführer, die wiederholt in verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, die Teilnahme am Verkehrsunterricht anordnen.
+Das Strassenverkehrsamt kann für Fahrzeugführerinnen und -führer, die wiederholt in
+verkehrsgefährdender Weise gegen Verkehrsregeln verstossen haben, die Teilnahme am
+Verkehrsunterricht anordnen. *
 1
 
 § 16
@@ -383,40 +410,39 @@ leihweise abgegeben und bleiben im Eigentum des Staates, ausgenommen befristete
 Schilder.
 1
 
-Nr. 777
-
-7
-
 2
 
 Unleserliche oder verbogene Kontrollschilder werden auf Kosten des Fahrzeughalters
-ersetzt.
+oder der Fahrzeughalterin ersetzt. *
 
 § 16b * Hinterlegung
 1
 
 Werden Kontrollschilder hinterlegt, bleiben sie für mindestens ein Jahr auf den Namen
-des Halters reserviert.
+des Halters oder der Halterin reserviert. *
 
 § 16c *
 1
+2
 
 Übertragung
 Kontrollschilder mit weissem Grund und schwarzer Schrift sind nicht übertragbar.
 
-2
-
 Davon ausgenommen ist die Übertragung von solchen Kontrollschildern
-a.
-auf Geschwister sowie auf Personen, die in gerader Linie mit dem alten Halter
-verwandt sind,
+a. * auf Geschwister sowie auf Personen, die in gerader Linie mit dem alten Halter
+oder der alten Halterin verwandt sind,
 b. * auf Ehegatten und auf eingetragene Partner,
-c.
-bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namensänderung eines Unternehmens und dergleichen, sofern der neue Halter im
-Handelsregister eingetragen ist,
-d.
-bei Firmengründungen, wenn der Gründer sein privates Fahrzeug in die Firma
-einbringt und diese im Handelsregister eingetragen ist.
+
+8
+
+Nr. 777
+
+c. *
+d. *
+
+bei Übernahme von Geschäftsfahrzeugen infolge Kauf, Umstrukturierung, Namensänderung eines Unternehmens und dergleichen, sofern der neue Halter oder
+die neue Halterin im Handelsregister eingetragen ist,
+bei Firmengründungen, wenn der Gründer oder die Gründerin das private Fahrzeug in die Firma einbringt und diese im Handelsregister eingetragen ist.
 
 7 Strassensignalisation *
 7.1 Zuständigkeit *
@@ -435,10 +461,6 @@ Die Dienststelle Verkehr und Infrastruktur ist auf Kantonsstrassen und Gemeindes
 Gemeinden
 Die Gemeinden sind auf Gemeindestrassen 2. und 3. Klasse sowie öffentlichen Privatund Güterstrassen für Verkehrsanordnungen zuständig. *
 1
-
-8
-
-Nr. 777
 
 § 19 *
 
@@ -469,6 +491,10 @@ Die Polizei ist für die Verkehrsinformation zuständig und überwacht die Baust
 
 …
 
+Nr. 777
+
+9
+
 7.2 Verfahren *
 § 23 *
 
@@ -493,10 +519,6 @@ oder Drehkellen genügend gesichert werden können.
 Vor dem Erlass von Verkehrsanordnungen über Fahrverbote, Mass- und Gewichtsbeschränkungen sowie Änderungen von Höchstgeschwindigkeiten holt die Gemeinde die
 Stellungnahme der Dienststelle Verkehr und Infrastruktur ein und stellt ihr die erforderlichen Unterlagen zu. *
 
-Nr. 777
-
-9
-
 § 24 *
 
 Veröffentlichung
@@ -519,13 +541,20 @@ ist.
 
 Beschwerden
 
-Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht7 angefochten werden. *
+Verkehrsanordnungen und Einspracheentscheide können beim Kantonsgericht11 angefochten werden. *
 1
 
 2
 
 Die Dienststelle Verkehr und Infrastruktur ist berechtigt, Verkehrsanordnungen der
 Gemeinden anzufechten.
+11
+
+Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+
+10
+
+Nr. 777
 
 § 26b * Verzeichnis
 1
@@ -542,25 +571,13 @@ Strassen die Gemeinde die Verkehrsanordnungen aus. *
 § 26d * Gebühren
 1
 
-Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeitund Arbeitsaufwand, wobei von einem Stundenansatz von 50 bis 180 Franken ausgegangen wird.
+Veranlasst eine Gemeinde die Prüfung einer Strassensignalisation, kann die Dienststelle Verkehr und Infrastruktur eine Gebühr erheben. Diese bemisst sich nach dem Zeitund Arbeitsaufwand, wobei von einem Stundenansatz von 80 bis 180 Franken ausgegangen wird. *
 2
 
-Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 19828 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
-
-7
-
-8
-
-Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
-SRL Nr. 681
-
-10
-
-Nr. 777
-
+Zur Gebühr können die Ausfertigungskosten gemäss Gebührentarif und Kostenverordnung für die Staatsverwaltung vom 28. Mai 198212 sowie die Auslagen gemäss Gebührengesetz vom 14. September 1993 in Rechnung gestellt werden.
 3
 
-Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege9 zur Anwendung gelangt.
+Im Übrigen richten sich die Gebührenerhebung und der Rechtsschutz nach den Bestimmungen des Gebührengesetzes, soweit nicht das Gesetz über die Verwaltungsrechtspflege13 zur Anwendung gelangt.
 
 § 27 *
 
@@ -572,44 +589,53 @@ Motorfahrzeugführer und -führerinnen *
 1
 
 Die Luzerner Polizei ist die zuständige Behörde nach der Verordnung über die Arbeitsund Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen vom 19. Juni
-199510 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren
-Personenwagen vom 6. Mai 198111 (ARV 2).
+199514 (Chauffeurverordnung, ARV 1) und der Verordnung über die Arbeits- und Ruhezeit der berufsmässigen Führer von leichten Personentransportfahrzeugen und schweren
+Personenwagen vom 6. Mai 198115 (ARV 2).
 2
 
+12
+13
+14
+15
+
 Das Strassenverkehrsamt ist zuständig für Administrativmassnahmen.
+
+SRL Nr. 681
+SRL Nr. 40
+SR 822.221
+SR 822.222
+
+Nr. 777
+
+11
 
 9 Schlussbestimmungen
 § 28 *
 
 Aufhebung bisherigen Rechts
 Die Vollzugsverordnung zum Gesetz über die Verkehrsabgaben und den Vollzug des
-eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 198312 wird aufgehoben.
+eidgenössischen Strassenverkehrsrechtes vom 23. Dezember 198316 wird aufgehoben.
 1
 
 § 29 *
 1
 
-9
-10
-11
-12
+16
 
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist zu veröffentlichen.
 
-SRL Nr. 40
-SR 822.221
-SR 822.222
 G 1983 253
 
-Nr. 777
+12
 
-11
+Nr. 777
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
 Erlasstitel
+Ingress
 Ingress
 §1
 § 1 Abs. 3
@@ -628,10 +654,16 @@ Ingress
 § 4 Abs. 1, d.
 § 4 Abs. 2
 § 4 Abs. 2
+§ 4 Abs. 2
 § 4 Abs. 3
 § 4 Abs. 3
 § 4a
 § 4a Abs. 1
+§ 4a Abs. 1
+§ 4a Abs. 1, a.
+§ 4a Abs. 1, b.
+§ 4a Abs. 1bis
+§ 4a Abs. 2
 § 4b
 § 4b Abs. 1, a.
 § 4b Abs. 1, b.
@@ -647,32 +679,26 @@ Ingress
 § 4e Abs. 1, b.
 § 4e Abs. 1, c.
 § 4f
+§ 4f Abs. 1
+§ 4f Abs. 2
+§ 4g
 §5
 Titel 3
 §6
 §7
 § 7 Abs. 2
+§ 7 Abs. 2
+§ 7 Abs. 3
 § 7 Abs. 3
 § 7 Abs. 3
 §8
 § 8 Abs. 1
-§ 8 Abs. 3
-§ 8a
-§9
-§ 9 Abs. 1
-§ 10
-§ 11
-§ 12
-Titel 4
-Titel 4
-§ 13
-§ 13
-§ 13 Abs. 1
 
 Beschlussdatum
 09.12.1986
 07.12.1999
 07.12.1999
+15.10.2024
 07.12.1999
 02.12.2003
 26.11.2019
@@ -690,10 +716,16 @@ Beschlussdatum
 24.01.2017
 19.12.1995
 24.01.2017
+15.10.2024
 21.06.2002
 22.03.2016
 21.06.2002
 22.03.2016
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
 09.08.1994
 24.01.2017
 24.01.2017
@@ -709,32 +741,26 @@ Beschlussdatum
 24.01.2017
 24.01.2017
 21.06.2002
+15.10.2024
+15.10.2024
+15.10.2024
 09.08.1994
 09.08.1994
 21.02.2003
 09.08.1994
 22.03.2016
+15.10.2024
 22.03.2016
 23.05.2017
+15.10.2024
 12.12.2000
 11.12.2007
-16.12.2003
-16.12.2003
-10.12.1996
-26.11.2013
-21.02.2003
-09.08.1994
-09.08.1994
-11.12.2007
-06.12.2016
-11.12.2007
-06.12.2016
-06.12.2016
 
 Inkrafttreten
 01.01.1987
 01.01.2000
 01.01.2000
+01.01.2025
 01.01.2000
 01.01.2004
 01.01.2020
@@ -752,10 +778,16 @@ Inkrafttreten
 01.03.2017
 01.01.1996
 01.03.2017
+01.01.2025
 01.01.2003
 01.01.2017
 01.01.2003
 01.01.2017
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.10.1994
 01.03.2017
 01.03.2017
@@ -771,27 +803,20 @@ Inkrafttreten
 01.03.2017
 01.03.2017
 01.01.2003
+01.01.2025
+01.01.2025
+01.01.2025
 01.10.1994
 01.10.1994
 01.04.2003
 01.10.1994
 01.01.2017
+01.01.2025
 01.01.2017
 01.01.2017
+01.01.2025
 01.01.2001
 01.01.2008
-01.01.2004
-01.01.2004
-01.01.1997
-01.01.2014
-01.04.2003
-01.10.1994
-01.10.1994
-01.01.2008
-01.01.2017
-01.01.2008
-01.01.2017
-01.01.2017
 
 Änderung
 Erstfassung
@@ -800,23 +825,30 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
-geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -834,31 +866,25 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
 eingefügt
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
 aufgehoben
 eingefügt
 geändert
+aufgehoben
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 
 Fundstelle G
 G 1986 262
 G 1999 338
 G 1999 338
+G 2024-064
 G 1999 338
 G 2003 381
 G 2019-066
@@ -876,10 +902,16 @@ G 1996 355
 G 2017-011
 G 1995 544
 G 2017-011
+G 2024-064
 G 2002 177
 G 2016-49
 G 2002 177
 G 2016-49
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
 G 1994 175
 G 2017-011
 G 2017-011
@@ -895,30 +927,35 @@ G 2017-011
 G 2017-011
 G 2017-011
 G 2002 177
+G 2024-064
+G 2024-064
+G 2024-064
 G 1994 175
 G 1994 175
 G 2003 25
 G 1994 175
 G 2016-49
+G 2024-064
 G 2016-49
 G 2017-059
+G 2024-064
 G 2000 408
 G 2007 539
-G 2003 442
-G 2003 442
-G 1996 355
-G 2013 618
-G 2003 25
-G 1994 175
-G 1994 175
-G 2007 539
-G 2016-62
-G 2007 539
-G 2016-62
-G 2016-62
 
-12
+Nr. 777
 Element
+§ 8 Abs. 3
+§ 8a
+§9
+§ 9 Abs. 1
+§ 10
+§ 11
+§ 12
+Titel 4
+Titel 4
+§ 13
+§ 13
+§ 13 Abs. 1
 § 13 Abs. 2
 § 14
 § 14
@@ -926,11 +963,17 @@ Element
 § 14a
 § 14b
 § 14b
+§ 15 Abs. 1
 Titel 6
 § 16a
+§ 16a Abs. 2
 § 16b
+§ 16b Abs. 1
 § 16c
+§ 16c Abs. 2, a.
 § 16c Abs. 2, b.
+§ 16c Abs. 2, c.
+§ 16c Abs. 2, d.
 Titel 7
 Titel 7.1
 § 17
@@ -960,14 +1003,27 @@ Titel 7.2
 § 26c
 § 26c Abs. 1
 § 26d
+§ 26d Abs. 1
 § 27
 Titel 8
 § 27a
 § 28
 § 29
 
-Nr. 777
+13
 Beschlussdatum
+16.12.2003
+16.12.2003
+10.12.1996
+26.11.2013
+21.02.2003
+09.08.1994
+09.08.1994
+11.12.2007
+06.12.2016
+11.12.2007
+06.12.2016
+06.12.2016
 06.12.2016
 11.12.2007
 06.12.2016
@@ -975,11 +1031,17 @@ Beschlussdatum
 06.12.2016
 11.12.2007
 06.12.2016
+15.10.2024
 12.12.2000
 12.12.2000
+15.10.2024
 04.12.2012
+15.10.2024
 12.12.2000
+15.10.2024
 01.12.2006
+15.10.2024
+15.10.2024
 27.11.1987
 27.11.1987
 07.12.1999
@@ -1009,6 +1071,7 @@ Beschlussdatum
 07.12.1999
 15.10.2019
 07.12.1999
+10.12.2024
 07.12.1999
 05.02.1999
 05.02.1999
@@ -1016,6 +1079,18 @@ Beschlussdatum
 27.11.1987
 
 Inkrafttreten
+01.01.2004
+01.01.2004
+01.01.1997
+01.01.2014
+01.04.2003
+01.10.1994
+01.10.1994
+01.01.2008
+01.01.2017
+01.01.2008
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2008
 01.01.2017
@@ -1023,11 +1098,17 @@ Inkrafttreten
 01.01.2017
 01.01.2008
 01.01.2017
+01.01.2025
 01.01.2001
 01.01.2001
+01.01.2025
 01.01.2013
+01.01.2025
 01.01.2001
+01.01.2025
 01.01.2007
+01.01.2025
+01.01.2025
 01.01.1988
 01.01.1988
 01.01.2000
@@ -1057,6 +1138,7 @@ Inkrafttreten
 01.01.2000
 01.01.2020
 01.01.2000
+01.01.2025
 01.01.2000
 01.03.1999
 01.03.1999
@@ -1064,6 +1146,18 @@ Inkrafttreten
 01.01.1988
 
 Änderung
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -1071,10 +1165,16 @@ eingefügt
 aufgehoben
 eingefügt
 aufgehoben
+geändert
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
@@ -1105,6 +1205,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1112,6 +1213,18 @@ geändert
 geändert
 
 Fundstelle G
+G 2003 442
+G 2003 442
+G 1996 355
+G 2013 618
+G 2003 25
+G 1994 175
+G 1994 175
+G 2007 539
+G 2016-62
+G 2007 539
+G 2016-62
+G 2016-62
 G 2016-62
 G 2007 539
 G 2016-62
@@ -1119,11 +1232,17 @@ G 2007 539
 G 2016-62
 G 2007 539
 G 2016-62
+G 2024-064
 G 2000 408
 G 2000 408
+G 2024-064
 G 2012 373
+G 2024-064
 G 2000 408
+G 2024-064
 G 2006 377
+G 2024-064
+G 2024-064
 G 1987 300
 G 1987 300
 G 1999 338
@@ -1153,15 +1272,16 @@ G 1999 338
 G 1999 338
 G 2019-046
 G 1999 338
+G 2024-094
 G 1999 338
 G 1999 17
 G 1999 17
 G 1987 300
 G 1987 300
 
-Nr. 777
+14
 
-13
+Nr. 777
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -1474,7 +1594,7 @@ G 2003 442
 G 2006 56
 G 2006 377
 
-14
+Nr. 777
 Beschlussdatum
 12.12.2006
 11.12.2007
@@ -1522,8 +1642,27 @@ Beschlussdatum
 26.11.2019
 26.11.2019
 26.11.2019
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+15.10.2024
+10.12.2024
 
-Nr. 777
+15
 Inkrafttreten
 01.01.2007
 01.01.2008
@@ -1571,6 +1710,25 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 § 19 Abs. 1
@@ -1619,6 +1777,25 @@ Titel 4
 § 1 Abs. 3
 § 1 Abs. 3, a.
 § 1 Abs. 3, b.
+Ingress
+§ 4 Abs. 2
+§ 4a Abs. 1
+§ 4a Abs. 1, a.
+§ 4a Abs. 1, b.
+§ 4a Abs. 1bis
+§ 4a Abs. 2
+§ 4f Abs. 1
+§ 4f Abs. 2
+§ 4g
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 15 Abs. 1
+§ 16a Abs. 2
+§ 16b Abs. 1
+§ 16c Abs. 2, a.
+§ 16c Abs. 2, c.
+§ 16c Abs. 2, d.
+§ 26d Abs. 1
 
 Änderung
 geändert
@@ -1667,6 +1844,25 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2006 400
@@ -1715,3 +1911,26 @@ G 2019-046
 G 2019-066
 G 2019-066
 G 2019-066
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-064
+G 2024-094
+
+16
+
+Nr. 777
