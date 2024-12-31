@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Ordinanza del 29 novembre 2002 concernente il trasporto di merci pericolose su strada (SDR)"
 short: "SDR"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-685-20230101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2002-685-20250101-it-xml-26.xml"
 format: "akn"
 ---
 
 741.621
 
-Ordinanza<br>concernente il trasporto di merci pericolose <br>su strada
+Ordinanza <br>concernente il trasporto di merci pericolose <br>su strada
 
 (SDR)
 
-del 29 novembre 2002 (Stato 1° gennaio 2023)
+del 29 novembre 2002 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -93,7 +93,7 @@ I detentori dei veicoli e i vettori devono assicurarsi che i conducenti dei veic
 
 <sup>1</sup> Prima di iniziare il trasporto di una merce pericolosa il conducente deve prendere conoscenza dei documenti prescritti.
 
-<sup>2</sup> ...[^18]
+<sup>2</sup> …[^18]
 
 <sup>3</sup> I conducenti, ai quali è stata affidata una merce che ritengono pericolosa, possono esigere dallo speditore o dal vettore un’attestazione scritta in cui è precisato che tale merce non è pericolosa.
 
@@ -240,11 +240,7 @@ Appendice 1
 |---|---|---|
 | Parte 1: Disposizioni generali |  |  |
 | Cap. 1.1: Campo d’applicazione e applicabilità 1.1.3 Esenzioni 1.1.3.1 Esenzioni relative alla natura dell’operazione di trasporto |  |  |
-| 1.1.3.1 lett. a | 1.1.3.1 a) | L’esenzione secondo la sottosezione 1.1.3.1 a) ADR vale soltanto fino alle quantità massime ammesse per unità di trasporto in base alla tabella A alla fine della presente appendice. Nella tabella A, per «quantità massima ammessa per unità di trasporto» s’intende:– per gli oggetti: la massa totale in kg degli oggetti senza imballaggio;– per gli oggetti della classe 1: la massa netta in kg della materia esplosiva;– per le materie solide, i gas liquefatti, i gas liquefatti refrigerati e i gas disciolti sotto pressione: la massa netta in kg;– per le materie liquide: la quantità totale di merci pericolose contenute, in litri;– per i gas compressi e i prodotti chimici sotto pressione: la capacità in acqua del recipiente, in litri. Quando merci pericolose appartenenti a diverse categorie di trasporto fra quelle fissate nella tabella A sono trasportate nella stessa unità di trasporto, la somma dei seguenti quattro elementi non deve superare 300: |
-
-| Campo normativo | Numero ADR | Disposizione |
-|---|---|---|
-|  |  | – quantità di materie e oggetti della categoria «quantità massima ammessa 1» moltiplicata per 300,– quantità di materie e oggetti della categoria «quantità massima ammessa 5» moltiplicata per 60,– quantità di materie e oggetti della categoria «quantità massima ammessa 100» moltiplicata per 3, e– quantità di materie e oggetti della categoria «quantità massima ammessa 300». |
+| 1.1.3.1 lett. a | 1.1.3.1 a) | L’esenzione secondo la sottosezione 1.1.3.1 a) ADR vale soltanto fino alle quantità massime ammesse per unità di trasporto elencate di seguito:– categoria di trasporto 0: 0– categoria di trasporto 1: 1– categoria di trasporto 2: 100– categoria di trasporto 3 e 4: 300– quantità massime che si discostano da quelle delle corrispondenti categorie <br>di trasporto: classe 4.3: 0 materie appartenenti al gruppo d’imballaggio I classe 1: 1 materie 1.1C–1.5D e oggetti 1.1B e 1.2B classe 4.2: materie appartenenti al gruppo d’imballaggio II classe 4.3: materie appartenenti al gruppo d’imballaggio II e III e non comprese nella <br>categoria «quantità massima ammessa 0» classe 1: 5 oggetti 1.1C–1.1J, 1.2C–1.2J, 1.3C–1.3J, 1.4B–1.4S, 1.6N classe 4.1: N° ONU 3225–3230, 3531 e 3532 classe 5.1: materie appartenenti al gruppo d’imballaggio II classe 5.2: N° ONU 3105–3110 Per «quantità massima ammessa per unità di trasporto» s’intende:– per gli oggetti: la massa totale in kg degli oggetti senza imballaggio (per gli oggetti della classe 1: la massa netta in kg della materia esplosiva; per le merci pericolose contenute nelle apparecchiature e attrezzature di cui all’allegato A ADR: la quantità totale in kg o in l delle merci pericolose contenute);– per le materie solide, i gas liquefatti, i gas liquefatti refrigerati e i gas disciolti sotto: la massa netta in kg;– per le materie liquide: la quantità totale di merci pericolose contenute, in litri;– per i gas compressi, i gas adsorbiti e i prodotti chimici sotto pressione: la capacità in acqua del recipiente, in litri.[tab]Quando merci pericolose appartenenti a diverse categorie di trasporto sono trasportate nella stessa unità di trasporto, la somma:– della quantità di materie e oggetti della categoria «quantità massima ammessa 1» <br>moltiplicata per 300,– della quantità di materie e oggetti della categoria «quantità massima ammessa 5» <br>moltiplicata per 60,– della quantità di materie e oggetti della categoria «quantità massima ammessa 100» <br>moltiplicata per 3, e– della quantità di materie e oggetti della categoria «quantità massima ammessa 300»<br>non deve superare un valore calcolato 300. |
 | 1.1.3.1 lett. c | 1.1.3.1 c) | Gli imballaggi elencati nella sottosezione 1.1.3.1 c) ADR, inclusi i contenitori intermedi per il trasporto alla rinfusa (IBC) e i grandi imballaggi di capacità superiore a 450 litri, devono essere conformi alle disposizioni concernenti l’imballaggio, il controllo, l’approvazione e la marcatura di cui alle parti 4 e 6 ADR. |
 | 1.1.3.6 Esenzioni relative alle quantità trasportate per unità di trasporto |  |  |
 | 1.1.3.6.2 | 1.1.3.6.2 | Nel caso di trasporti per i quali valgono le esenzioni di cui alla sottosezione 1.1.3.6 ADR, non trovano applicazione le seguenti disposizioni:– l’assicurazione responsabilità civile aumentata,– le disposizioni relative alla sosta e al parcheggio della presente appendice (n. 8.4.3); vanno rispettate le limitazioni del traffico (art. 13). |
@@ -261,7 +257,7 @@ Appendice 1
 | Cap. 1.5: Deroghe 1.5.3 Deroghe per le consegne militari |  |  |
 |  |  | Per le consegne militari sono applicabili le disposizioni relative ai trasporti militari su strada. |
 | Cap. 1.6: Misure transitorie 1.6.1 Varia |  |  |
-| 1.6.1.1 | 1.6.1.1 | Le materie e gli oggetti possono essere trasportati fino al 30 giugno 2023 secondo le disposizioni in vigore fino al 31 dicembre 2022. |
+| 1.6.1.1 | 1.6.1.1 | Le materie e gli oggetti possono essere trasportati fino al 30 giugno 2025 secondo le disposizioni in vigore fino al 31 dicembre 2024. |
 | 1.6.1.44 | 1.6.1.44 | *Abrogato* |
 | 1.6.3 Cisterne fisse (veicoli-cisterna), cisterne smontabili e veicoli batteria |  |  |
 | 1.6.3.30*a* |  | Le cisterne per rifiuti operanti sotto vuoto previste per il trasporto di rifiuti pericolosi ai sensi della sezione 1.2.1 ADR, costruite prima del 1° gennaio 1999 secondo le Norme EMPA[^42] in vigore fino al 31 dicembre 1998, ma che non soddisfano le disposizioni del capitolo 6.10 ADR applicabili dal 1° gennaio 1999, possono continuare a essere utilizzate. Queste attrezzature sottostanno alle prescrizioni tecniche delle Norme EMPA, eccezion fatta per le prescrizioni che riguardano gli intervalli fra i controlli periodici. Esse sono soggette alle frequenze dei controlli prescritte dalla sezione 6.10.4 ADR. |
@@ -271,7 +267,7 @@ Appendice 1
 | 1.6.5.1*a* |  | In deroga alle osservazioni d) e g) della tabella della sezione 9.2.1 ADR, i veicoli che devono essere equipaggiati con dispositivi di frenatura antibloccaggio e di rallentamento secondo la sottosezione 9.2.3.1 ADR non sottostanno a nessun obbligo di equipaggiamento supplementare, a condizione che siano stati immatricolati per la prima volta prima del 1° gennaio 1994. |
 | 1.6.14 Container-cisterna di cantiere |  |  |
 | 1.6.14.1 |  | I container-cisterna di cantiere dotati prima del 1° gennaio 2013 di un collare che supera di meno di 25 mm gli elementi più alti da proteggere possono continuare a essere utilizzati. |
-| 1.6.14.2 |  | In deroga al punto 6.8.2.3.3 ADR, non sono ritirati i certificati di approvazione del tipo per container-cisterna di cantiere con capacità massima del serbatoio di 3000 litri che sono stati rilasciati prima del 1° luglio 2019 secondo le disposizioni valide fino al 31 dicembre 2018. |
+| 1.6.14.2 |  | In deroga al punto 1.8.7.2.2.2 ADR, non sono ritirati i certificati di approvazione del tipo per container-cisterna di cantiere con capacità massima del serbatoio di 3000 litri che sono stati rilasciati prima del 1° luglio 2019 secondo le disposizioni valide fino al 31 dicembre 2018. |
 | 1.6.14.3 |  | I container-cisterna di cantiere con capacità massima del serbatoio di 3000 litri che sono stati approvati secondo le disposizioni valide fino al 31 dicembre 2018 possono continuare a essere utilizzati. Sottostanno ai controlli e alle ispezioni di cui al numero 6.14.1.1.2 nonché alle prescrizioni relative all’uso di cui al numero 4.8 della presente appendice. |
 | 1.6.14.4 |  | Il trasporto di al massimo 1150 l di carburante diesel (N° ONU 1202) in container-cisterna di cantiere di capacità massima di 1210 litri sottostà alle esenzioni di cui al punto 1.1.3.6.2 ADR concernente i colli. La marcatura dei container-cisterna di cantiere si basa sul capitolo 5.3 ADR. I veicoli destinati al loro trasporto non devono essere marcati. In galleria, per i container-cisterna di cantiere valgono le stesse limitazioni applicate alle unità di trasporto soggette all’obbligo di segnalazione. |
 | 1.6.14.5 |  | I container-cisterna di cantiere costruiti fino al 30 giugno 2023 secondo la norma di cui al numero 6.14.1.3 non sottostanno ad alcun obbligo di equipaggiamento in materia di incisione del numero di serie sul serbatoio della cisterna e di fissaggio della targa. |
@@ -320,16 +316,16 @@ Appendice 1
 | Cap. 7.5: Disposizioni concernenti le condizioni di carico, scarico e movimentazione 7.5.2 Divieti di carico in comune |  |  |
 | 7.5.2.2 Nota a | 7.5.2.2 Nota a) | **Carico in comune di mezzi di innesco e materie esplosive sullo stesso veicolo** I titolari di un permesso di brillamento (art. 57 e 58 OEspl) sono autorizzati a caricare insieme sullo stesso veicolo colli contenenti oggetti del gruppo di compatibilità B (mezzi di innesco) e colli contenenti materie e oggetti del gruppo di compatibilità D (materie e oggetti esplosivi) alle seguenti condizioni:a. il trasporto avviene esclusivamente ai sensi della sottosezione 1.1.3.6 ADR;b. la massa netta di materia esplosiva non supera i 20 kg per unità di trasporto;c. gli unici mezzi di innesco consentiti sono quelli del gruppo di compatibilità B autorizzati dall’Ufficio federale di polizia, Ufficio centrale per gli esplosivi e la pirotecnica, purché non superino la quantità totale di 50 pezzi per unità di trasporto;d. i mezzi di innesco devono essere sistemati sul pavimento del veicolo. Le materie e gli oggetti esplosivi devono essere sistemati nel baule nel caso di automobili, ovvero sul pianale nel caso di furgoni;e. non è necessaria una copia dell’approvazione del compartimento separato o del sistema speciale di contenimento di protezione ai sensi del punto 5.4.1.2.1 d) e della sottosezione 8.1.2.2 c) ADR. |
 | 7.5.11 Prescrizioni supplementari relative a classi o merci pericolose |  |  |
-| CV 36 | CV 36 | ... |
+| CV 36 | CV 36 | … |
 | Parte 8: Prescrizioni relative agli equipaggi, all’equipaggiamento, all’esercizio dei veicoli e alla documentazione |  |  |
 | Cap. 8.1: Prescrizioni generali relative alle unità di trasporto e al materiale di bordo 8.1.2 Documenti di bordo |  |  |
 | 8.1.2.1 lett. a | 8.1.2.1 a) | Possono essere trasportati senza documento di trasporto:– gli imballaggi vuoti, non ripuliti, della categoria 4 ad eccezione del N° ONU 3509;– le bombole, piene o vuote, per apparecchi di protezione respiratoria dei servizi di soccorso e per immersione (cl. 2 N° ONU 1002, codice di classificazione 1A e N° ONU 3156, codice di classificazione 1O). |
 | 8.1.2.1 lett. d | 8.1.2.1 d) | I documenti di cui alla sottosezione 1.10.1.4 ADR, che ogni membro dell’equipaggio deve recare con sé, devono essere certificati ufficiali. |
 | Cap. 8.2: Prescrizioni relative alla formazione dell’equipaggio del veicolo 8.2.1 Campo di applicazione e prescrizioni generali relative alla formazione dei conducenti |  |  |
-|  | 8.2.1 | Senza certificato di formazione ADR è consentito condurre veicoli soggetti all’obbligo del contrassegno soltanto in caso di:a. trasferimento di veicoli in panne;b. corse di prova legate a riparazioni o guasti;c. corse con veicoli cisterna per il controllo obbligatorio del veicolo o della cisterna;d. corse con veicoli cisterna effettuati da esperti della circolazione durante l’esame dei medesimi. |
+|  | 8.2.1 | Senza certificato di formazione ADR è consentito condurre veicoli soggetti all’obbligo del contrassegno soltanto in caso di:a. trasferimento di veicoli in panne;b. corse di prova legate a riparazioni o guasti;c. spostamenti, a bordo di veicoli cisterna o veicoli muniti di batterie fisse per l’alimentazione esterna all’unità di trasporto merci, effettuati per recarsi al controllo obbligatorio del veicolo o della cisterna;d. spostamenti, a bordo di veicoli cisterna o veicoli muniti di batterie fisse per l’alimentazione esterna all’unità di trasporto merci, effettuati da esperti della circolazione in relazione a operazioni di controllo del mezzo.. |
 | 8.2.1.7 Formazione speciale per i conducenti della classe 7 |  |  |
 | 8.2.1.7.1 |  | Ai conducenti di veicoli che trasportano le materie radioattive N° ONU 2912–2919, 2977, 2978 e 3321–3333 si applica la sezione 8.2.1 dell’ADR. |
-| 8.2.1.7.2 |  | I conducenti di veicoli che trasportano esclusivamente materie della classe 7, e questo unicamente all’interno della Svizzera, possono essere esonerati dalla partecipazione al corso di formazione di base. Essi devono seguire un corso di radioprotezione e un corso di specializzazione per il trasporto di materie radioattive e superarne gli esami. Ciascuno di questi due corsi deve comprendere almeno 8 unità di insegnamento. La partecipazione al corso e il superamento dell’esame sono attestati mediante l’apposizione sul certificato di formazione SDR[^46] della dicitura «Trasporto di materie radioattive secondo 8.2.1.7.2 appendice 1 SDR, valido unicamente per il trasporto in Svizzera». Il certificato è rinnovato per un periodo di cinque anni se, nei dodici mesi precedenti la sua scadenza, il candidato ripete la formazione e supera l’esame. |
+| 8.2.1.7.2 |  | In sostituzione del corso di base e del corso di specializzazione per la classe 7 secondo l’ADR, i conducenti che trasportano esclusivamente materie della classe 7, e questo unicamente all’interno della Svizzera, possono frequentare un corso di radioprotezione (ambito d’applicazione I 16, conducenti di veicoli che trasportano materie radioattive secondo la SDR, tabella 1 allegato 4 dell’ordinanza del DFI del 26 aprile 2017[^46] sulla formazione in radioprotezione) e dare l’esame. Il corso deve includere la specializzazione per la classe 7 ed esercitazioni pratiche individuali comprendenti, come minimo, nozioni di pronto soccorso, lotta agli incendi e comportamento in caso di incidente o evento imprevisto. Al superamento dell’esame è rilasciato al conducente un certificato di formazione SDR con la dicitura «Trasporto di materie radioattive secondo 8.2.1.7.2 appendice 1 SDR, valido unicamente per il trasporto in Svizzera». Il certificato è rinnovato per un periodo di cinque anni se, nei dodici mesi precedenti la sua scadenza, il candidato ripete la formazione e supera l’esame. |
 | 8.2.1.8 Formazione dei conducenti titolari di abilitazione al brillamento o all’utilizzazione |  |  |
 |  |  | I titolari di permessi di brillamento o d’uso che riportano le sigle FWB o HA (art. 51 e 52 OEspl) sono autorizzati a trasportare senza certificato di formazione ADR merci pericolose della classe 1. Quest’autorizzazione è tuttavia limitata agli esplosivi e agli oggetti pirotecnici indicati nei permessi rilasciati. |
 | Cap. 8.4 Prescrizioni relative alla sorveglianza dei veicoli 8.4.3 Sosta e parcheggio 8.4.3.1 Sosta e parcheggio in generale |  |  |
@@ -343,48 +339,6 @@ Appendice 1
 | Parte 9: Prescrizioni relative alla costruzione e all’approvazione dei veicoli |  |  |
 | Cap. 9.1: Campo di applicazione, definizioni e disposizioni per l’approvazione dei veicoli 9.1.2 Approvazione dei veicoli EX/II, EX/III, FL e AT e delle MEMU |  |  |
 |  |  | I carri a motore adibiti al trasporto di merci pericolose in cisterne di cui al numero 7.4.1 della presente appendice devono soddisfare le prescrizioni dei capitoli 9.1, 9.2 e 9.7 ADR, ad eccezione delle sezioni 9.2.3 e 9.2.5 e della sottosezione 9.7.5.2 ADR. La conformità a tali disposizioni è attestata dal certificato di approvazione di cui alla sottosezione 9.1.3.5 ADR, nel quale dovranno figurare al numero 7 la designazione del veicolo AT e al numero 11 la dicitura «Autorizzazione come veicolo AT secondo il numero 7.4.1 appendice 1 SDR» nonché la zona d’impiego ammessa. |
-
-- [tab]
-
-Tabella A relativa al numero 1.1.3.1 lettera a:
-
-| Materie od oggetti | Quantità massima ammessa per unità di trasporto |
-|---|---|
-| Classe 1: 1.1A, 1.1L, 1.2L, 1.3L, 1.4L, N° ONU 0190 | 0 |
-| Classe 3: N° UNO 3343 |  |
-| Classe 4.2: materie appartenenti al gruppo d’imballaggio I |  |
-| Classe 4.3: materie appartenenti al gruppo d’imballaggio I |  |
-| Classe 5.1: N° ONU 2426 |  |
-| Classe 6.1: N° ONU 1051, 1600, 1613, 1614, 2312, 3250 e 3294 |  |
-| Classe 6.2: N<sup>o</sup> ONU 2814, 2900 e 3549 |  |
-| Classe 7: N° ONU 2912–2919, 2977, 2978, 3321–3333 |  |
-| Classe 8: N° ONU 2215 (ANIDRIDE MALEICA, FUSA) |  |
-| Classe 9: N° ONU 2315, 3151, 3152 e 3432 come pure gli apparecchi contenenti tali materie o loro miscele |  |
-| oltre che gli imballaggi vuoti non ripuliti che hanno contenuto materie comprese in questa categoria di trasporto, ad eccezione di quelli classi-ficati sotto il N° ONU 2908. |  |
-| Classe 1: materie 1.1C–1.5D e oggetti 1.1B e 1.2B | 1 |
-| Classe 4.1: N° ONU 3221–3224 e 3231–3240, 3533, 3534 e materie appartenenti al gruppo d’imballaggio I |  |
-| Classe 4.2: materie appartenenti al gruppo d’imballaggio II |  |
-| Classe 4.3: materie appartenenti al gruppo d’imballaggio II o III |  |
-| Classe 5.1: materie appartenenti al gruppo d’imballaggio II |  |
-| Classe 5.2: N° ONU 3101–3104, 3111–3120 |  |
-| Materie e oggetti appartenenti al gruppo d’imballaggio I e non compresi nella categoria «Quantità massima ammessa 0 o 1» come pure le materie e gli oggetti delle classi e dei gruppi seguenti: | 5 |
-| Classe 1: oggetti 1.1C–1.1J, 1.2C–1.2J, 1.3C–1.3J, 1.4B–1.4S, 1.6N |  |
-| Classe 2: gruppi T, TC, TO, TF, TOC e TFC aerosol: gruppi C, CO, FC, T, TF, TC, TO, TFC e TOC prodotti chimici sotto pressione: N° ONU 3502, 3503, 3504 e 3505 |  |
-| Classe 4.1: N° ONU 3225–3230, 3531 e 3532 |  |
-| Classe 5.1: materie appartenenti al gruppo d’imballaggio I |  |
-| Classe 5.2: N° ONU 3105–3110 |  |
-| Materie e oggetti appartenenti al gruppo d’imballaggio II e non compresi nella categoria «Quantità massima ammessa 0, 1 o 5» come pure le materie e gli oggetti delle classi e dei gruppi seguenti: | 100 |
-| Classe 2: gruppo F aerosol: gruppo F prodotto chimico sotto pressione: N° ONU 3501 |  |
-| Classe 5.1: materie appartenenti al gruppo d’imballaggio III |  |
-| Classe 6.1: materie appartenenti al gruppo d’imballaggio III |  |
-| Classe 9: N° ONU 3090, 3091, 3245, 3480, 3481 e 3536 |  |
-| Materie e oggetti appartenenti al gruppo d’imballaggio III e non compresi nella categoria «Quantità massima ammessa 0, 1, 5 o 100» come pure le materie e gli oggetti delle classi e dei gruppi seguenti: | 300 |
-| Classe 2: gruppi A e O aerosol: gruppi A e O prodotto chimico sotto pressione: N° ONU 3500 |  |
-| Classe 3: N° ONU 3473 |  |
-| Classe 4.3: N° ONU 3476 |  |
-| Classe 7: N° ONU 2908–2911 |  |
-| Classe 8: N° ONU 2794, 2795, 2800, 3028, 3477 e 3506 |  |
-| Classe 9: N° ONU 2990 e UN 3072 |  |
 
 Appendice 2
 
@@ -452,7 +406,7 @@ Sui seguenti tratti stradali è vietato il trasporto di merci pericolose ai sens
 
 ### 2.2 Elenco delle merci il cui trasporto è vietato
 
-- [tab] Merci pericolose delle classi da 1 a 9 che soddisfano i criteri del punto 2.2.9.1.10 ADR.
+Merci pericolose delle classi da 1 a 9 che soddisfano i criteri del punto 2.2.9.1.10 ADR.
 
 Appendice 3
 
@@ -468,13 +422,12 @@ Devono essere rispettate le prescrizioni più restrittive delle appendici 1 e 2.
 | 1017 | CLORO | 2 | 2TOC |  | 2.3+5.1+8 | Peso netto massimo ammesso per ogni cassa mobile: 1000 kg |
 | 1076 | FOSGENE | 2 | 2TC |  | 2.3+8 | Peso netto massimo ammesso per ogni cassa mobile: 1000 kg |
 | 1079 | DIOSSIDO DI ZOLFO | 2 | 2TC |  | 2.3+8 | Peso netto massimo ammesso per ogni cassa mobile: 1000 kg |
-| 3375 | NITRATO DI AMMONIO IN EMULSIONE, SOSPENSIONE o GEL, liquido o solido, per la fabbricazione degli esplosivi da mina | 5.1 | O2 | II | 5.1 | In caso di trasporto in unità mobili per la fab-bricazione di esplosivi (Mobile Explosives Manufacturing Units, MEMU) secondo 6.12 ADR in cisterne di acciaio:– non ammesso con capacità ≥ 1000 l;– ammesso con capacità < 1000 l, a condizione che il dispositivo di aerazione sia a collo di cigno secondo 6.12.4.4 ADR |
 |  | Materie e oggetti esplosivi | 1 |  |  |  | In caso di trasporto con MEMU: è necessaria l’autorizzazione dell’USTRA secondo 7.5.5.2.3 ADR |
 
 [^1]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 [^2]: RS 741.01
 [^3]: RS 172.010
-[^4]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6535).
+[^4]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6535).
 [^5]: RS 741.622
 [^6]: RS 741.11
 [^7]: RS 741.21
@@ -482,41 +435,41 @@ Devono essere rispettate le prescrizioni più restrittive delle appendici 1 e 2.
 [^9]: RS 741.41
 [^10]: RS 0.741.621
 [^11]: RS 0.741.621
-[^12]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2009 (RU 2009 4243).
+[^12]: Nuovo testo giusta la cifra I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2009 (RU 2009 4243).
 [^13]: RS 0.741.621
-[^14]: Nuova espr. giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2009 (RU 2009 4243). Di detta mod. é tenuto conto in tutto il presente testo.
-[^15]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6535).
-[^16]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6535).
-[^17]: Nuovo testo giusta il n. I dell’O del 29 giu. 2005, in vigore dal 1° lug. 2005 (RU 2005 2719).
-[^18]: Abrogato dal n. I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4711).
+[^14]: Nuova espr. giusta la cifra I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2009 (RU 2009 4243). Di detta mod. é tenuto conto in tutto il presente testo.
+[^15]: Introdotto dalla cifra I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6535).
+[^16]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6535).
+[^17]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2005, in vigore dal 1° lug. 2005 (RU 2005 2719).
+[^18]: Abrogato dalla cifra I dell’O del 29 nov. 2013, con effetto dal 1° gen. 2014 (RU 2013 4711).
 [^19]: RS 741.21
-[^20]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2009 (RU 2009 4243).
-[^21]: Introdotto dal n. I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2009 (RU 2009 4243).
+[^20]: Nuovo testo giusta la cifra I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2009 (RU 2009 4243).
+[^21]: Introdotto dalla cifra I dell’O del 19 ago. 2009, in vigore dal 1° gen. 2009 (RU 2009 4243).
 [^22]: RS 741.31
-[^23]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2189).
+[^23]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2189).
 [^24]: RS 741.013
-[^25]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2189).
+[^25]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2189).
 [^26]: RS 741.013
-[^27]: Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2189). Di detta mod. è tenuto conto in tutto il presente testo.
-[^28]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2189).
+[^27]: Nuova espr. giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2189). Di detta mod. è tenuto conto in tutto il presente testo.
+[^28]: Abrogato dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2189).
 [^29]: RS 741.013
-[^30]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2189).
-[^31]: Nuovo testo giusta il n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6537).
+[^30]: Nuovo testo giusta la cifra I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2189).
+[^31]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6537).
 [^32]: RS 930.111.4
-[^33]: Introdotto dal n. I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6537).
+[^33]: Introdotto dalla cifra I dell’O del 31 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6537).
 [^34]: RS 741.41
-[^35]: Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2189).
-[^36]: [RU 1985 620; 1989 2482; 1994 3006 art. 36 n. 3; 1995 4425 all. 1 n. II 11, 4866; 1997 422 n. II; 1998 1796 art. 1 n. 18 e art. 6; 1999 751 n. II; 2002 1183, 419].
+[^35]: Abrogato dalla cifra I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2189).
+[^36]: [RU 1985 620; 1989 2482; 1994 3006 art. 36 n. 3; 1995 4425 all. 1 cifra II n.11, 4866; 1997 422 cifra II; 1998 1796 art. 1 n. 18 e art. 6; 1999 751 cifra II; 2002 1183, 419].
 [^37]: Le mod. possono essere consultate alla RU 2002 4212.
 [^38]: RU 1994 3006
 [^39]: [RU 1985 620]
 [^40]: La struttura riflette quella dell’ADR (RS 0.741.621).
 [^41]: Se nella colonna «Numero ADR» sono riportati riferimenti, la disposizione SDR si richiama alla relativa disposizione ADR.
-[^42]: Norma tecnica del Laboratorio federale di prova dei materiali e di ricerca (EMPA) del 31 ott. 1989 per cisterne operanti sotto vuoto, scaricabile all’indirizzo www.astra.admin.ch/astra/it/home/servizi/veicoli/merci-pericolose/diritto-nazionale.html.
+[^42]: Norma tecnica del Laboratorio federale di prova dei materiali e di ricerca (EMPA) del 31 ott. 1989 per cisterne operanti sotto vuoto, scaricabile all’indirizzo www.astra.admin.ch/astra/it/home/servizi/veicoli/merci-pericolose/diritto-nazionale.html .
 [^43]: RS 941.411
 [^44]: RS 930.11
 [^45]: RS 741.41
-[^46]: Cfr. istruzioni dell’USTRA relative al materiale usato per il certificato di formazione SDR.
+[^46]: RS 814.501.261
 [^47]: RS 741.11
 [^48]: RS 0.741.621
 [^49]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
