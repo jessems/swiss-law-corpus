@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordinanza del 23 ottobre 2013 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD)"
 short: "OPD"
 lang: "it"
-version: "2024-05-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20240530/it/xml/fedlex-data-admin-ch-eli-cc-2013-765-20240530-it-xml-10.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2013-765-20250101-it-xml-11.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i pagamenti diretti all’agricoltura
 
 (Ordinanza sui pagamenti diretti, OPD)
 
-del 23 ottobre 2013 (Stato 30 maggio 2024)
+del 23 ottobre 2013 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -191,7 +191,7 @@ Le prescrizioni della legislazione sulla protezione degli animali determinanti p
 
 <sup>2</sup>
 
-Sono computabili come superfici per la promozione della biodiversità le superfici di cui agli articoli 55 capoverso 1 lettere a–k, n, p e q, nonché 71*b* e all’allegato 1 numero 3 nonché gli alberi di cui all’articolo 55 capoverso 1<sup>bis</sup>, se tali superfici e alberi:[^21]
+Sono computabili come superfici per la promozione della biodiversità le superfici di cui agli articoli 55 capoverso 1 lettere a–k, n e p nonché 71*b* e all’allegato 1 numero 3 nonché gli alberi di cui all’articolo 55 capoverso 1<sup>bis</sup>, se tali superfici e alberi:[^21]
 
 - a. si trovano sulla superficie aziendale e a una distanza di percorso di 15 km al massimo dal centro aziendale o da un’unità di produzione; e
 - b. sono di proprietà del gestore o da lui affittate.
@@ -200,19 +200,13 @@ Sono computabili come superfici per la promozione della biodiversità le superfi
 
 <sup>4</sup> Per le strisce per organismi utili nelle colture perenni di cui all’articolo 71*b* capoverso 1 lettera b è computabile il 5 per cento della superficie occupata dalla coltura perenne.[^23]
 
-<sup>5</sup> I cereali in file distanziate di cui all’articolo 55 capoverso 1 lettera q sono computabili soltanto per le aziende di cui all’articolo 14*a* capoverso 1.[^24]
+<sup>5</sup> ...[^24]
 
-###### Art. 14a[^25] Quota di superfici per la promozione della biodiversità sulla superficie coltiva[^26]
-
-<sup>1</sup> Le aziende con più di 3 ettari di superficie coltiva aperta nella zona di pianura e collinare, per adempiere la quota necessaria di superfici per la promozione della biodiversità di cui all’articolo 14 capoverso 1 devono annoverare superfici per la promozione della biodiversità su almeno il 3,5 per cento della superficie coltiva in queste zone. La presente disposizione si applica solo per le superfici all’interno del Paese.[^27]
-
-<sup>2</sup> Come superfici per la promozione della biodiversità sulla superficie coltiva sono computabili le superfici di cui all’articolo 55 capoverso 1 lettere h–k, p sulla superficie coltiva aperta e q nonché all’articolo 71*b*capoverso 1 lettera a, che adempiono le condizioni di cui all’articolo 14 capoverso 2 lettere a e b.[^28]
-
-<sup>3</sup> Al massimo la metà della quota necessaria di superfici per la promozione della biodiversità di cui al capoverso 1 può essere adempiuta tramite il computo dei cereali in file distanziate (art. 55 cpv. 1 lett. q); soltanto questa superficie è computabile per adempiere la quota necessaria di superfici per la promozione della biodiversità di cui all’articolo 14 capoverso 1.
+###### Art. 14a[^25]
 
 ###### Art. 15 Gestione conforme alle prescrizioni di oggetti in inventari d’importanza nazionale
 
-<sup>1</sup> Devono essere rispettate le prescrizioni sulla gestione di paludi, prati e pascoli secchi e siti di riproduzione di anfibi che sono biotopi d’importanza nazionale secondo l’articolo 18*a* della legge federale del 1° luglio 1966[^29] sulla protezione della natura e del paesaggio (LPN), a condizione che le superfici siano state delimitate in maniera vincolante per il gestore.
+<sup>1</sup> Devono essere rispettate le prescrizioni sulla gestione di paludi, prati e pascoli secchi e siti di riproduzione di anfibi che sono biotopi d’importanza nazionale secondo l’articolo 18*a* della legge federale del 1° luglio 1966[^26] sulla protezione della natura e del paesaggio (LPN), a condizione che le superfici siano state delimitate in maniera vincolante per il gestore.
 
 <sup>2</sup>
 
@@ -230,25 +224,25 @@ Le superfici sono delimitate in maniera vincolante se:
 
 <sup>3</sup> Nel caso di aziende che rispettano le pause colturali di cui all’allegato 1 numero 4.3 non si applica l’esigenza di cui al capoverso 2.
 
-<sup>4</sup> Nel caso di aziende gestite secondo le esigenze dell’ordinanza del 22 settembre 1997[^30] sull’agricoltura biologica, per la prova di un avvicendamento disciplinato delle colture si applicano le esigenze dell’organizzazione nazionale specializzata di cui all’articolo 20 capoverso 2.[^31]
+<sup>4</sup> Nel caso di aziende gestite secondo le esigenze dell’ordinanza del 22 settembre 1997[^27] sull’agricoltura biologica, per la prova di un avvicendamento disciplinato delle colture si applicano le esigenze dell’organizzazione nazionale specializzata di cui all’articolo 20 capoverso 2.[^28]
 
 ###### Art. 17 Adeguata protezione del suolo
 
 <sup>1</sup> La protezione del suolo deve essere garantita mediante una copertura ottimale del suolo e misure atte a evitare l’erosione e il deterioramento chimico e fisico del suolo. Le esigenze sono fissate nell’allegato 1 numero 5.
 
-<sup>2</sup> Le aziende con oltre 3 ettari di superficie coltiva aperta devono seminare, nell’anno in corso, una coltura autunnale, colture intercalari o sovesci invernali su ogni particella con colture raccolte prima del 31 agosto.[^32]
+<sup>2</sup> Le aziende con oltre 3 ettari di superficie coltiva aperta devono seminare, nell’anno in corso, una coltura autunnale, colture intercalari o sovesci invernali su ogni particella con colture raccolte prima del 31 agosto.[^29]
 
-<sup>3</sup> *…*[^33]
+<sup>3</sup> *…*[^30]
 
-<sup>4</sup> Nel caso di aziende gestite secondo le esigenze dell’ordinanza del 22 settembre 1997[^34] sull’agricoltura biologica, per la prova di un’adeguata protezione del suolo si applicano le esigenze dell’organizzazione nazionale specializzata di cui all’articolo 20 capoverso 2.
+<sup>4</sup> Nel caso di aziende gestite secondo le esigenze dell’ordinanza del 22 settembre 1997[^31] sull’agricoltura biologica, per la prova di un’adeguata protezione del suolo si applicano le esigenze dell’organizzazione nazionale specializzata di cui all’articolo 20 capoverso 2.
 
-###### Art. 18[^35] Selezione e applicazione mirate dei prodotti fitosanitari
+###### Art. 18[^32] Selezione e applicazione mirate dei prodotti fitosanitari
 
 <sup>1</sup> Nella protezione delle colture dai parassiti, dalle malattie e dall’invasione delle malerbe, la priorità va data all’applicazione di misure preventive, meccanismi naturali di regolazione e procedimenti biologici e meccanici.
 
-<sup>2</sup> Nell’applicazione di prodotti fitosanitari devono essere tenute in considerazione le soglie nocive nonché le raccomandazioni dei servizi ufficiali di previsione e di allerta. L’Ufficio federale dell’agricoltura (UFAG) pubblica le soglie nocive per gli organismi nocivi[^36].
+<sup>2</sup> Nell’applicazione di prodotti fitosanitari devono essere tenute in considerazione le soglie nocive nonché le raccomandazioni dei servizi ufficiali di previsione e di allerta. L’Ufficio federale dell’agricoltura (UFAG) pubblica le soglie nocive per gli organismi nocivi[^33].
 
-<sup>3</sup> Possono essere applicati soltanto prodotti fitosanitari immessi sul mercato in virtù dell’ordinanza del 12 maggio 2010[^37] sui prodotti fitosanitari (OPF).
+<sup>3</sup> Possono essere applicati soltanto prodotti fitosanitari immessi sul mercato in virtù dell’ordinanza del 12 maggio 2010[^34] sui prodotti fitosanitari (OPF).
 
 <sup>4</sup> I prodotti fitosanitari che contengono principi attivi ad alto potenziale di rischio per le acque superficiali o sotterranee in linea di principio non possono essere applicati. I principi attivi sono fissati nell’allegato 1 numero 6.1.
 
@@ -273,7 +267,7 @@ Le esigenze relative alla produzione di sementi e tuberi-seme sono fissate nell�
 
 <sup>1</sup> Le esigenze relative alle colture speciali sono fissate nell’allegato 1 numero 8.1.
 
-<sup>2</sup> L’UFAG può riconoscere esigenze equivalenti per l’adempimento della PER di organizzazioni nazionali specializzate e di organizzazioni incaricate dell’esecuzione secondo l’allegato 1 numero 8.2.[^38]
+<sup>2</sup> L’UFAG può riconoscere esigenze equivalenti per l’adempimento della PER di organizzazioni nazionali specializzate e di organizzazioni incaricate dell’esecuzione secondo l’allegato 1 numero 8.2.[^35]
 
 ###### Art. 21 Fasce tampone
 
@@ -290,7 +284,7 @@ Se la convenzione contempla soltanto parti della PER, i seguenti elementi della 
 - a. il bilancio di concimazione equilibrato secondo l’articolo 13;
 - b. la quota adeguata di superfici per la promozione della biodiversità secondo l’articolo 14;
 - c. le esigenze di cui agli articoli 16–18 congiuntamente;
-- d.[^39] la quota di superfici per la promozione della biodiversità sulla superficie coltiva aperta di cui all’articolo 14*a.*
+- d.[^36] ...
 
 <sup>3</sup>
 
@@ -313,9 +307,9 @@ Le colture secondarie con una superficie complessiva inferiore a 20 are per azie
 
 Le esigenze relative alle registrazioni sono fissate nell’allegato 1 numero 1.
 
-###### Art. 25a[^40] Progetti per l’evoluzione della PER
+###### Art. 25a[^37] Progetti per l’evoluzione della PER
 
-<sup>1</sup> Nell’ambito di progetti con i quali sono testate norme alternative in vista di un’evoluzione della PER, è possibile derogare a singole esigenze di cui agli articoli 13–14*a* nonché 16–25 a condizione che le norme siano almeno equivalenti dal profilo ecologico e il progetto abbia un accompagnamento scientifico*.**[^41]*
+<sup>1</sup> Nell’ambito di progetti con i quali sono testate norme alternative in vista di un’evoluzione della PER, è possibile derogare a singole esigenze di cui agli articoli 13–14*a* nonché 16–25 a condizione che le norme siano almeno equivalenti dal profilo ecologico e il progetto abbia un accompagnamento scientifico*.**[^38]*
 
 <sup>2</sup> Le deroghe necessitano dell’autorizzazione dell’UFAG.
 
@@ -346,9 +340,9 @@ Gli animali estivati devono essere sorvegliati. Il gestore garantisce che gli an
 Per la cura dei pascoli e la lotta a piante erbacee problematiche è ammessa la pacciamatura se:
 
 - a. la cotica erbosa resta intatta; e
-- b. non sono interessate superfici protette ai sensi della LPN[^42].[^43]
+- b. non sono interessate superfici protette ai sensi della LPN[^39].[^40]
 
-<sup>5</sup> Per il decespugliamento di superfici, con un’autorizzazione preliminare del Cantone è ammessa la pacciamatura. I Cantoni trasmettono le autorizzazioni all’UFAG per conoscenza.[^44]
+<sup>5</sup> Per il decespugliamento di superfici, con un’autorizzazione preliminare del Cantone è ammessa la pacciamatura. I Cantoni trasmettono le autorizzazioni all’UFAG per conoscenza.[^41]
 
 <sup>6</sup>
 
@@ -356,11 +350,11 @@ L’autorizzazione deve contenere i seguenti oneri:
 
 - a. l’intervento viene effettuato al più presto dal 15 agosto;
 - b. dopo l’intervento risulta danneggiato al massimo il 10 per cento della superficie del suolo lavorata;
-- c. dopo l’intervento la superficie presenta un mosaico di pascoli aperti e arbusti fermo restando che questi ultimi devono essere lasciati su almeno 1 ara su 10.[^45]
+- c. dopo l’intervento la superficie presenta un mosaico di pascoli aperti e arbusti fermo restando che questi ultimi devono essere lasciati su almeno 1 ara su 10.[^42]
 
-<sup>7</sup> In casi motivati il Cantone può derogare agli oneri.[^46]
+<sup>7</sup> In casi motivati il Cantone può derogare agli oneri.[^43]
 
-<sup>8</sup> La pacciamatura di cui al capoverso 5 è ammessa sulla stessa superficie al massimo per due anni consecutivi. Successivamente va garantita una gestione sostenibile attraverso un uso adeguato dei pascoli. La pacciamatura può essere effettuata nuovamente al più presto dopo otto anni.[^47]
+<sup>8</sup> La pacciamatura di cui al capoverso 5 è ammessa sulla stessa superficie al massimo per due anni consecutivi. Successivamente va garantita una gestione sostenibile attraverso un uso adeguato dei pascoli. La pacciamatura può essere effettuata nuovamente al più presto dopo otto anni.[^44]
 
 ###### Art. 30 Concimazione dei pascoli
 
@@ -372,13 +366,13 @@ L’autorizzazione deve contenere i seguenti oneri:
 
 <sup>4</sup> Per ogni apporto di concime devono essere annotati in un registro la data dell’apporto, nonché tipo, quantità e origine dei concimi.
 
-<sup>5</sup> Per i residui provenienti da impianti di depurazione non agricoli delle acque di scarico con un massimo di 200 abitanti-equivalenti e da pozzi neri non agricoli senza scarico si applica l’allegato 2.6 numero 3.2.3 dell’ordinanza del 18 maggio 2005[^48] sulla riduzione dei rischi inerenti ai prodotti chimici.
+<sup>5</sup> Per i residui provenienti da impianti di depurazione non agricoli delle acque di scarico con un massimo di 200 abitanti-equivalenti e da pozzi neri non agricoli senza scarico si applica l’allegato 2.6 numero 3.2.3 dell’ordinanza del 18 maggio 2005[^45] sulla riduzione dei rischi inerenti ai prodotti chimici.
 
 ###### Art. 31 Apporto di foraggi
 
 <sup>1</sup> Per il superamento di situazioni eccezionali dovute alle condizioni meteorologiche possono essere utilizzati al massimo 50 kg di foraggi essiccati o 140 kg di foraggi insilati per carico normale (CN) e periodo d’estivazione.
 
-<sup>2</sup> Per le vacche da latte, le capre munte[^49] e le pecore munte[^50] è inoltre ammesso l’apporto di 100 kg di foraggi essiccati nonché, in totale, di 100 kg di foraggi concentrati (senza sali minerali), erba essiccata o mais essiccato per CN e periodo d’estivazione.[^51]
+<sup>2</sup> Per le vacche da latte, le capre munte[^46] e le pecore munte[^47] è inoltre ammesso l’apporto di 100 kg di foraggi essiccati nonché, in totale, di 100 kg di foraggi concentrati (senza sali minerali), erba essiccata o mais essiccato per CN e periodo d’estivazione.[^48]
 
 <sup>3</sup> La somministrazione di foraggio concentrato ai suini è autorizzata soltanto a complemento dei sottoprodotti del latte ottenuti sull’alpe.
 
@@ -408,21 +402,21 @@ Se un eventuale piano di gestione secondo l’allegato 2 numero 2 contiene esige
 
 ###### Art. 35
 
-<sup>1</sup> La superficie che dà diritto ai contributi comprende la superficie agricola utile di cui agli articoli 14, 16 capoversi 3 e 5 nonché 17 capoverso 2 OTerm[^52].[^53]
+<sup>1</sup> La superficie che dà diritto ai contributi comprende la superficie agricola utile di cui agli articoli 14, 16 capoversi 3 e 5 nonché 17 capoverso 2 OTerm[^49].[^50]
 
-<sup>2</sup> Le piccole strutture all’interno di superfici per la promozione della biodiversità di cui all’articolo 55 capoverso 1 lettere a–c, e–k, n, p e q danno diritto a contributi fino a concorrenza di una quota del 20 per cento al massimo della superficie. Per piccole strutture si intendono gruppi di arbusti, arbusti isolati, mucchi di rami, mucchi di strame, ceppaie, fossati umidi, stagni e pozze, superfici ruderali, cumuli di pietre, affioramenti rocciosi, muri a secco, massi e superfici prive di vegetazione.[^54]
+<sup>2</sup> Le piccole strutture all’interno di superfici per la promozione della biodiversità di cui all’articolo 55 capoverso 1 lettere a–c, e–k, n, p e q danno diritto a contributi fino a concorrenza di una quota del 20 per cento al massimo della superficie. Per piccole strutture si intendono gruppi di arbusti, arbusti isolati, mucchi di rami, mucchi di strame, ceppaie, fossati umidi, stagni e pozze, superfici ruderali, cumuli di pietre, affioramenti rocciosi, muri a secco, massi e superfici prive di vegetazione.[^51]
 
-<sup>2bis</sup> …[^55]
+<sup>2bis</sup> …[^52]
 
-<sup>3</sup> Le fasce che consentono agli animali di ritirarsi su prati sfruttati in modo estensivo (art. 55 cpv. 1 lett. a), su prati sfruttati in modo poco intensivo (art. 55 cpv. 1 lett. b) e su prati rivieraschi (art. 55 cpv. 1 lett. g) danno diritto a contributi fino a concorrenza del 20 per cento al massimo della superficie del prato.[^56]
+<sup>3</sup> Le fasce che consentono agli animali di ritirarsi su prati sfruttati in modo estensivo (art. 55 cpv. 1 lett. a), su prati sfruttati in modo poco intensivo (art. 55 cpv. 1 lett. b) e su prati rivieraschi (art. 55 cpv. 1 lett. g) danno diritto a contributi fino a concorrenza del 20 per cento al massimo della superficie del prato.[^53]
 
-<sup>4</sup> Le superfici per le quali esiste una convenzione scritta di utilizzazione e di protezione conformemente alla LPN[^57] stipulata con il servizio cantonale specializzato e pertanto non possono essere utilizzate annualmente, negli anni in cui non sono utilizzate danno diritto soltanto ai contributi per la biodiversità (art. 55), al contributo per la qualità del paesaggio (art. 63) e al contributo di base dei contributi per la sicurezza dell’approvvigionamento (art. 50).
+<sup>4</sup> Le superfici per le quali esiste una convenzione scritta di utilizzazione e di protezione conformemente alla LPN[^54] stipulata con il servizio cantonale specializzato e pertanto non possono essere utilizzate annualmente, negli anni in cui non sono utilizzate danno diritto soltanto ai contributi per la biodiversità (art. 55), al contributo per la qualità del paesaggio (art. 63) e al contributo di base dei contributi per la sicurezza dell’approvvigionamento (art. 50).
 
 <sup>5</sup> Le superfici coltivate per tradizione familiare nella zona di confine estera di cui all’articolo 17 capoverso 2 OTerm danno diritto soltanto al contributo di base dei contributi per la sicurezza dell’approvvigionamento (art. 50) e al contributo per la superficie coltiva aperta e per le colture perenni (art. 53).
 
 <sup>6</sup> Le superfici inerbite e i terreni da strame ricchi di specie nella regione d’estivazione (art. 55 cpv. 1 lett. o) danno diritto soltanto ai contributi per la biodiversità.
 
-<sup>7</sup> Non danno diritto ai contributi le superfici sulle quali si trovano vivai, piante forestali, alberi di Natale, piante ornamentali, canapa non coltivata per l’uso delle fibre o dei semi o serre con fondamenta fisse.[^58]
+<sup>7</sup> Non danno diritto ai contributi le superfici sulle quali si trovano vivai, piante forestali, alberi di Natale, piante ornamentali, canapa non coltivata per l’uso delle fibre o dei semi o serre con fondamenta fisse.[^55]
 
 ### Sezione 2: Effettivi di animali determinanti
 
@@ -430,26 +424,26 @@ Se un eventuale piano di gestione secondo l’allegato 2 numero 2 contiene esige
 
 <sup>1</sup> Per il calcolo dell’effettivo di animali da reddito nelle aziende è determinante il periodo di calcolo dal 1° gennaio al 31 dicembre dell’anno precedente.
 
-<sup>1bis</sup> Per il calcolo del numero di vacche macellate e dei rispettivi parti ai sensi dell’articolo 77 è determinante il periodo di calcolo dei tre anni civili precedenti l’anno di contribuzione.[^59]
+<sup>1bis</sup> Per il calcolo del numero di vacche macellate e dei rispettivi parti ai sensi dell’articolo 77 è determinante il periodo di calcolo dei tre anni civili precedenti l’anno di contribuzione.[^56]
 
 <sup>2</sup>
 
 Per il calcolo del carico di aziende d’estivazione e con pascoli comunitari sono determinanti i seguenti periodi di calcolo:
 
 - a. per animali della specie bovina e bufali, nonché per animali delle specie equina, ovina e caprina: l’anno di contribuzione fino al 31 ottobre;
-- b. per lama e alpaca: l’anno di contribuzione.[^60]
+- b. per lama e alpaca: l’anno di contribuzione.[^57]
 
-<sup>3</sup> L’effettivo di animali della specie bovina e bufali, di animali delle specie equina, ovina e caprina, nonché di bisonti è rilevato sulla base dei dati della banca dati sul traffico di animali.[^61]
+<sup>3</sup> L’effettivo di animali della specie bovina e bufali, di animali delle specie equina, ovina e caprina, nonché di bisonti è rilevato sulla base dei dati della banca dati sul traffico di animali.[^58]
 
 <sup>4</sup> L’effettivo degli altri animali da reddito deve essere indicato dal gestore all’atto della presentazione della domanda per i pagamenti diretti.
 
 ###### Art. 37 Calcolo degli effettivi di animali
 
-<sup>1</sup> Per il calcolo dell’effettivo di animali della specie bovina e bufali, di animali delle specie equina, ovina e caprina nonché di bisonti è determinante il numero di giorni/animali nel periodo di calcolo. Sono considerati soltanto i giorni/animali per i quali è possibile una chiara classificazione degli animali in base all’ubicazione. Non sono considerati gli animali privi di una valida notifica della nascita.[^62]
+<sup>1</sup> Per il calcolo dell’effettivo di animali della specie bovina e bufali, di animali delle specie equina, ovina e caprina nonché di bisonti è determinante il numero di giorni/animali nel periodo di calcolo. Sono considerati soltanto i giorni/animali per i quali è possibile una chiara classificazione degli animali in base all’ubicazione. Non sono considerati gli animali privi di una valida notifica della nascita.[^59]
 
 <sup>2</sup> Per il calcolo dell’effettivo di altri animali da reddito è determinante il numero degli animali da reddito tenuti mediamente nel periodo di calcolo.
 
-<sup>3</sup> Gli animali da reddito che consumano foraggio grezzo trasferiti per l’estivazione in aziende d’estivazione e con pascoli comunitari riconosciute in Svizzera o in aziende d’estivazione gestite per tradizione familiare nella zona di confine estera di cui all’articolo 43 della legge del 18 marzo 2005[^63] sulle dogane, sono computati sull’effettivo dell’azienda. Sono computabili 180 giorni al massimo.
+<sup>3</sup> Gli animali da reddito che consumano foraggio grezzo trasferiti per l’estivazione in aziende d’estivazione e con pascoli comunitari riconosciute in Svizzera o in aziende d’estivazione gestite per tradizione familiare nella zona di confine estera di cui all’articolo 43 della legge del 18 marzo 2005[^60] sulle dogane, sono computati sull’effettivo dell’azienda. Sono computabili 180 giorni al massimo.
 
 <sup>4</sup> Se il gestore modifica in maniera sostanziale l’effettivo entro il 1° maggio dell’anno di contribuzione, il Cantone aumenta o riduce l’effettivo di cui ai capoversi 1 e 2 in modo che corrisponda all’effettivo realmente detenuto nell’anno di contribuzione. Vi è una modifica sostanziale se, all’interno di una categoria, l’effettivo è inserito, escluso oppure aumentato o ridotto di più del 50 per cento.
 
@@ -457,15 +451,15 @@ Per il calcolo del carico di aziende d’estivazione e con pascoli comunitari so
 
 <sup>6</sup> L’effettivo di animali per il carico di aziende d’estivazione e con pascoli comunitari in Svizzera è calcolato in carichi normali secondo l’articolo 39 capoversi 2 e 3.
 
-<sup>7</sup> Le vacche macellate e i rispettivi parti ai sensi dell’articolo 77 sono computati sull’azienda in cui queste hanno partorito l’ultima volta prima della macellazione. Se l’ultimo parto è avvenuto in un’azienda d’estivazione o con pascoli comunitari, la vacca viene computata sull’azienda in cui era presente prima dell’ultimo parto.[^64]
+<sup>7</sup> Le vacche macellate e i rispettivi parti ai sensi dell’articolo 77 sono computati sull’azienda in cui queste hanno partorito l’ultima volta prima della macellazione. Se l’ultimo parto è avvenuto in un’azienda d’estivazione o con pascoli comunitari, la vacca viene computata sull’azienda in cui era presente prima dell’ultimo parto.[^61]
 
-<sup>8</sup> Il decesso di una vacca è contato come macellazione. Un vitello nato morto è contato come parto, tranne nel caso in cui il vitello nato morto è l’ultimo parto prima della macellazione.[^65]
+<sup>8</sup> Il decesso di una vacca è contato come macellazione. Un vitello nato morto è contato come parto, tranne nel caso in cui il vitello nato morto è l’ultimo parto prima della macellazione.[^62]
 
 ### Sezione 3: Disposizioni particolari per l’estivazione e la regione d’estivazione
 
 ###### Art. 38 Superfici nella regione d’estivazione
 
-<sup>1</sup> Per superficie di pascolo netta si intende la superficie ricoperta di piante foraggere di cui all’articolo 24 OTerm[^66] dedotte le superfici sulle quali non è ammesso il pascolo di cui all’allegato 2 numero 1.
+<sup>1</sup> Per superficie di pascolo netta si intende la superficie ricoperta di piante foraggere di cui all’articolo 24 OTerm[^63] dedotte le superfici sulle quali non è ammesso il pascolo di cui all’allegato 2 numero 1.
 
 <sup>2</sup> Il gestore deve riportare su una carta le superfici pascolative e le superfici sulle quali non è ammesso il pascolo.
 
@@ -477,7 +471,7 @@ Per il calcolo del carico di aziende d’estivazione e con pascoli comunitari so
 
 <sup>3</sup> L’estivazione è computata nella misura di 180 giorni al massimo.
 
-<sup>4</sup> Il carico usuale determinato in virtù dell’ordinanza del 29 marzo 2000[^67] sui contributi d’estivazione vale finché non è effettuato un adeguamento secondo l’articolo 41.
+<sup>4</sup> Il carico usuale determinato in virtù dell’ordinanza del 29 marzo 2000[^64] sui contributi d’estivazione vale finché non è effettuato un adeguamento secondo l’articolo 41.
 
 <sup>5</sup> Nel caso di aziende d’estivazione o con pascoli comunitari che avviano l’attività d’estivazione, il Cantone determina provvisoriamente il carico usuale sulla base dell’effettivo realmente estivato. Dopo tre anni determina definitivamente il carico usuale tenendo conto del carico medio durante i tre anni corrispondenti e dell’esigenza relativa a un’utilizzazione sostenibile.
 
@@ -490,7 +484,7 @@ Il Cantone determina il carico usuale per ogni azienda d’estivazione o con pas
 - a. gli ovini, eccetto le pecore munte, a seconda del sistema di pascolo;
 - b. gli altri animali da reddito che consumano foraggio grezzo, eccetto bisonti e cervi.
 
-<sup>2</sup> …[^68]
+<sup>2</sup> …[^65]
 
 <sup>3</sup> Nella determinazione del carico usuale per gli ovini, eccetto le pecore munte, non può essere superata la densità per ettaro di superficie netta di pascolo di cui all’allegato 2 numero 3.
 
@@ -504,11 +498,12 @@ Il Cantone adegua il carico usuale di un’azienda d’estivazione o con pascoli
 
 - a. il richiedente presenta un piano di gestione che giustifica una densità superiore di animali;
 - b. è previsto un cambiamento della proporzione tra ovini e altri animali;
-- c. lo esigono mutazioni di superfici.
+- c. lo esigono mutazioni di superfici;
+- d.[^66] la superficie di pascolo o la resa della superficie di pascolo ha subito una variazione considerevole a seguito della costruzione di grandi impianti fotovoltaici.
 
 <sup>2</sup>
 
-Esso riduce il carico usuale tenendo conto dei pareri dei servizi cantonali specializzati, in particolare del servizio della protezione della natura, se:
+Esso riduce il carico usuale se:[^67]
 
 - a. il carico nel quadro del carico usuale ha provocato danni ecologici;
 - b. gli oneri cantonali non hanno permesso di risanare i danni ecologici;
@@ -518,14 +513,14 @@ Esso riduce il carico usuale tenendo conto dei pareri dei servizi cantonali spec
 
 <sup>3bis</sup>
 
-Per il versamento dei contributi a partire dal 2024, esso adegua il carico usuale di aziende d’estivazione e con pascoli comunitari con pecore, eccetto le pecore munte, se il carico medio negli anni di riferimento 2022 e 2023, calcolato con i coefficienti UBG di cui ai numeri 3.2–3.4 dell’allegato dell’OTerm[^69], è superiore al 100 per cento del carico usuale attuale. Il nuovo carico usuale corrisponde:
+Per il versamento dei contributi a partire dal 2024, esso adegua il carico usuale di aziende d’estivazione e con pascoli comunitari con pecore, eccetto le pecore munte, se il carico medio negli anni di riferimento 2022 e 2023, calcolato con i coefficienti UBG di cui ai numeri 3.2–3.4 dell’allegato dell’OTerm[^68], è superiore al 100 per cento del carico usuale attuale. Il nuovo carico usuale corrisponde:
 
 - a. per le aziende che negli anni di riferimento presentavano un carico fino al 100 per cento del carico usuale: a questo carico, tuttavia calcolato con i coefficienti UBG di cui ai numeri 3.2–3.4 dell’allegato dell’OTerm;
-- b. per le aziende che negli anni di riferimento presentavano un carico superiore al 100 per cento del carico usuale: al carico usuale attuale moltiplicato per il carico medio negli anni di riferimento, tuttavia calcolato con i coefficienti UBG di cui ai numeri 3.2–3.4 dell’allegato dell’OTerm, diviso per il carico medio negli anni di riferimento.[^70]
+- b. per le aziende che negli anni di riferimento presentavano un carico superiore al 100 per cento del carico usuale: al carico usuale attuale moltiplicato per il carico medio negli anni di riferimento, tuttavia calcolato con i coefficienti UBG di cui ai numeri 3.2–3.4 dell’allegato dell’OTerm, diviso per il carico medio negli anni di riferimento.[^69]
 
-<sup>3ter</sup> In caso di aziende d’estivazione o con pascoli comunitari caricate prevalentemente con caprini, il Cantone, su richiesta, può incrementare il carico usuale in virtù dell’articolo 40 capoverso 1 lettera b conformemente alla differenza del carico con caprini giovani e capretti. Per il calcolo si applica per analogia il capoverso 3<sup>bis</sup>.[^71]
+<sup>3ter</sup> In caso di aziende d’estivazione o con pascoli comunitari caricate prevalentemente con caprini, il Cantone, su richiesta, può incrementare il carico usuale in virtù dell’articolo 40 capoverso 1 lettera b conformemente alla differenza del carico con caprini giovani e capretti. Per il calcolo si applica per analogia il capoverso 3<sup>bis</sup>.[^70]
 
-<sup>3quater</sup> Se in un anno di riferimento il carico ha dovuto essere ridotto per cause di forza maggiore o della presenza di grandi predatori e se il gestore ha notificato gli eventi in virtù dell’articolo 106 capoverso 3, il Cantone corregge la determinazione di cui ai capoversi 3<sup>bis</sup> e 3<sup>ter</sup> in maniera corrispondente.[^72]
+<sup>3quater</sup> Se in un anno di riferimento il carico ha dovuto essere ridotto per cause di forza maggiore o della presenza di grandi predatori e se il gestore ha notificato gli eventi in virtù dell’articolo 106 capoverso 3, il Cantone corregge la determinazione di cui ai capoversi 3<sup>bis</sup> e 3<sup>ter</sup> in maniera corrispondente.[^71]
 
 <sup>4</sup> Il gestore può fare opposizione entro 30 giorni contro l’adeguamento del carico usuale ed esigere un riesame della decisione sulla base di un piano di gestione. Deve presentare il piano entro un anno.
 
@@ -609,19 +604,19 @@ Il contributo di alpeggio è versato per CN per gli animali da reddito che consu
 
 È stabilito per le seguenti categorie:
 
-- a.[^73] ovini, eccetto le pecore munte, in caso di gregge permanentemente sorvegliato, per CN;
+- a.[^72] ovini, eccetto le pecore munte, in caso di gregge permanentemente sorvegliato, per CN;
 - b. ovini, eccetto le pecore munte, in caso di pascoli da rotazione, per CN;
 - c. ovini, eccetto le pecore munte, in caso di altri pascoli, per CN;
-- d.[^74] altri animali da reddito che consumano foraggio grezzo, per CN;
-- e.[^75] …
+- d.[^73] altri animali da reddito che consumano foraggio grezzo, per CN;
+- e.[^74] …
 
-<sup>3</sup> …[^76]
+<sup>3</sup> …[^75]
 
-###### Art. 47a[^77] Contributo supplementare per la produzione di latte
+###### Art. 47a[^76] Contributo supplementare per la produzione di latte
 
 Per vacche da latte, pecore munte e capre munte, oltre al contributo di cui all’articolo 47 capoverso 2 lettera d, è versato un contributo supplementare per la produzione di latte.
 
-###### Art. 47b[^78] Contributo supplementare per l’attuazione di misure individuali per la protezione del bestiame
+###### Art. 47b[^77] Contributo supplementare per l’attuazione di misure individuali per la protezione del bestiame
 
 <sup>1</sup> Per l’attuazione di misure individuali per la protezione del bestiame, oltre al contributo di cui all’articolo 47, è versato un contributo supplementare per animali detenuti in aziende d’estivazione e con pascoli comunitari.
 
@@ -638,7 +633,7 @@ Il contributo supplementare è versato per le seguenti categorie:
 
 Il contributo supplementare è versato se:
 
-- a. vengono attuate misure di protezione di cui all’articolo 10<sup>quinquies</sup> dell’ordinanza del 29 febbraio 1988[^79] sulla caccia;
+- a. vengono attuate misure di protezione di cui all’articolo 10<sup>quinquies</sup> dell’ordinanza del 29 febbraio 1988[^78] sulla caccia;
 - b. viene rispettato un piano individuale di protezione del bestiame; e
 - c. tutti gli animali di una categoria di cui al capoverso 2 sono protetti secondo il piano di protezione del bestiame.
 
@@ -648,7 +643,7 @@ Il contributo supplementare è versato se:
 
 Le esigenze relative alla gestione per i diversi sistemi di pascolo degli ovini sono fissate nell’allegato 2 numero 4.
 
-###### Art. 49 Determinazione dei contributi[^80]
+###### Art. 49 Determinazione dei contributi[^79]
 
 <sup>1</sup> Il contributo d’estivazione è versato sulla base del carico usuale stabilito (art. 39).
 
@@ -658,9 +653,9 @@ Se il carico diverge considerevolmente dal carico usuale, il contributo d’esti
 
 - a. se il carico supera il carico usuale in CN del 10–15 per cento, ma almeno di 2 CN, il contributo è ridotto del 25 per cento;
 - b. se il carico supera il carico usuale in CN di oltre il 15 per cento, ma almeno di 2 CN, non è versato alcun contributo;
-- c. se il carico è inferiore al carico usuale in CN di oltre il 25 per cento, il contributo è calcolato sulla base del reale carico.[^81]
+- c. se il carico è inferiore al carico usuale in CN di oltre il 25 per cento, il contributo è calcolato sulla base del reale carico.[^80]
 
-<sup>3</sup> I contributi supplementari di cui agli articoli 47*a* e 47*b* sono stabiliti in base al carico effettivo in CN.[^82]
+<sup>3</sup> I contributi supplementari di cui agli articoli 47*a* e 47*b* sono stabiliti in base al carico effettivo in CN.[^81]
 
 ## Capitolo 2: Contributi per la sicurezza dell’approvvigionamento
 
@@ -695,7 +690,7 @@ Sulle superfici permanentemente inerbite la densità minima di animali per ettar
 
 ###### Art. 52
 
-<sup>1</sup> Il contributo per le difficoltà di produzione è versato per ettaro per superfici nella regione di montagna e collinare ed è graduato in funzione delle zone.[^83]
+<sup>1</sup> Il contributo per le difficoltà di produzione è versato per ettaro per superfici nella regione di montagna e collinare ed è graduato in funzione delle zone.[^82]
 
 <sup>2</sup> Per superfici sulle quali vengono coltivate colture non destinate a mantenere la capacità della produzione di derrate alimentari non è versato alcun contributo.
 
@@ -713,7 +708,7 @@ Sulle superfici permanentemente inerbite la densità minima di animali per ettar
 
 ###### Art. 54
 
-<sup>1</sup> Per le superfici situate nella zona di confine estera coltivate per tradizione familiare per le quali sono versati pagamenti diretti dell’Unione europea (UE), i contributi per la sicurezza dell’approvvigionamento sono ridotti in maniera corrispondente.[^84]
+<sup>1</sup> Per le superfici situate nella zona di confine estera coltivate per tradizione familiare per le quali sono versati pagamenti diretti dell’Unione europea (UE), i contributi per la sicurezza dell’approvvigionamento sono ridotti in maniera corrispondente.[^83]
 
 <sup>2</sup> Ai fini del calcolo della deduzione sono determinanti i pagamenti diretti dell’UE versati per l’anno precedente.
 
@@ -725,7 +720,7 @@ Sulle superfici permanentemente inerbite la densità minima di animali per ettar
 
 <sup>1</sup>
 
-I contributi per la biodiversità sono concessi per ettaro alle seguenti superfici per la promozione della biodiversità di proprietà o in affitto:[^85]
+I contributi per la biodiversità sono concessi per ettaro alle seguenti superfici per la promozione della biodiversità di proprietà o in affitto:[^84]
 
 - a. prati sfruttati in modo estensivo;
 - b. prati sfruttati in modo poco intensivo;
@@ -733,24 +728,24 @@ I contributi per la biodiversità sono concessi per ettaro alle seguenti superfi
 - d. pascoli boschivi;
 - e. terreni da strame;
 - f. siepi, boschetti campestri e rivieraschi;
-- g.[^86] prati rivieraschi;
+- g.[^85] prati rivieraschi;
 - h. maggesi fioriti;
 - i. maggesi da rotazione;
 - j. fasce di colture estensive in campicoltura;
 - k. striscia su superficie coltiva;
-- l.[^87] …
-- m.[^88] …
+- l.[^86] …
+- m.[^87] …
 - n. vigneti con biodiversità naturale;
 - o. superfici inerbite e terreni da strame ricchi di specie nella regione d’estivazione;
 - p. superfici per la promozione della biodiversità specifiche di una regione;
-- q.[^89] cereali in file distanziate.
+- q.[^88] ...
 
 <sup>1bis</sup>
 
-I contributi per la biodiversità sono concessi per albero ai seguenti alberi di proprietà o in affitto:[^90]
+I contributi per la biodiversità sono concessi per albero ai seguenti alberi di proprietà o in affitto:[^89]
 
 - a. alberi da frutto ad alto fusto nei campi;
-- b. alberi indigeni isolati adatti al luogo e viali alberati.[^91]
+- b. alberi indigeni isolati adatti al luogo e viali alberati.[^90]
 
 <sup>2</sup> Per le superfici di cui al capoverso 1 lettere a, b ed e i contributi sono graduati in funzione delle zone.
 
@@ -758,40 +753,40 @@ I contributi per la biodiversità sono concessi per albero ai seguenti alberi di
 
 Per le seguenti superfici i contributi sono versati soltanto nelle seguenti zone o regioni:
 
-- a.[^92] superfici di cui al capoverso 1 lettere h e i: zona di pianura e collinare;
+- a.[^91] superfici di cui al capoverso 1 lettere h e i: zona di pianura e collinare;
 - b. superfici di cui al capoverso 1 lettera k: zona di pianura e collinare nonché zone di montagna I e II;
-- c.[^93] superfici di cui al capoverso 1 lettera o: regione d’estivazione e superfici d’estivazione nella regione di pianura e di montagna.
+- c.[^92] superfici di cui al capoverso 1 lettera o: regione d’estivazione e superfici d’estivazione nella regione di pianura e di montagna.
 
 <sup>4</sup> Possono essere versati contributi per superfici sulle quali vengono svolti analisi ed esperimenti il cui obiettivo è migliorare la qualità delle superfici per la promozione della biodiversità.
 
-<sup>5</sup> Non vengono versati contributi per le superfici sottoposte agli oneri di protezione della natura di cui agli articoli 18*a*, 18*b*, 23*c* e 23*d* LPN[^94] e per le quali non è stata conclusa una convenzione con i gestori o i proprietari fondiari concernente l’adeguato indennizzo di tali oneri.
+<sup>5</sup> Non vengono versati contributi per le superfici sottoposte agli oneri di protezione della natura di cui agli articoli 18*a*, 18*b*, 23*c* e 23*d* LPN[^93] e per le quali non è stata conclusa una convenzione con i gestori o i proprietari fondiari concernente l’adeguato indennizzo di tali oneri.
 
 <sup>6</sup> Non vengono versati contributi per superfici utilizzate come zone di manovra per la gestione di superfici limitrofe.
 
-<sup>7</sup> Se su una superficie di cui al capoverso 1 lettera a si trovano alberi che sono concimati, la superficie determinante per il contributo è ridotta di un’ara per albero concimato. Fanno eccezione gli alberi da frutto ad alto fusto nei campi di al massimo dieci anni attorno ai quali è consentito concimare con letame o compost.[^95]
+<sup>7</sup> Se su una superficie di cui al capoverso 1 lettera a si trovano alberi che sono concimati, la superficie determinante per il contributo è ridotta di un’ara per albero concimato. Fanno eccezione gli alberi da frutto ad alto fusto nei campi di al massimo dieci anni attorno ai quali è consentito concimare con letame o compost.[^94]
 
-<sup>8</sup> I contributi di cui al capoverso 1 lettera o sono limitati in base al carico effettivo.[^96]
+<sup>8</sup> I contributi di cui al capoverso 1 lettera o sono limitati in base al carico effettivo.[^95]
 
 ### Sezione 2: Contributo per la qualità per la biodiversità
 
-###### Art. 56[^97] Livelli qualitativi
+###### Art. 56[^96] Livelli qualitativi
 
 <sup>1</sup> Per le superfici per la promozione della biodiversità di cui all’articolo 55 capoverso 1 lettere a–k e q nonché per gli alberi di cui all’articolo 55 capoverso 1<sup>bis</sup> lettera a sono versati contributi del livello qualitativo I.
 
 <sup>2</sup> Se sono adempiute esigenze più ampie relative alla biodiversità, per le superfici di cui all’articolo 55 capoverso 1 lettere a–f, n e o nonché per gli alberi di cui all’articolo 55 capoverso 1<sup>bis</sup> lettera a sono versati contributi del livello qualitativo II in via suppletiva ai contributi del livello qualitativo I.
 
-<sup>3</sup> …[^98]
+<sup>3</sup> …[^97]
 
-###### Art. 57[^99] Periodo obbligatorio per il gestore
+###### Art. 57[^98] Periodo obbligatorio per il gestore
 
 <sup>1</sup>
 
 Il gestore è tenuto a gestire in maniera corrispondente le superfici per la promozione della biodiversità di cui all’articolo 55 capoverso 1 per la seguente durata:
 
-- a.[^100] …
+- a.[^99] …
 - b. maggesi da rotazione: per almeno un anno;
 - c. maggesi fioriti, fasce di colture estensive in campicoltura e strisce su superficie coltiva: per almeno due anni;
-- c<sup>bis</sup>.[^101] cereali in file distanziate: dalla semina al raccolto;
+- c<sup>bis</sup>.[^100] ...
 - d. tutte le altre superfici: per almeno otto anni.
 
 <sup>1bis</sup>
@@ -803,13 +798,13 @@ Il gestore è tenuto a gestire in maniera corrispondente gli alberi di cui all�
 
 <sup>2</sup> I Cantoni possono autorizzare una durata minima ridotta per un gestore che predispone in un altro luogo la stessa superficie o lo stesso numero di alberi promuovendo meglio la biodiversità o migliorando la protezione delle risorse.
 
-<sup>3</sup> Per le superfici per la promozione della biodiversità di cui al capoverso 1 lettera d e per gli alberi di cui al capoverso 1<sup>bis</sup> lettera b, sulla stessa superficie o per gli stessi alberi il Cantone può uniformare i periodi obbligatori dei contributi dei livelli qualitativi I e II con quelli del contributo per l’interconnessione di cui all’articolo 61 e con quelli del contributo per la qualità del paesaggio di cui all’articolo 63.[^102]
+<sup>3</sup> Per le superfici per la promozione della biodiversità di cui al capoverso 1 lettera d e per gli alberi di cui al capoverso 1<sup>bis</sup> lettera b, sulla stessa superficie o per gli stessi alberi il Cantone può uniformare i periodi obbligatori dei contributi dei livelli qualitativi I e II con quelli del contributo per l’interconnessione di cui all’articolo 61 e con quelli del contributo per la qualità del paesaggio di cui all’articolo 63.[^101]
 
 ###### Art. 58 Condizioni e oneri per il contributo del livello qualitativo I
 
 <sup>1</sup> Il contributo è versato se sono adempiute le esigenze relative al livello qualitativo I di cui all’allegato 4.
 
-<sup>2</sup> Sulle superfici per la promozione della biodiversità non devono essere utilizzati concimi. Su prati sfruttati in modo poco intensivo, pascoli sfruttati in modo estensivo, pascoli boschivi, strisce sulla superficie coltiva, vigneti con biodiversità naturale e superfici per la promozione della biodiversità nella regione d’estivazione è ammessa una concimazione conformemente all’allegato 4. È ammessa la concimazione degli alberi da frutto ad alto fusto nei campi e dei cereali in file distanziate.[^103]
+<sup>2</sup> Sulle superfici per la promozione della biodiversità non devono essere utilizzati concimi. Su prati sfruttati in modo poco intensivo, pascoli sfruttati in modo estensivo, pascoli boschivi, strisce sulla superficie coltiva, vigneti con biodiversità naturale e superfici per la promozione della biodiversità nella regione d’estivazione è ammessa una concimazione conformemente all’allegato 4. È ammessa la concimazione degli alberi da frutto ad alto fusto nei campi.[^102]
 
 <sup>3</sup> Occorre lottare contro le piante problematiche quali romice, stoppione («cardo dei campi»), erba di S. Giacomo o neofite invasive; in particolare se ne deve impedire la diffusione.
 
@@ -821,27 +816,27 @@ Sulle superfici per la promozione della biodiversità non devono essere utilizza
 - b. trattamenti fitosanitari nei pascoli boschivi su autorizzazione degli organi forestali cantonali competenti e attenendosi ai divieti e alle limitazioni d’utilizzazione vigenti;
 - c. trattamenti fitosanitari nei vigneti con biodiversità naturale conformemente all’allegato 4 numero 14.1.4;
 - d. trattamenti fitosanitari per gli alberi da frutto ad alto fusto nei campi conformemente all’allegato 1 numero 8.1.2 lettera b;
-- e.[^104] trattamenti fitosanitari dei cereali in file distanziate conformemente all’allegato 4 numero 17.[^105]
+- e.[^103] ...[^104]
 
-<sup>5</sup> La vegetazione tagliata delle superfici per la promozione della biodiversità deve essere asportata, eccetto la vegetazione tagliata delle strisce su superficie coltiva, dei maggesi fioriti, dei maggesi da rotazione e dei vigneti con biodiversità naturale.[^106]
+<sup>5</sup> La vegetazione tagliata delle superfici per la promozione della biodiversità deve essere asportata, eccetto la vegetazione tagliata delle strisce su superficie coltiva, dei maggesi fioriti, dei maggesi da rotazione e dei vigneti con biodiversità naturale.[^105]
 
-<sup>6</sup> Si possono predisporre mucchi di rami e di strame se indicati per motivi legati alla protezione della natura o nell’ambito di progetti di interconnessione.[^107]
+<sup>6</sup> Si possono predisporre mucchi di rami e di strame se indicati per motivi legati alla protezione della natura o nell’ambito di progetti di interconnessione.[^106]
 
-<sup>7</sup> Non è consentito impiegare frantumatrici. La pacciamatura è ammessa soltanto su strisce su superficie coltiva, maggesi fioriti, maggesi da rotazione e vigneti con biodiversità naturale, attorno agli alberi che si trovano su superfici per la promozione della biodiversità nonché su superfici inerbite e terreni da strame ricchi di specie nella regione d’estivazione secondo le prescrizioni di cui all’articolo 29 capoversi 4*–*8.[^108]
+<sup>7</sup> Non è consentito impiegare frantumatrici. La pacciamatura è ammessa soltanto su strisce su superficie coltiva, maggesi fioriti, maggesi da rotazione e vigneti con biodiversità naturale, attorno agli alberi che si trovano su superfici per la promozione della biodiversità nonché su superfici inerbite e terreni da strame ricchi di specie nella regione d’estivazione secondo le prescrizioni di cui all’articolo 29 capoversi 4*–*8.[^107]
 
-<sup>8</sup> *…*[^109]
+<sup>8</sup> *…*[^108]
 
-<sup>9</sup> Per le superfici che sono oggetto di una convenzione scritta di utilizzazione e di protezione conformemente alla LPN[^110], stipulata con il servizio cantonale specializzato, possono essere stabiliti oneri di utilizzazione che sostituiscono le disposizioni di cui ai capoversi 2–8 e all’allegato 4.[^111]
+<sup>9</sup> Per le superfici che sono oggetto di una convenzione scritta di utilizzazione e di protezione conformemente alla LPN[^109], stipulata con il servizio cantonale specializzato, possono essere stabiliti oneri di utilizzazione che sostituiscono le disposizioni di cui ai capoversi 2–8 e all’allegato 4.[^110]
 
-<sup>10</sup> Per rimuovere meccanicamente le piante problematiche, il Cantone può autorizzare deroghe alle esigenze in materia di gestione o il pascolo.[^112]
+<sup>10</sup> Per rimuovere meccanicamente le piante problematiche, il Cantone può autorizzare deroghe alle esigenze in materia di gestione o il pascolo.[^111]
 
-###### Art. 58a[^113] Disposizioni particolari per le miscele di sementi
+###### Art. 58a[^112] Disposizioni particolari per le miscele di sementi
 
 <sup>1</sup> Per la semina di superfici per la promozione della biodiversità di cui all’articolo 55 capoverso 1 lettere h, i e k possono essere utilizzate soltanto le miscele di sementi adatte per la rispettiva superficie per la promozione della biodiversità di cui all’allegato 4*a* lettera B.
 
 <sup>2</sup> L’UFAG iscrive le miscele di sementi adatte per superfici per la promozione della biodiversità nell’allegato 4*a*lettera B. A tal fine considera i benefici ecologici e agronomici, i rischi e la metodologia secondo i criteri dell’allegato 4*a* lettera A. La ponderazione dei criteri si basa sugli obiettivi e sul campo di applicazione della miscela di sementi.
 
-<sup>3</sup> Le composizioni delle miscele di sementi adatte sono pubblicate dall’UFAG al 1° gennaio[^114].
+<sup>3</sup> Le composizioni delle miscele di sementi adatte sono pubblicate dall’UFAG al 1° gennaio[^113].
 
 <sup>4</sup> L’UFAG può autorizzare modifiche della composizione delle miscele di sementi per l’utilizzo in singole aziende agricole, in particolare per promuovere meglio la biodiversità o per evitare problemi nell’avvicendamento delle colture.
 
@@ -849,27 +844,27 @@ Sulle superfici per la promozione della biodiversità non devono essere utilizza
 
 ###### Art. 59 Condizioni e oneri per il contributo del livello qualitativo II
 
-<sup>1</sup> Il contributo del livello qualitativo II è versato se le superfici di cui all’articolo 55 capoverso 1 lettere a–f, n e o nonché gli alberi di cui all’articolo 55 capoverso 1bis lettera a presentano qualità floristica o strutture favorevoli alla biodiversità e se sono adempiute le esigenze di cui all’articolo 58 e all’allegato 4.[^115]
+<sup>1</sup> Il contributo del livello qualitativo II è versato se le superfici di cui all’articolo 55 capoverso 1 lettere a–f, n e o nonché gli alberi di cui all’articolo 55 capoverso 1bis lettera a presentano qualità floristica o strutture favorevoli alla biodiversità e se sono adempiute le esigenze di cui all’articolo 58 e all’allegato 4.[^114]
 
-<sup>1bis</sup> Se nel caso delle superfici per la promozione della biodiversità si tratta di paludi, prati e pascoli secchi o siti di riproduzione di anfibi che sono biotopi d’importanza nazionale secondo l’articolo 18*a* LPN[^116], si può presumere che siano presenti qualità floristica o strutture favorevoli alla biodiversità.[^117]
+<sup>1bis</sup> Se nel caso delle superfici per la promozione della biodiversità si tratta di paludi, prati e pascoli secchi o siti di riproduzione di anfibi che sono biotopi d’importanza nazionale secondo l’articolo 18*a* LPN[^115], si può presumere che siano presenti qualità floristica o strutture favorevoli alla biodiversità.[^116]
 
-<sup>2</sup> Dopo aver sentito l’Ufficio federale dell’ambiente (UFAM), l’UFAG può emanare istruzioni sulle modalità di verifica della qualità floristica e delle strutture favorevoli alla biodiversità.[^118]
+<sup>2</sup> Dopo aver sentito l’Ufficio federale dell’ambiente (UFAM), l’UFAG può emanare istruzioni sulle modalità di verifica della qualità floristica e delle strutture favorevoli alla biodiversità.[^117]
 
-<sup>3</sup> I Cantoni possono utilizzare altre basi per valutare la qualità floristica e le strutture favorevoli alla biodiversità, purché l’UFAG, dopo aver sentito l’UFAM, le abbia riconosciute come equivalenti. Fanno eccezione le basi per la valutazione della qualità floristica nella regione d’estivazione.[^119]
+<sup>3</sup> I Cantoni possono utilizzare altre basi per valutare la qualità floristica e le strutture favorevoli alla biodiversità, purché l’UFAG, dopo aver sentito l’UFAM, le abbia riconosciute come equivalenti. Fanno eccezione le basi per la valutazione della qualità floristica nella regione d’estivazione.[^118]
 
-<sup>4</sup> Per le superfici falciate più di una volta l’anno il Cantone può anticipare le date di sfalcio se necessario per la qualità floristica.[^120]
+<sup>4</sup> Per le superfici falciate più di una volta l’anno il Cantone può anticipare le date di sfalcio se necessario per la qualità floristica.[^119]
 
 <sup>5</sup> Non è ammesso l’utilizzo di falciacondizionatrici.
 
-<sup>6</sup> Se vengono versati contributi del livello qualitativo II, eccetto per le superfici di cui all’articolo 55 capoverso 1 lettere n e o, per la stessa superficie o per lo stesso albero sono versati anche i contributi del livello qualitativo I.[^121]
+<sup>6</sup> Se vengono versati contributi del livello qualitativo II, eccetto per le superfici di cui all’articolo 55 capoverso 1 lettere n e o, per la stessa superficie o per lo stesso albero sono versati anche i contributi del livello qualitativo I.[^120]
 
-###### Art. 60[^122]
+###### Art. 60[^121]
 
 ### Sezione 3: Contributo per l’interconnessione
 
 ###### Art. 61 Contributo
 
-<sup>1</sup> La Confederazione sostiene progetti dei Cantoni per la promozione dell’interconnessione e della gestione adeguata di superfici per la promozione della biodiversità secondo l’articolo 55 capoverso 1 lettere a–k, n e p nonché di alberi secondo l’articolo 55 capoverso 1<sup>bis</sup>.[^123]
+<sup>1</sup> La Confederazione sostiene progetti dei Cantoni per la promozione dell’interconnessione e della gestione adeguata di superfici per la promozione della biodiversità secondo l’articolo 55 capoverso 1 lettere a–k, n e p nonché di alberi secondo l’articolo 55 capoverso 1<sup>bis</sup>.[^122]
 
 <sup>2</sup> Essa concede il sostegno se il Cantone versa ai gestori contributi per misure convenute contrattualmente relative all’interconnessione.
 
@@ -885,24 +880,24 @@ Il contributo per l’interconnessione è concesso se le superfici e gli alberi:
 
 - a. adempiono le esigenze relative al livello qualitativo I di cui all’articolo 58 e all’allegato 4;
 - b. soddisfano le esigenze del Cantone relative all’interconnessione;
-- c. sono predisposti e gestiti secondo le disposizioni di un progetto di interconnessione regionale approvato dal Cantone.[^124]
+- c. sono predisposti e gestiti secondo le disposizioni di un progetto di interconnessione regionale approvato dal Cantone.[^123]
 
-<sup>2</sup> Le esigenze del Cantone relative all’interconnessione devono adempiere le esigenze minime di cui all’allegato 4 lettera B. Devono essere approvate dall’UFAG, dopo aver sentito l’UFAM.[^125]
+<sup>2</sup> Le esigenze del Cantone relative all’interconnessione devono adempiere le esigenze minime di cui all’allegato 4 lettera B. Devono essere approvate dall’UFAG, dopo aver sentito l’UFAM.[^124]
 
 <sup>3</sup> Un progetto di interconnessione dura otto anni. Il gestore deve gestire la superficie in maniera corrispondente fino alla scadenza della durata del progetto.
 
-<sup>3bis</sup> …[^126]
+<sup>3bis</sup> …[^125]
 
-<sup>4</sup> Sulla stessa superficie o per gli stessi alberi il Cantone può uniformare il periodo obbligatorio di cui al capoverso 3 con i periodi obbligatori dei contributi dei livelli qualitativi I e II di cui all’articolo 57 e con quelli del contributo per la qualità del paesaggio di cui all’articolo 63.[^127]
+<sup>4</sup> Sulla stessa superficie o per gli stessi alberi il Cantone può uniformare il periodo obbligatorio di cui al capoverso 3 con i periodi obbligatori dei contributi dei livelli qualitativi I e II di cui all’articolo 57 e con quelli del contributo per la qualità del paesaggio di cui all’articolo 63.[^126]
 
 <sup>5</sup>
 
 Per superfici a favore delle quali è versato un contributo per l’interconnessione il Cantone può:
 
 - a. stabilire prescrizioni che derogano alle esigenze del livello qualitativo I, se è necessario per le specie bersaglio;
-- b. autorizzare altre piccole strutture da computare nella quota massima di cui all’articolo 35 capoverso 2.[^128]
+- b. autorizzare altre piccole strutture da computare nella quota massima di cui all’articolo 35 capoverso 2.[^127]
 
-<sup>6</sup> Le prescrizioni di cui al capoverso 5 vanno convenute per scritto tra il gestore e il Cantone.[^129]
+<sup>6</sup> Le prescrizioni di cui al capoverso 5 vanno convenute per scritto tra il gestore e il Cantone.[^128]
 
 ## Capitolo 4: Contributo per la qualità del paesaggio
 
@@ -910,7 +905,7 @@ Per superfici a favore delle quali è versato un contributo per l’interconness
 
 <sup>1</sup> La Confederazione sostiene progetti dei Cantoni per il mantenimento, la promozione e lo sviluppo di paesaggi rurali variati.
 
-<sup>2</sup> Essa concede il sostegno se il Cantone versa ai gestori contributi per misure convenute contrattualmente concernenti la qualità del paesaggio che questi attuano sulla superficie aziendale di cui all’articolo 13 OTerm[^130] propria o affittata o su una superficie d’estivazione di cui all’articolo 24 OTerm propria o affittata.
+<sup>2</sup> Essa concede il sostegno se il Cantone versa ai gestori contributi per misure convenute contrattualmente concernenti la qualità del paesaggio che questi attuano sulla superficie aziendale di cui all’articolo 13 OTerm[^129] propria o affittata o su una superficie d’estivazione di cui all’articolo 24 OTerm propria o affittata.
 
 <sup>3</sup> Il Cantone stabilisce le aliquote di contribuzione per misura.
 
@@ -932,7 +927,7 @@ I progetti dei Cantoni devono adempiere le seguenti esigenze minime:
 
 <sup>4</sup> Il contributo della Confederazione è versato per progetti che durano otto anni.
 
-<sup>5</sup> Sulla stessa superficie o per gli stessi alberi il Cantone può uniformare il periodo obbligatorio di cui al capoverso 4 con i periodi obbligatori dei contributi dei livelli qualitativi I e II di cui all’articolo 57 e con quelli del contributo per l’interconnessione di cui all’articolo 61. L’UFAG tiene conto anche di misure convenute dopo l’avvio del progetto.[^131]
+<sup>5</sup> Sulla stessa superficie o per gli stessi alberi il Cantone può uniformare il periodo obbligatorio di cui al capoverso 4 con i periodi obbligatori dei contributi dei livelli qualitativi I e II di cui all’articolo 57 e con quelli del contributo per l’interconnessione di cui all’articolo 61. L’UFAG tiene conto anche di misure convenute dopo l’avvio del progetto.[^130]
 
 <sup>6</sup> Nell’ultimo anno del periodo d’attuazione, per ogni progetto il Cantone presenta all’UFAG un rapporto di valutazione.
 
@@ -942,7 +937,7 @@ I progetti dei Cantoni devono adempiere le seguenti esigenze minime:
 
 ### Sezione 1: Forme di produzione
 
-###### Art. 65[^132]
+###### Art. 65[^131]
 
 <sup>1</sup> Quale contributo per forme di produzione aziendali globali è versato il contributo per l’agricoltura biologica.
 
@@ -988,11 +983,11 @@ Il contributo per l’agricoltura biologica è versato per ettaro e graduato in 
 
 ###### Art. 67 Condizioni e oneri
 
-<sup>1</sup> Devono essere adempiute le esigenze di cui agli articoli 3, 6–16*h* e 39–39*h* dell’ordinanza del 22 settembre 1997[^133] sull’agricoltura biologica.
+<sup>1</sup> Devono essere adempiute le esigenze di cui agli articoli 3, 6–16*h* e 39–39*h* dell’ordinanza del 22 settembre 1997[^132] sull’agricoltura biologica.
 
 <sup>2</sup> Un gestore che abbandona l’agricoltura biologica ha nuovamente diritto al contributo per l’agricoltura biologica soltanto due anni dopo l’abbandono.
 
-### Sezione 3:[^134] Contributi per la rinuncia a prodotti fitosanitari
+### Sezione 3:[^133] Contributi per la rinuncia a prodotti fitosanitari
 
 ###### Art. 68 Contributo per la rinuncia a prodotti fitosanitari in campicoltura
 
@@ -1001,7 +996,7 @@ Il contributo per l’agricoltura biologica è versato per ettaro e graduato in 
 Il contributo per la rinuncia a prodotti fitosanitari in campicoltura per le colture principali sulla superficie coltiva aperta è versato per ettaro e graduato in funzione delle seguenti colture:
 
 - a. colza, patate, ortaggi coltivati in pieno campo destinati alla conservazione e barbabietole da zucchero;
-- b.[^135] frumento panificabile, grano duro, frumento da foraggio, segale, spelta, avena, orzo, triticale, riso seminato su terreno asciutto, grande e piccola spelta nonché miscele di questi tipi di cereali, lino, girasoli, piselli per l’estrazione di granelli, fagioli e vecce per l’estrazione di granelli, lupini e ceci nonché miscele di piselli per l’estrazione di granelli, fagioli e vecce per l’estrazione di granelli, lupini e ceci con cereali o dorella.
+- b.[^134] frumento panificabile, grano duro, frumento da foraggio, segale, spelta, avena, orzo, triticale, riso seminato su terreno asciutto, grande e piccola spelta nonché miscele di questi tipi di cereali, lino, girasoli, piselli per l’estrazione di granelli, fagioli e vecce per l’estrazione di granelli, lupini e ceci nonché miscele di piselli per l’estrazione di granelli, fagioli e vecce per l’estrazione di granelli, lupini e ceci con cereali o dorella.
 
 <sup>2</sup>
 
@@ -1010,7 +1005,7 @@ Non è versato alcun contributo per:
 - a. mais;
 - b. cereali insilati;
 - c. colture speciali;
-- d. superfici per la promozione della biodiversità ai sensi dell’articolo 55, fatta eccezione per i cereali in file distanziate;
+- d.[^135] superfici per la promozione della biodiversità ai sensi dell’articolo 55, fatta eccezione per i cereali in file distanziate quali superficie per la promozione della biodiversità specifica di una regione;
 - e. colture per le quali ai sensi dell’articolo 18 capoversi 1–5 non possono essere impiegati insetticidi e fungicidi.
 
 <sup>3</sup>
@@ -1110,7 +1105,7 @@ Il contributo per la rinuncia a erbicidi in campicoltura e nelle colture special
 
 Non è versato alcun contributo di cui al capoverso 1 per:
 
-- a.[^147] le superfici per la promozione della biodiversità di cui all’articolo 55, fatta eccezione per i cereali in file distanziate e i vigneti con biodiversità naturale;
+- a.[^147] le superfici per la promozione della biodiversità ai sensi dell’articolo 55, fatta eccezione per i cereali in file distanziate quali superficie per la promozione della biodiversità specifica di una regione e i vigneti con biodiversità naturale;
 - b. le strisce per organismi utili sulla superficie coltiva aperta di cui all’articolo 71*b* capoverso 1 lettera a;
 - c. la fungicoltura;
 - d. le colture protette tutto l’anno.
@@ -1826,7 +1821,9 @@ Se a causa del pericolo rappresentato dai grandi predatori per gli animali da re
 
 <sup>5</sup> I contributi d’estivazione, i contributi per superfici inerbite e terreni da strame ricchi di specie nella regione d’estivazione e il contributo per la qualità del paesaggio nella regione d’estivazione possono essere versati alla corporazione alpestre o al consorzio alpestre, se in questo modo si consegue una sostanziale semplificazione dal profilo amministrativo. Un ente di diritto pubblico, segnatamente un Comune o un patriziato, che ha diritto ai contributi deve versare ai detentori di animali con rispettivi diritti d’estivazione almeno l’80 per cento del contributo.
 
-###### Art. 109a[^239]
+###### Art. 109a[^239] Deduzione all’atto del versamento dei contributi
+
+All’atto del versamento nel 2025, l’importo da versare per i pagamenti diretti secondo l’articolo 2 lettere a, b, c numero 1, e ed f è ridotto dell’1,7 per cento.
 
 ###### Art. 110 Trasferimento dei contributi al Cantone
 
@@ -1974,13 +1971,19 @@ Per il calcolo della correzione lineare secondo il modulo complementare 6 e del 
 
 <sup>5</sup> Se si constatano lacune di cui all’allegato 8 numero 2.2.4 lettera c, i pagamenti diretti per il 2024 non vengono ridotti.[^255]
 
+###### Art. 115h[^256] Disposizioni transitorie dlla modifica del 6 novembre 2024
+
+<sup>1</sup> Se si constatano lacune di cui all’allegato 8 numero 2.2.9a lettera d, i pagamenti diretti per il 2025 e il 2026 non vengono ridotti.
+
+<sup>2</sup> …[^257]
+
 ###### Art. 116 Abrogazione di altri atti normativi
 
 Sono abrogate:
 
-- 1. l’ordinanza del 7 dicembre 1998[^256] sui pagamenti diretti;
-- 2. l’ordinanza del 14 novembre 2007[^257] sui contributi d’estivazione;
-- 3. l’ordinanza del 4 aprile 2001[^258] sulla qualità ecologica.
+- 1. l’ordinanza del 7 dicembre 1998[^258] sui pagamenti diretti;
+- 2. l’ordinanza del 14 novembre 2007[^259] sui contributi d’estivazione;
+- 3. l’ordinanza del 4 aprile 2001[^260] sulla qualità ecologica.
 
 ###### Art. 117 Modifica di altri atti normativi
 
@@ -1990,7 +1993,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato 9.
 
 <sup>1</sup> Fatti salvi i capoversi 2 e 3, la presente ordinanza entra in vigore il 1° gennaio 2014.
 
-<sup>2</sup> …[^259]
+<sup>2</sup> …[^261]
 
 <sup>3</sup> L’articolo 43 capoverso 1 lettera c nonché l’allegato 7 numero 1.2.1 lettera c entrano in vigore il 1° gennaio 2017.
 
@@ -2015,12 +2018,12 @@ Allegato 1
 
 ### 2.1 Bilancio delle sostanze nutritive
 
-- 2.1.1 Mediante il bilancio delle sostanze nutritive si deve dimostrare che l’apporto di azoto o di fosforo non è eccessivo. Il bilancio è calcolato sulla base del metodo «Suisse-Bilanz» secondo la Guida «Suisse-Bilanz»<sup>[^260]</sup> dell’UFAG. Si applicano la versione in vigore dal 1° gennaio del rispettivo anno e quella in vigore dal 1° gennaio dell’anno precedente. Il gestore può scegliere a quale versione attenersi. L’UFAG è competente per l’omologazione dei programmi software per il calcolo del bilancio delle sostanze nutritive.
+- 2.1.1 Mediante il bilancio delle sostanze nutritive si deve dimostrare che l’apporto di azoto o di fosforo non è eccessivo. Il bilancio è calcolato sulla base del metodo «Suisse-Bilanz» secondo la Guida «Suisse-Bilanz»<sup>[^262]</sup> dell’UFAG. Si applicano la versione in vigore dal 1° gennaio del rispettivo anno e quella in vigore dal 1° gennaio dell’anno precedente. Il gestore può scegliere a quale versione attenersi. L’UFAG è competente per l’omologazione dei programmi software per il calcolo del bilancio delle sostanze nutritive.
 - 2.1.2 Per il calcolo del bilancio delle sostanze nutritive sono determinanti i dati dell’anno civile precedente l’anno di contribuzione. Il bilancio delle sostanze nutritive deve essere calcolato ogni anno. All’atto del controllo è determinante il bilancio chiuso delle sostanze nutritive dell’anno precedente.
-- 2.1.3 Tutti i trasferimenti di concimi aziendali e concimi ottenuti dal riciclaggio all’interno e fuori dell’agricoltura nonché tra le aziende devono essere registrati nell’applicazione Internet HODUFLU di cui all’articolo 14 OSIAgr[^261]. Soltanto i trasferimenti di concimi aziendali e concimi ottenuti dal riciclaggio registrati in HODUFLU sono riconosciuti per l’adempimento di Suisse-Bilanz. Il Cantone può respingere tenori in sostanze nutritive non plausibili. Su richiesta del Cantone, il fornitore deve comprovare a sue spese la plausibilità dei tenori in sostanze nutritive indicati.
+- 2.1.3 Tutti i trasferimenti di concimi aziendali e concimi ottenuti dal riciclaggio all’interno e fuori dell’agricoltura nonché tra le aziende devono essere registrati nel sistema d’informazione centrale sulla gestione delle sostanze nutritive di cui all’articolo 14 OSIAgr[^263] nell’applicazione Internet Hoduflu. Soltanto i trasferimenti di concimi aziendali e concimi ottenuti dal riciclaggio ivi registrati sono riconosciuti per l’adempimento di Suisse-Bilanz. Il Cantone può respingere tenori in sostanze nutritive non plausibili. Su richiesta del Cantone, il fornitore deve comprovare a sue spese la plausibilità dei tenori in sostanze nutritive indicati.
 - 2.1.4 …
 - 2.1.5 Sull’insieme dell’azienda il bilancio fosforico del bilancio chiuso delle sostanze nutritive deve corrispondere al fabbisogno delle colture. I Cantoni possono decretare norme più severe per determinate regioni e aziende. Le aziende che, sulla base di analisi del suolo effettuate da un laboratorio autorizzato in base a un metodo riconosciuto, forniscono la prova che il suolo è sottoconcimato, possono far valere, sulla base di un piano di concimazione relativo all’insieme dell’azienda, un fabbisogno maggiore. I prati sfruttati in modo poco intensivo non devono essere concimati. È fatto salvo il numero 2.1.6.
-- 2.1.6 Le aziende che si trovano in un settore d’alimentazione (Zo) delimitato dal Cantone secondo l’articolo 29 capoverso 1 lettera d dell’ordinanza del 28 ottobre 1998[^262] sulla protezione delle acque (OPAc) e che secondo «Suisse-Bilanz» presentano un grado di approvvigionamento di fosforo (quoziente di produzione di sostanze nutritive provenienti dalla cessione di concimi aziendali e fabbisogno nutritivo delle colture) superiore al 100 per cento, con riguardo alla problematica del fosforo, possono spandere l’80 per cento al massimo del fabbisogno di fosforo. Se, mediante campioni di terreno prelevati dalle autorità di controllo competenti, l’azienda prova che nessuna particella gestita si trova nella classe di fertilità D o E secondo il numero 2.2, si applicano le disposizioni di cui al numero 2.1.5. In queste zone i Cantoni fissano, d’intesa con l’UFAG, le rese massime di sostanza secca per il bilancio delle sostanze nutritive.
+- 2.1.6 Le aziende che si trovano in un settore d’alimentazione (Zo) delimitato dal Cantone secondo l’articolo 29 capoverso 1 lettera d dell’ordinanza del 28 ottobre 1998[^264] sulla protezione delle acque (OPAc) e che secondo «Suisse-Bilanz» presentano un grado di approvvigionamento di fosforo (quoziente di produzione di sostanze nutritive provenienti dalla cessione di concimi aziendali e fabbisogno nutritivo delle colture) superiore al 100 per cento, con riguardo alla problematica del fosforo, possono spandere l’80 per cento al massimo del fabbisogno di fosforo. Se, mediante campioni di terreno prelevati dalle autorità di controllo competenti, l’azienda prova che nessuna particella gestita si trova nella classe di fertilità D o E secondo il numero 2.2, si applicano le disposizioni di cui al numero 2.1.5. In queste zone i Cantoni fissano, d’intesa con l’UFAG, le rese massime di sostanza secca per il bilancio delle sostanze nutritive.
 - 2.1.7 Sull’insieme dell’azienda il bilancio azotato del bilancio chiuso delle sostanze nutritive deve corrispondere al fabbisogno delle colture. I Cantoni possono prevedere norme più severe per determinate regioni e aziende.
 - 2.1.8 Il riporto di sostanze nutritive sul bilancio delle sostanze nutritive dell’anno seguente non è, per principio, possibile. In viticoltura e in frutticoltura è permesso spandere concime fosforico sull’arco di più anni. Nelle altre colture è possibile spandere fosforo apportato all’azienda sotto forma di compost e calce per 3 anni al massimo. Tutto l’azoto distribuito con questi concimi deve comunque essere considerato nel bilancio azotato dell’anno di spandimento.
 - 2.1.9
@@ -2043,9 +2046,10 @@ Allegato 1
 | e. zona di montagna III | 0,9 | 0,9 |
 | f. zona di montagna IV | 0,8 | 0,8 |
 
-- 2.1.9b Le UBG per ettaro di superficie fertilizzabile sono calcolate sommando:
-- l’effettivo degli animali da reddito agricoli conformemente all’articolo 36 capoversi 3 e 4, in UBG; e
-- i quantitativi totali di azoto e fosforo dei concimi aziendali e ottenuti dal riciclaggio secondo HODUFLU nonché dei concimi minerali impiegati, in UBG.
+- 2.1.9b
+  Le UBG per ettaro di superficie fertilizzabile sono calcolate sommando:
+  - a. l’effettivo degli animali da reddito agricoli conformemente all’articolo 36 capoversi 3 e 4, in UBG; e
+  - b. i quantitativi totali di azoto e fosforo dei concimi impiegati, in UBG.
 - 2.1.9c Per la conversione dei quantitativi di azoto e fosforo di cui al numero 2.1.9b lettera b in UBG, tali quantitativi sono divisi per i seguenti valori:
 
 |  | Azoto |  | Fosforo |
@@ -2054,15 +2058,15 @@ Allegato 1
 | a. concimi aziendali e ottenuti dal riciclaggio | [tab]89,25 | [tab]53,55 | [tab]35,00 |
 | b. concimi minerali | [tab]– | [tab]53,55 | [tab]35,00 |
 
-- 2.1.10 In casi particolari, ad esempio per aziende con colture speciali e allevamento di animali senza base foraggera, i Cantoni possono richiedere un bilancio delle sostanze nutritive anche se non sono raggiunti i valori limite di cui al numero 2.1.9.
-- 2.1.11 Le rese in SS di prati e pascoli secondo la tabella 3 della Guida Suisse-Bilanz[^263] sono considerate come valori massimi per il bilancio di concimazione equilibrato. Se vengono fatte valere rese superiori, queste vanno comprovate da una stima sulla resa. Il Cantone può respingere stime sulla resa non plausibili. Su richiesta del Cantone, il richiedente deve comprovare, a sue spese, la plausibilità delle sue stime sulla resa.
+- 2.1.10 In casi particolari, segnatamente per aziende con colture speciali o allevamento di animali senza base foraggera, i Cantoni possono richiedere un bilancio delle sostanze nutritive anche se non sono raggiunti i valori limite di cui ai numeri 2.1.9 e 2.1.9a.
+- 2.1.11 Le rese in SS di prati e pascoli secondo la tabella 3 della Guida Suisse-Bilanz[^265] sono considerate come valori massimi per il bilancio di concimazione equilibrato. Se vengono fatte valere rese superiori, queste vanno comprovate da una stima sulla resa. Il Cantone può respingere stime sulla resa non plausibili. Su richiesta del Cantone, il richiedente deve comprovare, a sue spese, la plausibilità delle sue stime sulla resa.
 - 2.1.12 La chiusura della correzione lineare secondo il modulo complementare 6 e del bilancio import/export secondo il modulo complementare 7 del metodo «Suisse-Bilanz» giusta il numero 2.1 deve avvenire tra il 1° aprile e il 31 agosto dell’anno di contribuzione. Il periodo di calcolo comprende almeno i dieci mesi precedenti. La correzione lineare chiusa o il bilancio import/export chiuso è da inoltrare entro il 30 settembre dell’anno di contribuzione ai servizi cantonali preposti all’esecuzione.
-- 2.1.3 Tutti i trasferimenti di concimi aziendali e concimi ottenuti dal riciclaggio all’interno e fuori dell’agricoltura nonché tra le aziende devono essere registrati nel sistema d’informazione centrale sulla gestione delle sostanze nutritive di cui all’articolo 14 OSIAgr[^264] nell’applicazione Internet Hoduflu. Soltanto i trasferimenti di concimi aziendali e concimi ottenuti dal riciclaggio ivi registrati sono riconosciuti per l’adempimento di Suisse-Bilanz. Il Cantone può respingere tenori in sostanze nutritive non plausibili. Su richiesta del Cantone, il fornitore deve comprovare a sue spese la plausibilità dei tenori in sostanze nutritive indicati.
+- 2.1.13 Per i trasferimenti dei concimi aziendali registrati nel sistema d’informazione centrale sulla gestione delle sostanze nutritive le aziende con convenzioni sulla correzione lineare secondo il modulo complementare 6 o sul bilancio import/export secondo il modulo complementare 7 del metodo «Suisse-Bilanz» devono utilizzare tenori in sostanze nutritive specifici dell’azienda.
 
 ### 2.2 Analisi del suolo
 
 - 2.2.1 Affinché la ripartizione di concime tra le singole particelle sia ottimale, l’approvvigionamento in sostanze nutritive del suolo (fosforo, potassio) deve essere noto. Per questo motivo tutte le particelle devono essere sottoposte ad analisi del suolo. I risultati delle analisi del suolo non devono risalire a oltre dieci anni. Fanno eccezione tutte le superfici con divieto di concimazione, i prati sfruttati in modo poco intensivo di cui all’articolo 55 lettera b e i pascoli perenni.
-- 2.2.2 Sono dispensate dall’analisi del suolo le aziende che non superano i valori limite di cui al numero 2.1.9 o 2.1.9a. Inoltre, in base alle analisi del suolo eseguite dal 1° gennaio 1999 nessuna particella può trovarsi nella classe di fertilità «ricca» (D) o «molto ricca», conformemente ai «Principi di concimazione delle colture agricole in Svizzera», nella versione di giugno 2017[^265] Modulo «2/ Caratteristiche e analisi del suolo».
+- 2.2.2 Sono dispensate dall’analisi del suolo le aziende che non superano i valori limite di cui al numero 2.1.9 o 2.1.9a. Inoltre, in base alle analisi del suolo eseguite dal 1° gennaio 1999 nessuna particella può trovarsi nella classe di fertilità «ricca» (D) o «molto ricca», conformemente ai «Principi di concimazione delle colture agricole in Svizzera», nella versione di giugno 2017[^266] Modulo «2/ Caratteristiche e analisi del suolo».
 - 2.2.3 Le analisi devono essere effettuate da un laboratorio autorizzato e secondo metodi riconosciuti. Nella campicoltura devono comprendere almeno i parametri dei valori pH, fosforo e potassio. Al fine di appurare variazioni del tenore di humus, per le superfici coltive deve inoltre essere fatta analizzare la sostanza organica. Per le colture speciali le direttive delle organizzazioni specializzate devono contenere prescrizioni sugli intervalli da rispettare e sulla portata delle analisi.
 - 2.2.4 L’UFAG è competente per l’autorizzazione dei laboratori e per il riconoscimento dei metodi di analisi e delle prescrizioni in materia di prelievo di campioni. A questo scopo procede regolarmente ad analisi circolari e pubblica annualmente una lista che indica i laboratori autorizzati, i metodi d’analisi riconosciuti e le prescrizioni in materia di prelievo di campioni.
 - 2.2.5 I laboratori autorizzati mettono a disposizione dell’UFAG, a fini statistici, i dati richiesti concernenti le analisi del suolo.
@@ -2139,7 +2143,7 @@ Allegato 1
 ### 5.1 Protezione contro l’erosione
 
 - 5.1.1 La superficie coltiva non deve presentare perdite rilevanti di suolo dovute all’erosione e alla gestione.
-- 5.1.2 Una perdita di suolo è considerata rilevante se corrisponde almeno ai casi di cui alla rubrica «2-4 t/ha» del Promemoria di Agridea del novembre 2007[^266] «Quelle quantité de terre perdue?».
+- 5.1.2 Una perdita di suolo è considerata rilevante se corrisponde almeno ai casi di cui alla rubrica «2-4 t/ha» del Promemoria di Agridea del novembre 2007[^267] «Quelle quantité de terre perdue?».
 - 5.1.3 Una perdita di suolo è considerata dovuta alla gestione se non è riconducibile a una causa primariamente naturale o primariamente infrastrutturale o a una combinazione delle due.
 - 5.1.4
   In caso di perdite rilevanti di suolo dovute alla gestione, sulla particella gestita o nel comprensorio in questione occorre:
@@ -2163,7 +2167,7 @@ Allegato 1
   - f. lambda-Cialotrina;
   - g. Metazaclor;
   - h. Nicosulfuron;
-  - i. S-Metolaclor;
+  - i. ...
   - j. Terbutilazina.
 - 6.1.2 Per le seguenti colture contro i seguenti agenti patogeni possono essere utilizzati i rispettivi principi attivi di cui al numero 6.1.1:
 
@@ -2201,7 +2205,7 @@ Allegato 1
   - b. un sistema automatico di pulizia interna.
 - 6.1*a*.3 La pulizia di pompa, filtro, condotte e ugelli deve avvenire sul campo.
 - 6.1*a*.4
-  Nell’utilizzo di prodotti fitosanitari devono essere adottate le misure per la riduzione della deriva e del dilavamento secondo le istruzioni del servizio d’omologazione dei prodotti fitosanitari dell’Ufficio federale della sicurezza alimentare e di veterinaria del 23 febbraio 2022[^267] concernenti misure per la riduzione dei rischi nell’utilizzo di prodotti fitosanitari. Sono escluse le applicazioni in serre chiuse. Deve essere raggiunto il seguente punteggio secondo le istruzioni:
+  In caso di applicazioni effettuate con prodotti fitosanitari contenenti sostanze chimiche di cui all’allegato 1 parte A OPF[^268] devono essere adottate le misure per la riduzione della deriva e del dilavamento secondo le istruzioni del servizio d’omologazione dei prodotti fitosanitari dell’Ufficio federale della sicurezza alimentare e di veterinaria del 4 giugno 2024[^269] concernenti misure per la riduzione dei rischi nell’utilizzo di prodotti fitosanitari. Sono esclusi i trattamenti pianta per pianta nonché le applicazioni in serre chiuse e l’utilizzo di sostanze chimiche di cui all’allegato 1 parte A OPF con funzione «sostanza a basso rischio». Deve essere raggiunto il seguente punteggio secondo le istruzioni:
   - a. riduzione della deriva: almeno 1 punto;
   - b. riduzione del dilavamento su superfici con declività superiore al 2 per cento, che nella direzione del pendio confinano con acque superficiali, strade o vie drenate: almeno 1 punto.
 
@@ -2215,7 +2219,7 @@ Allegato 1
 
 | Coltura | Erbicidi in pre-emergenza |
 |---|---|
-| a. Cereali | Trattamento parziale o su un’ampia porzione della superficie<br>In caso di impiego di erbicidi in pre-emergenza sui cereali deve essere riservata almeno una finestra di controllo non trattata per ogni coltura. |
+| a. Cereali | Trattamento parziale o su un’ampia porzione della superficie. |
 | b. Colza | Trattamento parziale o su un’ampia porzione della superficie. |
 | c. Mais | Trattamento sulla fila. |
 | d. Patate / patate da tavola | Trattamento sulla fila, trattamento parziale o su un’ampia porzione della superficie. |
@@ -2231,7 +2235,7 @@ Allegato 1
 | **b. Colza** | Meligete: tutti i principi attivi omologati fatta eccezione per i principi attivi di cui al numero 6.1.1. |
 | **c. Barbabietole da zucchero** | Afidi: Pirimicarb, Spirotetramat e Flonicamid. |
 | **d. Patate** | Dorifora: Azadirachtin, Spinosad o prodotti a base di *Bacillus thuringiensis.**<br>*Afidi: Pymetrozin, Spirotetramat e Flonicamid. |
-| **e.****Piselli proteici, favette, tabacco e****girasoli** | Afidi: Pirimicarb, Pymetrozin, Spirotetramat e Flonicamid. |
+| e. Piselli proteici, favette, tabacco e girasoli | Afidi: Pirimicarb, Spirotetramat e Flonicamid. |
 | f. Mais | Piralide: *Trichogramme* spp. |
 
 ### 6.3 Autorizzazioni speciali
@@ -2291,8 +2295,8 @@ Allegato 1
   - a. condizioni tecniche particolari, come una larghezza esigua del campo tra due siepi, lo richiedono; o
   - b. la siepe non è ubicata sulla superficie aziendale di proprietà.
 - 9.5 Sulle superfici per le quali il Cantone ha rilasciato un’autorizzazione di cui al numero 9.4 non devono essere utilizzati né concimi né prodotti fitosanitari.
-- 9.6 Lungo i corsi d’acqua superficiali deve essere predisposta una fascia tampone di almeno 6 m di larghezza. Questa può essere arata soltanto se nel quadro dell’allegato 4 numero 1.1.4 la superficie è oggetto di una valorizzazione ecologica. Sono consentiti i trattamenti pianta per pianta in caso di piante problematiche e la concimazione a partire dal quarto metro. Nel caso di corsi d’acqua per i quali è stato stabilito uno spazio riservato ai corsi d’acqua di cui all’articolo 41*a* OPAc[^268] oppure, in virtù dell’articolo 41*a* capoverso 5 OPAc, si è rinunciato espressamente a stabilire uno spazio riservato ai corsi d’acqua, la fascia viene misurata a partire dalla linea di sponda. Per gli altri corsi d’acqua e le acque stagnanti la fascia viene misurata a partire dal limite superiore della scarpata conformemente al Promemoria sulla corretta misurazione e gestione delle fasce tampone KIP/PIOCH 2017[^269].
-- 9.7 Lungo paludi, prati e pascoli secchi e siti di riproduzione di anfibi devono essere rispettate le prescrizioni in materia di gestione e le dimensioni delle zone tampone di cui agli articoli 18*a* e 18*b* LPN[^270].
+- 9.6 Lungo i corsi d’acqua superficiali deve essere predisposta una fascia tampone di almeno 6 m di larghezza. Questa può essere arata soltanto se nel quadro dell’allegato 4 numero 1.1.4 la superficie è oggetto di una valorizzazione ecologica. Sono consentiti i trattamenti pianta per pianta in caso di piante problematiche e la concimazione a partire dal quarto metro. Nel caso di corsi d’acqua per i quali è stato stabilito uno spazio riservato ai corsi d’acqua di cui all’articolo 41*a* OPAc[^270] oppure, in virtù dell’articolo 41*a* capoverso 5 OPAc, si è rinunciato espressamente a stabilire uno spazio riservato ai corsi d’acqua, la fascia viene misurata a partire dalla linea di sponda. Per gli altri corsi d’acqua e le acque stagnanti la fascia viene misurata a partire dal limite superiore della scarpata conformemente al Promemoria sulla corretta misurazione e gestione delle fasce tampone KIP/PIOCH 2017[^271].
+- 9.7 Lungo paludi, prati e pascoli secchi e siti di riproduzione di anfibi devono essere rispettate le prescrizioni in materia di gestione e le dimensioni delle zone tampone di cui agli articoli 18*a* e 18*b* LPN[^272].
 
 Allegato 2
 
@@ -2375,8 +2379,8 @@ Si applica la seguente densità massima:
 - 4.1.6 La scelta e l’utilizzazione dei rifugi per la notte sono effettuate in maniera da evitare danni ecologici.
 - 4.1.7 Viene tenuto un registro dei pascoli.
 - 4.1.8 Il pascolo può iniziare al più presto 20 giorni dopo lo scioglimento delle nevi.
-- 4.1.9 È autorizzato l’impiego di reti in materiale sintetico soltanto per la recinzione dei rifugi per la notte nonché, su terreni difficili o in caso di carico elevato di animali, quale supporto della gestione del pascolo durante il periodo di permanenza consentito. Dopo ogni avvicendamento di parco, le reti in materiale sintetico vengono immediatamente rimosse. Qualora l’impiego di reti in materiale sintetico provochi problemi agli animali selvatici, il Cantone può emanare disposizioni relative alla recinzione e, all’occorrenza, limitare il suo impiego ai rifugi per la notte.
-- 4.1.10 Nel quadro di piani individuali di protezione del bestiame di cui all’articolo 47*b,* il Cantone può concedere al gestore una deroga ai numeri 4.1.4 e 4.1.6.
+- 4.1.9 Le reti in materiale sintetico possono essere impiegate soltanto durante il pascolo. Devono essere immediatamente rimosse dopo ogni avvicendamento di parco o di superficie di pascolo. Il Cantone può vincolare la recinzione a condizioni e, all’occorrenza, limitare il suo impiego ai rifugi per la notte al fine di tenere adeguatamente conto della protezione degli animai selvatici.
+- 4.1.10 Nel quadro di piani individuali di protezione del bestiame di cui all’articolo 47*b,* il Cantone può concedere al gestore una deroga ai numeri 4.1.4 e 4.1.6. nonché dispensarlo dall’obbligo di rimuovere le reti di materiale sintetico di cui al numero 4.1.9. L’autorizzazione a lasciare le reti in materiale sintetico oltre la durata di permanenza è concessa soltanto se si tiene adeguatamente conto della protezione degli animali selvatici.
 
 ### 4.2 Pascolo da rotazione
 
@@ -2388,7 +2392,7 @@ Si applica la seguente densità massima:
 - 4.2.6 Viene tenuto un registro dei pascoli.
 - 4.2.7 Il pascolo può iniziare al più presto 20 giorni dopo lo scioglimento delle nevi.
 - 4.2.8 Per le reti in materiale sintetico si applica il numero 4.1.9.
-- 4.2.9 Nel quadro di piani individuali di protezione del bestiame di cui all’articolo 47*b,* il Cantone può concedere al gestore una deroga al numero 4.2.4.
+- 4.2.9 Nel quadro di piani individuali di protezione del bestiame di cui all’articolo 47*b,* il Cantone può concedere al gestore una deroga al numero 4.2.4 nonché dispensarlo dall’obbligo di rimuovere le reti di materiale sintetico di cui al numero 4.1.9. L’autorizzazione a lasciare le reti in materiale sintetico oltre la durata di permanenza è concessa soltanto se si tiene adeguatamente conto della protezione degli animali selvatici.
 
 ### 4.2a …
 
@@ -2431,7 +2435,7 @@ Allegato 4
   - c. nelle zone di montagna III e IV: il 15 luglio.
 - 1.1.2 Previa consultazione del servizio di protezione della natura, il Cantone può anticipare di due settimane al massimo la data di sfalcio nelle regioni a sud delle Alpi caratterizzate da una vegetazione particolarmente precoce.
 - 1.1.3 Le superfici possono essere soltanto falciate. Se le condizioni del suolo sono favorevoli e non è stato convenuto altrimenti, tra il 1° settembre e il 30 novembre esse possono essere adibite al pascolo.
-- 1.1.4 In caso di superfici con composizione floristica insoddisfacente e previa consultazione del servizio cantonale di protezione della natura, l’autorità cantonale può autorizzare un’adeguata forma di gestione o la rimozione meccanica o chimica della vegetazione allo scopo di procedere a una risemina.
+- 1.1.4 Su superfici con composizione floristica insoddisfacente il Cantone può autorizzare un’adeguata forma di gestione o la rimozione meccanica o chimica della vegetazione allo scopo di procedere a una risemina.
 
 #### 1.2 Livello qualitativo II
 
@@ -2507,7 +2511,7 @@ Allegato 4
 
 - 7.1.1 Le superfici devono essere falciate almeno una volta all’anno.
 - 7.1.2 Durante il periodo di vegetazione fino al 30 novembre le superfici possono essere adibite al pascolo senza che ciò le danneggi.
-- 7.1.3 La larghezza massima non deve essere superiore a 12 m. In caso di spazi maggiori riservati alle acque la larghezza massima può corrispondere alla distanza dal corso d’acqua fino al limite dello spazio riservato alle acque stabilito conformemente all’articolo 41*a* OPAc[^271].
+- 7.1.3 La larghezza massima non deve essere superiore a 12 m. In caso di spazi maggiori riservati alle acque la larghezza massima può corrispondere alla distanza dal corso d’acqua fino al limite dello spazio riservato alle acque stabilito conformemente all’articolo 41*a* OPAc[^273].
 - 7.1.4 È ammessa la concimazione da parte degli animali al pascolo. Sul pascolo non devono essere apportati foraggi.
 
 ### 8 Maggesi fioriti
@@ -2526,7 +2530,7 @@ Allegato 4
 
 - 9.1.1 Definizione: superfici che prima della semina erano utilizzate come superfici coltive aperte o occupate da colture perenni.
 - 9.1.2 Le superfici devono essere seminate tra il 1° settembre e il 30 aprile ed essere mantenute fino al 15 febbraio dell’anno seguente l’anno di contribuzione (maggese da rotazione annuale) o fino al 15 settembre del secondo o terzo anno di contribuzione (maggese da rotazione biennale o triennale).
-- 9.1.3 Il maggese da rotazione può essere falciato soltanto tra il 1° ottobre e il 15 marzo. Per le superfici situate nella zona d’afflusso Zo di cui all’articolo 29 OPAc[^272], il Cantone può autorizzare uno sfalcio supplementare dopo il 1° luglio.
+- 9.1.3 Il maggese da rotazione può essere falciato soltanto tra il 1° ottobre e il 15 marzo. Per le superfici situate nella zona d’afflusso Zo di cui all’articolo 29 OPAc[^274], il Cantone può autorizzare uno sfalcio supplementare dopo il 1° luglio.
 - 9.1.4 …
 
 ### 10 Fasce di colture estensive in campicoltura
@@ -2535,7 +2539,7 @@ Allegato 4
 
 - 10.1.1
   Definizione: fasce marginali di colture campicole gestite in modo estensivo:
-  - a. che si trovano sull’intera lunghezza delle colture campicole; e
+  - a. predisposte a strisce sull’intera lunghezza delle colture campicole o su tutta la superficie; e
   - b. seminate con cereali, miglio, colza, girasoli, leguminose a granelli o lino.
 - 10.1.2 Non devono essere utilizzati concimi azotati.
 - 10.1.3 È vietato combattere le malerbe con mezzi meccanici su vaste porzioni della superficie.
@@ -2636,9 +2640,9 @@ Allegato 4
 
 #### 15.1 Livello qualitativo II
 
-- 15.1.1 Sono versati contributi per prati, pascoli e terreni da strame utilizzati a scopo alpestre nella regione d’estivazione. Per terreni da strame si intendono le superfici di cui all’articolo 21 OTerm[^273]. I prati da sfalcio nella regione d’estivazione che fanno parte della superficie permanentemente inerbita non danno diritto a tali contributi.
+- 15.1.1 Sono versati contributi per prati, pascoli e terreni da strame utilizzati a scopo alpestre nella regione d’estivazione. Per terreni da strame si intendono le superfici di cui all’articolo 21 OTerm[^275]. I prati da sfalcio nella regione d’estivazione che fanno parte della superficie permanentemente inerbita non danno diritto a tali contributi.
 - 15.1.2 Le piante indicatrici di cui all’articolo 59 che denotano un suolo povero di sostanze nutritive e una composizione botanica ricca di specie devono essere regolarmente presenti.
-- 15.1.3 Per oggetti d’importanza nazionale elencati in inventari secondo l’articolo 18*a* LPN[^274] possono essere versati contributi se sono notificati come superfici per la promozione della biodiversità nella regione d’estivazione, se la protezione è garantita mediante convenzioni tra il Cantone e i gestori e se sono adempiute le pertinenti esigenze.
+- 15.1.3 Per oggetti d’importanza nazionale elencati in inventari secondo l’articolo 18*a* LPN[^276] possono essere versati contributi se sono notificati come superfici per la promozione della biodiversità nella regione d’estivazione, se la protezione è garantita mediante convenzioni tra il Cantone e i gestori e se sono adempiute le pertinenti esigenze.
 - 15.1.4 Durante il periodo obbligatorio la qualità floristica e la dimensione della superficie devono rimanere almeno costanti.
 - 15.1.5 Una concimazione della superficie secondo le disposizioni dell’articolo 30 è ammessa se è mantenuta la qualità floristica.
 
@@ -2648,17 +2652,6 @@ Allegato 4
 
 - 16.1.1 Definizione: spazi vitali naturali ecologicamente pregiati che non corrispondono a nessuno degli elementi di cui ai numeri 1–15 e 17.
 - 16.1.2 Gli oneri e l’autorizzazione devono essere fissati dal servizio cantonale per la protezione della natura, d’intesa con il servizio cantonale dell’agricoltura e con l’UFAG.
-
-### 17 Colture di cereali in file distanziate
-
-#### 17.1 Livello qualitativo I
-
-- 17.1.1 Definizione: superfici con cereali primaverili o autunnali, dove almeno il 40 per cento del numero di file non è seminato sulla larghezza di lavoro della seminatrice.
-- 17.1.2 La distanza tra le file nelle aree non seminate deve ammontare ad almeno 30 cm.
-- 17.1.3 L’impiego di prodotti fitosanitari omologati secondo l’OPF[^275] nella campicoltura per i cereali è consentito fatto salvo il numero 17.1.4.
-- 17.1.4 La lotta alle piante problematiche può essere effettuata in primavera con un’unica erpicatura con erpice strigliatore entro il 15 aprile oppure con un’unica applicazione di erbicidi.
-- 17.1.5 È consentita la sottosemina con trifoglio o miscele trifoglio-graminacee.
-- 17.1.6 Sulla stessa superficie non è consentita la combinazione di cereali in file distanziate con strisce su superficie coltiva..
 
 ## B Interconnessione
 
@@ -2729,14 +2722,14 @@ Benefici ecologici e agronomici:
 - 1.2 Preservazione o promozione della varietà genetica della flora e della fauna selvatiche.
 - 1.3 Promozione o salvaguardia di servizi ecosistemici, in particolare impollinazione, regolazione dei parassiti, protezione contro l’erosione e fertilità del suolo.
 - 1.4 Idoneità alla pratica per quanto riguarda impianto, cura, andamento della fioritura, invasione di malerbe e costi.
-- 1.5 Considerazione del contesto biogeografico di cui alla pubblicazione dell’UFAM del 2022[^276] «Die biogeografischen Regionen der Schweiz».
+- 1.5 Considerazione del contesto biogeografico di cui alla pubblicazione dell’UFAM del 2022[^277] «Die biogeografischen Regionen der Schweiz».
 
 ### 2.
 
 Rischi:
 
 - 2.1 Potenziale di danno da parte di parassiti e specie vegetali indesiderate inesistente o basso nelle colture limitrofe o successive, soprattutto per quanto riguarda le specie di nuova introduzione, le specie potenzialmente invasive, le piante problematiche dal profilo agronomico nonché la diffusione di parassiti e la trasmissione di malattie.
-- 2.2 Specie esotiche utilizzate soltanto in casi eccezionali. Il beneficio delle specie esotiche è chiaramente identificabile e la scelta è giustificata. Non è consentito l’utilizzo di specie di cui alla pubblicazione dell’UFAM del 2022[^277] «Specie esotiche in Svizzera».
+- 2.2 Specie esotiche utilizzate soltanto in casi eccezionali. Il beneficio delle specie esotiche è chiaramente identificabile e la scelta è giustificata. Non è consentito l’utilizzo di specie di cui alla pubblicazione dell’UFAM del 2022[^278] «Specie esotiche in Svizzera».
 - 2.3 Provenienza delle sementi nota e considerazione del contesto biogeografico, soprattutto nel caso di piante spontanee.
 - 2.4 Valore aggiunto rispetto allo spazio vitale sostituito chiaramente riconoscibile e possibili effetti di competizione con spazi vitali esistenti esclusi o evitati con misure di accompagnamento.
 
@@ -2793,7 +2786,7 @@ Allegato 5
 ## 1 Definizione dei foraggi e della razione
 
 - 1.1 Per foraggio di base per la PLCSI si intende:
-- 1.1.1 foraggio di base ai sensi dell’articolo 28 OTerm[^278];
+- 1.1.1 foraggio di base ai sensi dell’articolo 28 OTerm[^279];
 - 1.1.2 per l’ingrasso di bovini: miscele di tutolo e chicchi della pannocchia di mais/tritello di pannocchie di mais/insilato di pannocchie di mais (corn-cob-mix);
 - 1.1.3
   sottoprodotti ottenuti dalla trasformazione di derrate alimentari:
@@ -2804,7 +2797,7 @@ Allegato 5
 - 1.3 Altri foraggi e componenti non elencati sono considerati foraggi complementari.
 - 1.4 Se in un alimento per animali la quota di foraggio di base è superiore al 20 per cento, la quota di foraggio di base deve essere computata nel bilancio del foraggio di base.
 - 1.5 La razione annua per animale corrisponde al consumo totale di SS sull’arco di un anno.
-- 1.6 I prodotti di cui al numero 1.1.2 sono computabili complessivamente come foraggio di base fino a concorrenza del 5 per cento al massimo della razione totale.
+- 1.6 I prodotti di cui al numero 1.1.3 sono computabili complessivamente come foraggio di base fino a concorrenza del 5 per cento al massimo della razione totale.
 
 ## 2 Esigenze relative all’azienda
 
@@ -2812,9 +2805,9 @@ Allegato 5
 
 ## 3 Esigenze relative al bilancio foraggero
 
-- 3.1 Il gestore deve dimostrare ogni anno sulla base di un bilancio foraggero che nell’azienda sono adempiute le esigenze. Il bilancio è calcolato sulla base del metodo «Bilancio foraggero PLCSI»[^279] dell’UFAG. Il «Bilancio foraggero PLCSI» si basa sulla Guida «Suisse-Bilanz»<sup>[^280]</sup>. Si applicano la versione della Guida «Suisse-Bilanz» in vigore dal 1° gennaio del rispettivo anno e quella in vigore dal 1° gennaio dell’anno precedente. Il gestore può scegliere a quale versione attenersi. L’UFAG è competente per l’omologazione dei programmi software per il calcolo del bilancio foraggero.
-- 3.2 Il bilancio foraggero è allestito per tutti gli animali che consumano foraggio grezzo di cui all’articolo 27 capoverso 2 OTerm[^281].
-- 3.3 Le rese in SS di prati e pascoli secondo la tabella 3 della Guida Suisse-Bilanz[^282] sono considerate come valori massimi per il bilancio foraggero. Se vengono fatte valere rese superiori, queste vanno comprovate da una stima sulla resa. Il Cantone può respingere stime sulla resa non plausibili. Su richiesta del Cantone, il richiedente deve comprovare, a sue spese, la plausibilità delle sue stime sulla resa.
+- 3.1 Il gestore deve dimostrare ogni anno sulla base di un bilancio foraggero che nell’azienda sono adempiute le esigenze. Il bilancio è calcolato sulla base del metodo «Bilancio foraggero PLCSI»[^280] dell’UFAG. Il «Bilancio foraggero PLCSI» si basa sulla Guida «Suisse-Bilanz»<sup>[^281]</sup>. Si applicano la versione della Guida «Suisse-Bilanz» in vigore dal 1° gennaio del rispettivo anno e quella in vigore dal 1° gennaio dell’anno precedente. Il gestore può scegliere a quale versione attenersi. L’UFAG è competente per l’omologazione dei programmi software per il calcolo del bilancio foraggero.
+- 3.2 Il bilancio foraggero è allestito per tutti gli animali che consumano foraggio grezzo di cui all’articolo 27 capoverso 2 OTerm[^282].
+- 3.3 Le rese in SS di prati e pascoli secondo la tabella 3 della Guida Suisse-Bilanz[^283] sono considerate come valori massimi per il bilancio foraggero. Se vengono fatte valere rese superiori, queste vanno comprovate da una stima sulla resa. Il Cantone può respingere stime sulla resa non plausibili. Su richiesta del Cantone, il richiedente deve comprovare, a sue spese, la plausibilità delle sue stime sulla resa.
 - 3.4 Sono esonerate dal calcolo del bilancio foraggero le aziende che somministrano esclusivamente foraggio ottenuto da prati e pascoli propri dell’azienda secondo il numero 1.2.
 
 ## 4 Esigenze relative alla documentazione
@@ -2853,7 +2846,7 @@ Allegato 6
   - b. un’area priva di lettiera.
 - 2.2
   Le stuoie deformabili installate nei box di riposo sono considerate strati equivalenti, se:
-  - a. il gestore, mediante un’attestazione di un organismo di controllo accreditato per il settore di applicazione corrispondente secondo la norma «SN EN ISO/IEC 17025 Requisiti generali per la competenza dei laboratori di prova e di taratura»[^283] dimostra che il relativo modello adempie le esigenze; l’UFAG stabilisce quali prescrizioni devono adempiere le stuoie e il programma di verifica;
+  - a. il gestore, mediante un’attestazione di un organismo di controllo accreditato per il settore di applicazione corrispondente secondo la norma «SN EN ISO/IEC 17025 Requisiti generali per la competenza dei laboratori di prova e di taratura»[^284] dimostra che il relativo modello adempie le esigenze; l’UFAG stabilisce quali prescrizioni devono adempiere le stuoie e il programma di verifica;
   - b. nessuna stuoia è difettosa; e
   - c. tutte le stuoie sono ricoperte esclusivamente di paglia trinciata.
 - 2.3 Le aree di foraggiamento e di abbeveraggio devono essere provviste di un rivestimento; il pavimento può presentare perforazioni.
@@ -2864,13 +2857,13 @@ Allegato 6
   - c. durante la mungitura;
   - d. in relazione a un intervento praticato sull’animale, per esempio la cura degli unghioni.
 - 2.5
-  La stabulazione individuale in un box ad area unica o ad aree multiple con un’area di riposo di cui al numero 2.1 lettera a è ammessa nelle situazioni seguenti:
+  La stabulazione individuale o in gruppi in un box ad area unica o ad aree multiple con un’area di riposo di cui al numero 2.1 lettera a è ammessa nelle situazioni seguenti:
   - a. al massimo dieci giorni prima e dopo la data probabile del parto; gli animali non possono essere fissati;
   - b. nel caso di animali malati o feriti; gli animali possono essere fissati se la malattia o la ferita lo richiede necessariamente.
 - 2.6
   Gli animali possono essere fissati in un’area di riposo conforme alle esigenze SSRA nelle seguenti situazioni:
   - a. nel caso di animali in calore, durante al massimo due giorni;
-  - b. per due giorni al massimo prima di un trasporto; il numero di identificazione degli animali fissati giusta l’ordinanza BDTA del 26 ottobre 2011[^284] e la data del trasporto devono essere documentati prima della deroga;
+  - b. per due giorni al massimo prima di un trasporto; il numero di identificazione degli animali fissati giusta l’ordinanza BDTA del 26 ottobre 2011[^285] e la data del trasporto devono essere documentati prima della deroga;
   - c. nel caso delle manze in gestazione avanzata, che dopo il parto sono tenute in una stalla a stabulazione fissa, per dieci giorni prima della data probabile del parto.
 
 ### 3 Animali della specie equina
@@ -3165,7 +3158,7 @@ Allegato 6a
 
 | Categoria di animali | Valore limite di proteina grezza in g/MJ EDS; per: |  |
 |---|---|---|
-|  | Aziende biologiche di cui all’art. 5 cpv. 1 lett. a dell’ordinanza del 22 settembre 1997[^285] sull’agricoltura biologica | Altre aziende |
+|  | Aziende biologiche di cui all’art. 5 cpv. 1 lett. a dell’ordinanza del 22 settembre 1997[^286] sull’agricoltura biologica | Altre aziende |
 | a. Scrofe da allevamento in lattazione | 14,70 | 12,00 |
 | b. Scrofe da allevamento non in <br>lattazione | 11,40 | 10,80 |
 | c. Verri | 11,40 | 10,80 |
@@ -3178,7 +3171,7 @@ Allegato 6a
 
 ## 4 Registrazioni sul foraggiamento e sul foraggio
 
-- 4.1 Il gestore è tenuto a effettuare le registrazioni sul foraggiamento conformemente alle istruzioni concernenti il computo di alimenti a tenore ridotto di sostanze nutritive in Suisse-Bilanz. Sono applicabili la versione della Guida «Suisse-Bilanz»[^286] in vigore dal 1° gennaio del rispettivo anno e quella in vigore dal 1° gennaio dell’anno precedente. Il gestore può scegliere a quale versione attenersi.
+- 4.1 Il gestore è tenuto a effettuare le registrazioni sul foraggiamento conformemente alle istruzioni concernenti il computo di alimenti a tenore ridotto di sostanze nutritive in Suisse-Bilanz. Sono applicabili la versione della Guida «Suisse-Bilanz»[^287] in vigore dal 1° gennaio del rispettivo anno e quella in vigore dal 1° gennaio dell’anno precedente. Il gestore può scegliere a quale versione attenersi.
 - 4.2 È determinante il tenore di proteina grezza in g/MJ EDS dei foraggi contenuti nella correzione lineare chiusa o nel bilancio import/export di cui all’allegato 1 numero 2.1.12.
 
 ## 5 Verifica del rispetto del valore limite
@@ -3247,7 +3240,7 @@ Allegato 7
 | a. per ovini, eccetto le pecore munte, in caso di gregge permanentemente sorvegliato o pascoli da rotazione | 250 fr. per CN |
 |---|---|
 | b. per le pecore munte | 250 fr. per CN |
-| c. per le capre munte | 250 fr. per CN |
+| c. per le capre | 250 fr. per CN |
 | d. per gli animali della specie bovina e i bufali, di età inferiore a 365 giorni | 250 fr. per CN |
 
 ## 2 Contributi per la sicurezza dell’approvvigionamento
@@ -3319,7 +3312,6 @@ Allegato 7
 | *11.* *Prato rivierasco* | 300 |  |
 | *12.* *Superfici inerbite e terreni da strame ricchi di specie nella regione d’estivazione* | – | 150,<br> al massi-<br> mo tutta- via 300 per CN |
 | *13.* *Superfici per la promozione della biodiversità specifiche di una regione* | – | – |
-| *14.* *Cereali**in**file distanziate* | 300 |  |
 
 - 3.1.2 Sono stabiliti i seguenti contributi:
 
@@ -3334,7 +3326,7 @@ Allegato 7
 
 - 3.2.1 La Confederazione si fa carico del 90 per cento al massimo dei seguenti contributi per anno:
 
-| a. per ettaro delle superfici di cui al numero 3.1.1 numeri 4 e 14 | 500 fr. |
+| a. per ettaro di pascoli estensivi e pascoli boschivi | 500 fr. |
 |---|---|
 | b. per ettaro delle superfici di cui al numero 3.1.1 numeri 1–3, 5–11 e 13 | <br>1000 fr. |
 | c. per albero di cui al numero 3.1.2 numeri 1 e 2 | 5 fr. |
@@ -3489,7 +3481,7 @@ Allegato 7
 
 Allegato 8
 
-(art. 105 cpv. 1, 115*a* cpv. 1 e 2, 115*c* cpv. 2, 115*f* cpv. 2 e 115*g* cpv. 2)
+(art. 105 cpv. 1, 115*a* cpv. 1 e 2, 115*c* cpv. 2, 115*f* cpv. 2 e<br>115*g* cpv. 2)
 
 # Riduzione dei pagamenti diretti
 
@@ -3561,7 +3553,7 @@ Allegato 8
 | Lacuna per il punto di controllo |  | Riduzione o provvedimento |
 |---|---|---|
 | a. Superficie non <br>gestita dall’azienda. L’azienda non gestisce la superficie <br>per proprio conto e a proprio rischio e <br>pericolo (art. 98, <br>100 e 105; art. 16 OTerm [RS *910.91*]) | L’azienda ha messo la <br>superficie a disposizione di <br>un altro gestore (a titolo <br>oneroso o gratuito) | Correzione. In più riduzione di <br>500 fr./ha di superficie interessata |
-| b. Superfici gestite in modo inadeguato (art. 98, 100 e 105; art. 16 OTerm[^287]) | La superficie non è gestita o è abbandonata | Esclusione della superficie dalla SAU, nessun contributo su tale superficie |
+| b. Superfici gestite in modo inadeguato (art. 98, 100 e 105; art. 16 OTerm[^288]) | La superficie non è gestita o è abbandonata | Esclusione della superficie dalla SAU, nessun contributo su tale superficie |
 |  | La superficie è infestata da malerbe | 400 fr./ha x superficie interessata in ha Esclusione della superficie dalla SAU se la lacuna permane dopo il termine fissato per il risanamento. |
 | c. Selve castanili curate gestite in modo inadeguato (art. 105; art. 19 cpv. 7 e 22 OTerm) | Sfalcio insufficiente<br> Rimozione dei ricci di castagna e raccolta del fogliame insufficienti (<50 per cento della superficie) Rimozione insufficiente del legno morto e dei ricacci Diradamento e semina insufficienti Piani della superficie mancanti | 600 fr./ha × superficie interessata in ha 300 fr./ha × superficie interessata in ha<br><br> 300 fr./ha × superficie interessata in ha 100 fr./ha × superficie interessata in ha 50 fr. per documento Riduzione applicata soltanto se la lacuna permane dopo il termine suppletivo o se il documento non è stato presentato successivamente |
 
@@ -3592,7 +3584,7 @@ Allegato 8
 | Lacuna per il punto di controllo | Riduzione |
 |---|---|
 | a. Piano aziendale, elenco delle particelle, rapporto sulla rotazione delle colture o modulo delle quote colturali, bollettini di consegna per il concime aziendale o estratti da HODUFLU, registrazioni alimenti NPr, analisi del suolo risalenti a oltre 10 anni, test delle irroratrici risalenti a oltre 3 anni incompleti, mancanti, errati, inutilizzabili o non validi (all. 1 n. 1, 2.2 e 6.1a.1) | 50 fr. per documento o per analisi del suolo Si applica la riduzione soltanto se la lacuna permane dopo il termine d’inoltro suppletivo o se il documento non è inoltrato successivamente |
-| b. Bilancio delle sostanze nutritive, inclusi i giustificativi necessari, incompleto, mancante, errato o inutilizzabile (all. 1 n. 1) | 200 fr. Se la lacuna permane dopo il termine suppletivo: 110 punti. |
+| b. Bilancio delle sostanze nutritive, inclusi i giustificativi necessari, incompleto, mancante, errato o inutilizzabile (all. 1 n. 1) | 200 fr. Se la lacuna permane dopo il termine suppletivo di 10 giorni al massimo: 110 punti |
 | c. Calendario foraggero o libretto dei prati, libretto dei campi <br>o schede delle colture incompleti, mancanti, errati o inutilizzabili; aggiornamento: fino a una settimana prima del controllo (all. 1 n. 1) | 200 fr. per documento |
 | d. Bilancio semplificato delle sostanze nutritive, inclusi i giustificativi necessari, incompleto, mancante, errato o inutilizzabile (all. 1 n. 2.1.9a) | 200 fr.<br>Termine suppletivo per il bilancio delle sostanze nutritive secondo il metodo «Suisse-Bilanz» |
 
@@ -3602,7 +3594,6 @@ Allegato 8
 |---|---|
 | a. Superficie per la promozione della biodiversità inferiore al 7 % <br>della SAU (colture speciali: 3,5 %) (art. 14) | 20 punti per % in meno, min. 10 punti |
 | b. Gestione non conforme alle prescrizioni di oggetti in inventari d’importanza nazionale, inclusa quella delle rispettive zone tampone (art. 15) | 5 punti per oggetto |
-| c. Meno del 3,5 per cento di superfici per la promozione della biodiversità sulla superficie coltiva aperta nella zona di pianura e collinare all’interno del Paese (art. 14*a*) | 20 punti per differenza in %, min. 10 punti |
 
 - 2.2.5 Fasce tampone
 
@@ -3623,8 +3614,12 @@ Allegato 8
 | Inadempimento delle esigenze relative alle pause colturali (solo aziende biologiche) (art. 16 cpv. 4) |  | 100 punti x superficie coltiva aperta interessata/SAU In totale per tutte le lacune di cui alla lettera d max. 30 punti |
 | e. Copertura del suolo non presente (art. 17) | [tab]Coltura autunnale o coltura intercalare / sovescio invernale mancante | [tab]600 fr./ha × superficie della particella in ha |
 | f. Visibile perdita di suolo dovuta alla gestione sulla stessa superficie o particella gestita (art. 17 e all. 1 n. 5) |  | Nessuna riduzione la prima volta e in caso di recidiva, se si osserva un piano di misure riconosciuto dal Cantone. In caso di recidiva, se non esiste alcun piano di misure riconosciuto dal Cantone o non si osserva un piano di misure riconosciuto: 900 fr./ha x superficie della particella gestita in ha, min. 500 fr., max. 5000 fr. Nel caso di uno scambio di superfici la riduzione si effettua per il gestore tenuto ad applicare il piano di misure o le misure sotto la propria responsabilità. |
-| g. Inadempimento delle esigenze relative alla finestra di controllo (all. 1 n. 6.2) |  | 5 punti per coltura |
-| h. Impiego di prodotti fitosanitari tra il 15 novembre e il 15 febbraio (all. 1 n. 6.2.1)Impiego di prodotti fitosanitari non autorizzati o vietati e applicazione non corretta (all. 1 n. 6.1, 6.2 e 6.3)Impiego non corretto di erbicidi (all. 1 n. 6.2.2)Lotta senza considerare o senza superare la soglia nociva (art. 18 cpv. 2, all. 1 n. 6.2.3)Inosservanza delle esigenze relative all’impiego di insetticidi, prodotti da irrorare e granulati (all. 1 n. 6.2.3) |  | Ogni lacuna: 600 fr./ha × superficie interessata in ha |
+| g. ... |  |  |
+| h. Lotta senza considerare o senza superare la soglia nociva (art. 18 cpv. 2, all. 1 n. 6.2.3) |  | Ogni lacuna: 600 fr./ha × superficie interessata in ha |
+| i. Impiego di prodotti fitosanitari non autorizzati (art. 18 cpv. 3) |  |  |
+| j. Impiego di prodotti fitosanitari tra il 15 novembre e il 15 febbraio senza autorizzazione speciale (all. 1 n. 6.2.1) |  |  |
+| k. Impiego non corretto di erbicidi o impiego senza autorizzazione speciale (art. 18 cpv. 4 e 7, all. 1 n. 6.1.1, 6.1.2, 6.2.2 e 6.3) |  |  |
+| l. Impiego non corretto di insetticidi o impiego senza autorizzazione speciale (art. 18 cpv. 4 e 7, all. 1 n. 6.1.1, 6.1.2, 6.2.2 e 6.3) |  |  |
 
 - 2.2.7 Frutticoltura
 
@@ -3649,8 +3644,9 @@ Allegato 8
 | Lacuna per il punto di controllo | Riduzione |
 |---|---|
 | a. Irroratrici a presa di forza o semoventi utilizzate per la protezione dei vegetali, dotate di un serbatoio di oltre 400 litri, non equipaggiate con un serbatoio d’acqua o un sistema automatico di pulizia interna (all. 1 n. 6.1a.2) | 500 fr. |
-| b. Inadempimento, nell’utilizzo di prodotti fitosanitari, degli oneri stabiliti nell’omologazione relativi alla riduzione della deriva e/o del dilavamento <br>(all. 1 n. 6.1a.4) | 600 fr./ha × superficie interessata in ha |
-| c. Punteggio minimo di 1 punto non raggiunto con le misure per la riduzione della deriva e/o punteggio minimo di 1 punto non raggiunto con le misure per la riduzione del dilavamento <br>(all. 1 n. 6.1a.4) | 600 fr./ha × superficie interessata in ha |
+| b. ... |  |
+| c. Punteggio minimo di 1 punto non raggiunto con le misure per la riduzione della deriva (all. 1 n. 6.1a.4) | 600 fr./ha × superficie interessata in ha |
+| d. Punteggio minimo di 1 punto non raggiunto con le misure per la riduzione del dilavamento (all. 1 n. 6.1a.4) | 600 fr./ha × superficie interessata in ha |
 
 - 2.2.10 Progetti per l’evoluzione della PER
 
@@ -3843,12 +3839,6 @@ Allegato 8
 |---|---|
 | Inadempimento di condizioni e oneri;<br>larghezza della fascia tampone inferiore a 50 cm;<br>impiego di concimi o prodotti fitosanitari<br>(all. 1 n. 3.1 e 3.2.3) | Ogni lacuna: 200 fr. |
 
-- 2.4.25 Cereali in file distanziate
-
-| Lacuna per il punto di controllo | Riduzione |
-|---|---|
-| [tab]Q I: Inadempimento di condizioni e oneri<br>(art. 57, 58, all. 4 n. 17) | 200 % × CQ I |
-
 ### 2.4a Contributi per la biodiversità: contributo per l’interconnessione
 
 - 2.4*a*.1 Le riduzioni devono essere stabilite dal Cantone nel quadro dei progetti d’interconnessione regionali. Corrispondono almeno a quelle di cui ai numeri 2.4a.2 e 2.4a.3.
@@ -3874,7 +3864,7 @@ Allegato 8
 - I punti per lacune di cui ai numeri 2.5a.2–2.5a.5 sono convertiti in riduzioni applicando la formula seguente: somma dei punti meno 10 punti diviso per 100 e poi moltiplicato per i contributi totali per l’agricoltura biologica.
 - Se non sono state constatate lacune per i numeri 2.5a.2–2.5a.5, a quelle relative alla detenzione di animali (n. 2.5a.6–2.5a.10) si applica una tolleranza: somma degli importi forfettari meno 200 franchi.
 - Per le lacune nella detenzione di animali (n. 2.5a.6–2.5a.10), oltre agli importi forfettari, vengono assegnati anche punti.
-- Se sommando i punti in ambito biologico (n. 2.5a.2–2.5a.10) e i punti PER <br> (n. 2.2) nonché il 25 per cento dei punti URA (n. 2.9.10–2.9.14) si ottengono 110 punti o più, non vengono versati contributi per l’agricoltura biologica nell’anno di contribuzione.
+- Se sommando i punti in ambito biologico (n. 2.5a.2–2.5a.10) e i punti PER (n. 2.2) nonché il 25 per cento dei punti URA e contributo per il pascolo (n. 2.9.4 e 2.9.5) si ottengono 110 punti o più, non vengono versati contributi per l’agricoltura biologica nell’anno di contribuzione.
 - In ogni caso si possono ridurre al massimo i contributi per l’agricoltura biologica.
 - Alla prima recidiva i punti e gli importi forfettari sono raddoppiati. A partire dalla seconda recidiva i punti o gli importi forfettari sono quadruplicati. Sono esclusi i numeri 2.5a.3 lettera g e 2.5a.10.
 - 2.5*a*.2 Aspetti generali
@@ -4160,7 +4150,7 @@ Allegato 8
 
 | Lacuna per il punto di controllo | Riduzione |
 |---|---|
-| a. Assenza di registrazioni oppure registrazioni lacunose, mancanti o errate secondo le istruzioni per il computo di alimenti a tenore ridotto di sostanze nutritive dei moduli complementari 6 «Correzione lineare in funzione del tenore di sostanze nutritive degli alimenti» e 7 «Bilancio import/export» <sup>[^288]</sup> nella Guida «Suisse-Bilanz» (all. 6*a* n. 4) | 200 fr. Riduzione del 200 % del totale dei contributi per il foraggiamento scaglionato di suini a tenore ridotto di azoto se la lacuna permane dopo il termine suppletivo |
+| a. Assenza di registrazioni oppure registrazioni lacunose, mancanti o errate secondo le istruzioni per il computo di alimenti a tenore ridotto di sostanze nutritive dei moduli complementari 6 «Correzione lineare in funzione del tenore di sostanze nutritive degli alimenti» e 7 «Bilancio import/export» <sup>[^289]</sup> nella Guida «Suisse-Bilanz» (all. 6*a* n. 4) | 200 fr. Riduzione del 200 % del totale dei contributi per il foraggiamento scaglionato di suini a tenore ridotto di azoto se la lacuna permane dopo il termine suppletivo |
 | b. Superamento del valore limite di proteina grezza specifico dell’azienda in grammi per megajoule energia digeribile suino (g/MJ EDS) dell’intera razione di foraggio di tutti i suini detenuti in azienda (all. 6*a* n. 3 e 5)Valore nutritivo del foraggio non adeguato al fabbisogno degli animali (art. 82*c* cpv. 1) Mancato utilizzo, nell’ingrasso di suini, durante il periodo d’ingrasso, di almeno due razioni di foraggio a tenore di proteina grezza in g/MJ EDS diverso. La razione utilizzata nella fase finale dell’ingrasso, riferita alla sostanza secca, rappresenta meno del 30 per cento dei foraggi utilizzati durante il periodo d’ingrasso (art. 82*c* cpv. 2) | 200 % dei contributi |
 
 ### 2.11 Prescrizioni rilevanti per l’agricoltura secondo la legislazione sulla protezione delle acque, sulla protezione dell’ambiente e sulla protezione della natura e del paesaggio
@@ -4247,7 +4237,7 @@ Le riduzioni avvengono mediante la detrazione di importi forfettari. Alla prima 
 | l. Somministrazione non autorizzata di foraggi concentrati ai suini <br>(art. 31 cpv. 3) | 10 % |
 | m. Elevata presenza di piante problematiche (art. 32 cpv. 1) | 10 % |
 | n. Impiego non autorizzato di erbicidi (art. 32 cpv. 2) | 15 % |
-| o. Inosservanza delle esigenze e delle indicazioni nel piano di gestione (art. 33)[tab]15 % | 15 % |
+| o. Inosservanza delle esigenze e delle indicazioni nel piano di gestione (art. 33) [tab]15 % | 15 % |
 | o. Inosservanza delle esigenze e delle indicazioni nel piano di gestione (art. 33) | [tab]15 % |
 | p. Utilizzazione troppo intensiva o troppo estensiva (art. 34 cpv. 1, all. 2 n. 4.1.3 e 4.2.2) | [tab]10 % |
 | q. Danni ecologici o gestione inadeguata (art. 34 cpv. 2) | 10 % |
@@ -4334,7 +4324,7 @@ Allegato 9
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^289]
+…[^290]
 
 Allegato 1 Prova che le esigenze ecologiche sono rispettate
 
@@ -4360,141 +4350,141 @@ Allegato 9 Modifica di altri atti normativi
 
 [^1]: RS 910.1
 [^2]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023, il n. 8 dal 1° gen. 2024 (RU 2022 264).
-[^3]: Abrogati la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
-[^4]: Introdotto la cifra I dell’O del 18 ott. 2017 (RU 2017 6033). Abrogato la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
-[^5]: Introdotto la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
-[^6]: Introdotto la cifra I dell’O del 18 ott. 2017 (RU 2017 6033). Abrogato la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
-[^7]: Introdotto la cifra I dell’O del 31 ott. 2018 (RU 2018 4149). Abrogato la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
-[^8]: Introdotto la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^3]: Abrogati dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^4]: Introdotto dalla cifra I dell’O del 18 ott. 2017 (RU 2017 6033). Abrogato dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^5]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
+[^6]: Introdotto dalla cifra I dell’O del 18 ott. 2017 (RU 2017 6033). Abrogato dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^7]: Introdotto dalla cifra I dell’O del 31 ott. 2018 (RU 2018 4149). Abrogato dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^8]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
 [^9]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
 [^10]: RS 412.10
 [^11]: RS 910.91
 [^12]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
 [^13]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^14]: Introdotto la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^14]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
 [^15]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
 [^16]: Il preventivo di lavoro può essere scaricato dal sito Internet: www.agroscope.admin.ch /arbeitsvoranschlag.
 [^17]: RS 916.344
-[^18]: Abrogato la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^18]: Abrogato dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
 [^19]: RS 814.318.142.1
-[^20]: Introdotto la cifra II dell’O del 12 feb. 2020, in vigore dal 1° gen. 2022 (RU 2020 793).
-[^21]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^20]: Introdotto dalla cifra II dell’O del 12 feb. 2020, in vigore dal 1° gen. 2022 (RU 2020 793).
+[^21]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 686).
 [^22]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^23]: Introdotto la cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^24]: Introdotto la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
-[^25]: Introdotto la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
-[^26]: Correzione del 12 lug. 2023 (RU 2023 371).
-[^27]: Correzione del 12 lug. 2023 (RU 2023 371).
-[^28]: Correzione del 12 lug. 2023 (RU 2023 371).
-[^29]: RS 451
-[^30]: RS 910.18
-[^31]: La correzione del 30 mag. 2024 concerne soltanto il testo francese (RU 2024 242).
-[^32]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
-[^33]: Abrogato la cifra I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3291).
-[^34]: RS 910.18
+[^23]: Introdotto dalla cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^24]: Introdotto dalla cifra I dell’O del 13 apr. 2022, (RU 2022 264). Abrogato dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 686).
+[^25]: Introdotto dalla cifra I dell’O del 13 apr. 2022 (RU 2022 264). Abrogato dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 686).
+[^26]: RS 451
+[^27]: RS 910.18
+[^28]: La correzione del 30 mag. 2024 concerne soltanto il testo francese (RU 2024 242).
+[^29]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
+[^30]: Abrogato dalla cifra I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3291).
+[^31]: RS 910.18
+[^32]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^33]: Le soglie nocive vigenti possono essere consultate su www.blw.admin.ch/it/prova-esigenze-ecologiche-rispettate .
+[^34]: RS 916.161
 [^35]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^36]: Le soglie nocive vigenti possono essere consultate su www.blw.admin.ch > Strumenti > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Informazioni complementari > Documentazione.
-[^37]: RS 916.161
-[^38]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^39]: Introdotta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
-[^40]: Introdotto la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4149).
-[^41]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^42]: RS 451
-[^43]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^44]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^45]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^46]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^47]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^48]: RS 814.81
-[^49]: Nuova espr. giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743). Di detta mod. é tenuto conto in tutto il presente testo.
-[^50]: Nuova espr. giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743). Di detta mod. é tenuto conto in tutto il presente testo.
-[^51]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
-[^52]: RS 910.91
+[^36]: Introdotta dalla cifra I dell’O del 13 apr. 2022 (RU 2022 264). Abrogata dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 686).
+[^37]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4149).
+[^38]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^39]: RS 451
+[^40]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^41]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^42]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^43]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^44]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^45]: RS 814.81
+[^46]: Nuova espr. giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743). Di detta mod. é tenuto conto in tutto il presente testo.
+[^47]: Nuova espr. giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743). Di detta mod. é tenuto conto in tutto il presente testo.
+[^48]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
+[^49]: RS 910.91
+[^50]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^51]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^52]: Introdotto dalla cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Abrogato dalla cifra I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 743).
 [^53]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^54]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^55]: Introdotto la cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Abrogato la cifra I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 743).
-[^56]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^57]: RS 451
-[^58]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 682).
-[^59]: Introdotto la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^60]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
-[^61]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
-[^62]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
-[^63]: RS 631.0
-[^64]: Introdotto la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^65]: Introdotto la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^66]: RS 910.91
-[^67]: [RU 2000 1105, 2002 1140, 2005 2695 n. II 17. RU 2007 6139 art. 29]
-[^68]: Abrogato la cifra I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4149).
-[^69]: RS 910.91
-[^70]: Introdotto la cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
-[^71]: Introdotto la cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
-[^72]: Introdotto la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
-[^73]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^74]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4149).
-[^75]: Abrogata la cifra I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4149).
-[^76]: Abrogato la cifra I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 743).
-[^77]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^78]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^79]: RS 922.01
-[^80]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^81]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4149).
-[^82]: Introdotto la cifra I dell’O del 31 ott. 2018 (RU 2018 4149). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^83]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
+[^54]: RS 451
+[^55]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 682).
+[^56]: Introdotto dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^57]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
+[^58]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
+[^59]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
+[^60]: RS 631.0
+[^61]: Introdotto dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^62]: Introdotto dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^63]: RS 910.91
+[^64]: [RU 2000 1105, 2002 1140, 2005 2695 cifra II n. 17. RU 2007 6139 art. 29]
+[^65]: Abrogato dalla cifra I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4149).
+[^66]: Introdotta dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 686).
+[^67]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 686).
+[^68]: RS 910.91
+[^69]: Introdotto dalla cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
+[^70]: Introdotto dalla cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
+[^71]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2024 (RU 2021 682).
+[^72]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^73]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4149).
+[^74]: Abrogata dalla cifra I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4149).
+[^75]: Abrogato dalla cifra I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 743).
+[^76]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^77]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^78]: RS 922.01
+[^79]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^80]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4149).
+[^81]: Introdotto dalla cifra I dell’O del 31 ott. 2018 (RU 2018 4149). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^82]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
+[^83]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
 [^84]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
-[^85]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
-[^86]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
-[^87]: Abrogata la cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
-[^88]: Abrogata la cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
-[^89]: Introdotta la cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^90]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
-[^91]: Introdotto la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^92]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^93]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
-[^94]: RS 451
-[^95]: Introdotto la cifra I dell’O del 28 ott. 2015 (RU 2015 4497). Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
-[^96]: Introdotto la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
-[^97]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^98]: Abrogato la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
-[^99]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^100]: Abrogata la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
-[^101]: Introdotta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^102]: Introdotto la cifra I dell’O del 16 set. 2016 (RU 2016 3291). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^103]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^104]: Introdotta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^105]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
+[^85]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
+[^86]: Abrogata dalla cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
+[^87]: Abrogata dalla cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
+[^88]: Introdotta dalla cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Abrogata dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 686).
+[^89]: Nuovo testo giusta la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
+[^90]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^91]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^92]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
+[^93]: RS 451
+[^94]: Introdotto dalla cifra I dell’O del 28 ott. 2015 (RU 2015 4497). Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
+[^95]: Introdotto dalla cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3291).
+[^96]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^97]: Abrogato dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^98]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^99]: Abrogata dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^100]: Introdotta dalla cifra I dell’O del 13 apr. 2022 (RU 2022 264). Abrogata dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 686).
+[^101]: Introdotto dalla cifra I dell’O del 16 set. 2016 (RU 2016 3291). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^102]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 686).
+[^103]: Introdotta dalla cifra I dell’O del 13 apr. 2022 (RU 2022 264). Abrogata dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 686).
+[^104]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
+[^105]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
 [^106]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^107]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^108]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^109]: Abrogato la cifra I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 743).
-[^110]: RS 451
-[^111]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^112]: Introdotto la cifra I dell’O del 28 ott. 2015 (RU 2015 4497). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^113]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^114]: Le composizioni delle miscele di sementi adatte possono essere consultate su www.blw.admin.ch > Strumenti > Pagamenti diretti > Contributi per la biodiversità.
-[^115]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^116]: RS 451
-[^117]: Introdotto la cifra I dell’O del 28 ott. 2015 (RU 2015 4497). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^107]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^108]: Abrogato dalla cifra I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 743).
+[^109]: RS 451
+[^110]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^111]: Introdotto dalla cifra I dell’O del 28 ott. 2015 (RU 2015 4497). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^112]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^113]: Le composizioni delle miscele di sementi adatte possono essere consultate su www.blw.admin.ch/it/contributi-biodiversita
+[^114]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^115]: RS 451
+[^116]: Introdotto dalla cifra I dell’O del 28 ott. 2015 (RU 2015 4497). Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^117]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
 [^118]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
 [^119]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^120]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^121]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^122]: Abrogato la cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
+[^120]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^121]: Abrogato dalla cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
+[^122]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
 [^123]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
 [^124]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^125]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^126]: Introdotto la cifra I dell’O del 16 set. 2016 (RU 2016 3291). Abrogato la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^125]: Introdotto dalla cifra I dell’O del 16 set. 2016 (RU 2016 3291). Abrogato dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^126]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
 [^127]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^128]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^129]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^130]: RS 910.91
-[^131]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^132]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^133]: RS 910.18
-[^134]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^135]: Nuovo testo giusta la cifra III dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
+[^128]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^129]: RS 910.91
+[^130]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^131]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^132]: RS 910.18
+[^133]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^134]: Nuovo testo giusta la cifra III dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
+[^135]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 686).
 [^136]: RS 916.161
-[^137]: La lista può essere consultata su www.swissgranum.ch.
+[^137]: La lista può essere consultata su www.swissgranum.ch .
 [^138]: RS 916.151
 [^139]: RS 916.161
 [^140]: RS 910.91
@@ -4504,30 +4494,30 @@ Allegato 9 Modifica di altri atti normativi
 [^144]: Nuovo testo giusta la cifra III dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
 [^145]: RS 910.91
 [^146]: RS 910.18
-[^147]: Nuovo testo giusta la cifra III dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
-[^148]: Introdotta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^147]: Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 686).
+[^148]: Introdotta dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
 [^149]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^150]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^151]: Le composizioni delle miscele di sementi adatte possono essere consultate su www.blw.admin.ch > Strumenti > Pagamenti diretti > Contributi per i sistemi di produzione > Contributo per strisce per organismi utili.
-[^152]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^153]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^150]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^151]: Le composizioni delle miscele di sementi adatte possono essere consultate su www.blw.admin.ch/it/contributi-sistemi-produzione
+[^152]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^153]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
 [^154]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^155]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^155]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
 [^156]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
 [^157]: RS 916.161
 [^158]: RS 910.18
-[^159]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^160]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^161]: Introdotta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^159]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^160]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^161]: Introdotta dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
 [^162]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^163]: Abrogata n. I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 743).
+[^163]: Abrogata dalla cifra I dell’O del 1° nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 743).
 [^164]: Nuovo testo giusta la cifra III dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
-[^165]: Introdotto la cifra III dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
+[^165]: Introdotto dalla cifra III dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
 [^166]: Nuova espressione giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737). Di detta mod. è tenuto conto in tutto il presente testo.
-[^167]: Abrogato la cifra III dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 737).
-[^168]: Introdotta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^167]: Abrogato dalla cifra III dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 737).
+[^168]: Introdotta dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
 [^169]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^170]: Introdotto la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
+[^170]: Introdotto dalla cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
 [^171]: Originaria sez. 4.
 [^172]: Originario art. 70.
 [^173]: Originario art. 71.
@@ -4537,113 +4527,114 @@ Allegato 9 Modifica di altri atti normativi
 [^177]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
 [^178]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
 [^179]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^180]: Introdotto la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
+[^180]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
 [^181]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
 [^182]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^183]: Introdotto la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^183]: Introdotto dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
 [^184]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
-[^185]: Introdotto la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 682).
-[^186]: Introdotto la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^185]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 682).
+[^186]: Introdotto dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
 [^187]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2024 (RU 2022 264).
-[^188]: Abrogati la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^188]: Abrogati dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
 [^189]: Originario prima dell’art. 77.
 [^190]: Originaria sez. 3.
 [^191]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
 [^192]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
 [^193]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^194]: Introdotto la cifra I dell’O del 16 set. 2016 (RU 2016 3291). Abrogato la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
-[^195]: Originaria sez. 5. Introdotta la cifra I dell’O del 18 ott. 2017, in vigore al 1° gen. 2018 (RU 2017 6033)
+[^194]: Introdotto dalla cifra I dell’O del 16 set. 2016 (RU 2016 3291). Abrogato dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^195]: Originaria sez. 5. Introdotta dalla cifra I dell’O del 18 ott. 2017, in vigore al 1° gen. 2018 (RU 2017 6033)
 [^196]: RS 910.91
 [^197]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
 [^198]: Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
-[^199]: Introdotti la cifra I dell’O del 18 ott. 2017 (RU 2017 6033). Abrogati la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
-[^200]: Originaria sez. 8. Introdotta la cifra I dell’O del 31 ott. 2018 (RU 2018 4149). Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^199]: Introdotti dalla cifra I dell’O del 18 ott. 2017 (RU 2017 6033). Abrogati dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^200]: Originaria sez. 8. Introdotta dalla cifra I dell’O del 31 ott. 2018 (RU 2018 4149). Nuovo testo giusta la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
 [^201]: RS 814.20
 [^202]: RS 642.11
-[^203]: Introdotto la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^203]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
 [^204]: RS 910.15
 [^205]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5449).
 [^206]: Nuovo testo giusta la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5449).
 [^207]: RS 919.117.71
-[^208]: Introdotto la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
+[^208]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
 [^209]: RS 910.91
-[^210]: Introdotto la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
+[^210]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
 [^211]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
 [^212]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2024 (RU 2022 737).
 [^213]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2024 (RU 2022 737).
-[^214]: Nuovo testo giusta l’all. n. II 9 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
+[^214]: Nuovo testo giusta l’all. cifra II n. 9 dell’O del 23 nov. 2016 sulla firma elettronica, in vigore dal 1° gen. 2017 (RU 2016 4667).
 [^215]: RS 943.03
 [^216]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
 [^217]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
 [^218]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
-[^219]: Abrogato la cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 737).
+[^219]: Abrogato dalla cifra I dell’O del 2 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 737).
 [^220]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
 [^221]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
-[^222]: Introdotto la cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^223]: Introdotto la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^222]: Introdotto dalla cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^223]: Introdotto dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
 [^224]: RS 910.15
-[^225]: Abrogati la cifra I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4149).
-[^226]: Abrogati la cifra I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6033).
+[^225]: Abrogati dalla cifra I dell’O del 31 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4149).
+[^226]: Abrogati dalla cifra I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6033).
 [^227]: RS 919.117.71
 [^228]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4149).
 [^229]: RS 910.15
-[^230]: Abrogato la cifra I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5449).
+[^230]: Abrogato dalla cifra I dell’O dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5449).
 [^231]: Nuovo testo giusta la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
-[^232]: Abrogato la cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
+[^232]: Abrogato dalla cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
 [^233]: RS 916.20
-[^234]: Introdotto la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
-[^235]: Introdotto la cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2022 (RU 2022 737).
+[^234]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 737).
+[^235]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2022 (RU 2022 737).
 [^236]: RS 922.01
-[^237]: Abrogato la cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
+[^237]: Abrogato dalla cifra I dell’O del 13 apr. 2022, con effetto dal 1° gen. 2023 (RU 2022 264).
 [^238]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 682).
-[^239]: Introdotto la cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Abrogato la cifra I dell’O del 24 gen. 2024, con effetto dal 1° gen. 2024 (RU 2024 42).
+[^239]: Introdotto dalla cifra I dell’O del 29 ott. 2014 (RU 2014 3909). Nuovo testo giusta la cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 686).
 [^240]: RS 510.620
 [^241]: [RU 1999 229; 2000 1105 art. 20 n. 2; 2001 232, 1310 art. 22 n. 1, 3539; 2003 1998, 5321; 2006 883, 4827; 2007 6117; 2008 3777, 5819; 2009 2575, 6091; 2010 2319, 5855; 2011 2361, 5295, 5297 all. 2 n. 3, 5453 all. 2 n. 3; 2013 1729]
-[^242]: Abrogato la cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
-[^243]: Abrogato la cifra I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3291).
-[^244]: Introdotto la cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
-[^245]: Introdotto la cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
-[^246]: I moduli complementari 6 e 7 possono essere consultati sul sito Internet: www.blw.admin.ch > Strumenti > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo > Istruzioni concernenti il computo di alimenti a tenore ridotto di sostanze nutritive in Suisse-Bilanz, versione 1.8 (moduli complementari 6 e 7), luglio 2015.
-[^247]: Introdotto la cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017, il cpv. 5 entra in vigore il 1° gen. 2018 (RU 2016 3291).
+[^242]: Abrogato dalla cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
+[^243]: Abrogato dalla cifra I dell’O del 16 set. 2016, con effetto dal 1° gen. 2017 (RU 2016 3291).
+[^244]: Introdotto dalla cifra I dell’O del 29 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3909).
+[^245]: Introdotto dalla cifra I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4497).
+[^246]: I moduli complementari 6 e 7 possono essere consultati sul sito Internet: www.blw.admin.ch/it/prova-esigenze-ecologiche-rispettate
+[^247]: Introdotto dalla cifra I dell’O del 16 set. 2016, in vigore dal 1° gen. 2017, il cpv. 5 entra in vigore il 1° gen. 2018 (RU 2016 3291).
 [^248]: RS 510.620
-[^249]: Introdotto la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
-[^250]: Introdotto la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4149).
-[^251]: Introdotto la cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5449).
-[^252]: Introdotto la cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
+[^249]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6033).
+[^250]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4149).
+[^251]: Introdotto dalla cifra I dell’O dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5449).
+[^252]: Introdotto dalla cifra I dell’O del 13 apr. 2022, in vigore dal 1° gen. 2023 (RU 2022 264).
 [^253]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 743).
-[^254]: Introdotto la cifra I dell’O del 24 gen. 2024, in vigore dal 1° gen. 2024 (RU 2024 42).
-[^255]: Introdotto la cifra I dell’O del 24 gen. 2024, in vigore dal 1° gen. 2024 (RU 2024 42).
-[^256]: [RU 1999 229; 2000 1105 art. 20 n. 2; 2001 232, 1310 art. 22 n. 1, 3539; 2003 1998, 5321; 2006 883, 4827; 2007 6117; 2008 3777, 5819; 2009 2575, 6091; 2010 2319, 5855; 2011 2361, 5295, 5297 all. 2 n. 3, 5453 all. 2 n. 3; 2013 1729]
-[^257]: [RU 2007 6139; 2009 2575 n. II 1; 2010 2321, 5855 n. II 1; 2011 5297 all. 2 n. 4, 5453 all. 2 n. II 4]
-[^258]: [RU 2001 1310, 2003 4871, 2007 6157, 2009 6313, 2010 5855 n. II 3]
-[^259]: Abrogato la cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
-[^260]: Le versioni della Guida applicabili possono essere consultate su www.blw.admin.ch > Temi > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo (art. 13 OPD).
-[^261]: RS 919.117.71
-[^262]: RS 814.201
-[^263]: La guida può essere consultata sul sito Internet: www.blw.admin.ch > Strumenti > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo > Guida Suisse-Bilanz, versione 1.13, agosto 2015.
-[^264]: RS 919.117.71
-[^265]: Il modulo «2/ Caratteristiche e analisi del suolo» può essere consultato sul sito Internet www.blw.admin.ch > Strumenti > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo (art. 13 OPD) > Basi legali
-[^266]: Il promemoria può essere consultato sul sito Internet: www.agridea.ch > Publications > Environnement, paysage > Protection des ressources (eau-air-sol) > Erosion: Quelle quantité de terre perdue?
-[^267]: Le istruzioni possono essere consultate su www.blv.admin.ch > Omologazione prodotti fitosanitari > Istruzioni e schede tecniche > Protezione delle acque superficiali e dei biotopi.
-[^268]: RS 814.201
-[^269]: Il promemoria è consultabile su: www.agridea.ch > Indice > Pubblicazioni > Produzione vegetale > Aspetti legali e amministrativi.
-[^270]: RS 451
-[^271]: RS 814.201
-[^272]: RS 814.201
-[^273]: RS 910.91
-[^274]: RS 451
-[^275]: RS 916.161
-[^276]: Consultabile su: www.bafu.admin.ch > Temi > Tema Paesaggio > Pubblicazioni e studi > Die biogeografischen Regionen der Schweiz.
-[^277]: Consultabile su: www.bafu.admin.ch > Temi > Tema Biodiversità > Pubblicazioni e studi > Specie esotiche in Svizzera.
-[^278]: RS 910.91
-[^279]: Le versioni del Bilancio foraggero PLCSI applicabili possono essere consultate su: www.blw.admin.ch > Temi > Pagamenti diretti > Contributi per i sistemi di produzione > Contributo per la produzione di latte e carne basata sulla superficie inerbita.
-[^280]: Le versioni della Guida applicabili possono essere consultate su: www.blw.admin.ch > Temi > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo (art. 13 OPD).
-[^281]: RS 910.91
-[^282]: La guida può essere consultata sul sito Internet: www.blw.admin.ch > Strumenti > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo > Guida Suisse-Bilanz, versione 1.13, agosto 2015.
-[^283]: La norma può essere consultata gratuitamente presso l’Ufficio federale dell’agricoltura, 3003 Berna od ottenuta a pagamento presso l’Associazione Svizzera di Normazione (SNV), Sulzerallee 70, 8404 Winterthur oppure sul sito Internet: www.snv.ch
-[^284]: [RU 2011 5453; 2012 6859 all. n. 1; 2013 1753, 3041 n. I 13, 3999; 2014 1389, 2243 all. n. 2; 2015 4255 all. n. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 art. 20 n. 2, 4543 all. n. 2; 2019 3673 n. I; 2020 2441 all. 4 n. 9; 2021 219 all. n. 1. RU 2021 751 all. 3 n. I 1]. Vedi ora l’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali (RS 916.404.1).
-[^285]: RS 910.18
-[^286]: Le versioni della Guida applicabili possono essere consultate su: www.blw.admin.ch > Temi > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo (art. 13 OPD).
-[^287]: RS 910.91
-[^288]: Le versioni dei moduli complementari applicabili possono essere consultate su www.blw.admin.ch > Temi > Pagamenti diretti > Prova che le esigenze ecologiche sono rispettate > Bilancio di concimazione equilibrato e analisi del suolo (art. 13 OPD).
-[^289]: Le mod. possono essere consultate alla RU 2013 4145.
+[^254]: Introdotto dalla cifra I dell’O del 24 gen. 2024, in vigore dal 1° gen. 2024 (RU 2024 42).
+[^255]: Introdotto dalla cifra I dell’O del 24 gen. 2024, in vigore dal 1° gen. 2024 (RU 2024 42).
+[^256]: Introdotto dalla cifra I dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 686).
+[^257]: In vigore dal 1° gen. 2027.
+[^258]: [RU 1999 229; 2000 1105 art. 20 n. 2; 2001 232, 1310 art. 22 n. 1, 3539; 2003 1998, 5321; 2006 883, 4827; 2007 6117; 2008 3777, 5819; 2009 2575, 6091; 2010 2319, 5855; 2011 2361, 5295, 5297 all. 2 n. 3, 5453 all. 2 n. 3; 2013 1729]
+[^259]: [RU 2007 6139; 2009 2575 cifra II n. 1; 2010 2321, 5855 cifra II n. 1; 2011 5297 all. 2 n. 4, 5453 all. 2 cifra II 4]
+[^260]: [RU 2001 1310, 2003 4871, 2007 6157, 2009 6313, 2010 5855 cifra II n. 3]
+[^261]: Abrogato dalla cifra I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4497).
+[^262]: Le versioni della Guida applicabili possono essere consultate www.blw.admin.ch/it/prova-esigenze-ecologiche-rispettate .
+[^263]: RS 919.117.71
+[^264]: RS 814.201
+[^265]: La guida può essere consultata sul sito Internet: www.blw.admin.ch/it/prova-esigenze-ecologiche-rispettate .
+[^266]: Il modulo «2/ Caratteristiche e analisi del suolo» può essere consultato sul sito Internet: www.blw.admin.ch/it/prova-esigenze-ecologiche-rispettate
+[^267]: Il promemoria può essere consultato sul sito Internet: www.agridea.ch > Publications > Environnement, paysage > Protection des ressources (eau-air-sol) > Erosion: Quelle quantité de terre perdue?
+[^268]: RS 916.161
+[^269]: Le istruzioni possono essere consultate all’indirizzo www.blv.admin.ch > Omologazione prodotti fitosanitari > Istruzioni e schede tecniche > Protezione delle acque superficiali e dei biotopi.
+[^270]: RS 814.201
+[^271]: Il promemoria è consultabile su: www.agridea.ch > Indice > Pubblicazioni > Produzione vegetale > Aspetti legali e amministrativi.
+[^272]: RS 451
+[^273]: RS 814.201
+[^274]: RS 814.201
+[^275]: RS 910.91
+[^276]: RS 451
+[^277]: Consultabile su: www.bafu.admin.ch > Temi > Tema Paesaggio > Pubblicazioni e studi > Die biogeografischen Regionen der Schweiz.
+[^278]: Consultabile su: www.bafu.admin.ch > Temi > Tema Biodiversità > Pubblicazioni e studi > Specie esotiche in Svizzera.
+[^279]: RS 910.91
+[^280]: Le versioni del Bilancio foraggero PLCSI applicabili possono essere consultate su: www.blw.admin.ch/it/contributi-sistemi-produzione .
+[^281]: Le versioni della Guida applicabili possono essere consultate su: www.blw.admin.ch/it/prova-esigenze-ecologiche-rispettate .
+[^282]: RS 910.91
+[^283]: La guida può essere consultata sul sito Internet: www.blw.admin.ch/it/prova-esigenze-ecologiche-rispettate .
+[^284]: La norma può essere consultata gratuitamente presso l’Ufficio federale dell’agricoltura, 3003 Berna od ottenuta a pagamento presso l’Associazione Svizzera di Normazione (SNV), Sulzerallee 70, 8404 Winterthur oppure sul sito Internet: www.snv.ch
+[^285]: [RU 2011 5453; 2012 6859 all. n. 1; 2013 1753, 3041 cifra I n. 13, 3999; 2014 1389, 2243 all. n. 2; 2015 4255 all. n. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 art. 20 n. 2, 4543 all. n. 2; 2019 3673 cifra I; 2020 2441 all. 4 n. 9; 2021 219 all. n. 1. RU 2021 751 all. 3 cifra I n. 1]. Vedi ora l’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali (RS 916.404.1).
+[^286]: RS 910.18
+[^287]: Le versioni della Guida applicabili possono essere consultate su: www.blw.admin.ch/it/prova-esigenze-ecologiche-rispettate .
+[^288]: RS 910.91
+[^289]: Le versioni dei moduli complementari applicabili possono essere consultate su www.blw.admin.ch/it/prova-esigenze-ecologiche-rispettate .
+[^290]: Le mod. possono essere consultate alla RU 2013 4145.
