@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.114"
 title: "Verordnung über die Rechtsstellung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242027/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18191"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung über die Rechtsstellung der Lehrpersonen an
 den Volksschulen * (RSV VS)
-vom 25. Januar 2005 (Stand 1. August 2024)
+vom 25. Januar 2005 (Stand 1. Januar 2025)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -626,10 +626,12 @@ personalrechtlicher Bestimmungen stellen.
 § 42
 Einreihung
 1 Die Einreihung der Lehrpersonen richtet sich nach der Verordnung des Grossen
-Rates über die Besoldung der Lehrpersonen (LBV) 1) und dem Anhang. Der Anhang
-unterscheidet nach Stufenlehrdiplom, Fachlehrdiplom und Diplom in Schulischer
-Heilpädagogik. Als Stufenlehrdiplom gilt ein ordentlicher, EDK-anerkannter Abschluss für die Vorschulstufe, Primarstufe, Sekundarstufe I oder II. Als Stufenlehrdiplom gilt auch das Lehrdiplom Textilarbeit/Werken oder Hauswirtschaft. Als Fachlehrdiplom gilt ein Lehrdiplom in einem Fach. Für Personen mit nicht aufgeführten
-Abschlüssen sowie für Personen in Ausbildung zu EDK-anerkannten Stufendiplomen regelt das Departement die Besoldung durch Richtlinie. *
+Rates über die Besoldung der Lehrpersonen (LBV) 1) und dem Anhang. Für Personen
+mit nicht aufgeführten Abschlüssen sowie für Personen in Ausbildung zu EDK-anerkannten Stufendiplomen regelt das Departement die Besoldung durch Richtlinie. *
+1bis Als Stufenlehrdiplom gilt ein ordentlicher, EDK-anerkannter Abschluss für die
+Kindergartenstufe, Primarstufe, Sekundarstufe I oder II. Als Stufenlehrdiplom gilt
+auch das Lehrdiplom Textilarbeit/Werken oder Hauswirtschaft. Als Fachlehrdiplom
+gilt ein Lehrdiplom in einem Fach. *
 2 Lehrpersonen mit Abschlüssen, welche zum Unterricht auf einer höheren Stufe berechtigen, werden nach der für den Einsatzbereich erforderlichen Ausbildung eingereiht. *
 2bis Personen mit altrechtlichen Lehrdiplomen, die eine anerkannte Lehrbefähigung in
 einem zusätzlichen Unterrichtsfach erwerben, werden für den Unterricht im neuen
@@ -1514,6 +1516,8 @@ Element
 § 42 Abs. 1
 § 42 Abs. 1
 § 42 Abs. 1
+§ 42 Abs. 1
+§ 42 Abs. 1bis
 § 42 Abs. 2
 § 42 Abs. 2bis
 § 42 Abs. 3
@@ -1529,8 +1533,6 @@ Element
 § 43 Abs. 2
 § 43 Abs. 2bis
 § 43 Abs. 3
-§ 43 Abs. 4
-§ 43 Abs. 4
 
 Beschluss
 01.11.2011
@@ -1562,6 +1564,8 @@ Beschluss
 01.11.2011
 16.09.2014
 16.08.2016
+07.05.2024
+07.05.2024
 17.11.2009
 16.08.2016
 01.11.2011
@@ -1577,8 +1581,6 @@ Beschluss
 13.12.2022
 13.12.2022
 16.09.2014
-16.09.2014
-13.12.2022
 
 Inkrafttreten
 01.01.2012
@@ -1610,6 +1612,8 @@ Inkrafttreten
 01.01.2012
 01.01.2015
 01.01.2017
+01.01.2025
+01.01.2025
 21.11.2009
 01.01.2017
 01.01.2012
@@ -1625,8 +1629,6 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2015
-01.01.2015
-01.01.2024
 
 Änderung
 geändert
@@ -1660,20 +1662,20 @@ geändert
 geändert
 geändert
 eingefügt
-eingefügt
-geändert
-eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
 geändert
 
 Amtsblatt
@@ -1706,6 +1708,8 @@ ABl. 48/2021
 44/2011
 38/2014
 33/2016
+20/2024
+20/2024
 47/2009
 33/2016
 44/2011
@@ -1721,13 +1725,13 @@ ABl. 48/2021
 50/2022
 50/2022
 38/2014
-38/2014
-50/2022
 
 27
 
 411.114
 Element
+§ 43 Abs. 4
+§ 43 Abs. 4
 § 43 Abs. 5
 § 43 Abs. 5
 § 43a
@@ -1772,14 +1776,14 @@ Titel 6.
 § 52 Abs. 1, 3.
 § 52 Abs. 1, 3.
 § 52 Abs. 1, 4.
-§ 52 Abs. 2
-§ 53 Abs. 1
 
 28
 
 RSV VS
 
 Beschluss
+16.09.2014
+13.12.2022
 16.09.2014
 07.05.2024
 16.09.2014
@@ -1824,10 +1828,10 @@ Beschluss
 17.11.2009
 16.09.2014
 29.05.2007
-17.11.2009
-01.11.2011
 
 Inkrafttreten
+01.01.2015
+01.01.2024
 01.01.2015
 01.08.2024
 01.01.2015
@@ -1872,12 +1876,12 @@ Inkrafttreten
 21.11.2009
 01.01.2015
 02.06.2007
-21.11.2009
-01.01.2012
 
 Änderung
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1919,11 +1923,11 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
 geändert
 
 Amtsblatt
+38/2014
+50/2022
 38/2014
 20/2024
 38/2014
@@ -1968,14 +1972,14 @@ ABl. 48/2021
 47/2009
 38/2014
 22/2007
-47/2009
-44/2011
 
 411.114
 
 RSV VS
 
 Element
+§ 52 Abs. 2
+§ 53 Abs. 1
 § 54
 § 54 Abs. 1
 § 54 Abs. 2
@@ -2020,10 +2024,10 @@ Element
 § 66a
 § 66a
 § 66a
-§ 66b
-§ 66b
 
 Beschluss
+17.11.2009
+01.11.2011
 16.09.2014
 17.11.2009
 17.11.2009
@@ -2068,10 +2072,10 @@ Beschluss
 16.01.2006
 17.11.2009
 03.10.2017
-29.05.2007
-01.11.2011
 
 Inkrafttreten
+21.11.2009
+01.01.2012
 01.01.2015
 21.11.2009
 21.11.2009
@@ -2116,25 +2120,25 @@ Inkrafttreten
 01.01.2006
 21.11.2009
 01.01.2018
-02.06.2007
-01.01.2012
 
 Änderung
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2164,10 +2168,10 @@ eingefügt
 eingefügt
 geändert
 aufgehoben
-eingefügt
-geändert
 
 Amtsblatt
+47/2009
+44/2011
 38/2014
 47/2009
 47/2009
@@ -2212,8 +2216,6 @@ Amtsblatt
 3/2006
 47/2009
 40/2017
-22/2007
-44/2011
 
 29
 
@@ -2223,13 +2225,19 @@ RSV VS
 
 Element
 § 66b
+§ 66b
+§ 66b
 Anhang 1
 
 Beschluss
+29.05.2007
+01.11.2011
 16.09.2014
 28.05.2013
 
 Inkrafttreten
+02.06.2007
+01.01.2012
 01.01.2015
 01.01.2014
 
@@ -2241,16 +2249,21 @@ Anhang 1
 
 Anhang 1
 Anhang 1
+Anhang 1
 
 16.08.2016
 30.05.2023
+07.05.2024
 
 01.01.2017
 01.01.2024
+01.01.2025
 
 30
 
 Änderung
+eingefügt
+geändert
 aufgehoben
 Name und Inhalt
 geändert
@@ -2258,124 +2271,116 @@ Name und Inhalt
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Amtsblatt
+22/2007
+44/2011
 38/2014
 22/2013
 38/2014
 33/2016
 22/2023
+20/2024
 
 411.114
 
 RSV VS
 
-Anhang
-Einreihung Lehrpersonen und Schulische
-Heilpädagoginnen oder Schulische Heilpädagogen
+Anhang: Einreihung Lehrpersonen und Schulische Heilpädagoginnen oder Schulische Heilpädagogen
 Einsatzbereich
 
 Ausbildung
 
 Kindergarten
 
-EDK-anerkanntes Lehrdiplom für die Vorschulstufe
-
-Lohnband
-Stufenlehrdiplom
+EDK-anerkanntes Lehrdiplom für die Kindergartenstufe
 
 Basisstufe
 
+Primarstufe
+
+Lohnband
+Lehrdiplom
+3
+
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
+
 4
+
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
 
 5
-3
 
-vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
-
-Primarstufe
-
-Lohnband
-Diplom Schulische Heilpädagogik
+EDK-anerkanntes Lehrdiplom für die Kindergarten- oder Primarstufe
 
 3
 
 vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
-EDK-anerkannter Abschluss für Schulische Heilpädagogik
-EDK-anerkanntes Lehrdiplom für die Vorschul- oder
-Primarstufe
-
-Lohnband
-Fachlehrdiplom
 
 4
 
 EDK-anerkannter Abschluss für Schulische Heilpädagogik
+
+5
+
 EDK-anerkanntes Lehrdiplom für die Primarstufe
 
 3
 
-altrechtliches Lehrdiplom
-Textilarbeit/Werken
+altrechtliches Lehrdiplom Textilarbeit/Werken
 
 3
+
+altrechtliches Fachlehrdiplom Sport,
+Schulmusik oder Musik ohne EDK-Anerkennung
+
+2
+
+altrechtliches, EDK-anerkanntes Fachlehrdiplom Sport, Schulmusik oder Musik
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
+
+3
+4
+
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
+Einschulungsklasse
+
+Lohnband Diplom Schulische
+Heilpädagogik
+
+EDK-anerkanntes Lehrdiplom für die Primarstufe
+
+5
+3
+
+vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
+
+4
+
+EDK-anerkannter Abschluss für Schulische Heilpädagogik
 
 5
 
 1
 
 411.114
+Sonderklassen
+auf Primarstufe
+
+Sekundarstufe I
+(Sek I)
+
+Sonderklassen
+auf Stufe
+Sek I
+
+2
 
 RSV VS
 
-Einsatzbereich
-
-Ausbildung
-
-Primarstufe
-
-altrechtliches Lehrdiplom
-Sport, Schulmusik oder Musik ohne EDK-Anerkennung
-
-2
-
-altrechtliches, EDK-anerkanntes Lehrdiplom Sport,
-Schulmusik oder Musik
-
-3
-
-Lohnband
-Stufenlehrdiplom
-
-vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
-
-Einschulungsklasse
-
-EDK-anerkannter Abschluss für Schulische Heilpädagogik
 EDK-anerkanntes Lehrdiplom für die Primarstufe
 
-Sonderklassen auf Primarstufe
-
-2
-
-Lohnband
-Diplom Schulische Heilpädagogik
-
-4
-
-5
-3
-
-vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
-EDK-anerkannter Abschluss für Schulische Heilpädagogik
-EDK-anerkanntes Lehrdiplom für die Primarstufe
-
-Lohnband
-Fachlehrdiplom
-
-4
-
-5
 4
 
 vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
@@ -2386,19 +2391,9 @@ EDK-anerkannter Abschluss für Schulische Heilpädagogik
 
 5
 
-411.114
-
-RSV VS
-
-Einsatzbereich
-
-Ausbildung
-
-Sekundarstufe I
-(Sek I)
-
-EDK-anerkanntes Lehrdiplom für die Sek I oder vom
-Kanton Thurgau anerkannter Abschluss
+EDK-anerkanntes Lehrdiplom für die Sek
+I oder vom Kanton Thurgau anerkannter
+Abschluss
 
 6
 
@@ -2406,85 +2401,45 @@ EDK-anerkanntes Lehrdiplom für die Primarstufe
 
 4
 
-altrechtliches Lehrdiplom
-Textilarbeit/Werken oder
-Hauswirtschaft
+altrechtliches Lehrdiplom Textilarbeit/Werken oder Hauswirtschaft
 
 6
 
-altrechtliches Lehrdiplom
-für Sport oder Schulmusik
-ohne EDK-Anerkennung
-altrechtliches, EDK-anerkanntes Lehrdiplom für
-Sport oder Schulmusik
-mit zusätzlich zwei und
-mehr anerkannten Facherweiterungen Sek I, für
-alle Fächer mit Lehrbefähigung
-Lehrdiplom für Musik
-
-Lohnband
-Stufenlehrdiplom
-
-Lohnband
-Fachlehrdiplom
-
-Lohnband
-Diplom Schulische Heilpädagogik
+altrechtliches Fachlehrdiplom für Sport
+oder Schulmusik ohne EDK-Anerkennung
 
 3
 
-5
+altrechtliches, EDK-anerkanntes Fachlehrdiplom für Sport oder Schulmusik
 
 6
-4
 
-3
-
-411.114
-
-RSV VS
-
-Einsatzbereich
-
-Ausbildung
-
-Sekundarstufe I
-(Sek I)
-
-Altrechtliche Nachqualifikation Englisch Sek I des
-Kantons Thurgau
-
-Lohnband
-Stufenlehrdiplom
+Fachlehrdiplom für Musik
 
 4
 
-Lohnband
-Diplom Schulische Heilpädagogik
+altrechtliche Nachqualifikation Englisch
+Sek I des Kantons Thurgau
 
-5
+6
 
 vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik
-
-Sonderklassen auf
-Stufe Sek I
-
-Lohnband
-Fachlehrdiplom
 
 5
 
 EDK-anerkannter Abschluss für Schulische Heilpädagogik
-EDK-anerkanntes Lehrdiplom für die Sek I oder vom
-Kanton Thurgau anerkannter Abschluss
+
+6
+
+EDK-anerkanntes Lehrdiplom für die Sek
+I oder vom Kanton Thurgau anerkannter
+Abschluss
 
 6
 
 EDK-anerkanntes Lehrdiplom für die Primarstufe
 
 4
-
-6
 
 vom Kanton Thurgau anerkannter Abschluss für Schulische Heilpädagogik/Sonderklasse
 
