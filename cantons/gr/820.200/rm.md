@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "820.200"
 title: "Energiegesetz des Kantons Graubünden"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/245065/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249237/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7911"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 820.200
 
 Lescha d'energia dal chantun Grischun (LEG)
-dals 20-04-2010 (versiun dals 01-01-2021)
+dals 20-04-2010 (versiun dals 01-01-2025)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 9 da la lescha federala d'energia 2) sco er sin ils art. 31 al. 1 ed
@@ -600,9 +600,9 @@ Proceduras che n'èn anc betg vegnidas terminadas cun vigur legala 4 onns suente
 che questa lescha è entrada en vigur ston vegnir giuditgadas tenor il dretg nov.
 3
 Cas da dispita davart las cundiziuns da colliaziun da las producentas e dals
-producents independents tenor l'artitgel 7 da la lescha federala d'energia 10) en la
+producents independents tenor l'artitgel 7 da la Lescha federala d'energia 10) en la
 versiun dals 26 da zercladur 199811) vegnan decidids dal departament, cun resalva
-dal recurs tar la dretgira administrativa.
+dal recurs tar la Dretgira superiura. *
 Art. 40
 Referendum, entrada en vigur
 1
@@ -613,7 +613,7 @@ La regenza fixescha il termin da l'entrada en vigur da questa lescha13).
 10)
 
 CS 730.0
-CULF 1999, 197
+CULF 1999 197
 12)
 Il termin da referendum è scadì ils 28 da fanadur 2010. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
@@ -643,6 +643,7 @@ Conclus
 12-02-2020
 12-02-2020
 12-02-2020
+14-06-2022
 
 12
 
@@ -663,6 +664,7 @@ Entrada en vigur
 01-01-2021
 01-01-2021
 01-01-2021
+01-01-2025
 
 Element
 relasch
@@ -681,6 +683,7 @@ Art. 34 al. 1, c)
 Art. 34 al. 1, d)
 Art. 34 al. 2
 Art. 34 al. 3
+Art. 39 al. 3
 
 Modificaziun
 emprima versiun
@@ -699,6 +702,7 @@ midada
 aboliziun
 integraziun
 integraziun
+midada
 
 Publicaziun en la CUL
 2020-043
@@ -716,6 +720,7 @@ Publicaziun en la CUL
 2020-043
 2020-043
 2020-043
+2023-008
 
 820.200
 
@@ -737,6 +742,7 @@ Art. 34 al. 1, c)
 Art. 34 al. 1, d)
 Art. 34 al. 2
 Art. 34 al. 3
+Art. 39 al. 3
 
 Conclus
 20-04-2010
@@ -755,6 +761,7 @@ Conclus
 12-02-2020
 12-02-2020
 12-02-2020
+14-06-2022
 
 Entrada en vigur
 01-01-2011
@@ -773,6 +780,7 @@ Entrada en vigur
 01-01-2021
 01-01-2021
 01-01-2021
+01-01-2025
 
 Modificaziun
 emprima versiun
@@ -791,6 +799,7 @@ midada
 aboliziun
 integraziun
 integraziun
+midada
 
 Publicaziun en la CUL
 2020-043
@@ -808,5 +817,6 @@ Publicaziun en la CUL
 2020-043
 2020-043
 2020-043
+2023-008
 
 13
