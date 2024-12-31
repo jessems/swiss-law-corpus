@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Verordnung vom 23. November 2005 über die Primärproduktion (VPrP)"
 short: "VPrP"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2005-752-20200701-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2005-752-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung <br>über die Primärproduktion
 
 (VPrP)
 
-vom 23. November 2005 (Stand am 1. Juli 2020)
+vom 23. November 2005 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 10 Absatz 3 Buchstabe a und 44 des Lebensmittelgesetzes vom 20. Juni 2014[^1],<br>gestützt auf die Artikel 159*a*, 177 und 181 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 1998[^2],[^3]
+gestützt auf die Artikel 10 Absatz 3 Buchstabe a und 44 des Lebensmittelgesetzes vom 20. Juni 2014[^1], <br>gestützt auf die Artikel 159*a*, 177 und 181 Absatz 3 des Landwirtschaftsgesetzes vom 29. April 1998[^2],[^3]
 
 verordnet:
 
@@ -37,28 +37,38 @@ Sie gilt auch für:
 - c. das Behandeln von Primärprodukten, die zur Verwendung als Futtermittel auf dem Erzeugerbetrieb bestimmt sind;
 - d. die Beförderung von Primärprodukten zum Erstabnehmer.
 
-<sup>3</sup> ...[^4]
+<sup>3</sup>
+
+Sie gilt nicht für:
+
+- a. das Jagen;
+- b. das Fischen;
+- c. das Ernten wild wachsender Erzeugnisse.[^4]
 
 ###### Art. 2 Begriffe
+
+<sup>1</sup>
 
 In dieser Verordnung gelten die folgenden Begriffe:
 
 - a. *Primärproduktion:* die Erzeugung, die Aufzucht und der Anbau von Primärprodukten einschliesslich das Ernten, das Melken und die Aufzucht und Haltung landwirtschaftlicher Nutztiere vor dem Schlachten.
-- b. *Primärprodukte:* Pflanzen, Tiere und daraus gewonnene Erzeugnisse der Primärproduktion, die zur Verwendung als Lebensmittel oder Futtermittel bestimmt sind.
+- b.[^5] *Primärprodukte:* Pflanzen, Algen und Mikroalgen, Pilze und Tiere sowie daraus gewonnene Erzeugnisse der Primärproduktion, die zur Verwendung als Lebensmittel oder Futtermittel bestimmt sind.
+
+<sup>2</sup> Für Mikroalgen und Pilze gelten die gestützt auf diese Verordnung erlassenen Ausführungsbestimmungen zur Pflanzenproduktion.[^6]
 
 ###### Art. 3 Registrierung
 
-<sup>1</sup> Betriebe, die in der Primärproduktion tätig sind, müssen ihre Aktivität der zuständigen Stelle des Kantons melden, soweit sie nicht bereits aufgrund der Verordnung vom 23. Oktober 2013[^5] über Informationssysteme im Bereich der Landwirtschaft registriert sind. Die zuständigen Stellen der Kantone leiten die Meldung dem Bundesamt für Landwirtschaft (BLW**)**weiter.[^6]
+<sup>1</sup> Betriebe, die in der Primärproduktion tätig sind, müssen ihre Aktivität der zuständigen Stelle des Kantons melden, soweit sie nicht bereits aufgrund der Verordnung vom 23. Oktober 2013[^7] über Informationssysteme im Bereich der Landwirtschaft registriert sind. Die zuständigen Stellen der Kantone leiten die Meldung dem Bundesamt für Landwirtschaft (BLW**)**weiter.[^8]
 
 <sup>2</sup>
 
 Die Meldepflicht nach Absatz 1 gilt nicht für Betriebe, die die folgenden Kriterien erfüllen:
 
-- a. die Betriebsfläche umfasst weniger als 1 ha landwirtschaftlicher Nutzfläche, 30 Aren an Spezialkulturen nach Artikel 15 der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^7] (LBV) und 10 Aren an geschützten Kulturen nach Artikel 14 Absatz 1 Buchstabe e LBV;
-- b. der Betrieb muss nicht nach Artikel 7, 18*a* oder 21 der Tierseuchenverordnung vom 27. Juni 1995[^8] registriert werden; und
-- c. der Betrieb gibt seine Primärprodukte in kleinen Mengen nur direkt oder über lokale Einzelhandelsbetriebe an Konsumentinnen und Konsumenten ab.[^9]
+- a. die Betriebsfläche umfasst weniger als 1 ha landwirtschaftlicher Nutzfläche, 30 Aren an Spezialkulturen nach Artikel 15 der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998[^9] (LBV) und 10 Aren an geschützten Kulturen nach Artikel 14 Absatz 1 Buchstabe e LBV;
+- b. der Betrieb muss nicht nach Artikel 7, 18*a* oder 21 der Tierseuchenverordnung vom 27. Juni 1995[^10] registriert werden; und
+- c. der Betrieb gibt seine Primärprodukte in kleinen Mengen nur direkt oder über lokale Einzelhandelsbetriebe an Konsumentinnen und Konsumenten ab.[^11]
 
-<sup>3</sup> Das BLW[^10] führt ein Register der gemeldeten Betriebe. Es erlässt zuhanden der Kantone Richtlinien über die Art der Erhebung der Daten.
+<sup>3</sup> Das BLW[^12] führt ein Register der gemeldeten Betriebe. Es erlässt zuhanden der Kantone Richtlinien über die Art der Erhebung der Daten.
 
 ###### Art. 4 Verpflichtungen der Betriebe
 
@@ -72,14 +82,14 @@ Sie müssen dafür sorgen, dass:
 
 - a. das Personal nicht akut an einer durch Lebensmittel übertragbaren Krankheit leidet;
 - b. das Personal in Bezug auf die Gesundheitsmassnahmen unterrichtet wird;
-- c. Kontaminationen durch Tiere, Schädlinge, Abfälle, schädliche Bestandteile der Luft, des Wassers und des Bodens sowie durch Rückstände von chemischen Stoffen und Verpackungsmaterial von Futtermitteln vermieden werden;
+- c.[^13] Kontaminationen durch Tiere, Schädlinge, Abfälle, schädliche Bestandteile der Luft, des Wassers und des Bodens, durch Rückstände von chemischen Stoffen, durch Dünger sowie durch Futtermittel und deren Verpackungsmaterial vermieden werden;
 - d. Primärprodukte so produziert, gelagert, behandelt und befördert werden, dass diese in ihrer hygienischen Qualität und Sauberkeit nicht beeinträchtigt werden;
 - e. Ergebnisse von Untersuchungen von Proben von pflanzlichem, tierischem und sonstigem Material, die für die Gesundheit von Mensch und Tier von Belang sind, berücksichtigt werden;
 - f. beim Einbringen neuer Tiere in einen Bestand besondere Sicherheitsvorkehrungen gegen Ansteckungen mit Krankheiten vorgesehen werden.
 
 <sup>4</sup>
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^11] legt Anforderungen fest an:
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^14] legt Anforderungen fest an:
 
 - a. die Produktion von einzelnen Primärprodukten;
 - b. die Rückverfolgbarkeit.
@@ -108,29 +118,29 @@ Wer feststellt oder Grund zur Annahme hat, dass er Primärprodukte abgegeben hat
 
 <sup>2</sup> Sie sorgen dafür, dass die Kontrollen der Primärproduktion nach dieser Verordnung in die Kontrollen nach der Landwirtschafts-, Tierseuchen- und Heilmittelgesetzgebung integriert werden.
 
-<sup>3</sup> und <sup>4</sup> ...[^12]
+<sup>3 und <sup>4</sup></sup> …[^15]
 
-###### Art. 8[^13] Anforderungen an die Kontrollen
+###### Art. 8[^16] Anforderungen an die Kontrollen
 
-<sup>1</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^14] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^15]
+<sup>1</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^17] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^18]
 
-<sup>1bis</sup> ...[^16]
+<sup>1bis</sup> …[^19]
 
-<sup>2</sup> Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrollieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^17] über was Verwaltungsstrafverfahren müssen sie in den Ausstand treten.
+<sup>2</sup> Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrollieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^20] über was Verwaltungsstrafverfahren müssen sie in den Ausstand treten.
 
 <sup>3</sup> Die zuständigen kantonalen Stellen ordnen angemessene Massnahmen an, wenn die Bestimmungen dieser Verordnung nicht beachtet werden.
 
-###### Art. 9[^18] Zuständigkeit der Bundesämter
+###### Art. 9[^21] Zuständigkeit der Bundesämter
 
-<sup>1</sup> Das BLW beaufsichtigt in Zusammenarbeit mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) den Vollzug der Vorschriften über die Primärproduktion in den Kantonen. Es kann nach Anhörung der zuständigen kantonalen Behörden Weisungen betreffend die Kontrolle erlassen. Vorbehalten bleibt Artikel 16 der Milchprüfungsverordnung vom 20. Oktober 2010[^19].[^20]
+<sup>1</sup> Das BLW beaufsichtigt in Zusammenarbeit mit dem Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) den Vollzug der Vorschriften über die Primärproduktion in den Kantonen. Das BLW und das BLV können nach Anhörung der zuständigen kantonalen Behörden Weisungen betreffend die Kontrolle erlassen. Vorbehalten bleibt Artikel 16 der Milchprüfungsverordnung vom 20. Oktober 2010[^22].[^23]
 
-<sup>2</sup> Das BLW erstellt gemeinsam mit dem BLV[^21] und nach Anhörung der zuständigen kantonalen Behörden einen mehrjährigen nationalen Kontrollplan.
+<sup>2</sup> Das BLW erstellt gemeinsam mit dem BLV[^24] und nach Anhörung der zuständigen kantonalen Behörden einen mehrjährigen nationalen Kontrollplan.
 
 ###### Art. 10 Notfallpläne
 
 <sup>1</sup>
 
-Das BLW erstellt gemeinsam mit dem BLV und nach Anhörung der zuständigen kantonalen Behörden sowie der Oberzolldirektion Notfallpläne für das Krisenmanagement. Diese enthalten insbesondere Informationen über:[^22]
+Das BLW erstellt gemeinsam mit dem BLV und nach Anhörung der zuständigen kantonalen Behörden sowie der Oberzolldirektion Notfallpläne für das Krisenmanagement. Diese enthalten insbesondere Informationen über:[^25]
 
 - a. die Amtsstellen und Organisationen, die zu beteiligen sind;
 - b. ihre Aufgaben im Krisenfall;
@@ -138,7 +148,7 @@ Das BLW erstellt gemeinsam mit dem BLV und nach Anhörung der zuständigen kanto
 
 <sup>2</sup> Die Notfallpläne werden im Bedarfsfall überarbeitet, insbesondere bei organisatorischen Änderungen in der zuständigen Behörde und anhand von Erkenntnissen, die unter anderem aus Übungen für den Krisenfall gewonnen werden.
 
-###### Art. 11[^23] Leitlinien für eine gute Verfahrenspraxis
+###### Art. 11[^26] Leitlinien für eine gute Verfahrenspraxis
 
 <sup>1</sup> Die Vertreterinnen und Vertreter aus den Bereichen der Primärproduktion können für die Betriebe Leitlinien für eine gute Verfahrenspraxis ausarbeiten.
 
@@ -147,7 +157,7 @@ Das BLW erstellt gemeinsam mit dem BLV und nach Anhörung der zuständigen kanto
 Das BLW genehmigt im Einvernehmen mit dem BLV die Leitlinien, wenn sie:
 
 - a. nach Absprache mit den betroffenen Kreisen ausgearbeitet worden sind;
-- b. die einschlägigen Verfahrensregeln des *Codex Alimentarius*[^24] einhalten;
+- b. die einschlägigen Verfahrensregeln des *Codex Alimentarius*[^27] einhalten;
 - c. in den genannten Sektoren durchführbar sind; und
 - d. im Rahmen der Bestimmungen nach den Artikeln 4−6 angewendet werden können.
 
@@ -162,24 +172,27 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 [^1]: SR 817.0
 [^2]: SR 910.1
 [^3]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^4]: Aufgehoben durch Ziff. II der V vom 29. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5169).
-[^5]: SR 919.117.71
-[^6]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^7]: SR 910.91
-[^8]: SR 916.401
-[^9]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^10]: Ausdruck gemäss Anhang 4 Ziff. 5 Abs. 1 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^12]: Aufgehoben durch Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^13]: Fassung gemäss Anhang 2 Ziff. 4 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-[^14]: SR 817.032
-[^15]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^16]: Eingefügt durch Anhang 3 Ziff. 3 der V vom 23. Okt. 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (AS 2013 3867). Aufgehoben durch Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^17]: SR 172.021
-[^18]: Fassung gemäss Ziff. I 11 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
-[^19]: SR 916.351.0
-[^20]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^21]: Ausdruck gemäss Anhang 4 Ziff. 5 Abs. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^22]: Fassung gemäss Ziff. I 11 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
-[^23]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^24]: www.fao.org/fao-who-codexalimentarius > Codex Texts > Codes of Practice > CXC 1-1969 General Principles of Food Hygiene, zuletzt geändert 2003 (nur auf Englisch, Französisch, Spanisch, Arabisch und Chinesisch verfügbar).
+[^4]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 638).
+[^5]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 638).
+[^6]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 638).
+[^7]: SR 919.117.71
+[^8]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^9]: SR 910.91
+[^10]: SR 916.401
+[^11]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^12]: Ausdruck gemäss Anhang 4 Ziff. 5 Abs. 1 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^13]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 638).
+[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^15]: Aufgehoben durch Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
+[^16]: Fassung gemäss Anhang 2 Ziff. 4 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+[^17]: SR 817.032
+[^18]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^19]: Eingefügt durch Anhang 3 Ziff. 3 der V vom 23. Okt. 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (AS 2013 3867). Aufgehoben durch Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
+[^20]: SR 172.021
+[^21]: Fassung gemäss Ziff. I 11 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+[^22]: SR 916.351.0
+[^23]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 638).
+[^24]: Ausdruck gemäss Anhang 4 Ziff. 5 Abs. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^25]: Fassung gemäss Ziff. I 11 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+[^26]: Fassung gemäss Anhang 4 Ziff. 5 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^27]: www.fao.org/fao-who-codexalimentarius > Codex Texts > Codes of Practice > CXC 1-1969 General Principles of Food Hygiene, zuletzt geändert 2003 (nur auf Englisch, Französisch, Spanisch, Arabisch und Chinesisch verfügbar).
