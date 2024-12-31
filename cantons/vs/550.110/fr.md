@@ -3,382 +3,202 @@ jurisdiction: "VS"
 number: "550.110"
 title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/244499/fr"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/3470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
-format: "pdf"
+format: "lexwork"
 ---
 
 550.110
 
-Ordonnance
-concernant le traitement, les frais et
-indemnités des membres du corps de la
-police cantonale
+Ordonnance<br>concernant le traitement, les frais et indemnités des membres du corps de la police cantonale
+
 (OTraPol)
-du 20.12.2017 (état 01.01.2023)
+
+du 20.12.2017 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 alinéa 2 de la Constitution cantonale (Cst. cant.);
+
 vu l'article 71 alinéa 1 lettres b et d de la loi sur la police cantonale du 11 novembre 2016 (LPol);
-vu l'article 89 de la loi sur l'organisation des Conseils et les rapports entre
-les pouvoirs du 28 mars 1996 (LOCRP);
+
+vu l'article 89 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
+
 sur la proposition du Département de la sécurité, des institutions et du sport,
-ordonne:1)
 
-1 Objet
-Art. 1
-La présente ordonnance définit le traitement, les frais et les indemnités des
-membres de la police cantonale.
-1
+ordonne:[^1]
 
-Sous réserve des dispositions spéciales de la présente ordonnance, la loi
-fixant le traitement des employés de l'Etat du Valais du 12 novembre 1982,
-l'ordonnance concernant le traitement des employés de l'Etat du Valais du
-10 juillet 1997, le règlement sur le temps de travail dans l'administration cantonale du 29 novembre 2011 et le règlement sur les indemnités de déplacements du 24 juin 2010 sont applicables par analogie.
-2
+# 1 Objet
 
-Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
-* Tableaux des modifications à la fin du document
-1)
+###### Art. 1
 
-1
+<sup>1</sup> La présente ordonnance définit le traitement, les frais et les indemnités des membres de la police cantonale.
 
-550.110
-2 Traitement
-Art. 2
+<sup>2</sup> Sous réserve des dispositions spéciales de la présente ordonnance, la loi fixant le traitement des employés de l'Etat du Valais du 12 novembre 1982, l'ordonnance concernant le traitement des employés de l'Etat du Valais du 10 juillet 1997, le règlement sur le temps de travail dans l'administration cantonale du 29 novembre 2011 et le règlement sur les indemnités de déplacements du 24 juin 2010 sont applicables par analogie.
 
-Traitement de base
+# 2 Traitement
 
-Le traitement de base est fixé dans le cadre de l'échelle des traitements de
-l'administration cantonale.
-1
+###### Art. 2 Traitement de base
 
-Art. 3
+<sup>1</sup> Le traitement de base est fixé dans le cadre de l'échelle des traitements de l'administration cantonale.
 
-Catégories de fonction
+###### Art. 3 Catégories de fonction
 
-Chaque fonction de la police cantonale est attribuée à l'une des six catégories de fonction suivantes:
-1
+<sup>1</sup> Chaque fonction de la police cantonale est attribuée à l'une des six catégories de fonction suivantes:
 
-a)
-b)
-c)
-d)
-e)
+- a) I officiers d'état-major;
+- b) II officiers;
+- c) III sous-officiers supérieurs;
+- d) IV agents et sous-officiers;
+- e) V aspirants.
 
-I officiers d'état-major;
-II officiers;
-III sous-officiers supérieurs;
-IV agents et sous-officiers;
-V aspirants.
+<sup>2</sup> Le profil de formation et le profil du poste sont définis par catégorie de fonction.
 
-Le profil de formation et le profil du poste sont définis par catégorie de
-fonction.
-2
+<sup>3</sup> Chaque catégorie de fonction s'inscrit dans un cadre salarial comprenant plusieurs classes de traitement.
 
-Chaque catégorie de fonction s'inscrit dans un cadre salarial comprenant
-plusieurs classes de traitement.
-3
+###### Art. 4 \* …
 
-Art. 4 *
+###### Art. 5 \* …
 
-…
+###### Art. 6 \* …
 
-Art. 5 *
+# 3 Frais et indemnités
 
-…
+###### Art. 7 Frais d'enquête
 
-Art. 6 *
+<sup>1</sup> Les membres de la police cantonale ont droit au remboursement intégral de tous les frais effectifs occasionnés par les investigations, recherches et interventions.
 
-…
+<sup>2</sup> Tout remboursement de frais ne pourra être porté en compte que s'il y a eu dépense effective et sur présentation de quittances ou pièces justificatives.
 
-3 Frais et indemnités
-Art. 7
+###### Art. 8 Indemnités de déplacements et d'hébergement
 
-Frais d'enquête
+<sup>1</sup> Une indemnité kilométrique est versée aux membres de la police cantonale qui utilisent leur véhicule privé pour des courses de service sur la base d'une autorisation.
 
-Les membres de la police cantonale ont droit au remboursement intégral
-de tous les frais effectifs occasionnés par les investigations, recherches et
-interventions.
-1
+<sup>2</sup> Le commandant fixe dans les instructions de service les modalités d'utilisation des véhicules de service et des véhicules privés.
 
-Tout remboursement de frais ne pourra être porté en compte que s'il y a eu
-dépense effective et sur présentation de quittances ou pièces justificatives.
-2
+<sup>3</sup> Les déplacements de service à l'étranger, y compris le transit, doivent être autorisés par le commandant. \*
 
-2
+<sup>4</sup> En dérogation de l’article 7 alinéa 2 du règlement sur les indemnités de déplacements, dans le cadre de missions opérationnelles particulières imposant le déplacement en train, le remboursement des frais peut être effectué sur la base des montants effectivement avancés. \*
 
-550.110
-Art. 8
+<sup>5</sup> Les dispositions contenues dans le règlement sur les indemnités de déplacements du 24 juin 2010 et son annexe (repas et hébergement) sont applicables.
 
-Indemnités de déplacements et d'hébergement
+###### Art. 9 Indemnités et compensation a) Généralités
 
-Une indemnité kilométrique est versée aux membres de la police cantonale
-qui utilisent leur véhicule privé pour des courses de service sur la base
-d'une autorisation.
-1
+<sup>1</sup> En application des articles 29 alinéa 5 et 29b alinéa 5 de l'ordonnance concernant le traitement des employés de l'Etat du Valais du 10 juillet 1997, les indemnités de nuit, de piquet, du dimanche et des jours fériés ainsi que les compensations en temps des membres de la police cantonale sont régies conformément aux articles 10 et 11 de la présente ordonnance.
 
-Le commandant fixe dans les instructions de service les modalités d'utilisation des véhicules de service et des véhicules privés.
-2
+<sup>2</sup> Le travail de nuit est celui qui se fait entre 20 heures et 6 heures, dès 18 heures le samedi, dimanche, veille de jour férié ou chômé et jour férié ou chômé.
 
-Les déplacements de service à l'étranger doivent être autorisés par le commandant.
-3
+<sup>3</sup> Le travail du dimanche est celui qui s'effectue entre le samedi ou veille de jour chômé ou férié à 18 heures et le lundi ou lendemain de jour férié ou chômé à 6 heures.
 
-Dans le cadre de missions particulières ordonnées par le commandant et
-fixées dans les instructions de service, le remboursement des frais de déplacements en train peut être effectué sur la base des montants effectivement
-avancés.
-4
+<sup>4</sup> Les collaborateurs de la police cantonale disposent de moyens de communication fournis par l'employeur dans le cadre du concept d'atteignabilité mis en place par le commandant. Cette disponibilité ne donne droit à aucune indemnité financière ni compensation en temps.
 
-Les dispositions contenues dans le règlement sur les indemnités de déplacements du 24 juin 2010 et son annexe (repas et hébergement) sont applicables.
-5
+<sup>5</sup> La simple réponse téléphonique à une sollicitation lors d'un service de piquet ne donne droit à aucune autre indemnité ni compensation en temps.
 
-Art. 9
+<sup>6</sup> Les collaborateurs qui interviennent en renfort d'un collègue de piquet ou lors d'une mobilisation non planifiée ordonnée par le commandant perçoivent également les indemnités et les compensations en temps comme s'ils assuraient le service de piquet.
 
-Indemnités et compensation
-a) Généralités
+###### Art. 10 b) Indemnités
 
-En application des articles 29 alinéa 5 et 29b alinéa 5 de l'ordonnance
-concernant le traitement des employés de l'Etat du Valais du 10 juillet 1997,
-les indemnités de nuit, de piquet, du dimanche et des jours fériés ainsi que
-les compensations en temps des membres de la police cantonale sont régies conformément aux articles 10 et 11 de la présente ordonnance.
-1
+<sup>1</sup> Le travail de nuit est indemnisé à hauteur de 7 francs de l'heure.
 
-Le travail de nuit est celui qui se fait entre 20 heures et 6 heures, dès 18
-heures le samedi, dimanche, veille de jour férié ou chômé et jour férié ou
-chômé.
-2
+<sup>2</sup> Le travail du dimanche est indemnisé à hauteur de 6 francs de l'heure.
 
-Le travail du dimanche est celui qui s'effectue entre le samedi ou veille de
-jour chômé ou férié à 18 heures et le lundi ou lendemain de jour férié ou
-chômé à 6 heures.
-3
+<sup>3</sup> Le cumul des indemnités pour service de nuit et du dimanche est autorisé.
 
-Les collaborateurs de la police cantonale disposent de moyens de communication fournis par l'employeur dans le cadre du concept d'atteignabilité mis
-en place par le commandant. Cette disponibilité ne donne droit à aucune indemnité financière ni compensation en temps.
-4
+<sup>4</sup> Pour le service de piquet, les membres de la police cantonale reçoivent une indemnité forfaitaire de 30 francs par jour de travail (y compris le dimanche, les jours fériés et chômés).
 
-La simple réponse téléphonique à une sollicitation lors d'un service de piquet ne donne droit à aucune autre indemnité ni compensation en temps.
-5
+<sup>5</sup> L'indemnité du service de piquet est également comptabilisée en cas d'intervention pour un engagement imprévisible pendant le service de piquet.
 
-3
+<sup>6</sup> En cas de service d'attente par jour entier (24 heures), à domicile ou dans les environs, l'indemnité est alors de 48 francs.
 
-550.110
-Les collaborateurs qui interviennent en renfort d'un collègue de piquet ou
-lors d'une mobilisation non planifiée ordonnée par le commandant perçoivent également les indemnités et les compensations en temps comme
-s'ils assuraient le service de piquet.
-6
+<sup>7</sup> Pour les heures isolées de piquet, l'indemnité est de 2 francs par heure.
 
-Art. 10
+###### Art. 11 c) Compensation - Heures supplémentaires
 
-b) Indemnités
+<sup>1</sup> Les heures supplémentaires effectuées durant un service planifié sont compensées à 100 pour-cent.
 
-1
+<sup>2</sup> Les heures effectuées (y compris le temps de déplacement) pour un engagement imprévisible lors d'un service de piquet sont compensées à 125 pour-cent en heures supplémentaires.
 
-Le travail de nuit est indemnisé à hauteur de 7 francs de l'heure.
+<sup>3</sup> Pour le travail de nuit, il est octroyé une compensation en temps de 25 pour-cent.
 
-2
+<sup>4</sup> Le cumul des heures compensées en temps à 25 pour-cent (interventions de nuit lors d'un service de piquet) n'est pas admis.
 
-Le travail du dimanche est indemnisé à hauteur de 6 francs de l'heure.
+<sup>5</sup> Si, exceptionnellement, l'organisation du service ne le permet pas, les heures non compensées seront indemnisées par l'attribution d'une indemnité complémentaire de 5 francs par heure générée.
 
-3
+###### Art. 12 Collation
 
-Le cumul des indemnités pour service de nuit et du dimanche est autorisé.
+<sup>1</sup> Pour tout travail d'équipe (tournus 24h/24) de plus de 5 heures consécutives, il est octroyé une indemnité de collation de 6 francs par agent.
 
-Pour le service de piquet, les membres de la police cantonale reçoivent
-une indemnité forfaitaire de 30 francs par jour de travail (y compris le dimanche, les jours fériés et chômés).
-4
+<sup>2</sup> Cette indemnité tombe en cas de ravitaillement organisé lors d'un engagement particulier.
 
-L'indemnité du service de piquet est également comptabilisée en cas d'intervention pour un engagement imprévisible pendant le service de piquet.
-5
+###### Art. 13 Déménagement
 
-En cas de service d'attente par jour entier (24 heures), à domicile ou dans
-les environs, l'indemnité est alors de 48 francs.
-6
+<sup>1</sup> Les frais de déménagement découlant d'un ordre de mutation sont à la charge de l'Etat.
 
-7
+<sup>2</sup> L'agent touche en outre une indemnité de 1'500 francs en compensation partielle des dépenses occasionnées pour l'aménagement du nouvel appartement.
 
-Pour les heures isolées de piquet, l'indemnité est de 2 francs par heure.
+###### Art. 14 Indemnité de logement
 
-Art. 11
+<sup>1</sup> Les agents dont le lieu de résidence est imposé peuvent demander une indemnité de logement de 700 francs par mois. \*
 
-c) Compensation - Heures supplémentaires
+<sup>2</sup> Dans tous les cas, seul le commandant est compétent pour l'octroi de cette indemnité dont les modalités sont définies dans une instruction de service. \*
 
-Les heures supplémentaires effectuées durant un service planifié sont
-compensées à 100 pour-cent.
-1
+###### Art. 14a \* Indemnité pour les chiens de police
 
-Les heures effectuées (y compris le temps de déplacement) pour un engagement imprévisible lors d'un service de piquet sont compensées à 125
-pour-cent en heures supplémentaires.
-2
+<sup>1</sup> L'Etat verse au conducteur de chien de police, dès l'acquisition de son animal et jusqu'à la retraite de ce dernier, un montant trimestriel forfaitaire de 1'000 francs. Ce montant est octroyé pour l'alimentation de son animal ainsi que pour l'achat et l'entretien des niches et cages nécessaires pour le transport à titre privé. \*
 
-Pour le travail de nuit, il est octroyé une compensation en temps de 25
-pour-cent.
-3
+###### Art. 14b \* Indemnité d’habillement pour les missions de protection rapprochée
 
-Le cumul des heures compensées en temps à 25 pour-cent (interventions
-de nuit lors d'un service de piquet) n'est pas admis.
-4
+<sup>1</sup> Les agents qui sont appelés à effectuer des missions de protection rapprochée et qui doivent s’équiper à titre personnel de pièces d’habillement spécifiques reçoivent une indemnité annuelle maximale de 300 francs.
 
-Si, exceptionnellement, l'organisation du service ne le permet pas, les
-heures non compensées seront indemnisées par l'attribution d'une indemnité complémentaire de 5 francs par heure générée.
-5
+<sup>2</sup> Dans tous les cas, seul le commandant est compétent pour l'octroi de cette indemnité dont les modalités sont définies dans une instruction de service.
 
-4
+###### Art. 15 Décomptes et contrôles
 
-550.110
-Art. 12
+<sup>1</sup> Le bien-fondé des frais et indemnités prévus dans la présente ordonnance est examiné par les supérieurs hiérarchiques et les pièces justificatives contrôlées et archivées. Les listes de frais et récapitulatifs sont transmises mensuellement à la section administration générale.
 
-Collation
+<sup>2</sup> Dans les cas particuliers où la présentation d'une quittance fait défaut ou s'avère difficile à produire, l'agent établira une note explicative où seront inscrits la date, les motifs, le montant de la dépense ainsi que la raison pour laquelle la quittance n'a pas pu être produite. Cette note est visée et archivée par le supérieur hiérarchique.
 
-Pour tout travail d'équipe (tournus 24h/24) de plus de 5 heures consécutives, il est octroyé une indemnité de collation de 6 francs par agent.
-1
+###### Art. 16 Réadaptation des indemnités
 
-Cette indemnité tombe en cas de ravitaillement organisé lors d'un engagement particulier.
-2
+<sup>1</sup> Les indemnités prévues dans la présente ordonnance seront réadaptées en même temps que celles des autres employés d'Etat.
 
-Art. 13
+###### Art. 17 Recours
 
-Déménagement
+<sup>1</sup> Les décisions prises par le commandant en application de la présente ordonnance peuvent faire l'objet d'un recours administratif auprès du Conseil d'Etat.
 
-Les frais de déménagement découlant d'un ordre de mutation sont à la
-charge de l'Etat.
-1
+RCV BO/Abl. 52/2017
 
-L'agent touche en outre une indemnité de 1'500 francs en compensation
-partielle des dépenses occasionnées pour l'aménagement du nouvel appartement.
-2
+# Tableau des modifications par date de décision
 
-Art. 14
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 20.12.2017 | 01.01.2018 | Acte législatif | première version | BO/Abl. 52/2017 |
+| 02.09.2020 | 01.10.2019 | Art. 14a | introduit | RO/AGS 2020-063 |
+| 30.11.2022 | 01.01.2023 | Art. 4 | abrogé | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 5 | abrogé | RO/AGS 2022-090 |
+| 30.11.2022 | 01.01.2023 | Art. 6 | abrogé | RO/AGS 2022-090 |
+| 12.03.2025 | 01.01.2025 | Art. 8 al. 3 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 8 al. 4 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14 al. 1 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14 al. 2 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14a al. 1 | modifié | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14b | introduit | RO/AGS 2025-036 |
 
-Indemnité de logement
+# Tableau des modifications par disposition
 
-Les agents dont le lieu de résidence est imposé peuvent demander une indemnité annuelle de logement. Le calcul de cette indemnité correspond à la
-différence entre le 13 pour-cent du salaire brut de l'année précédente et le
-montant du loyer moyen d'un appartement correspondant à la situation privée du collaborateur concerné.
-1
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 20.12.2017 | 01.01.2018 | première version | BO/Abl. 52/2017 |
+| Art. 4 | 30.11.2022 | 01.01.2023 | abrogé | RO/AGS 2022-090 |
+| Art. 5 | 30.11.2022 | 01.01.2023 | abrogé | RO/AGS 2022-090 |
+| Art. 6 | 30.11.2022 | 01.01.2023 | abrogé | RO/AGS 2022-090 |
+| Art. 8 al. 3 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
+| Art. 8 al. 4 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
+| Art. 14 al. 1 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
+| Art. 14 al. 2 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
+| Art. 14a | 02.09.2020 | 01.10.2019 | introduit | RO/AGS 2020-063 |
+| Art. 14a al. 1 | 12.03.2025 | 01.01.2025 | modifié | RO/AGS 2025-036 |
+| Art. 14b | 12.03.2025 | 01.01.2025 | introduit | RO/AGS 2025-036 |
 
-Dans tous les cas, seul le commandant est compétent pour l'octroi de cette
-indemnité.
-2
-
-Art. 14a * Indemnité pour les chiens de police
-L'Etat verse au conducteur de chien de police, dès l'acquisition de son animal et jusqu'à la retraite de ce dernier, un montant trimestriel forfaitaire de
-700 francs pour l'alimentation de son animal.
-1
-
-Art. 15
-
-Décomptes et contrôles
-
-Le bien-fondé des frais et indemnités prévus dans la présente ordonnance
-est examiné par les supérieurs hiérarchiques et les pièces justificatives
-contrôlées et archivées. Les listes de frais et récapitulatifs sont transmises
-mensuellement à la section administration générale.
-1
-
-5
-
-550.110
-Dans les cas particuliers où la présentation d'une quittance fait défaut ou
-s'avère difficile à produire, l'agent établira une note explicative où seront inscrits la date, les motifs, le montant de la dépense ainsi que la raison pour laquelle la quittance n'a pas pu être produite. Cette note est visée et archivée
-par le supérieur hiérarchique.
-2
-
-Art. 16
-
-Réadaptation des indemnités
-
-Les indemnités prévues dans la présente ordonnance seront réadaptées
-en même temps que celles des autres employés d'Etat.
-1
-
-Art. 17
-
-Recours
-
-Les décisions prises par le commandant en application de la présente ordonnance peuvent faire l'objet d'un recours administratif auprès du Conseil
-d'Etat.
-1
-
-6
-
-550.110
-
-Tableau des modifications par date de décision
-Adoption
-20.12.2017
-02.09.2020
-30.11.2022
-30.11.2022
-30.11.2022
-
-Entrée en vigueur
-01.01.2018
-01.10.2019
-01.01.2023
-01.01.2023
-01.01.2023
-
-Elément
-Acte législatif
-Art. 14a
-Art. 4
-Art. 5
-Art. 6
-
-Modification
-première version
-introduit
-abrogé
-abrogé
-abrogé
-
-Source publication
-BO/Abl. 52/2017
-RO/AGS 2020-063
-RO/AGS 2022-090
-RO/AGS 2022-090
-RO/AGS 2022-090
-
-7
-
-550.110
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 4
-Art. 5
-Art. 6
-Art. 14a
-
-8
-
-Adoption
-20.12.2017
-30.11.2022
-30.11.2022
-30.11.2022
-02.09.2020
-
-Entrée en vigueur
-01.01.2018
-01.01.2023
-01.01.2023
-01.01.2023
-01.10.2019
-
-Modification
-première version
-abrogé
-abrogé
-abrogé
-introduit
-
-Source publication
-BO/Abl. 52/2017
-RO/AGS 2022-090
-RO/AGS 2022-090
-RO/AGS 2022-090
-RO/AGS 2020-063
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
