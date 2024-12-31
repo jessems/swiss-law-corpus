@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "836.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/836.1-111.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/836.1-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,21 +42,21 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 ###### § 4 Höhe der Familienzulagen
 
-<sup>1</sup> Die Mindesthöhe der Kinderzulage beträgt monatlich Fr. 200 bis zum Ende des Monates, in welchem das Kind das zwölfte Altersjahr vollendet, danach monatlich Fr. 250.
+<sup>1</sup> Die Mindesthöhe der Kinderzulage beträgt monatlich Fr. 215[^9] bis zum Ende des Monates, in welchem das Kind das zwölfte Altersjahr vollendet, danach monatlich Fr. 268[^9].
 
-<sup>2</sup> Die Mindesthöhe der Ausbildungszulage beträgt monatlich Fr. 250.
+<sup>2</sup> Die Mindesthöhe der Ausbildungszulage beträgt monatlich Fr. 268[^9].
 
 <sup>3</sup> Der Regierungsrat passt die Mindestansätze der Teuerung an. Art. 5 Abs. 3 FamZG gilt sinngemäss.
 
-# B. Familienzulagen für Erwerbstätige[^9]
+# B. Familienzulagen für Erwerbstätige[^10]
 
-###### § 5[^9] Finanzierung
+###### § 5[^10] Finanzierung
 
 <sup>1</sup> Die Familienzulagen für Erwerbstätige und die Verwaltungskosten werden durch Beiträge der Arbeitgebenden, der Arbeitnehmenden nicht beitragspflichtiger Arbeitgebender und der Selbstständigerwerbenden finanziert.
 
-<sup>2</sup> Jede Familienausgleichskasse legt die Höhe der Beitragssätze fest. Sie berücksichtigt dabei ihren Bedarf für die Familienzulagen, die Deckung der Verwaltungskosten, die Äufnung der Schwankungsreserve und den Lastenausgleich.[^10]
+<sup>2</sup> Jede Familienausgleichskasse legt die Höhe der Beitragssätze fest. Sie berücksichtigt dabei ihren Bedarf für die Familienzulagen, die Deckung der Verwaltungskosten, die Äufnung der Schwankungsreserve und den Lastenausgleich.[^11]
 
-###### § 6[^9] Pflichten
+###### § 6[^10] Pflichten
 
 <sup>1</sup> Jede Familienausgleichskasse informiert die Erwerbstätigen direkt oder durch die angeschlossenen Arbeitgebenden über ihren Anspruch auf Zulagen.
 
@@ -66,19 +66,19 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 <sup>4</sup> Sie leiten Meldungen, die ihren Anspruch beeinflussen können, unverzüglich an die Familienausgleichskasse weiter.
 
-###### § 7[^9] Geltendmachung der Zulagen
+###### § 7[^10] Geltendmachung der Zulagen
 
 <sup>1</sup> Die Erwerbstätigen beantragen die Ausrichtung von Zulagen bei der zuständigen Familienausgleichskasse. Für Arbeitnehmende kann der Antrag durch ihre Arbeitgebenden gestellt werden.
 
 <sup>2</sup> Die Erwerbstätigen teilen der Familienausgleichskasse unverzüglich jede Veränderung mit, die ihren Anspruch beeinflussen könnte. Die Arbeitnehmenden können diese Mitteilung gegenüber den Arbeitgebenden vornehmen.
 
-###### § 7a[^11] Lastenausgleich – a. Grundsatz
+###### § 7a[^12] Lastenausgleich – a. Grundsatz
 
 <sup>1</sup> Die unterschiedlichen Lasten der Familienausgleichskassen aus den Zulagenzahlungen für Arbeitnehmende werden durch die Zahlung von Ausgleichsabgaben und den Bezug von Ausgleichsbeiträgen teilweise ausgeglichen (teilweiser Lastenausgleich).
 
 <sup>2</sup> Der Lastenausgleich erfolgt für jedes Kalenderjahr. Die Summe der Ausgleichsabgaben entspricht der Summe der Ausgleichsbeiträge.
 
-###### § 7b[^11] b. Risikosatz
+###### § 7b[^12] b. Risikosatz
 
 <sup>1</sup> Der Risikosatz einer Familienausgleichskasse ergibt sich aus dem Verhältnis zwischen den von ihr jährlich im gesetzlichen Umfang an Arbeitnehmende ausgerichteten Familienzulagen und den AHV-pflichtigen Einkommen der Arbeitnehmenden.
 
@@ -86,7 +86,7 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 <sup>3</sup> Der um 5% erhöhte durchschnittliche Risikosatz bildet den oberen massgebenden Risikosatz. Der um 5% verringerte durchschnittliche Risikosatz bildet den unteren massgebenden Risikosatz.
 
-###### § 7c[^11] c. Ausgleichsabgabe
+###### § 7c[^12] c. Ausgleichsabgabe
 
 <sup>1</sup> Unterschreitet der Risikosatz einer Familienausgleichskasse den unteren massgebenden Risikosatz, entrichtet sie eine Ausgleichsabgabe.
 
@@ -94,7 +94,7 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 <sup>3</sup> Die nach Abs. 2 berechnete Ausgleichsabgabe verringert sich, wenn die Summe aller Ausgleichsabgaben die Summe aller Ausgleichsbeiträge übersteigt. Die Ausgleichsabgabe wird im Verhältnis der Summe aller Ausgleichsbeiträge zur Summe aller Ausgleichsabgaben gekürzt.
 
-###### § 7d[^11] d. Ausgleichsbeitrag
+###### § 7d[^12] d. Ausgleichsbeitrag
 
 <sup>1</sup> Überschreitet der Risikosatz einer Familienausgleichskasse den oberen massgebenden Risikosatz, erhält sie einen Ausgleichsbeitrag.
 
@@ -102,7 +102,7 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 <sup>3</sup> Der nach Abs. 2 berechnete Ausgleichsbeitrag verringert sich, wenn die Summe aller Ausgleichsbeiträge die Summe aller Ausgleichsabgaben übersteigt. Der Ausgleichsbeitrag wird im Verhältnis der Summe aller Ausgleichsabgaben zur Summe aller Ausgleichsbeiträge gekürzt.
 
-###### § 7e[^11] e. Verfahren
+###### § 7e[^12] e. Verfahren
 
 <sup>1</sup> Die Direktion ist zuständig für den Lastenausgleich. Sie erhebt die Ausgleichsabgaben und richtet die Ausgleichsbeiträge gestützt auf die Zahlen des Vorjahres aus.
 
@@ -115,7 +115,7 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 <sup>1</sup> Nichterwerbstätige beantragen die Ausrichtung von Zulagen bei der nach § 20 zuständigen Familienausgleichskasse jeweils für längstens zwölf Monate. Sie legen die für die Prüfung der Berechtigung notwendigen Unterlagen bei, insbesondere:
 
 - a. die in den vorangehenden zwölf Monaten zuletzt eingereichte Steuererklärung,
-- b. eine Bescheinigung der zuständigen Gemeinde, dass keine Ergänzungsleistungen im Sinne des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 (ELG)[^12] bezogen werden.
+- b. eine Bescheinigung der zuständigen Gemeinde, dass keine Ergänzungsleistungen im Sinne des Bundesgesetzes über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 6. Oktober 2006 (ELG)[^13] bezogen werden.
 
 <sup>2</sup> Zuständige Gemeinde gemäss Abs. 1 lit. b ist jene Gemeinde, die für die Ausrichtung der Ergänzungsleistungen zuständig wäre.
 
@@ -129,17 +129,17 @@ Die Direktion ist zuständig für den Abschluss von Vereinbarungen im Sinne von 
 
 Der Kanton finanziert die Familienzulagen für Nichterwerbstätige.
 
-###### § 10[^13]
+###### § 10[^14]
 
 # D. Durchführungsorgane
 
 ###### § 11 Anmeldung
 
-Familienausgleichskassen nach Art. 14 Bst.[^9] c FamZG melden sich bei der Direktion an.
+Familienausgleichskassen nach Art. 14 Bst.[^10] c FamZG melden sich bei der Direktion an.
 
 ###### § 12 Anerkennung
 
-<sup>1</sup> Als Durchführungsorgane nach Art. 14 Bst.[^9] a FamZG werden Familienausgleichskassen anerkannt, wenn sie
+<sup>1</sup> Als Durchführungsorgane nach Art. 14 Bst.[^10] a FamZG werden Familienausgleichskassen anerkannt, wenn sie
 
 - a. von einer Arbeitgeberorganisation getragen werden,
 - b. mindestens 500 Arbeitnehmende umfassen,
@@ -151,7 +151,7 @@ Familienausgleichskassen nach Art. 14 Bst.[^9] c FamZG melden sich bei der Direk
 
 ###### § 13 Kantonale Kasse – a. Rechtsnatur
 
-Die kantonale Familienausgleichskasse nach Art. 14 Bst.[^9] b FamZG ist eine öffentlich-rechtliche Anstalt des Kantons mit eigener Rechtspersönlichkeit.
+Die kantonale Familienausgleichskasse nach Art. 14 Bst.[^10] b FamZG ist eine öffentlich-rechtliche Anstalt des Kantons mit eigener Rechtspersönlichkeit.
 
 ###### § 14 b. Führung
 
@@ -159,9 +159,9 @@ Die kantonale Familienausgleichskasse nach Art. 14 Bst.[^9] b FamZG ist eine öf
 
 <sup>2</sup> Die zuständigen Organe der SVA Zürich handeln bei der Erfüllung der Aufgaben aus diesem Gesetz als Organe und unter dem Namen der kantonalen Familienausgleichskasse.
 
-<sup>3</sup> Die §§ 2–13 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 20. Februar 1994 (EG AHVG/IVG)[^14] werden sinngemäss angewendet, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält.
+<sup>3</sup> Die §§ 2–13 des Einführungsgesetzes zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung vom 20. Februar 1994 (EG AHVG/IVG)[^15] werden sinngemäss angewendet, soweit das vorliegende Gesetz keine besonderen Bestimmungen enthält.
 
-###### § 15[^9] c. Beitragssätze
+###### § 15[^10] c. Beitragssätze
 
 Der Aufsichtsrat legt die Beitragssätze fest.
 
@@ -210,7 +210,7 @@ Die Familienausgleichskassen können die Festsetzung und Auszahlung der Zulagen 
 
 <sup>1</sup> Der Anschluss an eine Familienausgleichskasse richtet sich nach der bereits bestehenden Mitgliedschaft bei der AHV-Ausgleichskasse.
 
-<sup>2</sup> Gehören Arbeitgebende, Arbeitnehmende nicht beitragspflichtiger Arbeitgebender oder Selbstständigerwerbende einem Verband an, der eine Familienausgleichskasse nach Art. 14 Bst. a FamZG führt, schliessen sie sich in der Regel dieser Kasse an.[^9]
+<sup>2</sup> Gehören Arbeitgebende, Arbeitnehmende nicht beitragspflichtiger Arbeitgebender oder Selbstständigerwerbende einem Verband an, der eine Familienausgleichskasse nach Art. 14 Bst. a FamZG führt, schliessen sie sich in der Regel dieser Kasse an.[^10]
 
 ###### § 21 Aufsicht
 
@@ -266,9 +266,9 @@ Das Kinderzulagengesetz (KZG) vom 8. Juni 1958 wird aufgehoben.
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 1998[^15]: . . .[^16]
-- b. Gesetz über das Sozialversicherungsgericht vom 7. März 1993[^17]: . . .[^16]
-- c. Landwirtschaftsgesetz (LG) vom 2. September 1979[^18]: . . .[^16]
+- a. Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 27. September 1998[^16]: . . .[^17]
+- b. Gesetz über das Sozialversicherungsgericht vom 7. März 1993[^18]: . . .[^17]
+- c. Landwirtschaftsgesetz (LG) vom 2. September 1979[^19]: . . .[^17]
 
 ###### § 28 Übergangsbestimmung
 
@@ -284,13 +284,14 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^6]: SR 831.10.
 [^7]: SR 836.2.
 [^8]: SR 836.21.
-[^9]: Fassung gemäss G vom 3. September 2012 (OS 67, 636; ABl 2012, 154). In Kraft seit 1. Januar 2013.
-[^10]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 334; ABl 2018-12-21). In Kraft seit 1. Januar 2021.
-[^11]: Eingefügt durch G vom 13. Januar 2020 (OS 75, 334; ABl 2018-12-21). In Kraft seit 1. Januar 2021.
-[^12]: SR 831.30.
-[^13]: Aufgehoben durch G vom 3. September 2012 (OS 67, 636; ABl 2012, 154). In Kraft seit 1. Januar 2013.
-[^14]: LS 831.1.
-[^15]: LS 177.10.
-[^16]: Text siehe OS 64, 142.
-[^17]: LS 212.81.
-[^18]: LS 910.1.
+[^9]: Fassung gemäss RRB vom 23. Oktober 2024 (ABl 2024-11-01). In Kraft seit 1. Januar 2025.
+[^10]: Fassung gemäss G vom 3. September 2012 (OS 67, 636; ABl 2012, 154). In Kraft seit 1. Januar 2013.
+[^11]: Fassung gemäss G vom 13. Januar 2020 (OS 75, 334; ABl 2018-12-21). In Kraft seit 1. Januar 2021.
+[^12]: Eingefügt durch G vom 13. Januar 2020 (OS 75, 334; ABl 2018-12-21). In Kraft seit 1. Januar 2021.
+[^13]: SR 831.30.
+[^14]: Aufgehoben durch G vom 3. September 2012 (OS 67, 636; ABl 2012, 154). In Kraft seit 1. Januar 2013.
+[^15]: LS 831.1.
+[^16]: LS 177.10.
+[^17]: Text siehe OS 64, 142.
+[^18]: LS 212.81.
+[^19]: LS 910.1.
