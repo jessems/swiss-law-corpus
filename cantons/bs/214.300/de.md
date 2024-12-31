@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.300"
 title: "Geoinformationsgesetz"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.300/versions/2612/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.300/versions/6465/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3680"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geoinformationsgesetz
 
 (KGeoIG)
 
-Vom 16. November 2011 (Stand 1. September 2012)
+Vom 16. November 2011 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -112,7 +112,7 @@ beschliesst:
 
 <sup>2</sup> Bevor die Gemeinde die Geodaten gemäss § 3 lit. b mittels direktem elektronischen Zugriff als öffentlich zugänglich erklärt, prüft sie die daraus entstehenden möglichen Auswirkungen auf die betroffenen Personen.
 
-<sup>3</sup> Werden die Geodaten gemäss § 3 mit Downloaddienst zugänglich gemacht, ist eine Vorabkontrolle durch die Beauftragte oder den Beauftragten für den Datenschutz gemäss § 13 des Informations- und Datenschutzgesetzes vom 9. Juni 2010 erforderlich.
+<sup>3</sup> Werden die Geodaten gemäss § 3 mit Downloaddienst zugänglich gemacht, ist vorab die oder der Datenschutzbeauftragte gemäss § 13 des Informations- und Datenschutzgesetzes (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010[^3] zu konsultieren. \*
 
 ###### § 13 Nutzung
 
@@ -123,7 +123,7 @@ beschliesst:
 - c) das Anbringen von Quellenangaben und Warnhinweisen;
 - d) eine allfällig erforderliche Einwilligung für Zugang, Nutzung und Weitergabe.
 
-<sup>2</sup> Die Einwilligung wird unter Beachtung des Informations- und Datenschutzgesetzes vom 9. Juni 2010[^3] von der zuständigen Stelle erteilt durch Verfügung, Vertrag oder organisatorische oder technische Zugangskontrollen.
+<sup>2</sup> Die Einwilligung wird unter Beachtung des Informations- und Datenschutzgesetzes vom 9. Juni 2010[^4] von der zuständigen Stelle erteilt durch Verfügung, Vertrag oder organisatorische oder technische Zugangskontrollen.
 
 ###### § 14 Geodienste
 
@@ -218,13 +218,13 @@ beschliesst:
 
 ###### § 25
 
-<sup>1</sup> Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911[^4] wird wie folgt geändert:[^5]
+<sup>1</sup> Das Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 27. April 1911[^5] wird wie folgt geändert:[^6]
 
 <sup>2</sup> Das Gesetz betreffend Grundbuchverwaltung und Vermessungswesen vom 11. April 1929 wird aufgehoben.
 
-Schlussbestimmung
+*Schlussbestimmung*
 
-Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft und der Genehmigung durch den Bund[^6] den Zeitpunkt der Wirksamkeit.[^7]
+Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft und der Genehmigung durch den Bund[^7] den Zeitpunkt der Wirksamkeit.[^8]
 
 KB 19.11.2011
 
@@ -233,17 +233,20 @@ KB 19.11.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 16.11.2011 | 01.09.2012 | Erlass | Erstfassung | KB 19.11.2011 |
+| 20.10.2022 | 01.01.2025 | § 12 Abs. 3 | geändert | KB 26.10.2022 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.11.2011 | 01.09.2012 | Erstfassung | KB 19.11.2011 |
+| § 12 Abs. 3 | 20.10.2022 | 01.01.2025 | geändert | KB 26.10.2022 |
 
 [^1]: SG 111.100.
 [^2]: SR 510.62.
-[^3]: SG 153.260.
-[^4]: SG 211.100.
-[^5]: § 25 Abs. 1: Diese Änderungen werden hier nicht abgedruckt.
-[^6]: Das Gesetz bedarf gemäss Schreiben des Bundesamtes für Landestopografie keiner Genehmigung.
-[^7]: Wirksam seit 1. 9. 2012.
+[^3]: SG 153.260
+[^4]: SG 153.260.
+[^5]: SG 211.100.
+[^6]: § 25 Abs. 1: Diese Änderungen werden hier nicht abgedruckt.
+[^7]: Das Gesetz bedarf gemäss Schreiben des Bundesamtes für Landestopografie keiner Genehmigung.
+[^8]: Wirksam seit 1. 9. 2012.
