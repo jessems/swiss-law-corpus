@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "742.144"
-title: "Regierungsratsbeschlussüber die Festlegung der Referenztarife für das Jahr 2024 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
+title: "Regierungsratsbeschluss über die Festlegung der Referenztarife für das Jahr 2025 für stationäre Behandlungen im Rahmen der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235704/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13543"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 742.144
 Regierungsratsbeschluss
 über die Festlegung der Referenztarife für das Jahr
-2024 für stationäre Behandlungen im Rahmen der
+2025 für stationäre Behandlungen im Rahmen der
 obligatorischen Krankenpflegeversicherung
-vom 12. Dezember 2023 (Stand 1. Januar 2024)
+vom 10. Dezember 2024 (Stand 1. Januar 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 41 des Bundesgesetzes vom 18. März 1994 über die
@@ -34,11 +34,11 @@ Für den Bereich der erweiterten Grundversorgung Akutsomatik gilt eine Referenzb
 1
 
 Für den Bereich der spezialisierten Zentrumsleistungen Akutsomatik
-gilt eine Referenzbaserate in der Höhe von 9‘800 Franken (SwissDRG,
+gilt eine Referenzbaserate in der Höhe von 10'090 Franken (SwissDRG,
 CW 1.0).
 2
 
-Für den Bereich der spezialisierten universitären Leistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von 10'650 Franken
+Für den Bereich der spezialisierten universitären Leistungen Akutsomatik gilt eine Referenzbaserate in der Höhe von 11'150 Franken
 (SwissDRG, CW 1.0).
 3
 
@@ -67,7 +67,7 @@ Höhe von 593 Franken (ST Reha, CW 1.0).
 Ziff. 3
 1
 
-Die Referenztarife gelten ab 1. Januar 2024.
+Die Referenztarife gelten ab 1. Januar 2025.
 
 Ziff. 4
 Der Regierungsrat behält sich vor, bei wesentlichen Änderungen, insbesondere bei endgültig genehmigten oder festgesetzten Tarifen, die
@@ -93,15 +93,15 @@ Element
 
 Fundstelle
 
-12.12.2023
+10.12.2024
 
-01.01.2024
+01.01.2025
 
 Erlass
 
 Erstfassung
 
-2024-004
+2024-047
 
 3
 
@@ -120,12 +120,12 @@ Fundstelle
 
 Erlass
 
-12.12.2023
+10.12.2024
 
-01.01.2024
+01.01.2025
 
 Erstfassung
 
-2024-004
+2024-047
 
 4
