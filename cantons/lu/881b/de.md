@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "881b"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/237192/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249281/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11799"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 881b
 Verordnung
 über die Vergütung von Krankheits- und
 Behinderungskosten bei den Ergänzungsleistungen
-vom 3. Dezember 2010 (Stand 1. Januar 2019)
+vom 3. Dezember 2010 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 6 Absatz 2 des Gesetzes über die Ergänzungsleistungen zur AHV/IV vom
@@ -240,9 +240,9 @@ Nr. 881b
 
 § 12
 
-Vorübergehender Aufenthalt in einem Spital oder Pflegeheim
-Kosten für ärztlich angeordnete Aufenthalte von weniger als zwei Monaten in einem
-Spital oder Pflegeheim gemäss Spital- oder Pflegeheimliste eines Kantons werden vergütet.
+Vorübergehender Aufenthalt in einem Spital oder Heim *
+Kosten für vorübergehende Aufenthalte von bis zu drei Monaten in einem Spital oder
+Heim werden vergütet. *
 1
 
 2
@@ -287,6 +287,14 @@ Tage pro Kalenderjahr und zu maximal 100 Franken pro Tag vergütet.
 Von der Vergütung werden ein angemessener Betrag für den Lebensunterhalt in Form
 der Beträge für die Verpflegung nach Artikel 11 Absatz 2 AHVV sowie allfällige Leistungen Dritter abgezogen.
 
+§ 15
+
+Hilfe, Pflege und Betreuung zu Hause
+Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder
+Krankheit notwendig sind und von öffentlichen oder gemeinnützigen Trägern erbracht
+werden, werden vergütet. *
+1
+
 7
 8
 9
@@ -298,14 +306,6 @@ SR 832.112.31
 6
 
 Nr. 881b
-
-§ 15
-
-Hilfe, Pflege und Betreuung zu Hause
-Kosten für Hilfe, Pflege und Betreuung, die infolge Alter, Invalidität, Unfall oder
-Krankheit notwendig sind und von öffentlichen oder gemeinnützigen Trägern erbracht
-werden, werden vergütet. *
-1
 
 1bis
 
@@ -412,8 +412,7 @@ Leistungen Dritter abgezogen. *
 2
 
 Keine Kosten werden vergütet bei
-a.
-Beschäftigung mit einer Entlöhnung in Geld von über 50 Franken pro Monat,
+a. * Beschäftigung mit einer Entlöhnung in Geld von über 200 Franken pro Monat,
 b.
 in Heimen oder Spitälern lebenden Personen nach Artikel 10 Absatz 2 ELG.
 
@@ -549,12 +548,15 @@ Erlass
 § 10 Abs. 3
 § 10 Abs. 4
 § 10 Abs. 5
+§ 12
+§ 12 Abs. 1
 § 15 Abs. 1
 § 15 Abs. 1bis
 § 15 Abs. 4
 § 15 Abs. 5
 § 17 Abs. 2bis
 § 18 Abs. 1bis
+§ 18 Abs. 2, a.
 § 19 Abs. 1
 
 Beschlussdatum
@@ -566,12 +568,15 @@ Beschlussdatum
 20.11.2018
 10.11.2015
 20.11.2018
+26.11.2024
+26.11.2024
 10.11.2015
 10.11.2015
 10.11.2015
 20.11.2018
 10.11.2015
 10.11.2015
+26.11.2024
 20.11.2018
 
 Inkrafttreten
@@ -583,12 +588,15 @@ Inkrafttreten
 01.01.2019
 01.01.2016
 01.01.2019
+01.01.2025
+01.01.2025
 01.01.2016
 01.01.2016
 01.01.2016
 01.01.2019
 01.01.2016
 01.01.2016
+01.01.2025
 01.01.2019
 
 Änderung
@@ -600,12 +608,15 @@ geändert
 geändert
 geändert
 geändert
+Titel geändert
+geändert
 geändert
 eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 
 Fundstelle G
@@ -617,12 +628,15 @@ G 2015 321
 G 2018-090
 G 2015 321
 G 2018-090
+G 2024-087
+G 2024-087
 G 2015 321
 G 2015 321
 G 2015 321
 G 2018-090
 G 2015 321
 G 2015 321
+G 2024-087
 G 2018-090
 
 Nr. 881b
@@ -646,6 +660,9 @@ Beschlussdatum
 20.11.2018
 20.11.2018
 20.11.2018
+26.11.2024
+26.11.2024
+26.11.2024
 
 Inkrafttreten
 01.01.2011
@@ -663,6 +680,9 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -680,6 +700,9 @@ Erlass
 § 10 Abs. 5
 § 15 Abs. 5
 § 19 Abs. 1
+§ 12
+§ 12 Abs. 1
+§ 18 Abs. 2, a.
 
 Änderung
 Erstfassung
@@ -695,6 +718,9 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 
@@ -714,6 +740,9 @@ G 2018-090
 G 2018-090
 G 2018-090
 G 2018-090
+G 2024-087
+G 2024-087
+G 2024-087
 
 Nr. 881b-A1
 
