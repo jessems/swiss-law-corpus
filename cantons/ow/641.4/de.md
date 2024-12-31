@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.4"
 title: "Steuergesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/236830/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13477"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 641.4
 Steuergesetz
 (StG)
-vom 30. Oktober 1994 (Stand 1. Januar 2024)
+vom 30. Oktober 1994 (Stand 1. Januar 2025)
 Das Volk des Kantons Obwalden erlässt,
 gestützt auf Artikel 42 der Kantonsverfassung vom 19. Mai 19681),
 als Gesetz:
@@ -1536,8 +1536,8 @@ würden, angemessen Rechnung zu tragen ist. Die Formel ist so zu wählen, dass d
 nicht über 90 Prozent des effektiven Verkehrswerts liegen. *
 3
 
-Führt in Einzelfällen die formelmässige Bewertung dennoch zu einem
-höheren Steuerwert, ist eine individuelle Schätzung vorzunehmen. *
+Entspricht der Steuerwert nicht den tatsächlichen Verhältnissen, kann er
+mittels individueller Schätzung nach anerkannten Grundsätzen der Liegenschaftenschätzung ermittelt werden. *
 4–5
 
 34
@@ -1562,8 +1562,7 @@ a.
 steuerbaren Vermögenswerte nichtlandwirtschaftlicher Grundstücke
 sowie landwirtschaftlicher Grundstücke gemäss Art. 47 Abs. 3 und 4
 dieses Gesetzes;
-b.
-Eigenmietwerte der Gebäude auf solchen Grundstücken;
+b. * …
 c. * Minimalsteuer auf nichtlandwirtschaftlichen Grundstücken und
 Grundstücken gemäss Art. 47 Abs. 3 dieses Gesetzes von natürlichen und juristischen Personen.
 Art. 47
@@ -7214,7 +7213,13 @@ Oktober und 3. Dezember 2020 (22.20.06), in Kraft seit 1. Januar 2021
 - Nachtrag vom 26. Oktober 2023 (OGS 2023, 29), Botschaft und Vorlage
 des Regierungsrats vom 2. Mai 2023, Kantonsratssitzungen vom 14.
 September und 26. Oktober 2023 (22.23.03), in Kraft seit 1. Januar 2024
-(OGS 2023, 35)
+(OGS 2023, 35),
+- Nachtrag zum Gesetz über die amtliche Schätzung der Grundstücke
+und das Grundpfandrecht (Schätzungs- und Grundpfandgesetz) vom 23.
+Mai 2024 (OGS 2024 36), Botschaft und Vorlage des Regierungsrats vom
+28. Januar 2024, Kantonsratssitzungen vom 14. März und 23. Mai 2024
+(22.24.01), angenommen an der Volksabstimmung vom 24. November
+2024 (ABl 2024, 1697), in Kraft seit 1. Januar 2025 (OGS 2024, 37)
 
 148
 
@@ -12972,6 +12977,14 @@ OGS 2023, 29
 
 01.01.2024
 
+eingefügt
+
+OGS 2023, 29
+
+23.05.2024
+
+01.01.2025
+
 Art. 29 Abs. 3,
 b.
 Art. 29 Abs. 3,
@@ -13013,12 +13026,38 @@ Art. 195 Abs. 1,
 e.
 Art. 195 Abs. 1,
 f.
+Art. 45 Abs. 3
 
-eingefügt
+geändert
 
-OGS 2023, 29
+OGS 2024, 36
 
 174
+
+641.4
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+23.05.2024
+
+01.01.2025
+
+Art. 46 Abs. 2,
+b.
+
+aufgehoben
+
+OGS 2024, 36
+
+175
 
 641.4
 
@@ -13223,7 +13262,7 @@ geändert
 OGS 2015, 30
 OGS 2015, 30
 
-175
+176
 
 641.4
 
@@ -13451,8 +13490,7 @@ geändert
 OGS 2005, 92
 OGS 2008, 104
 OGS 2008, 104
-
-176
+177
 
 641.4
 
@@ -13677,7 +13715,7 @@ eingefügt
 
 OGS 2015, 30
 
-177
+178
 
 641.4
 
@@ -13897,7 +13935,7 @@ eingefügt
 
 OGS 2023, 29
 
-178
+179
 
 641.4
 
@@ -14122,7 +14160,7 @@ geändert
 
 OGS 2005, 92
 
-179
+180
 
 641.4
 
@@ -14350,8 +14388,7 @@ OGS 2008, 104
 geändert
 
 OGS 2005, 92
-
-180
+181
 
 641.4
 
@@ -14403,6 +14440,7 @@ Art. 42
 Art. 43 Abs. 3
 Art. 45 Abs. 1
 Art. 45 Abs. 2
+Art. 45 Abs. 3
 Art. 45 Abs. 3
 Art. 45 Abs. 4
 Art. 45 Abs. 5
@@ -14503,6 +14541,7 @@ OGS 2018, 42
 16.04.2014
 16.04.2014
 16.04.2014
+23.05.2024
 16.04.2014
 16.04.2014
 
@@ -14526,6 +14565,7 @@ OGS 2018, 42
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2025
 01.01.2017
 01.01.2017
 
@@ -14545,6 +14585,7 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -14572,10 +14613,11 @@ OGS 2008, 104
 OGS 2014, 50
 OGS 2014, 50
 OGS 2014, 50
+OGS 2024, 36
 OGS 2014, 50
 OGS 2014, 50
 
-181
+182
 
 641.4
 
@@ -14589,6 +14631,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 46 Abs. 2,
+b.
 Art. 46 Abs. 2,
 c.
 Art. 47 Abs. 1
@@ -14628,8 +14672,14 @@ Art. 60 Abs. 3
 Art. 60 Abs. 4
 Titel 2.6.2.1.
 Art. 61
-Art. 62
-Art. 63
+
+23.05.2024
+
+01.01.2025
+
+aufgehoben
+
+OGS 2024, 36
 
 03.12.2020
 
@@ -14724,8 +14774,6 @@ OGS 2015, 30
 25.06.1999
 25.06.1999
 25.06.1999
-25.06.1999
-25.06.1999
 
 01.01.2001
 01.01.2006
@@ -14748,8 +14796,6 @@ OGS 2015, 30
 01.01.2001
 01.01.2001
 01.01.2001
-01.01.2001
-01.01.2001
 
 eingefügt
 totalrevidiert
@@ -14772,8 +14818,6 @@ geändert
 eingefügt
 geändert
 aufgehoben
-totalrevidiert
-totalrevidiert
 
 OGS 1999, 87
 OGS 2005, 92
@@ -14796,10 +14840,7 @@ OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-
-182
+183
 
 641.4
 
@@ -14813,6 +14854,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 62
+Art. 63
 Art. 64
 Titel 2.6.3.
 Art. 65
@@ -14853,9 +14896,9 @@ Art. 79 Abs. 1,
 b.
 Art. 79 Abs. 1,
 c.
-Art. 79 Abs. 1,
-d.
 
+25.06.1999
+25.06.1999
 25.06.1999
 25.06.1999
 25.06.1999
@@ -14874,6 +14917,8 @@ d.
 01.01.2001
 01.01.2001
 01.01.2001
+01.01.2001
+01.01.2001
 01.01.2013
 01.01.2013
 01.01.2001
@@ -14884,6 +14929,8 @@ d.
 01.01.2009
 01.01.2019
 
+totalrevidiert
+totalrevidiert
 totalrevidiert
 geändert
 totalrevidiert
@@ -14898,6 +14945,8 @@ aufgehoben
 geändert
 geändert
 
+OGS 1999, 87
+OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
 OGS 1999, 87
@@ -15016,15 +15065,7 @@ geändert
 
 OGS 2005, 92
 
-27.05.2015
-
-01.01.2016
-
-geändert
-
-OGS 2015, 30
-
-183
+184
 
 641.4
 
@@ -15038,6 +15079,8 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 79 Abs. 1,
+d.
 Art. 79 Abs. 1,
 e.
 Art. 79 Abs. 1,
@@ -15077,9 +15120,14 @@ Art. 83 Abs. 1,
 c.
 Art. 83 Abs. 1,
 d.
-Art. 83 Abs. 1,
-d.
-Art. 84
+
+27.05.2015
+
+01.01.2016
+
+geändert
+
+OGS 2015, 30
 
 27.05.2015
 
@@ -15237,23 +15285,7 @@ eingefügt
 
 OGS 2015, 30
 
-03.12.2020
-
-01.01.2021
-
-aufgehoben
-
-OGS 2020, 51
-
-14.10.2005
-
-01.01.2006
-
-totalrevidiert
-
-OGS 2005, 92
-
-184
+185
 
 641.4
 
@@ -15267,6 +15299,9 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 83 Abs. 1,
+d.
+Art. 84
 Art. 84 Abs. 1
 Art. 84 Abs. 1
 Art. 84 Abs. 2
@@ -15305,10 +15340,16 @@ Titel 3.2.2.5.
 Art. 92
 Art. 92
 Art. 92 Abs. 1
-Titel 3.2.3.
-Art. 92a
-Art. 92a Abs. 1
 
+03.12.2020
+
+01.01.2021
+
+aufgehoben
+
+OGS 2020, 51
+
+14.10.2005
 21.09.2000
 28.10.2010
 28.10.2010
@@ -15331,6 +15372,7 @@ Art. 92a Abs. 1
 21.09.2000
 28.10.2010
 
+01.01.2006
 01.01.2001
 01.01.2011
 01.01.2011
@@ -15353,6 +15395,7 @@ Art. 92a Abs. 1
 01.01.2001
 01.01.2011
 
+totalrevidiert
 geändert
 geändert
 geändert
@@ -15375,6 +15418,7 @@ geändert
 eingefügt
 geändert
 
+OGS 2005, 92
 OGS 2000, 59
 OGS 2010, 64
 OGS 2010, 64
@@ -15413,9 +15457,6 @@ OGS 2010, 64
 14.10.2005
 04.12.2008
 05.12.2018
-14.10.2005
-14.10.2005
-28.06.2019
 
 01.01.2001
 01.01.2024
@@ -15433,9 +15474,6 @@ OGS 2010, 64
 01.01.2006
 01.01.2009
 01.01.2019
-01.01.2006
-01.01.2007
-01.01.2020
 
 eingefügt
 eingefügt
@@ -15452,9 +15490,6 @@ aufgehoben
 geändert
 totalrevidiert
 totalrevidiert
-geändert
-eingefügt
-eingefügt
 geändert
 
 OGS 2000, 59
@@ -15473,10 +15508,8 @@ OGS 2008, 104
 OGS 2005, 92
 OGS 2008, 104
 OGS 2018, 42
-OGS 2005, 92
-OGS 2005, 92
-OGS 2019, 43
-185
+
+186
 
 641.4
 
@@ -15490,6 +15523,9 @@ Inkrafttreten
 
 Fundstelle
 
+Titel 3.2.3.
+Art. 92a
+Art. 92a Abs. 1
 Art. 94 Abs. 1
 Art. 94 Abs. 1
 Art. 94 Abs. 2
@@ -15527,11 +15563,10 @@ Art. 106 Abs. 3
 Titel 4.1.2.
 Titel 4.1.2.1.
 Art. 107
-Art. 107 Abs. 2,
-a.
-Art. 107 Abs. 2,
-a.
 
+14.10.2005
+14.10.2005
+28.06.2019
 21.09.2000
 28.06.2019
 21.09.2000
@@ -15554,6 +15589,9 @@ a.
 14.10.2005
 28.06.2019
 
+01.01.2006
+01.01.2007
+01.01.2020
 01.01.2001
 01.01.2020
 01.01.2001
@@ -15576,6 +15614,9 @@ a.
 01.01.2006
 01.01.2020
 
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -15598,6 +15639,9 @@ eingefügt
 eingefügt
 geändert
 
+OGS 2005, 92
+OGS 2005, 92
+OGS 2019, 43
 OGS 2000, 59
 OGS 2019, 43
 OGS 2000, 59
@@ -15647,7 +15691,6 @@ OGS 2023, 29
 03.12.2020
 03.12.2020
 03.12.2020
-27.05.2015
 
 01.01.2001
 01.01.2006
@@ -15660,7 +15703,6 @@ OGS 2023, 29
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2016
 
 aufgehoben
 totalrevidiert
@@ -15673,7 +15715,6 @@ eingefügt
 aufgehoben
 aufgehoben
 Titel geändert
-geändert
 
 OGS 2000, 59
 OGS 2005, 92
@@ -15686,17 +15727,8 @@ OGS 2020, 51
 OGS 2020, 51
 OGS 2020, 51
 OGS 2020, 51
-OGS 2015, 30
 
-03.12.2020
-
-01.01.2021
-
-geändert
-
-OGS 2020, 51
-
-186
+187
 
 641.4
 
@@ -15710,6 +15742,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 107 Abs. 2,
+a.
+Art. 107 Abs. 2,
+a.
 Art. 107 Abs. 2,
 b.
 Art. 107 Abs. 2,
@@ -15748,10 +15784,22 @@ e.
 Titel 4.1.2.3.
 Titel 4.1.2.3.1.
 Art. 111
-Titel 4.1.2.3.2.
-Art. 112
-Art. 113
-Art. 113 Abs. 2
+
+27.05.2015
+
+01.01.2016
+
+geändert
+
+OGS 2015, 30
+
+03.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2020, 51
 
 03.12.2020
 
@@ -15896,35 +15944,20 @@ OGS 2019, 43
 03.12.2020
 03.12.2020
 03.12.2020
-03.12.2020
-03.12.2020
-03.12.2020
-21.09.2000
 
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2001
 
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 
 OGS 2020, 51
 OGS 2020, 51
 OGS 2020, 51
-OGS 2020, 51
-OGS 2020, 51
-OGS 2020, 51
-OGS 2000, 59
-187
+
+188
 
 641.4
 
@@ -15938,6 +15971,10 @@ Inkrafttreten
 
 Fundstelle
 
+Titel 4.1.2.3.2.
+Art. 112
+Art. 113
+Art. 113 Abs. 2
 Titel 4.1.2.4.
 Art. 114
 Titel 4.1.3.
@@ -15975,14 +16012,14 @@ Art. 122 Abs. 3
 Art. 122 Abs. 4
 Art. 122 Abs. 5
 Art. 123
-Art. 124
-Art. 124 Abs. 1
-Art. 124 Abs. 3
-Titel 4.2.3.
 
 03.12.2020
 03.12.2020
 03.12.2020
+21.09.2000
+03.12.2020
+03.12.2020
+03.12.2020
 03.12.2020
 03.12.2020
 03.12.2020
@@ -15991,11 +16028,19 @@ Titel 4.2.3.
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2001
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
 
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -16004,6 +16049,10 @@ Titel geändert
 geändert
 eingefügt
 
+OGS 2020, 51
+OGS 2020, 51
+OGS 2020, 51
+OGS 2000, 59
 OGS 2020, 51
 OGS 2020, 51
 OGS 2020, 51
@@ -16047,10 +16096,6 @@ OGS 2020, 51
 03.12.2020
 03.12.2020
 03.12.2020
-03.12.2020
-04.12.2008
-04.12.2008
-03.12.2020
 
 01.01.2021
 01.01.2021
@@ -16079,10 +16124,6 @@ OGS 2020, 51
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2021
-01.01.2009
-01.01.2009
-01.01.2021
 
 geändert
 geändert
@@ -16110,10 +16151,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
 aufgehoben
 
 OGS 2020, 51
@@ -16143,12 +16180,7 @@ OGS 2020, 51
 OGS 2020, 51
 OGS 2020, 51
 OGS 2020, 51
-OGS 2020, 51
-OGS 2008, 104
-OGS 2008, 104
-OGS 2020, 51
-
-188
+189
 
 641.4
 
@@ -16162,6 +16194,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 124
+Art. 124 Abs. 1
+Art. 124 Abs. 3
+Titel 4.2.3.
 Art. 125
 Art. 125 Abs. 1
 Art. 125 Abs. 1
@@ -16198,26 +16234,38 @@ Art. 132
 Art. 133
 Art. 133 Abs. 1,
 a.
-Art. 133 Abs. 1,
-a.
-Art. 133 Abs. 1,
-b.
 
+03.12.2020
+04.12.2008
+04.12.2008
+03.12.2020
 03.12.2020
 27.05.2015
 03.12.2020
 03.12.2020
 
 01.01.2021
+01.01.2009
+01.01.2009
+01.01.2021
+01.01.2021
 01.01.2016
 01.01.2021
 01.01.2021
 
+aufgehoben
+geändert
+geändert
+aufgehoben
 Titel geändert
 geändert
 geändert
 aufgehoben
 
+OGS 2020, 51
+OGS 2008, 104
+OGS 2008, 104
+OGS 2020, 51
 OGS 2020, 51
 OGS 2015, 30
 OGS 2020, 51
@@ -16347,23 +16395,7 @@ OGS 2016, 68
 OGS 2016, 68
 OGS 2000, 59
 
-28.10.2010
-
-01.01.2011
-
-geändert
-
-OGS 2010, 64
-
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-189
+190
 
 641.4
 
@@ -16377,6 +16409,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 133 Abs. 1,
+a.
+Art. 133 Abs. 1,
+b.
 Art. 133 Abs. 1,
 b.
 Art. 133 Abs. 1,
@@ -16414,10 +16450,22 @@ Art. 144 Abs. 1,
 c.
 Art. 144 Abs. 1,
 d.
-Art. 144 Abs. 2,
-a.
-Art. 144 Abs. 2,
-d.
+
+28.10.2010
+
+01.01.2011
+
+geändert
+
+OGS 2010, 64
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
 
 14.10.2005
 
@@ -16567,23 +16615,7 @@ eingefügt
 
 OGS 2010, 64
 
-21.09.2000
-
-01.01.2001
-
-geändert
-
-OGS 2000, 59
-
-21.09.2000
-
-01.01.2001
-
-aufgehoben
-
-OGS 2000, 59
-
-190
+191
 
 641.4
 
@@ -16597,6 +16629,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 144 Abs. 2,
+a.
+Art. 144 Abs. 2,
+d.
 Art. 144 Abs. 2,
 f.
 Art. 145 Abs. 1,
@@ -16634,11 +16670,22 @@ Art. 150 Abs. 3
 Art. 150 Abs. 3
 Art. 151
 Art. 151 Abs. 2
-Art. 152 Abs. 1,
-c.
-Art. 152 Abs. 1,
-c.
-Art. 152a
+
+21.09.2000
+
+01.01.2001
+
+geändert
+
+OGS 2000, 59
+
+21.09.2000
+
+01.01.2001
+
+aufgehoben
+
+OGS 2000, 59
 
 21.09.2000
 
@@ -16761,7 +16808,6 @@ OGS 2015, 30
 28.10.2010
 28.10.2010
 04.12.2008
-28.10.2010
 
 01.01.2016
 01.01.2006
@@ -16772,7 +16818,6 @@ OGS 2015, 30
 01.01.2011
 01.01.2011
 01.01.2009
-01.01.2011
 
 eingefügt
 geändert
@@ -16783,7 +16828,6 @@ eingefügt
 aufgehoben
 totalrevidiert
 aufgehoben
-geändert
 
 OGS 2015, 30
 OGS 2005, 92
@@ -16794,24 +16838,8 @@ OGS 2008, 104
 OGS 2010, 64
 OGS 2010, 64
 OGS 2008, 104
-OGS 2010, 64
 
-01.07.2011
-
-01.01.2012
-
-eingefügt
-
-OGS 2011, 86
-
-28.10.2010
-
-01.01.2011
-
-eingefügt
-
-OGS 2010, 64
-191
+192
 
 641.4
 
@@ -16825,6 +16853,11 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 152 Abs. 1,
+c.
+Art. 152 Abs. 1,
+c.
+Art. 152a
 Art. 152a Abs.
 1
 Art. 152a Abs.
@@ -16861,19 +16894,33 @@ Art. 152a Abs.
 2, Tabelle, "24"
 Art. 152a Abs.
 2, Tabelle, "25"
-Art. 152a Abs.
-2, Tabelle, "Ab
-25 vollendeten
-Jahren"
-Art. 152a Abs.
-3
 
-05.12.2018
+28.10.2010
 
-01.01.2019
+01.01.2011
 
 geändert
 
+OGS 2010, 64
+
+01.07.2011
+
+01.01.2012
+
+eingefügt
+
+OGS 2011, 86
+
+28.10.2010
+05.12.2018
+
+01.01.2011
+01.01.2019
+
+eingefügt
+geändert
+
+OGS 2010, 64
 OGS 2018, 42
 
 01.07.2011
@@ -17012,23 +17059,7 @@ eingefügt
 
 OGS 2018, 42
 
-05.12.2018
-
-01.01.2019
-
-eingefügt
-
-OGS 2018, 42
-
-01.07.2011
-
-01.01.2012
-
-eingefügt
-
-OGS 2011, 86
-
-192
+193
 
 641.4
 
@@ -17042,6 +17073,12 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 152a Abs.
+2, Tabelle, "Ab
+25 vollendeten
+Jahren"
+Art. 152a Abs.
+3
 Art. 152b
 Art. 153
 Art. 154 Abs. 3
@@ -17078,12 +17115,22 @@ Art. 159 Abs. 2,
 b.
 Art. 159 Abs. 2,
 c.
-Art. 159 Abs. 3
-Art. 159 Abs. 3
-Art. 159 Abs. 4
-Art. 160 Abs. 1
-Art. 165 Abs. 1
-Art. 166
+
+05.12.2018
+
+01.01.2019
+
+eingefügt
+
+OGS 2018, 42
+
+01.07.2011
+
+01.01.2012
+
+eingefügt
+
+OGS 2011, 86
 
 28.10.2010
 04.12.2008
@@ -17229,34 +17276,7 @@ geändert
 
 OGS 2005, 92
 
-28.10.2010
-27.05.2015
-28.10.2010
-28.10.2010
-14.10.2005
-14.10.2005
-
-01.01.2011
-01.01.2016
-01.01.2011
-01.01.2011
-01.01.2006
-01.01.2006
-
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-
-OGS 2010, 64
-OGS 2015, 30
-OGS 2010, 64
-OGS 2010, 64
-OGS 2005, 92
-OGS 2005, 92
-193
+194
 
 641.4
 
@@ -17270,6 +17290,12 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 159 Abs. 3
+Art. 159 Abs. 3
+Art. 159 Abs. 4
+Art. 160 Abs. 1
+Art. 165 Abs. 1
+Art. 166
 Art. 167 Abs. 2
 Art. 167 Abs. 3
 Art. 167 Abs. 3
@@ -17305,12 +17331,13 @@ Art. 180 Abs. 1
 Art. 180 Abs. 2
 Art. 180 Abs. 5
 Art. 180 Abs. 5
-Art. 183 Abs. 1
-Art. 184 Abs. 1
-Art. 185
-Art. 186
-Art. 186
 
+28.10.2010
+27.05.2015
+28.10.2010
+28.10.2010
+14.10.2005
+14.10.2005
 25.06.1999
 25.06.1999
 14.10.2005
@@ -17342,6 +17369,12 @@ Art. 186
 01.07.2011
 03.12.2020
 
+01.01.2011
+01.01.2016
+01.01.2011
+01.01.2011
+01.01.2006
+01.01.2006
 01.01.2001
 01.01.2001
 01.01.2006
@@ -17377,6 +17410,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 totalrevidiert
@@ -17404,6 +17443,12 @@ eingefügt
 eingefügt
 eingefügt
 
+OGS 2010, 64
+OGS 2015, 30
+OGS 2010, 64
+OGS 2010, 64
+OGS 2005, 92
+OGS 2005, 92
 OGS 1999, 87
 OGS 1999, 87
 OGS 2005, 92
@@ -17439,43 +17484,22 @@ OGS 2020, 51
 27.10.2017
 28.10.2010
 14.04.2016
-25.06.1999
-27.10.2017
-03.12.2020
-08.06.1997
-14.10.2005
 
 01.01.2011
 01.01.2018
 01.01.2011
 01.01.2017
-01.01.2001
-01.01.2018
-01.01.2021
-01.07.1997
-01.01.2006
 
 geändert
 geändert
 eingefügt
 geändert
-geändert
-geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
 
 OGS 2010, 64
 OGS 2017, 50
 OGS 2010, 64
 OGS 2016, 68
-OGS 1999, 87
-OGS 2017, 50
-OGS 2020, 51
-OGS 1997, 83
-OGS 2005, 92
-
-194
+195
 
 641.4
 
@@ -17489,6 +17513,11 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 183 Abs. 1
+Art. 184 Abs. 1
+Art. 185
+Art. 186
+Art. 186
 Art. 186 Abs. 3,
 c.
 Art. 186 Abs. 4
@@ -17526,17 +17555,33 @@ Art. 191 Abs. 4
 Art. 192a
 Art. 195 Abs. 1,
 d.
-Art. 195 Abs. 1,
-d.
-Art. 195 Abs. 1,
-e.
 
+25.06.1999
+27.10.2017
+03.12.2020
+08.06.1997
+14.10.2005
 27.05.2015
 
+01.01.2001
+01.01.2018
+01.01.2021
+01.07.1997
+01.01.2006
 01.01.2016
 
 geändert
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+geändert
 
+OGS 1999, 87
+OGS 2017, 50
+OGS 2020, 51
+OGS 1997, 83
+OGS 2005, 92
 OGS 2015, 30
 
 21.05.2010
@@ -17679,23 +17724,7 @@ OGS 2015, 30
 OGS 2020, 51
 OGS 2008, 104
 
-27.05.2015
-
-01.01.2016
-
-geändert
-
-OGS 2015, 30
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-OGS 2015, 30
-
-195
+196
 
 641.4
 
@@ -17709,6 +17738,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 195 Abs. 1,
+d.
+Art. 195 Abs. 1,
+e.
 Art. 195 Abs. 1,
 e.
 Art. 195 Abs. 1,
@@ -17747,10 +17780,22 @@ Art. 212 Abs. 3
 Art. 213 Abs. 2
 Art. 213 Abs. 3
 Art. 213 Abs. 4
-Art. 214 Abs. 1,
-b.
-Art. 215 Abs. 1
-Art. 215 Abs. 1
+
+27.05.2015
+
+01.01.2016
+
+geändert
+
+OGS 2015, 30
+
+27.05.2015
+
+01.01.2016
+
+eingefügt
+
+OGS 2015, 30
 
 26.10.2023
 
@@ -17880,7 +17925,6 @@ OGS 2015, 30
 03.12.2020
 03.12.2020
 03.12.2020
-25.06.1999
 
 01.01.2001
 01.01.2021
@@ -17890,7 +17934,6 @@ OGS 2015, 30
 01.01.2021
 01.01.2021
 01.01.2021
-01.01.2001
 
 geändert
 geändert
@@ -17898,7 +17941,6 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 
@@ -17910,21 +17952,7 @@ OGS 2020, 51
 OGS 2020, 51
 OGS 2020, 51
 OGS 2020, 51
-OGS 1999, 87
-
-25.06.1999
-03.12.2020
-
-01.01.2001
-01.01.2021
-
-geändert
-geändert
-
-OGS 1999, 87
-OGS 2020, 51
-
-196
+197
 
 641.4
 
@@ -17938,6 +17966,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 214 Abs. 1,
+b.
+Art. 215 Abs. 1
+Art. 215 Abs. 1
 Art. 215 Abs. 1,
 a.
 Art. 215 Abs. 1,
@@ -17975,17 +18007,29 @@ Art. 239 Abs. 1
 Art. 239 Abs. 2
 Art. 239 Abs. 3
 Art. 240 Abs. 2
-Art. 242 Abs. 1
-Art. 243
-Art. 243 Abs. 1
-Art. 243 Abs. 1
 
+25.06.1999
+
+01.01.2001
+
+aufgehoben
+
+OGS 1999, 87
+
+25.06.1999
+03.12.2020
 03.12.2020
 
+01.01.2001
+01.01.2021
 01.01.2021
 
+geändert
+geändert
 eingefügt
 
+OGS 1999, 87
+OGS 2020, 51
 OGS 2020, 51
 
 03.12.2020
@@ -18089,10 +18133,6 @@ OGS 2000, 59
 03.05.2012
 25.06.1999
 25.06.1999
-25.06.1999
-25.06.1999
-14.10.2005
-04.12.2008
 
 01.01.2011
 01.01.2001
@@ -18107,10 +18147,6 @@ OGS 2000, 59
 01.01.2013
 01.01.2001
 01.01.2001
-01.01.2001
-01.01.2001
-01.01.2006
-01.01.2009
 
 Titel geändert
 geändert
@@ -18125,10 +18161,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
-totalrevidiert
-geändert
-geändert
 
 OGS 2010, 64
 OGS 2000, 59
@@ -18143,11 +18175,8 @@ OGS 1999, 87
 OGS 2012, 29
 OGS 1999, 87
 OGS 1999, 87
-OGS 1999, 87
-OGS 1999, 87
-OGS 2005, 92
-OGS 2008, 104
-197
+
+198
 
 641.4
 
@@ -18161,6 +18190,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 242 Abs. 1
+Art. 243
+Art. 243 Abs. 1
+Art. 243 Abs. 1
 Art. 244 Abs. 1,
 a.
 Art. 244 Abs. 1,
@@ -18198,17 +18231,29 @@ Art. 256 Abs. 2
 Art. 256 Abs. 2
 Art. 256 Abs. 3
 Art. 256 Abs. 3
-Art. 256 Abs. 4
-Art. 257 Abs. 1
-Art. 257 Abs. 1
-Art. 258 Abs. 3
 
+25.06.1999
+25.06.1999
+14.10.2005
+04.12.2008
 21.09.2000
 
 01.01.2001
+01.01.2001
+01.01.2006
+01.01.2009
+01.01.2001
 
 geändert
+totalrevidiert
+geändert
+geändert
+geändert
 
+OGS 1999, 87
+OGS 1999, 87
+OGS 2005, 92
+OGS 2008, 104
 OGS 2000, 59
 
 25.06.1999
@@ -18258,10 +18303,6 @@ OGS 2015, 30
 21.09.2000
 25.06.1999
 21.09.2000
-21.09.2000
-25.06.1999
-05.12.2018
-25.11.2008
 
 01.01.2001
 01.01.2016
@@ -18294,10 +18335,6 @@ OGS 2015, 30
 01.01.2001
 01.01.2001
 01.01.2001
-01.01.2001
-01.01.2001
-01.01.2019
-01.01.2009
 
 geändert
 geändert
@@ -18327,10 +18364,6 @@ totalrevidiert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -18366,12 +18399,7 @@ OGS 1999, 87
 OGS 2000, 59
 OGS 1999, 87
 OGS 2000, 59
-OGS 2000, 59
-OGS 1999, 87
-OGS 2018, 42
-OGS 2008, 98
-
-198
+199
 
 641.4
 
@@ -18385,6 +18413,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 256 Abs. 4
+Art. 257 Abs. 1
+Art. 257 Abs. 1
+Art. 258 Abs. 3
 Art. 258 Abs. 3
 Art. 259 Abs. 2
 Art. 261
@@ -18422,11 +18454,11 @@ Art. 289 Abs. 3
 Art. 290
 Art. 290 Abs. 1
 Art. 290 Abs. 1
-Art. 290 Abs. 3
-Art. 292 Abs. 1
-Art. 292 Abs. 2
-Titel 10.2.
 
+21.09.2000
+25.06.1999
+05.12.2018
+25.11.2008
 21.05.2010
 14.10.2005
 25.06.1999
@@ -18448,6 +18480,10 @@ Titel 10.2.
 28.10.2010
 05.12.2018
 
+01.01.2001
+01.01.2001
+01.01.2019
+01.01.2009
 01.01.2011
 01.01.2006
 01.01.2001
@@ -18469,6 +18505,10 @@ Titel 10.2.
 01.01.2011
 01.01.2019
 
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -18490,6 +18530,10 @@ Titel geändert
 eingefügt
 geändert
 
+OGS 2000, 59
+OGS 1999, 87
+OGS 2018, 42
+OGS 2008, 98
 OGS 2010, 33
 OGS 2005, 92
 OGS 1999, 87
@@ -18527,10 +18571,6 @@ OGS 2018, 42
 21.09.2000
 14.10.2005
 05.12.2018
-28.10.2010
-05.12.2018
-05.12.2018
-14.10.2005
 
 01.01.2019
 01.01.2001
@@ -18548,10 +18588,6 @@ OGS 2018, 42
 01.01.2001
 01.01.2007
 01.01.2019
-01.01.2011
-01.01.2019
-01.01.2019
-01.01.2006
 
 geändert
 totalrevidiert
@@ -18567,10 +18603,6 @@ geändert
 geändert
 eingefügt
 totalrevidiert
-geändert
-geändert
-eingefügt
-geändert
 geändert
 geändert
 
@@ -18590,11 +18622,8 @@ OGS 2010, 64
 OGS 2000, 59
 OGS 2005, 61
 OGS 2018, 42
-OGS 2010, 64
-OGS 2018, 42
-OGS 2018, 42
-OGS 2005, 92
-199
+
+200
 
 641.4
 
@@ -18608,6 +18637,10 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 290 Abs. 3
+Art. 292 Abs. 1
+Art. 292 Abs. 2
+Titel 10.2.
 Art. 295
 Titel 10.3.
 Titel 10.3.
@@ -18645,11 +18678,11 @@ Art. 321
 Titel 10.8.
 Art. 322
 Titel 10.9.
-Art. 323
-Titel 10.10
-Art. 324
-Titel 10.11
 
+28.10.2010
+05.12.2018
+05.12.2018
+14.10.2005
 14.10.2005
 25.06.1999
 21.09.2000
@@ -18687,11 +18720,11 @@ Titel 10.11
 27.05.2015
 27.05.2015
 14.04.2016
-14.04.2016
-05.12.2018
-05.12.2018
-28.06.2019
 
+01.01.2011
+01.01.2019
+01.01.2019
+01.01.2006
 01.01.2006
 01.01.2001
 01.01.2001
@@ -18729,11 +18762,11 @@ Titel 10.11
 01.01.2016
 01.01.2016
 01.01.2017
-01.01.2017
-01.01.2019
-01.01.2019
-01.01.2020
 
+eingefügt
+geändert
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -18771,11 +18804,11 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
+OGS 2010, 64
+OGS 2018, 42
+OGS 2018, 42
+OGS 2005, 92
 OGS 2005, 92
 OGS 1999, 87
 OGS 2000, 59
@@ -18813,12 +18846,7 @@ OGS 2010, 64
 OGS 2015, 30
 OGS 2015, 30
 OGS 2016, 68
-OGS 2016, 68
-OGS 2018, 42
-OGS 2018, 42
-OGS 2019, 43
-
-200
+201
 
 641.4
 
@@ -18832,19 +18860,39 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 323
+Titel 10.10
+Art. 324
+Titel 10.11
 Art. 325
 Art. 326
 
+14.04.2016
+05.12.2018
+05.12.2018
+28.06.2019
 28.06.2019
 28.06.2019
 
+01.01.2017
+01.01.2019
+01.01.2019
+01.01.2020
 01.01.2020
 01.01.2020
 
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
+OGS 2016, 68
+OGS 2018, 42
+OGS 2018, 42
 OGS 2019, 43
 OGS 2019, 43
+OGS 2019, 43
 
-201
+202
