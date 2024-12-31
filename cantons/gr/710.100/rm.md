@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245027/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249223/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha da finanzas dal chantun Grischun (lescha da
 finanzas, LFC)
-dals 19-10-2011 (versiun dals 01-01-2017)
+dals 19-10-2011 (versiun dals 01-01-2025)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 al. 1 da la constituziun chantunala 2), suenter avair gì invista da
@@ -311,7 +311,9 @@ onn da gestiun tras entradas supplementaras u tras expensas pli pitschnas che
 sa refereschan a la medema chaussa;
 d) * per spustaments da credits entaifer ils credits da renovaziun da las singulas
 categorias da vias sco er tranter contos da contribuziuns dal medem num dal
-quint economic e dal quint d'investiziun.
+quint economic e dal quint d'investiziun;
+e) * per expensas indispensablas da las autoritads giudizialas e quasi-giudizialas
+che stattan en in connex direct cun la giurisdicziun.
 Art. 22
 Finanziaziuns spezialas
 1
@@ -346,13 +348,15 @@ Intent e standards
 1
 Il rendaquint dat in maletg da las finanzas che correspunda a la situaziun effectiva
 da la facultad, da las finanzas e dal retgav.
-2
-Per instituziuns che survegnan contribuziuns da gestiun considerablas po
-l'executiva fixar ils princips da rendaquint che vegnan renconuschids en general e
-che valan per ellas.
+
 6
 
 710.100
+2
+
+Per instituziuns che survegnan contribuziuns da gestiun considerablas po
+l'executiva fixar ils princips da rendaquint che vegnan renconuschids en general e
+che valan per ellas.
 Art. 25
 Princips
 1
@@ -558,31 +562,23 @@ regenza definitivamain. *
 da la natira e da la patria. Davart l'import da questas duas quotas sco er davart la
 summa restanta decida la regenza definitivamain. *
 Art. 39
-Dretgira chantunala e dretgira administrativa
+Autoritads giudizialas *
 1
-Areguard las cumpetenzas da decider davart ils credits han la dretgira chantunala e
-la dretgira administrativa il medem status sco la regenza.
+Areguard las cumpetenzas da decider davart ils credits han la Dretgira superiura e
+la Dretgira da giustia il medem status sco la Regenza. *
 2
-Per expensas indispensablas che stattan en in connex direct cun la giurisdicziun na
-dovri betg in credit posteriur.
+…*
 3
-Uschenavant che quai è necessari per il sectur da la giustia, pon la dretgira
-chantunala e la dretgira administrativa relaschar disposiziuns finanzialas divergentas
-tras ordinaziuns, suenter avair tadlà il departament da finanzas e vischnancas sco er
-la controlla da finanzas.
+Uschenavant che quai è necessari per il sectur da la giustia, po la Dretgira superiura
+relaschar disposiziuns finanzialas divergentas tras ordinaziuns, suenter avair tadlà il
+Departament da finanzas e vischnancas sco er la Controlla da finanzas. *
+Art. 39a *
 
 10
 
-710.100
-Art. 39a *
-Dretgiras regiunalas ed autoritads da mediaziun
-1
-La dretgira chantunala regla en in'ordinaziun la cumpetenza da las dretgiras
-regiunalas e da las autoritads da mediaziun da decider davart ils credits sco er
-ulteriuras disposiziuns areguard las finanzas, suenter avair tadlà il departament da
-finanzas e vischnancas, la controlla da finanzas, las dretgiras regiunalas e las
-autoritads da mediaziun.
+…
 
+710.100
 8. Contribuziuns chantunalas
 Art. 40
 Furma giuridica per conceder contribuziuns
@@ -626,12 +622,7 @@ Custs imputabels e pauschalisaziun
 1
 Imputabels èn mo custs ch'èn absolutamain necessaris per ademplir adequatamain
 ed economicamain las incumbensas.
-
-11
-
-710.100
 2
-
 Il chantun po pajar contribuziuns sin fundament da custs normads. Ils custs
 normads ston sche pussaivel vegnir fixads ordavant.
 3
@@ -642,6 +633,9 @@ uschenavant ch'i sa mussa che questa furma è pli efficazia e pli economica.
 Per instituziuns che survegnan contribuziuns chantunalas d'ina dimensiun
 considerabla, las qualas dependan da las expensas u dal deficit, valan – areguard il
 svilup dals custs – criteris analogs a quels da l'administraziun chantunala.
+11
+
+710.100
 Art. 44
 Pretensiuns e cundiziuns
 1
@@ -686,17 +680,17 @@ Reducziun e restituziun
 En cas d'in adempliment u d'in adempliment manglus da las pretensiuns e
 cundiziuns ston las contribuziuns vegnir scursanidas adequatamain u pretendidas
 enavos.
-12
-
-710.100
 2
-
 Contribuziuns ch'èn vegnidas retratgas senza dretg u ch'èn vegnidas utilisadas per
 in auter intent u che n'èn betg vegnidas duvradas ston vegnir restituidas cun tschains.
 3
 La restituziun po vegnir fatga valair entaifer 1 onn dapi la constataziun. Il dretg da
 pretender la restituziun surannescha 20 onns suenter il pajament da las
 contribuziuns. Resalvads restan termins legals da surannaziun pli lungs.
+
+12
+
+710.100
 Art. 47
 Garanzia e pajament
 1
@@ -734,6 +728,13 @@ Ordinaziuns dal cussegl grond che na correspundan betg a las prescripziuns da
 l'artitgel 32 alinea 1 da la constituziun chantunala pon vegnir adattadas tras il
 cussegl grond, uschenavant che quai è necessari per ch'ellas correspundian a las
 noziuns dal MAC2.
+Art. 52
+Transferiment da posiziuns da la bilantscha
+1
+Ils transferiments da valurs da la facultad finanziala en la facultad administrativa,
+ch'èn necessaris suenter che questa lescha è entrada en vigur, vegnan fatgs sur la
+bilantscha senza ulteriura procedura da permissiun d'expensas. Resalvà resta per il
+chantun l'artitgel 16 cifra 4 da la constituziun chantunala.
 
 4)
 5)
@@ -744,13 +745,6 @@ L'agiunta n'è betg cuntegnida en il DG, vesair FUC 2011, p. 3662 ss.
 13
 
 710.100
-Art. 52
-Transferiment da posiziuns da la bilantscha
-1
-Ils transferiments da valurs da la facultad finanziala en la facultad administrativa,
-ch'èn necessaris suenter che questa lescha è entrada en vigur, vegnan fatgs sur la
-bilantscha senza ulteriura procedura da permissiun d'expensas. Resalvà resta per il
-chantun l'artitgel 16 cifra 4 da la constituziun chantunala.
 Art. 53
 Nova valitaziun da la bilantscha
 1
@@ -794,27 +788,22 @@ Termin transitoric per il chantun
 Il quint annual che curra il mument da l'entrada en vigur da questa lescha vegn
 serrà tenor la lescha davart las finanzas e davart la surveglianza da las finanzas dals
 30 d'avust 2007.
-
-14
-
-710.100
 Art. 56
 Referendum ed entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ6).
 2
 La regenza fixescha il termin da l'entrada en vigur da questa lescha7).
-
 6)
 
 7)
+
+14
 
 Il termin da referendum è scadì ils 25 da schaner 2012. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
 Messa en vigur cun CR dals 25 da settember 2012 per il 1. da schaner 2006 cun excepziun
 da l'artitgel 50; l'art. 50 vegn mess en vigur per il 1. da schaner 2013.
-
-15
 
 710.100
 
@@ -834,8 +823,13 @@ Conclus
 15-12-2015
 02-02-2016
 02-02-2016
-
-16
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 
 Entrada en vigur
 01-12-2012
@@ -852,6 +846,13 @@ Entrada en vigur
 01-01-2016
 01-01-2017
 01-01-2017
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 
 Element
 relasch
@@ -867,6 +868,13 @@ Art. 47 al. 2
 Art. 53a
 Art. 53b
 Art. 1 al. 1
+Art. 39a
+Art. 21 al. 1, d)
+Art. 21 al. 1, e)
+Art. 39
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
 Art. 39a
 
 Modificaziun
@@ -884,6 +892,13 @@ integraziun
 integraziun
 midada
 integraziun
+midada
+integraziun
+midada dal titel
+midada
+aboliziun
+midada
+aboliziun
 
 Publicaziun en la CUL
 2015-005
@@ -897,6 +912,15 @@ Publicaziun en la CUL
 2015-049
 2016-001
 2016-001
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+
+15
 
 710.100
 
@@ -907,9 +931,16 @@ Art. 1 al. 1
 Art. 1 al. 4
 Art. 3 al. 2
 Art. 21 al. 1, d)
+Art. 21 al. 1, d)
+Art. 21 al. 1, e)
 Art. 25 al. 3
 Art. 38 al. 1
 Art. 38 al. 2
+Art. 39
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 39a
 Art. 39a
 Art. 40 al. 2
 Art. 47 al. 1
@@ -917,16 +948,25 @@ Art. 47 al. 2
 Art. 53a
 Art. 53b
 
+16
+
 Conclus
 19-10-2011
 02-02-2016
 13-01-2015
 15-12-2015
 15-12-2015
+14-06-2022
+14-06-2022
 15-12-2015
 04-12-2012
 04-12-2012
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 02-02-2016
+14-06-2022
 15-12-2015
 15-12-2015
 15-12-2015
@@ -939,10 +979,17 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2016
+01-01-2025
+01-01-2025
 31-12-2015
 01-01-2013
 01-01-2013
+01-01-2025
+01-01-2025
+01-01-2025
+01-01-2025
 01-01-2017
+01-01-2025
 01-01-2016
 01-01-2016
 01-01-2016
@@ -955,10 +1002,17 @@ midada
 midada
 midada
 midada
+midada
+integraziun
 aboliziun
 midada
 midada
+midada dal titel
+midada
+aboliziun
+midada
 integraziun
+aboliziun
 midada
 midada
 aboliziun
@@ -970,12 +1024,17 @@ Publicaziun en la CUL
 2015-005
 2015-049
 2015-049
+2023-008
+2023-008
 2015-049
+2023-008
+2023-008
+2023-008
+2023-008
 2016-001
+2023-008
 2015-049
 2015-049
 2015-049
 2015-049
 2015-049
-
-17

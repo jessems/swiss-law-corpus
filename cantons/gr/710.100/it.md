@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt des Kantons Graubünden"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245027/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249223/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sulla gestione finanziaria del Cantone dei Grigioni
 (LGF)
-del 19 ottobre 2011 (stato 1 gennaio 2017)
+del 19 ottobre 2011 (stato 1 gennaio 2025)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2), visto il messaggio del Governo
@@ -281,7 +281,9 @@ per le uscite supplementari, per quanto esse vengano compensate nello stesso
 anno d'esercizio con entrate supplementari o minori spese riferite allo stesso
 oggetto;
 d) * per trasferimenti di crediti all'interno dei crediti di sviluppo delle singole categorie di strade nonché tra voci di sussidio identiche del conto economico e del
-conto degli investimenti.
+conto degli investimenti;
+e) * per uscite indispensabili delle autorità giudiziarie e prossime alla giustizia in
+relazione diretta alla giurisprudenza.
 Art. 22
 Finanziamenti speciali
 1
@@ -316,7 +318,6 @@ Art. 25
 Principi
 1
 La presentazione dei conti si orienta ai principi dell'espressione al lordo, della limitazione del periodo, della continuità, dell'essenzialità, della chiarezza, dell'affidabilità, della possibilità di confronto e della costanza.
-
 6
 
 710.100
@@ -497,23 +498,19 @@ Lotteria intercantonale. Se necessario, l'aliquota cantonale è a disposizione p
 della natura e del paesaggio. In merito all'ammontare di queste due quote, nonché in
 merito all'importo rimanente decide il Governo in via definitiva. *
 Art. 39
-Tribunale cantonale e Tribunale amministrativo
+Autorità giudiziarie *
 1
-Per quanto riguarda le competenze decisionali relative ai crediti, il Tribunale cantonale e il Tribunale amministrativo sono equiparati al Governo.
+Per quanto riguarda le competenze decisionali relative ai crediti, il Tribunale
+d'appello e il Tribunale della magistratura sono equiparati al Governo. *
 2
-Per le uscite indispensabili in relazione diretta alla giurisprudenza materiale non è
-necessario un credito suppletivo.
+…*
 3
-Per quanto necessario per il settore giudiziario, il Tribunale cantonale e il Tribunale
-amministrativo possono, dopo aver sentito il Dipartimento delle finanze e dei comuni e il Controllo delle finanze, emanare tramite ordinanza disposizioni derogatorie di
-diritto finanziario.
+Per quanto necessario per il settore giudiziario, il Tribunale d'appello può, dopo
+aver sentito il Dipartimento delle finanze e dei comuni e il Controllo delle finanze,
+emanare tramite ordinanza disposizioni derogatorie di diritto finanziario. *
 Art. 39a *
-Tribunali regionali e autorità di conciliazione
-1
-Il Tribunale cantonale disciplina in un'ordinanza la competenza decisionale relativa
-ai crediti e ulteriori disposizioni relative al diritto in materia di finanze concernenti i
-tribunali regionali e le autorità di conciliazione dopo aver sentito il Dipartimento
-delle finanze e dei comuni, il Controllo delle finanze, i tribunali regionali e le autori tà di conciliazione.
+
+…
 
 8. Sussidi cantonali
 Art. 40
@@ -523,10 +520,6 @@ Per quanto beneficiari e ammontare dei sussidi non siano prescritti dalla legge,
 sussidi vengono in linea di massima accordati mediante decisione dell'autorità competente.
 2
 Per quanto opportuno, i sussidi possono essere accordati anche mediante un contratto di diritto pubblico e vincolati a un mandato di prestazioni. Simili contratti de vono contenere una clausola di disdetta oppure essere a tempo determinato. *
-
-10
-
-710.100
 Art. 41
 Riduzioni lineari di sussidi
 1
@@ -536,6 +529,9 @@ Consiglio può decidere, sulla base di un'ordinanza, di ridurre fino a un massim
 normativi cantonali.
 2
 Esso designa i sussidi soggetti alla riduzione e fissa l'ammontare della stessa.
+10
+
+710.100
 Art. 42
 Principi di strutturazione
 1
@@ -581,9 +577,6 @@ impiego parsimonioso ed economico e circa l'effetto conseguito.
 3
 Chi chiede diversi sussidi per il medesimo progetto, deve comunicarlo alle autorità
 competenti.
-11
-
-710.100
 Art. 45
 Perenzione
 1
@@ -591,7 +584,12 @@ Il diritto al sussidio viene meno, se l'inizio dei lavori o della costruzione op
 l'ordinazione avvengono prima della garanzia del sussidio o prima dell'approvazione
 secondo i capoversi 2 e 3, oppure se modifiche essenziali con o senza conseguenze
 sui costi, effettuate durante la realizzazione, non sono state precedentemente approvate dall'autorità competente.
+
+11
+
+710.100
 2
+
 L'autorità competente per la concessione di sussidi può eccezionalmente rilasciare
 l'autorizzazione per un inizio dei lavori anticipato, se ciò è previsto in un atto normativo. Questa autorizzazione non dà diritto ad alcuna concessione di sussidi.
 3
@@ -630,14 +628,17 @@ Abrogazione del diritto previgente
 1
 Con l'entrata in vigore della presente legge è abrogata la legge sulla gestione e sulla
 vigilanza finanziaria del 30 agosto 2007.
+Art. 50
+
+4)
 
 12
 
-710.100
-Art. 50
-
 Modifica del diritto previgente4)
 
+Le modifiche del diritto previgente non vengono indicate.
+
+710.100
 Art. 51
 Modifica del diritto previgente per adeguamenti terminologici
 1
@@ -673,23 +674,22 @@ Scioglimento di accantonamenti per sussidi
 Lo scioglimento degli accantonamenti avvenuti a seguito di garanzie di sussidio
 viene accreditato direttamente al capitale proprio al momento dell'entrata in vigore
 della revisione parziale dell'articolo 47 capoverso 1.
-
-4)
-5)
-
-Le modifiche del diritto previgente non vengono indicate.
-L'appendice non è contenuta nella CSC, vedi FUC 2011, 3705 segg.
-
-13
-
-710.100
 Art. 54
 Termine transitorio per i comuni
 1
 Ai comuni politici viene concesso un termine transitorio fino al 31 dicembre 2017
 per adeguare la loro gestione finanziaria alla legge. Fino a questo adeguamento rimane valida la legge sulla gestione e sulla vigilanza finanziaria nella versione del 30
 agosto 2007.
+
+5)
+
+L'appendice non è contenuta nella CSC, vedi FUC 2011, 3705 segg.
+
+13
+
+710.100
 2
+
 Il trasferimento di voci di bilancio e la nuova valutazione del bilancio vengono effettuati per il rispettivo momento dell'adeguamento.
 3
 Nel corso di un progetto di aggregazione il Governo può prolungare il termine transitorio di un anno.
@@ -732,6 +732,13 @@ Decisione
 15.12.2015
 02.02.2016
 02.02.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Entrata in vigore
 01.12.2012
@@ -748,6 +755,13 @@ Entrata in vigore
 01.01.2016
 01.01.2017
 01.01.2017
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elemento
 atto normativo
@@ -763,6 +777,13 @@ Art. 47 cpv. 2
 Art. 53a
 Art. 53b
 Art. 1 cpv. 1
+Art. 39a
+Art. 21 cpv. 1, d)
+Art. 21 cpv. 1, e)
+Art. 39
+Art. 39 cpv. 1
+Art. 39 cpv. 2
+Art. 39 cpv. 3
 Art. 39a
 
 Cambiamento
@@ -780,6 +801,13 @@ introduzione
 introduzione
 modifica
 introduzione
+modifica
+introduzione
+modifica titolo
+modifica
+abrogazione
+modifica
+abrogazione
 
 Rimando AGS
 2015-005
@@ -793,6 +821,13 @@ Rimando AGS
 2015-049
 2016-001
 2016-001
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 15
 
@@ -805,9 +840,16 @@ Art. 1 cpv. 1
 Art. 1 cpv. 4
 Art. 3 cpv. 2
 Art. 21 cpv. 1, d)
+Art. 21 cpv. 1, d)
+Art. 21 cpv. 1, e)
 Art. 25 cpv. 3
 Art. 38 cpv. 1
 Art. 38 cpv. 2
+Art. 39
+Art. 39 cpv. 1
+Art. 39 cpv. 2
+Art. 39 cpv. 3
+Art. 39a
 Art. 39a
 Art. 40 cpv. 2
 Art. 47 cpv. 1
@@ -823,10 +865,17 @@ Decisione
 13.01.2015
 15.12.2015
 15.12.2015
+14.06.2022
+14.06.2022
 15.12.2015
 04.12.2012
 04.12.2012
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 02.02.2016
+14.06.2022
 15.12.2015
 15.12.2015
 15.12.2015
@@ -839,10 +888,17 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2025
+01.01.2025
 31.12.2015
 01.01.2013
 01.01.2013
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2017
+01.01.2025
 01.01.2016
 01.01.2016
 01.01.2016
@@ -855,10 +911,17 @@ modifica
 modifica
 modifica
 modifica
+modifica
+introduzione
 abrogazione
 modifica
 modifica
+modifica titolo
+modifica
+abrogazione
+modifica
 introduzione
+abrogazione
 modifica
 modifica
 abrogazione
@@ -870,8 +933,15 @@ Rimando AGS
 2015-005
 2015-049
 2015-049
+2023-008
+2023-008
 2015-049
+2023-008
+2023-008
+2023-008
+2023-008
 2016-001
+2023-008
 2015-049
 2015-049
 2015-049
