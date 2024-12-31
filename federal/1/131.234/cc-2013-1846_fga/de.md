@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/1846_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 14. Oktober 2012 (KV-GE)"
 short: "KV-GE"
 lang: "de"
-version: "2024-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20240706/de/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20240706-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/1846_fga/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2013-1846_fga-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Verfassung <br>der Republik und des Kantons Genf
 
 (KV-GE)
 
-vom 14. Oktober 2012 (Stand am 6. Juli 2024)[^2]
+vom 14. Oktober 2012 (Stand am 1. Januar 2025)[^2]
 
 **Präambel**
 
@@ -1335,11 +1335,13 @@ Die Energiepolitik des Staates richtet sich nach den Grundsätzen:
 
 <sup>1</sup> Die Wasser- und Stromversorgung und -verteilung sowie die Ableitung und Behandlung von Abwasser sind, soweit es das Bundesrecht zulässt, ein Kantonsmonopol.
 
-<sup>2</sup> Das Monopol kann auf eine öffentlich-rechtliche Institution übertragen werden. Diese bietet auch weitere industrielle Dienstleistungen an, namentlich die Versorgung mit Gas und thermischer Energie sowie die Behandlung der Abfälle.
+<sup>2</sup> Die Verteilung und Versorgung mit thermischer Energie in strukturierenden thermischen Netzen sowie die Ausdehnung letzterer sind, soweit es das Bundesrecht zulässt, ebenfalls ein Kantonsmonopol.[^25]
 
-<sup>3</sup> Sie kauft die von Privatpersonen oder Unternehmen produzierte erneuerbare Energie zu angemessenen Bedingungen ab.
+<sup>3</sup> Diese Monopole können auf eine öffentlich-rechtliche Institution übertragen werden. Diese bietet auch weitere industrielle Dienstleistungen an, namentlich die Versorgung mit Gas und thermischer Energie in nichtstrukturierenden Netzen sowie die Behandlung der Abfälle.[^26]
 
-<sup>4</sup> Sie gestaltet keine degressiven Tarife, die nicht den energiepolitischen Zielen des Staates entsprechen.
+<sup>4</sup> Sie kauft die von Privatpersonen oder Unternehmen produzierte erneuerbare Energie zu angemessenen Bedingungen ab.[^27]
+
+<sup>5</sup> Sie gestaltet keine degressiven Tarife, die nicht den energiepolitischen Zielen des Staates entsprechen.[^28]
 
 ###### Art. 169 Kernenergie
 
@@ -1383,7 +1385,7 @@ Die kantonalen Behörden wenden sich mit allen ihnen zur Verfügung stehenden Mi
 
 <sup>2</sup> Das Betriebsdefizit der öffentlich-rechtlichen medizinischen Einrichtungen wird durch eine jährlich im Staatsbudget auszuweisende Subvention gedeckt.
 
-###### Art. 174A[^25] Genfer Institution zur häuslichen Pflege[^26]
+###### Art. 174A[^29] Genfer Institution zur häuslichen Pflege[^30]
 
 <sup>1</sup> Die Genfer Institution des öffentlichen Rechts zur häuslichen Pflege stellt Leistungen im Bereich der Hauspflege und der Selbstständigkeit von Personen sicher.
 
@@ -1477,11 +1479,11 @@ Der Staat gewährleistet die Sicherheit und die öffentliche Ordnung.
 
 <sup>1</sup> Der Staat fördert eine qualitativ hochstehende, vielfältige, umweltverträgliche Landwirtschaft in nächster Nähe.
 
-<sup>2</sup> Er ergreift Massnahmen, um die Risiken, die mit der Verwendung von Pflanzenschutzmitteln verbunden sind, zu reduzieren. Er fördert die Entwicklung alternativer Methoden, mit denen die Verwendung dieser Mittel begrenzt werden kann, insbesondere durch eine wirtschaftliche oder technische Unterstützung.[^27]
+<sup>2</sup> Er ergreift Massnahmen, um die Risiken, die mit der Verwendung von Pflanzenschutzmitteln verbunden sind, zu reduzieren. Er fördert die Entwicklung alternativer Methoden, mit denen die Verwendung dieser Mittel begrenzt werden kann, insbesondere durch eine wirtschaftliche oder technische Unterstützung.[^31]
 
-<sup>3</sup> Er fördert landwirtschaftliche Produkte aus dem Kanton.[^28]
+<sup>3</sup> Er fördert landwirtschaftliche Produkte aus dem Kanton.[^32]
 
-<sup>4</sup> Er unterstützt die Ausbildung und Beschäftigung in der Landwirtschaft.[^29]
+<sup>4</sup> Er unterstützt die Ausbildung und Beschäftigung in der Landwirtschaft.[^33]
 
 ###### Art. 188 Konsumentenschutz
 
@@ -1515,7 +1517,7 @@ Der Staat sorgt für die Information und den Schutz der Konsumentinnen und Konsu
 
 <sup>4</sup> Eine selbstständige öffentlich-rechtliche Anstalt führt die öffentlichen Verkehrsbetriebe.
 
-###### Art. 191A[^30] Luftverkehr
+###### Art. 191A[^34] Luftverkehr
 
 <sup>1</sup> Der internationale Flughafen Genf ist eine öffentlich-rechtliche Anstalt.
 
@@ -1533,7 +1535,7 @@ Der Staat sorgt für die Information und den Schutz der Konsumentinnen und Konsu
 
 <sup>3</sup> Der Staat kann Partnerschaften mit der Privatwirtschaft abschliessen.
 
-###### Art. 192A[^31] Seequerung
+###### Art. 192A[^35] Seequerung
 
 <sup>1</sup> Zur Bekämpfung der Verkehrsüberlastung, zur Förderung des Wohlstands der Region und zur Verbesserung der Lebensqualität verwirklicht der Kanton eine Seequerung, welche die Umfahrung von Genf vollendet.
 
@@ -1625,9 +1627,9 @@ Das Angebot an Tagesbetreuungsplätzen für Kinder im Vorschulalter wird am Beda
 
 <sup>2</sup> Er legt den Mindestbetrag der Familienzulagen fest.
 
-<sup>3</sup> Er gewährleistet in Ergänzung zur Bundesgesetzgebung eine durch paritätische Beiträge der Arbeitgeber und der Arbeitnehmenden finanzierte Versicherung von mindestens sechszehn Wochen bei Mutterschaft und von mindestens acht Wochen für den andern Elternteil. Auf gemeinsames Gesuch der beiden aus der Versicherung Begünstigten gewährleistet der Staat die Möglichkeit, dass einer der Begünstigten zwei Wochen der Versicherung auf den andern Begünstigten übertragen kann.[^32]
+<sup>3</sup> Er gewährleistet in Ergänzung zur Bundesgesetzgebung eine durch paritätische Beiträge der Arbeitgeber und der Arbeitnehmenden finanzierte Versicherung von mindestens sechszehn Wochen bei Mutterschaft und von mindestens acht Wochen für den andern Elternteil. Auf gemeinsames Gesuch der beiden aus der Versicherung Begünstigten gewährleistet der Staat die Möglichkeit, dass einer der Begünstigten zwei Wochen der Versicherung auf den andern Begünstigten übertragen kann.[^36]
 
-<sup>4</sup> Absatz 3 ist analog bei Adoption und bei Aufnahme zur dauerhaften Unterbringung anwendbar. Der Ehegatte oder eingetragene Partner des adoptierenden oder aufnehmenden Elternteils profitiert so von der Versicherung des andern Elternteils.[^33]
+<sup>4</sup> Absatz 3 ist analog bei Adoption und bei Aufnahme zur dauerhaften Unterbringung anwendbar. Der Ehegatte oder eingetragene Partner des adoptierenden oder aufnehmenden Elternteils profitiert so von der Versicherung des andern Elternteils.[^37]
 
 ###### Art. 206 Solidarität zwischen den Generationen
 
@@ -1659,7 +1661,7 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 <sup>2</sup> Er erleichtert ihre Einbürgerung. Das Verfahren ist einfach und rasch. Für das Verfahren darf nur eine kostendeckende Gebühr erhoben werden.
 
-###### Art. 210A[^34] Bekämpfung von Diskriminierung und Hass
+###### Art. 210A[^38] Bekämpfung von Diskriminierung und Hass
 
 <sup>1</sup> Der Staat verfolgt eine Politik der Bekämpfung von Diskriminierung und Hass.
 
@@ -1707,7 +1709,7 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 ### 13. Abschnitt: Kultur, kulturelles Erbe und Freizeit
 
-###### Art. 216[^35] Kunst und Kultur
+###### Art. 216[^39] Kunst und Kultur
 
 <sup>1</sup> Der Staat fördert das künstlerische und das kulturelle Schaffen. Er gewährleistet deren Vielfalt, Zugänglichkeit und Unterrichtung. Er fördert den kulturellen Austausch.
 
@@ -1755,7 +1757,7 @@ Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat 
 
 <sup>1</sup> Die externe Kontrolle des Staates wird vom Rechnungshof wahrgenommen.
 
-<sup>2</sup> Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.[^36]
+<sup>2</sup> Die Revision der Staatsrechnung wird vom Rechnungshof wahrgenommen.[^40]
 
 ###### Art. 223 Amtsgeheimnis
 
@@ -1799,7 +1801,7 @@ Artikel 131 gilt sinngemäss für die interne Kontrolle und Revision sowie für 
 
 <sup>2</sup> Personen, denen die politischen Rechte vor dem Inkrafttreten dieser Verfassung entzogen worden sind, bleiben bis zu einer Verfügung einer richterlichen Behörde, aber längstens während drei Jahren ohne politische Rechte. Sie können sich jederzeit an die Behörde nach dem vorangehenden Absatz oder an die im Ausführungsgesetz bestimmte richterliche Behörde wenden, die über den weiteren Entzug der politischen Rechte und gegebenenfalls dessen Umfang entscheiden wird.
 
-<sup>3</sup> Personen, denen die politischen Rechte bei Inkrafttreten des Verfassungsgesetzes vom 29. November 2020 entzogen waren, erhalten diese unverzüglich zurück.[^37]
+<sup>3</sup> Personen, denen die politischen Rechte bei Inkrafttreten des Verfassungsgesetzes vom 29. November 2020 entzogen waren, erhalten diese unverzüglich zurück.[^41]
 
 ###### Art. 229 Übergangsbestimmung zu Art. 56–64 und 71–76 <br>(Volksinitiativen)
 
@@ -2643,7 +2645,7 @@ Zusammenarbeit
 [^5]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 8. Juli 2023. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 3, 1245).
 [^6]: Angenommen in der Volksabstimmung vom 28. Nov. 2021, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 6 Abs. 1; 2022 2963).
 [^7]: Aufgehoben in der Volksabstimmung vom 29. Nov. 2020, mit Wirkung seit 19. Dez. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 2, 1414).
-[^8]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 22. Okt. 2016. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 4, 2017 5849).
+[^8]: Angenommen in der Volksabstimmung vom 25. Sept. 2016, in Kraft seit 22. Okt. 2016. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 4; 2017 5849).
 [^9]: Angenommen in der Volksabstimmung vom 3. März 2024, in Kraft seit 23. März 2024. Gewährleistungsbeschluss vom 17. März 2025 (BBl 2025 966 Art. 7; 2024 2852).
 [^10]: Angenommen in der Volksabstimmung vom 3. März 2024, in Kraft seit 23. März 2024. Gewährleistungsbeschluss vom 17. März 2025 (BBl 2025 966 Art. 7; 2024 2852).
 [^11]: Angenommen in der Volksabstimmung vom 28. Nov. 2021, in Kraft seit 1. Juni 2023. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 6 Abs. 1; 2022 2963).
@@ -2660,16 +2662,20 @@ Zusammenarbeit
 [^22]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
 [^23]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
 [^24]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
-[^25]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
-[^26]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^27]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
-[^28]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
-[^29]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
-[^30]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3, 2020 5111).
-[^31]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b 1499).
-[^32]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 8. Juli 2023. Gewährleistungsbeschluss vom 22. Sept. 2026 (BBl 2026 3035 Art. 1; 2024 1245).
-[^33]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 8. Juli 2023. Gewährleistungsbeschluss vom 22. Sept. 2026 (BBl 2026 3035 Art. 1; 2024 1245). Die Textelemente «ou d’accueil avec hébergement à caractère permanent» («und bei Aufnahme zur dauerhaften Unterbringung») und «ou accueillant» («oder aufnehmenden») werden nicht gewährleistet.
-[^34]: Angenommen in der Volksabstimmung vom 9. Juni 2024, in Kraft seit 6. Juli 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 5, 1707).
-[^35]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 15. Juni 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 5 147).
-[^36]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a 1499).
-[^37]: Angenommen in der Volksabstimmung vom 29. Nov. 2020, in Kraft seit 19. Dez. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 2, 1414).
+[^25]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 6 Abs. 2; 2022 2963).
+[^26]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 6 Abs. 2; 2022 2963).
+[^27]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 6 Abs. 2; 2022 2963).
+[^28]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 6 Abs. 2; 2022 2963).
+[^29]: Angenommen in der Volksabstimmung vom 27. Sept. 2020, in Kraft seit 17. Okt. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 1, 1414).
+[^30]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^31]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3; 2020 5111).
+[^32]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3; 2020 5111).
+[^33]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3; 2020 5111).
+[^34]: Angenommen in der Volksabstimmung vom 24. Nov. 2019, in Kraft seit 21. Dez. 2019. Gewährleistungsbeschluss vom 17. Sept. 2020 (BBl 2021 48 Art. 3; 2020 5111).
+[^35]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 2. Juli 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. b, 1499).
+[^36]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 8. Juli 2023. Gewährleistungsbeschluss vom 22. Sept. 2026 (BBl 2026 3035 Art. 1; 2024 1245).
+[^37]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 8. Juli 2023. Gewährleistungsbeschluss vom 22. Sept. 2026 (BBl 2026 3035 Art. 1; 2024 1245). Die Textelemente «ou d’accueil avec hébergement à caractère permanent» («und bei Aufnahme zur dauerhaften Unterbringung») und «ou accueillant» («oder aufnehmenden») werden nicht gewährleistet.
+[^38]: Angenommen in der Volksabstimmung vom 9. Juni 2024, in Kraft seit 6. Juli 2024. Gewährleistungsbeschluss vom 22. Sept. 2025 (BBl 2025 2770 Art. 5, 1707).
+[^39]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 15. Juni 2019. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 5, 147).
+[^40]: Angenommen in der Volksabstimmung vom 28. Febr. 2016, in Kraft seit 30. März 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 4 Bst. a, 1499).
+[^41]: Angenommen in der Volksabstimmung vom 29. Nov. 2020, in Kraft seit 19. Dez. 2020. Gewährleistungsbeschluss vom 21. Sept. 2021 (BBl 2021 2340 Art. 5 Abs. 2, 1414).
