@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "814.101"
 title: "Standeskommissionsbeschluss über Abfallbewirtschaftung und Gebührenbezug"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/814.101/versions/2124/show_as_json"
+version: "2025-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/814.101/versions/2319/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/769"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über Abfallbewirtschaftung und Gebührenbezug \*
 
 (StKB Abfall)
 
-vom 07.01.1997 (Stand 01.01.2020)
+vom 07.01.1997 (Stand 01.01.2025)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -60,7 +60,7 @@ beschliesst:
 - c) die Errichtung von Sammelstellen für die Abgabe der separat zu sammelnden Wertstoffe sowie die Organisation von Separatsammlungen;
 - d) \* den Betrieb der zentralen Wertstoffsammelstelle (Ökohof);
 - e) die Organisation von Grüngutentsorgungen;
-- f) den Erlass von Abfallführern, in welchen alle notwendigen Informationen zur Abfallentsorgung und die von der Standeskommission beschlossenen Gebühren aufzunehmen sind. Die Abfallführer sind allen Haushaltungen zuzustellen.
+- f) \* den Erlass der Abfall-Info, in welcher alle notwendigen Informationen zur Abfallentsorgung und die von der Standeskommission beschlossenen Gebühren aufzunehmen sind. Die Abfall-Info ist allen Haushaltungen zuzustellen.
 
 ###### Art. 6 Mitwirkung der Bezirke
 
@@ -80,13 +80,13 @@ beschliesst:
 
 ###### Art. 8 Bereitstellung der Abfälle
 
-<sup>1</sup> In den Abfallführern werden die zulässigen bzw. zu verwendenden Abfallbehältnisse sowie deren Kennzeichnung vorgeschrieben. Defekte, überfüllte und nicht zugelassene Abfallbehältnisse werden nicht entsorgt.
+<sup>1</sup> In der Abfall-Info werden die zulässigen bzw. zu verwendenden Abfallbehältnisse sowie deren Kennzeichnung vorgeschrieben. Defekte, überfüllte und nicht zugelassene Abfallbehältnisse werden nicht entsorgt. \*
 
-<sup>2</sup> Der Fussgänger- und Fahrverkehr darf durch die Bereitstellung der Abfälle nicht behindert werden. In den Wintermonaten ist besonders auf die Schneeräumung Rücksicht zu nehmen. \*
+<sup>2</sup> Der Fuss- und Fahrverkehr darf durch die Bereitstellung der Abfälle nicht behindert werden. In den Wintermonaten ist besonders auf die Schneeräumung Rücksicht zu nehmen. \*
 
 <sup>3</sup> Für einzelne Überbauungen oder Gebiete können Standplätze für die Abfallbehältnisse bezeichnet werden.
 
-<sup>4</sup> Für die vorschriftsgemässe Bereitstellung der Abfälle sind bei Wohnungen die Bewohner, bei Betrieben und Anlagen deren Betreiber[^1] verantwortlich.
+<sup>4</sup> Für die vorschriftsgemässe Bereitstellung der Abfälle sind bei Wohnungen die Bewohnenden, bei Betrieben und Anlagen deren Betreibende verantwortlich. \*
 
 ###### Art. 9 Einschränkungen bei der Kehrichtabfuhr
 
@@ -111,7 +111,7 @@ beschliesst:
 
 <sup>2</sup> In Abfallbehältern an öffentlichen Strassen und in öffentlichen Anlagen dürfen nur Kleinstmengen (keine Säcke, Taschen) von Abfällen deponiert werden, die der Zusammensetzung des Hauskehrichts entsprechen. \*
 
-<sup>3</sup> Die Hundekotbehälter sind ausschliesslich für die Aufnahme von Hundekot-Sammelsäcken bestimmt. Die Hundehalter sind angehalten, den Hundekot aufzunehmen und richtig zu entsorgen.
+<sup>3</sup> Die Hundekotbehälter sind ausschliesslich für die Aufnahme von Hundekot-Sammelsäcken bestimmt. Die Hundehaltenden sind angehalten, den Hundekot aufzunehmen und richtig zu entsorgen. \*
 
 <sup>4</sup> Das Bereitstellen von für die Kehricht- oder Spezialabfuhr bestimmten Abfällen bei den Wertstoffsammelstellen ist verboten. \*
 
@@ -125,11 +125,11 @@ beschliesst:
 
 <sup>4</sup> Standplätze auf Campingplätzen sind Wohnungen gleichgestellt. \*
 
-<sup>5</sup> Für die Bezahlung der Grundgebühr haftet der Grundeigentümer im Zeitpunkt der Rechnungsstellung, die in der Regel in der ersten Jahreshälfte erfolgt. Bei in Stockwerkeigentumsanteile aufgeteilten Liegenschaften haftet die Stockwerkeigentümergemeinschaft für die Bezahlung der gesamten Grundgebühr. \*
+<sup>5</sup> Für die Bezahlung der Grundgebühr haftet die Grundeigentümerschaft im Zeitpunkt der Rechnungsstellung, die in der ersten Jahreshälfte erfolgt. Bei in Stockwerkeigentumsanteile aufgeteilten Liegenschaften haftet die Stockwerkeigentümergemeinschaft für die Bezahlung der gesamten Grundgebühr. \*
 
 ###### Art. 12a \* Ausnahmen
 
-<sup>1</sup> Das Departement kann für grenznahe Gebiete die Abfallbewirtschaftung abweichend regeln und insbesondere mit ausserkantonalen Entsorgern Verträge abschliessen. Die Gebühren für diese Gebiete können abweichend von diesem Standeskommissionsbeschluss geregelt werden.
+<sup>1</sup> Das Departement kann für grenznahe Gebiete die Abfallbewirtschaftung abweichend regeln und insbesondere mit ausserkantonalen Entsorgungsunternehmen Verträge abschliessen. Die Gebühren für diese Gebiete können abweichend von diesem Standeskommissionsbeschluss geregelt werden. \*
 
 ###### Art. 12b \* Pauschalgebühren
 
@@ -161,13 +161,13 @@ beschliesst:
 
 <sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission rückwirkend auf den 1. Januar 1997 in Kraft.
 
-# A1. Anhang 1: Gebührentarif (inkl. 7.7% MWSt.) \*
+# A1. Anhang 1: Gebührentarif (inkl. MWSt.) \*
 
 ## A1.1. Grundgebühren
 
 ###### Art. A1-1 \* Grundgebühr und Zuschläge \*
 
-<sup>1</sup> Die Grundgebühr pro überbaute Liegenschaft beträgt Fr. 51.--. Pro weitere Wohnung und pro weiterem Gewerbe- oder Industriebetrieb wird ein Gebührenzuschlag von Fr. 33.-- erhoben. \*
+<sup>1</sup> Die Grundgebühr pro überbaute Liegenschaft beträgt Fr. 76.--. Pro weitere Wohnung und pro weiterem Gewerbe- oder Industriebetrieb wird ein Gebührenzuschlag von Fr. 56.-- erhoben. \*
 
 ## A1.2. Mengenabhängige Gebühren
 
@@ -195,11 +195,11 @@ beschliesst:
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Kompostierbare Abfälle können im inneren Landesteil in Säcken oder zu Bündeln gebunden an den Grüngutsammeltagen zur Abholung bereitgestellt oder während den Öffnungszeiten in der zentralen Wertstoffsammelstelle abgeben werden. Es gilt:
+<sup>2</sup> Kompostierbare Abfälle können im inneren Landesteil in Tonnen oder zu Bündeln gebunden an den Grüngutsammeltagen zur Abholung bereitgestellt oder während den Öffnungszeiten in der zentralen Wertstoffsammelstelle abgeben werden. Es gilt: \*
 
-- a) \* Säcke oder Gebinde mit einem Volumen von 35 Litern sind mit einer Gebührenmarke zu versehen;
-- b) \* Säcke oder Gebinde mit einem Volumen von 60 Litern oder Bündel mit einer Grösse von weniger als 100 cm x 50 cm x 50 cm sind mit zwei Gebührenmarken zu versehen;
-- c) \* Säcke oder Gebinde mit einem Volumen von 110 Litern sind mit drei Gebührenmarken zu versehen;
+- a) \* Tonne mit einem Volumen von 35 Litern sind mit einer Gebührenmarke zu versehen;
+- b) \* Tonne mit einem Volumen von 60 Litern oder Bündel mit einer Grösse von weniger als 100 cm x 50 cm x 50 cm sind mit zwei Gebührenmarken zu versehen;
+- c) \* Tonne mit einem Volumen von 110 Litern sind mit drei Gebührenmarken zu versehen;
 - d) \* Bündel mit Massen von mehr als 100 cm x 50 cm x 50 cm sind mit vier Gebührenmarken zu versehen; sie dürfen maximal ein Gewicht von 25 Kilogramm aufweisen.
 - e) \* Bei der Abgabe in der zentralen Wertstoffsammelstelle sind pro Kubikmeter Abfall Fr. 25.60 zu bezahlen oder 16 Gebührenmarken abzugeben.
 - f) \* Der Preis einer Gebührenmarke beträgt Fr. 1.60.
@@ -278,6 +278,19 @@ cGS -
 | 03.03.2020 | 01.01.2020 | Art. A1-4 Abs. 2, e) | eingefügt | 2020-6 |
 | 03.03.2020 | 01.01.2020 | Art. A1-4 Abs. 2, f) | eingefügt | 2020-6 |
 | 03.03.2020 | 01.01.2020 | Art. A1-5 | eingefügt | 2020-6 |
+| 05.11.2024 | 01.01.2025 | Art. 5 Abs. 1, f) | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. 8 Abs. 1 | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. 8 Abs. 2 | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. 8 Abs. 4 | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. 11 Abs. 3 | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. 12 Abs. 5 | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. 12a Abs. 1 | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Titel A1. | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. A1-1 Abs. 1 | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. A1-4 Abs. 2 | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. A1-4 Abs. 2, a) | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. A1-4 Abs. 2, b) | geändert | 2024-28 |
+| 05.11.2024 | 01.01.2025 | Art. A1-4 Abs. 2, c) | geändert | 2024-28 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -293,14 +306,19 @@ cGS -
 | Art. 4 Abs. 4 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 5 Abs. 1, a) | 18.12.2001 | 01.01.2002 | geändert | - |
 | Art. 5 Abs. 1, d) | 14.05.2013 | 01.05.2013 | eingefügt | - |
+| Art. 5 Abs. 1, f) | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. 6 Abs. 1 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 7 Abs. 1 | 18.12.2001 | 01.01.2002 | geändert | - |
 | Art. 7 Abs. 1 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 7 Abs. 2 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. 8 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. 8 Abs. 2 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. 8 Abs. 2 | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
+| Art. 8 Abs. 4 | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. 10 | 18.12.2001 | 01.01.2002 | geändert | - |
 | Art. 10 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 11 Abs. 2 | 18.12.2001 | 01.01.2002 | geändert | - |
+| Art. 11 Abs. 3 | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. 11 Abs. 4 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 12 Abs. 2 | 14.05.2013 | 01.05.2013 | geändert | - |
 | Art. 12 Abs. 2 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
@@ -309,7 +327,9 @@ cGS -
 | Art. 12 Abs. 4 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
 | Art. 12 Abs. 5 | 18.12.2001 | 01.01.2002 | eingefügt | - |
 | Art. 12 Abs. 5 | 14.05.2013 | 01.05.2013 | geändert | - |
+| Art. 12 Abs. 5 | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. 12a | 14.05.2013 | 01.05.2013 | eingefügt | - |
+| Art. 12a Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. 12b | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
 | Art. 13 Abs. 1 | 22.04.2014 | 01.01.2015 | geändert | - |
 | Art. 14 Abs. 1 | 16.08.2004 | 16.08.2004 | geändert | - |
@@ -317,9 +337,11 @@ cGS -
 | Art. 14 Abs. 2 | 16.08.2004 | 16.08.2004 | aufgehoben | - |
 | Art. 16 | 16.08.2004 | 16.08.2004 | geändert | - |
 | Titel A1. | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Titel A1. | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. A1-1 | 14.05.2013 | 01.01.2013 | geändert | - |
 | Art. A1-1 | 03.03.2020 | 01.01.2020 | Titel geändert | 2020-6 |
 | Art. A1-1 Abs. 1 | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. A1-1 Abs. 1 | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. A1-2 | 14.05.2013 | 01.01.2013 | geändert | - |
 | Art. A1-2 Abs. 2 | 22.04.2014 | 01.01.2015 | geändert | - |
 | Art. A1-3 | 14.05.2013 | 01.01.2013 | geändert | - |
@@ -327,12 +349,14 @@ cGS -
 | Art. A1-4 | 14.05.2013 | 01.01.2013 | geändert | - |
 | Art. A1-4 | 03.03.2020 | 01.01.2020 | Titel geändert | 2020-6 |
 | Art. A1-4 Abs. 1 | 03.03.2020 | 01.01.2020 | aufgehoben | 2020-6 |
+| Art. A1-4 Abs. 2 | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. A1-4 Abs. 2, a) | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. A1-4 Abs. 2, a) | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. A1-4 Abs. 2, b) | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. A1-4 Abs. 2, b) | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. A1-4 Abs. 2, c) | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
+| Art. A1-4 Abs. 2, c) | 05.11.2024 | 01.01.2025 | geändert | 2024-28 |
 | Art. A1-4 Abs. 2, d) | 03.03.2020 | 01.01.2020 | geändert | 2020-6 |
 | Art. A1-4 Abs. 2, e) | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
 | Art. A1-4 Abs. 2, f) | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
 | Art. A1-5 | 03.03.2020 | 01.01.2020 | eingefügt | 2020-6 |
-
-[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
