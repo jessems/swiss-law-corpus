@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.060"
 title: "Verordnung über das Aufnahmeverfahren an den Mittelschulen"
 lang: "it"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/242176/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249198/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8882"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sulla procedura d'ammissione alle scuole medie
 superiori (Ordinanza sull'ammissione)
-del 2 settembre 2008 (stato 1 agosto 2024)
+del 2 settembre 2008 (stato 1 gennaio 2025)
 
 emanata dal Governo il 2 settembre 2008
 visti l'art. 45 della Costituzione cantonale1) e l'art. 19 della legge sulle scuole medie2)
@@ -151,7 +151,7 @@ Art. 4e *
 5. Vie legali
 1
 Una volta esaurite le vie di impugnazione interne alla scuola, le decisioni concernenti il mancato superamento di esami scritti e il mancato superamento della proce dura d'ammissione possono essere impugnate entro dieci giorni mediante ricorso al
-Tribunale amministrativo.
+Tribunale d'appello. *
 
 2. Organizzazione dell'esame d'ammissione cantonale *
 Art. 5
@@ -1098,6 +1098,7 @@ Decisione
 25.06.2019
 25.06.2019
 25.06.2019
+04.04.2023
 29.04.2024
 29.04.2024
 29.04.2024
@@ -1144,6 +1145,7 @@ Entrata in vigore
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2025
 01.08.2024
 01.08.2024
 01.08.2024
@@ -1188,6 +1190,7 @@ Art. 22 cpv. 1, 3.
 Art. 23 cpv. 2
 Art. 25
 Art. 28a
+Art. 4e cpv. 1
 Art. 1 cpv. 1
 Art. 3 cpv. 1
 Art. 4 cpv. 1, 4.
@@ -1242,6 +1245,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 
 Rimando AGS
 2019-009
@@ -1276,6 +1280,7 @@ Rimando AGS
 2019-009
 2019-009
 2019-009
+2023-009
 2024-009
 2024-009
 2024-009
@@ -1341,6 +1346,7 @@ Art. 4b cpv. 4
 Art. 4c
 Art. 4d
 Art. 4e
+Art. 4e cpv. 1
 Titolo 2.
 Art. 6 cpv. 1
 Art. 6 cpv. 1
@@ -1349,7 +1355,6 @@ Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 6 cpv. 3
 Art. 6 cpv. 4
-Art. 7
 Art. 7
 Art. 7
 
@@ -1404,6 +1409,7 @@ Decisione
 25.06.2019
 25.06.2019
 25.06.2019
+04.04.2023
 27.06.2017
 21.06.2011
 30.06.2015
@@ -1414,7 +1420,6 @@ Decisione
 25.06.2019
 21.06.2011
 30.06.2015
-27.06.2017
 
 Entrata in vigore
 01.09.2008
@@ -1467,6 +1472,7 @@ Entrata in vigore
 01.08.2019
 01.08.2019
 01.08.2019
+01.01.2025
 01.08.2017
 01.08.2011
 01.08.2015
@@ -1477,7 +1483,6 @@ Entrata in vigore
 01.08.2019
 01.08.2011
 01.08.2015
-01.08.2017
 
 Cambiamento
 prima versione
@@ -1534,13 +1539,13 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 modifica
 modifica
 introduzione
 revisione totale
 modifica titolo
-abrogazione
 
 Rimando AGS
 2015-029
@@ -1590,6 +1595,7 @@ Rimando AGS
 2019-009
 2019-009
 2019-009
+2023-009
 2017-027
 2015-029
 2015-029
@@ -1597,12 +1603,12 @@ Rimando AGS
 2017-027
 2019-009
 2015-029
-2017-027
 
 13
 
 425.060
 Elemento
+Art. 7
 Art. 7 cpv. 1
 Art. 7 cpv. 1, 1.
 Art. 7 cpv. 1, 2.
@@ -1668,11 +1674,11 @@ Art. 17 cpv. 1
 Art. 17 cpv. 1
 Art. 17 cpv. 1
 Art. 17 cpv. 1
-Art. 17 cpv. 1, 1.
 
 14
 
 Decisione
+27.06.2017
 30.06.2015
 30.06.2015
 30.06.2015
@@ -1738,9 +1744,9 @@ Decisione
 19.06.2018
 25.06.2019
 29.04.2024
-25.06.2019
 
 Entrata in vigore
+01.08.2017
 01.08.2015
 01.08.2015
 01.08.2015
@@ -1806,9 +1812,9 @@ Entrata in vigore
 01.08.2018
 01.08.2019
 01.08.2024
-01.08.2019
 
 Cambiamento
+abrogazione
 modifica
 abrogazione
 abrogazione
@@ -1874,9 +1880,9 @@ modifica
 modifica
 modifica
 modifica
-introduzione
 
 Rimando AGS
+2017-027
 2015-029
 2015-029
 2015-029
@@ -1935,10 +1941,10 @@ Rimando AGS
 2018-008
 2019-009
 2024-009
-2019-009
 
 425.060
 Elemento
+Art. 17 cpv. 1, 1.
 Art. 17 cpv. 1, 2.
 Art. 17 cpv. 1, 3.
 Art. 17 cpv. 1, 4.
@@ -1988,6 +1994,7 @@ Decisione
 25.06.2019
 25.06.2019
 25.06.2019
+25.06.2019
 27.06.2017
 30.06.2015
 12.05.2009
@@ -2027,6 +2034,7 @@ Decisione
 25.06.2019
 
 Entrata in vigore
+01.08.2019
 01.08.2019
 01.08.2019
 01.08.2019
@@ -2076,6 +2084,7 @@ introduzione
 introduzione
 introduzione
 introduzione
+introduzione
 modifica
 modifica
 modifica
@@ -2115,6 +2124,7 @@ introduzione
 abrogazione
 
 Rimando AGS
+2019-009
 2019-009
 2019-009
 2019-009
