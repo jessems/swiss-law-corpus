@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-232-20240101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-232-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les travailleurs détachés en Suisse
 
 (Odét)
 
-du 21 mai 2003 (État le 1<sup>er</sup> janvier 2024)
+du 21 mai 2003 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -128,11 +128,11 @@ L’annonce doit être faite au moyen d’un formulaire officiel. Elle porte en 
 
 <sup>6</sup> À la demande de l’employeur, l’autorité confirme la réception de l’annonce. La confirmation est soumise à émolument.
 
-<sup>6bis</sup> Lorsque l’annonce est faite en ligne au moyen du formulaire officiel du Secrétariat d’État aux migrations, celui-ci transmet les données pertinentes à l’autorité cantonale compétente. Le traitement des données est régi par l’art. 6 de l’ordonnance SYMIC du 12 avril 2006[^10].[^11]
+<sup>6bis</sup> …[^10]
 
-<sup>7</sup> L’art. 19 de l’ordonnance du 23 novembre 1994 sur le Registre central des étrangers[^12] est applicable.
+<sup>7</sup> …[^11]
 
-<sup>8</sup> L’art. 18 de l’ordonnance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)[^13] est applicable.[^14]
+<sup>8</sup> …[^12]
 
 ###### Art. 7 Exceptions à l’annonce obligatoire
 
@@ -140,7 +140,7 @@ L’annonce doit être faite au moyen d’un formulaire officiel. Elle porte en 
 
 <sup>2</sup> Dans ce cas, les autorités qui délivrent les autorisations remettront une copie des autorisations accordées à l’autorité cantonale chargée de recevoir les annonces.
 
-<sup>3</sup> Dans les branches régies par une convention collective de travail déclarée de force obligatoire, l’autorité qui délivre les autorisations ou l’autorité cantonale chargée de recevoir les annonces transmet aux organes d’exécution paritaires compétents une copie de la décision d’autorisation.[^15]
+<sup>3</sup> Dans les branches régies par une convention collective de travail déclarée de force obligatoire, l’autorité qui délivre les autorisations ou l’autorité cantonale chargée de recevoir les annonces transmet aux organes d’exécution paritaires compétents une copie de la décision d’autorisation.[^13]
 
 ## Section 3 Preuve du versement des contributions sociales à l’étranger
 
@@ -152,7 +152,7 @@ Les organes de contrôle peuvent exiger de l’employeur étranger qu’il prouv
 - b. si l’employeur n’a pas satisfait spontanément ou n’a satisfait que de façon incomplète à l’obligation d’annoncer visée à l’art. 6 de la loi;
 - c. si d’autres éléments amènent l’autorité à douter que l’employeur ait respecté la loi.
 
-## Section 4[^16] Devoir de diligence de l’entrepreneur contractant lors de l’attribution de travaux à des sous-traitants
+## Section 4[^14] Devoir de diligence de l’entrepreneur contractant lors de l’attribution de travaux à des sous-traitants
 
 ###### Art. 8a Salaire minimum net
 
@@ -168,7 +168,7 @@ Le salaire minimum net est le salaire minimum selon l’art. 2, al. 1, let. a, d
 
 <sup>1</sup>
 
-L’entrepreneur contractant peut se faire présenter par le sous-traitant en particulier les documents suivants mettant en évidence que ce dernier respecte les conditions minimales de salaire et de travail, conformément à l’art. 2, al. 1, de la loi:[^17]
+L’entrepreneur contractant peut se faire présenter par le sous-traitant en particulier les documents suivants mettant en évidence que ce dernier respecte les conditions minimales de salaire et de travail, conformément à l’art. 2, al. 1, de la loi:[^15]
 
 - a.
   l’attestation de détachement signée par le sous-traitant et par le travailleur, fournissant des indications sur:
@@ -180,8 +180,8 @@ L’entrepreneur contractant peut se faire présenter par le sous-traitant en pa
   - 1. la liste des travailleurs prévus pour exécuter les travaux ou la liste du personnel régulier employé en Suisse,
   - 2. l’indication de l’affectation à la classe de salaire, des salaires minimaux et de la durée du travail fixés dans la convention collective de travail déclarée de force obligatoire applicable,
   - 3. l’attestation écrite des travailleurs certifiant qu’ils reçoivent la rémunération minimale prescrite pour leur classe de salaire;
-- c.[^18] une attestation des organes d’exécution paritaires des conventions collectives de travail déclarées de force obligatoire, qui indique si le sous-traitant a été contrôlé et s’il respecte les conditions de salaire et de travail visées à l’art. 2, al. 1, de la loi;
-- d.[^19] la mention du sous-traitant dans un registre tenu par les employeurs et les travailleurs ou par une autorité, qui indique si le sous-traitant a été contrôlé et s’il respecte les conditions de salaire et de travail visées à l’art. 2, al. 1, de la loi.
+- c.[^16] une attestation des organes d’exécution paritaires des conventions collectives de travail déclarées de force obligatoire, qui indique si le sous-traitant a été contrôlé et s’il respecte les conditions de salaire et de travail visées à l’art. 2, al. 1, de la loi;
+- d.[^17] la mention du sous-traitant dans un registre tenu par les employeurs et les travailleurs ou par une autorité, qui indique si le sous-traitant a été contrôlé et s’il respecte les conditions de salaire et de travail visées à l’art. 2, al. 1, de la loi.
 
 <sup>2</sup>
 
@@ -215,19 +215,19 @@ Le devoir de diligence de l’entrepreneur contractant lui impose de prendre les
 
 # Chapitre 2 Financement des commissions paritaires
 
-###### Art. 8d[^20] Contributions aux frais de contrôle et d’exécution
+###### Art. 8d[^18] Contributions aux frais de contrôle et d’exécution
 
 Les employeurs étrangers qui détachent des travailleurs en Suisse sont également redevables des contributions aux frais de contrôle et d’exécution imposées aux employeurs et aux travailleurs par les conventions collectives de travail déclarées de force obligatoire (CCT). Ils s’acquitteront envers les organes paritaires institués par la CCT de la totalité des contributions dues par les employeurs et par les travailleurs.
 
-###### Art. 9 Indemnisation des partenaires sociaux[^21]
+###### Art. 9 Indemnisation des partenaires sociaux[^19]
 
-<sup>1</sup> Les partenaires sociaux parties à une CCT déclarée de force obligatoire ont droit à l’indemnisation des frais qu’entraîne pour eux l’application de la loi en sus de l’exécution habituelle de la CCT.[^22]
+<sup>1</sup> Les partenaires sociaux parties à une CCT déclarée de force obligatoire ont droit à l’indemnisation des frais qu’entraîne pour eux l’application de la loi en sus de l’exécution habituelle de la CCT.[^20]
 
-<sup>1bis</sup> Ils ont droit à l’indemnisation des frais non couverts qu’entraîne pour eux, dans l’exécution de la CCT, le contrôle des prises d’emploi soumises à l’obligation d’annonce en vertu de l’art. 9, al. 1<sup>bis</sup>, de l’ordonnance du 22 mai 2002 sur l’introduction à la libre circulation des personnes[^23].[^24]
+<sup>1bis</sup> Ils ont droit à l’indemnisation des frais non couverts qu’entraîne pour eux, dans l’exécution de la CCT, le contrôle des prises d’emploi soumises à l’obligation d’annonce en vertu de l’art. 9, al. 1<sup>bis</sup>, de l’ordonnance du 22 mai 2002 sur l’introduction à la libre circulation des personnes[^21].[^22]
 
-<sup>2</sup> L’indemnité prévue par les al. 1 et 1<sup>bis</sup> est prise en charge par la Confédération s’il s’agit d’une déclaration de force obligatoire prononcée par la Confédération et par le canton qui a rendu la décision s’il s’agit d’une déclaration de force obligatoire cantonale.[^25]
+<sup>2</sup> L’indemnité prévue par les al. 1 et 1<sup>bis</sup> est prise en charge par la Confédération s’il s’agit d’une déclaration de force obligatoire prononcée par la Confédération et par le canton qui a rendu la décision s’il s’agit d’une déclaration de force obligatoire cantonale.[^23]
 
-<sup>3</sup> Le montant et les modalités du droit à l’indemnité prévue aux al. 1 et 1<sup>bis</sup> sont fixés, selon les cas, soit par la Direction du travail du Secrétariat d’État à l’économie (SECO), soit par l’autorité désignée à cet effet par le canton. L’indemnité est calculée sur la base du coût des tâches d’exécution concernées. Les autorités peuvent conclure des accords de prestations avec les partenaires sociaux. Les art. 16*b,*al. 2 et 3, et 16*c*, let. c à h s’appliquent par analogie.[^26]
+<sup>3</sup> Le montant et les modalités du droit à l’indemnité prévue aux al. 1 et 1<sup>bis</sup> sont fixés, selon les cas, soit par la Direction du travail du Secrétariat d’État à l’économie (SECO), soit par l’autorité désignée à cet effet par le canton. L’indemnité est calculée sur la base du coût des tâches d’exécution concernées. Les autorités peuvent conclure des accords de prestations avec les partenaires sociaux. Les art. 16*b,*al. 2 et 3, et 16*c*, let. c à h s’appliquent par analogie.[^24]
 
 # Chapitre 3 Commissions tripartites
 
@@ -235,7 +235,7 @@ Les employeurs étrangers qui détachent des travailleurs en Suisse sont égalem
 
 ###### Art. 10 Nomination
 
-La Confédération et les cantons désignent les représentants des partenaires sociaux au sein des commissions tripartites parmi les personnes proposées par les associations représentatives des employeurs et des travailleurs, pour autant que ces dernières aient fait usage de leur droit de faire des propositions (360*b*, al. 2, CO[^27]).
+La Confédération et les cantons désignent les représentants des partenaires sociaux au sein des commissions tripartites parmi les personnes proposées par les associations représentatives des employeurs et des travailleurs, pour autant que ces dernières aient fait usage de leur droit de faire des propositions (360*b*, al. 2, CO[^25]).
 
 ###### Art. 11 Tâches des commissions tripartites
 
@@ -245,7 +245,7 @@ Les commissions tripartites doivent au moins:
 
 - a. évaluer la documentation, les informations et les statistiques existantes relatives aux salaires et à la durée du travail;
 - b. participer à la constatation des salaires usuels dans la branche, la profession et la localité, ce qui implique la recherche des documents et des informations nécessaires et disponibles auprès, notamment, de la Confédération ou du canton;
-- c. observer le marché du travail et constater les abus au sens des art. 360*a*, al. 1, et 360*b*, al. 3, CO[^28] et de l’art. 1*a* de la loi fédérale du 28 septembre 1956 permettant d’étendre le champ d’application de la convention collective de travail[^29];
+- c. observer le marché du travail et constater les abus au sens des art. 360*a*, al. 1, et 360*b*, al. 3, CO[^26] et de l’art. 1*a* de la loi fédérale du 28 septembre 1956 permettant d’étendre le champ d’application de la convention collective de travail[^27];
 - d. examiner les cas individuels et rechercher un accord avec l’employeur concerné, conformément à l’art. 360*b*, al. 3, CO;
 - e. formuler des propositions aux autorités cantonales et aux autorités fédérales quant à l’adoption d’un contrat-type de travail, à la déclaration de force obligatoire d’une convention collective de travail et à la modification ou à l’abrogation de tels actes;
 - f. contrôler le respect des salaires minimaux fixés par les contrats-types de travail, conformément à l’art. 7, al. 1, let. b, de la loi;
@@ -271,7 +271,7 @@ La commission tripartite peut faire appel à des experts. Elle peut créer des g
 
 <sup>4</sup> Au besoin, la commission tripartite fédérale peut créer un groupe de coordination Confédération-cantons ad hoc ou permanent.
 
-###### Art. 13a[^30] Plateforme de communication électronique
+###### Art. 13a[^28] Plateforme de communication électronique
 
 <sup>1</sup> Le SECO est responsable de la sécurité des données sur la plateforme de communication électronique visée à l’art. 8*a* de la loi.
 
@@ -305,13 +305,13 @@ La commission tripartite peut faire appel à des experts. Elle peut créer des g
 
 <sup>1</sup> Le Conseil fédéral nomme au début de chaque période législative les membres de la commission tripartite fédérale.
 
-<sup>2</sup> La commission tripartite fédérale se compose de 18 membres, à savoir de six représentants des associations de travailleurs, de six représentants des associations d’employeurs ainsi que de trois représentants de la Confédération et de trois représentants des cantons.[^31]
+<sup>2</sup> La commission tripartite fédérale se compose de 18 membres, à savoir de six représentants des associations de travailleurs, de six représentants des associations d’employeurs ainsi que de trois représentants de la Confédération et de trois représentants des cantons.[^29]
 
-<sup>3</sup> La représentation de la Confédération est composée d’une personne du Secrétariat d’État aux migrations[^32] et de deux personnes de la Direction du travail du SECO.[^33]
+<sup>3</sup> La représentation de la Confédération est composée d’une personne du Secrétariat d’État aux migrations[^30] et de deux personnes de la Direction du travail du SECO.[^31]
 
-<sup>4</sup> La commission tripartite fédérale est placée sous la présidence d’un membre de la Direction du travail du SECO La Direction en assure aussi le secrétariat. La commission se constitue elle-même. Elle édicte un règlement qui fixe les modalités de son organisation et notamment ses compétences, celles des sous-commissions, des membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^34].[^35]
+<sup>4</sup> La commission tripartite fédérale est placée sous la présidence d’un membre de la Direction du travail du SECO La Direction en assure aussi le secrétariat. La commission se constitue elle-même. Elle édicte un règlement qui fixe les modalités de son organisation et notamment ses compétences, celles des sous-commissions, des membres et de la présidence. Elle soumet son règlement à l’approbation du Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^32].[^33]
 
-## Section 4[^36] Inspecteurs
+## Section 4[^34] Inspecteurs
 
 ###### Art. 16a Volume de l’activité d’inspection
 
@@ -322,7 +322,7 @@ Le volume de l’activité d’inspection visé à l’art. 7*a* de la loi est d
 - c. branches qui constituent le marché cantonal du travail et leur soumission éventuelle à une CCT déclarée de force obligatoire;
 - d. dispersion géographique des entreprises;
 - e. relations transfrontalières;
-- f. collaboration mise en place entre le canton et les partenaires sociaux dans le but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360*b*, al. 3, CO[^37];
+- f. collaboration mise en place entre le canton et les partenaires sociaux dans le but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360*b*, al. 3, CO[^35];
 - g. collaboration mise en place au sein du canton entre différentes autorités.
 
 ###### Art. 16b Accord de prestations
@@ -364,9 +364,9 @@ Les activités de l’inspection portent sur les tâches suivantes:
 
 <sup>2</sup> L’al. 1 s’applique également lorsqu’une collaboration entre les autorités cantonales et les partenaires sociaux a été fixée.
 
-## Section 5[^38] Nombre de contrôles
+## Section 5[^36] Nombre de contrôles
 
-###### Art. 16e[^39]
+###### Art. 16e[^37]
 
 Les organes paritaires chargés de l’exécution d’une convention collective de travail et les commissions tripartites chargées des tâches d’inspection prévues à l’art. 7*a* de la loi doivent effectuer au total 35 000 contrôles par an. Le nombre des contrôles à indemniser est fixé dans les accords de prestations conclus conformément à l’art. 9, al. 3, de la présente ordonnance et à l’art. 7*a*, al. 3, de la loi.
 
@@ -376,9 +376,9 @@ Les organes paritaires chargés de l’exécution d’une convention collective 
 
 <sup>1</sup> L’autorité fédérale compétente au sens des art. 9, al. 3, et 14 de la loi est la Direction du travail du Secrétariat d’État à l’économie.
 
-<sup>2</sup> L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution de contrôles par la commission tripartite au sens de l’art. 360*b*, al. 5, CO[^40] est le DEFR.[^41]
+<sup>2</sup> L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution de contrôles par la commission tripartite au sens de l’art. 360*b*, al. 5, CO[^38] est le DEFR.[^39]
 
-###### Art. 17a[^42] Liste des employeurs sanctionnés
+###### Art. 17a[^40] Liste des employeurs sanctionnés
 
 <sup>1</sup>
 
@@ -393,7 +393,9 @@ Le Secrétariat d’État à l’économie tient à jour une liste, accessible p
 
 ## Section 1 Modification du droit en vigueur
 
-###### Art. 18[^43]
+###### Art. 18
+
+…[^41]
 
 ## Section 2 Entrée en vigueur
 
@@ -414,37 +416,35 @@ Annexe
 [^7]: Introduite par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5755).
 [^8]: Introduite par le ch. I de l’O du 19 sept. 2014, en vigueur depuis le 1er nov. 2014 (RO 2014 3175).
 [^9]: Introduite par le ch. I de l’O du 16 avr. 2013, en vigueur depuis le 15 mai 2013 (RO 2013 1259).
-[^10]: RS 142.513
-[^11]: Introduit par le ch. II de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 883).
-[^12]: [RO 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 ch. 3, 2003 1380 art. 18 ch. 1, 2004 1569 ch. II 3 4813 annexe ch. 4, 2005 1321. RO 2006 1945 art. 23]. Voir actuellement O du 12 avr. 2006 sur le système d’information central sur la migration (RS 142.513).
-[^13]: RS 142.513
-[^14]: Introduit par l’annexe 3 ch. 11 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RO 2006 1945).
-[^15]: Introduit par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 15 juil. 2013 (RO 2013 2123).
-[^16]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 15 juil. 2013 (RO 2013 2123).
+[^10]: Introduit par le ch. II de l’O du 19 fév. 2020 (RO 2020 883). Abrogé par le ch. III de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 716).
+[^11]: Abrogé par le ch. III de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 716).
+[^12]: Introduit par l’annexe 3 ch. 11 de l’O du 12 avr. 2006 sur le système d’information central sur la migration (RO 2006 1945). Abrogé par le ch. III de l’O du 27 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 716).
+[^13]: Introduit par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 15 juil. 2013 (RO 2013 2123).
+[^14]: Introduite par le ch. I de l’O du 26 juin 2013, en vigueur depuis le 15 juil. 2013 (RO 2013 2123).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 779).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 779).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 779).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 779).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 779).
-[^20]: Anciennement art. 8a. Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
-[^21]: Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
-[^23]: RS 142.203
-[^24]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^27]: RS 220
-[^28]: RS 220
-[^29]: RS 221.215.311
-[^30]: Introduit par le ch. I de l’O du 8 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 671).
+[^18]: Anciennement art. 8a. Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
+[^19]: Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
+[^21]: RS 142.203
+[^22]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^25]: RS 220
+[^26]: RS 220
+[^27]: RS 221.215.311
+[^28]: Introduit par le ch. I de l’O du 8 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 671).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^30]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^32]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^34]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^35]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^36]: Introduite par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
-[^37]: RS 220
-[^38]: Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
-[^39]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 5015).
-[^40]: RS 220
-[^41]: Nouvelle teneur selon le ch. II 86 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^42]: Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
-[^43]: Les mod. peuvent être consultées au RO 2003 1380.
+[^32]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^33]: Introduit par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^34]: Introduite par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
+[^35]: RS 220
+[^36]: Introduite par le ch. I de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5655).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 23 août 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 5015).
+[^38]: RS 220
+[^39]: Nouvelle teneur selon le ch. II 86 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+[^40]: Introduit par le ch. I de l’O du 9 déc. 2005, en vigueur depuis le 1er avr. 2006 (RO 2006 965).
+[^41]: Les mod. peuvent être consultées au RO 2003 1380.
