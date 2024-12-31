@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.2"
 title: "Einführungsgesetz zum Ordnungsbussengesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.2/versions/2594/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.2/versions/3420/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19746"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Ordnungsbussengesetz
 
 (EGOBG)
 
-vom 13.09.2019 (Stand 01.01.2020)
+vom 13.09.2019 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -38,7 +38,7 @@ verordnet:
 
 ###### Art. 2 Zuständige Organe a) Vereinfachtes Verfahren
 
-<sup>1</sup> Folgende Organe sind zuständig, Ordnungsbussen zu erheben und das für die Ordnungsbusse vorgesehenene Verfahren durchzuführen:
+<sup>1</sup> Folgende Organe sind zuständig, Ordnungsbussen zu erheben und das für die Ordnungsbusse vorgesehene Verfahren durchzuführen: \*
 
 - a) Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG): die zuständigen Behörden gemäss Artikel 15 des Ausführungsgesetzes über die Bundesgesetzgebung betreffend den Strassenverkehr vom 30. September 1987 (AGSVG);
 - b) Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration vom 16. Dezember 2005 (AIG): die Kantonspolizei und die Gemeindepolizeien;
@@ -54,7 +54,8 @@ verordnet:
 - l) Bundesgesetz über den Wald vom 4. Oktober 1991 (WaG): die Revierförster;
 - m) Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 20. Juni 1986 (JSG): die Kantonspolizei und die Gemeindepolizeien, die Wildhüter, die Fischereiaufseher, die Revierförster;
 - n) Bundesgesetz über die Fischerei vom 21. Juni 1991 (BGF): die Kantonspolizei und die Gemeindepolizeien, die Wildhüter, die Fischereiaufseher, die Revierförster;
-- o) Bundesgesetz über das Gewerbe der Reisenden vom 23. März 2001: die Kantonspolizei und die Gemeindepolizeien, der Inspektor der Sektion Handel, Patente und ausländische Arbeitskräfte der Dienststelle für Industrie, Handel und Arbeit.
+- o) \* Bundesgesetz über das Gewerbe der Reisenden vom 23. März 2001: die Kantonspolizei und die Gemeindepolizeien; der Inspektor der Sektion Handel, Patente und ausländische Arbeitskräfte der Dienststelle für Industrie, Handel und Arbeit;
+- p) \* Bundesgesetz über das Verbot der Verhüllung des Gesichts vom 29. September 2023 (BVVG): die Kantonspolizei und die Gemeindepolizeien.
 
 ###### Art. 3 b) Ordentliches Strafverfahren
 
@@ -74,9 +75,15 @@ CSW RO/AGS 2019-090, 2019-091
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 13.09.2019 | 01.01.2020 | Erlass | Erstfassung | RO/AGS 2019-090, 2019-091 |
+| 12.09.2024 | 01.01.2025 | Art. 2 Abs. 1 | geändert | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 2 Abs. 1, o) | geändert | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 2 Abs. 1, p) | eingefügt | RO/AGS 2024-137 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.09.2019 | 01.01.2020 | Erstfassung | RO/AGS 2019-090, 2019-091 |
+| Art. 2 Abs. 1 | 12.09.2024 | 01.01.2025 | geändert | RO/AGS 2024-137 |
+| Art. 2 Abs. 1, o) | 12.09.2024 | 01.01.2025 | geändert | RO/AGS 2024-137 |
+| Art. 2 Abs. 1, p) | 12.09.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-137 |
