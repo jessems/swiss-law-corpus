@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "171.100"
 title: "Gesetz über den Kantonsrat"
 lang: "de"
-version: "2024-04-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/171.100/versions/1726/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/171.100/versions/1942/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14265"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Kantonsrat \*
 
-Vom 20.05.1996 (Stand 01.04.2024)
+Vom 20.05.1996 (Stand 01.01.2025)
 
 Der Kantonsrat Schaffhausen,
 
@@ -246,9 +246,9 @@ beschliesst:
 
 <sup>1</sup> Die Kommissionen können im Rahmen ihrer Aufgabe:
 
-- a) Auskünfte einholen, Amtsakten einsehen, Besichtigungen vornehmen, Vertreter und Vertreterinnen interessierter Kreise anhören
+- a) \* Auskünfte einholen, Amtsakten einsehen, Besichtigungen vornehmen, Vertreter und Vertreterinnen interessierter Kreise anhören sowie im Zusammenhang mit der Behandlung von Geschäftsberichten weitere Berichterstattungen verlangen.
 - b) Mitglieder des Regierungsrates und, mit deren Einwilligung, im Dienst des Kantons stehende Personen befragen (Art. 32)
-- c) beim Vorliegen der Ausgabenbewilligung (Art. 42) unabhängige Fachleute beiziehen oder Gutachten einholen
+- c) \* unabhängige Fachleute beiziehen oder Gutachten einholen.
 
 ###### Art. 32 Auskunftspflicht
 
@@ -284,7 +284,9 @@ beschliesst:
 
 <sup>1</sup> Aufsichtskommissionen laden, je nach Zuständigkeit, die Mitglieder des Regierungsrates für die Prüfung von Amtsberichten und Rechnungen und für die Erteilung von Auskünften zu ihren Sitzungen ein.
 
-<sup>2</sup> Der Regierungsrat entbindet seine Mitglieder sowie die im Dienst des Kantons stehenden Personen in der Regel von der Geheimhaltungspflicht. Hält er die Geheimhaltungsgründe für überwiegend, so unterrichtet er die Kommission durch einen schriftlichen Bericht über den Sachverhalt.
+<sup>2</sup> Der Regierungsrat entbindet seine Mitglieder sowie die im Dienst des Kantons stehenden Personen in der Regel von der Geheimhaltungspflicht. Hält er die Geheimhaltungsgründe für überwiegend, so unterrichtet er die Kommission durch einen schriftlichen Bericht über den Sachverhalt. Vom Regierungsrat abgeschlossene Geheimhaltungsvereinbarungen können dem Auskunftsrecht der Aufsichtskommissionen nicht entgegengehalten werden. \*
+
+<sup>3</sup> Nach Vorliegen des schriftlichen Berichts nach Abs. 2 kann die Kommission vom Regierungsrat eine Verfügung verlangen. Diese ist mit Verwaltungsgerichtsbeschwerde beim Obergericht anfechtbar gemäss Art. 35 ff. Verwaltungsrechtspflegegesetz. \*
 
 ###### Art. 36 Inspektionen, Befragungen
 
@@ -344,7 +346,7 @@ beschliesst:
 
 <sup>1</sup> Dem Kantonsrat steht für die Deckung der aus der Anwendung des Gesetzes erwachsenden Kosten ein Kredit zur Verfügung; seine Höhe wird im Staatsvoranschlag festgelegt. \*
 
-<sup>2</sup> Bevor eine Kommission einen Auftrag mit Kostenfolgen beschliesst, holt sie die Ausgabenbewilligung des Büros ein.
+<sup>2</sup> Eine Kommission, die einen Auftrag an Externe mit Kostenfolgen beschliesst, informiert das Ratsbüro. Die Ausgabenbefugnis der Kommissionen wird in der Geschäftsordnung festgelegt. \*
 
 ###### Art. 43 Vorbehaltenes Recht
 
@@ -420,6 +422,11 @@ Abl. 1996, S. 1457
 | 09.11.2009 | 01.01.2011 | Art. 34 Abs. 4 | geändert | Abl. 2010, S. 546, S. 549 |
 | 09.11.2009 | 01.01.2011 | Art. 40 Abs. 2 | geändert | Abl. 2010, S. 546, S. 549 |
 | 18.12.2023 | 01.04.2024 | Art. 14 Abs. 1<sup>ter</sup> | eingefügt | Abl. 2023, S. 2241, 29.03.2024, S. 7 |
+| 04.03.2024 | 01.01.2025 | Art. 31 Abs. 1, a) | geändert | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
+| 04.03.2024 | 01.01.2025 | Art. 31 Abs. 1, c) | geändert | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
+| 04.03.2024 | 01.01.2025 | Art. 35 Abs. 2 | geändert | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
+| 04.03.2024 | 01.01.2025 | Art. 35 Abs. 3 | eingefügt | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
+| 04.03.2024 | 01.01.2025 | Art. 42 Abs. 2 | geändert | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -465,10 +472,14 @@ Abl. 1996, S. 1457
 | Art. 27 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 28 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 29 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| Art. 31 Abs. 1, a) | 04.03.2024 | 01.01.2025 | geändert | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
+| Art. 31 Abs. 1, c) | 04.03.2024 | 01.01.2025 | geändert | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
 | Art. 34 Abs. 3 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 34 Abs. 3<sup>bis</sup> | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 707, S. 1263 |
 | Art. 34 Abs. 3<sup>ter</sup> | 17.05.2004 | 01.09.2004 | eingefügt | Abl. 2004, S. 707, S. 1263 |
 | Art. 34 Abs. 4 | 09.11.2009 | 01.01.2011 | geändert | Abl. 2010, S. 546, S. 549 |
+| Art. 35 Abs. 2 | 04.03.2024 | 01.01.2025 | geändert | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
+| Art. 35 Abs. 3 | 04.03.2024 | 01.01.2025 | eingefügt | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
 | Art. 37 Abs. 2 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 37 Abs. 3 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 38 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
@@ -478,6 +489,7 @@ Abl. 1996, S. 1457
 | Art. 41 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 41 Abs. 3 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 42 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| Art. 42 Abs. 2 | 04.03.2024 | 01.01.2025 | geändert | Abl. 08.03.2024, S. 9, Abl. 20.12.2024 S. 15 |
 | Art. 44 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 
 [^1]: SHR 172.200.
