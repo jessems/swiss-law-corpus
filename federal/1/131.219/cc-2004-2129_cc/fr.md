@@ -4,8 +4,8 @@ sr: "131.219"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/2129_cc"
 title: "Constitution du canton de Fribourg, du 16 mai 2004"
 lang: "fr"
-version: "2019-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/2129_cc/20190322/fr/xml/fedlex-data-admin-ch-eli-cc-2004-2129_cc-20190322-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/2129_cc/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-2129_cc-20250101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Constitution <br>du canton de Fribourg
 
-du 16 mai 2004 (État le 22 mars 2019)[^1]
+du 16 mai 2004 (État le 1<sup>er</sup> janvier 2025)[^1]
 
 Nous, peuple du canton de Fribourg,
 
@@ -43,7 +43,7 @@ nous nous donnons la présente Constitution.
 
 <sup>1</sup> Le canton comprend le territoire qui lui est garanti par la Confédération.
 
-<sup>2</sup> Sa capitale est la ville de Fribourg, Freiburg en allemand.
+<sup>[Bild]</sup> Sa capitale est la ville de Fribourg, Freiburg en allemand.
 
 <sup>3</sup> Ses armoiries sont: «Coupé de sable et d’argent».
 
@@ -651,7 +651,9 @@ L’État et les communes encouragent la formation des adultes.
 
 <sup>1</sup> L’État s’emploie à la promotion de la santé et veille à ce que toute personne ait accès à des soins de qualité égale.
 
-<sup>2</sup> Il prend des mesures visant à protéger la population contre la fumée passive.[^2]
+<sup>1a</sup> Il assure des soins urgents accessibles 24 heures sur 24 et 7 jours sur 7 dans toutes les régions du canton.[^2]
+
+<sup>2</sup> Il prend des mesures visant à protéger la population contre la fumée passive.[^3]
 
 ## Étrangères et étrangers
 
@@ -1322,7 +1324,7 @@ Les partis politiques contribuent de manière importante au fonctionnement de la
 
 ## Obligation de transparence
 
-###### Art. 139a[^3]
+###### Art. 139a[^4]
 
 <sup>1</sup>
 
@@ -2186,6 +2188,8 @@ Situations
 
 Société civile 137 à 139
 
+Soins urgents 68<sup>1</sup>*<sup>a</sup>*
+
 Solidarité
 
 - – entre générations 62
@@ -2261,6 +2265,7 @@ Victimes (d’infraction, de catastrophe) 36<br>Vie
 - – familiale 12
 - – privée 12
 
-[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
-[^2]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2009. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 3 1955).
-[^3]: Accepté en votation populaire du 4 mars 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 3, 2018 7719). Cette disposition entrera en vigueur à la même date que la loi qui réglera son application.
+[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
+[^2]: Accepté en votation populaire du 9 juin 2024, en vigueur depuis le 1er janv. 2025. Garantie de l’Ass. féd. du 17 mars 2025 (FF 2025 966 art. 3; 2024 2852).
+[^3]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2009. Garantie de l’Ass. féd. du 8 juin 2010 (FF 2010 3977 art. 1 ch. 3 1955).
+[^4]: Accepté en votation populaire du 4 mars 2018. Garantie de l’Ass. féd. du 22 mars 2019 (FF 2019 2821 art. 3, 2018 7719). Cette disposition entrera en vigueur à la même date que la loi qui réglera son application.
