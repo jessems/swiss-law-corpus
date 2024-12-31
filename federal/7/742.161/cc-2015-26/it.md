@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Ordinanza del 17 dicembre 2014 concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti (OIET)"
 short: "OIET"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2015-26-20240701-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2015-26-20250101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le inchieste sulla sicurezza <br>in caso di eventi impr
 
 (OIET)
 
-del 17 dicembre 2014 (Stato 1° luglio 2024)
+del 17 dicembre 2014 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -30,7 +30,7 @@ ordina:
 
 <sup>1</sup>
 
-La presente ordinanza disciplina le notifiche e le inchieste relative a eventi imprevisti concernenti:
+La presente ordinanza disciplina le notifiche e le inchieste sulla sicurezza relative a eventi imprevisti concernenti:[^9]
 
 - a. le imprese ferroviarie, di trasporto a fune, di autoservizi, filoviarie e di navigazione titolari di una concessione federale, nonché i binari di raccordo (trasporti pubblici);
 - b. l’aviazione civile in Svizzera e gli aeromobili svizzeri all’estero;
@@ -38,9 +38,9 @@ La presente ordinanza disciplina le notifiche e le inchieste relative a eventi i
 
 <sup>2</sup> Disciplina l’organizzazione e i compiti del Servizio d’inchiesta svizzero sulla sicurezza (SISI).
 
-###### Art. 2 Scopo e oggetto dell’inchiesta
+###### Art. 2 Scopo e oggetto dell’inchiesta sulla sicurezza[^10]
 
-<sup>1</sup> L’inchiesta ha quale scopo la prevenzione di ulteriori eventi imprevisti.
+<sup>1</sup> L’inchiesta sulla sicurezza ha quale scopo la prevenzione di ulteriori eventi imprevisti.[^11]
 
 <sup>2</sup> Sono oggetto di inchiesta le cause e le circostanze a livello tecnico, di esercizio, umano, organizzativo e di sistema che hanno condotto all’evento imprevisto.
 
@@ -49,37 +49,37 @@ La presente ordinanza disciplina le notifiche e le inchieste relative a eventi i
 Per eventi imprevisti s’intendono:
 
 - a. nel settore dei trasporti pubblici, gli eventi di cui agli articoli 15 e 16;
-- b. nell’aviazione civile, gli incidenti e gli inconvenienti secondo l’articolo 2 del regolamento (UE) n. 996/2010;
-- c. nella navigazione marittima, gli eventi che obbligano lo Stato di bandiera ad aprire un’inchiesta conformemente al numero 7 dell’articolo 94 della Convenzione delle Nazioni Unite del 10 dicembre 1982[^9] sul diritto del mare.
+- b.[^12] nell’aviazione civile, gli incidenti e gli inconvenienti gravi secondo l’articolo 2 del regolamento (UE) n. 996/2010;
+- c. nella navigazione marittima, gli eventi che obbligano lo Stato di bandiera ad aprire un’inchiesta conformemente al numero 7 dell’articolo 94 della Convenzione delle Nazioni Unite del 10 dicembre 1982[^13] sul diritto del mare.
 
 ###### Art. 4 Trasporti pubblici: definizioni specifiche
 
 Nel settore dei trasporti pubblici s’intende per:
 
-- a. *incidente:* evento che ha per conseguenza il ferimento mortale o grave di una persona, un danno materiale considerevole o un incidente rilevante ai sensi dell’ordinanza del 27 febbraio 1991[^10] sulla protezione contro gli incidenti rilevanti;
+- a. *incidente:* evento che ha per conseguenza il ferimento mortale o grave di una persona, un danno materiale considerevole o un incidente rilevante ai sensi dell’ordinanza del 27 febbraio 1991[^14] sulla protezione contro gli incidenti rilevanti;
 - b. *quasi incidente:* evento che ha quasi causato un incidente, il quale non sarebbe stato impedito da dispositivi di sicurezza automatici;
 - c. *ferita mortale:* ferita subita da una persona a causa di un incidente e che ne comporta il decesso entro 30 giorni dall’incidente;
 - d. *ferita grave:* ferita subita da una persona a causa di un incidente e il cui trattamento rende necessario un ricovero in ospedale di oltre 24 ore;
 - e. *ferita lieve:* ferita di una persona che rende necessarie cure mediche ambulatoriali;
-- f. *danno materiale considerevole:* danno materiale risultante direttamente da un incidente e il cui importo supera i 50 000 franchi nel caso degli impianti di trasporto a fune o 180 000 franchi nel caso degli altri mezzi di trasporto;
+- f.[^15] *danno materiale considerevole:* danno materiale risultante direttamente da un incidente e il cui importo supera 50 000 franchi, nel caso degli impianti di trasporto a fune, o 150 000 franchi, nel caso degli altri mezzi di trasporto;
 - g. *perturbazione importante:* perturbazione che provoca l’interruzione dell’esercizio di una tratta per almeno sei ore;
 - h. *evento straordinario:* evento imputabile a un guasto tecnico di impianti per la sicurezza, a misure di sicurezza carenti o difettose o a errori umani in materia di sicurezza;
-- i. *evento concernente merci pericolose:*evento secondo la sezione 1.8.5 del Regolamento concernente il trasporto internazionale per ferrovia delle merci pericolose (RID)[^11], Appendice C della Convenzione del 9 maggio 1980[^12] relativa ai trasporti internazionali per ferrovia (COTIF) nel tenore del Protocollo di modifica del 3 giugno 1999[^13];
+- i. *evento concernente merci pericolose:*evento secondo la sezione 1.8.5 del Regolamento concernente il trasporto internazionale per ferrovia delle merci pericolose (RID)[^16], Appendice C della Convenzione del 9 maggio 1980[^17] relativa ai trasporti internazionali per ferrovia (COTIF) nel tenore del Protocollo di modifica del 3 giugno 1999[^18];
 - j. *caso di superamento del segnale disposto su fermata:* evento nel quale una parte di un treno o di un movimento di manovra supera il punto finale ammesso per la sua corsa.
 
-###### Art. 5 Aviazione civile: equivalenza di espressioni
+###### Art. 5[^19] Aviazione civile e trasporto ferroviario: equivalenza di espressioni
 
-Per interpretare correttamente il regolamento (UE) n. 996/2010 a cui rimanda la presente ordinanza, occorre tenere conto delle equivalenze seguenti:
+Per interpretare correttamente il regolamento (UE) n. 996/2010 e la direttiva 2016/798/UE ai quali rimanda la presente ordinanza, occorre tenere conto delle equivalenze seguenti:
 
-| Espressione nel regolamento (UE) n. 996/2010 | Espressione nella presente ordinanza |
+| Espressione nel regolamento (UE) n. 996/2010<br>e nella direttiva 2016/798/UE | Espressione nella presente ordinanza |
 |---|---|
-| relazione finale testimoni | rapporto finale persone in grado di fornire informazioni utili |
+| Testimoni | Persone in grado di fornire informazioni utili |
 
 # Sezione 2: Organizzazione e compiti del SISI
 
 ###### Art. 6 Statuto
 
-Il SISI è una commissione extraparlamentare secondo gli articoli 57*a*–57*g* della legge del 21 marzo 1997[^14] sull’organizzazione del Governo e dell’Amministrazione.
+Il SISI è una commissione extraparlamentare secondo gli articoli 57*a*–57*g* della legge del 21 marzo 1997[^20] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 7 Composizione
 
@@ -104,10 +104,10 @@ Il SISI ha i seguenti compiti:
 - c. definisce gli obiettivi e i punti centrali delle sue attività;
 - d. assume i membri della direzione dell’ufficio d’inchiesta e il suo restante personale;
 - e. designa il servizio notifiche;
-- f. provvede alla disponibilità degli inquirenti e degli specialisti necessari per le inchieste;
+- f.[^21] provvede alla disponibilità degli inquirenti e degli specialisti necessari per le inchieste sulla sicurezza;
 - g. vigila sull’ufficio d’inchiesta;
-- h. approva il rapporto finale (art. 47);
-- i. decide in merito alle opposizioni contro le decisioni emanate nell’ambito dell’inchiesta (art. 15*b* cpv. 4 Lferr, art. 26 cpv. 4 LNA);
+- h.[^22] approva il rapporto preliminare (art. 44) e il rapporto finale (art. 47), quando contengono raccomandazioni e avvisi di sicurezza;
+- i.[^23] decide in merito alle opposizioni contro le decisioni emanate nell’ambito dell’inchiesta sulla sicurezza (art. 15*b* cpv. ~~4~~ Lferr, art. 26 cpv. 4 LNA);
 - j. assicura un sistema di garanzia della qualità efficace;
 - k. stila per ogni esercizio un rapporto annuale sulle sue attività, in particolare sul raggiungimento degli obiettivi, lo presenta al Consiglio federale e lo pubblica.
 
@@ -124,15 +124,19 @@ La direzione dell’ufficio d’inchiesta ha i seguenti compiti:
 
 <sup>2</sup> Trasmette immediatamente le notifiche all’ufficio d’inchiesta.
 
-###### Art. 13 Personale dell’ufficio d’inchiesta
+###### Art. 13[^24] Personale dell’ufficio d’inchiesta
 
-Il personale dell’ufficio d’inchiesta, compreso quello della direzione, sottostà al diritto in materia di personale federale.
+<sup>1</sup> Il personale dell’ufficio d’inchiesta, compreso quello della direzione, sottostà al diritto in materia di personale federale.
+
+<sup>2</sup> I membri del SISI e il personale dell’ufficio d’inchiesta sono sollevati dall’obbligo di denuncia.
+
+<sup>3</sup> Se appare necessario considerata la gravità del possibile reato, possono presentare denuncia alle autorità di perseguimento penale.
 
 ###### Art. 14 Segreto d’ufficio
 
 <sup>1</sup> I membri del SISI, il personale dell’ufficio d’inchiesta e i periti esterni sono tenuti al segreto d’ufficio.
 
-<sup>2</sup> Per i membri del SISI, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni è l’autorità superiore competente per sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice penale[^15]).
+<sup>2</sup> Per i membri del SISI, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni è l’autorità superiore competente per sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice penale[^25]).
 
 # Sezione 3: Obblighi di notifica
 
@@ -145,9 +149,9 @@ Le imprese di trasporti pubblici notificano immediatamente al servizio notifiche
 - a. gli incidenti;
 - b. i quasi incidenti;
 - c. gli eventi straordinari;
-- d. gli atti di sabotaggio presunti o commessi;
+- d. [^26] …
 - e. gli incendi di veicoli;
-- f. il naufragio, le collisioni e gli incagliamenti di navi.
+- f.[^27] …
 
 <sup>2</sup> Non devono essere notificati i suicidi manifesti, i tentativi di suicidio manifesti e gli eventi imprevisti sulle strade pubbliche che sono da ricondurre a una violazione delle norme della circolazione stradale.
 
@@ -165,7 +169,8 @@ Le imprese di trasporti pubblici notificano all’Ufficio federale dei trasporti
 - d. le perturbazioni importanti;
 - e. gli eventi concernenti merci pericolose;
 - f. le esplosioni e gli incendi di una certa gravità relativi a impianti preposti alla sicurezza;
-- g. i suicidi e i tentativi di suicidio che hanno avuto come conseguenza almeno una ferita lieve.
+- g. i suicidi e i tentativi di suicidio che hanno avuto come conseguenza almeno una ferita lieve;
+- h.[^28] gli atti di sabotaggio presunti o commessi.
 
 <sup>2</sup>
 
@@ -184,11 +189,12 @@ Inoltre vanno notificati all’UFT i seguenti eventi:
   - 3. le collisioni con altri veicoli, con l’infrastruttura o con ostacoli esterni,
   - 4. i danni causati da superamenti di profilo,
   - 5. il mancato funzionamento dei dispositivi di accelerazione o di decelerazione al momento dell’entrata e dell’uscita del veicolo, nonché di freni e di dispositivi di serraggio delle morse,
-  - 6. le cadute di persone dai veicoli.
+  - 6. le cadute di persone dai veicoli;
+- c.[^29] da parte delle imprese di navigazione: collisioni che comportano danni tra natanti, tra natanti e infrastrutture o tra natanti e persone.
 
 <sup>3</sup> Gli eventi devono essere notificati entro 30 giorni.
 
-###### Art. 17 Aviazione civile: obbligo di notifica
+###### Art. 17 Aviazione civile: notifiche al servizio notifiche[^30]
 
 <sup>1</sup>
 
@@ -204,49 +210,55 @@ Gli eventi imprevisti nell’aviazione civile sono notificati immediatamente al 
 - h. organi doganali;
 - i. Ufficio federale dell’aviazione civile.
 
-<sup>2</sup> Gli eventi imprevisti concernenti aeromobili ultraleggeri, alianti da pendio, paracadute, cervi volanti, paracadute ascendenti e palloni frenati non devono essere notificati.
+<sup>2</sup> Gli eventi imprevisti concernenti aeromobili ultraleggeri, aeromobili non certificati senza occupanti, alianti da pendio, paracadute, cervi volanti, paracadute ascensionali e palloni frenati non devono essere notificati.[^31]
 
-###### Art. 18 Navigazione marittima: obbligo di notifica
+###### Art. 18 Navigazione marittima: notifiche al servizio notifiche[^32]
 
 L’Ufficio svizzero della navigazione marittima, il comandante della nave, le società di armatori svizzere e le società di classificazione riconosciute dalla Svizzera notificano immediatamente al servizio notifiche gli eventi imprevisti di cui all’articolo 3 lettera c.
 
-###### Art. 19[^16] Notifica alle autorità estere
+###### Art. 19[^33] Notifica alle autorità estere
 
-<sup>1</sup> Se un’impresa estera è coinvolta in un evento imprevisto avvenuto sul territorio svizzero, il SISI lo notifica alle autorità competenti dello Stato in cui ha sede l’impresa.
+<sup>1</sup> Se un’impresa estera è coinvolta in un evento imprevisto avvenuto sul territorio svizzero, l’ufficio d’inchiesta lo notifica alle autorità competenti dello Stato in cui ha sede l’impresa.[^34]
 
-<sup>2</sup> La notifica non può contenere dati personali degni di particolare protezione secondo l’articolo 5 lettera c della legge federale del 25 settembre 2020[^17] sulla protezione dei dati.
+<sup>2</sup> La notifica non può contenere dati personali degni di particolare protezione secondo l’articolo 5 lettera c della legge federale del 25 settembre 2020[^35] sulla protezione dei dati.
 
 # Sezione 4: Procedura d’inchiesta
 
 ###### Art. 20 Oggetto dell’inchiesta
 
-<sup>1</sup> Il SISI esamina gli eventi imprevisti per i quali vi è l’obbligo di notifica al servizio notifiche, purché l’inchiesta abbia quale scopo la prevenzione di ulteriori eventi imprevisti o vi sia un obbligo in tal senso secondo accordi internazionali.[^18]
+<sup>1</sup> Il SISI esamina gli eventi imprevisti per i quali vi è l’obbligo di notifica al servizio notifiche, purché l’inchiesta abbia quale scopo la prevenzione di ulteriori eventi imprevisti o vi sia un obbligo in tal senso secondo accordi internazionali.[^36]
 
-<sup>1bis</sup> Decide, immediatamente e in ogni caso entro due mesi dalla ricezione della notifica concernente l’evento imprevisto, se aprire un’inchiesta, purché le informazioni necessarie a questo scopo siano disponibili.[^19]
+<sup>1bis</sup> Decide, immediatamente e in ogni caso entro due mesi dalla ricezione della notifica concernente l’evento imprevisto, se aprire un’inchiesta, purché le informazioni necessarie a questo scopo siano disponibili.[^37]
 
 <sup>2</sup>
 
 Esamina gli eventi imprevisti all’estero soltanto se:
 
-- a. l’inchiesta relativa a un evento imprevisto avvenuto in uno Stato estero concernente un aeromobile svizzero o un aeromobile costruito in Svizzera è affidata alle autorità svizzere;
+- a.[^38] l’inchiesta relativa a un evento imprevisto avvenuto in uno Stato estero è affidata alle autorità svizzere;
 - b. l’evento imprevisto è avvenuto al di fuori del territorio di uno Stato; oppure
 - c. nessuna autorità d’inchiesta estera si occupa dell’inchiesta.
+
+<sup>2bis</sup> Non esamina eventi imprevisti concernenti aeromobili di cui all’allegato 1 del regolamento (UE) n. 2018/1139. Può esaminarli se vi è motivo di presumere che l’inchiesta può fornire informazioni importanti per la prevenzione di ulteriori eventi imprevisti o se vi è un forte interesse pubblico.[^39]
 
 <sup>3</sup> Esamina eventi imprevisti concernenti aeromobili utilizzati a scopi doganali o di polizia soltanto se vi è motivo di presumere che l’inchiesta può fornire informazioni importanti per la prevenzione di ulteriori eventi imprevisti.
 
 <sup>4</sup> Può esaminare altri eventi imprevisti se vi è motivo di presumere che l’inchiesta può fornire informazioni importanti per la prevenzione di ulteriori eventi imprevisti.
 
-###### Art. 21 Apertura dell’inchiesta
+###### Art. 21[^40] Apertura e abbandono dell’inchiesta sulla sicurezza
 
-<sup>1</sup> L’ufficio d’inchiesta apre l’inchiesta.
+<sup>1</sup> L’ufficio d’inchiesta apre un’inchiesta preliminare.
 
-<sup>2</sup> Designa la persona responsabile della conduzione dell’inchiesta. Può assegnarle altri collaboratori o ricorrere a periti esterni.
+<sup>2</sup> L’inchiesta preliminare chiarisce se un’inchiesta può servire a prevenire ulteriori eventi imprevisti oppure se è obbligatoria sulla base di un accordo internazionale.
+
+<sup>3</sup> Se è aperta un’inchiesta, l’ufficio designa la persona responsabile di condurla. Può assegnarle altri collaboratori o ricorrere a periti esterni. ​
+
+<sup>4</sup> L’ufficio abbandona l’inchiesta se nel corso della stessa constata che essa non permetterà di prevenire ulteriori eventi imprevisti e che non è obbligatoria sulla base di accordi internazionali. Definisce le ragioni di tale decisione e le rende pubbliche.
 
 ###### Art. 22 Ricusazione
 
 <sup>1</sup>
 
-Le persone di cui è prevista la partecipazione all’inchiesta devono ricusarsi se:
+Le persone di cui è prevista la partecipazione all’inchiesta sulla sicurezza devono ricusarsi se:[^41]
 
 - a. hanno un interesse personale nella causa;
 - b. sono impiegate presso un’impresa coinvolta, membri dei suoi organi direttivi o incaricate della revisione dei suoi conti;
@@ -264,7 +276,7 @@ Le persone di cui è prevista la partecipazione all’inchiesta devono ricusarsi
 
 ###### Art. 23 Coordinamento con le autorità di perseguimento penale e le autorità amministrative
 
-<sup>1</sup> L’inchiesta è svolta indipendentemente da un procedimento penale o amministrativo.
+<sup>1</sup> L’inchiesta sulla sicurezza è svolta indipendentemente da un procedimento penale o amministrativo.[^42]
 
 <sup>2</sup> Le autorità di perseguimento penale, le autorità amministrative e il SISI coordinano le loro attività.
 
@@ -300,7 +312,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>2</sup> Le persone responsabili delle operazioni di messa in sicurezza e di soccorso e le autorità di perseguimento penale hanno libero accesso al luogo dell’incidente.
 
-<sup>3</sup> L’accesso è concesso ai rappresentanti delle autorità federali competenti, alle persone accreditate di uno Stato estero nonché ad altre persone in grado di rendere attendibile un interesse giuridico all’esito dell’inchiesta, purché ciò non intralci l’andamento della stessa.
+<sup>3</sup> L’accesso è concesso ai rappresentanti delle autorità federali competenti, alle persone accreditate di uno Stato estero nonché ad altre persone in grado di rendere attendibile un interesse giuridico all’esito dell’inchiesta sulla sicurezza, purché ciò non intralci l’andamento della stessa.[^43]
 
 ###### Art. 29 Operazioni d’inchiesta
 
@@ -312,17 +324,17 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>4</sup> Gli originali delle registrazioni devono essere conservati. Possono essere cancellati soltanto previa autorizzazione dell’ufficio d’inchiesta e dell’autorità penale competente.
 
-###### Art. 30 Trasporti pubblici: obblighi di assistenza delle imprese ferroviarie
+###### Art. 30 Trasporti pubblici: obblighi di assistenza delle imprese[^44]
 
-<sup>1</sup> Le imprese ferroviarie coinvolte sono tenute, per quanto necessario e possibile, a organizzare il trasporto di membri dell’ufficio d’inchiesta come pure di altre persone partecipanti all’inchiesta dalla più vicina stazione raggiungibile fino al luogo dell’incidente.
+<sup>1</sup> Le imprese coinvolte sono tenute, per quanto necessario e possibile, a organizzare il trasporto di membri dell’ufficio d’inchiesta come pure di altre persone partecipanti all’inchiesta sulla sicurezza dalla più vicina stazione raggiungibile fino al luogo dell’incidente.[^45]
 
 <sup>2</sup> Sono tenute a mettere a disposizione dell’ufficio d’inchiesta a titolo gratuito il personale immediatamente necessario per le operazioni d’inchiesta sul luogo dell’incidente nonché i mezzi tecnici ausiliari.
 
-<sup>3</sup> Per inchieste successive e per corse di prova sono tenute a mettere a disposizione a titolo gratuito l’infrastruttura, il personale, i mezzi tecnici ausiliari e la documentazione necessaria.
+<sup>3</sup> Per operazioni d’inchiesta successive e per corse di prova sono tenute a mettere a disposizione a titolo gratuito i veicoli, l’infrastruttura, il personale, i mezzi tecnici ausiliari e la documentazione necessaria.[^46]
 
 ###### Art. 31 Citazione
 
-<sup>1</sup> L’ufficio d’inchiesta può citare persone in grado di fornire informazioni utili. La forma e il contenuto della citazione si basano sull’articolo 201 del Codice di procedura penale (CPP)[^20].
+<sup>1</sup> L’ufficio d’inchiesta può citare persone in grado di fornire informazioni utili. La forma e il contenuto della citazione si basano sull’articolo 201 del Codice di procedura penale (CPP)[^47].
 
 <sup>2</sup> La citazione è notificata almeno tre giorni prima del termine stabilito. Nel determinare il giorno e l’ora della comparizione si tiene adeguatamente conto delle disponibilità delle persone da citare.
 
@@ -336,7 +348,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>3</sup> Il consenso dell’avente diritto non è necessario se vi è motivo di presumere che informazioni importanti atte a chiarire l’evento imprevisto siano celate all’ufficio d’inchiesta.
 
-<sup>4</sup> Alle perquisizioni si applicano gli articoli 245–247 nonché 248 capoversi 1, 2 e 4 CPP[^21].
+<sup>4</sup> Alle perquisizioni si applicano gli articoli 245–247 nonché 248 capoversi 1, 2 e 4 CPP[^48].
 
 <sup>5</sup> Il Tribunale amministrativo federale decide entro un mese in merito a una domanda di dissigillamento dell’ufficio d’inchiesta. La decisione è definitiva.
 
@@ -344,7 +356,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>1</sup> L’ufficio d’inchiesta può sequestrare oggetti relativi a un incidente, loro parti e altri oggetti utili all’inchiesta.
 
-<sup>2</sup> All’esecuzione dei sequestri si applicano gli articoli 264 capoversi 1 e 3, 265 capoversi 1, 2 e 4, 266 capoversi 1 e 2 nonché 267 capoversi 5 e 6 CPP[^22].
+<sup>2</sup> All’esecuzione dei sequestri si applicano gli articoli 264 capoversi 1 e 3, 265 capoversi 1, 2 e 4, 266 capoversi 1 e 2 nonché 267 capoversi 5 e 6 CPP[^49].
 
 ###### Art. 34 Esami medici
 
@@ -352,7 +364,7 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>2</sup> Interventi nell’integrità fisica possono essere ordinati soltanto se non arrecano dolori particolari e non compromettono la salute.
 
-<sup>3</sup> All’esecuzione degli esami medici si applica l’articolo 252 CPP[^23].
+<sup>3</sup> All’esecuzione degli esami medici si applica l’articolo 252 CPP[^50].
 
 ###### Art. 35 Autopsie
 
@@ -366,11 +378,11 @@ Le autorità di perseguimento penale, i responsabili delle imprese coinvolte ed 
 
 <sup>1</sup> L’ufficio d’inchiesta può chiedere perizie.
 
-<sup>2</sup> Si applicano gli articoli 182, 183 capoverso 1, 184 ad eccezione dei capoversi 2 lettera f e 7, 185 ad eccezione dell’accompagnamento coattivo di cui al capoverso 4, 187, 189 e 190 CPP[^24].
+<sup>2</sup> Si applicano gli articoli 182, 183 capoverso 1, 184 ad eccezione dei capoversi 2 lettera f, 3 e 7, 185 ad eccezione dell’accompagnamento coattivo di cui al capoverso 4, 187, 189 e 190 CPP[^51].[^52]
 
-###### Art. 37 Navigazione marittima: provvedimenti coercitivi
+###### Art. 37[^53] Navigazione marittima: provvedimenti coercitivi
 
-I provvedimenti coercitivi previsti dalla presente ordinanza (art. 31–36) si applicano alla navigazione marittima soltanto se esiste una corrispondente base legale nella legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera.
+I provvedimenti coercitivi previsti dalla presente ordinanza (art. 31–35) si applicano alla navigazione marittima soltanto se esiste una corrispondente base legale nella legge federale del 23 settembre 1953[^54] sulla navigazione marittima sotto bandiera svizzera.
 
 ###### Art. 38 Consegna degli oggetti relativi a un incidente
 
@@ -382,9 +394,7 @@ L’ufficio d’inchiesta decide in merito alla consegna di oggetti relativi a u
 
 <sup>2</sup> Non vi è un diritto all’esecuzione di determinate operazioni d’inchiesta.
 
-###### Art. 40 Facoltà di non deporre
-
-L’ufficio d’inchiesta informa le persone in grado di fornire informazioni utili circa la loro facoltà di non deporre.
+###### Art. 40[^55]
 
 ###### Art. 41 Verbale
 
@@ -400,43 +410,29 @@ L’ufficio d’inchiesta informa le persone in grado di fornire informazioni ut
 
 <sup>2</sup> I promemoria sono datati e firmati dalla persona responsabile della conduzione dell’inchiesta o dalla persona incaricata.
 
-###### Art. 43 Rapporto preliminare
+###### Art. 43[^56] Rapporto preliminare
 
-<sup>1</sup> Non appena conosce gli elementi essenziali della dinamica di un evento imprevisto, l’ufficio d’inchiesta stila un rapporto preliminare. Questo contiene almeno i dati riguardanti le persone e i mezzi di trasporto coinvolti, la dinamica dell’evento imprevisto e la persona responsabile della conduzione dell’inchiesta.
+<sup>1</sup> Se è aperta un’inchiesta, l’ufficio d’inchiesta presenta un rapporto preliminare. Questo contiene almeno i dati riguardanti le persone e i mezzi di trasporto coinvolti, la dinamica dell’evento imprevisto e la persona responsabile della conduzione dell’inchiesta.
 
-<sup>2</sup> Il rapporto preliminare è inviato per informazione al personale coinvolto, ai detentori, proprietari ed esercenti dei mezzi di trasporto coinvolti nonché al dipartimento, all’ufficio federale e all’autorità penale competenti. Per la menzione di nomi si applica l’articolo 54.
+<sup>2</sup> Il rapporto è inviato per informazione al personale coinvolto, ai detentori, proprietari ed esercenti dei mezzi di trasporto coinvolti nonché al servizio responsabile della vigilanza. Se l’autorità di vigilanza è un’autorità federale, il rapporto è trasmesso anche al dipartimento competente. Per la menzione di nomi si applica l’articolo 54.
 
-<sup>3</sup> L’informazione alle autorità e organizzazioni estere competenti si basa sul diritto internazionale.
+<sup>3</sup> L’informazione alle autorità e organizzazioni estere competenti si basa sugli accordi internazionali.
 
-###### Art. 44 Rapporto intermedio
+###### Art. 44[^57] Rapporto intermedio
 
-L’ufficio d’inchiesta comunica immediatamente al dipartimento e all’ufficio federale competenti, in un rapporto intermedio con relative raccomandazioni, i risultati essenziali dell’inchiesta che sono importanti ai fini della prevenzione di eventi imprevisti e che potrebbero richiedere provvedimenti immediati.
+<sup>1</sup> L’ufficio d’inchiesta riassume in un rapporto intermedio i risultati essenziali dell’inchiesta che sono importanti ai fini della prevenzione di eventi imprevisti e che potrebbero richiedere provvedimenti immediati, indicando anche i corrispondenti deficit di sicurezza e formulando le relative raccomandazioni.
 
-###### Art. 45 Inchiesta sommaria e rapporto sommario: in generale
+<sup>2</sup> Trasmette la bozza del rapporto intermedio, per parere, ai servizi responsabili della vigilanza e ai soggetti direttamente interessati dall’attuazione della raccomandazione di sicurezza. Se l’autorità di vigilanza è un’autorità federale, trasmette la bozza anche al dipartimento competente.
 
-<sup>1</sup> L’ufficio d’inchiesta può chiudere un’inchiesta, se dalle prime operazioni d’inchiesta risulta che il suo proseguimento non apporterebbe elementi utili.
+<sup>3</sup> Trasmette la bozza del rapporto intermedio, per parere, alle autorità e ai servizi esteri, se ciò è previsto dagli accordi internazionali.
 
-<sup>2</sup> Nell’ambito dell’inchiesta sommaria può limitarsi a interrogare le persone coinvolte e altre persone interessate.
+<sup>4</sup> Stabilisce un termine adeguato per la presentazione dei pareri in funzione dell’urgenza della situazione.
 
-<sup>3</sup> Stila un rapporto sommario. Questo informa sulle persone e i mezzi di trasporto coinvolti nonché sulla dinamica dell’evento imprevisto.
+<sup>5</sup> Dopo aver preso in debita considerazione i pareri, redige il rapporto intermedio.
 
-<sup>4</sup> Pubblica il rapporto sommario in Internet.
+<sup>6</sup> Invia immediatamente il rapporto intermedio alle persone e ai servizi che ne hanno già ricevuto la bozza.
 
-###### Art. 46 Inchiesta sommaria e rapporto sommario: aviazione civile
-
-<sup>1</sup> Gli eventi imprevisti relativi ad aeromobili con massa massima ammissibile al decollo inferiore a 2250 kg sono oggetto soltanto di un’inchiesta sommaria.
-
-<sup>2</sup>
-
-Sono oggetto tuttavia di un’inchiesta completa se:
-
-- a. una persona è rimasta ferita mortalmente o gravemente;
-- b. vi è motivo di supporre che l’evento imprevisto si sia verificato a causa di una carente navigabilità, sempre che questa non sia da imputare esclusivamente al carrello d’atterraggio;
-- c. si tratta di voli commerciali o voli d’istruzione e l’aeromobile è stato notevolmente danneggiato;
-- d. l’ufficio d’inchiesta ritiene particolarmente utile svolgere un’inchiesta completa sull’evento imprevisto;
-- e. nel caso di eventi imprevisti relativi ad aeromobili esteri, l’autorità d’inchiesta estera chiede un’inchiesta completa.
-
-<sup>3</sup> Gli eventi imprevisti relativi a motoveleggiatori, alianti, palloni liberi e aeromobili rientranti nella categoria speciale delle autocostruzioni sono oggetto soltanto di un’inchiesta sommaria, salvo se una persona è rimasta ferita mortalmente o gravemente. L’ufficio d’inchiesta può ordinare l’inchiesta completa, se ritiene che sia particolarmente utile al fine della prevenzione degli incidenti.
+###### Art. 45 e 46[^58]
 
 ###### Art. 47 Rapporto finale
 
@@ -444,32 +440,36 @@ Sono oggetto tuttavia di un’inchiesta completa se:
 
 <sup>2</sup>
 
-Il rapporto finale informa:
+Sul piano del contenuto e della forma il rapporto finale tiene conto del diritto internazionale pertinente e informa almeno:[^59]
 
 - a. sulle persone, imprese, mezzi di trasporto e infrastrutture di trasporto coinvolti e interessati;
 - b. sulla dinamica dell’evento imprevisto nonché sulle cause e circostanze di quest’ultimo;
 - c. sull’entità dei danni alle persone e materiali;
 - d. sui risultati delle operazioni d’inchiesta e delle perizie.
 
-<sup>3</sup> Se sono state riscontrate lacune nella sicurezza, il rapporto finale contiene le corrispondenti raccomandazioni di sicurezza.
+<sup>3</sup> Se sono stati rilevati deficit di sicurezza, il rapporto finale contiene le corrispondenti raccomandazioni di sicurezza. Nel rapporto finale il SISI può trasmettere avvisi di sicurezza alle imprese e alle organizzazioni del vettore di trasporto interessato.[^60]
 
-<sup>4</sup> L’ufficio d’inchiesta trasmette la bozza di rapporto finale per parere alle persone direttamente interessate dall’inchiesta e a quelle in essa direttamente coinvolte nonché al dipartimento e all’ufficio federale competenti.
+<sup>4</sup> L’ufficio d’inchiesta trasmette, per parere, la bozza di rapporto finale alle persone direttamente interessate dall’inchiesta o in essa direttamente coinvolte nonché al servizio responsabile della vigilanza. Se l’autorità di vigilanza è un’autorità federale, trasmette la bozza anche al dipartimento competente.[^61]
 
-<sup>4</sup> <sup>bis</sup> Trasmette la bozza di rapporto finale per parere alle autorità estere competenti e ad altre persone e organizzazioni, se previsto da accordi internazionali.[^25]
+<sup>4bis</sup> Trasmette la bozza di rapporto finale per parere alle autorità estere competenti e ad altre persone e organizzazioni, se previsto da accordi internazionali.[^62]
 
-<sup>5</sup> I pareri possono essere inoltrati entro 60 giorni dalla trasmissione della bozza di rapporto finale.
+<sup>5</sup> I pareri possono essere inoltrati entro 30 giorni dalla trasmissione della bozza di rapporto finale.[^63]
 
-<sup>6</sup> L’ufficio d’inchiesta stila il rapporto finale tenendo conto dei pareri e lo sottopone al SISI per approvazione.
+<sup>6</sup> Dopo aver preso in debita considerazione i pareri, l’ufficio d’inchiesta redige il rapporto finale.[^64]
 
 <sup>7</sup> Invia il rapporto finale alle persone e ai servizi che ne hanno già ricevuto la bozza.
 
 ###### Art. 48 Raccomandazioni di sicurezza
 
-<sup>1</sup> Il SISI rivolge le sue raccomandazioni di sicurezza all’ufficio federale competente e ne informa il dipartimento competente. In caso di problemi di sicurezza urgenti informa immediatamente il dipartimento competente. Può prendere posizione sui rapporti di attuazione dell’ufficio federale all’attenzione del dipartimento competente.
+<sup>1</sup> Il SISI rivolge le sue raccomandazioni di sicurezza al servizio responsabile della vigilanza. Se l’autorità di vigilanza è un’autorità federale, informa anche il dipartimento competente. In caso di problemi di sicurezza urgenti informa immediatamente il dipartimento competente.[^65]
 
-<sup>1bis</sup> Rivolge raccomandazioni di sicurezza ad autorità estere, se previsto da accordi internazionali.[^26]
+<sup>1bis</sup> Rivolge raccomandazioni di sicurezza ad autorità estere, se previsto da accordi internazionali.[^66]
 
-<sup>2</sup> Gli uffici federali informano periodicamente il SISI e il dipartimento competente sull’attuazione delle raccomandazioni di sicurezza o sulle ragioni per cui hanno rinunciato a prendere misure.
+<sup>2</sup> I destinatari delle raccomandazioni di sicurezza informano periodicamente il SISI sull’attuazione di tali raccomandazioni o sulle ragioni per cui hanno rinunciato a prendere misure.[^67]
+
+<sup>2bis</sup> Se il destinatario è un’autorità federale, quest’ultima informa anche il dipartimento competente.[^68]
+
+<sup>2ter</sup> Il SISI prende posizione sui rapporti di attuazione presentati dagli uffici federali. In merito ai rapporti di attuazione presentati dall’autorità federale può prendere posizione all’attenzione del dipartimento competente.[^69]
 
 <sup>3</sup> Il dipartimento competente può conferire all’ufficio federale competente mandati di attuazione di raccomandazioni di sicurezza.
 
@@ -477,7 +477,7 @@ Il rapporto finale informa:
 
 Se, entro dieci anni dall’approvazione del rapporto finale, emergono nuovi fatti essenziali, l’ufficio d’inchiesta riapre l’inchiesta d’ufficio o su domanda.
 
-###### Art. 50 Spese d’inchiesta
+###### Art. 50 Spese dell’inchiesta sulla sicurezza[^70]
 
 <sup>1</sup>
 
@@ -488,30 +488,32 @@ Le spese d’inchiesta possono essere addossate alle persone che le hanno cagion
 
 <sup>2</sup> Le spese relative a compiti di polizia nell’ambito di un evento imprevisto rientrano nelle spese d’inchiesta soltanto se l’ufficio d’inchiesta ha conferito espressamente tali compiti agli organi di polizia.
 
+<sup>3</sup> Le spese di rimozione e smaltimento di un aeromobile sono a carico del detentore dello stesso, indipendentemente dal fatto che la rimozione sia stata ordinata ai fini dell’inchiesta sulla sicurezza. I costi di rimozione comprendono anche il trasporto dal luogo dell’evento al deposito del SISI nonché lo sgombero o lo smaltimento del relitto dopo la sua consegna.[^71]
+
 ###### Art. 51 Consultazione degli atti
 
 <sup>1</sup>
 
-Possono chiedere la consultazione degli atti:
+Se è aperta un’inchiesta, possono chiedere la consultazione degli atti:[^72]
 
 - a. le persone direttamente interessate dalla procedura d’inchiesta;
-- b. l’ufficio federale competente;
-- c. le autorità penali cantonali;
+- b.[^73] le autorità federali competenti o i servizi responsabili della vigilanza;
+- c.[^74] le autorità penali;
 - d. le persone partecipanti all’inchiesta rappresentanti uno Stato estero.
 
-<sup>2</sup> La consultazione degli atti può essere limitata, negata o rinviata fintantoché lo esige l’interesse dell’inchiesta secondo la presente ordinanza o quello di un’altra inchiesta in corso.
+<sup>2</sup> Se non previsto diversamente da altre diposizioni di legge, la consultazione degli atti può essere limitata, negata o rinviata fintantoché lo esige l’interesse dell’inchiesta secondo la presente ordinanza o quello di un’altra inchiesta in corso.[^75]
 
-<sup>3</sup> Una volta conclusa l’inchiesta, l’ufficio d’inchiesta mette gli atti a disposizione delle autorità inquirenti, giudiziarie e amministrative competenti che ne fanno domanda per le loro procedure.
+<sup>3</sup> Fatto salvo l’articolo 24, una volta conclusa l’inchiesta l’ufficio d’inchiesta mette gli atti a disposizione delle autorità inquirenti, giudiziarie e amministrative competenti che ne fanno domanda per le loro procedure.[^76]
 
 ###### Art. 52 Termini
 
-<sup>1</sup> Le inchieste relative a eventi imprevisti sono concluse entro 12 mesi.
+<sup>1</sup> Le inchieste sulla sicurezza relative a eventi imprevisti sono concluse entro 12 mesi.[^77]
 
 <sup>2</sup> Per gli eventi imprevisti relativi a grandi aeromobili o navi si applica un termine di 18 mesi. Per grande aeromobile si intende un aeromobile avente una massa massima ammissibile al decollo di almeno 5700 kg, classificato nella categoria di navigabilità standard, sottocategoria «Trasporto», o che dispone di più di dieci posti a sedere per passeggeri ed equipaggio.
 
 <sup>3</sup> Se il termine non può essere rispettato, la persona responsabile della conduzione dell’inchiesta informa la direzione dell’ufficio d’inchiesta e motiva il ritardo. La direzione dell’ufficio d’inchiesta fissa un secondo termine adeguato.
 
-<sup>4</sup> Se è concesso un secondo termine, l’ufficio d’inchiesta decide se pubblicare, all’anniversario dell’evento imprevisto, un rapporto sullo stato dei lavori che espone i progressi dell’inchiesta e gli eventuali problemi di sicurezza. A tal fine tiene conto delle prescrizioni internazionali e della portata dell’evento imprevisto.[^27]
+<sup>4</sup> Se è concesso un secondo termine, l’ufficio d’inchiesta decide se pubblicare, all’anniversario dell’evento imprevisto, un rapporto sullo stato dei lavori che espone i progressi dell’inchiesta e gli eventuali problemi di sicurezza. A tal fine tiene conto delle prescrizioni internazionali e della portata dell’evento imprevisto.[^78]
 
 # Sezione 5: Pubblicazioni
 
@@ -519,15 +521,15 @@ Possono chiedere la consultazione degli atti:
 
 <sup>1</sup> Il SISI pubblica i rapporti preliminari, i rapporti intermedi e i rapporti finali.
 
-<sup>2</sup> Pubblica periodicamente, tuttavia almeno una volta all’anno, una sintesi dei rapporti sommari.
+<sup>2</sup> …[^79]
 
-<sup>3</sup> Pubblica almeno una volta all’anno una sintesi delle raccomandazioni di sicurezza. In tale contesto precisa anche il loro stato di attuazione.
+<sup>3</sup> Pubblica almeno una volta all’anno una sintesi delle raccomandazioni e degli avvisi di sicurezza. Presenta inoltre un rapporto sull’attuazione delle raccomandazioni di sicurezza.[^80]
 
 <sup>4</sup> Pubblica i rapporti e le sintesi in Internet.
 
 <sup>5</sup>
 
-Trasmette d’ufficio i rapporti e le sintesi relativi ai corrispondenti settori alle persone e ai servizi seguenti:
+D’ufficio trasmette online i rapporti e le sintesi concernenti i diversi settori alle persone e ai servizi seguenti, a condizione che si siano previamente annunciati:[^81]
 
 - a. imprese di trasporti pubblici e imprese di manutenzione;
 - b.
@@ -538,7 +540,7 @@ Trasmette d’ufficio i rapporti e le sintesi relativi ai corrispondenti settori
   - 4. istruttori di volo,
   - 5. organi della sicurezza aerea,
   - 6. capi di aerodromo;
-- c. nel settore della navigazione marittima: le società di armatori svizzere;
+- c.[^82] nel settore della navigazione marittima: alle società di armatori che gestiscono navi sotto bandiera svizzera;
 - d. altre persone e organizzazioni che si occupano di questioni inerenti alla sicurezza aerea o dei trasporti;
 - e. alle autorità competenti della Confederazione e dei Cantoni.
 
@@ -548,20 +550,25 @@ Trasmette d’ufficio i rapporti e le sintesi relativi ai corrispondenti settori
 
 <sup>2</sup> Fanno eccezione i nomi delle imprese, scuole di volo e imprese di manutenzione coinvolte, dei costruttori dei mezzi di trasporto coinvolti e dei relativi componenti, degli impianti di sicurezza nonché delle infrastrutture e dei relativi componenti.
 
+###### Art. 54a[^83] Legge sulla trasparenza
+
+Nella misura in cui trattano dati concernenti persone fisiche e giuridiche, il SISI e l’ufficio d’inchiesta sono esclusi dal campo d’applicazione della legge federale del 17 dicembre 2004[^84] sul principio di trasparenza dell’amministrazione.
+
 ###### Art. 55 Statistica
 
-<sup>1</sup> Il SISI pubblica annualmente statistiche sugli eventi imprevisti.
+<sup>1</sup> Il SISI pubblica annualmente statistiche sugli eventi imprevisti che gli sono stati notificati.[^85]
 
 <sup>2</sup>
 
-Fornisce i dati relativi agli eventi imprevisti:
+Fornisce informazioni sugli eventi imprevisti in merito ai quali ha svolto inchieste:[^86]
 
 - a. nel settore dell’aviazione civile, all’Organizzazione internazionale dell’aviazione civile (*International Civil Aviation Organization*, ICAO), alla Conferenza europea dell’aviazione civile (*European Civil Aviation Conference*, ECAC) e all’Agenzia europea per la sicurezza aerea (*European Aviation**Safety**Agency*, EASA);
-- b. nel settore della navigazione marittima, all’Organizzazione marittima internazionale (*International Maritime Organization*, IMO).
+- b. nel settore della navigazione marittima, all’Organizzazione marittima internazionale (*International Maritime Organization*, IMO);
+- c.[^87] nel settore ferroviario, all’Agenzia dell’Unione europea per le ferrovie (*European Union Agency for Railways*, ERA).
 
-###### Art. 56 Informazioni relative alla prevenzione di incidenti
+###### Art. 56[^88] Informazioni relative alla prevenzione di eventi imprevisti
 
-Il SISI può elaborare e pubblicare informazioni generali utili per la prevenzione di incidenti.
+Il SISI può raccogliere e pubblicare informazioni generali utili per la prevenzione di eventi imprevisti.
 
 ###### Art. 57 Rapporti esteri
 
@@ -573,7 +580,7 @@ Il SISI può elaborare e pubblicare informazioni generali utili per la prevenzio
 
 ###### Art. 58
 
-<sup>1</sup> Chi viola l’obbligo di notifica secondo l’articolo 15 capoversi 1 o 3 è punito conformemente all’articolo 86*a* capoverso 1 lettera e Lferr.
+<sup>1</sup> Chi viola l’obbligo di notifica secondo l’articolo 15 capoversi 1 o 3 è punito conformemente all’articolo 86 capoverso 3 Lferr.[^89]
 
 <sup>2</sup> Chi viola l’obbligo di notifica secondo l’articolo 17 capoverso 1 è punito conformemente all’articolo 91 capoverso 1 lettera i LNA.
 
@@ -583,13 +590,17 @@ Il SISI può elaborare e pubblicare informazioni generali utili per la prevenzio
 
 Sono abrogate:
 
-- 1. l’ordinanza del 23 marzo 2011[^28] sull’organizzazione del SISI;
-- 2. l’ordinanza del 28 giugno 2000[^29] concernente le inchieste sugli infortuni;
-- 3. l’ordinanza del 23 novembre 1994[^30] concernente le inchieste sugli infortuni aeronautici e incidenti gravi.
+- 1. l’ordinanza del 23 marzo 2011[^90] sull’organizzazione del SISI;
+- 2. l’ordinanza del 28 giugno 2000[^91] concernente le inchieste sugli infortuni;
+- 3. l’ordinanza del 23 novembre 1994[^92] concernente le inchieste sugli infortuni aeronautici e incidenti gravi.
 
 ###### Art. 60 Modifica di altri atti normativi
 
 La modifica di altri atti normativi è disciplinata nell’allegato.
+
+###### Art. 60a[^93] Disposizione transitoria concernente la modifica del 13 settembre 2024
+
+I risultati di inchieste su eventi imprevisti avvenuti prima dell’entrata in vigore della modifica del 13 settembre 2024 possono essere riassunti in rapporti conformi ai requisiti formali applicabili al momento dell’evento e pubblicati.
 
 ###### Art. 61 Entrata in vigore
 
@@ -603,7 +614,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^31]
+…[^94]
 
 [^1]: RS 742.101
 [^2]: RS 742.41
@@ -612,27 +623,90 @@ Le ordinanze qui appresso sono modificate come segue:
 [^5]: Regolamento (UE) n. 996/2010 del Parlamento europeo e del Consiglio, del 20 ottobre 2010, sulle inchieste e la prevenzione di incidenti e inconvenienti nel settore dell’aviazione civile e che abroga la direttiva 94/56/CE, nella versione vincolante per la Svizzera in virtù del numero 3 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
 [^6]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante norme comuni nel settore dell’aviazione civile, che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio, e abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, nella versione vincolante per la Svizzera in virtù del numero 3 dell’allegato all’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
 [^7]: Direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, sulla sicurezza delle ferrovie (rifusione), nella versione vincolante per la Svizzera in virtù dell’allegato 1 all’Accordo del 21 giugno 1999 fra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (RS 0.740.72).
-[^8]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
-[^9]: RS 0.747.305.15
-[^10]: RS 814.012
-[^11]: Il RID non è pubblicato né nella RU né nella RS. Estratti dell’allegato e delle sue modifiche possono essere richiesti all’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita delle pubblicazioni federali, 3003 Berna, oppure direttamente all’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF), www.otif.org.
-[^12]: RS 0.742.403.1
-[^13]: RS 0.742.403.12
-[^14]: RS 172.010
-[^15]: RS 311.0
-[^16]: Nuovo testo giusta l’all. 2 n. II 81 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^17]: RS 235.1
-[^18]: Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
-[^19]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
-[^20]: RS 312.0
-[^21]: RS 312.0
-[^22]: RS 312.0
-[^23]: RS 312.0
-[^24]: RS 312.0
-[^25]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
-[^26]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
-[^27]: Introdotto dal n. I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
-[^28]: [RU 2011 4589, 4573 art. 2 lett. a]
-[^29]: [RU 2000 2103, 2845;2006 4705 n. II 68; 2011 4573 art. 2 lett. b 4575]
-[^30]: [RU 1994 3037, 1995 1452, 1999 2495, 2011 4573 art. 2 lett. c 4579]
-[^31]: Le mod. possono essere consultate alla RU 2015 215.
+[^8]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^9]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^10]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^11]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^12]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^13]: RS 0.747.305.15
+[^14]: RS 814.012
+[^15]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^16]: Il RID non è pubblicato né nella RU né nella RS. Estratti dell’allegato e delle sue modifiche possono essere richiesti all’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita delle pubblicazioni federali, 3003 Berna, oppure direttamente all’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF), www.otif.org
+[^17]: RS 0.742.403.1
+[^18]: RS 0.742.403.12
+[^19]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^20]: RS 172.010
+[^21]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^22]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^23]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^24]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^25]: RS 311.0
+[^26]: Abrogata dalla cifra I dell’O del 13 set. 2024, con effetto dal 1° gen. 2025 (RU 2024 511).
+[^27]: Abrogata dalla cifra I dell’O del 13 set. 2024, con effetto dal 1° gen. 2025 (RU 2024 511).
+[^28]: Introdotta dalla cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^29]: Introdotta dalla cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^30]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^31]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^32]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^33]: Nuovo testo giusta l’all. 2 cifra II n. 81 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^34]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^35]: RS 235.1
+[^36]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^37]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^38]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^39]: Introdotto dalla cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511)
+[^40]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^41]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^42]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^43]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^44]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^45]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^46]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^47]: RS 312.0
+[^48]: RS 312.0
+[^49]: RS 312.0
+[^50]: RS 312.0
+[^51]: RS 312.0
+[^52]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^53]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^54]: RS 747.30
+[^55]: Abrogato dalla cifra I dell’O del 13 set. 2024, con effetto dal 1° gen. 2025 (RU 2024 511).
+[^56]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^57]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^58]: Abrogati dalla cifra I dell’O del 13 set. 2024, con effetto dal 1° gen. 2025 (RU 2024 511).
+[^59]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^60]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^61]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^62]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^63]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^64]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^65]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^66]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^67]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^68]: Introdotto dalla cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^69]: Introdotto dalla cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^70]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^71]: Introdotto dalla cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^72]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^73]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^74]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^75]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^76]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^77]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^78]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore dal 1° lug. 2024 (RU 2024 182).
+[^79]: Abrogato dalla cifra I dell’O del 13 set. 2024, con effetto dal 1° gen. 2025 (RU 2024 511).
+[^80]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^81]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^82]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^83]: Introdotto dalla cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511)
+[^84]: RS 152.3
+[^85]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^86]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^87]: Introdotta dalla cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511)
+[^88]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^89]: Nuovo testo giusta la cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^90]: [RU 2011 4589, 4573 art. 2 lett. a]
+[^91]: [RU 2000 2103, 2845; 2006 4705 cifra II n. 68; 2011 4573 art. 2 lett. b 4575]
+[^92]: [RU 1994 3037; 1995 1452; 1999 2495; 2011 4573 art. 2 lett. c 4579]
+[^93]: Introdotto dalla cifra I dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^94]: Le mod. possono essere consultate alla RU 2015 215.
