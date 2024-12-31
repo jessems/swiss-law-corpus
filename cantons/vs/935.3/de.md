@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.3"
 title: "Gesetz über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholischen Getränken"
 lang: "de"
-version: "2022-09-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.3/versions/3030/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.3/versions/3439/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19184"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Beherbergung, die Bewirtung und den Kleinhandel mit alkoholi
 
 (GBB)
 
-vom 08.04.2004 (Stand 01.09.2022)
+vom 08.04.2004 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -218,7 +218,7 @@ verordnet:
 
 ###### Art. 23 Kantonaler Fonds für die Aus- und Weiterbildung
 
-<sup>1</sup> Der kantonale Fonds für die Aus- und Weiterbildung ist ein Spezialfonds im Sinne des Finanzhaushaltgesetzes. Er wird gemäss Artikel 22 Absatz 1 des vorliegenden Gesetzes geäufnet, verzinst und trägt auch die durch seine Verwaltung anfallenden Kosten. \*
+<sup>1</sup> Der kantonale Fonds für die Aus- und Weiterbildung ist ein Spezialfinanzierungsfonds im Sinne des Gesetzes über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle. Er wird gemäss Artikel 22 Absatz 1 des vorliegenden Gesetzes gespeist und trägt auch die durch seine Verwaltung anfallenden Kosten. \*
 
 <sup>2</sup> Die Mittel des kantonalen Fonds werden in Berücksichtigung der kantonalen Tourismuspolitik grundsätzlich zur Finanzierung der tatsächlich durchgeführten Aus- und Weiterbildungskurse und zur Förderung der Berufe in der Beherbergung und Bewirtung verwendet.
 
@@ -393,6 +393,7 @@ CSW BO/Abl. 19/2004
 | 11.11.2016 | 01.09.2022 | Titel 7 | eingefügt | RO/AGS 2022-032, 2022-033 |
 | 11.11.2016 | 01.09.2022 | Titel T2 | eingefügt | RO/AGS 2022-032, 2022-033 |
 | 11.11.2016 | 01.09.2022 | Art. T2-1 | eingefügt | RO/AGS 2022-032, 2022-033 |
+| 14.11.2024 | 01.01.2025 | Art. 23 Abs. 1 | geändert | RO/AGS 2024-147 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -423,6 +424,7 @@ CSW BO/Abl. 19/2004
 | Art. 17 | 11.11.2016 | 01.09.2022 | aufgehoben | RO/AGS 2022-032, 2022-033 |
 | Art. 23 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014 |
 | Art. 23 Abs. 1 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 23 Abs. 1 | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
 | Art. 30 Abs. 2, b) | 11.11.2016 | 01.09.2022 | geändert | RO/AGS 2022-032, 2022-033 |
 | Art. 30 Abs. 2, c) | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
 | Art. 30 Abs. 2, d) | 11.11.2016 | 01.09.2022 | eingefügt | RO/AGS 2022-032, 2022-033 |
