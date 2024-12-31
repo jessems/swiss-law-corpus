@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.1"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/246800/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253686/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20662"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la péréquation financière et la compensation des charges (LPFC)
-du 27.11.2000 (état au 01.01.2022)
+du 27.11.2000 (état au 01.01.2025)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 113, 3e alinéa de la Constitution cantonale1),
@@ -23,15 +23,13 @@ sur proposition du Conseil-exécutif,
 arrête:
 
 1 Généralités
-Art. 1
-But
+Art. 1 But
 1
 La présente loi a pour but d'atténuer les inégalités résultant des différences
 de capacité financière et de charges entre les communes et tend à équilibrer la
 charge fiscale, tout en reconnaissant l'importance que revêtent les communes
 financièrement fortes pour le canton.
-Art. 2
-Principes
+Art. 2 Principes
 1
 La présente loi régit la péréquation financière et la compensation des charges
 selon les principes suivants: *
@@ -47,8 +45,7 @@ e
 distinction entre effets compensatoires et effets incitatifs des instruments,
 f
 encouragement de la coopération intercommunale.
-Art. 3
-Champ d'application
+Art. 3 Champ d'application
 1
 La présente loi fixe, pour le canton, les communes municipales et les communes mixtes, les règles de la péréquation financière, des mesures en faveur
 des communes supportant des charges particulièrement lourdes ainsi que de
@@ -64,16 +61,14 @@ RSB 101.1
 
 2
 
-Art. 4 *
-Contrôle des résultats
+Art. 4 * Contrôle des résultats
 1
 Le Conseil-exécutif vérifie l’impact de la présente loi au moins tous les quatre
 ans et présente ensuite au Grand Conseil soit un rapport, soit un projet de modification de la présente loi.
 
 2 Péréquation financière
 2.1 Bases
-Art. 5
-Objectif et instruments
+Art. 5 Objectif et instruments
 1
 La péréquation financière atténue les inégalités résultant des différences de
 capacité financière entre les communes.
@@ -83,18 +78,15 @@ Les ressources redistribuées sont versées aux communes libres de toute affecta
 3
 
 La péréquation financière est exécutée chaque année à l'aide des instruments que sont la réduction des disparités et la dotation minimale.
-Art. 6
-Bases de calcul
+Art. 6 Bases de calcul
 1
 La péréquation financière est calculée en fonction de la population résidante
 de la commune, de sa quotité d'impôt et de son rendement fiscal harmonisé.
-Art. 7
-Population résidante
+Art. 7 Population résidante
 1
 Le calcul repose sur la population résidante moyenne déterminée en vertu du
 principe du domicile civil conformément au registre des habitants des communes.
-Art. 8
-Rendement fiscal harmonisé
+Art. 8 Rendement fiscal harmonisé
 1
 Le rendement fiscal harmonisé est la somme du rendement fiscal ordinaire
 harmonisé des personnes physiques et des personnes morales, du rendement
@@ -135,8 +127,7 @@ Conseil-exécutif. *
 
 L'indice de rendement fiscal harmonisé (IRH) est obtenu en divisant le centuple du rendement fiscal harmonisé par habitant de la commune par la
 moyenne du rendement fiscal harmonisé par habitant de toutes les communes.
-Art. 9
-Période de calcul
+Art. 9 Période de calcul
 1
 La péréquation financière est calculée en fonction de la moyenne des trois
 années précédant l'année d'exécution.
@@ -212,8 +203,7 @@ des charges socio-démographiques (art. 21a).
 631.1
 
 3.2 Communes remplissant des fonctions de centre urbain
-Art. 13
-Charges de centre urbain
+Art. 13 Charges de centre urbain
 1
 Les communes de Berne, Bienne, Thoune, Berthoud et Langenthal sont des
 communes remplissant des fonctions de centre urbain au sens de la présente
@@ -228,16 +218,13 @@ des communes remplissant des fonctions de centre urbain. Il tient compte à cet
 Le Conseil-exécutif fixe en qualité de dernière instance cantonale la part des
 charges de centre urbain enregistrées qui est déterminante pour l'exécution de
 la présente loi. *
-Art. 14 *
-
-Prise en compte des charges de centre urbain dans le calcul de la
+Art. 14 * Prise en compte des charges de centre urbain dans le calcul de la
 péréquation financière
 1
 Dans le calcul du rendement fiscal ordinaire harmonisé conformément à l’article 8, alinéa 2, les charges de centre urbain des communes remplissant des
 fonctions de centre urbain qui restent après déduction de l’indemnité forfaitaire
 (art. 15) sont déduites du rendement global des impôts communaux ordinaires.
-Art. 15
-Indemnité forfaitaire
+Art. 15 Indemnité forfaitaire
 1
 Les communes de Berne, Bienne et Thoune reçoivent une prestation complémentaire annuelle à titre d’indemnisation partielle des charges de centre urbain
 supérieures à la moyenne qu’elles supportent dans les domaines des transports privés, de la sécurité publique, des infrastructures d’accueil, des sports,
@@ -253,30 +240,27 @@ chaque année un rapport au Conseil-exécutif à ce sujet.
 Le Conseil-exécutif fixe en qualité de dernière instance cantonale le montant
 de la prestation complémentaire. Il peut à cet égard pondérer différemment les
 charges de centre urbain de chaque commune. *
-Art. 16 *
-Financement de l'indemnité forfaitaire
+Art. 16 * Financement de l'indemnité forfaitaire
 1
 L’indemnité forfaitaire versée aux communes de Berne, Bienne et Thoune est
 financée par le canton.
 
 631.1
-Art. 17 *
 
 6
-…
+
+Art. 17 * …
 
 3.3 Communes supportant des charges géo-topographiques
 excessives *
-Art. 18 *
-Conditions
+Art. 18 * Conditions
 1
 Les communes qui supportent des charges excessives en raison de leur situation géo-topographique reçoivent chaque année une prestation complémentaire.
 2
 
 Le Conseil-exécutif définit par voie d’ordonnance les critères déterminants
 pour le calcul de la prestation complémentaire. Ces critères peuvent être notamment des structures d’habitat dispersées et une faible densité de population.
-Art. 19
-Principes de financement
+Art. 19 Principes de financement
 1
 La prestation complémentaire est financée par le canton. Il n'existe pas de
 droit à une prestation complémentaire d'un montant déterminé.
@@ -284,19 +268,16 @@ droit à une prestation complémentaire d'un montant déterminé.
 
 La prestation complémentaire est versée libre de toute affectation.
 
-Art. 20 *
-
-…
-
-Art. 21 *
-Délégation
+Art. 20 * …
+Art. 21 * Délégation
 1
 Le Conseil-exécutif détermine, dans le cadre du budget, le montant annuel
 des ressources disponibles pour l’octroi des prestations complémentaires,
 dans une fourchette de 30 à 50 millions de francs.
 
 3.4 Communes supportant des charges socio-démographiques *
-Art. 21a * Conditions
+Art. 21a *
+Conditions
 1
 Les communes qui supportent des charges en raison de leur situation sociodémographique reçoivent chaque année une prestation complémentaire.
 2
@@ -304,7 +285,8 @@ Les communes qui supportent des charges en raison de leur situation sociodémogr
 Le Conseil-exécutif définit par voie d’ordonnance les critères déterminants
 pour le calcul de la prestation complémentaire. Ceux-ci peuvent être notamment des proportions élevées de personnes étrangères ou de bénéficiaires de
 prestations complémentaires.
-Art. 21b * Principes du financement
+Art. 21b *
+Principes du financement
 1
 La prestation complémentaire est financée par le canton.
 
@@ -326,14 +308,12 @@ Il n’existe pas de droit à une prestation complémentaire d’un montant dét
 La prestation complémentaire est versée libre d’affectation.
 
 4 Compensation des charges
-Art. 22 *
-Domaine d’application
+Art. 22 * Domaine d’application
 1
 Dans les domaines des traitements du corps enseignant, du secteur social,
 des prestations complémentaires, des transports publics, des allocations familiales pour les personnes sans activité lucrative et des transferts de charges résultant d’une nouvelle répartition des tâches, le financement est assuré
 conjointement par le canton et les communes selon un système de compensation des charges. Celle-ci est exécutée chaque année. *
-Art. 23
-Bases
+Art. 23 Bases
 1
 L'année précédant l'année d'exécution sert de base de calcul pour la compensation des charges.
 2
@@ -344,9 +324,7 @@ principe du domicile civil conformément au registre des habitants des communes.
 
 Le service compétent de la Direction des finances calcule la part de chaque
 commune à la compensation des charges ou édicte les instructions nécessaires à l'intention des services compétents des autres Directions.
-Art. 24 *
-
-Traitements du corps enseignant à l’école obligatoire
+Art. 24 * Traitements du corps enseignant à l’école obligatoire
 1 Répartition des coûts entre le canton et les communes *
 1
 Les coûts visés à l’article 24, alinéa 1 de la loi du 20 janvier 1993 sur le statut
@@ -384,7 +362,8 @@ pour le calcul des parts au sens de l’alinéa 4. L’article 18, alinéa 2 et 
 
 Les communes assument les coûts restants après déduction des parts du
 canton prévues aux alinéas 3 et 4.
-Art. 24a * 2 Réglementation dérogatoire
+Art. 24a *
+2 Réglementation dérogatoire
 1
 La Direction de l’instruction publique et de la culture peut fixer une participation cantonale plus élevée pour les communes sur lesquelles l’école obligatoire
 fait peser des charges financières particulièrement lourdes. *
@@ -409,7 +388,8 @@ dans le calcul de la répartition des coûts conformément à l’article 24, al
 5
 
 Le Conseil-exécutif peut déléguer les compétences visées à l’alinéa 2 à la Direction de l’instruction publique et de la culture par voie d’ordonnance. *
-Art. 24b * 3 Fréquentation d’une école dans une autre commune
+Art. 24b *
+3 Fréquentation d’une école dans une autre commune
 1
 Si un ou une enfant fréquente un établissement de la scolarité obligatoire qui
 n’est pas située dans la commune où il ou elle a son domicile civil, la commune
@@ -434,7 +414,8 @@ ces coûts périodiquement.
 
 Les communes concernées peuvent adopter une réglementation différente.
 
-Art. 24c * 4 Première année de la formation gymnasiale *
+Art. 24c *
+4 Première année de la formation gymnasiale *
 1
 Les traitements du corps enseignant affecté à la première année de la formation gymnasiale sont financés conformément à l’article 24. *
 2
@@ -462,7 +443,6 @@ prend en charge les frais induits par le transport nécessaire des élèves
 jusqu’au lieu de formation le plus proche.
 
 Art. 24d *
-
 5 Fréquentation scolaire intercantonale
 5.1 Elèves extracantonaux
 1
@@ -481,7 +461,8 @@ coûts d’exploitation et d’infrastructure de l’école, 30 pour cent de la 
 aux écolages perçue. Si aucune contribution aux écolages n’est perçue, la
 contribution en question correspond à 30 pour cent du tarif fixé par la Convention scolaire régionale du 23 novembre 2007 concernant l’accueil réciproque
 d’élèves et le versement de contributions (CSR 2009)5).
-Art. 24e * 5.2 Elèves bernois
+Art. 24e *
+5.2 Elèves bernois
 1
 Lorsque le canton doit verser une contribution aux écolages supérieure à
 4000 francs pour un élève bernois ou une élève bernoise suivant une formation
@@ -492,7 +473,8 @@ b
 35 pour cent à titre de participation aux frais de traitement,
 30 pour cent à titre de contribution aux coûts d’exploitation et d’infrastructure de l’école.
 
-Art. 24f * 6 Enfants requérants d’asile
+Art. 24f *
+6 Enfants requérants d’asile
 1
 Pour les enfants requérants d’asile, le canton prend en charge la participation
 aux frais de traitement conformément à l’article 24b, alinéa 2.
@@ -508,7 +490,8 @@ de domicile concernée.
 
 …*
 
-Art. 24g * 7 Encouragement des talents
+Art. 24g *
+7 Encouragement des talents
 1
 Le canton prend en charge la participation aux frais de traitement conformément à l’article 24b, alinéa 2 pour les élèves visés à l’article 7a, alinéa 2 LEO6).
 2
@@ -544,8 +527,7 @@ ces coûts périodiquement.
 
 Les communes concernées peuvent adopter une réglementation différente.
 
-Art. 25
-Secteur social *
+Art. 25 Secteur social *
 1
 Les coûts déterminants pour la compensation des charges du secteur social
 sont financés à 50 pour cent par le canton et à 50 pour cent par l’ensemble des
@@ -589,8 +571,7 @@ RSB 213.319
 
 12
 
-Art. 28
-Assurance sociale PC
+Art. 28 Assurance sociale PC
 1
 Les coûts déterminants pour la compensation des charges conformément à
 l’article 15 de la loi du 27 novembre 2008 portant introduction de la loi fédérale
@@ -602,8 +583,7 @@ La part de chaque commune est déterminée en fonction de la population résidan
 3
 
 Les parts des communes sont calculées conformément à la formule K indiquée en annexe.
-Art. 29
-Transports publics
+Art. 29 Transports publics
 1
 Les indemnités d'investissement et d'exploitation octroyées par le canton ainsi que les aides financières aux mesures tarifaires et aux transports touristiques conformément aux articles 4, 5, 6, 8 et 9 de la loi du 16 septembre 1993
 sur les transports publics12) sont financées pour un tiers par l'ensemble des
@@ -615,7 +595,8 @@ l'offre de transports publics et pour un tiers en fonction de la population rés
 3
 
 Les parts des communes sont calculées conformément à la formule L indiquée en annexe.
-Art. 29a * Allocations familiales pour les personnes sans activité lucrative
+Art. 29a *
+Allocations familiales pour les personnes sans activité lucrative
 1
 Les coûts liés au régime d’allocations pour les personnes sans activité lucrative conformément à la loi cantonale du 11 juin 2008 sur les allocations familiales (LCAFam)13) qui sont déterminantes dans la compensation des charges,
 sont financées à hauteur de 50 pour cent par le canton et de 50 pour cent par
@@ -640,7 +621,6 @@ RSB 832.71
 631.1
 
 Art. 29b *
-
 Transferts de charges résultant d’une nouvelle répartition des
 tâches
 1
@@ -674,8 +654,7 @@ subventions cantonales aux communes,
 paiements des communes au canton.
 
 6 Procédure et voies de droit
-Art. 31
-Partenariat
+Art. 31 Partenariat
 1
 Le canton et les communes développent ensemble les principes et instruments décrits dans la présente loi.
 2
@@ -701,8 +680,7 @@ l'édiction d'ordonnances ou la modification significative d'ordonnances relativ
 Il procède également à l‘audition des communes remplissant des fonctions de
 centre urbain avant de fixer les charges de centre urbain (art. 13) et le montant
 de l’indemnité forfaitaire (art. 15). *
-Art. 32
-Obligation de renseigner et de collaborer
+Art. 32 Obligation de renseigner et de collaborer
 1
 Les communes sont tenues de fournir aux services cantonaux compétents
 tous les renseignements nécessaires à l'exécution de la présente loi, mettent à
@@ -720,37 +698,27 @@ suivent leur fixation, les prestations compensatoires, les prestations compléme
 Le canton accorde aux communes le droit de consulter les données et documents qui leur sont nécessaires pour l'exécution de la présente loi, pour autant
 que celui-ci ne leur soit pas déjà garanti par la législation sur l'information du
 public.
-Art. 33
-Statistique financière
+Art. 33 Statistique financière
 1
 Le service compétent de la Direction des finances dresse une statistique financière et analyse en permanence l'impact des instruments de la présente loi.
 2
 
 Les communes mettent à la disposition du service compétent de la Direction
 des finances les données et les documents nécessaires à la statistique financière.
-Art. 34
-Compensation en cas de fusion de communes
+Art. 34 Compensation en cas de fusion de communes
 1
 Le Conseil-exécutif accorde aux communes qui, du fait d’une fusion, subissent des pertes financières sur la dotation minimale ou sur les mesures
 prises en faveur des communes supportant des charges financières particulièrement lourdes, la compensation totale ou partielle de la différence pendant
 une période transitoire de dix ans au plus. Il peut décider par voie d’ordonnance que l’allongement de la durée de la période transitoire entraîne la réduction du montant de la compensation. *
+2–3
+
+…*
 
 15
 
 631.1
 
-2
-
-Le Conseil-exécutif peut verser aux communes désireuses de fusionner des
-prestations complémentaires d’un montant allant jusqu’à 70'000 francs pour la
-préparation, des mesures d’information et la mise en œuvre des projets. *
-3
-
-En cas de fusion de plus de deux communes, la prestation complémentaire
-est majorée de 10'000 francs au plus par commune supplémentaire, mais de
-120'000 francs au maximum. *
-Art. 35 *
-Refus d'octroyer des prestations complémentaires
+Art. 35 * Refus d'octroyer des prestations complémentaires
 1
 Le Conseil-exécutif peut refuser d’octroyer la totalité ou une partie des prestations complémentaires géo-topographiques et de la dotation minimale aux
 communes qui se trouvent dans une très bonne situation financière.
@@ -764,7 +732,8 @@ la fortune nette ou le découvert du bilan par habitant.
 
 Les communes dont l’IRH est supérieur ou égal à 120 bénéficient de prestations complémentaires géo-topographiques réduites. Le Conseil-exécutif fixe
 l’étendue de la réduction par voie d‘ordonnance.
-Art. 35a * Réduction de prestations
+Art. 35a *
+Réduction de prestations
 1
 Le Conseil-exécutif peut réduire les prestations dues en vertu de la présente
 loi aux communes qui refusent d’entreprendre l’étude préliminaire à une fusion
@@ -779,10 +748,7 @@ de fusion.
 
 Les mesures prévues à l’alinéa1 ne touchent pas les prestations octroyées
 conformément à l’article 10 (réduction des disparités).
-Art. 36
-
-Correction des prestations complémentaires, des prestations
-compensatoires et des parts des communes *
+Art. 36 Correction des prestations complémentaires, des prestations compensatoires et des parts des communes *
 1
 Les prestations complémentaires ayant été indûment versées en violation de
 dispositions légales ou en vertu de faits incorrectement ou incomplètement établis doivent être remboursées avec intérêts.
@@ -790,11 +756,6 @@ dispositions légales ou en vertu de faits incorrectement ou incomplètement ét
 
 Les prestations complémentaires conformément à l'article 10 et à l'article 15
 remboursées sont créditées au Fonds pour les cas spéciaux.
-
-631.1
-
-16
-
 3
 
 Si les montants des prestations compensatoires ou de la part communale ont
@@ -803,8 +764,12 @@ règles de droit ou en vertu de faits incorrectement ou incomplètement établis
 la commune fautive est tenue de compenser les différences en totalité ou en
 partie. Le Conseil-exécutif arrête en qualité de dernière instance cantonale la
 participation aux frais de la commune fautive. *
-Art. 37
-Procédure
+
+631.1
+
+16
+
+Art. 37 Procédure
 1
 Les services cantonaux compétents arrêtent par voie de décision les prestations compensatoires, les prestations complémentaires et les parts des communes à la compensation des charges pour autant que la présente loi ne déclare le Conseil-exécutif compétent.
 2
@@ -814,8 +779,7 @@ Les services cantonaux compétents arrêtent par voie de décision les prestatio
 3
 
 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)14) sont applicables. *
-Art. 38
-Prescription
+Art. 38 Prescription
 1
 Les créances fondées sur la présente loi se prescrivent par cinq ans à compter de leur naissance.
 2
@@ -826,8 +790,7 @@ cas par dix ans à compter de sa naissance.
 
 Si le droit découle d'un acte punissable pour lequel le droit pénal prévoit un
 délai de prescription plus long, ce dernier est applicable.
-Art. 39
-Exigibilité et paiement d'intérêts
+Art. 39 Exigibilité et paiement d'intérêts
 1
 Un intérêt moratoire est dû en cas de retard dans le paiement des obligations
 que la présente loi impose au canton et aux communes.
@@ -840,6 +803,13 @@ paiement de la prestation.
 Le taux d'intérêt correspond à celui qui est appliqué aux intérêts moratoires et
 aux bonifications d'intérêt sur des impôts.
 
+7 Dispositions transitoires et finales
+7.1 Transfert de la charge fiscale
+Art. 40 But
+1
+Les présentes dispositions transitoires ont pour but d'effectuer un transfert de
+la charge fiscale des communes vers le canton à titre de compensation pour
+les nouvelles tâches et charges assumées par le canton dans le cadre de la répartition des tâches entre le canton et les communes.
 14)
 
 RSB 155.21
@@ -848,29 +818,18 @@ RSB 155.21
 
 631.1
 
-7 Dispositions transitoires et finales
-7.1 Transfert de la charge fiscale
-Art. 40
-But
-1
-Les présentes dispositions transitoires ont pour but d'effectuer un transfert de
-la charge fiscale des communes vers le canton à titre de compensation pour
-les nouvelles tâches et charges assumées par le canton dans le cadre de la répartition des tâches entre le canton et les communes.
-Art. 41
-Principes
+Art. 41 Principes
 1
 Le transfert de la charge fiscale des communes vers le canton ne doit pas entraîner de hausse de la charge fiscale pour les contribuables.
 2
 
 Les communes doivent répercuter la totalité des allégements résultant du
 transfert de la charge fiscale sur leurs contribuables.
-Art. 42
-Sanctions
+Art. 42 Sanctions
 1
 Sur dénonciation ou d'office, le canton réduit, en sa qualité d'autorité de surveillance conformément à la loi sur les communes, la quotité d'impôt des communes qui ne la réduisent pas d'elles-mêmes à hauteur du transfert de la
 charge fiscale prescrit à l'article 44.
-Art. 43
-Nouvelle base d'imposition cantonale
+Art. 43 Nouvelle base d'imposition cantonale
 1
 A la date d'entrée en vigueur de la présente loi, la quotité d'impôt du canton
 augmente par rapport à l'année précédente proportionnellement aux nouvelles
@@ -883,11 +842,6 @@ Le Grand Conseil fixe la quotité d'impôt dans le budget, sur la base détermin
 
 Si le Grand Conseil relève la quotité d'impôt au-delà de la base prévue par la
 présente loi, cette augmentation est soumise au référendum facultatif.
-
-631.1
-
-18
-
 4
 
 La part des communes dans la compensation des charges des traitements du
@@ -902,8 +856,12 @@ vigueur.
 L'indemnité forfaitaire versée aux communes de Berne, de Bienne et de
 Thoune en compensation des charges de centre ne fait partie intégrante du
 transfert de la charge fiscale qu'à raison de 50 pour cent.
-Art. 44
-Nouvelle base d'imposition communale
+
+631.1
+
+18
+
+Art. 44 Nouvelle base d'imposition communale
 1
 A la date d'entrée en vigueur de la présente loi, les communes réduisent leur
 quotité d'impôt par rapport à l'année précédente d'autant de dixièmes du taux
@@ -923,26 +881,19 @@ Une nouvelle quotité d'impôt supérieure à la base théorique d'imposition do
 des citoyens et citoyennes de la commune.
 
 7.2 Réglementation des cas spéciaux
-Art. 45
-Supplément de charges maximal
+Art. 45 Supplément de charges maximal
 1
 La charge supplémentaire supportée par rapport à la situation de référence
 en raison des répercussions de la présente loi représente au maximum
 a
-b
-c
 
 0,5 dixième de quotité d'impôt pour les communes dont l'IRH est inférieur
 à 90,
+b
 1,0 dixième de quotité d'impôt pour les communes dont l'IRH est supérieur à 90 et inférieur ou égal à 105,
+c
 1,5 dixième de quotité d'impôt pour les communes dont l'IRH est supérieur à 105 et inférieur ou égal à 120,
-
-19
-
-631.1
-
 d
-
 2,0 dixièmes de quotité d'impôt pour les communes dont l'IRH est supérieur à 120.
 2
 Les communes dont la charge supplémentaire dépasse la limite fixée au 1 er
@@ -952,8 +903,12 @@ ladite limite.
 
 La compensation de la différence visant à limiter le supplément de charges
 maximal est financée par le Fonds pour les cas spéciaux.
-Art. 46
-Allégement maximal
+
+19
+
+631.1
+
+Art. 46 Allégement maximal
 1
 Les communes dont l'IRH est inférieur à 100 et qui pourraient, grâce à la présente loi, réduire leur quotité d'impôt par rapport à leur situation de référence
 jusqu'à un niveau situé 0,5 dixième de quotité d'impôt au-dessus de la quotité
@@ -973,8 +928,7 @@ Les 1er et 2e alinéas ne s'appliquent pas aux communes assumant des fonctions d
 
 Les versements visant à limiter l'allégement maximal sont crédités au Fonds
 pour les cas spéciaux.
-Art. 47
-Bases de calcul
+Art. 47 Bases de calcul
 1
 La situation de référence correspond à la moyenne des données financières
 des trois années précédant l'entrée en vigueur de la présente loi.
@@ -988,13 +942,7 @@ présente loi.
 Le rendement d'un dixième de quotité d'impôt est déterminé en divisant par le
 décuple de la quotité d'impôt de la commune le produit obtenu en multipliant le
 rendement des impôts communaux par la quotité d'impôt.
-
-631.1
-
-20
-
-Art. 48
-Echelonnement
+Art. 48 Echelonnement
 1
 Les prestations relevant de la réglementation des cas spéciaux sont perçues
 selon les pourcentages suivants à partir de l'entrée en vigueur de la présente
@@ -1008,7 +956,13 @@ d
 75 pour cent la troisième année,
 50 pour cent la quatrième année et
 25 pour cent la cinquième année.
+
+631.1
+
+20
+
 2
+
 Les prestations relevant de la réglementation des cas spéciaux sont versées
 selon les modalités suivantes à partir de l'entrée en vigueur de la présente loi:
 a
@@ -1022,9 +976,7 @@ d
 25 pour cent la septième année.
 
 7.3 Dispositions diverses
-Art. 49
-
-Ressources de l'ancien Fonds de péréquation
+Art. 49 Ressources de l'ancien Fonds de péréquation
 financière
 1
 A la date d'entrée en vigueur de la présente loi, les ressources du Fonds de
@@ -1038,22 +990,11 @@ L'affectation du financement spécial Fonds pour les cas spéciaux est la suivan
 a * financement de la compensation de la différence visant à limiter le supplément de charges maximal résultant de la présente loi,
 b
 mesures pour cas de rigueur particuliers,
-c * compensation en cas de fusion conformément à l'article 34, alinéa 1 et
-aide financière accordée aux communes qui fusionnent en application de
-la loi du 25 novembre 2004 sur l'encouragement des fusions de communes (loi sur les fusions de communes, LFCo)15),
+c * compensation en cas de fusion conformément à l'article 34, alinéa 1,
 d
 mesures supplémentaires destinées à promouvoir les principes et les objectifs de la présente loi,
 e * financement total ou partiel des corrections au sens de l’article 36.
-15)
-
-RSB 170.12
-
-21
-
-631.1
-
 3
-
 Le Conseil-exécutif décide de l'utilisation des ressources du fonds et autorise
 les dépenses. La priorité est accordée au financement de la réglementation
 des cas spéciaux.
@@ -1061,21 +1002,23 @@ des cas spéciaux.
 
 Si les ressources du Fonds pour les cas spéciaux conformément à l'article 45,
 3 e alinéa ne suffisent pas, les versements effectués dans le cadre de la compensation de la différence sont réduits proportionnellement.
-Art. 50
-Délimitation des périodes pour la compensation des charges
+Art. 50 Délimitation des périodes pour la compensation des charges
 1
 Le décompte des dépenses relevant des systèmes de compensation des
 charges de l'aide sociale ainsi que de l'AVS, de l'AI et des PC de l'année précédant l'année d'exécution est effectué en fonction des dispositions de la présente loi et de la législation spéciale déterminante qui sont en vigueur pendant
 l'année d'exécution. *
-Art. 51
-Anciennes bases de calcul de la péréquation financière
+
+21
+
+631.1
+
+Art. 51 Anciennes bases de calcul de la péréquation financière
 1
 Le service compétent de la Direction des finances détermine encore les
 bases de calcul en vertu des dispositions des articles 2, 3, 4 et 17 de la loi du 9
 décembre 1991 sur la péréquation financière (LPFin) pendant les trois années
 qui suivent l'entrée en vigueur de la présente loi.
-Art. 52
-Ordonnances du Conseil-exécutif
+Art. 52 Ordonnances du Conseil-exécutif
 1
 Le Conseil-exécutif édicte par voie d’ordonnance les dispositions d’exécution
 nécessaires à l’application de la présente loi. Il définit notamment *
@@ -1096,23 +1039,28 @@ g
 le rapport conformément à l'article 15, 2 e alinéa;
 h * les conditions d’obtention et la procédure de calcul des prestations complémentaires versées au titre des charges géo-topographiques et sociodémographiques;
 i * les conditions d’obtention et la procédure de calcul des parts conformément à l’article 24, alinéa 3;
-
-631.1
-k*
-l*
-
-22
-
-les bases, les critères et la procédure de réduction ou de refus d'octroyer
+k * les bases, les critères et la procédure de réduction ou de refus d'octroyer
 des prestations complémentaires;
-l’échelonnement de la compensation accordée en vertu de l’article 34.
-
-Art. 53
-Modification de textes législatifs
+l * l’échelonnement de la compensation accordée en vertu de l’article 34.
+Art. 53 Modification de textes législatifs
 1
 Les textes législatifs suivants sont modifiés:
 1.
 2.
+
+15)
+
+Loi du 14 mars 1995 sur l'organisation des juridictions civile et pénale
+(LOJ)15):
+Loi du 11 février 1975 sur l'encouragement des activités culturelles
+(LEAC)16):
+
+Abrogée par L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public
+(LOJM); RSB 161.1
+16)
+Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB 423.11
+
+631.1
 3.
 4.
 5.
@@ -1124,73 +1072,70 @@ Les textes législatifs suivants sont modifiés:
 11.
 12.
 13.
+14.
+15.
 
-16)
+22
 
-Loi du 14 mars 1995 sur l'organisation des juridictions civile et pénale
-(LOJ)16):
-Loi du 11 février 1975 sur l'encouragement des activités culturelles
-(LEAC)17):
-Loi du 15 septembre 1992 sur la protection de la nature18):
-Loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE)19):
+Loi du 15 septembre 1992 sur la protection de la nature17):
+Loi du 20 janvier 1993 sur le statut du personnel enseignant (LSE)18):
 Loi du 23 mai 1989 sur les subventions versées pour les installations de
-tir et pour le tir hors service20):
-Loi du 21 mai 2000 sur les impôts (LI)21):
-Loi du 6 juin 1982 sur les rives des lacs et des rivières22):
-Loi du 2 février 1964 sur la construction et l'entretien des routes (LCER)23):
-Loi du 16 septembre 1993 sur les transports publics24):
-Loi du 2 décembre 1984 sur la santé publique25):
-Loi du 2 décembre 1973 sur les hôpitaux et les écoles préparant aux professions hospitalières (Loi sur les hôpitaux, LH)26):
-Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurancevieillesse et survivants (LiLAVS)27):
-Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assuranceinvalidité (LiLAI)28):
+tir et pour le tir hors service19):
+Loi du 21 mai 2000 sur les impôts (LI)20):
+Loi du 6 juin 1982 sur les rives des lacs et des rivières21):
+Loi du 2 février 1964 sur la construction et l'entretien des routes (LCER)22):
+Loi du 16 septembre 1993 sur les transports publics23):
+Loi du 2 décembre 1984 sur la santé publique24):
+Loi du 2 décembre 1973 sur les hôpitaux et les écoles préparant aux professions hospitalières (Loi sur les hôpitaux, LH)25):
+Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurancevieillesse et survivants (LiLAVS)26):
+Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assuranceinvalidité (LiLAI)27):
+Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPCC)28):
+Loi du 12 février 1990 sur l'encouragement du tourisme (LET)29):
 
-Abrogée par L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public
-(LOJM); RSB 161.1
-17)
-Abrogée par L du 12. 6. 2012 sur l'encouragement des activités culturelles (LEAC); RSB 423.11
-18)
-RSB 426.11
-19)
-RSB 430.250
-20)
-RSB 525.2
-21)
-RSB 661.11
-22)
-RSB 704.1
-23)
-Abrogée par L du 4. 6. 2008 sur les routes (LR); RSB 732.11
-24)
-RSB 762.4
-25)
-RSB 811.01
-26)
-Abrogée, actuellement L du 13. 6. 2013 sur les soins hospitaliers (LSH); RSB 812.11
-27)
-RSB 841.11
-28)
-RSB 841.21
-
-23
-
-631.1
-
-14. Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPCC)29):
-15. Loi du 12 février 1990 sur l'encouragement du tourisme (LET)30):
-Art. 54
-Abrogation de textes législatifs
+Art. 54 Abrogation de textes législatifs
 1
 Les textes législatifs suivants sont abrogés:
 1.
 2.
 3.
 
+17)
+
 loi du 9 décembre 1991 sur la péréquation financière (RSB 631.1),
 loi du 18 mars 1997 portant introduction de la loi fédérale sur les allocations familiales dans l'agriculture (RSB 917.14),
 décret du 4 novembre 1987 concernant l'adaptation des allocations familiales dans l'agriculture (RSB 917.142).
 
-Art. 55
-Entrée en vigueur
+RSB 426.11
+RSB 430.250
+19)
+RSB 525.2
+20)
+RSB 661.11
+21)
+RSB 704.1
+22)
+Abrogée par L du 4. 6. 2008 sur les routes (LR); RSB 732.11
+23)
+RSB 762.4
+24)
+RSB 811.01
+25)
+Abrogée, actuellement L du 13. 6. 2013 sur les soins hospitaliers (LSH); RSB 812.11
+26)
+RSB 841.11
+27)
+RSB 841.21
+28)
+Abrogée par L du 27. 11. 2008 portant introduction de la loi fédérale sur les prestations complé mentaires à l'AVS et à l'AI (LiLPC); RSB 841.31
+29)
+Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
+18)
+
+23
+
+631.1
+
+Art. 55 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
@@ -1210,16 +1155,6 @@ L’année de l’entrée en vigueur de la présente modification, la part de l�
 à la Confédération dans le domaine de l’assurance-invalidité est encore due
 selon l’ancien droit pour l’année écoulée.
 
-29)
-
-Abrogée par L du 27. 11. 2008 portant introduction de la loi fédérale sur les prestations complé mentaires à l'AVS et à l'AI (LiLPC); RSB 841.31
-30)
-Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
-
-631.1
-
-24
-
 T3 Dispositions transitoires de la modification du 01.02.2011 *
 Art. T3-1 *
 1
@@ -1230,6 +1165,11 @@ jusqu'à l'entrée en vigueur de la présente modification.
 La compensation s'effectue conformément à l'article 29b LPFC. Sont déterminants les transferts de charges prévus au budget de l'année de l'entrée en vigueur de la présente modification. Après audition des groupements d'intérêts
 des communes, le Conseil-exécutif fixe, en qualité de dernière instance cantonale, le montant déterminant avant le milieu de l'année précédant l'entrée en
 vigueur de la présente modification.
+
+631.1
+
+24
+
 3
 
 Après audition des groupements d'intérêts des communes, le Conseil-exécutif
@@ -1252,11 +1192,6 @@ l'enfant et de l'adulte est imputé à la compensation des charges conformément
 Le supplément de charges maximal d'une commune en raison des répercussions de la présente modification par rapport à la situation de référence au
 sens du chiffre 8 représente deux dixièmes de quotité d'impôt. Les communes
 dont la charge supplémentaire dépasse cette limite se voient rembourser la différence pendant cinq ans conformément au chiffre 9. Le paiement de la différence est financé sur le Fonds pour les cas spéciaux.
-
-25
-
-631.1
-
 7
 
 L'allégement maximal d'une commune en raison des répercussions de la présente modification par rapport à la situation de référence au sens du chiffre 8
@@ -1283,7 +1218,13 @@ c
 100 pour cent les trois premières années,
 75 pour cent la quatrième année et
 50 pour cent la cinquième année.
+
+25
+
+631.1
+
 10
+
 Le délai de transition de cinq ans est prolongé à dix ans pour les communes
 auxquelles une compensation conformément à l'article 34 LPFC a été accordée avant la date d'entrée en vigueur de la présente modification.
 11
@@ -1307,10 +1248,8 @@ fixer la quotité d'impôt et le budget.
 Les subventions cantonales aux projets dans les agglomérations conformément à l‘article 62 LR ne constituent pas un transfert de charges et ne sont par
 conséquent pas prises en compte dans le bilan global.
 
-631.1
 Berne, le 10 juin 2014
 
-26
 Au nom du Grand Conseil,
 la présidente: Struchen
 le secrétaire général: Trees
@@ -1321,9 +1260,9 @@ les articles 40 à 44, 52 et 53 chiffre 6
 le 1er janvier 2002:
 les autres articles
 
-27
-
 631.1
+
+26
 
 Tableau des modifications par date de décision
 Décision
@@ -1544,7 +1483,7 @@ introduit
 11-105
 11-105
 
-631.1
+27
 Décision
 01.02.2011
 01.02.2011
@@ -1591,7 +1530,7 @@ Décision
 10.06.2014
 09.12.2019
 
-28
+631.1
 Entrée en vigueur
 01.01.2012
 01.01.2012
@@ -1779,7 +1718,7 @@ abrogé
 15-12
 20-055
 
-29
+631.1
 Décision
 29.01.2020
 29.01.2020
@@ -1794,8 +1733,11 @@ Décision
 09.03.2021
 09.03.2021
 10.06.2021
+04.06.2024
+04.06.2024
+04.06.2024
 
-631.1
+28
 Entrée en vigueur
 01.03.2020
 01.03.2020
@@ -1810,6 +1752,9 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elément
 
@@ -1830,6 +1775,9 @@ Art. 25 al. 1
 Art. 25 al. 1a
 Annexe 1
 Art. 24g
+Art. 34 al. 2
+Art. 34 al. 3
+Art. 49 al. 2, c
 
 modifié
 modifié
@@ -1844,6 +1792,9 @@ modifié
 introduit
 Contenu modifié
 introduit
+abrogé
+abrogé
+modifié
 
 20-015
 20-015
@@ -1858,10 +1809,13 @@ introduit
 21-121
 21-121
 21-102
+24-054
+24-054
+24-054
+
+29
 
 631.1
-
-30
 
 Tableau des modifications par disposition
 Elément
@@ -2083,9 +2037,9 @@ introduit
 20-015
 11-105
 
-31
-
 631.1
+
+30
 
 Elément
 
@@ -2119,6 +2073,8 @@ Art. 31 al. 2, e
 Art. 31 al. 3
 Art. 34 al. 1
 Art. 34 al. 2
+Art. 34 al. 2
+Art. 34 al. 3
 Art. 34 al. 3
 Art. 35
 Art. 35a
@@ -2128,13 +2084,11 @@ Art. 37 al. 2
 Art. 37 al. 3
 Art. 49 al. 2, a
 Art. 49 al. 2, c
+Art. 49 al. 2, c
 Art. 49 al. 2, e
 Art. 50 al. 1
 Art. 52 al. 1
 Art. 52 al. 1, d
-Art. 52 al. 1, e
-Art. 52 al. 1, f
-Art. 52 al. 1, h
 
 21.03.2012
 01.02.2011
@@ -2164,7 +2118,9 @@ Art. 52 al. 1, h
 01.02.2011
 01.02.2011
 23.09.2012
+04.06.2024
 23.09.2012
+04.06.2024
 01.02.2011
 23.09.2012
 01.02.2011
@@ -2173,11 +2129,9 @@ Art. 52 al. 1, h
 10.04.2008
 01.02.2011
 25.11.2004
+04.06.2024
 01.02.2011
 25.06.2003
-01.02.2011
-01.02.2011
-01.02.2011
 01.02.2011
 01.02.2011
 
@@ -2210,7 +2164,9 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2013
+01.01.2025
 01.01.2013
+01.01.2025
 01.01.2012
 01.01.2013
 01.01.2012
@@ -2219,11 +2175,9 @@ Entrée en vigueur
 01.01.2009
 01.01.2012
 01.06.2005
+01.01.2025
 01.01.2012
 01.07.2004
-01.01.2012
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 
@@ -2259,7 +2213,9 @@ introduit
 modifié
 modifié
 modifié
+abrogé
 modifié
+abrogé
 modifié
 introduit
 titre modifié
@@ -2268,10 +2224,8 @@ abrogé
 modifié
 modifié
 modifié
+modifié
 introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2304,7 +2258,9 @@ modifié
 11-105
 11-105
 12-83
+24-054
 12-83
+24-054
 11-105
 12-83
 11-105
@@ -2313,22 +2269,23 @@ modifié
 08-109
 11-105
 05-28
+24-054
 11-105
 04-25
 11-105
 11-105
-11-105
-11-105
-11-105
+
+31
 
 631.1
-
-32
 
 Elément
 
 Décision
 
+Art. 52 al. 1, e
+Art. 52 al. 1, f
+Art. 52 al. 1, h
 Art. 52 al. 1, i
 Art. 52 al. 1, k
 Art. 52 al. 1, l
@@ -2346,6 +2303,9 @@ Annexe 1
 01.02.2011
 01.02.2011
 01.02.2011
+01.02.2011
+01.02.2011
+01.02.2011
 28.11.2006
 28.11.2006
 28.11.2006
@@ -2358,6 +2318,9 @@ Annexe 1
 09.03.2021
 
 Entrée en vigueur
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -2378,6 +2341,9 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -2390,6 +2356,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+11-105
+11-105
+11-105
 11-105
 11-105
 11-105
