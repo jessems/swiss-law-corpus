@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "101"
 title: "Constitution de la République et Canton du Jura"
 lang: "fr"
-version: "2023-06-18"
-source: "https://www.lexfind.ch/tolv/232932/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253084/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8442"
 format: "pdf"
 ---
@@ -1427,15 +1427,7 @@ voie d'initiative populaire ou par le Parlement.
 Si l'additif constitutionnel est rejeté, le Parlement soumet au peuple un
 nouveau projet dans le délai d'un an.
 Art. 1382)
-Processus
-tendant à la
-création d'un
-nouveau canton
-
-Art. 13912) Le Gouvernement est habilité à engager un processus tendant à
-la création d'un nouveau canton couvrant les territoires du Jura bernois et de
-la République et Canton du Jura, dans le respect du droit fédéral et des
-cantons concernés.
+Art. 13912) 15)
 
 27
 
@@ -1657,7 +1649,9 @@ Garantie fédérale accordée le 29 février/6 mars 2012.
 Acceptée en votation populaire le 24 novembre 2013.
 Garantie fédérale accordée le 5 mars / 11 mars 2015.
 
-13) Modifications des articles 75, alinéa 1, et 78, phrase introductive (Droit d'initiative et de
+13) Modifications des articles 75, alinéa 1, et 78, phrase introductive (Droit
+
+d'initiative et de
 
 référendum des communes).
 Acceptée en votation populaire le 5 juin 2016.
@@ -1669,6 +1663,12 @@ Garantie fédérale accordée le 29 mai / 12 juin 2017.
 14) Introduction de l'article 66a (Destitution).
 
 Acceptée en votation populaire le 18 juin 2023.
+Garantie fédérale accordée le 10 septembre / 18 septembre 2024.
+
+15) Abrogation de l'article 139
+
+Acceptée en votation populaire le 22 septembre 2024
+Entrée en vigueur le 1er janvier 2025.
 Procédure de garantie fédérale en cours.
 
 33
