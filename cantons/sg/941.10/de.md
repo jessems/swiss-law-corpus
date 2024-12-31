@@ -1,292 +1,130 @@
 ---
 jurisdiction: "SG"
 number: "941.10"
-title: "Kantonsratsbeschluss über die Zahl der Richter"
+title: "Kantonsratsbeschluss über die Zahl der Richterinnen und Richter"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185544/de"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.10/versions/3720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16204"
-format: "pdf"
+format: "lexwork"
 ---
-
-Gesetzessammlung des Kantons St.Gallen
 
 941.10
 
-Kantonsratsbeschluss
-über die Zahl der Richter*
-vom 27. November 1990 (Stand 1. April 2020)
+Kantonsratsbeschluss<br>über die Zahl der Richterinnen und Richter\*
+
+vom 27.11.1990 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 14. August 19901 Kenntnis genommen und
+
+hat von der Botschaft des Regierungsrates vom 14. August 1990[^1] Kenntnis genommen und
+
 erlässt
-gestützt auf Art. 97 des Gerichtsgesetzes vom 2. April 19872
-als Beschluss:3
-Art. 1*
 
-Kreisgerichte
+gestützt auf Art. 97 des Gerichtsgesetzes vom 2. April 1987[^2]
 
-Die Zahl der Richter beträgt:
+als Beschluss:[^3]
 
-1
+###### Art. 1\* Kreisgerichte
 
-Gerichtskreis
-St.Gallen
-Rorschach
-Rheintal
-Werdenberg-Sarganserland
-See-Gaster
-Toggenburg
-Wil
+<sup>1</sup> Die Zahl der Richterinnen und Richter beträgt:\*
 
-Mindestzahl
-28
-12
-16
-16
+| Gerichtskreis | Mindestzahl | Höchstzahl |
+|---|---|---|
+| St.Gallen | 28 | 36 |
+| Rorschach | 12 | 16 |
+| Rheintal | 16 | 20 |
+| Werdenberg-Sarganserland | 16 | 20 |
+| See-Gaster | 16 | 20 |
+| Toggenburg | 12 | 16 |
+| Wil | 18\* | 22\* |
 
-Höchstzahl
-36
-16
-20
-20
+###### Art. 2\* …
 
-16
-12
-18*
+###### Art. 3\* Kantonsgericht\*
 
-20
-16
-22*
+<sup>1</sup> Dem Kantonsgericht gehören an:
 
-Art. 2*
+- a)\* elf hauptamtliche Richterinnen und Richter;
+- b)\* fünf bis acht nebenamtliche Richterinnen und Richter.
 
-…
+###### Art. 4 Handelsgericht
 
-Art. 3*
+<sup>1</sup> Dem Handelsgericht gehören ausser der Präsidentin oder dem Präsidenten sowie den Vizepräsidentinnen und den Vizepräsidenten 25 Handelsrichterinnen und Handelsrichter an.[^4]\*
 
-Kantonsgericht4
+###### Art. 5 Verwaltungsgericht
 
-Dem Kantonsgericht gehören an:
-a) neun hauptamtliche Richter;
-b)* fünf bis acht nebenamtliche Richter.
-1
+<sup>1</sup> Dem Verwaltungsgericht gehören an:[^5]\*
 
-1
-2
-3
-4
+- a)\* zwei hauptamtliche Richterinnen und Richter;
+- b)\* sechs nebenamtliche Richterinnen und Richter.
 
-ABl 1990,1889 ff.
-sGS 941.1.
-nGS 26–28; 28–114; 30–68; 35–33; 38–56; 39–51; 40–47. In Vollzug ab 1. Juli 1990 (Art. 3 bis
-5) bzw. 1. Juli 1991 (übrige Bestimmungen).
-Fassung gemäss VI. Nachtrag.
+###### Art. 6 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Grossratsbeschluss über die Organisation der Bezirksgerichte vom 28. November 1978[^6] wird aufgehoben.
+
+###### Art. 7 Vollzugsbeginn
+
+<sup>1</sup> Dieser Beschluss wird wie folgt angewendet:
+
+- a) Art. 3 bis 5 ab 1. Juli 1990;
+- b) übrige Bestimmungen ab 1. Juli 1991.
 
 nGS 26–28
 
-941.10
-Art. 4
+# \* Änderungstabelle - Nach Bestimmung
 
-Handelsgericht
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 26–28 | 27.11.1990 | 01.07.1990 |
+| Erlasstitel | geändert | 39–50 | 17.02.2004 | *keine Angabe* |
+| Erlasstitel | geändert | 2024-060 | 02.12.2024 | 01.01.2025 |
+| Art. 1 | geändert | 44–54 | 01.06.2008 | *keine Angabe* |
+| Art. 1, Abs. 1 | geändert | 2024-060 | 02.12.2024 | 01.01.2025 |
+| Art. 1, Abs. 1, Tabelle, "Wil" / "Mindestzahl" | geändert | 2020-007 | 19.02.2020 | 01.04.2020 |
+| Art. 1, Abs. 1, Tabelle, "Wil" / "Höchstzahl" | geändert | 2020-007 | 19.02.2020 | 01.04.2020 |
+| Art. 2 | aufgehoben | 38–55 | 25.09.2002 | *keine Angabe* |
+| Art. 3 | geändert | 40–46 | 25.04.2005 | *keine Angabe* |
+| Art. 3 | Artikeltitel geändert | 2024-060 | 02.12.2024 | 01.01.2025 |
+| Art. 3, Abs. 1, a) | geändert | 2024-060 | 02.12.2024 | 01.01.2025 |
+| Art. 3, Abs. 1, b) | geändert | 2018-039 | 28.11.2017 | 01.07.2018 |
+| Art. 3, Abs. 1, b) | geändert | 2024-060 | 02.12.2024 | 01.01.2025 |
+| Art. 4, Abs. 1 | geändert | 2018-039 | 28.11.2017 | 01.07.2018 |
+| Art. 4, Abs. 1 | geändert | 2024-060 | 02.12.2024 | 01.01.2025 |
+| Art. 5, Abs. 1 | geändert | 2017-027 | 20.09.2016 | 01.06.2017 |
+| Art. 5, Abs. 1, a) | geändert | 2017-027 | 20.09.2016 | 01.06.2017 |
+| Art. 5, Abs. 1, a) | geändert | 2024-060 | 02.12.2024 | 01.01.2025 |
+| Art. 5, Abs. 1, b) | geändert | 2017-027 | 20.09.2016 | 01.06.2017 |
+| Art. 5, Abs. 1, b) | geändert | 2024-060 | 02.12.2024 | 01.01.2025 |
 
-Dem Handelsgericht gehören ausser dem Präsidenten und den Vizepräsidenten
-25 Handelsrichter an.5*
-1
+# \* Änderungstabelle - Nach Erlassdatum
 
-Art. 5
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 27.11.1990 | 01.07.1990 | Erlass | Grunderlass | 26–28 |
+| 25.09.2002 | *keine Angabe* | Art. 2 | aufgehoben | 38–55 |
+| 17.02.2004 | *keine Angabe* | Erlasstitel | geändert | 39–50 |
+| 25.04.2005 | *keine Angabe* | Art. 3 | geändert | 40–46 |
+| 01.06.2008 | *keine Angabe* | Art. 1 | geändert | 44–54 |
+| 20.09.2016 | 01.06.2017 | Art. 5, Abs. 1 | geändert | 2017-027 |
+| 20.09.2016 | 01.06.2017 | Art. 5, Abs. 1, a) | geändert | 2017-027 |
+| 20.09.2016 | 01.06.2017 | Art. 5, Abs. 1, b) | geändert | 2017-027 |
+| 28.11.2017 | 01.07.2018 | Art. 3, Abs. 1, b) | geändert | 2018-039 |
+| 28.11.2017 | 01.07.2018 | Art. 4, Abs. 1 | geändert | 2018-039 |
+| 19.02.2020 | 01.04.2020 | Art. 1, Abs. 1, Tabelle, "Wil" / "Mindestzahl" | geändert | 2020-007 |
+| 19.02.2020 | 01.04.2020 | Art. 1, Abs. 1, Tabelle, "Wil" / "Höchstzahl" | geändert | 2020-007 |
+| 02.12.2024 | 01.01.2025 | Erlasstitel | geändert | 2024-060 |
+| 02.12.2024 | 01.01.2025 | Art. 1, Abs. 1 | geändert | 2024-060 |
+| 02.12.2024 | 01.01.2025 | Art. 3 | Artikeltitel geändert | 2024-060 |
+| 02.12.2024 | 01.01.2025 | Art. 3, Abs. 1, a) | geändert | 2024-060 |
+| 02.12.2024 | 01.01.2025 | Art. 3, Abs. 1, b) | geändert | 2024-060 |
+| 02.12.2024 | 01.01.2025 | Art. 4, Abs. 1 | geändert | 2024-060 |
+| 02.12.2024 | 01.01.2025 | Art. 5, Abs. 1, a) | geändert | 2024-060 |
+| 02.12.2024 | 01.01.2025 | Art. 5, Abs. 1, b) | geändert | 2024-060 |
 
-Verwaltungsgericht
-
-Dem Verwaltungsgericht gehören an:6*
-a)* zwei hauptamtliche Richter;
-b)* sechs nebenamtliche Richter.
-1
-
-Art. 6
-
-Aufhebung bisherigen Rechts
-
-Der Grossratsbeschluss über die Organisation der Bezirksgerichte vom 28. November 19787 wird aufgehoben.
-1
-
-Art. 7
-
-Vollzugsbeginn
-
-Dieser Beschluss wird wie folgt angewendet:
-a) Art. 3 bis 5 ab 1. Juli 1990;
-b) übrige Bestimmungen ab 1. Juli 1991.
-1
-
-5
-6
-7
-
-2
-
-Art. 13 und 97 Bst. d GerG, sGS 941.1.
-Art. 18 und 97 Bst. e GerG, sGS 941.1.
-nGS 13–97 (sGS 961.21).
-
-941.10
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Erlasstitel
-Art. 1
-Art. 1, Abs. 1, Tabelle,
-"Wil" / "Mindestzahl"
-Art. 1, Abs. 1, Tabelle,
-"Wil" / "Höchstzahl"
-Art. 2
-Art. 3
-Art. 3, Abs. 1, b)
-Art. 4, Abs. 1
-Art. 5, Abs. 1
-Art. 5, Abs. 1, a)
-Art. 5, Abs. 1, b)
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-26–28
-39–50
-44–54
-2020-007
-
-Erlassdatum
-27.11.1990
-17.02.2004
-01.06.2008
-19.02.2020
-
-Vollzugsbeginn
-01.07.1990
-keine Angabe
-keine Angabe
-01.04.2020
-
-geändert
-
-2020-007
-
-19.02.2020
-
-01.04.2020
-
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-38–55
-40–46
-2018-039
-2018-039
-2017-027
-2017-027
-2017-027
-
-25.09.2002
-25.04.2005
-28.11.2017
-28.11.2017
-20.09.2016
-20.09.2016
-20.09.2016
-
-keine Angabe
-keine Angabe
-01.07.2018
-01.07.2018
-01.06.2017
-01.06.2017
-01.06.2017
-
-Änderungstyp
-Grunderlass
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-26–28
-38–55
-39–50
-40–46
-44–54
-2017-027
-2017-027
-2017-027
-2018-039
-2018-039
-2020-007
-
-geändert
-
-2020-007
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-27.11.1990
-25.09.2002
-17.02.2004
-25.04.2005
-01.06.2008
-20.09.2016
-20.09.2016
-20.09.2016
-28.11.2017
-28.11.2017
-19.02.2020
-
-Vollzugsbeginn
-01.07.1990
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.06.2017
-01.06.2017
-01.06.2017
-01.07.2018
-01.07.2018
-01.04.2020
-
-19.02.2020
-
-01.04.2020
-
-Bestimmung
-Erlass
-Art. 2
-Erlasstitel
-Art. 3
-Art. 1
-Art. 5, Abs. 1
-Art. 5, Abs. 1, a)
-Art. 5, Abs. 1, b)
-Art. 3, Abs. 1, b)
-Art. 4, Abs. 1
-Art. 1, Abs. 1, Tabelle,
-"Wil" / "Mindestzahl"
-Art. 1, Abs. 1, Tabelle,
-"Wil" / "Höchstzahl"
-
-3
+[^1]: ABl 1990,1889 ff.
+[^2]: sGS 941.1.
+[^3]: nGS 26–28; 28–114; 30–68; 35–33; 38–56; 39–51; 40–47. In Vollzug ab 1. Juli 1990 (Art. 3 bis 5) bzw. 1. Juli 1991 (übrige Bestimmungen).
+[^4]: Art. 13 und 97 Bst. d GerG, sGS 941.1.
+[^5]: Art. 18 und 97 Bst. e GerG, sGS 941.1.
+[^6]: nGS 13–97 (sGS 961.21).
