@@ -4,8 +4,8 @@ sr: "916.151.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/121"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente il materiale di moltiplicazione di specie campicole, foraggere e orticole (Ordinanza del DEFR sul materiale di moltiplicazione di piante campicole e foraggere)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1999-121-20210101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/121/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1999-121-20250101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza del DEFR<br>concernente il materiale di moltiplicazione di specie campicole, foraggere e orticole
 
-(Ordinanza del DEFR sul materiale di moltiplicazione di piante campicole e foraggere)**[^1]**
+(Ordinanza del DEFR sul materiale di moltiplicazione di piante campicole e foraggere)[^1]
 
-del 7 dicembre 1998 (Stato 1° gennaio 2021)
+del 7 dicembre 1998 (Stato 1° gennaio 2025)
 
-Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)*[^2]*,
+Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^2],
 
 visti gli articoli 4 capoversi 1 e 2, 5 capoversi 2 e 3, 10 capoversi 3 e 5, 11 capoversi 1<sup>bis</sup><sup>,</sup>, 2 e 3, 12 capoversi 3 e 4, 13, 14 capoversi 1<sup>bis</sup>, 2, 3 e 5, 15 capoversi 3 e 4, 16, 17 capoversi 2 e 6, nonché 21 capoverso 1 dell’ordinanza del 7 dicembre 1998[^3] sul materiale di moltiplicazione,[^4]
 
@@ -59,7 +59,7 @@ Per quanto riguarda il granturco, il sorgo spp. e il girasole:[^6]
 
 <sup>7</sup> Per varietà di nicchia si intende una varietà locale, una varietà obsoleta, per le piante foraggere un ecotipo, oppure un’altra varietà a cui non si applicano le esigenze poste per l’ammissione nel catalogo delle varietà secondo la sezione 3. Sono eccettuate le varietà geneticamente modificate.[^10]
 
-<sup>8</sup> e <sup>9</sup> ...[^11]
+<sup>8 e <sup>9</sup></sup> …[^11]
 
 <sup>10</sup> Le sementi monogermi di barbabietole sono sementi geneticamente monogermi.[^12]
 
@@ -98,8 +98,8 @@ Per sementi di base si intendono le sementi di moltiplicazione:
 
 Le sementi di base sono destinate alla produzione di:
 
-- a.[^22] sementi delle categorie «sementi certificate», «sementi certificate di prima riproduzione» o «sementi certificate di seconda riproduzione» per l’avena, l’orzo, la scagliola, la segale, il frumento, la spelta e il triticale, eccetto i loro ibridi, nonché per la soia, il lino, ...[^23], il lupino, il pisello da foraggio, la veccia e l’erba medica;
-- b.[^24] sementi certificate di prima riproduzione per le varietà dei generi e delle specie di piante foraggere, eccetto il lupino, il pisello da foraggio, la veccia e l’erba medica, nonché per le varietà di ravizzone, senape bruna, colza, ...[^25], girasole, senape bianca e barbabietole;
+- a.[^22] sementi delle categorie «sementi certificate», «sementi certificate di prima riproduzione» o «sementi certificate di seconda riproduzione» per l’avena, l’orzo, la scagliola, la segale, il frumento, la spelta e il triticale, eccetto i loro ibridi, nonché per la soia, il lino, …[^23], il lupino, il pisello da foraggio, la veccia e l’erba medica;
+- b.[^24] sementi certificate di prima riproduzione per le varietà dei generi e delle specie di piante foraggere, eccetto il lupino, il pisello da foraggio, la veccia e l’erba medica, nonché per le varietà di ravizzone, senape bruna, colza, …[^25], girasole, senape bianca e barbabietole;
 - c. sementi certificate per gli ibridi di avena, orzo, segale, frumento, spelta e triticale;
 - d. sementi certificate, di ibridi «Top Cross» o di ibridi intervarietali per le varietà a impollinazione libera di granturco, sorgo e erba del Sudan;
 - e. sementi di ibridi semplici o di ibridi «Top Cross» per le sementi di linee inbred di granturco, sorgo e erba del Sudan;
@@ -112,7 +112,7 @@ Le sementi di base sono destinate alla produzione di:
 
 <sup>1</sup>
 
-Per sementi certificate di scagliola eccetto i suoi ibridi, segale, sorgo, erba del Sudan, granturco, colza, ravizzone, senape bruna, ..., girasole, senape bianca, barbabietole e ortaggi, nonché di ibridi di avena, orzo, frumento, spelta e di varietà autogame di triticale come pure di generi e specie di piante foraggere eccetto lupino, pisello da foraggio, veccia ed erba medica si intendono le sementi:[^30]
+Per sementi certificate di scagliola eccetto i suoi ibridi, segale, sorgo, erba del Sudan, granturco, colza, ravizzone, senape bruna, …, girasole, senape bianca, barbabietole e ortaggi, nonché di ibridi di avena, orzo, frumento, spelta e di varietà autogame di triticale come pure di generi e specie di piante foraggere eccetto lupino, pisello da foraggio, veccia ed erba medica si intendono le sementi:[^30]
 
 - a. derivanti direttamente da sementi di base o, su domanda del costitutore, da sementi di prebase;
 - b.[^31] previste per una produzione diversa da quella di sementi;
@@ -121,7 +121,7 @@ Per sementi certificate di scagliola eccetto i suoi ibridi, segale, sorgo, erba 
 
 <sup>2</sup>
 
-Per sementi certificate di prima riproduzione di avena, orzo, frumento, spelta e triticale, eccetto i loro ibridi, nonché di lupino, pisello da foraggio, veccia, erba medica, ..., lino tessile, lino oleaginoso e soia si intendono le sementi di moltiplicazione:[^32]
+Per sementi certificate di prima riproduzione di avena, orzo, frumento, spelta e triticale, eccetto i loro ibridi, nonché di lupino, pisello da foraggio, veccia, erba medica, …, lino tessile, lino oleaginoso e soia si intendono le sementi di moltiplicazione:[^32]
 
 - a. derivanti direttamente da sementi di base o, su domanda del costitutore, da sementi di prebase;
 - b. previste per la produzione di sementi della categoria «sementi certificate di seconda riproduzione» o per una produzione diversa da quella di sementi;
@@ -130,13 +130,14 @@ Per sementi certificate di prima riproduzione di avena, orzo, frumento, spelta e
 
 <sup>3</sup>
 
-Per sementi certificate di seconda riproduzione di avena, orzo, frumento, spelta e triticale, eccetto i loro ibridi, nonché di lupino, pisello da foraggio, veccia, erba medica, ..., lino tessile, lino oleaginoso e soia si intendono le sementi:[^33]
+Per sementi certificate di seconda riproduzione di avena, orzo, frumento, spelta e triticale, eccetto i loro ibridi, nonché di lupino, pisello da foraggio, veccia, erba medica, …, lino tessile, lino oleaginoso e soia si intendono le sementi:[^33]
 
 - a. derivanti direttamente da sementi delle categorie «sementi di base», «sementi certificate di prima riproduzione» o, su domanda del costitutore, della categoria «sementi di prebase»;
 - b. previste per una produzione diversa da quella di sementi;
 - c. che rispondono alle condizioni previste negli allegati 3 e 4 per le sementi certificate di seconda riproduzione;
 - d. prodotte e certificate (s.l.) secondo le disposizioni della presente ordinanza.
-- [tab] <sup>4</sup> ...[^34]
+
+<sup>4</sup> …[^34]
 
 ###### Art. 6 Sementi commerciali di piante oleaginose e da fibra nonché di piante foraggere[^35]
 
@@ -236,8 +237,8 @@ Per tuberi-seme certificati si intendono i tuberi di patate:
 
 Possono essere utilizzate come sementi di moltiplicazione di cereali nonché di piante oleaginose e da fibra ai sensi del capoverso 5 unicamente:
 
-- a. le sementi di prebase o di base per le varietà di granturco, segale, sorgo, erba del Sudan e scagliola, per le varietà ibridi di avena, orzo, frumento, spelta e triticale nonché per le varietà di colza, ravizzone, senape bruna, ..., girasole, senape bianca e barbabietole;
-- b. le sementi di prebase, di base o certificate della prima generazione per le varietà diverse dagli ibridi di avena, orzo, frumento, spelta e triticale nonché per le varietà di lupino, pisello da foraggio, veccia, erba medica, ..., lino tessile, lino oleaginoso e soia.[^44]
+- a. le sementi di prebase o di base per le varietà di granturco, segale, sorgo, erba del Sudan e scagliola, per le varietà ibridi di avena, orzo, frumento, spelta e triticale nonché per le varietà di colza, ravizzone, senape bruna, …, girasole, senape bianca e barbabietole;
+- b. le sementi di prebase, di base o certificate della prima generazione per le varietà diverse dagli ibridi di avena, orzo, frumento, spelta e triticale nonché per le varietà di lupino, pisello da foraggio, veccia, erba medica, …, lino tessile, lino oleaginoso e soia.[^44]
 
 <sup>7</sup> Per le varietà di piante foraggere diverse dal lupino, dal pisello da foraggio, dalla veccia e dall’erba medica possono essere utilizzate come sementi di moltiplicazione di piante foraggere ai sensi del capoverso 5 unicamente le sementi di prebase o di base.[^45]
 
@@ -262,7 +263,7 @@ Per piccoli imballaggi CE di barbabietole si intendono gli imballaggi contenenti
 
 <sup>3</sup> Su domanda, l’UFAG può accettare per la certificazione un lotto composto di tuberi-seme della stessa varietà e di un’unica classe proveniente da parcelle diverse di un medesimo produttore. Qualora una parte del lotto composto non soddisfi le esigenze relative alla classe annunciata, la corrispondente classe inferiore serve per la designazione dell’insieme del lotto composto.
 
-<sup>4</sup> e <sup>5</sup> ...[^50]
+<sup>4 e <sup>5</sup></sup> …[^50]
 
 ## Sezione 3: Ammissione nel catalogo delle varietà
 
@@ -437,9 +438,9 @@ L’UFAG certifica (s.l.) un lotto di sementi se:
 
 <sup>3</sup> I lotti respinti possono venir presentati nuovamente per la certificazione (s.l.) dopo aver subito un ulteriore condizionamento (essiccazione, nuova cernita, ecc.). A tal fine dev’essere prelevato un nuovo campione ufficiale.
 
-<sup>4</sup> ...[^70]
+<sup>4</sup> …[^70]
 
-<sup>5</sup> L’UFAG rale può, sulla base dei risultati dell’analisi di un campione, certificare provvisoriamente un lotto di sementi non cernite e autorizzarne la commercializzazione fino al primo destinatario. Le organizzazioni di moltiplicazione sono tenute, su richiesta dell’UFAG, a produrre un elenco con nome e indirizzo del primo destinatario. Immediatamente dopo il condizionamento di un lotto, un campione ufficiale va prelevato e spedito a un laboratorio ufficiale. La commercializzazione dev’essere immediatamente interrotta se i risultati dell’analisi del campione ufficiale non soddisfano le esigenze stabilite nell’allegato 4.[^71]
+<sup>5</sup> L’UFAG può, sulla base dei risultati dell’analisi di un campione, certificare provvisoriamente un lotto di sementi non cernite e autorizzarne la commercializzazione fino al primo destinatario. Le organizzazioni di moltiplicazione sono tenute, su richiesta dell’UFAG, a produrre un elenco con nome e indirizzo del primo destinatario. Immediatamente dopo il condizionamento di un lotto, un campione ufficiale va prelevato e spedito a un laboratorio ufficiale. La commercializzazione dev’essere immediatamente interrotta se i risultati dell’analisi del campione ufficiale non soddisfano le esigenze stabilite nell’allegato 4.[^71]
 
 <sup>6</sup> In deroga al capoverso 1 e all’articolo 20 lettera f, le sementi di prebase e di base che, per quanto concerne la loro facoltà germinativa, non soddisfano le esigenze previste nell’allegato 4 possono essere certificate. Il fornitore dichiara su un’etichetta supplementare, contenente il proprio nome ed indirizzo, la facoltà germinativa del lotto.[^72]
 
@@ -484,7 +485,7 @@ Le sementi e i tuberi-seme possono essere commercializzati soltanto sotto forma 
 
 <sup>5</sup> L’UFAG può autorizzare la commercializzazione di piccole quantità di sementi e tuberi-seme che non soddisfano le esigenze di cui all’articolo 20 e destinati a prove sperimentali o scopi scientifici.[^81]
 
-<sup>6</sup> ...[^82]
+<sup>6</sup> …[^82]
 
 <sup>7</sup> In deroga alle disposizioni di cui all’articolo 20, l’UFAG può autorizzare la commercializzazione di sementi non ancora condizionate, sempreché siano state ispezionate in campo e che adempiano le esigenze di cui all’allegato 3. L’UFAG stabilisce, caso per caso, le esigenze che devono essere rispettate.[^83]
 
@@ -547,7 +548,9 @@ Sull’etichetta di ogni imballaggio richiuso in aggiunta alle disposizioni prev
 
 ###### Art. 30 Varietà sperimentali
 
-1 Le sementi e i tuberi-seme di varietà sperimentali possono essere commercializzati per moltiplicazione susseguente o a scopi scientifici senza che la varietà sia stata ammessa nel catalogo delle varietà, se:
+<sup>1</sup>
+
+Le sementi e i tuberi-seme di varietà sperimentali possono essere commercializzati per moltiplicazione susseguente o a scopi scientifici senza che la varietà sia stata ammessa nel catalogo delle varietà, se:
 
 - a. la varietà è stata notificata all’UFAG; e
 - b. le sementi o i tuberi-seme sono commercializzati con l’indicazione «varietà non ancora ufficialmente iscritta» ed «esclusivamente per prove e analisi».[^88]
@@ -624,7 +627,7 @@ Le organizzazioni di moltiplicazione sono tenute a:
 - b. notificare all’UFAG le sementi di moltiplicazione distribuite ai produttori riconosciuti;
 - c. fornire all’UFAG indicazioni esatte circa l’accettazione, il condizionamento e la commercializzazione di sementi certificate (s.l.) nonché il numero di etichette ufficiali utilizzate.
 
-<sup>2</sup> Un’organizzazione di moltiplicazione può gestire una o più centrali di cernita riconosciute dall’Ufficio federale. Ogni centrale di cernita deve soddisfare le esigenze previste dall’articolo 22 capoverso 1 lettere a e b.
+<sup>2</sup> Un’organizzazione di moltiplicazione può gestire una o più centrali di cernita riconosciute dall’UFAG. Ogni centrale di cernita deve soddisfare le esigenze previste dall’articolo 22 capoverso 1 lettere a e b.
 
 ###### Art. 35 Commercializzazione
 
@@ -644,7 +647,7 @@ Le sementi di diverse varietà di una specie di cereali o le sementi di cereali 
 
 <sup>1</sup> L’articolo 32 capoversi 3 e 3<sup>bis</sup> si applica anche alle patate.[^95]
 
-<sup>2</sup> ...[^96]
+<sup>2</sup> …[^96]
 
 <sup>3</sup> L’UFAG può rifiutare una domanda di ammissione se i risultati dell’esame preliminare mostrano che la varietà non soddisfa le esigenze previste nell’allegato 2.
 
@@ -759,7 +762,7 @@ In deroga alle disposizioni dell’articolo 24, un lotto di tuberi-seme di patat
 
 ###### Art. 41 Produzione di sementi certificate
 
-<sup>1</sup> ...[^111]
+<sup>1</sup> …[^111]
 
 <sup>2</sup>
 
@@ -769,7 +772,7 @@ Le organizzazioni di moltiplicazione sono tenute a:
 - b. notificare all’UFAG le sementi di moltiplicazione distribuite ai produttori riconosciuti;
 - c. fornire all’UFAG indicazioni esatte circa l’accettazione, il condizionamento e la commercializzazione di sementi certificate (s.l.) nonché il numero di etichette ufficiali utilizzate.
 
-<sup>3</sup> Un’organizzazione di moltiplicazione può gestire una o più centrali di cernita riconosciute dall’Ufficio federale. Ogni centrale di cernita deve soddisfare le esigenze dell’articolo 22 capoverso 1 lettere a e b.
+<sup>3</sup> Un’organizzazione di moltiplicazione può gestire una o più centrali di cernita riconosciute dall’UFAG. Ogni centrale di cernita deve soddisfare le esigenze dell’articolo 22 capoverso 1 lettere a e b.
 
 ###### Art. 42 Produzione e ammissione di sementi commerciali
 
@@ -783,7 +786,7 @@ In deroga alle disposizioni degli articoli da 20 a 24, l’UFAG ammette come sem
 
 <sup>2</sup> I campioni ufficiali sono prelevati e inviati al laboratorio dell’UFAG, immediatamente dopo la cernita dei singoli lotti, da una persona riconosciuta. L’organizzazione di moltiplicazione conserva per almeno un anno un doppio di ogni singolo campione ufficiale. Il peso dei lotti e dei campioni è stabilito nell’allegato 4.
 
-<sup>3</sup> ...[^112]
+<sup>3</sup> …[^112]
 
 ###### Art. 43[^113]
 
@@ -797,9 +800,9 @@ In deroga alle disposizioni degli articoli da 20 a 24, l’UFAG ammette come sem
 
 ###### Art. 45 Commercializzazione
 
-<sup>1</sup> ...[^115]
+<sup>1</sup> …[^115]
 
-<sup>1bis</sup> ...[^116]
+<sup>1bis</sup> …[^116]
 
 <sup>2</sup> Possono essere commercializzati anche lotti omogenei di sementi della categoria «sementi commerciali» delle specie seguenti:[^117]
 
@@ -885,7 +888,7 @@ Abrogato
 
 <sup>1</sup> L’UFAG è preposto all’esecuzione della presente ordinanza e può emanare le necessarie disposizioni d’esecuzione.
 
-<sup>2</sup> ...[^128]
+<sup>2</sup> …[^128]
 
 ###### Art. 50a[^129]
 
@@ -1243,24 +1246,24 @@ vs = valore assoluto
 
 | Caratteri osservati |  | Valori eliminatori |  | Differenze necessarie per l’ottenimento di un bonus o di un malus rispetto alla media delle varietà standard |  |
 |---|---|---|---|---|---|
-|  | unità | valori considerati<br>per le prove<br>preliminari | valori considerati <br>per le prove <br>d’omologazione | bonus<br>(+1) | malus<br>(–1) |
+|  | unità | valori considerati<br>per le prove<br>preliminari | valori considerati <br>per le prove <br>d’omologazione | bonus (+1) | malus (–1) |
 | Caratteri principali |  |  |  |  |  |
-| Rdt. granella <br>(15% H<sub>2</sub>O) | in q/ha |  | < –5 (rdt. std) |  |  |
-| Allettamento | nota (1-9) | > 5 (vs) | ≥ 2 (vs) | ≤ –1 | ≥ +1 |
-| Precocità | spigatura |  | > 5 (vs) | ≤ –2 | ≥ +3 |
-|  | std ± giorni |  |  |  |  |
+| Rdt. granella <br>(15% H<sub>2</sub>O) | in q/ha |  | < –5 (rdt std) |  |  |
+| Allettamento | nota (1–9) | > 5 (vs) | ≥ 2 (std) | ≤ –1 | ≥ +1 |
+| Precocità | spigatura std ± giorni |  | > 5 (std) | ≤ –2 | ≥ +3 |
 | PE | kg | < 48 (vs) | < 48 (vs) | ≥ +1 | ≤ –2 |
-| Mal bianco | nota (1-9) | > 6 (vs) | ≥ 6 (vs) | ≤ –1 | ≥ +1 |
+| Mal bianco | nota (1–9) | > 6 (vs) | ≥ 6 (vs) | ≤ –1 | ≥ +1 |
 | Proteina | % | < 9 (vs) | < 9 (vs) |  |  |
 | Caratteri circostanziali |  |  |  |  |  |
-| Danni dell’inverno | nota (1-9) |  | > 3 (std) | ≤ –2 | ≥ +2 |
-| (avena autunnale) |  |  |  |  |  |
+| Danni dell’inverno (avena autunnale) | nota (1–9) |  | > 3 (std) | ≤ –2 | ≥ +2 |
 | Altre osservazioni |  |  |  |  |  |
 | Altezza della pianta | cm |  |  |  |  |
 | PMG | g |  |  |  |  |
-| Colore della granella Fibra grezza | g/MS |  |  |  |  |
-| Sfalcio verde:– Rdt. in semine pure | % MS |  |  |  |  |
-| – Rdt. in miscuglio | [tab]% MS | [tab] | [tab] | [tab] | [tab] |
+| Colore della granella Fibra grezza |  |  |  |  |  |
+| Fibre brute | g/MS |  |  |  |  |
+| Sfalcio verde: |  |  |  |  |  |
+| – Rdt. in semine pure | % MS |  |  |  |  |
+| – Rdt. in miscuglio | % MS |  |  |  |  |
 
 #### 2.2 Orzo
 
@@ -1351,7 +1354,7 @@ vs = valore assoluto
 | <sup>1</sup> caratteri non tenuti in considerazione per il frumento da foraggio. |  |  |  |  |  |
 | <sup>2</sup>carattere non tenuto in considerazione per il frumento per la fabbricazione di biscotti. |  |  |  |  |  |
 
-#### 5 Spelta
+#### 2.5 Spelta
 
 | Caratteri osservati |  | Valori eliminatori |  | Differenze necessarie per l’ottenimento di un bonus o di un malus rispetto alla media delle varietà standard |  |
 |---|---|---|---|---|---|
@@ -1551,7 +1554,7 @@ Per determinati caratteri menzionati al numero 4 del presente capitolo sono fiss
 | Sviluppo e malattie di tipo parassitario in campo |  |  |  |  |  |
 | Regolarità della levata (nota) | c–a | 1.0 |  | 1.0 |  |
 | Peronospora delle foglie (nota) | c–a | 3.0 |  | 3.0 |  |
-| [tab]Virosi |  |  |  |  |  |
+| Virosi |  |  |  |  |  |
 | – mosaico (Y) (%) | c–a | 1.0 |  | 1.0 |  |
 | – accartocciamento delle foglie (R) (%) | c–a | 1.0 |  | 1.0 |  |
 | Erwinia (%) | c–a | 1.0 |  | 1.0 |  |
@@ -1564,7 +1567,7 @@ Per determinati caratteri menzionati al numero 4 del presente capitolo sono fiss
 | Rhizoctonia |  |  |  |  |  |
 | – pustola | c–a | 0.1 |  | 0.1 |  |
 | – deformante | c–a | 1.0 | > 5.0 | 1.0 | > 5.0 |
-| [tab]Scabbia |  |  |  |  |  |
+| Scabbia |  |  |  |  |  |
 | – comune | c–a | 0.5 |  | 0.5 |  |
 | – polverulenta | c–a | 1.0 | > 5.0 | 1.0 | > 5.0 |
 | – argentea | c–a | 0.25 |  | 0.25 |  |
@@ -1596,9 +1599,9 @@ Viene effettuata una prova preliminare soltanto per la favetta, il pisello da fo
 
 #### 1.2 Caratteri osservati
 
-- a. Caratteri principali: devono essere osservati nelle prove preliminari e nelle prove ufficiali. Viene fatta una distinzione tra caratteri importanti (priorità A) e caratteri secondari (priorità B).
-- b. Caratteri circostanziali: devono essere osservati sempreché le condizioni lo permettano.
-- c. Altre osservazioni: si tratta di informazioni supplementari e dell’osservazione di problemi particolari. Questi caratteri non sono considerati sistematicamente per l’esame della varietà.
+- a. Caratteri principali:<br> devono essere osservati nelle prove preliminari e nelle prove ufficiali. Viene fatta una distinzione tra caratteri importanti (priorità A) e caratteri secondari (priorità B).
+- b. Caratteri circostanziali:<br> devono essere osservati sempreché le condizioni lo permettano.
+- c. Altre osservazioni:<br> si tratta di informazioni supplementari e dell’osservazione di problemi particolari. Questi caratteri non sono considerati sistematicamente per l’esame della varietà.
 
 #### 1.3 Valori eliminatori
 
@@ -1629,11 +1632,9 @@ Il valore globale è calcolato sulla base della media dei risultati delle prove.
 
 Il valore globale di ogni specie è calcolato applicando la formula seguente:
 
-X = (somma delle note per i caratteri osservati secondo la priorità A) x 2
-
-Y =. (somma delle note per i caratteri osservati secondo la priorità B)
-
-Z = numero di note
+- X = (somma delle note per i caratteri osservati secondo la priorità A) x 2
+- Y = (somma delle note per i caratteri osservati secondo la priorità B)
+- Z = numero di note
 
 Il valore globale della varietà è calcolato applicando la formula: (X + Y)/Z
 
@@ -1649,11 +1650,12 @@ I bonus e i malus sono correzioni sotto forma di punti aggiunti o sottratti, cal
 
 - a. I caratteri osservati considerati per il calcolo del valore globale di ogni specie nonché la loro priorità sono fissati nella tabella 1 del presente capitolo.
 - b. La scala delle note è graduata da 1 a 9: 1 è la nota migliore, 9 la peggiore.
-- c. Le note vengono attribuite in base ai sistemi di valutazione seguenti:
+- c.
+  Le note vengono attribuite in base ai sistemi di valutazione seguenti:
+  - 1. Secondo l’analisi statistica:
 
 |  |  | Note |
 |---|---|---|
-| 1. Secondo l’analisi statistica: |  |  |
 | Valore rispetto alla media della prova<br>(o degli standard) |  |  |
 | Differenza positiva: | > ppds (p = 0,01) | 1 |
 |  | > ppds (p = 0,05) | 2 |
@@ -1665,7 +1667,7 @@ I bonus e i malus sono correzioni sotto forma di punti aggiunti o sottratti, cal
 |  | > ppds (p = 0,05) | 8 |
 |  | > ppds (p = 0,01) | 9 |
 
-- [tab] 2. Secondo la valutazione:
+- 2. Secondo la valutazione:
 
 | Nota | Valore alla levata<br>Facoltà di ricaccio<br>Resistenza alle malattie<sup>1</sup> | Forza di concorrenza<br>(100 - parte in %) della<br>varietà / 10 = indice di<br>concorrenza | Costituzione<br>della foglia | Persistenza<br>Lacune in %<br>della copertura<br>del suolo |
 |---|---|---|---|---|
@@ -1776,17 +1778,9 @@ L’esame distingue tra colture di semi oleaginosi delle specie colza autunnale,
 
 #### 1.1 Caratteri osservati
 
-- a. Caratteri principali:
-
-devono essere osservati nelle prove preliminari e nelle prove ufficiali.
-
-- b. Caratteri circostanziali:
-
-devono essere osservati sempreché le condizioni lo permettano.
-
-- c. Altre osservazioni:
-
-si tratta di informazioni supplementari e dell’osservazione di problemi particolari. Questi caratteri non sono sistematicamente considerati per l’esame della varietà.
+- a. Caratteri principali:<br> devono essere osservati nelle prove preliminari e nelle prove ufficiali.
+- b. Caratteri circostanziali:<br> devono essere osservati sempreché le condizioni lo permettano.
+- c. Altre osservazioni:<br> si tratta di informazioni supplementari e dell’osservazione di problemi particolari. Questi caratteri non sono sistematicamente considerati per l’esame della varietà.
 
 #### 1.2 Valori eliminatori
 
@@ -1852,9 +1846,9 @@ Colza autunnale, colza primaverile, girasole e lino oleaginoso
 | Valore globale per la colza autunnale = A + B + C + D + E + F |  |  |  |  |
 | Valore globale per la colza primaverile = A + B + C + D |  |  |  |  |
 | Valore globale per il girasole e il lino oleaginoso = A + B + C + D + G |  |  |  |  |
-| <sup>1</sup>Concerne unicamente la colza |  |  |  |  |
-| <sup>2</sup>Concerne unicamente il girasole e il lino oleaginoso |  |  |  |  |
-| <sup>3</sup>Concerne unicamente le colture svernanti |  |  |  |  |
+| <sup>1</sup> Concerne unicamente la colza |  |  |  |  |
+| <sup>2</sup> Concerne unicamente il girasole e il lino oleaginoso |  |  |  |  |
+| <sup>3</sup> Concerne unicamente le colture svernanti |  |  |  |  |
 | Nota: 1 = molto buona, 3 = buona, 5 = sufficiente, 7 = scadente, 9 = molto scadente |  |  |  |  |
 
 Tabella 2
@@ -1905,7 +1899,7 @@ Senape bruna, senape bianca e ravizzone
 | Valore globale = 100 + A + B + C + D |  |  |  |  |
 | Nota: 1 = molto buona, 3 = buona, 5 = sufficiente, 7 = scadente, 9 = molto scadente |  |  |  |  |
 
-## Capitolo E: Esigenze concernenti il valore agronomico e di utilizzazione della barbabietola da zucchero e della barbabietola da foraggio
+## Capitolo E Esigenze concernenti il valore agronomico e di utilizzazione della barbabietola da zucchero e della barbabietola da foraggio
 
 ### 1 In generale
 
@@ -1915,14 +1909,9 @@ L’esame distingue fra barbabietole da zucchero che tollerano la rizomania, bar
 
 #### 1.2 Caratteri osservati
 
-- a. Caratteri principali: devono essere sistematicamente osservati nelle prove ufficiali.
-- b. Caratteri circostanziali:
-
-devono essere osservati sempreché le condizioni lo permettano.
-
-- c. Altre osservazioni:
-
-si tratta di informazioni supplementari e dell’osservazione di problemi particolari. Questi caratteri non sono sistematicamente considerati per l’esame della varietà.
+- a. Caratteri principali:<br> devono essere sistematicamente osservati nelle prove ufficiali.
+- b. Caratteri circostanziali:<br> devono essere osservati sempreché le condizioni lo permettano.
+- c. Altre osservazioni:<br> si tratta di informazioni supplementari e dell’osservazione di problemi particolari. Questi caratteri non sono sistematicamente considerati per l’esame della varietà.
 
 #### 1.3 Valori eliminatori
 
@@ -1983,8 +1972,8 @@ A. Barbabietole da zucchero
 | Altri caratteri agronomici<br>(per carattere osservato) | b–a | nota (1–9) |  |  |
 | a: risultato della varietà in esame |  |  |  |  |
 | b: media dei risultati delle varietà standard |  |  |  |  |
-| <sup>1</sup>Risultati arrotondati all’unità |  |  |  |  |
-| <sup>2</sup>Risultati arrotondati a <sup>1</sup>/<sub>10</sub> dell’unità |  |  |  |  |
+| <sup>1</sup> Risultati arrotondati all’unità |  |  |  |  |
+| <sup>2</sup> Risultati arrotondati a <sup>1</sup>/<sub>10</sub> dell’unità |  |  |  |  |
 | Nota: 1 = molto buona, 3 = buona, 5 = sufficiente, 7 = scadente, 9 = molto scadente |  |  |  |  |
 | Valore globale = rendimento in zucchero raffinato + punto(i) bonus |  |  |  |  |
 
@@ -2056,11 +2045,15 @@ Sono valutati i seguenti criteri:
 
 Le colture sono valutate in base alla seguente scala:
 
-- [tab] 1 = ottime
-- [tab] 3 = buone
-- [tab] 5 = sufficienti
-- [tab] 7 = scadenti
-- [tab] 9 = molto scadenti
+1 = ottime
+
+3 = buone
+
+5 = sufficienti
+
+7 = scadenti
+
+9 = molto scadenti
 
 Se una nota è inferiore a 5, la coltura è respinta.
 
@@ -2086,10 +2079,10 @@ Ibridi, linee inbred e varietà ad impollinazione libera del granturco
 
 |  |  | Per cento |
 |---|---|---|
-| 1. produzione di sementi di base: | [tab]linea inbred | [tab]0,1 |
+| 1. produzione di sementi di base: | linea inbred | 0,1 |
 |  | ibrido semplice | 0,1 |
 |  | varietà ad impollinazione libera | 0,5 |
-| 2. produzione di sementi <br>certificate: | [tab]componenti di varietà ibride |  |
+| 2. produzione di sementi <br>certificate: | componenti di varietà ibride |  |
 |  | – linea inbred | 0,2 |
 |  | – ibrido semplice | 0,2 |
 |  | – varietà ad impollinazione libera | 1,0 |
@@ -2181,7 +2174,7 @@ Le distanze d’isolamento fra la coltura e le fonti vicine di pollini che posso
 | – per la produzione di sementi certificate | 250 |
 | Triticale (varietà autogame) |  |
 | – per la produzione di sementi di base | 50 |
-| – per la produzione di sementi certificate | [tab] 20 |
+| – per la produzione di sementi certificate | 20 |
 | Ibridi di avena, orzo, grano tenero, spelta |  |
 | Ibridi di avena, orzo, grano tenero, spelta, eccetto ibridi CMS di orzo | 25 m |
 
@@ -2244,7 +2237,7 @@ Sulle particelle di moltiplicazione non si può coltivare la stessa specia per a
 
 ### 1 Condizioni relative alla superficie coltiva
 
-- 1.1 ...
+- 1.1 …
 - 1.2 Rispetto a colture vicine indesiderate devono essere mantenute le seguenti distanze d’isolamento:
 
 | Coltura iscritta<br>per la produzione di | Distanze minime d’isolamento da rispettare rispetto a una coltura per la produzione di |  |  |
@@ -2253,7 +2246,7 @@ Sulle particelle di moltiplicazione non si può coltivare la stessa specia per a
 | Tuberi-seme di prebase | 100 m | 300 m | 300 m |
 | Tuberi-seme di base | 6 m | 50 m | 100 m |
 | Tuberi-seme certificati | – | 20 m | 50 m |
-| <sup>1</sup>Una coltura vicina di patate non è considerata una coltura vicina indesiderata se deriva da un lotto padre della stessa classe del lotto padre della coltura da ispezionare e se soddisfa le medesime norme di epurazione della coltura da ispezionare sull’intera superficie compresa nei limiti fissati qui appresso. |  |  |  |
+| <sup>1</sup> Una coltura vicina di patate non è considerata una coltura vicina indesiderata se deriva da un lotto padre della stessa classe del lotto padre della coltura da ispezionare e se soddisfa le medesime norme di epurazione della coltura da ispezionare sull’intera superficie compresa nei limiti fissati qui appresso. |  |  |  |
 
 - 1.3 Sulle superfici coltive messe a tuberi-seme di patate della stessa classe, tra le varietà dev’essere mantenuta una distanza corrispondente a un solco di almeno 60 cm. Tale distanza dev’essere applicata quale distanza d’isolamento anche tra le colture di tuberi-seme di prebase e di base.
 - 1.4. Non sono autorizzati solchi trasversali ai bordi del campo, se le superfici coltive comprendono diverse varietà.
@@ -2292,11 +2285,11 @@ Gli steli e il fogliame delle colture di tuberi-seme di patate devono essere dis
 | Base | SE<sub>2</sub> | 0,04 | 1 | 0,02 |  | 0,02 | 1 | 5 |
 | Base | E | 0,06 | 1 | 0,1 |  | 0,02 | 2 | 5 |
 | Certificato | A | 0,2 | 4 | 1 |  | 0,04 | 3 | 5 |
-| <sup>1</sup>Sintomi da mosaico causati da virus e sintomi causati da leaf roll virus [PLRV00]. |  |  |  |  |  |  |  |  |
-| <sup>2</sup>Peronospora della foglia causata da *Phytophthora infestans* (Mont.) de Bary [PHYTIN].<sup>3</sup>Imbrunimento dello stelo causato da *Dickeya*Samson *et al*.*spp*. [1DICKG] e *Pectobacterium*Waldee emend. Hauben *et al*.*spp*. [1PECBG] e avvizzimento <br>causato da *Colletotrichum coccodes* (Wallroth) S.J. Hughes [COLLCC]. |  |  |  |  |  |  |  |  |
-| <sup>4</sup>Sono considerate piante estranee le piante coltivate che non corrispondono al tipo di varietà e i ricacci di colture precedenti. |  |  |  |  |  |  |  |  |
-| <sup>5</sup>Non si applica alle colture di patate da semina ottenute da sementi di patate (True Potato Seeds). |  |  |  |  |  |  |  |  |
-| <sup>6</sup>Ai fini dell’attribuzione di tale nota sono considerati la presenza di malerbe e lo sviluppo della coltura (regolarità). Le colture sono valutate in base alla seguente scala:1 = ottimo3 = buono5 = sufficiente7 = scadente9 = molto scadente |  |  |  |  |  |  |  |  |
+| <sup>1</sup> Sintomi da mosaico causati da virus e sintomi causati da leaf roll virus [PLRV00]. |  |  |  |  |  |  |  |  |
+| <sup>2</sup> Peronospora della foglia causata da *Phytophthora infestans* (Mont.) de Bary [PHYTIN].<sup>3</sup> Imbrunimento dello stelo causato da *Dickeya*Samson *et al*.*spp*. [1DICKG] e *Pectobacterium*Waldee emend. Hauben *et al*.*spp*. [1PECBG] e avvizzimento <br>causato da *Colletotrichum coccodes* (Wallroth) S.J. Hughes [COLLCC]. |  |  |  |  |  |  |  |  |
+| <sup>4</sup> Sono considerate piante estranee le piante coltivate che non corrispondono al tipo di varietà e i ricacci di colture precedenti. |  |  |  |  |  |  |  |  |
+| <sup>5</sup> Non si applica alle colture di patate da semina ottenute da sementi di patate (True Potato Seeds). |  |  |  |  |  |  |  |  |
+| <sup>6</sup> Ai fini dell’attribuzione di tale nota sono considerati la presenza di malerbe e lo sviluppo della coltura (regolarità). Le colture sono valutate in base alla seguente scala:1 = ottimo3 = buono5 = sufficiente7 = scadente9 = molto scadente |  |  |  |  |  |  |  |  |
 
 - 4.3 Il materiale iniziale (classe PBTC), compresi i tuberi, è prodotto in una struttura protetta e in un mezzo di coltura indenne da organismi nocivi.
 - 4.4 Le colture di propagazione in campo possono essere escluse se non è possibile procedere a una valutazione affidabile delle malattie a causa, ad esempio, di una vegetazione troppo rigogliosa dovuta a eccessiva concimazione azotata organica o anorganica, della grandine, del gelo o di deformazioni delle foglie provocate dall’impiego di erbicidi o di altri preparati chimici.
@@ -2341,9 +2334,11 @@ L’UFAG fissa il numero di anni di raccolto autorizzati per ogni specie o grupp
 
 ### 3 Numero ed epoca delle ispezioni
 
-Dev’essere effettuata almeno un’ispezione delle colture.
-
-Le colture devono essere in uno stato di sviluppo che consente di esprimere una valutazione corretta.
+- 3.1 Deve aver luogo almeno un’ispezione delle colture di moltiplicazione per raccolto o, nel caso delle colture per le quali sono possibili diversi anni di raccolto o diversi raccolti all’anno, per crescita del raccolto.
+- 3.2
+  L’ispezione deve aver luogo nel seguente momento:
+  - – graminacee: durante la comparsa delle infiorescenze;
+  - – leguminose e crocifere: durante la fioritura.
 
 ### 4 Valutazione e limiti di tolleranza
 
@@ -2356,24 +2351,25 @@ Sono valutati i seguenti criteri:
 
 #### 4.1 Stato generale
 
-Le colture sono valutate in base alla seguente scala:
-
-- [tab] 1 = ottime
-- [tab] 3 = buone
-- [tab] 5 = sufficienti
-- [tab] 7 = scadenti
-- [tab] 9 = molto scadenti
-
-Se una nota è inferiore a 5, la particella è respinta.
-
-Le colture destinate alla produzione di sementi devono essere sane e sviluppate normalmente. La presenza di uno o più difetti enumerati qui appresso può pregiudicare la valutazione di altri caratteri (p. es. la purezza varietale).
-
-L’attribuzione della nota considera la possibilità di valutare correttamente le colture e le cure prestate alla coltura. Sono valutati i seguenti criteri:
-
-- a. irregolarità,
-- b. presenza di malerbe,
-- c. presenza di malattie o di parassiti,
-- d. allettamento.
+- 4.1.1
+  Devono essere eseguite le seguenti misure di cura:
+  - a. sfalcio dei bordi del campo;
+  - b. sfalcio delle strisce divisorie dalle colture vicine.
+- 4.1.2
+  Le colture sono valutate in base alla seguente scala:
+  - [tab] 1 = ottime
+  - [tab] 3 = buone
+  - [tab] 5 = sufficienti
+  - [tab] 7 = scadenti
+  - [tab] 9 = molto scadenti
+- 4.1.3 Se una nota è inferiore a 5, la coltura di moltiplicazione è respinta.
+- 4.1.4
+  Sono valutati i seguenti criteri:
+  - a. irregolarità;
+  - b. crescita di piante spontanee;
+  - c. presenza di malerbe;
+  - d. danni causanti da organismi nocivi o animali selvatici;
+  - e. danni causati dal maltempo.
 
 #### 4.2 Identità e purezza varietali
 
@@ -2388,8 +2384,8 @@ Numero massimo di piante non conformi
 | Specie | sementi di prebase e di base | sementi certificate di prima riproduzione |
 | Lolium e Festulolium spp. | 2 | 10 |
 | *Poa pratensis* |  |  |
-| – varietà apomittiche monoclonali | [tab]5 | [tab]60 |
-| – altre varietà | [tab]5 | [tab]40 |
+| – varietà apomittiche monoclonali | 5 | 60 |
+| – altre varietà | 5 | 40 |
 | Graminacee<br>(tranne *Lolium, x Festulolium* e *Poa* spp.) | 3 | 10 |
 | Leguminose (tranne *Pisum* e *Vicia* spp.) | 3 | 10 |
 
@@ -2400,16 +2396,8 @@ Purezza varietale
 |  | Sementi di prebase e di base | Sementi certificate di prima riproduzione | Sementi certificate di seconda riproduzione |
 | *Pisum, Vicia*spp.<sup>1</sup> | 99,7 | 99 | 98 |
 | *Brassica* spp.<sup>1</sup>*, Poa pratensis*<sup>2</sup> | 99,7 | 98 |  |
-| <sup>1</sup>Concerne unicamente le specie *Pisum*, *Vicia* e *Brassica* spp. menzionate nell’allegato 1 numeri 3.2 e 3.3 |  |  |  |
-| <sup>2</sup>Varietà che sono state classificate apomittiche monoclonali |  |  |  |
-
-Piante di ricaccio
-
-|  | Numero massimo di piante generative recanti semi per m<sup>2</sup> |  |
-|---|---|---|
-| Specie | Sementi di prebase e di base | Sementi certificate di prima riproduzione |
-| Leguminose | 0 | 10 |
-| Graminacee | 0 | 10 |
+| <sup>1</sup> Concerne unicamente le specie *Pisum*, *Vicia* e *Brassica* spp. menzionate nell’allegato 1 numeri 3.2 e 3.3 |  |  |  |
+| <sup>2</sup> Varietà che sono state classificate apomittiche monoclonali |  |  |  |
 
 #### 4.3 Distanza d’isolamento
 
@@ -2426,22 +2414,32 @@ Queste distanze non devono essere osservate se esiste una protezione sufficiente
 
 **4.3.2** Le colture per la produzione di sementi di specie autogame (*Pisum sativum, Vicia faba*) o delle varietà di *Poa pratensis* ammesse come apomittiche monoclonali devono essere chiaramente separate da qualsiasi altra coltura.
 
-#### 4.4 Altre specie indesiderabili
+#### 4.4 Altre specie
 
 |  |  | Numero massimo di piante tollerato |  |
 |---|---|---|---|
 |  |  | Particelle di produzione di: |  |
-| Specie | Altre specie indesiderabili | sementi di prebase e di base | sementi certificate di prima riproduzione |
-| *Trifolium* spp. | *Trifolium, Medicago,<br>Meliotus*e*Lotus* spp.(*) | 4 per ara | 20 per ara |
-|  | *Cuscuta* spp.<br>(cuscuta del trifoglio) | 0 | 0 |
-|  | *Rumex obtusifolius,<br>Rumex crispus* (romice crespo) | 10 per ha | 20 per ha |
-| *Lolium* spp. *o <br>x Festulolium* spp. | altri *Lolium* spp. | 2 per ara | 10 per ara |
-| Graminacee | altre graminacee(**) | 4 per ara | 20 per ara |
-|  | *Rumex obtusifolius,<br>Rumex crispus* (romice crespo) | 10 per ha | 20 per ha |
-|  | *Alopecurus myosuroides<br>*e*Bromus* spp. | 4 per ara | 10 per ara |
-| *Pisum e Vicia* spp. | altri *Pisum,Vicia* spp.<br>e *Raphanus* spp. | 4 per ara | 20 per ara |
-| (*) tranne: *Trifolium repens* nel *Trifolium pratense* |  |  |  |
-| (**) tranne: spica venti (*Apera spicaventi*) per tutte le specie; specie di poa (*Poa* spp.) per tutte le specie tranne le altre specie di poa; *Phleum* spp. per tutte le specie, tranne le altre specie di *Phleum* spp. |  |  |  |
+| Specie | Altre specie | sementi di prebase <br>e di base | sementi certificate di<br>prima riproduzione |
+| Tutte le specie di graminacee (tranne *Alopecurus pratensis*) | Graminacee, tranne *Lolium*spp. (*) | 4 per ara | 15 per ara |
+|  | *Lolium* spp. | 1 per ara | 10 per ara |
+|  | *Alopecurus myosuroides* | 2 per ara | 10 per ara |
+|  | *Trifolium, Medicago,**<br>Meliotus* e *Lotus* spp. | 10 per ara | 20 per ara |
+|  | *Rumex* spp. | 2 per ha | 3 per ha |
+| *Alopecurus**pratensis* | Graminacee (*) | 4 per ara | 15 per ara |
+|  | *Alopecurus myosuroides* | 1 per ara | 5 per ara |
+|  | *Trifolium, Medicago,**<br>Meliotus* e *Lotus* spp. | 10 per ara | 20 per ara |
+|  | *Rumex* spp. | 2 pro ha | 3 pro ha |
+| Tutte le specie di leguminose (tranne*Onobrychis viciifolia*) | Graminacee, tranne *Poa* spp. | 30 per ara | 80 per ara |
+|  | *Trifolium, Medicago,**<br>Melilotus* e *Lotus* spp. | 4 per ara | 10 per ara |
+|  | *Cuscuta* spp. (cuscuta del trifoglio) | 0 | 0 |
+|  | *Rumex* spp. | 2 pro ha | 3 pro ha |
+|  | *Polygonum* spp., *Plantago* spp., *Silene* spp., *Lychnis* spp., *Geranium* spp., *Sinapis**arvensis**,* *Chenopodium album, Echinochioa crus-galli, Setaria* *glauca, Cirsium* spp. | 5 per ara | 10 per ara |
+| *Onobrychis**viciifolia* | Graminacee, tranne *Poa* spp. | 30 per ara | 80 per ara |
+|  | *Trifolium, Medicago,**<br>Melilotus e Lotus* spp. | 15 per ara | 40 per ara |
+|  | *Cuscuta* spp. (cuscuta del trifoglio) | 0 | 0 |
+|  | *Rumex* spp. | 2 pro ha | 3 pro ha |
+|  | *Polygonum* spp., *Plantago* spp., *Silene* spp., *Lychnis* spp., *Geranium* spp., *Sinapis**arvensis*, *Chenopodium album, Echinochioa crus-galli, Setaria glauca, Cirsium* spp. | 15 per ara | 40 per ara |
+| (*) tranne: spica venti (*Apera spicaventi*) per tutte le specie; specie di poa (*Poa* spp.) per tutte le specie tranne le altre specie di poa; *Phleum* spp. per tutte le specie, tranne le altre specie di *Phleum* spp. |  |  |  |
 
 ## Capitolo D: Ispezione in campo ed esigenze poste alle colture di sementi di piante oleaginose e da fibra
 
@@ -2473,11 +2471,15 @@ Sono valutati i seguenti criteri:
 
 Le colture sono valutate in base alla seguente scala:
 
-- [tab] 1 = ottime
-- [tab] 3 = buone
-- [tab] 5 = sufficienti
-- [tab] 7 = scadenti
-- [tab] 9 = molto scadenti
+1 = ottime
+
+3 = buone
+
+5 = sufficienti
+
+7 = scadenti
+
+9 = molto scadenti
 
 Se una nota è inferiore a 5, la particella è respinta.
 
@@ -2500,7 +2502,7 @@ Le colture che non corrispondono alla varietà dichiarata sono rifiutate.
 
 Sono considerate piante non conformi tutte le piante della stessa specie che non corrispondono al tipo varietale.
 
-Le colture di *Brassica juncea, Brassica nigra, Carthamus tinct**o**rius, Carum carvi*e gli ibridi di*Helianthus a**n**nuus*e di*Brassica napus*devono rispondere alle condizioni seguenti:
+Le colture di *Brassica juncea, Brassica nigra, Carthamus tinctorius, Carum carvi*e gli ibridi di*Helianthus annuus*e di*Brassica napus*devono rispondere alle condizioni seguenti:
 
 Brassica juncea, Brassica nigra, Carthamus tinctorius e Carum carvi diversi dagli ibridi
 
@@ -2554,7 +2556,7 @@ La coltura deve essere conforme alle norme seguenti relative alla distanza da fo
 
 | Coltura | Distanza minima |
 |---|---|
-| *Brassica**spp*. diversa da*Brassica napus; Carthamus tinct**o**rius; Carum carvi; Sinapis alba:* |  |
+| *Brassica**spp*. diversa da*Brassica napus; Carthamus tinctorius; Carum carvi; Sinapis alba:* |  |
 | – per la produzione di sementi di base | 400 m |
 | – per la produzione di sementi certificate | 200 m |
 | Brassica napus: |  |
@@ -2674,31 +2676,28 @@ I pesi dei lotti e dei campioni figurano nella tabella qui di seguito.
 | sementi di base | 80 | 98 | 15 | 4 |  | 1<sup>7</sup> | 3 | 0 | 1 | 1 |  |
 | sementi certificate, 1<sup>a</sup> e 2<sup>a</sup> riprod. | 80 | 98 | 15 | 10 |  | 7 | 7 | 0 | 3 | 3 |  |
 | Granturco | 90<sup>5</sup> | 98 | 14 | 0 |  |  |  |  |  |  |  |
-| [tab]*Note:* |  |  |  |  |  |  |  |  |  |  |  |
+| Note: |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>1</sup> Per i campioni non cerniti non viene analizzata la purezza. |  |  |  |  |  |  |  |  |  |  |  |
-| <sup>2</sup> *...* |  |  |  |  |  |  |  |  |  |  |  |
+| 2 … |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>3</sup> Per i campioni non cerniti vengono tollerati complessivamente 30 semi di *Raphanus raphanistrum, Agrostemma githago, Gallium aparine, Vicia* spp. Per la scagliola il numero massimo di semi di altre specie si riferisce a un peso dei campioni pari a 200 g. |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>4</sup> La tolleranza è di 4 scleroti o frammenti nella segale ibrida. La presenza di 5 scleroti o frammenti di scleroti in un campione del peso prescritto è considerata conforme alle norme se un secondo campione dello stesso peso non contiene più di 4 scleroti o frammenti di scleroti. |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>5</sup> Per i campioni non cerniti, la facoltà germinativa minima è del 95 %. |  |  |  |  |  |  |  |  |  |  |  |
-| <sup>6</sup>Un seme di *Avena fatua*, *A. sterilis*, *A. ludoviciana* o *Lolium temulentum* in un campione di peso fisso non è considerato come impurezza se un secondo campione dello stesso peso non presenta semi di queste specie. |  |  |  |  |  |  |  |  |  |  |  |
-| <sup>7</sup>Un secondo seme non è considerato come impurezza se un secondo campione dello stesso peso non presenta semi di altre specie di cereali. |  |  |  |  |  |  |  |  |  |  |  |
+| <sup>6</sup> Un seme di *Avena fatua*, *A. sterilis*, *A. ludoviciana* o *Lolium temulentum* in un campione di peso fisso non è considerato come impurezza se un secondo campione dello stesso peso non presenta semi di queste specie. |  |  |  |  |  |  |  |  |  |  |  |
+| <sup>7</sup> Un secondo seme non è considerato come impurezza se un secondo campione dello stesso peso non presenta semi di altre specie di cereali. |  |  |  |  |  |  |  |  |  |  |  |
 | <sup>8</sup> Per le varietà della specie *Avena sativa*, ufficialmente classificate come «avena nuda», e per le varietà della specie *Hordeum vulgare*, ufficialmente classificate come «orzo nudo», la facoltà germinativa minima viene fissata al 75 % delle sementi pure. L’etichetta ufficiale deve quindi riportare la dicitura **«**Facoltà germinativa minima 75 %». |  |  |  |  |  |  |  |  |  |  |  |
-| <sup>9</sup>Il tenore di acqua viene appurato soltanto se all’atto della campionatura o dell’esame della qualità sorge il dubbio che sia stato superato il valore massimo. |  |  |  |  |  |  |  |  |  |  |  |
+| <sup>9</sup> Il tenore di acqua viene appurato soltanto se all’atto della campionatura o dell’esame della qualità sorge il dubbio che sia stato superato il valore massimo. |  |  |  |  |  |  |  |  |  |  |  |
 
 ## Capitolo B: Esigenze concernenti i lotti di tuberi-seme di patate
 
 ### 1 Norme relative al calibro
 
-1.1 Il calibro minimo dei tuberi-seme dev’essere tale da non consentire il passaggio attraverso un setaccio con maglie quadrate di:
-
-- a. 25 mm di lato;
-- b. ....
-
-1.2 Per i tuberi di dimensione eccessiva per passare attraverso un setaccio con maglie quadrate di 35 mm di lato, i limiti di calibro superiori e inferiori sono espressi con un multiplo di cinque.
-
-1.3 All’atto della cernita di un lotto, la differenza massima tra le dimensioni dei lati delle maglie quadrate dei due setacci utilizzati non dev’essere superiore a 25 mm.
-
-1.4 I lotti non devono contenere più del 3 per cento del peso di tuberi-seme di calibro inferiore a quello minimo, né più del 3 per cento del peso di tuberi-seme di calibro superiore a quello massimo indicato.
+- 1.1
+  Il calibro minimo dei tuberi-seme dev’essere tale da non consentire il passaggio attraverso un setaccio con maglie quadrate di:
+  - a. 25 mm di lato;
+  - b. …
+- 1.2 Per i tuberi di dimensione eccessiva per passare attraverso un setaccio con maglie quadrate di 35 mm di lato, i limiti di calibro superiori e inferiori sono espressi con un multiplo di cinque.
+- 1.3 All’atto della cernita di un lotto, la differenza massima tra le dimensioni dei lati delle maglie quadrate dei due setacci utilizzati non dev’essere superiore a 25 mm.
+- 1.4 I lotti non devono contenere più del 3 per cento del peso di tuberi-seme di calibro inferiore a quello minimo, né più del 3 per cento del peso di tuberi-seme di calibro superiore a quello massimo indicato.
 
 ### 2 Qualità dei lotti di tuberi-seme di patate
 
@@ -2708,12 +2707,12 @@ I pesi dei lotti e dei campioni figurano nella tabella qui di seguito.
 |---|---|---|---|
 |  | Tuberi-seme di prebase | Tuberi-seme di base | Tuberi-seme certificati |
 | a. Quota di terra e di componenti estranei | 1 | 1 | 2 |
-| b. Marciume asciutto o umido, sempreché non sia causato da *Synchytrium endobioticum*, <br>*Clavibacter sepedonicus* Li et al. [CORBSE] o *Ralstonia <br>**solanacearum* | 0,2 | 0,5, di cui al massimo 0,2 % del peso di marciume | 0,5, di cui al massimo 0,2 % del peso di marciume |
+| b. Marciume asciutto o umido, sempreché non sia causato da *Synchytrium endobioticum*, <br>*Clavibacter sepedonicus* Li et al. [CORBSE] o *Ralstonia**<br>**solanacearum* | 0,2 | 0,5, di cui al massimo 0,2 % del peso di marciume | 0,5, di cui al massimo 0,2 % del peso di marciume |
 | c. Difetti esteriori (p.es.: tuberi deformi o danneggiati) | 3 | 3 | 3 |
 | d. Scabbia comune della patata: tuberi colpiti su una superficie di oltre un terzo | 5 | 5 | 5 |
 | e. Tuberi raggrinziti a causa dell’eccessiva essiccazione <br>o a causa della disidratazione dovuta alla scabbia argentea | 0,5 | 1 | 1 |
-| f. *Candidatus* Liberibacter*<br>*solanacearum Liefting *et al*. [LIBEPS] | 0 | 0 | 0 |
-| g. Anguillulosi *Ditylenchus <br>**destructor* Thorne [DITYDE] | 0 | 0 | 0 |
+| f. *Candidatus* Liberibacter *<br>*solanacearum Liefting *et al*. [LIBEPS] | 0 | 0 | 0 |
+| g. Anguillulosi *Ditylenchus**<br>**destructor* Thorne [DITYDE] | 0 | 0 | 0 |
 | h. Rizottoniosi (*Rhizoctonia solani*), causata da *Thanatephorus cucumeris* (A.B. Frank) Donk [RHIZSO]: tuberi infestati per più del 10 per cento della superficienm | 1 | 5 | 5 |
 | i. Scabbia pulverulenta causata da *Spongospora subterranea* (Wallr.) Lagerh. [SPONSU]: <br>tuberi infestati per più del <br>10 per cento della superficie | 1 | 3 | 3 |
 | j. Patate da semina secondo <br>le lett. b–i. | 6 | 6 | 8 |
@@ -2823,7 +2822,7 @@ I campioni prelevati dai lotti di moltiplicazione importati devono essere fornit
 
 Le sementi devono adempiere le norme e le condizioni seguenti:
 
-- **3.1** **Le sementi devono presentare identità e purezza varietali. La purezza varietale minima viene esaminata di norma mediante isp****e****zioni in campo s****e****condo le disposizioni dell’allegato 3.**
+- **3.1** **Le sementi devono presentare identità e purezza varietali. La purezza varietale minima viene esaminata di norma mediante ispezioni in campo secondo le disposizioni dell’allegato 3.**
 - **3.2** **Sementi certificate di prima riproduzione**
 
 | Specie | Facoltà germina-<br>tiva<br>(in %) | Tenore massimo di semi duri <br>(in %) | Purezza varietale specifica (in %) | Tenore<br>di acqua<br>(in %) | Numero massimo di semi di altre specie in un campione in %<br>del peso <br>3<sup>*)</sup> | Numero massimo di semi di altre specie in un campione secondo la cifra 1, colonna 4 <br>(Totale per colonna) | Legenda *)<sup><br></sup>*) = vedasi <br>il commento nella legenda relativa alla sementi certificate di prima riproduzione |  |  |  |  |  |  |  |  |
@@ -2887,13 +2886,13 @@ Le sementi devono adempiere le norme e le condizioni seguenti:
 | *Brassica oleracea convar. acephala* | 75 |  | 98 | 11 | 1.0 | 0.5 |  |  |  | 0.3 | 0.3 | 0 | 0 | 10 | 12 |
 | *Phacelia tanacetifolia* | 80 |  | 96 | 11 | 1.0 | 0.5 |  |  |  |  |  | 0 | 0 |  | 12 |
 | *Plantago lanceolata* | 75 |  | 85 | 11 | 1.5 |  |  |  |  |  |  | 0 | 0 | 10 | 12 |
-| *Raphanus sativus var.* <br>*ole**i**formis* | 80 |  | 97 | 11 | 1.0 | 0.5 |  |  |  | 0.3 | 0.3 | 0 | 0 | 5 |  |
+| *Raphanus sativus var.* <br>*oleiformis* | 80 |  | 97 | 11 | 1.0 | 0.5 |  |  |  | 0.3 | 0.3 | 0 | 0 | 5 |  |
 
 Legenda delle norme relative alle sementi certificate di prima riproduzione
 
 - 1 Tutti i semi freschi e sani non germinati in seguito a trattamento preliminare devono essere considerati come plantule normali.
 - 2 Entro i limiti massimi ammessi i semi duri devono essere considerati come plantule normali.
-- 3 ...
+- 3 …
 - 4 Sono tenute in considerazione pure l’Avena ludoviciana e l’Avena sterilis.
 - 5 Sono tenuti in considerazione tutti i Rumex spp. eccetto i Rumex acetosella e Rumex maritimus.
 - 6 Un contenuto massimo totale pari a 0,8 per cento in peso di semi di altre specie di Poa non deve essere considerato come impurezza.
@@ -2910,7 +2909,6 @@ Legenda delle norme relative alle sementi certificate di prima riproduzione
   - b. l’1 per cento per i lupini diversi dal lupino amaro.
 - 16 La percentuale in numero di semi di lupino amaro in varietà diverse dal lupino amaro non deve superare il 2,5 per cento.
 - 17 Il tenore di acqua viene appurato soltanto se all’atto della campionatura o dell’esame di qualità sorge il dubbio che sia stato superato il valore massimo.
-
 - **3.3** **Sementi di prebase e di base**
 
 | Specie | Facoltà germi-nativa<br>(in %) | Tenore massimo di semi duri <br>(in %) | Purezza varietale specifica (in %) | Tenore<br>di acqua <br>(in %) | Numero massimo di semi di altre specie in un campione<br>in % del peso | Numero massimo di semi di altre specie in un campione secondo<br>la cifra 1, colonna 4 3*)<br>(Totale per colonna) | Legenda *)<sup><br></sup>*) = vedasi il commento nella legenda relativa alle sementi di prebase e di base |  |  |  |  |  |  |
@@ -2970,16 +2968,16 @@ Legenda delle norme relative alle sementi certificate di prima riproduzione
 | *Vicia sativa* | 85 | 20 | 98 | 15 | 0.3 | 20 | 2 |  |  | 0 | 0 | 0 |  |
 | *Vicia villosa* | 85 | 20 | 98 | 15 | 0.3 | 20 | 2 |  |  | 0 | 0 | 0 |  |
 | Altre specie |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| *Brassica napus var.<br>napobrassica* | 80 |  | 98 | 11 | 0.3 | 20 | 2 |  |  |  | 0 | 0 |  |
+| *Brassica napus var.**<br>napobrassica* | 80 |  | 98 | 11 | 0.3 | 20 | 2 |  |  |  | 0 | 0 |  |
 | *Brassica oleracea convar. acephala* | 75 |  | 98 | 11 | 0.3 | 20 | 3 |  |  |  | 0 | 0 |  |
 | *Phacelia tanacetifolia* | 80 |  | 96 | 11 | 0.3 | 20 |  |  |  |  | 0 | 0 |  |
-| *Raphanus sativus var. <br>ole**i**formis* | 80 |  | 97 | 11 | 0.3 | 20 | 2 |  |  |  | 0 | 0 |  |
+| *Raphanus sativus var.**<br>oleiformis* | 80 |  | 97 | 11 | 0.3 | 20 | 2 |  |  |  | 0 | 0 |  |
 
 Legenda delle norme relative alle sementi di prebase e di base
 
 - 1 Tutti i semi freschi e sani non germinati in seguito a trattamento preliminare devono essere considerati come plantule normali.
 - 2 Entro i limiti massimi ammessi i semi duri devono essere considerati come plantule normali.
-- 3 ...
+- 3 …
 - 4 Sono tenute in considerazione pure l’Avena ludoviciana e l’Avena sterilis.
 - 5 Sono tenuti in considerazione tutti i Rumex spp. eccetto i Rumex acetosalla e Rumex maritimus.
 - 6 Un contenuto massimo totale pari a 80 semi di Poa spp. non deve essere considerato come impurezza.
@@ -2993,7 +2991,7 @@ Legenda delle norme relative alle sementi di prebase e di base
 - 14 Il tenore di acqua viene appurato soltanto se all’atto della campionatura o dell’esame di qualità sorge il dubbio che sia stato superato il valore massimo.
 - **3.4** **Sementi commerciali**
 
-| Specie | Capacità di germinazione<br><br>(in %) | Tenore massimo di semi duri<br>(in %) | Purezza varietale specifica <br><br>(in %) | Tenore di acqua<br><br><br>(in %) | Numero massimo di semi di altre specie in un campione in % del peso 3<sup>*)</sup> | Numero massimo di semi di altre specie in un campione secondo il numero 1 colonna 4<br><sup><br></sup>(Totale per colonna) | Legenda <sup>*)<br>*)</sup>= vedasi il commento nella legenda relativa alle sementi commerciali |  |  |  |  |  |  |  |  |
+| Specie | Capacità di germinazione<br><br>(in %) | Tenore massimo di semi duri<br>(in %) | Purezza varietale specifica <br><br>(in %) | Tenore di acqua<br><br><br>(in %) | Numero massimo di semi di altre specie in un campione in % del peso 3<sup>*)</sup> | Numero massimo di semi di altre specie in un campione secondo il numero 1 colonna 4<br><sup><br></sup>(Totale per colonna) | Legenda <sup>*)</sup><sup><br>*)</sup>= vedasi il commento nella legenda relativa alle sementi commerciali |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  | 1<sup>*)</sup> | 2<sup>*)</sup> |  |  | totale | una sola specie | Agropyron <br>repens | Alopecu-rus myo-suroides | Melilotus spp. | Raphanus raphani-strum | Sinapis arvensis | Avena fatua<br>4<sup>*)</sup> | Cuscuta spp. | Rumex spp.<br>5<sup>*)</sup> |  |
 | Poaceae (Gramineae) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -3056,10 +3054,10 @@ I pesi dei lotti e dei campioni figurano nella tabella qui di seguito.
 | *Linum usitatissimum* | 99,7 | 98 | 97,5 |
 | *Papaver somniferum* | 99 | 98 |  |
 | *Gycine max* | 99,5 | 99 |  |
-| <sup>1</sup>eccetto gli ibridi |  |  |  |
-| <sup>2</sup>eccetto le varietà esclusivamente a scopo foraggero |  |  |  |
-| <sup>3</sup>varietà esclusivamente a scopo foraggero |  |  |  |
-| <sup>4</sup>eccetto le varietà ibride, comprese le rispettive parti integranti |  |  |  |
+| <sup>1</sup> eccetto gli ibridi |  |  |  |
+| <sup>2</sup> eccetto le varietà esclusivamente a scopo foraggero |  |  |  |
+| <sup>3</sup> varietà esclusivamente a scopo foraggero |  |  |  |
+| <sup>4</sup> eccetto le varietà ibride, comprese le rispettive parti integranti |  |  |  |
 
 La purezza varietale minima è controllata principalmente all’atto di ispezioni ufficiali in campo effettuate alle condizioni stabilite nell’allegato 3.
 
@@ -3106,7 +3104,7 @@ Legenda delle norme relative alle sementi di base e alle sementi certificate
 - b. La determinazione del contenuto totale di semi di altre specie di piante è necessaria soltanto se vi sono dubbi in merito al rispetto delle condizioni di cui alla colonna 5.
 - c. La determinazione del contenuto in numero di semi di *Cuscuta* spp. è necessaria soltanto se vi sono dubbi in merito al rispetto delle condizioni di cui alla colonna 7.
 - d. La presenza di un seme di *Cuscuta* spp. in un campione del peso stabilito non deve essere considerata come impurezza se un secondo campione dello stesso peso è esente da semi di *Cuscuta* spp.
-- e. Le sementi sono esenti da semi di *Orobanche* spp.; la presenza di un seme di *Oroba**n**che*spp. in un campione di 100 g non deve essere considerata come impurezza se un secondo campione di 200 g è esente da semi di *Orobanche* spp.
+- e. Le sementi sono esenti da semi di *Orobanche* spp.; la presenza di un seme di *Orobanche*spp. in un campione di 100 g non deve essere considerata come impurezza se un secondo campione di 200 g è esente da semi di *Orobanche* spp.
 - f. Il tenore di acqua viene appurato soltanto se all’atto della campionatura o dell’esame di qualità sorge il dubbio che sia stato superato il valore massimo.
 
 ## Capitolo E: Campionatura, peso dei lotti ed esigenze poste alle sementi di barbabietole
@@ -3128,14 +3126,14 @@ Le sementi adempiono inoltre le seguenti condizioni:
 | Specie | Facoltà<br>germinativa<br>minima<br>(in % di glomeruli<br>o di sementi pure) | Purezza minima specifica<br>(in % del peso) | Tasso massimo d’umidità<br>(in % del peso) <sup>1</sup> |
 |---|---|---|---|
 | Barbabietole da zucchero |  |  |  |
-| – Sementi monogermi | [tab]80 | [tab]97 | [tab]15 |
+| – Sementi monogermi | 80 | 97 | 15 |
 | – Sementi di precisione | 75 | 97 | 15 |
 | – Sementi plurigermi di varietà con una quota di diploidi superiore all’85 % | 73 | 97 | 15 |
 | – Altre sementi | 68 | 97 | 15 |
 | Barbabietole da foraggio |  |  |  |
 | – Sementi plurigermi di varietà con una quota di diploidi superiore all’85%, sementi monogermi, sementi di precisione | 73 | 97 | 15 |
 | – Altre sementi | 68 | 97 | 15 |
-| <sup>1</sup>Esclusi gli antiparassitari granulati, le sostanze di rivestimento o altri additivi solidi. |  |  |  |
+| <sup>1</sup> Esclusi gli antiparassitari granulati, le sostanze di rivestimento o altri additivi solidi. |  |  |  |
 
 Il peso di semi di altre piante non deve superare lo 0,3 per cento.
 
@@ -3145,28 +3143,25 @@ Il peso di semi di altre piante non deve superare lo 0,3 per cento.
   Sementi monogermi:
   - 1. almeno il 90 per cento dei glomeruli germinati devono dare una sola plantula,
   - 2. il contenuto di glomeruli che danno tre plantule o più non deve superare il 5 per cento rispetto ai glomeruli germinati.
-- b.
-  Sementi di precisione di barbabietole da zucchero:
-  - [tab] Almeno il 70 per cento dei glomeruli germinati devono dare una sola plantula. Il contenuto di glomeruli che danno tre plantule o più non deve superare il 5 per cento rispetto ai glomeruli germinati.
-- c.
-  Sementi di precisione di barbabietole da foraggio:
-  - [tab] Per le varietà la cui quota di diploidi è superiore all’85 per cento, almeno il 58 per cento dei glomeruli germinati deve dare una sola plantula. Per tutte le altre sementi, almeno il 63 per cento dei glomeruli germinati deve dare una sola plantula. Il contenuto di glomeruli che danno tre plantule o più non deve superare il 5 per cento rispetto ai glomeruli germinati.
+- b. Sementi di precisione di barbabietole da zucchero:
+- Almeno il 70 per cento dei glomeruli germinati devono dare una sola plantula. Il contenuto di glomeruli che danno tre plantule o più non deve superare il 5 per cento rispetto ai glomeruli germinati.
+- c. Sementi di precisione di barbabietole da foraggio:
+- Per le varietà la cui quota di diploidi è superiore all’85 per cento, almeno il 58 per cento dei glomeruli germinati deve dare una sola plantula. Per tutte le altre sementi, almeno il 63 per cento dei glomeruli germinati deve dare una sola plantula. Il contenuto di glomeruli che danno tre plantule o più non deve superare il 5 per cento rispetto ai glomeruli germinati.
 - d. Per le sementi della categoria «sementi di base» il peso di impurezze innocue non deve superare l’1,0 per cento. Per le sementi della categoria «sementi certificate» il peso di impurezze innocue non deve superare lo 0,5 per cento. Per quanto riguarda le sementi rivestite di queste due categorie, la rispondenza alle condizioni è verificata sulla base di campioni di sementi trasformate, parzialmente decorticate (lucidate o frantumate), ma non ancora rivestite. È fatto salvo l’esame ufficiale della purezza analitica minima delle sementi rivestite.
 
 ## Capitolo F: Campionatura, peso dei lotti ed esigenze poste alle sementi di ortaggi
 
 ### 1 Peso dei lotti e dei campioni
 
-#### 1. Peso massimo di un lotto
+- **1.** **Peso massimo di un lotto**
 
-| a. Sementi di *Phase**o**lus occineus, Phaseolus vulgaris, Pisum sativum* e *Vicia faba* | <br>30 tonnellate |
+| a. Sementi di *Phaseolus occineus, Phaseolus vulgaris, Pisum sativum* e *Vicia faba* | <br>30 tonnellate |
 |---|---|
 | b. Sementi di dimensioni uguali o superiori a quelle delle cariossidi di grano, escluse quelle di *Phaseolus occineus, Phaseolus vulgaris, Pisum sativum*e *Vicia faba* | <br><br>20 tonnellate |
 | c. Sementi di dimensioni inferiori a quelle delle cariossidi di grano | 10 tonnellate |
 
 - Il peso massimo di un lotto non può eccedere di oltre il 5 per cento il peso massimo prescritto.
-
-#### 2. Peso minimo di un campione
+- **2.** **Peso minimo di un campione**
 
 | Specie | Peso (g) |
 |---|---|
@@ -3212,10 +3207,10 @@ Il peso di semi di altre piante non deve superare lo 0,3 per cento.
 ### 2 Esigenze poste alle sementi
 
 - 1. Le sementi devono presentare identità e purezza varietali in misura sufficiente.
-- 2. ...
+- 2. …
 - 3.
   Le sementi devono inoltre essere conformi alle seguenti esigenze:
-  - [tab] a. Norme
+  - a. Norme
 
 | Specie | Purezza minima specifica <br>(in % del <br>peso) | Tenore massimo di semi di altre specie di piante (in % del peso) | Facoltà germinativa minima<br>(in % di glomeruli o di sementi pure) |
 |---|---|---|---|
@@ -3261,7 +3256,7 @@ Il peso di semi di altre piante non deve superare lo 0,3 per cento.
 | *Zea mays* | 98 | 0,1 | 85 |
 | Nel caso delle varietà di Zea mays (granoturco dolce — tipi super dolci) la facoltà germinativa minima richiesta è dell’80 % delle sementi pure. L’etichetta reca la dicitura «Facoltà germinativa minima 80 %». |  |  |  |
 
-- [tab] b. ...
+- b. …
 
 Allegato 5
 
@@ -3281,7 +3276,7 @@ Allegato 5
   - 2. iscrizione «Normativa CE»,
   - 3. servizio di certificazione e Paese («CH» o «Svizzera»),
   - 4. numero di riferimento del lotto,
-  - 5. mese e anno della chiusura indicati con la dicitura: «chiuso il ... (mese e anno)»,
+  - 5. mese e anno della chiusura indicati con la dicitura: «chiuso il … (mese e anno)»,
   - 6. specie (denominazione latina),
   - 7. designazione della varietà,
   - 8. categoria,
@@ -3296,7 +3291,7 @@ Allegato 5
   - 1. miscuglio (specie e varietà),
   - 2. servizio di certificazione e Paese («CH» o «Svizzera»),
   - 3. numero di riferimento del lotto,
-  - 4. mese e anno della chiusura indicati con la dicitura: «chiuso il ... (mese e anno)»,
+  - 4. mese e anno della chiusura indicati con la dicitura: «chiuso il … (mese e anno)»,
   - 5. specie, varietà, categoria, Paese di produzione e proporzione e percentuale di peso di ciascun componente,
   - 6. numero ufficiale d’identificazione,
   - 7. peso netto o lordo (compresa l’indicazione corrispondente) o numero di semi,
@@ -3313,7 +3308,7 @@ L’etichetta deve fornire le seguenti indicazioni:
 - 2. iscrizione «Normativa CE»,
 - 3. servizio e Paese di certificazione,
 - 4. numero d’identificazione del produttore o numero d’identificazione del lotto,
-- 5. mese e anno della chiusura indicati con la dicitura: «chiuso il ... (mese e anno)»,
+- 5. mese e anno della chiusura indicati con la dicitura: «chiuso il … (mese e anno)»,
 - 6. designazione della varietà,
 - 7. Paese di produzione,
 - 8. categoria e classe,
@@ -3367,7 +3362,7 @@ La dimensione minima dell’etichetta è di 110 mm × 67 mm.
   - 2. iscrizione «Normativa CE»,
   - 3. servizio di certificazione e Paese,
   - 4. numero di riferimento del lotto,
-  - 5. mese e anno della chiusura indicati con la dicitura «chiuso il ... (mese e anno)» oppure mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa alla certificazione indicati con la dicitura “campione prelevato il ... (mese e anno)»,
+  - 5. mese e anno della chiusura indicati con la dicitura «chiuso il … (mese e anno)» oppure mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa alla certificazione indicati con la dicitura “campione prelevato il … (mese e anno)»,
   - 6. specie (denominazione latina),
   - 7. designazione della varietà,
   - 8. categoria,
@@ -3377,7 +3372,7 @@ La dimensione minima dell’etichetta è di 110 mm × 67 mm.
   - 12. per le sementi certificate di seconda riproduzione e delle riproduzioni successive da sementi di base: numero delle generazioni dalla semente di base,
   - 13. per le sementi provenienti da stock precedenti, la dicitura «rianalizzate il … (mese e anno)» può completare il testo dell’etichetta. A tale proposito può essere utilizzata una vignetta autoadesiva ufficiale che viene incollata sull’etichetta originale. Tale vignetta deve indicare la data del prelievo del campione,
   - 14. per le sementi di prebase anche il numero delle generazioni precedenti delle sementi delle categorie «sementi certificate» o «sementi di prima generazione»,
-  - 1. per le sementi di varietà di graminacee che non hanno subito un esame del valore agronomico e di utilizzazione giusta l’articolo 15 capoverso 2 lettera a «non destinate ad essere utilizzate come piante foraggere».
+  - per le sementi di varietà di graminacee che non hanno subito un esame del valore agronomico e di utilizzazione giusta l’articolo 15 capoverso 2 lettera a «non destinate ad essere utilizzate come piante foraggere».
 - b.
   Per le sementi commerciali:
   - 1. numero ufficiale d’identificazione,
@@ -3385,7 +3380,7 @@ La dimensione minima dell’etichetta è di 110 mm × 67 mm.
   - 3. «Sementi commerciali (non certificate per la varietà)»
   - 4. servizio di certificazione e Paese,
   - 5. numero di riferimento del lotto,
-  - 6. mese e anno della chiusura indicati con la dicitura «chiuso il ... (mese e anno)” oppure mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa all’ammissione come sementi commerciali indicati con la dicitura «campione prelevato il ... (mese e anno)”,
+  - 6. mese e anno della chiusura indicati con la dicitura «chiuso il … (mese e anno)” oppure mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa all’ammissione come sementi commerciali indicati con la dicitura «campione prelevato il … (mese e anno)”,
   - 7. specie (denominazione latina),
   - 8. Paese di produzione,
   - 9. peso netto o lordo (compresa l’indicazione corrispondente) o numero di semi,
@@ -3393,10 +3388,10 @@ La dimensione minima dell’etichetta è di 110 mm × 67 mm.
   - 11. per le sementi provenienti da stock precedenti, la dicitura «rianalizzate il … (mese e anno)» può completare il testo dell’etichetta. A tale proposito può essere utilizzata una vignetta autoadesiva ufficiale che viene incollata sull’etichetta originale. Tale vignetta deve indicare la data del prelievo del campione.
 - c.
   Per i miscugli di sementi:
-  - 1. «Miscuglio di sementi per ... (utilizzazione prevista)»,
+  - 1. «Miscuglio di sementi per … (utilizzazione prevista)»,
   - 2. servizio che ha proceduto alla chiusura e Paese,
   - 3. numero di riferimento,
-  - 4. mese e anno della chiusura indicati con la dicitura «chiuso il ... (mese e anno)»,
+  - 4. mese e anno della chiusura indicati con la dicitura «chiuso il … (mese e anno)»,
   - 5. proporzione in peso di ciascuna delle componenti indicate secondo la specie e, se necessario, secondo le varietà; la menzione della denominazione del miscuglio è sufficiente se la proporzione in peso è resa nota per iscritto all’acquirente o se è ufficialmente depositata,
   - 6. peso netto o lordo (compresa l’indicazione corrispondente) o numero di semi,
   - 7. natura dell’additivo e sua proporzione in peso in caso di utilizzazione di antiparassitari granulati, di sostanze di rivestimento delle sementi o di altri additivi solidi,
@@ -3404,7 +3399,7 @@ La dimensione minima dell’etichetta è di 110 mm × 67 mm.
 
 #### 1.2 Dimensioni minime
 
-110 mm × 67 mm
+- 110 mm × 67 mm
 
 ### 2. Etichette del fornitore o scritta sull’imballaggio (piccolo imballaggio CE)
 
@@ -3447,8 +3442,8 @@ Indicazioni prescritte
     Per i piccoli imballaggi CE A:
     - – numero di riferimento, che consente di risalire ai lotti utilizzati;
     - – Paese.
-  - 5. ...
-  - 6. «Miscugli di sementi per ... (utilizzazione prevista)»
+  - 5. …
+  - 6. «Miscugli di sementi per … (utilizzazione prevista)»
   - 7. peso netto o lordo o numero di semi puri,
   - 8. in caso di indicazione del peso e di utilizzazione di antiparassitari granulati, di sostanze di rivestimento delle sementi o di altri additivi solidi, l’indicazione della natura dell’additivo e il rapporto approssimativo tra il peso di semi puri e il peso totale,
   - 9. proporzione in peso delle diverse componenti indicate secondo le specie e, se necessario, secondo le varietà o la menzione della denominazione del miscuglio, se la proporzione in peso può essere comunicata all’acquirente su sua richiesta e se è ufficialmente depositata.
@@ -3463,9 +3458,9 @@ Indicazioni prescritte
   - 2. iscrizione «Normativa CE»,
   - 3. servizio di certificazione e Paese,
   - 4. numero di riferimento del lotto,
-  - 5. mese e anno della chiusura, indicati con la dicitura «chiuso il ... (mese e anno)»
+  - 5. mese e anno della chiusura, indicati con la dicitura «chiuso il … (mese e anno)»
   - oppure
-  - mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa alla certificazione, indicati con la dicitura «campione prelevato il ... (mese e anno)»,
+  - mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa alla certificazione, indicati con la dicitura «campione prelevato il … (mese e anno)»,
   - 6. specie (denominazione latina),
   - 7. designazione della varietà,
   - 8. categoria,
@@ -3490,14 +3485,14 @@ Indicazioni prescritte
   - 3. «Sementi commerciali (non certificate per la varietà)»,
   - 4. servizio di certificazione e Paese,
   - 5. numero di riferimento del lotto,
-  - 6. mese e anno della chiusura, indicati con la dicitura «chiuso il ... (mese e anno)»
+  - 6. mese e anno della chiusura, indicati con la dicitura «chiuso il … (mese e anno)»
   - oppure
-  - mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa all’ammissione come sementi commerciali, indicati con la dicitura «campione prelevato il ... (mese e anno)»,
+  - mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa all’ammissione come sementi commerciali, indicati con la dicitura «campione prelevato il … (mese e anno)»,
   - 7. specie (denominazione latina),
   - 8. Paese di produzione,
   - 9. peso netto o lordo dichiarato,
   - 10. natura dell’additivo e sua proporzione in peso in caso di utilizzazione di antiparassitari granulati, di sostanze di rivestimento delle sementi o di altri additivi solidi,
-  - 11. per le sementi provenienti da stock precedenti, la dicitura «rianalizzate il ... (mese e anno)» può completare il testo dell’etichetta. A tale proposito può essere utilizzata una vignetta autoadesiva ufficiale che viene incollata sull’etichetta originale; tale vignetta deve indicare la data del prelievo del campione analizzato per la ricertificazione.
+  - 11. per le sementi provenienti da stock precedenti, la dicitura «rianalizzate il … (mese e anno)» può completare il testo dell’etichetta. A tale proposito può essere utilizzata una vignetta autoadesiva ufficiale che viene incollata sull’etichetta originale; tale vignetta deve indicare la data del prelievo del campione analizzato per la ricertificazione.
 
 ### 2 Dimensioni minime
 
@@ -3513,9 +3508,9 @@ Indicazioni prescritte
 - 2. iscrizione «Normativa CE»,
 - 3. servizio di certificazione e Paese,
 - 4. numero di riferimento del lotto,
-- 5. mese e anno della chiusura, indicati con la dicitura «chiuso il ... (mese e anno)»
+- 5. mese e anno della chiusura, indicati con la dicitura «chiuso il … (mese e anno)»
 - oppure
-- mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa alla certificazione, indicati con la dicitura «campione prelevato il ... (mese e anno)»,
+- mese e anno dell’ultimo prelievo ufficiale di campioni per la decisione relativa alla certificazione, indicati con la dicitura «campione prelevato il … (mese e anno)»,
 - 6. specie (denominazione latina); indicazione che precisa se si tratta di barbabietole da zucchero o da foraggio,
 - 7. designazione della varietà,
 - 8. categoria,
@@ -3598,7 +3593,7 @@ Allegato 6
 
 (art. 40)
 
-# Condizioni poste alle colture che discendono direttamente<br>da patate da semina
+# Condizioni poste alle colture che discendono direttamente da patate da semina
 
 ## 1 Identità varietale
 
@@ -3618,137 +3613,137 @@ Nella discendenza diretta di patate da semina, la percentuale in numero di piant
 - d. 4 per cento per tuberi-seme di base della classe E;
 - e. 8 per cento per tuberi-seme certificati.
 
-[^1]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^1]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
 [^2]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^3]: RS 916.151
-[^4]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^5]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^6]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^7]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^8]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^9]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^10]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^11]: Introdotti dal n. I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogati dal n. I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
-[^12]: Introdotto dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^13]: Introdotto dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^14]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^15]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^16]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^17]: Introdotto dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^18]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^19]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^20]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^21]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^22]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^23]: Espr. stralciata dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531). Di detta mod. è tenuto conto in tutto il presente testo.
-[^24]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^25]: Espr. stralciata dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531). Di detta mod. è tenuto conto in tutto il presente testo.
-[^26]: Introdotta dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^27]: Introdotta dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^28]: Introdotta dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^29]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^30]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^31]: Nuovo testo giusta il n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^32]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^33]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^34]: Abrogato dal n. I dell’O del DEFR del 2 mag. 2005, con effetto dal 10 mag. 2005 (RU 2005 1945).
-[^35]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^36]: Introdotto dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^37]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^38]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^39]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^40]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^41]: Nuova espr. giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531). Di detta mod. è tenuto conto in tutto il presente testo.
-[^42]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^43]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^44]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^45]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^46]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^47]: Nuovo testo giusta il n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^48]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^49]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^50]: Abrogati dal n. I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
-[^51]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^52]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^53]: Introdotta dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^54]: Introdotta dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^55]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^56]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^4]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^5]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^6]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^7]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^8]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^9]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^10]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^11]: Introdotti dalla cifra I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogati dalla cifra I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
+[^12]: Introdotto dalla cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^13]: Introdotto dalla cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^14]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^15]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^16]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^17]: Introdotto dalla cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^18]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^19]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^20]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^21]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^22]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^23]: Espr. stralciata dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531). Di detta mod. è tenuto conto in tutto il presente testo.
+[^24]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^25]: Espr. stralciata dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531). Di detta mod. è tenuto conto in tutto il presente testo.
+[^26]: Introdotta dalla cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^27]: Introdotta dalla cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^28]: Introdotta dalla cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^29]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^30]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^31]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^32]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^33]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^34]: Abrogato dalla cifra I dell’O del DEFR del 2 mag. 2005, con effetto dal 10 mag. 2005 (RU 2005 1945).
+[^35]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^36]: Introdotto dalla cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^37]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^38]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^39]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^40]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^41]: Nuova espr. giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531). Di detta mod. è tenuto conto in tutto il presente testo.
+[^42]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^43]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^44]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^45]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^46]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^47]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^48]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^49]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^50]: Abrogati dalla cifra I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
+[^51]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^52]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^53]: Introdotta dalla cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^54]: Introdotta dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^55]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^56]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
 [^57]: Catalogo comune delle varietà delle specie di piante agricole, ventottesima edizione integrale, nella versione secondo GU C 302A del 12.12.2009, pag. 1, modificato da ultimo dal secondo complemento alla ventottesima edizione integrale, GU C 72A del 20.3.2010. Catalogo comune delle varietà delle specie di ortaggi, ventottesima edizione integrale, nella versione secondo GU C 248A del 16.10.2009, pag. 1, modificato da ultimo dal secondo complemento alla ventottesima edizione integrale, GU C 55A del 5.3.2010.
-[^58]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^59]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^60]: Introdotta dal n. I dell’O del DEFR dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1489).
-[^61]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^62]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^63]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^64]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^58]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^59]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^60]: Introdotta dalla cifra I dell’O del DEFR dell’8 mar. 2002, in vigore dal 1° giu. 2002 (RU 2002 1489).
+[^61]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^62]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^63]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^64]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
 [^65]: RS 916.201
-[^66]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^67]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^66]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^67]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
 [^68]: RS 916.201
 [^69]: Nuovo testo giusta l’all. 13 n. 1 dell’O del DEFR e del DATEC del 14 nov. 2019 concernente l’O sulla salute dei vegetali, in vigore dal 1° gen. 2020 (RU 2019 4773).
-[^70]: Abrogato dal n. I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
-[^71]: Nuovo testo giusta il n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^72]: Nuovo testo giusta il n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^73]: Introdotto dal n. I dell’O del DEFR del 2 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5179).
-[^74]: Abrogato dal n. I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
-[^75]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^76]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^70]: Abrogato dalla cifra I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
+[^71]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^72]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^73]: Introdotto dalla cifra I dell’O del DEFR del 2 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5179).
+[^74]: Abrogato dalla cifra I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
+[^75]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^76]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
 [^77]: Vedi nota all’art. 20 lett. a.
-[^78]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^79]: Introdotto dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^80]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^81]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5179).
-[^82]: Abrogato dal n. I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
-[^83]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^84]: Introdotto dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^85]: Introdotto dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^86]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^87]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^88]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^89]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^78]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^79]: Introdotto dalla cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^80]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^81]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 nov. 2006, in vigore dal 1° gen. 2007 (RU 2006 5179).
+[^82]: Abrogato dalla cifra I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
+[^83]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^84]: Introdotto dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^85]: Introdotto dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^86]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^87]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^88]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^89]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
 [^90]: RS 916.151
-[^91]: Introdotto dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^92]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^93]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^94]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^95]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^96]: Abrogato dal n. I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
-[^97]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^98]: Introdotto dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^99]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^100]: Introdotto dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^101]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^102]: Introdotta dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^91]: Introdotto dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^92]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^93]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^94]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^95]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^96]: Abrogato dalla cifra I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
+[^97]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^98]: Introdotto dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^99]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^100]: Introdotto dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^101]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^102]: Introdotta dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
 [^103]: RS 916.201
-[^104]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^105]: Introdotto dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^104]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^105]: Introdotto dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
 [^106]: RS 916.201
 [^107]: Originariamente avanti art. 41.
-[^108]: Introdotto dal n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^109]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^110]: Introdotto dal n. I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogato dal n. I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
-[^111]: Abrogato dal n. I dell’O del DEFR dell’8 mar. 2002, con effetto dal 1o giu. 2002 (RU 2002 1489).
-[^112]: Abrogato dal n. I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
-[^113]: Abrogato dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^114]: Nuovo testo giusta il n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
-[^115]: Abrogato dal n. I dell’O del DEFR dell’8 mar. 2002, con effetto dal 1o giu. 2002 (RU 2002 1489).
-[^116]: Introdotto dal n. I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogato dal n. I dell’O del DEFR dell’8 mar. 2002, con effetto dal 1o giu. 2002 (RU 2002 1489).
-[^117]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^118]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^119]: Nuovo testo giusta il n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^120]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^121]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^122]: Introdotta dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^123]: Introdotta dal n. I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
-[^124]: Introdotta dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^125]: Introdotta dal n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^126]: Nuovo testo giusta il n. I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
-[^127]: Abrogato dal n. I dell’O del DEFR dell’8 mar. 2002, con effetto dal 1o giu. 2002 (RU 2002 1489).
-[^128]: Introdotto dal n. I dell’O del DEFR dell’8 mar. 2002 (RU 2002 1489). Abrogato dal n. I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
-[^129]: Introdotto dal n. I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogato dal n. I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
-[^130]: Nuovo testo giusta il n. I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
-[^131]: Introdotto dal n. I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogato dal n. I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
-[^132]: Introdotto dal n. I dell’O del DEFR dell’8 mar. 2002 (RU 2002 1489). Abrogato dal n. I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
-[^133]: Introdotto dal n. I dell’O del DEFR del 2 nov. 2006 (RU 2006 5179). Abrogato dal n. I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
-[^134]: Introdotto dal n. I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^108]: Introdotto dalla cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^109]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^110]: Introdotto dalla cifra I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogato dalla cifra I dell’O del DEFR dell’11 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5531).
+[^111]: Abrogato dalla cifra I dell’O del DEFR dell’8 mar. 2002, con effetto dal 1o giu. 2002 (RU 2002 1489).
+[^112]: Abrogato dalla cifra I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
+[^113]: Abrogato dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^114]: Nuovo testo giusta la cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
+[^115]: Abrogato dalla cifra I dell’O del DEFR dell’8 mar. 2002, con effetto dal 1° giu. 2002 (RU 2002 1489).
+[^116]: Introdotto dalla cifra I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogato dalla cifra I dell’O del DEFR dell’8 mar. 2002, con effetto dal 1o giu. 2002 (RU 2002 1489).
+[^117]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^118]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^119]: Nuovo testo giusta la cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^120]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^121]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^122]: Introdotta dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^123]: Introdotta dalla cifra I dell’O del DEFR del 2 mag. 2005, in vigore dal 10 mag. 2005 (RU 2005 1945).
+[^124]: Introdotta dalla cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^125]: Introdotta dalla cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^126]: Nuovo testo giusta la cifra I dell’O del DEFR del 22 dic. 1999, in vigore dal 1° feb. 2000 (RU 2000 513).
+[^127]: Abrogato dalla cifra I dell’O del DEFR dell’8 mar. 2002, con effetto dal 1o giu. 2002 (RU 2002 1489).
+[^128]: Introdotto dalla cifra I dell’O del DEFR dell’8 mar. 2002 (RU 2002 1489). Abrogato dalla cifra I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
+[^129]: Introdotto dalla cifra I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogato dalla cifra I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
+[^130]: Nuovo testo giusta la cifra I dell’O del DEFR del 7 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2763).
+[^131]: Introdotto dalla cifra I dell’O del DEFR del 22 dic. 1999 (RU 2000 513). Abrogato dalla cifra I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
+[^132]: Introdotto dalla cifra I dell’O del DEFR dell’8 mar. 2002 (RU 2002 1489). Abrogato dalla cifra I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
+[^133]: Introdotto dalla cifra I dell’O del DEFR del 2 nov. 2006 (RU 2006 5179). Abrogato dalla cifra I dell’O del DEFR del 7 giu. 2010, con effetto dal 1° lug. 2010 (RU 2010 2763).
+[^134]: Introdotto dalla cifra I dell’O del DEFR dell’11 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5531).
