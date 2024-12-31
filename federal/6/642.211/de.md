@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Verordnung vom 19. Dezember 1966 über die Verrechnungssteuer (Verrechnungssteuerverordnung, VStV)"
 short: "VStV"
 lang: "de"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20240601/de/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20240601-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20250101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Verrechnungssteuer
 
 (Verrechnungssteuerverordnung, VStV)<sup>[^1]</sup>
 
-vom 19. Dezember 1966 (Stand am 1. Juni 2024)
+vom 19. Dezember 1966 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -197,7 +197,9 @@ Absatz 1 ist nicht anwendbar, wenn:
 
 ###### Art. 15
 
-<sup>1</sup> Obligationen sind auf den Inhaber, an Ordre oder auf den Namen lautende
+<sup>1</sup>
+
+Obligationen sind auf den Inhaber, an Ordre oder auf den Namen lautende:
 
 - a. Anleihensobligationen, mit Einschluss der Partialen von Anleihen, die durch Grundpfand sichergestellt sind, Rententitel, Pfandbriefe, Kassenobligationen, Kassen- und Depositenscheine;
 - b. in einer Mehrzahl ausgegebene wechselähnliche Schuldverschreibungen und andere Diskontopapiere, die zur Unterbringung im Publikum bestimmt sind.
@@ -236,7 +238,9 @@ Die Steuer auf dem Ertrag von Anleihensobligationen, der ihnen von der ESTV für
 
 <sup>1</sup> Die Steuer auf dem Ertrag von Kassenobligationen, Kassen- und Depositenscheinen, wechselähnlichen Schuldverschreibungen und anderen Diskontopapieren, der ihnen von der ESTV für die Steuerabrechnung gleichgestellten Obligationen, Serienschuldbriefe und Seriengülten sowie von Kundenguthaben bei Banken und Sparkassen ist aufgrund der Abrechnung nach amtlichem Formular innert 30 Tagen nach Ablauf des Geschäftsvierteljahres für die in diesem Zeitraum fällig gewordenen Zinsen und sonstigen Erträge unaufgefordert der ESTV zu entrichten.
 
-<sup>2</sup> Um unverhältnismässige Umtriebe zu vermeiden, kann die ESTV eine von Absatz 1 abweichende Art der Steuerabrechnung gestatten oder anordnen; sie kann insbesondere zulassen,
+<sup>2</sup>
+
+Um unverhältnismässige Umtriebe zu vermeiden, kann die ESTV eine von Absatz 1 abweichende Art der Steuerabrechnung gestatten oder anordnen; sie kann insbesondere zulassen:
 
 - a. dass die in den ersten drei Geschäftsvierteljahren fällig gewordenen Steuern annäherungsweise ermittelt werden und über die im ganzen Geschäftsjahr fällig gewordenen Steuern erst nach Ablauf des letzten Geschäftsvierteljahres genau abgerechnet wird;
 - b.[^22] dass in Fällen, wo der Gesamtwert der Obligationen und Kundenguthaben im Sinne von Absatz 1 nicht mehr als 1 000 000 Franken beträgt, über die auf ihren Erträgen fällig gewordenen Steuern nur einmal jährlich abgerechnet wird.
@@ -649,6 +653,16 @@ Die gemäss Artikel 6 Absatz 2 VStG steuerbaren Naturalgewinne aus Lotterien und
 
 <sup>5</sup> Bei Leibrenten und Pensionen sind in der Meldung der ersten Rente der Beginn des Rentenlaufs, der Betrag der Jahresrente und die Fälligkeitsdaten der künftigen Renten anzugeben; eine neue Meldung ist jeweils nur zu erstatten, wenn der Rentenbetrag erhöht wird oder der Anspruchsberechtigte wechselt.
 
+<sup>6</sup>
+
+Bei der Meldung von Leistungen aus Leibrentenversicherungen, die dem Versicherungsvertragsgesetz vom 2. April 1908[^80] unterstehen, muss der Versicherer gesondert ausweisen:
+
+- a. den Zeitpunkt des Vertragsabschlusses des Versicherungsvertrags;
+- b. die Höhe der garantierten Leibrente;
+- c. die Überschussleistungen;
+- d. den Ertragsanteil aus den Überschussleistungen; und
+- [tab] e. den gesamten steuerbaren Ertragsanteil.[^81]
+
 #### 2. Einspruch <br>gegen die Meldung
 
 ###### Art. 48
@@ -699,7 +713,7 @@ Die Steuer auf Versicherungsleistungen, gegen deren Meldung Einspruch erhoben wu
 
 <sup>2</sup> Der Antrag auf Rückerstattung ist auf dem amtlichen Formular der ESTV einzureichen.
 
-<sup>3</sup> …[^80]
+<sup>3</sup> …[^82]
 
 #### 3. Versicherungskassen und Fürsorgeein- richtungen
 
@@ -717,9 +731,9 @@ Die Steuer auf Versicherungsleistungen, gegen deren Meldung Einspruch erhoben wu
 
 ###### Art. 54
 
-<sup>1</sup> Ein Sparverein oder eine Betriebssparkasse im Sinne von Artikel 9 Absatz 2 VStG hat Anspruch auf Rückerstattung der Verrechnungssteuer für Rechnung des Einlegers, wenn dessen Anteil am Bruttoertrag 200 Franken im Kalenderjahr nicht übersteigt. Der Antrag ist bei der ESTV einzureichen.[^81]
+<sup>1</sup> Ein Sparverein oder eine Betriebssparkasse im Sinne von Artikel 9 Absatz 2 VStG hat Anspruch auf Rückerstattung der Verrechnungssteuer für Rechnung des Einlegers, wenn dessen Anteil am Bruttoertrag 200 Franken im Kalenderjahr nicht übersteigt. Der Antrag ist bei der ESTV einzureichen.[^83]
 
-<sup>2</sup> Übersteigt dieser Anteil 200 Franken, so muss der Verein oder die Kasse den Einleger darauf hinweisen, dass dieser die Rückerstattung der Verrechnungssteuer selbst zu beantragen hat und sie nur aufgrund einer Bescheinigung nach Artikel 3 Absatz 2 zurückerhält. Auf Verlangen des Einlegers muss der Verein oder die Kasse die Bescheinigung ausstellen.[^82]
+<sup>2</sup> Übersteigt dieser Anteil 200 Franken, so muss der Verein oder die Kasse den Einleger darauf hinweisen, dass dieser die Rückerstattung der Verrechnungssteuer selbst zu beantragen hat und sie nur aufgrund einer Bescheinigung nach Artikel 3 Absatz 2 zurückerhält. Auf Verlangen des Einlegers muss der Verein oder die Kasse die Bescheinigung ausstellen.[^84]
 
 <sup>3</sup> Um unverhältnismässige Umtriebe zu vermeiden, kann die ESTV unter den von ihr festzulegenden Bedingungen und Auflagen einem Verein oder einer Kasse gestatten, die Rückerstattung der Verrechnungssteuer unbekümmert um die Höhe der Einlegeranteile zu beantragen.
 
@@ -729,7 +743,7 @@ Die Steuer auf Versicherungsleistungen, gegen deren Meldung Einspruch erhoben wu
 
 Gleich den juristischen Personen haben Anspruch auf Rückerstattung der Verrechnungssteuer:
 
-- a.[^83] Gemeinschaftsunternehmen (Baukonsortien und dgl.) und Stockwerkeigentümergemeinschaften (Art. 712*a* ff. Zivilgesetzbuch[^84]) für den auf Teilhaber mit Domizil im Inland entfallenden Anteil, wenn die Verrechnungssteuer von Kapitalerträgen auf Vermögenswerten abgezogen wurde, die ausschliesslich für Zwecke des Gemeinschaftsunternehmens bzw. zur Finanzierung der gemeinsamen Kosten und Lasten der Stockwerkeigentümergemeinschaft eingesetzt werden und sofern dem Rückerstattungsantrag ein Verzeichnis aller Beteiligten (enthaltend Name, Adresse, Wohnsitz und Beteiligungsquote) beigelegt wird;
+- a.[^85] Gemeinschaftsunternehmen (Baukonsortien und dgl.) und Stockwerkeigentümergemeinschaften (Art. 712*a* ff. Zivilgesetzbuch[^86]) für den auf Teilhaber mit Domizil im Inland entfallenden Anteil, wenn die Verrechnungssteuer von Kapitalerträgen auf Vermögenswerten abgezogen wurde, die ausschliesslich für Zwecke des Gemeinschaftsunternehmens bzw. zur Finanzierung der gemeinsamen Kosten und Lasten der Stockwerkeigentümergemeinschaft eingesetzt werden und sofern dem Rückerstattungsantrag ein Verzeichnis aller Beteiligten (enthaltend Name, Adresse, Wohnsitz und Beteiligungsquote) beigelegt wird;
 - b. Personenvereinigungen, die das Recht der Persönlichkeit nicht erlangt haben, aber über eine eigene Organisation verfügen und ausschliesslich oder vorwiegend im Inland tätig sind, wenn die Mitglieder für ihren Anteil am Einkommen und Vermögen der Vereinigung nicht steuerpflichtig sind und für ihren Anteil an den Einkünften der Vereinigung persönlich keinen Rückerstattungsanspruch geltend machen;
 - c. im Inland verwaltete Vermögensmassen, die einem besonderen Zweck gewidmet sind, jedoch das Recht der Persönlichkeit nicht erlangt haben, wenn die Vermögenswerte und ihr Ertrag steuerlich nicht bestimmten Personen zugerechnet werden können.
 
@@ -739,13 +753,13 @@ Gleich den juristischen Personen haben Anspruch auf Rückerstattung der Verrechn
 
 ###### Art. 56
 
-<sup>1</sup> Die dem Bankengesetz vom 8. November 1934[^85] unterstellten Privatbankiers, die ihr Geschäft als Einzelfirma betreiben, haben den Antrag auf Rückerstattung der Verrechnungssteuer, die von Einkünften aus Geschäftsaktiven abgezogen wurde, bei der ESTV einzureichen.
+<sup>1</sup> Die dem Bankengesetz vom 8. November 1934[^87] unterstellten Privatbankiers, die ihr Geschäft als Einzelfirma betreiben, haben den Antrag auf Rückerstattung der Verrechnungssteuer, die von Einkünften aus Geschäftsaktiven abgezogen wurde, bei der ESTV einzureichen.
 
 <sup>2</sup> Auf die von den Einkünften aus Geschäftsaktiven abgezogene Verrechnungssteuer findet die Vorschrift von Artikel 25 VStG über die Verwirkung des Rückerstattungsanspruchs mangels Verbuchung Anwendung.
 
 #### 2. Steuervertretung und Steuernachfolge
 
-###### Art. 57[^86]
+###### Art. 57[^88]
 
 <sup>1</sup> Wer für die mit der Verrechnungssteuer belasteten Einkünfte oder für das Vermögen, woraus diese Einkünfte fliessen, als Inhaberin oder Inhaber der elterlichen Sorge ein Kind in der Steuerpflicht vertritt oder in die Steuerpflicht einer anderen Person eingetreten ist, hat anstelle dieser Person Anspruch auf Rückerstattung der Verrechnungssteuer.
 
@@ -757,15 +771,15 @@ Gleich den juristischen Personen haben Anspruch auf Rückerstattung der Verrechn
 
 ###### Art. 58
 
-<sup>1</sup> Ist eine mit der Verrechnungssteuer belastete Leistung zu Lebzeiten des Erblassers fällig geworden, so steht der Anspruch auf Rückerstattung dieser Steuer an seiner Stelle den Erben zu, ohne Rücksicht auf ihren Wohnsitz oder Aufenthalt.[^87]
+<sup>1</sup> Ist eine mit der Verrechnungssteuer belastete Leistung zu Lebzeiten des Erblassers fällig geworden, so steht der Anspruch auf Rückerstattung dieser Steuer an seiner Stelle den Erben zu, ohne Rücksicht auf ihren Wohnsitz oder Aufenthalt.[^89]
 
-<sup>2</sup> Wird ein der Verrechnungssteuer unterliegender Ertrag eines Erbschaftsgegenstandes nach dem Tode des Erblassers und vor der Teilung der Erbschaft fällig, so steht jedem Erben, soweit er persönlich die Voraussetzungen erfüllt, nach Massgabe seines Anteils[^88]an der Erbschaft ein Anspruch auf Rückerstattung dieser Steuer zu.
+<sup>2</sup> Wird ein der Verrechnungssteuer unterliegender Ertrag eines Erbschaftsgegenstandes nach dem Tode des Erblassers und vor der Teilung der Erbschaft fällig, so steht jedem Erben, soweit er persönlich die Voraussetzungen erfüllt, nach Massgabe seines Anteils[^90]an der Erbschaft ein Anspruch auf Rückerstattung dieser Steuer zu.
 
 <sup>3</sup> Ist nach der kantonalen Steuergesetzgebung eine Erbengemeinschaft als solche verpflichtet, auf den der Verrechnungssteuer unterliegenden Einkünften oder auf dem Vermögen, woraus solche Einkünfte fliessen, Einkommens- oder Vermögenssteuern zu entrichten, so findet Absatz 2 sinngemässe Anwendung.
 
 ##### b. Verfahren
 
-###### Art. 59[^89]
+###### Art. 59[^91]
 
 <sup>1</sup> Ist eine mit der Verrechnungssteuer belastete Leistung zu Lebzeiten des Erblassers fällig geworden, so ist der Antrag auf Rückerstattung dieser Steuer durch alle Erben gemeinsam oder durch deren gemeinsamen Vertreter bei der Steuerbehörde zu stellen, die für die Rückerstattung der Verrechnungssteuer an den Erblasser zuständig war.
 
@@ -773,13 +787,13 @@ Gleich den juristischen Personen haben Anspruch auf Rückerstattung der Verrechn
 
 <sup>3</sup> In den Fällen nach Absatz 2 gibt die für die Rückerstattung der Verrechnungssteuer an den Erblasser zuständige Steuerbehörde der für den Erben zuständigen Steuerbehörde die Namen und Adressen der übrigen Erben und deren Anteile an der Erbschaft bekannt.
 
-#### 4. Mehrheit von Anspruchsberechtigten (Investment- Klub, Geldspiele, Lotterien und Geschicklichkeitsspiele zur Verkaufsförderung, Versicherungsleistung)[^90]
+#### 4. Mehrheit von Anspruchsberechtigten (Investment- Klub, Geldspiele, Lotterien und Geschicklichkeitsspiele zur Verkaufsförderung, Versicherungsleistung)[^92]
 
 ###### Art. 60
 
 <sup>1</sup> Haben sich nicht mehr als 20 Personen vertragsmässig miteinander verbunden, um gemeinsam Anlagen in Wertpapieren zu tätigen und zu verwalten (Investment-Klub), so kann ihnen die ESTV unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung der Verrechnungssteuer, die vom Ertrag der Wertpapiere abgezogen wurde, durch gemeinsamen Antrag beim Bund geltend zu machen.
 
-<sup>2</sup> Haben mehrere Personen durch gemeinsame Teilnahme einen um die Verrechnungssteuer gekürzten Geldspielgewinn oder Gewinn aus einer Lotterie oder einem Geschicklichkeitsspiel zur Verkaufsförderung erzielt, so ist die Rückerstattung von allen Teilnehmenden nach Massgabe ihres Anteils am Gewinn zu beantragen; dem Antrag ist eine vom Inhaber der Originalbescheinigung (Art. 3 Abs. 2) unterzeichnete Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung enthält sowie den Gewinnanteil des Antragstellers nennt. Sind alle Teilnehmenden im gleichen Kanton steuerpflichtig, so kann ihnen die zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung durch gemeinsamen Antrag geltend zu machen.[^91]
+<sup>2</sup> Haben mehrere Personen durch gemeinsame Teilnahme einen um die Verrechnungssteuer gekürzten Geldspielgewinn oder Gewinn aus einer Lotterie oder einem Geschicklichkeitsspiel zur Verkaufsförderung erzielt, so ist die Rückerstattung von allen Teilnehmenden nach Massgabe ihres Anteils am Gewinn zu beantragen; dem Antrag ist eine vom Inhaber der Originalbescheinigung (Art. 3 Abs. 2) unterzeichnete Bescheinigung beizulegen, die alle Angaben der Originalbescheinigung enthält sowie den Gewinnanteil des Antragstellers nennt. Sind alle Teilnehmenden im gleichen Kanton steuerpflichtig, so kann ihnen die zuständige kantonale Behörde unter den von ihr festzulegenden Bedingungen und Auflagen gestatten, die Rückerstattung durch gemeinsamen Antrag geltend zu machen.[^93]
 
 <sup>3</sup> Waren auf eine um die Verrechnungssteuer gekürzte Versicherungsleistung mehrere Personen anspruchsberechtigt, ist aber nur eine Abzugsbescheinigung ausgestellt worden, so kann die Rückerstattung der Steuer nur von demjenigen beantragt werden, der die Abzugsbescheinigung vorlegt.
 
@@ -821,19 +835,19 @@ Wird der Ertrag eines Wertpapiers, das Gegenstand eines an oder ausserhalb der B
 
 ### III. Abschlagsrückerstattungen
 
-#### 1. Voraussetzungen und <br>Verfahren<sup>[^92]</sup>
+#### 1. Voraussetzungen und <br>Verfahren<sup>[^94]</sup>
 
 ###### Art. 65
 
 <sup>1</sup> Macht der Berechtigte glaubhaft, dass sich sein für das ganze Jahr berechneter Rückerstattungsanspruch auf mindestens 4 000 Franken belaufen wird, so gewährt ihm die ESTV auf Antrag Abschlagsrückerstattungen.
 
-<sup>2</sup> …[^93]
+<sup>2</sup> …[^95]
 
 <sup>3</sup> Wer Abschlagsrückerstattungen erhalten hat, ist verpflichtet, innert drei Monaten nach Ablauf des betreffenden Jahres einen vollständigen Rückerstattungsantrag einzureichen und in ihm die erhaltenen Abschlagsrückerstattungen anzugeben.
 
 #### 2. Bemessung
 
-###### Art. 65a[^94]
+###### Art. 65a[^96]
 
 <sup>1</sup> Die Abschlagsrückerstattungen werden jeweils auf das Ende der ersten drei Vierteljahre geleistet und grundsätzlich so bemessen, dass sie annähernd je einem Viertel des voraussichtlichen Rückerstattungsanspruchs des betreffenden Kalender- oder Geschäftsjahres entsprechen.
 
@@ -860,7 +874,7 @@ Die ESTV sorgt für die gleichmässige Handhabung der Bundesvorschriften und erl
 - c. am Verfahren vor der kantonalen Rekurskommission teilzunehmen und Anträge zu stellen;
 - d. ein Begehren um Revision eines rechtskräftig abgeschlossenen Verfahrens zu stellen.
 
-<sup>3</sup> Die ESTV ist zur Beschwerde an das Bundesgericht berechtigt.[^95]
+<sup>3</sup> Die ESTV ist zur Beschwerde an das Bundesgericht berechtigt.[^97]
 
 #### 2. Kantonale Behörden
 
@@ -887,11 +901,11 @@ Die ESTV sorgt für die gleichmässige Handhabung der Bundesvorschriften und erl
 Dem Antrag ist unaufgefordert eine Bescheinigung über den Steuerabzug (Art. 3 Abs. 2) beizulegen, wenn die Steuer, deren Rückerstattung beantragt wird:
 
 - a. aus Geldspielgewinnen oder Gewinnen aus Lotterien und Geschicklichkeitsspielen zur Verkaufsförderung stammt;
-- b. aus dem Ertrag der Anlagen eines Sparvereins oder einer Betriebssparkasse stammt, sofern die Rückerstattung vom Einleger zu beantragen ist (Art. 54 Abs. 2).[^96]
+- b. aus dem Ertrag der Anlagen eines Sparvereins oder einer Betriebssparkasse stammt, sofern die Rückerstattung vom Einleger zu beantragen ist (Art. 54 Abs. 2).[^98]
 
 #### 2. …
 
-###### Art. 69[^97]
+###### Art. 69[^99]
 
 # Dritter Titel: Schlussbestimmung
 
@@ -901,27 +915,27 @@ Dem Antrag ist unaufgefordert eine Bescheinigung über den Steuerabzug (Art. 3 A
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1967 in Kraft.
 
-<sup>2</sup> Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössischen Finanz- und Zolldepartements Nr. 1 a vom 20. November 1944<sup>[^98]</sup>, Nr. 2 vom 30. Juni 1944<sup>[^99]</sup>, Nr. 3 vom 21. Januar 1946<sup>[^100]</sup> und Nr. 4 b vom 19. Dezember 1951<sup>[^101]</sup> über die Verrechnungssteuer sowie vom 31. August 1945<sup>[^102]</sup> über die Sicherung der Steueransprüche bei Versicherungen aufgehoben.
+<sup>2</sup> Auf den gleichen Zeitpunkt sind die Verfügungen des Eidgenössischen Finanz- und Zolldepartements Nr. 1 a vom 20. November 1944<sup>[^100]</sup>, Nr. 2 vom 30. Juni 1944<sup>[^101]</sup>, Nr. 3 vom 21. Januar 1946<sup>[^102]</sup> und Nr. 4 b vom 19. Dezember 1951<sup>[^103]</sup> über die Verrechnungssteuer sowie vom 31. August 1945<sup>[^104]</sup> über die Sicherung der Steueransprüche bei Versicherungen aufgehoben.
 
-# Schlussbestimmungen der Änderung vom 22. November 2000[^103]
+# Schlussbestimmungen der Änderung vom 22. November 2000[^105]
 
 <sup>1</sup> Die geänderten Bestimmungen gelten für die nach dem 31. Dezember 2000 fällig werdenden steuerbaren Leistungen. Artikel 24a gilt für Fälle, in denen die Frist nach Artikel 4a Absatz 2 VStG nach dem 31. Dezember 2000 abläuft.
 
 <sup>2</sup> Die Aufhebung von Artikel 14 Absatz 2 gilt für die nach dem 31. Dezember 2000 neu ausgegebenen Obligationen, Serienschuldbriefe und Seriengülten.
 
-# Übergangsbestimmung zur Änderung vom 15. Oktober 2008[^104]
+# Übergangsbestimmung zur Änderung vom 15. Oktober 2008[^106]
 
 Diese Änderung gilt für die nach dem 31. Dezember 2008 fällig werdenden steuerbaren Leistungen.
 
-# Übergangsbestimmung zur Änderung vom 18. Juni 2010[^105]
+# Übergangsbestimmung zur Änderung vom 18. Juni 2010[^107]
 
 Die geänderten Bestimmungen gelten für die nach dem 31. Juli 2010 fällig werdenden steuerbaren Leistungen.
 
-# Übergangsbestimmung zur Änderung vom 3. Februar 2021[^106]
+# Übergangsbestimmung zur Änderung vom 3. Februar 2021[^108]
 
 Diese Änderung ist auf steuerbare Leistungen anwendbar, die ab dem 1. Januar 2022 fällig werden.
 
-# Übergangsbestimmung zur Änderung vom 4. Mai 2022[^107]
+# Übergangsbestimmung zur Änderung vom 4. Mai 2022[^109]
 
 Auf Gesuche, die beim Inkrafttreten der Änderung vom 4. Mai 2022 hängig sind, ist Artikel 26*a* Absätze 1 und 3 bisherigen Rechts anwendbar.
 
@@ -1004,31 +1018,33 @@ Auf Gesuche, die beim Inkrafttreten der Änderung vom 4. Mai 2022 hängig sind, 
 [^77]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018 (AS 2018 5155). Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 161).
 [^78]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018 (AS 2018 5155). Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 161).
 [^79]: Eingefügt durch Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018 (AS 2018 5155). Fassung gemäss Ziff. I der V vom 10. April 2024, in Kraft seit 1. Juni 2024 (AS 2024 161).
-[^80]: Aufgehoben durch Ziff. I der V vom 3. Febr. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 77).
-[^81]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
-[^82]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
-[^83]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^84]: SR 210
-[^85]: SR 952.0
-[^86]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
-[^87]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
-[^88]: Ausdruck gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
-[^89]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
-[^90]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^91]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^92]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^93]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1.Jan. 2001 (AS 2000 2994).
-[^94]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
-[^95]: Fassung gemäss Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^96]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
-[^97]: Aufgehoben durch Anhang Ziff. 4 der V vom 14. Aug. 2013 über die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
-[^98]: [BS 6 338]
-[^99]: [BS 6 341]
-[^100]: [BS 6 343]
-[^101]: [AS 1951 1274]
-[^102]: [BS 6 348]
-[^103]: AS 2000 2994
-[^104]: AS 2008 5073
-[^105]: AS 2010 2963
-[^106]: AS 2021 77
-[^107]: AS 2022 307
+[^80]: SR 221.229.1
+[^81]: Eingefügt durch Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Jan. 2025 (AS 2023 305).
+[^82]: Aufgehoben durch Ziff. I der V vom 3. Febr. 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 77).
+[^83]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
+[^84]: Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2010 (AS 2009 3471).
+[^85]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^86]: SR 210
+[^87]: SR 952.0
+[^88]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^89]: Fassung gemäss Ziff. I der V vom 9. Juni 2023, in Kraft seit 1. Sept. 2023 (AS 2023 305).
+[^90]: Ausdruck gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
+[^91]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 77).
+[^92]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^93]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^94]: Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^95]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2000, mit Wirkung seit 1.Jan. 2001 (AS 2000 2994).
+[^96]: Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2994).
+[^97]: Fassung gemäss Ziff. II 46 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+[^98]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldspielverordnung vom 7. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 5155).
+[^99]: Aufgehoben durch Anhang Ziff. 4 der V vom 14. Aug. 2013 über die zeitliche Bemessung der direkten Bundessteuer, mit Wirkung seit 1. Jan. 2014 (AS 2013 2773).
+[^100]: [BS 6 338]
+[^101]: [BS 6 341]
+[^102]: [BS 6 343]
+[^103]: [AS 1951 1274]
+[^104]: [BS 6 348]
+[^105]: AS 2000 2994
+[^106]: AS 2008 5073
+[^107]: AS 2010 2963
+[^108]: AS 2021 77
+[^109]: AS 2022 307
