@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.03"
 title: "Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234637/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249915/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31641"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l�
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Contrat-type de travail avec
 salaires minimaux impératifs de
@@ -143,32 +143,32 @@ d'horticulteur ou d'un titre
 équivalent (durée de formation
 équivalente)
 
-5 165,55
+5 198,70
 
-4 768,20
+4 798,80
 
-26,49
+26,66
 
 Personnel qualifié, porteur
 d'un autre CFC ou d'un titre
 équivalent (durée de formation
 équivalente)
 
-4 843,80
+4 875,00
 
-4 471,20
+4 500,00
 
-24,84
+25,00
 
 Personnel qualifié porteur
 d'une AFP, d'un titre
 équivalent (durée de formation
 
-4 793,10
+4 824,30
 
-4 424,40
+4 453,20
 
-24,58
+24,74
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 1 50.03: Contrat-type de travail avec salaires minimaux impératifs de l’économie ...
@@ -179,11 +179,11 @@ ou avec expérience
 professionnelle inférieure à
 4 ans
 
-4 742,40
+4 773,60
 
-4 377,60
+4 406,40
 
-24,32(8)
+24,48(9)
 
 1bis Entre 20 h 00 et 07 h 00, le travailleur perçoit du salaire minimum visé à l'alinéa 1 :
 
@@ -470,6 +470,7 @@ a. : annexe (paragraphe 5)
 20/1b, 20/4, 20/5
 8. n. : (d. : 1/4a-k >> 1/4b-l) 1/4a;
 n.t. : 10/1, 10/8
+9. n.t. : 10/1
 
 17.12.2021
 
@@ -482,5 +483,9 @@ n.t. : 10/1, 10/8
 14.11.2023
 
 01.01.2024
+
+18.11.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 7
