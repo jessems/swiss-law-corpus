@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/242117/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249162/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Legge sul Gran Consiglio (LGC)
-del 8 dicembre 2005 (stato 1 ottobre 2023)
+del 8 dicembre 2005 (stato 1 gennaio 2025)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzione canto nale2);
@@ -193,7 +193,8 @@ Art. 20
 Commissione parlamentare d'inchiesta
 1
 Se si verificano avvenimenti di grande portata nell'amministrazione dello Stato o
-della giustizia, che necessitano di particolari chiarimenti, il Gran Consiglio può, dopo aver udito il Governo risp. le massime autorità giudiziarie, istituire una Commissione parlamentare d'inchiesta.
+della giustizia tali da richiedere particolari chiarimenti, il Gran Consiglio può, dopo
+aver udito il Governo o il Tribunale d'appello, istituire una Commissione parlamentare d'inchiesta. *
 2
 La Commissione parlamentare d'inchiesta accerta le fattispecie e fornisce ulteriori
 criteri di giudizio. Essa riferisce al Gran Consiglio e formula proposte.
@@ -257,13 +258,12 @@ Art. 27
 In generale
 1. Diritto all'informazione e alla visione degli atti
 1
-Per giudicare affari loro attribuiti, le commissioni hanno il diritto di richiedere informazioni utili e, dopo aver udito il Governo, la massima autorità giudiziaria o le
-commissioni di vigilanza sui notai e sugli avvocati, di prendere visione dei necessari
-atti ufficiali.
+Per giudicare affari loro attribuiti, le commissioni hanno il diritto di richiedere informazioni utili e, dopo aver udito il Governo, il Tribunale d'appello o il Tribunale
+della magistratura, di prendere visione dei necessari atti ufficiali. *
 2
-I diritti d'informazione e di verifica, di cui alla presente sezione, nei confronti dei
-tribunali e delle commissioni di vigilanza sui notai e sugli avvocati concernono in
-ogni caso solo questioni inerenti la gestione e l'amministrazione della giustizia.
+I diritti d'informazione e di verifica nei confronti delle autorità giudiziarie previsti
+dalla presente sezione concernono solo questioni inerenti l'amministrazione della
+giustizia. *
 Art. 28
 2. Ulteriori diritti d'informazione
 1
@@ -340,9 +340,7 @@ Commissione di giustizia e sicurezza;
 particolari diritti d'informazione
 1
 Oltre ai diritti generali d'informazione previsti per le commissioni specifiche, dal
-Tribunale cantonale e dal Tribunale amministrativo, nonché dalle commissioni di vigilanza sui notai e sugli avvocati la Commissione di giustizia e sicurezza può, nel
-quadro della sua vigilanza sulla gestione e sull'amministrazione della giustizia e per
-quanto rilevante ai fini dell'adempimento dei suoi compiti, in particolare: *
+Tribunale d'appello nonché dal Tribunale della magistratura la Commissione di giustizia e sicurezza può, nel quadro della sua vigilanza sull'amministrazione della giustizia e per quanto rilevante ai fini dell'adempimento dei suoi compiti, in particolare: *
 a)
 esigere rapporti scritti;
 b)
@@ -387,9 +385,11 @@ Scioglimento
 1. In generale
 1
 Il Governo può sciogliere dal vincolo del segreto d'ufficio per il rilascio di informazioni membri del Governo e persone dell'Amministrazione e può autorizzare costoro
-alla consegna di atti ufficiali sottostanti al segreto d'ufficio. A tale scopo per quanto
-riguarda giudici e persone dell'amministrazione della giustizia sono competenti le
-massime autorità giudiziarie.
+alla consegna di atti ufficiali sottostanti al segreto d'ufficio. *
+2
+Il Tribunale d'appello può liberare i membri delle autorità giudiziarie e delle altre
+autorità soggette alla vigilanza del Tribunale d'appello dal segreto d'ufficio per il rilascio di informazioni o autorizzarli a consegnare atti ufficiali soggetti al segreto
+d'ufficio. *
 Art. 37
 2. Nei confronti di commissioni
 1
@@ -558,7 +558,7 @@ Esso può inoltre infliggere una multa fino a 500 franchi a ricorrenti temerari.
 Art. 56
 Istruzione e presentazione della proposta
 1
-I ricorsi di vigilanza indirizzati al Gran Consiglio contro il Governo vengono istruiti dalla Commissione della gestione, quelli contro il Tribunale cantonale e il Tribunale amministrativo dalla Commissione di giustizia e sicurezza. *
+I ricorsi di vigilanza indirizzati al Gran Consiglio contro il Governo vengono istruiti dalla Commissione della gestione, quelli contro il Tribunale d'appello e il Tribunale della magistratura dalla Commissione di giustizia e sicurezza. *
 2
 La commissione istruente procede a tutti i chiarimenti opportuni e sottopone al
 Gran Consiglio per la successiva sessione un rapporto e una proposta.
@@ -659,6 +659,13 @@ una prevista ordinanza governativa di esecuzione.
 2
 Per quanto possibile, il Governo sottopone il progetto di ordinanza governativa di
 esecuzione per informazione alla Commissione competente.
+Art. 64b *
+Messaggi
+1
+Di norma il Governo motiva i propri decreti mediante messaggi.
+2
+I messaggi che concernono principalmente questioni dell'amministrazione della
+giustizia devono essere elaborati in collaborazione con il Tribunale d'appello.
 
 6.2. RAPPORTI SPECIALI
 Art. 65
@@ -675,6 +682,10 @@ Il Governo sottopone al Gran Consiglio tali rapporti speciali per conoscenza.
 I rapporti speciali devono essere approvati dal Gran Consiglio se ciò è previsto da
 una legge o da un'ordinanza. Esso può anche approvarli solo parzialmente oppure
 negare l'approvazione.
+
+14
+
+170.100
 Art. 66
 Presa di posizione
 1
@@ -684,9 +695,6 @@ su singole parti.
 2
 Il Gran Consiglio prende atto di tali rapporti, approvandoli, rifiutandoli, sotto forma di una dichiarazione oppure senza presa di posizione.
 
-14
-
-170.100
 6.3. RAPPORTI CON L'ESTERNO
 Art. 67
 Informazione
@@ -702,6 +710,43 @@ legislativo.
 2
 Nel corso delle trattative le commissioni offrono consulenza al Governo e possono
 sottoporre proposte riguardo al contenuto delle convenzioni.
+
+6a. Rapporti tra Tribunale d'appello e Gran Consiglio *
+Art. 68a *
+Richieste
+1
+Il Tribunale d'appello può chiedere al Gran Consiglio che incarichi il Governo di
+elaborare un progetto costituzionale o legislativo concernente l'amministrazione della giustizia.
+2
+Il Tribunale d'appello presenta tali richieste al Gran Consiglio tramite il Governo.
+3
+Il Governo non può modificare le richieste del Tribunale d'appello. Esso può formulare osservazioni e richieste divergenti.
+4
+Per il resto la trattazione e la deliberazione relative alla richiesta del Tribunale
+d'appello si conformano alle regole valide per la trattazione di incarichi dei membri
+del Gran Consiglio.
+Art. 68b *
+Partecipazioni a sedute del Gran Consiglio e delle commissioni
+1
+Il presidente del Tribunale d'appello può partecipare a sedute del Gran Consiglio e
+delle sue commissioni:
+a)
+relative ad affari di gestione finanziaria concernenti la giustizia;
+b)
+relative al rapporto di gestione del Tribunale d'appello;
+15
+
+170.100
+c)
+
+relative a modifiche costituzionali o legislative suggerite dal Tribunale
+d'appello;
+d)
+relative a progetti legislativi concernenti principalmente l'amministrazione
+della giustizia.
+2
+Il presidente del Tribunale d'appello ha voto consultivo e può presentare richieste.
+Può farsi accompagnare da persone attive nell'ambito dell'amministrazione della giustizia o da esperti esterni.
 
 7. Disposizioni finali
 Art. 69
@@ -727,20 +772,8 @@ Art. 72
 Abrogazione e modifica del diritto previgente *
 1
 Con l'entrata in vigore della presente legge viene abrogata la legge sulla rappresentanza dei circoli nel Gran Consiglio del Cantone dei Grigioni del 4 giugno 19727).
-
-6)
-7)
-
-CSC 170.140
-AGS 1972, 141 e AGS 1995, 3426
-
-15
-
-170.100
 2 8)
-
 *
-
 Art. 73
 Referendum ed entrata in vigore
 1
@@ -749,11 +782,14 @@ La presente legge è soggetta a referendum facoltativo.
 La presente legge entra in vigore il 1° agosto 2006 fatto salvo il sottostante capoverso 3.
 3
 L'articolo 71 entra in vigore il 1° giugno 2006.
-
+6)
+7)
 8)
 
 16
 
+CSC 170.140
+AGS 1972, 141 e AGS 1995, 3426
 Le modifiche del diritto previgente non vengono indicate.
 
 170.100
@@ -805,6 +841,17 @@ Decisione
 16.02.2021
 16.02.2021
 14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Entrata in vigore
 01.08.2006
@@ -851,7 +898,18 @@ Entrata in vigore
 01.10.2021
 01.10.2021
 01.10.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.10.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elemento
 atto normativo
@@ -898,7 +956,18 @@ Art. 3
 Art. 4
 Art. 5
 Allegato 1
+Art. 20 cpv. 1
+Art. 27 cpv. 1
+Art. 27 cpv. 2
+Art. 34 cpv. 1
+Art. 36 cpv. 1
+Art. 36 cpv. 2
+Art. 56 cpv. 1
 Art. 57 cpv. 1
+Art. 64b
+Titolo 6a.
+Art. 68a
+Art. 68b
 
 Cambiamento
 prima versione
@@ -946,6 +1015,17 @@ abrogazione
 abrogazione
 abrogazione
 modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2006, 4571
@@ -974,6 +1054,17 @@ Rimando AGS
 2021-032
 2021-032
 2021-032
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 2023-008
 
 17
@@ -1005,12 +1096,19 @@ Art. 10 cpv. 2
 Art. 10 cpv. 3
 Art. 12 cpv. 1
 Art. 18 cpv. 4
+Art. 20 cpv. 1
 Art. 24
+Art. 27 cpv. 1
+Art. 27 cpv. 2
 Art. 29 cpv. 4
 Art. 34 cpv. 1
+Art. 34 cpv. 1
+Art. 36 cpv. 1
+Art. 36 cpv. 2
 Art. 44a
 Art. 45
 Art. 52 cpv. 1
+Art. 56 cpv. 1
 Art. 56 cpv. 1
 Art. 56 cpv. 3
 Art. 57 cpv. 1
@@ -1023,6 +1121,10 @@ Art. 63
 Art. 64
 Titolo 6.1.a
 Art. 64a
+Art. 64b
+Titolo 6a.
+Art. 68a
+Art. 68b
 Art. 72
 Art. 72 cpv. 2
 Allegato 1
@@ -1054,13 +1156,20 @@ Decisione
 18.04.2012
 19.04.2016
 18.04.2012
+14.06.2022
 30.08.2007
+14.06.2022
+14.06.2022
 31.08.2006
 20.10.2015
+14.06.2022
+14.06.2022
+14.06.2022
 23.04.2013
 19.10.2006
 31.08.2006
 20.10.2015
+14.06.2022
 31.08.2006
 14.06.2022
 17.10.2006
@@ -1072,6 +1181,10 @@ Decisione
 17.10.2006
 09.12.2020
 09.12.2020
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 18.04.2012
 18.04.2012
 13.01.2015
@@ -1101,13 +1214,20 @@ Entrata in vigore
 01.08.2012
 01.11.2016
 01.08.2012
+01.01.2025
 01.01.2008
+01.01.2025
+01.01.2025
 01.01.2008
 01.01.2017
+01.01.2025
+01.01.2025
+01.01.2025
 28.08.2013
 01.01.2008
 01.01.2007
 01.01.2017
+01.01.2025
 01.01.2007
 01.10.2023
 01.05.2007
@@ -1119,6 +1239,10 @@ Entrata in vigore
 01.05.2007
 01.04.2021
 01.04.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.08.2012
 01.08.2012
 01.01.2016
@@ -1148,11 +1272,18 @@ modifica
 abrogazione
 modifica
 modifica
+modifica
 abrogazione
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 introduzione
+introduzione
 abrogazione
+modifica
 modifica
 modifica
 modifica
@@ -1164,6 +1295,10 @@ abrogazione
 introduzione
 revisione totale
 modifica titolo
+introduzione
+introduzione
+introduzione
+introduzione
 introduzione
 introduzione
 modifica titolo
@@ -1189,13 +1324,24 @@ Rimando AGS
 2015-005
 2021-032
 2016-019
+2023-008
+2023-008
+2023-008
 2006, 4571
 2016-001
+2023-008
+2023-008
+2023-008
 2006, 3309
 2016-001
+2023-008
 2006, 3309
 2023-008
 2021-013
 2021-013
+2023-008
+2023-008
+2023-008
+2023-008
 2015-005
 2021-032
