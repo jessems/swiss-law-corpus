@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/244610/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249499/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Kulturförderungsgesetz
 (KFG)
-vom 15.11.1996 (Stand 01.04.2021)
+vom 15.11.1996 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 und 42 der Kantonsverfassung;
@@ -215,13 +215,13 @@ Finanzierung
 
 Kantonaler Kulturfonds
 
-Der Staat errichtet einen kantonalen Kulturfonds, der finanziert wird durch:
+Der Staat errichtet einen kantonalen Kulturfonds, der gespeist wird durch: *
 
 a)
 
 Vermächtnisse, Schenkungen und weitere Mittel, die ihm zugewiesen
 werden können;
-b) * eine Vermögenserträge.
+b) * …
 Art. 15
 
 Kunst am Bau *
@@ -950,6 +950,8 @@ Erlass
 15.06.2018
 15.06.2018
 15.06.2018
+14.11.2024
+14.11.2024
 
 18
 
@@ -990,6 +992,8 @@ Erlass
 01.04.2021
 01.04.2021
 01.04.2021
+01.01.2025
+01.01.2025
 
 Änderung
 Erstfassung
@@ -1102,6 +1106,11 @@ RO/AGS 2021-048, 2021-049
 Art. 15 Abs. 4
 eingefügt
 RO/AGS 2021-048, 2021-049
+Art. 14 Abs. 1
+geändert
+RO/AGS 2024-147
+Art. 14 Abs. 1, b) aufgehoben
+RO/AGS 2024-147
 
 440.1
 
@@ -1119,6 +1128,8 @@ Art. 1 Abs. 2, a)
 Art. 1 Abs. 2, b)
 Art. 3 Abs. 2
 Art. 6 Abs. 3
+Art. 14 Abs. 1
+Art. 14 Abs. 1, b)
 Art. 14 Abs. 1, b)
 Art. 14 Abs. 1, b)
 Art. 15
@@ -1157,8 +1168,10 @@ Art. 36e
 15.06.2018
 15.06.2018
 15.06.2018
+14.11.2024
 12.03.2014
 10.11.2016
+14.11.2024
 15.06.2018
 15.06.2018
 15.06.2018
@@ -1195,8 +1208,10 @@ Art. 36e
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2025
 01.01.2015
 01.01.2018
+01.01.2025
 01.04.2021
 01.04.2021
 01.04.2021
@@ -1242,9 +1257,13 @@ geändert
 RO/AGS 2019-006, 2019-007
 geändert
 RO/AGS 2019-006, 2019-007
+geändert
+RO/AGS 2024-147
 aufgehoben
 BO/Abl. 15/2014
 wieder in Kraft BO/Abl. 49/2016, 34/2017
+aufgehoben
+RO/AGS 2024-147
 Titel geändert RO/AGS 2021-048, 2021-049
 geändert
 RO/AGS 2021-048, 2021-049

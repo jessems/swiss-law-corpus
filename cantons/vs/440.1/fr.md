@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/244610/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur la promotion de la culture
 (LPrC)
-du 15.11.1996 (état 01.04.2021)
+du 15.11.1996 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 et 42 de la Constitution cantonale;
@@ -218,13 +218,13 @@ Art. 14
 
 Fonds cantonal de la culture
 
-L'Etat crée un fonds cantonal de la culture qui est alimenté par:
+L'Etat crée un fonds cantonal de la culture qui est alimenté par: *
 
 a)
 
 les legs, les dons et toutes les autres ressources qui peuvent lui être
 affectées;
-b) * le produit de la fortune du fonds.
+b) * …
 Art. 15
 
 Intervention artistique sur les constructions *
@@ -1098,6 +1098,13 @@ Art. 15 al. 4
 
 introduit
 
+14.11.2024 01.01.2025
+14.11.2024 01.01.2025
+
+Art. 14 al. 1
+modifié
+Art. 14 al. 1, b) abrogé
+
 Source publication
 RO/AGS 2019-006, 2019007
 RO/AGS 2019-006, 2019007
@@ -1107,6 +1114,8 @@ RO/AGS 2021-048, 2021049
 RO/AGS 2021-048, 2021049
 RO/AGS 2021-048, 2021049
 RO/AGS 2021-048, 2021049
+RO/AGS 2024-147
+RO/AGS 2024-147
 
 19
 
@@ -1144,11 +1153,18 @@ Art. 6 al. 3
 15.06.2018 01.01.2019
 modifié
 RO/AGS 2019-006, 2019007
+Art. 14 al. 1
+14.11.2024 01.01.2025
+modifié
+RO/AGS 2024-147
 Art. 14 al. 1, b) 12.03.2014 01.01.2015
 abrogé
 BO/Abl. 15/2014
 Art. 14 al. 1, b) 10.11.2016 01.01.2018
 remis en vigueur BO/Abl. 49/2016, 34/2017
+Art. 14 al. 1, b) 14.11.2024 01.01.2025
+abrogé
+RO/AGS 2024-147
 Art. 15
 15.06.2018 01.04.2021
 titre modifié
@@ -1213,20 +1229,22 @@ Art. 20 al. 4
 15.06.2018 01.01.2019
 introduit
 RO/AGS 2019-006, 2019007
-Art. 20 al. 5
-15.06.2018 01.01.2019
-introduit
-RO/AGS 2019-006, 2019007
 
 20
 
 440.1
 Elément
-Art. 20a
+Art. 20 al. 5
 
 Adoption
 Entrée en vigueur Modification
 15.06.2018 01.01.2019
+introduit
+
+Art. 20a
+
+15.06.2018 01.01.2019
+
 introduit
 
 Art. 20b
@@ -1286,6 +1304,7 @@ introduit
 01.01.2018
 
 Source publication
+RO/AGS 2019-006, 2019007
 RO/AGS 2019-006, 2019007
 RO/AGS 2019-006, 2019007
 RO/AGS 2019-006, 2019007
