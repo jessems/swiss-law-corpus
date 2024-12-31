@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Ordinanza del 6 marzo 2000 concernente una tassa sul traffico pesante commisurata alle prestazioni (Ordinanza sul traffico pesante, OTTP)"
 short: "OTTP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2000-192-20220101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2000-192-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente una tassa sul traffico pesante <br>commisurata alle pre
 
 (Ordinanza sul traffico pesante, OTTP)
 
-del 6 marzo 2000 (Stato 1° gennaio 2022)
+del 6 marzo 2000 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -113,7 +113,7 @@ Sui veicoli immatricolati provvisoriamente, destinati all’esportazione, è ris
 
 ###### Art. 5 Competenze
 
-<sup>1</sup> Sempre che l’ordinanza non disponga altrimenti, la sua esecuzione incombe
+Sempre che l’ordinanza non disponga altrimenti, la sua esecuzione incombe
 
 - a.
   l’UDSC per:
@@ -243,9 +243,9 @@ Per le combinazioni di due veicoli esteri equipaggiati con un apparecchio di ril
 
 Per i veicoli assoggettati, la tassa per chilometro percorso e per tonnellata determinante ammonta a:
 
-- a. 3,10 centesimi per la categoria di tassa 1;
-- b. 2,69 centesimi per la categoria di tassa 2;
-- c. 2,28 centesimi per la categoria di tassa 3.[^39]
+- a. 3,26 centesimi per la categoria di tassa 1;
+- b. 2,82 centesimi per la categoria di tassa 2;
+- c. 2,39 centesimi per la categoria di tassa 3.[^39]
 
 <sup>2</sup> Per l’assegnazione alle categorie di tassa fa stato l’allegato 1. Se non può essere comprovata l’appartenenza d’un veicolo alla categoria di tassa[^40] 2 o 3, si applicherà la categoria di tassa 1.
 
@@ -917,12 +917,13 @@ I regolamenti UNECE possono essere consultati e ottenuti presso lʼufficio indic
   - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga A o emendamento 04, valori limite fissati alla riga A (compresi motori a gas)
   - – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga A
 - – EURO IV / EURO 4
-- Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
-- – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B1 (compresi motori a gas)
-- – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga B
-- – Direttiva 2005/55/CE nella versione della direttiva 2005/78/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2006/51/CE, valori limite fissati alla riga B1
-- – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B1 o emendamento 04, valori limite fissati alla riga B1 (compresi motori a gas) o emendamento 05, valori limite fissati alla riga B1
-- – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga B
+-
+  Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
+  - – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B1 (compresi motori a gas)
+  - – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga B
+  - – Direttiva 2005/55/CE nella versione della direttiva 2005/78/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2006/51/CE, valori limite fissati alla riga B1
+  - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B1 o emendamento 04, valori limite fissati alla riga B1 (compresi motori a gas) o emendamento 05, valori limite fissati alla riga B1
+  - – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga B
 - – EURO V / EURO 5
 -
   Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
@@ -966,12 +967,13 @@ I regolamenti UNECE possono essere consultati e ottenuti presso lʼufficio indic
   - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga A o emendamento 04, valori limite fissati alla riga A
   - – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga A
 - – EURO IV / EURO 4
-- Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
-- – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga B
-- – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B1
-- – Direttiva 2005/55/CE nella versione della direttiva 2005/78/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2006/51/CE, valori limite fissati alla riga B1
-- – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga B
-- – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B1 o emendamento 04, valori limite fissati alla riga B1 o emendamento 05, valori limite fissati alla riga B1
+-
+  Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
+  - – Direttiva 70/220/CEE nella versione della direttiva 98/69/CE, valori limite fissati alla riga B
+  - – Direttiva 88/77/CEE nella versione della direttiva 1999/96/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2001/27/CE, valori limite fissati alla riga B1
+  - – Direttiva 2005/55/CE nella versione della direttiva 2005/78/CE, valori limite fissati alla riga B1 o nella versione della direttiva 2006/51/CE, valori limite fissati alla riga B1
+  - – Regolamento UNECE n. 83, emendamento 05, valori limite fissati alla riga B
+  - – Regolamento UNECE n. 49, emendamento 03, valori limite fissati alla riga B1 o emendamento 04, valori limite fissati alla riga B1 o emendamento 05, valori limite fissati alla riga B1
 - – EURO V / EURO 5
 -
   Le prescrizioni determinanti sui gas di scarico sono elencate di seguito:
@@ -1096,7 +1098,7 @@ Modello di calcolo per la quota preliminare (13,5 %)
 | GE | 0,0 | 0 | 0 |
 | JU | 1,2 | 162 | 2 |
 | Totale | 100 | 13 500 | 55 |
-| * Esempio di calcolo |  |  |  |
+| * Esempio di calcolo0+– |  |  |  |
 
 Allegato 4
 
@@ -1176,7 +1178,7 @@ Modello di calcolo per la quota rimanente (76,5 %)
 [^36]: Introdotto dal n. I dell’O del 27 gen. 2016, in vigore dal 1° mar. 2016 (RU 2016 513).
 [^37]: Introdotto dal n. I dell’O del 9 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1521).
 [^38]: Nuovo testo giusta il n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
-[^39]: Nuovo testo giusta il n. I dell’O del 1° giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3423).
+[^39]: Nuovo testo giusta il n. I dell’O del 29 nov 2023, in vigore dal 1° gen. 2025 (RU 2023 803).
 [^40]: Nuova espr. giusta il n. I dell’O del 23 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5947).
 [^41]: RS 741.41
 [^42]: RS 741.412

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/192"
 title: "Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (Schwerverkehrsabgabeverordnung, SVAV)"
 short: "SVAV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2000-192-20220101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/192/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2000-192-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über eine leistungsabhängige Schwerverkehrsabgabe
 
 (Schwerverkehrsabgabeverordnung, SVAV)
 
-vom 6. März 2000 (Stand am 1. Januar 2022)
+vom 6. März 2000 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -242,9 +242,9 @@ Bei Kombinationen zweier ausländischer Fahrzeuge, die nach Artikel 26*a* mit ei
 
 Für Fahrzeuge, die der leistungsabhängigen Abgabe unterliegen, beträgt die Abgabe pro gefahrenen Kilometer und Tonne massgebendes Gewicht:
 
-- a. 3,10 Rappen für die Abgabekategorie 1;
-- b. 2,69 Rappen für die Abgabekategorie 2;
-- c. 2,28 Rappen für die Abgabekategorie 3.[^40]
+- a. 3,26 Rappen für die Abgabekategorie 1;
+- b. 2,82 Rappen für die Abgabekategorie 2;
+- c. 2,39 Rappen für die Abgabekategorie 3.[^40]
 
 <sup>2</sup> Für die Einteilung in die Abgabekategorien ist Anhang 1 massgebend. Kann die Zugehörigkeit eines Fahrzeugs zur Abgabekategorie 2 oder 3 nicht nachgewiesen werden, so ist die Abgabekategorie 1 anwendbar.
 
@@ -1178,7 +1178,7 @@ Berechnungsmodell für den verbleibenden Anteil (76,5 %)
 [^37]: Eingefügt durch Ziff. I der V vom 27. Jan. 2016, in Kraft seit 1. März 2016 (AS 2016 513).
 [^38]: Eingefügt durch Ziff. I der V vom 9. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1521).
 [^39]: Fassung gemäss Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 3423).
-[^40]: Fassung gemäss Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 3423).
+[^40]: Fassung gemäss Ziff. I der V vom 29. Nov. 2023, in Kraft seit 1. Jan. 2025 (AS 2023 803).
 [^41]: SR 741.41
 [^42]: SR 741.412
 [^43]: Eingefügt durch Ziff. I der V vom 1. Juni 2012, in Kraft seit 1. Juli 2012 (AS 2012 3423).
