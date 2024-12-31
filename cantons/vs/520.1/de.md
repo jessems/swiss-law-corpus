@@ -3,2121 +3,752 @@ jurisdiction: "VS"
 number: "520.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244545/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.1/versions/3434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19310"
-format: "pdf"
+format: "lexwork"
 ---
 
 520.1
 
-Ausführungsgesetz zur Bundesgesetzgebung
-über den Zivilschutz *
+Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz \*
+
 (AGZSG)
-vom 10.09.2010 (Stand 01.01.2024)
+
+vom 10.09.2010 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen das Bundesgesetz über den Bevölkerungsschutz und über den
-Zivilschutz vom 20. Dezember 2019 (BZG);
+
+eingesehen das Bundesgesetz über den Bevölkerungsschutz und über den Zivilschutz vom 20. Dezember 2019 (BZG);
+
 eingesehen die Artikel 31 und 42 Absatz 1 und 2 der Kantonsverfassung;
-auf Antrag des Staatsrates, *
+
+auf Antrag des Staatsrates, \*
+
 verordnet:
 
-1 Allgemeine Bestimmungen und zuständige Behörden
-Art. 1
-1
+# 1 Allgemeine Bestimmungen und zuständige Behörden
 
-Zweck
+###### Art. 1 Zweck
 
-Das vorliegende Gesetz hat zum Ziel:
+<sup>1</sup> Das vorliegende Gesetz hat zum Ziel:
 
-a)
-b)
-c)
-d)
+- a) die Bundesvorschriften im Bereich des Zivilschutzes anzuwenden;
+- b) eine gerechte und angemessene Verteilung der Mittel auf Kantonsebene zu gewährleisten;
+- c) einen optimalen und einheitlichen Vorbereitungsstand des Zivilschutzes auf Kantonsebene zu garantieren;
+- d) einen effizienten und koordinierten Gebrauch der Einsatzmittel des Zivilschutzes zu garantieren.
 
-die Bundesvorschriften im Bereich des Zivilschutzes anzuwenden;
-eine gerechte und angemessene Verteilung der Mittel auf Kantonsebene zu gewährleisten;
-einen optimalen und einheitlichen Vorbereitungsstand des Zivilschutzes auf Kantonsebene zu garantieren;
-einen effizienten und koordinierten Gebrauch der Einsatzmittel des Zivilschutzes zu garantieren.
+###### Art. 2 Anwendungsbereich
 
-Art. 2
+<sup>1</sup> Unter Vorbehalt des Bundesrechts regelt das vorliegende Gesetz insbesondere die Organisation, die Führung, den Einsatz und die Ausbildung, die Erstellung und die Verwaltung der Schutzbauten, die Verwaltung des Materials sowie die Finanzierung des Zivilschutzes. \*
 
-Anwendungsbereich
+<sup>2</sup> Die Organisation des Rettungswesens und des Bevölkerungsschutzes werden vom vorliegenden Gesetz nicht behandelt.
 
-Unter Vorbehalt des Bundesrechts regelt das vorliegende Gesetz insbesondere die Organisation, die Führung, den Einsatz und die Ausbildung, die
-Erstellung und die Verwaltung der Schutzbauten, die Verwaltung des Materials sowie die Finanzierung des Zivilschutzes. *
-1
+<sup>3</sup> Vorbehalten bleiben das Gesetz über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen sowie die Gesetzgebung über den Kulturgüterschutz. \*
 
-Die Organisation des Rettungswesens und des Bevölkerungsschutzes werden vom vorliegenden Gesetz nicht behandelt.
-2
+###### Art. 3 Organisation des Zivilschutzes \*
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Der Zivilschutz ist eine kantonale Organisation. \*
 
-1
+<sup>2</sup> … \*
 
-520.1
-Vorbehalten bleiben das Gesetz über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen sowie die Gesetzgebung über den Kulturgüterschutz. *
-3
+<sup>3</sup> … \*
 
-Art. 3
+###### Art. 4 Grundsatz der Gleichstellung
 
-Organisation des Zivilschutzes *
+<sup>1</sup> Jede im vorliegenden Gesetz benutzte Bezeichnung einer Person, eines Status, einer Funktion oder eines Berufs wird für Frau und Mann im gleichen Sinne verwendet.
 
-1
+###### Art. 5 Staatsrat
 
-Der Zivilschutz ist eine kantonale Organisation. *
+<sup>1</sup> Der Staatsrat übt im Kanton die Führung, die Koordination und die Aufsicht des Zivilschutzes aus.
 
-2
+<sup>2</sup> Er übernimmt sämtliche Aufgaben und Kompetenzen, die von der Bundesgesetzgebung dem Kanton übertragen und die nicht ausdrücklich den Gemeinden zugewiesen werden.
 
-…*
+<sup>3</sup> Er ist für den Abschluss von Vereinbarungen mit anderen Kantonen zuständig. Er entscheidet über die Beteiligung oder Zusammenarbeit mit öffentlichen oder privaten Organisationen.
 
-3
+<sup>4</sup> Wird eine im vorliegenden Gesetz vorgesehene Massnahme nicht erfüllt, so nimmt der Staatsrat diese auf Kosten des Säumigen vor.
 
-…*
+###### Art. 6 Departement und Dienststelle
 
-Art. 4
+<sup>1</sup> Das für die Sicherheit zuständige Departement (nachstehend: das Departement) verwirklicht und koordiniert die kantonale Zivilschutzpolitik.
 
-Grundsatz der Gleichstellung
+<sup>2</sup> Es wird mit dem Vollzug der eidgenössischen und kantonalen Gesetzgebung beauftragt.
 
-Jede im vorliegenden Gesetz benutzte Bezeichnung einer Person, eines
-Status, einer Funktion oder eines Berufs wird für Frau und Mann im gleichen
-Sinne verwendet.
-1
+<sup>3</sup> Im Vollzug seiner Aufgaben verfügt das Departement über die für den Zivilschutz zuständige Dienststelle (nachstehend: die Dienststelle) und über das ständige kantonale Führungsorgan, das in Anwendung des Gesetzes über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen bezeichnet wird. \*
 
-Art. 5
+###### Art. 7 Gemeinden \*
 
-Staatsrat
+<sup>1</sup> Die Gemeinden übernehmen im Bereich des Zivilschutzes sämtliche Aufgaben und Kompetenzen, die ihnen durch die Bundesgesetzgebung über den Zivilschutz und durch das vorliegende Gesetz übertragen werden. \*
 
-Der Staatsrat übt im Kanton die Führung, die Koordination und die Aufsicht
-des Zivilschutzes aus.
-1
+<sup>2</sup> Sie stellen der Dienststelle alle nötigen Daten zur Führung des Zivilschutzes kostenlos zur Verfügung. \*
 
-Er übernimmt sämtliche Aufgaben und Kompetenzen, die von der Bundesgesetzgebung dem Kanton übertragen und die nicht ausdrücklich den
-Gemeinden zugewiesen werden.
-2
+###### Art. 8 Geografische Organisation \*
 
-Er ist für den Abschluss von Vereinbarungen mit anderen Kantonen zuständig. Er entscheidet über die Beteiligung oder Zusammenarbeit mit öffentlichen oder privaten Organisationen.
-3
+<sup>1</sup> Der Zivilschutz ist gebietsmässig in folgende Kreise aufgeteilt: \*
 
-Wird eine im vorliegenden Gesetz vorgesehene Massnahme nicht erfüllt,
-so nimmt der Staatsrat diese auf Kosten des Säumigen vor.
-4
+- a) \* Kreis Oberwallis;
+- b) \* Kreis Mittelwallis;
+- c) \* Kreis Unterwallis.
 
-Art. 6
+<sup>2</sup> Die Standorte der Kreise sind in der Verordnung festgelegt. \*
 
-Departement und Dienststelle
+<sup>3</sup> … \*
 
-Das für die Sicherheit zuständige Departement (nachstehend: das Departement) verwirklicht und koordiniert die kantonale Zivilschutzpolitik.
-1
+<sup>4</sup> Jeder Kreis ist in Einsatzzonen unterteilt, deren territoriale Grenzen unter Einbezug der geografischen Gegebenheiten durch einen Beschluss des Staatsrats festgelegt werden. \*
 
-Es wird mit dem Vollzug der eidgenössischen und kantonalen Gesetzgebung beauftragt.
-2
+<sup>5</sup> … \*
 
-2
+<sup>6</sup> … \*
 
-520.1
-Im Vollzug seiner Aufgaben verfügt das Departement über die für den Zivilschutz zuständige Dienststelle (nachstehend: die Dienststelle) und über das
-ständige kantonale Führungsorgan, das in Anwendung des Gesetzes über
-den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen bezeichnet wird. *
-3
+###### Art. 9 \* …
 
-Art. 7
+###### Art. 10 Kantonale Kommission \*
 
-Gemeinden *
+<sup>1</sup> Auf Vorschlag der zum Gebiet der einzelnen Kreise gehörenden Gemeinden, die zu Beginn der Verwaltungsperiode angehört werden, ernennt der Staatsrat eine kantonale Kommission, die mit der Prüfung von wichtigen Problemen und Lösungen in Bezug auf die Zielsetzung des vorliegenden Gesetzes beauftragt ist. \*
 
-Die Gemeinden übernehmen im Bereich des Zivilschutzes sämtliche Aufgaben und Kompetenzen, die ihnen durch die Bundesgesetzgebung über
-den Zivilschutz und durch das vorliegende Gesetz übertragen werden. *
-1
+<sup>2</sup> Die Kommission setzt sich aus drei Vertretern pro Kreis und zwei Vertretern der Dienststelle zusammen. \*
 
-Sie stellen der Dienststelle alle nötigen Daten zur Führung des Zivilschutzes kostenlos zur Verfügung. *
-2
+<sup>3</sup> Der Staatsrat regelt in einer Verordnung die Modalitäten der Nomination, die Zusammensetzung und die Kompetenzen der Kommission.
 
-Art. 8
-1
+# 2 Personal des Zivilschutzes
 
-Geografische Organisation *
+###### Art. 11 Rekrutierung und Zuteilung der Dienstpflichtigen
 
-Der Zivilschutz ist gebietsmässig in folgende Kreise aufgeteilt: *
+<sup>1</sup> Die Dienststelle ist als Organisationseinheit damit beauftragt, mit dem Bund die Rekrutierung und Einteilung der Dienstpflichtigen zu koordinieren. \*
 
-a) * Kreis Oberwallis;
-b) * Kreis Mittelwallis;
-c) * Kreis Unterwallis.
-2
+<sup>2</sup> Die als diensttauglich erklärten Personen, welche die Grundausbildung erhalten haben, stehen grundsätzlich ihrem Kreis zur Verfügung. \*
 
-Die Standorte der Kreise sind in der Verordnung festgelegt. *
+<sup>3</sup> Aus Gründen des Bestandes kann ein Dienstpflichtiger einem anderen Kreis im Kanton oder, mit dessen Einverständnis, einem anderen Kanton zugeteilt werden. \*
 
-3
+<sup>4</sup> Die Bundesgesetzgebung regelt die Bedingungen der Einteilung in die Personalreserve. \*
 
-…*
+###### Art. 12 Freiwilliger Schutzdienst
 
-Jeder Kreis ist in Einsatzzonen unterteilt, deren territoriale Grenzen unter
-Einbezug der geografischen Gegebenheiten durch einen Beschluss des
-Staatsrats festgelegt werden. *
-4
+<sup>1</sup> Der Staatsrat regelt in einer Verordnung das Aufnahmeverfahren und die obere Altersgrenze für die Freiwilligen, welche die Grundsätze der Gesetzgebung im Bereich des Schutzes gegen Feuer und Naturelemente berücksichtigt.
 
-5
+###### Art. 13 Vorzeitige Entlassung
 
-…*
+<sup>1</sup> Die Dienststelle entscheidet über die Gesuche um vorzeitige Entlassung aus der Zivildienstpflicht zugunsten einer Partnerorganisation im Bevölkerungsschutz unter folgenden Bedingungen:
 
-6
+- a) die vorgesehene Tätigkeit kann nicht anders erfüllt oder die betroffene Funktion kann nicht durch eine andere Person ausgeübt werden;
+- b) \* der Dienstpflichtige gibt sein Einverständnis.
 
-…*
+<sup>2</sup> Die von den Partnerorganisationen nicht mehr benötigten Personen werden wieder in den Zivilschutz integriert.
 
-Art. 9 *
+<sup>3</sup> Der Staatsrat regelt in einer Verordnung das Verfahren der vorzeitigen Entlassung.
 
-…
+###### Art. 14 Entlassung
 
-Art. 10
+<sup>1</sup> Die Dienststelle entlässt die Personen, welche ihre Dienstpflicht erfüllt haben.
 
-Kantonale Kommission *
+###### Art. 15 Führung des Personals und Verwaltung der Zivilschutzdienste
 
-Auf Vorschlag der zum Gebiet der einzelnen Kreise gehörenden Gemeinden, die zu Beginn der Verwaltungsperiode angehört werden, ernennt der
-Staatsrat eine kantonale Kommission, die mit der Prüfung von wichtigen
-Problemen und Lösungen in Bezug auf die Zielsetzung des vorliegenden
-Gesetzes beauftragt ist. *
-1
+<sup>1</sup> Die für das Aufgebot zuständige Behörde entscheidet über die Dienstverschiebungs- und Urlaubsgesuche.
 
-3
+<sup>2</sup> Der Staatsrat regelt in einer Verordnung die Bedingungen und Modalitäten über die Dienstverschiebungs- und Urlaubsbewilligungen.
 
-520.1
-Die Kommission setzt sich aus drei Vertretern pro Kreis und zwei Vertretern der Dienststelle zusammen. *
-2
+<sup>3</sup> Er erlässt in einem Reglement die Grundsätze, die im ganzen Kanton für die Verwaltung während des Zivilschutzdienstes anwendbar sind.
 
-Der Staatsrat regelt in einer Verordnung die Modalitäten der Nomination,
-die Zusammensetzung und die Kompetenzen der Kommission.
-3
+# 3 Aufgebot für Einsätze und Kontrollführung
 
-2 Personal des Zivilschutzes
-Art. 11
+###### Art. 16 Aufgebot für Einsätze in der normalen Lage
 
-Rekrutierung und Zuteilung der Dienstpflichtigen
+<sup>1</sup> In der normalen Lage können die Dienstpflichtigen von ihrem Kreiskommando insbesondere für Instandstellungsarbeiten nach einer Katastrophe und für Einsätze zugunsten der Gemeinschaft aufgeboten werden. \*
 
-Die Dienststelle ist als Organisationseinheit damit beauftragt, mit dem
-Bund die Rekrutierung und Einteilung der Dienstpflichtigen zu koordinieren. *
-1
+<sup>2</sup> … \*
 
-Die als diensttauglich erklärten Personen, welche die Grundausbildung erhalten haben, stehen grundsätzlich ihrem Kreis zur Verfügung. *
-2
+<sup>3</sup> Bezüglich der Unterstützung von Ersteinsatzelementen können gewisse Elemente des Zivilschutzes, insbesondere die Schnelleinsatzgruppen, vom betroffenen Kreiskommando direkt bereitgestellt werden. \*
 
-Aus Gründen des Bestandes kann ein Dienstpflichtiger einem anderen
-Kreis im Kanton oder, mit dessen Einverständnis, einem anderen Kanton zugeteilt werden. *
-3
+<sup>4</sup> Die Dienststelle kann alle oder einen Teil der Zivilschutzelemente des Kantons einem eingesetzten Kreis zur Unterstützung zur Verfügung stellen. \*
 
-Die Bundesgesetzgebung regelt die Bedingungen der Einteilung in die Personalreserve. *
-4
+###### Art. 17 Aufgebot in besonderer oder ausserordentlicher Lage
 
-Art. 12
+<sup>1</sup> Im Falle von besonderen oder ausserordentlichen Lagen werden die Dienstpflichtigen der Kreise wie folgt aufgeboten: \*
 
-Freiwilliger Schutzdienst
+- a) durch die Dienststelle nach Entscheid des Departementvorstehers bei Einsätzen in anderen Kantonen;
+- b) \* durch das Kreiskommando bei Einsätzen auf dem ihm zugeteilten Gebiet;
+- c) \* durch die Dienststelle oder an deren Stelle durch das kantonale Führungsorgan bei Einsätzen auf dem übrigen Kantonsgebiet.
 
-Der Staatsrat regelt in einer Verordnung das Aufnahmeverfahren und die
-obere Altersgrenze für die Freiwilligen, welche die Grundsätze der Gesetzgebung im Bereich des Schutzes gegen Feuer und Naturelemente berücksichtigt.
-1
+<sup>2</sup> Ist es dringlich oder können die in Absatz 1 angeführten Organe nicht erreicht werden, ergreifen die Dienststelle oder das kantonale Führungsorgan die durch die Umstände erforderlichen vorsorglichen Massnahmen.
 
-Art. 13
+<sup>3</sup> Der Staatsrat regelt in einer Verordnung die Modalitäten über den Einsatz und die Mobilisierung des Zivilschutzes.
 
-Vorzeitige Entlassung
+<sup>4</sup> Im Übrigen kommt das Gesetz über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen zur Anwendung. \*
 
-Die Dienststelle entscheidet über die Gesuche um vorzeitige Entlassung
-aus der Zivildienstpflicht zugunsten einer Partnerorganisation im Bevölkerungsschutz unter folgenden Bedingungen:
-1
+###### Art. 18 Einsätze zugunsten der Gemeinschaft
 
-a)
+<sup>1</sup> Einsätze zugunsten der Gemeinschaft sind der Bewilligungspflicht unterstellt.
 
-die vorgesehene Tätigkeit kann nicht anders erfüllt oder die betroffene
-Funktion kann nicht durch eine andere Person ausgeübt werden;
-b) * der Dienstpflichtige gibt sein Einverständnis.
-Die von den Partnerorganisationen nicht mehr benötigten Personen werden wieder in den Zivilschutz integriert.
-2
+<sup>2</sup> Grundsätzlich können bezüglich der Einsätze zugunsten der Gemeinschaft, welche keinen direkten Zusammenhang mit der Ausbildung oder einem Wiederholungskurs haben, nur öffentliche Anlässe von kantonaler, nationaler oder internationaler Bedeutung bewilligt werden.
 
-Der Staatsrat regelt in einer Verordnung das Verfahren der vorzeitigen Entlassung.
-3
+<sup>3</sup> Die Dienststelle erteilt auf kommunaler und kantonaler Ebene die notwendigen Bewilligungen und entscheidet über die Aufteilung der Kosten. \*
 
-4
+<sup>4</sup> Die Dienststelle ist bei Einsätzen von kantonaler, nationaler oder internationaler Bedeutung zugunsten der Gemeinschaft für das Aufgebot der Dienstpflichtigen der Kreise zuständig. \*
 
-520.1
-Art. 14
+<sup>5</sup> … \*
 
-Entlassung
+###### Art. 19 Einrückungspflicht
 
-Die Dienststelle entlässt die Personen, welche ihre Dienstpflicht erfüllt haben.
-1
+<sup>1</sup> Die Dienstpflichtigen sind gehalten, gemäss den Weisungen der Aufgebotsbehörde in den Dienst einzurücken. \*
 
-Art. 15
+<sup>2</sup> Die Arbeitgeber sind gehalten, die Dienstpflichtigen dafür freizustellen.
 
-Führung des Personals und Verwaltung der Zivilschutzdienste
+###### Art. 20 Kontrollführung
 
-Die für das Aufgebot zuständige Behörde entscheidet über die Dienstverschiebungs- und Urlaubsgesuche.
-1
+<sup>1</sup> Die Dienststelle übernimmt mithilfe des Personalinformationssystems der Armee und des Zivilschutzes die Kontrollführung der Dienstpflichtigen. \*
 
-Der Staatsrat regelt in einer Verordnung die Bedingungen und Modalitäten
-über die Dienstverschiebungs- und Urlaubsbewilligungen.
-2
+<sup>2</sup> … \*
 
-Er erlässt in einem Reglement die Grundsätze, die im ganzen Kanton für
-die Verwaltung während des Zivilschutzdienstes anwendbar sind.
-3
+<sup>3</sup> Im Übrigen regelt der Staatsrat das Meldeverfahren in einer Verordnung.
 
-3 Aufgebot für Einsätze und Kontrollführung
-Art. 16
+# 4 Ausbildung
 
-Aufgebot für Einsätze in der normalen Lage
+###### Art. 21 Leitgrundsätze
 
-In der normalen Lage können die Dienstpflichtigen von ihrem Kreiskommando insbesondere für Instandstellungsarbeiten nach einer Katastrophe
-und für Einsätze zugunsten der Gemeinschaft aufgeboten werden. *
-1
+<sup>1</sup> Die Dienststelle sorgt in Anwendung der eidgenössischen Vorschriften für eine einheitliche Grundausbildung aller Dienstpflichtigen sowie für die Aus- und Weiterbildung der Kader und Spezialisten. \*
 
-2
+<sup>2</sup> Gemäss den eidgenössischen und kantonalen Vorschriften sorgen die Kreise mit Wiederholungskursen für die Fortbildung ihrer Dienstpflichtigen. \*
 
-…*
+<sup>3</sup> Die Dienststelle bietet die Personen gemäss Absatz 1 auf; die Kreise bieten ihre Dienstpflichtigen zu den Wiederholungskursen auf. \*
 
-Bezüglich der Unterstützung von Ersteinsatzelementen können gewisse
-Elemente des Zivilschutzes, insbesondere die Schnelleinsatzgruppen, vom
-betroffenen Kreiskommando direkt bereitgestellt werden. *
-3
+<sup>4</sup> Der Staatsrat legt in einer Verordnung die Dauer der Grundausbildung, der Wiederholungskurse und der Weiterbildung fest.
 
-Die Dienststelle kann alle oder einen Teil der Zivilschutzelemente des
-Kantons einem eingesetzten Kreis zur Unterstützung zur Verfügung stellen. *
-4
+<sup>5</sup> Die Dienststelle legt in Form von Richtlinien die Leitgrundsätze der Ausbildung fest, insbesondere den Inhalt der Wiederholungskurse und des Nachholdienstes, der kombinierten Übungen sowie der Weiterbildung.
 
-Art. 17
+###### Art. 22 Jahresprogramm \*
 
-Aufgebot in besonderer oder ausserordentlicher Lage
+<sup>1</sup> Die Dienststelle erstellt jährlich das Programm der Wiederholungskurse. \*
 
-Im Falle von besonderen oder ausserordentlichen Lagen werden die
-Dienstpflichtigen der Kreise wie folgt aufgeboten: *
-1
+# 5 Material \*
 
-a)
+###### Art. 23 Material und persönliche Ausrüstung \*
 
-durch die Dienststelle nach Entscheid des Departementvorstehers bei
-Einsätzen in anderen Kantonen;
-b) * durch das Kreiskommando bei Einsätzen auf dem ihm zugeteilten Gebiet;
+<sup>1</sup> Die Dienststelle gewährleistet den Erwerb der persönlichen Ausrüstung und des Materials für die Hilfe in ordentlichen, besonderen oder ausserordentlichen Lagen. Dabei berücksichtigt sie die schon bestehende Ausrüstung und den Bedarf der Kreise. \*
 
-5
+<sup>2</sup> … \*
 
-520.1
-c) *
+<sup>3</sup> … \*
 
-durch die Dienststelle oder an deren Stelle durch das kantonale Führungsorgan bei Einsätzen auf dem übrigen Kantonsgebiet.
+<sup>4</sup> … \*
 
-Ist es dringlich oder können die in Absatz 1 angeführten Organe nicht erreicht werden, ergreifen die Dienststelle oder das kantonale Führungsorgan
-die durch die Umstände erforderlichen vorsorglichen Massnahmen.
-2
+###### Art. 24 \* …
 
-Der Staatsrat regelt in einer Verordnung die Modalitäten über den Einsatz
-und die Mobilisierung des Zivilschutzes.
-3
+###### Art. 25 \* …
 
-Im Übrigen kommt das Gesetz über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen zur Anwendung. *
-4
+# 6 Schutzanlagen
 
-Art. 18
+###### Art. 26 Baupflicht von Schutzräumen - Grundsatz
 
-Einsätze zugunsten der Gemeinschaft
+<sup>1</sup> Die Baupflicht wird durch die eidgenössische Gesetzgebung geregelt.
 
-Einsätze zugunsten der Gemeinschaft sind der Bewilligungspflicht unterstellt.
-1
+<sup>2</sup> Die Baupflicht gilt als erfüllt, wenn sich der Bauherr am Bau eines Sammelschutzraums beteiligt.
 
-Grundsätzlich können bezüglich der Einsätze zugunsten der Gemeinschaft,
-welche keinen direkten Zusammenhang mit der Ausbildung oder einem Wiederholungskurs haben, nur öffentliche Anlässe von kantonaler, nationaler
-oder internationaler Bedeutung bewilligt werden.
-2
+<sup>3</sup> Die Dienststelle ist für die Bewilligung von Ausnahmen von der Baupflicht von Schutzplätzen zuständig.
 
-Die Dienststelle erteilt auf kommunaler und kantonaler Ebene die notwendigen Bewilligungen und entscheidet über die Aufteilung der Kosten. *
-3
+<sup>4</sup> Sie kann auf das Einziehen des Ersatzbeitrages verzichten, insoweit diese Befugnis bundesrechtlich dem Kanton zusteht, namentlich für abgelegene, nur zeitweise bewohnte Gebäude.
 
-Die Dienststelle ist bei Einsätzen von kantonaler, nationaler oder internationaler Bedeutung zugunsten der Gemeinschaft für das Aufgebot der Dienstpflichtigen der Kreise zuständig. *
-4
+###### Art. 27 Baubewilligung - Ankündigung des Baubeginns
 
-5
+<sup>1</sup> Die Baubewilligung kann erst nach dem Entscheid der Dienststelle über die Baupflicht eines Schutzraums, gegebenenfalls über die Höhe des Ersatzbeitrages oder die Befreiung von der Baupflicht, erteilt werden.
 
-…*
+<sup>2</sup> Für Arbeiten, welche die Pflicht zur Erstellung eines Schutzraums mit sich bringen, kann die Baubewilligung nicht vor der Genehmigung des Schutzraumprojektes durch die Dienststelle, gegebenenfalls vor Abschluss des Verfahrens nach Artikel 28 und 29, erteilt werden.
 
-Art. 19
+<sup>3</sup> Der Entscheid über den Ersatzbeitrag stellt eine Auflage dar, die als Nebenklausel der Baubewilligung getrennt angefochten werden kann.
 
-Einrückungspflicht
+<sup>3<sup>bis</sup></sup> Die Ausstellungsbehörde informiert die Dienststelle über die Baubewilligung. \*
 
-Die Dienstpflichtigen sind gehalten, gemäss den Weisungen der Aufgebotsbehörde in den Dienst einzurücken. *
-1
+<sup>4</sup> Der Inhaber einer Baubewilligung oder sein Vertreter ist verpflichtet, der Dienststelle den Beginn der Bauarbeiten mitzuteilen.
 
-2
+<sup>5</sup> Für denjenigen, der es unterlässt, der Dienststelle den Beginn der Bauarbeiten mitzuteilen, sind die in der kantonalen Baugesetzgebung vorgesehenen Strafbestimmungen analog anwendbar.
 
-Die Arbeitgeber sind gehalten, die Dienstpflichtigen dafür freizustellen.
+###### Art. 28 Private Sammelschutzräume - Grundsätze
 
-Art. 20
+<sup>1</sup> Die Dienststelle ist auf Vorschlag der Gemeinde allein zuständig, die Zusammenlegung von Bauten gemäss Artikel 26 in einen oder mehrere Sammelschutzräume anzuordnen.
 
-Kontrollführung
+<sup>2</sup> Wird die Zusammenlegung von privaten Schutzräumen in Sammelschutzräume beschlossen, bestimmt die Gemeinde nach Rücksprache mit den Eigentümern und nach Einholen der Vormeinung der Dienststelle, wer von den betroffenen Eigentümern oder ob die Gemeinde selbst den Bau erstellt.
 
-Die Dienststelle übernimmt mithilfe des Personalinformationssystems der
-Armee und des Zivilschutzes die Kontrollführung der Dienstpflichtigen. *
-1
+<sup>3</sup> Die Sammelschutzräume müssen spätestens drei Jahre nach Baubeginn des ersten betroffenen Bauprojekts eingerichtet sein. Sicherheiten in der Höhe des Ersatzbeitrags müssen vor Baubeginn jedes Gebäudes geleistet werden.
 
-2
+<sup>4</sup> Die Sicherheiten werden freigegeben, sobald der Sammelschutzraum gemäss den technischen und administrativen Vorschriften erstellt ist und die Arbeiten durch die Kontrollorgane abgenommen sind.
 
-…*
+<sup>5</sup> Errichtet die Gemeinde selbst den Sammelschutzraum, bezahlen die Eigentümer zur Deckung der Baukosten einen sogenannten Einkaufsbeitrag. Dessen Höhe entspricht den Mehrkosten für den Bau der Schutzplätze. \*
 
-3
+<sup>6</sup> Wird der Sammelschutzraum in den Bau eines öffentlichen Schutzraums integriert, sind die beiden Bauteile in der Rechnung getrennt aufzuführen.
 
-Im Übrigen regelt der Staatsrat das Meldeverfahren in einer Verordnung.
+###### Art. 29 Private Sammelschutzräume - Einkauf \*
 
-6
+<sup>1</sup> Der Bau, die Finanzierung, das Eigentum, der Gebrauch, die Ausstattung und der Unterhalt der privaten Sammelschutzräume werden vor Beginn der Arbeiten in einer Vereinbarung geregelt, die von der Dienststelle gutzuheissen ist und die eine ins Grundbuch einzutragende Dienstbarkeit begründet.
 
-520.1
-4 Ausbildung
-Art. 21
+<sup>2</sup> Ist ein Sammelschutzraum in Bezug auf das ihn vorschreibende Bauprogramm oder im Falle einer Verkleinerung des ursprünglichen Bauprojekts überdimensioniert, so dürfen die Eigentümer, unter der Voraussetzung der Zustimmung der Dienststelle, den Einkauf von bestehenden verfügbaren Schutzplätzen oder jedes anderen dinglichen Rechts, das den Zutritt der betroffenen Personen zu den Schutzplätzen des Schutzraums sichert, mit der Gemeinde vereinbaren. \*
 
-Leitgrundsätze
+<sup>3</sup> Eine zugunsten der Gemeinde errichtete und im Grundbuch eingetragene Personaldienstbarkeit stellt die Zuteilung und die Verwendung der Schutzplätze für den Zivilschutz sicher.
 
-Die Dienststelle sorgt in Anwendung der eidgenössischen Vorschriften für
-eine einheitliche Grundausbildung aller Dienstpflichtigen sowie für die Ausund Weiterbildung der Kader und Spezialisten. *
-1
+<sup>4</sup> … \*
 
-Gemäss den eidgenössischen und kantonalen Vorschriften sorgen die
-Kreise mit Wiederholungskursen für die Fortbildung ihrer Dienstpflichtigen. *
-2
+###### Art. 30 Enteignung
 
-Die Dienststelle bietet die Personen gemäss Absatz 1 auf; die Kreise bieten ihre Dienstpflichtigen zu den Wiederholungskursen auf. *
-3
+<sup>1</sup> Bei Enteignungen, die zur Ausführung der Zivilschutzmassnahmen notwendig sind, ist die eidgenössische und kantonale Gesetzgebung über die Enteignung anwendbar.
 
-Der Staatsrat legt in einer Verordnung die Dauer der Grundausbildung, der
-Wiederholungskurse und der Weiterbildung fest.
-4
+###### Art. 31 Ersatzbeitrag - Ansatz
 
-Die Dienststelle legt in Form von Richtlinien die Leitgrundsätze der Ausbildung fest, insbesondere den Inhalt der Wiederholungskurse und des Nachholdienstes, der kombinierten Übungen sowie der Weiterbildung.
-5
+<sup>1</sup> Der Ersatz- oder Einkaufsbeitrag entspricht zumindest dem minimalen Ansatz, den das Bundesrecht festlegt.
 
-Art. 22
-1
+<sup>2</sup> Der Staatsrat ist befugt, diese Beträge mittels Beschluss den diesbezüglichen Vorschriften des Bundes anzupassen.
 
-Jahresprogramm *
+###### Art. 32 Ersatzbeiträge - Allgemeines \*
 
-Die Dienststelle erstellt jährlich das Programm der Wiederholungskurse. *
+<sup>1</sup> Der Ersatzbeitrag wird dem Antragsteller durch die Dienststelle ab Inkrafttreten der Baubewilligung in Rechnung gestellt und einkassiert. \*
 
-5 Material *
-Art. 23
+<sup>2</sup> … \*
 
-Material und persönliche Ausrüstung *
+<sup>3</sup> Der Staatsrat bestimmt regelmässig per Beschluss:
 
-Die Dienststelle gewährleistet den Erwerb der persönlichen Ausrüstung
-und des Materials für die Hilfe in ordentlichen, besonderen oder ausserordentlichen Lagen. Dabei berücksichtigt sie die schon bestehende Ausrüstung und den Bedarf der Kreise. *
-1
+- a) die Höhe der von der Dienststelle erhobenen Gebühr zur Deckung der Inkassokosten der Ersatzbeiträge;
+- b) \* …
 
-2
+<sup>4</sup> … \*
 
-…*
+<sup>5</sup> … \*
 
-3
+<sup>6</sup> … \*
 
-…*
+###### Art. 33 Ersatzbeiträge, Verwendung und Freigabe
 
-4
+<sup>1</sup> Die Ersatzbeiträge dienen in erster Linie der Finanzierung, dem Unterhalt, der Ausstattung und der Modernisierung der öffentlichen Schutzräume und der Modernisierung der privaten Schutzräume der Gemeinden.
 
-…*
+<sup>2</sup> Der Staatsrat beschliesst über die Freigabe der überschüssigen Ersatzbeiträge und über deren Verwendung für andere Zivilschutzmassnahmen.
 
-Art. 24 *
+<sup>3</sup> Die Finanzierung der öffentlichen Schutzräume der Gemeinden wird durch den kantonalen Ersatzbeitragsfonds sichergestellt. \*
 
-…
+- a) \* …
+- b) \* …
 
-Art. 25 *
+<sup>4</sup> Der Staatsrat erlässt in einer Verordnung die Vollzugsbestimmungen, namentlich Verfahrensbestimmungen, und kann für die Ersatzbeiträge eine andere Zweckbestimmung im Rahmen der eidgenössischen Gesetzgebung vorsehen.
 
-…
-7
+###### Art. 34 Kontrolle der privaten Schutzräume \*
 
-520.1
-6 Schutzanlagen
-Art. 26
-1
+<sup>1</sup> Die Abnahmekontrolle der privaten Schutzräume sowie die Organisation der Kontrollen obliegen der Dienststelle, in Zusammenarbeit mit den Gemeinden. \*
 
-Baupflicht von Schutzräumen - Grundsatz
+<sup>2</sup> Die periodische Kontrolle der privaten Schutzräume sowie die Organisation der Kontrollen obliegen der Dienststelle, in Zusammenarbeit mit den Gemeinden. \*
 
-Die Baupflicht wird durch die eidgenössische Gesetzgebung geregelt.
+<sup>3</sup> … \*
 
-Die Baupflicht gilt als erfüllt, wenn sich der Bauherr am Bau eines Sammelschutzraums beteiligt.
-2
+<sup>4</sup> … \*
 
-Die Dienststelle ist für die Bewilligung von Ausnahmen von der Baupflicht
-von Schutzplätzen zuständig.
-3
+###### Art. 35 Schutzanlagen
 
-Sie kann auf das Einziehen des Ersatzbeitrages verzichten, insoweit diese
-Befugnis bundesrechtlich dem Kanton zusteht, namentlich für abgelegene,
-nur zeitweise bewohnte Gebäude.
-4
+<sup>1</sup> Jeder Kreis verfügt über einen Hauptkommandoposten und über dezentralisierte Kommandoposten. \*
 
-Art. 27
+<sup>2</sup> Der Staatsrat beschliesst im Einvernehmen mit dem Bund die Planung der für den Bevölkerungsschutz notwendigen Schutzanlagen.
 
-Baubewilligung - Ankündigung des Baubeginns
+<sup>3</sup> Er bestimmt in einer Verordnung die diesbezüglichen Verfahrensregeln, regelt die Deckung der Unterhaltskosten und legt die Bedingungen für die bevölkerungsschutzfremde Benutzung der Schutzanlagen fest.
 
-Die Baubewilligung kann erst nach dem Entscheid der Dienststelle über die
-Baupflicht eines Schutzraums, gegebenenfalls über die Höhe des Ersatzbeitrages oder die Befreiung von der Baupflicht, erteilt werden.
-1
+###### Art. 36 Ersatzvornahme
 
-Für Arbeiten, welche die Pflicht zur Erstellung eines Schutzraums mit sich
-bringen, kann die Baubewilligung nicht vor der Genehmigung des Schutzraumprojektes durch die Dienststelle, gegebenenfalls vor Abschluss des
-Verfahrens nach Artikel 28 und 29, erteilt werden.
-2
+<sup>1</sup> Im Falle einer Säumnis schreibt die Dienststelle die notwendigen Verbesserungsmassnahmen vor und setzt eine Frist für deren Vollzug.
 
-Der Entscheid über den Ersatzbeitrag stellt eine Auflage dar, die als
-Nebenklausel der Baubewilligung getrennt angefochten werden kann.
-3
+<sup>2</sup> Bleibt die Säumnis nach Ablauf der Frist ganz oder teilweise bestehen, schreitet die Dienststelle gemäss den Bestimmungen der eidgenössischen Gesetzgebung und des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege zur Ersatzvornahme.
 
-Die Ausstellungsbehörde informiert die Dienststelle über die Baubewilligung. *
-3bis
+<sup>3</sup> Der Staat hat für Forderungen und Zinsen aus der Ersatzvornahme gemäss Artikel 5 Absatz 4 ein gesetzliches Pfandrecht, das zu seiner Gültigkeit keiner Eintragung in das Grundbuch bedarf.
 
-Der Inhaber einer Baubewilligung oder sein Vertreter ist verpflichtet, der
-Dienststelle den Beginn der Bauarbeiten mitzuteilen.
-4
+###### Art. 37 Vollzugsbestimmungen
 
-Für denjenigen, der es unterlässt, der Dienststelle den Beginn der Bauarbeiten mitzuteilen, sind die in der kantonalen Baugesetzgebung vorgesehenen Strafbestimmungen analog anwendbar.
-5
+<sup>1</sup> Der Staatsrat erlässt in einer Verordnung die weiteren Bestimmungen über die Schutzbauten und deren Kontrolle. Insbesondere befindet er über die Gründe zur Befreiung des Hauseigentümers von der Schutzraumbaupflicht, über das entsprechende Baubewilligungsverfahren, über die Fragen der Abnahme und des Unterhalts der Schutzräume sowie die Einleitung des Verfahrens zur Ersatzvornahme.
 
-Art. 28
+# 7 Finanzierungsbestimmungen
 
-Private Sammelschutzräume - Grundsätze
+###### Art. 38 \* …
 
-Die Dienststelle ist auf Vorschlag der Gemeinde allein zuständig, die Zusammenlegung von Bauten gemäss Artikel 26 in einen oder mehrere Sammelschutzräume anzuordnen.
-1
+###### Art. 39 Finanzierung \*
 
-8
+<sup>1</sup> Der Staat finanziert:
 
-520.1
-Wird die Zusammenlegung von privaten Schutzräumen in Sammelschutzräume beschlossen, bestimmt die Gemeinde nach Rücksprache mit den
-Eigentümern und nach Einholen der Vormeinung der Dienststelle, wer von
-den betroffenen Eigentümern oder ob die Gemeinde selbst den Bau erstellt.
-2
+- a) das Funktionieren der Dienststelle, von welcher der Zivilschutz abhängt;
+- b) das kantonale Ausbildungszentrum des Zivilschutzes;
+- c) die Grundausbildung, die Kader- und Spezialistenausbildung und die Weiterbildungskurse im Zivilschutz;
+- d) \* …
+- e) das Zivilschutzmaterial.
 
-Die Sammelschutzräume müssen spätestens drei Jahre nach Baubeginn
-des ersten betroffenen Bauprojekts eingerichtet sein. Sicherheiten in der Höhe des Ersatzbeitrags müssen vor Baubeginn jedes Gebäudes geleistet werden.
-3
+<sup>2</sup> Er leistet seinen Beitrag zum Unterhalt der Schutzanlagen und der geschützten Spitalabteilungen, abzüglich des Pauschalbeitrags des Bundes.
 
-Die Sicherheiten werden freigegeben, sobald der Sammelschutzraum gemäss den technischen und administrativen Vorschriften erstellt ist und die
-Arbeiten durch die Kontrollorgane abgenommen sind.
-4
+###### Art. 40 \* …
 
-Errichtet die Gemeinde selbst den Sammelschutzraum, bezahlen die
-Eigentümer zur Deckung der Baukosten einen sogenannten Einkaufsbeitrag.
-Dessen Höhe entspricht den Mehrkosten für den Bau der Schutzplätze. *
-5
+###### Art. 41 Leistungen zu Lasten der Gemeinden \*
 
-Wird der Sammelschutzraum in den Bau eines öffentlichen Schutzraums
-integriert, sind die beiden Bauteile in der Rechnung getrennt aufzuführen.
-6
+<sup>1</sup> Die Gemeinden stellen den Kreisen die für ihre Tätigkeit notwendigen technischen Lokale und Infrastrukturen kostenlos zur Verfügung. \*
 
-Art. 29
+###### Art. 42 Kosten der öffentlichen Schutzräume und Benutzung der Schutzanlagen
 
-Private Sammelschutzräume - Einkauf *
+<sup>1</sup> Die für den Bau und die Unterhaltskosten der öffentlichen Schutzräume anerkannten Kosten werden durch die Ersatzbeiträge abgedeckt.
 
-Der Bau, die Finanzierung, das Eigentum, der Gebrauch, die Ausstattung
-und der Unterhalt der privaten Sammelschutzräume werden vor Beginn der
-Arbeiten in einer Vereinbarung geregelt, die von der Dienststelle gutzuheissen ist und die eine ins Grundbuch einzutragende Dienstbarkeit begründet.
-1
+<sup>2</sup> Die Dienststelle kann die Benutzung der Schutzanlagen für andere Zwecke bewilligen, sofern die Einsatzbereitschaft des Kreises jederzeit gewährleistet ist. \*
 
-Ist ein Sammelschutzraum in Bezug auf das ihn vorschreibende Bauprogramm oder im Falle einer Verkleinerung des ursprünglichen Bauprojekts
-überdimensioniert, so dürfen die Eigentümer, unter der Voraussetzung der
-Zustimmung der Dienststelle, den Einkauf von bestehenden verfügbaren
-Schutzplätzen oder jedes anderen dinglichen Rechts, das den Zutritt der
-betroffenen Personen zu den Schutzplätzen des Schutzraums sichert,
-mit der Gemeinde vereinbaren. *
-2
+<sup>3</sup> Die Benutzung der Schutzanlagen zu bevölkerungsschutzfremden Zwecken ist entschädigungspflichtig.
 
-Eine zugunsten der Gemeinde errichtete und im Grundbuch eingetragene
-Personaldienstbarkeit stellt die Zuteilung und die Verwendung der Schutzplätze für den Zivilschutz sicher.
-3
+###### Art. 43 Einsatzkosten des Zivilschutzes
 
-4
+<sup>1</sup> Die Einsatzkosten des Zivilschutzes gehen zu Lasten des Organs, das den Einsatz angefordert hat. Bei Meinungsverschiedenheiten entscheidet der Staatsrat nach den Grundsätzen der Solidarität und der Angemessenheit.
 
-…*
+<sup>2</sup> Die interkantonale Hilfe wird unter Vorbehalt interkantonaler Vereinbarungen vom Kanton getragen.
 
-9
+<sup>3</sup> Der Staatsrat legt in einem Reglement die Tarife für die Einsätze des Zivilschutzes fest.
 
-520.1
-Art. 30
+<sup>4</sup> Im Übrigen ist für die Finanzierung der Mittel im Fall von besonderen und ausserordentlichen Lagen das Gesetz über den Bevölkerungsschutz und die Bewältigung von besonderen und ausserordentlichen Lagen anwendbar. \*
 
-Enteignung
+###### Art. 44 Verwaltungsgebühren
 
-Bei Enteignungen, die zur Ausführung der Zivilschutzmassnahmen notwendig sind, ist die eidgenössische und kantonale Gesetzgebung über die Enteignung anwendbar.
-1
+<sup>1</sup> Die Dienststelle erhebt für die erteilten Bewilligungen, für die getroffenen Entscheide und für die erbrachten Leistungen dem Zeit- und Arbeitsaufwand entsprechende Verwaltungsgebühren.
 
-Art. 31
+<sup>2</sup> Für Inspektionen und Kontrollen, die nicht ausdrücklich im Gesetz vorgesehen sind, erhebt die Dienststelle eine Gebühr, die bei jedem angeforderten oder verursachten Einsatz gemäss den effektiven Kosten berechnet wird.
 
-Ersatzbeitrag - Ansatz
+<sup>3</sup> Der Staatsrat legt in einem Beschluss die Liste der gebührenpflichtigen Leistungen und die Tarife fest, welche die effektiven Kosten decken und den Grundsätzen des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- und Verwaltungsbehörden folgen.
 
-Der Ersatz- oder Einkaufsbeitrag entspricht zumindest dem minimalen Ansatz, den das Bundesrecht festlegt.
-1
+# 8 … \*
 
-Der Staatsrat ist befugt, diese Beträge mittels Beschluss den diesbezüglichen Vorschriften des Bundes anzupassen.
-2
+###### Art. 45 \* …
 
-Art. 32
+# 9 Bewilligungspflicht
 
-Ersatzbeiträge - Allgemeines *
+###### Art. 46 Bewilligungspflicht und Zuständigkeit
 
-Der Ersatzbeitrag wird dem Antragsteller durch die Dienststelle ab Inkrafttreten der Baubewilligung in Rechnung gestellt und einkassiert. *
-1
+<sup>1</sup> Jeder Zivilschutzeinsatz zugunsten der Gemeinschaft bedarf einer Bewilligung.
 
-2
+<sup>2</sup> Die Dienststelle ist befugt, diese Bewilligung im Rahmen der diesbezüglichen Bundesvorschriften zu erteilen.
 
-…*
+###### Art. 47 Einsatz zugunsten der Gemeinschaft, Bedingungen
 
-3
+<sup>1</sup> Die Bewilligung wird erteilt, wenn der Antragsteller nachweist, dass die Bedingungen der Zivilschutzverordnung des Bundes erfüllt sind. \*
 
-Der Staatsrat bestimmt regelmässig per Beschluss:
+<sup>2</sup> Im Bewilligungsentscheid werden festgelegt:
 
-a)
-b)
-4
+- a) die Dauer des Einsatzes;
+- b) die maximale Anzahl Diensttage, die für das Ereignis aufgewendet werden dürfen;
+- c) \* die maximale Anzahl Dienstpflichtiger für den Einsatz;
+- d) \* der finanzielle Gesamtbetrag und die Aufteilung der Kosten zwischen dem Kanton und dem Antragsteller.
 
-…*
+<sup>3</sup> Die Dienstpflichtigen können einzig im Rahmen der erteilten Bewilligung zum Einsatz gelangen. \*
 
-5
+# 10 Haftung für Schäden
 
-…*
+###### Art. 48 Schadenshaftung
 
-6
+<sup>1</sup> Haftet der Kanton infolge von Kursen, Übungen oder jedem anderen Einsatz des Zivilschutzes für einen bei Dritten entstandenen Schaden, ist der Staatsrat zuständig: \*
 
-…*
+- a) den Schadenersatzanspruch des Geschädigten oder dessen Rechtsnachfolgers gutzuheissen;
+- b) eine Regressklage gegen die Person, die den Schaden absichtlich oder grobfahrlässig verursacht hat, einzuleiten.
 
-die Höhe der von der Dienststelle erhobenen Gebühr zur Deckung der
-Inkassokosten der Ersatzbeiträge;
-den jährlich gutgeschriebenen Vergütungszins.
+<sup>2</sup> Vorbehalten bleibt das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger.
 
-Art. 33
+<sup>3</sup> Der Entscheid über eine angemessene Entschädigung im Falle von Verlust oder Beschädigung von persönlichem Eigentum obliegt der Dienststelle.
 
-Ersatzbeiträge, Verwendung und Freigabe
+<sup>4</sup> Falls infolge eines Einsatzes zugunsten der Gemeinschaft ein Schaden entsteht, hat der Antragsteller den Staat für jegliche begründeten Ansprüche Dritter zu entschädigen. Er kann vom Staat aber selbst weder Entschädigung noch Zinsen verlangen; vorbehalten bleiben die Ansprüche gegenüber dem Staat für vorsätzlich oder grobfahrlässig verursachte Schäden. \*
 
-Die Ersatzbeiträge dienen in erster Linie der Finanzierung, dem Unterhalt,
-der Ausstattung und der Modernisierung der öffentlichen Schutzräume und
-der Modernisierung der privaten Schutzräume der Gemeinden.
-1
+# 11 Rechtspflege
 
-Der Staatsrat beschliesst über die Freigabe der überschüssigen Ersatzbeiträge und über deren Verwendung für andere Zivilschutzmassnahmen.
-2
+###### Art. 49 Zivilansprüche
 
-Die Finanzierung der öffentlichen Schutzräume der Gemeinden wird durch
-den kantonalen Ersatzbeitragsfonds sichergestellt. *
-3
+<sup>1</sup> Die Zivilprozessordnung ist auf Zivilklagen, die sich auf das BZG stützen, anwendbar.
 
-a) * …
-b) * …
-10
+###### Art. 50 Strafverfahren
 
-520.1
-Der Staatsrat erlässt in einer Verordnung die Vollzugsbestimmungen, namentlich Verfahrensbestimmungen, und kann für die Ersatzbeiträge eine
-andere Zweckbestimmung im Rahmen der eidgenössischen Gesetzgebung
-vorsehen.
-4
+<sup>1</sup> Der allgemeine Teil des Schweizerischen Strafrechts und die Strafprozessordnung sind auf die Strafverfolgung und die Aburteilung der strafbaren Handlungen gegen das BZG anwendbar.
 
-Art. 34
+<sup>2</sup> Strafbare Handlungen werden bei der Dienststelle angezeigt. Diese führt eine Voruntersuchung durch. Nach Abschluss dieser Untersuchung übermittelt die Dienststelle die Akte der zuständigen Untersuchungsbehörde oder verwarnt die betroffene Person in vom Bundesrecht vorgesehenen Fällen.
 
-Kontrolle der privaten Schutzräume *
+###### Art. 51 Ordnungsbussen und verwaltungsrechtliche Sanktionen
 
-Die Abnahmekontrolle der privaten Schutzräume sowie die Organisation
-der Kontrollen obliegen der Dienststelle, in Zusammenarbeit mit den
-Gemeinden. *
-1
+<sup>1</sup> Gegen alle disziplinarischen Verstösse kann eine Ordnungsbusse verhängt werden. Sie beträgt:
 
-Die periodische Kontrolle der privaten Schutzräume sowie die Organisation
-der Kontrollen obliegen der Dienststelle, in Zusammenarbeit mit den
-Gemeinden. *
-2
+- a) maximal 500 Franken für disziplinarische Verstösse während der Ausübung des Dienstes;
+- b) maximal 1'000 Franken für disziplinarische Verstösse ausserhalb des Dienstes.
 
-3
+<sup>2</sup> Die Ordnungsbusse wird während des Dienstes durch die aufbietende Stelle und ausserhalb des Dienstes durch die Dienststelle ausgesprochen. Sie wird vom Staat eingezogen.
 
-…*
+<sup>3</sup> Verletzungen der Verwaltungsvorschriften des vorliegenden Gesetzes und der Vollzugsbestimmungen werden mit einer Busse bis zu 50'000 Franken bestraft.
 
-4
+<sup>4</sup> Diese wird unter Vorbehalt einer Delegation an die Dienststelle vom Departement ausgesprochen.
 
-…*
+<sup>5</sup> … \*
 
-Art. 35
+###### Art. 52 Einsprache
 
-Schutzanlagen
+<sup>1</sup> Gegen Verfügungen in Sachen Zuteilung, Befreiung, frühzeitige Entlassung, Ausschluss und Wiedereinsetzung, Aufgebot, Dienstverschiebung und Urlaub kann innerhalb von zehn Tagen bei der Dienststelle Einsprache erhoben werden. Die Einsprache hat keine aufschiebende Wirkung.
 
-Jeder Kreis verfügt über einen Hauptkommandoposten und über dezentralisierte Kommandoposten. *
-1
+<sup>2</sup> Der durch die Dienststelle abgegebene Einspracheentscheid in Sachen Aufgebot, Dienstverschiebung und Urlaub ist definitiv.
 
-Der Staatsrat beschliesst im Einvernehmen mit dem Bund die Planung der
-für den Bevölkerungsschutz notwendigen Schutzanlagen.
-2
+<sup>3</sup> Gegen andere Entscheide nicht vermögensrechtlicher Natur der Dienststelle kann beim Staatsrat Beschwerde eingereicht werden.
 
-Er bestimmt in einer Verordnung die diesbezüglichen Verfahrensregeln, regelt die Deckung der Unterhaltskosten und legt die Bedingungen für die bevölkerungsschutzfremde Benutzung der Schutzanlagen fest.
-3
+###### Art. 53 Rechtsmittel
 
-Art. 36
+<sup>1</sup> Unter Vorbehalt der Sonderbestimmungen der eidgenössischen Gesetzgebung sind die Verfügungen der Dienststelle mit Beschwerde beim Staatsrat anfechtbar.
 
-Ersatzvornahme
+<sup>2</sup> Im Übrigen ist das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
 
-Im Falle einer Säumnis schreibt die Dienststelle die notwendigen Verbesserungsmassnahmen vor und setzt eine Frist für deren Vollzug.
-1
+# 12 Übergangs- und Schlussbestimmungen
 
-Bleibt die Säumnis nach Ablauf der Frist ganz oder teilweise bestehen,
-schreitet die Dienststelle gemäss den Bestimmungen der eidgenössischen
-Gesetzgebung und des Gesetzes über das Verwaltungsverfahren und die
-Verwaltungsrechtspflege zur Ersatzvornahme.
-2
+###### Art. 54 Vollzug
 
-Der Staat hat für Forderungen und Zinsen aus der Ersatzvornahme gemäss Artikel 5 Absatz 4 ein gesetzliches Pfandrecht, das zu seiner Gültigkeit
-keiner Eintragung in das Grundbuch bedarf.
-3
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug des vorliegenden Gesetzes beauftragt. Er erlässt die diesbezüglichen Bestimmungen.
 
-11
+###### Art. 55 Aufhebung und Abänderung
 
-520.1
-Art. 37
+<sup>1</sup> Alle dem vorliegenden Gesetz zuwiderlaufenden Bestimmungen werden aufgehoben, insbesondere das Ausführungsgesetz zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz vom 11. Februar 2005.
 
-Vollzugsbestimmungen
+<sup>2</sup> Das Gemeindegesetz vom 5. Februar 2004 wird abgeändert.
 
-Der Staatsrat erlässt in einer Verordnung die weiteren Bestimmungen über
-die Schutzbauten und deren Kontrolle. Insbesondere befindet er über die
-Gründe zur Befreiung des Hauseigentümers von der Schutzraumbaupflicht,
-über das entsprechende Baubewilligungsverfahren, über die Fragen der Abnahme und des Unterhalts der Schutzräume sowie die Einleitung des Verfahrens zur Ersatzvornahme.
-1
+###### Art. 56 \* …
 
-7 Finanzierungsbestimmungen
-Art. 38 *
+###### Art. 57 \* …
 
-…
+###### Art. 58 \* …
 
-Art. 39
+# T1 Übergangsbestimmungen der Änderung vom 15. Juni 2023 \*
 
-Finanzierung *
+###### Art. T1-1 \* Übergangsbestimmung - Allgemeines
 
-1
+<sup>1</sup> Die vorliegende Änderung ist ab ihrem Inkrafttreten anwendbar. Sämtliche nach ihrem Inkrafttreten gefällten Entscheide sind darauf zu stützen.
 
-Der Staat finanziert:
+###### Art. T1-2 \* Von den Gemeinden erhobene Ersatz- und Einkaufsbeiträge
 
-a)
+<sup>1</sup> Die von den Gemeinden bis zum 31. Dezember 2011 einkassierten Ersatzbeiträge sind bis spätestens 31. Dezember 2028 in den kantonalen Ersatzbeitragsfonds einzuzahlen.
 
-das Funktionieren der Dienststelle, von welcher der Zivilschutz abhängt;
-b)
-das kantonale Ausbildungszentrum des Zivilschutzes;
-c)
-die Grundausbildung, die Kader- und Spezialistenausbildung und die
-Weiterbildungskurse im Zivilschutz;
-d) * …
-e)
-das Zivilschutzmaterial.
-Er leistet seinen Beitrag zum Unterhalt der Schutzanlagen und der geschützten Spitalabteilungen, abzüglich des Pauschalbeitrags des Bundes.
-2
+<sup>2</sup> Die Frist kann vom Departement bis zum 31. Dezember 2032 verlängert werden, wenn die Gemeinde ihre Bereitschaft nachweist, in die öffentlichen Zivilschutzräume auf ihrem Gebiet zu investieren, sie zu unterhalten oder zu sanieren.
 
-Art. 40 *
+<sup>3</sup> Bis zur vollständigen Einzahlung in den kantonalen Ersatzbeitragsfonds führen die Gemeinden über die einkassierten und verbrauchten Ersatz- und Einkaufsbeiträge detailliert Buch und teilen den Stand der Buchhaltung einmal pro Jahr der Dienststelle zur Kontrolle mit.
 
-…
+<sup>4</sup> Die einkassierten Ersatzbeiträge werden in der Bilanz der Gemeinde unter der Rubrik "Spezialfonds" aufgeführt und zum selben Zinssatz wie die vom Kanton einkassierten Ersatzbeiträge verzinst.
 
-Art. 41
+<sup>5</sup> Während der Übergangsfrist ist eine Nachfinanzierung des kantonalen Fonds erlaubt.
 
-Leistungen zu Lasten der Gemeinden *
+###### Art. T1-3 \* Finanzierung der öffentlichen Schutzräume der Gemeinden
 
-Die Gemeinden stellen den Kreisen die für ihre Tätigkeit notwendigen technischen Lokale und Infrastrukturen kostenlos zur Verfügung. *
-1
+<sup>1</sup> Die Finanzierung der öffentlichen Schutzräume der Gemeinden wird bis zum 31. Dezember 2028 beziehungsweise 31. Dezember 2032 wie folgt gewährleistet:
 
-Art. 42
+- a) durch den in Artikel T1-2 des vorliegenden Gesetzes vorgesehenen Spezialfonds;
+- b) durch die durch den Kanton einkassierten Ersatzbeiträge, falls der Spezialfonds ausgeschöpft ist oder nicht mehr ausreicht, um die Finanzierung des Projekts zu decken.
 
-Kosten der öffentlichen Schutzräume und Benutzung der
-Schutzanlagen
+###### Art. T1-4 \* Hauptberufliches Personal der Zivilschutzorganisationen (ZSO)
 
-Die für den Bau und die Unterhaltskosten der öffentlichen Schutzräume anerkannten Kosten werden durch die Ersatzbeiträge abgedeckt.
-1
+<sup>1</sup> Das vom Staat Wallis subventionierte hauptberufliche Personal der ZSO wird gemäss der vom Staat Wallis eingerichteten Struktur in den Staat Wallis integriert, ohne Ausschreibungsverfahren und sofern die Betroffenen die Anforderungen der Stelle erfüllen.
 
-12
+CSW BO/Abl. 39/2010, 12/2011
 
-520.1
-Die Dienststelle kann die Benutzung der Schutzanlagen für andere Zwecke
-bewilligen, sofern die Einsatzbereitschaft des Kreises jederzeit gewährleistet
-ist. *
-2
+# Änderungstabelle - Nach Beschluss
 
-Die Benutzung der Schutzanlagen
-Zwecken ist entschädigungspflichtig.
-3
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 10.09.2010 | 01.01.2012 | Erlass | Erstfassung | BO/Abl. 39/2010, 12/2011 |
+| 15.02.2013 | 01.01.2014 | Art. 2 Abs. 3 | geändert | BO/Abl. 9/2013, 52/2013 |
+| 15.02.2013 | 01.01.2014 | Art. 6 Abs. 3 | geändert | BO/Abl. 9/2013, 52/2013 |
+| 15.02.2013 | 01.01.2014 | Art. 17 Abs. 4 | geändert | BO/Abl. 9/2013, 52/2013 |
+| 15.02.2013 | 01.01.2014 | Art. 43 Abs. 4 | geändert | BO/Abl. 9/2013, 52/2013 |
+| 15.06.2023 | 01.01.2024 | Erlasstitel | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Ingress | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 2 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 3 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 3 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 3 Abs. 2 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 3 Abs. 3 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 7 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 7 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 7 Abs. 2 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 Abs. 1, a) | eingefügt | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 Abs. 1, b) | eingefügt | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 Abs. 1, c) | eingefügt | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 Abs. 2 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 Abs. 3 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 Abs. 4 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 Abs. 5 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 8 Abs. 6 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 9 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 10 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 10 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 10 Abs. 2 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 11 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 11 Abs. 2 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 11 Abs. 3 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 11 Abs. 4 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 13 Abs. 1, b) | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 16 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 16 Abs. 2 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 16 Abs. 3 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 16 Abs. 4 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 17 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 17 Abs. 1, b) | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 17 Abs. 1, c) | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 18 Abs. 3 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 18 Abs. 4 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 18 Abs. 5 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 19 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 20 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 20 Abs. 2 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 21 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 21 Abs. 2 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 21 Abs. 3 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 22 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 22 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Titel 5 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 23 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 23 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 23 Abs. 2 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 23 Abs. 3 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 23 Abs. 4 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 24 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 25 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 27 Abs. 3<sup>bis</sup> | eingefügt | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 28 Abs. 5 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 29 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 29 Abs. 2 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 29 Abs. 4 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 32 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 32 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 32 Abs. 2 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 32 Abs. 4 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 32 Abs. 5 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 32 Abs. 6 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 33 Abs. 3 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 33 Abs. 3, a) | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 33 Abs. 3, b) | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 34 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 34 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 34 Abs. 2 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 34 Abs. 3 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 34 Abs. 4 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 35 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 38 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 39 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 39 Abs. 1, d) | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 40 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 41 | Titel geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 41 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 42 Abs. 2 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Titel 8 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 45 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 47 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 47 Abs. 2, c) | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 47 Abs. 2, d) | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 47 Abs. 3 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 48 Abs. 1 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 48 Abs. 4 | geändert | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 51 Abs. 5 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 56 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 57 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. 58 | aufgehoben | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Titel T1 | eingefügt | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. T1-1 | eingefügt | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. T1-2 | eingefügt | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. T1-3 | eingefügt | RO/AGS 2023-132 |
+| 15.06.2023 | 01.01.2024 | Art. T1-4 | eingefügt | RO/AGS 2023-132 |
+| 14.11.2024 | 01.01.2025 | Art. 32 Abs. 3, b) | aufgehoben | RO/AGS 2024-147 |
 
-Art. 43
+# Änderungstabelle - Nach Artikel
 
-zu
-
-bevölkerungsschutzfremden
-
-Einsatzkosten des Zivilschutzes
-
-Die Einsatzkosten des Zivilschutzes gehen zu Lasten des Organs, das den
-Einsatz angefordert hat. Bei Meinungsverschiedenheiten entscheidet der
-Staatsrat nach den Grundsätzen der Solidarität und der Angemessenheit.
-1
-
-Die interkantonale Hilfe wird unter Vorbehalt interkantonaler Vereinbarungen vom Kanton getragen.
-2
-
-Der Staatsrat legt in einem Reglement die Tarife für die Einsätze des Zivil schutzes fest.
-3
-
-Im Übrigen ist für die Finanzierung der Mittel im Fall von besonderen und
-ausserordentlichen Lagen das Gesetz über den Bevölkerungsschutz und die
-Bewältigung von besonderen und ausserordentlichen Lagen anwendbar. *
-4
-
-Art. 44
-
-Verwaltungsgebühren
-
-Die Dienststelle erhebt für die erteilten Bewilligungen, für die getroffenen
-Entscheide und für die erbrachten Leistungen dem Zeit- und Arbeitsaufwand
-entsprechende Verwaltungsgebühren.
-1
-
-Für Inspektionen und Kontrollen, die nicht ausdrücklich im Gesetz vorgesehen sind, erhebt die Dienststelle eine Gebühr, die bei jedem angeforderten
-oder verursachten Einsatz gemäss den effektiven Kosten berechnet wird.
-2
-
-Der Staatsrat legt in einem Beschluss die Liste der gebührenpflichtigen
-Leistungen und die Tarife fest, welche die effektiven Kosten decken und den
-Grundsätzen des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- und Verwaltungsbehörden folgen.
-3
-
-8…*
-Art. 45 *
-
-…
-
-13
-
-520.1
-9 Bewilligungspflicht
-Art. 46
-
-Bewilligungspflicht und Zuständigkeit
-
-Jeder Zivilschutzeinsatz zugunsten der Gemeinschaft bedarf einer Bewilligung.
-1
-
-Die Dienststelle ist befugt, diese Bewilligung im Rahmen der diesbezüglichen Bundesvorschriften zu erteilen.
-2
-
-Art. 47
-
-Einsatz zugunsten der Gemeinschaft, Bedingungen
-
-Die Bewilligung wird erteilt, wenn der Antragsteller nachweist, dass die Bedingungen der Zivilschutzverordnung des Bundes erfüllt sind. *
-1
-
-2
-
-Im Bewilligungsentscheid werden festgelegt:
-
-a)
-b)
-
-die Dauer des Einsatzes;
-die maximale Anzahl Diensttage, die für das Ereignis aufgewendet
-werden dürfen;
-c) * die maximale Anzahl Dienstpflichtiger für den Einsatz;
-d) * der finanzielle Gesamtbetrag und die Aufteilung der Kosten zwischen
-dem Kanton und dem Antragsteller.
-Die Dienstpflichtigen können einzig im Rahmen der erteilten Bewilligung
-zum Einsatz gelangen. *
-3
-
-10 Haftung für Schäden
-Art. 48
-
-Schadenshaftung
-
-Haftet der Kanton infolge von Kursen, Übungen oder jedem anderen Einsatz des Zivilschutzes für einen bei Dritten entstandenen Schaden, ist der
-Staatsrat zuständig: *
-1
-
-a)
-b)
-
-den Schadenersatzanspruch des Geschädigten oder dessen Rechtsnachfolgers gutzuheissen;
-eine Regressklage gegen die Person, die den Schaden absichtlich
-oder grobfahrlässig verursacht hat, einzuleiten.
-
-Vorbehalten bleibt das Gesetz über die Verantwortlichkeit der öffentlichen
-Gemeinwesen und ihrer Amtsträger.
-2
-
-14
-
-520.1
-Der Entscheid über eine angemessene Entschädigung im Falle von Verlust
-oder Beschädigung von persönlichem Eigentum obliegt der Dienststelle.
-3
-
-Falls infolge eines Einsatzes zugunsten der Gemeinschaft ein Schaden
-entsteht, hat der Antragsteller den Staat für jegliche begründeten Ansprüche
-Dritter zu entschädigen. Er kann vom Staat aber selbst weder Entschädigung noch Zinsen verlangen; vorbehalten bleiben die Ansprüche gegenüber
-dem Staat für vorsätzlich oder grobfahrlässig verursachte Schäden. *
-4
-
-11 Rechtspflege
-Art. 49
-
-Zivilansprüche
-
-Die Zivilprozessordnung ist auf Zivilklagen, die sich auf das BZG stützen,
-anwendbar.
-1
-
-Art. 50
-
-Strafverfahren
-
-Der allgemeine Teil des Schweizerischen Strafrechts und die Strafprozessordnung sind auf die Strafverfolgung und die Aburteilung der strafbaren
-Handlungen gegen das BZG anwendbar.
-1
-
-Strafbare Handlungen werden bei der Dienststelle angezeigt. Diese führt
-eine Voruntersuchung durch. Nach Abschluss dieser Untersuchung übermittelt die Dienststelle die Akte der zuständigen Untersuchungsbehörde oder
-verwarnt die betroffene Person in vom Bundesrecht vorgesehenen Fällen.
-2
-
-Art. 51
-
-Ordnungsbussen und verwaltungsrechtliche Sanktionen
-
-Gegen alle disziplinarischen Verstösse kann eine Ordnungsbusse verhängt
-werden. Sie beträgt:
-1
-
-a)
-b)
-
-maximal 500 Franken für disziplinarische Verstösse während der Ausübung des Dienstes;
-maximal 1'000 Franken für disziplinarische Verstösse ausserhalb des
-Dienstes.
-
-Die Ordnungsbusse wird während des Dienstes durch die aufbietende Stelle und ausserhalb des Dienstes durch die Dienststelle ausgesprochen. Sie
-wird vom Staat eingezogen.
-2
-
-Verletzungen der Verwaltungsvorschriften des vorliegenden Gesetzes und
-der Vollzugsbestimmungen werden mit einer Busse bis zu 50'000 Franken
-bestraft.
-3
-
-15
-
-520.1
-Diese wird unter Vorbehalt einer Delegation an die Dienststelle vom Departement ausgesprochen.
-4
-
-5
-
-…*
-
-Art. 52
-
-Einsprache
-
-Gegen Verfügungen in Sachen Zuteilung, Befreiung, frühzeitige Entlassung, Ausschluss und Wiedereinsetzung, Aufgebot, Dienstverschiebung und
-Urlaub kann innerhalb von zehn Tagen bei der Dienststelle Einsprache erhoben werden. Die Einsprache hat keine aufschiebende Wirkung.
-1
-
-Der durch die Dienststelle abgegebene Einspracheentscheid in Sachen
-Aufgebot, Dienstverschiebung und Urlaub ist definitiv.
-2
-
-Gegen andere Entscheide nicht vermögensrechtlicher Natur der Dienststelle kann beim Staatsrat Beschwerde eingereicht werden.
-3
-
-Art. 53
-
-Rechtsmittel
-
-Unter Vorbehalt der Sonderbestimmungen der eidgenössischen Gesetzgebung sind die Verfügungen der Dienststelle mit Beschwerde beim Staatsrat
-anfechtbar.
-1
-
-Im Übrigen ist das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
-2
-
-12 Übergangs- und Schlussbestimmungen
-Art. 54
-
-Vollzug
-
-Der Staatsrat wird mit dem Vollzug des vorliegenden Gesetzes beauftragt.
-Er erlässt die diesbezüglichen Bestimmungen.
-1
-
-Art. 55
-
-Aufhebung und Abänderung
-
-Alle dem vorliegenden Gesetz zuwiderlaufenden Bestimmungen werden
-aufgehoben, insbesondere das Ausführungsgesetz zum Bundesgesetz über
-den Bevölkerungsschutz und den Zivilschutz vom 11. Februar 2005.
-1
-
-2
-
-Das Gemeindegesetz vom 5. Februar 2004 wird abgeändert.
-
-Art. 56 *
-16
-
-…
-
-520.1
-Art. 57 *
-
-…
-
-Art. 58 *
-
-…
-
-T1 Übergangsbestimmungen der Änderung vom 15. Juni 2023 *
-Art. T1-1 * Übergangsbestimmung - Allgemeines
-Die vorliegende Änderung ist ab ihrem Inkrafttreten anwendbar. Sämtliche
-nach ihrem Inkrafttreten gefällten Entscheide sind darauf zu stützen.
-1
-
-Art. T1-2 * Von den Gemeinden erhobene Ersatz- und Einkaufsbeiträge
-Die von den Gemeinden bis zum 31. Dezember 2011 einkassierten Ersatzbeiträge sind bis spätestens 31. Dezember 2028 in den kantonalen Ersatzbeitragsfonds einzuzahlen.
-1
-
-Die Frist kann vom Departement bis zum 31. Dezember 2032 verlängert
-werden, wenn die Gemeinde ihre Bereitschaft nachweist, in die öffentlichen
-Zivilschutzräume auf ihrem Gebiet zu investieren, sie zu unterhalten oder zu
-sanieren.
-2
-
-Bis zur vollständigen Einzahlung in den kantonalen Ersatzbeitragsfonds
-führen die Gemeinden über die einkassierten und verbrauchten Ersatz- und
-Einkaufsbeiträge detailliert Buch und teilen den Stand der Buchhaltung einmal pro Jahr der Dienststelle zur Kontrolle mit.
-3
-
-Die einkassierten Ersatzbeiträge werden in der Bilanz der Gemeinde unter
-der Rubrik "Spezialfonds" aufgeführt und zum selben Zinssatz wie die vom
-Kanton einkassierten Ersatzbeiträge verzinst.
-4
-
-Während der Übergangsfrist ist eine Nachfinanzierung des kantonalen
-Fonds erlaubt.
-5
-
-Art. T1-3 * Finanzierung der öffentlichen Schutzräume der Gemeinden
-Die Finanzierung der öffentlichen Schutzräume der Gemeinden wird bis
-zum 31. Dezember 2028 beziehungsweise 31. Dezember 2032 wie folgt
-gewährleistet:
-1
-
-a)
-
-durch den in Artikel T1-2 des vorliegenden Gesetzes vorgesehenen
-Spezialfonds;
-
-17
-
-520.1
-b)
-
-durch die durch den Kanton einkassierten Ersatzbeiträge, falls der
-Spezialfonds ausgeschöpft ist oder nicht mehr ausreicht, um die Finanzierung des Projekts zu decken.
-
-Art. T1-4 * Hauptberufliches Personal der Zivilschutzorganisationen (ZSO)
-Das vom Staat Wallis subventionierte hauptberufliche Personal der ZSO
-wird gemäss der vom Staat Wallis eingerichteten Struktur in den Staat Wallis
-integriert, ohne Ausschreibungsverfahren und sofern die Betroffenen die Anforderungen der Stelle erfüllen.
-1
-
-18
-
-520.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-10.09.2010
-15.02.2013
-15.02.2013
-15.02.2013
-15.02.2013
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-
-Inkrafttreten
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-
-Element
-Erlass
-Art. 2 Abs. 3
-Art. 6 Abs. 3
-Art. 17 Abs. 4
-Art. 43 Abs. 4
-Erlasstitel
-Ingress
-Art. 2 Abs. 1
-Art. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 3 Abs. 3
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 8
-Art. 8 Abs. 1
-Art. 8 Abs. 1, a)
-Art. 8 Abs. 1, b)
-Art. 8 Abs. 1, c)
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 8 Abs. 4
-Art. 8 Abs. 5
-Art. 8 Abs. 6
-Art. 9
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 13 Abs. 1, b)
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 16 Abs. 3
-Art. 16 Abs. 4
-Art. 17 Abs. 1
-Art. 17 Abs. 1, b)
-Art. 17 Abs. 1, c)
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 18 Abs. 5
-Art. 19 Abs. 1
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 22
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-
-Quelle Publikation
-BO/Abl. 39/2010, 12/2011
-BO/Abl. 9/2013, 52/2013
-BO/Abl. 9/2013, 52/2013
-BO/Abl. 9/2013, 52/2013
-BO/Abl. 9/2013, 52/2013
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-
-19
-
-520.1
-Beschluss
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-
-20
-
-Inkrafttreten
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-
-Element
-Art. 22 Abs. 1
-Titel 5
-Art. 23
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-Art. 23 Abs. 3
-Art. 23 Abs. 4
-Art. 24
-Art. 25
-Art. 27 Abs. 3bis
-Art. 28 Abs. 5
-Art. 29
-Art. 29 Abs. 2
-Art. 29 Abs. 4
-Art. 32
-Art. 32 Abs. 1
-Art. 32 Abs. 2
-Art. 32 Abs. 4
-Art. 32 Abs. 5
-Art. 32 Abs. 6
-Art. 33 Abs. 3
-Art. 33 Abs. 3, a)
-Art. 33 Abs. 3, b)
-Art. 34
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 34 Abs. 3
-Art. 34 Abs. 4
-Art. 35 Abs. 1
-Art. 38
-Art. 39
-Art. 39 Abs. 1, d)
-Art. 40
-Art. 41
-Art. 41 Abs. 1
-Art. 42 Abs. 2
-Titel 8
-Art. 45
-Art. 47 Abs. 1
-Art. 47 Abs. 2, c)
-Art. 47 Abs. 2, d)
-Art. 47 Abs. 3
-Art. 48 Abs. 1
-Art. 48 Abs. 4
-Art. 51 Abs. 5
-Art. 56
-Art. 57
-Art. 58
-Titel T1
-Art. T1-1
-Art. T1-2
-Art. T1-3
-Art. T1-4
-
-Änderung
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-Titel geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-Titel geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-
-520.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Erlasstitel
-Ingress
-Art. 2 Abs. 1
-Art. 2 Abs. 3
-Art. 3
-Art. 3 Abs. 1
-Art. 3 Abs. 2
-Art. 3 Abs. 3
-Art. 6 Abs. 3
-Art. 7
-Art. 7 Abs. 1
-Art. 7 Abs. 2
-Art. 8
-Art. 8 Abs. 1
-Art. 8 Abs. 1, a)
-Art. 8 Abs. 1, b)
-Art. 8 Abs. 1, c)
-Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 8 Abs. 4
-Art. 8 Abs. 5
-Art. 8 Abs. 6
-Art. 9
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 2
-Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 11 Abs. 4
-Art. 13 Abs. 1, b)
-Art. 16 Abs. 1
-Art. 16 Abs. 2
-Art. 16 Abs. 3
-Art. 16 Abs. 4
-Art. 17 Abs. 1
-Art. 17 Abs. 1, b)
-Art. 17 Abs. 1, c)
-Art. 17 Abs. 4
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Art. 18 Abs. 5
-Art. 19 Abs. 1
-Art. 20 Abs. 1
-Art. 20 Abs. 2
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 22
-Art. 22 Abs. 1
-
-Beschluss
-10.09.2010
-15.06.2023
-15.06.2023
-15.06.2023
-15.02.2013
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.02.2013
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.02.2013
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-
-Inkrafttreten
-01.01.2012
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2014
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2014
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2014
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 39/2010, 12/2011
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-BO/Abl. 9/2013, 52/2013
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-BO/Abl. 9/2013, 52/2013
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-BO/Abl. 9/2013, 52/2013
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-
-21
-
-520.1
-Element
-Titel 5
-Art. 23
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-Art. 23 Abs. 3
-Art. 23 Abs. 4
-Art. 24
-Art. 25
-Art. 27 Abs. 3bis
-Art. 28 Abs. 5
-Art. 29
-Art. 29 Abs. 2
-Art. 29 Abs. 4
-Art. 32
-Art. 32 Abs. 1
-Art. 32 Abs. 2
-Art. 32 Abs. 4
-Art. 32 Abs. 5
-Art. 32 Abs. 6
-Art. 33 Abs. 3
-Art. 33 Abs. 3, a)
-Art. 33 Abs. 3, b)
-Art. 34
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Art. 34 Abs. 3
-Art. 34 Abs. 4
-Art. 35 Abs. 1
-Art. 38
-Art. 39
-Art. 39 Abs. 1, d)
-Art. 40
-Art. 41
-Art. 41 Abs. 1
-Art. 42 Abs. 2
-Art. 43 Abs. 4
-Titel 8
-Art. 45
-Art. 47 Abs. 1
-Art. 47 Abs. 2, c)
-Art. 47 Abs. 2, d)
-Art. 47 Abs. 3
-Art. 48 Abs. 1
-Art. 48 Abs. 4
-Art. 51 Abs. 5
-Art. 56
-Art. 57
-Art. 58
-Titel T1
-Art. T1-1
-Art. T1-2
-Art. T1-3
-Art. T1-4
-
-22
-
-Beschluss
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.02.2013
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-15.06.2023
-
-Inkrafttreten
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2014
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-
-Änderung
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-Titel geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-Titel geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-BO/Abl. 9/2013, 52/2013
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
-RO/AGS 2023-132
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 10.09.2010 | 01.01.2012 | Erstfassung | BO/Abl. 39/2010, 12/2011 |
+| Erlasstitel | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Ingress | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 2 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 2 Abs. 3 | 15.02.2013 | 01.01.2014 | geändert | BO/Abl. 9/2013, 52/2013 |
+| Art. 3 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 3 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 3 Abs. 2 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 3 Abs. 3 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 6 Abs. 3 | 15.02.2013 | 01.01.2014 | geändert | BO/Abl. 9/2013, 52/2013 |
+| Art. 7 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 7 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 7 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 8 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 8 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 8 Abs. 1, a) | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-132 |
+| Art. 8 Abs. 1, b) | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-132 |
+| Art. 8 Abs. 1, c) | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-132 |
+| Art. 8 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 8 Abs. 3 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 8 Abs. 4 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 8 Abs. 5 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 8 Abs. 6 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 9 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 10 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 10 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 10 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 11 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 11 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 11 Abs. 3 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 11 Abs. 4 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 13 Abs. 1, b) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 16 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 16 Abs. 2 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 16 Abs. 3 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 16 Abs. 4 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 17 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 17 Abs. 1, b) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 17 Abs. 1, c) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 17 Abs. 4 | 15.02.2013 | 01.01.2014 | geändert | BO/Abl. 9/2013, 52/2013 |
+| Art. 18 Abs. 3 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 18 Abs. 4 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 18 Abs. 5 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 19 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 20 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 20 Abs. 2 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 21 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 21 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 21 Abs. 3 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 22 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 22 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Titel 5 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 23 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 23 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 23 Abs. 2 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 23 Abs. 3 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 23 Abs. 4 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 24 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 25 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 27 Abs. 3<sup>bis</sup> | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-132 |
+| Art. 28 Abs. 5 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 29 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 29 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 29 Abs. 4 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 32 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 32 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 32 Abs. 2 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 32 Abs. 3, b) | 14.11.2024 | 01.01.2025 | aufgehoben | RO/AGS 2024-147 |
+| Art. 32 Abs. 4 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 32 Abs. 5 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 32 Abs. 6 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 33 Abs. 3 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 33 Abs. 3, a) | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 33 Abs. 3, b) | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 34 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 34 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 34 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 34 Abs. 3 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 34 Abs. 4 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 35 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 38 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 39 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 39 Abs. 1, d) | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 40 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 41 | 15.06.2023 | 01.01.2024 | Titel geändert | RO/AGS 2023-132 |
+| Art. 41 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 42 Abs. 2 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 43 Abs. 4 | 15.02.2013 | 01.01.2014 | geändert | BO/Abl. 9/2013, 52/2013 |
+| Titel 8 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 45 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 47 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 47 Abs. 2, c) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 47 Abs. 2, d) | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 47 Abs. 3 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 48 Abs. 1 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 48 Abs. 4 | 15.06.2023 | 01.01.2024 | geändert | RO/AGS 2023-132 |
+| Art. 51 Abs. 5 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 56 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 57 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Art. 58 | 15.06.2023 | 01.01.2024 | aufgehoben | RO/AGS 2023-132 |
+| Titel T1 | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-132 |
+| Art. T1-1 | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-132 |
+| Art. T1-2 | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-132 |
+| Art. T1-3 | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-132 |
+| Art. T1-4 | 15.06.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-132 |
