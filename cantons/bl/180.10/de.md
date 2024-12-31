@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180.10"
 title: "Verordnung über die Rechnungslegung der Einwohnergemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/248276/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255241/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2952"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Rechnungslegung der Einwohnergemeinden
 (Gemeinderechnungsverordnung)
-Vom 14. Februar 2012 (Stand 1. Januar 2023)
+Vom 14. Februar 2012 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) sowie auf die §§ 100 Abs. 4 und 165 Abs. 2 Satz 2 des Gesetzes vom 28. Mai 19702) über die Organisation und Verwaltung der Gemeinden
@@ -371,8 +371,7 @@ Reserve zulässig.
 § 25
 Budget (§ 158 GemG)
 1
-Das Budget im Umfang von § 26 Absatz 1 ist die Zusammenstellung der Beträge, die im folgenden Jahr voraussichtlich ausgegeben oder voraussichtlich
-eingenommen werden. Vorbehalten bleibt Absatz 1bis. *
+Das Budget im Umfang von § 26 Abs. 1 ist die Zusammenstellung der Beträge, die im folgenden Jahr voraussichtlich ausgegeben oder voraussichtlich eingenommen werden. Vorbehalten bleibt Abs. 1bis. *
 1bis
 Einlagen in die finanzpolitische Reserve dürfen nicht budgetiert werden.
 Entnahmen aus der finanzpolitischen Reserve und Einlagen in Vorfinanzierungen dürfen nur in gleicher Höhe budgetiert werden. *
@@ -500,7 +499,8 @@ Sie enthält die sinngemässen Angaben gemäss § 29 Abs. 2 und 3 ohne deren Bst
 § 30
 Auflistung der Finanzkennzahlen
 1
-Die Auflistung der Finanzkennzahlen umfasst die vom Amt für Daten und Statistik (kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
+Die Auflistung der Finanzkennzahlen umfasst die vom Generalsekretariat der
+Finanz- und Kirchendirektion berechneten Finanzkennzahlen sowie die kantonalen Richtwerte. *
 § 31
 Erläuterungen des Gemeinderats (§ 158 Abs. 3 GemG)
 1
@@ -518,7 +518,8 @@ GS 37.0836
 § 32
 Passation des Budgets (§ 168a Abs. 1 GemG)
 1
-Das Budget ist spätestens 2 Wochen nach dem Beschluss der Gemeindeversammlung oder des Einwohnerrats in elektronischer Form via Webplattform sowie im PDF-Format dem Amt einzureichen. *
+Das Budget ist spätestens 2 Wochen nach dem Beschluss der Gemeindeversammlung oder des Einwohnerrats in elektronischer Form via Webplattform sowie im PDF-Format dem Generalsekretariat der Finanz- und Kirchendirektion
+einzureichen. *
 2
 Zusätzlich ist einzureichen:
 a.
@@ -567,7 +568,6 @@ k.
 die Detaildarstellung der Bilanz.
 3
 Jeder Betrag gemäss Abs. 2 Bst. a und c–h ist mit den entsprechenden Beträgen des Budgets sowie der letzten Jahresrechnung zu ergänzen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -790,7 +790,8 @@ Bst. a.
 § 47
 Auflistung der Finanzkennzahlen
 1
-Die Auflistung der Finanzkennzahlen umfasst die vom Amt für Daten und Statistik (kurz: Amt) berechneten Finanzkennzahlen sowie die kantonalen Richtwerte.
+Die Auflistung der Finanzkennzahlen umfasst die vom Generalsekretariat der
+Finanz- und Kirchendirektion berechneten Finanzkennzahlen sowie die kantonalen Richtwerte. *
 § 48
 Auflistung der Gemeindebeteiligungen
 1
@@ -869,9 +870,10 @@ Die Bemerkungen des Gemeinderats zur Jahresrechnung umfassen Erklärungen zum Re
 Passation der Jahresrechnung (§ 168a Abs. 1 GemG)
 1
 Die Jahresrechnung ist mit sämtlichen Beilagen spätestens 2 Wochen nach
-dem Beschluss der Gemeindeversammlung oder des Einwohnerrats dem Amt
-im PDF-Format einzureichen. Sie ist zusätzlich in elektronischer Form via
-Webplattform einzureichen, wenn Änderungen gegenüber dem gemeinderätlichen Entwurf beschlossen worden sind. *
+dem Beschluss der Gemeindeversammlung oder des Einwohnerrats dem Generalsekretariat der Finanz- und Kirchendirektion im PDF-Format einzureichen.
+Sie ist zusätzlich in elektronischer Form via Webplattform einzureichen, wenn
+Änderungen gegenüber dem gemeinderätlichen Entwurf beschlossen worden
+sind. *
 2
 Zusätzlich sind einzureichen:
 a.
@@ -1092,8 +1094,8 @@ GS 37.0836
 
 20
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1473,6 +1475,16 @@ geändert
 
 GS 2022.076
 
+03.12.2024
+
+01.01.2025
+
+§ 30 Abs. 1
+
+geändert
+
+GS 2024.060
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0836
@@ -1480,11 +1492,58 @@ GS 37.0836
 180.10
 
 21
+Beschlussdatum
 
-Änderungstabelle - Nach Artikel
+Inkraft seit
+
 Element
 
-Beschluss
+Wirkung
+
+Publiziert mit
+
+03.12.2024
+
+01.01.2025
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 47 Abs. 1
+
+geändert
+
+GS 2024.060
+
+03.12.2024
+
+01.01.2025
+
+§ 51 Abs. 1
+
+geändert
+
+GS 2024.060
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+180.10
+
+22
+
+Änderungstabelle - Nach Paragraf
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -1742,6 +1801,16 @@ eingefügt
 
 GS 2014.049
 
+§ 30 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
+
 § 32 Abs. 1
 
 27.09.2022
@@ -1751,6 +1820,16 @@ GS 2014.049
 geändert
 
 GS 2022.076
+
+§ 32 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
 
 § 34 Abs. 4, Bst. h.
 
@@ -1802,6 +1881,16 @@ eingefügt
 
 GS 2014.049
 
+§ 47 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
+
 § 48 Abs. 2
 
 27.05.2014
@@ -1822,6 +1911,16 @@ geändert
 
 GS 2022.076
 
+§ 51 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.060
+
 § 57 Abs. 1, Bst. b.
 
 20.05.2014
@@ -1831,6 +1930,23 @@ GS 2022.076
 geändert
 
 GS 2014.046
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 37.0836
+
+180.10
+
+23
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 57 Abs. 4
 
