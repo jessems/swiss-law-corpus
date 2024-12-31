@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.21"
 title: "Verordnung über die Pflegefinanzierung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224464/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249352/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16956"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Pflegefinanzierung
-vom 14. Dezember 2010 (Stand 1. Januar 2023)
+vom 14. Dezember 2010 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -53,7 +53,7 @@ Art. 2
 Pflegekosten
 a) Höchstansätze
 
-Die Höchstansätze der Pflegekosten betragen: 6
+Die Höchstansätze der Pflegekosten betragen:6
 
 sGS 331.2.
 Im Amtsblatt veröffentlicht am 3. Januar 2011, ABl 2011, 21 ff.; in Vollzug ab 1. Januar 2011.
@@ -162,7 +162,7 @@ Der Leistungserbringer verlangt bei erstmaligem Heimeintritt einer versicherten
 Person die Einreichung der:
 a) Wohnsitzbescheinigung nach Art. 4 Abs. 2 des Gesetzes über die Pflegefinanzierung vom 13. Februar 20119; oder
 b) Kostengutsprache der zuständigen Stelle des Wohnsitzkantons nach Art. 7 des
-Gesetzes über die Pflegefinanzierung vom 13. Februar 2011 10.
+Gesetzes über die Pflegefinanzierung vom 13. Februar 201110.
 1
 
 7
@@ -228,10 +228,10 @@ Art. 7
 
 c) Zahlungsverkehr
 
-Das Departement des Innern leistet der Sozialversicherungsanstalt monatlich
+Das Gesundheitsdepartement leistet der Sozialversicherungsanstalt monatlich
 vorschüssig Akontozahlungen im Umfang des mutmasslichen Monatsbedarfs an
 Pflegekosten nach Art. 10 Abs. 2 des Gesetzes über die Pflegefinanzierung vom
-13. Februar 201114.
+13. Februar 201114.*
 1
 
 11
@@ -247,15 +247,13 @@ sGS 331.2.
 3
 
 331.21
-Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
-des Folgejahres die Jahresabrechnung über die an die Leistungserbringer erstatteten Pflegekostenbeiträge ein. Die Jahresabrechnung enthält wenigstens folgende
-Angaben über die erstatteten Pflegekostenbeiträge:*
+Die Sozialversicherungsanstalt reicht dem Gesundheitsdepartement bis 31. Januar des Folgejahres die Jahresabrechnung über die an die Leistungserbringer erstatteten Pflegekostenbeiträge ein. Die Jahresabrechnung enthält wenigstens folgende Angaben über die erstatteten Pflegekostenbeiträge:*
 a)* Summe je politische Gemeinde, die für die Kostentragung im Zeitpunkt der
 Abrechnung als zuständig gilt;
 b)* Übersicht je versicherte Person mit Angabe der Beträge und Rückerstattungsperiode.
 2
 
-Das Departement des Innern stellt der politischen Gemeinde die erstatteten Pflegekostenbeiträge nach Abs. 2 Bst. a dieser Bestimmung in Rechnung. Bestreitet die
+Das Gesundheitsdepartement stellt der politischen Gemeinde die erstatteten Pflegekostenbeiträge nach Abs. 2 Bst. a dieser Bestimmung in Rechnung. Bestreitet die
 politische Gemeinde die Kostentragungspflicht zum Zeitpunkt der Abrechnung,
 erfolgt die Rechnungstellung im Folgejahr des rechtskräftigen Entscheids über die
 Zuständigkeit zur Kostentragung.*
@@ -272,15 +270,13 @@ Durchführung der Pflegefinanzierung entstehenden Verwaltungsaufwand.
 Der Beitrag je politische Gemeinde je Jahr an die Kosten für den Verwaltungsaufwand der Sozialversicherungsanstalt bemisst sich nach der Zahl der versicherten Personen, für die eine politische Gemeinde zur Kostentragung zuständig ist.*
 1bis
 
-Das Departement des Innern:*
+Das Gesundheitsdepartement:*
 a)* leistet der Sozialversicherungsanstalt quartalsweise Akontozahlungen;
 b)* stellt den politischen Gemeinden ihren Kostenanteil am Verwaltungsaufwand
 in Rechnung.
 2
 
-Die Sozialversicherungsanstalt reicht dem Departement des Innern bis 31. Januar
-des Folgejahres die Jahresabrechnung des tatsächlichen Verwaltungsaufwands
-ein.*
+Die Sozialversicherungsanstalt reicht dem Gesundheitsdepartement bis 31. Januar des Folgejahres die Jahresabrechnung des tatsächlichen Verwaltungsaufwands ein.*
 3
 
 Art. 8a*
@@ -288,8 +284,8 @@ Art. 8a*
 e) Revisionsstelle
 
 Die Revisionsstelle der Sozialversicherungsanstalt prüft die Durchführung der
-Abrechnung der Pflegefinanzierung. Sie erstattet dem Departement des Innern
-jährlich Bericht.
+Abrechnung der Pflegefinanzierung. Sie erstattet dem Gesundheitsdepartement
+jährlich Bericht.*
 1
 
 Art. 9
@@ -315,7 +311,8 @@ Art. 10
 
 b) Unterlagen
 
-Die Leistungserbringer reichen dem Amt für Soziales bis 30. April des Folgejahres folgende Unterlagen ein:
+Die Leistungserbringer reichen dem Dienst für Pflege und Entwicklung bis 30.
+April des Folgejahres folgende Unterlagen ein:*
 a) Umlageschlüssel;
 b) Umlagen in Franken;
 c) Kostenstellenrechnung;
@@ -332,7 +329,7 @@ l)* Anlagebuchhaltung.
 
 2
 
-Das Amt für Soziales kann weitere Unterlagen verlangen.*
+Der Dienst für Pflege und Entwicklung kann weitere Unterlagen verlangen.*
 
 Art. 10a*
 
@@ -364,6 +361,7 @@ Menschen mit Behinderung vom 11. Dezember 201217 ein.
 
 II. Ambulante Pflege
 Art. 11
+1
 
 (2.)
 
@@ -371,8 +369,6 @@ Pflegekosten
 a) Höchstansätze
 
 Die Höchstansätze der Pflegekosten betragen:
-
-1
 
 Massnahmen
 Abklärung und Beratung
@@ -382,9 +378,9 @@ Grundpflege
 Art. 12
 
 Franken je Pflegestunde
-107.00*
-90.00*
-76.00*
+112.35*
+94.50*
+79.80*
 
 b) Bedarfsermittlungssystem
 
@@ -902,20 +898,27 @@ Art. 5, Abs. 2
 Art. 5a
 Art. 5b
 Art. 6, Abs. 2
+Art. 7, Abs. 1
+Art. 7, Abs. 2
 Art. 7, Abs. 2
 Art. 7, Abs. 2
 Art. 7, Abs. 2, a)
 Art. 7, Abs. 2, b)
 Art. 7, Abs. 3
 Art. 7, Abs. 3
+Art. 7, Abs. 3
 Art. 8
 Art. 8, Abs. 1bis
 Art. 8, Abs. 1bis
 Art. 8, Abs. 2
+Art. 8, Abs. 2
 Art. 8, Abs. 2, a)
 Art. 8, Abs. 2, b)
 Art. 8, Abs. 3
+Art. 8, Abs. 3
 Art. 8a
+Art. 8a, Abs. 1
+Art. 10, Abs. 1
 Art. 10, Abs. 1, e)
 Art. 10, Abs. 1, h)
 Art. 10, Abs. 1, i)
@@ -923,12 +926,7 @@ Art. 10, Abs. 1, j)
 Art. 10, Abs. 1, k)
 Art. 10, Abs. 1, l)
 Art. 10, Abs. 2
-Art. 10a
-Art. 11, Abs. 1, Tabelle,
-"Abklärung und Beratung" / "Franken je Pflegestunde"
-Art. 11, Abs. 1, Tabelle,
-"Untersuchung und Behandlung" / "Franken je
-Pflegestunde"
+Art. 10, Abs. 2
 
 10
 
@@ -954,21 +952,27 @@ eingefügt
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 Artikeltitel geändert
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 geändert
 geändert
-eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1001,45 +1005,58 @@ geändert
 2014–029
 2014–029
 2021-010
+2024-068
+2014–029
+2021-010
+2024-068
+2014–029
+2014–029
+2014–029
+2021-010
+2024-068
+2014–029
+
+17.12.2013
+17.12.2013
+17.12.2013
+09.02.2021
+10.12.2024
+17.12.2013
+09.02.2021
+10.12.2024
+17.12.2013
+17.12.2013
+17.12.2013
+09.02.2021
+10.12.2024
+17.12.2013
+
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2025
+01.01.2014
+01.01.2021
+01.01.2025
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2021
+01.01.2025
+01.01.2014
+
 2014–029
 2021-010
 2014–029
-2014–029
-2014–029
-2021-010
-2014–029
-
-17.12.2013
-17.12.2013
-17.12.2013
-09.02.2021
-17.12.2013
-09.02.2021
-17.12.2013
-17.12.2013
-17.12.2013
-09.02.2021
-17.12.2013
-
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2021
-01.01.2014
-01.01.2021
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2021
-01.01.2014
-
-2014–029
-2021-010
+2024-068
 2014–029
 2014–029
 2014–029
+2024-068
 2014–029
-2014–029
+2024-068
+2024-068
 2021-043
 2021-043
 2021-043
@@ -1047,16 +1064,19 @@ geändert
 2021-043
 2021-043
 2021-043
-2021-043
-2022-082
+2024-068
 
 17.12.2013
 09.02.2021
 17.12.2013
+10.12.2024
 17.12.2013
 17.12.2013
 17.12.2013
+10.12.2024
 17.12.2013
+10.12.2024
+10.12.2024
 25.05.2021
 25.05.2021
 25.05.2021
@@ -1064,16 +1084,19 @@ geändert
 25.05.2021
 25.05.2021
 25.05.2021
-25.05.2021
-20.12.2022
+10.12.2024
 
 01.01.2014
 01.01.2021
 01.01.2014
+01.01.2025
 01.01.2014
 01.01.2014
 01.01.2014
+01.01.2025
 01.01.2014
+01.01.2025
+01.01.2025
 01.07.2021
 01.07.2021
 01.07.2021
@@ -1081,32 +1104,80 @@ geändert
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.01.2023
-
-geändert
-
-2022-082
-
-20.12.2022
-
-01.01.2023
+01.01.2025
 
 331.21
 Bestimmung
+Art. 10a
+Art. 11, Abs. 1, Tabelle,
+"Abklärung und Beratung" / "Franken je Pflegestunde"
+Art. 11, Abs. 1, Tabelle,
+"Abklärung und Beratung" / "Franken je Pflegestunde"
+Art. 11, Abs. 1, Tabelle,
+"Untersuchung und Behandlung" / "Franken je
+Pflegestunde"
+Art. 11, Abs. 1, Tabelle,
+"Untersuchung und Behandlung" / "Franken je
+Pflegestunde"
+Art. 11, Abs. 1, Tabelle,
+"Grundpflege" / "Franken je Pflegestunde"
 Art. 11, Abs. 1, Tabelle,
 "Grundpflege" / "Franken je Pflegestunde"
 Art. 15a
 
 Änderungstyp
+eingefügt
 geändert
 
 nGS-Fundstelle
+2021-043
 2022-082
 
 Erlassdatum Vollzugsbeginn
+25.05.2021
+01.07.2021
 20.12.2022
 01.01.2023
+
+geändert
+
+2024-070
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2022-082
+
+20.12.2022
+
+01.01.2023
+
+geändert
+
+2024-070
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2022-082
+
+20.12.2022
+
+01.01.2023
+
+geändert
+
+2024-070
+
+17.12.2024
+
+01.01.2025
 
 eingefügt
 
@@ -1165,7 +1236,6 @@ Art. 8
 17.12.2013
 17.12.2013
 17.12.2013
-19.12.2017
 
 01.01.2014
 01.01.2014
@@ -1173,31 +1243,6 @@ Art. 8
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2018
-
-19.12.2017
-
-01.01.2018
-
-03.04.2018
-
-01.01.2019
-
-03.04.2018
-
-01.01.2019
-
-03.04.2018
-
-01.01.2019
-
-03.04.2018
-
-01.01.2019
-
-03.04.2018
-
-01.01.2019
 
 Art. 8, Abs. 1bis
 Art. 8, Abs. 2
@@ -1205,22 +1250,6 @@ Art. 8, Abs. 2, a)
 Art. 8, Abs. 2, b)
 Art. 8, Abs. 3
 Art. 8a
-Art. 2, Abs. 1, Tabelle,
-"Produkte auf der MiGeL in Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"Gesamt Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"1" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"1" / "Gesamt Franken je
-Tag"
-Art. 2, Abs. 1, Tabelle,
-"2" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"2" / "Gesamt Franken je
-Tag"
-Art. 2, Abs. 1, Tabelle,
-"3" / "Franken je Tag"
 
 Änderungstyp
 Grunderlass
@@ -1240,37 +1269,11 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
 
 nGS-Fundstelle
 46–8
 2014–029
 2014–029
-
-eingefügt
-
-2018-020
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
 2014–029
 2014–029
 2014–029
@@ -1285,12 +1288,41 @@ geändert
 2014–029
 2014–029
 2014–029
-2018-020
 
 11
 
 331.21
 Erlassdatum Vollzugsbeginn Bestimmung
+19.12.2017
+01.01.2018
+Art. 2, Abs. 1, Tabelle,
+"Produkte auf der MiGeL in Franken je Tag"
+19.12.2017
+01.01.2018
+Art. 2, Abs. 1, Tabelle,
+"Gesamt Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"1" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"1" / "Gesamt Franken je
+Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"2" / "Franken je Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"2" / "Gesamt Franken je
+Tag"
+03.04.2018
+01.01.2019
+Art. 2, Abs. 1, Tabelle,
+"3" / "Franken je Tag"
 03.04.2018
 01.01.2019
 Art. 2, Abs. 1, Tabelle,
@@ -1350,6 +1382,93 @@ Art. 2, Abs. 1, Tabelle,
 Art. 2, Abs. 1, Tabelle,
 "9" / "Gesamt Franken je
 Tag"
+
+12
+
+Änderungstyp
+eingefügt
+
+nGS-Fundstelle
+2018-020
+
+eingefügt
+
+2018-020
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+331.21
+Erlassdatum Vollzugsbeginn Bestimmung
 03.04.2018
 01.01.2019
 Art. 2, Abs. 1, Tabelle,
@@ -1383,252 +1502,124 @@ Art. 2, Abs. 2
 09.02.2021
 01.01.2021
 Art. 6, Abs. 2
-
-12
-
-Änderungstyp
-geändert
-
-nGS-Fundstelle
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-geändert
-
-2018-041
-
-eingefügt
-aufgehoben
-
-2018-041
-2021-010
-
-331.21
-Erlassdatum
 09.02.2021
-09.02.2021
-09.02.2021
-25.05.2021
-25.05.2021
-25.05.2021
-25.05.2021
-25.05.2021
-25.05.2021
-25.05.2021
-25.05.2021
-25.05.2021
-25.05.2021
-28.09.2021
-
-Vollzugsbeginn
 01.01.2021
-01.01.2021
-01.01.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.07.2021
-01.10.2021
-
-28.09.2021
-
-01.10.2021
-
-28.09.2021
-28.09.2021
-28.09.2021
-06.12.2022
-
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-06.12.2022
-
-01.01.2023
-
-Bestimmung
 Art. 7, Abs. 2
+09.02.2021
+01.01.2021
 Art. 7, Abs. 3
+09.02.2021
+01.01.2021
 Art. 8, Abs. 1bis
+25.05.2021
+01.07.2021
 Art. 1, Abs. 1
+25.05.2021
+01.07.2021
 Art. 1, Abs. 2
+25.05.2021
+01.07.2021
 Art. 10, Abs. 1, e)
+25.05.2021
+01.07.2021
 Art. 10, Abs. 1, h)
+25.05.2021
+01.07.2021
 Art. 10, Abs. 1, i)
+25.05.2021
+01.07.2021
 Art. 10, Abs. 1, j)
+25.05.2021
+01.07.2021
 Art. 10, Abs. 1, k)
+25.05.2021
+01.07.2021
 Art. 10, Abs. 1, l)
+25.05.2021
+01.07.2021
 Art. 10, Abs. 2
+25.05.2021
+01.07.2021
 Art. 10a
+28.09.2021
+01.10.2021
 Art. 2, Abs. 1, Tabelle,
 "Produkte auf der MiGeL in Franken je Tag"
+28.09.2021
+01.10.2021
 Art. 2, Abs. 1, Tabelle,
 "Gesamt Franken je Tag"
+28.09.2021
+01.01.2022
 Art. 3, Abs. 1
+28.09.2021
+01.01.2022
 Art. 4
+28.09.2021
+01.01.2022
 Art. 15a
+06.12.2022
+01.01.2023
 Art. 2, Abs. 1, Tabelle,
 "1" / "Franken je Tag"
+06.12.2022
+01.01.2023
 Art. 2, Abs. 1, Tabelle,
 "2" / "Franken je Tag"
+06.12.2022
+01.01.2023
 Art. 2, Abs. 1, Tabelle,
 "3" / "Franken je Tag"
+06.12.2022
+01.01.2023
 Art. 2, Abs. 1, Tabelle,
 "4" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"5" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"6" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"7" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"8" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"9" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"10" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"11" / "Franken je Tag"
-Art. 2, Abs. 1, Tabelle,
-"12" / "Franken je Tag"
-Art. 2, Abs. 2
 
 Änderungstyp
 geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
 
 nGS-Fundstelle
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+geändert
+
+2018-041
+
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+
+2018-041
+2021-010
 2021-010
 2021-010
 2021-010
@@ -1656,42 +1647,6 @@ geändert
 2021-078
 2021-078
 2021-078
-2022-067
-
-geändert
-
-2022-067
-
-geändert
-
-2022-067
-
-geändert
-
-2022-067
-
-geändert
-
-2022-067
-
-geändert
-
-2022-067
-
-geändert
-
-2022-067
-
-geändert
-
-2022-067
-
-geändert
-
-2022-067
-
-geändert
-
 2022-067
 
 geändert
@@ -1710,6 +1665,41 @@ geändert
 
 331.21
 Erlassdatum Vollzugsbeginn Bestimmung
+06.12.2022
+01.01.2023
+Art. 2, Abs. 1, Tabelle,
+"5" / "Franken je Tag"
+06.12.2022
+01.01.2023
+Art. 2, Abs. 1, Tabelle,
+"6" / "Franken je Tag"
+06.12.2022
+01.01.2023
+Art. 2, Abs. 1, Tabelle,
+"7" / "Franken je Tag"
+06.12.2022
+01.01.2023
+Art. 2, Abs. 1, Tabelle,
+"8" / "Franken je Tag"
+06.12.2022
+01.01.2023
+Art. 2, Abs. 1, Tabelle,
+"9" / "Franken je Tag"
+06.12.2022
+01.01.2023
+Art. 2, Abs. 1, Tabelle,
+"10" / "Franken je Tag"
+06.12.2022
+01.01.2023
+Art. 2, Abs. 1, Tabelle,
+"11" / "Franken je Tag"
+06.12.2022
+01.01.2023
+Art. 2, Abs. 1, Tabelle,
+"12" / "Franken je Tag"
+06.12.2022
+01.01.2023
+Art. 2, Abs. 2
 20.12.2022
 01.01.2023
 Art. 11, Abs. 1, Tabelle,
@@ -1723,6 +1713,43 @@ Pflegestunde"
 01.01.2023
 Art. 11, Abs. 1, Tabelle,
 "Grundpflege" / "Franken je Pflegestunde"
+10.12.2024
+01.01.2025
+Art. 7, Abs. 1
+10.12.2024
+01.01.2025
+Art. 7, Abs. 2
+10.12.2024
+01.01.2025
+Art. 7, Abs. 3
+10.12.2024
+01.01.2025
+Art. 8, Abs. 2
+10.12.2024
+01.01.2025
+Art. 8, Abs. 3
+10.12.2024
+01.01.2025
+Art. 8a, Abs. 1
+10.12.2024
+01.01.2025
+Art. 10, Abs. 1
+10.12.2024
+01.01.2025
+Art. 10, Abs. 2
+17.12.2024
+01.01.2025
+Art. 11, Abs. 1, Tabelle,
+"Abklärung und Beratung" / "Franken je Pflegestunde"
+17.12.2024
+01.01.2025
+Art. 11, Abs. 1, Tabelle,
+"Untersuchung und Behandlung" / "Franken je
+Pflegestunde"
+17.12.2024
+01.01.2025
+Art. 11, Abs. 1, Tabelle,
+"Grundpflege" / "Franken je Pflegestunde"
 
 14
 
@@ -1730,6 +1757,40 @@ Art. 11, Abs. 1, Tabelle,
 geändert
 
 nGS-Fundstelle
+2022-067
+
+geändert
+
+2022-067
+
+geändert
+
+2022-067
+
+geändert
+
+2022-067
+
+geändert
+
+2022-067
+
+geändert
+
+2022-067
+
+geändert
+
+2022-067
+
+geändert
+
+2022-067
+
+geändert
+geändert
+
+2022-067
 2022-082
 
 geändert
@@ -1739,3 +1800,31 @@ geändert
 geändert
 
 2022-082
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+2024-068
+2024-068
+2024-068
+2024-068
+2024-068
+2024-068
+2024-068
+2024-068
+2024-070
+
+geändert
+
+2024-070
+
+geändert
+
+2024-070
