@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.12"
 title: "Contrat-type de travail des jeunes gens au pair majeurs"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234635/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31306"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.12: Contrat-type de travail des jeunes gens au pair majeurs(2) (CTT-
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Contrat-type de travail des jeunes
 gens au pair majeurs
@@ -110,12 +110,12 @@ Salaire mensuel x
 Salaire mensuel x
 12
 13
-3 161,60 fr.
+3 182,40 fr.
 
-2 918,40 fr.
+2 937,60 fr.
 
 Salaire horaire
-24,32 fr.(6)
+24,48 fr.(7)
 
 2 Le salaire en espèces est versé pendant les heures de travail au plus tard le dernier jour du mois ou, si ce
 
@@ -318,6 +318,7 @@ a. : 9/2, 9/3 (d. : 9/4-5 >> 9/2-3)
 4. n. : 9/4, 18/5; n.t. : 9/1, 12
 5. n.t. : 9/1, 18/1 phr. 1, 18/1b, 18/4, 18/5
 6. n.t. : 9/1
+7. n.t. : 9/1
 
 18.12.2012
 13.05.2016
@@ -329,10 +330,12 @@ a. : 9/2, 9/3 (d. : 9/4-5 >> 9/2-3)
 17.12.2021
 15.12.2022
 14.11.2023
+18.11.2024
 
 01.07.2018
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 5
