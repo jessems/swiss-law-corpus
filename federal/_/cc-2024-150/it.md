@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2024/150"
 title: "Ordinanza del 27 marzo 2024 concernente la tassa sul traffico pesante (Ordinanza sul traffico pesante, OTTP)"
 short: "OTTP"
 lang: "it"
-version: "2024-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20240501/it/xml/fedlex-data-admin-ch-eli-cc-2024-150-20240501-it-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/150/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2024-150-20250101-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>concernente la tassa sul traffico pesante
 
 (Ordinanza sul traffico pesante, OTTP)
 
-del 27 marzo 2024 (Stato 1° maggio 2024)
+del 27 marzo 2024 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -149,13 +149,13 @@ Per i seguenti veicoli fa stato il peso indicato qui appresso:
 
 Per i veicoli assoggettati alla tassa commisurata alle prestazioni la tassa per chilometro percorso e per tonnellata determinante ammonta a:
 
-- a. 3,10 centesimi per la categoria di tassa 1;
-- b. 2,69 centesimi per la categoria di tassa 2;
-- c. 2,28 centesimi per la categoria di tassa 3.
+- a. 3,26 centesimi per la categoria di tassa 1;
+- b. 2,82 centesimi per la categoria di tassa 2;
+- c. 2,39 centesimi per la categoria di tassa 3.[^14]
 
 <sup>2</sup> Per l’assegnazione dei veicoli alle categorie di tassa fa stato l’allegato 1. Se non è possibile provare che un veicolo rientra nella categoria 2 o 3, si applica la categoria di tassa 1.
 
-<sup>3</sup> I veicoli assegnati alla categoria di tassa 3 rimangono classificati in questa categoria per almeno sette anni. Il termine decorre dal momento in cui, conformemente agli allegati 2 e 5 OETV[^14] e all’ordinanza del 19 giugno 1995[^15] concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi, la rispettiva classe di emissione diventa obbligatoria per la prima messa in circolazione di veicoli nuovi.
+<sup>3</sup> I veicoli assegnati alla categoria di tassa 3 rimangono classificati in questa categoria per almeno sette anni. Il termine decorre dal momento in cui, conformemente agli allegati 2 e 5 OETV[^15] e all’ordinanza del 19 giugno 1995[^16] concernente le esigenze tecniche per gli autoveicoli di trasporto e i loro rimorchi, la rispettiva classe di emissione diventa obbligatoria per la prima messa in circolazione di veicoli nuovi.
 
 ## Capitolo 3: Disciplinamenti speciali per veicoli con scopi d’impiego particolari
 
@@ -390,7 +390,7 @@ I detentori di veicoli a motore esteri con un sistema di rilevazione nel veicolo
 
 ###### Art. 32 Trasmissione di indicazioni relative ai veicoli di riserva svizzeri
 
-Chi mette a disposizione o possiede un veicolo di riserva svizzero secondo l’articolo 9 capoverso 4 OAV[^16] deve trasmettere all’UDSC le seguenti indicazioni, prima di ogni utilizzo del veicolo:
+Chi mette a disposizione o possiede un veicolo di riserva svizzero secondo l’articolo 9 capoverso 4 OAV[^17] deve trasmettere all’UDSC le seguenti indicazioni, prima di ogni utilizzo del veicolo:
 
 - a. le indicazioni secondo l’articolo 31 capoverso 1;
 - b. il numero d’identificazione delle imprese (IDI) dell’utente o, se l’utente non dispone di un IDI, il numero di partner commerciale dell’UDSC;
@@ -564,7 +564,7 @@ Se i chilometri sono determinati manualmente a causa di un guasto o difetto al s
 
 ## Capitolo 5: ...
 
-###### Art. 45 e 46[^17]
+###### Art. 45 e 46[^18]
 
 ## Capitolo 6: Determinazione e riscossione della tassa
 
@@ -647,7 +647,7 @@ L’UDSC può esigere una garanzia a copertura di tasse, interessi e costi, comp
 - a. il pagamento è a rischio;
 - b. la persona assoggettata al pagamento della tassa è in ritardo con il pagamento della tassa e di eventuali interessi.
 
-<sup>2</sup> Nella decisione di richiesta di garanzia devono essere indicati il motivo giuridico della garanzia, l’importo da garantire e l’ufficio incaricato di ricevere la garanzia; la decisione vale come decreto di sequestro ai sensi dell’articolo 274 della legge federale dell’11 aprile 1889[^18] sulla esecuzione e sul fallimento.
+<sup>2</sup> Nella decisione di richiesta di garanzia devono essere indicati il motivo giuridico della garanzia, l’importo da garantire e l’ufficio incaricato di ricevere la garanzia; la decisione vale come decreto di sequestro ai sensi dell’articolo 274 della legge federale dell’11 aprile 1889[^19] sulla esecuzione e sul fallimento.
 
 <sup>3</sup> Il ricorso contro le decisioni di richiesta di garanzia è retto dall’articolo 23 LTTP. Esso non ha effetto sospensivo.
 
@@ -789,7 +789,7 @@ L’UDSC può esigere prestazioni di garanzia da parte del fornitore del SET se 
 
 ###### Art. 67
 
-Per l’aggiudicazione della commessa al fornitore secondo l’articolo 11*a* capoverso 1 LTTP si applica la legge federale del 21 giugno 2019[^19] sugli appalti pubblici.
+Per l’aggiudicazione della commessa al fornitore secondo l’articolo 11*a* capoverso 1 LTTP si applica la legge federale del 21 giugno 2019[^20] sugli appalti pubblici.
 
 ## Capitolo 6: Termine per la trasmissione dei dati da parte del fornitore del NETS
 
@@ -803,9 +803,104 @@ Il fornitore del NETS deve trasmettere all’UDSC i dati che gli sono stati tras
 
 L’UDSC verifica periodicamente, ma almeno ogni cinque anni, l’importo della controprestazione per i fornitori autorizzati. Se necessario, propone al DFF un adeguamento dell’importo della controprestazione.
 
-# Titolo quarto: ...
+# Titolo quarto: Riscossione forfettaria della tassa (art. 4 cpv. 2 e 9 LTTP)
 
-###### Art. 70–81[^20]
+## Capitolo 1: Veicoli svizzeri
+
+### Sezione 1: In generale
+
+###### Art. 70 Periodo fiscale
+
+Il periodo fiscale per i veicoli svizzeri assoggettati alla tassa forfettaria inizia il primo giorno dell’anno civile e termina l’ultimo giorno dell’anno civile.
+
+###### Art. 71 Pagamento della tassa
+
+<sup>1</sup> La tassa forfettaria deve essere pagata prima dell’inizio del periodo fiscale.
+
+<sup>2</sup> Essa diventa esigibile con l’immatricolazione ufficiale e, in seguito, all’inizio di ogni anno.
+
+<sup>3</sup> Per il termine e le modalità di pagamento fanno stato le disposizioni cantonali disciplinanti la riscossione dell’imposta sui veicoli a motore.
+
+###### Art. 72 Competenza per la riscossione della tassa
+
+<sup>1</sup> La tassa forfettaria per i veicoli svizzeri è riscossa dal Cantone in cui il veicolo è immatricolato (Cantone di stanza).
+
+<sup>2</sup> In caso di trasferimento in un altro Cantone del luogo di stanza di un veicolo, il nuovo Cantone di stanza è competente per la riscossione della tassa a partire dal giorno in cui avviene il trasferimento. Il Cantone di stanza precedente restituisce la tassa che ha già riscosso per il periodo in cui il nuovo Cantone è competente.
+
+###### Art. 73 Pagamento della tassa per veicoli con targhe intercambiabili
+
+Per i veicoli con targhe intercambiabili la tassa forfettaria deve essere pagata soltanto per il veicolo assoggettato all’aliquota più elevata.
+
+###### Art. 74 Restituzione della tassa in caso di messa fuori circolazione del veicolo
+
+<sup>1</sup> Se un veicolo è messo fuori circolazione durante un periodo fiscale, la tassa è restituita al detentore in maniera proporzionale.
+
+<sup>2</sup> Per la procedura di restituzione fanno stato le disposizioni cantonali disciplinanti la riscossione dell’imposta sui veicoli a motore.
+
+<sup>3</sup> Gli importi inferiori a 50 franchi non devono essere restituiti.
+
+###### Art. 75 Restituzione per corse all’estero
+
+<sup>1</sup> Per ogni giorno per il quale è comprovato che un veicolo circola esclusivamente all’estero al detentore è restituito, su domanda, 1/360 della tassa annuale. Per i giorni in cui il veicolo circola sia all’estero sia nel territorio doganale non vi è alcun diritto alla restituzione.
+
+<sup>2</sup> Le domande di restituzione devono essere presentate all’UDSC entro un anno dalla fine del periodo fiscale. L’UDSC può esigere mezzi di prova.
+
+<sup>3</sup> Gli importi inferiori a 50 franchi per domanda non sono restituiti.
+
+### Sezione 2: Dichiarazione per veicoli utilizzati nel traffico di linea
+
+###### Art. 76 Principio
+
+<sup>1</sup> Per i veicoli utilizzati nel traffico di linea deve essere presentata una dichiarazione.
+
+<sup>2</sup> La dichiarazione deve essere presentata per ogni veicolo.
+
+###### Art. 77 Contenuto della dichiarazione
+
+La dichiarazione deve contenere le seguenti indicazioni:
+
+- a. il numero di telaio;
+- b. il periodo della messa in circolazione;
+- c. il chilometraggio al momento della messa in circolazione o all’inizio dell’anno;
+- d. il chilometraggio al momento della messa fuori circolazione o alla fine dell’anno;
+- e. i chilometri percorsi nel traffico di linea o fuori dal traffico di linea.
+
+###### Art. 78 Termine per la presentazione della dichiarazione
+
+<sup>1</sup> La dichiarazione deve essere effettuata entro la fine del secondo trimestre dell’anno successivo al periodo fiscale.
+
+<sup>2</sup> Se il detentore del veicolo presenta, entro il termine, una domanda di restituzione dell’imposta sugli oli minerali secondo l’articolo 18 capoverso 1<sup>bis</sup> della legge federale del 21 giugno 1996[^21] sull’imposizione degli oli minerali, questa domanda vale come dichiarazione.
+
+<sup>3</sup> Se la dichiarazione viene omessa, l’UDSC riscuote la tassa secondo l’articolo 3 per l’intero periodo.
+
+## Capitolo 2: Veicoli esteri
+
+###### Art. 79 Pagamento della tassa
+
+<sup>1</sup> Per i veicoli esteri per i quali la tassa è riscossa in modo forfettario, la tassa deve essere pagata prima dell’inizio dell’obbligo fiscale.
+
+<sup>2</sup> In occasione del pagamento della tassa, la persona assoggettata al pagamento della tassa deve indicare la data dell’entrata nel territorio doganale e la prevista data di uscita dallo stesso.
+
+<sup>3</sup> L’UDSC rilascia una quietanza dopo il pagamento della tassa. Questa serve da prova del pagamento. Una decisione d’imposizione viene notificata se la persona assoggettata al pagamento della tassa la richiede entro 30 giorni dal rilascio della quietanza.
+
+###### Art. 80 Importo della tassa in caso di obbligo fiscale inferiore a un anno
+
+<sup>1</sup>
+
+Se l’obbligo fiscale dura meno di un anno, la tassa è calcolata in maniera proporzionale. Espressa in per cento delle aliquote secondo l’articolo 3 essa corrisponde a:
+
+- a. se il veicolo si trova nel territorio doganale per un mese o per più mesi consecutivi: 9 per cento per ogni mese intero e 0,5 per cento per ogni mese non intero in cui si trova nel territorio doganale;
+- b. se il veicolo si trova nel territorio doganale per meno di un mese: 0,5 per cento al giorno, ma almeno a 25 franchi per veicolo.
+
+<sup>2</sup> La tassa calcolata al giorno corrisponde, per ogni veicolo, al massimo all’aliquota mensile per la categoria di veicoli interessata.
+
+<sup>3</sup> Se la prova del pagamento è restituita all’UDSC prima della fine dell’ultimo giorno per il quale la tassa è stata pagata, vi è diritto a una restituzione proporzionale della tassa.
+
+<sup>4</sup> Gli importi inferiori a 50 franchi non sono restituiti.
+
+###### Art. 81 Sistema d’informazione
+
+Le indicazioni secondo l’articolo 79 capoverso 2 devono essere fornite tramite il sistema d’informazione messo a disposizione dall’UDSC.
 
 # Titolo quinto: Mezzi di pagamento accettati
 
@@ -853,7 +948,7 @@ I proventi netti corrispondono alle entrate correnti dalla tassa dopo deduzione:
 - d. dei contributi ai Cantoni per l’esecuzione dei controlli del traffico pesante (art. 99);
 - e. delle perdite su debitori.
 
-<sup>2</sup> Le entrate correnti corrispondono alle entrate lorde dalla tassa dopo deduzione delle restituzioni della tassa e della quota del Principato del Liechtenstein secondo l’articolo 6 paragrafo 2 del Trattato dell’11 aprile 2000[^21] tra la Confederazione Svizzera e il Principato del Liechtenstein concernente la tassa sul traffico pesante commisurata alle prestazioni nel Principato del Liechtenstein.
+<sup>2</sup> Le entrate correnti corrispondono alle entrate lorde dalla tassa dopo deduzione delle restituzioni della tassa e della quota del Principato del Liechtenstein secondo l’articolo 6 paragrafo 2 del Trattato dell’11 aprile 2000[^22] tra la Confederazione Svizzera e il Principato del Liechtenstein concernente la tassa sul traffico pesante commisurata alle prestazioni nel Principato del Liechtenstein.
 
 ###### Art. 85 Ripartizione della quota dei proventi netti destinata ai Cantoni
 
@@ -882,7 +977,7 @@ Il 76,5 per cento della quota dei Cantoni è ripartito tra i Cantoni come segue:
 Per la lunghezza della rete stradale sono determinanti i dati più recenti riguardanti:
 
 - a. le strade nazionali secondo i rilevamenti dell’Ufficio federale di statistica;
-- b. la rete delle strade principali secondo l’allegato 2 dell’ordinanza del 7 novembre 2007[^22] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata per il traffico stradale (OUMin);
+- b. la rete delle strade principali secondo l’allegato 2 dell’ordinanza del 7 novembre 2007[^23] concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata per il traffico stradale (OUMin);
 - c. le strade cantonali, escluse le strade principali, e le altre strade aperte ai veicoli a motore secondo i rilevamenti dell’Ufficio federale di statistica.
 
 <sup>3</sup> Per quanto riguarda gli oneri stradali si applica l’articolo 30 OUMin.
@@ -1051,7 +1146,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 102 Apparecchi per la determinazione della prestazione chilometrica
 
-<sup>1</sup> L’UDSC può consegnare apparecchi di rilevazione secondo l’articolo 15 dell’ordinanza del 6 marzo 2000[^23] sul traffico pesante (OTTP anteriore) per la determinazione della prestazione chilometrica fino alla messa fuori servizio dell’infrastruttura per il montaggio di questi apparecchi, ma al massimo fino al 31 dicembre 2024.
+<sup>1</sup> L’UDSC può consegnare apparecchi di rilevazione secondo l’articolo 15 dell’ordinanza del 6 marzo 2000[^24] sul traffico pesante (OTTP anteriore) per la determinazione della prestazione chilometrica fino alla messa fuori servizio dell’infrastruttura per il montaggio di questi apparecchi, ma al massimo fino al 31 dicembre 2024.
 
 <sup>2</sup> Gli apparecchi di rilevazione per la determinazione della prestazione chilometrica consegnati dall’UDSC sulla base dell’OTTP anteriore possono essere utilizzati, ai fini della determinazione dei chilometri percorsi, fino all’impiego di un sistema di rilevazione nel veicolo di un fornitore del NETS o del SET, ma al massimo fino al 31 dicembre 2025. In seguito devono essere restituiti all’UDSC, su richiesta.
 
@@ -1109,7 +1204,7 @@ Allegato 1
 
 # Categorie di tassa
 
-I titoli e i riferimenti completi delle disposizioni legali dellʼUE nonché i titoli dei regolamenti UNECE e i loro complementi sono elencati nell’allegato 2 OETV[^24].
+I titoli e i riferimenti completi delle disposizioni legali dellʼUE nonché i titoli dei regolamenti UNECE e i loro complementi sono elencati nell’allegato 2 OETV[^25].
 
 I regolamenti UNECE possono essere consultati e ottenuti presso l’ufficio indicato all’articolo 3*a* capoverso 2 OETV.
 
@@ -1282,7 +1377,7 @@ Allegato 3
 |  | Lunghezza delle strade (20 %) |  |  |  |  | Oneri stradali (15 %) |  | Popolazione (60 %) |  | Imposizione dei veicoli a motore (5 %) |  |  |  | Quota cantonale totale secondo il coefficiente (76,5 %) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Cantone | Strade nazionali <br>e principali in km | Quota cantonale in 1000 fr. | Strade cantonali <br>e comunali in km | Quota cantonale in 1000 fr. | Quota cantonale <br>totale in 1000 fr. | Spese stradali nette in 1000 fr. | Quota cantonale <br>in 1000 fr. | Popolazione residente media | Quota cantonale <br>in 1000 fr. | Quantità di veicoli <br>e rimorchi | Imposta sui veicoli a motore per Cantone in 1000 fr. | Indice d’imposizione <br>veicoli a motore | Coefficiente quantità–imposizione | Quota cantonale in 1000 fr. | in 1000 fr. |
-| ZH[^25] | 245.21 | 452[^26] | 8138.10 | 779[^27] | 1231[^28] | 2 826 939 | 1856[^29] | 1 545 171 | 8209[^30] | 1 029 419 | 334 571 | 95.31[^31] | 98 114 596[^32] | 554[^33] | 11 850[^34] |
+| ZH[^26] | 245.21 | 452[^27] | 8138.10 | 779[^28] | 1231[^29] | 2 826 939 | 1856[^30] | 1 545 171 | 8209[^31] | 1 029 419 | 334 571 | 95.31[^32] | 98 114 596[^33] | 554[^34] | 11 850[^35] |
 | Totale tutti i Cantoni | 4151 | 7650 | 79 963 | 7650 | 17 000 | 17 481 938 | 11 475 | 8 639 331 | 45 900 | 6 771 267 | 2 308 452 | 100 | 676 965 286 | 3825 | 76 500 |
 | Fonte dei dati: | Strade nazionali, cantonali e comunali: Ufficio federale di statistica (UST) Strade principali: Ufficio federale delle strade (USTRA) | Completamento della rete, contributi federali per strade principali e Cantoni senza strade nazionali: USTRA Spese cantonali per strade cantonali e comunali: UST Protezione contro l’inquinamento fonico: Ufficio federale dell’ambiente (UFAM) | UST | UST |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -1333,15 +1428,15 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 6 marzo 2000[^35] sul traffico pesante;
-- 2. l’ordinanza del 1° settembre 2000[^36] sulla restituzione della tassa sul traffico pesante per i trasporti eseguiti sui percorsi iniziali e finali nel traffico combinato non accompagnato;
-- 3. l’ordinanza del 16 ottobre 2000[^37] concernente la restituzione della tassa sul traffico pesante per i trasporti di legname greggio.
+- 1. l’ordinanza del 6 marzo 2000[^36] sul traffico pesante;
+- 2. l’ordinanza del 1° settembre 2000[^37] sulla restituzione della tassa sul traffico pesante per i trasporti eseguiti sui percorsi iniziali e finali nel traffico combinato non accompagnato;
+- 3. l’ordinanza del 16 ottobre 2000[^38] concernente la restituzione della tassa sul traffico pesante per i trasporti di legname greggio.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^38]
+...[^39]
 
 [^1]: RS 641.81
 [^2]: RS 631.0
@@ -1356,28 +1451,29 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^11]: RS 741.41
 [^12]: RS 631.01
 [^13]: RS 741.41
-[^14]: RS 741.41
-[^15]: RS 741.412
-[^16]: RS 741.31
-[^17]: Entrano in vigore il 1° ottobre 2025.
-[^18]: RS 281.1
-[^19]: RS 172.056.1
-[^20]: Entrano in vigore il 1° gennaio 2025.
-[^21]: RS 0.641.851.41
-[^22]: RS 725.116.21
-[^23]: [RU 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 all. n. II 2, 3275; 2017 2649 n. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
-[^24]: RS 741.41
-[^25]: Esempio sulla base dei dati del Cantone di Zurigo relativi al 2022.
-[^26]: Totale della quota cantonale in fr. 1000 divisa per il totale dei chilometri delle strade nazionali e principali moltiplicati per i chilometri delle strade nazionali e principali sul territorio cantonale.
-[^27]: Totale della quota cantonale in fr. 1000 divisa per il totale dei chilometri delle strade cantonali e comunali moltiplicati per i chilometri delle strade cantonali e comunali sul territorio cantonale.
-[^28]: Quota cantonale in fr. 1000 (strade nazionali e principali) sommata alla quota cantonale in fr. 1000 (strade cantonali e comunali).
-[^29]: Totale della quota cantonale in fr. 1000 divisa per il totale delle spese stradali in fr. 1000 moltiplicate per le spese stradali del Cantone in fr. 1000.
-[^30]: Totale della quota cantonale in fr. 1000 divisa per il totale della popolazione media moltiplicata per la popolazione media del Cantone.
-[^31]: (Imposta sui veicoli a motore del Cantone moltiplicata per 1000 divisa per la quantità di veicoli a motore e rimorchi del Cantone) diviso per (il totale dell’imposta sui veicoli a motore moltiplicata per 1000 divisa per il totale della quantità di veicoli a motore e rimorchi del Cantone) moltiplicato per 100.
-[^32]: Quantità di veicoli a motore e rimorchi del Cantone moltiplicata per l’indice d’imposizione dei veicoli a motore del Cantone.
-[^33]: Totale della quota cantonale in fr. 1000 divisa per il totale del coefficiente quantità–imposizione moltiplicato per il coefficiente quantità–imposizione del Cantone.
-[^34]: Totale della quota cantonale in fr. 1000.
-[^35]: [RU 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 all. n. II 2, 3275; 2017 2649 n. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
-[^36]: [RU 2000 2621]
-[^37]: [RU 2000 2739]
-[^38]: Le mod. possono essere consultate alla RU 2024 150
+[^14]: Nuovo testo giusta il n. I dell’O del 20 set. 2024, in vigore dal 1° gen. 2025 (RU 2024 522).
+[^15]: RS 741.41
+[^16]: RS 741.412
+[^17]: RS 741.31
+[^18]: Entrano in vigore il 1° ottobre 2025.
+[^19]: RS 281.1
+[^20]: RS 172.056.1
+[^21]: RS 641.61
+[^22]: RS 0.641.851.41
+[^23]: RS 725.116.21
+[^24]: [RU 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 all. n. II 2, 3275; 2017 2649 n. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
+[^25]: RS 741.41
+[^26]: Esempio sulla base dei dati del Cantone di Zurigo relativi al 2022.
+[^27]: Totale della quota cantonale in fr. 1000 divisa per il totale dei chilometri delle strade nazionali e principali moltiplicati per i chilometri delle strade nazionali e principali sul territorio cantonale.
+[^28]: Totale della quota cantonale in fr. 1000 divisa per il totale dei chilometri delle strade cantonali e comunali moltiplicati per i chilometri delle strade cantonali e comunali sul territorio cantonale.
+[^29]: Quota cantonale in fr. 1000 (strade nazionali e principali) sommata alla quota cantonale in fr. 1000 (strade cantonali e comunali).
+[^30]: Totale della quota cantonale in fr. 1000 divisa per il totale delle spese stradali in fr. 1000 moltiplicate per le spese stradali del Cantone in fr. 1000.
+[^31]: Totale della quota cantonale in fr. 1000 divisa per il totale della popolazione media moltiplicata per la popolazione media del Cantone.
+[^32]: (Imposta sui veicoli a motore del Cantone moltiplicata per 1000 divisa per la quantità di veicoli a motore e rimorchi del Cantone) diviso per (il totale dell’imposta sui veicoli a motore moltiplicata per 1000 divisa per il totale della quantità di veicoli a motore e rimorchi del Cantone) moltiplicato per 100.
+[^33]: Quantità di veicoli a motore e rimorchi del Cantone moltiplicata per l’indice d’imposizione dei veicoli a motore del Cantone.
+[^34]: Totale della quota cantonale in fr. 1000 divisa per il totale del coefficiente quantità–imposizione moltiplicato per il coefficiente quantità–imposizione del Cantone.
+[^35]: Totale della quota cantonale in fr. 1000.
+[^36]: [RU 2000 1170; 2004 4525; 2007 4695, 5011, 5987 art. 35; 2008 769, 1653; 2009 4333; 2012 3423; 2016 513, 1859 all. n. II 2, 3275; 2017 2649 n. II, 6789; 2018 1521; 2019 237; 2021 55, 589, 623; 2023 803]
+[^37]: [RU 2000 2621]
+[^38]: [RU 2000 2739]
+[^39]: Le mod. possono essere consultate alla RU 2024 150
