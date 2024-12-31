@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2024-11-06"
-source: "https://www.lexfind.ch/tolv/247469/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249874/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 6 novembre 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -33,8 +33,7 @@ décembre 1956,
 arrête :
 Art. 1
 Départements
-1
-L’administration cantonale se compose de la chancellerie d’Etat et des 7 départements suivants :
+1 L’administration cantonale se compose de la chancellerie d’Etat et des 7 départements suivants :
 a) finances, ressources humaines et affaires extérieures;
 b) instruction publique, formation et jeunesse;
 c) institutions et numérique;
@@ -42,12 +41,10 @@ d) territoire;
 e) santé et mobilités;
 f) économie et emploi;
 g) cohésion sociale.
-2
-La chancellerie d’Etat est placée sous l’autorité de la présidente ou du président du Conseil d'Etat.
+2 La chancellerie d’Etat est placée sous l’autorité de la présidente ou du président du Conseil d'Etat.
 Art. 2
 Chancellerie d'Etat (CHA)
-1
-La chancellerie d'Etat comprend :
+1 La chancellerie d'Etat comprend :
 a) le secrétariat général, qui comprend :
 1° la direction administrative et financière, qui comprend :
 – le service des finances,
@@ -66,8 +63,7 @@ b) la direction du support et des opérations de vote, qui comprend :
 3° le centre de compétences des droits politiques;
 c) les Archives d'Etat de Genève;
 d) le service des affaires européennes, régionales et fédérales.
-2
-Les organismes suivants sont rattachés administrativement à la chancellerie d'Etat :
+2 Les organismes suivants sont rattachés administrativement à la chancellerie d'Etat :
 a) le groupe de confiance;
 b) le préposé cantonal à la protection des données et à la transparence;
 c) le bureau de médiation administrative;
@@ -75,10 +71,10 @@ d) le responsable de la gestion globale des risques de l'Etat.
 Source SILGENEVE PUBLIC, 1
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
+
 Art. 3
 Finances, ressources humaines et affaires extérieures (DF)
-1
-Le département des finances, des ressources humaines et des affaires extérieures comprend :
+1 Le département des finances, des ressources humaines et des affaires extérieures comprend :
 a) le secrétariat général, qui comprend :
 1° la direction financière,
 2° la direction des ressources humaines,
@@ -117,35 +113,31 @@ g) la direction générale des poursuites et des faillites, qui comprend :
 h) la direction des affaires internationales, qui comprend :
 1° le service de la Genève internationale,
 2° le service de la solidarité internationale.
-2
-Les organismes suivants sont rattachés administrativement au département :
+2 Les organismes suivants sont rattachés administrativement au département :
 a) le service d'audit interne de l'Etat de Genève;
 b) le bureau de l’Amiable compositeur.
-3
-Les organismes suivants sont placés sous la surveillance du département :
+3 Les organismes suivants sont placés sous la surveillance du département :
 a) l’autorité cantonale de surveillance des fondations et des institutions de prévoyance;
 b) les Rentes genevoises – Assurance pour la vieillesse;
 c) la caisse publique de prêts sur gages;
 d) la Fondation des immeubles pour les organisations internationales (FIPOI);
 e) l’Aéroport international de Genève.
-4
-L’office du personnel de l'Etat gère administrativement :
+4 L’office du personnel de l'Etat gère administrativement :
 a) le personnel du secrétariat général du Grand Conseil sur délégation du bureau du Grand Conseil;
 b) les magistrats et le personnel du pouvoir judiciaire sur délégation de la commission de gestion du pouvoir
 judiciaire;
 c) les magistrats et le personnel de la Cour des comptes sur délégation de la Cour des comptes.
 Art. 4
 Instruction publique, formation et jeunesse (DIP)
-1
-Le département de l’instruction publique, de la formation et de la jeunesse comprend :
+1 Le département de l’instruction publique, de la formation et de la jeunesse comprend :
 a) le secrétariat général, qui comprend :
 1° la direction des finances,
 2° la direction des ressources humaines,
 3° la direction de la gestion des risques et de la qualité,
-4° la direction de la logistique,
 Source SILGENEVE PUBLIC, 2
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
+4° la direction de la logistique,
 5° la direction de l'organisation et de la sécurité de l'information,
 6° la direction des affaires juridiques;
 b) l'unité des hautes écoles;
@@ -154,19 +146,15 @@ c) les services partagés, soit :
 2° le service de la recherche en éducation,
 3° le service écoles-médias,
 4° le service écoles et sport, art, citoyenneté;
-d) la direction générale de l'office de l'enfance et de la jeunesse qui comprend :
-1° la direction de la promotion de la santé et de la prévention pour l'enfance et la jeunesse, qui comprend :
-– le service de santé de l'enfance et de la jeunesse,
-– le service dentaire scolaire,
-2° la direction de la protection de l'enfance et de la jeunesse, qui comprend :
-– le service de protection des mineurs,
-3° la direction de la coordination des prestations déléguées et de la surveillance, qui comprend :
-– le service de la pédagogie spécialisée,
-– le service d'autorisation et de surveillance de l'accueil de jour,
-– le service d'autorisation et de surveillance des lieux de placement,
-– le service d’évaluation et d’accompagnement de la séparation parentale,
-4° dont dépend :
-– l'unité d'assistance personnelle;
+d) l'office cantonal de l'enfance et de la jeunesse, qui comprend :
+1° la direction générale, dont dépend l'unité d'assistance personnelle,
+2° le service de santé de l'enfance et de la jeunesse,
+3° le service dentaire scolaire,
+4° le service de protection des mineurs,
+5° le service d'évaluation et d'accompagnement de la séparation parentale,
+6° le service de la pédagogie spécialisée,
+7° le service d'autorisation et de surveillance des lieux de placement,
+8° le service d'autorisation et de surveillance de l'accueil de jour;(5)
 e) la direction générale de l'office médico-pédagogique, qui comprend :
 1° les établissements spécialisés et de l'intégration,
 2° les centres de continuité d’enseignement aux Hôpitaux universitaires de Genève et au centre éducatif
@@ -192,8 +180,7 @@ h) la direction générale de l'office pour l'orientation, la formation professi
 2° le service d'orientation scolaire et professionnelle,
 3° le service de la formation professionnelle,
 4° le service de la formation continue.
-2
-Les organismes suivants sont placés sous la surveillance du département :
+2 Les organismes suivants sont placés sous la surveillance du département :
 a) l'Université de Genève;
 b) la Haute école spécialisée HES-SO Genève;
 c) l'Institut de hautes études internationales et du développement;
@@ -204,19 +191,18 @@ f) la Fondation en faveur de la formation professionnelle et continue;
 g) la Fondation pour le développement de l'accueil préscolaire.
 Art. 5
 Institutions et numérique (DIN)
-1
-Le département des institutions et du numérique comprend :
+1 Le département des institutions et du numérique comprend :
 a) le secrétariat général, qui comprend :
 1° la direction des ressources humaines,
 2° la direction des finances,
 3° la direction de l'organisation, de la sécurité de l'information et de la logistique,
 4° la direction de la gestion des risques et de la qualité,
-Source SILGENEVE PUBLIC, 3
-
-rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
 5° la direction juridique,
 6° le délégué au numérique,
 7° le greffe de l'instance LAVI,
+Source SILGENEVE PUBLIC, 3
+
+rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
 8° l’organe de médiation indépendante entre la population et la police;(3)
 b) le corps de police, qui comprend :
 1° la commandante ou le commandant, qui inclut :
@@ -276,18 +262,17 @@ f) l’office cantonal des systèmes d’information et du numérique, qui compr
 3° la direction des services à l'utilisateur,
 4° la direction des services transversaux;
 g) le service des affaires communales.
-2
-Les organismes suivants sont placés sous la surveillance du département :
-Source SILGENEVE PUBLIC, 4
-
-rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
+2 Les organismes suivants sont placés sous la surveillance du département :
 a) les offices communaux de l'état civil;
 b) le corps de musique officiel de Landwehr;
 c) le centre genevois de consultation pour les victimes d’infractions (LAVI).
+Source SILGENEVE PUBLIC, 4
+
+rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
+
 Art. 6
 Territoire (DT)
-1
-Le département du territoire comprend :
+1 Le département du territoire comprend :
 a) le secrétariat général, qui comprend :
 1° la direction des finances,
 2° la direction des ressources humaines,
@@ -344,13 +329,12 @@ k) l’office cantonal des bâtiments, qui comprend :
 4° la direction de la gestion et valorisation,
 5° la direction administrative et finance,
 6° la direction transversale et support.
-2
-Les organismes suivants sont placés sous la surveillance du département :
+2 Les organismes suivants sont placés sous la surveillance du département :
+a) la Fondation HBM Camille Martin;
+b) la Fondation HBM Emma Kammacher;
 Source SILGENEVE PUBLIC, 5
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-a) la Fondation HBM Camille Martin;
-b) la Fondation HBM Emma Kammacher;
 c) la Fondation HBM Jean Dutoit;
 d) la Fondation HBM Emile Dupont;
 e) la Fondation René et Kate Block;
@@ -361,21 +345,20 @@ i) la Fondation pour les zones agricoles spéciales (FZAS);
 j) la Fondation Praille-Acacias-Vernets (FPAV).
 Art. 7
 Santé et mobilités (DSM)
-1
-Le département de la santé et des mobilités comprend :
+1 Le département de la santé et des mobilités comprend :
 a) le secrétariat général, qui comprend :
 1° la direction des finances,
 2° la direction des ressources humaines,
 3° la direction de la gestion des risques et de la qualité,
 4° la direction de la logistique,
-5° la direction de l’organisation et de la sécurité de l’information;(1)
+5° la direction de l’organisation et de la sécurité de l’information; (1)
 b) l’office cantonal de la santé, qui comprend :(1)
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal,
 3° le service du médecin cantonal,
 4° le service de la santé numérique et du réseau de soins;(1)
 c) l’office cantonal des transports, qui comprend :
-1° la direction des transports collectifs, professionnels et du développement multimodal,(4)
+1° la direction des transports collectifs, professionnels et du développement multimodal, (4)
 2° la direction régionale Lac-Rhône,
 3° la direction régionale Rhône-Arve,
 4° la direction régionale Arve-Lac,
@@ -390,8 +373,7 @@ e) l'office cantonal des véhicules, qui comprend :
 3° la direction des finances,
 4° la direction administrative et des ressources humaines,
 5° la direction juridique.
-2
-Les organismes suivants sont placés sous la surveillance du département :
+2 Les organismes suivants sont placés sous la surveillance du département :
 a) les établissements publics médicaux (HUG);
 b) l’Institution genevoise de maintien à domicile (IMAD);
 c) les Transports publics genevois (TPG);
@@ -399,8 +381,7 @@ d) la Compagnie générale de navigation sur le Lac Léman (CGN);
 e) la Fondation des parkings (FP).
 Art. 8
 Economie et emploi (DEE)
-1
-Le département de l’économie et de l’emploi comprend :
+1 Le département de l’économie et de l’emploi comprend :
 a) le secrétariat général, qui comprend :
 1° la direction des finances,
 2° la direction administrative et des ressources humaines,
@@ -414,31 +395,29 @@ c) l’office cantonal de l’emploi, qui comprend :
 2° la direction de l'employabilité,
 3° la direction employeurs,
 4° la direction d'aide au retour à l'emploi,
+5° la direction juridique,
+6° la direction des services transversaux;
 Source SILGENEVE PUBLIC, 6
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-5° la direction juridique,
-6° la direction des services transversaux;
 d) l’office cantonal de l’inspection et des relations du travail, qui comprend :
 1° la direction de la main-d’œuvre étrangère,
 2° la direction de l’inspection du travail,
 3° la direction de la police du commerce et de lutte contre le travail au noir,
 4° le registre du commerce,
 5° la direction des services transversaux.(2)
-2
-Les organismes suivants sont placés sous la surveillance du département :
+2 Les organismes suivants sont placés sous la surveillance du département :
 a) Palexpo SA;
 b) les Ports Francs et Entrepôts de Genève SA;
 c) la Fondation Genève Tourisme & Congrès;
 d) l’Office pour la promotion de l’industrie et des technologies (OPI);
 e) la Fondation d’aide aux entreprises (FAE);
-f) la Fondation genevoise pour l'innovation technologique (FONGIT);(1)
+f) la Fondation genevoise pour l'innovation technologique (FONGIT); (1)
 g) la caisse cantonale genevoise de chômage;
 h) la Fondation pour les terrains industriels de Genève (FTI).
 Art. 9
 Cohésion sociale (DCS)
-1
-Le département de la cohésion sociale comprend :
+1 Le département de la cohésion sociale comprend :
 a) le secrétariat général, qui comprend :
 1° le service des ressources humaines,
 2° la direction des services supports, qui comprend :
@@ -465,8 +444,7 @@ e) l'office de protection de l'adulte, qui comprend :
 2° le service administration et finances,
 3° le service des pratiques professionnelles,
 4° le service juridique.(4)
-2
-Les organismes suivants sont placés sous la surveillance du département :
+2 Les organismes suivants sont placés sous la surveillance du département :
 a) l’office cantonal des assurances sociales, comprenant :
 1° la caisse cantonale genevoise de compensation (assurance-vieillesse et survivants, assuranceinvalidité, allocations pour perte de gain; service cantonal d’allocations familiales, caisses d’allocations
 familiales des administrations et institutions cantonales),
@@ -478,18 +456,19 @@ e) les établissements publics pour l’intégration (EPI);
 f) les établissements pour personnes handicapées (EPH);
 g) les établissements médico-sociaux (EMS);
 h) la Fondation genevoise pour l'animation socioculturelle (FASe);
-i) le Fonds de répartition des bénéfices de la Loterie romande;
+i) le Fonds de soutien genevois de la Loterie romande;(6)
 j) le Fonds cantonal de l’aide au sport.
+Art. 10
+
+Rectifications et dénominations
 Source SILGENEVE PUBLIC, 7
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
-Art. 10
-Rectifications et dénominations
 La chancellerie d’Etat modifie la dénomination des départements et services de l’administration cantonale dans
 les lois et règlements qui les citent.
 Art. 11
 Clause abrogatoire
-Le règlement sur l’organisation de l’administration cantonale, du 1er juin 2018, est abrogé.
+Le règlement sur l’organisation de l’administration cantonale, du 1 er juin 2018, est abrogé.
 Art. 12
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er juin 2023.
@@ -501,7 +480,7 @@ Intitulé
 B 4 05.10 R sur l’organisation de
 l’administration cantonale
 Modifications :
-1. n.t. 3/1d 3°, 3/1g 1°, 4/1e, 4/1g 3°, 7/1a,
+1. n.t. : 3/1d 3°, 3/1g 1°, 4/1e, 4/1g 3°, 7/1a,
 7/1b phr. 1, 7/1b 4°, 8/2f, 9/1d 3°;
 a. : 7/1b 5°
 2. n.t. : 3/1d, 6/1j, 8/1
@@ -509,6 +488,8 @@ a. : 7/1b 5°
 4. n. : 9/1e;
 n.t. : 3/1d, 7/1c 1°, 7/1c 5°, 9/1b 1°, 9/1c;
 a. : 3/1b 5°
+5. n.t. : 4/1d
+6. n.t. : 9/2i
 
 Date
 d'adoption
@@ -531,5 +512,11 @@ vigueur
 01.04.2024
 29.05.2024
 06.11.2024
+
+18.12.2024
+18.12.2024
+
+01.01.2025
+01.01.2025
 
 Source SILGENEVE PUBLIC, 8
