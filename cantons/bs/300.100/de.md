@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/6372/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/6461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21. September 2011 (Stand 1. August 2024)
+Vom 21. September 2011 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -625,11 +625,20 @@ eine Betriebsbewilligung.
 
 ## VII.10. eHealth und Krebsregister
 
-###### § 59 eHealth
+###### § 59 eHealth-Pilotprojekte \*
 
-<sup>1</sup> Der Kanton kann zur Erprobung von neuen Technologien und Anwendungen im Bereich eHealth Modellversuche durchführen.
+<sup>1</sup> Der Kanton kann zur Erprobung von neuen Technologien und Anwendungen im Bereich eHealth Pilotprojekte durchführen. \*
 
 <sup>2</sup> Der Regierungsrat regelt die zu bearbeitenden Personendaten und Zugriffsrechte. Die Freiwilligkeit der Teilnahme ist gewährleistet.
+
+###### § 59a \* Elektronisches Patientendossier
+
+<sup>1</sup> Der Kanton fördert die Verbreitung des elektronischen Patientendossiers.
+
+<sup>2</sup> Zu diesem Zweck kann der Regierungsrat insbesondere:
+
+- a) Beiträge für die Eröffnung und den Betrieb von elektronischen Patientendossiers gewähren;
+- b) sich an Projekten beteiligen.
 
 ###### § 60 Krebsregister
 
@@ -907,6 +916,9 @@ KB 24.09.2011
 | 05.06.2024 | 01.08.2024 | Titel VII.10<sup>bis</sup>. | eingefügt | KB 08.06.2024 |
 | 05.06.2024 | 01.08.2024 | § 60a | eingefügt | KB 08.06.2024 |
 | 05.06.2024 | 01.08.2024 | § 60b | eingefügt | KB 08.06.2024 |
+| 16.10.2024 | 01.01.2025 | § 59 | Titel geändert | KB 19.10.2024 |
+| 16.10.2024 | 01.01.2025 | § 59 Abs. 1 | geändert | KB 19.10.2024 |
+| 16.10.2024 | 01.01.2025 | § 59a | eingefügt | KB 19.10.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -981,6 +993,9 @@ KB 24.09.2011
 | § 52 Abs. 1 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
 | § 52 Abs. 1 | 11.12.2019 | 01.03.2020 | geändert | KB 14.12.2019 |
 | § 52 Abs. 2 | 06.12.2017 | 01.05.2018 | geändert | KB 09.12.2017 |
+| § 59 | 16.10.2024 | 01.01.2025 | Titel geändert | KB 19.10.2024 |
+| § 59 Abs. 1 | 16.10.2024 | 01.01.2025 | geändert | KB 19.10.2024 |
+| § 59a | 16.10.2024 | 01.01.2025 | eingefügt | KB 19.10.2024 |
 | § 60 Abs. 2 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | § 60 Abs. 3 | 06.12.2017 | 01.05.2018 | eingefügt | KB 09.12.2017 |
 | Titel VII.10<sup>bis</sup>. | 05.06.2024 | 01.08.2024 | eingefügt | KB 08.06.2024 |
