@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convenzione del 16 novembre 1989 contro il doping (con all.)"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20240101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20250101-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>contro il doping
 
 Conclusa a Strasburgo il 16 novembre 1989<br>Approvata dall’Assemblea federale il 22 settembre 1992[^1]<br>Ratificata con strumento depositato dalla Svizzera il 5 novembre 1992<br>Entrata in vigore per la Svizzera il 1° gennaio 1993
 
-(Stato 1° gennaio 2024)
+(Stato 1° gennaio 2025)
 
 *Preambolo*
 
@@ -268,7 +268,7 @@ Fatto a Strasburgo il 16 novembre 1989 in francese e in inglese, i due testi fan
 
 Allegato
 
-# Elenco dei divieti 2024/Codice mondiale contro il doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)[^4]
+# L’elenco dei divieti 2025 / Codice mondiale contro il doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)[^4]
 
 Campo d’applicazione il 30 novembre 2017
 
@@ -336,4 +336,4 @@ Campo d’applicazione il 30 novembre 2017
 [^1]: RU 1993 1237
 [^2]: RS 0.440.1
 [^3]: RS 0.192.030
-[^4]: Questo all. non è pubblicato né nella RU né nella RS. L’«elenco dei divieti 2024 / Codice mondiale contro il doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)» può essere consultato gratuitamente, in francese e in tedesco, sul sito dell’Antidoping svizzero, autorità competente per le misure antidoping conformemente all’art. 19 della L del 17 giu. 2011 sulla promozione dello sport (RS 415.0), all’indirizzo www.antidoping.ch
+[^4]: Questo all. non è pubblicato né nella RU né nella RS. L’«elenco dei divieti 2025 / Codice mondiale contro il doping: agenti dopanti e metodi di doping vietati in permanenza (in e fuori competizione)» può essere consultato gratuitamente, in francese e tedesco, sul sito dell’Antidoping svizzero, autorità competente per le misure antidoping conformemente all’art. 19 della L del 17 giugno 2011 sulla promozione dello sport (RS 415.0), all’indirizzo www.antidoping.ch
