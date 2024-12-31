@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.000"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/245079/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7829"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Erhaltung und Förderung der
 Landwirtschaft (Landwirtschaftsgesetz)
-Vom 25. September 1994 (Stand 1. Dezember 2012)
+Vom 25. September 1994 (Stand 1. Januar 2025)
 
 Vom Volke angenommen am 25. September 19941)
 
@@ -310,7 +310,7 @@ Ist eine nachgeordnete Amtsstelle, eine juristische Person des öffentlichen Rec
 oder eine private, mit hoheitlichen Befugnissen ausgestattete Organisation zuständig, ist die Verwaltungsbeschwerde an das zuständige Departement zulässig.
 2
 Gegen Entscheide und Verfügungen des Departements ist die Beschwerde an das
-Verwaltungsgericht zulässig.
+Obergericht zulässig. *
 3
 Bestimmungen des Bundes- und des kantonalen Rechts über besondere Rechtsmittel und Verfahren bleiben vorbehalten.
 Art. 29a *
@@ -490,6 +490,7 @@ Beschluss
 16.06.2010
 16.06.2010
 25.09.2012
+14.06.2022
 
 Inkrafttreten
 01.01.1995
@@ -515,6 +516,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.12.2012
+01.01.2025
 
 Element
 Erlass
@@ -540,6 +542,7 @@ Art. 15
 Art. 30
 Art. 34 Abs. 2
 Art. 25 Abs. 2
+Art. 29 Abs. 2
 
 Änderung
 Erstfassung
@@ -565,6 +568,7 @@ aufgehoben
 totalrevidiert
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 2006, 3327
@@ -574,7 +578,7 @@ AGS Fundstelle
 2007, 2007
 2010, 2414
 2010, 2414
--
+2023-008
 
 11
 
@@ -602,6 +606,7 @@ Art. 24
 Art. 25 Abs. 2
 Art. 28 Abs. 1
 Art. 29
+Art. 29 Abs. 2
 Art. 29a
 Art. 30
 Art. 34 Abs. 2
@@ -629,6 +634,7 @@ Beschluss
 25.09.2012
 31.08.2006
 31.08.2006
+14.06.2022
 31.08.2006
 16.06.2010
 16.06.2010
@@ -654,6 +660,7 @@ Inkrafttreten
 01.12.2012
 01.01.2007
 01.01.2007
+01.01.2025
 01.01.2007
 01.01.2011
 01.01.2011
@@ -679,6 +686,7 @@ totalrevidiert
 geändert
 geändert
 totalrevidiert
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -688,6 +696,7 @@ AGS Fundstelle
 2007, 2007
 2006, 3327
 2006, 3327
+2023-008
 2006, 3327
 2010, 2414
 2010, 2414

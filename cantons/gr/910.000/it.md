@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "910.000"
 title: "Gesetz über die Erhaltung und Förderung der Landwirtschaft"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/245079/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249243/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7829"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge sulla conservazione e il promovimento
 dell'agricoltura (Legge sull'agricoltura)
-del 25 settembre 1994 (stato 1 dicembre 2012)
+del 25 settembre 1994 (stato 1 gennaio 2025)
 
 accettata dal Popolo il 25 settembre 19941)
 
@@ -310,7 +310,7 @@ un'organizzazione privata investita di potere di sovranità, il ricorso amminist
 dipartimento competente è ammesso.
 2
 Contro le decisioni e i disposti del dipartimento è ammesso il ricorso al Tribunale
-amministrativo.
+d'appello. *
 3
 Restano riservate le disposizioni del diritto federale e cantonale su speciali mezzi
 d'impugnazione e procedure.
@@ -495,6 +495,7 @@ Decisione
 16.06.2010
 16.06.2010
 25.09.2012
+14.06.2022
 
 Entrata in vigore
 01.01.1995
@@ -520,6 +521,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.12.2012
+01.01.2025
 
 Elemento
 atto normativo
@@ -545,6 +547,7 @@ Art. 15
 Art. 30
 Art. 34 cpv. 2
 Art. 25 cpv. 2
+Art. 29 cpv. 2
 
 Cambiamento
 prima versione
@@ -570,6 +573,7 @@ abrogazione
 revisione totale
 modifica
 modifica
+modifica
 
 Rimando AGS
 2006, 3327
@@ -579,7 +583,7 @@ Rimando AGS
 2007, 2007
 2010, 2414
 2010, 2414
--
+2023-008
 
 11
 
@@ -607,6 +611,7 @@ Art. 24
 Art. 25 cpv. 2
 Art. 28 cpv. 1
 Art. 29
+Art. 29 cpv. 2
 Art. 29a
 Art. 30
 Art. 34 cpv. 2
@@ -634,6 +639,7 @@ Decisione
 25.09.2012
 31.08.2006
 31.08.2006
+14.06.2022
 31.08.2006
 16.06.2010
 16.06.2010
@@ -659,6 +665,7 @@ Entrata in vigore
 01.12.2012
 01.01.2007
 01.01.2007
+01.01.2025
 01.01.2007
 01.01.2011
 01.01.2011
@@ -684,6 +691,7 @@ revisione totale
 modifica
 modifica
 revisione totale
+modifica
 introduzione
 revisione totale
 modifica
@@ -693,6 +701,7 @@ Rimando AGS
 2007, 2007
 2006, 3327
 2006, 3327
+2023-008
 2006, 3327
 2010, 2414
 2010, 2414
