@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "775"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/237135/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11250"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 775
 Gesetz
 über den öffentlichen Verkehr
 (öVG)
-vom 22. Juni 2009 (Stand 1. Januar 2020)
+vom 22. Juni 2009 (Stand 1. Januar 2025)
 
 Der Kantonsrat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 3. Februar 20091,
@@ -34,12 +34,11 @@ Das Gesetz enthält Regelungen zur Organisation, zur Planung, zu den Massnahmen 
 Infrastruktur und Betrieb sowie zur Finanzierung des öffentlichen Personenverkehrs und
 des Schienengüterverkehrs von Kanton und Gemeinden.
 
-§ 2
+§ 1a *
 
-Ziele und Grundsätze
-Das Gesetz bezweckt die Stärkung des öffentlichen Personenverkehrs und des Schienengüterverkehrs nach wirtschaftlichen Grundsätzen und im Rahmen einer integrierten,
-namentlich auf den Fernverkehr und die Regionen abgestimmten Verkehrspolitik. Es
-fördert die Verlagerung des Personentransports auf öffentliche Verkehrsmittel unter Erhöhung des Anteils dieser Verkehrsmittel am Gesamtverkehr.
+Programm Gesamtmobilität
+Das Programm Gesamtmobilität umfasst die verkehrsmittelübergreifende Strategie sowie ein Massnahmenprogramm zur Steuerung und Entwicklung der Mobilität im Kanton
+Luzern (Massnahmenprogramm Mobilität).
 1
 
 1
@@ -55,6 +54,49 @@ K 2009 1757 | G 2009 295
 
 Nr. 775
 
+§ 1b *
+
+Verkehrsmittelübergreifende Strategie
+In der verkehrsmittelübergreifenden Strategie werden die aktuellen Herausforderungen
+im Bereich der Mobilität aufgezeigt, die Leitlinien zur weiteren Entwicklung bestimmt
+und die mittel- und langfristigen verkehrspolitischen Ziele festgelegt.
+1
+
+2
+
+Der Kantonsrat beschliesst die verkehrsmittelübergreifende Strategie mindestens vor
+jeder Totalrevision des kantonalen Richtplans. Haben sich die Verhältnisse geändert
+oder stellen sich neue Aufgaben, wird die Strategie nötigenfalls vorzeitig angepasst.
+3
+
+Die betroffenen Gemeinden, die regionalen Entwicklungsträger und die weiteren interessierten Kreise können sich vernehmen lassen.
+
+§ 1c *
+
+Massnahmenprogramm Mobilität
+Das Massnahmenprogramm Mobilität enthält die Massnahmen des Kantons, die in der
+Programmperiode geplant, ausgeführt oder fortgesetzt werden. Diese umfassen insbesondere Bauvorhaben für die Verkehrsinfrastruktur, Planungsvorgaben für das Angebot
+des öffentlichen Verkehrs und weitere Massnahmen zur Steuerung der Gesamtmobilität.
+Die Massnahmen werden im Programm beschrieben und ihre mutmasslichen Kosten
+aufgeführt. Massnahmen können in Sammelrubriken zusammengefasst werden. Der Regierungsrat legt den Mindestinhalt in der Verordnung fest.
+1
+
+2
+
+Die betroffenen Gemeinden, die regionalen Entwicklungsträger und die weiteren interessierten Kreise können sich vernehmen lassen.
+3
+
+Das Massnahmenprogramm Mobilität ist mindestens alle vier Jahre zu überarbeiten
+und dem Kantonsrat zur Beschlussfassung vorzulegen.
+
+§ 2
+
+Ziele und Grundsätze
+Das Gesetz bezweckt die Stärkung des öffentlichen Personenverkehrs und des Schienengüterverkehrs nach wirtschaftlichen Grundsätzen und im Rahmen einer integrierten,
+namentlich auf den Fernverkehr und die Regionen abgestimmten Verkehrspolitik. Es
+fördert die Verlagerung des Personentransports auf öffentliche Verkehrsmittel unter Erhöhung des Anteils dieser Verkehrsmittel am Gesamtverkehr.
+1
+
 2
 
 Anzustreben ist
@@ -69,7 +111,12 @@ eine gute Erreichbarkeit der Agglomerationen mit dem öffentlichen Personenverke
 d.
 eine wirtschaftliche Verwendung der Mittel der öffentlichen Hand im Rahmen der
 finanziellen Vorgaben, namentlich durch Steigerung der Verkehrserträge dank einem attraktiven, verständlichen und auf das Angebot abgestimmten Tarifsystem,
+
+Nr. 775
 e.
+
+3
+
 ein qualitativ hochstehendes Mobilitätsmanagement.
 
 § 3
@@ -105,32 +152,32 @@ muss, den Schienengüterverkehr auf dem Kantonsgebiet.
 Sie betreiben einen Tarifverbund, der auf andere Kantonsgebiete ausgeweitet werden
 kann.
 
-Nr. 775
-
-3
-
 2.2 Kantonale Behörden
 § 5
 
 Kantonsrat
 Der Kantonsrat
-a.
-behandelt den öV-Bericht gemäss § 13,
+a. * beschliesst den verkehrsmittelübergreifenden Strategieteil sowie das Massnahmenprogramm Mobilität gemäss den §§ 1b und 1c,
+1
+
+4
+
+Nr. 775
+
 b.
+
 stellt gestützt auf einen Budgetbericht im Voranschlag die in § 25 genannten finanziellen Mittel bereit,
-c.
 beschliesst über die Sonder- und Zusatzkredite für Infrastrukturmassnahmen nach
 § 17 Absatz 2, wenn die Ausgaben im Einzelfall 3 Millionen Franken oder mehr
 betragen.
-1
+
+c.
 
 § 6
 
 Regierungsrat
 Der Regierungsrat
-a.
-erstellt die in § 5 Unterabsätze a und b genannten Berichte und unterbreitet sie
-dem Kantonsrat,
+a. * erstellt den in § 5 Absatz 1b genannten Bericht und unterbreitet ihn dem Kantonsrat,
 b.
 plant in Zusammenarbeit mit dem Verkehrsverbund Luzern die Infrastrukturvorhaben für den öffentlichen Personenverkehr und den Schienengüterverkehr,
 c.
@@ -165,14 +212,15 @@ Die Gemeinden können das Angebot für den öffentlichen Personenverkehr durch e
 nicht zuwiderlaufen.
 1
 
-4
-
-Nr. 775
-
 2
 
 Sie können überdies bei Bauten und Anlagen für den öffentlichen Personenverkehr höhere Anforderungen an Gestaltung, Nutzung und Ausführung stellen, wenn diese die
 sach- und termingerechte Realisierung der Bauten und Anlagen nicht behindern.
+
+Nr. 775
+
+5
+
 3
 
 Die Zusatzkosten, die sich durch die betrieblichen und baulichen Massnahmen gemäss
@@ -221,16 +269,16 @@ Der Regierungsrat kann dem Verkehrsverbund in der Verordnung weitere Aufgaben
 In der Leistungsvereinbarung, die der Kanton mit dem Verkehrsverbund abschliesst,
 werden dessen Aufgaben im Einzelnen festgelegt und die Modalitäten der Aufgabenerfüllung geregelt.
 
-Nr. 775
-
-5
-
 § 10
 
 Verbundrat
 Der Verbundrat ist das oberste Organ des Verkehrsverbundes Luzern. Kanton und
 Gemeinden sind darin ausgewogen vertreten.
 1
+
+6
+
+Nr. 775
 
 2
 
@@ -245,9 +293,7 @@ d.
 die Leistungsvereinbarung mit dem Kanton abzuschliessen,
 e.
 den Geschäftsbericht zuhanden des Regierungsrates zu verabschieden,
-f.
-die in § 5 Unterabsätze a und b genannten Berichte zuhanden des Regierungsrates
-zu verabschieden,
+f. * den in § 5 Absatz 1b genannten Bericht zuhanden des Regierungsrates zu verabschieden,
 g.
 das Tarifverbundsgebiet zu bestimmen,
 h.
@@ -280,51 +326,25 @@ die weiteren im Gesetz oder in der Verordnung vorgesehenen Bereiche.
 Im Reglement ist festzulegen, inwieweit der Verkehrsverbund Luzern namentlich für
 andere Kantone Aufgaben bei der Organisation und Durchführung des öffentlichen Personenverkehrs übernehmen kann.
 
-6
-
-Nr. 775
-
 3 Planung
-§ 13
-
-öV-Bericht
-Der Bericht über die mittel- und langfristige Entwicklung des Angebots für den öffentlichen Personenverkehr (öV-Bericht) ist ein besonderer Planungsbericht gemäss § 77
-Absatz 1c des Kantonsratsgesetzes vom 28. Juni 19762.
-1
-
-2
-
-Er gibt Auskunft über das bestehende Angebot, die geplanten Infrastrukturvorhaben
-und Angebotsveränderungen, den Zeitpunkt ihrer Verwirklichung und die damit verbundenen Kosten und hält die Tarifgrundsätze fest.
-3
-
-Der öV-Bericht berücksichtigt bei der Infrastruktur- und Angebotsplanung
-a.
-die in § 2 genannten Ziele und Grundsätze,
-b.
-die Funktion der Linien, das Erschliessungspotenzial sowie die Siedlungsstruktur
-und -entwicklung,
-c.
-die Wirtschaftlichkeit und die Kostenentwicklung.
-4
-Die Gemeinden, die regionalen Entwicklungsträger, die Transportunternehmen und
-weitere Interessierte sind anzuhören.
-5
-
-Der öV-Bericht ist dem Kantonsrat alle vier Jahre vorzulegen. *
-
+§ 13 *
 § 14
+
+…
 
 Angebotsstufen
 Der Regierungsrat legt in der Verordnung für die Linien des öffentlichen Personenverkehrs Angebotsstufen fest. Er bestimmt für jede Angebotsstufe das Mindestangebot.
 1
 
+Nr. 775
+
+7
+
 § 15
 
 Angebotsfestsetzung
 Der Verbundrat setzt das Angebot des öffentlichen Personenverkehrs jährlich nach den
-Vorgaben des öV-Berichts und unter Berücksichtigung der vom Kantonsrat für den
-Betrieb des öffentlichen Personenverkehrs bereitgestellten Mittel fest.
+im Massnahmenprogramm Mobilität enthaltenen Planungsvorgaben und unter Berücksichtigung der vom Kantonsrat für den Betrieb des öffentlichen Personenverkehrs bereitgestellten Mittel fest. *
 1
 
 2
@@ -341,14 +361,6 @@ Der Regierungsrat setzt in der Verordnung für die Linien des öffentlichen Pers
 
 2
 
-SRL Nr. 30
-
-Nr. 775
-
-7
-
-2
-
 Wird der Kostendeckungsgrad auf einer Linie des öffentlichen Personenverkehrs unterschritten, sind die zur Erreichung des Kostendeckungsgrades erforderlichen Massnahmen zu treffen.
 3
 
@@ -362,7 +374,7 @@ erforderlichen Kostendeckungsgrad der Linie übernehmen.
 Bauten und Anlagen
 Der Bau, die Änderung und der Unterhalt von Bauten und Anlagen für den öffentlichen
 Personenverkehr und den Schienengüterverkehr sind Sache der dafür konzessionierten
-Transportunternehmen. Es gelten die Vorschriften des Bundes, namentlich des Eisenbahngesetzes vom 20. Dezember 19573. Vorbehalten bleibt Absatz 3.
+Transportunternehmen. Es gelten die Vorschriften des Bundes, namentlich des Eisenbahngesetzes vom 20. Dezember 19572. Vorbehalten bleibt Absatz 3.
 1
 
 2
@@ -373,8 +385,18 @@ ist.
 3
 
 Für Bauten und Anlagen, die Strassenbestandteile sind, finden die Vorschriften des
-Strassengesetzes vom 21. März 19954 Anwendung. Fahrleitungen und Geleise gelten
+Strassengesetzes vom 21. März 19953 Anwendung. Fahrleitungen und Geleise gelten
 nicht als Strassenbestandteile.
+2
+3
+
+SR 742.101
+SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+8
+
+Nr. 775
+
 4
 
 Kanton und Gemeinden können für den Bau und die Änderung von Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr Nutzungspläne
@@ -396,16 +418,6 @@ b.
 wie Ausschreibungs- und Konzessionsverfahren aufeinander abzustimmen sind,
 c.
 in welchen Fällen von einer Ausschreibung abgesehen werden kann.
-
-3
-4
-
-SR 742.101
-SRL Nr. 755. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-8
-
-Nr. 775
 
 § 19
 
@@ -438,12 +450,16 @@ Sind wegen Bauten und Anlagen mit grossem Verkehrsaufkommen besondere Massnahmen
 oder die Verursacherin zu tragen.
 1
 
+Nr. 775
+
+9
+
 2
 
 Bauten und Anlagen mit grossem Verkehrsaufkommen im Sinn von Absatz 1 sind namentlich:
 a.
 Einkaufs- und Fachmarktzentren mit einer Nettofläche gemäss § 169 Absatz 4 des
-Planungs- und Baugesetzes vom 7. März 19895 von mehr als 7500 m² ,
+Planungs- und Baugesetzes vom 7. März 19894 von mehr als 7500 m² ,
 b.
 Sportstätten mit Zuschaueranlagen für mehr als 20 000 Zuschauerinnen und
 Zuschauer,
@@ -458,15 +474,6 @@ Mehrangebot.
 Keine Beitragspflicht besteht, wenn die Bauten und Anlagen in der Spitzenstunde mit
 insgesamt mehr als 20 Kurspaaren (Abfahrten je Richtung) erschlossen sind und kein
 Mehrangebot auslösen.
-
-5
-
-SRL Nr. 735
-
-Nr. 775
-
-9
-
 5
 
 Inhalt, Umfang, Dauer und Anpassung der Massnahmen gemäss Absatz 1 sowie die
@@ -492,6 +499,14 @@ der Verwaltungskosten des Verkehrsverbundes Luzern.
 Ihren Anteil gemäss Absatz 1b leisten die Gemeinden in Form eines Investitionskostenbeitrages. Diesen legt der Verbundrat jährlich nach dem durchschnittlichen, im öVBericht ausgewiesenen Mittelbedarf fest.
 1
 
+4
+
+SRL Nr. 735
+
+10
+
+Nr. 775
+
 3
 
 Die Gemeinden können ihren Investitionskostenbeitrag ungeachtet seiner Höhe der Investitionsrechnung belasten.
@@ -507,10 +522,6 @@ Gemeinden zu leistenden Abgeltungen an die ungedeckten Kosten des öffentlichen 
 
 Er verwaltet die Erlöse aus den Verbundfahrausweisen und teilt diese einvernehmlich
 auf die am Tarifverbund beteiligten Transportunternehmen auf. Vorbehalten bleiben abweichende Vereinbarungen über die Verwendung der Erlöse.
-
-10
-
-Nr. 775
 
 5.2 Kanton
 § 25
@@ -533,33 +544,32 @@ Der Kanton verwendet zur Finanzierung seiner Aufwendungen für den öffentlichen
 Personenverkehr und den Schienengüterverkehr folgende Mittel:
 a. * 35 Prozent des dem Kanton zufallenden Anteils aus der leistungsabhängigen
 Schwerverkehrsabgabe nach dem Bundesgesetz über eine leistungsabhängige
-Schwerverkehrsabgabe vom 19. Dezember 19976,
-b. * 35 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19947.
+Schwerverkehrsabgabe vom 19. Dezember 19975,
+b. * 35 Prozent der aus den Verkehrssteuern resultierenden Einnahmen nach dem Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 19946.
 c.
 weitere dafür bereitgestellte Beträge.
-2
-Für Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr verwendet der Kanton zudem Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds
-für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen vom 6. Oktober 20068.
 1
 
+5
+6
+
+SR 641.81
+SRL Nr. 776
+
+Nr. 775
+
+11
+
+2
+
+Für Bauten und Anlagen für den öffentlichen Personenverkehr und den Schienengüterverkehr verwendet der Kanton zudem Programmbeiträge des Bundes aus dem Infrastrukturfonds an die Kosten für Massnahmen zur Verbesserung der Verkehrsinfrastruktur in Städten und Agglomerationen nach dem Bundesgesetz über den Infrastrukturfonds
+für den Agglomerationsverkehr, das Nationalstrassennetz sowie Hauptstrassen in Berggebieten und Randregionen vom 6. Oktober 20067.
 3
 
 Die Programmbeiträge gemäss Absatz 2 werden als ein auf die nächsten Jahre übertragbarer Investitionskredit in den Voranschlag eingestellt. In den Kreditbeschlüssen
 über die Infrastrukturmassnahmen nach § 17 Absatz 2 wird festgelegt, welcher Betrag
 dem Investitionskredit zur Finanzierung der im Agglomerationsprogramm enthaltenen
 Vorhaben für den öffentlichen Personenverkehr und den Schienengüterverkehr entnommen wird.
-
-6
-7
-8
-
-SR 641.81
-SRL Nr. 776
-SR 725.13
-
-Nr. 775
-
-11
 
 5.3 Gemeinden
 § 27
@@ -598,16 +608,19 @@ Die Gemeinden bezahlen ihre Beiträge an die Kosten für Massnahmen zugunsten de
 
 Der Verkehrsverbund Luzern kann von den Gemeinden Akontozahlungen an die im
 laufenden Fahrplanjahr anfallenden Kosten verlangen.
+7
+
+SR 725.13
+
+12
+
+Nr. 775
 
 5.4 Grossprojekte
 § 30
 1
 
 Der Kantonsrat kann bei Grossprojekten durch einen referendumspflichtigen Erlass eine besondere Finanzierung und Kostenaufteilung unter den Beteiligten beschliessen.
-
-12
-
-Nr. 775
 
 6 Schlussbestimmungen
 § 31
@@ -637,58 +650,65 @@ In den ersten drei Fahrplanjahren nach Inkrafttreten dieses Gesetzes haben die G
 nach bisherigem Recht noch verbleibenden, nachschüssig zu leistenden Kostenanteil für
 das dem Inkrafttreten des Gesetzes vorausgehende Fahrplanjahr zu bezahlen.
 
+§ 32a *
+
+Übergangsbestimmung zur Änderung vom 19. Juni 2023
+Ist bis Ende 2026 das Massnahmenprogramm Mobilität gemäss § 1c noch nicht beschlossen, so bleibt bis zu dessen Beschluss für die Planung des Angebots und der Infrastrukturbauten des öffentlichen Verkehrs die Planung gemäss dem öV-Bericht 2023–
+2026 gültig.
+1
+
 § 33
 
 Aufhebung eines Erlasses
 Das Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr
-vom 21. Mai 19969 wird aufgehoben.
+vom 21. Mai 19968 wird aufgehoben.
 1
 
-§ 34
-
-Änderung von Erlassen
-
-Folgende Erlasse werden gemäss Anhang10 geändert:
-a.
-Finanzhaushaltgesetz vom 13. September 197711,
-b.
-Strassengesetz vom 21. März 199512,
-c.
-Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 199413.
-1
-
-9
-10
-
-11
-12
-13
+8
 
 G 1996 229 (SRL Nr. 775)
-Die Erlassänderungen, die der Kantonsrat am 22. Juni 2009 zusammen mit dem Gesetz über den öffentlichen Verkehr beschlossen hat, bilden gemäss § 34 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Oktober 2009 in der Gesetzessammlung veröffentlicht wurde (G 2009 307). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-SRL Nr. 600
-SRL Nr. 755
-SRL Nr. 776
 
 Nr. 775
 
-§ 35
+§ 34
 
 13
+Änderung von Erlassen
+
+Folgende Erlasse werden gemäss Anhang9 geändert:
+a.
+Finanzhaushaltgesetz vom 13. September 197710,
+b.
+Strassengesetz vom 21. März 199511,
+c.
+Gesetz über die Verkehrsabgaben und den Vollzug des eidgenössischen Strassenverkehrsrechtes vom 15. März 199412.
+1
+
+§ 35
+
 Inkrafttreten
 
 1
 
-Der Regierungsrat bestimmt das Inkrafttreten.14
+Der Regierungsrat bestimmt das Inkrafttreten.13
 
 2
 
-Das Gesetz unterliegt dem fakultativen Referendum.15
+Das Gesetz unterliegt dem fakultativen Referendum.14
+
+9
+
+10
+11
+12
+13
 
 14
 
-15
-
+Die Erlassänderungen, die der Kantonsrat am 22. Juni 2009 zusammen mit dem Gesetz über den öffentlichen Verkehr beschlossen hat, bilden gemäss § 34 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 31. Oktober 2009 in der Gesetzessammlung veröffentlicht wurde (G 2009 307). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+SRL Nr. 600
+SRL Nr. 755
+SRL Nr. 776
 Der Regierungsrat setzte die §§ 5 Unterabsatz b, 6 Unterabsätze d, e, g und h, 9 Absätze 1 und 2a, d
 und e sowie 10 auf den 1. November 2009 und die übrigen Bestimmungen auf den 1. Januar 2010
 in Kraft (K 2009 2912).
@@ -701,39 +721,75 @@ Nr. 775
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 1a
+§ 1b
+§ 1c
+§ 5 Abs. 1, a.
+§ 6 Abs. 1, a.
 § 6 Abs. 1, f.
 § 10 Abs. 2
+§ 10 Abs. 2, f.
+§ 13
 § 13 Abs. 5
+§ 15 Abs. 1
 § 22
 § 26 Abs. 1, a.
 § 26 Abs. 1, a.
 § 26 Abs. 1, b.
 § 26 Abs. 1, b.
+§ 32a
 
 Beschlussdatum
 22.06.2009
+19.06.2023
+19.06.2023
+19.06.2023
+19.06.2023
+19.06.2023
 10.09.2012
 10.09.2012
+19.06.2023
+19.06.2023
 01.12.2014
+19.06.2023
 01.12.2014
 12.12.2016
 18.02.2019
 12.12.2016
 18.02.2019
+19.06.2023
 
 Inkrafttreten
 01.01.2010
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2013
 01.01.2013
+01.01.2025
+01.01.2025
 01.07.2015
+01.01.2025
 01.07.2015
 01.03.2017
 01.01.2020
 01.03.2017
 01.01.2020
+01.01.2025
 
 Änderung
 Erstfassung
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -741,18 +797,27 @@ geändert
 geändert
 geändert
 geändert
-geändert
+eingefügt
 
 Fundstelle G
 K 2009 1757 | G 2009 295
+G 2024-056
+G 2024-056
+G 2024-056
+G 2024-056
+G 2024-056
 G 2012 247
 G 2012 247
+G 2024-056
+G 2024-056
 G 2015 64
+G 2024-056
 G 2015 64
 G 2017-027
 G 2019-017
 G 2017-027
 G 2019-017
+G 2024-056
 
 Nr. 775
 
@@ -769,6 +834,15 @@ Beschlussdatum
 12.12.2016
 18.02.2019
 18.02.2019
+19.06.2023
+19.06.2023
+19.06.2023
+19.06.2023
+19.06.2023
+19.06.2023
+19.06.2023
+19.06.2023
+19.06.2023
 
 Inkrafttreten
 01.01.2010
@@ -780,6 +854,15 @@ Inkrafttreten
 01.03.2017
 01.01.2020
 01.01.2020
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -791,6 +874,15 @@ Erlass
 § 26 Abs. 1, b.
 § 26 Abs. 1, a.
 § 26 Abs. 1, b.
+§ 1a
+§ 1b
+§ 1c
+§ 5 Abs. 1, a.
+§ 6 Abs. 1, a.
+§ 10 Abs. 2, f.
+§ 13
+§ 15 Abs. 1
+§ 32a
 
 Änderung
 Erstfassung
@@ -802,6 +894,15 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
 
 Fundstelle G
 K 2009 1757 | G 2009 295
@@ -813,3 +914,12 @@ G 2017-027
 G 2017-027
 G 2019-017
 G 2019-017
+G 2024-056
+G 2024-056
+G 2024-056
+G 2024-056
+G 2024-056
+G 2024-056
+G 2024-056
+G 2024-056
+G 2024-056
