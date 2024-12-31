@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille, du 7 juillet 1978 (avec annexe)"
 lang: "fr"
-version: "2024-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20240124/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20240124-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20250101-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 décembre 1987
 
 Entrée en vigueur pour la Suisse le 15 mars 1988
 
-(État le 24 janvier 2024)
+(État le 1<sup>er</sup> janvier 2025)
 
 Les Parties à la présente Convention,
 
