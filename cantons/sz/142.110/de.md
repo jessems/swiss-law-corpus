@@ -3,15 +3,15 @@ jurisdiction: "SZ"
 number: "142.110"
 title: "Geschäftsordnung des Kantonsrates"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/230364/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17102"
 format: "pdf-layout"
 ---
 
 # Geschäftsordnung des Kantonsrates (GOKR)[^1]
 
-(Vom 17. April 2019)
+(Vom 17. April 2019)[^2]
 
 Der Kantonsrat des Kantons Schwyz beschliesst:
 
@@ -118,7 +118,7 @@ Der Kantonsrat des Kantons Schwyz beschliesst:
 
 <sup>3</sup> Im Übrigen gelten die für die Kommissionen festgelegten Verfahrensvorschriften.
 
-###### § 12 Aufgaben
+###### § 12[^3] Aufgaben
 
 <sup>1</sup> Die Ratsleitung hat insbesondere folgende Aufgaben:
 
@@ -134,7 +134,8 @@ Der Kantonsrat des Kantons Schwyz beschliesst:
 - j) sie entwirft das Budget des Kantonsrates und verfügt über die bewilligten Kredite;
 - k) sie kann Mitarbeiter des Kantons vom Amtsgeheimnis entbinden, wenn der Departementsvorsteher die Entbindung verweigert hat;
 - l) sie kann Fortbildungsveranstaltungen für die Mitglieder des Kantonsrates durchführen oder die Teilnahme an externen Weiterbildungen auf Antrag bewilligen;
-- m) sie kann für sich und für die Kommissionen ein Pflichtenheft erlassen.
+- m) sie kann für sich und für die Kommissionen ein Pflichtenheft erlassen;
+- n) sie kann in ausserordentlichen Lagen von der Geschäftsordnung abweichende Massnahmen für die Aufrechterhaltung des Rats- und des Kommissionsbetriebes anordnen, wobei diese keine Mitglieder von den Sitzungen ausschliessen oder ihnen zusätzliche Kosten verursachen dürfen.
 
 <sup>2</sup> Die Ratsleitung erledigt weitere Geschäfte, die ihr vom Kantonsrat übertragen werden oder für die kein anderes Ratsorgan ausdrücklich zuständig ist.
 
@@ -369,7 +370,8 @@ Der Aufsichtskommission für die Kantonalbank sind folgende Aufgabenbereiche zug
 
 ## D. Fraktionen
 
-###### § 37 Zusammensetzung
+| 37 | Zusammensetzung |
+|---|---|
 
 <sup>1</sup> Die Fraktionen umfassen die Mitglieder des Kantonsrates gleicher Parteizugehörigkeit. Die Angehörigen mehrerer Parteien können zusammen eine Fraktion bilden. Ein Ratsmitglied kann nicht mehr als einer Fraktion angehören.
 
@@ -536,11 +538,16 @@ Sämtliche Beschlüsse des Kantonsrates werden im Amtsblatt veröffentlicht und,
 
 <sup>2</sup> Die Staatskanzlei stellt jenen Pressevertretern, die darum ersuchen, sämtliche für den Kantonsrat bestimmten Vorlagen zu, soweit sie nicht in geheimer Beratung zu behandeln sind.
 
-###### § 59 Aufnahmen
+###### § 59[^4] Aufnahmen, Aufzeichnungen und Übertragungen
 
-<sup>1</sup> Aufnahmen der Ratsverhandlungen sind grundsätzlich erlaubt. Filmaufnahmen bedürfen einer Bewilligung des Präsidenten. Der Präsident kann sie ganz oder teilweise verbieten, wenn der Ratsbetrieb beeinträchtigt wird. Um den Ratsbetrieb nicht zu stören, können Aufnahmesektoren zugewiesen werden.
+<sup>1</sup> Aufnahmen der öffentlichen Ratsverhandlungen in Bild und Ton sind grundsätzlich erlaubt.
 
-<sup>2</sup> Die Aufnahme bei geheimen Wahlen oder Abstimmungen ist verboten.
+<sup>2</sup> Wird der Ratsbetrieb dadurch beeinträchtigt, kann der Präsident die Aufnahmen:
+
+- a) ganz oder teilweise untersagen;
+- b) auf bestimmte Aufnahmesektoren beschränken.
+
+<sup>3</sup> Die öffentlichen Ratsverhandlungen werden in Bild und Ton aufgezeichnet und in Echtzeit über das Internet übertragen. Sie bleiben in geeigneter Form für fünf Jahre im Internet zugänglich. Die Ratsleitung regelt die Einzelheiten.
 
 # V. Beratungsgegenstände
 
@@ -884,7 +891,7 @@ Der Kantonsratspräsident bezieht eine Zulage von Fr. 20 000.--.
 
 ###### § 99 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieses Gesetzes werden die Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^2] und der Kantonsratsbeschluss über Anbegehrung einer Volksabstimmung über Bundesgesetze und Bundesbeschlüsse von seiten des Kantons vom 5. Dezember 1874[^3] aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes werden die Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^5] und der Kantonsratsbeschluss über Anbegehrung einer Volksabstimmung über Bundesgesetze und Bundesbeschlüsse von seiten des Kantons vom 5. Dezember 1874[^6] aufgehoben.
 
 ###### § 100 Referendum, Publikation, Inkrafttreten
 
@@ -892,9 +899,12 @@ Mit dem Inkrafttreten dieses Gesetzes werden die Geschäftsordnung für den Kant
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Die Ratsleitung bestimmt den Zeitpunkt des Inkrafttretens.[^4]
+<sup>3</sup> Die Ratsleitung bestimmt den Zeitpunkt des Inkrafttretens.[^7]
 
-[^1]: GS 25-49.
-[^2]: GS 16-841.
-[^3]: RGS I-196.
-[^4]: 1. Januar 2020 (Abl 2019 2019).
+[^1]: GS 25-49 mit Änderungen vom 13. Dezember 2023 (GS 27-16).
+[^2]: Änderungen vom 13. Dezember 2023 angenommen an der Volksabstimmung vom 9. Juni 2024 mit 24 182 Ja gegen 22 432 Nein (Abl 2024 1462).
+[^3]: Abs. 1 Bst. n neu eingefügt am 13. Dezember 2023.
+[^4]: Überschrift, Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 13. Dezember 2023.
+[^5]: GS 16-841.
+[^6]: RGS I-196.
+[^7]: 1. Januar 2020 (Abl 2019 2019); Änderungen vom 13. Dezember 2023 am 1. Januar 2025 (Abl 2024 3111) in Kraft getreten.
