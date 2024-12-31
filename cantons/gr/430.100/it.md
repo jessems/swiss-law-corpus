@@ -3,361 +3,196 @@ jurisdiction: "GR"
 number: "430.100"
 title: "Verordnung über die Berufsbildung und weiterführende Bildungsangebote"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/242186/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263284/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8767"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-430.100
+Ordinanza sulla formazione professionale e sulle offerte di formazione continua (OFPFC)
 
-Ordinanza sulla formazione professionale e sulle offerte di
-formazione continua (OFPFC)
-del 5 febbraio 2008 (stato 1 agosto 2014)
+del 5 febbraio 2008 (stato 1 gennaio 2025)
 
 emanata dal Governo il 5 febbraio 2008
-visto l'art. 45 della Costituzione cantonale1)
 
-1. Disposizioni generali
-Art. 1
-Oggetto
-1
-La presente ordinanza disciplina l'esecuzione della legge sulla formazione professionale e sulle offerte di formazione continua2).
-Art. 2
+visto l'art. 45 della Costituzione cantonale[^1]
 
-Competenze, compiti
-1. Governo
-1
-Il Governo esercita la vigilanza sulla formazione professionale e sulle offerte di
-formazione continua ed è competente per i seguenti compiti:
-a)
-stabilire le condizioni per il riconoscimento dal punto di vista del diritto a sussidi nel quadro di mandati di prestazioni;
-b)
-stipulare contratti quadro con gli enti responsabili di formazioni transitorie,
-scuole professionali di base, istituzioni di perfezionamento professionale e
-scuole specializzate superiori;
-c)
-riconoscere curricoli di formazione cantonali nella formazione professionale
-di base;
-d)
-stabilire le indennità di commissioni, capi esperti ed esperti in procedure di
-qualificazione della formazione professionale di base.
+# 1. Disposizioni generali
 
-1)
-2)
+###### Art. 1 Oggetto
 
-CSC 110.100
-CSC 430.000
+<sup>1</sup> La presente ordinanza disciplina l'esecuzione della legge sulla formazione professionale e sulle offerte di formazione continua[^2].
 
-* Tabelle con le modifiche in fondo all'atto normativo
+###### Art. 2 Competenze, compiti 1. Governo
 
-1
+<sup>1</sup> Il Governo esercita la vigilanza sulla formazione professionale e sulle offerte di formazione continua ed è competente per i seguenti compiti:
 
-430.100
-Art. 3
-2. Dipartimento
-1
-Il Dipartimento è competente per:
-a)
-la nomina della Commissione della formazione professionale per un periodo
-di carica di quattro anni;
-b)
-la stipulazione di contratti annuali con istituzioni che il Governo ha riconosciuto tramite contratti quadro dal punto di vista del diritto a sussidi;
-c)
-l'attribuzione di mandati di prestazioni per offerte di perfezionamento professionale;
-d)
-l'attribuzione di mandati di prestazioni per offerte di formazione per formatori
-che propongono una formazione professionale pratica;
-e)
-la determinazione di metodi per la garanzia e lo sviluppo della qualità;
-f)
-l'emanazione di istruzioni sulla procedura di qualificazione;
-g)
-la nomina del presidente e degli altri membri delle commissioni d'esame per
-un periodo di carica di quattro anni e la determinazione del settore di competenza;
-h)
-la delega della direzione degli esami all'Ufficio della formazione professionale
-o a una commissione d'esame;
-i)
-la delega dello svolgimento di esami a organizzazioni del mondo del lavoro;
-j)
-la vigilanza sui curricoli di maturità professionale;
-k)
-la sottoscrizione di attestati di maturità professionale
-l) * un'offerta adeguata alle esigenze per la formazione di formatori nella formazione professionale pratica, a norma delle disposizioni del diritto federale;
-m) * la definizione dei criteri per l'assegnazione degli apprendisti alle scuole.
-Art. 4
-3. Ufficio della formazione professionale
-1
-Nell'orientamento professionale, negli studi e nella carriera, l'Ufficio della formazione professionale fornisce in particolare le seguenti prestazioni:
-a)
-informazione e documentazione generali relative alla scelta della professione,
-della scuola e degli studi;
-b)
-gestione di centri d'informazione;
-c)
-consulenza a giovani, apprendisti e adulti relativa alle possibilità di formazione e perfezionamento professionale.
-2
-All'Ufficio competono i compiti non attribuiti a un'altra autorità, in particolare:
-a)
-la vigilanza sulla formazione professionale di base, nonché il coordinamento e
-la direzione in questioni relative alla legislazione, ai mandati di prestazioni, al
-finanziamento, alla pianificazione dell'offerta, alla garanzia della qualità, alla
-collaborazione, alla promozione della permeabilità, allo scambio di informazioni e al marketing della formazione;
-b)
-la collaborazione con la Confederazione, con le istituzioni della formazione
-professionale, con organizzazioni cantonali e regionali del mondo del lavoro,
-nonché con i comuni, altri Cantoni e l'estero;
-c)
-la promozione della collaborazione fra i tre luoghi di apprendimento;
-d)
-la regolamentazione della competenza per il perfezionamento professionale
-insieme all'Ufficio della formazione medio-superiore;
-2
+- a) stabilire le condizioni per il riconoscimento dal punto di vista del diritto a sussidi nel quadro di mandati di prestazioni;
+- b) stipulare contratti quadro con gli enti responsabili di formazioni transitorie, scuole professionali di base, istituzioni di perfezionamento professionale e scuole specializzate superiori;
+- c) riconoscere curricoli di formazione cantonali nella formazione professionale di base;
+- d) stabilire le indennità di commissioni, capi esperti ed esperti in procedure di qualificazione della formazione professionale di base.
 
-430.100
-e)
-f)
+###### Art. 3 2. Dipartimento
 
-la preparazione dei contratti quadro e dei contratti annuali;
-la verifica dell'osservanza da parte delle istituzioni della formazione professionale delle disposizioni di Confederazione e Cantone;
-g)
-l'esame dell'adempimento dei mandati di prestazioni e il calcolo dei sussidi;
-h)
-la decisione sull'ammissione alla procedura di qualificazione;
-i)
-la sottoscrizione di attestati e diplomi per formatori che propongono una formazione professionale pratica, attestati federali di capacità e attestati professionali.
-3
-L'Ufficio gestisce l'atelier per apprendisti creatori d'abbigliamento.
-Art. 5
-4. Ufficio della formazione medio-superiore
-1
-Nel settore delle offerte di formazione continua, all'Ufficio della formazione medio-superiore competono in particolare i seguenti compiti:
-a)
-il coordinamento e la direzione del settore della formazione terziaria in questioni relative alla legislazione, ai mandati di prestazioni, al finanziamento, alla pianificazione dell'offerta, alla garanzia della qualità, alla collaborazione,
-alla promozione della permeabilità, allo scambio di informazioni e al marketing della formazione;
-b)
-la collaborazione con la Confederazione, con le istituzioni della formazione
-professionale, con organizzazioni cantonali e regionali del mondo del lavoro,
-nonché con i Cantoni interessati e l'estero in questioni della formazione professionale superiore e del perfezionamento professionale;
-c)
-la promozione della collaborazione fra i diversi partner;
-d)
-la presa di posizione a destinazione della Confederazione in merito a domande
-di riconoscimento per curricoli formativi e studi post diploma presso scuole
-specializzate superiori;
-e)
-la preparazione dei contratti quadro e dei contratti annuali delle istituzioni per
-il perfezionamento professionale, delle scuole specializzate superiori, delle
-scuole universitarie e degli istituti di ricerca;
-f)
-in collaborazione con le autorità federali, la verifica dell'osservanza da parte
-delle scuole specializzate superiori dei presupposti per il riconoscimento;
-g) * l'esame dell'adempimento dei mandati di prestazioni e il calcolo dei sussidi
-delle istituzioni del perfezionamento professionale, nonché delle scuole specializzate superiori;
-h)
-il calcolo dei sussidi al livello secondario II d'intesa con l'Ufficio della formazione professionale.
+<sup>1</sup> Il Dipartimento è competente per:
 
-3
+- a) la nomina della Commissione della formazione professionale per un periodo di carica di quattro anni;
+- b) la stipulazione di contratti annuali con istituzioni che il Governo ha riconosciuto tramite contratti quadro dal punto di vista del diritto a sussidi;
+- c) l'attribuzione di mandati di prestazioni per offerte di perfezionamento professionale;
+- d) l'attribuzione di mandati di prestazioni per offerte di formazione per formatori che propongono una formazione professionale pratica;
+- e) la determinazione di metodi per la garanzia e lo sviluppo della qualità;
+- f) l'emanazione di istruzioni sulla procedura di qualificazione;
+- g) la nomina del presidente e degli altri membri delle commissioni d'esame per un periodo di carica di quattro anni e la determinazione del settore di competenza;
+- h) la delega della direzione degli esami all'Ufficio della formazione professionale o a una commissione d'esame;
+- i) la delega dello svolgimento di esami a organizzazioni del mondo del lavoro;
+- j) la vigilanza sui curricoli di maturità professionale;
+- k) la sottoscrizione di attestati di maturità professionale
+- l) \* un'offerta adeguata alle esigenze per la formazione di formatori nella formazione professionale pratica, a norma delle disposizioni del diritto federale;
+- m) \* la definizione dei criteri per l'assegnazione degli apprendisti alle scuole.
 
-430.100
-2. Formazione professionale di base
-Art. 6
-Autorizzazione di formazione
-1
-Un'azienda di tirocinio che intende per la prima volta formare apprendisti o che
-non ha più formato apprendisti per oltre cinque anni dopo la conclusione dell'ultimo
-rapporto di tirocinio deve chiedere un'autorizzazione di formazione all'Ufficio della
-formazione professionale prima di stipulare il contratto di tirocinio.
-2
-L'Ufficio esamina i presupposti aziendali e di personale. Può far capo a esperti per
-accertamenti e comunica la decisione per iscritto.
-Art. 7
-Contratto di tirocinio
-1
-I contratti di tirocinio e di pratica devono essere inoltrati all'Ufficio in triplice copia
-per approvazione prima dell'inizio della formazione. Sono soggette ad approvazione
-anche le modifiche contrattuali.
-2
-Se la formazione avviene in diversi luoghi, le competenze e le responsabilità devono essere disciplinate nel contratto di tirocinio o in un accordo supplementare.
-3
-L'inizio della formazione professionale di base va di norma fissato al 1° agosto.
-Art. 8
-Formazione e perfezionamento professionale dei formatori
-1
-L'Ufficio provvede a un'offerta per il raggiungimento della qualifica pedagogicoprofessionale per i formatori nelle aziende. In caso di necessità o su richiesta delle
-organizzazioni del mondo del lavoro si tengono corsi di perfezionamento professionale e convegni professionali per aziende di tirocinio, obbligatori o facoltativi, in
-particolare in caso di modifiche di ordinanze sulla formazione professionale e di piani di formazione.
-2
-L'Ufficio può organizzare e svolgere corsi di perfezionamento professionale facoltativi per formatori che propongono posti di formazione professionale pratica per
-persone con esigenze di formazione particolari.
-Art. 9
-Assegnazione degli apprendisti alle scuole professionali di base
-1
-Insieme all'approvazione del contratto di tirocinio, l'Ufficio assegna gli apprendisti
-alle scuole professionali di base del comprensorio delle aziende di tirocinio. Su richiesta degli apprendisti, con il consenso dell'azienda di tirocinio e dopo aver sentito
-le scuole professionali di base interessate, essi possono venire assegnati a un'altra
-scuola.
-2
-Per ottimizzare le dimensioni delle classi, sentiti gli apprendisti, le aziende di tirocinio e le scuole professionali di base interessate, l'Ufficio può procedere a una riassegnazione degli apprendisti.
+###### Art. 4 3. Ufficio della formazione professionale
 
-4
+<sup>1</sup> Nell'orientamento professionale, negli studi e nella carriera, l'Ufficio della formazione professionale fornisce in particolare le seguenti prestazioni:
 
-430.100
-Art. 10
-Promozione della salute
-1
-Le scuole professionali di base inseriscono nei programmi d'insegnamento obiettivi
-di formazione relativi al tema della promozione della salute e della prevenzione.
-Art. 11
-Scuole di maturità professionale
-1
-La condizione per il riconoscimento definitivo da parte del Cantone di un curricolo
-di maturità professionale è costituito dal suo riconoscimento definitivo da parte
-dell'Ufficio federale competente. Un curricolo di maturità professionale viene riconosciuto provvisoriamente dal Cantone al momento dell'avvio della procedura di riconoscimento da parte dell'Ufficio federale.
-2
-Gli apprendisti che hanno sostenuto con successo l'esame finale ricevono l'attestato
-di maturità professionale, se hanno anche superato la procedura di qualificazione per
-l'attestato federale di capacità.
-3
-Fino al riconoscimento definitivo da parte dell'Ufficio federale di un curricolo di
-maturità professionale, le scuole di maturità professionale rilasciano attestati provvisori, sottoscritti dal direttore del Dipartimento. La scuola deve sostituire gli attestati
-una volta ottenuto il riconoscimento da parte dell'Ufficio federale.
+- a) \* informazione e documentazione generali relative alla scelta della professione, della scuola e degli studi nonché all'impostazione della carriera;
+- b) gestione di centri d'informazione;
+- c) \* consulenza ad adolescenti e adulti relativa alle possibilità di formazione e perfezionamento professionale.
 
-3. Formazione professionale superiore e perfezionamento
-professionale
-Art. 12
-Domande di riconoscimento
-1
-Domande di riconoscimento dal punto di vista del diritto a sussidi di scuole specializzate superiori o di istituzioni che fanno del perfezionamento professionale una
-parte essenziale della loro attività vanno inoltrate all'Ufficio della formazione medio-superiore.
+<sup>2</sup> All'Ufficio competono i compiti non attribuiti a un'altra autorità, in particolare:
 
-4. Scuole universitarie
-Art. 13 *
+- a) la vigilanza sulla formazione professionale di base, nonché il coordinamento e la direzione in questioni relative alla legislazione, ai mandati di prestazioni, al finanziamento, alla pianificazione dell'offerta, alla garanzia della qualità, alla collaborazione, alla promozione della permeabilità, allo scambio di informazioni e al marketing della formazione;
+- b) la collaborazione con la Confederazione, con le istituzioni della formazione professionale, con organizzazioni cantonali e regionali del mondo del lavoro, nonché con i comuni, altri Cantoni e l'estero;
+- c) la promozione della collaborazione fra i tre luoghi di apprendimento;
+- d) la regolamentazione della competenza per il perfezionamento professionale insieme all'Ufficio delle scuole medie superiori e della formazione terziaria;
+- e) la preparazione dei contratti quadro e dei contratti annuali;
+- f) la verifica dell'osservanza da parte delle istituzioni della formazione professionale delle disposizioni di Confederazione e Cantone;
+- g) l'esame dell'adempimento dei mandati di prestazioni e il calcolo dei sussidi;
+- h) la decisione sull'ammissione alla procedura di qualificazione;
+- i) la sottoscrizione di attestati e diplomi per formatori che propongono una formazione professionale pratica, attestati federali di capacità e attestati professionali.
 
-…
+<sup>3</sup> … \*
 
-5. Disposizioni finali
-Art. 14
-Abrogazione del diritto previgente
-1
-I seguenti atti normativi sono abrogati:
-1.
-ordinanza sulla maturità professionale del 27 giugno 1995 (CSC 430.015)3);
+###### Art. 5 4. Ufficio delle scuole medie superiori e della formazione terziaria
 
-3)
+<sup>1</sup> Nel settore delle offerte di formazione continua, all'Ufficio delle scuole medie superiori e della formazione terziaria competono in particolare i seguenti compiti:
 
-AGS 1995, 3340; AGS 1998, 4201 e AGS 2004, 2778
+- a) il coordinamento e la direzione del settore della formazione terziaria in questioni relative alla legislazione, ai mandati di prestazioni, al finanziamento, alla pianificazione dell'offerta, alla garanzia della qualità, alla collaborazione, alla promozione della permeabilità, allo scambio di informazioni e al marketing della formazione;
+- b) la collaborazione con la Confederazione, con le istituzioni della formazione professionale, con organizzazioni cantonali e regionali del mondo del lavoro, nonché con i Cantoni interessati e l'estero in questioni della formazione professionale superiore e del perfezionamento professionale;
+- c) la promozione della collaborazione fra i diversi partner;
+- d) la presa di posizione a destinazione della Confederazione in merito a domande di riconoscimento per curricoli formativi e studi post diploma presso scuole specializzate superiori;
+- e) la preparazione dei contratti quadro e dei contratti annuali delle istituzioni per il perfezionamento professionale, delle scuole specializzate superiori, delle scuole universitarie e degli istituti di ricerca;
+- f) in collaborazione con le autorità federali, la verifica dell'osservanza da parte delle scuole specializzate superiori dei presupposti per il riconoscimento;
+- g) \* l'esame dell'adempimento dei mandati di prestazioni e il calcolo dei sussidi delle istituzioni del perfezionamento professionale, nonché delle scuole specializzate superiori;
+- h) il calcolo dei sussidi al livello secondario II d'intesa con l'Ufficio della formazione professionale.
 
-5
+# 2. Formazione professionale di base
 
-430.100
-2.
-3.
-4.
-5.
-6.
+###### Art. 6 Autorizzazione per la formazione \*
 
-ordinanza concernente la Commissione cantonale per la formazione professionale del 15 novembre 1982 (CSC 430.050)4);
-ordinanza sull'organizzazione dell'orientamento professionale del 29 novembre 1982 (CSC 430.100)5);
-regolamento sugli esami di fine tirocinio nelle professioni artigiane e industriali del 3 novembre 1982 (CSC 430.150)6);
-decreto governativo concernente il contributo dei partecipanti ai corsi per
-maestri di tirocinio del 19 dicembre 1995 (CSC 430.470)7);
-decreto governativo concernente il contributo delle partecipanti ai corsi per
-maestre di tirocinio d'economia domestica del 19 dicembre 1995 (CSC
-430.475)8).
+<sup>1</sup> Un'azienda di tirocinio che intende per la prima volta formare apprendisti o che non ha più formato apprendisti per oltre cinque anni dopo la conclusione dell'ultimo rapporto di tirocinio deve chiedere un'autorizzazione per la formazione all'Ufficio della formazione professionale prima di stipulare il contratto di tirocinio. \*
 
-Art. 15
-Entrata in vigore
-1
-La presente ordinanza entra in vigore retroattivamente il 1° gennaio 2008.
+<sup>2</sup> L'Ufficio esamina i presupposti aziendali e di personale. Può far capo a esperti per accertamenti e comunica la decisione per iscritto.
 
-4)
-5)
+###### Art. 7 Contratto di tirocinio
 
-6)
+<sup>1</sup> I contratti di tirocinio e di pratica devono essere inoltrati all'Ufficio per approvazione prima dell'inizio della formazione. Sono soggette ad approvazione anche le modifiche contrattuali. \*
 
-7)
-8)
+<sup>2</sup> Se la formazione avviene in diversi luoghi, le competenze e le responsabilità devono essere disciplinate nel contratto di tirocinio o in un accordo supplementare.
 
-6
+<sup>3</sup> L'inizio della formazione professionale di base va di norma fissato al 1° agosto.
 
-AGS 1982, 1052 e AGS 2004, FUC 2244
-AGS 1982, 1053; AGS 1990, 2266; AGS 1998, 4205; AGS 2000, 4871 e AGS 2004, FUC
-4293
-AGS 1982, 1043; AGS 1995, 3533; AGS 1998, 4209; AGS 2000, 4873 e AGS 2004, FUC
-2779
-AGS 1982, 1061; AGS 1989, 2192 e AGS 1993, 2913
-AGS 1983, 1187 e AGS 1993, 2913
+###### Art. 8 Formazione e perfezionamento professionale dei formatori
 
-430.100
+<sup>1</sup> L'Ufficio provvede a un'offerta per il raggiungimento della qualifica pedagogico-professionale per i formatori nelle aziende. In caso di necessità o su richiesta delle organizzazioni del mondo del lavoro si tengono corsi di perfezionamento professionale e convegni professionali per aziende di tirocinio, obbligatori o facoltativi, in particolare in caso di modifiche di ordinanze sulla formazione professionale e di piani di formazione.
+
+<sup>2</sup> L'Ufficio può organizzare e svolgere corsi di perfezionamento professionale facoltativi per formatori che propongono posti di formazione professionale pratica per persone con esigenze di formazione particolari.
+
+###### Art. 9 Assegnazione degli apprendisti alle scuole professionali di base
+
+<sup>1</sup> Insieme all'approvazione del contratto di tirocinio, l'Ufficio assegna gli apprendisti alle scuole professionali di base del comprensorio delle aziende di tirocinio. Su richiesta degli apprendisti, con il consenso dell'azienda di tirocinio e dopo aver sentito le scuole professionali di base interessate, essi possono venire assegnati a un'altra scuola.
+
+<sup>1bis</sup> Le scuole fuori Cantone sono considerate quali scuole nel comprensorio delle aziende di tirocinio secondo il capoverso 1 se la formazione professionale di base corrispondente non viene impartita nel Cantone. \*
+
+<sup>2</sup> Per ottimizzare le dimensioni delle classi, sentiti gli apprendisti, le aziende di tirocinio e le scuole professionali di base interessate, l'Ufficio può procedere a una riassegnazione degli apprendisti.
+
+###### Art. 10 Promozione della salute
+
+<sup>1</sup> Le scuole professionali di base inseriscono nei programmi d'insegnamento obiettivi di formazione relativi al tema della promozione della salute e della prevenzione.
+
+###### Art. 11 Scuole di maturità professionale
+
+<sup>1</sup> La condizione per il riconoscimento definitivo da parte del Cantone di un curricolo di maturità professionale è costituito dal suo riconoscimento definitivo da parte dell'Ufficio federale competente. Un curricolo di maturità professionale viene riconosciuto provvisoriamente dal Cantone al momento dell'avvio della procedura di riconoscimento da parte dell'Ufficio federale.
+
+<sup>2</sup> Gli apprendisti che hanno sostenuto con successo l'esame finale ricevono l'attestato di maturità professionale, se hanno anche superato la procedura di qualificazione per l'attestato federale di capacità.
+
+<sup>3</sup> Fino al riconoscimento definitivo da parte dell'Ufficio federale di un curricolo di maturità professionale, le scuole di maturità professionale rilasciano attestati provvisori, sottoscritti dal direttore del Dipartimento. La scuola deve sostituire gli attestati una volta ottenuto il riconoscimento da parte dell'Ufficio federale.
+
+# 3. Formazione professionale superiore e perfezionamento professionale
+
+###### Art. 12 Domande di riconoscimento
+
+<sup>1</sup> Domande di riconoscimento dal punto di vista del diritto a sussidi di scuole specializzate superiori o di istituzioni che fanno del perfezionamento professionale una parte essenziale della loro attività vanno inoltrate all'Ufficio delle scuole medie superiori e della formazione terziaria.
+
+# 4. Scuole universitarie
+
+###### Art. 13 \*…
+
+# 5. Disposizioni finali
+
+###### Art. 14 Abrogazione del diritto previgente
+
+<sup>1</sup> I seguenti atti normativi sono abrogati:
+
+- 1. ordinanza sulla maturità professionale del 27 giugno 1995 (CSC 430.015)[^3];
+- 2. ordinanza concernente la Commissione cantonale per la formazione professionale del 15 novembre 1982 (CSC 430.050)[^4];
+- 3. ordinanza sull'organizzazione dell'orientamento professionale del 29 novembre 1982 (CSC 430.100)[^5];
+- 4. regolamento sugli esami di fine tirocinio nelle professioni artigiane e industriali del 3 novembre 1982 (CSC 430.150)[^6];
+- 5. decreto governativo concernente il contributo dei partecipanti ai corsi per maestri di tirocinio del 19 dicembre 1995 (CSC 430.470)[^7];
+- 6. decreto governativo concernente il contributo delle partecipanti ai corsi per maestre di tirocinio d'economia domestica del 19 dicembre 1995 (CSC 430.475)[^8].
+
+###### Art. 15 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore retroattivamente il 1° gennaio 2008.
 
 Tabella modifiche - Secondo decisione
-Decisione
-05.02.2008
-28.10.2008
-28.10.2008
-08.07.2014
-08.07.2014
 
-Entrata in vigore
-01.01.2008
-01.01.2009
-01.01.2009
-01.08.2014
-01.08.2014
-
-Elemento
-atto normativo
-Art. 3 cpv. 1, l)
-Art. 3 cpv. 1, m)
-Art. 5 cpv. 1, g)
-Art. 13
-
-Cambiamento
-prima versione
-introduzione
-introduzione
-modifica
-abrogazione
-
-Rimando AGS
--
-
-7
-
-430.100
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 05.02.2008 | 01.01.2008 | atto normativo | prima versione | - |
+| 28.10.2008 | 01.01.2009 | Art. 3 cpv. 1, l) | introduzione | - |
+| 28.10.2008 | 01.01.2009 | Art. 3 cpv. 1, m) | introduzione | - |
+| 08.07.2014 | 01.08.2014 | Art. 5 cpv. 1, g) | modifica | - |
+| 08.07.2014 | 01.08.2014 | Art. 13 | abrogazione | - |
+| 15.10.2024 | 01.01.2025 | Art. 4 cpv. 1, a) | modifica | 2024-027 |
+| 15.10.2024 | 01.01.2025 | Art. 4 cpv. 1, c) | modifica | 2024-027 |
+| 15.10.2024 | 01.01.2025 | Art. 4 cpv. 3 | abrogazione | 2024-027 |
+| 15.10.2024 | 01.01.2025 | Art. 6 | modifica titolo | 2024-027 |
+| 15.10.2024 | 01.01.2025 | Art. 6 cpv. 1 | modifica | 2024-027 |
+| 15.10.2024 | 01.01.2025 | Art. 7 cpv. 1 | modifica | 2024-027 |
+| 15.10.2024 | 01.01.2025 | Art. 9 cpv. 1<sup>bis</sup> | introduzione | 2024-027 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-Art. 3 cpv. 1, l)
-Art. 3 cpv. 1, m)
-Art. 5 cpv. 1, g)
-Art. 13
 
-8
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 05.02.2008 | 01.01.2008 | prima versione | - |
+| Art. 3 cpv. 1, l) | 28.10.2008 | 01.01.2009 | introduzione | - |
+| Art. 3 cpv. 1, m) | 28.10.2008 | 01.01.2009 | introduzione | - |
+| Art. 4 cpv. 1, a) | 15.10.2024 | 01.01.2025 | modifica | 2024-027 |
+| Art. 4 cpv. 1, c) | 15.10.2024 | 01.01.2025 | modifica | 2024-027 |
+| Art. 4 cpv. 3 | 15.10.2024 | 01.01.2025 | abrogazione | 2024-027 |
+| Art. 5 cpv. 1, g) | 08.07.2014 | 01.08.2014 | modifica | - |
+| Art. 6 | 15.10.2024 | 01.01.2025 | modifica titolo | 2024-027 |
+| Art. 6 cpv. 1 | 15.10.2024 | 01.01.2025 | modifica | 2024-027 |
+| Art. 7 cpv. 1 | 15.10.2024 | 01.01.2025 | modifica | 2024-027 |
+| Art. 9 cpv. 1<sup>bis</sup> | 15.10.2024 | 01.01.2025 | introduzione | 2024-027 |
+| Art. 13 | 08.07.2014 | 01.08.2014 | abrogazione | - |
 
-Decisione
-05.02.2008
-28.10.2008
-28.10.2008
-08.07.2014
-08.07.2014
-
-Entrata in vigore
-01.01.2008
-01.01.2009
-01.01.2009
-01.08.2014
-01.08.2014
-
-Cambiamento
-prima versione
-introduzione
-introduzione
-modifica
-abrogazione
-
-Rimando AGS
--
+[^1]: CSC 110.100
+[^2]: CSC 430.000
+[^3]: AGS 1995, 3340; AGS 1998, 4201 e AGS 2004, 2778
+[^4]: AGS 1982, 1052 e AGS 2004, FUC 2244
+[^5]: AGS 1982, 1053; AGS 1990, 2266; AGS 1998, 4205; AGS 2000, 4871 e AGS 2004, FUC 4293
+[^6]: AGS 1982, 1043; AGS 1995, 3533; AGS 1998, 4209; AGS 2000, 4873 e AGS 2004, FUC 2779
+[^7]: AGS 1982, 1061; AGS 1989, 2192 e AGS 1993, 2913
+[^8]: AGS 1983, 1187 e AGS 1993, 2913
