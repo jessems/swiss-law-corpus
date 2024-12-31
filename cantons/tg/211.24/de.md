@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.24"
 title: "Kindes- und Erwachsenenschutzverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/2823/show_as_json"
+version: "2025-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/2880/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18547"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kindes- und Erwachsenenschutzverordnung \*
 
 (KESV)
 
-vom 22.10.2012 (Stand 01.01.2024)
+vom 22.10.2012 (Stand 01.01.2025)
 
 Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a Abs. 2, § 16d Abs. 2, § 51 und § 83 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB)[^1].
 
@@ -398,7 +398,7 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 
 <sup>1</sup> Die Verfahrensleitung der Kindes- und Erwachsenenschutzbehörde prüft von Amtes wegen, ob die betroffene Person oder das betroffene Kind im Verfahren vor der Behörde eine Vertreterin oder einen Vertreter benötigt.
 
-<sup>2</sup> Wird von Amtes wegen eine Vertretung eingesetzt, richtet sich deren Entschädigung bei Anwältinnen oder Anwälten nach § 13 Abs. 2 der Verordnung über den Anwaltstarif in Zivil- und Strafsachen[^11], bei anderen Personen nach dem Stundenansatz für Beiständinnen und Beistände. Die vorgesehene Entschädigung ist im Ernennungsentscheid zu regeln.
+<sup>2</sup> Wird von Amtes wegen eine Vertretung eingesetzt, richtet sich deren Entschädigung bei Anwältinnen oder Anwälten nach § 3 Abs. 1 Ziff. 2, Ziff. 5 und Ziff. 6 des Anwaltstarifs in Zivil- und Strafsachen (AnwT)[^11], bei anderen Personen nach dem Stundenansatz für Beiständinnen und Beistände. Die vorgesehene Entschädigung ist im Ernennungsentscheid zu regeln. \*
 
 ###### § 41 Mitwirkungspflicht
 
@@ -1093,6 +1093,8 @@ Erlassen vom Obergericht gestützt auf § 3 Abs. 1 Satz 2, § 11c Abs. 2, § 16a
 | § 39a Abs. 1, 29. | 12.06.2023 | 17.06.2023 | aufgehoben | 24/2023 |
 | § 39a Abs. 1, 30. | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 39a Abs. 1, 31. | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
+| § 40 Abs. 2 | 11.12.2024 | 01.01.2025 | geändert | 1/2/2025 |
+| § 40 Abs. 2 | 20.01.2025 | 01.01.2025 | geändert | 4/2025 |
 | § 45 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 45 Abs. 2 | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
 | § 47 Abs. 2 | 21.04.2016 | 01.06.2016 | geändert | 20/2016 |
