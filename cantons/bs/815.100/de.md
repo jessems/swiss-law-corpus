@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "815.100"
 title: "Gesetz betreffend Tagesbetreuung von Kindern"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/6142/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/815.100/versions/6844/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2915"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz betreffend Tagesbetreuung von Kindern
 
 (Tagesbetreuungsgesetz, TBG)
 
-Vom 8. Mai 2019 (Stand 1. August 2024)
+Vom 8. Mai 2019 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -240,7 +240,7 @@ beschliesst:
 
 ###### § 24 Datenbearbeitung
 
-<sup>1</sup> Das zuständige Departement und die zuständigen Stellen der Gemeinden können im Rahmen ihrer gesetzlichen Aufgabenerfüllung, wozu namentlich die Planung, die Kontrolle und die Überprüfung der Wirksamkeit der Tagesbetreuungsangebote im Kanton sowie die Information der Öffentlichkeit darüber und die Information, Beratung und Unterstützung der Eltern gehören, gemäss den Bestimmungen des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010 sowie des Harmonisierungsgesetzes Sozialleistungen Personendaten bearbeiten.
+<sup>1</sup> Das zuständige Departement und die zuständigen Stellen der Gemeinden können im Rahmen ihrer gesetzlichen Aufgabenerfüllung, wozu namentlich die Planung, die Kontrolle und die Überprüfung der Wirksamkeit der Tagesbetreuungsangebote im Kanton sowie die Information der Öffentlichkeit darüber und die Information, Beratung und Unterstützung der Eltern gehören, gemäss den Bestimmungen des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG) vom 9. Juni 2010[^2] sowie des Harmonisierungsgesetzes Sozialleistungen[^3] Personendaten bearbeiten. \*
 
 <sup>2</sup> Sie können Kindertagesstätten, Tagesfamilien sowie Tagesfamilienorganisationen Personendaten bekanntgeben, soweit dies zu ihrer Aufgabenerfüllung erforderlich beziehungsweise, bei besonderen Personendaten, zwingend notwendig ist.
 
@@ -273,7 +273,7 @@ beschliesst:
 
 *Schlussbestimmung*
 
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^2]. Auf den gleichen Zeitpunkt wird das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003 aufgehoben.
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens[^4]. Auf den gleichen Zeitpunkt wird das Gesetz betreffend die Tagesbetreuung von Kindern (Tagesbetreuungsgesetz) vom 17. September 2003 aufgehoben.
 
 KB 11.05.2019
 
@@ -282,6 +282,7 @@ KB 11.05.2019
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 08.05.2019 | 01.01.2022 | Erlass | Erstfassung | KB 11.05.2019 |
+| 20.10.2022 | 01.01.2025 | § 24 Abs. 1 | geändert | KB 26.10.2022 |
 | 20.09.2023 | 01.01.2023 | § 13 Abs. 1, lit. h) | geändert | KB 23.09.2023 |
 | 20.09.2023 | 01.01.2023 | § 13 Abs. 1, lit. i) | geändert | KB 23.09.2023 |
 | 20.09.2023 | 01.01.2023 | § 13 Abs. 1, lit. j) | eingefügt | KB 23.09.2023 |
@@ -308,6 +309,9 @@ KB 11.05.2019
 | § 13 Abs. 1, lit. j) | 20.09.2023 | 01.01.2023 | eingefügt | KB 23.09.2023 |
 | § 13 Abs. 1<sup>bis</sup> | 18.10.2023 | 01.08.2024 | eingefügt | KB 11.11.2023 |
 | § 18a | 20.09.2023 | 01.01.2023 | eingefügt | KB 23.09.2023 |
+| § 24 Abs. 1 | 20.10.2022 | 01.01.2025 | geändert | KB 26.10.2022 |
 
 [^1]: SG 111.100
-[^2]: In Kraft seit 1. Januar 2022
+[^2]: SG 153.260
+[^3]: Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen (Harmonisierungsgesetz Sozialleistungen, SoHaG; SG 890.700
+[^4]: In Kraft seit 1. Januar 2022
