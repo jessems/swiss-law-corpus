@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/245331/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les fichiers centralisés de données personnelles (LFDP)
-du 10.03.2020 (état au 01.04.2023)
+du 10.03.2020 (état au 01.01.2025)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 8, alinéas 2 à 4, 10, alinéa 1, 12, alinéa 1 et 21, alinéa 1 de la loi
@@ -26,8 +26,7 @@ sur proposition du Conseil-exécutif,
 arrête:
 
 1 Dispositions générales
-Art. 1
-But
+Art. 1 But
 1
 La présente loi vise
 a
@@ -41,8 +40,7 @@ d
 l'harmonisation des données personnelles.
 2
 Elle sert ainsi de fondement pour la cyberadministration dans le cadre de l’accomplissement des tâches légales des autorités cantonales.
-Art. 2
-Champ d’application
+Art. 2 Champ d’application
 1
 La présente loi s’applique aux autorités au sens de l'article 2, alinéa 6 de la loi
 du 19 février 1986 sur la protection des données (LCPD)3).
@@ -61,8 +59,7 @@ RSB 152.04
 
 2
 
-Art. 3
-Objet
+Art. 3 Objet
 1
 La présente loi règle
 a
@@ -72,8 +69,7 @@ le traitement des données de personnes physiques ou morales contenues
 dans des fichiers centralisés de données personnelles,
 l’exécution de la LHR.
 
-Art. 4
-Définitions
+Art. 4 Définitions
 1
 Au sens de la présente loi, il est entendu par
 a
@@ -108,8 +104,7 @@ procédure d’annonce, une communication de données par message par
 le biais de la plateforme centrale informatique de communication de la
 Confédération (Sedex).
 
-Art. 5
-Principes
+Art. 5 Principes
 1
 Le canton tient des fichiers centralisés de données personnelles dont les autorités peuvent disposer pour accomplir leurs tâches légales.
 
@@ -135,13 +130,11 @@ dignes de protection dans des fichiers centralisés de données personnelles,
 pour autant que celles-ci leur soient impérativement nécessaires pour l’accomplissement de leurs tâches légales. L’annexe 1 précise ces données, les catégories de données et les fonctionnalités et les relie aux lois correspondantes.
 
 2 Contenu, organisation et accès
-Art. 6
-Contenu
+Art. 6 Contenu
 1
 Un fichier centralisé de données personnelles dispose d'un profil de base et
 d'autant de profils standard et de fonctionnalités que nécessaire.
-Art. 7
-Organisation
+Art. 7 Organisation
 1
 Le Conseil-exécutif désigne par voie d'ordonnance les fichiers centralisés de
 données personnelles et règle
@@ -182,8 +175,7 @@ protection des données;
 les autres détails d'ordre technique, organisationnel et financier;
 d’éventuelles restrictions au traitement de fichiers de données personnelles.
 
-Art. 8
-Droits d'accès
+Art. 8 Droits d'accès
 1
 Le Conseil-exécutif règle par voie d'ordonnance les droits d’accès aux fichiers
 centralisés de données personnelles.
@@ -203,8 +195,7 @@ d’accès des unités administratives qui leur sont subordonnées ainsi que
 des autres organismes chargés de tâches publiques qui sont placés sous
 leur contrôle.
 
-Art. 9
-Conditions d'accès
+Art. 9 Conditions d'accès
 1
 Quiconque régle les droits d’accès conformément à l'article 8
 a
@@ -230,16 +221,13 @@ RSB 410.11
 
 152.05
 
-Art. 10
-Accès aux profils de base
+Art. 10 Accès aux profils de base
 1
 Le Conseil-exécutif peut prévoir que les profils de base soient accessibles à
 toutes les autorités qui ont besoin de ces données personnelles pour accomplir
 leurs tâches légales.
-Art. 11
-
-Vérification, application et publication de la réglementation des
-droits d‘accès
+Art. 11 Vérification, application et publication de la réglementation des droits
+d‘accès
 1
 Quiconque édicte une règlementation des droits d’accès conformément à l'article 8 la soumet au préalable à l’autorité de surveillance de la protection des
 données compétente afin qu’elle prenne position (art. 34, al. 1, lit. k LCPD). La
@@ -267,8 +255,7 @@ Le Conseil-exécutif peut prévoir, par voie d'ordonnance, un numéro d'identifi
 
 4 Responsabilité des données, sécurité de l'information et
 protection des données
-Art. 13
-Responsabilité des données
+Art. 13 Responsabilité des données
 1
 L'autorité compétente, conformément à la législation spéciale, pour la saisie
 et la mise à jour de données personnelles répond de l'exactitude et de l'exhaustivité des caractères correspondants dans les fichiers centralisés de données personnelles.
@@ -281,16 +268,12 @@ et la mise à jour de données personnelles répond de l'exactitude et de l'exha
 
 Le Conseil-exécutif peut prévoir que le droit de consulter ses données au
 sens de l'article 21, alinéa 4 LCPD puisse être exercé par la personne concernée directement, par voie électronique, dans les fichiers centralisés de données personnelles.
-Art. 14
-Sécurité de l'information et protection des données
+Art. 14 Sécurité de l'information et protection des données
 1
 Toute autorité qui exploite un fichier centralisé de données personnelles, accède à celui-ci ou traite d'une autre manière les données personnelles qu'il
 contient, est responsable, dans son domaine d'autorité, de la sécurité de l'information et de la protection des données conformément à la législation sur la
 protection des données et à la législation spéciale.
-Art. 15
-
-Blocages des données et limitations de la communication des
-données
+Art. 15 Blocages des données et limitations de la communication des données
 1
 Les blocages d’information et d’adresse au sens de l’article 13 LCPD ainsi
 que les limitations de la communication des données au sens de l’article 14
@@ -299,8 +282,7 @@ LCPD doivent être mis en œuvre dans les fichiers centralisés de données pers
 
 La personne concernée peut demander à l’autorité compétente d'effectuer ou
 de supprimer des blocages ou des limitations de la communication des données.
-Art. 16
-Destruction des données
+Art. 16 Destruction des données
 1
 Les données personnelles qui, selon le constat de l'autorité compétente au
 sens de l'article 13, ne doivent plus figurer dans les fichiers centralisés de données personnelles, sont détruites à l'expiration des délais prévus dans la législation spéciale et conformément aux ordonnances du Conseil-exécutif relatives
@@ -325,8 +307,7 @@ Il peut prévoir de facturer des émoluments pour la livraison de données perso
 lorsque ces données sont utilisées dans un but commercial.
 
 6 Registres
-Art. 18
-Tenue des registres par voie électronique
+Art. 18 Tenue des registres par voie électronique
 1
 Le canton exploite un fichier centralisé de données personnelles pour accomplir les tâches prévues par la LHR et la loi du 12 septembre 1985 sur l'établissement et le séjour des Suisses (LES)7).
 2
@@ -351,8 +332,7 @@ f
 fonctionnalités au sens de l’article 7, alinéa 1, lettre h.
 3
 Il sert aussi aux autorités pour accomplir leurs autres tâches légales.
-Art. 19
-Registre des habitants
+Art. 19 Registre des habitants
 1
 Les communes tiennent le registre des habitants, y compris le contrôle des
 étrangers, et le registre des électeurs par voie électronique.
@@ -361,8 +341,7 @@ Les communes tiennent le registre des habitants, y compris le contrôle des
 A cet effet, le Conseil-exécutif peut, par voie d'ordonnance, prescrire de
 mettre des matériels ou logiciels à la disposition des communes ou prévoir un
 soutien technique ou financier pour la tenue des registres.
-Art. 20
-Transmission des données par les communes
+Art. 20 Transmission des données par les communes
 1
 Les communes transmettent au fur et à mesure les données personnelles de
 leur registre des habitants au fichier centralisé des données personnelles au
@@ -384,16 +363,14 @@ RS 312.0
 3
 
 Il règle les détails d'ordre technique, organisationnel et financier par voie d'ordonnance.
-Art. 21
-Transmission des données par le canton
+Art. 21 Transmission des données par le canton
 1
 L'autorité désignée par le Conseil-exécutif s'assure que les données personnelles définies par la législation fédérale sont transmises à l'autorité fédérale
 compétente.
 2
 
 Le Conseil-exécutif règle les détails d'ordre technique, organisationnel et financier par voie d'ordonnance.
-Art. 22
-Annonce par une personne
+Art. 22 Annonce par une personne
 1
 Lorsqu’une personne fait modifier les données la concernant au contrôle des
 habitants, elle ne doit plus annoncer ce changement aux autorités cantonales
@@ -408,15 +385,13 @@ d’annoncer qui sont remplies avec l’annonce de modification.
 Si les autorités compétentes ont connaissance d’un fait soumis à l’obligation
 d’annoncer, elles invitent la personne concernée à procéder à l’annonce en lui
 accordant un délai supplémentaire approprié.
-Art. 23
-Destruction des données
+Art. 23 Destruction des données
 1
 Les données personnelles qui, selon l’annonce de la commune, ne doivent
 plus être gérées dans les registres soumis à l’obligation d'annoncer, sont détruites par l'unité administrative compétente au plus tard dans les cinq ans suivant l’annonce de la commune.
 
 7 Dispositions transitoires et dispositions finales
-Art. 24
-Concours de normes et dispositions transitoires
+Art. 24 Concours de normes et dispositions transitoires
 1
 L’article 5, alinéa 4, annexe 1 incluse, prime les dispositions contraires
 d’autres lois sur le traitement de données personnelles particulièrement dignes
@@ -430,17 +405,14 @@ protection dans leur champ d’application.
 
 152.05
 
-Art. 25
-Modification d'un acte législatif
+Art. 25 Modification d'un acte législatif
 1
 La loi du 21 mai 2000 sur les impôts (LI)9) est modifiée.
-Art. 26
-Abrogation d'un acte législatif
+Art. 26 Abrogation d'un acte législatif
 1
 La loi du 28 novembre 2006 sur l'harmonisation des registres officiels
 (LReg)10) est abrogée.
-Art. 27
-Entrée en vigueur
+Art. 27 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
@@ -818,10 +790,7 @@ fédérale sur l'assurancevieillesse et survivants (LiLAVS; RSB 841.11)
 
 33.
 
-Loi portant introduction de la loi d, f
-fédérale sur les prestations
-complémentaires à l'AVS et à
-l'AI (LiLPC; RSB 841.31)
+... *
 
 34.
 
@@ -867,6 +836,8 @@ f
 Loi sur l'hôtellerie et la restauration (LHR; RSB 935.11)
 
 d, e, f
+
+... *
 
 152.05
 
@@ -1021,11 +992,21 @@ modifié
 
 152.05
 Décision
-13.09.2022
 
 16
+
+13.09.2022
+
 Entrée en vigueur
 01.04.2023
+
+05.03.2024
+
+01.01.2025
+
+05.03.2024
+
+01.01.2025
 
 Elément
 
@@ -1036,10 +1017,24 @@ Référence ROB
 Art. A1-1 al. 2,
 Tableau, "10." /
 "Données, catégories de données et fonctionnalités (al. 1)"
+Art. A1-1 al. 2,
+Tableau, "33." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "33." /
+"Données, catégories de données et fonctionnalités (al. 1)"
 
 modifié
 
 23-019
+
+modifié
+
+24-048
+
+modifié
+
+24-048
 
 17
 
@@ -1081,13 +1076,13 @@ Art. A1-1 al. 2,
 Tableau, "22." /
 "Données, catégories de données et fonctionnalités (al. 1)"
 Art. A1-1 al. 2,
-Tableau, "35." /
+Tableau, "33." /
 "Loi"
 Art. A1-1 al. 2,
-Tableau, "35." /
+Tableau, "33." /
 "Données, catégories de données et fonctionnalités (al. 1)"
 Art. A1-1 al. 2,
-Tableau, "37." /
+Tableau, "35." /
 "Loi"
 
 première version
@@ -1136,6 +1131,22 @@ modifié
 
 22-086
 
+05.03.2024
+
+01.01.2025
+
+modifié
+
+24-048
+
+05.03.2024
+
+01.01.2025
+
+modifié
+
+24-048
+
 09.03.2021
 
 01.01.2022
@@ -1144,9 +1155,32 @@ modifié
 
 21-121
 
+152.05
+
+18
+
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
 09.03.2021
 
+Entrée en vigueur
 01.01.2022
+
+Art. A1-1 al. 2,
+Tableau, "35." /
+"Données, catégories de données et fonctionnalités (al. 1)"
+Art. A1-1 al. 2,
+Tableau, "37." /
+"Loi"
+Art. A1-1 al. 2,
+Tableau, "37." /
+"Données, catégories de données et fonctionnalités (al. 1)"
 
 modifié
 
@@ -1160,26 +1194,9 @@ modifié
 
 21-100
 
-152.05
-
-18
-
-Elément
-
-Décision
-
-Art. A1-1 al. 2,
-Tableau, "37." /
-"Données, catégories de données et fonctionnalités (al. 1)"
-
 15.06.2021
 
-Entrée en vigueur
 01.12.2021
-
-Modification
-
-Référence ROB
 
 modifié
 
