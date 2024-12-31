@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/461"
 title: "Verordnung vom 4. Oktober 1999 über den Flugdienst beim Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (Flugdienstordnung, FDO)"
 short: "FDO"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20080701/de/xml/fedlex-data-admin-ch-eli-cc-1999-461-20080701-de-xml-11.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/461/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1999-461-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Flugdienst beim Eidgenössischen Departement<br>für Umw
 
 (Flugdienstordnung, FDO)
 
-vom 4. Oktober 1999 (Stand am 1. Juli 2008)
+vom 4. Oktober 1999 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -24,15 +24,15 @@ gestützt auf Artikel 37 Absatz 1 des Bundespersonalgesetzes vom 24. März 2000[
 
 verordnet:
 
-###### Art. 1 Gegenstand
+###### Art. 1[^3] Gegenstand
 
-Diese Verordnung regelt den Flugdienst beim Bundesamt für Zivilluftfahrt (BAZL) und beim Büro für Flugunfalluntersuchungen (BFU).
+Diese Verordnung regelt den Flugdienst beim Bundesamt für Zivilluftfahrt (BAZL) und bei der Schweizerischen Sicherheitsuntersuchungsstelle (SUST).
 
 ###### Art. 2 Flugdiensteinteilung
 
 <sup>1</sup>
 
-Mitarbeiterinnen und Mitarbeiter des BAZL und BFU werden in den Flugdienst zur Durchführung von Dienstflügen eingeteilt, sofern sie:
+Mitarbeiterinnen und Mitarbeiter des BAZL und der SUST[^4] werden in den Flugdienst zur Durchführung von Dienstflügen eingeteilt, sofern sie:
 
 - a. zur Erfüllung ihrer Aufgabe eine fliegerische Tätigkeit ausüben oder über aktuelle fliegerische Erfahrung verfügen müssen; und
 - b. über eine abgeschlossene fliegerische Grundausbildung verfügen*.*
@@ -55,7 +55,7 @@ Als Dienstflüge gelten:
 
 ###### Art. 4 Aus- und Weiterbildung
 
-<sup>1</sup> Das BAZL wird ermächtigt, sein Personal sowie dasjenige des BFU durch eigene Fluglehrerinnen und Fluglehrer aus- und weiterzubilden.
+<sup>1</sup> Das BAZL wird ermächtigt, sein Personal sowie dasjenige der SUST durch eigene Fluglehrerinnen und Fluglehrer aus- und weiterzubilden.
 
 <sup>2</sup> Die Aus- und Weiterbildung der Mitarbeiterinnen und Mitarbeiter richtet sich nach den Erfordernissen der Aufgabenerfüllung.
 
@@ -63,9 +63,9 @@ Als Dienstflüge gelten:
 
 Mitarbeiterinnen und Mitarbeiter, deren Dienstverhältnis auf eigenes Begehren oder aus eigenem Verschulden aufgelöst wird, haben die Ausbildungskosten nach den für die Allgemeine Bundesverwaltung gültigen Regelungen zurückzuerstatten.
 
-###### Art. 6[^3] Auflösung des Arbeitsverhältnisses
+###### Art. 6[^5] Auflösung des Arbeitsverhältnisses
 
-Müssen Pilotinnen oder Piloten, deren fliegerische Tätigkeit überwiegend in Dienstflügen nach Artikel 3 Buchstaben a und b besteht, aus fliegermedizinischen Gründen aus dem Flugdienst ausscheiden und können ihnen keine zumutbaren anderen Aufgaben übertragen werden, so kommen die Artikel 51–59, 62, 63 und 65–79 des Vorsorgereglements vom 15. Juni 2007[^4] für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund zur Anwendung.
+Müssen Pilotinnen oder Piloten, deren fliegerische Tätigkeit überwiegend in Dienstflügen nach Artikel 3 Buchstaben a und b besteht, aus fliegermedizinischen Gründen aus dem Flugdienst ausscheiden und können ihnen keine zumutbaren anderen Aufgaben übertragen werden, so kommen die Artikel 51–59, 62, 63 und 65–79 des Vorsorgereglements vom 15. Juni 2007[^6] für die Angestellten und die Rentenbeziehenden des Vorsorgewerks Bund zur Anwendung.
 
 ###### Art. 7 Vergütungen und Übernahme von Kosten
 
@@ -75,23 +75,23 @@ Müssen Pilotinnen oder Piloten, deren fliegerische Tätigkeit überwiegend in D
 
 ###### Art. 8 Flugmaterial
 
-<sup>1</sup> Das für Dienstflüge benötigte Flugmaterial wird vom Bund zur Verfügung gestellt. Die Halterverantwortung liegt beim BAZL; für einzelne Luftfahrzeuge kann sie dem BFU übertragen werden.
+<sup>1</sup> Das für Dienstflüge benötigte Flugmaterial wird vom Bund zur Verfügung gestellt. Die Halterverantwortung liegt beim BAZL; für einzelne Luftfahrzeuge kann sie der SUST übertragen werden.
 
-<sup>2</sup> BAZL und BFU sorgen mit einer Mehrjahresplanung für einen zeitgemässen und bedarfsgerechten Luftfahrzeugpark.
+<sup>2</sup> BAZL und SUST sorgen mit einer Mehrjahresplanung für einen zeitgemässen und bedarfsgerechten Luftfahrzeugpark.
 
-<sup>3</sup> Für vorübergehend nicht gedeckte Bedürfnisse können das BAZL und das BFU das benötigte Flugmaterial von Dritten mieten.
+<sup>3</sup> Für vorübergehend nicht gedeckte Bedürfnisse können das BAZL und der SUST das benötigte Flugmaterial von Dritten mieten.
 
 ###### Art. 9 Flugdienstreglement
 
-BAZL und BFU erlassen ein gemeinsames Flugdienstreglement. Dieses regelt die Flugdienstorganisation, den Flugbetrieb, den Einsatz der Mittel, die Voraussetzungen zum Mitführen von Fluggästen, die Zuteilung von Aus- und Weiterbildungskrediten und die Flugdienstkontrollen.
+BAZL und SUST erlassen ein gemeinsames Flugdienstreglement. Dieses regelt die Flugdienstorganisation, den Flugbetrieb, den Einsatz der Mittel, die Voraussetzungen zum Mitführen von Fluggästen, die Zuteilung von Aus- und Weiterbildungskrediten und die Flugdienstkontrollen.
 
 ###### Art. 10 Aufhebung bisherigen Rechts
 
-Der Bundesratsbeschluss vom 19. Mai 1971[^5] über den Flugdienst beim Eidgenössischen Verkehrs- und Energiewirtschaftsdepartement wird aufgehoben.
+Der Bundesratsbeschluss vom 19. Mai 1971[^7] über den Flugdienst beim Eidgenössischen Verkehrs- und Energiewirtschaftsdepartement wird aufgehoben.
 
 ###### Art. 11 Änderung bisherigen Rechts
 
-...[^6]
+...[^8]
 
 ###### Art. 12 Inkrafttreten
 
@@ -99,7 +99,9 @@ Diese Verordnung tritt rückwirkend auf den 1. Oktober 1999 in Kraft.
 
 [^1]: SR 172.220.1
 [^2]: Fassung gemäss Ziff. I der V vom 8. Nov. 2006 (AS 2006 4653).
-[^3]: Fassung gemäss Ziff. II 2 der V vom 21. Mai 2008 über Veränderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
-[^4]: Noch nicht veröffentlicht.
-[^5]: In der AS nicht veröffentlicht.
-[^6]: Die Enderung kann unter AS 1999 3016 eingesehen werden.
+[^3]: Fassung gemäss Anhang Ziff. 1 der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511).
+[^4]: Ausdruck gemäss Anhang Ziff. 1 der V vom 13. Sept. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 511). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^5]: Fassung gemäss Ziff. II 2 der V vom 21. Mai 2008 über Veränderungen des Bundesrechts infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
+[^6]: Noch nicht veröffentlicht.
+[^7]: In der AS nicht veröffentlicht.
+[^8]: Die Änderung kann unter AS 1999 3016 eingesehen werden.
