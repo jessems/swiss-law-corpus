@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.300"
 title: "Gesetz über die Finanzaufsicht"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/245149/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249225/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8137"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 710.300
 
 Legge sulla vigilanza finanziaria (LVF)
-del 19 ottobre 2011 (stato 1 gennaio 2017)
+del 19 ottobre 2011 (stato 1 gennaio 2025)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 31 cpv. 1 della Costituzione cantonale2), visto il messaggio del Governo
@@ -25,22 +25,21 @@ Compito e organizzazione
 1
 L'organo specialistico supremo in materia di vigilanza finanziaria del Cantone è il
 Controllo delle finanze. Esso sostiene:
-a)
-il Gran Consiglio e la sua Commissione della gestione nell'esercizio del compito costituzionale di vigilanza finanziaria sull'Amministrazione, sul Tribunale
-cantonale e sul Tribunale amministrativo, nonché sugli istituti autonomi di diritto pubblico;
+a) * il Gran Consiglio e la sua Commissione della gestione nell'esercizio del compito costituzionale di vigilanza finanziaria sull'Amministrazione, sul Tribunale
+d'appello, sul Tribunale della magistratura nonché sugli istituti autonomi di diritto pubblico;
 b)
 il Governo e i Dipartimenti nell'esercizio della vigilanza finanziaria
 sull'Amministrazione;
-c)
-il Tribunale cantonale e il Tribunale amministrativo negli aspetti finanziari
-della vigilanza sulla giustizia.
+c) * il Tribunale d'appello negli aspetti finanziari della vigilanza sulla giustizia.
 2
 Il Controllo delle finanze è indipendente e autonomo nell'esercizio delle sue funzioni specifiche. Nella sua attività di verifica esso sottostà soltanto alla Costituzione
 e alla legge. Stabilisce annualmente il suo programma di verifica e lo porta a cono scenza della Commissione della gestione, del Governo e per estratti a conoscenza
-del Tribunale cantonale e del Tribunale amministrativo.
+del Tribunale d'appello e del Tribunale della magistratura. *
 3
 Il Governo e la Commissione della gestione stipulano con il Controllo delle finanze
 un accordo sugli obiettivi e sulle prestazioni.
+4
+Dal punto di vista amministrativo il Controllo delle finanze è subordinato al Dipartimento delle finanze e dei comuni.
 1)
 2)
 3)
@@ -54,9 +53,6 @@ Pagina 533
 1
 
 710.300
-4
-
-Dal punto di vista amministrativo il Controllo delle finanze è subordinato al Dipartimento delle finanze e dei comuni.
 Art. 2
 Settore di vigilanza
 1
@@ -100,15 +96,15 @@ nell'ambito dell'approvazione del preventivo.
 2
 Nei limiti del preventivo approvato il capo del Controllo delle finanze è competente per tutti gli affari del personale del Controllo delle finanze, in particolare anche
 per le assunzioni, le promozioni e i licenziamenti.
-
-2
-
-710.300
 Art. 5
 Collaborazione con terzi
 1
 Il Controllo delle finanze può avvalersi di periti qualora l'esecuzione dei suoi compiti richieda conoscenze particolari o non possa essere garantita con l'effettivo ordinario di personale.
 2
+
+710.300
+2
+
 Esso può collaborare con istituzioni private o pubbliche per l'adempimento dei suoi
 compiti.
 Art. 6
@@ -131,15 +127,16 @@ Rapporti
 Il Controllo delle finanze tratta direttamente con i servizi che sottostanno alla sua
 vigilanza.
 2
-Esso tratta direttamente con la Commissione della gestione, con il Governo, nonché con il Tribunale cantonale e il Tribunale amministrativo. Questi invitano periodicamente il capo del Controllo delle finanze a un colloquio.
+Esso tratta direttamente con la Commissione della gestione, con il Governo, con il
+Tribunale d'appello e con il Tribunale della magistratura. Questi invitano periodicamente il capo del Controllo delle finanze a un colloquio. *
 Art. 9
 Sostegno e informazioni alla Commissione della gestione
 1
 Per quanto possibile e in base all'incarico conferito alla Commissione della gestione il Controllo delle finanze sostiene l'attività di vigilanza della stessa.
 2
 Esso fornisce alla Commissione della gestione qualsiasi informazione utile all'esercizio dell'alta vigilanza. Su richiesta mette a sua disposizione tutte le risoluzioni del
-Governo, dei Dipartimenti, nonché del Tribunale cantonale e del Tribunale amministrativo che riguardano la sorveglianza sui crediti di preventivo e la gestione finanziaria. Inoltre esso invia alla Commissione della gestione tutti i rapporti di verifica e
-la relativa corrispondenza, nonché le decisioni circa contestazioni e proposte.
+Governo, dei Dipartimenti, del Tribunale d'appello e del Tribunale della magistratura che riguardano la sorveglianza sui crediti di preventivo e la gestione finanziaria.
+Inoltre esso invia alla Commissione della gestione tutti i rapporti di verifica e la relativa corrispondenza, nonché le decisioni circa contestazioni e proposte. *
 3
 Esso presenta alla Commissione della gestione un elenco di tutti i rapporti di verifica allestiti, nonché la relativa corrispondenza. Se una revisione richiede molto tempo, la Commissione della gestione deve esserne informata mediante rapporti intermedi.
 
@@ -180,8 +177,8 @@ Il Controllo delle finanze non ha compiti esecutivi.
 Art. 13
 Incarichi speciali e consulenza
 1
-Le commissioni parlamentari d'inchiesta, la Commissione della gestione, il Governo, i dipartimenti, nonché il Tribunale cantonale e il Tribunale amministrativo possono assegnare al Controllo delle finanze incarichi di verifica speciali e interpellarlo
-quale organo consultivo in questioni di vigilanza finanziaria.
+Le commissioni parlamentari d'inchiesta, la Commissione della gestione, il Governo, i dipartimenti, nonché il Tribunale d'appello possono assegnare al Controllo delle finanze incarichi di verifica speciali e interpellarlo quale organo consultivo in
+questioni di vigilanza finanziaria. *
 2
 In questi casi il rapporto viene presentato unicamente all'organo committente, che
 decide secondo principi generali se informare o meno altri servizi.
@@ -202,8 +199,7 @@ notevole importanza.
 2
 Il rapporto, che può essere associato a proposte, deve essere inviato al servizio cantonale competente, al tribunale regionale competente, all'autorità di conciliazione
 competente, al Dipartimento competente, alla Cancelleria dello Stato, al Tribunale
-cantonale o al Tribunale amministrativo, nonché al Dipartimento delle finanze e dei
-comuni. In caso di mandati di revisione, il rapporto è indirizzato all'organo compe tente. *
+d'appello, al Tribunale della magistratura e al Dipartimento delle finanze e dei comuni. In caso di mandati di revisione, il rapporto è indirizzato all'organo competente. *
 3
 I rapporti del Controllo delle finanze e la relativa documentazione non sono accessibili al pubblico ai sensi della legge sul principio di trasparenza. *
 Art. 15
@@ -212,7 +208,7 @@ Contestazioni
 Affari, che non corrispondono ai principi dell'articolo 10, nonché divergenze o inadeguatezze nella gestione contabile devono essere contestati dal Controllo delle finanze.
 2
 Se nell'esercizio delle sue funzioni di vigilanza il Controllo delle finanze riscontra
-irregolarità nell'organizzazione, nel metodo o nell'impiego del personale che non riguardano direttamente le finanze e la contabilità, ne informa per iscritto il Diparti mento preposto, la Cancelleria dello Stato, il Tribunale cantonale o il Tribunale amministrativo, nonché il Dipartimento delle finanze e dei comuni. Esso può raccomandare misure di miglioramento.
+irregolarità nell'organizzazione, nel metodo o nell'impiego del personale che non riguardano direttamente le finanze e la contabilità, ne informa per iscritto il Diparti mento preposto, la Cancelleria dello Stato, il Tribunale d'appello nonché il Dipartimento delle finanze e dei comuni. Esso può raccomandare misure di miglioramento. *
 Art. 16
 Disbrigo e decisione
 1
@@ -222,11 +218,9 @@ all'autorità di conciliazione un termine per liquidare la contestazione o per d
 Se una contestazione o una proposta non può essere liquidata entro il termine fissato o se le contestazioni e le proposte sono controverse, il Controllo delle finanze sottopone la pratica per la decisione definitiva:
 a)
 al Governo nei casi che non riguardano i tribunali;
-b)
-alla commissione di vigilanza competente a destinazione del Gran Consiglio
-nei casi che riguardano il Tribunale cantonale o il Tribunale amministrativo;
-c) * al Tribunale cantonale nei casi che riguardano un tribunale regionale o
-un'autorità di conciliazione.
+b) * alla commissione di vigilanza competente a destinazione del Gran Consiglio
+nei casi che riguardano il Tribunale d'appello o il Tribunale della magistratura;
+c) * al Tribunale d'appello nei casi che riguardano un tribunale regionale o un'autorità di conciliazione.
 
 5
 
@@ -250,9 +244,9 @@ deve presentare rapporto almeno una volta per legislatura. *
 Art. 18
 Reati
 1
-Qualora sussistano indizi di reato, il Controllo delle finanze lo comunica al Dipartimento competente, alla Cancelleria dello Stato, al Tribunale cantonale o al Tribunale
-amministrativo. Le autorità informate provvedono immediatamente alle misure del
-caso.
+Qualora sussistano indizi di reato, il Controllo delle finanze lo comunica al Dipartimento competente, alla Cancelleria dello Stato, al Tribunale d'appello o al Tribunale
+della magistratura. Le autorità informate provvedono immediatamente alle misure
+del caso. *
 2
 In caso di presentazione di una denuncia penale vengono informati il Governo e la
 Commissione della gestione.
@@ -336,6 +330,17 @@ Decisione
 20.10.2015
 20.10.2015
 19.04.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 8
 
@@ -353,6 +358,17 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.11.2016
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elemento
 atto normativo
@@ -368,6 +384,17 @@ Art. 19 cpv. 1
 Art. 20 cpv. 1
 Art. 20 cpv. 3
 Art. 14 cpv. 3
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, c)
+Art. 1 cpv. 2
+Art. 8 cpv. 2
+Art. 9 cpv. 2
+Art. 13 cpv. 1
+Art. 14 cpv. 2
+Art. 15 cpv. 2
+Art. 16 cpv. 2, b)
+Art. 16 cpv. 2, c)
+Art. 18 cpv. 1
 
 Cambiamento
 prima versione
@@ -383,6 +410,17 @@ modifica
 modifica
 modifica
 introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2016-001
@@ -397,57 +435,108 @@ Rimando AGS
 2016-001
 2016-001
 2016-019
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 710.300
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 1 cpv. 1, a)
+Art. 1 cpv. 1, c)
+Art. 1 cpv. 2
 Art. 2 cpv. 1, c)
 Art. 7 cpv. 1
+Art. 8 cpv. 2
+Art. 9 cpv. 2
 Art. 12 cpv. 1
 Art. 12 cpv. 1, a)
+Art. 13 cpv. 1
+Art. 14 cpv. 2
 Art. 14 cpv. 2
 Art. 14 cpv. 3
+Art. 15 cpv. 2
 Art. 16 cpv. 1
+Art. 16 cpv. 2, b)
+Art. 16 cpv. 2, c)
 Art. 16 cpv. 2, c)
 Art. 17 cpv. 2
+Art. 18 cpv. 1
 Art. 19 cpv. 1
 Art. 20 cpv. 1
 Art. 20 cpv. 3
 
 Decisione
 19.10.2011
+14.06.2022
+14.06.2022
+14.06.2022
 20.10.2015
 20.10.2015
+14.06.2022
+14.06.2022
 20.10.2015
 20.10.2015
+14.06.2022
 20.10.2015
+14.06.2022
 19.04.2016
+14.06.2022
 20.10.2015
+14.06.2022
 20.10.2015
+14.06.2022
 20.10.2015
+14.06.2022
 20.10.2015
 20.10.2015
 20.10.2015
 
 Entrata in vigore
 01.03.2012
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2017
 01.01.2017
+01.01.2025
+01.01.2025
 01.01.2017
 01.01.2017
+01.01.2025
 01.01.2017
+01.01.2025
 01.11.2016
+01.01.2025
 01.01.2017
+01.01.2025
 01.01.2017
+01.01.2025
 01.01.2017
+01.01.2025
 01.01.2017
 01.01.2017
 01.01.2017
 
 Cambiamento
 prima versione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -460,17 +549,32 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
+2023-008
+2023-008
+2023-008
 2016-001
 2016-001
+2023-008
+2023-008
 2016-001
 2016-001
+2023-008
 2016-001
+2023-008
 2016-019
+2023-008
 2016-001
+2023-008
 2016-001
+2023-008
 2016-001
+2023-008
 2016-001
 2016-001
 2016-001
