@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement (OEIE)"
 short: "OEIE"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20220801-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>relative à l’étude de l’impact sur l’environnement
 
 (OEIE)
 
-du 19 octobre 1988 (Etat le 1<sup>er</sup> août 2022)
+du 19 octobre 1988 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -266,7 +266,14 @@ Si la réalisation d’un projet est soumise à l’une des autorisations ci-des
 
 ###### Art. 22[^43] Coordination avec les décisions en matière de subventions
 
-<sup>1</sup> Si l’autorité cantonale compétente constate qu’un projet ne peut probablement pas être réalisé sans une subvention de la Confédération octroyée au cas par cas, elle demande, avant de prendre sa décision, l’avis de l’autorité fédérale compétente en matière de subventions. Celle-ci consulte l’OFEV et tient compte de son point de vue dans son avis. L’OFEV se prononce dans un délai de trois mois.
+<sup>1</sup>
+
+Si un projet ne peut probablement pas être réalisé sans une subvention de la Confédération, l’autorité cantonale demande, avant de prendre sa décision, l’avis de l’autorité fédérale compétente en matière de subventions dans le cas suivant:
+
+- a. la subvention doit être octroyée pour un projet individuel, et
+- b. il ne s’agit pas d’une installation destinée à l’utilisation des énergies renouvelables qui bénéficient d’aides financières au titre de la loi du 30 septembre 2016 sur l’énergie[^44].[^45]
+
+<sup>1bis</sup> L’autorité fédérale compétente en matière de subventions consulte l’OFEV et tient compte de son point de vue dans son avis. L’OFEV se prononce dans un délai de trois mois.[^46]
 
 <sup>2</sup> En ce qui concerne les projets soumis à l’EIE, l’autorité fédérale compétente en matière de subventions n’octroie une subvention au cas par cas qu’une fois l’EIE achevée (art. 18).
 
@@ -278,9 +285,9 @@ Si la réalisation d’un projet est soumise à l’une des autorisations ci-des
 
 ###### Art. 23 Modification du droit en vigueur
 
-…[^44]
+…[^47]
 
-###### Art. 24[^45] Disposition transitoire concernant la modification du 17 août 2016
+###### Art. 24[^48] Disposition transitoire concernant la modification du 17 août 2016
 
 Les demandes en cours d’examen lors de l’entrée en vigueur de la présente modification sont régies par le nouveau droit. Les recours en suspens sont régis par le droit en vigueur au moment où a été rendue la décision qui fait l’objet du recours.
 
@@ -300,24 +307,24 @@ Annexe
 
 | N<sup>o</sup> | Type d’installation<sup>a</sup> | Procédure décisive |
 |---|---|---|
-| 11.1 | Routes nationales | EIE par étapes 1<sup>re</sup> étape: le Conseil fédéral demande aux Chambres d’approuver le tracé général et le type de route nationale à construire (art. 11 LF du 8 mars 1960 sur les routes nationales[^46]) 2<sup>e</sup> étape: le Conseil fédéral approuve le projet général (art. 20 LF du 8 mars1960 sur les routes nationales) 3<sup>e</sup> étape: approbation des plans par le département fédéral de l’environnement, des transports, de l’énergie et de la communication (art. 26, al. 1, LF du 8 mars 1960 sur les routes nationales) |
-| 11.2 | *<sup>)</sup> Routes principales aménagées avec l’aide de la Confédération (art. 12 LF du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et de la redevance autoroutière[^47]) | À déterminer par le droit cantonal |
+| 11.1 | Routes nationales | EIE par étapes 1<sup>re</sup> étape: le Conseil fédéral demande aux Chambres d’approuver le tracé général et le type de route nationale à construire (art. 11 LF du 8 mars 1960 sur les routes nationales[^49]) 2<sup>e</sup> étape: le Conseil fédéral approuve le projet général (art. 20 LF du 8 mars1960 sur les routes nationales) 3<sup>e</sup> étape: approbation des plans par le département fédéral de l’environnement, des transports, de l’énergie et de la communication (art. 26, al. 1, LF du 8 mars 1960 sur les routes nationales) |
+| 11.2 | *<sup>)</sup> Routes principales aménagées avec l’aide de la Confédération (art. 12 LF du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire et de la redevance autoroutière[^50]) | À déterminer par le droit cantonal |
 | 11.3 | Autres routes à grand débit et autres routes principales (RGD et RP) | À déterminer par le droit cantonal |
 | 11.4 | Parcs de stationnement (terrain ou bâtiment) pour plus de 500 voitures | À déterminer par le droit cantonal |
-| <sup>a</sup>Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3). |  |  |
+| <sup>a</sup> Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3). |  |  |
 
 ### 12 Trafic ferroviaire
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 12.1 | Nouvelles lignes de chemin de fer (art. 5 et 6 LF du 20 déc. 1957 sur les chemins de fer, LCdF[^48]) | *EIE par étapes* 1<sup>re</sup> étape: décision du Conseil fédéral d’octroyer une concession (art. 6 LCdF) 2<sup>e</sup> étape: approbation des plans par l’autorité d’approbation (art. 18, al. 1, LCdF) |
+| 12.1 | Nouvelles lignes de chemin de fer (art. 5 et 6 LF du 20 déc. 1957 sur les chemins de fer, LCdF[^51]) | *EIE par étapes* 1<sup>re</sup> étape: décision du Conseil fédéral d’octroyer une concession (art. 6 LCdF) 2<sup>e</sup> étape: approbation des plans par l’autorité d’approbation (art. 18, al. 1, LCdF) |
 | 12.2 | Autres installations destinées exclusivement ou essentiellement au trafic ferroviaire (y compris extension de lignes existantes) – lorsque le devis excède 40 millions de francs (sauf installations de sécurité)[tab]ou– lorsqu’elles sont assimilables à l’un des types d’installation mentionnés dans la présente annexe | Approbation des plans par l’autorité d’approbation (art. 18, al. 1, LF du 20 déc. 1957 sur les chemins de fer) |
 
 ### 13 Navigation
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 13.1 | Installations portuaires pour les bateaux des entreprises publiques de navigation | Procédure d’approbation des plans par l’Office fédéral des transports (art. 8, al. 1, LF du 3 oct. 1975 sur la navigation intérieure[^49]) |
+| 13.1 | Installations portuaires pour les bateaux des entreprises publiques de navigation | Procédure d’approbation des plans par l’Office fédéral des transports (art. 8, al. 1, LF du 3 oct. 1975 sur la navigation intérieure[^52]) |
 | 13.2 | Ports industriels avec installations fixes de chargement et de déchargement | À déterminer par le droit cantonal |
 | 13.3 | Ports de plaisance avec plus de 100 places d’amarrage dans les lacs ou plus de 50 places d’amarrage dans les cours d’eau | À déterminer par le droit cantonal |
 | 13.4 | Voies navigables | EIE par étapes 1<sup>re</sup> étape: approbation du projet général par le Conseil fédéral 2<sup>e</sup> étape: projet de détail |
@@ -326,17 +333,17 @@ Annexe
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 14.1 | Aéroports | Procédure d’approbation des plans (art. 37, al. 1, LF du 21 déc. 1948 sur l’aviation, LA[^50]) et approbation du règlement d’exploitation (art. 36*c*, al. 1, et 36*d*, al. 1, LA)<sup>a</sup> |
+| 14.1 | Aéroports | Procédure d’approbation des plans (art. 37, al. 1, LF du 21 déc. 1948 sur l’aviation, LA[^53]) et approbation du règlement d’exploitation (art. 36*c*, al. 1, et 36*d*, al. 1, LA)<sup>a</sup> |
 | 14.2 | Champs d’aviation (héliports exceptés) avec plus de 15 000 mouvements<sup>b</sup> par an | Procédure d’approbation des plans (art. 37, al. 1, LA) et approbation du règlement d’exploitation (art. 36*c*, al. 1, et 36*d*, al. 1, LA)<sup>a</sup> |
 | 14.3 | Héliports avec plus de 1000 mouvements<sup>b</sup> par an | Procédure d’approbation des plans (art. 37, al. 1, LA) et approbation du règlement d’exploitation (art. 36*c*, al. 1, et 36*d*, al. 1, LA)<sup>a</sup> |
-| <sup>a</sup>Lorsque la procédure d’approbation des plans est menée conjointement avec la procédure d’approbation du règlement d’exploitation ou lorsqu’une seule procédure est menée, il en va de même pour l’EIE. |  |  |
-| <sup>b</sup>Par mouvement, on entend chaque atterrissage et chaque décollage; les procédures atterrissage-décollage immédiat comptent pour deux mouvements. |  |  |
+| <sup>a</sup> Lorsque la procédure d’approbation des plans est menée conjointement avec la procédure d’approbation du règlement d’exploitation ou lorsqu’une seule procédure est menée, il en va de même pour l’EIE. |  |  |
+| <sup>b</sup> Par mouvement, on entend chaque atterrissage et chaque décollage; les procédures atterrissage-décollage immédiat comptent pour deux mouvements. |  |  |
 
 ### 15 Systèmes de transport souterrain de marchandises
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 15.1 | Installations transcantonales de transport souterrain de marchandises | *EIE par étapes* 1<sup>re</sup> étape:<br>Adoption du Plan sectoriel des transports, partie Transport souterrain de marchandises par le Conseil fédéral (art. 21, al. 1, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire[^51]) 2<sup>e</sup> étape:<br>Approbation des plans par l’autorité d’approbation (art. 9, al. 1, de la loi fédérale du 17 décembre 2021 sur le transport souterrain de marchandises[^52]) |
+| 15.1 | Installations transcantonales de transport souterrain de marchandises | *EIE par étapes* 1<sup>re</sup> étape:<br>Adoption du Plan sectoriel des transports, partie Transport souterrain de marchandises par le Conseil fédéral (art. 21, al. 1, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire[^54]) 2<sup>e</sup> étape:<br>Approbation des plans par l’autorité d’approbation (art. 9, al. 1, de la loi fédérale du 17 décembre 2021 sur le transport souterrain de marchandises[^55]) |
 
 ## 2 Énergie
 
@@ -344,11 +351,11 @@ Annexe
 
 | N<sup>o</sup> | Type d’installation<sup>a</sup> | Procédure décisive |
 |---|---|---|
-| 21.1 | Équipements destinés à l’utilisation d’énergie nucléaire, à la production, à l’emploi, au traitement et au stockage de matières nucléaires | EIE par étapes 1<sup>re</sup> étape: procédure d’autorisation générale (art. 12 ss loi du 21 mars 2003 sur l’énergie nucléaire[^53]) 2<sup>e</sup> étape: procédure d’autorisation de construire (art. 15 ss loi du 21 mars 2003 sur l’énergie nucléaire) |
+| 21.1 | Équipements destinés à l’utilisation d’énergie nucléaire, à la production, à l’emploi, au traitement et au stockage de matières nucléaires | EIE par étapes 1<sup>re</sup> étape: procédure d’autorisation générale (art. 12 ss loi du 21 mars 2003 sur l’énergie nucléaire[^56]) 2<sup>e</sup> étape: procédure d’autorisation de construire (art. 15 ss loi du 21 mars 2003 sur l’énergie nucléaire) |
 | 21.2 | *) Installations destinées à la production d’énergie d’une puissance thermique ou pyrolytique a. supérieure à 50 MWth pour les énergies fossiles b. supérieure à 20 MWth pour les énergies renouvelablesc. supérieure à 20 MWth pour les énergies combinées (fossiles et renouvelables) | À déterminer par le droit cantonal |
 | 21.2*a* | Installations de fermentation d’une capacité de traitement supérieure à 5000 t de substrat (substance fraîche) par an | À déterminer par le droit cantonal |
 | 21.3 | Centrales à accumulation et centrales au fil de l’eau ainsi que centrales à pompage-turbinage d’une puissance installée supérieure à 3 MW |  |
-|  | a. sur des cours d’eau internationaux ou sur des sections de cours d’eau qui traversent plusieurs cantons lorsque les cantons ne peuvent pas s’entendre sur l’octroi des droits d’eau | Procédure d’octroi de la concession et d’approbation des plans (art. 38, al. 2 et 3, et 62, LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques, LFH[^54]) |
+|  | a. sur des cours d’eau internationaux ou sur des sections de cours d’eau qui traversent plusieurs cantons lorsque les cantons ne peuvent pas s’entendre sur l’octroi des droits d’eau | Procédure d’octroi de la concession et d’approbation des plans (art. 38, al. 2 et 3, et 62, LF du 22 déc. 1916 sur l’utilisation des forces hydrauliques, LFH[^57]) |
 |  | b. *) sur les autres cours d’eau | Procédure d’octroi de la concession (art. 38, al. 1 et 2, LFH) ou autre procédure en vertu du droit cantonal, lorsque le droit d’utilisation est accordé à une communauté sous une autre forme que celle de la concession (art. 3, al. 2, LFH). Dans la mesure où les cantons prévoient une procédure en deux étapes: 2<sup>e</sup> étape: à déterminer par le droit cantonal |
 | 21.4 | Installations géothermiques (y compris celles qui exploitent la chaleur des eaux souterraines) d’une puissance supérieure à 5 MWth | À déterminer par le droit cantonal |
 | 21.5 | … |  |
@@ -356,14 +363,14 @@ Annexe
 | 21.7 | Installations destinées à l’extraction du pétrole, du gaz naturel ou du charbon | À déterminer par le droit cantonal |
 | 21.8 | Installations d’exploitation de l’énergie éolienne d’une puissance installée supérieure à 5 MW | À déterminer par le droit cantonal |
 | 21.9 | Installations photovoltaïques d’une puissance installée supérieure à 5 MW, qui ne sont pas fixées sur des bâtiments | À déterminer par le droit cantonal |
-| <sup>a</sup>Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3). |  |  |
+| <sup>a</sup> Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3). |  |  |
 
 ### 22 Transport et stockage d’énergie
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 22.1 | Conduites au sens de l’art. 1 de la LF du 4 oct. 1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux (LITC)[^55] pour lesquelles une approbation des plans ordinaire est nécessaire | Approbation des plans par l’autorité de surveillance (art. 2, al. 1, LITC) |
-| 22.2 | Lignes aériennes à haute tension et câbles à haute tension enterrés, dimensionnés pour 220 kV ou plus | Approbation des plans par l’autorité d’approbation (art. 16, al. 1, loi du 24 juin 1902 sur les installations électriques[^56]) |
+| 22.1 | Conduites au sens de l’art. 1 de la LF du 4 oct. 1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux (LITC)[^58] pour lesquelles une approbation des plans ordinaire est nécessaire | Approbation des plans par l’autorité de surveillance (art. 2, al. 1, LITC) |
+| 22.2 | Lignes aériennes à haute tension et câbles à haute tension enterrés, dimensionnés pour 220 kV ou plus | Approbation des plans par l’autorité d’approbation (art. 16, al. 1, loi du 24 juin 1902 sur les installations électriques[^59]) |
 | 22.3 | Réservoirs destinés au stockage de gaz, de combustible ou de carburants, d’une capacité supérieure, en conditions normales, à 50 000 m<sup>3</sup> de gaz ou 5000 m<sup>3</sup> de liquide | À déterminer par le droit cantonal |
 
 ## 3 Constructions hydrauliques
@@ -392,7 +399,7 @@ Annexe
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 50.1 | Places d’armes, places de tir et places d’exercice appartenant à l’armée | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire[^57]) |
+| 50.1 | Places d’armes, places de tir et places d’exercice appartenant à l’armée | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire[^60]) |
 | 50.2 | Centres logistiques | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire) |
 | 50.3 | Aérodromes militaires | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire) |
 | 50.4 | Installations appartenant à l’armée et qui sont assimilables à l’un des types d’installation mentionnés dans la présente annexe | Approbation par le Département fédéral de la défense, de la protection de la population et des sports (art. 126, al. 1, LF du 3 fév. 1995 sur l’armée et l’administration militaire) |
@@ -401,7 +408,7 @@ Annexe
 
 | N<sup>o</sup> | Type d’installation | Procédure décisive |
 |---|---|---|
-| 60.1 | Installations à câbles soumises à concession fédérale | Approbation des plans (art. 3, al. 1, loi du 23 juin 2006 sur les installations à câbles[^58]) |
+| 60.1 | Installations à câbles soumises à concession fédérale | Approbation des plans (art. 3, al. 1, loi du 23 juin 2006 sur les installations à câbles[^61]) |
 | 60.2 | Téléskis pour mettre en valeur de nouvelles zones ou relier entre eux différents domaines de sports d’hiver | À déterminer par le droit cantonal |
 | 60.3 | Modifications de terrain supérieures à 5000 m<sup>2</sup> pour des installations de sports d’hiver | À déterminer par le droit cantonal |
 | 60.4 | Canons à neige, si la surface destinée à être enneigée est supérieure à 50 000 m<sup>2</sup> | À déterminer par le droit cantonal |
@@ -440,7 +447,7 @@ Annexe
 | 70.21 | Abattoirs, boucheries en gros et autres exploitations destinées à la fabrication de produits alimentaires à partir de matières premières animales (autres que le lait) d’une capacité de production de produits finis supérieure à 30 t par jour | À déterminer par le droit cantonal |
 | 70.22 | Installations destinées à la fabrication de produits alimentaires à partir de matières premières végétales, avec une capacité de production de produits finis supérieure à 300 t par jour (valeur moyenne sur une base trimestrielle) | À déterminer par le droit cantonal |
 | 70.23 | Installations de traitement et de transformation du lait, pouvant recevoir plus de 200 t de lait par jour (valeur moyenne sur une base annuelle) | À déterminer par le droit cantonal |
-| <sup>a</sup>Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3). |  |  |
+| <sup>a</sup> Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3). |  |  |
 
 ## 8 Autres installations
 
@@ -449,10 +456,10 @@ Annexe
 | 80.1 | Améliorations foncières intégrales:a. améliorations foncières intégrales de plus de 400 hab. améliorations foncières intégrales avec irrigation ou drainage de terres agricoles d’une superficie supérieure à 20 ha, ou modifications de terrain supérieures à 5 hac. projets généraux de desserte agricole concernant une zone supérieure à 400 ha | À déterminer par le droit cantonal |
 | 80.2 | Projets de desserte forestière concernant une zone supérieure à 400 ha | À déterminer par le droit cantonal |
 | 80.3 | Gravières, sablières, carrières et autres exploitations d’extraction de matériaux non utilisés à des productions d’énergie, d’un volume global d’exploitation supérieur à 300 000 m<sup>3</sup> | À déterminer par le droit cantonal |
-| 80.4 | Installations destinées à l’élevage d’animaux de rente, lorsque la capacité de l’exploitation (étables d’alpage exceptées) est supérieure à 125 unités de gros bétail (UGB). Selon l’ordonnance sur la terminologie agricole, le coefficient de conversion en UGB des animaux consommant des fourrages grossiers est de 0,5 (O du 7 déc. 1998 sur la terminologie agricole[^59]). | À déterminer par le droit cantonal |
+| 80.4 | Installations destinées à l’élevage d’animaux de rente, lorsque la capacité de l’exploitation (étables d’alpage exceptées) est supérieure à 125 unités de gros bétail (UGB). Selon l’ordonnance sur la terminologie agricole, le coefficient de conversion en UGB des animaux consommant des fourrages grossiers est de 0,5 (O du 7 déc. 1998 sur la terminologie agricole[^62]). | À déterminer par le droit cantonal |
 | 80.5 | Centres commerciaux et magasins spécialisés d’une surface de vente supérieure à 7500 m<sup>2</sup> | À déterminer par le droit cantonal |
 | 80.6 | Places de transbordement des marchandises et centres de distribution disposant d’une surface de stockage des marchandises supérieure à 20 000 m<sup>2</sup> ou d’un volume de stockage supérieurà 120 000 m<sup>3</sup> | À déterminer par le droit cantonal |
-| 80.7 | Installations fixes de radiocommunication[^60] (uniquement les équipements de transmission) d’une puissance de 500 kW ou plus | À déterminer par le droit cantonal |
+| 80.7 | Installations fixes de radiocommunication[^63] (uniquement les équipements de transmission) d’une puissance de 500 kW ou plus | À déterminer par le droit cantonal |
 | 80.8 | … |  |
 | 80.9 | Dispositifs de captage ou installations d’alimentation artificielle des eaux souterraines lorsque le volume annuel de captage ou d’alimentation atteint ou dépasse 10 millions de m<sup>3</sup> | À déterminer par le droit cantonal |
 
@@ -499,20 +506,23 @@ Annexe
 [^41]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995 (RO 1995 4261).
 [^42]: Nouvelle teneur selon le ch. I de l’O du 5 sept. 1995, en vigueur depuis le 1er oct. 1995 (RO 1995 4261).
 [^43]: Nouvelle teneur selon le ch. I 12 de l’O du 7 nov. 2007 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons, en vigueur depuis le 1er janv. 2008 (RO 2007 5823).
-[^44]: La mod. peut être consultée au RO 1988 1931.
-[^45]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 17 août 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 3215).
-[^46]: RS 725.11
-[^47]: RS 725.116.2
-[^48]: RS 742.101
-[^49]: RS 747.201
-[^50]: RS 748.0
-[^51]: RS 700.1
-[^52]: RS 749.1
-[^53]: RS 732.1
-[^54]: RS 721.80
-[^55]: RS 746.1
-[^56]: RS 734.0
-[^57]: RS 510.10
-[^58]: RS 743.01
-[^59]: RS 910.91
-[^60]: Pour les définitions, voir l’art. 2 de l’O du 25 nov. 2015 sur les installations de télécommunication (RS 784.101.2).
+[^44]: RS 730.0
+[^45]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
+[^46]: Introduit par l’annexe ch. 6 de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 702).
+[^47]: La mod. peut être consultée au RO 1988 1931.
+[^48]: Nouvelle teneur selon l’annexe ch. II 2 de l’O du 17 août 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 3215).
+[^49]: RS 725.11
+[^50]: RS 725.116.2
+[^51]: RS 742.101
+[^52]: RS 747.201
+[^53]: RS 748.0
+[^54]: RS 700.1
+[^55]: RS 749.1
+[^56]: RS 732.1
+[^57]: RS 721.80
+[^58]: RS 746.1
+[^59]: RS 734.0
+[^60]: RS 510.10
+[^61]: RS 743.01
+[^62]: RS 910.91
+[^63]: Pour les définitions, voir l’art. 2 de l’O du 25 nov. 2015 sur les installations de télécommunication (RS 784.101.2).
