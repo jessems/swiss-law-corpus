@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246371/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249383/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Schaffhausen
 Verordnung zum Altersbetreuungs- und
 Pflegegesetz
 (AbPV)
-Vom 10. Februar 2009 (Stand 1. Januar 2024)
+Vom 10. Februar 2009 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 18 des Altersbetreuungs- und Pflegegesetzes vom 2. Juli
 20071) (Gesetz) und auf das Bundesgesetz über die Krankenversicherung
@@ -728,12 +728,11 @@ Art. 9 Abs. 3 AbPG separat verrechnet werden.
 Stationäre Heimpflege
 
 Pflegeleistungen in Heimen sind mit dem Pflegebedarfserhebungssystem
-BESA zu erfassen (LK Version 2020). Mit Zustimmung des Gesundheitsamtes können in begründeten Ausnahmefällen auch andere branchenübliche
-Systeme genutzt werden. *
+BESA (LK Version 2020) oder mit interRAI (CH-Index 2016 LTCF) zu erfassen. Mit Zustimmung des Gesundheitsamtes können in begründeten Ausnahmefällen auch andere branchenübliche Systeme genutzt werden. *
 1
 
-Für Heime mit kommunalen Leistungsaufträgen werden die FinanzierungsRichtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes wie folgt festgesetzt
-(Beträge pro Pflegetag): *
+Für Heime mit kommunalen Leistungsaufträgen werden die Finanzierungsrichtwerte im Sinne von Art. 10b Abs. 4 des Gesetzes wie folgt festgesetzt
+(Beträge in Fr. pro Pflegetag; Basis Fr. 84.00 Vollkosten je Pflegestunde): *
 2
 
 Pflegestufe Pflegebedarf Mi- Abrechenbanuten
@@ -750,11 +749,11 @@ Gemeinden
 
 1–20
 
-Fr. 13.70
+Fr. 14.70 *
 
 Fr. 9.60
 
-Fr. 4.10
+Fr. 5.10 *
 
 Fr. 0.00
 
@@ -762,37 +761,37 @@ Fr. 0.00
 
 21–40
 
-Fr. 41.00
+Fr. 42.70 *
 
 Fr. 19.20
 
-Fr. 21.80
+Fr. 23.00 *
 
-Fr. 0.00
+Fr. 0.50 *
 
 3
 
 41–60
 
-Fr. 68.30
+Fr. 70.70 *
 
 Fr. 28.80
 
 Fr. 23.00
 
-Fr. 16.50
+Fr. 18.90 *
 
 4
 
 61–80
 
-Fr. 95.70
+Fr. 98.70 *
 
 Fr. 38.40
 
 Fr. 23.00
 
-Fr. 34.30
+Fr. 37.30 *
 
 13
 
@@ -814,97 +813,102 @@ Gemeinden
 
 81–100
 
-Fr. 123.00
+Fr. 126.70 *
 
 Fr. 48.00
 
 Fr. 23.00
 
-Fr. 52.00
+Fr. 55.70 *
 
 6
 
 101–120
 
-Fr. 150.30
+Fr. 154.70 *
 
 Fr. 57.60
 
 Fr. 23.00
 
-Fr. 69.70
+Fr. 74.10 *
 
 7
 
 121–140
 
-Fr. 177.70
+Fr. 182.70 *
 
 Fr. 67.20
 
 Fr. 23.00
 
-Fr. 87.50
+Fr. 92.50 *
 
 8
 
 141–160
 
-Fr. 205.00
+Fr. 210.70 *
 
 Fr. 76.80
 
 Fr. 23.00
 
-Fr. 105.20
+Fr. 110.90 *
 
 9
 
 161–180
 
-Fr. 232.30
+Fr. 238.70 *
 
 Fr. 86.40
 
 Fr. 23.00
 
-Fr. 122.90
+Fr. 129.30 *
 
 10
 
 181–200
 
-Fr. 259.70
+Fr. 266.70 *
 
 Fr. 96.00
 
 Fr. 23.00
 
-Fr. 140.70
+Fr. 147.70 *
 
 11
 
 201–220
 
-Fr. 287.00
+Fr. 294.70 *
 
 Fr. 105.60
 
 Fr. 23.00
 
-Fr. 158.40
+Fr. 166.10 *
 
 12
 
 über 220
 
-Fr. 314.30
+Fr. 322.70 *
 
 Fr. 115.20
 
 Fr. 23.00
 
-Fr. 176.10
+Fr. 184.50 *
+
+Die Sätze in Abs. 2 gelten auch für das Wohnheim Sonnmatt AG. Für das
+Wohnheim Frohberg GmbH gelten abweichend von Abs. 2 Sätze auf Basis
+von Fr. 62.00 Vollkosten je Pflegestunde. *
+2bis
 
 Bei Heimen, deren Pflegekosten mit den Ansätzen gemäss Abs. 2 nicht finanziert werden können, ist die Finanzierungslücke mit Zusatzbeiträgen der
 auftraggebenden Gemeinden zu schliessen. Die Vertrags- bzw. Trägergemeinden regeln die Einzelheiten.
@@ -928,17 +932,41 @@ Leistungsauftrag werden auf deren begründeten Antrag hin durch separaten
 Beschluss des Regierungsrates festgelegt.
 1
 
+14
+
+Kanton Schaffhausen
+
+813.501
+
 Die Abrechnungen der Leistungserbringer sind den von den Wohngemeinden der Klientinnen bzw. Klienten bezeichneten Stellen einzureichen. Neben
 den Forderungen an die Gemeinden sind die gegenüber den Versicherern
 und den Klientinnen bzw. Klienten gemäss KVG verrechneten Beiträge differenziert auszuweisen.
 2
 
-14
+Für die Restfinanzierung ambulanter Pflegeleistungen, die durch Anbieter
+ohne Leistungsauftrag der Gemeinden erbracht werden, gilt - soweit kein
+Spezialtarif festgelegt wurde - der Satz von Fr. 24.00 pro Pflegestunde (Fr.
+2.00 je 5-Minuten-Einheit). *
+3
 
-Kanton Schaffhausen
+Für die Restfinanzierung ambulanter Pflegeleistungen gemäss Art. 7 Abs.
+2 lit. c KLV (Massnahmen der Grundpflege), die durch pflegende Angehörige
+bzw. pflegende Bezugspersonen erbracht werden, gelten Pflegerestkosten
+in der Höhe von Fr. 18.00 pro Pflegestunde (Fr. 1.50 je 5-Minuten-Einheit). *
+4
+
+Für die Restfinanzierung der Spitalexternen Onkologiepflege (SEOP) der
+Krebsliga Schaffhausen und der psychiatrischen Spitex ALPHA-Pflege gelten Pflegerestkosten in der Höhe von Fr. 54.00 pro Pflegestunde (Fr. 4.50 je
+5-Minuten-Einheit). *
+5
+
+Für die Stiftung Joël Kinderspitex und Stiftung Kifa Schweiz werden Vollkosten in der Höhe von Fr. 128.00 pro Pflegestunde anerkannt. Weitere Kinderspitex-Organisationen können diese Kosten per Kooperationsvertrag
+i.S.v. § 19 Abs. 1 dieser Verordnung über die Spitex-Organisationen mit
+Leistungsvertrag der Gemeinden vereinbaren und abwickeln. Zur Berechnung der Pflegerestkosten sind von den Pflegevollkosten die Beiträge der
+Krankenversicherer und Klientinnen und Klienten abzuziehen. *
+6
+
 § 29c *
-
-813.501
 
 Patientenbeiträge an die Pflegekosten
 
@@ -952,8 +980,12 @@ Beim Übertritt einer Person von einer stationären Pflege-Institution in eine
 andere kann der Patientenbeitrag von der abgebenden Institution in Rechnung gestellt werden.
 2
 
+15
+
+813.501
 § 30 *
 
+Kanton Schaffhausen
 Gemeindebeiträge an die Spitäler Schaffhausen
 
 Bei Patientinnen und Patienten in der Zuständigkeit der Gemeinden, die in
@@ -989,12 +1021,6 @@ Wohnungswesen festgelegten hypothekarischen Referenzzinssatz nicht
 übersteigen.
 2
 
-15
-
-813.501
-
-Kanton Schaffhausen
-
 Die Rechnungen der Alters- und Pflegeheime (KVG-Heime) sind nach den
 aktuellen Normen des Branchenverbandes curaviva zu führen. Insbesondere finden folgende Handbücher der curaviva Schweiz Anwendung:
 3
@@ -1010,7 +1036,12 @@ Kontenrahmen für Alters- und Pflegeheime
 Das Gesundheitsamt ist ermächtigt, zusätzliche Weisungen zur Rechnungslegung, Datenerhebung und Ermittlung der KVG-pflichtigen Pflegekosten der Heime zu erlassen.
 4
 
+16
+
+Kanton Schaffhausen
 § 33 *
+
+813.501
 
 Fonds-Einlagen, Defizitabwicklung
 
@@ -1042,12 +1073,7 @@ erfüllen. Das Departement des Innern kann in begründeten Fällen und auf
 Antrag Ausnahmen genehmigen.
 2
 
-16
-
-Kanton Schaffhausen
 § 36
-
-813.501
 
 Leistungsaufträge und Verträge mit Heimen
 
@@ -1063,8 +1089,12 @@ Die Rechnungen der Heime sind spätestens per 1. Januar 2010 nach den
 Normen des Branchenverbandes curaviva zu führen.
 3
 
+17
+
+813.501
 § 37
 
+Kanton Schaffhausen
 Versorgungsregionen der Hilfe und Pflege zu Hause
 
 Die Gemeinden erarbeiten gemeinsam pro Versorgungsregion bis Ende
@@ -1100,12 +1130,6 @@ Die Krankenversicherer beteiligen sich nach den für die übrigen Pflegeleistung
 so lange dafür keine speziellen Tarifverträge bestehen.
 1
 
-17
-
-813.501
-
-Kanton Schaffhausen
-
 Für Pflegeleistungen, die auf Anordnung von Spitalärztinnen bzw.
 Spitalärzten im unmittelbaren Anschluss an stationäre Spitalbehandlungen
 durch die Pflegeabteilungen der Spitäler Schaffhausen sowie durch Organisationen mit Leistungsaufträgen der Gemeinden erbracht werden, bleibt die
@@ -1118,21 +1142,13 @@ Der Kanton bzw. die Gemeinden finanzieren die Restkosten im Rahmen ihrer Zustän
 
 § 38a *
 
-Pflege zu Hause durch Anbieter ohne Leistungsauftrag
+18
 
-Für die Restfinanzierung der Spitalexternen Onkologiepflege (SEOP) der
-Krebsliga Schaffhausen und der psychiatrischen Spitex ALPHA-Pflege gelten Pflegerestkosten in der Höhe von Fr. 54.00 je KLV-Stunde (Fr. 4.50 je 5Minuten-Einheit). *
-1
+…
 
-Für die Restfinanzierung ambulanter Pflegeleistungen, die durch Anbieter
-ohne Leistungsauftrag der Gemeinden erbracht werden (§ 29b dieser Verordnung), gilt der Satz von Fr. 19.20 je KLV-Stunde (Fr. 1.60 je 5-MinutenEinheit). *
-2
+Kanton Schaffhausen
 
-Der Patientenselbstbehalt kann der Wohnsitzgemeinde in Rechnung gestellt werden (Fr. 15.35 pro Tag gemäss Art. 25a Abs. 5 KVG) bei Leistungsanbietern ohne Leistungsauftrag der Gemeinden, welche die Tarife in Art. 7a
-Abs. 1 KLV anwenden (d.h. gilt nicht bei Tarif IV/UV/MV) und aufgrund von
-Art. 10a Abs. 2 AbPV keine Patientenbeteiligung erhalten (Kinder <18 Jahre). Der Abrechnung ist eine Kopie der Rechnung an die Krankenversicherer
-beizulegen. *
-3
+813.501
 
 § 39 *
 Die Abschreibungen von Investitionsbeiträgen der Gemeinden an betreute
@@ -1143,12 +1159,6 @@ anerkannt wurden, bleiben bis zur vollständigen Tilgung subventionsberechtigt i
 Gesuche um Anerkennung von Investitionsbeiträgen, die von den Gemeinden zumindest einen Monat vor Auslaufen des alten Rechts mit allen erforderlichen Angaben eingereicht wurden, werden vom Regierungsrat noch
 nach dem alten Recht beurteilt.
 2
-
-18
-
-Kanton Schaffhausen
-
-813.501
 
 7 Schlussbestimmungen
 § 40
@@ -1179,159 +1189,117 @@ Amtsblatt 2009, S. 217.
 Kanton Schaffhausen
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
-Fundstelle
-
-10.02.2009
-
-01.04.2009
+10.02.2009 01.04.2009
 
 Erlass
 
-Erstfassung
+Erstfassung Abl. 2009, S. 217
 
-Abl. 2009, S. 217
-
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 14
 
-totalrevidiert
+totalrevidiert Abl. 2011, S.
+1553
 
-Abl. 2011, S. 1553
-
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 16
 
-aufgehoben
+aufgehoben Abl. 2011, S.
+1553
 
-Abl. 2011, S. 1553
-
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 25a
 
 eingefügt
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 27 Abs. 1
 
 geändert
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 28
 
-totalrevidiert
+totalrevidiert Abl. 2011, S.
+1553
 
-Abl. 2011, S. 1553
-
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 29
 
-totalrevidiert
+totalrevidiert Abl. 2011, S.
+1553
 
-Abl. 2011, S. 1553
-
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 29a
 
 eingefügt
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 29b
 
 eingefügt
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 29c
 
 eingefügt
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 30
 
-totalrevidiert
+totalrevidiert Abl. 2011, S.
+1553
 
-Abl. 2011, S. 1553
-
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 38
 
-totalrevidiert
+totalrevidiert Abl. 2011, S.
+1553
 
-Abl. 2011, S. 1553
-
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 38a
 
 eingefügt
 
-Abl. 2011, S. 1553
-
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 § 39
 
-totalrevidiert
+totalrevidiert Abl. 2011, S.
+1553
 
-Abl. 2011, S. 1553
-
-04.12.2012
-
-01.01.2013
+04.12.2012 01.01.2013
 
 § 23 Abs. 4
 
@@ -1339,117 +1307,378 @@ geändert
 
 Abl. 2012, S 1817
 
-03.11.2015
-
-01.07.2016
+03.11.2015 01.07.2016
 
 § 17 Abs. 1
 
 geändert
 
-Abl. 2015, S. 1545
+Abl. 2015, S.
+1545
 
-24.11.2015
-
-01.01.2016
+24.11.2015 01.01.2016
 
 § 29a Abs. 2
 
 geändert
 
-Abl. 2015, S. 1650
+Abl. 2015, S.
+1650
 
-15.08.2017
-
-01.01.2018
+15.08.2017 01.01.2018
 
 § 29
 
-totalrevidiert
+totalrevidiert Abl. 2017, S.
+1419
 
-Abl. 2017, S. 1419
-
-03.12.2019
-
-01.01.2020
+03.12.2019 01.01.2020
 
 § 38a
 
-totalrevidiert
+totalrevidiert Abl. 2019, S.
+2051
 
-Abl. 2019, S. 2051
-
-15.12.2020
-
-01.01.2021
+15.12.2020 01.01.2021
 
 § 29a Abs. 1
 
 geändert
 
-Abl. 2020, S. 2256
+20
 
-15.12.2020
+Fundstelle
 
-01.01.2021
+Abl. 2011, S.
+1553
+
+Abl. 2020, S.
+2256
+
+813.501
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Element
+
+Änderung
+
+15.12.2020 01.01.2021
 
 § 32
 
-totalrevidiert
+totalrevidiert Abl. 2020, S.
+2256
 
-Abl. 2020, S. 2256
+Fundstelle
 
-15.12.2020
-
-01.01.2021
+15.12.2020 01.01.2021
 
 § 33
 
-totalrevidiert
+totalrevidiert Abl. 2020, S.
+2256
 
-Abl. 2020, S. 2256
-
-04.07.2023
-
-01.07.2023
+04.07.2023 01.07.2023
 
 § 38a Abs. 2
 
 geändert
 
-Abl. 2023, S. 1196
+Abl. 2023, S.
+1196
 
-04.07.2023
-
-01.07.2023
+04.07.2023 01.07.2023
 
 § 38a Abs. 3
 
 eingefügt
 
-Abl. 2023, S. 1196
+Abl. 2023, S.
+1196
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 § 29a Abs. 2
 
 geändert
 
-Abl. 2023, S. 2066
+Abl. 2023, S.
+2066
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 § 38a Abs. 1
 
 geändert
 
-Abl. 2023, S. 2066
+Abl. 2023, S.
+2066
 
-20
+17.12.2024 01.01.2025
+
+§ 29a Abs. 1
+
+geändert
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2
+
+geändert
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "1" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "1" / "Patien- geändert
+tenbeteiligung"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "2" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "2" / "Patien- geändert
+tenbeteiligung"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "2" / "Beitrag geändert
+Gemeinden"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "3" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "3" / "Beitrag geändert
+Gemeinden"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "4" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "4" / "Beitrag geändert
+Gemeinden"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "5" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "5" / "Beitrag geändert
+Gemeinden"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "6" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+21
+
+813.501
+
+Kanton Schaffhausen
+
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "6" / "Beitrag geändert
+Gemeinden"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "7" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "7" / "Beitrag geändert
+Gemeinden"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "8" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "8" / "Beitrag geändert
+Gemeinden"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "9" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "9" / "Beitrag geändert
+Gemeinden"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "10" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden"
+
+geändert
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "11" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden"
+
+geändert
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "12" / "Abre- geändert
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden"
+
+geändert
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29a Abs. 2bis
+
+eingefügt
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29b Abs. 3
+
+eingefügt
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29b Abs. 4
+
+eingefügt
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29b Abs. 5
+
+eingefügt
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 29b Abs. 6
+
+eingefügt
+
+2024-13
+
+17.12.2024 01.01.2025
+
+§ 38a
+
+aufgehoben 2024-13
+
+22
 
 813.501
 
@@ -1458,59 +1687,42 @@ Kanton Schaffhausen
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
+Beschluss Inkrafttreten Änderung
 
 Fundstelle
 
 Erlass
 
-10.02.2009
+10.02.2009 01.04.2009
 
-01.04.2009
-
-Erstfassung
-
-Abl. 2009, S. 217
+Erstfassung Abl. 2009, S. 217
 
 § 14
 
-15.11.2011
+15.11.2011 01.01.2012
 
-01.01.2012
-
-totalrevidiert
-
-Abl. 2011, S. 1553
+totalrevidiert Abl. 2011, S.
+1553
 
 § 16
 
-15.11.2011
+15.11.2011 01.01.2012
 
-01.01.2012
-
-aufgehoben
-
-Abl. 2011, S. 1553
+aufgehoben Abl. 2011, S.
+1553
 
 § 17 Abs. 1
 
-03.11.2015
-
-01.07.2016
+03.11.2015 01.07.2016
 
 geändert
 
-Abl. 2015, S. 1545
+Abl. 2015, S.
+1545
 
 § 23 Abs. 4
 
-04.12.2012
-
-01.01.2013
+04.12.2012 01.01.2013
 
 geändert
 
@@ -1518,212 +1730,446 @@ Abl. 2012, S 1817
 
 § 25a
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 eingefügt
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
 
 § 27 Abs. 1
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 geändert
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
 
 § 28
 
-15.11.2011
+15.11.2011 01.01.2012
 
-01.01.2012
-
-totalrevidiert
-
-Abl. 2011, S. 1553
+totalrevidiert Abl. 2011, S.
+1553
 
 § 29
 
-15.11.2011
+15.11.2011 01.01.2012
 
-01.01.2012
-
-totalrevidiert
-
-Abl. 2011, S. 1553
+totalrevidiert Abl. 2011, S.
+1553
 
 § 29
 
-15.08.2017
+15.08.2017 01.01.2018
 
-01.01.2018
-
-totalrevidiert
-
-Abl. 2017, S. 1419
+totalrevidiert Abl. 2017, S.
+1419
 
 § 29a
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 eingefügt
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
 
 § 29a Abs. 1
 
-15.12.2020
-
-01.01.2021
+15.12.2020 01.01.2021
 
 geändert
 
-Abl. 2020, S. 2256
+Abl. 2020, S.
+2256
+
+§ 29a Abs. 1
+
+17.12.2024 01.01.2025
+
+geändert
+
+2024-13
 
 § 29a Abs. 2
 
-24.11.2015
-
-01.01.2016
+24.11.2015 01.01.2016
 
 geändert
 
-Abl. 2015, S. 1650
+Abl. 2015, S.
+1650
 
 § 29a Abs. 2
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2066
+Abl. 2023, S.
+2066
+
+§ 29a Abs. 2
+
+17.12.2024 01.01.2025
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "1" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "1" / "Patien- 17.12.2024 01.01.2025
+tenbeteiligung"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "2" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "2" / "Patien- 17.12.2024 01.01.2025
+tenbeteiligung"
+
+geändert
+
+2024-13
+
+23
+
+813.501
+Element
+
+Kanton Schaffhausen
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ 29a Abs. 2, Tabelle, "2" / "Beitrag 17.12.2024 01.01.2025
+Gemeinden"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "3" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "3" / "Beitrag 17.12.2024 01.01.2025
+Gemeinden"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "4" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "4" / "Beitrag 17.12.2024 01.01.2025
+Gemeinden"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "5" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "5" / "Beitrag 17.12.2024 01.01.2025
+Gemeinden"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "6" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "6" / "Beitrag 17.12.2024 01.01.2025
+Gemeinden"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "7" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "7" / "Beitrag 17.12.2024 01.01.2025
+Gemeinden"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "8" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "8" / "Beitrag 17.12.2024 01.01.2025
+Gemeinden"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "9" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "9" / "Beitrag 17.12.2024 01.01.2025
+Gemeinden"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "10" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "10" / "Beitrag Gemeinden"
+
+17.12.2024 01.01.2025
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "11" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+24
+
+813.501
+
+Kanton Schaffhausen
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ 29a Abs. 2, Tabelle, "11" / "Beitrag Gemeinden"
+
+17.12.2024 01.01.2025
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "12" / "Abre- 17.12.2024 01.01.2025
+chenbare Pflegekosten (Vollkosten
+pro Stunde)"
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2, Tabelle, "12" / "Beitrag Gemeinden"
+
+17.12.2024 01.01.2025
+
+geändert
+
+2024-13
+
+§ 29a Abs. 2bis
+
+17.12.2024 01.01.2025
+
+eingefügt
+
+2024-13
 
 § 29b
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 eingefügt
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
+
+§ 29b Abs. 3
+
+17.12.2024 01.01.2025
+
+eingefügt
+
+2024-13
+
+§ 29b Abs. 4
+
+17.12.2024 01.01.2025
+
+eingefügt
+
+2024-13
+
+§ 29b Abs. 5
+
+17.12.2024 01.01.2025
+
+eingefügt
+
+2024-13
+
+§ 29b Abs. 6
+
+17.12.2024 01.01.2025
+
+eingefügt
+
+2024-13
 
 § 29c
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 eingefügt
 
-Abl. 2011, S. 1553
+Abl. 2011, S.
+1553
 
 § 30
 
-15.11.2011
+15.11.2011 01.01.2012
 
-01.01.2012
-
-totalrevidiert
-
-Abl. 2011, S. 1553
+totalrevidiert Abl. 2011, S.
+1553
 
 § 32
 
-15.12.2020
+15.12.2020 01.01.2021
 
-01.01.2021
-
-totalrevidiert
-
-Abl. 2020, S. 2256
+totalrevidiert Abl. 2020, S.
+2256
 
 § 33
 
-15.12.2020
+15.12.2020 01.01.2021
 
-01.01.2021
-
-totalrevidiert
-
-Abl. 2020, S. 2256
+totalrevidiert Abl. 2020, S.
+2256
 
 § 38
 
-15.11.2011
+15.11.2011 01.01.2012
 
-01.01.2012
-
-totalrevidiert
-
-Abl. 2011, S. 1553
+totalrevidiert Abl. 2011, S.
+1553
 
 § 38a
 
-15.11.2011
-
-01.01.2012
+15.11.2011 01.01.2012
 
 eingefügt
 
-Abl. 2011, S. 1553
+§ 38a
+
+03.12.2019 01.01.2020
+
+totalrevidiert Abl. 2019, S.
+2051
 
 § 38a
 
-03.12.2019
+17.12.2024 01.01.2025
 
-01.01.2020
-
-totalrevidiert
-
-Abl. 2019, S. 2051
+aufgehoben 2024-13
 
 § 38a Abs. 1
 
-28.11.2023
-
-01.01.2024
+28.11.2023 01.01.2024
 
 geändert
 
-Abl. 2023, S. 2066
+Abl. 2023, S.
+2066
 
 § 38a Abs. 2
 
-04.07.2023
-
-01.07.2023
+04.07.2023 01.07.2023
 
 geändert
 
-Abl. 2023, S. 1196
+Abl. 2023, S.
+1196
 
 § 38a Abs. 3
 
-04.07.2023
-
-01.07.2023
+04.07.2023 01.07.2023
 
 eingefügt
 
-Abl. 2023, S. 1196
+Abl. 2023, S.
+1196
 
 § 39
 
-15.11.2011
+15.11.2011 01.01.2012
 
-01.01.2012
+totalrevidiert Abl. 2011, S.
+1553
 
-totalrevidiert
+Abl. 2011, S.
+1553
 
-Abl. 2011, S. 1553
-
-21
+25
