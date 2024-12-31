@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/245010/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/258345/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Disposizioni esecutive della legge cantonale sull'assistenza *
 (DELCAss)
-del 8 novembre 2005 (stato 1 gennaio 2023)
+del 8 novembre 2005 (stato 1 gennaio 2025)
 
 emanate dal Governo l'8 novembre 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 18 della legge cantonale
@@ -67,27 +67,27 @@ Forfait per mese
 
 1 persona
 
-fr. 1031.– *
+fr. 1061.– *
 
 2 persone
 
-fr. 1577.– *
+fr. 1624.– *
 
 3 persone
 
-fr. 1918.– *
+fr. 1974.– *
 
 4 persone
 
-fr. 2206.– *
+fr. 2271.– *
 
 5 persone *
 
-fr. 2495.– *
+fr. 2568.– *
 
 per ogni persona supplementare *
 
-fr. 209.– *
+fr. 216.– *
 
 Art. 4
 Parte non computabile del reddito
@@ -338,17 +338,53 @@ Verifica periodica
 1
 L'Ufficio cantonale del servizio sociale verifica periodicamente il grado di copertura dei costi garantito dai contributi versati ai comuni nonché i compiti sovraordinati
 e i relativi costi.
-Art. 13
-Disposizione finale e transitoria *
-1
-Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2006.
 
 6
 
 546.270
+3. Obbligo di restituzione *
+Art. 13
+Restituzione tramite il reddito *
+1
+Il reddito determinante per la restituzione ammonta alla metà dell'importo calcolato
+secondo il capoverso 2. *
 2
-
-A partire dal 1° aprile 2016, i casi di assistenza in corso dovranno essere gestiti secondo le disposizioni vigenti dal 1° gennaio 2016. *
+L'importo risulta dalla somma dei proventi imponibili dedotte le seguenti voci: *
+a) * doppia quota del forfait per il mantenimento;
+b) * spese di alloggio effettive;
+c) * assistenza medica di base;
+d) * spese di conseguimento del reddito e di formazione;
+e) * altre spese: imposte, assicurazioni, contributi di mantenimento, spese di malattia, interessi passivi ed estinzione di debiti nonché altre spese motivate secondo il dispendio effettivo.
+Art. 14 *
+Restituzione da incremento patrimoniale
+1
+In caso di incremento patrimoniale vanno considerati i seguenti importi lasciati a
+libera disposizione:
+a)
+per persone sole:
+fr. 30 000.–
+b)
+per coniugi e unioni domestiche registrate:
+fr. 50 000.–
+c)
+per ogni minore:
+fr. 15 000.–
+2
+Le indennità per menomazione dell'integrità e le prestazioni di riparazione morale
+non sono soggette all'obbligo di restituzione.
+Art. 15 *
+Compensazione
+1
+Una pretesa di restituzione a seguito di prestazioni assistenziali percepite in modo
+illegittimo può essere compensata con prestazioni assistenziali in corso.
+2
+La compensazione avviene con il forfait per il mantenimento. Tuttavia, anche tenendo conto di una riduzione, essa non può comportare una diminuzione di oltre il
+30 per cento del forfait per il mantenimento.
+3
+Se avviene una compensazione superiore al dieci per cento, la compensazione è limitata a un massimo di sei mesi. Altrimenti non vige alcuna limitazione temporale.
+4
+Pretese di restituzione concernenti prestazioni erogate senza titolo giuridico a seguito di una svista da parte dell'autorità assistente non possono essere rese oggetto di
+compensazione.
 
 7
 
@@ -682,6 +718,42 @@ Entrata in vigore
 
 01.01.2023
 
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
 Elemento
 Art. 3 cpv. 1, tabella,
 "per ogni persona supplementare" / "Forfait
@@ -726,6 +798,29 @@ mese"
 Art. 3 cpv. 1, tabella,
 "per ogni persona supplementare" / "Forfait
 per mese"
+Art. 3 cpv. 1, tabella, "1
+persona" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "2
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "3
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "4
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare" / "Forfait
+per mese"
+Titolo 3.
+Art. 13
+Art. 13 cpv. 1
+Art. 13 cpv. 2
+Art. 13 cpv. 2, a)
 
 Cambiamento
 modifica
@@ -789,7 +884,86 @@ modifica
 
 2022-045
 
+modifica
+
+2024-039
+
+modifica
+
+2024-039
+
+modifica
+
+2024-039
+
+modifica
+
+2024-039
+
+modifica
+
+2024-039
+
+modifica
+
+2024-039
+
+introduzione
+modifica titolo
+modifica
+modifica
+introduzione
+
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+
 9
+
+546.270
+Decisione
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+
+10
+
+Entrata in vigore
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Elemento
+Art. 13 cpv. 2, b)
+Art. 13 cpv. 2, c)
+Art. 13 cpv. 2, d)
+Art. 13 cpv. 2, e)
+Art. 14
+Art. 15
+
+Cambiamento
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+
+Rimando AGS
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
 
 546.270
 
@@ -812,6 +986,12 @@ mese"
 Art. 3 cpv. 1, tabella, "1
 persona" / "Forfait per
 mese"
+Art. 3 cpv. 1, tabella, "1
+persona" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "2
+persone" / "Forfait per
+mese"
 Art. 3 cpv. 1, tabella, "2
 persone" / "Forfait per
 mese"
@@ -828,6 +1008,12 @@ Art. 3 cpv. 1, tabella, "3
 persone" / "Forfait per
 mese"
 Art. 3 cpv. 1, tabella, "3
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "3
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "4
 persone" / "Forfait per
 mese"
 Art. 3 cpv. 1, tabella, "4
@@ -847,16 +1033,6 @@ mese"
 Art. 3 cpv. 1, tabella, "5
 persone" / "Forfait per
 mese"
-Art. 3 cpv. 1, tabella, "5
-persone" / "Forfait per
-mese"
-Art. 3 cpv. 1, tabella, "5
-persone" / "Forfait per
-mese"
-Art. 3 cpv. 1, tabella,
-"per ogni persona supplementare"
-
-10
 
 Decisione
 08.11.2005
@@ -916,6 +1092,14 @@ modifica
 
 2022-045
 
+19.11.2024
+
+01.01.2025
+
+modifica
+
+2024-039
+
 25.06.2019
 
 01.01.2020
@@ -940,6 +1124,14 @@ modifica
 
 2022-045
 
+19.11.2024
+
+01.01.2025
+
+modifica
+
+2024-039
+
 25.06.2019
 
 01.01.2020
@@ -964,6 +1156,14 @@ modifica
 
 2022-045
 
+19.11.2024
+
+01.01.2025
+
+modifica
+
+2024-039
+
 25.06.2019
 
 01.01.2020
@@ -987,6 +1187,14 @@ modifica
 modifica
 
 2022-045
+
+19.11.2024
+
+01.01.2025
+
+modifica
+
+2024-039
 
 15.12.2015
 
@@ -1012,32 +1220,24 @@ modifica
 
 2019-008
 
-16.03.2021
-
-01.01.2022
-
-modifica
-
-2021-012
-
-13.12.2022
-
-01.01.2023
-
-modifica
-
-2022-045
-
-15.12.2015
-
-01.01.2016
-
-introduzione
-
-2015-048
+11
 
 546.270
 Elemento
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella, "5
+persone" / "Forfait per
+mese"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare"
+Art. 3 cpv. 1, tabella,
+"per ogni persona supplementare" / "Forfait
+per mese"
 Art. 3 cpv. 1, tabella,
 "per ogni persona supplementare" / "Forfait
 per mese"
@@ -1078,19 +1278,60 @@ Art. 12c
 Art. 12c cpv. 1, c)
 Art. 12c cpv. 1, d)
 Art. 12d
+Titolo 3.
 Art. 13
+Art. 13
+Art. 13 cpv. 1
 Art. 13 cpv. 2
+Art. 13 cpv. 2
+Art. 13 cpv. 2, a)
+Art. 13 cpv. 2, b)
+Art. 13 cpv. 2, c)
+
+12
 
 Decisione
-25.06.2019
+16.03.2021
 
 Entrata in vigore
-01.01.2020
+01.01.2022
 
 Cambiamento
 modifica
 
 Rimando AGS
+2021-012
+
+13.12.2022
+
+01.01.2023
+
+modifica
+
+2022-045
+
+19.11.2024
+
+01.01.2025
+
+modifica
+
+2024-039
+
+15.12.2015
+
+01.01.2016
+
+introduzione
+
+2015-048
+
+25.06.2019
+
+01.01.2020
+
+modifica
+
 2019-008
 
 16.03.2021
@@ -1108,6 +1349,14 @@ modifica
 modifica
 
 2022-045
+
+19.11.2024
+
+01.01.2025
+
+modifica
+
+2024-039
 
 12.12.2006
 15.12.2015
@@ -1140,8 +1389,15 @@ modifica
 06.02.2018
 06.02.2018
 24.01.2017
+04.02.2025
 15.12.2015
+04.02.2025
+04.02.2025
 15.12.2015
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
 
 01.01.2007
 01.01.2016
@@ -1174,8 +1430,15 @@ modifica
 01.01.2018
 01.01.2018
 01.01.2017
+01.01.2025
 01.01.2016
+01.01.2025
+01.01.2025
 01.01.2016
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 modifica
 modifica
@@ -1208,8 +1471,15 @@ introduzione
 modifica
 introduzione
 introduzione
+introduzione
+modifica titolo
 modifica titolo
 modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 
 2015-048
 2015-048
@@ -1229,7 +1499,45 @@ modifica
 2018-001
 2018-001
 2017-001
+2025-021
 2015-048
+2025-021
+2025-021
 2015-048
+2025-021
+2025-021
+2025-021
+2025-021
 
-11
+546.270
+Elemento
+Art. 13 cpv. 2, d)
+Art. 13 cpv. 2, e)
+Art. 14
+Art. 15
+
+Decisione
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+
+Entrata in vigore
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Cambiamento
+introduzione
+introduzione
+introduzione
+introduzione
+
+Rimando AGS
+2025-021
+2025-021
+2025-021
+2025-021
+
+13

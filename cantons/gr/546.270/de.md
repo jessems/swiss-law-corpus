@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/245010/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/258345/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ausführungsbestimmungen zum kantonalen
 Unterstützungsgesetz * (ABzUG)
-Vom 8. November 2005 (Stand 1. Januar 2023)
+Vom 8. November 2005 (Stand 1. Januar 2025)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
 von der Regierung erlassen am 8. November 2005
@@ -70,27 +70,27 @@ Pauschale pro Monat
 
 1 Person
 
-Fr. 1031.– *
+Fr. 1061.– *
 
 2 Personen
 
-Fr. 1577.– *
+Fr. 1624.– *
 
 3 Personen
 
-Fr. 1918.– *
+Fr. 1974.– *
 
 4 Personen
 
-Fr. 2206.– *
+Fr. 2271.– *
 
 5 Personen *
 
-Fr. 2495.– *
+Fr. 2568.– *
 
 pro weitere Person *
 
-Fr. 209.– *
+Fr. 216.– *
 
 Art. 4
 Einkommensfreibetrag
@@ -336,18 +336,53 @@ Periodische Prüfung
 Das kantonale Sozialamt prüft periodisch den Kostendeckungsgrad der den
 Gemeinden ausgerichteten Beiträge sowie die übergeordneten Aufgaben und deren
 Kosten.
-Art. 13
-Schluss- und Übergangsbestimmung *
-1
-Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
 
 6
 
 546.270
+3. Rückerstattungspflicht *
+Art. 13
+Rückerstattung aus Einkommen *
+1
+Das für die Rückerstattung massgebende Einkommen beträgt die Hälfte des nach
+Absatz 2 berechneten Betrags. *
 2
-
-Laufende Unterstützungsfälle sind ab 1. April 2016 nach den ab 1. Januar 2016
-geltenden Bestimmungen abzuwickeln. *
+Der Betrag ergibt sich aus der Summe der steuerbaren Einkünfte abzüglich der folgenden Positionen: *
+a) * doppelter Ansatz des Grundbedarfs für den Lebensunterhalt;
+b) * effektive Wohnkosten;
+c) * medizinische Grundversorgung;
+d) * Erwerbs- und Ausbildungskosten;
+e) * übrige Kosten: Steuern, Versicherungen, Unterhaltsbeiträge, Krankheitskosten, Schuldzinsen und Schuldentilgung sowie weitere begründete Auslagen
+nach effektivem Aufwand.
+Art. 14 *
+Rückerstattung aus Vermögensanfall
+1
+Bei einem Vermögensanfall sind folgende Freibeträge zu berücksichtigen:
+a)
+für Einzelpersonen:
+Fr. 30 000.–
+b)
+für Ehepaare und eingetragene Partnerschaften:
+Fr. 50 000.–
+c)
+für jedes minderjährige Kind:
+Fr. 15 000.–
+2
+Integritätsentschädigungen und Genugtuungsleistungen unterliegen nicht der Rückerstattungspflicht.
+Art. 15 *
+Verrechnung
+1
+Eine Rückerstattungsforderung aufgrund von zu Unrecht bezogenen Unterstützungsleistungen kann mit laufenden Unterstützungsleistungen verrechnet werden.
+2
+Die Verrechnung erfolgt mit dem Grundbedarf für den Lebensunterhalt. Sie darf
+jedoch, auch unter Berücksichtigung einer Kürzung, den Grundbedarf für den
+Lebensunterhalt um nicht mehr als 30 Prozent reduzieren.
+3
+Erfolgt eine Verrechnung von über zehn Prozent, ist die Verrechnung auf maximal
+sechs Monate befristet. Ansonsten gilt keine Befristung.
+4
+Rückerstattungsforderungen betreffend Leistungen, die wegen eines Versehens der
+unterstützenden Behörde ohne Rechtsgrund ausgerichtet wurden, dürfen nicht verrechnet werden.
 
 7
 
@@ -688,6 +723,54 @@ Inkrafttreten
 
 01.01.2023
 
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+19.11.2024
+
+01.01.2025
+
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
 Element
 Art. 1 Abs. 1
 Art. 2 Abs. 1, h)
@@ -729,6 +812,35 @@ pro Monat"
 Art. 3 Abs. 1, Tabelle,
 "pro weitere Person" /
 "Pauschale pro Monat"
+Art. 3 Abs. 1, Tabelle, "1
+Person" / "Pauschale pro
+Monat"
+Art. 3 Abs. 1, Tabelle, "2
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "4
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
+Titel 3.
+Art. 13
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 2, a)
+Art. 13 Abs. 2, b)
+Art. 13 Abs. 2, c)
+Art. 13 Abs. 2, d)
+Art. 13 Abs. 2, e)
+Art. 14
+Art. 15
 
 Änderung
 geändert
@@ -788,6 +900,54 @@ geändert
 
 2022-045
 
+geändert
+
+2024-039
+
+geändert
+
+2024-039
+
+geändert
+
+2024-039
+
+geändert
+
+2024-039
+
+geändert
+
+2024-039
+
+geändert
+
+2024-039
+
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+
 9
 
 546.270
@@ -811,6 +971,12 @@ Monat"
 Art. 3 Abs. 1, Tabelle, "1
 Person" / "Pauschale pro
 Monat"
+Art. 3 Abs. 1, Tabelle, "1
+Person" / "Pauschale pro
+Monat"
+Art. 3 Abs. 1, Tabelle, "2
+Personen" / "Pauschale
+pro Monat"
 Art. 3 Abs. 1, Tabelle, "2
 Personen" / "Pauschale
 pro Monat"
@@ -827,6 +993,12 @@ Art. 3 Abs. 1, Tabelle, "3
 Personen" / "Pauschale
 pro Monat"
 Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "3
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "4
 Personen" / "Pauschale
 pro Monat"
 Art. 3 Abs. 1, Tabelle, "4
@@ -846,17 +1018,6 @@ pro Monat"
 Art. 3 Abs. 1, Tabelle, "5
 Personen" / "Pauschale
 pro Monat"
-Art. 3 Abs. 1, Tabelle, "5
-Personen" / "Pauschale
-pro Monat"
-Art. 3 Abs. 1, Tabelle, "5
-Personen" / "Pauschale
-pro Monat"
-Art. 3 Abs. 1, Tabelle,
-"pro weitere Person"
-Art. 3 Abs. 1, Tabelle,
-"pro weitere Person" /
-"Pauschale pro Monat"
 
 10
 
@@ -918,6 +1079,14 @@ geändert
 
 2022-045
 
+19.11.2024
+
+01.01.2025
+
+geändert
+
+2024-039
+
 25.06.2019
 
 01.01.2020
@@ -942,6 +1111,14 @@ geändert
 
 2022-045
 
+19.11.2024
+
+01.01.2025
+
+geändert
+
+2024-039
+
 25.06.2019
 
 01.01.2020
@@ -966,6 +1143,14 @@ geändert
 
 2022-045
 
+19.11.2024
+
+01.01.2025
+
+geändert
+
+2024-039
+
 25.06.2019
 
 01.01.2020
@@ -989,6 +1174,14 @@ geändert
 geändert
 
 2022-045
+
+19.11.2024
+
+01.01.2025
+
+geändert
+
+2024-039
 
 15.12.2015
 
@@ -1014,40 +1207,25 @@ geändert
 
 2019-008
 
-16.03.2021
-
-01.01.2022
-
-geändert
-
-2021-012
-
-13.12.2022
-
-01.01.2023
-
-geändert
-
-2022-045
-
-15.12.2015
-
-01.01.2016
-
-eingefügt
-
-2015-048
-
-25.06.2019
-
-01.01.2020
-
-geändert
-
-2019-008
-
 546.270
 Element
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle, "5
+Personen" / "Pauschale
+pro Monat"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
+Art. 3 Abs. 1, Tabelle,
+"pro weitere Person" /
+"Pauschale pro Monat"
 Art. 3 Abs. 1, Tabelle,
 "pro weitere Person" /
 "Pauschale pro Monat"
@@ -1085,8 +1263,19 @@ Art. 12c
 Art. 12c Abs. 1, c)
 Art. 12c Abs. 1, d)
 Art. 12d
+Titel 3.
 Art. 13
+Art. 13
+Art. 13 Abs. 1
 Art. 13 Abs. 2
+Art. 13 Abs. 2
+Art. 13 Abs. 2, a)
+Art. 13 Abs. 2, b)
+Art. 13 Abs. 2, c)
+Art. 13 Abs. 2, d)
+Art. 13 Abs. 2, e)
+Art. 14
+Art. 15
 
 Beschluss
 16.03.2021
@@ -1107,6 +1296,54 @@ AGS Fundstelle
 geändert
 
 2022-045
+
+19.11.2024
+
+01.01.2025
+
+geändert
+
+2024-039
+
+15.12.2015
+
+01.01.2016
+
+eingefügt
+
+2015-048
+
+25.06.2019
+
+01.01.2020
+
+geändert
+
+2019-008
+
+16.03.2021
+
+01.01.2022
+
+geändert
+
+2021-012
+
+13.12.2022
+
+01.01.2023
+
+geändert
+
+2022-045
+
+19.11.2024
+
+01.01.2025
+
+geändert
+
+2024-039
 
 12.12.2006
 15.12.2015
@@ -1139,8 +1376,19 @@ geändert
 06.02.2018
 06.02.2018
 24.01.2017
+04.02.2025
 15.12.2015
+04.02.2025
+04.02.2025
 15.12.2015
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
+04.02.2025
 
 01.01.2007
 01.01.2016
@@ -1173,8 +1421,19 @@ geändert
 01.01.2018
 01.01.2018
 01.01.2017
+01.01.2025
 01.01.2016
+01.01.2025
+01.01.2025
 01.01.2016
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 geändert
 geändert
@@ -1207,8 +1466,19 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
+Titel geändert
 Titel geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 2015-048
 2015-048
@@ -1228,7 +1498,22 @@ geändert
 2018-001
 2018-001
 2017-001
+2025-021
 2015-048
+2025-021
+2025-021
 2015-048
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
+2025-021
 
 11
+
+546.270
+
+12
