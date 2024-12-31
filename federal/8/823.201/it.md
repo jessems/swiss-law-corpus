@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordinanza del 21 maggio 2003 sui lavoratori distaccati in Svizzera (ODist)"
 short: "ODist"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2003-232-20240101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2003-232-20250101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui lavoratori distaccati in Svizzera
 
 (ODist)
 
-del 21 maggio 2003 (Stato 1° gennaio 2024)
+del 21 maggio 2003 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -128,11 +128,11 @@ La notifica avviene per mezzo di un modulo ufficiale. Essa comprende quanto segu
 
 <sup>6</sup> Su richiesta del datore di lavoro l’autorità deve confermare la ricezione della notifica. La conferma della notifica è soggetta a pagamento.
 
-<sup>6bis</sup> Se la notifica è effettuata on line mediante il modulo ufficiale della SEM, quest’ultima trasmette i pertinenti dati alla competente autorità cantonale. Il trattamento dei dati è retto dall’articolo 6 dell’ordinanza SIMIC del 12 aprile 2006[^10].[^11]
+<sup>6bis</sup> ...[^10]
 
-<sup>7</sup> È applicabile l’articolo 19 dell’ordinanza del 23 novembre 1994[^12] sul Registro centrale degli stranieri.
+<sup>7</sup> ...[^11]
 
-<sup>8</sup> È applicabile l’articolo 18 dell’ordinanza del 12 aprile 2006[^13] concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC).[^14]
+<sup>8</sup> ...[^12]
 
 ###### Art. 7 Eccezioni all’obbligo di notifica
 
@@ -140,7 +140,7 @@ La notifica avviene per mezzo di un modulo ufficiale. Essa comprende quanto segu
 
 <sup>2</sup> In questo caso l’autorità di rilascio trasmette una copia delle autorizzazioni accordate all’autorità cantonale competente per ricevere la notifica.
 
-<sup>3</sup> Nei rami dotati di contratti collettivi di lavoro di obbligatorietà generale l’autorità di rilascio delle autorizzazioni o l’autorità cantonale competente in materia di notifiche trasmette una copia della decisione di autorizzazione ai competenti organi d’esecuzione paritetici.[^15]
+<sup>3</sup> Nei rami dotati di contratti collettivi di lavoro di obbligatorietà generale l’autorità di rilascio delle autorizzazioni o l’autorità cantonale competente in materia di notifiche trasmette una copia della decisione di autorizzazione ai competenti organi d’esecuzione paritetici.[^13]
 
 ## Sezione 3: Prova del versamento dei contributi sociali all’estero
 
@@ -152,7 +152,7 @@ Gli organi di controllo possono esigere dal datore di lavoro estero l’esibizio
 - b. il datore di lavoro non soddisfa spontaneamente o soddisfa solo in modo incompleto all’obbligo di notifica ai sensi dell’articolo 6 della legge;
 - c. altri elementi fanno sorgere nell’autorità il dubbio sul mancato rispetto della legge da parte del datore di lavoro.
 
-## Sezione 4:[^16] Obbligo di diligenza dell’appaltatore primario nell’attribuzione di lavori ai subappaltatori
+## Sezione 4:[^14] Obbligo di diligenza dell’appaltatore primario nell’attribuzione di lavori ai subappaltatori
 
 ###### Art. 8a Salario minimo netto
 
@@ -168,7 +168,7 @@ Gli organi di controllo possono esigere dal datore di lavoro estero l’esibizio
 
 <sup>1</sup>
 
-L’appaltatore primario può esigere che il subappaltatore dimostri che rispetta le condizioni salariali e lavorative minime di cui all’articolo 2 capoverso 1 della legge in particolare sulla base dei seguenti documenti:[^17]
+L’appaltatore primario può esigere che il subappaltatore dimostri che rispetta le condizioni salariali e lavorative minime di cui all’articolo 2 capoverso 1 della legge in particolare sulla base dei seguenti documenti:[^15]
 
 - a.
   la conferma del distaccamento firmata dal subappaltatore e dal lavoratore con indicazioni concernenti:
@@ -180,8 +180,8 @@ L’appaltatore primario può esigere che il subappaltatore dimostri che rispett
   - 1. l’elenco dei nominativi dei lavoratori previsti per l’esecuzione dei lavori o di quelli appartenenti al personale fisso in Svizzera,
   - 2. indicazioni concernenti l’assegnazione alla classe salariale, i salari minimi e i periodi di lavoro secondo il contratto collettivo di lavoro di obbligatorietà generale applicabile,
   - 3. la conferma scritta dei lavoratori in cui dichiarano di ricevere la retribuzione minima prescritta per la loro classe salariale,
-- c.[^18] un’attestazione degli organi d’esecuzione paritetici previsti dai contratti collettivi di lavoro di obbligatorietà generale, in cui figura se il subappaltatore è stato controllato e se rispetta le condizioni salariali e lavorative di cui all’articolo 2 capoverso 1 della legge;
-- d.[^19] l’iscrizione del subappaltatore in un registro tenuto dai datori di lavoro e dai lavoratori o da un’autorità, in cui figura se il subappaltatore è stato controllato e se rispetta le condizioni salariali e lavorative di cui all’articolo 2 capoverso 1 della legge.
+- c.[^16] un’attestazione degli organi d’esecuzione paritetici previsti dai contratti collettivi di lavoro di obbligatorietà generale, in cui figura se il subappaltatore è stato controllato e se rispetta le condizioni salariali e lavorative di cui all’articolo 2 capoverso 1 della legge;
+- d.[^17] l’iscrizione del subappaltatore in un registro tenuto dai datori di lavoro e dai lavoratori o da un’autorità, in cui figura se il subappaltatore è stato controllato e se rispetta le condizioni salariali e lavorative di cui all’articolo 2 capoverso 1 della legge.
 
 <sup>2</sup>
 
@@ -215,19 +215,19 @@ L’obbligo di diligenza dell’appaltatore primario comprende anche i provvedim
 
 # Capitolo 2: Finanziamento delle commissioni paritetiche
 
-###### Art. 8d[^20] Contributi alle spese di controllo e alle spese d’esecuzione
+###### Art. 8d[^18] Contributi alle spese di controllo e alle spese d’esecuzione
 
 I datori di lavoro esteri che distaccano lavoratori in Svizzera sono tenuti a versare i contribuiti alle spese di controllo e d’esecuzione imposti ai datori di lavoro e ai lavoratori dal contratto collettivo di lavoro (CCL) di obbligatorietà generale. Essi sono debitori nei confronti degli organi paritetici istituiti dal CCL dell’importo totale dei contributi a carico dei datori di lavoro e dei lavoratori.
 
-###### Art. 9 Indennità degli interlocutori sociali[^21]
+###### Art. 9 Indennità degli interlocutori sociali[^19]
 
-<sup>1</sup> Gli interlocutori sociali che sono parte contraente di un CCL di obbligatorietà generale hanno diritto a un’indennità per le spese causate dall’applicazione della legge in aggiunta all’esecuzione abituale del CCL.[^22]
+<sup>1</sup> Gli interlocutori sociali che sono parte contraente di un CCL di obbligatorietà generale hanno diritto a un’indennità per le spese causate dall’applicazione della legge in aggiunta all’esecuzione abituale del CCL.[^20]
 
-<sup>1bis</sup> Essi hanno diritto a un’indennità per le spese non coperte causate, nell’esecuzione del CCL, dai controlli delle assunzioni di impiego soggette all’obbligo di notificazione secondo l’articolo 9 capoverso 1<sup>bis</sup> dell’ordinanza del 22 maggio 2002[^23] sull’introduzione della libera circolazione delle persone.[^24]
+<sup>1bis</sup> Essi hanno diritto a un’indennità per le spese non coperte causate, nell’esecuzione del CCL, dai controlli delle assunzioni di impiego soggette all’obbligo di notificazione secondo l’articolo 9 capoverso 1<sup>bis</sup> dell’ordinanza del 22 maggio 2002[^21] sull’introduzione della libera circolazione delle persone.[^22]
 
-<sup>2</sup> Le indennità previste nei capoversi 1 e 1<sup>bis</sup> sono a carico della Confederazione o del Cantone a seconda di chi dei due abbia deciso il conferimento del carattere obbligatorio generale.[^25]
+<sup>2</sup> Le indennità previste nei capoversi 1 e 1<sup>bis</sup> sono a carico della Confederazione o del Cantone a seconda di chi dei due abbia deciso il conferimento del carattere obbligatorio generale.[^23]
 
-<sup>3</sup> L’importo e le modalità dei diritti all’indennità previsti nei capoversi 1 e 1<sup>bis</sup> sono fissati dalla Direzione del lavoro della Segreteria di Stato dell’economia (SECO) o dall’autorità designata a tale scopo dal Cantone. Le indennità sono calcolate sulla base dei costi generati dai compiti d’esecuzione. Le autorità possono stipulare convenzioni sulle prestazioni con gli interlocutori sociali. Gli articoli 16*b*capoversi 2 e 3 e 16*c*lettere c–h si applicano per analogia.[^26]
+<sup>3</sup> L’importo e le modalità dei diritti all’indennità previsti nei capoversi 1 e 1<sup>bis</sup> sono fissati dalla Direzione del lavoro della Segreteria di Stato dell’economia (SECO) o dall’autorità designata a tale scopo dal Cantone. Le indennità sono calcolate sulla base dei costi generati dai compiti d’esecuzione. Le autorità possono stipulare convenzioni sulle prestazioni con gli interlocutori sociali. Gli articoli 16*b*capoversi 2 e 3 e 16*c*lettere c–h si applicano per analogia.[^24]
 
 # Capitolo 3: Commissioni tripartite
 
@@ -235,7 +235,7 @@ I datori di lavoro esteri che distaccano lavoratori in Svizzera sono tenuti a ve
 
 ###### Art. 10 Nomina
 
-La Confederazione e i Cantoni designano i rappresentanti degli interlocutori sociali in seno alle commissioni tripartite scegliendo tra i nomi proposti dalle associazioni rappresentative dei datori di lavoro e dei lavoratori, purché queste ultime abbiano fatto uso del loro diritto di proposta (art. 360*b* cpv. 2 CO[^27]).
+La Confederazione e i Cantoni designano i rappresentanti degli interlocutori sociali in seno alle commissioni tripartite scegliendo tra i nomi proposti dalle associazioni rappresentative dei datori di lavoro e dei lavoratori, purché queste ultime abbiano fatto uso del loro diritto di proposta (art. 360*b* cpv. 2 CO[^25]).
 
 ###### Art. 11 Compiti delle commissioni tripartite
 
@@ -245,7 +245,7 @@ Le commissioni tripartite devono svolgere almeno i compiti seguenti:
 
 - a. valutare la documentazione, le informazioni e le statistiche esistenti relative ai salari e alla durata del lavoro;
 - b. partecipare alla determinazione dei salari usuali nel luogo, nella professione e nel ramo, ciò che implica la ricerca di documenti e informazioni necessari presso la Confederazione e i Cantoni;
-- c. osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360*a* capoverso 1 e 360*b* capoverso 3 CO[^28] e dell’articolo 1*a* della legge federale del 28 settembre 1956[^29] concernente il conferimento del carattere obbligatorio generale al contratto collettivo;
+- c. osservare il mercato del lavoro e accertare gli abusi ai sensi degli articoli 360*a* capoverso 1 e 360*b* capoverso 3 CO[^26] e dell’articolo 1*a* della legge federale del 28 settembre 1956[^27] concernente il conferimento del carattere obbligatorio generale al contratto collettivo;
 - d. esaminare i casi individuali e cercare un accordo con il datore di lavoro, conformemente all’articolo 360*b* capoverso 3 CO;
 - e. proporre alle autorità cantonali e federali l’approvazione di un contratto normale di lavoro e la dichiarazione di obbligatorietà generale di un contratto collettivo di lavoro, nonché l’abrogazione o la modifica di tali atti;
 - f. controllare il rispetto dei salari minimi fissati dai contratti normali di lavoro, conformemente all’articolo 7 capoverso 1 lettera b della legge;
@@ -271,7 +271,7 @@ La commissione tripartita può valersi dei servizi di periti. Può creare gruppi
 
 <sup>4</sup> La commissione tripartita della Confederazione può, se del caso, creare un gruppo di coordinamento Confederazione-Cantoni ad hoc o permanente.
 
-###### Art. 13a[^30] Piattaforma per la comunicazione elettronica
+###### Art. 13a[^28] Piattaforma per la comunicazione elettronica
 
 <sup>1</sup> La SECO è responsabile della sicurezza dei dati sulla piattaforma per la comunicazione elettronica di cui all’articolo 8*a* della legge.
 
@@ -305,13 +305,13 @@ La commissione tripartita può valersi dei servizi di periti. Può creare gruppi
 
 <sup>1</sup> All’inizio di ogni legislatura il Consiglio federale nomina i membri della commissione tripartita della Confederazione.
 
-<sup>2</sup> La commissione tripartita della Confederazione si compone di 18 membri, ossia di sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.[^31]
+<sup>2</sup> La commissione tripartita della Confederazione si compone di 18 membri, ossia di sei rappresentanti delle associazioni dei lavoratori, sei rappresentanti delle associazioni dei datori di lavoro, tre rappresentanti della Confederazione e tre dei Cantoni.[^29]
 
-<sup>3</sup> La rappresentanza della Confederazione è composta da un collaboratore della Segreteria di Stato della migrazione[^32] e da due collaboratori della Direzione del lavoro della SECO.[^33]
+<sup>3</sup> La rappresentanza della Confederazione è composta da un collaboratore della Segreteria di Stato della migrazione[^30] e da due collaboratori della Direzione del lavoro della SECO.[^31]
 
-<sup>4</sup> La commissione tripartita della Confederazione è presieduta da un membro della Direzione del lavoro della SECO. Alla Direzione del lavoro incombe pure il segretariato della commissione. Per il resto la commissione si costituisce autonomamente. Essa emana un regolamento che fissa i dettagli della sua organizzazione, in particolare delle proprie competenze, di quelle delle sottocommissioni, dei membri e della presidenza. Il suo regolamento è sottoposto all’approvazione del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^34].[^35]
+<sup>4</sup> La commissione tripartita della Confederazione è presieduta da un membro della Direzione del lavoro della SECO. Alla Direzione del lavoro incombe pure il segretariato della commissione. Per il resto la commissione si costituisce autonomamente. Essa emana un regolamento che fissa i dettagli della sua organizzazione, in particolare delle proprie competenze, di quelle delle sottocommissioni, dei membri e della presidenza. Il suo regolamento è sottoposto all’approvazione del Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^32].[^33]
 
-## Sezione 4:[^36] Ispettori
+## Sezione 4:[^34] Ispettori
 
 ###### Art. 16a Entità dell’attività d’ispezione
 
@@ -322,7 +322,7 @@ L’entità dell’attività d’ispezione secondo l’articolo 7*a* della legge
 - c. settori rappresentati sul mercato cantonale del lavoro ed eventuale assoggettamento di tali settori a un CCL di obbligatorietà generale;
 - d. distribuzione geografica delle imprese;
 - e. relazioni transfrontaliere;
-- f. collaborazione esistente tra il Cantone e gli interlocutori sociali ai fini di un’esecuzione comune della legge e dell’osservazione della situazione sul mercato del lavoro secondo l’articolo 360*b* capoverso 3 CO[^37];
+- f. collaborazione esistente tra il Cantone e gli interlocutori sociali ai fini di un’esecuzione comune della legge e dell’osservazione della situazione sul mercato del lavoro secondo l’articolo 360*b* capoverso 3 CO[^35];
 - g. collaborazione esistente in seno al Cantone tra varie autorità.
 
 ###### Art. 16b Convenzione sulle prestazioni
@@ -364,9 +364,9 @@ L’attività d’ispezione comprende i seguenti compiti:
 
 <sup>2</sup> Il capoverso 1 si applica anche nel caso in cui sia stata stabilita una collaborazione tra le autorità cantonali e gli interlocutori sociali.
 
-## Sezione 5:[^38] Numero di controlli
+## Sezione 5:[^36] Numero di controlli
 
-###### Art. 16e[^39]
+###### Art. 16e[^37]
 
 Gli organi paritetici incaricati dell’esecuzione di contratti collettivi di lavoro e le commissioni tripartite incaricate dell’attività di ispezione conformemente all’articolo 7*a* della legge devono eseguire in totale 35 000 controlli all’anno. Il numero di controlli indennizzabili è stabilito nelle convenzioni sulle prestazioni previste nell’articolo 9 capoverso 3 della presente ordinanza e nell’articolo 7*a* capoverso 3 della legge.
 
@@ -376,9 +376,9 @@ Gli organi paritetici incaricati dell’esecuzione di contratti collettivi di la
 
 <sup>1</sup> L’autorità federale competente ai sensi degli articoli 9 capoverso 3 e 14 della legge è la Direzione del lavoro della SECO.
 
-<sup>2</sup> Il DEFR è l’autorità federale competente per trattare i litigi che sorgono dall’esecuzione di controlli da parte della commissione tripartita ai sensi dell’articolo 360*b* capoverso 5 CO[^40].[^41]
+<sup>2</sup> Il DEFR è l’autorità federale competente per trattare i litigi che sorgono dall’esecuzione di controlli da parte della commissione tripartita ai sensi dell’articolo 360*b* capoverso 5 CO[^38].[^39]
 
-###### Art. 17a[^42] Elenco dei datori di lavoro sanzionati
+###### Art. 17a[^40] Elenco dei datori di lavoro sanzionati
 
 <sup>1</sup>
 
@@ -395,7 +395,7 @@ Il Segretariato di Stato dell’economia rende accessibile, mediante procedura d
 
 ###### Art. 18
 
-...[^43]
+...[^41]
 
 ## Sezione 2: Entrata in vigore
 
@@ -409,44 +409,42 @@ Allegato
 
 [^1]: RS 823.20
 [^2]: RS 220
-[^3]: Introdotto dal n. II dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
+[^3]: Introdotto dalla cifra II dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
 [^4]: RS 220
-[^5]: Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^5]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 [^6]: RS 943.1
-[^7]: Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5755).
-[^8]: Introdotta dal n. I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3175).
-[^9]: Introdotta dal n. I dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
-[^10]: RS 142.513
-[^11]: Introdotto dal n. II dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
-[^12]: [RU 1994 2859; 1996 194; 1999 1240; 2001 3184; 2002 1741 art. 35 n. 3; 2003 1380 art. 18 n. 1; 2004 1569 n. II 3, 4813 all. n. 4; 2005 1321. RU 2006 1945 art. 23]. Vedi ora l’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione (RS 142.513).
-[^13]: RS 142.513
-[^14]: Introdotto dall’all. 3 n. 11 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 1945).
-[^15]: Introdotto dal n. I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013 (RU 2013 2123).
-[^16]: Introdotta dal n. I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013 (RU 2013 2123).
-[^17]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 779).
-[^18]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 779).
-[^19]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 779).
-[^20]: Originario art. 8a. Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[^21]: Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[^22]: Nuovo testo giusta il n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[^23]: RS 142.203
-[^24]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^25]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° dic. 2010 (RU 2009 5655).
-[^26]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^27]: RS 220
-[^28]: RS 220
-[^29]: RS 221.215.311
-[^30]: Introdotto dal n. I dell’O dell’8 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 671).
-[^31]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^32]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
-[^33]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^34]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^35]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^36]: Introdotta dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[^37]: RS 220
-[^38]: Introdotta dal n. I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
-[^39]: Nuovo testo giusta il n. I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 5015).
-[^40]: RS 220
-[^41]: Nuovo testo giusta il n. II 86 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^42]: Introdotto dal n. I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-[^43]: Le mod. possono essere consultate alla RU 2003 1380.
+[^7]: Introdotta dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5755).
+[^8]: Introdotta dalla cifra I dell’O del 19 set. 2014, in vigore dal 1° nov. 2014 (RU 2014 3175).
+[^9]: Introdotta dalla cifra I dell’O del 16 apr. 2013, in vigore dal 15 mag. 2013 (RU 2013 1259).
+[^10]: Introdotto dalla cifra II dell’O del 19 feb. 2020 (RU 2020 883). Abrogato dalla cifra III dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 716).
+[^11]: Abrogato dalla cifra III dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 716).
+[^12]: Introdotto dall’all. 3 n. 11 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione (RU 2006 1945). Abrogato dalla cifra III dell’O del 27 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 716).
+[^13]: Introdotto dalla cifra I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013 (RU 2013 2123).
+[^14]: Introdotta dalla cifra I dell’O del 26 giu. 2013, in vigore dal 15 lug. 2013 (RU 2013 2123).
+[^15]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 779).
+[^16]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 779).
+[^17]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 779).
+[^18]: Originario art. 8a. Introdotto dalla cifra I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^19]: Introdotta dalla cifra I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^20]: Nuovo testo giusta la cifra I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^21]: RS 142.203
+[^22]: Introdotto dalla cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^23]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° dic. 2010 (RU 2009 5655).
+[^24]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^25]: RS 220
+[^26]: RS 220
+[^27]: RS 221.215.311
+[^28]: Introdotto dalla cifra I dell’O dell’8 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 671).
+[^29]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^30]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
+[^31]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^32]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^33]: Introdotto dalla cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^34]: Introdotta dalla cifra I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^35]: RS 220
+[^36]: Introdotta dalla cifra I dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5655).
+[^37]: Nuovo testo giusta la cifra I dell’O del 23 ago. 2017, in vigore dal 1° gen. 2018 (RU 2017 5015).
+[^38]: RS 220
+[^39]: Nuovo testo giusta la cifra II n. 86 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^40]: Introdotto dalla cifra I dell’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+[^41]: Le mod. possono essere consultate alla RU 2003 1380.
