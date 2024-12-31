@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/4273/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/4315/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Planungs- und Bauverordnung
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.01.2023)
+vom 29.10.2013 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^1], Artikel 28 Absatz 1 der Rohrleitungsverordnung vom 2. Februar 2000[^2] sowie die §§ 3 Absatz 2, 10a, 29, 35 Absatz 2, 38 Absatz 6, 39c Absatz 7, 39d Absatz 4, 54 Absatz 4, 61 Absätze 1 und 2, 65 Absatz 5, 77 Absatz 4, 100, 105h Absatz 1, 112a Absatz 3, 117b Absatz 3, 133 Absatz 4, 136 Absätze 3 und 4, 139 Absätze 2 und 4, 145 Absätze 1 und 6, 146 Absatz 3, 149, 157 Absatz 5, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absatz 4, 193 Absatz 1, 198, 198a und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^3],
+gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963[^1], Artikel 28 Absatz 1 der Rohrleitungsverordnung vom 2. Februar 2000[^2] sowie die §§ 3 Absatz 2, 10a, 29, 35 Absatz 2, 38 Absatz 6, 39c Absatz 7, 39d Absatz 4, 54 Absatz 4, 61 Absätze 1 und 2, 65 Absatz 5, 77 Absatz 4, 100, 105h Absatz 1, 112a Absatz 3, 117b Absatz 3, 119 Absatz 2, 133 Absatz 4, 136 Absätze 3 und 4, 139 Absätze 2 und 4, 145 Absätze 1 und 6, 146 Absatz 3, 149, 157 Absatz 5, 174 Absatz 3, 182 Absatz 1, 184 Absatz 3, 188 Absätze 1 und 3, 192a Absatz 4, 193 Absatz 1, 198, 198a, 205c Absatz 2, 205g Absatz 3 und 212 Absatz 3 des Planungs- und Baugesetzes vom 7. März 1989[^3],
 
 auf Antrag des Bau-, Umwelt- und Wirtschaftsdepartementes, \*
 
@@ -299,6 +299,12 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 ###### § 23 Erschliessung durch die Gemeinde
 
 <sup>1</sup> Erstellt die Gemeinde auf Gesuch hin anstelle der interessierten Grundeigentümerinnen und -eigentümer Erschliessungsanlagen oder einzelne Teile davon, kann sie für die mutmasslichen Kosten vor Beginn der Arbeiten Vorschüsse oder Sicherheiten verlangen.
+
+###### § 23a \* Ladeinfrastruktur für Elektrofahrzeuge
+
+<sup>1</sup> Die Anforderungen für die Ausbaustufe der Ladeinfrastruktur für Elektrofahrzeuge richten sich nach dem Merkblatt SIA 2060 «Infrastruktur für Elektrofahrzeuge in Gebäuden» (Ausgabe 2020).
+
+<sup>2</sup> Bei Parkplätzen für Bewohnerinnen und Bewohner sind mindestens 60 Prozent und bei Parkplätzen für Beschäftige mindestens 20 Prozent der Parkplätze mit einer ausreichenden Anschlussleitung sowie mit Leerrohren für eine zukünftige Installation der Ladeinfrastruktur gemäss Ausbaustufe C1 «Power to garage» auszurüsten.
 
 # 3 Landumlegung
 
@@ -757,6 +763,33 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>4</sup> Werden die in den Absätzen 1 und 2 vorgegebenen Erreichungsgrade unterschritten, sind organisatorische Massnahmen vorzusehen.
 
+# 5a Kantonales Plangenehmigungsverfahren \*
+
+###### § 63a \* Verfahren
+
+<sup>1</sup> Für das Plangenehmigungsverfahren sind sinngemäss die Vorschriften für das Baubewilligungsverfahren gemäss den §§ 55 ff. anwendbar, soweit nichts Abweichendes festgelegt wird.
+
+<sup>2</sup> Mit dem Plangenehmigungsgesuch sind die für die Prüfung, die Beurteilung und die Interessenabwägung erforderlichen Unterlagen nach § 55 Absatz 2 einzureichen, soweit diese für die betreffende Anlage relevant sind. Zusätzlich sind – soweit erforderlich – einzureichen:
+
+- a. der massgebende Nutzungsplan,
+- b. die massgebenden Bau- und Zonenvorschriften,
+- c. der Planungsbericht nach Artikel 47 der Raumplanungsverordnung[^32],
+- d. die notwendigen Unterlagen zur Prüfung der Umweltverträglichkeit,
+- e. das Enteignungsgesuch mit den erforderlichen Unterlagen,
+- f. das Konzessionsgesuch mit den erforderlichen Unterlagen.
+
+<sup>3</sup> Das Bau-, Umwelt- und Wirtschaftsdepartement prüft die Unterlagen auf ihre Vollständigkeit und kann weitere für die Prüfung und Beurteilung der geplanten Anlage notwendige Unterlagen einverlangen. Es kann entsprechende Richtlinien erlassen.
+
+<sup>4</sup> Vor der öffentlichen Auflage des Gesuchs muss der Gesuchsteller oder die Gesuchstellerin die Veränderungen, welche die geplante Anlage im Gelände bewirkt, sichtbar machen, indem er oder sie diese aussteckt; bei Hochbauten sind Profile aufzustellen.
+
+<sup>5</sup> Als betroffen im Sinne von § 205c Absatz 4 PBG gelten Grundeigentümerinnen und Grundeigentümer sowie Gemeinden im Umkreis der zweifachen Gesamthöhe einer Windkraftanlage.
+
+<sup>6</sup> Das kantonale Plangenehmigungsverfahren ist bei Bedarf mit dem bundesrechtlichen Plangenehmigungsverfahren nach den Artikeln 16, 16a–16i und 17 des Elektrizitätsgesetzes vom 24. Juni 1902[^33] zu koordinieren.
+
+###### § 63b \* Beteiligung an Stromerzeugung aus Windenergie
+
+<sup>1</sup> Als betroffen im Sinne von § 205g Absatz 1 PBG gelten Gemeinden, deren Gemeindegebiet im Umkreis von 1,5 km um eine projektierte Windkraftanlage liegt.
+
 # 6 Kosten
 
 ###### § 64 Einsprachen
@@ -765,11 +798,11 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>2</sup> Die amtlichen Kosten können erlassen oder angemessen reduziert werden, wenn die Einsprache zurückgezogen wird.
 
-<sup>3</sup> Im Übrigen gilt für die Kostenfreiheit und -ermässigung § 200 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^32].
+<sup>3</sup> Im Übrigen gilt für die Kostenfreiheit und -ermässigung § 200 des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^34].
 
 ###### § 65 Gebühren
 
-<sup>1</sup> Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^33].
+<sup>1</sup> Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^35].
 
 <sup>1<sup>bis</sup></sup> Für Vorprüfungen von Richtplänen, Bau- und Zonenordnungen sowie Bebauungsplänen wird eine Gebühr von 1000 bis 5000 Franken erhoben. Innerhalb des Gebührenrahmens bemessen sich die Gebühren nach dem Zeitaufwand. Bei besonders aufwendigen Vorprüfungen kann die Gebühr bis zum Anderthalbfachen des Maximalansatzes erhöht werden. Bei besonders geringem Zeitaufwand wird die Gebühr reduziert. \*
 
@@ -789,19 +822,19 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 ###### § 66 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Planungs- und Bauverordnung vom 27. November 2001[^34] wird aufgehoben.
+<sup>1</sup> Die Planungs- und Bauverordnung vom 27. November 2001[^36] wird aufgehoben.
 
 ###### § 67 Änderung von Erlassen
 
-<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^35] zu dieser Totalrevision geändert:
+<sup>1</sup> Die folgenden Erlasse werden gemäss Anhang[^37] zu dieser Totalrevision geändert:
 
-- a. Umweltschutzverordnung vom 15. Dezember 1998[^36],
-- b. Verordnung zum Schutze des Mauensees und seiner Ufer vom 28. Mai 1962[^37],
-- c. Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 1969[^38],
-- d. Strassenverordnung vom 19. Januar 1996[^39],
-- e. Reglement über die Wasserversorgung in St. Urban vom 15. Juni 2012[^40],
-- f. Energieverordnung vom 11. Dezember 1990[^41],
-- g. Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) vom 30. Januar 1998[^42].
+- a. Umweltschutzverordnung vom 15. Dezember 1998[^38],
+- b. Verordnung zum Schutze des Mauensees und seiner Ufer vom 28. Mai 1962[^39],
+- c. Verordnung über Grundeigentümer-Beiträge an öffentliche Werke (Perimeterverordnung) vom 16. Oktober 1969[^40],
+- d. Strassenverordnung vom 19. Januar 1996[^41],
+- e. Reglement über die Wasserversorgung in St. Urban vom 15. Juni 2012[^42],
+- f. Energieverordnung vom 11. Dezember 1990[^43],
+- g. Verordnung zum Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht (Gastgewerbeverordnung) vom 30. Januar 1998[^44].
 
 ###### § 68 Übergangsbestimmung
 
@@ -826,9 +859,9 @@ Grünflächenziffer (GZ) = anrechenbare Grünfläche (AGrf) / anrechenbare Grund
 
 <sup>1</sup> Die Verordnung tritt mit Ausnahme der in Absatz 2 angeführten Paragrafen am 1. Januar 2014 in Kraft. Sie ist zu veröffentlichen.
 
-<sup>2</sup> Die §§ 11–18 sowie 34–36 werden mit separatem Beschluss gemeindeweise in Kraft gesetzt.[^43]
+<sup>2</sup> Die §§ 11–18 sowie 34–36 werden mit separatem Beschluss gemeindeweise in Kraft gesetzt.[^45]
 
-# Anhang 1: Weiter geltende Bestimmungen der aufgehobenen Planungs- und Bauverordnung gemäss § 68[^44]
+# Anhang 1: Weiter geltende Bestimmungen der aufgehobenen Planungs- und Bauverordnung gemäss § 68[^46]
 
 ###### § A1-8 Berechnung
 
@@ -907,7 +940,7 @@ Ausnützungsziffer = anrechenbare Geschossflächen / anrechenbare Grundstücksfl
 
 ###### § A1-16 Bestehende anrechenbare Geschossflächen
 
-<sup>1</sup> Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 1995[^45] anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
+<sup>1</sup> Bestehende, am 1. Januar 1996 mit der Änderung der Vollzugsverordnung zum Planungs- und Baugesetz vom 19. Dezember 1995[^47] anrechenbar gewordene Geschossflächen dürfen genutzt oder benutzbar gemacht werden, auch wenn infolge dieser Änderung die massgebliche Ausnützungsziffer überschritten ist.
 
 ###### § A1-17 Berechnung
 
@@ -976,6 +1009,7 @@ G 2013 523
 | Ingress | 01.12.2017 | 01.01.2018 | geändert | G 2017-105 |
 | Ingress | 13.10.2020 | 01.01.2021 | geändert | G 2020-073 |
 | Ingress | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| Ingress | 29.11.2024 | 01.01.2025 | geändert | G 2024-091 |
 | § 1 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
 | § 1 Abs. 1<sup>bis</sup> | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
 | § 1 Abs. 2 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
@@ -1014,6 +1048,7 @@ G 2013 523
 | § 16 Abs. 2 | 01.12.2017 | 01.01.2018 | geändert | G 2017-105 |
 | § 16 Abs. 3 | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 16 Abs. 4 | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
+| § 23a | 29.11.2024 | 01.01.2025 | eingefügt | G 2024-091 |
 | § 28 Abs. 2 | 13.10.2020 | 01.01.2021 | eingefügt | G 2020-073 |
 | Titel 3a | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
 | § 31a | 01.12.2017 | 01.01.2018 | eingefügt | G 2017-105 |
@@ -1056,6 +1091,9 @@ G 2013 523
 | § 58 Abs. 1<sup>bis</sup> | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
 | § 58 Abs. 2 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
 | § 62 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
+| Titel 5a | 29.11.2024 | 01.01.2025 | eingefügt | G 2024-091 |
+| § 63a | 29.11.2024 | 01.01.2025 | eingefügt | G 2024-091 |
+| § 63b | 29.11.2024 | 01.01.2025 | eingefügt | G 2024-091 |
 | § 65 Abs. 1<sup>bis</sup> | 17.02.2017 | 01.03.2017 | eingefügt | G 2017-044 |
 | § 65 Abs. 2 | 17.02.2017 | 01.03.2017 | geändert | G 2017-044 |
 | § 65a | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
@@ -1161,6 +1199,11 @@ G 2013 523
 | 18.10.2022 | 01.01.2023 | § 62 Abs. 1 | geändert | G 2022-060 |
 | 18.10.2022 | 01.01.2023 | § 65a | eingefügt | G 2022-060 |
 | 18.10.2022 | 01.01.2023 | § 68a | eingefügt | G 2022-060 |
+| 29.11.2024 | 01.01.2025 | Ingress | geändert | G 2024-091 |
+| 29.11.2024 | 01.01.2025 | § 23a | eingefügt | G 2024-091 |
+| 29.11.2024 | 01.01.2025 | Titel 5a | eingefügt | G 2024-091 |
+| 29.11.2024 | 01.01.2025 | § 63a | eingefügt | G 2024-091 |
+| 29.11.2024 | 01.01.2025 | § 63b | eingefügt | G 2024-091 |
 
 [^1]: SR 746.1
 [^2]: SR 746.11
@@ -1193,17 +1236,19 @@ G 2013 523
 [^29]: SRL Nr. 773
 [^30]: SR 814.600
 [^31]: SR 220
-[^32]: SRL Nr. 40
-[^33]: SRL Nr. 681
-[^34]: G 2001 385 (SRL Nr. 736)
-[^35]: Die Erlassänderungen, die der Regierungsrat am 29. Oktober 2013 zusammen mit der Planungs- und Bauverordnung beschlossen hat, bilden gemäss § 67 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 16. November 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 554). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^36]: SRL Nr. 701
-[^37]: SRL Nr. 711b
-[^38]: SRL Nr. 732
-[^39]: SRL Nr. 756
-[^40]: SRL Nr. 771a
-[^41]: SRL Nr. 774
-[^42]: SRL Nr. 981
-[^43]: Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
-[^44]: Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL Nr. 736a) weiter.
-[^45]: G 1995 540
+[^32]: SR 700.1
+[^33]: SR 734.0
+[^34]: SRL Nr. 40
+[^35]: SRL Nr. 681
+[^36]: G 2001 385 (SRL Nr. 736)
+[^37]: Die Erlassänderungen, die der Regierungsrat am 29. Oktober 2013 zusammen mit der Planungs- und Bauverordnung beschlossen hat, bilden gemäss § 67 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 16. November 2013 in der Gesetzessammlung veröffentlicht wurde (G 2013 554). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^38]: SRL Nr. 701
+[^39]: SRL Nr. 711b
+[^40]: SRL Nr. 732
+[^41]: SRL Nr. 756
+[^42]: SRL Nr. 771a
+[^43]: SRL Nr. 774
+[^44]: SRL Nr. 981
+[^45]: Die Gemeinden, in denen diese Bestimmungen in Kraft sind, sind mit dem Zeitpunkt des jeweiligen Inkrafttretens im Beschluss SRL Nr. 736a aufgeführt. Der Regierungsrat erlässt den Beschluss mit der Bezeichnung der ersten Gemeinde, in der die neuen Bestimmungen gelten.
+[^46]: Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB) vom 22. September 2005 [SRL Nr. 737 (G 2013 481)] bei und passte auf dieses Datum hin das Planungs- und Baugesetz (PBG) (K 2013 1885 und G 2013 490) und mittels Neuerlass die Planungs- und Bauverordnung (PBV) (G 2013 523) an diese Vereinbarung an. Gemäss § 68 PBV vom 29. Oktober 2013 gelten für die Gemeinden die folgenden älteren Bestimmungen der PBV, Stand 1. Oktober 2011, bis zu ihrer gemeindeweisen Aufhebung beziehungsweise der gemeindeweisen Inkraftsetzung von neuen Bestimmungen durch den Regierungsrat (vgl. SRL Nr. 736a) weiter.
+[^47]: G 1995 540
