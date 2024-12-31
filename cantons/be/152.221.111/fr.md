@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Wirtschafts-, Energie- und Umweltdirektion"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/242273/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'économie, de l'énergie
 et de l'environnement * (Ordonnance d'organisation DEEE, OO DEEE)
-du 18.10.1995 (état au 01.07.2021)
+du 18.10.1995 (état au 01.01.2025)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, alinéa 1b, 25, alinéa 2a, 25a, alinéa 2 et 50, alinéa 1, lettre b
@@ -33,10 +33,11 @@ relèvent *
 a * du développement économique,
 b * du marché de l'emploi,
 c * de l'énergie, de la protection de l'air et de la protection contre les immissions,
-d * de l'agriculture (y compris la formation professionnelle),
+d * de l'agriculture, y compris la formation professionnelle,
 e * des affaires vétérinaires,
 f * de la forêt et des dangers naturels,
-g * des denrées alimentaires,
+g * des denrées alimentaires et des objets usuels ainsi que des produits du
+tabac et des cigarettes électroniques,
 h * des produits chimiques,
 i * de la protection de la nature et du sol,
 k * de la pêche et de la régénération des eaux publiques,
@@ -69,8 +70,7 @@ statue dans tous les cas relevant de son domaine d'activité qui n'ont pas
 une autre autorité.
 
 2 Structure
-Art. 2
-Secrétariat général et offices
+Art. 2 Secrétariat général et offices
 1
 La Direction de l'économie, de l'énergie et de l'environnement comprend le
 Secrétariat général (SG DEEE) et les offices suivants figurant à l'annexe 1: *
@@ -100,8 +100,7 @@ e * l'octroi des indemnités de chômage.
 
 152.221.111
 
-Art. 3
-Entreprises et institutions
+Art. 3 Entreprises et institutions
 1
 Les entreprises et institutions de droit public suivantes déploient leur activité
 dans les domaines relevant de la Direction de l'économie, de l'énergie et de
@@ -130,8 +129,7 @@ Flughafen Bern SA,
 Messepark Bern AG,
 Made in Bern AG.
 
-Art. 4
-Commissions
+Art. 4 Commissions
 1
 Les commissions permanentes suivantes instituées par la législation spéciale
 sont attribuées à la Direction de l'économie, de l'énergie et de l'environnement: *
@@ -171,8 +169,7 @@ w* …
 Le Conseil-exécutif et la Direction de l'économie, de l'énergie et de l'environnement peuvent instituer d'autres commissions consultatives non permanentes. *
 
 3 Conduite
-Art. 5
-Directeur ou directrice
+Art. 5 Directeur ou directrice
 1
 Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
 pas été déléguée au Secrétariat général, à un office ou à une autre unité administrative par la législation ou le règlement de la Direction.
@@ -196,8 +193,7 @@ g * la communication d'informations à l'interne et à l'externe.
 3
 Il ou elle édicte les descriptifs des postes de tous les collaborateurs et collaboratrices qui lui sont directement subordonnés et approuve les règlements
 d'organisation au sens de l'article 6, 2e alinéa. *
-Art. 6
-Chefs d'office
+Art. 6 Chefs d'office
 1
 Le secrétaire général ou la secrétaire générale et les chefs d'office veillent à
 l'accomplissement des tâches attribuées à leur unité administrative. Ils collaborent dans la mesure requise avec les autres unités administratives de la Direction et de l'administration ainsi qu'avec les services externes à celle-ci. *
@@ -215,8 +211,7 @@ affaires de leur unité administrative dans un règlement d'organisation qui com
 Les présentes dispositions s'appliquent par analogie aux chefs des états-majors, divisions et bureaux décentralisés.
 
 4 Tâches des unités administratives
-Art. 7
-Secrétariat général (SG DEEE) *
+Art. 7 Secrétariat général (SG DEEE) *
 1
 Le Secrétariat général est compétent pour *
 a * le conseil et le soutien au directeur ou à la directrice dans l'exécution de
@@ -231,10 +226,9 @@ Grand Conseil, les Directions ainsi que les autorités de la Confédération
 et d'autres cantons dans la mesure où cette tâche n'est pas attribuée à un
 autre service;
 g * les questions juridiques qui se posent au sein de la Direction et de ses offices, exception faite de l'OAC;
-g1 * par l'entremise du Service juridique, l'instruction des recours contre les
-décisions des offices, exception faire de l'OAC, et la représentation de la
-Direction ainsi que du Conseil-exécutif dans les limites des compétences
-de la Direction, devant les instances de recours et les tribunaux cantonaux et fédéraux;
+g1 * par l'entremise du Service juridique, l'instruction des procédures de recours de la Direction et la représentation de la Direction ainsi que du
+Conseil-exécutif dans les limites des compétences de la Direction, devant
+les instances de recours et les tribunaux cantonaux et fédéraux;
 g2 * la préparation de la législation relevant du champ de compétences de la
 Direction et le soutien aux offices dans leur activité législative;
 h * les activités qui ont trait aux finances, à la comptabilité, au personnel, au
@@ -244,19 +238,20 @@ d'exécution financées par le droit fédéral;
 h1 * la coordination d'autres tâches interoffices de la Direction (p. ex. utilisation
 des locaux, marchés publics);
 i* …
-k * la gestion administrative de l'AIB et de BKW SA selon les lignes directrices sur la conduite, le pilotage et la surveillance des organisations chargées de tâches publiques;
+k * la gestion administrative de l'AIB et de BKW SA selon les Lignes directrices sur la conduite, le pilotage et la surveillance des autres organisations chargées de tâches publiques et des participations relevant de l’intérêt public (Lignes directrices du canton de Berne sur la gouvernance des
+entreprises publiques);
 
 152.221.111
 
 6
 
-l*
-
-la direction, sur mandat du directeur ou de la directrice, des projets et comités qui revêtent une importance stratégique pour le canton ou la Direction de l'économie, de l'énergie et de l'environnement.
+k1 * l'exercice du rôle de propriétaire auprès des autres organisations chargées de tâches publiques et des participations relevant de l'intérêt public
+gérées par la Direction, lorsque cela est nécessaire pour des raisons de
+gouvernance;
+l * la direction, sur mandat du directeur ou de la directrice, des projets et comités qui revêtent une importance stratégique pour le canton ou la Direction de l'économie, de l'énergie et de l'environnement.
 2
 …*
-Art. 8
-Office de l'agriculture et de la nature (OAN) *
+Art. 8 Office de l'agriculture et de la nature (OAN) *
 1
 L’Office de l’agriculture et de la nature est compétent pour *
 a * l'exécution des mesures de politique agricole;
@@ -283,25 +278,22 @@ n * la régénération des eaux publiques;
 o * les tâches de police ayant trait à la protection de la nature, à la pêche et à
 la chasse;
 p* …
-q * les tâches de soutien à la conduite et les tâches interoffices relevant de
-son champ de compétences;
 
 7
 
 152.221.111
 
-r*
-
-la gestion administrative de la Fondation bernoise de crédit agricole selon
-les lignes directrices sur la conduite, le pilotage et la surveillance des organisations chargées de tâches publiques.
+q * les tâches de soutien à la conduite et les tâches interoffices relevant de
+son champ de compétences;
+r * la gestion administrative de la Fondation bernoise de crédit agricole selon
+les Lignes directrices du canton de Berne sur la gouvernance des entreprises publiques.
 2
 Les centres de formation et de vulgarisation en matière d'agriculture et d'économie ménagère rurale sont subordonnés à l'Office de l'agriculture et de la nature. *
 3
 
 …*
 
-Art. 8a *
-Office des affaires vétérinaires (OVET)
+Art. 8a * Office des affaires vétérinaires (OVET)
 1
 L'Office des affaires vétérinaires est compétent pour
 a
@@ -322,11 +314,12 @@ les tâches de soutien à la conduite et les tâches interoffices relevant de
 son champ de compétences.
 2
 Les collaborateurs et collaboratrices de l'Office des affaires vétérinaires chargés du contrôle des denrées alimentaires exercent leur fonction en qualité d'organes de la police judiciaire.
-Art. 9
-Office des forêts et des dangers naturels (OFDN) *
+Art. 9 Office des forêts et des dangers naturels (OFDN) *
 1
 L'Office des forêts et des dangers naturels est compétent pour *
 a * la conservation et la protection des forêts et des fonctions de celle-ci;
+a1 * la conservation et la promotion de la diversité des habitats et des espèces
+en forêt;
 b * l'économie forestière et les améliorations forestières ainsi que pour leur
 promotion;
 c * la gestion des forêts domaniales;
@@ -336,18 +329,17 @@ f * la protection contre les dangers naturels, y compris l'élaboration et l'act
 dans la procédure d'octroi du permis de construire;
 g–h *
 …
-i * les tâches de soutien à la conduite et les tâches interoffices relevant de
-son champ de compétences.
-Art. 9a *
-
-…
 
 152.221.111
+i*
 
 8
 
-Art. 10 *
-Office de l'économie (OEC) *
+les tâches de soutien à la conduite et les tâches interoffices relevant de
+son champ de compétences.
+
+Art. 9a * …
+Art. 10 * Office de l'économie (OEC) *
 1
 L'Office de l'économie est compétent pour *
 a * le développement économique sous les aspects régional et structurel ainsi que pour la promotion de l'économie et de l'innovation;
@@ -373,18 +365,19 @@ k* …
 l * les tâches de soutien à la conduite et les tâches interoffices relevant de
 son champ de compétences;
 m * la gestion administrative de Flughafen Bern SA, de Messepark Bern AG
-et de Made in Bern AG selon les lignes directrices sur la conduite, le pilotage et la surveillance des organisations chargées de tâches publiques.
+et de Made in Bern AG selon les Lignes directrices du canton de Berne
+sur la gouvernance des entreprises publiques.
 2
 …*
-3
-
-Il gère le Bureau de contrôle des chronomètres. *
 
 9
+3
 
 152.221.111
+Il gère le Bureau de contrôle des chronomètres. *
 
-Art. 10a * Office de l'assurance-chômage (OAC)
+Art. 10a *
+Office de l'assurance-chômage (OAC)
 1
 Dans le cadre des conventions passées avec le Département fédéral de l'économie, de la formation et de la recherche, l'Office de l'assurance-chômage
 a
@@ -408,11 +401,9 @@ d * de la Caisse cantonale de chômage (CCh) et
 e * du groupe de pilotage pour la collaboration interinstitutionnelle (CII).
 3
 Il est compétent pour les tâches de soutien à la conduite et les tâches interoffices relevant de son champ de compétences. *
-Art. 11 *
-
-…
-
-Art. 11a * Laboratoire cantonal (LC)
+Art. 11 * …
+Art. 11a *
+Laboratoire cantonal (LC)
 1
 Le Laboratoire cantonal est compétent pour toutes les affaires qui lui sont attribuées par la législation ou pour lesquelles sa compétence d'expert est requise. *
 2
@@ -428,14 +419,15 @@ a
 Il est en particulier compétent pour
 l’exécution de la législation fédérale sur les denrées alimentaires, à l'exception des domaines de la production primaire de denrées alimentaires
 d'origine animale et de l'abattage;
-
 RS 814.01
 
 152.221.111
-b
 
 10
 
+a1 * l'exécution de la législation fédérale sur les produits du tabac, pour autant
+qu'elle ne relève pas de la compétence d'autres offices, d'autres Directions ou des communes;
+b
 l'exécution de la législation fédérale sur les produits chimiques conformément aux dispositions de l'ordonnance du 24 mai 2006 portant introduction à la loi fédérale sur les produits chimiques (OiLChim)3);
 c
 l'exécution de l'ordonnance fédérale du 27 février 1991 sur la protection
@@ -444,28 +436,22 @@ OPAM)4), conformément aux dispositions de l'ordonnance du 22 septembre 1993 d'i
 d
 l'exécution de la législation fédérale sur la radioprotection, pour autant
 qu'elle ne relève pas de la Confédération;
+d1 * l'exécution de la section 1 (Utilisation de solariums) et - si des personnes
+disposant d'une attestation de compétences sanctionnant un examen sont
+concernées - de la section 2 (Utilisation de produits à visées esthétiques)
+de l'ordonnance du 27 février 2019 relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (O-LRNIS)6);
 e
 l’exécution de l’ordonnance fédérale du 5 juillet 2000 sur les emballages
-pour boissons (OEB)6), de l’ordonnance fédérale du 15 juin 2001 sur les
+pour boissons (OEB)7), de l’ordonnance fédérale du 15 juin 2001 sur les
 conseillers à la sécurité pour le transport de marchandises dangereuses
 par route, par rail ou par voie navigable (ordonnance sur les conseillers à
-la sécurité, OCS)7), de l’ordonnance fédérale du 9 mai 2012 sur l’utilisation
+la sécurité, OCS)8), de l’ordonnance fédérale du 9 mai 2012 sur l’utilisation
 des organismes en milieu confiné (ordonnance sur l’utilisation confinée,
-OUC)8) ainsi que de l’ordonnance fédérale du 10 septembre 2008 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)9);
+OUC)9) ainsi que de l’ordonnance fédérale du 10 septembre 2008 sur l’utilisation d’organismes dans l’environnement (ordonnance sur la dissémination dans l’environnement, ODE)10);
 f
 l'exécution de l'ordonnance fédérale du 26 novembre 2003 relative à la
 déclaration de produits agricoles issus de modes de production interdits
-en Suisse (ordonnance agricole sur la déclaration, OAgrD)10);
-g
-l'exécution de la surveillance du marché en vertu de l'ordonnance fédérale
-du 10 janvier 2001 sur la mise en circulation des engrais (ordonnance sur
-les engrais, OEng)11);
-h * les autorisations relevant de son domaine;
-i * les tâches de soutien à la conduite et les tâches interoffices relevant de
-son champ de compétences.
-4
-…*
-
+en Suisse (ordonnance agricole sur la déclaration, OAgrD)11);
 3)
 
 RSB 813.151
@@ -473,29 +459,38 @@ RS 814.012
 5)
 RSB 820.131
 6)
-RS 814.621
+RS 814.711
 7)
-RS 741.622
+RS 814.621
 8)
-RS 814.912
+RS 741.622
 9)
-RS 814.911
+RS 814.912
 10)
-RS 916.51
+RS 814.911
 11)
-RS 916.171
+RS 916.51
 4)
 
 11
 
 152.221.111
 
+g * l'exécution de la surveillance du marché en vertu de l'ordonnance fédérale
+du 1er novembre 2023 sur la mise en circulation des engrais (ordonnance
+sur les engrais, OEng)12);
+h * les autorisations relevant de son domaine;
+i * les tâches de soutien à la conduite et les tâches interoffices relevant de
+son champ de compétences.
+4
+…*
 5
 
 Les collaborateurs et les collaboratrices du Laboratoire cantonal chargés du
 contrôle des denrées alimentaires exercent leur fonction en qualité d’organes
 de la police judiciaire.
-Art. 11b * Office de l'environnement et de l'énergie (OEE)
+Art. 11b *
+Office de l'environnement et de l'énergie (OEE)
 1
 L'Office de l'environnement et de l'énergie est compétent pour *
 a * le conseil au gouvernement et à l’administration dans les questions liées à
@@ -516,7 +511,17 @@ h * l'encouragement du développement durable au niveau cantonal et communal;
 i * l'exécution des tâches cantonales liées
 1. * à la protection de l'air et
 2. * à la protection contre le rayonnement non ionisant ainsi qu'à la protection contre le bruit des entreprises industrielles et artisanales;
-k * les tâches de soutien à la conduite et les tâches interoffices relevant de
+
+12)
+
+RS 916.171
+
+152.221.111
+k*
+
+12
+
+les tâches de soutien à la conduite et les tâches interoffices relevant de
 son champ de compétences.
 
 5 Personnel
@@ -526,40 +531,46 @@ La Direction dispose des postes de cadres suivants:
 a
 un secrétaire général ou une secrétaire générale,
 b * deux secrétaires généraux suppléants ou secrétaires générales suppléantes, et
-
-152.221.111
-
-12
-
 c * sept chefs ou cheffes d'office.
 d* …
 2
 Le règlement de la Direction énumère les autres postes de cadre.
 
 6 Dispositions finales
-Art. 13
-Modification d'actes législatifs
+Art. 13 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
 2.
 3.
 
-ordonnance du 18 novembre 1992 sur la commission de l'économie générale,12)
+ordonnance du 18 novembre 1992 sur la commission de l'économie générale,13)
 ordonnance du 24 avril 1985 portant introduction de la législation fédérale
-sur la protection des animaux,13)
-ordonnance du 25 septembre 1985 concernant la Commission des expériences sur animaux.14)
+sur la protection des animaux,14)
+ordonnance du 25 septembre 1985 concernant la Commission des expériences sur animaux.15)
 
-Art. 14
-Entrée en vigueur
+Art. 14 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
 T1 Disposition transitoire de la modification du 21.02.2001 *
 Art. T1-1 *
 1
-Les affaires pour lesquelles des subventions ont été promises avant le 1 er janvier 2001 en vertu de la loi fédérale du 20 mars 1970 sur l'amélioration du logement dans les régions de montagne15) restent dans la compétence de l'Office
+Les affaires pour lesquelles des subventions ont été promises avant le 1 er janvier 2001 en vertu de la loi fédérale du 20 mars 1970 sur l'amélioration du logement dans les régions de montagne16) restent dans la compétence de l'Office
 du développement économique.
+13)
+
+RSB 152.221.111.1
+Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
+15)
+Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
+16)
+RS 844
+14)
+
+13
+
+152.221.111
 
 T2 Disposition transitoire de la modification du 23.10.2019 *
 Art. T2-1 *
@@ -567,22 +578,9 @@ Art. T2-1 *
 Les tâches liées à la protection du sol incombent jusqu'au 30 juin 2020 aux
 Services dont elles relevaient au 31 décembre 2019.
 
-12)
-
-RSB 152.221.111.1
-Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
-14)
-Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
-15)
-RS 844
-13)
-
-13
-
-152.221.111
-
 T3 Disposition transitoire de la modification du 26.05.2021 *
-Art. T3-1 * Rétroactivité
+Art. T3-1 *
+Rétroactivité
 1
 L'article 2, alinéa 1, lettre g1, l'article 8a et l'article 12, alinéa 1, lettre c ainsi
 que l'annexe 1 sont applicables avec effet rétroactif au 1er janvier 2021.
@@ -2000,6 +1998,18 @@ Décision
 26.05.2021
 26.05.2021
 26.05.2021
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
+20.11.2024
 
 20
 Entrée en vigueur
@@ -2009,6 +2019,18 @@ Entrée en vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elément
 
@@ -2022,6 +2044,18 @@ Art. 12 al. 1, c
 Titre T3
 Art. T3-1
 Annexe 1
+Art. 1 al. 1, d
+Art. 1 al. 1, g
+Art. 7 al. 1, g1
+Art. 7 al. 1, k
+Art. 7 al. 1, k1
+Art. 8 al. 1, r
+Art. 9 al. 1, a1
+Art. 10 al. 1, m
+Art. 10a al. 3
+Art. 11a al. 3, a1
+Art. 11a al. 3, d1
+Art. 11a al. 3, g
 
 introduit
 introduit
@@ -2029,6 +2063,18 @@ modifié
 introduit
 introduit
 Contenu modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
 
 21-050
 21-050
@@ -2036,6 +2082,18 @@ Contenu modifié
 21-050
 21-050
 21-050
+24-059
+24-059
+24-059
+24-059
+24-059
+24-059
+24-059
+24-059
+24-059
+24-059
+24-059
+24-059
 
 21
 
@@ -2071,8 +2129,10 @@ Art. 1 al. 1, c
 Art. 1 al. 1, d
 Art. 1 al. 1, d
 Art. 1 al. 1, d
+Art. 1 al. 1, d
 Art. 1 al. 1, e
 Art. 1 al. 1, f
+Art. 1 al. 1, g
 Art. 1 al. 1, g
 Art. 1 al. 1, h
 Art. 1 al. 1, i
@@ -2095,8 +2155,6 @@ Art. 2 al. 1, d
 Art. 2 al. 1, d1
 Art. 2 al. 1, d1
 Art. 2 al. 1, e
-Art. 2 al. 1, f
-Art. 2 al. 1, g
 
 première version
 modifié
@@ -2116,9 +2174,11 @@ modifié
 20.09.2000
 24.06.2015
 23.10.2019
+20.11.2024
 23.10.2019
 23.10.2019
 23.10.2019
+20.11.2024
 23.10.2019
 23.10.2019
 23.10.2019
@@ -2140,8 +2200,6 @@ modifié
 20.03.2019
 23.10.2019
 26.02.2003
-23.10.2019
-23.10.2019
 
 01.01.2020
 01.01.2020
@@ -2155,9 +2213,11 @@ modifié
 01.12.2000
 01.07.2015
 01.01.2020
+01.01.2025
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2025
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2179,8 +2239,6 @@ modifié
 01.05.2019
 01.01.2020
 01.05.2003
-01.01.2020
-01.01.2020
 
 modifié
 modifié
@@ -2194,9 +2252,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -2218,8 +2278,6 @@ modifié
 introduit
 modifié
 abrogé
-introduit
-introduit
 
 19-059
 19-059
@@ -2233,9 +2291,11 @@ introduit
 00–85
 15-50
 19-059
+24-059
 19-059
 19-059
 19-059
+24-059
 19-059
 19-059
 19-059
@@ -2257,8 +2317,6 @@ introduit
 19-017
 19-059
 03-31
-19-059
-19-059
 
 152.221.111
 
@@ -2268,6 +2326,8 @@ Elément
 
 Décision
 
+Art. 2 al. 1, f
+Art. 2 al. 1, g
 Art. 2 al. 1, g
 Art. 2 al. 1, g1
 Art. 2 al. 2
@@ -2310,9 +2370,9 @@ Art. 4 al. 1, v
 Art. 4 al. 1, w
 Art. 4 al. 2
 Art. 5 al. 2
-Art. 5 al. 2, e
-Art. 5 al. 2, f
 
+23.10.2019
+23.10.2019
 26.05.2021
 26.05.2021
 20.03.2019
@@ -2355,10 +2415,10 @@ Art. 5 al. 2, f
 20.09.2000
 23.10.2019
 26.05.2021
-26.05.2021
-26.05.2021
 
 Entrée en vigueur
+01.01.2020
+01.01.2020
 01.07.2021
 01.07.2021
 01.05.2019
@@ -2401,33 +2461,33 @@ Entrée en vigueur
 01.12.2000
 01.01.2020
 01.07.2021
-01.07.2021
-01.07.2021
 
 Modification
 
 Référence ROB
 
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
 introduit
 introduit
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
 introduit
 modifié
 abrogé
@@ -2450,9 +2510,9 @@ modifié
 abrogé
 modifié
 modifié
-modifié
-introduit
 
+19-059
+19-059
 21-050
 21-050
 19-017
@@ -2495,8 +2555,6 @@ introduit
 00–85
 19-059
 21-050
-21-050
-21-050
 
 23
 
@@ -2506,6 +2564,8 @@ Elément
 
 Décision
 
+Art. 5 al. 2, e
+Art. 5 al. 2, f
 Art. 5 al. 2, g
 Art. 5 al. 3
 Art. 6 al. 1
@@ -2521,6 +2581,7 @@ Art. 7 al. 1, e
 Art. 7 al. 1, f
 Art. 7 al. 1, g
 Art. 7 al. 1, g1
+Art. 7 al. 1, g1
 Art. 7 al. 1, g2
 Art. 7 al. 1, h
 Art. 7 al. 1, h
@@ -2528,6 +2589,8 @@ Art. 7 al. 1, h1
 Art. 7 al. 1, i
 Art. 7 al. 1, k
 Art. 7 al. 1, k
+Art. 7 al. 1, k
+Art. 7 al. 1, k1
 Art. 7 al. 1, l
 Art. 7 al. 1, l
 Art. 7 al. 2
@@ -2545,12 +2608,9 @@ Art. 8 al. 1, c
 Art. 8 al. 1, c
 Art. 8 al. 1, c1
 Art. 8 al. 1, d
-Art. 8 al. 1, d1
-Art. 8 al. 1, e
-Art. 8 al. 1, f
-Art. 8 al. 1, f
-Art. 8 al. 1, f
 
+26.05.2021
+26.05.2021
 26.05.2021
 26.05.2021
 18.09.2013
@@ -2566,6 +2626,7 @@ Art. 8 al. 1, f
 26.05.2021
 26.05.2021
 26.05.2021
+20.11.2024
 26.05.2021
 23.10.2019
 26.05.2021
@@ -2573,6 +2634,8 @@ Art. 8 al. 1, f
 27.10.2004
 23.10.2019
 26.05.2021
+20.11.2024
+20.11.2024
 23.10.2019
 26.05.2021
 22.12.1999
@@ -2590,13 +2653,10 @@ Art. 8 al. 1, f
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
-18.09.2013
-04.11.2015
-26.05.2021
 
 Entrée en vigueur
+01.07.2021
+01.07.2021
 01.07.2021
 01.07.2021
 01.01.2014
@@ -2612,6 +2672,7 @@ Entrée en vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2025
 01.07.2021
 01.01.2020
 01.07.2021
@@ -2619,6 +2680,8 @@ Entrée en vigueur
 01.01.2005
 01.01.2020
 01.07.2021
+01.01.2025
+01.01.2025
 01.01.2020
 01.07.2021
 01.03.2000
@@ -2636,16 +2699,13 @@ Entrée en vigueur
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.07.2021
-01.01.2014
-01.01.2016
-01.07.2021
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
 introduit
 modifié
 modifié
@@ -2661,6 +2721,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 introduit
 modifié
 modifié
@@ -2668,6 +2729,8 @@ introduit
 abrogé
 modifié
 modifié
+modifié
+introduit
 introduit
 modifié
 abrogé
@@ -2684,13 +2747,10 @@ modifié
 modifié
 modifié
 introduit
-modifié
-introduit
-abrogé
-modifié
-modifié
 modifié
 
+21-050
+21-050
 21-050
 21-050
 13-73
@@ -2706,6 +2766,7 @@ modifié
 21-050
 21-050
 21-050
+24-059
 21-050
 19-059
 21-050
@@ -2713,6 +2774,8 @@ modifié
 04-91
 19-059
 21-050
+24-059
+24-059
 19-059
 21-050
 00-10
@@ -2730,11 +2793,6 @@ modifié
 21-050
 21-050
 21-050
-21-050
-21-050
-13-73
-15-91
-21-050
 
 152.221.111
 
@@ -2744,6 +2802,11 @@ Elément
 
 Décision
 
+Art. 8 al. 1, d1
+Art. 8 al. 1, e
+Art. 8 al. 1, f
+Art. 8 al. 1, f
+Art. 8 al. 1, f
 Art. 8 al. 1, g
 Art. 8 al. 1, g
 Art. 8 al. 1, g
@@ -2772,6 +2835,7 @@ Art. 8 al. 1, p
 Art. 8 al. 1, p
 Art. 8 al. 1, q
 Art. 8 al. 1, r
+Art. 8 al. 1, r
 Art. 8 al. 2
 Art. 8 al. 3
 Art. 8 al. 3
@@ -2782,13 +2846,12 @@ Art. 9 al. 1
 Art. 9 al. 1
 Art. 9 al. 1
 Art. 9 al. 1, a
-Art. 9 al. 1, a
-Art. 9 al. 1, a
-Art. 9 al. 1, b
-Art. 9 al. 1, b
-Art. 9 al. 1, c
-Art. 9 al. 1, c
 
+26.05.2021
+26.05.2021
+18.09.2013
+04.11.2015
+26.05.2021
 29.10.2008
 04.11.2015
 26.05.2021
@@ -2817,6 +2880,7 @@ Art. 9 al. 1, c
 26.05.2021
 26.05.2021
 26.05.2021
+20.11.2024
 22.10.2003
 22.10.2003
 26.05.2021
@@ -2827,14 +2891,13 @@ Art. 9 al. 1, c
 23.10.2019
 26.05.2021
 11.12.1996
-23.10.2019
-26.05.2021
-23.10.2019
-26.05.2021
-08.11.2006
-23.10.2019
 
 Entrée en vigueur
+01.07.2021
+01.07.2021
+01.01.2014
+01.01.2016
+01.07.2021
 01.01.2009
 01.01.2016
 01.07.2021
@@ -2863,6 +2926,7 @@ Entrée en vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2025
 01.01.2004
 01.01.2004
 01.07.2021
@@ -2873,17 +2937,16 @@ Entrée en vigueur
 01.01.2020
 01.07.2021
 01.01.1998
-01.01.2020
-01.07.2021
-01.01.2020
-01.07.2021
-01.02.2007
-01.01.2020
 
 Modification
 
 Référence ROB
 
+introduit
+abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
@@ -2912,23 +2975,23 @@ modifié
 abrogé
 introduit
 introduit
+modifié
 modifié
 modifié
 abrogé
 introduit
 titre modifié
 titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 modifié
 
+21-050
+21-050
+13-73
+15-91
+21-050
 08-125
 15-91
 21-050
@@ -2957,6 +3020,7 @@ modifié
 21-050
 21-050
 21-050
+24-059
 03-97
 03-97
 21-050
@@ -2967,12 +3031,6 @@ modifié
 19-059
 21-050
 97-11
-19-059
-21-050
-19-059
-21-050
-07-8
-19-059
 
 25
 
@@ -2982,6 +3040,13 @@ Elément
 
 Décision
 
+Art. 9 al. 1, a
+Art. 9 al. 1, a
+Art. 9 al. 1, a1
+Art. 9 al. 1, b
+Art. 9 al. 1, b
+Art. 9 al. 1, c
+Art. 9 al. 1, c
 Art. 9 al. 1, c
 Art. 9 al. 1, d
 Art. 9 al. 1, e
@@ -3019,14 +3084,14 @@ Art. 10 al. 1, g
 Art. 10 al. 1, g
 Art. 10 al. 1, g
 Art. 10 al. 1, h
-Art. 10 al. 1, h
-Art. 10 al. 1, i
-Art. 10 al. 1, i
-Art. 10 al. 1, k
-Art. 10 al. 1, k
-Art. 10 al. 1, k
-Art. 10 al. 1, l
 
+23.10.2019
+26.05.2021
+20.11.2024
+23.10.2019
+26.05.2021
+08.11.2006
+23.10.2019
 26.05.2021
 11.12.1996
 11.12.1996
@@ -3064,15 +3129,15 @@ Art. 10 al. 1, l
 20.03.2019
 23.10.2019
 20.03.2019
-26.05.2021
-20.03.2019
-26.05.2021
-24.01.2018
-20.03.2019
-26.05.2021
-26.05.2021
 
 Entrée en vigueur
+01.01.2020
+01.07.2021
+01.01.2025
+01.01.2020
+01.07.2021
+01.02.2007
+01.01.2020
 01.07.2021
 01.01.1998
 01.01.1998
@@ -3110,18 +3175,18 @@ Entrée en vigueur
 01.05.2019
 01.01.2020
 01.05.2019
-01.07.2021
-01.05.2019
-01.07.2021
-01.03.2018
-01.05.2019
-01.07.2021
-01.07.2021
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 abrogé
 abrogé
@@ -3159,14 +3224,14 @@ modifié
 modifié
 abrogé
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
 
+19-059
+21-050
+24-059
+19-059
+21-050
+07-8
+19-059
 21-050
 97-11
 97-11
@@ -3204,13 +3269,6 @@ introduit
 19-017
 19-059
 19-017
-21-050
-19-017
-21-050
-18-012
-19-017
-21-050
-21-050
 
 152.221.111
 
@@ -3220,6 +3278,14 @@ Elément
 
 Décision
 
+Art. 10 al. 1, h
+Art. 10 al. 1, i
+Art. 10 al. 1, i
+Art. 10 al. 1, k
+Art. 10 al. 1, k
+Art. 10 al. 1, k
+Art. 10 al. 1, l
+Art. 10 al. 1, m
 Art. 10 al. 1, m
 Art. 10 al. 2
 Art. 10 al. 3
@@ -3234,9 +3300,13 @@ Art. 10a al. 2, c
 Art. 10a al. 2, d
 Art. 10a al. 2, e
 Art. 10a al. 3
+Art. 10a al. 3
 Art. 11
 Art. 11a
 Art. 11a al. 1
+Art. 11a al. 3, a1
+Art. 11a al. 3, d1
+Art. 11a al. 3, g
 Art. 11a al. 3, h
 Art. 11a al. 3, i
 Art. 11a al. 4
@@ -3252,20 +3322,16 @@ Art. 11b al. 1, g
 Art. 11b al. 1, h
 Art. 11b al. 1, i
 Art. 11b al. 1, i, 1.
-Art. 11b al. 1, i, 2.
-Art. 11b al. 1, k
-Art. 12 al. 1, b
-Art. 12 al. 1, c
-Art. 12 al. 1, c
-Art. 12 al. 1, c
-Art. 12 al. 1, c
-Art. 12 al. 1, d
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
 
 26.05.2021
+20.03.2019
+26.05.2021
+24.01.2018
+20.03.2019
+26.05.2021
+26.05.2021
+26.05.2021
+20.11.2024
 14.05.2008
 22.10.2003
 20.03.2019
@@ -3279,9 +3345,13 @@ Art. T2-1
 26.05.2021
 26.05.2021
 26.05.2021
+20.11.2024
 26.02.2003
 23.10.2019
 26.05.2021
+20.11.2024
+20.11.2024
+20.11.2024
 26.05.2021
 26.05.2021
 26.05.2021
@@ -3297,21 +3367,17 @@ Art. T2-1
 26.05.2021
 26.05.2021
 26.05.2021
-26.05.2021
-26.05.2021
-29.10.1997
-22.10.2003
-20.03.2019
-23.10.2019
-26.05.2021
-29.10.1997
-21.02.2001
-21.02.2001
-23.10.2019
-23.10.2019
 
 Entrée en vigueur
 01.07.2021
+01.05.2019
+01.07.2021
+01.03.2018
+01.05.2019
+01.07.2021
+01.07.2021
+01.07.2021
+01.01.2025
 01.08.2008
 01.01.2004
 01.05.2019
@@ -3325,9 +3391,13 @@ Entrée en vigueur
 01.07.2021
 01.07.2021
 01.07.2021
+01.01.2025
 01.05.2003
 01.01.2020
 01.07.2021
+01.01.2025
+01.01.2025
+01.01.2025
 01.07.2021
 01.07.2021
 01.07.2021
@@ -3343,24 +3413,20 @@ Entrée en vigueur
 01.07.2021
 01.07.2021
 01.07.2021
-01.07.2021
-01.07.2021
-01.01.1998
-01.01.2004
-01.05.2019
-01.01.2020
-01.07.2021
-01.01.1998
-01.05.2001
-01.05.2001
-01.01.2020
-01.01.2020
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 introduit
+introduit
+modifié
 abrogé
 modifié
 modifié
@@ -3374,13 +3440,19 @@ modifié
 modifié
 modifié
 introduit
+modifié
+abrogé
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
 abrogé
 introduit
 modifié
 modifié
-introduit
-abrogé
-introduit
 modifié
 modifié
 modifié
@@ -3389,23 +3461,17 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-introduit
-introduit
 introduit
 
 21-050
+19-017
+21-050
+18-012
+19-017
+21-050
+21-050
+21-050
+24-059
 08-60
 03-97
 19-017
@@ -3419,9 +3485,13 @@ introduit
 21-050
 21-050
 21-050
+24-059
 03-31
 19-059
 21-050
+24-059
+24-059
+24-059
 21-050
 21-050
 21-050
@@ -3437,18 +3507,6 @@ introduit
 21-050
 21-050
 21-050
-21-050
-21-050
-97-104
-03-97
-19-017
-19-059
-21-050
-97-104
-01-25
-01-25
-19-059
-19-059
 
 27
 
@@ -3458,6 +3516,18 @@ Elément
 
 Décision
 
+Art. 11b al. 1, i, 2.
+Art. 11b al. 1, k
+Art. 12 al. 1, b
+Art. 12 al. 1, c
+Art. 12 al. 1, c
+Art. 12 al. 1, c
+Art. 12 al. 1, c
+Art. 12 al. 1, d
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
 Titre T3
 Art. T3-1
 Annexe 1
@@ -3467,12 +3537,36 @@ Annexe 1
 
 26.05.2021
 26.05.2021
+29.10.1997
+22.10.2003
+20.03.2019
+23.10.2019
+26.05.2021
+29.10.1997
+21.02.2001
+21.02.2001
+23.10.2019
+23.10.2019
+26.05.2021
+26.05.2021
 08.11.2006
 20.03.2019
 23.10.2019
 26.05.2021
 
 Entrée en vigueur
+01.07.2021
+01.07.2021
+01.01.1998
+01.01.2004
+01.05.2019
+01.01.2020
+01.07.2021
+01.01.1998
+01.05.2001
+01.05.2001
+01.01.2020
+01.01.2020
 01.07.2021
 01.07.2021
 01.02.2007
@@ -3486,11 +3580,35 @@ Référence ROB
 
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
 
+21-050
+21-050
+97-104
+03-97
+19-017
+19-059
+21-050
+97-104
+01-25
+01-25
+19-059
+19-059
 21-050
 21-050
 07-8
