@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "310.11"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248319/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2778"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 310.11
 
 Finanzhaushaltsverordnung (Vo FHG)
-Vom 14. November 2017 (Stand 1. Januar 2024)
+Vom 14. November 2017 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841),
@@ -392,6 +392,61 @@ Der Regierungsrat regelt die Ausgestaltung der Leistungsaufträge in einem
 Konzept. *
 2
 Die Leistungsaufträge werden jährlich auf ihre Aktualität überprüft und bei Bedarf angepasst. *
+§ 25a * Festsetzung von Gebühren (§ 9 FHG)
+1
+Bei der Festsetzung der Gebühren ist zu berücksichtigen, dass der Gebührenertrag die gesamten Kosten des betreffenden Verwaltungszweigs nicht oder
+nur geringfügig übersteigen soll (Kostendeckungsprinzip).
+2
+Die zu berücksichtigenden Kosten eines Verwaltungszweigs bestehen aus:
+a.
+den geplanten laufenden Ausgaben;
+b.
+Aufwendungen für angemessene Rückstellungen, Abschreibungen und
+Reserven.
+3
+Sind die Kosten einer einzelnen Leistung nicht ermittelbar, so sind die Kosten
+des ganzen Verwaltungszweigs, maximal jedoch diejenigen des jeweiligen Profit-Centers gemäss AFP, massgebend.
+4
+Steht eine nach Abs. 1 festgesetzte Gebühr in einem offensichtlichen Missverhältnis zum objektiven Wert der Leistung, ist sie stattdessen nach diesem
+objektiven Wert festzusetzen (Äquivalenzprinzip).
+5
+Der Regierungsrat kann in den vom Gesetz vorgesehenen Fällen die Befreiungen und Ausnahmen von der Gebührenpflicht in der Verordnung regeln.
+6
+Die Gebühren fallen an die Staatskasse, sofern keine besondere gesetzliche
+Zweckbestimmung vorgesehen ist.
+§ 25b * Überprüfung von Gebühren (§ 9 FHG)
+1
+Die Dienststellen und die Landeskanzlei überprüfen die erhobenen Gebühren
+im Hinblick auf die Deckung der entsprechenden Kosten in folgender Periodizität:
+a.
+bei Gebühreneinnahmen von über CHF 1 Mio.:
+jährlich;
+b.
+bei Gebühreneinnahmen von über CHF 200'000.–: mindestens alle 2 Jahre;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+9
+
+310.11
+
+c.
+
+bei Gebühreneinnahmen von über CHF 20'000.–: mindestens alle 4 Jahre;
+d.
+bei Gebühreneinnahmen von unter CHF 20'000.– oder
+wenn die Gebührenhöhe nicht in der Kompetenz des
+Kantons Basel-Landschaft liegt:
+wird keine Überprüfung vorgegeben.
+2
+Liegen die Gebühreneinnahmen um mehr als 5 % über oder unter den
+Kosten des entsprechenden Verwaltungszweigs, melden die Dienststellen bzw.
+die Landeskanzlei dies der Direktionsvorsteherin oder dem Direktionsvorsteher
+bzw. der Landschreiberin oder dem Landschreiber.
+3
+Bleibt die Über- oder Unterdeckung nach Abs. 2 während 4 Jahren im Durchschnitt bestehen, sind die Gebühren innerhalb von 2 Jahren anzupassen. Ausgenommen bleiben Unterdeckungen im Sinne von § 25a Abs. 4.
 § 26
 Intern zu verrechnende Leistungen (§ 30 FHG)
 1
@@ -424,12 +479,14 @@ beim Leistungsbezug Wahlfreiheit bezüglich Menge, Qualität oder Preis
 der Leistung besteht;
 b.
 als Abrechnungsbasis für eine Refinanzierung lediglich die Finanzbuchhaltung zulässig ist;
-c. * die Leistung eine Spezialfinanzierung oder einen Fonds betrifft.
+*
+c.
+die Leistung eine Spezialfinanzierung oder einen Fonds betrifft.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
-9
+10
 
 310.11
 
@@ -484,9 +541,20 @@ Die Finanz- und Kirchendirektion bestimmt den kalkulatorischen Zinssatz.
 
 GS 2017.064
 
-10
+11
 
 310.11
+
+§ 30a * Voraussetzungen für Ausgaben (§ 33 FHG)
+1
+Für
+Bürgschaften
+und
+vergleichbare
+Eventualverbindlichkeiten
+(§ 32 Abs. 2 Bst. c FHG) sowie Einnahmenverzichte (§ 32 Abs. 2 Bst. d FHG)
+entfällt die Voraussetzung eines vorhandenen Budgetkredits gemäss
+§ 33 Abs. 1 Bst. b FHG.
 
 3 Ausgaben
 3.1 Allgemeine Bestimmungen
@@ -524,21 +592,20 @@ b.
 Kosten für den Unterhalt (Instandhaltung);
 c.
 Zinskosten;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+12
+
+310.11
+
 d.
 Abschreibungen;
 e.
 Rückbaukosten, soweit voraussehbar.
 2
 Die Folgekosten sind den zu erwartenden Erträgen gegenüberzustellen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-11
-
-310.11
-
 3.2 Ausgabenbewilligungen
 § 34
 Verfall (§ 37 Abs.1 FHG)
@@ -572,9 +639,7 @@ die Angabe der Übereinstimmung mit dem Aufgaben- und Finanzplan
 oder der Abweichung davon;
 k.
 die Wirtschaftlichkeitsrechnung;
-*
-l.
-die Risiken;
+l. * die Risiken;
 m. den Strategiebezug;
 n.
 den vorgesehenen Zeitpunkt der Inbetriebnahme und die voraussichtliche
@@ -584,28 +649,27 @@ Erhöhung der Ausgabenbewilligung (§ 39 Abs. 1 FHG)
 1
 Der Antrag auf Erhöhung einer Ausgabenbewilligung an den Landrat oder an
 den Regierungsrat enthält die Angaben analog zu § 35 Abs. 1 sowie den Erhöhungsbetrag und die Begründung für die Erhöhung.
-§ 37
-Teuerungsbedingte Mehrausgaben (§ 39 Abs. 3 FHG)
-1
-Für den Zeitraum zwischen der Berechnung der bewilligungspflichtigen Ausgabensumme und dem Eingehen der finanziellen Verpflichtung wird die Teuerung auf der Basis des Landesindexes der Konsumentenpreise, bei Bauvorhaben auf der Basis des Schweizerischen Baupreisindexes oder auf der Basis
-anderer relevanter Indices berechnet.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
-12
+13
 
 310.11
 
+§ 37
+Teuerungsbedingte Mehrausgaben (§ 39 Abs. 3 FHG)
+1
+Für den Zeitraum zwischen der Berechnung der bewilligungspflichtigen Ausgabensumme und dem Eingehen der finanziellen Verpflichtung wird die Teuerung auf der Basis des Landesindexes der Konsumentenpreise, bei Bauvorhaben auf der Basis des Schweizerischen Baupreisindexes oder auf der Basis
+anderer relevanter Indices berechnet.
+2
 Für den Zeitraum zwischen dem Eingehen der finanziellen Verpflichtung und
 der Abrechnung sind jene teuerungsbedingten Mehrausgaben massgebend, zu
 deren Übernahme sich der Kanton vertraglich verpflichtet hat.
 3
 Mehrausgaben aufgrund von Mehrwertsteuersatzänderungen sowie von
 Wechselkursänderungen sind den teuerungsbedingten Mehrausgaben gleichgestellt und bedürfen keiner Erhöhung der Ausgabenbewilligung. *
-2
-
 § 38
 
 Allgemeine Zuständigkeiten der Direktionen und der Landeskanzlei (§ 38 Abs. 3 FHG)
@@ -632,69 +696,14 @@ Besondere Zuständigkeiten der Direktionen und der Landeskanzlei (§ 38 Abs. 3 F
 1
 Die Finanz- und Kirchendirektion ist unabhängig von der Ausgabenhöhe zuständig für die Bewilligung der gebundenen Ausgaben:
 a. * an die Sozialversicherungsanstalt für den Vollzug von Sozialversicherungen;
-b. * für die Übernahme der Verlustscheine für die obligatorische Krankenpflegeversicherung;
+*
+b.
+für die Übernahme der Verlustscheine für die obligatorische Krankenpflegeversicherung;
 c. * für den eidgenössischen Finanzausgleich;
 d. * für die Beiträge an die Landeskirchen;
 e. * für die Weiterleitung der Kirchensteuern der juristischen Personen an die
 Landeskirchen;
-*
-f.
-aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen;
-g. * an die Gemeinden für die Vergütung für die Einschätzung der Unselbständigerwerbenden;
-h. * an die Gemeinden für ihren Anteil an den Gebühren, die infolge gewährter Fristerstreckung für die Einreichung der Steuererklärung erhoben werden;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-13
-
-310.11
-
-i. *
-
-für die von der Konferenz der Kantonalen Finanzdirektoren und Finanzdirektorinnen (FDK) beschlossenen Kostenbeiträge zur Finanzierung der
-Projekte der Schweizerischen Steuerkonferenz (SSK);
-*
-j.
-für den Anteil der Einwohnergemeinden an der direkten Bundessteuer;
-k. * für den Anteil der Landeskirchen an der direkten Bundessteuer;
-l. * an die Gemeinden für die Vergütung der Kosten in den Bereichen der Unterstützung bedürftiger Personen, der Unterstützung Asylsuchender sowie der Eingliederung bedürftiger Personen entsprechend den §§ 31, 32
-sowie 34 des Sozialhilfegesetzes (SHG) vom 21. Juni 20015);
-m. * für die Vergütung des Kantonsbeitrags an den ausgerichteten Mietzinsbeiträgen an die Gemeinden gemäss § 14 des Gesetzes über die Ausrichtung von Mietzinsbeiträgen vom 20. März 19976);
-n. * für die Kosten der IT-Telekommunikationsanschlüsse des Kantons;
-o. * für die Wartungs- und Lizenzgebühren sowie Supportleistungen für kantonale ICT-Infrastruktur und ICT-Basisapplikationen.
-2
-Die Volkswirtschafts- und Gesundheitsdirektion ist unabhängig von der Ausgabenhöhe zuständig für die Bewilligung der gebundenen Ausgaben für:
-a. * die Investitionsbeiträge für Alters- und Pflegeheime;
-b. * die stationären Aufenthalte in Spitälern und Kliniken;
-c. * den Kantonsbeitrag an das SECO für Arbeitsvermittlung und arbeitsmarktliche Massnahmen;
-d. * die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung;
-e. * Kantonsbeiträge, Investitionskredite und Betriebshilfedarlehen in Kompetenz der Investitionshilfekommission gemäss § 4 der Verordnung über die
-Investitionshilfen in der Landwirtschaft vom 26. Januar 19997);
-f. * sämtliche im Rahmen des Vollzugs des Gesetzes über die Erhebung einer Gasttaxe (Gasttaxengesetz) vom 29. November 20128) anfallenden
-Ausgaben.
-3
-Die Bau- und Umweltschutzdirektion ist unabhängig von der Ausgabenhöhe
-zuständig für die Bewilligung der gebundenen Ausgaben für:
-a. * die Gebäudeversicherungsprämien;
-b. * die Beiträge für die Verbundabonnemente;
-c. * die FABI-Pauschale;
-d. * die Abgeltung der grenzüberschreitenden öV-Kosten;
-e. * die Rückerstattungen an Gemeinden aufgrund von Entschädigungen von
-Planungsnachteilen gemäss Gesetz über die Abgeltung von Planungsmehrwerten vom 27. September 20189).
-5)
-6)
-7)
-8)
-9)
-
-SGS 850
-SGS 844
-SGS 514.11
-SGS 548
-SGS 404
-
+f. * aufgrund von gesetzlichen und vertraglichen Versicherungsverhältnissen;
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
@@ -703,6 +712,69 @@ GS 2017.064
 
 310.11
 
+g. *
+
+an die Gemeinden für die Vergütung für die Einschätzung der Unselbständigerwerbenden;
+h. * an die Gemeinden für ihren Anteil an den Gebühren, die infolge gewährter Fristerstreckung für die Einreichung der Steuererklärung erhoben werden;
+*
+i.
+für die von der Konferenz der Kantonalen Finanzdirektoren und Finanzdirektorinnen (FDK) beschlossenen Kostenbeiträge zur Finanzierung der
+Projekte der Schweizerischen Steuerkonferenz (SSK);
+j. * für den Anteil der Einwohnergemeinden an der direkten Bundessteuer;
+k. * für den Anteil der Landeskirchen an der direkten Bundessteuer;
+l. * an die Gemeinden für die Vergütung der Kosten in den Bereichen der Unterstützung bedürftiger Personen, der Unterstützung Asylsuchender sowie der Eingliederung bedürftiger Personen entsprechend den §§ 31, 32
+sowie 34 des Sozialhilfegesetzes (SHG) vom 21. Juni 20015);
+m. * für die Vergütung des Kantonsbeitrags an den ausgerichteten Mietzinsbeiträgen an die Gemeinden gemäss § 14 des Gesetzes über die Ausrichtung von Mietzinsbeiträgen vom 20. März 19976);
+*
+n.
+für die Kosten der IT-Telekommunikationsanschlüsse des Kantons;
+o. * für die Wartungs- und Lizenzgebühren sowie Supportleistungen für kantonale ICT-Infrastruktur und ICT-Basisapplikationen.
+2
+Die Volkswirtschafts- und Gesundheitsdirektion ist unabhängig von der Ausgabenhöhe zuständig für die Bewilligung der gebundenen Ausgaben für:
+a. * …
+b. * die stationären Aufenthalte in Spitälern und Kliniken;
+c. * den Kantonsbeitrag an das SECO für Arbeitsvermittlung und arbeitsmarktliche Massnahmen;
+*
+d.
+die Revier- und Pflegebeiträge gemäss der kantonalen Waldgesetzgebung;
+*
+e.
+Kantonsbeiträge, Investitionskredite und Betriebshilfedarlehen in Kompetenz der Investitionshilfekommission gemäss § 4 der Verordnung über die
+Investitionshilfen in der Landwirtschaft vom 26. Januar 19997);
+f. * sämtliche im Rahmen des Vollzugs des Gesetzes über die Erhebung einer Gasttaxe (Gasttaxengesetz) vom 29. November 20128) anfallenden
+Ausgaben.
+3
+Die Bau- und Umweltschutzdirektion ist unabhängig von der Ausgabenhöhe
+zuständig für die Bewilligung der gebundenen Ausgaben für:
+a. * die Gebäudeversicherungsprämien;
+b. * die Beiträge für die Verbundabonnemente;
+5)
+6)
+7)
+8)
+
+SGS 850
+SGS 844
+SGS 514.11
+SGS 548
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+15
+
+310.11
+
+c. *
+d. *
+e. *
+
+die FABI-Pauschale;
+die Abgeltung der grenzüberschreitenden öV-Kosten;
+die Rückerstattungen an Gemeinden aufgrund von Entschädigungen von
+Planungsnachteilen gemäss Gesetz über die Abgeltung von Planungsmehrwerten vom 27. September 20189).
+4
 Die Sicherheitsdirektion ist unabhängig von der Ausgabenhöhe zuständig für
 die Bewilligung der gebundenen Ausgaben für:
 a. * den straf- und jugendstrafrechtlichen Massnahmenvollzug;
@@ -722,8 +794,6 @@ f. * die bedarfsabhängigen Leistungen der Behinderten- und Jugendhilfe;
 g. * die bedarfsabhängigen Leistungen der Speziellen Förderung an einer Privatschule, der integrativen oder separativen Sonderschulung und der
 heilpädagogischen Früherziehung gemäss der Verordnung über die
 Spezielle Förderung, die Sonderschulung und die heilpädagogische Früherziehung (Vo SoPä) vom 22. Juni 202110).
-4
-
 § 40
 Verwaltungsinterne Ausgabenbewilligungen (§ 38 Abs. 3 FHG)
 1
@@ -741,7 +811,19 @@ a.
 Ausgaben gemäss § 39 nach Massgabe des direktionsinternen Reglements gemäss § 48 Abs. 2 Bst. a;
 b.
 Personalausgaben;
+9) SGS 404
+10) SGS 640.71
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+16
+
+310.11
+
 c.
+
 Ausgaben für Kosten aufgrund von Rechtsentscheiden und -vergleichen
 sowie für alle damit verbundenen Kosten;
 d. * Ausgaben bis CHF 20‘000.– pro Geschäftsfall;
@@ -749,27 +831,14 @@ e.
 Ausgaben für Energiekosten;
 f.
 Ausgaben für Steuern, Gebühren und Zinsen;
-10) SGS 640.71
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-15
-
-310.11
-
 g.
-
 Ausgaben für die Bewirtschaftung der flüssigen Mittel und der Finanzverbindlichkeiten;
 h.
 Ausgaben für das Betriebs- und Verbrauchsmaterial;
 i. * Ausgaben für Porti;
 j. * Ausgaben für interkantonale Konferenzen;
 k. * Ausgaben für die Bewältigung von Katastrophen, Notlagen oder schweren Mangellagen;
-*
-l.
-Ausgaben für die Bewältigung von akut drohenden oder eingetretenen Ereignissen, die Personen oder Tiere an Leben oder Gesundheit gefährden
+l. * Ausgaben für die Bewältigung von akut drohenden oder eingetretenen Ereignissen, die Personen oder Tiere an Leben oder Gesundheit gefährden
 oder die Schäden an der Umwelt bewirken.
 2
 Sie erfolgt bei Gebühren und Zinsen für die Bewirtschaftung der flüssigen Mittel und der Finanzverbindlichkeiten in den zugrundeliegenden Verträgen inklusive deren allgemeiner Geschäftsbedingungen.
@@ -793,6 +862,15 @@ Ausgabenbewilligung in einzelne Teile.
 Die Landeskanzlei entscheidet bei erteilten Rahmenausgabenbewilligungen
 für die Beteiligung des Kantons an der Neuen Regionalpolitik des Bundes und
 an der Europäischen territorialen Zusammenarbeit (Interreg) über die Aufteilung der Ausgabenbewilligung in einzelne Teile bis maximal CHF 300'000.–. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+17
+
+310.11
+
 § 44
 Abrechnungen, Fristen (§ 41 Abs. 2-4 FHG)
 1
@@ -802,21 +880,12 @@ Vorhabens dem Landrat vorzulegen. *
 …*
 3
 Die Abrechnungen über die vom Regierungsrat bewilligten einmaligen Ausgaben sind ihm innert 1 Jahr seit Abschluss des Vorhabens vorzulegen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-16
-
-310.11
-
+4
 Keiner Abrechnung bedürfen:
 a. * bewilligte wiederkehrende Ausgaben;
 b. * bewilligte gebundene Ausgaben;
 c. * Umwandlungen von Finanz- in Verwaltungsvermögen;
 d. * Einnahmenverzichte.
-4
-
 § 45
 Abrechnungen, Inhalt (§ 41 Abs. 2-4 FHG)
 1
@@ -845,6 +914,14 @@ Die kantonalen Behörden gemäss § 2 Abs. 2 Bst. c–h FHG stellen der Bauund U
 ihr gesetzten Frist zu.
 3
 Sie unterbreiten dem Regierungsrat Sammelabrechnungen über die Ausgaben, die in ihrem Bereich vom Regierungsrat bewilligt worden sind. Die Finanzund Kirchendirektion regelt die zeitliche Koordination.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+18
+
+310.11
+
 § 47
 
 Überprüfung von bewilligten wiederkehrenden Ausgaben
@@ -854,18 +931,9 @@ Vom Landrat und vom Regierungsrat bewilligte wiederkehrende Ausgaben
 sind mindestens alle 4 Jahre zu überprüfen. *
 2
 Über das Ergebnis der Überprüfung ist dem Regierungsrat Bericht zu erstatten. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-17
-
-310.11
-
+3
 Im Rahmen der Berichterstattung kann der Regierungsrat auf Antrag der zuständigen Direktion einen Verzicht zukünftiger Überprüfungen beschliessen.
 Entsprechende Anträge sind zu begründen. *
-3
-
 § 48
 Reglemente (§ 38 Abs. 3 FHG)
 1
@@ -906,12 +974,11 @@ bei Mietlösungen anhand des Ergebnisses von Vergleichen mit Kaufoder anderen Fi
 4
 Erweist sich die Anwendung eines der Elemente gemäss Abs. 3 als nicht
 sinnvoll, kann darauf verzichtet werden. Der Verzicht ist zu begründen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
-18
+19
 
 310.11
 
@@ -963,7 +1030,7 @@ marktüblicher Rendite.
 
 GS 2017.064
 
-19
+20
 
 310.11
 
@@ -1020,7 +1087,7 @@ Sie bestimmt die zulässigen Bank- und Postcheckkonten.
 
 GS 2017.064
 
-20
+21
 
 310.11
 
@@ -1074,7 +1141,7 @@ Gesamthöhen der Gutschriften und Belastungen auf den Zahlungsverkehrskonten.
 
 GS 2017.064
 
-21
+22
 
 310.11
 
@@ -1131,7 +1198,7 @@ Der Baurechtszinsbetrag ist auf der Basis von 100 % des marktüblichen Verkehrsw
 
 GS 2017.064
 
-22
+23
 
 310.11
 
@@ -1164,12 +1231,12 @@ Wohnbauförderung (WBFG) vom 30. März 202316);
 e. * Wirtschaftsförderungsfonds gemäss Gesetz zur Förderung der Standortqualität (Standortförderungsgesetz) vom 19. April 200717);
 f.
 Fischhegefonds gemäss Fischereigesetz vom 11. Februar 199918);
-g.
-Tierseuchenkasse gemäss Landwirtschaftsgesetz Basel-Landschaft (LG
-BL) vom 8. Januar 199819);
+g. * …
 h. * Schutzplatzfonds gemäss Verordnung zum Bevölkerungsschutzgesetz im
-Kanton Basel-Landschaft (Vo BSG BL) vom 24. August 200420);
-i. * Gasttaxe gemäss Gesetz über die Erhebung einer Gasttaxe (Gasttaxengesetz) vom 29. November 201221).
+Kanton Basel-Landschaft (Vo BSG BL) vom 24. August 200419);
+*
+i.
+Gasttaxe gemäss Gesetz über die Erhebung einer Gasttaxe (Gasttaxengesetz) vom 29. November 201220).
 
 12) LRB Nr. 1049
 13) LRB Nr. 1300
@@ -1178,9 +1245,8 @@ i. * Gasttaxe gemäss Gesetz über die Erhebung einer Gasttaxe (Gasttaxengesetz)
 16) SGS 842
 17) SGS 501
 18) SGS 530
-19) SGS 510
-20) SGS 731.11
-21) SGS 548
+19) SGS 731.11
+20) SGS 548
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1188,10 +1254,10 @@ GS 2017.064
 
 310.11
 
-23
+24
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1587,8 +1653,8 @@ GS 2017.064
 
 310.11
 
-24
-Beschluss
+25
+Beschlussdatum
 
 Inkraft seit
 
@@ -2014,8 +2080,8 @@ GS 2017.064
 
 310.11
 
-25
-Beschluss
+26
+Beschlussdatum
 
 Inkraft seit
 
@@ -2441,8 +2507,8 @@ GS 2017.064
 
 310.11
 
-26
-Beschluss
+27
+Beschlussdatum
 
 Inkraft seit
 
@@ -2868,8 +2934,8 @@ GS 2017.064
 
 310.11
 
-27
-Beschluss
+28
+Beschlussdatum
 
 Inkraft seit
 
@@ -2899,18 +2965,98 @@ Inhalt geändert
 
 GS 2023.083
 
+12.12.2023
+
+01.01.2025
+
+§ 67 Abs. 1, Bst. g.
+
+aufgehoben
+
+GS 2023.087
+
+12.12.2023
+
+01.01.2025
+
+Anhang I
+
+Inhalt geändert
+
+GS 2023.087
+
+17.12.2024
+
+01.01.2025
+
+Anhang V
+
+Inhalt geändert
+
+GS 2024.076
+
+17.12.2024
+
+01.01.2025
+
+§ 25a
+
+eingefügt
+
+GS 2024.077
+
+17.12.2024
+
+01.01.2025
+
+§ 25b
+
+eingefügt
+
+GS 2024.077
+
+17.12.2024
+
+01.01.2025
+
+§ 30a
+
+eingefügt
+
+GS 2024.077
+
+17.12.2024
+
+01.01.2025
+
+§ 39 Abs. 2, Bst. a.
+
+aufgehoben
+
+GS 2024.077
+
+17.12.2024
+
+01.01.2025
+
+Anhang I
+
+Inhalt geändert
+
+GS 2024.077
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.064
 
 310.11
 
-28
+29
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3258,6 +3404,26 @@ eingefügt
 
 GS 2020.013
 
+§ 25a
+
+17.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.077
+
+§ 25b
+
+17.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.077
+
 § 27 Abs. 2, Bst. c.
 
 18.12.2018
@@ -3277,6 +3443,23 @@ GS 2018.084
 Titel geändert
 
 GS 2020.092
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+30
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 28
 
@@ -3298,23 +3481,6 @@ geändert
 
 GS 2018.084
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-310.11
-
-29
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 28 Abs. 3
 
 28.06.2022
@@ -3324,6 +3490,16 @@ Publiziert mit
 geändert
 
 GS 2022.067
+
+§ 30a
+
+17.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.077
 
 § 32a
 
@@ -3625,6 +3801,16 @@ geändert
 
 GS 2023.083
 
+§ 39 Abs. 2, Bst. a.
+
+17.12.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024.077
+
 § 39 Abs. 2, Bst. b.
 
 05.12.2023
@@ -3676,473 +3862,6 @@ geändert
 GS 2019.071
 
 § 39 Abs. 2, Bst. d.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 2, Bst. e.
-
-03.12.2019
-
-01.01.2020
-
-eingefügt
-
-GS 2019.071
-
-§ 39 Abs. 2, Bst. e.
-
-28.06.2022
-
-01.07.2022
-
-geändert
-
-GS 2022.067
-
-§ 39 Abs. 2, Bst. e.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 2, Bst. f.
-
-05.12.2023
-
-01.01.2024
-
-eingefügt
-
-GS 2023.083
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-310.11
-
-30
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 39 Abs. 3, Bst. a.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 3, Bst. b.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 3, Bst. c.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 3, Bst. d.
-
-03.12.2019
-
-01.01.2020
-
-geändert
-
-GS 2019.071
-
-§ 39 Abs. 3, Bst. d.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 3, Bst. e.
-
-03.12.2019
-
-01.01.2020
-
-eingefügt
-
-GS 2019.071
-
-§ 39 Abs. 3, Bst. e.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 4, Bst. a.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 4, Bst. b.
-
-18.12.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.084
-
-§ 39 Abs. 4, Bst. b.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 4, Bst. c.
-
-18.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.084
-
-§ 39 Abs. 5, Bst. a.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 5, Bst. b.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 5, Bst. c.
-
-17.11.2020
-
-01.01.2021
-
-geändert
-
-GS 2020.092
-
-§ 39 Abs. 5, Bst. c.
-
-28.06.2022
-
-01.07.2022
-
-geändert
-
-GS 2022.067
-
-§ 39 Abs. 5, Bst. e.
-
-18.12.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.084
-
-§ 39 Abs. 5, Bst. e.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 5, Bst. f.
-
-18.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.084
-
-§ 39 Abs. 5, Bst. f.
-
-01.12.2020
-
-01.01.2021
-
-geändert
-
-GS 2020.103
-
-§ 39 Abs. 5, Bst. f.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 39 Abs. 5, Bst. g.
-
-01.12.2020
-
-01.01.2021
-
-eingefügt
-
-GS 2020.103
-
-§ 39 Abs. 5, Bst. g.
-
-22.06.2021
-
-01.08.2021
-
-geändert
-
-GS 2021.058
-
-§ 39 Abs. 5, Bst. g.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 40 Abs. 2
-
-18.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.084
-
-§ 41 Abs. 1, Bst. d.
-
-18.12.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.084
-
-§ 41 Abs. 1, Bst. i.
-
-18.12.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.084
-
-§ 41 Abs. 1, Bst. j.
-
-18.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.084
-
-§ 41 Abs. 1, Bst. k.
-
-18.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.084
-
-§ 41 Abs. 1, Bst. l.
-
-18.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.084
-
-§ 43
-
-01.12.2020
-
-01.01.2021
-
-Titel geändert
-
-GS 2020.103
-
-§ 43 Abs. 2
-
-01.12.2020
-
-01.01.2021
-
-eingefügt
-
-GS 2020.103
-
-§ 44 Abs. 1
-
-18.12.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.084
-
-§ 44 Abs. 2
-
-18.12.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.084
-
-§ 44 Abs. 4, Bst. a.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 44 Abs. 4, Bst. b.
-
-18.12.2018
-
-01.01.2019
-
-geändert
-
-GS 2018.084
-
-§ 44 Abs. 4, Bst. b.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 44 Abs. 4, Bst. c.
-
-18.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.084
-
-§ 44 Abs. 4, Bst. c.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 44 Abs. 4, Bst. d.
-
-05.12.2023
-
-01.01.2024
-
-eingefügt
-
-GS 2023.083
-
-§ 45 Abs. 1, Bst. a.
-
-05.12.2023
-
-01.01.2024
-
-geändert
-
-GS 2023.083
-
-§ 45 Abs. 1, Bst. b.
 
 05.12.2023
 
@@ -4161,13 +3880,480 @@ GS 2017.064
 31
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 39 Abs. 2, Bst. e.
+
+03.12.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.071
+
+§ 39 Abs. 2, Bst. e.
+
+28.06.2022
+
+01.07.2022
+
+geändert
+
+GS 2022.067
+
+§ 39 Abs. 2, Bst. e.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 2, Bst. f.
+
+05.12.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.083
+
+§ 39 Abs. 3, Bst. a.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 3, Bst. b.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 3, Bst. c.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 3, Bst. d.
+
+03.12.2019
+
+01.01.2020
+
+geändert
+
+GS 2019.071
+
+§ 39 Abs. 3, Bst. d.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 3, Bst. e.
+
+03.12.2019
+
+01.01.2020
+
+eingefügt
+
+GS 2019.071
+
+§ 39 Abs. 3, Bst. e.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 4, Bst. a.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 4, Bst. b.
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.084
+
+§ 39 Abs. 4, Bst. b.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 4, Bst. c.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.084
+
+§ 39 Abs. 5, Bst. a.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 5, Bst. b.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 5, Bst. c.
+
+17.11.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.092
+
+§ 39 Abs. 5, Bst. c.
+
+28.06.2022
+
+01.07.2022
+
+geändert
+
+GS 2022.067
+
+§ 39 Abs. 5, Bst. e.
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.084
+
+§ 39 Abs. 5, Bst. e.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 5, Bst. f.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.084
+
+§ 39 Abs. 5, Bst. f.
+
+01.12.2020
+
+01.01.2021
+
+geändert
+
+GS 2020.103
+
+§ 39 Abs. 5, Bst. f.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 39 Abs. 5, Bst. g.
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.103
+
+§ 39 Abs. 5, Bst. g.
+
+22.06.2021
+
+01.08.2021
+
+geändert
+
+GS 2021.058
+
+§ 39 Abs. 5, Bst. g.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 40 Abs. 2
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.084
+
+§ 41 Abs. 1, Bst. d.
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.084
+
+§ 41 Abs. 1, Bst. i.
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.084
+
+§ 41 Abs. 1, Bst. j.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.084
+
+§ 41 Abs. 1, Bst. k.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.084
+
+§ 41 Abs. 1, Bst. l.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.084
+
+§ 43
+
+01.12.2020
+
+01.01.2021
+
+Titel geändert
+
+GS 2020.103
+
+§ 43 Abs. 2
+
+01.12.2020
+
+01.01.2021
+
+eingefügt
+
+GS 2020.103
+
+§ 44 Abs. 1
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.084
+
+§ 44 Abs. 2
+
+18.12.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.084
+
+§ 44 Abs. 4, Bst. a.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 44 Abs. 4, Bst. b.
+
+18.12.2018
+
+01.01.2019
+
+geändert
+
+GS 2018.084
+
+§ 44 Abs. 4, Bst. b.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 44 Abs. 4, Bst. c.
+
+18.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.084
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+32
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 44 Abs. 4, Bst. c.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 44 Abs. 4, Bst. d.
+
+05.12.2023
+
+01.01.2024
+
+eingefügt
+
+GS 2023.083
+
+§ 45 Abs. 1, Bst. a.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
+
+§ 45 Abs. 1, Bst. b.
+
+05.12.2023
+
+01.01.2024
+
+geändert
+
+GS 2023.083
 
 § 45 Abs. 1, Bst. c.
 
@@ -4439,6 +4625,16 @@ geändert
 
 GS 2023.083
 
+§ 67 Abs. 1, Bst. g.
+
+12.12.2023
+
+01.01.2025
+
+aufgehoben
+
+GS 2023.087
+
 § 67 Abs. 1, Bst. h.
 
 05.12.2023
@@ -4519,6 +4715,43 @@ Inhalt geändert
 
 GS 2023.083
 
+Anhang I
+
+12.12.2023
+
+01.01.2025
+
+Inhalt geändert
+
+GS 2023.087
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2017.064
+
+310.11
+
+33
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Anhang I
+
+17.12.2024
+
+01.01.2025
+
+Inhalt geändert
+
+GS 2024.077
+
 Anhang II
 
 03.12.2019
@@ -4579,23 +4812,6 @@ Name und Inhalt geändert
 
 GS 2019.071
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2017.064
-
-310.11
-
-32
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 Anhang V
 
 01.12.2020
@@ -4605,6 +4821,16 @@ Anhang V
 Name und Inhalt geändert
 
 GS 2020.103
+
+Anhang V
+
+17.12.2024
+
+01.01.2025
+
+Inhalt geändert
+
+GS 2024.076
 
 Anhang VI
 
@@ -4620,9 +4846,7 @@ GS 2020.103
 
 GS 2017.064
 
-1
-
-Anhang I zu SGS 310.11, Stand 01.01.2024
+Anhang I zu SGS 310.11, Stand 01.01.2025
 
 Anhang I:
 
@@ -4631,9 +4855,9 @@ Kleinere Organisationseinheiten und Spezialfinanzierungen (§ 14)
 
 Finanz- und Kirchendirektion:
 a.
-
 b.
 c.
+
 2
 
 Volkswirtschafts- und Gesundheitsdirektion:
@@ -4642,41 +4866,41 @@ a.
 b.
 
 c.
-
+d.
 3
 
 Generalsekretariat:
-1. Gleichstellung für Frauen und Männer Kanton Basel-Landschaft.
+1. Gleichstellung BL.
 Finanzverwaltung
 Steuerverwaltung:
 1. Kantonale Steuern.
 Amt für Industrie, Gewerbe und Arbeit:
 1. Fonds zur Förderung des Wohnungsbaus (neurechtlich: Spezialfinanzierung);
 2. Abteilung öffentliche Arbeitslosenkasse;
-3. Arbeitsvermittlung, Logistik arbeitsmarktliche Massnahmen, Amtsstelle AVIG;
-4. Gasttaxe (neurechtlich: Spezialfinanzierung).
+3. Arbeitsvermittlung, Logistik arbeitsmarktliche Massnahmen, Amtsstelle AVIG.
+4. aufgehoben
 Amt für Wald beider Basel:
 1. Fischhegefonds (neurechtlich: Spezialfinanzierung);
-2. Vorteilsausgleich Wald (Spezialfinanzierung).
+2. Vorteilsausgleich Wald (neurechtlich: Spezialfinanzierung).
 Amt für Lebensmittelsicherheit und Veterinärwesen:
-1. Tierseuchenkasse (neurechtlich: Spezialfinanzierung).
+1. aufgehoben
+Standortförderung:
+1. Gasttaxe (neurechtlich: Spezialfinanzierung).
 
 Bau- und Umweltschutzdirektion:
 a.
 b.
 
+c.
+
 Generalsekretariat
 Tiefbauamt:
 1. Strassen, Wasserbau, Öffentlicher Verkehr;
 2. Fahrzeugwesen.
-
+Hochbauamt:
 1/2
 
-2
-
-Anhang I zu SGS 310.11, Stand 01.01.2024
-
-c.
+Anhang I zu SGS 310.11, Stand 01.01.2025
 
 d.
 
@@ -4688,16 +4912,15 @@ a.
 
 5
 
-Hochbauamt:
 1. Fonds Campus FHNW (neurechtlich: Spezialfinanzierung).
 Amt für Raumplanung:
-1. Kantonale Denkmalpflege;
+1. aufgehoben
 2. Spezialfinanzierung Planungsmehrwertabgabe;
 3. Abteilung öffentlicher Verkehr.
 Amt für Umweltschutz und Energie:
 1. Spezialfinanzierung Wasser.
 Amt für Militär und Bevölkerungsschutz:
-1. Spezialfinanzierung Schutzplatz
+1. Spezialfinanzierung Schutzplatz.
 
 Bildungs-, Kultur- und Sportdirektion:
 a.
@@ -4716,7 +4939,7 @@ BMH Berufsbildung, Mittelschulen und Hochschulen:
 3. Gymnasien;
 4. Berufsfachschulen.
 Amt für Volksschulen:
-1. Kindergärten, Primar- und Musikschulen
+1. Kindergärten, Primar- und Musikschulen;
 2. Sekundarschulen;
 3. Sonderschulung.
 
@@ -4773,7 +4996,10 @@ Sportamt:
 
 1/1
 
-Anhang III: Leistungskatalog der direktionsübergreifenden internen Verrechnungen (Kosten-Leistungsrechnung) (§ 26 Abs. 2)
+Anhang III zu SGS 310.11, Stand 01.01.2021
+
+Anhang III: Leistungskatalog der direktionsübergreifenden internen Verrechnungen
+(Kosten-Leistungsrechnung) (§ 26 Abs. 2)
 Leistung
 
 Fahrzeugwesen
@@ -4933,11 +5159,17 @@ FKD
 
 2310
 
-Anhang IV: Leistungskatalog der direktionsübergreifenden internen Fakturen
-(Finanzbuchhaltung) (§ 26 Abs. 2)
+1/1
+
+Anhang IV zu SGS 310.11, Stand 01.01.2020
+
+Anhang IV: Leistungskatalog der direktionsübergreifenden internen Fakturen (Finanzbuchhaltung) (§ 26 Abs. 2)
 Leistung
 
 Ersteller
+
+Bezüger
+
 Direktion
 
 Profitcenter
@@ -5005,7 +5237,6 @@ BUD
 
 2304
 
-Bezüger
 Direktion
 
 Profitcenter
@@ -5014,7 +5245,11 @@ VGD
 
 2202-2203
 
-Anhang V: Organisationseinheiten (Profit-Center) mit Vollkostenmodell
+1/1
+
+Anhang V zu SGS 310.11, Stand 01.01.2025
+
+Anhang V: Organisationseinheiten (Profitcenter) mit Vollkostenmodell
 (§ 29 Abs. 3)
 
 Bau- und Umweltschutzdirektion:
@@ -5037,7 +5272,7 @@ Generalsekretariat,
 b.
 Polizei Basel-Landschaft,
 c.
-Amt für Migration und Bürgerrecht,
+Amt für Migration, Integration und Bürgerrecht,
 d.
 Motorfahrzeugkontrolle,
 e.
@@ -5048,35 +5283,9 @@ g.
 Amt für Militär und Bevölkerungsschutz.
 2
 
-Anteil FKD
+1/1
 
-Anteil VGD
-
-Anteil BUD
-
-Anteil SID
-
-Anteil BKSD
-
-Gerichte
-
-Anteil an Overhead
-
-Regierungsrat
-Landeskanzlei
-Staatsarchiv
-Ombudsman
-ZI
-Statistisches Amt
-Finanzverwaltung
-
-100%
-100%
-50%
-100%
-85%
-33%
-60%
+Anhang VI zu SGS 310.11, Stand 01.01.2021
 
 0.0%
 16.7%
@@ -5118,30 +5327,6 @@ Finanzverwaltung
 20.0%
 14.3%
 
-20.0%
-16.7%
-14.3%
-40.9%
-16.8%
-20.0%
-14.3%
-
-0.0%
-0.0%
-14.3%
-2.6%
-3.6%
-0.0%
-14.3%
-
-100.0%
-100.0%
-100.0%
-100.0%
-100.0%
-100.0%
-100.0%
-
 P21020
 P2004
 P2104
@@ -5178,6 +5363,118 @@ Aufsichtsstelle Datenschutz
 12.8%
 16.7%
 
+100%
+
+14.3%
+
+14.3%
+
+14.3%
+
+in P2104 Allg. Verwaltungskosten 100%
+Zwischentotal
+100%
+Anteil Konzerngemeinkosten
+Umlageschlüssel der
+KGK
+
+0.0%
+95.1%
+
+20.0%
+203.9%
+
+7.3%
+7.3%
+
+P2006
+
+Verteilung auf….
+
+100%
+100%
+50%
+100%
+85%
+33%
+60%
+
+Anteil an Overhead
+
+Regierungsrat
+Landeskanzlei
+Staatsarchiv
+Ombudsman
+ZI
+Statistisches Amt
+Finanzverwaltung
+
+Gerichte
+
+P2001
+P2002
+P2003
+P2005
+P2108
+P2105
+P2102
+
+Anteil BKSD
+
+Anteil SID
+
+Anteil BUD
+
+Anteil VGD
+
+Anteil FKD
+
+Anteil Kant. Behörden
+
+Anteil an Overhead
+
+Bezeichnung PC
+
+Profitcenter (PC)
+
+Anhang VI: Umlageschlüssel für Konzerngemeinkosten (§ 30 Abs. 3)
+
+20.0%
+16.7%
+14.3%
+40.9%
+16.8%
+20.0%
+14.3%
+
+0.0%
+0.0%
+14.3%
+2.6%
+3.6%
+0.0%
+14.3%
+
+100.0%
+100.0%
+100.0%
+100.0%
+100.0%
+100.0%
+100.0%
+
+5 Direktionen
+Direktionen und KB
+Direktionen, KB, Gerichte
+alle MA mit Gerichte
+alle MA ohne Lehrpersonen
+5 Direktionen
+Direktionen, KB, Gerichte
+Aufwand und Investitionsausgaben
+Direktionen, KB, Gerichte
+alle MA mit Gerichte
+Direktionen und KB
+
 8.0%
 14.3%
 25.5%
@@ -5198,14 +5495,6 @@ Aufsichtsstelle Datenschutz
 100.0%
 100.0%
 
-100%
-
-14.3%
-
-14.3%
-
-14.3%
-
 14.3%
 
 14.3%
@@ -5213,19 +5502,6 @@ Aufsichtsstelle Datenschutz
 14.3%
 
 14.3% 100.0% Direktionen, KB, Gerichte
-
-in P2104 Allg. Verwaltungskosten 100%
-Zwischentotal
-100%
-Anteil Konzerngemeinkosten
-Umlageschlüssel der
-KGK
-
-0.0%
-95.1%
-
-20.0%
-203.9%
 
 20.0%
 198.5%
@@ -5242,8 +5518,6 @@ KGK
 0.0% 100.0% 5 Direktionen
 67.1% 1300.0%
 
-7.3%
-
 15.7%
 
 15.3%
@@ -5255,8 +5529,6 @@ KGK
 21.8%
 
 5.2% 100.0%
-
-7.3%
 
 15.7%
 
@@ -5270,38 +5542,6 @@ KGK
 
 5.2%
 
-P2006
-
 100.0%
 
-Verteilung auf….
-
-Anteil Kant. Behörden
-
-P2001
-P2002
-P2003
-P2005
-P2108
-P2105
-P2102
-
-Profitcenter (PC)
-
-Anteil an Overhead
-
-Bezeichnung PC
-
-Anhang VI: Umlageschlüssel für Konzerngemeinkosten (§ 30 Absatz 3)
-
-5 Direktionen
-Direktionen und KB
-Direktionen, KB, Gerichte
-alle MA mit Gerichte
-alle MA ohne Lehrpersonen
-5 Direktionen
-Direktionen, KB, Gerichte
-Aufwand und Investitionsausgaben
-Direktionen, KB, Gerichte
-alle MA mit Gerichte
-Direktionen und KB
+1/1
