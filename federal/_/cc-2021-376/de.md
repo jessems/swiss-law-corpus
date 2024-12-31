@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/376"
 title: "Verordnung vom 11. Juni 2021 über Überbrückungsleistungen für ältere Arbeitslose (ÜLV)"
 short: "ÜLV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-376-20240101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2021-376-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Überbrückungsleistungen für ältere Arbeitslose
 
 (ÜLV)
 
-vom 11. Juni 2021 (Stand am 1. Januar 2024)
+vom 11. Juni 2021 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -25,7 +25,7 @@ verordnet:
 
 # 1. Kapitel: Anspruch auf Überbrückungsleistungen
 
-###### Art. 1 Prüfung des Anspruchs auf Ergänzungsleistungen auf den Zeitpunkt des Erreichens des Referenzalters hin (Art. 3 Abs. 1 Bst. b ÜLG) [^3]
+###### Art. 1 Prüfung des Anspruchs auf Ergänzungsleistungen auf den Zeitpunkt des Erreichens des Referenzalters hin (Art. 3 Abs. 1 Bst. b ÜLG)[^3]
 
 <sup>1</sup> Die Durchführungsstellen prüfen von Amtes wegen, ob bei einer Person, die Überbrückungsleistungen bezieht, auf den Zeitpunkt des Erreichens des Referenzalters nach Artikel 21 Absatz 1 des Bundesgesetzes vom 20. Dezember 1946[^4] über die Alters- und Hinterlassenenversicherung hin ein Anspruch auf Ergänzungsleistungen absehbar ist.[^5]
 
@@ -96,7 +96,7 @@ Die Anpassung an die Kaufkraft des Wohnsitzstaates nach Artikel 8 ÜLG erfolgt a
 
 <sup>2</sup> Absatz 1 gilt auch für Personen, denen die Nutzniessung oder ein Wohnrecht an der Liegenschaft zusteht, die sie bewohnen.
 
-<sup>3</sup> Die Pauschale beträgt pro Jahr 3060 Franken.[^8]
+<sup>3</sup> Die Pauschale beträgt pro Jahr 3480 Franken.[^8]
 
 ###### Art. 12 Pauschale für Heizkosten (Art. 11 Bst. e ÜLG)
 
@@ -117,9 +117,9 @@ Als tatsächliche Prämie gilt die Prämie, die die Aufsichtsbehörde nach Artik
 
 ###### Art. 14 Einteilung der Gemeinden in Mietzinsregionen (Art. 9 Abs. 4 ÜLG)
 
-<sup>1</sup> Die Region 1 entspricht der Kategorie 111 der Gemeindetypologie 2012 (25 Typen). Sie umfasst die fünf Grosszentren Bern, Zürich, Basel, Genf und Lausanne.
+<sup>1</sup> Die Region 1 entspricht der Kategorie 111 der Gemeindetypologie 2020 (25 Typen).[^11] Sie umfasst die fünf Grosszentren Bern, Zürich, Basel, Genf und Lausanne.
 
-<sup>2</sup> Der Einteilung der übrigen Gemeinden in die zwei Regionen liegt die Stadt/Land-Typologie 2012 zugrunde. Der Region 2 werden die Gemeinden der Kategorien «städtisch» und «intermediär», der Region 3 die Gemeinden der Kategorie «ländlich» zugeteilt.
+<sup>2</sup> Der Einteilung der übrigen Gemeinden in die zwei Regionen liegt die Stadt/Land-Typologie 2020 zugrunde.[^12] Der Region 2 werden die Gemeinden der Kategorien «städtisch» und «intermediär», der Region 3 die Gemeinden der Kategorie «ländlich» zugeteilt.
 
 ###### Art. 15 Senkung oder Erhöhung der Höchstbeträge für den Mietzins (Art. 9 Abs. 6 ÜLG)
 
@@ -165,7 +165,7 @@ Das jährliche Erwerbseinkommen wird ermittelt, indem vom Bruttoerwerbseinkommen
 
 ###### Art. 18 Bewertung des Naturaleinkommens (Art. 10 Abs. 1 Bst. a ÜLG)
 
-Das Naturaleinkommen wird gemäss den für die Alters- und Hinterlassenenversicherung geltenden Vorschriften bewertet. Bei Kindern, die der Beitragspflicht nach dem Bundesgesetz vom 20. Dezember 1946[^11] über die Alters- und Hinterlassenenversicherung nicht unterliegen, sind für die Bewertung von Verpflegung und Unterkunft die halben Ansätze nach Artikel 11 der Verordnung vom 31. Oktober 1947[^12] über die Alters- und Hinterlassenenversicherung (AHVV) massgebend.
+Das Naturaleinkommen wird gemäss den für die Alters- und Hinterlassenenversicherung geltenden Vorschriften bewertet. Bei Kindern, die der Beitragspflicht nach dem Bundesgesetz vom 20. Dezember 1946[^13] über die Alters- und Hinterlassenenversicherung nicht unterliegen, sind für die Bewertung von Verpflegung und Unterkunft die halben Ansätze nach Artikel 11 der Verordnung vom 31. Oktober 1947[^14] über die Alters- und Hinterlassenenversicherung (AHVV) massgebend.
 
 ###### Art. 19 Bemessung des Mietwerts und des Einkommens aus Untermiete (Art. 10 Abs. 1 Bst. b ÜLG)
 
@@ -200,7 +200,7 @@ Vom Wert einer Liegenschaft, die von der Bezügerin oder dem Bezüger oder einer
 
 <sup>2</sup> Dienen Grundstücke der Bezügerin oder dem Bezüger oder einer Person, die in der Berechnung der Überbrückungsleistungen eingeschlossen ist, nicht zu eigenen Wohnzwecken, so sind diese zum Verkehrswert einzusetzen.
 
-<sup>3</sup> In Kantonen, die nach Artikel 17*a* Absatz 6 der Verordnung vom 15. Januar 1971[^13] über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung die Anwendung des Repartitionswerts für die Bewertung des Vermögens vorsehen, gilt dieser auch für die Berechnung der Überbrückungsleistungen.
+<sup>3</sup> In Kantonen, die nach Artikel 17*a* Absatz 6 der Verordnung vom 15. Januar 1971[^15] über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung die Anwendung des Repartitionswerts für die Bewertung des Vermögens vorsehen, gilt dieser auch für die Berechnung der Überbrückungsleistungen.
 
 ###### Art. 23 Anrechnung von Leibrenten mit Rückgewähr als Vermögen (Art. 10 Abs. 1 Bst. c ÜLG)
 
@@ -284,7 +284,7 @@ Krankheits- und Behinderungskosten von Kindern, die nach Artikel 7 Absatz 4 ÜLG
 
 <sup>1</sup> Kosten für Zahnbehandlungen werden vergütet, sofern diese wirtschaftlich und zweckmässig sind.
 
-<sup>2</sup> Die Höhe der Vergütung richtet sich nach dem Tarif der Unfall-, der Militär- und der Invalidenversicherung (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen vom 1. Januar 2018[^14] und dem UV/MV/IV-Tarif für zahntechnische Arbeiten vom 1. Januar 2018[^15].
+<sup>2</sup> Die Höhe der Vergütung richtet sich nach dem Tarif der Unfall-, der Militär- und der Invalidenversicherung (UV/MV/IV-Tarif) über die Honorierung zahnärztlicher Leistungen vom 1. Januar 2018[^16] und dem UV/MV/IV-Tarif für zahntechnische Arbeiten vom 1. Januar 2018[^17].
 
 <sup>3</sup> Für zahntechnische Arbeiten ausländischer Laboratorien, die in der Schweiz tätige Zahnärztinnen und Zahnärzte einkaufen, werden ausschliesslich die Gestehungskosten vergütet. Ihre Höhe hat dem jeweiligen nationalen Preisniveau zu entsprechen.
 
@@ -321,9 +321,9 @@ Kosten für die Anschaffung oder die Miete von Hilfsmitteln werden vergütet, so
 
 ###### Art. 36 Vergütung der Kostenbeteiligung (Art. 17 Abs. 1 Bst. e ÜLG)
 
-<sup>1</sup> Der Betrag der Beteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 1994[^16] über die Krankenversicherung (KVG) an den Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet.
+<sup>1</sup> Der Betrag der Beteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 1994[^18] über die Krankenversicherung (KVG) an den Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung nach Artikel 24 KVG übernimmt, wird vergütet.
 
-<sup>2</sup> Hat die Bezügerin oder der Bezüger eine Versicherung mit wählbarer Franchise nach Artikel 93 der Verordnung vom 27. Juni 1995[^17] über die Krankenversicherung gewählt, so wird für die Kostenbeteiligung ein Betrag von höchstens 1000 Franken pro Jahr vergütet.
+<sup>2</sup> Hat die Bezügerin oder der Bezüger eine Versicherung mit wählbarer Franchise nach Artikel 93 der Verordnung vom 27. Juni 1995[^19] über die Krankenversicherung gewählt, so wird für die Kostenbeteiligung ein Betrag von höchstens 1000 Franken pro Jahr vergütet.
 
 # 4. Kapitel: Verfahren und Rechtspflege
 
@@ -331,7 +331,7 @@ Kosten für die Anschaffung oder die Miete von Hilfsmitteln werden vergütet, so
 
 ###### Art. 37 Geltendmachung des Anspruchs (Art. 19 Abs. 1 ÜLG)
 
-<sup>1</sup> Der Anspruch auf Überbrückungsleistungen muss durch Einreichen des Anmeldeformulars geltend gemacht werden. Artikel 67 Absatz 1 AHVV[^18] ist sinngemäss anwendbar.[^19]
+<sup>1</sup> Der Anspruch auf Überbrückungsleistungen muss durch Einreichen des Anmeldeformulars geltend gemacht werden. Artikel 67 Absatz 1 AHVV[^20] ist sinngemäss anwendbar.[^21]
 
 <sup>2</sup> Bei der Anmeldung müssen die Personalien und die Einkommens- und Vermögensverhältnisse aller in die Berechnung der Überbrückungsleistungen eingeschlossenen Personen angegeben werden.
 
@@ -413,11 +413,11 @@ Bei Wohnsitzwechsel der Bezügerin oder des Bezügers sind die Überbrückungsle
 
 ###### Art. 46 Streitigkeiten über Datenbekanntgaben
 
-Für Streitigkeiten über Datenbekanntgaben ist Artikel 209<sup>bis</sup>AHVV[^20] sinngemäss anwendbar.
+Für Streitigkeiten über Datenbekanntgaben ist Artikel 209<sup>bis</sup>AHVV[^22] sinngemäss anwendbar.
 
 ###### Art. 47 Kosten der Bekanntgabe und der Publikation von Daten
 
-Für die Kosten der Bekanntgabe und der Publikation von Daten ist Artikel 209<sup>ter</sup>AHVV[^21] sinngemäss anwendbar.
+Für die Kosten der Bekanntgabe und der Publikation von Daten ist Artikel 209<sup>ter</sup>AHVV[^23] sinngemäss anwendbar.
 
 ###### Art. 48 Aktenaufbewahrung
 
@@ -491,7 +491,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^22]
+…[^24]
 
 [^1]: SR 830.1
 [^2]: SR 837.2
@@ -500,18 +500,20 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^5]: Fassung gemäss Anhang Ziff. 14 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^6]: Fassung gemäss Anhang Ziff. 14 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^7]: SR 831.30
-[^8]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 611).
+[^8]: Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 472).
 [^9]: SR 220
 [^10]: SR 832.12
-[^11]: SR 831.10
-[^12]: SR 831.101
-[^13]: SR 831.301
-[^14]: Der Zahnarzttarif SSO ist abrufbar unter: www.metk.ctm.ch > Tarife > Zahnarzttarif SSO.
-[^15]: Der Zahntechnikertarif VZLS ist abrufbar unter: www.metk.ctm.ch > Tarife > Zahntechnikertarif.
-[^16]: SR 832.10
-[^17]: SR 832.102
-[^18]: SR 831.101
-[^19]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 611).
+[^11]: Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 472).
+[^12]: Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 472).
+[^13]: SR 831.10
+[^14]: SR 831.101
+[^15]: SR 831.301
+[^16]: Der Zahnarzttarif SSO ist abrufbar unter: www.metk.ctm.ch > Tarife > Zahnarzttarif SSO.
+[^17]: Der Zahntechnikertarif VZLS ist abrufbar unter: www.metk.ctm.ch > Tarife > Zahntechnikertarif.
+[^18]: SR 832.10
+[^19]: SR 832.102
 [^20]: SR 831.101
-[^21]: SR 831.101
-[^22]: Die Änderungen können unter AS 2021 376 konsultiert werden.
+[^21]: Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 611).
+[^22]: SR 831.101
+[^23]: SR 831.101
+[^24]: Die Änderungen können unter AS 2021 376 konsultiert werden.

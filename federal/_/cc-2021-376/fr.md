@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/376"
 title: "Ordonnance du 11 juin 2021 sur les prestations transitoires pour les chômeurs âgés (OPtra)"
 short: "OPtra"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-376-20240101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/376/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-376-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les prestations transitoires pour les chômeurs âgés
 
 (OPtra)
 
-du 11 juin 2021 (État le 1<sup>er</sup> janvier 2024)
+du 11 juin 2021 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -96,7 +96,7 @@ L’adaptation en fonction du pouvoir d’achat du pays de résidence prévue à
 
 <sup>2</sup> L’al. 1 s’applique également aux personnes qui ont un usufruit ou un droit d’habitation sur l’immeuble qu’elles habitent.
 
-<sup>3</sup> Le montant du forfait s’élève à 3060 francs par année.[^8]
+<sup>3</sup> Le montant du forfait s’élève à 3480 francs par année.[^8]
 
 ###### Art. 12 Forfait pour frais de chauffage (Art. 11, let. e, LPtra)
 
@@ -117,9 +117,9 @@ Est considérée comme prime effective la prime qui a été approuvée par l’a
 
 ###### Art. 14 Répartition des communes dans les régions déterminantes <br>pour les loyers (Art. 9, al. 4, LPtra)
 
-<sup>1</sup> La région 1 correspond au type 111 de la typologie des communes 2012 (25 catégories). Elle comprend les cinq centres urbains de Berne, Zurich, Bâle, Genève et Lausanne.
+<sup>1</sup> La région 1 correspond au type 111 de la typologie des communes 2020 (25 catégories).[^11] Elle comprend les cinq centres urbains de Berne, Zurich, Bâle, Genève et Lausanne.
 
-<sup>2</sup> Les autres communes sont réparties dans deux régions définies sur la base de la typologie urbain-rural 2012. La région 2 comprend les communes des catégories «urbain» et «intermédiaire», la région 3 les communes de la catégorie «rural».
+<sup>2</sup> Les autres communes sont réparties dans deux régions définies sur la base de la typologie urbain-rural 2020.[^12] La région 2 comprend les communes des catégories «urbain» et «intermédiaire», la région 3 les communes de la catégorie «rural».
 
 ###### Art. 15 Réduction ou augmentation des montants maximaux reconnus au titre du loyer (Art. 9, al. 6, LPtra)
 
@@ -165,7 +165,7 @@ Le revenu annuel provenant de l’exercice d’une activité lucrative est déte
 
 ###### Art. 18 Évaluation du revenu en nature (Art. 10, al. 1, let. a, LPtra)
 
-Le revenu en nature est évalué selon les prescriptions valables pour l’assurance-vieillesse et survivants. Pour les enfants qui ne sont pas soumis à l’obligation de payer des cotisations prévue par la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^11], la valeur de la nourriture et du logement est égale à la moitié des taux prévus à l’art. 11 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^12].
+Le revenu en nature est évalué selon les prescriptions valables pour l’assurance-vieillesse et survivants. Pour les enfants qui ne sont pas soumis à l’obligation de payer des cotisations prévue par la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^13], la valeur de la nourriture et du logement est égale à la moitié des taux prévus à l’art. 11 du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^14].
 
 ###### Art. 19 Valeur locative et revenu provenant de la sous-location (Art. 10, al. 1, let. b, LPtra)
 
@@ -200,7 +200,7 @@ De la valeur d’un immeuble qui sert d’habitation au bénéficiaire de presta
 
 <sup>2</sup> Lorsque des immeubles ne servent pas d’habitation au bénéficiaire de prestations transitoires ou à une personne comprise dans le calcul de ces prestations, ils seront pris en compte à la valeur vénale.
 
-<sup>3</sup> Dans les cantons dans lesquels, au sens de l’art. 17*a*, al. 6, de l’ordonnance du 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^13], l’application de la valeur de répartition est prévue pour évaluer la fortune, cette valeur s’applique également au calcul des prestations transitoires.
+<sup>3</sup> Dans les cantons dans lesquels, au sens de l’art. 17*a*, al. 6, de l’ordonnance du 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité[^15], l’application de la valeur de répartition est prévue pour évaluer la fortune, cette valeur s’applique également au calcul des prestations transitoires.
 
 ###### Art. 23 Prise en compte au titre de la fortune des rentes viagères avec restitution (Art. 10, al. 1, let. c, LPtra)
 
@@ -284,7 +284,7 @@ Les frais de maladie et d’invalidité des enfants dont il n’est pas tenu com
 
 <sup>1</sup> Les frais des traitements dentaires sont remboursés s’il s’agit d’un traitement économique et adéquat.
 
-<sup>2</sup> Le montant du remboursement se fonde sur le tarif de l’assurance-accidents, de l’assurance militaire et de l’assurance-invalidité (tarif AA/AM/AI) du 1<sup>er</sup> janvier 2018 pour les honoraires des prestations dentaires[^14] et sur le tarif AA/AM/AI du 1<sup>er</sup> janvier 2018 pour les travaux de technique dentaire[^15].
+<sup>2</sup> Le montant du remboursement se fonde sur le tarif de l’assurance-accidents, de l’assurance militaire et de l’assurance-invalidité (tarif AA/AM/AI) du 1<sup>er</sup> janvier 2018 pour les honoraires des prestations dentaires[^16] et sur le tarif AA/AM/AI du 1<sup>er</sup> janvier 2018 pour les travaux de technique dentaire[^17].
 
 <sup>3</sup> Pour les travaux de technique dentaire achetés à des laboratoires étrangers par des dentistes exerçant en Suisse, seuls les coûts de production sont remboursés. Leur montant doit correspondre au niveau des prix dans le pays concerné.
 
@@ -321,9 +321,9 @@ Les frais d’acquisition ou de location de moyens auxiliaires sont remboursés 
 
 ###### Art. 36 Remboursement de la participation aux coûts (Art. 17, al. 1, let. e, LPtra)
 
-<sup>1</sup> Est remboursé le montant de la participation prévue à l’art. 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^16] aux coûts des prestations prises en charge par l’assurance obligatoire des soins en vertu de l’art. 24 LAMal.
+<sup>1</sup> Est remboursé le montant de la participation prévue à l’art. 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^18] aux coûts des prestations prises en charge par l’assurance obligatoire des soins en vertu de l’art. 24 LAMal.
 
-<sup>2</sup> Si un bénéficiaire de prestations transitoires opte pour une assurance avec une franchise à option au sens de l’art. 93 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^17], la participation aux coûts est remboursée à hauteur de 1000 francs par année au plus.
+<sup>2</sup> Si un bénéficiaire de prestations transitoires opte pour une assurance avec une franchise à option au sens de l’art. 93 de l’ordonnance du 27 juin 1995 sur l’assurance-maladie[^19], la participation aux coûts est remboursée à hauteur de 1000 francs par année au plus.
 
 # Chapitre 4 Procédure et contentieux
 
@@ -331,7 +331,7 @@ Les frais d’acquisition ou de location de moyens auxiliaires sont remboursés 
 
 ###### Art. 37 Exercice du droit (Art. 19, al. 1, LPtra)
 
-<sup>1</sup> La personne qui veut faire valoir un droit aux prestations transitoires doit déposer une demande au moyen de la formule officielle. L’art. 67, al. 1, RAVS[^18] est applicable par analogie.[^19]
+<sup>1</sup> La personne qui veut faire valoir un droit aux prestations transitoires doit déposer une demande au moyen de la formule officielle. L’art. 67, al. 1, RAVS[^20] est applicable par analogie.[^21]
 
 <sup>2</sup> La demande doit contenir les données personnelles et les conditions de revenu et de fortune de toutes les personnes comprises dans le calcul des prestations transitoires.
 
@@ -413,11 +413,11 @@ En cas de changement de domicile du bénéficiaire, les prestations transitoires
 
 ###### Art. 46 Litiges concernant la communication de données
 
-L’art. 209<sup>bis</sup> RAVS[^20] est applicable par analogie aux litiges concernant la communication de données.
+L’art. 209<sup>bis</sup> RAVS[^22] est applicable par analogie aux litiges concernant la communication de données.
 
 ###### Art. 47 Frais de communication et de publication de données
 
-L’art. 209<sup>ter</sup> RAVS[^21] est applicable par analogie aux frais de communication et de publication de données.
+L’art. 209<sup>ter</sup> RAVS[^23] est applicable par analogie aux frais de communication et de publication de données.
 
 ###### Art. 48 Conservation des dossiers
 
@@ -485,13 +485,13 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2021.
 
 Annexe
 
-(Art. 56)
+(art. 56)
 
 # Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^22]
+…[^24]
 
 [^1]: RS 830.1
 [^2]: RS 837.2
@@ -500,18 +500,20 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^5]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
 [^6]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
 [^7]: RS 831.30
-[^8]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 611).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 472).
 [^9]: RS 220
 [^10]: RS 832.12
-[^11]: RS 831.10
-[^12]: RS 831.101
-[^13]: RS 831.301
-[^14]: Le tarif dentaire SSO peut être consulté à l’adresse suivante: www.mtk-ctm.ch > Tarifs > Tarif dentaire SSO.
-[^15]: Le tarif pour les travaux de technique dentaire peut être consulté à l’adresse suivante: www.mtk-ctm.ch > Tarifs > Tarif pour les travaux de technique dentaire.
-[^16]: RS 832.10
-[^17]: RS 832.102
-[^18]: RS 831.101
-[^19]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 611).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 472).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 472).
+[^13]: RS 831.10
+[^14]: RS 831.101
+[^15]: RS 831.301
+[^16]: Le tarif dentaire SSO peut être consulté à l’adresse suivante: www.mtk-ctm.ch > Tarifs > Tarif dentaire SSO.
+[^17]: Le tarif pour les travaux de technique dentaire peut être consulté à l’adresse suivante: www.mtk-ctm.ch > Tarifs > Tarif pour les travaux de technique dentaire.
+[^18]: RS 832.10
+[^19]: RS 832.102
 [^20]: RS 831.101
-[^21]: RS 831.101
-[^22]: Les mod. peuvent être consultées au RO 2021 376.
+[^21]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 611).
+[^22]: RS 831.101
+[^23]: RS 831.101
+[^24]: Les mod. peuvent être consultées au RO 2021 376.
