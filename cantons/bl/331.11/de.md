@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "331.11"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248472/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252458/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2748"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz
-Vom 13. Dezember 2005 (Stand 1. Januar 2024)
+Vom 13. Dezember 2005 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 197 des Gesetzes vom 7. Februar 19741) über die Staats- und
 Gemeindesteuern (Steuergesetz),
@@ -881,19 +881,24 @@ c.
 für das Kalenderjahr 2023
 0,20 %;
 d. * für das Kalenderjahr 2024
-0,80 %.
+0,80 %;
+e. * für das Kalenderjahr 2025
+0,20 %.
 2
-Der Verzugszins beträgt: *
+*
+Der Verzugszins beträgt:
 a. * für das Kalenderjahr 2021
 5,00 %;
-*
-b.
-für das Kalenderjahr 2022
+b. * für das Kalenderjahr 2022
 5,00 %;
 c. * für das Kalenderjahr 2023
 5,00 %;
-d. * für das Kalenderjahr 2024
-4,75 %.
+*
+d.
+für das Kalenderjahr 2024
+4,75 %;
+e. * für das Kalenderjahr 2025
+5,50 %.
 3
 Die Berechnung der Zinsen gemäss den Abs. 1 und 2 wird auf der Basis eines Kalenderjahres mit 365 bzw. 366 Tagen vorgenommen. *
 
@@ -944,8 +949,8 @@ GS 35.0784
 
 15
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1342,7 +1347,7 @@ GS 35.0784
 331.11
 
 16
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1712,6 +1717,46 @@ eingefügt
 
 GS 2023.085
 
+17.12.2024
+
+01.01.2025
+
+§ 19 Abs. 1, Bst. d.
+
+geändert
+
+GS 2024.073
+
+17.12.2024
+
+01.01.2025
+
+§ 19 Abs. 1, Bst. e.
+
+eingefügt
+
+GS 2024.073
+
+17.12.2024
+
+01.01.2025
+
+§ 19 Abs. 2, Bst. d.
+
+geändert
+
+GS 2024.073
+
+17.12.2024
+
+01.01.2025
+
+§ 19 Abs. 2, Bst. e.
+
+eingefügt
+
+GS 2024.073
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0784
@@ -1720,10 +1765,10 @@ GS 35.0784
 
 17
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2120,7 +2165,7 @@ GS 35.0784
 18
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -2257,6 +2302,26 @@ GS 2022.099
 geändert
 
 GS 2023.078
+
+§ 19 Abs. 1, Bst. d.
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.073
+
+§ 19 Abs. 1, Bst. e.
+
+17.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.073
 
 § 19 Abs. 2
 
@@ -2467,6 +2532,26 @@ GS 2022.099
 geändert
 
 GS 2023.078
+
+§ 19 Abs. 2, Bst. d.
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.073
+
+§ 19 Abs. 2, Bst. e.
+
+17.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.073
 
 § 19 Abs. 3
 
