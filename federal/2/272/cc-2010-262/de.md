@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
 title: "Schweizerische Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)"
 short: "ZPO"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2010-262-20230901-de-xml-16.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/262/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2010-262-20250101-de-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Schweizerische Zivilprozessordnung
 
 (Zivilprozessordnung, ZPO)
 
-vom 19. Dezember 2008 (Stand am 1. September 2023)
+vom 19. Dezember 2008 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -66,10 +66,10 @@ Das kantonale Recht bezeichnet das Gericht, welches als einzige kantonale Instan
 - c. Streitigkeiten über den Gebrauch einer Firma;
 - d. Streitigkeiten nach dem Bundesgesetz vom 19. Dezember 1986[^4] gegen den unlauteren Wettbewerb, sofern der Streitwert mehr als 30 000 Franken beträgt oder sofern der Bund sein Klagerecht ausübt;
 - e.[^5] Streitigkeiten nach dem Kernenergiehaftpflichtgesetz vom 13. Juni 2008[^6];
-- f. Klagen gegen den Bund;
-- g.[^7] Streitigkeiten über die Einleitung und Durchführung einer Sonderuntersuchung nach den Artikeln 697*c–*697*h*<sup>bis</sup> des Obligationenrechts (OR)[^8];
-- h.[^9] Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^10], nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^11] und nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^12];
-- i.[^13] Streitigkeiten nach dem Wappenschutzgesetz vom 21. Juni 2013[^14], dem Bundesgesetz vom 25. März 1954[^15] betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes und dem Bundesgesetz vom 15. Dezember 1961[^16] zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen.
+- f.[^7] Klagen gegen den Bund, sofern der Streitwert mehr als 30 000 Franken beträgt;
+- g.[^8] Streitigkeiten über die Einleitung und Durchführung einer Sonderuntersuchung nach den Artikeln 697*c–*697*h*<sup>bis</sup> des Obligationenrechts (OR)[^9];
+- h.[^10] Streitigkeiten nach dem Kollektivanlagengesetz vom 23. Juni 2006[^11], nach dem Finanzmarktinfrastrukturgesetz vom 19. Juni 2015[^12] und nach dem Finanzinstitutsgesetz vom 15. Juni 2018[^13];
+- i.[^14] Streitigkeiten nach dem Wappenschutzgesetz vom 21. Juni 2013[^15], dem Bundesgesetz vom 25. März 1954[^16] betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes und dem Bundesgesetz vom 15. Dezember 1961[^17] zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen.
 
 <sup>2</sup> Diese Instanz ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage zuständig.
 
@@ -82,29 +82,38 @@ Das kantonale Recht bezeichnet das Gericht, welches als einzige kantonale Instan
 Eine Streitigkeit gilt als handelsrechtlich, wenn:
 
 - a. die geschäftliche Tätigkeit mindestens einer Partei betroffen ist;
-- b. gegen den Entscheid die Beschwerde in Zivilsachen an das Bundesgericht offen steht; und
-- c. die Parteien im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen sind.
+- b.[^18] der Streitwert mehr als 30 000 Franken beträgt oder es sich um eine nicht vermögensrechtliche Streitigkeit handelt;
+- c.[^19] die Parteien als Rechtseinheiten im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen sind; und
+- d.[^20] es sich nicht um eine Streitigkeit aus dem Arbeitsverhältnis, nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^21], nach dem Gleichstellungsgesetz vom 24. März 1995[^22], aus Miete und Pacht von Wohn- und Geschäftsräumen oder aus landwirtschaftlicher Pacht handelt.
 
-<sup>3</sup> Ist nur die beklagte Partei im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen, sind aber die übrigen Voraussetzungen erfüllt, so hat die klagende Partei die Wahl zwischen dem Handelsgericht und dem ordentlichen Gericht.
+<sup>3</sup> Ist nur die beklagte Partei als Rechtseinheit im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen, sind aber die übrigen Voraussetzungen erfüllt, so kann die klagende Partei zwischen dem Handelsgericht und dem ordentlichen Gericht wählen.[^23]
 
 <sup>4</sup>
 
 Die Kantone können das Handelsgericht ausserdem zuständig erklären für:
 
 - a. Streitigkeiten nach Artikel 5 Absatz 1;
-- b. Streitigkeiten aus dem Recht der Handelsgesellschaften und Genossenschaften.
+- b. Streitigkeiten aus dem Recht der Handelsgesellschaften und Genossenschaften;
+- c.[^24]
+  Streitigkeiten, bei denen die folgenden Bedingungen erfüllt sind:
+  - 1. Die Streitigkeit betrifft die geschäftliche Tätigkeit mindestens einer Partei.
+  - 2. Der Streitwert beträgt mindestens 100 000 Franken.
+  - 3. Die Parteien stimmen der Zuständigkeit des Handelsgerichts zu.
+  - 4. Im Zeitpunkt dieser Zustimmung hat mindestens eine Partei ihren Wohnsitz, ihren gewöhnlichen Aufenthaltsort oder ihren Sitz im Ausland.
 
 <sup>5</sup> Das Handelsgericht ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit einer Klage zuständig.
 
+<sup>6</sup> Betreffen Klagen Streitgenossen, die nicht alle als Rechtseinheiten im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen sind, so ist das Handelsgericht nur zuständig, wenn alle Klagen in seine Zuständigkeit fallen.[^25]
+
 ###### Art. 7 Gericht bei Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung
 
-Die Kantone können ein Gericht bezeichnen, welches als einzige kantonale Instanz für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^17] über die Krankenversicherung zuständig ist.
+Die Kantone können ein Gericht bezeichnen, welches als einzige kantonale Instanz für Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^26] über die Krankenversicherung zuständig ist.
 
 ###### Art. 8 Direkte Klage beim oberen Gericht
 
 <sup>1</sup> In vermögensrechtlichen Streitigkeiten kann die klagende Partei mit Zustimmung der beklagten Partei direkt an das obere Gericht gelangen, sofern der Streitwert mindestens 100 000 Franken beträgt.
 
-<sup>2</sup> Dieses Gericht entscheidet als einzige kantonale Instanz.
+<sup>2</sup> Dieses Gericht entscheidet als einzige kantonale Instanz. Es ist auch für die Anordnung vorsorglicher Massnahmen vor Eintritt der Rechtshängigkeit zuständig.[^27]
 
 ### 2. Kapitel: Örtliche Zuständigkeit
 
@@ -124,10 +133,10 @@ Sieht dieses Gesetz nichts anderes vor, so ist zuständig:
 
 - a. für Klagen gegen eine natürliche Person: das Gericht an deren Wohnsitz;
 - b. für Klagen gegen eine juristische Person und gegen öffentlich-rechtliche Anstalten und Körperschaften sowie gegen Kollektiv- und Kommanditgesellschaften: das Gericht an deren Sitz;
-- c. für Klagen gegen den Bund: das Obergericht des Kantons Bern oder das obere Gericht des Kantons, in dem die klagende Partei ihren Wohnsitz, Sitz oder gewöhnlichen Aufenthalt hat;
+- c.[^28] für Klagen gegen den Bund: das Gericht in der Stadt Bern oder das Gericht am Wohnsitz, Sitz oder gewöhnlichen Aufenthaltsort der klagenden Partei;
 - d. für Klagen gegen einen Kanton: ein Gericht am Kantonshauptort.
 
-<sup>2</sup> Der Wohnsitz bestimmt sich nach dem Zivilgesetzbuch (ZGB)[^18]. Artikel 24 ZGB ist nicht anwendbar.
+<sup>2</sup> Der Wohnsitz bestimmt sich nach dem Zivilgesetzbuch (ZGB)[^29]. Artikel 24 ZGB ist nicht anwendbar.
 
 ###### Art. 11 Aufenthaltsort
 
@@ -187,11 +196,11 @@ Für die folgenden Klagen und Begehren ist das Gericht am Wohnsitz oder Sitz ein
 - a. Klagen aus Persönlichkeitsverletzung;
 - b. Begehren um Gegendarstellung;
 - c. Klagen auf Namensschutz und auf Anfechtung einer Namensänderung;
-- d.[^19] Klagen und Begehren nach dem Datenschutzgesetz vom 25. September 2020[^20] (DSG).
+- d.[^30] Klagen und Begehren nach dem Datenschutzgesetz vom 25. September 2020[^31] (DSG).
 
 ###### Art. 21 Todes- und Verschollenerklärung
 
-Für Gesuche, die eine Todes- oder eine Verschollenerklärung betreffen (Art. 34–38 ZGB[^21]), ist das Gericht am letzten bekannten Wohnsitz der verschwundenen Person zwingend zuständig.
+Für Gesuche, die eine Todes- oder eine Verschollenerklärung betreffen (Art. 34–38 ZGB[^32]), ist das Gericht am letzten bekannten Wohnsitz der verschwundenen Person zwingend zuständig.
 
 ###### Art. 22 Bereinigung des Zivilstandsregisters
 
@@ -280,7 +289,7 @@ Für Klagen aus Miete und Pacht unbeweglicher Sachen ist das Gericht am Ort der 
 
 <sup>1</sup> Für arbeitsrechtliche Klagen ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder an dem Ort, an dem die Arbeitnehmerin oder der Arbeitnehmer gewöhnlich die Arbeit verrichtet, zuständig.
 
-<sup>2</sup> Für Klagen einer stellensuchenden Person sowie einer Arbeitnehmerin oder eines Arbeitnehmers, die sich auf das Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^22] stützen, ist zusätzlich das Gericht am Ort der Geschäftsniederlassung der vermittelnden oder verleihenden Person, mit welcher der Vertrag abgeschlossen wurde, zuständig.
+<sup>2</sup> Für Klagen einer stellensuchenden Person sowie einer Arbeitnehmerin oder eines Arbeitnehmers, die sich auf das Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^33] stützen, ist zusätzlich das Gericht am Ort der Geschäftsniederlassung der vermittelnden oder verleihenden Person, mit welcher der Vertrag abgeschlossen wurde, zuständig.
 
 ###### Art. 35 Verzicht auf die gesetzlichen Gerichtsstände
 
@@ -309,9 +318,9 @@ Für Schadenersatzklagen wegen ungerechtfertigter vorsorglicher Massnahmen ist d
 
 <sup>1</sup> Für Klagen aus Motorfahrzeug- und Fahrradunfällen ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Unfallort zuständig.
 
-<sup>2</sup> Für Klagen gegen das nationale Versicherungsbüro (Art. 74 des Strassenverkehrsgesetzes vom 19. Dez. 1958[^23]; SVG) oder gegen den nationalen Garantiefonds (Art. 76 SVG) ist zusätzlich das Gericht am Ort einer Zweigniederlassung dieser Einrichtungen zuständig.
+<sup>2</sup> Für Klagen gegen das nationale Versicherungsbüro (Art. 74 des Strassenverkehrsgesetzes vom 19. Dez. 1958[^34]; SVG) oder gegen den nationalen Garantiefonds (Art. 76 SVG) ist zusätzlich das Gericht am Ort einer Zweigniederlassung dieser Einrichtungen zuständig.
 
-###### Art. 38a[^24] Nuklearschäden
+###### Art. 38a[^35] Nuklearschäden
 
 <sup>1</sup> Für Klagen aus nuklearen Ereignissen ist zwingend das Gericht des Kantons zuständig, auf dessen Gebiet das Ereignis eingetreten ist.
 
@@ -325,17 +334,17 @@ Für die Beurteilung adhäsionsweise geltend gemachter Zivilansprüche bleibt di
 
 #### 8. Abschnitt: Handelsrecht
 
-###### Art. 40 Gesellschaftsrecht und Handelsregister[^25]
+###### Art. 40 Gesellschaftsrecht und Handelsregister[^36]
 
 <sup>1</sup> Für Klagen aus gesellschaftsrechtlicher Verantwortlichkeit ist das Gericht am Wohnsitz oder Sitz der beklagten Partei oder am Sitz der Gesellschaft zuständig.
 
-<sup>2</sup> Für die Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister ist das Gericht am letzten eingetragenen Sitz der gelöschten Rechtseinheit zwingend zuständig.[^26]
+<sup>2</sup> Für die Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister ist das Gericht am letzten eingetragenen Sitz der gelöschten Rechtseinheit zwingend zuständig.[^37]
 
-###### Art. 41[^27]
+###### Art. 41[^38]
 
 ###### Art. 42 Fusionen, Spaltungen, Umwandlungen und Vermögensübertragungen
 
-Für Klagen, die sich auf das Fusionsgesetz vom 3. Oktober 2003[^28] stützen, ist das Gericht am Sitz eines beteiligten Rechtsträgers zuständig.
+Für Klagen, die sich auf das Fusionsgesetz vom 3. Oktober 2003[^39] stützen, ist das Gericht am Sitz eines beteiligten Rechtsträgers zuständig.
 
 ###### Art. 43 Kraftloserklärung von Wertpapieren und Versicherungspolicen; Zahlungsverbot
 
@@ -349,7 +358,7 @@ Für Klagen, die sich auf das Fusionsgesetz vom 3. Oktober 2003[^28] stützen, i
 
 ###### Art. 44 Anleihensobligationen
 
-Die örtliche Zuständigkeit für die Ermächtigung zur Einberufung der Gläubigerversammlung richtet sich nach Artikel 1165 OR[^29].
+Die örtliche Zuständigkeit für die Ermächtigung zur Einberufung der Gläubigerversammlung richtet sich nach Artikel 1165 OR[^40].
 
 ###### Art. 45 Kollektivanlagen
 
@@ -359,7 +368,7 @@ Für Klagen der Anlegerinnen und Anleger sowie der Vertretung der Anlegergemeins
 
 ###### Art. 46
 
-Für Klagen nach dem Bundesgesetz vom 11. April 1889[^30] über Schuldbetreibung und Konkurs (SchKG) bestimmt sich die örtliche Zuständigkeit nach diesem Kapitel, soweit das SchKG keinen Gerichtsstand vorsieht.
+Für Klagen nach dem Bundesgesetz vom 11. April 1889[^41] über Schuldbetreibung und Konkurs (SchKG) bestimmt sich die örtliche Zuständigkeit nach diesem Kapitel, soweit das SchKG keinen Gerichtsstand vorsieht.
 
 ### 3. Kapitel: Ausstand
 
@@ -382,7 +391,7 @@ Kein Ausstandsgrund für sich allein ist insbesondere die Mitwirkung:
 
 - a. beim Entscheid über die unentgeltliche Rechtspflege;
 - b. beim Schlichtungsverfahren;
-- c. bei der Rechtsöffnung nach den Artikeln 80–84 SchKG[^31];
+- c. bei der Rechtsöffnung nach den Artikeln 80–84 SchKG[^42];
 - d. bei der Anordnung vorsorglicher Massnahmen;
 - e. beim Eheschutzverfahren.
 
@@ -408,7 +417,7 @@ Die betroffene Gerichtsperson legt einen möglichen Ausstandsgrund rechtzeitig o
 
 <sup>2</sup> Nicht wiederholbare Beweismassnahmen darf das entscheidende Gericht berücksichtigen.
 
-<sup>3</sup> Wird der Ausstandsgrund erst nach Abschluss des Verfahrens entdeckt, so gelten die Bestimmungen über die Revision.
+<sup>3</sup> Wird der Ausstandsgrund erst nach Abschluss des Verfahrens entdeckt und steht kein anderes Rechtsmittel mehr zur Verfügung, so gelten die Bestimmungen über die Revision.[^43]
 
 ## 3. Titel: Verfahrensgrundsätze und Prozessvoraussetzungen
 
@@ -416,13 +425,17 @@ Die betroffene Gerichtsperson legt einen möglichen Ausstandsgrund rechtzeitig o
 
 ###### Art. 52 Handeln nach Treu und Glauben
 
-Alle am Verfahren beteiligten Personen haben nach Treu und Glauben zu handeln.
+<sup>1</sup> Alle am Verfahren beteiligten Personen haben nach Treu und Glauben zu handeln.
+
+<sup>2</sup> Unrichtige Rechtsmittelbelehrungen sind gegenüber allen Gerichten insoweit wirksam, als sie zum Vorteil der Partei lauten, die sich darauf beruft.[^44]
 
 ###### Art. 53 Rechtliches Gehör
 
 <sup>1</sup> Die Parteien haben Anspruch auf rechtliches Gehör.
 
 <sup>2</sup> Insbesondere können sie die Akten einsehen und Kopien anfertigen lassen, soweit keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
+<sup>3</sup> Sie dürfen zu sämtlichen Eingaben der Gegenpartei Stellung nehmen. Das Gericht setzt ihnen dazu eine Frist von mindestens zehn Tagen an. Nach unbenutztem Ablauf der Frist wird Verzicht angenommen.[^45]
 
 ###### Art. 54 Öffentlichkeit des Verfahrens
 
@@ -493,11 +506,11 @@ Haben die Parteien über eine schiedsfähige Streitsache eine Schiedsvereinbarun
 
 ###### Art. 63 Rechtshängigkeit bei fehlender Zuständigkeit und falscher Verfahrensart
 
-<sup>1</sup> Wird eine Eingabe, die mangels Zuständigkeit zurückgezogen oder auf die nicht eingetreten wurde, innert eines Monates seit dem Rückzug oder dem Nichteintretensentscheid bei der zuständigen Schlichtungsbehörde oder beim zuständigen Gericht neu eingereicht, so gilt als Zeitpunkt der Rechtshängigkeit das Datum der ersten Einreichung.
+<sup>1</sup> Wird eine Eingabe, die mangels Zuständigkeit zurückgezogen oder auf die nicht eingetreten wurde, innert eines Monates seit dem Rückzug oder dem Nichteintretensentscheid bei der zuständigen Schlichtungsbehörde oder beim zuständigen Gericht neu eingereicht oder wird sie gemäss Artikel 143 Absatz 1<sup>bis</sup> weitergeleitet, so gilt als Zeitpunkt der Rechtshängigkeit das Datum der ersten Einreichung.[^46]
 
 <sup>2</sup> Gleiches gilt, wenn eine Klage nicht im richtigen Verfahren eingereicht wurde.
 
-<sup>3</sup> Vorbehalten bleiben die besonderen gesetzlichen Klagefristen nach dem SchKG[^32].
+<sup>3</sup> Vorbehalten bleiben die besonderen gesetzlichen Klagefristen nach dem SchKG[^47].
 
 ###### Art. 64 Wirkungen der Rechtshängigkeit
 
@@ -545,9 +558,9 @@ Soweit eine handlungsunfähige Person urteilsfähig ist, kann sie:
 
 Zur berufsmässigen Vertretung sind befugt:
 
-- a. in allen Verfahren: Anwältinnen und Anwälte, die nach dem Anwaltsgesetz vom 23. Juni 2000[^33] berechtigt sind, Parteien vor schweizerischen Gerichten zu vertreten;
+- a. in allen Verfahren: Anwältinnen und Anwälte, die nach dem Anwaltsgesetz vom 23. Juni 2000[^48] berechtigt sind, Parteien vor schweizerischen Gerichten zu vertreten;
 - b. vor der Schlichtungsbehörde, in vermögensrechtlichen Streitigkeiten des vereinfachten Verfahrens sowie in den Angelegenheiten des summarischen Verfahrens: patentierte Sachwalterinnen und Sachwalter sowie Rechtsagentinnen und Rechtsagenten, soweit das kantonale Recht es vorsieht;
-- c. in den Angelegenheiten des summarischen Verfahrens nach Artikel 251 dieses Gesetzes: gewerbsmässige Vertreterinnen und Vertreter nach Artikel 27 SchKG[^34];
+- c. in den Angelegenheiten des summarischen Verfahrens nach Artikel 251 dieses Gesetzes: gewerbsmässige Vertreterinnen und Vertreter nach Artikel 27 SchKG[^49];
 - d. vor den Miet- und Arbeitsgerichten beruflich qualifizierte Vertreterinnen und Vertreter, soweit das kantonale Recht es vorsieht.
 
 <sup>3</sup> Die Vertreterin oder der Vertreter hat sich durch eine Vollmacht auszuweisen.
@@ -558,7 +571,7 @@ Zur berufsmässigen Vertretung sind befugt:
 
 <sup>1</sup> Ist eine Partei offensichtlich nicht imstande, den Prozess selbst zu führen, so kann das Gericht sie auffordern, eine Vertreterin oder einen Vertreter zu beauftragen. Leistet die Partei innert der angesetzten Frist keine Folge, so bestellt ihr das Gericht eine Vertretung.
 
-<sup>2</sup> Das Gericht benachrichtigt die Erwachsenen- und Kindesschutzbehörde, wenn es Schutzmassnahmen für geboten hält.[^35]
+<sup>2</sup> Das Gericht benachrichtigt die Erwachsenen- und Kindesschutzbehörde, wenn es Schutzmassnahmen für geboten hält.[^50]
 
 ### 3. Kapitel: Streitgenossenschaft
 
@@ -568,13 +581,17 @@ Zur berufsmässigen Vertretung sind befugt:
 
 <sup>2</sup> Rechtzeitige Prozesshandlungen eines Streitgenossen wirken auch für säumige Streitgenossen; ausgenommen ist das Ergreifen von Rechtsmitteln.
 
-###### Art. 71 Einfache Streitgenossenschaft
+###### Art. 71[^51] Einfache Streitgenossenschaft
 
-<sup>1</sup> Sollen Rechte und Pflichten beurteilt werden, die auf gleichartigen Tatsachen oder Rechtsgründen beruhen, so können mehrere Personen gemeinsam klagen oder beklagt werden.
+<sup>1</sup>
 
-<sup>2</sup> Die einfache Streitgenossenschaft ist ausgeschlossen, wenn für die einzelnen Klagen nicht die gleiche Verfahrensart anwendbar ist.
+Mehrere Personen können gemeinsam klagen oder beklagt werden, sofern:
 
-<sup>3</sup> Jeder Streitgenosse kann den Prozess unabhängig von den andern Streitgenossen führen.
+- a. Rechte und Pflichten beurteilt werden sollen, die auf gleichartigen Tatsachen oder Rechtsgründen beruhen;
+- b. für die einzelnen Klagen die gleiche Verfahrensart anwendbar ist; und
+- c. das gleiche Gericht sachlich zuständig ist.
+
+<sup>2</sup> Jeder Streitgenosse kann den Prozess unabhängig von den andern Streitgenossen führen.
 
 ###### Art. 72 Gemeinsame Vertretung
 
@@ -644,15 +661,21 @@ Artikel 77 gilt sinngemäss.
 
 ###### Art. 81 Grundsätze
 
-<sup>1</sup> Die streitverkündende Partei kann ihre Ansprüche, die sie im Falle des Unterliegens gegen die streitberufene Person zu haben glaubt, beim Gericht, das mit der Hauptklage befasst ist, geltend machen.
+<sup>1</sup>
+
+Die streitverkündende Partei kann Ansprüche, die sie im Falle des Unterliegens gegenüber der streitberufenen Person zu haben glaubt oder die sie von Seiten der streitberufenen Person befürchtet, beim Gericht, das mit der Hauptklage befasst ist, geltend machen, sofern:
+
+- a. die Ansprüche in einem sachlichen Zusammenhang mit der Hauptklage stehen;
+- b. das Gericht dafür sachlich zuständig ist; und
+- c. die Hauptklage und die Ansprüche im ordentlichen Verfahren zu beurteilen sind.[^52]
 
 <sup>2</sup> Die streitberufene Person kann keine weitere Streitverkündungsklage erheben.
 
-<sup>3</sup> Im vereinfachten und im summarischen Verfahren ist die Streitverkündungsklage unzulässig.
+<sup>3</sup> …[^53]
 
 ###### Art. 82 Verfahren
 
-<sup>1</sup> Die Zulassung der Streitverkündungsklage ist mit der Klageantwort oder mit der Replik im Hauptprozess zu beantragen. Die Rechtsbegehren, welche die streitverkündende Partei gegen die streitberufene Person zu stellen gedenkt, sind zu nennen und kurz zu begründen.
+<sup>1</sup> Die Zulassung der Streitverkündungsklage ist mit der Klageantwort oder mit der Replik im Hauptprozess zu beantragen. Die Rechtsbegehren, welche die streitverkündende Partei gegen die streitberufene Person zu stellen gedenkt, sind zu nennen und kurz zu begründen. Sie sind nicht zu beziffern, wenn sie dieselbe Leistung betreffen, zu der die streitverkündende Partei ihrerseits im Hauptverfahren verpflichtet wird.[^54]
 
 <sup>2</sup> Das Gericht gibt der Gegenpartei sowie der streitberufenen Person Gelegenheit zur Stellungnahme.
 
@@ -684,7 +707,7 @@ Artikel 77 gilt sinngemäss.
 
 <sup>1</sup> Ist es der klagenden Partei unmöglich oder unzumutbar, ihre Forderung bereits zu Beginn des Prozesses zu beziffern, so kann sie eine unbezifferte Forderungsklage erheben. Sie muss jedoch einen Mindestwert angeben, der als vorläufiger Streitwert gilt.
 
-<sup>2</sup> Die Forderung ist zu beziffern, sobald die klagende Partei nach Abschluss des Beweisverfahrens oder nach Auskunftserteilung durch die beklagte Partei dazu in der Lage ist. Das angerufene Gericht bleibt zuständig, auch wenn der Streitwert die sachliche Zuständigkeit übersteigt.
+<sup>2</sup> Nach Abschluss des Beweisverfahrens oder nach Auskunftserteilung durch die Parteien oder Dritte setzt das Gericht den Parteien eine Frist zur Bezifferung ihrer Klage.[^55] Das angerufene Gericht bleibt zuständig, auch wenn der Streitwert die sachliche Zuständigkeit übersteigt.
 
 ###### Art. 86 Teilklage
 
@@ -714,10 +737,14 @@ Mit der Verbandsklage kann beantragt werden:
 
 ###### Art. 90 Klagenhäufung
 
+<sup>1</sup>
+
 Die klagende Partei kann mehrere Ansprüche gegen dieselbe Partei in einer Klage vereinen, sofern:
 
 - a. das gleiche Gericht dafür sachlich zuständig ist; und
 - b. die gleiche Verfahrensart anwendbar ist.
+
+<sup>2</sup> Die Klagenhäufung ist auch zulässig, wenn eine unterschiedliche sachliche Zuständigkeit oder Verfahrensart lediglich auf dem Streitwert beruht. Sind für die einzelnen Ansprüche unterschiedliche Verfahrensarten anwendbar, so werden sie zusammen im ordentlichen Verfahren beurteilt.[^56]
 
 ## 7. Titel: Streitwert
 
@@ -744,6 +771,12 @@ Die klagende Partei kann mehrere Ansprüche gegen dieselbe Partei in einer Klage
 <sup>1</sup> Stehen sich Klage und Widerklage gegenüber, so bestimmt sich der Streitwert nach dem höheren Rechtsbegehren.
 
 <sup>2</sup> Zur Bestimmung der Prozesskosten werden die Streitwerte zusammengerechnet, sofern sich Klage und Widerklage nicht gegenseitig ausschliessen.
+
+<sup>3</sup> Ist die Hauptklage eine Teilklage, werden die Prozesskosten ausschliesslich auf der Grundlage des Streitwerts der Hauptklage berechnet.[^57]
+
+###### Art. 94a[^58] Verbandsklage
+
+Bei einer Verbandsklage setzt das Gericht den Streitwert entsprechend dem Interesse der einzelnen Angehörigen der betroffenen Personengruppe und der Bedeutung des Falls nach Ermessen fest, sofern sich die Parteien darüber nicht einigen oder ihre Angaben offensichtlich unrichtig sind.
 
 ## 8. Titel: Prozesskosten und unentgeltliche Rechtspflege
 
@@ -776,17 +809,28 @@ Als Parteientschädigung gilt:
 - b. die Kosten einer berufsmässigen Vertretung;
 - c. in begründeten Fällen: eine angemessene Umtriebsentschädigung, wenn eine Partei nicht berufsmässig vertreten ist.
 
-###### Art. 96 Tarife
+###### Art. 96[^59] Tarife und Anspruch der Vertretung auf Parteientschädigung
 
-Die Kantone setzen die Tarife für die Prozesskosten fest.
+<sup>1</sup> Die Kantone setzen die Tarife für die Prozesskosten fest. Vorbehalten bleibt die Gebührenregelung nach Artikel 16 Absatz 1 SchKG[^60].
+
+<sup>2</sup> Die Kantone können vorsehen, dass die Anwältin oder der Anwalt einen ausschliesslichen Anspruch auf die Honorare und Auslagen hat, die als Parteientschädigung gewährt werden.
 
 ###### Art. 97 Aufklärung über die Prozesskosten
 
 Das Gericht klärt die nicht anwaltlich vertretene Partei über die mutmassliche Höhe der Prozesskosten sowie über die unentgeltliche Rechtspflege auf.
 
-###### Art. 98 Kostenvorschuss
+###### Art. 98[^61] Kostenvorschuss
 
-Das Gericht kann von der klagenden Partei einen Vorschuss bis zur Höhe der mutmasslichen Gerichtskosten verlangen.
+<sup>1</sup> Das Gericht und die Schlichtungsbehörde können von der klagenden Partei einen Vorschuss von höchstens der Hälfte der mutmasslichen Gerichtskosten verlangen.
+
+<sup>2</sup>
+
+Sie können einen Vorschuss bis zur Höhe der gesamten mutmasslichen Gerichtskosten verlangen in:
+
+- a. Verfahren nach Artikel 6 Absatz 4 Buchstabe c und nach Artikel 8;
+- b. Schlichtungsverfahren;
+- c. summarischen Verfahren mit Ausnahme der vorsorglichen Massnahmen nach Artikel 248 Buchstabe d und der familienrechtlichen Streitigkeiten nach den Artikeln 271, 276, 302 und 305;
+- d. Rechtsmittelverfahren.
 
 ###### Art. 99 Sicherheit für die Parteientschädigung
 
@@ -808,7 +852,7 @@ Keine Sicherheit ist zu leisten:
 - a. im vereinfachten Verfahren mit Ausnahme der vermögensrechtlichen Streitigkeiten nach Artikel 243 Absatz 1;
 - b. im Scheidungsverfahren;
 - c. im summarischen Verfahren mit Ausnahme des Rechtsschutzes in klaren Fällen (Art. 257);
-- d.[^36] im Verfahren wegen einer Streitigkeit nach dem DSG[^37].
+- d.[^62] im Verfahren wegen einer Streitigkeit nach dem DSG[^63].
 
 ###### Art. 100 Art und Höhe der Sicherheit
 
@@ -860,7 +904,7 @@ Entscheide über die Leistung von Vorschüssen und Sicherheiten sind mit Beschwe
 
 <sup>2</sup> Hat keine Partei vollständig obsiegt, so werden die Prozesskosten nach dem Ausgang des Verfahrens verteilt.
 
-<sup>3</sup> Sind am Prozess mehrere Personen als Haupt- oder Nebenparteien beteiligt, so bestimmt das Gericht ihren Anteil an den Prozesskosten. Es kann auf solidarische Haftung erkennen.
+<sup>3</sup> Sind am Prozess mehrere Personen als Haupt- oder Nebenparteien beteiligt, so bestimmt das Gericht ihren Anteil an den Prozesskosten nach Massgabe ihrer Beteiligung. Bei notwendiger Streitgenossenschaft kann es entscheiden, dass sie solidarisch haften.[^64]
 
 ###### Art. 107 Verteilung nach Ermessen
 
@@ -875,7 +919,7 @@ Das Gericht kann von den Verteilungsgrundsätzen abweichen und die Prozesskosten
 - e. wenn das Verfahren als gegenstandslos abgeschrieben wird und das Gesetz nichts anderes vorsieht;
 - f. wenn andere besondere Umstände vorliegen, die eine Verteilung nach dem Ausgang des Verfahrens als unbillig erscheinen lassen.
 
-<sup>1bis</sup> Das Gericht kann die Prozesskosten bei Abweisung gesellschaftsrechtlicher Klagen, die auf Leistung an die Gesellschaft lauten, nach Ermessen auf die Gesellschaft und die klagende Partei aufteilen.[^38]
+<sup>1bis</sup> Das Gericht kann die Prozesskosten bei Abweisung gesellschaftsrechtlicher Klagen, die auf Leistung an die Gesellschaft lauten, nach Ermessen auf die Gesellschaft und die klagende Partei aufteilen.[^65]
 
 <sup>2</sup> Das Gericht kann Gerichtskosten, die weder eine Partei noch Dritte veranlasst haben, aus Billigkeitsgründen dem Kanton auferlegen.
 
@@ -900,9 +944,9 @@ Der Kostenentscheid ist selbstständig nur mit Beschwerde anfechtbar.
 
 ###### Art. 111 Liquidation der Prozesskosten
 
-<sup>1</sup> Die Gerichtskosten werden mit den geleisteten Vorschüssen der Parteien verrechnet. Ein Fehlbetrag wird von der kostenpflichtigen Person nachgefordert.
+<sup>1</sup> Die Gerichtskosten werden in den Fällen der Kostenpflichtigkeit der Partei, die einen Vorschuss geleistet hat, mit den geleisteten Vorschüssen verrechnet. In den übrigen Fällen wird ein Vorschuss zurückerstattet. Ein Fehlbetrag wird bei der kostenpflichtigen Partei nachgefordert.[^66]
 
-<sup>2</sup> Die kostenpflichtige Partei hat der anderen Partei die geleisteten Vorschüsse zu ersetzen sowie die zugesprochene Parteientschädigung zu bezahlen.
+<sup>2</sup> Die kostenpflichtige Partei hat der anderen Partei die zugesprochene Parteientschädigung zu bezahlen.[^67]
 
 <sup>3</sup> Vorbehalten bleiben die Bestimmungen über die unentgeltliche Rechtspflege.
 
@@ -924,31 +968,31 @@ Der Kostenentscheid ist selbstständig nur mit Beschwerde anfechtbar.
 
 Keine Gerichtskosten werden gesprochen in Streitigkeiten:
 
-- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^39];
-- b. nach dem Behindertengleichstellungsgesetz vom 13. Dezember 2002[^40];
+- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^68];
+- b. nach dem Behindertengleichstellungsgesetz vom 13. Dezember 2002[^69];
 - c. aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht;
-- d. aus dem Arbeitsverhältnis sowie nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^41] bis zu einem Streitwert von 30 000 Franken;
-- e. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^42];
-- f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^43] über die Krankenversicherung;
-- g.[^44] nach dem DSG[^45].
+- d. aus dem Arbeitsverhältnis sowie nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^70] bis zu einem Streitwert von 30 000 Franken;
+- e. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^71];
+- f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^72] über die Krankenversicherung;
+- g.[^73] nach dem DSG[^74].
 
 ###### Art. 114 Entscheidverfahren
 
 Im Entscheidverfahren werden keine Gerichtskosten gesprochen bei Streitigkeiten:
 
-- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^46];
-- b. nach dem Behindertengleichstellungsgesetz vom 13. Dezember 2002[^47];
-- c. aus dem Arbeitsverhältnis sowie nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^48] bis zu einem Streitwert von 30 000 Franken;
-- d. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^49];
-- e. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^50] über die Krankenversicherung;
-- f.[^51] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^52] oder betreffend die elektronische Überwachung nach Artikel 28*c* ZGB;
-- g.[^53] nach dem DSG[^54].
+- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^75];
+- b. nach dem Behindertengleichstellungsgesetz vom 13. Dezember 2002[^76];
+- c. aus dem Arbeitsverhältnis sowie nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^77] bis zu einem Streitwert von 30 000 Franken;
+- d. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^78];
+- e. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^79] über die Krankenversicherung;
+- f.[^80] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^81] oder betreffend die elektronische Überwachung nach Artikel 28*c* ZGB;
+- g.[^82] nach dem DSG[^83].
 
 ###### Art. 115 Kostentragungspflicht
 
 <sup>1</sup> Bei bös- oder mutwilliger Prozessführung können die Gerichtskosten auch in den unentgeltlichen Verfahren einer Partei auferlegt werden.
 
-<sup>2</sup> Bei Streitigkeiten nach Artikel 114 Buchstabe f können die Gerichtskosten der unterliegenden Partei auferlegt werden, wenn gegen sie ein Verbot nach Artikel 28*b*ZGB[^55] oder eine elektronische Überwachung nach Artikel 28*c*ZGB angeordnet wird.[^56]
+<sup>2</sup> Bei Streitigkeiten nach Artikel 114 Buchstabe f können die Gerichtskosten der unterliegenden Partei auferlegt werden, wenn gegen sie ein Verbot nach Artikel 28*b*ZGB[^84] oder eine elektronische Überwachung nach Artikel 28*c*ZGB angeordnet wird.[^85]
 
 ###### Art. 116 Kostenbefreiung nach kantonalem Recht
 
@@ -975,7 +1019,7 @@ Die unentgeltliche Rechtspflege umfasst:
 - b. die Befreiung von den Gerichtskosten;
 - c. die gerichtliche Bestellung einer Rechtsbeiständin oder eines Rechtsbeistandes, wenn dies zur Wahrung der Rechte notwendig ist, insbesondere wenn die Gegenpartei anwaltlich vertreten ist; die Rechtsbeiständin oder der Rechtsbeistand kann bereits zur Vorbereitung des Prozesses bestellt werden.
 
-<sup>2</sup> Sie kann ganz oder teilweise gewährt werden.
+<sup>2</sup> Sie kann ganz oder teilweise gewährt werden. Sie kann auch für die vorsorgliche Beweisführung gewährt werden.[^86]
 
 <sup>3</sup> Sie befreit nicht von der Bezahlung einer Parteientschädigung an die Gegenpartei.
 
@@ -1069,17 +1113,24 @@ Zur Vereinfachung des Prozesses kann das Gericht insbesondere:
 
 ###### Art. 129
 
-Das Verfahren wird in der Amtssprache des zuständigen Kantons geführt. Bei mehreren Amtssprachen regeln die Kantone den Gebrauch der Sprachen.
+<sup>1</sup> Das Verfahren wird in der Amtssprache des zuständigen Kantons geführt. Bei mehreren Amtssprachen regeln die Kantone den Gebrauch der Sprachen.
+
+<sup>2</sup>
+
+Das kantonale Recht kann vorsehen, dass auf Antrag sämtlicher Parteien folgende Sprachen benutzt werden:
+
+- a. eine andere Landessprache, wobei keine Partei auf die Verfahrenssprache nach Absatz 1 zum Voraus verzichten kann;
+- b. die englische Sprache in internationalen handelsrechtlichen Streitigkeiten nach Artikel 6 Absatz 4 Buchstabe c vor dem Handelsgericht oder dem ordentlichen Gericht.[^87]
 
 #### 2. Abschnitt: Eingaben der Parteien
 
-###### Art. 130[^57] Form
+###### Art. 130[^88] Form
 
 <sup>1</sup> Eingaben sind dem Gericht in Papierform oder elektronisch einzureichen. Sie sind zu unterzeichnen.
 
 <sup>2</sup>
 
-Bei elektronischer Einreichung muss die Eingabe mit einer qualifizierten elektronischen Signatur gemäss Bundesgesetz vom 18. März 2016<sup>[^58]</sup> über die elektronische Signatur versehen werden. Der Bundesrat regelt:
+Bei elektronischer Einreichung muss die Eingabe mit einer qualifizierten elektronischen Signatur gemäss Bundesgesetz vom 18. März 2016<sup>[^89]</sup> über die elektronische Signatur versehen werden. Der Bundesrat regelt:
 
 - a. das Format der Eingabe und ihrer Beilagen;
 - b. die Art und Weise der Übermittlung;
@@ -1106,7 +1157,7 @@ Die Vorladung enthält:
 - a. Name und Adresse der vorgeladenen Person;
 - b. die Prozesssache und die Parteien;
 - c. die Eigenschaft, in welcher die Person vorgeladen wird;
-- d. Ort, Datum und Zeit des geforderten Erscheinens;
+- d.[^90] Ort, Datum und Zeit des geforderten Erscheinens oder der geforderten Verfügbarkeit beim Einsatz elektronischer Mittel zur Ton- und Bildübertragung;
 - e. die Prozesshandlung, zu der vorgeladen wird;
 - f. die Säumnisfolgen;
 - g. das Datum der Vorladung und die Unterschrift des Gerichts.
@@ -1151,9 +1202,9 @@ Sie gilt zudem als erfolgt:
 
 <sup>4</sup> Andere Sendungen kann das Gericht durch gewöhnliche Post zustellen.
 
-###### Art. 139[^59] Elektronische Zustellung
+###### Art. 139[^91] Elektronische Zustellung
 
-<sup>1</sup> Mit dem Einverständnis der betroffenen Person können Vorladungen, Verfügungen und Entscheide elektronisch zugestellt werden. Sie sind mit einer elektronischen Signatur gemäss Bundesgesetz vom 18. März 2016[^60] über die elektronische Signatur zu versehen.
+<sup>1</sup> Mit dem Einverständnis der betroffenen Person können Vorladungen, Verfügungen und Entscheide elektronisch zugestellt werden. Sie sind mit einer elektronischen Signatur gemäss Bundesgesetz vom 18. März 2016[^92] über die elektronische Signatur zu versehen.
 
 <sup>2</sup>
 
@@ -1180,6 +1231,30 @@ Die Zustellung erfolgt durch Publikation im kantonalen Amtsblatt oder im Schweiz
 
 <sup>2</sup> Die Zustellung gilt am Tag der Publikation als erfolgt.
 
+#### 5. Abschnitt:[^93] Einsatz elektronischer Mittel zur Ton- und Bildübertragung
+
+###### Art. 141a Grundsätze
+
+<sup>1</sup> Das Gericht kann mündliche Prozesshandlungen auf Antrag oder von Amtes wegen mittels elektronischer Mittel zur Ton- und Bildübertragung, insbesondere mittels Videokonferenz, durchführen oder den am Verfahren beteiligten Personen die Teilnahme mittels solcher Mittel gestatten, sofern das Gesetz nichts anderes bestimmt und sämtliche Parteien damit einverstanden sind.
+
+<sup>2</sup> Sofern dieses Gesetz das persönliche Erscheinen der Parteien verlangt, ist der Einsatz elektronischer Mittel nur zulässig, wenn die Parteien damit einverstanden sind und keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
+<sup>3</sup> Sofern eine Verhandlung nach diesem Gesetz öffentlich ist, gewährt das Gericht auf Antrag hin den Zugang vor Ort. Das Gericht kann den Zugang auch ohne vorherigen Antrag über elektronische Mittel gewähren.
+
+###### Art. 141b Voraussetzungen
+
+<sup>1</sup>
+
+Für den Einsatz elektronischer Mittel zur Ton- und Bildübertragung müssen folgende Voraussetzungen erfüllt sein:
+
+- a. Die Übertragung von Ton und Bild zwischen sämtlichen an der Prozesshandlung beteiligten Personen erfolgt zeitgleich.
+- b. Bei Zeugeneinvernahmen, Parteibefragungen, Beweisaussagen und persönlichen Anhörungen erfolgt eine Aufzeichnung; bei den übrigen Verhandlungen kann ausnahmsweise auf Antrag oder von Amtes wegen eine Aufzeichnung erfolgen, soweit eine Verhandlung nicht ausschliesslich der freien Erörterung des Streitgegenstandes oder dem Versuch der Einigung dient.
+- c. Der Datenschutz und die Datensicherheit sind gewährleistet.
+
+<sup>2</sup> Mit dem Einverständnis der betroffenen Personen kann ausnahmsweise auf die Übertragung des Bildes verzichtet werden, wenn besondere Dringlichkeit oder andere besondere Umstände des Einzelfalls vorliegen.
+
+<sup>3</sup> Der Bundesrat regelt die technischen Voraussetzungen und die Anforderungen an den Datenschutz und die Datensicherheit.
+
 ### 3. Kapitel: Fristen, Säumnis und Wiederherstellung
 
 #### 1. Abschnitt: Fristen
@@ -1187,6 +1262,8 @@ Die Zustellung erfolgt durch Publikation im kantonalen Amtsblatt oder im Schweiz
 ###### Art. 142 Beginn und Berechnung
 
 <sup>1</sup> Fristen, die durch eine Mitteilung oder den Eintritt eines Ereignisses ausgelöst werden, beginnen am folgenden Tag zu laufen.
+
+<sup>1bis</sup> Erfolgt die Zustellung einer Sendung an einem Samstag, einem Sonntag oder einem am Gerichtsort vom Bundesrecht oder vom kantonalen Recht anerkannten Feiertag durch gewöhnliche Post (Art. 138 Abs. 4), so gilt die Mitteilung nach Absatz 1 am nächsten Werktag als erfolgt.[^94]
 
 <sup>2</sup> Berechnet sich eine Frist nach Monaten, so endet sie im letzten Monat an dem Tag, der dieselbe Zahl trägt wie der Tag, an dem die Frist zu laufen begann. Fehlt der entsprechende Tag, so endet die Frist am letzten Tag des Monats.
 
@@ -1196,7 +1273,9 @@ Die Zustellung erfolgt durch Publikation im kantonalen Amtsblatt oder im Schweiz
 
 <sup>1</sup> Eingaben müssen spätestens am letzten Tag der Frist beim Gericht eingereicht oder zu dessen Handen der Schweizerischen Post oder einer schweizerischen diplomatischen oder konsularischen Vertretung übergeben werden.
 
-<sup>2</sup> Bei elektronischer Einreichung ist für die Wahrung einer Frist der Zeitpunkt massgebend, in dem die Quittung ausgestellt wird, die bestätigt, dass alle Schritte abgeschlossen sind, die auf der Seite der Partei für die Übermittlung notwendig sind.[^61]
+<sup>1bis</sup> Eingaben, die innert der Frist irrtümlich bei einem unzuständigen schweizerischen Gericht eingereicht werden, gelten als rechtzeitig eingereicht. Ist ein anderes Gericht in der Schweiz zuständig, leitet das unzuständige Gericht die Eingabe von Amtes wegen weiter.[^95]
+
+<sup>2</sup> Bei elektronischer Einreichung ist für die Wahrung einer Frist der Zeitpunkt massgebend, in dem die Quittung ausgestellt wird, die bestätigt, dass alle Schritte abgeschlossen sind, die auf der Seite der Partei für die Übermittlung notwendig sind.[^96]
 
 <sup>3</sup> Die Frist für eine Zahlung an das Gericht ist eingehalten, wenn der Betrag spätestens am letzten Tag der Frist zugunsten des Gerichts der Schweizerischen Post übergeben oder einem Post- oder Bankkonto in der Schweiz belastet worden ist.
 
@@ -1225,7 +1304,7 @@ Dieser Fristenstillstand gilt nicht für:
 
 <sup>3</sup> Die Parteien sind auf die Ausnahmen nach Absatz 2 hinzuweisen.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen des SchKG[^62] über die Betreibungsferien und den Rechtsstillstand.
+<sup>4</sup> Die Bestimmungen dieses Gesetzes über den Stillstand der Fristen sind für alle Klagen nach dem SchKG[^97], die vor einem Gericht einzureichen sind, anwendbar. Sie sind für die Beschwerde vor der Aufsichtsbehörde nicht anwendbar.[^98]
 
 ###### Art. 146 Wirkungen des Stillstandes
 
@@ -1251,9 +1330,9 @@ Dieser Fristenstillstand gilt nicht für:
 
 <sup>3</sup> Ist ein Entscheid eröffnet worden, so kann die Wiederherstellung nur innerhalb von sechs Monaten seit Eintritt der Rechtskraft verlangt werden.
 
-###### Art. 149 Verfahren der Wiederherstellung
+###### Art. 149[^99] Verfahren der Wiederherstellung
 
-Das Gericht gibt der Gegenpartei Gelegenheit zur Stellungnahme und entscheidet endgültig.
+Das Gericht gibt der Gegenpartei Gelegenheit zur Stellungnahme und entscheidet endgültig, es sei denn, die Verweigerung der Wiederherstellung hat den definitiven Rechtsverlust zur Folge.
 
 ## 10. Titel: Beweis
 
@@ -1327,10 +1406,10 @@ Ist eine juristische Person Partei, so werden ihre Organe im Beweisverfahren wie
 Die Parteien und Dritte sind zur Mitwirkung bei der Beweiserhebung verpflichtet. Insbesondere haben sie:
 
 - a. als Partei, als Zeugin oder als Zeuge wahrheitsgemäss auszusagen;
-- b.[^63] Urkunden herauszugeben; ausgenommen sind Unterlagen aus dem Verkehr einer Partei oder einer Drittperson mit einer Anwältin oder einem Anwalt, die oder der zur berufsmässigen Vertretung berechtigt ist, oder mit einer Patentanwältin oder einem Patentanwalt im Sinne von Artikel 2 des Patentanwaltsgesetzes vom 20. März 2009[^64];
+- b.[^100] Urkunden herauszugeben; ausgenommen sind Unterlagen aus dem Verkehr einer Partei oder einer Drittperson mit einer Anwältin oder einem Anwalt, die oder der zur berufsmässigen Vertretung berechtigt ist, oder mit einer Patentanwältin oder einem Patentanwalt im Sinne von Artikel 2 des Patentanwaltsgesetzes vom 20. März 2009[^101];
 - c. einen Augenschein an Person oder Eigentum durch Sachverständige zu dulden.
 
-<sup>2</sup> Über die Mitwirkungspflicht einer minderjährigen Person entscheidet das Gericht nach seinem Ermessen.[^65] Es berücksichtigt dabei das Kindeswohl.
+<sup>2</sup> Über die Mitwirkungspflicht einer minderjährigen Person entscheidet das Gericht nach seinem Ermessen.[^102] Es berücksichtigt dabei das Kindeswohl.
 
 <sup>3</sup> Dritte, die zur Mitwirkung verpflichtet sind, haben Anspruch auf eine angemessene Entschädigung.
 
@@ -1353,7 +1432,7 @@ Verweigert eine Partei oder eine dritte Person die Mitwirkung berechtigterweise,
 Eine Partei kann die Mitwirkung verweigern, wenn sie:
 
 - a. eine ihr im Sinne von Artikel 165 nahestehende Person der Gefahr strafrechtlicher Verfolgung oder zivilrechtlicher Verantwortlichkeit aussetzen würde;
-- b. sich wegen Verletzung eines Geheimnisses nach Artikel 321 des Strafgesetzbuchs (StGB)[^66] strafbar machen würde; ausgenommen sind die Revisorinnen und Revisoren; Artikel 166 Absatz 1 Buchstabe b dritter Teilsatz gilt sinngemäss.
+- b. sich wegen Verletzung eines Geheimnisses nach Artikel 321 des Strafgesetzbuchs (StGB)[^103] strafbar machen würde; ausgenommen sind die Revisorinnen und Revisoren; Artikel 166 Absatz 1 Buchstabe b dritter Teilsatz gilt sinngemäss.
 
 <sup>2</sup> Die Trägerinnen und Träger anderer gesetzlich geschützter Geheimnisse können die Mitwirkung verweigern, wenn sie glaubhaft machen, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt.
 
@@ -1373,7 +1452,7 @@ Jede Mitwirkung können verweigern:
 - b. wer mit einer Partei gemeinsame Kinder hat;
 - c. wer mit einer Partei in gerader Linie oder in der Seitenlinie bis und mit dem dritten Grad verwandt oder verschwägert ist;
 - d. die Pflegeeltern, die Pflegekinder und die Pflegegeschwister einer Partei;
-- e.[^67] die für eine Partei zur Vormundschaft oder zur Beistandschaft eingesetzte Person.
+- e.[^104] die für eine Partei zur Vormundschaft oder zur Beistandschaft eingesetzte Person.
 
 <sup>2</sup> Die eingetragene Partnerschaft ist der Ehe gleichgestellt.
 
@@ -1386,9 +1465,9 @@ Jede Mitwirkung können verweigern:
 Eine dritte Person kann die Mitwirkung verweigern:
 
 - a. zur Feststellung von Tatsachen, die sie oder eine ihr im Sinne von Artikel 165 nahestehende Person der Gefahr strafrechtlicher Verfolgung oder zivilrechtlicher Verantwortlichkeit aussetzen würde;
-- b. soweit sie sich wegen Verletzung eines Geheimnisses nach Artikel 321 StGB[^68] strafbar machen würde; ausgenommen sind die Revisorinnen und Revisoren; mit Ausnahme der Anwältinnen und Anwälte sowie der Geistlichen haben Dritte jedoch mitzuwirken, wenn sie einer Anzeigepflicht unterliegen oder wenn sie von der Geheimhaltungspflicht entbunden worden sind, es sei denn, sie machen glaubhaft, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt;
-- c.[^69] zur Feststellung von Tatsachen, die ihr als Beamtin oder Beamter im Sinne von Artikel 110 Absatz 3 StGB oder als Behördenmitglied in ihrer amtlichen Eigenschaft anvertraut worden sind oder die sie bei Ausübung ihres Amtes oder bei Ausübung ihrer Hilfstätigkeit für eine Beamtin oder einen Beamten oder eine Behörde wahrgenommen hat; sie hat auszusagen, wenn sie einer Anzeigepflicht unterliegt oder wenn sie von ihrer vorgesetzten Behörde zur Aussage ermächtigt worden ist;
-- d.[^70] wenn sie als Ombudsperson, Ehe- oder Familienberaterin oder -berater, Mediatorin oder Mediator über Tatsachen aussagen müsste, die sie im Rahmen der betreffenden Tätigkeit wahrgenommen hat;
+- b. soweit sie sich wegen Verletzung eines Geheimnisses nach Artikel 321 StGB[^105] strafbar machen würde; ausgenommen sind die Revisorinnen und Revisoren; mit Ausnahme der Anwältinnen und Anwälte sowie der Geistlichen haben Dritte jedoch mitzuwirken, wenn sie einer Anzeigepflicht unterliegen oder wenn sie von der Geheimhaltungspflicht entbunden worden sind, es sei denn, sie machen glaubhaft, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt;
+- c.[^106] zur Feststellung von Tatsachen, die ihr als Beamtin oder Beamter im Sinne von Artikel 110 Absatz 3 StGB oder als Behördenmitglied in ihrer amtlichen Eigenschaft anvertraut worden sind oder die sie bei Ausübung ihres Amtes oder bei Ausübung ihrer Hilfstätigkeit für eine Beamtin oder einen Beamten oder eine Behörde wahrgenommen hat; sie hat auszusagen, wenn sie einer Anzeigepflicht unterliegt oder wenn sie von ihrer vorgesetzten Behörde zur Aussage ermächtigt worden ist;
+- d.[^107] wenn sie als Ombudsperson, Ehe- oder Familienberaterin oder -berater, Mediatorin oder Mediator über Tatsachen aussagen müsste, die sie im Rahmen der betreffenden Tätigkeit wahrgenommen hat;
 - e. über die Identität der Autorin oder des Autors oder über Inhalt und Quellen ihrer Informationen, wenn sie sich beruflich oder als Hilfsperson mit der Veröffentlichung von Informationen im redaktionellen Teil eines periodisch erscheinenden Mediums befasst.
 
 <sup>2</sup> Die Trägerinnen und Träger anderer gesetzlich geschützter Geheimnisse können die Mitwirkung verweigern, wenn sie glaubhaft machen, dass das Geheimhaltungsinteresse das Interesse an der Wahrheitsfindung überwiegt.
@@ -1402,13 +1481,31 @@ Eine dritte Person kann die Mitwirkung verweigern:
 Verweigert die dritte Person die Mitwirkung unberechtigterweise, so kann das Gericht:
 
 - a. eine Ordnungsbusse bis zu 1000 Franken anordnen;
-- b. die Strafdrohung nach Artikel 292 StGB[^71] aussprechen;
+- b. die Strafdrohung nach Artikel 292 StGB[^108] aussprechen;
 - c. die zwangsweise Durchsetzung anordnen;
 - d. die Prozesskosten auferlegen, die durch die Verweigerung verursacht worden sind.
 
 <sup>2</sup> Säumnis der dritten Person hat die gleichen Folgen wie deren unberechtigte Verweigerung der Mitwirkung.
 
 <sup>3</sup> Die dritte Person kann die gerichtliche Anordnung mit Beschwerde anfechten.
+
+#### 4. Abschnitt:[^109] Verweigerungsrecht betreffend die Tätigkeit eines unternehmensinternen Rechtsdienstes
+
+###### Art. 167a
+
+<sup>1</sup>
+
+Eine Partei kann die Mitwirkung und die Herausgabe von Unterlagen im Zusammenhang mit der Tätigkeit ihres unternehmensinternen Rechtsdienstes verweigern, wenn:
+
+- a. sie als Rechtseinheit im schweizerischen Handelsregister oder in einem vergleichbaren ausländischen Register eingetragen ist;
+- b. der Rechtsdienst von einer Person geleitet wird, die über ein kantonales Anwaltspatent verfügt oder in ihrem Herkunftsstaat die fachlichen Voraussetzungen für die Ausübung des Anwaltsberufs erfüllt; und
+- c. die betreffende Tätigkeit bei einer Anwältin oder einem Anwalt als berufsspezifisch gelten würde.
+
+<sup>2</sup> Eine dritte Person kann die Mitwirkung und die Herausgabe von Unterlagen im Zusammenhang mit ihrer Tätigkeit in einem unternehmensinternen Rechtsdienst unter den Voraussetzungen nach Absatz 1 verweigern.
+
+<sup>3</sup> Die Parteien und die dritten Personen können Entscheide über die Verweigerung der Mitwirkung nach Absatz 1 und 2 mit Beschwerde anfechten.
+
+<sup>4</sup> Die Kosten für Streitigkeiten über das Verweigerungsrecht nach den Absätzen 1 und 2 werden der Partei oder der dritten Person auferlegt, die sich darauf beruft.
 
 ### 3. Kapitel: Beweismittel
 
@@ -1443,9 +1540,13 @@ Wer nicht Partei ist, kann über Tatsachen Zeugnis ablegen, die er oder sie unmi
 
 <sup>3</sup> Die Befragung kann am Aufenthaltsort der Zeugin oder des Zeugen erfolgen. Die Parteien sind darüber rechtzeitig zu informieren.
 
+###### Art. 170a[^110] Einvernahme mittels Videokonferenz
+
+Das Gericht kann die Einvernahme einer Zeugin oder eines Zeugen mittels Videokonferenz oder anderen elektronischen Mitteln zur Ton- und Bildübertragung durchführen oder eine Zeugin oder einen Zeugen mittels solcher Mittel befragen, während die übrigen Teilnehmerinnen und Teilnehmer in den Räumlichkeiten des Gerichts anwesend sind, sofern keine überwiegenden öffentlichen oder privaten Interessen, namentlich die Sicherheit der Zeugin oder des Zeugen, entgegenstehen.
+
 ###### Art. 171 Form der Einvernahme
 
-<sup>1</sup> Die Zeugin oder der Zeuge wird vor der Einvernahme zur Wahrheit ermahnt; nach Vollendung des 14. Altersjahres wird die Zeugin oder der Zeuge zudem auf die strafrechtlichen Folgen des falschen Zeugnisses (Art. 307 StGB[^72]) hingewiesen.
+<sup>1</sup> Die Zeugin oder der Zeuge wird vor der Einvernahme zur Wahrheit ermahnt; nach Vollendung des 14. Altersjahres wird die Zeugin oder der Zeuge zudem auf die strafrechtlichen Folgen des falschen Zeugnisses (Art. 307 StGB[^111]) hingewiesen.
 
 <sup>2</sup> Das Gericht befragt jede Zeugin und jeden Zeugen einzeln und in Abwesenheit der andern; vorbehalten bleibt die Konfrontation.
 
@@ -1475,17 +1576,25 @@ Das Gericht kann einer sachverständigen Zeugin oder einem sachverständigen Zeu
 
 ###### Art. 176 Protokoll
 
-<sup>1</sup> Die Aussagen werden in ihrem wesentlichen Inhalt zu Protokoll genommen, der Zeugin oder dem Zeugen vorgelesen oder zum Lesen vorgelegt und von der Zeugin oder dem Zeugen unterzeichnet. Zu Protokoll genommen werden auch abgelehnte Ergänzungsfragen der Parteien, wenn dies eine Partei verlangt.[^73]
+<sup>1</sup> Die Aussagen werden in ihrem wesentlichen Inhalt zu Protokoll genommen, der Zeugin oder dem Zeugen vorgelesen oder zum Lesen vorgelegt und von der Zeugin oder dem Zeugen unterzeichnet. Zu Protokoll genommen werden auch abgelehnte Ergänzungsfragen der Parteien, wenn dies eine Partei verlangt.[^112]
 
 <sup>2</sup> Die Aussagen können zusätzlich auf Tonband, auf Video oder mit anderen geeigneten technischen Hilfsmitteln aufgezeichnet werden.
 
-<sup>3</sup> Werden die Aussagen während einer Verhandlung mit technischen Hilfsmitteln nach Absatz 2 aufgezeichnet, so kann das Gericht oder das einvernehmende Gerichtsmitglied darauf verzichten, der Zeugin oder dem Zeugen das Protokoll vorzulesen oder zum Lesen vorzulegen und von der Zeugin oder dem Zeugen unterzeichnen zu lassen. Die Aufzeichnungen werden zu den Akten genommen und zusammen mit dem Protokoll aufbewahrt.[^74]
+<sup>3</sup> …[^113]
+
+###### Art. 176a[^114] Protokollierung bei Aufzeichnung
+
+Werden die Aussagen während einer Verhandlung mit technischen Hilfsmitteln aufgezeichnet, so gelten für die Protokollierung folgende Abweichungen:
+
+- a. Das Protokoll kann nachträglich gestützt auf die Aufzeichnung erstellt werden.
+- b. Das Gericht oder das einvernehmende Gerichtsmitglied kann darauf verzichten, der Zeugin oder dem Zeugen das Protokoll vorzulesen oder zum Lesen vorzulegen und es von ihr oder ihm unterzeichnen zu lassen.
+- c. Die Aufzeichnung wird zu den Akten genommen.
 
 #### 3. Abschnitt: Urkunde
 
-###### Art. 177 Begriff
+###### Art. 177[^115] Begriff
 
-Als Urkunden gelten Dokumente wie Schriftstücke, Zeichnungen, Pläne, Fotos, Filme, Tonaufzeichnungen, elektronische Dateien und dergleichen, die geeignet sind, rechtserhebliche Tatsachen zu beweisen.
+Als Urkunden gelten Dokumente, die geeignet sind, rechtserhebliche Tatsachen zu beweisen, wie Schriftstücke, Zeichnungen, Pläne, Fotos, Filme, Tonaufzeichnungen, elektronische Dateien und dergleichen sowie private Gutachten der Parteien.
 
 ###### Art. 178 Echtheit
 
@@ -1529,7 +1638,7 @@ Die Partei, die sich auf eine Urkunde beruft, hat deren Echtheit zu beweisen, so
 
 <sup>1</sup> Die sachverständige Person ist zur Wahrheit verpflichtet und hat ihr Gutachten fristgerecht abzuliefern.
 
-<sup>2</sup> Das Gericht weist sie auf die Strafbarkeit eines falschen Gutachtens nach Artikel 307 StGB[^75] und der Verletzung des Amtsgeheimnisses nach Artikel 320 StGB sowie auf die Folgen von Säumnis und mangelhafter Auftragserfüllung hin.
+<sup>2</sup> Das Gericht weist sie auf die Strafbarkeit eines falschen Gutachtens nach Artikel 307 StGB[^116] und der Verletzung des Amtsgeheimnisses nach Artikel 320 StGB sowie auf die Folgen von Säumnis und mangelhafter Auftragserfüllung hin.
 
 <sup>3</sup> Die sachverständige Person hat Anspruch auf Entschädigung. Der gerichtliche Entscheid über die Entschädigung ist mit Beschwerde anfechtbar.
 
@@ -1549,9 +1658,9 @@ Die Partei, die sich auf eine Urkunde beruft, hat deren Echtheit zu beweisen, so
 
 ###### Art. 187 Erstattung des Gutachtens
 
-<sup>1</sup> Das Gericht kann mündliche oder schriftliche Erstattung des Gutachtens anordnen. Es kann überdies anordnen, dass die sachverständige Person ihr schriftliches Gutachten in der Verhandlung erläutert.
+<sup>1</sup> Das Gericht kann mündliche oder schriftliche Erstattung des Gutachtens anordnen. Es kann überdies anordnen, dass die sachverständige Person ihr schriftliches Gutachten in der Verhandlung erläutert. Artikel 170*a* gilt sinngemäss.[^117]
 
-<sup>2</sup> Über ein mündliches Gutachten ist sinngemäss nach Artikel 176 Protokoll zu führen.
+<sup>2</sup> Über ein mündliches Gutachten ist sinngemäss nach den Artikeln 176 und 176*a* Protokoll zu führen.[^118]
 
 <sup>3</sup> Sind mehrere sachverständige Personen beauftragt, so erstattet jede von ihnen ein Gutachten, sofern das Gericht nichts anderes anordnet.
 
@@ -1597,11 +1706,11 @@ Das Schiedsgutachten bindet das Gericht hinsichtlich der darin festgestellten Ta
 
 <sup>1</sup> Das Gericht kann eine oder beide Parteien von Amtes wegen zur Beweisaussage unter Strafdrohung verpflichten.
 
-<sup>2</sup> Die Parteien werden vor der Beweisaussage zur Wahrheit ermahnt und auf die Straffolgen einer Falschaussage hingewiesen (Art. 306 StGB[^76]).
+<sup>2</sup> Die Parteien werden vor der Beweisaussage zur Wahrheit ermahnt und auf die Straffolgen einer Falschaussage hingewiesen (Art. 306 StGB[^119]).
 
-###### Art. 193 Protokoll
+###### Art. 193[^120] Protokoll und Durchführung mittels Videokonferenz
 
-Für das Protokoll der Parteibefragung und der Beweisaussage gilt Artikel 176 sinngemäss.
+Für die Parteibefragung und die Beweisaussage gelten die Artikel 170*a,* 176 und 176*a* sinngemäss.
 
 ## 11. Titel: Rechtshilfe zwischen schweizerischen Gerichten
 
@@ -1609,7 +1718,7 @@ Für das Protokoll der Parteibefragung und der Beweisaussage gilt Artikel 176 si
 
 <sup>1</sup> Die Gerichte sind gegenseitig zur Rechtshilfe verpflichtet.
 
-<sup>2</sup> Sie verkehren direkt miteinander[^77].
+<sup>2</sup> Sie verkehren direkt miteinander[^121].
 
 ###### Art. 195 Direkte Prozesshandlungen in einem andern Kanton
 
@@ -1638,13 +1747,13 @@ Dem Entscheidverfahren geht ein Schlichtungsversuch vor einer Schlichtungsbehör
 Das Schlichtungsverfahren entfällt:
 
 - a. im summarischen Verfahren;
-- a<sup>bis</sup>.[^78] bei Klagen wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^79] oder betreffend eine elektronische Überwachung nach Artikel 28*c* ZGB;
+- a<sup>bis</sup>.[^122] bei Klagen wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^123] oder betreffend eine elektronische Überwachung nach Artikel 28*c* ZGB;
 - b. bei Klagen über den Personenstand;
-- b<sup>bis</sup>.[^80] bei Klagen über den Unterhalt des Kindes und weitere Kinderbelange, wenn vor der Klage ein Elternteil die Kindesschutzbehörde angerufen hat (Art. 298*b* und 298*d* ZGB[^81]);
+- b<sup>bis</sup>.[^124] bei Klagen über den Unterhalt von minder- und volljährigen Kindern und weitere Kinderbelange;
 - c. im Scheidungsverfahren;
-- d.[^82] im Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft;
+- d.[^125] im Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft;
 - e.
-  bei folgenden Klagen aus dem SchKG[^83]:
+  bei folgenden Klagen aus dem SchKG[^126]:
   - 1. Aberkennungsklage (Art. 83 Abs. 2 SchKG),
   - 2. Feststellungsklage (Art. 85*a* SchKG),
   - 3. Widerspruchsklage (Art. 106–109 SchKG),
@@ -1653,9 +1762,10 @@ Das Schlichtungsverfahren entfällt:
   - 6. Kollokationsklage (Art. 148 und 250 SchKG),
   - 7. Klage auf Feststellung neuen Vermögens (Art. 265*a* SchKG),
   - 8. Klage auf Rückschaffung von Retentionsgegenständen (Art. 284 SchKG);
-- f. bei Streitigkeiten, für die nach den Artikeln 5 und 6 dieses Gesetzes eine einzige kantonale Instanz zuständig ist;
+- f.[^127] bei Streitigkeiten, für die nach Artikel 7 dieses Gesetzes eine einzige kantonale Instanz zuständig ist;
 - g. bei der Hauptintervention, der Widerklage und der Streitverkündungsklage;
-- h. wenn das Gericht Frist für eine Klage gesetzt hat.
+- h.[^128] wenn das Gericht eine Frist für eine Klage gesetzt hat sowie bei Klagen, die mit einer solchen Klage vereint werden, sofern die Klagen in einem sachlichen Zusammenhang stehen;
+- i.[^129] bei Klagen vor dem Bundespatentgericht.
 
 ###### Art. 199 Verzicht auf das Schlichtungsverfahren
 
@@ -1667,13 +1777,15 @@ Die klagende Partei kann einseitig auf das Schlichtungsverfahren verzichten, wen
 
 - a. die beklagte Partei Sitz oder Wohnsitz im Ausland hat;
 - b. der Aufenthaltsort der beklagten Partei unbekannt ist;
-- c. in Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^84].
+- c. in Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^130].
+
+<sup>3</sup> Bei Streitigkeiten, für die nach den Artikeln 5, 6 und 8 eine einzige kantonale Instanz zuständig ist, kann die klagende Partei die Klage direkt beim Gericht einreichen.[^131]
 
 ###### Art. 200 Paritätische Schlichtungsbehörden
 
 <sup>1</sup> Bei Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen besteht die Schlichtungsbehörde aus einer vorsitzenden Person und einer paritätischen Vertretung.
 
-<sup>2</sup> Bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^85] besteht die Schlichtungsbehörde aus einer vorsitzenden Person und einer paritätischen Vertretung der Arbeitgeber- und Arbeitnehmerseite und des öffentlichen und privaten Bereichs; die Geschlechter müssen paritätisch vertreten sein.
+<sup>2</sup> Bei Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^132] besteht die Schlichtungsbehörde aus einer vorsitzenden Person und einer paritätischen Vertretung der Arbeitgeber- und Arbeitnehmerseite und des öffentlichen und privaten Bereichs; die Geschlechter müssen paritätisch vertreten sein.
 
 ###### Art. 201 Aufgaben der Schlichtungsbehörde
 
@@ -1691,13 +1803,13 @@ Die klagende Partei kann einseitig auf das Schlichtungsverfahren verzichten, wen
 
 <sup>3</sup> Die Schlichtungsbehörde stellt der Gegenpartei das Schlichtungsgesuch unverzüglich zu und lädt gleichzeitig die Parteien zur Vermittlung vor.
 
-<sup>4</sup> In den Angelegenheiten nach Artikel 200 kann sie, soweit ein Urteilsvorschlag nach Artikel 210 oder ein Entscheid nach Artikel 212 in Frage kommt, ausnahmsweise einen Schriftenwechsel durchführen.
+<sup>4</sup> In den Angelegenheiten nach Artikel 200 kann sie, soweit ein Entscheidvorschlag[^133] nach Artikel 210 oder ein Entscheid nach Artikel 212 in Frage kommt, ausnahmsweise einen Schriftenwechsel durchführen.
 
 ###### Art. 203 Verhandlung
 
 <sup>1</sup> Die Verhandlung hat innert zwei Monaten seit Eingang des Gesuchs oder nach Abschluss des Schriftenwechsels stattzufinden.
 
-<sup>2</sup> Die Schlichtungsbehörde lässt sich allfällige Urkunden vorlegen und kann einen Augenschein durchführen. Soweit ein Urteilsvorschlag nach Artikel 210 oder ein Entscheid nach Artikel 212 in Frage kommt, kann sie auch die übrigen Beweismittel abnehmen, wenn dies das Verfahren nicht wesentlich verzögert.
+<sup>2</sup> Die Schlichtungsbehörde lässt sich allfällige Urkunden vorlegen und kann einen Augenschein durchführen. Soweit ein Entscheidvorschlag nach Artikel 210 oder ein Entscheid nach Artikel 212 in Frage kommt, kann sie auch die übrigen Beweismittel abnehmen, wenn dies das Verfahren nicht wesentlich verzögert.
 
 <sup>3</sup> Die Verhandlung ist nicht öffentlich. In den Angelegenheiten nach Artikel 200 kann die Schlichtungsbehörde die Öffentlichkeit ganz oder teilweise zulassen, wenn ein öffentliches Interesse besteht.
 
@@ -1705,17 +1817,18 @@ Die klagende Partei kann einseitig auf das Schlichtungsverfahren verzichten, wen
 
 ###### Art. 204 Persönliches Erscheinen
 
-<sup>1</sup> Die Parteien müssen persönlich zur Schlichtungsverhandlung erscheinen.
+<sup>1</sup> Die Parteien müssen persönlich zur Schlichtungsverhandlung erscheinen. Ist eine juristische Person Partei, so muss für sie entweder ein Organ oder eine Person erscheinen, die mit einer kaufmännischen Handlungsvollmacht ausgestattet, zur Prozessführung sowie zum Abschluss eines Vergleichs befugt und mit dem Streitgegenstand vertraut ist.[^134]
 
-<sup>2</sup> Sie können sich von einer Rechtsbeiständin, einem Rechtsbeistand oder einer Vertrauensperson begleiten lassen.
+<sup>2</sup> Die Parteien können sich von einer Rechtsbeiständin, einem Rechtsbeistand oder einer Vertrauensperson begleiten lassen.[^135]
 
 <sup>3</sup>
 
 Nicht persönlich erscheinen muss und sich vertreten lassen kann, wer:
 
-- a. ausserkantonalen oder ausländischen Wohnsitz hat;
+- a.[^136] ausserkantonalen oder ausländischen Wohnsitz oder Sitz hat;
 - b. wegen Krankheit, Alter oder anderen wichtigen Gründen verhindert ist;
-- c. in Streitigkeiten nach Artikel 243 als Arbeitgeber beziehungsweise als Versicherer eine angestellte Person oder als Vermieter die Liegenschaftsverwaltung delegiert, sofern diese zum Abschluss eines Vergleichs schriftlich ermächtigt sind.
+- c. in Streitigkeiten nach Artikel 243 als Arbeitgeber beziehungsweise als Versicherer eine angestellte Person oder als Vermieter die Liegenschaftsverwaltung delegiert, sofern diese zum Abschluss eines Vergleichs schriftlich ermächtigt sind;
+- d.[^137] eine von mehreren klagenden oder beklagten Parteien ist, sofern eine der Parteien anwesend und befugt ist, die anderen klagenden oder beklagten Parteien zu vertreten und einen Vergleich in deren Namen abzuschliessen.
 
 <sup>4</sup> Die Gegenpartei ist über die Vertretung vorgängig zu orientieren.
 
@@ -1723,7 +1836,7 @@ Nicht persönlich erscheinen muss und sich vertreten lassen kann, wer:
 
 <sup>1</sup> Aussagen der Parteien dürfen weder protokolliert noch später im Entscheidverfahren verwendet werden.
 
-<sup>2</sup> Vorbehalten ist die Verwendung der Aussagen im Falle eines Urteilsvorschlages oder Entscheides der Schlichtungsbehörde.
+<sup>2</sup> Vorbehalten ist die Verwendung der Aussagen im Falle eines Entscheidvorschlages oder Entscheides der Schlichtungsbehörde.
 
 ###### Art. 206 Säumnis
 
@@ -1732,6 +1845,8 @@ Nicht persönlich erscheinen muss und sich vertreten lassen kann, wer:
 <sup>2</sup> Bei Säumnis der beklagten Partei verfährt die Schlichtungsbehörde, wie wenn keine Einigung zu Stande gekommen wäre (Art. 209–212).
 
 <sup>3</sup> Bei Säumnis beider Parteien wird das Verfahren als gegenstandslos abgeschrieben.
+
+<sup>4</sup> Eine säumige Partei kann mit einer Ordnungsbusse bis zu 1000 Franken bestraft werden.[^138]
 
 ###### Art. 207 Kosten des Schlichtungsverfahrens
 
@@ -1775,25 +1890,25 @@ Die Klagebewilligung enthält:
 
 <sup>3</sup> Nach Eröffnung berechtigt die Klagebewilligung während dreier Monate zur Einreichung der Klage beim Gericht.
 
-<sup>4</sup> In Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht beträgt die Klagefrist 30 Tage. Vorbehalten bleiben weitere besondere gesetzliche und gerichtliche Klagefristen.
+<sup>4</sup> In Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht beträgt die Klagefrist 30 Tage.[^139]
 
-### 4. Kapitel: Urteilsvorschlag und Entscheid
+### 4. Kapitel: Entscheidvorschlag und Entscheid
 
-###### Art. 210 Urteilsvorschlag
+###### Art. 210 Entscheidvorschlag
 
 <sup>1</sup>
 
-Die Schlichtungsbehörde kann den Parteien einen Urteilsvorschlag unterbreiten in:
+Die Schlichtungsbehörde kann den Parteien einen Entscheidvorschlag unterbreiten in:[^140]
 
-- a. Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^86];
+- a. Streitigkeiten nach dem Gleichstellungsgesetz vom 24. März 1995[^141];
 - b. Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht, sofern die Hinterlegung von Miet- und Pachtzinsen, der Schutz vor missbräuchlichen Miet- und Pachtzinsen, der Kündigungsschutz oder die Erstreckung des Miet- und Pachtverhältnisses betroffen ist;
-- c. den übrigen vermögensrechtlichen Streitigkeiten bis zu einem Streitwert von 5000 Franken.
+- c.[^142] den übrigen vermögensrechtlichen Streitigkeiten bis zu einem Streitwert von 10 000 Franken.
 
-<sup>2</sup> Der Urteilsvorschlag kann eine kurze Begründung enthalten; im Übrigen gilt Artikel 238 sinngemäss.
+<sup>2</sup> Der Entscheidvorschlag kann eine kurze Begründung enthalten; im Übrigen gilt Artikel 238 sinngemäss.
 
 ###### Art. 211 Wirkungen
 
-<sup>1</sup> Der Urteilsvorschlag gilt als angenommen und hat die Wirkungen eines rechtskräftigen Entscheids, wenn ihn keine Partei innert 20 Tagen seit der schriftlichen Eröffnung ablehnt. Die Ablehnung bedarf keiner Begründung.
+<sup>1</sup> Der Entscheidvorschlag gilt als angenommen und hat die Wirkungen eines rechtskräftigen Entscheids, wenn ihn keine Partei innert 20 Tagen seit der schriftlichen Eröffnung ablehnt. Die Ablehnung bedarf keiner Begründung.
 
 <sup>2</sup>
 
@@ -1802,15 +1917,17 @@ Nach Eingang der Ablehnung stellt die Schlichtungsbehörde die Klagebewilligung 
 - a. in den Angelegenheiten nach Artikel 210 Absatz 1 Buchstabe b: der ablehnenden Partei;
 - b. in den übrigen Fällen: der klagenden Partei.
 
-<sup>3</sup> Wird die Klage in den Angelegenheiten nach Artikel 210 Absatz 1 Buchstabe b nicht rechtzeitig eingereicht, so gilt der Urteilsvorschlag als anerkannt und er hat die Wirkungen eines rechtskräftigen Entscheides.
+<sup>3</sup> Wird die Klage in den Angelegenheiten nach Artikel 210 Absatz 1 Buchstabe b nicht rechtzeitig eingereicht, so gilt der Entscheidvorschlag als anerkannt und er hat die Wirkungen eines rechtskräftigen Entscheides.
 
-<sup>4</sup> Die Parteien sind im Urteilsvorschlag auf die Wirkungen nach den Absätzen 1–3 hinzuweisen.
+<sup>4</sup> Die Parteien sind im Entscheidvorschlag auf die Wirkungen nach den Absätzen 1–3 hinzuweisen.
 
 ###### Art. 212 Entscheid
 
 <sup>1</sup> Vermögensrechtliche Streitigkeiten bis zu einem Streitwert von 2000 Franken kann die Schlichtungsbehörde entscheiden, sofern die klagende Partei einen entsprechenden Antrag stellt.
 
 <sup>2</sup> Das Verfahren ist mündlich.
+
+<sup>3</sup> Bei einem Entscheid gemäss Absatz 1 legt die Schlichtungsbehörde die Gerichtskosten und die Parteientschädigung fest.[^143]
 
 ## 2. Titel: Mediation
 
@@ -1850,7 +1967,7 @@ Die Parteien können gemeinsam die Genehmigung der in der Mediation erzielten Ve
 
 <sup>2</sup>
 
-In kindesrechtlichen Angelegenheiten haben die Parteien Anspruch auf eine unentgeltliche Mediation, wenn:[^87]
+In kindesrechtlichen Angelegenheiten haben die Parteien Anspruch auf eine unentgeltliche Mediation, wenn:[^144]
 
 - a. ihnen die erforderlichen Mittel fehlen; und
 - b. das Gericht die Durchführung einer Mediation empfiehlt.
@@ -1915,6 +2032,13 @@ Mit der Klage sind folgende Beilagen einzureichen:
 
 <sup>1</sup> Die beklagte Partei kann in der Klageantwort Widerklage erheben, wenn der geltend gemachte Anspruch nach der gleichen Verfahrensart wie die Hauptklage zu beurteilen ist.
 
+<sup>1bis</sup>
+
+Die Widerklage ist auch zulässig und zusammen mit der Hauptklage im ordentlichen Verfahren zu beurteilen, wenn:
+
+- a. der geltend gemachte Anspruch lediglich aufgrund des Streitwerts im vereinfachten Verfahren, die Hauptklage aber im ordentlichen Verfahren zu beurteilen ist; oder
+- b. mit der Widerklage auf Feststellung des Nichtbestehens eines Rechts oder Rechtsverhältnisses geklagt wird, nachdem mit der Hauptklage nur ein Teil eines Anspruchs aus diesem Recht oder Rechtsverhältnis eingeklagt wurde und deshalb lediglich aufgrund des Streitwerts das vereinfachte Verfahren Anwendung findet.[^145]
+
 <sup>2</sup> Übersteigt der Streitwert der Widerklage die sachliche Zuständigkeit des Gerichts, so hat dieses beide Klagen dem Gericht mit der höheren sachlichen Zuständigkeit zu überweisen.
 
 <sup>3</sup> Wird Widerklage erhoben, so setzt das Gericht der klagenden Partei eine Frist zur schriftlichen Antwort. Widerklage auf Widerklage ist unzulässig.
@@ -1954,14 +2078,16 @@ Eine Klageänderung ist zulässig, wenn der geänderte oder neue Anspruch nach d
 
 ###### Art. 229 Neue Tatsachen und Beweismittel
 
-<sup>1</sup>
+<sup>1</sup> Hat weder ein zweiter Schriftenwechsel noch eine Instruktionsverhandlung stattgefunden, so können neue Tatsachen und Beweismittel in der Hauptverhandlung im ersten Parteivortrag nach Artikel 228 Absatz 1 unbeschränkt vorgebracht werden.[^146]
 
-In der Hauptverhandlung werden neue Tatsachen und Beweismittel nur noch berücksichtigt, wenn sie ohne Verzug vorgebracht werden und:
+<sup>2</sup>
 
-- a.[^88] erst nach Abschluss des Schriftenwechsels oder nach der letzten Instruktionsverhandlung entstanden sind (echte Noven); oder
-- b. bereits vor Abschluss des Schriftenwechsels oder vor der letzten Instruktionsverhandlung vorhanden waren, aber trotz zumutbarer Sorgfalt nicht vorher vorgebracht werden konnten (unechte Noven).
+In den anderen Fällen können neue Tatsachen und Beweismittel innerhalb einer vom Gericht festgelegten Frist oder, bei Fehlen einer solchen Frist, spätestens bis zum ersten Parteivortrag in der Hauptverhandlung nach Artikel 228 Absatz 1 vorgebracht werden, wenn sie:
 
-<sup>2</sup> Hat weder ein zweiter Schriftenwechsel noch eine Instruktionsverhandlung stattgefunden, so können neue Tatsachen und Beweismittel zu Beginn der Hauptverhandlung unbeschränkt vorgebracht werden.
+- a. erst nach Abschluss des Schriftenwechsels oder nach der letzten Instruktionsverhandlung entstanden sind (echte Noven); oder
+- b. bereits vor Abschluss des Schriftenwechsels oder vor der letzten Instruktionsverhandlung vorhanden waren, aber trotz zumutbarer Sorgfalt nicht vorher vorgebracht werden konnten (unechte Noven).[^147]
+
+<sup>2bis</sup> Nach den ersten Parteivorträgen werden neue Tatsachen und Beweismittel nach Absatz 2 Buchstaben a und b nur noch berücksichtigt, wenn sie in der vom Gericht festgelegten Frist oder, bei Fehlen einer solchen Frist, spätestens in der nächsten Verhandlung vorgebracht werden.[^148]
 
 <sup>3</sup> Hat das Gericht den Sachverhalt von Amtes wegen abzuklären, so berücksichtigt es neue Tatsachen und Beweismittel bis zur Urteilsberatung.
 
@@ -1972,7 +2098,7 @@ In der Hauptverhandlung werden neue Tatsachen und Beweismittel nur noch berücks
 Eine Klageänderung ist in der Hauptverhandlung nur noch zulässig, wenn:
 
 - a. die Voraussetzungen nach Artikel 227 Absatz 1 gegeben sind; und
-- b.[^89] sie auf neuen Tatsachen oder Beweismitteln beruht.
+- b.[^149] sie auf neuen Tatsachen oder Beweismitteln beruht.
 
 <sup>2</sup> Artikel 227 Absätze 2 und 3 ist anwendbar.
 
@@ -2041,27 +2167,27 @@ Ein Entscheid enthält:
 - d. das Dispositiv (Urteilsformel);
 - e. die Angabe der Personen und Behörden, denen der Entscheid mitzuteilen ist;
 - f. eine Rechtsmittelbelehrung, sofern die Parteien auf die Rechtsmittel nicht verzichtet haben;
-- g. gegebenenfalls die Entscheidgründe;
+- g.[^150] gegebenenfalls die wesentlichen Entscheidgründe tatsächlicher und rechtlicher Art;
 - h. die Unterschrift des Gerichts.
 
 ###### Art. 239 Eröffnung und Begründung
 
 <sup>1</sup>
 
-Das Gericht kann seinen Entscheid ohne schriftliche Begründung eröffnen:
+Das Gericht eröffnet seinen Entscheid in der Regel ohne schriftliche Begründung:[^151]
 
 - a. in der Hauptverhandlung durch Übergabe des schriftlichen Dispositivs an die Parteien mit kurzer mündlicher Begründung;
-- b. durch Zustellung des Dispositivs an die Parteien.
+- b.[^152] durch zeitnahe Zustellung des Dispositivs an die Parteien.
 
 <sup>2</sup> Eine schriftliche Begründung ist nachzuliefern, wenn eine Partei dies innert zehn Tagen seit der Eröffnung des Entscheides verlangt. Wird keine Begründung verlangt, so gilt dies als Verzicht auf die Anfechtung des Entscheides mit Berufung oder Beschwerde.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^90] über die Eröffnung von Entscheiden, die an das Bundesgericht weitergezogen werden können.
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^153] über die Eröffnung von Entscheiden, die an das Bundesgericht weitergezogen werden können.
 
 ###### Art. 240 Mitteilung und Veröffentlichung des Entscheides
 
 Sieht das Gesetz es vor oder dient es der Vollstreckung, so wird der Entscheid Behörden und betroffenen Dritten mitgeteilt oder veröffentlicht.
 
-### 6. Kapitel: Beendigung des Verfahrens ohne Entscheid
+### 6. Kapitel: Beendigung des Verfahrens ohne Sachentscheid[^154]
 
 ###### Art. 241 Vergleich, Klageanerkennung, Klagerückzug
 
@@ -2071,9 +2197,9 @@ Sieht das Gesetz es vor oder dient es der Vollstreckung, so wird der Entscheid B
 
 <sup>3</sup> Das Gericht schreibt das Verfahren ab.
 
-###### Art. 242 Gegenstandslosigkeit aus anderen Gründen
+###### Art. 242[^155] Gegenstandslosigkeit aus anderen Gründen
 
-Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschrieben.
+Endet das Verfahren aus anderen Gründen ohne Sachentscheid, so erlässt das Gericht einen Abschreibungsentscheid.
 
 ## 4. Titel: Vereinfachtes Verfahren
 
@@ -2083,14 +2209,14 @@ Endet das Verfahren aus anderen Gründen ohne Entscheid, so wird es abgeschriebe
 
 <sup>2</sup>
 
-Es gilt ohne Rücksicht auf den Streitwert bei Streitigkeiten:[^91]
+Es gilt ohne Rücksicht auf den Streitwert bei Streitigkeiten:[^156]
 
-- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^92];
-- b.[^93] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^94] oder betreffend eine elektronische Überwachung nach Artikel 28*c* ZGB;
+- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^157];
+- b.[^158] wegen Gewalt, Drohungen oder Nachstellungen nach Artikel 28*b* ZGB[^159] oder betreffend eine elektronische Überwachung nach Artikel 28*c* ZGB;
 - c. aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht, sofern die Hinterlegung von Miet- und Pachtzinsen, der Schutz vor missbräuchlichen Miet- und Pachtzinsen, der Kündigungsschutz oder die Erstreckung des Miet- oder Pachtverhältnisses betroffen ist;
-- d.[^95] zur Durchsetzung des Auskunftsrechts nach Artikel 25 DSG[^96];
-- e. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^97];
-- f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^98] über die Krankenversicherung.
+- d.[^160] zur Durchsetzung des Auskunftsrechts nach Artikel 25 DSG[^161];
+- e. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^162];
+- f. aus Zusatzversicherungen zur sozialen Krankenversicherung nach dem Bundesgesetz vom 18. März 1994[^163] über die Krankenversicherung.
 
 <sup>3</sup> Es findet keine Anwendung in Streitigkeiten vor der einzigen kantonalen Instanz nach den Artikeln 5 und 8 und vor dem Handelsgericht nach Artikel 6.
 
@@ -2118,9 +2244,9 @@ Als Beilagen sind einzureichen:
 
 ###### Art. 245 Vorladung zur Verhandlung und Stellungnahme
 
-<sup>1</sup> Enthält die Klage keine Begründung, so stellt das Gericht sie der beklagten Partei zu und lädt die Parteien zugleich zur Verhandlung vor.
+<sup>1</sup> Enthält die Klage keine Begründung, so stellt das Gericht sie der beklagten Partei zu und lädt die Parteien zugleich zur Verhandlung vor. Bei Säumnis einer Partei an der Verhandlung lädt das Gericht unverzüglich noch ein einziges Mal zur Verhandlung vor und weist die Parteien dabei auf die Folgen einer allfälligen weiteren Säumnis ihrerseits hin. Die Verhandlung findet innert 30 Tagen seit der ersten Verhandlung statt.[^164]
 
-<sup>2</sup> Enthält die Klage eine Begründung, so setzt das Gericht der beklagten Partei zunächst eine Frist zur schriftlichen Stellungnahme.
+<sup>2</sup> Enthält die Klage eine Begründung, so setzt das Gericht der beklagten Partei zunächst eine Frist zur schriftlichen Stellungnahme. Lädt das Gericht die Parteien zur Verhandlung vor, so gilt bei Säumnis Artikel 234 sinngemäss.[^165]
 
 ###### Art. 246 Prozessleitende Verfügungen
 
@@ -2158,15 +2284,16 @@ Das summarische Verfahren ist anwendbar:
 
 ###### Art. 249 Zivilgesetzbuch
 
-Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
+Das summarische Verfahren gilt für folgende Angelegenheiten:[^166]
 
-- a.[^99]
+- a.[^167]
   Personenrecht:
-  - 1. Fristansetzung zur Genehmigung von Rechtsgeschäften einer minderjährigen Person oder einer Person unter umfassender Beistandschaft (Art. 19*a* ZGB[^100]),
+  - 1. Fristansetzung zur Genehmigung von Rechtsgeschäften einer minderjährigen Person oder einer Person unter umfassender Beistandschaft (Art. 19*a* ZGB[^168]),
   - 2. Anspruch auf Gegendarstellung (Art. 28*l* ZGB),
   - 3. Verschollenerklärung (Art. 35–38 ZGB),
-  - 4. Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB);
-- b.[^101] …
+  - 4. Bereinigung einer Eintragung im Zivilstandsregister (Art. 42 ZGB),
+  - 5.[^169] Massnahmen bei Mängeln in der Organisation eines Vereins (Art. 69*c* ZGB);
+- b.[^170] …
 - c.
   Erbrecht:
   - 1. Entgegennahme eines mündlichen Testamentes (Art. 507 ZGB),
@@ -2182,21 +2309,21 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
   - 6. Fristansetzung zur Sicherstellung bei Nutzniessung und Entzug des Besitzes (Art. 760 und 762 ZGB),
   - 7. Anordnung der Schuldenliquidation des Nutzniessungsvermögens (Art. 766 ZGB),
   - 8. Massnahmen zu Gunsten des Pfandgläubigers zur Sicherung des Grundpfands (Art. 808 Abs. 1 und 2 sowie Art. 809–811 ZGB),
-  - 9.[^102] Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3 ZGB),
-  - 10.[^103] Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
+  - 9.[^171] Anordnung über die Stellvertretung bei Schuldbrief (Art. 850 Abs. 3 ZGB),
+  - 10.[^172] Kraftloserklärung von Schuldbrief (Art. 856 und 865 ZGB),
   - 11. Vormerkung von Verfügungsbeschränkungen und vorläufigen Eintragungen im Streitfall (Art. 960 Abs. 1 Ziff. 1, 961 Abs. 1 Ziff. 1 und 966 Abs. 2 ZGB).
 
 ###### Art. 250 Obligationenrecht
 
-Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
+Das summarische Verfahren gilt für folgende Angelegenheiten:[^173]
 
 - a.
   Allgemeiner Teil:
-  - 1. gerichtliche Hinterlegung einer erloschenen Vollmacht (Art. 36 Abs. 1 OR[^104]),
+  - 1. gerichtliche Hinterlegung einer erloschenen Vollmacht (Art. 36 Abs. 1 OR[^174]),
   - 2. Ansetzung einer angemessenen Frist zur Sicherstellung (Art. 83 Abs. 2 OR),
   - 3. Hinterlegung und Verkauf der geschuldeten Sache bei Gläubigerverzug (Art. 92 Abs. 2 und 93 Abs. 2 OR),
   - 4. Ermächtigung zur Ersatzvornahme (Art. 98 OR),
-  - 5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 1[^105] OR),
+  - 5. Ansetzung einer Frist zur Vertragserfüllung (Art. 107 Abs. 1[^175] OR),
   - 6. Hinterlegung eines streitigen Betrages (Art. 168 Abs. 1 OR);
 - b.
   Einzelne Vertragsverhältnisse:
@@ -2210,22 +2337,23 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
   - 8. Einstellung der Betreibung gegen den Bürgen bei Leistung von Realsicherheit (Art. 501 Abs. 2 OR),
   - 9. Sicherstellung durch den Hauptschuldner und Befreiung von der Bürgschaft (Art. 506 OR);
 - c.
-  Gesellschaftsrecht und Handelsregister:[^106]
+  Gesellschaftsrecht und Handelsregister:[^176]
   - 1. vorläufiger Entzug der Vertretungsbefugnis (Art. 565 Abs. 2, 603 und 767 Abs. 1 OR),
   - 2. Bezeichnung der gemeinsamen Vertretung (Art. 690 Abs. 1, 764 Abs. 2, 792 Ziff. 1 und 847 Abs. 4 OR),
   - 3. Bestimmung, Abberufung und Ersetzung von Liquidatoren (Art. 583 Abs. 2, 619, 740, 741, 770, 826 Abs. 2 und 913 OR),
   - 4. Verkauf zu einem Gesamtübernahmepreis und Art der Veräusserung von Grundstücken (Art. 585 Abs. 3 und 619 OR),
   - 5. Bezeichnung der sachverständigen Person zur Prüfung der Gewinn- und Verlustrechnung und der Bilanz der Kommanditgesellschaft (Art. 600 Abs. 3 OR),
-  - 6.[^107] Ansetzung einer Frist bei ungenügender Anzahl von Mitgliedern oder bei Fehlen von notwendigen Organen (Art. 731*b*, 819, 908 und 941*a*OR),
-  - 7.[^108] Anordnung der Auskunftserteilung an Gläubiger sowie an Aktionäre, Gesellschafter einer Gesellschaft mit beschränkter Haftung und Genossenschafter (Art. 697*b*, 802 Abs. 4, 857 Abs. 3 und 958*e* OR),
-  - 8.[^109] Sonderuntersuchung (Art. 697*c*–697*h*<sup>bis</sup> OR),
-  - 9.[^110] Einberufung der Generalversammlung, Traktandierung eines Verhandlungsgegenstandes und Aufnahme von Anträgen und kurzen Begründungen in die Einladung der Generalversammlung (Art. 699 Abs. 5, 699*b* Abs. 4, 805 Abs. 5 Ziff. 2 und 3 und 881 Abs. 3 OR),
-  - 10.[^111] Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706*a* Abs. 2, 808*c* und 891 Abs. 1 OR),
-  - 11.[^112] Ernennung und Abberufung der Revisionsstelle (Art. 731*b*, 819 und 908 OR),
+  - 6.[^177] Massnahmen bei Mängeln in der Organisation der Gesellschaft oder Genossenschaft (Art. 731*b*, 819 und 908 OR),
+  - 7.[^178] Anordnung der Auskunftserteilung an Gläubiger sowie an Aktionäre, Gesellschafter einer Gesellschaft mit beschränkter Haftung und Genossenschafter (Art. 697*b*, 802 Abs. 4, 857 Abs. 3 und 958*e* OR),
+  - 8.[^179] Sonderuntersuchung (Art. 697*c*–697*h*<sup>bis</sup> OR),
+  - 9.[^180] Einberufung der Generalversammlung, Traktandierung eines Verhandlungsgegenstandes und Aufnahme von Anträgen und kurzen Begründungen in die Einladung der Generalversammlung (Art. 699 Abs. 5, 699*b* Abs. 4, 805 Abs. 5 Ziff. 2 und 3 und 881 Abs. 3 OR),
+  - 10.[^181] Bezeichnung einer Vertretung der Gesellschaft oder der Genossenschaft bei Anfechtung von Generalversammlungsbeschlüssen durch die Verwaltung (Art. 706*a* Abs. 2, 808*c* und 891 Abs. 1 OR),
+  - 11.[^182] …
   - 12. Hinterlegung von Forderungsbeiträgen bei der Liquidation (Art. 744, 770, 826 Abs. 2 und 913 OR),
-  - 13.[^113] Abberufung der Verwaltung und der Revisionsstelle der Genossenschaft (Art. 890 Abs. 2 OR),
-  - 14.[^114] Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister (Art. 935 OR),
-  - [tab] 15.[^115]<sup></sup>Anordnung zur Auflösung der Gesellschaft und zu ihrer Liquidation nach den Vorschriften über den Konkurs (Art. 731*b*, 819 und 908 OR);
+  - 13.[^183] Abberufung der Verwaltung und der Revisionsstelle der Genossenschaft (Art. 890 Abs. 2 OR),
+  - 14.[^184] Wiedereintragung einer gelöschten Rechtseinheit ins Handelsregister (Art. 935 OR),
+  - [tab] 15.[^185]<sup></sup>Anordnung zur Auflösung der Gesellschaft und zu ihrer Liquidation nach den Vorschriften über den Konkurs (Art. 731*b*, 819 und 908 OR),
+  - 16.[^186] Löschung einer Rechtseinheit (Art. 934 Abs. 3 OR);
 - d.
   Wertpapierrecht:
   - 1. Kraftloserklärung von Wertpapieren (Art. 981 OR),
@@ -2235,25 +2363,29 @@ Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
 
 ###### Art. 251 Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs
 
-Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
+Das summarische Verfahren gilt für folgende Angelegenheiten:[^187]
 
 - a. Entscheide, die vom Rechtsöffnungs-, Konkurs-, Arrest- und Nachlassgericht getroffen werden;
-- b. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 Abs. 3 SchKG[^116]) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG);
+- b. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 Abs. 3 SchKG[^188]) und des Rechtsvorschlages in der Wechselbetreibung (Art. 181 SchKG);
 - c. Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG);
 - d. Entscheid über das Vorliegen neuen Vermögens (Art. 265*a* Abs. 1–3 SchKG);
 - e. Anordnung der Gütertrennung (Art. 68*b* SchKG).
 
-###### Art. 251a[^117] Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht
+###### Art. 251a[^189] Bundesgesetz vom 18. Dezember 1987 über das Internationale Privatrecht
 
-Das summarische Verfahren gilt insbesondere für folgende Angelegenheiten:
+<sup>1</sup>
 
-- a. Ernennung und Ersetzung von Mitgliedern des Schiedsgerichts (Art. 179 Abs. 2–5 IPRG[^118]);
+Das summarische Verfahren gilt für folgende Angelegenheiten:[^190]
+
+- a. Ernennung und Ersetzung von Mitgliedern des Schiedsgerichts (Art. 179 Abs. 2–5 IPRG[^191]);
 - b. Ablehnung und Abberufung eines Mitglieds des Schiedsgerichts (Art. 180*a* Abs. 2 und Art. 180*b* Abs. 2 IPRG);
 - c. Mitwirkung des staatlichen Gerichts bei der Umsetzung vorsorglicher Massnahmen (Art. 183 Abs. 2 IPRG) und bei der Beweisabnahme (Art. 184 Abs. 2 IPRG);
 - d. sonstige Mitwirkung des staatlichen Gerichts im Schiedsverfahren (Art. 185 IPRG);
 - e. Mitwirkung des staatlichen Gerichts bei ausländischen Schiedsverfahren (Art. 185*a* IPRG);
 - f. Hinterlegung des Schiedsentscheids und Ausstellung einer Vollstreckbarkeitsbescheinigung (Art. 193 IPRG);
 - g. Anerkennung und Vollstreckung ausländischer Schiedsentscheide (Art. 194 IPRG).
+
+<sup>2</sup> Das kantonale Recht kann vorsehen, dass auf Antrag sämtlicher Parteien die englische Sprache als Verfahrenssprache benutzt wird, wenn für die Schiedsvereinbarung oder Schiedsklausel oder als Verfahrenssprache im Schiedsverfahren die englische Sprache verwendet wird.[^192]
 
 ### 2. Kapitel: Verfahren und Entscheid
 
@@ -2374,7 +2506,7 @@ Ist die Klage in der Hauptsache noch nicht rechtshängig, so setzt das Gericht d
 
 Gegen periodisch erscheinende Medien darf das Gericht eine vorsorgliche Massnahme nur anordnen, wenn:
 
-- a. die drohende Rechtsverletzung der gesuchstellenden Partei einen besonders schweren Nachteil verursachen kann;
+- a.[^193] die bestehende oder drohende Rechtsverletzung der gesuchstellenden Partei einen schweren Nachteil verursacht oder verursachen kann;
 - b. offensichtlich kein Rechtfertigungsgrund vorliegt; und
 - c. die Massnahme nicht unverhältnismässig erscheint.
 
@@ -2392,15 +2524,15 @@ Das Gericht, das die vorsorgliche Massnahme anordnet, trifft auch die erforderli
 
 Vorbehalten bleiben die Bestimmungen:
 
-- a. des SchKG[^119] über sichernde Massnahmen bei der Vollstreckung von Geldforderungen;
-- b. des ZGB[^120] über die erbrechtlichen Sicherungsmassregeln;
-- c. des Patentgesetzes vom 25. Juni 1954[^121] über die Klage auf Lizenzerteilung.
+- a. des SchKG[^194] über sichernde Massnahmen bei der Vollstreckung von Geldforderungen;
+- b. des ZGB[^195] über die erbrechtlichen Sicherungsmassregeln;
+- c. des Patentgesetzes vom 25. Juni 1954[^196] über die Klage auf Lizenzerteilung.
 
 #### 2. Abschnitt: Schutzschrift
 
 ###### Art. 270
 
-<sup>1</sup> Wer Grund zur Annahme hat, dass gegen ihn ohne vorgängige Anhörung die Anordnung einer superprovisorischen Massnahme, eines Arrests nach den Artikeln 271–281 SchKG[^122] oder einer anderen Massnahme beantragt wird, kann seinen Standpunkt vorsorglich in einer Schutzschrift darlegen.[^123]
+<sup>1</sup> Wer Grund zur Annahme hat, dass gegen ihn ohne vorgängige Anhörung die Anordnung einer superprovisorischen Massnahme, eines Arrests nach den Artikeln 271–281 SchKG[^197] oder einer anderen Massnahme beantragt wird, kann seinen Standpunkt vorsorglich in einer Schutzschrift darlegen.[^198]
 
 <sup>2</sup> Die Schutzschrift wird der Gegenpartei nur mitgeteilt, wenn diese das entsprechende Verfahren einleitet.
 
@@ -2414,7 +2546,7 @@ Vorbehalten bleiben die Bestimmungen:
 
 Das summarische Verfahren ist unter Vorbehalt der Artikel 272 und 273 anwendbar für Massnahmen zum Schutz der ehelichen Gemeinschaft, insbesondere für:
 
-- a. die Massnahmen nach den Artikeln 172–179 ZGB[^124];
+- a. die Massnahmen nach den Artikeln 172–179 ZGB[^199];
 - b. die Ausdehnung der Vertretungsbefugnis eines Ehegatten für die eheliche Gemeinschaft (Art. 166 Abs. 2 Ziff. 1 ZGB);
 - c. die Ermächtigung eines Ehegatten zur Verfügung über die Wohnung der Familie (Art. 169 Abs. 2 ZGB);
 - d. die Auskunftspflicht der Ehegatten über Einkommen, Vermögen und Schulden (Art. 170 Abs. 2 ZGB);
@@ -2478,30 +2610,30 @@ Die Parteien müssen persönlich zu den Verhandlungen erscheinen, sofern das Ger
 
 <sup>1</sup>
 
-Das Gericht genehmigt eine Vereinbarung über den Ausgleich der Ansprüche aus der beruflichen Vorsorge, wenn:[^125]
+Das Gericht genehmigt eine Vereinbarung über den Ausgleich der Ansprüche aus der beruflichen Vorsorge, wenn:[^200]
 
-- a.[^126] die Ehegatten sich über den Ausgleich und dessen Durchführung geeinigt haben;
-- b.[^127] die Ehegatten eine Bestätigung der beteiligten Einrichtungen der beruflichen Vorsorge über die Durchführbarkeit der getroffenen Regelung und die Höhe der Guthaben oder der Renten vorlegen; und
+- a.[^201] die Ehegatten sich über den Ausgleich und dessen Durchführung geeinigt haben;
+- b.[^202] die Ehegatten eine Bestätigung der beteiligten Einrichtungen der beruflichen Vorsorge über die Durchführbarkeit der getroffenen Regelung und die Höhe der Guthaben oder der Renten vorlegen; und
 - c. das Gericht sich davon überzeugt hat, dass die Vereinbarung dem Gesetz entspricht.
 
 <sup>2</sup> Das Gericht teilt den beteiligten Einrichtungen den rechtskräftigen Entscheid bezüglich der sie betreffenden Punkte unter Einschluss der nötigen Angaben für die Überweisung des vereinbarten Betrages mit. Der Entscheid ist für die Einrichtungen verbindlich.
 
-<sup>3</sup> Weichen die Ehegatten in einer Vereinbarung von der hälftigen Teilung ab oder verzichten sie darin auf den Vorsorgeausgleich, so prüft das Gericht von Amtes wegen, ob eine angemessene Alters- und Invalidenvorsorge gewährleistet bleibt.[^128]
+<sup>3</sup> Weichen die Ehegatten in einer Vereinbarung von der hälftigen Teilung ab oder verzichten sie darin auf den Vorsorgeausgleich, so prüft das Gericht von Amtes wegen, ob eine angemessene Alters- und Invalidenvorsorge gewährleistet bleibt.[^203]
 
-###### Art. 281 Fehlende Einigung über den Vorsorgeausgleich[^129]
+###### Art. 281 Fehlende Einigung über den Vorsorgeausgleich[^204]
 
-<sup>1</sup> Kommt keine Vereinbarung zustande, stehen jedoch die massgeblichen Guthaben und Renten fest, so entscheidet das Gericht nach den Vorschriften des ZGB[^130] und des Freizügigkeitsgesetzes vom 17. Dezember 1993[^131] (FZG) über das Teilungsverhältnis (Art. 122–124*e* ZGB in Verbindung mit den Art. 22–22*f* FZG), legt den zu überweisenden Betrag fest und holt bei den beteiligten Einrichtungen der beruflichen Vorsorge unter Ansetzung einer Frist die Bestätigung über die Durchführbarkeit der in Aussicht genommenen Regelung ein.[^132]
+<sup>1</sup> Kommt keine Vereinbarung zustande, stehen jedoch die massgeblichen Guthaben und Renten fest, so entscheidet das Gericht nach den Vorschriften des ZGB[^205] und des Freizügigkeitsgesetzes vom 17. Dezember 1993[^206] (FZG) über das Teilungsverhältnis (Art. 122–124*e* ZGB in Verbindung mit den Art. 22–22*f* FZG), legt den zu überweisenden Betrag fest und holt bei den beteiligten Einrichtungen der beruflichen Vorsorge unter Ansetzung einer Frist die Bestätigung über die Durchführbarkeit der in Aussicht genommenen Regelung ein.[^207]
 
 <sup>2</sup> Artikel 280 Absatz 2 gilt sinngemäss.
 
 <sup>3</sup>
 
-In den übrigen Fällen, in denen keine Vereinbarung zustande kommt, überweist das Gericht bei Rechtskraft des Entscheides über das Teilungsverhältnis die Streitsache von Amtes wegen dem nach dem FZG zuständigen Gericht und teilt diesem insbesondere mit:[^133]
+In den übrigen Fällen, in denen keine Vereinbarung zustande kommt, überweist das Gericht bei Rechtskraft des Entscheides über das Teilungsverhältnis die Streitsache von Amtes wegen dem nach dem FZG zuständigen Gericht und teilt diesem insbesondere mit:[^208]
 
 - a. den Entscheid über das Teilungsverhältnis;
 - b. das Datum der Eheschliessung und das Datum der Ehescheidung;
-- c.[^134] die Einrichtungen der beruflichen Vorsorge, bei denen den Ehegatten voraussichtlich Guthaben zustehen, und die Höhe dieser Guthaben;
-- d.[^135] die Einrichtungen der beruflichen Vorsorge, die den Ehegatten Renten ausrichten, die Höhe dieser Renten und die zugesprochenen Rentenanteile.
+- c.[^209] die Einrichtungen der beruflichen Vorsorge, bei denen den Ehegatten voraussichtlich Guthaben zustehen, und die Höhe dieser Guthaben;
+- d.[^210] die Einrichtungen der beruflichen Vorsorge, die den Ehegatten Renten ausrichten, die Höhe dieser Renten und die zugesprochenen Rentenanteile.
 
 ###### Art. 282 Unterhaltsbeiträge
 
@@ -2522,11 +2654,11 @@ Werden durch Vereinbarung oder Entscheid Unterhaltsbeiträge festgelegt, so ist 
 
 <sup>2</sup> Die güterrechtliche Auseinandersetzung kann aus wichtigen Gründen in ein separates Verfahren verwiesen werden.
 
-<sup>3</sup> Der Ausgleich von Ansprüchen aus der beruflichen Vorsorge kann gesamthaft in ein separates Verfahren verwiesen werden, wenn Vorsorgeansprüche im Ausland betroffen sind und über deren Ausgleich eine Entscheidung im betreffenden Staat erwirkt werden kann. Das Gericht kann das separate Verfahren aussetzen, bis die ausländische Entscheidung vorliegt; es kann bereits das Teilungsverhältnis festlegen.[^136]
+<sup>3</sup> Der Ausgleich von Ansprüchen aus der beruflichen Vorsorge kann gesamthaft in ein separates Verfahren verwiesen werden, wenn Vorsorgeansprüche im Ausland betroffen sind und über deren Ausgleich eine Entscheidung im betreffenden Staat erwirkt werden kann. Das Gericht kann das separate Verfahren aussetzen, bis die ausländische Entscheidung vorliegt; es kann bereits das Teilungsverhältnis festlegen.[^211]
 
 ###### Art. 284 Änderung rechtskräftig entschiedener Scheidungsfolgen
 
-<sup>1</sup> Die Voraussetzungen und die sachliche Zuständigkeit für eine Änderung des Entscheids richten sich nach den Artikeln 124*e*Absatz 2, 129 und 134 ZGB[^137].[^138]
+<sup>1</sup> Die Voraussetzungen und die sachliche Zuständigkeit für eine Änderung des Entscheids richten sich nach den Artikeln 124*e*Absatz 2, 129 und 134 ZGB[^212].[^213]
 
 <sup>2</sup> Nicht streitige Änderungen können die Parteien in einfacher Schriftlichkeit vereinbaren; vorbehalten bleiben die Bestimmungen des ZGB betreffend Kinderbelange (Art. 134 Abs. 3 ZGB).
 
@@ -2553,17 +2685,17 @@ Die gemeinsame Eingabe der Ehegatten enthält:
 
 <sup>3</sup> Im Übrigen gilt Artikel 285 sinngemäss.
 
-###### Art. 287[^139] Anhörung der Parteien
+###### Art. 287[^214] Anhörung der Parteien
 
-Ist die Eingabe vollständig, so lädt das Gericht die Parteien zur Anhörung vor. Diese richtet sich nach den Bestimmungen des ZGB[^140].
+Ist die Eingabe vollständig, so lädt das Gericht die Parteien zur Anhörung vor. Diese richtet sich nach den Bestimmungen des ZGB[^215].
 
 ###### Art. 288 Fortsetzung des Verfahrens und Entscheid
 
 <sup>1</sup> Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren erfüllt, so spricht das Gericht die Scheidung aus und genehmigt die Vereinbarung.
 
-<sup>2</sup> Sind Scheidungsfolgen streitig geblieben, so wird das Verfahren in Bezug auf diese kontradiktorisch fortgesetzt.[^141] Das Gericht kann die Parteirollen verteilen.
+<sup>2</sup> Sind Scheidungsfolgen streitig geblieben, so wird das Verfahren in Bezug auf diese kontradiktorisch fortgesetzt.[^216] Es gilt das vereinfachte Verfahren.[^217] Das Gericht kann die Parteirollen verteilen.[^218]
 
-<sup>3</sup> Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht erfüllt, so weist das Gericht das gemeinsame Scheidungsbegehren ab und setzt gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.[^142] Das Verfahren bleibt während dieser Frist rechtshängig und allfällige vorsorgliche Massnahmen gelten weiter.
+<sup>3</sup> Sind die Voraussetzungen für eine Scheidung auf gemeinsames Begehren nicht erfüllt, so weist das Gericht das gemeinsame Scheidungsbegehren ab und setzt gleichzeitig jedem Ehegatten eine Frist zur Einreichung einer Scheidungsklage.[^219] Das Verfahren bleibt während dieser Frist rechtshängig und allfällige vorsorgliche Massnahmen gelten weiter.
 
 ###### Art. 289 Rechtsmittel
 
@@ -2576,7 +2708,7 @@ Die Scheidung der Ehe kann nur wegen Willensmängeln mit Berufung angefochten we
 Die Scheidungsklage kann ohne schriftliche Begründung eingereicht werden. Sie enthält:
 
 - a. Namen und Adressen der Ehegatten sowie die Bezeichnung allfälliger Vertreterinnen und Vertreter;
-- b. das Rechtsbegehren, die Ehe sei zu scheiden sowie die Bezeichnung des Scheidungsgrunds (Art. 114 oder 115 ZGB[^143]);
+- b. das Rechtsbegehren, die Ehe sei zu scheiden, sowie die Bezeichnung des Scheidungsgrunds (Art. 114 oder 115 ZGB[^220]);
 - c. die Rechtsbegehren hinsichtlich der vermögensrechtlichen Scheidungsfolgen;
 - d. die Rechtsbegehren hinsichtlich der Kinder;
 - e. die erforderlichen Belege;
@@ -2588,7 +2720,7 @@ Die Scheidungsklage kann ohne schriftliche Begründung eingereicht werden. Sie e
 
 <sup>2</sup> Steht der Scheidungsgrund fest, so versucht das Gericht zwischen den Ehegatten eine Einigung über die Scheidungsfolgen herbeizuführen.
 
-<sup>3</sup> Steht der Scheidungsgrund nicht fest oder kommt keine Einigung zustande, so setzt das Gericht der klagenden Partei Frist, eine schriftliche Klagebegründung nachzureichen. Bei Nichteinhalten der Frist wird die Klage als gegenstandslos abgeschrieben.
+<sup>3</sup> Steht der Scheidungsgrund nicht fest oder kommt keine Einigung zustande, so gibt das Gericht der klagenden Partei Gelegenheit zur Klagebegründung oder zur Ergänzung der Begründung. Das Verfahren wird kontradiktorisch fortgesetzt. Es gilt das vereinfachte Verfahren.[^221]
 
 ###### Art. 292 Wechsel zur Scheidung auf gemeinsames Begehren
 
@@ -2617,9 +2749,9 @@ Die Scheidungsklage kann bis zum Beginn der Urteilsberatung in eine Trennungskla
 
 ### 1. Kapitel: Allgemeine Bestimmungen
 
-###### Art. 295 Grundsatz
+###### Art. 295[^222] Grundsatz
 
-Für selbstständige Klagen gilt das vereinfachte Verfahren.
+Für selbstständige Klagen über den Unterhalt von minder- und volljährigen Kindern und weitere Kinderbelange gilt das vereinfachte Verfahren.
 
 ###### Art. 296 Untersuchungs- und Offizialgrundsatz
 
@@ -2639,6 +2771,8 @@ Für selbstständige Klagen gilt das vereinfachte Verfahren.
 
 <sup>1</sup> Das Kind wird durch das Gericht oder durch eine beauftragte Drittperson in geeigneter Weise persönlich angehört, sofern sein Alter oder andere wichtige Gründe nicht dagegen sprechen.
 
+<sup>1bis</sup> Der Einsatz elektronischer Mittel zur Ton- und Bildübertragung ist unzulässig.[^223]
+
 <sup>2</sup> Im Protokoll der Anhörung werden nur die für den Entscheid wesentlichen Ergebnisse festgehalten. Die Eltern und die Beiständin oder der Beistand werden über diese Ergebnisse informiert.
 
 <sup>3</sup> Das urteilsfähige Kind kann die Verweigerung der Anhörung mit Beschwerde anfechten.
@@ -2651,22 +2785,22 @@ Für selbstständige Klagen gilt das vereinfachte Verfahren.
 
 Es prüft die Anordnung der Vertretung insbesondere, wenn:
 
-- a.[^144]
+- a.[^224]
   die Eltern unterschiedliche Anträge stellen bezüglich:
   - 1. der Zuteilung der elterlichen Sorge,
   - 2. der Zuteilung der Obhut,
   - 3. wichtiger Fragen des persönlichen Verkehrs,
   - 4. der Aufteilung der Betreuung,
   - 5. des Unterhaltsbeitrages;
-- b.[^145] die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
+- b.[^225] die Kindesschutzbehörde oder ein Elternteil eine Vertretung beantragen;
 - c.
-  es aufgrund der Anhörung der Eltern oder des Kindes oder aus anderen Gründen:[^146]
-  - 1.[^147] erhebliche Zweifel an der Angemessenheit der gemeinsamen Anträge der Eltern bezüglich der Fragen nach Buchstabe a hat, oder
+  es aufgrund der Anhörung der Eltern oder des Kindes oder aus anderen Gründen:[^226]
+  - 1.[^227] erhebliche Zweifel an der Angemessenheit der gemeinsamen Anträge der Eltern bezüglich der Fragen nach Buchstabe a hat, oder
   - 2. den Erlass von Kindesschutzmassnahmen erwägt.
 
 <sup>3</sup> Stellt das urteilsfähige Kind Antrag auf eine Vertretung, so ist diese anzuordnen. Das Kind kann die Nichtanordnung mit Beschwerde anfechten.
 
-###### Art. 300[^148] Kompetenzen der Vertretung
+###### Art. 300[^228] Kompetenzen der Vertretung
 
 Die Vertretung des Kindes kann Anträge stellen und Rechtsmittel einlegen, soweit es um folgende Angelegenheiten geht:
 
@@ -2683,7 +2817,7 @@ Ein Entscheid wird eröffnet:
 
 - a. den Eltern;
 - b. dem Kind, welches das 14. Altersjahr vollendet hat;
-- c.[^149]
+- c.[^229]
   gegebenenfalls der Beiständin oder dem Beistand, soweit es um eine der folgenden Fragen geht:
   - 1. die Zuteilung der elterlichen Sorge,
   - 2. die Zuteilung der Obhut,
@@ -2692,7 +2826,7 @@ Ein Entscheid wird eröffnet:
   - 5. den Unterhaltsbeitrag,
   - 6. die Kindesschutzmassnahmen.
 
-###### Art. 301a[^150] Unterhaltsbeiträge
+###### Art. 301a[^230] Unterhaltsbeiträge
 
 Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so ist darin anzugeben:
 
@@ -2701,21 +2835,21 @@ Werden im Unterhaltsvertrag oder im Entscheid Unterhaltsbeiträge festgelegt, so
 - c. welcher Betrag zur Deckung des gebührenden Unterhalts jedes Kindes fehlt;
 - d. ob und in welchem Ausmass die Unterhaltsbeiträge den Veränderungen der Lebenskosten angepasst werden.
 
-### 2. Kapitel: Summarisches Verfahren: Geltungsbereich[^151]
+### 2. Kapitel: Summarisches Verfahren: Geltungsbereich[^231]
 
-###### Art. 302 …[^152]
+###### Art. 302 …[^232]
 
 <sup>1</sup>
 
 Das summarische Verfahren ist insbesondere anwendbar für:
 
-- a. Entscheide nach dem Haager Übereinkommen vom 25. Oktober 1980[^153] über die zivilrechtlichen Aspekte internationaler Kindesentführung und nach dem Europäischen Übereinkommen vom 20. Mai 1980[^154] über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts;
-- b. die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB[^155]);
+- a. Entscheide nach dem Haager Übereinkommen vom 25. Oktober 1980[^233] über die zivilrechtlichen Aspekte internationaler Kindesentführung und nach dem Europäischen Übereinkommen vom 20. Mai 1980[^234] über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts;
+- b. die Leistung eines besonderen Beitrags bei nicht vorgesehenen ausserordentlichen Bedürfnissen des Kindes (Art. 286 Abs. 3 ZGB[^235]);
 - c. die Anweisung an die Schuldner und die Sicherstellung des Kinderunterhalts ausserhalb eines Prozesses über die Unterhaltspflicht der Eltern (Art. 291 und 292 ZGB).
 
-<sup>2</sup> Die Bestimmungen des Bundesgesetzes vom 21. Dezember 2007[^156] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen sind vorbehalten.
+<sup>2</sup> Die Bestimmungen des Bundesgesetzes vom 21. Dezember 2007[^236] über internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen sind vorbehalten.
 
-### 3. Kapitel: Unterhalts- und Vaterschaftsklage[^157]
+### 3. Kapitel: Unterhalts- und Vaterschaftsklage[^237]
 
 ###### Art. 303 Vorsorgliche Massnahmen
 
@@ -2732,7 +2866,7 @@ Ist die Unterhaltsklage zusammen mit der Vaterschaftsklage eingereicht worden, s
 
 <sup>1</sup> Über die Hinterlegung, die vorläufige Zahlung, die Auszahlung hinterlegter Beiträge und die Rückerstattung vorläufiger Zahlungen entscheidet das für die Beurteilung der Klage zuständige Gericht.
 
-<sup>2</sup> Im Fall einer Unterhaltsklage entscheidet das Gericht auch über die elterliche Sorge sowie die weiteren Kinderbelange.[^158]
+<sup>2</sup> Im Fall einer Unterhaltsklage entscheidet das Gericht auch über die elterliche Sorge sowie die weiteren Kinderbelange. Steht das Kindesverhältnis fest, haben die Eltern Parteistellung. Das Gericht kann die Parteirollen verteilen.[^238]
 
 ## 8. Titel: Verfahren bei eingetragener Partnerschaft
 
@@ -2740,9 +2874,9 @@ Ist die Unterhaltsklage zusammen mit der Vaterschaftsklage eingereicht worden, s
 
 ###### Art. 305 Geltungsbereich
 
-Das summarische Verfahren ist insbesondere anwendbar für:[^159]
+Das summarische Verfahren ist anwendbar für:[^239]
 
-- a. die Festsetzung von Geldbeiträgen an den Unterhalt und Anweisung an die Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 2004[^160], PartG);
+- a. die Festsetzung von Geldbeiträgen an den Unterhalt und Anweisung an die Schuldnerin oder den Schuldner (Art. 13 Abs. 2 und 3 des Partnerschaftsgesetzes vom 18. Juni 2004[^240], PartG);
 - b. die Ermächtigung einer Partnerin oder eines Partners zur Verfügung über die gemeinsame Wohnung (Art. 14 Abs. 2 PartG);
 - c. die Ausdehnung oder den Entzug der Vertretungsbefugnis einer Partnerin oder eines Partners für die Gemeinschaft (Art. 15 Abs. 2 Bst. a und 4 PartG);
 - d. die Auskunftspflicht der Partnerin oder des Partners über Einkommen, Vermögen und Schulden (Art. 16 Abs. 2 PartG);
@@ -2761,7 +2895,7 @@ Für das Verfahren gelten die Artikel 272 und 273 sinngemäss.
 
 Für das Verfahren zur Auflösung und zur Ungültigerklärung der eingetragenen Partnerschaft gelten die Bestimmungen über das Scheidungsverfahren sinngemäss.
 
-### 3. Kapitel:[^161] Kinderbelange in Verfahren bei eingetragener Partnerschaft
+### 3. Kapitel:[^241] Kinderbelange in Verfahren bei eingetragener Partnerschaft
 
 ###### Art. 307a
 
@@ -2790,14 +2924,14 @@ Die Berufung ist unzulässig:
 
 - a. gegen Entscheide des Vollstreckungsgerichts;
 - b.
-  in den folgenden Angelegenheiten des SchKG[^162]:
+  in den folgenden Angelegenheiten des SchKG[^242]:
   - 1. Aufhebung des Rechtsstillstandes (Art. 57*d* SchKG),
   - 2. Bewilligung des nachträglichen Rechtsvorschlages (Art. 77 SchKG),
   - 3. Rechtsöffnung (Art. 80–84 SchKG),
   - 4. Aufhebung oder Einstellung der Betreibung (Art. 85 SchKG),
   - 5. Bewilligung des Rechtsvorschlages in der Wechselbetreibung (Art. 185 SchKG),
-  - 6.[^163] Arrest (Art. 272 und 278 SchKG),
-  - 7.[^164] Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder des Nachlassgerichts fallen.
+  - 6.[^243] Arrest (Art. 272 und 278 SchKG),
+  - 7.[^244] Entscheide, die nach SchKG in die Zuständigkeit des Konkurs- oder des Nachlassgerichts fallen.
 
 ###### Art. 310 Berufungsgründe
 
@@ -2829,14 +2963,14 @@ Mit Berufung kann geltend gemacht werden:
 Die Anschlussberufung fällt dahin, wenn:
 
 - a. die Rechtsmittelinstanz nicht auf die Berufung eintritt;
-- b. die Berufung als offensichtlich unbegründet abgewiesen wird;
+- b.[^245] …
 - c. die Berufung vor Beginn der Urteilsberatung zurückgezogen wird.
 
 ###### Art. 314 Summarisches Verfahren
 
-<sup>1</sup> Gegen einen im summarischen Verfahren ergangenen Entscheid beträgt die Frist zur Einreichung der Berufung und zur Berufungsantwort je zehn Tage.
+<sup>1</sup> Gegen einen im summarischen Verfahren ergangenen Entscheid beträgt die Frist zur Einreichung der Berufung und zur Berufungsantwort je zehn Tage. Die Anschlussberufung ist unzulässig.[^246]
 
-<sup>2</sup> Die Anschlussberufung ist unzulässig.
+<sup>2</sup> Bei familienrechtlichen Streitigkeiten nach den Artikeln 271, 276, 302 und 305 beträgt die Frist zur Einreichung der Berufung und der Berufungsantwort je 30 Tage. Die Anschlussberufung ist zulässig.[^247]
 
 #### 3. Abschnitt: Wirkungen und Verfahren der Berufung
 
@@ -2844,18 +2978,25 @@ Die Anschlussberufung fällt dahin, wenn:
 
 <sup>1</sup> Die Berufung hemmt die Rechtskraft und die Vollstreckbarkeit des angefochtenen Entscheids im Umfang der Anträge.
 
-<sup>2</sup> Die Rechtsmittelinstanz kann die vorzeitige Vollstreckung bewilligen. Nötigenfalls ordnet sie sichernde Massnahmen oder die Leistung einer Sicherheit an.
-
-<sup>3</sup> Richtet sich die Berufung gegen einen Gestaltungsentscheid, so kann die aufschiebende Wirkung nicht entzogen werden.
-
-<sup>4</sup>
+<sup>2</sup>
 
 Keine aufschiebende Wirkung hat die Berufung gegen Entscheide über:
 
 - a. das Gegendarstellungsrecht;
-- b. vorsorgliche Massnahmen.
+- b. vorsorgliche Massnahmen;
+- c. Anweisungen an die Schuldner;
+- d. die Sicherstellung des Unterhalts.[^248]
 
-<sup>5</sup> Die Vollstreckung vorsorglicher Massnahmen kann ausnahmsweise aufgeschoben werden, wenn der betroffenen Partei ein nicht leicht wiedergutzumachender Nachteil droht.
+<sup>3</sup> Richtet sich die Berufung gegen einen Gestaltungsentscheid, so hat sie stets aufschiebende Wirkung.[^249]
+
+<sup>4</sup>
+
+Wenn der betroffenen Partei ein nicht leicht wiedergutzumachender Nachteil droht, kann die Rechtsmittelinstanz auf Gesuch:
+
+- a. die vorzeitige Vollstreckbarkeit bewilligen und nötigenfalls sichernde Massnahmen oder die Leistung einer Sicherheit anordnen; oder
+- b. in den Fällen nach Absatz 2 die Vollstreckbarkeit ausnahmsweise aufschieben.[^250]
+
+<sup>5</sup> Die Rechtsmittelinstanz kann bereits vor der Einreichung der Berufung entscheiden. Die Anordnung fällt ohne Weiteres dahin, wenn keine Begründung des erstinstanzlichen Entscheids verlangt wird oder die Rechtsmittelfrist unbenutzt abläuft.[^251]
 
 ###### Art. 316 Verfahren vor der Rechtsmittelinstanz
 
@@ -2874,12 +3015,14 @@ Neue Tatsachen und Beweismittel werden nur noch berücksichtigt, wenn sie:
 - a. ohne Verzug vorgebracht werden; und
 - b. trotz zumutbarer Sorgfalt nicht schon vor erster Instanz vorgebracht werden konnten.
 
+<sup>1bis</sup> Hat die Rechtsmittelinstanz den Sachverhalt von Amtes wegen zu erforschen, so berücksichtigt sie neue Tatsachen und Beweismittel bis zur Urteilsberatung.[^252]
+
 <sup>2</sup>
 
 Eine Klageänderung ist nur noch zulässig, wenn:
 
 - a. die Voraussetzungen nach Artikel 227 Absatz 1 gegeben sind; und
-- b.[^165] sie auf neuen Tatsachen oder Beweismitteln beruht.
+- b.[^253] sie auf neuen Tatsachen oder Beweismitteln beruht.
 
 ###### Art. 318 Entscheid
 
@@ -2894,7 +3037,7 @@ Die Rechtsmittelinstanz kann:
   - 1. ein wesentlicher Teil der Klage nicht beurteilt wurde, oder
   - 2. der Sachverhalt in wesentlichen Teilen zu vervollständigen ist.
 
-<sup>2</sup> Die Rechtsmittelinstanz eröffnet ihren Entscheid mit einer schriftlichen Begründung.
+<sup>2</sup> Für die Eröffnung und Begründung des Entscheides gilt Artikel 239 sinngemäss.[^254]
 
 <sup>3</sup> Trifft die Rechtsmittelinstanz einen neuen Entscheid, so entscheidet sie auch über die Prozesskosten des erstinstanzlichen Verfahrens.
 
@@ -2922,7 +3065,7 @@ Mit der Beschwerde kann geltend gemacht werden:
 
 <sup>1</sup> Die Beschwerde ist bei der Rechtsmittelinstanz innert 30 Tagen seit der Zustellung des begründeten Entscheides oder seit der nachträglichen Zustellung der Entscheidbegründung (Art. 239) schriftlich und begründet einzureichen.
 
-<sup>2</sup> Wird ein im summarischen Verfahren ergangener Entscheid oder eine prozessleitende Verfügung angefochten, so beträgt die Beschwerdefrist zehn Tage, sofern das Gesetz nichts anderes bestimmt.
+<sup>2</sup> Wird ein im summarischen Verfahren ergangener Entscheid oder werden andere erstinstanzliche Entscheide und prozessleitende Verfügungen angefochten, so beträgt die Beschwerdefrist zehn Tage, sofern das Gesetz nichts anderes bestimmt.[^255]
 
 <sup>3</sup> Der angefochtene Entscheid oder die angefochtene prozessleitende Verfügung ist beizulegen, soweit die Partei sie in Händen hat.
 
@@ -2946,7 +3089,7 @@ Die Rechtsmittelinstanz kann die Vorinstanz um eine Stellungnahme ersuchen.
 
 <sup>1</sup> Die Beschwerde hemmt die Rechtskraft und die Vollstreckbarkeit des angefochtenen Entscheids nicht.
 
-<sup>2</sup> Die Rechtsmittelinstanz kann die Vollstreckung aufschieben. Nötigenfalls ordnet sie sichernde Massnahmen oder die Leistung einer Sicherheit an.
+<sup>2</sup> Die Rechtsmittelinstanz kann auf Gesuch die Vollstreckbarkeit aufschieben, wenn der betroffenen Partei ein nicht leicht wiedergutzumachender Nachteil droht. Die Rechtsmittelinstanz kann bereits vor der Einreichung der Beschwerde entscheiden. Nötigenfalls ordnet sie sichernde Massnahmen oder die Leistung einer Sicherheit an. Die Anordnung fällt ohne Weiteres dahin, wenn keine Begründung des erstinstanzlichen Entscheids verlangt wird oder die Rechtsmittelfrist unbenutzt abläuft.[^256]
 
 ###### Art. 326 Neue Anträge, neue Tatsachen und neue Beweismittel
 
@@ -2969,13 +3112,13 @@ Soweit sie die Beschwerde gutheisst:
 
 <sup>4</sup> Wird die Beschwerde wegen Rechtsverzögerung gutgeheissen, so kann die Rechtsmittelinstanz der Vorinstanz eine Frist zur Behandlung der Sache setzen.
 
-<sup>5</sup> Die Rechtsmittelinstanz eröffnet ihren Entscheid mit einer schriftlichen Begründung.
+<sup>5</sup> Für die Eröffnung und Begründung des Entscheids gilt Artikel 239 sinngemäss.[^257]
 
-###### Art. 327a[^166] Vollstreckbarerklärung nach Lugano-Übereinkommen
+###### Art. 327a[^258] Vollstreckbarerklärung nach Lugano-Übereinkommen
 
-<sup>1</sup> Richtet sich die Beschwerde gegen einen Entscheid des Vollstreckungsgerichts nach den Artikeln 38–52 des Übereinkommens vom 30. Oktober 2007[^167] über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen), so prüft die Rechtsmittelinstanz die im Lugano-Übereinkommen vorgesehenen Verweigerungsgründe mit voller Kognition.
+<sup>1</sup> Richtet sich die Beschwerde gegen einen Entscheid des Vollstreckungsgerichts nach den Artikeln 38–52 des Übereinkommens vom 30. Oktober 2007[^259] über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen (Lugano-Übereinkommen), so prüft die Rechtsmittelinstanz die im Lugano-Übereinkommen vorgesehenen Verweigerungsgründe mit voller Kognition.
 
-<sup>2</sup> Die Beschwerde hat aufschiebende Wirkung. Sichernde Massnahmen, insbesondere der Arrest nach Artikel 271 Absatz 1 Ziffer 6 SchKG[^168], sind vorbehalten.
+<sup>2</sup> Die Beschwerde hat aufschiebende Wirkung. Sichernde Massnahmen, insbesondere der Arrest nach Artikel 271 Absatz 1 Ziffer 6 SchKG[^260], sind vorbehalten.
 
 <sup>3</sup> Die Frist für die Beschwerde gegen die Vollstreckbarerklärung richtet sich nach Artikel 43 Absatz 5 des Lugano-Übereinkommens.
 
@@ -2987,15 +3130,16 @@ Soweit sie die Beschwerde gutheisst:
 
 Eine Partei kann beim Gericht, welches als letzte Instanz in der Sache entschieden hat, die Revision des rechtskräftigen Entscheids verlangen, wenn:
 
-- a. sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Entscheid entstanden sind;
+- a.[^261] sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren trotz gehöriger Aufmerksamkeit nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Entscheid entstanden sind;
 - b. ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder ein Vergehen zum Nachteil der betreffenden Partei auf den Entscheid eingewirkt wurde; eine Verurteilung durch das Strafgericht ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise erbracht werden;
-- c. geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der gerichtliche Vergleich unwirksam ist.
+- c.[^262] geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der gerichtliche Vergleich wegen formeller oder materieller Mängel unwirksam ist;
+- d.[^263] sie einen Ausstandsgrund erst nach Abschluss des Verfahrens entdeckt und kein anderes Rechtsmittel zur Verfügung steht.
 
 <sup>2</sup>
 
-Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom 4. November 1950[^169] (EMRK) kann verlangt werden, wenn:
+Die Revision wegen Verletzung der Europäischen Menschenrechtskonvention vom 4. November 1950[^264] (EMRK) kann verlangt werden, wenn:
 
-- a.[^170] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
+- a.[^265] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
@@ -3013,7 +3157,7 @@ Das Gericht stellt das Revisionsgesuch der Gegenpartei zur Stellungnahme zu, es 
 
 <sup>1</sup> Das Revisionsgesuch hemmt die Rechtskraft und die Vollstreckbarkeit des Entscheids nicht.
 
-<sup>2</sup> Das Gericht kann die Vollstreckung aufschieben. Nötigenfalls ordnet es sichernde Massnahmen oder die Leistung einer Sicherheit an.
+<sup>2</sup> Das Gericht kann die Vollstreckbarkeit aufschieben.[^266] Nötigenfalls ordnet es sichernde Massnahmen oder die Leistung einer Sicherheit an.
 
 ###### Art. 332 Entscheid über das Revisionsgesuch
 
@@ -3047,9 +3191,9 @@ Der Entscheid über das Revisionsgesuch ist mit Beschwerde anfechtbar.
 
 <sup>1</sup> Die Entscheide werden nach den Bestimmungen dieses Kapitels vollstreckt.
 
-<sup>2</sup> Lautet der Entscheid auf eine Geldzahlung oder eine Sicherheitsleistung, so wird er nach den Bestimmungen des SchKG[^171] vollstreckt.
+<sup>2</sup> Lautet der Entscheid auf eine Geldzahlung oder eine Sicherheitsleistung, so wird er nach den Bestimmungen des SchKG[^267] vollstreckt.
 
-<sup>3</sup> Die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Entscheide richten sich nach diesem Kapitel, soweit weder ein Staatsvertrag noch das IPRG[^172] etwas anderes bestimmen.
+<sup>3</sup> Die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Entscheide richten sich nach diesem Kapitel, soweit weder ein Staatsvertrag noch das IPRG[^268] etwas anderes bestimmen.
 
 ###### Art. 336 Vollstreckbarkeit
 
@@ -3057,10 +3201,12 @@ Der Entscheid über das Revisionsgesuch ist mit Beschwerde anfechtbar.
 
 Ein Entscheid ist vollstreckbar, wenn er:
 
-- a. rechtskräftig ist und das Gericht die Vollstreckung nicht aufgeschoben hat (Art. 325 Abs. 2 und 331 Abs. 2); oder
-- b. noch nicht rechtskräftig ist, jedoch die vorzeitige Vollstreckung bewilligt worden ist.
+- a. rechtskräftig ist und das Gericht die Vollstreckbarkeit nicht aufgeschoben hat (Art. 315 Abs. 4, 325 Abs. 2 und 331 Abs. 2); oder
+- b. noch nicht rechtskräftig ist, jedoch die vorzeitige Vollstreckbarkeit bewilligt worden ist.[^269]
 
 <sup>2</sup> Auf Verlangen bescheinigt das Gericht, das den zu vollstreckenden Entscheid getroffen hat, die Vollstreckbarkeit.
+
+<sup>3</sup> Ein ohne schriftliche Begründung eröffneter Entscheid (Art. 239) ist unter den Voraussetzungen nach Absatz 1 vollstreckbar.[^270]
 
 ###### Art. 337 Direkte Vollstreckung
 
@@ -3086,7 +3232,7 @@ Zwingend zuständig für die Anordnung von Vollstreckungsmassnahmen und die Eins
 
 <sup>2</sup> Das Gericht entscheidet im summarischen Verfahren.
 
-###### Art. 340[^173] Sichernde Massnahmen
+###### Art. 340[^271] Sichernde Massnahmen
 
 Das Vollstreckungsgericht kann sichernde Massnahmen anordnen, nötigenfalls ohne vorherige Anhörung der Gegenpartei.
 
@@ -3108,13 +3254,13 @@ Der Entscheid über eine bedingte oder eine von einer Gegenleistung abhängige L
 
 Lautet der Entscheid auf eine Verpflichtung zu einem Tun, Unterlassen oder Dulden, so kann das Vollstreckungsgericht anordnen:
 
-- a. eine Strafdrohung nach Artikel 292 StGB[^174];
+- a. eine Strafdrohung nach Artikel 292 StGB[^272];
 - b. eine Ordnungsbusse bis zu 5000 Franken;
 - c. eine Ordnungsbusse bis zu 1000 Franken für jeden Tag der Nichterfüllung;
 - d. eine Zwangsmassnahme wie Wegnahme einer beweglichen Sache oder Räumung eines Grundstückes; oder
 - e. eine Ersatzvornahme.
 
-<sup>1bis</sup> Enthält der Entscheid ein Verbot nach Artikel 28*b*ZGB[^175], so kann das Vollstreckungsgericht auf Antrag der gesuchstellenden Person eine elektronische Überwachung nach Artikel 28*c* ZGB anordnen.[^176]
+<sup>1bis</sup> Enthält der Entscheid ein Verbot nach Artikel 28*b*ZGB[^273], so kann das Vollstreckungsgericht auf Antrag der gesuchstellenden Person eine elektronische Überwachung nach Artikel 28*c* ZGB anordnen.[^274]
 
 <sup>2</sup> Die unterlegene Partei und Dritte haben die erforderlichen Auskünfte zu erteilen und die notwendigen Durchsuchungen zu dulden.
 
@@ -3159,15 +3305,15 @@ Dritte, die von einem Vollstreckungsentscheid in ihren Rechten betroffen sind, k
 
 Nicht direkt vollstreckbar sind Urkunden über Leistungen:
 
-- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^177];
+- a. nach dem Gleichstellungsgesetz vom 24. März 1995[^275];
 - b. aus Miete und Pacht von Wohn- und Geschäftsräumen sowie aus landwirtschaftlicher Pacht;
-- c. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^178];
-- d. aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^179];
+- c. nach dem Mitwirkungsgesetz vom 17. Dezember 1993[^276];
+- d. aus dem Arbeitsverhältnis und nach dem Arbeitsvermittlungsgesetz vom 6. Oktober 1989[^277];
 - e. aus Konsumentenverträgen (Art. 32).
 
 ###### Art. 349 Urkunde über eine Geldleistung
 
-Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG[^180].
+Die vollstreckbare Urkunde über eine Geldleistung gilt als definitiver Rechtsöffnungstitel nach den Artikeln 80 und 81 SchKG[^278].
 
 ###### Art. 350 Urkunde über eine andere Leistung
 
@@ -3191,9 +3337,9 @@ Die gerichtliche Beurteilung der geschuldeten Leistung bleibt in jedem Fall vorb
 
 ###### Art. 353 Geltungsbereich
 
-<sup>1</sup> Die Bestimmungen dieses Teils gelten für Verfahren vor Schiedsgerichten mit Sitz in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG[^181] anwendbar sind.
+<sup>1</sup> Die Bestimmungen dieses Teils gelten für Verfahren vor Schiedsgerichten mit Sitz in der Schweiz, sofern nicht die Bestimmungen des zwölften Kapitels des IPRG[^279] anwendbar sind.
 
-<sup>2</sup> Die Parteien können die Geltung dieses Teils durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung der Bestimmungen des zwölften Kapitels des IPRG vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 358.[^182]
+<sup>2</sup> Die Parteien können die Geltung dieses Teils durch eine Erklärung in der Schiedsvereinbarung oder in einer späteren Übereinkunft ausschliessen und die Anwendung der Bestimmungen des zwölften Kapitels des IPRG vereinbaren. Die Erklärung bedarf der Form gemäss Artikel 358.[^280]
 
 ###### Art. 354 Schiedsfähigkeit
 
@@ -3226,9 +3372,9 @@ Ein vom Sitzkanton bezeichnetes anderes oder anders zusammengesetztes Gericht is
 - b. die Verlängerung der Amtsdauer des Schiedsgerichts;
 - c. die Unterstützung des Schiedsgerichts bei den Verfahrenshandlungen.
 
-<sup>3</sup> Mit Ausnahme von Absatz 1 Buchstabe a entscheidet das zuständige staatliche Gericht im summarischen Verfahren.[^183]
+<sup>3</sup> Mit Ausnahme von Absatz 1 Buchstabe a entscheidet das zuständige staatliche Gericht im summarischen Verfahren.[^281] Artikel 251*a* Absatz 2 ist anwendbar.[^282]
 
-## 2. Titel: Schiedsvereinbarung und Schiedsklausel[^184]
+## 2. Titel: Schiedsvereinbarung und Schiedsklausel[^283]
 
 ###### Art. 357 Schiedsvereinbarung
 
@@ -3240,7 +3386,7 @@ Ein vom Sitzkanton bezeichnetes anderes oder anders zusammengesetztes Gericht is
 
 <sup>1</sup> Die Schiedsvereinbarung hat schriftlich oder in einer anderen Form zu erfolgen, die den Nachweis durch Text ermöglicht.
 
-<sup>2</sup> Für Schiedsklauseln, die in einseitigen Rechtsgeschäften oder in Statuten vorgesehen sind, gelten die Bestimmungen dieses Teils sinngemäss.[^185]
+<sup>2</sup> Für Schiedsklauseln, die in einseitigen Rechtsgeschäften oder in Statuten vorgesehen sind, gelten die Bestimmungen dieses Teils sinngemäss.[^284]
 
 ###### Art. 359 Bestreitung der Zuständigkeit des Schiedsgerichts
 
@@ -3321,7 +3467,7 @@ Ein Mitglied des Schiedsgerichts kann abgelehnt werden, wenn:
 - b. ein Ablehnungsgrund vorliegt, der in der von den Parteien vereinbarten Verfahrensordnung vorgesehen ist; oder
 - c. berechtigte Zweifel an seiner Unabhängigkeit oder Unparteilichkeit bestehen.
 
-<sup>2</sup> Eine Partei kann ein Mitglied, das sie ernannt hat oder an dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen, von denen sie trotz gehöriger Aufmerksamkeit erst nach der Ernennung Kenntnis erhalten hat.[^186] Der Ablehnungsgrund ist dem Schiedsgericht und der anderen Partei unverzüglich mitzuteilen.
+<sup>2</sup> Eine Partei kann ein Mitglied, das sie ernannt hat oder an dessen Ernennung sie mitgewirkt hat, nur aus Gründen ablehnen, von denen sie trotz gehöriger Aufmerksamkeit erst nach der Ernennung Kenntnis erhalten hat.[^285] Der Ablehnungsgrund ist dem Schiedsgericht und der anderen Partei unverzüglich mitzuteilen.
 
 ###### Art. 368 Ablehnung des Schiedsgerichts
 
@@ -3335,9 +3481,9 @@ Ein Mitglied des Schiedsgerichts kann abgelehnt werden, wenn:
 
 <sup>1</sup> Die Parteien können das Ablehnungsverfahren frei vereinbaren.
 
-<sup>2</sup> Haben sie nichts vereinbart und ist das Schiedsverfahren noch nicht abgeschlossen, so ist das Ablehnungsgesuch schriftlich und begründet innert 30 Tagen, seit die gesuchstellende Partei Kenntnis vom Ablehnungsgrund hat oder bei gehöriger Aufmerksamkeit haben konnte, an das abgelehnte Mitglied zu richten und den übrigen Mitgliedern mitzuteilen.[^187]
+<sup>2</sup> Haben sie nichts vereinbart und ist das Schiedsverfahren noch nicht abgeschlossen, so ist das Ablehnungsgesuch schriftlich und begründet innert 30 Tagen, seit die gesuchstellende Partei Kenntnis vom Ablehnungsgrund hat oder bei gehöriger Aufmerksamkeit haben konnte, an das abgelehnte Mitglied zu richten und den übrigen Mitgliedern mitzuteilen.[^286]
 
-<sup>3</sup> Die gesuchstellende Partei kann innert 30 Tagen seit Einreichung des Ablehnungsgesuchs einen Entscheid von der von den Parteien bezeichneten Stelle oder, wenn keine solche bezeichnet wurde, von dem nach Artikel 356 Absatz 2 zuständigen staatlichen Gericht verlangen.[^188]
+<sup>3</sup> Die gesuchstellende Partei kann innert 30 Tagen seit Einreichung des Ablehnungsgesuchs einen Entscheid von der von den Parteien bezeichneten Stelle oder, wenn keine solche bezeichnet wurde, von dem nach Artikel 356 Absatz 2 zuständigen staatlichen Gericht verlangen.[^287]
 
 <sup>4</sup> Haben die Parteien nichts anderes vereinbart, so kann das Schiedsgericht während des Ablehnungsverfahrens das Verfahren ohne Ausschluss der abgelehnten Personen bis und mit Schiedsspruch weiterführen.
 
@@ -3345,9 +3491,9 @@ Ein Mitglied des Schiedsgerichts kann abgelehnt werden, wenn:
 
 ###### Art. 370 Abberufung
 
-<sup>1</sup> Jedes Mitglied des Schiedsgerichts kann durch schriftliche Vereinbarung der Parteien abberufen werden.
+<sup>1</sup> Jedes Mitglied des Schiedsgerichts kann durch Vereinbarung der Parteien abberufen werden. Für die Vereinbarung gilt die für die Schiedsvereinbarung geforderte Form.[^288]
 
-<sup>2</sup> Ist ein Mitglied des Schiedsgerichts ausser Stande, seine Aufgaben innert nützlicher Frist oder mit gehöriger Sorgfalt zu erfüllen und haben die Parteien nichts anderes vereinbart, so kann auf Antrag einer Partei die von den Parteien bezeichnete Stelle oder, wenn keine solche bezeichnet wurde, das nach Artikel 356 Absatz 2 zuständige staatliche Gericht dieses Mitglied absetzen.[^189]
+<sup>2</sup> Ist ein Mitglied des Schiedsgerichts ausser Stande, seine Aufgaben innert nützlicher Frist oder mit gehöriger Sorgfalt zu erfüllen und haben die Parteien nichts anderes vereinbart, so kann auf Antrag einer Partei die von den Parteien bezeichnete Stelle oder, wenn keine solche bezeichnet wurde, das nach Artikel 356 Absatz 2 zuständige staatliche Gericht dieses Mitglied absetzen.[^289]
 
 <sup>3</sup> Für die Anfechtung eines solchen Entscheides gilt Artikel 369 Absatz 5.
 
@@ -3372,7 +3518,7 @@ Das Schiedsverfahren ist rechtshängig:
 - a. sobald eine Partei das in der Schiedsvereinbarung bezeichnete Schiedsgericht anruft; oder
 - b. wenn die Vereinbarung kein Schiedsgericht bezeichnet: sobald eine Partei das Verfahren zur Bestellung des Schiedsgerichts oder das von den Parteien vereinbarte vorausgehende Schlichtungsverfahren einleitet.
 
-<sup>2</sup> Werden bei einem staatlichen Gericht und einem Schiedsgericht Klagen über denselben Streitgegenstand zwischen denselben Parteien rechtshängig gemacht, setzt das zuletzt angerufene Gericht das Verfahren aus, bis das zuerst angerufene Gericht über seine Zuständigkeit entschieden hat.
+<sup>2</sup> …[^290]
 
 ###### Art. 373 Allgemeine Verfahrensregeln
 
@@ -3392,13 +3538,13 @@ Die Parteien können das Schiedsverfahren:
 
 <sup>5</sup> Jede Partei kann sich vertreten lassen.
 
-<sup>6</sup> Verstösse gegen die Verfahrensregeln sind sofort zu rügen, nachdem sie erkannt wurden oder bei gehöriger Aufmerksamkeit erkennbar waren; andernfalls können sie später nicht mehr geltend gemacht werden.[^190]
+<sup>6</sup> Verstösse gegen die Verfahrensregeln sind sofort zu rügen, nachdem sie erkannt wurden oder bei gehöriger Aufmerksamkeit erkennbar waren; andernfalls können sie später nicht mehr geltend gemacht werden.[^291]
 
 ###### Art. 374 Vorsorgliche Massnahmen, Sicherheit und Schadenersatz
 
 <sup>1</sup> Das staatliche Gericht oder, sofern die Parteien nichts anderes vereinbart haben, das Schiedsgericht kann auf Antrag einer Partei vorsorgliche Massnahmen einschliesslich solcher für die Sicherung von Beweismitteln anordnen.
 
-<sup>2</sup> Unterzieht sich die betroffene Person einer vom Schiedsgericht angeordneten Massnahme nicht freiwillig, so trifft das staatliche Gericht auf Antrag des Schiedsgerichts oder einer Partei die erforderlichen Anordnungen; stellt eine Partei den Antrag, so muss die Zustimmung des Schiedsgerichts eingeholt werden.
+<sup>2</sup> Unterzieht sich die betroffene Partei einer vom Schiedsgericht angeordneten Massnahme nicht freiwillig, so trifft das staatliche Gericht auf Antrag des Schiedsgerichts oder einer Partei die erforderlichen Anordnungen.[^292]
 
 <sup>3</sup> Ist ein Schaden für die andere Partei zu befürchten, so kann das Schiedsgericht oder das staatliche Gericht die Anordnung vorsorglicher Massnahmen von der Leistung einer Sicherheit abhängig machen.
 
@@ -3518,7 +3664,7 @@ Jede Partei kann beim Schiedsgericht beantragen, dass dieses:
 
 <sup>2</sup> Der Antrag ist innert 30 Tagen seit Entdecken des Fehlers oder der erläuterungs- und ergänzungsbedürftigen Teile des Schiedsspruches zu stellen, spätestens aber innert eines Jahres seit Zustellung des Schiedsspruches.
 
-<sup>3</sup> Der Antrag hemmt die Rechtsmittelfristen nicht. Bezüglich des berichtigten, erläuterten oder ergänzten Teils des Schiedsspruchs läuft die Rechtsmittelfrist von Neuem.[^191]
+<sup>3</sup> Der Antrag hemmt die Rechtsmittelfristen nicht. Bezüglich des berichtigten, erläuterten oder ergänzten Teils des Schiedsspruchs läuft die Rechtsmittelfrist von Neuem.[^293]
 
 ## 7. Titel: Rechtsmittel
 
@@ -3528,7 +3674,7 @@ Jede Partei kann beim Schiedsgericht beantragen, dass dieses:
 
 <sup>1</sup> Der Schiedsspruch unterliegt der Beschwerde an das Bundesgericht.
 
-<sup>2</sup> Für das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^192], soweit dieses Kapitel nichts anderes bestimmt.
+<sup>2</sup> Für das Verfahren gelten die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^294], soweit dieses Kapitel nichts anderes bestimmt.
 
 ###### Art. 390 Beschwerde an das kantonale Gericht
 
@@ -3566,7 +3712,7 @@ Die Rechtsmittelinstanz kann den Schiedsspruch nach Anhörung der Parteien an da
 
 <sup>1</sup> Wird der Schiedsspruch nicht an das Schiedsgericht zurückgewiesen oder von diesem nicht fristgerecht berichtigt oder ergänzt, so entscheidet die Rechtsmittelinstanz über die Beschwerde und hebt bei deren Gutheissung den Schiedsspruch auf.
 
-<sup>2</sup> Wird der Schiedsspruch aufgehoben, so entscheidet das Schiedsgericht nach Massgabe der Erwägungen im Rückweisungsentscheid neu. Ist es nicht mehr vollständig, so ist Artikel 371 anwendbar.[^193]
+<sup>2</sup> Wird der Schiedsspruch aufgehoben, so entscheidet das Schiedsgericht nach Massgabe der Erwägungen im Rückweisungsentscheid neu. Ist es nicht mehr vollständig, so ist Artikel 371 anwendbar.[^295]
 
 <sup>3</sup> Die Aufhebung kann auf einzelne Teile des Schiedsspruches beschränkt werden, sofern die andern nicht davon abhängen.
 
@@ -3580,16 +3726,16 @@ Die Rechtsmittelinstanz kann den Schiedsspruch nach Anhörung der Parteien an da
 
 Eine Partei kann beim nach Artikel 356 Absatz 1 zuständigen staatlichen Gericht die Revision eines Schiedsspruchs verlangen, wenn:
 
-- a. sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Schiedsspruch entstanden sind;
+- a.[^296] sie nachträglich erhebliche Tatsachen erfährt oder entscheidende Beweismittel findet, die sie im früheren Verfahren trotz gehöriger Aufmerksamkeit nicht beibringen konnte; ausgeschlossen sind Tatsachen und Beweismittel, die erst nach dem Schiedsspruch entstanden sind;
 - b. wenn ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder ein Vergehen zum Nachteil der betreffenden Partei auf den Schiedsspruch eingewirkt wurde; eine Verurteilung durch das Strafgericht ist nicht erforderlich; ist das Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise erbracht werden;
 - c. geltend gemacht wird, dass die Klageanerkennung, der Klagerückzug oder der schiedsgerichtliche Vergleich unwirksam ist;
-- d.[^194] ein Ablehnungsgrund gemäss Artikel 367 Absatz 1 Buchstabe c trotz gehöriger Aufmerksamkeit erst nach Abschluss des Schiedsverfahrens entdeckt wurde und kein anderes Rechtsmittel zur Verfügung steht.
+- d.[^297] ein Ablehnungsgrund gemäss Artikel 367 Absatz 1 Buchstabe c trotz gehöriger Aufmerksamkeit erst nach Abschluss des Schiedsverfahrens entdeckt wurde und kein anderes Rechtsmittel zur Verfügung steht.
 
 <sup>2</sup>
 
-Die Revision wegen Verletzung der EMRK[^195] kann verlangt werden, wenn:
+Die Revision wegen Verletzung der EMRK[^298] kann verlangt werden, wenn:
 
-- a.[^196] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
+- a.[^299] der Europäische Gerichtshof für Menschenrechte in einem endgültigen Urteil (Art. 44 EMRK) festgestellt hat, dass die EMRK oder die Protokolle dazu verletzt worden sind, oder den Fall durch eine gütliche Einigung (Art. 39 EMRK) abgeschlossen hat;
 - b. eine Entschädigung nicht geeignet ist, die Folgen der Verletzung auszugleichen; und
 - c. die Revision notwendig ist, um die Verletzung zu beseitigen.
 
@@ -3619,13 +3765,19 @@ Für das Verfahren gelten die Artikel 330 und 331.
 
 <sup>2</sup> Er stellt für Gerichtsurkunden und Parteieingaben Formulare zur Verfügung. Die Formulare für die Parteieingaben sind so zu gestalten, dass sie auch von einer rechtsunkundigen Partei ausgefüllt werden können.
 
-<sup>3</sup> Er kann den Erlass administrativer und technischer Vorschriften dem Bundesamt für Justiz übertragen.
+<sup>2bis</sup> Der Bundesrat stellt der Öffentlichkeit Informationen zu den Prozesskosten und den Möglichkeiten der unentgeltlichen Rechtspflege sowie der Prozessfinanzierung zur Verfügung.[^300]
+
+<sup>3</sup> Er kann den Erlass administrativer und technischer Vorschriften sowie die Bereitstellung von Formularen und Informationen dem Bundesamt für Justiz übertragen.[^301]
 
 ###### Art. 401 Pilotprojekte
 
 <sup>1</sup> Die Kantone können mit Genehmigung des Bundesrates Pilotprojekte durchführen.
 
 <sup>2</sup> Der Bundesrat kann die Zuständigkeit für die Genehmigung dem Bundesamt für Justiz übertragen.
+
+###### Art. 401a[^302] Statistik und Geschäftszahlen
+
+Bund und Kantone sorgen gemeinsam mit den Gerichten dafür, dass genügend statistische Grundlagen und Geschäftszahlen über die Indikatoren der Anwendung dieses Gesetzes vorliegen, insbesondere Anzahl, Art, Materie, Dauer und Kosten der Verfahren.
 
 ## 2. Titel: Anpassung von Gesetzen
 
@@ -3639,7 +3791,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in Anha
 
 ## 3. Titel: Übergangsbestimmungen
 
-### 1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008[^197]
+### 1. Kapitel: Übergangsbestimmungen vom 19. Dezember 2008[^303]
 
 ###### Art. 404 Weitergelten des bisherigen Rechts
 
@@ -3667,13 +3819,13 @@ Die Gültigkeit einer Gerichtsstandsvereinbarung bestimmt sich nach dem Recht, d
 
 <sup>4</sup> Für Verfahren vor den nach Artikel 356 zuständigen staatlichen Gerichten, die bei Inkrafttreten dieses Gesetzes rechtshängig sind, gilt das bisherige Recht.
 
-### 2. Kapitel:[^198] Übergangsbestimmung zur Änderung vom 28. September 2012
+### 2. Kapitel:[^304] Übergangsbestimmung zur Änderung vom 28. September 2012
 
 ###### Art. 407a
 
 In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses Gesetzes rechtshängig sind, gilt für Verfahrenshandlungen ab dem Zeitpunkt des Inkrafttretens das neue Recht.
 
-### 3. Kapitel:[^199] Übergangsbestimmung zur Änderung vom 20. März 2015
+### 3. Kapitel:[^305] Übergangsbestimmung zur Änderung vom 20. März 2015
 
 ###### Art. 407b
 
@@ -3681,7 +3833,7 @@ In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses 
 
 <sup>2</sup> Neue Rechtsbegehren, die durch den Wechsel des anwendbaren Rechts veranlasst werden, sind zulässig; nicht angefochtene Teile eines Entscheids bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
 
-### 4. Kapitel:[^200] Übergangsbestimmung zur Änderung vom 19. Juni 2015
+### 4. Kapitel:[^306] Übergangsbestimmung zur Änderung vom 19. Juni 2015
 
 ###### Art. 407c
 
@@ -3689,17 +3841,23 @@ In Verfahren, die bei Inkrafttreten der Änderung vom 28. September 2012 dieses 
 
 <sup>2</sup> Neue Rechtsbegehren, die durch den Wandel des anwendbaren Rechts veranlasst werden, sind zulässig; nicht angefochtene Teile des Urteils bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
 
-### 5. Kapitel:[^201] Übergangsbestimmung zur Änderung vom 14. Dezember 2018
+### 5. Kapitel:[^307] Übergangsbestimmung zur Änderung vom 14. Dezember 2018
 
 ###### Art. 407d
 
 Für Verfahren, die bei Inkrafttreten der Änderung vom 14. Dezember 2018 rechtshängig sind, gilt das neue Recht.
 
-### 6. Kapitel:[^202] Übergangsbestimmung zur Änderung vom 25. September 2020
+### 6. Kapitel:[^308] Übergangsbestimmung zur Änderung vom 25. September 2020
 
 ###### Art. 407e
 
 Für Verfahren, die bei Inkrafttreten der Änderung vom 25. September 2020 hängig sind, gilt das neue Recht.
+
+### 7. Kapitel:[^309] Übergangsbestimmung zur Änderung vom 17. März 2023
+
+###### Art. 407f
+
+Artikel 8 Absatz 2 zweiter Satz, 63 Absatz 1, 118 Absatz 2 zweiter Satz, 141*a*, 141*b*, 143 Absatz 1<sup>bis</sup>, 149, 167*a*, 170*a*, 176 Absatz 3, 176*a*, 177, 187 Absatz 1 dritter Satz und 2, 193, 198 Buchstaben b<sup>bis</sup>, f, h und i, 199 Absatz 3, 206 Absatz 4, 210 Absatz 1 Einleitungssatz und Buchstabe c, 239 Absatz 1, 298 Absatz 1<sup>bis</sup>, 315 Absätze 2−5, 317 Absatz 1<sup>bis</sup>, 318 Absatz 2, 325 Absatz 2, 327 Absatz 5 und 336 Absätze 1 und 3 gelten auch für Verfahren, die bei Inkrafttreten der Änderung vom 17. März 2023 rechtshängig sind.
 
 ## 4. Titel: Referendum und Inkrafttreten
 
@@ -3709,7 +3867,7 @@ Für Verfahren, die bei Inkrafttreten der Änderung vom 25. September 2020 häng
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttreten: 1. Januar 2011[^203]
+Datum des Inkrafttreten: 1. Januar 2011[^310]
 
 Anhang 1
 
@@ -3719,13 +3877,13 @@ Anhang 1
 
 ## I. Aufhebung bisherigen Rechts
 
-Das Gerichtsstandsgesetz vom 24. März 2000[^204] wird aufgehoben.
+Das Gerichtsstandsgesetz vom 24. März 2000[^311] wird aufgehoben.
 
 ## II. Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^205]
+…[^312]
 
 Anhang 2
 
@@ -3735,19 +3893,19 @@ Anhang 2
 
 ## 1. Koordination der Zivilprozessordnung mit dem neuen Kernenergiehaftpflichtgesetz
 
-*Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008*[^206]*(neues KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:*
+*Unabhängig davon, ob das Kernenergiehaftpflichtgesetz vom 13. Juni 2008*[^313]*(neues KHG) oder die Zivilprozessordnung vom 19. Dezember 2008 (ZPO) zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten die ZPO wie folgt geändert:*
 
-…[^207]
+…[^314]
 
 ## 2. Koordination von Ziffer 19 des Anhangs 1 mit dem neuen KHG
 
-*Unabhängig davon, ob das neue KHG*[^208]*oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.*
+*Unabhängig davon, ob das neue KHG*[^315]*oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten Ziffer 19 des Anhangs 1 der ZPO gegenstandslos und das neue KHG wird gemäss Ziffer 20 des Anhangs 1 der ZPO geändert.*
 
 ## 3. Koordination mit der Änderung vom 19. Dezember 2008 des ZGB (Erwachsenenschutz, Personenrecht und Kindesrecht)
 
-*Unabhängig davon, ob die Änderung vom 19. Dezember 2008*[^209]*des ZGB (Erwachse**nenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleich**zei**tigem Inkrafttreten die ZPO wie folgt geändert:*
+*Unabhängig davon, ob die Änderung vom 19. Dezember 2008*[^316]*des ZGB (Erwachse**nenschutz, Personenrecht und Kindesrecht) oder die ZPO zuerst in Kraft tritt, wird mit Inkrafttreten des später in Kraft tretenden Gesetzes sowie bei gleich**zei**tigem Inkrafttreten die ZPO wie folgt geändert:*
 
-…[^210]
+…[^317]
 
 [^1]: SR 101
 [^2]: BBl 2006 7221
@@ -3755,207 +3913,314 @@ Anhang 2
 [^4]: SR 241
 [^5]: Fassung gemäss Anhang 2 Ziff. 1, in Kraft seit 1. Jan. 2022 (AS 2010 1739; BBl 2006 7221; AS 2022 43; BBl 2007 5397).
 [^6]: SR 732.44
-[^7]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^8]: SR 220
-[^9]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
-[^10]: SR 951.31
-[^11]: SR 958.1
-[^12]: SR 954.1
-[^13]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
-[^14]: SR 232.21
-[^15]: SR 232.22
-[^16]: SR 232.23
-[^17]: SR 832.10
-[^18]: SR 210
-[^19]: Fassung gemäss Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^20]: SR 235.1
-[^21]: SR 210
-[^22]: SR 823.11
-[^23]: SR 741.01
-[^24]: Eingefügt durch Anhang 2 Ziff. 1, in Kraft seit 1. Jan. 2022 (AS 2010 1739; BBl 2006 7221; AS 2022 43; BBl 2007 5397).
-[^25]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^26]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^27]: Aufgehoben durch Ziff. II 1 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873).
-[^28]: SR 221.301
-[^29]: SR 220
-[^30]: SR 281.1
-[^31]: SR 281.1
-[^32]: SR 281.1
-[^33]: SR 935.61
-[^34]: SR 281.1
-[^35]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
-[^36]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^37]: SR 235.1
-[^38]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^39]: SR 151.1
-[^40]: SR 151.3
-[^41]: SR 823.11
-[^42]: SR 822.14
-[^43]: SR 832.10
-[^44]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^45]: SR 235.1
-[^46]: SR 151.1
-[^47]: SR 151.3
-[^48]: SR 823.11
-[^49]: SR 822.14
-[^50]: SR 832.10
-[^51]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
-[^52]: SR 210
-[^53]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^54]: SR 235.1
-[^55]: SR 210
-[^56]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
-[^57]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
-[^58]: SR 943.03
-[^59]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
-[^60]: SR 943.03
-[^61]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
-[^62]: SR 281.1
-[^63]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
-[^64]: SR 935.62
-[^65]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
-[^66]: SR 311.0
-[^67]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
-[^68]: SR 311.0
-[^69]: Fassung gemäss Anhang 1 Ziff. 5 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 232, 750; BBl 2017 2953).
-[^70]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^71]: SR 311.0
-[^72]: SR 311.0
-[^73]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^74]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^75]: SR 311.0
-[^76]: SR 311.0
-[^77]: Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über folgende Internetseite ermittelt werden: www.elorge.admin.ch
-[^78]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
-[^79]: SR 210
-[^80]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^7]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^8]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^9]: SR 220
+[^10]: Fassung gemäss Anhang Ziff. II 4 des Finanzinstitutsgesetzes vom 15. Juni 2018, in Kraft seit 1. Jan. 2020 (AS 2018 5247, 2019 4631; BBl 2015 8901).
+[^11]: SR 951.31
+[^12]: SR 958.1
+[^13]: SR 954.1
+[^14]: Eingefügt durch Anhang 3 Ziff. II 3 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
+[^15]: SR 232.21
+[^16]: SR 232.22
+[^17]: SR 232.23
+[^18]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^19]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^20]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^21]: SR 823.11
+[^22]: SR 151.1
+[^23]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^24]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^25]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^26]: SR 832.10
+[^27]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^28]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^29]: SR 210
+[^30]: Fassung gemäss Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^31]: SR 235.1
+[^32]: SR 210
+[^33]: SR 823.11
+[^34]: SR 741.01
+[^35]: Eingefügt durch Anhang 2 Ziff. 1, in Kraft seit 1. Jan. 2022 (AS 2010 1739; BBl 2006 7221; AS 2022 43; BBl 2007 5397).
+[^36]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^37]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^38]: Aufgehoben durch Ziff. II 1 des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013 (AS 2013 1103; BBl 2011 6873).
+[^39]: SR 221.301
+[^40]: SR 220
+[^41]: SR 281.1
+[^42]: SR 281.1
+[^43]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^44]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^45]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^46]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^47]: SR 281.1
+[^48]: SR 935.61
+[^49]: SR 281.1
+[^50]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+[^51]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^52]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^53]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^54]: Dritter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^55]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^56]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^57]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^58]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^59]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^60]: SR 281.1
+[^61]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^62]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^63]: SR 235.1
+[^64]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^65]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^66]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^67]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^68]: SR 151.1
+[^69]: SR 151.3
+[^70]: SR 823.11
+[^71]: SR 822.14
+[^72]: SR 832.10
+[^73]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^74]: SR 235.1
+[^75]: SR 151.1
+[^76]: SR 151.3
+[^77]: SR 823.11
+[^78]: SR 822.14
+[^79]: SR 832.10
+[^80]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
 [^81]: SR 210
-[^82]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
-[^83]: SR 281.1
-[^84]: SR 151.1
-[^85]: SR 151.1
-[^86]: SR 151.1
-[^87]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^88]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
-[^89]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
-[^90]: SR 173.110
-[^91]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
-[^92]: SR 151.1
-[^93]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
-[^94]: SR 210
-[^95]: Fassung gemäss Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^96]: SR 235.1
-[^97]: SR 822.14
-[^98]: SR 832.10
-[^99]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
-[^100]: SR 210
-[^101]: Aufgehoben durch Anhang 2 Ziff. 3, mit Wirkung seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
-[^102]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^103]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^104]: SR 220
-[^105]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-[^106]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^107]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
-[^108]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^109]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^110]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^111]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^112]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^113]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
-[^114]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^115]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109, 110; BBl 2017 399).
-[^116]: SR 281.1
-[^117]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^118]: SR 291
-[^119]: SR 281.1
-[^120]: SR 210
-[^121]: SR 232.14
-[^122]: SR 281.1
-[^123]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^124]: SR 210
-[^125]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^126]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^127]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^128]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^129]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^130]: SR 210
-[^131]: SR 831.42
-[^132]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^133]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^134]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^135]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^136]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^137]: SR 210
-[^138]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^139]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975).
-[^140]: SR 210
-[^141]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975).
-[^142]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975).
-[^143]: SR 210
+[^82]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^83]: SR 235.1
+[^84]: SR 210
+[^85]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
+[^86]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^87]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^88]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
+[^89]: SR 943.03
+[^90]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^91]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
+[^92]: SR 943.03
+[^93]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^94]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^95]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^96]: Fassung gemäss Anhang Ziff. II 5 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
+[^97]: SR 281.1
+[^98]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^99]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^100]: Fassung gemäss Ziff. I 4 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
+[^101]: SR 935.62
+[^102]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+[^103]: SR 311.0
+[^104]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+[^105]: SR 311.0
+[^106]: Fassung gemäss Anhang 1 Ziff. 5 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 232, 750; BBl 2017 2953).
+[^107]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^108]: SR 311.0
+[^109]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^110]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^111]: SR 311.0
+[^112]: Fassung gemäss Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^113]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften) (AS 2013 851; BBl 2012 5707 5719). Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^114]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^115]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^116]: SR 311.0
+[^117]: Dritter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^118]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^119]: SR 311.0
+[^120]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^121]: Die örtlich zuständige schweizerische Justizbehörde für Rechtshilfeersuchen kann über folgende Internetseite ermittelt werden: www.elorge.admin.ch
+[^122]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
+[^123]: SR 210
+[^124]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt) (AS 2015 4299; BBl 2014 529). Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^125]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
+[^126]: SR 281.1
+[^127]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^128]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^129]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^130]: SR 151.1
+[^131]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^132]: SR 151.1
+[^133]: Ausdruck gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^134]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^135]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^136]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^137]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^138]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^139]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^140]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^141]: SR 151.1
+[^142]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^143]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
 [^144]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^145]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
-[^146]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^147]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^148]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^149]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^150]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^151]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^152]: Aufgehoben durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), mit Wirkung seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^153]: SR 0.211.230.02
-[^154]: SR 0.211.230.01
-[^155]: SR 210
-[^156]: SR 211.222.32
-[^157]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^158]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^159]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
-[^160]: SR 211.231
-[^161]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^162]: SR 281.1
-[^163]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^164]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^165]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
-[^166]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^167]: SR 0.275.12
-[^168]: SR 281.1
-[^169]: SR 0.101
-[^170]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 289; BBl 2021 300, 889).
-[^171]: SR 281.1
-[^172]: SR 291
-[^173]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
-[^174]: SR 311.0
-[^175]: SR 210
-[^176]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Jan. 2022 (AS 2019 2273; BBl 2017 7307).
-[^177]: SR 151.1
-[^178]: SR 822.14
-[^179]: SR 823.11
-[^180]: SR 281.1
-[^181]: SR 291
-[^182]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^183]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^184]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^185]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^186]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^187]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^188]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^189]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^190]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^191]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^192]: SR 173.110
-[^193]: Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^194]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^195]: SR 0.101
-[^196]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 289; BBl 2021 300, 889).
-[^197]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^198]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
-[^199]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^200]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^201]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
-[^202]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^203]: BRB vom 31. März 2010
-[^204]: [AS 2000 2355; 2004 2617 Anhang Ziff. 3; 2005 5685 Anhang Ziff. 14; 2006 5379 Anhang Ziff. II 2]
-[^205]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
-[^206]: SR 732.44; in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 (AS 2022 43).
-[^207]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
-[^208]: SR 732.44; in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 (AS 2022 43).
-[^209]: SR 210
-[^210]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
+[^145]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^146]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^147]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^148]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^149]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
+[^150]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^151]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^152]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^153]: SR 173.110
+[^154]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^155]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^156]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
+[^157]: SR 151.1
+[^158]: Fassung gemäss Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
+[^159]: SR 210
+[^160]: Fassung gemäss Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^161]: SR 235.1
+[^162]: SR 822.14
+[^163]: SR 832.10
+[^164]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^165]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^166]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^167]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+[^168]: SR 210
+[^169]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^170]: Aufgehoben durch Anhang 2 Ziff. 3, mit Wirkung seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+[^171]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^172]: Fassung gemäss Ziff. II 3 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^173]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^174]: SR 220
+[^175]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+[^176]: Fassung gemäss Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^177]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^178]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^179]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^180]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^181]: Fassung gemäss Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^182]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^183]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
+[^184]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^185]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109, 110; BBl 2017 399).
+[^186]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; 2024 235; BBl 2020 2697).
+[^187]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^188]: SR 281.1
+[^189]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^190]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^191]: SR 291
+[^192]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^193]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^194]: SR 281.1
+[^195]: SR 210
+[^196]: SR 232.14
+[^197]: SR 281.1
+[^198]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^199]: SR 210
+[^200]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^201]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^202]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^203]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^204]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^205]: SR 210
+[^206]: SR 831.42
+[^207]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^208]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^209]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^210]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^211]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^212]: SR 210
+[^213]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^214]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975).
+[^215]: SR 210
+[^216]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975).
+[^217]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^218]: Ursprünglich: Zweiter Satz.
+[^219]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Jan. 2011 (AS 2010 281 1861; BBl 2008 1959 1975).
+[^220]: SR 210
+[^221]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^222]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^223]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^224]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^225]: Fassung gemäss Anhang 2 Ziff. 3, in Kraft seit 1. Jan. 2013 (AS 2010 1739; BBl 2006 7221; AS 2011 725; BBl 2006 7001).
+[^226]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^227]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^228]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^229]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^230]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^231]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^232]: Aufgehoben durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), mit Wirkung seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^233]: SR 0.211.230.02
+[^234]: SR 0.211.230.01
+[^235]: SR 210
+[^236]: SR 211.222.32
+[^237]: Fassung gemäss Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^238]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt) (AS 2015 4299; BBl 2014 529). Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^239]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^240]: SR 211.231
+[^241]: Eingefügt durch Anhang Ziff. 2 des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^242]: SR 281.1
+[^243]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^244]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^245]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^246]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^247]: Fssung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^248]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^249]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^250]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^251]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^252]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^253]: Fassung gemäss Ziff. II des BG vom 25. Sept. 2015 (Gewerbsmässige Vertretung im Zwangsvollstreckungsverfahren), in Kraft seit 1. Jan. 2018 (AS 2016 3643; BBl 2014 8669).
+[^254]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^255]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^256]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^257]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^258]: Eingefügt durch Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^259]: SR 0.275.12
+[^260]: SR 281.1
+[^261]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^262]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^263]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^264]: SR 0.101
+[^265]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 289; BBl 2021 300, 889).
+[^266]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^267]: SR 281.1
+[^268]: SR 291
+[^269]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^270]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^271]: Fassung gemäss Art. 3 Ziff. 1 des BB vom 11. Dez. 2009 (Genehmigung und Umsetzung des Lugano-Übereink.), in Kraft seit 1. Jan. 2011 (AS 2010 5601; BBl 2009 1777).
+[^272]: SR 311.0
+[^273]: SR 210
+[^274]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Jan. 2022 (AS 2019 2273; BBl 2017 7307).
+[^275]: SR 151.1
+[^276]: SR 822.14
+[^277]: SR 823.11
+[^278]: SR 281.1
+[^279]: SR 291
+[^280]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^281]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^282]: Zweiter Satz eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^283]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^284]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^285]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^286]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^287]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^288]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^289]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^290]: Aufgehoben durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), mit Wirkung seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^291]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^292]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^293]: Fassung gemäss Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^294]: SR 173.110
+[^295]: Zweiter Satz eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^296]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^297]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^298]: SR 0.101
+[^299]: Fassung gemäss Anhang Ziff. 2 des BG vom 1. Okt. 2021, in Kraft seit 1. Juli 2022 (AS 2022 289; BBl 2021 300, 889).
+[^300]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^301]: Fassung gemäss Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^302]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^303]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^304]: Eingefügt durch Ziff. I 1 des BG vom 28. Sept. 2012 (Protokollierungsvorschriften), in Kraft seit 1. Mai 2013 (AS 2013 851; BBl 2012 5707 5719).
+[^305]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^306]: Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^307]: Eingefügt durch Ziff. I 2 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
+[^308]: Eingefügt durch Anhang 1 Ziff. II 24 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^309]: Eingefügt durch Ziff. I des BG vom 17. März 2023 (Verbesserung der Praxistauglichkeit und der Rechtsdurchsetzung), in Kraft seit 1. Jan. 2025 (AS 2023 491; BBl 2020 2697).
+[^310]: BRB vom 31. März 2010
+[^311]: [AS 2000 2355; 2004 2617 Anhang Ziff. 3; 2005 5685 Anhang Ziff. 14; 2006 5379 Anhang Ziff. II 2]
+[^312]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
+[^313]: SR 732.44; in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 (AS 2022 43).
+[^314]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
+[^315]: SR 732.44; in Kraft seit 1. Jan. 2022, publiziert am 27. Jan. 2022 (AS 2022 43).
+[^316]: SR 210
+[^317]: Die Änderungen können unter AS 2010 1739 konsultiert werden.
