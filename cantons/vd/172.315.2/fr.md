@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.315.2"
 title: "RÈGLEMENT relatif au système de rétribution des collaborateurs de l'Etat de Vaud"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/192172/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24198"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2020 (Actuelle)
-Document généré le : 03.12.2020
+Entrée en vigueur dès le 01.01.2025 (Actuelle)
+Document généré le : 27.05.2025
 
 RÈGLEMENT
 172.315.2
@@ -261,7 +261,7 @@ Entrée en vigueur
 
 règlement qui entre en vigueur le 1er décembre 2008.
 
-Annexes 3, 4, 5
+Annexes 3, 4, 5, 6
 1. Fonctions hors périmètre
 2. Annexe 2 - Echelle des salaires
 
@@ -269,11 +269,13 @@ Annexes 3, 4, 5
 3
 4
 5
+6
 
 Modifié par le règlement du 17.03.2010 entré en vigueur le 01.04.2010
 Modifié par le règlement du 19.05.2010 entré en vigueur le 01.01.2011
 Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
 Modifié par le règlement du 11.09.2019 entré en vigueur le 01.01.2020
+Modifié par le règlement du 21.05.2025 entré en vigueur le 01.01.2025
 
 4
 
@@ -325,123 +327,125 @@ Convention)
 Annexe 2 - Echelle des
 salaires
 
-Règlement relatif au système de rétribution des collaborateurs de l’Etat de Vaud (RSRC) Annexe 2
+ANNEXE 2
 
-Echelle des salaires (valeur 2020)
+Règlement du 28 novembre 2008 relatif au
+système de rétribution des collaborateurs
+de l’Etat de Vaud (RSRC)
+
+Echelle des salaires 2025
 
 Salaire annuel 13e compris
 Classes
-
-Minimum
-
-Maximum
-
 1
 
-* 52 000
+Minimum
+* 54 053
 
-67 859
+Maximum
+70 540
 
 2
 
-* 52 000
+* 54 053
 
-71 932
+74 773
 
 3
 
-* 52 000
+* 54 053
 
-75 400
+78 378
 
 4
 
-53 560
+55 676
 
-77 661
+80 727
 
 5
 
-56 219
+58 440
 
-81 516
+84 735
 
 6
 
-59 403
+61 749
 
-86 134
+89 537
 
 7
 
-63 781
+66 300
 
-92 483
+96 136
 
 8
 
-68 667
+71 379
 
-99 567
+103 500
 
 9
 
-74 139
+77 068
 
-107 503
+111 749
 
 10
 
-80 278
+83 450
 
-116 403
+121 002
 
 11
 
-87 174
+90 617
 
-126 402
+131 395
 
 12
 
-94 932
+98 683
 
-137 652
+143 089
 
 13
 
-103 694
+107 790
 
-150 358
+156 297
 
 14
 
-113 608
+118 095
 
-164 732
+171 238
 
 15
 
-124 843
+129 774
 
-181 023
+188 173
 
 16
 
-137 603
+143 038
 
-199 524
+207 405
 
 17
 
-152 120
+158 130
 
-220 573
+229 286
 
 18
 
-168 671
+175 333
 
-244 572
+254 232
 
 * Salaire minimum garanti
+Valeur 2025
