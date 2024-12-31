@@ -4,8 +4,8 @@ sr: "916.307.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/323"
 title: "Verordnung des BLW vom 21. Mai 2014 über die GVO-Futtermittelliste"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/323/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2014-323-20150101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/323/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2014-323-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BLW<br>über die GVO-Futtermittelliste
 
-vom 21. Mai 2014 (Stand am 1. Januar 2015)
+vom 21. Mai 2014 (Stand am 1. Januar 2025)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -57,17 +57,16 @@ Anhang
 
 # GVO-Futtermittelliste
 
-| Gentechnisch veränderte Organismen, die für die Herstellung von Einzelfuttermitteln und Zusatzstoffen zugelassen sind |  | Einzelfuttermittel und Zusatzstoffe, in denen <br>die Organismen aus Spalte 1 verwendet werden dürfen |  | Datum der Zulassung |  | Datum der Verlängerung der Zulassung |  | Datum der Aufhebung der Zulassung |  | Aufhebung der <br>Zulassung aus Sicherheitsgründen |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Soja GTS 40-3-2 (Monsanto) |  | alle |  | 20.12.1997 |  | 01.01.2015 |  |  |  |  |
-| Mais Bt 11 (Syngenta) |  | alle |  | 14.10.1998 |  | 01.01.2015 |  |  |  |  |
-| Mais Bt 176 (Syngenta) |  | alle |  | 06.01.1998 |  |  |  | 01.01.2015 |  | Nein |
-| Mais MON810 (Monsanto) |  | alle |  | 27.07.2000 |  | 01.01.2015 |  |  |  |  |
-| Mais 1507 (Pioneer HiBred) |  | alle |  | 01.07.2014 |  |  |  |  |  |  |
-| Alle gentechnisch veränderten Organismen, die nach den Artikeln 19–23 der Verordnung (EG) <br>Nr. 1829/2003[^4] in der EU in Verkehr gebracht werden dürfen |  | Maiskleber Maiskleberfutter Maisspindelmehl Maiskeime Maisflocken Maisfuttermehl Maiskolbenschrot getrocknet Maisstärke Maisquellstärke Mais-Trockenschlempe Extrudierte Sojabohnen Sojabohnenschalen |  |  |  |  |  |  |  |  |
-|  |  | Kartoffelmehl oder Kartoffelflocken Kartoffelstärke Kartoffelprotein Zuckerrübenmelasse Zuckerrübenschnitzel Öl, Ölkuchen und andere Nebenprodukte aus der Gewinnung <br>von Öl aus Raps, Soja, Baumwollsamen und Mais |  |  |  |  |  |  |  |  |
+| Gentechnisch veränderte Organismen, <br>die für die Herstellung von Einzelfuttermitteln <br>und Zusatzstoffen zugelassen sind | Einzelfuttermittel und Zusatzstoffe,<br>in denen die Organismen aus Spalte 1<br>verwendet werden dürfen | Datum<br>der Zulassung | Datum<br>der Verlängerung<br>der Zulassung | Datum<br>der Aufhebung<br>der Zulassung | Aufhebung<br>der Zulassung aus<br>Sicherheitsgründen |
+|---|---|---|---|---|---|
+| Soja GTS 40-3-2 (Monsanto) | alle | 20.12.1997 | 01.01.2015 | 01.01.2025 | Nein |
+| Mais Bt 11 (Syngenta) | alle | 14.10.1998 | 01.01.2015 | 01.01.2025 | Nein |
+| Mais MON810 (Monsanto) | alle | 27.07.2000 | 01.01.2015 | 01.01.2025 | Nein |
+| Mais 1507 (Pioneer HiBred) | alle | 01.07.2014 |  | 01.07.2024 | Nein |
+| Alle gentechnisch veränderten Organismen, die nach den Artikeln 19‒23 der Verordnung (EG) Nr. 1829/2003[^4] in der EU in Verkehr gebracht werden dürfen. | Maiskleber Maiskleberfutter Maisspindelmehl Maiskeime Maisflocken Maisfuttermehl Maiskolbenschrot getrocknet Maisstärke Maisquellstärke Mais-Trockenschlempe Extrudierte Sojabohnen Sojabohnenschalen |  |  |  |  |
+|  | Kartoffelmehl oder Kartoffelflocken Kartoffelstärke Kartoffelprotein Zuckerrübenmelasse Zuckerrübenschnitzel Öl, Ölkuchen und andere Nebenprodukte aus der Gewinnung von Öl aus Raps, Soja, Baumwollsamen und Mais |  |  |  |  |
 
 [^1]: SR 916.307
 [^2]: Eingefügt durch Ziff. I der V des BLW vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4045).
 [^3]: [AS 2005 985]
-[^4]: Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom 22. September 2003 über genetisch veränderte Lebensmittel und Futtermittel, ABl. L 268 vom 18.10.2003, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 298/2008, ABl. L 97 vom 9.4.2008, S. 64.
+[^4]: Verordnung (EG) Nr. 1829/2003 des Europäischen Parlaments und des Rates vom 22. September 2003 über genetisch veränderte Lebensmittel und Futtermittel, ABl. L 268 vom 18.10.2003, S. 1; zuletzt geändert durch Verordnung (EU) 2019/1381, ABl. L 231 vom 6.9.2019, S. 1.

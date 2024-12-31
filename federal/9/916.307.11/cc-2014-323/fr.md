@@ -4,8 +4,8 @@ sr: "916.307.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/323"
 title: "Ordonnance de l'OFAG du 21 mai 2014 sur la liste des aliments OGM pour animaux"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/323/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-323-20150101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/323/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-323-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance de l’OFAG<br>sur la liste des aliments OGM pour animaux
 
-du 21 mai 2014 (Etat le 1<sup>er</sup> janvier 2015)
+du 21 mai 2014 (État le 1<sup>er</sup> janvier 2025)
 
 L’Office fédéral de l’agriculture (OFAG),
 
@@ -57,17 +57,16 @@ Annexe
 
 # Liste des aliments OGM pour animaux
 
-| Organismes génétiquement modifiés homologués pour la fabrication de matières premières et d’additifs | Matières premières et additifs pour la fabrication desquels les organismes de la colonne 1 peuvent être utilisés | Date de l’homologation | Date de la prolongation de l’homologation | Date de l’abrogation de l’homologation | Abrogation de l’homologation pour des raisons de sécurité |
+| Organismes génétiquement modifiés homologués<br>pour la fabrication de matières premières et d’additifs | Matières premières et additifs<br>pour la fabrication desquels les organismes <br>de la colonne 1 peuvent être utilisés | Date de<br>l’homologation | Date de la<br>prolongation de<br>l’homologation | Date de<br>l’abrogation de<br>l’homologation | Abrogation de<br>l’homologation<br>pour des raisons<br>de sécurité |
 |---|---|---|---|---|---|
-| Soja GTS 40-3-2 (Monsanto) | tous | 20.12.1997 | 01.01.2015 |  |  |
-| Maïs Bt 11 (Syngenta) | tous | 14.10.1998 | 01.01.2015 |  |  |
-| Maïs Bt 176 (Syngenta) | tous | 06.01.1998 |  | 01.01.2015 | non |
-| Maïs MON810 (Monsanto) | tous | 27.07.2000 | 01.01.2015 |  |  |
-| Maïs 1507 (Pioneer HiBred) | tous | 01.07.2014 |  |  |  |
+| Soja GTS 40-3-2 (Monsanto) | tous | 20.12.1997 | 01.01.2015 | 01.01.2025 | non |
+| Maïs Bt 11 (Syngenta) | tous | 14.10.1998 | 01.01.2015 | 01.01.2025 | non |
+| Maïs MON810 (Monsanto) | tous | 27.07.2000 | 01.01.2015 | 01.01.2025 | non |
+| Maïs 1507 (Pioneer HiBred) | tous | 01.07.2014 |  | 01.07.2024 | non |
 | Tous les organismes génétiquement modifiés autorisés à être mis en circulation dans l’UE selon les art. 19 à 23 du règlement (CE) n<sup>o</sup> 1829/2003[^4] | gluten de maïs gluten-feed de maïs farine de rafles de maïs germes de maïs flocons de maïs farine fourragère de maïs maïs-épis complet, séché amidon de maïs amidon de maïs gélatinisé drèche de maïs de distillerie séchée graines de soja extrudées coques de soja |  |  |  |  |
 |  | farine ou flocons de pommes de terre amidon de pomme de terre protéine de pomme de terre mélasse de betterave pulpe de betteraves déshydratée huile, tourteau et autre sous-produit résultant de la production d’huile de colza, de soja, de coton et de maïs |  |  |  |  |
 
 [^1]: RS 916.307
 [^2]: Nouvelle teneur selon le ch. I de l’O de l’OFAG du 29 oct. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4045).
 [^3]: [RO 2005 985]
-[^4]: R (CE) no 1829/2003 du Parlement européen et du Conseil du 22 sept. 2003 concernant les denrées alimentaires et les aliments pour animaux génétiquement modifiés, JO L 268 du 18.10.2003, p. 1; modifié en dernier lieu par le R (CE) no 298/2008 du 11.3.2008, JO L 97 du 9.4.2008, p. 64.
+[^4]: Règlement (CE) no 1829/2003 du Parlement européen et du Conseil du 22 septembre 2003 concernant les denrées alimentaires et les aliments pour animaux génétiquement modifiés, JO L 268 du 18.10.2003, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1381, JO L 231 du 6.9.2019, p. 1.
