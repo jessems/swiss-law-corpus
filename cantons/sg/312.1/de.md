@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.1"
 title: "Verordnung über die Ausübung von Berufen der Gesundheitspflege"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226418/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16262"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Ausübung von Berufen der Gesundheitspflege
-vom 21. Juni 2011 (Stand 1. März 2023)
+vom 21. Juni 2011 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -767,9 +767,9 @@ der eidgenössischen höheren Fachprüfung in Augenoptik oder den Abschluss als
 Bachelor of Science (FH) in Optometrie.
 2
 
-Die erstmalige Refraktionsbestimmung an Kindern und Jugendlichen unter 15
-Jahren wird von einer Fachärztin oder einem Facharzt für Augenheilkunde vorgenommen.
 3
+
+…*
 
 l) Podologin und Podologe
 Art. 49
@@ -806,14 +806,16 @@ Fähigkeitsnachweis
 Die Bewilligung zur Ausübung des Berufs als Therapeutin oder Therapeut der
 Komplementär- und Alternativmedizin setzt als Fähigkeitsnachweis voraus:
 a) die bestandene eidgenössische höhere Fachprüfung im Berufsfeld der Alternativmedizin;
+b) die bestandene Prüfung der Schulprüfungs- und Anerkennungskommission
+der Naturärztevereinigung der Schweiz;
 1
 
 14
 
 312.1
-b) die bestandene Prüfung der Schulprüfungs- und Anerkennungskommission
-der Naturärztevereinigung der Schweiz;
-c) die bestandene Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
+c)
+
+die bestandene Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
 d) die bestandene Prüfung beim Verein schweizer homöopathie prüfung;
 e) die Registrierung beim Erfahrungsmedizinischen Register.
 Die Vollzugsbehörde kann weitere Qualitätslabel oder Prüfungen von gesamtschweizerisch tätigen Institutionen oder Verbänden anerkennen.
@@ -863,6 +865,7 @@ Tätigkeit
 Logopädin und Logopäde:
 a) behandeln Patientinnen und Patienten mit komplexen Sprach-, Sprech-,
 Stimm- oder Schluckstörungen;
+b) beraten die Angehörigen von Patientinnen und Patienten.
 1
 
 17
@@ -872,7 +875,6 @@ SR 832.102.
 15
 
 312.1
-b) beraten die Angehörigen von Patientinnen und Patienten.
 o) Medizinische Masseurin und Medizinischer Masseur
 Art. 56
 
@@ -916,15 +918,6 @@ obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung,
 KLV) vom 29. September 199519 aufgeführten Krankheiten leiden.
 1
 
-18
-19
-
-16
-
-SR 832.102.
-SR 832.112.31.
-
-312.1
 q) Rettungssanitäterin und Rettungssanitäter
 Art. 60
 
@@ -938,6 +931,15 @@ HF oder als diplomierter Rettungssanitäter HF oder einen vom Interverband für
 Rettungswesen oder vom Schweizerischen Roten Kreuz als gleichwertig anerkannten Fähigkeitsausweis voraus.
 1
 
+18
+19
+
+16
+
+SR 832.102.
+SR 832.112.31.
+
+312.1
 Art. 61
 
 Tätigkeit
@@ -982,17 +984,6 @@ Wer weiterhin selbständig einen neu der Bewilligungspflicht unterstellten Beruf
 ausüben will, ersucht innert dreier Monate nach Vollzugsbeginn dieser Verordnung bei der Vollzugsbehörde um Erteilung der Bewilligung nach.
 1
 
-20
-21
-22
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 44–79 (sGS 312.1).
-
-17
-
-312.1
 Die Vollzugsbehörde kann die Bewilligung bei langjähriger und klagloser Berufsausübung erteilen, auch wenn die Ausbildung den Vorschriften dieser Verordnung nicht entspricht.
 2
 
@@ -1003,7 +994,15 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. September 2011 angewendet.
 
-18
+20
+21
+22
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 44–79 (sGS 312.1).
+
+17
 
 312.1
 
@@ -1021,6 +1020,7 @@ Art. 8, Abs. 2, c)
 Art. 8, Abs. 2, d)
 Art. 8, Abs. 2, e)
 Art. 8, Abs. 3
+Art. 48, Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -1035,6 +1035,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
 
 nGS-Fundstelle
 46–91
@@ -1056,6 +1057,7 @@ Erlassdatum Vollzugsbeginn
 2020-041
 2020-041
 2020-041
+2024-045
 
 20.12.2022
 20.12.2022
@@ -1067,6 +1069,7 @@ Erlassdatum Vollzugsbeginn
 11.05.2021
 11.05.2021
 11.05.2021
+19.11.2024
 
 01.03.2023
 01.03.2023
@@ -1078,6 +1081,7 @@ Erlassdatum Vollzugsbeginn
 01.06.2021
 01.06.2021
 01.06.2021
+01.01.2025
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -1116,14 +1120,19 @@ Art. 7
 20.12.2022
 20.12.2022
 20.12.2022
+19.11.2024
 
 01.03.2023
 01.03.2023
 01.03.2023
+01.01.2025
 
 Art. 7, Abs. 1
 Art. 7, Abs. 3
 Art. 7a
+Art. 48, Abs. 3
+
+18
 
 Änderungstyp
 Grunderlass
@@ -1138,6 +1147,7 @@ Artikeltitel geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 
 nGS-Fundstelle
 46–91
@@ -1152,5 +1162,4 @@ nGS-Fundstelle
 2022-078
 2022-078
 2022-078
-
-19
+2024-045
