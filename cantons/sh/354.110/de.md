@@ -3,106 +3,50 @@ jurisdiction: "SH"
 number: "354.110"
 title: "Beschluss über den Personalbestand der Schaffhauser Polizei"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/246539/de"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/354.110/versions/1920/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14280"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 354.110
 
-Beschluss über den Personalbestand der
-Schaffhauser Polizei
-Vom 23. Januar 2023 (Stand 1. Juli 2023)
+Beschluss über den Personalbestand der Schaffhauser Polizei
+
+Vom 18.11.2024 (Stand 01.01.2025)
+
 Der Kantonsrat Schaffhausen,
+
 gestützt auf Art. 13 des Polizeigesetzes vom 21. Februar 2000,
+
 beschliesst:
-§ 1
-Der Personalbestand der Schaffhauser Polizei wird für brevetierte Korpsangehörige sowie für Zivilangestellte schrittweise von 182.3 Pensen1) auf
-202.3 Pensen erhöht. Der Bestand darf wegen Krankheit, Unfall und Mutterschaft um maximal 10.0 Pensen überschritten werden.
-1
 
-Nicht zum Bestand gemäss Abs. 1 zählen die Pensen von Korpsangehörigen und Zivilangestellten, die vom Bund finanziert werden.
-2
+###### Art. 1
 
-Für eine Fach- und Beratungsstelle für die Thematik der Radikalisierung
-und des gewalttätigen Extremismus verfügt die Schaffhauser Polizei über
-zusätzliche 0.5 Pensen.
-3
+<sup>1</sup> Der Personalbestand der Schaffhauser Polizei beträgt 206.8 Pensen für brevetierte Korpsangehörige sowie für Zivilangestellte. Der Bestand darf wegen Krankheit, Unfall und Mutterschaft um maximal 10 Pensen überschritten werden.
 
-§ 2
-1
+<sup>2</sup> Nicht zum Bestand gemäss Absatz 1 zählen die Pensen von Korpsangehörigen und Zivilangestellten, die vom Bund finanziert werden.
 
-Der Regierungsrat bestimmt das Inkrafttreten2).
+<sup>3</sup> Zusätzlich verfügt die Schaffhauser Polizei über 0.5 Pensen für die Fachstelle bei Radikalisierung und Extremismus, 1 Pensum für die Fachstelle Bedrohungsmanagement und 1.5 Pensen für die Fachstelle Gewaltschutz.
 
-Der Beschluss ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
-2
+###### Art. 2
 
-Er ersetzt den Beschluss über den Personalbestand der Schaffhauser Polizei vom 4. Juli 2022.
-3
+<sup>1</sup> Dieser Beschluss tritt auf den 1. Januar 2025 in Kraft.
 
-Stand 1. Dezember 2022.
-In Kraft getreten am 1. Juli 2023 (Amtsblatt 2023, S. 2185).
-3)
-Amtsblatt 2023, S. 129.
-1)
-2)
+<sup>2</sup> Er ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Er ersetzt den Beschluss über den Personalbestand der Schaffhauser Polizei vom 23. Januar 2023.
 
-354.110
+2024-04
 
-Kanton Schaffhausen
+# Änderungstabelle - Nach Beschluss
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 18.11.2024 | 01.01.2025 | Erlass | Erstfassung | 2024-04 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-Element
-
-Änderung
-
-Fundstelle
-
-23.01.2023
-
-01.07.2023
-
-Erlass
-
-Erstfassung
-
-Abl. 2023, S. 129, S. 2185
-
-2
-
-354.110
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-23.01.2023
-
-01.07.2023
-
-Erstfassung
-
-Abl. 2023, S. 129, S. 2185
-
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.11.2024 | 01.01.2025 | Erstfassung | 2024-04 |
