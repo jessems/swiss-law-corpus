@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "842.11"
 title: "Verordnung über die Wohnbauförderung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/237628/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3453"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Wohnbauförderung
 (Wohnbauförderungsverordnung, WBFV)
-Vom 19. Dezember 2023 (Stand 1. Januar 2024)
+Vom 19. Dezember 2023 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über die Wohnbauförderung (WBFG) vom
@@ -89,7 +89,8 @@ nicht angerechnet.
 § 7
 Fördergegenstände
 1
-Die Energieprämie wird für Fördergegenstände gemäss Energieförderverordnung (EnFV BL) vom 15. Dezember 20093) ausgerichtet.
+Die Energieprämie wird für Fördergegenstände gemäss § 1 Abs. 1 Bst. a., b.
+und c Energieförderverordnung (EnFV BL) vom 15. Dezember 20093) ausgerichtet. *
 2
 Die Bedingungen und Auflagen für Fördergegenstände gemäss EnFV BL sind
 einzuhalten.
@@ -348,8 +349,8 @@ GS 2023.110
 
 8
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -368,6 +369,16 @@ Erlass
 Erstfassung
 
 GS 2023.110
+
+03.12.2024
+
+01.01.2025
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2024.062
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -377,10 +388,10 @@ GS 2023.110
 
 9
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -397,6 +408,16 @@ Erlass
 Erstfassung
 
 GS 2023.110
+
+§ 7 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.062
 
 * Änderungstabellen am Schluss des Erlasses
 
