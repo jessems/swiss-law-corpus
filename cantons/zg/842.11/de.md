@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.11"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/842.11/versions/1304/show_as_json"
+version: "2025-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.11/versions/2658/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21520"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Krankenversicher
 
 (V EG KVG)
 
-Vom 25. Juni 2013 (Stand 1. Januar 2015)
+Vom 25. Juni 2013 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf Art. 64a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^1], Art. 105a ff. Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)[^2] sowie §§ 5e und 5f des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 29. Februar 1996 (EG KVG)[^3],
+gestützt auf Art. 64a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^1], Art. 105a ff. der Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)[^2] sowie §§ 5e und 5f des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung vom 29. Februar 1996 (EG KVG)[^3], \*
 
 beschliesst:
 
@@ -31,9 +31,7 @@ beschliesst:
 
 # 2. Zuständige kantonale Behörde im Sinne von Art. 64a KVG[^7]
 
-###### § 2 Durchführungsstelle Krankenversicherungsausstände
-
-<sup>1</sup> Zuständige kantonale Behörde im Sinne von Art. 64a KVG)[^8] ist die gemeinsame Verwaltungsstelle «Durchführungsstelle Krankenversicherungsausstände» der Einwohner- und Bürgergemeinden bei der Stadt Zug.
+###### § 2 \* …
 
 ###### § 3 Datenbezug der Durchführungsstelle
 
@@ -43,56 +41,23 @@ beschliesst:
 
 ###### § 4 Auskunftserteilung durch die Durchführungsstelle
 
-<sup>1</sup> Die Durchführungsstelle darf Organen, die für die Übernahme von Forderungen aus der obligatorischen Krankenpflegeversicherung nach Art. 64a KVG[^9] zuständig sind, die nötigen Auskünfte erteilen.
+<sup>1</sup> Die Durchführungsstelle darf Organen, die für die Übernahme von Forderungen aus der obligatorischen Krankenpflegeversicherung nach Art. 64a KVG[^8] zuständig sind, die nötigen Auskünfte erteilen.
 
-# 3. Liste nach Art. 64a Abs. 7 KVG[^10]
+# 3. … \*
 
-###### § 5 Inhalt der Liste
+###### § 5 \* …
 
-<sup>1</sup> Die Liste der Versicherten mit Leistungsaufschub wird elektronisch geführt und enthält:
+###### § 6 \* …
 
-- a) Name, Vorname, Geschlecht, Geburtsdatum, AHV-Versichertennummer und Adresse der versicherten Person;
-- b) Name des Versicherers;
-- c) Datum der Aufnahme in die Liste;
-- d) Mutationsdatum.
+###### § 7 \* …
 
-###### § 6 Zugriffsberechtigung
+###### § 8 \* …
 
-<sup>1</sup> Zum Zugriff auf die Liste berechtigt sind:
+###### § 9 \* …
 
-- a) Leistungserbringer mit einer KVG-Zulassung bzw. einer gültigen ZSR-Nummer;
-- b) die für den Vollzug von Art. 64a KVG[^11] zuständigen Stellen der Einwohner- und Bürgergemeinden;
-- c) \* das Amt für Gesundheit.
+# 4. … \*
 
-<sup>2</sup> Das Zugriffsrecht der Leistungserbringer umfasst die Daten nach § 5 Abs. 1 Bst. a–c, das Zugriffsrecht der behördlichen Stellen alle Daten nach § 5 Abs. 1.
-
-<sup>3</sup> Wer Daten aus der Liste bezieht, ist verantwortlich für die Einhaltung des Berufs- beziehungsweise Amtsgeheimnisses[^12], der Schweigepflicht nach Art. 33 ATSG[^13] und der Vorschriften des Datenschutzgesetzes[^14]. Bei Missbrauch kann die Durchführungsstelle den Zugriff sperren. Vorbehalten bleibt die strafrechtliche Verfolgung.
-
-###### § 7 Elektronischer Zugriff
-
-<sup>1</sup> Der elektronische Zugriff auf die Liste wird erteilt, wenn die für die Benutzung der Liste hauptverantwortliche Person des Leistungserbringers oder der Behörde nach § 6 Abs. 1 unterschriftlich erklärt hat, die gesetzlichen Geheimhaltungsverpflichtungen und die datenschutzrechtlichen Vorgaben einzuhalten.
-
-<sup>2</sup> Die Bürgergemeinden erhalten keinen elektronischen Zugriff.
-
-###### § 8 Einsichtnahme
-
-<sup>1</sup> Die Einsichtnahme durch die Zugriffsberechtigten erfolgt elektronisch im Abrufverfahren mit einem Benutzernamen und einem Passwort. Ausgenommen davon sind die zuständigen Stellen der Bürgergemeinden, welche von der Durchführungsstelle telefonisch oder schriftlich Auskunft erhalten.
-
-<sup>2</sup> Die Leistungserbringer und das Amt für Gesundheit haben für die Einsichtnahme Name, Vorname und Geburtsdatum der versicherten Person oder deren AHV-Versichertennummer anzugeben. \*
-
-<sup>3</sup> Die zuständigen Stellen der Einwohner- und Bürgergemeinden können Einsicht in die Liste nehmen, soweit als sie nach § 5 Abs. 2 EG KVG[^15] zuständig sind und Aufgaben nach §§ 5f Abs. 1 und 5g Abs.1 EG KVG[^16] erfüllen.
-
-<sup>4</sup> Sämtliche elektronischen Einsichtnahmen werden elektronisch protokolliert.
-
-###### § 9 Löschung aus der Liste
-
-<sup>1</sup> Meldet der Versicherer die Aufhebung des Leistungsaufschubs, löscht die Durchführungsstelle die versicherte Person ohne Verzug aus der Liste und informiert sie darüber unter Mitteilung an den Versicherer und die zuständige Gemeinde.
-
-# 4. Inkrafttreten
-
-###### § 10
-
-<sup>1</sup> Die Verordnung tritt am Tage nach der Publikation im Amtsblatt in Kraft[^17]
+###### § 10 \* …
 
 GS 2013/027
 
@@ -103,14 +68,34 @@ GS 2013/027
 | 25.06.2013 | 06.07.2013 | Erlass | Erstfassung | GS 2013/027 |
 | 01.04.2014 | 01.01.2015 | § 6 Abs. 1, c) | geändert | GS 2014/009 |
 | 01.04.2014 | 01.01.2015 | § 8 Abs. 2 | geändert | GS 2014/009 |
+| 17.12.2024 | 01.01.2025 | Ingress | geändert | GS 2024/081 |
+| 17.12.2024 | 01.01.2025 | § 2 | aufgehoben | GS 2024/081 |
+| 17.12.2024 | 01.01.2025 | Titel 3. | aufgehoben | GS 2024/081 |
+| 17.12.2024 | 01.01.2025 | § 5 | aufgehoben | GS 2024/081 |
+| 17.12.2024 | 01.01.2025 | § 6 | aufgehoben | GS 2024/081 |
+| 17.12.2024 | 01.01.2025 | § 7 | aufgehoben | GS 2024/081 |
+| 17.12.2024 | 01.01.2025 | § 8 | aufgehoben | GS 2024/081 |
+| 17.12.2024 | 01.01.2025 | § 9 | aufgehoben | GS 2024/081 |
+| 17.12.2024 | 01.01.2025 | Titel 4. | aufgehoben | GS 2024/081 |
+| 17.12.2024 | 01.01.2025 | § 10 | aufgehoben | GS 2024/081 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.06.2013 | 06.07.2013 | Erstfassung | GS 2013/027 |
+| Ingress | 17.12.2024 | 01.01.2025 | geändert | GS 2024/081 |
+| § 2 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/081 |
+| Titel 3. | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/081 |
+| § 5 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/081 |
+| § 6 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/081 |
 | § 6 Abs. 1, c) | 01.04.2014 | 01.01.2015 | geändert | GS 2014/009 |
+| § 7 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/081 |
+| § 8 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/081 |
 | § 8 Abs. 2 | 01.04.2014 | 01.01.2015 | geändert | GS 2014/009 |
+| § 9 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/081 |
+| Titel 4. | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/081 |
+| § 10 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024/081 |
 
 [^1]: SR 832.10
 [^2]: SR 832.102
@@ -120,12 +105,3 @@ GS 2013/027
 [^6]: SR 832.102
 [^7]: SR 832.10
 [^8]: SR 832.10
-[^9]: SR 832.10
-[^10]: SR 832.10
-[^11]: SR 832.10
-[^12]: Art. 320 und 321 des Schweizerischen Strafgesetzbuches (StGB, SR 311.0)
-[^13]: Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts (SR 832.10)
-[^14]: DSG, BGS 157.1
-[^15]: BGS 842.1
-[^16]: BGS 842.1
-[^17]: Inkrafttreten am 6. Juli 2013
