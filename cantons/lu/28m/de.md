@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "28m"
 title: "Verordnung über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle"
 lang: "de"
-version: "2023-12-31"
-source: "https://srl.lu.ch/api/de/texts_of_law/28m/versions/4162/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/28m/versions/4355/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11656"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Errichtung, Organisation und Finanzierung der zentralen Statistikstelle
 
-vom 15.06.2007 (Stand 31.12.2023)
+vom 15.06.2007 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -44,6 +44,7 @@ beschliesst:
 - a. die Aufgaben der kantonalen Statistik gemäss § 4 des Statistikgesetzes,
 - b. die Koordination, die Durchführung und die Qualitätskontrolle der Registerharmonisierung und die Führung der kantonalen Register gemäss § 2 des Gesetzes über die Harmonisierung amtlicher Register (Registergesetz) vom 25. Mai 2009[^2],
 - c. die Berechnung der Finanzausgleichsleistungen gemäss § 1 Absatz 2 der Verordnung über den Finanzausgleich vom 3. Dezember 2002[^3],
+- d. \* die Berechnung der Verteilung des Gemeindeanteils am Ertrag der Mindestbesteuerung grosser Unternehmensgruppen auf die Einwohnergemeinden.
 
 # 2 Organisation
 
@@ -189,6 +190,7 @@ G 2007 208
 |---|---|---|---|---|
 | Erlass | 15.06.2007 | 01.01.2008 | Erstfassung | G 2007 208 |
 | § 2a | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
+| § 2a Abs. 1, d. | 12.11.2024 | 01.01.2025 | eingefügt | G 2024-075 |
 | § 3 Abs. 1, a. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
 | § 3 Abs. 1, c. | 27.11.2018 | 01.01.2019 | geändert | G 2018-098 |
 | § 3 Abs. 1, c<sup>bis</sup>. | 27.11.2018 | 01.01.2019 | eingefügt | G 2018-098 |
@@ -264,6 +266,7 @@ G 2007 208
 | 27.11.2018 | 01.01.2019 | § 11 Abs. 2 | geändert | G 2018-098 |
 | 27.11.2018 | 01.01.2019 | § 12 Abs. 2 | aufgehoben | G 2018-098 |
 | 19.12.2023 | 31.12.2023 | § 10 Abs. 1 | geändert | G 2023-108 |
+| 12.11.2024 | 01.01.2025 | § 2a Abs. 1, d. | eingefügt | G 2024-075 |
 
 [^1]: SRL Nr. 28a. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 [^2]: SRL Nr. 25
