@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BaB 164.110"
 title: "Reglement zur Lohnordnung"
 lang: "de"
-version: "2017-09-01"
-source: "https://www.lexfind.ch/tolv/240841/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5111"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ BaB 164.110
 Lohnreglement
 
 Reglement zur Lohnordnung
-Vom 16. Februar 1999 (Stand 1. September 2017)
+Vom 16. Februar 1999 (Stand 1. Januar 2025)
 Der Bürgerat der Stadt Basel
 erlässt in Ausführung von § 19 der Ordnung betreffend Entlöhnung der Mitarbeiterinnen und Mit arbeiter der Bürgergemeinde der Stadt Basel (Lohnordnung, LO) vom 2. April1996 1) folgendes Reglement:
 
@@ -220,8 +220,8 @@ bei einer Neuanstellung gemäss § 8 ff. festgelegt.
 Bei einem Funktionswechsel besteht kein Anspruch auf Besitzstand. *
 1
 
-4. Lohnanpassungen (§ 6 LO)
-4. 1. Generelle und individuelle Lohnanpassungen (§ 6 Abs. 1 und 2 LO)
+4. Lohnanpassungen (§ 5a und § 6 LO) *
+4. 1. Generelle und individuelle Lohnanpassungen (§ 5a und § 6 Abs. 1 und 2 LO) *
 § 13
 
 Zuständigkeit
@@ -230,6 +230,27 @@ Die vom Bürgerrat beschlossene individuelle und/oder generelle Lohnanpassung wi
 die Personalstelle der Institution nach den vom Bürgerrat vorgegebenen Richtlinien umgesetzt und tritt
 erstmals jeweils per Januar des Folgejahres in Kraft. *
 1
+
+§ 13a *
+
+Berechnung der ausserordentlichen generellen Lohnanpassung
+
+Die vom Bürgerrat gewährte ausserordentliche generelle Lohnanpassung für Personalgruppen, bei
+deren Lohnentwicklung ein kantonaler Teuerungsausgleich zu berücksichtigen ist, berechnet sich wie
+folgt:
+a)
+Ist der gewährte kantonale Teuerungsausgleich höher als die vom Bürgerrat beschlossene
+generelle Lohnanpassung, wird den betreffenden Personalgruppen die entsprechende Differenz ausgeglichen, sofern der Kanton der Institution diese Kosten direkt vergütet.
+b)
+Ist der gewährte kantonale Teuerungsausgleich tiefer als die vom Bürgerrat beschlossene
+generelle Lohnanpassung erhalten die betreffenden Personalgruppen keine Differenzzahlung.
+1
+
+3
+
+BaB 164.110
+
+Lohnreglement
 
 § 14
 
@@ -247,12 +268,6 @@ Beurteilungsgespräche
 Die für den Umfang einer allfälligen individuellen Lohnanpassung im Folgejahr massgebenden Beurteilungsgespräche sind jeweils bis 31. Oktober des Vorjahres durchzuführen; bei Abwesenheiten sind
 diese in der Regel vor-, ausnahmsweise nachzuholen.
 1
-
-3
-
-BaB 164.110
-
-Lohnreglement
 
 § 16 *
 
@@ -317,9 +332,16 @@ die Anerkennungsprämie im Wert von über CHF 1000.
 
 Bei der Bestimmung der Höhe der Prämie ist unter anderem ein allfälliger finanzieller bzw. ideeller
 Wert der Leistung für die Bürgergemeinde zu berücksichtigen.
-3
-Die Prämie ist nicht Bestandteil des versicherten Lohnes.
 2
+
+4
+
+BaB 164.110
+
+Lohnreglement
+3
+
+Die Prämie ist nicht Bestandteil des versicherten Lohnes.
 
 § 22 *
 
@@ -334,17 +356,10 @@ Verfahren für die Ausrichtung von Spontanprämien *
 
 Die Spontanprämie wird unter Orientierung der Personalstelle möglichst rasch nach der Erbringung
 der hervorragenden Leistung im Rahmen der Ausgabenkompetenz der oder des zuständigen Vorgesetzen zuerkannt. *
-1
-
-4
-
-BaB 164.110
-
-Lohnreglement
-
+2
 Die ausgerichteten Spontanprämien sind von der Personalstelle der Institution den Zentralen Personaldiensten halbjährlich im Januar und Juli, jeweils für die vorangegangenen 6 Monate, zu melden.
 Diese Meldepflicht besteht für jede ausgerichtete Spontanprämie ungeachtet der Ausrichtungsform. *
-2
+1
 
 § 23a *
 
@@ -394,6 +409,12 @@ Stunden.
 Bei alleinerziehenden Teilzeitbeschäftigten beträgt die für die Ausrichtung einer vollen oder anteilsmässigen Familienzulage massgebliche monatliche Arbeitszeit 40 Stunden.
 1
 
+5
+
+BaB 164.110
+
+Lohnreglement
+
 8. Unterhaltszulagen (§ 9 LO)
 § 28 *
 1
@@ -412,12 +433,6 @@ gemäss Art. 328 ZGB eine Unterhaltspflicht vorliegt und der oder die Unterstüt
 Im Übrigen gilt namentlich für die Berechtigung bei Anspruchskonkurrenz, die Meldepflicht, die
 Auszahlung, die Nachforderung und die Rückforderung von Unterhaltszulagen die auf die Familienzulagen anwendbare Gesetzgebung sinngemäss.
 2
-
-5
-
-BaB 164.110
-
-Lohnreglement
 
 § 29 *
 
@@ -477,11 +492,18 @@ Pikettdienst
 
 Pikettdienst leistet, wer sich auf besondere Anordnung ausserhalb der normalen Arbeitszeit ausser halb des Betriebes für allfällige dringende Arbeitsleistungen bereitzuhalten hat. Dieser wird mit einer
 Pauschalen entschädigt, gilt jedoch nicht als Arbeitszeit.
-2
+1
+
+6
+
+BaB 164.110
+
+Lohnreglement
+
 Während des Pikettdienstes tatsächlich erbrachte Arbeitsleistungen gelten als Arbeitszeit und sind in
 Form entsprechender Freizeit zu kompensieren. Sie gelten nicht als Mehrarbeit. Darüber hinaus wird
 eine Zulage nach § 33 gewährt, wenn der Arbeitseinsatz zwischen 20.00 und 06.00 Uhr oder an Sonnbzw. Feiertagen erfolgt.
-1
+2
 
 § 36 *
 
@@ -492,18 +514,11 @@ allfällige dringende Arbeitsleistungen bereitzuhalten hat. Dieser wird mit eine
 2
 Präsenzdienst gilt nicht als Arbeitszeit. Die Pflicht zur Leistung von Präsenzdienst ergibt sich aus
 dem Pflichtenheft.
-1
-
-6
-
-BaB 164.110
-
-Lohnreglement
-
+3
 Während des Präsenzdienstes tatsächlich erbrachte Arbeitsleistungen sind in Form entsprechender
 Freizeit zu kompensieren und gelten nicht als Überzeit. Darüber hinaus wird eine Zulage nach § 33
 gewährt, wenn der Arbeitseinsatz zwischen 20.00 und 06.00 Uhr oder an Sonn- bzw. Feiertagen erfolgt.
-3
+1
 
 § 37 *
 
@@ -554,9 +569,16 @@ Mutterschaftsurlaub gemäss den ordentlichen Versicherungsleistungen weiterbezah
 und bei Unfall besteht ein Anspruch auf diese Zulagen ab dem 91. Tag im Umfang der Vereinbarun gen mit der entsprechenden Versicherung.
 5
 Berechnungsgrundlage dafür bildet ein Durchschnitt der letzten zwölf Monate.
-6
-Es besteht kein Anspruch auf eine Mindestzulage.
 1
+
+7
+
+BaB 164.110
+
+Lohnreglement
+6
+
+Es besteht kein Anspruch auf eine Mindestzulage.
 
 § 42
 
@@ -572,11 +594,6 @@ Ein Anspruch auf Überzeitzulage schliesst einen Anspruch auf Zulagen aufgrund b
 § 43 *
 
 …
-7
-
-BaB 164.110
-
-Lohnreglement
 
 10. Zulagen für Überzeitarbeit und Stellvertretung (§ 11 LO) *
 § 44
@@ -631,6 +648,12 @@ Auf bewilligten Geschäftsfahrten sind grundsätzlich die öffentlichen Verkehrs
 Kosten für die Benutzung öffentlicher Verkehrsmittel werden nur gegen Beleg vergütet.
 1
 
+8
+
+BaB 164.110
+
+Lohnreglement
+
 § 50
 
 Geschäftsfahrten mit Privatfahrzeugen *
@@ -654,22 +677,15 @@ Verpflegungs- und Übernachtungsspesen *
 
 Für die Verpflegung auf Geschäftsreisen oder für bewilligte auswärtige Kurse werden Spesen für
 Morgen-, Mittag- und Nachtessen ausgerichtet. *
-1
-
-8
-
-BaB 164.110
-
-Lohnreglement
-
+2
 Notwendige, bewilligte auswärtige Übernachtungen werden vergütet. *
+3
 Reichen die gemäss Anhang vergüteten Ansätze nachgewiesenermassen aus betrieblichen Gründen
 zur Deckung der tatsächlichen Auslagen nicht aus, so werden gegen Vorweisung der entsprechenden
 Quittungen bzw. Belege die effektiven Auslagen ersetzt. *
 4
 Muss aufgrund der grossen Entfernung des Arbeitsplatzes vom üblichen Arbeitsort auswärts verpflegt werden, wird eine Entschädigung ausgerichtet. *
-2
-3
+1
 
 11. 2. Beiträge des Personals für die Verpflegung in den Betrieben der Bürgergemeinde
 § 53
@@ -713,6 +729,12 @@ Vor Vollendung der erforderlichen Anzahl Dienstjahre besteht kein Anspruch. Wo d
 gewährt werden.
 1
 
+9
+
+BaB 164.110
+
+Lohnreglement
+
 § 58
 
 Höhe
@@ -739,12 +761,6 @@ Umrechnung 13. Monatslohn in Ferien (§ 16 LO) *
 
 Ein Tag Urlaub entspricht bei einer vollen Anstellung einem Zwanzigstel des Monatslohnes.
 Die befristete Arbeitszeitverkürzung wird in Arbeitstage umgerechnet.
-
-9
-
-BaB 164.110
-
-Lohnreglement
 
 13. Besitzstand (§ 21 Abs. 2 LO)
 § 61 *
@@ -1750,6 +1766,36 @@ Name und Inhalt geändert
 
 KB 15.07.2017
 
+03.12.2024
+
+01.01.2025
+
+Titel 4.
+
+geändert
+
+KB 15.01.2025
+
+03.12.2024
+
+01.01.2025
+
+Titel 4. 1.
+
+geändert
+
+KB 15.01.2025
+
+03.12.2024
+
+01.01.2025
+
+§ 13a
+
+eingefügt
+
+KB 15.01.2025
+
 12
 
 BaB 164.110
@@ -2047,6 +2093,26 @@ geändert
 
 -
 
+Titel 4.
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+KB 15.01.2025
+
+Titel 4. 1.
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+KB 15.01.2025
+
 § 13 Abs. 1
 
 06.06.2017
@@ -2056,6 +2122,16 @@ geändert
 geändert
 
 KB 15.07.2017
+
+§ 13a
+
+03.12.2024
+
+01.01.2025
+
+eingefügt
+
+KB 15.01.2025
 
 § 16
 
@@ -2207,6 +2283,23 @@ geändert
 
 -
 
+bis
+
+13
+
+BaB 164.110
+
+Lohnreglement
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 26
 
 04.11.2008
@@ -2236,23 +2329,6 @@ totalrevidiert
 totalrevidiert
 
 -
-
-bis
-
-13
-
-BaB 164.110
-
-Lohnreglement
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 29
 
@@ -2725,6 +2801,12 @@ Name und Inhalt geändert
 KB 15.07.2017
 
 14
+
+Lohnreglement
+
+BaB 164.110
+
+15
 
 Anhang BaB 164.110
 
