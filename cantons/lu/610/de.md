@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "610"
 title: "Gesetz über den Finanzausgleich"
 lang: "de"
-version: "2020-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/610/versions/3406/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/610/versions/4481/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9812"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Finanzausgleich
 
 (FAG)
 
-vom 05.03.2002 (Stand 01.01.2020)
+vom 05.03.2002 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -69,7 +69,8 @@ beschliesst:
 - f. der Gemeindeanteil an der Erbschafts- und Schenkungssteuer ohne Nachkommenserbschaftssteuer,
 - g. der Gemeindeanteil an der Motorfahrzeugsteuer,
 - h. \* die Konzessionsgebühren,
-- i. die positiven Nettovermögenserträge.
+- i. \* die positiven Nettovermögenserträge,
+- j. \* der Gemeindeanteil am Ertrag der Mindestbesteuerung grosser Unternehmensgruppen.
 
 <sup>3</sup> Der mittlere Steuerfuss ist das mit der absoluten Steuerkraft der Gemeinden gewogene arithmetische Mittel der Steuerfüsse der Gemeinden, abzüglich allfälliger Steuerrabatte. Die absolute Steuerkraft ist der Ertrag einer Einheit der ordentlichen Gemeindesteuern.
 
@@ -413,6 +414,8 @@ K 2002 549 | G 2002 257
 | § 4 | 07.11.2011 | 01.01.2013 | geändert | G 2012 13 |
 | § 4 Abs. 2, c. | 28.01.2019 | 01.01.2020 | aufgehoben | G 2019-012 |
 | § 4 Abs. 2, h. | 28.01.2019 | 01.01.2020 | geändert | G 2019-012 |
+| § 4 Abs. 2, i. | 18.03.2024 | 01.01.2025 | geändert | G 2024-074 |
+| § 4 Abs. 2, j. | 18.03.2024 | 01.01.2025 | eingefügt | G 2024-074 |
 | § 4 Abs. 5 | 28.01.2019 | 01.01.2020 | geändert | G 2019-012 |
 | § 4 Abs. 6 | 28.01.2019 | 01.01.2020 | geändert | G 2019-012 |
 | § 5 Abs. 1 | 07.11.2011 | 01.01.2013 | geändert | G 2012 13 |
@@ -533,6 +536,8 @@ K 2002 549 | G 2002 257
 | 18.02.2019 | 01.01.2020 | § 11 Abs. 1 | geändert | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 20b | eingefügt | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 20c | eingefügt | G 2019-017 |
+| 18.03.2024 | 01.01.2025 | § 4 Abs. 2, i. | geändert | G 2024-074 |
+| 18.03.2024 | 01.01.2025 | § 4 Abs. 2, j. | eingefügt | G 2024-074 |
 
 [^1]: GR 2002 74
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1 und 12 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
