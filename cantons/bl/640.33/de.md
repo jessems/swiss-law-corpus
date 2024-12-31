@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.33"
 title: "Verordnung über den Betrieb der Schuladministrationslösung SAL"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/248882/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252943/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33507"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über den Betrieb der Schuladministrationslösung SAL (Vo
 SAL)
-Vom 1. Juni 2021 (Stand 1. August 2024)
+Vom 1. Juni 2021 (Stand 1. Januar 2025)
 Der Regierungsrat,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) sowie § 59b und § 59d des Bildungsgesetzes vom 6. Juni 20022),
@@ -57,7 +57,7 @@ GS 2021.049
 Zugriffsberechtigung
 1
 Die Schuladministrationslösung SAL besteht aus den beiden Applikationen
-«schulNetz» und «InfoCockpit» («Vertragsworkflow»).
+«schulNetz» und «Vertragsworkflow». *
 2
 Die Applikation «schulNetz» unterstützt alle relevanten Administrationsprozesse für die Schulen. Sie umfasst die Bereiche:
 a.
@@ -65,44 +65,48 @@ Schulmandant: Jede angeschlossene Schule verwaltet in ihrem Mandanten alle relev
 b.
 Kantonsmandant: Über diesen werden schulübergreifende Applikationsteile administriert.
 3
-Die Applikation «InfoCockpit» («Vertragsworkflow») unterstützt die HR-Prozesse im Bereich der Anstellung von Lehrpersonen.
+Die Applikation «Vertragsworkflow» unterstützt die HR-Prozesse im Bereich
+der Anstellung von Lehrpersonen. *
 4
-Die Authentisierung für die beiden Applikationen «schulNetz» und «InfoCockpit» («Vertragsworkflow») erfolgt über die entsprechende Serviceplattform des
-Kantons.
+Die Authentisierung für die beiden Applikationen «schulNetz» und «Vertragsworkflow» erfolgt über die entsprechenden Serviceplattformen des Kantons. *
 5
 Die Autorisierung für die Applikationen «schulNetz» erfolgt rollenbasiert gemäss den in Anhang 1 festgelegten Rollen sowie Berechtigungen für folgende
-Stellen (jeweils für Volksschulen, Gymnasien und Berufsfachschulen): *
+Stellen (jeweils für Volksschulen, Gymnasien und Berufsfachschulen):
 a.
-Schülerinnen und Schüler sowie Erziehungsberechtigte über den Account
-ihrer minderjährigen Kinder;
+Schülerinnen und Schüler und Berufslernende sowie Erziehungsberechtigte über den Account ihrer minderjährigen Kinder;
 b.
-Fachlehrpersonen;
+Fachlehrpersonen, Sozialpädagoginnen und Sozialpädagogen sowie
+Klassenassistenzen;
 c.
 Klassenlehrpersonen;
 d.
-Personen mit pädagogisch-therapeutischem Auftrag;
+Personen mit pädagogisch-therapeutischem Auftrag (Logopädinnen und
+Logopäden, Therapeutinnen und Therapeuten der Psychomotorik);
 e.
-Schulleitungen und Schulsekretariate;
+Heilpädagoginnen und Heilpädagogen sowie Betreuende in der BerufsWegBereitung;
 f.
-Amt für Daten und Statistik;
+Lehrpersonen mit einer Anstellung bei Drittanbietern, die eine unterrichtsbezogene Aufgabe an einer öffentlichen Schule haben;
 g.
-Dienststellen der Bildungs-, Kultur- und Sportdirektion gemäss § 59d Bildungsgesetz vom 6. Juni 20023);
-h. * Schulräte der kantonalen und kommunalen Schulen;
-i. * Gemeinderäte der kommunalen Schulen, sofern diese für die Schulführung eingesetzt werden.
-6
-Die Zugriffsberechtigungen werden durch folgende Personen vergeben, verwaltet und kontrolliert:
-a.
-die Anwendungsverantwortliche oder den Anwendungsverantwortlichen
-SAL im Kantonsmandanten von «schulNetz»;
-b.
-die schulinterne oder den schulinternen Useradmin in den Schulmandanten von «schulNetz»;
-c.
-die Anwendungsverantwortliche oder den Anwendungsverantwortlichen
-SAL für das «InfoCockpit» («Vertragsworkflow»).
-7
-Für die Aktualisierung von vergebenen Berechtigungen ist die zuständige
-Stelle gemäss Abs. 6 verantwortlich.
-3) SGS 640
+Schulleitungen;
+h.
+Mitarbeitende der Schulsekretariate;
+i.
+Dienststellen der Bildungs-, Kultur- und Sportdirektion (BKSD): Amt für
+Volksschulen (AVS); Generalsekretariat (GS), Dienststelle Berufsbildung,
+Mittelschulen und Hochschulen (BMH);
+j.
+Amt für Daten und Statistik;
+k.
+Vorgesetzte der Schulleitungen (Schulrat, Gemeinderat, AVS, BMH);
+l.
+Mitarbeitende der Schulsozialdienste;
+m. Mitarbeitende der Hausdienste;
+n.
+Mitarbeitende der Schulbibliotheken;
+o.
+Religionslehrpersonen;
+p.
+Ausbildungsverantwortliche Lehrbetrieb.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -112,6 +116,19 @@ GS 2021.049
 
 640.33
 
+Die Zugriffsberechtigungen werden durch folgende Personen vergeben, verwaltet und kontrolliert:
+a.
+die Anwendungsverantwortliche oder den Anwendungsverantwortlichen
+SAL im Kantonsmandanten von «schulNetz»;
+b.
+die schulinterne oder den schulinternen Useradmin in den Schulmandanten von «schulNetz»;
+c. * die Anwendungsverantwortliche oder den Anwendungsverantwortlichen
+SAL für die Applikation («Vertragsworkflow»).
+7
+Für die Aktualisierung von vergebenen Berechtigungen ist die zuständige
+Stelle gemäss Abs. 6 verantwortlich.
+6
+
 2 Datenbearbeitung
 § 4
 Datenkategorien, Berechtigungen und Einsicht
@@ -119,12 +136,12 @@ Datenkategorien, Berechtigungen und Einsicht
 In der Schuladministrationslösung SAL werden die in Anhang 1 aufgeführten
 Kategorien von Personendaten mit den dort vorgesehenen Berechtigungen bearbeitet.
 2
-Schülerinnen und Schülern sowie im Falle ihrer Minderjährigkeit den Erziehungsberechtigten ist auch über die in Anhang 1 aufgeführten Berechtigungen
-hinaus auf Anfrage hin beim Schulsekretariat jederzeit voller Zugang zu ihren
-in der Schuladministrationslösung SAL gehaltenen Daten zu gewähren.
+Schülerinnen und Schülern und Berufslernenden sowie im Falle ihrer Minderjährigkeit den Erziehungsberechtigten ist auch über die in Anhang 1 aufgeführten Berechtigungen hinaus auf Anfrage hin beim Schulsekretariat jederzeit voller Zugang zu ihren in der Schuladministrationslösung SAL gehaltenen Daten
+zu gewähren. *
 3
-Minderjährige Schülerinnen und Schüler der Sekundarstufe I und II sind bei
-beabsichtigter Zugangsgewährung gegenüber Erziehungsberechtigten vorgängig von der Schulleitung anzuhören. Bei Primarschülerinnen und Primarschülern richtet sich das Anhörungsrecht nach der Urteilsfähigkeit.
+Minderjährige Schülerinnen und Schüler der Sekundarstufe I und II und minderjährige Berufslernende sind bei beabsichtigter Zugangsgewährung gegenüber Erziehungsberechtigten vorgängig von der Schulleitung anzuhören. Bei
+Primarschülerinnen und Primarschülern richtet sich das Anhörungsrecht nach
+der Urteilsfähigkeit. *
 4
 Wo Schülerinnen und Schüler sowie deren Erziehungsberechtigte keinen persönlichen elektronischen Zugriff zur SAL haben, gewährleistet das Schulsekretariat jederzeit den Zugang zu den in SAL gehaltenen Daten.
 § 5
@@ -138,16 +155,6 @@ Verändern.
 2
 Lesen bedeutet, dass mittels Leserechten die Daten inhaltlich nicht verändert
 werden können. Jedoch ist das Erstellen von elektronischen Listen und Dokumenten, welche diese Daten enthalten können, innerhalb der Schuladministrationslösung SAL möglich.
-3
-Verändern bedeutet, dass mittels Schreibrechten zusätzlich Daten neu erfasst oder bestehende Daten inhaltlich geändert oder gelöscht werden können.
-§ 6
-Protokollierung
-1
-Die Bearbeitung von Personendaten wird zur Nachvollziehbarkeit der rechtmässigen Bearbeitung risikobasiert protokolliert.
-2
-Die Protokollierung dient stichprobeweisen Kontrollen durch das für die Beaufsichtigung verantwortliche Organ.
-3
-Die Protokolle werden während 1 Jahr revisionsgerecht aufbewahrt und danach gelöscht.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -157,13 +164,24 @@ GS 2021.049
 
 640.33
 
+Verändern bedeutet, dass mittels Schreibrechten zusätzlich Daten neu erfasst oder bestehende Daten inhaltlich geändert oder gelöscht werden können.
+3
+
+§ 6
+Protokollierung
+1
+Die Bearbeitung von Personendaten wird zur Nachvollziehbarkeit der rechtmässigen Bearbeitung risikobasiert protokolliert.
+2
+Die Protokollierung dient stichprobeweisen Kontrollen durch das für die Beaufsichtigung verantwortliche Organ.
+3
+Die Protokolle werden während 1 Jahr revisionsgerecht aufbewahrt und danach gelöscht.
+
 3 Datenweitergabe
 § 7
 Schülerinnen- und Schülerdaten
 1
-Bei einem Wechsel der Schule werden folgende zentral gehaltenen Stammdaten gemäss Anhang 1 direkt weitergegeben:
-a.
-Schülerinnen und Schüler:
+Bei einem Wechsel der Schule werden folgende zentral gehaltenen Stammdaten direkt weitergegeben: *
+a. * Schülerinnen und Schüler sowie Berufslernende:
 1.
 Name,
 2.
@@ -202,18 +220,6 @@ Tagesbetreuung:
 Anrede und Briefanrede,
 2.
 Name, Vornamen,
-3.
-Adresse,
-4.
-E-Mail-Adresse,
-5.
-Telefonnummern.
-2
-Zusätzlich wird bei einem Wechsel innerhalb der Primarstufe und der Sekundarstufe I sowie beim Übertritt von der Primar- in die Sekundarstufe das Datenfeld «Konfession» weitergegeben.
-3
-Alle übrigen Daten werden nicht weitergegeben. Sie sind im Bedarfsfall bei
-den Erziehungsberechtigten bzw. den Schülerinnen und Schülern neu zu erheben.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.049
@@ -222,13 +228,40 @@ GS 2021.049
 
 640.33
 
+3.
+Adresse,
+4.
+E-Mail-Adresse,
+5.
+Telefonnummern.
+2
+Bei einem Wechsel innerhalb der Primarstufe oder der Sekundarstufe I werden zudem folgende Daten weitergegeben: *
+a. * Zeugnisse;
+b. * Standortbestimmungen;
+c. * laufende sonderpädagogische Massnahmen inkl. Indikationen;
+d. * laufender Nachteilsausgleich;
+e. * relevante disziplinarische Massnahmen;
+f. * Noten (bei einem unterjährigen Wechsel);
+g. * Konfession.
+2bis
+Bei einem Übertritt von der Primarstufe in die Sekundarstufe I werden zudem folgende Daten weitergegeben werden: *
+a.
+Zeugnisse der 6. Klasse der Primarstufe;
+b.
+laufende sonderpädagogische Massnahmen inkl. Indikationen;
+c.
+laufender Nachteilsausgleich;
+d.
+Konfession.
+3
+…*
+
 4 Datenlöschung
 § 8
 Schülerinnen- und Schülerdaten im Schulmandant
 1
-Die Daten über Schülerinnen und Schüler werden spätestens 5 Jahre nach
-dem Austritt aus der jeweiligen Schule dem Staatsarchiv zur Archivierung
-angeboten. Das Staatsarchiv entscheidet über die Archivwürdigkeit.
+Die Daten über Schülerinnen und Schüler und Berufslernende werden spätestens 10 Jahre nach dem Austritt aus der jeweiligen Schule dem Staatsarchiv
+zur Archivierung angeboten. Das Staatsarchiv entscheidet über die Archivwürdigkeit. *
 2
 Nach dem Übernahmeentscheid des Staatsarchivs werden sämtliche Daten
 in der Schuladministrationslösung SAL gelöscht.
@@ -239,11 +272,20 @@ Bedarf gelöscht werden.
 4
 Zuständig für die Überprüfung der Einhaltung dieser Löschregeln ist die
 Schulleitung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.049
+
+6
+
+640.33
+
 § 9
 Löschung der Stammdaten
 1
-Die zentral gehaltenen Stammdaten gemäss Anhang 1 werden spätestens
-5 Jahre nach ihrer letzten Verwendung gelöscht.
+Die zentral gehaltenen Stammdaten werden spätestens 10 Jahre nach ihrer
+letzten Verwendung gelöscht. *
 2
 Zuständig ist die/der Anwendungsverantwortliche SAL.
 § 10
@@ -262,10 +304,10 @@ GS 2021.049
 
 640.33
 
-6
+7
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -289,41 +331,231 @@ GS 2021.049
 
 01.08.2024
 
-§ 3 Abs. 5
-
-geändert
-
-GS 2024.003
-
-19.12.2023
-
-01.08.2024
-
-§ 3 Abs. 5, Bst. h.
-
-geändert
-
-GS 2024.003
-
-19.12.2023
-
-01.08.2024
-
-§ 3 Abs. 5, Bst. i.
-
-eingefügt
-
-GS 2024.003
-
-19.12.2023
-
-01.08.2024
-
 Anhang 1
 
 Inhalt geändert
 
 GS 2024.003
+
+10.12.2024
+
+01.01.2025
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 3 Abs. 3
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 3 Abs. 4
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 3 Abs. 5
+
+totalrevidiert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 3 Abs. 6, Bst. c.
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 4 Abs. 2
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 4 Abs. 3
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 1
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 1, Bst. a.
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 2
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 2, Bst. a.
+
+eingefügt
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 2, Bst. b.
+
+eingefügt
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 2, Bst. c.
+
+eingefügt
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 2, Bst. d.
+
+eingefügt
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 2, Bst. e.
+
+eingefügt
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 2, Bst. f.
+
+eingefügt
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 2, Bst. g.
+
+eingefügt
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 2bis
+
+eingefügt
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 7 Abs. 3
+
+aufgehoben
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+§ 9 Abs. 1
+
+geändert
+
+GS 2024.071
+
+10.12.2024
+
+01.01.2025
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2024.071
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -331,12 +563,12 @@ GS 2021.049
 
 640.33
 
-7
+8
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -354,35 +586,215 @@ Erstfassung
 
 GS 2021.049
 
+§ 3 Abs. 1
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.071
+
+§ 3 Abs. 3
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.071
+
+§ 3 Abs. 4
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.071
+
 § 3 Abs. 5
 
-19.12.2023
+10.12.2024
 
-01.08.2024
+01.01.2025
+
+totalrevidiert
+
+GS 2024.071
+
+§ 3 Abs. 6, Bst. c.
+
+10.12.2024
+
+01.01.2025
 
 geändert
 
-GS 2024.003
+GS 2024.071
 
-§ 3 Abs. 5, Bst. h.
+§ 4 Abs. 2
 
-19.12.2023
+10.12.2024
 
-01.08.2024
+01.01.2025
 
 geändert
 
-GS 2024.003
+GS 2024.071
 
-§ 3 Abs. 5, Bst. i.
+§ 4 Abs. 3
 
-19.12.2023
+10.12.2024
 
-01.08.2024
+01.01.2025
+
+geändert
+
+GS 2024.071
+
+§ 7 Abs. 1
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.071
+
+§ 7 Abs. 1, Bst. a.
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.071
+
+§ 7 Abs. 2
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.071
+
+§ 7 Abs. 2, Bst. a.
+
+10.12.2024
+
+01.01.2025
 
 eingefügt
 
-GS 2024.003
+GS 2024.071
+
+§ 7 Abs. 2, Bst. b.
+
+10.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.071
+
+§ 7 Abs. 2, Bst. c.
+
+10.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.071
+
+§ 7 Abs. 2, Bst. d.
+
+10.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.071
+
+§ 7 Abs. 2, Bst. e.
+
+10.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.071
+
+§ 7 Abs. 2, Bst. f.
+
+10.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.071
+
+§ 7 Abs. 2, Bst. g.
+
+10.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.071
+
+§ 7 Abs. 2bis
+
+10.12.2024
+
+01.01.2025
+
+eingefügt
+
+GS 2024.071
+
+§ 7 Abs. 3
+
+10.12.2024
+
+01.01.2025
+
+aufgehoben
+
+GS 2024.071
+
+§ 8 Abs. 1
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.071
+
+§ 9 Abs. 1
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.071
 
 Anhang 1
 
@@ -394,64 +806,39 @@ Inhalt geändert
 
 GS 2024.003
 
+Anhang 1
+
+10.12.2024
+
+01.01.2025
+
+Inhalt geändert
+
+GS 2024.071
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.049
 
-SEKR
+Personen mit päd/therap. Auftrag: Logopädie,
+Psychomotorik
 
-BKSD
+Heilpädagoginnen und Heilpädagogen, BWB-FP
 
-STAT
-
-V SL
-
-Statistisches Amt
-
-SL
-
-Dienstellen der BKSD
-
-PPTB
-
-Schulsekretariate
-
-PPTA
+Lehrpersonen mit Anstellung bei Drittanbietern
 
 Schulleitung
 
-KLP
+Schulsekretariate
 
-Pers. mit päd/therap. Auftrag:
-Heilpädagogik und BWB-FP
+Dienststellen der BKSD (AVS, Generalsekretariat, BMH)
 
-FLP
+Amt für Daten und Statistik
 
-Pers. mit päd/therap. Auftrag:
-Reli-LP, Logopädie, Psychomototik
+Mitarbeitende der Schulsozialdienste
 
-SUS
-
-Klassenlehrpersonen
-
-Erläuterungen
-
-Fachlehrpersonen
-
-Kategorie
-
-Schülerinnen und Schüler bzw.
-deren Erziehungsberechtigte
-
-Personenbezogene Daten
-
-Stand:
-Vorgesetzte von Schulleitungen
-(Berechtigte von Schulrat, Gemeinderat, BMH, AVS)
-
-Vo SAL: Anhang 1, Daten und Bearbeitungsrechte
-
-L4/5
+L4/
+L5
 
 L
 
@@ -460,6 +847,8 @@ L
 L
 
 L
+
+L1
 
 V
 
@@ -469,7 +858,9 @@ L
 
 L
 
-L4/5
+L
+
+L0
 
 L
 
@@ -478,6 +869,8 @@ L
 L
 
 L
+
+L1
 
 V
 
@@ -485,7 +878,11 @@ V
 
 L
 
-L4/5
+L
+
+Geburtsdatum
+
+L0
 
 L
 
@@ -494,6 +891,8 @@ L
 L
 
 L
+
+L1
 
 V
 
@@ -501,7 +900,7 @@ V
 
 Geschlecht
 
-L4/5
+L0
 
 L
 
@@ -510,6 +909,8 @@ L
 L
 
 L
+
+L1
 
 V
 
@@ -519,15 +920,13 @@ Konfession
 
 L0
 
-L3
-
 V
 
 V
 
 Foto
 
-L4/5
+L0
 
 L
 
@@ -537,26 +936,7 @@ L
 
 L
 
-V
-
-V
-
-Angaben zur Kontaktaufnahme (z.B.
-Telefon, Mobiltelefon, E-Mailadresse)
-
-L4/5
-
-L
-
-L
-
-L
-
-L
-
-V
-
-V
+L1
 
 V
 
@@ -564,174 +944,318 @@ V
 
 L
 
-Nationalität, Muttersprache, Heimatort,
-Dauer des Aufenthalts im
-deutschsprachigen Raum,
-Aufenthaltsbewilligung
-Namen, Adressen, Kontaktangaben (ausser
-Telefonnummer) und Zusatzadressen
-anderer Art
-Telefonnummer für die Rundtelefonliste
+L
+
+L
+
+L1
 
 L0
+
+L
+
+L
+
+L
+
+L
+
+L1
+
+V
+
+V
+
+L
+
+L
+
+L
+
+L1
+
+V
+
+V
+
+8 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+
+SV-Nummer
+
+Kontaktdaten
+
+Angaben zur
+Wohnadresse bzw. zur
+postalischen
+Zustelladresse (z.B.
+Strasse, PLZ, Ort)
+
+Angaben zur
+Kontaktaufnahme (z.B.
+Telefon, Mobiltelefon, EMailadresse)
+
+L0
+
+L2
 
 L3
 
-V
-
-V
-
 L
 
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
+Religionslehrpersonen
 
-Name, Vorname
-
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-
-Geburtsdatum
-
-Schülerinnen- und
-Schülerdaten
-
-Erziehungsberechtigte
-
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-
-Elterntelefonangaben
-
-Schülerinnen- und
-Schülerdaten
-
-Profil/Ausbildung
-
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-
-Regelklasse
-
-Schülerinnen- und
-Schülerdaten
-
-Verbindung zu Schul-Coach
-
-Schülerinnen- und
-Schülerdaten
-
-Bewertung
-
-Schülerinnen- und
-Schülerdaten
-
-Stundenplan
+3 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+4 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+5 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+6 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+7 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
 
 Adressdaten
 
-Kontaktdaten
-SV-Nummer
-Weitere Stammdaten
+Mitarbeitende der Schulbibliotheken
 
-Tagesbetreuung
-Übetrittsinformation
+Name, Vorname
 
-Angebote der Speziellen Förderung
+Legende
+L: Lesender Zugriff
+// V: Verändernder Zugriff
+Reduzierter Zugriff:
+0 - Nur auf Daten, die die eigene Person betreffen
+1 - Nur für die Schülerinnen, Schüler und Berufslernenden der eigenen Kurse
+(aus Sicht der unterrichtenden Fachlehrperson)
+2 - Nur für die von der Lehrperson unterrichteten Schülerinnen, Schüler und
+Berufslernenden (in Bezug auf sämtliche besuchte Kurse)
+3 - Nur für die einem zugewiesenen Schülerinnen, Schüler und
+Berufslernenden (aus Sicht der Person mit pädagogisch/therapeutischem
+Auftrag)
+4 - Nur für die Schülerinnen, Schüler und Berufslernenden der eigenen Kurse
+(aus Sicht der Schülerinnen, Schüler und Berufslernenden), inkl. eigene
+Daten
+5 - Nur für die Schülerinnen, Schüler und Berufslernenden der eigenen
+Klasse (aus Sicht der Schülerinnen, Schüler und Berufslernenden), inkl.
+eigene Daten
+6 - Nur für die Lehrpersonen der eigenen Kurse (aus Sicht der Schülerinnen,
+Schüler und Berufslernenden)
+7 - Nur für die "Lehrpersonen", die Schulleitungsfunktionen haben
+8 - Nur für die der Person zugewiesenen Adressen (aus Sicht der
+Schülerinnen, Schüler und Berufslernenden)
+9 - Nur für die Berufslernenden im eigenen Betrieb
 
-Angaben zur Wohnadresse bzw. zur
-postalischen Zustelladresse (z.B. Strasse,
-PLZ, Ort)
+Mitarbeitende der Hausdienste
 
-L2
+1 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+2 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
 
-L0
-L2
+Vorgesetzte der Schulleitungen (Schulrat, Gemeinderat,
+BMH, AVS)
+
+Klassenlehrpersonen
+
+Erläuterungen
+
+Fachlehrpersonen, Sozialpädagoginnen und
+Sozialpädagogen, Klassenassistenzen
+
+Personenbezogene Kategorie
+Daten
+
+Schülerinnen und Schüler/Berufslernende
+
+Nr
+
+Ausbildungsverantwortliche Lehrbetriebe (BBV)
+
+Vo SAL_Anhang 1_Daten und Bearbeitungsrechte
 
 L
 
 L
+
+L1
+
+L9 Zu Dienststellen: Generalsekretariat z.B. nur für die ausserkantonalen
+Schülerinnen und Schüler (SuS), die für die Rechnungstellung
+relevant sind.
+
+L
+
+L
+
+L1
+
+L9
+
+L
+
+L
+
+L
+
+L1
+
+L9
+
+L
+
+L
+
+L
+
+L1
+
+L9
+
 Für die Bildung von Religionskursen und für Betreuungsaufgaben
 
 L1
 
-L2
+L
+
+L9
+
+9 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+
+Lehrvertrag
+
+10 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+
+Weitere Stammdaten
+
+Lehrvertragsnummer
+
+L0
+
+V
+
+V
+
+V
+
+Nationalität,
+Muttersprache, Heimatort,
+Dauer des Aufenthalts im
+deutschsprachigen
+Raum,
+Aufenthaltsbewilligung
+Erziehungsberechtigte Namen, Adressen,
+Kontaktangabe inkl. EMail, Telefonnummern,
+Mobile
+
+L0
 
 L1
 
-L3
+L
+
+L0
+
+L
+
+L
+
+L
+
+L
+
+L1
 
 V
 
 V
+
+12 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+
+Elterntelefonangaben
+
+Telefonnummer für die
+Rundtelefonliste
 
 L5
 
+L
+
+L
+
+L
+
+L
+
 L1
-
-L2
-
-L1
-
-L3
 
 V
 
-V
+13 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+14 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
 
-Namen, Adressen, Kontaktangaben
-Emailadresse und Telefonnummern
-Anschlusslösung nach der Sekundarschule
-(z.B. Anschlusslösung, Zuweisungsvorschlag,
+Tagesbetreuung/
+Zusatz
+
+Namen, Adressen,
+Kontaktangaben
+Emailadresse und
+Telefonnummern
+Anschlusslösung (z.B.
+Anschlusslösung,
+Zuweisungsvorschlag,
 Berufswegbegleitung)
 
-L5
+L0
+
+L
+
+L
+
+L
+
+L
 
 L1
 
-L2
+15 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
 
-L1
-
-L3
-
-V
-
-V
-
-V3
-
-V
-
-V
-
-Ausbildungsgang (z.B. Gymn. Maturität im
-Schwerpunktfach Spanisch, Sekundarschule
-Niv. E)
-Kürzel und Bezeichnung der
-Stammklasse(n), die besucht werden
-Unterricht an der Volksschule (Spezielle
-Förderung z.B. ISF, DAZ, Förderunterricht
+Profil/Ausbildung
 
 L4/5
 
@@ -743,13 +1267,29 @@ L
 
 L
 
-V
+16 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+17 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+18 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
 
-V
+Regelklasse
 
-L
-
-L
+Ausbildungsgang (z.B.
+Gymn. Maturität im
+Schwerpunktfach
+Spanisch,
+Sekundarschule Niv. E)
+Kürzel und Bezeichnung
+der Stammklasse(n), die
+besucht werden
 
 L4/5
 
@@ -759,15 +1299,12 @@ L
 
 L
 
-L
+Angebote der
+Speziellen Förderung
 
-V
-
-V
-
-L
-
-L
+Unterricht an der
+Volksschule (Spezielle
+Förderung z.B. ISF, DAZ)
 
 L4
 
@@ -775,20 +1312,150 @@ L1
 
 L2
 
+Nachteilsaus-gleich
+
+Nachteilsausgleich
+
+L0
+
+L1
+
+L2
+
+19 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+
+Verbindung zu Schul- Verknüpfung zwischen
+Coach
+dem Schüler/der
+Schülerin und einem
+Coach (z.B.
+Heilpädagoge, BWBBegleiter)
+Bewertung
+Abschliessende
+Bewertung der
+Leistungen oder des
+Verhaltens (z.B. Noten,
+Prädikate, Beurteilungen
+in Textform)
+
+11 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+
+20 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+
+Übertritts-information
+
+L0
+
+L2/
+V2*
+
+L
+
+L
+
+L1
+
+L1
+
+V
+
+L
+
+L1
+
+V
+
+V
+
+L
+
+L1
+
+V
+
+V
+
+L1
+
+V
+
+V
+
+L
+
+L
+
+L
+
+L
+
+L1
+
+V
+
+V
+
+L
+
+L
+
+L
+
 L1
 
 L3
 
+L1
+
+V
+
+V
+
+L
+
+L1
+
+L3
+
+L1
+
+V
+
+V
+
+L
+
+V
+
 V
 
 V
 
-Verknüpfung zwischen dem Schüler/der
-Schülerin und einem Coach (z.B.
-Heilpädagoge, BWB-Begleiter)
-Abschliessende Bewertung der Leistungen
-oder des Verhaltens (z.B. Noten, Prädikate,
-Beurteilungen in Textform)
+V
+
+V3
+
+L2
+
+V1/
+L2*
+
+L9
+
+L
+
+V2
+
+L0
 
 L0
 
@@ -796,562 +1463,880 @@ L3
 
 V
 
-V
+L3
 
-SGS 640.33, Vo SAL, Anhang 1, Daten und Bearbeitungsrechte 1/3
+V1
+
+L3/
+V3*
+
+V1/
+L2*
+
+Zu Dienststellen: nur für administrative Zwecke
+
+Die Berufswegbegleitung ist ein Unterstützungsangebot, wo
+ausgewählte Lehrpersonen den SuS bedarfsorientiert Coaching für
+einen Berufseinstieg anbieten. Dazu wird bei den SuS der Bedarf für
+dieses Coaching nach Kategorien erfasst.
+L1
+
+L
+
+L
+
+L1
+
+L9
+
+L9 V2*/V3* = Die Klassenlehrpersonen und die coachenden Personen
+sollen nur das Verhalten und Lernberichte erfassen/ändern können,
+für die Noten der Fachlehrpersonen gilt nur "L"
+L2* = alle Fachlehrpersonen des Klassenteams sollen alle Noten der
+SuS/LE der Klasse sehen
+
+21 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+22 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+23 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+24 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+
+Stundenplan
+
+L0
+
+L
+
+L
+
+L
+
+L
+
+AbsenzFeststellung, dass der
+/Verspätungsmeldung Schüler/die Schülerin in
+einer Lektion nicht
+anwesend war
+AbsenzEinstufung der
+/Verspätungsverwaltu Abwesenheit (z.B. Grund
+ng
+der Absenz,
+Entschuldigung)
+Fachbezogene
+Von einer Lehrperson
+Beobachtungen
+erfasste Beobachtungen
+zu einzelnen Schülern je
+Fach
+
+L0
 
 V2
 
 L2
 
-L0
-
 V1
-
-L2/V2
-
-V1
-
-L3/V3
-
-V
-
-V
-
-L0
-
-L
-
-L
-
-L
-
-L
-
-V
-
-V
-
-Reduzierter Zugriff:
-0 - Nur auf Daten, die die eigene Person betreffen
-1 - Nur für die Schülerinnen und Schüler (SuS) der eigenen Kurse (aus Sicht der
-unterrichtenden Fachlehrperson)
-2 - Nur für die Schülerinnen und Schüler der eigenen Klasse (aus Sicht der Klassenlehrperson)
-3 - Nur für die einem zugewiesenen Schülerinnen und Schüler (aus Sicht der Person mit
-pädagogisch/therapeutischem Auftrag)
-4 - Nur für die Schülerinnen und Schüler der eigenen Kurse (aus Sicht der SuS), inkl. eigene
-Daten
-5 - Nur für die Schülerinnen und Schüler der eigenen Klasse (aus Sicht der SuS), inkl. eigene
-Daten
-6 - Nur für die Lehrpersonen der eigenen Kurse (aus Sicht der SuS)
-7 - Nur für die "Lehrpersonen", die Schulleitungsfunktionen haben
-Zu Dienststsellen: nur Generalsekretariat und nur für die ausserkantonalen Schülerinnen und
-Schüer (SuS), die für die Rechnungstellung relevant sind.
-
-L
-
-L0
-
-L0
-
-Legende
-L: Lesender Zugriff
-V: Verändernder Zugriff
-
-L
-
-Zu Dienststsellen: nur für administrative Zwecke
-
-Die Berufswegbegleitung ist ein Unterstützungsangebot, wo ausgewählte Lehrpersonen den
-SuS bedarfsorientiert Coaching für einen Berufseinstieg anbieten. Dazu wird bei den SuS der
-Bedarf für dieses Coaching nach Kategorien erfasst.
-
-L
-
-Die Klassenlehrperson / der Coach sollen nur das Verhalten und Lernberichte erfassen können,
-für Noten der Fachlehrpersonen gilt nur "L"
-
-01.08.2024
-
-Schülerinnen- und
-Schülerdaten
-
-Absenz-/Verspätungsmeldung
-
-Feststellung, dass der Schüler/die Schülerin
-in einer Lektion nicht anwesend war
-
-L0
-
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-
-Absenz-/Verspätungsverwaltung
-
-Einstufung der Abwesenheit (z.B. Grund der
-Absenz, Entschuldigung)
-Von einer Lehrperson erfasste
-Beobachtungen zu einzelnen Schülern (z.B.
-für den Lernbericht)
-
-L0
-L0
-
-V1
-
-L2
-
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-Schülerinnen- und
-Schülerdaten
-
-Lernziele der Spez. Förderung
-
-L0
-
-V1
-
-L2
-
-Schülerinnen- und
-Schülerdaten
-
-Rechnungsinformationen
-
-Definierte Zielsetzungen, die es mit den
-Fördermassnahmen zu erreichen gilt
-Bezeichnung der Art und der Dauer von
-bereits bewilligter spezieller Förderung
-Datenfelder, deren Inhalte nicht
-vorgegeben sind (z.B. Bemerkungsfelder,
-Dossierinhalte)
-Rechnungsadresse, Debitorenstammdaten,
-Rechnungsbelege und Positionen
-
-Lehrpersonendaten
-Lehrpersonendaten
-
-Name, Vorname
-Adressdaten
-
-Lehrpersonendaten
-Lehrpersonendaten
-Lehrpersonendaten
-
-Geburtsdatum
-Geschlecht
-Kontaktdaten
-
-Lehrpersonendaten
-Lehrpersonendaten
-
-SV-Nummer
-Weitere Stammdaten
-
-Lehrpersonendaten
-Lehrpersonendaten
-
-Stundenplan
-Penseninformationen
-
-Lehrpersonendaten
-
-Bemerkungsfelder
-
-Lehrpersonendaten
-Angestelltendaten
-Angestelltendaten
-
-Foto
-Name, Vorname
-Adressdaten
-
-Angestelltendaten
-Angestelltendaten
-Angestelltendaten
-
-Geburtsdatum
-Geschlecht
-Kontaktdaten
-
-Angestelltendaten
-Angestelltendaten
-
-SV-Nummer
-Weitere Stammdaten
-
-Angestelltendaten
-
-Penseninformationen
-
-Angestelltendaten
-
-Bemerkungsfelder
-
-Angestelltendaten
-Externe, inkl. Experten
-Externe, inkl. Experten
-
-Foto
-Name, Vorname
-Adressdaten
-
-Externe, inkl. Experten
-Externe, inkl. Experten
-Externe, inkl. Experten
-
-Geburtsdatum
-Geschlecht
-Kontaktdaten
-
-Fachbezogene Beobachtungen
-
-Indikationen
-Bemerkungsfelder
-
-Angaben zur Wohnadresse bzw. zur
-postalischen Zustelladresse (z.B. Strasse,
-PLZ, Ort)
-Angaben zur Kontaktaufnahme (z.B.
-Telefon, Mobiltelefon, E-Mailadresse)
-
-L6
-
-L6
-L6
-
-L6
-
-Angaben zur Wohnadresse bzw. zur
-postalischen Zustelladresse (z.B. Strasse,
-PLZ, Ort)
-Angaben zur Kontaktaufnahme (z.B.
-Telefon, Mobiltelefon, E-Mailadresse)
-
-L2
-
-V1
-
-L
-
-L
 
 L3
 
-V
+L0
 
-V
+V1
+
+L2
 
 V1
 
 L3
 
-V
+25 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
 
-V
+Lernziele der Spez.
+Förderung
+
+Definierte Zielsetzungen,
+die es mit den
+Fördermassnahmen zu
+erreichen gilt
+
+L0
+
+V1
+
+V2
 
 V1
 
 V3
 
-V
-
-V
-
-L
-
-L2
-
-L3
-
-V
-
-V
-
-L
-
-L2
-
-L3
-
-V
-
-V
-
-V
-
-V
-
-Angaben zur Wohnadresse bzw. zur
-postalischen Zustelladresse (z.B. Strasse,
-PLZ, Ort)
-Angaben zur Kontaktaufnahme (z.B.
-Telefon, Mobiltelefon, E-Mailadresse)
-
-SGS 640.33, Vo SAL, Anhang 1, Daten und Bearbeitungsrechte 2/3
-
-L
-
-L
-
-Beobachtungen, die die Fachlehrpersonen auf Kursebene verfassen, können von ihnen so
-kategorisiert werden, dass sie nur von ihnen sebst eingesehen werden können. Hingegen
-Inhalte zu den Lernberichten müssen von der Schulleitung oder dem Sekretariat verändert
-werden können.
-Statistisches Amt: nur Setzung von Zielen, keine Zielformulierungen
-
-L
-L0
-
-L
-L0
-
-L
-L0
-
-L
-L0
-
-V
-V
-
-V
-V
-
-L0
-L
-L
-
-L0
-L
-L
-
-L0
-L
-L
-
-L0
-L
-L
-
-V
-V
-V
-
-V
-V
-V
-
-L7
-L7
-L7
-
-L0
-L0
-
-L0
-L0
-
-L0
-L0
-
-L0
-L0
-
-V
-V
-
-V
-V
-
-L7
-
-L
-L0
-
-L
-L0
-
-L
-L0
-
-L
-L0
-
-V
-V
-
-V
-V
-
-L7
-
-V
-
-V
-
-V
-V
-V
-
-V
-V
-V
-
-L
-
-V
-V
-V
-
-V
-V
-V
-
-L
-
-V
-V
-
-V
-V
-
-V
-
-V
-
-V
-
-V
-
-V
-V
-V
-
-V
-V
-V
-
-V
-V
-V
-
-V
-V
-V
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-L
-L
-
-Angaben für Erhebungen im Rahmen der
-Bildungsstatistik (Personalnummer,
-Nationalität, Muttersprache, Heimatort,
-Qualifikation, Funktion)
-Informationen zu den Pensen (Pensum als
-Schulleitungsmitglied)
-Datenfelder, deren Inhalte nicht
-vorgegeben sind (z.B. Bemerkungsfelder,
+26 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+27 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+
+Indikationen
+
+Bezeichnung der Art und
+der Dauer von bereits
+bewilligter spezieller
+Förderung
+Datenfelder, deren Inhalte
+nicht vorgegeben sind
+(z.B. Bemerkungsfelder,
 Dossierinhalte)
 
-Folgende Absenzgründe können gewählt werden:
-Krankheit/Unfall; Urlaub; Militär/Zivildienst; ÜK; Schnuppertag; Exkursion; Jokertag; anderer
-Grund
+L0
 
-L3
+28 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+29 Daten von
+Schülerinnen,
+Schülern und
+Berufslernenden
+30 Lehrpersonendaten
+31 Lehrpersonendaten
 
-V2
+Feld Gesundheitsinformationen
+
+Notfallrelevante
+Gesundheitsdaten
 
 L0
 
-Angaben für Erhebungen im Rahmen der
-Bildungsstatistik (Personalnummer,
-Nationalität, Muttersprache, Heimatort,
-Qualifikation, Funktion)
-Informationen zu den Pensen (z.B.
-vereinbartes Pensum, Altersentlastung,
-Saldoübertrag)
-Datenfelder, deren Inhalte nicht
-vorgegeben sind (z.B. Bemerkungsfelder,
-Dossierinhalte)
+Rechnungsinformationen
+
+Rechnungsadresse,
+Debitorenstammdaten,
+Rechnungsbelege und
+Positionen
+
+Bemerkungsfelder
+
+Name, Vorname
+Adressdaten
+
+L0
+
+L6
+
+35 Lehrpersonendaten SV-Nummer
+
+Angaben zur
+Kontaktaufnahme (z.B.
+Telefon, Mobiltelefon, EMailadresse)
+
+L
+
+L
+
+V
+
+V
 
 V1
 
 L
 
 L
+
+V1
+
+V
+
+V
+
 L
 
 L
+
+V1
+
+L3
+
+L2
+
+L3
+
+V
+
+V
+
+L2
+
+L3
+
+V
+
+V
+
+V
+
+V
+
+V
+
+V
+
+L2
+
+L1
+
+L3
+
+L1
+
+L
+L0
+
+L
+L0
+
+L
+L0
+
+L
+L0
+
+V
+V
+
+V
+V
+
+L0
+
+L0
+
+L0
+
+L0
+
+L0
+
+V
+
+L6
+
+L
+
 L
 
 L
 
 L
+
+L
+
+L6
+
 L
 
 L
+
+L
+
+L
+
+L
+
+L0
+
+L0
+
+L0
+
+L0
+
+L0
+
+32 Lehrpersonendaten Geburtsdatum
+
+34 Lehrpersonendaten Kontaktdaten
+
+L1
+
+V
+
+L
+L0
+
+Angaben zur
+Wohnadresse bzw. zur
+postalischen
+Zustelladresse (z.B.
+Strasse, PLZ, Ort)
+
+33 Lehrpersonendaten Geschlecht
+
+V2
+
+V
+
+L9
+
+V1
+
+L9 Folgende Absenzgründe können gewählt werden:
+Krankheit/Unfall; Urlaub; Militär/Zivildienst; ÜK; Schnuppertag;
+Exkursion; Jokertag; anderer Grund
+V9
+
+Beobachtungen, die die Fachlehrpersonen auf Kursebene erfassen,
+können von ihnen so kategorisiert werden, dass sie nur von ihnen
+selbst eingesehen werden können oder dass sie auch
+Klassenlehrpersonen, coachende Personen, Klassenteam,
+Schulleitung, oder SuS lesen können.
+Amt für Daten und Statistik: nur das Vorhandensein von individuell
+reduzierten Zielen, keine Zielformulierungen
+
+V1
+
+L9 zu L9: Dosserinhalte der Kategorien, die für die BBV freigegeben sind.
+Für diese Kategorien haben die LE teilweise auch Schreib- oder
+Leserechte.
+
+L1
+
 L
 
 L7
 L7
 
-Zwecks Statistik des Schulpersonals
-Die Schulleitungen gewähren den Schulräten fallbezogen Einsicht in die speziellen
-Datenfelder
+L
+L0
+
+V
 
 L7
 
-Der Schüler/die Schülerin darf sehen, welche Adresse mit ihm/ihr verknüpft ist
+L0
 
-Der Schüler/die Schülerin darf sehen, welche Adresse mit ihm/ihr verknüpft ist
+V
 
-Externe, inkl. Experten
+V
+
+L7
+
+L
+
+V
+
+V
+
+L7
+
+L
+
+V
+
+V
+
+L
+
+L0
+
+L
+
+L
+
+L
+L0
+
+L9
+
+L0
+L
+L
+
+L
+
+L
+
+L0
+
+L9
+
+36 Lehrpersonendaten Weitere Stammdaten
+
+37 Lehrpersonendaten Stundenplan
+38 Lehrpersonendaten Penseninformationen
+
+39 Lehrpersonendaten Bemerkungsfelder
+
+Angaben für Erhebungen
+im Rahmen der
+Bildungsstatistik
+(Personalnummer,
+Nationalität,
+Muttersprache, Heimatort,
+Qualifikation LP)
+Informationen zu den
+Pensen (z.B. vereinbartes
+Pensum, Saldoübertrag)
+
+L0
+
+L0
+
+L0
+
+L0
+
+L0
+
+V
+
+V
+
+L7
+
+L
+L0
+
+L
+L0
+
+L
+L0
+
+L
+L0
+
+L
+L0
+
+V
+V
+
+V
+V
+
+L7
+
+V
+
+V
+
+Datenfelder, deren Inhalte
+nicht vorgegeben sind
+(z.B. Bemerkungsfelder,
+Dossierinhalte)
+
+40 Lehrpersonendaten Foto
+
+L
+
+L
+
+L
+
+L
+
+L
+
+V
+
+V
+
+41 Angestelltendaten
+
+Name, Vorname
+
+L
+
+L
+
+L
+
+L
+
+L
+
+V
+
+V
+
+42 Angestelltendaten
+
+Adressdaten
+
+V
+
+V
+
+43 Angestelltendaten
+44 Angestelltendaten
+45 Angestelltendaten
+
+Geburtsdatum
+Geschlecht
+Kontaktdaten
+
+V
+V
+V
+
+V
+V
+V
+
+46 Angestelltendaten
+47 Angestelltendaten
+
+SV-Nummer
+Weitere Stammdaten
+
+V
+V
+
+V
+V
+
+48 Angestelltendaten
+
+Penseninformationen
+
+V
+
+V
+
+49 Angestelltendaten
 
 Bemerkungsfelder
 
-Externe, inkl. Experten
+V
+
+V
+
+50 Angestelltendaten
+51 Externe, inkl.
+Experten
+
+Foto
+Name, Vorname
+
+V
+V
+
+V
+V
+
+52 Externe, inkl.
+Experten
+
+Adressdaten
+
+V
+
+V
+
+Angaben zur
+Wohnadresse bzw. zur
+postalischen
+Zustelladresse (z.B.
+Strasse, PLZ, Ort)
+L
+L
+
+Angaben zur
+Kontaktaufnahme (z.B.
+Telefon, Mobiltelefon, EMailadresse)
+
+L
+L
+
+L
+L
+
+L
+L
+
+L
+L
+
+Angaben für Erhebungen
+im Rahmen der
+Bildungsstatistik
+(Personalnummer,
+Nationalität,
+Muttersprache, Heimatort,
+Qualifikation, Funktion)
+Informationen zu den
+Pensen (Pensum als
+Schulleitungsmitglied)
+Datenfelder, deren Inhalte
+nicht vorgegeben sind
+(z.B. Bemerkungsfelder,
+Dossierinhalte)
+
+L8
+
+Angaben zur
+Wohnadresse bzw. zur
+postalischen
+Zustelladresse (z.B.
+Strasse, PLZ, Ort)
+
+L
+L
+
+L
+L
+
+L
+
+L
+L
+
+L
+
+L0
+
+L
+
+L0
+
+L
+
+L
+
+L
+L0
+
+Die Schulleitungen gewähren den Schulräten fallbezogen Einsicht in
+die speziellen Datenfelder.
+
+L7
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L
+
+L0
+
+L
+
+L
+L
+
+L0
+L
+L
+
+L
+L
+
+L0
+L0
+
+L
+
+L
+Der Schüler/die Schülerin darf sehen, welche Adresse mit ihm/ihr
+verknüpft ist
+
+53 Externe, inkl.
+Experten
+54 Externe, inkl.
+Experten
+55 Externe, inkl.
+Experten
+
+Geburtsdatum
+
+V
+
+V
+
+Geschlecht
+
+V
+
+V
+
+Kontaktdaten
+
+Angaben zur
+Kontaktaufnahme (z.B.
+Telefon, Mobiltelefon, EMailadresse)
+
+V
+
+V
+
+56 Externe, inkl.
+Experten
+
+Bemerkungsfelder
+
+Datenfelder, deren Inhalte
+nicht vorgegeben sind
+(z.B. Bemerkungsfelder,
+Dossierinhalte)
+
+V
+
+V
+
+57 Externe, inkl.
+Experten
 
 Kontoinformationen
 
-Datenfelder, deren Inhalte nicht
-vorgegeben sind (z.B. Bemerkungsfelder,
-Dossierinhalte)
-Informationen für die Auszahlung an
-Prüfungsexperten (z.B. Bankverbindung,
+Informationen für die
+Auszahlung an
+Prüfungsexperten (z.B.
+Bankverbindung,
 Kontonummer)
 
-SGS 640.33, Vo SAL, Anhang 1, Daten und Bearbeitungsrechte 3/3
+V
+
+V
+
+58 Ausbildungsverantwortliche
+59 Ausbildungsverantwortliche
+
+Name, Vorname
 
 V
 
 V
 
+L
+
+L0
+
 V
 
 V
+
+L
+
+L0
+
+60 Ausbildungsverantwortliche
+61 Ausbildungsverantwortliche
+62 Ausbildungsverantwortliche
+
+Geburtsdatum
+
+V
+
+V
+
+L
+
+L0
+
+63 Ausbildungsverantwortliche
+64 Ausbildungsverantwortliche
+
+SV-Nummer
+
+Adressdaten
+
+L8
+
+Bemerkungsfelder
+
+L
+
+L2
+
+L2
+
+Angaben zur
+Wohnadresse bzw. zur
+postalischen
+Zustelladresse (z.B.
+Strasse, PLZ, Ort)
+
+Geschlecht
+Kontaktdaten
+
+L8
+
+Angaben zur
+Kontaktaufnahme (z.B.
+Telefon, Mobiltelefon, EMailadresse)
+
+Datenfelder, deren Inhalte
+nicht vorgegeben sind
+(z.B. Bemerkungsfelder,
+Dossierinhalte)
+
+L
+
+Der Schüler/die Schülerin darf sehen, welche Adresse mit ihm/ihr
+verknüpft ist.
+
+L2
+
+L2
+
+V
+
+V
+
+L
+
+L0
+
+L2
+
+L2
+
+V
+
+V
+
+L
+
+L0
+
+V
+
+V
+
+L
+
+L0
+
+V
+
+V
+
+L
