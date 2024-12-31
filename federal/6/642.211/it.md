@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624"
 title: "Ordinanza del 19 dicembre 1966 sull'imposta preventiva (OIPrev)"
 short: "OIPrev"
 lang: "it"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20240601/it/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20240601-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1585_1641_1624/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1966-1585_1641_1624-20250101-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’imposta preventiva
 
 (OIPrev)[^1]
 
-del 19 dicembre 1966 (Stato 1° giugno 2024)
+del 19 dicembre 1966 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -659,6 +659,16 @@ Le vincite in natura a lotterie e giochi di destrezza destinati a promuovere le 
 
 <sup>5</sup> Per quanto riguarda le rendite vitalizie e le pensioni, nella notifica della prima rendita figureranno l’inizio dei pagamenti, l’ammontare della rendita annua e le scadenze delle rendite successive; una nuova notifica deve essere presentata soltanto in caso di aumento della rendita o di cambiamento dell’avente diritto.
 
+<sup>6</sup>
+
+Nella notifica delle prestazioni derivanti da assicurazioni di rendita vitalizia rette dalla legge del 2 aprile 1908[^81] sul contratto d’assicurazione, l’assicuratore deve menzionare separatamente:
+
+- a. il momento della conclusione del contratto d’assicurazione;
+- b. l’importo della rendita vitalizia garantita;
+- c. le prestazioni eccedentarie;
+- d. la quota di reddito delle prestazioni eccedentarie; e
+- e. la quota di reddito imponibile complessiva.[^82]
+
 #### 2. Opposizione alla notifica
 
 ###### Art. 48
@@ -709,7 +719,7 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 <sup>2</sup> L’istanza di rimborso, redatta su modulo ufficiale, deve essere presentata all’AFC.
 
-<sup>3</sup> ...[^81]
+<sup>3</sup> ...[^83]
 
 #### 3. Casse <br>d’assicurazioni e istituzioni <br>di previdenza
 
@@ -727,9 +737,9 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 ###### Art. 54
 
-<sup>1</sup> Un’associazione di risparmio o una cassa di risparmio ai sensi dell’articolo 9 capoverso 2 LIP ha diritto al rimborso dell’imposta preventiva per conto del depositante se la sua quota al reddito lordo non eccede 200 franchi per anno civile. L’istanza deve essere presentata all’AFC.[^82]
+<sup>1</sup> Un’associazione di risparmio o una cassa di risparmio ai sensi dell’articolo 9 capoverso 2 LIP ha diritto al rimborso dell’imposta preventiva per conto del depositante se la sua quota al reddito lordo non eccede 200 franchi per anno civile. L’istanza deve essere presentata all’AFC.[^84]
 
-<sup>2</sup> Se l’ammontare della quota eccede 200 franchi, l’associazione o la cassa informa il depositante che egli deve chiedere in proprio il rimborso dell’imposta preventiva e che esso gli sarà concesso soltanto in base a un’attestazione secondo l’articolo 3 capoverso 2. L’attestazione è rilasciata dall’associazione o dalla cassa su richiesta del depositante.[^83]
+<sup>2</sup> Se l’ammontare della quota eccede 200 franchi, l’associazione o la cassa informa il depositante che egli deve chiedere in proprio il rimborso dell’imposta preventiva e che esso gli sarà concesso soltanto in base a un’attestazione secondo l’articolo 3 capoverso 2. L’attestazione è rilasciata dall’associazione o dalla cassa su richiesta del depositante.[^85]
 
 <sup>3</sup> Per evitare complicazioni sproporzionate, l’AFC può, con gli oneri e alle condizioni da essa stabiliti, consentire che un’associazione o una cassa chieda il rimborso senza tener conto dell’ammontare della quota ai redditi spettanti ai depositanti.
 
@@ -739,7 +749,7 @@ L’imposta sulle prestazioni d’assicurazione, alla cui notifica è stata fatt
 
 Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’imposta preventiva:
 
-- a.[^84] le imprese gestite in comune (consorzi di costruzione ecc.) e le comunioni di proprietari per piani (art. 712*a* segg. Codice civile[^85]) per la quota spettante ai comproprietari domiciliati in Svizzera, se l’imposta preventiva è stata dedotta dai redditi di capitali su beni patrimoniali utilizzati esclusivamente per gli scopi dell’impresa comune, rispettivamente per finanziare spese e oneri comuni della comunione di proprietari per piani e se una distinta di tutti i partecipanti (con cognome, nome, indirizzo, domicilio e quota di partecipazione) è allegata all’istanza di rimborso;
+- a.[^86] le imprese gestite in comune (consorzi di costruzione ecc.) e le comunioni di proprietari per piani (art. 712*a* segg. Codice civile[^87]) per la quota spettante ai comproprietari domiciliati in Svizzera, se l’imposta preventiva è stata dedotta dai redditi di capitali su beni patrimoniali utilizzati esclusivamente per gli scopi dell’impresa comune, rispettivamente per finanziare spese e oneri comuni della comunione di proprietari per piani e se una distinta di tutti i partecipanti (con cognome, nome, indirizzo, domicilio e quota di partecipazione) è allegata all’istanza di rimborso;
 - b. le unioni di persone senza personalità giuridica, ma che dispongono di un’organizzazione propria e svolgono la loro attività esclusivamente o principalmente in Svizzera, se i loro membri non sono assoggettati ad imposta sulla loro quota ai redditi ed alla sostanza dell’unione e non fanno valere personalmente un diritto al rimborso per la loro quota ai redditi dell’unione;
 - c. le masse patrimoniali amministrate in Svizzera, destinate a scopi speciali, senza pur tuttavia avere la personalità giuridica, se i beni e il loro reddito non possono essere fiscalmente attribuiti a persone determinate.
 
@@ -749,13 +759,13 @@ Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’im
 
 ###### Art. 56
 
-<sup>1</sup> I banchieri privati sottoposti alla legge federale dell’8 novembre 1934[^86] su le banche e le casse di risparmio, che esercitano la loro attività come ditta individuale, devono presentare all’AFC l’istanza di rimborso dell’imposta preventiva dedotta dai redditi fruttati dall’attivo dell’impresa.
+<sup>1</sup> I banchieri privati sottoposti alla legge federale dell’8 novembre 1934[^88] su le banche e le casse di risparmio, che esercitano la loro attività come ditta individuale, devono presentare all’AFC l’istanza di rimborso dell’imposta preventiva dedotta dai redditi fruttati dall’attivo dell’impresa.
 
 <sup>2</sup> Le disposizioni dell’articolo 25 LIP, concernenti la perdita del diritto al rimborso quando non si dia registrazione dei redditi nei libri di commercio, si applicano all’imposta preventiva dedotta dai redditi fruttati dall’attivo dell’impresa.
 
 #### 2. Rappresentante e successore fiscale
 
-###### Art. 57[^87]
+###### Art. 57[^89]
 
 <sup>1</sup> Chiunque, in qualità di detentore dell’autorità parentale, rappresenta un figlio nell’obbligazione fiscale quanto ai redditi colpiti dall’imposta preventiva o alla sostanza da cui derivano o sostituisce un’altra persona nell’obbligazione fiscale, ha diritto al rimborso dell’imposta in luogo di tale persona.
 
@@ -775,7 +785,7 @@ Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’im
 
 ##### b. Procedura
 
-###### Art. 59[^88]
+###### Art. 59[^90]
 
 <sup>1</sup> Se una prestazione colpita dall’imposta preventiva matura prima dell’apertura di una successione, l’istanza di rimborso di questa imposta deve essere presentata da tutti gli eredi in comune o dal loro rappresentante comune all’autorità fiscale cui competeva il rimborso dell’imposta preventiva all’autore della successione.
 
@@ -783,13 +793,13 @@ Alla stessa stregua delle persone giuridiche hanno diritto al rimborso dell’im
 
 <sup>3</sup> Nei casi di cui al capoverso 2 l’autorità fiscale cui competeva il rimborso dell’imposta preventiva all’autore della successione comunica all’autorità fiscale competente per gli eredi il nome e l’indirizzo degli altri eredi come pure le loro quote successorie.
 
-#### 4. Pluralità di aventi diritto (club d’investimento, giochi in denaro, giochi di destrezza e lotterie destinati a promuovere le vendite, prestazioni d’assicurazione)[^89]
+#### 4. Pluralità di aventi diritto (club d’investimento, giochi in denaro, giochi di destrezza e lotterie destinati a promuovere le vendite, prestazioni d’assicurazione)[^91]
 
 ###### Art. 60
 
 <sup>1</sup> Se venti persone, al massimo, sono legate fra di loro per contratto allo scopo di effettuare ed amministrare in comune degli investimenti in titoli (club d’investimento), l’AFC può consentire, con gli oneri e alle condizioni da essa stabiliti, che il rimborso dell’imposta preventiva dedotta dal reddito dei titoli venga chiesto con istanza comune da presentarsi alla Confederazione.
 
-<sup>2</sup> Se, con una partecipazione comune, più persone hanno realizzato una vincita da cui è stata dedotta l’imposta preventiva a un gioco in denaro oppure a una lotteria o un gioco di destrezza destinati a promuovere le vendite, il rimborso deve essere richiesto da tutti i partecipanti in funzione della loro quota di vincita; l’istanza deve essere corredata di un’attestazione firmata dal titolare dell’attestazione originale (art. 3 cpv. 2), nella quale devono figurare tutte le informazioni dell’attestazione originale e la quota della vincita che spetta all’istante. Se tutti i partecipanti sono assoggettati ad imposta nel medesimo Cantone, l’autorità cantonale competente può consentire, secondo gli oneri e alle condizioni da essa stabiliti, che il rimborso venga chiesto mediante istanza comune.[^90]
+<sup>2</sup> Se, con una partecipazione comune, più persone hanno realizzato una vincita da cui è stata dedotta l’imposta preventiva a un gioco in denaro oppure a una lotteria o un gioco di destrezza destinati a promuovere le vendite, il rimborso deve essere richiesto da tutti i partecipanti in funzione della loro quota di vincita; l’istanza deve essere corredata di un’attestazione firmata dal titolare dell’attestazione originale (art. 3 cpv. 2), nella quale devono figurare tutte le informazioni dell’attestazione originale e la quota della vincita che spetta all’istante. Se tutti i partecipanti sono assoggettati ad imposta nel medesimo Cantone, l’autorità cantonale competente può consentire, secondo gli oneri e alle condizioni da essa stabiliti, che il rimborso venga chiesto mediante istanza comune.[^92]
 
 <sup>3</sup> Se più persone avevano diritto ad una prestazione d’assicurazione da cui è stata dedotta l’imposta preventiva e se è stata rilasciata una sola attestazione quanto alla deduzione, il rimborso dell’imposta può essere chiesto soltanto da quella persona che presenta l’attestazione.
 
@@ -831,19 +841,19 @@ Se il reddito fruttato da un titolo che è oggetto di un’operazione a termine 
 
 ### III. Rimborso <br>per acconti
 
-#### 1. Condizioni e procedura<sup>[^91]</sup>
+#### 1. Condizioni e procedura<sup>[^93]</sup>
 
 ###### Art. 65
 
 <sup>1</sup> Se l’avente diritto rende plausibile che il suo diritto al rimborso calcolato per l’anno intiero è di almeno 4000 franchi, l’AFC gli concede, a richiesta, dei rimborsi per acconti.
 
-<sup>2</sup> …[^92]
+<sup>2</sup> …[^94]
 
 <sup>3</sup> Chiunque ha ottenuto dei rimborsi per acconti è tenuto, nei tre mesi successivi alla fine dell’anno di cui trattasi, a presentare un’istanza per l’ammontare totale dell’imposta preventiva menzionando gli acconti ricevuti.
 
 #### 2. Calcolo
 
-###### Art. 65a[^93]
+###### Art. 65a[^95]
 
 <sup>1</sup> I rimborsi per acconti vengono fatti alla fine di ciascuno dei tre primi trimestri e calcolati di principio in modo che corrispondano circa a un quarto dell’ammontare probabile da rimborsare per l’anno civile o per l’esercizio commerciale di cui trattasi.
 
@@ -870,7 +880,7 @@ L’AFC vigila che le prescrizioni federali siano applicate in modo uniforme ed 
 - c. prendere parte alla procedura dinanzi all’autorità di ricorso e a presentare le sue conclusioni;
 - d. chiedere la revisione di una procedura chiusa con decisioni passata in giudicato.
 
-<sup>3</sup> L’AFC ha facoltà di ricorrere davanti al Tribunale federale.[^94]
+<sup>3</sup> L’AFC ha facoltà di ricorrere davanti al Tribunale federale.[^96]
 
 #### 2. Autorità <br>cantonali
 
@@ -896,12 +906,12 @@ L’AFC vigila che le prescrizioni federali siano applicate in modo uniforme ed 
 
 Un’attestazione relativa alla deduzione dell’imposta (art. 3 cpv. 2) deve essere allegata spontaneamente all’istanza, se l’imposta di cui è chiesto il rimborso è stata dedotta:
 
-- a.[^95] da vincite a giochi in denaro o da vincite a lotterie e giochi di destrezza destinati a promuovere le vendite;
+- a.[^97] da vincite a giochi in denaro o da vincite a lotterie e giochi di destrezza destinati a promuovere le vendite;
 - b. dal reddito fruttato da investimenti operati da associazioni di risparmio o da casse di risparmio aziendali, se il rimborso deve essere chiesto dal depositante (art. 54 cpv. 2).
 
 #### 2. …
 
-###### Art. 69[^96]
+###### Art. 69[^98]
 
 # Titolo III. Disposizione finale
 
@@ -911,27 +921,27 @@ Un’attestazione relativa alla deduzione dell’imposta (art. 3 cpv. 2) deve es
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1967.
 
-<sup>2</sup> A partire da tale data sono abrogate le ordinanze del Dipartimento federale delle finanze e delle dogane concernenti l’imposta preventiva, n. 1*a* del 20 novembre 1944[^97], n. 2 del 30 giugno 1944[^98], n. 3, del 21 gennaio 1946[^99], n. 4*b* del 19 dicembre 1951[^100], e l’ordinanza del 31 agosto 1945[^101] per garantire i diritti fiscali in materia di assicurazioni.
+<sup>2</sup> A partire da tale data sono abrogate le ordinanze del Dipartimento federale delle finanze e delle dogane concernenti l’imposta preventiva, n. 1*a* del 20 novembre 1944[^99], n. 2 del 30 giugno 1944[^100], n. 3, del 21 gennaio 1946[^101], n. 4*b* del 19 dicembre 1951[^102], e l’ordinanza del 31 agosto 1945[^103] per garantire i diritti fiscali in materia di assicurazioni.
 
-# Disposizioni finali della modifica del 22 novembre 2000[^102]
+# Disposizioni finali della modifica del 22 novembre 2000[^104]
 
 <sup>1</sup> Le nuove disposizioni sono applicabili alle prestazioni imponibili che scadono dopo il 31 dicembre 2000. L’articolo 24*a* è applicabile ai casi in cui il termine secondo l’articolo 4*a* capoverso 2 LIP decorre dopo il 31 dicembre 2000.
 
 <sup>2</sup> L’abrogazione dell’articolo 14 capoverso 2 vale per le obbligazioni, le cartelle ipotecarie e le rendite fondiarie emesse in serie dopo il 31 dicembre 2000.
 
-# Disposizione transitoria della modifica del 15 ottobre 2008[^103]
+# Disposizione transitoria della modifica del 15 ottobre 2008[^105]
 
 La presente modifica è applicabile alle prestazioni imponibili che scadono dopo il 31 dicembre 2008.
 
-# Disposizione transitoria della modifica del 18 giugno 2010[^104]
+# Disposizione transitoria della modifica del 18 giugno 2010[^106]
 
 Le disposizioni modificate sono applicabili alle prestazioni imponibili che scadono dopo il 31 luglio 2010.
 
-# Disposizione transitoria della modifica del 3 febbraio 2021[^105]
+# Disposizione transitoria della modifica del 3 febbraio 2021[^107]
 
 La presente modifica è applicabile alle prestazioni imponibili che scadono a decorrere dal 1° gennaio 2022.
 
-# Disposizione transitoria della modifica del 4 maggio 2022[^106]
+# Disposizione transitoria della modifica del 4 maggio 2022[^108]
 
 Alle istanze pendenti al momento dell’entrata in vigore della modifica del 4 maggio 2022 è applicabile l’articolo 26*a* capoversi 1 e 3 del diritto anteriore.
 
@@ -1015,29 +1025,31 @@ Alle istanze pendenti al momento dell’entrata in vigore della modifica del 4 m
 [^78]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 616).
 [^79]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 616).
 [^80]: Introdotto dall’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro (RU 2018 5155). Nuovo testo giusta il n. I dell’O del 10 apr. 2024, in vigore dal 1° giu. 2024 (RU 2024 616).
-[^81]: Abrogato dal n. I dell’O del 3 feb. 2021, con effetto dal 1° gen 2022 (RU 2021 77).
-[^82]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
-[^83]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
-[^84]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^85]: RS 210
-[^86]: RS 952.0
-[^87]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
-[^88]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° gen 2022 (RU 2021 77).
-[^89]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^90]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^91]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^92]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994).
-[^93]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
-[^94]: Nuovo testo giusta il n. II 46 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^95]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
-[^96]: Abrogato dall’all. n. II 4 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
-[^97]: [CS 6 346]
-[^98]: [CS 6 349]
-[^99]: [CS 6 351]
-[^100]: [RU 1951 1314]
-[^101]: [CS 6 356]
-[^102]: RU 2000 2994
-[^103]: RU 2008 5073
-[^104]: RU 2010 2963
-[^105]: RU 2021 77
-[^106]: RU 2022 307
+[^81]: RS 221.229.1
+[^82]: Introdotto dal n. I dell’O del 9 giu. 2023, in vigore dal 1° gen. 2025 (RU 2023 305).
+[^83]: Abrogato dal n. I dell’O del 3 feb. 2021, con effetto dal 1° gen 2022 (RU 2021 77).
+[^84]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
+[^85]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2010 (RU 2009 3471).
+[^86]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^87]: RS 210
+[^88]: RS 952.0
+[^89]: Nuovo testo giusta il n. I dell’O del 9 giu. 2023, in vigore dal 1° set. 2023 (RU 2023 305).
+[^90]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 1° gen 2022 (RU 2021 77).
+[^91]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^92]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^93]: Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^94]: Abrogato dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2994).
+[^95]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2994).
+[^96]: Nuovo testo giusta il n. II 46 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^97]: Nuovo testo giusta l’all. 2 n. II 3 dell’O del 7 nov. 2018 sui giochi in denaro, in vigore dal 1° gen. 2019 (RU 2018 5155).
+[^98]: Abrogato dall’all. n. II 4 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[^99]: [CS 6 346]
+[^100]: [CS 6 349]
+[^101]: [CS 6 351]
+[^102]: [RU 1951 1314]
+[^103]: [CS 6 356]
+[^104]: RU 2000 2994
+[^105]: RU 2008 5073
+[^106]: RU 2010 2963
+[^107]: RU 2021 77
+[^108]: RU 2022 307
