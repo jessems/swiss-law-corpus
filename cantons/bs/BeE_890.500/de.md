@@ -1,227 +1,141 @@
 ---
 jurisdiction: "BS"
 number: "BeE 890.500"
-title: "Vertrag betreffend die Zusammenarbeit der Einwohnergemeinden Riehen und Bettingen im Bereich der Sozialhilfe"
+title: "Vertrag zwischen der Einwohnergemeinde Riehen und der Einwohnergemeinde Bettingen betreffend die Leistungserbringung in den Bereichen der Sozialhilfe, Sozialberatung und Wohnassistenz"
 lang: "de"
-version: "2007-05-01"
-source: "https://www.lexfind.ch/tolv/240883/de"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20890.500/versions/6643/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4996"
-format: "pdf"
+format: "lexwork"
 ---
 
-Sozialhilfe: Vertrag mit Riehen
-
 BeE 890.500
 
-Vertrag betreffend die Zusammenarbeit der Einwohnergemeinden Riehen
-und Bettingen im Bereich der Sozialhilfe
-Vom 3. April 2007 (Stand 1. Mai 2007)
-Die Einwohnergemeinde Bettingen,
-vertreten durch den Gemeinderat, nachstehend Bettingen genannt, handelnd unter dem Vorbehalt
-der Genehmigung durch die Gemeindeversammlung, und die Einwohnergemeinde Riehen, vertreten
-durch den Gemeinderat, nachstehend Riehen genannt, vereinbaren betreffend die Zusammenarbeit bei
-der Sozialhilfe was folgt:
-§ 1
+Vertrag zwischen der Einwohnergemeinde Riehen und der Einwohnergemeinde Bettingen betreffend die Leistungserbringung in den Bereichen der Sozialhilfe, Sozialberatung und Wohnassistenz
 
-Zweck
+Vom 4. Februar 2025 (Stand 1. Januar 2025)
 
-Bettingen überträgt die Durchführung der im Folgenden genannten Aufgaben im Bereich Sozialhilfe
-auf Riehen. Die Gemeindeverwaltung Riehen erbringt die entsprechenden Dienstleistungen für beide
-Gemeinden.
-2
-Der Vertrag regelt die Aufgabenübertragung im Einzelnen und die Verrechnung der entstehenden
-Kosten.
-1
+###### § 1 Zweck
 
-§ 2
+<sup>1</sup> Bettingen überträgt die Durchführung der im Folgenden genannten Aufgaben in den Bereichen Sozialhilfe, Sozialberatung und Wohnassistenz auf Riehen. Die Gemeindeverwaltung Riehen erbringt die entsprechenden Dienstleistungen für beide Gemeinden.
 
-Grundlagen
+<sup>2</sup> Der Vertrag regelt die Aufgabenübertragung im Einzelnen und die Verrechnung der entstehenden Kosten.
 
-Mit dem Erlass des Sozialhilfegesetzes vom 29. Juni 2000 1) regelt der Kanton Basel-Stadt die Grundlagen der Sozialhilfe und überträgt deren Organisation und Finanzierung auf die Einwohnergemeinden.
-2
-Die Einwohnergemeinden ordnen das Verfahren und das Rekursrecht.
-1
+###### § 2 Grundlagen
 
-§ 3
+<sup>1</sup> Mit dem Erlass des Sozialhilfegesetzes vom 29. Juni 2000[^1] regelt der Kanton Basel-Stadt die Grundlagen der Sozialhilfe und überträgt deren Organisation und Finanzierung auf die Einwohnergemeinden.
 
-Aufgaben
+<sup>2</sup> Die Einwohnergemeinden ordnen das Verfahren und das Rekursrecht.
 
-Bettingen überträgt folgende Aufgaben der Sozialhilfe für Personen mit Wohnsitz in Bettingen an
-Riehen:
-– Entgegennahme der Gesuche um Gewährung von Leistungen der Sozialhilfe;
-– Abklärung der Anspruchsberechtigung der Gesuchstellenden;
-– Beratung und Unterstützung der Gesuchstellenden;
-– Förderung der beruflichen und sozialen Wiedereingliederung durch Beratung und Motivation der
+###### § 3 Aufgaben
+
+<sup>1</sup> Bettingen überträgt folgende Aufgaben der Sozialhilfe, der Sozialberatung und der Wohnassistenz für Personen mit Wohnsitz in Bettingen an Riehen:
+
+- Entgegennahme der Gesuche um Gewährung von Leistungen der Sozialhilfe;
+- Abklärung der Anspruchsberechtigung der Gesuchstellenden;
+- Beratung und Unterstützung der Gesuchstellenden;
+- Förderung der beruflichen und sozialen Wiedereingliederung durch Beratung und Motivation der
+
 Gesuchstellenden;
-– Berechnung und Festsetzung der Höhe des finanziellen Unterstützungsanspruchs gemäss den jeweils
+
+- Berechnung und Festsetzung der Höhe des finanziellen Unterstützungsanspruchs gemäss den jeweils
+
 gültigen Unterstützungsrichtlinien des Kantons;
-– Verfügung des Unterstützungsanspruchs sowie Zustellung der Verfügungen an die Gesuchstellenden;
-– Auszahlung der zugesprochenen finanziellen Unterstützung;
-– Entgegennahme von Rekursen von Gesuchstellenden zuhanden des Gemeinderats Bettingen;
-– Orientierung von Bettingen über eingereichte Rekurse von Gesuchstellenden mit Wohnsitz in Bettingen;
-– Vorbereiten der Rekursentscheide, allenfalls durch den Sozialhilfebeirat Riehen, zuhanden der
+
+- Verfügung des Unterstützungsanspruchs sowie Zustellung der Verfügungen an die Gesuchstellenden;
+- Auszahlung der zugesprochenen finanziellen Unterstützung;
+- Entgegennahme von Rekursen von Gesuchstellenden zuhanden des Gemeinderats Bettingen;
+- Orientierung von Bettingen über eingereichte Rekurse von Gesuchstellenden mit Wohnsitz in Bettingen;
+- Vorbereiten der Rekursentscheide, allenfalls durch den Sozialhilfebeirat Riehen, zuhanden der
+
 Gemeinde Bettingen;
-– Einladung eines Mitglieds des Gemeinderats Bettingen zu den Sitzungen des Sozialhilfebeirats im
-Fall von Rekursen an den Gemeinderat Bettingen;
-– Vollzug der Rekursentscheide des Gemeinderats Bettingen;
-1
 
-1)
+- Einladung eines Mitglieds des Gemeinderats Bettingen zu den Sitzungen des Sozialhilfebeirats im Fall
 
-SG 890.100.
+von Rekursen an den Gemeinderat Bettingen;
 
-1
+- Vollzug der Rekursentscheide des Gemeinderats Bettingen;
+- Unterstützung des Gemeinderats Bettingen bei einem Weiterzug der Entscheide durch die
 
-Sozialhilfe: Vertrag mit Riehen
+Gesuchstellenden;
 
-BeE 890.500
+- jährliche Lieferung der Zahlen an das Bundesamt für Statistik;
+- Abklären und Einfordern von Verwandtenunterstützungen;
+- Einfordern von möglichen Rückerstattungen;
+- Alimenteninkasso;
+- separat geführte Buchhaltung für Gesuchstellende mit Wohnsitz in Bettingen;
+- Zahlungsverkehr mit Gesuchstellenden und Institutionen;
+- Erbringung von freiwilliger Sozialberatung für in Bettingen wohnhafte Personen;
+- Aufsuchende Beratung von älteren Menschen in Bettingen im Zusammenhang mit dem Wohnen
 
-– Unterstützung des Gemeinderats Bettingen bei einem Weiterzug der Entscheide durch die Gesuch stellenden;
-– Meldung und Abrechnung gemäss Bundesgesetz vom 24. Juni 1977 über die Zuständigkeit für die
-Unterstützung Bedürftiger (ZUG) 2);
-– jährliche Lieferung der Zahlen an das Bundesamt für Statistik;
-– Abklären und Einfordern von Verwandtenunterstützungen;
-– Einfordern von möglichen Rückerstattungen;
-– Alimenteninkasso;
-– separat geführte Buchhaltung für Gesuchstellende mit Wohnsitz in Bettingen;
-– Zahlungsverkehr mit Gesuchstellenden und Institutionen.
-§ 4
+zuhause zur Unterstützung der Wohnfähigkeit und zur Vermeidung von frühzeitigen Pflegeheimeintritten (Wohnassistenz).
 
-Führen, Archivierung und Rückgabe der Akten
+###### § 4 Führung, Archivierung, Löschung und Rückgabe der Akten
 
-Während der Dauer dieses Vertrags ist Riehen zuständig für die vollständige Aktenführung der laufenden und abgeschlossenen Sozialhilfefälle.
-2
-Sozialhilfeakten, deren vorgeschriebene Aufbewahrungsfrist während der Vertragsdauer abläuft,
-werden Bettingen zur Archivierung übergeben.
-3
-Nach Auflösung dieses Vertrags werden die bearbeiteten Personendaten an Bettingen zurückgegeben.
-Allfällige Kopien der Akten werden vernichtet.
-1
+<sup>1</sup> Während der Dauer dieses Vertrags ist Riehen zuständig für die vollständige Aktenführung der laufenden und abgeschlossenen Sozialhilfefälle sowie für die Fälle in der Sozialberatung und der Wohnassistenz.
 
-§ 5
+<sup>2</sup> Akten gemäss Abs. 1, deren vorgeschriebene Aufbewahrungsfrist während der Vertragsdauer abläuft, werden vernichtet.
 
-Information und Vernehmlassung
+<sup>3</sup> Nach Auflösung dieses Vertrags werden die bearbeiteten Personendaten an Bettingen zurückgegeben.
 
-Riehen berichtet dem in Bettingen zuständigen Mitglied des Gemeinderats semesterweise über die
-Tätigkeit im übertragenen Aufgabenbereich sowie über allfällige Neuerungen und Änderungen. Per
-Ende Kalenderjahr wird jeweils ein Jahresbericht zu Handen des Gemeinderats Bettingen abgegeben.
-2
-Riehen verpflichtet sich, sämtliche Erlasse wie Ordnungen, Reglemente und Weisungen des Gemeinderats Riehen, die im Zusammenhang mit der Sozialhilfe geändert oder neu erlassen werden, vor der
-definitiven Verabschiedung Bettingen zur Vernehmlassung zu unterbreiten.
-1
+###### § 5 Information und Vernehmlassung
 
-§ 6
+<sup>1</sup> Riehen berichtet dem Gemeinderat Bettingen semesterweise über die Tätigkeit in den übertragenen Aufgabenbereichen sowie über allfällige Neuerungen und Änderungen. Per Ende Kalenderjahr wird jeweils ein Jahresbericht zuhanden des Gemeinderats Bettingen abgegeben.
 
-Anwendbarkeit der Sozialhilfeordnung und des Sozialhilfereglements der Gemeinde
-Riehen
+<sup>2</sup> Riehen verpflichtet sich, sämtliche Erlasse wie Ordnungen, Reglemente und Weisungen des Gemeinderats Riehen, die im Zusammenhang mit der Sozialhilfe oder der Sozialberatung geändert oder neu erlassen werden, vor der definitiven Verabschiedung Bettingen zur Vernehmlassung zu unterbreiten.
 
-Die Sozialhilfeordnung der Gemeinde Riehen vom 27. Oktober 2004 3) findet mit Ausnahme des Rekursverfahrens auch für die Gesuchstellenden aus Bettingen Anwendung.
-2
-Ebenso sind die Ausführungsbestimmungen des Sozialhilfereglements der Gemeinde Riehen 4) sinngemäss anwendbar.
-3
-Bei Rekursen von Gesuchstellenden aus Bettingen entscheidet der Gemeinderat Bettingen auf Antrag
-des Rechtsdienstes der Gemeinde Riehen, ob ein Rekurs vom Sozialhilfebeirat Riehen begutachtet
-werden soll, und veranlasst gegebenenfalls die unverzügliche Zustellung des Rekurses an den Sozialhilfebeirat.
-1
+###### § 6 Anwendbarkeit der Sozialhilfeordnung und des Sozialhilfereglements der Gemeinde Riehen
 
-§ 7
+<sup>1</sup> Die Sozialhilfeordnung der Gemeinde Riehen vom 27. Oktober 2004[^2] findet mit Ausnahme des Rekursverfahrens auch für die Gesuchstellenden aus Bettingen Anwendung.
 
-Verrechnung der Leistungserbringung
+<sup>2</sup> Ebenso sind die Ausführungsbestimmungen des Sozialhilfereglements vom 14. Dezember 2004[^3] der Gemeinde Riehen sinngemäss anwendbar.
 
-Die von Riehen für die Sozialhilfe Bettingen erbrachten Leistungen werden von Bettingen vollumfänglich vergütet. Grundlage dafür sind die Leistungserfassungen und Lohnverrechnungsansätze der
-zuständigen Mitarbeitenden der Gemeindeverwaltung Riehen sowie die Abrechnung der Sitzungsgelder des Sozialhilfebeirats für die Behandlung von Bettinger Rekursfällen. Für die allgemeinen Infrastrukturkosten der Gemeindeverwaltung Riehen wird ein Zuschlag pro erfasste Arbeitsstunde in Rechnung gestellt. Die Gemeinderäte von Bettingen und Riehen vereinbaren die zur Anwendung gelangenden Verrechnungsansätze.
-2
-Die durch die Gemeindeverwaltung Riehen an Gesuchstellende aus Bettingen ausbezahlten Unterstützungsleistungen werden Bettingen weiterverrechnet. Die Abrechnungen erfolgen halbjährlich.
-1
+<sup>3</sup> Bei Rekursen von Gesuchstellenden aus Bettingen entscheidet der Gemeinderat Bettingen auf Antrag des Rechtsdienstes der Gemeinde Riehen, ob ein Rekurs vom Sozialhilfebeirat Riehen begutachtet werden soll, und veranlasst gegebenenfalls die unverzügliche Zustellung des Rekurses an den Sozialhilfebeirat.
 
-2)
-3)
-4)
+###### § 7 Verrechnung der Leistungserbringung
 
-SR 851.1.
-RiE 890.100.
-RiE 890.110.
+<sup>1</sup> Die von Riehen gemäss diesem Vertrag erbrachten Leistungen werden von Bettingen vollumfänglich vergütet. Grundlage dafür ist die Zeiterfassung der Gemeindeverwaltung Riehen, die Abrechnung der Sitzungsgelder des Sozialhilfebeirats für die Behandlung von Bettinger Rekursfällen sowie der Ansatz für eine Arbeitsstunde in Höhe von CHF 110.- (inklusive Infrastrukturaufwand). Dieser Arbeitsstundenansatz wird ab dem Jahr 2026 jährlich entsprechend der prozentualen Lohnteuerung der Gemeinde Riehen angepasst.
 
-2
+<sup>2</sup> Die durch die Gemeindeverwaltung Riehen an Gesuchstellende aus Bettingen ausbezahlten Unterstützungsleistungen sowie Lohnleistungen im Rahmen des Arbeitsintegrationsprogramms (AIP) werden Bettingen weiterverrechnet. Die Abrechnungen erfolgen halbjährlich.
 
-Sozialhilfe: Vertrag mit Riehen
+###### § 8 Beginn und Dauer des Vertrages
 
-BeE 890.500
+<sup>1</sup> Dieser Vertrag ist zu publizieren. Er wird vorbehältlich der Genehmigung durch die Gemeindeversammlung Bettingen rückwirkend per 1. Januar 2025 wirksam. Er wird auf unbestimmte Dauer abgeschlossen und kann von jeder Partei unter Einhaltung einer Frist von sechs Monaten auf das Ende eines Kalenderjahres schriftlich gekündigt werden.
 
-Die bei der Aufgabenübernahme notwendig werdenden Anpassungen im Buchhaltungsprogramm gehen zulasten von Bettingen.
-3
+<sup>2</sup> Der vorliegende Vertrag ersetzt den Vertrag betreffend die Zusammenarbeit der Einwohnergemeinden Bettingen und Riehen im Bereich der Sozialhilfe vom 24. April 2007.
 
-§ 8
+Riehen, 4. Februar 2025
 
-Beginn und Dauer des Vertrages
-
-Dieser Vertrag ist zu publizieren. Er wird am 1. Mai 2007 wirksam und wird fest abgeschlossen bis
-zum 31. Dezember 2008. Er erneuert sich jeweils stillschweigend um ein Jahr, wenn er nicht von einer
-Partei unter Einhaltung einer Frist von sechs Monaten auf Ende eines Kalenderjahres schriftlich gekündigt wird.
-1
-
-Riehen, den 3. April 2007
 Gemeinderat Riehen
-Der Präsident: Willi Fischer
-Der Gemeindeverwalter: Andreas Schuppli
-Bettingen, den 3. April 2007
+
+Die Präsidentin: Christine Kaufmann
+
+Der Generalsekretär: Patrick Breitenstein
+
+Bettingen, den 6. Februar 2025
+
 Gemeinderat Bettingen
-Der Präsident: Willi Bertschmann
-Der Gemeindeverwalter: i.V. Hanspeter Schlup
-Von der Gemeindeversammlung Bettingen genehmigt am 24. April 2007.
 
-3
+Der Präsident: Nikolai Iwangoff Brodmann
 
-BeE 890.500
+Der Gemeindeverwalter: Katharina Näf Widmer
 
-Sozialhilfe: Vertrag mit Riehen
+Von der Gemeindeversammlung Bettingen genehmigt am 29. April 2025
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+KB 09.08.2025
 
-Inkrafttreten
+# Änderungstabelle - Nach Beschluss
 
-Element
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.02.2025 | 01.01.2025 | Erlass | Erstfassung | KB 09.08.2025 |
 
-Änderung
+# Änderungstabelle - Nach Artikel
 
-Fundstelle
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.02.2025 | 01.01.2025 | Erstfassung | KB 09.08.2025 |
 
-03.04.2007
-
-01.05.2007
-
-Erlass
-
-Erstfassung
-
-KB 31.05.2007
-
-4
-
-BeE 890.500
-
-Sozialhilfe: Vertrag mit Riehen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-03.04.2007
-
-01.05.2007
-
-Erstfassung
-
-KB 31.05.2007
-
-5
+[^1]: SG 890.100
+[^2]: RiE 890.100
+[^3]: RiE 890.110
