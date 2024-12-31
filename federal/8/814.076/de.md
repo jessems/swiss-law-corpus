@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Verordnung vom 27. Juni 1990 über die Bezeichnung der im Bereich des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen (VBO)"
 short: "VBO"
 lang: "de"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20190601/de/xml/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20190601-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung<br>über die Bezeichnung der im Bereich <br>des Umweltschutzes sowie des Natur- und Heimatschutzes beschwerdeberechtigten Organisationen
 
-(VBO)**[^1]**
+(VBO)[^1]
 
-vom 27. Juni 1990 (Stand am 1. Juni 2019)
+vom 27. Juni 1990 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -89,7 +89,7 @@ Anhang
 | 5. Schweizer Heimatschutz (SHS) | x | x |
 | 6. Pro Natura | x | x |
 | 7. Schweizer Alpen-Club (SAC) | x | x |
-| 8. … |  |  |
+| 8. Freie Landschaft Schweiz | x | x |
 | 9. Helvetia Nostra | x | x |
 | 10. Schweizerische Vereinigung für Gesundheitsschutz und Umwelttechnik (SVG) | x |  |
 | 11. Bodenkundliche Gesellschaft der Schweiz (BGS) | x | x |
@@ -113,7 +113,7 @@ Anhang
 | 29. Ärztinnen und Ärzte für Umweltschutz | x |  |
 | 30. Alpen-Initiative | x | x |
 | 31. Mountain Wilderness | x | x |
-| <sup>a</sup>Die mit x bezeichneten Organisationen sind nach den Artikeln 55 und 55*f*USG <br> sowie 28 GTG beschwerdeberechtigt. |  |  |
+| <sup>a</sup> Die mit x bezeichneten Organisationen sind nach den Artikeln 55 und 55*f*USG <br> sowie 28 GTG beschwerdeberechtigt. |  |  |
 | <sup>b</sup> Die mit x bezeichneten Organisationen sind nach Artikel 12 NHG beschwerdeberechtigt. |  |  |
 
 [^1]: Fassung des Tit. gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Juli 1998 (AS 1998 1570).
