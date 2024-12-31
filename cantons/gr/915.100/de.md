@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "915.100"
 title: "Meliorationsgesetz des Kantons Graubünden"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/245089/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249244/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7800"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 915.100
 
 Meliorationsgesetz des Kantons Graubünden
-Vom 5. April 1981 (Stand 1. Januar 2016)
+Vom 5. April 1981 (Stand 1. Januar 2025)
 
 Vom Volke angenommen am 5. April 19811)
 
@@ -76,8 +76,7 @@ Analog ist bei Änderungen des Beizugsgebietes zu verfahren. Bei den durch eine
 Genossenschaft durchgeführten Meliorationen tritt in diesem Falle anstelle des
 Gemeindevorstandes der Genossenschaftsvorstand.
 3
-Der Entscheid des Departementes kann mit Beschwerde an das Verwaltungsgericht
-weitergezogen werden. *
+Der Entscheid des Departementes kann mit Beschwerde an das Obergericht weitergezogen werden. *
 Art. 7
 Trägerschaft
 1
@@ -210,9 +209,9 @@ und Pflichten.
 Art. 18 *
 Anfechtung des Beschlusses und der Anordnung
 1
-Der Durchführungsbeschluss und die amtliche Anordnung können mittels Beschwerde direkt beim Verwaltungsgericht angefochten werden. Diese hat sich gegen
-die für die Durchführung verantwortliche Gemeinde oder im Falle der Anordnung
-durch die Regierung gegen den Kanton zu richten.
+Der Durchführungsbeschluss und die amtliche Anordnung können mittels Beschwerde direkt beim Obergericht angefochten werden. Diese hat sich gegen die für
+die Durchführung verantwortliche Gemeinde oder im Falle der Anordnung durch die
+Regierung gegen den Kanton zu richten. *
 Art. 19
 Vorbereitungskosten
 1
@@ -382,7 +381,7 @@ nach dem Eintrag ins Grundbuch verfügt werden.
 Art. 37
 Rechtsmittelinstanzen
 1
-Rechtsmittelinstanzen sind die Schätzungskommissionen und das kantonale Verwaltungsgericht.
+Rechtsmittelinstanzen sind die Schätzungskommissionen und das Obergericht. *
 Art. 38
 Öffentliche Auflage
 1
@@ -417,14 +416,12 @@ Begründung ihre Verfügung entweder bestätigen oder diese aufheben bzw. änder
 4
 Vor der Aufhebung oder Änderung einer Verfügung sind die allenfalls Betroffenen
 anzuhören; nötigenfalls ist ein neues Auflageverfahren durchzuführen.
-
+5
+Soweit keine Einsprache erfolgt, werden die Verfügungen bzw. die aufgelegten
+Akten für die Einzelnen verbindlich.
 9
 
 915.100
-5
-
-Soweit keine Einsprache erfolgt, werden die Verfügungen bzw. die aufgelegten
-Akten für die Einzelnen verbindlich.
 Art. 40
 Einspracheentscheid
 1
@@ -452,7 +449,7 @@ Art. 43 *
 Beschwerde
 1
 Sowohl die betroffenen Grundeigentümer wie auch die Träger des Unternehmens
-können gegen die Entscheide der Schätzungskommission innert 30 Tagen seit Zustellung beim Verwaltungsgericht Beschwerde erheben.
+können gegen die Entscheide der Schätzungskommission innert 30 Tagen seit Zustellung beim Obergericht Beschwerde erheben. *
 Art. 44 *
 Ausschluss des Einsprache- und Beschwerdeverfahrens *
 1
@@ -461,8 +458,7 @@ Das Einsprache- und Beschwerdeverfahren nach Artikel 39 ff. findet keine Anwendu
 Einsprachen gegen das Grundeigetümerverzeichnis werden durch das zuständige
 Departement beurteilt.
 3
-Gegen den Einspracheentscheid ist die Beschwerde an das Verwaltungsgericht
-möglich. *
+Gegen den Einspracheentscheid ist die Beschwerde an das Obergericht möglich. *
 4
 Einsprachen gegen das Auflageprojekt richten sich nach Artikel 44bis ff.
 
@@ -483,9 +479,8 @@ a)
 wer vom Auflageprojekt berührt ist und ein schutzwürdiges Interesse an dessen Aufhebung oder Änderung geltend machen kann;
 b)
 die betroffene Gemeinde;
-c)
-gesamtschweizerische Umweltschutzorganisationen, sofern und soweit ihnen
-auch die Verwaltungsgerichtsbeschwerde an das Bundesgericht offensteht.
+c) * gesamtschweizerische Umweltschutzorganisationen, sofern und soweit ihnen
+auch die Beschwerde in öffentlich-rechtlichen Angelegenheiten an das Bundesgericht offensteht.
 Art. 44quater * Einsprachebehandlung und Projektgenehmigung
 1
 Das zuständige Departement entscheidet über die Projekteinsprachen und genehmigt das Auflageprojekt. Es berücksichtigt dabei nebst dem Meliorationszweck alle
@@ -517,16 +512,16 @@ c)
 Entwässerungen;
 d)
 Bewässerungen;
-e)
-Wasserversorgungen;
 11
 
 915.100
+e)
 f)
 g)
 h)
 i)
 
+Wasserversorgungen;
 Elektrizitätsversorgungen;
 Alpverbesserungen;
 Arbeiten zur Sicherung oder zur Wiederherstellung von Kulturland;
@@ -681,6 +676,12 @@ Beschluss
 18.04.2007
 18.04.2007
 18.11.2014
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.07.1981
@@ -709,6 +710,12 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2016
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -737,6 +744,12 @@ Art. 44quater Abs. 3
 Art. 49 Abs. 1
 Art. 50bis
 Art. 49 Abs. 2
+Art. 6 Abs. 3
+Art. 18 Abs. 1
+Art. 37 Abs. 1
+Art. 43 Abs. 1
+Art. 44 Abs. 3
+Art. 44ter Abs. 1, c)
 
 Änderung
 Erstfassung
@@ -764,6 +777,12 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 AGS Fundstelle
@@ -782,6 +801,12 @@ AGS Fundstelle
 2006, 3330
 2006, 3330
 2014-031
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 15
 
@@ -792,22 +817,28 @@ Element
 Erlass
 Art. 6
 Art. 6 Abs. 3
+Art. 6 Abs. 3
 Art. 8 Abs. 2
 Art. 9 Abs. 3
 Art. 11
 Art. 18
+Art. 18 Abs. 1
 Art. 36 Abs. 1
+Art. 37 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 1, a)
 Art. 38 Abs. 1, b)
 Art. 39 Abs. 1
 Art. 43
+Art. 43 Abs. 1
 Art. 44
 Art. 44
 Art. 44 Abs. 1
 Art. 44 Abs. 3
+Art. 44 Abs. 3
 Art. 44bis
 Art. 44ter
+Art. 44ter Abs. 1, c)
 Art. 44quater
 Art. 44quater Abs. 3
 Art. 44quinquies
@@ -822,22 +853,28 @@ Beschluss
 05.04.1981
 15.08.1995
 31.08.2006
+14.06.2022
 31.08.2006
 31.08.2006
 31.08.2006
 31.08.2006
+14.06.2022
 31.08.2006
-31.08.2006
-06.06.1993
-06.06.1993
-31.08.2006
-31.08.2006
-06.06.1993
-31.08.2006
-31.08.2006
+14.06.2022
 31.08.2006
 06.06.1993
 06.06.1993
+31.08.2006
+31.08.2006
+14.06.2022
+06.06.1993
+31.08.2006
+31.08.2006
+31.08.2006
+14.06.2022
+06.06.1993
+06.06.1993
+14.06.2022
 06.06.1993
 31.08.2006
 06.06.1993
@@ -850,22 +887,28 @@ Inkrafttreten
 01.07.1981
 01.01.1996
 01.01.2007
+01.01.2025
 01.01.2007
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2025
 01.01.2007
-01.01.2007
-01.07.1993
-01.07.1993
-01.01.2007
-01.01.2007
-01.07.1993
-01.01.2007
-01.01.2007
+01.01.2025
 01.01.2007
 01.07.1993
 01.07.1993
+01.01.2007
+01.01.2007
+01.01.2025
+01.07.1993
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2025
+01.07.1993
+01.07.1993
+01.01.2025
 01.07.1993
 01.01.2007
 01.07.1993
@@ -879,6 +922,7 @@ Erstfassung
 totalrevidiert
 geändert
 geändert
+geändert
 eingefügt
 totalrevidiert
 totalrevidiert
@@ -887,13 +931,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
+geändert
 totalrevidiert
 Titel geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -905,17 +954,23 @@ aufgehoben
 AGS Fundstelle
 1995, 3412
 2006, 3328
+2023-008
 2006, 3328
 2006, 3329
 2006, 3329
 2006, 3329
+2023-008
+2006, 3329
+2023-008
 2006, 3329
 2006, 3329
-2006, 3329
+2006, 3330
+2023-008
 2006, 3330
 2006, 3330
 2006, 3330
-2006, 3330
+2023-008
+2023-008
 2006, 3330
 2014-031
 -
