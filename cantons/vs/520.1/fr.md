@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "520.1"
 title: "Ausführungsgesetz zur Bundesgesetzgebung über den Zivilschutz"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/520.1/versions/3265/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/520.1/versions/3434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19310"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la législation fédérale sur la protection civile \*
 
 (LALPCi)
 
-du 10.09.2010 (état 01.01.2024)
+du 10.09.2010 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -304,7 +304,7 @@ ordonne:
 <sup>3</sup> Le Conseil d'Etat fixe périodiquement par arrêté:
 
 - a) le montant de l'émolument perçu par le service et destiné à couvrir les frais d'encaissement des contributions de remplacement;
-- b) l'intérêt rémunératoire crédité annuellement.
+- b) \* …
 
 <sup>4</sup> … \*
 
@@ -641,6 +641,7 @@ RCV BO/Abl. 39/2010, 12/2011
 | 15.06.2023 | 01.01.2024 | Art. T1-2 | introduit | RO/AGS 2023-132 |
 | 15.06.2023 | 01.01.2024 | Art. T1-3 | introduit | RO/AGS 2023-132 |
 | 15.06.2023 | 01.01.2024 | Art. T1-4 | introduit | RO/AGS 2023-132 |
+| 14.11.2024 | 01.01.2025 | Art. 32 al. 3, b) | abrogé | RO/AGS 2024-147 |
 
 # Tableau des modifications par disposition
 
@@ -713,6 +714,7 @@ RCV BO/Abl. 39/2010, 12/2011
 | Art. 32 | 15.06.2023 | 01.01.2024 | titre modifié | RO/AGS 2023-132 |
 | Art. 32 al. 1 | 15.06.2023 | 01.01.2024 | modifié | RO/AGS 2023-132 |
 | Art. 32 al. 2 | 15.06.2023 | 01.01.2024 | abrogé | RO/AGS 2023-132 |
+| Art. 32 al. 3, b) | 14.11.2024 | 01.01.2025 | abrogé | RO/AGS 2024-147 |
 | Art. 32 al. 4 | 15.06.2023 | 01.01.2024 | abrogé | RO/AGS 2023-132 |
 | Art. 32 al. 5 | 15.06.2023 | 01.01.2024 | abrogé | RO/AGS 2023-132 |
 | Art. 32 al. 6 | 15.06.2023 | 01.01.2024 | abrogé | RO/AGS 2023-132 |
