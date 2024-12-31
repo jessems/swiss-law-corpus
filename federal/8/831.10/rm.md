@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/837_843_843"
 title: "Lescha federala dals 20 da december 1946 davart l'assicuranza per vegls e survivents (LAVS)"
 short: "LAVS"
 lang: "rm"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20240101-rm-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/837_843_843/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-63-837_843_843-20250101-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart l’assicuranza per vegls e survivents
 
 (LAVS)[^1]
 
-dals 20 da december 1946 (versiun dal 1. da schaner 2024)
+dals 20 da december 1946 (versiun dal 1. da schaner 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -87,9 +87,9 @@ Sa participar a l’assicuranza pon:
 
 <sup>3</sup> Las persunas assicuradas che na dattan betg las infurmaziuns necessarias u che na pajan betg a temp lur contribuziuns, vegnan exclusas da l’assicuranza facultativa.
 
-<sup>4</sup> Las contribuziuns da las persunas assicuradas cun activitad da gudogn importan 8,7 pertschient da l’entrada decisiva. Las persunas assicuradas ston dentant pajar en mintga cas la contribuziun minimala dad 844 francs[^26] per onn.[^27]
+<sup>4</sup> Las contribuziuns da las persunas assicuradas cun activitad da gudogn importan 8,7 pertschient da las entradas decisivas. Las persunas assicuradas ston dentant pajar en mintga cas la contribuziun minimala dad 870 francs[^26] per onn.[^27]
 
-<sup>5</sup> Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns socialas. La contribuziun minimala importa 844 francs[^28] per onn. La contribuziun maximala correspunda a 25 giadas la contribuziun minimala.[^29]
+<sup>5</sup> Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns socialas. La contribuziun minimala importa 870 francs[^28] per onn. La contribuziun maximala correspunda a 25 giadas la contribuziun minimala.[^29]
 
 <sup>6</sup> Il Cussegl federal decretescha prescripziuns cumplementaras davart l’assicuranza facultativa; el fixescha en spezial il termin e las modalitads da la participaziun, da la retratga e da l’exclusiun. Plinavant regla el la fixaziun e l’incassament da las contribuziuns sco er la concessiun da prestaziuns. El po adattar a las particularitads da l’assicuranza facultativa las disposiziuns concernent la durada da l’obligaziun da pajar contribuziuns, la calculaziun da las contribuziuns sco er l’incassament da las contribuziuns.
 
@@ -132,7 +132,7 @@ L’alinea 3 vegn er applitgà per ils onns chalendars, en ils quals:
 
 ###### Art. 4[^38] Calculaziun da las contribuziuns
 
-<sup>1</sup> Las contribuziuns da las persunas assicuradas cun activitad da gudogn vegnan fixadas en pertschients da l’entrada or da l’activitad da gudogn dependenta ed independenta.
+<sup>1</sup> Las contribuziuns da las persunas assicuradas cun activitad da gudogn vegnan fixadas en pertschients da las entradas or da l’activitad da gudogn dependenta ed independenta.
 
 <sup>2</sup>
 
@@ -143,7 +143,7 @@ Il Cussegl federal po excluder da la calculaziun da las contribuziuns:
 
 ###### Art. 5 Contribuziuns d’entradas or da l’activitad da gudogn dependenta<br>1. Princip
 
-<sup>1</sup> Da l’entrada or da l’activitad da gudogn dependenta, numnà salari decisiv en quai che suonda, vegn incassada ina contribuziun da 4,35 pertschient.[^40]
+<sup>1</sup> Da las entradas or da l’activitad da gudogn dependenta, numnà salari decisiv en quai che suonda, vegn incassada ina contribuziun da 4,35 pertschient.[^40]
 
 <sup>2</sup> Sco salari decisiv valan tut las remuneraziuns per lavurs prestadas en ina plazza dependenta durant in temp determinà u nundeterminà. Il salari decisiv cumpiglia er supplements da chareschia ed auters supplements da salari, provisiuns, gratificaziuns, prestaziuns en natiralias, indemnisaziuns da vacanzas e da firads sco er autras prestaziuns, plinavant bunamauns, sche quels correspundan ad ina part essenziala dal salari.
 
@@ -170,9 +170,9 @@ Il Cussegl federal po fixar salaris globals per confamigliars che collavuran en 
 
 ###### Art. 8[^46] Contribuziuns d’entradas or da l’activitad da gudogn independenta<br>1. Princip
 
-<sup>1</sup> Da l’entrada or da l’activitad da gudogn independenta vegn incassada ina contribuziun dad 8,1 pertschient. Per calcular la contribuziun vegn l’entrada arrundada giu sin ils proxims 100 francs. Sche quella importa main che 58 800[^47], dentant almain 9800 francs[^48] per onn, sa reducescha la tariffa da contribuziun fin a 4,35 pertschient tenor ina scala degressiva che vegn fixada dal Cussegl federal.
+<sup>1</sup> Da las entradas or da l’activitad da gudogn independenta vegn incassada ina contribuziun dad 8,1 pertschient. Per calcular la contribuziun vegnan las entradas arrundadas giu sin ils proxims 100 francs. Sch’ellas importan main che 60 500[^47], dentant almain 10 100 francs[^48] per onn, sa reducescha la tariffa da contribuziun fin a 4,35 pertschient tenor ina scala degressiva che vegn fixada dal Cussegl federal.
 
-<sup>2</sup> Sche l’entrada or da l’activitad da gudogn independenta importa 9700 francs[^49] per onn u damain, sto la persuna assicurada pajar la contribuziun minimala da 422 francs[^50] per onn, nun che quest import saja gia vegnì pajà sin ses salari decisiv. En quest cas po ella pretender che la contribuziun per l’activitad da gudogn independenta vegnia incassada tenor la tariffa la pli bassa da la scala degressiva.
+<sup>2</sup> Sche las entradas or da l’activitad da gudogn independenta importan 10 000 francs[^49] per onn u damain, sto la persuna assicurada pajar la contribuziun minimala da 435 francs[^50] per onn, nun che quest import saja gia vegnì pajà sin ses salari decisiv. En quest cas po ella pretender che la contribuziun per l’activitad da gudogn independenta vegnia incassada tenor la tariffa la pli bassa da la scala degressiva.
 
 ###### Art. 9 2. Noziun ed eruida
 
@@ -180,16 +180,16 @@ Il Cussegl federal po fixar salaris globals per confamigliars che collavuran en 
 
 <sup>2</sup>
 
-Per eruir las entradas or da l’activitad da gudogn independenta vegnan deducids da l’entrada brutta:
+Per eruir las entradas or da l’activitad da gudogn independenta vegnan deducids da las entradas bruttas:
 
-- a. ils custs ch’èn necessaris per realisar l’entrada brutta;
+- a. ils custs ch’èn necessaris per realisar las entradas bruttas;
 - b. las amortisaziuns e las retenziuns motivadas da la fatschenta dal manaschi commerzial, che correspundan a la svalitaziun;
 - c. las perditas da fatschenta effectivas e cudeschadas;
 - d.[^51] las contribuziuns ch’il possessur d’ina fatschenta ha pajà durant la perioda da calculaziun ad instituziuns da provediment a favur da l’agen persunal, sch’igl è exclus che quellas vegnian duvradas cuntrari a l’intent, sco er contribuziuns per intents exclusivamain d’utilitad publica;
 - e.[^52] ils apports persunals ad instituziuns dal provediment professiunal, sch’els correspundan a la part usitada dal patrun;
 - f.[^53] il tschains da l’agen chapital ch’è vegnì investì en il manaschi; la tariffa da tschains correspunda a la rendita media annuala en francs svizzers dals emprests dals debiturs naziunals betg publics.
 
-Il Cussegl federal è autorisà da permetter sche necessari ulteriuras deducziuns da l’entrada brutta or da l’activitad da gudogn independenta.
+Il Cussegl federal è autorisà da permetter sche necessari ulteriuras deducziuns da las entradas bruttas or da l’activitad da gudogn independenta.
 
 <sup>3</sup> Las entradas or da l’activitad da gudogn independenta e l’agen chapital ch’è vegnì investì en il manaschi vegnan eruids da las autoritads chantunalas da taglia e communitgads a las cassas da cumpensaziun.[^54]
 
@@ -203,14 +203,14 @@ Il Cussegl federal po adattar a l’index da las rentas tenor l’artitgel 33<su
 
 ###### Art. 10[^59]
 
-<sup>1</sup> Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns socialas. La contribuziun minimala importa 422 francs[^60], la contribuziun maximala correspunda a 50 giadas la contribuziun minimala. Las persunas cun activitad da gudogn che pajan l’onn chalendar – eventualmain inclusiv la contribuziun dal patrun – main che 422 francs, valan sco persunas senza activitad da gudogn. Il Cussegl federal po augmentar l’import minimal tenor las relaziuns socialas da la persuna assicurada, sche quella n’ha betg permanentamain in’activitad da gudogn cumplaina.[^61]
+<sup>1</sup> Las persunas senza activitad da gudogn pajan ina contribuziun tenor lur relaziuns socialas. La contribuziun minimala importa 435 francs[^60], la contribuziun maximala correspunda a 50 giadas la contribuziun minimala. Las persunas cun activitad da gudogn che pajan l’onn chalendar – eventualmain inclusiv la contribuziun dal patrun – main che 435 francs, valan sco persunas senza activitad da gudogn. Il Cussegl federal po augmentar l’import minimal tenor las relaziuns socialas da la persuna assicurada, sche quella n’ha betg permanentamain in’activitad da gudogn cumplaina.[^61]
 
 <sup>2</sup>
 
 La contribuziun minimala pajan:
 
 - a. students senza activitad da gudogn fin ils 31 da december da l’onn ch’els cumpleneschan 25 onns;
-- b. persunas senza activitad da gudogn che survegnan in’entrada minimala u autras prestaziuns da l’agid social public;
+- b. persunas senza activitad da gudogn che survegnan entradas minimalas u autras prestaziuns da l’agid social public;
 - c. persunas senza activitad da gudogn che vegnan sustegnidas finanzialmain da terzas persunas.[^62]
 
 <sup>2bis</sup> Il Cussegl federal po prevair la contribuziun minimala per ulteriuras persunas senza activitad da gudogn, sch’i n’è betg raschunaivel da pretender dad ellas contribuziuns pli autas.[^63]
@@ -227,13 +227,32 @@ La contribuziun minimala pajan:
 
 <sup>2</sup> Sch’i fiss ina gronda direzza per ina persuna assicurada obligatoricamain da pajar la contribuziun minimala, vegn quella relaschada, sch’igl è avant maun ina dumonda motivada e sch’ina autoritad designada dal chantun da domicil è vegnida consultada. Per questas persunas assicuradas paja il chantun da domicil la contribuziun minimala. Ils chantuns pon obligar las vischnancas da domicil da gidar a pajar la contribuziun minimala.
 
+### B. Las contribuziuns dals patruns
+
+###### Art. 12 Patruns obligads da pajar contribuziuns
+
+<sup>1</sup> Sco patrun vala tgi che paja a persunas assicuradas obligatoricamain indemnisaziuns per lavurs tenor l’artitgel 5 alinea 2.
+
+<sup>2</sup> Obligads da pajar contribuziuns èn tut ils patruns che han in manaschi en Svizra u che occupan persunas assicuradas obligatoricamain en lur tegnairchasa.[^66]
+
+<sup>3</sup>
+
+Resalvadas restan cunvegnas internaziunalas e praticas da dretg internaziunal areguard:
+
+- a. l’obligaziun da pajar contribuziuns da patruns senza manaschi en Svizra;
+- b. la deliberaziun da l’obligaziun da pajar contribuziuns da patruns cun in manaschi en Svizra.[^67]
+
+###### Art. 13[^68] Autezza da la contribuziun dal patrun
+
+La contribuziun dal patrun importa 4,35 pertschient da la summa dals salaris decisivs ch’èn vegnids pajads a las persunas ch’èn obligadas da pajar contribuziuns.
+
 ### C. L’incassament da las contribuziuns
 
 ###### Art. 14 Termins e procedura da l’incassament
 
 <sup>1</sup> Las contribuziuns da las entradas or da l’activitad da gudogn dependenta ston vegnir deducidas da mintga salari pajà. Ellas ston vegnir pajadas dal patrun periodicamain ensemen cun la contribuziun dal patrun.
 
-<sup>2</sup> Las contribuziuns da l’entrada or da l’activitad da gudogn independenta, las contribuziuns da las persunas senza activitad da gudogn sco er las contribuziuns dals lavurants d’in patrun che n’è betg obligà da pajar contribuziuns, ston vegnir fixadas e pajadas periodicamain. Il Cussegl federal fixescha las periodas da calculaziun e da contribuziun.[^66]
+<sup>2</sup> Las contribuziuns da las entradas or da l’activitad da gudogn independenta, las contribuziuns da las persunas senza activitad da gudogn sco er las contribuziuns dals lavurants d’in patrun che n’è betg obligà da pajar contribuziuns, ston vegnir fixadas e pajadas periodicamain. Il Cussegl federal fixescha las periodas da calculaziun e da contribuziun.[^69]
 
 <sup>2bis</sup>
 
@@ -241,9 +260,9 @@ Las contribuziuns da requirents d’asil, da persunas admessas provisoricamain e
 
 - a. che questas persunas èn vegnidas renconuschidas sco fugitivs;
 - b che questas persunas han survegnì ina permissiun da dimora; u
-- c. ch’i cumenza in dretg d’ina prestaziun en il senn da questa lescha u da la LAI[^67] pervia da la vegliadetgna, da la mort u da l’invaliditad da questas persunas.[^68]
+- c. ch’i cumenza in dretg d’ina prestaziun en il senn da questa lescha u da la LAI[^70] pervia da la vegliadetgna, da la mort u da l’invaliditad da questas persunas.[^71]
 
-<sup>3</sup> Per regla vegnan las contribuziuns che ston vegnir pajadas dals patruns, incassadas en ina procedura nunformala tenor l’artitgel 51 LPGA[^69]. Quai vala en divergenza da l’artitgel 49 alinea 1 LPGA er per contribuziuns considerablas.[^70]
+<sup>3</sup> Per regla vegnan las contribuziuns che ston vegnir pajadas dals patruns, incassadas en ina procedura nunformala tenor l’artitgel 51 LPGA[^72]. Quai vala en divergenza da l’artitgel 49 alinea 1 LPGA er per contribuziuns considerablas.[^73]
 
 <sup>4</sup>
 
@@ -251,56 +270,37 @@ Il Cussegl federal decretescha prescripziuns davart:
 
 - a. ils termins da pajament per las contribuziuns;
 - b. la procedura d’admoniziun e da taxaziun;
-- c.[^71] il pajament posteriur da contribuziuns pajadas memia pauc;
-- d.[^72] il relasch dal pajament posteriur, er en divergenza da l’artitgel 24 LPGA;
-- e.[^73] ...[^74]
+- c.[^74] il pajament posteriur da contribuziuns pajadas memia pauc;
+- d.[^75] il relasch dal pajament posteriur, er en divergenza da l’artitgel 24 LPGA;
+- e.[^76] ...[^77]
 
-<sup>5</sup> Il Cussegl federal po fixar ch’i na ston vegnir pajadas naginas contribuziuns sin in salari decisiv annual fin a l’import da la renta da vegliadetgna mensila maximala; el po excluder questa pussaivladad per activitads determinadas. Il lavurant po dentant pretender en mintga cas ch’il patrun paja las contribuziuns.[^75]
+<sup>5</sup> Il Cussegl federal po fixar ch’i na ston vegnir pajadas naginas contribuziuns sin in salari decisiv annual fin a l’import da la renta da vegliadetgna mensila maximala; el po excluder questa pussaivladad per activitads determinadas. Il lavurant po dentant pretender en mintga cas ch’il patrun paja las contribuziuns.[^78]
 
-<sup>6</sup> Il Cussegl federal po ultra da quai fixar che contribuziuns sin in’entrada annuala or d’ina activitad da gudogn independenta exequida en occupaziun accessorica fin a l’import da la renta da vegliadetgna mensila maximala vegnian incassadas mo sin dumonda da la persuna assicurada.[^76]
+<sup>6</sup> Il Cussegl federal po ultra da quai fixar che contribuziuns sin entradas annualas or d’ina activitad da gudogn independenta exequida en occupaziun accessorica fin a l’import da la renta da vegliadetgna mensila maximala vegnian incassadas mo sin dumonda da la persuna assicurada.[^79]
 
-###### Art. 14<sup>bis</sup>[^77] Supplements
+###### Art. 14<sup>bis</sup>[^80] Supplements
 
 <sup>1</sup> Sch’in patrun occupa lavurants senza scuntrar lur salaris cun la cassa da cumpensaziun, pretenda quella in supplement da 50 pertschient sin las contribuziuns debitadas. En cas da repetiziun augmenta la cassa da cumpensaziun il supplement fin a maximalmain 100 pertschient da las contribuziuns debitadas. Il supplement na dastga betg vegnir deducì dal salari dal lavurant.
 
 <sup>2</sup> L’incassament da supplements premetta ch’il patrun saja vegnì sentenzià pervia d’in delict u pervia d’in surpassament en il senn dals artitgels 87 ed 88.
 
-<sup>3</sup> Ils supplements vegnan pajads da la cassa da cumpensaziun al Fond da cumpensaziun da la AVS[^78]. Il Cussegl federal fixescha la part che las cassas da cumpensaziun dastgan salvar per cuvrir lur custs.
+<sup>3</sup> Ils supplements vegnan pajads da la cassa da cumpensaziun al Fond da cumpensaziun da la AVS[^81]. Il Cussegl federal fixescha la part che las cassas da cumpensaziun dastgan salvar per cuvrir lur custs.
 
 ###### Art. 15 Execuziun da pretensiuns da contribuziun
 
 <sup>1</sup> Contribuziuns che na vegnan betg pajadas malgrà in’admoniziun, ston vegnir incassadas senza retard sin la via da scussiun, nun ch’ellas possian vegnir scuntradas cun rentas debitadas.
 
-<sup>2</sup> Las contribuziuns vegnan per regla er incassadas sin la via d’impegnaziun envers in debitur ch’è suttamess a la scussiun da concurs (art. 43 da la Lescha federala dals 11 d’avrigl 1889[^79] davart scussiun e concurs).
+<sup>2</sup> Las contribuziuns vegnan per regla er incassadas sin la via d’impegnaziun envers in debitur ch’è suttamess a la scussiun da concurs (art. 43 da la Lescha federala dals 11 d’avrigl 1889[^82] davart scussiun e concurs).
 
-###### Art. 16[^80] Surannaziun
+###### Art. 16[^83] Surannaziun
 
-<sup>1</sup> Sche contribuziuns na vegnan betg fatgas valair cun decretar ina disposiziun entaifer 5 onns suenter la scadenza da l’onn chalendar, per il qual ellas vegnan debitadas, na pon ellas betg pli vegnir pretendidas u pajadas. En divergenza da l’artitgel 24 alinea 1 LPGA[^81] finescha il termin da surannaziun per contribuziuns tenor ils artitgels 6 alinea 1, 8 alinea 1 e 10 alinea 1 pir 1 onn suenter la scadenza da l’onn chalendar che la taxaziun decisiva da la taglia è entrada en vigur.[^82] Sch’ina pretensiun posteriura vegn deducida d’in malfatg, per il qual il dretg penal prescriva ina surannaziun pli lunga, è decisiva questa surannaziun.
+<sup>1</sup> Sche contribuziuns na vegnan betg fatgas valair cun decretar ina disposiziun entaifer 5 onns suenter la scadenza da l’onn chalendar, per il qual ellas vegnan debitadas, na pon ellas betg pli vegnir pretendidas u pajadas. En divergenza da l’artitgel 24 alinea 1 LPGA[^84] finescha il termin da surannaziun per contribuziuns tenor ils artitgels 6 alinea 1, 8 alinea 1 e 10 alinea 1 pir 1 onn suenter la scadenza da l’onn chalendar che la taxaziun decisiva da la taglia è entrada en vigur.[^85] Sch’ina pretensiun posteriura vegn deducida d’in malfatg, per il qual il dretg penal prescriva ina surannaziun pli lunga, è decisiva questa surannaziun.
 
-<sup>2</sup> La pretensiun da contribuziuns fatga valair tenor l’alinea 1 finescha 5 onns suenter la scadenza da l’onn chalendar ch’ella è entrada en vigur.[^83] Il termin vegn suspendì per la durada d’in inventari public u d’in moratori da relasch. Sch’ina procedura da scussiun u da concurs è pendenta cur ch’il termin scada, finescha il termin cun la conclusiun da questa procedura. L’artitgel 149*a* alinea 1 da la Lescha federala dals 11 d’avrigl 1889[^84] davart scussiun e concurs na po betg vegnir applitgà.[^85] Pretensiuns da contribuziun che n’èn betg extinguidas il mument ch’il dretg d’ina renta cumenza, pon en mintga cas anc vegnir scuntradas tenor l’artitgel 20 alinea 3[^86].
+<sup>2</sup> La pretensiun da contribuziuns fatga valair tenor l’alinea 1 finescha 5 onns suenter la scadenza da l’onn chalendar ch’ella è entrada en vigur.[^86] Il termin vegn suspendì per la durada d’in inventari public u d’in moratori da relasch. Sch’ina procedura da scussiun u da concurs è pendenta cur ch’il termin scada, finescha il termin cun la conclusiun da questa procedura. L’artitgel 149*a* alinea 1 da la Lescha federala dals 11 d’avrigl 1889[^87] davart scussiun e concurs na po betg vegnir applitgà.[^88] Pretensiuns da contribuziun che n’èn betg extinguidas il mument ch’il dretg d’ina renta cumenza, pon en mintga cas anc vegnir scuntradas tenor l’artitgel 20 alinea 3[^89].
 
-<sup>3</sup> Il dretg da restituziun da contribuziuns pajadas memia bler finescha cun la scadenza da l’onn che la persuna ch’è obligada da pajar contribuziuns ha survegnì enconuschientscha da sias prestaziuns memia autas, il pli tard dentant 5 onns suenter la scadenza da l’onn chalendar che las contribuziuns èn vegnidas pajadas. Per contribuziuns tenor ils artitgels 6 alinea 1, 8 alinea 1 e 10 alinea 1 finescha il termin – en divergenza da l’artitgel 25 alinea 3 LPGA – en mintga cas pir 1 onn suenter la scadenza da l’onn chalendar che la taxaziun decisiva da la taglia è entrada en vigur. Sche contribuziuns dal patrun e dal lavurant èn vegnidas pajadas da prestaziuns ch’èn suttamessas a la taglia federala directa or dal retgav net da persunas giuridicas, finescha il dretg da restituziun – en divergenza da l’artitgel 25 alinea 3 LPGA – 1 onn suenter la scadenza da l’onn chalendar che la taxaziun da la taglia è entrada en vigur.[^87]
+<sup>3</sup> Il dretg da restituziun da contribuziuns pajadas memia bler finescha cun la scadenza da l’onn che la persuna ch’è obligada da pajar contribuziuns ha survegnì enconuschientscha da sias prestaziuns memia autas, il pli tard dentant 5 onns suenter la scadenza da l’onn chalendar che las contribuziuns èn vegnidas pajadas. Per contribuziuns tenor ils artitgels 6 alinea 1, 8 alinea 1 e 10 alinea 1 finescha il termin – en divergenza da l’artitgel 25 alinea 3 LPGA – en mintga cas pir 1 onn suenter la scadenza da l’onn chalendar che la taxaziun decisiva da la taglia è entrada en vigur. Sche contribuziuns dal patrun e dal lavurant èn vegnidas pajadas da prestaziuns ch’èn suttamessas a la taglia federala directa or dal retgav net da persunas giuridicas, finescha il dretg da restituziun – en divergenza da l’artitgel 25 alinea 3 LPGA – 1 onn suenter la scadenza da l’onn chalendar che la taxaziun da la taglia è entrada en vigur.[^90]
 
-###### Art. 17[^88]
-
-### B. Las contribuziuns dals patruns
-
-###### Art. 12 Patruns obligads da pajar contribuziuns
-
-<sup>1</sup> Sco patrun vala tgi che paja a persunas assicuradas obligatoricamain indemnisaziuns per lavurs tenor l’artitgel 5 alinea 2.
-
-<sup>2</sup> Obligads da pajar contribuziuns èn tut ils patruns che han in manaschi en Svizra u che occupan persunas assicuradas obligatoricamain en lur tegnairchasa.[^89]
-
-<sup>3</sup>
-
-Resalvadas restan cunvegnas internaziunalas e praticas da dretg internaziunal areguard:
-
-- a. l’obligaziun da pajar contribuziuns da patruns senza manaschi en Svizra;
-- b. la deliberaziun da l’obligaziun da pajar contribuziuns da patruns cun in manaschi en Svizra.[^90]
-
-###### Art. 13[^91] Autezza da la contribuziun dal patrun
-
-La contribuziun dal patrun importa 4,35 pertschient da la summa dals salaris decisivs ch’èn vegnids pajads a las persunas ch’èn obligadas da pajar contribuziuns.
+###### Art. 17[^91]
 
 ## Terz chapitel Las rentas
 
@@ -572,7 +572,7 @@ Il Cussegl federal decretescha prescripziuns per calcular las rentas.[^156] Per 
 Las entradas, per las qualas ils lavurants ston pajar contribuziuns, vegnan registradas en il conto individual sut quel onn ch’ellas èn vegnidas pajadas ora. Las entradas vegnan dentant registradas sut l’onn ch’ellas èn vegnidas cuntanschidas, sch’il lavurant:
 
 - a. na lavura betg pli per il patrun il mument ch’il salari vegn pajà;
-- b. cumprova che l’entrada, per la quala el sto pajar contribuziuns, deriva d’ina activitad da gudogn ch’el ha exequì durant in onn precedent e per la quala igl è vegnì pajà pli pauc che la contribuziun minimala.[^161]
+- b. cumprova che las entradas, per las qualas el sto pajar contribuziuns, derivan d’ina activitad da gudogn ch’el ha exequì durant in onn precedent e per las qualas igl è vegnì pajà pli pauc che la contribuziun minimala.[^161]
 
 <sup>4</sup> Las entradas da las persunas cun activitad da gudogn independenta, dals lavurants da patruns che n’èn betg obligads da pajar contribuziuns sco er da las persunas senza activitad da gudogn vegnan adina registradas sut quel onn, per il qual las contribuziuns vegnan fixadas.[^162]
 
@@ -636,36 +636,66 @@ Valair valan las suandantas disposiziuns:
 
 <sup>4</sup> L’import minimal vegn concedì, sche las entradas medias annualas decisivas èn maximalmain 12 giadas pli autas che l’import minimal, e l’import maximal vegn concedì, sche las entradas medias annualas decisivas èn almain 72 giadas pli autas che l’import minimal.
 
-<sup>5</sup> L’import minimal da la renta da vegliadetgna cumplaina da 1225 francs correspunda ad in index da las rentas da 222,7 puncts.[^180]
+<sup>5</sup> L’import minimal da la renta da vegliadetgna cumplaina da 1260 francs correspunda ad in index da las rentas da 229,1 puncts.[^180]
 
-###### Art. 35[^181] 2. Summa da las duas rentas per conjugals
+###### Art. 34<sup>bis</sup>[^181] 1a. Mesira cumpensatorica per dunnas da la generaziun transitorica che na retiran betg anticipadamain lur renta da vegliadetgna
+
+<sup>1</sup>
+
+Las dunnas da la generaziun transitorica che na retiran betg anticipadamain lur renta da vegliadetgna, han il dretg d’in supplement da renta, cura ch’ellas retiran la renta da vegliadetgna. Valair valan las suandantas disposiziuns:
+
+- a. sche las entradas medias annualas decisivas èn pli pitschnas u tuttina grondas sco l’import da la renta da vegliadetgna annuala minimala quatterdubla tenor l’artitgel 34, importa il supplement da basa 160 francs per mais;
+- b. sche las entradas medias annualas decisivas èn pli grondas che l’import da la renta da vegliadetgna annuala minimala quatterdubla tenor l’artitgel 34, dentant pli pitschnas u tuttina grondas sco l’import da la renta da vegliadetgna annuala minimala tschintgdubla tenor l’artitgel 34, importa il supplement da basa 100 francs per mais;
+- c. sche las entradas medias annualas decisivas èn pli grondas che l’import da la renta da vegliadetgna annuala minimala tschintgdubla tenor l’artitgel 34, importa il supplement da basa 50 francs per mais.
+
+<sup>2</sup> Il supplement da basa vegn graduà sco suonda:
+
+| Annada autorisada | Supplement mensil en % dal supplement da basa |
+|---|---|
+| Dunnas da l’annada 1961 | 25 |
+| Dunnas da l’annada 1962 | 50 |
+| Dunnas da l’annada 1963 | 75 |
+| Dunnas da l’annada 1964 | 100 |
+| Dunnas da l’annada 1965 | 100 |
+| Dunnas da l’annada 1966 | 81 |
+| Dunnas da l’annada 1967 | 63 |
+| Dunnas da l’annada 1968 | 44 |
+| Dunnas da l’annada 1969 | 25 |
+
+<sup>3</sup> A la generaziun transitorica appartegnan las dunnas che cuntanschan la vegliadetgna da referenza entaifer ils emprims 9 onns suenter l’entrada en vigur da questa disposiziun.
+
+<sup>4</sup> Il supplement da renta vegn pajà supplementarmain a la renta calculada tenor l’artitgel 34. El n’è betg suttamess a la reducziun tenor l’artitgel 35.
+
+<sup>5</sup> Il Cussegl federal regla ils detagls, en spezial il dretg da dunnas cun ina durada da contribuziun incumpletta.
+
+###### Art. 35[^182] 2. Summa da las duas rentas per conjugals
 
 <sup>1</sup>
 
 La summa da las duas rentas dals dus conjugals importa maximalmain 150 pertschient da l’import maximal da la renta da vegliadetgna, sche:
 
 - a. tuts dus conjugals han il dretg d’ina renta da vegliadetgna u d’ina part d’ina tala;
-- b. in conjugal ha il dretg d’ina renta da vegliadetgna u d’ina part d’ina tala e l’auter ha il dretg d’ina renta da l’assicuranza d’invaliditad.[^182]
+- b. in conjugal ha il dretg d’ina renta da vegliadetgna u d’ina part d’ina tala e l’auter ha il dretg d’ina renta da l’assicuranza d’invaliditad.[^183]
 
 <sup>2</sup> La reducziun croda tar conjugals, dals quals la chasada cuminaivla è vegnida schliada en consequenza d’ina decisiun giudiziala.
 
-<sup>3</sup> Las duas rentas ston vegnir reducidas en proporziun da lur parts vi da la summa da las rentas betg reducidas. Il Cussegl federal regla ils detagls, en spezial la reducziun da las duas rentas en cas da persunas assicuradas cun ina durada da contribuziun incumpletta sco er en cas ch’i vegn retratg mo ina part da la renta.[^183]
+<sup>3</sup> Las duas rentas ston vegnir reducidas en proporziun da lur parts vi da la summa da las rentas betg reducidas. Il Cussegl federal regla ils detagls, en spezial la reducziun da las duas rentas en cas da persunas assicuradas cun ina durada da contribuziun incumpletta sco er en cas ch’i vegn retratg mo ina part da la renta.[^184]
 
-###### Art. 35<sup>bis</sup>[^184][^185] 3. Supplement per vaivas e vaivs che retiran ina renta da vegliadetgna
+###### Art. 35<sup>bis</sup>[^185][^186] 3. Supplement per vaivas e vaivs che retiran ina renta da vegliadetgna
 
 Vaivas e vaivs che retiran rentas da vegliadetgna han il dretg d’in supplement da 20 pertschient sin lur renta. La renta ed il supplement na dastgan betg surpassar l’import maximal da la renta da vegliadetgna.
 
-###### Art. 35<sup>ter</sup>[^186] 4. Renta per uffants
+###### Art. 35<sup>ter</sup>[^187] 4. Renta per uffants
 
 <sup>1</sup> La renta per uffants importa 40 pertschient da la renta da vegliadetgna che correspunda a las entradas medias annualas decisivas. Sche tuts dus geniturs han in dretg d’ina renta per uffants, ston las duas rentas per uffants vegnir reducidas, uschenavant che lur summa surpassa 60 pertschient da la renta da vegliadetgna maximala. Per reducir las rentas è applitgabel l’artitgel 35 tenor il senn.
 
-<sup>2</sup> Sch’ina part da la renta da vegliadetgna vegn suspendida tenor l’artitgel 39 alinea 1, vegn suspendida er la renta per uffants en la medema dimensiun procentuala.[^187]
+<sup>2</sup> Sch’ina part da la renta da vegliadetgna vegn suspendida tenor l’artitgel 39 alinea 1, vegn suspendida er la renta per uffants en la medema dimensiun procentuala.[^188]
 
-###### Art. 36[^188] 5. Renta per vaivas u vaivs
+###### Art. 36[^189] 5. Renta per vaivas u vaivs
 
 La renta per vaivas u vaivs importa 80 pertschient da la renta da vegliadetgna che correspunda a las entradas medias annualas decisivas.
 
-###### Art. 37[^189] 6. Renta per orfens
+###### Art. 37[^190] 6. Renta per orfens
 
 <sup>1</sup> La renta per orfens importa 40 pertschient da la renta da vegliadetgna che correspunda a las entradas medias annualas decisivas. La renta per orfens dals uffants che avevan ina relaziun da figlialanza mo cun il genitur defunct, importa 60 pertschient da la renta da vegliadetgna che correspunda a las entradas medias annualas decisivas.
 
@@ -673,21 +703,21 @@ La renta per vaivas u vaivs importa 80 pertschient da la renta da vegliadetgna c
 
 <sup>3</sup> Uffants chattads survegnan ina renta per orfens da 60 pertschient da la renta da vegliadetgna maximala.
 
-###### Art. 37<sup>bis</sup>[^190] 7. Concurrenza tranter rentas per orfens e rentas per uffants
+###### Art. 37<sup>bis</sup>[^191] 7. Concurrenza tranter rentas per orfens e rentas per uffants
 
 Sch’i vegnan ademplidas per il medem uffant tant las premissas per ina renta per orfens sco er per ina renta per uffants, importa la summa da las duas rentas maximalmain 60 pertschient da la renta da vegliadetgna maximala. Per reducir las rentas è applitgabel l’artitgel 35 tenor il senn.
 
 #### III. Las rentas parzialas
 
-###### Art. 38[^191] Calculaziun
+###### Art. 38[^192] Calculaziun
 
 <sup>1</sup> La renta parziala correspunda ad ina part da la renta cumplaina, calculada tenor ils artitgels 34–37.
 
-<sup>2</sup> Per calcular questa part vegnan resguardadas la relaziun tranter ils onns da contribuziun cumplains da la persuna assicurada ed ils onns da contribuziun da sia annada sco er las midadas ch’igl ha dà tar las tariffas da contribuziun.[^192]
+<sup>2</sup> Per calcular questa part vegnan resguardadas la relaziun tranter ils onns da contribuziun cumplains da la persuna assicurada ed ils onns da contribuziun da sia annada sco er las midadas ch’igl ha dà tar las tariffas da contribuziun.[^193]
 
-<sup>3</sup> Il Cussegl federal decretescha prescripziuns pli detagliadas davart la graduaziun da las rentas.[^193]
+<sup>3</sup> Il Cussegl federal decretescha prescripziuns pli detagliadas davart la graduaziun da las rentas.[^194]
 
-#### IV.[^194] Retratga flexibla da la renta
+#### IV.[^195] Retratga flexibla da la renta
 
 ###### Art. 39 Suspensiun da la retratga da la renta da vegliadetgna
 
@@ -725,21 +755,31 @@ Sch’i vegnan ademplidas per il medem uffant tant las premissas per ina renta p
 
 <sup>2</sup> La part suspendida da la renta na po betg vegnir reducida, sche la part retratga anticipadamain è gia vegnida augmentada ina giada durant la perioda da la retratga anticipada.
 
-#### V. La reducziun da las rentas ordinarias[^195]
+###### Art. 40c Tariffas da reducziun per dunnas da la generaziun transitorica en cas d’ina retratga anticipada da la renta da vegliadetgna
 
-###### Art. 41[^196] Reducziun pervia da surassicuranza
+Las dunnas da la generaziun transitorica pon retrair anticipadamain la renta a partir dal 62. onn da vegliadetgna cumplenì tenor las modalitads dals artitgels 40 e 40*b*. Per las rentas da vegliadetgna ch’ellas retiran anticipadamain vegnan applitgadas las suandantas tariffas da reducziun:
 
-<sup>1</sup> En divergenza da l’artitgel 69 alineas 2 e 3 LPGA[^197] vegnan reducidas las rentas per uffants e per orfens, uschenavant ch’ellas surpassan ensemen cun la renta dal bab u cun la renta da la mamma 90 pertschient da las entradas medias annualas ch’èn mintgamai decisivas per questa renta.[^198]
+| Onns da retratga anticipada | Tariffa da reducziun en %, sche las entradas medias annualas decisivas èn pli pitschnas u tuttina grondas sco l’import da la renta da vegliadetgna annuala minimala quatterdubla tenor l’art. 34 | Tariffa da reducziun en %, sche las entradas medias annualas decisivas èn pli grondas che l’import da la renta da vegliadetgna annuala minimala quatterdubla tenor l’art. 34, dentant pli pitschnas u tuttina grondas sco l’import da la renta da vegliadetgna annuala minimala tschintgdubla tenor l’art. 34 | Tariffa da reducziun en %, sche las entradas medias annualas decisivas èn pli grondas che l’import da la renta da vegliadetgna annuala minimala tschintgdubla tenor l’art. 34 |
+|---|---|---|---|
+| 1 | 0 | 2,5 | 3,5 |
+| 2 | 2 | 4,5 | 6,5 |
+| 3 | 3 | 6,5 | 10,5 |
 
-<sup>2</sup> Il Cussegl federal fixescha dentant in import minimal.[^199]
+#### V. La reducziun da las rentas ordinarias[^196]
+
+###### Art. 41[^197] Reducziun pervia da surassicuranza
+
+<sup>1</sup> En divergenza da l’artitgel 69 alineas 2 e 3 LPGA[^198] vegnan reducidas las rentas per uffants e per orfens, uschenavant ch’ellas surpassan ensemen cun la renta dal bab u cun la renta da la mamma 90 pertschient da las entradas medias annualas ch’èn mintgamai decisivas per questa renta.[^199]
+
+<sup>2</sup> Il Cussegl federal fixescha dentant in import minimal.[^200]
 
 <sup>3</sup> Il Cussegl federal po reglar ils detagls e decretar prescripziuns spezialas per las rentas parzialas.
 
-### C. Las rentas extraordinarias[^200]
+### C. Las rentas extraordinarias[^201]
 
-###### Art. 42[^201] Circul dals retschaviders
+###### Art. 42[^202] Circul dals retschaviders
 
-<sup>1</sup> Il dretg d’ina renta extraordinaria han burgais svizzer che han lur domicil e lur dimora ordinaria (art. 13 LPGA[^202]) en Svizra, ch’èn stads assicurads tuttina blers onns sco lur annada, ma che n’han betg il dretg d’ina renta ordinaria, perquai ch’els n’èn – fin al cumenzament dal dretg d’ina renta – betg stads suttamess durant in entir onn a l’obligaziun da pajar contribuziuns.[^203] Quest dretg han er lur survivents.
+<sup>1</sup> Il dretg d’ina renta extraordinaria han burgais svizzer che han lur domicil e lur dimora ordinaria (art. 13 LPGA[^203]) en Svizra, ch’èn stads assicurads tuttina blers onns sco lur annada, ma che n’han betg il dretg d’ina renta ordinaria, perquai ch’els n’èn – fin al cumenzament dal dretg d’ina renta – betg stads suttamess durant in entir onn a l’obligaziun da pajar contribuziuns.[^204] Quest dretg han er lur survivents.
 
 <sup>2</sup> La premissa dal domicil e da la dimora ordinaria sto vegnir ademplida persunalmain da mintga persuna assicurada che survegn ina renta.
 
@@ -747,79 +787,79 @@ Sch’i vegnan ademplidas per il medem uffant tant las premissas per ina renta p
 
 ###### Art. 43 Autezza da las rentas extraordinarias
 
-<sup>1</sup> Las rentas extraordinarias correspundan a l’import minimal da las rentas ordinarias cumplainas respectivas. Resalvà resta l’alinea 3.[^204]
+<sup>1</sup> Las rentas extraordinarias correspundan a l’import minimal da las rentas ordinarias cumplainas respectivas. Resalvà resta l’alinea 3.[^205]
 
-<sup>2</sup> …[^205]
+<sup>2</sup> …[^206]
 
-<sup>3</sup> En divergenza da l’artitgel 69 alineas 2 e 3 LPGA[^206] vegnan reducidas las rentas extraordinarias per uffants e per orfens, uschenavant ch’ellas surpassan ensemen cun las rentas dal bab e da la mamma in import maximal che vegn fixà dal Cussegl federal.[^207]
+<sup>3</sup> En divergenza da l’artitgel 69 alineas 2 e 3 LPGA[^207] vegnan reducidas las rentas extraordinarias per uffants e per orfens, uschenavant ch’ellas surpassan ensemen cun las rentas dal bab e da la mamma in import maximal che vegn fixà dal Cussegl federal.[^208]
 
-### D. L’indemnisaziun a persunas dependentas d’agid, la contribuziun d’assistenza ed ils meds auxiliars[^208]
+### D. L’indemnisaziun a persunas dependentas d’agid, la contribuziun d’assistenza ed ils meds auxiliars[^209]
 
-###### Art. 43<sup>bis</sup>[^209] Indemnisaziun a persunas dependentas d’agid[^210]
+###### Art. 43<sup>bis</sup>[^210] Indemnisaziun a persunas dependentas d’agid[^211]
 
-<sup>1</sup> Il dretg d’ina indemnisaziun a persunas dependentas d’agid han persunas che retiran lur entira renta da vegliadetgna u persunas che retiran prestaziuns supplementaras, sch’ellas han lur domicil e lur dimora ordinaria (art. 13 LPGA[^211]) en Svizra ed han ina inabilitad da gidar sasezzas d’in grad grev, mesaun u lev (art. 9 LPGA).[^212]
+<sup>1</sup> Il dretg d’ina indemnisaziun a persunas dependentas d’agid han persunas che retiran lur entira renta da vegliadetgna u persunas che retiran prestaziuns supplementaras, sch’ellas han lur domicil e lur dimora ordinaria (art. 13 LPGA[^212]) en Svizra ed han ina inabilitad da gidar sasezzas d’in grad grev, mesaun u lev (art. 9 LPGA).[^213]
 
-<sup>1bis</sup> Il dretg d’ina indemnisaziun per ina inabilitad da gidar sasez d’in grad lev croda en cas d’ina dimora en ina chasa da tgira.[^213]
+<sup>1bis</sup> Il dretg d’ina indemnisaziun per ina inabilitad da gidar sasez d’in grad lev croda en cas d’ina dimora en ina chasa da tgira.[^214]
 
-<sup>2</sup> Il dretg d’ina indemnisaziun a persunas dependentas d’agid cumenza l’emprim di dal mais, en il qual tut las premissas èn ademplidas, premess che l’inabilitad da gidar sasezzas d’in grad grev, mesaun u lev haja existì nuninterruttamain durant almain 6 mais. El finescha a la fin dal mais, en il qual las premissas tenor l’alinea 1 n’èn betg pli ademplidas.[^214]
+<sup>2</sup> Il dretg d’ina indemnisaziun a persunas dependentas d’agid cumenza l’emprim di dal mais, en il qual tut las premissas èn ademplidas, premess che l’inabilitad da gidar sasezzas d’in grad grev, mesaun u lev haja existì nuninterruttamain durant almain 6 mais. El finescha a la fin dal mais, en il qual las premissas tenor l’alinea 1 n’èn betg pli ademplidas.[^215]
 
-<sup>3</sup> L’indemnisaziun mensila per ina inabilitad da gidar sasez d’in grad grev importa 80 pertschient, per ina inabilitad da gidar sasez d’in grad mesaun 50 pertschient e per ina inabilitad da gidar sasez d’in grad lev 20 pertschient da l’import minimal da la renta da vegliadetgna tenor l’artitgel 34 alinea 5.[^215]
+<sup>3</sup> L’indemnisaziun mensila per ina inabilitad da gidar sasez d’in grad grev importa 80 pertschient, per ina inabilitad da gidar sasez d’in grad mesaun 50 pertschient e per ina inabilitad da gidar sasez d’in grad lev 20 pertschient da l’import minimal da la renta da vegliadetgna tenor l’artitgel 34 alinea 5.[^216]
 
-<sup>4</sup> Sch’ina persuna dependenta d’agid ha retratg ina indemnisaziun a persunas dependentas d’agid da l’assicuranza d’invaliditad a la fin dal mais, en il qual ella cuntanscha la vegliadetgna da referenza, u fin il mument ch’ella retira anticipadamain in’entira renta, survegn ella vinavant l’indemnisaziun almain en la dimensiun vertenta.[^216]
+<sup>4</sup> Sch’ina persuna dependenta d’agid ha retratg ina indemnisaziun a persunas dependentas d’agid da l’assicuranza d’invaliditad a la fin dal mais, en il qual ella cuntanscha la vegliadetgna da referenza, u fin il mument ch’ella retira anticipadamain in’entira renta, survegn ella vinavant l’indemnisaziun almain en la dimensiun vertenta.[^217]
 
-<sup>4bis</sup> Il Cussegl federal po prevair ina prestaziun proporziunala a l’indemnisaziun a persunas dependentas d’agid da l’assicuranza cunter accidents, en cas che l’inabilitad da gidar sasez è d’attribuir mo per part ad in accident.[^217]
+<sup>4bis</sup> Il Cussegl federal po prevair ina prestaziun proporziunala a l’indemnisaziun a persunas dependentas d’agid da l’assicuranza cunter accidents, en cas che l’inabilitad da gidar sasez è d’attribuir mo per part ad in accident.[^218]
 
-<sup>5</sup> Per calcular l’inabilitad da gidar sasez èn applitgablas las disposiziuns da la LAI[^218] tenor il senn.[^219] La calculaziun da l’inabilitad da gidar sasez per mauns da las cassas da cumpensaziun è chaussa dals uffizis da l’assicuranza d’invaliditad[^220]. Il Cussegl federal po decretar prescripziuns cumplementaras.
+<sup>5</sup> Per calcular l’inabilitad da gidar sasez èn applitgablas las disposiziuns da la LAI[^219] tenor il senn.[^220] La calculaziun da l’inabilitad da gidar sasez per mauns da las cassas da cumpensaziun è chaussa dals uffizis da l’assicuranza d’invaliditad[^221]. Il Cussegl federal po decretar prescripziuns cumplementaras.
 
-###### Art. 43<sup>ter</sup>[^221] Contribuziun d’assistenza
+###### Art. 43<sup>ter</sup>[^222] Contribuziun d’assistenza
 
-Sch’ina persuna ha retratg ina contribuziun d’assistenza da l’assicuranza d’invaliditad a la fin dal mais, en il qual ella cuntanscha la vegliadetgna da referenza, u fin il mument ch’ella retira anticipadamain in’entira renta, survegn ella vinavant la contribuziun d’assistenza maximalmain en la dimensiun vertenta. Per il dretg e per la dimensiun valan ils artitgels 42<sup>quater</sup>–42<sup>octies</sup> LAI[^222] tenor il senn.
+Sch’ina persuna ha retratg ina contribuziun d’assistenza da l’assicuranza d’invaliditad a la fin dal mais, en il qual ella cuntanscha la vegliadetgna da referenza, u fin il mument ch’ella retira anticipadamain in’entira renta, survegn ella vinavant la contribuziun d’assistenza maximalmain en la dimensiun vertenta. Per il dretg e per la dimensiun valan ils artitgels 42<sup>quater</sup>–42<sup>octies</sup> LAI[^223] tenor il senn.
 
-###### Art. 43<sup>quater</sup>[^223] Meds auxiliars
+###### Art. 43<sup>quater</sup>[^224] Meds auxiliars
 
-<sup>1</sup> Il Cussegl federal fixescha, sut tge cundiziuns che persunas che retiran rentas da vegliadetgna u prestaziuns supplementaras, che han lur domicil e lur dimora ordinaria (art. 13 LPGA[^224]) en Svizra e che basegnan apparats chars per sa muventar, per stabilir contacts cun l’ambient u per garantir l’atgna independenza, han il dretg da meds auxiliars.[^225]
+<sup>1</sup> Il Cussegl federal fixescha, sut tge cundiziuns che persunas che retiran rentas da vegliadetgna u prestaziuns supplementaras, che han lur domicil e lur dimora ordinaria (art. 13 LPGA[^225]) en Svizra e che basegnan apparats chars per sa muventar, per stabilir contacts cun l’ambient u per garantir l’atgna independenza, han il dretg da meds auxiliars.[^226]
 
-<sup>2</sup> El fixescha, en tge cas che persunas che retiran rentas da vegliadetgna u prestaziuns supplementaras, che han lur domicil e lur dimora ordinaria en Svizra, han il dretg da meds auxiliars per exercitar in’activitad da gudogn u lur lavurs usitadas.[^226]
+<sup>2</sup> El fixescha, en tge cas che persunas che retiran rentas da vegliadetgna u prestaziuns supplementaras, che han lur domicil e lur dimora ordinaria en Svizra, han il dretg da meds auxiliars per exercitar in’activitad da gudogn u lur lavurs usitadas.[^227]
 
-<sup>3</sup> El designescha ils meds auxiliars che vegnan consegnads da l’assicuranza u per ils quals l’assicuranza conceda ina contribuziun als custs; el regla la consegna sco er la procedura e fixescha, tge prescripziuns da la LAI[^227] ch’èn applitgablas.
+<sup>3</sup> El designescha ils meds auxiliars che vegnan consegnads da l’assicuranza u per ils quals l’assicuranza conceda ina contribuziun als custs; el regla la consegna sco er la procedura e fixescha, tge prescripziuns da la LAI[^228] ch’èn applitgablas.
 
-### E.[^228] Differentas disposiziuns
+### E.[^229] Differentas disposiziuns
 
-###### Art. 43<sup>quinquies</sup>[^229] Surveglianza da l’equiliber finanzial
+###### Art. 43<sup>quinquies</sup>[^230] Surveglianza da l’equiliber finanzial
 
 Il Cussegl federal lascha examinar periodicamain, sch’il svilup finanzial da l’assicuranza è equilibrà, e suttametta il resultat da questa examinaziun a la Cumissiun federala per l’assicuranza per vegls, survivents ed invaliditad. Sche necessari propona el da midar la lescha.
 
-###### Art. 44[^230] Pajament da rentas e d’indemnisaziuns a persunas dependentas d’agid
+###### Art. 44[^231] Pajament da rentas e d’indemnisaziuns a persunas dependentas d’agid
 
 <sup>1</sup> Las rentas e las indemnisaziuns a persunas dependentas d’agid vegnan per regla assegnadas sin in conto da banca u da posta. Sin dumonda dal retschavider al pon ellas vegnir pajadas ora directamain. Il Cussegl federal regla la procedura.
 
-<sup>2</sup> Rentas, da las qualas l’import na surpassa betg 20 pertschient da la renta cumplaina minimala, vegnan pajadas ora – en divergenza da l’artitgel 19 alineas 1 e 3 LPGA[^231] – ina giada per onn. La persuna che ha il dretg da la renta po pretender il pajament mensil.[^232]
+<sup>2</sup> Rentas, da las qualas l’import na surpassa betg 20 pertschient da la renta cumplaina minimala, vegnan pajadas ora – en divergenza da l’artitgel 19 alineas 1 e 3 LPGA[^232] – ina giada per onn. La persuna che ha il dretg da la renta po pretender il pajament mensil.[^233]
 
-###### Art. 45[^233]
+###### Art. 45[^234]
 
-###### Art. 46[^234] Pajament posteriur da rentas e d’indemnisaziuns a persunas dependentas d’agid betg retratgas
+###### Art. 46[^235] Pajament posteriur da rentas e d’indemnisaziuns a persunas dependentas d’agid betg retratgas
 
-<sup>1</sup> Il dretg d’in pajament posteriur sa drizza tenor l’artitgel 24 alinea 1 LPGA[^235].
+<sup>1</sup> Il dretg d’in pajament posteriur sa drizza tenor l’artitgel 24 alinea 1 LPGA[^236].
 
 <sup>2</sup> Sch’ina persuna assicurada fa valair il dretg d’ina indemnisaziun a persunas dependentas d’agid pli che 12 mais suenter il cumenzament dal dretg, vegn pajada l’indemnisaziun – en divergenza da l’artitgel 24 alinea 1 LPGA – mo per ils 12 mais che precedan la dumonda. Pajaments posteriurs per periodas pli lungas vegnan concedids, sche la persuna assicurada na pudeva betg enconuscher ils fatgs che motiveschan il dretg da l’indemnisaziun e sch’ella inoltrescha sia dumonda entaifer 12 mais a partir dal mument ch’ella ha survegnì enconuschientscha da quests fatgs.
 
 <sup>3</sup> En divergenza da l’artitgel 24 alinea 1 LPGA po il Cussegl federal restrenscher u excluder il pajament posteriur da rentas ordinarias da vegliadetgna, per las qualas la suspensiun vegn en dumonda.
 
-###### Art. 47[^236]
+###### Art. 47[^237]
 
-###### Art. 48[^237]
+###### Art. 48[^238]
 
-###### Art. 48<sup>bis</sup>–48<sup>sexies</sup>[^238]
+###### Art. 48<sup>bis</sup>–48<sup>sexies</sup>[^239]
 
 ## Quart chapitel L’organisaziun
 
 ### A. Disposiziuns generalas
 
-###### Art. 49[^239] Princip
+###### Art. 49[^240] Princip
 
-L’assicuranza per vegls e survivents vegn exequida sut la surveglianza da la Confederaziun (art. 76 LPGA[^240]) tras ils patruns e tras ils lavurants sco er tras las cassas da cumpensaziun da las federaziuns, tras las cassas chantunalas da cumpensaziun, tras las cassas da cumpensaziun da la Confederaziun e tras in uffizi central da cumpensaziun (posts executivs).
+L’assicuranza per vegls e survivents vegn exequida sut la surveglianza da la Confederaziun (art. 76 LPGA[^241]) tras ils patruns e tras ils lavurants sco er tras las cassas da cumpensaziun da las federaziuns, tras las cassas chantunalas da cumpensaziun, tras las cassas da cumpensaziun da la Confederaziun e tras in uffizi central da cumpensaziun (posts executivs).
 
-###### Art. 49a[^241] Sistem d’infurmaziun e pretensiuns
+###### Art. 49a[^242] Sistem d’infurmaziun e pretensiuns
 
 <sup>1</sup> Ils posts executivs mainan sistems d’infurmaziun che pussibiliteschan il barat electronic d’infurmaziuns e l’elavuraziun da datas.
 
@@ -827,11 +867,11 @@ L’assicuranza per vegls e survivents vegn exequida sut la surveglianza da la C
 
 <sup>3</sup> Las organisaziuns spezialisadas dals posts executivs elavuran reglas per ademplir las pretensiuns tenor l’artitgel 72*a* alinea 2 litera b.
 
-###### Art. 49b[^242] Sistems d’infurmaziun per realisar cunvegnas internaziunalas[^243]
+###### Art. 49b[^243] Sistems d’infurmaziun per realisar cunvegnas internaziunalas[^244]
 
-Suenter avair tadlà ils posts pertutgads po il Cussegl federal obligar ils posts executivs d’utilisar sistems d’infurmaziun ch’èn vegnids sviluppads per ademplir las incumbensas tenor l’agiunta II da la Cunvegna dals 21 da zercladur 1999[^244] tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra circulaziun da persunas (Cunvegna davart la libra circulaziun) sco er autras cunvegnas internaziunalas davart la segirezza sociala.
+Suenter avair tadlà ils posts pertutgads po il Cussegl federal obligar ils posts executivs d’utilisar sistems d’infurmaziun ch’èn vegnids sviluppads per ademplir las incumbensas tenor l’agiunta II da la Cunvegna dals 21 da zercladur 1999[^245] tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra circulaziun da persunas (Cunvegna davart la libra circulaziun) sco er autras cunvegnas internaziunalas davart la segirezza sociala.
 
-###### Art. 49c[^245] Register da las prestaziuns currentas en daners
+###### Art. 49c[^246] Register da las prestaziuns currentas en daners
 
 <sup>1</sup>
 
@@ -850,7 +890,7 @@ En quest register inscriva el:
 
 <sup>3</sup> El annunzia ils mortoris e las midadas dal stadi civil a las cassas da cumpensaziun e metta a disposiziun las datas necessarias als posts tenor l’artitgel 50*b* alinea 1.
 
-###### Art. 49d[^246] Register da las persunas assicuradas
+###### Art. 49d[^247] Register da las persunas assicuradas
 
 <sup>1</sup>
 
@@ -869,7 +909,7 @@ En quest register inscriva el:
 
 <sup>3</sup> El metta a disposiziun las datas necessarias als posts tenor ils artitgels 50*b* alinea 1 e 153*c* alinea 1.
 
-###### Art. 49e[^247] Disposiziuns executivas per il register da las prestaziuns currentas en daners e per il register da las persunas assicuradas
+###### Art. 49e[^248] Disposiziuns executivas per il register da las prestaziuns currentas en daners e per il register da las persunas assicuradas
 
 Il Cussegl federal regla:
 
@@ -881,7 +921,7 @@ Il Cussegl federal regla:
 - f. la segirezza da las datas;
 - g. la participaziun dals assicuraders cunter accidents e da l’assicuranza militara als custs.
 
-###### Art. 49f[^248] Elavuraziun da datas persunalas
+###### Art. 49f[^249] Elavuraziun da datas persunalas
 
 <sup>1</sup>
 
@@ -897,40 +937,40 @@ Ils organs ch’èn incumbensads da realisar, da controllar u da survegliar la r
 
 <sup>2</sup> Per ademplir questas incumbensas èn els ultra da quai autorisads d’elavurar u da laschar elavurar datas persunalas, che permettan en spezial da giuditgar la sanadad, la grevezza da la suffrientscha fisica u psichica, ils basegns e la situaziun economica da la persuna assicurada.
 
-###### Art. 50[^249]
+###### Art. 50[^250]
 
-###### Art. 50a[^250] Communicaziun da datas
+###### Art. 50a[^251] Communicaziun da datas
 
 <sup>1</sup>
 
-Uschenavant che nagins interess privats predominants na s’opponan a quai, dastgan organs ch’èn incumbensads da realisar, da controllar u da survegliar la realisaziun da questa lescha, communitgar datas en divergenza da l’artitgel 33 LPGA[^251]:[^252]
+Uschenavant che nagins interess privats predominants na s’opponan a quai, dastgan organs ch’èn incumbensads da realisar, da controllar u da survegliar la realisaziun da questa lescha, communitgar datas en divergenza da l’artitgel 33 LPGA[^252]:[^253]
 
 - a. ad auters organs ch’èn incumbensads da realisar sco er da controllar u da survegliar la realisaziun da questa lescha, sche las datas èn necessarias per ademplir las incumbensas surdadas ad els tras questa lescha;
 - b. ad organs d’ina autra assicuranza sociala, sch’ina obligaziun da render enconuschentas questas datas resulta tras ina lescha federala en divergenza da l’artitgel 32 alinea 2 LPGA;
-- b<sup>bis</sup>.[^253] ad organs d’ina autra assicuranza sociala ed ad ulteriurs posts u instituziuns che han il dretg d’utilisar il numer da la AVS[^254], sche las datas èn necessarias per attribuir u per verifitgar quest numer;
-- b<sup>ter</sup>.[^255] als posts ch’èn incaricads cun la gestiun da la banca da datas centrala per la documentaziun publica dal stadi civil u cun la gestiun dal sistem d’infurmaziun per il sectur da persunas estras e d’asil, sche las datas èn necessarias per attribuir u per verifitgar quest numer;
-- c. als organs da la statistica federala, tenor la Lescha da statistica dals 9 d’october 1992[^256];
-- c<sup>bis</sup>.[^257] als registers chantunals da cancer ed al register da cancer d’uffants, tenor la Lescha federala dals 18 da mars 2016[^258] davart la registraziun da las malsognas da cancer;
+- b<sup>bis</sup>.[^254] ad organs d’ina autra assicuranza sociala ed ad ulteriurs posts u instituziuns che han il dretg d’utilisar il numer da la AVS[^255], sche las datas èn necessarias per attribuir u per verifitgar quest numer;
+- b<sup>ter</sup>.[^256] als posts ch’èn incaricads cun la gestiun da la banca da datas centrala per la documentaziun publica dal stadi civil u cun la gestiun dal sistem d’infurmaziun per il sectur da persunas estras e d’asil, sche las datas èn necessarias per attribuir u per verifitgar quest numer;
+- c. als organs da la statistica federala, tenor la Lescha da statistica dals 9 d’october 1992[^257];
+- c<sup>bis</sup>.[^258] als registers chantunals da cancer ed al register da cancer d’uffants, tenor la Lescha federala dals 18 da mars 2016[^259] davart la registraziun da las malsognas da cancer;
 - d. a las autoritads d’inquisiziun penala, sche la denunzia u l’impediment d’in crim pretenda da communitgar las datas;
-- [tab] d<sup>bis</sup>.[^259] al Servetsch d’infurmaziun da la Confederaziun (SIC) u als organs da segirezza dals chantuns per mauns dal SIC, sch’igl è avant maun ina smanatscha concreta per la segirezza interna u externa tenor l’artitgel 19 alinea 2 da la Lescha federala dals 25 da settember 2015[^260] davart il servetsch d’infurmaziun;
+- d<sup>bis</sup>.[^260] al Servetsch d’infurmaziun da la Confederaziun (SIC) u als organs da segirezza dals chantuns per mauns dal SIC, sch’igl è avant maun ina smanatscha concreta per la segirezza interna u externa tenor l’artitgel 19 alinea 2 da la Lescha federala dals 25 da settember 2015[^261] davart il servetsch d’infurmaziun;
 - e.
   en il cas singul e sin ina dumonda motivada en scrit:
   - 1. ad autoritads d’agid social, sche las datas èn necessarias per determinar, midar u pretender enavos prestaziuns respectivamain per impedir retratgas betg giustifitgadas,
   - 2. a dretgiras civilas, sche las datas èn necessarias per giuditgar ina dispita da dretg da famiglia u d’ierta,
   - 3. a dretgiras penalas ed ad autoritads d’inquisiziun penala, sche las datas èn necessarias per sclerir in crim u in delict,
-  - 4. ad uffizis da scussiun, tenor ils artitgels 91, 163 e 222 da la Lescha federala dals 11 d’avrigl 1889[^261] davart scussiun e concurs,
+  - 4. ad uffizis da scussiun, tenor ils artitgels 91, 163 e 222 da la Lescha federala dals 11 d’avrigl 1889[^262] davart scussiun e concurs,
   - 5. ad autoritads da taglia, sche las datas èn necessarias per applitgar las leschas da taglia,
-  - 6.[^262] a las autoritads per la protecziun d’uffants e da creschids tenor l’artitgel 448 alinea 4 CCS[^263],
-  - 7.[^264] ...
-  - 8.[^265] a las autoritads da migraziun tenor l’artitgel 97 alinea 1 da la Lescha federala dals 16 da december 2005[^266] davart las persunas estras e l’integraziun.[^267]
+  - 6.[^263] a las autoritads per la protecziun d’uffants e da creschids tenor l’artitgel 448 alinea 4 CCS[^264],
+  - 7.[^265] ...
+  - 8.[^266] a las autoritads da migraziun tenor l’artitgel 97 alinea 1 da la Lescha federala dals 16 da december 2005[^267] davart las persunas estras e l’integraziun.[^268]
 
-<sup>2</sup> Las datas ch’èn necessarias per cumbatter la lavur illegala dastgan vegnir communitgadas da las autoritads federalas, chantunalas e communalas pertutgadas sin fundament dals artitgels 11 e 12 da la Lescha federala dals 17 da zercladur 2005[^268] davart la lavur illegala.[^269]
+<sup>2</sup> Las datas ch’èn necessarias per cumbatter la lavur illegala dastgan vegnir communitgadas da las autoritads federalas, chantunalas e communalas pertutgadas sin fundament dals artitgels 11 e 12 da la Lescha federala dals 17 da zercladur 2005[^269] davart la lavur illegala.[^270]
 
-<sup>3</sup> Las datas ch’èn d’in interess general e che sa refereschan a l’applicaziun da questa lescha, dastgan vegnir publitgadas en divergenza da l’artitgel 33 LPGA. L’anonimitad da las persunas assicuradas sto restar garantida.[^270]
+<sup>3</sup> Las datas ch’èn d’in interess general e che sa refereschan a l’applicaziun da questa lescha, dastgan vegnir publitgadas en divergenza da l’artitgel 33 LPGA. L’anonimitad da las persunas assicuradas sto restar garantida.[^271]
 
 <sup>4</sup>
 
-En ils ulteriurs cas dastgan datas vegnir communitgadas a terzas persunas – en divergenza da l’artitgel 33 LPGA – sco suonda:[^271]
+En ils ulteriurs cas dastgan datas vegnir communitgadas a terzas persunas – en divergenza da l’artitgel 33 LPGA – sco suonda:[^272]
 
 - a. datas che na sa refereschan betg a persunas, sche la communicaziun correspunda ad in interess predominant;
 - b. datas persunalas, sche la persuna pertutgada ha dà ses consentiment en scrit en il cas singul u, sch’i n’è betg pussaivel d’obtegnair il consentiment, sch’i dastga vegnir premess tenor las circumstanzas che lur communicaziun saja en l’interess da la persuna assicurada.
@@ -941,63 +981,63 @@ En ils ulteriurs cas dastgan datas vegnir communitgadas a terzas persunas – en
 
 <sup>7</sup> Per regla vegnan las datas communitgadas en scrit e gratuitamain. Il Cussegl federal po prevair l’incassament d’ina taxa, sch’i ston vegnir fatgas lavurs che dovran spezialmain bler temp.
 
-###### Art. 50b[^272] Procedura d’invista
+###### Art. 50b[^273] Procedura d’invista
 
 <sup>1</sup>
 
-Il register da las prestaziuns currentas en daners (art. 49*c*) sco er il register da las persunas assicuradas (art. 49*d*) èn accessibels als suandants posts tras ina procedura d’invista:[^273]
+Il register da las prestaziuns currentas en daners (art. 49*c*) sco er il register da las persunas assicuradas (art. 49*d*) èn accessibels als suandants posts tras ina procedura d’invista:[^274]
 
-- a. a l’Uffizi central da la 2. pitga, en il rom da l’artitgel 24*d* da la Lescha dals 17 da december 1993[^274] davart la libra circulaziun;
-- b.[^275] a las cassas da cumpensaziun, a las filialas ch’ellas han inditgà, als uffizis da la AI ed a l’uffizi federal cumpetent, per las datas ch’els dovran per ademplir las incumbensas attribuidas ad els tenor questa lescha e tenor la LAI[^276];
-- c.[^277] als assicuraders cunter accidents tenor la Lescha federala dals 20 da mars 1981[^278] davart l’assicuranza d’accidents, per examinar ils dretgs da las persunas che retiran rentas currentas;
-- d.[^279] a l’assicuranza militara, per examinar ils dretgs da las persunas che retiran rentas currentas;
-- e.[^280] als posts executivs ch’èn cumpetents per las prestaziuns supplementaras.
+- a. a l’Uffizi central da la 2. pitga, en il rom da l’artitgel 24*d* da la Lescha dals 17 da december 1993[^275] davart la libra circulaziun;
+- b.[^276] a las cassas da cumpensaziun, a las filialas ch’ellas han inditgà, als uffizis da la AI ed a l’uffizi federal cumpetent, per las datas ch’els dovran per ademplir las incumbensas attribuidas ad els tenor questa lescha e tenor la LAI[^277];
+- c.[^278] als assicuraders cunter accidents tenor la Lescha federala dals 20 da mars 1981[^279] davart l’assicuranza d’accidents, per examinar ils dretgs da las persunas che retiran rentas currentas;
+- d.[^280] a l’assicuranza militara, per examinar ils dretgs da las persunas che retiran rentas currentas;
+- e.[^281] als posts executivs ch’èn cumpetents per las prestaziuns supplementaras.
 
-<sup>2</sup> …[^281]
+<sup>2</sup> …[^282]
 
-###### Art. 50c[^282] Numer da la AVS
+###### Art. 50c[^283] Numer da la AVS
 
 <sup>1</sup>
 
 In numer da la AVS vegn attribuì a mintga persuna che:
 
-- a. ha ses domicil u sia dimora ordinaria (art. 13 LPGA[^283]) en Svizra;
+- a. ha ses domicil u sia dimora ordinaria (art. 13 LPGA[^284]) en Svizra;
 - b. abita a l’exteriur e retira u dumonda contribuziuns u prestaziuns.
 
 <sup>2</sup>
 
-In numer da la AVS vegn ultra da quai attribuì ad ina persuna, sche quai è necessari:[^284]
+In numer da la AVS vegn ultra da quai attribuì ad ina persuna, sche quai è necessari:[^285]
 
 - a. per realisar la AVS; u
-- b.[^285] per il contact cun in post u cun ina instituziun che ha il dretg d’utilisar sistematicamain il numer ordaifer la AVS.
+- b.[^286] per il contact cun in post u cun ina instituziun che ha il dretg d’utilisar sistematicamain il numer ordaifer la AVS.
 
 <sup>3</sup> La cumposiziun dal numer da la AVS na dastga betg pussibilitar da trair conclusiuns a la persuna, a la quala il numer vegn attribuì.
 
-###### Art. 50d–50g[^286]
+###### Art. 50d–50g[^287]
 
 ### B. Ils patruns
 
 ###### Art. 51 Incumbensas
 
-<sup>1</sup> Ils patruns ston deducir la contribuziun dal lavurant da mintga salari en il senn da l’artitgel 5 alinea 2.[^287]
+<sup>1</sup> Ils patruns ston deducir la contribuziun dal lavurant da mintga salari en il senn da l’artitgel 5 alinea 2.[^288]
 
-<sup>2</sup> …[^288] [^289]
+<sup>2</sup> …[^289] [^290]
 
-<sup>3</sup> Sin basa da documents d’identitad uffizials ston ils patruns examinar las indicaziuns ch’ils lavurants han fatg en la dumonda da survegnir in certificat d’assicuranza. Els quintan giu periodicamain cun la cassa da cumpensaziun las contribuziuns deducidas e las contribuziuns ch’els debiteschan sezs sco er las rentas e las indemnisaziuns a persunas dependentas d’agid ch’els han pajà ora, e fan las indicaziuns necessarias per manar ils contos individuals dals lavurants.[^290]
+<sup>3</sup> Sin basa da documents d’identitad uffizials ston ils patruns examinar las indicaziuns ch’ils lavurants han fatg en la dumonda da survegnir in certificat d’assicuranza. Els quintan giu periodicamain cun la cassa da cumpensaziun las contribuziuns deducidas e las contribuziuns ch’els debiteschan sezs sco er las rentas e las indemnisaziuns a persunas dependentas d’agid ch’els han pajà ora, e fan las indicaziuns necessarias per manar ils contos individuals dals lavurants.[^291]
 
 <sup>4</sup> Il Cussegl federal po delegar als patruns ulteriuras incumbensas en connex cun l’incassament da las contribuziuns u cun il pajament da las rentas.
 
-###### Art. 52[^291] Responsabladad
+###### Art. 52[^292] Responsabladad
 
 <sup>1</sup> Sch’in patrun chaschuna – intenziunadamain u per greva negligientscha – in donn a l’assicuranza cun betg observar prescripziuns, sto el reparar quest donn.
 
-<sup>2</sup> Sch’il patrun è ina persuna giuridica, stattan buns subsidiarmain ils commembers da l’administraziun e tut las persunas ch’èn incumbensadas cun la gestiun u cun la liquidaziun. Sche pliras persunas èn responsablas per il medem donn, stattan ellas bunas per tut il donn en moda solidarica.[^292]
+<sup>2</sup> Sch’il patrun è ina persuna giuridica, stattan buns subsidiarmain ils commembers da l’administraziun e tut las persunas ch’èn incumbensadas cun la gestiun u cun la liquidaziun. Sche pliras persunas èn responsablas per il medem donn, stattan ellas bunas per tut il donn en moda solidarica.[^293]
 
-<sup>3</sup> Il dretg d’indemnisaziun surannescha tenor las disposiziuns dal Dretg d’obligaziuns[^293] davart ils acts illegals.[^294]
+<sup>3</sup> Il dretg d’indemnisaziun surannescha tenor las disposiziuns dal Dretg d’obligaziuns[^294] davart ils acts illegals.[^295]
 
-<sup>4</sup> La cassa da cumpensaziun cumpetenta fa valair l’indemnisaziun cun decretar ina disposiziun.[^295]
+<sup>4</sup> La cassa da cumpensaziun cumpetenta fa valair l’indemnisaziun cun decretar ina disposiziun.[^296]
 
-<sup>5</sup> En divergenza da l’artitgel 58 alinea 1 LPGA[^296] è cumpetenta en cas da recurs la dretgira d’assicuranzas dal chantun, en il qual il patrun ha ses domicil.
+<sup>5</sup> En divergenza da l’artitgel 58 alinea 1 LPGA[^297] è cumpetenta en cas da recurs la dretgira d’assicuranzas dal chantun, en il qual il patrun ha ses domicil.
 
 <sup>6</sup> La responsabladad tenor l’artitgel 78 LPGA è exclusa.
 
@@ -1005,24 +1045,24 @@ In numer da la AVS vegn ultra da quai attribuì ad ina persuna, sche quai è nec
 
 #### I. Las cassas da cumpensaziun da las federaziuns
 
-###### Art. 53[^297] 1. Premissas<br>a. Constituziun da cassas da cumpensaziun dals patruns[^298]
+###### Art. 53[^298] 1. Premissas<br>a. Constituziun da cassas da cumpensaziun dals patruns[^299]
 
 <sup>1</sup>
 
-La cumpetenza da constituir cassas da cumpensaziun per lur federaziuns han ina u pliras federaziuns professiunalas svizras sco er ina u pliras federaziuns interprofessiunalas svizras u regiunalas da patruns u da persunas cun activitad da gudogn independenta, sche:[^299]
+La cumpetenza da constituir cassas da cumpensaziun per lur federaziuns han ina u pliras federaziuns professiunalas svizras sco er ina u pliras federaziuns interprofessiunalas svizras u regiunalas da patruns u da persunas cun activitad da gudogn independenta, sche:[^300]
 
-- a.[^300] igl è da supponer – sin basa dal dumber e da la cumposiziun dals commembers da la federaziun – che la cassa da cumpensaziun ch’è da constituir, cumpiglia almain 2000 patruns respectivamain persunas cun activitad da gudogn independenta u ch’ella vegnia ad incassar contribuziuns d’almain 50 milliuns francs per onn;
+- a.[^301] igl è da supponer – sin basa dal dumber e da la cumposiziun dals commembers da la federaziun – che la cassa da cumpensaziun ch’è da constituir, cumpiglia almain 2000 patruns respectivamain persunas cun activitad da gudogn independenta u ch’ella vegnia ad incassar contribuziuns d’almain 50 milliuns francs per onn;
 - b. il conclus per constituir ina cassa da cumpensaziun è vegnì prendì da l’organ da la federaziun ch’è cumpetent per midar ils statuts cun ina maioritad da trais quarts da las vuschs consegnadas, e documentà publicamain.
 
-<sup>1bis</sup> Las cassas da cumpensaziun da las federaziuns ston vegnir constituidas sco instituts autonoms da dretg public.[^301]
+<sup>1bis</sup> Las cassas da cumpensaziun da las federaziuns ston vegnir constituidas sco instituts autonoms da dretg public.[^302]
 
 <sup>2</sup> Sche pliras da las federaziuns numnadas en l’alinea 1 constitueschan cuminaivlamain ina cassa da cumpensaziun u sch’ina tala federaziun vul sa participar a la gestiun d’ina cassa da cumpensaziun existenta, ha mintga federaziun da prender ina decisiun tenor l’alinea 1 litera b davart la gestiun cuminaivla da la cassa.
 
-###### Art. 54[^302] b. …
+###### Art. 54[^303] b. …
 
 ###### Art. 55 2. Prestaziun d’ina garanzia
 
-<sup>1</sup> Federaziuns che vulan constituir ina cassa da cumpensaziun, ston prestar ina garanzia per cuvrir eventuals donns, per ils quals ellas ston star bunas tenor l’artitgel 78 LPGA[^303] e tenor l’artitgel 70 da questa lescha.[^304]
+<sup>1</sup> Federaziuns che vulan constituir ina cassa da cumpensaziun, ston prestar ina garanzia per cuvrir eventuals donns, per ils quals ellas ston star bunas tenor l’artitgel 78 LPGA[^304] e tenor l’artitgel 70 da questa lescha.[^305]
 
 <sup>2</sup>
 
@@ -1032,7 +1072,7 @@ La garanzia sto vegnir prestada tenor libra decisiun da las federaziuns:
 - b. cun impegnar vaglias svizras;
 - c. cun preschentar in’obligaziun da garanzia.
 
-<sup>3</sup> La garanzia sto vegnir prestada en l’autezza d’in dudeschavel da la summa da las contribuziuns che la cassa da cumpensaziun vegn probablamain ad incassar durant l’onn; ella sto dentant importar almain 200 000 francs e na dastga betg surpassar 500 000 francs. Sche la summa da contribuziun effectiva divergescha per dapli che 10 pertschient da la summa stimada, sto la garanzia vegnir adattada correspundentamain.[^305]
+<sup>3</sup> La garanzia sto vegnir prestada en l’autezza d’in dudeschavel da la summa da las contribuziuns che la cassa da cumpensaziun vegn probablamain ad incassar durant l’onn; ella sto dentant importar almain 200 000 francs e na dastga betg surpassar 500 000 francs. Sche la summa da contribuziun effectiva divergescha per dapli che 10 pertschient da la summa stimada, sto la garanzia vegnir adattada correspundentamain.[^306]
 
 <sup>4</sup> Il Cussegl federal decretescha las prescripziuns detagliadas davart la prestaziun da la garanzia.
 
@@ -1058,16 +1098,16 @@ Il reglament sto cuntegnair disposiziuns davart:
 - d. l’organisaziun interna da la cassa;
 - e. la constituziun da filialas sco er las incumbensas e las cumpetenzas da quellas;
 - f. ils princips per incassar las contribuziuns als custs d’administraziun;
-- g.[^306] la controlla dals patruns;
-- h.[^307] en cas da pliras federaziuns fundaturas, lur participaziun a la prestaziun da la garanzia tenor l’artitgel 55 e la regulaziun dal regress en cas che la garanzia stuess vegnir prestada tenor l’artitgel 78 LPGA[^308] e tenor l’artitgel 70 da questa lescha.
+- g.[^307] la controlla dals patruns;
+- h.[^308] en cas da pliras federaziuns fundaturas, lur participaziun a la prestaziun da la garanzia tenor l’artitgel 55 e la regulaziun dal regress en cas che la garanzia stuess vegnir prestada tenor l’artitgel 78 LPGA[^309] e tenor l’artitgel 70 da questa lescha.
 
 ###### Art. 58 Organisaziun<br>1. La suprastanza da la cassa
 
 <sup>1</sup> L’organ suprem d’ina cassa da cumpensaziun d’ina federaziun è la suprastanza da la cassa.
 
-<sup>2</sup> La suprastanza da la cassa sa cumpona da represchentants da las federaziuns fundaturas ed eventualmain da represchentants da las organisaziuns da lavurants, uschenavant che almain 10 pertschient dals lavurants registrads tar la cassa da cumpensaziun fan part da questas organisaziuns. Il president sco er la maioritad dals commembers da la suprastanza vegnan tschernids da las federaziuns fundaturas, ils ulteriurs commembers, però almain in terz, da las organisaziuns da lavurants ch’èn participadas, e quai a norma dal dumber da lavurants ch’èn registrads tar la cassa da cumpensaziun e che vegnan represchentads da talas organisaziuns. Sco commembers da la suprastanza dastgan vegnir elegidas mo persunas ch’èn attribuidas a la cassa da cumpensaziun sco persunas assicuradas u sco patruns.[^309]
+<sup>2</sup> La suprastanza da la cassa sa cumpona da represchentants da las federaziuns fundaturas ed eventualmain da represchentants da las organisaziuns da lavurants, uschenavant che almain 10 pertschient dals lavurants registrads tar la cassa da cumpensaziun fan part da questas organisaziuns. Il president sco er la maioritad dals commembers da la suprastanza vegnan tschernids da las federaziuns fundaturas, ils ulteriurs commembers, però almain in terz, da las organisaziuns da lavurants ch’èn participadas, e quai a norma dal dumber da lavurants ch’èn registrads tar la cassa da cumpensaziun e che vegnan represchentads da talas organisaziuns. Sco commembers da la suprastanza dastgan vegnir elegidas mo persunas ch’èn attribuidas a la cassa da cumpensaziun sco persunas assicuradas u sco patruns.[^310]
 
-<sup>3</sup> …[^310]
+<sup>3</sup> …[^311]
 
 <sup>4</sup>
 
@@ -1075,14 +1115,14 @@ La suprastanza da la cassa ha las suandantas incumbensas:
 
 - a. organisar internamain la cassa;
 - b. nominar il manader da la cassa;
-- b<sup>bis</sup>.[^311] eleger il post da revisiun;
+- b<sup>bis</sup>.[^312] eleger il post da revisiun;
 - c. fixar las contribuziuns als custs d’administraziun;
 - d. ordinar las revisiuns da la cassa e las controllas dals patruns;
-- e.[^312] approvar il quint annual ed il rapport da gestiun.
+- e.[^313] approvar il quint annual ed il rapport da gestiun.
 
-…[^313]
+…[^314]
 
-<sup>5</sup> Il reglament po surdar ulteriuras incumbensas e cumpetenzas a la suprastanza da la cassa.[^314]
+<sup>5</sup> Il reglament po surdar ulteriuras incumbensas e cumpetenzas a la suprastanza da la cassa.[^315]
 
 ###### Art. 59 2. Il manader da la cassa
 
@@ -1094,42 +1134,42 @@ La suprastanza da la cassa ha las suandantas incumbensas:
 
 <sup>1</sup> Il conclus davart la dissoluziun d’ina cassa da cumpensaziun d’ina federaziun sto vegnir prendì da l’organ da la federaziun ch’è cumpetent per la midada dals statuts cun ina maioritad da trais quarts da las vuschs consegnadas, sto vegnir laschà documentar publicamain e sto vegnir communitgà immediatamain al Cussegl federal. Il Cussegl federal fixescha alura il termin da la dissoluziun.
 
-<sup>1bis</sup> Las cassas da cumpensaziun da las federaziuns furman reservas che permettan da cuvrir ils custs che resultan d’ina dissoluziun.[^315]
+<sup>1bis</sup> Las cassas da cumpensaziun da las federaziuns furman reservas che permettan da cuvrir ils custs che resultan d’ina dissoluziun.[^316]
 
-<sup>1ter</sup> En cas che la cassa da cumpensaziun d’ina federaziun vegn dissolvida, po il Cussegl federal obligar ina u pliras autras cassas da cumpensaziun da federaziuns da surpigliar tuttas u ina part da las persunas assicuradas e da las persunas che retiran ina renta, sch’i n’è betg pussaivel da chattar in’autra soluziun. La cassa che surpiglia las persunas assicuradas e las persunas che retiran rentas, vegn indemnisada commensuradamain per quai. L’indemnisaziun va a quint da la cassa dissolvida, subsidiarmain a quint da las federaziuns che avevan fundà la cassa.[^316]
+<sup>1ter</sup> En cas che la cassa da cumpensaziun d’ina federaziun vegn dissolvida, po il Cussegl federal obligar ina u pliras autras cassas da cumpensaziun da federaziuns da surpigliar tuttas u ina part da las persunas assicuradas e da las persunas che retiran ina renta, sch’i n’è betg pussaivel da chattar in’autra soluziun. La cassa che surpiglia las persunas assicuradas e las persunas che retiran rentas, vegn indemnisada commensuradamain per quai. L’indemnisaziun va a quint da la cassa dissolvida, subsidiarmain a quint da las federaziuns che avevan fundà la cassa.[^317]
 
-<sup>2</sup> Sch’ina da las premissas numnadas en ils artitgels 53 e 55 n’è betg ademplida per in temp pli lung u sch’ils organs d’ina cassa da cumpensaziun han violà repetidamain en greva moda lur obligaziuns, vegn la cassa da cumpensaziun dissolvida dal Cussegl federal. Sche cassas da cumpensaziun constituidas avant il 1. da schaner 1973 na cuntanschan betg la summa minimala da contribuziuns, vegnan ellas dissolvidas mo, sch’ellas incasseschan contribuziuns da main che 1 milliun francs per onn. Per las cassas da cumpensaziun constituidas dapi il 1. da schaner 1973 fin a l’entrada en vigur da questa disposiziun vala ina limita da 10 milliuns francs.[^317]
+<sup>2</sup> Sch’ina da las premissas numnadas en ils artitgels 53 e 55 n’è betg ademplida per in temp pli lung u sch’ils organs d’ina cassa da cumpensaziun han violà repetidamain en greva moda lur obligaziuns, vegn la cassa da cumpensaziun dissolvida dal Cussegl federal. Sche cassas da cumpensaziun constituidas avant il 1. da schaner 1973 na cuntanschan betg la summa minimala da contribuziuns, vegnan ellas dissolvidas mo, sch’ellas incasseschan contribuziuns da main che 1 milliun francs per onn. Per las cassas da cumpensaziun constituidas dapi il 1. da schaner 1973 fin a l’entrada en vigur da questa disposiziun vala ina limita da 10 milliuns francs.[^318]
 
-<sup>3</sup> Il Cussegl federal decretescha las prescripziuns detagliadas davart las reservas, davart l’autezza da talas sco er davart la dissoluziun da cassas da cumpensaziun da federaziuns.[^318]
+<sup>3</sup> Il Cussegl federal decretescha las prescripziuns detagliadas davart las reservas, davart l’autezza da talas sco er davart la dissoluziun da cassas da cumpensaziun da federaziuns.[^319]
 
 #### II. Las cassas da cumpensaziun chantunalas
 
 ###### Art. 61 Decrets chantunals
 
-<sup>1</sup> Mintga chantun constituescha, tras in decret, ina cassa da cumpensaziun chantunala sco institut chantunal autonom da dretg public. Resalvà resta l’alinea 1<sup>bis</sup>.[^319]
+<sup>1</sup> Mintga chantun constituescha, tras in decret, ina cassa da cumpensaziun chantunala sco institut chantunal autonom da dretg public. Resalvà resta l’alinea 1<sup>bis</sup>.[^320]
 
-<sup>1bis</sup> La cassa da cumpensaziun chantunala po far part d’in institut chantunal d’assicuranza sociala, sche quel è concepì sco institut chantunal autonom da dretg public e sch’el dispona d’ina cumissiun administrativa independenta dal chantun.[^320]
+<sup>1bis</sup> La cassa da cumpensaziun chantunala po esser affiliada ad in institut chantunal d’assicuranza sociala, sche quel è concepì sco institut chantunal autonom da dretg public e dispona d’ina cumissiun administrativa independenta dal chantun.[^321]
 
 <sup>2</sup>
 
-Il decret chantunal sto vegnir approvà da la Confederaziun[^321] e sto cuntegnair disposiziuns davart:
+Il decret chantunal sto vegnir approvà da la Confederaziun[^322] e sto cuntegnair disposiziuns davart:
 
 - a. las incumbensas e las cumpetenzas dal manader da la cassa;
 - b. l’organisaziun interna da la cassa;
-- c.[^322] …
+- c.[^323] …
 - d. ils princips per incassar las contribuziuns als custs d’administraziun;
-- d<sup>bis</sup>.[^323] l’elecziun dal post da revisiun;
-- e.[^324] la controlla dals patruns;
-- f.[^325] l’approvaziun dal quint annual e dal rapport da gestiun da la cassa da cumpensaziun;
-- g.[^326] l’instituziun da la cumissiun administrativa e sia grondezza, sia cumposiziun e sias cumpetenzas.
+- d<sup>bis</sup>.[^324] l’elecziun dal post da revisiun;
+- e.[^325] la controlla dals patruns;
+- f.[^326] l’approvaziun dal quint annual e dal rapport da gestiun da la cassa da cumpensaziun;
+- g.[^327] l’instituziun da la cumissiun administrativa e sia grondezza, sia cumposiziun e sias cumpetenzas.
 
 #### III. Las cassas da cumpensaziun da la Confederaziun
 
-###### Art. 62[^327] Constituziun ed incumbensas
+###### Art. 62[^328] Constituziun ed incumbensas
 
 <sup>1</sup> Il Cussegl federal constituescha ina cassa da cumpensaziun per il persunal da l’administraziun federala e dals instituts federals.
 
-<sup>2</sup> El constituescha ina cassa da cumpensaziun che exequescha l’assicuranza facultativa, che ademplescha las incumbensas che vegnan attribuidas ad ella tras cunvegnas internaziunalas e che paja prestaziuns a persunas a l’exteriur. Plinavant surpiglia la cassa da cumpensaziun ils students assicurads tenor l’artitgel 1*a* alinea 3 litera b.[^328] [^329]
+<sup>2</sup> El constituescha ina cassa da cumpensaziun che exequescha l’assicuranza facultativa, che ademplescha las incumbensas che vegnan attribuidas ad ella tras cunvegnas internaziunalas e che paja prestaziuns a persunas a l’exteriur. Plinavant surpiglia la cassa da cumpensaziun ils students assicurads tenor l’artitgel 1*a* alinea 3 litera b.[^329] [^330]
 
 #### IV. Prescripziuns cuminaivlas
 
@@ -1137,25 +1177,25 @@ Il decret chantunal sto vegnir approvà da la Confederaziun[^321] e sto cuntegna
 
 <sup>1</sup>
 
-Las cassas da cumpensaziun han en spezial las suandantas incumbensas:[^330]
+Las cassas da cumpensaziun han en spezial las suandantas incumbensas:[^331]
 
 - a. fixar, reducir u relaschar las contribuziuns;
-- b. fixar las rentas e las indemnisaziuns a persunas dependentas d’agid[^331];
-- c.[^332] incassar las contribuziuns sco er pajar las rentas e las indemnisaziuns a persunas dependentas d’agid;
-- d. far il rendaquint davart las contribuziuns incassadas e davart las rentas e las indemnisaziuns a persunas dependentas d’agid[^333] pajadas ora, d’ina vart cun las persunas affiliadas (patruns, persunas cun activitad da gudogn independenta e persunas senza activitad da gudogn) e da l’autra vart cun l’Uffizi central da cumpensaziun;
+- b. fixar las rentas e las indemnisaziuns a persunas dependentas d’agid[^332];
+- c.[^333] incassar las contribuziuns sco er pajar las rentas e las indemnisaziuns a persunas dependentas d’agid;
+- d. far il rendaquint davart las contribuziuns incassadas e davart las rentas e las indemnisaziuns a persunas dependentas d’agid[^334] pajadas ora, d’ina vart cun las persunas affiliadas (patruns, persunas cun activitad da gudogn independenta e persunas senza activitad da gudogn) e da l’autra vart cun l’Uffizi central da cumpensaziun;
 - e. decretar disposiziuns da taxaziun ed exequir la procedura d’admoniziun e d’execuziun;
-- f. manar ils contos individuals[^334];
+- f. manar ils contos individuals[^335];
 - g. incassar las contribuziuns als custs d’administraziun.
 
 <sup>2</sup> Las cassas da cumpensaziun chantunalas han ultra da quai l’incumbensa da controllar, che tut las persunas obligadas da pajar contribuziuns sajan registradas.
 
-<sup>3</sup> Il Cussegl federal po surdar a las cassas da cumpensaziun ulteriuras incumbensas en il rom da questa lescha.[^335] El regla la collavuraziun tranter las cassas da cumpensaziun e l’Uffizi central da cumpensaziun.[^336]
+<sup>3</sup> Il Cussegl federal po surdar a las cassas da cumpensaziun ulteriuras incumbensas en il rom da questa lescha.[^336] El regla la collavuraziun tranter las cassas da cumpensaziun e l’Uffizi central da cumpensaziun.[^337]
 
-<sup>4</sup> …[^337]
+<sup>4</sup> …[^338]
 
-<sup>5</sup> …[^338]
+<sup>5</sup> …[^339]
 
-###### Art. 63a[^339] Delegaziun d’ulteriuras incumbensas a la cassa da cumpensaziun
+###### Art. 63a[^340] Delegaziun d’ulteriuras incumbensas a la cassa da cumpensaziun
 
 <sup>1</sup> La Confederaziun e, cun approvaziun dal Cussegl federal, ils chantuns e las federaziuns fundaturas pon delegar ulteriuras incumbensas a las cassas da cumpensaziun. L’approvaziun po vegnir suttamessa a cundiziuns ed a pretensiuns.
 
@@ -1165,33 +1205,33 @@ Las cassas da cumpensaziun han en spezial las suandantas incumbensas:[^330]
 
 <sup>4</sup> Per l’execuziun da las incumbensas delegadas da la Confederaziun èn las cassas da cumpensaziun suttamessas unicamain a las instrucziuns da l’autoritad da surveglianza tenor l’artitgel 72.
 
-###### Art. 63b[^340] Delegaziun d’incumbensas da la cassa a terzas persunas
+###### Art. 63b[^341] Delegaziun d’incumbensas da la cassa a terzas persunas
 
 <sup>1</sup> Cun l’approvaziun dal Cussegl federal pon las cassas da cumpensaziun delegar tschertas incumbensas en il senn dals artitgels 63 alinea 1 e 63*a* alinea 1 a terzas persunas. L’approvaziun po vegnir suttamessa a cundiziuns ed a pretensiuns.
 
-<sup>2</sup> Las terzas persunas incumbensadas e lur persunal ston observar las prescripziuns da questa lescha, en spezial las disposiziuns davart l’elavuraziun e la communicaziun da datas. Per las incumbensas da la cassa ch’els exequeschan èn els suttamess a l’obligaziun da discreziun tenor l’artitgel 33 LPGA[^341].
+<sup>2</sup> Las terzas persunas incumbensadas e lur persunal ston observar las prescripziuns da questa lescha, en spezial las disposiziuns davart l’elavuraziun e la communicaziun da datas. Per las incumbensas da la cassa ch’els exequeschan èn els suttamess a l’obligaziun da discreziun tenor l’artitgel 33 LPGA[^342].
 
 <sup>3</sup> La responsabladad tenor l’artitgel 78 LPGA e tenor l’artitgel 70 da questa lescha per incumbensas che las cassas han delegà a terzas persunas, resta tar las federaziuns fundaturas u tar ils chantuns.
 
-###### Art. 64 Appartegnientscha a las cassas ed obligaziun d’annunzia[^342]
+###### Art. 64 Appartegnientscha a las cassas ed obligaziun d’annunzia[^343]
 
 <sup>1</sup> A las cassas da cumpensaziun da las federaziuns vegnan affiliads tut ils patruns e tut las persunas cun activitad da gudogn independenta che fan part d’ina federaziun fundatura. Ils patruns u las persunas cun activitad da gudogn independenta che fan part tant d’ina federaziun professiunala sco er d’ina federaziun interprofessiunala vegnan affiliads tenor libra tscherna a la cassa da cumpensaziun d’ina da questas duas federaziuns.
 
 <sup>2</sup> A las cassas da cumpensaziun chantunalas vegnan affiliads tut ils patruns e tut las persunas cun activitad da gudogn independenta che na fan betg part d’ina federaziun fundatura d’ina cassa da cumpensaziun da las federaziuns, plinavant las persunas senza activitad da gudogn ed ils lavurants assicurads da patruns che n’èn betg obligads da pajar contribuziuns.
 
-<sup>2bis</sup> Las persunas assicuradas che smettan lur activitad da gudogn avant la cumplenida da la vegliadetgna da referenza, restan affiliadas, sco persunas senza activitad da gudogn, a la cassa da cumpensaziun ch’è stada cumpetenta per ellas fin a quel mument, uschenavant ch’ellas han cuntanschì la limita da vegliadetgna prescritta; il Cussegl federal fixescha questa limita da vegliadetgna.[^343] Il Cussegl federal po fixar ch’ils conjugals da questas persunas assicuradas fetschian part da la medema cassa da cumpensaziun, sch’els n’han nagina activitad da gudogn ed èn obligads da pajar contribuziuns.[^344]
+<sup>2bis</sup> Las persunas assicuradas che smettan lur activitad da gudogn avant la cumplenida da la vegliadetgna da referenza, restan affiliadas, sco persunas senza activitad da gudogn, a la cassa da cumpensaziun ch’è stada cumpetenta per ellas fin a quel mument, uschenavant ch’ellas han cuntanschì la limita da vegliadetgna prescritta; il Cussegl federal fixescha questa limita da vegliadetgna.[^344] Il Cussegl federal po fixar ch’ils conjugals da questas persunas assicuradas fetschian part da la medema cassa da cumpensaziun, sch’els n’han nagina activitad da gudogn ed èn obligads da pajar contribuziuns.[^345]
 
 <sup>3</sup> L’appartegnientscha d’in patrun ad ina cassa s’extenda sin tut ils lavurants, per ils quals el sto pajar la contribuziun da patrun.
 
-<sup>3bis</sup> Las persunas assicuradas tenor l’artitgel 1*a* alinea 4 litera c fan part da la medema cassa da cumpensaziun sco lur conjugals.[^345]
+<sup>3bis</sup> Las persunas assicuradas tenor l’artitgel 1*a* alinea 4 litera c fan part da la medema cassa da cumpensaziun sco lur conjugals.[^346]
 
-<sup>4</sup> Il Cussegl federal decretescha las prescripziuns davart l’appartegnientscha ad ina cassa da patruns e da persunas cun activitad da gudogn independenta che fan part da dapli che ina federaziun professiunala u dals quals l’activitad s’extenda sin dapli ch’in chantun.[^346]
+<sup>4</sup> Il Cussegl federal decretescha las prescripziuns davart l’appartegnientscha ad ina cassa da patruns e da persunas cun activitad da gudogn independenta che fan part da dapli che ina federaziun professiunala u dals quals l’activitad s’extenda sin dapli ch’in chantun.[^347]
 
-<sup>5</sup> Sch’els n’èn registrads en nagina cassa da cumpensaziun, ston patruns, persunas cun activitad da gudogn independenta, persunas senza activitad da gudogn e lavurants assicurads da patruns che n’èn betg obligads da pajar contribuziuns, s’annunziar tar la cassa da cumpensaziun chantunala.[^347]
+<sup>5</sup> Sch’els n’èn registrads en nagina cassa da cumpensaziun, ston patruns, persunas cun activitad da gudogn independenta, persunas senza activitad da gudogn e lavurants assicurads da patruns che n’èn betg obligads da pajar contribuziuns, s’annunziar tar la cassa da cumpensaziun chantunala.[^348]
 
-<sup>6</sup> En divergenza da l’artitgel 35 LPGA[^348] decida l’uffizi federal cumpetent en cas da dispitas davart l’appartegnientscha ad ina cassa. Cunter sia decisiun pon appellar las cassas da cumpensaziun participadas e las persunas pertutgadas entaifer 30 dis dapi ch’ellas han survegnì la communicaziun da l’appartegnientscha a la cassa.[^349]
+<sup>6</sup> En divergenza da l’artitgel 35 LPGA[^349] decida l’uffizi federal cumpetent en cas da dispitas davart l’appartegnientscha ad ina cassa. Cunter sia decisiun pon appellar las cassas da cumpensaziun participadas e las persunas pertutgadas entaifer 30 dis dapi ch’ellas han survegnì la communicaziun da l’appartegnientscha a la cassa.[^350]
 
-###### Art. 64a[^350] Cumpetenza per fixar e per pajar las rentas da conjugals
+###### Art. 64a[^351] Cumpetenza per fixar e per pajar las rentas da conjugals
 
 Cumpetenta per fixar e per pajar las rentas da conjugals è la cassa da cumpensaziun ch’è incumbensada da pajar la renta dal conjugal che retira la renta da vegliadetgna sco emprim; l’artitgel 62 alinea 2 resta resalvà. Il Cussegl federal regla la procedura.
 
@@ -1199,11 +1239,11 @@ Cumpetenta per fixar e per pajar las rentas da conjugals è la cassa da cumpensa
 
 <sup>1</sup> Las cassas da cumpensaziun da las federaziuns pon constituir filialas en singuls territoris linguistics u en chantuns, en ils quals sa chatta in dumber pli grond da patruns e da persunas cun activitad da gudogn independenta. Sch’in dumber pli grond da patruns e da persunas cun activitad da gudogn independenta che fa part da la cassa da cumpensaziun pretenda quai en in territori linguistic u en in chantun, sto vegnir constituida là ina filiala.
 
-<sup>2</sup> Las cassas da cumpensaziun chantunalas pon endrizzar filialas.[^351]
+<sup>2</sup> Las cassas da cumpensaziun chantunalas pon endrizzar filialas.[^352]
 
 <sup>3</sup> Las regenzas chantunalas èn autorisadas da constituir filialas da la cassa da cumpensaziun chantunala per il persunal da las administraziuns chantunalas e dals manaschis chantunals sco er per ils emploiads e per ils lavurants da las vischnancas.
 
-###### Art. 66[^352] Management da las ristgas e da la qualitad, sistem da controlla intern
+###### Art. 66[^353] Management da las ristgas e da la qualitad, sistem da controlla intern
 
 <sup>1</sup> Las cassas da cumpensaziun erueschan, limiteschan e surveglian las ristgas essenzialas (management da las ristgas).
 
@@ -1211,7 +1251,7 @@ Cumpetenta per fixar e per pajar las rentas da conjugals è la cassa da cumpensa
 
 <sup>3</sup> Il Cussegl federal po decretar prescripziuns davart las pretensiuns minimalas ch’il management da las ristgas, il management da la qualitad ed il sistem da controlla intern ston ademplir.
 
-###### Art. 66a[^353] Garanzia per ina gestiun irreproschabla
+###### Art. 66a[^354] Garanzia per ina gestiun irreproschabla
 
 Las suandantas persunas ston avair ina buna reputaziun, porscher la garanzia per ina gestiun irreproschabla ed inditgar lur relaziuns d’interess:
 
@@ -1219,11 +1259,11 @@ Las suandantas persunas ston avair ina buna reputaziun, porscher la garanzia per
 - b. ils commembers da la cumissiun administrativa d’ina cassa da cumpensaziun chantunala;
 - c. il manader da la cassa, sia substituziun sco er las ulteriuras persunas ch’èn incaricadas cun incumbensas da direcziun.
 
-###### Art. 66b[^354] Rapport da la cassa da cumpensaziun
+###### Art. 66b[^355] Rapport da la cassa da cumpensaziun
 
 Las cassas da cumpensaziun suttamettan mintga onn in rapport da gestiun a l’autoritad da surveglianza e la mettan a disposiziun ils indicaturs necessaris per la surveglianza.
 
-###### Art. 67[^355] Rendaquint
+###### Art. 67[^356] Rendaquint
 
 <sup>1</sup> Per il rendaquint da las cassas da cumpensaziun vala il princip da transparenza.
 
@@ -1236,19 +1276,19 @@ Il Cussegl federal decretescha prescripziuns davart la moda e maniera, co che la
 - c. la concepziun da la contabilitad e dal rendaquint da las cassas da cumpensaziun;
 - d. la concepziun da la contabilitad e dal rendaquint da l’institut chantunal d’assicuranza sociala, al qual ina cassa da cumpensaziun chantunala tenor l’artitgel 61 alinea 1<sup>bis</sup> fa part.
 
-###### Art. 68[^356] Pretensiuns al post da revisiun ed al caporevisur
+###### Art. 68[^357] Pretensiuns al post da revisiun ed al caporevisur
 
-<sup>1</sup> Mintga cassa da cumpensaziun, inclusiv las filialas, sto vegnir revedida d’ina interpresa da revisiun ch’è admessa sco experta da revisiun tenor la Lescha dals 16 da december 2005[^357] davart la surveglianza da la revisiun (LSR).
+<sup>1</sup> Mintga cassa da cumpensaziun, inclusiv las filialas, sto vegnir revedida d’ina interpresa da revisiun ch’è admessa sco experta da revisiun tenor la Lescha dals 16 da december 2005[^358] davart la surveglianza da la revisiun (LSR).
 
 <sup>2</sup> Caporevisurs dastgan esser persunas natiralas ch’èn admessas sco experts da revisiun tenor la LSR.
 
-<sup>3</sup> Per l’independenza dal post da revisiun vala analogamain l’artitgel 728 dal Dretg d’obligaziuns[^358], cun excepziun dals alineas 2 cifra 2 e 6 areguard la societad che duai vegnir controllada (emprima part da la frasa). Il Cussegl federal po fixar ulteriurs criteris per l’incumpatibilitad cun il mandat da controlla dal post da revisiun.
+<sup>3</sup> Per l’independenza dal post da revisiun vala analogamain l’artitgel 728 dal Dretg d’obligaziuns[^359], cun excepziun dals alineas 2 cifra 2 e 6 areguard la societad che duai vegnir controllada (emprima part da la frasa). Il Cussegl federal po fixar ulteriurs criteris per l’incumpatibilitad cun il mandat da controlla dal post da revisiun.
 
 <sup>4</sup> Cumplementarmain a las premissas d’admissiun tenor ils alineas 1 e 2 decretescha il Cussegl federal prescripziuns pli detagliadas davart las pretensiuns al post da revisiun ed al caporevisur.
 
 <sup>5</sup> Sch’ina cassa da cumpensaziun fa part d’in institut chantunal d’assicuranza sociala, sto il post da revisiun da quest institut d’assicuranza sociala ademplir las premissas dals alineas 1–4 e reveder er la cassa da cumpensaziun.
 
-###### Art. 68a[^359] Incumbensas dal post da revisiun
+###### Art. 68a[^360] Incumbensas dal post da revisiun
 
 <sup>1</sup> Il post da revisiun controllescha, sch’il quint annual è vegnì fatg a norma da l’artitgel 67.
 
@@ -1268,7 +1308,7 @@ Supplementarmain controllescha el:
 
 <sup>5</sup> Il Cussegl federal po incumbensar l’autoritad da surveglianza da decretar prescripziuns pli detagliadas per la realisaziun da las revisiuns. Las cassas da cumpensaziun ston vegnir tadladas en connex cun questas prescripziuns.
 
-###### Art. 68b[^360] Controlla dals patruns
+###### Art. 68b[^361] Controlla dals patruns
 
 <sup>1</sup>
 
@@ -1276,7 +1316,7 @@ La cassa da cumpensaziun controllescha periodicamain, sche ses patruns affiliads
 
 - a. ad ina interpresa da revisiun ed ad in caporevisur che adempleschan las pretensiuns da l’artitgel 68;
 - b. ad ina partiziun speziala da la cassa da cumpensaziun u ad in’organisaziun spezialisada da las cassas da cumpensaziun;
-- c. ad in assicurader u ad in organ executiv d’ina assicuranza sociala tenor la LPGA[^361].
+- c. ad in assicurader u ad in organ executiv d’ina assicuranza sociala tenor la LPGA[^362].
 
 <sup>2</sup> Ils posts incumbensads cun la controlla dals patruns ston suttametter in rapport a la cassa da cumpensaziun.
 
@@ -1286,21 +1326,21 @@ La cassa da cumpensaziun controllescha periodicamain, sche ses patruns affiliads
 
 ###### Art. 69 Cuvrida dals custs d’administraziun
 
-<sup>1</sup> Per cuvrir ils custs da lur administraziun incasseschan las cassas da cumpensaziun da lur commembers (patruns, persunas cun activitad da gudogn independenta, lavurants da patruns che n’èn betg obligads da pajar contribuziuns, persunas senza activitad da gudogn e persunas assicuradas facultativamain tenor l’art. 2) contribuziuns spezialas che ston vegnir graduadas tenor la capacitad finanziala da las parts obligadas da pajar questas contribuziuns.[^362] L’artitgel 15 è applitgabel. Il Cussegl federal è autorisà da prender las mesiras necessarias per impedir che las tariffas da las contribuziuns als custs d’administraziun divergeschian memia fitg d’ina cassa da cumpensaziun a l’autra.
+<sup>1</sup> Per cuvrir ils custs da lur administraziun incasseschan las cassas da cumpensaziun da lur commembers (patruns, persunas cun activitad da gudogn independenta, lavurants da patruns che n’èn betg obligads da pajar contribuziuns, persunas senza activitad da gudogn e persunas assicuradas facultativamain tenor l’art. 2) contribuziuns spezialas che ston vegnir graduadas tenor la capacitad finanziala da las parts obligadas da pajar questas contribuziuns.[^363] L’artitgel 15 è applitgabel. Il Cussegl federal è autorisà da prender las mesiras necessarias per impedir che las tariffas da las contribuziuns als custs d’administraziun divergeschian memia fitg d’ina cassa da cumpensaziun a l’autra.
 
 <sup>2</sup> Per lur custs d’administraziun pon vegnir concedids pajaments supplementars a las cassas da cumpensaziun or dal Fond da cumpensaziun da la AVS. L’autezza da quels vegn fixada dal Cussegl federal resguardond commensuradamain la structura ed il champ d’incumbensas da la singula cassa.
 
-<sup>2bis</sup> Per realisar la procedura da rendaquint simplifitgada tenor ils artitgels 2 e 3 da la Lescha federala dals 17 da zercladur 2005[^363] davart la lavur illegala vegnan concedidas a las cassas da cumpensaziun indemnisaziuns or dal Fond da cumpensaziun da la AVS; l’autezza da questas indemnisaziuns vegn fixada dal Cussegl federal.[^364]
+<sup>2bis</sup> Per realisar la procedura da rendaquint simplifitgada tenor ils artitgels 2 e 3 da la Lescha federala dals 17 da zercladur 2005[^364] davart la lavur illegala vegnan concedidas a las cassas da cumpensaziun indemnisaziuns or dal Fond da cumpensaziun da la AVS; l’autezza da questas indemnisaziuns vegn fixada dal Cussegl federal.[^365]
 
 <sup>3</sup> Las contribuziuns als custs d’administraziun tenor l’alinea 1 ed ils pajaments supplementars tenor l’alinea 2 ston vegnir duvrads exclusivamain per cuvrir ils custs d’administraziun da las cassas da cumpensaziun e da lur filialas sco er per cuvrir ils custs da revisiun e da controlla. Las cassas da cumpensaziun ston manar in quint separà davart questas contribuziuns e davart quests pajaments.
 
-<sup>4</sup> …[^365]
+<sup>4</sup> …[^366]
 
-###### Art. 70[^366] Responsabladad per donns
+###### Art. 70[^367] Responsabladad per donns
 
-<sup>1</sup> Las federaziuns fundaturas, la Confederaziun ed ils chantuns stattan buns envers l’assicuranza per vegls e survivents per donns ch’èn vegnids chaschunads da lur organs da la cassa u da singuls funcziunaris da la cassa cun commetter acts chastiabels u cun violar intenziunadamain u per greva negligientscha prescripziuns. Pretensiuns d’indemnisaziun vegnan fatgas valair da l’uffizi federal cumpetent cun ina disposiziun. La procedura vegn reglada tras la Lescha federala dals 20 da december 1968[^367] davart la procedura administrativa.
+<sup>1</sup> Las federaziuns fundaturas, la Confederaziun ed ils chantuns stattan buns envers l’assicuranza per vegls e survivents per donns ch’èn vegnids chaschunads da lur organs da la cassa u da singuls funcziunaris da la cassa cun commetter acts chastiabels u cun violar intenziunadamain u per greva negligientscha prescripziuns. Pretensiuns d’indemnisaziun vegnan fatgas valair da l’uffizi federal cumpetent cun ina disposiziun. La procedura vegn reglada tras la Lescha federala dals 20 da december 1968[^368] davart la procedura administrativa.
 
-<sup>2</sup> Pretensiuns d’indemnisaziun da persunas assicuradas e da terzas persunas tenor l’artitgel 78 LPGA[^368] ston vegnir fatgas valair tar la cassa da cumpensaziun cumpetenta; quella decida en chaussa cun ina disposiziun.
+<sup>2</sup> Pretensiuns d’indemnisaziun da persunas assicuradas e da terzas persunas tenor l’artitgel 78 LPGA[^369] ston vegnir fatgas valair tar la cassa da cumpensaziun cumpetenta; quella decida en chaussa cun ina disposiziun.
 
 <sup>3</sup>
 
@@ -1319,31 +1359,31 @@ La pretensiun d’indemnisaziun finescha:
 
 <sup>1</sup> Il Cussegl federal constituescha in Uffizi central da cumpensaziun en il rom da l’administraziun federala.
 
-<sup>1bis</sup> L’Uffizi central da cumpensaziun è responsabel per la contabilitad da las assicuranzas socialas assicuranza per vegls e survivents, assicuranza d’invaliditad ed urden da cumpensaziun dal gudogn. El maina separadamain ils quints da las trais assicuranzas socialas e fa bilantschas annualas sco er mensilas e quints economics annuals sco er mensils.[^369]
+<sup>1bis</sup> L’Uffizi central da cumpensaziun è responsabel per la contabilitad da las assicuranzas socialas assicuranza per vegls e survivents, assicuranza d’invaliditad ed urden da cumpensaziun dal gudogn. El maina separadamain ils quints da las trais assicuranzas socialas e fa bilantschas annualas sco er mensilas e quints economics annuals sco er mensils.[^370]
 
-<sup>2</sup> L’Uffizi central da cumpensaziun fa periodicamain giu quint cun las cassas da cumpensaziun concernent las contribuziuns incassadas e concernent las rentas e las indemnisaziuns a persunas dependentas d’agid[^370] pajadas ora. El surveglia la regulaziun dals quints e po per quest intent controllar sin il plaz ils rendaquints da las cassas da cumpensaziun u pretender mussaments.
+<sup>2</sup> L’Uffizi central da cumpensaziun fa periodicamain giu quint cun las cassas da cumpensaziun concernent las contribuziuns incassadas e concernent las rentas e las indemnisaziuns a persunas dependentas d’agid[^371] pajadas ora. El surveglia la regulaziun dals quints e po per quest intent controllar sin il plaz ils rendaquints da las cassas da cumpensaziun u pretender mussaments.
 
 <sup>3</sup> L’Uffizi central da cumpensaziun procura ch’ils saldos che resultan dals rendaquints vegnian assegnads da las cassas da cumpensaziun al Fond da cumpensaziun da la AVS respectivamain ch’els vegnian bunifitgads a las cassas da cumpensaziun or da quest fond. Per quest intent sco er per conceder pajaments anticipads a las cassas da cumpensaziun po el ordinar pajaments directamain sin il Fond da cumpensaziun da la AVS.
 
-<sup>4</sup> L’Uffizi central da cumpensaziun è cumpetent per manar e per sviluppar vinavant il register da las prestaziuns currentas en daners (art. 49*c*) ed il register da las persunas assicuradas (art. 49*d*).[^371]
+<sup>4</sup> L’Uffizi central da cumpensaziun è cumpetent per manar e per sviluppar vinavant il register da las prestaziuns currentas en daners (art. 49*c*) ed il register da las persunas assicuradas (art. 49*d*).[^372]
 
-<sup>4bis</sup> Sin dumonda ed en collavuraziun cun las organisaziuns spezialisadas dals posts executivs da l’assicuranza per vegls e survivents, da l’assicuranza d’invaliditad, da l’indemnisaziun da la perdita da gudogn e dals supplements da famiglia en l’agricultura po l’Uffizi central da cumpensaziun sviluppar e manar in sistem d’infurmaziun che permetta a las persunas assicuradas da transmetter datas als posts executivs e che pussibilitescha als posts executivs da barattar datas in cun l’auter.[^372]
+<sup>4bis</sup> Sin dumonda ed en collavuraziun cun las organisaziuns spezialisadas dals posts executivs da l’assicuranza per vegls e survivents, da l’assicuranza d’invaliditad, da l’indemnisaziun da la perdita da gudogn e dals supplements da famiglia en l’agricultura po l’Uffizi central da cumpensaziun sviluppar e manar in sistem d’infurmaziun che permetta a las persunas assicuradas da transmetter datas als posts executivs e che pussibilitescha als posts executivs da barattar datas in cun l’auter.[^373]
 
-<sup>5</sup> L’Uffizi central da cumpensaziun procura ch’i vegnian resguardads tut ils contos individuals da la persuna assicurada il mument ch’il dretg da sia renta cumenza.[^373]
+<sup>5</sup> L’Uffizi central da cumpensaziun procura ch’i vegnian resguardads tut ils contos individuals da la persuna assicurada il mument ch’il dretg da sia renta cumenza.[^374]
 
-<sup>6</sup> L’Uffizi central da cumpensaziun cumplettescha e respunda dumondas d’infurmaziun ch’el survegn da l’Uffizi central da la 2. pitga tenor l’artitgel 58*a* da la Lescha federala dals 25 da zercladur 1982[^374] davart il provediment professiunal per vegls, survivents ed invaliditad (LPP).[^375]
+<sup>6</sup> L’Uffizi central da cumpensaziun cumplettescha e respunda dumondas d’infurmaziun ch’el survegn da l’Uffizi central da la 2. pitga tenor l’artitgel 58*a* da la Lescha federala dals 25 da zercladur 1982[^375] davart il provediment professiunal per vegls, survivents ed invaliditad (LPP).[^376]
 
-###### Art. 71a[^376] Responsabladad
+###### Art. 71a[^377] Responsabladad
 
 Per la responsabladad è applitgabel tenor il senn l’artitgel 70 alineas 1–3.
 
 ### E. La surveglianza da la Confederaziun
 
-###### Art. 72[^377] Autoritad da surveglianza
+###### Art. 72[^378] Autoritad da surveglianza
 
 Il Cussegl federal designescha l’autoritad da surveglianza.
 
-###### Art. 72a[^378] Incumbensas da l’autoritad da surveglianza
+###### Art. 72a[^379] Incumbensas da l’autoritad da surveglianza
 
 <sup>1</sup> L’autoritad da surveglianza surveglia l’execuziun da questa lescha, per garantir che l’assicuranza per vegls e survivents vegnia realisada en moda unitara e cun auta qualitad.
 
@@ -1357,7 +1397,7 @@ Ella ademplescha en spezial las suandantas incumbensas:
 - d. ella decretescha directivas per la calculaziun da las contribuziuns e da las prestaziuns;
 - e. ella sa procura ils indicaturs da las cassas da cumpensaziun e da l’Uffizi central da cumpensaziun e fa statisticas.
 
-###### Art. 72b[^379] Mesiras da l’autoritad da surveglianza
+###### Art. 72b[^380] Mesiras da l’autoritad da surveglianza
 
 L’autoritad da surveglianza po:
 
@@ -1372,35 +1412,35 @@ L’autoritad da surveglianza po:
 - i. pretender da l’organ electoral cumpetent, en cas motivads, ch’il post da revisiun vegnia revocà;
 - j. suspender il pajament d’eventualas contribuziuns dal fond da cumpensaziun da la AVS.
 
-###### Art. 73 Cumissiun federala per l’assicuranza per vegls, survivents ed invaliditad[^380]
+###### Art. 73 Cumissiun federala per l’assicuranza per vegls, survivents ed invaliditad[^381]
 
-<sup>1</sup> Il Cussegl federal nominescha ina Cumissiun federala per l’assicuranza per vegls, survivents ed invaliditad[^381], en la quala ston esser represchentads adequatamain las persunas assicuradas, las federaziuns economicas svizras, las instituziuns d’assicuranza …[^382], la Confederaziun ed ils chantuns. Per tractar fatschentas spezialas po la cumissiun furmar giuntas.
+<sup>1</sup> Il Cussegl federal nominescha ina Cumissiun federala per l’assicuranza per vegls, survivents ed invaliditad[^382], en la quala ston esser represchentads adequatamain las persunas assicuradas, las federaziuns economicas svizras, las instituziuns d’assicuranza …[^383], la Confederaziun ed ils chantuns. Per tractar fatschentas spezialas po la cumissiun furmar giuntas.
 
-<sup>2</sup> Ultra da las incumbensas menziunadas explicitamain en questa lescha ha la cumissiun l’incumbensa da giuditgar per mauns dal Cussegl federal dumondas davart l’execuziun e davart l’ulteriur svilup da l’assicuranza per vegls e survivents. Il Cussegl federal po surdar ad ella ulteriuras incumbensas. Ella ha il dretg da suttametter da sai anora propostas al Cussegl federal.[^383]
+<sup>2</sup> Ultra da las incumbensas menziunadas explicitamain en questa lescha ha la cumissiun l’incumbensa da giuditgar per mauns dal Cussegl federal dumondas davart l’execuziun e davart l’ulteriur svilup da l’assicuranza per vegls e survivents. Il Cussegl federal po surdar ad ella ulteriuras incumbensas. Ella ha il dretg da suttametter da sai anora propostas al Cussegl federal.[^384]
 
 ## Tschintgavel chapitel …
 
-###### Art. 74–83[^384]
+###### Art. 74–83[^385]
 
 ## Sisavel chapitel La giurisdicziun
 
-###### Art. 84[^385] Cumpetenza speziala
+###### Art. 84[^386] Cumpetenza speziala
 
-Davart recurs cunter disposiziuns e cunter decisiuns da protesta da cassas da cumpensaziun chantunalas decida – en divergenza da l’artitgel 58 alinea 1 LPGA[^386] – la dretgira d’assicuranzas al lieu da la cassa da cumpensaziun.
+Davart recurs cunter disposiziuns e cunter decisiuns da protesta da cassas da cumpensaziun chantunalas decida – en divergenza da l’artitgel 58 alinea 1 LPGA[^387] – la dretgira d’assicuranzas al lieu da la cassa da cumpensaziun.
 
-###### Art. 85[^387]
+###### Art. 85[^388]
 
-###### Art. 85<sup>bis</sup>[^388] Autoritad federala da recurs
+###### Art. 85<sup>bis</sup>[^389] Autoritad federala da recurs
 
-<sup>1</sup> Davart recurs da persunas a l’exteriur decida – en divergenza da l’artitgel 58 alinea 2 LPGA[^389] – il Tribunal administrativ federal. Il Cussegl federal po prevair che questa cumpetenza vegnia attribuida a la dretgira d’assicuranzas dal chantun, en il qual il patrun da la persuna assicurada ha ses domicil u sia sedia.[^390]
+<sup>1</sup> Davart recurs da persunas a l’exteriur decida – en divergenza da l’artitgel 58 alinea 2 LPGA[^390] – il Tribunal administrativ federal. Il Cussegl federal po prevair che questa cumpetenza vegnia attribuida a la dretgira d’assicuranzas dal chantun, en il qual il patrun da la persuna assicurada ha ses domicil u sia sedia.[^391]
 
-<sup>2</sup> En cas da dispitas davart prestaziuns è la procedura gratuita per las partidas; ad ina partida che sa cumporta nunponderadamain u da levsenn pon però vegnir adossads custs. Per las autras dispitas sa drizzan ils custs tenor l’artitgel 63 da la Lescha federala dals 20 da december 1968[^391] davart la procedura administrativa.[^392]
+<sup>2</sup> En cas da dispitas davart prestaziuns è la procedura gratuita per las partidas; ad ina partida che sa cumporta nunponderadamain u da levsenn pon però vegnir adossads custs. Per las autras dispitas sa drizzan ils custs tenor l’artitgel 63 da la Lescha federala dals 20 da december 1968[^392] davart la procedura administrativa.[^393]
 
-<sup>3</sup> Sch’i resulta da l’examinaziun preliminara avant u suenter ina correspundenza ch’il recurs al Tribunal administrativ federal è inadmissibel u apparentamain nunmotivà, po in derschader singul decider cun ina motivaziun summarica da betg entrar en quest recurs u d’al refusar.[^393]
+<sup>3</sup> Sch’i resulta da l’examinaziun preliminara avant u suenter ina correspundenza ch’il recurs al Tribunal administrativ federal è inadmissibel u apparentamain nunmotivà, po in derschader singul decider cun ina motivaziun summarica da betg entrar en quest recurs u d’al refusar.[^394]
 
-###### Art. 86[^394]
+###### Art. 86[^395]
 
-## Settavel chapitel Disposiziuns penalas da l’emprima part[^395]
+## Settavel chapitel Disposiziuns penalas da l’emprima part[^396]
 
 ###### Art. 87 Delicts
 
@@ -1408,21 +1448,21 @@ Tgi che obtegna – tras indicaziuns faussas u incumplettas u en autra moda – 
 
 tgi che sa retira – tras indicaziuns faussas u incumplettas u en autra moda – dal tuttafatg u per part da l’obligaziun da pajar contribuziuns,
 
-tgi che tralascha sco patrun da s’affiliar ad ina cassa da cumpensaziun e da far il rendaquint dals salaris da ses lavurants, per ils quals i ston vegnir pajadas contribuziuns, entaifer il termin ch’il Cussegl federal fixescha sa basond sin l’artitgel 14,[^396]
+tgi che tralascha sco patrun da s’affiliar ad ina cassa da cumpensaziun e da far il rendaquint dals salaris da ses lavurants, per ils quals i ston vegnir pajadas contribuziuns, entaifer il termin ch’il Cussegl federal fixescha sa basond sin l’artitgel 14,[^397]
 
-tgi che paja, sco patrun, ad in lavurant salaris, dals quals el ha reducì las contribuziuns e las dovra sez u paja cun talas autras pretensiuns empè da pajar las contribuziuns dal lavurant che vegnan debitadas a la cassa da cumpensaziun,[^397]
+tgi che paja, sco patrun, ad in lavurant salaris, dals quals el ha reducì las contribuziuns e las dovra sez u paja cun talas autras pretensiuns empè da pajar las contribuziuns dal lavurant che vegnan debitadas a la cassa da cumpensaziun,[^398]
 
 tgi che violescha l’obligaziun da discreziun u surdovra, exequind questa lescha, sia posiziun sco organ u sco funcziunari per dischavantatg da terzas persunas u per ses agen avantatg,
 
-tgi che violescha sia obligaziun d’annunzia (art. 31 al. 1 LPGA[^398]),[^399]
+tgi che violescha sia obligaziun d’annunzia (art. 31 al. 1 LPGA[^399]),[^400]
 
 tgi che violescha sco revisur u sco assistent dal revisur en moda gravanta las obligaziuns ch’el sto observar cun far ina revisiun respectivamain ina controlla u cun rediger ubain cun conceder il rapport da revisiun respectivamain da controlla,
 
-…[^400]
+…[^401]
 
-vegn chastià cun in chasti pecuniar fin a 180 taxas per di, nun ch’i sa tractia d’in crim u d’in delict tenor il Cudesch penal[^401] che vegn chastià cun in chasti pli grev.[^402]
+vegn chastià cun in chasti pecuniar fin a 180 taxas per di, nun ch’i sa tractia d’in crim u d’in delict tenor il Cudesch penal[^402] che vegn chastià cun in chasti pli grev.[^403]
 
-###### Art. 88[^403] Surpassaments
+###### Art. 88[^404] Surpassaments
 
 Tgi che violescha l’obligaziun da dar infurmaziuns, dond sapientivamain infurmaziuns faussas ubain refusond da dar infurmaziuns,
 
@@ -1430,33 +1470,33 @@ tgi che s’oppona ad ina controlla ordinada dal post cumpetent u impedescha ina
 
 tgi che n’emplenescha betg ils formulars prescrits u als emplenescha en ina moda che na correspunda betg a la vardad,
 
-...[^404]
+...[^405]
 
-vegn chastià cun multa, nun ch’i saja ademplì in causal tenor l’artitgel 87.[^405]
+vegn chastià cun multa, nun ch’i saja ademplì in causal tenor l’artitgel 87.[^406]
 
-###### Art. 89[^406]
+###### Art. 89[^407]
 
-###### Art. 90[^407] Consegna da sentenzias e da disposiziuns da sistida
+###### Art. 90[^408] Consegna da sentenzias e da disposiziuns da sistida
 
 Las sentenzias sco er las disposiziuns da sistida ston vegnir consegnadas immediatamain ed integralmain a la cassa da cumpensaziun che ha atgisà l’act chastiabel.
 
-###### Art. 91[^408] Multas disciplinaras
+###### Art. 91[^409] Multas disciplinaras
 
-<sup>1</sup> Tgi che violescha prescripziuns disciplinaras e da controlla, senza che la violaziun saja chastiabla tenor l’artitgel 87 u 88, vegn chastià da la cassa da cumpensaziun cun ina multa disciplinara fin a 1000 francs, suenter ch’el è vegnì admonì. En cas da repetiziun entaifer 2 onns po vegnir pronunziada ina multa disciplinara fin a 5000 francs.[^409]
+<sup>1</sup> Tgi che violescha prescripziuns disciplinaras e da controlla, senza che la violaziun saja chastiabla tenor l’artitgel 87 u 88, vegn chastià da la cassa da cumpensaziun cun ina multa disciplinara fin a 1000 francs, suenter ch’el è vegnì admonì. En cas da repetiziun entaifer 2 onns po vegnir pronunziada ina multa disciplinara fin a 5000 francs.[^410]
 
-<sup>2</sup> La disposiziun da multa sto vegnir motivada.[^410]
+<sup>2</sup> La disposiziun da multa sto vegnir motivada.[^411]
 
 ## Otgavel chapitel Differentas disposiziuns
 
-###### Art. 92[^411]
+###### Art. 92[^412]
 
-###### Art. 92a[^412]
+###### Art. 92a[^413]
 
-###### Art. 93[^413] Annunzia a l’assicuranza cunter la dischoccupaziun
+###### Art. 93[^414] Annunzia a l’assicuranza cunter la dischoccupaziun
 
 L’Uffizi central da cumpensaziun cumpareglia las retratgas da diarias da l’assicuranza cunter la dischoccupaziun, ch’èn vegnidas annunziadas ad el, cun las registraziuns en ils contos individuals, ch’èn vegnidas annunziadas ad el da las cassas da cumpensaziun. Sch’el constatescha en quest connex ch’ina persuna, che ha retratg ina diaria da l’assicuranza cunter la dischoccupaziun, ha realisà per la medema perioda entradas cun in’activitad da gudogn, annunzia el quai d’uffizi al post cumpetent da l’assicuranza cunter la dischoccupaziun per in scleriment supplementar.
 
-###### Art. 93<sup>bis</sup>[^414] Annunzia al Secretariat da stadi per migraziun
+###### Art. 93<sup>bis</sup>[^415] Annunzia al Secretariat da stadi per migraziun
 
 <sup>1</sup> L’Uffizi central da cumpensaziun cumpareglia periodicamain ils numers da la AVS che al vegnan transferids dal Secretariat da stadi per migraziun (SEM) per persunas dal sectur d’asil e d’esters, per las qualas ils chantuns survegnan indemnisaziuns pauschalas, cun las endataziuns en ils contos individuals che al vegnan annunziadas da las cassas da cumpensaziun.
 
@@ -1464,9 +1504,9 @@ L’Uffizi central da cumpensaziun cumpareglia las retratgas da diarias da l’a
 
 <sup>3</sup> La Confederaziun paja ina contribuziun pauschala per indemnisar proporziunalmain ils custs ch’èn resultads a l’Uffizi central da cumpensaziun ed a las cassas da cumpensaziun tras la cumparegliaziun da las datas, tras il transferiment da las datas e tras la tgira da las datas.
 
-###### Art. 94[^415]
+###### Art. 94[^416]
 
-###### Art. 95[^416] Indemnisaziun e surpigliada dals custs
+###### Art. 95[^417] Indemnisaziun e surpigliada dals custs
 
 <sup>1</sup>
 
@@ -1489,116 +1529,116 @@ Il Fond da cumpensaziun da la AVS surpiglia:
 
 <sup>4</sup> Il Cussegl federal decretescha prescripziuns davart la dimensiun dals custs che vegnan surpigliads dal Fond da cumpensaziun da la AVS e fixescha l’import che dastga vegnir duvrà per l’infurmaziun generala da las persunas assicuradas.
 
-###### Art. 95a[^417] Indemnisaziun d’ulteriurs custs
+###### Art. 95a[^418] Indemnisaziun d’ulteriurs custs
 
-Il fond da cumpensaziun da la AVS indemnisescha a la Confederaziun – ultra dals custs tenor l’artitgel 95 – ils custs per sviluppar e per manar sistems d’infurmaziun che servan ad ademplir las incumbensas tenor l’agiunta II da la Cunvegna davart la libra circulaziun[^418].
+Il fond da cumpensaziun da la AVS indemnisescha a la Confederaziun – ultra dals custs tenor l’artitgel 95 – ils custs per sviluppar e per manar sistems d’infurmaziun che servan ad ademplir las incumbensas tenor l’agiunta II da la Cunvegna davart la libra circulaziun[^419].
 
-###### Art. 96[^419]
+###### Art. 96[^420]
 
-###### Art. 97[^420]
+###### Art. 97[^421]
 
-###### Art. 98[^421]
+###### Art. 98[^422]
 
-###### Art. 99[^422]
+###### Art. 99[^423]
 
-###### Art. 100[^423]
+###### Art. 100[^424]
 
-###### Art. 101[^424]
+###### Art. 101[^425]
 
-###### Art. 101<sup>bis</sup>[^425] Contribuziuns per promover l’agid da vegliadetgna
+###### Art. 101<sup>bis</sup>[^426] Contribuziuns per promover l’agid da vegliadetgna
 
 <sup>1</sup>
 
-L’assicuranza po conceder ad instituziuns privatas d’utilitad publica ch’èn activas en l’entira Svizra contribuziuns als custs da persunal e d’organisaziun per exequir las suandantas incumbensas a favur da persunas attempadas:[^426]
+L’assicuranza po conceder ad instituziuns privatas d’utilitad publica ch’èn activas en l’entira Svizra contribuziuns als custs da persunal e d’organisaziun per exequir las suandantas incumbensas a favur da persunas attempadas:[^427]
 
 - a. cussegliar, tgirar ed occupar persunas attempadas;
 - b. dar curs che servan a mantegnair ed a meglierar las abilitads spiertalas e corporalas, a segirar l’independenza sco er a crear contacts cun ils conturns;
-- c.[^427] surpigliar incumbensas da coordinaziun e da svilup;
-- d.[^428] realisar furmaziuns supplementaras per il persunal d’agid.
+- c.[^428] surpigliar incumbensas da coordinaziun e da svilup;
+- d.[^429] realisar furmaziuns supplementaras per il persunal d’agid.
 
-<sup>2</sup> Contribuziuns vegnan concedidas sin basa da contracts da prestaziuns. Il Cussegl federal determinescha ils criteris da subvenziun e fixescha las limitas maximalas da las contribuziuns. El fixescha in urden da prioritads e po suttametter il pajament da las contribuziuns ad ulteriuras premissas u cundiziuns.[^429] L’uffizi federal cumpetent fa ils contracts da prestaziun e regla la calculaziun da las contribuziuns sco er ils detagls da las premissas per il dretg da contribuziuns.[^430]
+<sup>2</sup> Contribuziuns vegnan concedidas sin basa da contracts da prestaziuns. Il Cussegl federal determinescha ils criteris da subvenziun e fixescha las limitas maximalas da las contribuziuns. El fixescha in urden da prioritads e po suttametter il pajament da las contribuziuns ad ulteriuras premissas u cundiziuns.[^430] L’uffizi federal cumpetent fa ils contracts da prestaziun e regla la calculaziun da las contribuziuns sco er ils detagls da las premissas per il dretg da contribuziuns.[^431]
 
-<sup>3</sup> …[^431]
+<sup>3</sup> …[^432]
 
 <sup>4</sup> Uschenavant ch’i vegnan concedidas contribuziuns ad expensas en il senn da l’alinea 1 sin basa d’autras leschas federalas, na paja l’assicuranza naginas contribuziuns.
 
-###### Art. 101<sup>ter</sup>[^432]
+###### Art. 101<sup>ter</sup>[^433]
 
 # Segunda part La finanziaziun
 
 ## Emprim chapitel La procuraziun dals meds finanzials
 
-###### Art. 102[^433] Princip[^434]
+###### Art. 102[^434] Princip[^435]
 
 <sup>1</sup>
 
 Las prestaziuns da l’assicuranza per vegls e survivents vegnan finanziadas tras:
 
 - a. las contribuziuns da las persunas assicuradas e dals patruns;
-- b.[^435] la contribuziun da la Confederaziun;
-- c.[^436] ils retgavs da facultad dal Fond da cumpensaziun da la AVS;
-- d.[^437] las entradas dal regress sin terzas persunas responsablas;
-- e.[^438] ils retgavs a favur da l’assicuranza ord l’augment da las tariffas da la taglia sin la plivalur tenor l’artitgel 130 alineas 3 e 3<sup>ter</sup> Cst.;
-- f.[^439] il retgav da la taxa sin casinos.
+- b.[^436] la contribuziun da la Confederaziun;
+- c.[^437] ils retgavs da facultad dal Fond da cumpensaziun da la AVS;
+- d.[^438] las entradas dal regress sin terzas persunas responsablas;
+- e.[^439] ils retgavs a favur da l’assicuranza ord l’augment da las tariffas da la taglia sin la plivalur tenor l’artitgel 130 alineas 3 e 3<sup>ter</sup> Cst.;
+- f.[^440] il retgav da la taxa sin casinos.
 
-<sup>2</sup> L’indemnisaziun a persunas dependentas d’agid vegn finanziada unicamain tras la Confederaziun.[^440]
+<sup>2</sup> L’indemnisaziun a persunas dependentas d’agid vegn finanziada unicamain tras la Confederaziun.[^441]
 
-###### Art. 103[^441] Contribuziun federala
+###### Art. 103[^442] Contribuziun federala
 
 La contribuziun federala importa 20,2 pertschient da las expensas annualas da l’assicuranza; da quest import vegn deducida la contribuziun a l’indemnisaziun a persunas dependentas d’agid tenor l’artitgel 102 alinea 2.
 
-###### Art. 104[^442] Finanziaziun da la contribuziun federala
+###### Art. 104[^443] Finanziaziun da la contribuziun federala
 
 <sup>1</sup> La contribuziun federala vegn finanziada l’emprim tras ils retgavs da las taglias sin il tubac e sin las bavrondas destilladas.
 
 <sup>2</sup> La summa mancanta vegn cuvrida tras meds finanzials generals.
 
-###### Art. 105 e 106[^443]
+###### Art. 105 e 106[^444]
 
 ## Segund chapitel Il Fond da cumpensaziun da l’assicuranza per vegls e survivents
 
 ###### Art. 107 Constituziun
 
-<sup>1</sup> Sut la designaziun «Fond da cumpensaziun da l’assicuranza per vegls e survivents» (Fond da cumpensaziun da la AVS) vegn constituì in fond, al qual vegnan bunifitgadas tut las entradas tenor l’artitgel 102 ed il qual vegn engrevgià cun tut las prestaziuns tenor il terz chapitel da l’emprima part, cun ils pajaments supplementars tenor l’artitgel 69 alinea 2 da questa lescha sco er cun las expensas sin basa dal regress tenor ils artitgels 72–75 LPGA[^444].[^445]
+<sup>1</sup> Sut la designaziun «Fond da cumpensaziun da l’assicuranza per vegls e survivents» (Fond da cumpensaziun da la AVS) vegn constituì in fond, al qual vegnan bunifitgadas tut las entradas tenor l’artitgel 102 ed il qual vegn engrevgià cun tut las prestaziuns tenor il terz chapitel da l’emprima part, cun ils pajaments supplementars tenor l’artitgel 69 alinea 2 da questa lescha sco er cun las expensas sin basa dal regress tenor ils artitgels 72–75 LPGA[^445].[^446]
 
-<sup>2</sup> La Confederaziun paja mintga mais sia contribuziun al Fond da cumpensaziun da la AVS.[^446]
+<sup>2</sup> La Confederaziun paja mintga mais sia contribuziun al Fond da cumpensaziun da la AVS.[^447]
 
-<sup>3</sup> Il Fond da cumpensaziun da la AVS na dastga per regla betg sa sbassar sut l’import d’ina expensa annuala.[^447]
+<sup>3</sup> Il Fond da cumpensaziun da la AVS na dastga per regla betg sa sbassar sut l’import d’ina expensa annuala.[^448]
 
-###### Art. 108[^448]
+###### Art. 108[^449]
 
-###### Art. 109[^449] Administraziun
+###### Art. 109[^450] Administraziun
 
-L’administraziun dal fond da cumpensaziun da la AVS sa drizza tenor la Lescha dals 16 da zercladur 2017[^450] davart il fond da cumpensaziun.
+L’administraziun dal fond da cumpensaziun da la AVS sa drizza tenor la Lescha dals 16 da zercladur 2017[^451] davart il fond da cumpensaziun.
 
-###### Art. 110[^451]
+###### Art. 110[^452]
 
 ## Terz chapitel …
 
-###### Art. 111[^452]
+###### Art. 111[^453]
 
-###### Art. 112[^453]
+###### Art. 112[^454]
 
 ## Quart chapitel …
 
-###### Art. 113–153[^454]
+###### Art. 113–153[^455]
 
-# Terza part[^455] Relaziun cun il dretg europeic
+# Terza part[^456] Relaziun cun il dretg europeic
 
-###### Art. 153a[^456]
+###### Art. 153a[^457]
 
 <sup>1</sup>
 
-Per las persunas, per las qualas valan u valevan las prescripziuns giuridicas da la segirezza sociala da la Svizra ubain d’in u da plirs stadis commembers da l’Uniun europeica e ch’èn burgaisas da la Svizra u d’in stadi commember da l’Uniun europeica, per fugitivs u per persunas senza naziunalitad cun domicil en Svizra u en in stadi commember da l’Uniun europeica sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la Svizra da l’agiunta II, secziun A da la Cunvegna dals 21 da zercladur 1999[^457] tranter la Confederaziun svizra d’ina vart e l’Uniun europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas (Cunvegna davart la libra circulaziun):
+Per las persunas, per las qualas valan u valevan las prescripziuns giuridicas da la segirezza sociala da la Svizra ubain d’in u da plirs stadis commembers da l’Uniun europeica e ch’èn burgaisas da la Svizra u d’in stadi commember da l’Uniun europeica, per fugitivs u per persunas senza naziunalitad cun domicil en Svizra u en in stadi commember da l’Uniun europeica sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la Svizra da l’agiunta II, secziun A da la Cunvegna dals 21 da zercladur 1999[^458] tranter la Confederaziun svizra d’ina vart e l’Uniun europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas (Cunvegna davart la libra circulaziun):
 
-- a. Ordinaziun (CE) nr. 883/2004[^458];
-- b. Ordinaziun (CE) nr. 987/2009[^459];
-- c. Ordinaziun (CEE) nr. 1408/71[^460];
-- d. Ordinaziun (CEE) nr. 574/72[^461].
+- a. Ordinaziun (CE) nr. 883/2004[^459];
+- b. Ordinaziun (CE) nr. 987/2009[^460];
+- c. Ordinaziun (CEE) nr. 1408/71[^461];
+- d. Ordinaziun (CEE) nr. 574/72[^462].
 
 <sup>2</sup>
 
-Per persunas, per las qualas valan u valevan las prescripziuns giuridicas da la segirezza sociala da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia e ch’èn burgaisas da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia u vivan sco fugitivs u sco persunas senza naziunalitad en Svizra u en il territori da l’Islanda, dal Liechtenstein u da la Norvegia, sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la Svizra da l’appendix 2 da l’agiunta K da la Convenziun dals 4 da schaner 1960[^462] davart la constituziun da l’Associaziun europeica da commerzi liber (Convenziun AECL):
+Per persunas, per las qualas valan u valevan las prescripziuns giuridicas da la segirezza sociala da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia e ch’èn burgaisas da la Svizra, da l’Islanda, dal Liechtenstein u da la Norvegia u vivan sco fugitivs u sco persunas senza naziunalitad en Svizra u en il territori da l’Islanda, dal Liechtenstein u da la Norvegia, sco er per lur confamigliars e per ils survivents da questas persunas pon vegnir applitgads – areguard las prestaziuns en il champ d’applicaziun da questa lescha – ils suandants decrets en la versiun ch’è lianta per la Svizra da l’appendix 2 da l’agiunta K da la Convenziun dals 4 da schaner 1960[^463] davart la constituziun da l’Associaziun europeica da commerzi liber (Convenziun AECL):
 
 - a. Ordinaziun (CE) nr. 883/2004;
 - b. Ordinaziun (CE) nr. 987/2009;
@@ -1609,7 +1649,7 @@ Per persunas, per las qualas valan u valevan las prescripziuns giuridicas da la 
 
 <sup>4</sup> Las noziuns «stadis commembers da l’Uniun europeica», «stadis commembers da la Communitad europeica», «stadis da l’Uniun europeica» e «stadis da la Communitad europeica» en la lescha qua avant maun designeschan ils stadis, per ils quals vala la Cunvegna davart la libra circulaziun.
 
-# Quarta part[^463] Diever sistematic dal numer da la AVS ordaifer la AVS
+# Quarta part[^464] Diever sistematic dal numer da la AVS ordaifer la AVS
 
 ###### Art. 153b Definiziun
 
@@ -1628,12 +1668,12 @@ Mo las suandantas autoritads, organisaziuns e persunas èn autorisadas da duvrar
   - 3. las unitads da las administraziuns chantunalas e communalas,
   - 4. las organisaziuns e las persunas da dretg public u privat che n’appartegnan betg a las administraziuns tenor las cifras 1–3 e che adempleschan incumbensas administrativas sin basa dal dretg federal, chantunal u communal u sin basa d’in contract, uschenavant ch’il dretg applitgabel prevesa il diever sistematic dal numer da la AVS,
   - 5. las instituziuns da furmaziun;
-- b. las interpresas d’assicuranza privatas en ils cas tenor l’artitgel 47*a* da la Lescha dals 2 d’avrigl 1908[^464] davart il contract d’assicuranza;
+- b. las interpresas d’assicuranza privatas en ils cas tenor l’artitgel 47*a* da la Lescha dals 2 d’avrigl 1908[^465] davart il contract d’assicuranza;
 - c. ils organs che han l’incumbensa da far las controllas previsas en in contract collectiv da lavur cun vigur lianta.
 
 <sup>2</sup> Ellas na dastgan betg duvrar sistematicamain il numer da la AVS en il secturs, nua ch’il dretg applitgabel excluda quai expressivamain.
 
-###### Art. 153d[^465] Mesiras tecnicas ed organisatoricas
+###### Art. 153d[^466] Mesiras tecnicas ed organisatoricas
 
 Las autoritads, organisaziuns e persunas ch’èn autorisadas da duvrar sistematicamain il numer da la AVS dastgan duvrar quest numer mo, sch’ellas han prendì las suandantas mesiras tecnicas ed organisatoricas:
 
@@ -1680,47 +1720,47 @@ Il Cussegl federal po prevair taxas per ils servetschs che l’Uffizi central da
 
 <sup>2</sup> Tgi che dovra sistematicamain il numer da la AVS senza prender las mesiras tecnicas ed organisatoricas tenor l’artitgel 153*d*, vegn chastià cun ina multa.
 
-<sup>3</sup> L’artitgel 79 LPGA[^466] è applitgabel.
+<sup>3</sup> L’artitgel 79 LPGA[^467] è applitgabel.
 
-# Tschintgavla part[^467] Disposiziuns finalas
+# Tschintgavla part[^468] Disposiziuns finalas
 
 ###### Art. 154 Entrada en vigur ed execuziun
 
-<sup>1</sup> Questa lescha entra en vigur il 1. da schaner 1948. Il Cussegl federal è autorisà, cur che la lescha è publitgada en la Collecziun uffiziala da las leschas federalas, da metter en vigur singulas disposiziuns da natira organisatorica gia avant il 1. da schaner 1948[^468].
+<sup>1</sup> Questa lescha entra en vigur il 1. da schaner 1948. Il Cussegl federal è autorisà, cur che la lescha è publitgada en la Collecziun uffiziala da las leschas federalas, da metter en vigur singulas disposiziuns da natira organisatorica gia avant il 1. da schaner 1948[^469].
 
 <sup>2</sup> Il Cussegl federal vegn incumbensà cun l’execuziun e decretescha las ordinaziuns necessarias per quest intent.
 
-###### Art. 155[^469]
+###### Art. 155[^470]
 
-# Disposiziuns finalas da la midada dals 28 da zercladur 1974[^470]
+# Disposiziuns finalas da la midada dals 28 da zercladur 1974[^471]
 
-# Disposiziuns finalas da la midada dals 24 da zercladur 1977<br>(9. revisiun da la AVS)[^471]
+# Disposiziuns finalas da la midada dals 24 da zercladur 1977<br>(9. revisiun da la AVS)[^472]
 
-## a. Emprima adattaziun da las rentas tras il Cussegl federal[^472]
+## a. Emprima adattaziun da las rentas tras il Cussegl federal[^473]
 
-<sup>1</sup> L’emprima adattaziun da las rentas ha lieu suenter che l’index naziunal dals pretschs da consum ha cuntanschì il stadi da 175,5 puncts. Per quest mument vegn fixà l’index da las rentas tenor l’artitgel 33<sup>ter</sup> alinea 2 LAVS sin 100 puncts, medemamain sias cumponentas index dals pretschs ed index dals salaris.[^473]
+<sup>1</sup> L’emprima adattaziun da las rentas ha lieu suenter che l’index naziunal dals pretschs da consum ha cuntanschì il stadi da 175,5 puncts. Per quest mument vegn fixà l’index da las rentas tenor l’artitgel 33<sup>ter</sup> alinea 2 LAVS sin 100 puncts, medemamain sias cumponentas index dals pretschs ed index dals salaris.[^474]
 
 <sup>2</sup> L’import minimal da la renta da vegliadetgna simpla cumplaina tenor l’artitgel 34 alinea 2 LAVS sto alura vegnir fixà sin 550 francs per il proxim termin pussaivel. Fin a quel mument fixescha il Cussegl federal mintga onn il factur da revalitaziun tenor l’artitgel 30 alinea 4 sin basa dal stadi da l’index da 167,5.
 
-<sup>3</sup> Il pli baud per il medem mument po el er adattar correspundentamain las limitas d’entradas tenor l’artitgel 42 alinea 1 LAVS e tenor l’artitgel 2 alinea 1 da la Lescha federala dals 19 da mars 1965[^474] davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad (LPS) sco er la scala degressiva tenor ils artitgels 6 ed 8 LAVS.
+<sup>3</sup> Il pli baud per il medem mument po el er adattar correspundentamain las limitas d’entradas tenor l’artitgel 42 alinea 1 LAVS e tenor l’artitgel 2 alinea 1 da la Lescha federala dals 19 da mars 1965[^475] davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad (LPS) sco er la scala degressiva tenor ils artitgels 6 ed 8 LAVS.
 
-## b.–d.[^475] …
+## b.–d.[^476] …
 
-## e.[^476] Applicaziun dal regress sin terzas persunas responsablas
+## e.[^477] Applicaziun dal regress sin terzas persunas responsablas
 
-Ils artitgels 72–75 LPGA[^477] valan per cas, en ils quals l’eveniment che motivescha la cumpensaziun è capità suenter l’entrada en vigur da questas disposiziuns.
+Ils artitgels 72–75 LPGA[^478] valan per cas, en ils quals l’eveniment che motivescha la cumpensaziun è capità suenter l’entrada en vigur da questas disposiziuns.
 
 ## f. Applicaziun dal nov artitgel 30 alineas 2 e 2<sup>bis</sup> LAVS
 
-L’artitgel 30 alineas 2 e 2<sup>bis</sup> LAVS[^478] vala per las rentas che resultan da nov suenter sia entrada en vigur. Per las rentas che curran quel mument valan vinavant las disposiziuns vertentas, er sch’il gener da la renta sa mida.
+L’artitgel 30 alineas 2 e 2<sup>bis</sup> LAVS[^479] vala per las rentas che resultan da nov suenter sia entrada en vigur. Per las rentas che curran quel mument valan vinavant las disposiziuns vertentas, er sch’il gener da la renta sa mida.
 
-## g.[^479] …
+## g.[^480] …
 
-# Disposiziuns finalas da la midada dals 20 da mars 1981[^480]
+# Disposiziuns finalas da la midada dals 20 da mars 1981[^481]
 
-# Disposiziun finala da la midada dals 7 d’october 1983[^481]
+# Disposiziun finala da la midada dals 7 d’october 1983[^482]
 
-# Disposiziuns finalas da la midada dals 7 d’october 1994<br>(10. revisiun da la AVS)[^482]
+# Disposiziuns finalas da la midada dals 7 d’october 1994<br>(10. revisiun da la AVS)[^483]
 
 ## a. Subordinaziun sut l’obligaziun da s’assicurar
 
@@ -1728,7 +1768,7 @@ L’artitgel 30 alineas 2 e 2<sup>bis</sup> LAVS[^478] vala per las rentas che r
 
 <sup>2</sup> Las persunas tenor l’artitgel 1 alinea 3 ch’èn stadas assicuradas durant main che 3 onns, pon – en enclegientscha cun il patrun – sa participar a l’assicuranza entaifer 1 onn dapi l’entrada en vigur da questa midada da lescha.
 
-## b.[^483] …
+## b.[^484] …
 
 ## c. Introducziun dal nov sistem da rentas
 
@@ -1799,7 +1839,7 @@ La bunificaziun transitorica dastga dentant vegnir attribuida maximalmain per il
 
 ## g. Ulteriura valaivladad dal dretg vertent
 
-<sup>1</sup> L’artitgel 2 dal Conclus federal dals 19 da zercladur 1992[^484] concernent la meglieraziun da las prestaziuns da la AVS e da la AI sco er lur finanziaziun vala er suenter ils 31 da december 1995 per rentas, da las qualas il dretg è resultà avant il 1. da schaner 1997. L’artitgel 2 vala tenor il senn er per persunas assicuradas nubilas.
+<sup>1</sup> L’artitgel 2 dal Conclus federal dals 19 da zercladur 1992[^485] concernent la meglieraziun da las prestaziuns da la AVS e da la AI sco er lur finanziaziun vala er suenter ils 31 da december 1995 per rentas, da las qualas il dretg è resultà avant il 1. da schaner 1997. L’artitgel 2 vala tenor il senn er per persunas assicuradas nubilas.
 
 <sup>2</sup> L’artitgel 29<sup>bis</sup> alinea 2 da fin ussa vala per ils onns da contribuziun avant il 1. da schaner 1997 er sche la renta vegn determinada suenter l’entrada en vigur da la dieschavla revisiun da la AVS.
 
@@ -1809,35 +1849,35 @@ La bunificaziun transitorica dastga dentant vegnir attribuida maximalmain per il
 
 L’artitgel 18 alinea 2 vala er per cas assicurads ch’èn capitads avant il 1. da schaner 1997, sche las contribuziuns da la AVS n’èn betg vegnidas restituidas. Ma in dretg da rentas ordinarias resulta il pli baud il mument da l’entrada en vigur. L’artitgel 18 alinea 3 po vegnir applitgà per persunas, a las qualas n’èn anc vegnidas restituidas naginas contribuziuns da la AVS e da las qualas il dretg da restituziun n’è anc betg surannà.
 
-# Disposiziuns finalas da la midada dals 19 da mars 1999[^485]
+# Disposiziuns finalas da la midada dals 19 da mars 1999[^486]
 
-<sup>1</sup> Il conclus federal dals 4 d’october 1985[^486] davart la contribuziun da la Confederaziun e dals chantuns a la finanziaziun da l’assicuranza per vegls e survivents vegn abolì.
+<sup>1</sup> Il conclus federal dals 4 d’october 1985[^487] davart la contribuziun da la Confederaziun e dals chantuns a la finanziaziun da l’assicuranza per vegls e survivents vegn abolì.
 
-<sup>2</sup> …[^487]
+<sup>2</sup> …[^488]
 
-# Disposiziuns finalas da la midada dals 23 da zercladur 2000[^488]
+# Disposiziuns finalas da la midada dals 23 da zercladur 2000[^489]
 
-<sup>1</sup> Ils burgais svizzers che vivan en in pajais da la Communitad europeica e che appartegnan – il mument da l’entrada en vigur da questa lescha[^489] – a l’assicuranza facultativa, pon restar assicurads vinavant durant maximalmain 6 onns consecutivs a partir dal mument da l’entrada en vigur da questa lescha. Quellas persunas che han gia cumplenì 50 onns il mument che questa lescha entra en vigur, pon restar assicuradas vinavant, fin ch’ellas cuntanschan la vegliadetgna ordinaria da renta.
+<sup>1</sup> Ils burgais svizzers che vivan en in pajais da la Communitad europeica e che appartegnan – il mument da l’entrada en vigur da questa lescha[^490] – a l’assicuranza facultativa, pon restar assicurads vinavant durant maximalmain 6 onns consecutivs a partir dal mument da l’entrada en vigur da questa lescha. Quellas persunas che han gia cumplenì 50 onns il mument che questa lescha entra en vigur, pon restar assicuradas vinavant, fin ch’ellas cuntanschan la vegliadetgna ordinaria da renta.
 
-<sup>2</sup> Ils burgais svizzers che vivan en in pajais ordaifer la Communitad europeica e che appartegnan – il mument da l’entrada en vigur da questa lescha[^490] – a l’assicuranza facultativa, pon restar assicurads uschè ditg ch’els adempleschan las cundiziuns d’assicuranza.
+<sup>2</sup> Ils burgais svizzers che vivan en in pajais ordaifer la Communitad europeica e che appartegnan – il mument da l’entrada en vigur da questa lescha[^491] – a l’assicuranza facultativa, pon restar assicurads uschè ditg ch’els adempleschan las cundiziuns d’assicuranza.
 
 <sup>3</sup> Prestaziuns d’assistenza currentas per burgais svizzers a l’exteriur vegnan pajadas en la medema dimensiun er suenter l’entrada en vigur da questa lescha, e quai uschè ditg ch’els adempleschan en quest reguard las premissas concernent las entradas.
 
-# Disposiziuns finalas da la midada dals 14 da december 2001[^491]
+# Disposiziuns finalas da la midada dals 14 da december 2001[^492]
 
-<sup>1</sup> Las persunas che vivan en Islanda, en il Liechtenstein u en Norvegia e che appartegnan – il mument da l’entrada en vigur da la Lescha federala concernent las disposiziuns davart la libra circulaziun da persunas en la Cunvegna dals 21 da zercladur 2001[^492] per midar la Convenziun per la fundaziun da l’Associaziun europeica da commerzi liber – a l’assicuranza facultativa, pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir dal mument da l’entrada en vigur da la midada dals 14 da december 2001[^493]. Persunas che han gia cumplenì 50 onns il mument che questa midada entra en vigur, pon restar assicuradas vinavant, fin ch’ellas cuntanschan la vegliadetgna ordinaria da renta.
+<sup>1</sup> Las persunas che vivan en Islanda, en il Liechtenstein u en Norvegia e che appartegnan – il mument da l’entrada en vigur da la Lescha federala concernent las disposiziuns davart la libra circulaziun da persunas en la Cunvegna dals 21 da zercladur 2001[^493] per midar la Convenziun per la fundaziun da l’Associaziun europeica da commerzi liber – a l’assicuranza facultativa, pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir dal mument da l’entrada en vigur da la midada dals 14 da december 2001[^494]. Persunas che han gia cumplenì 50 onns il mument che questa midada entra en vigur, pon restar assicuradas vinavant, fin ch’ellas cuntanschan la vegliadetgna ordinaria da renta.
 
 <sup>2</sup> Prestaziuns d’assistenza currentas per burgais svizzers en Islanda, en il Liechtenstein u en Norvegia vegnan pajadas en la medema dimensiun er suenter l’entrada en vigur da la midada dals 14 da december 2001, e quai uschè ditg ch’els adempleschan en quest reguard las premissas concernent las entradas.
 
-# Disposiziun finala da la midada dals 19 da december 2003[^494]
+# Disposiziun finala da la midada dals 19 da december 2003[^495]
 
-# Disposiziuns finalas da la midada dals 17 da december 2004[^495]
+# Disposiziuns finalas da la midada dals 17 da december 2004[^496]
 
-<sup>1</sup> Persunas che vivan en la Republica Tscheca, en Estonia, en Cipra, en Lettonia, en Lituania, en Ungaria, a Malta, en Pologna, en Slovenia u en la Republica Slovaca e che appartegnan – il mument da l’entrada en vigur dal protocol dals 26 d’october 2004[^496] concernent l’extensiun da la Cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE – a l’assicuranza facultativa, pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir da l’entrada en vigur da quest protocol. Persunas che han gia cumplenì 50 onns il mument che questa midada entra en vigur, pon restar assicuradas vinavant, fin ch’ellas cuntanschan la vegliadetgna da referenza[^497].
+<sup>1</sup> Persunas che vivan en la Republica Tscheca, en Estonia, en Cipra, en Lettonia, en Lituania, en Ungaria, a Malta, en Pologna, en Slovenia u en la Republica Slovaca e che appartegnan – il mument da l’entrada en vigur dal protocol dals 26 d’october 2004[^497] concernent l’extensiun da la Cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE – a l’assicuranza facultativa, pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir da l’entrada en vigur da quest protocol. Persunas che han gia cumplenì 50 onns il mument che questa midada entra en vigur, pon restar assicuradas vinavant, fin ch’ellas cuntanschan la vegliadetgna da referenza[^498].
 
 <sup>2</sup> Prestaziuns d’assistenza currentas per burgais svizzers en la Republica Tscheca, en Estonia, en Cipra, en Lettonia, en Lituania, en Ungaria, a Malta, en Pologna, en Slovenia ed en la Republica Slovaca vegnan pajadas en la medema dimensiun er suenter l’entrada en vigur dal protocol dals 26 d’october 2004 concernent l’extensiun da la Cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE, e quai uschè ditg ch’ils retschaviders adempleschan en quest reguard las premissas concernent las entradas.
 
-# Disposiziuns finalas da la midada dals 23 da zercladur 2006[^498]
+# Disposiziuns finalas da la midada dals 23 da zercladur 2006[^499]
 
 <sup>1</sup> A tut las persunas, a las qualas èn attribuids numers d’assicuranza tenor il dretg vegl il mument da l’entrada en vigur da questa midada, vegn attribuì in nov numer d’assicuranza.
 
@@ -1845,35 +1885,35 @@ L’artitgel 18 alinea 2 vala er per cas assicurads ch’èn capitads avant il 1
 
 <sup>3</sup> Ils servetschs e las instituziuns che n’adempleschan betg las premissas per duvrar sistematicamain il numer d’assicuranza tenor il dretg nov, dastgan duvrar anc durant 5 onns il numer d’assicuranza tenor il dretg vegl.
 
-# Disposiziun transitorica da la midada dals 6 d’october 2006[^499]
+# Disposiziun transitorica da la midada dals 6 d’october 2006[^500]
 
-<sup>1</sup> Fin a l’entrada en vigur d’ina regulaziun chantunala per finanziar la tgira ed assistenza a chasa determineschan ils chantuns – sin basa dals salaris da l’onn precedent e sin basa da la procentuala ch’è decisiva per l’autezza da las contribuziuns da l’onn chalendar – la summa da las subvenziuns che vegnan pajadas ad instituziuns privatas d’utilitad publica (instituziuns responsablas per la spitex) che han survegnì subvenziuns da la AVS tenor l’artitgel 101<sup>bis</sup> dal dretg vegl. Els ston far quai avant l’entrada en vigur da la Lescha federala dals 6 d’october 2006[^500] davart il relasch e la midada da decrets tar la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF). Ultra da quai ston els pajar 30 francs per mintga di da dimora en in center da di ed 1 franc per mintga past che vegn repartì.
+<sup>1</sup> Fin a l’entrada en vigur d’ina regulaziun chantunala per finanziar la tgira ed assistenza a chasa determineschan ils chantuns – sin basa dals salaris da l’onn precedent e sin basa da la procentuala ch’è decisiva per l’autezza da las contribuziuns da l’onn chalendar – la summa da las subvenziuns che vegnan pajadas ad instituziuns privatas d’utilitad publica (instituziuns responsablas per la spitex) che han survegnì subvenziuns da la AVS tenor l’artitgel 101<sup>bis</sup> dal dretg vegl. Els ston far quai avant l’entrada en vigur da la Lescha federala dals 6 d’october 2006[^501] davart il relasch e la midada da decrets tar la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF). Ultra da quai ston els pajar 30 francs per mintga di da dimora en in center da di ed 1 franc per mintga past che vegn repartì.
 
-<sup>2</sup> …[^501]
+<sup>2</sup> …[^502]
 
-# Disposiziuns transitoricas da la midada dals 13 da zercladur 2008[^502]
+# Disposiziuns transitoricas da la midada dals 13 da zercladur 2008[^503]
 
-<sup>1</sup> Persunas che vivan en Bulgaria u en Rumenia e che appartegnan – il mument da l’entrada en vigur dal protocol dals 27 da matg 2008[^503] concernent l’extensiun da la cunvegna dals 21 da zercladur 1999 davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE Bulgaria e Rumenia – a l’assicuranza facultativa, pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir da l’entrada en vigur da quest protocol. Persunas che han gia cumplenì 50 onns il mument che questa midada entra en vigur, pon restar assicuradas vinavant fin ch’ellas cuntanschan la vegliadetgna da referenza.
+<sup>1</sup> Persunas che vivan en Bulgaria u en Rumenia e che appartegnan – il mument da l’entrada en vigur dal protocol dals 27 da matg 2008[^504] concernent l’extensiun da la cunvegna dals 21 da zercladur 1999 davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE Bulgaria e Rumenia – a l’assicuranza facultativa, pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir da l’entrada en vigur da quest protocol. Persunas che han gia cumplenì 50 onns il mument che questa midada entra en vigur, pon restar assicuradas vinavant fin ch’ellas cuntanschan la vegliadetgna da referenza.
 
 <sup>2</sup> Prestaziuns d’assistenza currentas per burgais svizzers en Bulgaria ed en Rumenia vegnan pajadas en la medema dimensiun er suenter l’entrada en vigur dal protocol dals 27 da matg 2008 concernent l’extensiun da la cunvegna davart la libra circulaziun da persunas sin ils novs stadis commembers da la CE Bulgaria e Rumenia, e quai uschè ditg ch’ils retschaviders adempleschan en quest reguard las premissas concernent las entradas.
 
-# Disposiziun transitorica da la midada dals 17 da zercladur 2011[^504]
+# Disposiziun transitorica da la midada dals 17 da zercladur 2011[^505]
 
 Scuntrada da deducziuns admessas tenor il dretg fiscal
 
 L’artitgel 9 alinea 4 vala per tut las entradas or d’activitad da gudogn independenta, ch’èn vegnidas annunziadas da las autoritads fiscalas suenter l’entrada en vigur da questa midada.
 
-# Disposiziuns transitoricas tar la midada dals 17 da zercladur 2016[^505]
+# Disposiziuns transitoricas tar la midada dals 17 da zercladur 2016[^506]
 
-<sup>1</sup> Persunas che vivan en Croazia e che appartegnan – il mument da l’entrada en vigur dal protocol dals 4 da mars 2016[^506] tar la Cunvegna dals 21 da zercladur 1999[^507] tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas – a l’assicuranza facultativa, pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir da l’entrada en vigur da quest protocol en vista a l’admissiun da la Republica da la Croazia sco part contractanta pervia da sia participaziun a l’Uniun europeica. Persunas che han gia cumplenì 50 onns il mument che questa midada entra en vigur, pon restar assicuradas vinavant fin ch’ellas cuntanschan la vegliadetgna da referenza.
+<sup>1</sup> Persunas che vivan en Croazia e che appartegnan – il mument da l’entrada en vigur dal protocol dals 4 da mars 2016[^507] tar la Cunvegna dals 21 da zercladur 1999[^508] tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da persunas – a l’assicuranza facultativa, pon restar assicuradas vinavant durant maximalmain 6 onns consecutivs a partir da l’entrada en vigur da quest protocol en vista a l’admissiun da la Republica da la Croazia sco part contractanta pervia da sia participaziun a l’Uniun europeica. Persunas che han gia cumplenì 50 onns il mument che questa midada entra en vigur, pon restar assicuradas vinavant fin ch’ellas cuntanschan la vegliadetgna da referenza.
 
 <sup>2</sup> Prestaziuns d’assistenza currentas per burgais svizzers en Croazia vegnan pajadas en la medema dimensiun er suenter l’entrada en vigur da quest protocol, e quai uschè ditg ch’ils retschaviders adempleschan en quest reguard las premissas concernent las entradas.
 
-# Disposiziuns finalas da la midada dals 18 da december 2020[^508]
+# Disposiziuns finalas da la midada dals 18 da december 2020[^509]
 
 Ils posts e las instituziuns che dovran il numer da la AVS tenor il dretg vertent, ston avair prendì las mesiras tecnicas ed organisatoricas tenor l’artitgel 153*d* entaifer 1 onn suenter l’entrada en vigur da la midada dals 18 da december 2020.
 
-# Disposiziuns transitoricas da la midada dals 17 da december 2021 (AVS 21)[^509]
+# Disposiziuns transitoricas da la midada dals 17 da december 2021 (AVS 21)[^510]
 
 a. Vegliadetgna da referenza da las dunnas
 
@@ -1891,7 +1931,7 @@ Las persunas che n’han anc betg cumplenì 70 onns il mument da l’entrada en 
 
 c. Tariffas da reducziun per dunnas en cas d’ina retratga anticipada da la renta da vegliadetgna
 
-Durant la perioda da la retratga anticipada da las rentas da vegliadetgna da las dunnas vala vinavant il dretg vertent, sche la retratga anticipada cuntinuescha il mument da l’entrada en vigur da l’artitgel 40*c*. Uschespert che la persuna assicurada cuntanscha la vegliadetgna da referenza, vegn sia renta da vegliadetgna calculada da nov tenor l’artitgel 29<sup>bis</sup>, resguardond las tariffas da reducziun da l’artitgel 40*c*[^510].
+Durant la perioda da la retratga anticipada da las rentas da vegliadetgna da las dunnas vala vinavant il dretg vertent, sche la retratga anticipada cuntinuescha il mument da l’entrada en vigur da l’artitgel 40*c*. Uschespert che la persuna assicurada cuntanscha la vegliadetgna da referenza, vegn sia renta da vegliadetgna calculada da nov tenor l’artitgel 29<sup>bis</sup>, resguardond las tariffas da reducziun da l’artitgel 40*c*[^511].
 
 d. Vegliadetgna per la retratga anticipada
 
@@ -1901,7 +1941,7 @@ e. Adattaziun da las tariffas d’augmentaziun e da reducziun
 
 Il Cussegl federal fixescha las tariffas d’augmentaziun tenor l’artitgel 39 alinea 3 e las tariffas da reducziun tenor l’artitgel 40*a* alineas 1 e 3 il pli baud per il 1. da schaner 2027.
 
-# Disposiziuns finalas da la midada dals 17 da zercladur 2022 (modernisaziun da la surveglianza)[^511]
+# Disposiziuns finalas da la midada dals 17 da zercladur 2022 (modernisaziun da la surveglianza)[^512]
 
 <sup>1</sup> Entaifer 5 onns suenter l’entrada en vigur da la midada dals 17 da zercladur 2022 fan ils chantuns las adattaziuns organisatoricas che resultan per els tras l’artitgel 61.
 
@@ -1909,7 +1949,7 @@ Il Cussegl federal fixescha las tariffas d’augmentaziun tenor l’artitgel 39 
 
 Agiunta
 
-# Tariffa dals dazis sin il tubac<sup>[^512]</sup>
+# Tariffa dals dazis sin il tubac
 
 [^1]: Agiuntà l’abreviaziun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
 [^2]: SR 101
@@ -1932,13 +1972,13 @@ Agiunta
 [^19]: Expressiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1). Questa midada è vegnida resguardada en l’entir decret.
 [^20]: Versiun tenor la cifra II 10 da l’agiunta da la Lescha davart il stadi ospitant dals 22 da zer. 2007, en vigur dapi il 1. da schan. 2008 (AS 2007 6637; BBl 2006 8017).
 [^21]: SR 192.12
-[^22]: Versiun tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
+[^22]: Integrà tras la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
 [^23]: Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2677; BBl 1999 4983).
 [^24]: Versiun tenor la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2677; BBl 1999 4983).
 [^25]: Versiun tenor la cifra I 3 da la LF dals 14 da dec. 2001 concernent las disposiziuns davart la libra circulaziun da persunas en la cunvegna per midar la Convenziun davart la constituziun da la AECL, en vigur dapi il 1. da zer. 2002 (AS 2002 685; BBl 2001 4963).
-[^26]: Import tenor l’art. 2 al. 2 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
+[^26]: Import tenor l’art. 2 al. 2 da l’O dals 28 d’avust 2024 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG a partir da l’onn 2025, en vigur dapi il 1. da schan. 2025 (AS 2024 463).
 [^27]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
-[^28]: Import tenor l’art. 2 al. 2 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
+[^28]: Import tenor l’art. 2 al. 2 da l’O dals 28 d’avust 2024 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG a partir da l’onn 2025, en vigur dapi il 1. da schan. 2025 (AS 2024 463).
 [^29]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^30]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
 [^31]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
@@ -1957,10 +1997,10 @@ Agiunta
 [^44]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^45]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 [^46]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
-[^47]: Import tenor l’art. 1 lit. a da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
-[^48]: Import tenor l’art. 1 lit. b da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
-[^49]: Import tenor l’art. 2 al. 1 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
-[^50]: Import tenor l’art. 2 al. 2 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
+[^47]: Import tenor l’art. 1 lit. a da l’O dals 28 d’avust 2024 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG a partir da l’onn 2025, en vigur dapi il 1. da schan. 2025 (AS 2024 463).
+[^48]: Import tenor l’art. 1 lit. b da l’O dals 28 d’avust 2024 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG a partir da l’onn 2025, en vigur dapi il 1. da schan. 2025 (AS 2024 463).
+[^49]: Import tenor l’art. 2 al. 1 da l’O dals 28 d’avust 2024 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG a partir da l’onn 2025, en vigur dapi il 1. da schan. 2025 (AS 2024 463).
+[^50]: Import tenor l’art. 2 al. 2 da l’O dals 28 d’avust 2024 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG a partir da l’onn 2025, en vigur dapi il 1. da schan. 2025 (AS 2024 463).
 [^51]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 [^52]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^53]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS) (AS 1996 2466; BBl 1990 II 1). Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
@@ -1970,38 +2010,38 @@ Agiunta
 [^57]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543). Guardar disp. trans. da questa midada a la fin da quest text.
 [^58]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS) (AS 1978 391; BBl 1976 III 1). Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 [^59]: Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^60]: Import tenor l’art. 2 al. 2 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
+[^60]: Import tenor l’art. 2 al. 2 da l’O dals 28 d’avust 2024 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG a partir da l’onn 2025, en vigur dapi il 1. da schan. 2025 (AS 2024 463).
 [^61]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
 [^62]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 [^63]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
 [^64]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^65]: Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^66]: Versiun tenor la cifra I da la LF dals 30 da sett. 1953, en vigur dapi il 1. da schan. 1954 (AS 1954 211; BBl 1953 II 81).
-[^67]: SR 831.20
-[^68]: Integrà tras la cifra I da la LF dals 16 da dec. 2005, en vigur dapi il 1. da schan. 2007 (AS 2006 4817; BBl 2002 6845).
-[^69]: SR 830.1
-[^70]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^71]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^72]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^73]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^74]: Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^75]: Integrà tras la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
-[^76]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^77]: Integrà tras la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
-[^78]: Expressiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543). Questa midada è vegnida resguardada en l’entir text.
-[^79]: SR 281.1
-[^80]: Versiun tenor la cifra I da la LF dals 30 da sett. 1953, en vigur dapi il 1. da schan. 1954 (AS 1954 211; BBl 1953 II 81).
-[^81]: SR 830.1
-[^82]: Versiun da l’emprima e da la segunda frasa tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^83]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^84]: SR 281.1
-[^85]: Versiun da la quarta frasa tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^86]: A l’art. 20 al. 3 en la versiun dals 30 da sett. 1953 correspunda oz l’art. 20 al. 2 en la versiun dals 7 d’oct. 1994.
-[^87]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^88]: Abolì tras la cifra I da la LF dals 4 d’oct. 1968, cun effect dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^89]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^66]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^67]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^68]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+[^69]: Versiun tenor la cifra I da la LF dals 30 da sett. 1953, en vigur dapi il 1. da schan. 1954 (AS 1954 211; BBl 1953 II 81).
+[^70]: SR 831.20
+[^71]: Integrà tras la cifra I da la LF dals 16 da dec. 2005, en vigur dapi il 1. da schan. 2007 (AS 2006 4817; BBl 2002 6845).
+[^72]: SR 830.1
+[^73]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^74]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^75]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^76]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^77]: Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
+[^78]: Integrà tras la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
+[^79]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^80]: Integrà tras la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
+[^81]: Expressiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543). Questa midada è vegnida resguardada en l’entir text.
+[^82]: SR 281.1
+[^83]: Versiun tenor la cifra I da la LF dals 30 da sett. 1953, en vigur dapi il 1. da schan. 1954 (AS 1954 211; BBl 1953 II 81).
+[^84]: SR 830.1
+[^85]: Versiun da l’emprima e da la segunda frasa tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^86]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^87]: SR 281.1
+[^88]: Versiun da la quarta frasa tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^89]: A l’art. 20 al. 3 en la versiun dals 30 da sett. 1953 correspunda oz l’art. 20 al. 2 en la versiun dals 7 d’oct. 1994.
 [^90]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^91]: Versiun tenor la cifra I 5 da la LF dals 28 da sett. 2018 davart la refurma fiscala e la finanziaziun da la AVS, en vigur dapi il 1. da schan. 2020 (AS 2019 2395 2413; BBl 2018 2527).
+[^91]: Abolì tras la cifra I da la LF dals 4 d’oct. 1968, cun effect dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
 [^92]: Versiun tenor la cifra II da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1964 (AS 1964 285; BBl 1963 II 517).
 [^93]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^94]: Abolì la segunda frasa tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
@@ -2090,336 +2130,336 @@ Agiunta
 [^177]: La designaziun da l’unitad administrativa è vegnida adattada applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937).
 [^178]: Versiun tenor la cifra I da la LF dals 13 da dec. 1991 (AS 1992 1286; BBl 1991 I 217).
 [^179]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^180]: Import e stadi da l’index tenor ils art. 3 e 4 da l’O 23 dals 12 d’oct. 2022 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG, en vigur dapi il 1. da schan. 2023 (AS 2022 604).
-[^181]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^182]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^183]: Versiun da la segunda frasa tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^184]: Integrà tras la cifra I da la LF dals 19 da dec. 1963 (AS 1964 285; BBl 1963 II 517). Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^185]: Guardar disp. fin. da la midada dals 7 d’oct. 1994 a la fin da quest text.
-[^186]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^187]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^188]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^180]: Import e stadi da l’index tenor ils art. 3 e 4 da l’O dals 28 d’avust 2024 davart adattaziuns al svilup dals salaris e dals pretschs tar la AVS/AI/CG a partir da l’onn 2025, en vigur dapi il 1. da schan. 2025 (AS 2024 463).
+[^181]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dal 1. da schan. 2025 fin ils 31 da dec. 2033 (AS 2023 92; BBl 2019 6305).
+[^182]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^183]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^184]: Versiun da la segunda frasa tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^185]: Integrà tras la cifra I da la LF dals 19 da dec. 1963 (AS 1964 285; BBl 1963 II 517). Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^186]: Guardar disp. fin. da la midada dals 7 d’oct. 1994 a la fin da quest text.
+[^187]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^188]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
 [^189]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^190]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^191]: Versiun tenor la cifra I da la LF dals 19 da zer. 1959, en vigur dapi il 1. da schan. 1960 (AS 1959 854; BBl 1958 II 1137).
-[^192]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
-[^193]: Integrà tras la cifra I da la LF dals 30 da zer. 1972 (AS 1972 2483; BBl 1971 II 1057). Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^194]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305). Guardar er disp. trans. da questa midada a la fin dal text.
-[^195]: Oriundamain sco cifra IV avant l’art. 39 e pli tard avant l’art. 40.
-[^196]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
-[^197]: SR 830.1
-[^198]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 6 d’oct. 2006 (5. revisiun da la AI), en vigur dapi il 1. da schan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^199]: Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1980 (AS 1978 391, 1979 1365 art. 1; BBl 1976 III 1).
-[^200]: Versiun dal titel tenor la cifra I da la LF dals 19 da zer. 1959, en vigur dapi il 1. da schan. 1960 (AS 1959 854; BBl 1958 II 1137).
-[^201]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^202]: SR 830.1
-[^203]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^204]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^205]: Abolì tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), cun effect dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^206]: SR 830.1
-[^207]: Abolì tras la cifra I da la LF dals 21 da dec. 1956 (AS 1957 262; BBl 1956 I 1429). Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^208]: Integrà tras la cifra I da la LF dals 4 d’oct. 1968 (AS 1969 111; BBl 1968 I 602). Versiun tenor la cifra 4 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras), en vigur dapi il 1. da schan. 2012 (AS 2011 5659; BBl 2010 1817).
-[^209]: Integrà tras la cifra I da la LF dals 22 da dec. 1955 (AS 1956 651; BBl 1955 II 1088). Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^210]: Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^211]: SR 830.1
-[^212]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^213]: Integrà tras la cifra I 1 da la LF dals 13 da zer. 2008 davart la reordinaziun da la finanziaziun da la tgira, en vigur dapi il 1. da schan. 2011 (AS 2009 3517 6847 cifra I; BBl 2005 2033).
-[^214]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^215]: Versiun tenor la cifra I 1 da la LF dals 13 da zer. 2008 davart la reordinaziun da la finanziaziun da la tgira, en vigur dapi il 1. da schan. 2011 (AS 2009 3517 6847 cifra I; BBl 2005 2033).
-[^216]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^217]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 1981 davart l’assicuranza d’accidents, en vigur dapi il 1. da schan. 1984 (AS 1982 1676 1724 art. 1 al. 1; BBl 1976 III 141).
-[^218]: SR 831.20
-[^219]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^220]: Expressiun tenor la cifra II da la LF dals 22 da mars 1991 (3. revisiun da la AI), en vigur dapi il 1. da schan. 1992 (AS 1991 2377; BBl 1988 II 1333).
-[^221]: Integrà tras la cifra 4 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras) (AS 2011 5659; BBl 2010 1817). Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^222]: SR 831.20
-[^223]: Oriundamain art. 43ter. Integrà tras la cifra I da la LF dals 4 d’oct. 1968 (AS 1969 111; BBl 1968 I 602). Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^224]: SR 830.1
-[^225]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da mars 2003 (4. revisiun da la AI), en vigur dapi il 1. da schan. 2004 (AS 2003 3837; BBl 2001 3205).
+[^190]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^191]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^192]: Versiun tenor la cifra I da la LF dals 19 da zer. 1959, en vigur dapi il 1. da schan. 1960 (AS 1959 854; BBl 1958 II 1137).
+[^193]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
+[^194]: Integrà tras la cifra I da la LF dals 30 da zer. 1972 (AS 1972 2483; BBl 1971 II 1057). Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^195]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024, art. 40c en vigur dal 1. da schan. 2025 fin ils 31 da dec. 2033 (AS 2023 92; BBl 2019 6305). Guardar er disp. trans. da questa midada a la fin dal text.
+[^196]: Oriundamain sco cifra IV avant l’art. 39 e pli tard avant l’art. 40.
+[^197]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
+[^198]: SR 830.1
+[^199]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 6 d’oct. 2006 (5. revisiun da la AI), en vigur dapi il 1. da schan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^200]: Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1980 (AS 1978 391, 1979 1365 art. 1; BBl 1976 III 1).
+[^201]: Versiun dal titel tenor la cifra I da la LF dals 19 da zer. 1959, en vigur dapi il 1. da schan. 1960 (AS 1959 854; BBl 1958 II 1137).
+[^202]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^203]: SR 830.1
+[^204]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^205]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^206]: Abolì tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), cun effect dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^207]: SR 830.1
+[^208]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^209]: Integrà tras la cifra I da la LF dals 4 d’oct. 1968 (AS 1969 111; BBl 1968 I 602). Versiun tenor la cifra 4 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras), en vigur dapi il 1. da schan. 2012 (AS 2011 5659; BBl 2010 1817).
+[^210]: Integrà tras la cifra I da la LF dals 22 da dec. 1955 (AS 1956 651; BBl 1955 II 1088). Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^211]: Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
+[^212]: SR 830.1
+[^213]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^214]: Integrà tras la cifra I 1 da la LF dals 13 da zer. 2008 davart la reordinaziun da la finanziaziun da la tgira, en vigur dapi il 1. da schan. 2011 (AS 2009 3517 6847 cifra I; BBl 2005 2033).
+[^215]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^216]: Versiun tenor la cifra I 1 da la LF dals 13 da zer. 2008 davart la reordinaziun da la finanziaziun da la tgira, en vigur dapi il 1. da schan. 2011 (AS 2009 3517 6847 cifra I; BBl 2005 2033).
+[^217]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^218]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 1981 davart l’assicuranza d’accidents, en vigur dapi il 1. da schan. 1984 (AS 1982 1676 1724 art. 1 al. 1; BBl 1976 III 141).
+[^219]: SR 831.20
+[^220]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^221]: Expressiun tenor la cifra II da la LF dals 22 da mars 1991 (3. revisiun da la AI), en vigur dapi il 1. da schan. 1992 (AS 1991 2377; BBl 1988 II 1333).
+[^222]: Integrà tras la cifra 4 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras) (AS 2011 5659; BBl 2010 1817). Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^223]: SR 831.20
+[^224]: Oriundamain art. 43ter. Integrà tras la cifra I da la LF dals 4 d’oct. 1968 (AS 1969 111; BBl 1968 I 602). Versiun tenor la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
+[^225]: SR 830.1
 [^226]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da mars 2003 (4. revisiun da la AI), en vigur dapi il 1. da schan. 2004 (AS 2003 3837; BBl 2001 3205).
-[^227]: SR 831.20
-[^228]: Numeraziun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^229]: Oriundamain art. 43quater. Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^230]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^231]: SR 830.1
-[^232]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^233]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^234]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^235]: SR 830.1
-[^236]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^237]: Abolì tras la cifra 2 da l’agiunta da la LF dals 20 da mars 1981 davart l’assicuranza d’accidents, cun effect dapi il 1. da schan. 1984 (AS 1982 1676 1724 art. 1 al. 1; BBl 1976 III 141).
-[^238]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS) (AS 1978 391; BBl 1976 III 1). Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^239]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^240]: SR 830.1
-[^241]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^242]: Oriundamain: art. 49a. Integrà tras la cifra I da la LF dals 23 da zer. 2000 (AS 2000 2749; BBl 2000 255). Versiun tenor la cifra 5 da l’agiunta 2 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^243]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^244]: SR 0.142.112.681
-[^245]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^227]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da mars 2003 (4. revisiun da la AI), en vigur dapi il 1. da schan. 2004 (AS 2003 3837; BBl 2001 3205).
+[^228]: SR 831.20
+[^229]: Numeraziun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^230]: Oriundamain art. 43quater. Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
+[^231]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^232]: SR 830.1
+[^233]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^234]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^235]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^236]: SR 830.1
+[^237]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^238]: Abolì tras la cifra 2 da l’agiunta da la LF dals 20 da mars 1981 davart l’assicuranza d’accidents, cun effect dapi il 1. da schan. 1984 (AS 1982 1676 1724 art. 1 al. 1; BBl 1976 III 141).
+[^239]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS) (AS 1978 391; BBl 1976 III 1). Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^240]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^241]: SR 830.1
+[^242]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^243]: Oriundamain: art. 49a. Integrà tras la cifra I da la LF dals 23 da zer. 2000 (AS 2000 2749; BBl 2000 255). Versiun tenor la cifra 5 da l’agiunta 2 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^244]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^245]: SR 0.142.112.681
 [^246]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
 [^247]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^248]: Integrà tras la cifra I da la LF dals 23 da zer. 2000 (AS 2000 2749; BBl 2000 255). Versiun tenor la cifra IV al. 2 da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^249]: Abolì tras la cifra I da l’O da l’AF dals 21 da zer. 2002, cun effect dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
-[^250]: Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2749; BBl 2000 255).
-[^251]: SR 830.1
-[^252]: Versiun tenor la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-[^253]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-[^254]: Expressiun tenor la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
-[^255]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-[^256]: SR 431.01
-[^257]: Integrà tras l’art. 36 da la LF dals 18 da mars 2016 davart la registraziun da las malsognas da cancer, en vigur dapi il 1. Jan. 2020 (AS 2018 2005; BBl 2014 8727).
-[^258]: SR 818.33
-[^259]: Integrà tras la cifra 8 da l’agiunta da la LF dals 23 da dec. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Versiun tenor la cifra II 14 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch d’infurmaziun, en vigur dapi il 1. da sett. 2017 (AS 2017 4095; BBl 2014 2105).
-[^260]: SR 121
-[^261]: SR 281.1
-[^262]: Integrà tras la cifra 26 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^263]: SR 210
-[^264]: Integrà tras la cifra 8 da l’agiunta da la LF dals 23 da dec. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Abolì tras la cifra II 14 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch d’infurmaziun, cun effect dapi il 1. da sett. 2017 (AS 2017 4095; BBl 2014 2105).
-[^265]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 14 da dec. 2018 (regulaziuns da procedura e sistems d’infurmaziun), en vigur dapi il 1. da zer. 2019 (AS 2019 1413; BBl 2018 1685).
-[^266]: SR 142.20
-[^267]: Versiun tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
-[^268]: SR 822.41
-[^269]: Abolì la cifra I da l’O da l’AF dals 21 da zer. 2002 (AS 2002 3453; BBl 2002 803). Versiun tenor la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
-[^270]: Versiun tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
+[^248]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^249]: Integrà tras la cifra I da la LF dals 23 da zer. 2000 (AS 2000 2749; BBl 2000 255). Versiun tenor la cifra IV al. 2 da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^250]: Abolì tras la cifra I da l’O da l’AF dals 21 da zer. 2002, cun effect dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
+[^251]: Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2749; BBl 2000 255).
+[^252]: SR 830.1
+[^253]: Versiun tenor la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+[^254]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+[^255]: Expressiun tenor la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^256]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+[^257]: SR 431.01
+[^258]: Integrà tras l’art. 36 da la LF dals 18 da mars 2016 davart la registraziun da las malsognas da cancer, en vigur dapi il 1. Jan. 2020 (AS 2018 2005; BBl 2014 8727).
+[^259]: SR 818.33
+[^260]: Integrà tras la cifra 8 da l’agiunta da la LF dals 23 da dec. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Versiun tenor la cifra II 14 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch d’infurmaziun, en vigur dapi il 1. da sett. 2017 (AS 2017 4095; BBl 2014 2105).
+[^261]: SR 121
+[^262]: SR 281.1
+[^263]: Integrà tras la cifra 26 da l’agiunta da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^264]: SR 210
+[^265]: Integrà tras la cifra 8 da l’agiunta da la LF dals 23 da dec. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Abolì tras la cifra II 14 da l’agiunta da la LF dals 25 da sett. 2015 davart il servetsch d’infurmaziun, cun effect dapi il 1. da sett. 2017 (AS 2017 4095; BBl 2014 2105).
+[^266]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 14 da dec. 2018 (regulaziuns da procedura e sistems d’infurmaziun), en vigur dapi il 1. da zer. 2019 (AS 2019 1413; BBl 2018 1685).
+[^267]: SR 142.20
+[^268]: Versiun tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
+[^269]: SR 822.41
+[^270]: Abolì la cifra I da l’O da l’AF dals 21 da zer. 2002 (AS 2002 3453; BBl 2002 803). Versiun tenor la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
 [^271]: Versiun tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
-[^272]: Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2749; BBl 2000 255).
-[^273]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^274]: SR 831.42
-[^275]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^276]: SR 831.20
-[^277]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015 (assicuranza cunter accidents e prevenziun d’accidents), en vigur dapi il 1. da schan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
-[^278]: SR 832.20
-[^279]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015 (assicuranza cunter accidents e prevenziun d’accidents), en vigur dapi il 1. da schan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
-[^280]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^281]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^282]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-[^283]: SR 830.1
-[^284]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^272]: Versiun tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
+[^273]: Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2749; BBl 2000 255).
+[^274]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^275]: SR 831.42
+[^276]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^277]: SR 831.20
+[^278]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015 (assicuranza cunter accidents e prevenziun d’accidents), en vigur dapi il 1. da schan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
+[^279]: SR 832.20
+[^280]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da sett. 2015 (assicuranza cunter accidents e prevenziun d’accidents), en vigur dapi il 1. da schan. 2017 (AS 2016 4375; BBl 2008 5395, 2014 7911).
+[^281]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^282]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^283]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+[^284]: SR 830.1
 [^285]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^286]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS) (AS 2007 5259; BBl 2006 501). Abolì tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^287]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^288]: Abolì tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), cun effect dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^289]: Guardar disp. fin. da la midada dals 7 d’oct. 1994 a la fin da quest text.
-[^290]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
-[^291]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^292]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^293]: SR 220
-[^294]: Versiun tenor la cifra 21 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
-[^295]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^296]: SR 830.1
-[^297]: Versiun tenor la cifra I da la LF dals 30 da sett. 1953, en vigur dapi il 1. da schan. 1954 (AS 1954 211; BBl 1953 II 81).
-[^298]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^286]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^287]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS) (AS 2007 5259; BBl 2006 501). Abolì tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^288]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^289]: Abolì tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), cun effect dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^290]: Guardar disp. fin. da la midada dals 7 d’oct. 1994 a la fin da quest text.
+[^291]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
+[^292]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^293]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^294]: SR 220
+[^295]: Versiun tenor la cifra 21 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^296]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^297]: SR 830.1
+[^298]: Versiun tenor la cifra I da la LF dals 30 da sett. 1953, en vigur dapi il 1. da schan. 1954 (AS 1954 211; BBl 1953 II 81).
 [^299]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^300]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^301]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^302]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^303]: SR 830.1
-[^304]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^305]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^306]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^307]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^308]: SR 830.1
-[^309]: Versiun da la terza frasa tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^310]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^311]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^312]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^313]: Abolì la frasa tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^314]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^301]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^302]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^303]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^304]: SR 830.1
+[^305]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^306]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^307]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^308]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^309]: SR 830.1
+[^310]: Versiun da la terza frasa tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^311]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^312]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^313]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^314]: Abolì la frasa tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
 [^315]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
 [^316]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^317]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^318]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^317]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^318]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
 [^319]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1). Guardar er disp. fin. a la fin da quest text.
-[^320]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1). Guardar er disp. fin. a la fin da quest text.
-[^321]: Expressiun tenor la cifra III da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^322]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^323]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^324]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^325]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^320]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1). Guardar er disp. fin. a la fin da quest text.
+[^321]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^322]: Expressiun tenor la cifra III da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^323]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^324]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^325]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
 [^326]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^327]: Versiun tenor la cifra I da la LF dals 30 da sett. 1953, en vigur dapi il 1. da schan. 1954 (AS 1954 211; BBl 1953 II 81).
-[^328]: Versiun da la segunda frasa tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
-[^329]: Versiun tenor la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2677; BBl 1999 4983).
-[^330]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^331]: Expressiun tenor la cifra II lit. b da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^332]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^333]: Expressiun tenor la cifra II lit. b da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^334]: Expressiun tenor la cifra II lit. a da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^335]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1964 (AS 1964 285; BBl 1963 II 517).
-[^336]: Versiun da la segunda frasa tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^337]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^338]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS) (AS 1978 391; BBl 1976 III 1). Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^339]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^327]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^328]: Versiun tenor la cifra I da la LF dals 30 da sett. 1953, en vigur dapi il 1. da schan. 1954 (AS 1954 211; BBl 1953 II 81).
+[^329]: Versiun da la segunda frasa tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
+[^330]: Versiun tenor la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2677; BBl 1999 4983).
+[^331]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^332]: Expressiun tenor la cifra II lit. b da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^333]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^334]: Expressiun tenor la cifra II lit. b da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^335]: Expressiun tenor la cifra II lit. a da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^336]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1964 (AS 1964 285; BBl 1963 II 517).
+[^337]: Versiun da la segunda frasa tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^338]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^339]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS) (AS 1978 391; BBl 1976 III 1). Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
 [^340]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^341]: SR 830.1
-[^342]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
-[^343]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^344]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^345]: Integrà tras la cifra I da la LF dals 23 da zer. 2000 (AS 2000 2677; BBl 1999 4983). Versiun tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
-[^346]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^347]: Integrà tras la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
-[^348]: SR 830.1
-[^349]: Integrà tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^350]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS) (AS 1996 2466; BBl 1990 II 1). Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^351]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^352]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1). Guardar er disp. fin. a la fin da quest text.
-[^353]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^341]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^342]: SR 830.1
+[^343]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
+[^344]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^345]: Integrà tras la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^346]: Integrà tras la cifra I da la LF dals 23 da zer. 2000 (AS 2000 2677; BBl 1999 4983). Versiun tenor la cifra I da l’O da l’AF dals 21 da zer. 2002, en vigur dapi il 1. da schan. 2003 (AS 2002 3453; BBl 2002 803).
+[^347]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^348]: Integrà tras la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
+[^349]: SR 830.1
+[^350]: Integrà tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^351]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS) (AS 1996 2466; BBl 1990 II 1). Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^352]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^353]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1). Guardar er disp. fin. a la fin da quest text.
 [^354]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^355]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1). Guardar er disp. fin. a la fin da quest text.
-[^356]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^357]: SR 221.302
-[^358]: SR 220
-[^359]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^355]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^356]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1). Guardar er disp. fin. a la fin da quest text.
+[^357]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^358]: SR 221.302
+[^359]: SR 220
 [^360]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^361]: SR 830.1
-[^362]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^363]: SR 822.41
-[^364]: Integrà tras la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
-[^365]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^366]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^367]: SR 172.021
-[^368]: SR 830.1
-[^369]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
-[^370]: Expressiun tenor la cifra II lit. b da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^371]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^372]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^373]: Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2749; BBl 2000 255).
-[^374]: SR 831.40
-[^375]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^376]: Integrà tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^377]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^378]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^361]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^362]: SR 830.1
+[^363]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^364]: SR 822.41
+[^365]: Integrà tras la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
+[^366]: Abolì tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), cun effect dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^367]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^368]: SR 172.021
+[^369]: SR 830.1
+[^370]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
+[^371]: Expressiun tenor la cifra II lit. b da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^372]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^373]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^374]: Integrà tras la cifra I da la LF dals 23 da zer. 2000, en vigur dapi il 1. da schan. 2001 (AS 2000 2749; BBl 2000 255).
+[^375]: SR 831.40
+[^376]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^377]: Integrà tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^378]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
 [^379]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^380]: Designaziun tenor la cifra II lit. a da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^380]: Integrà tras la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
 [^381]: Designaziun tenor la cifra II lit. a da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^382]: Stritgà il pled tras la cifra 5 da l’agiunta da la LF dals 25 da zer. 1982 davart il provediment professiunal per vegls, survivents ed invaliditad, cun effect dapi il 1. da schan. 1985 (AS 1983 797 827; BBl 1976 I 149).
-[^383]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^384]: Abolì tras la cifra 5 da l’agiunta da la LF dals 25 da zer. 1982 davart il provediment professiunal per vegls, survivents ed invaliditad, cun effect dapi il 1. da schan. 1985 (AS 1983 797 827; BBl 1976 I 149).
-[^385]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^386]: SR 830.1
-[^387]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^388]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da matg 1978 (AS 1978 391; BBl 1976 III 1).
-[^389]: SR 830.1
-[^390]: Versiun tenor la cifra 107 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^391]: SR 172.021
-[^392]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 21 da zer. 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^393]: Versiun tenor la cifra 107 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^394]: Abolì tras la cifra 107 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^395]: Dapi il 1. da schan. 2007 ston ils chastis smanatschads ed ils termins da surannaziun vegnir interpretads resp. midads applitgond l’art. 333 al. 2–6 dal Cudesch penal (SR 311.0) en la versiun da la LF dals 13 da dec. 2002 (AS 2006 3459; BBl 1999 1979).
-[^396]: Integrà tras la cifra II 1 da la LF dals 17 da mars 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5521; BBl 2016 157).
-[^397]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^398]: SR 830.1
-[^399]: Integrà tras la cifra 3 da l’agiunta da la LF dals 6 d’oct. 2006 (5. revisiun da la AI), en vigur dapi il 1. da schan. 2008 (AS 2007 5129; BBl 2005 4459).
-[^400]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS) (AS 2007 5259; BBl 2006 501). Abolì tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^401]: SR 311.0
-[^402]: Versiun tenor la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-[^403]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^404]: Abolì tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^405]: Versiun tenor la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-[^406]: Abolì tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^407]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
-[^408]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
-[^409]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
-[^410]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 21 da zer. 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^411]: Abolì tras la cifra I da la LF dals 23 da zer. 2000, cun effect dapi il 1. da schan. 2001 (AS 2000 2677; BBl 1999 4983).
-[^412]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS) (AS 1996 2466; BBl 1990 II 1). Abolì tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), cun effect dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-[^413]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523). Versiun tenor la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
-[^414]: Integrà tras la cifra 3 da l’agiunta da la LF dals 25 da sett. 2015, en vigur dapi il 1. d’oct. 2016 (AS 2016 3101; BBl 2014 7991).
-[^415]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^416]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^417]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS) (AS 1996 2466; BBl 1990 II 1). Versiun tenor la cifra 1 da l’agiunta da la LF dals 21 da zer. 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^418]: SR 0.142.112.681
-[^419]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^420]: Abolì tras la cifra 1 da l’agiunta da la LF dals 21 da zer. 2019, cun effect dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
-[^421]: Abolì tras l’art. 18 da la LF dals 19 da mars 1965 davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad, cun effect dapi il 1. da schan. 1966 (AS 1965 537; BBl 1964 II 681).
-[^422]: Abolì tras la cifra 13 da l’agiunta da la LF dals 16 da dec. 1994, cun effect dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^423]: Abolì tras la cifra II 409 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, cun effect dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^424]: Abolì tras la cifra I 1 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1986 (AS 1985 2002; BBl 1981 III 737).
-[^425]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
-[^426]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). Guardar er disp. trans. da questa midada a la fin da quest text.
-[^427]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^428]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). La midada tenor la LF dals 20 da zer. 2014 davart la furmaziun supplementara, en vigur dapi il 1. da schan. 2017, concerna mo il text franzos e talian (AS 2016 689; BBl 2013 3729).
-[^429]: Versiun da la terza frasa tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020 (ulteriur svilup da la AI), en vigur dapi il 1. da schan. 2022 (AS 2021 705; BBl 2017 2535).
-[^430]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^431]: Abolì tras la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^432]: Integrà tras la cifra I da la LF dals 21 da zer. 2002 (AS 2002 3475; BBl 2002 803). Abolì tras la cifra 107 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^433]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1964 (AS 1964 285; BBl 1963 II 517).
-[^434]: Versiun tenor la cifra II lit. c da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
-[^435]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^382]: Designaziun tenor la cifra II lit. a da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^383]: Stritgà il pled tras la cifra 5 da l’agiunta da la LF dals 25 da zer. 1982 davart il provediment professiunal per vegls, survivents ed invaliditad, cun effect dapi il 1. da schan. 1985 (AS 1983 797 827; BBl 1976 I 149).
+[^384]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
+[^385]: Abolì tras la cifra 5 da l’agiunta da la LF dals 25 da zer. 1982 davart il provediment professiunal per vegls, survivents ed invaliditad, cun effect dapi il 1. da schan. 1985 (AS 1983 797 827; BBl 1976 I 149).
+[^386]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^387]: SR 830.1
+[^388]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^389]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da matg 1978 (AS 1978 391; BBl 1976 III 1).
+[^390]: SR 830.1
+[^391]: Versiun tenor la cifra 107 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^392]: SR 172.021
+[^393]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 21 da zer. 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^394]: Versiun tenor la cifra 107 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^395]: Abolì tras la cifra 107 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^396]: Dapi il 1. da schan. 2007 ston ils chastis smanatschads ed ils termins da surannaziun vegnir interpretads resp. midads applitgond l’art. 333 al. 2–6 dal Cudesch penal (SR 311.0) en la versiun da la LF dals 13 da dec. 2002 (AS 2006 3459; BBl 1999 1979).
+[^397]: Integrà tras la cifra II 1 da la LF dals 17 da mars 2017, en vigur dapi il 1. da schan. 2018 (AS 2017 5521; BBl 2016 157).
+[^398]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^399]: SR 830.1
+[^400]: Integrà tras la cifra 3 da l’agiunta da la LF dals 6 d’oct. 2006 (5. revisiun da la AI), en vigur dapi il 1. da schan. 2008 (AS 2007 5129; BBl 2005 4459).
+[^401]: Integrà tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS) (AS 2007 5259; BBl 2006 501). Abolì tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^402]: SR 311.0
+[^403]: Versiun tenor la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+[^404]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^405]: Abolì tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^406]: Versiun tenor la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+[^407]: Abolì tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), cun effect dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^408]: Versiun tenor la cifra I da la LF dals 17 da zer. 2011 (meglieraziun da la realisaziun), en vigur dapi il 1. da schan. 2012 (AS 2011 4745; BBl 2011 543).
+[^409]: Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
+[^410]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS), en vigur dapi il 1. da schan. 1997 (AS 1996 2466; BBl 1990 II 1).
+[^411]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 21 da zer. 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^412]: Abolì tras la cifra I da la LF dals 23 da zer. 2000, cun effect dapi il 1. da schan. 2001 (AS 2000 2677; BBl 1999 4983).
+[^413]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS) (AS 1996 2466; BBl 1990 II 1). Abolì tras la cifra I da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), cun effect dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+[^414]: Versiun tenor la cifra 6 da l’agiunta da la Lescha dals 17 da zer. 2005 davart la lavur illegala, en vigur dapi il 1. da schan. 2008 (AS 2007 359; BBl 2002 3605).
+[^415]: Integrà tras la cifra 3 da l’agiunta da la LF dals 25 da sett. 2015, en vigur dapi il 1. d’oct. 2016 (AS 2016 3101; BBl 2014 7991).
+[^416]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, cun effect dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^417]: Versiun tenor la cifra I da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^418]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (10. revisiun da la AVS) (AS 1996 2466; BBl 1990 II 1). Versiun tenor la cifra 1 da l’agiunta da la LF dals 21 da zer. 2019, en vigur dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^419]: SR 0.142.112.681
+[^420]: Abolì tras la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^421]: Abolì tras la cifra 1 da l’agiunta da la LF dals 21 da zer. 2019, cun effect dapi il 1. da schan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^422]: Abolì tras l’art. 18 da la LF dals 19 da mars 1965 davart las prestaziuns supplementaras tar l’assicuranza per vegls, survivents ed invaliditad, cun effect dapi il 1. da schan. 1966 (AS 1965 537; BBl 1964 II 681).
+[^423]: Abolì tras la cifra 13 da l’agiunta da la LF dals 16 da dec. 1994, cun effect dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^424]: Abolì tras la cifra II 409 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, cun effect dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^425]: Abolì tras la cifra I 1 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1986 (AS 1985 2002; BBl 1981 III 737).
+[^426]: Integrà tras la cifra I da la LF dals 24 da zer. 1977 (9. revisiun da la AVS), en vigur dapi il 1. da schan. 1979 (AS 1978 391; BBl 1976 III 1).
+[^427]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). Guardar er disp. trans. da questa midada a la fin da quest text.
+[^428]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^429]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029). La midada tenor la LF dals 20 da zer. 2014 davart la furmaziun supplementara, en vigur dapi il 1. da schan. 2017, concerna mo il text franzos e talian (AS 2016 689; BBl 2013 3729).
+[^430]: Versiun da la terza frasa tenor la cifra 2 da l’agiunta da la LF dals 19 da zer. 2020 (ulteriur svilup da la AI), en vigur dapi il 1. da schan. 2022 (AS 2021 705; BBl 2017 2535).
+[^431]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^432]: Abolì tras la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^433]: Integrà tras la cifra I da la LF dals 21 da zer. 2002 (AS 2002 3475; BBl 2002 803). Abolì tras la cifra 107 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^434]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1964 (AS 1964 285; BBl 1963 II 517).
+[^435]: Versiun tenor la cifra II lit. c da la LF dals 4 d’oct. 1968, en vigur dapi il 1. da schan. 1969 (AS 1969 111; BBl 1968 I 602).
 [^436]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^437]: Integrà tras la cifra I 1 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1986 (AS 1985 2002; BBl 1981 III 737).
-[^438]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^437]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^438]: Integrà tras la cifra I 1 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1986 (AS 1985 2002; BBl 1981 III 737).
 [^439]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^440]: Abolì tras la cifra I da la LF dals 4 d’oct. 1968 (AS 1969 111; BBl 1968 I 602). Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^441]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^440]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^441]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^442]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^443]: Abolì tras la cifra I 1 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1986 (AS 1985 2002; BBl 1981 III 737).
-[^444]: SR 830.1
-[^445]: Versiun tenor la cifra II 4 da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
-[^446]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^447]: Integrà tras la cifra I da la LF dals 4 d’oct. 1968 (AS 1969 111; BBl 1968 I 602). Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
-[^448]: Abolì tras la cifra II 4 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, cun effect dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
-[^449]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
-[^450]: SR 830.2
-[^451]: Abolì tras la cifra II 4 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, cun effect dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
-[^452]: Abolì tras la cifra I da la LF dals 17 da dec. 2021 (AVS 21), cun effect dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^453]: Abolì tras la cifra I da la LF dals 19 da dec. 1963, cun effect dapi il 1. da schan. 1964 (AS 1964 285; BBl 1963 II 517).
-[^454]: Abolì tras l’art. 46 lit. a da la LF dals 21 da mars 1969 davart l’imposiziun da taglia sin il tubac, cun effect dapi il 1. da schan. 1970 (AS 1969 645; BBl 1968 II 345).
-[^455]: Integrà tras la cifra I 4 da la LF dals 8 d’oct. 1999 tar la Cunvegna tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra circulaziun da persunas, en vigur dapi il 1. da zer. 2002 (AS 2002 701; BBl 1999 6128).
-[^456]: Versiun tenor la cifra 1 dal COF dals 17 da zer. 2016 (extensiun da la Cunvegna davart la libra circulaziun sin la Republica da la Croazia), en vigur dapi il 1. da schan. 2017 (AS 2016 5233; BBl 2016 2223). Guardar er disp. trans. a la fin da quest text.
-[^457]: SR 0.142.112.681
-[^458]: Ordinaziun (CE) nr. 883/2004 dal Parlament europeic e dal Cussegl dals 29 d’avr. 2004 concernent la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.1).
-[^459]: Ordinaziun (CE) nr. 987/2009 dal Parlament europeic e dal Cussegl dals 16 da sett. 2009 concernent la fixaziun da las modalitads per realisar l’Ordinaziun (CE) nr. 883/2004 davart la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.11).
-[^460]: Ordinaziun (CEE) nr. 1408/71 dal Cussegl dals 14 da zer. 1971 concernent l’applicaziun dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la Communitad; mintgamai en la versiun valaivla da la Cunvegna davart la libra circulaziun da persunas (AS 2004 121, 2008 4219 4273, 2009 4831) resp. da la cunvegna revedida da la AECL.
-[^461]: Ordinaziun (CEE) nr. 574/72 dal Cussegl dals 21 da mars 1972 davart l’execuziun da l’Ordinaziun (CEE) nr. 1408/71 concernent l’applicaziun dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la Communitad; mintgamai en la versiun valaivla da la Cunvegna davart la libra circulaziun da persunas (AS 2005 3909, 2008 4273, 2009 621 4845) resp. da la cunvegna revedida da la AECL.
-[^462]: SR 0.632.31
-[^463]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
-[^464]: SR 221.229.1
-[^465]: Guardar er disp. fin. da la midada dals 18 da dec. 2020 a la fin da quest text.
-[^466]: SR 830.1
-[^467]: Oriundamain terza part resp. quarta part.
-[^468]: Ils art. 9, al. 4, 17, 50, 51, al. 4, 53–58, 61–69, 71–73, 75, 77, al. 1, ultima frasa, 80, al. 1, 82, 85, 91, 93, 94, 96, 97, 100, 101 e 109 èn entrads en vigur il 1. d’avust 1947 (COCF dals 28 da fan. 1947; AS 63 895).
-[^469]: Integrà tras la cifra I 1 da la LF dals 5 d’oct. 1984 (AS 1985 2002; BBl 1981 III 737). Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^470]: AS 1974 1589. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^471]: AS 1978 391 III 1; BBl 1976 III 1
-[^472]: Questa adattaziun ha gì lieu per il 1. da schan. 1980 (art. 2 da l’O dals 17 da sett. 1979 davart l’entrada en vigur cumpletta da la 9. revisiun da la AVS – AS 1979 1365).
+[^443]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^444]: Abolì tras la cifra I 1 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1986 (AS 1985 2002; BBl 1981 III 737).
+[^445]: SR 830.1
+[^446]: Versiun tenor la cifra II 4 da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
+[^447]: Versiun tenor la cifra II 24 da la LF dals 6 d’oct. 2006 davart la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), en vigur dapi il 1. da schan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^448]: Integrà tras la cifra I da la LF dals 4 d’oct. 1968 (AS 1969 111; BBl 1968 I 602). Versiun tenor la cifra I da la LF dals 30 da zer. 1972, en vigur dapi il 1. da schan. 1973 (AS 1972 2483; BBl 1971 II 1057).
+[^449]: Abolì tras la cifra II 4 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, cun effect dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
+[^450]: Versiun tenor la cifra II 4 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, en vigur dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
+[^451]: SR 830.2
+[^452]: Abolì tras la cifra II 4 da l’agiunta da la LF dals 16 da zer. 2017 davart il fond da cumpensaziun, cun effect dapi il 1. da schan. 2019 (AS 2017 7563; BBl 2016 311).
+[^453]: Abolì tras la cifra I da la LF dals 17 da dec. 2021 (AVS 21), cun effect dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^454]: Abolì tras la cifra I da la LF dals 19 da dec. 1963, cun effect dapi il 1. da schan. 1964 (AS 1964 285; BBl 1963 II 517).
+[^455]: Abolì tras l’art. 46 lit. a da la LF dals 21 da mars 1969 davart l’imposiziun da taglia sin il tubac, cun effect dapi il 1. da schan. 1970 (AS 1969 645; BBl 1968 II 345).
+[^456]: Integrà tras la cifra I 4 da la LF dals 8 d’oct. 1999 tar la Cunvegna tranter la Confederaziun svizra e la Communitad europeica cun ses stadis commembers davart la libra circulaziun da persunas, en vigur dapi il 1. da zer. 2002 (AS 2002 701; BBl 1999 6128).
+[^457]: Versiun tenor la cifra 1 dal COF dals 17 da zer. 2016 (extensiun da la Cunvegna davart la libra circulaziun sin la Republica da la Croazia), en vigur dapi il 1. da schan. 2017 (AS 2016 5233; BBl 2016 2223). Guardar er disp. trans. a la fin da quest text.
+[^458]: SR 0.142.112.681
+[^459]: Ordinaziun (CE) nr. 883/2004 dal Parlament europeic e dal Cussegl dals 29 d’avr. 2004 concernent la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.1).
+[^460]: Ordinaziun (CE) nr. 987/2009 dal Parlament europeic e dal Cussegl dals 16 da sett. 2009 concernent la fixaziun da las modalitads per realisar l’Ordinaziun (CE) nr. 883/2004 davart la coordinaziun dals sistems da la segirezza sociala (SR 0.831.109.268.11).
+[^461]: Ordinaziun (CEE) nr. 1408/71 dal Cussegl dals 14 da zer. 1971 concernent l’applicaziun dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la Communitad; mintgamai en la versiun valaivla da la Cunvegna davart la libra circulaziun da persunas (AS 2004 121, 2008 4219 4273, 2009 4831) resp. da la cunvegna revedida da la AECL.
+[^462]: Ordinaziun (CEE) nr. 574/72 dal Cussegl dals 21 da mars 1972 davart l’execuziun da l’Ordinaziun (CEE) nr. 1408/71 concernent l’applicaziun dals sistems da la segirezza sociala sin ils lavurants, sin las persunas cun activitad da gudogn independenta sco er sin lur famiglias che immigreschan ed emigreschan entaifer la Communitad; mintgamai en la versiun valaivla da la Cunvegna davart la libra circulaziun da persunas (AS 2005 3909, 2008 4273, 2009 621 4845) resp. da la cunvegna revedida da la AECL.
+[^463]: SR 0.632.31
+[^464]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359).
+[^465]: SR 221.229.1
+[^466]: Guardar er disp. fin. da la midada dals 18 da dec. 2020 a la fin da quest text.
+[^467]: SR 830.1
+[^468]: Oriundamain terza part resp. quarta part.
+[^469]: Ils art. 9, al. 4, 17, 50, 51, al. 4, 53–58, 61–69, 71–73, 75, 77, al. 1, ultima frasa, 80, al. 1, 82, 85, 91, 93, 94, 96, 97, 100, 101 e 109 èn entrads en vigur il 1. d’avust 1947 (COCF dals 28 da fan. 1947; AS 63 895).
+[^470]: Integrà tras la cifra I 1 da la LF dals 5 d’oct. 1984 (AS 1985 2002; BBl 1981 III 737). Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^471]: AS 1974 1589. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^472]: AS 1978 391 III 1; BBl 1976 III 1
 [^473]: Questa adattaziun ha gì lieu per il 1. da schan. 1980 (art. 2 da l’O dals 17 da sett. 1979 davart l’entrada en vigur cumpletta da la 9. revisiun da la AVS – AS 1979 1365).
-[^474]: [AS 1965 537; 1971 32; 1972 2483 cifra III; 1974 1589; 1978 391 cifra II 2; 1985 2017; 1986 699; 1996 2466 agiunta cifra 4; 1997 2952; 2000 2687; 2002 685 cifra I 5, 701 cifra I 6, 3371 agiunta cifra 9, 3453; 2003 3837 agiunta cifra 4; 2006 979 art. 2 cifra 8; 2007 5259 cifra IV. AS 2007 6055 art. 35]. Guardar oz: LF dals 6 d’oct. 2006 (SR 831.30).
-[^475]: Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^476]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
-[^477]: SR 830.1
-[^478]: SR 831.10
-[^479]: Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^480]: AS 1982 1676 agiunta cifra 2. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^481]: AS 1984 100. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^482]: AS 1996 2466 cifra II 1; BBl 1990 II 1
-[^483]: Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^484]: [AS 1992 1982; 1995 510, 872, 3517 cifra I 5]
-[^485]: AS 1999 2374 cifra I 9, 2385 al. 2 cifra 2 lit. d; BBl 1999 4
-[^486]: [AS 1985 2006; 1996 3441]
-[^487]: Abolì tras la cifra I 12 da la LF dals 19 da dec. 2003 davart il program da distgargia 2003, cun effect dapi il 1. da schan. 2005 (AS 2004 1633; BBl 2003 5615).
-[^488]: AS 2000 2677; BBl 1999 4983
-[^489]: En vigur dapi il 1. d’avr. 2001 (AS 2000 2677).
+[^474]: Questa adattaziun ha gì lieu per il 1. da schan. 1980 (art. 2 da l’O dals 17 da sett. 1979 davart l’entrada en vigur cumpletta da la 9. revisiun da la AVS – AS 1979 1365).
+[^475]: [AS 1965 537; 1971 32; 1972 2483 cifra III; 1974 1589; 1978 391 cifra II 2; 1985 2017; 1986 699; 1996 2466 agiunta cifra 4; 1997 2952; 2000 2687; 2002 685 cifra I 5, 701 cifra I 6, 3371 agiunta cifra 9, 3453; 2003 3837 agiunta cifra 4; 2006 979 art. 2 cifra 8; 2007 5259 cifra IV. AS 2007 6055 art. 35]. Guardar oz: LF dals 6 d’oct. 2006 (SR 831.30).
+[^476]: Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^477]: Versiun tenor la cifra 7 da l’agiunta da la LF dals 6 d’oct. 2000 davart la part generala dal dretg d’assicuranza sociala, en vigur dapi il 1. da schan. 2003 (AS 2002 3371; BBl 1991 II 185 910, 1994 V 921, 1999 4523).
+[^478]: SR 830.1
+[^479]: SR 831.10
+[^480]: Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^481]: AS 1982 1676 agiunta cifra 2. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^482]: AS 1984 100. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^483]: AS 1996 2466 cifra II 1; BBl 1990 II 1
+[^484]: Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^485]: [AS 1992 1982; 1995 510, 872, 3517 cifra I 5]
+[^486]: AS 1999 2374 cifra I 9, 2385 al. 2 cifra 2 lit. d; BBl 1999 4
+[^487]: [AS 1985 2006; 1996 3441]
+[^488]: Abolì tras la cifra I 12 da la LF dals 19 da dec. 2003 davart il program da distgargia 2003, cun effect dapi il 1. da schan. 2005 (AS 2004 1633; BBl 2003 5615).
+[^489]: AS 2000 2677; BBl 1999 4983
 [^490]: En vigur dapi il 1. d’avr. 2001 (AS 2000 2677).
-[^491]: AS 2002 685; BBl 2001 4963
-[^492]: SR 0.632.31
-[^493]: En vigur dapi il 1. da zer. 2002 (AS 2002 685).
-[^494]: AS 2004 1633. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
-[^495]: AS 2006 979; BBl 2004 5891 6565
-[^496]: AS 2006 995
-[^497]: Expressiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
-[^498]: AS 2007 5259; BBl 2006 501
-[^499]: AS 2007 5779; BBl 2005 6029
-[^500]: AS 2007 5779
-[^501]: Abolì tras la cifra I 4 da la LF dals 22 da zer. 2007 davart la midada a la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5953; BBl 2007 645).
-[^502]: AS 2009 2411; BBl 2008 2135
-[^503]: SR 0.142.112.681.1
-[^504]: AS 2011 4745; BBl 2011 543
-[^505]: AS 2016 5233; BBl 2016 2223
-[^506]: AS 2016 5251
-[^507]: SR 0.142.112.681
-[^508]: AS 2021 758; BBl 2019 7359
-[^509]: AS 2023 92; BBl 2019 6305
-[^510]: En vigur dal 1. da schan. 2025 fin ils 31 da dec. 2032.
-[^511]: AS 2023 688; BBl 2020 1
-[^512]: Abolì tras l’art. 46 lit. a da la LF dals 21 da mars 1969 davart l’imposiziun da taglia sin il tubac, cun effect dapi il 1. da schan. 1970 (AS 1969 645; BBl 1968 II 345).
+[^491]: En vigur dapi il 1. d’avr. 2001 (AS 2000 2677).
+[^492]: AS 2002 685; BBl 2001 4963
+[^493]: SR 0.632.31
+[^494]: En vigur dapi il 1. da zer. 2002 (AS 2002 685).
+[^495]: AS 2004 1633. Abolì tras la cifra II 39 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, cun effect dapi il 1. d’avust 2008 (AS 2008 3437; BBl 2007 6121).
+[^496]: AS 2006 979; BBl 2004 5891 6565
+[^497]: AS 2006 995
+[^498]: Expressiun tenor la cifra I da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^499]: AS 2007 5259; BBl 2006 501
+[^500]: AS 2007 5779; BBl 2005 6029
+[^501]: AS 2007 5779
+[^502]: Abolì tras la cifra I 4 da la LF dals 22 da zer. 2007 davart la midada a la nova concepziun da la gulivaziun da finanzas e da la repartiziun da las incumbensas tranter la Confederaziun ed ils chantuns (NGF), cun effect dapi il 1. da schan. 2008 (AS 2007 5953; BBl 2007 645).
+[^503]: AS 2009 2411; BBl 2008 2135
+[^504]: SR 0.142.112.681.1
+[^505]: AS 2011 4745; BBl 2011 543
+[^506]: AS 2016 5233; BBl 2016 2223
+[^507]: AS 2016 5251
+[^508]: SR 0.142.112.681
+[^509]: AS 2021 758; BBl 2019 7359
+[^510]: AS 2023 92; BBl 2019 6305
+[^511]: En vigur dal 1. da schan. 2025 fin ils 31 da dec. 2032.
+[^512]: AS 2023 688; BBl 2020 1
