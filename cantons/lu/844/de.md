@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "844"
 title: "Kantonale Fleischhygieneverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/844/versions/2659/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/844/versions/4336/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11084"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Kantonale Fleischhygieneverordnung
 
-vom 21.06.1996 (Stand 01.01.2014)
+vom 21.06.1996 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf Artikel 39 des Lebensmittelgesetzes vom 9. Oktober 1992[^1], Artikel 44 Absatz 1 der Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005[^2] und Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^3],
+gestützt auf Artikel 50 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz) vom 20. Juni 2014[^1], Artikel 42 der Verordnung über das Schlachten und die Fleischkontrolle vom 16. Dezember 2016[^2] und Artikel 7 Absatz 1 der Verordnung über die Primärproduktion vom 23. November 2005[^3],
 
 auf Antrag des Gesundheits- und Sozialdepartementes, \*
 
@@ -97,7 +97,7 @@ beschliesst:
 
 ###### § 8 \* Amtliche Fachassistentinnen und Fachassistenten
 
-<sup>1</sup> Amtliche Fachassistentinnen und Fachassistenten für die Fleischkontrolle nehmen in den ihnen zugewiesenen Schlachtbetrieben Vollzugsaufgaben im Rahmen der Verordnung über das Schlachten und die Fleischkontrolle vom 23. November 2005 wahr.
+<sup>1</sup> Amtliche Fachassistentinnen und Fachassistenten für die Fleischkontrolle nehmen in den ihnen zugewiesenen Schlachtbetrieben Vollzugsaufgaben im Rahmen der Verordnung über das Schlachten und die Fleischkontrolle vom 16. Dezember 2016[^7] wahr. \*
 
 <sup>2</sup> Amtliche Fachassistentinnen und Fachassistenten ausserhalb der Fleischkontrolle erfüllen gemäss den Weisungen des Veterinärdienstes andere Aufgaben wie Kontrollen der Primärproduktion von Lebensmitteln tierischer Herkunft in den Tierbeständen.
 
@@ -133,9 +133,9 @@ beschliesst:
 
 ###### § 15 \* Gebühren und Auslagen
 
-<sup>1</sup> Für gebührenpflichtige Verrichtungen der Kontrollorgane gilt der Gebührenrahmen nach den Artikeln 63 und 64 der Verordnung über das Schlachten und die Fleischkontrolle. Der Stundenansatz beträgt 80 bis 170 Franken.
+<sup>1</sup> Für gebührenpflichtige Verrichtungen der Kontrollorgane gilt der Gebührenrahmen nach den Artikeln 60 und 61 der Verordnung über das Schlachten und die Fleischkontrolle[^8]. \*
 
-<sup>2</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^7], soweit das eidgenössische Recht nichts anderes vorsieht.
+<sup>2</sup> Im Übrigen gelten der Gebührentarif und die Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982[^9], soweit das eidgenössische Recht nichts anderes vorsieht.
 
 ###### § 16 Vergütung von Proben
 
@@ -145,9 +145,9 @@ beschliesst:
 
 ###### § 17 Rechtsmittel
 
-<sup>1</sup> Gegen Verfügungen der Kontrollorgane der Fleischhygiene kann innerhalb von fünf Tagen Einsprache beim Veterinärdienst erhoben werden.
+<sup>1</sup> Gegen Verfügungen der Kontrollorgane der Fleischhygiene kann innerhalb von zehn Tagen Einsprache beim Veterinärdienst erhoben werden. \*
 
-<sup>2</sup> Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^8], soweit das eidgenössische Recht nichts anderes vorsieht.
+<sup>2</sup> Das Rechtsmittelverfahren gegen den Einspracheentscheid bestimmt sich nach dem Gesetz über die Verwaltungsrechtspflege vom 3. Juli 1972[^10], soweit das eidgenössische Recht nichts anderes vorsieht.
 
 ###### § 18 Aufschiebende Wirkung
 
@@ -155,17 +155,17 @@ beschliesst:
 
 ###### § 19 Verfahren
 
-<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^9].
+<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^11].
 
 ###### § 20 Haftung
 
-<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988[^10].
+<sup>1</sup> Soweit das eidgenössische Recht nichts anderes vorsieht, gelten die Vorschriften des kantonalen Haftungsgesetzes vom 13. September 1988[^12].
 
 # 8 Schlussbestimmungen
 
 ###### § 21 Aufhebung eines Erlasses
 
-<sup>1</sup> Die kantonale Fleischschauverordnung vom 18. Juni 1962[^11] wird aufgehoben.
+<sup>1</sup> Die kantonale Fleischschauverordnung vom 18. Juni 1962[^13] wird aufgehoben.
 
 ###### § 22 Inkrafttreten
 
@@ -179,6 +179,7 @@ G 1996 144
 |---|---|---|---|---|
 | Erlass | 21.06.1996 | 01.07.1996 | Erstfassung | G 1996 144 |
 | Ingress | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
+| Ingress | 15.10.2024 | 01.01.2025 | geändert | G 2024-061 |
 | § 1 Abs. 1 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
 | § 1 Abs. 2 | 18.01.2011 | 01.02.2011 | aufgehoben | G 2011 34 |
 | § 3 Abs. 1 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
@@ -191,6 +192,7 @@ G 1996 144
 | § 6 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
 | § 7 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
 | § 8 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
+| § 8 Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-061 |
 | Titel 4 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 52 |
 | § 11 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 52 |
 | § 12 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 52 |
@@ -198,6 +200,8 @@ G 1996 144
 | § 13 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
 | § 14 | 24.04.2007 | 01.01.2008 | aufgehoben | G 2007 52 |
 | § 15 | 24.04.2007 | 01.01.2008 | geändert | G 2007 52 |
+| § 15 Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-061 |
+| § 17 Abs. 1 | 15.10.2024 | 01.01.2025 | geändert | G 2024-061 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -224,15 +228,21 @@ G 1996 144
 | 24.04.2007 | 01.01.2008 | § 15 | geändert | G 2007 52 |
 | 18.01.2011 | 01.02.2011 | § 1 Abs. 2 | aufgehoben | G 2011 34 |
 | 18.01.2011 | 01.02.2011 | § 5 Abs. 1, a. | geändert | G 2011 34 |
+| 15.10.2024 | 01.01.2025 | Ingress | geändert | G 2024-061 |
+| 15.10.2024 | 01.01.2025 | § 8 Abs. 1 | geändert | G 2024-061 |
+| 15.10.2024 | 01.01.2025 | § 15 Abs. 1 | geändert | G 2024-061 |
+| 15.10.2024 | 01.01.2025 | § 17 Abs. 1 | geändert | G 2024-061 |
 
-[^1]: SR 817.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^2]: SR 817.190. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+[^1]: SR 817.0
+[^2]: SR 817.190
 [^3]: SR 916.020
 [^4]: Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in den §§ 3, 4, 7, 8, 10, 16 und 17 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen» durch «Veterinärdienst» ersetzt.
 [^5]: SR 916.402
 [^6]: SR 817.190.1
-[^7]: SRL Nr. 681
-[^8]: SRL Nr. 40
-[^9]: SRL Nr. 40
-[^10]: SRL Nr. 23
-[^11]: V XVI 480 (SRL Nr. 844)
+[^7]: SR 817.190
+[^8]: SR 817.190
+[^9]: SRL Nr. 681
+[^10]: SRL Nr. 40
+[^11]: SRL Nr. 40
+[^12]: SRL Nr. 23
+[^13]: V XVI 480 (SRL Nr. 844)
