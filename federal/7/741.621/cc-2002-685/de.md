@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/685"
 title: "Verordnung vom 29. November 2002 über die Beförderung gefährlicher Güter auf der Strasse (SDR)"
 short: "SDR"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-685-20230101-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/685/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2002-685-20250101-de-xml-26.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Beförderung gefährlicher Güter <br>auf der Strasse
 
 (SDR)
 
-vom 29. November 2002 (Stand am 1. Januar 2023)
+vom 29. November 2002 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -240,17 +240,13 @@ Anhang 1
 |---|---|---|
 | Teil 1: Allgemeine Vorschriften |  |  |
 | Kap. 1.1: Geltungsbereich und Anwendbarkeit 1.1.3 Freistellungen 1.1.3.1 Freistellungen in Zusammenhang mit der Art der Beförderungsdurchführung |  |  |
-| 1.1.3.1 Bst. a | 1.1.3.1 a) | Die Freistellung nach Unterabschnitt 1.1.3.1 a) ADR gilt nur bis zu den höchstzulässigen Gesamtmengen je Beförderungseinheit nach der am Ende dieses Anhangs angeführten Tabelle A. In Tabelle A bedeutet «höchstzulässige Gesamtmenge je Beförderungseinheit»:– für Gegenstände: die Gesamtmasse in kg der Gegenstände ohne ihre Verpackung;– für Gegenstände der Klasse 1: die Nettomasse des explosiven Stoffes in kg;– für feste Stoffe, verflüssigte Gase, tiefgekühlte verflüssigte Gase und gelöste Gase: die Nettomasse in kg;– für flüssige Stoffe: die Gesamtmenge der enthaltenen gefährlichen Güter in Liter;– für verdichtete Gase und Chemikalien unter Druck: der mit Wasser ausgeliterte Fassungsraum des Gefässes in Liter. |
-
-| Regelungsbereich | ADR-Nummer | Vorschrift |
-|---|---|---|
-|  |  | [tab]Wenn gefährliche Güter, die verschiedenen in der Tabelle A festgelegten höchstzulässigen Gesamtmengen zugeordnet sind, in derselben Beförderungseinheit befördert werden, darf die Summe der folgenden vier Elemente 300 nicht überschreiten:– Menge der Stoffe und Gegenstände der höchstzulässigen Gesamtmenge 1, multipliziert mit 300,– Menge der Stoffe und Gegenstände der höchstzulässigen Gesamtmenge 5, multipliziert mit 60,– Menge der Stoffe und Gegenstände der höchstzulässigen Gesamtmenge 100, multipliziert mit 3, und– Menge der Stoffe und Gegenstände der höchstzulässigen Gesamtmenge 300. |
+| 1.1.3.1 Bst. a | 1.1.3.1 a) | Die Freistellung nach Unterabschnitt 1.1.3.1 a) ADR gilt nur bis zu den in der Folge aufgeführten höchstzulässigen Gesamtmengen je Beförderungseinheit:– Beförderungskategorie 0: 0– Beförderungskategorie 1: 1– Beförderungskategorie 2: 100– Beförderungskategorie 3 und 4: 300– Von der Beförderungskategorie abweichende Höchstmengen: Klasse 4.3: 0 Stoffe, die der Verpackungsgruppe I zugeordnet sind Klasse 1: 1 Stoffe der Unterklassen 1.1C–1.5D und Gegenstände der Unterklassen 1.1B und 1.2B Klasse 4.2: Stoffe, die der Verpackungsgruppe II zugeordnet sind Klasse 4.3: Stoffe, die der Verpackungsgruppe II und III zugeordnet sind und nicht unter<br>die höchstzulässige Menge 0 fallen Klasse 1: 5 Gegenstände der Unterklassen 1.1C–1.1J, 1.2C–1.2J, 1.3C–1.3J, 1.4B–1.4S, 1.6N Klasse 4.1: UN 3225–3230, 3531 und 3532 Klasse 5.1: Stoffe, die der Verpackungsgruppe II zugeordnet sind Klasse 5.2: UN 3105–3110 «Höchstzulässige Gesamtmenge je Beförderungseinheit» bedeutet:– für Gegenstände: die Gesamtmasse in kg der Gegenstände ohne ihre Verpackung <br>(für Gegenstände der Klasse 1 die Nettomasse des explosiven Stoffes in kg; für gefährliche Güter in Geräten und Ausrüstungen, die in der Anlage A ADR näher bezeichnet sind, die Gesamtmenge der darin enthaltenen gefährlichen Güter in kg bzw. in Liter);– für feste Stoffe, verflüssigte Gase, tiefgekühlte verflüssigte Gase und gelöste Gase: die Nettomasse in kg;– für flüssige Stoffe: die Gesamtmenge der enthaltenen gefährlichen Güter in Liter;– für verdichtete Gase, adsorbierte Gase und Chemikalien unter Druck: der mit Wasser ausgeliterte Fassungsraum des Gefässes in Liter. Wenn gefährliche Güter, die verschiedenen höchstzulässigen Gesamtmengen zugeordnet sind, <br>in derselben Beförderungseinheit befördert werden, darf die Summe:– der Menge der Stoffe und Gegenstände der höchstzulässigen Gesamtmenge 1, multipliziert mit 300,– der Menge der Stoffe und Gegenstände der höchstzulässigen Gesamtmenge 5, multipliziert mit 60,– der Menge der Stoffe und Gegenstände der höchstzulässigen Gesamtmenge 100, multipliziert mit 3, und– der Menge der Stoffe und Gegenstände der höchstzulässigen Gesamtmenge 300 <br>einen berechneten Wert von 300 nicht überschreiten. |
 | 1.1.3.1 Bst. c | 1.1.3.1 c) | Die in Unterabschnitt 1.1.3.1 c) ADR aufgeführten Verpackungen, einschliesslich Grosspackmittel (IBC) und Grossverpackungen, mit mehr als 450 Liter Fassungsraum müssen den Bestimmungen bezüglich Verpackung, Prüfung, Zulassung und Kennzeichnung nach den Teilen 4 und 6 ADR entsprechen. |
 | 1.1.3.6 Freistellungen in Zusammenhang mit Mengen, die je Beförderungseinheit befördert werden |  |  |
 | 1.1.3.6.2 | 1.1.3.6.2 | Bei Beförderungen, für die die Freistellungen nach Unterabschnitt 1.1.3.6 ADR gelten, finden nachstehende Bestimmungen keine Anwendung:– die erhöhte Haftpflichtversicherung,– die Bestimmungen dieses Anhangs über das Halten und Parkieren (Ziff. 8.4.3); die Verkehrsbeschränkungen (Art. 13) sind einzuhalten. |
 | 1.1.3.6.6 Freistellungen für leere, ungereinigte Tanks bei der Wartung von Lageranlagen |  |  |
 |  |  | Unternehmen, die Lageranlagen mit wassergefährdenden Flüssigkeiten warten, dürfen leere, ungereinigte Tanks, die sie während den Arbeiten an stationären Tanks zum Umschlag verwenden, wie folgt in Abweichung von den Bestimmungen dieser Verordnung transportieren:a. Tank und FahrzeugDie Tanks unterstehen nicht den Vorschriften über die Verwendung nach den Kapiteln 4.3 und 4.4 ADR und über den Bau, die Ausrüstung, die Zulassung des Baumusters, die Prüfung und die Kennzeichnung nach den Kapiteln 6.8 und 6.9 ADR. Das Fahrzeug untersteht nicht den Vorschriften über Bau und Zulassung nach Teil 9 ADR.b. GrosszettelDie Tanks sind an beiden Längsseiten und an jedem Ende mit Grosszetteln nach Kapitel 5.3 ADR zu kennzeichnen. Ist diese Kennzeichnung ausserhalb des Trägerfahrzeuges nicht sichtbar, so ist sie ausserdem an den beiden Längsseiten und hinten am Fahrzeug anzubringen. Handelt es sich beim Trägerfahrzeug des Tanks um einen Anhänger, so ist dieser zusätzlich vorne mit einem Grosszettel zu kennzeichnen.c. Orangefarbene TafelnVorne und hinten am Trägerfahrzeug muss sich eine orangefarbene Tafel ohne Kennzeichnungsnummer nach Absatz 5.3.2.1.1 ADR befinden.Auf die Kennzeichnung des Zugfahrzeugs beziehungsweise Anhängers kann verzichtet werden, wenn auf ihm kein Tank mitgeführt wird.d. Mitführen weiterer gefährlicher GüterEs dürfen in zugelassenen, gekennzeichneten und bezettelten Versandstücken zusätzlich gefährliche Güter bis zur höchstzulässigen Gesamtmenge der Tabelle 1.1.3.6.3 ADR mitgeführt werden.e. AusbildungDer Fahrzeugführer ist von der Ausbildung nach Abschnitt 8.2.1 ADR befreit. Alle übrigen Vorschriften dieser Verordnung bleiben anwendbar. |
-| 1.1.3.11 Freistellungen für Haushaltsabfälle 1.1.3.11.1 Haushaltsabfälle mit identifizierbaren gefährlichen Gütern |  |  |
+| 1.1.3.11 Freistellungen für <br>Haushaltsabfälle 1.1.3.11.1 Haushaltsabfälle mit identifizierbaren gefährlichen Gütern |  |  |
 |  |  | Abweichend von den Vorschriften des ADR über Verpackung, Zusammenpackung, Bezettelung, Kennzeichnung und Klassifizierung dürfen Haushaltsabfälle, die identifizierbare gefährliche Güter enthalten, unter den folgenden Voraussetzungen von den Sammelstellen bis zu den Entsorgungsunternehmen befördert werden:a. Ein behördlich anerkannter Sachverständiger muss die Abfälle nach ihren gefährlichen Eigenschaften sowie im Hinblick auf Massnahmen bei Zwischenfällen und Unfällen beurteilen und klassifizieren. Ist die genaue Klassifizierung eines Stoffes unsicher, so ordnet der Sachverständige auf der Grundlage der Kenntnis des Absenders über den Stoff eine vorläufige Klasse, eine offizielle Benennung für die Beförderung und eine UN-Nummer zu. Er wendet dabei die Klassifizierungskriterien von Kapitel 2.2 ADR sowie die Grundsätze der Absätze 2.1.3.5.2–2.1.3.5.5 ADR an. Die Klassifizierung muss die überwiegende Gefahr berücksichtigen; die Verwendung von geeigneten n.a.g.-Eintragungen ist zulässig.b. Der Sachverständige muss die Abfälle in geeignete Sammelbehälter verpacken. Die Kennzeichnung und Bezettelung der einzelnen Verpackungen ist nicht erforderlich, wenn die Sammelbehälter gekennzeichnet und bezettelt sind.c. Der Sachverständige muss den Fahrzeugführer entsprechend instruieren.d. Das Beförderungspapier muss die Angabe «Beförderung gemäss Anhang 1 Ziffer 1.1.3.11.1 SDR» enthalten. Die Angabe der technischen Benennung nach Unterabschnitt 3.1.2.8 ADR ist nicht erforderlich, und die Angaben nach Absatz 5.4.1.1.1 e) ADR können sich auf die Bruttomasse und die Anzahl der Sammelbehälter beschränken. |
 | 1.1.3.11.2 Haushaltsabfälle mit nicht identifizierbaren gefährlichen Gütern |  |  |
 |  |  | Abweichend von den Vorschriften des ADR über Verpackung, Zusammenpackung, Bezettelung, Kennzeichnung und Klassifizierung dürfen gefährliche Güter enthaltende Haushaltsabfälle, die durch den Sachverständigen nicht nach Ziffer 1.1.3.11.1 Buchstabe a klassifiziert werden können, unter den folgenden Voraussetzungen von den Sammelstellen bis zu den Entsorgungsunternehmen befördert werden:a. Die Abfälle dürfen in Mengen bis höchstens 50 kg oder l pro Beförderungseinheit in Versandstücken, die den Prüfanforderungen der Verpackungsgruppe II entsprechen, befördert werden.b. Werden die Versandstücke als Innenverpackung in eine weitere, den Prüfanforderungen der Verpackungsgruppe II entsprechende Aussenverpackung verpackt, so kann die Menge pro Beförderungseinheit auf 300 kg oder l erhöht werden.c. Die Versandstücke sind mit den Gefahrzetteln nach den Mustern 3, 6.1, 8 und 9 sowie mit der dauerhaften und gut sichtbaren Aufschrift «Gefahrgut, nicht identifiziert» zu versehen.d. Mitzuführen ist ein Begleitdokument mit mindestens folgenden Angaben:– Vermerk: «Beförderung gemäss Anhang 1 Ziffer 1.1.3.11.2 SDR»;– Name und Anschrift des Absenders oder der Absender;– Name und Anschrift des Empfängers oder der Empfänger;– Anzahl und Gewicht der Versandstücke. |
@@ -261,7 +257,7 @@ Anhang 1
 | Kap. 1.5: Abweichungen 1.5.3 Abweichungen für militärische Sendungen |  |  |
 |  |  | Für militärische Sendungen gelten die Bestimmungen über den militärischen Strassenverkehr. |
 | Kap. 1.6: Übergangsvorschriften 1.6.1 Verschiedenes |  |  |
-| 1.6.1.1 | 1.6.1.1 | Stoffe und Gegenstände dürfen bis zum 30. Juni 2023 nach den bis zum 31. Dezember 2022 geltenden Vorschriften befördert werden. |
+| 1.6.1.1 | 1.6.1.1 | Stoffe und Gegenstände dürfen bis zum 30. Juni 2025 nach den bis zum 31. Dezember 2024 geltenden Vorschriften befördert werden. |
 | 1.6.1.44 | 1.6.1.44 | *Aufgehoben* |
 | 1.6.3 Festverbundene Tanks (Tankfahrzeuge), Aufsetztanks und Batterie-Fahrzeuge |  |  |
 | 1.6.3.30*a* |  | Saug-Druck-Tanks für Abfälle zur Beförderung von gefährlichen Abfällen im Sinne von Abschnitt 1.2.1 ADR, die vor dem 1. Januar 1999 gemäss der bis zum 31. Dezember 1998 geltenden EMPA-Richtlinie[^42] gebaut wurden, jedoch nicht den ab 1. Januar 1999 geltenden Vorschriften von Kapitel 6.10 ADR entsprechen, dürfen nach diesem Datum weiterverwendet werden. Sie unterliegen den technischen Vorschriften der EMPA-Richtlinie mit Ausnahme der darin enthaltenen Prüffristen. Sie unterliegen den in Abschnitt 6.10.4 ADR enthaltenen Prüffristen. |
@@ -271,11 +267,11 @@ Anhang 1
 | 1.6.5.1*a* |  | In Abweichung von den Bemerkungen d) und g) der Tabelle in Abschnitt 9.2.1 ADR besteht für Fahrzeuge, die nach Unterabschnitt 9.2.3.1 ADR mit ABV und Dauerbremse ausgerüstet sein müssen, keine Nachrüstpflicht, sofern sie vor dem 1. Januar 1994 erstmals zugelassen worden sind. |
 | 1.6.14 Baustellentanks |  |  |
 | 1.6.14.1 |  | Baustellentanks, die vor dem 1. Januar 2013 mit Schutzkragen von weniger als 25 mm Überhöhung über die höchsten zu schützenden Teile ausgerüstet wurden, dürfen weiterverwendet werden. |
-| 1.6.14.2 |  | Baumusterzulassungen für Baustellentanks mit einem Fassungsraum bis maximal 3000 Liter, die vor dem 1. Juli 2019 nach den bis zum 31. Dezember 2018 geltenden Vorschriften ausgestellt wurden, werden abweichend von Absatz 6.8.2.3.3 ADR nicht zurückgezogen. |
+| 1.6.14.2 |  | Baumusterzulassungen für Baustellentanks mit einem Fassungsraum bis maximal 3000 Liter, die vor dem 1. Juli 2019 nach den bis zum 31. Dezember 2018 geltenden Vorschriften ausgestellt wurden, werden abweichend von Unterabsatz 1.8.7.2.2.2 ADR nicht zurückgezogen. |
 | 1.6.14.3 |  | Baustellentanks mit einem Fassungsraum bis maximal 3000 Liter, die nach den bis zum 31. Dezember 2018 geltenden Vorschriften zugelassen wurden, dürfen weiterverwendet werden. Sie unterliegen den Prüfungen und Inspektionen nach Ziffer 6.14.1.1.2 sowie den Verwendungsvorschriften nach Ziffer 4.8 dieses Anhangs. |
 | 1.6.14.4 |  | Die Beförderung von maximal 1150 l Dieselkraftstoff (UN 1202) in Baustellentanks mit maximal 1210 l Fassungsraum unterliegt den Freistellungen nach Absatz 1.1.3.6.2 ADR wie Versandstücke. Die Kennzeichnung der Baustellentanks richtet sich nach Kapitel 5.3 ADR. Die Trägerfahrzeuge, mit denen die Baustellentanks befördert werden, müssen nicht gekennzeichnet werden. Für Baustellentanks gelten die gleichen Tunnelbeschränkungen wie für kennzeichnungspflichtige Beförderungseinheiten. |
 | 1.6.14.5 |  | Für bis zum 30. Juni 2023 nach der in Ziffer 6.14.1.3 aufgeführten Norm gebaute Baustellentanks besteht keine Nachrüstungspflicht betreffend die Einprägung der Seriennummer des Tanks auf dem Tankkörper und die Befestigung des Tankschildes. |
-| Kap. 1.10: Vorschriften für die Sicherung 1.10.1 Allgemeine Vorschriften |  |  |
+| Kap. 1.10: Vorschriften <br>für die Sicherung 1.10.1 Allgemeine Vorschriften |  |  |
 | 1.10.1.7 |  | Für einsatzberechtigte Inhaber von Verwendungsausweisen mit Eintrag FWB oder HA oder Sprengausweisen (Art. 51 und 52 der Sprengstoffverordnung vom 27. November 2000[^43], SprstV) sind die Vorschriften von Kapitel 1.10 ADR auf die in Absatz 1.1.3.6.2 erster Strich ADR aufgeführten explosiven Stoffe und Gegenstände mit Explosivstoff nicht anwendbar. |
 | 1.10.2 Unterweisung im Bereich der Sicherung |  |  |
 | 1.10.2.4 | 1.10.2.4 | Die Beschreibungen der nach Kapitel 1.10 ADR erhaltenen Unterweisung müssen mindestens 5 Jahre aufbewahrt werden. |
@@ -326,10 +322,10 @@ Anhang 1
 | 8.1.2.1 Bst. a | 8.1.2.1 a) | Ohne Beförderungspapier transportiert werden dürfen:– ungereinigte leere Verpackungen der Beförderungskategorie 4 mit Ausnahme der UN-Nummer 3509;– gefüllte oder leere Flaschen für Atemschutzgeräte der Rettungsdienste und für Tauchgeräte (Kl. 2 UN 1002, Klassifizierungscode 1A und UN 3156, Klassifizierungscode 1O). |
 | 8.1.2.1 Bst. d | 8.1.2.1 d) | Bei dem nach Unterabschnitt 1.10.1.4 ADR von jedem Mitglied der Besatzung mitzuführenden Ausweis muss es sich um einen amtlichen Ausweis handeln. |
 | Kap. 8.2: Vorschriften für die Ausbildung der Fahrzeugbesatzung 8.2.1 Anwendungsbereich und allgemeine Vorschriften für die Ausbildung von Fahrzeugführern |  |  |
-|  | 8.2.1 | Ohne ADR-Schulungsbescheinigung dürfen nur folgende Fahrten mit kennzeichnungspflichtigen Fahrzeugen durchgeführt werden:a. Überführungsfahrten von Pannenfahrzeugen;b. Probefahrten im Zusammenhang mit einer Reparatur oder Panne;c. Fahrten mit Tankfahrzeugen zur vorgeschriebenen Fahrzeug- oder Tankprüfung;d. Fahrten mit Tankfahrzeugen, die von Verkehrsexperten im Zusammenhang mit der Fahrzeugprüfung durchgeführt werden. |
+|  | 8.2.1 | Ohne ADR-Schulungsbescheinigung dürfen nur folgende Fahrten mit kennzeichnungspflichtigen Fahrzeugen durchgeführt werden:a. Überführungsfahrten von Pannenfahrzeugen;b. Probefahrten im Zusammenhang mit einer Reparatur oder Panne;c. Fahrten mit Tankfahrzeugen zur vorgeschriebenen Fahrzeug- oder Tankprüfung und Fahrten mit Fahrzeugen mit fest eingebauten Batterien, welche Energie ausserhalb der Güterbeförderungseinheit bereitstellen, zur Fahrzeugprüfung;d. Fahrten mit Tankfahrzeugen oder Fahrzeugen mit fest eingebauten Batterien, welche Energie ausserhalb der Güterbeförderungseinheit bereitstellen, die von Verkehrsexperten im Zusammenhang mit der Fahrzeugprüfung durchgeführt werden. |
 | 8.2.1.7 Aufbaukurs für Fahrzeugführer der Klasse 7 |  |  |
 | 8.2.1.7.1 |  | Für Fahrzeugführer, die radioaktive Stoffe mit den UN-Nummern 2912–2919, 2977, 2978 und <br>3321–3333 befördern, gilt Abschnitt 8.2.1 ADR. |
-| 8.2.1.7.2 |  | Fahrzeugführer, die ausschliesslich Stoffe der Klasse 7 und diese nur innerhalb der Schweiz transportieren, können von der Teilnahme am Basiskurs befreit werden. Sie haben einen Strahlenschutzkurs und den Aufbaukurs für die Beförderung radioaktiver Stoffe zu besuchen und die Prüfung zu bestehen. Der Strahlenschutzkurs und der Aufbaukurs müssen je mindestens 8 Unterrichtseinheiten umfassen. Der Kursbesuch und die bestandene Prüfung werden mit dem Vermerk «Beförderung von radioaktiven Stoffen nach Anhang 1 Ziffer 8.2.1.7.2 SDR, gilt nur für Transporte in der Schweiz» in einer SDR-Schulungsbescheinigung[^46] bestätigt. Die Bescheinigung wird um fünf Jahre verlängert, wenn der Kandidat innerhalb von zwölf Monaten vor Ablauf der Bescheinigung die Ausbildung nochmals absolviert und die Prüfung besteht. |
+| 8.2.1.7.2 |  | Anstelle des Basiskurses und des Aufbaukurses Klasse 7 nach ADR können Fahrzeugführer, die ausschliesslich Stoffe der Klasse 7 und diese nur in der Schweiz transportieren, einen Strahlenschutzkurs (Anwendungsbereich I 16, Fahrzeugführer von radioaktivem Material gemäss SDR, Tabelle 1 Anhang 4 der Strahlenschutz-Ausbildungsverordnung vom 26. April 2017[^46]) besuchen und eine Prüfung absolvieren. Dieser Kurs muss den Aufbaukurs Klasse 7 sowie praktische Einzelübungen mindestens zu Erste Hilfe, Brandbekämpfung und den bei Zwischenfällen und Unfällen zu treffenden Massnahmen umfassen. Bei bestandener Prüfung wird dem Fahrzeugführer eine SDR-Schulungsbescheinigung mit dem Vermerk «Beförderung von radioaktiven Stoffen nach Anhang 1 Ziffer 8.2.1.7.2 SDR, gilt nur für Transporte in der Schweiz» ausgestellt. Die Bescheinigung wird um fünf Jahre verlängert, wenn der Kandidat innerhalb von zwölf Monaten vor Ablauf der Bescheinigung den Strahlenschutzkurs nochmals absolviert und die Prüfung besteht. |
 | 8.2.1.8 Ausbildung von Fahrzeugführern mit Spreng- oder Verwendungsberechtigung |  |  |
 |  |  | Einsatzberechtigte Inhaber von Verwendungsausweisen mit Eintrag FWB oder HA oder Sprengausweisen (Art. 51 und 52 SprstV) sind berechtigt, ohne ADR-Schulungsbescheinigung gefährliche Güter der Klasse 1 zu befördern. Diese Berechtigung erstreckt sich jedoch nur auf Sprengmittel und pyrotechnische Gegenstände, die von den ausgestellten Ausweisen erfasst sind. |
 | Kap. 8.4: Vorschriften für die Überwachung der Fahrzeuge 8.4.3 Halten und Parkieren 8.4.3.1 Halten und Parkieren im Allgemeinen |  |  |
@@ -343,46 +339,6 @@ Anhang 1
 | Teil 9: Vorschriften für den Bau und die Zulassung der Fahrzeuge |  |  |
 | Kap. 9.1: Anwendungsbereich, Begriffsbestimmungen und Vorschriften für die Zulassung von Fahrzeugen 9.1.2 Zulassung der Fahrzeuge EX/II, EX/III, FL und AT und der MEMU |  |  |
 |  |  | Motorkarren für die Beförderung von Gefahrgut in Tanks nach Ziffer 7.4.1 dieses Anhangs müssen den Vorschriften der Kapitel 9.1, 9.2 und 9.7 ADR entsprechen; ausgenommen sind die Abschnitte 9.2.3, 9.2.5 und Unterabschnitt 9.7.5.2 ADR. Die Übereinstimmung mit diesen Vorschriften wird mit der Zulassungsbescheinigung nach Unterabschnitt 9.1.3.5 ADR bescheinigt; dabei ist in Ziffer 7 der Zulassungsbescheinigung die Fahrzeugbezeichnung AT anzugeben, und in Ziffer 11 ist der Vermerk «Bewilligung als AT-Fahrzeug gemäss Anhang 1 Ziffer 7.4.1 SDR» sowie das zulässige Einsatzgebiet einzutragen. |
-
-Tabelle A zu Ziffer 1.1.3.1 Buchstabe a:
-
-| Stoffe oder Gegenstände | Höchstzulässige Gesamtmenge je Beförderungseinheit |
-|---|---|
-| Klasse 1: 1.1A, 1.1L, 1.2L, 1.3L, 1.4L, UN 0190 | 0 |
-| Klasse 3: UN 3343 |  |
-| Klasse 4.2: Stoffe, die der Verpackungsgruppe I zugeordnet sind |  |
-| Klasse 4.3: Stoffe, die der Verpackungsgruppe I zugeordnet sind |  |
-| Klasse 5.1: UN 2426 |  |
-| Klasse 6.1: UN 1051, 1600, 1613, 1614, 2312, 3250 und 3294 |  |
-| Klasse 6.2: UN 2814, 2900 und 3549 |  |
-| Klasse 7: UN 2912–2919, 2977, 2978, 3321–3333 |  |
-| Klasse 8: UN 2215 (MALEINSÄUREANHYDRID, GESCHMOLZEN) |  |
-| Klasse 9: UN 2315, 3151, 3152 und 3432 sowie Geräte, die solche Stoffe oder Gemische enthalten |  |
-| sowie ungereinigte leere Verpackungen, die Stoffe dieser Beförderungskategorie enthalten haben, ausgenommen Verpackungen, die der UN‑Nummer 2908 zugeordnet sind. |  |
-| Klasse 1: Stoffe der Unterklassen 1.1C–1.5D und Gegenstände der <br>Unterklassen 1.1B und 1.2B | 1 |
-| Klasse 4.1: UN 3221–3224 und 3231–3240, 3533, 3534 und Stoffe, die der Verpackungsgruppe I zugeordnet sind |  |
-| Klasse 4.2: Stoffe, die der Verpackungsgruppe II zugeordnet sind |  |
-| Klasse 4.3: Stoffe, die der Verpackungsgruppe II oder III zugeordnet sind |  |
-| Klasse 5.1: Stoffe, die der Verpackungsgruppe I zugeordnet sind |  |
-| Klasse 5.2: UN 3101–3104, 3111–3120 |  |
-| Stoffe und Gegenstände, die der Verpackungsgruppe I zugeordnet sind und nicht unter die höchstzulässigen Gesamtmengen 0 oder 1 fallen, sowie Stoffe und Gegenstände der folgenden Klassen oder Gruppen: | 5 |
-| Klasse 1: Gegenstände der Unterklassen 1.1C–1.1J, 1.2C–1.2J, <br>1.3C–1.3J, 1.4B–1.4S, 1.6N |  |
-| Klasse 2: Gruppen T, TC, TO, TF, TOC und TFC Druckgaspackungen: Gruppen C, CO, FC, T, TF, TC, TO, TFC und TOC Chemikalien unter Druck: UN 3502, 3503, 3504 und 3505 |  |
-| Klasse 4.1: UN 3225–3230, 3531 und 3532 |  |
-| Klasse 5.1: Stoffe, die der Verpackungsgruppe II zugeordnet sind |  |
-| Klasse 5.2: UN 3105–3110 |  |
-| Stoffe und Gegenstände, die der Verpackungsgruppe II zugeordnet sind und nicht unter die höchstzulässigen Gesamtmengen 0, 1 oder 5 fallen, sowie Stoffe und Gegenstände der folgenden Klassen oder Gruppen: | 100 |
-| Klasse 2: Gruppe F Druckgaspackungen: Gruppe F Chemikalien unter Druck: UN 3501 |  |
-| Klasse 5.1: Stoffe, die der Verpackungsgruppe III zugeordnet sind |  |
-| Klasse 6.1: Stoffe, die der Verpackungsgruppe III zugeordnet sind |  |
-| Klasse 9: UN 3090, 3091, 3245, 3480, 3481 und 3536 |  |
-| Stoffe und Gegenstände, die der Verpackungsgruppe III zugeordnet sind und nicht unter die höchstzulässigen Gesamtmengen 0, 1, 5 oder 100 fallen, sowie Stoffe und Gegenstände der folgenden Klassen oder Gruppen: | 300 |
-| Klasse 2: Gruppen A und O Druckgaspackungen: Gruppen A und O Chemikalien unter Druck: UN 3500 |  |
-| Klasse 3: UN 3473 |  |
-| Klasse 4.3: UN 3476 |  |
-| Klasse 7: UN 2908–2911 |  |
-| Klasse 8: UN 2794, 2795, 2800, 3028, 3477 und 3506 |  |
-| Klasse 9: UN 2990 und UN 3072 |  |
 
 Anhang 2
 
@@ -466,7 +422,6 @@ Einschränkendere Bestimmungen der Anhänge 1 und 2 sind zu beachten.
 | 1017 | CHLOR | 2 | 2TOC |  | 2.3+5.1+8 | Max. 1000 kg Nettogewicht je Transportbehälter erlaubt. |
 | 1076 | PHOSGEN | 2 | 2TC |  | 2.3+8 | Max. 1000 kg Nettogewicht je Transportbehälter erlaubt. |
 | 1079 | SCHWEFELDIOXID | 2 | 2TC |  | 2.3+8 | Max. 1000 kg Nettogewicht je Transportbehälter erlaubt. |
-| 3375 | AMMONIUMNITRAT-EMULSION oder AMMONIUMNITRAT-SUSPENSION oder AMMONIUMNITRAT-GEL, Zwischenprodukt für die Herstellung von Sprengstoffen, flüssig oder fest | 5.1 | O2 | II | 5.1 | Bei Beförderung in mobilen Einheiten zur Herstellung von Sprengstoff (Mobile Explosives Manufacturing Units, MEMU) nach Kapitel 6.12 ADR in Tanks aus Stahl:– mit Fassungsraum ≥ 1000 l: unzulässig;– mit Fassungsraum < 1000 l: zulässig, sofern ein Belüftungssystem aus Schwanenhals nach Unterabschnitt 6.12.4.4 ADR besteht. |
 |  | Explosive Stoffe und Gegenstände mit Explosivstoff | 1 |  |  |  | Bei Beförderung in MEMU: Zulassungen des ASTRA nach Absatz 7.5.5.2.3 ADR erforderlich. |
 
 [^1]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
@@ -504,17 +459,17 @@ Einschränkendere Bestimmungen der Anhänge 1 und 2 sind zu beachten.
 [^33]: Eingefügt durch Ziff. I der V vom 28. März 2007 (AS 2007 2189). Fassung gemäss Ziff. I der V vom 31. Okt. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6537).
 [^34]: SR 741.41
 [^35]: Aufgehoben durch Ziff. I der V vom 28. März 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 2189).
-[^36]: [AS 1985 620, 1989 2482, 1994 3006 Art. 36 Ziff. 3, 1995 4425 Anhang 1 Ziff. II 11 4866, 1997 422 Ziff. II, 1998 1796 Art. 1 Ziff. 18 Art. 6, 1999 751 Ziff. II, 2002 1183]
+[^36]: [AS 1985 620; 1989 2482; 1994 3006 Art. 36 Ziff. 3; 1995 4425 Anhang 1 Ziff. II 11, 4866; 1997 422 Ziff. II; 1998 1796 Art. 1 Ziff. 18, Art. 6; 1999 751 Ziff. II; 2002 1183]
 [^37]: Die Änderungen können unter AS 2002 4212 konsultiert werden.
 [^38]: AS 1994 3006
 [^39]: [AS 1985 620]
 [^40]: Die Gliederung richtet sich nach der Systematik des ADR (SR 0.741.621).
 [^41]: Wenn in der Spalte «ADR-Nummer» eine Eintragung enthalten ist, bezieht sich die SDR-Vorschrift auf die entsprechende Vorschrift des ADR.
-[^42]: Technische Richtlinie der Eidgenössischen Materialprüfungs- und Forschungsanstalt (EMPA) für Saug-Druck-Tanks vom 31. Oktober 1989, abrufbar unter https://www.astra.admin.ch/astra/de/home/fachleute/fahrzeuge/gefaehrliche-gueter/recht-national.html.
+[^42]: Technische Richtlinie der Eidgenössischen Materialprüfungs- und Forschungsanstalt (EMPA) für Saug-Druck-Tanks vom 31. Oktober 1989, abrufbar unter: https://www.astra.admin.ch/astra/de/home/fachleute/fahrzeuge/gefaehrliche-gueter/recht-national.html .
 [^43]: SR 941.411
 [^44]: SR 930.11
 [^45]: SR 741.41
-[^46]: Vgl. die Weisungen des ASTRA betreffend Material der SDR-Schulungsbescheinigung.
+[^46]: SR 814.501.261
 [^47]: SR 741.11
 [^48]: SR 0.741.621
 [^49]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
