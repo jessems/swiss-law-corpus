@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Ordonnance du 26 mai 1961 concernant l'assurance-vieillesse, survivants et invalidité facultative (OAF)"
 short: "OAF"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20240101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20250101-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant l’assurance-vieillesse, survivants et invalidité fac
 
 (OAF)[^1]
 
-du 26 mai 1961 (État le 1<sup>er</sup> janvier 2024)
+du 26 mai 1961 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -116,16 +116,16 @@ Sont réputés avoir payé eux-mêmes des cotisations, pour autant que leur conj
 
 ###### Art. 13b[^30] Taux de cotisation AVS/AI
 
-<sup>1</sup> Les cotisations des assurés exerçant une activité lucrative sont égales à 10,1 % du revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de 980 francs par an.
+<sup>1</sup> Les cotisations des assurés exerçant une activité lucrative sont égales à 10,1 % du revenu déterminant. Les assurés doivent payer au moins la cotisation minimum de 1010 francs par an.
 
-<sup>2</sup> Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise entre 980 francs et 24 500 francs par an, déterminée sur la base de leur fortune et du revenu acquis sous forme de rente. La cotisation se calcule comme suit:
+<sup>2</sup> Les assurés n’exerçant aucune activité lucrative paient une cotisation comprise entre 1010 francs et 25 250 francs par an, déterminée sur la base de leur fortune et du revenu acquis sous forme de rente. La cotisation se calcule comme suit:
 
-| Fortune ou revenu annuel acquis sous forme de rente, multiplié par 20 fr. |  | Cotisation annuelle (AVS + AI) fr. | Supplément pour chaque tranche supplémentaire de 50 000 francs de fortune ou de revenu acquis sous forme de rente, multiplié par 20 fr. |
+| Fortune ou revenu annuel <br>acquis sous forme de rente, <br>multiplié par 20 fr. |  | Cotisation annuelle <br>(AVS + AI)<br> fr. | Supplément pour chaque tranche supplémentaire <br>de 50 000 francs de fortune ou de revenu <br>acquis sous forme de rente, multiplié par 20 fr. |
 |---|---|---|---|
-| moins de | 590 000 | 980 | – |
-| dès | 590 000 | 1090,80 | 101 |
-| dès | 1 740 000 | 3413,80 | 151,50 |
-| dès | 8 740 000 | 24 500 | – |
+| moins de | 600 000 | 1 010 | – |
+| dès | 600 000 | 1 111 | 101 |
+| dès | 1 750 000 | 3 434 | 151.50 |
+| dès | 8 950 000 | 25 250 | – |
 
 ###### Art. 14[^31] Calcul des cotisations, année de cotisation
 
@@ -277,19 +277,19 @@ Les représentations suisses règlent les affaires concernant les personnes rele
 
 Les assurés sont tenus de donner à la représentation suisse, au service AVS/AI, à la caisse de compensation et à l’Office AI pour les assurés résidant à l’étranger, tous les renseignements nécessaires à l’application de l’assurance facultative; sur demande, ils établiront par pièces l’exactitude de leurs indications.
 
-# Art. 13, al. 1
+###### Art. 13 , al. 1
 
 <sup>1</sup> Les assurés sont exclus de l’assurance facultative s’ils n’ont pas acquitté entièrement les cotisations dues pour une année civile jusqu’au 31 décembre de l’année civile suivante. Il en va de même s’ils ne remettent pas à la représentation suisse, au service AVS/AI ou à la caisse de compensation jusqu’au 31 décembre de l’année suivante les justificatifs qui leur ont été demandés.[^75]
 
-# Art. 16, al. 2
+###### Art. 16 , al. 2
 
 <sup>2</sup> Elles sont versées en francs suisses en Suisse. Avec l’accord de la caisse de compensation, elles peuvent être versées à la représentation suisse à l’étranger ou au service AVS/AI dans la monnaie du pays de séjour ou, exceptionnellement, dans une autre monnaie.[^76]
 
-# Art. 20, al. 1
+###### Art. 20 , al. 1
 
 <sup>1</sup> Les rentes et les indemnités journalières revenant à des ayants droit qui habitent à l’étranger sont versées directement, par la caisse de compensation ou par la représentation suisse ou par le service AVS/AI, dans la monnaie du pays de résidence.[^77] Sur demande, elles seront versées en francs suisses par la caisse de compensation en main d’un représentant désigné en Suisse. Si cela paraît suffisamment sûr, la caisse de compensation peut autoriser le versement sur un compte postal ou un compte en banque, en Suisse ou dans le pays de résidence de l’ayant droit.[^78]
 
-# Art. 21, al. 2
+###### Art. 21 , al. 2
 
 <sup>2</sup> Les certificats doivent en règle générale être attestés par les autorités compétentes du pays de résidence. Sur demande de l’ayant droit ou de la caisse de compensation, ils seront attestés par la représentation suisse ou par le service AVS/AI.[^79]
 
@@ -322,7 +322,7 @@ Les assurés sont tenus de donner à la représentation suisse, au service AVS/A
 [^27]: Introduit par le ch. I de l’O du 18 oct. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2828).
 [^28]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
 [^29]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^30]: Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 605).
+[^30]: Introduit par le ch. I de l’O du 18 oct. 2000 (RO 2000 2828). Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 464).
 [^31]: Nouvelle teneur selon le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 1359).
 [^32]: RS 831.101
 [^33]: Introduit par le ch. I de l’O du 16 mars 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 1359).

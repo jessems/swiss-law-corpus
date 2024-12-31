@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/419_429_439"
 title: "Verordnung vom 26. Mai 1961 über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV)"
 short: "VFV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20240101-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/419_429_439/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1961-419_429_439-20250101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die freiwillige Alters-, Hinterlassenen-<br>und Invalidenve
 
 (VFV)[^1]
 
-vom 26. Mai 1961 (Stand am 1. Januar 2024)
+vom 26. Mai 1961 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -116,16 +116,16 @@ Die eigenen Beiträge gelten als bezahlt, sofern der Ehegatte Beiträge von mind
 
 ###### Art. 13b[^28] Beitragssatz für die AHV/IV
 
-<sup>1</sup> Die Beiträge der erwerbstätigen Versicherten belaufen sich auf 10,1 Prozent des massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 980 Franken im Jahr entrichten.
+<sup>1</sup> Die Beiträge der erwerbstätigen Versicherten belaufen sich auf 10,1 Prozent des massgebenden Einkommens. Die Versicherten müssen mindestens den Mindestbetrag von 1010 Franken im Jahr entrichten.
 
-<sup>2</sup> Nichterwerbstätige Versicherte bezahlen auf der Grundlage ihres Vermögens und ihres Renteneinkommens einen Beitrag zwischen 980 und 24 500 Franken im Jahr. Der Beitrag berechnet sich wie folgt:
+<sup>2</sup> Nichterwerbstätige Versicherte bezahlen auf der Grundlage ihres Vermögens und ihres Renteneinkommens einen Beitrag zwischen 1010 und 25 250 Franken im Jahr. Der Beitrag berechnet sich wie folgt:
 
-| Vermögen bzw. <br>mit 20 multipliziertes jährliches<br>Renteneinkommen<br> Franken |  | Jahresbeitrag (AHV+IV)<br><br> Franken | Zuschlag für jede weitere Stufe von 50 000 Franken Vermögen bzw. mit 20 multipliziertes jährliches Renteneinkommen Franken |
+| Vermögen bzw. <br>mit 20 multipliziertes jährliches <br>Renteneinkommen <br> Franken |  | Jahresbeitrag <br>(AHV + IV)<br><br> Franken | Zuschlag für jede weitere Stufe <br>von 50 000 Franken Vermögen <br>bzw. mit 20 multipliziertes jährliches <br>Renteneinkommen Franken |
 |---|---|---|---|
-| bis | 590 000 | 980 | – |
-| ab | 590 000 | 1090.80 | 101 |
-| ab | 1 740 000 | 3413.80 | 151.50 |
-| ab | 8 740 000 | 24 500 | – |
+| bis | 600 000 | 1 010 | – |
+| ab | 600 000 | 1 111 | 101 |
+| ab | 1 750 000 | 3 434 | 151.50 |
+| ab | 8 950 000 | 25 250 | – |
 
 ###### Art. 14[^29] Grundlagen der Beitragsberechnung, Beitragsjahr
 
@@ -247,9 +247,11 @@ Anhang
 
 Die in den Übergangsbestimmungen der Änderung vom 16. März 2007 genannten Artikel 3, 4, 5, 13 Absatz 1, 16 Absatz 2, 20 Absatz 1 und 21 Absatz 2 mit Stand am 17. Oktober 2006 lauten wie folgt:
 
-Art. 3 Aufgaben der Auslandsvertretungen[^61]
+###### Art. 3 Aufgaben der Auslandsvertretungen[^61]
 
-<sup>1</sup> Die Auslandsvertretungen erfüllen für die in ihrem Konsularbezirk niedergelassenen Personen insbesondere folgende Aufgaben und stehen dafür mit der Ausgleichskasse in unmittelbarem Geschäftsverkehr:[^62]
+<sup>1</sup>
+
+Die Auslandsvertretungen erfüllen für die in ihrem Konsularbezirk niedergelassenen Personen insbesondere folgende Aufgaben und stehen dafür mit der Ausgleichskasse in unmittelbarem Geschäftsverkehr:[^62]
 
 - a. Entgegennahme der Beitrittserklärungen und Überprüfung der darin enthaltenen Angaben;
 - b. Führung einer Kontrolle der freiwillig Versicherten;
@@ -261,7 +263,7 @@ Art. 3 Aufgaben der Auslandsvertretungen[^61]
 
 <sup>2</sup> Die in Absatz 1 erwähnten Aufgaben können auch einer zentralen Stelle übertragen werden, die für mehrere Auslandsvertretungen zuständig ist (im Folgenden «AHV/IV-Dienst» genannt).[^66]
 
-Art. 4 Kostenvergütung und Inspektionsberichte
+###### Art. 4 Kostenvergütung und Inspektionsberichte
 
 <sup>1</sup> Die zusätzlichen Kosten der Auslandsvertretungen (Personal- und Sachausgaben), welche dem Eidgenössischen Departement für auswärtige Angelegenheiten aus der Erfüllung der in Artikel 3 Absatz 1 genannten Obliegenheiten erwachsen, werden diesem zu Lasten der Ausgleichskasse pauschal vergütet.[^67]
 
@@ -271,23 +273,23 @@ Art. 4 Kostenvergütung und Inspektionsberichte
 
 <sup>2bis</sup> Die Inspektion der AHV/IV-Dienste wird der Ausgleichskasse übertragen.[^70]
 
-Art. 5[^71] Auskunftspflicht
+###### Art. 5[^71] Auskunftspflicht
 
 Die Versicherten sind gehalten, der Auslandsvertretung, dem AHV/IV-Dienst,der Ausgleichskasse und der IV-Stelle für Versicherte im Ausland alle zur Durchführung der freiwilligen Versicherung benötigten Angaben zu machen und auf Verlangen deren Richtigkeit zu belegen.
 
-Art. 13 Abs. 1
+###### Art. 13 Abs. 1
 
 <sup>1</sup> Versicherte, die ihren Jahresbeitrag bis zum 31. Dezember des folgenden Kalenderjahres nicht vollständig bezahlen, werden aus der Versicherung ausgeschlossen. Dasselbe gilt, wenn sie der Auslandsvertretung, dem AHV/IV-Dienst oderder Ausgleichskasse die verlangten Belege nicht bis zum 31. Dezember des Folgejahres einreichen.[^72]
 
-Art. 16 Abs. 2
+###### Art. 16 Abs. 2
 
 <sup>2</sup> Sie werden in Schweizer Franken in der Schweiz bezahlt. Mit Zustimmung der Ausgleichskasse können sie der Auslandsvertretung oder dem AHV/IV-Dienst in der Währung des Aufenthaltsstaates oder ausnahmsweise in einer anderen Währung entrichtet werden.[^73]
 
-Art. 20 Abs. 1
+###### Art. 20 Abs. 1
 
 <sup>1</sup> Renten und Taggelder an Berechtigte im Ausland werden direkt durch die Ausgleichskasse, die Auslandsvertretung oder den AHV/IV-Dienst in der Währung des Wohnsitzstaates ausgerichtet.[^74] Auf Verlangen sind sie von der Ausgleichskasse in Schweizerfranken an einen in der Schweiz bestellten Vertreter zu bezahlen. Sofern genügend Sicherheit besteht, kann die Ausgleichskasse die Auszahlung auf ein Post- oder Bankkonto in der Schweiz oder im Wohnsitzstaat des Berechtigten zulassen.[^75]
 
-Art. 21 Abs. 2
+###### Art. 21 Abs. 2
 
 <sup>2</sup> Die Bescheinigungen sind in der Regel von den zuständigen Behörden des Wohnsitzstaates zu bestätigen. Auf Verlangen des oder der Leistungsberechtigten oder der Ausgleichskasse werden sie von der Auslandsvertretung oder dem AHV/IV-Dienst bestätigt.[^76]
 
@@ -314,11 +316,11 @@ Art. 21 Abs. 2
 [^21]: Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 1359). Siehe jedoch die SchlB dieser Änd. am Ende des vorliegenden Textes.
 [^22]: Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2828).
 [^23]: Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 1359).
-[^24]: Ursprünglich vor Art. 14.
+[^24]: Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2828).
 [^25]: Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2828).
 [^26]: Fassung gemäss Anhang Ziff. 2 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
 [^27]: Fassung gemäss Anhang Ziff. 2 der V vom 30. Aug. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 506).
-[^28]: Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828). Fassung gemäss Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 605).
+[^28]: Eingefügt durch Ziff. I der V vom 18. Okt. 2000 (AS 2000 2828). Fassung gemäss Ziff. I der V vom 28. Aug. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 464).
 [^29]: Fassung gemäss Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 1359).
 [^30]: SR 831.101
 [^31]: Eingefügt durch Ziff. I der V vom 16. März 2007, in Kraft seit 1. Jan. 2008 (AS 2007 1359).
@@ -365,5 +367,5 @@ Art. 21 Abs. 2
 [^72]: AS 2000 2828
 [^73]: AS 1999 2685
 [^74]: AS 1999 2685
-[^75]: AS 1982 1282, 1996 686
+[^75]: AS 1982 1282; 1996 686
 [^76]: AS 1999 2685
