@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "171.100"
 title: "Kantonales Datenschutzgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/242130/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249168/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9382"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 171.100
 
 Kantonales Datenschutzgesetz (KDSG)
-Vom 10. Juni 2001 (Stand 1. Januar 2019)
+Vom 10. Juni 2001 (Stand 1. Januar 2025)
 
 Vom Volke angenommen am 10. Juni 20011)
 Art. 1
@@ -157,7 +157,7 @@ Entscheide von Behörden und Amtsstellen der Verwaltung und von un-selbständige
 2
 Gegen Entscheide Privater, die öffentliche Aufgaben erfüllen, steht die Beschwerde an die auftraggebende Instanz offen.
 3
-Entscheide der Departemente, der Gemeinde- und Regionalbehörden, der Gemeindeverbindungen sowie der selbständigen öffentlich-rechtlichen Anstalten und Körperschaften können beim Verwaltungsgericht mit Beschwerde angefochten werden. *
+Entscheide der Departemente, der Gemeinde- und Regionalbehörden, der Gemeindeverbindungen sowie der selbständigen öffentlich-rechtlichen Anstalten und Körperschaften können beim Obergericht mit Beschwerde angefochten werden. *
 4
 Das Beschwerderecht steht auch der Aufsichtsstelle zu. *
 
@@ -275,6 +275,7 @@ Beschluss
 31.08.2018
 31.08.2018
 31.08.2018
+14.06.2022
 
 6
 
@@ -295,6 +296,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2025
 
 Element
 Erlass
@@ -313,6 +315,7 @@ Art. 6 Abs. 3
 Art. 3a
 Art. 3b
 Art. 12 Abs. 3
+Art. 6 Abs. 3
 
 Änderung
 Erstfassung
@@ -331,6 +334,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 2015-005
@@ -343,6 +347,7 @@ AGS Fundstelle
 2018-023
 2018-023
 2018-023
+2023-008
 
 171.100
 
@@ -358,6 +363,7 @@ Art. 3a
 Art. 3b
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 3
@@ -379,6 +385,7 @@ Beschluss
 31.08.2006
 13.01.2015
 02.02.2016
+14.06.2022
 31.08.2006
 31.08.2006
 31.08.2018
@@ -397,6 +404,7 @@ Inkrafttreten
 01.10.2008
 01.01.2016
 01.01.2017
+01.01.2025
 01.10.2008
 01.10.2008
 01.01.2019
@@ -415,6 +423,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -429,6 +438,7 @@ AGS Fundstelle
 2018-023
 2015-005
 2016-001
+2023-008
 2018-023
 
 7
