@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.313"
 title: "Verordnung über Vergütungs-, Ausgleichs- und Verzugszinsen"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/241641/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/248984/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1701"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Vergütungs-, Ausgleichs- und Verzugszinsen
 (Zinsverordnung)
-Vom 6. November 2013 (Stand 1. Juli 2024)
+Vom 6. November 2013 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1), die §§ 223a Abs. 4 und
@@ -83,6 +83,7 @@ Beschluss
 01.11.2023
 13.03.2024
 13.03.2024
+23.10.2024
 
 Inkrafttreten
 01.01.2014
@@ -98,6 +99,7 @@ Inkrafttreten
 01.01.2024
 01.07.2024
 01.07.2024
+01.01.2025
 
 Element
 Erlass
@@ -113,6 +115,7 @@ Anhang 1
 Anhang 1
 Ingress
 § 1 Abs. 2
+Anhang 1
 
 Änderung
 Erstfassung
@@ -128,6 +131,7 @@ Inhalt geändert
 Inhalt geändert
 geändert
 geändert
+Inhalt geändert
 
 AGS Fundstelle
 2013/7-26
@@ -143,6 +147,7 @@ AGS Fundstelle
 2023/10-16
 2024/04-03
 2024/04-03
+2024/10-13
 
 3
 
@@ -153,6 +158,7 @@ Element
 Erlass
 Ingress
 § 1 Abs. 2
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -180,6 +186,7 @@ Beschluss
 03.11.2021
 26.10.2022
 01.11.2023
+23.10.2024
 
 Inkrafttreten
 01.01.2014
@@ -195,11 +202,13 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 
 Änderung
 Erstfassung
 geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -225,10 +234,11 @@ AGS Fundstelle
 2021/18-17
 2022/18-12
 2023/10-16
+2024/10-13
 
 651.313
 
-Anhang 1) (Stand 1. Januar 2024)
+Anhang 1) (Stand 1. Januar 2025)
 
 1)
 
@@ -321,6 +331,14 @@ Verzugszins
 5%
 
 2024
+
+0,75 %
+
+0,75 %
+
+5%
+
+2025
 
 0,75 %
 
