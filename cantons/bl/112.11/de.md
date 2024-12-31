@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "112.11"
 title: "Verordnung über die Gebühren im Ausländerrecht"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/248359/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/256268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3259"
 format: "pdf"
 ---
@@ -15,17 +15,16 @@ format: "pdf"
 
 Verordnung
 über die Gebühren im Ausländerrecht *
-Vom 6. Mai 2003 (Stand 1. Januar 2019)
+Vom 6. Mai 2003 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf Art. 8 und 9 der Verordnung vom 24. Oktober 20071) über die Gebühren zum Bundesgesetz über die Ausländerinnen und Ausländer, § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19842) und
-§ 24 Absatz 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom
-13. Juni 19883), *
+gestützt auf Art. 8 und 9 der Verordnung über die Gebühren zum Ausländerund Integrationsgesetz vom 24. Oktober 20071), § 74 Abs. 2 der Verfassung
+des Kantons Basel-Landschaft vom 17. Mai 19842) und das Verwaltungsverfahrensgesetz Basel-Landschaft vom 13. Juni 19883), *
 beschliesst:
 § 1*
 Geltungsbereich
 1
 Diese Verordnung regelt die Erhebung der kantonalen Gebühren nach der
-Gebührenverordnung AuG4).
+Gebührenverordnung AIG4). *
 § 2
 Gebührenerhebung
 1
@@ -42,21 +41,23 @@ oder nach der arbeitsmarktlichen Begutachtung zurückgezogen wird.
 Gebührenbemessung im Allgemeinen
 1
 Die kantonalen Gebührenansätze entsprechen den Höchstbeträgen gemäss
-Art. 8 der Gebührenverordnung AuG5).
+Art. 8 der Gebührenverordnung AIG5). *
 § 5*
 1
-... *
+
 1)
 2)
 3)
 4)
 5)
 
-Besondere Gebühren des Amts für Migration und Bürgerrecht *
+Besondere Gebühren des Amts für Migration, Integration und
+Bürgerrecht *
 
+... *
 SR 142.209
-GS 29.276, SGS 100
-GS 29.677, SGS 175
+SGS 100
+SGS 175
 SR 142.209
 SR 142.209
 
@@ -68,22 +69,22 @@ GS 34.0944
 
 112.11
 
-Die Gebühren des Amtes für Migration und Bürgerrecht betragen für: *
+Die Gebühren des Amts für Migration, Integration und Bürgerrecht betragen
+für: *
 a.
 Bescheinigungen
-CHF 25;
+CHF 25.–;
 b.
 Aktenherausgabe und Aktenversand
-CHF 30;
+CHF 30.–;
 c.
 übrige Dienstleistungen
-CHF 25 bis 200;
+CHF 25.– bis CHF 200.–;
 d. * die Wegweisung von Ausländerinnen und Ausländern, deren Androhung, Einstellung oder Aufhebung sowie die
 Androhung oder Anordnung ausländerrechtlicher Massnahmen
-CHF 50 bis 500.
+CHF 50.– bis CHF 500.–.
 3
-Die Gebühren gemäss Absatz 2 Buchstaben c und d bemessen sich nach
-dem Zeitaufwand. *
+Die Gebühren gemäss Abs. 2 Bst. c und d bemessen sich nach dem Zeitaufwand. *
 2
 
 § 6
@@ -91,44 +92,45 @@ dem Zeitaufwand. *
 Besondere Gebühren des Kantonalen Amtes für Industrie,
 Gewerbe und Arbeit (KIGA)
 1
-Die Gebühren des Kantonalen Amtes für Industrie, Gewerbe und Arbeit (KIGA) für die Bearbeitung und die arbeitsmarktliche Begutachtung betragen für:
+Die Gebühren des Kantonalen Amts für Industrie, Gewerbe und Arbeit (KIGA)
+für die Bearbeitung und die arbeitsmarktliche Begutachtung betragen für:
 a.
 Aufenthaltsbewilligungen bis 4 Monate pro Gesuch
-CHF 80;
+CHF 80.–;
 b.
 Aufenthaltsbewilligungen über 4 Monate bis 364 Tage pro
 Gesuch
-CHF 120;
+CHF 120.–;
 c.
 Aufenthaltsbewilligungen ab 365 Tage pro Gesuch
-CHF 180;
+CHF 180.–;
 d.
 Grenzgängerbewilligungen bis 6 Monate pro Gesuch
-CHF 80;
+CHF 80.–;
 e.
 Grenzgängerbewilligungen über 6 Monate pro Gesuch
-CHF 100;
+CHF 100.–;
 f.
 Bewilligungen für Personen mit Ausweis N, F oder S pro
 Gesuch
-CHF 100;
+CHF 100.–;
 g.
 Stellungnahmen zuhanden der eidgenössischen Arbeitsmarktbehörden
-CHF 50 bis 200;
+CHF 50.– bis CHF 200.–;
 h.
-Festlegungen der Höchstzahl von Cabaret-Tänzerinnen gemäss Art. 20 Absatz 4 der Verordnung vom 6. Oktober
-19866) über die Begrenzung der Zahl der Ausländer (BVO) CHF 200 bis
-1'000;
+Festlegungen der Höchstzahl von Cabaret-Tänzerinnen gemäss Art. 20 Abs. 4 der Verordnung vom 6. Oktober 19866)
+über die Begrenzung der Zahl der Ausländer (BVO) CHF 200.– bis CHF
+1'000.–;
 i.
 Androhungen oder Anordnungen einer Sanktion gemäss
 Art. 55 der Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)
-CHF 200 bis 1'000.
+CHF 200.– bis CHF 1'000.–.
 2
 Die Gebühren für Bewilligungsverlängerungen, für Bewilligungen von
 Nebenerwerben, von Stellen- und Berufswechseln sowie von erstmaligen Stellenantritten bei bestehendem Aufenthaltsrecht (ohne Personen mit Ausweis N,
-F oder S) betragen CHF 80.
+F oder S) betragen CHF 80.–.
 3
-Die Gebühren gemäss Absatz 1 Buchstabe g-i bemessen sich nach dem Zeitaufwand.
+Die Gebühren gemäss Abs. 1 Bst. g–i bemessen sich nach dem Zeitaufwand.
 
 6) SR 823.21
 
@@ -141,7 +143,8 @@ GS 34.0944
 3
 
 Bei besonderen Verhältnissen, insbesondere bei fremdsprachigem oder überdurchschnittlich umfangreichem Aktenmaterial, können die Gebühren gemäss
-Absatz 1 und Absatz 2 angemessen, höchstens jedoch auf das Doppelte, erhöht werden.
+Abs. 1 und Abs. 2 angemessen, höchstens jedoch auf das Doppelte, erhöht
+werden.
 4
 
 § 7
@@ -153,7 +156,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2003 in Kraft.
 
-7) GS 28.328, SGS 112.11
+7) GS 28.328
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -163,8 +166,8 @@ GS 34.0944
 
 4
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -304,6 +307,56 @@ geändert
 
 GS 2018.040
 
+17.12.2024
+
+01.01.2025
+
+Ingress
+
+geändert
+
+GS 2024.076
+
+17.12.2024
+
+01.01.2025
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2024.076
+
+17.12.2024
+
+01.01.2025
+
+§ 4 Abs. 1
+
+geändert
+
+GS 2024.076
+
+17.12.2024
+
+01.01.2025
+
+§5
+
+Titel geändert
+
+GS 2024.076
+
+17.12.2024
+
+01.01.2025
+
+§ 5 Abs. 2
+
+geändert
+
+GS 2024.076
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0944
@@ -312,10 +365,10 @@ GS 34.0944
 
 5
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -353,6 +406,16 @@ geändert
 
 wg. GS 38.12
 
+Ingress
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.076
+
 §1
 
 15.01.2013
@@ -362,6 +425,16 @@ wg. GS 38.12
 totalrevidiert
 
 wg. GS 38.12
+
+§ 1 Abs. 1
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.076
 
 § 2 Abs. 2
 
@@ -382,6 +455,16 @@ wg. GS 38.12
 totalrevidiert
 
 wg. GS 38.12
+
+§ 4 Abs. 1
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.076
 
 §5
 
@@ -413,6 +496,16 @@ Titel geändert
 
 GS 2018.040
 
+§5
+
+17.12.2024
+
+01.01.2025
+
+Titel geändert
+
+GS 2024.076
+
 § 5 Abs. 1
 
 15.01.2013
@@ -432,6 +525,16 @@ wg. GS 38.12
 geändert
 
 GS 2018.040
+
+§ 5 Abs. 2
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.076
 
 § 5 Abs. 2, Bst. d.
 
