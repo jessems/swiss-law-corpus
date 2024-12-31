@@ -3,405 +3,213 @@ jurisdiction: "NW"
 number: "141.1"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 lang: "de"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/229213/de"
+version: "2025-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/141.1/versions/1322/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13296"
-format: "pdf"
+format: "lexwork"
 ---
 
 141.1
-Gesetz
-über die amtlichen Veröffentlichungen
-(Publikationsgesetz)
-vom 19. April 2000 (Stand 1. Oktober 2000)
-
-Der Landrat von Nidwalden,
-gestützt auf Art. 60 der Kantonsverfassung,
-beschliesst:
-1 Amtliche Publikationsorgane
-1.1 Amtsblatt
-Art. 1
-
-Grundsatz
-
-Das «Amtsblatt des Kantons Nidwalden» (Amtsblatt) ist das ordentliche Publikationsorgan für die amtlichen Veröffentlichungen aller öffentlichrechtlichen Körperschaften im Kanton.
-1
-
-Art. 2
-
-Inhalt
-1. Publikationen öffentlichrechtlicher Körperschaften
-
-Im Amtsblatt sind zu veröffentlichen:
-1.
-die Kantonsverfassung, die kantonalen Gesetze, Verordnungen,
-Reglemente und übrigen Erlasse, die rechtsetzende allgemeinverbindliche Bestimmungen enthalten;
-2.
-interkantonale Verträge mit rechtsetzendem Inhalt;
-3.
-weitere Erlasse, soweit der Regierungsrat deren Veröffentlichung
-anordnet;
-4.
-Beschlüsse, Entscheide, Berichte, Kreisschreiben und Bekanntmachungen des Landrates, des Regierungsrates und seiner Direktionen, der Gerichte sowie von kantonalen Kommissionen, soweit die betreffende Behörde die Veröffentlichung im Amtsblatt
-beschliesst;
-5.
-Bekanntmachungen kantonaler Amtsstellen;
-1
 
-* Änderungstabellen am Schluss des Erlasses
+Gesetz<br>über die amtlichen Veröffentlichungen
 
-1
+(Publikationsgesetz, PuG)
 
-141.1
-6.
-7.
-8.
-Art. 3
+vom 30.08.2023 (Stand 01.01.2025)
 
-Erlasse, Beschlüsse und Kreisschreiben eidgenössischer Behörden, soweit der Regierungsrat deren Veröffentlichung anordnet;
-amtliche Bekanntmachungen öffentlichrechtlicher Körperschaften;
-aufgrund der Gesetzgebung vorgeschriebene Veröffentlichungen.
-2. weitere Publikationen
+# 1 Allgemeine Bestimmungen
 
-Der Regierungsrat kann weitere Publikationen insbesondere Inserate
-von öffentlichrechtlichen Körperschaften und Privaten ermöglichen.
-1
+###### Art. 1 Gegenstand
 
-Inserate mit rechts- oder sittenwidrigen Inhalten werden nicht ins
-Amtsblatt aufgenommen. In Zweifelsfällen entscheidet die Staatskanzlei
-endgültig.
-2
+<sup>1</sup> Dieses Gesetz regelt die amtlichen Veröffentlichungen (Publikationen) und die amtlichen Publikationsorgane.
 
-1.2 Gesetzessammlung
-Art. 4
+<sup>2</sup> Als Publikationen gelten:
 
-Grundsatz
+- 1. amtliche Veröffentlichungen, welche die Gesetzgebung vorschreibt;
+- 2. Veröffentlichungen des kantonalen Rechts in der Chronologischen und in der Systematischen Gesetzessammlung.
 
-Die «Nidwaldner Gesetzessammlung» (Gesetzessammlung) ist eine
-nach Sachgebieten geordnete Loseblattsammlung des an einem bestimmten Stichtag geltenden kantonalen Rechts.
-1
+###### Art. 2 Geltungsbereich
 
-Erlasse mit einer Geltungsdauer bis zu sechs Monaten werden nicht
-aufgenommen.
-2
+<sup>1</sup> Dieses Gesetz gilt für öffentlich-rechtliche Körperschaften und Anstalten sowie für Organisationen, die öffentliche Aufgaben wahrnehmen.
 
-Die Gesetzessammlung wird regelmässig auf bestimmte Stichtage
-nachgeführt.
-3
+###### Art. 3 Amtliche Publikationsorgane
 
-Art. 5
+<sup>1</sup> Die amtlichen Publikationsorgane sind:
 
-Inhalt
+- 1. das Amtsblatt (A);
+- 2. die Chronologische Gesetzessammlung (CNG);
+- 3. die Systematische Gesetzessammlung (NG).
 
-In der Gesetzessammlung werden alle rechtsetzenden allgemeinverbindlichen Erlasse veröffentlicht, welche Personen Pflichten auferlegen
-oder Rechte einräumen oder die Organisation, die Zuständigkeit und die
-Aufgaben der Behörden oder das Verfahren regeln.
-1
+###### Art. 4 Publikationsform
 
-Der Regierungsrat kann weitere Erlasse in die Gesetzessammlung
-aufnehmen.
-2
+<sup>1</sup> Die Publikationen nach diesem Gesetz erfolgen über öffentlich zugängliche Online-Plattformen, deren Betrieb der Kanton sicherstellt.
 
-Erlasse werden nur mit dem Titel und der Fundstelle aufgenommen,
-sofern sie durch Verweisung gemäss Art. 12 veröffentlicht wurden, oder
-ausnahmsweise wenn sie sich an einen klar umschriebenen, begrenzten Personenkreis wenden oder einer Totalrevision bedürfen.
-3
+<sup>2</sup> Die Unveränderbarkeit der rechtsgültigen Publikationen ist durch geeignete Massnahmen sicherzustellen.
 
-Sind kantonale Erlasse infolge der Änderung von Bundesrecht als
-Ganzes nicht mehr anwendbar, ordnet der Regierungsrat deren Entfernung aus der Gesetzessammlung an. Der Beschluss ist im Amtsblatt zu
-veröffentlichen.
-4
+###### Art. 5 Verantwortlichkeit
 
-2
+<sup>1</sup> Die Publikationspflichtigen sind für ihre Publikationen im Amtsblatt verantwortlich.
 
-141.1
-1.3 Gemeinsame Bestimmungen
-Art. 6
+<sup>2</sup> Die Staatskanzlei ist für die Veröffentlichung der Gesetzessammlungen verantwortlich.
 
-Register
+###### Art. 6 Zugang, Bezug
 
-Über den Inhalt des Amtsblattes gemäss Artikel 2 wird jährlich ein
-Sachregister erstellt.
-1
+<sup>1</sup> Der elektronische Zugang zu den amtlichen Publikationsorganen ist unentgeltlich.
 
-Die Gesetzessammlung enthält ein alphabetisches und ein systematisches Register.
-2
+<sup>2</sup> Die amtlichen Publikationsorgane können bei der Staatskanzlei elektronisch eingesehen werden.
 
-Jeder einzelne Band der Gesetzessammlung enthält ein Register der
-Abkürzungen sowie ein systematisches Register des im betreffenden
-Band enthaltenen Rechtsstoffes.
-3
+<sup>3</sup> Gegen Gebühr können bei der Staatskanzlei einzelne Erlasse aus der Chronologischen und der Systematischen Gesetzessammlung in gedruckter Form bezogen werden.
 
-Art. 7
+###### Art. 7 Ordentliche Publikation
 
-Massgeblicher Text
+<sup>1</sup> Die ordentlichen Publikationen erfolgen in demjenigen amtlichen Publikationsorgan, welches dieses Gesetz vorschreibt.
 
-Stimmt der Inhalt der Gesetzessammlung nicht mit der Veröffentlichung im Amtsblatt überein, gilt die Fassung des Amtsblattes.
-1
+<sup>2</sup> Vorbehalten bleiben Publikationen in anderen Publikationsorganen gemäss der Spezialgesetzgebung.
 
-Art. 8
+###### Art. 8 Ausserordentliche Publikation
 
-Preise für die Publikationen im Amtsblatt
+<sup>1</sup> In Notfällen, bei besonderer zeitlicher Dringlichkeit oder dergleichen kann eine Publikation in ausserordentlicher Weise erfolgen.
 
-Der Regierungsrat legt die Preise für die Publikationen der öffentlichrechtlichen Körperschaften und für die weiteren Publikationen im
-Amtsblatt fest.
-1
+<sup>2</sup> Die ausserordentliche Publikation erfolgt insbesondere durch:
 
-Art. 9
+- 1. die Presse;
+- 2. das Radio oder das Fernsehen;
+- 3. das Internet;
+- 4. öffentliche Aushänge; oder
+- 5. Zirkulare, Rundschreiben oder andere zweckmässige Mittel.
 
-Preis, Abgabe und Bezug
+<sup>3</sup> Die ordentliche Publikation ist sobald als möglich nachzuholen.
 
-Der Regierungsrat regelt die Einzelheiten über Preis, Abgabe und Bezug der amtlichen Publikationsorgane.
-1
+###### Art. 9 Publikation durch Verweis 1. Voraussetzungen
 
-2 Arten und Zeitpunkt der Veröffentlichung
-Art. 10
-1
+<sup>1</sup> Publikationen können ausnahmsweise allein mit dem Titel und der Fundstelle oder Bezugsquelle erfolgen, wenn sie:
 
-Ordentliche Publikation
+- 1. technischer Natur sind und sich ausschliesslich an Fachleute wenden;
+- 2. sich aus besonderen Gründen nicht für die Veröffentlichung in den amtlichen Publikationsorganen eignen; oder
+- 3. durch den Bund oder eine interkantonale Organisation in schriftlicher oder elektronischer Form in einem in der Schweiz unentgeltlich zugänglichen offiziellen Publikationsorgan veröffentlicht werden.
 
-Die ordentliche Publikation erfolgt im Amtsblatt.
+###### Art. 10 2. Einsichtnahme
 
-Art. 11
+<sup>1</sup> Erfolgt die Publikation durch Verweis, haben die Publikationspflichtigen die Möglichkeit zur Einsichtnahme sicherzustellen.
 
-Ausserordentliche Publikation
+# 2 Amtsblatt
 
-Eine Bekanntmachung erfolgt auf andere Weise, wenn:
-1.
-dies zur Sicherstellung der Wirkung unerlässlich ist;
-2.
-die ordentliche Publikation vor dem Inkrafttreten wegen Dringlichkeit oder anderer ausserordentlicher Verhältnisse nicht möglich
-ist.
-1
+###### Art. 11 Inhalt
 
-Die ordentliche Publikation im Amtsblatt ist sobald als möglich nachzuholen.
-2
+<sup>1</sup> Die rechtlich vorgeschriebenen Publikationen sind im Amtsblatt zu veröffentlichen, soweit sie nicht in der Chronologischen Gesetzessammlung erscheinen.
 
-3
+<sup>2</sup> Die Publikation von Referendumsvorlagen richtet sich nach Art. 20 des Wahl- und Abstimmungsgesetzes (WAG)[^1].
 
-141.1
-Art. 12
+<sup>3</sup> Die öffentlich-rechtlichen Körperschaften und Anstalten sowie die Organisationen, die öffentliche Aufgaben wahrnehmen, können weitere Bekanntmachungen im Amtsblatt veröffentlichen.
 
-Veröffentlichung durch Verweisung
+###### Art. 12 Gedruckte Fassung
 
-Rechtsetzende Erlasse, Teile davon sowie Pläne, die sich wegen ihres
-besonderen Charakters nicht für die Veröffentlichung im Amtsblatt eignen, werden in diesem angezeigt und auf Verlangen abgegeben oder
-können eingesehen werden.
-1
+<sup>1</sup> Das Amtsblatt kann beim Kanton gegen Gebühr zusätzlich als gedruckte Fassung bezogen werden.
 
-Dies erfolgt insbesondere, wenn sie:
-1.
-technischer Natur sind und sich nur an Fachleute wenden;
-2.
-sich aus besonderen, namentlich drucktechnischen Gründen
-nicht für die Publikation in den amtlichen Publikationsorganen eignen.
-2
+<sup>2</sup> Massgebend sind die auf der Online-Plattform veröffentlichten Publikationen.
 
-Art. 13
+###### Art. 13 Publikationszeitpunkt
 
-Veröffentlichung, Inkrafttreten
+<sup>1</sup> Das Amtsblatt erscheint einmal wöchentlich.
 
-Die Veröffentlichung rechtsetzender Erlasse soll mindestens zehn
-Tage vor ihrem Inkrafttreten erfolgen.
-1
+<sup>2</sup> Der Regierungsrat legt den Publikationstag in einer Verordnung fest.
 
-Ist der Zeitpunkt des Inkrafttretens eines rechtsetzenden Erlasses
-nicht festgelegt, wird er vom Regierungsrat bestimmt; vorbehalten bleibt
-Art. 24 des Wahl- und Abstimmungsgesetzes1).
-2
+<sup>3</sup> Die Herausgabe der gedruckten Fassung darf nicht vor der Publikation auf der Online-Plattform erfolgen.
 
-Art. 14
+<sup>4</sup> Die Staatskanzlei kann anordnen, dass für einzelne Wochen auf die Publikation verzichtet wird.
 
-Informatikunterstützte Informationssysteme
+###### Art. 14 Einsichtnahme 1. Grundsatz
 
-Die amtlichen Publikationsorgane werden soweit als möglich zusätzlich auf informatikunterstützten Informationssystemen der Öffentlichkeit
-zugänglich gemacht.
-1
+<sup>1</sup> Das Amtsblatt ist öffentlich einsehbar.
 
-Art. 15
+<sup>2</sup> Die Staatskanzlei erschliesst das Amtsblatt mit einer Suchfunktion, die eine Suche insbesondere nach Rubrik, publizierenden Stellen und Stichworten einschliesslich Personendaten ermöglicht.
 
-Veröffentlichung durch Dritte
+###### Art. 15 2. Datenschutz a) Personendaten
 
-Der Regierungsrat kann Dritte mit der Herausgabe der amtlichen Publikationsorgane beauftragen.
-1
+<sup>1</sup> Veröffentlichungen dürfen Personendaten enthalten, soweit dies gesetzlich vorgesehen ist.
 
-Die mechanische oder elektronische Übernahme der amtlichen Publikationsorgane und deren Verwertung in unveränderter Form bedürfen
-der Bewilligung des Regierungsrates.
-2
+###### Art. 16 b) Beschränkung der Einsichtnahme
 
-3 Publikationspflicht
-Art. 16
+<sup>1</sup> Amtliche Publikationen im Amtsblatt sind während der Dauer der Publikation mit geeigneten Massnahmen gegen den automatisierten Bezug von Personendaten durch Dritte zu schützen.
 
-Rechtswirkungen
+<sup>2</sup> Der Regierungsrat legt in einer Verordnung für die einzelnen Publikationsinhalte mit Personendaten die Fristen fest, während denen die Suchfunktion der Öffentlichkeit zur Verfügung steht. Im Anschluss daran sind die Publikationen für die Öffentlichkeit nicht mehr zugänglich.
 
-Rechtsetzende kantonale Erlasse verpflichten nur, wenn sie nach diesem Gesetz veröffentlicht worden sind.
-1
+<sup>3</sup> Die Publikationspflichtigen entscheiden über die Einsichtnahme in Publikationsinhalte, welche der Öffentlichkeit nicht mehr zur Verfügung stehen. Vorbehalten bleiben abweichende Regelungen in der Archivierungsgesetzgebung[^2].
 
-1)
+# 3 Chronologische Gesetzessammlung
 
-4
+###### Art. 17 Inhalt
 
-NG 132.2
+<sup>1</sup> Die Chronologische Gesetzessammlung enthält in zeitlicher Abfolge die rechtsgültigen Erlasse des kantonalen Rechts.
 
-141.1
-Wird ein rechtsetzender Erlass durch Verweisung oder auf ausserordentlichem Weg bekanntgemacht, bleibt den Betroffenen der Nachweis
-offen, dass sie den Erlass nicht kannten und ihn trotz pflichtgemässer
-Sorgfalt nicht kennen konnten.
-2
+<sup>2</sup> Darin sind zu veröffentlichen:
 
-Art. 17
+- 1. die Kantonsverfassung;
+- 2. die kantonalen Gesetze;
+- 3. die rechtsetzenden Vereinbarungen sowie zugehörige Beitrittsbeschlüsse;
+- 4. die kantonalen Verordnungen;
+- 5. die Verfassung der Landeskirche, der evangelisch-reformierten Kirche sowie der weiteren öffentlich-rechtlich anerkannten Kirchen;
+- 6. alle übrigen Bestimmungen rechtsetzender Natur.
 
-Ausnahmen von der Publikationspflicht
+<sup>3</sup> Die Staatskanzlei veröffentlicht die Erlasse umgehend nach der Festlegung ihres Inkrafttretens in der Chronologischen Gesetzessammlung.
 
-Rechtsetzende Erlasse, die im Interesse der Gesamtverteidigung geheim gehalten werden müssen, werden nicht veröffentlicht.
-1
+###### Art. 18 Rechtswirkung
 
-Art. 18
+<sup>1</sup> Rechtsetzende Bestimmungen sind grundsätzlich nur verpflichtend, wenn sie in der Chronologischen Sammlung veröffentlicht worden sind.
 
-Recht zur Einsichtnahme
+<sup>2</sup> Werden sie erst nach ihrem Inkrafttreten veröffentlicht, entstehen daraus nur Rechte und Pflichten ab dem Zeitpunkt des Inkrafttretens, soweit das rückwirkende Inkrafttreten ausdrücklich vorgesehen ist.
 
-In den Gemeindekanzleien können eingesehen werden:
-1.
-die Gesetzessammlung;
-2.
-das Amtsblatt des laufenden und des vergangenen Jahres;
-3.
-die kommunalen Erlasse.
-1
+###### Art. 19 Massgebendes Recht
 
-In der Staatskanzlei kann jede Person:
-1.
-die amtlichen Publikationsorgane einsehen, einschliesslich der
-Erlasse, die durch Verweisung gemäss Art. 12 veröffentlicht wurden;
-2.
-die Amtliche und die Systematische Sammlung des Bundesrechts
-einsehen;
-3.
-den vollständigen Text ausserordentlich bekanntgemachter Bundeserlasse, die in der Amtlichen Sammlung des Bundesrechts
-noch nicht veröffentlicht wurden, einsehen und beziehen.
-2
+<sup>1</sup> Die Chronologische Gesetzessammlung ist massgebend, wenn ihr Inhalt nicht mit der Systematischen Gesetzessammlung übereinstimmt.
 
-4 Schlussbestimmungen
-Art. 19
+# 4 Systematische Gesetzessammlung
 
-Vollzug
+###### Art. 20 Inhalt
 
-Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
-1
+<sup>1</sup> Die Systematische Gesetzessammlung ist die laufend nachgeführte, bereinigte und nach Sachgebieten geordnete Sammlung des kantonalen Rechts.
 
-Art. 20
+<sup>2</sup> Die Staatskanzlei veröffentlicht die rechtsetzenden Bestimmungen im Zeitpunkt des Inkrafttretens in der Systematischen Gesetzessammlung. Vorbehalten bleiben rückwirkende Inkraftsetzungen.
 
-Änderung bisherigen Rechts
-1. Einführungsverordnung zum Obligationenrecht
+###### Art. 21 Berichtigungen
 
-§ 46 der Einführungsverordnung vom 3. Juli 1976 zum Bundesgesetz
-betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-(Fünfter Teil: Obligationenrecht) (Einführungsverordnung zum Obligationenrecht)2) wird aufgehoben.
-1
+<sup>1</sup> Die Staatskanzlei berichtigt formlos in der Systematischen Gesetzessammlung inhaltlich bedeutungslose Fehler in Grammatik, Rechtschreibung, Darstellung oder dergleichen, die den Sinn einer Bestimmung weder ändern noch verfälschen.
 
-2)
+<sup>2</sup> Sie passt offensichtlich falsche Angaben wie veraltete oder unzutreffende Bezeichnungen von Verwaltungseinheiten, Verweise, Fundstellen, Abkürzungen oder dergleichen an. Die Anpassungen sind zu kennzeichnen.
 
-NG 221.1
+# 5 Erlasse des Bundes
 
-5
+###### Art. 22 Einsichtnahme
 
-141.1
-Art. 21
+<sup>1</sup> Die Amtliche und die Systematische Sammlung des Bundesrechts sowie das Bundesblatt können bei der Staatskanzlei eingesehen werden.
 
-2. Kantonale Jagdverordnung
+# 6 Vollzugs- und Übergangsbestimmungen
 
-§ 21 Abs. 1 Ziff. 3 und § 30 der Vollziehungsverordnung vom 2. Dezember 1992 zum Einführungsgesetz zur Bundesgesetzgebung über
-die Jagd und den Schutz wildlebender Säugetiere und Vögel (Kantonale
-Jagdverordnung)3) werden aufgehoben.
-1
+###### Art. 23 Vollzug
 
-Art. 22
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug erforderlichen Bestimmungen in einer Verordnung.
 
-Aufhebung bisherigen Rechts
+###### Art. 24 Übergangsbestimmung 1. massgebendes Recht
 
-Es werden aufgehoben:
-1.
-die Verordnung vom 26. März 1977 über die amtlichen Bekanntmachungen (Publikationsverordnung)4);
-2.
-die Verordnung vom 26. März 1977 über das Amtsblatt5);
-3.
-der Landsgemeindebeschluss vom 30. April 1916 betreffend die
-Neuanlage des Gesetzbuches6);
-4.
-die Verordnung vom 26. März 1977 über die Herausgabe einer
-bereinigten Sammlung der kantonalen Erlasse (Gesetzbuchverordnung)7).
-1
+<sup>1</sup> Besteht für einen Teil der Systematischen Gesetzessammlung keine Grundlage in der Chronologischen Gesetzessammlung, ist die Fassung des Amtsblatts massgebend.
 
-Art. 23
+###### Art. 25 2. Einsichtnahme in das Amtsblatt
 
-Inkrafttreten
+<sup>1</sup> Amtsblätter, die vor dem Inkrafttreten dieses Gesetzes elektronisch zugänglich gemacht worden sind, können höchstens während zweier Jahre ab dem Datum des Erscheinens im Internet eingesehen werden.
 
-Dieses Gesetz untersteht dem fakultativen Referendum, ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
-1
+2024-041
 
-2
+# Änderungstabelle - Nach Beschluss
 
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest. 8)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 30.08.2023 | 01.01.2025 | Erlass | Erstfassung | 2024-041 |
 
-NG 841.11
-A 1977, 420, 793
-5)
-A 1977, 422, 793
-6)
-A 1916, 236; Erwägungen: A 1916, 193
-7)
-A 1977, 427, 793
-8)
-Datum des Inkrafttretens: 1. Oktober 2000
-3)
-4)
+# Änderungstabelle - Nach Artikel
 
-6
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.08.2023 | 01.01.2025 | Erstfassung | 2024-041 |
 
-141.1
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-19.04.2000
-
-01.10.2000
-
-Erlass
-
-Erstfassung
-
-A 2000, 681, 1250
-
-7
-
-141.1
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-19.04.2000
-
-01.10.2000
-
-Erstfassung
-
-A 2000, 681, 1250
-
-8
+[^1]: NG 132.2
+[^2]: NG 323.1
