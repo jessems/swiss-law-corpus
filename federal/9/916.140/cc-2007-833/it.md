@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordinanza del 14 novembre 2007 concernente la viticoltura e l'importazione di vino (Ordinanza sul vino)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2007-833-20230101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2007-833-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente la viticoltura e l’importazione di vino
 
 (Ordinanza sul vino)
 
-del 14 novembre 2007 (Stato 1° gennaio 2023)
+del 14 novembre 2007 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -108,24 +108,11 @@ Possono essere coltivate per la produzione di vino le superfici viticole:
 
 <sup>2</sup> Il gestore o il proprietario della particella interessata deve estirpare le viti entro dodici mesi dalla notifica della decisione cantonale. Scaduto questo termine, il Cantone fa estirpare le viti a spese del contravventore.
 
-###### Art. 7 Ammissione nell’elenco dei vitigni
-
-<sup>1</sup>
-
-Per ammettere una varietà nell’elenco dei vitigni sono determinanti in particolare le seguenti proprietà:
-
-- a. la resa per unità di superficie;
-- b. il tenore naturale di zucchero;
-- c. il tenore globale di acidi;
-- d. la resistenza alle malattie.
-
-<sup>2</sup> Per le varietà destinate alla produzione vinicola, sono inoltre esaminate le proprietà organolettiche dei vini da essi prodotti.
-
-<sup>3</sup> L’UFAG emana le disposizioni d’esecuzione.
+###### Art. 7[^9]
 
 # Sezione 2: ...
 
-###### Art. 8 a 18[^9]
+###### Art. 8 a 18[^10]
 
 # Sezione 3: Denominazione ed esigenze minime
 
@@ -140,8 +127,8 @@ Per ammettere una varietà nell’elenco dei vitigni sono determinanti in partic
 Il territorio vitivinicolo svizzero è suddiviso in tre regioni:
 
 - a. la regione della Svizzera romanda comprendente i Cantoni di Ginevra, Vaud, Vallese, Friborgo, Neuchâtel, Giura e la regione del lago di Bienne del Cantone di Berna;
-- b.[^10] la regione della Svizzera tedesca comprendente i Cantoni di Basilea-Campagna e Basilea-Città, Soletta, Argovia, Sciaffusa, Turgovia, San Gallo, Glarona, Zurigo, Svitto, Zugo, Lucerna, Obvaldo, Nidvaldo, Appenzello Esterno e Appenzello Interno, Uri, Grigioni ad eccezione della Mesolcina e Berna ad eccezione della regione del lago di Bienne;
-- c.[^11] la regione della Svizzera italiana comprendente il Cantone Ticino e la Mesolcina.
+- b.[^11] la regione della Svizzera tedesca comprendente i Cantoni di Basilea-Campagna e Basilea-Città, Soletta, Argovia, Sciaffusa, Turgovia, San Gallo, Glarona, Zurigo, Svitto, Zugo, Lucerna, Obvaldo, Nidvaldo, Appenzello Esterno e Appenzello Interno, Uri, Grigioni ad eccezione della Mesolcina e Berna ad eccezione della regione del lago di Bienne;
+- c.[^12] la regione della Svizzera italiana comprendente il Cantone Ticino e la Mesolcina.
 
 ###### Art. 21 Vini a denominazione di origine controllata
 
@@ -173,7 +160,7 @@ L’area di produzione dell’uva può essere estesa a un’area limitrofa del t
 - a. sia previsto da un accordo internazionale;
 - b. il vigneto costituisca un’entità geografica ben definita con il vigneto svizzero limitrofo;
 - c. i requisiti specifici siano fissati dal Cantone interessato, d’intesa con l’UFAG; e
-- d. le disposizioni di controllo al di fuori del territorio svizzero siano garantite da un organo di controllo riconosciuto nel Paese interessato.[^12]
+- d. le disposizioni di controllo al di fuori del territorio svizzero siano garantite da un organo di controllo riconosciuto nel Paese interessato.[^13]
 
 <sup>4</sup> I Cantoni controllano la conformità dei vini DOC ai requisiti che hanno fissato secondo il capoverso 2.
 
@@ -183,7 +170,7 @@ L’area di produzione dell’uva può essere estesa a un’area limitrofa del t
 |---|---|---|
 | Regione Svizzera romanda | 15,2° | 17,0° |
 | Regione Svizzera tedesca | 15,8° | 17,0° |
-| Regione Svizzera italiana | 15,8° | 17,6°.[^13] |
+| Regione Svizzera italiana | 15,8° | 17,6°.[^14] |
 
 <sup>6</sup> Le rese delle unità di superficie fissate dai Cantoni non possono essere superiori alle rese seguenti:
 
@@ -191,44 +178,44 @@ L’area di produzione dell’uva può essere estesa a un’area limitrofa del t
 |---|---|---|
 | Regione Svizzera romanda | 1,4 | 1,2 |
 | Regione Svizzera tedesca | 1,4 | 1,2 |
-| Regione Svizzera italiana | 1,2 | 1,2.[^14] |
+| Regione Svizzera italiana | 1,2 | 1,2.[^15] |
 
-###### Art. 22[^15] Vini con indicazione geografica tipica
+###### Art. 22[^16] Vini con indicazione geografica tipica
 
 <sup>1</sup>
 
 Per vino con indicazione geografica tipica s’intende un vino designato mediante il nome del Paese o di una parte dello stesso, la cui estensione supera quella di un Cantone. Esso deve soddisfare i requisiti seguenti:
 
 - a. l’uva è raccolta nell’area geografica che designa il vino;
-- b.[^16] il tenore minimo naturale richiesto di zucchero è di 14,4 °Brix per uve di vitigni bianchi e di 15,2 °Brix per uve di vitigni rossi;
+- b.[^17] il tenore minimo naturale richiesto di zucchero è di 14,4 °Brix per uve di vitigni bianchi e di 15,2 °Brix per uve di vitigni rossi;
 - c. la produzione dell’unità di superficie è limitata a 1,8 kg/m<sup>2</sup> nel caso di uve di vitigni bianchi e a 1,6 kg/m<sup>2</sup> nel caso di uve di vitigni rossi.
 
-<sup>2</sup> Le superfici viticole che il gestore intende utilizzare per la produzione di vino con indicazione geografica tipica devono essere annunciate al Cantone dal gestore entro il 31 luglio dell’anno del raccolto.[^17]
+<sup>2</sup> Le superfici viticole che il gestore intende utilizzare per la produzione di vino con indicazione geografica tipica devono essere annunciate al Cantone dal gestore entro il 31 luglio dell’anno del raccolto.[^18]
 
-###### Art. 23[^18] Vini con indicazione geografica tipica prodotti sul loro territorio<br>con una denominazione tradizionale propria
+###### Art. 23[^19] Vini con indicazione geografica tipica prodotti sul loro territorio<br>con una denominazione tradizionale propria
 
 <sup>1</sup>
 
-Per vino con indicazione geografica tipica e con denominazione tradizionale propria s’intende un vino con indicazione geografica tipica:[^19]
+Per vino con indicazione geografica tipica e con denominazione tradizionale propria s’intende un vino con indicazione geografica tipica:[^20]
 
-- a.[^20] ottenuto a partire da uve provenienti di una regione geografica ubicata interamente in un Cantone o all’interno dei due Cantoni della regione della Svizzera italiana giusta l’articolo 20 lettera c;
+- a.[^21] ottenuto a partire da uve provenienti di una regione geografica ubicata interamente in un Cantone o all’interno dei due Cantoni della regione della Svizzera italiana giusta l’articolo 20 lettera c;
 - b. recante una denominazione tradizionale menzionata nell’allegato 3 e definita dalla legislazione del Cantone che la detiene.
 
 <sup>2</sup> Una denominazione tradizionale non può essere utilizzata per un vino con indicazione geografica tipica se la denominazione è già utilizzata per un vino a denominazione di origine controllata.
 
 <sup>3</sup> I Cantoni fissano requisiti supplementari a quelli fissati nell’articolo 22 lettere b e c.
 
-###### Art. 24[^21] Vini da tavola
+###### Art. 24[^22] Vini da tavola
 
 <sup>1</sup> Per vino da tavola svizzero s’intende un vino ottenuto a partire da uve raccolte in Svizzera, il cui tenore minimo naturale richiesto di zucchero è di 13,6 °Brix per uve di vitigni bianchi e di 14,4 °Brix per uve di vitigni rossi.
 
 <sup>2</sup> Le superfici viticole che il gestore intende utilizzare per la produzione di vino da tavola devono essere annunciate al Cantone dal gestore entro il 31 luglio dell’anno del raccolto.
 
-###### Art. 24a[^22] Zona di produzione transfrontaliera
+###### Art. 24a[^23] Zona di produzione transfrontaliera
 
 Alle condizioni di cui all’articolo 21 capoverso 3<sup>bis</sup>, l’area di produzione dei vini con indicazione geografica tipica o dei vini da tavola può essere estesa a un’area limitrofa del territorio svizzero.
 
-###### Art. 24b[^23] Certificato di produzione
+###### Art. 24b[^24] Certificato di produzione
 
 <sup>1</sup> I Cantoni rilasciano a ogni proprietario o gestore un certificato per le superfici viticole coltivate descritte nel catasto viticolo in virtù dell’articolo 4 e destinate alla produzione di vino in virtù dell’articolo 5, il quale stabilisce i quantitativi massimi di uva che possono essere utilizzati per la produzione di vino (certificato di produzione).
 
@@ -251,17 +238,17 @@ Il certificato di produzione contiene almeno le seguenti informazioni:
 
 <sup>2</sup> I Cantoni trasmettono la lista delle loro DOC e i relativi riferimenti della legislazione cantonale all’UFAG. Ogni modifica dev’essere annunciata senza indugio all’UFAG.
 
-###### Art. 26[^24] Elaborazione e condizionamento
+###### Art. 26[^25] Elaborazione e condizionamento
 
-Le uve e i mosti destinati all’elaborazione, come pure i vini classificati in funzione delle diverse designazioni e denominazioni devono essere raccolti, elaborati e depositati separatamente. Lo stesso dicasi se un’azienda[^25] vinifica per conto di un produttore di uva e i prodotti sono messi in commercio con il nome di tale produttore, associati a un termine che lascia intendere che i prodotti provengono dai suoi vigneti.
+Le uve e i mosti destinati all’elaborazione, come pure i vini classificati in funzione delle diverse designazioni e denominazioni devono essere raccolti, elaborati e depositati separatamente. Lo stesso dicasi se un’azienda[^26] vinifica per conto di un produttore di uva e i prodotti sono messi in commercio con il nome di tale produttore, associati a un termine che lascia intendere che i prodotti provengono dai suoi vigneti.
 
 ###### Art. 27 Declassamento
 
-<sup>1</sup> Le partite di uva, i mosti e i vini che aspirano a essere classificati quali vini DOC o vini con indicazione geografica tipica, ma che non soddisfano uno dei requisiti relativi ai vini DOC o ai vini con indicazione geografica tipica sono declassati nella classe inferiore per quanto adempiano tutti i requisiti. La designazione delle partite di uva, dei mosti e dei vini declassati è adattata di conseguenza.[^26]
+<sup>1</sup> Le partite di uva, i mosti e i vini che aspirano a essere classificati quali vini DOC o vini con indicazione geografica tipica, ma che non soddisfano uno dei requisiti relativi ai vini DOC o ai vini con indicazione geografica tipica sono declassati nella classe inferiore per quanto adempiano tutti i requisiti. La designazione delle partite di uva, dei mosti e dei vini declassati è adattata di conseguenza.[^27]
 
 <sup>2</sup> Le partite di uva e i mosti che non rispondono alle esigenze relative ai vini da tavola non possono essere trasformate in vino né commercializzate come tali. I vini da tavola che non adempiono le esigenze non possono essere commercializzati come tali.
 
-# Sezione 3a :[^27] Definizioni ed esigenze relative ai vini svizzeri
+# Sezione 3a :[^28] Definizioni ed esigenze relative ai vini svizzeri
 
 ###### Art. 27a Fabbricazione di vino bianco, rosso e rosato
 
@@ -271,7 +258,7 @@ Le uve e i mosti destinati all’elaborazione, come pure i vini classificati in 
 
 916.140
 
-###### Art. 27a<sup>bis</sup>[^28] Resa massima di vinificazione dei vini svizzeri
+###### Art. 27a<sup>bis</sup>[^29] Resa massima di vinificazione dei vini svizzeri
 
 <sup>1</sup> La resa massima di vinificazione dei vini svizzeri non può superare 80 litri di vino per 100 kg di uva.
 
@@ -281,9 +268,9 @@ Le uve e i mosti destinati all’elaborazione, come pure i vini classificati in 
 
 Il limite massimo del titolo alcolometrico totale può essere superiore al 15 per cento vol. per i vini svizzeri ottenuti senza operazioni di arricchimento.
 
-###### Art. 27c[^29] Edulcorazione dei vini svizzeri a denominazione di origine controllata
+###### Art. 27c[^30] Edulcorazione dei vini svizzeri a denominazione di origine controllata
 
-L’edulcorazione dei vini svizzeri a denominazione di origine controllata (DOC) è vietata. I Cantoni possono autorizzare l’edulcorazione dei vini DOC se sono adempiute le condizioni secondo l’allegato 9 dell’ordinanza del DFI del 16 dicembre 2016[^30] sulle bevande.
+L’edulcorazione dei vini svizzeri a denominazione di origine controllata (DOC) è vietata. I Cantoni possono autorizzare l’edulcorazione dei vini DOC se sono adempiute le condizioni secondo l’allegato 9 dell’ordinanza del DFI del 16 dicembre 2016[^31] sulle bevande.
 
 ###### Art. 27d Taglio e assemblaggio
 
@@ -324,21 +311,21 @@ Possono essere tagliati con vini svizzeri soltanto se sono rispettate le seguent
 
 <sup>5</sup> I capoversi 1–4 sono altresì applicabili al vino liquoroso svizzero.
 
-# Sezione 3b :[^31]<br>Disposizioni concernenti i vini, i vini spumanti e i vini liquorosi svizzeri ed esteri
+# Sezione 3b :[^32]<br>Disposizioni concernenti i vini, i vini spumanti e i vini liquorosi svizzeri ed esteri
 
 ###### Art. 27f
 
-I vini, i vini spumanti e i vini liquorosi svizzeri ed esteri devono soddisfare le disposizioni in materia di definizioni, pratiche e trattamenti enologici e caratterizzazione di cui agli articoli 69–76 e 84–86 dell’ordinanza del DFI del 16 dicembre 2016[^32] sulle bevande.
+I vini, i vini spumanti e i vini liquorosi svizzeri ed esteri devono soddisfare le disposizioni in materia di definizioni, pratiche e trattamenti enologici e caratterizzazione di cui agli articoli 69–76 e 84–86 dell’ordinanza del DFI del 16 dicembre 2016[^33] sulle bevande.
 
 # Sezione 4: Controllo della vendemmia
 
-###### Art. 28[^33] Oggetto e principio
+###### Art. 28[^34] Oggetto e principio
 
 <sup>1</sup> Il controllo della vendemmia riguarda tutto il raccolto di uva destinato alla vinificazione fino al momento della torchiatura. Fanno eccezione i prodotti provenienti da impianti di cui all’articolo 2 capoverso 4.
 
 <sup>2</sup> Il controllo della vendemmia è eseguito secondo il principio dell’autocontrollo da parte del vinificatore giusta l’articolo 29 e della sorveglianza dell’autocontrollo da parte del Cantone sulla base di un’analisi dei rischi conformemente agli articoli 30 e 30*a*.
 
-###### Art. 29[^34] Obblighi del vinificatore
+###### Art. 29[^35] Obblighi del vinificatore
 
 <sup>1</sup>
 
@@ -350,7 +337,7 @@ Per ogni partita di uva il vinificatore deve registrare:
 - d.
   il quantitativo di uva in kg:
   - 1. per le partite acquistate: pesato,
-  - 2.[^35] per le partite delle aziende giusta l’articolo 35 capoverso 3: stimato o pesato, a meno che il Cantone ne prescriva la pesatura;
+  - 2.[^36] per le partite delle aziende giusta l’articolo 35 capoverso 3: stimato o pesato, a meno che il Cantone ne prescriva la pesatura;
 - e. il tenore naturale di zucchero in °Brix o °Oechsle misurato con un rifrattometro;
 - f. la data d’entrata;
 - g. il nome dell’unità geografica più piccola di quella secondo il certificato di produzione in virtù dell’articolo 24*b* e il nome dell’unità utilizzato per la designazione del vino.
@@ -370,7 +357,7 @@ Il vinificatore:
 
 <sup>6</sup> Mette a disposizione delle autorità di controllo i dati di cui ai capoversi 1 e 4 e deve poter attestare l’utilizzo di un nome in virtù del capoverso 1 lettera g.
 
-###### Art. 30[^36] Obblighi dei Cantoni
+###### Art. 30[^37] Obblighi dei Cantoni
 
 <sup>1</sup> I Cantoni disciplinano il controllo della vendemmia nell’ambito delle disposizioni seguenti.
 
@@ -383,7 +370,7 @@ Essi dispongono di un sistema elettronico che consente un confronto automatico t
 
 <sup>3</sup> Essi trasmettono all’organo responsabile del controllo del commercio del vino giusta l’articolo 36 (organo di controllo) su richiesta le informazioni di cui l’organo di controllo necessita per il corretto esercizio del suo lavoro.
 
-###### Art. 30a[^37] Sorveglianza sull’autocontrollo da parte dei Cantoni
+###### Art. 30a[^38] Sorveglianza sull’autocontrollo da parte dei Cantoni
 
 <sup>1</sup> I Cantoni vigilano sull’autocontrollo del vinificatore durante la vendemmia. Ogni azienda d’incantinamento è controllata almeno ogni sei anni.
 
@@ -414,10 +401,10 @@ La scheda delle forniture comprende i quantitativi raccolti in kg almeno per:
 
 Sulla scheda delle forniture il vinificatore deve essere identificabile in modo univoco mediante uno dei seguenti numeri:
 
-- a. numero d’identificazione delle imprese (IDI) in virtù della legge federale del 18 giugno 2010[^38] sul numero d’identificazione delle imprese;
-- b. numero del registro delle imprese e degli stabilimenti (RIS) giusta la legge del 9 ottobre 1992[^39] sulla statistica federale.
+- a. numero d’identificazione delle imprese (IDI) in virtù della legge federale del 18 giugno 2010[^39] sul numero d’identificazione delle imprese;
+- b. numero del registro delle imprese e degli stabilimenti (RIS) giusta la legge del 9 ottobre 1992[^40] sulla statistica federale.
 
-###### Art. 30b[^40] Informazioni che i Cantoni sono tenuti a trasmettere
+###### Art. 30b[^41] Informazioni che i Cantoni sono tenuti a trasmettere
 
 <sup>1</sup> I Cantoni mettono a disposizione per via elettronica dell’organo di controllo tutte le schede delle forniture.
 
@@ -431,7 +418,7 @@ Essi informano l’UFAG, secondo le sue prescrizioni, entro fino marzo dell’an
 - d. sulle infrazioni constatate alle disposizioni degli articoli 21–24 e 29;
 - e. sul numero di declassamenti ordinati giusta l’articolo 30*a* capoverso 3.
 
-<sup>3</sup> Essi comunicano all’UFAG, entro fine novembre dell’anno in corso, le superfici viticole in virtù dell’allegato numero 156 dell’ordinanza del 30 giugno 1993[^41] sulle rilevazioni statistiche.
+<sup>3</sup> Essi comunicano all’UFAG, entro fine novembre dell’anno in corso, le superfici viticole in virtù dell’allegato numero 156 dell’ordinanza del 30 giugno 1993[^42] sulle rilevazioni statistiche.
 
 <sup>4</sup> Essi presentano all’UFAG, entro fine gennaio dell’anno successivo alla vendemmia, un rapporto della vendemmia che comprende tutti i dati statistici secondo l’allegato numero 156 dell’ordinanza sulle rilevazioni statistiche.
 
@@ -441,7 +428,7 @@ Essi informano l’UFAG, secondo le sue prescrizioni, entro fino marzo dell’an
 
 <sup>2</sup> Qualora un Cantone esegue il controllo per conto di un altro Cantone, la superficie presa in considerazione è la superficie cumulata, mentre l’importo di base è versato in un’unica volta.
 
-<sup>3</sup> Se un Cantone non adempie i suoi obblighi secondo gli articoli 30–30*b*, la Confederazione può negare in tutto o in parte l’importo forfettario annuale giusta il capoverso 1. Se l’importo forfettario è già stato versato, può richiederne la restituzione completa o parziale.[^42]
+<sup>3</sup> Se un Cantone non adempie i suoi obblighi secondo gli articoli 30–30*b*, la Confederazione può negare in tutto o in parte l’importo forfettario annuale giusta il capoverso 1. Se l’importo forfettario è già stato versato, può richiederne la restituzione completa o parziale.[^43]
 
 ###### Art. 32 Pubblicazione
 
@@ -453,9 +440,9 @@ L’UFAG pubblica annualmente un rapporto sul volume e sulla qualità del raccol
 
 <sup>1</sup> Il controllo del commercio di vini riguarda l’attività commerciale di ogni persona o azienda che esercita il commercio di vini.
 
-<sup>2</sup> Per commercio di vini s’intende l’acquisto e la vendita di succo d’uva, di mosti, di prodotti contenenti vino e di vini, effettuati a titolo professionale, come pure il trattamento e l’immagazzinamento di questi prodotti in vista della loro distribuzione o commercializzazione.[^43]
+<sup>2</sup> Per commercio di vini s’intende l’acquisto e la vendita di succo d’uva, di mosti, di prodotti contenenti vino e di vini, effettuati a titolo professionale, come pure il trattamento e l’immagazzinamento di questi prodotti in vista della loro distribuzione o commercializzazione.[^44]
 
-###### Art. 34[^44] Obbligo del controllo, esenzione dall’obbligo del controllo
+###### Art. 34[^45] Obbligo del controllo, esenzione dall’obbligo del controllo
 
 <sup>1</sup> Ogni azienda che intende esercitare il commercio di vino sottostà al controllo del commercio dei vini e deve annunciarsi all’organo di controllo (art. 36) prima dell’inizio della sua attività.
 
@@ -480,7 +467,7 @@ Sono esentate dal controllo del commercio dei vini anche le aziende:
 
 <sup>4</sup> In caso di sospetto di infrazione, l’attività delle aziende di cui ai capoversi 2 e 3 può essere controllata in qualsiasi momento.
 
-###### Art. 34a[^45] Obblighi delle aziende
+###### Art. 34a[^46] Obblighi delle aziende
 
 <sup>1</sup>
 
@@ -495,7 +482,7 @@ Ogni azienda che esercita il commercio di vino deve:
 
 <sup>4</sup> Le aziende di cui all’articolo 34 capoverso 3 sono esentate dall’obbligo di tenere una contabilità di cantina.
 
-###### Art. 34b[^46] Contabilità di cantina
+###### Art. 34b[^47] Contabilità di cantina
 
 <sup>1</sup>
 
@@ -526,7 +513,7 @@ Nel caso di prodotti esteri, in applicazione dell’allegato 7 dell’accordo de
 - a. un documento d’accompagnamento per il trasporto di prodotti vitivinicoli; o
 - b. un documento rilasciato o riconosciuto dal servizio competente del Paese produttore.
 
-###### Art. 34c[^47] Contabilità di cantina semplificata
+###### Art. 34c[^48] Contabilità di cantina semplificata
 
 <sup>1</sup>
 
@@ -545,13 +532,13 @@ La contabilità va completata con i giustificativi utili secondo le disposizioni
 
 <sup>3</sup> Nel caso di prodotti esteri, se rilevante, devono essere forniti i mezzi di prova giusta l’articolo 34*b* capoverso 4.
 
-###### Art. 34d[^48] Inventario degli stock di prodotti vitivinicoli
+###### Art. 34d[^49] Inventario degli stock di prodotti vitivinicoli
 
 <sup>1</sup> L’inventario deve indicare i quantitativi suddivisi per varietà, denominazione specifica e annata se il prodotto è messo in vendita con l’annata.
 
 <sup>2</sup> Esso è allestito ogni anno il 31 dicembre e presentato, munito della firma del responsabile dell’inventario, all’organo di controllo al più tardi il 31 gennaio dell’anno successivo.
 
-###### Art. 34e[^49] Sostegno dell’organo di controllo da parte delle aziende
+###### Art. 34e[^50] Sostegno dell’organo di controllo da parte delle aziende
 
 Le aziende devono offrire il necessario sostegno all’organo di controllo. Esse devono:
 
@@ -560,7 +547,7 @@ Le aziende devono offrire il necessario sostegno all’organo di controllo. Esse
 - c. su richiesta, consegnare tutti i documenti, etichette e prodotti considerati dall’organo di controllo come giustificativi o come rilevanti per i controlli nonché consentire la consultazione della contabilità finanziaria e aziendale;
 - d. mettere a disposizione gratuitamente i vini prelevati dall’organo di controllo per il campionamento.
 
-###### Art. 35[^50] Esecuzione del controllo del commercio del vino da parte dell’organo di controllo
+###### Art. 35[^51] Esecuzione del controllo del commercio del vino da parte dell’organo di controllo
 
 <sup>1</sup> L’organo di controllo controlla le aziende almeno ogni sei anni. Nelle aziende che importano annualmente 20 hl al massimo ed esclusivamente prodotti in bottiglia muniti di un’etichetta e di un sistema di chiusura non riutilizzabile i controlli devono essere eseguiti almeno ogni otto anni.
 
@@ -581,11 +568,11 @@ L’organo di controllo effettua il controllo in funzione dei possibili rischi. 
 
 <sup>3</sup> Le aziende che elaborano uva propria, vendono solo i loro prodotti e acquistano annualmente al massimo 20 hl dalla stessa regione di produzione, sono classificate di regola in una categoria di rischio bassa.
 
-<sup>4</sup> L’organo di controllo preleva campioni ufficiali in virtù delle disposizioni degli articoli 40–52 dell’ordinanza del 16 dicembre 2016[^51] sull’esecuzione della legislazione sulle derrate alimentari. Invia i campioni ai laboratori giusta l’articolo 39 di tale ordinanza.
+<sup>4</sup> L’organo di controllo preleva campioni ufficiali in virtù delle disposizioni degli articoli 40–52 dell’ordinanza del 16 dicembre 2016[^52] sull’esecuzione della legislazione sulle derrate alimentari. Invia i campioni ai laboratori giusta l’articolo 39 di tale ordinanza.
 
 <sup>5</sup> In caso di contestazione l’organo di controllo dispone i provvedimenti necessari ed esercita il diritto di querela giusta l’articolo 172 della legge del 29 aprile 1998 sull’agricoltura.
 
-###### Art. 35a[^52] Altri obblighi dell’organo di controllo
+###### Art. 35a[^53] Altri obblighi dell’organo di controllo
 
 L’organo di controllo ha inoltre i seguenti obblighi:
 
@@ -595,23 +582,23 @@ L’organo di controllo ha inoltre i seguenti obblighi:
 - d. allestisce, secondo le prescrizioni dell’UFAG, un rapporto annuo con i risultati dettagliati dei controlli e lo presenta all’UFAG entro la fine di marzo dell’anno seguente;
 - e. informa l’opinione pubblica, nella forma adeguata, sui risultati dei controlli;
 - f. presenta all’UFAG, su domanda, altri resoconti richiesti e gli trasmette tutti i documenti di cui dispone o ai quali ha accesso;
-- g.[^53] gestisce e aggiorna la banca dati isotopica dei vini svizzeri di cui all’articolo 35*b*.
+- g.[^54] gestisce e aggiorna la banca dati isotopica dei vini svizzeri di cui all’articolo 35*b*.
 
-###### Art. 35b[^54] Banca dati isotopica dei vini svizzeri
+###### Art. 35b[^55] Banca dati isotopica dei vini svizzeri
 
 <sup>1</sup> La banca dati isotopica dei vini svizzeri è costituita dai risultati delle analisi di vini di riferimento rappresentativi e autentici della vitivinicoltura svizzera.
 
 <sup>2</sup> La raccolta dell’uva destinata alla vinificazione dei vini di riferimento e la sua vinificazione sono affidate ad Agroscope.
 
-###### Art. 36[^55] Organo di controllo
+###### Art. 36[^56] Organo di controllo
 
 <sup>1</sup> L’esecuzione del controllo del commercio del vino è affidata alla fondazione «Controllo svizzero del commercio dei vini».
 
 <sup>2</sup> L’UFAG stipula un accordo di prestazione con l’organo di controllo. L’accordo disciplina in particolare gli obblighi dell’organo di controllo, la portata dell’accreditamento, la vigilanza, la protezione dei dati nonché gli oneri relativi alle ispezioni e la disposizione di provvedimenti.
 
-###### Art. 37[^56]
+###### Art. 37[^57]
 
-###### Art. 38[^57] Spese di controllo ed emolumenti
+###### Art. 38[^58] Spese di controllo ed emolumenti
 
 <sup>1</sup> Le spese per i controlli eseguiti dall’organo di controllo sono a carico degli assoggettati al controllo.
 
@@ -619,19 +606,19 @@ L’organo di controllo ha inoltre i seguenti obblighi:
 
 <sup>3</sup> I costi delle analisi dei campioni prelevati dall’organo di controllo sono assunti dall’organo di controllo. Se le analisi danno adito a contestazioni i rispettivi costi sono a carico dell’azienda controllata.
 
-###### Art. 39[^58]
+###### Art. 39[^59]
 
-###### Art. 40[^59] Collaborazione tra l’organo di controllo e le autorità
+###### Art. 40[^60] Collaborazione tra l’organo di controllo e le autorità
 
 <sup>1</sup> L’organo di controllo trasmette immediatamente, su domanda, tutte le informazioni utili ai servizi federali e cantonali.
 
 <sup>2</sup> Esso annuncia alle autorità competenti tutte le osservazioni su infrazioni alla legislazione agricola o sulle derrate alimentari.
 
-<sup>3</sup> L’Ufficio federale della dogana e della sicurezza dei confini[^60] comunica all’organo di controllo i dati relativi allo sdoganamento necessari ai fini dell’esecuzione della presente ordinanza.
+<sup>3</sup> L’Ufficio federale della dogana e della sicurezza dei confini[^61] comunica all’organo di controllo i dati relativi allo sdoganamento necessari ai fini dell’esecuzione della presente ordinanza.
 
 <sup>4</sup> I servizi federali e cantonali forniscono all’organo di controllo, su sua domanda, ogni informazione utile alla sua attività.
 
-###### Art. 41[^61] Vigilanza
+###### Art. 41[^62] Vigilanza
 
 L’organo di controllo sottostà alla vigilanza del DEFR.
 
@@ -649,9 +636,9 @@ L’organo di controllo sottostà alla vigilanza del DEFR.
 
 Un permesso generale d’importazione (PGI) non è necessario nei seguenti casi:
 
-- a.[^62] importazioni di vini naturali delle voci di tariffa 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 e 2934 nell’ambito del «contingent particulier»;
+- a.[^63] importazioni di vini naturali delle voci di tariffa 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 e 2934 nell’ambito del «contingent particulier»;
 - b. importazioni provenienti dai vigneti propri secondo l’articolo 46;
-- c.[^63] importazioni di vini dolci, di specialità e di mistelle della voce di tariffa 2204.2150.
+- c.[^64] importazioni di vini dolci, di specialità e di mistelle della voce di tariffa 2204.2150.
 
 ###### Art. 44 Condizioni speciali per l’assegnazione di quote del contingente<br>doganale
 
@@ -675,13 +662,13 @@ Le quote del «contingent particulier» sono assegnate solo a persone che:
 
 <sup>2</sup> Si rinuncia a disciplinare la ripartizione del contingente doganale per il succo d’uva.
 
-<sup>3</sup> Le quote del «contingent particulier» sono assegnate ogni anno per un volume di 10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 1965[^64] concernente l’amministrazione di vini francesi destinati alla clientela particolare svizzera. Le importazioni non sono computate nel contingente doganale.
+<sup>3</sup> Le quote del «contingent particulier» sono assegnate ogni anno per un volume di 10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 1965[^65] concernente l’amministrazione di vini francesi destinati alla clientela particolare svizzera. Le importazioni non sono computate nel contingente doganale.
 
 ###### Art. 46 Importazioni provenienti da vigneti propri
 
 <sup>1</sup>
 
-Ogni anno possono essere importati 100 litri di vino proveniente da vigneti propri delle voci di tariffa 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 e 2934 per economia domestica o azienda all’ADC a condizione che:[^65]
+Ogni anno possono essere importati 100 litri di vino proveniente da vigneti propri delle voci di tariffa 2204.2221, 2222, 2231, 2232, 2923, 2924, 2933 e 2934 per economia domestica o azienda all’ADC a condizione che:[^66]
 
 - a. i vini siano importati in recipienti di capacità superiore a 2 litri, e
 - b. sia presentato all’UFAG, assieme alla domanda di importazione all’ADC, un attestato ufficiale di proprietà, autenticato dall’autorità estera competente.
@@ -690,11 +677,11 @@ Ogni anno possono essere importati 100 litri di vino proveniente da vigneti prop
 
 # Sezione 8: Disposizioni finali
 
-###### Art. 47[^66] Esecuzione
+###### Art. 47[^67] Esecuzione
 
 <sup>1</sup> L’UFAG esegue la presente ordinanza per quanto altri organi non ne siano incaricati.
 
-<sup>2</sup> L’organo di controllo di cui all’articolo 36 esegue, nel quadro del controllo del commercio dei vini, gli articoli 19, 21–24, 27*a*–27*f,* 34–34*e**.*[^67]
+<sup>2</sup> L’organo di controllo di cui all’articolo 36 esegue, nel quadro del controllo del commercio dei vini, gli articoli 19, 21–24, 27*a*–27*f,* 34–34*e**.*[^68]
 
 <sup>3</sup>
 
@@ -712,19 +699,19 @@ Esso adotta in particolare i seguenti provvedimenti:
 
 <sup>3</sup> I Cantoni devono adattare le loro disposizioni relative ai vini a denominazione di origine controllata entro il 1° giugno 2009.
 
-###### Art. 48a[^68] Disposizioni transitorie della modifica del 18 ottobre 2017
+###### Art. 48a[^69] Disposizioni transitorie della modifica del 18 ottobre 2017
 
 <sup>1</sup> I Cantoni devono disporre al più tardi dal 1° gennaio 2020 di un sistema informatico che corrisponda alle disposizioni di cui agli articoli 24*b*, 30, 30*a* e 30*b*. Fintanto che il Cantone non adempie alle disposizioni di cui agli articoli 24*b*, 30, 30*a* e 30*b*, i vinificatori sono soggetti agli obblighi di cui all’articolo 29 nel tenore previgente.
 
 <sup>2</sup> Gli organi di controllo del commercio dei vini sotto la responsabilità dei Cantoni, riconosciuti come equivalenti dall’UFAG, possono esercitare la loro attività di controllo secondo il diritto federale previgente al più tardi fino al 31 dicembre 2018. Le aziende finora ad essi subordinate sottostanno, al più tardi dal 1° gennaio 2019, all’organo di controllo di cui all’articolo 36.
 
-###### Art. 48b[^69] Disposizione transitoria della modifica del 31 ottobre 2018
+###### Art. 48b[^70] Disposizione transitoria della modifica del 31 ottobre 2018
 
 I vini svizzeri a denominazione di origine controllata (DOC) prodotti con uve della vendemmia 2018 e di anni precedenti devono adempiere le esigenze in materia di edulcorazione stabilite dal diritto federale e cantonale previgente.
 
 ###### Art. 49 Diritto vigente: abrogazione
 
-L’ordinanza del 28 maggio 1997[^70] sul controllo del commercio dei vini e l’ordinanza del 7 dicembre 1998[^71] sul vino sono abrogate.
+L’ordinanza del 28 maggio 1997[^71] sul controllo del commercio dei vini e l’ordinanza del 7 dicembre 1998[^72] sul vino sono abrogate.
 
 ###### Art. 50 Entrata in vigore
 
@@ -739,7 +726,7 @@ Allegato 1
 | Diciture | Definizioni |
 |---|---|
 | Auslese/Sélection/<br>Selezione | Denominazione per un vino a denominazione di origine controllata definita dalla legislazione cantonale. |
-| Beerenauslese/<br>Sélection<br>de grains nobles | Vino a denominazione di origine controllata elaborato con uve colpite da marciume nobile. Il tenore naturale minimo di zucchero è fissato dai Cantoni. Esso è di almeno 26,0 °Brix[^72]. L’arricchimento e la concentrazione sono vietati. |
+| Beerenauslese/<br>Sélection<br>de grains nobles | Vino a denominazione di origine controllata elaborato con uve colpite da marciume nobile. Il tenore naturale minimo di zucchero è fissato dai Cantoni. Esso è di almeno 26,0 °Brix[^73]. L’arricchimento e la concentrazione sono vietati. |
 | Beerli/Beerliwein | Vino rosso a denominazione di origine controllata <br>vinificato senza i raspi. |
 | Château/Castello/<br>Schloss | Denominazione per un vino a denominazione di origine controllata definita dalla legislazione cantonale. |
 | Eiswein/Vin de glace | Vino a denominazione di origine controllata ottenuto da uve gelate sulla pianta al momento della raccolta e pressate prima del loro disgelo. La vendemmia deve essere effettuata a una temperatura inferiore o uguale a –7 °C. L’arricchimento e la concentrazione sono vietati. Almeno 15 % di volume di alcol potenziale, ossia almeno 25,3 °Brix. |
@@ -764,7 +751,51 @@ Allegato 2
 
 # Tavola di conversione dei gradi Brix e dei gradi Oechslé
 
-Gradi Oechslé in funzione del percento massico di saccarosio<br>Temperatura di riferimento: 20 °C°Brix°Oe°Brix°Oe°Brix°Oe 0.0 0.014.056.822.0 91.9 1.0 3.914.257.622.2 92.8 2.0 7.814.458.522.4 93.7 3.011.714.659.422.6 94.6 4.015.714.860.222.8 95.5 5.019.615.061.123.0 96.4 6.023.615.261.923.2 97.3 7.027.715.462.823.4 98.2 7.630.115.663.723.6 99.2 7.830.915.864.523.8100.1 8.031.816.065.424.0101.0 8.232.616.266.224.2101.9 8.433.416.467.124.4102.8 8.634.216.668.024.6103.7 8.835.016.868.824.8104.7 9.035.917.069.725.0105.6 9.236.717.270.625.2106.5 9.437.517.471.525.4107.4 9.638.317.672.325.6108.4 9.839.217.873.225.8109.310.040.018.074.126.0110.210.240.818.275.026.2111.110.441.618.475.826.4112.110.642.518.676.726.6113.010.843.318.877.626.8113.911.044.119.078.527.0114.911.245.019.279.427.2115.811.445.819.480.327.4116.711.646.619.681.127.6117.711.847.519.882.027.8118.612.048.320.082.928.0119.612.249.220.283.828.2120.512.450.020.484.728.4121.512.650.920.685.628.6122.412.851.720.886.528.8123.313.052.521.087.429.0124.313.253.421.288.329.2125.213.454.221.489.229.4126.213.655.121.690.129.6127.213.855.921.891.029.8128.114.056.822.091.930.0129.1
+Gradi Oechslé in funzione del percento massico di saccarosio<br>Temperatura di riferimento: 20 °C
+
+| °Brix | °Oe | °Brix | °Oe | °Brix | °Oe |
+|---|---|---|---|---|---|
+| 0.0 | 0.0 | 14.0 | 56.8 | 22.0 | 91.9 |
+| 1.0 | 3.9 | 14.2 | 57.6 | 22.2 | 92.8 |
+| 2.0 | 7.8 | 14.4 | 58.5 | 22.4 | 93.7 |
+| 3.0 | 11.7 | 14.6 | 59.4 | 22.6 | 94.6 |
+| 4.0 | 15.7 | 14.8 | 60.2 | 22.8 | 95.5 |
+| 5.0 | 19.6 | 15.0 | 61.1 | 23.0 | 96.4 |
+| 6.0 | 23.6 | 15.2 | 61.9 | 23.2 | 97.3 |
+| 7.0 | 27.7 | 15.4 | 62.8 | 23.4 | 98.2 |
+| 7.6 | 30.1 | 15.6 | 63.7 | 23.6 | 99.2 |
+| 7.8 | 30.9 | 15.8 | 64.5 | 23.8 | 100.1 |
+| 8.0 | 31.8 | 16.0 | 65.4 | 24.0 | 101.0 |
+| 8.2 | 32.6 | 16.2 | 66.2 | 24.2 | 101.9 |
+| 8.4 | 33.4 | 16.4 | 67.1 | 24.4 | 102.8 |
+| 8.6 | 34.2 | 16.6 | 68.0 | 24.6 | 103.7 |
+| 8.8 | 35.0 | 16.8 | 68.8 | 24.8 | 104.7 |
+| 9.0 | 35.9 | 17.0 | 69.7 | 25.0 | 105.6 |
+| 9.2 | 36.7 | 17.2 | 70.6 | 25.2 | 106.5 |
+| 9.4 | 37.5 | 17.4 | 71.5 | 25.4 | 107.4 |
+| 9.6 | 38.3 | 17.6 | 72.3 | 25.6 | 108.4 |
+| 9.8 | 39.2 | 17.8 | 73.2 | 25.8 | 109.3 |
+| 10.0 | 40.0 | 18.0 | 74.1 | 26.0 | 110.2 |
+| 10.2 | 40.8 | 18.2 | 75.0 | 26.2 | 111.1 |
+| 10.4 | 41.6 | 18.4 | 75.8 | 26.4 | 112.1 |
+| 10.6 | 42.5 | 18.6 | 76.7 | 26.6 | 113.0 |
+| 10.8 | 43.3 | 18.8 | 77.6 | 26.8 | 113.9 |
+| 11.0 | 44.1 | 19.0 | 78.5 | 27.0 | 114.9 |
+| 11.2 | 45.0 | 19.2 | 79.4 | 27.2 | 115.8 |
+| 11.4 | 45.8 | 19.4 | 80.3 | 27.4 | 116.7 |
+| 11.6 | 46.6 | 19.6 | 81.1 | 27.6 | 117.7 |
+| 11.8 | 47.5 | 19.8 | 82.0 | 27.8 | 118.6 |
+| 12.0 | 48.3 | 20.0 | 82.9 | 28.0 | 119.6 |
+| 12.2 | 49.2 | 20.2 | 83.8 | 28.2 | 120.5 |
+| 12.4 | 50.0 | 20.4 | 84.7 | 28.4 | 121.5 |
+| 12.6 | 50.9 | 20.6 | 85.6 | 28.6 | 122.4 |
+| 12.8 | 51.7 | 20.8 | 86.5 | 28.8 | 123.3 |
+| 13.0 | 52.5 | 21.0 | 87.4 | 29.0 | 124.3 |
+| 13.2 | 53.4 | 21.2 | 88.3 | 29.2 | 125.2 |
+| 13.4 | 54.2 | 21.4 | 89.2 | 29.4 | 126.2 |
+| 13.6 | 55.1 | 21.6 | 90.1 | 29.6 | 127.2 |
+| 13.8 | 55.9 | 21.8 | 91.0 | 29.8 | 128.1 |
+| 14.0 | 56.8 | 22.0 | 91.9 | 30.0 | 129.1 |
 
 Allegato 3
 
@@ -772,79 +803,100 @@ Allegato 3
 
 # Denominazioni tradizionali
 
-Le denominazioni tradizionali sono:Dôle (VS)Dorin (VD)Ermitage du Valais o Hermitage du Valais (VS)Fendant (VS)Goron (VS)Johannisberg du Valais (VS)Malvoisie du Valais (VS)Nostrano (TI e Mesolcina)Salvagnin (VD)Païen o Heida (VS)
+Le denominazioni tradizionali sono:
+
+Dôle (VS)
+
+Dorin (VD)
+
+Ermitage du Valais o Hermitage du Valais (VS)
+
+Fendant (VS)
+
+Goron (VS)
+
+Johannisberg du Valais (VS)
+
+Malvoisie du Valais (VS)
+
+Nostrano (TI e Mesolcina)
+
+Salvagnin (VD)
+
+Païen o Heida (VS)
 
 Allegato 4
 
 [^1]: RS 910.1
 [^2]: RS 817.0
 [^3]: RS 0.916.026.81
-[^4]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^5]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965).
-[^6]: Nuova espr. giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123). Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Nuova espr. giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965). Di detta mod. é tenuto conto in tutto il presente testo.
-[^8]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^9]: Abrogati dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3965).
-[^10]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
-[^11]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
-[^12]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
-[^13]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
-[^14]: Nuovo testo giusta il n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
-[^15]: RU 2008 3931
-[^16]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^17]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^18]: Correzione del 19 ago. 2008 (RU 2008 3931).
-[^19]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^20]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^21]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^22]: Introdotto dal n. I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
-[^23]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^24]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965).
-[^25]: Nuova espr. giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123). Di detta mod. é tenuto conto in tutto il presente testo.
-[^26]: RU 2008 3931
-[^27]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
-[^28]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 755).
-[^29]: Nuovo testo giusta l’all. n. 2 dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
-[^30]: RS 817.022.12
-[^31]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
-[^32]: RS 817.022.12
-[^33]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^34]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^35]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
-[^36]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^37]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^38]: RS 431.03
-[^39]: RS 431.01
-[^40]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^41]: RS 431.012.1
-[^42]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^43]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965).
-[^44]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^45]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^46]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^47]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^48]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^49]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^50]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^51]: [RU 2017 359, 2018 1251. RU 2020 2465 art. 116.]. Vedi ora l’O del 27 mag. 2020 (RS 817.042).
-[^52]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^53]: Introdotta dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 755).
-[^54]: Introdotto dal n. I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 755).
-[^55]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^56]: Abrogato dal n. I dell’O del 12 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 5843).
-[^57]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^58]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6123).
-[^59]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^60]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^61]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^62]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
-[^63]: Nuovo testo giusta l’all. 7 n. 8 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
-[^64]: RS 0.946.293.492.1
-[^65]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
-[^66]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^67]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
-[^68]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
-[^69]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
-[^70]: [RU 1997 1182, 1999 303 n. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705 n. II 102]
-[^71]: [RU 1999 86; 2002 1097; 2003 1757, 4915; 2005 2159; 2007 1469 all. 4 n. 53]
-[^72]: Nuova espr. giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123). Di detta mod. é tenuto conto in tutto il presente testo.
+[^4]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^5]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965).
+[^6]: Nuova espr. giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Nuova espr. giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965). Di detta mod. é tenuto conto in tutto il presente testo.
+[^8]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^9]: Abrogato dalla cifra I dell’O del 6 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 639).
+[^10]: Abrogati dalla cifra I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3965).
+[^11]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
+[^12]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
+[^13]: Introdotto dalla cifra I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
+[^14]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
+[^15]: Nuovo testo giusta la cifra I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
+[^16]: RU 2008 3931
+[^17]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^18]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^19]: Correzione del 19 ago. 2008 (RU 2008 3931).
+[^20]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^21]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^22]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^23]: Introdotto dalla cifra I dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010 (RU 2010 733).
+[^24]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^25]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965).
+[^26]: Nuova espr. giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123). Di detta mod. é tenuto conto in tutto il presente testo.
+[^27]: RU 2008 3931
+[^28]: Introdotta dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
+[^29]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 755).
+[^30]: Nuovo testo giusta l’all. n. 2 dell’O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2229).
+[^31]: RS 817.022.12
+[^32]: Introdotta dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
+[^33]: RS 817.022.12
+[^34]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^35]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^36]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
+[^37]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^38]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^39]: RS 431.03
+[^40]: RS 431.01
+[^41]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^42]: RS 431.012.1
+[^43]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^44]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3965).
+[^45]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^46]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^47]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^48]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^49]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^50]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^51]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^52]: [RU 2017 359, 2018 1251. RU 2020 2465 art. 116.]. Vedi ora l’O del 27 mag. 2020 (RS 817.042).
+[^53]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^54]: Introdotta dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 755).
+[^55]: Introdotto dalla cifra I dell’O del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 755).
+[^56]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^57]: Abrogato dalla cifra I dell’O del 12 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 5843).
+[^58]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^59]: Abrogato dalla cifra I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6123).
+[^60]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^61]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^62]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^63]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
+[^64]: Nuovo testo giusta l’all. 7 n. 8 dell’O del 26 ott. 2011 sulle importazioni agricole, in vigore dal 1° gen. 2012 (RU 2011 5325).
+[^65]: RS 0.946.293.492.1
+[^66]: Nuovo testo giusta l’all. 3 n. 12 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
+[^67]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^68]: Nuovo testo giusta la cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
+[^69]: Introdotto dalla cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123).
+[^70]: Introdotto dalla cifra I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4195).
+[^71]: [RU 1997 1182, 1999 303 n. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705 n. II 102]
+[^72]: [RU 1999 86; 2002 1097; 2003 1757, 4915; 2005 2159; 2007 1469 all. 4 n. 53]
+[^73]: Nuova espr. giusta la cifra I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6123). Di detta mod. é tenuto conto in tutto il presente testo.
