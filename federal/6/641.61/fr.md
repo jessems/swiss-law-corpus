@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin)"
 short: "Limpmin"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20240101-fr-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’imposition des huiles minérales
 
 (Limpmin)
 
-du 21 juin 1996 (État le 1<sup>er</sup> janvier 2024)
+du 21 juin 1996 (État le 1<sup>er</sup> janvier 2025)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -67,11 +67,11 @@ On entend par:
 - a. impôt: l’impôt sur les huiles minérales et la surtaxe sur les huiles minérales;
 - b. importateur: toute personne qui transporte une marchandise à travers la frontière ainsi que toute personne pour le compte de laquelle la marchandise est importée;
 - c. entrepositaire agréé: tout détenteur d’une autorisation de l’autorité fiscale l’habilitant à transformer, à extraire, à produire ou à entreposer, en suspension d’impôt, dans un entrepôt agréé, des marchandises non imposées;
-- d.[^9] biocarburant: carburant produit à partir de biomasse ou d’autres agents énergétiques renouvelables.
+- d.[^9] carburant renouvelable: tout carburant produit à partir de biomasse ou d’autres agents énergétiques renouvelables.
 
-###### Art. 2a[^10] Définition des biocarburants
+###### Art. 2a[^10] Définition des carburants renouvelables
 
-Le Conseil fédéral définit les biocarburants au sens de l’art. 2, al. 3, let. d.
+Le Conseil fédéral définit les carburants renouvelables au sens de l’art. 2, al. 3, let. d.
 
 ###### Art. 3 Objet de l’impôt
 
@@ -179,56 +179,56 @@ Répondent solidairement avec la personne assujettie à l’impôt ou avec le su
 
 <sup>2</sup> La surtaxe sur les huiles minérales s’élève à 300 francs par 1000 l à 15° C.
 
-###### Art. 12a[^12] Allégement fiscal pour le gaz naturel et le gaz liquide
+###### Art. 12a[^12] Allégement fiscal pour le gaz naturel, le gaz liquide et les gaz renouvelables
 
-<sup>1</sup> Pour le gaz naturel et le gaz liquide destinés à être utilisés comme carburant, l’impôt est inférieur de 40 centimes par litre d’équivalent essence à l’impôt prévu dans le tarif de l’impôt sur les huiles minérales.
+<sup>1</sup> Pour le gaz naturel, le gaz liquide et les gaz renouvelables destinés à être utilisés comme carburant, l’impôt est inférieur de 40 centimes par litre d’équivalent essence à l’impôt prévu dans le tarif de l’impôt sur les huiles minérales.
 
-<sup>2</sup> L’impôt sur les huiles minérales et la surtaxe sur les huiles minérales sont perçus d’après le tarif figurant à l’annexe 1*a* de la présente loi.
+<sup>2</sup> L’impôt sur les huiles minérales et la surtaxe sur les huiles minérales sont perçus d’après le tarif figurant à l’annexe 1*a*.
 
-###### Art. 12b[^13] Allégement fiscal pour les biocarburants
+###### Art. 12b[^13] Allégement fiscal pour les carburants renouvelables
 
 <sup>1</sup>
 
-Un allégement fiscal est accordé sur demande pour les biocarburants lorsque les conditions suivantes sont remplies:
+Un allégement fiscal est accordé sur demande pour les carburants renouvelables lorsque sont remplies les conditions suivantes:
 
-- a. depuis la production des matières premières jusqu’à leur utilisation, les biocarburants émettent sensiblement moins de gaz à effet de serre que l’essence fossile;
-- b. depuis la production des matières premières jusqu’à leur utilisation, les biocarburants ne nuisent globalement pas à l’environnement de façon notablement plus élevée que l’essence fossile;
+- a. depuis la production des matières premières jusqu’à leur utilisation, les carburants renouvelables émettent sensiblement moins de gaz à effet de serre que l’essence fossile;
+- b. depuis la production des matières premières jusqu’à leur utilisation, les carburants renouvelables ne nuisent globalement pas à l’environnement de façon notablement plus élevée que l’essence fossile;
 - c. la production des matières premières n’a pas nécessité de changement d’affectation de surfaces présentant un important stock de carbone ou une grande diversité biologique;
 - d. la production des matières premières a eu lieu sur des surfaces acquises légalement;
-- e. les biocarburants ont été produits dans des conditions socialement acceptables.
+- e. les carburants renouvelables ont été produits dans des conditions socialement acceptables.
 
-<sup>2</sup> Les conditions fixées à l’al. 1, let. a à d, sont dans tous les cas réputées remplies pour les biocarburants fabriqués conformément aux techniques les plus récentes qui sont obtenus à partir de déchets ou de résidus de production biogènes.
+<sup>2</sup> Les conditions fixées à l’al. 1, let. a à d, sont dans tous les cas réputées remplies pour les carburants renouvelables fabriqués conformément aux techniques les plus récentes qui sont obtenus à partir de déchets et de résidus de production biogènes.
 
-<sup>3</sup> Outre les conditions fixées à l’al. 1, le Conseil fédéral peut introduire la condition selon laquelle la production des biocarburants ne doit pas se faire au détriment de la sécurité alimentaire. Ce faisant, il tient compte des normes internationalement reconnues.
+<sup>3</sup> Outre les conditions fixées à l’al. 1, le Conseil fédéral peut prévoir que la production des carburants renouvelables ne doit pas se faire au détriment de la sécurité alimentaire. Il tient compte des normes internationalement reconnues.
 
-<sup>4</sup> Le Conseil fédéral fixe l’ampleur de l’allégement fiscal en tenant compte de la compétitivité des biocarburants par rapport aux carburants d’origine fossile.
+<sup>4</sup> Le Conseil fédéral fixe l’ampleur de l’allégement fiscal en tenant compte de la compétitivité des carburants renouvelables par rapport aux carburants d’origine fossile.
 
-###### Art. 12c[^14] Preuve et traçabilité des biocarburants
+###### Art. 12c[^14] Preuve et traçabilité des carburants renouvelables
 
-<sup>1</sup> Quiconque veut obtenir un allégement fiscal pour des biocarburants doit prouver que ceux-ci répondent aux conditions fixées à l’art. 12*b*, al. 1 et 3.
+<sup>1</sup> Quiconque veut obtenir un allégement fiscal pour des carburants renouvelables doit prouver que ceux-ci répondent aux conditions fixées à l’art. 12*b*, al. 1 et 3.
 
 <sup>2</sup>
 
 La preuve contient les éléments suivants:
 
-- a. des indications compréhensibles et vérifiables permettant la traçabilité des biocarburants à tous les échelons de production;
+- a. des indications compréhensibles et vérifiables permettant la traçabilité des carburants renouvelables à tous les échelons de production;
 - b. des documents étayant ces indications.
 
 <sup>3</sup> L’autorité fiscale peut exiger que l’exactitude des indications et des documents soit vérifiée et attestée par des tiers indépendants et agréés.
 
 <sup>4</sup> Le Conseil fédéral définit les indications et les documents requis. Il peut prévoir d’alléger le fardeau de la preuve, pour autant qu’il soit garanti que les conditions fixées à l’art. 12*b*, al. 1 et 3, sont remplies.
 
-###### Art. 12d[^15] Demande d’allégement fiscal pour les biocarburants
+###### Art. 12d[^15] Demande d’allégement fiscal pour les carburants renouvelables
 
-<sup>1</sup> La demande d’allégement fiscal pour les biocarburants doit être remise par écrit à l’autorité fiscale avant le dépôt de la première déclaration fiscale.
+<sup>1</sup> La demande d’allégement fiscal pour les carburants renouvelables doit être remise par écrit à l’autorité fiscale avant le dépôt de la première déclaration fiscale.
 
 <sup>2</sup> L’autorité fiscale statue sur l’allégement fiscal en accord avec l’Office fédéral de l’environnement, l’Office fédéral de l’agriculture et le Secrétariat d’État à l’économie.
 
-## <sup>3</sup> Le Conseil fédéral règle la procédure.
+<sup>3</sup> Le Conseil fédéral règle la procédure.
 
 ###### Art. 12e[^16] Neutralité des recettes
 
-<sup>1</sup> Les pertes fiscales résultant des allégements fiscaux visés aux art. 12*a* et 12*b* sont compensées, au plus tard le 31 décembre 2028, par une imposition plus élevée de l’essence et de l’huile diesel.
+<sup>1</sup> Les pertes fiscales résultant des allégements fiscaux visés aux art. 12*a* et 12*b* sont compensées, au plus tard le 31 décembre 2037, par une imposition plus élevée de l’essence et de l’huile diesel.
 
 <sup>2</sup> Le Conseil fédéral modifie les taux de l’impôt pour l’essence et l’huile diesel qui figurent à l’annexe 1 et à l’art. 12, al. 2, et adapte périodiquement les taux modifiés.
 
@@ -304,11 +304,11 @@ Est remboursé l’impôt prélevé:
 
 <sup>1ter</sup> La part de l’impôt prélevé sur les carburants utilisé pour les dameuses de pistes qui est destinée à des tâches et dépenses liées à la circulation routière est remboursée.[^24]
 
-<sup>2</sup> La surtaxe sur les huiles minérales est remboursée lorsque le carburant a été utilisé dans l’agriculture, la sylviculture, l’extraction de pierre de taille naturelle ou la pêche professionnelle.[^25]
+<sup>2</sup> La surtaxe sur les huiles minérales est remboursée lorsque le carburant a été utilisé dans l’agriculture, la sylviculture, l’extraction de pierre de taille naturelle, le transport de voyageurs par des entreprises de navigation concessionnaires de la Confédération ou la pêche professionnelle.[^25]
 
 <sup>3</sup> Le Département fédéral des finances peut autoriser le remboursement de l’impôt lorsque la preuve de la nécessité économique est fournie et que la marchandise a été affectée à un usage d’intérêt général.
 
-<sup>3bis</sup> S’agissant des biocarburants ne remplissant pas les conditions fixées à l’art. 12*b*, al. 1 et 3, aucun remboursement de l’impôt en vertu de l’al. 3 ne peut être réclamé.[^26]
+<sup>3bis</sup> …[^26]
 
 <sup>4</sup> Le Conseil fédéral arrête la procédure de remboursement. Les montants insignifiants ne sont pas remboursés.
 
@@ -332,10 +332,10 @@ Est remboursé l’impôt prélevé:
 
 <sup>1</sup>
 
-Lors de la déclaration fiscale de mélanges de carburants obtenus à partir de biocarburants et d’autres carburants, les personnes assujetties à l’impôt doivent déclarer séparément:
+Lors de la déclaration fiscale de mélanges de carburants obtenus à partir de carburants renouvelables et d’autres carburants, les personnes assujetties à l’impôt doivent déclarer séparément:
 
-- a. la part des biocarburants remplissant les conditions fixées à l’art. 12*b*, al. 1 et 3;
-- b. la part des biocarburants ne remplissant pas les conditions fixées à l’art. 12*b*, al. 1 et 3, et
+- a. la part des carburants renouvelables remplissant les conditions fixées à l’art. 12*b*, al. 1 et 3;
+- b. la part des carburants renouvelables ne remplissant pas les conditions fixées à l’art. 12*b*, al. 1 et 3, et
 - c. la part des autres carburants.
 
 <sup>2</sup> Les parts de carburant ne dépassant pas une quantité minime ne doivent pas être déclarées séparément. Le Conseil fédéral fixe cette quantité.
@@ -778,43 +778,42 @@ Annexe 1a
 
 (art. 12*a*, al. 2)
 
-# Tarif de l’impôt sur le gaz naturel et le gaz liquide destinés <br>à être utilisés comme carburant
+# Tarif de l’impôt sur le gaz naturel, le gaz liquide et le gaz renouvelable destinés à être utilisés comme carburant
 
-| N° de <br>tarif<sup>[^44]</sup> | Désignation de la marchandise | Charge fiscale<sup>[^45]</sup> (art. 12) | Allégement fiscal (art. 12*a*) | Charge fiscale (art. 12*a*) | Impôt sur les huiles minérales | Surtaxe sur les huiles minérales |
+| N<sup>o</sup> de tarif **[1]** | Désignation de la marchandise | Charge fiscale **[2]** <br>(art. 12) | Allégement fiscal<br>(art. 12*a*) | Charge fiscale<br>(art. 12*a*) | Impôt sur les huiles minérales | Surtaxe sur les huiles minérales |
 |---|---|---|---|---|---|---|
 |  |  | fr. | fr. | fr. | fr. | fr. |
 |  |  | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg |
-| 2711. | Gaz de pétrole et autres hydrocarbures gazeux: |  |  |  |  |  |
+| 2711. | Gaz naturel et autres hydrocarbures gazeux: |  |  |  |  |  |
 |  | – liquéfiés: |  |  |  |  |  |
-|  | – – gaz naturel <br>non mélangé: |  |  |  |  |  |
+|  | – – gaz naturel non mélangé: |  |  |  |  |  |
 | 1110 | – – – destiné à être utilisé comme carburant | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
-|  |  | par 1000 l à 15 °C | par 1000 l à 15 °C | par 1000 l à 15 °C | par 1000 l<br>à 15 °C | par 1000 l à 15 °C |
+|  |  | par 1000 l <br>à 15 °C | par 1000 l <br>à 15 °C | par 1000 l <br>à 15 °C | par 1000 l <br>à 15 °C | par 1000 l <br>à 15 °C |
 |  | – – propane non mélangé: |  |  |  |  |  |
-| 1210 | – – – destiné à être <br>utilisé comme <br>carburant | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
+| 1210 | – – – destiné à être utilisé comme carburant | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
 |  | – – butanes non mélangés: |  |  |  |  |  |
-| 1310 | – – – destinés à être <br>utilisés comme <br>carburant | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
-|  | – – éthylène, propylène, butylène et butadiène, <br>non mélangés: |  |  |  |  |  |
-| 1410 | – – – destinés à être <br>utilisés comme <br>carburant | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
+| 1310 | – – – destinés à être utilisés comme carburant | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
+|  | – – éthylène, propylène, butylène et butadiène, non mélangés: |  |  |  |  |  |
+| 1410 | – – – destinés à être utilisés comme carburant | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
 |  | – – autres, non mélangés: |  |  |  |  |  |
 | 1910 | – – – destinés à être utilisés comme carburant: |  |  |  |  |  |
-| N° de <br>tarif | Désignation de la marchandise | Charge fiscale (art. 12) | Allégement fiscal (art. 12*a*) | Charge fiscale (art. 12*a*) | Impôt sur les huiles minérales | Surtaxe sur les huiles minérales |
-|  |  | fr. | fr. | fr. | fr. | fr. |
 |  |  | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg |
-|  | – – – – produits à partir de biomasse ou d’autres agents énergétiques <br>renouvelables | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
-|  |  | par 1000 l à 15 °C | par 1000 l à 15 °C | par 1000 l à 15 °C | par 1000 l<br>à 15 °C | par 1000 l à 15 °C |
+|  | – – – – produits à partir de biomasse ou d’autres agents énergétiques renouvelables | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
+|  |  | par 1000 l <br>à 15 °C | par 1000 l <br>à 15 °C | par 1000 l <br>à 15 °C | par 1000 l <br>à 15 °C | par 1000 l <br>à 15 °C |
 |  | – – – – autres | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
 |  |  | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg | par 1000 kg |
 |  | – à l’état gazeux: |  |  |  |  |  |
 |  | – – gaz naturel: |  |  |  |  |  |
-| 2110 | – – – destiné à être <br>utilisé comme carburant | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
+| 2110 | – – – destiné à être utilisé comme carburant | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
 |  | – – autres: |  |  |  |  |  |
 | 2910 | – – – destinés à être utilisés comme carburant | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
+| **[1]**RS **632.10**, annexe; conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS **170.512**), le tarif général et ses mod. ne sont pas publiés au RO. Le tarif général est disponible sous www.bazg.admin.ch. Les mod. sont généralement insérées dans le tarif des douanes, qui peut être consulté sous www.tares.ch.**[2]**Impôt sur les huiles minérales et surtaxe sur les huiles minérales. |  |  |  |  |  |  |
 
 Annexe 2
 
 # Modification du droit en vigueur
 
-…[^46]
+…[^44]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
@@ -824,15 +823,15 @@ Annexe 2
 [^6]: Nouvelle teneur selon l’annexe 3 ch. 2 de l’O du 30 juin 2021 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2022 (RO 2021 445).
 [^7]: Nouvelle teneur selon l’annexe 3 ch. 1 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
 [^8]: Introduite par l’annexe 3 ch. 1 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
-[^9]: Introduite par le ch. I de la loi du 23 mars 2007 (RO 2008 579; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongée jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451, 5575; 2021 2252, 2254).
-[^10]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
+[^9]: Introduite par le ch. I de la loi du 23 mars 2007 (RO 2008 579; FF 2006 4057). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^10]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
 [^11]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^12]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
-[^13]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
-[^14]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
-[^15]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
-[^16]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2028 (RO 2020 1269; FF 2019 5451 5575).
-[^17]: Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
+[^12]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^13]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^14]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^15]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^16]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2037 (RO 2024 376; FF 2022 2651).
+[^17]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
 [^18]: Introduite par l’annexe ch. II 6 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 [^19]: RS 192.12
 [^20]: Introduite par l’annexe ch. II 6 de la LF du 22 juin 2007 sur l’État hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
@@ -840,9 +839,9 @@ Annexe 2
 [^22]: Abrogé par ch. I de la LF du 18 mars 2016, avec effet au 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
 [^23]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
 [^24]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er oct. 2016 (RO 2016 2993; FF 2015 2153).
-[^25]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2693; FF 2006 2383 2403).
-[^26]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
-[^27]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon le ch. I 1 de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2, en vigueur du 1er juil. 2020 au 31 déc. 2023, prolongé jusqu’au 31 déc. 2024 (RO 2020 1269; 2022 262 ch. II; FF 2019 5451 5575; 2021 2252, 2254).
+[^25]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^26]: Introduit par le ch. I de la LF du 21 mars 2014 (RO 2016 2661; FF 2013 5163 5211). Abrogé par l’annexe ch. 2 de la LF du 15 mars 2024, avec effet du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
+[^27]: Introduit par le ch. I de la loi du 23 mars 2007 (RO 2008 579 581; FF 2006 4057). Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 mars 2024, en vigueur du 1er janv. 2025 au 31 déc. 2030 (RO 2024 376; FF 2022 2651).
 [^28]: RS 235.1
 [^29]: Introduit par l’annexe 1 ch. II 52 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
 [^30]: RS 281.1
@@ -859,6 +858,4 @@ Annexe 2
 [^41]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^42]: Abrogé par l’annexe ch. 9 de la L du 18 mars 2005 sur les douanes, avec effet au 1er mai 2007 (RO 2007 1411; FF 2004 517).
 [^43]: ACF du 20 nov. 1996.
-[^44]: RS 632.10, annexe; conformément à l’art. 5, al. 1, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le tarif général est disponible sous www.ezv.admin.ch. Les mod. sont également insérées dans le tarif des douanes, qui peut être consulté sous www.tares.ch.
-[^45]: Impôt sur les huiles minérales et surtaxe sur les huiles minérales.
-[^46]: Les mod. peuvent être consultées au RO 1996 3371.
+[^44]: Les mod. peuvent être consultées au RO 1996 3371.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli oli minerali (LIOm)"
 short: "LIOm"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20240101-it-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposizione degli oli minerali
 
 (LIOm)
 
-del 21 giugno 1996 (Stato 1° gennaio 2024)
+del 21 giugno 1996 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -67,11 +67,11 @@ Nel senso della presente legge si considera:
 - a. «imposta», l’imposta sugli oli minerali e il supplemento fiscale sugli oli minerali;
 - b. «importatore», chiunque trasporta una merce attraverso il confine, nonché la persona per conto della quale la merce viene importata;
 - c. «depositario autorizzato», chiunque è in possesso di un’autorizzazione dell’autorità fiscale che lo abilita a trasformare, estrarre, fabbricare o detenere, in un deposito autorizzato, merci non tassate;
-- d.[^9] «biocarburante», il carburante prodotto a partire da biomassa o da altri agenti energetici rinnovabili.
+- d.[^9] «carburante rinnovabile»: il carburante prodotto a partire da biomassa o da altri vettori energetici rinnovabili.
 
-###### Art. 2a[^10] Designazione dei biocarburanti
+###### Art. 2a[^10] Designazione dei carburanti rinnovabili
 
-Il Consiglio federale designa i biocarburanti di cui all’articolo 2 capoverso 3 lettera d.
+Il Consiglio federale designa i carburanti rinnovabili secondo l’articolo 2 capoverso 3 lettera d.
 
 ###### Art. 3 Oggetto dell’imposta
 
@@ -179,48 +179,48 @@ Rispondono solidalmente con la persona soggetta all’imposta o con il successor
 
 <sup>2</sup> Il supplemento fiscale sugli oli minerali è fissato a 300 franchi per 1000 litri a 15°C.
 
-###### Art. 12a[^12] Agevolazione fiscale per il gas naturale e il gas liquido
+###### Art. 12a[^12] Agevolazione fiscale per il gas naturale, il gas liquido e il gas rinnovabile
 
-<sup>1</sup> L’imposta sul gas naturale e sul gas liquido utilizzati come carburante è inferiore di 40 centesimi per equivalente di litro di benzina rispetto all’imposta secondo la tariffa dell’imposta sugli oli minerali.
+<sup>1</sup> L’imposta sul gas naturale, il gas liquido e il gas rinnovabile utilizzati come carburante è inferiore di 40 centesimi per equivalente di litro di benzina rispetto all’imposta secondo la tariffa dell’imposta sugli oli minerali.
 
-<sup>2</sup> L’imposta sugli oli minerali e il supplemento fiscale sugli oli minerali sono riscossi conformemente alla tariffa dell’allegato 1*a* della presente legge.
+<sup>2</sup> L’imposta sugli oli minerali e il supplemento fiscale sugli oli minerali sono riscossi conformemente alla tariffa dell’allegato 1*a*.
 
-###### Art. 12b[^13] Agevolazione fiscale per biocarburanti
+###### Art. 12b[^13] Agevolazione fiscale per carburanti rinnovabili
 
 <sup>1</sup>
 
-Su richiesta, per i biocarburanti è accordata un’agevolazione fiscale se sono soddisfatte le seguenti esigenze:
+Su richiesta, per i carburanti rinnovabili è accordata un’agevolazione fiscale se sono soddisfatte le seguenti esigenze:
 
-- a. dalla coltivazione delle materie prime fino al loro consumo, i biocarburanti emettono gas serra in misura notevolmente inferiore rispetto alla benzina fossile;
-- b. dalla coltivazione delle materie prime fino al loro consumo, nel complesso i biocarburanti non inquinano l’ambiente in misura notevolmente maggiore rispetto alla benzina fossile;
+- a. dalla coltivazione delle materie prime fino al loro consumo, i carburanti rinnovabili emettono gas serra in misura notevolmente inferiore rispetto alla benzina fossile;
+- b. dalla coltivazione delle materie prime fino al loro consumo, nel complesso i carburanti rinnovabili non inquinano l’ambiente in misura notevolmente maggiore rispetto alla benzina fossile;
 - c. la coltivazione delle materie prime non ha richiesto un cambiamento di destinazione di superfici che presentano un elevato stock di carbonio o una grande biodiversità;
 - d. le materie prime sono state coltivate su superfici acquistate legalmente;
-- e. i biocarburanti sono stati prodotti in condizioni socialmente accettabili.
+- e. i carburanti rinnovabili sono stati prodotti in condizioni socialmente accettabili.
 
-<sup>2</sup> Le esigenze di cui al capoverso 1 lettere a–d sono considerate in ogni caso soddisfatte per i biocarburanti prodotti secondo lo stato della tecnica a partire da rifiuti biogeni o da residui di produzione biogeni.
+<sup>2</sup> Le esigenze di cui al capoverso 1 lettere a–d sono considerate in ogni caso soddisfatte per i carburanti rinnovabili prodotti secondo lo stato della tecnica a partire da rifiuti biogeni o da residui di produzione biogeni.
 
-<sup>3</sup> Oltre alle esigenze di cui al capoverso 1, il Consiglio federale può prescrivere che la produzione dei biocarburanti non debba avvenire a scapito della sicurezza alimentare. A questo riguardo tiene conto degli standard riconosciuti a livello internazionale.
+<sup>3</sup> Oltre alle esigenze di cui al capoverso 1, il Consiglio federale può prescrivere che la produzione di carburanti rinnovabili non debba avvenire a scapito della sicurezza alimentare. A questo riguardo tiene conto degli standard riconosciuti a livello internazionale.
 
-<sup>4</sup> Il Consiglio federale determina l’entità dell’agevolazione fiscale; a questo riguardo tiene conto della competitività dei biocarburanti rispetto ai carburanti di origine fossile.
+<sup>4</sup> Il Consiglio federale determina l’entità dell’agevolazione fiscale; a questo riguardo tiene conto della competitività dei carburanti rinnovabili rispetto ai carburanti di origine fossile.
 
-###### Art. 12c[^14] Prova e tracciabilità dei biocarburanti
+###### Art. 12c[^14] Prova e tracciabilità dei carburanti rinnovabili
 
-<sup>1</sup> Chiunque intenda ottenere un’agevolazione fiscale per biocarburanti deve provare che essi soddisfano le esigenze di cui all’articolo 12*b* capoversi 1 e 3.
+<sup>1</sup> Chiunque intenda ottenere un’agevolazione fiscale per carburanti rinnovabili deve provare che essi soddisfano le esigenze di cui all’articolo 12*b*capoversi 1 e 3.
 
 <sup>2</sup>
 
 La prova consiste in:
 
-- a. indicazioni comprensibili e verificabili che assicurino la tracciabilità dei biocarburanti attraverso tutte le fasi della produzione; e
+- a. indicazioni comprensibili e verificabili che assicurino la tracciabilità dei carburanti rinnovabili attraverso tutte le fasi della produzione; e
 - b. documenti a sostegno di tali indicazioni.
 
 <sup>3</sup> L’autorità fiscale può esigere che l’esattezza delle indicazioni e dei documenti sia esaminata e attestata da terzi indipendenti riconosciuti.
 
-<sup>4</sup> Il Consiglio federale designa le indicazioni e i documenti necessari. Può alleviare l’onere della prova, purché sia garantito che le esigenze di cui all’articolo 12*b* capoversi 1 e 3 sono soddisfatte.
+<sup>4</sup> Il Consiglio federale stabilisce le indicazioni e i documenti necessari. Può alleviare l’onere della prova, purché sia garantito che le esigenze di cui all’articolo 12*b* capoversi 1 e 3 sono soddisfatte.
 
-###### Art. 12d[^15] Domanda di agevolazione fiscale per i biocarburanti
+###### Art. 12d[^15] Domanda di agevolazione fiscale per carburanti rinnovabili
 
-<sup>1</sup> La domanda di agevolazione fiscale per i biocarburanti deve essere presentata per scritto all’autorità fiscale prima di consegnare la prima dichiarazione fiscale.
+<sup>1</sup> La domanda di agevolazione fiscale per i carburanti rinnovabili deve essere presentata per scritto all’autorità fiscale prima di consegnare la prima dichiarazione fiscale.
 
 <sup>2</sup> L’autorità fiscale decide in merito all’agevolazione fiscale d’intesa con l’Ufficio federale dell’ambiente, l’Ufficio federale dell’agricoltura e la Segreteria di Stato dell’economia.
 
@@ -228,9 +228,9 @@ La prova consiste in:
 
 ###### Art. 12e[^16] Neutralità dei proventi
 
-<sup>1</sup> Le perdite fiscali risultanti dall’agevolazione fiscale di cui agli articoli 12*a* e 12*b* devono essere compensate, al più tardi il 31 dicembre 2028, mediante una maggiore imposizione della benzina e dell’olio Diesel.
+<sup>1</sup> Le perdite fiscali risultanti dall’agevolazione fiscale di cui agli articoli 12*a* e 12*b* devono essere compensate, al più tardi il 31 dicembre 2037, mediante una maggiore imposizione della benzina e dell’olio Diesel.
 
-<sup>2</sup> Il Consiglio federale modifica le aliquote d’imposta per la benzina e per l’olio Diesel contenute nell’allegato 1 e nell’articolo 12 capoverso 2 e adegua periodicamente le aliquote modificate.
+<sup>2</sup> Il Consiglio federale modifica le aliquote d’imposta per la benzina e l’olio Diesel contenute nell’allegato 1 e nell’articolo 12 capoverso 2 e adegua periodicamente le aliquote modificate.
 
 ###### Art. 13 Tariffa determinante per il calcolo dell’imposta
 
@@ -304,11 +304,11 @@ Il Consiglio federale può accordare l’esenzione totale o parziale dall’impo
 
 <sup>1ter</sup> La parte d’imposta riscossa sul carburante utilizzato dai veicoli adibiti alla preparazione di piste e destinata a compiti e spese connessi alla circolazione stradale è restituita.[^24]
 
-<sup>2</sup> Il supplemento fiscale sugli oli minerali è restituito se il carburante è stato utilizzato per l’agricoltura, la silvicoltura, l’estrazione di pietra da taglio naturale o la pesca professionale.[^25]
+<sup>2</sup> Il supplemento fiscale sugli oli minerali è restituito se il carburante è stato utilizzato per l’agricoltura, la silvicoltura, l’estrazione di pietra da taglio naturale, il trasporto di viaggiatori da parte di imprese di navigazione concessionarie della Confederazione o la pesca professionale.[^25]
 
 <sup>3</sup> Il Dipartimento federale delle finanze può autorizzare la restituzione dell’imposta se è comprovata una necessità economica e se la merce è stata utilizzata per uno scopo d’interesse generale.
 
-<sup>3bis</sup> Per i biocarburanti che non soddisfano le esigenze di cui all’articolo 12*b* capoversi 1 e 3 non possono essere chieste restituzioni dell’imposta secondo il capoverso 3.[^26]
+<sup>3bis</sup> ...[^26]
 
 <sup>4</sup> Il Consiglio federale disciplina la procedura di restituzione. Gli importi di poco conto non sono restituiti.
 
@@ -332,10 +332,10 @@ Il Consiglio federale può accordare l’esenzione totale o parziale dall’impo
 
 <sup>1</sup>
 
-All’atto della dichiarazione delle miscele di biocarburanti e altri carburanti, i contribuenti devono dichiarare separatamente:
+All’atto della dichiarazione delle miscele di carburanti rinnovabili e altri carburanti, i contribuenti devono dichiarare separatamente:
 
-- a. la quota di biocarburanti che soddisfano le esigenze di cui all’articolo 12*b* capoversi 1 e 3;
-- b. la quota di biocarburanti che non soddisfano le esigenze di cui all’arti-colo 12*b* capoversi 1 e 3; e
+- a. la quota di carburanti rinnovabili che soddisfano le esigenze di cui all’articolo 12*b* capoversi 1 e 3;
+- b. la quota di carburanti rinnovabili che non soddisfano le esigenze di cui all’articolo 12*b* capoversi 1 e 3; e
 - c. la quota di altri carburanti.
 
 <sup>2</sup> Vanno dichiarate separatamente soltanto le quote di carburanti che superano un’esigua quantità. Il Consiglio federale stabilisce tale quantità.
@@ -573,10 +573,6 @@ Le domande di restituzione per le merci assoggettate all’aliquota di favore e 
 
 Data dell’entrata in vigore: 1° gennaio 1997[^43]
 
-# Disposizione transitoria relativa alla modifica del 23 marzo 2007[^44]
-
-Gli articoli 12*a*, 12*b*, 12*c* e 20*a*, nonché l’allegato 1*a* hanno effetto per al massimo dodici anni dall’entrata in vigore della presente modifica.
-
 Allegato 1
 
 (art. 12 cpv. 1)
@@ -664,7 +660,7 @@ Allegato 1
 |  | – – altri: |  |
 | 1910 | – – – destinati a essere utilizzati come carburante: |  |
 |  |  | per 1000 kg |
-|  | [tab]– – – – a partire da biomassa o da altri agenti energetici rinnovabili | 409.90 |
+|  | [tab]– – – – a partire da biomassa o da altri vettori energetici rinnovabili | 409.90 |
 |  |  | per 1000 l<br>a 15 °C |
 |  | – – – – altri | 209.10 |
 | 1990 | – – – altri | 1.10 |
@@ -788,17 +784,17 @@ Allegato 1a
 
 (art. 12*a* cpv. 2)
 
-# Tariffa d’imposta per il gas naturale e il gas liquido utilizzati come carburante
+# Tariffa d’imposta per il gas naturale, il gas liquido e il gas rinnovabile utilizzati come carburante
 
-| Voce di tariffa<sup>[^45]</sup> | Designazione della merce | Imposizione fiscale<sup>[^46]</sup> (art. 12) | Agevolazione fiscale (art. 12*a*) | Imposizione fiscale (art. 12*a*) | Imposta sugli oli minerali | Supplemento fiscale sugli oli minerali |
+| Voce di tariffa**[1]** | Designazione della merce | Imposizione fiscale **[2]** (art. 12) | Agevolazione fiscale (art. 12*a*) | Imposizione fiscale (art. 12*a*) | Imposta sugli oli minerali | Supplemento fiscale sugli oli minerali |
 |---|---|---|---|---|---|---|
 |  |  | Fr. | Fr. | Fr. | Fr. | Fr. |
 |  |  | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg |
-| 2711. | Gas di petrolio e altri idrocarburi gassosi: |  |  |  |  |  |
+| 2711. | Gas naturale e altri idrocarburi gassosi: |  |  |  |  |  |
 |  | – liquefatti: |  |  |  |  |  |
 |  | – – gas naturale, non miscelato: |  |  |  |  |  |
 | 1110 | – – – destinato a essere utilizzato come carburante | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
-|  |  | per 1000 l a 15 °C | per 1000 l a 15 °C | per 1000 l a 15 °C | per 1000 l a 15 °C | per 1000 l a 15 °C |
+|  |  | per 1000 l <br>a 15 °C | per 1000 l <br>a 15 °C | per 1000 l <br>a 15 °C | per 1000 l <br>a 15 °C | per 1000 l <br>a 15 °C |
 |  | – – propano, non miscelato: |  |  |  |  |  |
 | 1210 | – – – destinato a essere utilizzato come carburante | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
 |  | – – butani, non miscelati: |  |  |  |  |  |
@@ -806,12 +802,10 @@ Allegato 1a
 |  | – – etilene, propilene, butilene e butadiene, non miscelati: |  |  |  |  |  |
 | 1410 | – – – destinati a essere utilizzati come carburante | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
 |  | – – altri, non miscelati: |  |  |  |  |  |
-| 1910 | – – – destinati a essere utilizzati come carburante: |  |  |  |  |  |
-| Voce di tariffa | Designazione della merce | Imposizione fiscale (art. 12) | Agevolazione fiscale (art. 12*a*) | Imposizione fiscale (art. 12*a*) | Imposta sugli oli minerali | Supplemento fiscale sugli oli minerali |
-|  |  | Fr. | Fr. | Fr. | Fr. | Fr. |
+| 1910 | – – – destinati a essere utilizzati come carburante |  |  |  |  |  |
 |  |  | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg |
-|  | – – – – a partire da biomassa o da altri agenti energetici rinnovabili | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
-|  |  | per 1000 l a 15 °C | per 1000 l a 15 °C | per 1000 l a 15 °C | per 1000 l a 15 °C | per 1000 l a 15 °C |
+|  | – – – – a partire da biomassa o da altri vettori energetici rinnovabili | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
+|  |  | per 1000 l <br>a 15 °C | per 1000 l <br>a 15 °C | per 1000 l <br>a 15 °C | per 1000 l <br>a 15 °C | per 1000 l <br>a 15 °C |
 |  | – – – – altri | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
 |  |  | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg | per 1000 kg |
 |  | – allo stato gassoso: |  |  |  |  |  |
@@ -819,12 +813,13 @@ Allegato 1a
 | 2110 | – – – destinato a essere utilizzato come carburante | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
 |  | – – altri: |  |  |  |  |  |
 | 2910 | – – – destinati a essere utilizzati come carburante | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
+| **[1]**RS **632.10** allegato; giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS **170.512**), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il testo può essere consultato all’indirizzo www.bazg.admin.ch. Le modifiche sono pure riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.**[2]**Imposta sugli oli minerali e supplemento fiscale sugli oli minerali. |  |  |  |  |  |  |
 
 Allegato 2
 
 # Diritto vigente: modifica
 
-...[^47]
+...[^44]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
@@ -834,15 +829,15 @@ Allegato 2
 [^6]: Nuovo testo giusta l’all. 3 n. 2 dell’O del 30 giu. 2021 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2022 (RU 2021 445).
 [^7]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
 [^8]: Introdotta dall’all. 3 n. 1 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
-[^9]: Introdotta dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogata al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
-[^10]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
+[^9]: Introdotta dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^10]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
 [^11]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^12]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
-[^13]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
-[^14]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
-[^15]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
-[^16]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2028 (RU 2020 1269; FF 2019 4719 4827).
-[^17]: Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
+[^12]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^13]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^14]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^15]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^16]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2037 (RU 2024 376; FF 2022 2651).
+[^17]: Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
 [^18]: Introdotta dall’all. n. II 6 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
 [^19]: RS 192.12
 [^20]: Introdotta dall’all. n. II 6 della LF del 22 giu. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6637; FF 2006 7359).
@@ -850,9 +845,9 @@ Allegato 2
 [^22]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
 [^23]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
 [^24]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° ott. 2016 (RU 2016 2993; FF 2015 1951).
-[^25]: Nuovo testo giusta il n. I della LF del 20 dic. 2006, in vigore dal 1° lug. 2020 07 (RU 2007 2693; FF 2006 2283 2305).
-[^26]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
-[^27]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta il n. I 1 della LF del 20 dic. 2019 che proroga i termini delle agevolazioni fiscali per il gas naturale, il gas liquido e i biocarburanti e che modifica la legge sul CO2, in vigore dal 1° lug. 2020 al 31 dic. 2023, prorogato al 31 dic. 2024 (RU 2020 1269; 2022 262 n. II; FF 2019 4719 4827; 2021 2252 2254).
+[^25]: Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^26]: Introdotto dal n. I della LF del 21 mar. 2014 (RU 2016 2661; FF 2013 4963 5007). Abrogato dall’all. n. 2 della LF del 15 mar. 2024, con effetto dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
+[^27]: Introdotto dal n. I della L del 23 mar. 2007 (RU 2008 579; FF 2006 3889). Nuovo testo giusta l’all. n. 2 della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 al 31 dic. 2030 (RU 2024 376; FF 2022 2651).
 [^28]: RS 235.1
 [^29]: Introdotto dall’all. 1 n. II 52 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
 [^30]: RS 281.1
@@ -864,12 +859,9 @@ Allegato 2
 [^36]: RS 313.0
 [^37]: Nuovo testo del per. giusta il n. I 8 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
 [^38]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^39]: Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2020 08 (RU 2008 579; FF 2006 3889).
+[^39]: Nuovo testo giusta il n. I della L del 23 mar. 2007, in vigore dal 1° lug. 2020 (RU 2008 579; FF 2006 3889).
 [^40]: RS 313.0
 [^41]: Nuovo testo giusta il n. I 22 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^42]: Abrogato dall’all. n. 9 della L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 [^43]: DCF del 20 nov. 1996.
-[^44]: RU 2008 579, FF 2006 3889
-[^45]: RS 632.10 Allegato; giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il testo può essere consultato all’indirizzo www.ezv.admin.ch. Le modifiche sono pure riprese nella tariffa doganale, consultabile all’indirizzo www.tares.ch.
-[^46]: Imposta sugli oli minerali e supplemento fiscale sugli oli minerali.
-[^47]: Le mod. possono essere consultate alla RU 1996 3371.
+[^44]: Le mod. possono essere consultate alla RU 1996 3371.

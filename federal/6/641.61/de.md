@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG)"
 short: "MinöStG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20240101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20240101-de-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mineralölsteuergesetz
 
 (MinöStG)
 
-vom 21. Juni 1996 (Stand am 1. Januar 2024)
+vom 21. Juni 1996 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -67,11 +67,11 @@ Im Sinne dieses Gesetzes gilt als:
 - a. «Steuer»: die Mineralölsteuer und der Mineralölsteuerzuschlag;
 - b. «Importeur»: die Person, die eine Ware über die Grenze bringt, sowie die Person, auf deren Rechnung die Ware eingeführt wird;
 - c. «zugelassener Lagerinhaber»: wer eine Bewilligung der Steuerbehörde besitzt, unversteuerte Waren in einem zugelassenen Lager zu bearbeiten, zu gewinnen, zu erzeugen oder zu lagern;
-- d.[^9] «biogener Treibstoff»: Treibstoff, der aus Biomasse oder anderen erneuerbaren Energieträgern hergestellt wird.
+- d.[^9] «erneuerbarer Treibstoff»: Treibstoff, der aus Biomasse oder anderen erneuerbaren Energieträgern hergestellt wird.
 
-###### Art. 2a[^10] Bezeichnung der biogenen Treibstoffe
+###### Art. 2a[^10] Bezeichnung der erneuerbaren Treibstoffe
 
-Der Bundesrat bezeichnet die biogenen Treibstoffe nach Artikel 2 Absatz 3 Buchstabe d.
+Der Bundesrat bezeichnet die erneuerbaren Treibstoffe nach Artikel 2 Absatz 3 Buchstabe d.
 
 ###### Art. 3 Steuerobjekt
 
@@ -179,48 +179,48 @@ Mit der steuerpflichtigen Person beziehungsweise mit dem Steuernachfolger oder d
 
 <sup>2</sup> Der Mineralölsteuerzuschlag beträgt 300 Franken je 1000 l bei 15 °C.
 
-###### Art. 12a[^12] Steuererleichterung für Erd- und Flüssiggas
+###### Art. 12a[^12] Steuererleichterung für Erdgas, Flüssiggas und erneuerbares Gas
 
-<sup>1</sup> Für Erd- und Flüssiggas zur Verwendung als Treibstoff ist die Steuer je Liter Benzinäquivalent 40 Rappen tiefer als die Steuer gemäss Mineralölsteuertarif.
+<sup>1</sup> Für Erdgas, Flüssiggas und erneuerbares Gas zur Verwendung als Treibstoff ist die Steuer je Liter Benzinäquivalent 40 Rappen tiefer als die Steuer gemäss Mineralölsteuertarif.
 
-<sup>2</sup> Die Mineralölsteuer und der Mineralölsteuerzuschlag werden nach dem Tarif im Anhang 1*a* zu diesem Gesetz erhoben.
+<sup>2</sup> Die Mineralölsteuer und der Mineralölsteuerzuschlag werden nach dem Tarif in Anhang 1*a* erhoben.
 
-###### Art. 12b[^13] Steuererleichterung für biogene Treibstoffe
+###### Art. 12b[^13] Steuererleichterung für erneuerbare Treibstoffe
 
 <sup>1</sup>
 
-Für biogene Treibstoffe wird eine Steuererleichterung auf Gesuch hin gewährt, wenn die folgenden Anforderungen erfüllt sind:
+Für erneuerbare Treibstoffe wird eine Steuererleichterung auf Gesuch hin gewährt, wenn die folgenden Anforderungen erfüllt sind:
 
-- a. Die biogenen Treibstoffe erzeugen vom Anbau der Rohstoffe bis zu ihrem Verbrauch erheblich weniger Treibhausgasemissionen als fossiles Benzin.
-- b. Die biogenen Treibstoffe belasten die Umwelt vom Anbau der Rohstoffe bis zu ihrem Verbrauch gesamthaft nicht erheblich mehr als fossiles Benzin.
+- a. Die erneuerbaren Treibstoffe erzeugen vom Anbau der Rohstoffe bis zu ihrem Verbrauch erheblich weniger Treibhausgasemissionen als fossiles Benzin.
+- b. Die erneuerbaren Treibstoffe belasten die Umwelt vom Anbau der Rohstoffe bis zu ihrem Verbrauch gesamthaft nicht erheblich mehr als fossiles Benzin.
 - c. Der Anbau der Rohstoffe erforderte keine Umnutzung von Flächen mit hohem Kohlenstoffbestand oder mit grosser biologischer Vielfalt.
 - d. Der Anbau der Rohstoffe erfolgte auf Flächen, die rechtmässig erworben wurden.
-- e. Die biogenen Treibstoffe wurden unter sozial annehmbaren Bedingungen produziert.
+- e. Die erneuerbaren Treibstoffe wurden unter sozial annehmbaren Bedingungen produziert.
 
-<sup>2</sup> Die Anforderungen nach Absatz 1 Buchstaben a–d gelten in jedem Fall als erfüllt bei biogenen Treibstoffen, die nach dem Stand der Technik aus biogenen Abfällen oder Produktionsrückständen hergestellt werden.
+<sup>2</sup> Die Anforderungen nach Absatz 1 Buchstaben a–d gelten in jedem Fall als erfüllt bei erneuerbaren Treibstoffen, die nach dem Stand der Technik aus biogenen Abfällen oder Produktionsrückständen hergestellt werden.
 
-<sup>3</sup> Der Bundesrat kann zusätzlich zu den Anforderungen nach Absatz 1 die Anforderung einführen, dass die Produktion der biogenen Treibstoffe nicht zulasten der Ernährungssicherheit erfolgen darf. Er berücksichtigt dabei international anerkannte Standards.
+<sup>3</sup> Der Bundesrat kann zusätzlich zu den Anforderungen nach Absatz 1 die Anforderung einführen, dass die Produktion der erneuerbaren Treibstoffe nicht zulasten der Ernährungssicherheit erfolgen darf. Er berücksichtigt dabei international anerkannte Standards.
 
-<sup>4</sup> Er bestimmt den Umfang der Steuererleichterung; er berücksichtigt dabei die Wettbewerbsfähigkeit der biogenen Treibstoffe gegenüber Treibstoffen fossilen Ursprungs.
+<sup>4</sup> Er bestimmt den Umfang der Steuererleichterung; er berücksichtigt dabei die Wettbewerbsfähigkeit der erneuerbaren Treibstoffe gegenüber Treibstoffen fossilen Ursprungs.
 
-###### Art. 12c[^14] Nachweis und Rückverfolgbarkeit von biogenen Treibstoffen
+###### Art. 12c[^14] Nachweis und Rückverfolgbarkeit von erneuerbaren Treibstoffen
 
-<sup>1</sup> Wer eine Steuererleichterung für biogene Treibstoffe erhalten will, muss nachweisen, dass diese die Anforderungen nach Artikel 12*b* Absätze 1 und 3 erfüllen.
+<sup>1</sup> Wer eine Steuererleichterung für erneuerbare Treibstoffe erhalten will, muss nachweisen, dass diese die Anforderungen nach Artikel 12*b* Absätze 1 und 3 erfüllen.
 
 <sup>2</sup>
 
 Der Nachweis beinhaltet:
 
-- a. verständliche und überprüfbare Angaben, welche die Rückverfolgbarkeit des biogenen Treibstoffs über alle Produktionsstufen ermöglichen; und
+- a. verständliche und überprüfbare Angaben, welche die Rückverfolgbarkeit des erneuerbaren Treibstoffs über alle Produktionsstufen ermöglichen; und
 - b. Unterlagen, die diese Angaben belegen.
 
 <sup>3</sup> Die Steuerbehörde kann verlangen, dass die Richtigkeit der Angaben und Unterlagen durch anerkannte unabhängige Dritte überprüft und bestätigt wird.
 
 <sup>4</sup> Der Bundesrat bezeichnet die erforderlichen Angaben und Unterlagen. Er kann Erleichterungen des Nachweises vorsehen, sofern gewährleistet ist, dass die Anforderungen nach Artikel 12*b* Absätze 1 und 3 erfüllt sind.
 
-###### Art. 12d[^15] Gesuch um Steuererleichterung für biogene Treibstoffe
+###### Art. 12d[^15] Gesuch um Steuererleichterung für erneuerbare Treibstoffe
 
-<sup>1</sup> Das Gesuch um Steuererleichterung für biogene Treibstoffe muss vor der Abgabe der ersten Steueranmeldung schriftlich bei der Steuerbehörde eingereicht werden.
+<sup>1</sup> Das Gesuch um Steuererleichterung für erneuerbare Treibstoffe muss vor der Abgabe der ersten Steueranmeldung schriftlich bei der Steuerbehörde eingereicht werden.
 
 <sup>2</sup> Die Steuerbehörde entscheidet über die Steuererleichterung im Einvernehmen mit dem Bundesamt für Umwelt, dem Bundesamt für Landwirtschaft und dem Staatssekretariat für Wirtschaft.
 
@@ -228,9 +228,9 @@ Der Nachweis beinhaltet:
 
 ###### Art. 12e[^16] Ertragsneutralität
 
-<sup>1</sup> Die Steuerausfälle, die sich aus der Steuererleichterung nach den Artikeln 12*a*und 12*b* ergeben, sind durch eine höhere Besteuerung des Benzins und Dieselöls bis spätestens am 31. Dezember 2028 zu kompensieren.
+<sup>1</sup> Die Steuerausfälle, die sich aus der Steuererleichterung nach den Artikeln 12*a*und 12*b* ergeben, sind durch eine höhere Besteuerung des Benzins und Dieselöls bis spätestens am 31. Dezember 2037 zu kompensieren.
 
-<sup>2</sup> Der Bundesrat ändert die in Anhang 1 und Artikel 12 Absatz 2 enthaltenen Steuersätze für Benzin und Dieselöl und passt die geänderten Steuersätze periodisch an.
+<sup>2</sup> Der Bundesrat ändert die in Anhang 1 und Artikel 12 Absatz 2 enthaltenen Steuer-sätze für Benzin und Dieselöl und passt die geänderten Steuersätze periodisch an.
 
 ###### Art. 13 Massgebender Tarif
 
@@ -304,11 +304,11 @@ Die Steuer wird rückerstattet:
 
 <sup>1ter</sup> Der Steueranteil, der für Aufgaben und Aufwendungen im Zusammenhang mit dem Strassenverkehr bestimmt ist, wird rückerstattet für den Treibstoff von Pistenfahrzeugen.[^24]
 
-<sup>2</sup> Der Mineralölsteuerzuschlag wird rückerstattet, wenn der Treibstoff für die Land- oder Forstwirtschaft, den Naturwerkstein-Abbau oder die Berufsfischerei verwendet worden ist.[^25]
+<sup>2</sup> Der Mineralölsteuerzuschlag wird rückerstattet, wenn der Treibstoff für die Land- oder Forstwirtschaft, den Naturwerkstein-Abbau, die Personenbeförderung durch vom Bund konzessionierte Schifffahrtsunternehmen oder die Berufsfischerei verwendet wird.[^25]
 
 <sup>3</sup> Das Eidgenössische Finanzdepartement kann die Rückerstattung der Steuer zulassen, wenn dafür eine wirtschaftliche Notwendigkeit nachgewiesen wird und die Ware zu einem im allgemeinen Interesse liegenden Zweck verwendet worden ist.
 
-<sup>3bis</sup> Für biogene Treibstoffe, welche die Anforderungen nach Artikel 12*b* Absätze 1 und 3 nicht erfüllen, können keine Steuerrückerstattungen nach Absatz 3 geltend gemacht werden.[^26]
+<sup>3bis</sup> …[^26]
 
 <sup>4</sup> Der Bundesrat regelt das Rückerstattungsverfahren. Geringfügige Beträge werden nicht rückerstattet.
 
@@ -332,10 +332,10 @@ Die Steuer wird rückerstattet:
 
 <sup>1</sup>
 
-Steuerpflichtige Personen müssen bei der Steueranmeldung von Treibstoffgemischen aus biogenen Treibstoffen und anderen Treibstoffen separat anmelden:
+Steuerpflichtige Personen müssen bei der Steueranmeldung von Treibstoffgemischen aus erneuerbaren Treibstoffen und anderen Treibstoffen separat anmelden:
 
-- a. den Anteil biogener Treibstoffe, welche die Anforderungen nach Artikel 12*b* Absätze 1 und 3 erfüllen;
-- b. den Anteil biogener Treibstoffe, welche die Anforderungen nach Artikel 12*b* Absätze 1 und 3 nicht erfüllen; und
+- a. den Anteil erneuerbarer Treibstoffe, welche die Anforderungen nach Artikel 12*b* Absätze 1 und 3 erfüllen;
+- b. den Anteil erneuerbarer Treibstoffe, welche die Anforderungen nach Artikel 12*b* Absätze 1 und 3 nicht erfüllen; und
 - c. den Anteil anderer Treibstoffe.
 
 <sup>2</sup> Treibstoffanteile, die eine geringe Menge nicht überschreiten, müssen nicht separat angemeldet werden. Der Bundesrat legt die Menge fest.
@@ -573,17 +573,13 @@ Rückerstattungsgesuche für zollbegünstigte Waren, die vor Inkrafttreten diese
 
 Datum des Inkrafttretens: 1. Januar 1997[^44]
 
-# Übergangsbestimmung zur Änderung vom 23. März 2007[^45]
-
-Die Artikel 12*a*, 12*b*, 12*c* und 20*a* sowie Anhang 1*a* gelten längstens bis zum Ablauf von zwölf Jahren nach Inkrafttreten dieser Änderung.
-
 Anhang 1
 
 (Art. 12 Abs. 1)
 
 # Mineralölsteuertarif
 
-| Zolltarifnummer<sup>[^46]</sup> | Warenbezeichnung | Steuersatz<br>Fr. |
+| Zolltarifnummer<sup>[^45]</sup> | Warenbezeichnung | Steuersatz<br>Fr. |
 |---|---|---|
 |  |  | je 1000 l<br>bei 15 °C |
 | 2707. | Öle und andere Erzeugnisse der Destillation des Hochtemperatur-Steinkohlenteers; ähnliche Erzeugnisse, in denen die aromatischen Bestandteile im Gewicht gegenüber den nichtaromatischen Bestandteilen überwiegen: |  |
@@ -787,9 +783,9 @@ Anhang 1a
 
 (Art. 12*a* Abs. 2)
 
-# Steuertarif für Erd- und Flüssiggas als Treibstoff
+# Steuertarif für Erdgas, Flüssiggas und erneuerbares Gas als Treibstoff
 
-| Zolltarifnummer<sup>[^47]</sup> | Warenbezeichnung | Steuerbelastung<sup>[^48]</sup> (Art. 12) | Steuererleichterung (Art. 12*a*) | Steuerbelastung (Art. 12*a*) | Mineralölsteuer | Mineralölsteuerzuschlag |
+| Zolltarifnummer **[1]** | Warenbezeichnung | Steuerbelastung **[2]** (Art. 12) | Steuererleichterung (Art. 12*a*) | Steuerbelastung (Art. 12*a*) | Mineralölsteuer | Mineralölsteuerzuschlag |
 |---|---|---|---|---|---|---|
 |  |  | Fr. | Fr. | Fr. | Fr. | Fr. |
 |  |  | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg |
@@ -807,25 +803,26 @@ Anhang 1a
 |  | – – andere unvermischt: |  |  |  |  |  |
 | 1910 | – – – zur Verwendung als Treibstoff: |  |  |  |  |  |
 |  |  | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg |
-|  | – – – – aus Biomasse <br>oder anderen <br>erneuerbaren Energieträgern | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
+|  | – – – – aus Biomasse oder anderen erneuerbaren Energieträgern | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
 |  |  | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C | je 1000 l <br>bei 15 °C |
 |  | – – – – andere | 509.10 | 294.10 | 215.00 | 88.30 | 126.70 |
-
-| Zolltarifnummer | Warenbezeichnung | Steuerbelastung (Art. 12) | Steuererleichterung (Art. 12*a*) | Steuerbelastung (Art. 12*a*) | Mineralölsteuer | Mineralölsteuerzuschlag |
-|---|---|---|---|---|---|---|
-|  |  | Fr. | Fr. | Fr. | Fr. | Fr. |
 |  |  | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg | je 1000 kg |
+| [tab] |  |  |  |  |  |  |
+| [tab] |  |  |  |  |  |  |
+| [tab] |  |  |  |  |  |  |
+| [tab] |  |  |  |  |  |  |
 |  | – in gasförmigem Zustand: |  |  |  |  |  |
 |  | – – Erdgas: |  |  |  |  |  |
 | 2110 | – – – zur Verwendung als Treibstoff | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
 |  | – – andere: |  |  |  |  |  |
 | 2910 | – – – zur Verwendung als Treibstoff | 809.20 | 587.00 | 222.20 | 112.50 | 109.70 |
+| **[1]**SR **632.10** Anhang; der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR **170.512**) in der AS nicht veröffentlicht. Der Text kann unter www.bazg.admin.ch eingesehen werden. Die Änderungen werden zudem auch in den Zolltarif übernommen, siehe www.tares.ch.**[2]**Mineralölsteuer und Mineralölsteuerzuschlag. |  |  |  |  |  |  |
 
 Anhang 2
 
 # Änderung bisherigen Rechts
 
-…[^49]
+…[^46]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
@@ -835,15 +832,15 @@ Anhang 2
 [^6]: Fassung gemäss Anhang 3 Ziff. 2 der V vom 30. Juni 2021 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2022 (AS 2021 445).
 [^7]: Fassung gemäss Anhang 3 Ziff. 1 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
 [^8]: Eingefügt durch Anhang 3 Ziff. 1 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
-[^9]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
-[^10]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^9]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
+[^10]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
 [^11]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^12]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
-[^13]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
-[^14]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
-[^15]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
-[^16]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2028 (AS 2020 1269; BBl 2019 5679, 5813).
-[^17]: Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^12]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
+[^13]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
+[^14]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
+[^15]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
+[^16]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2037 (AS 2024 376; BBl 2022 2651).
+[^17]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
 [^18]: Eingefügt durch Anhang Ziff. II 6 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
 [^19]: SR 192.12
 [^20]: Eingefügt durch Anhang Ziff. II 6 des Gaststaatgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6637; BBl 2006 8017).
@@ -851,10 +848,10 @@ Anhang 2
 [^22]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
 [^23]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
 [^24]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Okt. 2016 (AS 2016 2993; BBl 2015 2363).
-[^25]: Fassung gemäss Ziff. I des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007 (AS 2007 2693; BBl 2006 2427 2449).
-[^26]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^25]: Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
+[^26]: Eingefügt durch Ziff. I des BG vom 21. März 2014 (AS 2016 2661; BBl 2013 5737, 5783). Aufgehoben durch Anhang Ziff. 2 des BG vom 15. März 2024, mit Wirkung vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651).
 [^27]: Fassung gemäss Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^28]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Ziff. I 1 des BG vom 20. Dez. 2019 über die Verlängerung der Befristung der Steuererleichterungen für Erdgas, Flüssiggas und biogene Treibstoffe und über die Änderung des Bundesgesetzes über die Reduktion der CO2-Emissionen, in Kraft vom 1. Juli 2020 bis zum 31. Dez. 2023, verlängert bis zum 31. Dez. 2024 (AS 2020 1269; 2022 262 Ziff. II; BBl 2019 5679, 5813; 2021 2252, 2254).
+[^28]: Eingefügt durch Ziff. I des BG vom 23. März 2007 (AS 2008 579; BBl 2006 4259). Fassung gemäss Anhang Ziff. 2 des BG vom 15. März 2024, in Kraft vom 1. Jan. 2025 bis zum 31. Dez. 2030 (AS 2024 376; BBl 2022 2651.
 [^29]: SR 235.1
 [^30]: Eingefügt durch Anhang 1 Ziff. II 52 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^31]: SR 281.1
@@ -871,8 +868,5 @@ Anhang 2
 [^42]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^43]: Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 [^44]: BRB vom 20. Nov. 1996
-[^45]: AS 2008 579; BBl 2006 4259
-[^46]: SR 632.10 Anhang
-[^47]: SR 632.10 Anhang; der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann unter www.bazg.admin.ch/ eingesehen werden. Die Änderungen werden zudem auch in den Zolltarif übernommen, siehe www.tares.ch.
-[^48]: Mineralölsteuer und Mineralölsteuerzuschlag.
-[^49]: Die Änderungen können unter AS 1996 3371 konsultiert werden.
+[^45]: SR 632.10 Anhang
+[^46]: Die Änderungen können unter AS 1996 3371 konsultiert werden.
