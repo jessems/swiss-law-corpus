@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.0"
 title: "Loi sur l'action sociale"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227013/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251416/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10370"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur l'action sociale (LASoc)1)
 
 Etat au
-1er janvier 2023
+1er janvier 2025
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la compétence en matière d'assistance des personnes dans
@@ -72,7 +72,7 @@ décédées.
 
 1)
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 FO 1996 No 49
 2) RS 851.1
 3) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
@@ -157,7 +157,7 @@ ainsi que des organisations concernées.
 
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 RS 211.231
-Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 
 831.0
@@ -229,7 +229,7 @@ h) allocations familiales versées aux personnes sans activité lucrative;
 8)
 
 Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021, A du 28 juin
-2022 (FO 2022 N° 27) avec effet au 1er septembre 2022 et L du 7 décembre 2022 (FO 2022
+2022 (FO 2022 N° 27) avec effet au 1 er septembre 2022 et L du 7 décembre 2022 (FO 2022
 N° 51) avec effet au 1er janvier 2023
 
 3
@@ -305,10 +305,10 @@ Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2
 L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 11) Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er janvier 2015 et modifié par
 L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-12) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et L
+12) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
 du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 13) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
-modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 14) Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
 10)
 
@@ -457,11 +457,11 @@ bénéficiaire
 
 16)
 
-Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
+Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006 et
 modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 17) Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
 18) RSN 831.4
-19) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+19) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 
 6
 
@@ -547,7 +547,7 @@ Abrogé
 Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 Teneur selon L du 6 novembre 2012 (RSN 231.32; FO 2012 N° 46) avec effet au 1 er janvier
 2013
-22) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014 et L du 24
+22) Teneur selon L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1er janvier 2014 et L du 24
 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
 23) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
 21)
@@ -725,7 +725,7 @@ Les modalités de restitution sont fixées en tenant compte des capacités
 29)
 
 Introduit par L du 5 novembre 2013 (FO 2013 N° 47) avec effet au 1 er janvier 2014
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 31) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 30)
 
@@ -811,7 +811,7 @@ prévoit un délai de prescription plus long, ce délai est déterminant.
 32)
 
 Introduit par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et
-modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+modifié par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
 33) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 24 juin 2020 (FO 2020 N° 28)
 avec effet au 1er janvier 2021
 34) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
@@ -874,7 +874,7 @@ Ce contrat porte sur un projet d'insertion défini en principe d'entente avec le
 bénéficiaire.
 b) projet
 
-Art. 55
+Art. 5540)
 
 1
 
@@ -886,24 +886,29 @@ b) d'activités ou de stages dans des entreprises, définis en accord avec celle
 c) de stages en vue de l'acquisition ou de l'amélioration de la formation
 professionnelle;
 d) d'actions destinées à aider les bénéficiaires à retrouver ou à développer leur
-capacité de travail et leur autonomie sociale.
-2
+capacité de travail et leur autonomie sociale;
 
-L'autorité d'aide sociale peut prendre en considération des projets d'insertion
-particuliers proposés par les bénéficiaires.
 37)
 
-Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011 et L du 6
+Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 6
 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1 er janvier 2013
 38) RS 210
 39) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+40) Teneur selon L du 1er octobre 2024 (FO 2024 N° 43) avec effet au 1 er janvier 2025
 
 11
 
 831.0
+e) d’activités ou de stages favorisant le développement de compétences
+notamment en lien avec les métiers induits par la transition énergétique et le
+changement climatique.
+2
+
+L'autorité d'aide sociale peut prendre en considération des projets d'insertion
+particuliers proposés par les bénéficiaires.
 c) prestations
 
-Art. 5640) 1Pendant la durée du contrat, l'autorité d'aide sociale verse au
+Art. 5641) 1Pendant la durée du contrat, l'autorité d'aide sociale verse au
 bénéficiaire les prestations arrêtées par le Conseil d'Etat.
 2
 
@@ -941,13 +946,13 @@ Résiliation
 
 Art. 59 Si le bénéficiaire ne remplit pas ses obligations ou s'en révèle incapable
 et qu'une révision s'avère impossible, l'autorité d'aide sociale met fin au contrat.
-Art. 6041)
+Art. 6042)
 
 CHAPITRE 5
 Répartition des dépenses
 Principe
 
-Art. 6142) Font l'objet d'une répartition entre l'Etat et les communes:
+Art. 6143) Font l'objet d'une répartition entre l'Etat et les communes:
 a) les dépenses nettes de l'aide matérielle accordée par les autorités d'aide
 sociale;
 b) les frais de personnel des services sociaux;
@@ -957,27 +962,27 @@ de prestations.
 
 Exceptions
 
-Art. 6243) Ne font pas l'objet de la répartition:
+Art. 6244) Ne font pas l'objet de la répartition:
 a) l'aide matérielle qui ne correspond manifestement pas aux conditions,
 directives ou principes applicables dans le canton;
+
+41)
+
+Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
+du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+42) Abrogé par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
+43) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
+du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
+44) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
+
+12
+
+831.0
 b) l'aide matérielle dont l'annonce au service par l'autorité d'aide sociale n'a
 manifestement pas respecté le délai ou la forme prévus par les dispositions
 d'application;
 c) les frais de personnel des services sociaux qui ne correspondent pas aux
 critères d'organisation définis par la loi et les dispositions d'application;
-
-40)
-
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-41) Abrogé par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-42) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006 et L
-du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er janvier 2015
-43) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
-
-12
-
-831.0
 d) les frais administratifs des autorités d'aide sociale.
 1
 
@@ -1007,7 +1012,7 @@ Les montants sont additionnés.
 Répartition avec
 l'Etat
 
-Art. 6544) 1La somme totale des dépenses nettes de l'aide matérielle accordée
+Art. 6545) 1La somme totale des dépenses nettes de l'aide matérielle accordée
 par les autorités d'aide sociale du canton, le financement des programmes
 d'insertion et les contributions au sens de l'article 19 sont supportés à raison de
 60% par l'Etat et de 40% par l'ensemble des communes.
@@ -1018,13 +1023,13 @@ par l'Etat et de 60% par l'ensemble des communes.
 Répartition entre
 les communes
 
-Art. 6645) 1La part incombant aux communes est répartie entre elles en fonction
+Art. 6646) 1La part incombant aux communes est répartie entre elles en fonction
 de la population.
 2
 
 Pour les calculs, sont pris en considération les chiffres du dernier recensement
 cantonal.
-Art. 6746)
+Art. 6747)
 Bonification
 
 Art. 68 1Si la quote-part incombant à une commune est inférieure au montant
@@ -1038,29 +1043,27 @@ Avances
 Art. 69 L'Etat peut verser des avances aux communes dont les dépenses
 d'aide matérielle grèvent trop lourdement la trésorerie courante.
 
+45)
+
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49), L du 24 janvier 2006 (FO 2006 N° 9) avec
+effet rétroactif au 1er janvier 2006 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er
+janvier 2015
+46) Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+47) Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+
+13
+
+831.0
 CHAPITRE 6
-Système d’information47)
+Système d’information48)
 Généralités
 
-Art. 69a48) 1Les données nécessaires à l'application de l'aide sociale
+Art. 69a49) 1Les données nécessaires à l'application de l'aide sociale
 neuchâteloise sont gérées dans une base centralisée de données.
 2
 
 La base centralisée traite, pour les prestations requises et octroyées au sens
 de la présente loi, les données des personnes prises en considération, les
-44)
-
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49), L du 24 janvier 2006 (FO 2006 N° 9) avec
-effet rétroactif au 1er janvier 2006 et L du 18 février 2014 (FO 2014 N° 11) avec effet au 1 er
-janvier 2015
-45) Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-46) Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-47) Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-48) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-
-13
-
-831.0
 charges, revenus et fortune à prendre en compte pour le ménage ainsi que les
 autres données nécessaires pour l'examen du droit et le calcul des prestations.
 3
@@ -1079,7 +1082,7 @@ Traitement des
 données et droits
 d’accès
 
-Art. 69b49) 1Les services sociaux régionaux, les institutions privées auxquelles
+Art. 69b50) 1Les services sociaux régionaux, les institutions privées auxquelles
 l’État a délégué le mandat d’apporter l’aide sociale et le service échangent en
 ligne, par l'intermédiaire de la base centralisée, les données mentionnées à
 l'article 69a qui leur sont nécessaires. Ils enregistrent ces données dans la base
@@ -1117,30 +1120,34 @@ c) la responsabilité pour le traitement des données;
 d) les mesures nécessaires pour garantir la protection et la sécurité des
 données;
 e) la durée et les modalités de conservation des données;
+
+48)
+
+Teneur selon L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+50) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+49)
+
+14
+
+831.0
 f) leur archivage et leur destruction.
 7
 
 Pour le surplus, la Convention intercantonale relative à la protection des
 données et à la transparence dans les cantons du Jura et de Neuchâtel (CPDTJUNE), du 9 mai 2012, s'applique.
 
-49)
-
-14
-
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1er janvier 2021
-
-831.0
-CHAPITRE 750)
+CHAPITRE 751)
 Voies de droit et disposition pénale
 Procédure
 
 Art. 70 Sous réserve des dispositions particulières prévues par la présente loi,
 la procédure est régie par la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197951).
+(LPJA), du 27 juin 197952).
 
 Recours
 
-Art. 7152) 1Les décisions de l'autorité d'aide sociale peuvent faire l'objet d'un
+Art. 7153) 1Les décisions de l'autorité d'aide sociale peuvent faire l'objet d'un
 recours au département, puis au Tribunal cantonal.
 2
 
@@ -1154,7 +1161,7 @@ d'Etat.
 
 Contraventions
 
-Art. 7353)
+Art. 7354)
 
 1
 
@@ -1173,11 +1180,11 @@ La tentative et la complicité sont punissables.
 
 Procédure pénale
 
-Art. 73a54) L’autorité d’aide sociale a qualité de partie, avec tous les droits
+Art. 73a55) L’autorité d’aide sociale a qualité de partie, avec tous les droits
 rattachés à cette qualité, dans toute procédure pénale traitant d’infractions liées
 à des prestations d’aide sociale touchées indûment.
 
-CHAPITRE 855)
+CHAPITRE 856)
 Dispositions d'exécution, transitoires et finales
 Dispositions
 d'exécution
@@ -1185,10 +1192,24 @@ d'exécution
 Art. 74 Le Conseil d'Etat arrête les dispositions nécessaires à l'exécution de la
 présente loi.
 
+51)
+
+Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+RSN 152.130
+53) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
+54) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
+45) avec effet au 1er janvier 2011
+55) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+56) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
+52)
+
+15
+
+831.0
 Service social
 communal
 
-Art. 7556)
+Art. 7557)
 
 Dispositions
 transitoires
@@ -1199,21 +1220,6 @@ l'entrée en vigueur de la présente loi sont maintenues, à moins qu'elles ne s
 contraires aux dispositions nouvelles. Dans ce cas, elles doivent être adaptées
 sans délai.
 
-50)
-
-Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-RSN 152.130
-52) Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
-53) Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-45) avec effet au 1er janvier 2011
-54) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-55) Introduit par L du 24 juin 2020 (FO 2020 N° 28) avec effet au 1 er janvier 2021
-56) Abrogé par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1er janvier 2006
-51)
-
-15
-
-831.0
 b) remboursement Art. 77
 
 1
@@ -1226,7 +1232,7 @@ Toutefois les décisions de remboursement prises avant l'entrée en vigueur de
 la présente loi sont maintenues.
 Abrogation
 
-Art. 78 La loi sur l'assistance publique, du 2 février 196557), est abrogée.
+Art. 78 La loi sur l'assistance publique, du 2 février 196558), est abrogée.
 
 Référendum et
 entrée en vigueur
@@ -1245,18 +1251,19 @@ fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'Etat le 4 septembre 1996.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1997.
 
-Disposition transitoire à la modification du 24 janvier 200658)
+Disposition transitoire à la modification du 24 janvier 200659)
 Les communes disposent d'un délai de deux ans dès l'entrée en vigueur de la
 modification du 24 janvier 2006 pour organiser leur action sociale selon le
 nouveau droit.
 
 57)
+
+Abrogé par L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
+RLN III 522
+59) Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
 58)
 
 16
-
-RLN III 522
-Teneur selon L du 24 janvier 2006 (FO 2006 N° 9) avec effet rétroactif au 1 er janvier 2006
 
 831.0
 TABLE DES MATIERES
