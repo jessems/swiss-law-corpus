@@ -3,1270 +3,607 @@ jurisdiction: "VS"
 number: "923.1"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/243859/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.1/versions/3438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18801"
-format: "pdf"
+format: "lexwork"
 ---
 
 923.1
 
 Kantonales Fischereigesetz
+
 (kFG)
-vom 15.11.1996 (Stand 01.01.2018)
+
+vom 15.11.1996 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen das Bundesgesetz über die Fischerei vom 21. Juni 1991 (BGF);
-eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absätze 1 und 2 der
-Kantonsverfassung;
+
+eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absätze 1 und 2 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
-1
+# 1 Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Das vorliegende Gesetz bezweckt:
+<sup>1</sup> Das vorliegende Gesetz bezweckt:
 
-a)
-b)
+- a) die Verwirklichung der im BGF definierten Zweckbestimmungen;
+- b) die Festlegung der Grundsätze der Betreuung der Fischereifauna, unter Berücksichtigung der Anliegen der Fischerei, des Tourismus, der Schiffahrt, der Landwirtschaft und anderen Interessen im Zusammenhang mit der Fischerei;
+- c) die Zuständigkeiten der Behörden und die anwendbaren Verfahren zu bestimmen;
+- d) den Ertrag des Fischereiregals zu erhalten.
 
-c)
-d)
+###### Art. 2 Geltungsbereich
 
-die Verwirklichung der im BGF definierten Zweckbestimmungen;
-die Festlegung der Grundsätze der Betreuung der Fischereifauna, unter Berücksichtigung der Anliegen der Fischerei, des Tourismus, der
-Schiffahrt, der Landwirtschaft und anderen Interessen im Zusammenhang mit der Fischerei;
-die Zuständigkeiten der Behörden und die anwendbaren Verfahren zu
-bestimmen;
-den Ertrag des Fischereiregals zu erhalten.
+<sup>1</sup> Das vorliegende Gesetz ist auf öffentliche und private Gewässer anwendbar.
 
-Art. 2
+<sup>2</sup> Für Fischzuchtanlagen und für diejenigen künstlich angelegten privaten Gewässer, in die Fische und Krebse aus offenen Gewässern auf natürliche Weise nicht gelangen können, gelten nur die Vorschriften der Artikel 13, 36 und 67. Für Fischzuchtanlagen gelten zusätzlich die Bestimmungen von 5. Kapitel.
 
-Geltungsbereich
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen betreffend die interkantonalen und internationalen Gewässer.
 
-Das vorliegende Gesetz ist auf öffentliche und private Gewässer anwendbar.
-1
+###### Art. 3 Definition
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die im vorliegenden Gesetz zur Bezeichnung der Behörden, Beamten, Fischer und anderen Beteiligten verwendeten Ausdrücke verstehen sich für Personen beider Geschlechter.
 
-1
+###### Art. 4 Befugnisse der Verwaltungsbehörden
 
-923.1
-Für Fischzuchtanlagen und für diejenigen künstlich angelegten privaten
-Gewässer, in die Fische und Krebse aus offenen Gewässern auf natürliche
-Weise nicht gelangen können, gelten nur die Vorschriften der Artikel 13, 36
-und 67. Für Fischzuchtanlagen gelten zusätzlich die Bestimmungen von
-5. Kapitel.
-2
+<sup>1</sup> Durch den Erlass von Verordnungen, Reglementen, Beschlüssen, Entscheiden oder Weisungen nimmt der Staatsrat die Aufgaben wahr, die gemäss der kantonalen Gesetzgebung in seinen Zuständigkeitsbereich fallen.
 
-Vorbehalten bleiben die Bestimmungen betreffend die interkantonalen und
-internationalen Gewässer.
-3
+<sup>2</sup> Das mit der Fischerei betraute Departement (Departement) übt nebst den Befugnissen, die ihm durch die kantonale Gesetzgebung übertragen werden, auch all jene aus, die nicht ausdrücklich einer anderen Behörde zugewiesen sind. Durch einen veröffentlichten Entscheid kann es diese an den Chef der Dienststelle für Fischerei (Dienststelle) übertragen, der in seinem Namen handelt.
 
-Art. 3
+<sup>3</sup> Die Dienststelle übt die Befugnisse aus, die ihr von der kantonalen Gesetzgebung übertragen werden und sorgt für die Grundlagenbeschaffung im Bereich der Fischerei.
 
-Definition
+###### Art. 5 Ahndung von strafbaren Handlungen
 
-Die im vorliegenden Gesetz zur Bezeichnung der Behörden, Beamten, Fischer und anderen Beteiligten verwendeten Ausdrücke verstehen sich für
-Personen beider Geschlechter.
-1
+<sup>1</sup> Im Bereich der Fischerei und des Schutzes der Fischereifauna ist:
 
-Art. 4
+- a) die Gerichtsbehörde zuständig für Vergehen und Übertretungen, die eine Haftstrafe nach sich ziehen können; anwendbar sind die Bestimmungen der Strafprozessordnung;
+- b) das Departement zuständig für Übertretungen, die eine Busse nach sich ziehen können; anwendbar sind die Bestimmungen betreffend die administrativen Strafentscheide.
 
-Befugnisse der Verwaltungsbehörden
+<sup>2</sup> Die strafbaren Handlungen werden alle dem Departement angezeigt, welches diese unter Vorbehalt der Fälle, die in seine Zuständigkeit fallen, an die Gerichtsbehörde überweist.
 
-Durch den Erlass von Verordnungen, Reglementen, Beschlüssen, Entscheiden oder Weisungen nimmt der Staatsrat die Aufgaben wahr, die gemäss der kantonalen Gesetzgebung in seinen Zuständigkeitsbereich fallen.
-1
+###### Art. 6 Konsultativkommission
 
-Das mit der Fischerei betraute Departement (Departement) übt nebst den
-Befugnissen, die ihm durch die kantonale Gesetzgebung übertragen werden, auch all jene aus, die nicht ausdrücklich einer anderen Behörde zugewiesen sind. Durch einen veröffentlichten Entscheid kann es diese an den
-Chef der Dienststelle für Fischerei (Dienststelle) übertragen, der in seinem
-Namen handelt.
-2
+<sup>1</sup> Nach Anhörung der betroffenen Verbände und Vereine, für jede Verwaltungsperiode, bestimmt der Staatsrat eine Konsultativkommission, die mit dem Studium von wichtigen Problemen bezüglich der Zweckbestimmungen des vorliegenden Gesetzes beauftragt ist.
 
-Die Dienststelle übt die Befugnisse aus, die ihr von der kantonalen Gesetzgebung übertragen werden und sorgt für die Grundlagenbeschaffung im Bereich der Fischerei.
-3
+<sup>2</sup> Diese Kommission setzt sich namentlich aus Vertretern der betroffenen Departemente, der Gerichtsbehörden, des Walliser Sportfischereiverbandes (WKSFV) und anderer Fischervereine sowie der wichtigsten kantonalen Umweltschutzorganisationen, der Landwirtschaft, des Tourismus der Industrie, der Betreiber von Wasserkraftwerken und des Verbandes der Burgergemeinden sowie der Vereinigung zum Unterhalt der Kanäle zusammen.
 
-Art. 5
-1
+###### Art. 7 WKSFV
 
-Im Bereich der Fischerei und des Schutzes der Fischereifauna ist:
+<sup>1</sup> Bei der Erfüllung seiner Aufgaben kann der Staat gewisse Tätigkeiten an den WKSFV delegieren, insbesondere:
 
-a)
+- a) die Ausbildung der Fischer;
+- b) die Wiederbevölkerung;
+- c) die Hilfsaufsicht;
+- d) die Verarbeitung von statistischen Daten.
 
-b)
+<sup>2</sup> Die Zusammenarbeit zwischen dem WKSFV und dem Staat ist durch eine Vereinbarung geregelt, welche die Modalitäten sowie die Grenzen festlegt. Diese Vereinbarung wird dem Staatsrat zur Genehmigung unterbreitet und im Amtsblatt publiziert.
 
-2
+# 2 Ausübung der Fischerei und Bewirtschaftung der Fischereigewässer
 
-Ahndung von strafbaren Handlungen
+## 2.1 Fanggeräte - Köder
 
-die Gerichtsbehörde zuständig für Vergehen und Übertretungen, die
-eine Haftstrafe nach sich ziehen können; anwendbar sind die Bestimmungen der Strafprozessordnung;
-das Departement zuständig für Übertretungen, die eine Busse nach
-sich ziehen können; anwendbar sind die Bestimmungen betreffend die
-administrativen Strafentscheide.
+###### Art. 8 Zuständigkeit
 
-923.1
-Die strafbaren Handlungen werden alle dem Departement angezeigt, welches diese unter Vorbehalt der Fälle, die in seine Zuständigkeit fallen, an die
-Gerichtsbehörde überweist.
-2
+<sup>1</sup> Der Staatsrat bestimmt mittels Verordnung die erlaubten Fanggeräte und Köder für die verschiedenen Gewässer, deren Eigenheiten, Verwendung und Anzahl, mit dem Ziel, den Fischereidruck den biologischen Gegebenheiten anzupassen.
 
-Art. 6
+###### Art. 9 Fischereimittel
 
-Konsultativkommission
+<sup>1</sup> Die Fischereimethoden und die dazu verwendeten Geräte müssen mit den Bestimmungen über den Umwelt- und Tierschutz vereinbar sein.
 
-Nach Anhörung der betroffenen Verbände und Vereine, für jede Verwaltungsperiode, bestimmt der Staatsrat eine Konsultativkommission, die mit
-dem Studium von wichtigen Problemen bezüglich der Zweckbestimmungen
-des vorliegenden Gesetzes beauftragt ist.
-1
+<sup>2</sup> Insbesondere sind den Tieren unnötige Schmerzen und Qualen zu ersparen.
 
-Diese Kommission setzt sich namentlich aus Vertretern der betroffenen
-Departemente, der Gerichtsbehörden, des Walliser Sportfischereiverbandes
-(WKSFV) und anderer Fischervereine sowie der wichtigsten kantonalen Umweltschutzorganisationen, der Landwirtschaft, des Tourismus der Industrie,
-der Betreiber von Wasserkraftwerken und des Verbandes der Burgergemeinden sowie der Vereinigung zum Unterhalt der Kanäle zusammen.
-2
+## 2.2 Wiederbevölkerung
 
-Art. 7
+###### Art. 10 Grundsätze
 
-WKSFV
+<sup>1</sup> Die Wiederbevölkerung wird durchgeführt zur Gewährleistung:
 
-Bei der Erfüllung seiner Aufgaben kann der Staat gewisse Tätigkeiten an
-den WKSFV delegieren, insbesondere:
-1
+- a) der Vielfalt der einheimischen Arten und deren Entwicklung;
+- b) der kurz-, mittel- und langfristigen Nutzung der Fischereigewässer.
 
-a)
-b)
-c)
-d)
+###### Art. 11 Wiederbevölkerungsplanung
 
-die Ausbildung der Fischer;
-die Wiederbevölkerung;
-die Hilfsaufsicht;
-die Verarbeitung von statistischen Daten.
+<sup>1</sup> Zur Wiederbevölkerung werden einheimische Arten verwendet.
 
-Die Zusammenarbeit zwischen dem WKSFV und dem Staat ist durch eine
-Vereinbarung geregelt, welche die Modalitäten sowie die Grenzen festlegt.
-Diese Vereinbarung wird dem Staatsrat zur Genehmigung unterbreitet und
-im Amtsblatt publiziert.
-2
+<sup>2</sup> Sie erfolgt in Berücksichtigung der wissenschaftlichen Erkenntnisse gemäss einem vom Staat erstellten Plan, welcher sich namentlich auf folgende Kriterien stützt:
 
-3
+- a) der technischen Eigenschaften und des natürlichen Aufnahmevermögens des Fischereigewässers;
+- b) der Zweckbestimmung des Gewässers;
+- c) des Gleichgewichts zwischen den Altersklassen;
+- d) des eingetretenen oder möglichen natürlichen oder künstlichen Schadens an der Fischereifauna;
+- e) des Fischereidruckes auf das Gewässer;
+- f) der Erhaltung der Lurche und anderer gefährdeter Arten.
 
-923.1
-2 Ausübung der Fischerei und Bewirtschaftung der
-Fischereigewässer
-2.1 Fanggeräte - Köder
-Art. 8
+###### Art. 12 Mittel
 
-Zuständigkeit
+<sup>1</sup> Die Dienststelle sucht zur Wiederbevölkerung die Mitarbeit des WKSFV sowie anderer Fischereivereine.
 
-Der Staatsrat bestimmt mittels Verordnung die erlaubten Fanggeräte und
-Köder für die verschiedenen Gewässer, deren Eigenheiten, Verwendung
-und Anzahl, mit dem Ziel, den Fischereidruck den biologischen Gegebenheiten anzupassen.
-1
+<sup>2</sup> Der Staat finanziert die zum Erhalt Artenvielfalt vorgenommene Wiederbevölkerung.
 
-Art. 9
+<sup>3</sup> Die Wiederbevölkerung zur Fischereiausübung wird durch den Ertrag des Fischereiregals garantiert.
 
-Fischereimittel
+###### Art. 13 Wiederbevölkerung
 
-Die Fischereimethoden und die dazu verwendeten Geräte müssen mit den
-Bestimmungen über den Umwelt- und Tierschutz vereinbar sein.
-1
+<sup>1</sup> Jedes Aussetzen von Fischen zur Ausübung der Fischerei bedarf einer Bewilligung durch den Fischereidienst.
 
-Insbesondere sind den Tieren unnötige Schmerzen und Qualen zu ersparen.
-2
+<sup>2</sup> Es dürfen nur Fische von anerkannten Arten ausgesetzt werden, deren einwandfreier Gesundheitszustand nachgewiesen ist.
 
-2.2 Wiederbevölkerung
-Art. 10
-1
+<sup>3</sup> Die Kontrolle des Gesundheitszustandes der durch den WKSFV oder eine seiner Sektionen aufgezogenen Fische bildet Gegenstand einer speziellen Vereinbarung.
 
-Die Wiederbevölkerung wird durchgeführt zur Gewährleistung:
+<sup>4</sup> Nur diejenigen privaten Fischzuchtanlagen, welche durch das Veterinäramt kontrolliert werden, können Fische zur Wiederbevölkerung liefern.
 
-a)
-b)
+## 2.3 Aufsicht über die Fischereifauna
 
-der Vielfalt der einheimischen Arten und deren Entwicklung;
-der kurz-, mittel- und langfristigen Nutzung der Fischereigewässer.
+###### Art. 14 Aufsicht
 
-Art. 11
-1
+<sup>1</sup> Die Fischereiaufsicht wird ausgeübt durch:
 
-Grundsätze
+- a) die vereidigten Beamten der Dienststelle und die Berufsaufseher;
+- b) die Agenten der Kantonspolizei für die Verfolgung von strafbaren Handlungen;
+- c) die eidgenössischen Grenzwächter, soweit die Mitwirkung ohne Beeinträchtigung des Zolldienstes möglich ist;
+- d) die Hilfsfischereiaufseher, die regional den Berufsaufsehern unterstellt sind;
+- e) die dazu ausgebildeten Agenten der Gemeindepolizei.
 
-Wiederbevölkerungsplanung
+<sup>2</sup> Die Dienststelle sorgt für die Aus- und Weiterbildung der Fischereiaufseher.
 
-Zur Wiederbevölkerung werden einheimische Arten verwendet.
+###### Art. 15 Hilfsaufsicht
 
-Sie erfolgt in Berücksichtigung der wissenschaftlichen Erkenntnisse gemäss einem vom Staat erstellten Plan, welcher sich namentlich auf folgende
-Kriterien stützt:
-2
+<sup>1</sup> Der Staatsrat kann auf Vorschlag des Departementes nach Anhörung der betreffenden Sektion des WKSFV Hilfsfischereiaufseher ernennen, die im administrativen Bereich den Berufsaufsehern unterstellt sind und deren Einsatz unentgeltlich ist, unter Vorbehalt der Entschädigung im Sinne von Absatz 2.
 
-a)
-b)
-c)
+<sup>2</sup> Im Falle einer strafbaren Handlung führt der Hilfsfischereiaufseher seine Feststellungskosten im Anzeigeprotokoll auf. Diese dienen ihm als Entschädigung und folgen dem Ausgang des Verfahrens.
 
-4
+###### Art. 16 Ausübung der Aufsicht
 
-der technischen Eigenschaften und des natürlichen Aufnahmevermögens des Fischereigewässers;
-der Zweckbestimmung des Gewässers;
-des Gleichgewichts zwischen den Altersklassen;
+<sup>1</sup> Die Fischereiaufsicht ist beauftragt:
 
-923.1
-d)
-e)
-f)
+- a) strafbare Handlungen im Bereich der Fischerei und des Schutzes der Fischereifauna vorzubeugen, namentlich durch Information des Fischers;
+- b) Informationen über die Wasserfauna und die Lebensräume zu beschaffen;
+- c) strafbare Handlungen im Bereich der Fischerei und des Schutzes der Fischereifauna zu verfolgen, insbesondere im Fall von Verschmutzungen, Epidemien oder Austrocknungen von Wasserläufen und diese der Dienststelle anzuzeigen, die davon unverzüglich die zuständige Gerichtsbehörde benachrichtigt.
 
-des eingetretenen oder möglichen natürlichen oder künstlichen Schadens an der Fischereifauna;
-des Fischereidruckes auf das Gewässer;
-der Erhaltung der Lurche und anderer gefährdeter Arten.
+<sup>2</sup> Die Fischereiaufseher sind berechtigt:
 
-Art. 12
+- a) sich das Patent, das Kontrollbüchlein und das Fischereimaterial vorweisen zu lassen;
+- b) bei begründetem Verdacht den Inhalt von Taschen zu prüfen und Fahrzeuge anzuhalten und zu durchsuchen;
+- c) auf frischer Tat, im Sinne der Strafprozessordnung, die Produkte der Widerhandlung, die Fischereigeräte und andere Beweismittel zu beschlagnahmen, mit der Verpflichtung, die zuständige Behörde unverzüglich zu informieren.
 
-Mittel
+<sup>3</sup> Im übrigen haben die Beamten der Dienststelle, die Berufsaufseher und Polizeiagenten die Eigenschaft von Beamten der gerichtlichen Polizei. Zur Verfolgung von strafbaren Handlungen wenden sie die Bestimmungen der Strafprozessordnung betreffend die gerichtliche Polizei und die Untersuchung sowie diejenigen des Ausführungsreglementes zum Gesetz über die Kantonspolizei betreffend das Vorgehen im Interventionsfall an.
 
-Die Dienststelle sucht zur Wiederbevölkerung die Mitarbeit des WKSFV sowie anderer Fischereivereine.
-1
+###### Art. 17 Amtsgeheimnis
 
-Der Staat finanziert die zum Erhalt Artenvielfalt vorgenommene Wiederbevölkerung.
-2
+<sup>1</sup> Ohne durch eine höhere Instanz davon entbunden zu sein, haben die Aufsichtsorgane in allen Dienstangelegenheiten, die sie selbst bearbeiten oder die ihnen durch die Ausübung des Berufes zur Kenntnis gelangen, das Amtsgeheimnis zu wahren.
 
-Die Wiederbevölkerung zur Fischereiausübung wird durch den Ertrag des
-Fischereiregals garantiert.
-3
+<sup>2</sup> Diese Pflicht bleibt selbst nach erfolgtem Dienstaustritt bestehen.
 
-Art. 13
+###### Art. 18 Fischzuchtanlagen
 
-Wiederbevölkerung
+<sup>1</sup> Die Dienststelle überwacht die Fischzuchtanlagen, deren Fische zur Wiederbevölkerung von Gewässern, auf die das vorliegende Reglement anwendbar ist, dienen.
 
-Jedes Aussetzen von Fischen zur Ausübung der Fischerei bedarf einer Bewilligung durch den Fischereidienst.
-1
+<sup>2</sup> Sie überwacht die Qualität und die Menge des Wassers, den hygienischen Zustand der Einrichtungen und Installationen und vergewissert sich über die Fähigkeit des Besitzers, eine Fischzuchtanlage zu betreiben.
 
-Es dürfen nur Fische von anerkannten Arten ausgesetzt werden, deren
-einwandfreier Gesundheitszustand nachgewiesen ist.
-2
+## 2.4 Verschiedene Bestimmungen
 
-Die Kontrolle des Gesundheitszustandes der durch den WKSFV oder eine
-seiner Sektionen aufgezogenen Fische bildet Gegenstand einer speziellen
-Vereinbarung.
-3
+###### Art. 19 Fischereitätigkeit
 
-Nur diejenigen privaten Fischzuchtanlagen, welche durch das Veterinäramt
-kontrolliert werden, können Fische zur Wiederbevölkerung liefern.
-4
+<sup>1</sup> Wer an einer Handlung teilnimmt, die den Fang oder das Töten von der Fischereigesetzgebung unterstellten Tieren bezweckt, übt die Fischerei aktiv aus und ist dem vorliegenden Gesetz unterstellt.
 
-2.3 Aufsicht über die Fischereifauna
-Art. 14
-1
+###### Art. 20 Freier Durchgang
 
-Aufsicht
+<sup>1</sup> Der Fischer ist berechtigt zum freien Durchgang auf natürlichem oder künstlich angelegtem privatem Grundeigentum sowie der Krone von Staumauern unter der Bedingung, sich auszuweisen und Personen oder Eigentum nicht zu beeinträchtigen.
 
-Die Fischereiaufsicht wird ausgeübt durch:
+<sup>2</sup> Das freie Durchgangsrecht besteht in nächster Nähe des Ufers, sofern ein normaler Durchgang für die Fischer möglich ist. Es beinhaltet das Recht auf Ausübung der Fischerei.
 
-a)
-b)
-c)
-d)
+<sup>3</sup> Das freie Durchgangsrecht erstreckt sich nicht auf andere Personen. Es muss derart ausgeübt werden, dass es die Eigentümer, Pächter und Mieter möglichst wenig beeinträchtigt.
 
-die vereidigten Beamten der Dienststelle und die Berufsaufseher;
-die Agenten der Kantonspolizei für die Verfolgung von strafbaren
-Handlungen;
-die eidgenössischen Grenzwächter, soweit die Mitwirkung ohne Beeinträchtigung des Zolldienstes möglich ist;
-die Hilfsfischereiaufseher, die regional den Berufsaufsehern unterstellt
-sind;
-5
+<sup>4</sup> Der Fischer ist nicht berechtigt, sich aufzuhalten:
 
-923.1
-e)
+- a) auf Baustellen, die sich am oder über dem Ufer befinden;
+- b) an Orten, deren Zutritt offiziell untersagt ist.
 
-die dazu ausgebildeten Agenten der Gemeindepolizei.
+<sup>5</sup> Der Fischer, der von seinem Durchgangsrecht Gebrauch macht, tut dies auf eigene Wag und Gefahr.
 
-Die Dienststelle sorgt für die Aus- und Weiterbildung der Fischereiaufseher.
-2
+###### Art. 21 Ausnahmen
 
-Art. 15
+<sup>1</sup> Der Eigentümer oder Mieter eines Grundbesitzes kann durch den Staatsrat vom Durchgangsrecht, wie es im Artikel 20 vorgesehen ist, befreit werden, wenn er nachweist, dass dies für ihn mit grossen Unannehmlichkeiten verbunden ist.
 
-Hilfsaufsicht
+###### Art. 22 Kontrolle
 
-Der Staatsrat kann auf Vorschlag des Departementes nach Anhörung der
-betreffenden Sektion des WKSFV Hilfsfischereiaufseher ernennen, die im
-administrativen Bereich den Berufsaufsehern unterstellt sind und deren Einsatz unentgeltlich ist, unter Vorbehalt der Entschädigung im Sinne von Absatz 2.
-1
+<sup>1</sup> Der Inhaber eines Patentes darf nur dann fischen, wenn er im Besitze eines Kontrollbüchleins ist.
 
-Im Falle einer strafbaren Handlung führt der Hilfsfischereiaufseher seine
-Feststellungskosten im Anzeigeprotokoll auf. Diese dienen ihm als Entschädigung und folgen dem Ausgang des Verfahrens.
-2
+<sup>2</sup> Der Staatsrat bestimmt mittels Reglement die Art des Eintrags, das Rückgabeverfahren und den Ersatz des verlorenen Kontrollbüchleins.
 
-Art. 16
-1
+###### Art. 23 Pflichten des Inhabers
 
-Die Fischereiaufsicht ist beauftragt:
+<sup>1</sup> Der Inhaber eines Patentes muss im Besitze der offiziellen Unterlagen der Fischerei sein, die er ausübt. Er muss das Patent und das Kontrollbüchlein auf sich tragen und diese Unterlagen auf Verlangen der Fischereiaufsicht, dem Eigentümer oder Mieter des Grundbesitzes auf dem er sich befindet vorzeigen.
 
-a)
+<sup>2</sup> Zusätzlich hat er ständig eine Identitätskarte auf sich zu tragen, sofern in seinem Patent kein Foto vorhanden ist.
 
-b)
-c)
+###### Art. 24 Begleithunde beim Fischen
 
-2
+<sup>1</sup> Wird ein Fischer von einem Hund begleitet, so darf dieser die Fischereiausübung und die Fischereiaufsicht nicht beeinträchtigen. Wenn nötig muss der Hund an der Leine oder angebunden sein.
 
-strafbare Handlungen im Bereich der Fischerei und des Schutzes der
-Fischereifauna vorzubeugen, namentlich durch Information des Fischers;
-Informationen über die Wasserfauna und die Lebensräume zu beschaffen;
-strafbare Handlungen im Bereich der Fischerei und des Schutzes der
-Fischereifauna zu verfolgen, insbesondere im Fall von Verschmutzungen, Epidemien oder Austrocknungen von Wasserläufen und diese der
-Dienststelle anzuzeigen, die davon unverzüglich die zuständige Gerichtsbehörde benachrichtigt.
+###### Art. 25 Fischerei mit einem Boot
 
-Die Fischereiaufseher sind berechtigt:
+<sup>1</sup> Das Fischen von einem motorlosen Boot aus ist gestattet, insofern dadurch die Fischerei am Ufer nicht gestört wird und für die Wasserfauna kein Nachteil entsteht.
 
-a)
-b)
-c)
+###### Art. 26 Behinderung der Fischereiausübung
 
-6
+<sup>1</sup> Es ist verboten die Ausübung der Fischerei zu behindern, insbesondere Fanggeräte zu beschädigen, Gegenstände oder andere Stoffe ins Wasser zu werfen, um die Fische fernzuhalten.
 
-Ausübung der Aufsicht
+# 3 Die Nutzung des Regals
 
-sich das Patent, das Kontrollbüchlein und das Fischereimaterial vorweisen zu lassen;
-bei begründetem Verdacht den Inhalt von Taschen zu prüfen und
-Fahrzeuge anzuhalten und zu durchsuchen;
-auf frischer Tat, im Sinne der Strafprozessordnung, die Produkte der
-Widerhandlung, die Fischereigeräte und andere Beweismittel zu beschlagnahmen, mit der Verpflichtung, die zuständige Behörde unverzüglich zu informieren.
+## 3.1 Allgemeines
 
-923.1
-Im übrigen haben die Beamten der Dienststelle, die Berufsaufseher und
-Polizeiagenten die Eigenschaft von Beamten der gerichtlichen Polizei. Zur
-Verfolgung von strafbaren Handlungen wenden sie die Bestimmungen der
-Strafprozessordnung betreffend die gerichtliche Polizei und die Untersuchung sowie diejenigen des Ausführungsreglementes zum Gesetz über die
-Kantonspolizei betreffend das Vorgehen im Interventionsfall an.
-3
+###### Art. 27 Geltungsbereich des Regals
 
-Art. 17
+<sup>1</sup> Das Fischereiregal umfasst die Gewässer des Genfersees, die Rhone, die Flüsse, die Bäche und Kanäle, die Grundwasserflächen, die Bergseen, die Stauseen sowie die öffentlichen Gewässer und privaten Gewässer, in welche Fische aus öffentlichen Gewässern auf natürliche Art gelangen können.
 
-Amtsgeheimnis
+<sup>2</sup> Die zur Bewirtschaftung dienenden, den Stauseen ergänzenden technischen Einrichtungen sind dem Regal in jedem Fall nicht unterstellt.
 
-Ohne durch eine höhere Instanz davon entbunden zu sein, haben die Aufsichtsorgane in allen Dienstangelegenheiten, die sie selbst bearbeiten oder
-die ihnen durch die Ausübung des Berufes zur Kenntnis gelangen, das
-Amtsgeheimnis zu wahren.
-1
+###### Art. 28 Art der Nutzung
 
-2
+<sup>1</sup> Der Staat besitzt das Hoheitsrecht über die Fischerei, deren Ausübung er durch die Ausstellung von Patenten oder durch Verpachtung bewilligt.
 
-Diese Pflicht bleibt selbst nach erfolgtem Dienstaustritt bestehen.
+<sup>2</sup> Niemand ist berechtigt, in den dem Regal unterstellten Gewässern zu fischen, ohne im Besitze eines durch den Kanton, bzw. den Pächter ausgestellten Patentes zu sein.
 
-Art. 18
+<sup>3</sup> Jeder Fischer ist für die Ausübung der Fischerei persönlich verantwortlich.
 
-Fischzuchtanlagen
+<sup>4</sup> Zu wissenschaftlichen, lehrhaften oder erzieherischen Zwecken kann der Fischereidienst eine spezielle Fischereibewilligung erteilen.
 
-Die Dienststelle überwacht die Fischzuchtanlagen, deren Fische zur Wiederbevölkerung von Gewässern, auf die das vorliegende Reglement anwendbar ist, dienen.
-1
+###### Art. 29 Spezialfischerei
 
-Sie überwacht die Qualität und die Menge des Wassers, den hygienischen
-Zustand der Einrichtungen und Installationen und vergewissert sich über die
-Fähigkeit des Besitzers, eine Fischzuchtanlage zu betreiben.
-2
+<sup>1</sup> Für die Regulierung einzelner Fischarten kann die kantonale Fischereiabteilung Bewilligungen für eine Spezialfischerei erteilen oder diese selber ausführen.
 
-2.4 Verschiedene Bestimmungen
-Art. 19
+<sup>2</sup> Zusätzlich steht ihr das Recht zu, für wissenschaftliche Zwecke oder die fischereiliche Bewirtschaftung Massnahmen zu ergreifen, die von den gesetzlichen Bestimmungen über die ordentliche Fischerei abweichen.
 
-Fischereitätigkeit
+## 3.2 Kantonales Patent
 
-Wer an einer Handlung teilnimmt, die den Fang oder das Töten von der Fi schereigesetzgebung unterstellten Tieren bezweckt, übt die Fischerei aktiv
-aus und ist dem vorliegenden Gesetz unterstellt.
-1
+###### Art. 30 Ausstellung des Patentes
 
-Art. 20
+<sup>1</sup> Die Ausstellung des Fischereipatentes unterliegt folgenden Voraussetzungen:
 
-Freier Durchgang
+- a) der Gesuchsteller muss das 13. Altersjahr erfüllt haben;
+- b) der Bezahlung des Patentpreises sowie der in der Fischereigesetzgebung vorgesehenen Taxen und Gebühren;
+- c) kein Vorliegen von Verweigerungsgründen für die Patentausstellung.
 
-Der Fischer ist berechtigt zum freien Durchgang auf natürlichem oder
-künstlich angelegtem privatem Grundeigentum sowie der Krone von Staumauern unter der Bedingung, sich auszuweisen und Personen oder
-Eigentum nicht zu beeinträchtigen.
-1
+<sup>2</sup> Bis zum erfüllten 13. Altersjahr darf ein Kind, mit seiner eigenen Angelrute, unter Aufsicht eines Patentinhabers fischen, wobei die Fänge letzterem angerechnet werden. Dieser darf jedoch nur von einem einzigen Kind begleitet sein, sofern er nicht dessen Vater oder gesetzlicher Vertreter ist.
 
-7
+###### Art. 31 Verweigerung des Patentes
 
-923.1
-Das freie Durchgangsrecht besteht in nächster Nähe des Ufers, sofern ein
-normaler Durchgang für die Fischer möglich ist. Es beinhaltet das Recht auf
-Ausübung der Fischerei.
-2
+<sup>1</sup> Das Fischereipatent kann nicht erhalten:
 
-Das freie Durchgangsrecht erstreckt sich nicht auf andere Personen. Es
-muss derart ausgeübt werden, dass es die Eigentümer, Pächter und Mieter
-möglichst wenig beeinträchtigt.
-3
+- a) wer nicht urteilsfähig ist oder wer durch seinen Zustand das Leben oder das Eigentum anderer gefährden könnte;
+- b) wem die Fischereiberechtigung durch Urteil einer richterlichen oder administrativen Behörde entzogen wurde;
+- c) wer für einen Angriff auf die körperliche Integrität eines Fischereiaufsehers verurteilt worden ist und dessen Strafe noch nicht gelöscht worden ist.
 
-4
+###### Art. 32 Patentarten
 
-Der Fischer ist nicht berechtigt, sich aufzuhalten:
+<sup>1</sup> Der Staatsrat legt mittels Verordnung die verschiedenen Patentarten fest.
 
-a)
-b)
+<sup>2</sup> Er bestimmt mittels Beschluss deren Ausgabemodalitäten und berücksichtigt namentlich, die Gültigkeitsdauer der Patente, die ihnen zugeteilten Gewässer und entsprechenden Rechte.
 
-auf Baustellen, die sich am oder über dem Ufer befinden;
-an Orten, deren Zutritt offiziell untersagt ist.
+###### Art. 33 Patentpreis
 
-Der Fischer, der von seinem Durchgangsrecht Gebrauch macht, tut dies
-auf eigene Wag und Gefahr.
-5
+<sup>1</sup> Der Staatsrat setzt mittels Beschluss den Preis der verschiedenen Fischereipatente fest, namentlich unter Berücksichtigung:
 
-Art. 21
+- a) des Wohnsitzes;
+- b) der Art des Patentes;
+- c) des Alters des Gesuchstellers;
+- d) der durch die Betreuung der Fischereifauna anfallenden Auslagen und des effektiven Beitrags der Fischer an diese Betreuung;
+- e) der effektiven Kosten für die Unterlagen, die mit dem Patent abgegeben werden.
 
-Ausnahmen
+###### Art. 34 Rückvergütung
 
-Der Eigentümer oder Mieter eines Grundbesitzes kann durch den Staatsrat
-vom Durchgangsrecht, wie es im Artikel 20 vorgesehen ist, befreit werden,
-wenn er nachweist, dass dies für ihn mit grossen Unannehmlichkeiten verbunden ist.
-1
+<sup>1</sup> Die Dienststelle kann den vollen Betrag oder einen Teil eines ausgestellten Patentes zurückvergüten, wenn es gerechtfertigt ist, insbesondere wenn ein Patentinhaber sein Patent vor Gebrauch wieder zurückgibt.
 
-Art. 22
+###### Art. 35 Wiederbevölkerungstaxe
 
-Kontrolle
+<sup>1</sup> Zusätzlich zum Preis des Fischereipatentes hat jeder Patentinhaber eine Wiederbevölkerungstaxe zu entrichten. Diese Taxe wird vom Staatsrat mittels Beschluss festgelegt und gemäss einem Abkommen zwischen dem Staat und dem WKSFV verteilt.
 
-Der Inhaber eines Patentes darf nur dann fischen, wenn er im Besitze eines Kontrollbüchleins ist.
-1
+###### Art. 36 Patententzug
 
-Der Staatsrat bestimmt mittels Reglement die Art des Eintrags, das Rückgabeverfahren und den Ersatz des verlorenen Kontrollbüchleins.
-2
+<sup>1</sup> Das Departement kann das Patent demjenigen entziehen, welcher:
 
-Art. 23
+- a) die gesetzlichen Bestimmungen zur Erteilung nicht mehr erfüllt;
+- b) die persönliche Integrität eines Fischereiaufsehers bedroht oder beeinträchtigt hat;
+- c) es verweigert, sich einer Kontrollmassnahme zu unterwerfen;
+- d) Fischereigeräte gestohlen oder beschädigt hat sowie während des Fischens Eigentum beschädigt hat;
+- e) absichtlich eine schwere oder wiederholte Übertretung begangen hat.
 
-Pflichten des Inhabers
+<sup>2</sup> Das Departement setzt die Dauer des Patententzuges in Erwägung der Umstände fest. Dieser dauert:
 
-Der Inhaber eines Patentes muss im Besitze der offiziellen Unterlagen der
-Fischerei sein, die er ausübt. Er muss das Patent und das Kontrollbüchlein
-auf sich tragen und diese Unterlagen auf Verlangen der Fischereiaufsicht,
-dem Eigentümer oder Mieter des Grundbesitzes auf dem er sich befindet
-vorzeigen.
-1
+- a) mindestens ein Jahr;
+- b) mindestens drei Jahre, wenn seit dem Ablauf des letzten Entzuges nicht fünf Jahre vergangen sind;
+- c) höchstens fünf Jahre.
 
-Zusätzlich hat er ständig eine Identitätskarte auf sich zu tragen, sofern in
-seinem Patent kein Foto vorhanden ist.
-2
+## 3.3 Verpachtung
 
-8
+###### Art. 37 Allgemeines a) Pachtvertrag
 
-923.1
-Art. 24
+<sup>1</sup> Das Fischereirecht kann zu den durch das Departement festgesetzten Bedingungen und Auflagen verpachtet werden. Die Dauer des Pachtvertrages beträgt in der Regel zehn Jahre.
 
-Begleithunde beim Fischen
+<sup>2</sup> Anwendbar auf die verpachteten Gewässer sind die kantonalen Bestimmungen über:
 
-Wird ein Fischer von einem Hund begleitet, so darf dieser die Fischereiausübung und die Fischereiaufsicht nicht beeinträchtigen. Wenn nötig muss der
-Hund an der Leine oder angebunden sein.
-1
+- a) das Mindestalter, die Verweigerung und den Entzug des Patentes;
+- b) die Öffnungsperioden der Fischerei;
+- c) die Fischereiaufsicht;
+- d) die Fischereigeräte und Köder;
+- e) die Mindestmasse der Fische.
 
-Art. 25
+<sup>3</sup> Die Unterverpachtung ist verboten.
 
-Fischerei mit einem Boot
+<sup>4</sup> Niemand darf in einem gepachteten Gewässer ohne Bewilligung des Pächters die Fischerei ausüben.
 
-Das Fischen von einem motorlosen Boot aus ist gestattet, insofern dadurch
-die Fischerei am Ufer nicht gestört wird und für die Wasserfauna kein Nachteil entsteht.
-1
+###### Art. 38 b) Rechte und Pflichten des Pächters
 
-Art. 26
+<sup>1</sup> Der Pächter wird über die Strafanzeigen im Zusammenhang mit dem von ihm gepachteten Gewässer informiert und er hat das Recht die Akten der Dienststelle einzusehen. Vorbehalten bleiben die Vorschriften der Strafprozessordnung für strafbare Handlungen, die im Zuständigkeitsbereich der Gerichtsbehörde liegen.
 
-Behinderung der Fischereiausübung
+<sup>2</sup> Der Pächter hat die Verpflichtung, die gepachteten Gewässer jedes Jahr gemäss den im Pachtvertrag festgesetzten Bedingungen neu zu bevölkern.
 
-Es ist verboten die Ausübung der Fischerei zu behindern, insbesondere
-Fanggeräte zu beschädigen, Gegenstände oder andere Stoffe ins Wasser
-zu werfen, um die Fische fernzuhalten.
-1
+<sup>3</sup> Übt der Pächter sein Fischereirecht in Form von Patentverkäufen aus, so hat er der Dienststelle ein Fischereireglement zur Genehmigung zu unterbreiten.
 
-3 Die Nutzung des Regals
-3.1 Allgemeines
-Art. 27
+<sup>4</sup> Auf Ersuchen ist der Pächter zur Mitarbeit bei den durch die Fischereiauf-seher durchgeführten Kontrollen verpflichtet.
 
-Geltungsbereich des Regals
+###### Art. 39 c) Zusätzliche Fischereigebühr
 
-Das Fischereiregal umfasst die Gewässer des Genfersees, die Rhone, die
-Flüsse, die Bäche und Kanäle, die Grundwasserflächen, die Bergseen, die
-Stauseen sowie die öffentlichen Gewässer und privaten Gewässer, in welche Fische aus öffentlichen Gewässern auf natürliche Art gelangen können.
-1
+<sup>1</sup> Der Pächter und im Falle eines Pachtvereins, jedes seiner Mitglieder, bezahlt dem Kanton eine Jahresgebühr von 50 Franken indexiert.
 
-Die zur Bewirtschaftung dienenden, den Stauseen ergänzenden technischen Einrichtungen sind dem Regal in jedem Fall nicht unterstellt.
-2
+<sup>2</sup> Bewirtschaftet der Pächter das gepachtete Gewässer durch die Ausgabe von Fischereibewilligungen, legt der Staatsrat die Gebühr unter Berücksichtigung folgender Grundsätze fest:
 
-Art. 28
+- a) die zusätzliche Gebühr ist für jede erteilte Bewilligung geschuldet;
+- b) die zusätzliche Gebühr liegt zwischen 1 bis 50 Franken indexiert und berücksichtigt die Dauer der Gültigkeit der Fischereibewilligung.
 
-Art der Nutzung
+<sup>3</sup> Ist der Pächter, das Mitglied des Pachtvereins oder der Fischereigast ebenfalls im Besitze eines kantonalen oder vom Verband ausgestellten Fischereipatentes so ist die vorliegende Gebühr nicht geschuldet.
 
-Der Staat besitzt das Hoheitsrecht über die Fischerei, deren Ausübung er
-durch die Ausstellung von Patenten oder durch Verpachtung bewilligt.
-1
+<sup>4</sup> Die Ausführungsmodalitäten werden vom Staatsrat geregelt.
 
-Niemand ist berechtigt, in den dem Regal unterstellten Gewässern zu fischen, ohne im Besitze eines durch den Kanton, bzw. den Pächter ausgestellten Patentes zu sein.
-2
+###### Art. 40 d) Spezielle Verantwortlichkeit des Pächters
 
-3
+<sup>1</sup> Der Pächter ist ein Agent, der bei der Erfüllung der im Pachtvertrag vorgeschriebenen öffentlichen Aufgaben eine amtliche Tätigkeit ausübt.
 
-Jeder Fischer ist für die Ausübung der Fischerei persönlich verantwortlich.
-9
+<sup>2</sup> Das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger ist anwendbar.
 
-923.1
-Zu wissenschaftlichen, lehrhaften oder erzieherischen Zwecken kann der
-Fischereidienst eine spezielle Fischereibewilligung erteilen.
-4
+<sup>3</sup> Im Rahmen des staatlichen Rückgriffs im Sinne des vorgenannten Gesetzes haftet der Pächter für die verschuldeten schädigenden Handlungen seines Mitarbeiters gemäss den Bestimmungen des Obligationenrechts über die Geschäftsherrenhaftung. Vorbehalten bleibt die persönliche Verantwortlichkeit des Mitarbeiters. Der Pächter muss im Besitze einer genügenden Haftpflichtversicherung sein.
 
-Art. 29
+###### Art. 41 e) Kündigung des Vertrages
 
-Spezialfischerei
+<sup>1</sup> Im Falle der Nichteinhaltung der vertraglichen Pflichten durch den Pächter handelt das Departement entsprechend den Vorschriften des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
-Für die Regulierung einzelner Fischarten kann die kantonale Fischereiabteilung Bewilligungen für eine Spezialfischerei erteilen oder diese selber
-ausführen.
-1
+<sup>2</sup> Der Vertrag kann bei andauernder Nichterfüllung der Bedingungen oder im Falle von höherer Gewalt gekündigt werden.
 
-Zusätzlich steht ihr das Recht zu, für wissenschaftliche Zwecke oder die fischereiliche Bewirtschaftung Massnahmen zu ergreifen, die von den gesetzlichen Bestimmungen über die ordentliche Fischerei abweichen.
-2
+###### Art. 42 f) Verfahren
 
-3.2 Kantonales Patent
-Art. 30
+<sup>1</sup> Mit Ausnahme der Kanäle erfolgt die Verpachtung nach einer im kantonalen Amtsblatt erfolgten Ausschreibung.
 
-Ausstellung des Patentes
+<sup>2</sup> Die Verpachtung erfolgt an den Meistbietenden; bei Preisgleichheit wird der bisherige Pächter bevorzugt. Vorbehalten bleiben die Sonderbestimmungen über die Verpachtung der Kanäle und Grundwasserflächen.
 
-Die Ausstellung des Fischereipatentes unterliegt folgenden Voraussetzungen:
-1
+<sup>3</sup> Das Prinzip der höheren Offerte kommt nicht zur Anwendung, wenn dieselbe verglichen mit dem gewöhnlichen Fischereiertrag offensichtlich unverhältnismässig ist. Ausserdem kann überwiegenden öffentlichen Interessen Rechnung getragen werden.
 
-a)
-b)
-c)
+###### Art. 43 Kanäle
 
-der Gesuchsteller muss das 13. Altersjahr erfüllt haben;
-der Bezahlung des Patentpreises sowie der in der Fischereigesetzgebung vorgesehenen Taxen und Gebühren;
-kein Vorliegen von Verweigerungsgründen für die Patentausstellung.
+<sup>1</sup> In Berücksichtigung der allgemeinen Interessen der Fischer, der Bedeutung der Kanäle für die Wiederbevölkerung und der durch den WKSFV vereinbarungsgemäss sichergestellten Aufgaben werden diesem die Kanäle in Priorität verpachtet.
 
-Bis zum erfüllten 13. Altersjahr darf ein Kind, mit seiner eigenen Angelrute,
-unter Aufsicht eines Patentinhabers fischen, wobei die Fänge letzterem
-angerechnet werden. Dieser darf jedoch nur von einem einzigen Kind begleitet sein, sofern er nicht dessen Vater oder gesetzlicher Vertreter ist.
-2
+<sup>2</sup> Andernfalls sucht der Staat eine Lösung um die Gesamtheit der Kanäle an einen Fischereiverein des Kantons zu verpachten; subsidiär bewirtschaftet der Staat die Kanäle selber.
 
-Art. 31
-1
+<sup>3</sup> Im Pachttarif wird den übertragenen Aufgaben Rechnung getragen.
 
-Das Fischereipatent kann nicht erhalten:
+###### Art. 44 Grundwasserflächen a) Grundsatz
 
-a)
-b)
-c)
+<sup>1</sup> Mit Ausnahme der Grundwasserflächen (Teiche) die mittels Beschluss dem kantonalen Patent zugeteilt sind, unterliegt jede Fischereibewirtschaftung eines Teiches der Verpachtung.
 
-10
+###### Art. 45 b) Zusprache
 
-Verweigerung des Patentes
+<sup>1</sup> Bei gleichwertigen Offerten wird der bisherige Pächter bevorzugt, und subsidiär eine Sektion des WKSFV.
 
-wer nicht urteilsfähig ist oder wer durch seinen Zustand das Leben
-oder das Eigentum anderer gefährden könnte;
-wem die Fischereiberechtigung durch Urteil einer richterlichen oder
-administrativen Behörde entzogen wurde;
-wer für einen Angriff auf die körperliche Integrität eines Fischereiaufsehers verurteilt worden ist und dessen Strafe noch nicht gelöscht worden ist.
+<sup>2</sup> Bei ungleichen Offerten und unter Vorbehalt von unverhältnismässigen Offerten kann der bisherige Pächter eine der höchsten Eingabe entsprechende Zusatzofferte einreichen.
 
-923.1
-Art. 32
-1
+###### Art. 46 c) Pflichten des Pächters
 
-Patentarten
+<sup>1</sup> Der Pächter ist verpflichtet, die Sicherheit der Fischer und ihrer Begleiter im Bereich des Teiches zu gewährleisten. Bewirtschaftet er diesen auf kommerzielle Art, so ist er zum Abschluss einer Haftpflichtversicherung mit einer Deckungssumme von mindestens 2 Millionen verpflichtet.
 
-Der Staatsrat legt mittels Verordnung die verschiedenen Patentarten fest.
+<sup>2</sup> Die Ausübung des freien Durchgangs ist mit dem Grundbesitzer zu vereinbaren.
 
-Er bestimmt mittels Beschluss deren Ausgabemodalitäten und berücksichtigt namentlich, die Gültigkeitsdauer der Patente, die ihnen zugeteilten
-Gewässer und entsprechenden Rechte.
-2
+###### Art. 47 Künstlich angelegte Gewässer
 
-Art. 33
+<sup>1</sup> Künstlich angelegte und dem Regal unterstellte Gewässer von weniger als 1000 m² Fläche können durch einen speziellen Departementsentscheid verpachtet werden.
 
-Patentpreis
+## 3.4 Wettfischen
 
-Der Staatsrat setzt mittels Beschluss den Preis der verschiedenen Fischereipatente fest, namentlich unter Berücksichtigung:
-1
+###### Art. 48 Grundsatz
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Die Wettfischen in öffentlichen oder verpachteten Gewässern bedürfen einer Bewilligung der Dienststelle, welche zu diesem Zweck ein öffentliches Gewässer für eine beschränkte Dauer sperren kann.
 
-des Wohnsitzes;
-der Art des Patentes;
-des Alters des Gesuchstellers;
-der durch die Betreuung der Fischereifauna anfallenden Auslagen und
-des effektiven Beitrags der Fischer an diese Betreuung;
-der effektiven Kosten für die Unterlagen, die mit dem Patent abgegeben werden.
+<sup>2</sup> Die Organisation eines Wettfischens in einem dem kantonalen Patent unterstellten Gewässer verpflichtet zur Bezahlung einer speziellen Regalgebühr in Höhe von zehn Franken, indexiert, pro Tag und Teilnehmer und ist den Sektionen des WKSFV vorbehalten. Für zwei interne Wettfischen pro Jahr sind diese jedoch von der Regalgebühr befreit.
 
-Art. 34
+<sup>3</sup> Auch der Pächter ist dieser speziellen Gebühr unterstellt. Erfolgt die Verpachtung jedoch an eine Gruppe, kann diese ebenfalls zwei interne Wettfischen ohne Bezahlung dieser Gebühr organisieren.
 
-Rückvergütung
+# 4 Schutzmassnahmen
 
-Die Dienststelle kann den vollen Betrag oder einen Teil eines ausgestellten
-Patentes zurückvergüten, wenn es gerechtfertigt ist, insbesondere wenn ein
-Patentinhaber sein Patent vor Gebrauch wieder zurückgibt.
-1
+## 4.1 Schutz der Arten
 
-Art. 35
+###### Art. 49 Mindestmasse der Fische
 
-Wiederbevölkerungstaxe
+<sup>1</sup> Die Mindestmasse der zum Fang freigegebenen Fische und Krebse entsprechen den durch das Bundesrecht festgelegten Vorschriften.
 
-Zusätzlich zum Preis des Fischereipatentes hat jeder Patentinhaber eine
-Wiederbevölkerungstaxe zu entrichten. Diese Taxe wird vom Staatsrat mittels Beschluss festgelegt und gemäss einem Abkommen zwischen dem
-Staat und dem WKSFV verteilt.
-1
+<sup>2</sup> Zu den vom Bundesrecht festgesetzten Bedingungen und zur Regulierung des Fischereidrucks auf den Fischbestand kann der Staatsrat durch einen Beschluss die Minimallänge einer bestimmten Art ändern.
 
-Art. 36
-1
+###### Art. 50 Beschluss
 
-Patententzug
+<sup>1</sup> Der Staatsrat bestimmt in einem Beschluss die Arten, die Anzahl, die Öffnungszeiten, die Schontage, Ort und Zeit der besonderen Schutzmassnahmen. Das gleiche gilt für die dringlich erscheinenden Bestimmungen betreffend die Ausübung der Fischerei.
 
-Das Departement kann das Patent demjenigen entziehen, welcher:
+###### Art. 51 Bewässerungspumpen
 
-a)
-b)
-c)
+<sup>1</sup> Die Eigentümer von Grundstücken an öffentlichen Gewässern, die Motorpumpen zur Bewässerung einsetzen, haben den Sauger mit einem Sieb zu versehen, welches das Ansaugen von Fischen verunmöglicht.
 
-die gesetzlichen Bestimmungen zur Erteilung nicht mehr erfüllt;
-die persönliche Integrität eines Fischereiaufsehers bedroht oder beeinträchtigt hat;
-es verweigert, sich einer Kontrollmassnahme zu unterwerfen;
+## 4.2 Schutz der Lebensräume
 
-11
+###### Art. 52 Schutz der Lebensräume
 
-923.1
-d)
-e)
+<sup>1</sup> Der Staatsrat sichert den Erhalt der Lebensräume zur Fortpflanzung, zur Entwicklung der Fischbrut und zum Schutz der fortpflanzungsfähigen Tiere, mit dem Ziel, das Überleben eines ausgeglichenen Fischbestandes und deren Nährtiere zu gewährleisten.
 
-Fischereigeräte gestohlen oder beschädigt hat sowie während des Fischens Eigentum beschädigt hat;
-absichtlich eine schwere oder wiederholte Übertretung begangen hat.
+<sup>2</sup> Er kann gewisse Aktivitäten, die auf die Fischereifauna störend wirken, verbieten.
 
-Das Departement setzt die Dauer des Patententzuges in Erwägung der
-Umstände fest. Dieser dauert:
-2
+###### Art. 53 Schaffung von Lebensräumen
 
-a)
-b)
-c)
+<sup>1</sup> Der Staatsrat kann Massnahmen treffen zum Erhalt, zum Wiederaufbau oder zur Schaffung von günstigen Lebensräumen für die verschiedenen Arten, besonders wenn ein finanzieller Beitrag des Bundes zugesichert ist.
 
-mindestens ein Jahr;
-mindestens drei Jahre, wenn seit dem Ablauf des letzten Entzuges
-nicht fünf Jahre vergangen sind;
-höchstens fünf Jahre.
+<sup>2</sup> Er wacht darüber, dass die hierfür geeigneten Massnahmen getroffen werden, insbesondere im Rahmen der öffentlichen Projekte und der Bodenverbesserungen.
 
-3.3 Verpachtung
-Art. 37
+<sup>3</sup> Die zur Erhaltung der Bäche, der natürlichen Ufer und der Wasserpflanzen notwendigen Massnahmen werden in Anwendung der Vorschriften über den Umweltschutz und unter Berücksichtigung des Verhältnismässigkeitsprinzips getroffen.
 
-Allgemeines
-a) Pachtvertrag
+###### Art. 54 Reservate
 
-Das Fischereirecht kann zu den durch das Departement festgesetzten Bedingungen und Auflagen verpachtet werden. Die Dauer des Pachtvertrages
-beträgt in der Regel zehn Jahre.
-1
+<sup>1</sup> Der Staatsrat bestimmt auf dem Beschlussweg eine genügende Anzahl von Reservaten mit dem Zweck:
 
-Anwendbar auf die verpachteten Gewässer sind die kantonalen Bestimmungen über:
-2
+- a) den Erhalt der verschiedenen Arten in einem guten Gesundheitszustand zu sichern;
+- b) die infolge einer Störung umgesiedelten Arten aufzunehmen;
+- c) die Forschung zu gewährleisten.
 
-a)
-b)
-c)
-d)
-e)
-3
+###### Art. 55 Umwelt
 
-das Mindestalter, die Verweigerung und den Entzug des Patentes;
-die Öffnungsperioden der Fischerei;
-die Fischereiaufsicht;
-die Fischereigeräte und Köder;
-die Mindestmasse der Fische.
+<sup>1</sup> Der Fischer muss die Ordnung und Sauberkeit in den Gewässern und ihrer Umgebung respektieren, sowohl während der Ausübung der Fischerei wie auch bei den damit zusammenhängenden Tätigkeiten.
 
-Die Unterverpachtung ist verboten.
+# 5 Technische Eingriffe in die Fischereigewässer
 
-Niemand darf in einem gepachteten Gewässer ohne Bewilligung des Pächters die Fischerei ausüben.
-4
+###### Art. 56 Grundsätze
 
-Art. 38
+<sup>1</sup> Die für einen technischen Eingriff in die Fischereigewässer gemäss dem Fischereigesetz geforderte Bewilligung (fischereirechtliche Bewilligung) ist notwendig, wenn durch den Eingriff die Fischerei beeinträchtigt werden könnte.
 
-b) Rechte und Pflichten des Pächters
+<sup>2</sup> Als Fischereigewässer gelten lediglich Gewässer, deren Ausdehnung und Qualität es Fischen und Schalentieren erlauben, darin zu leben und sich zu entwickeln. Die Kriterien zur Beurteilung der Qualität sind insbesondere die Art des Wassers, seine Temperatur, seine Fliessgeschwindigkeit, die Grundbeschaffenheit und die Ausdehnung der Wasseroberfläche; d.h. Eigenschaften, welche die Artenauswahl bedeutend beeinflussen.
 
-Der Pächter wird über die Strafanzeigen im Zusammenhang mit dem von
-ihm gepachteten Gewässer informiert und er hat das Recht die Akten der
-Dienststelle einzusehen. Vorbehalten bleiben die Vorschriften der Strafprozessordnung für strafbare Handlungen, die im Zuständigkeitsbereich der Gerichtsbehörde liegen.
-1
+###### Art. 57 Zuständige Behörde
 
-12
+<sup>1</sup> Die Erteilung der fischereirechtlichen Bewilligung erfolgt in Übereinstimmung mit den Vorschriften der Gesetzgebung über den Umweltschutz, sofern der technische Eingriff dieser Gesetzgebung unterstellt ist. Der Staatsrat ist zuständig die verbindliche Vormeinung abzugeben und die fischereirechtliche Bewilligung zu erteilen.
 
-923.1
-Der Pächter hat die Verpflichtung, die gepachteten Gewässer jedes Jahr
-gemäss den im Pachtvertrag festgesetzten Bedingungen neu zu bevölkern.
-2
+<sup>2</sup> In den anderen Fällen wird die fischereirechtliche Bewilligung von der im massgeblichen Verfahren der Verwirklichung des technischen Eingriffs zuständigen Behörde in einem koordinierten und einheitlichen Entscheid erteilt. Sie hat vorgängig die Zustimmung des Departementes einzuholen. Ausserdem sind die in den Artikeln 58 bis 61 enthaltenen Bestimmungen dieses Gesetzes anwendbar.
 
-Übt der Pächter sein Fischereirecht in Form von Patentverkäufen aus, so
-hat er der Dienststelle ein Fischereireglement zur Genehmigung zu unterbreiten.
-3
+<sup>3</sup> Bei Fehlen einer zuständigen Behörde im massgeblichen Verfahren (Abs. 2) wird die fischereirechtliche Bewilligung vom Departement erteilt.
 
-Auf Ersuchen ist der Pächter zur Mitarbeit bei den durch die Fischereiaufseher durchgeführten Kontrollen verpflichtet.
-4
+###### Art. 58 Besondere Verfahrensregeln a) Pflichten des Gesuchstellers
 
-Art. 39
+<sup>1</sup> Wer um eine fischereirechtliche Bewilligung nachsucht hat bereits mit der Ausarbeitung des Projektes und auf seine Kosten der zuständigen Behörde einen Bericht zur Verfügung zu stellen, der es erlaubt, die Auswirkungen des Projektes auf die Fischgewässer und die Umwelt sowie die zu treffenden Massnahmen zu bestimmen. Dieser muss namentlich alle Angaben enthalten, welche die Behörde für die Projektbeurteilung benötigt. Die Behörde stellt dem Gesuchsteller alle in ihrem Besitze befindlichen Fischereidaten und -studien zur Verfügung.
 
-c) Zusätzliche Fischereigebühr
+###### Art. 59 b) Einverständnis des Departementes
 
-Der Pächter und im Falle eines Pachtvereins, jedes seiner Mitglieder, bezahlt dem Kanton eine Jahresgebühr von 50 Franken indexiert.
-1
+<sup>1</sup> Die Zustimmung des Departementes kann Auflagen und Bedingungen beinhalten, die geeignet sind:
 
-Bewirtschaftet der Pächter das gepachtete Gewässer durch die Ausgabe
-von Fischereibewilligungen, legt der Staatsrat die Gebühr unter Berücksichtigung folgender Grundsätze fest:
-2
+- a) für die Wassertiere günstige Lebensbedingungen zu schaffen;
+- b) die freie Fischwanderung sicherzustellen;
+- c) die natürliche Fortpflanzung zu fördern;
+- d) zu verhindern, dass Fische und Krebse durch bauliche Anlagen oder Maschinen getötet werden;
+- e) den durch den Eingriff verursachten Schaden zu ersetzen.
 
-a)
-b)
+###### Art. 60 c) Öffentliche Vernehmlassung
 
-die zusätzliche Gebühr ist für jede erteilte Bewilligung geschuldet;
-die zusätzliche Gebühr liegt zwischen 1 bis 50 Franken indexiert und
-berücksichtigt die Dauer der Gültigkeit der Fischereibewilligung.
+<sup>1</sup> Die öffentliche Vernehmlassung des Anlageprojektes im Rahmen des massgeblichen Verfahrens eröffnet auch das Verfahren zur Erteilung der fischereirechtlichen Bewilligung.
 
-Ist der Pächter, das Mitglied des Pachtvereins oder der Fischereigast
-ebenfalls im Besitze eines kantonalen oder vom Verband ausgestellten Fischereipatentes so ist die vorliegende Gebühr nicht geschuldet.
-3
+<sup>2</sup> Über die Einsprachen wird im Rahmen des massgeblichen Verfahrens durch die zuständige Behörde in einem koordinierten und einheitlichen Entscheid befunden. Im Entscheid ist den Gesamtinteressen Rechnung zu tragen.
 
-4
+###### Art. 61 Bestehende Anlagen
 
-Die Ausführungsmodalitäten werden vom Staatsrat geregelt.
+<sup>1</sup> Die wirtschaftlich tragbaren Massnahmen für bestehende Anlagen, welche die Fischerei beeinträchtigen, werden im massgeblichen Verfahren durch die zuständige Behörde vorgeschrieben, welche vorgängig die Zustimmung des Departementes einzuholen hat.
 
-Art. 40
+<sup>2</sup> Vorbehalten bleibt die kantonale Gesetzgebung über die Nutzbarmachung der Wasserkräfte für die bestehenden hydro-elektrischen Anlagen, insbesondere die Bestimmungen über die Erneuerung von Wasserrechts-Konzes-sionen.
 
-d) Spezielle Verantwortlichkeit des Pächters
+# 6 Information und Forschung
 
-Der Pächter ist ein Agent, der bei der Erfüllung der im Pachtvertrag vorgeschriebenen öffentlichen Aufgaben eine amtliche Tätigkeit ausübt.
-1
+###### Art. 62 Information der Öffentlichkeit
 
-Das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und
-ihrer Amtsträger ist anwendbar.
-2
+<sup>1</sup> Das Departement sorgt für die Information der Bevölkerung und der Tourismuskreise über die Wasserfauna und ihren Lebensraum. Der Jugendinformation ist besondere Aufmerksamkeit zu schenken.
 
-Im Rahmen des staatlichen Rückgriffs im Sinne des vorgenannten Gesetzes haftet der Pächter für die verschuldeten schädigenden Handlungen seines Mitarbeiters gemäss den Bestimmungen des Obligationenrechts über
-die Geschäftsherrenhaftung. Vorbehalten bleibt die persönliche Verantwortlichkeit des Mitarbeiters. Der Pächter muss im Besitze einer genügenden
-Haftpflichtversicherung sein.
-3
+<sup>2</sup> Das Departement kann die Mitarbeit Dritter in Anspruch nehmen.
 
-13
+###### Art. 63 Forschung
 
-923.1
-Art. 41
+<sup>1</sup> Der Staatsrat kann Massnahmen zur Förderung der Erforschung der Wasserfauna, ihrer Krankheiten und ihres Lebensraums treffen.
 
-e) Kündigung des Vertrages
+<sup>2</sup> Er fördert insbesondere Studien, deren Kosten teilweise vom Bund getragen werden.
 
-Im Falle der Nichteinhaltung der vertraglichen Pflichten durch den Pächter
-handelt das Departement entsprechend den Vorschriften des Gesetzes über
-das Verwaltungsverfahren und die Verwaltungsrechtspflege.
-1
+# 7 Strafbestimmungen und administrative Massnahmen
 
-Der Vertrag kann bei andauernder Nichterfüllung der Bedingungen oder im
-Falle von höherer Gewalt gekündigt werden.
-2
+###### Art. 64 Kantonale Übertretungen
 
-Art. 42
+<sup>1</sup> Mit Haft oder Busse wird bestraft, wer:
 
-f) Verfahren
+- a) zum Fischen verbotene Geräte oder Methoden oder Strahlenortungsgeräte verwendet hat;
+- b) verbotene Köder verwendet hat;
+- c) auf ungesetzliche Art Fische, Krebse oder zu ihrer Nahrung dienende Organismen gefangen hat;
+- d) gegen die kantonalen Vorschriften über die Masse der Fische, die Fangzahlbeschränkung sowie die Tage und Perioden, an denen die Fischerei verboten ist, verstösst;
+- e) die Vorschriften über die Verwendung, die Führung und die Rückgabe des Kontrollbüchleins verletzt hat;
+- f) ohne Berechtigung und ohne im Besitze der erforderlichen Dokumente zu sein, gefischt hat;
+- g) gegen die kantonalen Bestimmungen über den Artenschutz und der Lebensräume verstossen hat;
+- h) versucht hat, sich einer Identifikations- oder Kontrollmassnahme zu entziehen;
+- i) die Ausübung des freien Durchgangsrechts behindert hat.
 
-Mit Ausnahme der Kanäle erfolgt die Verpachtung nach einer im kantonalen Amtsblatt erfolgten Ausschreibung.
-1
+<sup>2</sup> Der Versuch und die Beihilfe sind strafbar.
 
-Die Verpachtung erfolgt an den Meistbietenden; bei Preisgleichheit wird
-der bisherige Pächter bevorzugt. Vorbehalten bleiben die Sonderbestimmungen über die Verpachtung der Kanäle und Grundwasserflächen.
-2
+<sup>3</sup> Die fahrlässige Tatbegehung wird mit Busse bestraft.
 
-Das Prinzip der höheren Offerte kommt nicht zur Anwendung, wenn dieselbe verglichen mit dem gewöhnlichen Fischereiertrag offensichtlich unverhältnismässig ist. Ausserdem kann überwiegenden öffentlichen Interessen
-Rechnung getragen werden.
-3
+###### Art. 65 Verbot der Fischereiausübung
 
-Art. 43
+<sup>1</sup> Das Verbot der Fischereiausübung für eine Dauer von einem Jahr bis zu fünf Jahren kann als Nebenstrafe ausgesprochen werden durch die Gerichtsbehörde, gegenüber einer Person, welche sich ein Vergehen hat zu Schulden kommen lassen oder für eine Übertretung mit Haft bestraft wird.
 
-Kanäle
+<sup>2</sup> Die Dienststelle übermittelt die Liste der Personen, denen die Fischerei verboten ist, an alle Instanzen, die Fischereipatente ausstellen.
 
-In Berücksichtigung der allgemeinen Interessen der Fischer, der Bedeutung der Kanäle für die Wiederbevölkerung und der durch den WKSFV vereinbarungsgemäss sichergestellten Aufgaben werden diesem die Kanäle in
-Priorität verpachtet.
-1
+###### Art. 66 Einziehung und Verfall an den Staat
 
-Andernfalls sucht der Staat eine Lösung um die Gesamtheit der Kanäle an
-einen Fischereiverein des Kantons zu verpachten; subsidiär bewirtschaftet
-der Staat die Kanäle selber.
-2
+<sup>1</sup> Die Einziehung von Gegenständen, die das Produkt oder Resultat einer Straftat sind, die zu dessen Begehung gedient haben oder dazu bestimmt waren, sowie der Verfall von Geschenken oder anderen Zuwendungen, die dazu dienten oder bestimmt waren, den Täter zu einer strafbaren Handlung zu veranlassen oder ihn dafür zu belohnen, sind durch die Bestimmungen des Strafgesetzbuches und des kantonalen Einführungsgesetzes zum Strafgesetzbuch geregelt.
 
-3
+<sup>2</sup> Das Departement ordnet die Einziehung und den Verfall an den Staat an, wenn die strafbare Handlung in seine Zuständigkeit fällt.
 
-Im Pachttarif wird den übertragenen Aufgaben Rechnung getragen.
+# 8 Übergangs- und Schlussbestimmungen
 
-Art. 44
+###### Art. 67 Fischereifonds
 
-Grundwasserflächen
-a) Grundsatz
+<sup>1</sup> Der Fonds dient der Realisierung der Ziele des vorliegenden Gesetzes. Dieser Fonds wird geäufnet durch den Ertrag, der Einziehungen, den Verfall an den Staat und durch Kompensationsgelder. Er wird vom Finanzdepartement verwaltet. \*
 
-Mit Ausnahme der Grundwasserflächen (Teiche) die mittels Beschluss dem
-kantonalen Patent zugeteilt sind, unterliegt jede Fischereibewirtschaftung eines Teiches der Verpachtung.
-1
+###### Art. 68 Übergangsrecht
 
-14
+<sup>1</sup> Die eingeleiteten Verwaltungs- und Strafverfahren, welche vor Inkrafttreten des vorliegenden Gesetzes eröffnet worden sind, werden nach dem alten Recht behandelt, wenn es für den Betroffenen günstiger ist.
 
-923.1
-Art. 45
+<sup>2</sup> Vorbehalten bleiben die Rechte von Einzelnen aus einem vor dem 1. Januar 1989 mit einer Gemeinde oder einer Verwaltung abgeschlossenen Pachtvertrag mit einer Gültigkeitsdauer bis zum 1. Januar 1999.
 
-b) Zusprache
+###### Art. 69 Ausführung
 
-Bei gleichwertigen Offerten wird der bisherige Pächter bevorzugt, und subsidiär eine Sektion des WKSFV.
-1
+<sup>1</sup> Der Staatsrat vollzieht das vorliegende Gesetz.
 
-Bei ungleichen Offerten und unter Vorbehalt von unverhältnismässigen Offerten kann der bisherige Pächter eine der höchsten Eingabe entsprechende
-Zusatzofferte einreichen.
-2
+<sup>2</sup> Er erlässt die erforderlichen Ausführungsbestimmungen.
 
-Art. 46
+###### Art. 70 Änderung
 
-c) Pflichten des Pächters
+<sup>1</sup> Der Kanton Wallis genehmigt die Abänderung der Artikel 18 und 21 des interkantonalen Konkordates vom 4. Juni 1984 über die Fischerei im Genfersee, wie sie von der interkantonalen Kommission am 9. November 1995 beschlossen wurden.
 
-Der Pächter ist verpflichtet, die Sicherheit der Fischer und ihrer Begleiter
-im Bereich des Teiches zu gewährleisten. Bewirtschaftet er diesen auf kommerzielle Art, so ist er zum Abschluss einer Haftpflichtversicherung mit einer
-Deckungssumme von mindestens 2 Millionen verpflichtet.
-1
+###### Art. 71 Aufhebungen
 
-Die Ausübung des freien Durchgangs ist mit dem Grundbesitzer zu vereinbaren.
-2
+<sup>1</sup> Alle gegenteiligen Bestimmungen zum vorliegenden Gesetz, insbesondere das kantonale Fischereigesetz vom 14. Mai 1915, das provisorische Ausführungsreglement vom 20. Oktober 1993 zum Bundesgesetz über die Fischerei vom 21. Juni 1991 sowie das Dekret vom 23. November 1995 betreffend die Abänderung des interkantonalen Konkordates über die Fischerei im Genfersee vom 4. Juni 1984 sind aufgehoben.
 
-Art. 47
+###### Art. 72 Inkrafttreten
 
-Künstlich angelegte Gewässer
+<sup>1</sup> Das vorliegende Gesetz untersteht dem fakultativen Referendum.
 
-Künstlich angelegte und dem Regal unterstellte Gewässer von weniger als
-1000 m² Fläche können durch einen speziellen Departementsentscheid verpachtet werden.
-1
+<sup>2</sup> Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes nach Genehmigung durch die Bundesbehörde.
 
-3.4 Wettfischen
-Art. 48
+CSW RO/AGS 1998 f 2, 378 | d 2, 406
 
-Grundsatz
+# Änderungstabelle - Nach Beschluss
 
-Die Wettfischen in öffentlichen oder verpachteten Gewässern bedürfen einer Bewilligung der Dienststelle, welche zu diesem Zweck ein öffentliches
-Gewässer für eine beschränkte Dauer sperren kann.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 15.11.1996 | 01.01.1999 | Erlass | Erstfassung | RO/AGS 1998 f 2, 378 \| d 2, 406 |
+| 12.03.2014 | 01.01.2015 | Art. 67 Abs. 1 | geändert | BO/Abl. 15/2014 |
+| 10.11.2016 | 01.01.2018 | Art. 67 Abs. 1 | geändert | BO/Abl. 49/2016, 34/2017 |
+| 14.11.2024 | 01.01.2025 | Art. 67 Abs. 1 | geändert | RO/AGS 2024-147 |
 
-Die Organisation eines Wettfischens in einem dem kantonalen Patent unterstellten Gewässer verpflichtet zur Bezahlung einer speziellen Regalgebühr in Höhe von zehn Franken, indexiert, pro Tag und Teilnehmer und ist
-den Sektionen des WKSFV vorbehalten. Für zwei interne Wettfischen pro
-Jahr sind diese jedoch von der Regalgebühr befreit.
-2
+# Änderungstabelle - Nach Artikel
 
-Auch der Pächter ist dieser speziellen Gebühr unterstellt. Erfolgt die Verpachtung jedoch an eine Gruppe, kann diese ebenfalls zwei interne Wettfischen ohne Bezahlung dieser Gebühr organisieren.
-3
-
-15
-
-923.1
-4 Schutzmassnahmen
-4.1 Schutz der Arten
-Art. 49
-
-Mindestmasse der Fische
-
-Die Mindestmasse der zum Fang freigegebenen Fische und Krebse entsprechen den durch das Bundesrecht festgelegten Vorschriften.
-1
-
-Zu den vom Bundesrecht festgesetzten Bedingungen und zur Regulierung
-des Fischereidrucks auf den Fischbestand kann der Staatsrat durch einen
-Beschluss die Minimallänge einer bestimmten Art ändern.
-2
-
-Art. 50
-
-Beschluss
-
-Der Staatsrat bestimmt in einem Beschluss die Arten, die Anzahl, die Öffnungszeiten, die Schontage, Ort und Zeit der besonderen Schutzmassnahmen. Das gleiche gilt für die dringlich erscheinenden Bestimmungen betreffend die Ausübung der Fischerei.
-1
-
-Art. 51
-
-Bewässerungspumpen
-
-Die Eigentümer von Grundstücken an öffentlichen Gewässern, die Motorpumpen zur Bewässerung einsetzen, haben den Sauger mit einem Sieb zu
-versehen, welches das Ansaugen von Fischen verunmöglicht.
-1
-
-4.2 Schutz der Lebensräume
-Art. 52
-
-Schutz der Lebensräume
-
-Der Staatsrat sichert den Erhalt der Lebensräume zur Fortpflanzung, zur
-Entwicklung der Fischbrut und zum Schutz der fortpflanzungsfähigen Tiere,
-mit dem Ziel, das Überleben eines ausgeglichenen Fischbestandes und deren Nährtiere zu gewährleisten.
-1
-
-Er kann gewisse Aktivitäten, die auf die Fischereifauna störend wirken, verbieten.
-2
-
-16
-
-923.1
-Art. 53
-
-Schaffung von Lebensräumen
-
-Der Staatsrat kann Massnahmen treffen zum Erhalt, zum Wiederaufbau
-oder zur Schaffung von günstigen Lebensräumen für die verschiedenen Arten, besonders wenn ein finanzieller Beitrag des Bundes zugesichert ist.
-1
-
-Er wacht darüber, dass die hierfür geeigneten Massnahmen getroffen werden, insbesondere im Rahmen der öffentlichen Projekte und der Bodenverbesserungen.
-2
-
-Die zur Erhaltung der Bäche, der natürlichen Ufer und der Wasserpflanzen
-notwendigen Massnahmen werden in Anwendung der Vorschriften über den
-Umweltschutz und unter Berücksichtigung des Verhältnismässigkeitsprinzips
-getroffen.
-3
-
-Art. 54
-
-Reservate
-
-Der Staatsrat bestimmt auf dem Beschlussweg eine genügende Anzahl
-von Reservaten mit dem Zweck:
-1
-
-a)
-b)
-c)
-
-den Erhalt der verschiedenen Arten in einem guten Gesundheitszustand zu sichern;
-die infolge einer Störung umgesiedelten Arten aufzunehmen;
-die Forschung zu gewährleisten.
-
-Art. 55
-
-Umwelt
-
-Der Fischer muss die Ordnung und Sauberkeit in den Gewässern und ihrer
-Umgebung respektieren, sowohl während der Ausübung der Fischerei wie
-auch bei den damit zusammenhängenden Tätigkeiten.
-1
-
-5 Technische Eingriffe in die Fischereigewässer
-Art. 56
-
-Grundsätze
-
-Die für einen technischen Eingriff in die Fischereigewässer gemäss dem
-Fischereigesetz geforderte Bewilligung (fischereirechtliche Bewilligung) ist
-notwendig, wenn durch den Eingriff die Fischerei beeinträchtigt werden
-könnte.
-1
-
-17
-
-923.1
-Als Fischereigewässer gelten lediglich Gewässer, deren Ausdehnung und
-Qualität es Fischen und Schalentieren erlauben, darin zu leben und sich zu
-entwickeln. Die Kriterien zur Beurteilung der Qualität sind insbesondere die
-Art des Wassers, seine Temperatur, seine Fliessgeschwindigkeit, die Grundbeschaffenheit und die Ausdehnung der Wasseroberfläche; d.h. Eigenschaften, welche die Artenauswahl bedeutend beeinflussen.
-2
-
-Art. 57
-
-Zuständige Behörde
-
-Die Erteilung der fischereirechtlichen Bewilligung erfolgt in Übereinstimmung mit den Vorschriften der Gesetzgebung über den Umweltschutz, sofern der technische Eingriff dieser Gesetzgebung unterstellt ist. Der Staatsrat ist zuständig die verbindliche Vormeinung abzugeben und die fischereirechtliche Bewilligung zu erteilen.
-1
-
-In den anderen Fällen wird die fischereirechtliche Bewilligung von der im
-massgeblichen Verfahren der Verwirklichung des technischen Eingriffs zuständigen Behörde in einem koordinierten und einheitlichen Entscheid erteilt.
-Sie hat vorgängig die Zustimmung des Departementes einzuholen. Ausserdem sind die in den Artikeln 58 bis 61 enthaltenen Bestimmungen dieses
-Gesetzes anwendbar.
-2
-
-Bei Fehlen einer zuständigen Behörde im massgeblichen Verfahren (Abs.
-2) wird die fischereirechtliche Bewilligung vom Departement erteilt.
-3
-
-Art. 58
-
-Besondere Verfahrensregeln
-a) Pflichten des Gesuchstellers
-
-Wer um eine fischereirechtliche Bewilligung nachsucht hat bereits mit der
-Ausarbeitung des Projektes und auf seine Kosten der zuständigen Behörde
-einen Bericht zur Verfügung zu stellen, der es erlaubt, die Auswirkungen des
-Projektes auf die Fischgewässer und die Umwelt sowie die zu treffenden
-Massnahmen zu bestimmen. Dieser muss namentlich alle Angaben enthalten, welche die Behörde für die Projektbeurteilung benötigt. Die Behörde
-stellt dem Gesuchsteller alle in ihrem Besitze befindlichen Fischereidaten
-und -studien zur Verfügung.
-1
-
-Art. 59
-
-b) Einverständnis des Departementes
-
-Die Zustimmung des Departementes kann Auflagen und Bedingungen
-beinhalten, die geeignet sind:
-1
-
-a)
-b)
-18
-
-für die Wassertiere günstige Lebensbedingungen zu schaffen;
-die freie Fischwanderung sicherzustellen;
-
-923.1
-c)
-d)
-e)
-
-die natürliche Fortpflanzung zu fördern;
-zu verhindern, dass Fische und Krebse durch bauliche Anlagen oder
-Maschinen getötet werden;
-den durch den Eingriff verursachten Schaden zu ersetzen.
-
-Art. 60
-
-c) Öffentliche Vernehmlassung
-
-Die öffentliche Vernehmlassung des Anlageprojektes im Rahmen des
-massgeblichen Verfahrens eröffnet auch das Verfahren zur Erteilung der fischereirechtlichen Bewilligung.
-1
-
-Über die Einsprachen wird im Rahmen des massgeblichen Verfahrens
-durch die zuständige Behörde in einem koordinierten und einheitlichen Entscheid befunden. Im Entscheid ist den Gesamtinteressen Rechnung zu tragen.
-2
-
-Art. 61
-
-Bestehende Anlagen
-
-Die wirtschaftlich tragbaren Massnahmen für bestehende Anlagen, welche
-die Fischerei beeinträchtigen, werden im massgeblichen Verfahren durch die
-zuständige Behörde vorgeschrieben, welche vorgängig die Zustimmung des
-Departementes einzuholen hat.
-1
-
-Vorbehalten bleibt die kantonale Gesetzgebung über die Nutzbarmachung
-der Wasserkräfte für die bestehenden hydro-elektrischen Anlagen, insbesondere die Bestimmungen über die Erneuerung von Wasserrechts-Konzessionen.
-2
-
-6 Information und Forschung
-Art. 62
-
-Information der Öffentlichkeit
-
-Das Departement sorgt für die Information der Bevölkerung und der Tourismuskreise über die Wasserfauna und ihren Lebensraum. Der Jugendinformation ist besondere Aufmerksamkeit zu schenken.
-1
-
-2
-
-Das Departement kann die Mitarbeit Dritter in Anspruch nehmen.
-
-Art. 63
-
-Forschung
-
-Der Staatsrat kann Massnahmen zur Förderung der Erforschung der
-Wasserfauna, ihrer Krankheiten und ihres Lebensraums treffen.
-1
-
-19
-
-923.1
-Er fördert insbesondere Studien, deren Kosten teilweise vom Bund getragen werden.
-2
-
-7 Strafbestimmungen und administrative Massnahmen
-Art. 64
-1
-
-Mit Haft oder Busse wird bestraft, wer:
-
-a)
-b)
-c)
-d)
-
-e)
-f)
-g)
-h)
-i)
-
-Kantonale Übertretungen
-
-zum Fischen verbotene Geräte oder Methoden oder Strahlenortungsgeräte verwendet hat;
-verbotene Köder verwendet hat;
-auf ungesetzliche Art Fische, Krebse oder zu ihrer Nahrung dienende
-Organismen gefangen hat;
-gegen die kantonalen Vorschriften über die Masse der Fische, die
-Fangzahlbeschränkung sowie die Tage und Perioden, an denen die Fischerei verboten ist, verstösst;
-die Vorschriften über die Verwendung, die Führung und die Rückgabe
-des Kontrollbüchleins verletzt hat;
-ohne Berechtigung und ohne im Besitze der erforderlichen Dokumente
-zu sein, gefischt hat;
-gegen die kantonalen Bestimmungen über den Artenschutz und der
-Lebensräume verstossen hat;
-versucht hat, sich einer Identifikations- oder Kontrollmassnahme zu
-entziehen;
-die Ausübung des freien Durchgangsrechts behindert hat.
-
-2
-
-Der Versuch und die Beihilfe sind strafbar.
-
-3
-
-Die fahrlässige Tatbegehung wird mit Busse bestraft.
-
-Art. 65
-
-Verbot der Fischereiausübung
-
-Das Verbot der Fischereiausübung für eine Dauer von einem Jahr bis zu
-fünf Jahren kann als Nebenstrafe ausgesprochen werden durch die Gerichtsbehörde, gegenüber einer Person, welche sich ein Vergehen hat zu
-Schulden kommen lassen oder für eine Übertretung mit Haft bestraft wird.
-1
-
-Die Dienststelle übermittelt die Liste der Personen, denen die Fischerei
-verboten ist, an alle Instanzen, die Fischereipatente ausstellen.
-2
-
-20
-
-923.1
-Art. 66
-
-Einziehung und Verfall an den Staat
-
-Die Einziehung von Gegenständen, die das Produkt oder Resultat einer
-Straftat sind, die zu dessen Begehung gedient haben oder dazu bestimmt
-waren, sowie der Verfall von Geschenken oder anderen Zuwendungen, die
-dazu dienten oder bestimmt waren, den Täter zu einer strafbaren Handlung
-zu veranlassen oder ihn dafür zu belohnen, sind durch die Bestimmungen
-des Strafgesetzbuches und des kantonalen Einführungsgesetzes zum Strafgesetzbuch geregelt.
-1
-
-Das Departement ordnet die Einziehung und den Verfall an den Staat an,
-wenn die strafbare Handlung in seine Zuständigkeit fällt.
-2
-
-8 Übergangs- und Schlussbestimmungen
-Art. 67
-
-Fischereifonds
-
-Der Fonds dient der Realisierung der Ziele des vorliegenden Gesetzes.
-Dieser Fonds wird geäufnet durch den Ertrag, der Einziehungen, den Verfall
-an den Staat und durch Kompensationsgelder. Er wird vom Finanzdepartement verwaltetund trägt Zinsen. *
-1
-
-Art. 68
-
-Übergangsrecht
-
-Die eingeleiteten Verwaltungs- und Strafverfahren, welche vor Inkrafttreten
-des vorliegenden Gesetzes eröffnet worden sind, werden nach dem alten
-Recht behandelt, wenn es für den Betroffenen günstiger ist.
-1
-
-Vorbehalten bleiben die Rechte von Einzelnen aus einem vor dem 1. Januar 1989 mit einer Gemeinde oder einer Verwaltung abgeschlossenen Pachtvertrag mit einer Gültigkeitsdauer bis zum 1. Januar 1999.
-2
-
-Art. 69
-
-Ausführung
-
-1
-
-Der Staatsrat vollzieht das vorliegende Gesetz.
-
-2
-
-Er erlässt die erforderlichen Ausführungsbestimmungen.
-
-21
-
-923.1
-Art. 70
-
-Änderung
-
-Der Kanton Wallis genehmigt die Abänderung der Artikel 18 und 21 des interkantonalen Konkordates vom 4. Juni 1984 über die Fischerei im Genfersee, wie sie von der interkantonalen Kommission am 9. November 1995 beschlossen wurden.
-1
-
-Art. 71
-
-Aufhebungen
-
-Alle gegenteiligen Bestimmungen zum vorliegenden Gesetz, insbesondere
-das kantonale Fischereigesetz vom 14. Mai 1915, das provisorische Ausführungsreglement vom 20. Oktober 1993 zum Bundesgesetz über die Fischerei vom 21. Juni 1991 sowie das Dekret vom 23. November 1995 betreffend
-die Abänderung des interkantonalen Konkordates über die Fischerei im
-Genfersee vom 4. Juni 1984 sind aufgehoben.
-1
-
-Art. 72
-1
-
-Inkrafttreten
-
-Das vorliegende Gesetz untersteht dem fakultativen Referendum.
-
-Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes nach
-Genehmigung durch die Bundesbehörde.
-2
-
-22
-
-923.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-15.11.1996
-12.03.2014
-10.11.2016
-
-Inkrafttreten
-01.01.1999
-01.01.2015
-01.01.2018
-
-Element
-Erlass
-Art. 67 Abs. 1
-Art. 67 Abs. 1
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-Quelle Publikation
-RO/AGS 1998 f 2, 378 | d 2, 406
-BO/Abl. 15/2014
-BO/Abl. 49/2016, 34/2017
-
-23
-
-923.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 67 Abs. 1
-Art. 67 Abs. 1
-
-24
-
-Beschluss
-15.11.1996
-12.03.2014
-10.11.2016
-
-Inkrafttreten
-01.01.1999
-01.01.2015
-01.01.2018
-
-Änderung
-Erstfassung
-geändert
-geändert
-
-Quelle Publikation
-RO/AGS 1998 f 2, 378 | d 2, 406
-BO/Abl. 15/2014
-BO/Abl. 49/2016, 34/2017
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 15.11.1996 | 01.01.1999 | Erstfassung | RO/AGS 1998 f 2, 378 \| d 2, 406 |
+| Art. 67 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014 |
+| Art. 67 Abs. 1 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 67 Abs. 1 | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
