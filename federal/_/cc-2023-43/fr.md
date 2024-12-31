@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/43"
 title: "Ordonnance du 25 janvier 2023 sur l’instauration d’une réserve d’électricité pour l’hiver (Ordonnance sur une réserve d’hiver, OIRH)"
 short: "OIRH"
 lang: "fr"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/43/20240601/fr/xml/fedlex-data-admin-ch-eli-cc-2023-43-20240601-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/43/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2023-43-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance <br>sur l’instauration d’une réserve d’électricité pour l’
 
 (Ordonnance sur une réserve d’hiver, OIRH)
 
-du 25 janvier 2023 (Etat le 1<sup>er</sup> juin 2024)
+du 25 janvier 2023 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
-vu les art. 9 et 30, al. 2, de la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)[^1],<br>vu les art. 5, al. 4, et 38, al. 2, de la loi du 17 juin 2016 sur l’approvisionnement du pays (LAP)[^2],
+vu les art. 8*a*, al. 7, 9 et 30, al. 2, de la loi du 23 mars 2007 sur l’approvisionnement en électricité (LApEl)[^1],[^2]
 
 arrête:
 
@@ -49,61 +49,100 @@ La présente ordonnance règle:
 
 Les valeurs-clés et les autres aspects comprennent en particulier:
 
-- a.
-  les prescriptions suivantes pour l’appel d’offres:
-  - 1. la quantité d’énergie,
-  - 2. la durée et la période de conservation de la réserve,
-  - 3. d’autres prescriptions de base comme la forme de l’appel d’offres,
-  - 4. d’éventuels plafonds s’appliquant à la rémunération que l’exploitant reçoit pour la conservation;
+- a.[^3] la quantité d’énergie à conserver pour toute la réserve hydroélectrique; elle est fixée comme part en pour cent de la quantité totale d’énergie de toutes les centrales hydroélectriques à accumulation suisses d’une capacité de stockage d’au moins 10 GWh;
+- a<sup>bis</sup>.[^4] la période de conservation de la réserve;
 - b. la répartition de l’énergie, par exemple entre différentes installations de stockage;
 - c. les prescriptions concernant la puissance installée;
 - d. les prescriptions concernant le recours à la réserve et l’indemnisation pour l’énergie prélevée;
-- e. la manière de procéder avec les centrales partenaires et un éventuel regroupement d’offres *(pooling)*;
-- f. les conditions applicables à une peine conventionnelle et les critères pour la fixation de son montant;
+- e.[^5] la manière de procéder avec les centrales partenaires;
+- f.[^6] les prestations de remplacement que les exploitants de centrales doivent fournir en cas de défaillance imprévue de leurs installations;
 - g. les prescriptions en vue d’éviter tout acte de manipulation du marché.
 
 <sup>4</sup> L’ElCom peut faire appel à la société nationale du réseau de transport lors de la fixation des valeurs-clés et des autres aspects.
 
-###### Art. 3 Appel d’offres
+###### Art. 3[^7] Centrales hydroélectriques concernées
 
-<sup>1</sup> La société nationale du réseau de transport procède à l’appel d’offres visant à constituer la réserve hydroélectrique. Elle fixe préalablement les modalités de l’appel d’offres et peut préciser les critères d’aptitude et d’adjudication.
+La réserve hydroélectrique est constituée de centrales hydroélectriques à accumulation d’une capacité de stockage d’au moins 10 GWh qui injectent de l’électricité dans la zone de réglage Suisse.
 
-<sup>2</sup> La participation à la constitution de la réserve est ouverte aux exploitants de centrales hydroélectriques à accumulation qui injectent de l’électricité dans la zone de réglage Suisse.
+###### Art. 3a[^8] Participants à la réserve et volume de l’obligation
 
-<sup>3</sup> La société nationale du réseau de transport procède aux appels d’offres avant le début de l’année hydrologique. Elle adjuge les marchés de telle sorte que la réserve puisse être constituée au meilleur coût et conformément aux besoins.
+<sup>1</sup>
 
-<sup>4</sup>
+Les acteurs suivants (participants à la réserve) sont obligés de participer à la réserve hydroélectrique:
 
-L’ElCom peut ordonner des appels d’offres supplémentaires pour:
+- a. pour les centrales qui ne sont pas organisées en centrales partenaires: les exploitants;
+- b. pour les centrales qui sont organisées en centrales partenaires: les partenaires à hauteur de la part qu’ils conservent dans la centrale partenaire.
 
-- a. constituer la réserve présentant la quantité d’énergie nécessaire, si un premier appel d’offres n’a pas permis de constituer une réserve suffisante;
-- b. accroître la réserve et ainsi augmenter l’énergie conservée;
-- c. assurer la disponibilité de la puissance.
+<sup>2</sup> La situation au 30 avril de chaque année est déterminante pour l’obligation de participer. Pour ce qui est des centrales transfrontalières, seule la partie attribuée à la Suisse par un traité international est concernée. La teneur énergétique d’un lac d’accumulation est déterminée en fonction de la cascade de production totale d’un complexe de centrales relié sur le plan hydraulique et optimisé conjointement.
 
-<sup>5</sup> Elle peut exclure les offres prévoyant des rémunérations pour la conservation inappropriées et interrompre un appel d’offres.
+<sup>3</sup> Les participants à la réserve conservent, dans leur centrale hydroélectrique à accumulation, une part correspondant à celle de la quantité totale d’énergie à conserver conformément aux valeurs-clés de l’ElCom. Si nécessaire, l’ElCom peut adapter ultérieurement la quantité totale d’énergie à conserver et ainsi adapter proportionnellement la part de tous les participants à la réserve.
 
-###### Art. 4[^3]
+<sup>4</sup> Elle peut en outre obliger à titre exceptionnel les participants à la réserve à une mise en réserve de puissance si le maintien de l’approvisionnement en électricité l’exige impérativement.
 
-###### Art. 5 Contrat avec des exploitants de centrales hydroélectriques
+<sup>5</sup> Elle rend une décision si l’obligation de participer à la réserve ou le volume sont contestés.
 
-<sup>1</sup> La société nationale du réseau de transport conclut avec chaque exploitant prenant part à la réserve hydroélectrique un contrat portant sur la participation. Les contrats sont uniformes.
+###### Art. 4[^9] Répartition entre les différents lacs d’accumulation et échange de quantités d’énergie à conserver
+
+<sup>1</sup> Les participants à la réserve peuvent, en observant les valeurs-clés mentionnées à l’art. 2, répartir la quantité d’énergie à conserver entre leurs centrales hydroélectriques à accumulation, y compris entre des installations qui s’y prêtent d’une capacité inférieure à 10 GWh.
+
+<sup>2</sup> Ils peuvent, en observant les valeurs-clés mentionnées à l’art. 2, conclure un accord avec d’autres participants à la réserve afin d’échanger leur quantité d’énergie à conserver. Les participants à la réserve initiaux restent responsables de la conservation.
+
+<sup>3</sup> Les répartitions et les échanges prévus doivent être soumis à l’ElCom pour autorisation. L’ElCom peut exiger les justificatifs concernant les accords d’échange.
+
+###### Art. 5[^10] Contrat portant sur la participation à la réserve hydroélectrique
+
+<sup>1</sup> La société nationale du réseau de transport conclut avec chaque participant à la réserve un contrat portant sur la participation à la réserve hydroélectrique. Les contrats doivent être uniformes.
 
 <sup>2</sup>
 
-Sur la base de l’appel d’offres, le contrat fixe en particulier:
+Le contrat comprend au moins les points suivants:
 
-- a. la quantité d’énergie avec laquelle l’exploitant participe à la réserve hydroélectrique;
-- b. la durée et la période de conservation;
-- c. la rémunération que l’exploitant reçoit pour la conservation;
-- d. les conditions du recours à la réserve;
-- e.
-  les détails des obligations ci-après, que l’exploitant doit remplir à l’égard de la société nationale du réseau de transport:
-  - 1. les renseignements et les documents qu’il doit lui transmettre (art. 24, al. 1),
-  - 2. la notification de la puissance et de l’énergie dont il dispose (art. 18, al. 2);
-- f. la renonciation, dans une large mesure, aux travaux de révision pendant la durée de la conservation;
-- g. une peine conventionnelle conforme aux prescriptions de l’ElCom (art. 2, al. 3, let. f).
+- a.
+  les prescriptions de l’ElCom concernant:
+  - 1. la quantité d’énergie à conserver par le participant à la réserve,
+  - 2. la période de conservation de la réserve,
+  - 3. l’indemnité forfaitaire;
+- b. les conditions du recours à la réserve;
+- c. les conditions dans lesquelles des travaux de révision sont possibles et l’obligation d’annoncer les travaux de révision à l’ElCom;
+- d.
+  les détails concernant les obligations ci-après à l’égard de la société nationale du réseau de transport:
+  - 1. les renseignements et les documents qui doivent lui être transmis conformément à l’art. 24, al. 1,
+  - 2. la notification de la puissance et de l’énergie disponibles, conformément à l’art. 18, al. 2.
 
-<sup>3</sup> Si le DETEC oblige un exploitant à participer à la réserve hydroélectrique, la teneur uniforme du contrat portant sur la participation fait partie intégrante des obligations lui incombant.
+<sup>3</sup> Si le participant à la réserve a confié la conduite de l’exploitation à une entreprise partenaire, la société nationale du réseau de transport peut conclure le contrat avec cette entreprise partenaire. Dans tous les cas, il incombe à cette entreprise partenaire chargée de conduire l’exploitation de régler les modalités de conservation de la réserve.
+
+<sup>4</sup> Si la quantité d’énergie à conserver ou la période de conservation changent, il est possible de modifier ou de résilier de manière anticipée les contrats pluriannuels.
+
+<sup>5</sup> Si la participation repose sur une décision de l’ElCom (art. 3, al. 5), la teneur uniforme du contrat obtient une valeur contraignante.
+
+###### Art. 5a[^11] Indemnité forfaitaire et rémunération pour la mise en réserve de puissance
+
+<sup>1</sup>
+
+Les participants à la réserve reçoivent:
+
+- a. pour la conservation d’énergie: une indemnité forfaitaire;
+- b. pour une éventuelle mise en réserve de puissance (art. 3, al. 4): une rémunération modérée.
+
+<sup>2</sup> L’ElCom calcule et publie chaque année le taux pour l’indemnité forfaitaire par GWh d’énergie conservée. La différence de prix moyenne entre le premier et le deuxième trimestre de l’année, au cours duquel la période de conservation prend fin, sert de valeur de base pour ce taux. La valeur de base est multipliée par le facteur 1,3.
+
+<sup>3</sup> L’ElCom utilise comme base de données pour la valeur de base les prix de règlement publiés des contrats trimestriels de base sur le marché à terme Suisse pendant la période de 30 jours calendaires précédant la publication des valeurs-clés. Si un nombre insuffisant de prix de règlement sont publiés pour l’année considérée, elle emploie une méthode de substitution adéquate. Pour ce faire, elle peut notamment utiliser une autre période, les informations de prix historiques ou les données du marché à terme des pays voisins.
+
+<sup>4</sup> En cas d’augmentation de la quantité d’énergie à conserver (art. 3, al. 3), l’indemnité forfaitaire est calculée de la même manière. Pour déterminer la valeur de base pour la conservation supplémentaire, la période de 30 jours calendaires précédant l’annonce des valeurs-clés adaptées est employée.
+
+<sup>5</sup> L’ElCom définit en fonction de la situation le montant de la rémunération pour une mise en réserve de puissance ordonnée ultérieurement. Elle prend en compte la situation exceptionnelle concrète.
+
+###### Art. 5b[^12] Sanction administrative et remboursement de bénéfices
+
+<sup>1</sup> Un participant à la réserve qui ne procède pas ou pas totalement à la conservation de l’énergie ou à la mise en réserve de puissance se verra infliger une sanction administrative par l’ElCom, qui, selon la gravité du manquement, représente jusqu’à 10 % du chiffre d’affaires annuel.
+
+<sup>2</sup> Si un participant à la réserve réalise en outre des bénéfices sur le marché grâce à l’énergie ou à la puissance non conservée, il doit les rembourser à la société nationale du réseau de transport.
+
+<sup>3</sup> L’ElCom peut renoncer à toute poursuite pouvant entraîner une sanction administrative s’il s’agit d’un premier manquement excusable et minime.
+
+<sup>4</sup> La société nationale du réseau de transport est tenue d’annoncer à l’ElCom les cas de suspicion de manquements à l’obligation de conservation.
+
+<sup>5</sup> La procédure doit être ouverte dans les trois années suivant le manquement.
 
 # Section 3 Réserve complémentaire
 
@@ -127,7 +166,7 @@ En concertation avec l’ElCom, le DETEC peut:
 
 - a. fixer une puissance supérieure à 1000 MW s’il est à prévoir que les besoins augmenteront;
 - b. préciser dans quel ordre de priorité et pour quel volume d’énergie les installations visées à l’al. 2 sont à inclure dans la réserve complémentaire;
-- c.[^4] ordonner à la société nationale du réseau de transport de procéder à des appels d’offres pour des groupes électrogènes de secours et des installations CCF (art. 14, al. 2).
+- c.[^13] ordonner à la société nationale du réseau de transport de procéder à des appels d’offres pour des groupes électrogènes de secours et des installations CCF (art. 14, al. 2).
 
 <sup>4</sup> La participation à la réserve complémentaire dure jusqu’au 31 mai 2026 au plus tard. Une éventuelle durée de participation plus longue régie par une réglementation succédant à la présente ordonnance est réservée.
 
@@ -152,11 +191,15 @@ Les exploitants d’installations CCF peuvent participer à la réserve uniqueme
 
 <sup>4</sup> Les émissions de CO<sub>2</sub> générées lors de la production d’électricité destinée à la réserve complémentaire par les groupes électrogènes de secours ou les installations CCF avec lesquels les exploitants ne participent pas au système d’échange de quotas d’émission doivent être compensées intégralement via la remise d’attestations nationales ou internationales.
 
+<sup>5</sup> Les gestionnaires de réseau de distribution, les groupes-bilan et les fournisseurs d’électricité sont tenus, dans le cadre de leurs activités usuelles, de participer au déroulement d’un recours aux groupes électrogènes de secours ou aux installations CCF, en préparant et en fournissant notamment les données nécessaires.[^14]
+
+<sup>6</sup> Si la mise à disposition des données entraîne pour eux des coûts supplémentaires non couverts qui sont élevés, ils peuvent les facturer aux agrégateurs. L’OFEN examine les coûts supplémentaires facturés et augmente le forfait pour prestations de l’agrégateur du même montant.[^15]
+
 ###### Art. 8 Constitution et extension de la réserve complémentaire avec des centrales de réserve
 
 <sup>1</sup> La réserve complémentaire est constituée avec les exploitants de centrales de réserve avec lesquels le DETEC s’est accordé en vue d’une participation à la réserve et d’une mise en service à partir du 15 février 2023.
 
-<sup>2</sup> Afin que la puissance visée à l’art. 6, al. 1, soit atteinte, l’OFEN peut procéder à des appels d’offres en vue d’inclure dans la réserve complémentaire d’autres exploitants de centrales de réserve existantes. Il peut en plus procéder à des appels d’offres pour de nouvelles centrales de réserve afin de pouvoir par la suite inclure au besoin leurs exploitants dans la réserve complémentaire.[^5]
+<sup>2</sup> Afin que la puissance visée à l’art. 6, al. 1, soit atteinte, l’OFEN peut procéder à des appels d’offres en vue d’inclure dans la réserve complémentaire d’autres exploitants de centrales de réserve existantes. Il peut en plus procéder à des appels d’offres pour de nouvelles centrales de réserve afin de pouvoir par la suite inclure au besoin leurs exploitants dans la réserve complémentaire.[^16]
 
 <sup>3</sup>
 
@@ -166,11 +209,11 @@ Les critères suivants sont notamment pris en compte pour l’adjudication:
 - b. le laps de temps nécessaire pour adapter et mettre en service une installation;
 - c. d’autres critères tels que la qualité technique, la possibilité d’octroi d’une autorisation, l’impact sur l’environnement, le site retenu et le raccordement au réseau du projet ainsi que la possibilité d’exploiter l’installation avec des agents énergétiques renouvelables.
 
-<sup>4</sup> L’OFEN peut exclure les offres prévoyant des rémunérations pour la disponibilité inappropriées et interrompre un appel d’offres.[^6]
+<sup>4</sup> L’OFEN peut exclure les offres prévoyant des rémunérations pour la disponibilité inappropriées et interrompre un appel d’offres.[^17]
 
-<sup>5</sup> Si une nouvelle centrale de réserve ne peut être incluse dans la réserve faute de base légale, il est alloué aux responsables de projet qui avaient obtenu l’adjudication une compensation destinée à couvrir les coûts qui ont été nécessaires pour l’élaboration du projet et la fourniture des prestations préalables. L’OFEN statue sur demande. Si les prestations préalables et les travaux d’élaboration du projet gardent à moyen terme une valeur pour les responsables de projet malgré la non-inclusion de la centrale dans la réserve, il en est tenu compte de manière appropriée lors de la compensation des coûts.[^7]
+<sup>5</sup> Si une nouvelle centrale de réserve ne peut être incluse dans la réserve faute de base légale, il est alloué aux responsables de projet qui avaient obtenu l’adjudication une compensation destinée à couvrir les coûts qui ont été nécessaires pour l’élaboration du projet et la fourniture des prestations préalables. L’OFEN statue sur demande. Si les prestations préalables et les travaux d’élaboration du projet gardent à moyen terme une valeur pour les responsables de projet malgré la non-inclusion de la centrale dans la réserve, il en est tenu compte de manière appropriée lors de la compensation des coûts.[^18]
 
-###### Art. 9[^8]
+###### Art. 9[^19]
 
 ###### Art. 10 Contrat avec des exploitants de centrales de réserve et rémunération pour la disponibilité
 
@@ -185,13 +228,14 @@ Le contrat doit en particulier préciser:
 - c. la rémunération pour la disponibilité et l’indemnisation en cas de recours à la réserve versées à l’exploitant;
 - d. des tests périodiques de fonctionnement et des périodes dédiées à la révision et à l’entretien;
 - e. les modalités opérationnelles en cas d’utilisation pour la réserve, telles que la gestion du programme prévisionnel;
-- f. les contenus figurant à l’art. 5, al. 2, let. d, e et g.
+- f.[^20] les contenus figurant à l’art. 5, al. 2, let. b et d;
+- g.[^21] une peine conventionnelle en cas de manquement à l’obligation de constituer une réserve.
 
 <sup>3</sup> Si le DETEC oblige un exploitant à participer à la réserve complémentaire, il décide si nécessaire les contenus du contrat.
 
 <sup>4</sup> La rémunération pour la disponibilité sert à couvrir les coûts d’exploitation fixes tels que la disponibilité de l’installation, l’achat et le stockage des agents énergétiques, les coûts de personnel et les coûts de raccordement au réseau, ceci indépendamment de l’utilisation de l’installation. Le montant de la rémunération doit être approprié.
 
-<sup>5</sup> La rémunération pour la disponibilité est réduite *pro rata temporis* si un exploitant utilise la centrale de réserve pour ses propres besoins d’exploitation (art. 11, al. 2<sup>bis</sup>).[^9]
+<sup>5</sup> La rémunération pour la disponibilité est réduite *pro rata temporis* si un exploitant utilise la centrale de réserve pour ses propres besoins d’exploitation (art. 11, al. 2<sup>bis</sup>).[^22]
 
 ###### Art. 11 Restrictions d’exploitation et exigences opérationnelles concernant les centrales de réserve
 
@@ -202,11 +246,11 @@ Le contrat doit en particulier préciser:
 En dehors de la période de disponibilité, les exploitants sont autorisés à fournir des services-système avec les centrales de réserve à condition de respecter les valeurs limites d’émission et les prescriptions cantonales. La période de disponibilité dure du 1<sup>er</sup> décembre au 31 mai, sous réserve:
 
 - a. d’une durée plus courte fixée par l’ElCom pour l’hiver concerné;
-- b. d’une durée différente si une telle durée avait été convenue avant le début de la réserve complémentaire dans l’accord visé à l’art. 8, al. 1.[^10]
+- b. d’une durée différente si une telle durée avait été convenue avant le début de la réserve complémentaire dans l’accord visé à l’art. 8, al. 1.[^23]
 
-<sup>2bis</sup> L’exploitant peut utiliser une centrale de réserve intégrée à une entreprise pour ses propres besoins d’exploitation, durant la période de disponibilité et en dehors de celle-ci, même en cas de pénurie grave, à condition de respecter les valeurs limites d’émission et les prescriptions cantonales.[^11]
+<sup>2bis</sup> L’exploitant peut utiliser une centrale de réserve intégrée à une entreprise pour ses propres besoins d’exploitation, durant la période de disponibilité et en dehors de celle-ci, même en cas de pénurie grave, à condition de respecter les valeurs limites d’émission et les prescriptions cantonales.[^24]
 
-<sup>2ter</sup> Sont réservées les prescriptions dérogatoires fondées sur la LAP.[^12]
+<sup>2ter</sup> Sont réservées les prescriptions dérogatoires fondées sur la loi du 17 juin 2016 sur l’approvisionnement du pays (LAP)[^25].[^26]
 
 <sup>3</sup>
 
@@ -223,7 +267,7 @@ L’OFEN peut, en accord avec l’ElCom, fixer d’autres exigences techniques g
 
 L’OFEN peut fixer un tarif fondé sur les coûts dans les cas où les tarifs pour l’utilisation des installations de transport par conduites alimentant les centrales en agents énergétiques ne sont pas équitables.
 
-###### Art. 13[^13]
+###### Art. 13[^27]
 
 ###### Art. 14 Constitution et extension de la réserve complémentaire avec des groupes électrogènes de secours et des installations CCF
 
@@ -231,15 +275,15 @@ L’OFEN peut fixer un tarif fondé sur les coûts dans les cas où les tarifs p
 
 <sup>2</sup> Afin que la puissance fixée à l’art. 6, al. 1, soit atteinte, d’autres exploitants de groupes électrogènes de secours, et à partir du 1<sup>er</sup> janvier 2024, des exploitants d’installations CCF peuvent être inclus dans la réserve complémentaire. La société nationale du réseau de transport procède aux appels d’offres à cet effet.
 
-<sup>3</sup> ... [^14]
+<sup>3</sup> … [^28]
 
 <sup>4</sup> Une obligation n’est pas possible pour les groupes électrogènes de secours faisant partie d’infrastructures militaires ou d’autres infrastructures critiques.
 
 ###### Art. 15 Contrat avec des agrégateurs et des exploitants de groupes électrogènes de secours ou d’installations CCF
 
-<sup>1</sup> La société nationale du réseau de transport conclut avec chaque agrégateur un contrat définissant les modalités d’une mise à disposition groupée de groupes électrogènes de secours ou d’installations CCF pour la réserve complémentaire. Pour les installations CCF présentant une puissance égale ou supérieure à 5 MW, elle conclut directement un contrat avec les exploitants concernés.
+<sup>1</sup> La société nationale du réseau de transport conclut avec chaque agrégateur un contrat définissant les modalités d’une mise à disposition groupée de groupes électrogènes de secours ou d’installations CCF pour la réserve complémentaire. Pour les installations CCF présentant une puissance égale ou supérieure à 5 MW, elle conclut directement un contrat avec les exploitants concernés pour autant que ces installations remplissent les exigences techniques de la société nationale du réseau de transport.[^29]
 
-<sup>2</sup> Les agrégateurs reçoivent un forfait pour prestations composé d’une contribution unique pour le regroupement et d’un forfait par installation et par hiver.
+<sup>2</sup> Les agrégateurs reçoivent un forfait pour prestations composé d’une contribution unique pour le regroupement et d’un forfait par installation et par hiver. Le forfait comprend également les coûts supplémentaires non couverts visés à l’art. 7, al. 6.[^30]
 
 <sup>3</sup> Les agrégateurs concluent un contrat avec les exploitants de groupes électrogènes de secours ou d’installations CCF afin d’assurer une utilisation sans faille des installations concernées pour la réserve.
 
@@ -251,16 +295,16 @@ L’OFEN peut fixer un tarif fondé sur les coûts dans les cas où les tarifs p
 
 ###### Art. 16 Conditions-cadres et rémunération pour la disponibilité versée aux exploitants de groupes électrogènes de secours ou d’installations CCF
 
-<sup>1</sup> Durant la période de disponibilité, les groupes électrogènes de secours et les installations CCF doivent pouvoir en tout temps être fonctionnels (art. 17, al. 3) pour la réserve complémentaire. La période de disponibilité dure du 15 février au 30 avril.[^15]
+<sup>1</sup> Durant la période de disponibilité, les groupes électrogènes de secours et les installations CCF doivent pouvoir en tout temps être fonctionnels (art. 17, al. 3) pour la réserve complémentaire. La période de disponibilité dure du 15 février au 30 avril.[^31]
 
 <sup>2</sup>
 
-Sous réserve de prescriptions dérogatoires fondées sur la LAP, une utilisation par les exploitants en dehors de la réserve durant la période de disponibilité est possible:[^16]
+Sous réserve de prescriptions dérogatoires fondées sur la LAP[^32], une utilisation par les exploitants en dehors de la réserve durant la période de disponibilité est possible:[^33]
 
-- a.[^17] pour les propres besoins d’exploitation en cas soit d’effondrement du réseau, soit de pénurie grave, à condition que les valeurs limites d’émission et les prescriptions cantonales soient respectées;
+- a.[^34] pour les propres besoins d’exploitation en cas soit d’effondrement du réseau, soit de pénurie grave, à condition que les valeurs limites d’émission et les prescriptions cantonales soient respectées;
 - b. pour la mise à disposition de services-système, dans la mesure où cela ne compromet pas la disponibilité en cas de recours à la réserve; la société nationale du réseau de transport fixe les conditions à cet effet.
 
-<sup>3</sup> La rémunération pour la disponibilité versée aux exploitants sert à couvrir leurs coûts d’exploitation fixes, tels que la disponibilité des groupes électrogènes de secours ou des installations CCF et les investissements nécessaires à cet effet au niveau des installations, indépendamment de leur utilisation. Cette rémunération est réduite *pro rata temporis* si l’exploitant utilise le groupe électrogène de secours ou l’installation CCF pour ses propres besoins d’exploitation. En cas de regroupement via un agrégateur, les exploitants reçoivent la rémunération sous forme de forfait.[^18]
+<sup>3</sup> La rémunération pour la disponibilité versée aux exploitants sert à couvrir leurs coûts d’exploitation fixes, tels que la disponibilité des groupes électrogènes de secours ou des installations CCF et les investissements nécessaires à cet effet au niveau des installations, indépendamment de leur utilisation. Cette rémunération est réduite *pro rata temporis* si l’exploitant utilise le groupe électrogène de secours ou l’installation CCF pour ses propres besoins d’exploitation. En cas de regroupement via un agrégateur, les exploitants reçoivent la rémunération sous forme de forfait.[^35]
 
 <sup>4</sup> L’OFEN peut, par analogie à l’art. 11, al. 3, fixer des exigences techniques générales pour l’exploitation des installations.
 
@@ -317,7 +361,7 @@ Dans le cas d’une absence d’équilibre du marché, la société nationale du
 
 ###### Art. 20 Indemnisation en cas de recours à la réserve
 
-<sup>1</sup> En cas de recours à la réserve, les exploitants reçoivent une indemnisation de la part de la société nationale du réseau de transport.[^19]
+<sup>1</sup> En cas de recours à la réserve, les exploitants reçoivent une indemnisation de la part de la société nationale du réseau de transport.[^36]
 
 <sup>2</sup> Pour la réserve hydroélectrique, la société nationale du réseau de transport détermine le montant de l’indemnisation conformément aux prescriptions de l’ElCom (art. 2, al. 3, let. d).
 
@@ -335,7 +379,7 @@ Pour les centrales de réserve, l’indemnisation couvre:
 
 <sup>5</sup> Pour les groupes électrogènes de secours et les installations CCF, l’indemnisation en cas de recours à la réserve couvre les coûts d’exploitation occasionnés par le recours à la réserve, tels que les coûts liés aux agents énergétiques, aux droits d’émission ou aux attestations nationales ou internationales, à la taxe sur le CO<sub>2</sub> ainsi qu’à d’autres moyens nécessaires à l’exploitation. L’al. 4 s’applique par analogie.
 
-<sup>6</sup> La taxe sur le CO<sub>2</sub> n’est remboursée que dans la mesure où l’exploitant ne peut pas faire valoir de droit au remboursement en vertu de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^20]. La même règle s’applique à l’impôt sur les huiles minérales régi par la loi du 21 juin 1996 sur l’imposition des huiles minérales[^21].
+<sup>6</sup> La taxe sur le CO<sub>2</sub> n’est remboursée que dans la mesure où l’exploitant ne peut pas faire valoir de droit au remboursement en vertu de la loi du 23 décembre 2011 sur le CO<sub>2</sub>[^37]. La même règle s’applique à l’impôt sur les huiles minérales régi par la loi du 21 juin 1996 sur l’imposition des huiles minérales[^38].
 
 ###### Art. 21 Supplément en cas de recours à la réserve et revente de l’énergie
 
@@ -353,33 +397,43 @@ Pour les centrales de réserve, l’indemnisation couvre:
 
 Les coûts de la réserve d’électricité se composent des éléments suivants:
 
-- a. la rémunération pour la conservation versée aux exploitants de la réserve hydroélectrique;
+- a.[^39] l’indemnité forfaitaire pour la conservation d’énergie et la rémunération pour une éventuelle mise en réserve de puissance ordonnée ultérieurement versées aux participants à la réserve hydroélectrique;
 - b. la rémunération pour la disponibilité versée aux exploitants des centrales de réserve, des groupes électrogènes de secours ou des installations CCF participant à la réserve complémentaire;
 - c. l’indemnisation pour l’énergie prélevée versée aux exploitants concernés;
 - d. le forfait pour prestations versé aux agrégateurs;
-- e.[^22] la part des coûts de l’énergie d’ajustement pour laquelle la Confédération a convenu d’une prise en charge avec les exploitants ou les agrégateurs;
-- f.[^23] les coûts nécessaires occasionnés par la réserve complémentaire pour lesquels la Confédération a convenu d’une prise en charge avec des tiers;
-- g.[^24] la compensation des coûts visée à l’art. 8, al. 5.
+- e.[^40] la part des coûts de l’énergie d’ajustement pour laquelle la Confédération a convenu d’une prise en charge avec les exploitants ou les agrégateurs;
+- f.[^41] les coûts nécessaires occasionnés par la réserve complémentaire pour lesquels la Confédération a convenu d’une prise en charge avec des tiers;
+- g.[^42] la compensation des coûts visée à l’art. 8, al. 5.
 
 <sup>2</sup>
 
-Le financement de ces coûts est assuré par:
+Le financement des coûts visés à l’al. 1 est effectué:[^43]
 
-- a. une partie de la rémunération pour l’utilisation du réseau de transport, de manière analogue aux services-système (art. 15, al. 2, let. a, LApEl), celle-ci devant être indiquée en tant que poste distinct dans la facturation;
+- a.[^44] comme faisant partie de la rémunération versée pour l’utilisation du réseau de transport (art. 15, al. 2, let. a, LApEl); cette partie de la rémunération versée pour l’utilisation du réseau doit être facturée comme poste distinct en même temps que les coûts spécifiques visés à l’art. 15*a* LApEl;
 - b.
-  les recettes issues:
+  par les recettes issues:
   - 1. des paiements effectués par les groupes-bilan conformément à l’art. 21, al. 1,
-  - 2. des peines conventionnelles prévues de l’art. 5, al. 2, let. g, 10, al. 2, let. f, ou 15, al. 4.
+  - 1<sup>bis</sup>.[^45] des sanctions administratives et des remboursements de bénéfices prévus à l’art. 5*b*,
+  - 2.[^46] des peines conventionnelles prévues à l’art. 10, al. 2, let. g, ou à l’art. 15, al. 4,
+  - 3.[^47] des remboursements fixés dans les contrats avec les exploitants de réserves.
 
-<sup>3</sup> La société nationale du réseau de transport tient une rubrique comptable spécifique pour les ressources visées à l’al. 2. Elle effectue les paiements aux participants à la réserve, aux agrégateurs et à d’autres acteurs liés à la réserve d’électricité. Elle effectue également les paiements sur instruction et pour le compte de l’OFEN lorsque la Confédération est débiteur en vertu d’un contrat ou de la présente ordonnance.[^25]
+<sup>3</sup> La société nationale du réseau de transport tient une rubrique comptable spécifique pour les ressources visées à l’al. 2.[^48]
 
-<sup>4</sup> Les coûts d’exécution, en particulier ceux de la société nationale du réseau de transport, y compris les travaux de préparation, sont également financés par les recettes visées à l’al. 2. Ils sont calculés jusqu’à la fin de l’exercice 2023 sur la base des coûts effectifs.[^26]
+<sup>4</sup> Les coûts d’exécution, en particulier ceux de la société nationale du réseau de transport, y compris les travaux de préparation, sont également financés par les recettes visées à l’al. 2. Ils sont calculés jusqu’à la fin de l’exercice 2023 sur la base des coûts effectifs.[^49]
 
-<sup>5</sup> À partir de l’exercice 2024, l’art. 15 LApEl s’applique par analogie aux coûts de la réserve d’électricité imputables et l’art. 18*a*, al. 3, de l’ordonnance du 14 mars 2008 sur l’approvisionnement en électricité (OApEl)[^27] s’applique par analogie aux différences de couverture. À partir de l’exercice 2024, la rémunération pour les valeurs patrimoniales nécessaires à la réserve d’électricité s’effectue avec le taux de rendement des fonds étrangers visé à l’annexe 1 de l’OApEl.
+<sup>5</sup> À partir de l’exercice 2024, l’art. 15 LApEl s’applique par analogie aux coûts de la réserve d’électricité imputables et l’art. 18*a*, al. 3, de l’ordonnance du 14 mars 2008 sur l’approvisionnement en électricité (OApEl)[^50] s’applique par analogie aux différences de couverture. À partir de l’exercice 2024, la rémunération pour les valeurs patrimoniales nécessaires à la réserve d’électricité s’effectue avec le taux de rendement des fonds étrangers visé à l’annexe 1 de l’OApEl.
 
-<sup>6</sup> Si, sans faute de sa part, la société nationale du réseau de transport doit supporter pour la réserve d’électricité des coûts de financement effectifs qui ne sont pas entièrement imputables en vertu de l’al. 5, l’ElCom peut, sur demande, déclarer que les coûts non couverts sont imputables et ainsi les compenser. Le financement est assuré de façon analogue à l’al. 4.[^28]
+<sup>6</sup> Si, sans faute de sa part, la société nationale du réseau de transport doit supporter pour la réserve d’électricité des coûts de financement effectifs qui ne sont pas entièrement imputables en vertu de l’al. 5, l’ElCom peut, sur demande, déclarer que les coûts non couverts sont imputables et ainsi les compenser. Le financement est assuré de façon analogue à l’al. 4.[^51]
 
-<sup>7</sup> Lorsqu’elle prend une décision au sens de l’al. 6, l’ElCom veille à ce que les coûts de financement que la société nationale du réseau de transport attribue à la réserve d’électricité correspondent effectivement à la part de celle-ci et soient globalement appropriés. Elle tient également compte dans l’évaluation de la rémunération selon l’al. 5 si celle-ci a été supérieure aux coûts de financement effectifs au cours des années précédentes.[^29]
+<sup>7</sup> Lorsqu’elle prend une décision au sens de l’al. 6, l’ElCom veille à ce que les coûts de financement que la société nationale du réseau de transport attribue à la réserve d’électricité correspondent effectivement à la part de celle-ci et soient globalement appropriés. Elle tient également compte dans l’évaluation de la rémunération selon l’al. 5 si celle-ci a été supérieure aux coûts de financement effectifs au cours des années précédentes.[^52]
+
+###### Art. 22a[^53] Exécution du paiement aux participants à la réserve, aux agrégateurs et à d’autres acteurs
+
+<sup>1</sup> Pour les contrats conclus par la société nationale du réseau de transport, cette dernière exécute les paiements destinés aux participants à la réserve, aux agrégateurs et aux autres acteurs liés à la réserve d’électricité.
+
+<sup>2</sup> Pour les contrats conclus par la Confédération, l’OFEN exécute les paiements. La société nationale du réseau de transport lui rembourse les coûts au moyen des ressources visées à l’art. 22, al. 2.
+
+<sup>3</sup> L’OFEN peut charger la société nationale du réseau de transport d’exécuter les paiements à sa place. L’OFEN et la société nationale du réseau de transport règlent les modalités dans un contrat.
 
 ###### Art. 23 Remboursements à la Confédération
 
@@ -397,7 +451,7 @@ Le financement de ces coûts est assuré par:
 
 <sup>2</sup> En cas de recours à la réserve, l’ElCom peut exiger de la part des groupes-bilan impliqués qu’ils divulguent leurs opérations de négoce liées à ce recours. Elle peut aussi exiger que d’autres négociants ou acteurs du marché divulguent les opérations réalisées en aval.
 
-<sup>3</sup> Les participants à la réserve déclarent dans les meilleurs délais à l’autorité cantonale chargée de la protection de l’air les installations avec lesquelles ils se sont engagés à participer à la réserve complémentaire.[^30]
+<sup>3</sup> Les participants à la réserve déclarent dans les meilleurs délais à l’autorité cantonale chargée de la protection de l’air les installations avec lesquelles ils se sont engagés à participer à la réserve complémentaire.[^54]
 
 ###### Art. 25 Surveillance et mesures de la part de l’ElCom
 
@@ -407,7 +461,7 @@ Le financement de ces coûts est assuré par:
 
 <sup>3</sup> L’ElCom surveille la situation d’approvisionnement et soutient la société nationale du réseau de transport dans l’observation de l’évolution des stocks d’énergie dans les différentes parties de la réserve.
 
-<sup>4</sup> Lorsqu’un possible recours à la réserve d’électricité se profile, elle informe l’Office fédéral pour l’approvisionnement économique du pays et les cantons pour permettre une coordination avec les mesures relevant de la LAP et les mesures cantonales.
+<sup>4</sup> Lorsqu’un possible recours à la réserve d’électricité se profile, elle informe l’Office fédéral pour l’approvisionnement économique du pays et les cantons pour permettre une coordination avec les mesures relevant de la LAP[^55] et les mesures cantonales.
 
 <sup>5</sup> S’il est à prévoir que la réserve hydroélectrique ne sera plus nécessaire durant la période pour laquelle elle a été constituée, l’ElCom ordonne sa dissolution anticipée.
 
@@ -417,16 +471,7 @@ L’ElCom procède à des analyses régulières portant sur la pertinence de la 
 
 # Section 6 Dispositions pénales et dispositions finales
 
-###### Art. 27 Dispositions pénales
-
-<sup>1</sup>
-
-Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
-
-- a. revend avec un bénéfice ou vend à l’étranger de l’énergie provenant d’un recours à la réserve, directement ou dans le cadre d’opérations réalisées en aval (art. 21, al. 2);
-- b. en lien avec la réserve d’électricité, fournit à l’ElCom ou à la société nationale du réseau de transport des documents comportant des indications erronées, donne des renseignements erronés ou refuse de donner des renseignements (art. 24, al. 1).
-
-<sup>2</sup> La poursuite pénale est régie par l’art. 29, al. 3, LApEl.
+###### Art. 27[^56]
 
 ###### Art. 28 Abrogation et modification d’autres actes
 
@@ -454,43 +499,69 @@ Annexe
 
 I
 
-L’ordonnance du 7 septembre 2022 sur l’instauration d’une réserve hydroélectrique[^31] est abrogée.
+L’ordonnance du 7 septembre 2022 sur l’instauration d’une réserve hydroélectrique[^57] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^32]
+…[^58]
 
 [^1]: RS 734.7
-[^2]: RS 531
-[^3]: En vigueur jusqu’au 31 mai 2024 (voir art. 30, al. 3).
-[^4]: Introduite par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^7]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^8]: En vigueur jusqu’au 31 mai 2024 (voir art. 30, al. 3).
-[^9]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^11]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^12]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^13]: Abrogé par le ch. I de l’O du 22 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 834).
-[^14]: En vigueur jusqu’au 31 mai 2024 (voir art. 30, al. 3).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^4]: Introduite par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^8]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^11]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^12]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^13]: Introduite par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^14]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^15]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^19]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^20]: RS 641.71
-[^21]: RS 641.61
-[^22]: Introduite par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^23]: Introduite par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^24]: Introduite par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^27]: RS 734.71
-[^28]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^29]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^30]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
-[^31]: [RO 2022 514]
-[^32]: Les mod. peuvent être consultées au RO 2023 43.
+[^18]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^19]: En vigueur jusqu’au 31 mai 2024 (voir art. 30, al. 3).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^21]: Introduite par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^22]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^24]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^25]: RS 531
+[^26]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^27]: Abrogé par le ch. I de l’O du 22 déc. 2023, avec effet au 1er fév. 2024 (RO 2023 834).
+[^28]: En vigueur jusqu’au 31 mai 2024 (voir art. 30, al. 3).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^32]: RS 531
+[^33]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^37]: RS 641.71
+[^38]: RS 641.61
+[^39]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^40]: Introduite par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^41]: Introduite par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^42]: Introduite par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^45]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^47]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^50]: RS 734.71
+[^51]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^52]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^53]: Introduit par le ch. I de l’O du 20 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 693).
+[^54]: Introduit par le ch. I de l’O du 22 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 834).
+[^55]: RS 531
+[^56]: Abrogé par le ch. I de l’O du 20 nov. 2024, avec effet au 1er janv. 2025 (RO 2024 693).
+[^57]: [RO 2022 514]
+[^58]: Les mod. peuvent être consultées au RO 2023 43.

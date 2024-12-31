@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/43"
 title: "Verordnung vom 25. Januar 2023 über die Errichtung einer Stromreserve für den Winter (Winterreserveverordnung, WResV)"
 short: "WResV"
 lang: "de"
-version: "2024-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/43/20240601/de/xml/fedlex-data-admin-ch-eli-cc-2023-43-20240601-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/43/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2023-43-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung <br>über die Errichtung einer Stromreserve für den Winter
 
 (Winterreserveverordnung, WResV)
 
-vom 25. Januar 2023 (Stand am 1. Juni 2024)
+vom 25. Januar 2023 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 9 und 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 2007[^1] (StromVG) <br>und auf die Artikel 5 Absatz 4 und 38 Absatz 2 des Landesversorgungsgesetzes vom 17. Juni 2016[^2] (LVG),
+gestützt auf die Artikel 8*a* Absatz 7, 9 und 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 2007[^1] (StromVG),[^2]
 
 verordnet:
 
@@ -49,61 +49,100 @@ Die Verordnung regelt:
 
 Zu den Eckwerten und weiteren Aspekten gehören insbesondere:
 
-- a.
-  die folgenden Vorgaben für die Ausschreibung:
-  - 1. die Energiemenge,
-  - 2. die Dauer und der Zeitraum der Reservevorhaltung,
-  - 3. weitere Grundvorgaben wie der Ausschreibungsmodus,
-  - 4. allfällige Obergrenzen für das Vorhalteentgelt für den Betreiber;
+- a.[^3] die Vorhaltemenge für die ganze Wasserkraftreserve; sie ist als prozentualer Anteil an der gesamten Energiemenge aller Schweizer Speicherwasserkraftwerke ab einer Speicherkapazität von 10 GWh festzulegen;
+- a<sup>bis</sup>.[^4] der Zeitraum der Reservevorhaltung;
 - b. die Verteilung der Energie zum Beispiel auf mehrere Speicher;
 - c. Vorgaben zur installierten Leistung;
 - d. Vorgaben zum Abruf und zur Entschädigung für die abgerufene Energie;
-- e. der Umgang mit Partnerwerken und ein allfälliges Pooling von Angeboten;
-- f. die Voraussetzungen für eine Konventionalstrafe und Vorgaben zu deren Höhe;
+- e.[^5] der Umgang mit Partnerwerken;
+- f.[^6] die Ersatzleistungen, welche die Kraftwerksbetreiber für den Fall eines unvorhergesehenen Ausfalls ihrer Anlagen erbringen müssen;
 - g. Vorgaben zur Vermeidung marktmanipulativen Verhaltens.
 
 <sup>4</sup> Die ElCom kann bei der Festlegung der Eckwerte und der weiteren Aspekte die nationale Netzgesellschaft (Netzgesellschaft) beiziehen.
 
-###### Art. 3 Ausschreibung
+###### Art. 3[^7] Betroffene Wasserkraftwerke
 
-<sup>1</sup> Die Netzgesellschaft führt die Ausschreibung zur Bildung der Wasserkraftreserve durch. Sie legt vorgängig die Modalitäten der Ausschreibung fest und kann die Eignungs- und Zuschlagskriterien konkretisieren.
+Die Wasserkraftreserve wird mit Speicherwasserkraftwerken ab einer Speicherkapazität von 10 GWh, die Strom in die Regelzone Schweiz einspeisen, gebildet.
 
-<sup>2</sup> An der Bildung der Reserve teilnehmen können die Betreiber von Speicherwasserkraftwerken, die Strom in die Schweizer Regelzone einspeisen.
+###### Art. 3a[^8] Reserveteilnehmer und Umfang der Verpflichtung
 
-<sup>3</sup> Die Netzgesellschaft führt die Ausschreibungen vor Beginn des hydrologischen Jahres durch. Sie erteilt die Zuschläge so, dass die Reserve am kostengünstigsten und bedarfsgerecht gebildet werden kann.
+<sup>1</sup>
 
-<sup>4</sup>
+Zur Teilnahme an der Wasserkraftreserve verpflichtet sind die folgenden Akteure (Reserveteilnehmer):
 
-Die ElCom kann weitere Ausschreibungen anordnen zur:
+- a. bei Kraftwerken, die nicht als Partnerwerk organisiert sind: die Betreiber;
+- b. bei Kraftwerken, die als Partnerwerk organisiert sind: die Teilhaber mit ihrem Anteil am Partnerwerk.
 
-- a. Bildung der Reserve mit der erforderlichen Energiemenge, falls mit einer ersten Ausschreibung keine hinreichende Reserve gebildet werden kann;
-- b. Aufstockung der Reserve für eine grössere Energievorhaltung;
-- c. Vorhaltung von Leistung.
+<sup>2</sup> Massgebend für die Pflicht zur Teilnahme sind die Verhältnisse jeweils am 30. April. Bei grenzüberschreitenden Kraftwerken ist nur der Anteil zu berücksichtigen, der staatsvertraglich der Schweiz zugewiesen ist. Der Energieinhalt eines Speichersees bemisst sich über die gesamte Produktionskaskade eines hydraulisch zusammenhängenden und gemeinsam optimierten Kraftwerkkomplexes.
 
-<sup>5</sup> Sie kann Angebote mit unangemessen hohen Vorhalteentgelten ausschliessen und die Ausschreibung abbrechen.
+<sup>3</sup> Die Reserveteilnehmer müssen bei ihren Speicherwasserkraftwerken einen Anteil vorhalten, der demjenigen an der gesamten Vorhaltemenge gemäss den Eckwerten der ElCom entspricht. Die ElCom kann die gesamte Vorhaltemenge und damit proportional den Anteil aller Reserveteilnehmer nötigenfalls nachträglich anpassen.
 
-###### Art. 4[^3]
+<sup>4</sup> Sie kann die Reserveteilnehmer ausnahmsweise zusätzlich zur Leistungsvorhaltung verpflichten, wenn die Aufrechterhaltung der Stromversorgung dies zwingend erfordert.
 
-###### Art. 5 Vereinbarung mit Betreibern von Wasserkraftwerken
+<sup>5</sup> Ist die Teilnahmepflicht oder der Umfang umstritten, so erlässt die ElCom eine Verfügung.
 
-<sup>1</sup> Die Netzgesellschaft schliesst mit jedem Betreiber, der an der Wasserkraftreserve teilnimmt, eine Vereinbarung über die Teilnahme ab. Die Vereinbarungen müssen einheitlich sein.
+###### Art. 4[^9] Verteilung auf verschiedene Seen und Abtausch von Vorhaltemengen
+
+<sup>1</sup> Die Reserveteilnehmer können die Vorhaltemenge unter Einhaltung der Eckwerte nach Artikel 2 auf ihre Speicherwasserkraftwerke, einschliesslich geeigneter Anlagen mit einer Speicherkapazität von weniger als 10 GWh, verteilen.
+
+<sup>2</sup> Sie können unter Einhaltung der Eckwerte nach Artikel 2 mit anderen Reserveteilnehmern Abreden treffen, um ihre Vorhaltemenge abzutauschen. Die ursprünglichen Reserveteilnehmer bleiben für die Vorhaltung verantwortlich.
+
+<sup>3</sup> Die geplanten Verteilungen und Abtausche sind der ElCom zur Bewilligung vorzulegen. Die ElCom kann Nachweise über die Abtauschabreden verlangen.
+
+###### Art. 5[^10] Vereinbarung über die Teilnahme an der Wasserkraftreserve
+
+<sup>1</sup> Die Netzgesellschaft schliesst mit jedem Reserveteilnehmer eine Vereinbarung über die Teilnahme an der Wasserkraftreserve ab. Die Vereinbarungen müssen einheitlich sein.
 
 <sup>2</sup>
 
-In der Vereinbarung sind auf der Grundlage der Ausschreibung insbesondere festzulegen:
+Die Vereinbarung muss mindestens enthalten:
 
-- a. die Energiemenge, mit der ein Betreiber an der Wasserkraftreserve teilnimmt;
-- b. die Dauer und der Zeitraum der Vorhaltung;
-- c. das Vorhalteentgelt für den Betreiber;
-- d. die Bedingungen des Abrufs;
-- e.
-  die Einzelheiten der folgenden Pflichten eines Betreibers gegenüber der Netzgesellschaft:
-  - 1. die Auskünfte, die ein Betreiber erteilen muss, und die Unterlagen, die er zur Verfügung stellen muss (Art. 24 Abs. 1),
-  - 2. die Meldung der verfügbaren Leistung und Energie (Art. 18 Abs. 2);
-- f. der weitgehende Verzicht auf Revisionsarbeiten während der Vorhaltedauer;
-- g. eine Konventionalstrafe nach den Vorgaben der ElCom (Art. 2 Abs. 3 Bst. f).
+- a.
+  die Vorgaben der ElCom betreffend:
+  - 1. die Vorhaltemenge des Reserveteilnehmers,
+  - 2. den Zeitraum der Reservevorhaltung,
+  - 3. die Pauschalabgeltung;
+- b. die Bedingungen des Abrufs;
+- c. die Bedingungen, unter denen Revisionsarbeiten möglich sind, und die Pflicht, Revisionsarbeiten der ElCom zu melden;
+- d.
+  die Einzelheiten betreffend die folgenden Pflichten gegenüber der Netzgesellschaft:
+  - 1. die zu erteilenden Auskünfte und die zur Verfügung zu stellenden Unterlagen nach Artikel 24 Absatz 1,
+  - 2. die Meldung der verfügbaren Leistung und Energie nach Artikel 18 Absatz 2.
 
-<sup>3</sup> Verpflichtet das UVEK einen Betreiber zur Teilnahme an der Wasserkraftreserve, so wird der einheitliche Vereinbarungsinhalt zum Bestandteil der Verpflichtung.
+<sup>3</sup> Hat der Reserveteilnehmer ein Partnerunternehmen mit der Betriebsführung betraut, so kann die Netzgesellschaft die Vereinbarung mit diesem Partnerunternehmen abschliessen. Die betrieblichen Einzelheiten der Reservevorhaltung sind in jedem Fall mit dem betriebsführenden Partnerunternehmen zu regeln.
+
+<sup>4</sup> Ändern sich die Vorhaltemenge oder der Zeitraum der Vorhaltung, so können mehrjährige Vereinbarungen geändert oder vorzeitig aufgelöst werden.
+
+<sup>5</sup> Beruht die Teilnahme auf einer Verfügung der ElCom (Art. 3 Abs. 5), so wird der einheitliche Vereinbarungsinhalt zum Bestandteil der Verpflichtung.
+
+###### Art. 5a[^11] Pauschalabgeltung und Vergütung für die Leistungsvorhaltung
+
+<sup>1</sup>
+
+Die Reserveteilnehmer erhalten:
+
+- a. für die Energievorhaltung: eine Pauschalabgeltung;
+- b. für eine allfällige, zusätzlich angeordnete Leistungsvorhaltung (Art. 3 Abs. 4): eine moderate Vergütung.
+
+<sup>2</sup> Die ElCom berechnet und publiziert jährlich den Ansatz für die Pauschalabgeltung je vorgehaltene GWh Energie. Als Basiswert für den Ansatz dient die gemittelte Preisdifferenz zwischen dem ersten und zweiten Quartal des Jahres, in dem der Zeitraum für die Vorhaltung endet. Der Basiswert wird mit dem Faktor 1,3 multipliziert.
+
+<sup>3</sup> Als Datengrundlage für den Basiswert verwendet sie die publizierten Abrechnungspreise der Base-Quartalsverträge am Terminmarkt Schweiz im Zeitraum von 30 Kalendertagen vor der Veröffentlichung der Eckwerte. Sind für das Berechnungsjahr nicht ausreichend Abrechnungspreise publiziert, so wendet die ElCom eine geeignete alternative Methodik an. Dafür kann sie insbesondere einen anderen Zeitraum, historische Preisinformationen oder Daten der Terminmärkte der Nachbarländer heranziehen.
+
+<sup>4</sup> Bei einer Erhöhung der Vorhaltemenge (Art. 3 Abs. 3) wird die Pauschalabgeltung auf die gleiche Weise bestimmt. Zur Bestimmung des Basiswerts für die zusätzliche Vorhaltung wird der Zeitraum von 30 Kalendertagen vor Bekanntgabe der angepassten Eckwerte verwendet.
+
+<sup>5</sup> Die ElCom bestimmt für die zusätzlich angeordneten Leistungsvorhaltungen situationsbezogen die Höhe der Vergütung. Sie trägt dabei der konkreten Ausnahmesituation Rechnung.
+
+###### Art. 5b[^12] Verwaltungssanktion und Gewinnerstattung
+
+<sup>1</sup> Ein Reserveteilnehmer, der die Energie- oder die Leistungsvorhaltung nicht oder nicht vollständig vornimmt, wird von der ElCom mit einer Verwaltungssanktion belegt, die je nach Schwere des Verstosses bis zu 10 Prozent des Jahresumsatzes ausmacht.
+
+<sup>2</sup> Erzielt ein Reserveteilnehmer auf dem Markt dank der nicht vorgehaltenen Energie oder Leistung zudem Gewinne, so muss er diese der Netzgesellschaft erstatten.
+
+<sup>3</sup> Die ElCom kann bei einem erstmaligen, entschuldbaren und geringfügigen Verstoss von einer Verfolgung im Hinblick auf eine Verwaltungssanktion absehen.
+
+<sup>4</sup> Die Netzgesellschaft ist verpflichtet, der ElCom Verdachtsfälle von Verstössen gegen die Vorhaltepflicht zu melden.
+
+<sup>5</sup> Das Verfahren muss innert drei Jahren nach dem Verstoss eröffnet werden.
 
 # 3. Abschnitt: Ergänzende Reserve
 
@@ -127,7 +166,7 @@ Das UVEK kann in Absprache mit der ElCom:
 
 - a. die Leistung von 1000 MW erhöhen, wenn sich ein höherer Bedarf abzeichnet;
 - b. festlegen, in welcher Priorität und in welchem Umfang Anlagen nach Absatz 2 in die ergänzende Reserve aufzunehmen sind;
-- c.[^4] die Netzgesellschaft anweisen, Ausschreibungen für Notstromgruppen und WKK-Anlagen durchzuführen (Art. 14 Abs. 2).
+- c.[^13] die Netzgesellschaft anweisen, Ausschreibungen für Notstromgruppen und WKK-Anlagen durchzuführen (Art. 14 Abs. 2).
 
 <sup>4</sup> Die Teilnahme an der ergänzenden Reserve dauert bis längstens am 31. Mai 2026. Vorbehalten bleibt eine allfällig längere Teilnahme aufgrund einer Nachfolgeregelung zu dieser Verordnung.
 
@@ -152,11 +191,15 @@ Die Betreiber von WKK-Anlagen können nur an der Reserve teilnehmen, wenn sie f�
 
 <sup>4</sup> CO<sub>2</sub>-Emissionen, die durch die Stromproduktion für die ergänzende Reserve mittels Notstromgruppen und WKK-Anlagen verursacht werden, mit denen die Betreiber nicht am Emissionshandel teilnehmen, müssen durch die Abgabe von nationalen oder internationalen Bescheinigungen vollumfänglich kompensiert werden.
 
+<sup>5</sup> Verteilnetzbetreiber, Bilanzgruppen und Stromlieferanten sind verpflichtet, an der Abwicklung eines Abrufs von Notstromgruppen oder WKK-Anlagen im Rahmen ihrer üblichen Tätigkeiten, namentlich durch die Aufbereitung und die Bereitstellung der erforderlichen Daten, mitzuwirken.[^14]
+
+<sup>6</sup> Entstehen ihnen aus der Bereitstellung der Daten unverhältnismässig hohe ungedeckte Mehrkosten, so können sie diese dem Aggregator in Rechnung stellen. Das BFE prüft die Anspruchsberechtigung und erhöht gegebenenfalls die Dienstleistungspauschale des Aggregators um denselben Betrag.[^15]
+
 ###### Art. 8 Bildung und Erweiterung der ergänzenden Reserve mit Reservekraftwerken
 
 <sup>1</sup> Die ergänzende Reserve wird mit den Betreibern von Reservekraftwerken gebildet, mit denen sich das UVEK im Hinblick auf eine Teilnahme an der Reserve und eine Inbetriebnahme ab dem 15. Februar 2023 geeinigt hat.
 
-<sup>2</sup> Zur Erreichung der Leistung nach Artikel 6 Absatz 1 kann das BFE über Ausschreibungen weitere Betreiber von bestehenden Reservekraftwerken in die ergänzende Reserve aufnehmen. Es kann zusätzlich Ausschreibungen für neue Reservekraftwerke durchführen, damit deren Betreiber später nötigenfalls in die ergänzende Reserve aufgenommen werden können.[^5]
+<sup>2</sup> Zur Erreichung der Leistung nach Artikel 6 Absatz 1 kann das BFE über Ausschreibungen weitere Betreiber von bestehenden Reservekraftwerken in die ergänzende Reserve aufnehmen. Es kann zusätzlich Ausschreibungen für neue Reservekraftwerke durchführen, damit deren Betreiber später nötigenfalls in die ergänzende Reserve aufgenommen werden können.[^16]
 
 <sup>3</sup>
 
@@ -166,11 +209,11 @@ Für den Zuschlag werden insbesondere die folgenden Kriterien berücksichtigt:
 - b. die Dauer, bis eine Anlage umgerüstet und einsatzbereit ist;
 - c. weitere Kriterien wie die technische Qualität, die Bewilligungsfähigkeit, die Auswirkungen auf die Umwelt, der Standort und die Netzanbindung eines Projekts sowie die Möglichkeit, die Anlage mit erneuerbaren Energieträgern zu betreiben.
 
-<sup>4</sup> Das BFE kann Angebote mit unangemessen hohen Verfügbarkeitsentgelten ausschliessen und die Ausschreibung abbrechen.[^6]
+<sup>4</sup> Das BFE kann Angebote mit unangemessen hohen Verfügbarkeitsentgelten ausschliessen und die Ausschreibung abbrechen.[^17]
 
-<sup>5</sup> Kommt eine Aufnahme neuer Reservekraftwerke in die Reserve mangels einer gesetzlichen Grundlage nicht zustande, so erhalten die Projektanten, denen zuvor ein Zuschlag erteilt wurde, Ersatz für die notwendigen Kosten für die Projektierung und die erforderlichen Vorleistungen. Das BFE entscheidet darüber auf Gesuch hin. Behalten die Vorleistungen und die Projektierungsarbeiten für die Projektanten mittelfristig trotz Nichtaufnahme in die Reserve einen Wert, so wird dies beim Ersatz der Kosten angemessen berücksichtigt.[^7]
+<sup>5</sup> Kommt eine Aufnahme neuer Reservekraftwerke in die Reserve mangels einer gesetzlichen Grundlage nicht zustande, so erhalten die Projektanten, denen zuvor ein Zuschlag erteilt wurde, Ersatz für die notwendigen Kosten für die Projektierung und die erforderlichen Vorleistungen. Das BFE entscheidet darüber auf Gesuch hin. Behalten die Vorleistungen und die Projektierungsarbeiten für die Projektanten mittelfristig trotz Nichtaufnahme in die Reserve einen Wert, so wird dies beim Ersatz der Kosten angemessen berücksichtigt.[^18]
 
-###### Art. 9[^8]
+###### Art. 9[^19]
 
 ###### Art. 10 Vereinbarung mit Betreibern von Reservekraftwerken und Verfügbarkeitsentgelt
 
@@ -185,13 +228,14 @@ In der Vereinbarung sind insbesondere festzulegen:
 - c. das Verfügbarkeitsentgelt und die Abrufentschädigung für den Betreiber;
 - d. periodische Testbetriebe sowie Zeitfenster für die Revision und den Unterhalt;
 - e. die betrieblichen Einzelheiten bei einem Einsatz wie das Fahrplanmanagement;
-- f. die Inhalte nach Artikel 5 Absatz 2 Buchstaben d, e und g.
+- f.[^20] die Inhalte nach Artikel 5 Absatz 2 Buchstaben b und d;
+- g.[^21] eine Konventionalstrafe bei der Missachtung von Reservepflichten.
 
 <sup>3</sup> Verpflichtet das UVEK einen Betreiber zur Teilnahme an der ergänzenden Reserve, so verfügt es nötigenfalls auch die Inhalte der Vereinbarung.
 
 <sup>4</sup> Mit dem Verfügbarkeitsentgelt werden die fixen, einsatzunabhängigen Kosten des Betriebs vergütet wie die Verfügbarkeit der Anlage, die Beschaffung und Lagerung der Energieträger, die Personalkosten und die Netzanschlusskosten. Die Entgelthöhe muss angemessen sein.
 
-<sup>5</sup> Das Verfügbarkeitsentgelt wird *pro rata temporis* gekürzt, wenn ein Betreiber das Reservekraftwerk für die betriebliche Eigennutzung einsetzt (Art. 11 Abs. 2<sup>bis</sup>).[^9]
+<sup>5</sup> Das Verfügbarkeitsentgelt wird *pro rata temporis* gekürzt, wenn ein Betreiber das Reservekraftwerk für die betriebliche Eigennutzung einsetzt (Art. 11 Abs. 2<sup>bis</sup>).[^22]
 
 ###### Art. 11 Betriebseinschränkungen und -anforderungen für Reservekraftwerke
 
@@ -202,11 +246,11 @@ In der Vereinbarung sind insbesondere festzulegen:
 Ausserhalb der Verfügbarkeitsperiode dürfen die Betreiber mit Reservekraftwerken Systemdienstleistungen erbringen, sofern die Emissionsgrenzwerte und die kantonalen Vorschriften eingehalten werden. Die Verfügbarkeitsperiode dauert vom 1. Dezember bis zum 31. Mai; vorbehalten sind:
 
 - a. eine durch die ElCom für den jeweiligen Winter festgelegte kürzere Dauer;
-- b. eine abweichende Dauer, wenn in der vor Beginn der ergänzenden Reserve erzielten Einigung nach Artikel 8 Absatz 1 eine solche vereinbart ist.[^10]
+- b. eine abweichende Dauer, wenn in der vor Beginn der ergänzenden Reserve erzielten Einigung nach Artikel 8 Absatz 1 eine solche vereinbart ist.[^23]
 
-<sup>2bis</sup> Reservekraftwerke, die in einen Geschäftsbetrieb eingebunden sind, dürfen vom Betreiber innerhalb und ausserhalb der Verfügbarkeitsperiode und selbst bei einer schweren Mangellage für eine betriebliche Eigennutzung eingesetzt werden, sofern die Emissionsgrenzwerte und die kantonalen Vorschriften eingehalten werden.[^11]
+<sup>2bis</sup> Reservekraftwerke, die in einen Geschäftsbetrieb eingebunden sind, dürfen vom Betreiber innerhalb und ausserhalb der Verfügbarkeitsperiode und selbst bei einer schweren Mangellage für eine betriebliche Eigennutzung eingesetzt werden, sofern die Emissionsgrenzwerte und die kantonalen Vorschriften eingehalten werden.[^24]
 
-<sup>2ter</sup> Vorbehalten bleiben abweichende Vorgaben gestützt auf das LVG.[^12]
+<sup>2ter</sup> Vorbehalten bleiben abweichende Vorgaben gestützt auf das Landesversorgungsgesetz vom 17. Juni 2016[^25] (LVG).[^26]
 
 <sup>3</sup>
 
@@ -223,7 +267,7 @@ Das BFE kann in Absprache mit der ElCom weitere allgemeine technische Betriebsan
 
 Das BFE kann im Falle von unangemessenen Tarifen für die Nutzung der Rohrleitungen für die Zufuhr der Energieträger einen kostenbasierten Tarif festlegen.
 
-###### Art. 13[^13]
+###### Art. 13[^27]
 
 ###### Art. 14 Bildung und Erweiterung der ergänzenden Reserve mit Notstromgruppen und WKK-Anlagen
 
@@ -231,15 +275,15 @@ Das BFE kann im Falle von unangemessenen Tarifen für die Nutzung der Rohrleitun
 
 <sup>2</sup> Zur Erreichung der Leistung nach Artikel 6 Absatz 1 können weitere Betreiber von Notstromgruppen und ab dem 1. Januar 2024 auch Betreiber von WKK-Anlagen in die ergänzende Reserve aufgenommen werden. Die Netzgesellschaft führt die dafür erforderlichen Ausschreibungen durch.
 
-<sup>3</sup> …[^14]
+<sup>3</sup> …[^28]
 
 <sup>4</sup> Eine Verpflichtung ist nicht möglich bei Notstromgruppen, die zu militärischen oder anderen kritischen Infrastrukturen gehören.
 
 ###### Art. 15 Vereinbarung mit Aggregatoren und Betreibern von Notstromgruppen und WKK-Anlagen
 
-<sup>1</sup> Die Netzgesellschaft schliesst mit jedem Aggregator eine Vereinbarung darüber ab, wie die Notstromgruppen und die WKK-Anlagen gebündelt für die ergänzende Reserve zur Verfügung gestellt werden. Bei WKK-Anlagen ab 5 MW schliesst die Netzgesellschaft direkt mit den Betreibern eine Vereinbarung ab.
+<sup>1</sup> Die Netzgesellschaft schliesst mit jedem Aggregator eine Vereinbarung darüber ab, wie die Notstromgruppen und die WKK-Anlagen gebündelt für die ergänzende Reserve zur Verfügung gestellt werden. Bei WKK-Anlagen ab 5 MW schliesst die Netzgesellschaft direkt mit den Betreibern eine Vereinbarung ab, sofern diese die technischen Anforderungen der Netzgesellschaft erfüllen.[^29]
 
-<sup>2</sup> Die Aggregatoren erhalten eine Dienstleistungspauschale, die sich aus einem einmaligen Aggregationsbeitrag und einer Pauschale pro Anlage und Winter zusammensetzt.
+<sup>2</sup> Die Aggregatoren erhalten eine Dienstleistungspauschale, die sich aus einem einmaligen Aggregationsbeitrag und einer Pauschale pro Anlage und Winter zusammensetzt. In der Pauschale enthalten sind auch die ungedeckten Mehrkosten nach Artikel 7 Absatz 6.[^30]
 
 <sup>3</sup> Sie schliessen mit den Betreibern der Notstromgruppen und WKK‑Anlagen eine Vereinbarung ab, um einen reibungslosen Einsatz der Anlagen für die Reserve sicherzustellen.
 
@@ -251,16 +295,16 @@ Das BFE kann im Falle von unangemessenen Tarifen für die Nutzung der Rohrleitun
 
 ###### Art. 16 Rahmenbedingungen und Verfügbarkeitsentgelt für die Betreiber von Notstromgruppen und WKK-Anlagen
 
-<sup>1</sup> Die Notstromgruppen und die WKK-Anlagen müssen in der Verfügbarkeitsperiode jederzeit für die ergänzende Reserve in Betriebsbereitschaft (Art. 17 Abs. 3) gehen können. Die Verfügbarkeitsperiode dauert vom 15. Februar bis zum 30. April.[^15]
+<sup>1</sup> Die Notstromgruppen und die WKK-Anlagen müssen in der Verfügbarkeitsperiode jederzeit für die ergänzende Reserve in Betriebsbereitschaft (Art. 17 Abs. 3) gehen können. Die Verfügbarkeitsperiode dauert vom 15. Februar bis zum 30. April.[^31]
 
 <sup>2</sup>
 
-Ein Einsatz durch die Betreiber während der Verfügbarkeitsperiode ausserhalb der Reserve ist vorbehältlich abweichender Vorgaben gestützt auf das LVG möglich:[^16]
+Ein Einsatz durch die Betreiber während der Verfügbarkeitsperiode ausserhalb der Reserve ist vorbehältlich abweichender Vorgaben gestützt auf das LVG[^32] möglich:[^33]
 
-- a.[^17] für die betriebliche Eigennutzung bei einem Netzzusammenbruch oder bei einer schweren Mangellage, sofern die Emissionsgrenzwerte und die kantonalen Vorschriften eingehalten werden;
+- a.[^34] für die betriebliche Eigennutzung bei einem Netzzusammenbruch oder bei einer schweren Mangellage, sofern die Emissionsgrenzwerte und die kantonalen Vorschriften eingehalten werden;
 - b. für die Bereitstellung von Systemdienstleistungen, sofern dadurch die Abruffähigkeit für die Reserve nicht gefährdet wird; die Netzgesellschaft legt die Bedingungen dafür fest.
 
-<sup>3</sup> Mit dem Verfügbarkeitsentgelt werden den Betreibern die fixen, einsatzunabhängigen Kosten des Betriebs vergütet, wie die Verfügbarkeit der Notstromgruppe oder der WKK-Anlage, sowie die nötigen anlageseitigen Investitionen. Das Verfügbarkeitsentgelt wird *pro rata temporis* gekürzt, wenn ein Betreiber die Notstromgruppe oder die WKK-Anlage für die betriebliche Eigennutzung einsetzt. Sind die Anlagen über Aggregatoren gebündelt, so erhalten die Betreiber das Entgelt als Pauschale.[^18]
+<sup>3</sup> Mit dem Verfügbarkeitsentgelt werden den Betreibern die fixen, einsatzunabhängigen Kosten des Betriebs vergütet, wie die Verfügbarkeit der Notstromgruppe oder der WKK-Anlage, sowie die nötigen anlageseitigen Investitionen. Das Verfügbarkeitsentgelt wird *pro rata temporis* gekürzt, wenn ein Betreiber die Notstromgruppe oder die WKK-Anlage für die betriebliche Eigennutzung einsetzt. Sind die Anlagen über Aggregatoren gebündelt, so erhalten die Betreiber das Entgelt als Pauschale.[^35]
 
 <sup>4</sup> Das BFE kann analog zu Artikel 11 Absatz 3 allgemeine technische Betriebsanforderungen für die Anlagen festlegen.
 
@@ -317,7 +361,7 @@ Im Fall einer fehlenden Markträumung melden der Netzgesellschaft:
 
 ###### Art. 20 Abrufentschädigung
 
-<sup>1</sup> Bei einem Abruf erhalten die Betreiber von der Netzgesellschaft eine Abrufentschädigung.[^19]
+<sup>1</sup> Bei einem Abruf erhalten die Betreiber von der Netzgesellschaft eine Abrufentschädigung.[^36]
 
 <sup>2</sup> Bei der Wasserkraftreserve berechnet die Netzgesellschaft die Entschädigung nach den Vorgaben der ElCom (Art. 2 Abs. 3 Bst. d).
 
@@ -335,7 +379,7 @@ Bei den Reservekraftwerken werden mit der Abrufentschädigung vergütet:
 
 <sup>5</sup> Bei den Notstromgruppen und den WKK-Anlagen werden mit der Abrufentschädigung die einsatzabhängigen Kosten des Betriebs vergütet, wie die Kosten für die Energieträger, die Emissionsrechte oder die nationalen oder internationalen Bescheinigungen, die CO<sub>2</sub>-Abgabe und weitere Betriebsmittel. Absatz 4 gilt sinngemäss.
 
-<sup>6</sup> Die CO<sub>2</sub>-Abgabe wird nur soweit vergütet, als der Betreiber keinen Rückerstattungsanspruch nach dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^20] geltend machen kann. Gleiches gilt für die Mineralölsteuer nach dem Mineralölsteuergesetz vom 21. Juni 1996[^21].
+<sup>6</sup> Die CO<sub>2</sub>-Abgabe wird nur soweit vergütet, als der Betreiber keinen Rückerstattungsanspruch nach dem CO<sub>2</sub>-Gesetz vom 23. Dezember 2011[^37] geltend machen kann. Gleiches gilt für die Mineralölsteuer nach dem Mineralölsteuergesetz vom 21. Juni 1996[^38].
 
 ###### Art. 21 Aufgeld bei einem Abruf und Weiterverkauf der Energie
 
@@ -353,33 +397,43 @@ Bei den Reservekraftwerken werden mit der Abrufentschädigung vergütet:
 
 Die Kosten für die Stromreserve setzen sich zusammen aus:
 
-- a. dem Vorhalteentgelt an die Betreiber der Wasserkraftreserve;
+- a.[^39] der Pauschalabgeltung für die Energievorhaltung und der Vergütung für eine allfällige, zusätzlich angeordnete Leistungsvorhaltung an die Reserveteilnehmer der Wasserkraftreserve;
 - b. dem Verfügbarkeitsentgelt an die Betreiber von Reservekraftwerken, Notstromgruppen und WKK-Anlagen in der ergänzenden Reserve;
 - c. der Abrufentschädigungen für die Betreiber;
 - d. der Dienstleistungspauschale für die Aggregatoren;
-- e.[^22] dem Anteil der Kosten für die Ausgleichsenergie, für den der Bund mit den Betreibern oder den Aggregatoren eine Übernahme vereinbart hat;
-- f.[^23] den für die ergänzende Reserve notwendigen Kosten, für die der Bund mit Dritten eine Übernahme vereinbart hat;
-- g.[^24] dem Ersatz von Kosten nach Artikel 8 Absatz 5.
+- e.[^40] dem Anteil der Kosten für die Ausgleichsenergie, für den der Bund mit den Betreibern oder den Aggregatoren eine Übernahme vereinbart hat;
+- f.[^41] den für die ergänzende Reserve notwendigen Kosten, für die der Bund mit Dritten eine Übernahme vereinbart hat;
+- g.[^42] dem Ersatz von Kosten nach Artikel 8 Absatz 5.
 
 <sup>2</sup>
 
-Die Finanzierung dieser Kosten erfolgt:
+Die Finanzierung der Kosten nach Absatz 1 erfolgt:[^43]
 
-- a. als Teil des Netznutzungsentgelts für das Übertragungsnetz analog zu den Systemdienstleistungen (Art. 15 Abs. 2 Bst. a StromVG), wobei dieser Teil des Netznutzungsentgelts als eigenständige Position in Rechnung zu stellen ist;
+- a.[^44] als Teil des Netznutzungsentgelts für das Übertragungsnetz (Art. 15 Abs. 2 Bst. a StromVG); dieser Teil des Netznutzungsentgelts ist zusammen mit den besonderen Kosten nach Artikel 15*a* StromVG als eigene Position in Rechnung zu stellen;
 - b.
   durch die Einnahmen aus:
   - 1. den Zahlungen der Bilanzgruppen nach Artikel 21 Absatz 1,
-  - 2. den Konventionalstrafen nach Artikel 5 Absatz 2 Buchstabe g, 10 Absatz 2 Buchstabe f oder 15 Absatz 4.
+  - [tab] 1<sup>bis</sup>.[^45] den Verwaltungssanktionen und den Gewinnerstattungen nach Artikel 5*b*,
+  - 2.[^46] den Konventionalstrafen nach Artikel 10 Absatz 2 Buchstabe g oder Artikel 15 Absatz 4,
+  - 3.[^47] den Rückerstattungen, die in den Vereinbarungen mit den Reservebetreibern festgelegt wurden.
 
-<sup>3</sup> Die Netzgesellschaft führt für die Mittel nach Absatz 2 eine separate Sparte. Sie führt die Zahlungen an die Reserveteilnehmer, an die Aggregatoren und an weitere Akteure mit Bezug zur Stromreserve aus. Sie führt auf Anweisung des BFE an dessen Stelle die Zahlungen auch in denjenigen Fällen aus, in denen aufgrund von Verträgen oder dieser Verordnung der Bund Schuldner ist.[^25]
+<sup>3</sup> Die Netzgesellschaft führt für die Mittel nach Absatz 2 eine separate Sparte.[^48]
 
-<sup>4</sup> Der Vollzugsaufwand, insbesondere derjenige der Netzgesellschaft, wird einschliesslich der Vorbereitungsarbeiten ebenfalls aus den Einnahmen nach Absatz 2 finanziert. Er berechnet sich bis zum Ende des Geschäftsjahrs 2023 nach den tatsächlichen Kosten.[^26]
+<sup>4</sup> Der Vollzugsaufwand, insbesondere derjenige der Netzgesellschaft, wird einschliesslich der Vorbereitungsarbeiten ebenfalls aus den Einnahmen nach Absatz 2 finanziert. Er berechnet sich bis zum Ende des Geschäftsjahrs 2023 nach den tatsächlichen Kosten.[^49]
 
-<sup>5</sup> Ab dem Geschäftsjahr 2024 werden die anrechenbaren Kosten der Stromreserve analog zu Artikel 15 StromVG und die Deckungsdifferenzen nach Artikel 18*a* Absatz 3 der Stromversorgungsverordnung vom 14. März 2008[^27] (StromVV) berechnet. Die Verzinsung der für die Stromreserve notwendigen Vermögenswerte erfolgt ab dem Geschäftsjahr 2024 mit dem Fremdkapitalkostensatz nach Anhang 1 StromVV.
+<sup>5</sup> Ab dem Geschäftsjahr 2024 werden die anrechenbaren Kosten der Stromreserve analog zu Artikel 15 StromVG und die Deckungsdifferenzen nach Artikel 18*a* Absatz 3 der Stromversorgungsverordnung vom 14. März 2008[^50] (StromVV) berechnet. Die Verzinsung der für die Stromreserve notwendigen Vermögenswerte erfolgt ab dem Geschäftsjahr 2024 mit dem Fremdkapitalkostensatz nach Anhang 1 StromVV.
 
-<sup>6</sup> Entstehen der Netzgesellschaft für die Stromreserve unverschuldet tatsächliche Finanzierungskosten, die aufgrund von Absatz 5 nicht vollständig anrechenbar sind, so kann die ElCom diese ungedeckten Kosten auf Antrag für anrechenbar erklären und somit ausgleichen. Die Finanzierung erfolgt analog zu Absatz 4.[^28]
+<sup>6</sup> Entstehen der Netzgesellschaft für die Stromreserve unverschuldet tatsächliche Finanzierungskosten, die aufgrund von Absatz 5 nicht vollständig anrechenbar sind, so kann die ElCom diese ungedeckten Kosten auf Antrag für anrechenbar erklären und somit ausgleichen. Die Finanzierung erfolgt analog zu Absatz 4.[^51]
 
-<sup>7</sup> Die ElCom achtet beim Entscheid nach Absatz 6 darauf, dass die Finanzierungskosten, die die Netzgesellschaft der Stromreserve zuweist, deren Anteil entsprechen und insgesamt angemessen sind. Sie bezieht auch eine in den Vorjahren über den tatsächlichen Finanzierungskosten liegende Verzinsung nach Absatz 5 mit ein.[^29]
+<sup>7</sup> Die ElCom achtet beim Entscheid nach Absatz 6 darauf, dass die Finanzierungskosten, die die Netzgesellschaft der Stromreserve zuweist, deren Anteil entsprechen und insgesamt angemessen sind. Sie bezieht auch eine in den Vorjahren über den tatsächlichen Finanzierungskosten liegende Verzinsung nach Absatz 5 mit ein.[^52]
+
+###### Art. 22a[^53] Ausführung der Zahlung an die Reserveteilnehmer, Aggregatoren und weitere Akteure
+
+<sup>1</sup> Für Vereinbarungen, die die Netzgesellschaft abgeschlossen hat, führt die Netzgesellschaft die Zahlungen an die Reserveteilnehmer, die Aggregatoren und weitere Akteure mit Bezug zur Stromreserve aus.
+
+<sup>2</sup> Für Vereinbarungen, die der Bund abgeschlossen hat, führt das BFE die Zahlungen aus. Die Netzgesellschaft vergütet ihm die Kosten aus den Mitteln nach Artikel 22 Absatz 2.
+
+<sup>3</sup> Das BFE kann die Netzgesellschaft beauftragen, die Zahlungen an seiner Stelle auszuführen. Die Einzelheiten werden zwischen dem BFE und der Netzgesellschaft in einer Vereinbarung geregelt.
 
 ###### Art. 23 Rückzahlungen an den Bund
 
@@ -397,7 +451,7 @@ Die Finanzierung dieser Kosten erfolgt:
 
 <sup>2</sup> Die ElCom kann im Fall eines Abrufs von den beteiligten Bilanzgruppen die Offenlegung der Handelsgeschäfte mit Bezug zum Abruf verlangen. Die Offenlegung von nachgelagerten Geschäften kann sie auch von anderen Händlern oder sonstigen Marktakteuren verlangen.
 
-<sup>3</sup> Die Reserveteilnehmer melden der kantonalen Luftreinhaltebehörde zeitnah die Anlagen der ergänzenden Reserve, mit denen sie sich zur Teilnahme verpflichtet haben.[^30]
+<sup>3</sup> Die Reserveteilnehmer melden der kantonalen Luftreinhaltebehörde zeitnah die Anlagen der ergänzenden Reserve, mit denen sie sich zur Teilnahme verpflichtet haben.[^54]
 
 ###### Art. 25 Überwachung und Anordnungen durch die ElCom
 
@@ -407,7 +461,7 @@ Die Finanzierung dieser Kosten erfolgt:
 
 <sup>3</sup> Sie überwacht die Versorgungssituation und unterstützt die Netzgesellschaft dabei zu beobachten, wie sich die Energievorräte in den Reserveteilen entwickeln.
 
-<sup>4</sup> Sie orientiert das Bundesamt für wirtschaftliche Landesversorgung und die Kantone, wenn sich ein möglicher Reserveabruf abzeichnet, um eine Abstimmung mit Massnahmen nach dem LVG und mit kantonalen Massnahmen zu ermöglichen.
+<sup>4</sup> Sie orientiert das Bundesamt für wirtschaftliche Landesversorgung und die Kantone, wenn sich ein möglicher Reserveabruf abzeichnet, um eine Abstimmung mit Massnahmen nach dem LVG[^55] und mit kantonalen Massnahmen zu ermöglichen.
 
 <sup>5</sup> Ist absehbar, dass die Wasserkraftreserve im Zeitraum, für den sie gebildet wurde, nicht mehr benötigt wird, so ordnet die ElCom deren vorzeitige Auflösung an.
 
@@ -417,16 +471,7 @@ Die ElCom untersucht regelmässig, wie sich die Stromreserve bewährt. Sie publi
 
 # 6. Abschnitt: Straf- und Schlussbestimmungen
 
-###### Art. 27 Strafbestimmungen
-
-<sup>1</sup>
-
-Mit Busse bis 100 000 Franken wird bestraft, wer vorsätzlich:
-
-- a. Energie, die aus einem Reserveabruf stammt, mit Gewinn weiterverkauft oder ins Ausland verkauft, sei es direkt oder im Rahmen nachgelagerter Geschäfte (Art. 21 Abs. 2);
-- b. im Zusammenhang mit der Stromreserve der ElCom oder der Netzgesellschaft Unterlagen mit falschen Angaben liefert, falsche Auskünfte erteilt oder Auskünfte verweigert (Art. 24 Abs. 1).
-
-<sup>2</sup> Die Strafverfolgung richtet sich nach Artikel 29 Absatz 3 StromVG.
+###### Art. 27[^56]
 
 ###### Art. 28 Aufhebung und Änderung anderer Erlasse
 
@@ -454,43 +499,69 @@ Anhang
 
 I
 
-Die Verordnung vom 7. September 2022[^31] über die Errichtung einer Wasserkraftreserve wird aufgehoben.
+Die Verordnung vom 7. September 2022[^57] über die Errichtung einer Wasserkraftreserve wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^32]
+…[^58]
 
 [^1]: SR 734.7
-[^2]: SR 531
-[^3]: In Kraft bis zum 31. Mai 2024 (siehe Art. 30 Abs. 3).
-[^4]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^5]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^6]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^7]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^8]: In Kraft bis zum 31. Mai 2024 (siehe Art. 30 Abs. 3).
-[^9]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^10]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^11]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^12]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^13]: Aufgehoben durch Ziff. I der V vom 22. Dez. 2023, mit Wirkung seit 1. Febr. 2024 (AS 2023 834).
-[^14]: In Kraft bis zum 31. Mai 2024 (siehe Art. 30 Abs. 3).
-[^15]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^2]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^3]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^4]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^5]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^6]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^7]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^8]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^9]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^10]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^11]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^12]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^13]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^14]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^15]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
 [^16]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
 [^17]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^18]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^19]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^20]: SR 641.71
-[^21]: SR 641.61
+[^18]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^19]: In Kraft bis zum 31. Mai 2024 (siehe Art. 30 Abs. 3).
+[^20]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^21]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
 [^22]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^23]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^23]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
 [^24]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^25]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^26]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^27]: SR 734.71
-[^28]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^29]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^30]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
-[^31]: [AS 2022 514]
-[^32]: Die Änderungen können unter AS 2023 43 konsultiert werden.
+[^25]: SR 531
+[^26]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^27]: Aufgehoben durch Ziff. I der V vom 22. Dez. 2023, mit Wirkung seit 1. Febr. 2024 (AS 2023 834).
+[^28]: In Kraft bis zum 31. Mai 2024 (siehe Art. 30 Abs. 3).
+[^29]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^30]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^31]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^32]: SR 531
+[^33]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^34]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^35]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^36]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^37]: SR 641.71
+[^38]: SR 641.61
+[^39]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^40]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^41]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^42]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^43]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^44]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^45]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^46]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^47]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^48]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^49]: Fassung gemäss Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^50]: SR 734.71
+[^51]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^52]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^53]: Eingefügt durch Ziff. I der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 693).
+[^54]: Eingefügt durch Ziff. I der V vom 22. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 834).
+[^55]: SR 531
+[^56]: Aufgehoben durch Ziff. I der V vom 20. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 693).
+[^57]: [AS 2022 514]
+[^58]: Die Änderungen können unter AS 2023 43 konsultiert werden.
