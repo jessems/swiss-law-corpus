@@ -1,86 +1,189 @@
 ---
 jurisdiction: "SZ"
 number: "154.111"
-title: "Vollzugsverordnung zum Gesetz über den Finanzausgleich"
+title: "Verordnung zum Gesetz über den Finanzausgleich"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206684/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16903"
 format: "pdf"
 ---
 
 154.111
-Vollzugsverordnung zum Gesetz über den Finanzausgleich 1
-
-(Vom 15. Januar 2002)
-
+Verordnung zum Gesetz über den Finanzausgleich (FAV) 1
+(Vom 11. Juni 2024)
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 23 Abs. 3 des Gesetzes über den Finanzausgleich vom 7. Februar
-2001,2
+gestützt auf § 21 Abs. 3 des Gesetzes über den Finanzausgleich vom 25. Oktober
+2023 (FAG)2,
 beschliesst:
+I. Ressourcenausgleich
 §1
 
-1. Departement
+Datengrundlagen
 
-1 Das Finanzdepartement vollzieht den Finanzausgleich, soweit Zuständigkeiten
+Zur Berechnung des Ressourcenpotenzials pro Einwohner wird die kantonale Einwohnerstatistik des Amtes für Wirtschaft verwendet.
+II. Lastenausgleich
+§2
 
-nicht dem Regierungsrat vorbehalten sind.
-2 Das Finanzdepartement besorgt namentlich:
+Datengrundlagen
 
-a) die jährliche Gemeindefinanzstatistik;
-b) den Bezug der Beiträge der Bezirke und Gemeinden zu Gunsten des Steuerkraftausgleichs;
-c) die Auszahlung der Beiträge an die Bezirke und Gemeinden aus dem Steuerkraftausgleich und aus dem Normaufwandausgleich.
-§23
+1 Die Datengrundlagen zur Bemessung der Indikatoren des Lastenausgleichs ge-
 
-2. Bezirke und Gemeinden
-
-Die Bezirke und Gemeinden haben dem Finanzdepartement für die jährliche Gemeindefinanzstatistik einzureichen:
-a) Finanzplan (einschliesslich Voranschlag) bis 31. Dezember jeden Jahres;
-b) Jahresrechnung bis 15. Mai jeden Jahres.
-§3
-
-3. Bemessungsgrundlagen
-
-1 Der Regierungsrat setzt jährlich für das kommende Rechnungsjahr die notwen-
-
-digen Bemessungsgrundlagen für den Finanzausgleich fest:
-a) die relative Steuerkraft der Bezirke und Gemeinden;
-b) die Abschöpfungsgrenzen für den Steuerkraftausgleich unter den Bezirken
-und Gemeinden;
-c) die Ansätze für den Normaufwandausgleich nach Normaufwandgruppen;
-d) die Strukturzuschläge zum Normaufwand;
-e) den Normsteuerfuss.
-2 Der Regierungsrat stellt den Bezirken und Gemeinden die Bemessungsgrundlagen sowie die Beitragsverpflichtungen und -zusicherungen für das kommende
-Rechnungsjahr bis 30. September jeden Jahres in einem Sammelbeschluss zu.
-§4
-
-4. Zahlungstermine
-
-1 Das Finanzdepartement nimmt die Auszahlung der Beiträge aus dem Steuer-
-
-kraftausgleich und aus dem Normaufwandausgleich an die Bezirke und Gemeinden in zwei Raten je per 31. März und 30. September jeden Jahres vor.
-SRSZ 1.2.2021
+mäss § 9 Abs. 2 des Gesetzes sind:
+a) Geodaten des Bundesamtes für Landestopografie zur Berechnung der durchschnittlichen Höhe der Siedlungsfläche;
+b) die Bevölkerungs- und Arealstatistik des Bundesamtes für Statistik zur Berechnung der Bevölkerungsdichte, indem die ständige Wohnbevölkerung
+durch die Gemeindefläche dividiert wird;
+c) die Bevölkerungs- und Arealstatistik des Bundesamtes für Statistik zur Berechnung der Verkehrsfläche pro Einwohner, indem die Verkehrsfläche durch
+die Einwohnerzahl dividiert wird;
+d) die Bevölkerungsstatistik des Bundesamtes für Statistik zur Berechnung der
+Einwohnerzahl;
+e) die Bevölkerungsstatistik des Bundesamtes für Statistik zur Berechnung der
+Jugendquote, indem die Anzahl Einwohner im Alter von 5 bis 14 Jahren durch
+die Einwohnerzahl dividiert wird;
+f) die Bevölkerungsstatistik des Bundesamtes für Statistik zur Berechnung der
+Altersquote, indem die Anzahl Einwohner im Alter über 80 Jahren durch die
+Einwohnerzahl dividiert wird;
+g) die Bevölkerungs- und Sozialhilfestatistik des Bundesamtes für Statistik zur
+Berechnung der Sozialhilfequote, indem die Anzahl Einwohner, welche von
+der Sozialhilfe unterstützt werden, durch die Einwohnerzahl dividiert wird.
+2 Die Indikatoren «Höhe der Siedlungsfläche pro Einwohner», «Bevölkerungsdichte», «Verkehrsfläche» und «Einwohnerzahl» der Gemeinde werden mittels
+natürlichem Logarithmus transformiert.
+SRSZ 1.2.2025
 
 1
 
 154.111
-2 Bezirke und Gemeinden, die eine Beitragsverpflichtung zu Gunsten des Steuer-
+§3
 
-kraftausgleichs erfüllen, haben die Beiträge per 30. Juni jeden Jahres dem Finanzdepartement zu überweisen.
+Berechnung
+
+1 Die Indizes für den soziodemografischen Lastenausgleich und den geografisch-
+
+topografischen Lastenausgleich werden aus den Indikatoren nach § 2 mittels statistischer Hauptkomponentenanalyse und den standardisierten Indikatoren berechnet.
+2 Die Zuteilung der Dotation erfolgt proportional nach der mit den positiven Indizes
+gewichteten Einwohnerzahl.
+III. Strukturerhalt
+§4
+
+Strukturbeiträge
+a) Voraussetzungen
+
+1 Eine
+
+Gemeinde hat eine unterdurchschnittliche Bevölkerungszahl nach § 11
+Abs. 1 Bst. a des Gesetzes, wenn diese unterhalb des arithmetischen Durchschnitts der Einwohnerzahl aller Gemeinden der Bemessungsjahre des Lastenausgleiches gemäss § 14 Abs. 2 des Gesetzes liegt.
+2 Unzumutbare, strukturbedingte Belastungen nach § 11 Abs. 1 Bst. b des Gesetzes
+ergeben sich insbesondere, wenn:
+a) zur Aufgabenerfüllung verwendete Spezialfinanzierungen mit verhältnismässigen Massnahmen nicht ausgeglichen werden können;
+b) sich ein bedeutender Mehraufwand zur Erfüllung notwendiger Kernaufgaben
+ergibt;
+c) sich mehrjährige und bedeutende Aufwandüberschüsse abzeichnen;
+d) künftige Aufwandüberschüsse zu im kantonalen Vergleich überproportionalen
+Steuerfusserhöhungen oder hoher Nettoverschuldung führen.
 §5
 
-5. Schlussbestimmungen
+b) Festlegung und Höhe
 
-1 Die Vollzugsverordnung zum Gesetz über den Finanzausgleich vom 19. Dezem-
+1 Der Regierungsrat legt die Strukturbeiträge jährlich zusammen mit den Zusiche-
 
-ber 19954 wird aufgehoben.
-2 Diese Verordnung tritt am 1. Januar 2002 in Kraft. Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
+rungen an die Bezirke und Gemeinden zum Ressourcen- und Lastenausgleich bis
+Mitte Juli fest.
+2 Er kann mit der Zusicherung von Strukturbeiträgen gemäss § 11 des Gesetzes
+Auflagen machen, wie insbesondere den Verzicht auf zusätzliche Abschreibungen
+oder die Optimierung von Gebühreneinnahmen.
+3 Die Höhe der Strukturbeiträge orientiert sich nebst der Einwohnerzahl und den
+Beiträgen aus dem Ressourcen- und Lastenausgleich an den Finanzdaten, wie
+beispielsweise den Jahresrechnungen der letzten Jahre, der Nettoverschuldung,
+dem Eigenkapital, dem Budget oder der mittel- bis langfristigen Investitions- und
+Finanzplanung.
+§6
 
-1 Abl 2002 162 mit Änderungen vom 25. Juni 2019 (FHV-BG, GS 25-56c).
-2 SRSZ 154.100.
-3 Fassung vom 25. Juni 2019.
-4 Abl 1995 1835; Änderungen vom 25. Juni 2019 am 1. Januar 2021 (Abl 2019 1581) in Kraft
+Beiträge an Infrastrukturprojekte
+a) Voraussetzungen
 
-getreten.
+1 Infrastrukturprojekte haben sich auf eine bedarfsgerechte Versorgung der Be-
 
+völkerung mit öffentlichen Gütern und Dienstleistungen nach § 2 Abs. 1 Bst. b
+des Gesetzes im Rahmen der Kernaufgaben einer Gemeinde zu beschränken.
 2
+
+154.111
+2 Unzumutbare Belastungen aus Infrastrukturprojekten im Sinne von § 12 Abs. 1
+des Gesetzes ergeben sich insbesondere, wenn:
+a) sich aus der Erstellung oder Erneuerung von notwendigen Infrastrukturen
+nicht tragbare Abschreibungen und Amortisationen ergeben;
+b) die finanzielle Tragbarkeit und Finanzierbarkeit von Infrastrukturprojekten
+mittel- bis langfristig nicht gewährleistet ist;
+c) die Finanzierung von Infrastrukturprojekten im kantonalen Vergleich zu einer
+überproportionalen Steuerfusserhöhung oder zu einer hohen Nettoverschuldung führt.
+
+§7
+
+b) Verfahren
+
+1 Gesuche für Beiträge an Infrastrukturprojekte nach § 12 des Gesetzes sind an
+
+das Finanzdepartement zu richten.
+2 Das Gesuch hat das Vorhaben inklusive Investitionskosten, Folgekosten, Finanzie-
+
+rung, Tragbarkeit sowie langfristige Finanzplanung zu beschreiben und begründet
+die alternativlose Notwendigkeit des Vorhabens und eines Beitrages des Kantons.
+3 Der Regierungsrat stellt dem Kantonsrat unter Beilage des Gesuchs der Gemeinde innert sechs Monaten Antrag über die Ausrichtung von Beiträgen und
+Auflagen.
+IV. Verfahren
+§8
+
+Erhebung der Finanzdaten
+
+1 Das Finanzdepartement erhebt die erforderlichen Finanzdaten zur Berechnung
+
+des Ressourcen- und Lastenausgleichs und kann zusätzliche Informationen und
+Unterlagen bei den Bezirken und Gemeinden einfordern.
+2 Es beurteilt dabei die Finanzlage und allfällig unzumutbare Belastungen bei
+einzelnen Bezirken und Gemeinden nach § 11 Abs. 1 Bst. b des Gesetzes aufgrund der Finanzdaten.
+§9
+
+Publikation
+
+Der Beschluss des Regierungsrates über die Zusicherungen an die Bezirke und
+Gemeinden und der periodische Wirksamkeitsbericht werden veröffentlicht.
+§ 10
+
+Auszahlung
+
+1 Das Finanzdepartement nimmt die Auszahlung der Beiträge aus dem Ressour-
+
+cen- und dem Lastenausgleich an die Bezirke und Gemeinden in zwei Raten per
+31. März und 30. September im Ausgleichsjahr vor.
+2 Für die Strukturbeiträge an die Gemeinden gelten die Auszahlungstermine nach
+Abs. 1.
+3 Die Auszahlung von Beiträgen an Infrastrukturprojekte erfolgt nach Beschluss
+des Kantonsrates durch das Finanzdepartement.
+
+SRSZ 1.2.2025
+
+3
+
+154.111
+V. Schlussbestimmungen
+§ 11
+
+Aufhebung eines Erlasses
+
+Die Vollzugsverordnung zum Gesetz über den Finanzausgleich vom 15. Januar
+20023 wird aufgehoben.
+§ 12
+
+Inkrafttreten, Veröffentlichung
+
+1 Diese Verordnung tritt am 1. Januar 2025 in Kraft.4
+2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung
+
+aufgenommen.
+
+﻿1 GS 27-37.
+2 SRSZ 154.100.
+﻿3 GS 20-201.
+﻿4 Abl 2024 1525.
+
+4
