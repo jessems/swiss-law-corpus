@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Bundesgesetz vom 15. Dezember 2000 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)"
 short: "HMG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2001-422-20240101-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2001-422-20250101-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Arzneimittel und Medizinprodukte
 
 (Heilmittelgesetz, HMG)
 
-vom 15. Dezember 2000 (Stand am 1. Januar 2024)
+vom 15. Dezember 2000 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -83,14 +83,14 @@ Im Sinne dieses Gesetzes gelten als:
 - a. *Arzneimittel:* Produkte chemischen oder biologischen Ursprungs, die zur medizinischen Einwirkung auf den menschlichen oder tierischen Organismus bestimmt sind oder angepriesen werden, insbesondere zur Erkennung, Verhütung oder Behandlung von Krankheiten, Verletzungen und Behinderungen; zu den Arzneimitteln gehören auch Blut und Blutprodukte;
 - a<sup>bis</sup>.[^9] *Arzneimittel mit Indikationsangabe:*Arzneimittel mit behördlich genehmigter Angabe eines bestimmten Anwendungsgebiets, die zur Anwendung nach den Regeln der medizinischen und pharmazeutischen Wissenschaften bestimmt sind;
 - a<sup>ter</sup>.[^10] *Komplementärarzneimittel mit Indikationsangabe:*Arzneimittel mit behördlich genehmigter Angabe eines bestimmten Anwendungsgebiets, die nach den Herstellungsvorschriften komplementärmedizinischer Therapierichtungen wie der Homöopathie, der anthroposophischen Medizin oder der traditionellen asiatischen Medizin hergestellt und deren Anwendungsgebiet gemäss den Prinzipien der entsprechenden Therapierichtung festgelegt wird;
-- [tab] a<sup>quater</sup>.[^11] *Komplementärarzneimittel ohne Indikationsangabe:* Komplementärarzneimittel ohne behördlich genehmigte Angabe eines bestimmten Anwendungsgebiets, die zur individualtherapeutischen Anwendung bestimmt sind;
-- [tab] a<sup>quinquies</sup>.[^12] *Phytoarzneimittel:* Arzneimittel mit Indikationsangabe, die als Wirkstoffe ausschliesslich einen oder mehrere pflanzliche Stoffe oder pflanzliche Zubereitungen enthalten und die nicht den Komplementärarzneimitteln zuzuordnen sind;
-- [tab] a<sup>sexies</sup>.[^13] *Originalpräparat:*Arzneimittel, das vom Schweizerischen Heilmittelinstitut (Institut) als erstes mit einem bestimmten Wirkstoff zugelassen wird, einschliesslich aller zum gleichen Zeitpunkt oder später zugelassenen Darreichungsformen;
-- [tab] a<sup>septies</sup>.[^14] *Generikum:*ein vom Institut zugelassenes Arzneimittel, das im Wesentlichen gleich ist wie ein Originalpräparat und das mit diesem aufgrund identischer Wirkstoffe sowie seiner Darreichungsform und Dosierung austauschbar ist;
-- [tab] a<sup>octies</sup>.[^15] *Referenzpräparat:*biologisches Arzneimittel, das in der Zulassungsdokumentation für ein Biosimilar als Referenz für die Vergleichbarkeit seiner pharmazeutischen Qualität, Wirksamkeit und Sicherheit herangezogen wird;
-- [tab] a<sup>novies</sup>.[^16] *Biosimilar:*biologisches Arzneimittel, das eine genügende Ähnlichkeit mit einem vom Institut zugelassenen Referenzpräparat aufweist und auf dessen Dokumentation Bezug nimmt;
-- [tab]
-  a<sup>decies</sup>.[^17] *wichtiges**Arzneimittel für seltene Krankheiten (Orphan Drug):*Humanarzneimittel, bei dem nachgewiesen ist, dass:
+- a<sup>quater</sup>.[^11] *Komplementärarzneimittel ohne Indikationsangabe:* Komplementärarzneimittel ohne behördlich genehmigte Angabe eines bestimmten Anwendungsgebiets, die zur individualtherapeutischen Anwendung bestimmt sind;
+- a<sup>quinquies</sup>.[^12] *Phytoarzneimittel:* Arzneimittel mit Indikationsangabe, die als Wirkstoffe ausschliesslich einen oder mehrere pflanzliche Stoffe oder pflanzliche Zubereitungen enthalten und die nicht den Komplementärarzneimitteln zuzuordnen sind;
+- a<sup>sexies</sup>.[^13] *Originalpräparat:*Arzneimittel, das vom Schweizerischen Heilmittelinstitut (Institut) als erstes mit einem bestimmten Wirkstoff zugelassen wird, einschliesslich aller zum gleichen Zeitpunkt oder später zugelassenen Darreichungsformen;
+- a<sup>septies</sup>.[^14] *Generikum:*ein vom Institut zugelassenes Arzneimittel, das im Wesentlichen gleich ist wie ein Originalpräparat und das mit diesem aufgrund identischer Wirkstoffe sowie seiner Darreichungsform und Dosierung austauschbar ist;
+- a<sup>octies</sup>.[^15] *Referenzpräparat:*biologisches Arzneimittel, das in der Zulassungsdokumentation für ein Biosimilar als Referenz für die Vergleichbarkeit seiner pharmazeutischen Qualität, Wirksamkeit und Sicherheit herangezogen wird;
+- a<sup>novies</sup>.[^16] *Biosimilar:*biologisches Arzneimittel, das eine genügende Ähnlichkeit mit einem vom Institut zugelassenen Referenzpräparat aufweist und auf dessen Dokumentation Bezug nimmt;
+- a<sup>decies</sup>.[^17]
+  *wichtiges**Arzneimittel für seltene Krankheiten (Orphan Drug):*Humanarzneimittel, bei dem nachgewiesen ist, dass:
   - 1. es der Erkennung, Verhütung oder Behandlung einer lebensbedrohenden oder chronisch invalidisierenden Erkrankung dient, von der zum Zeitpunkt der Gesuchseinreichung höchstens fünf von zehntausend Personen in der Schweiz betroffen sind, oder
   - 2. ihm oder seinem Wirkstoff von einem anderen Land mit vergleichbarer Arzneimittelkontrolle im Sinne von Artikel 13 der Status als wichtiges Arzneimittel für seltene Krankheiten zuerkannt wird;
 - b.[^18] *Medizinprodukte:*Produkte, einschliesslich Instrumente, Apparate, Geräte, In-vitro-Diagnostika, Software, Implantate, Reagenzien, Materialien und andere Gegenstände oder Stoffe, die für die medizinische Verwendung bestimmt sind oder angepriesen werden und deren Hauptwirkung nicht durch ein Arzneimittel erreicht wird;
@@ -177,7 +177,7 @@ Keine Zulassung brauchen:
 - e. Arzneimittel, die nicht standardisierbar sind;
 - f.[^36] Arzneimittel, die am 1. Januar 2002 in einem Kanton zugelassen waren und sich im Zeitpunkt des Inkrafttretens der Änderung vom 18. März 2016 noch in Verkehr befinden; sie sind entsprechend zu kennzeichnen und dürfen ausschliesslich im betreffenden Kanton in Verkehr gebracht und nur durch Personen abgegeben werden, die nach diesem Gesetz zur Abgabe von Arzneimitteln berechtigt sind.
 
-<sup>2</sup> <sup>bis</sup> Mit der Herstellung von Arzneimitteln nach Absatz 2 Buchstaben a–c<sup>bis</sup> darf ein Betrieb mit Herstellungsbewilligung beauftragt werden (Lohnherstellung).[^37]
+<sup>2bis</sup> Mit der Herstellung von Arzneimitteln nach Absatz 2 Buchstaben a–c<sup>bis</sup> darf ein Betrieb mit Herstellungsbewilligung beauftragt werden (Lohnherstellung).[^37]
 
 <sup>2ter</sup> Betriebe mit einer Herstellungsbewilligung des Instituts können ein Komplementärarzneimittel, für das nachweislich kein alternativ anwendbares und gleichwertiges Arzneimittel verfügbar oder zugelassen ist, auch ohne Lohnherstellungsauftrag nach Absatz 2<sup>bis</sup> herstellen und an Betriebe, die nach Absatz 2 Buchstaben a, b und c herstellberechtigt sind, vertreiben. Ein Betrieb darf pro Wirkstoff und Jahr höchstens 100 Packungen eines solchen Arzneimittels mit insgesamt höchstens 3000 Tagesdosen herstellen; bei homöopathischen und anthroposophischen Arzneimitteln gilt diese Beschränkung für jede Verdünnungsstufe einzeln.[^38]
 
@@ -305,7 +305,7 @@ Das Institut sieht für bestimmte Kategorien von Arzneimitteln vereinfachte Zula
 - a. Arzneimittel mit bekannten Wirkstoffen;
 - a<sup>bis</sup>.[^50] Arzneimittel, deren Wirkstoffe in einem Arzneimittel verwendet werden, das zum Zeitpunkt der Gesuchseinreichung nachweislich seit mindestens 10 Jahren in mindestens einem Land der EU oder EFTA als Arzneimittel zugelassen ist und das hinsichtlich Indikationen, Dosierung und Applikationsart vergleichbar ist;
 - a<sup>ter</sup>.[^51] nicht verschreibungspflichtige Arzneimittel mit Indikationsangabe, die zum Zeitpunkt der Gesuchseinreichung nachweislich seit mindestens 30 Jahren medizinisch verwendet werden, davon mindestens 15 Jahre in Ländern der EU und der EFTA;
-- [tab] a<sup>quater</sup>.[^52]Arzneimittel, die zum Zeitpunkt der Gesuchseinreichung nachweislich mindestens 15 Jahre in einem Kanton als Arzneimittel zugelassen sind;
+- a<sup>quater</sup>.[^52] Arzneimittel, die zum Zeitpunkt der Gesuchseinreichung nachweislich mindestens 15 Jahre in einem Kanton als Arzneimittel zugelassen sind;
 - b.[^53] Komplementärarzneimittel;
 - c.[^54] …
 - c<sup>bis</sup>.[^55] Phytoarzneimittel;
@@ -656,6 +656,18 @@ Unzulässig ist Publikumswerbung für Arzneimittel, die:
 
 ## 6. Abschnitt: Besondere Bestimmungen für Blut und Blutprodukte
 
+###### Art. 33a[^99] Unentgeltlichkeit der Blutspende
+
+<sup>1</sup> Es ist verboten, für die Spende von menschlichem Blut einen finanziellen Gewinn oder einen anderen Vorteil anzubieten, zu gewähren, zu fordern oder anzunehmen.
+
+<sup>2</sup>
+
+Nicht als finanzieller Gewinn oder anderer Vorteil gilt:
+
+- a. der Ersatz des Erwerbsausfalls und des Aufwandes, die der spendenden Person unmittelbar entstehen;
+- b. der Ersatz von Schäden, welche die spendende Person durch die Blutspende erleidet;
+- c. eine nachträgliche symbolische Geste der Dankbarkeit.
+
 ###### Art. 34 Betriebsbewilligung
 
 <sup>1</sup> Wer Menschen Blut entnimmt, um es für Transfusionen oder zur Herstellung von Heilmitteln zu verwenden oder weiterzugeben, benötigt eine Betriebsbewilligung des Instituts.
@@ -675,6 +687,8 @@ Die Bewilligung wird erteilt, wenn:
 
 <sup>1</sup> Für jede einzelne Einfuhr von Blut und Blutprodukten muss eine Einfuhrbewilligung eingeholt werden. Die Einlagerung in ein Zolllager gilt als Einfuhr.
 
+<sup>1bis</sup> Blut und labile Blutprodukte, die für Transfusionen eingeführt werden, müssen den Anforderungen an die Unentgeltlichkeit der Blutspende nach Artikel 33*a* genügen.[^100]
+
 <sup>2</sup> Der Bundesrat kann Ausnahmen von der Einfuhrbewilligung vorsehen, wenn eine Gefährdung von Personen ausgeschlossen ist.
 
 ###### Art. 36 Tauglichkeit der spendenden Person
@@ -687,6 +701,8 @@ Vom Blutspenden auszuschliessen sind Personen:
 
 - a. deren Gesundheit durch die Blutentnahme Schaden erleiden kann;
 - b. durch deren Blut Krankheitserreger übertragen werden können.
+
+<sup>2bis</sup> Die Ausschlusskriterien dürfen niemanden diskriminieren. Soweit sie am Risikoverhalten der spendewilligen Personen anknüpfen, stellen sie auf das individuelle Verhalten ab und müssen wissenschaftlich begründet sein.[^101]
 
 <sup>3</sup> Der Bundesrat regelt die Anforderungen an die Spendetauglichkeit, die Zuständigkeit für deren Abklärung und die dabei zu erhebenden Daten.
 
@@ -749,7 +765,7 @@ Von einer Person, der Blut oder Blutprodukte verabreicht werden, sind aufzuzeich
 
 ###### Art. 40 Aufbewahrungspflicht
 
-<sup>1</sup> Die Aufzeichnungen nach Artikel 39 und alle wichtigen Unterlagen sind während 30 Jahren aufzubewahren.[^99]
+<sup>1</sup> Die Aufzeichnungen nach Artikel 39 und alle wichtigen Unterlagen sind während 30 Jahren aufzubewahren.[^102]
 
 <sup>2</sup>
 
@@ -758,7 +774,7 @@ Der Bundesrat regelt die Einzelheiten. Er kann insbesondere:
 - a. die Übergabe der Aufzeichnungen nach Artikel 39 und der wichtigen Unterlagen ans Institut oder deren Aufbewahrung vorsehen, wenn die Geschäftstätigkeit vor Ablauf der Aufbewahrungsfrist endet;
 - b. für Eigenblutspenden Ausnahmen von der Aufbewahrungspflicht vorsehen.
 
-###### Art. 41 Weitere Vorschriften
+###### Art. 41 Weitere Sicherheitsbestimmungen[^103]
 
 Der Bundesrat kann weitere Sicherheitsmassnahmen vorschreiben; er kann insbesondere festlegen, dass Verfahren, mit welchen allfällige Krankheitserreger entfernt oder inaktiviert werden, erst nach einer Zulassung durch das Institut angewendet werden dürfen.
 
@@ -770,9 +786,9 @@ Der Bundesrat kann weitere Sicherheitsmassnahmen vorschreiben; er kann insbesond
 
 <sup>2</sup> Ist das Arzneimittel für Nutztiere bestimmt, so muss die verschreibende Person auch deren Gesundheitszustand kennen.
 
-<sup>3</sup> Der Bundesrat kann verbieten, dass für Nutztiere Arzneimittel verschrieben und abgegeben oder an Nutztieren Arzneimittel angewendet werden, die nach Artikel 9 Absatz 2 keine Zulassung brauchen. Er kann die Verschreibung, die Abgabe oder die Anwendung auch beschränken.[^100]
+<sup>3</sup> Der Bundesrat kann verbieten, dass für Nutztiere Arzneimittel verschrieben und abgegeben oder an Nutztieren Arzneimittel angewendet werden, die nach Artikel 9 Absatz 2 keine Zulassung brauchen. Er kann die Verschreibung, die Abgabe oder die Anwendung auch beschränken.[^104]
 
-###### Art. 42a[^101] Massnahmen zur Reduktion von Antibiotikaresistenzen
+###### Art. 42a[^105] Massnahmen zur Reduktion von Antibiotikaresistenzen
 
 <sup>1</sup>
 
@@ -795,7 +811,7 @@ Der Bundesrat kann den Kantonen Massnahmen für einen einheitlichen Vollzug vors
 
 ###### Art. 45 Anforderungen
 
-<sup>1</sup> Ein Medizinprodukt darf bei seiner bestimmungsgemässen Verwendung die Gesundheit der Anwenderinnen und Anwender, Konsumentinnen und Konsumenten, Patientinnen und Patienten sowie Dritter nicht gefährden. Die vorgesehene Leistung muss nachgewiesen sein.[^102]
+<sup>1</sup> Ein Medizinprodukt darf bei seiner bestimmungsgemässen Verwendung die Gesundheit der Anwenderinnen und Anwender, Konsumentinnen und Konsumenten, Patientinnen und Patienten sowie Dritter nicht gefährden. Die vorgesehene Leistung muss nachgewiesen sein.[^106]
 
 <sup>2</sup> Wer ein Medizinprodukt in Verkehr bringt, muss nachweisen können, dass es die grundlegenden Anforderungen erfüllt.
 
@@ -803,18 +819,18 @@ Der Bundesrat kann den Kantonen Massnahmen für einen einheitlichen Vollzug vors
 
 Der Bundesrat legt die Anforderungen an Medizinprodukte fest. Er bestimmt insbesondere:
 
-- a.[^103] die grundlegenden Sicherheits- und Leistungsanforderungen;
+- a.[^107] die grundlegenden Sicherheits- und Leistungsanforderungen;
 - b. die Regeln ihrer Klassifizierung;
 - c. die Sprachen für die Produktinformation;
-- d.[^104] die Kennzeichnung der Produkte.
+- d.[^108] die Kennzeichnung der Produkte.
 
-<sup>4</sup> Das Institut bezeichnet im Einvernehmen mit dem Staatssekretariat für Wirtschaft technische Normen und gemeinsame Spezifikationen, die geeignet sind, die grundlegenden Anforderungen zu konkretisieren. Soweit möglich bezeichnet es international harmonisierte Normen. Es veröffentlicht die bezeichneten technischen Normen und gemeinsamen Spezifikationen mit Titel sowie Fundstelle oder Bezugsquelle im Bundesblatt.[^105]
+<sup>4</sup> Das Institut bezeichnet im Einvernehmen mit dem Staatssekretariat für Wirtschaft technische Normen und gemeinsame Spezifikationen, die geeignet sind, die grundlegenden Anforderungen zu konkretisieren. Soweit möglich bezeichnet es international harmonisierte Normen. Es veröffentlicht die bezeichneten technischen Normen und gemeinsamen Spezifikationen mit Titel sowie Fundstelle oder Bezugsquelle im Bundesblatt.[^109]
 
 <sup>5</sup> Der Bundesrat regelt, welche Anforderungen für Medizinprodukte gelten, die für Versuche bestimmt sind.
 
-<sup>6</sup> Er kann Erleichterungen für Medizinprodukte vorsehen, die ausschliesslich in Gesundheitseinrichtungen hergestellt und verwendet werden.[^106]
+<sup>6</sup> Er kann Erleichterungen für Medizinprodukte vorsehen, die ausschliesslich in Gesundheitseinrichtungen hergestellt und verwendet werden.[^110]
 
-<sup>7</sup> Er kann vorsehen, dass Einmalprodukte aufbereitet und wiederverwendet werden dürfen. Er legt die entsprechenden Voraussetzungen fest.[^107]
+<sup>7</sup> Er kann vorsehen, dass Einmalprodukte aufbereitet und wiederverwendet werden dürfen. Er legt die entsprechenden Voraussetzungen fest.[^111]
 
 ###### Art. 46 Konformitätsbewertungsverfahren
 
@@ -833,9 +849,9 @@ Der Bundesrat regelt die Konformitätsbewertungsverfahren. Er bestimmt insbesond
 Er kann:
 
 - a. für bestimmte Medizinprodukte als Teil des Konformitätsnachweises die Durchführung klinischer Versuche vorschreiben;
-- b. für bestimmte Medizinprodukte oder Medizinproduktegruppen Ausnahmen von der Konformitätsbewertung vorsehen.[^108]
+- b. für bestimmte Medizinprodukte oder Medizinproduktegruppen Ausnahmen von der Konformitätsbewertung vorsehen.[^112]
 
-###### Art. 47[^109] Registrierung und Produktidentifikation
+###### Art. 47[^113] Registrierung und Produktidentifikation
 
 <sup>1</sup> Der Hersteller muss Medizinprodukte im Informationssystem nach Artikel 62*c* oder in der Europäischen Datenbank für Medizinprodukte (Eudamed) registrieren. Er muss zudem sicherstellen, dass dem Medizinprodukt ein eindeutiger Produktidentifikator zugewiesen wird.
 
@@ -854,7 +870,7 @@ Als Wirtschaftsakteure gelten:
 - e. die natürlichen und juristischen Personen, die Medizinprodukte kombinieren, um sie in Form eines Systems oder einer Behandlungseinheit in Verkehr zu bringen;
 - f. die natürlichen und juristischen Personen, die Produkte nach Buchstabe e im Hinblick auf ihr Inverkehrbringen sterilisieren.
 
-###### Art. 47a[^110] Dokumentationspflicht
+###### Art. 47a[^114] Dokumentationspflicht
 
 <sup>1</sup> Der Hersteller muss eine technische Dokumentation verfassen.
 
@@ -864,13 +880,13 @@ Als Wirtschaftsakteure gelten:
 
 <sup>4</sup> Der Bundesrat legt fest, für welche Medizinprodukte welche Daten und Informationen in der technischen Dokumentation enthalten sein müssen und wie diese Dokumentation verfügbar gemacht werden muss.
 
-###### Art. 47b[^111] Qualitätsmanagement
+###### Art. 47b[^115] Qualitätsmanagement
 
 <sup>1</sup> Der Hersteller muss ein Qualitätsmanagementsystem einführen und unterhalten, das der Risikoklasse und der Art des Medizinprodukts angemessen ist und die Einhaltung der Anforderungen dieses Gesetzes gewährleistet.
 
 <sup>2</sup> Das Qualitätsmanagementsystem beinhaltet insbesondere ein Risikomanagementsystem sowie ein System zur Überwachung nach dem Inverkehrbringen.
 
-###### Art. 47c[^112] Offenlegungspflicht
+###### Art. 47c[^116] Offenlegungspflicht
 
 <sup>1</sup>
 
@@ -882,13 +898,13 @@ Die Wirtschaftsakteure haben der zuständigen Behörde auf Verlangen offenzulege
 
 <sup>2</sup> Der Bundesrat regelt, wie lange die Angaben aufbewahrt werden müssen.
 
-###### Art. 47d[^113] Finanzielle Deckung und Haftung
+###### Art. 47d[^117] Finanzielle Deckung und Haftung
 
 <sup>1</sup> Der Hersteller oder die bevollmächtigte Person muss über eine ausreichende finanzielle Deckung für Schäden verfügen, die durch fehlerhafte Medizinprodukte verursacht werden.
 
 <sup>2</sup> Die bevollmächtigte Person haftet gegenüber der geschädigten Person solidarisch mit dem Hersteller.
 
-###### Art. 47e[^114] Weitere Pflichten
+###### Art. 47e[^118] Weitere Pflichten
 
 <sup>1</sup>
 
@@ -915,7 +931,7 @@ Zum Schutz der Gesundheit kann der Bundesrat für bestimmte Medizinprodukte:
 - b. für die Abgabe und die Anwendung fachliche und betriebliche Voraussetzungen oder eine Meldepflicht festlegen;
 - c. mit der Abgabe die Auflage verbinden, dass die betreffenden Produkte von ihrer Herstellung bis zur Anwendung verfolgt und zurückverfolgt werden können.
 
-<sup>2</sup> Artikel 26 gilt für Medizinprodukte sinngemäss.[^115]
+<sup>2</sup> Artikel 26 gilt für Medizinprodukte sinngemäss.[^119]
 
 ###### Art. 49 Instandhaltungspflicht
 
@@ -933,9 +949,9 @@ Der Bundesrat kann:
 
 <sup>1</sup> Soweit der Schutz der Gesundheit dies erfordert, kann der Bundesrat für die Ein- und Ausfuhr von bestimmten Medizinprodukten Beschränkungen und Verbote festlegen.
 
-<sup>2</sup> Verlangt ein anderer Staat Ausfuhrzertifikate und Bestätigungen für Medizinprodukte, die eingeführt werden sollen, so kann sie das Institut dem Hersteller oder dem Bevollmächtigten mit Sitz in der Schweiz auf Antrag ausstellen.[^116]
+<sup>2</sup> Verlangt ein anderer Staat Ausfuhrzertifikate und Bestätigungen für Medizinprodukte, die eingeführt werden sollen, so kann sie das Institut dem Hersteller oder dem Bevollmächtigten mit Sitz in der Schweiz auf Antrag ausstellen.[^120]
 
-<sup>3</sup> Wer ein Medizinprodukt in einen Staat, mit dem die Schweiz eine völkerrechtliche Vereinbarung zur gegenseitigen Anerkennung von Konformitätsbewertungen und -verfahren für Medizinprodukte geschlossen hat, ausführt, muss nachweisen können, dass die grundlegenden Anforderungen nach Artikel 45 Absatz 2 erfüllt sind.[^117]
+<sup>3</sup> Wer ein Medizinprodukt in einen Staat, mit dem die Schweiz eine völkerrechtliche Vereinbarung zur gegenseitigen Anerkennung von Konformitätsbewertungen und -verfahren für Medizinprodukte geschlossen hat, ausführt, muss nachweisen können, dass die grundlegenden Anforderungen nach Artikel 45 Absatz 2 erfüllt sind.[^121]
 
 ###### Art. 51 Werbung
 
@@ -957,15 +973,15 @@ Der Bundesrat kann die Werbung für bestimmte Medizinprodukte zum Schutz der Ges
 
 ## 2. Abschnitt: Klinische Versuche
 
-###### Art. 53[^118] Grundsatz
+###### Art. 53[^122] Grundsatz
 
-Auf klinische Versuche mit Heilmitteln am Menschen ist zusätzlich zu den Vorschriften dieses Gesetzes das Humanforschungsgesetz vom 30. September 2011[^119] anwendbar.
+Auf klinische Versuche mit Heilmitteln am Menschen ist zusätzlich zu den Vorschriften dieses Gesetzes das Humanforschungsgesetz vom 30. September 2011[^123] anwendbar.
 
-###### Art. 54[^120] Bewilligungspflicht
+###### Art. 54[^124] Bewilligungspflicht
 
 <sup>1</sup> Klinische Versuche mit Heilmitteln bedürfen vor ihrer Durchführung einer Bewilligung des Instituts.
 
-<sup>2</sup> Ausgenommen von der Bewilligungspflicht sind klinische Versuche mit zugelassenen Arzneimitteln, die gemäss der Fachinformation angewendet werden.[^121]
+<sup>2</sup> Ausgenommen von der Bewilligungspflicht sind klinische Versuche mit zugelassenen Arzneimitteln, die gemäss der Fachinformation angewendet werden.[^125]
 
 <sup>3</sup>
 
@@ -973,7 +989,7 @@ Der Bundesrat kann:
 
 - a. weitere Versuche von der Bewilligungspflicht ausnehmen oder dafür eine Meldepflicht vorsehen;
 - b. klinische Versuche mit Tierheilmitteln einer Bewilligungs- oder Meldepflicht unterstellen;
-- c.[^122] Änderungen klinischer Versuche einer Bewilligungspflicht unterstellen.
+- c.[^126] Änderungen klinischer Versuche einer Bewilligungspflicht unterstellen.
 
 <sup>4</sup>
 
@@ -984,17 +1000,17 @@ Im Rahmen des Bewilligungsverfahrens prüft das Institut:
   bei Medizinprodukten, ob:
   - 1. die Medizinprodukte die Anforderungen nach Artikel 45 erfüllen, soweit die Erfüllung dieser Anforderungen nicht Gegenstand des klinischen Versuchs ist,
   - 2. die Risiken, die mit einem Medizinprodukt zusammenhängen, im klinischen Versuch berücksichtigt werden,
-  - 3. die Angaben zum Medizinprodukt dem wissenschaftlichen Stand entsprechen und im Prüfplan korrekt abgebildet werden.[^123]
+  - 3. die Angaben zum Medizinprodukt dem wissenschaftlichen Stand entsprechen und im Prüfplan korrekt abgebildet werden.[^127]
 
-<sup>5</sup> …[^124]
+<sup>5</sup> …[^128]
 
-<sup>6</sup> Der Bundesrat regelt das Bewilligungsverfahren. Er kann die Form für die Anmeldung vorschreiben und festlegen, dass die Eingabe von Gesuchen, der Schriftenverkehr und die Eröffnung von Entscheiden auf elektronischem Weg erfolgen müssen.[^125]
+<sup>6</sup> Der Bundesrat regelt das Bewilligungsverfahren. Er kann die Form für die Anmeldung vorschreiben und festlegen, dass die Eingabe von Gesuchen, der Schriftenverkehr und die Eröffnung von Entscheiden auf elektronischem Weg erfolgen müssen.[^129]
 
-<sup>7</sup> …[^126]
+<sup>7</sup> …[^130]
 
-<sup>8</sup> Beim Erlass von Vorschriften nach den Absätzen 3 und 6 beachtet der Bundesrat die anerkannten internationalen Regelungen.[^127]
+<sup>8</sup> Beim Erlass von Vorschriften nach den Absätzen 3 und 6 beachtet der Bundesrat die anerkannten internationalen Regelungen.[^131]
 
-###### Art. 54a[^128] Pädiatrisches Prüfkonzept
+###### Art. 54a[^132] Pädiatrisches Prüfkonzept
 
 <sup>1</sup> Für jedes Arzneimittel ist im Hinblick auf dessen Zulassung ein pädiatrisches Prüfkonzept zu erstellen, das die Anforderungen an die Entwicklung des Arzneimittels in der Pädiatrie festlegt und dem Institut zu unterbreiten ist.
 
@@ -1007,9 +1023,9 @@ Der Bundesrat regelt:
 
 <sup>3</sup> Er kann von der Pflicht zur Erstellung eines pädiatrischen Prüfkonzepts absehen, namentlich für Arzneimittel zur Behandlung von Krankheiten, die nur bei Erwachsenen auftreten. Er kann vorsehen, dass ein von einer ausländischen Behörde beurteiltes pädiatrisches Prüfkonzept berücksichtigt wird.
 
-###### Art. 54b[^129] Aufsicht
+###### Art. 54b[^133] Aufsicht
 
-<sup>1</sup> Das Institut kann jederzeit mit einer Inspektion prüfen, ob die Durchführung des klinischen Versuchs den Anforderungen dieses Gesetzes sowie denjenigen des Humanforschungsgesetzes vom 30. September 2011[^130] genügt.
+<sup>1</sup> Das Institut kann jederzeit mit einer Inspektion prüfen, ob die Durchführung des klinischen Versuchs den Anforderungen dieses Gesetzes sowie denjenigen des Humanforschungsgesetzes vom 30. September 2011[^134] genügt.
 
 <sup>2</sup>
 
@@ -1021,9 +1037,9 @@ Der Bundesrat kann unter Beachtung anerkannter internationaler Regelungen Melde-
 
 <sup>3</sup> Er regelt das Meldeverfahren und den Informationsaustausch. Er kann bestimmen, dass die Meldung und der Informationsaustausch auf dem elektronischen Weg erfolgen müssen.
 
-## 2a. Abschnitt: Integrität und Transparenz[^131]
+## 2a. Abschnitt: Integrität und Transparenz[^135]
 
-###### Art. 55[^132] Integrität
+###### Art. 55[^136] Integrität
 
 <sup>1</sup> Personen, die verschreibungspflichtige Arzneimittel verschreiben, abgeben, anwenden oder zu diesem Zweck einkaufen, und Organisationen, die solche Personen beschäftigen, dürfen weder für sich noch zu Gunsten eines Dritten einen nicht gebührenden Vorteil fordern, sich versprechen lassen oder annehmen. Desgleichen ist es verboten, einer solchen Person oder Organisation zu deren Gunsten oder zu Gunsten eines Dritten einen nicht gebührenden Vorteil anzubieten, zu versprechen oder zu gewähren.
 
@@ -1038,7 +1054,7 @@ Keine nicht gebührenden Vorteile sind:
 
 <sup>3</sup> Der Bundesrat regelt die Einzelheiten. Er kann die Anwendbarkeit der Absätze 1 und 2 auf weitere Heilmittelkategorien ausweiten.
 
-###### Art. 56[^133] Transparenzpflicht
+###### Art. 56[^137] Transparenzpflicht
 
 <sup>1</sup> Sämtliche beim Heilmitteleinkauf gewährten Preisrabatte und Rückvergütungen sind in den Belegen und Rechnungen sowie in den Geschäftsbüchern der verkaufenden wie der einkaufenden Personen und Organisationen auszuweisen und den zuständigen Behörden auf Verlangen offenzulegen.
 
@@ -1046,21 +1062,21 @@ Keine nicht gebührenden Vorteile sind:
 
 <sup>3</sup> Er kann bei Heilmitteln mit geringem Risikopotenzial Ausnahmen von der Pflicht nach Absatz 1 vorsehen.
 
-###### Art. 57[^134]
+###### Art. 57[^138]
 
 ## 3. Abschnitt: Marktüberwachung und Durchführung von Inspektionen
 
 ###### Art. 58 Behördliche Marktüberwachung
 
-<sup>1</sup> Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden überwachen im Rahmen ihrer Zuständigkeiten die Rechtmässigkeit der Herstellung, des Vertriebs, der Abgabe, der Instandhaltung und der Anpreisung von Heilmitteln. Zu diesem Zweck können sie angekündigte und unangekündigte Inspektionen durchführen.[^135]
+<sup>1</sup> Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden überwachen im Rahmen ihrer Zuständigkeiten die Rechtmässigkeit der Herstellung, des Vertriebs, der Abgabe, der Instandhaltung und der Anpreisung von Heilmitteln. Zu diesem Zweck können sie angekündigte und unangekündigte Inspektionen durchführen.[^139]
 
 <sup>2</sup> Das Institut überprüft die in Verkehr gebrachten Heilmittel. Es überprüft die Arzneimittel auf ihre Übereinstimmung mit der Zulassung und die Medizinprodukte auf ihre Übereinstimmung mit den gesetzlich vorgesehenen Anforderungen hin.
 
 <sup>3</sup> Das Institut ist zuständig für die Überwachung der Sicherheit der Heilmittel. Zu diesem Zweck sammelt es insbesondere Meldungen nach Artikel 59, wertet sie aus und trifft die erforderlichen Verwaltungsmassnahmen.
 
-<sup>4</sup> Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden können die dazu notwendigen Muster erheben, die erforderlichen Auskünfte oder Unterlagen verlangen und jede andere erforderliche Unterstützung anfordern. Weder die Muster noch jede andere Art der Unterstützung werden abgegolten.[^136]
+<sup>4</sup> Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden können die dazu notwendigen Muster erheben, die erforderlichen Auskünfte oder Unterlagen verlangen und jede andere erforderliche Unterstützung anfordern. Weder die Muster noch jede andere Art der Unterstützung werden abgegolten.[^140]
 
-<sup>5</sup> Die Kantone melden im Rahmen ihrer Überwachungstätigkeit festgestellte Ereignisse, Erkenntnisse und Beanstandungen je nach Zuständigkeit dem Institut oder dem Bundesamt für Gesundheit (BAG). Das Institut oder das BAG trifft die erforderlichen Verwaltungsmassnahmen. Bei einer unmittelbaren und schwerwiegenden Gesundheitsgefährdung können auch Kantone die erforderlichen Verwaltungsmassnahmen treffen.[^137]
+<sup>5</sup> Die Kantone melden im Rahmen ihrer Überwachungstätigkeit festgestellte Ereignisse, Erkenntnisse und Beanstandungen je nach Zuständigkeit dem Institut oder dem Bundesamt für Gesundheit (BAG). Das Institut oder das BAG trifft die erforderlichen Verwaltungsmassnahmen. Bei einer unmittelbaren und schwerwiegenden Gesundheitsgefährdung können auch Kantone die erforderlichen Verwaltungsmassnahmen treffen.[^141]
 
 ###### Art. 59 Meldepflicht, Meldesystem und Melderecht
 
@@ -1073,17 +1089,17 @@ Wer Heilmittel herstellt oder verwendungsfertige Heilmittel vertreibt, muss für
 
 <sup>2</sup> Wer Heilmittel herstellt oder vertreibt, muss dem Institut zudem Qualitätsmängel sowie weitere Erkenntnisse und Bewertungen, welche die Beurteilungsgrundlagen beeinflussen können, melden.
 
-<sup>3</sup> Wer berufsmässig Heilmittel abgibt oder an Menschen oder an Tieren anwendet oder als Medizinalperson dazu berechtigt ist, muss dem Institut schwerwiegende oder bisher nicht bekannte unerwünschte Wirkungen und Vorkommnisse, Beobachtungen anderer schwerwiegender oder bisher nicht bekannter Tatsachen sowie Qualitätsmängel melden, die für die Heilmittelsicherheit von Bedeutung sind.[^138]
+<sup>3</sup> Wer berufsmässig Heilmittel abgibt oder an Menschen oder an Tieren anwendet oder als Medizinalperson dazu berechtigt ist, muss dem Institut schwerwiegende oder bisher nicht bekannte unerwünschte Wirkungen und Vorkommnisse, Beobachtungen anderer schwerwiegender oder bisher nicht bekannter Tatsachen sowie Qualitätsmängel melden, die für die Heilmittelsicherheit von Bedeutung sind.[^142]
 
-<sup>3bis</sup> Wer Heilmittel herstellt oder in Verkehr bringt, muss dem Institut jeden Verdacht auf illegalen Heilmittelhandel durch Dritte melden, den er im Zusammenhang mit seiner Tätigkeit, mit einem seiner Produkte oder mit dessen Bestandteilen feststellt.[^139]
+<sup>3bis</sup> Wer Heilmittel herstellt oder in Verkehr bringt, muss dem Institut jeden Verdacht auf illegalen Heilmittelhandel durch Dritte melden, den er im Zusammenhang mit seiner Tätigkeit, mit einem seiner Produkte oder mit dessen Bestandteilen feststellt.[^143]
 
 <sup>4</sup> Konsumentinnen und Konsumenten, Patientinnen und Patienten und deren Organisationen sowie interessierte Dritte können dem Institut unerwünschte Wirkungen von Heilmitteln und Vorkommnisse melden.
 
-<sup>5</sup> Die Meldungen nach den Absätzen 1–3 sind gemäss den anerkannten Regeln der Guten Vigilance-Praxis zu erstatten.[^140]
+<sup>5</sup> Die Meldungen nach den Absätzen 1–3 sind gemäss den anerkannten Regeln der Guten Vigilance-Praxis zu erstatten.[^144]
 
-<sup>6</sup> Der Bundesrat umschreibt die anerkannten Regeln der Guten Vigilance-Praxis näher. Er berücksichtigt dabei international anerkannte Richtlinien und Normen.[^141]
+<sup>6</sup> Der Bundesrat umschreibt die anerkannten Regeln der Guten Vigilance-Praxis näher. Er berücksichtigt dabei international anerkannte Richtlinien und Normen.[^145]
 
-<sup>7</sup> Angestellte von Personen und Organisationen, die Heilmittel herstellen, vertreiben, verschreiben oder abgeben, sind berechtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf eine Widerhandlung gegen Bestimmungen dieses Gesetzes schliessen lassen.[^142]
+<sup>7</sup> Angestellte von Personen und Organisationen, die Heilmittel herstellen, vertreiben, verschreiben oder abgeben, sind berechtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf eine Widerhandlung gegen Bestimmungen dieses Gesetzes schliessen lassen.[^146]
 
 ###### Art. 60 Zuständigkeit zur Durchführung von Inspektionen
 
@@ -1103,7 +1119,7 @@ Es ist zuständig für Inspektionen nach den Artikeln 6, 19 und 28 in folgenden 
 
 <sup>5</sup> Die Kantone können regionale oder andere kantonale Inspektorate oder das Institut zu Inspektionen nach Absatz 3 beiziehen oder mit solchen Inspektionen beauftragen.
 
-## 4. Abschnitt: Schweigepflicht und Datenbearbeitung[^143]
+## 4. Abschnitt: Schweigepflicht und Datenbearbeitung[^147]
 
 ###### Art. 61 Schweigepflicht
 
@@ -1115,18 +1131,18 @@ Die mit dem Vollzug dieses Gesetzes beauftragten Personen unterstehen der Schwei
 
 <sup>2</sup> Der Bundesrat kann festlegen, welche Daten von der zuständigen Behörde veröffentlicht werden.
 
-###### Art. 62a[^144] Bearbeitung von Personendaten
+###### Art. 62a[^148] Bearbeitung von Personendaten
 
 <sup>1</sup>
 
-Stellen des Bundes und der Kantone, regionale Zentren und mit Vollzugsaufgaben betraute Dritte können, soweit es zur Erfüllung ihrer Aufgaben nach diesem Gesetz erforderlich ist, folgende besonders schützenswerte Personendaten bearbeiten:[^145]
+Stellen des Bundes und der Kantone, regionale Zentren und mit Vollzugsaufgaben betraute Dritte können, soweit es zur Erfüllung ihrer Aufgaben nach diesem Gesetz erforderlich ist, folgende besonders schützenswerte Personendaten bearbeiten:[^149]
 
 - a.
   Daten über die Gesundheit:
-  - 1.[^146] zur behördlichen Marktüberwachung,
+  - 1.[^150] zur behördlichen Marktüberwachung,
   - 2. zur Wahrnehmung der Vigilance im Rahmen eingehender Meldungen über unerwünschte Wirkungen und Vorkommnisse sowie über Qualitätsmängel,
   - 3. zur Überprüfung von klinischen Versuchen im Rahmen eingehender Meldungen und mittels Inspektionen, oder
-  - 4.[^147] im Rahmen von Gesuchen für befristete Bewilligungen nach Artikel 9*b* Absatz 1 sowie für Ausnahmebewilligungen für Medizinprodukte nach Artikel 46 Absatz 3 Buchstabe b;
+  - 4.[^151] im Rahmen von Gesuchen für befristete Bewilligungen nach Artikel 9*b* Absatz 1 sowie für Ausnahmebewilligungen für Medizinprodukte nach Artikel 46 Absatz 3 Buchstabe b;
 - b.
   Daten über administrative oder strafrechtliche Verfolgungen und Sanktionen:
   - 1. im Rahmen von Verfahren zur Erteilung von Betriebsbewilligungen, oder
@@ -1144,13 +1160,13 @@ Der Bundesrat erlässt Ausführungsbestimmungen über:
 - d. die Archivierung und Vernichtung der Daten;
 - e. die Datensicherheit.
 
-###### Art. 62b[^148] Zusammenarbeit mit dem privaten Sektor
+###### Art. 62b[^152] Zusammenarbeit mit dem privaten Sektor
 
-<sup>1</sup> Das Institut und das Bundesamt für Zoll und Grenzsicherheit (BAZG) sind nach einer Interessenabwägung berechtigt, der Inhaberin oder dem Inhaber einer Betriebsbewilligung oder einer Zulassung für Arzneimittel sowie jeder Person, die ein Medizinprodukt in Verkehr bringt, nach diesem Gesetz gesammelte, vertrauliche Daten im Einzelfall bekannt zu geben, einschliesslich besonders schützenswerter Daten nach Artikel 5 Buchstabe c Ziffer 5 des Datenschutzgesetzes vom 25. September 2020[^149], sofern diese Massnahme für notwendig erachtet wird, um einen mutmasslichen illegalen Heilmittelhandel aufzudecken und zu bekämpfen.[^150]
+<sup>1</sup> Das Institut und das Bundesamt für Zoll und Grenzsicherheit (BAZG) sind nach einer Interessenabwägung berechtigt, der Inhaberin oder dem Inhaber einer Betriebsbewilligung oder einer Zulassung für Arzneimittel sowie jeder Person, die ein Medizinprodukt in Verkehr bringt, nach diesem Gesetz gesammelte, vertrauliche Daten im Einzelfall bekannt zu geben, einschliesslich besonders schützenswerter Daten nach Artikel 5 Buchstabe c Ziffer 5 des Datenschutzgesetzes vom 25. September 2020[^153], sofern diese Massnahme für notwendig erachtet wird, um einen mutmasslichen illegalen Heilmittelhandel aufzudecken und zu bekämpfen.[^154]
 
 <sup>2</sup> Persönliche Patientendaten dürfen nicht bekannt gegeben werden.
 
-###### Art. 62c[^151] Informationssystem Medizinprodukte
+###### Art. 62c[^155] Informationssystem Medizinprodukte
 
 <sup>1</sup> Das Institut führt zur Erfüllung seiner Aufgaben ein Informationssystem Medizinprodukte; dieses dient insbesondere der Gewährleistung der Sicherheit von Medizinprodukten sowie von deren Vigilance und Überwachung.
 
@@ -1175,9 +1191,9 @@ Der Bundesrat regelt:
 
 <sup>2</sup> Der Bundesrat kann vorsehen, dass Daten weiteren Behörden oder Organisationen bekannt gegeben werden dürfen, wenn es für den Vollzug dieses Gesetzes erforderlich ist.
 
-<sup>3</sup> Er kann vorsehen, dass das Institut weiteren Bundesbehörden Daten bekannt geben darf, wenn dies für den Vollzug von Bundesgesetzen im Bereich der Gesundheit erforderlich ist.[^152]
+<sup>3</sup> Er kann vorsehen, dass das Institut weiteren Bundesbehörden Daten bekannt geben darf, wenn dies für den Vollzug von Bundesgesetzen im Bereich der Gesundheit erforderlich ist.[^156]
 
-###### Art. 64[^153] Voraussetzungen für die Bekanntgabe von Daten und Informationen ins Ausland
+###### Art. 64[^157] Voraussetzungen für die Bekanntgabe von Daten und Informationen ins Ausland
 
 <sup>1</sup>
 
@@ -1215,7 +1231,7 @@ Das Institut ist berechtigt, der Weltgesundheitsorganisation über die internati
 - a. nicht öffentlich zugängliche Informationen und die Gesundheit betreffende Personendaten, zusammen mit den Initialen, dem Geschlecht und dem Jahrgang der betroffenen Person;
 - b. einen Bericht über die unerwünschten Wirkungen.
 
-###### Art. 64a[^154] Grenzüberschreitende Kontrollen
+###### Art. 64a[^158] Grenzüberschreitende Kontrollen
 
 <sup>1</sup>
 
@@ -1228,9 +1244,9 @@ Ausländische zuständige Behörden sind berechtigt, nach Meldung an das Institu
 
 <sup>2</sup> Das Institut kann die ausländische Behörde bei ihrer Kontrolle begleiten.
 
-<sup>3</sup> Es kann im Ausland nach Rücksprache mit den zuständigen Behörden Kontrollen von Betrieben durchführen, die im Heilmittelbereich tätig sind, wenn dies für die Gewährleistung des Gesundheitsschutzes erforderlich ist. Es kann zudem an Kontrollen ausländischer zuständiger Behörden teilnehmen.[^155]
+<sup>3</sup> Es kann im Ausland nach Rücksprache mit den zuständigen Behörden Kontrollen von Betrieben durchführen, die im Heilmittelbereich tätig sind, wenn dies für die Gewährleistung des Gesundheitsschutzes erforderlich ist. Es kann zudem an Kontrollen ausländischer zuständiger Behörden teilnehmen.[^159]
 
-## 4a. Abschnitt:[^156] Informationssystem Antibiotika in der Veterinärmedizin
+## 4a. Abschnitt:[^160] Informationssystem Antibiotika in der Veterinärmedizin
 
 ###### Art. 64b Bearbeitung von Personendaten
 
@@ -1261,7 +1277,7 @@ Das Informationssystem Antibiotika enthält Personendaten einschliesslich:
 Das Informationssystem Antibiotika bezieht:
 
 - a. Daten aus anderen Anwendungen des gemeinsamen zentralen Informationssystems entlang der Lebensmittelkette gemäss Artikel 64*c* Absatz 2;
-- b. Personendaten aus dem Register der universitären Medizinalberufe nach den Artikeln 51–54 des Medizinalberufegesetzes vom 23. Juni 2006[^157] (Medizinalberuferegister).
+- b. Personendaten aus dem Register der universitären Medizinalberufe nach den Artikeln 51–54 des Medizinalberufegesetzes vom 23. Juni 2006[^161] (Medizinalberuferegister).
 
 ###### Art. 64e Zugriff auf das Informationssystem Antibiotika
 
@@ -1277,7 +1293,7 @@ Im Rahmen ihrer gesetzlichen Aufgaben können die folgenden Behörden Daten im I
 Zur Erfüllung ihrer gesetzlichen Aufgaben können die folgenden Stellen oder Personen Daten im Informationssystem Antibiotika online abrufen:
 
 - a. das BLV und die kantonalen Vollzugsbehörden: Vertriebs-, Verschreibungs‑, Abgabe- und Anwendungsdaten;
-- b. das BLW: Vertriebs-, Verschreibungs-, Abgabe- und Anwendungsdaten zur Erfüllung seiner nach dem Landwirtschaftsgesetz vom 29. April 1998[^158] übertragenen Aufgaben;
+- b. das BLW: Vertriebs-, Verschreibungs-, Abgabe- und Anwendungsdaten zur Erfüllung seiner nach dem Landwirtschaftsgesetz vom 29. April 1998[^162] übertragenen Aufgaben;
 - c. Tierhalterinnen und Tierhalter: Daten, die sie selbst betreffen;
 - d. Tierärztinnen und Tierärzte sowie die weiteren der Meldepflicht nach Artikel 64*f* Buchstabe h unterstellten Personen: Daten, die sie selbst betreffen, sowie Daten, die sie gemeldet haben.
 
@@ -1293,37 +1309,37 @@ Der Bundesrat regelt für das Informationssystem Antibiotika:
 - f. die Aufbewahrungs- und Vernichtungsfrist;
 - g. die Archivierung;
 - h. die Meldepflichten der Personen, die Antibiotika vertreiben, verschreiben, abgeben und anwenden; von der Meldepflicht ausgenommen sind Tierhalterinnen und Tierhalter;
-- i. den Bezug von Daten zur Tierärzteschaft aus dem Medizinalberuferegister nach Artikel 51–54 des Medizinalberufegesetzes 23. Juni 2006[^159].
+- i. den Bezug von Daten zur Tierärzteschaft aus dem Medizinalberuferegister nach Artikel 51–54 des Medizinalberufegesetzes 23. Juni 2006[^163].
 
 ###### Art. 64g Gebrauch des Informationssystems Antibiotika durch die Kantone
 
 Die Kantone, die das Informationssystem Antibiotika für ihre eigenen Vollzugsaufgaben nutzen, sind verpflichtet, für ihren Bereich gleichwertige Datenschutzbestimmungen zu erlassen und ein Organ zu bezeichnen, welches deren Einhaltung überwacht.
 
-## 5. Abschnitt: Gebühren und Aufsichtsabgabe[^160]
+## 5. Abschnitt: Gebühren und Aufsichtsabgabe[^164]
 
 ###### Art. 65
 
 <sup>1</sup> Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden erheben für ihre Bewilligungen, Kontrollen und Dienstleistungen Gebühren. Das Institut kann zudem Gebühren erheben für die Entgegennahme von Meldungen.
 
-<sup>2</sup> Es erhebt von den Zulassungsinhaberinnen eine Aufsichtsabgabe für die Finanzierung der Kosten, die ihm im Bereich Arzneimittel entstehen und weder durch Gebühren nach Absatz 1 noch durch Abgeltungen des Bundes nach Artikel 77 Absatz 2 Buchstabe a gedeckt sind.[^161]
+<sup>2</sup> Es erhebt von den Zulassungsinhaberinnen eine Aufsichtsabgabe für die Finanzierung der Kosten, die ihm im Bereich Arzneimittel entstehen und weder durch Gebühren nach Absatz 1 noch durch Abgeltungen des Bundes nach Artikel 77 Absatz 2 Buchstabe a gedeckt sind.[^165]
 
-<sup>3</sup> Die Aufsichtsabgabe wird auf dem Fabrikabgabepreis der in der Schweiz verkauften zugelassenen verwendungsfertigen Arzneimittel erhoben. Der Abgabesatz beträgt maximal 15 Promille des Fabrikabgabepreises. Die Einnahmen aus der Abgabe dürfen insgesamt 10 Promille des Erlöses aller im jeweiligen Abgabejahr verkauften Arzneimittel nicht übersteigen.[^162]
+<sup>3</sup> Die Aufsichtsabgabe wird auf dem Fabrikabgabepreis der in der Schweiz verkauften zugelassenen verwendungsfertigen Arzneimittel erhoben. Der Abgabesatz beträgt maximal 15 Promille des Fabrikabgabepreises. Die Einnahmen aus der Abgabe dürfen insgesamt 10 Promille des Erlöses aller im jeweiligen Abgabejahr verkauften Arzneimittel nicht übersteigen.[^166]
 
-<sup>4</sup> Der Bundesrat regelt die Einzelheiten der Aufsichtsabgabe, namentlich den für die einzelnen Preiskategorien anzuwendenden Abgabesatz.[^163]
+<sup>4</sup> Der Bundesrat regelt die Einzelheiten der Aufsichtsabgabe, namentlich den für die einzelnen Preiskategorien anzuwendenden Abgabesatz.[^167]
 
-<sup>5</sup> Der Institutsrat legt seine Gebühren nach Absatz 1 in der Gebührenverordnung des Instituts fest. Die Gebührenverordnung ist dem Bundesrat zur Genehmigung zu unterbreiten.[^164]
+<sup>5</sup> Der Institutsrat legt seine Gebühren nach Absatz 1 in der Gebührenverordnung des Instituts fest. Die Gebührenverordnung ist dem Bundesrat zur Genehmigung zu unterbreiten.[^168]
 
-<sup>6</sup> Der Bundesrat kann vom Institut im Rahmen der strategischen Ziele verlangen, auf die Erhebung von Gebühren für bestimmte Bewilligungen, Kontrollen oder Dienstleistungen ganz oder teilweise zu verzichten.[^165]
+<sup>6</sup> Der Bundesrat kann vom Institut im Rahmen der strategischen Ziele verlangen, auf die Erhebung von Gebühren für bestimmte Bewilligungen, Kontrollen oder Dienstleistungen ganz oder teilweise zu verzichten.[^169]
 
 ## 6. Abschnitt: Verwaltungsmassnahmen
 
 ###### Art. 66 Allgemeines
 
-<sup>1</sup> Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden können in ihrem Zuständigkeitsbereich alle Verwaltungsmassnahmen treffen, die zum Vollzug dieses Gesetzes erforderlich sind.[^166]
+<sup>1</sup> Das Institut und die anderen mit dem Vollzug dieses Gesetzes betrauten Behörden können in ihrem Zuständigkeitsbereich alle Verwaltungsmassnahmen treffen, die zum Vollzug dieses Gesetzes erforderlich sind.[^170]
 
 <sup>2</sup>
 
-Insbesondere können sie:[^167]
+Insbesondere können sie:[^171]
 
 - a. Beanstandungen aussprechen und eine angemessene Frist zur Wiederherstellung des rechtmässigen Zustandes ansetzen;
 - b. Bewilligungen und Zulassungen sistieren oder widerrufen;
@@ -1338,42 +1354,42 @@ Insbesondere können sie:[^167]
 Sie können bei einer Person unter fiktivem Namen Heilmittel bestellen, wenn:
 
 - a. der Verdacht besteht, dass diese Person unrechtmässig Heilmittel herstellt, einführt, ausführt oder in Verkehr bringt; und
-- b. die bisherigen Abklärungen erfolglos geblieben sind oder weitere Abklärungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.[^168]
+- b. die bisherigen Abklärungen erfolglos geblieben sind oder weitere Abklärungen sonst aussichtslos wären oder unverhältnismässig erschwert würden.[^172]
 
-<sup>4</sup> Die Zollorgane sind berechtigt, Heilmittelsendungen an der Grenze, in Zollfreilagern oder in Zolllagern zurückzuhalten, wenn der Verdacht besteht, dass der Empfänger oder Absender in der Schweiz mit dem Inhalt der Sendung gegen die Bestimmungen über die Einfuhr, die Herstellung, das Inverkehrbringen oder die Ausfuhr von Heilmitteln verstösst.[^169]
+<sup>4</sup> Die Zollorgane sind berechtigt, Heilmittelsendungen an der Grenze, in Zollfreilagern oder in Zolllagern zurückzuhalten, wenn der Verdacht besteht, dass der Empfänger oder Absender in der Schweiz mit dem Inhalt der Sendung gegen die Bestimmungen über die Einfuhr, die Herstellung, das Inverkehrbringen oder die Ausfuhr von Heilmitteln verstösst.[^173]
 
-<sup>5</sup> Sie können die Vollzugsbehörden beiziehen. Diese nehmen die weiteren Abklärungen vor und treffen die erforderlichen Massnahmen. Insbesondere können sie bei den Anbieterinnen von Postdiensten den Namen und die Adresse der Inhaberin oder des Inhabers eines Postfachs verlangen. Die Anbieterinnen sind in diesem Fall zur Auskunft verpflichtet.[^170]
+<sup>5</sup> Sie können die Vollzugsbehörden beiziehen. Diese nehmen die weiteren Abklärungen vor und treffen die erforderlichen Massnahmen. Insbesondere können sie bei den Anbieterinnen von Postdiensten den Namen und die Adresse der Inhaberin oder des Inhabers eines Postfachs verlangen. Die Anbieterinnen sind in diesem Fall zur Auskunft verpflichtet.[^174]
 
 <sup>6</sup>
 
 Die Vollzugsbehörden informieren die betroffenen Personen spätestens nach Abschluss des Verfahrens über:
 
 - a. die Bestellung unter fiktivem Namen;
-- b. die Einholung der Auskunft und den Grund dazu.[^171]
+- b. die Einholung der Auskunft und den Grund dazu.[^175]
 
 ###### Art. 67 Information der Öffentlichkeit
 
-<sup>1</sup> Das Institut sorgt dafür, dass die Öffentlichkeit über besondere Ereignisse im Zusammenhang mit Heilmitteln, welche die Gesundheit gefährden, informiert wird und Verhaltensempfehlungen erhält. Es veröffentlicht Informationen von allgemeinem Interesse aus dem Bereich Heilmittel, insbesondere über Zulassungs- und Widerrufsentscheide sowie Erkenntnisse im Rahmen der Marktüberwachung.[^172]
+<sup>1</sup> Das Institut sorgt dafür, dass die Öffentlichkeit über besondere Ereignisse im Zusammenhang mit Heilmitteln, welche die Gesundheit gefährden, informiert wird und Verhaltensempfehlungen erhält. Es veröffentlicht Informationen von allgemeinem Interesse aus dem Bereich Heilmittel, insbesondere über Zulassungs- und Widerrufsentscheide sowie Erkenntnisse im Rahmen der Marktüberwachung.[^176]
 
-<sup>1</sup> <sup>bis</sup><sup></sup>Die Fachinformationen enthalten sämtliche Wirk- und Hilfsstoffe eines Arzneimittels.[^173]
+<sup>1bis</sup> Die Fachinformationen enthalten sämtliche Wirk- und Hilfsstoffe eines Arzneimittels.[^177]
 
 <sup>2</sup> Die zuständigen Bundesstellen können die Öffentlichkeit zum Schutz der Gesundheit und zur Bekämpfung des Heilmittelmissbrauchs über die sachgerechte Verwendung von Heilmitteln informieren.
 
-<sup>3</sup> Die Zulassungsinhaberinnen, die Vertreterinnen und Vertreter der interessierten Medizinalberufe, die Personen mit einer eigenverantwortlichen Abgabekompetenz nach Artikel 25 sowie die Patientinnen und Patienten oder deren Verbände führen gemeinsam eine Einrichtung in Form einer Stiftung, welche ein elektronisches Verzeichnis mit den gesetzlich vorgeschriebenen Inhalten der Arzneimittelinformationen im Human- und Veterinärbereich betreibt.[^174]
+<sup>3</sup> Die Zulassungsinhaberinnen, die Vertreterinnen und Vertreter der interessierten Medizinalberufe, die Personen mit einer eigenverantwortlichen Abgabekompetenz nach Artikel 25 sowie die Patientinnen und Patienten oder deren Verbände führen gemeinsam eine Einrichtung in Form einer Stiftung, welche ein elektronisches Verzeichnis mit den gesetzlich vorgeschriebenen Inhalten der Arzneimittelinformationen im Human- und Veterinärbereich betreibt.[^178]
 
-<sup>4</sup> Die Einrichtung veröffentlicht im elektronischen Verzeichnis nach Absatz 3 den Inhalt der Arzneimittelinformationen der Zulassungsinhaberinnen vollständig und aktuell in geeigneter und strukturierter Form auf deren Kosten. Ein einfaches Verzeichnis mit den vollständigen und aktuellen Arzneimittelinformationen ist für alle öffentlich und kostenlos zugänglich.[^175]
+<sup>4</sup> Die Einrichtung veröffentlicht im elektronischen Verzeichnis nach Absatz 3 den Inhalt der Arzneimittelinformationen der Zulassungsinhaberinnen vollständig und aktuell in geeigneter und strukturierter Form auf deren Kosten. Ein einfaches Verzeichnis mit den vollständigen und aktuellen Arzneimittelinformationen ist für alle öffentlich und kostenlos zugänglich.[^179]
 
-<sup>5</sup> Die Zulassungsinhaberinnen liefern der Einrichtung die gesetzlich vorgeschriebenen Inhalte der Arzneimittelinformationen in der dafür vorgesehenen Form. Kommen die Zulassungsinhaberinnen dieser Pflicht nicht nach, so erstellt die Einrichtung die Strukturierung auf deren Kosten.[^176]
+<sup>5</sup> Die Zulassungsinhaberinnen liefern der Einrichtung die gesetzlich vorgeschriebenen Inhalte der Arzneimittelinformationen in der dafür vorgesehenen Form. Kommen die Zulassungsinhaberinnen dieser Pflicht nicht nach, so erstellt die Einrichtung die Strukturierung auf deren Kosten.[^180]
 
-<sup>6</sup> Die Einrichtung legt unter Einbezug des Instituts und der Personen mit der Kompetenz zur eigenverantwortlichen Abgabe nach Artikel 25 die Anforderungen an Umfang und Struktur der Daten nach Absatz 4 und deren Lieferung nach Absatz<sup></sup>5 fest. Sie berücksichtigt dafür soweit möglich die einschlägigen internationalen Standards.[^177]
+<sup>6</sup> Die Einrichtung legt unter Einbezug des Instituts und der Personen mit der Kompetenz zur eigenverantwortlichen Abgabe nach Artikel 25 die Anforderungen an Umfang und Struktur der Daten nach Absatz 4 und deren Lieferung nach Absatz<sup></sup>5 fest. Sie berücksichtigt dafür soweit möglich die einschlägigen internationalen Standards.[^181]
 
-<sup>7</sup> Die zuständigen Bundesstellen können über den Verzeichnisdienst weitere behördlich veröffentlichte Informationen zugänglich machen.[^178]
+<sup>7</sup> Die zuständigen Bundesstellen können über den Verzeichnisdienst weitere behördlich veröffentlichte Informationen zugänglich machen.[^182]
 
-<sup>8</sup> Kommt die Einrichtung ihrer Aufgabe nicht nach, veröffentlicht das Institut die gesetzlich vorgeschriebenen Inhalte der Arzneimittelinformationen auf Kosten der Zulassungsinhaberinnen in Form eines elektronischen Verzeichnisses. Das Institut kann die Erstellung und den Betrieb des Verzeichnisses an Dritte übertragen.[^179]
+<sup>8</sup> Kommt die Einrichtung ihrer Aufgabe nicht nach, veröffentlicht das Institut die gesetzlich vorgeschriebenen Inhalte der Arzneimittelinformationen auf Kosten der Zulassungsinhaberinnen in Form eines elektronischen Verzeichnisses. Das Institut kann die Erstellung und den Betrieb des Verzeichnisses an Dritte übertragen.[^183]
 
-<sup>9</sup> Das Institut veröffentlicht, sobald es ein Gesuch um Zulassung eines Arzneimittels erhalten hat, die Indikation, die Wirkstoffe dieses Arzneimittels sowie Name und Adresse des Gesuchstellers, sofern der Veröffentlichung keine schützenswerten Geheimhaltungsinteressen entgegenstehen.[^180]
+<sup>9</sup> Das Institut veröffentlicht, sobald es ein Gesuch um Zulassung eines Arzneimittels erhalten hat, die Indikation, die Wirkstoffe dieses Arzneimittels sowie Name und Adresse des Gesuchstellers, sofern der Veröffentlichung keine schützenswerten Geheimhaltungsinteressen entgegenstehen.[^184]
 
-###### Art. 67a[^181] Information über den Arzneimitteleinsatz in bestimmten Bevölkerungsgruppen
+###### Art. 67a[^185] Information über den Arzneimitteleinsatz in bestimmten Bevölkerungsgruppen
 
 <sup>1</sup> Der Bundesrat kann zur Verbesserung der Sicherheit des Arzneimitteleinsatzes in der Pädiatrie die Sammlung, Harmonisierung, Auswertung und Veröffentlichung von Daten vorsehen, welche die Verschreibung, Abgabe und Anwendung von Arzneimitteln betreffen.
 
@@ -1390,7 +1406,7 @@ Der Bundesrat:
 
 <sup>5</sup> Der Bundesrat kann die Tätigkeiten nach den Absätzen 1 und 2 auf weitere spezifische Bevölkerungsgruppen ausdehnen. Er kann die Einsetzung beratender Fachkommissionen oder den Beizug von Expertinnen und Experten vorsehen.
 
-###### Art. 67b[^182] Veröffentlichung von Ergebnissen klinischer Versuche
+###### Art. 67b[^186] Veröffentlichung von Ergebnissen klinischer Versuche
 
 <sup>1</sup> Der Bundesrat kann unter Berücksichtigung international anerkannter Regelungen vorsehen, dass Ergebnisse klinischer Versuche, welche im Hinblick auf die Entwicklung eines Humanarzneimittels durchgeführt wurden, nach dem Zulassungsentscheid veröffentlicht werden.
 
@@ -1422,21 +1438,21 @@ Der Bundesrat:
 
 <sup>5</sup> Es kann beratende Kommissionen sowie Expertinnen und Experten einsetzen.
 
-## 2. Abschnitt: Aufgaben und strategische Ziele[^183]
+## 2. Abschnitt: Aufgaben und strategische Ziele[^187]
 
 ###### Art. 69 Aufgaben
 
-<sup>1</sup> Das Institut erfüllt die Aufgaben, die ihm gemäss diesem Gesetz sowie weiteren Bundesgesetzen zugewiesen sind.[^184]
+<sup>1</sup> Das Institut erfüllt die Aufgaben, die ihm gemäss diesem Gesetz sowie weiteren Bundesgesetzen zugewiesen sind.[^188]
 
-<sup>1bis</sup> Der Bundesrat kann dem Institut gegen Abgeltung weitere Aufgaben übertragen, die in engem Bezug zu den ihm gesetzlich übertragenen Aufgaben stehen und deren Erfüllung nicht beeinträchtigen.[^185]
+<sup>1bis</sup> Der Bundesrat kann dem Institut gegen Abgeltung weitere Aufgaben übertragen, die in engem Bezug zu den ihm gesetzlich übertragenen Aufgaben stehen und deren Erfüllung nicht beeinträchtigen.[^189]
 
-<sup>2</sup> Das Institut kann gegen Entgelt Dienstleistungen im Rahmen der Aufgaben nach diesem Gesetz für andere Behörden und internationale Organisationen erbringen, sofern diese die Unabhängigkeit des Instituts nicht gefährden.[^186]
+<sup>2</sup> Das Institut kann gegen Entgelt Dienstleistungen im Rahmen der Aufgaben nach diesem Gesetz für andere Behörden und internationale Organisationen erbringen, sofern diese die Unabhängigkeit des Instituts nicht gefährden.[^190]
 
 <sup>3</sup> Der Bundesrat kann das Institut beauftragen, bei der Vorbereitung der Erlasse auf dem Gebiet der Heilmittel mitzuwirken.
 
-<sup>4</sup> Das Institut ist die nationale Zentral- und Kontaktstelle nach den Artikeln 17 Absatz 3 und 22 Absatz 2 des Übereinkommens des Europarats vom 28. Oktober 2011[^187] über die Fälschung von Arzneimitteln und Medizinprodukten und über ähnliche die öffentliche Gesundheit gefährdende Straftaten. Es steht in Verbindung mit den bezeichneten ausländischen Kontaktstellen.[^188]
+<sup>4</sup> Das Institut ist die nationale Zentral- und Kontaktstelle nach den Artikeln 17 Absatz 3 und 22 Absatz 2 des Übereinkommens des Europarats vom 28. Oktober 2011[^191] über die Fälschung von Arzneimitteln und Medizinprodukten und über ähnliche die öffentliche Gesundheit gefährdende Straftaten. Es steht in Verbindung mit den bezeichneten ausländischen Kontaktstellen.[^192]
 
-###### Art. 70[^189] Strategische Ziele
+###### Art. 70[^193] Strategische Ziele
 
 <sup>1</sup> Der Bundesrat genehmigt auf Vorschlag des Institutsrats die strategischen Ziele des Instituts für einen Zeitraum von vier Jahren.
 
@@ -1444,7 +1460,7 @@ Der Bundesrat:
 
 ## 3. Abschnitt: Organe und Zuständigkeiten
 
-###### Art. 71[^190] Organe
+###### Art. 71[^194] Organe
 
 <sup>1</sup>
 
@@ -1458,7 +1474,7 @@ Die Organe des Instituts sind:
 
 <sup>3</sup> Der Bundesrat kann einzelne oder mehrere Mitglieder des Institutsrats aus wichtigen Gründen abberufen.
 
-###### Art. 71a[^191] Offenlegung der Interessenbindungen der Mitglieder des Institutsrats
+###### Art. 71a[^195] Offenlegung der Interessenbindungen der Mitglieder des Institutsrats
 
 <sup>1</sup> Die Mitglieder des Institutsrats legen dem Bundesrat ihre Interessenbindungen vor ihrer Wahl offen.
 
@@ -1468,11 +1484,11 @@ Die Organe des Instituts sind:
 
 <sup>4</sup> Das Institut aktualisiert das Verzeichnis und publiziert die Interessenbindungen.
 
-<sup>5</sup> Das Berufsgeheimnis im Sinne des Strafgesetzbuches[^192] bleibt vorbehalten.
+<sup>5</sup> Das Berufsgeheimnis im Sinne des Strafgesetzbuches[^196] bleibt vorbehalten.
 
 <sup>6</sup> Ein Mitglied im Institutsrat kann abberufen werden, wenn es seine Interessenbindungen anlässlich der Wahl nicht vollständig offengelegt oder Änderungen der Interessenbindungen während der Amtsdauer nicht gemeldet hat und dies auch nach entsprechender Aufforderung durch das Eidgenössische Departement des Innern unterlässt.
 
-###### Art. 72[^193] Zusammensetzung und Wahl des Institutsrats
+###### Art. 72[^197] Zusammensetzung und Wahl des Institutsrats
 
 <sup>1</sup> Der Institutsrat besteht aus höchstens sieben Mitgliedern.
 
@@ -1480,7 +1496,7 @@ Die Organe des Instituts sind:
 
 <sup>3</sup> Die Wahl erfolgt für eine Amtsdauer von vier Jahren. Eine Wiederwahl ist für zwei weitere Amtsperioden möglich.
 
-###### Art. 72a[^194] Funktion und Aufgaben des Institutsrats
+###### Art. 72a[^198] Funktion und Aufgaben des Institutsrats
 
 <sup>1</sup>
 
@@ -1504,7 +1520,7 @@ Der Institutsrat ist das strategische Organ des Instituts und wahrt dessen Inter
 
 <sup>2</sup> Die Mitglieder des Institutsrats müssen ihre Aufgaben und Pflichten mit aller Sorgfalt erfüllen und die Interessen des Instituts in guten Treuen wahren. Der Institutsrat trifft die organisatorischen Vorkehren zur Wahrung der Interessen des Instituts und zur Verhinderung von Interessenkollisionen.
 
-###### Art. 73[^195] Geschäftsleitung
+###### Art. 73[^199] Geschäftsleitung
 
 <sup>1</sup> Die Geschäftsleitung ist das operative Organ des Instituts. Ihr steht eine Direktorin oder ein Direktor vor.
 
@@ -1522,11 +1538,11 @@ Sie hat folgende Aufgaben:
 
 <sup>3</sup> Das Organisationsreglement regelt die Einzelheiten.
 
-###### Art. 74[^196] Revisionsstelle
+###### Art. 74[^200] Revisionsstelle
 
 <sup>1</sup> Der Bundesrat bezeichnet die Revisionsstelle für eine Dauer von vier Jahren. Sie kann jeweils für eine weitere Amtsdauer wiedergewählt werden.
 
-<sup>2</sup> Für die Revisionsstelle sind die Vorschriften des Obligationenrechts[^197] über die Revisionsstelle bei Aktiengesellschaften sinngemäss anwendbar.
+<sup>2</sup> Für die Revisionsstelle sind die Vorschriften des Obligationenrechts[^201] über die Revisionsstelle bei Aktiengesellschaften sinngemäss anwendbar.
 
 <sup>3</sup> Die Revisionsstelle führt eine ordentliche Revision durch und erstattet dem Bundesrat und dem Institutsrat über das Ergebnis ihrer Prüfung umfassend Bericht.
 
@@ -1536,29 +1552,29 @@ Sie hat folgende Aufgaben:
 
 ## 4. Abschnitt: Personal
 
-###### Art. 75 Entschädigung des Institutsrats und Anstellungsverhältnisse[^198]
+###### Art. 75 Entschädigung des Institutsrats und Anstellungsverhältnisse[^202]
 
-<sup>1</sup> Das Institut stellt sein Personal öffentlich-rechtlich an. In begründeten Fällen können Verträge nach Obligationenrecht[^199] abgeschlossen werden.
+<sup>1</sup> Das Institut stellt sein Personal öffentlich-rechtlich an. In begründeten Fällen können Verträge nach Obligationenrecht[^203] abgeschlossen werden.
 
-<sup>2</sup> Der Institutsrat erlässt die Personalverordnung des Instituts unter Vorbehalt der Genehmigung durch den Bundesrat.[^200]
+<sup>2</sup> Der Institutsrat erlässt die Personalverordnung des Instituts unter Vorbehalt der Genehmigung durch den Bundesrat.[^204]
 
-<sup>3</sup> Für den Lohn der Geschäftsleitungsmitglieder und weiterer Personen, die in vergleichbarer Weise entlöhnt werden, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6*a* Absätze 1–5 des Bundespersonalgesetzes vom 24. März 2000[^201] sinngemäss.[^202]
+<sup>3</sup> Für den Lohn der Geschäftsleitungsmitglieder und weiterer Personen, die in vergleichbarer Weise entlöhnt werden, sowie für die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6*a* Absätze 1–5 des Bundespersonalgesetzes vom 24. März 2000[^205] sinngemäss.[^206]
 
-<sup>4</sup> Der Bundesrat legt die Entschädigungen der Mitglieder des Institutsrats fest. Für das Honorar der Mitglieder des Institutsrats und die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6*a* Absätze 1–5 des Bundespersonalgesetzes.[^203]
+<sup>4</sup> Der Bundesrat legt die Entschädigungen der Mitglieder des Institutsrats fest. Für das Honorar der Mitglieder des Institutsrats und die weiteren mit diesen Personen vereinbarten Vertragsbedingungen gilt Artikel 6*a* Absätze 1–5 des Bundespersonalgesetzes.[^207]
 
-###### Art. 75a[^204] Anzeigepflichten, Melderecht und Schutz
+###### Art. 75a[^208] Anzeigepflichten, Melderecht und Schutz
 
 <sup>1</sup> Die Angestellten sind verpflichtet, alle von Amtes wegen zu verfolgenden Verbrechen oder Vergehen, die sie bei ihrer amtlichen Tätigkeit festgestellt haben oder die ihnen gemeldet worden sind, den Strafverfolgungsbehörden, ihren Vorgesetzten, dem Institutsrat oder der Eidgenössischen Finanzkontrolle anzuzeigen.
 
 <sup>2</sup> Vorbehalten bleiben Anzeigepflichten aus anderen Bundesgesetzen.
 
-<sup>3</sup> Die Anzeigepflicht entfällt für Personen, die nach den Artikeln 113 Absatz 1, 168 und 169 der Strafprozessordnung[^205] (StPO) zur Aussage- oder Zeugnisverweigerung berechtigt sind.
+<sup>3</sup> Die Anzeigepflicht entfällt für Personen, die nach den Artikeln 113 Absatz 1, 168 und 169 der Strafprozessordnung[^209] (StPO) zur Aussage- oder Zeugnisverweigerung berechtigt sind.
 
 <sup>4</sup> Die Angestellten sind berechtigt, andere Unregelmässigkeiten, die sie bei ihrer amtlichen Tätigkeit festgestellt haben oder die ihnen gemeldet worden sind, ihren Vorgesetzten, dem Institutsrat oder der Eidgenössischen Finanzkontrolle zu melden.
 
 <sup>5</sup> Wer in guten Treuen eine Anzeige oder Meldung erstattet oder wer als Zeuge oder Zeugin ausgesagt hat, darf deswegen nicht in seiner beruflichen Stellung benachteiligt werden.
 
-###### Art. 75b[^206] Datenbearbeitung
+###### Art. 75b[^210] Datenbearbeitung
 
 <sup>1</sup>
 
@@ -1597,13 +1613,13 @@ Es erlässt Ausführungsbestimmungen über:
 
 <sup>6</sup> Es kann die Bekanntgabe von nicht besonders schützenswerten Daten im Abrufverfahren vorsehen. Es erlässt dazu Ausführungsbestimmungen.
 
-###### Art. 76[^207] Pensionskasse
+###### Art. 76[^211] Pensionskasse
 
 Das Personal des Instituts wird bei der Pensionskasse des Bundes versichert.
 
-## 5. Abschnitt: Finanzhaushalt und Geschäftsbericht[^208]
+## 5. Abschnitt: Finanzhaushalt und Geschäftsbericht[^212]
 
-###### Art. 77[^209] Finanzielle Mittel
+###### Art. 77[^213] Finanzielle Mittel
 
 <sup>1</sup> Bund und Kantone können das Institut mit einem unverzinslichen Dotationskapital ausstatten.
 
@@ -1611,7 +1627,7 @@ Das Personal des Instituts wird bei der Pensionskasse des Bundes versichert.
 
 Das Institut finanziert seine Ausgaben insbesondere aus:
 
-- a.[^210] Abgeltungen des Bundes für Aufgaben nach Artikel 69 Absatz 1, sofern sie nicht durch Abgaben und Gebühren abgedeckt sind;
+- a.[^214] Abgeltungen des Bundes für Aufgaben nach Artikel 69 Absatz 1, sofern sie nicht durch Abgaben und Gebühren abgedeckt sind;
 - b. Abgaben und Gebühren nach Artikel 65;
 - c. Entgelten für Dienstleistungen für andere Behörden und internationale Organisationen nach Artikel 69 Absatz 2.
 
@@ -1621,13 +1637,13 @@ Folgende Aufgaben und Tätigkeiten des Instituts werden vollumfänglich durch Ab
 
 - a. Rechtsetzung;
 - b. Vollzug der strafrechtlichen Bestimmungen;
-- c. Überwachung der Medizinprodukte.[^211]
+- c. Überwachung der Medizinprodukte.[^215]
 
-<sup>3</sup> Die aufgabenspezifische Verwendung der Mittel nach Absatz 2 Buchstaben a und b sowie der Ausgleich bei Über- oder Unterfinanzierung der Aufgaben und Tätigkeiten nach Absatz 2<sup>bis</sup> werden im Rahmen der Genehmigung der strategischen Ziele festgelegt.[^212]
+<sup>3</sup> Die aufgabenspezifische Verwendung der Mittel nach Absatz 2 Buchstaben a und b sowie der Ausgleich bei Über- oder Unterfinanzierung der Aufgaben und Tätigkeiten nach Absatz 2<sup>bis</sup> werden im Rahmen der Genehmigung der strategischen Ziele festgelegt.[^216]
 
 <sup>4</sup> Die Bussen und Einnahmen aus Sanktionen gehen an den Bund.
 
-###### Art. 78[^213] Rechnungslegung
+###### Art. 78[^217] Rechnungslegung
 
 <sup>1</sup> Die Rechnungslegung des Instituts stellt seine Vermögens-, Finanz- und Ertragssituation den tatsächlichen Verhältnissen entsprechend dar.
 
@@ -1637,7 +1653,7 @@ Folgende Aufgaben und Tätigkeiten des Instituts werden vollumfänglich durch Ab
 
 <sup>4</sup> Der Bundesrat kann für das Institut Vorschriften für die Rechnungslegung erlassen.
 
-###### Art. 78a[^214] Geschäftsbericht
+###### Art. 78a[^218] Geschäftsbericht
 
 <sup>1</sup> Der Geschäftsbericht enthält die Jahresrechnung, die Bestätigung zur Revision der Jahresrechnung und den Lagebericht.
 
@@ -1645,13 +1661,13 @@ Folgende Aufgaben und Tätigkeiten des Instituts werden vollumfänglich durch Ab
 
 <sup>3</sup> Die Jahresrechnung ist durch die Revisionsstelle prüfen zu lassen.
 
-###### Art. 79[^215] Reserven
+###### Art. 79[^219] Reserven
 
 <sup>1</sup> Sofern Reserven gebildet werden, dienen diese dem Institut zur Finanzierung künftiger Investitionen und zur Deckung allfälliger Verluste.
 
 <sup>2</sup> Übersteigen die Reserven die Höhe eines Jahresbudgets, so sind die Abgaben und Gebühren zu senken.
 
-###### Art. 79a[^216] Tresorerie
+###### Art. 79a[^220] Tresorerie
 
 <sup>1</sup> Auf Begehren des Instituts kann die Eidgenössische Finanzverwaltung im Rahmen ihrer zentralen Tresorerie dessen liquide Mittel verwalten.
 
@@ -1659,9 +1675,9 @@ Folgende Aufgaben und Tätigkeiten des Instituts werden vollumfänglich durch Ab
 
 <sup>3</sup> Die Eidgenössische Finanzverwaltung und das Institut legen die Einzelheiten dieser Zusammenarbeit einvernehmlich fest.
 
-###### Art. 80[^217] Haftung
+###### Art. 80[^221] Haftung
 
-<sup>1</sup> Die Verantwortlichkeit des Instituts, seiner Organe, seines Personals und der von ihm Beauftragten richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^218].
+<sup>1</sup> Die Verantwortlichkeit des Instituts, seiner Organe, seines Personals und der von ihm Beauftragten richtet sich unter Vorbehalt von Absatz 2 nach dem Verantwortlichkeitsgesetz vom 14. März 1958[^222].
 
 <sup>2</sup>
 
@@ -1681,7 +1697,7 @@ Vorbehalten bleibt das Bundesrecht über:
 - a. die Mehrwertsteuer auf Entgelten;
 - b. die Verrechnungssteuer und die Stempelabgaben.
 
-## 6. Abschnitt:[^219] Unabhängigkeit und Aufsicht
+## 6. Abschnitt:[^223] Unabhängigkeit und Aufsicht
 
 ###### Art. 81a
 
@@ -1709,13 +1725,13 @@ Der Bundesrat übt seine Aufsichts- und Kontrollfunktion insbesondere aus durch:
 
 ###### Art. 82 Bund
 
-<sup>1</sup> Der Bundesrat und das Institut vollziehen dieses Gesetz, soweit es den Bund für zuständig erklärt. Das Institut ist die Vollzugsbehörde für Produkte nach Artikel 2*a*. Für den Vollzug des 4. Kapitels 2*a*. Abschnitt ist das BAG zuständig. Der Bundesrat kann einzelne Aufgaben des Instituts oder des BAG anderen Behörden übertragen.[^220]
+<sup>1</sup> Der Bundesrat und das Institut vollziehen dieses Gesetz, soweit es den Bund für zuständig erklärt. Das Institut ist die Vollzugsbehörde für Produkte nach Artikel 2*a*. Für den Vollzug des 4. Kapitels 2*a*. Abschnitt ist das BAG zuständig. Der Bundesrat kann einzelne Aufgaben des Instituts oder des BAG anderen Behörden übertragen.[^224]
 
 <sup>2</sup> Er erlässt die Ausführungsbestimmungen, soweit dieses Gesetz nicht das Institut für zuständig erklärt oder er den Erlass von Bestimmungen fachtechnischen Inhalts und untergeordneter Bedeutung nicht dem Institut übertragen hat.
 
-<sup>3</sup> Soweit bestimmte delegierte Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission im Bereich der Medizinprodukte technische oder administrative Einzelheiten betreffen, deren Regelung fortlaufend und in der Regel kurzfristig angepasst wird, kann der Bundesrat vorsehen, dass die entsprechenden Rechtsakte in der jeweiligen für die EU-Mitgliedstaaten verbindlichen Fassung auch in der Schweiz gelten.[^221]
+<sup>3</sup> Soweit bestimmte delegierte Rechtsakte und Durchführungsrechtsakte der Europäischen Kommission im Bereich der Medizinprodukte technische oder administrative Einzelheiten betreffen, deren Regelung fortlaufend und in der Regel kurzfristig angepasst wird, kann der Bundesrat vorsehen, dass die entsprechenden Rechtsakte in der jeweiligen für die EU-Mitgliedstaaten verbindlichen Fassung auch in der Schweiz gelten.[^225]
 
-###### Art. 82a[^222] Internationale Zusammenarbeit
+###### Art. 82a[^226] Internationale Zusammenarbeit
 
 <sup>1</sup> Die für den Vollzug dieses Gesetzes zuständigen Stellen des Bundes arbeiten mit ausländischen Behörden und internationalen Organisationen zusammen.
 
@@ -1739,21 +1755,21 @@ Die Kantone erfüllen die Vollzugsaufgaben, die:
 
 # 7. Kapitel: Verwaltungsverfahren und Rechtsschutz
 
-###### Art. 84 …[^223]
+###### Art. 84 …[^227]
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verwaltungsverfahren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 1968[^224] über das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^225] und dem Bundesgerichtsgesetz vom 17. Juni 2005[^226].[^227]
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verwaltungsverfahren und der Rechtsschutz nach dem Bundesgesetz vom 20. Dezember 1968[^228] über das Verwaltungsverfahren, dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^229] und dem Bundesgerichtsgesetz vom 17. Juni 2005[^230].[^231]
 
-<sup>1bis</sup> In Verwaltungsverfahren des Instituts dürfen die Namen von Referentinnen und Referenten und wissenschaftlichen Gutachterinnen und Gutachtern nur mit deren Einverständnis den Parteien bekannt gegeben werden.[^228]
+<sup>1bis</sup> In Verwaltungsverfahren des Instituts dürfen die Namen von Referentinnen und Referenten und wissenschaftlichen Gutachterinnen und Gutachtern nur mit deren Einverständnis den Parteien bekannt gegeben werden.[^232]
 
-<sup>2</sup> Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.[^229]
+<sup>2</sup> Das Institut ist berechtigt, gegen Verfügungen der kantonalen Behörden und des Bundesverwaltungsgerichts in Anwendung dieses Gesetzes und seiner Ausführungserlasse die Rechtsmittel des kantonalen und eidgenössischen Rechts zu ergreifen.[^233]
 
-<sup>3</sup> Es ist zudem berechtigt, gegen Entscheide letzter kantonaler Instanzen, die in Anwendung des Humanforschungsgesetzes vom 30. September 2011[^230] ergangen sind, Beschwerde zu führen (Art. 89 Abs. 2 Bst. a des Bundesgerichtsgesetzes vom 17. Juni 2005).[^231]
+<sup>3</sup> Es ist zudem berechtigt, gegen Entscheide letzter kantonaler Instanzen, die in Anwendung des Humanforschungsgesetzes vom 30. September 2011[^234] ergangen sind, Beschwerde zu führen (Art. 89 Abs. 2 Bst. a des Bundesgerichtsgesetzes vom 17. Juni 2005).[^235]
 
-###### Art. 85[^232]
+###### Art. 85[^236]
 
 # 8. Kapitel: Strafbestimmungen
 
-###### Art. 86[^233] Verbrechen und Vergehen
+###### Art. 86[^237] Verbrechen und Vergehen
 
 <sup>1</sup>
 
@@ -1761,45 +1777,45 @@ Mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe wird bestraft, wer vo
 
 - a. Arzneimittel ohne die erforderliche Zulassung oder Bewilligung, entgegen den mit einer Zulassung oder Bewilligung verknüpften Auflagen und Bedingungen oder entgegen den in den Artikeln 3, 7, 21, 22, 26, 29 und 42 statuierten Sorgfaltspflichten herstellt, in Verkehr bringt, anwendet, verschreibt, einführt, ausführt oder damit im Ausland handelt;
 - b. antibiotische Wirkstoffe entgegen den gestützt auf Artikel 42*a* Absatz 2 erlassenen Einschränkungen oder Verboten einsetzt;
-- c. beim Umgang mit Blut und Blutprodukten die Vorschriften über die Spendetauglichkeit, die Testpflicht, die Aufzeichnungs- oder Aufbewahrungspflicht oder Sorgfaltspflichten nach Artikel 37 verletzt oder die notwendigen Schutz- und Sicherheitsmassnahmen unterlässt;
-- d.[^234] Medizinprodukte, die den Anforderungen dieses Gesetzes nicht entsprechen, in Verkehr bringt, ausführt oder anwendet oder Medizinprodukte anwendet, ohne dass die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
+- c.[^238] beim Umgang mit Blut und Blutprodukten die Vorschriften über die Unentgeltlichkeit der Blutspende, die Spendetauglichkeit, die Testpflicht, die Aufzeichnungs- oder Aufbewahrungspflicht oder Sorgfaltspflichten nach Artikel 37 verletzt oder die notwendigen Schutz- und Sicherheitsmassnahmen unterlässt;
+- d.[^239] Medizinprodukte, die den Anforderungen dieses Gesetzes nicht entsprechen, in Verkehr bringt, ausführt oder anwendet oder Medizinprodukte anwendet, ohne dass die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
 - e. die Sorgfaltspflicht nach Artikel 48 oder die Instandhaltungspflicht für Medizinprodukte verletzt;
 - f. am Menschen einen klinischen Versuch durchführt oder durchführen lässt, der den Anforderungen dieses Gesetzes nicht entspricht;
 - g. Arzneimittel oder Medizinprodukte unrechtmässig nachmacht, verfälscht oder falsch bezeichnet oder unrechtmässig nachgemachte, verfälschte oder falsch bezeichnete Arzneimittel oder Medizinprodukte in Verkehr bringt, anwendet, einführt, ausführt oder damit im Ausland handelt;
 - h. gegen ein Verbot nach Artikel 55 verstösst;
-- i.[^235] Produkte in Verkehr bringt, die den vom Bundesrat nach Artikel 2*a* festgelegten Anforderungen nicht entsprechen;
-- j.[^236] für menschliches Gewebe oder menschliche Zellen einen finanziellen Gewinn oder einen anderen Vorteil anbietet, gewährt, fordert oder annimmt oder solche Gewebe oder Zellen für die Herstellung von Produkten nach Artikel 2*a* verwendet;
-- k.[^237] menschliches Gewebe oder menschliche Zellen für die Herstellung von Produkten nach Artikel 2*a* entnimmt oder verwendet, ohne dass für die Entnahme eine Zustimmung vorliegt.
+- i.[^240] Produkte in Verkehr bringt, die den vom Bundesrat nach Artikel 2*a* festgelegten Anforderungen nicht entsprechen;
+- j.[^241] für menschliches Gewebe oder menschliche Zellen einen finanziellen Gewinn oder einen anderen Vorteil anbietet, gewährt, fordert oder annimmt oder solche Gewebe oder Zellen für die Herstellung von Produkten nach Artikel 2*a* verwendet;
+- k.[^242] menschliches Gewebe oder menschliche Zellen für die Herstellung von Produkten nach Artikel 2*a* entnimmt oder verwendet, ohne dass für die Entnahme eine Zustimmung vorliegt.
 
 <sup>2</sup>
 
-Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer in den Fällen von Absatz 1 Buchstaben a–g und i–k:[^238]
+Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer in den Fällen von Absatz 1 Buchstaben a–g und i–k:[^243]
 
 - a. weiss oder annehmen muss, dass die Widerhandlung die Gesundheit von Menschen konkret gefährdet;
 - b. durch gewerbsmässiges Handeln einen grossen Umsatz oder einen erheblichen Gewinn erzielt.
 
-<sup>3</sup> Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer in den Fällen von Absatz 1 Buchstaben a, c, d, f, g und i–k als Mitglied einer Bande zur fortgesetzten Ausübung des unerlaubten Heilmittelhandels handelt.[^239]
+<sup>3</sup> Mit Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe wird bestraft, wer in den Fällen von Absatz 1 Buchstaben a, c, d, f, g und i–k als Mitglied einer Bande zur fortgesetzten Ausübung des unerlaubten Heilmittelhandels handelt.[^244]
 
-<sup>4</sup> Wer fahrlässig handelt, wird mit Geldstrafe bestraft. In leichten Fällen kann auf Busse erkannt werden.[^240]
+<sup>4</sup> Wer fahrlässig handelt, wird mit Geldstrafe bestraft. In leichten Fällen kann auf Busse erkannt werden.[^245]
 
-###### Art. 87 Weitere Straftaten[^241]
+###### Art. 87 Weitere Straftaten[^246]
 
 <sup>1</sup>
 
-Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:[^242]
+Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:[^247]
 
 - a. Heilmittel oder pharmazeutische Hilfsstoffe herstellt, in Verkehr bringt, einführt, ausführt oder damit im Ausland handelt, die den Anforderungen, die in der Pharmakopöe aufgeführt sind, nicht entsprechen;
 - b. gegen die Bestimmungen über die Werbung für Arzneimittel verstösst;
-- c.[^243] Melde-, Registrierungs- oder Publikationspflichten dieses Gesetzes verletzt;
+- c.[^248] Melde-, Registrierungs- oder Publikationspflichten dieses Gesetzes verletzt;
 - d. Kennzeichnungs-, Buchführungs-, Aufbewahrungs- oder Mitwirkungspflichten verletzt;
-- e. die Schweigepflicht verletzt, soweit nicht die Artikel 162, 320 oder 321 des Strafgesetzbuches[^244] verletzt sind;
-- f.[^245] eine Widerhandlung nach Artikel 86 Absatz 1 Buchstaben a–g begeht, sofern das Heilmittel ausschliesslich für den Eigengebrauch bestimmt ist oder es sich um frei verkäufliche Arzneimittel oder um Medizinprodukte der Klasse I gemäss Anhang IX der Richtlinie 93/42/EWG[^246] über Medizinprodukte handelt;
-- g.[^247] gegen eine unter Hinweis auf die Strafandrohung dieses Artikels gegen ihn erlassene Verfügung verstösst;
-- h.[^248] die Transparenzpflicht nach Artikel 56 verletzt.
+- e. die Schweigepflicht verletzt, soweit nicht die Artikel 162, 320 oder 321 des Strafgesetzbuches[^249] verletzt sind;
+- f.[^250] eine Widerhandlung nach Artikel 86 Absatz 1 Buchstaben a–g begeht, sofern das Heilmittel ausschliesslich für den Eigengebrauch bestimmt ist oder es sich um frei verkäufliche Arzneimittel oder um Medizinprodukte der Klasse I gemäss Anhang IX der Richtlinie 93/42/EWG[^251] über Medizinprodukte handelt;
+- g.[^252] gegen eine unter Hinweis auf die Strafandrohung dieses Artikels gegen ihn erlassene Verfügung verstösst;
+- h.[^253] die Transparenzpflicht nach Artikel 56 verletzt.
 
-<sup>2</sup> Wer in den Fällen nach Absatz 1 Buchstabe a, b, e oder f gewerbsmässig handelt, wird mit Geldstrafe bestraft.[^249]
+<sup>2</sup> Wer in den Fällen nach Absatz 1 Buchstabe a, b, e oder f gewerbsmässig handelt, wird mit Geldstrafe bestraft.[^254]
 
-<sup>3</sup> Wer fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.[^250]
+<sup>3</sup> Wer fahrlässig handelt, wird mit Busse bis zu 20 000 Franken bestraft.[^255]
 
 <sup>4</sup> Versuch und Gehilfenschaft sind strafbar.
 
@@ -1809,17 +1825,17 @@ Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:[^242]
 
 ###### Art. 88 Anwendbarkeit anderer Strafandrohungen
 
-Für Fälschungen, Falschbeurkundungen, das Erschleichen falscher Beurkundungen, den Gebrauch von unechten oder unwahren Bescheinigungen, das unberechtigte Ausstellen von Konformitätserklärungen, das unberechtigte Anbringen und Verwenden von Konformitätszeichen sowie für unrechtmässige Vermögensvorteile im Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 1995[^251] über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
+Für Fälschungen, Falschbeurkundungen, das Erschleichen falscher Beurkundungen, den Gebrauch von unechten oder unwahren Bescheinigungen, das unberechtigte Ausstellen von Konformitätserklärungen, das unberechtigte Anbringen und Verwenden von Konformitätszeichen sowie für unrechtmässige Vermögensvorteile im Sinne der Artikel 23–29 des Bundesgesetzes vom 6. Oktober 1995[^256] über die technischen Handelshemmnisse gelten die dort genannten Strafandrohungen.
 
-###### Art. 89[^252] Widerhandlungen in Geschäftsbetrieben
+###### Art. 89[^257] Widerhandlungen in Geschäftsbetrieben
 
-<sup>1</sup> Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^253] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, welche im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an deren Stelle der Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilt werden.
+<sup>1</sup> Fällt eine Busse von höchstens 20 000 Franken in Betracht und würde die Ermittlung der nach Artikel 6 des Bundesgesetzes vom 22. März 1974[^258] über das Verwaltungsstrafrecht (VStrR) strafbaren Personen Untersuchungsmassnahmen bedingen, welche im Hinblick auf die verwirkte Strafe unverhältnismässig wären, so kann von einer Verfolgung dieser Personen abgesehen und an deren Stelle der Geschäftsbetrieb (Art. 7 VStrR) zur Bezahlung der Busse verurteilt werden.
 
 <sup>2</sup> Die Artikel 6 und 7 VStrR gelten auch bei der Strafverfolgung durch kantonale Behörden.
 
-###### Art. 90[^254] Strafverfolgung
+###### Art. 90[^259] Strafverfolgung
 
-<sup>1</sup> Die Strafverfolgung im Vollzugsbereich des Bundes wird vom Institut und vom BAG nach den Bestimmungen des VStrR[^255] geführt. Liegt bei der Ein-, Durch- und Ausfuhr von Heilmitteln gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^256] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^257] vor, so verfolgt und beurteilt das BAZG [^258] die Widerhandlungen.
+<sup>1</sup> Die Strafverfolgung im Vollzugsbereich des Bundes wird vom Institut und vom BAG nach den Bestimmungen des VStrR[^260] geführt. Liegt bei der Ein-, Durch- und Ausfuhr von Heilmitteln gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^261] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^262] vor, so verfolgt und beurteilt das BAZG [^263] die Widerhandlungen.
 
 <sup>2</sup> Ist nach diesem oder nach einem anderen Bundesgesetz die Zuständigkeit mehrerer Behörden des Bundes zur Strafverfolgung gegeben, so können diese Behörden die Vereinigung der Strafverfolgung zuhanden einer Behörde vereinbaren, sofern es sich um denselben Sachverhalt handelt oder ein enger Sachzusammenhang besteht.
 
@@ -1827,9 +1843,9 @@ Für Fälschungen, Falschbeurkundungen, das Erschleichen falscher Beurkundungen,
 
 <sup>4</sup> Ist in einer Strafsache, die in den Geltungsbereich dieses Gesetzes fällt, sowohl die Zuständigkeit des Bundes als auch die der Kantone gegeben, so können die zuständigen Behörden die Vereinigung der Verfahren zuhanden des Bundes oder des Kantons vereinbaren.
 
-###### Art. 90a[^259] Geheime Überwachungsmassnahmen
+###### Art. 90a[^264] Geheime Überwachungsmassnahmen
 
-<sup>1</sup> Das Institut oder das BAZG kann geheime Überwachungsmassnahmen nach den Artikeln 282 und 283 oder 298*a*–298*d* StPO[^260] anordnen.
+<sup>1</sup> Das Institut oder das BAZG kann geheime Überwachungsmassnahmen nach den Artikeln 282 und 283 oder 298*a*–298*d* StPO[^265] anordnen.
 
 <sup>2</sup> Dauert eine Massnahme nach Absatz 1 länger als 30 Tage, so ist die Genehmigung der Direktorin oder des Direktors der anordnenden Behörde erforderlich.
 
@@ -1839,13 +1855,13 @@ Für Fälschungen, Falschbeurkundungen, das Erschleichen falscher Beurkundungen,
 
 <sup>5</sup> In den Fällen nach Absatz 4 gelangt das Institut oder das BAZG mit Zustimmung der Bundesanwaltschaft an das Zwangsmassnahmengericht. Genehmigt dieses die Massnahmen, so übernimmt die Bundesanwaltschaft das Verfahren in Anwendung der StPO.
 
-###### Art. 90b[^261] Im Ausland begangene Straftaten und komplexe Verfahren
+###### Art. 90b[^266] Im Ausland begangene Straftaten und komplexe Verfahren
 
-Bezieht sich ein vom Institut oder vom BAZG geführtes Verfahren mehrheitlich auf Straftaten im Ausland oder erweist sich das Verfahren als so komplex oder aufwendig, dass es mit den Mitteln, die dem Institut oder dem BAZG zur Verfügung stehen, nicht oder nicht innert angemessener Frist abgeschlossen werden kann, so kann das Institut oder das BAZG die Bundesanwaltschaft um Übernahme des Verfahrens ersuchen. Diese führt das Verfahren in Anwendung der StPO[^262] durch.
+Bezieht sich ein vom Institut oder vom BAZG geführtes Verfahren mehrheitlich auf Straftaten im Ausland oder erweist sich das Verfahren als so komplex oder aufwendig, dass es mit den Mitteln, die dem Institut oder dem BAZG zur Verfügung stehen, nicht oder nicht innert angemessener Frist abgeschlossen werden kann, so kann das Institut oder das BAZG die Bundesanwaltschaft um Übernahme des Verfahrens ersuchen. Diese führt das Verfahren in Anwendung der StPO[^267] durch.
 
-###### Art. 90c[^263] Einbezug Dritter
+###### Art. 90c[^268] Einbezug Dritter
 
-Das Institut und das BAG können unabhängige und fachkundige Personen damit beauftragen, im Rahmen von Verwaltungsstrafverfahren beschlagnahmte Daten zu sichern, zu speichern, auszuwerten und aufzubewahren. Im Rahmen ihrer Tätigkeit für das Institut oder das BAG unterstehen diese Personen den für das Personal des Instituts oder der Bundesverwaltung geltenden Pflichten. Ihre Entschädigungen stellen Barauslagen im Sinne von Artikel 94 Absatz 1 VStrR[^264] dar.
+Das Institut und das BAG können unabhängige und fachkundige Personen damit beauftragen, im Rahmen von Verwaltungsstrafverfahren beschlagnahmte Daten zu sichern, zu speichern, auszuwerten und aufzubewahren. Im Rahmen ihrer Tätigkeit für das Institut oder das BAG unterstehen diese Personen den für das Personal des Instituts oder der Bundesverwaltung geltenden Pflichten. Ihre Entschädigungen stellen Barauslagen im Sinne von Artikel 94 Absatz 1 VStrR[^269] dar.
 
 # 9. Kapitel: Schlussbestimmungen
 
@@ -1863,7 +1879,7 @@ Das Institut und das BAG können unabhängige und fachkundige Personen damit bea
 
 <sup>2</sup> Das Eidgenössische Departement des Innern bestimmt erstmals die weiteren Mitglieder der Direktion. Sie sind durch den Institutsrat gemäss Artikel 72 Buchstabe h spätestens 18 Monate nach Betriebsaufnahme des Instituts zu bestätigen.
 
-<sup>3</sup> Die Dienstverhältnisse des vom BAG[^265] und von der Interkantonalen Kontrollstelle für Heilmittel in das Institut übertretenden Personals werden auf den Zeitpunkt der Betriebsaufnahme des Instituts dem Personalrecht des Instituts unterstellt.
+<sup>3</sup> Die Dienstverhältnisse des vom BAG[^270] und von der Interkantonalen Kontrollstelle für Heilmittel in das Institut übertretenden Personals werden auf den Zeitpunkt der Betriebsaufnahme des Instituts dem Personalrecht des Instituts unterstellt.
 
 ###### Art. 93 Fehlbetrag der Pensionskasse des Bundes
 
@@ -1871,7 +1887,7 @@ Auf den Zeitpunkt der Schaffung des Instituts übernimmt der Bund den Fehlbetrag
 
 ###### Art. 94 Hängige Verfahren
 
-<sup>1</sup> Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor dem BAG, dem BLV[^266], der Interkantonalen Kontrollstelle für Heilmittel, den Organen der Interkantonalen Vereinigung für die Kontrolle der Heilmittel sowie vor den erstinstanzlichen kantonalen Verwaltungsbehörden hängig sind, werden nach den Bestimmungen dieses Gesetzes und von den nach diesem Gesetz zuständigen Behörden abgeschlossen.
+<sup>1</sup> Verfahren, die im Zeitpunkt des Inkrafttretens dieses Gesetzes vor dem BAG, dem BLV[^271], der Interkantonalen Kontrollstelle für Heilmittel, den Organen der Interkantonalen Vereinigung für die Kontrolle der Heilmittel sowie vor den erstinstanzlichen kantonalen Verwaltungsbehörden hängig sind, werden nach den Bestimmungen dieses Gesetzes und von den nach diesem Gesetz zuständigen Behörden abgeschlossen.
 
 <sup>2</sup> Verfahrenshandlungen, die von den bisher zuständigen Behörden in diesen Verfahren vorgenommen wurden, bleiben gültig, sofern sie nicht im Widerspruch zu den materiellen Bestimmungen dieses Gesetzes stehen.
 
@@ -1881,7 +1897,7 @@ Auf den Zeitpunkt der Schaffung des Instituts übernimmt der Bund den Fehlbetrag
 
 <sup>2</sup>
 
-Kantonale Zulassungen von Arzneimitteln bleiben noch bis am 31. Dezember 2017 gültig; die Arzneimittel können innert zwei Jahren nach Ablaufen der Übergangsfrist vom Institut zugelassen werden.[^267] Vorbehalten bleiben:
+Kantonale Zulassungen von Arzneimitteln bleiben noch bis am 31. Dezember 2017 gültig; die Arzneimittel können innert zwei Jahren nach Ablaufen der Übergangsfrist vom Institut zugelassen werden.[^272] Vorbehalten bleiben:
 
 - a. der Widerruf einer Zulassung durch den Kanton;
 - b. die Ablösung einer kantonalen Zulassung durch eine Zulassung des Instituts auf Grund eines entsprechenden Gesuchs.
@@ -1896,11 +1912,11 @@ Kantonale Zulassungen von Arzneimitteln bleiben noch bis am 31. Dezember 2017 g�
 
 <sup>7</sup> Verwaltungsmassnahmen des Instituts nach Artikel 66 bleiben vorbehalten.
 
-###### Art. 95a[^268] Übergangsbestimmung zur Änderung vom 13. Juni 2008
+###### Art. 95a[^273] Übergangsbestimmung zur Änderung vom 13. Juni 2008
 
 Für Arzneimittel, die im Zeitpunkt des Inkrafttretens der Änderung vom 13. Juni 2008 zugelassen sind, beginnen die Fristen nach Artikel 16*a* Absatz 1 mit Datum des Inkrafttretens dieser Änderung zu laufen.
 
-###### Art. 95b[^269] Übergangsbestimmung zur Änderung vom 18. März 2016
+###### Art. 95b[^274] Übergangsbestimmung zur Änderung vom 18. März 2016
 
 Solange kein vollständiges Verzeichnis nach Artikel 67 Absätze 3 und 4 besteht, publiziert das Institut die Arzneimittelinformationen auf Kosten der Zulassungsinhaberinnen in Form eines elektronischen Verzeichnisses. Es kann die Erstellung und den Betrieb des Verzeichnisses an Dritte übertragen.
 
@@ -1912,7 +1928,7 @@ Solange kein vollständiges Verzeichnis nach Artikel 67 Absätze 3 und 4 besteht
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^270] 1. Januar 2002 <br>Artikel 71 und 72: 1. Oktober 2001
+Datum des Inkrafttretens:[^275] 1. Januar 2002 <br>Artikel 71 und 72: 1. Oktober 2001
 
 Anhang
 
@@ -1920,13 +1936,13 @@ Anhang
 
 I
 
-Das Pharmakopöegesetz vom 6. Oktober 1989[^271] wird aufgehoben.
+Das Pharmakopöegesetz vom 6. Oktober 1989[^276] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^272]
+…[^277]
 
 [^1]: SR 101
 [^2]: BBl 1999 3453
@@ -2026,177 +2042,182 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^96]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^97]: SR 812.121
 [^98]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^99]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^100]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^101]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^102]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^103]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^104]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^105]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^106]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^107]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^108]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2961; BBl 2019 1).
+[^99]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Anpassungen der Bestimmungen zur Blutspende), in Kraft seit 1. Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^100]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Anpassungen der Bestimmungen zur Blutspende), in Kraft seit 1. Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^101]: Eingefügt durch Ziff. I des BG vom 29. Sept. 2023 (Anpassungen der Bestimmungen zur Blutspende), in Kraft seit 1. Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^102]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^103]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Anpassungen der Bestimmungen zur Blutspende), in Kraft seit 1. Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^104]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^105]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^106]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^107]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^108]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^109]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^110]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^111]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^112]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^113]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^112]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Aug. 2020 (AS 2020 2961; BBl 2019 1).
+[^113]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^114]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^115]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^116]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^115]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^116]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^117]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^118]: Fassung gemäss Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^119]: SR 810.30
-[^120]: Fassung gemäss Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^121]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^122]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^123]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^124]: Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^118]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^119]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^120]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^121]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^122]: Fassung gemäss Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^123]: SR 810.30
+[^124]: Fassung gemäss Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
 [^125]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^126]: Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^126]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^127]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^128]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^129]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^130]: SR 810.30
-[^131]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^132]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^133]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
-[^134]: Aufgehoben durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^135]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^136]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^137]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^138]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^139]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^140]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^141]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^142]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^143]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^128]: Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^129]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^130]: Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^131]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^132]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^133]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^134]: SR 810.30
+[^135]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
+[^136]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
+[^137]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2019 1393; BBl 2013 1).
+[^138]: Aufgehoben durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^139]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^140]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^141]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^142]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^143]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 [^144]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^145]: Fassung gemäss Anhang 1 Ziff. II 74 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^146]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^147]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^148]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^149]: SR 235.1
-[^150]: Fassung gemäss Anhang 1 Ziff. II 74 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^145]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^146]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^147]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^148]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^149]: Fassung gemäss Anhang 1 Ziff. II 74 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^150]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^151]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^152]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^153]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^154]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2745; BBl 2013 1).
-[^155]: Zweiter Satz eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^152]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^153]: SR 235.1
+[^154]: Fassung gemäss Anhang 1 Ziff. II 74 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^155]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^156]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^157]: SR 811.11
-[^158]: SR 910.1
-[^159]: SR 811.11
-[^160]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^161]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^162]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^163]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^157]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^158]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2745; BBl 2013 1).
+[^159]: Zweiter Satz eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^160]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^161]: SR 811.11
+[^162]: SR 910.1
+[^163]: SR 811.11
 [^164]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^165]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^166]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^167]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^168]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^169]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^170]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^171]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^170]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^171]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^172]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^173]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^173]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^174]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^175]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^176]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^176]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^177]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^178]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^179]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^180]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^181]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2745; BBl 2013 1).
+[^181]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^182]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^183]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^184]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^185]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^186]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^187]: SR 0.812.41; BBl 2017 3185
-[^188]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^189]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^183]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^184]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^185]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2017 2745; BBl 2013 1).
+[^186]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^187]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^188]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^189]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^190]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^191]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^192]: SR 311.0
+[^191]: SR 0.812.41; BBl 2017 3185
+[^192]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
 [^193]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^194]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^195]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^196]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^197]: SR 220
-[^198]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^199]: SR 220
+[^194]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^195]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^196]: SR 311.0
+[^197]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^198]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^199]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^200]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^201]: SR 172.220.1
-[^202]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^203]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^204]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^205]: SR 312.0
-[^206]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^207]: Fassung gemäss Anhang Ziff. 3 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
-[^208]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^209]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^210]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^211]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^212]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^201]: SR 220
+[^202]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^203]: SR 220
+[^204]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^205]: SR 172.220.1
+[^206]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^207]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^208]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^209]: SR 312.0
+[^210]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^211]: Fassung gemäss Anhang Ziff. 3 des BG vom 14. Dez. 2012, in Kraft seit 1. Juli 2013 (AS 2013 1493; BBl 2011 6703).
+[^212]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^213]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^214]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^215]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^216]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^214]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^215]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^216]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
 [^217]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^218]: SR 170.32
-[^219]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^220]: Fassung gemäss Ziff. III des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^221]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^222]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^223]: Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^224]: SR 172.021
-[^225]: SR 173.32
-[^226]: SR 173.110
-[^227]: Fassung gemäss Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^228]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^229]: Fassung gemäss Ziff. I 12 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
-[^230]: SR 810.30
-[^231]: Eingefügt durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
-[^232]: Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^233]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 mit Ausnahme von Abs. 1 Bst. h, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2018 3575, 2019 1393; BBl 2013 1).
-[^234]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^235]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^236]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^237]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^238]: Fassung gemäss Ziff. I 30 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^239]: Fassung gemäss Ziff. I 30 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
-[^240]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^241]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^242]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^243]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
-[^244]: SR 311.0
-[^245]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^246]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^218]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^219]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^220]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^221]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^222]: SR 170.32
+[^223]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^224]: Fassung gemäss Ziff. III des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^225]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^226]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^227]: Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^228]: SR 172.021
+[^229]: SR 173.32
+[^230]: SR 173.110
+[^231]: Fassung gemäss Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^232]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^233]: Fassung gemäss Ziff. I 12 der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+[^234]: SR 810.30
+[^235]: Eingefügt durch Anhang Ziff. 6 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
+[^236]: Aufgehoben durch Anhang Ziff. 89 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^237]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 mit Ausnahme von Abs. 1 Bst. h, in Kraft seit 1. Jan. 2020 (AS 2017 2745, 2018 3575, 2019 1393; BBl 2013 1).
+[^238]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2023 (Anpassungen der Bestimmungen zur Blutspende), in Kraft seit 1. Jan. 2025 (AS 2024 534; BBl 2022 2348, 3169).
+[^239]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^240]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^241]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^242]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^243]: Fassung gemäss Ziff. I 30 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^244]: Fassung gemäss Ziff. I 30 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^245]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^246]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^247]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^248]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^249]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^248]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^249]: SR 311.0
 [^250]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^251]: SR 946.51
+[^251]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
 [^252]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^253]: SR 313.0
-[^254]: Fassung gemäss Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^255]: SR 313.0
-[^256]: SR 631.0
-[^257]: SR 641.20
-[^258]: Ausdruck gemäss Ziff. I 30 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^259]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^260]: SR 312.0
-[^261]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^262]: SR 312.0
-[^263]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
-[^264]: SR 313.0
-[^265]: Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^266]: Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^267]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4137; BBl 2013 3281 3289).
-[^268]: Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010 (AS 2008 4873, 2010 4027; BBl 2007 2393).
-[^269]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^270]: BRB vom 28. Sept. 2001.
-[^271]: [AS 1990 570]
-[^272]: Die Änderungen können unter AS 2001 2790 konsultiert werden.
+[^253]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^254]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 26. Mai 2021 (AS 2020 2961; BBl 2019 1).
+[^255]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^256]: SR 946.51
+[^257]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^258]: SR 313.0
+[^259]: Fassung gemäss Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^260]: SR 313.0
+[^261]: SR 631.0
+[^262]: SR 641.20
+[^263]: Ausdruck gemäss Ziff. I 30 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^264]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^265]: SR 312.0
+[^266]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^267]: SR 312.0
+[^268]: Eingefügt durch Anhang Ziff. 2 des BB vom 29. Sept. 2017 (Medicrime-Konvention), in Kraft seit 1. Jan. 2019 (AS 2018 4771; BBl 2017 3135).
+[^269]: SR 313.0
+[^270]: Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^271]: Ausdruck gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^272]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4137; BBl 2013 3281 3289).
+[^273]: Eingefügt durch Ziff. I des BG vom 13. Juni 2008, in Kraft seit 1. Okt. 2010 (AS 2008 4873, 2010 4027; BBl 2007 2393).
+[^274]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^275]: BRB vom 28. Sept. 2001.
+[^276]: [AS 1990 570]
+[^277]: Die Änderungen können unter AS 2001 2790 konsultiert werden.
