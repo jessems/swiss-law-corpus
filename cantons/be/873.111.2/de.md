@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "873.111.2"
 title: "Prämientarif der Gebäudeversicherung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/242652/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253724/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19766"
 format: "pdf"
 ---
@@ -14,41 +14,36 @@ format: "pdf"
 873.111.2
 
 Prämientarif der Gebäudeversicherung
-vom 20.11.2014 (Stand 01.01.2023)
+vom 20.11.2014 (Stand 01.01.2025)
 
 Die Gebäudeversicherung Bern (GVB),
 gestützt auf Artikel 15 des Gesetzes vom 9. Juni 2010 über die Gebäudeversicherung (GVG)1), *
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Grundsätze der Tarifierung
+Art. 1 Grundsätze der Tarifierung
 1
 Der vorliegende Prämientarif ist auf alle von der GVB versicherten Gebäude
-anwendbar.
+anwendbar. *
 2
 
 Massgebend für die Prämienbemessung der Gebäude sind namentlich ihre
-Zweckbestimmung, Bauart und Grösse sowie ihre besonderen Brand- und Elementarrisiken.
+Zweckbestimmung, Bauart und Grösse sowie ihre besonderen Brand- und Elementarrisiken. *
 3
 
 Die konkrete Bemessung der Prämie für ein Gebäude ergibt sich aus den
-nachfolgenden Tarifpositionen. Gebäude mit Zweckbestimmungen, die im vorliegenden Tarif nicht aufgeführt sind, werden aufgrund vergleichbarer Zweckbestimmungen und in Berücksichtigung von Absatz 2 vorstehend tarifiert.
+nachfolgenden Tarifpositionen. Gebäude mit Zweckbestimmungen, die im vorliegenden Tarif nicht aufgeführt sind, werden aufgrund vergleichbarer Zweckbestimmungen und in Berücksichtigung von Absatz 2 vorstehend tarifiert. *
 4
 
-Auf der Versicherungsprämie ist die eidgenössische Stempelsteuer geschuldet. Keine Stempelsteuer wird erhoben auf der Präventionsabgabe für Feuerund Elementarschäden. Der Verwaltungsrat setzt jährlich die Höhe der Präventionsabgabe fest.
+Auf der Versicherungsprämie ist die eidgenössische Stempelsteuer geschuldet. Keine Stempelsteuer wird erhoben auf dem Präventionsbeitrag für Feuerund Elementarschäden. Der Verwaltungsrat setzt jährlich die Höhe des Präventionsbeitrages fest. *
 5
 
 Artfremde Nutzungen eines Gebäudes werden bei der Tarifierung nur berücksichtigt, wenn sie mehr als 20 Prozent des Gesamtvolumens ausmachen.
-Art. 2
-Grund- und Zuschlagsprämie
+Art. 2 Prämiensatz und Prämienzuschlag *
 1
-Für jedes Gebäude wird eine Grundprämie erhoben, die sich nach seiner
-Bauart und der Gebäudekategorie richtet.
-2
+Für jedes Gebäude wird ein Prämiensatz für die Feuer- und Elementarschadenversicherung angewendet, der sich nach der Bauart und der Kategorie des
+Gebäudes richtet. *
 
-Ist ein Gebäude einer erhöhten Schadengefahr ausgesetzt, so wird überdies
-ein Prämienzuschlag erhoben. Wirkt sich die erhöhte Schadengefahr auf Nachbargebäude aus, so ist der Prämienzuschlag auch für diese zu entrichten.
 1)
 
 BSG 873.11
@@ -59,52 +54,50 @@ BSG 873.11
 
 2
 
-Art. 3
-Grundprämie
+2
+
+Ist ein Gebäude einer erhöhten Schadengefahr ausgesetzt, so wird überdies
+ein Prämienzuschlag erhoben. Wirkt sich die erhöhte Schadengefahr auf Nachbargebäude aus, so ist der Prämienzuschlag auch für diese zu entrichten.
+Art. 3 Prämiensatz *
 1
-Die Grundprämien werden gemäss Anhang 1 erhoben.
+Die Prämiensätze werden gemäss Anhang 1 angewendet. *
 2
 
 Als massiv gelten Gebäude, deren Umfassungswände, Dachflächen, Tragkonstruktionen und Decken flächenmässig und als Ganzes zu mindestens 4/5
 aus nicht brennbaren Baustoffen oder Bauelementen bestehen, die feuerhemmend (REI 30) sind. *
 3
 
-Alle nicht unter Absatz 2 vorstehend fallende Gebäude gelten als nicht massiv.
+Alle nicht unter Absatz 2 vorstehend fallende Gebäude gelten als nicht massiv. *
 4
 
-Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs, kann die GVB die Grundprämiensätze erhöhen
-oder ermässigen.
-Art. 4
-Zuschlagsprämie
+Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs oder der Risikobeurteilung, kann die GVB die Prämie erhöhen oder ermässigen. *
+Art. 4 Prämienzuschlag *
 1
 Die Prämienzuschläge werden gemäss nachstehenden Zuschlagstarifen erhoben.
 2
 
-Für Gebäude mit einem Versicherungswert bis zu zehn Millionen Franken gilt
-die vereinfachte Zuschlagstarifierung (Anhang 2). Dabei richtet sich die Zuschlagsprämie nach der Bauart, der Zweckbestimmung und dem Brandschutzstandard des entsprechenden Gebäudes. Für Spezialrisiken (SR) bis zu zehn
-Millionen Franken Versicherungswert gilt Anhang 3.
+Für Gebäude mit einem Versicherungswert bis zu zehn Millionen Franken gelten Risikozuschläge für die Nutzung gemäss Anhang 2. Dabei richten sich die
+Prämienzuschläge nach der Zweckbestimmung und dem Brandschutzstandard
+des entsprechenden Gebäudes. Für Spezialrisiken (SR) gelten die Risikozuschläge für die Nutzung gemäss Anhang 3. *
 3
 
-Für Gebäude mit einem Versicherungswert von mehr als zehn Millionen Franken ist der Grosstarif anwendbar (Anhang 4). Dabei richtet sich die Zuschlagsprämie nach der Zweckbestimmung, der Grösse und dem Brandrisikokennwert
-r (Anhang 5) des betreffenden Gebäudes.
+Für Gebäude mit einem Versicherungswert von mehr als zehn Millionen Franken gelten die Risikozuschläge für die Nutzung gemäss Anhang 4. Dabei richten sich die Prämienzuschläge nach der Zweckbestimmung, der Grösse und
+dem Brandrisikokennwert r (Anhang 5) des betreffenden Gebäudes. *
 4
 
-Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs, kann die GVB die Zuschlagsprämien erhöhen oder
-ermässigen.
-Art. 5
-Bauzeitversicherung *
+Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des Schadenverlaufs oder aufgrund der Risikobeurteilung, kann die GVB
+die Prämienzuschläge erhöhen oder ermässigen. *
+Art. 5 Bauzeitversicherung *
 1
-Der Prämiensatz für die Bauzeitversicherung beträgt 2/3 des ordentlichen
-Satzes. Als Basis für die Prämienberechnung dient die Bausumme (Anhang
-6). *
+Für die Bauzeitversicherung werden 2/3 des Prämiensatzes berücksichtigt.
+Als Basis für die Prämienberechnung dient die Bausumme (Anhang 6). *
 
 3
 
 873.111.2
 
 2 Besondere Bestimmungen
-Art. 6
-Selbstbehalt
+Art. 6 Selbstbehalt
 1
 Dem nachfolgenden Tarif (Anhänge 1 bis 10) liegt der ordentliche GVBSelbstbehalt zugrunde. Dieser beträgt pro Objekt und Ereignis für Elementarschäden zehn Prozent der Schadensumme, jedoch minimal 100 Franken, maximal 1000 Franken. Für Feuerschäden wird kein Selbstbehalt erhoben.
 2
@@ -115,67 +108,51 @@ gewährt.
 
 Aus wichtigen Gründen, namentlich infolge hoher Schadenbelastung oder
 Schadenfrequenz, kann die GVB höhere Selbstbehalte verfügen.
-Art. 7
-Gewinnbeteiligung
+Art. 7 Überschussbeteiligung *
 1
-Die GVB entscheidet jährlich, ob den Gebäudeeigentümerinnen und -eigentümern eine generelle oder individuelle Gewinnbeteiligung auszurichten ist, und
-bestimmt deren Höhe. Massgebend ist dabei insbesondere das versicherungstechnische Ergebnis sowie das Gesamtergebnis.
+Die GVB entscheidet jährlich, ob den Gebäudeeigentümerinnen und Gebäudeeigentümern eine generelle oder individuelle Überschussbeteiligung auszurichten ist, und bestimmt deren Höhe. Massgebend sind dabei insbesondere
+das versicherungstechnische Ergebnis sowie das Gesamtergebnis. *
 2
 
-Die Gewinnbeteiligung bemisst sich in der Regel in Prozent der Prämie.
+…*
 
-Art. 8
-Sonderfälle
+Art. 8 Sonderfälle
 1
 In den nachfolgenden Sonderfällen können über die ordentlichen Grund- und
-Zuschlagsprämien hinaus besondere Prämien verrechnet werden (vgl. Anhang
-8):
-a
-b
-c
-d
-e
-f
-g
-h
-i
-
-für kostspielige Reparaturen bei historischen Gebäuden,
-für kostspielige Reparaturen bei Gebäuden mit gehobenem/luxuriösem
-Ausbau,
-für Erstrisikoversicherungen,
-für Gebäude mit einem Abbruchwert,
-für abgelegene und/oder durch die Wehrdienste innerhalb nützlicher Frist
-schwierig zu erreichende Objekte,
-für Gebäude mit erheblichen feuerpolizeilichen Mängeln, erhöhter Elementarschadengefährdung, fehlendem Löschschutz oder ungenügendem
-Schutz durch die Wehrdienste,
-für Gebäude mit überdurchschnittlich schlechtem Schadenverlauf,
-für Gebäude, bei welchen im Feuerschaden mit erheblichen Löschwasserschäden oder starker Verrauchung der Geschosse zu rechnen ist,
-für Gebäude, welche über ungeschützte Stahlträger verfügen,
+Zuschlagsprämien hinaus Zuschläge erhoben oder Abschläge gewährt werden
+(vgl. Anhang 8): *
+a * Zuschlag für kostspielige Reparaturen bei historischen Gebäuden,
+b * Zuschlag für kostspielige Reparaturen bei Gebäuden mit gehobenem/luxuriösem Ausbau,
+c * Zuschlag für Erstrisikoversicherungen,
+d * Zuschlag für Gebäude mit einem Abbruchwert,
+e * Zuschlag für abgelegene und/oder durch die Wehrdienste innerhalb nützlicher Frist schwierig zu erreichende Objekte,
+f * Zuschlag für Gebäude mit erheblichen feuerpolizeilichen Mängeln,
+g * Zuschlag für überwiegend leer stehende oder unbewohnte Gebäude,
+h * Zuschlag für Gebäude, bei denen im Feuerschaden mit erheblichen
+Löschwasserschäden oder starker Verrauchung der Geschosse zu rechnen ist,
+i * Zuschlag für Gebäude, die über ungeschützte Stahlträger verfügen,
 
 873.111.2
 
 4
 
-k
+k*
 
-für Gebäude, deren Bedachung aus einer weichen oder gemischten
-Dachhaut besteht,
-l
-für überwiegend leer stehende oder unbewohnte Gebäude.
-Die konkrete Bemessung dieser Zuschläge richtet sich nach den Schadenrisiken.
-2
-
-Die GVB kann sowohl bei den Grundprämien wie auch bei den Prämienzuschlägen im Einzelfall Rabatte gewähren, wenn sich diese aus wichtigen Gründen, namentlich aufgrund der Risikobeurteilung, aufdrängen.
-3
-
-Zuschlagsprämien für Dienstleistungen und Produkte, die in diesem Tarif
-nicht ausdrücklich erwähnt sind, werden aufgrund der damit verbundenen Risiken und Kosten bemessen.
-Art. 9
-Prämienanpassungen
+Zuschlag für Gebäude, deren Bedachung aus einer weichen oder gemischten Dachhaut besteht,
+l * Zuschlag für Gebäude mit fehlendem Löschschutz oder ungenügendem
+Schutz durch die Wehrdienste,
+m * Zuschlag für Gewächshäuser/Treibhäuser, je nach Glasart bzw. Hagelwiderstandsklasse und gewählter Entschädigung bei Elementarschäden,
+n * Zuschlag für Gebäude mit erhöhter Elementarschadengefährdung,
+o * Zuschlag für Gebäude mit überdurchschnittlich schlechtem Schadenverlauf,
+p * Abschlag für nicht massive Gebäude, die die Brandschutzvorschriften
+2015 vollständig erfüllen,
+q * Abschlag für Gebäude mit zertifizierter, nachhaltiger Bauweise.
+2–3
+…*
+Art. 9 Prämienanpassungen
 1
-Die Prämiensätze für bestehende Gebäude sind im Einzelfall zu überprüfen
-und nötigenfalls anzupassen:
+Die Prämien für bestehende Gebäude sind im Einzelfall zu überprüfen und
+nötigenfalls anzupassen: *
 a
 b
 c
@@ -192,8 +169,7 @@ bei nicht fristgerecht behobenen feuerpolizeilichen Mängeln,
 bei erhöhter Elementarschadengefahr,
 in anderen besonderen Fällen.
 
-Art. 10
-Prämienbezug
+Art. 10 Prämienbezug
 1
 Die Prämien werden auf den Versicherungswerten gemäss Artikel 12 und Artikel 13 GVG erhoben.
 2
@@ -203,40 +179,55 @@ Die Prämien sind innert 30 Tagen nach ihrer Fälligkeit zu bezahlen.
 3
 
 Wird die Prämie nicht fristgerecht bezahlt, ist die Eigentümerin oder der
-Eigentümer zu mahnen. In besonderen Fällen kann die Mahnung unterbleiben.
+Eigentümer zu mahnen. In besonderen Fällen kann die Mahnung unterbleiben. *
 4
 
 Die GVB verrechnet einen marktüblichen Verzugszins ab Ablauf der Mahnfrist.
-Art. 11
-Baukostenindex
+Art. 11 Baukostenindex *
 1
-Der vorliegende Tarif basiert auf einem Baukostenindex von 214 Punkten. *
-2
-
-Die GVB kann diesen Tarif der Veränderung des Baukostenindexes entsprechend anpassen.
+Der vorliegende Tarif basiert auf einem Baukostenindex von 234 Punkten. *
 
 5
 
 873.111.2
 
-Art. 12
-Inkrafttreten
-1
-Der vorliegende Tarif tritt am 1. April 2015 in Kraft.
 2
 
-Er ersetzt den Tarif vom 18. Februar 2011 und alle seither beschlossenen Anpassungen.
-Art. 13
-Übergangsrecht
+Die GVB kann die Versicherungssummen und Prämien der Veränderung des
+Baukostenindexes entsprechend anpassen. *
+Art. 12 Inkrafttreten
+1
+Der vorliegende Tarif tritt am 1. April 2015 in Kraft. *
+2
+
+Er ersetzt den Tarif vom 18. Februar 2011 und alle seither beschlossenen Anpassungen. *
+Art. 13 Übergangsrecht
 1
 Soweit der vorliegende Tarif für bestehende Gebäude Prämienänderungen
-zur Folge hat, gelten nachfolgende Regeln:
+zur Folge hat, gelten nachfolgende Regeln: *
 a
 b
 
 Generelle Prämienanpassungen sind mit ihrer Inkraftsetzung für alle
 betroffenen Gebäude unmittelbar zu vollziehen.
 Individuelle Prämienanpassungen erfolgen gemäss Artikel 9. In allen Fällen bleibt Artikel 17 GVG vorbehalten.
+
+T1 Übergangsbestimmung der Änderung vom 09.09.2024 *
+Art. T1-1 *
+1
+Soweit der vorliegende Tarif für bestehende Gebäude Prämienänderungen
+zur Folge hat, gelten nachfolgende Regeln:
+a
+
+Anpassungen von Prämiensätzen gemäss Artikel 3 und Prämienzuschlägen gemäss Artikel 4 erfolgen mit Wirkung per 1. Januar 2025. Ausgenommen hiervon ist die Anpassung von Prämienzuschlägen aufgrund von
+Spezialrisiken.
+b
+Anpassungen von Prämienzuschlägen gemäss Artikel 4 aufgrund von
+Spezialrisiken (SR) erfolgen ausschliesslich in den Anwendungsfällen gemäss Artikel 9, welche nach dem 1. Januar 2025 eintreten.
+c
+Anpassungen von Zuschlägen und Abschlägen aufgrund von Sonderfällen gemäss Artikel 8 erfolgen ausschliesslich in den Anwendungsfällen
+gemäss Artikel 9, welche nach dem 1. Januar 2025 eintreten.
+In allen Fällen bleibt Artikel 17 GVG vorbehalten.
 
 Ittigen, 20. November 2014
 
@@ -259,6 +250,39 @@ Beschluss
 02.11.2022
 02.11.2022
 02.11.2022
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
 
 Inkrafttreten
 01.01.2011
@@ -270,6 +294,39 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -281,6 +338,39 @@ Art. 5 Abs. 1
 Art. 11 Abs. 1
 Anhang 06
 Anhang 09
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 1 Abs. 4
+Art. 2
+Art. 2 Abs. 1
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 3
+Art. 3 Abs. 4
+Art. 4
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
+Art. 5 Abs. 1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
+Art. 8 Abs. 1, c
+Art. 8 Abs. 1, d
+Art. 8 Abs. 1, e
+Art. 8 Abs. 1, f
+Art. 8 Abs. 1, g
+Art. 8 Abs. 1, h
+Art. 8 Abs. 1, i
+Art. 8 Abs. 1, k
+Art. 8 Abs. 1, l
+Art. 8 Abs. 1, m
+Art. 8 Abs. 1, n
+Art. 8 Abs. 1, o
 
 Änderung
 Erstfassung
@@ -292,6 +382,39 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 15-24
@@ -303,76 +426,544 @@ BAG-Fundstelle
 22-118
 22-118
 22-118
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
 
 7
+Beschluss
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
 
 873.111.2
+Inkrafttreten
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Element
+Art. 8 Abs. 1, p
+Art. 8 Abs. 1, q
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 9 Abs. 1
+Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Titel T1
+Art. T1-1
+Anhang 01
+Anhang 02
+Anhang 03
+Anhang 04
+Anhang 05
+Anhang 06
+Anhang 07
+Anhang 08
+Anhang 09
+Anhang 10
+
+Änderung
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+BAG-Fundstelle
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+
+873.111.2
+
+8
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 1 Abs. 3
+Art. 1 Abs. 4
+Art. 2
+Art. 2 Abs. 1
+Art. 3
+Art. 3 Abs. 1
 Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 3 Abs. 4
+Art. 4
+Art. 4 Abs. 2
+Art. 4 Abs. 3
+Art. 4 Abs. 4
 Art. 5
 Art. 5 Abs. 1
-Art. 11 Abs. 1
-Anhang 06
-Anhang 07
-Anhang 09
+Art. 5 Abs. 1
+Art. 7
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 8 Abs. 1
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
+Art. 8 Abs. 1, c
+Art. 8 Abs. 1, d
+Art. 8 Abs. 1, e
+Art. 8 Abs. 1, f
+Art. 8 Abs. 1, g
+Art. 8 Abs. 1, h
+Art. 8 Abs. 1, i
+Art. 8 Abs. 1, k
+Art. 8 Abs. 1, l
+Art. 8 Abs. 1, m
+Art. 8 Abs. 1, n
+Art. 8 Abs. 1, o
+Art. 8 Abs. 1, p
+Art. 8 Abs. 1, q
+Art. 8 Abs. 2
+Art. 8 Abs. 3
 
 Beschluss
 20.11.2014
 02.11.2022
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
 03.06.2021
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
 02.11.2022
 02.11.2022
-02.11.2022
-02.11.2022
-03.06.2021
-02.11.2022
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
 
 Inkrafttreten
 01.01.2011
 01.01.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2023
 01.01.2023
-01.01.2023
-01.01.2023
-01.01.2022
-01.01.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
+15-24
+22-118
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+22-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+22-118
+22-118
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+
+9
+Element
+Art. 9 Abs. 1
+Art. 10 Abs. 3
+Art. 11
+Art. 11 Abs. 1
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 13 Abs. 1
+Titel T1
+Art. T1-1
+Anhang 01
+Anhang 02
+Anhang 03
+Anhang 04
+Anhang 05
+Anhang 06
+Anhang 06
+Anhang 07
+Anhang 07
+Anhang 08
+Anhang 09
+Anhang 09
+Anhang 10
+
+873.111.2
+Beschluss
+09.09.2024
+09.09.2024
+09.09.2024
+02.11.2022
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+09.09.2024
+02.11.2022
+09.09.2024
+03.06.2021
+09.09.2024
+09.09.2024
+02.11.2022
+09.09.2024
+09.09.2024
+
+Inkrafttreten
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2023
+01.01.2025
+01.01.2022
+01.01.2025
+01.01.2025
+01.01.2023
+01.01.2025
+01.01.2025
+
+Änderung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
-15-24
+24-068
+24-068
+24-068
 22-118
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+24-068
+22-118
+24-068
 22-068
+24-068
+24-068
 22-118
-22-118
-22-118
-22-118
-22-068
-22-118
+24-068
+24-068
 
 1
 
 873.111.2-A1
 
 Anhang 1 zu Artikel 3 Absatz 1
-(Stand 01.04.2015)
+(Stand 01.01.2025)
 
-Grundprämie für die Feuer- und Elementarschadenversicherung
+Prämiensätze für die Feuer- und Elementarschadenversicherung
 Gebäudekategorie
+
+Bauart
+
+massiv
+
+nicht massiv
 
 Öffentliche
 Gebäude/
@@ -381,8 +972,6 @@ Verkehr
 Wohnen und Nebengebäude
 
 Landwirtschaft
-
-Bauart
 
 ‰
 
@@ -397,42 +986,71 @@ Restaurant/
 Hotel
 ‰
 
-massiv
+Feuer
+0.068
 
-0.34
+Feuer
+0.068
 
-0.34
+Feuer
+0.068
 
-0.34
+Feuer
+0.068
 
-0.34
+Elementar
+0.170
 
-nicht massiv
+Elementar
+0.170
 
-0.66
+Elementar
+0.170
 
-0.66
+Elementar
+0.170
 
-0.66
+Feuer
+0.148
 
-0.66
+Feuer
+0.148
 
-Die Grundprämie in Rappen pro CHF 1000 des Versicherungswertes gilt für alle
-Gebäudekategorien. Eingeschlossen ist der Präventionsbeitrag, dessen Höhe
-jährlich durch die GVB festgelegt wird.
-Die eidg. Stempelabgabe auf der Versicherungsprämie (auf dem Präventionsbeitrag nicht geschuldet) ist im Prämiensatz enthalten.
+Feuer
+0.148
+
+Feuer
+0.148
+
+Elementar
+0.300
+
+Elementar
+0.300
+
+Elementar
+0.300
+
+Elementar
+0.300
+
+Zusätzlich erhoben wird auf allen Versicherungsprämien die eidg. Stempelgebühr
+von 5 % sowie die Abgabe für Prävention gegen Feuer- und Elementarschäden.
+Die Höhe des Präventionsbeitrags beträgt 0.08 ‰ der Versicherungssumme und
+wird jährlich durch die GVB festgelegt.
 
 1
 
 873.111.2-A2
 
 Anhang 2 zu Artikel 4 Absatz 2
-(Stand 01.04.2015)
+(Stand 01.01.2025)
 
-Vereinfachte Zuschlagstarifierung für Gebäude mit einem Versicherungswert bis CHF 10 Mio.
+Risikozuschlag Nutzung für Gebäude mit einem Versicherungswert bis
+CHF 10 Mio.
 Gebäudekategorien
 
-öffentliche Gebäude/Verkehr
+Öffentliche Gebäude/Verkehr
 
 Wohnen und Nebengebäude
 
@@ -442,31 +1060,22 @@ Gewerbe/Industrie
 Handel/Restaurant/
 Hotel
 
-gut
 Bauart
 Tarifstufen
 
-m
-‰
-
-nm
+gut
+alle
 ‰
 
 Brandschutzstandard
 genügend
 ungenügend
-m
-nm
-m
-nm
+alle
+alle
 ‰
-‰
-‰ / SR
 ‰ / SR
 
 1.1
-
-0
 
 0
 
@@ -478,49 +1087,27 @@ nm
 
 0.05
 
-0.10
-
 0.15
 
-0.20
-
-0.20–0.40 0.30–0.60
-
-0
-
-0
+0.20–0.60
 
 1.3
 
 0.05
 
-0.10
-
 0.20
 
-0.30
-
-0.30–0.60 0.40–0.80
+0.30–0.80
 
 1.4
 
 0.10
 
-0.15
-
 0.25
 
-0.40
-
-0.40–0.80 0.50–1.00
+0.40–1.00
 
 1.5/SR
-
-SR
-
-SR
-
-SR
 
 SR
 
@@ -536,42 +1123,23 @@ SR
 
 0
 
-0
-
-0
-
-0
-
 2.2
 
 0.10
 
-0.20
-
 0.25
 
-0.30
-
-0.30–0.60 0.40–0.80
-1.00–2.00 1.10–2.20
+0.30–0.80
 
 2.3
 
 0.25
 
-0.40
-
 0.65
 
-1.00
+1.00–2.20
 
 2.4/SR
-
-SR
-
-SR
-
-SR
 
 SR
 
@@ -587,91 +1155,55 @@ SR
 
 0
 
-0
-
-0
-
-0
-
 3.2
 
 0.05
 
-0.10
-
 0.15
 
-0.20
-
-0.20–0.40 0.30–0.60
+0.20–0.60
 
 3.3
 
 0.10
 
-0.15
-
 0.25
 
-0.40
-
-0.40–0.80 0.50–1.00
+0.40–1.00
 
 3.4
 
 0.10
 
-0.20
-
 0.35
 
-0.50
-
-0.50–1.00 0.60–1.20
+0.50–1.20
 
 3.5
 
 0.15
 
-0.25
-
 0.40
 
-0.60
-
-0.60–1.20 0.70–1.40
+0.60–1.40
 
 3.6
 
 0.15
 
-0.25
-
 0.55
 
-0.80
-
-0.80–1.60 0.90–1.80
+0.80–1.80
 
 3.7
 
 0.20
 
-0.40
-
 0.65
 
-1.00
-
-1.00–2.00 1.10–2.20
+1.00–2.20
 
 3.8/SR
-
-SR
-
-SR
-
-SR
 
 SR
 
@@ -687,103 +1219,63 @@ SR
 
 0
 
-0
-
-0
-
-0
-
 4.2
 
 0.05
 
-0.10
-
 0.15
 
-0.20
-
-0.20–0.40 0.30–0.60
+0.20–0.60
 
 4.3
 
 0.05
 
-0.10
-
 0.20
 
-0.30
-
-0.30–0.60 0.40–0.80
+0.30–0.80
 
 4.4
 
 0.10
 
-0.15
-
 0.25
 
-0.40
-
-0.40–0.80 0.50–1.00
+0.40–1.00
 
 4.5
 
 0.10
 
-0.20
-
 0.35
 
-0.50
-
-0.50–1.00 0.60–1.20
+0.50–1.20
 
 4.6
 
 0.15
 
-0.25
-
 0.40
 
-0.60
-
-0.60–1.20 0.70–1.40
+0.60–1.40
 
 4.7
 
 0.15
 
-0.25
-
 0.55
 
-0.80
-
-0.80–1.60 0.90–1.80
+0.80–1.80
 
 4.8
 
 0.20
 
-0.40
-
 0.65
 
-1.00
-
-1.00–2.00 1.10–2.20
+1.00–2.20
 
 4.9/SR
-
-SR
-
-SR
-
-SR
 
 SR
 
@@ -796,254 +1288,15 @@ SR
 873.111.2-A3
 
 Anhang 3 zu Artikel 4 Absatz 2
-(Stand 01.04.2015)
+(Stand 01.01.2025)
 
-Zuschlagstarifierung für Gebäude mit einem Versicherungswert bis CHF 10 Mio.
-mit Spezialrisiken (SR)
+Risikozuschlag Nutzung für Gebäude mit einem Versicherungswert bis
+CHF 10 Mio. mit Spezialrisiken (SR)
 Brandschutzstandard
-gut
-
-genügend
-
-ungenügend
-
-Bauart
-Tarifstufen
-
-m
-
-nm
-
-m
-
-nm
-
-m
-
-nm
-
-‰
-
-‰
-
-‰
-
-‰
-
-‰ / SR
-
-‰ / SR
-
-21.2
-
-0.30
-
-0.50
-
-1.00
-
-1.50
-
-1.50–3.00 1.70–3.40
-
-22.2
-
-0.20
-
-0.30
-
-0.30
-
-0.60
-
-0.60–1.20 0.80–1.60
-
-22.3
-
-0.20
-
-0.40
-
-0.60
-
-0.90
-
-0.90–1.80 1.10–2.20
-
-22.4
-
-0.30
-
-0.55
-
-1.00
-
-1.50
-
-1.50–3.00 1.70–3.40
-
-22.5
-
-0.55
-
-0.85
-
-1.35
-
-2.25
-
-2.25–4.50 2.45–4.90
-
-23.2
-
-0.20
-
-0.40
-
-0.65
-
-1.00
-
-1.00–2.00 1.20–2.40
-
-23.3
-
-0.25
-
-0.50
-
-0.85
-
-1.20
-
-1.20–2.40 1.40–2.80
-
-23.4
-
-0.70
-
-1.10
-
-1.80
-
-3.00
-
-3.00–6.00 3.20–6.40
-
-23.5
-
-0.70
-
-1.10
-
-1.80
-
-3.00
-
-2.25–4.50 2.45–4.90
-
-24.2
-
-0.25
-
-0.50
-
-0.80
-
-1.20
-
-1.20–2.40 1.40–2.80
-
-24.3
-
-0.30
-
-0.60
-
-1.00
-
-1.50
-
-1.50–3.00 1.70–3.40
-
-24.4
-
-0.40
-
-0.70
-
-1.35
-
-2.00
-
-2.00–4.00 2.20–4.40
-
-24.5
-
-0.70
-
-1.10
-
-1.80
-
-3.00
-
-3.00–6.00 3.20–6.40
-
-24.6
-
-0.80
-
-1.20
-
-2.40
-
-4.00
-
-4.00–8.00 4.20–8.40
-
-kostspielige Rep./
-lux. Ausbau
-
-R
-
-0.30
-
-0.30
-
-0.30
-
-0.30
-
-–
-
-–
-
-für Neuwertzusatz
-(1. Risiko-Vers.)
-
-Z
-
-0.30– 0.30– 0.30–
-1.00 1.00 1.00
-
-0.30–
-1.00
-
-–
-
-–
-
-für stark erhöhtes
-Elementarrisiko
-
-L bis 40‰
-Y SR Underwriting
-
 Gebäudekategorien
 
 öffentliche Gebäude/Verkehr
-Wohnen +
+Wohnen und
 Nebengebäude
 
 Landwirtschaft
@@ -1052,14 +1305,174 @@ Gewerbe/Industrie
 Handel/Restaurant/
 Hotel
 
+Kostspielige Reparaturen/ Luxuriöser
+Ausbau
+
+gut
+
+genügend
+
+Bauart
+Tarifstufen
+
+alle
+
+alle
+
+ungenügend
+alle
+
+‰
+
+‰
+
+‰ / SR
+
+21.2
+
+0.30
+
+1.00
+
+1.50–3.40
+
+22.2
+
+0.20
+
+0.30
+
+0.60–1.60
+
+22.3
+
+0.20
+
+0.60
+
+0.90–2.20
+
+22.4
+
+0.30
+
+1.00
+
+1.50–3.40
+
+22.5
+
+0.55
+
+1.35
+
+2.25–4.90
+
+23.2
+
+0.20
+
+0.65
+
+1.00–2.40
+
+23.3
+
+0.25
+
+0.85
+
+1.20–2.80
+
+23.4
+
+0.70
+
+1.80
+
+3.00–6.40
+
+23.5
+
+0.70
+
+1.80
+
+2.25–4.90
+
+24.2
+
+0.25
+
+0.80
+
+1.20–2.80
+
+24.3
+
+0.30
+
+1.00
+
+1.50–3.40
+
+24.4
+
+0.40
+
+1.35
+
+2.00–4.40
+
+24.5
+
+0.70
+
+1.80
+
+3.00–6.40
+
+24.6
+
+0.80
+
+2.40
+
+4.00–8.40
+
+0.30
+
+0.30
+
+–
+
+0.30–1.00
+
+0.30–1.00
+
+–
+
+R
+
+für Neuwertzusatz
+(1. Risiko-Versicherung)
+
+Z
+
+für stark erhöhtes
+Elementarrisiko
+
+L bis 40‰
+Y SR Underwriting
+
 1
 
 873.111.2-A4
 
 Anhang 4 zu Artikel 4 Absatz 3
-(Stand 01.04.2015)
+(Stand 01.01.2025)
 
-Zuschlagstarifierung für Gebäude mit einem Versicherungswert
+Risikozuschlag Nutzung für Gebäude mit einem Versicherungswert
 über CHF 10 Mio.
 Tarifstufen
 
@@ -1160,7 +1573,7 @@ Y sonstige Risiken
 873.111.2-A5
 
 Anhang 5 zu Artikel 4 Absatz 3
-(Stand 01.04.2015)
+(Stand 01.01.2025)
 
 Risikokenngrösse (r) für Gebäude mit einem Versicherungswert
 über CHF 10 Mio.
@@ -1233,41 +1646,42 @@ mehr als 5.00
 
 Spezialfall
 
-Der Prämienzuschlag, welcher sich aus der entsprechenden Tarifstufe gemäss
+Der Prämienzuschlag, der sich aus der entsprechenden Tarifstufe gemäss
 Anhang 4 ableiten lässt, wird mit der Risikokenngrösse r gewichtet. Je tiefer der
 Wert der Risikokenngrösse r ausfällt, desto tiefer fällt der effektive
 Prämienzuschlag aus.
-Die Risikokenngrösse r wird durch einen Mitarbeiter des Brandschutzes anhand
-eines normierten Fragebogens berechnet und durch den Underwriter
-umgerechnet.
+Die Risikokenngrösse r wird durch eine Mitarbeiterin oder einen Mitarbeiter des
+Brandschutzes der GVB anhand eines normierten Fragebogens berechnet und
+durch den Underwriter umgerechnet.
 
 1
 
 873.111.2-A6
 
 Anhang 6 zu Artikel 5
-(Stand 01.01.2023)
+(Stand 01.01.2025)
 
 Bauzeitversicherung
 
 Bausumme
 
-2/3 des Grundprämiensatzes
+2/3 des Prämiensatzes
 
-Die Bauzeitversicherung ist vor Baubeginn durch die Gebäudebesitzerin oder den
-Gebäudebesitzer oder durch einen beauftragten Dritten abzuschliessen. Die Prämie ist ab Baubeginn geschuldet. Der Versicherungsschutz beginnt frühestens
-zum Zeitpunkt der Versicherungsanmeldung.
+Die Bauzeitversicherung ist vor Baubeginn durch die Gebäudebesitzenden oder
+durch eine Drittperson abzuschliessen. Die Prämie für die Bauzeitversicherung ist
+ab Baubeginn geschuldet. Der Versicherungsschutz beginnt frühestens zum
+Zeitpunkt der Versicherungsanmeldung.
 
 1
 
 873.111.2-A7
 
 Anhang 7 zu Artikel 6 Absatz 2
-(Stand 01.01.2022)
+(Stand 01.01.2025)
 
 Spezielle Konditionen bei Vereinbarung eines Selbstbehaltes
-Selbstbehalt je Objekt und Ereignis bei Feuer- und Rabatt auf der VersicherungsElementarschäden
-prämie
+Selbstbehalt je Objekt und Ereignis bei Feuer- und Rabatt auf der VersicherungspräElementarschäden
+mie
 CHF
 
 1 000.00
@@ -1311,14 +1725,14 @@ CHF 300 000.00
 43%
 
 Der Selbstbehalt wird auf maximal 1% der Portefeuillesumme oder CHF 300’000 begrenzt. Dabei ist der tiefere der beiden Werte massgebend.
-Der Rabatt gilt nicht für die in der Prämie enthaltene Präventionsabgabe.
+Der Rabatt gilt nicht für den Präventionsbeitrag.
 
 1
 
 873.111.2-A8
 
 Anhang 8 zu Artikel 8
-(Stand 01.04.2015)
+(Stand 01.01.2025)
 
 Sonderfälle
 a
@@ -1336,56 +1750,68 @@ i
 k
 
 l
+
 m
 
 n
 o
+p
 
-Für kostspielige Reparaturen bei historischen Gebäuden:
+q
+
+Zuschlag für kostspielige Reparaturen bei historischen Gebäuden:
 0.30–0.60‰
-Für kostspielige Reparaturen bei Gebäuden mit gehobenem/luxuriösem
-Ausbau:
+Zuschlag für kostspielige Reparaturen bei Gebäuden mit gehobenem/luxuriösem Ausbau:
 0.30–0.60‰
-Für Erstrisikoversicherungen:
+Zuschlag für Erstrisikoversicherungen:
 0.30–1.00‰
-Für Gebäude mit einem Abbruchwert:
+Zuschlag für Gebäude mit einem Abbruchwert:
 0.30–1.00‰
-Für abgelegene und/oder durch die Wehrdienste innerhalb nützlicher Frist
-schwierig zu erreichende Objekte:
+Zuschlag für abgelegene und/oder durch die Wehrdienste innerhalb nützlicher Frist schwierig zu erreichende Objekte:
 0.20–20‰
-Für Gebäude mit erheblichen feuerpolizeilichen Mängeln:
+Zuschlag für Gebäude mit erheblichen feuerpolizeilichen Mängeln:
 0.10–40‰
-Für Gebäude mit erhöhter Elementarschadengefährdung:
-0.10–40‰
-Für Gebäude mit fehlendem Löschschutz oder ungenügendem Schutz durch
-die Wehrdienste:
-0.10–40‰
-Für Gebäude mit überdurchschnittlich schlechtem Schadenverlauf:
-0.10–20‰
-Für massive Gebäude, bei welchen im Feuerschaden mit erheblichen
-Löschwasserschäden oder starker Verrauchung der Geschosse zu rechnen
-ist:
-0.10–1.00‰
-Für massive Gebäude mit ungeschützten Stahlträgern:
-0.10–1.00‰
-Für Gebäude, deren Bedachung aus einer weichen oder gemischten Dachhaut besteht:
+Zuschlag für überwiegend leer stehende oder unbewohnte Gebäude:
 0.20–1.00‰
-Für überwiegend leer stehende oder unbewohnte Gebäude:
+Zuschlag für Gebäude, bei denen im Feuerschaden mit erheblichen Löschwasserschäden oder starker Verrauchung der Geschosse zu rechnen ist:
+0.10–0.40‰
+Zuschlag für Gebäude, die über ungeschützte Stahlträger verfügen:
+0.10–1.00‰
+Zuschlag für Gebäude, deren Bedachung aus einer weichen oder gemischten Dachhaut besteht:
 0.20–1.00‰
-Für Gewächshäuser/Treibhäuser, je nach Glasart bzw. Hagelwiderstandsklasse und gewählter Entschädigung bei Elementarschäden:
+Zuschlag für Gebäude mit fehlendem Löschschutz oder ungenügendem
+Schutz durch die Wehrdienste:
+0.10–40‰
+Zuschlag für Gewächshäuser/Treibhäuser, je nach Glasart bzw. Hagelwiderstandsklasse und gewählter Entschädigung bei Elementarschäden:
 0.20–40‰
+Zuschlag für Gebäude mit erhöhter Elementarschadengefährdung:
+0.10 – 40‰
+Zuschlag für Gebäude mit überdurchschnittlich schlechtem Schadenverlauf:
+0.10 – 20‰
+Abschlag für nicht massive Gebäude, die die «Brandschutzvorschriften
+2015» vollständig erfüllen:
+0.01 – 0.20‰
+Abschlag für Gebäude mit zertifizierter, nachhaltiger Bauweise:
+0.01 – 0.20‰
 
 Aus wichtigen Gründen, namentlich aufgrund einer wesentlichen Veränderung des
-Schadenverlaufs, kann die GVB den Grundprämiensatz, den Nutzungszuschlag
-oder die Prämienzuschläge ermässigen oder erhöhen. Für Gebäude mit einem
-höheren Schadenrisiko können Prämienzuschläge erhoben werden. Die Anwendung der Zuschläge erfolgt gemäss einer internen Weisung.
+Schadenverlaufs oder aufgrund der Risikobeurteilung, kann die GVB die
+
+2
+
+873.111.2-A8
+
+Prämiensätze, die Nutzungszuschläge oder Zuschläge für Sonderfälle ermässigen
+oder erhöhen. Für Gebäude mit einem höheren Schadenrisiko können
+Prämienzuschläge erhoben werden. Die Anwendung der Zuschläge und
+Abschläge erfolgt gemäss einer internen Weisung.
 
 1
 
 873.111.2-A9
 
 Anhang 9
-(Stand 01.01.2023)
+(Stand 01.01.2025)
 
 Tarifierungsregister
 Anhang 2
@@ -1396,63 +1822,20 @@ Anhang 4
 
 Tarifstufen
 
-Abbruchwert
-
 SR
 
 Y
 
 Y
 
-Abdankungshalle (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
-Alpställe (s. Bauernhaus)
-
-–
-
-–
-
-–
-
-Altersheim, -asyl
-
-1.1
-
-–
-
-E
-
-Altwarenhandlung (Lagergebäude)
-
-–
-
-–
-
-–
-
-Antikschreinerei (s. Holzverarbeitung)
-
-–
-
-–
-
-–
-
-Apparatebau inkl. elektr. Apparate (s. Maschinenindustrie)
-
-–
+3.1 – 3.8/SR
 
 –
 
 –
 
 ARA
+Kläranlagen, Regenrückhaltebecken, Wasserversorgungen
 
 4.2
 
@@ -1460,7 +1843,8 @@ ARA
 
 2
 
-Armeegebäude (exkl. Werkst.)
+Armeegebäude (exkl. Werkstätten)
+Kasernen, Zeughäuser
 
 1.2
 
@@ -1468,91 +1852,33 @@ Armeegebäude (exkl. Werkst.)
 
 2
 
-Asphaltverarbeitung
-
 4.7
 
 –
 
 8
 
-Asylantenheim
-
-4.5
-
-Asylantenheim (sehr abgelegen)
-
-4.9
+4.9/SR
 
 24.3
 
 15
 
-Aufbahrungshalle (s. öffentliche Gebäude, nicht bes. eingereiht)
+Autoservicegebäude (ohne Reparaturwerkstätten), Tankstellen
+
+1.4
 
 –
 
-–
+4
 
-–
-
-Aussichtstürme (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
-Ausstellungshalle (analog Lagergebäude)
-
-1.5
-
-–
-
-5
-
-Autoservicegebäude (ohne Reparaturwerkstätten) (s. Benzinverkaufsstelle)
-
-–
-
-–
-
-–
-
-Autospenglerei (s. Autowerkstatt)
-
-–
-
-–
-
-–
-
-Autotransport (s. Garage für Lastwagen)
-
-–
-
-–
-
-–
-
-Autoverwertung (s. Autowerkstatt)
-
-–
-
-–
-
-–
-
-Autowaschanlage
+Autowaschanlagen
 
 4.4
 
 –
 
 4
-
-Autowerkstatt
 
 4.7
 
@@ -1560,7 +1886,8 @@ Autowerkstatt
 
 8
 
-Bäckerei (Fabrikation)
+Bäckereien / Konditoreien (Fabrikation)
+Biskuitfabrikation, Waffelfabrikation
 
 4.4
 
@@ -1568,7 +1895,7 @@ Bäckerei (Fabrikation)
 
 4
 
-Backsteinfabrik
+Backsteinfabriken
 
 4.5
 
@@ -1576,51 +1903,37 @@ Backsteinfabrik
 
 5
 
-Bahnhof
-
 1.1
 
 –
 
 E
+
+Abbruchwert
+Alpställe (siehe Bauernhäuser)
+
+Asphaltverarbeitung
+Dachpappebetriebe, Teerkochereien
+Asylzentrum
+Asylzentrum (sehr abgelegen)
+
+4.5
 
 5
 
-2
+Autowerkstätten
+Autospenglereien, Autoverwertungen, Carrosseriewerkstätten, Fahrzeugbau und -reparatur, Garagen
 
-873.111.2-A9
-
-Anhang 3
-
-Anhang 4
-
-Anhang 2
-
-Tarifstufen
-
-Bahnwärterhäuser (s. Bahnhof)
-
-–
-
-–
-
-–
-
-Bank
+Bahnhöfe
+Bahnwärterhäuser, Tramdepots, Güterschuppen zu Bahn,
+Lokomotivdepots, dem Schienenverkehr dienende Gebäude, Schiffstationen, Stationsgebäude, Stellwerke
+Banken
 
 1.1
 
 –
 
 E
-
-Bar (s. Restaurant)
-
-–
-
-–
-
-–
 
 Baracken
 
@@ -1630,67 +1943,70 @@ Y
 
 Y
 
-Bauernhaus mit Gewerbebetrieb von untergeordneter Bedeutung
-(Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager (s.
-Bauernhaus)
+2
 
-–
+873.111.2-A9
 
-–
+Anhang 2
 
-–
+Anhang 3
 
-Bauernhaus mit Gewerbebetrieb von untergeordneter Bedeutung
-(Anteil m3 ≥ 20%) exkl. Holzverarbeitung, Mühle, Lager
+Anhang 4
 
-3.8
+Tarifstufen
+
+Bauernhäuser mit Gewerbebetrieb von untergeordneter
+Bedeutung, (Anteil m3 ≥ 20%) exkl. Holzverarbeitung,
+Mühle, Lager
+
+3.8/SR
 
 23.2
 
 13
 
-Bauernhaus mit Holzverarbeitung
+Bauernhäuser mit Holzverarbeitung
 
-3.8
+3.8/SR
 
 23.5
 
 40
 
-Bauernhaus mit Lager
+Bauernhäuser mit Lager
 
-3.8
+3.8/SR
 
 23.3
 
 22
 
-Bauernhaus mit Mühle
+Bauernhäuser mit Mühle
 
-3.8
+3.8/SR
 
 23.4
 
 30
 
-Bauernhaus mit Restaurant (im Zentrum) (Anteil ≥ 20%)
+Bauernhäuser mit Restaurant (im Zentrum) (Anteil ≥ 20%)
 
-3.8
+3.8/SR
 
 23.2
 
 13
 
-Bauernhaus mit Restaurant (sehr abgelegen) (Anteil ≥
+Bauernhäuser mit Restaurant (sehr abgelegen) (Anteil ≥
 20%)
 
-3.8
+3.8/SR
 
 23.3
 
 22
 
-Bauernhaus VK ≥ Fr. 54 000 1)
+Bauernhäuser VK ≥ CHF 66 000 1)
 mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.2
@@ -1699,7 +2015,7 @@ mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil 
 
 2
 
-Bauernhaus VK ≥ Fr. 560 000 1)
+Bauernhäuser VK ≥ CHF 670 000 1)
 mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.3
@@ -1708,7 +2024,7 @@ mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil 
 
 4
 
-Bauernhaus VK ≥ Fr. 1 290 000 1)
+Bauernhäuser VK ≥ CHF 1 560 000 1)
 mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.5
@@ -1717,7 +2033,7 @@ mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil 
 
 6
 
-Bauernhaus VK ≥ Fr. 1 660 000 1)
+Bauernhäuser VK ≥ CHF 2 000 000 1)
 mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.6
@@ -1726,7 +2042,7 @@ mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil 
 
 8
 
-Bauernhaus VK ≥ Fr. 2 260 000 1)
+Bauernhäuser VK ≥ CHF 2 730 000 1)
 mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil m3< 20%) exkl. Holzverarbeitung, Mühle, Lager
 
 3.7
@@ -1734,6 +2050,31 @@ mit und ohne zusätzlichen Gewerbebetrieb von untergeordneter Bedeutung (Anteil 
 –
 
 10
+
+3.2–3.8/SR
+
+–
+
+–
+
+4.2
+
+–
+
+2
+
+4.2
+
+–
+
+2
+
+1) Wird der Ökonomieteil nicht mehr vollumfänglich landwirtschaftlich genutzt (z.B. nur noch Hobby), reduziert sich
+der Prämienzuschlag um 50%.
+Baugewerbe (exkl. Holzverarbeitung)
+Werkhöfe (exkl. Holzverarbeitung), Dachdeckergeschäfte,
+Malerwerkstätten
+Bergbau
 
 3
 
@@ -1747,97 +2088,11 @@ Anhang 4
 
 Tarifstufen
 
-3.2–3.7
-
-–
-
-–
-
-Baugewerbe (exkl. Holzverarbeitung)
-
-4.2
-
-–
-
-2
-
-Baumateriallager (s. Lagergebäude)
-
-–
-
-–
-
-–
-
-Benzinverkaufsstellen
-
-1.4
-
-–
-
-4
-
-Bergbau
-
-4.2
-
-–
-
-2
-
-Besenfabrikation (s. Korbwaren)
-
-–
-
-–
-
-–
-
-Betriebe zur Be- und Verarbeitung von Textilfasern und
-Textilien
-
 4.5
 
 –
 
 5
-
-Bibliothek (s. Kulturgebäude)
-
-–
-
-–
-
-–
-
-Bijouterieartikel (Fabrikation) (s. Uhrenindustrie)
-
-–
-
-–
-
-–
-
-Biskuitsfabrikation (s. Bäckerei)
-
-–
-
-–
-
-–
-
-Blechverarbeitung (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-1) Wird der Ökonomieteil nicht mehr vollumfänglich landwirtschaftlich genutzt (z.B. nur noch Hobby), reduziert sich
-der Prämienzuschlag um 50%.
-
-Bootsbau
 
 1.4
 
@@ -1847,19 +2102,11 @@ Bootsbau
 
 Bootshäuser
 
-SR
+2.2
 
 Y
 
 Y
-
-Bootsreparaturwerkstätte (s. Bootsbau)
-
-–
-
-–
-
-–
 
 Brauereien
 
@@ -1869,7 +2116,7 @@ Brauereien
 
 4
 
-Brennerei
+Brennereien
 
 4.4
 
@@ -1877,7 +2124,7 @@ Brennerei
 
 4
 
-Brockenhaus, -stube
+Brockenhäuser, -stuben
 
 4.6
 
@@ -1893,15 +2140,36 @@ Y
 
 Y
 
-Buchbinderei (s. Grafisches Gewerbe)
+1.1
 
 –
 
-–
+E
+
+Busdepots
+
+1.4
 
 –
+
+4
+
+Buswartehallen
+
+1.1
+
+–
+
+E
+
+Steinbruch, Grubenbetrieb
+Betriebe zur Be- und Verarbeitung von Textilfasern und
+Textilien
+Bootsbau
+Bootsreparaturwerkstätten, Werften
 
 Bürogebäude (öffentlich/privatwirtschaftlich)
+Gemeindehäuser, Polizei, Rathäuser, Verwaltungsgebäude
 
 1.1
 
@@ -1909,51 +2177,26 @@ Bürogebäude (öffentlich/privatwirtschaftlich)
 
 E
 
-Bürstenfabrikation (s. Korbwaren)
+Casinos
 
-–
+4.9/SR
 
-–
+24.3
 
-–
-
-Busdepots (s. Garage für Lastwagen)
-
-–
-
-–
-
-–
-
-Buswartehalle
-
-1.1
-
-–
-
-E
-
-Buswartestellen
-
-1.1
-
-–
-
-E
-
-Carrosseriewerkstatt (s. Autowerkstatt)
-
-–
-
-–
+15
 
 Chalets
 
 2.1
 
-Chemische Fabrik
+Buswartestellen
 
-4.9
+C
+
+Chemische Fabriken
+Laboratorien (chemisch, physikalisch und andere)
+
+4.9/SR
 
 24.2
 
@@ -1961,13 +2204,13 @@ Chemische Fabrik
 
 Chemische Industrien
 
-4.9
+4.9/SR
 
 24.2
 
 12
 
-Chemische Reinigung
+Chemische Reinigungen
 
 4.6
 
@@ -1975,52 +2218,13 @@ Chemische Reinigung
 
 6
 
-Dachdeckergeschäfte (s. Baugewerbe)
+Dancings, Tanzlokale
 
-–
-
-–
-
-–
-
-Dachpappebetrieb (s. Asphaltverarbeitung)
-
-–
-
-–
-
-–
-
-–
-C
-
-4
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Dancing
-
-4.9
+4.9/SR
 
 24.3
 
 15
-
-Depots (exkl. Munitionsdepot) (s. Lagergebäude)
-
-–
-
-–
-
-–
 
 Dörranlagen
 
@@ -2038,39 +2242,11 @@ Drahtseilbahn
 
 3
 
-Drechslerei (s. Holzverarbeitung)
-
-–
-
-–
-
-–
-
-Druckerei (s. Grafisches Gewerbe)
-
-–
-
-–
-
-–
-
-Einkaufszentrum (s. Warenhaus)
-
-–
-
-–
-
-–
-
-Einstellhalle über 50 Fahrzeuge
-
 1.4
 
 –
 
 4
-
-Einstellhalle unter 50 Fahrzeuge
 
 1.1
 
@@ -2078,192 +2254,19 @@ Einstellhalle unter 50 Fahrzeuge
 
 0
 
-Eisengiessereien (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Eisenwalzereien (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Eisenwarenhandlung
-
 4.3
 
 –
 
 3
 
-Eisstadion (s. Sportgebäude)
-
-–
-
-–
-
-–
-
-Elektrische Apparate (Fabrikation/Reparaturwerkstatt) (s.
-Maschinenindustrie)
-
-–
-
-–
-
-–
-
-Elektrizitätswerk (s. Erzeugung elektrischer Energie)
-
-–
-
-–
-
-–
-
-Emailwarenfabrik
-
-4.4
-
-–
+Einstellhallen PW über 50 Fahrzeuge
+Parkings
+Einstellhallen PW unter 50 Fahrzeuge
+Garagen
+Eisenwarenhandlungen
 
 4
-
-Erdbearbeitung (s. Steinbearbeitung)
-
-–
-
-–
-
-–
-
-Erstrisikoversicherung
-
-SR
-
-Z
-
-Z
-
-Erzeugung elektrischer Energie
-
-4.3
-
-–
-
-3
-
-Erziehungsheim
-
-1.3
-
-–
-
-3
-
-Fahnenfabrikation (s. Textilien)
-
-–
-
-–
-
-–
-
-Fahrzeugbau und -reparatur (s. Autowerkstatt)
-
-–
-
-–
-
-–
-
-Farbenfabrik
-
-4.8
-
-–
-
-10
-
-Färberei (s. Textilien)
-
-–
-
-–
-
-–
-
-Farbspritzanlage
-
-4.4
-
-–
-
-4
-
-Fasernfabrikation (synthetische) (s. Textilien)
-
-–
-
-–
-
-–
-
-Fayencefabrik
-
-4.5
-
-–
-
-5
-
-Feinmechanischer Apparatebau (s. Maschinenindustrie)
-
-–
-
-–
-
-–
-
-Ferienchalets
-
-2.1
-
-–
-
-–
-
-Ferienhäuser
-
-2.1
-
-–
-
-–
-
-Ferienheim
-
-1.1
-
-–
-
-E
-
-Fernsehapparate (Fabrikation/Reparaturwerkstatt) (s. Maschinenindustrie)
-
-–
-
-–
-
-–
-
-5
 
 873.111.2-A9
 
@@ -2275,44 +2278,85 @@ Anhang 4
 
 Tarifstufen
 
-Fernsehstudio
-
-1.2
+4.4
 
 –
 
-2
+4
 
-Feuerwerkfabrik (s. Sprengstofffabrik)
+2.1/SR
 
-–
+-
 
-–
+-
 
-–
+SR
 
-Filzwarenfabrik (s. Textilien)
+Z
 
-–
+Z
 
-–
-
-–
-
-Fitnesscenter (s. Sportgebäude)
+4.3
 
 –
 
-–
+3
+
+Erziehungsheime
+
+1.3
 
 –
 
-Fleischverarbeitung
+3
+
+Farbenfabrik, Lackfabrik
+
+4.8
+
+–
+
+10
 
 4.4
 
 –
 
+4
+
+Fayencefabriken
+
+4.5
+
+–
+
+5
+
+Ferienhäuser / Ferienchalets
+
+2.1
+
+–
+
+–
+
+4.4
+
+–
+
+4
+
+Emaillewarenfabriken
+Ergänzungsbauten > CHF 110 000 zu Wohngebäuden
+Erstrisikoversicherung
+Erzeugung elektrischer Energie
+Trafostationen, Übertragung elektrischer Energie, Verteilung elektrischer Energie, Elektrizitätswerke
+
+Farbspritzanlagen
+Lackierwerkstätten, Zamponierwerkstätten
+
+Fleischverarbeitung
+Metzgereien (Fabrikation), Schlachthöfe-/häuser
 Flugplatzgebäude
 
 1.1
@@ -2323,25 +2367,18 @@ Flugzeugbau
 
 –
 
+E
 4
 
-Flugzeughalle
+Forsthäuser (bewohnt) (siehe Bauernhäuser)
 
-1.1
-
-–
-
-E
-
-Forsthäuser (bewohnt) (s. Stöckli)
+3.1 – 3.8/SR
 
 –
 
 –
 
-–
-
-Forsthäuser (unbewohnt) (s. Stöckli)
+Forsthäuser (unbewohnt) (siehe Bauernhäuser)
 
 –
 
@@ -2349,23 +2386,7 @@ Forsthäuser (unbewohnt) (s. Stöckli)
 
 –
 
-Futtermühlen (s. Mühle)
-
-–
-
-–
-
-–
-
-Garage (s. Einstellhalle)
-
-–
-
-–
-
-–
-
-Garage für Lastwagen (bis 2 Lkw)
+Garagen für Lastwagen (bis 2 Lkw)
 
 1.2
 
@@ -2373,7 +2394,7 @@ Garage für Lastwagen (bis 2 Lkw)
 
 2
 
-Garage für Lastwagen (über 2 Lkw)
+Garagen für Lastwagen (über 2 Lkw)
 
 1.4
 
@@ -2381,7 +2402,7 @@ Garage für Lastwagen (über 2 Lkw)
 
 4
 
-Garage für PW (privat)
+Garage für PW / Parkierung zu Wohnhäuser (privat)
 
 2.1
 
@@ -2397,7 +2418,8 @@ Gärtnerei (reines Wohngebäude)
 
 C
 
-Gärtnerei mit Verkaufsraum < 1000 m2 Verkaufsfläche
+Gärtnerei mit Verkaufsraum < 1200 m2 Verkaufsfläche
+inkl. Lager
 
 3.1
 
@@ -2405,7 +2427,7 @@ Gärtnerei mit Verkaufsraum < 1000 m2 Verkaufsfläche
 
 0
 
-Gärtnerei mit Verkaufsraum ≥ 1000 m2 Verkaufsfläche
+Gärtnereien mit Verkaufsraum ≥ 1200 m Verkaufsfläche
 
 3.3
 
@@ -2413,23 +2435,13 @@ Gärtnerei mit Verkaufsraum ≥ 1000 m2 Verkaufsfläche
 
 3
 
-Gasdruckreduzierstationen (s. Gaserzeugung)
-
-–
-
-–
-
-–
-
-Gaserzeugung
-
 4.4
 
 –
 
 4
 
-Gasthof < 15 Gästebetten
+Gasthöfe < 19 Gästebetten
 
 4.5
 
@@ -2437,100 +2449,20 @@ Gasthof < 15 Gästebetten
 
 5
 
-Gasthof ≥ 15 Gästebetten (s. Hotel)
-
-–
-
-–
-
-–
-
-Gastwirtschaftsbetrieb (s. Restaurant)
-
-–
-
-–
-
-–
-
-Gasversorgung (s. Gaserzeugung)
-
-–
-
-–
-
-–
-
-Gasverteilung (s. Gaserzeugung)
-
-–
-
-–
-
-–
-
-Gaswerke (s. Gaserzeugung)
-
-–
-
-–
-
-–
-
-Gefängnis (s. Strafanstalt)
-
-–
-
-–
-
-–
-
-Gemeindehäuser (s. Bürogebäude)
-
-–
-
-–
-
-–
-
-Gerberei
+Gerbereien
 
 4.6
 
 –
 
 6
-
-Getränkeherstellung
-
-4.2
-
-–
 
 2
 
-Getreidemühlen (s. Mühle)
+Gaserzeugung
+Gasdruckreduzierstationen, Gasversorgung, Gasverteilung, Gaswerke
 
-–
-
-–
-
-–
-
-Getreidesilo
-
-4.6
-
-–
-
-6
-
-4
-E
-
-Garage (s. Autowerkstatt)
-
-6
+5
 
 873.111.2-A9
 
@@ -2542,16 +2474,24 @@ Anhang 4
 
 Tarifstufen
 
-Gewächshaus (s. Treibhäuser)
+Getränkeherstellung
+
+4.2
 
 –
 
-–
+2
+
+Getreidesilos
+
+4.6
 
 –
 
-Gewerbliche und industrielle Betriebe, welche nicht besonders eingereiht sind, sowie gemischte Betriebe (exkl. Holzverarbeitung, Mühle,
-Lager)
+6
+
+Gewerbliche und industrielle Betriebe, die nicht besonders
+eingereiht sind, sowie gemischte Betriebe (exkl. Holzverarbeitung, Mühle, Lager)
 
 4.3
 
@@ -2559,15 +2499,7 @@ Lager)
 
 3
 
-Giesserei (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Gipsbrennerei
+Gipsbrennereien
 
 4.4
 
@@ -2591,15 +2523,7 @@ Glaswarenfabriken
 
 4
 
-Glockentürme exkl. historische Türme (s. Türme)
-
-–
-
-–
-
-–
-
-Gondelbahn
+Gondelbahnen
 
 1.3
 
@@ -2607,15 +2531,8 @@ Gondelbahn
 
 3
 
-GOPS (geschützte Operationsstätte) (s. Spital)
-
-–
-
-–
-
-–
-
 Grafisches Gewerbe
+Druckereien, Lichtpausenanstalten, Lithografien, Buchbindereien
 
 4.2
 
@@ -2623,7 +2540,7 @@ Grafisches Gewerbe
 
 2
 
-Grastrocknungsanlage
+Grastrocknungsanlagen
 
 3.4
 
@@ -2631,73 +2548,24 @@ Grastrocknungsanlage
 
 5
 
-Gravurenatelier für die Uhrenindustrie (s. Uhrenindustrie)
-
-–
-
-–
-
-–
-
-Grubenbetrieb (s. Bergbau)
-
-–
-
-–
-
-–
-
-Gummiverarbeitung
-
-4.5
-
-–
-
-5
-
-Güterschuppen (s. Bahnhof)
-
-–
-
-–
-
-–
-
-Hallenbad (s. Sportgebäude)
-
-–
-
-–
-
-–
-
 Hammerschmieden
 
 4.4
 
-Handelshäuser < 1000 m2 Verkaufsfläche
-(s. Warenhaus)
-
-–
-
-–
-
-–
-
-Handelshäuser ≥ 1000 m2 Verkaufsfläche
-(s. Warenhaus)
-
-–
-
-–
-
-–
-
-Hangar für Flugzeuge
+Hangars für Flugzeuge
 
 1.1
 
 –
+
+E
+
+Heime
+Altersheime, Kinderheime, Ferienheime (öffentlich)
+
+1.1
+
+-
 
 E
 
@@ -2709,7 +2577,8 @@ Heizungsbau
 
 3
 
-Heizzentralen aller Art (< 1.8 Mio. Fr. )
+Heizzentralen aller Art (< CHF 2 190 000 )
+Wärme-Kraftkupplungsanlagen
 
 1.1
 
@@ -2717,7 +2586,8 @@ Heizzentralen aller Art (< 1.8 Mio. Fr. )
 
 0
 
-Heizzentralen aller Art (≥ 1.8 Mio. Fr. )
+Heizzentralen aller Art (≥CHF 2 190 000)
+Wärme-Kraftkupplungsanlagen
 
 4.8
 
@@ -2727,13 +2597,16 @@ Heizzentralen aller Art (≥ 1.8 Mio. Fr. )
 
 Herstellung von komprimierten Gasen
 
-4.9
+4
+
+4.9/SR
 
 24.2
 
 12
 
-Historische Gebäude (≥ 18 Mio. VK, vor 1850 erstellt)
+Historische Gebäude (≥ CHF 3 200 000 VK, vor 1850 erstellt)
+Schlossgebäude, Stadtmauern, Stadttürme, Glockentürme
 
 SR
 
@@ -2741,23 +2614,7 @@ SR
 
 Y
 
-Historische Gebäude (< 18 Mio. VK, vor 1850 erstellt)
-
-SR
-
-–
-
-Y
-
-Historische Gebäude (jüngere «antike»)
-
-SR
-
-–
-
-Y
-
-Holzbrücke (gedeckt)
+Holzbrücken (gedeckt)
 
 1.4
 
@@ -2765,7 +2622,7 @@ Holzbrücke (gedeckt)
 
 4
 
-Holzschnitzerei
+Holzschnitzereien
 
 4.8
 
@@ -2773,21 +2630,7 @@ Holzschnitzerei
 
 10
 
-4
-
-7
-
-873.111.2-A9
-
-Anhang 3
-
-Anhang 4
-
-Anhang 2
-
-Tarifstufen
-
-Holztröcknerei
+Holztröcknereien
 
 4.8
 
@@ -2795,15 +2638,11 @@ Holztröcknerei
 
 10
 
-Holzverarbeitung
-
-4.9
+4.9/SR
 
 24.5
 
 40
-
-Hotel (im Zentrum)
 
 4.5
 
@@ -2811,24 +2650,30 @@ Hotel (im Zentrum)
 
 5
 
-Hotel (sehr abgelegen)
+Holzverarbeitung
+Antikschreinereien, Drechslereien, Korkbearbeitung, Küfereien, Schreinereien, Wagnereien, Zimmereien
+Hotel/Beherbergungsbetriebe (im Zentrum)
 
-4.9
+6
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
+
+4.9/SR
 
 24.3
 
 15
 
-Hühnerhäuser (s. landwirtschaftl. Nebengebäude VK < Fr.
-54 000)
-
-–
-
-–
-
-–
-
-Industrielle und gewerbliche Betriebe, welche nicht besonders eingereiht sind, und gemischte Betriebe (exkl. Holzverarbeitung, Mühle, Lager)
+Industrielle und gewerbliche Betriebe, die nicht besonders
+eingereiht sind, und gemischte Betriebe (exkl. Holzverarbeitung, Mühle, Lager)
 
 4.3
 
@@ -2836,31 +2681,7 @@ Industrielle und gewerbliche Betriebe, welche nicht besonders eingereiht sind, u
 
 3
 
-Internate (s. Schulgebäude)
-
-–
-
-–
-
-–
-
-Jugendherberge
-
-4.5
-
-–
-
-5
-
-Kabelwerke (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Kaffeerösterei
+Kaffeeröstereien
 
 4.4
 
@@ -2868,7 +2689,7 @@ Kaffeerösterei
 
 4
 
-Kalkbrennerei
+Kalkbrennereien
 
 4.4
 
@@ -2876,69 +2697,13 @@ Kalkbrennerei
 
 4
 
-Kantine
-
-4.5
-
-–
-
-5
-
-Kapellen (s. Kirche)
-
-–
-
-–
-
-–
-
-Kartonage (Fabrikation) (s. Papierindustrie)
-
-–
-
-–
-
-–
-
-Käserei VK < 1.8 Mio. Fr.
+Käsereien/Molkereien VK < CHF 2 190 000
 
 4.1
 
 –
 
 0
-
-Käserei VK ≥ 1.8 Mio. Fr. (s. Nahrungsmittelherstellung)
-
-–
-
-–
-
-–
-
-Kaserne
-
-1.1
-
-–
-
-E
-
-Kasinos
-
-4.9
-
-24.3
-
-15
-
-Kaufhaus (s. Warenhaus)
-
-–
-
-–
-
-–
 
 Kautschukverarbeitung
 
@@ -2948,22 +2713,20 @@ Kautschukverarbeitung
 
 5
 
-Kehrichtverbrennung
-
 4.4
 
 –
 
 4
 
-Kehrichtverwertung (s. Kehrichtverbrennung)
+Jugendherbergen, Gasthöfe ≥ 19 Gästebetten, Gasthöfe <
+19 Gästebetten, Massenlager, Motels
+Hotel/Beherberungsbetriebe (sehr abgelegen)
+Jugendherbergen, Gasthöfe ≥ 19 Gästebetten, Gasthöfe <
+19 Gästebetten, Massenlager, Motels
 
-–
-
-–
-
-–
-
+Kehrichtverbrennung
+Kehrichtverwertung
 Keramikbearbeitung
 
 4.4
@@ -2996,30 +2759,6 @@ Kerzenfabrikation
 
 5
 
-Kiesaufbereitungen (s. Steinbearbeitung)
-
-–
-
-–
-
-–
-
-Kindergarten (s. Schulgebäude)
-
-–
-
-–
-
-–
-
-Kinderheim
-
-1.1
-
-–
-
-E
-
 Kinos
 
 1.2
@@ -3028,67 +2767,15 @@ Kinos
 
 2
 
-Kirche
+Kleinbauten < CHF 110 000 zu Wohnhäuser gehördend
 
-1.1
-
-–
-
-E
-
-8
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Kläranlage (s. ARA)
+2.1
 
 –
 
 –
 
-–
-
-Kleiderfabrik (s. Textilien)
-
-–
-
-–
-
-–
-
-Kleiderfabrikation (s. Textilien)
-
-–
-
-–
-
-–
-
-Kliniken (s. Spital)
-
-–
-
-–
-
-–
-
-Klöster (s. Kirche)
-
-–
-
-–
-
-–
-
-Klubhütte SAC oder ähnliche
+Klubhütten SAC oder ähnliche
 
 1.3
 
@@ -3096,29 +2783,11 @@ Klubhütte SAC oder ähnliche
 
 3
 
-Konditorei (Fabrikation) (s. Bäckerei)
-
-–
-
-–
-
-–
-
-Korbwaren
-
 4.4
 
 –
 
 4
-
-Korkbearbeitung (s. Holzverarbeitung)
-
-–
-
-–
-
-–
 
 Korkverarbeitung
 
@@ -3128,31 +2797,13 @@ Korkverarbeitung
 
 4
 
-Krematorium (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
-Küferei (s. Holzverarbeitung)
-
-–
-
-–
-
-–
-
-Kühlhaus
+Kühlhäuser
 
 4.6
 
 –
 
 6
-
-Kulturgebäude
 
 1.2
 
@@ -3160,39 +2811,40 @@ Kulturgebäude
 
 2
 
-Kunstgebäude (s. Kulturgebäude)
-
-–
-
-–
-
-–
-
-Kunststoffverarbeitung
-
 4.5
 
 –
 
 5
 
-Kurhaus
-
-–
-
-–
-
-–
-
-Kursaal
-
-4.9
+4.9/SR
 
 24.3
 
 15
 
-Kürschnerei
+Korbwaren
+Besenfabrikation, Bürstenfabrikation, Rohrmöbelfabrikation, Pinselfabrikation
+
+Kulturgebäude
+Bibliotheken, Kunstgebäude, Museen
+Kunststoffverarbeitung
+Gummi-/Kautschukverarbeitung
+Kursäle
+
+7
+
+873.111.2-A9
+
+Anhang 4
+
+Anhang 3
+
+Anhang 2
+
+Tarifstufen
+
+Kürschnereien
 
 4.6
 
@@ -3200,84 +2852,37 @@ Kürschnerei
 
 6
 
-Laboratorien (chem., physikal. u. andere)
-(s. Chemische Industrie)
+Laboratorien
 
-–
-
-–
-
-–
-
-Laboratorium
-
-4.9
+4.9/SR
 
 24.2
 
 12
 
-Lackfabrik (s. Farbenfabrik)
+Ladengebäude < 1200 m2 Verkaufsfläche inkl. Lageranteil
+
+4.1
 
 –
 
-–
+0
+
+Ladengebäude ≥ 1200 m2 Verkaufsfläche inkl. Lageranteil
+
+4.4
 
 –
 
-Lackierwerkstatt (s. Farbspritzanlage)
+4
 
-–
-
-–
-
-–
-
-Ladengebäude < 1000 m2 Verkaufsfläche
-(s. Warenhaus)
-
-–
-
-–
-
-–
-
-Ladengebäude ≥ 1000 m Verkaufsfläche
-(s. Warenhaus)
-
-–
-
-–
-
-–
-
-Lagergebäude (je nach Lagerart)
-
-4.9
+4.9/SR
 
 24.2
 
 12
 
-Landw. Gebäude mit Büro < Fr. 54 000 (s. Landwirtschaftl.
-Nebengebäude VK < Fr. 54 000)
-
-–
-
-–
-
-–
-
-Landw. Gebäude mit Büro ≥ Fr. 54 000
-(s. Bauernhaus)
-
-–
-
-–
-
-–
-
-Landwirtschaftl. Nebengebäude VK < Fr. 54 000
+Landwirtschaftliche Nebengebäude VK < CHF 66 000
 
 3.1
 
@@ -3285,40 +2890,18 @@ Landwirtschaftl. Nebengebäude VK < Fr. 54 000
 
 –
 
-2
-
-9
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Landwirtschaftl. Nebengebäude VK ≥ Fr. 54 000 (s. Bauernhaus)
-
-–
-
-–
-
-–
-
-Landwirtschaftl. Wohngebäude (z.B. Stöckli)
-
-3.1
-
-–
-
-–
-
-Landwirtschaftl. Wohngebäude m. landw. Betriebsteil (s.
+Landwirtschaftliche Nebengebäude VK ≥ CHF 66 000 (s.
 Bauernhaus)
 
+3.1 – 3.8/SR
+
 –
+
+–
+
+Landwirtschaftliche Wohngebäude (z.B. Stöckli)
+
+3.1
 
 –
 
@@ -3332,48 +2915,7 @@ Lederfabrikation und -bearbeitung
 
 2
 
-Leichenhalle (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
-Lichtpausenanstalt (s. Grafisches Gewerbe)
-
-–
-
-–
-
-–
-
-Lithografie (s. Grafisches Gewerbe)
-
-–
-
-–
-
-–
-
-Lokomotivdepots (s. Bahnhof)
-
-–
-
-–
-
-–
-
-Löschgerätemagazin (s. öffentliche Gebäude, nicht bes.
-eingereiht)
-
-–
-
-–
-
-–
-
-Luftseilbahn
+Luftseilbahnen
 
 1.3
 
@@ -3389,85 +2931,14 @@ R
 
 R
 
-Magazine (s. Lagergebäude)
-
-–
-
-–
-
-–
-
-Malerwerkstatt (s. Baugewerbe)
-
-–
-
-–
-
-–
-
-Markthalle (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
-Maschinenindustrie
+Apparatebau inkl. elektrische Apparate, feinmechanischer
+Apparatebau, Musikinstrumente und -apparate, Fernsehapparate, Radioapparate
 
 4.2
 
 –
 
 2
-
-Massenlager (s. Hotel)
-
-–
-
-–
-
-–
-
-Mechanische Werkstätten (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Metallgewinnung (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Metallprägung für Uhrenindustrie (s. Uhrenindustrie)
-
-–
-
-–
-
-–
-
-Metallveredelung (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Metzgerei (Fabrikation) (s. Fleischverarbeitung)
-
-–
-
-–
-
-–
 
 Mofabau und -reparatur
 
@@ -3477,92 +2948,17 @@ Mofabau und -reparatur
 
 3
 
-Molkerei VK < 1.8 Mio. Fr.
-
-4.1
-
-–
-
-0
-
-Molkerei VK ≥ 1.8 Mio. Fr. (s. Nahrungsmittelherstellung)
-
-–
-
-–
-
-–
-
-Motel (s. Hotel)
-
-–
-
-–
-
-–
-
-Mühle mit Lager
-
-4.9
+4.9/SR
 
 24.4
 
 20
 
-Mühle ohne Lager
-
-4.9
+4.9/SR
 
 24.5
 
 40
-
-Munitionsdepot (s. Sprengstofffabrik)
-
-–
-
-–
-
-–
-
-Munitionsfabrik (s. Sprengstofffabrik)
-
-–
-
-–
-
-–
-
-Museum (s. Kulturgebäude)
-
-–
-
-–
-
-–
-
-10
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Musikinstrumente und -apparate, (Gewerbe + Handel) (s.
-Maschinenindustrie)
-
-–
-
-–
-
-–
-
-Nahrungsmittelherstellung
 
 4.2
 
@@ -3570,11 +2966,26 @@ Nahrungsmittelherstellung
 
 2
 
+Lagergebäude (je nach Lagerart)
+
+Maschinenindustrie (Fabrikation und Reparatur)
+
+Mühlen mit Lager
+Futtermühlen, Getreidemühlen
+Mühlen ohne Lager
+Futtermühlen, Getreidemühlen
+Nahrungsmittelherstellung
+Molkerei ≥ CHF 2 190 000, Schokoladefabriken
 Nebengebäude (zu Wohnhäusern)
 
 2.1
 
-Öffentliche Gebäude (nicht bes. eingereiht)
+0
+
+Öffentliche Gebäude (nicht besonders eingereiht)
+Abdankungshallen, Aufbahrungshallen, Aussichtstürme,
+Krematorien, Leichenhallen, Löschgerätemagazine,
+Markthallen, Schützenhäuser, Toilettenanlagen, Treppenanlagen, Türme, Waaghäuser, Zivilschutzbauten
 
 1.1
 
@@ -3582,7 +2993,7 @@ Nebengebäude (zu Wohnhäusern)
 
 E
 
-Papierindustrie
+Papierindustrie inkl. Kartonage (Fabrik)
 
 4.4
 
@@ -3590,13 +3001,17 @@ Papierindustrie
 
 4
 
-Parking (s. Einstellhalle)
+8
 
-–
+873.111.2-A9
 
-–
+Anhang 3
 
-–
+Anhang 4
+
+Anhang 2
+
+Tarifstufen
 
 Pelzverarbeitung
 
@@ -3606,15 +3021,7 @@ Pelzverarbeitung
 
 6
 
-Pension (s. Hotel)
-
-–
-
-–
-
-–
-
-Pfarrhaus
+Pfarrhäuser
 
 1.1
 
@@ -3622,23 +3029,7 @@ Pfarrhaus
 
 E
 
-Pinselfabrikation (s. Korbwaren)
-
-–
-
-–
-
-–
-
-Polizeigebäude (s. Bürogebäude)
-
-–
-
-–
-
-–
-
-Porzellanfabrik
+Porzellanfabriken
 
 4.5
 
@@ -3654,14 +3045,6 @@ Postgebäude
 
 E
 
-Psychiatrische Klinik (s. Spital)
-
-–
-
-–
-
-–
-
 Pumpstation/-werke (Wasser)
 
 4.2
@@ -3670,97 +3053,13 @@ Pumpstation/-werke (Wasser)
 
 2
 
-Radioapparate (Fabrikation/Reparaturwerkstätte) (s. Maschinenindustrie)
+Reithallen (privat) (siehe Bauernhäuser)
 
 –
 
 –
 
 –
-
-Radiostudio
-
-1.2
-
-–
-
-2
-
-Rathäuser exkl. historische Gebäude (s. Bürogebäude)
-
-–
-
-–
-
-–
-
-Regenrückhaltebecken (s. ARA)
-
-–
-
-–
-
-–
-
-Reithalle (öffentliche) (s. Sportgebäude)
-
-–
-
-–
-
-–
-
-Reithalle (privat) (s. Bauernhaus)
-
-–
-
-–
-
-–
-
-Remontendepots
-
-1.2
-
-–
-
-2
-
-Reparatur von Fahrzeugen (s. Autowerkstatt)
-
-–
-
-–
-
-–
-
-Reparaturwerkstätte Bootsbau
-
-1.4
-
-–
-
-4
-
-Reparaturwerkstätte mit offenem Feuer
-(s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Reparaturwerkstätte ohne offenes Feuer
-(s. Maschinenindustrie)
-
-–
-
-–
-
-–
-
-Restaurant (im Zentrum)
 
 4.5
 
@@ -3768,15 +3067,11 @@ Restaurant (im Zentrum)
 
 5
 
-Restaurant (sehr abgelegen)
-
-4.9
+4.9/SR
 
 24.2
 
 12
-
-Rohmetallverarbeitung
 
 4.4
 
@@ -3784,45 +3079,13 @@ Rohmetallverarbeitung
 
 4
 
-Rohrmöbel (Fabrikation) (s. Korbwaren)
+1.1
 
 –
 
-–
+E
 
-–
-
-0
-
-11
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Sanatorien (s. Spital)
-
-–
-
-–
-
-–
-
-Sanitätshilfsstelle (s. Spital)
-
-–
-
-–
-
-–
-
-Sattlerei
+Sattlereien
 
 4.2
 
@@ -3830,15 +3093,7 @@ Sattlerei
 
 2
 
-Säuglingsheim (s. Spital)
-
-–
-
-–
-
-–
-
-Sauna
+Saunas
 
 1.2
 
@@ -3846,40 +3101,7 @@ Sauna
 
 2
 
-Scheune (s. Bauernhaus mit Tarifabstufung)
-
-–
-
-–
-
-–
-
-Schienenverkehr dienende Gebäude inkl. Güterschuppen
-(s. Bahnhof)
-
-–
-
-–
-
-–
-
-Schiffstationen (s. Bahnhof)
-
-–
-
-–
-
-–
-
-Schlachthof-/haus (s. Fleischverarbeitung)
-
-–
-
-–
-
-–
-
-Schlosserei
+Schlossereien
 
 4.4
 
@@ -3887,37 +3109,13 @@ Schlosserei
 
 4
 
-Schlossgebäude (s. Historische Gebäude)
-
-–
-
-–
-
-–
-
-Schmiede
+Schmieden
 
 4.4
 
 –
 
 4
-
-Schokoladefabrik
-
-4.2
-
-–
-
-2
-
-Schreinerei (s. Holzverarbeitung)
-
-–
-
-–
-
-–
 
 Schuhfabrikation
 
@@ -3927,15 +3125,13 @@ Schuhfabrikation
 
 4
 
-Schulgebäude
-
 1.1
 
 –
 
 E
 
-Schulschreinerei VK < 1.8 Mio.
+Schulschreinereien
 
 4.8
 
@@ -3943,39 +3139,7 @@ Schulschreinerei VK < 1.8 Mio.
 
 10
 
-Schulschreinerei VK ≥ 1.8 Mio.
-
-4.8
-
-–
-
-10
-
-Schützenhäuser (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
-Schwimmbäder (s. Sportgebäude)
-
-–
-
-–
-
-–
-
-Seifenfabrik (s. Waschmittelfabrik)
-
-–
-
-–
-
-–
-
-Seilbahn
+Seilbahnen
 
 1.3
 
@@ -3991,7 +3155,7 @@ Seilbahngebäude
 
 3
 
-Seilerei
+Seilereien
 
 4.5
 
@@ -4007,63 +3171,21 @@ Sendegebäude
 
 2
 
-Sennhütte (s. Bauernhaus mit Tarifabstufung)
+Restaurants (im Zentrum)
+Bars, Gastwirtschaften, Tea-Rooms, Kantinen
+Restaurants (sehr abgelegen)
+Bars, Gastwirtschaften, Tea-Rooms
+Rohmetallverarbeitung
+Blechverarbeitung, Eisengiessereien, Eisenwalzereien,
+Giessereien, Kabelwerke, mechanische Werkstätten,
+Rohmetallverarbeitung, Metallveredelung
+Sakralgebäude
+Kirchen, Kapellen, Köster, Vereinshäuser (kirchlich)
 
-–
+Schulgebäude
+Internate, Kindergarten, Universitäten, Technikum, Technika inkl. Versuchslabore
 
-–
-
-–
-
-Sessellift
-
-1.3
-
-–
-
-3
-
-Silos ≥ 100 m3 freistehend (s. Lagergebäude)
-
-–
-
-–
-
-–
-
-Skiheim (im Zentrum)
-
-4.1
-
-–
-
-1
-
-Skiheim (sehr abgelegen)
-
-4.3
-
-–
-
-3
-
-Skilift
-
-1.3
-
-–
-
-3
-
-Speisefettfabrik
-
-4.8
-
-–
-
-10
-
-12
+9
 
 873.111.2-A9
 
@@ -4075,7 +3197,7 @@ Anhang 4
 
 Tarifstufen
 
-Speiseölfabrik (s. Speisefettfabrik)
+Sennhütten (siehe Bauernhäuser mit Tarifabstufung)
 
 –
 
@@ -4083,7 +3205,23 @@ Speiseölfabrik (s. Speisefettfabrik)
 
 –
 
-Spenglerei
+Sessellifte / Skilifte
+
+1.3
+
+–
+
+3
+
+Skiheime (im Zentrum)
+
+4.1
+
+–
+
+1
+
+Skiheime (sehr abgelegen)
 
 4.3
 
@@ -4091,23 +3229,17 @@ Spenglerei
 
 3
 
-Spenglereien (s. Metallgewinnung und Rohmaterialverarbeitung)
+4.8
 
 –
 
-–
+10
+
+4.3
 
 –
 
-Spinnerei (s. Textilien)
-
-–
-
-–
-
-–
-
-Spital
+3
 
 1.1
 
@@ -4115,87 +3247,23 @@ Spital
 
 E
 
-Sportgebäude
-
 1.2
 
 –
 
 2
 
-Sporthallen (s. Sportgebäude)
-
-–
-
-–
-
-–
-
-Sprengstofffabrik
-
-4.9
+4.9/SR
 
 24.3
 
 15
-
-Stadtmauern (s. Historische Gebäude)
-
-–
-
-–
-
-–
-
-Stadttürme (s. Historische Gebäude)
-
-–
-
-–
-
-–
-
-Stahltonwerke (s. Steinbearbeitung)
-
-–
-
-–
-
-–
-
-Stahlverarbeitung (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Ställe (s. Bauernhaus)
-
-–
-
-–
-
-–
-
-Stationsgebäude (s. Bahnhof)
-
-–
-
-–
-
-–
-
-Steinbearbeitung mit Brennerei
 
 4.5
 
 –
 
 5
-
-Steinbearbeitung ohne Brennerei
 
 4.2
 
@@ -4203,29 +3271,13 @@ Steinbearbeitung ohne Brennerei
 
 2
 
-Steinbruch (s. Bergbau)
-
-–
-
-–
-
-–
-
-Steingutfabrik
+Steingutfabriken
 
 4.5
 
 –
 
 5
-
-Stellwerk (s. Bahnhof)
-
-–
-
-–
-
-–
 
 Stöckli
 
@@ -4235,37 +3287,13 @@ Stöckli
 
 –
 
-Strafanstalt
+Strafanstalten
 
 1.3
 
 –
 
 3
-
-Strickwarenfabrik (s. Textilien)
-
-–
-
-–
-
-–
-
-Supermarkt (s. Warenhaus)
-
-–
-
-–
-
-–
-
-Synthetische Fasern (Fabrikation) (s. Textilien)
-
-–
-
-–
-
-–
 
 Tabakindustrie
 
@@ -4275,23 +3303,7 @@ Tabakindustrie
 
 2
 
-Tankstellen
-
-1.4
-
-–
-
-4
-
-Tanzlokale
-
-4.9
-
-24.3
-
-15
-
-Tapeziererwerkstatt
+Tapeziererwerkstätten
 
 4.2
 
@@ -4299,29 +3311,36 @@ Tapeziererwerkstatt
 
 2
 
-Tearoom (s. Restaurant)
+Umsetzer, Fernsehstudios, Radiostudios
 
-–
+Speisefettfabriken
+Speiseölfabriken
+Spenglereien
+Spitäler / Kliniken
+Sanatorien, Sanitätshilfsstellen, Säuglingsheime, Tierspitäler, GOPS (geschützte Operationsstätten), Psychiatrische Kliniken
+Sportgebäude
+Eisstadien, Hallenbäder, Reithallen (öffentlich, ohne Stall),
+Schwimmbäder, Sporthallen, Tennishallen, Tribünen,
+Turnhallen, Fitnesscenter
+Sprengstofffabriken
+Munitionsdepots, Munitionsfabriken, Zündholzfabriken,
+Feuerwehrfabriken
+Steinbearbeitung mit Brennerei
+Tonwaren
+Steinbearbeitung ohne Brennerei
+Tonwaren, Erdbearbeitung, Kiesaufbereitung
 
-–
+10
 
-–
+873.111.2-A9
 
-Technika (inkl. Versuchslabors) (s. Schulgebäude)
+Anhang 3
 
-–
+Anhang 4
 
-–
+Anhang 2
 
-–
-
-Teerkocherei (s. Asphaltverarbeitung)
-
-–
-
-–
-
-–
+Tarifstufen
 
 Teigwarenfabrikation
 
@@ -4331,43 +3350,13 @@ Teigwarenfabrikation
 
 4
 
-Telefonzentrale
+Telefonzentralen / Fernmeldezentralen
 
 1.1
 
 –
 
 E
-
-13
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Tennishalle (s. Sportgebäude)
-
-–
-
-–
-
-–
-
-Teppichfabriken (s. Textilien)
-
-–
-
-–
-
-–
-
-Textilien (Be- und Verarbeitung)
 
 4.5
 
@@ -4377,37 +3366,13 @@ Textilien (Be- und Verarbeitung)
 
 Theater
 
-1.5
+1.5/SR
 
 21.2
 
 15
 
-Tierspital (s. Spital)
-
-–
-
-–
-
-–
-
-Toilettenanlage (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
-Tonwarenfabrik (s. Steinbearbeitung)
-
-–
-
-–
-
-–
-
-Töpferei
+Töpfereien
 
 4.2
 
@@ -4415,62 +3380,11 @@ Töpferei
 
 2
 
-Touristenheim (s. Skiheim)
-
-–
-
-–
-
-–
-
-Trafostation (s. Erzeugung elektr. Energie)
-
-–
-
-–
-
-–
-
-Tramdepots (s. Bahnhof)
-
-–
-
-–
-
-–
-
-Transportunternehmung (s. Garage für Lastwagen)
-
-–
-
-–
-
-–
-
-Treibhäuser
-
 SR
 
 L
 
 L
-
-Treppenanlagen (gedeckt) (s. öffentliche Gebäude, nicht
-besonders eingereiht)
-
-–
-
-–
-
-–
-
-Tribünen (s. Sportgebäude)
-
-–
-
-–
-
-–
 
 Tröcknerei als selbstständiger Betrieb
 
@@ -4480,22 +3394,6 @@ Tröcknerei als selbstständiger Betrieb
 
 3
 
-Tröcknerei für Holz (s. Holztröcknerei)
-
-–
-
-–
-
-–
-
-Türme (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
 Türme (sehr abgelegen)
 
 1.5
@@ -4504,46 +3402,11 @@ Türme (sehr abgelegen)
 
 5
 
-Turnhallen (s. Sportgebäude)
-
-–
-
-–
-
-–
-
-Übertragung elektrischer Energie (s. Erzeugung elektr.
-Energie)
-
-–
-
-–
-
-–
-
-Uhrenindustrie
-
 4.2
 
 –
 
 2
-
-Umsetzer (s. Sendegebäude)
-
-–
-
-–
-
-–
-
-Universität
-
-1.1
-
-–
-
-E
 
 Unterstationen
 
@@ -4561,7 +3424,7 @@ Veloreparaturwerkstätten
 
 3
 
-Vereinshäuser (kirchlich) (s. Kirche)
+Waldhütten (siehe Bauernhäuser)
 
 –
 
@@ -4569,83 +3432,7 @@ Vereinshäuser (kirchlich) (s. Kirche)
 
 –
 
-Verteilung elektrischer Energie (s. Erzeugung elektr. Energie)
-
-–
-
-–
-
-–
-
-Verteilung von Gas (s. Gaserzeugung)
-
-–
-
-–
-
-–
-
-Verwaltungsgebäude (s. Bürogebäude)
-
-–
-
-–
-
-–
-
-14
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
-
-Verzinkereien (s. Rohmetallverarbeitung)
-
-–
-
-–
-
-–
-
-Waaghaus (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
-Waffelnfabrikation (s. Bäckerei)
-
-–
-
-–
-
-–
-
-Wagnerei (s. Holzverarbeitung)
-
-–
-
-–
-
-–
-
-Waldhütten (s. Bauernhaus)
-
-–
-
-–
-
-–
-
-Warenhaus < 1000 m2 Verkaufsfläche
+Warenhäuser < 1200 m2 Verkaufsfläche inkl. Lageranteil
 
 4.1
 
@@ -4653,7 +3440,7 @@ Warenhaus < 1000 m2 Verkaufsfläche
 
 0
 
-Warenhaus ≥ 1000 m2 Verkaufsfläche
+Warenhäuser ≥ 1200 m2 Verkaufsfläche inkl. Lageranteil
 
 4.4
 
@@ -4661,32 +3448,11 @@ Warenhaus ≥ 1000 m2 Verkaufsfläche
 
 4
 
-Wärme-Kraft-Kupplungsanlagen (s. Heizanlagen)
-
-–
-
-–
-
-–
-
-Wäschefabrikation (s. Textilien)
-
-–
-
-–
-
-–
-
-Waschmittelfabrik
-
 4.5
 
 –
 
 5
-
-Wasserreservoir (nur baulicher Teil)
-(s. auch Pumpstation)
 
 4.1
 
@@ -4694,63 +3460,13 @@ Wasserreservoir (nur baulicher Teil)
 
 E
 
-Wasserversorgungen (s. ARA)
+3.1 – 3.8/SR
 
 –
 
 –
 
-–
-
-Wattefabrik (s. Textilien)
-
-–
-
-–
-
-–
-
-Weberei (s. Textilien)
-
-–
-
-–
-
-–
-
-Weidgemach/-häuser (s. Bauernhaus)
-
-–
-
-–
-
-–
-
-Werft (Boote)
-
-1.4
-
-–
-
-4
-
-Werkhöfe (exkl. Holzverarbeitung) (s. Baugewerbe)
-
-–
-
-–
-
-–
-
-Wichsefabrik (s. Waschmittelfabrik)
-
-–
-
-–
-
-–
-
-Wohngebäude mit Büro, jedoch ohne weitere Nutzung
+Wohngebäude mit/ohne Büro, ohne weitere Nutzung
 
 2.1
 
@@ -4768,9 +3484,35 @@ Mühle, Lager
 
 C
 
-Wohngebäude mit Gewerbebetrieb von untergeordneter
-Bedeutung (Anteil m3 ≥ 20%) exkl. Holzverarbeitung,
-Mühle, Lager
+Textilien (Be- und Verarbeitung)
+Färbereien, Spinnereien, Strickwarenfabriken, Fabrikation
+von synthetischen Fasern, Teppichfabriken, Bearbeitung
+und Verarbeitung von Textilien, Wäschefabrikation, Watteverarbeitung, Webereien, Fahnenfabriken, Färbereien,
+Filzwarenfabriken, Kleiderfabrikation
+
+Treibhäuser
+Gewächshäuser
+
+Uhrenindustrie
+Bijouterie (Fabrikation), Gravurenateliers für die Uhrenindustrie, Metallprägung für die Uhrenindustrie
+
+Waschmittelfabriken
+Seifenfabriken, Wichsefabriken
+Wasserreservoir (nur baulicher Teil)
+(siehe auch Pumpstation)
+Weidgemächer/-häuser (siehe Bauernhäuser)
+
+11
+
+873.111.2-A9
+
+Anhang 2
+
+Anhang 3
+
+Anhang 4
+
+Tarifstufen
 
 2.2
 
@@ -4780,7 +3522,7 @@ Mühle, Lager
 
 Wohngebäude mit Holzverarbeitung
 
-2.4
+2.4/SR
 
 22.5
 
@@ -4788,7 +3530,7 @@ Wohngebäude mit Holzverarbeitung
 
 Wohngebäude mit Lager
 
-2.4
+2.4/SR
 
 22.3
 
@@ -4796,7 +3538,7 @@ Wohngebäude mit Lager
 
 Wohngebäude mit Mühle
 
-2.4
+2.4/SR
 
 22.4
 
@@ -4810,33 +3552,13 @@ Wohngebäude mit Restaurant (Anteil m3 ≥ 20%) (im Zentrum)
 
 3
 
-Wohngebäude mit Restaurant (Anteil m3 ≥ 20%) (sehr abgelegen)
+Wohngebäude mit Restaurant (Anteil m ≥ 20%) (sehr abgelegen)
 
-2.4
+2.4/SR
 
 22.3
 
 12
-
-Wohngebäude mit Scheune (s. Bauernhaus)
-
-–
-
-–
-
-–
-
-15
-
-873.111.2-A9
-
-Anhang 2
-
-Anhang 3
-
-Anhang 4
-
-Tarifstufen
 
 Wohngebäude mit verschiedenen Gewerbebetrieben von
 untergeordneter Bedeutung (Anteil m3 < 20%) exkl. Holzverarbeitung, Mühle, Lager
@@ -4856,70 +3578,26 @@ untergeordneter Bedeutung (Anteil m3 ≥ 20%) exkl. Holzverarbeitung, Mühle, La
 
 3
 
-Wohnhaus (zur Landw., Gärtn. u. Forstw. gehörend) (s.
-Stöckli)
+Wohnhäuser bis 2 Wohnungen (mit oder ohne Büro)
+
+2.1
 
 –
 
-–
-
-–
-
-Wohnhäuser bis 2 Wohnungen (s. Wohngebäude mit +
-ohne Büro, jedoch ohne weitere Nutzung)
-
-–
-
-–
-
-–
-
-Wohnhäuser bis 2 Wohnungen mit Büro (s. Wohngebäude mit + ohne Büro, jedoch ohne weitere Nutzung)
-
-–
-
-–
-
-–
+C
 
 Wohnhäuser mit mehr als 2 Wohnungen
-(s. Wohngebäude mit + ohne Büro, jedoch ohne weitere
-Nutzung)
+(mit oder ohne Büro)
+
+2.1
 
 –
 
-–
+C
 
-–
+Zelluloidfabriken
 
-Wohnhäuser mit mehr als 2 Wohnungen mit Büros (s.
-Wohngebäude mit + ohne Büro, jedoch ohne weitere Nutzung)
-
-–
-
-–
-
-–
-
-Zaponierwerkstatt (s. Farbspritzanlage)
-
-–
-
-–
-
-–
-
-Zeitglockenturm (s. öffentliches Gebäude)
-
-–
-
-–
-
-–
-
-Zelluloidfabrik
-
-4.9
+4.9/SR
 
 24.3
 
@@ -4933,7 +3611,7 @@ Zementfabrikation
 
 4
 
-Zementwarenfabrik mit Brennerei
+Zementwarenfabriken mit Brennerei
 
 4.5
 
@@ -4941,7 +3619,7 @@ Zementwarenfabrik mit Brennerei
 
 5
 
-Zementwarenfabrik ohne Brennerei
+Zementwarenfabriken ohne Brennerei
 
 4.2
 
@@ -4949,15 +3627,7 @@ Zementwarenfabrik ohne Brennerei
 
 2
 
-Zeughäuser
-
-1.2
-
-–
-
-2
-
-Ziegelei
+Ziegeleien
 
 4.5
 
@@ -4965,23 +3635,7 @@ Ziegelei
 
 5
 
-Zimmerei (s. Holzverarbeitung)
-
-–
-
-–
-
-–
-
-Zivilschutzbauten (s. öffentliche Gebäude, nicht bes. eingereiht)
-
-–
-
-–
-
-–
-
-Zuckerfabrik
+Zuckerfabriken
 
 4.4
 
@@ -4989,20 +3643,18 @@ Zuckerfabrik
 
 4
 
-Zündholzfabrik (s. Sprengstofffabrik)
+Wohngebäude mit Gewerbebetrieb von untergeordneter
+Bedeutung (Anteil m3 ≥ 20%) exkl. Holzverarbeitung,
+Mühle, Lager
 
-–
-
-–
-
-–
+3
 
 1
 
 873.111.2-A10
 
 Anhang 10
-(Stand 01.04.2015)
+(Stand 01.01.2025)
 
 Legende/Definitionen
 Brandschutzstandard
@@ -5013,9 +3665,10 @@ genügend
 ungenügend
 
 Bauart
+SPA
 
-m
-nm
+BMA
+Brandmauer
 
 GVB-anerkannte Brandmeldeanlage oder
 Sprinkler vorhanden. Diese führen zu einem reduzierten Nutzungszuschlag
@@ -5023,18 +3676,25 @@ keine Brandmeldeanlage oder Sprinkler
 vorhanden
 fehlende, verlangte Brandschutzanlagen
 bzw. Brandschutzauflagen nicht ausgeführt
+
+m
+
 massiv
+
+nm
+
 nicht massiv
-
-Brandmauer
-
+Sprinkleranlage gemäss Vorschrift VKF
+(Vereinigung kantonaler Gebäudeversicherungen)
+Brandmeldeanlage mit direkter Meldung an
+Notrufzentrale der Polizei
 mind. REI 90; keine Wanddurchbrüche
 oder Wanddurchbrüche mit EI 30-C
 
 Brandabschnitt (bei
 massiven Gebäuden)
-Gebäudeabstand
-zu anderem Gebäude
+Gebäudeabstand zu
+anderem Gebäude
 
 REI 90; keine Wanddurchbrüche oder
 Wanddurchbrüche mit Schutz EI 30-C
@@ -5051,31 +3711,31 @@ Underwriting
 kostspielige Reparatur/gehobener, luxuriöser Ausbau
 Neuwertzusatz (Versicherung auf erstes
 Risiko)
-stark erhöhtes Elementarrisiko, individuelle
-Tarifierung durch Underwriting
-sonstige Risiken, individuelle Tarifierung
-durch Underwriting
+stark erhöhtes Elementarrisiko, ; empfohlene Schutzmassnahmen nicht umgesetzt
 
 R
 Z
 L
+
+2
+
 Y
 VK
 
+873.111.2-A10
+oder überdurchschnittliche Schadenbelastung durch Elementarschäden.
+sonstige Risiken, individuelle Tarifierung
+durch Underwriting
 Versicherungskapital
 
 *Automatische Löscheinrichtungen oder Brandmeldeanlagen
 
-2
-
-873.111.2-A10
-
-Für die automatische Löscheinrichtung/Brandmeldeanlage, deren Betrieb und
+Für automatische Löscheinrichtungen/Brandmeldeanlagen, deren Betrieb und
 Unterhalt, gelten die Vorschriften der zuständigen Brandschutzorgane.
 Bei Verletzung dieser Vorschriften kann die Entschädigung in dem Ausmasse
 herabgesetzt werden, als Eintritt oder Umfang des Schadens dadurch beeinflusst
 wurden.
-Ausserbetriebsetzung, Störung oder Mängel an der Anlage sind der GVB sofort
+Ausserbetriebsetzung, Störung oder Mängel an den Anlagen sind der GVB sofort
 schriftlich anzuzeigen. Der Rabatt fällt für die Dauer der Ausserbetriebsetzung
 bzw. bis zur Mängelbehebung dahin. Dies gilt auch, wenn der Unterhalt der
-Anlage nicht mehr sichergestellt ist.
+Anlagen nicht mehr sichergestellt ist.
