@@ -1,100 +1,62 @@
 ---
 jurisdiction: "GR"
 number: "370.310"
-title: "Verordnung über die Entschädigungen, Gebühren und Barauslagen von Schlichtungsstelle und Schiedsgericht nach EGzSSV"
+title: "Verordnung über die Entlöhnung von Schlichtungsbehörde und Schiedsgericht nach EGzSSV"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/242166/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263092/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9595"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-370.310
+Verordnung über die Entlöhnung von Schlichtungsbehörde und Schiedsgericht nach EGzSSV (VESV)
 
-Verordnung über die Entschädigungen, Gebühren und
-Barauslagen von Schlichtungsstelle und Schiedsgericht
-nach EGzSSV
-Vom 2. November 2006 (Stand 1. Januar 2007)
+Vom 2. Januar 2025 (Stand 1. Januar 2025)
 
-Gestützt auf Art. 7 und 8 des Einführungsgesetzes zum Schlichtungs- und Schiedsgerichtsverfahren nach eidgenössischem Sozialversicherungsrecht (EGzSSV)1)
-vom Verwaltungsgericht des Kantons Graubünden erlassen am 2. November 2006
-Art. 1
-Geltungsbereich
-1
-Diese Verordnung regelt die Entschädigungen, Gebühren und Barauslagen für die
-Schlichtungsstelle und das Schiedsgericht nach eidgenössischem Sozialversicherungsrecht.
-Art. 2
-Entschädigungen
-1
-Sitzungen, Aktenstudium, Ausfertigung von Entscheiden, Berichten und dergleichen der Schlichtungsstelle werden nach effektivem Zeitaufwand gemäss dem in Artikel 7 EGzSSV2) festgelegten Ansatz entschädigt.
-2
-Die Mitglieder des Schiedsgerichtes erhalten für Sitzungen und Aktenstudium ein
-Taggeld von 300 Franken. Dauert die Inanspruchnahme einschliesslich Reisezeit
-nicht mehr als vier Stunden je Tag, wird ein halbes Taggeld ausbezahlt.
-Art. 3
-Auslagenersatz
-1
-Reise-, Verpflegungs- und Übernachtungsspesen richten sich nach den Bestimmungen der kantonalen Personalgesetzgebung.
-Art. 4
-Gebühren und Barauslagen
-1
-Für Gebühren und Barauslagen gelten die in der Verordnung über die Gebühren
-und Barauslagen des Verwaltungsgerichtes jeweils festgelegten Bestimmungen und
-Ansätze.
-1)
-2)
+Gestützt auf Art. 51a Abs. 3 der Kantonsverfassung[^1] und Art. 7 Abs. 3 des Einführungsgesetzes zum Schlichtungs- und Schiedsgerichtsverfahren nach eidgenössischem Sozialversicherungsrecht[^2]
 
-BR 370.300
-BR 370.300
+vom Obergericht erlassen am 2. Januar 2025
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Diese Verordnung regelt die Entlöhnung der Mitglieder der Schlichtungsbehörde für Sozialversicherungssachen und des Schiedsgerichts nach eidgenössischem Sozialversicherungsrecht.
 
-370.310
-Art. 5
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2007 in Kraft.
+###### Art. 2 Entlöhnung 1. Schlichtungsbehörde
 
-2
+<sup>1</sup> Sitzungen, Aktenstudium, Korrespondenz, Ausfertigung von Entscheiden, Berichten und dergleichen der Schlichtungsbehörde für Sozialversicherungssachen werden nach berechtigtem Zeitaufwand gemäss dem in Artikel 7 Absatz 1 des Einführungsgesetzes zum Schlichtungs- und Schiedsgerichtsverfahren nach eidgenössischem Sozialversicherungsrecht[^3] festgelegten Ansatz entschädigt.
 
-370.310
+<sup>2</sup> Zuständig für die Festsetzung der Entlöhnung und des Auslagenersatzes ist die Verwaltungskommission des Obergerichts.
+
+###### Art. 3 2. Schiedsgericht
+
+<sup>1</sup> Die Entlöhnung für die bezeichneten Mitglieder des Schiedsgerichts besteht aus:
+
+- a) einem Taggeld, wenn ihre richterliche Tätigkeit mit einer Sitzung verbunden ist;
+- b) einer Mitwirkungsvergütung pro Geschäft, wenn sie an einem Zirkularentscheid mitwirken.
+
+<sup>2</sup> Die bezeichneten Mitglieder des Schiedsgerichts erhalten für Sitzungen ein Taggeld, welches 1/21 des Monatslohns einer Oberrichterin oder eines Oberrichters gemäss Artikel 21 Absatz 1 Litera c des Gerichtsorganisationsgesetzes[^4] entspricht. Dauert die Inanspruchnahme, einschliesslich Reisezeit, weniger als vier Stunden je Tag, wird ein halbes Taggeld ausbezahlt. Für das Studium von Akten, Berichten und Urteilsentwürfen an anderen Tagen erhalten sie ein Taggeld nach Massgabe des berechtigten Zeitaufwands in Berücksichtigung der Bedeutung und des Umfangs der Streitsache.
+
+<sup>3</sup> Die Mitwirkungsvergütung pro Geschäft gemäss Absatz 1 Litera b richtet sich ebenfalls nach Massgabe des berechtigten Zeitaufwands in Berücksichtigung der Bedeutung und des Umfangs der Streitsache. Ihr Ansatz entspricht demjenigen eines Taggeldes gemäss Absatz 2. Darin ist die Entlöhnung für das Studium von Akten, der Berichte und des Urteilsentwurfs enthalten.
+
+<sup>4</sup> Zuständig für die Festsetzung der Beträge gemäss Absatz 2 und Absatz 3 dieser Bestimmung ist die oder der Vorsitzende des Schiedsgerichts.
+
+###### Art. 4 Auslagenersatz
+
+<sup>1</sup> Reise-, Verpflegungs- und Übernachtungsspesen richten sich nach den Bestimmungen des kantonalen Personalrechts.
 
 Änderungstabelle - Nach Beschluss
-Beschluss
-02.11.2006
 
-Inkrafttreten
-01.01.2007
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
--
-
-3
-
-370.310
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 02.01.2025 | 01.01.2025 | Erlass | Erstfassung | 2025-005 |
 
 Änderungstabelle - Nach Artikel
-Element
-Erlass
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 02.01.2025 | 01.01.2025 | Erstfassung | 2025-005 |
 
-Beschluss
-02.11.2006
-
-Inkrafttreten
-01.01.2007
-
-Änderung
-Erstfassung
-
-AGS Fundstelle
--
+[^1]: BR 110.100
+[^2]: BR 370.300
+[^3]: BR 370.300
+[^4]: BR 173.000
