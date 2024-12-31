@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/246384/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/256283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Schaffhausen
 
 Verordnung über den Vollzug des
 Krankenversicherungsgesetzes
-Vom 9. Juli 1996 (Stand 1. Januar 2024)
+Vom 9. Juli 1996 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf das Dekret über den Vollzug des Krankenversicherungsgesetzes vom 10. Juni 19961),
 beschliesst:
@@ -275,25 +275,24 @@ Besondere Verhältnisse
 
 Bei Personen, deren Ansprüche durch die Organe der Sozialhilfe direkt
 geltend gemacht werden, kann auf die persönliche Zustellung eines Antragsformulares verzichtet werden. Die betroffenen Personen sind vor Ablauf der
-ordentlichen Frist zur Einreichung der Anträge durch die Organe der Sozialhilfe schriftlich zu informieren.
+ordentlichen Frist zur Einreichung der Anträge durch die Organe der Sozialhilfe schriftlich zu informieren. § 20 Absätze 2 und 3 gelten sinngemäss. *
 1
 
 5
 
 832.111
 § 13 *
+1
 
 Kanton Schaffhausen
 Anrechenbares Einkommen
 
-Massgebend sind die definitiven Steuerwerte gemäss § 12 Abs. 1 des Dekretes für das zweite oder – bei deren Fehlen – das dritte dem Zahlungsjahr
-vorangehende Jahr. Liegen diese Daten zum Zeitpunkt der Antragserstellung nicht vor, so sind die letzten verfügbaren provisorischen Daten massgebend.
-1
+…*
 
 Bei Personen, denen Beiträge aufgrund provisorischer Steuerdaten ausbezahlt wurden oder deren Antrag aufgrund provisorischer Steuerdaten abgewiesen wurde, wird von Amtes wegen eine Neuberechnung vorgenommen
 und eine Rückforderung bzw. Nachzahlung veranlasst, wenn sich das anrechenbare Einkommen gemäss definitiver Veranlagung für das massgebliche
-Basisjahr gegenüber dem angerechneten provisorischen Wert um mehr als
-25 Prozent, mindestens aber Fr. 5'000.00, erhöht bzw. reduziert.
+Basisjahr gegenüber dem angerechneten provisorischen Wert erhöht bzw.
+reduziert. *
 2
 
 § 14
@@ -331,12 +330,7 @@ Die AHV-Ausgleichskasse prüft die eingereichten Anträge. Fehlen Angaben, so ho
 ein.
 1
 
-6
-
-Kanton Schaffhausen
 § 17
-
-832.111
 
 Ergänzende Abklärungen
 
@@ -344,7 +338,12 @@ Die AHV-Ausgleichskasse hat bei Zusatzabklärungen mit Fristansetzung
 ausdrücklich auf die bei Ablauf der Nachfrist eintretende Verwirkung des Anspruchs hinzuweisen.
 1
 
+6
+
+Kanton Schaffhausen
 § 18 *
+
+832.111
 
 Auszahlung
 
@@ -369,23 +368,18 @@ An Personen, die Ergänzungsleistungen beziehen, werden keine Antragsformulare v
 Personen. *
 1
 
-Bei Personen, die während des Jahres einen Anspruch auf Ergänzungsleistungen erwerben, werden allfällige für dieses Jahr bereits geltend gemachte Prämienverbilligungsbeiträge nicht angerechnet.
+Bei Personen, die während des Jahres einen Anspruch auf Ergänzungsleistungen erwerben, werden allfällige für dieses Jahr bereits geltend gemachte Prämienverbilligungsbeiträge angerechnet. *
 2
 
-Personen, die während des Jahres den Anspruch auf Ergänzungsleistungen verlieren, können einen Anspruch auf Prämienverbilligungsbeiträge bis
-zum 31. Dezember des gleichen Jahres geltend machen. Die bei der Berechnung der Ergänzungsleistungen bereits berücksichtigten Beiträge werden bei der Berechnung der Prämienverbilligungsbeiträge angerechnet.
+Bei Personen, die während des Jahres einen Anspruch auf Ergänzungsleistungen verlieren, wird von Amtes wegen eine Neuberechnung der Prämienverbilligung vorgenommen. Bei dem neu ermittelten Prämienverbilligungsanspruch werden bereits ausgerichtete Beiträge berücksichtigt. *
 3
 
 4
 
 …*
 
-7
-
-832.111
 § 21
 
-Kanton Schaffhausen
 Quellensteuer, Beitragsberechtigung
 
 Bei Personen, die an der Quelle besteuert werden, wird das anrechenbare
@@ -398,6 +392,12 @@ Zahlungsjahr vorangehenden Jahr erzielt wurde. In besonderen Fällen kann
 auf das Einkommen des Vorjahres oder das zu erwartende Einkommen des
 laufenden Jahres abgestellt werden. *
 2
+
+7
+
+832.111
+
+Kanton Schaffhausen
 
 Bei Personen, die sich nicht ganzjährig in der Schweiz aufhalten (Saisonniers), werden die Beiträge anteilsmässig ausbezahlt. *
 3
@@ -440,12 +440,6 @@ solches bei der AHV-Ausgleichskasse beziehen. *
 Die eingegangenen Gesuche werden durch die AHV-Ausgleichskasse geprüft. *
 2
 
-8
-
-Kanton Schaffhausen
-
-832.111
-
 Die Anträge werden durch die kantonale Steuerverwaltung um die massgeblichen Einkommenswerte ergänzt und anschliessend an die AHV-Ausgleichskasse weitergeleitet.
 3
 
@@ -453,7 +447,12 @@ Die AHV-Ausgleichskasse sorgt in Zusammenarbeit mit der kantonalen
 Steuerverwaltung für die Information der Betroffenen.
 4
 
+8
+
+Kanton Schaffhausen
 § 23 *
+
+832.111
 
 Asylsuchende, vorläufig Aufgenommene
 
@@ -490,23 +489,20 @@ Person belegen, gelten:
 1
 
 a)
-
-die Verfügung über die Ausrichtung von Ergänzungsleistungen gemäss Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-
-9
-
-832.111
 b)
 c)
 
-Kanton Schaffhausen
-
+die Verfügung über die Ausrichtung von Ergänzungsleistungen gemäss Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 die Verfügung über die Ausrichtung von Erwerbsersatzleistungen für
 Alleinerziehende gemäss kantonalem Familien- und Sozialzulagengesetz
 die Verfügung oder die Mitteilung über die Zusprechung von Sozialhilfeleistungen
 
+9
+
+832.111
 § 24h *
 
+Kanton Schaffhausen
 Revisionsstelle gemäss Art. 64a Abs. 3 KVG
 
 Als Revisionsstelle gilt die Revisionsstelle des Versicherers nach Art. 25
@@ -543,60 +539,77 @@ Krankenversicherungsprämien vom 20. Juni 1995 wird aufgehoben.
 § 27
 1
 
-10
-
 Inkrafttreten
 
 Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft.
+
+Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
+2
+
+3)
+
+10
+
+Amtsblatt 1996, S. 939.
 
 Kanton Schaffhausen
 
 832.111
 
-Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-
 A1 Anhang 1: Durchführung der Prämienverbilligung im Jahre
-2024 *
-§ A1-1 *
-
-Berechnungsgrundlagen, ordentliches Verfahren
-
-Die anrechenbaren Prämien gemäss § 11 des Dekretes (Jahresprämien)
-werden für die Prämienregion 1 (Stadt Schaffhausen und Neuhausen am
-Rheinfall) wie folgt festgelegt:
+2025 *
+§ A1-0.1 * Schwellenwert für den Bezug der Steuer- und Personendaten
+gemäss § 14 Abs. 1 und 1bis des Dekrets
 1
 
 a)
 b)
-c)
 
-Personen der Jahrgänge 1998 und älter:
-Personen der Jahrgänge 1999–2005:
-Kinder (Jahrgänge 2006 und jünger):
+Reineinkommen
+Steuerpflichtiges Vermögen
 
-Fr. 5'620.00
-Fr. 3'699.00
-Fr. 1'295.00
+§ A1-1 *
+
+Fr. 150'000.00
+Fr. 600'000.00
+
+Berechnungsgrundlagen, ordentliches Verfahren
+
+Die anrechenbaren Prämien gemäss § 11 des Dekrets (Jahresprämien)
+werden für die Prämienregion 1 (Stadt Schaffhausen und Neuhausen am
+Rheinfall) wie folgt festgelegt: *
+1
+
+a) *
+b) *
+c) *
+
+Personen der Jahrgänge 1999 und älter:
+Personen der Jahrgänge 2000–2006:
+Kinder (Jahrgänge 2007 und jünger):
+
+Fr. 5'773.00
+Fr. 3'807.00
+Fr. 1'326.00
 
 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden)
 gelten folgende Richtprämien:
 2
 
-a)
-b)
-c)
+a) *
+b) *
+c) *
 
-Personen der Jahrgänge 1998 und älter:
-Personen der Jahrgänge 1999–2005:
-Kinder (Jahrgänge 2006 und jünger):
+Personen der Jahrgänge 1999 und älter:
+Personen der Jahrgänge 2000–2006:
+Kinder (Jahrgänge 2007 und jünger):
 
-Fr. 5'233.00
-Fr. 3'411.00
-Fr. 1'204.00
+Fr. 5'406.00
+Fr. 3'528.00
+Fr. 1'234.00
 
 Zur Bestimmung des anrechenbaren Einkommens im Sinne von § 12 des
-Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2024 verfügbar sind.
+Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen des Vollzugs festzulegenden Datum im Januar 2025 verfügbar sind. *
 3
 
 § A1-2 *
@@ -607,76 +620,73 @@ Antragsformulare sind durch die AHV-Ausgleichskasse in der Prämienregion 1 zumi
 Krankenversicherungsgesetzes die folgenden Grenzwerte unterschreitet:
 1
 
-a)
-b)
-c)
-d)
-e)
+a) *
+b) *
+c) *
+d) *
 
-3)
-
-Alleinstehende Jahrgang 1998 und älter:
-Alleinstehende Jahrgang 1999 bis 2003:
+Alleinstehende Jahrgang 1999 und älter:
+Alleinstehende Jahrgang 2000 bis 2004:
 Verheiratete (gemeinsam besteuert):
-Zuschlag pro Kind Jahrgang 2006 und jünger:
-Zuschlag pro Kind Jahrgang 2004 / 2005:
+Zuschlag pro Kind Jahrgang 2007 und jünger:
 
-Fr. 37'466.00
-Fr. 24'660.00
-Fr. 74'933.00
-Fr. 8'633.00
-Fr. 24'660.00
-
-Amtsblatt 1996, S. 939.
-
+Fr. 38'487.00
+Fr. 25'380.00
+Fr. 76'973.00
+Fr. 8'840.00
 11
 
 832.111
+e) *
 2
 
-Für die Prämienregion 2 gelten folgende Grenzwerte:
-
-a)
-b)
-c)
-d)
-e)
-
-Alleinstehende Jahrgang 1998 und älter:
-Alleinstehende Jahrgang 1999 bis 2003:
+Zuschlag pro Kind Jahrgang 2005 / 2006:
+Alleinstehende Jahrgang 1999 und älter:
+Alleinstehende Jahrgang 2000 bis 2004:
 Verheiratete (gemeinsam besteuert):
-Zuschlag pro Kind Jahrgang 2006 und jünger:
-Zuschlag pro Kind Jahrgang 2004 / 2005:
+Zuschlag pro Kind Jahrgang 2007 und jünger:
+Zuschlag pro Kind Jahrgang 2005 / 2006:
 
 § A1-3 *
-1
 
-Fr. 34'887.00
-Fr. 22'740.00
-Fr. 69'773.00
-Fr. 8'027.00
-Fr. 22'740.00
+Fr. 36'040.00
+Fr. 23'520.00
+Fr. 72'080.00
+Fr. 8'227.00
+Fr. 23'520.00
 
 Fristen
 
 Für das Antragsverfahren gelten die folgenden Termine:
 
-a)
-b)
-c)
+a) *
+b) *
+c) *
 
 12
+
+Fr. 25'380.00
+
+Für die Prämienregion 2 gelten folgende Grenzwerte:
+
+a) *
+b) *
+c) *
+d) *
+e) *
+
+1
 
 Kanton Schaffhausen
 
 Versand der Antragsformulare an ordentlich besteuerte
 Personen:
-bis 31. Januar 2024
+bis 31. Januar 2025
 ordentliche Frist zur Einreichung der Anträge:
-30. April 2024
+30. April 2025
 letzte Nachfrist bei wichtigen Gründen gemäss § 15
 Abs. 2:
-15. Juni 2024
+15. Juni 2025
 
 832.111
 
@@ -1323,7 +1333,302 @@ totalrevidiert
 
 Abl. 2023, S. 2187
 
+02.04.2024
+
+01.01.2024
+
+§ 13 Abs. 1
+
+aufgehoben
+
+Abl. 05.04.2024, S. 11
+
+02.04.2024
+
+01.01.2024
+
+§ 13 Abs. 2
+
+geändert
+
+Abl. 05.04.2024, S. 11
+
+17.12.2024
+
+01.01.2025
+
+§ 12 Abs. 1
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ 20 Abs. 2
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ 20 Abs. 3
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+Titel A1
+
+geändert
+
+2024-12
+
 14
+
+832.111
+
+Kanton Schaffhausen
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+17.12.2024
+
+01.01.2025
+
+§ A1-0.1
+
+eingefügt
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-1 Abs. 1
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-1 Abs. 1, a)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-1 Abs. 1, b)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-1 Abs. 1, c)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-1 Abs. 2, a)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-1 Abs. 2, b)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-1 Abs. 2, c)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-1 Abs. 3
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 1, a)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 1, b)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 1, c)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 1, d)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 1, e)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 2, a)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 2, b)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 2, c)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 2, d)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-2 Abs. 2, e)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-3 Abs. 1, a)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-3 Abs. 1, b)
+
+geändert
+
+2024-12
+
+17.12.2024
+
+01.01.2025
+
+§ A1-3 Abs. 1, c)
+
+geändert
+
+2024-12
+
+15
 
 832.111
 
@@ -1540,6 +1845,16 @@ totalrevidiert
 
 Abl. 2005, S. 117
 
+§ 12 Abs. 1
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
 § 13
 
 18.01.2005
@@ -1549,6 +1864,26 @@ Abl. 2005, S. 117
 totalrevidiert
 
 Abl. 2005, S. 117
+
+§ 13 Abs. 1
+
+02.04.2024
+
+01.01.2024
+
+aufgehoben
+
+Abl. 05.04.2024, S. 11
+
+§ 13 Abs. 2
+
+02.04.2024
+
+01.01.2024
+
+geändert
+
+Abl. 05.04.2024, S. 11
 
 § 15 Abs. 1
 
@@ -1630,6 +1965,21 @@ aufgehoben
 
 Abl. 2011, S. 1736
 
+16
+
+832.111
+
+Kanton Schaffhausen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 19bis Abs. 1
 
 03.10.2006
@@ -1660,21 +2010,25 @@ geändert
 
 Abl. 2005, S. 117
 
-15
+§ 20 Abs. 2
 
-832.111
+17.12.2024
 
-Kanton Schaffhausen
+01.01.2025
 
-Element
+geändert
 
-Beschluss
+2024-12
 
-Inkrafttreten
+§ 20 Abs. 3
 
-Änderung
+17.12.2024
 
-Fundstelle
+01.01.2025
+
+geändert
+
+2024-12
 
 § 20 Abs. 4
 
@@ -1716,7 +2070,7 @@ geändert
 
 Abl. 1997, S. 137
 
-§ 21
+§ 21bis
 
 11.06.2002
 
@@ -1936,6 +2290,26 @@ geändert
 
 Abl. 2023, S. 2187
 
+Titel A1
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-0.1
+
+17.12.2024
+
+01.01.2025
+
+eingefügt
+
+2024-12
+
 § A1-1
 
 12.12.2023
@@ -1945,6 +2319,102 @@ Abl. 2023, S. 2187
 totalrevidiert
 
 Abl. 2023, S. 2187
+
+§ A1-1 Abs. 1
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+17
+
+832.111
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ A1-1 Abs. 1, a)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-1 Abs. 1, b)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-1 Abs. 1, c)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-1 Abs. 2, a)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-1 Abs. 2, b)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-1 Abs. 2, c)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-1 Abs. 3
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
 
 § A1-2
 
@@ -1956,6 +2426,106 @@ totalrevidiert
 
 Abl. 2023, S. 2187
 
+§ A1-2 Abs. 1, a)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-2 Abs. 1, b)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-2 Abs. 1, c)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-2 Abs. 1, d)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-2 Abs. 1, e)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-2 Abs. 2, a)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-2 Abs. 2, b)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-2 Abs. 2, c)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-2 Abs. 2, d)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-2 Abs. 2, e)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
 § A1-3
 
 12.12.2023
@@ -1966,6 +2536,34 @@ totalrevidiert
 
 Abl. 2023, S. 2187
 
-bis
+§ A1-3 Abs. 1, a)
 
-16
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-3 Abs. 1, b)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+§ A1-3 Abs. 1, c)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-12
+
+18
