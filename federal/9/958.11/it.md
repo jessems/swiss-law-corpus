@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/854"
 title: "Ordinanza del 25 novembre 2015 sulle infrastrutture del mercato finanziario e il comportamento sul mercato nel commercio di valori mobiliari e derivati (Ordinanza sull'infrastruttura finanziaria, OInFi)"
 short: "OInFi"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2015-854-20230101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/854/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2015-854-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle infrastrutture del mercato finanziario<br>e il comportamento 
 
 (Ordinanza sull’infrastruttura finanziaria, OInFi)
 
-del 25 novembre 2015 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
+del 25 novembre 2015 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -673,7 +673,7 @@ La controparte centrale consente ai partecipanti di evitare i rischi legati all�
 
 ###### Art. 48 Fondi propri (art. 51 LInFi)
 
-<sup>1</sup> La controparte centrale deve coprire con fondi propri pari all’8 per cento (fondi propri minimi) i rischi di credito, i rischi senza controparte, i rischi di mercato e i rischi operativi secondo l’articolo 42 OFoP[^17]. La FINMA può esigere ulteriori fondi propri conformemente all’articolo 45 OFoP. Per il calcolo si applicano i titoli primo, secondo e terzo dell’OFoP.[^18]
+<sup>1</sup> La controparte centrale deve disporre di fondi propri minimi pari all’8,0 per cento secondo l’articolo 42 capoverso 1 lettera b OFoP[^17].[^18] La FINMA può esigere ulteriori fondi propri conformemente all’articolo 45 OFoP. Per il calcolo si applicano i titoli primo, secondo e terzo dell’OFoP.[^19]
 
 <sup>2</sup> I fondi propri dedicati di cui all’articolo 53 capoverso 2 lettera c LInFi ammontano almeno al 25 per cento dei fondi propri necessari secondo il titolo terzo dell’OFoP.
 
@@ -687,7 +687,7 @@ La controparte centrale consente ai partecipanti di evitare i rischi legati all�
 
 ###### Art. 49 Ripartizione dei rischi (art. 51 LInFi)
 
-La controparte centrale sorveglia i rischi di credito nei confronti di una singola controparte o di un gruppo di controparti associate basandosi sui principi di calcolo stabiliti alla sezione 4 del capitolo 1 del titolo quarto dell’OFoP[^19].
+La controparte centrale sorveglia i rischi di credito nei confronti di una singola controparte o di un gruppo di controparti associate basandosi sui principi di calcolo stabiliti alla sezione 4 del capitolo 1 del titolo quarto dell’OFoP[^20].
 
 ###### Art. 50 Liquidità (art. 52 LInFi)
 
@@ -747,13 +747,13 @@ Il depositario centrale consente ai partecipanti di evitare i rischi legati all�
 
 ###### Art. 56 Fondi propri (art. 66 LInFi)
 
-<sup>1</sup> Il depositario centrale deve coprire con fondi propri pari all’8 per cento (fondi propri minimi) i rischi di credito, i rischi senza controparte, i rischi di mercato e i rischi operativi secondo l’articolo 42 OFoP[^20]. La FINMA può esigere ulteriori fondi propri conformemente all’articolo 45 OFoP. Per il calcolo si applicano i titoli primo, secondo e terzo dell’OFoP.[^21]
+<sup>1</sup> Il depositario centrale deve disporre di fondi propri minimi pari all’8,0 per cento secondo l’articolo 42 capoverso 1 lettera b OFoP[^21].[^22] La FINMA può esigere ulteriori fondi propri conformemente all’articolo 45 OFoP. Per il calcolo si applicano i titoli primo, secondo e terzo dell’OFoP.[^23]
 
 <sup>2</sup> Per il resto si applica per analogia l’articolo 48 capoversi 3–6.
 
 ###### Art. 57 Ripartizione dei rischi (art. 66 LInFi)
 
-Il depositario centrale sorveglia i rischi di credito nei confronti di una singola controparte o di controparti associate a un gruppo basandosi sui principi di calcolo stabiliti alla sezione 4 del capitolo 1 del titolo quarto dell’OFoP[^22].
+Il depositario centrale sorveglia i rischi di credito nei confronti di una singola controparte o di controparti associate a un gruppo basandosi sui principi di calcolo stabiliti alla sezione 4 del capitolo 1 del titolo quarto dell’OFoP[^24].
 
 ###### Art. 58 Liquidità (art. 67 LInFi)
 
@@ -771,7 +771,7 @@ Per liquidità in una valuta secondo l’articolo 67 capoverso 1 LInFi si intend
 
 <sup>3</sup> La strategia d’investimento del depositario centrale deve essere in linea con la sua strategia di gestione dei rischi. Il depositario centrale è tenuto a evitare i rischi di concentrazione.
 
-## Capitolo 4a:[^23] Sistemi di negoziazione TRD
+## Capitolo 4a:[^25] Sistemi di negoziazione TRD
 
 ### Sezione 1: Definizioni
 
@@ -819,7 +819,7 @@ Un sistema di negoziazione TRD esercita la sua attività a titolo professionale 
 
 <sup>2</sup> Se il sistema di negoziazione TRD ammette i derivati strutturati come valori mobiliari TRD, possono essere ammessi al commercio esclusivamente prodotti senza componenti di leva o di valore temporale.
 
-<sup>3</sup> Non devono essere ammessi i valori mobiliari TRD e gli altri valori patrimoniali che potrebbero ostacolare considerevolmente l’attuazione dei requisiti della legge del 10 ottobre 1997[^24] sul riciclaggio di denaro o compromettere la stabilità e l’integrità del sistema finanziario. La FINMA può definire nel dettaglio questi valori mobiliari TRD e valori patrimoniali.
+<sup>3</sup> Non devono essere ammessi i valori mobiliari TRD e gli altri valori patrimoniali che potrebbero ostacolare considerevolmente l’attuazione dei requisiti della legge del 10 ottobre 1997[^26] sul riciclaggio di denaro o compromettere la stabilità e l’integrità del sistema finanziario. La FINMA può definire nel dettaglio questi valori mobiliari TRD e valori patrimoniali.
 
 <sup>4</sup> Nel regolamento, il sistema di negoziazione TRD prevede procedure per la revoca dell’ammissione di valori mobiliari TRD e altri valori patrimoniali.
 
@@ -827,7 +827,7 @@ Un sistema di negoziazione TRD esercita la sua attività a titolo professionale 
 
 ###### Art. 58g Requisiti minimi relativi all’ammissione di valori mobiliari TRD e verifica regolare (art. 73d cpv. 3 LInFi)
 
-<sup>1</sup> I valori mobiliari TRD possono essere ammessi dal sistema di negoziazione TRD se il registro elettronico distribuito soddisfa almeno i requisiti di cui all’articolo 973*d* capoverso 2 CO[^25].
+<sup>1</sup> I valori mobiliari TRD possono essere ammessi dal sistema di negoziazione TRD se il registro elettronico distribuito soddisfa almeno i requisiti di cui all’articolo 973*d* capoverso 2 CO[^27].
 
 <sup>2</sup> Se il registro elettronico distribuito non è gestito dal sistema di negoziazione TRD in questione, quest’ultimo verifica, prima dell’ammissione dei corrispondenti valori mobiliari TRD e in seguito a intervalli regolari, ma almeno una volta l’anno, se il registro è conforme ai requisiti di cui al capoverso 1.
 
@@ -959,7 +959,7 @@ Il repertorio di dati sulle negoziazioni pubblica almeno settimanalmente le posi
 - e. derivati su tassi d’interesse;
 - f. altri derivati.
 
-<sup><sub>2</sub></sup> I dati devono essere facilmente accessibili al pubblico.
+<sub>2</sub> I dati devono essere facilmente accessibili al pubblico.
 
 <sup>3</sup> I dati pubblicati non devono permettere di trarre conclusioni sulle parti contrattuali.
 
@@ -1022,9 +1022,7 @@ Il repertorio di dati sulle negoziazioni mette a disposizione di privati un modu
 
 <sup>1</sup> Il sistema di pagamento garantisce una compensazione e un regolamento corretti e conformi alla legge delle obbligazioni di pagamento.
 
-<sup><sub>2</sub></sup>
-
-Esso stabilisce il momento a partire dal quale:
+<sub>2</sub> Esso stabilisce il momento a partire dal quale:
 
 - a. un ordine di pagamento non può più essere modificato o revocato;
 - b. un pagamento è regolato.
@@ -1064,18 +1062,16 @@ Nel caso di sistemi di pagamento di rilevanza sistemica i fondi propri devono pe
 
 ###### Art. 70 Liquidità (art. 82 LInFi)
 
-<sup><sub>1</sub></sup>
-
-Il sistema di pagamento deve disporre di liquidità di cui all’articolo 58 capoverso 1 sufficienti per:
+<sub>1</sub> Il sistema di pagamento deve disporre di liquidità di cui all’articolo 58 capoverso 1 sufficienti per:
 
 - a. far fronte alle proprie obbligazioni di pagamento in tutte le valute anche in caso di inadempienza del partecipante nei confronti del quale esso presenta l’esposizione maggiore, in condizioni di mercato estreme ma plausibili; e
 - b. poter fornire i propri servizi e svolgere le proprie attività in maniera regolamentare.
 
-<sup><sub>2</sub></sup> Esso investe i propri mezzi finanziari esclusivamente in contanti o in strumenti finanziari liquidi con un basso rischio di credito e di mercato.
+<sub>2</sub> Esso investe i propri mezzi finanziari esclusivamente in contanti o in strumenti finanziari liquidi con un basso rischio di credito e di mercato.
 
-<sup><sub>3</sub></sup> Il sistema di pagamento verifica regolarmente il rispetto dei requisiti di cui al capoverso 1 sulla base di diversi scenari di stress. A tal fine, applica alla liquidità scarti di garanzia adeguati anche in condizioni di mercato estreme ma plausibili. Diversifica i sui fornitori di liquidità.
+<sub>3</sub> Il sistema di pagamento verifica regolarmente il rispetto dei requisiti di cui al capoverso 1 sulla base di diversi scenari di stress. A tal fine, applica alla liquidità scarti di garanzia adeguati anche in condizioni di mercato estreme ma plausibili. Diversifica i sui fornitori di liquidità.
 
-<sup><sub>4</sub></sup> La strategia d’investimento del sistema di pagamento deve essere in linea con la sua strategia di gestione dei rischi. Il sistema di pagamento è tenuto a evitare i rischi di concentrazione.
+<sub>4</sub> La strategia d’investimento del sistema di pagamento deve essere in linea con la sua strategia di gestione dei rischi. Il sistema di pagamento è tenuto a evitare i rischi di concentrazione.
 
 ## Capitolo 7: Vigilanza e sorveglianza
 
@@ -1114,9 +1110,7 @@ Sono istruzioni impartite da partecipanti segnatamente le istruzioni che:
 
 ###### Art. 75 Differimento della disdetta di contratti (art. 92 LInFi)
 
-<sup><sub>1</sub></sup>
-
-Possono essere differiti in particolare:
+<sub>1</sub> Possono essere differiti in particolare:
 
 - a. i contratti sull’acquisto, sulla vendita, sul riacquisto, sul prestito di valori mobiliari e diritti valori e sulla negoziazione di opzioni su valori mobiliari e diritti valori;
 - b. i contratti sull’acquisto e sulla vendita con futura fornitura di materie prime nonché sulla negoziazione di opzioni su materie prime o sulla fornitura di materie prime;
@@ -1211,7 +1205,7 @@ L’obbligo di compensare per il tramite di una controparte centrale autorizzata
   - 2. altre controparti finanziarie non piccole concludono tra loro;
 - c. dopo la scadenza di un termine di 18 mesi, per tutte le altre nuove operazioni in derivati concluse.
 
-###### Art. 86 Operazioni non considerate (art. 94 cpv. 4 e 97 cpv. 2 LInFi)[^26]
+###### Art. 86 Operazioni non considerate (art. 94 cpv. 4 e 97 cpv. 2 LInFi)[^28]
 
 <sup>1</sup> Se sono state concluse prima dell’assoggettamento all’obbligo di compensazione, le operazioni con controparti che secondo l’articolo 98 capoverso 2 o 99 capoverso 2 LInFi sottostanno a tale obbligo non devono essere compensate per il tramite di una controparte centrale.
 
@@ -1228,7 +1222,7 @@ Le operazioni in derivati a cui partecipa l’emittente di un titolo di credito 
   - 1. la controparte è la parte inadempiente o interessata, o
   - 2. la controparte rinuncia alla parità di rango;
 - d. le altre operazioni in derivati concluse nel quadro del «netting set» sono collegate all’aggregato di copertura;
-- e. la quota di garanzia dell’aggregato di copertura ammonta almeno al 102 per cento.[^27]
+- e. la quota di garanzia dell’aggregato di copertura ammonta almeno al 102 per cento.[^29]
 
 ###### Art. 87 Operazioni in derivati volte a ridurre i rischi (art. 98 cpv. 3 LInFi)
 
@@ -1236,7 +1230,7 @@ Le operazioni in derivati volte a ridurre i rischi sono direttamente correlate a
 
 - a. servono a coprire i rischi derivanti da una variazione del valore degli attivi o dei passivi di cui la controparte non finanziaria o il suo gruppo dispone ragionevolmente in funzione della sua attività;
 - b. servono a coprire i rischi derivanti da un impatto indiretto sul valore degli attivi e dei passivi dovuto alla fluttuazione dei tassi d’interesse, dei tassi d’inflazione, dei tassi di cambio o dei rischi di credito;
-- c. sono considerate operazioni di copertura secondo una norma contabile riconosciuta di cui all’articolo 1 dell’ordinanza del 21 novembre 2012[^28] sulle norme contabili riconosciute; o
+- c. sono considerate operazioni di copertura secondo una norma contabile riconosciuta di cui all’articolo 1 dell’ordinanza del 21 novembre 2012[^30] sulle norme contabili riconosciute; o
 - d. sono concluse, secondo standard internazionali riconosciuti, come operazioni di copertura forfettarie nell’ambito di una gestione dei rischi aziendali («portfolio hedging» o «macro hedging») o mediante copertura indiretta («proxy hedging»).
 
 ###### Art. 88 Valori soglia (art. 100 LInFi)
@@ -1302,75 +1296,63 @@ La comunicazione contiene le indicazioni di cui all’allegato 2.
 
 ###### Art. 95 Conferma delle condizioni contrattuali (art. 108 lett. a LInFi)
 
-<sup><sub>1</sub></sup> Le condizioni contrattuali devono essere confermate reciprocamente al più tardi il secondo giorno operativo successivo alla conclusione dell’operazione in derivati OTC.
+<sub>1</sub> Le condizioni contrattuali devono essere confermate reciprocamente al più tardi il secondo giorno operativo successivo alla conclusione dell’operazione in derivati OTC.
 
-<sup><sub>2</sub></sup> Le operazioni in derivati OTC concluse dopo le ore 16 devono essere confermate al più tardi il terzo giorno operativo successivo alla conclusione dell’operazione.
+<sub>2</sub> Le operazioni in derivati OTC concluse dopo le ore 16 devono essere confermate al più tardi il terzo giorno operativo successivo alla conclusione dell’operazione.
 
-<sup><sub>3</sub></sup> Per le transazioni complesse e le piccole controparti i termini si allungano di un giorno operativo.
+<sub>3</sub> Per le transazioni complesse e le piccole controparti i termini si allungano di un giorno operativo.
 
-<sup><sub>4</sub></sup> Le controparti possono concordare che un’operazione in derivati OTC è considerata confermata anche quando una di esse non faccia opposizione contro la conferma dell’altra.
+<sub>4</sub> Le controparti possono concordare che un’operazione in derivati OTC è considerata confermata anche quando una di esse non faccia opposizione contro la conferma dell’altra.
 
 ###### Art. 96 Riconciliazione del portafoglio (art. 108 lett. b LInFi)
 
-<sup><sub>1</sub></sup> Le modalità di riconciliazione del portafoglio devono essere concordate prima della conclusione di un’operazione in derivati OTC.
+<sub>1</sub> Le modalità di riconciliazione del portafoglio devono essere concordate prima della conclusione di un’operazione in derivati OTC.
 
-<sup><sub>2</sub></sup> La riconciliazione del portafoglio comprende le condizioni essenziali delle operazioni in derivati OTC concluse e la loro valutazione.
+<sub>2</sub> La riconciliazione del portafoglio comprende le condizioni essenziali delle operazioni in derivati OTC concluse e la loro valutazione.
 
-<sup><sub>3</sub></sup> Essa può essere effettuata da un terzo a cui le controparti hanno fatto ricorso.
+<sub>3</sub> Essa può essere effettuata da un terzo a cui le controparti hanno fatto ricorso.
 
-<sup><sub>4</sub></sup>
-
-La riconciliazione del portafoglio deve essere effettuata:
+<sub>4</sub> La riconciliazione del portafoglio deve essere effettuata:
 
 - a. ogni giorno operativo se tra le controparti sono in corso 500 o più operazioni in derivati OTC;
 - b. una volta alla settimana se tra le controparti sono in corso da 51 a 499 operazioni in derivati OTC in una data qualsiasi della settimana;
 - c. una volta ogni trimestre se tra le controparti sono in corso 50 o meno operazioni in derivati OTC in una data qualsiasi del trimestre.
 
-<sup><sub>5</sub></sup> I derivati che secondo l’articolo 101 capoverso 3 lettera b LInFi non sono soggetti all’obbligo di compensazione non vengono inclusi nella determinazione delle operazioni in corso secondo il capoverso 4.
+<sub>5</sub> I derivati che secondo l’articolo 101 capoverso 3 lettera b LInFi non sono soggetti all’obbligo di compensazione non vengono inclusi nella determinazione delle operazioni in corso secondo il capoverso 4.
 
 ###### Art. 97 Risoluzione di controversie (art. 108 lett. c LInFi)
 
-<sup><sub>1</sub></sup> Il foro e il diritto applicabile in caso di eventuali controversie devono essere concordati al più tardi all’atto della conclusione di un’operazione in derivati OTC.
+<sub>1</sub> Il foro e il diritto applicabile in caso di eventuali controversie devono essere concordati al più tardi all’atto della conclusione di un’operazione in derivati OTC.
 
-<sup><sub>2</sub></sup>
-
-Nell’accordo devono essere definite procedure per:
+<sub>2</sub> Nell’accordo devono essere definite procedure per:
 
 - a. l’accertamento, la registrazione e la sorveglianza di controversie relative al riconoscimento o alla valutazione dell’operazione e allo scambio di garanzie tra le controparti; la registrazione deve comprendere almeno il tempo durante il quale la controversia è pendente, la controparte e l’importo contestato;
 - b. la risoluzione tempestiva delle controversie e per un processo specifico alle controversie che non sono risolte entro cinque giorni operativi.
 
 ###### Art. 98 Compressione del portafoglio (art. 108 lett. d LInFi)
 
-<sup><sub>1</sub></sup> È possibile rinunciare a una compressione del portafoglio nella misura in cui non comporti alcuna riduzione significativa del rischio di controparte e la controparte obbligata sia in grado di documentarlo almeno ogni sei mesi.
+<sub>1</sub> È possibile rinunciare a una compressione del portafoglio nella misura in cui non comporti alcuna riduzione significativa del rischio di controparte e la controparte obbligata sia in grado di documentarlo almeno ogni sei mesi.
 
-<sup><sub>2</sub></sup>
-
-La compressione del portafoglio non comporta alcuna riduzione significativa del rischio di controparte in particolare se:
+<sub>2</sub> La compressione del portafoglio non comporta alcuna riduzione significativa del rischio di controparte in particolare se:
 
 - a. il portafoglio non comprende o comprende soltanto poche operazioni di pareggio («offset») effettuate con derivati OTC;
 - b. la compressione metterebbe a rischio l’efficacia dei processi e dei controlli di rischio interni.
 
-<sup><sub>3</sub></sup> È inoltre possibile rinunciare a una compressione del portafoglio anche se il relativo onere risultasse sproporzionato rispetto alla prevista riduzione del rischio di controparte.
+<sub>3</sub> È inoltre possibile rinunciare a una compressione del portafoglio anche se il relativo onere risultasse sproporzionato rispetto alla prevista riduzione del rischio di controparte.
 
 ###### Art. 99 Valutazione delle operazioni in corso (art. 109 LInFi)
 
-<sup><sub>1</sub></sup>
-
-Condizioni di mercato che impediscono la valutazione di un’operazione in derivati OTC sono date se:
+<sub>1</sub> Condizioni di mercato che impediscono la valutazione di un’operazione in derivati OTC sono date se:
 
 - a. il mercato è inattivo; o
 - b. la fascia di oscillazione delle stime plausibili del valore equo («fair value») è significativa e le probabilità delle diverse stime non possono essere sufficientemente valutate.
 
-<sup><sub>2</sub></sup>
-
-Il mercato è considerato inattivo per un’operazione in derivati OTC quando:
+<sub>2</sub> Il mercato è considerato inattivo per un’operazione in derivati OTC quando:
 
 - a. i prezzi quotati non sono disponibili facilmente né sistematicamente; e
 - b. i prezzi disponibili non sono riconducibili a transazioni di mercato effettuate regolarmente e nel rispetto delle usuali condizioni di mercato.
 
-<sup><sub>3</sub></sup>
-
-Se è consentita una valutazione in base a prezzi risultanti da un modello, il modello deve:
+<sub>3</sub> Se è consentita una valutazione in base a prezzi risultanti da un modello, il modello deve:
 
 - a. tenere conto di tutti i fattori che le controparti considererebbero nella definizione di un prezzo, utilizzando, per quanto possibile, anche le informazioni utili per la valutazione del mercato;
 - b. essere conforme ai modelli economici riconosciuti per la determinazione dei prezzi degli strumenti finanziari;
@@ -1378,7 +1360,7 @@ Se è consentita una valutazione in base a prezzi risultanti da un modello, il m
 - d. essere convalidato e controllato in modo indipendente nell’ambito dei processi interni di gestione dei rischi;
 - e. essere debitamente documentato e approvato almeno una volta all’anno dall’organo di direzione, dalla direzione o da un comitato dei rischi delegato da quest’ultima.
 
-###### Art. 100[^29] Obbligo di scambiare garanzie (art. 110 LInFi)
+###### Art. 100[^31] Obbligo di scambiare garanzie (art. 110 LInFi)
 
 <sup>1</sup>
 
@@ -1391,7 +1373,7 @@ Nel caso in cui le controparti debbano scambiarsi garanzie, lo scambio avviene s
 
 <sup>3</sup> L’obbligo di cui al capoverso 2 sussiste di volta in volta durante l’intero anno civile successivo.
 
-###### Art. 100a[^30] Deroghe all’obbligo di scambiare garanzie (art. 110 LInFi)
+###### Art. 100a[^32] Deroghe all’obbligo di scambiare garanzie (art. 110 LInFi)
 
 <sup>1</sup>
 
@@ -1409,7 +1391,7 @@ Se una delle controparti di un’operazione in derivati è un emittente di un ti
 - a. la rinuncia a uno scambio di margini iniziali; o
 - b. che l’emittente del titolo di credito coperto o il soggetto giuridico dell’aggregato di copertura non versi alcun margine di variazione e la controparte versi margini di variazione in contanti.
 
-###### Art. 100b[^31] Riduzione dei margini iniziali (art. 110 LInFi)
+###### Art. 100b[^33] Riduzione dei margini iniziali (art. 110 LInFi)
 
 <sup>1</sup> Le controparti possono ridurre i margini iniziali di 50 milioni di franchi al massimo.
 
@@ -1417,7 +1399,7 @@ Se una delle controparti di un’operazione in derivati è un emittente di un ti
 
 <sup>3</sup> Nelle operazioni infragruppo il margine iniziale può essere ridotto di 10 milioni di franchi al massimo.
 
-###### Art. 101[^32] Momento del calcolo e del versamento del margine iniziale (art. 110 LInFi)
+###### Art. 101[^34] Momento del calcolo e del versamento del margine iniziale (art. 110 LInFi)
 
 <sup>1</sup> Il margine iniziale deve essere calcolato la prima volta il giorno operativo successivo all’esecuzione dell’operazione in derivati. Esso deve essere ricalcolato regolarmente, ma almeno ogni 10 giorni operativi.
 
@@ -1425,7 +1407,7 @@ Se una delle controparti di un’operazione in derivati è un emittente di un ti
 
 <sup>3</sup> Il margine iniziale deve essere versato il giorno del calcolo secondo il capoverso 1. Per il regolamento si applicano i termini usuali sul mercato.
 
-###### Art. 101a[^33] Momento del calcolo e del versamento del margine di variazione (art. 110 LInFi)
+###### Art. 101a[^35] Momento del calcolo e del versamento del margine di variazione (art. 110 LInFi)
 
 <sup>1</sup> I margini di variazione devono essere ricalcolati almeno ogni giorno operativo.
 
@@ -1446,7 +1428,7 @@ In deroga al capoverso 3, è consentito versare i margini di variazione entro du
   - 1. il periodo che intercorre tra l’ultimo versamento dei margini di variazione e la possibile inadempienza della controparte, più i giorni che intercorrono tra il giorno del calcolo e il giorno del versamento dei margini di variazione, e
   - 2. il periodo che è stimato necessario per sostituire le operazioni in derivati OTC interessate o per coprire i rischi a esse connesse.
 
-###### Art. 102[^34] Trattamento del margine iniziale (art. 110 LInFi)
+###### Art. 102[^36] Trattamento del margine iniziale (art. 110 LInFi)
 
 <sup>1</sup> Per il margine iniziale non è consentita alcuna compensazione reciproca.
 
@@ -1488,9 +1470,9 @@ Se un’operazione rientra in più di una categoria di derivati secondo il capov
 
 <sup>4</sup> Il margine iniziale per un «netting set» è calcolato secondo l’allegato 3.
 
-<sup>5</sup> Le controparti finanziarie che applicano un approccio modello dei rischi di mercato autorizzato dalla FINMA secondo l’articolo 88 OFoP[^35] per il calcolo delle posizioni ponderate in funzione del rischio o che applicano un modello di mercato autorizzato dalla FINMA per il calcolo della solvibilità nel quadro del Test svizzero di solvibilità (SST) secondo gli articoli 50*a*–50*d* dell’ordinanza del 9 novembre 2005[^36] sulla sorveglianza possono calcolare il margine iniziale su questa base fino a quando non si sarà affermato un modello standard riconosciuto in tutto il settore e armonizzato a livello internazionale. La FINMA disciplina i criteri tecnici che devono essere soddisfatti dall’approccio modello o dal modello di mercato.
+<sup>5</sup> Le controparti finanziarie che applicano un approccio modello dei rischi di mercato autorizzato dalla FINMA secondo l’articolo 88 OFoP[^37] per il calcolo delle posizioni ponderate in funzione del rischio o che applicano un modello di mercato autorizzato dalla FINMA per il calcolo della solvibilità nel quadro del Test svizzero di solvibilità (SST) secondo gli articoli 50*a*–50*d* dell’ordinanza del 9 novembre 2005[^38] sulla sorveglianza possono calcolare il margine iniziale su questa base fino a quando non si sarà affermato un modello standard riconosciuto in tutto il settore e armonizzato a livello internazionale. La FINMA disciplina i criteri tecnici che devono essere soddisfatti dall’approccio modello o dal modello di mercato.
 
-<sup>6</sup> ...[^37]
+<sup>6</sup> …[^39]
 
 ###### Art. 104 Garanzie consentite per il margine iniziale e il margine di variazione (art. 110 LInFi)
 
@@ -1502,11 +1484,11 @@ Sono garanzie consentite:
 - b. i titoli di credito di elevata qualità emessi da un governo centrale, da una banca centrale, da un ente di diritto pubblico competente per la riscossione delle imposte, dalla BRI, dal Fondo monetario internazionale, dal MESF e da banche multilaterali di sviluppo;
 - c. i titoli di credito di elevata qualità emessi da imprese;
 - d. le obbligazioni fondiarie di elevata qualità e i titoli di credito coperti;
-- e. le azioni di un indice principale secondo l’articolo 4 lettera b OFoP[^38], comprese le obbligazioni convertibili;
+- e.[^40] le azioni di un indice principale secondo l’articolo 4 capoverso 1 lettera b OFoP[^41], comprese le obbligazioni convertibili;
 - f. l’oro;
 - g. i fondi del mercato monetario;
-- h.[^39]
-  le quote di fondi in valori mobiliari secondo l’articolo 53 della legge del 23 giugno 2006[^40] sugli investimenti collettivi se:
+- h.[^42]
+  le quote di fondi in valori mobiliari secondo l’articolo 53 della legge del 23 giugno 2006[^43] sugli investimenti collettivi se:
   - 1. le quote sono valutate quotidianamente, e
   - 2. i fondi in valori mobiliari investono esclusivamente in valori patrimoniali secondo le lettere a–g o in derivati che coprono tali valori patrimoniali.
 
@@ -1525,7 +1507,7 @@ Sono garanzie consentite:
 Un’ulteriore riduzione dell’8 per cento deve essere applicata nei casi in cui:
 
 - a. la valuta del margine iniziale versato è diversa da quella convenuta per il corrispondente pagamento in caso di risoluzione;
-- b. la valuta del margine di variazione non versato in contanti è diversa da quelle convenute per il margine di variazione nel contratto derivato, nell’accordo quadro di compensazione o nell’allegato sulla garanzia.[^41]
+- b. la valuta del margine di variazione non versato in contanti è diversa da quelle convenute per il margine di variazione nel contratto derivato, nell’accordo quadro di compensazione o nell’allegato sulla garanzia.[^44]
 
 <sup>3</sup> Le controparti possono determinare le riduzioni di valore per mezzo di stime proprie della volatilità dei prezzi di mercato e dei corsi di cambio purché soddisfino gli standard minimi qualitativi e quantitativi indicati nell’allegato 5.
 
@@ -1539,7 +1521,7 @@ Esse adottano misure per:
 
 ###### Art. 106 Operazioni transfrontaliere (art. 94 cpv. 2 e art. 107 LInFi)
 
-<sup>1</sup> Fatti salvi i capoversi 2, 2<sup>bis</sup> e 2<sup>ter</sup>, per le operazioni transfrontaliere l’obbligo di scambiare garanzie sussiste anche quando la controparte estera della controparte svizzera soggetta all’obbligo di scambio sarebbe soggetta a tale obbligo se avesse la sua sede in Svizzera.[^42]
+<sup>1</sup> Fatti salvi i capoversi 2, 2<sup>bis</sup> e 2<sup>ter</sup>, per le operazioni transfrontaliere l’obbligo di scambiare garanzie sussiste anche quando la controparte estera della controparte svizzera soggetta all’obbligo di scambio sarebbe soggetta a tale obbligo se avesse la sua sede in Svizzera.[^45]
 
 <sup>2</sup>
 
@@ -1553,14 +1535,14 @@ Non occorre scambiare garanzie, se la controparte estera:
 La controparte svizzera può rinunciare al versamento di margini iniziali e di variazione a favore della controparte estera se un esame giuridico da parte di un organo indipendente ha dimostrato che:
 
 - a. gli accordi di compensazione o di garanzia non possono essere giuridicamente applicati con certezza in ogni momento nei confronti della controparte estera; o
-- b. gli accordi di separazione delle garanzie non corrispondono a standard internazionali riconosciuti.[^43]
+- b. gli accordi di separazione delle garanzie non corrispondono a standard internazionali riconosciuti.[^46]
 
 <sup>2ter</sup>
 
 Essa può rinunciare ad esigere il versamento di margini iniziali e di variazione da parte della controparte estera se sono soddisfatte le condizioni di cui al capoverso 2<sup>bis</sup> lettera a o b e se:
 
 - a. un esame giuridico da parte di un organo indipendente ha dimostrato che la raccolta dei margini iniziali e di variazione della controparte estera conformemente alle disposizioni della LInFi o della presente ordinanza non sarebbe possibile; e
-- b. il rapporto tra le transazioni non garantite, sia in corso che concluse dopo l’entrata in vigore dell’obbligo di esigere margini iniziali e di variazione, e tutte le operazioni in derivati OTC è inferiore al 2,5 per cento; le operazioni infragruppo non sono incluse nel calcolo.[^44]
+- b. il rapporto tra le transazioni non garantite, sia in corso che concluse dopo l’entrata in vigore dell’obbligo di esigere margini iniziali e di variazione, e tutte le operazioni in derivati OTC è inferiore al 2,5 per cento; le operazioni infragruppo non sono incluse nel calcolo.[^47]
 
 <sup>3</sup> Gli altri obblighi di riduzione dei rischi che richiederebbero una collaborazione da parte della controparte possono essere adempiuti unilateralmente, purché ciò sia conforme agli standard internazionali riconosciuti.
 
@@ -1610,7 +1592,7 @@ Alle operazioni infragruppo si applica l’articolo 91.
 
 <sup>1</sup>
 
-Le controparti finanziarie e non finanziarie disciplinano per scritto o in un’altra forma che consenta la prova per testo i processi con cui garantiscono l’adempimento degli obblighi per:[^45]
+Le controparti finanziarie e non finanziarie disciplinano per scritto o in un’altra forma che consenta la prova per testo i processi con cui garantiscono l’adempimento degli obblighi per:[^48]
 
 - a. la compensazione per il tramite di una controparte centrale (art. 97 LInFi);
 - b. la determinazione dei valori soglia (art. 100 LInFi);
@@ -1618,7 +1600,7 @@ Le controparti finanziarie e non finanziarie disciplinano per scritto o in un’
 - d. la riduzione dei rischi (art. 107 LInFi);
 - e. il commercio presso sedi di negoziazione e sistemi organizzati di negoziazione (art. 112 LInFi).
 
-<sup>2</sup> Le controparti non finanziarie che non vogliono negoziare derivati possono fissare questa decisione per scritto o in un’altra forma che consenta la prova per testo e sono quindi esonerate dall’obbligo di cui al capoverso 1.[^46]
+<sup>2</sup> Le controparti non finanziarie che non vogliono negoziare derivati possono fissare questa decisione per scritto o in un’altra forma che consenta la prova per testo e sono quindi esonerate dall’obbligo di cui al capoverso 1.[^49]
 
 <sup>3</sup> Le controparti finanziarie che sono incaricate da altre controparti finanziarie o non finanziarie di adempiere i loro obblighi disciplinano i relativi processi ai sensi del capoverso 1 per analogia.
 
@@ -1628,7 +1610,7 @@ Le controparti finanziarie e non finanziarie disciplinano per scritto o in un’
 
 <sup>2</sup> In occasione della verifica, tiene conto dei principi dell’importanza e della verifica basata sul rischio.
 
-<sup>3</sup> L’ufficio di revisione di cui all’articolo 727 del Codice delle obbligazioni<sup>[^47]</sup> presenta al consiglio d’amministrazione il risultato della verifica in una relazione completa secondo l’articolo 728*b* capoverso 1 CO.
+<sup>3</sup> L’ufficio di revisione di cui all’articolo 727 del Codice delle obbligazioni<sup>[^50]</sup> presenta al consiglio d’amministrazione il risultato della verifica in una relazione completa secondo l’articolo 728*b* capoverso 1 CO.
 
 <sup>4</sup> L’ufficio di revisione di cui all’articolo 727*a* CO informa del risultato della verifica l’organo responsabile dell’impresa sottoposta a verifica.
 
@@ -1781,13 +1763,13 @@ L’inserzione di riacquisto di cui all’articolo 123 capoversi 1 lettera g e 2
 
 ###### Art. 126 Stabilizzazione dei prezzi dopo il collocamento pubblico di valori mobiliari (art. 142 cpv. 2 e art. 143 cpv. 2 LInFi)
 
-Le operazioni in valori mobiliari volte a stabilizzare il corso di un valore mobiliare ammesso al commercio presso una sede di negoziazione o un sistema di negoziazione TRD in Svizzera e che rientrano nel campo d’applicazione degli articoli 142 capoverso 1 lettera a e 143 capoverso 1 LInFi sono ammesse se:[^48]
+Le operazioni in valori mobiliari volte a stabilizzare il corso di un valore mobiliare ammesso al commercio presso una sede di negoziazione o un sistema di negoziazione TRD in Svizzera e che rientrano nel campo d’applicazione degli articoli 142 capoverso 1 lettera a e 143 capoverso 1 LInFi sono ammesse se:[^51]
 
 - a. sono effettuate entro 30 giorni dal collocamento pubblico dei valori mobiliari da stabilizzare;
 - b. sono effettuate al massimo al prezzo di emissione oppure, in caso di commercio con diritti preferenziali o di conversione, al massimo al prezzo di mercato;
 - c. il periodo massimo durante il quale le operazioni in valori mobiliari possono essere effettuate e il nome del commerciante di valori immobiliari competente per la loro esecuzione sono pubblicati prima dell’inizio del commercio dei valori mobiliari da stabilizzare;
-- d.[^49] sono annunciate alla sede di negoziazione o al sistema di negoziazione TRD al più tardi il quinto giorno di negoziazione successivo all’esecuzione e pubblicate dall’emittente al più tardi il quinto giorno di negoziazione successivo alla scadenza del termine di cui alla lettera a; e
-- e.[^50] l’emittente informa il pubblico al più tardi il quinto giorno di negoziazione successivo all’esercizio di un’opzione di sovrallocazione sul momento dell’esercizio nonché sul numero e il tipo dei valori mobiliari interessati.
+- d.[^52] sono annunciate alla sede di negoziazione o al sistema di negoziazione TRD al più tardi il quinto giorno di negoziazione successivo all’esecuzione e pubblicate dall’emittente al più tardi il quinto giorno di negoziazione successivo alla scadenza del termine di cui alla lettera a; e
+- e.[^53] l’emittente informa il pubblico al più tardi il quinto giorno di negoziazione successivo all’esercizio di un’opzione di sovrallocazione sul momento dell’esercizio nonché sul numero e il tipo dei valori mobiliari interessati.
 
 ###### Art. 127 Altre operazioni in valori mobiliari ammesse (art. 142 cpv. 2 e art. 143 cpv. 2 LInFi)
 
@@ -1801,7 +1783,7 @@ Le seguenti operazioni in valori mobiliari sono ammesse anche se rientrano nel c
   - 1. la Confederazione, i Cantoni o i Comuni,
   - 2. la BNS,
   - 3. la BRI, e
-  - 4. le banche multilaterali di sviluppo secondo l’articolo 63 capoverso 2 lettera c OFoP[^51].
+  - 4. le banche multilaterali di sviluppo secondo l’articolo 63 capoverso 2 lettera c OFoP[^54].
 
 <sup>2</sup>
 
@@ -1827,13 +1809,13 @@ La comunicazione di un’informazione privilegiata a una persona non rientra nel
 
 # Titolo quarto: Disposizioni transitorie e finali
 
-###### Art. 129[^52] Infrastrutture del mercato finanziario
+###### Art. 129[^55] Infrastrutture del mercato finanziario
 
-<sup>1</sup> Gli obblighi di cui agli articoli 27, 28 capoversi 2–4, 30 capoversi 2 e 3, 31, 40 secondo periodo e 41–43 devono essere adempiuti al più tardi dal 1° gennaio 2018.[^53]
+<sup>1</sup> Gli obblighi di cui agli articoli 27, 28 capoversi 2–4, 30 capoversi 2 e 3, 31, 40 secondo periodo e 41–43 devono essere adempiuti al più tardi dal 1° gennaio 2018.[^56]
 
-<sup>1bis</sup> Gli obblighi di registrazione e di comunicazione secondo gli articoli 36 capoverso 2 e 37 capoversi 1 lettera d e 2 devono essere adempiuti al più tardi dal 1° ottobre 2018. I fatti che si verificano tra il 1° gennaio 2018 e il 30 settembre 2018 e che sono soggetti a questi obblighi devono essere registrati e comunicati retroattivamente entro il 31 dicembre 2018.[^54]
+<sup>1bis</sup> Gli obblighi di registrazione e di comunicazione secondo gli articoli 36 capoverso 2 e 37 capoversi 1 lettera d e 2 devono essere adempiuti al più tardi dal 1° ottobre 2018. I fatti che si verificano tra il 1° gennaio 2018 e il 30 settembre 2018 e che sono soggetti a questi obblighi devono essere registrati e comunicati retroattivamente entro il 31 dicembre 2018.[^57]
 
-<sup>1ter</sup> Le succursali estere di commercianti svizzeri di valori mobiliari e i partecipanti esteri di una sede di negoziazione devono adempiere i loro obblighi di cui agli articoli 36 capoverso 2 e 37 capoversi 1 lettera d e 2 al più tardi dal 1° gennaio 2019.[^55]
+<sup>1ter</sup> Le succursali estere di commercianti svizzeri di valori mobiliari e i partecipanti esteri di una sede di negoziazione devono adempiere i loro obblighi di cui agli articoli 36 capoverso 2 e 37 capoversi 1 lettera d e 2 al più tardi dal 1° gennaio 2019.[^58]
 
 <sup>2</sup> Fino al 31 dicembre 2017 la deroga all’obbligo di comunicazione di cui all’articolo 37 capoverso 4 può essere fatta valere senza un accordo secondo l’articolo 32 capoverso 3 LInFi o uno scambio di informazioni tra la FINMA e la competente autorità estera di vigilanza.
 
@@ -1845,7 +1827,7 @@ L’obbligo di comunicazione a un repertorio di dati sulle negoziazioni di cui a
 
 - a. dopo 6 mesi, a partire dalla prima autorizzazione o dal primo riconoscimento di un repertorio di dati da parte della FINMA, se la persona tenuta a effettuare la comunicazione non è una piccola controparte finanziaria o è una controparte centrale;
 - b. dopo 9 mesi, a partire dalla prima autorizzazione o dal primo riconoscimento di un repertorio di dati da parte della FINMA, se la persona tenuta a effettuare la comunicazione è una piccola controparte finanziaria o una controparte non finanziaria che non è piccola;
-- c.[^56] dal 1° gennaio 2028, per le operazioni in derivati in corso a tale data in tutti gli altri casi.[^57]
+- c.[^59] dal 1° gennaio 2028, per le operazioni in derivati in corso a tale data in tutti gli altri casi.[^60]
 
 <sup>2</sup> Per la comunicazione di operazioni in derivati negoziate per il tramite di sedi di negoziazione o del gestore di un sistema organizzato di negoziazione ciascun termine di cui al capoverso 1 si prolunga di sei mesi.
 
@@ -1862,7 +1844,7 @@ Gli obblighi relativi alla conferma tempestiva, alla riconciliazione reciproca d
 
 <sup>2</sup> L’obbligo di valutare le operazioni in derivati in corso secondo l’articolo 109 LInFi si applica, a partire dall’entrata in vigore della presente ordinanza, dopo 12 mesi alle operazioni in derivati in corso a tale data.
 
-<sup>3</sup> L’obbligo di scambiare garanzie di cui all’articolo 110 LInFi si applica soltanto alle operazioni in derivati concluse dopo l’insorgere degli obblighi di cui ai capoversi 4–5<sup>bis</sup>.[^58]
+<sup>3</sup> L’obbligo di scambiare garanzie di cui all’articolo 110 LInFi si applica soltanto alle operazioni in derivati concluse dopo l’insorgere degli obblighi di cui ai capoversi 4–5<sup>bis</sup>.[^61]
 
 <sup>4</sup>
 
@@ -1879,10 +1861,10 @@ L’obbligo di scambiare un margine iniziale si applica alle controparti la cui 
 - b. in ciascuno dei mesi di marzo, aprile e maggio 2017 supera di volta in volta i 2250 miliardi di franchi, dal 1° settembre 2017;
 - c. in ciascuno dei mesi di marzo, aprile e maggio 2018 supera di volta in volta i 1500 miliardi di franchi, dal 1° settembre 2018;
 - d. in ciascuno dei mesi di marzo, aprile e maggio 2019 supera di volta in volta i 750 miliardi di franchi, dal 1° settembre 2019;
-- d<sup>bis</sup>.[^59] in ciascuno dei mesi di marzo, aprile e maggio 2020 supera di volta in volta i 50 miliardi di franchi, dal 1° settembre 2020;
-- e.[^60] in ciascuno dei mesi di marzo, aprile e maggio 2021 supera di volta in volta gli 8 miliardi di franchi, dal 1° settembre 2021.[^61]
+- d<sup>bis</sup>.[^62] in ciascuno dei mesi di marzo, aprile e maggio 2020 supera di volta in volta i 50 miliardi di franchi, dal 1° settembre 2020;
+- e.[^63] in ciascuno dei mesi di marzo, aprile e maggio 2021 supera di volta in volta gli 8 miliardi di franchi, dal 1° settembre 2021.[^64]
 
-<sup>5bis</sup> Per le operazioni in derivati OTC non compensate centralmente che sono opzioni su singole azioni, opzioni su indici o altri derivati su azioni analoghi, come i derivati su panieri di azioni, l’obbligo di scambiare garanzie si applica dal 1° gennaio 2024.[^62]
+<sup>5bis</sup> Per le operazioni in derivati OTC non compensate centralmente che sono opzioni su singole azioni, opzioni su indici o altri derivati su azioni analoghi, come i derivati su panieri di azioni, l’obbligo di scambiare garanzie si applica dal 1° gennaio 2024.[^65]
 
 <sup>6</sup> La FINMA può prorogare i termini di cui al presente articolo per tenere conto degli standard internazionali riconosciuti e dell’evoluzione del diritto estero.
 
@@ -1890,13 +1872,13 @@ L’obbligo di scambiare un margine iniziale si applica alle controparti la cui 
 
 L’obbligo di verifica da parte degli uffici di revisione di cui all’articolo 114 si applica 12 mesi dopo l’entrata in vigore della presente ordinanza.
 
-###### Art. 133[^63] Istituti di previdenza e fondazioni d’investimento
+###### Art. 133[^66] Istituti di previdenza e fondazioni d’investimento
 
-<sup>1</sup> Per gli istituti di previdenza e le fondazioni d’investimento secondo gli articoli 48–60*a* della legge federale del 25 giugno 1982[^64] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo l’articolo 97 LInFi non si applica fino al 30 settembre 2021 alle operazioni in derivati effettuate ai fini della riduzione dei rischi secondo l’articolo 87.[^65]
+<sup>1</sup> Per gli istituti di previdenza e le fondazioni d’investimento secondo gli articoli 48–60*a* della legge federale del 25 giugno 1982[^67] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, l’obbligo di compensazione secondo l’articolo 97 LInFi non si applica fino al 30 settembre 2021 alle operazioni in derivati effettuate ai fini della riduzione dei rischi secondo l’articolo 87.[^68]
 
-<sup>1bis</sup> Il periodo transitorio di cui al capoverso 1 è prorogato fino al 30 settembre 2022.[^66]
+<sup>1bis</sup> Il periodo transitorio di cui al capoverso 1 è prorogato fino al 30 settembre 2022.[^69]
 
-<sup>1ter</sup> Il periodo transitorio di cui al capoverso 1 è prorogato fino al 30 settembre 2023.[^67]
+<sup>1ter</sup> Il periodo transitorio di cui al capoverso 1 è prorogato fino al 30 settembre 2023.[^70]
 
 <sup>2</sup> Il Dipartimento federale dell’interno può prorogare il termine di cui al capoverso 1 per tenere conto degli standard internazionali riconosciuti e dell’evoluzione del diritto estero.
 
@@ -1916,7 +1898,7 @@ Allegato 1
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-## …[^68]
+…[^71]
 
 Allegato 2
 
@@ -1926,9 +1908,9 @@ Allegato 2
 
 Legenda relativa alla colonna «Convalida per T / P / V»:
 
-T: Comunicazione di una transazione singola[^69] O: Obbligatoria
+T: Comunicazione di una transazione singola[^72] O: Obbligatoria
 
-P: Comunicazione di una posizione[^70] R: Con riserva
+P: Comunicazione di una posizione[^73] R: Con riserva
 
 V: Comunicazione di una valutazione F: Facoltativa
 
@@ -1941,7 +1923,7 @@ N: Non applicabile
 | 2 Identificativo della controparte non soggetta all’obbligo di comunicazione | Codice unico identificativo della controparte non soggetta all’obbligo di comunicazione | O | O | F | «Legal Entity Identifier» (LEI) composto di 20 caratteri, anche già scaduto Se non fosse disponibile un codice LEI: «Business Identifier Code» (BIC) conforme alla norma ISO 9362:2014, composto di 11 caratteri Se non fossero disponibili né un codice LEI né un codice BIC: codice interno composto di 50 caratteri al massimo |  |
 | 3 Nome della controparte soggetta all’obbligo di comunicazione | Ditta o nome della controparte soggetta all’obbligo di comunicazione | O | O | N | Testo composto da 100 caratteri al massimo |  |
 | 4 Sede della controparte soggetta all’obbligo di comunicazione | Dati relativi alla sede sociale, inclusi recapito completo, località e Paese della controparte soggetta all’obbligo di comunicazione | O | O | N | Testo composto di 500 caratteri al massimo |  |
-| 5 Settore di attività della controparte soggetta all’obbligo di comunicazione | Tipologia delle attività aziendali della controparte soggetta all’obbligo di comunicazione | O | O | N | Per controparti finanziarie:– A = banche secondo l’articolo 1 capoverso 1 della legge dell’8 novembre 1934[^71] sulle banche– B = società di intermediazione mobiliare secondo l’articolo 41 della legge del 15 giugno 2018[^72] sugli istituti finanziari (LIsFI)– C = imprese di assicurazione e di riassicurazione secondo l’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 2004[^73] sulla sorveglianza degli assicuratori– D = società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo– E = gestori di patrimoni collettivi e direzioni dei fondi secondo l’articolo 24 e 32 LIsFi– F = investimenti collettivi di capitale secondo la LICol– G = istituti di previdenza e fondazioni d’investimento secondo gli articoli 48 segg. della legge federale del 25 giugno 1982[^74] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità Per controparti non finanziarie:– H = petrolio e gas naturale– I = sostanze di base (chimica, materie prime)– J = aziende industriali (edilizia, elettronica, tecnica di produzione, trasporti ecc.)– K = beni di consumo (generi alimentari, elettrodomestici ecc.)– L = sanità– M = servizio alla clientela (viaggi, media ecc.)– N = telecomunicazioni– O = approvvigionamento (elettricità, acqua ecc.)– P = tecnologia (software e hardware) Per controparti centrali:– Q = controparte centrale |  |
+| 5 Settore di attività della controparte soggetta all’obbligo di comunicazione | Tipologia delle attività aziendali della controparte soggetta all’obbligo di comunicazione | O | O | N | Per controparti finanziarie:– A = banche secondo l’articolo 1 capoverso 1 della legge dell’8 novembre 1934[^74] sulle banche– B = società di intermediazione mobiliare secondo l’articolo 41 della legge del 15 giugno 2018[^75] sugli istituti finanziari (LIsFI)– C = imprese di assicurazione e di riassicurazione secondo l’articolo 2 capoverso 1 lettera a della legge del 17 dicembre 2004[^76] sulla sorveglianza degli assicuratori– D = società madri di un gruppo finanziario o assicurativo o di un conglomerato finanziario o assicurativo– E = gestori di patrimoni collettivi e direzioni dei fondi secondo l’articolo 24 e 32 LIsFi– F = investimenti collettivi di capitale secondo la LICol– G = istituti di previdenza e fondazioni d’investimento secondo gli articoli 48 segg. della legge federale del 25 giugno 1982[^77] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità Per controparti non finanziarie:– H = petrolio e gas naturale– I = sostanze di base (chimica, materie prime)– J = aziende industriali (edilizia, elettronica, tecnica di produzione, trasporti ecc.)– K = beni di consumo (generi alimentari, elettrodomestici ecc.)– L = sanità– M = servizio alla clientela (viaggi, media ecc.)– N = telecomunicazioni– O = approvvigionamento (elettricità, acqua ecc.)– P = tecnologia (software e hardware) Per controparti centrali:– Q = controparte centrale |  |
 | 6 Statuto della controparte soggetta all’obbligo di comunicazione | Indicare se la controparte soggetta all’obbligo di comunicazione è una controparte finanziaria o non finanziaria e se la controparte è considerata piccola secondo gli articoli 98 e 99 LInFi | O | O | N | FP = controparte finanziaria, che secondo l’articolo 99 LInFi non è considerata piccola controparte finanziaria FM = piccola controparte finanziaria secondo l’articolo 99 LInFi NP = controparte non finanziaria secondo l’articolo 93 capoverso 3 LInFi, che non è considerata piccola controparte non finanziaria secondo l’articolo 98 LInFi NM = controparte non finanziaria secondo l’articolo 93 capoverso 3 LInFi Q = controparte centrale |  |
 | 7 Identificativo del soggetto che effettua la comunicazione | Codice unico identificativo dell’impresa che effettua la comunicazione | O | O | O | «Legal Entity Identifier» (LEI) valido, composto di 20 caratteri |  |
 | 8 Identificativo del partecipante diretto della controparte soggetta all’obbligo di comunicazione | Codice unico identificativo del partecipante diretto della controparte soggetta all’obbligo di comunicazione | R | R | N | «Legal Entity Identifier» (LEI) composto di 20 caratteri, anche già scaduto Se non fosse disponibile un codice LEI: «Business Identifier Code» (BIC) conforme alla norma ISO 9362:2014 composto di 11 caratteri | Deve essere indicato obbligatoriamente se la controparte soggetta all’obbligo di comunicazione non è un partecipante diretto e se si tratta di una transazione compensata centralmente. |
@@ -2049,7 +2031,6 @@ Allegato 3
 - 2.2 per NGR si intende il rapporto tra netto e lordo, calcolato dividendo il valore netto di sostituzione di un «netting set» con una controparte (dividendo) per il valore lordo di sostituzione dello stesso «netting set» (divisore);
 - 2.3 per valore netto di sostituzione di un «netting set» si intende la somma dei valori di mercato di tutte le operazioni. Non sono ammessi valori negativi;
 - 2.4 per valore lordo di sostituzione di un «netting set» si intende la somma dei valori di mercato di tutte le operazioni di cui agli articoli 109 LInFi e 99 OInFi indicati con valori positivi nel «netting set».
-- [tab]
 
 Allegato 4
 
@@ -2057,18 +2038,18 @@ Allegato 4
 
 # Riduzioni di valore applicabili alle garanzie
 
-| Classe di rating secondo gli allegati 2–4 OFoP[^75] | Durata residua | Riduzione di valore in % applicabile a garanzie sotto forma di versamenti in contanti | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. b | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. c e d | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. e ed f | Riduzioni di valore per i fondi in valori mobiliari |
+| Classe di rating secondo l’allegato 2 e l’art. 64*a* cpv. 2 OFoP[^78] | Durata residua | Riduzione di valore in % applicabile a garanzie sotto forma di versamenti in contanti | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. b | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. c e d | Riduzioni di valore in % applicabili a garanzie secondo l’art. 104 cpv. 1 lett. e ed f | Riduzioni di valore per i fondi in valori mobiliari |
 |---|---|---|---|---|---|---|
-| n. a. | n. a. | 0 | n. a. | n. a. | 15 | Riduzione di valore applicabile ai valori patrimoniali investiti (media ponderata) |
-| 1 o 2 oppure 1 per titoli di credito a breve termine | ≤ 1 anno | n. a. | 0,5 | 1 | n. a. |  |
+| n. d. | n. d. | 0 | n. d. | n. d. | 15 | Media ponderata della riduzione di valore applicabile ai valori patrimoniali investiti |
+| 1 o 2 oppure 1 per titoli di credito a breve termine | ≤ 1 anno | n. d. | 0,5 | 1 | n. d. |  |
 |  | > 1 anno e ≤ 5 anni |  | 2 | 4 |  |  |
-|  | ≥ 5 anni |  | 4 | 8 |  |  |
+|  | > 5 anni |  | 4 | 8 |  |  |
 | 3 o 4 oppure 2 o 3 per titoli di credito a breve termine | ≤ 1 anno |  | 1 | 2 |  |  |
 |  | > 1 anno e ≤ 5 anni |  | 3 | 6 |  |  |
-|  | ≥ 5 anni |  | 6 | 12 |  |  |
+|  | > 5 anni |  | 6 | 12 |  |  |
 | 5 | qualsiasi durata |  | 15 | nessuna riduzione ammessa |  |  |
 
-I titoli che rientrerebbero nelle classi di rating 6 o 7 secondo l’allegato 2 OFoP di regola non sono riconosciuti come garanzie.
+I titoli con almeno un rating della classe di rating 6 o 7 secondo l’allegato 2 OFoP oppure della classe di rating 4 secondo l’articolo 64*a* OFoP non sono riconosciuti come garanzie.
 
 Allegato 5
 
@@ -2125,61 +2106,64 @@ Allegato 5
 [^15]: Nuova espressione giusta l’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633). Di detta mod. è tenuto conto in tutto il presente testo.
 [^16]: RS 956.1
 [^17]: RS 952.03
-[^18]: Nuovo testo giusta l’appendice n. 2 dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^19]: RS 952.03
+[^18]: Nuovo testo giusta l’all. n. 5 dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^19]: Nuovo testo giusta l’appendice n. 2 dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
 [^20]: RS 952.03
-[^21]: Nuovo testo giusta l’appendice n. 2 dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
-[^22]: RS 952.03
-[^23]: Introdotto dal n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^24]: RS 955.0.
-[^25]: RS 220
-[^26]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^27]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^28]: RS 221.432
-[^29]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^30]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^31]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^32]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^21]: RS 952.03
+[^22]: Nuovo testo giusta l’all. n. 5 dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^23]: Nuovo testo giusta l’appendice n. 2 dell’O dell’11 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1725).
+[^24]: RS 952.03
+[^25]: Introdotto dal n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^26]: RS 955.0.
+[^27]: RS 220
+[^28]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^29]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^30]: RS 221.432
+[^31]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^32]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 [^33]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
 [^34]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^35]: RS 952.03
-[^36]: RS 961.011
-[^37]: Abrogato dal n. I dell’O del 5 lug. 2017, con effetto dal 1° ago. 2017 (RU 2017 3715).
-[^38]: RS 952.03
-[^39]: Introdotta dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^40]: RS 951.31
-[^41]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^42]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^43]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^44]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^45]: Nuovo testo giusta l’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^46]: Nuovo testo giusta l’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^47]: RS 220
-[^48]: Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^49]: Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^50]: Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^51]: RS 952.03
-[^52]: Nuovo testo giusta il n. I dell’O del 29 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2703).
-[^53]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^54]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^55]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^56]: Nuovo testo giusta il n. I dell’O del 30 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 576).
-[^57]: Nuovo testo giusta il n. I dell’O del 14 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3377).
-[^58]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^59]: Introdotta dall’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
-[^60]: Nuovo testo giusta l’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^35]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^36]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^37]: RS 952.03
+[^38]: RS 961.011
+[^39]: Abrogato dal n. I dell’O del 5 lug. 2017, con effetto dal 1° ago. 2017 (RU 2017 3715).
+[^40]: Nuovo testo giusta l’all. n. 5 dell’O del 29 nov. 2023, in vigore dal 1° gen. 2025 (RU 2024 13).
+[^41]: RS 952.03
+[^42]: Introdotta dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^43]: RS 951.31
+[^44]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^45]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^46]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^47]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^48]: Nuovo testo giusta l’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^49]: Nuovo testo giusta l’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^50]: RS 220
+[^51]: Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^52]: Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^53]: Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^54]: RS 952.03
+[^55]: Nuovo testo giusta il n. I dell’O del 29 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2703).
+[^56]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^57]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^58]: Introdotto dal n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^59]: Nuovo testo giusta il n. I dell’O del 30 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 576).
+[^60]: Nuovo testo giusta il n. I dell’O del 14 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3377).
 [^61]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^62]: Introdotto dal n. I dell’O del 5 lug. 2017 (RU 2017 3715). Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
-[^63]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
-[^64]: RS 831.40
-[^65]: Nuovo testo giusta il n. I dell’O del DFI del 4 set. 2020, in vigore dal 1° ott. 2020 (RU 2020 3801).
-[^66]: Introdotto dal n. I dell’O del DFI del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 539).
-[^67]: Introdotto dal n. I dell’O del DFI del 17 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 489).
-[^68]: Le mod. possono essere consultate alla RU 2015 5413.
-[^69]: Il campo «Livello della comunicazione» riporta il valore «T».
-[^70]: Il campo «Livello della comunicazione» riporta il valore «P».
-[^71]: RS 952.0
-[^72]: RS 954.1
-[^73]: RS 961.01
-[^74]: RS 831.40
-[^75]: RS 952.03
+[^62]: Introdotta dall’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^63]: Nuovo testo giusta l’all. 1 n. II 14 dell’O del 6 nov. 2019 sugli istituti finanziari, in vigore dal 1° gen. 2020 (RU 2019 4633).
+[^64]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^65]: Introdotto dal n. I dell’O del 5 lug. 2017 (RU 2017 3715). Nuovo testo giusta il n. I 10 dell’O del 18 giu. 2021 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° ago. 2021 (RU 2021 400).
+[^66]: Nuovo testo giusta il n. I dell’O del 5 lug. 2017, in vigore dal 1° ago. 2017 (RU 2017 3715).
+[^67]: RS 831.40
+[^68]: Nuovo testo giusta il n. I dell’O del DFI del 4 set. 2020, in vigore dal 1° ott. 2020 (RU 2020 3801).
+[^69]: Introdotto dal n. I dell’O del DFI del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 539).
+[^70]: Introdotto dal n. I dell’O del DFI del 17 ago. 2022, in vigore dal 1° ott. 2022 (RU 2022 489).
+[^71]: Le mod. possono essere consultate alla RU 2015 5413.
+[^72]: Il campo «Livello della comunicazione» riporta il valore «T».
+[^73]: Il campo «Livello della comunicazione» riporta il valore «P».
+[^74]: RS 952.0
+[^75]: RS 954.1
+[^76]: RS 961.01
+[^77]: RS 831.40
+[^78]: RS 952.03
