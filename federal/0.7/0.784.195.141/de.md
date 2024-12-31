@@ -4,8 +4,8 @@ sr: "0.784.195.141"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/137"
 title: "Vereinbarung vom 4. März 1999 zwischen dem Schweizerischen Bundesrat und der Regierung des Fürstentums Liechtenstein über die Zusammenarbeit in regulatorischen Fragen des Fernmeldebereiches (mit Prot.)"
 lang: "de"
-version: "2019-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/137/20190708/de/xml/fedlex-data-admin-ch-eli-cc-2003-137-20190708-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/137/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2003-137-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Abgeschlossen am 4. März 1999
 
 In Kraft getreten am 1. April 1999
 
-(Stand am 8. Juli 2019)
+(Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung des Fürstentums Liechtenstein,
 
@@ -156,96 +156,82 @@ Diese Vereinbarung tritt am 1. April 1999 in Kraft.
 
 Geschehen in Bern, in doppelter Ausfertigung in deutscher Sprache, am 4. März 1999.
 
-| Für den<br>Schweizerischen Bundesrat: Hans Werder | Für die Regierung<br>des Fürstentums Liechtenstein: Prinz Wolfgang von Liechtenstein |
+| Für den <br>Schweizerischen Bundesrat: Hans Werder | Für die Regierung <br>des Fürstentums Liechtenstein: Prinz Wolfgang von Liechtenstein |
 |---|---|
 
 Protokoll I
 
-über die Zusammenarbeit im Bereich der Nummerierung,
-
-der Adressierung und der Namen
-
-# 1 Ziel der Zusammenarbeit
-
-Das Ziel der Zusammenarbeit gemäss diesem Protokoll besteht darin, nach erfolgtem Austritt Liechtensteins aus dem schweizerischen Nummerierungsraum und der Einführung der liechtensteinischen Landeskennzahl 423 und des Nummerierungsplanes gemäss ITU-T E.164 zum 5. April 1999 die Konsultation über die Entwicklung der Nummerierungspläne in beiden Ländern zum Wohle der Benützer aufrecht zu erhalten und die Zusammenarbeit in Form einer Beratung und – in Fällen gesonderter Absprache – einer administrativen und prozeduralen Unterstützung des Amtes für Kommunikation (AK) durch das BAKOM fortzuführen.
-
-# 2 Beratung des AK durch das BAKOM
-
-Das BAKOM stellt dem AK auf spezifische Anfrage seine regulatorische und technische Expertise im Bereich der Nummerierung, der Adressierung und der Namen zur Verfügung und berät dieses.
-
-Die Beratung findet durch direkte Kontaktaufnahme zwischen den mit Nummerierungs-, Adressierungs- und Namenfragen betrauten Fachpersonen im BAKOM und AK statt. Die fortdauernde administrative und prozedurale Unterstützung in bestimmten Fällen erfolgt nur auf Grund gesonderter Vereinbarungen. Diese bedürfen keiner besonderen Form.
-
 # Protokoll II[^2]<br>über die Zusammenarbeit im Bereich der Frequenzverwaltung
 
-## 1 Grundsätze für die Zusammenarbeit
+## 1 Grundsätze der Zusammenarbeit
 
-Liechtenstein verwaltet hoheitlich das gesamte Frequenzspektrum sowie die Nutzungsrechte und Orbitalpositionen von Satelliten in Übereinstimmung mit den liechtensteinischen Gesetzen und Verordnungen sowie internationalen Vereinbarungen. Nach Massgabe dieses Protokolls leistet das BAKOM dem Amt für Kommunikation (AK) administrative und technische Unterstützung sowie Beratung beim Vollzug der liechtensteinischen Frequenzverwaltung.
+Liechtenstein verwaltet hoheitlich das gesamte Frequenzspektrum sowie die Nutzungsrechte und Orbitalpositionen von Satelliten in Übereinstimmung mit den liechtensteinischen Gesetzen und Verordnungen sowie internationalen Vereinbarungen. Nach Massgabe dieses Protokolls leistet das BAKOM dem AK administrative und technische Unterstützung sowie Beratung beim Vollzug der liechtensteinischen Frequenzverwaltung.
+
+Ausgenommen davon ist insbesondere die Bearbeitung der ITU BR International Frequency Information Circular (Space Services) (BR IFIC).
 
 ## 2 Frequenzverwaltung
 
-### 2.1 Frequenzzuweisungsplan (Frequency Allocations Plan)
+### 2.1 Frequenzzuweisungsplan
 
-Das BAKOM stellt dem AK auf der Basis des im BAKOM geführten schweizerischen nationalen Frequenzzuweisungsplans (NaFZ) eine Liechtenstein-spezifische Fassung eines Frequenzzuweisungsplanes (FAP) inklusive der dazugehörenden Anlagen wie insbesondere die Schnittstellenanforderungen zur Verfügung.
+Das BAKOM stellt dem AK auf der Basis des im BAKOM geführten schweizerischen nationalen Frequenzzuweisungsplans (NaFZ) eine Liechtenstein-spezifische Fassung eines Frequenzzuweisungsplanes (Frequency Allocation Plan, FAP) inklusive der dazugehörenden Anlagen wie insbesondere die Schnittstellenanforderungen zur Verfügung.
 
 Das BAKOM führt die Liechtenstein-spezifischen Abweichungen im FAP periodisch auf Anweisung und in Konsultation mit dem AK nach.
 
 Die Einzelheiten der Zusammenarbeit im Sinne des ersten Absatzes werden zwischen den Verwaltungen, bei Bedarf mittels einer gesonderten Verwaltungsvereinbarung geregelt. Sie enthält insbesondere Einzelheiten über die Art und den Umfang der Unterstützung des BAKOM bei der Entwicklung des FAP sowie die Prozesse für den Unterhalt des FAP durch das BAKOM.
 
-### 2.2 Frequenzregister – Zuteilung und Verteilung von Frequenzen (Frequency Assignment resp. Allotment)
-
-Die individuelle Frequenzzuteilung und Frequenzverteilung erfolgen durch das AK, bei Bedarf nach Vorprüfung der Anträge durch das BAKOM. Sie erfolgen in Übereinstimmung mit dem liechtensteinischen Frequenzzuweisungsplan, den liechtensteinischen Gesetzen und Verordnungen sowie internationalen Vereinbarungen.
-
-Das AK erstellt mit der Unterstützung des BAKOM ein liechtensteinisches Frequenzregister, das alle Liechtenstein-spezifischen Angaben in Bezug auf die individuelle Zuteilung von Frequenzen sowie von einzelnen oder mehreren Frequenzbändern in Liechtenstein enthält.
-
-### 2.3 Frequenzkoordinations- und Notifikationsverfahren
+### 2.2 Frequenzkoordinations- und Notifikationsverfahren
 
 Das AK kann das BAKOM gemäss vorhergehender Absprache und Instruktion (Bestimmung von Art und Umfang der Kompetenzen) bei Koordinations- und Notifikationsverfahren mit der Vertretung der liechtensteinischen Interessen beauftragen. Über die abgeschlossenen Verfahren ist Bericht zu erstatten.
 
 In Fällen von Interessenskonflikten zwischen dem Fürstentum Liechtenstein und der Schweiz oder ausserordentlich hohem Aufwand erfolgt eine rechtzeitige Konsultation zwischen dem BAKOM und dem AK, um im gegenseitigen Einvernehmen eine Lösung zu erzielen.
 
-### 2.4 Register über bestehende Anlagen
-
-Das AK führt ein Register über die liechtensteinischen Funkanlagen insbesondere für die Bereiche Mobilfunkdienste (GSM/UMTS) sowie den Rundfunk (UKW, DAB, TV, DVB). Die Veröffentlichung erfolgt gemäss den liechtensteinischen Rechtsgrundlagen.
-
-### 2.5 Radio Monitoring
+### 2.3 Radio Monitoring
 
 Auf Antrag des AK führt das BAKOM im liechtensteinischen Frequenzraum zu Planungszwecken sowie der störungsfreien Frequenznutzung (Qualitätsanalysen und Störungslokalisierung) Messungen durch.
 
-Die Parteien können in einer Vereinbarung, die keiner besonderen Form bedarf, insbesondere den Umfang und den Zeitpunkt der Messungen sowie die Modalitäten der Berichterstattung regeln.
+Die Vollzugsbehörden können in einer Vereinbarung, die keiner besonderen Form bedarf, insbesondere den Umfang und den Zeitpunkt der Messungen sowie die Modalitäten der Berichterstattung regeln.
 
 Sind Messungen im Fürstentum Liechtenstein vor Ort notwendig, werden die BAKOM-Mitarbeitenden gemäss Absprache mit dem AK von Behördenvertretern des Fürstentums Liechtenstein begleitet.
 
-### 2.6 Vertretung in internationalen Funkgremien
+### 2.4 Vertretung in internationalen Funkgremien
 
-Nach Absprache mit dem AK vertritt und unterstützt das BAKOM das Fürstentum Liechtenstein in internationalen Gremien, die der Funkplanung dienen (Artikel 6 der Vereinbarung). Dies sind insbesondere Gruppen der ITU (Sektor Radiocom), frequenzspezifische Subcommittees der CEPT (Electronic Communications Committee – ECC) sowie das unabhängige Büro der CEPT in Kopenhagen (ECO).
+Nach Absprache mit dem AK vertritt und unterstützt das BAKOM das Fürstentum Liechtenstein in internationalen Gremien, die der Funkplanung dienen (Artikel 6 der Vereinbarung). Dies sind insbesondere Gruppen der ITU (Radiocommunication Sector), frequenzspezifische Subcommittees der CEPT (Electronic Communications Committee – ECC) sowie das unabhängige Büro der CEPT in Kopenhagen (European Communications Office, ECO).
 
 Die Einzelheiten der Zusammenarbeit im Sinne des ersten Absatzes werden zwischen den Verwaltungen in einer gesonderten Vereinbarung geregelt, die keiner besonderen Form bedarf. Sie enthält insbesondere eine Liste der Gremien, in welchen das BAKOM das Fürstentum Liechtenstein dauernd vertritt.
 
 Wo Vollmachten notwendig sind, werden diese durch das AK besorgt bzw. ausgestellt.
 
-# Protokoll III[^3]<br>über die Zusammenarbeit im Bereich von bestimmten<br>Nutzungsrechten an Frequenzen für Funkanlagen
+# Protokoll III[^3] <br>über die Zusammenarbeit im Bereich von bestimmten <br>Nutzungsrechten an Frequenzen für Funkanlagen
 
-## 1 Grundsatz
+## 1 Grundsätze der Zusammenarbeit
 
 Im Rahmen der geltenden liechtensteinischen Gesetze und Verordnungen regelt das Fürstentum Liechtenstein die Einräumung und Verwaltung der diesem Protokoll gemäss Punkt 2 unterstehenden Nutzungsrechte an Frequenzen für Funkanlagen selbständig. Die Regelung dieser Nutzungsrechte an Frequenzen für Funkanlagen kann im Fürstentum Liechtenstein unter Berücksichtigung der geltenden schweizerischen Gesetze und Verordnungen erfolgen.
 
 ## 2 Geltungsbereich dieses Protokolls
 
-Die Zusammenarbeit bezieht sich auf bestimmte Nutzungsrechte an Frequenzen für Funkanlagen, die nicht dem Erbringen von Diensten der elektronischen Kommunikation an Dritte dienen (Nutzungsrechte an Frequenzen für Funkanlagen ohne Erbringen von Diensten der elektronischen Kommunikation). Im Zeitpunkt seines Inkrafttretens gilt dieses Protokoll für diejenigen Nutzungsrechte an Frequenzen für Funkanlagen, welche eine individuelle Frequenzzuteilung verlangen.
+Die Zusammenarbeit bezieht sich auf bestimmte Nutzungsrechte an Frequenzen für Funkanlagen, welche eine individuelle Frequenzzuteilung verlangen.
 
 ## 3 Inhalt und Form der Zusammenarbeit
 
-Zur Durchführung dieses Protokolls erfolgt eine Zusammenarbeit zwischen dem Amt für Kommunikation (AK) und dem BAKOM, insbesondere unter Verwendung der für die Behandlung von Frequenzzuteilungsanträgen im BAKOM eingesetzten betrieblichen Einrichtungen.
+Zur Durchführung dieses Protokolls erfolgt eine Zusammenarbeit zwischen dem AK und dem BAKOM, insbesondere unter Verwendung der für die Behandlung von Frequenzzuteilungsanträgen im BAKOM eingesetzten betrieblichen Einrichtungen.
 
-Das BAKOM übernimmt die technische und administrative Behandlung liechtensteinischer Anträge auf Einräumung von Nutzungsrechten an Frequenzen für Funkanlagen im Rahmen dieses Protokolls nach Massgabe der in Punkt 1 bezeichneten Bestimmungen in gleicher Weise wie bei schweizerischen Frequenzzuteilungsanträgen. Allfällige Vorgaben der zuständigen liechtensteinischen Behörden werden in gegenseitigem Einvernehmen berücksichtigt.
+Das BAKOM übernimmt die technische und administrative Behandlung liechtensteinischer Anträge auf Einräumung von Nutzungsrechten an Frequenzen für Funkanlagen im Rahmen dieses Protokolls nach Massgabe der in Punkt 1 bezeichneten Bestimmungen in gleicher Weise wie bei schweizerischen Frequenzzuteilungsanträgen, insbesondere die Ausstellung von Netzbeschrieben. Allfällige Vorgaben der zuständigen liechtensteinischen Behörden werden in gegenseitigem Einvernehmen berücksichtigt.
 
 Die Einräumung und Verwaltung der Nutzungsrechte an Frequenzen für Funkanlagen im Rahmen dieses Protokolls sowie die Erhebung von Gebühren erfolgen durch das AK nach Massgabe der geltenden liechtensteinischen Gesetze und Verordnungen.
 
-## 4 Kontrolle der Ausübung von Nutzungsrechten an Frequenzen für Funkanlagen (Marktaufsicht)
+## 4 Kontrolle der Ausübung von bestimmten Nutzungsrechten an Frequenzen für Funkanlagen
 
-Die Voraussetzungen und das Verfahren der Kontrolle der Ausübung der diesem Protokoll unterstehenden Nutzungsrechte an Frequenzen für Funkanlagen richten sich nach Protokoll V über die Marktaufsicht.
+Die Kontrolle über die Ausübung der erfassten Nutzungsrechte an bestimmten Frequenzen für Funkanlagen obliegt den zuständigen liechtensteinischen Behörden.
 
-# Protokoll IV[^4]<br>über die Zusammenarbeit im Bereich<br>der Funkanlagen
+Bei Störungen oder nicht ordnungsgemässer Ausübung dieser Nutzungsrechte an bestimmten Frequenzen für Funkanlagen treffen die zuständigen liechtensteinischen Behörden die erforderlichen Massnahmen.
+
+Auf Antrag des AK berät und unterstützt das BAKOM die zuständigen liechtensteinischen Behörden. Sind Tätigkeiten im Fürstentum Liechtenstein vor Ort notwendig, werden die BAKOM-Mitarbeitenden gemäss Absprache mit dem AK von Behördenvertretern des Fürstentums Liechtenstein begleitet. Die Vollzugsbehörden können in einer Vereinbarung, die keiner besonderen Form bedarf, insbesondere den Umfang und den Zeitpunkt der Kontrollen sowie die Modalitäten der Berichterstattung regeln.
+
+Auf Antrag des AK führt das BAKOM im liechtensteinischen Frequenzraum Messungen zur Analyse der ordnungsgemässen Frequenzausübung durch. Der Einbezug besteht in einer Beratung und Unterstützung des AK im Einzelfall (gegebenenfalls vor Ort). Sind Messungen im Fürstentum Liechtenstein vor Ort notwendig, werden die BAKOM-Mitarbeitenden gemäss Absprache mit dem AK von Behördenvertretern des Fürstentums Liechtenstein begleitet. Das BAKOM informiert das AK über mögliche Widerhandlungen auf dem Staatsgebiet des Fürstentums Liechtenstein.
+
+Die Vollzugsbehörden können in einer Vereinbarung, die keiner besonderen Form bedarf, insbesondere den Umfang und den Zeitpunkt der Messungen sowie die Modalitäten der Berichterstattung regeln.
+
+# Protokoll IV[^4] <br>über die Zusammenarbeit im Bereich der Funkanlagen
 
 ## 1 Grundsätze der Zusammenarbeit
 
@@ -253,20 +239,20 @@ Dieses Protokoll regelt die Zusammenarbeit zwischen dem Fürstentum Liechtenstei
 
 Die Zusammenarbeit in diesem Bereich erfolgt unter Berücksichtigung der Tatsache, dass das Fürstentum Liechtenstein gleichzeitig Teil des schweizerischen Zollgebietes und des Europäischen Wirtschaftsraumes (EWR) ist und Zollvertragsrecht und EWR-Recht nebeneinander Anwendung finden («parallele Verkehrsfähigkeit der Waren»).
 
-Weichen Zollvertragsrecht und EWR-Recht voneinander ab, gilt die Kollisionsnorm von Artikel 3 der Vereinbarung vom 2. November 1994[^5] zum Vertrag vom 29. März 1923 über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet. In solchen Fällen streben die Vollzugsbehörden möglichst einfache Verfahren an.
+Weichen Zollvertragsrecht und EWR-Recht voneinander ab, gilt die Kollisionsnorm von Artikel 3 der Vereinbarung vom 2. November 1994[^5] zum Vertrag vom 29. März 1923[^6] über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet. In solchen Fällen streben die Vollzugsbehörden möglichst einfache Verfahren an.
 
 ## 2 Inhalt und Bereiche der Zusammenarbeit
 
 ### 2.1 Bereitstellung auf dem Markt von Funkanlagen
 
-Die Parteien stellen fest, dass das Zollvertragsrecht betreffend die Bereitstellung auf dem Markt von Funkanlagen mit dem EWR-Recht, insbesondere mit der Richtlinie 2014/53/EU[^6], im Wesentlichen übereinstimmt.
+Die Parteien stellen fest, dass das Zollvertragsrecht betreffend die Bereitstellung auf dem Markt von Funkanlagen mit dem EWR-Recht, insbesondere mit der Richtlinie 2014/53/EU[^7], im Wesentlichen übereinstimmt.
 
-In Übereinstimmung mit dem EWR-Recht und dem Gesetz vom 22. März 1995[^7] über die Verkehrsfähigkeit von Waren in Verbindung mit der Verordnung vom 19. September 2017[^8] über den Verkehr mit Funkanlagen im Europäischen Wirtschaftsraum sowie dem Zollvertragsrecht ist das Amt für Kommunikation (AK) für die Aufsicht über den Verkehr mit Funkanlagen im Fürstentum Liechtenstein zuständig. Um seinen Rechten und Pflichten unter dem EWR-Recht Rechnung zu tragen, hat das Fürstentum Liechtenstein eine Regelung in Kraft gesetzt, auf deren Grundlage alle Funkanlagen verkehrsfähig sind, die in einem anderen EWR-Mitgliedstaat oder in einem Drittstaat in Übereinstimmung mit dem EWR-Recht insbesondere auf der Grundlage eines Mutual Recognition Agreement (MRA) auf dem Markt bereitgestellt worden sind. Ebenso sind im Fürstentum Liechtenstein alle Funkanlagen verkehrsfähig, die in Übereinstimmung mit dem Zollvertragsrecht auf dem Markt bereitgestellt worden sind.
+In Übereinstimmung mit dem EWR-Recht und dem Gesetz vom 22. März 1995[^8] über die Verkehrsfähigkeit von Waren in Verbindung mit der Verordnung vom 19. September 2017[^9] über den Verkehr mit Funkanlagen im Europäischen Wirtschaftsraum sowie dem Zollvertragsrecht ist das AK für die Aufsicht über den Verkehr mit Funkanlagen im Fürstentum Liechtenstein zuständig. Um seinen Rechten und Pflichten unter dem EWR-Recht Rechnung zu tragen, hat das Fürstentum Liechtenstein eine Regelung in Kraft gesetzt, auf deren Grundlage alle Funkanlagen verkehrsfähig sind, die in einem anderen EWR-Mitgliedstaat oder in einem Drittstaat in Übereinstimmung mit dem EWR-Recht insbesondere auf der Grundlage eines Mutual Recognition Agreement (MRA) auf dem Markt bereitgestellt worden sind. Ebenso sind im Fürstentum Liechtenstein alle Funkanlagen verkehrsfähig, die in Übereinstimmung mit dem Zollvertragsrecht auf dem Markt bereitgestellt worden sind.
 
 Zur Durchführung dieses Protokolls berät und unterstützt das BAKOM die zuständigen liechtensteinischen Behörden bei der Errichtung des Systems für die Konformitätsbewertung von Funkanlagen sowie in Fragen betreffend die Bereitstellung von Funkanlagen auf dem Markt im Fürstentum Liechtenstein. Diese Beratung und Unterstützung erstreckt sich auf die Behandlung von Anfragen aller Art, insbesondere auf Fragen in Bezug auf:
 
 - a) die Konformität von Funkanlagen;
-- b) die Voraussetzungen und das Verfahren im Rahmen der Bewertung und Bestätigung der Konformität;
+- b) die Voraussetzungen und das Verfahren im Rahmen der Konformitätsbewertung;
 - c) die Anwendung von Konformitätszeichen;
 - d) die technischen Normen und Vorschriften;
 - e) die Anerkennung ausländischer Fachorganisationen als benannte Stelle.
@@ -275,72 +261,58 @@ Die Beratung und Unterstützung des BAKOM erfolgt auf der Grundlage von harmonis
 
 ### 2.2 Mitteilung von Spezifikationen zu Funkschnittstellen gemäss Artikel 8 der Richtlinie 2014/53/EU
 
-Das BAKOM unterstützt das AK bei der Mitteilung von Spezifikationen zu Funkschnittstellen gemäss Artikel 8 der Richtlinie 2014/53/EU[^9] an die EFTA-Überwachungsbehörde. Das AK prüft die Möglichkeiten, durch einen direkten Verweis auf die anwendbaren schweizerischen Spezifikationen der Meldepflicht zu genügen. Das BAKOM setzt das AK über jede aktuelle Änderung der Spezifikationen von Funkschnittstellen in Kenntnis.
+Das BAKOM unterstützt das AK bei der Mitteilung von Spezifikationen zu Funkschnittstellen gemäss Artikel 8 der Richtlinie 2014/53/EU an die EFTA-Überwachungsbehörde. Das AK prüft die Möglichkeiten, durch einen direkten Verweis auf die anwendbaren schweizerischen Spezifikationen der Meldepflicht zu genügen. Das BAKOM setzt das AK über jede aktuelle Änderung der Spezifikationen von Funkschnittstellen in Kenntnis.
 
-### 2.3 Bereitstellung auf dem Markt und Betrieb von Funkanlagen
+### 2.3 Erstellen und Betreiben von Funkanlagen
 
 Die Zusammenarbeit gemäss diesem Protokoll erstreckt sich auf die Beratung und Unterstützung der zuständigen liechtensteinischen Behörden durch das BAKOM in Bezug auf das Erstellen und das Betreiben von Funkanlagen im Fürstentum Liechtenstein.
 
-### 2.4 Nachträgliche Kontrolle von Funkanlagen (Marktaufsicht)
+### 2.4 Marktaufsicht im Bereich von Funkanlagen
 
-Die Voraussetzungen und das Verfahren der nachträglichen Kontrolle von im Fürstentum Liechtenstein angebotenen, auf dem Markt bereitgestellten, in Betrieb genommenen sowie erstellten und betriebenen Funkanlagen richten sich nach Protokoll V über die Marktaufsicht.
+Die schweizerische Verordnung vom 25. November 2015[^10] über Fernmeldeanlagen (FAV) ist in die Anlage I des Vertrags zwischen der Schweiz und Liechtenstein über den Anschluss des Fürstentums Liechtenstein an das schweizerische Zollgebiet (Zollvertrag) aufgenommen, womit deren daraus folgende Anwendbarkeit in der jeweils aufgenommenen Fassung auf dem Staatsgebiet des Fürstentums Liechtenstein gegeben ist.
 
-Das BAKOM stellt dem AK die nötigen Informationen über die vom BAKOM festgestellten nicht konformen Funkanlagen zur Verfügung. Das AK trifft die entsprechenden Massnahmen.
+Das AK ist verantwortlich für die Marktaufsicht im Fürstentum Liechtenstein und kann beim BAKOM nach Absprache entsprechende Tätigkeiten im Rahmen der FAV in Auftrag geben. Insbesondere kann das BAKOM auf dem Staatsgebiet des Fürstentums Liechtenstein Marktkontrollen für Funkanlagen im Sinne des Artikels 1 FAV i.V.m. Artikel 36 ff. FAV durchführen.
+
+Das AK und das BAKOM führen einmal jährlich im 4. Quartal eine Koordinationssitzung durch, an welcher die Kontrollen (Stichproben) für das kommende Jahr festgelegt werden sowie über die durchgeführten Kontrollen des Jahres informiert wird. Soweit ein unmittelbar dringender Handlungsbedarf im Laufe des Jahres besteht, wird eine ausserordentliche Sitzung einberufen.
+
+Das BAKOM informiert das AK rechtzeitig und im Vorfeld über die Durchführung der geplanten Tätigkeiten im Rahmen der Marktüberwachung auf dem Staatsgebiet des Fürstentums Liechtenstein.
+
+Verfügungen des BAKOM im Rahmen der Marktaufsicht auf dem Staatsgebiet des Fürstentums Liechtenstein müssen einen Hinweis darauf enthalten, dass sich die Zuständigkeit des BAKOM aus dem Zollvertrag ergibt.
+
+Die Verfolgung und Beurteilung von Widerhandlungen obliegen dem AK bzw. den zuständigen liechtensteinischen Behörden. Der Einbezug des BAKOM erfolgt in gegenseitigem Einvernehmen und auf Antrag des AK. Er besteht in einer Beratung und Unterstützung des AK im Einzelfall, gegebenenfalls vor Ort. Das BAKOM informiert das AK über mögliche Widerhandlungen auf dem Staatsgebiet des Fürstentums Liechtenstein.
 
 ### 2.5 Vertretung in internationalen Funkgremien
 
-Das BAKOM vertritt das Fürstentum Liechtenstein in internationalen Gremien im Bereich der Funkanlagen gemäss Artikel 6 dieser Vereinbarung und erstattet dem AK regelmässig Bericht. Dies betrifft insbesondere den Ausschuss für Konformitätsbewertung von Telekommunikationsgeräten und Marktüberwachung[^10] und dessen Untergruppen.
+Das BAKOM vertritt das Fürstentum Liechtenstein in internationalen Gremien im Bereich der Funkanlagen gemäss Artikel 6 dieser Vereinbarung und erstattet dem AK regelmässig Bericht. Dies betrifft insbesondere den Ausschuss für Konformitätsbewertung von Telekommunikationsgeräten und Marktüberwachung[^11] und dessen Untergruppen.
 
 Die Einzelheiten der Zusammenarbeit werden zwischen den Verwaltungen in einer Vereinbarung geregelt, die keiner besonderen Form bedarf. Sie enthält insbesondere eine Liste der Gremien, in welchen das BAKOM das Fürstentum Liechtenstein dauernd vertritt. Wo Vollmachten notwendig sind, werden diese vom AK ausgestellt oder besorgt.
 
 ### 2.6 Unterstützung bei der Erfüllung der Pflichten aus dem Abkommen vom 2. Mai 1992 über den Europäischen Wirtschaftsraum
 
-Das BAKOM unterstützt das Fürstentum Liechtenstein bei der Erfüllung der Pflichten nach dem Abkommen vom 2. Mai 1992[^11] über den Europäischen Wirtschaftsraum, insbesondere:
+Das BAKOM unterstützt das Fürstentum Liechtenstein bei der Erfüllung der Pflichten nach dem Abkommen vom 2. Mai 1992[^12] über den Europäischen Wirtschaftsraum, insbesondere:
 
-- a) bei der regelmässigen Erstellung von Marktüberwachungsprogrammen gemäss Artikel 18 Ziffer 5 der Verordnung (EG) Nr. 765/2008[^12];
-- b) bei der Erstellung des Berichts über die Überprüfung und Bewertung der Marktüberwachung gemäss Artikel 18 Ziffer 6 der Verordnung (EG) 765/2008;
-- c) bei der Erstellung des Berichts über die Anwendung der Richtlinie 2014/53/EU[^13] gemäss Artikel 47 Absatz 1 dieser Richtlinie.
+- a) bei der regelmässigen Erstellung der nationalen Marktüberwachungsstrategie gemäss Artikel 13 der Verordnung (EU) 2019/1020[^13];
+- b) bei der Erstellung des Berichts für die Überprüfung und Bewertung der Marktüberwachung gemäss Artikel 31 Absatz 2 Buchstabe o der Verordnung (EU) 2019/1020;
+- c) bei der Erstellung des Berichts über die Anwendung der Richtlinie 2014/53/EU gemäss Artikel 47 Absatz 1 dieser Richtlinie.
 
 ### 2.7 Funkanlagen, die zur Wahrung der öffentlichen Sicherheit von Behörden betrieben werden
 
-- a) Das BAKOM bereitet die nötigen Unterlagen zur Erteilung einer Zulassung von Funkanlagen vor, die zur Wahrung der öffentlichen Sicherheit von Behörden betrieben werden, wenn die Zulassung nur für das Staatsgebiet des Fürstentums Liechtenstein gilt. Für die Erteilung der Zulassung sind die liechtensteinischen Behörden zuständig. Die dem BAKOM entstandenen Kosten werden dem Fürstentum Liechtenstein in Rechnung gestellt.
-- b) Das BAKOM bereitet die nötigen Unterlagen zur Erteilung einer Bewilligung für die Bereitstellung auf dem Markt von Funkanlagen vor, die zur Wahrung der öffentlichen Sicherheit von Behörden betrieben werden, wenn die Bewilligung nur für das Staatsgebiet des Fürstentums Liechtenstein gilt. Für die Erteilung der Bewilligung sind die liechtensteinischen Behörden zuständig. Die dem BAKOM entstandenen Kosten werden dem Fürstentum Liechtenstein in Rechnung gestellt.
+- a) Das BAKOM bereitet die nötigen Unterlagen zur Erteilung einer Zulassung von Funkanlagen vor, die zur Wahrung der öffentlichen Sicherheit von Behörden betrieben werden, wenn die Zulassung nur für das Staatsgebiet des Fürstentums Liechtenstein gilt. Für die Erteilung der Zulassung sind die liechtensteinischen Behörden zuständig.
+- b) Das BAKOM bereitet die nötigen Unterlagen zur Erteilung einer Bewilligung für die Bereitstellung auf dem Markt von Funkanlagen vor, die zur Wahrung der öffentlichen Sicherheit von Behörden betrieben werden, wenn die Bewilligung nur für das Staatsgebiet des Fürstentums Liechtenstein gilt. Für die Erteilung der Bewilligung sind die liechtensteinischen Behörden zuständig.
 
-# Protokoll V[^14]<br>über die Zusammenarbeit im Rahmen der Marktaufsicht
+# Protokoll V[^14]
 
-## 1 Grundsätze der Zusammenarbeit
-
-In den von den Protokollen II (Frequenzverwaltung), III (für bestimmte Nutzungsrechte an Frequenzen für Funkanlagen) und IV (Funkanlagen) geregelten Bereichen ist eine Zusammenarbeit im Rahmen der Marktaufsicht im Fürstentum Liechtenstein erforderlich. Diese Zusammenarbeit erfolgt in den von den Protokollen III und IV erfassten Bereichen nach Massgabe der Bestimmungen dieses Protokolls. Die Einzelheiten der Zusammenarbeit im Bereich der Frequenzverwaltung richten sich nach Protokoll II.
-
-Unter «Marktaufsicht» im Sinne dieses Protokolls sind alle Massnahmen zu verstehen, die getroffen werden, um zu überprüfen, ob die Bestimmungen des liechtensteinischen Rechts in den von den Protokollen II, III und IV geregelten Bereichen eingehalten werden. Die Verfolgung und Beurteilung von Widerhandlungen obliegen den zuständigen liechtensteinischen Behörden.
-
-Die Massnahmen im Rahmen der Marktaufsicht im Fürstentum Liechtenstein richten sich nach den Bestimmungen der liechtensteinischen Gesetze und Verordnungen. Das Amt für Kommunikation (AK) ist verantwortlich für den Vollzug der Marktüberwachung auf dem Staatsgebiet des Fürstentums Liechtenstein und kann beim BAKOM nach Absprache entsprechende Tätigkeiten in Auftrag geben. Das BAKOM informiert das AK über mögliche Durchführungen von Marktüberwachungstätigkeiten im Staatsgebiet des Fürstentums Liechtenstein.
-
-Im Rahmen der Zusammenarbeit nach diesem Protokoll informieren sich die Vollzugsbehörden gegenseitig über Widerhandlungen und weitere Vorkommnisse, die in den von den Protokollen II, III und IV geregelten Bereichen Auswirkungen im Hoheitsgebiet der anderen Partei haben können.
-
-## 2 Inhalt und Bereiche der Zusammenarbeit
-
-Die Zusammenarbeit nach diesem Protokoll erstreckt sich auf eine Beteiligung des BAKOM an Massnahmen, die von den zuständigen liechtensteinischen Behörden im Rahmen der Marktaufsicht getroffen werden. Sie erfolgt in gegenseitigem Einvernehmen und auf Antrag der zuständigen liechtensteinischen Behörden und besteht in einer Beratung und Unterstützung der zuständigen liechtensteinischen Behörden im Einzelfall, gegebenenfalls vor Ort.
-
-### 2.1 Bestimmte Nutzungsrechte an Frequenzen für Funkanlagen
-
-Die Kontrolle über die Ausübung der erfassten Nutzungsrechte nach Protokoll III an Frequenzen für Funkanlagen obliegt den zuständigen liechtensteinischen Behörden. Bei Störungen oder nicht ordnungsgemässer Ausübung dieser Nutzungsrechte an Frequenzen für Funkanlagen treffen die zuständigen liechtensteinischen Behörden die erforderlichen Massnahmen der Marktaufsicht. Auf Antrag berät und unterstützt das BAKOM die zuständigen liechtensteinischen Behörden.
-
-### 2.2 Nachträgliche Kontrolle von Funkanlagen
-
-Die nachträgliche Kontrolle der im Fürstentum Liechtenstein angebotenen, auf dem Markt bereitgestellten, in Betrieb genommenen sowie erstellten und betriebenen Funkanlagen obliegt den zuständigen liechtensteinischen Behörden. Diese treffen die zur Wahrnehmung der Marktaufsicht erforderlichen Massnahmen. Auf Antrag berät und unterstützt das BAKOM die zuständigen liechtensteinischen Behörden insbesondere bei der Kontrolle von Prüfberichten, Konformitätsbescheinigungen und anderen zweckdienlichen Nachweisen sowie bei der Durchführung und Auswertung von Messungen. Ausserdem unterstützt das BAKOM die liechtensteinischen Behörden durch die Weitergabe von Informationen betreffend die Marktaufsicht, die auf Grund von Zollmeldungen oder anderen Quellen erhoben werden. Der Mehraufwand für das BAKOM im Zusammenhang mit der Datenbeschaffung, Weiterleitung und Ausbildung der Mitarbeitenden wird pauschal entschädigt.
-
-[^1]: [AS 1979 25, 1995 3843, 1998 2533, 2003 684]
-[^2]: Fassung gemäss Revision vom 9. Dez. 2009, in Kraft getreten durch Notenaustausch am 18. Jan. 2010 (AS 2010 4077).
-[^3]: Fassung gemäss Revision vom 9. Dez. 2009, in Kraft getreten durch Notenaustausch am 18. Jan. 2010 (AS 2010 4077).
-[^4]: Fassung gemäss Revision vom 6. Mai 2019, in Kraft getreten durch Notenaustausch am 8. Juli 2019 (AS 2019 2655).
+[^1]: [AS 1979 25; 1995 3843; 1998 2533; 2003 684]
+[^2]: Fassung gemäss Revision vom 15. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 784).
+[^3]: Fassung gemäss Revision vom 15. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 784).
+[^4]: Fassung gemäss Revision vom 15. Okt. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 784).
 [^5]: SR 0.631.112.514.6
-[^6]: Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 26. Februar 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG; Fassung gemäss ABl. L 153 vom 22.5.2014, S. 62.
-[^7]: LR-Nr. 947.1
-[^8]: LR-Nr. 947.102.181
-[^9]: Siehe Fussnote zu Ziff. 2.1.
-[^10]: Telecommunication Conformity Assessment and Market Surveillance Committee, TCAM.
-[^11]: LR-Nr. 0.110
-[^12]: Verordnung (EG) Nr. 765/2008 des Europäischen Parlaments und des Rates vom 9. Juli 2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates; Fassung gemäss ABl. L 218 vom 13.8.2008, S. 30.
-[^13]: Siehe Fussnote zu Ziff. 2.1.
-[^14]: Fassung gemäss Revision vom 6. Mai 2019, in Kraft getreten durch Notenaustausch am 8. Juli 2019 (AS 2019 2655).
+[^6]: SR 0.631.112.514
+[^7]: Richtlinie 2014/53/EU des Europäischen Parlaments und des Rates vom 16. April 2014 über die Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung von Funkanlagen auf dem Markt und zur Aufhebung der Richtlinie 1999/5/EG, ABl. L 153 vom 22.5.2014, S. 62; zuletzt geändert durch die Richtlinie (EU) 2022/2380, ABl. L 315 vom 7.12.2022, S. 30
+[^8]: LR-Nr. 947.1
+[^9]: LR-Nr. 947.102.181
+[^10]: SR 784.101.2
+[^11]: Telecommunication Conformity Assessment and Market Surveillance Committee (TCAM)
+[^12]: LR-Nr. 0.110
+[^13]: Verordnung (EU) 2019/1020 des Europäischen Parlaments und des Rates vom 20. Juni 2019 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnung (EU) Nr. 765/2008 und (EU) Nr. 305/2011; Fassung gemäss ABl. L 169 vom 25.6.2019, S. 1
+[^14]: Aufgehoben durch Revision vom 15. Okt. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 784).
