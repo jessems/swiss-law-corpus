@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "112.51"
 title: "Verordnung über die Namen der Gemeinden und deren Zugehörigkeit zu den Verwaltungsbezirken"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/220560/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6631"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 112.51
 Ordonnance indiquant les noms des communes et leur
 rattachement aux districts administratifs (ONCD)
-du 24.11.2015 (version entrée en vigueur le 01.01.2022)
+du 24.11.2015 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 2 al. 2 de la Constitution du canton de Fribourg du 16 mai 2004;
@@ -60,10 +60,9 @@ Communes par district administratif
 Art. 3
 District de la Sarine
 1
-Le district de la Sarine est composé des vingt-six communes suivantes:
+Le district de la Sarine est composé des vingt-cinq communes suivantes:
 Autigny, Avry, Belfaux, Bois-d'Amont, La Brillaz, Chénens, Corminbœuf,
-Cottens (FR), Ferpicloz, Fribourg, Gibloux, Givisiez, Granges-Paccot, Grolley, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR), Pierrafortscha,
-Ponthaux, Prez, La Sonnaz, Treyvaux, Villarsel-sur-Marly, Villars-sur-Glâne.
+Cottens (FR), Ferpicloz, Fribourg, Gibloux, Givisiez, Granges-Paccot, Grolley-Ponthaux, Hauterive (FR), Marly, Matran, Le Mouret, Neyruz (FR), Pierrafortscha, Prez, La Sonnaz, Treyvaux, Villarsel-sur-Marly, Villars-surGlâne.
 Art. 4
 District de la Singine
 1
@@ -88,9 +87,9 @@ Ried bei Kerzers, Ulmiz.
 Art. 7
 District de la Glâne
 1
-Le district de la Glâne est composé des dix-huit communes suivantes:
-Auboranges, Billens-Hennens, Chapelle (Glâne), Le Châtelard, Châtonnaye,
-Ecublens (FR), Grangettes, Massonnens, Mézières (FR), Montet (Glâne), Romont (FR), Rue, Siviriez, Torny, Ursy, Villaz, Villorsonnens, Vuisternensdevant-Romont.
+Le district de la Glâne est composé des quatorze communes suivantes:
+Billens-Hennens, Le Châtelard, Châtonnaye, Grangettes, Massonnens, Mézières (FR), Romont (FR), Rue, Siviriez, Torny, Ursy, Villaz, Villorsonnens,
+Vuisternens-devant-Romont.
 1)
 
 Note d'auteur: Usage selon l'article 10 al.1; dans le répertoire fédéral, le nom est Murten.
@@ -155,7 +154,7 @@ Art. 12
 Examen final
 1
 L'approbation de la convention de fusion par le Grand Conseil vaut examen
-final du nom de la nouvelle commune sur le plan cantonal. La procédure fédérale au sens des articles 15 et 16 ONGéo demeure réservée.
+final du nom de la nouvelle commune sur le plan cantonal. La procédure fédérale au sens des articles 15 et 16 ONGéo 2) demeure réservée.
 Art. 13
 Directives
 1
@@ -169,10 +168,13 @@ Art. 14
 Les articles 11 à 13 s'appliquent par analogie à une commune souhaitant
 modifier son nom indépendamment d'une fusion. L'approbation cantonale
 prévue à l'article 12 relève toutefois du Conseil d'Etat.
-6 Service compétent
+6
+
+Service compétent
+
 Art. 15
 1
-Le service compétent au sens des articles 13 et 18 let. b et d ONGéo est le
+Le service compétent au sens des articles 13 et 18 let. b et d ONGéo 3) est le
 Service des communes.
 7
 
@@ -193,6 +195,11 @@ Suppression de la publication d'une liste
 1
 La liste chronologique des fusions, divisions et changements de noms des
 communes (RSF 141.1.2) est retirée des publications systématiques de la législation.
+2)
+3)
+
+RS 510.625
+RS 510.625
 
 4
 
@@ -1344,6 +1351,50 @@ CheyresChâbles
 112.51
 
 Noms des communes – O
+Nom des anciennes communes
+
+Nom des nouvelles communes
+
+Entrée en vigueur
+
+Approbation du Approbation du
+Grand Conseil – Grand Conseil –
+Forme
+Date
+
+Auboranges,
+Chapelle
+(Glâne), Ecublens (FR),
+Rue
+
+Rue
+
+01.01.2025
+
+Décret
+
+23.05.2024
+
+Grolley, Ponthaux
+
+Grolley-Ponthaux
+
+01.01.2025
+
+Décret
+
+25.06.2024
+
+Montet
+(Glâne), Ursy
+
+Ursy
+
+01.01.2025
+
+Décret
+
+25.06.2024
 
 Art. A1-3 Changements de noms de communes
 1
@@ -1415,12 +1466,18 @@ Arrêté fédéral 01.01.2022
 du 18.12.2020
 (RO 2021 243)
 
+13
+
+112.51
+
+Noms des communes – O
+
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 
 …
 
-13
+14
 
 112.51
 
@@ -1477,6 +1534,14 @@ Morat"
 Art. A1-2 al. 1, Tableau, "Galmiz, Gempenach, Morat"
 Art. A1-3 al. 1
 Art. A1-4
+Art. 3 al. 1
+Art. 7 al. 1
+Art. A1-2 al. 1, Tableau, "Auboranges,
+Chapelle (Glâne),
+Ecublens (FR), Rue"
+Art. A1-2 al. 1, Tableau, "Grolley, Ponthaux"
+Art. A1-2 al. 1, Tableau, "Montet
+(Glâne), Ursy"
 
 28.06.2021
 
@@ -1484,6 +1549,12 @@ Art. A1-4
 28.06.2021
 28.06.2021
 28.06.2021
+24.09.2024
+24.09.2024
+24.09.2024
+
+24.09.2024
+24.09.2024
 
 Type de
 modification
@@ -1553,26 +1624,35 @@ introduit
 
 modifié
 introduit
+modifié
+modifié
+introduit
 
 01.01.2022
 01.01.2022
+01.01.2025
+01.01.2025
+01.01.2025
 
 2021_084
 2021_084
+2024_066
+2024_066
+2024_066
 
-Entrée en
-vigueur
-01.01.2016
-01.01.2017
-01.01.2020
-01.01.2021
-01.01.2017
-01.01.2021
-01.01.2017
-01.01.2022
-01.01.2020
+introduit
 
-Source (ROF depuis 2002)
+01.01.2025
+
+2024_066
+
+introduit
+
+01.01.2025
+
+2024_066
+
+15
 
 2015_119
 2016_134
@@ -1588,10 +1668,14 @@ Source (ROF depuis 2002)
 2020_091
 2020_091
 
+112.51
+
+Noms des communes – O
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 3
+Art. 3 al. 1
 Art. 3 al. 1
 Art. 3 al. 1
 Art. 4
@@ -1599,46 +1683,7 @@ Art. 4 al. 1
 Art. 6
 Art. 6 al. 1
 Art. 7 al. 1
-
-Type de
-modification
-acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Adoption
-24.11.2015
-31.10.2016
-27.08.2019
-17.08.2020
-31.10.2016
-17.08.2020
-31.10.2016
-28.06.2021
-27.08.2019
-
-14
-
-2015_119
-2016_134
-2019_067
-2020_091
-2016_134
-2020_091
-2016_134
-2021_084
-2019_067
-
-112.51
-
-Noms des communes – O
-Elément touché
+Art. 7 al. 1
 Art. 8
 Art. 8 al. 1
 Art. A1-1 al. 1
@@ -1652,6 +1697,12 @@ Date"
 Art. A1-2 al. 1, Tableau, "Clavaleyres,
 Morat"
 Art. A1-2 al. 1, Tableau, "Galmiz, Gempenach, Morat"
+Art. A1-2 al. 1, Tableau, "Auboranges,
+Chapelle (Glâne),
+Ecublens (FR), Rue"
+Art. A1-2 al. 1, Tableau, "Grolley, Ponthaux"
+Art. A1-2 al. 1, Tableau, "Montet
+(Glâne), Ursy"
 Art. A1-3 al. 1
 Art. A1-4
 Annexe 1
@@ -1660,6 +1711,17 @@ Annexe 1
 
 Type de
 modification
+acte de base
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1670,6 +1732,17 @@ Adoption
 
 Source (ROF depuis 2002)
 
+24.11.2015
+31.10.2016
+27.08.2019
+17.08.2020
+24.09.2024
+31.10.2016
+17.08.2020
+31.10.2016
+28.06.2021
+27.08.2019
+24.09.2024
 31.10.2016
 17.08.2020
 28.06.2021
@@ -1678,6 +1751,17 @@ Source (ROF depuis 2002)
 
 Entrée en
 vigueur
+01.01.2016
+01.01.2017
+01.01.2020
+01.01.2021
+01.01.2025
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2022
+01.01.2020
+01.01.2025
 01.01.2017
 01.01.2021
 01.01.2022
@@ -1707,6 +1791,30 @@ introduit
 01.01.2022
 
 2021_084
+
+introduit
+
+24.09.2024
+
+01.01.2025
+
+2024_066
+
+introduit
+
+24.09.2024
+
+01.01.2025
+
+2024_066
+
+introduit
+
+24.09.2024
+
+01.01.2025
+
+2024_066
 
 modifié
 introduit
@@ -1732,8 +1840,19 @@ titre et contenu modifiés
 2019_067
 2020_091
 
-15
+16
 
+2015_119
+2016_134
+2019_067
+2020_091
+2024_066
+2016_134
+2020_091
+2016_134
+2021_084
+2019_067
+2024_066
 2016_134
 2020_091
 2021_084
