@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.111"
 title: "Ausführungsbestimmungen über die Erhebung der direkten Bundessteuer"
 lang: "de"
-version: "2009-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.111/versions/197/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.111/versions/1907/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13322"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Erhebung der direkten Bundessteuer
 
-vom 20.03.2001 (Stand 01.01.2009)
+vom 20.03.2001 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -54,7 +54,7 @@ beschliesst:
 
 ###### Art. 3 Kantonale Verwaltung für die direkte Bundessteuer
 
-<sup>1</sup> Die kantonale Steuerverwaltung nimmt die Aufgaben der kantonalen Verwaltung für die direkte Bundessteuer wahr. Sie hat alle für die Veranlagung der direkten Bundessteuer erforderlichen Anordnungen und Weisungen zu erlassen und den Vollzug und die einheitliche Anwendung des Bundesgesetzes über die direkte Bundessteuer zu überwachen, soweit diese Ausführungsbestimmungen nichts anderes vorsehen.
+<sup>1</sup> Die Steuerverwaltung nimmt die Aufgaben der kantonalen Verwaltung für die direkte Bundessteuer wahr. Sie hat alle für die Veranlagung der direkten Bundessteuer erforderlichen Anordnungen und Weisungen zu erlassen und den Vollzug und die einheitliche Anwendung des Bundesgesetzes über die direkte Bundessteuer zu überwachen, soweit diese Ausführungsbestimmungen nichts anderes vorsehen. \*
 
 <sup>2</sup> Die kantonale Verwaltung für die direkte Bundessteuer erfüllt diese Aufgaben, indem sie insbesondere:
 
@@ -91,13 +91,15 @@ beschliesst:
 
 <sup>2</sup> Entscheide der kantonalen Steuerrekurskommission bezüglich der direkten Bundessteuer können innerhalb von 30 Tagen nach Eröffnung mit Beschwerde beim Verwaltungsgericht angefochten werden (Art. 145 DBG).
 
-<sup>3</sup> Gegen Entscheide des Verwaltungsgerichtes bezüglich der direkten Bundessteuer kann innerhalb von 30 Tagen nach Eröffnung Verwaltungsgerichtsbeschwerde beim Bundesgericht gemäss Art. 97 ff. des Bundesgesetzes über die Organisation der Bundesrechtspflege[^5] erhoben werden (Art. 146 DBG).
+<sup>3</sup> Gegen Entscheide des Verwaltungsgerichtes bezüglich der direkten Bundessteuer kann innerhalb von 30 Tagen nach Eröffnung Beschwerde in öffentlich-rechtlichen Angelegenheiten beim Bundesgericht erhoben werden (Art. 146 DBG i.V.m. Art. 82 ff. Bundesgesetz über das Bundesgericht[^5]) \*
 
 # 2. Bestimmungen über das Verfahren
 
 ###### Art. 6 System der zeitlichen Bemessung
 
-<sup>1</sup> Für die zeitliche Bemessung der direkten Bundessteuer der natürlichen Personen gilt die einjährige Steuerperiode mit Gegenwartsbemessung gemäss Art. 41 DBG.
+<sup>1</sup> Für die zeitliche Bemessung der direkten Bundessteuer der natürlichen Personen gilt die einjährige Steuerperiode mit Gegenwartsbemessung gemäss Art. 40 DBG. \*
+
+<sup>2</sup> Für die zeitliche Bemessung der direkten Bundessteuer der juristischen Personen gilt die einjährige Steuerperiode mit Gegenwartsbemessung gemäss Art. 79 DBG. \*
 
 ###### Art. 7 Verfahren bei Quellensteuern
 
@@ -144,7 +146,8 @@ Ursprüngliche Fundstelle: OGS 2001, 26
 geändert durch
 
 - Nachtrag vom 8. März 2005, in Kraft rückwirkend seit 1. März 2005 (OGS 2005, 18)
-- die Ausführungsbestimmungen über die Anpassung des Verordnungsrechts des Regierungsrats zur Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 99)
+- die Ausführungsbestimmungen über die Anpassung des Verordnungsrechts des Regierungsrats zur Umsetzung der Rechtsweggarantie sowie der Bundesrechtspflege vom 25. November 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 99),
+- Mantelerlass über die Anpassung von Ausführungsbestimmungen im Steuerbereich vom 26. November 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 38)
 
 OGS 2001, 26
 
@@ -155,6 +158,10 @@ OGS 2001, 26
 | 20.03.2001 | 01.01.2001 | Erlass | Erstfassung | OGS 2001, 26 |
 | 08.03.2005 | 01.03.2005 | Art. 5 | totalrevidiert | OGS 2005, 18 |
 | 25.11.2008 | 01.01.2009 | Art. 2 Abs. 1, c. | geändert | OGS 2008, 99 |
+| 26.11.2024 | 01.01.2025 | Art. 3 Abs. 1 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 5 Abs. 3 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 6 Abs. 1 | geändert | OGS 2024, 38 |
+| 26.11.2024 | 01.01.2025 | Art. 6 Abs. 2 | eingefügt | OGS 2024, 38 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -162,13 +169,17 @@ OGS 2001, 26
 |---|---|---|---|---|
 | Erlass | 20.03.2001 | 01.01.2001 | Erstfassung | OGS 2001, 26 |
 | Art. 2 Abs. 1, c. | 25.11.2008 | 01.01.2009 | geändert | OGS 2008, 99 |
+| Art. 3 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
 | Art. 5 | 08.03.2005 | 01.03.2005 | totalrevidiert | OGS 2005, 18 |
+| Art. 5 Abs. 3 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 6 Abs. 1 | 26.11.2024 | 01.01.2025 | geändert | OGS 2024, 38 |
+| Art. 6 Abs. 2 | 26.11.2024 | 01.01.2025 | eingefügt | OGS 2024, 38 |
 
 [^1]: SR 642.11
 [^2]: GDB 101.0
 [^3]: GDB 641.418
 [^4]: GDB 641.4
-[^5]: Bundesgesetz über das Bundesgericht (Bundesgerichtsgesetz, BGG) vom 17. Juni 2005; SR 173.110
+[^5]: SR 173.110
 [^6]: GDB 641.4
 [^7]: Allgemeines Gebührengesetz vom 21. April 2005, GDB 641.1, Verordnung zum Allgemeinen Gebührengesetz vom 21. April 2005, GDB 643.11 und Art. 23a ff. Verordnung über das Verwaltungs- und Verwaltungsbeschwerdeverfahren (Verwaltungsverfahrensverordnung) vom 29. Januar 1998, GDB 133.21
 [^8]: OGS 1995, 82, OGS 1997, 45, OGS 1999, 57
