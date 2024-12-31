@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26b"
 title: "Verordnung über die Informatiksicherheit und über die Nutzung von Informatikmitteln"
 lang: "de"
-version: "2021-09-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/26b/versions/3808/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/26b/versions/4326/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Informatiksicherheit und über die Nutzung von Informati
 
 (Informatiksicherheitsverordnung)
 
-vom 22.11.2016 (Stand 01.09.2021)
+vom 22.11.2016 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -95,23 +95,23 @@ beschliesst:
 
 <sup>1</sup> Für Informationen und Informatikmittel gelten folgende Schutzziele:
 
-- a. Verfügbarkeit: Informationen und Informatikmittel sind zugänglich und nutzbar. Massgeblich sind die zulässige Ausfalldauer im Einzelfall und die Anzahl zulässiger Ausfälle pro Kalenderjahr,
-- b. Vertraulichkeit: Informationen sind nur den berechtigten Personen zugänglich,
-- c. Integrität: Informationen und Informatikmittel sind vor unberechtigten Änderungen geschützt. Die Informationen sind vollständig und richtig,
-- d. Nachvollziehbarkeit: Eine Ereigniskette (z.B. hinsichtlich der Bearbeitung oder des Zugriffs auf Informationen) kann nachträglich nachvollzogen werden.
+- a. \* Verfügbarkeit: Informationen und Informatikmittel sind verfügbar, wenn sie benötigt werden,
+- b. \* Vertraulichkeit: Informationen sind nur Berechtigten zugänglich,
+- c. \* Integrität: Informationen und Informatikmittel werden nicht unberechtigt oder unbeabsichtigt verändert; die Informationen sind vollständig und richtig,
+- d. \* Nachvollziehbarkeit: Informationen werden nachvollziehbar bearbeitet.
 
 <sup>2</sup> Die Organe und die Dienststelle Informatik sind befugt, für ihren Zuständigkeitsbereich die Schutzziele zu verfeinern und zusätzliche Weisungen zu erlassen.
 
 ###### § 8 Klassifizierung
 
-<sup>1</sup> Die Informationen und Informatikmittel sind nach folgenden Kriterien zu klassifizieren:
+<sup>1</sup> Die Organe klassifizieren Informationen und Informatikmittel nach folgenden Kriterien: \*
 
-- a. Verfügbarkeit: während der Bürozeiten, während erweiterter Bürozeiten, während 7×24 Stunden; jeweils unter Angabe der zulässigen Ausfalldauer,
+- a. \* Verfügbarkeit: tiefe Anforderungen, erhöhte Anforderungen, hohe Anforderungen und sehr hohe Anforderungen,
 - b. Vertraulichkeit: öffentlich, intern, vertraulich und geheim,
-- c. Integrität: unkritisch (bezüglich Abweichungen und Fehler tolerierbar), mittel (Grad der Integrität erkennbar, Fehler behebbar) und hoch (Integrität zwingend sicherzustellen),
-- d. Nachvollziehbarkeit: keine Nachvollziehbarkeit, anonymisierte Nachvollziehbarkeit und personenbezogene Nachvollziehbarkeit.
+- c. \* Integrität: tiefe Anforderungen, erhöhte Anforderungen und hohe Anforderungen,
+- d. \* Nachvollziehbarkeit: tiefe Anforderungen, erhöhte Anforderungen und hohe Anforderungen.
 
-<sup>2</sup> Die Organe und die Dienststelle Informatik sind befugt, für ihren Zuständigkeitsbereich die Klassifikation zu verfeinern und zusätzliche Weisungen zu erlassen. Darin können Behandlungsregeln aufgenommen werden, welche von den Anwenderinnen und Anwendern im Umgang mit klassifizierten Informationen zu beachten sind.
+<sup>2</sup> Die Dienststelle Informatik stellt den Organen einen Leitfaden für die Klassifizierung zur Verfügung. Die Organe und die Dienststelle Informatik sind befugt, die Klassifikationen für ihren Zuständigkeitsbereich zu verfeinern und zusätzliche Weisungen zu erlassen, insbesondere für den Umgang der Anwenderinnen und Anwender mit klassifizierten Informationen. \*
 
 <sup>3</sup> Vertrauliche und geheime Informationen, namentlich besonders schützenswerte Personendaten und Persönlichkeitsprofile, dürfen nur verschlüsselt übertragen und auf Endgeräten gespeichert werden. Der oder die Beauftragte für den Datenschutz kann für die Speicherung von Personendaten und Persönlichkeitsprofilen auf Endgeräten Ausnahmen bewilligen. \*
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>1</sup> Die Organe überprüfen in ihrem Zuständigkeitsbereich mindestens jährlich die Schutzziele und die Klassifizierung der Informationen und Informatikmittel sowie die Einhaltung der Sicherheitsanforderungen und die Angemessenheit der Sicherheitsmassnahmen. Sie erstatten den Organisations- und Informatikbeauftragten und dem oder der kantonalen Beauftragten für Informationssicherheit darüber Bericht und passen den Massnahmenplan wenn nötig an. Die Prüfung ist umgehend vorzunehmen, wenn die Aufgaben, die Organisation oder die eingesetzten Informatikmittel eines Organs ändern. Die Organe können die Schutzziele und die Klassifizierung sowie die getroffenen Massnahmen in ihrem Zuständigkeitsbereich zusätzlich durch eine qualifizierte unabhängige externe Stelle prüfen lassen.
 
-<sup>2</sup> Sicherheitsmassnahmen und Notfallkonzepte für Informationen und Informatikmittel mit der Klassifizierung «geheim» oder «Verfügbarkeit während 7x24 Stunden» sind jährlich durch die Organe oder eine unabhängige externe Stelle zu überprüfen.
+<sup>2</sup> Sicherheitsmassnahmen und Notfallkonzepte für Informationen und Informatikmittel mit der Klassifizierung «geheim» oder mit sehr hohen Anforderungen an die Verfügbarkeit sind jährlich durch die Organe oder eine unabhängige externe Stelle zu überprüfen. \*
 
 <sup>3</sup> Der oder die Beauftragte für den Datenschutz überprüft periodisch die Sicherheit, die Massnahmen und deren Umsetzung bei personenbezogenen Daten. \*
 
@@ -159,7 +159,7 @@ beschliesst:
 
 <sup>3</sup> Benutzerpasswörter für die Informatikmittel müssen den Anwenderinnen und Anwendern (Angestellten, Auftragnehmern und Drittbenutzern) durch die Organe in einem geregelten und kontrollierbaren Verfahren zugeteilt werden. Die Anwenderinnen und Anwender müssen dabei auf ihre Verantwortung für die Aufrechterhaltung effektiver Zugriffskontrollen, insbesondere in Bezug auf die Nutzung des Passworts gemäss der entsprechenden Weisung zur Passwort-Policy, und auf die Sicherheit der Benutzergeräte hingewiesen werden.
 
-<sup>4</sup> Privilegierte Zugriffsrechte sowie Zugriffsrechte auf vertraulich und geheim klassifizierte Informationen und Informatikmittel dürfen nur zurückhaltend vergeben werden. Solche Zugriffe müssen protokolliert und die Zugriffsrechte periodisch überprüft werden.
+<sup>4</sup> Privilegierte Zugriffsrechte sowie Zugriffsrechte auf vertraulich und geheim klassifizierte Informationen und Informatikmittel dürfen nur in dem für die Ausübung der jeweiligen Rolle erforderlichen Ausmass vergeben werden. Solche Zugriffe müssen protokolliert und die Zugriffsrechte periodisch überprüft werden. \*
 
 <sup>5</sup> Im Rahmen der einzelnen Funktionen eines Systems oder einer Anwendung sind die jeweiligen Anforderungen an die Überprüfung der Identität des Benutzers oder der Benutzerin beziehungsweise des Systems direkt zu formulieren und entsprechend in den Systemen und Anwendungen abzubilden.
 
@@ -397,8 +397,19 @@ G 2016-54
 | § 2 Abs. 4 | 02.03.2021 | 01.08.2021 | eingefügt | G 2021-013 |
 | § 3 Abs. 2 | 02.03.2021 | 01.08.2021 | geändert | G 2021-013 |
 | § 3 Abs. 3 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
+| § 7 Abs. 1, a. | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
+| § 7 Abs. 1, b. | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
+| § 7 Abs. 1, c. | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
+| § 7 Abs. 1, d. | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
+| § 8 Abs. 1 | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
+| § 8 Abs. 1, a. | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
+| § 8 Abs. 1, c. | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
+| § 8 Abs. 1, d. | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
+| § 8 Abs. 2 | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
 | § 8 Abs. 3 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
+| § 11 Abs. 2 | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
 | § 11 Abs. 3 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
+| § 13 Abs. 4 | 24.06.2024 | 01.01.2025 | geändert | G 2024-030 |
 | § 23 Abs. 2 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
 | § 28 Abs. 2 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
 | § 31 Abs. 2 | 23.08.2021 | 01.09.2021 | geändert | G 2021-055 |
@@ -423,6 +434,17 @@ G 2016-54
 | 23.08.2021 | 01.09.2021 | § 28 Abs. 2 | geändert | G 2021-055 |
 | 23.08.2021 | 01.09.2021 | § 31 Abs. 2 | geändert | G 2021-055 |
 | 23.08.2021 | 01.09.2021 | § 31 Abs. 4 | geändert | G 2021-055 |
+| 24.06.2024 | 01.01.2025 | § 7 Abs. 1, a. | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 7 Abs. 1, b. | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 7 Abs. 1, c. | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 7 Abs. 1, d. | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 8 Abs. 1 | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 8 Abs. 1, a. | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 8 Abs. 1, c. | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 8 Abs. 1, d. | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 8 Abs. 2 | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 11 Abs. 2 | geändert | G 2024-030 |
+| 24.06.2024 | 01.01.2025 | § 13 Abs. 4 | geändert | G 2024-030 |
 
 [^1]: SRL Nr. 26
 [^2]: SRL Nr. 38
