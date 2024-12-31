@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "112.10"
 title: "Verordnung zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/112.10/versions/2240/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/112.10/versions/4114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3258"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über die Ausländerinnen und Ausländer
 
-Vom 14.05.2013 (Stand 01.01.2019)
+Vom 14.05.2013 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 <sup>1</sup> Für den Vollzug des Bundesgesetzes über die Ausländerinnen und Ausländer[^4] und dessen Ausführungsverordnungen sind zuständig:
 
-- a. \* das Amt für Migration und Bürgerrecht als kantonale Ausländerbehörde;
+- a. \* das Amt für Migration, Integration und Bürgerrecht als kantonale Ausländerbehörde;
 - b. das Kantonale Amt für Industrie, Gewerbe und Arbeit (KIGA) als kantonale Arbeitsmarktbehörde.
 
 ###### § 2 Meldewesen der Gemeinden
@@ -48,6 +48,7 @@ GS 38.0125
 |---|---|---|---|---|
 | 14.05.2013 | 01.07.2013 | Erlass | Erstfassung | GS 38.0125 |
 | 05.06.2018 | 01.01.2019 | § 1 Abs. 1, Bst. a. | geändert | GS 2018.040 |
+| 17.12.2024 | 01.01.2025 | § 1 Abs. 1, Bst. a. | geändert | GS 2024.076 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -55,6 +56,7 @@ GS 38.0125
 |---|---|---|---|---|
 | Erlass | 14.05.2013 | 01.07.2013 | Erstfassung | GS 38.0125 |
 | § 1 Abs. 1, Bst. a. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
+| § 1 Abs. 1, Bst. a. | 17.12.2024 | 01.01.2025 | geändert | GS 2024.076 |
 
 [^1]: SR 142.20
 [^2]: SR 142.201
