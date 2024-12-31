@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234561/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249936/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 5 07.01: Règlement d’application de la loi instituant une assurance en
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement d’application de la loi
 instituant une assurance en cas
@@ -46,9 +46,9 @@ Art. 2
 Cotisations
 1 Les cotisations sont uniquement destinées à couvrir les prestations de l'assurance en cas de maternité et
 d'adoption et les frais d'administration.
-2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,076%. Ces cotisations
+2 Le taux de cotisation des assurés exerçant une activité lucrative salariée est fixé à 0,064%. Ces cotisations
 sont réparties en parts égales entre l'employeur et le salarié. Il incombe toutefois à l'employeur de payer
-l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié. (19)
+l'intégralité des cotisations à la caisse de compensation à laquelle il est affilié. (20)
 3 Pour les personnes de condition indépendante et les salariés d'employeurs non tenus de cotiser à l'AVS, les
 cotisations sont assumées uniquement par la personne de condition indépendante ou par le salarié d'un
 employeur non tenu de cotiser. Ces cotisations sont en principe calculées sur la base du revenu d'indépendant
@@ -259,6 +259,7 @@ Modifications :
 17. n.t. : 2/2
 18. n.t. : 6
 19. n.t. : 2/2
+20. n.t. : 2/2
 
 Date
 d'adoption
@@ -311,9 +312,11 @@ vigueur
 19.10.2022
 30.11.2022
 01.11.2023
+16.10.2024
 
 01.01.2023
 01.01.2023
 01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 4
