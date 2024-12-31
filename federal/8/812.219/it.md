@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/291"
 title: "Ordinanza del 4 maggio 2022 relativa ai dispositivi medico-diagnostici in vitro (ODIV)"
 short: "ODIV"
 lang: "it"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2022-291-20231101-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2022-291-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa ai dispositivi medico-diagnostici in vitro
 
 (ODIV)
 
-del 4 maggio 2022 (Stato 1° novembre 2023)
+del 4 maggio 2022 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero
 
@@ -81,7 +81,7 @@ Nella presente ordinanza si intende per:
 - b. *immissione in commercio:* la prima messa a disposizione di un dispositivo, diverso da un dispositivo oggetto di studio delle prestazioni, sul mercato svizzero;
 - c. *messa in servizio:* momento in cui un dispositivo pronto per l’uso, diverso da un dispositivo oggetto di studio delle prestazioni, è reso disponibile all’utilizzatore finale per essere utilizzato per la prima volta sul mercato svizzero secondo la sua destinazione d’uso;
 - d. *manutenzione:* misure quali assistenza tecnica, aggiornamenti di software, ispezione, riparazione, preparazione per il primo utilizzo e ricondizionamento per il riutilizzo, il mantenimento o il ripristino dello stato funzionante di un dispositivo;
-- e*.*[^9] *fabbricante:* ogni persona fisica o giuridica che fabbrica o rimette a nuovo un dispositivo oppure lo fa progettare, fabbricare o rimettere a nuovo, e lo commercializza apponendovi il suo nome o marchio; sono fatte salve le precisazioni e le deroghe riportate all’articolo 16 paragrafi 1 e 2 del regolamento (UE) 2017/746[^10] (UE-IVDR);
+- e*.*[^9] *fabbricante*: ogni persona fisica o giuridica che fabbrica o rimette a nuovo un dispositivo oppure lo fa progettare, fabbricare o rimettere a nuovo, e lo commercializza apponendovi il suo nome o marchio; sono fatte salve le precisazioni e le deroghe riportate all’articolo 16 paragrafi 1 e 2 del regolamento (UE) 2017/746[^10] (UE-IVDR);
 - f. *mandatario:* ogni persona fisica o giuridica stabilita in Svizzera che riceve dal fabbricante, avente sede all’estero, un mandato scritto che la autorizza ad agire per conto del fabbricante in relazione a determinate attività per adempiere obblighi del fabbricante derivanti dalla presente ordinanza;
 - g. *importatore:*ogni persona fisica o giuridica stabilita in Svizzera che immette in commercio sul mercato svizzero un dispositivo proveniente dall’estero;
 - h. *distributore:* ogni persona fisica o giuridica nella catena di fornitura, diversa dal fabbricante o dall’importatore, che mette a disposizione sul mercato svizzero un dispositivo fino al momento della messa in servizio;
@@ -222,17 +222,19 @@ L’informazione sul dispositivo può limitarsi a meno di tre lingue ufficiali o
 
 <sup>8</sup> Le informazioni fornite a norma dell’allegato I capo III UE-IVDR con i dispositivi destinati a test autodiagnostici o analisi decentrate devono essere facilmente comprensibili e redatte nelle tre lingue ufficiali.
 
+<sup>9</sup> Per i dispositivi che non sono destinati a test autodiagnostici e che non sono stati immessi in commercio ai sensi degli articoli 81 e 82 della presente ordinanza, le informazioni sul mandatario stabilite nell’allegato I capo III sezione 20.2. lettera d UE-IVDR possono essere apposte su un documento che accompagna il dispositivo.[^23]
+
 ###### Art. 16 Identificazione unica del dispositivo
 
-<sup>1</sup> Prima dell’immissione in commercio, il fabbricante attribuisce al dispositivo stesso e a tutti i livelli esterni di imballaggio un identificativo unico del dispositivo (UDI[^23]).
+<sup>1</sup> Prima dell’immissione in commercio, il fabbricante attribuisce al dispositivo stesso e a tutti i livelli esterni di imballaggio un identificativo unico del dispositivo (UDI[^24]).
 
 <sup>2</sup> Il fabbricante appone l’UDI sull’etichetta del dispositivo e su tutti i livelli esterni di imballaggio. I livelli esterni di imballaggio non comprendono i container di trasporto.
 
-<sup>3</sup> Il fabbricante tiene un elenco di tutti gli UDI che attribuisce. L’elenco fa parte della documentazione tecnica di cui all’allegato II UE-IVDR[^24]. Deve essere tenuto aggiornato.
+<sup>3</sup> Il fabbricante tiene un elenco di tutti gli UDI che attribuisce. L’elenco fa parte della documentazione tecnica di cui all’allegato II UE-IVDR[^25]. Deve essere tenuto aggiornato.
 
-<sup>4</sup> Gli obblighi e le modalità connessi all’identificazione e alla registrazione dei dispositivi sono retti dagli articoli 24, 26 e dall’allegato VI UE-IVDR, tenendo conto delle modifiche a tale allegato che la Commissione europea apporta mediante atti delegati[^25].
+<sup>4</sup> Gli obblighi e le modalità connessi all’identificazione e alla registrazione dei dispositivi sono retti dagli articoli 24, 26 e dall’allegato VI UE-IVDR, tenendo conto delle modifiche a tale allegato che la Commissione europea apporta mediante atti delegati[^26].
 
-<sup>5</sup> ...[^26]
+<sup>5</sup> ...[^27]
 
 # Capitolo 3: Valutazione, certificato e dichiarazione di conformità
 
@@ -246,7 +248,7 @@ L’informazione sul dispositivo può limitarsi a meno di tre lingue ufficiali o
 
 <sup>3</sup> Il fabbricante che, avendo sede in Svizzera, mette in servizio in Svizzera o in uno Stato contraente un dispositivo non immesso in commercio diverso dai dispositivi di cui all’articolo 9 deve, prima della messa in servizio, eseguire una valutazione della conformità secondo le procedure di valutazione della conformità applicabili. Deve poter dimostrare che tale valutazione di conformità è stata eseguita e che il dispositivo è conforme.
 
-<sup>4</sup> La prova del rispetto dei requisiti generali di sicurezza e prestazione comprende anche una valutazione delle prestazioni conformemente all’articolo 56 UE-IVDR[^27].
+<sup>4</sup> La prova del rispetto dei requisiti generali di sicurezza e prestazione comprende anche una valutazione delle prestazioni conformemente all’articolo 56 UE-IVDR[^28].
 
 ###### Art. 18 Deroghe
 
@@ -271,7 +273,7 @@ Singoli dispositivi, diversi dai dispositivi per test autodiagnostici, per i qua
 
 ###### Art. 19 Procedura
 
-La procedura di valutazione della conformità è retta dall’articolo 48 nonché dagli allegati IX–XI UE-IVDR[^28].
+La procedura di valutazione della conformità è retta dall’articolo 48 nonché dagli allegati IX–XI UE-IVDR[^29].
 
 ###### Art. 20 Ricorso a un organismo designato
 
@@ -283,17 +285,17 @@ La procedura di valutazione della conformità è retta dall’articolo 48 nonch�
 
 <sup>4</sup> Se un fabbricante ritira la sua domanda per lo svolgimento di una procedura di valutazione della conformità prima della decisione dell’organismo designato in merito alla valutazione della conformità, l’organismo designato interessato ne informa Swissmedic e gli altri organismi designati.
 
-<sup>5</sup> In caso di cambio volontario dell’organismo designato occorre osservare i requisiti di cui all’articolo 53 UE-IVDR[^29].
+<sup>5</sup> In caso di cambio volontario dell’organismo designato occorre osservare i requisiti di cui all’articolo 53 UE-IVDR[^30].
 
 ## Sezione 2: Certificato di conformità
 
 ###### Art. 21 Rilascio e contenuto
 
-<sup>1</sup> Gli organismi designati rilasciano i certificati di conformità secondo gli allegati IX–XI UE-IVDR[^30] (certificati).
+<sup>1</sup> Gli organismi designati rilasciano i certificati di conformità secondo gli allegati IX–XI UE-IVDR[^31] (certificati).
 
 <sup>2</sup> I certificati devono essere redatti in una delle tre lingue ufficiali o in inglese.
 
-<sup>3</sup> I certificati devono contenere almeno le indicazioni di cui all’allegato XII UE-IVDR, tenendo conto delle modifiche a tale allegato che la Commissione europea apporta mediante atti delegati[^31].
+<sup>3</sup> I certificati devono contenere almeno le indicazioni di cui all’allegato XII UE-IVDR, tenendo conto delle modifiche a tale allegato che la Commissione europea apporta mediante atti delegati[^32].
 
 <sup>4</sup>
 
@@ -329,7 +331,7 @@ L’organismo designato notifica a Swissmedic e agli altri organismi designati:
 - c. le indicazioni riguardanti i certificati rifiutati;
 - d. le indicazioni sulle limitazioni imposte sui certificati.
 
-<sup>2</sup> Le notifiche inerenti ai certificati di dispositivi della classe D, fatta eccezione per le domande di proroga o di integrazione dei certificati esistenti, devono contenere i documenti di cui all’articolo 50 paragrafo 1 UE-IVDR[^32].
+<sup>2</sup> Le notifiche inerenti ai certificati di dispositivi della classe D, fatta eccezione per le domande di proroga o di integrazione dei certificati esistenti, devono contenere i documenti di cui all’articolo 50 paragrafo 1 UE-IVDR[^33].
 
 ## Sezione 3: Dichiarazione di conformità
 
@@ -337,7 +339,7 @@ L’organismo designato notifica a Swissmedic e agli altri organismi designati:
 
 <sup>1</sup> Se nell’ambito della procedura di valutazione della conformità applicabile è stato dimostrato l’adempimento dei requisiti della presente ordinanza, il fabbricante di dispositivi, diversi dai dispositivi oggetto di studio delle prestazioni, redige una dichiarazione di conformità. Egli aggiorna costantemente tale dichiarazione.
 
-<sup>2</sup> La dichiarazione di conformità riporta le indicazioni di cui all’allegato IV UE-IVDR[^33], tenendo conto delle modifiche a tale allegato che la Commissione europea apporta mediante atti delegati[^34]. Deve essere redatta o tradotta in una delle tre lingue ufficiali o in inglese.
+<sup>2</sup> La dichiarazione di conformità riporta le indicazioni di cui all’allegato IV UE-IVDR[^34], tenendo conto delle modifiche a tale allegato che la Commissione europea apporta mediante atti delegati[^35]. Deve essere redatta o tradotta in una delle tre lingue ufficiali o in inglese.
 
 <sup>3</sup> Se i dispositivi, per aspetti non contemplati dalla presente ordinanza, sono disciplinati da altre legislazioni che richiedono anch’esse una dichiarazione di conformità del fabbricante attestante il rispetto dei requisiti ivi stabiliti, è redatta un’unica dichiarazione di conformità.
 
@@ -349,7 +351,7 @@ L’organismo designato notifica a Swissmedic e agli altri organismi designati:
 
 ###### Art. 26 Presupposti e domanda
 
-<sup>1</sup> Swissmedic designa soltanto gli organismi di valutazione della conformità che hanno sede in Svizzera, che hanno svolto una procedura di valutazione secondo l’articolo 27 e che soddisfano i presupposti di cui all’allegato VII UE-IVDR[^35].
+<sup>1</sup> Swissmedic designa soltanto gli organismi di valutazione della conformità che hanno sede in Svizzera, che hanno svolto una procedura di valutazione secondo l’articolo 27 e che soddisfano i presupposti di cui all’allegato VII UE-IVDR[^36].
 
 <sup>2</sup>
 
@@ -394,7 +396,7 @@ Il rapporto include quanto segue:
 
 <sup>1</sup> Gli organismi designati che assegnano una parte del lavoro a subcontraenti oppure la delegano a una società controllata si assumono la piena responsabilità dei lavori svolti a loro nome dai subcontraenti o dalla società controllata.
 
-<sup>2</sup> Essi garantiscono che il subcontraente o la società controllata soddisfi i presupposti secondo l’allegato VII UE-IVDR[^36].
+<sup>2</sup> Essi garantiscono che il subcontraente o la società controllata soddisfi i presupposti secondo l’allegato VII UE-IVDR[^37].
 
 <sup>3</sup> Essi informano Swissmedic dell’avvenuta assegnazione o delega secondo il capoverso 1. Nei confronti di Swissmedic devono poter attestare che il subcontraente o la società controllata è in grado di svolgere i compiti affidati.
 
@@ -406,7 +408,7 @@ Il rapporto include quanto segue:
 
 <sup>1</sup> Gli organismi designati, inclusi le loro società controllate e i loro subcontraenti, sono tenuti a mettere a disposizione di Swissmedic in qualunque momento tutti i dati necessari per la valutazione, la designazione, la sorveglianza e la rivalutazione, compresi i documenti necessari per valutare la qualificazione dei subcontraenti o delle società controllate. I dati devono essere costantemente aggiornati.
 
-<sup>2</sup> Gli organismi designati notificano a Swissmedic, entro 15 giorni, qualsiasi modifi-ca che si ripercuota sull’adempimento dei presupposti di cui all’allegato VII UE-IVDR[^37] o sulla capacità di svolgere valutazioni della conformità.
+<sup>2</sup> Gli organismi designati notificano a Swissmedic, entro 15 giorni, qualsiasi modifi-ca che si ripercuota sull’adempimento dei presupposti di cui all’allegato VII UE-IVDR[^38] o sulla capacità di svolgere valutazioni della conformità.
 
 ###### Art. 32 Tariffe
 
@@ -483,9 +485,9 @@ Se Swissmedic revoca la designazione di un organismo designato, i certificati in
 
 ###### Art. 38
 
-<sup>1</sup> Swissmedic sorveglia gli organismi designati come pure le loro società controllate e i loro subcontraenti e svolge rivalutazioni. Nella sorveglianza e nella rivalutazione degli organismi designati nonché nel riesame delle loro valutazioni, Swissmedic si basa sui presupposti e le procedure di cui agli articoli 40 e 41 UE-IVDR[^38].
+<sup>1</sup> Swissmedic sorveglia gli organismi designati come pure le loro società controllate e i loro subcontraenti e svolge rivalutazioni. Nella sorveglianza e nella rivalutazione degli organismi designati nonché nel riesame delle loro valutazioni, Swissmedic si basa sui presupposti e le procedure di cui agli articoli 40 e 41 UE-IVDR[^39].
 
-<sup>2</sup> Swissmedic esamina tre anni dopo la designazione di un organismo designato e in seguito ogni quattro anni, nell’ambito di una completa rivalutazione, se l’organismo designato continua a soddisfare i presupposti di cui all’articolo 32 paragrafo 1 e all’allegato VII UE-IVDR. Sono fatte salve le modifiche delle frequenze che la Commissione europea apporta mediante atti delegati[^39].
+<sup>2</sup> Swissmedic esamina tre anni dopo la designazione di un organismo designato e in seguito ogni quattro anni, nell’ambito di una completa rivalutazione, se l’organismo designato continua a soddisfare i presupposti di cui all’articolo 32 paragrafo 1 e all’allegato VII UE-IVDR. Sono fatte salve le modifiche delle frequenze che la Commissione europea apporta mediante atti delegati[^40].
 
 <sup>3</sup> Swissmedic esamina almeno una volta l’anno con una valutazione in loco se gli organismi designati, e se del caso le loro società controllate e i loro subcontraenti, soddisfano i presupposti e gli obblighi di cui all’allegato VII UE-IVDR.
 
@@ -506,11 +508,11 @@ A tal fine Swissmedic può, in ogni tempo:
 
 <sup>2</sup> Il fabbricante appone sui suoi dispositivi il marchio di conformità.
 
-<sup>3</sup> Il fabbricante effettua una valutazione delle prestazioni secondo l’articolo 56 e l’allegato XIII UE-IVDR[^40]. Tiene aggiornata la valutazione delle prestazioni in funzione dei risultati del *follow-up* delle prestazioni post-commercializzazione.
+<sup>3</sup> Il fabbricante effettua una valutazione delle prestazioni secondo l’articolo 56 e l’allegato XIII UE-IVDR[^41]. Tiene aggiornata la valutazione delle prestazioni in funzione dei risultati del *follow-up* delle prestazioni post-commercializzazione.
 
 ###### Art. 40 Documentazione tecnica
 
-<sup>1</sup> Il fabbricante deve menzionare nella documentazione tecnica le indicazioni di cui agli allegati II e III UE-IVDR<sup>[^41]</sup>, tenendo conto delle modifiche a tali allegati che la Commissione europea apporta mediante atti delegati[^42].
+<sup>1</sup> Il fabbricante deve menzionare nella documentazione tecnica le indicazioni di cui agli allegati II e III UE-IVDR<sup>[^42]</sup>, tenendo conto delle modifiche a tali allegati che la Commissione europea apporta mediante atti delegati[^43].
 
 <sup>2</sup> Su richiesta dell’autorità competente il fabbricante fornisce la documentazione tecnica completa o una sua sintesi.
 
@@ -526,7 +528,7 @@ Il fabbricante tiene a disposizione dell’autorità competente per un periodo d
 
 <sup>1</sup> Il fabbricante, all’interno della sua organizzazione, deve disporre di almeno una persona responsabile del rispetto delle prescrizioni che possieda le competenze necessarie nel settore dei dispositivi medico-diagnostici in vitro.
 
-<sup>2</sup> La prova delle competenze necessarie della persona responsabile del rispetto delle prescrizioni, la sua responsabilità nonché le deroghe e le ulteriori modalità sono rette dall’articolo 15 UE-IVDR[^43].
+<sup>2</sup> La prova delle competenze necessarie della persona responsabile del rispetto delle prescrizioni, la sua responsabilità nonché le deroghe e le ulteriori modalità sono rette dall’articolo 15 UE-IVDR[^44].
 
 <sup>3</sup> Deve essere garantita la supplenza della persona responsabile del rispetto delle prescrizioni. Qualora più persone siano congiuntamente responsabili del rispetto delle prescrizioni, i rispettivi ambiti di competenza devono essere stabiliti per scritto.
 
@@ -534,7 +536,7 @@ Il fabbricante tiene a disposizione dell’autorità competente per un periodo d
 
 ###### Art. 43 Altri obblighi
 
-Gli altri obblighi del fabbricante, in particolare i requisiti dei sistemi di gestione della qualità o di gestione del rischio, sono retti dall’articolo 10 UE-IVDR[^44].
+Gli altri obblighi del fabbricante, in particolare i requisiti dei sistemi di gestione della qualità o di gestione del rischio, sono retti dall’articolo 10 UE-IVDR[^45].
 
 ## Sezione 2: Mandatario
 
@@ -544,7 +546,7 @@ Gli altri obblighi del fabbricante, in particolare i requisiti dei sistemi di ge
 
 <sup>2</sup> Il mandatario si occupa delle questioni formali e legate alla sicurezza inerenti all’immissione in commercio del dispositivo.
 
-<sup>3</sup> I suoi diritti e doveri nonché la portata del mandato sono retti dall’articolo 11 UE-IVDR[^45].
+<sup>3</sup> I suoi diritti e doveri nonché la portata del mandato sono retti dall’articolo 11 UE-IVDR[^46].
 
 <sup>4</sup> Il fabbricante e il mandatario possono concordare contrattualmente che la documentazione tecnica non sia mantenuta a disposizione in copia presso il mandatario, bensì trasmessa, su richiesta, direttamente a Swissmedic dal fabbricante. Il mandatario deve assicurare che la trasmissione a Swissmedic avvenga entro sette giorni.
 
@@ -576,7 +578,7 @@ L’importatore può immettere in commercio soltanto dispositivi conformi alla p
 
 <sup>4</sup>
 
-Gli altri obblighi dell’importatore prima e dopo l’immissione in commercio di un dispositivo sono retti dagli articoli 13 e 16 paragrafi 3 e 4 UE-IVDR[^46]. Devono in particolare essere rispettati gli obblighi riguardanti:
+Gli altri obblighi dell’importatore prima e dopo l’immissione in commercio di un dispositivo sono retti dagli articoli 13 e 16 paragrafi 3 e 4 UE-IVDR[^47]. Devono in particolare essere rispettati gli obblighi riguardanti:
 
 - a. l’immagazzinamento e il trasporto nonché il sistema di gestione della qualità;
 - b. la collaborazione con il fabbricante, il mandatario, l’organismo designato e le autorità competenti;
@@ -602,7 +604,7 @@ Quando mette a disposizione sul mercato un dispositivo, il distributore rispetta
 
 <sup>4</sup>
 
-Gli altri obblighi del distributore prima e dopo la messa a disposizione sul mercato di un dispositivo sono retti dagli articoli 14 e 16 paragrafi 3 e 4 UE-IVDR[^47]. Devono in particolare essere rispettati gli obblighi riguardanti:
+Gli altri obblighi del distributore prima e dopo la messa a disposizione sul mercato di un dispositivo sono retti dagli articoli 14 e 16 paragrafi 3 e 4 UE-IVDR[^48]. Devono in particolare essere rispettati gli obblighi riguardanti:
 
 - a. l’immagazzinamento e il trasporto nonché il sistema di gestione della qualità;
 - b. la collaborazione con il fabbricante, il mandatario, l’importatore e le autorità competenti;
@@ -612,7 +614,7 @@ Gli altri obblighi del distributore prima e dopo la messa a disposizione sul mer
 
 ###### Art. 48
 
-<sup>1</sup> Entro tre mesi dalla prima volta che hanno immesso in commercio un dispositivo, i fabbricanti o i loro mandatari e gli importatori registrano presso Swissmedic le necessarie indicazioni di cui all’allegato VI parte A punto 1 UE-IVDR[^48].
+<sup>1</sup> Entro tre mesi dalla prima volta che hanno immesso in commercio un dispositivo, i fabbricanti o i loro mandatari e gli importatori registrano presso Swissmedic le necessarie indicazioni di cui all’allegato VI parte A punto 1 UE-IVDR[^49].
 
 <sup>2</sup> Le modifiche delle indicazioni devono essere notificate a Swissmedic dall’operatore economico interessato entro una settimana.
 
@@ -630,7 +632,7 @@ Gli altri obblighi del distributore prima e dopo la messa a disposizione sul mer
 
 <sup>2</sup> Il sistema deve essere atto a raccogliere, registrare e analizzare attivamente e sistematicamente i pertinenti dati sulla qualità, le prestazioni e la sicurezza di un dispositivo durante la sua intera vita, a trarre le necessarie conclusioni e a determinare, attuare e sorvegliare le eventuali azioni preventive o correttive.
 
-<sup>3</sup> Le modalità riguardanti il sistema, in particolare le misure, gli aggiornamenti e gli adeguamenti della documentazione tecnica che ne conseguono, sono rette dall’articolo 78 paragrafo 3 UE-IVDR[^49].
+<sup>3</sup> Le modalità riguardanti il sistema, in particolare le misure, gli aggiornamenti e gli adeguamenti della documentazione tecnica che ne conseguono, sono rette dall’articolo 78 paragrafo 3 UE-IVDR[^50].
 
 ###### Art. 50 Incidenti e azioni
 
@@ -640,7 +642,7 @@ Gli altri obblighi del distributore prima e dopo la messa a disposizione sul mer
 
 ###### Art. 51 Piano
 
-Il piano di sorveglianza post-commercializzazione deve soddisfare i requisiti di cui all’allegato III punto 1 UE-IVDR[^50]. Il piano fa parte della documentazione tecnica di cui all’allegato II UE-IVDR.
+Il piano di sorveglianza post-commercializzazione deve soddisfare i requisiti di cui all’allegato III punto 1 UE-IVDR[^51]. Il piano fa parte della documentazione tecnica di cui all’allegato II UE-IVDR.
 
 ###### Art. 52 Rapporto
 
@@ -653,7 +655,7 @@ Il rapporto contiene:
 - a. una sintesi dei risultati e delle conclusioni delle analisi dei dati raccolti sulla scorta del piano di cui all’articolo 51;
 - b. una descrizione delle eventuali azioni preventive o correttive adottate e la relativa motivazione.
 
-<sup>3</sup> Il rapporto fa parte della documentazione tecnica sulla sorveglianza post-commercializzazione secondo l’allegato III UE-IVDR[^51].
+<sup>3</sup> Il rapporto fa parte della documentazione tecnica sulla sorveglianza post-commercializzazione secondo l’allegato III UE-IVDR[^52].
 
 <sup>4</sup> Il fabbricante aggiorna il rapporto ove necessario e lo mette a disposizione dell’organismo designato e dell’autorità competente su richiesta.
 
@@ -685,7 +687,7 @@ Durante l’intera vita del dispositivo in questione, nel rapporto sulla sicurez
 - e. le caratteristiche della popolazione di cui alla lettera d;
 - f. se possibile, la frequenza d’uso del dispositivo.
 
-<sup>3</sup> Il rapporto sulla sicurezza fa parte della documentazione tecnica di cui agli allegati II e III UE-IVDR[^52].
+<sup>3</sup> Il rapporto sulla sicurezza fa parte della documentazione tecnica di cui agli allegati II e III UE-IVDR[^53].
 
 ###### Art. 55 Verifica
 
@@ -703,7 +705,7 @@ Durante l’intera vita del dispositivo in questione, nel rapporto sulla sicurez
 
 <sup>2</sup> Questa sintesi deve essere redatta in modo da essere chiara per l’utilizzatore previ-sto e, se del caso, per il paziente.
 
-<sup>3</sup> Il contenuto minimo della sintesi è retto dall’articolo 29 paragrafo 2 UE-IVDR[^53].
+<sup>3</sup> Il contenuto minimo della sintesi è retto dall’articolo 29 paragrafo 2 UE-IVDR[^54].
 
 <sup>4</sup> La bozza della sintesi va presentata unitamente alla documentazione all’organismo designato coinvolto nella valutazione della conformità per convalida.
 
@@ -721,7 +723,7 @@ Durante l’intera vita del dispositivo in questione, nel rapporto sulla sicurez
 
 ###### Art. 58 Registrazione dell’UDI
 
-Gli operatori economici e le istituzioni sanitarie registrano e conservano, di preferenza per via elettronica, l’UDI dei dispositivi che hanno fornito o che hanno ricevuto. L’elenco di questi dispositivi, categorie o gruppi di dispositivi viene stabilito mediante atti d’esecuzione[^54] emanati dalla Commissione europea secondo l’articolo 24 paragrafo 11 lettera a UE-IVDR[^55].
+Gli operatori economici e le istituzioni sanitarie registrano e conservano, di preferenza per via elettronica, l’UDI dei dispositivi che hanno fornito o che hanno ricevuto. L’elenco di questi dispositivi, categorie o gruppi di dispositivi viene stabilito mediante atti d’esecuzione[^55] emanati dalla Commissione europea secondo l’articolo 24 paragrafo 11 lettera a UE-IVDR[^56].
 
 ## Sezione 5: Vigilanza
 
@@ -734,7 +736,7 @@ Il fabbricante di un dispositivo messo a disposizione sul mercato in Svizzera de
 - a. gli incidenti gravi relativi al dispositivo in questione accaduti in Svizzera, non appena ne viene a conoscenza;
 - b. le azioni correttive di sicurezza intraprese in Svizzera.
 
-<sup>2</sup> Le deroghe a tale obbligo di notifica, le modalità, la comunicazione di relazioni di sintesi periodiche, il rapporto sulle tendenze e l’analisi degli incidenti gravi e delle azioni correttive di sicurezza sono retti dagli articoli 24 paragrafo 5 e 82–84 UE-IVDR[^56].
+<sup>2</sup> Le deroghe a tale obbligo di notifica, le modalità, la comunicazione di relazioni di sintesi periodiche, il rapporto sulle tendenze e l’analisi degli incidenti gravi e delle azioni correttive di sicurezza sono retti dagli articoli 24 paragrafo 5 e 82–84 UE-IVDR[^57].
 
 <sup>3</sup> Se è richiesto un mandatario secondo l’articolo 44, questi è responsabile della notifica di cui al capoverso 1. Il mandatario trasmette inoltre di propria iniziativa a Swissmedic i rapporti sulle tendenze di cui al capoverso 2 concernenti gli incidenti accaduti in Svizzera nonché all’estero. Le relazioni finali di cui all’articolo 84 paragrafo 5 UE-IVDR vanno trasmesse a Swissmedic. La delega di tali obblighi al mandatario da parte del fabbricante deve essere concordata per scritto nel mandato.
 
@@ -756,7 +758,7 @@ Il fabbricante di un dispositivo messo a disposizione sul mercato in Svizzera de
 
 <sup>1</sup> La dispensazione di dispositivi è conforme alla destinazione d’uso e alle indicazioni del fabbricante.
 
-<sup>2</sup> I dispositivi destinati a test autodiagnostici possono essere dispensati, solo se il punto di consegna può garantire la consulenza specialistica e se sono soddisfatte le condizioni relative all’azienda. È fatto salvo l’articolo 13 della legge federale del 15 giugno 2018[^57] sugli esami genetici sull’essere umano.[^58]
+<sup>2</sup> I dispositivi destinati a test autodiagnostici possono essere dispensati, solo se il punto di consegna può garantire la consulenza specialistica e se sono soddisfatte le condizioni relative all’azienda. È fatto salvo l’articolo 13 della legge federale del 15 giugno 2018[^58] sugli esami genetici sull’essere umano.[^59]
 
 <sup>3</sup> La dispensazione al pubblico di dispositivi destinati a individuare malattie umane trasmissibili è vietata. Swissmedic può concedere deroghe nell’interesse della salute pubblica.
 
@@ -783,7 +785,7 @@ La manutenzione deve essere eseguita conformemente ai principi di un sistema di 
 - a. alle istruzioni del fabbricante;
 - b. al rischio del dispositivo e della sua utilizzazione.
 
-<sup>3</sup> Per i dispositivi con funzioni di misurazione possono essere previste procedure di controllo conformemente all’ordinanza del 15 febbraio 2006[^59] sugli strumenti di misurazione.
+<sup>3</sup> Per i dispositivi con funzioni di misurazione possono essere previste procedure di controllo conformemente all’ordinanza del 15 febbraio 2006[^60] sugli strumenti di misurazione.
 
 <sup>4</sup> Swissmedic può elaborare e pubblicare direttive sulle misure di manutenzione. Tali disposizioni valgono come stato della scienza e della tecnica.
 
@@ -799,7 +801,7 @@ La manutenzione deve essere eseguita conformemente ai principi di un sistema di 
 
 <sup>1</sup> Il controllo nel quadro della sorveglianza del mercato include i dispositivi messi a disposizione sul mercato, le procedure di valutazione della conformità, la sorveglianza sui dispositivi, l’impiego dei dispositivi e il rispetto degli obblighi da parte degli operatori economici. Il controllo include anche dispositivi messi a disposizione negli Stati contraenti da persone con sede in Svizzera, le relative procedure di valutazione della conformità e la sorveglianza sui dispositivi, nonché il rispetto degli obblighi da parte di tali persone.
 
-<sup>2</sup> Le attività di sorveglianza del mercato di Swissmedic e dei Cantoni sono rette dall’articolo 66 LATer e dagli articoli 88–90, 92 e 93 UE-IVDR[^60]. Sono esclusi gli articoli 92 paragrafo 3 e 93 paragrafi 3 e 4 UE-IVDR.
+<sup>2</sup> Le attività di sorveglianza del mercato di Swissmedic e dei Cantoni sono rette dall’articolo 66 LATer e dagli articoli 88–90, 92 e 93 UE-IVDR[^61]. Sono esclusi gli articoli 92 paragrafo 3 e 93 paragrafi 3 e 4 UE-IVDR.
 
 <sup>3</sup> I Cantoni elaborano piani annuali per le loro attività di sorveglianza del mercato di cui al capoverso 2. Trasmettono a Swissmedic una sintesi annuale dei risultati delle proprie attività di sorveglianza. Swissmedic può determinare il contenuto della sintesi e la forma in cui gli viene messa a disposizione.
 
@@ -866,13 +868,13 @@ Allo scopo di verificare la conformità dei dispositivi, le autorità competenti
 
 ###### Art. 72 Disposizione generale
 
-Al trattamento dei dati da parte di Swissmedic e dei terzi da esso incaricati sono applicabili per analogia le disposizioni del capitolo 10 dell’ODmed[^61], fatta eccezione per l’articolo 90 ODmed.
+Al trattamento dei dati da parte di Swissmedic e dei terzi da esso incaricati sono applicabili per analogia le disposizioni del capitolo 10 dell’ODmed[^62], fatta eccezione per l’articolo 90 ODmed.
 
 ###### Art. 73 Pubblicazioni di dati
 
 Swissmedic può pubblicare nel sistema d’informazione sui dispositivi medici segnatamente quanto segue:
 
-- a. i dati sui dispositivi conformemente all’allegato VI parte B UE-IVDR[^62];
+- a. i dati sui dispositivi conformemente all’allegato VI parte B UE-IVDR[^63];
 - b. le informazioni relative agli operatori economici e ai dispositivi di cui all’allegato VI parte A UE-IVDR;
 - c. le informazioni generali di cui all’articolo 31 paragrafo 7 UE-IVDR sulle proprie misure che disciplinano la valutazione, la designazione e la notifica degli organismi di valutazione della conformità e per la sorveglianza degli organismi designati, nonché sulle modifiche che hanno un impatto significativo su tali compiti;
 - d. le sintesi redatte secondo l’articolo 40 paragrafo 12 UE-IVDR del rapporto annuale sulle attività di sorveglianza e le valutazioni in loco;
@@ -898,7 +900,7 @@ Swissmedic informa sul proprio sito Internet sugli atti della Commissione europe
 
 ###### Art. 76 Armonizzazione dell’esecuzione
 
-Nell’esecuzione della presente ordinanza Swissmedic osserva gli atti d’esecuzione emanati dalla Commissione europea sulla base dell’UE-IVDR[^63].
+Nell’esecuzione della presente ordinanza Swissmedic osserva gli atti d’esecuzione emanati dalla Commissione europea sulla base dell’UE-IVDR[^64].
 
 ###### Art. 77 Collaborazione con la Commissione europea e con le autorità degli Stati contraenti
 
@@ -918,7 +920,7 @@ Nell’esecuzione della presente ordinanza Swissmedic osserva gli atti d’esecu
 
 ###### Art. 79 Laboratori di riferimento dell’UE in Svizzera
 
-<sup>1</sup> I laboratori che intendono operare come laboratori di riferimento dell’UE designati dalla Commissione europea secondo l’articolo 100 capoverso 1 UE-IVDR[^64] possono presentarne richiesta a Swissmedic.
+<sup>1</sup> I laboratori che intendono operare come laboratori di riferimento dell’UE designati dalla Commissione europea secondo l’articolo 100 capoverso 1 UE-IVDR[^65] possono presentarne richiesta a Swissmedic.
 
 <sup>2</sup>
 
@@ -936,40 +938,69 @@ Essi devono dimostrare a Swissmedic in particolare che:
 
 La modifica di altri atti normativi è disciplinata nell’allegato 5.
 
-###### Art. 81 Validità dei certificati rilasciati secondo il diritto anteriore
+###### Art. 81[^66] Validità dei certificati rilasciati secondo il diritto anteriore
 
-I certificati rilasciati secondo il diritto anteriore restano validi fino alla fine del periodo indicato sugli stessi, ma al più tardi fino al 26 maggio 2025.
+<sup>1</sup> I certificati rilasciati secondo il diritto anteriore prima del 25 maggio 2017 restano validi fino alla fine del periodo indicato sugli stessi, ma al più tardi fino al 26 maggio 2025.
+
+<sup>2</sup> I certificati rilasciati secondo il diritto anteriore a partire dal 25 maggio 2017, ancora validi al 26 maggio 2022 e successivamente non revocati, una volta trascorso il periodo indicato sugli stessi sono considerati validi fino al 31 dicembre 2027.
+
+<sup>3</sup>
+
+I certificati rilasciati secondo il diritto anteriore a partire dal 25 maggio 2017, ancora validi al 26 maggio 2022 e scaduti prima del 9 luglio 2024, sono considerati validi fino al 31 dicembre 2027 purché sia soddisfatta una delle seguenti condizioni:
+
+- a. prima della scadenza dei certificati, il fabbricante e un organismo designato ai sensi del capitolo 4 o un organismo notificato secondo l’UE-IVDR[^67] con sede in uno Stato UE o SEE hanno firmato un accordo scritto ai sensi dell’allegato VII punto 4.3 secondo comma UE-IVDR sulla valutazione della conformità dei dispositivi a cui si applicano i certificati scaduti o dei dispositivi destinati alla sostituzione di questi ultimi;
+- b. Swissmedic ha concesso una deroga alla pertinente procedura di valutazione della conformità ai sensi dell’articolo 18 capoverso 1 lettera a oppure un’autorità competente di uno Stato UE o SEE ha concesso una deroga alla pertinente procedura di valutazione della conformità ai sensi dell’articolo 54 paragrafo 1 UE-IVDR;
+- c. nel quadro dell’attività di sorveglianza del mercato ai sensi dell’articolo 66 capoverso 2 della presente ordinanza o dell’articolo 92 paragrafo 1 UE-IVDR, un’autorità competente ha chiesto al fabbricante di svolgere la pertinente procedura di valutazione della conformità.
 
 ###### Art. 82 Immissione in commercio di dispositivi secondo il diritto anteriore
 
 <sup>1</sup>
 
-A condizione che a partire dal 26 maggio 2022 continuino a corrispondere al diritto anteriore e che non ci siano cambiamenti significativi nella progettazione e nella destinazione d’uso del dispositivo in questione, i seguenti dispositivi possono essere immessi in commercio o messi in servizio fino alle date di seguito menzionate:
+I seguenti dispositivi possono essere immessi in commercio o messi in servizio fino alle date di seguito menzionate:
 
-- a. i dispositivi con un certificato valido secondo l’articolo 81: fino al 26 maggio 2025;
+- a. i dispositivi con un certificato valido secondo l’articolo 81: fino al 31 dicembre 2027;
 - b.
-  i dispositivi per i quali nell’ambito della procedura di valutazione della conformità non era richiesto secondo il diritto anteriore il coinvolgimento di un organismo designato, ma per i quali tuttavia tale coinvolgimento è richiesto secondo la presente ordinanza e che sono provvisti di una dichiarazione di conformità rilasciata prima del 26 maggio 2022 secondo il diritto anteriore:
-  - 1. i dispositivi della classe D: fino al 26 maggio 2025,
-  - 2. i dispositivi della classe C: fino al 26 maggio 2026,
-  - 3. i dispositivi della classe B: fino al 26 maggio 2027,
-  - 4. i dispositivi della classe A immessi in commercio in imballaggio sterile: fino al 26 maggio 2027.
+  i dispositivi per i quali nell’ambito della procedura di valutazione della conformità secondo il diritto anteriore non era richiesto il coinvolgimento di un organismo designato, che sono provvisti di una dichiarazione di conformità rilasciata prima del 26 maggio 2022 e per i quali tale coinvolgimento è richiesto ai sensi della presente ordinanza:
+  - 1. i dispositivi della classe D: fino al 31 dicembre 2027,
+  - 2. i dispositivi della classe C: fino al 31 dicembre 2028,
+  - 3. i dispositivi della classe B: fino al 31 dicembre 2029,
+  - 4. i dispositivi della classe A immessi in commercio in imballaggio sterile: fino al 31 dicembre 2029.[^68]
+
+<sup>1bis</sup>
+
+L’immissione in commercio o la messa in servizio di dispositivi di cui al capoverso 1 è ammessa purché siano soddisfatte le seguenti condizioni:
+
+- a. i dispositivi continuano a corrispondere al diritto anteriore;
+- b. non ci sono cambiamenti significativi nella progettazione e nella destinazione d’uso del dispositivo in questione;
+- c. i dispositivi non comportano rischi inaccettabili per la salute o la sicurezza di pazienti, utilizzatori o altre persone o per altri aspetti della tutela della salute pubblica;
+- d. il fabbricante ha istituito un sistema di gestione della qualità ai sensi dell’articolo 10 paragrafo 8 UE-IVDR[^69] al più tardi il 26 maggio 2025;
+- e.
+  il fabbricante o il mandatario ha presentato, entro le date di seguito menzionate, domanda formale secondo l’allegato VII punto 4.3 primo comma UE-IVDR a un organismo designato ai sensi del capitolo 4 o a un organismo notificato ai sensi dell’UE-IVDR con sede in uno Stato UE o SEE per la valutazione della conformità dei seguenti dispositivi o dei dispositivi destinati alla sostituzione dei seguenti dispositivi:
+  - 1. per i dispositivi di cui al capoverso 1 lettere a e b numero 1: fino al 26 maggio 2025,
+  - 2. per i dispositivi di cui al capoverso 1 lettera b numero 2: fino al 26 maggio 2026,
+  - 3. per i dispositivi di cui al capoverso 1 lettera b numeri 3 e 4: fino al 26 maggio 2027.
+- f.
+  Il fabbricante e l’organismo designato o notificato di cui alla lettera e hanno firmato un accordo scritto secondo l’allegato VII punto 4.3 secondo comma UE-IVDR entro le date di seguito menzionate:
+  - 1. per i dispositivi di cui al capoverso 1 lettere a e b numero 1: fino al 26 settembre 2025,
+  - 2. per i dispositivi di cui al capoverso 1 lettera b numero 2: fino al 26 settembre 2026,
+  - 3. per i dispositivi di cui al capoverso 1 lettera b numeri 3 e 4: fino al 26 settembre 2027.[^70]
 
 <sup>2</sup> Per la sorveglianza post-commercializzazione dei dispositivi di cui al capoverso 1, la sorveglianza del mercato che li concerne, la vigilanza, la registrazione di operatori economici e di questi dispositivi vigono le disposizioni della presente ordinanza.
 
-<sup>3</sup> I dispositivi legittimamente immessi in commercio prima del 26 maggio 2022 secondo il diritto anteriore e i dispositivi legittimamente immessi in commercio a partire dal 26 maggio 2022 conformemente al capoverso 1 possono continuare a essere messi a disposizione sul mercato o messi in servizio.[^65]
+<sup>3</sup> I dispositivi legittimamente immessi in commercio prima del 26 maggio 2022 secondo il diritto anteriore e i dispositivi legittimamente immessi in commercio a partire dal 26 maggio 2022 conformemente al capoverso 1 possono continuare a essere messi a disposizione sul mercato o messi in servizio.[^71]
 
-<sup>4</sup> ...[^66]
+<sup>4</sup> ...[^72]
 
 ###### Art. 83 Requisiti concernenti i dispositivi fabbricati e utilizzati in istituzioni sanitarie
 
 I requisiti secondo l’articolo 9 concernenti i dispositivi fabbricati e utilizzati in istituzioni sanitarie sono applicabili a partire dalle seguenti date:
 
-- a. i requisiti di cui all’articolo 5 paragrafo 5 lettere b, c ed e–i UE-IVDR[^67]: dal 26 maggio 2024;
-- b. i requisiti di cui all’articolo 5 paragrafo 5 lettera d UE-IVDR: dal 26 maggio 2028.
+- a. i requisiti di cui all’articolo 5 paragrafo 5 lettere b, c ed e–i UE-IVDR[^73]: dal 26 maggio 2024;
+- b.[^74] i requisiti di cui all’articolo 5 paragrafo 5 lettera d UE-IVDR: dal 31 dicembre 2030.
 
 ###### Art. 84 Deroghe per i dispositivi medico-diagnostici in vitro
 
-Le deroghe concesse da Swissmedic secondo gli articoli 9 capoverso 4 e 17 capoverso 3 ODmed[^68] nella versione del 1° agosto 2020[^69] continuano a rimanere valide.
+Le deroghe concesse da Swissmedic secondo gli articoli 9 capoverso 4 e 17 capoverso 3 ODmed[^75] nella versione del 1° agosto 2020[^76] continuano a rimanere valide.
 
 ###### Art. 85 Apposizione dell’UDI
 
@@ -987,29 +1018,33 @@ Se il fabbricante ha sede in uno Stato UE o SEE o ha designato un mandatario con
 - b. per i dispositivi delle classi B e C: entro il 31 marzo 2023;
 - c. per i dispositivi della classe A: entro il 31 luglio 2023.
 
-###### Art. 87 Apposizione delle informazioni sul mandatario
-
-Per i dispositivi che non sono destinati a test autodiagnostici e che sono stati immessi in commercio secondo il nuovo diritto, le informazioni stabilite nell’allegato I capo III punto 20.2 lettera d UE-IVDR[^70] sul mandatario di cui all’articolo 44 capoverso 1 della presente ordinanza possono essere apposte, fino al 31 marzo 2025, su un documento che accompagna il dispositivo.
+###### Art. 87[^77]
 
 ###### Art. 88 Registrazione da parte degli operatori economici
 
-Gli operatori economici che hanno immesso in commercio prima del 26 maggio 2022 dispositivi secondo l’articolo 22*a* ODmed[^71] nella versione del 26 novembre 2017[^72] devono eseguire le registrazioni di cui all’articolo 48 capoverso 1 entro il 26 novembre 2022.
+Gli operatori economici che hanno immesso in commercio prima del 26 maggio 2022 dispositivi secondo l’articolo 22*a* ODmed[^78] nella versione del 26 novembre 2017[^79] devono eseguire le registrazioni di cui all’articolo 48 capoverso 1 entro il 26 novembre 2022.
 
 ###### Art. 89 Organismi di valutazione della conformità
 
-<sup>1</sup> La designazione di organismo di valutazione della conformità secondo la sezione 4 dell’ODmed[^73] nella versione del 26 novembre 2017[^74] per i dispositivi medico-diagnostici in vitro non è più valida.
+<sup>1</sup> La designazione di organismo di valutazione della conformità secondo la sezione 4 dell’ODmed[^80] nella versione del 26 novembre 2017[^81] per i dispositivi medico-diagnostici in vitro non è più valida.
 
-<sup>2</sup> L’organismo di valutazione della conformità che ha rilasciato i certificati secondo il diritto anteriore continua a essere responsabile dell’appropriata sorveglianza dei dispositivi in questione. È soggetto alla sorveglianza di Swissmedic.
+<sup>2</sup> L’organismo di valutazione della conformità che ha rilasciato i certificati secondo il diritto anteriore e la cui designazione ai sensi del capoverso 1 non è più valida continua a essere responsabile dell’appropriata sorveglianza di tutti i requisiti vigenti per i dispositivi in questione, a meno che il fabbricante non abbia concordato la delega dei compiti di sorveglianza a un organismo designato ai sensi del capitolo 4 o a un organismo notificato ai sensi dell’UE-IVDR[^82] con sede in uno Stato UE o SEE.[^83]
 
-<sup>3</sup> La designazione di organismo di valutazione della conformità secondo la sezione 4*a* dell’ODmed nella versione del 26 novembre 2017[^75] per i dispositivi medico-diagnostici in vitro mantiene la propria validità.
+<sup>2bis</sup> L’organismo designato di cui all’articolo 82 capoverso 1<sup>bis</sup> lettera f è responsabile della sorveglianza dei dispositivi oggetto dell’accordo scritto a partire, al più tardi, dal 26 settembre 2025. Se l’accordo scritto concerne dispositivi destinati a sostituirne altri i cui certificati sono stati rilasciati secondo il diritto anteriore, la sorveglianza deve essere svolta in relazione ai dispositivi sostituiti.[^84]
 
-<sup>4</sup> Se la domanda di designazione di organismo di valutazione della conformità secondo la sezione 4*a* dell’ODmed nella versione del 26 novembre 2017[^76] è stata presentata prima del 26 maggio 2022, la designazione è rilasciata secondo il nuovo diritto.
+<sup>2ter</sup> Le disposizioni per la delega dei compiti di sorveglianza dall’organismo designato che ha rilasciato il certificato a un organismo designato secondo il capitolo 4 o a un organismo notificato secondo l’UE-IVDR con sede in uno Stato UE o SEE sono disciplinate in un accordo tra il fabbricante e l’organismo designato che assume i compiti di sorveglianza, e, ove possibile, l’organismo designato che ha rilasciato il certificato. L’organismo designato secondo il capitolo 4 non è responsabile delle attività di valutazione della conformità svolte dall’organismo designato che ha rilasciato il certificato. [^85]
+
+<sup>2quater</sup> L’organismo di valutazione della conformità la cui designazione ai sensi del capoverso 1 non è più valida e che continua a essere responsabile della sorveglianza secondo il capoverso 2 è soggetto alla sorveglianza di Swissmedic.[^86]
+
+<sup>3</sup> La designazione di organismo di valutazione della conformità secondo la sezione 4*a* dell’ODmed nella versione del 26 novembre 2017[^87] per i dispositivi medico-diagnostici in vitro mantiene la propria validità.
+
+<sup>4</sup> Se la domanda di designazione di organismo di valutazione della conformità secondo la sezione 4*a* dell’ODmed nella versione del 26 novembre 2017[^88] è stata presentata prima del 26 maggio 2022, la designazione è rilasciata secondo il nuovo diritto.
 
 ###### Art. 90 Notifica di dispositivi
 
-<sup>1</sup> Fino all’entrata in vigore dell’articolo 16 capoverso 5, ai fabbricanti con sede in Svizzera resta applicabile l’obbligo di notifica secondo l’articolo 6 capoversi 2 e 4 ODmed[^77] nella versione del 26 novembre 2017[^78].
+<sup>1</sup> Fino all’entrata in vigore dell’articolo 16 capoverso 5, ai fabbricanti con sede in Svizzera resta applicabile l’obbligo di notifica secondo l’articolo 6 capoversi 2 e 4 ODmed[^89] nella versione del 26 novembre 2017[^90].
 
-<sup>2</sup> ...[^79]
+<sup>2</sup> ...[^91]
 
 <sup>3</sup>
 
@@ -1031,7 +1066,7 @@ Allegato 1
 
 # Equivalenze terminologiche
 
-Le espressioni qui appresso dell’UE-IVDR[^80] hanno nella presente ordinanza gli equivalenti seguenti:
+Le espressioni qui appresso dell’UE-IVDR[^92] hanno nella presente ordinanza gli equivalenti seguenti:
 
 | EU | Schweiz |
 |---|---|
@@ -1095,7 +1130,7 @@ Allegato 2
 
 ## 1 Diritto UE
 
-Se nella presente ordinanza si rimanda a disposizioni dell’UE-IVDR[^81] che, a loro volta, rimandano alle seguenti normative UE, valgono le seguenti versioni:
+Se nella presente ordinanza si rimanda a disposizioni dell’UE-IVDR[^93] che, a loro volta, rimandano alle seguenti normative UE, valgono le seguenti versioni:
 
 - 1.1 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1962, GU L 400 del 12.11.2021, pag. 16.
 - 1.2 Regolamento (UE) n. 722/2012 della Commissione, dell’8 agosto 2012, relativo ai requisiti particolari per quanto riguarda i requisiti di cui alle direttive 90/385/CEE e 93/42/CEE del Consiglio per i dispositivi medici impiantabili attivi e i dispositivi medici fabbricati con tessuti d’origine animale, versione della GU L 212 del 9.8.2012, pag. 3.
@@ -1108,19 +1143,19 @@ Se nella presente ordinanza si rimanda a disposizioni dell’UE-IVDR che, a loro
 |---|---|
 | 1. Direttiva 2001/83/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali per uso umano, GU L 311 del 28.11.2001, pag. 67 | Legge del 15 dicembre 2000 sugli agenti terapeutici |
 | 2. Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio del 31 marzo 2004 che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag. 1 | Legge del 15 dicembre 2000 sugli agenti terapeutici |
-| 3. Direttiva 85/374/CEE del Consiglio del 25 luglio 1985 relativa al ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati Membri in materia di responsabilità per danno da prodotti difettosi, GU L 210 del 7.8.1985, pag. 29 | Legge federale del 18 giugno 1993[^82] sulla responsabilità per danno da prodotti |
-| 4. Direttiva 2014/30/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica (rifusione), GU L 96 del 29.3.2014, pag. 79 | Ordinanza del 25 novembre 2015[^83] sulla compatibilità elettromagnetica |
-| 5. Direttiva 2006/42/CE del Parlamento europeo e del Consiglio, del 17 maggio 2006, relativa alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006, pag. 24 | Ordinanza del 2 aprile 2008[^84] sulle macchine |
-| 6. Regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, sulla normazione europea, che modifica le direttive 89/686/CEE e 93/15/CEE del Consiglio nonché le direttive 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE del Parlamento europeo e del Consiglio e che abroga la decisione 87/95/CEE del Consiglio e la decisione n. 1673/2006/CE del Parlamento europeo e del Consiglio, GU L 316 del 14.11.2012, pag. 12 | Legge del 15 dicembre 2000 sugli agenti terapeutici e legge federale del 6 ottobre 1995[^85] sugli ostacoli tecnici al commercio |
-| 7. Regolamento (CE) n. 45/2001 del Parlamento europeo e del Consiglio, del 18 dicembre 2000, concernente la tutela delle persone fisiche in relazione al trattamento dei dati personali da parte delle istituzioni e degli organismi comunitari, nonché la libera circolazione di tali dati, GU L 8 del 12.1.2001, pag. 1 | Legge federale del 25 settembre 2020[^86] sulla protezione dei dati |
-| 8. Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93, GU L 218 del 13.8.2008, pag. 30 | Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e legge federale del 12 giugno 2009[^87] sulla sicurezza dei prodotti |
-| 9. Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1 | Legge del 15 dicembre 2000[^88] sui prodotti chimici |
-| 10. Direttiva 80/181/CEE del Consiglio, del 20 dicembre 1979, per il ravvicinamento delle legislazioni degli Stati Membri relative alle unità di misura che abroga la direttiva 71/354/CEE, GU L 39 del 15.2.1980, pag. 40 | Legge federale del 17 giugno 2011[^89] sulla metrologia |
-| 11. Direttiva 2013/59/Euratom del Consiglio, del 5 dicembre 2013, che stabilisce norme fondamentali di sicurezza relative alla protezione contro i pericoli derivanti dall’esposizione alle radiazioni ionizzanti, e che abroga le direttive 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom e 2003/122/Euratom, GU L 13 del 17.1.2014, pag. 1 | Legge federale del 22 marzo 1991[^90] sulla radioprotezione |
-| 12. Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati Membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17 | Ordinanza del 17 ottobre 2001[^91] relativa ai dispositivi medici |
+| 3. Direttiva 85/374/CEE del Consiglio del 25 luglio 1985 relativa al ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati Membri in materia di responsabilità per danno da prodotti difettosi, GU L 210 del 7.8.1985, pag. 29 | Legge federale del 18 giugno 1993[^94] sulla responsabilità per danno da prodotti |
+| 4. Direttiva 2014/30/UE del Parlamento europeo e del Consiglio, del 26 febbraio 2014, concernente l’armonizzazione delle legislazioni degli Stati membri relative alla compatibilità elettromagnetica (rifusione), GU L 96 del 29.3.2014, pag. 79 | Ordinanza del 25 novembre 2015[^95] sulla compatibilità elettromagnetica |
+| 5. Direttiva 2006/42/CE del Parlamento europeo e del Consiglio, del 17 maggio 2006, relativa alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006, pag. 24 | Ordinanza del 2 aprile 2008[^96] sulle macchine |
+| 6. Regolamento (UE) n. 1025/2012 del Parlamento europeo e del Consiglio, del 25 ottobre 2012, sulla normazione europea, che modifica le direttive 89/686/CEE e 93/15/CEE del Consiglio nonché le direttive 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE del Parlamento europeo e del Consiglio e che abroga la decisione 87/95/CEE del Consiglio e la decisione n. 1673/2006/CE del Parlamento europeo e del Consiglio, GU L 316 del 14.11.2012, pag. 12 | Legge del 15 dicembre 2000 sugli agenti terapeutici e legge federale del 6 ottobre 1995[^97] sugli ostacoli tecnici al commercio |
+| 7. Regolamento (CE) n. 45/2001 del Parlamento europeo e del Consiglio, del 18 dicembre 2000, concernente la tutela delle persone fisiche in relazione al trattamento dei dati personali da parte delle istituzioni e degli organismi comunitari, nonché la libera circolazione di tali dati, GU L 8 del 12.1.2001, pag. 1 | Legge federale del 25 settembre 2020[^98] sulla protezione dei dati |
+| 8. Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93, GU L 218 del 13.8.2008, pag. 30 | Legge federale del 6 ottobre 1995 sugli ostacoli tecnici al commercio e legge federale del 12 giugno 2009[^99] sulla sicurezza dei prodotti |
+| 9. Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1 | Legge del 15 dicembre 2000[^100] sui prodotti chimici |
+| 10. Direttiva 80/181/CEE del Consiglio, del 20 dicembre 1979, per il ravvicinamento delle legislazioni degli Stati Membri relative alle unità di misura che abroga la direttiva 71/354/CEE, GU L 39 del 15.2.1980, pag. 40 | Legge federale del 17 giugno 2011[^101] sulla metrologia |
+| 11. Direttiva 2013/59/Euratom del Consiglio, del 5 dicembre 2013, che stabilisce norme fondamentali di sicurezza relative alla protezione contro i pericoli derivanti dall’esposizione alle radiazioni ionizzanti, e che abroga le direttive 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom e 2003/122/Euratom, GU L 13 del 17.1.2014, pag. 1 | Legge federale del 22 marzo 1991[^102] sulla radioprotezione |
+| 12. Direttiva 90/385/CEE del Consiglio, del 20 giugno 1990, per il ravvicinamento delle legislazioni degli Stati Membri relative ai dispositivi medici impiantabili attivi, GU L 189 del 20.7.1990, pag. 17 | Ordinanza del 17 ottobre 2001[^103] relativa ai dispositivi medici |
 | 13. Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1 | Ordinanza del 17 ottobre 2001 relativa ai dispositivi medici |
 | 14. Direttiva 98/79/CE del Parlamento europeo e del Consiglio, del 27 ottobre 1998, relativa ai dispositivi medico-diagnostici in vitro, GU L 331 del 7.12.1998, pag. 1 | Ordinanza del 17 ottobre 2001 relativa ai dispositivi medici |
-| 15. Regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medici, che modifica la direttiva 2001/83/CE, il regolamento (CE) n. 178/2002 e il regolamento (CE) n. 1223/2009 e che abroga le direttive 90/385/CEE e 93/42/CEE del Consiglio; GU L 117 del 5.5.2017, pag. 1. | Ordinanza del 1° luglio 2020[^92] relativa ai dispositivi medici |
+| 15. Regolamento (UE) 2017/745 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medici, che modifica la direttiva 2001/83/CE, il regolamento (CE) n. 178/2002 e il regolamento (CE) n. 1223/2009 e che abroga le direttive 90/385/CEE e 93/42/CEE del Consiglio; GU L 117 del 5.5.2017, pag. 1. | Ordinanza del 1° luglio 2020[^104] relativa ai dispositivi medici |
 
 Allegato 3
 
@@ -1128,7 +1163,7 @@ Allegato 3
 
 # Atti della Commissione europea direttamente applicabili secondo l’UE-IVDR
 
-Nell’applicazione della presente ordinanza gli atti emanati sulla base delle disposizioni dell’UE-IVDR<sup>[^93]</sup> sotto elencate sono direttamente applicabili in Svizzera nella rispettiva versione vincolante per gli Stati membri dell’UE:
+Nell’applicazione della presente ordinanza gli atti emanati sulla base delle disposizioni dell’UE-IVDR<sup>[^105]</sup> sotto elencate sono direttamente applicabili in Svizzera nella rispettiva versione vincolante per gli Stati membri dell’UE:
 
 | Oggetto | Atto della Commissione europea in virtù dell’UE-IVDR |
 |---|---|
@@ -1161,7 +1196,7 @@ Allegato 5
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^94]
+...[^106]
 
 [^1]: RS 812.21
 [^2]: RS 734.0
@@ -1171,8 +1206,8 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^6]: RS 946.51
 [^7]: RS 812.213
 [^8]: RS 812.213
-[^9]: Nuovo testo giusta l’all. n. 2 dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
-[^10]: Regolamento (UE) 2017/746 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medico-diagnostici in vitro e che abroga la direttiva 98/79/CE e la decisione 2010/227/UE della Commissione, GU L 117 del 5.5.2017, pag. 176; modificato da ultimo dal regolamento (UE) 2023/607, GU L 80 del 20.3.2023, pag. 24.
+[^9]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
+[^10]: Regolamento (UE) 2017/746 del Parlamento europeo e del Consiglio, del 5 aprile 2017, relativo ai dispositivi medico-diagnostici in vitro e che abroga la direttiva 98/79/CE e la decisione 2010/227UE della Commissione, GU L 117 del 5.5.2017, pag. 176; modificato da ultimo dal regolamento (UE) 2024/1860, GU L, 2024/1860, del 9.7.2024.
 [^11]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^12]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^13]: RS 812.211
@@ -1185,27 +1220,27 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^20]: Regolamento (CE) n. 765/2008 del Parlamento europeo e del Consiglio, del 9 luglio 2008, che pone norme in materia di accreditamento e vigilanza del mercato per quanto riguarda la commercializzazione dei prodotti e che abroga il regolamento (CEE) n. 339/93, versione secondo la GU L 218 del 13.8.2008, pag. 30.
 [^21]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^22]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^23]: Acronimo di «Unique Device Identification».
-[^24]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^25]: Cfr. allegato 3.
-[^26]: Entra in vigore in un secondo tempo (art. 91 cpv. 2).
-[^27]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^23]: Introdotto dalla cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
+[^24]: Acronimo di «Unique Device Identification».
+[^25]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^26]: Cfr. allegato 3.
+[^27]: Entra in vigore in un secondo tempo (art. 91 cpv. 2).
 [^28]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^29]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^30]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^31]: Cfr. allegato 3.
-[^32]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^31]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^32]: Cfr. allegato 3.
 [^33]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^34]: Cfr. allegato 3.
-[^35]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^34]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^35]: Cfr. allegato 3.
 [^36]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^37]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^38]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^39]: Cfr. allegato 3.
-[^40]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^39]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^40]: Cfr. allegato 3.
 [^41]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^42]: Cfr. allegato 3.
-[^43]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^42]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^43]: Cfr. allegato 3.
 [^44]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^45]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^46]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
@@ -1216,44 +1251,56 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^51]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^52]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^53]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^54]: Cfr. allegato 3.
-[^55]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^54]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^55]: Cfr. allegato 3.
 [^56]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^57]: RS 810.12
-[^58]: Nuovo testo giusta l’all. n. 2 dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
-[^59]: RS 941.210
-[^60]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^61]: RS 812.213
-[^62]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^57]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^58]: RS 810.12
+[^59]: Nuovo testo giusta l’all. n. 2 dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^60]: RS 941.210
+[^61]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^62]: RS 812.213
 [^63]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^64]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^65]: Nuovo testo giusta l’all. n. 2 dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
-[^66]: Abrogato dall’all. n. 2 dell’O del 29 set. 2023, con effetto dal 1° nov. 2023 (RU 2023 576).
+[^65]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^66]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
 [^67]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^68]: RS 812.213
-[^69]: RU 2001 3487; 2020 2975
-[^70]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^71]: RS 812.213
-[^72]: RU 2017 5935
-[^73]: RS 812.213
-[^74]: RU 2001 3487; 2010 1215; 2015 999; 2017 5935
-[^75]: RU 2017 5935
-[^76]: RU 2017 5935
-[^77]: RS 812.213
-[^78]: RU 2001 3487; 2017 5935
-[^79]: Entra in vigore in un secondo tempo (art. 91 cpv. 2).
-[^80]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^81]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^82]: RS 221.112.944
-[^83]: RS 734.5
-[^84]: RS 819.14
-[^85]: RS 946.51
-[^86]: RS 235.1
-[^87]: RS 930.11
-[^88]: RS 813.1
-[^89]: RS 941.20
-[^90]: RS 814.50
-[^91]: RU 2001 3487;2004 4037; 2008 4377; 2010 1215, 2749; 2015 999; 2017 5935; 2019 999; 2020 2975
-[^92]: RS 812.213
+[^68]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
+[^69]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^70]: Introdotto dalla cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
+[^71]: Nuovo testo giusta l’all. n. 2 dell’O del 29 set. 2023, in vigore dal 1° nov. 2023 (RU 2023 576).
+[^72]: Abrogato dall’all. n. 2 dell’O del 29 set. 2023, con effetto dal 1° nov. 2023 (RU 2023 576).
+[^73]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^74]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
+[^75]: RS 812.213
+[^76]: RU 2001 3487; 2020 2975
+[^77]: Abrogato dalla cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), con effetto dal 1° gen. 2025 (RU 2024 741).
+[^78]: RS 812.213
+[^79]: RU 2017 5935
+[^80]: RS 812.213
+[^81]: RU 2001 3487; 2010 1215; 2015 999; 2017 5935
+[^82]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^83]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
+[^84]: Introdotto dalla cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
+[^85]: Introdotto dalla cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
+[^86]: Introdotto dalla cifra I dell’O del 20 nov. 2024 (Adeguamento delle disposizioni transitorie e apposizione di informazioni sul mandatario), in vigore dal 1° gen. 2025 (RU 2024 741).
+[^87]: RU 2017 5935
+[^88]: RU 2017 5935
+[^89]: RS 812.213
+[^90]: RU 2001 3487; 2017 5935
+[^91]: Entra in vigore in un secondo tempo (art. 91 cpv. 2).
+[^92]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
 [^93]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
-[^94]: Le mod. possono essere consultate alla RU 2022 291.
+[^94]: RS 221.112.944
+[^95]: RS 734.5
+[^96]: RS 819.14
+[^97]: RS 946.51
+[^98]: RS 235.1
+[^99]: RS 930.11
+[^100]: RS 813.1
+[^101]: RS 941.20
+[^102]: RS 814.50
+[^103]: RU 2001 3487;2004 4037; 2008 4377; 2010 1215, 2749; 2015 999; 2017 5935; 2019 999; 2020 2975
+[^104]: RS 812.213
+[^105]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. e.
+[^106]: Le mod. possono essere consultate alla RU 2022 291.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/291"
 title: "Ordonnance du 4 mai 2022 sur les dispositifs médicaux de diagnostic in vitro (ODiv)"
 short: "ODiv"
 lang: "fr"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20231101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-291-20231101-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/291/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2022-291-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur les dispositifs médicaux de diagnostic in vitro
 
 (ODiv)
 
-du 4 mai 2022 (État le 1<sup>er</sup> novembre 2023)
+du 4 mai 2022 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -81,7 +81,7 @@ On entend par:
 - b. *mise sur le marché:* la première mise à disposition sur le marché suisse d’un dispositif, autre qu’un dispositif faisant l’objet d’une étude des performances;
 - c. *mise en service:* le stade auquel un dispositif prêt à être utilisé, autre qu’un dispositif faisant l’objet d’une étude des performances, est mis à la disposition des utilisateurs finaux pour être utilisé pour la première fois sur le marché suisse conformément à sa destination;
 - d. *maintenance**:* des mesures telles que l’entretien, les mises à jour logicielles, les inspections, les réparations, la préparation à la première utilisation et les retraitements en vue de réutiliser, de maintenir ou de rétablir le bon fonctionnement d’un dispositif;
-- e.[^9] *fabricant*: toute personne physique ou morale qui fabrique ou remet à neuf un dispositif ou le fait concevoir, fabriquer ou remettre à neuf et qui le commercialise sous son nom ou sous sa marque, sous réserve des précisions et exceptions énoncées à l’art. 16, par. 1 et 2, du règlement (UE) 2017/746 (RDIV-UE)[^10];
+- e.[^9] *fabricant:*toute personne physique ou morale qui fabrique ou remet à neuf un dispositif ou le fait concevoir, fabriquer ou remettre à neuf et qui le commercialise sous son nom ou sous sa marque, sous réserve des précisions et exceptions énoncées à l’art. 16, par. 1 et 2, du règlement (UE) 2017/746 sur les dispositifs médicaux de diagnostic in vitro (RDIV-UE)[^10];
 - f. *mandataire**:* toute personne physique ou morale établie en Suisse recevant le mandat écrit d’un fabricant sis à l’étranger pour agir pour le compte du fabricant aux fins de l’accomplissement de tâches déterminées liées aux obligations incombant à ce dernier en vertu de la présente ordonnance;
 - g. *importateur**:*toute personne physique ou morale établie en Suisse qui met sur le marché suisse un dispositif provenant de l’étranger;
 - h. *distributeur:* toute personne physique ou morale faisant partie de la chaîne d’approvisionnement, autre que le fabricant ou l’importateur, qui met un dispositif à disposition sur le marché suisse, jusqu’au stade de sa mise en service;
@@ -222,17 +222,19 @@ L’information relative au dispositif peut être rédigée dans moins de trois 
 
 <sup>8</sup> Les informations fournies conformément à l’annexe I, chapitre III, RDIV-UE, avec les dispositifs d’autodiagnostic ou les dispositifs de diagnostic près du patient doivent être facilement compréhensibles et rédigées dans les trois langues officielles.
 
+<sup>9</sup> Pour les dispositifs qui ne sont pas destinés à l’autodiagnostic et qui ne sont pas mis sur le marché conformément aux art. 81 et 82, les informations relatives au mandataire définies à l’annexe I, chapitre III, section 20.2, let. d, RDIV-UE peuvent être apposées sur un document accompagnant le dispositif.[^23]
+
 ###### Art. 16 Identification univoque des dispositifs
 
-<sup>1</sup> Le fabricant attribue au dispositif et à tous les niveaux d’emballage supérieurs un identifiant unique du dispositif (IUD[^23]) avant de le mettre sur le marché.
+<sup>1</sup> Le fabricant attribue au dispositif et à tous les niveaux d’emballage supérieurs un identifiant unique du dispositif (IUD[^24]) avant de le mettre sur le marché.
 
 <sup>2</sup> Il appose l’IUD sur l’étiquette du dispositif et sur tous les niveaux d’emballage supérieurs. Les conteneurs de transport ne sont pas considérés comme des niveaux d’emballage supérieurs.
 
-<sup>3</sup> Il gère une liste de tous les IUD qu’il a attribués. Cette liste fait partie de la documentation technique visée dans l’annexe II RDIV-UE[^24]. Elle doit être tenue à jour.
+<sup>3</sup> Il gère une liste de tous les IUD qu’il a attribués. Cette liste fait partie de la documentation technique visée dans l’annexe II RDIV-UE[^25]. Elle doit être tenue à jour.
 
-<sup>4</sup> Les obligations et modalités découlant de l’identification et de l’enregistrement des dispositifs sont régies par les art. 24 et 26 et par l’annexe VI RDIV-UE, compte tenu des amendements apportés à ladite annexe par la Commission européenne au moyen de ses actes délégués[^25].
+<sup>4</sup> Les obligations et modalités découlant de l’identification et de l’enregistrement des dispositifs sont régies par les art. 24 et 26 et par l’annexe VI RDIV-UE, compte tenu des amendements apportés à ladite annexe par la Commission européenne au moyen de ses actes délégués[^26].
 
-<sup>5</sup> …[^26]
+<sup>5</sup> …[^27]
 
 # Chapitre 3 Évaluation de la conformité, certificat et déclaration
 
@@ -246,7 +248,7 @@ L’information relative au dispositif peut être rédigée dans moins de trois 
 
 <sup>3</sup> Tout fabricant sis en Suisse qui met en service en Suisse ou dans un État contractant un dispositif n’ayant pas été mis sur le marché, à l’exception des dispositifs visés à l’art. 9, doit, avant la mise en service, évaluer la conformité du dispositif selon les procédures d’évaluation de la conformité applicables. Il doit pouvoir prouver qu’une telle évaluation de la conformité a été effectuée et que le dispositif est conforme.
 
-<sup>4</sup> La preuve du respect des exigences générales en matière de sécurité et de performances comprend également une évaluation des performances conformément à l’art. 56 RDIV-UE[^27].
+<sup>4</sup> La preuve du respect des exigences générales en matière de sécurité et de performances comprend également une évaluation des performances conformément à l’art. 56 RDIV-UE[^28].
 
 ###### Art. 18 Exceptions et dérogations
 
@@ -271,7 +273,7 @@ Certains dispositifs, à l’exception des dispositifs d’autodiagnostic, pour 
 
 ###### Art. 19 Procédure
 
-La procédure d’évaluation de la conformité est régie par l’art. 48 ainsi que par les annexes IX à XI RDIV-UE[^28].
+La procédure d’évaluation de la conformité est régie par l’art. 48 ainsi que par les annexes IX à XI RDIV-UE[^29].
 
 ###### Art. 20 Recours à un organisme désigné
 
@@ -283,17 +285,17 @@ La procédure d’évaluation de la conformité est régie par l’art. 48 ainsi
 
 <sup>4</sup> Si le fabricant retire sa demande d’évaluation de la conformité avant que l’organisme désigné soit parvenu à une décision, l’organisme en informe Swissmedic et les autres organismes désignés.
 
-<sup>5</sup> En cas de changement volontaire d’organisme désigné, les exigences de l’art. 53 RDIV-UE[^29] sont applicables.
+<sup>5</sup> En cas de changement volontaire d’organisme désigné, les exigences de l’art. 53 RDIV-UE[^30] sont applicables.
 
 ## Section 2 Certificat de conformité
 
 ###### Art. 21 Établissement et contenu
 
-<sup>1</sup> Les organismes désignés établissent les certificats de conformité sur la base des annexes IX à XI RDIV-UE[^30] (certificats).
+<sup>1</sup> Les organismes désignés établissent les certificats de conformité sur la base des annexes IX à XI RDIV-UE[^31] (certificats).
 
 <sup>2</sup> Les certificats doivent être rédigés dans une des trois langues officielles ou en anglais.
 
-<sup>3</sup> Ils doivent contenir au moins les éléments énoncés dans l’annexe XII RDIV-UE, compte tenu des amendements apportés par la Commission européenne au moyen d’actes délégués[^31].
+<sup>3</sup> Ils doivent contenir au moins les éléments énoncés dans l’annexe XII RDIV-UE, compte tenu des amendements apportés par la Commission européenne au moyen d’actes délégués[^32].
 
 <sup>4</sup>
 
@@ -329,7 +331,7 @@ L’organisme désigné notifie à Swissmedic et aux autres organismes désigné
 - c. les données concernant les certificats refusés;
 - d. les données concernant des certificats assortis de restrictions.
 
-<sup>2</sup> Les notifications relatives aux certificats établis pour des dispositifs de la classe D, à l’exception des demandes qui visent à compléter ou à renouveler des certificats, doivent comporter les documents énumérés à l’art. 50, par. 1, RDIV-UE[^32].
+<sup>2</sup> Les notifications relatives aux certificats établis pour des dispositifs de la classe D, à l’exception des demandes qui visent à compléter ou à renouveler des certificats, doivent comporter les documents énumérés à l’art. 50, par. 1, RDIV-UE[^33].
 
 ## Section 3 Déclaration de conformité
 
@@ -337,7 +339,7 @@ L’organisme désigné notifie à Swissmedic et aux autres organismes désigné
 
 <sup>1</sup> Lorsque la conformité avec les exigences de la présente ordonnance est démontrée à l’issue de la procédure d’évaluation de la conformité applicable, le fabricant de dispositifs autres que des dispositifs faisant l’objet d’une étude des performances établit une déclaration de conformité. Il tient cette déclaration à jour.
 
-<sup>2</sup> La déclaration de conformité contient les données prévues dans l’annexe IV RDIV-UE[^33], compte tenu des amendements apportés par la Commission européenne au moyen d’actes délégués[^34]. Elle est rédigée ou traduite dans une des trois langues officielles ou en anglais.
+<sup>2</sup> La déclaration de conformité contient les données prévues dans l’annexe IV RDIV-UE[^34], compte tenu des amendements apportés par la Commission européenne au moyen d’actes délégués[^35]. Elle est rédigée ou traduite dans une des trois langues officielles ou en anglais.
 
 <sup>3</sup> Lorsque, en ce qui concerne des aspects ne relevant pas de la présente ordonnance, d’autres législations imposent aussi une déclaration de conformité du fabricant attestant que les exigences de ces législations ont été respectées, une seule déclaration de conformité est établie.
 
@@ -349,7 +351,7 @@ L’organisme désigné notifie à Swissmedic et aux autres organismes désigné
 
 ###### Art. 26 Conditions et demande
 
-<sup>1</sup> Swissmedic désigne uniquement les organismes d’évaluation de la conformité sis en Suisse qui ont été soumis à une procédure d’évaluation conformément à l’art. 27 et qui remplissent les conditions énoncées dans l’annexe VII RDIV-UE[^35].
+<sup>1</sup> Swissmedic désigne uniquement les organismes d’évaluation de la conformité sis en Suisse qui ont été soumis à une procédure d’évaluation conformément à l’art. 27 et qui remplissent les conditions énoncées dans l’annexe VII RDIV-UE[^36].
 
 <sup>2</sup>
 
@@ -394,7 +396,7 @@ Ce rapport comprend les éléments suivants:
 
 <sup>1</sup> Les organismes désignés qui sous-traitent une partie de leurs tâches ou les délèguent à des filiales assument l’entière responsabilité des tâches réalisées en leur nom par les sous-traitants ou les filiales.
 
-<sup>2</sup> Ils veillent à ce que le sous-traitant ou la filiale remplisse les conditions énoncées dans l’annexe VII RDIV-UE[^36].
+<sup>2</sup> Ils veillent à ce que le sous-traitant ou la filiale remplisse les conditions énoncées dans l’annexe VII RDIV-UE[^37].
 
 <sup>3</sup> Ils informent Swissmedic de toute sous-traitance ou délégation au sens de l’al. 1. Ils doivent pouvoir prouver à Swissmedic que le sous-traitant ou la filiale est apte à accomplir les tâches transférées.
 
@@ -406,7 +408,7 @@ Ce rapport comprend les éléments suivants:
 
 <sup>1</sup> Les organismes désignés ainsi que leurs filiales et sous-traitants ont, en tout temps, l’obligation de tenir à la disposition de Swissmedic toutes les données nécessaires pour l’évaluation, la désignation, la surveillance et la réévaluation, y compris les documents nécessaires à l’évaluation des qualifications des sous-traitants et des filiales. Les données doivent être tenues à jour.
 
-<sup>2</sup> Les organismes désignés déclarent à Swissmedic dans un délai de 15 jours tout changement ayant des conséquences sur le respect des conditions énoncées dans l’annexe VII RDIV-UE[^37] ou sur la capacité à effectuer les évaluations de la conformité.
+<sup>2</sup> Les organismes désignés déclarent à Swissmedic dans un délai de 15 jours tout changement ayant des conséquences sur le respect des conditions énoncées dans l’annexe VII RDIV-UE[^38] ou sur la capacité à effectuer les évaluations de la conformité.
 
 ###### Art. 32 Tarifs
 
@@ -483,9 +485,9 @@ Lorsque Swissmedic révoque la désignation d’un organisme désigné, les cert
 
 ###### Art. 38
 
-<sup>1</sup> Swissmedic surveille les organismes désignés ainsi que leurs filiales et sous-traitants et procède à des réévaluations. Pour la surveillance et la réévaluation des organismes désignés ainsi que pour l’examen de leurs évaluations, il se fonde sur les conditions et les procédures définies aux art. 40 et 41 RDIV-UE[^38].
+<sup>1</sup> Swissmedic surveille les organismes désignés ainsi que leurs filiales et sous-traitants et procède à des réévaluations. Pour la surveillance et la réévaluation des organismes désignés ainsi que pour l’examen de leurs évaluations, il se fonde sur les conditions et les procédures définies aux art. 40 et 41 RDIV-UE[^39].
 
-<sup>2</sup> Il vérifie, 3 ans après la désignation d’un organisme désigné, puis tous les 4 ans lors d’une réévaluation complète, que l’organisme désigné remplit toujours les conditions énoncées à l’art. 32, par. 1, et dans l’annexe VII RDIV-UE. Une modification des fréquences par la Commission européenne au moyen de ses actes délégués[^39] est réservée.
+<sup>2</sup> Il vérifie, 3 ans après la désignation d’un organisme désigné, puis tous les 4 ans lors d’une réévaluation complète, que l’organisme désigné remplit toujours les conditions énoncées à l’art. 32, par. 1, et dans l’annexe VII RDIV-UE. Une modification des fréquences par la Commission européenne au moyen de ses actes délégués[^40] est réservée.
 
 <sup>3</sup> Swissmedic examine au moins une fois par an dans le cadre d’une évaluation sur place si les organismes désignés et, le cas échéant, leurs filiales et sous-traitants respectent les conditions et les obligations énoncées dans l’annexe VII RDIV-UE.
 
@@ -506,11 +508,11 @@ Lorsque Swissmedic révoque la désignation d’un organisme désigné, les cert
 
 <sup>2</sup> Ils apposent le marquage de conformité sur leurs dispositifs.
 
-<sup>3</sup> Ils effectuent une évaluation des performances conformément à l’art. 56 et à l’annexe XIII RDIV-UE[^40]. Ils tiennent à jour l’évaluation des performances en fonction des résultats du suivi des performances après commercialisation.
+<sup>3</sup> Ils effectuent une évaluation des performances conformément à l’art. 56 et à l’annexe XIII RDIV-UE[^41]. Ils tiennent à jour l’évaluation des performances en fonction des résultats du suivi des performances après commercialisation.
 
 ###### Art. 40 Documentation technique
 
-<sup>1</sup> Le fabricant doit indiquer dans la documentation technique les données visées dans les annexes II et III RDIV-UE[^41], compte tenu des amendements apportés par la Commission européenne au moyen de ses actes délégués[^42].
+<sup>1</sup> Le fabricant doit indiquer dans la documentation technique les données visées dans les annexes II et III RDIV-UE[^42], compte tenu des amendements apportés par la Commission européenne au moyen de ses actes délégués[^43].
 
 <sup>2</sup> À la demande de l’autorité compétente, il fournit soit la documentation technique complète, soit un résumé de cette documentation.
 
@@ -526,7 +528,7 @@ Les fabricants tiennent à la disposition de l’autorité compétente, pendant 
 
 <sup>1</sup> Les fabricants doivent disposer au sein de leur organisation d’au moins une personne chargée de veiller au respect des prescriptions et possédant l’expertise requise dans le domaine des dispositifs médicaux de diagnostic in vitro.
 
-<sup>2</sup> Les preuves attestant l’expertise de la personne chargée de veiller au respect des prescriptions, la responsabilité de la personne concernée ainsi que les exceptions et les autres modalités sont régies par l’art. 15 RDIV-UE[^43].
+<sup>2</sup> Les preuves attestant l’expertise de la personne chargée de veiller au respect des prescriptions, la responsabilité de la personne concernée ainsi que les exceptions et les autres modalités sont régies par l’art. 15 RDIV-UE[^44].
 
 <sup>3</sup> La suppléance de la personne chargée de veiller au respect des prescriptions doit être assurée. Si plusieurs personnes sont conjointement responsables du respect des prescriptions, leurs domaines de responsabilité respectifs doivent être précisés par écrit.
 
@@ -534,7 +536,7 @@ Les fabricants tiennent à la disposition de l’autorité compétente, pendant 
 
 ###### Art. 43 Autres obligations
 
-Les autres obligations des fabricants, en particulier concernant les exigences relatives au système de gestion de la qualité ou au système de gestion des risques, sont régies par l’art. 10 RDIV-UE[^44].
+Les autres obligations des fabricants, en particulier concernant les exigences relatives au système de gestion de la qualité ou au système de gestion des risques, sont régies par l’art. 10 RDIV-UE[^45].
 
 ## Section 2 Mandataire
 
@@ -544,7 +546,7 @@ Les autres obligations des fabricants, en particulier concernant les exigences r
 
 <sup>2</sup> Le mandataire se charge des formalités de la mise sur le marché du dispositif et des questions de sécurité qui y sont liées.
 
-<sup>3</sup> Ses droits et ses obligations, de même que l’étendue de son mandat, sont régis par l’art. 11 RDIV-UE[^45].
+<sup>3</sup> Ses droits et ses obligations, de même que l’étendue de son mandat, sont régis par l’art. 11 RDIV-UE[^46].
 
 <sup>4</sup> Le fabricant et le mandataire peuvent convenir contractuellement qu’au lieu que le mandataire conserve une copie de la documentation technique, le fabricant transmette directement, sur demande, la documentation à Swissmedic. Le mandataire doit s’assurer que la remise à Swissmedic ait lieu dans les sept jours.
 
@@ -576,7 +578,7 @@ Les importateurs ne mettent sur le marché que des dispositifs conformes à la p
 
 <sup>4</sup>
 
-Les autres obligations auxquelles est soumis l’importateur avant et après la mise sur le marché d’un dispositif sont régies par les art. 13 et 16, par. 3 et 4, RDIV-UE[^46]. L’importateur doit respecter en particulier les obligations suivantes:
+Les autres obligations auxquelles est soumis l’importateur avant et après la mise sur le marché d’un dispositif sont régies par les art. 13 et 16, par. 3 et 4, RDIV-UE[^47]. L’importateur doit respecter en particulier les obligations suivantes:
 
 - a. obligations concernant le stockage, le transport et le système de gestion de la qualité;
 - b. obligation de collaborer avec le fabricant, le mandataire, l’organisme désigné et les autorités compétentes;
@@ -602,7 +604,7 @@ Lorsqu’il met un dispositif à disposition sur le marché, le distributeur agi
 
 <sup>4</sup>
 
-Les autres obligations auxquelles est soumis le distributeur avant et après la mise à disposition sur le marché d’un dispositif sont régies par les art. 14 et 16, par. 3 et 4, RDIV-UE[^47]. Le distributeur doit respecter en particulier les obligations suivantes:
+Les autres obligations auxquelles est soumis le distributeur avant et après la mise à disposition sur le marché d’un dispositif sont régies par les art. 14 et 16, par. 3 et 4, RDIV-UE[^48]. Le distributeur doit respecter en particulier les obligations suivantes:
 
 - a. obligations concernant le stockage, le transport et le système de gestion de la qualité;
 - b. obligation de collaborer avec le fabricant, le mandataire, l’importateur et les autorités compétentes;
@@ -612,7 +614,7 @@ Les autres obligations auxquelles est soumis le distributeur avant et après la 
 
 ###### Art. 48
 
-<sup>1</sup> Les fabricants ou leurs mandataires et les importateurs enregistrent auprès de Swissmedic, dans les trois mois à compter de la première fois qu’ils ont mis un dispositif sur le marché, les données requises par l’annexe VI, partie A, section 1, RDIV-UE[^48].
+<sup>1</sup> Les fabricants ou leurs mandataires et les importateurs enregistrent auprès de Swissmedic, dans les trois mois à compter de la première fois qu’ils ont mis un dispositif sur le marché, les données requises par l’annexe VI, partie A, section 1, RDIV-UE[^49].
 
 <sup>2</sup> En cas de modification des données, l’opérateur économique concerné doit en faire part à Swissmedic dans un délai d’une semaine.
 
@@ -630,7 +632,7 @@ Les autres obligations auxquelles est soumis le distributeur avant et après la 
 
 <sup>2</sup> Le système de surveillance après commercialisation permet de collecter, d’enregistrer et d’analyser, d’une manière active et systématique, des données pertinentes sur la qualité, les performances et la sécurité d’un dispositif pendant toute sa durée de vie, de tirer les conclusions qui s’imposent et de définir, appliquer et surveiller toute mesure préventive ou corrective.
 
-<sup>3</sup> Les modalités du système de surveillance après commercialisation, notamment les mesures, mises à jour et adaptations de la documentation technique qui en découlent, sont régies par l’art. 78, par. 3, RDIV-UE[^49].
+<sup>3</sup> Les modalités du système de surveillance après commercialisation, notamment les mesures, mises à jour et adaptations de la documentation technique qui en découlent, sont régies par l’art. 78, par. 3, RDIV-UE[^50].
 
 ###### Art. 50 Incidents et mesures
 
@@ -640,7 +642,7 @@ Les autres obligations auxquelles est soumis le distributeur avant et après la 
 
 ###### Art. 51 Plan de surveillance après commercialisation
 
-Le plan de surveillance après commercialisation doit satisfaire aux exigences énoncées dans l’annexe III, section 1, RDIV-UE[^50]. Il fait partie de la documentation technique au sens de l’annexe II RDIV-UE.
+Le plan de surveillance après commercialisation doit satisfaire aux exigences énoncées dans l’annexe III, section 1, RDIV-UE[^51]. Il fait partie de la documentation technique au sens de l’annexe II RDIV-UE.
 
 ###### Art. 52 Rapport
 
@@ -653,7 +655,7 @@ Le rapport contient:
 - a. la synthèse des résultats et des conclusions de l’analyse des données collectées conformément au plan visé à l’art. 51;
 - b. la description des éventuelles mesures préventives ou correctives prises, justifications incluses.
 
-<sup>3</sup> Il fait partie de la documentation technique sur la surveillance après commercialisation définie dans l’annexe III RDIV-UE[^51].
+<sup>3</sup> Il fait partie de la documentation technique sur la surveillance après commercialisation définie dans l’annexe III RDIV-UE[^52].
 
 <sup>4</sup> Le fabricant met le rapport à jour selon les besoins et, sur demande, le met à la disposition de l’organisme désigné et de l’autorité compétente.
 
@@ -685,7 +687,7 @@ Les éléments suivants restent consignés dans le rapport de sécurité pendant
 - e. les caractéristiques des personnes visées à la let. d;
 - f. la fréquence d’utilisation du dispositif, dans la mesure du possible.
 
-<sup>3</sup> Le rapport de sécurité fait partie de la documentation technique définie dans les annexes II et III RDIV-UE[^52].
+<sup>3</sup> Le rapport de sécurité fait partie de la documentation technique définie dans les annexes II et III RDIV-UE[^53].
 
 ###### Art. 55 Examen
 
@@ -703,7 +705,7 @@ Les éléments suivants restent consignés dans le rapport de sécurité pendant
 
 <sup>2</sup> Ce résumé doit être rédigé de manière à être compréhensible pour l’utilisateur auquel le dispositif est destiné et, le cas échéant, pour le patient.
 
-<sup>3</sup> Le contenu minimum du résumé est fixé à l’art. 29, par. 2, RDIV-UE[^53].
+<sup>3</sup> Le contenu minimum du résumé est fixé à l’art. 29, par. 2, RDIV-UE[^54].
 
 <sup>4</sup> Le projet de résumé accompagné de la documentation doit être fourni à l’organisme désigné intervenant dans l’évaluation de la conformité pour validation.
 
@@ -721,7 +723,7 @@ Les éléments suivants restent consignés dans le rapport de sécurité pendant
 
 ###### Art. 58 Saisie de l’IUD
 
-Les opérateurs économiques et les établissements de santé saisissent et conservent, de préférence par des moyens électroniques, l’IUD des dispositifs qu’ils ont fournis ou qui leur ont été fournis. La liste de ces dispositifs, catégories ou groupes de dispositifs est fixée par la Commission européenne au moyen d’actes d’exécution[^54] en vertu de l’art. 24, par. 11, let. a, RDIV-UE[^55].
+Les opérateurs économiques et les établissements de santé saisissent et conservent, de préférence par des moyens électroniques, l’IUD des dispositifs qu’ils ont fournis ou qui leur ont été fournis. La liste de ces dispositifs, catégories ou groupes de dispositifs est fixée par la Commission européenne au moyen d’actes d’exécution[^55] en vertu de l’art. 24, par. 11, let. a, RDIV-UE[^56].
 
 ## Section 5 Vigilance
 
@@ -734,7 +736,7 @@ Le fabricant d’un dispositif mis à disposition sur le marché en Suisse est t
 - a. les incidents graves survenus en Suisse en rapport avec le dispositif concerné dès qu’il en a connaissance;
 - b. les mesures correctives de sécurité mises en place en Suisse.
 
-<sup>2</sup> Les exceptions, les modalités, la transmission de rapports de synthèse périodiques, le rapport de tendances et l’analyse des incidents graves et des mesures correctives de sécurité sont régis par les art. 24, par. 5, et 82 à 84 RDIV-UE[^56].
+<sup>2</sup> Les exceptions, les modalités, la transmission de rapports de synthèse périodiques, le rapport de tendances et l’analyse des incidents graves et des mesures correctives de sécurité sont régis par les art. 24, par. 5, et 82 à 84 RDIV-UE[^57].
 
 <sup>3</sup> Si un mandataire est requis conformément à l’art. 44, celui-ci est responsable des déclarations prévues l’al. 1. En outre, le mandataire soumet à Swissmedic, sans y être sollicité, les rapports de tendances visés à l’al. 2 concernant les incidents survenant en Suisse et à l’étranger. Les rapports définitifs prévus à l’art. 84, par. 5 RDIV-UE doivent être communiqués à Swissmedic. Le transfert de ces obligations du fabricant au mandataire doit être convenu par écrit dans le mandat.
 
@@ -756,7 +758,7 @@ Le fabricant d’un dispositif mis à disposition sur le marché en Suisse est t
 
 <sup>1</sup> Les dispositifs sont remis conformément à la destination prévue et aux indications fournies par le fabricant.
 
-<sup>2</sup> Les dispositifs d’autodiagnostic ne peuvent être remis que si le point de remise est à même de garantir un conseil spécialisé et qu’il satisfait aux exigences relatives à l’exploitation. L’art. 13 de la loi fédérale du 15 juin 2018 sur l’analyse génétique humaine[^57] est réservé.[^58]
+<sup>2</sup> Les dispositifs d’autodiagnostic ne peuvent être remis que si le point de remise est à même de garantir un conseil spécialisé et qu’il satisfait aux exigences relatives à l’exploitation. L’art. 13 de la loi fédérale du 15 juin 2018 sur l’analyse génétique humaine[^58] est réservé.[^59]
 
 <sup>3</sup> La remise au public de dispositifs destinés à détecter des maladies humaines transmissibles est interdite. Swissmedic peut accorder des dérogations dans l’intérêt de la santé publique.
 
@@ -783,7 +785,7 @@ La maintenance doit obéir aux principes d’un système de gestion de la qualit
 - a. sur les instructions du fabricant;
 - b. sur les risques inhérents au dispositif et à son utilisation.
 
-<sup>3</sup> Pour les dispositifs avec fonction de mesure, des procédures de contrôle telles que définies dans l’ordonnance du 15 février 2006 sur les instruments de mesure[^59] peuvent être prévues.
+<sup>3</sup> Pour les dispositifs avec fonction de mesure, des procédures de contrôle telles que définies dans l’ordonnance du 15 février 2006 sur les instruments de mesure[^60] peuvent être prévues.
 
 <sup>4</sup> Swissmedic peut formuler et publier des directives concernant la maintenance. Ces directives sont réputées refléter l’état de la science et de la technique.
 
@@ -799,7 +801,7 @@ La maintenance doit obéir aux principes d’un système de gestion de la qualit
 
 <sup>1</sup> Le contrôle s’inscrivant dans le cadre de la surveillance du marché comprend les dispositifs mis à disposition sur le marché, les procédures d’évaluation de la conformité, l’observation des dispositifs, les opérations en rapport avec les dispositifs et le respect des obligations des opérateurs économiques. Il porte également sur les dispositifs qui sont mis à disposition dans un État contractant par toute personne ayant son siège en Suisse, sur la procédure d’évaluation de la conformité et l’observation desdits dispositifs ainsi que sur le respect des obligations auxquelles cette personne est soumise.
 
-<sup>2</sup> Les activités de surveillance du marché de Swissmedic et des cantons sont régies par l’art. 66 LPTh et par les art. 88 à 90, 92 et 93 RDIV-UE[^60]. Les art. 92, par. 3, et 93, par. 3 et 4, RDIV-UE, sont exceptés.
+<sup>2</sup> Les activités de surveillance du marché de Swissmedic et des cantons sont régies par l’art. 66 LPTh et par les art. 88 à 90, 92 et 93 RDIV-UE[^61]. Les art. 92, par. 3, et 93, par. 3 et 4, RDIV-UE, sont exceptés.
 
 <sup>3</sup> Les cantons élaborent des plans annuels pour les activités de surveillance du marché qui leur incombent au sens de l’al. 2. Ils transmettent à Swissmedic un résumé annuel présentant les résultats de cette surveillance. Swissmedic peut décider de la teneur de ce résumé et de la forme dans laquelle il doit être remis.
 
@@ -844,6 +846,8 @@ Les cantons sont responsables de la surveillance:
 
 ###### Art. 70 Attributions
 
+<sup>1</sup>
+
 Afin de vérifier la conformité des dispositifs, les autorités chargées de la surveillance au sens de l’art. 69 peuvent, gratuitement:
 
 - a. exiger les preuves et les informations nécessaires;
@@ -864,13 +868,13 @@ Afin de vérifier la conformité des dispositifs, les autorités chargées de la
 
 ###### Art. 72 Disposition générale
 
-Les dispositions du chapitre 10 ODim[^61], à l’exception de l’art. 90, s’appliquent par analogie au traitement des données par Swissmedic et les tiers qu’il mandate.
+Les dispositions du chapitre 10 ODim[^62], à l’exception de l’art. 90, s’appliquent par analogie au traitement des données par Swissmedic et les tiers qu’il mandate.
 
 ###### Art. 73 Publication des données
 
 Swissmedic peut notamment publier les données suivantes dans le système d’information sur les dispositifs médicaux:
 
-- a. données relatives aux dispositifs visées à l’annexe VI, partie B, RDIV-UE[^62];
+- a. données relatives aux dispositifs visées à l’annexe VI, partie B, RDIV-UE[^63];
 - b. informations relatives aux opérateurs économiques et aux dispositifs visés à l’annexe VI, partie A, RDIV-UE;
 - c. informations générales visées à l’art. 31, par. 7, RDIV-UE, concernant ses mesures régissant l’évaluation, la désignation et la notification des organismes d’évaluation de la conformité et concernant la surveillance des organismes désignés, ainsi que les modifications ayant un effet important sur ces tâches;
 - d. résumés du rapport annuel, établis conformément à l’art. 40, par. 12, RDIV-UE, concernant les activités de surveillance et les évaluations sur place;
@@ -896,7 +900,7 @@ Swissmedic publie sur son site Internet des informations sur les actes de la Com
 
 ###### Art. 76 Harmonisation de l’exécution
 
-Lorsqu’il exécute la présente ordonnance, Swissmedic tient compte des actes d’exécution édictés par la Commission européenne en vertu du RDIV-UE[^63].
+Lorsqu’il exécute la présente ordonnance, Swissmedic tient compte des actes d’exécution édictés par la Commission européenne en vertu du RDIV-UE[^64].
 
 ###### Art. 77 Collaboration avec la Commission européenne et les autorités des États contractants
 
@@ -916,7 +920,7 @@ Lorsqu’il exécute la présente ordonnance, Swissmedic tient compte des actes 
 
 ###### Art. 79 Laboratoires de référence de l’UE en Suisse
 
-<sup>1</sup> Les laboratoires qui veulent exercer des activités à titre de laboratoires de référence de l’UE désignés par la Commission européenne au sens de l’art. 100, par. 1, RDIV-UE[^64] peuvent en faire la demande auprès de Swissmedic.
+<sup>1</sup> Les laboratoires qui veulent exercer des activités à titre de laboratoires de référence de l’UE désignés par la Commission européenne au sens de l’art. 100, par. 1, RDIV-UE[^65] peuvent en faire la demande auprès de Swissmedic.
 
 <sup>2</sup>
 
@@ -934,40 +938,69 @@ Ils doivent notamment prouver à Swissmedic:
 
 La modification d’autres actes est réglée dans l’annexe 5.
 
-###### Art. 81 Validité des certificats établis sous l’ancien droit
+###### Art. 81[^66] Validité des certificats établis sous l’ancien droit
 
-Les certificats établis en vertu de l’ancien droit restent valables jusqu’à l’échéance indiquée dans le document, mais au plus tard jusqu’au 26 mai 2025.
+<sup>1</sup> Les certificats établis avant le 25 mai 2017 en vertu de l’ancien droit restent valables jusqu’à l’échéance indiquée dans le document, mais au plus tard jusqu’au 26 mai 2025.
+
+<sup>2</sup> Les certificats établis depuis le 25 mai 2017 en vertu de l’ancien droit qui étaient valables le 26 mai 2022 et qui n’ont pas été révoqués par la suite sont réputés valables au-delà de l’échéance indiquée dans le document, jusqu’au 31 décembre 2027.
+
+<sup>3</sup>
+
+Les certificats établis depuis le 25 mai 2017 en vertu de l’ancien droit, valables le 26 mai 2022 et échus avant le 9 juillet 2024 sont réputés valables jusqu’au 31 décembre 2027 si l’une des conditions suivantes est remplie:
+
+- a. avant l’échéance des certificats, le fabricant et un organisme désigné satisfaisant aux exigences du chapitre 4 ou un organisme notifié satisfaisant aux exigences du RDIV-UE[^67] sis dans un État de l’UE ou de l’EEE ont conclu un accord écrit régi par l’annexe VII, section 4.3, al. 2, RDIV-UE et portant sur l’évaluation de la conformité des dispositifs auxquels s’appliquent les certificats arrivés à échéance ou des dispositifs destinés à remplacer ces dispositifs;
+- b. Swissmedic a accordé une dérogation à la procédure d’évaluation de la conformité en vertu de l’art. 18, al. 1, let. a ou une autorité compétente d’un État de l’UE ou de l’EEE a accordé une dérogation à la procédure d’évaluation de la conformité en vertu de l’art. 54, par. 1, RDIV-UE;
+- c. l’autorité compétente a, dans l’exercice de ses activités de surveillance du marché régies par l’art. 66, al. 2, de la présente ordonnance ou par l’art. 92, par. 1, RDIV-UE, enjoint au fabricant de réaliser la procédure d’évaluation de la conformité applicable.
 
 ###### Art. 82 Mise sur le marché de dispositifs relevant de l’ancien droit
 
 <sup>1</sup>
 
-Les dispositifs suivants peuvent être mis sur le marché ou mis en service jusqu’aux dates ci-après à condition qu’ils soient toujours conformes à l’ancien droit à compter du 26 mai 2022 et que leur conception ou leur destination n’ait pas fait l’objet de modifications essentielles:
+Les dispositifs suivants peuvent être mis sur le marché ou mis en service jusqu’à la date indiquée:
 
-- a. les dispositifs possédant un certificat valable au sens de l’art. 81, jusqu’au 26 mai 2025;
+- a. les dispositifs possédant un certificat valable au sens de l’art. 81, jusqu’au 31 décembre 2027;
 - b.
-  les dispositifs dont la conformité pouvait, en vertu de l’ancien droit, être évaluée sans l’intervention d’un organisme désigné, mais pour lesquels la présente ordonnance requiert une telle intervention, et qui font l’objet d’une déclaration de conformité établie avant le 26 mai 2022 en vertu de l’ancien droit:
-  - 1. dispositifs de classe D, jusqu’au 26 mai 2025,
-  - 2. dispositifs de classe C, jusqu’au 26 mai 2026,
-  - 3. dispositifs de classe B, jusqu’au 26 mai 2027,
-  - 4. dispositifs de classe A mis sur le marché à l’état stérile, jusqu’au 26 mai 2027.
+  les dispositifs dont la conformité pouvait, en vertu de l’ancien droit, être évaluée sans l’intervention d’un organisme désigné, pour lesquels une déclaration de conformité a été établie avant le 26 mai 2022 et pour lesquels la procédure d’évaluation de la conformité requiert, en vertu de la présente ordonnance, l’intervention d’un organisme désigné:
+  - 1. dispositifs de classe D, jusqu’au 31 décembre 2027,
+  - 2. dispositifs de classe C, jusqu’au 31 décembre 2028,
+  - 3. dispositifs de classe B, jusqu’au 31 décembre 2029,
+  - 4. dispositifs de classe A mis sur le marché à l’état stérile, jusqu’au 31 décembre 2029.[^68]
+
+<sup>1bis</sup>
+
+La mise sur le marché ou la mise en service des dispositifs visés à l’al. 1 n’est admise que si les conditions suivantes sont remplies:
+
+- a. ils sont toujours conformes à l’ancien droit;
+- b. leur conception et leur destination n’ont pas fait l’objet de modifications essentielles;
+- c. ils ne présentent pas un risque inacceptable pour la santé ou la sécurité des patients, des utilisateurs ou d’autres personnes ou pour d’autres aspects liés à la protection de la santé publique;
+- d. le fabricant a mis en place au plus tard le 26 mai 2025 un système de gestion de la qualité conforme à l’art. 10, al. 8, RDIV-UE[^69];
+- e.
+  le fabricant ou le mandataire a, au plus tard à la date indiquée, déposé auprès d’un organisme désigné satisfaisant aux exigences du chapitre 4 ou d’un organisme notifié satisfaisant aux exigences du RDIV-UE et sis dans un État de l’UE ou de l’EEE une demande formelle régie par l’annexe VII, section 4.3, al. 1, RDIV-UE et portant sur l’évaluation de la conformité des dispositifs suivants ou des dispositifs destinés à les remplacer:
+  - 1. pour les dispositifs visés à l’al. 1, let. a et b, ch. 1, jusqu’au 26 mai 2025,
+  - 2. pour les dispositifs visés à l’al. 1, let. b, ch. 2, jusqu’au 26 mai 2026,
+  - 3. pour les dispositifs visés à l’al. 1, let. b, ch. 3 et 4, jusqu’au 26 mai 2027;
+- f.
+  le fabricant et l’organisme désigné ou notifié visé à la let. e ont signé au plus tard à la date indiquée un accord écrit régi par l’annexe VII, section 4.3, al. 2, RDIV-UE:
+  - 1. pour les dispositifs visés à l’al. 1, let. a et b, ch. 1, jusqu’au 26 septembre 2025,
+  - 2. pour les dispositifs visés à l’al. 1, let. b, ch. 2, jusqu’au 26 septembre 2026, et
+  - 3. pour les dispositifs visés à l’al. 1, let. b, ch. 3 et 4, jusqu’au 26 septembre 2027.[^70]
 
 <sup>2</sup> Les dispositions de la présente ordonnance s’appliquent à la surveillance après commercialisation des dispositifs visés à l’al. 1, à la surveillance du marché, à la vigilance ainsi qu’à l’enregistrement des opérateurs économiques et de ces dispositifs.
 
-<sup>3</sup> Les dispositifs mis légalement sur le marché avant le 26 mai 2022 en vertu de l’ancien droit et les dispositifs mis légalement sur le marché à compter du 26 mai 2022 conformément à l’al. 1 peuvent continuer à être mis à disposition sur le marché ou mis en service.[^65]
+<sup>3</sup> Les dispositifs mis légalement sur le marché avant le 26 mai 2022 en vertu de l’ancien droit et les dispositifs mis légalement sur le marché à compter du 26 mai 2022 conformément à l’al. 1 peuvent continuer à être mis à disposition sur le marché ou mis en service.[^71]
 
-<sup>4</sup> …[^66]
+<sup>4</sup> …[^72]
 
 ###### Art. 83 Exigences relatives aux dispositifs fabriqués et utilisés dans des établissements de santé
 
 Les exigences de l’art. 9 pour les dispositifs fabriqués et utilisés dans des établissements de santé sont applicables à partir des dates suivantes:
 
-- a. exigences visées à l’art. 5, par. 5, let. b, c et e à i, RDIV-UE[^67], à partir du 26 mai 2024;
-- b. exigences visées à l’art. 5, par. 5, let. d, RDIV-UE, à partir du 26 mai 2028.
+- a. exigences visées à l’art. 5, par. 5, let. b, c et e à i, RDIV-UE[^73], à partir du 26 mai 2024;
+- b.[^74] exigences visées à l’art. 5, par. 5, let. d, RDIV-UE, à partir du 31 décembre 2030.
 
 ###### Art. 84 Dérogations pour les dispositifs médicaux de diagnostic in vitro
 
-Les dérogations accordées par Swissmedic en vertu des art. 9, al. 4, et 17, al. 3, ODim[^68] dans sa version du 1<sup>er</sup> août 2020[^69] restent valables.
+Les dérogations accordées par Swissmedic en vertu des art. 9, al. 4, et 17, al. 3, ODim[^75] dans sa version du 1<sup>er</sup> août 2020[^76] restent valables.
 
 ###### Art. 85 Apposition de l’IUD
 
@@ -985,29 +1018,33 @@ Si le fabricant a son siège dans un État de l’UE ou de l’EEE ou s’il a m
 - b. pour les dispositifs des classes B et C, jusqu’au 31 mars 2023;
 - c. pour les dispositifs de classe A, jusqu’au 31 juillet 2023.
 
-###### Art. 87 Apposition des informations relatives au mandataire
-
-Pour les dispositifs qui ne sont pas destinés à l’autodiagnostic et qui sont mis sur le marché conformément au nouveau droit, les informations relatives au mandataire au sens de l’art. 44, al. 1 de la présente ordonnance et définies dans l’annexe I, chapitre III, section 20.2, let. d, RDIV-UE[^70] peuvent jusqu’au 31 mars 2025 être apposées sur un document accompagnant le dispositif.
+###### Art. 87[^77]
 
 ###### Art. 88 Enregistrement des opérateurs économiques
 
-Les opérateurs économiques qui ont mis sur le marché des dispositifs avant le 26 mai 2022 conformément à l’art. 22*a* ODim[^71] dans sa version du 26 novembre 2017[^72] sont tenus de procéder aux enregistrements prévus à l’art. 48, al. 1, jusqu’au 26 novembre 2022.
+Les opérateurs économiques qui ont mis sur le marché des dispositifs avant le 26 mai 2022 conformément à l’art. 22*a* ODim[^78] dans sa version du 26 novembre 2017[^79] sont tenus de procéder aux enregistrements prévus à l’art. 48, al. 1, jusqu’au 26 novembre 2022.
 
 ###### Art. 89 Organismes d’évaluation de la conformité
 
-<sup>1</sup> Les désignations octroyées aux organismes d’évaluation de la conformité en vertu de la section 4 ODim[^73] dans sa version du 26 novembre 2017[^74] pour les dispositifs médicaux de diagnostic in vitro perdent leur validité.
+<sup>1</sup> Les désignations octroyées aux organismes d’évaluation de la conformité en vertu de la section 4 ODim[^80] dans sa version du 26 novembre 2017[^81] pour les dispositifs médicaux de diagnostic in vitro perdent leur validité.
 
-<sup>2</sup> L’organisme d’évaluation de la conformité qui a établi les certificats en vertu de l’ancien droit reste responsable de la surveillance appropriée de ces dispositifs. Il est soumis à la surveillance de Swissmedic.
+<sup>2</sup> L’organisme d’évaluation de la conformité dont la désignation a perdu sa validité en vertu de l’al. 1 et qui a établi les certificats en vertu de l’ancien droit continue d’être responsable de la surveillance appropriée en ce qui concerne l’ensemble des exigences applicables relatives aux dispositifs qu’il a certifiés, sauf si le fabricant a convenu avec un organisme désigné satisfaisant aux exigences du chap. 4 ou avec un organisme notifié satisfaisant aux exigences du RDIV-UE[^82] que ce dernier se chargera de cette surveillance.[^83]
 
-<sup>3</sup> Les désignations octroyées aux organismes d’évaluation de la conformité en vertu de la section 4*a* ODim dans sa version du 26 novembre 2017[^75] pour les dispositifs médicaux de diagnostic in vitro conservent leur validité.
+<sup>2bis</sup> L’organe désigné visé à l’art. 82, al. 1<sup>bis</sup>, let. f, est responsable au plus tard à partir du 26 septembre 2025 de la surveillance des dispositifs au sujet desquels a été conclu l’accord écrit. Si l’accord écrit porte sur des dispositifs destinés à remplacer des dispositifs pour lesquels des certificats ont été établis selon l’ancien droit, la surveillance porte sur les dispositifs remplacés.[^84]
 
-<sup>4</sup> Les demandes de désignation comme organisme d’évaluation de la conformité déposées avant le 26 mai 2022 en vertu de la section 4*a* ODim dans sa version du 26 novembre 2017[^76] sont traitées conformément au nouveau droit.
+<sup>2ter</sup> Les dispositions à prendre pour passer de l’organisme désigné qui a établi le certificat à un organisme désigné satisfaisant aux exigences du chap. 4 ou à un organisme notifié satisfaisant aux exigences du RDIV-UE sis dans un État de l’UE ou de l’EEE sont réglées dans un accord écrit conclu entre le fabricant et l’organisme qui reprend la surveillance ainsi que, si possible, l’organisme désigné qui a établi le certificat. L’organisme désigné satisfaisant aux exigences du chap. 4 n’est pas responsable des activités d’évaluation de la conformité réalisées par l’organisme désigné qui a établi le certificat.[^85]
+
+<sup>2quater</sup> L’organisme d’évaluation de la conformité dont la désignation n’est plus valable en vertu de l’al. 1 et qui reste responsable de la surveillance en vertu de l’al. 2 est soumis à la surveillance de Swissmedic.[^86]
+
+<sup>3</sup> Les désignations octroyées aux organismes d’évaluation de la conformité en vertu de la section 4*a* ODim dans sa version du 26 novembre 2017[^87] pour les dispositifs médicaux de diagnostic in vitro conservent leur validité.
+
+<sup>4</sup> Les demandes de désignation comme organisme d’évaluation de la conformité déposées avant le 26 mai 2022 en vertu de la section 4*a* ODim dans sa version du 26 novembre 2017[^88] sont traitées conformément au nouveau droit.
 
 ###### Art. 90 Déclaration de dispositifs
 
-<sup>1</sup> Les obligations de déclaration pour les fabricants sis en Suisse visées à l’art. 6, al. 2 et 4, ODim[^77] dans sa version du 26 novembre 2017[^78] restent applicables jusqu’à l’entrée en vigueur de l’art. 16, al. 5.
+<sup>1</sup> Les obligations de déclaration pour les fabricants sis en Suisse visées à l’art. 6, al. 2 et 4, ODim[^89] dans sa version du 26 novembre 2017[^90] restent applicables jusqu’à l’entrée en vigueur de l’art. 16, al. 5.
 
-<sup>2</sup> …[^79]
+<sup>2</sup> …[^91]
 
 <sup>3</sup>
 
@@ -1029,7 +1066,7 @@ Annexe 1
 
 # Correspondances terminologiques
 
-Les expressions suivantes utilisées dans le RDIV-UE[^80] ont les équivalents ci-après dans la présente ordonnance:
+Les expressions suivantes utilisées dans le RDIV-UE[^92] ont les équivalents ci-après dans la présente ordonnance:
 
 | Union européenne | Suisse |
 |---|---|
@@ -1093,7 +1130,7 @@ Annexe 2
 
 ## 1 Droit européen
 
-Dans la présente ordonnance, lorsqu’il est fait référence à des dispositions du RDIV-UE[^81] renvoyant elles-mêmes à l’un des règlements suivants de l’UE, la version ci-après s’applique:
+Dans la présente ordonnance, lorsqu’il est fait référence à des dispositions du RDIV-UE[^93] renvoyant elles-mêmes à l’un des règlements suivants de l’UE, la version ci-après s’applique:
 
 - 1.1 Règlement (CE) n<sup>o</sup> 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le règlement (CE) n<sup>o</sup> 1907/2006, JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2021/1962, JO L 400 du 12.11.2021, p. 16.
 - 1.2 Règlement (EU) n<sup>o</sup> 722/2012 de la Commission du 8 août 2012 relatif aux prescriptions particulières en ce qui concerne les exigences prévues aux directives 90/385/CEE et 93/42/CEE du Conseil pour les dispositifs médicaux implantables actifs et les dispositifs médicaux fabriqués à partir de tissus d’origine animale, version du JO L 212 du 9.8.2012, p. 3.
@@ -1106,19 +1143,19 @@ Dans la présente ordonnance, lorsqu’il est fait référence à des dispositio
 |---|---|
 | 1. Directive 2001/83/CE du Parlement européen et du Conseil du 6 novembre 2001 instituant un code communautaire relatif aux médicaments à usage humain, JO L 311 du 28.11.2001, p. 67 | Loi du 15 décembre 2000 sur les produits thérapeutiques |
 | 2. Règlement (CE) n<sup>o</sup> 726/2004 du Parlement européen et du Conseil du 31 mars 2004 établissant des procédures communautaires pour l’autorisation et la surveillance en ce qui concerne les médicaments à usage humain et à usage vétérinaire, et instituant une Agence européenne des médicaments, JO L 136 du 30.4.2004, p. 1 | Loi du 15 décembre 2000 sur les produits thérapeutiques |
-| 3. Directive 85/374/CEE du Conseil du 25 juillet 1985 relative au rapprochement des dispositions législatives, réglementaires et administratives des États membres en matière de responsabilité du fait des produits défectueux, JO L 210 du 7.8.1985, p. 29 | Loi fédérale du 18 juin 1993 sur la responsabilité du fait des produits[^82] |
-| 4. Directive 2014/30/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des États membres concernant la compatibilité électromagnétique, JO L 96 du 29.3.2014, p.79 | Ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^83] |
-| 5. Directive 2006/42/CE du Parlement européen et du Conseil du 17 mai 2006 relative aux machines et modifiant la directive 95/16/CE, JO L 157 du 9.6.2006, p. 24 | Ordonnance du 2 avril 2008 sur la sécurité des machines[^84] |
-| 6. Règlement (UE) n<sup>o</sup> 1025/2012 du Parlement européen et du Conseil du 25 octobre 2012 relatif à la normalisation européenne, modifiant les directives 89/686/CEE et 93/15/CEE du Conseil ainsi que les directives 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE et 2009/105/CE du Parlement européen et du Conseil et abrogeant la décision 87/95/CEE du Conseil et la décision n<sup>o</sup> 1673/2006/CE du Parlement européen et du Conseil, JO L 316 du 14.11.2012, p. 12 | Loi du 15 décembre 2000 sur les produits thérapeutiques et loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^85] |
-| 7. Règlement (CE) n<sup>o</sup> 45/2001 du Parlement européen et du Conseil du 18 décembre 2000 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les institutions et organes communautaires et à la libre circulation de ces données, JO L 8 du 12.1.2001, p. 1 | Loi fédérale du 25 septembre 2020 sur la protection des données[^86] |
-| 8. Règlement (CE) n<sup>o</sup> 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) n<sup>o</sup> 339/93 du Conseil, JO L 218 du 13.8.2008, p. 30 | Loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce et loi fédérale du 12 juin 2009 sur la sécurité des produits[^87] |
-| 9. Règlement (CE) n<sup>o</sup> 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) n<sup>o</sup> 793/93 du Conseil et le règlement (CE) n<sup>o</sup> 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1 | Loi du 15 décembre 2000 sur les produits chimiques[^88] |
-| 10. Directive 80/181/CEE du Conseil, du 20 décembre 1979, concernant le rapprochement des législations des États membres relatives aux unités de mesure et abrogeant la directive 71/354/CEE, JO L 39 du 15.2.1980, p. 40 | Loi fédérale du 17 juin 2011 sur la métrologie[^89] |
-| 11. Directive 2013/59/Euratom du Conseil du 5 décembre 2013 fixant les normes de base relatives à la protection sanitaire contre les dangers résultant de l’exposition aux rayonnements ionisants et abrogeant les directives 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom et 2003/122/Euratom, JO L 13 du 17.1.2014, p. 1 | Loi du 22 mars 1991 sur la radioprotection[^90] |
-| 12. Directive 90/385/CEE du Conseil, du 20 juin 1990, concernant le rapprochement des législations des États membres relatives aux dispositifs médicaux implantables actifs, JO L 189 du 20.7.1990, p. 17. | Ordonnance du 17 octobre 2001 sur les dispositifs médicaux[^91] |
+| 3. Directive 85/374/CEE du Conseil du 25 juillet 1985 relative au rapprochement des dispositions législatives, réglementaires et administratives des États membres en matière de responsabilité du fait des produits défectueux, JO L 210 du 7.8.1985, p. 29 | Loi fédérale du 18 juin 1993 sur la responsabilité du fait des produits[^94] |
+| 4. Directive 2014/30/UE du Parlement européen et du Conseil du 26 février 2014 relative à l’harmonisation des législations des États membres concernant la compatibilité électromagnétique, JO L 96 du 29.3.2014, p.79 | Ordonnance du 25 novembre 2015 sur la compatibilité électromagnétique[^95] |
+| 5. Directive 2006/42/CE du Parlement européen et du Conseil du 17 mai 2006 relative aux machines et modifiant la directive 95/16/CE, JO L 157 du 9.6.2006, p. 24 | Ordonnance du 2 avril 2008 sur la sécurité des machines[^96] |
+| 6. Règlement (UE) n<sup>o</sup> 1025/2012 du Parlement européen et du Conseil du 25 octobre 2012 relatif à la normalisation européenne, modifiant les directives 89/686/CEE et 93/15/CEE du Conseil ainsi que les directives 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE et 2009/105/CE du Parlement européen et du Conseil et abrogeant la décision 87/95/CEE du Conseil et la décision n<sup>o</sup> 1673/2006/CE du Parlement européen et du Conseil, JO L 316 du 14.11.2012, p. 12 | Loi du 15 décembre 2000 sur les produits thérapeutiques et loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce[^97] |
+| 7. Règlement (CE) n<sup>o</sup> 45/2001 du Parlement européen et du Conseil du 18 décembre 2000 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel par les institutions et organes communautaires et à la libre circulation de ces données, JO L 8 du 12.1.2001, p. 1 | Loi fédérale du 25 septembre 2020 sur la protection des données[^98] |
+| 8. Règlement (CE) n<sup>o</sup> 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) n<sup>o</sup> 339/93 du Conseil, JO L 218 du 13.8.2008, p. 30 | Loi fédérale du 6 octobre 1995 sur les entraves techniques au commerce et loi fédérale du 12 juin 2009 sur la sécurité des produits[^99] |
+| 9. Règlement (CE) n<sup>o</sup> 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006 concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) n<sup>o</sup> 793/93 du Conseil et le règlement (CE) n<sup>o</sup> 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE, 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1 | Loi du 15 décembre 2000 sur les produits chimiques[^100] |
+| 10. Directive 80/181/CEE du Conseil, du 20 décembre 1979, concernant le rapprochement des législations des États membres relatives aux unités de mesure et abrogeant la directive 71/354/CEE, JO L 39 du 15.2.1980, p. 40 | Loi fédérale du 17 juin 2011 sur la métrologie[^101] |
+| 11. Directive 2013/59/Euratom du Conseil du 5 décembre 2013 fixant les normes de base relatives à la protection sanitaire contre les dangers résultant de l’exposition aux rayonnements ionisants et abrogeant les directives 89/618/Euratom, 90/641/Euratom, 96/29/Euratom, 97/43/Euratom et 2003/122/Euratom, JO L 13 du 17.1.2014, p. 1 | Loi du 22 mars 1991 sur la radioprotection[^102] |
+| 12. Directive 90/385/CEE du Conseil, du 20 juin 1990, concernant le rapprochement des législations des États membres relatives aux dispositifs médicaux implantables actifs, JO L 189 du 20.7.1990, p. 17. | Ordonnance du 17 octobre 2001 sur les dispositifs médicaux[^103] |
 | 13. Directive 93/42/CEE du Conseil, du 14 juin 1993, relative aux dispositifs médicaux, JO L 169 du 12.7.1993, p. 1. | Ordonnance du 17 octobre 2001 sur les dispositifs médicaux [tab] |
 | 14. Directive 98/79/CE du Parlement européen et du Conseil du 27 octobre 1998 relative aux dispositifs médicaux de diagnostic in vitro, JO L 331 du 7.12.1998, p. 1. | Ordonnance du 17 octobre 2001 sur les dispositifs médicaux [tab] |
-| 15. Règlement (UE) 2017/745 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux, modifiant la directive 2001/83/CE, le règlement (CE) n<sup>o</sup> 178/2002 et le règlement (CE) n<sup>o</sup> 1223/2009 et abrogeant les directives du Conseil 90/385/CEE et 93/42/CEE, JO L 117 du 5.5.2017, p. 1. | Ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux[^92] |
+| 15. Règlement (UE) 2017/745 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux, modifiant la directive 2001/83/CE, le règlement (CE) n<sup>o</sup> 178/2002 et le règlement (CE) n<sup>o</sup> 1223/2009 et abrogeant les directives du Conseil 90/385/CEE et 93/42/CEE, JO L 117 du 5.5.2017, p. 1. | Ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux[^104] |
 
 Annexe 3
 
@@ -1126,7 +1163,7 @@ Annexe 3
 
 # Actes de la Commission européenne édictés sur la base <br>du RDIV-UE et directement applicables
 
-Dans l’application de la présente ordonnance, les actes édictés sur la base des dispositions du RDIV-UE[^93] mentionnées ci-dessous s’appliquent directement en Suisse dans la version qui s’applique aux États membres de l’UE.
+Dans l’application de la présente ordonnance, les actes édictés sur la base des dispositions du RDIV-UE[^105] mentionnées ci-dessous s’appliquent directement en Suisse dans la version qui s’applique aux États membres de l’UE.
 
 | Objet | Acte de la Commission européenne sur la base du RDIV-UE |
 |---|---|
@@ -1159,7 +1196,7 @@ Annexe 5
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^94]
+…[^106]
 
 [^1]: RS 812.21
 [^2]: RS 734.0
@@ -1169,8 +1206,8 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^6]: RS 946.51
 [^7]: RS 812.213
 [^8]: RS 812.213
-[^9]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 576).
-[^10]: Règlement (UE) 2017/746 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux de diagnostic in vitro et abrogeant la directive 98/79/CE et la décision 2010/227/UE de la Commission, JO L 117 du 5.5.2017, p. 176; modifié en dernier lieu par le règlement (UE) 2023/607, JO L 80 du 20.3.2023, p. 24.
+[^9]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
+[^10]: Règlement (UE) 2017/746 du Parlement européen et du Conseil du 5 avril 2017 relatif aux dispositifs médicaux de diagnostic in vitro et abrogeant la directive 98/79/CE et la décision 2010/227/UE de la Commission, JO L 117 du 5.5.2017, p. 176; modifié en dernier lieu par le règlement (UE) 2024/1860, JO L, 2024/1860, 9.7.2024.
 [^11]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^12]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^13]: RS 812.211
@@ -1183,27 +1220,27 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^20]: Règlement (CE) no 765/2008 du Parlement européen et du Conseil du 9 juillet 2008 fixant les prescriptions relatives à l’accréditation et à la surveillance du marché pour la commercialisation des produits et abrogeant le règlement (CEE) no 339/93 du Conseil; version du JO L 218 du 13.8.2008, p. 30.
 [^21]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^22]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^23]: 22 En anglais Unique Device Identification (UDI).
-[^24]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^25]: Voir l’annexe 3.
-[^26]: Entre en vigueur ultérieurement (art. 91, al 2).
-[^27]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^23]: Introduit par le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
+[^24]: 22 En anglais Unique Device Identification (UDI).
+[^25]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^26]: Voir l’annexe 3.
+[^27]: Entre en vigueur ultérieurement (art. 91, al 2).
 [^28]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^29]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^30]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^31]: Voir l’annexe 3.
-[^32]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^31]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^32]: Voir l’annexe 3.
 [^33]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^34]: Voir l’annexe 3.
-[^35]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^34]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^35]: Voir l’annexe 3.
 [^36]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^37]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^38]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^39]: Voir l’annexe 3.
-[^40]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^39]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^40]: Voir l’annexe 3.
 [^41]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^42]: Voir l’annexe 3.
-[^43]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^42]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^43]: Voir l’annexe 3.
 [^44]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^45]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^46]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
@@ -1214,44 +1251,56 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^51]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^52]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^53]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^54]: Voir l’annexe 3.
-[^55]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^54]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^55]: Voir l’annexe 3.
 [^56]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^57]: RS 810.12
-[^58]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 576).
-[^59]: RS 941.210
-[^60]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^61]: RS 812.213
-[^62]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^57]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^58]: RS 810.12
+[^59]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 576).
+[^60]: RS 941.210
+[^61]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^62]: RS 812.213
 [^63]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^64]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^65]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 576).
-[^66]: Abrogé par l’annexe ch. 2 de l’O du 29 sept. 2023, avec effet au 1er nov. 2023 (RO 2023 576).
+[^65]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^66]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
 [^67]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^68]: RS 812.213
-[^69]: RO 2001 3487; 2020 2975
-[^70]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^71]: RS 812.213
-[^72]: RO 2017 5935
-[^73]: RS 812.213
-[^74]: RO 2001 3487; 2010 1215; 2015 999; 2017 5935
-[^75]: RO 2017 5935
-[^76]: RO 2017 5935
-[^77]: RS 812.213
-[^78]: RO 2001 3487; 2017 5935
-[^79]: Entre en vigueur ultérieurement (art. 91, al 2).
-[^80]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^81]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^82]: RS 221.112.944
-[^83]: RS 734.5
-[^84]: RS 819.14
-[^85]: RS 946.51
-[^86]: RS 235.1
-[^87]: RS 930.11
-[^88]: RS 813.1
-[^89]: RS 941.20
-[^90]: RS 814.50
-[^91]: RO 2001 3487;2004 4037; 2008 4377; 2010 1215, 2749; 2015 999; 2017 5935; 2019 999; 2020 2975
-[^92]: RS 812.213
+[^68]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
+[^69]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^70]: Introduit par le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
+[^71]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 29 sept. 2023, en vigueur depuis le 1er nov. 2023 (RO 2023 576).
+[^72]: Abrogé par l’annexe ch. 2 de l’O du 29 sept. 2023, avec effet au 1er nov. 2023 (RO 2023 576).
+[^73]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^74]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
+[^75]: RS 812.213
+[^76]: RO 2001 3487; 2020 2975
+[^77]: Abrogé par le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), avec effet au 1er janv. 2025 (RO 2024 741).
+[^78]: RS 812.213
+[^79]: RO 2017 5935
+[^80]: RS 812.213
+[^81]: RO 2001 3487; 2010 1215; 2015 999; 2017 5935
+[^82]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^83]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
+[^84]: Introduit par le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
+[^85]: Introduit par le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
+[^86]: Introduit par le ch. I de l’O du 20 nov. 2024 (Adaptation de la réglementation transitoire et apposition des données sur le mandataire), en vigueur depuis le 1er janv. 2025 (RO 2024 741).
+[^87]: RO 2017 5935
+[^88]: RO 2017 5935
+[^89]: RS 812.213
+[^90]: RO 2001 3487; 2017 5935
+[^91]: Entre en vigueur ultérieurement (art. 91, al 2).
+[^92]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
 [^93]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
-[^94]: Les mod. peuvent être consultées au RO 2022 291.
+[^94]: RS 221.112.944
+[^95]: RS 734.5
+[^96]: RS 819.14
+[^97]: RS 946.51
+[^98]: RS 235.1
+[^99]: RS 930.11
+[^100]: RS 813.1
+[^101]: RS 941.20
+[^102]: RS 814.50
+[^103]: RO 2001 3487;2004 4037; 2008 4377; 2010 1215, 2749; 2015 999; 2017 5935; 2019 999; 2020 2975
+[^104]: RS 812.213
+[^105]: Cf. note de bas de page relative à l’art. 4, al. 1, let. e.
+[^106]: Les mod. peuvent être consultées au RO 2022 291.
