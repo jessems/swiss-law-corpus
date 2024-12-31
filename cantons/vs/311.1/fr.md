@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2024-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3543/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code pénal
 
 (LACP)
 
-du 12.05.2016 (état 01.03.2024)
+du 12.05.2016 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -832,6 +832,40 @@ sont tenus d'informer par écrit le médecin psychiatre membre de la commission 
 
 <sup>3</sup> La décision du tribunal est sujette à recours auprès d’un juge du Tribunal cantonal. Les articles 379 à 397 CPP s’appliquent par analogie.
 
+## 5.4 Loi fédérale sur l'interdiction de se dissimuler le visage (LIDV) \*
+
+###### Art. 86b \* Autorisation
+
+<sup>1</sup> La demande d’autorisation de se dissimuler le visage au sens de l’article 2 alinéa 3 LIDV doit être adressée au conseil municipal de la commune où se déroule la manifestation ou l’action avant sa tenue.
+
+<sup>2</sup> La demande contient notamment les indications suivantes:
+
+- a) les informations relatives à la personne requérante:
+  -  nom, prénom, adresse de domicile, date de naissance et numéro de téléphone s’agissant d’une personne physique,
+  -  raison sociale, siège social, adresse postale et numéro de téléphone ainsi que nom et prénom de la personne référente s’agissant d’une personne morale;
+- b) une description de la manifestation ou de l’action visée par la demande ainsi que les dates, les heures et les lieux;
+- c) un exposé du motif de la demande.
+
+<sup>3</sup> La personne requérante doit fournir tout document ou renseignement nécessaire, y compris à des fins d'identification, au conseil municipal dans le cadre du traitement de la demande.
+
+<sup>4</sup> D’office ou sur requête, le conseil municipal peut délivrer une autorisation générale de se dissimuler le visage valable pour toutes les personnes participant à la manifestation ou à l’action lorsque la demande d’autorisation a pour but de permettre d’exprimer figurativement une opinion au sens de l’article 2 alinéa 3 lettre b LIDV.
+
+###### Art. 86c \* Révocation de l'autorisation
+
+<sup>1</sup> Le conseil municipal peut révoquer l’autorisation de se dissimuler le visage délivrée lorsqu’il est à prévoir que son bénéficiaire commette une infraction sous couvert de l’anonymat.
+
+<sup>2</sup> Toute violation de l’ordre ou de la sécurité publique commise sous couvert de l’anonymat par une personne au bénéfice d’une autorisation entraine la révocation de cette dernière.
+
+###### Art. 86d \* Collaboration administrative
+
+<sup>1</sup> L’administration cantonale et le conseil municipal sont tenus de collaborer, notamment concernant l’évaluation des motifs invoqués et le risque encouru pour la sécurité et l’ordre publics, ainsi que les décisions fondées sur la LIDV.
+
+###### Art. 86e \* Contraventions de droit fédéral
+
+<sup>1</sup> Sous réserve de la compétence du Tribunal des mineurs, la poursuite et le jugement pénaux des contraventions à la LIDV incombent à la police cantonale.
+
+<sup>2</sup> Les amendes d’ordre sont perçues par la police cantonale et les polices municipales.
+
 # 6 Disposition finale
 
 ###### Art. 87
@@ -865,6 +899,11 @@ RCV BO/Abl. 24/2016, 40/2017
 | 08.06.2021 | 01.09.2021 | Art. 86a | introduit | RO/AGS 2021-101, 2021-102 |
 | 16.03.2023 | 01.01.2024 | Art. 24a | introduit | RO/AGS 2023-089 |
 | 15.06.2023 | 01.03.2024 | Art. 26 al. 1<sup>bis</sup> | introduit | RO/AGS 2024-021 |
+| 12.09.2024 | 01.01.2025 | Titre 5.4 | introduit | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 86b | introduit | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 86c | introduit | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 86d | introduit | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 86e | introduit | RO/AGS 2024-137 |
 
 # Tableau des modifications par disposition
 
@@ -877,6 +916,11 @@ RCV BO/Abl. 24/2016, 40/2017
 | Art. 28 al. 4 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-014, 2020-015 |
 | Titre 5.3 | 08.06.2021 | 01.09.2021 | introduit | RO/AGS 2021-101, 2021-102 |
 | Art. 86a | 08.06.2021 | 01.09.2021 | introduit | RO/AGS 2021-101, 2021-102 |
+| Titre 5.4 | 12.09.2024 | 01.01.2025 | introduit | RO/AGS 2024-137 |
+| Art. 86b | 12.09.2024 | 01.01.2025 | introduit | RO/AGS 2024-137 |
+| Art. 86c | 12.09.2024 | 01.01.2025 | introduit | RO/AGS 2024-137 |
+| Art. 86d | 12.09.2024 | 01.01.2025 | introduit | RO/AGS 2024-137 |
+| Art. 86e | 12.09.2024 | 01.01.2025 | introduit | RO/AGS 2024-137 |
 | Titre T2 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-014, 2020-015 |
 | Art. T2-1 | 13.09.2019 | 01.01.2020 | introduit | RO/AGS 2020-014, 2020-015 |
 

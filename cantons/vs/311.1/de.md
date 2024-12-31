@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2024-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3543/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3544/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 12.05.2016 (Stand 01.03.2024)
+vom 12.05.2016 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -832,6 +832,40 @@ sind dazu verpflichtet, den Psychiater, der Mitglied der Kommission zur Beurteil
 
 <sup>3</sup> Der Entscheid des Zwangsmassnahmengerichts kann mittels Beschwerde bei einem Richter des Kantonsgerichts angefochten werden. Die Artikel 379 bis 397 StPO gelten sinngemäss.
 
+## 5.4 Bundesgesetz über das Verbot der Verhüllung des Gesichts (BVVG) \*
+
+###### Art. 86b \* Bewilligung
+
+<sup>1</sup> Das Gesuch um Bewilligung zur Gesichtsverhüllung im Sinne von Artikel 2 Absatz 3 BVVG ist vor der Durchführung der Veranstaltung oder Aktivität an den Gemeinderat der Gemeinde zu richten, in der die Veranstaltung oder Aktivität stattfindet.
+
+<sup>2</sup> Das Gesuch enthält insbesondere folgende Angaben:
+
+- a) Angaben zur gesuchstellenden Person:
+  -  Name, Vorname, Wohnadresse, Geburtsdatum und Telefonnummer, wenn es sich um eine natürliche Person handelt,
+  -  Firmenname, Sitz, Postadresse und Telefonnummer sowie Name und Vorname der Kontaktperson, wenn es sich um eine juristische Person handelt;
+- b) eine Beschreibung der Veranstaltung oder Aktivität, auf die sich das Gesuch bezieht, sowie Datum, Zeit und Ort;
+- c) eine Begründung des Gesuchs.
+
+<sup>3</sup> Die gesuchstellende Person muss alle Dokumente und Auskünfte vorlegen, die der Gemeinderat im Rahmen der Behandlung des Gesuchs benötigt, einschliesslich Informationen zur Feststellung der Identität.
+
+<sup>4</sup> Der Gemeinderat kann von Amtes wegen oder auf Gesuch hin eine generelle, für alle an der Veranstaltung oder Aktivität teilnehmenden Personen gültige Bewilligung zur Gesichtsverhüllung erteilen, wenn mit dem Bewilligungsgesuch beabsichtigt wird, eine bildliche Meinungsäusserung im Sinne von Artikel 2 Absatz 3 Buchstabe b BVVG darzustellen.
+
+###### Art. 86c \* Widerruf der Bewilligung
+
+<sup>1</sup> Der Gemeinderat kann die erteilte Bewilligung zur Gesichtsverhüllung widerrufen, wenn zu erwarten ist, dass der Berechtigte im Schutze der Anonymität eine Straftat begeht.
+
+<sup>2</sup> Verstösse gegen die öffentliche Ordnung und Sicherheit, die von einer Person mit einer Bewilligung im Schutze der Anonymität begangen werden, führen zum Widerruf der Bewilligung.
+
+###### Art. 86d \* Verwaltungszusammenarbeit
+
+<sup>1</sup> Die Kantonsverwaltung und der Gemeinderat sind zur Zusammenarbeit verpflichtet, insbesondere bei der Beurteilung der angegebenen Gründe und des Risikos für die öffentliche Sicherheit und Ordnung sowie bei Entscheiden, die sich auf das BVVG stützen.
+
+###### Art. 86e \* Übertretungen des Bundesrechts
+
+<sup>1</sup> Die strafrechtliche Verfolgung und Beurteilung von Übertretungen des BVVG obliegt der Kantonspolizei, unter Vorbehalt der Zuständigkeit des Jugendgerichts.
+
+<sup>2</sup> Ordnungsbussen werden von der Kantonspolizei und den Gemeindepolizeien eingezogen.
+
 # 6 Schlussbestimmung
 
 ###### Art. 87
@@ -865,6 +899,11 @@ CSW BO/Abl. 24/2016, 40/2017
 | 08.06.2021 | 01.09.2021 | Art. 86a | eingefügt | RO/AGS 2021-101, 2021-102 |
 | 16.03.2023 | 01.01.2024 | Art. 24a | eingefügt | RO/AGS 2023-089 |
 | 15.06.2023 | 01.03.2024 | Art. 26 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2024-021 |
+| 12.09.2024 | 01.01.2025 | Titel 5.4 | eingefügt | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 86b | eingefügt | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 86c | eingefügt | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 86d | eingefügt | RO/AGS 2024-137 |
+| 12.09.2024 | 01.01.2025 | Art. 86e | eingefügt | RO/AGS 2024-137 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -877,6 +916,11 @@ CSW BO/Abl. 24/2016, 40/2017
 | Art. 28 Abs. 4 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-014, 2020-015 |
 | Titel 5.3 | 08.06.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-101, 2021-102 |
 | Art. 86a | 08.06.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-101, 2021-102 |
+| Titel 5.4 | 12.09.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-137 |
+| Art. 86b | 12.09.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-137 |
+| Art. 86c | 12.09.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-137 |
+| Art. 86d | 12.09.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-137 |
+| Art. 86e | 12.09.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-137 |
 | Titel T2 | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-014, 2020-015 |
 | Art. T2-1 | 13.09.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-014, 2020-015 |
 
