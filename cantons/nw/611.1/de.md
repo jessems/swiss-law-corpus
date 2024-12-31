@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245500/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Raumplanung und das öffentliche Baurecht 1)
 (Planungs- und Baugesetz, PBG)
-vom 21. Mai 2014 (Stand 1. September 2024)
+vom 21. Mai 2014 (Stand 1. Januar 2025)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 21, 22, 60 der Kantonsverfassung, in Ausführung des
@@ -3168,6 +3168,10 @@ Der Regierungsrat regelt in der Verordnung die Anforderungen an das
 Baugesuch.
 1
 
+Er kann in einer Verordnung Regelungen zur elektronischen Einreichung des Baugesuchs und zur Publikation der Baugesuchsunterlagen
+während der öffentlichen Auflage auf einer Online-Plattform erlassen. *
+2
+
 Art. 144
 
 Überprüfung des Baugesuchs, Mängelbehebung
@@ -5273,6 +5277,16 @@ geändert
 
 2022-030
 
+30.08.2023
+
+01.01.2025
+
+Art. 143 Abs. 2
+
+eingefügt
+
+2024-041
+
 29.05.2024
 
 01.09.2024
@@ -5363,16 +5377,6 @@ eingefügt
 
 2024-023
 
-29.05.2024
-
-01.09.2024
-
-Art. 122a Abs. 2, 2.
-
-eingefügt
-
-2024-023
-
 74
 
 611.1
@@ -5385,6 +5389,16 @@ Element
 Änderung
 
 Fundstelle
+
+29.05.2024
+
+01.09.2024
+
+Art. 122a Abs. 2, 2.
+
+eingefügt
+
+2024-023
 
 29.05.2024
 
@@ -6297,6 +6311,16 @@ totalrevidiert
 
 A 2018, 1109, 1623
 
+Art. 143 Abs. 2
+
+30.08.2023
+
+01.01.2025
+
+eingefügt
+
+2024-041
+
 Art. 150
 
 28.02.2018
@@ -6547,16 +6571,6 @@ eingefügt
 
 2024-023
 
-Art. 207 Abs. 2
-
-13.06.2018
-
-01.10.2018
-
-geändert
-
-A 2018, 1109, 1623
-
 78
 
 611.1
@@ -6569,6 +6583,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 207 Abs. 2
+
+13.06.2018
+
+01.10.2018
+
+geändert
+
+A 2018, 1109, 1623
 
 Art. 207 Abs. 2
 
