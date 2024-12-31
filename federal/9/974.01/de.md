@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20220101-de-xml-5.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über die internationale Entwicklungszusammenarbeit <br>und humanitäre Hilfe
 
-vom 12. Dezember 1977 (Stand am 1. Januar 2022)
+vom 12. Dezember 1977 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -208,7 +208,9 @@ Dem IKEZ obliegen insbesondere:
 
 <sup>1</sup> Die Beratende Kommission für internationale Zusammenarbeit (beratende Kommission) setzt sich aus höchstens 15 Mitgliedern zusammen. Diese dürfen nicht der Bundesverwaltung angehören.[^26]
 
-<sup>2</sup> Die beratende Kommission
+<sup>2</sup>
+
+Die beratende Kommission:
 
 - a. berät den Bundesrat in Fragen der internationalen Entwicklungszusammenarbeit, der humanitären Hilfe und der Zusammenarbeit mit den Staaten Osteuropas;
 - b. prüft namentlich Ziele, Prioritäten und Gesamtkonzeption der Zusammenarbeit;
@@ -244,33 +246,13 @@ Dem IKEZ obliegen insbesondere:
 
 <sup>2</sup> Das SECO kann im Rahmen seiner Zuständigkeitsbereiche Forschungsaufträge erteilen.
 
-# 8. Abschnitt: ...
+# 8. Abschnitt: …
 
 ###### Art. 30[^30]
 
-# 8a. Abschnitt:[^31] Gesellschaft zur Unterstützung des Bundes bei der wirtschaftlichen Zusammenarbeit in Entwicklungs- und Transitionsländern
+# 8a. Abschnitt: …
 
-###### Art. 30a Zweck und Aufgaben
-
-<sup>1</sup> Der Bund schafft zur Förderung des Einsatzes privatwirtschaftlicher Mittel, namentlich von Investitionen in Entwicklungsländern, eine Gesellschaft in der Form einer privatrechtlichen Aktiengesellschaft.
-
-<sup>2</sup> Der Bund hält mindestens zwei Drittel der Stimmrechte und des Kapitals der Gesellschaft.
-
-###### Art. 30b Wahrnehmung der Aktionärsrechte
-
-<sup>1</sup> Der Bundesrat übt die Rechte des Aktionärs aus.
-
-<sup>2</sup> Das WBF bereitet die eignerpolitischen Geschäfte vor und koordiniert diese mit den Fachstellen des Bundes.
-
-###### Art. 30c Strategische Ziele
-
-<sup>1</sup> Der Bundesrat legt jeweils für vier Jahre die strategischen Ziele fest. Er orientiert sich dabei an den anerkannten Prinzipien der Entwicklungszusammenarbeit und an den Grundsätzen der Subsidiarität und der Nachhaltigkeit.
-
-<sup>2</sup> Der Verwaltungsrat der Gesellschaft erstattet dem Bundesrat jährlich Bericht über die Zielerreichung und stellt die notwendigen Informationen für die Überprüfung der Zielerreichung zur Verfügung.
-
-###### Art. 30d Finanzierung
-
-Die Gesellschaft finanziert sich durch eigene Geschäftstätigkeit.
+###### Art. 30a–30d[^31]
 
 # 9. Abschnitt: Schlussbestimmungen
 
@@ -283,15 +265,6 @@ Es wird insbesondere die Verordnung vom 13. September 1972[^32] über die techni
 Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 
 # Übergangsbestimmungen zur Änderung vom 5. März 2010[^33]
-
-<sup>1</sup> Das WBF:
-
-- a. bereitet das notwendige Vertragswerk für die Beteiligung des Bundes an der Gesellschaft vor und stellt dem Bundesrat Antrag; es stellt dabei sicher, dass die Pflichten der Gesellschaft (Art. 30c Abs. 2) vertraglich verankert werden;
-- b. bereitet die Übertragung des Portfolios vom SECO auf die Gesellschaft vor und stellt dem Bundesrat Antrag;
-- c. unterbreitet dem Bundesrat die weiteren eignerpolitischen Geschäfte (Wahl und Mandate der Bundesvertreter in Verwaltungsrat und der externen Revisionsstelle);
-- d. trifft alle weiteren für die Umsetzung von Buchstabe a und b notwendigen Vorkehrungen.
-
-<sup>2</sup> Buchstabe b erfolgt in Rücksprache mit der Eidgenössischen Finanzverwaltung.
 
 Anhang 1
 
@@ -347,6 +320,6 @@ Anhang 2
 [^28]: Aufgehoben durch Ziff. II 14 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
 [^29]: Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988 (AS 1988 959).
 [^30]: Aufgehoben durch Ziff. II 111 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
-[^31]: Eingefügt gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. April 2010 (AS 2010 933).
+[^31]: Eingefügt gemäss Ziff. I der V vom 5. März 2010 (AS 2010 933). Aufgehoben durch Ziff. I der V vom 27. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 737).
 [^32]: [AS 1972 2427]
-[^33]: AS 2010 933
+[^33]: AS 2010 933. Gegenstandslos durch die Änd. vom 27. Nov. 2024 (AS 2024 737).
