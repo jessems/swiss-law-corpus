@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convenzione del 9 settembre 1996 sulla raccolta, il deposito e il ritiro di rifiuti nella navigazione sul Reno e nella navigazione interna (con annessi)"
 lang: "it"
-version: "2024-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20241212/it/xml/fedlex-data-admin-ch-eli-cc-2009-630-20241212-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla raccolta, il deposito e il ritiro di rifiuti<br>nella navig
 
 Conclusa a Strasburgo il 9 settembre 1996<br>Approvata dall’Assemblea federale il 19 dicembre 1997[^1]<br>Strumento di ratifica depositato dalla Svizzera il 16 luglio 1998<br>Entrata in vigore per la Svizzera il 1° novembre 2009
 
-(Stato 12 dicembre 2024)
+(Stato 1° gennaio 2025)
 
 La Repubblica federale di Germania,<br>Il Regno del Belgio,<br>La Repubblica francese,<br>Il Granducato del Lussemburgo,<br>Il Regno dei Paesi Bassi,<br>La Confederazione Svizzera,
 
@@ -221,11 +221,11 @@ Gli Stati parte perseguono conformemente alle loro disposizioni nazionali le inf
 
 ###### Art. 17 Firma, ratifica e adesione
 
-(1) La presente Convenzione è aperta alla firma della Repubblica federale di Germania, del Regno del Belgio, della Repubblica francese, del Granducato del Lussemburgo, del Regno d’Olanda e della Confederazione Svizzera dal 1° giugno 1996 al 30 settembre 1996.
+<sup>(1)</sup> La presente Convenzione è aperta alla firma della Repubblica federale di Germania, del Regno del Belgio, della Repubblica francese, del Granducato del Lussemburgo, del Regno d’Olanda e della Confederazione Svizzera dal 1° giugno 1996 al 30 settembre 1996.
 
-(2) La presente Convenzione è sottoposta alla ratifica, all’accettazione o all’approvazione degli Stati firmatari. Gli strumenti di ratifica, accettazione o approvazione sono depositati presso il segretario generale della Commissione centrale per la navigazione del Reno.
+<sup>(2)</sup> La presente Convenzione è sottoposta alla ratifica, all’accettazione o all’approvazione degli Stati firmatari. Gli strumenti di ratifica, accettazione o approvazione sono depositati presso il segretario generale della Commissione centrale per la navigazione del Reno.
 
-(3) Dopo l’entrata in vigore, la presente Convenzione è aperta all’adesione di tutti gli Stati le cui vie navigabili interne sono collegate con quelle degli Stati contraenti. Gli strumenti d’adesione sono depositati presso il segretario generale della Commissione centrale per la navigazione del Reno.
+<sup>(3)</sup> Dopo l’entrata in vigore, la presente Convenzione è aperta all’adesione di tutti gli Stati le cui vie navigabili interne sono collegate con quelle degli Stati contraenti. Gli strumenti d’adesione sono depositati presso il segretario generale della Commissione centrale per la navigazione del Reno.
 
 ###### Art. 18 Entrata in vigore
 
@@ -233,29 +233,31 @@ La presente Convenzione entra in vigore il primo giorno del secondo mese a decor
 
 ###### Art. 19 Emendamenti alla Convenzione e ai relativi annessi
 
-(1) Ogni Stato parte può proporre emendamenti alla presente Convenzione e ai relativi annessi. Le proposte d’emendamento sono esaminate dalla Conferenza delle Parti contraenti.
+<sup>(1)</sup> Ogni Stato parte può proporre emendamenti alla presente Convenzione e ai relativi annessi. Le proposte d’emendamento sono esaminate dalla Conferenza delle Parti contraenti.
 
-(2) Il tenore di qualsiasi proposta di emendamento e la motivazione sono sottoposti al depositario che li trasmette agli Stati parte al più tardi tre mesi prima dell’inizio della Conferenza. Il depositario trasmette inoltre alle Parti tutti i pareri pervenutigli in merito alla proposta.
+<sup>(2)</sup> Il tenore di qualsiasi proposta di emendamento e la motivazione sono sottoposti al depositario che li trasmette agli Stati parte al più tardi tre mesi prima dell’inizio della Conferenza. Il depositario trasmette inoltre alle Parti tutti i pareri pervenutigli in merito alla proposta.
 
-(3) Gli emendamenti alla presente Convenzione e ai relativi annessi sono adottati all’unanimità.
+<sup>(3)</sup> Gli emendamenti alla presente Convenzione e ai relativi annessi sono adottati all’unanimità.
 
-(4) Gli emendamenti alla presente Convenzione sono sottoposti alla ratifica, all’accettazione o all’approvazione degli Stati parte. Entrano in vigore il primo giorno del sesto mese a decorrere dal deposito dell’ultimo strumento di ratifica, accettazione o approvazione presso il depositario.
+<sup>(4)</sup> Gli emendamenti alla presente Convenzione sono sottoposti alla ratifica, all’accettazione o all’approvazione degli Stati parte. Entrano in vigore il primo giorno del sesto mese a decorrere dal deposito dell’ultimo strumento di ratifica, accettazione o approvazione presso il depositario.
 
-(5) Gli emendamenti agli annessi della presente Convenzione entrano in vigore alla data convenuta, ma al più tardi nove mesi dopo che sono stati adottati, sempreché nessuno Stato parte notifichi al depositario entro sei mesi che respinge l’emendamento.
+<sup>(5)</sup> Gli emendamenti agli annessi della presente Convenzione entrano in vigore alla data convenuta, ma al più tardi nove mesi dopo che sono stati adottati, sempreché nessuno Stato parte notifichi al depositario entro sei mesi che respinge l’emendamento.
 
 ###### Art. 20 Denuncia
 
-(1) Qualsiasi Stato parte può denunciare la presente Convenzione, mediante notifica al depositario, in ogni momento successivo alla scadenza di cinque anni dal giorno in cui la Convenzione è entrata in vigore per detta Parte.
+<sup>(1)</sup> Qualsiasi Stato parte può denunciare la presente Convenzione, mediante notifica al depositario, in ogni momento successivo alla scadenza di cinque anni dal giorno in cui la Convenzione è entrata in vigore per detta Parte.
 
-(2) La denuncia entra in vigore il primo giorno del mese successivo alla scadenza di un anno a decorrere dal deposito della notifica, ma al più presto al termine del regolamento finanziario annuale per il precedente anno d’esercizio o al termine di un periodo di tempo più lungo fissato nella notifica.
+<sup>(2)</sup> La denuncia entra in vigore il primo giorno del mese successivo alla scadenza di un anno a decorrere dal deposito della notifica, ma al più presto al termine del regolamento finanziario annuale per il precedente anno d’esercizio o al termine di un periodo di tempo più lungo fissato nella notifica.
 
 ###### Art. 21 Depositario
 
-(1) Il segretario generale della Commissione centrale per la navigazione del Reno è depositario della presente Convenzione. Provvede affinché il deposito degli strumenti di ratifica, accettazione, approvazione o adesione siano messi a verbale e trasmette una copia certificata conforme di tali strumenti nonché del protocollo di deposito a tutte le Parti elencate nell’articolo 17 paragrafo 1 nonché a tutte le Parti che hanno aderito alla presente Convenzione.
+<sup>(1)</sup> Il segretario generale della Commissione centrale per la navigazione del Reno è depositario della presente Convenzione. Provvede affinché il deposito degli strumenti di ratifica, accettazione, approvazione o adesione siano messi a verbale e trasmette una copia certificata conforme di tali strumenti nonché del protocollo di deposito a tutte le Parti elencate nell’articolo 17 paragrafo 1 nonché a tutte le Parti che hanno aderito alla presente Convenzione.
 
-(2) Il depositario trasmette copie certificate conformi della presente Convenzione nelle lingue di cui all’articolo 22 a tutte le Parti elencate nell’articolo 17 paragrafo 1 e a tutte le altre Parti che hanno aderito alla presente Convenzione.
+<sup>(2)</sup> Il depositario trasmette copie certificate conformi della presente Convenzione nelle lingue di cui all’articolo 22 a tutte le Parti elencate nell’articolo 17 paragrafo 1 e a tutte le altre Parti che hanno aderito alla presente Convenzione.
 
-(3) Il depositario trasmette o comunica senza indugio alle Parti elencate nell’articolo 17 paragrafo 1 nonché a tutte le Parti che hanno aderito alla presente Convenzione:
+<sup>(3)</sup>
+
+Il depositario trasmette o comunica senza indugio alle Parti elencate nell’articolo 17 paragrafo 1 nonché a tutte le Parti che hanno aderito alla presente Convenzione:
 
 - a) qualsiasi altra firma nonché la data di tale firma;
 - b) tutti i documenti di cui all’articolo 19 paragrafo 2;
@@ -825,7 +827,9 @@ Questo divieto non si applica alle imbarcazioni passeggeri che:
 
 conformemente alle disposizioni applicabili del regolamento per l’ispezione dei battelli del Reno o della direttiva (UE) 2016/1629[^25].
 
-<sup>(5)</sup> Il divieto ai sensi del paragrafo 3 non si applica alle imbarcazioni marittime ormeggiate nei porti di mare situati sulle vie navigabili marittime e che sottostanno alla Convenzione internazionale sulla prevenzione dell’inquinamento causato da navi (MARPOL).
+<sup>(5)</sup> Il divieto ai sensi del paragrafo 3 non si applica inoltre alle imbarcazioni passeggeri che dispongono di impianti di depurazione autorizzati che rispettano i valori limite e di controllo per gli impianti di cui all’appendice V.
+
+<sup>(6)</sup> Il divieto ai sensi del paragrafo 3 non si applica alle imbarcazioni marittime ormeggiate nei porti di mare situati sulle vie navigabili marittime e che sottostanno alla Convenzione internazionale sulla prevenzione dell’inquinamento causato da navi (MARPOL).
 
 ###### Art. 9.02[^26] Deroghe al divieto di immissione delle acque di scarico domestiche
 
@@ -848,7 +852,7 @@ Il conduttore deve garantire che i rifiuti menzionati all’articolo 9.01 paragr
 
 <sup>(3)</sup> Gli esercenti di imbarcazioni passeggeri munite di impianti di depurazione a bordo giusta l’appendice V devono provvedere essi stessi in maniera adeguata al deposito regolamentare dei fanghi di depurazione contro certificato, in base alle disposizioni nazionali.
 
-<sup>(4)</sup> Il conduttore di un’imbarcazione passeggeri soggetta al divieto di immissione di acque di scarico domestiche ai sensi dell’articolo 9.01 paragrafo 3 deve garantire che le acque di scarico domestiche a bordo dell’imbarcazione siano raccolte in modo adeguato e depositate presso un centro o impianto di ritiro di cui all’articolo 8.02 paragrafo 3, se l’imbarcazione passeggeri non dispone di un impianto di depurazione a bordo giusta l’articolo 9.01 paragrafo 4.
+<sup>(4)</sup> Il conduttore di un’imbarcazione passeggeri soggetta al divieto di immissione di acque di scarico domestiche ai sensi dell’articolo 9.01 paragrafo 3 deve garantire che le acque di scarico domestiche a bordo dell’imbarcazione siano raccolte in modo adeguato e depositate presso un centro o impianto di ritiro di cui all’articolo 8.02 paragrafo 3, se l’imbarcazione passeggeri non dispone di un impianto di depurazione a bordo giusta l’articolo 9.01 paragrafo 5.
 
 <sup>(5)</sup> I rifiuti raccolti di cui al paragrafo 1 vanno sistemati a bordo in recipienti di raccolta appropriati muniti dei pittogrammi corrispondenti.
 

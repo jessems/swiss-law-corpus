@@ -4,8 +4,8 @@ sr: "0.747.224.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/630"
 title: "Convention du 9 septembre 1996 relative à la collecte, au dépôt et à la réception des déchets survenant en navigation rhénane et intérieure (avec annexes)"
 lang: "fr"
-version: "2024-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20241212/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20241212-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/630/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-630-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>relative à la collecte, au dépôt et à la réception des déche
 
 Conclue à Strasbourg le 9 septembre 1996<br>Approuvée par l’Assemblée fédérale le 19 décembre 1997[^1]<br>Instrument de ratification déposé par la Suisse le 16 juillet 1998<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> novembre 2009
 
-(État le 12 décembre 2024)
+(État le 1<sup>er</sup> janvier 2025)
 
 La République fédérale d’Allemagne,<br>le Royaume de Belgique,<br>la République française,<br>le Grand Duché de Luxembourg,<br>le Royaume des Pays-Bas,<br>la Confédération suisse,
 
@@ -825,7 +825,9 @@ Cette interdiction ne s’applique pas aux bateaux à passagers:
 
 conformément aux dispositions applicables du Règlement de visite des bateaux du Rhin ou de la directive (UE) 2016/1629[^26].
 
-<sup>(5)</sup> L’interdiction prévue au par. 3 ci-dessus ne s’applique pas aux navires de mer dans les ports maritimes situés sur des voies de navigation maritime pour autant qu’ils sont soumis aux dispositions de la Convention internationale pour la prévention de la pollution par les navires (Marpol).
+<sup>(5)</sup> En outre, l’interdiction prévue au par. 3 ci-dessus ne s’applique pas aux bateaux à passagers qui disposent d’une station d’épuration de bord respectant les valeurs limites et de contrôle mentionnées à l’Appendice V.
+
+<sup>(6)</sup> L’interdiction prévue au par. 3 ci-dessus ne s’applique pas aux navires de mer dans les ports maritimes situés sur des voies de navigation maritime pour autant qu’ils sont soumis aux dispositions de la Convention internationale pour la prévention de la pollution par les navires (Marpol).
 
 ###### Art. 9.02[^27] Dérogations à l’interdiction de déversement des eaux usées<br>domestiques
 
@@ -848,7 +850,7 @@ Si possible les ordures ménagères doivent être déposées séparément selon 
 
 <sup>(3)</sup> Les exploitants des bateaux à passagers qui disposent d’une station d’épuration de bord conforme à l’appendice V doivent veiller eux-mêmes de manière appropriée au dépôt réglementaire des boues de curage, contre attestation sur la base des dispositions nationales.
 
-<sup>(4)</sup> Il incombe au conducteur d’un bateau à passagers soumis à l’interdiction du déversement d’eaux usées domestiques conformément à l’art. 9.01, par. 3, de s’assurer que les eaux usées domestiques sont collectées à bord du bateau d’une manière appropriée, puis déposées auprès d’une station ou installation prévue à l’art. 8.02, par. 3, si le bateau à passagers est dépourvu d’une station d’épuration de bord au sens de l’art. 9.01, par. 4.
+<sup>(4)</sup> Il incombe au conducteur d’un bateau à passagers soumis à l’interdiction du déversement d’eaux usées domestiques conformément à l’art. 9.01 par. 3, de s’assurer que les eaux usées domestiques sont collectées à bord du bateau d’une manière appropriée, puis déposées auprès d’une station ou installation prévue à l’art. 8.02 par. 3, si le bateau à passager est dépourvu d’une station d’épuration de bord au sens de l’art. 9.01, par. 5.
 
 <sup>(5)</sup> Les déchets collectés visés au par. 1 doivent être stockés à bord dans des récipients de collecte appropriés portant les pictogrammes correspondants.
 
