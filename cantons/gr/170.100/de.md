@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2023-10-01"
-source: "https://www.lexfind.ch/tolv/242117/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249162/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Gesetz über den Grossen Rat (Grossratsgesetz; GRG)
-Vom 8. Dezember 2005 (Stand 1. Oktober 2023)
+Vom 8. Dezember 2005 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 27 Abs. 5, 28 Abs. 3, 31, 32 Abs. 3 und 49 Abs. 2 der Kantonsverfassung2),
@@ -194,7 +194,8 @@ Kommissionen zu erzielen. Die nichtständigen Kommissionen konstituieren sich se
 Art. 20
 Parlamentarische Untersuchungskommission
 1
-Bedürfen Vorkommnisse von grosser Tragweite in der Staats- oder Justizverwaltung der besonderen Klärung, kann der Grosse Rat nach Anhören der Regierung beziehungsweise der obersten Gerichtsbehörden eine parlamentarische Untersuchungskommission einsetzen.
+Bedürfen Vorkommnisse von grosser Tragweite in der Staats- oder Justizverwaltung der besonderen Klärung, kann der Grosse Rat nach Anhören der Regierung beziehungsweise des Obergerichts eine parlamentarische Untersuchungskommission
+einsetzen. *
 2
 Die parlamentarische Untersuchungskommission ermittelt die Sachverhalte und beschafft weitere Beurteilungsgrundlagen. Sie erstattet dem Grossen Rat Bericht und
 stellt Antrag.
@@ -253,10 +254,10 @@ Allgemein
 1
 Die Kommissionen haben zur Beurteilung der ihnen zugewiesenen Geschäfte das
 Recht, die zweckdienlichen Auskünfte einzuholen und nach Anhören der Regierung,
-der obersten Gerichtsbehörde oder der Aufsichtskommissionen über die Notare und
-die Rechtsanwälte in die erforderlichen Amtsakten Einsicht zu nehmen.
+des Obergerichts oder des Justizgerichts in die erforderlichen Amtsakten Einsicht zu
+nehmen. *
 2
-Die gemäss diesem Abschnitt bestehenden Informations- und Prüfungsrechte gegenüber den Gerichten und Aufsichtskommissionen über die Notare und die Rechtsanwälte beziehen sich in jedem Fall nur auf Fragen der Geschäftsführung und Justizverwaltung.
+Die gemäss diesem Abschnitt bestehenden Informations- und Prüfungsrechte gegenüber den richterlichen Behörden beziehen sich nur auf Fragen der Justizverwaltung. *
 Art. 28
 2. Weitere Informationsrechte
 1
@@ -277,6 +278,7 @@ Geschäftsprüfungskommission
 1
 Der Geschäftsprüfungskommission stehen alle Informationsrechte zu, welche sie
 zur Erfüllung der ihr übertragenen Aufgaben benötigt.
+
 6
 
 170.100
@@ -331,7 +333,8 @@ erwachsen.
 Art. 34
 Kommission für Justiz und Sicherheit; besondere Informationsrechte
 1
-Die Kommission für Justiz und Sicherheit kann im Rahmen ihrer Aufsicht bezüglich Geschäftsführung und Justizverwaltung, sofern dies zur Erfüllung ihrer Aufgaben von Bedeutung ist, vom Kantons- und Verwaltungsgericht sowie von den Aufsichtskommissionen über die Notare und die Rechtsanwälte neben den für Sachkommissionen vorgesehenen allgemeinen Informationsrechten insbesondere: *
+Die Kommission für Justiz und Sicherheit kann im Rahmen ihrer Aufsicht bezüglich der Justizverwaltung, sofern dies zur Erfüllung ihrer Aufgaben von Bedeutung
+ist, vom Obergericht sowie vom Justizgericht neben den für Sachkommissionen vorgesehenen allgemeinen Informationsrechten insbesondere: *
 a)
 schriftliche Berichte verlangen;
 b)
@@ -367,15 +370,16 @@ die Herausgabe sämtlicher Amtsakten verlangen, die sie zur Erfüllung ihres
 Auftrages benötigt;
 f)
 Augenscheine vornehmen.
+2
+Für die Befragung von Zeugen gelten sinngemäss die einschlägigen Bestimmungen
+der Zivilprozessordnung4).
+4)
 
 8
 
+BR 320.000
+
 170.100
-2
-
-Für die Befragung von Zeugen gelten sinngemäss die einschlägigen Bestimmungen
-der Zivilprozessordnung4).
-
 3.3. AMTSGEHEIMNIS
 Art. 36
 
@@ -383,7 +387,11 @@ Entbindung
 1. Im Allgemeinen
 1
 Mitglieder der Regierung und Personen aus der Verwaltung können durch die Regierung für die Erteilung von Auskünften vom Amtsgeheimnis entbunden und zur
-Herausgabe von Amtsakten ermächtigt werden, die dem Amtsgeheimnis unterstehen. Bei Richtern und Personen der Justizverwaltung sind hiefür die obersten Gerichtsbehörden zuständig.
+Herausgabe von Amtsakten ermächtigt werden, die dem Amtsgeheimnis unterstehen. *
+2
+Mitglieder der richterlichen Behörden und der weiteren unter der Aufsicht des
+Obergerichts stehenden Behörden können durch das Obergericht für die Erteilung
+von Auskünften vom Amtsgeheimnis entbunden oder zur Herausgabe von Amtsakten ermächtigt werden, die dem Amtsgeheimnis unterstehen. *
 Art. 37
 2. Gegenüber Kommissionen
 1
@@ -408,19 +416,16 @@ Stellvertretung
 1
 Ist ein Mitglied verhindert, an einer Session des Rates teilzunehmen, so ist es durch
 eine Stellvertreterin oder einen Stellvertreter zu ersetzen. Über die Zulassung entscheidet, wenn dagegen Einspruch erhoben wird, der Rat.
-
-4)
-
-BR 320.000
-
-9
-
-170.100
 Art. 41
 Beschlussfähigkeit
 1
 Um gültige Beschlüsse fassen zu können, muss wenigstens die Hälfte aller Mitglieder bei der Verhandlung und der Abstimmung anwesend sein.
+
+9
+
+170.100
 2
+
 Soweit infolge gesetzlicher Ausstandsgründe die Hälfte der Mitgliederzahl nicht
 erreicht wird, ist der Rat gleichwohl beschlussfähig.
 Art. 42
@@ -458,15 +463,14 @@ Videoüberwachung
 1
 Die Räumlichkeiten im Grossratsgebäude, Chur, können auf Anordnung der Präsidentenkonferenz mittels Videokameras überwacht werden. Die Überwachung dient
 ausschliesslich der Klärung strafrechtlich relevanter Sachverhalte.
+2
+Die Videoaufnahmen werden gespeichert und sind – sofern nicht innert 72 Stunden
+nach dem Ende der Session eine schriftliche Verfügung eines Strafverfolgungsorgans vorliegt, die die Löschung untersagt – innert 120 Stunden nach dem Ende der
+Session durch das Ratssekretariat zu löschen.
 
 10
 
 170.100
-2
-
-Die Videoaufnahmen werden gespeichert und sind – sofern nicht innert 72 Stunden
-nach dem Ende der Session eine schriftliche Verfügung eines Strafverfolgungsorgans vorliegt, die die Löschung untersagt – innert 120 Stunden nach dem Ende der
-Session durch das Ratssekretariat zu löschen.
 Art. 45 *
 
 …
@@ -509,13 +513,12 @@ Antrag auf Direktbeschluss
 1
 Mit dem Antrag auf Direktbeschluss kann verlangt werden, dass der Grosse Rat im
 Bereich seiner eigenen Zuständigkeit einen Beschluss fasst.
+2
+Gegenstand eines solchen Antrages kann insbesondere die Ausübung bundesstaatlicher Mitwirkungsrechte sein.
 
 11
 
 170.100
-2
-
-Gegenstand eines solchen Antrages kann insbesondere die Ausübung bundesstaatlicher Mitwirkungsrechte sein.
 Art. 51
 Parlamentarische Initiative
 1
@@ -552,16 +555,18 @@ die Parteien.
 Mutwilligen Beschwerdeführern kann er überdies eine Busse bis zu 500 Franken
 auferlegen.
 
-12
-
-170.100
 5.3. AUFSICHTSBESCHWERDEN
 Art. 56
 Instruktion und Antragstellung
 1
 An den Grossen Rat gerichtete Aufsichtsbeschwerden gegen die Regierung werden
-von der Geschäftsprüfungskommission, solche gegen das Kantons- und das Verwaltungsgericht von der Kommission für Justiz und Sicherheit instruiert. *
+von der Geschäftsprüfungskommission, solche gegen das Obergericht und das Justizgericht von der Kommission für Justiz und Sicherheit instruiert. *
+
+12
+
+170.100
 2
+
 Die instruierende Kommission nimmt alle sachdienlichen Abklärungen vor und unterbreitet dem Grossen Rat auf die nächste Session hin Bericht und Antrag.
 3
 Auf das Verfahren finden die Bestimmungen des Verwaltungsrechtspflegegesetzes
@@ -590,13 +595,6 @@ der Regierung, schriftlich einzureichen.
 2
 Sie müssen die Unterschriften von mindestens 25 Ratsmitgliedern tragen.
 
-5)
-
-BR 110.100
-
-13
-
-170.100
 6. Geschäftsverkehr zwischen der Regierung und dem Grossen
 Rat
 6.1. POLITISCHE UND STRATEGISCHE PLANUNGEN
@@ -604,7 +602,15 @@ Art. 60
 Grundsatz
 1
 Der Grosse Rat und die Regierung wirken bei politischen und strategischen Planungen zusammen.
+5)
+
+BR 110.100
+
+13
+
+170.100
 2
+
 Grundlagen werden gemeinsam erarbeitet und genutzt und Planungen inhaltlich
 koordiniert.
 3
@@ -638,10 +644,6 @@ Art. 63 *
 Der Grosse Rat definiert periodisch die Wirkung für jede im Globalbudget festgelegte Produktgruppe.
 2
 Der Grosse Rat legt damit den beabsichtigten Nutzen fest und überprüft diesen.
-
-14
-
-170.100
 Art. 64
 5. Beschlussfassung und Aufträge *
 1
@@ -650,6 +652,9 @@ genommen.
 2
 Der Grosse Rat kann zur Weiterführung der Planungen und zur inhaltlichen Koordination Beschlüsse fassen und der Regierung Aufträge erteilen.
 
+14
+
+170.100
 6.1.A RECHTSETZUNG *
 Art. 64a *
 Information
@@ -659,6 +664,13 @@ macht die Regierung nähere Ausführungen über den Inhalt einer vorgesehenen re
 2
 Soweit möglich, unterbreitet die Regierung den Entwurf zur regierungsrätlichen
 Ausführungsverordnung der zuständigen Kommission zur Information.
+Art. 64b *
+Botschaften
+1
+Die Regierung begründet ihre Beschlüsse in der Regel durch Botschaften.
+2
+Botschaften, die hauptsächlich Angelegenheiten der Justizverwaltung betreffen,
+sind in Zusammenarbeit mit dem Obergericht auszuarbeiten.
 
 6.2. BESONDERE BERICHTE
 Art. 65
@@ -683,15 +695,15 @@ nehmen.
 2
 Der Grosse Rat nimmt von solchen Berichten zustimmend, ablehnend, in Form einer Erklärung oder ohne Stellungnahme Kenntnis.
 
-15
-
-170.100
 6.3. AUSSENBEZIEHUNGEN
 Art. 67
 Information
 1
 Die Regierung informiert den Grossen Rat in dessen Kompetenzbereich laufend
 und umfassend über wichtige Vorhaben im Bereich der internationalen und interkantonalen Zusammenarbeit sowie über den Stand von Verhandlungen.
+15
+
+170.100
 Art. 68
 Mitwirkung
 1
@@ -700,11 +712,50 @@ Rechtssetzungsbereich.
 2
 Die Kommissionen stehen der Regierung während den Vertragsverhandlungen beratend zur Seite und können dieser Vorschläge zum Inhalt der Verträge unterbreiten.
 
+6a. Geschäftsverkehr zwischen dem Obergericht und dem
+Grossen Rat *
+Art. 68a *
+Anträge
+1
+Das Obergericht kann beim Grossen Rat beantragen, die Regierung zu beauftragen,
+eine die Justizverwaltung betreffende Verfassungs- oder Gesetzesvorlage auszuarbeiten.
+2
+Das Obergericht legt dem Grossen Rat solche Anträge über die Regierung vor.
+3
+Die Regierung darf die Anträge des Obergerichts nicht abändern. Sie kann Bemerkungen und abweichende Anträge formulieren.
+4
+Im Übrigen richten sich die Behandlung und die Beratung des Antrags des Obergerichts nach den Regelungen, die für die Behandlung von Aufträgen der Mitglieder
+des Grossen Rates gelten.
+Art. 68b *
+Beteiligung an Rats- und Kommissionssitzungen
+1
+Die Präsidentin oder der Präsident des Obergerichts kann an Sitzungen des Grossen
+Rates und seiner Kommissionen teilnehmen:
+a)
+über die Justiz betreffende Finanzhaushaltsgeschäfte;
+b)
+über den Geschäftsbericht des Obergerichts;
+c)
+über vom Obergericht angeregte Verfassungs- oder Gesetzesänderungen;
+d)
+über Rechtsetzungsvorhaben, die hauptsächlich die Justizverwaltung betreffen.
+2
+Die Präsidentin oder der Präsident des Obergerichts hat beratende Stimme und
+kann Anträge stellen. Sie oder er kann sich von Personen aus der Justizverwaltung
+oder von aussenstehenden Sachverständigen begleiten lassen.
+
 7. Schlussbestimmungen
 Art. 69
 Geschäftsordnung
 1
 Der Grosse Rat erlässt eine Geschäftsordnung6) für den Ratsbetrieb und zur näheren Ausführung der Bestimmungen dieses Gesetzes.
+6)
+
+16
+
+BR 170.140
+
+170.100
 Art. 70
 
 Übergangsbestimmungen
@@ -724,20 +775,8 @@ Aufhebung und Änderung bisherigen Rechts *
 1
 Mit dem In-Kraft-Treten dieses Gesetzes wird das Gesetz über die Vertretung der
 Kreise im Grossen Rat des Kantons Graubünden vom 4. Juni 19727) aufgehoben.
-
-6)
-7)
-
-16
-
-BR 170.140
-AGS 1972, 141 und AGS 1995, 3426
-
-170.100
 2 8)
-
 *
-
 Art. 73
 Referendum und In-Kraft-Treten
 1
@@ -748,8 +787,10 @@ Dieses Gesetz tritt unter Vorbehalt des nachstehenden Absatzes 3 am 1. August
 3
 Artikel 71 tritt am 1. Juni 2006 in Kraft.
 
+7)
 8)
 
+AGS 1972, 141 und AGS 1995, 3426
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 
 17
@@ -803,6 +844,17 @@ Beschluss
 16.02.2021
 16.02.2021
 14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 18
 
@@ -851,7 +903,18 @@ Inkrafttreten
 01.10.2021
 01.10.2021
 01.10.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.10.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Erlass
@@ -898,7 +961,18 @@ Art. 3
 Art. 4
 Art. 5
 Anhang 1
+Art. 20 Abs. 1
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 34 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 2
+Art. 56 Abs. 1
 Art. 57 Abs. 1
+Art. 64b
+Titel 6a.
+Art. 68a
+Art. 68b
 
 Änderung
 Erstfassung
@@ -946,6 +1020,17 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 4571
@@ -974,6 +1059,17 @@ AGS Fundstelle
 2021-032
 2021-032
 2021-032
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 2023-008
 
 170.100
@@ -1003,12 +1099,19 @@ Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 12 Abs. 1
 Art. 18 Abs. 4
+Art. 20 Abs. 1
 Art. 24
+Art. 27 Abs. 1
+Art. 27 Abs. 2
 Art. 29 Abs. 4
 Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 36 Abs. 1
+Art. 36 Abs. 2
 Art. 44a
 Art. 45
 Art. 52 Abs. 1
+Art. 56 Abs. 1
 Art. 56 Abs. 1
 Art. 56 Abs. 3
 Art. 57 Abs. 1
@@ -1021,6 +1124,10 @@ Art. 63
 Art. 64
 Titel 6.1.a
 Art. 64a
+Art. 64b
+Titel 6a.
+Art. 68a
+Art. 68b
 Art. 72
 Art. 72 Abs. 2
 Anhang 1
@@ -1050,13 +1157,20 @@ Beschluss
 18.04.2012
 19.04.2016
 18.04.2012
+14.06.2022
 30.08.2007
+14.06.2022
+14.06.2022
 31.08.2006
 20.10.2015
+14.06.2022
+14.06.2022
+14.06.2022
 23.04.2013
 19.10.2006
 31.08.2006
 20.10.2015
+14.06.2022
 31.08.2006
 14.06.2022
 17.10.2006
@@ -1068,6 +1182,10 @@ Beschluss
 17.10.2006
 09.12.2020
 09.12.2020
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 18.04.2012
 18.04.2012
 13.01.2015
@@ -1097,13 +1215,20 @@ Inkrafttreten
 01.08.2012
 01.11.2016
 01.08.2012
+01.01.2025
 01.01.2008
+01.01.2025
+01.01.2025
 01.01.2008
 01.01.2017
+01.01.2025
+01.01.2025
+01.01.2025
 28.08.2013
 01.01.2008
 01.01.2007
 01.01.2017
+01.01.2025
 01.01.2007
 01.10.2023
 01.05.2007
@@ -1115,6 +1240,10 @@ Inkrafttreten
 01.05.2007
 01.04.2021
 01.04.2021
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.08.2012
 01.08.2012
 01.01.2016
@@ -1144,11 +1273,18 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
+eingefügt
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1160,6 +1296,10 @@ aufgehoben
 eingefügt
 totalrevidiert
 Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 Titel geändert
@@ -1185,14 +1325,25 @@ AGS Fundstelle
 2015-005
 2021-032
 2016-019
+2023-008
+2023-008
+2023-008
 2006, 4571
 2016-001
+2023-008
+2023-008
+2023-008
 2006, 3309
 2016-001
+2023-008
 2006, 3309
 2023-008
 2021-013
 2021-013
+2023-008
+2023-008
+2023-008
+2023-008
 2015-005
 2021-032
 
