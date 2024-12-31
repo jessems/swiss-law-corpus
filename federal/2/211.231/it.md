@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/782"
 title: "Legge federale del 18 giugno 2004 sull'unione domestica registrata di coppie omosessuali (Legge sull'unione domestica registrata, LUD)"
 short: "LUD"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2005-782-20230101-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/782/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2005-782-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’unione domestica registrata<br>di coppie omosessuali
 
 (Legge sull’unione domestica registrata, LUD)
 
-del 18 giugno 2004 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
+del 18 giugno 2004 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -46,20 +46,34 @@ La presente legge disciplina gli effetti e lo scioglimento nonché la conversion
 
 ## Sezione 3: Annullamento
 
-###### Art. 9 Annullabilità assoluta
+###### Art. 9[^7] Annullabilità assoluta: cause generali
 
-<sup>1</sup>
+L’unione domestica registrata è dichiarata nulla se:
 
-Qualsiasi interessato può in ogni tempo domandare al giudice l’annullamento dell’unione domestica registrata se:
+- a. al momento della registrazione uno dei partner era già coniugato o vincolato da un’unione domestica registrata e il matrimonio o l’unione domestica registrata contratti in precedenza non sono stati sciolti;
+- b. al momento della registrazione dell’unione domestica uno dei partner non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;
+- c. i partner sono parenti in linea retta oppure fratelli o sorelle germani, consanguinei o uterini;
+- d. uno dei partner non intendeva creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri;
+- e. non corrispondeva alla libera volontà di uno dei partner.
 
-- a. al momento della registrazione dell’unione domestica uno dei partner non era capace di discernimento e da allora non ha riacquistato la capacità di discernimento;
-- b.**[^7]** i partner sono parenti in linea retta oppure fratelli o sorelle germani, consanguinei o uterini;
-- b<sup>bis</sup>.[^8] al momento della costituzione dell’unione domestica registrata uno dei partner era già coniugato o vincolato da un’unione domestica registrata e il matrimonio o l’unione domestica registrata contratti in precedenza non sono stati sciolti;
-- c.[^9] uno dei partner non intendeva creare una comunione di vita bensì eludere le disposizioni relative all’ammissione e al soggiorno degli stranieri;
-- d.[^10] l’unione domestica registrata non corrispondeva alla libera volontà di uno dei partner;[^11]
-- e.[^12] uno dei partner è minorenne, salvo che interessi preponderanti dello stesso impongano il proseguimento dell’unione.
+###### Art. 9a[^8] Annullabilità assoluta: unione domestica registrata con minorenni
 
-<sup>2</sup> Durante l’unione domestica registrata l’azione di annullamento è promossa d’ufficio dall’autorità competente nel domicilio dei partner. Compatibilmente con i loro compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere nulla un’unione domestica registrata ne informano l’autorità competente per promuovere l’azione.[^13]
+<sup>1</sup> Il giudice dichiara nulla l’unione domestica registrata se uno dei partner era minorenne al momento della registrazione e non ha ancora compiuto il venticinquesimo anno di età al momento della promozione dell’azione.
+
+<sup>2</sup>
+
+L’unione domestica registrata è tuttavia valida se il partner in questione:
+
+- a. è ancora minorenne e il giudice giunge eccezionalmente alla conclusione che interessi preponderanti dello stesso impongano il proseguimento dell’unione e che ciò corrisponda alla sua libera volontà; o
+- b. è divenuto maggiorenne e il giudice giunge alla conclusione che esprima liberamente la volontà di mantenere l’unione.
+
+###### Art. 9b[^9] Annullabilità assoluta: unione domestica registrata con minorenni
+
+- [tab] <sup>1</sup> L’azione di annullamento dell’unione domestica registrata è promossa d’ufficio dall’autorità cantonale competente al domicilio dei partner; la può inoltre proporre qualsiasi interessato. Compatibilmente con i loro compiti, le autorità della Confederazione e dei Cantoni che hanno motivo di ritenere nulla un’unione domestica registrata ne informano l’autorità competente per promuovere l’azione.
+
+<sup>2</sup> L’annullamento di un’unione domestica già sciolta non è proponibile d’ufficio; lo può tuttavia proporre qualsiasi interessato.
+
+<sup>3</sup> L’azione è proponibile in ogni tempo. L’azione di annullamento per minore età di un partner al momento della registrazione dell’unione domestica deve tuttavia essere promossa prima che il partner in questione compia il venticinquesimo anno di età.
 
 ###### Art. 10 Annullabilità relativa
 
@@ -83,7 +97,7 @@ Qualsiasi interessato può in ogni tempo domandare al giudice l’annullamento d
 
 I partner si devono assistenza e rispetto reciproci.
 
-###### Art. 12a[^14] Cognome
+###### Art. 12a[^10] Cognome
 
 <sup>1</sup> Ciascun partner conserva il proprio cognome.
 
@@ -91,7 +105,7 @@ I partner si devono assistenza e rispetto reciproci.
 
 ###### Art. 13 Mantenimento
 
-<sup>1</sup> I partner provvedono in comune, ciascuno nella misura delle proprie forze, al debito mantenimento dell’unione domestica. Per il rimanente si applicano per analogia gli articoli 163–165 del Codice civile (CC)[^15].[^16]
+<sup>1</sup> I partner provvedono in comune, ciascuno nella misura delle proprie forze, al debito mantenimento dell’unione domestica. Per il rimanente si applicano per analogia gli articoli 163–165 del Codice civile (CC)[^11].[^12]
 
 <sup>2</sup> Se i partner non possono accordarsi in proposito, il giudice stabilisce, ad istanza di parte, i contributi pecuniari per il mantenimento dell’unione domestica. Tali contributi possono essere pretesi per il futuro e per l’anno precedente l’istanza.
 
@@ -139,7 +153,7 @@ Ad istanza di parte, il giudice:
 
 <sup>3</sup> Un partner può parimenti proporre l’istanza se l’altro rifiuta la convivenza senza valido motivo.
 
-<sup>3bis</sup> Se una persona ha adottato il figlio minorenne del partner, il giudice prende le misure necessarie secondo gli articoli 270–327*c* CC[^17].[^18]
+<sup>3bis</sup> Se una persona ha adottato il figlio minorenne del partner, il giudice prende le misure necessarie secondo gli articoli 270–327*c* CC[^13].[^14]
 
 <sup>4</sup> In caso di modifica delle circostanze, il giudice, ad istanza di parte, adatta o revoca le misure prese.
 
@@ -185,9 +199,9 @@ Se un bene è in comproprietà dei partner, il partner che provi d’avere un in
 
 ###### Art. 25 Convenzione patrimoniale
 
-<sup>1</sup> I partner possono concordare mediante convenzione patrimoniale una regolamentazione speciale per il caso in cui l’unione domestica registrata sia sciolta. Possono segnatamente convenire che i beni siano divisi conformemente agli articoli 196–219 CC[^19].[^20]
+<sup>1</sup> I partner possono concordare mediante convenzione patrimoniale una regolamentazione speciale per il caso in cui l’unione domestica registrata sia sciolta. Possono segnatamente convenire che i beni siano divisi conformemente agli articoli 196–219 CC[^15].[^16]
 
-<sup>2</sup> ...[^21]
+<sup>2</sup> ...[^17]
 
 <sup>3</sup> La convenzione patrimoniale è stipulata per atto pubblico firmato dai contraenti e, se del caso, dal rappresentante legale.
 
@@ -195,19 +209,19 @@ Se un bene è in comproprietà dei partner, il partner che provi d’avere un in
 
 ## Sezione 3: Effetti particolari
 
-###### Art. 26[^22]
+###### Art. 26[^18]
 
 ###### Art. 27 Figli del partner
 
 <sup>1</sup> Se uno dei partner ha figli, l’altro lo assiste in modo adeguato nell’adempimento del suo obbligo di mantenimento e nell’esercizio dell’autorità parentale e lo rappresenta ove le circostanze lo richiedano. I diritti dei genitori rimangono in ogni caso salvaguardati.
 
-<sup>2</sup> In caso di sospensione della vita comune o di scioglimento dell’unione domestica registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274*a*CC[^23], conferire il diritto di intrattenere relazioni personali.
+<sup>2</sup> In caso di sospensione della vita comune o di scioglimento dell’unione domestica registrata, l’autorità tutoria può, alle condizioni di cui all’articolo 274*a*CC[^19], conferire il diritto di intrattenere relazioni personali.
 
-###### Art. 27a[^24] Adozione del figliastro
+###### Art. 27a[^20] Adozione del figliastro
 
-Se una persona ha adottato il figlio minorenne del partner, si applicano per analogia gli articoli 270–327*c* CC[^25].
+Se una persona ha adottato il figlio minorenne del partner, si applicano per analogia gli articoli 270–327*c* CC[^21].
 
-###### Art. 28[^26] Adozione e medicina riproduttiva
+###### Art. 28[^22] Adozione e medicina riproduttiva
 
 Chi è vincolato da un’unione domestica registrata non può adottare congiuntamente né valersi di tecniche di procreazione medicalmente assistita.
 
@@ -229,7 +243,7 @@ Un partner può domandare lo scioglimento dell’unione domestica registrata se 
 
 ## Sezione 2: Effetti
 
-###### Art. 30a[^27] Cognome
+###### Art. 30a[^23] Cognome
 
 Il partner che ha cambiato cognome in occasione della registrazione dell’unione domestica conserva il nuovo cognome anche dopo lo scioglimento della stessa; può tuttavia dichiarare in ogni tempo all’ufficiale dello stato civile di voler riprendere il proprio cognome da celibe o nubile.
 
@@ -242,7 +256,7 @@ Il partner che ha cambiato cognome in occasione della registrazione dell’union
 Salvo clausola contraria, i partner non possono avanzare pretese per disposizioni a causa di morte:
 
 - 1. dopo lo scioglimento giudiziale dell’unione domestica registrata;
-- 2. dopo il decesso di uno di essi durante un procedimento di scioglimento dell’unione domestica registrata che implica la perdita della porzione legittima del partner superstite.[^28]
+- 2. dopo il decesso di uno di essi durante un procedimento di scioglimento dell’unione domestica registrata che implica la perdita della porzione legittima del partner superstite.[^24]
 
 ###### Art. 32 Attribuzione dell’abitazione comune
 
@@ -264,11 +278,11 @@ Le prestazioni di uscita della previdenza professionale acquisite durante l’un
 
 <sup>3</sup> Un partner può inoltre esigere contributi di mantenimento adeguati se si trova in stato di bisogno in seguito allo scioglimento dell’unione domestica registrata e si può ragionevolmente pretendere dall’altro, dato l’insieme delle circostanze, il versamento di contributi di mantenimento.
 
-<sup>4</sup> Per il rimanente si applicano per analogia gli articoli 125 capoversi 2 e 3 nonché 126–134 CC[^29].[^30]
+<sup>4</sup> Per il rimanente si applicano per analogia gli articoli 125 capoversi 2 e 3 nonché 126–134 CC[^25].[^26]
 
-# Capitolo 4a: Conversione dell’unione domestica registrata in matrimonio[^31]
+# Capitolo 4a: Conversione dell’unione domestica registrata in matrimonio[^27]
 
-###### Art. 35[^32] Dichiarazione di conversione
+###### Art. 35[^28] Dichiarazione di conversione
 
 <sup>1</sup> In qualunque momento, i partner possono dichiarare congiuntamente a qualsiasi ufficiale dello stato civile di voler convertire l’unione domestica registrata in matrimonio.
 
@@ -278,7 +292,7 @@ Le prestazioni di uscita della previdenza professionale acquisite durante l’un
 
 <sup>4</sup> Il Consiglio federale emana le disposizioni di esecuzione.
 
-###### Art. 35a[^33] Effetti della dichiarazione di conversione
+###### Art. 35a[^29] Effetti della dichiarazione di conversione
 
 <sup>1</sup> Dal momento in cui la dichiarazione di conversione è firmata, i partner sono considerati coniugati.
 
@@ -296,11 +310,17 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 ###### Art. 37 Coordinamento con modifiche di altre leggi
 
-...[^34]
+...[^30]
 
-###### Art. 37a[^35] Disposizione transitoria della modifica del 30 settembre 2011
+###### Art. 37a[^31] Disposizione transitoria della modifica del 30 settembre 2011
 
 Se l’unione domestica è stata registrata prima dell’entrata in vigore della modifica del 30 settembre 2011 del Codice civile, i partner possono, entro un anno dall’entrata in vigore di tale modifica, dichiarare all’ufficiale dello stato civile di voler assumere un cognome comune; possono scegliere tra il cognome da celibe o nubile di uno di loro.
+
+###### Art. 37b[^32] Disposizioni transitorie della modifica del 14 giugno 2024
+
+<sup>1</sup> L’annullamento delle unioni domestiche con minorenni registrate prima dell’entrata in vigore della modifica del 14 giugno 2024 è retto dal nuovo diritto.
+
+<sup>2</sup> Se all’entrata in vigore della presente modifica entrambi i partner hanno compiuto il diciottesimo anno di età, la causa di annullamento può essere invocata soltanto dal partner che era minorenne al momento della registrazione dell’unione domestica e non ha ancora compiuto il venticinquesimo anno di età nel momento in cui è promossa l’azione.
 
 ###### Art. 38 Referendum ed entrata in vigore
 
@@ -308,7 +328,7 @@ Se l’unione domestica è stata registrata prima dell’entrata in vigore della
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2007[^36]
+Data dell’entrata in vigore: 1° gennaio 2007[^33]
 
 Allegato
 
@@ -316,7 +336,7 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^37]
+...[^34]
 
 [^1]: RS 101
 [^2]: FF 2003 1165
@@ -324,34 +344,31 @@ Allegato
 [^4]: RU 2021 747
 [^5]: Abrogati dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), con effetto dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
 [^6]: Abrogati dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), con effetto dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^7]: Nuovo testo giusta l’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^8]: Introdotta dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^9]: Introdotta dall’all. n. II 5 della LF del 16 dic. 2005 sugli stranieri, in vigore dal 1° gen. 2008 (RU 2007 5437; FF 2002 3327).
-[^10]: Introdotta dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^11]: Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-[^12]: Introdotta dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^13]: Per. introdotto dal n. I 4 della LF del 15 giu. 2012 sulle misure contro i matrimoni forzati, in vigore dal 1° lug. 2013 (RU 2013 1035; FF 2011 1987).
-[^14]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^7]: Nuovo testo giusta l’all. n. 3 della LF del 14 giu. 2024 (Misure contro i matrimoni con minorenni), in vigore dal 1° gen. 2025 (RU 2024 590; FF 2023 2127).
+[^8]: Introdotto dall’all. n. 3 della LF del 14 giu. 2024 (Misure contro i matrimoni con minorenni), in vigore dal 1° gen. 2025 (RU 2024 590; FF 2023 2127).
+[^9]: Introdotto dall’all. n. 3 della LF del 14 giu. 2024 (Misure contro i matrimoni con minorenni), in vigore dal 1° gen. 2025 (RU 2024 590; FF 2023 2127).
+[^10]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^11]: RS 210
+[^12]: Per. introdotto dall’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^13]: RS 210
+[^14]: Introdotto dall’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
 [^15]: RS 210
-[^16]: Per. introdotto dall’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^17]: RS 210
-[^18]: Introdotto dall’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^16]: Nuovo testo del per. giusta l’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^17]: Abrogato dall’all. n. 1 della LF del 18 dic. 2020 (Diritto successorio), con effetto dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
+[^18]: Abrogato dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), con effetto dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
 [^19]: RS 210
-[^20]: Nuovo testo del per. giusta l’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^21]: Abrogato dall’all. n. 1 della LF del 18 dic. 2020 (Diritto successorio), con effetto dal 1° gen. 2023 (RU 2021 312; FF 2018 4901).
-[^22]: Abrogato dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), con effetto dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^23]: RS 210
-[^24]: Introdotto dall’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^20]: Introdotto dall’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^21]: RS 210
+[^22]: Nuovo testo giusta l’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
+[^23]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^24]: Nuovo testo giusta l’all. n. 1 della LF del 18 dic. 2020 (Diritto successorio), in vigore 1° gen. 2023 (RU 2021 312; FF 2018 4901).
 [^25]: RS 210
 [^26]: Nuovo testo giusta l’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^27]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^28]: Nuovo testo giusta l’all. n. 1 della LF del 18 dic. 2020 (Diritto successorio), in vigore 1° gen. 2023 (RU 2021 312; FF 2018 4901).
-[^29]: RS 210
-[^30]: Nuovo testo giusta l’all. n. 1 della LF del 17 giu. 2016 (Adozione), in vigore dal 1° gen. 2018 (RU 2017 3699; FF 2015 793).
-[^31]: Introdotto dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^32]: Nuovo testo giusta l’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^33]: Introdotto dal l’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
-[^34]: Le disp. di coordinazione possono essere consultate alla RU 2005 5685.
-[^35]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
-[^36]: DCF del 9 dic. 2005.
-[^37]: Le mod. possono essere consultate alla RU 2005 5685.
+[^27]: Introdotto dall’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^28]: Nuovo testo giusta l’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^29]: Introdotto dal l’all. n. 1 della LF del 18 dic. 2020 (Matrimonio per tutti), in vigore dal 1° lug. 2022 (RU 2021 747; FF 2019 7151; 2020 1135).
+[^30]: Le disp. di coordinazione possono essere consultate alla RU 2005 5685.
+[^31]: Introdotto dal n. II 2 della LF del 30 set. 2011 (Cognome e cittadinanza), in vigore dal 1° gen. 2013 (RU 2012 2569; FF 2009 6577 6585).
+[^32]: Introdotto dall’all. n. 3 della LF del 14 giu. 2024 (Misure contro i matrimoni con minorenni), in vigore dal 1° gen. 2025 (RU 2024 590; FF 2023 2127).
+[^33]: DCF del 9 dic. 2005.
+[^34]: Le mod. possono essere consultate alla RU 2005 5685.
