@@ -3,583 +3,302 @@ jurisdiction: "GR"
 number: "430.300"
 title: "Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/242188/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263288/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9773"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-430.300
+Ordinanza sul finanziamento del disavanzo delle istituzioni della formazione professionale e delle offerte di formazione continua \* (Ordinanza sul disavanzo)
 
-Ordinanza sul finanziamento del disavanzo delle istituzioni
-della formazione professionale e delle offerte di formazione
-continua * (Ordinanza sul disavanzo)
-del 5 febbraio 2008 (stato 1 gennaio 2016)
+del 5 febbraio 2008 (stato 1 gennaio 2025)
 
 emanata dal Governo il 5 febbraio 2008
-visto l'art. 45 della Costituzione cantonale1)
 
-1. Disposizioni generali
-Art. 1
-Campo d'applicazione
-1
-La presente ordinanza si applica alle istituzioni non cantonali della formazione professionale che, conformemente alla legge, hanno diritto all'assunzione del disavanzo
-per le loro prestazioni a favore della formazione professionale.
-Art. 2
-Contratto quadro
-1
-Con il contratto quadro, all'ente responsabile di un'istituzione viene conferito un
-mandato di prestazioni che dà diritto a sussidi dell'ente pubblico conformemente alla
-legge sulla formazione professionale e sulle offerte di formazione continua.
-Art. 3
-Contratto annuale
-1
-Nel contratto annuale vengono convenute le norme valide per l'anno d'esercizio seguente.
-Art. 4
-Domanda di sussidi
-1
-Le domande di sussidi vanno inoltrate per iscritto all'ufficio che secondo l'ordinanza sulla formazione professionale e sulle offerte di formazione continua è competente per il settore in questione, allegando una proposta di accordo di prestazioni su modulo apposito e tutta la documentazione necessaria.
+visto l'art. 45 della Costituzione cantonale[^1]
 
-1)
+# 1. Disposizioni generali
 
-CSC 110.100
+###### Art. 1 Campo d'applicazione
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> La presente ordinanza si applica alle istituzioni non cantonali della formazione professionale che, conformemente alla legge, hanno diritto all'assunzione del disavanzo per le loro prestazioni a favore della formazione professionale.
 
-1
+###### Art. 2 Contratto quadro
 
-430.300
-Art. 5
-Preventivo
-1
-Per il loro preventivo e rendiconto, le istituzioni aventi diritto a sussidi utilizzano il
-modello contabile armonizzato dell'ente pubblico.
-2
-Il preventivo dettagliato e motivato per l'anno d'esercizio seguente va inoltrato
-all'Ufficio utilizzando l'apposito modulo. Ogni aumento dei posti in organico va richiesto e motivato prima o insieme all'inoltro della rispettiva documentazione di preventivo. Modifiche rispetto all'anno precedente vanno comunicate in modo chiaro e
-comprensibile.
-Art. 6
-Rendiconto
-1
-Il conto annuale va inoltrato all'Ufficio, al più tardi tre mesi dopo la chiusura dei
-conti, insieme a tutta la documentazione determinante per il calcolo del sussidio, in
-particolare la domanda di sussidio, gli elenchi degli apprendisti e delle classi e gli
-orari delle lezioni.
-2
-Per tutti gli impiegati della scuola, vanno anche inoltrati gli organici, il genere e il
-numero di impieghi computabili, il quadro salariale, il volume di impiego, il mansionario e i requisiti di formazione.
-Art. 7 *
-Valutazione della sostanza e ammortamenti
-1
-Le valutazioni della sostanza e gli ammortamenti vanno effettuati secondo le disposizioni della legislazione sulla gestione finanziaria 2), nonché secondo le disposizioni
-di leggi speciali.
-Art. 8
-Dimensioni delle classi
-1
-Si deve mirare ad avere classi di 22 - 24 apprendisti.
-2
-Se sostenibile dal punto di vista pedagogico e possibile dal punto di vista organizzativo, per ottenere classi di dimensioni economiche le scuole professionali di base
-devono unire parzialmente o totalmente anche classi di professioni affini e, rispettivamente o, di diversi anni di apprendistato e specializzazioni.
-3
-Su richiesta motivata, l'Ufficio può autorizzare la gestione di classi e gruppi di meno di dieci apprendisti. Le domande vanno inoltrate all'Ufficio almeno dieci giorni
-prima dell'inizio dell'anno scolastico.
-Art. 9 *
-Spese computabili
-1
-Gli stipendi massimi determinanti per il computo sono fissati nell'appendice alla
-presente ordinanza. Per il riconoscimento di altre spese per il personale, incluse le
-prestazioni sociali, fanno stato per analogia le disposizioni dell'ordinanza cantonale
-sul personale, nonché le altre regolamentazioni applicate alla Scuola cantonale grigione.
+<sup>1</sup> Con il contratto quadro, all'ente responsabile di un'istituzione viene conferito un mandato di prestazioni che dà diritto a sussidi dell'ente pubblico conformemente alla legge sulla formazione professionale e sulle offerte di formazione continua.
 
-2)
+###### Art. 3 Contratto annuale
 
-2
+<sup>1</sup> Nel contratto annuale vengono convenute le norme valide per l'anno d'esercizio seguente.
 
-CSC 710.100, 710.110 e 710.200
+###### Art. 4 Domanda di sussidi
 
-430.300
-2
+<sup>1</sup> Le domande di sussidi vanno inoltrate per iscritto all'ufficio che secondo l'ordinanza sulla formazione professionale e sulle offerte di formazione continua è competente per il settore in questione, allegando una proposta di accordo di prestazioni su modulo apposito e tutta la documentazione necessaria.
 
-In merito al riconoscimento dal punto di vista del diritto a contributi di un'attribuzione soggettiva a una classe superiore o inferiore ai sensi della legislazione cantonale sul personale decide il Dipartimento su richiesta dell'istituto, dopo aver sentito
-l'Ufficio cantonale del personale.
-3
-Sono computabili quale materiale didattico i mezzi d'insegnamento utilizzati per
-trasmettere la materia che non sono destinati agli apprendisti e che rimangono di
-proprietà dell'istituto di formazione.
-4
-Gli enti scolastici stipulano contratti d'affitto per l'utilizzo degli spazi scolastici e
-d'insegnamento, a meno che gli spazi non siano di loro proprietà. Prima della stipulazione, i contratti d'affitto vanno sottoposti al Dipartimento per approvazione. Le
-spese d'affitto approvate sono computabili.
-5
-Le ulteriori spese computabili vengono fissate dal Dipartimento nel contratto annuale.
-Art. 10
-Proventi computabili
-1
-Sono considerati proventi computabili le tasse scolastiche e di studio, i sussidi di
-altri Cantoni o di Stati esteri, nonché altre entrate.
-Art. 11
-Spese e proventi non computabili
-1
-Non sono computabili tutte le spese non necessarie all'attività della scuola. Le spese non computabili vengono dedotte e poste a carico dell'ente responsabile.
-2
-I proventi non computabili come elargizioni volontarie di terzi vengono dedotte a
-favore dell'ente responsabile.
-Art. 12
-Disavanzo d'esercizio computabile
-1
-Il disavanzo computabile è calcolato come segue: spesa computabile dell'attività
-della scuola, rispettivamente di studio, meno i proventi computabili.
-Art. 13
-Apprendisti provenienti da fuori Cantone
-1
-Per gli apprendisti provenienti da fuori Cantone, i fornitori di prestazioni emettono
-le fatture direttamente ai Cantoni di apprendistato, rispettivamente di domicilio, conformemente alle disposizioni degli accordi intercantonali sui contributi alle spese di
-formazione.
-2
-Gli apprendisti provenienti da Cantoni con i quali non esiste un accordo sui reciproci contributi alle spese di formazione, rispettivamente i quali non rilasciano una
-garanzia di assunzione delle spese, pagano una tassa scolastica conformemente alla
-rispettiva aliquota del vigente Accordo intercantonale sui contributi alle spese di formazione, più eventuali tasse scolastiche e per i corsi.
+###### Art. 5 Preventivo
 
-3
+<sup>1</sup> Per il loro preventivo e rendiconto, le istituzioni aventi diritto a sussidi utilizzano il modello contabile armonizzato dell'ente pubblico.
 
-430.300
-3
+<sup>2</sup> Il preventivo dettagliato e motivato per l'anno d'esercizio seguente va inoltrato all'Ufficio utilizzando l'apposito modulo. Ogni aumento dei posti in organico va richiesto e motivato prima o insieme all'inoltro della rispettiva documentazione di preventivo. Modifiche rispetto all'anno precedente vanno comunicate in modo chiaro e comprensibile.
 
-Per formazioni non soggette ad alcun accordo intercantonale, la scuola fattura la
-quota parte delle spese totali. Se le tasse scolastiche di apprendisti provenienti da
-fuori Cantone contribuiscono alla copertura delle spese e se non vengono generate
-spese supplementari, nel singolo caso il Governo può rinunciare interamente o parzialmente alla riscossione di tasse scolastiche a copertura delle spese totali.
-Art. 14
-Sussidi edilizi
-1
-Le domande per sussidi edilizi vanno inoltrate all'Ufficio.
+###### Art. 6 Rendiconto
 
-2. Ripartizione dei sussidi d'esercizio tra i comuni
-Art. 15 *
+<sup>1</sup> Il conto annuale va inoltrato all'Ufficio, al più tardi tre mesi dopo la chiusura dei conti, insieme a tutta la documentazione determinante per il calcolo del sussidio, in particolare la domanda di sussidio, gli elenchi degli apprendisti e delle classi e gli orari delle lezioni.
 
-…
+<sup>2</sup> Per tutti gli impiegati della scuola, vanno anche inoltrati gli organici, il genere e il numero di impieghi computabili, il quadro salariale, il volume di impiego, il mansionario e i requisiti di formazione.
 
-3. Disposizioni finali
-Art. 16
-Abrogazione del diritto previgente
-1
-I seguenti atti normativi sono abrogati:
-1.
-Istruzioni concernenti la gestione scolastica delle istituzioni della formazione
-professionale nel Cantone dei Grigioni del 19 dicembre 1995 (CSC
-430.025)3);
-2.
-Ordinanza sul sovvenzionamento di istituzioni della formazione professionale
-nel Cantone dei Grigioni, con appendici, del 19 dicembre 1995 (CSC
-430.400)4).
-Art. 17
+###### Art. 7 \* Valutazione della sostanza e ammortamenti
 
-Modifica del diritto previgente5)
+<sup>1</sup> Le valutazioni della sostanza e gli ammortamenti vanno effettuati secondo le disposizioni della legislazione sulla gestione finanziaria[^2], nonché secondo le disposizioni di leggi speciali.
 
-Art. 18
-Entrata in vigore
-1
-La presente ordinanza entra in vigore retroattivamente il 1° gennaio 2008.
+###### Art. 8 Dimensioni delle classi nella formazione professionale superiore \*
 
-3)
-4)
-5)
+<sup>1</sup> Si deve mirare ad avere classi di 22 - 24 apprendisti.
 
-4
+<sup>2</sup> Se sostenibile dal punto di vista pedagogico e possibile dal punto di vista organizzativo, per ottenere classi di dimensioni economiche le scuole specializzate superiori devono unire parzialmente o totalmente anche classi di professioni affini e/o di specializzazioni differenti. \*
 
-AGS 1995, 3532 e AGS 1998, 4203
-AGS 1995, 3520; AGS 1998, 4458; AGS 199, 4543 e AGS 2001, FUC 4210
-Le modifiche del diritto previgente non vengono indicate.
+<sup>3</sup> Su richiesta motivata, l'Ufficio delle scuole medie superiori e della formazione terziaria può autorizzare la gestione di classi e gruppi di meno di dieci apprendisti. Le domande vanno inoltrate all'Ufficio almeno dieci giorni prima dell'inizio dell'anno scolastico. \*
 
-430.300
+###### Art. 8a \* Dimensioni delle classi cui si deve mirare nella formazione professionale di base
+
+<sup>1</sup> Si deve mirare alle seguenti dimensioni delle classi:
+
+- a) formazioni transitorie: 16 allievi;
+- b) certificato federale di formazione pratica (CFP): 12 apprendisti;
+- c) attestato federale di capacità (AFC): 24 apprendisti;
+- d) maturità professionale (MP 1 e MP 2): 24 apprendisti.
+
+<sup>2</sup> Se sostenibile dal punto di vista pedagogico e possibile dal punto di vista organizzativo, per ottenere classi di dimensioni economiche le scuole professionali di base devono unire anche classi di professioni affini e/o di anni di formazione e specializzazioni differenti.
+
+<sup>3</sup> Se la maggior parte delle lezioni viene impartita insieme, queste classi vengono denominate classi combinate. Questo vale per analogia anche per le formazioni transitorie.
+
+<sup>4</sup> Le dimensioni delle classi cui si deve mirare valgono per tutte le lezioni.
+
+<sup>5</sup> La direzione scolastica decide in merito a un superamento delle dimensioni delle classi cui si deve mirare.
+
+###### Art. 8b \* Dimensioni minime delle classi nella formazione professionale di base
+
+<sup>1</sup> Di norma non si può scendere al di sotto delle seguenti dimensioni minime delle classi (vale anche per classi combinate):
+
+- a) formazioni transitorie: 10 allievi;
+- b) certificato federale di formazione pratica (CFP): 6 apprendisti;
+- c) attestato federale di capacità (AFC): 10 apprendisti;
+- d) maturità professionale (MP 1 e MP 2): 10 apprendisti.
+
+###### Art. 8c \* Scostamento dalla dimensione minima delle classi nella formazione professionale di base
+
+<sup>1</sup> Su domanda della scuola professionale di base il Dipartimento può rilasciare un'autorizzazione di deroga che permette di scostarsi dalla dimensione minima delle classi. Le domande per l'anno scolastico seguente devono pervenire all'Ufficio entro il termine stabilito dal Dipartimento.
+
+<sup>2</sup> Le domande contengono:
+
+- a) una motivazione chiara (in particolare indicazioni relative alla classe e ottimizzazioni prese in esame delle classi);
+- b) le conseguenze finanziarie per il corrispondente anno civile, se non sono già contenute nel preventivo corrispondente;
+- c) l'elenco delle classi interessate; e
+- d) documentazione e informazioni ulteriori secondo le direttive dell'Ufficio.
+
+<sup>3</sup> Se una domanda non soddisfa le direttive di cui al capoverso 2, viene fissato un breve termine per l'eliminazione del vizio, con l'avvertimento che altrimenti non si entrerà nel merito della domanda.
+
+<sup>4</sup> Il Cantone non eroga sussidi per classi non autorizzate.
+
+<sup>5</sup> Se a seguito di uno scostamento dalla dimensione minima delle classi il Dipartimento intende procedere a una modifica a lungo termine del luogo di formazione scolastica di una formazione professionale di base, occorre sentire tempestivamente l'organizzazione del mondo del lavoro cantonale competente. Se non esiste un'organizzazione cantonale, occorre sentire l'organizzazione del mondo del lavoro intercantonale o nazionale nonché l'organizzazione mantello cantonale. La modifica del luogo di formazione scolastica deve essere comunicata alla scuola professionale di base interessata e alle organizzazioni sentite entro il 31 gennaio dell'anno di attuazione.
+
+###### Art. 8d \* Passaggio dalla formazione scolastica fuori Cantone a quella all'interno del Cantone
+
+<sup>1</sup> Su domanda dell'organizzazione del mondo del lavoro competente o di una scuola professionale di base, in accordo con l'organizzazione del mondo del lavoro l'Ufficio può gradualmente attribuire a una scuola professionale di base nel Cantone le formazioni professionali di base i cui apprendisti sono attribuiti a una scuola professionale di base fuori Cantone, se alla data del 15 novembre dei tre anni precedenti il primo anno di formazione era seguito almeno dal seguente numero di apprendisti:
+
+- a) certificato federale di formazione pratica (CFP): 5 apprendisti;
+- b) attestato federale di capacità (AFC): 8 apprendisti.
+
+<sup>2</sup> Le domande devono essere inoltrate all'Ufficio al più tardi il 31 gennaio dell'anno precedente l'inizio dell'anno scolastico richiesto.
+
+<sup>3</sup> L'Ufficio decide in merito alla sede della formazione scolastica all'interno del Cantone.
+
+###### Art. 9 \* Spese computabili
+
+<sup>1</sup> Gli stipendi massimi determinanti per il computo sono fissati nell'appendice alla presente ordinanza. Per il riconoscimento di altre spese per il personale, incluse le prestazioni sociali, fanno stato per analogia le disposizioni dell'ordinanza cantonale sul personale, nonché le altre regolamentazioni applicate alla Scuola cantonale grigione.
+
+<sup>2</sup> In merito al riconoscimento dal punto di vista del diritto a contributi di un'attribuzione soggettiva a una classe superiore o inferiore ai sensi della legislazione cantonale sul personale decide il Dipartimento su richiesta dell'istituto, dopo aver sentito l'Ufficio cantonale del personale.
+
+<sup>3</sup> Sono computabili quale materiale didattico i mezzi d'insegnamento utilizzati per trasmettere la materia che non sono destinati agli apprendisti e che rimangono di proprietà dell'istituto di formazione.
+
+<sup>4</sup> Gli enti scolastici stipulano contratti d'affitto per l'utilizzo degli spazi scolastici e d'insegnamento, a meno che gli spazi non siano di loro proprietà. Prima della stipulazione, i contratti d'affitto vanno sottoposti al Dipartimento per approvazione. Le spese d'affitto approvate sono computabili.
+
+<sup>5</sup> Le ulteriori spese computabili vengono fissate dal Dipartimento nel contratto annuale.
+
+###### Art. 10 Proventi computabili
+
+<sup>1</sup> Sono considerati proventi computabili le tasse scolastiche e di studio, i sussidi di altri Cantoni o di Stati esteri, nonché altre entrate.
+
+###### Art. 11 Spese e proventi non computabili
+
+<sup>1</sup> Non sono computabili tutte le spese non necessarie all'attività della scuola. Le spese non computabili vengono dedotte e poste a carico dell'ente responsabile.
+
+<sup>2</sup> I proventi non computabili come elargizioni volontarie di terzi vengono dedotte a favore dell'ente responsabile.
+
+###### Art. 12 Disavanzo d'esercizio computabile
+
+<sup>1</sup> Il disavanzo computabile è calcolato come segue: spesa computabile dell'attività della scuola, rispettivamente di studio, meno i proventi computabili.
+
+###### Art. 13 Apprendisti provenienti da fuori Cantone
+
+<sup>1</sup> Per gli apprendisti provenienti da fuori Cantone, i fornitori di prestazioni emettono le fatture direttamente ai Cantoni di apprendistato, rispettivamente di domicilio, conformemente alle disposizioni degli accordi intercantonali sui contributi alle spese di formazione.
+
+<sup>2</sup> Gli apprendisti provenienti da Cantoni con i quali non esiste un accordo sui reciproci contributi alle spese di formazione, rispettivamente i quali non rilasciano una garanzia di assunzione delle spese, pagano una tassa scolastica conformemente alla rispettiva aliquota del vigente Accordo intercantonale sui contributi alle spese di formazione, più eventuali tasse scolastiche e per i corsi.
+
+<sup>3</sup> Per formazioni non soggette ad alcun accordo intercantonale, la scuola fattura la quota parte delle spese totali. Se le tasse scolastiche di apprendisti provenienti da fuori Cantone contribuiscono alla copertura delle spese e se non vengono generate spese supplementari, nel singolo caso il Governo può rinunciare interamente o parzialmente alla riscossione di tasse scolastiche a copertura delle spese totali.
+
+###### Art. 14 Sussidi edilizi
+
+<sup>1</sup> Le domande per sussidi edilizi vanno inoltrate all'Ufficio.
+
+# 2. Ripartizione dei sussidi d'esercizio tra i comuni
+
+###### Art. 15 \*…
+
+# 3. Disposizioni finali
+
+###### Art. 16 Abrogazione del diritto previgente
+
+<sup>1</sup> I seguenti atti normativi sono abrogati:
+
+- 1. Istruzioni concernenti la gestione scolastica delle istituzioni della formazione professionale nel Cantone dei Grigioni del 19 dicembre 1995 (CSC 430.025)[^3];
+- 2. Ordinanza sul sovvenzionamento di istituzioni della formazione professionale nel Cantone dei Grigioni, con appendici, del 19 dicembre 1995 (CSC 430.400)[^4].
+
+###### Art. 17 Modifica del diritto previgente[^5]
+
+###### Art. 18 Entrata in vigore
+
+<sup>1</sup> La presente ordinanza entra in vigore retroattivamente il 1° gennaio 2008.
+
+# A1 Allegato 1: Stipendi massimi computabili (art. 9 cpv. 1)
+
+## A1.1. IN GENERALE
+
+###### Art. A1-1 Retribuzione e numero di lezioni obbligatorie
+
+<sup>1</sup> Le aliquote massime computabili per la retribuzione fissate nel presente allegato si basano sul sistema delle classi di funzione dell'Amministrazione cantonale.
+
+<sup>2</sup> Per la determinazione concreta degli stipendi, gli enti scolastici devono eventualmente osservare aliquote locali inferiori.
+
+<sup>3</sup> Le scuole stabiliscono il numero delle lezioni obbligatorie del corpo insegnante in un regolamento che deve essere approvato dal Dipartimento. Nel quadro degli accordi di prestazioni, il Dipartimento può determinare gli sgravi possibili e quelli massimi applicabili o applicare i coefficienti, rispettivamente gli indicatori, per il loro riconoscimento.
+
+## A1.2. REGOLAMENTAZIONE DEGLI STIPENDI IN FORMAZIONI TRANSITORIE, SCUOLE PROFESSIONALI DI BASE E NELLA SCUOLA SPECIALIZZATA PER L'INDUSTRIA ALBERGHIERA
+
+###### Art. A1-2 Dimensione della scuola
+
+<sup>1</sup> Per determinate funzioni, una determinazione dello stipendio adeguata ai compiti e differenziata dipende dalla dimensione della scuola. Si differenzia tra:
+
+- a) scuole che impartiscono più di 24 000 lezioni, considerate scuole grandi. Queste hanno la possibilità di designare un membro a tempo pieno della direzione scolastica per ogni 24 000 lezioni impartite
+- b) scuole che complessivamente impartiscono meno di 24 000 lezioni, queste hanno un diritto proporzionale a una direzione scolastica. La percentuale e l'attribuzione computabili vengono fissate individualmente dal Dipartimento
+
+###### Art. A1-3 Categorie di collaboratori e stipendi massimi riconosciuti
+
+<sup>1</sup> Vengono distinte le seguenti categorie di insegnanti e collaboratori e fissati gli stipendi massimi riconosciuti secondo il sistema delle classi di funzione dell'Amministrazione cantonale:
+
+| Funzione | Classe di funzione |
+|---|---|
+| Rettore, direttore (scuola grande) | 25 |
+| Membro della direzione scolastica (vicedirettore, prorettore, corettore, ecc. di una scuola grande) | 23 |
+| Insegnante MP e insegnanti di materie per le quali è necessario uno studio universitario | 21 |
+| Insegnante ICG | 21 |
+| Insegnante di educazione fisica (diploma universitario quale maestro di ginnastica e sport, con formazione pedagogico-professionale di 300 ore) | 21 |
+| Insegnante di conoscenze professionali IV (esame professionale superiore con diploma federale o master, con formazione pedagogico-professionale di 1800 ore) | 21 |
+| Insegnante di conoscenze professionali III (esame professionale superiore con diploma federale o master, con formazione pedagogico-professionale di 300 ore) | 20 |
+| Insegnante di conoscenze professionali II (scuola specializzata superiore o bachelor, con formazione pedagogico-professionale di 1800 ore) | 20 |
+| Insegnante di conoscenze professionali I (scuola specializzata superiore o bachelor, con formazione pedagogico-professionale di 300 ore) | 19 |
+| Orientatore professionale (autorizzazione all'insegnamento per il grado secondario I con formazione complementare quale coach per la scelta professionale) | 19 |
+| Insegnante specialista II (esame professionale superiore con diploma federale o autorizzazione all'insegnamento per il grado secondario I) | 18 |
+| Insegnante specialista I (esame professionale con attestato professionale) | 15 |
+
+<sup>1.1</sup> Per le seguenti funzioni senza specificazione o con più classi di funzione possibili, l'attribuzione definitiva a una classe di funzione viene effettuata in base al mansionario, previo accordo con l'Ufficio competente:
+
+| Funzione | Classe di funzione |
+|---|---|
+| Funzione stato maggiore superiore | 19 |
+| Responsabile IT | 18 |
+| Responsabile sezione servizi | 17 |
+| Specialista I+D II (con bachelor) | 15 |
+| Funzionario incaricato risorse umane II (con attestato professionale federale) | 14 |
+| Contabile (con attestato professionale federale) | 14 |
+| Specialista I+D I (con attestato federale di capacità) | 13 |
+| Segretario I–IV | 10–13 |
+| Custode | 10 |
+| Segretario, centralinista | 8/9 |
+| Assistente d'ufficio | 7/8 |
+
+<sup>2</sup> Le persone impiegate a tempo parziale vengono retribuite proporzionalmente secondo la loro funzione. Per insegnanti a tempo pieno di scuole professionali di base che insegnano fino a un massimo del 30 per cento in formazioni transitorie sono computabili le aliquote per insegnanti di scuole professionali di base. Per insegnanti a tempo pieno di formazioni transitorie che insegnano singole materie presso una scuola professionale di base, il Dipartimento può approvare una classificazione proporzionale quale insegnante di scuola professionale di base.
+
+<sup>3</sup> Per insegnanti che non soddisfano i requisiti minimi di legge, l'Ufficio, su richiesta della direzione scolastica, può rilasciare in casi eccezionali un'autorizzazione individuale all'insegnamento. Gli insegnanti con un'autorizzazione individuale all'insegnamento vanno classificati in una classe di stipendio di almeno uno scatto inferiore rispetto a insegnanti della corrispondente classe di funzione che soddisfano tutti i requisiti formali.
+
+## A1.3. REGOLAMENTAZIONE DEGLI STIPENDI IN ISTITUZIONI DI PERFEZIONAMENTO PROFESSIONALE E IN SCUOLE SPECIALIZZATE SUPERIORI
+
+###### Art. A1-4 Principio
+
+<sup>1</sup> Gli stipendi nell'ambito della direzione scolastica, dell'insegnamento, del trasferimento di tecnologie e di sapere, nonché della ricerca e dello sviluppo applicati si conformano all'articolo A1-5.
+
+<sup>2</sup> Per il personale insegnante nel perfezionamento professionale e per gli altri collaboratori fanno stato le categorie e le classi di stipendio conformemente all'articolo 3. Per persone impiegate a tempo parziale e per insegnanti che non soddisfano i requisiti minimi di legge valgono le disposizioni contenute nell'articolo A1-3 capoversi 2 e 3.
+
+<sup>3</sup> Fanno parte del perfezionamento professionale corsi di preparazione a esami professionali federali e a esami professionali superiori. Sono parificati a essi curricoli di maturità professionale dopo l'apprendistato.
+
+<sup>4</sup> Per la classificazione dei collaboratori che non possono essere classificati secondo l'articolo A1-3 fa stato il piano generale di classificazione del Cantone dei Grigioni.
+
+###### Art. A1-5 Scuole specializzate superiori
+
+<sup>1</sup> Vengono distinte le seguenti categorie di insegnanti e fissati gli stipendi massimi riconosciuti secondo il sistema delle classi di funzione dell'Amministrazione cantonale (per le seguenti funzioni senza specificazione o con più classi di funzione possibili, l'attribuzione definitiva a una classe di funzione viene effettuata in base al mansionario, previo accordo con l'Ufficio competente):
+
+| Funzione | Classe di funzione |
+|---|---|
+| Direttore | 25 |
+| Membro della direzione scolastica (membro della direzione) | 23 |
+| Direttore amministrativo (membro della direzione) | 23 |
+| Responsabile di sezione | 22 |
+| Docente III (master [consecutivo] con formazione pedagogico-professionale e didattica di 1800 ore) | 22 |
+| Docente II (bachelor, scuola specializzata superiore o esame professionale superiore con diploma federale, nonché con formazione pedagogico-professionale e didattica di 1800 ore) | 21 |
+| Responsabile servizi | 21 |
+| Docente I (bachelor, scuola specializzata superiore o esame professionale superiore con diploma federale, nonché con formazione pedagogico-professionale e didattica di 300 ore) | 20 |
+
+<sup>2</sup> Per docenti a tempo pieno di scuole specializzate superiori che insegnano fino a un massimo del 30 per cento nel perfezionamento professionale, sono computabili le aliquote per docenti delle scuole specializzate superiori. Per docenti a tempo pieno di perfezionamento professionale e di scuola secondaria II che insegnano singole materie presso una scuola specializzata superiore il Dipartimento può accordare un inquadramento proporzionale quale docente SSS.
 
 Tabella modifiche - Secondo decisione
-Decisione
-05.02.2008
-25.09.2012
-18.12.2012
-28.10.2014
-30.06.2015
 
-Entrata in vigore
-01.01.2008
-01.12.2012
-01.08.2013
-01.01.2015
-01.01.2016
-
-Elemento
-atto normativo
-Art. 7
-Art. 9
-titolo dell'atto normativo
-Art. 15
-
-Cambiamento
-prima versione
-revisione totale
-revisione totale
-modifica
-abrogazione
-
-Rimando AGS
-2015-021
-
-5
-
-430.300
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 05.02.2008 | 01.01.2008 | atto normativo | prima versione | - |
+| 25.09.2012 | 01.12.2012 | Art. 7 | revisione totale | - |
+| 18.12.2012 | 01.08.2013 | Art. 9 | revisione totale | - |
+| 28.10.2014 | 01.01.2015 | titolo dell'atto normativo | modifica | - |
+| 30.06.2015 | 01.01.2016 | Art. 15 | abrogazione | 2015-021 |
+| 26.11.2024 | 01.01.2025 | Art. 8 | modifica titolo | 2024-040 |
+| 26.11.2024 | 01.01.2025 | Art. 8 cpv. 2 | modifica | 2024-040 |
+| 26.11.2024 | 01.01.2025 | Art. 8 cpv. 3 | modifica | 2024-040 |
+| 26.11.2024 | 01.01.2025 | Art. 8a | introduzione | 2024-040 |
+| 26.11.2024 | 01.01.2025 | Art. 8b | introduzione | 2024-040 |
+| 26.11.2024 | 01.01.2025 | Art. 8c | introduzione | 2024-040 |
+| 26.11.2024 | 01.01.2025 | Art. 8d | introduzione | 2024-040 |
+| 26.11.2024 | 01.01.2025 | Allegato 1 | nome e contenuto modificati | 2024-040 |
+| 26.11.2024 | 01.01.2025 | Allegato 1 | contenuto modificato | 2024-043 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-titolo dell'atto normativo
-Art. 7
-Art. 9
-Art. 15
 
-6
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 05.02.2008 | 01.01.2008 | prima versione | - |
+| titolo dell'atto normativo | 28.10.2014 | 01.01.2015 | modifica | - |
+| Art. 7 | 25.09.2012 | 01.12.2012 | revisione totale | - |
+| Art. 8 | 26.11.2024 | 01.01.2025 | modifica titolo | 2024-040 |
+| Art. 8 cpv. 2 | 26.11.2024 | 01.01.2025 | modifica | 2024-040 |
+| Art. 8 cpv. 3 | 26.11.2024 | 01.01.2025 | modifica | 2024-040 |
+| Art. 8a | 26.11.2024 | 01.01.2025 | introduzione | 2024-040 |
+| Art. 8b | 26.11.2024 | 01.01.2025 | introduzione | 2024-040 |
+| Art. 8c | 26.11.2024 | 01.01.2025 | introduzione | 2024-040 |
+| Art. 8d | 26.11.2024 | 01.01.2025 | introduzione | 2024-040 |
+| Art. 9 | 18.12.2012 | 01.08.2013 | revisione totale | - |
+| Art. 15 | 30.06.2015 | 01.01.2016 | abrogazione | 2015-021 |
+| Allegato 1 | 26.11.2024 | 01.01.2025 | nome e contenuto modificati | 2024-040 |
+| Allegato 1 | 26.11.2024 | 01.01.2025 | contenuto modificato | 2024-043 |
 
-Decisione
-05.02.2008
-28.10.2014
-25.09.2012
-18.12.2012
-30.06.2015
-
-Entrata in vigore
-01.01.2008
-01.01.2015
-01.12.2012
-01.08.2013
-01.01.2016
-
-Cambiamento
-prima versione
-modifica
-revisione totale
-revisione totale
-abrogazione
-
-Rimando AGS
-2015-021
-
-430.300-A1
-
-Appendice 1: Stipendi massimi computabili (art. 9 cpv. 1)
-(stato: 1° gennaio 2015)
-
-1. In generale
-Art. 1 Retribuzione e numero di lezioni obbligatorie
-Le aliquote massime computabili per la retribuzione fissate nella presente appendice si basano sul sistema delle classi di funzione dell'Amministrazione cantonale.
-2
-Per la concreta determinazione degli stipendi, gli enti scolastici devono eventualmente osservare aliquote locali inferiori.
-3
-Le scuole stabiliscono il numero delle lezioni obbligatorie del corpo insegnante in
-un regolamento che deve essere approvato dal Dipartimento. Nel quadro degli accordi di prestazioni, il Dipartimento può determinare gli sgravi possibili e quelli
-massimi applicabili o applicare i coefficienti, rispettivamente gli indicatori, per il
-loro riconoscimento.
-1
-
-2. Regolamentazione degli stipendi in formazioni transitorie,
-scuole professionali di base e nella Scuola specializzata per
-l'industria alberghiera
-Art. 2 Dimensione della scuola
-Per determinate funzioni, una determinazione dello stipendio adeguata ai compiti e
-differenziata dipende dalla dimensione della scuola. Si differenzia tra:
-a)
-scuole che impartiscono più di 24 000 lezioni, considerate scuole grandi. Queste hanno la possibilità di designare un membro a tempo pieno della direzione
-scolastica per ogni 24 000 lezioni impartite;
-b)
-scuole che complessivamente impartiscono meno di 24 000 lezioni, queste
-hanno un diritto proporzionale a una direzione scolastica. La percentuale e
-l'attribuzione computabili vengono fissate individualmente dal Dipartimento.
-
-1
-
-1
-
-430.300-A1
-Art. 3 Categorie di collaboratori e stipendi massimi riconosciuti
-1
-Vengono distinte le seguenti categorie di insegnanti e collaboratori e fissati gli
-stipendi massimi riconosciuti secondo il sistema delle classi di funzione dell'Amministrazione cantonale:
-Funzione
-
-Classe di funzione
-
-Rettore, direttore
-(scuola grande)
-Membro della direzione scolastica
-(vicedirettore, prorettore, corettore, ecc. in una scuola grande)
-Insegnante MP
-e insegnanti di materie per le quali è necessario uno
-studio universitario
-Insegnante ICG
-Insegnante di educazione fisica
-(diploma universitario quale maestro di ginnastica e
-sport, con formazione pedagogico-professionale di
-300 ore)
-Insegnante di conoscenze professionali IV
-(esame professionale superiore con diploma federale
-o master, con formazione pedagogico-professionale
-di 1800 ore)
-Insegnante di conoscenze professionali III
-(esame professionale superiore con diploma federale
-o master, con formazione pedagogico-professionale
-di 300 ore)
-Insegnante di conoscenze professionali II
-(scuola specializzata superiore o bachelor, con formazione pedagogico-professionale di 1800 ore)
-Insegnante di conoscenze professionali I
-(scuola specializzata superiore o bachelor, con formazione pedagogico-professionale di 300 ore)
-Orientatore professionale
-(autorizzazione all'insegnamento per il grado secondario I con formazione complementare quale coach
-per la scelta professionale)
-Insegnante specialista II
-(esame professionale superiore con diploma federale
-o autorizzazione all'insegnamento per il grado secondario I)
-
-25
-
-2
-
-23
-
-21
-
-20
-
-19
-
-18
-
-430.300-A1
-Insegnante specialista I
-15
-(esame professionale con attestato professionale)
-Per le seguenti funzioni senza specificazione o con più classi di funzione possibili,
-l'attribuzione definitiva a una classe di funzione viene effettuata in base al mansionario, previo accordo con l'Ufficio competente.
-Funzione
-Funzione stato maggiore superiore
-Responsabile IT
-Responsabile sezione servizi
-Specialista I+D II
-(con bachelor)
-Funzionario incaricato risorse umane II
-(con attestato professionale federale)
-Contabile
-(con attestato professionale federale)
-Specialista I+D I
-(con attestato federale di capacità)
-Segretario I - IV
-Custode
-Segretario, centralinista
-Assistente d'ufficio
-
-Classe di funzione
-19
-18
-17
-15
-14
-
-13
-10 - 13
-10
-8/9
-7/8
-
-2
-
-Le persone impiegate a tempo parziale vengono retribuite proporzionalmente secondo la loro funzione. Per insegnanti a tempo pieno di scuole professionali di base
-che insegnano fino a un massimo del 30 per cento in formazioni transitorie sono
-computabili le aliquote per insegnanti di scuole professionali di base. Per insegnanti
-a tempo pieno di formazioni transitorie che insegnano singole materie presso una
-scuola professionale di base, il Dipartimento può approvare una classificazione proporzionale quale insegnante di scuola professionale di base.
-3
-Per insegnanti che non soddisfano i requisiti minimi di legge, il Dipartimento, su
-richiesta della direzione scolastica, può rilasciare in casi eccezionali un'autorizzazione individuale all'insegnamento. Gli insegnanti con un'autorizzazione individuale
-all'insegnamento vanno classificati in una classe di stipendio di almeno uno scatto
-inferiore rispetto a insegnanti della corrispondente classe di funzione che soddisfano
-tutti i requisiti formali.
-
-3
-
-430.300-A1
-3. Regolamentazione degli stipendi in istituzioni di
-perfezionamento professionale, in scuole specializzate superiori e
-in scuole universitarie
-Art. 4 Principio
-1
-Gli stipendi nell'ambito della direzione scolastica, dell'insegnamento, del transfer
-di tecnologia e scienza, nonché della ricerca e dello sviluppo applicati si conformano
-agli articoli 5 e 6.
-2
-Per il personale insegnante nel perfezionamento professionale e per gli altri collaboratori fanno stato le categorie e le classi di stipendio conformemente all'articolo 3.
-Per persone impiegate a tempo parziale e per insegnanti che non soddisfano i requisiti minimi di legge valgono le disposizioni contenute nell'articolo 3 capoversi 2 e 3.
-3
-Fanno parte del perfezionamento professionale corsi di preparazione a esami professionali federali e a esami professionali superiori. Sono parificati a essi curricoli di
-maturità professionale dopo l'apprendistato.
-4
-Per la classificazione dei collaboratori che non possono essere classificati secondo
-l'articolo 3 fa stato il piano generale di classificazione del Cantone dei Grigioni.
-Art. 5 Scuole specializzate superiori
-Vengono distinte le seguenti categorie di insegnanti e fissati gli stipendi massimi
-riconosciuti secondo il sistema delle classi di funzione dell'Amministrazione cantonale:
-Per le seguenti funzioni senza specificazione o con più classi di funzione possibili,
-l'attribuzione definitiva a una classe di funzione viene effettuata in base al mansionario, previo accordo con l'Ufficio competente.
-
-1
-
-Funzione
-
-Classe di funzione
-
-Direttore
-Membro della direzione scolastica
-(membro della direzione)
-Direttore amministrativo
-(membro della direzione)
-Responsabile di sezione
-Docente III
-(master (consecutivo) con formazione pedagogicoprofessionale e didattica di 1800 ore)
-Docente II
-(bachelor, scuola specializzata superiore o esame
-professionale superiore con diploma federale, nonché con formazione pedagogico-professionale e
-
-25
-23
-
-4
-
-22
-
-21
-
-430.300-A1
-didattica di 1800 ore)
-Responsabile servizi
-Docente I
-(bachelor, scuola specializzata superiore o esame
-professionale superiore con diploma federale, nonché con formazione pedagogico-professionale e
-didattica di 300 ore)
-
-20
-
-2
-
-Per docenti a tempo pieno di scuole specializzate superiori che insegnano fino a un
-massimo del 30 per cento nel perfezionamento professionale, sono computabili le
-aliquote per docenti delle scuole specializzate superiori. Per docenti a tempo pieno
-di perfezionamento professionale e di scuola secondaria II che insegnano singole
-materie presso una scuola specializzata superiore il Dipartimento può accordare un
-inquadramento proporzionale quale docente SSS.
-Art. 6 Scuole universitarie
-1
-Vengono distinte le seguenti categorie di insegnanti e personale di scuola universitaria e fissati gli stipendi massimi riconosciuti secondo il sistema delle classi di funzione dell'Amministrazione cantonale:
-a)
-Collaboratori a titolo principale
-Funzione
-Rettore
-Membro della direzione della scuola universitaria
-Responsabile di sezione II
-Responsabile ricerca
-Responsabile studi II
-Responsabile di istituto
-Responsabile studi I
-Responsabile di settore
-Docente con gestione specialistica
-Docente con trasferimento di sapere e tecnologie
-(TST)
-Responsabile gruppo specialistico
-Responsabile di sezione I
-Docente
-Collaboratore scientifico III
-Responsabile di sezione
-Collaboratore scientifico II
-
-Classe di funzione
-27
-25
-24
-
-23
-
-22
-21
-20
-19
-
-5
-
-430.300-A1
-Responsabile risorse umane
-Responsabile di progetto servizi centrali
-Collaboratore di progetto servizi centrali
-Collaboratore scientifico I
-Assistente organizzativo con gestione specialistica
-Assistente organizzativo
-b)
-
-17
-15
-13
-12
-
-Collaboratori a titolo accessorio
-
-Categoria
-Insegnanti incaricati
-
-Insegnanti a tempo
-parziale
-
-Insegnanti supplenti /
-relatori esterni
-
-Funzione / formazione
-insegnanti con una qualifica
-specialistica indicata all'articolo 6 lettera a che impartiscono a semestri e regolarmente un insegnamento di
-almeno otto lezioni settimanali nella stessa scuola
-insegnanti con una qualifica
-specialistica indicata all'articolo 6 lettera a che impartiscono a semestri e regolarmente un insegnamento di
-meno di otto lezioni settimanali presso la medesima scuola oppure che impartiscono
-ore singole in corsi serali, in
-materie d'insegnamento relative a un settore o quali supplenti
-insegnanti che impartiscono
-lezioni in qualità di supplenti
-per un breve periodo
-
-Indennizzo
-classe di stipendio conformemente all'articolo 6
-lettera a, proporzionalmente
-
-classe di stipendio conformemente all'articolo 6
-lettera a, divisa per le
-settimane di scuola e il
-numero di lezioni obbligatorie (lezioni obbligatorie
-per insegnanti a tempo
-pieno). Vengono retribuite
-solo le lezioni effettivamente impartite. In questa
-aliquota è inclusa l'indennità per i giorni festivi e le
-vacanze.
-classe di stipendio min.
-conformemente all'articolo 3 o 6 lettera a, divisa per
-le settimane di scuola e il
-numero di lezioni obbligatorie (lezioni obbligatorie
-per insegnanti a tempo
-pieno). In questa aliquota è
-inclusa l'indennità per i
-giorni festivi e le vacanze.
-
-2
-Per docenti a tempo pieno di scuole universitarie che insegnano fino a un massimo
-del 30 per cento presso una scuola specializzata superiore, sono computabili le aliquote per docenti di scuole universitarie.
-
-6
-
-430.300-A1
-3
-
-Lo scambio di docenti con altre scuole universitarie è disciplinato dal Dipartimento, su richiesta.
-
-7
+[^1]: CSC 110.100
+[^2]: CSC 710.100, 710.110 e 710.200
+[^3]: AGS 1995, 3532 e AGS 1998, 4203
+[^4]: AGS 1995, 3520; AGS 1998, 4458; AGS 199, 4543 e AGS 2001, FUC 4210
+[^5]: Le modifiche del diritto previgente non vengono indicate.
