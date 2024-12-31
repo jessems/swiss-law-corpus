@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/824"
 title: "Ordonnance du 16 décembre 2009 sur les systèmes d'information de l'armée et du DDPS (OSIAr)"
 short: "OSIAr"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-824-20240101-fr-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-824-20250101-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes d’information de l’armée et du DDPS
 
 (OSIAr)<sup>[^1]</sup>
 
-du 16 décembre 2009 (État le 1<sup>er</sup> janvier 2024)
+du 16 décembre 2009 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1624,7 +1624,7 @@ Annexe 1b
 - 1.8.14 Demandes de congé pour l’étranger et autorisations données
 - 1.8.15 Décompte des jours de service à la fin du service (approbation du militaire)
 - 1.8.16 Confirmation de réception de la solde
-- 1.8.17 Demande d’allocations pour perte de gain, y compris toutes les données nécessaires comme celles qui concernent l’employeur, la situation professionnelle ou le versement des allocations
+- 1.8.17 …
 - 1.8.18 Taxe d’exemption versée
 - 1.8.19 Demandes de services volontaires et approbations
 - 1.8.20 Informations relatives aux services (ordres du jour, planification hebdomadaire, feuille d’urgence, contrôle du temps de repos, possibilités de déplacement, dispenses du service d’appui et plan des menus)
@@ -1773,7 +1773,7 @@ Annexe 1b
 - 2.7.14 Demandes de congé pour l’étranger et autorisations données
 - 2.7.15 Décompte des jours de service à la fin du service (approbation du membre de la protection civile)
 - 2.7.16 Confirmation de réception de la solde
-- 2.7.17 Demande d’allocations pour perte de gain, y compris toutes les données nécessaires comme celles qui concernent l’employeur, la situation professionnelle ou le versement des allocations
+- 2.7.17 …
 - 2.7.18 Taxe d’exemption versée
 - 2.7.19 Demandes de services volontaires et approbations
 - 2.7.20 Informations relatives aux services (ordres du jour, planification hebdomadaire, feuille d’urgence, contrôle du temps de repos, possibilités de déplacement et plan des menus)
@@ -2898,7 +2898,7 @@ Annexe 34
 - 19j. Numéro de téléphone
 - 19k. Adresse électronique
 - 19l. Langue de correspondance
-- [tab] 19m. Lieu de travail
+- 19m. Lieu de travail
 - 19n. Profession et fonction
 
 ## Relatives au sinistre
@@ -3310,7 +3310,7 @@ Annexe 35f
 
 # Données du PSB
 
-Les données du système IGDP ci-après visées dans l'annexe 3 de l’ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération[^176] sont traitées dans le PSB et proviennent du système IGDP:
+Les données du système IGDP ci-après visées dans l’annexe 3 de l’ordonnance du 22 novembre 2017 concernant la protection des données personnelles du personnel de la Confédération[^176] sont traitées dans le PSB et proviennent du système IGDP:
 
 - – Mesures concernant le personnel
 - – Affectation organisationnelle
@@ -3318,7 +3318,7 @@ Les données du système IGDP ci-après visées dans l'annexe 3 de l’ordonnanc
 - – Statut de la paie
 - – Adresses
 - – Coordonnées bancaires
-- – Régime d'indemnisation des frais de déplacement
+- – Régime d’indemnisation des frais de déplacement
 - – Famille / proches
 - – Données internes
 - – Fonction interne
