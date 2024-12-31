@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordinanza dell'11 dicembre 1978 sull'indicazione dei prezzi (OIP)"
 short: "OIP"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20220701/it/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20220701-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sull’indicazione dei prezzi
 
-(OIP)**[^1]**
+(OIP)[^1]
 
-dell’11 dicembre 1978 (Stato 1° luglio 2022)
+dell’11 dicembre 1978 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -281,13 +281,18 @@ Le disposizioni concernenti l’indicazione fallace dei prezzi (art. 16 a 18) s�
 
 Oltre al prezzo effettivamente da pagare il fornitore può indicare un prezzo comparativo se:
 
-- a. in precedenza ha effettivamente offerto la merce o la prestazione di servizio a questo prezzo (autocomparazione);
+- a.[^62]
+  ha effettivamente offerto la merce o la prestazione di servizio a questo prezzo comparativo (autocomparazione) nei seguenti intervalli di tempo:
+  - 1. fino a immediatamente prima dell’indicazione del prezzo effettivamente da pagare, o
+  - 2. per almeno 30 giorni consecutivi;
 - b. effettivamente offrirà la merce o la prestazione di servizio a questo prezzo con effetto immediato (prezzo di lancio); o
 - c. altri fornitori offrono effettivamente a questo prezzo una parte preponderante delle merci o delle prestazioni di servizi identiche nel settore del mercato che entra in considerazione (confronto con la concorrenza).
 
-<sup>2</sup> In caso di prezzo di lancio o di confronto con la concorrenza, dall’annuncio deve risultare di quale tipo di comparazione dei prezzi si tratta. Su domanda, il fornitore deve rendere verosimile l’adempimento delle condizioni giustificanti l’indicazione di prezzi comparativi secondo il capoverso 1.[^62]
+<sup>2</sup> In caso di prezzo di lancio o di confronto con la concorrenza, dall’annuncio deve risultare di quale tipo di comparazione dei prezzi si tratta. Su domanda, il fornitore deve rendere verosimile l’adempimento delle condizioni giustificanti l’indicazione di prezzi comparativi secondo il capoverso 1.[^63]
 
-<sup>3</sup> Il prezzo comparativo secondo il capoverso 1 lettere a e b può essere indicato durante la metà del periodo in cui è stato o sarà praticato, ma al massimo durante due mesi.
+<sup>3</sup> Il prezzo comparativo di cui al capoverso 1 lettera a numero 1 e lettera b può essere indicato solo per la metà del periodo in cui è stato o sarà praticato, ma al massimo per due mesi. Il prezzo comparativo di cui al capoverso 1 lettera a numero 2 può essere indicato senza limiti di tempo e utilizzato per tutte le riduzioni di prezzo successive e consecutive.[^64]
+
+<sup>3bis</sup> Se il fornitore ritira temporaneamente merci o prestazioni di servizi dalla propria offerta e poi le mette nuovamente in vendita, può continuare a indicare l’ultimo prezzo comparativo praticato prima di tale ritiro secondo il capoverso 1 lettera a numero 2.[^65]
 
 <sup>4</sup> I prezzi di merci rapidamente deperibili, se sono stati praticati durante mezza giornata, possono essere dati come prezzi comparativi durante il giorno seguente.
 
@@ -297,17 +302,17 @@ Oltre al prezzo effettivamente da pagare il fornitore può indicare un prezzo co
 
 <sup>1</sup> L’indicazione in cifre di riduzioni di prezzo, abbuoni, vantaggi procurati da campagne di ritiro o di scambio come anche di regali, ecc. è assimilata all’indicazione di altri prezzi all’infuori di quelli effettivamente da pagare.
 
-<sup>2</sup> L’obbligo di indicare i prezzi e di specificare il prodotto e l’unità di vendita si applica, giusta la presente ordinanza, a tali indicazioni. Sono eccettuate le indicazioni concernenti parecchi prodotti di ugual natura, prodotti diversi, gruppi di prodotti o assortimenti, sempre che l’aliquota o l’importo di riduzione siano i medesimi.[^63]
+<sup>2</sup> L’obbligo di indicare i prezzi e di specificare il prodotto e l’unità di vendita si applica, giusta la presente ordinanza, a tali indicazioni. Sono eccettuate le indicazioni concernenti parecchi prodotti di ugual natura, prodotti diversi, gruppi di prodotti o assortimenti, sempre che l’aliquota o l’importo di riduzione siano i medesimi.[^66]
 
-<sup>3</sup> Il capoverso 2 si applica per analogia alle prestazioni di servizio.[^64]
+<sup>3</sup> Il capoverso 2 si applica per analogia alle prestazioni di servizio.[^67]
 
-###### Art. 18[^65] Produttori, importatori e grossisti
+###### Art. 18[^68] Produttori, importatori e grossisti
 
 <sup>1</sup> Le disposizioni sull’indicazione fallace di prezzi si applicano anche ai produttori, agli importatori e ai grossisti.
 
-<sup>2</sup> I produttori, gli importatori e i grossisti possono indicare ai consumatori prezzi o prezzi indicativi o mettere a loro disposizione liste di prezzi, cataloghi di prezzi o simili. Occorre indicare chiaramente se si tratta di prezzi raccomandati non vincolanti. È fatta salva la legislazione federale sui cartelli e altre limitazioni della concorrenza.[^66]
+<sup>2</sup> I produttori, gli importatori e i grossisti possono indicare ai consumatori prezzi o prezzi indicativi o mettere a loro disposizione liste di prezzi, cataloghi di prezzi o simili. Occorre indicare chiaramente se si tratta di prezzi raccomandati non vincolanti. È fatta salva la legislazione federale sui cartelli e altre limitazioni della concorrenza.[^69]
 
-###### Art. 19[^67]
+###### Art. 19[^70]
 
 # Capitolo 6: Responsabilità
 
@@ -317,7 +322,7 @@ L’esercente di fondi di commercio di qualsiasi genere è responsabile dell’i
 
 # Capitolo 7: Disposizioni penali
 
-###### Art. 21[^68]
+###### Art. 21[^71]
 
 Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposizioni della legge federale del 19 dicembre 1986 contro la concorrenza sleale.
 
@@ -329,9 +334,9 @@ Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposi
 
 <sup>2</sup> La procedura è retta dal diritto cantonale.
 
-###### Art. 23[^69] Alta vigilanza della Confederazione
+###### Art. 23[^72] Alta vigilanza della Confederazione
 
-<sup>1</sup> La Confederazione esercita l’alta vigilanza per il tramite della Segreteria di Stato dell’economia (SECO) presso il Dipartimento federale dell’economia, della formazione e della ricerca[^70].
+<sup>1</sup> La Confederazione esercita l’alta vigilanza per il tramite della Segreteria di Stato dell’economia (SECO) presso il Dipartimento federale dell’economia, della formazione e della ricerca[^73].
 
 <sup>2</sup> La SECO può emanare istruzioni all’attenzione dei Cantoni, inviare loro circolari, chiedere loro informazioni e documenti e denunciare infrazioni alle autorità cantonali competenti.
 
@@ -339,86 +344,89 @@ Le infrazioni alla presente ordinanza sono perseguite conformemente alle disposi
 
 ###### Art. 24 Modificazione
 
-...[^71]
+...[^74]
 
 ###### Art. 25 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1979.
 
-# Disposizione transitoria concernente la modifica del 21 gennaio 2004[^72]
+# Disposizione transitoria concernente la modifica del 21 gennaio 2004[^75]
 
-Fino all’entrata in vigore dell’articolo 4 capoverso 1[^73], i contributi anticipati per lo smaltimento che non sono compresi nel prezzo al minuto devono essere indicati separatamente e in modo facilmente leggibile sia in negozio e in vetrina sia nella pubblicità.
+Fino all’entrata in vigore dell’articolo 4 capoverso 1[^76], i contributi anticipati per lo smaltimento che non sono compresi nel prezzo al minuto devono essere indicati separatamente e in modo facilmente leggibile sia in negozio e in vetrina sia nella pubblic
 
-[^1]: Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
+[^1]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
 [^2]: RS 241
 [^3]: Regolamento (CE) n. 1008/2008 del Parlamento europeo e del Consiglio, del 24 set. 2008, recante norme comuni per la prestazione di servizi aerei nella Comunità (rifusione).
 [^4]: RS 0.748.127.192.68
 [^5]: Nuovo testo giusta l’all. n. 2 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^6]: Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^7]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343, 388).
-[^8]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^9]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343).
-[^10]: Introdotto dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^11]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343, 388).
+[^6]: Nuovo testo giusta la cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^7]: Nuovo testo giusta la cifra I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343, 388).
+[^8]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^9]: Nuovo testo giusta la cifra I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343).
+[^10]: Introdotto dalla cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^11]: Nuovo testo giusta la cifra I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343, 388).
 [^12]: Nuovo testo giusta l’art. 39 n. 2 dell’O del 5 set. 2012 sulle indicazioni di quantità, in vigore dal 1° gen. 2013 (RU 2012 5275).
-[^13]: Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
-[^14]: Introdotta dall’art. 39 n. 2 dell’O del 5 set. 2012 sulle indicazioni di quantità (RU 2012 5275). Nuovo testo giusta l’all. 8 n. II 6 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
+[^13]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
+[^14]: Introdotta dall’art. 39 n. 2 dell’O del 5 set. 2012 sulle indicazioni di quantità (RU 2012 5275). Nuovo testo giusta l’all. 8 cifra II n. 6 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
 [^15]: RS 812.212.21
 [^16]: RU 2001 3420
 [^17]: RS 941.204
 [^18]: Nuovo testo giusta l’art. 39 n. 2 dell’O del 5 set. 2012 sulle indicazioni di quantità, in vigore dal 1° gen. 2013 (RU 2012 5275).
-[^19]: Introdotto dal n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241, 2005 2911).
+[^19]: Introdotto dalla cifra I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241, 2005 2911).
 [^20]: RS 941.20
-[^21]: Nuovo testo giusta il n. I 6 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
-[^22]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343, 388).
-[^23]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^24]: Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^25]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^26]: Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^27]: Introdotta dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^28]: Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^29]: Introdotta dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
-[^30]: Introdotta dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
-[^31]: Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^32]: Introdotta dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^33]: Introdotta dal n. I dell’O del 21 gen. 2004 (RU 2004 827). Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^34]: Introdotta dal n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^35]: Introdotta dal n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^36]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343).
-[^37]: Introdotto dal n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^38]: Introdotto dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Abrogato dal n. I dell’O del 21 gen. 2004, con effetto dal 1° giu. 2004 (RU 2004 827).
+[^21]: Nuovo testo giusta la cifra I n. 6 dell’O del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7065).
+[^22]: Nuovo testo giusta la cifra I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343, 388).
+[^23]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^24]: Nuovo testo giusta la cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^25]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^26]: Introdotta dalla cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^27]: Introdotta dalla cifra I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^28]: Introdotta dalla cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^29]: Introdotta dalla cifra I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta la cifra II dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+[^30]: Introdotta dalla cifra I dell’O del 28 apr. 1999 (RU 1999 1637). Nuovo testo giusta la cifra II dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+[^31]: Introdotta dalla cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^32]: Introdotta dalla cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^33]: Introdotta dalla cifra I dell’O del 21 gen. 2004 (RU 2004 827). Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^34]: Introdotta dalla cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^35]: Introdotta dalla cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^36]: Nuovo testo giusta la cifra I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343).
+[^37]: Introdotto dalla cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^38]: Introdotto dalla cifra I dell’O del 28 apr. 1999 (RU 1999 1637). Abrogato dalla cifra I dell’O del 21 gen. 2004, con effetto dal 1° giu. 2004 (RU 2004 827).
 [^39]: Nuovo testo giusta l’art. 39 n. 2 dell’O del 5 set. 2012 sulle indicazioni di quantità, in vigore dal 1° gen. 2013 (RU 2012 5275).
-[^40]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^41]: Introdotto dal n. I dell’O del 21 gen. 2004 (RU 2004 827). Nuovo testo giusta il n. II dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
+[^40]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^41]: Introdotto dalla cifra I dell’O del 21 gen. 2004 (RU 2004 827). Nuovo testo giusta la cifra II dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
 [^42]: RS 784.104
-[^43]: Introdotto dal n. II dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
-[^44]: Introdotto dal n. I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
-[^45]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^43]: Introdotto dalla cifra II dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
+[^44]: Introdotto dalla cifra I dell’O del 21 gen. 2004, in vigore dal 1° giu. 2004 (RU 2004 827).
+[^45]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
 [^46]: Introdotta dall’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni, in vigore dal 1° apr. 2007 (RU 2007 945).
-[^47]: Introdotto dall’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni (RU 2007 945). Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
-[^48]: Introdotto dal n. II dell’O del 4 nov. 2009 (RU 2009 5821). Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^49]: Introdotto dal n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^50]: Nuovo testo giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343, 388).
-[^51]: Nuova espr. giusta il n. I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^52]: Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010 (RU 2009 5821).
-[^53]: Introdotto dal n. I dell’O del 28 apr. 1999 (RU 1999 1637). Abrogato dal n. II dell’O del 4 nov. 2009, con effetto dal 1° lug. 2010 (RU 2009 5821).
-[^54]: Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^55]: Introdotto dal n. II dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010 (RU 2009 5821).
-[^56]: Nuovo testo giusta il n. II dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
-[^57]: Abrogato dal n. II dell’O del 5 nov. 2014, con effetto dal 1° lug. 2015 (RU 2014 4161).
-[^58]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 340).
-[^59]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 340).
-[^60]: Nuovo testo giusta il n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
-[^61]: Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^62]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959). Correzione del 27 apr. 2021 (RU 2021 245).
-[^63]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^64]: Introdotto dal n. I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
-[^65]: Nuovo testo giusta il n. I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
-[^66]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^67]: Abrogato dal n. I dell’O del 23 ago. 1995, con effetto dal 1° nov. 1995 (RU 1995 4186).
-[^68]: Nuovo testo giusta il n. II dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
-[^69]: Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
-[^70]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^71]: Le mod. possono essere consultate alla RU 1978 2081.
-[^72]: RU 2004 827
-[^73]: Il 1° giu. 2005.
+[^47]: Introdotto dall’art. 107 dell’O del 9 mar. 2007 sui servizi di telecomunicazioni (RU 2007 945). Nuovo testo giusta la cifra II dell’O del 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5821).
+[^48]: Introdotto dalla cifra II dell’O del 4 nov. 2009 (RU 2009 5821). Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^49]: Introdotto dalla cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^50]: Nuovo testo giusta la cifra I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343, 388).
+[^51]: Nuova espr. giusta la cifra I dell’O del 25 mag. 2022, in vigore dal 1° lug. 2022 (RU 2022 343). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^52]: Nuovo testo giusta la cifra II dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010 (RU 2009 5821).
+[^53]: Introdotto dalla cifra I dell’O del 28 apr. 1999 (RU 1999 1637). Abrogato dalla cifra II dell’O del 4 nov. 2009, con effetto dal 1° lug. 2010 (RU 2009 5821).
+[^54]: Nuovo testo giusta la cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^55]: Introdotto dalla cifra II dell’O del 4 nov. 2009, in vigore dal 1° lug. 2010 (RU 2009 5821).
+[^56]: Nuovo testo giusta la cifra II dell’O del 5 nov. 2014, in vigore dal 1° lug. 2015 (RU 2014 4161).
+[^57]: Abrogato dalla cifra II dell’O del 5 nov. 2014, con effetto dal 1° lug. 2015 (RU 2014 4161).
+[^58]: Nuovo testo giusta la cifra I dell’O del 19 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 340).
+[^59]: Introdotto dalla cifra I dell’O del 19 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 340).
+[^60]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
+[^61]: Nuovo testo giusta la cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^62]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 621).
+[^63]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959). Correzione del 27 apr. 2021 (RU 2021 245).
+[^64]: Nuovo testo giusta la cifra I dell’O del 30 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 621).
+[^65]: Introdotto dalla cifra I dell’O del 30 ott. 2024, in vigore dal 1° gen. 2025 (RU 2024 621).
+[^66]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^67]: Introdotto dalla cifra I dell’O del 14 dic. 1987, in vigore dal 1° mar. 1988 (RU 1988 241).
+[^68]: Nuovo testo giusta la cifra I dell’O del 28 apr. 1999, in vigore dal 1° nov. 1999 (RU 1999 1637).
+[^69]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^70]: Abrogato dalla cifra I dell’O del 23 ago. 1995, con effetto dal 1° nov. 1995 (RU 1995 4186).
+[^71]: Nuovo testo giusta la cifra II dell’O del 5 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4161).
+[^72]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 4959).
+[^73]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^74]: Le mod. possono essere consultate alla RU 1978 2081.
+[^75]: RU 2004 827
+[^76]: Il 1° giu. 2005.
