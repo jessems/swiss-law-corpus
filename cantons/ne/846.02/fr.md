@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NE"
 number: "846.02"
-title: "Arrêté déterminant le champ d’application de la loi limitant la mise en vente d’appartements loués en 2024"
+title: "Arrêté déterminant le champ d’application de la loi limitant la mise en vente d’appartements loués en 2025"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/235053/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250223/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11655"
 format: "pdf"
 ---
 
 846.02
-13
+18
 décembre
-2023
+2024
 
 Arrêté
 déterminant le champ d’application de la loi limitant la
-mise en vente d’appartements loués en 2024
+mise en vente d’appartements loués en 2025 (LVAL)
 
 État au
-1er janvier 2024
+1er janvier 2025
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l'article 3 de la loi limitant la mise en vente d'appartements loués (LVAL), du
@@ -43,7 +43,7 @@ soumises à l'application de la LVAL :
 –
 
 Neuchâtel ;
-Hauterive ;
+Laténa, pour les 4, 5 pièces ;
 Cornaux ;
 Cressier ;
 Boudry ;
@@ -63,19 +63,19 @@ Art. 3
 
 1
 
-Le présent arrêté entrera en vigueur le 1er janvier 2024.
+Le présent arrêté entrera en vigueur le 1er janvier 2025.
 
 2
 
 Il abroge l'arrêté du Conseil d'État déterminant le champ d'application de la loi
-limitant la mise en vente d'appartements loués, du 14 décembre 20222).
+limitant la mise en vente d'appartements loués, du 13 décembre 20232).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2023 No 50
+FO 2024 No 51
 1) RSN 846.0
-2) FO 2022 N° 50
+2) FO 2023 N° 50
 
 1
