@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "900.057.1"
 title: "RÈGLEMENT sur le fonds de soutien à l'économie durable"
 lang: "fr"
-version: "2021-12-22"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2091268/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/900.057.1?id=e51c3589-7ceb-4334-bce9-bb8044d1d57e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33724"
 format: "portal-html"
 ---
@@ -204,11 +204,11 @@ arrête
 
 <sup>1</sup> L'aide à fonds perdus fait l'objet d'une décision ponctuelle.
 
-<sup>2</sup> L'aide à fonds perdus ne peut excéder 50% du coût total du projet. Les coûts externes (notamment études, mandats) sont pris en compte dans le calcul du coût total du projet.
+<sup>2</sup> L'aide à fonds perdus ne peut excéder 50% du coût total du projet. Les coûts externes (notamment études, mandats) sont pris en compte dans le calcul du coût total du projet. Des frais forfaitaires de 15% peuvent également être inclus, couvrant les coûts internes associés au projet.
 
 <sup>3</sup> Si une aide est octroyée en complément d'autres subventions cantonales, le montant cumulé des aides cantonales ne pourra excéder 50% du coût total du projet.
 
-<sup>4</sup> Le montant de l'aide ne peut pas dépasser CHF 15'000.-.
+<sup>4</sup> Le montant de l'aide ne peut pas dépasser CHF 30'000.-.
 
 <sup>5</sup> Exceptionnellement et dans les cas où l'intérêt du projet le justifie, le Conseil d'Etat peut déroger au taux maximal de subventionnement et au montant maximal de l'aide prévus aux alinéas 2, 3 et 4.
 
@@ -300,7 +300,7 @@ arrête
 
 ###### Art. 20 Entrée en vigueur[^5]
 
-<sup>1</sup> Le Département de l'économie, de l'innovation et du sport est chargé de l'exécution du présent règlement qui entre en vigueur le 22 décembre 2021.
+<sup>1</sup> Le Département de l'économie, de l'innovation, de l'emploi et du patrimoine est chargé de l'exécution du présent règlement, qui entre en vigueur au 1er janvier 2025
 
 [^1]: Décret accordant au Conseil d'Etat un crédit de CHF 105 millions pour la création de fonds dédiés à l'innovation, à l'immunothérapie oncologique et à l'économie durable (BLV 900.056)
 [^2]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
