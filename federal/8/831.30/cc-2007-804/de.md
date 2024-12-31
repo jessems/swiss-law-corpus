@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/804"
 title: "Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)"
 short: "ELG"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2007-804-20240101-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/804/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2007-804-20250101-de-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über Ergänzungsleistungen zur Alters-, <br>Hinterlassenen- un
 
 (ELG)
 
-vom 6. Oktober 2006 (Stand am 1. Januar 2024)
+vom 6. Oktober 2006 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -179,19 +179,19 @@ Bei Personen, die nicht dauernd oder nicht länger als drei Monate in einem Heim
 
 - a.[^35]
   als Betrag für den allgemeinen Lebensbedarf pro Jahr:
-  - 1. bei alleinstehenden Personen: 20 100 Franken,
-  - 2. bei Ehepaaren: 30 150 Franken,
-  - 3.[^36] bei rentenberechtigten Waisen und bei Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV begründen und das 11. Altersjahr vollendet haben: 10 515 Franken; dabei gelten für die ersten zwei Kinder der volle Betrag, für zwei weitere Kinder je zwei Drittel und für die übrigen Kinder je ein Drittel dieses Betrages,
-  - 4.[^37] bei rentenberechtigten Waisen und bei Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV begründen und das 11. Altersjahr noch nicht vollendet haben: 7380 Franken; dabei gilt für das erste Kind der volle Betrag; für jedes weitere Kind reduziert er sich um einen Sechstel des vorangehenden Betrages; der Betrag für das fünfte Kind gilt auch für weitere Kinder;
+  - 1. bei alleinstehenden Personen: 20 670 Franken,
+  - 2. bei Ehepaaren: 31 005 Franken,
+  - 3.[^36] bei rentenberechtigten Waisen und bei Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV begründen und das 11. Altersjahr vollendet haben: 10 815 Franken; dabei gelten für die ersten zwei Kinder der volle Betrag, für zwei weitere Kinder je zwei Drittel und für die übrigen Kinder je ein Drittel dieses Betrages,
+  - 4.[^37] bei rentenberechtigten Waisen und bei Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV begründen und das 11. Altersjahr noch nicht vollendet haben: 7590 Franken; dabei gilt für das erste Kind der volle Betrag; für jedes weitere Kind reduziert er sich um einen Sechstel des vorangehenden Betrages; der Betrag für das fünfte Kind gilt auch für weitere Kinder;
 - b.[^38]
   der Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten; wird eine Schlussabrechnung für die Nebenkosten erstellt, so ist weder eine Nach- noch eine Rückzahlung zu berücksichtigen; als jährlicher Höchstbetrag werden anerkannt:
-  - 1. für eine allein lebende Person: 17 580 Franken in der Region 1, 17 040 Franken in der Region 2 und 15 540 Franken in der Region 3,
+  - 1. für eine allein lebende Person: 18 900 Franken in der Region 1, auf 18 300 Franken in der Region 2 und auf 16 680 Franken in der Region 3,
   - 2.
     bei mehreren im gleichen Haushalt lebenden Personen:
-    - – für die zweite Person zusätzlich: 3240 Franken in der Region 1, 3180 Franken in der Region 2 und 3240 Franken in der Region 3
-    - – für die dritte Person zusätzlich: 2280 Franken in der Region 1 und 1920 Franken in den Regionen 2 und 3
-    - – für die vierte Person zusätzlich: 2100 Franken in der Region 1, 1980 Franken in der Region 2 und 1680 Franken in der Region 3,
-  - 3. bei der notwendigen Miete einer rollstuhlgängigen Wohnung: zusätzlich 6420 Franken;
+    - – für die zweite Person zusätzlich: 3420 Franken in der Region 1, 3420 Franken in der Region 2 und 3480 Franken in der Region 3
+    - – für die dritte Person zusätzlich: 2460 Franken in der Region 1 und 2040 Franken in den Regionen 2 und 3
+    - – für die vierte Person zusätzlich: 2280 Franken in der Region 1, 2160 Franken in der Region 2 und 1800 Franken in der Region 3,
+  - 3. bei der notwendigen Miete einer rollstuhlgängigen Wohnung: zusätzlich 6900 Franken;
 - c.[^39] anstelle des Mietzinses der Mietwert der Liegenschaft bei Personen, die eine Liegenschaft bewohnen, an der sie oder eine andere Person, die in die Berechnung der Ergänzungsleistung eingeschlossen ist, das Eigentum, die Nutzniessung oder ein Wohnrecht haben; Buchstabe b gilt sinngemäss.
 
 <sup>1bis</sup> Bei mehreren im gleichen Haushalt lebenden Personen wird der Höchstbetrag der anerkannten Mietkosten für jede anspruchsberechtigte oder in die gemeinsame Berechnung der Ergänzungsleistungen eingeschlossene Person nach Artikel 9 Absatz 2 einzeln festgesetzt und die Summe der anerkannten Beträge durch die Anzahl aller im Haushalt lebenden Personen geteilt. Zusatzbeträge werden nur für die zweite bis vierte Person gewährt.[^40]
@@ -235,7 +235,7 @@ Bei allen Personen werden zudem als Ausgaben anerkannt:
 
 Als Einnahmen werden angerechnet:
 
-- a.[^50] zwei Drittel der Erwerbseinkünfte in Geld oder Naturalien, soweit sie bei alleinstehenden Personen jährlich 1000 Franken und bei Ehepaaren und Personen mit rentenberechtigten Waisen oder mit Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV begründen, 1500 Franken übersteigen; bei Ehegatten ohne Anspruch auf Ergänzungsleistungen wird das Erwerbseinkommen zu 80 Prozent angerechnet; bei invaliden Personen mit einem Anspruch auf ein Taggeld der IV wird es voll angerechnet;
+- a.[^50] zwei Drittel der Erwerbseinkünfte in Geld oder Naturalien, soweit sie bei alleinstehenden Personen jährlich 1300 Franken und bei Ehepaaren und Personen mit rentenberechtigten Waisen oder mit Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV begründen, 1950 Franken übersteigen; bei Ehegatten ohne Anspruch auf Ergänzungsleistungen wird das Erwerbseinkommen zu 80 Prozent angerechnet; bei invaliden Personen mit einem Anspruch auf ein Taggeld der IV wird es voll angerechnet;
 - b.[^51] Einkünfte aus beweglichem und unbeweglichem Vermögen einschliesslich des Jahreswerts einer Nutzniessung oder eines Wohnrechts oder des Jahresmietwerts einer Liegenschaft, an der die Bezügerin oder der Bezüger oder eine andere Person, die in die Berechnung der Ergänzungsleistungen eingeschlossen ist, Eigentum hat und von mindestens einer dieser Personen bewohnt wird;
 - c.[^52] ein Fünfzehntel, bei Altersrentnerinnen und Altersrentnern ein Zehntel des Reinvermögens, soweit es bei alleinstehenden Personen 30 000 Franken, bei Ehepaaren 50 000 Franken und bei rentenberechtigten Waisen sowie bei Kindern, die einen Anspruch auf eine Kinderrente der AHV oder IV begründen, 15 000 Franken übersteigt; hat die Bezügerin oder der Bezüger oder eine Person, die in die Berechnung der Ergänzungsleistungen eingeschlossen ist, Eigentum an einer Liegenschaft, die mindestens von einer dieser Personen bewohnt wird, so ist nur der 112 500 Franken übersteigende Wert der Liegenschaft beim Vermögen zu berücksichtigen;
 - d. Renten, Pensionen und andere wiederkehrende Leistungen, einschliesslich der Renten der AHV und der IV;
@@ -637,10 +637,10 @@ Für Bezügerinnen und Bezüger von Ergänzungsleistungen, die im Zeitpunkt des 
 [^32]: SR 832.10
 [^33]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^34]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^35]: Beträge angepasst gemäss Art. 1 der V 23 vom 12. Okt. 2022 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose, in Kraft seit 1. Jan. 2023 (AS 2022 608).
+[^35]: Beträge angepasst gemäss Art. 1 der V vom 28. Aug. 2024 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose ab dem Jahr 2025, in Kraft seit 1. Jan. 2025 (AS 2024 468).
 [^36]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^37]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^38]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465). Beträge angepasst gemäss Art. 2 der V 23 vom 12. Okt. 2022 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose, in Kraft seit 1. Jan. 2023 (AS 2022 608).
+[^38]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465). Beträge angepasst gemäss Art. 2 der V vom 28. Aug. 2024 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose ab dem Jahr 2025, in Kraft seit 1. Jan. 2025 (AS 2024 468).
 [^39]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^40]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^41]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform) (AS 2020 585; BBl 2016 7465). Fassung gemäss Ziff. III des BG vom 20. Dez. 2019 über die Verbesserung der Vereinbarkeit von Erwerbstätigkeit und Angehörigenbetreuung, in Kraft seit 1. Jan. 2021(AS 2020 4525; BBl 2019 4103). Siehe auch die UeB dieser Änd. am Schluss des Textes.
@@ -652,7 +652,7 @@ Für Bezügerinnen und Bezüger von Ergänzungsleistungen, die im Zeitpunkt des 
 [^47]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^48]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^49]: Eingefügt durch Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
-[^50]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
+[^50]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465). Beträge angepasst gemäss Art. 3 Abs. 1 der V vom 28. Aug. 2024 über Anpassungen bei den Ergänzungsleistungen zur AHV/IV und bei den Überbrückungsleistungen für ältere Arbeitslose ab dem Jahr 2025, in Kraft seit 1. Jan. 2025 (AS 2024 468).
 [^51]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^52]: Fassung gemäss Ziff. I des BG vom 22. März 2019 (EL-Reform), in Kraft seit 1. Jan. 2021 (AS 2020 585; BBl 2016 7465).
 [^53]: Eingefügt durch Anhang Ziff. 3 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305).
