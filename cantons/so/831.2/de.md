@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.2"
 title: "Sozialverordnung"
 lang: "de"
-version: "2024-08-01"
-source: "https://www.lexfind.ch/tolv/245341/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16394"
 format: "pdf"
 ---
 
 831.2
 Sozialverordnung (SV)
-Vom 29. Oktober 2007 (Stand 1. August 2024)
+Vom 29. Oktober 2007 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 173 des Sozialgesetzes (SG) vom 31. Januar 20071)
@@ -456,24 +456,12 @@ Der Regierungsrat regelt die Aufgaben, Kompetenzen und die Organisation der Komm
 2
 Die Vertretung der öffentlichen Arbeitslosenkasse wird durch das Amt für
 Wirtschaft und Arbeit bestimmt.
-§ 33
-Gemeindearbeitsamt, § 44 SG
-1
-Die Gemeindearbeitsämter nehmen nach Art. 17 Abs. 2 AVIG von den in
-der Gemeinde wohnhaften Versicherten die Anmeldung zur Arbeitsvermittlung entgegen und orientieren sie über ihre wesentlichsten Rechte
-und Pflichten gegenüber der Arbeitslosenversicherung. Sie weisen die Versicherten innerhalb von 5 Arbeitstagen an das zuständige RAV weiter.
-2
-Gemeindestellen, die Aufgaben der Arbeitslosenversicherung erfüllen,
-unterstehen in diesem Bereich der Aufsicht und den Weisungen des Amtes
-für Wirtschaft und Arbeit. Dieses stellt den Gemeinden die zur Erfüllung
-ihrer Aufgaben erforderlichen Informationen zur Verfügung.
-3
-Das Amt für Wirtschaft und Arbeit kann den Gemeindearbeitsämtern
-weitere mit der Anmeldung zur Arbeitsvermittlung und zum Bezug von
-Leistungen der Arbeitslosenversicherung zusammenhängende Aufgaben
-übertragen.
+§ 33*
+
+…
+
 § 34
-Regionale Arbeitsvermittlungszentren (RAV), § 44 SG
+Regionale Arbeitsvermittlungszentren (RAV), § 43 SG*
 1
 Die Regionalen Arbeitsvermittlungszentren:
 a)
@@ -500,9 +488,6 @@ Auskunfts- oder Meldepflicht bis höchstens 15 Tage (leichtes Verschulden).
 2
 Das Amt für Wirtschaft und Arbeit bezeichnet die Standorte der RAV und
 deren Einzugsgebiete.
-9
-
-831.2
 1.3.5. Zusammenarbeit
 § 35
 Verbindungsstelle IVSE, § 46 SG
@@ -511,6 +496,86 @@ Das Departement ist Verbindungsstelle für die interkantonale Vereinbarung sozia
 2
 Das Departement für Bildung und Kultur erteilt die Bewilligung und führt
 die Aufsicht und das Controlling im Bereich der Sonderschulung.
+
+9
+
+831.2
+§ 35bis* Interinstitutionelle Zusammenarbeit (IIZ), § 48 Abs. 3 SG
+1. Ziel und Zweck
+1
+Die Interinstitutionelle Zusammenarbeit (IIZ) umfasst die Zusammenarbeit
+in den Bereichen soziale Sicherheit, Bildung sowie berufliche und soziale
+Integration mit dem übergeordneten Ziel, insbesondere die:
+a)
+Eingliederungschancen von Personen in den ersten Arbeitsmarkt zu
+verbessern;
+b)
+Regelstrukturen in ihren Aufgaben zu stärken und zu unterstützen
+sowie subsidiär spezifische Angebote zu schaffen;
+c)
+verschiedenen Systeme optimal aufeinander abzustimmen und zu
+koordinieren;
+d)
+verbindliche Zusammenarbeit zwischen den zuständigen Stellen zu
+fördern.
+2
+Die Integrationsförderung erfolgt primär durch die zuständigen Stellen
+im Rahmen der Regelstrukturen und nach Massgabe ihrer gesetzlichen
+Aufträge.
+§ 35ter* 2. Organisation
+1
+Die IIZ umfasst:
+a)
+die IIZ-Leitung, bestehend aus:
+1.
+dem Regierungsrat,
+2.
+Vertretungen des Verbands Solothurner Einwohnergemeinden,
+3.
+Vertretungen der Arbeitgeberverbände;
+b)
+das IIZ-Entwicklungs- und Koordinationsgremium (IIZ-EKG) mit ständigen Vertretungen folgender Behörden, Organisationen und Verbänden:
+1.
+Amt für Gesellschaft und Soziales,
+2.
+Amt für Berufsbildung, Mittel- und Hochschulen,
+3.
+Amt für Wirtschaft und Arbeit,
+4.
+IV-Stelle Kanton Solothurn,
+5.
+Verband Solothurner Einwohnergemeinden,
+6.
+Sozialregionen,
+7.
+Arbeitgeberverbände.
+2
+Der Regierungsrat bestimmt nach Anhörung der weiteren Mitglieder der
+IIZ-Leitung den Vorsitz des IIZ-EKG. Im Übrigen konstituiert und organisiert
+sich das IIZ-EKG selbst.
+3
+Bei Bedarf kann das IIZ-EKG weitere Vertretungen von Behörden, Organisationen und Verbänden als assoziierte Mitglieder bezeichnen oder als
+Fachreferenten und Fachreferentinnen oder Gäste einladen. Assoziierte
+Mitglieder haben die gleiche Stellung wie die ständigen Vertretungen gemäss Absatz 1 Buchstabe b.
+4
+Das IIZ-EKG beantragt bei der IIZ-Leitung die Einsetzung von kantonalen
+Fachgruppen, wenn diese für mehr als ein Jahr eingesetzt werden sollen.
+Für die Steuerung der einzelnen Fachgruppen kann das IIZ-EKG Ausschüsse
+bestellen.
+5
+Die Geschäftsstelle IIZ wird von jenem Departement geführt, welches den
+Vorsitz des IIZ-EKG innehat.
+10
+
+831.2
+§ 35quater* 3. Finanzkompetenz
+1
+Die Finanzierung der Aufgaben und Massnahmen, die im Rahmen der IIZStruktur koordiniert werden, erfolgt durch die jeweils zuständigen Stellen.
+2
+Die Verwendung von allfälligen vom Bund zur Verfügung gestellten Mitteln wird über die IIZ koordiniert, sofern diese nicht bereits gesetzlich oder
+vertraglich festgelegt ist.
+3
+Das IIZ-EKG beantragt bei der IIZ-Leitung die Verwendung der Bundesmittel unter Berücksichtigung der gesetzlichen und vertraglichen Vorgaben und Rahmenbedingungen.
 § 36
 Fachkommissionen, § 50 SG
 1
@@ -548,7 +613,7 @@ a)
 im Sozialhilferecht, jedes beim Kanton angemeldetes Dossier, welches im jeweiligen Stichjahr mit Unterstützungsleistungen bebucht
 wurde;
 
-10
+11
 
 831.2
 b)*
@@ -579,8 +644,10 @@ Folgejahr bis spätestens Ende September den Stellenplan auf der Basis der
 Dossierzahlen per Stichtag 31. Dezember des Vorjahres ein. Der Stellenplan
 hat die für die Bedarfsbeurteilung notwendigen Angaben zu enthalten.
 4
-Das Departement genehmigt, in Absprache mit den Einwohnergemeinden, jeweils auf Beginn jedes Kalenderjahres, aber per Stichtag 31. Dezember des Vorjahres, den Stellenplan. 5 Das Department kann ausnahmsweise
-spezifische regionale Verhältnisse berücksichtigen.
+Das Departement genehmigt, in Absprache mit den Einwohnergemeinden, jeweils auf Beginn jedes Kalenderjahres, aber per Stichtag 31. Dezember des Vorjahres, den Stellenplan.*
+5
+Das Departement kann ausnahmsweise spezifische regionale Verhältnisse
+berücksichtigen.*
 
 2. Prävention
 § 40
@@ -591,7 +658,7 @@ Der Regierungsrat kann jährlich einen Sozialpreis für herausragende Leistungen
 Er regelt das Verfahren und bestimmt die Preissumme aus den Mitteln
 des Lotteriefonds.
 
-11
+12
 
 831.2
 3. Sozialversicherungen nach Bundesrecht
@@ -638,19 +705,20 @@ den Versicherern auf Antrag unentgeltlich die zur Ermittlung des Unfalltatbestan
 2
 Die Auskunftsstellen melden schwere Berufsunfälle dem Amt für
 Wirtschaft und Arbeit.
+
 1)
 2)
 3)
 4)
 5)
 
-12
-
 SR 831.40.
 BGS 212.152.
 SR 832.20.
 SR 832.202.
 SR 832.30.
+
+13
 
 831.2
 3.2. Familienzulagen nach kantonalem Recht*
@@ -721,16 +789,17 @@ von ihnen ausbezahlten Zulagen periodisch abzurechnen.
 Auszahlung an Arbeitnehmende*
 1
 Die Familienzulagen werden jeweils auf Monatsende fällig.*
-2
-Werden sie gleichzeitig mit dem Lohn ausgerichtet, so sind sie ziffernmässig gesondert aufzuführen.
-13
+
+14
 
 831.2
+Werden sie gleichzeitig mit dem Lohn ausgerichtet, so sind sie ziffernmässig gesondert aufzuführen.
+3
 Werden die Zulagen nicht zusammen mit dem Lohn ausgerichtet, so sind
 sie den Berechtigten spesenfrei zuzustellen.
 4
 Kommen Arbeitgebende ihren Pflichten nicht nach, so haben die Familienausgleichskassen die Zulagen selbst auszurichten.
-3
+2
 
 § 59bis* Prozentsatz der Beiträge der nichterwerbstätigen Personen, § 72
 Absatz 2 SG
@@ -772,10 +841,10 @@ aufgeteilt und ist von diesen zu begleichen.
 1)
 2)
 
-14
-
 SR 836.2.
 SR 831.10.
+
+15
 
 831.2
 Familienausgleichskassen, welche die Lastenausgleichszahlung nicht innert 30 Tagen ab Rechnungsstellung leisten, haben Verzugszinsen ab dem
@@ -821,9 +890,9 @@ und 5 hiervor.
 
 3)
 
-SR 830.1.
+16
 
-15
+SR 830.1.
 
 831.2
 § 60quater* Statistik, Datenerhebung nach Artikel 20 FamZV
@@ -868,10 +937,10 @@ gehören insbesondere Kosten für Pflichtleistungen, die im Rahmen obligatorisch
 1)
 2)
 
-16
-
 SR 836.1.
 SR 831.30.
+
+17
 
 831.2
 Kosten für Leistungen ausserhalb des Geltungsbereichs obligatorischer
@@ -920,11 +989,11 @@ Vorjahres.
 1)
 2)
 
+18
+
 Ursprüngliche Befristung Kapitel 3.3.2. (GS 2014, 43) aufgehoben mit RRB Nr.
 2017/2157 vom 19. Dezember 2017.
 BGS 831.1.
-
-17
 
 831.2
 Anpassungen ausserhalb einer regulären Überprüfung gemäss Absatz 4
@@ -975,17 +1044,17 @@ Aufrechnung freiwilliger Zuwendungen;
 e)
 Aufrechnung der Beiträge an Einrichtungen der gebundenen Selbstvorsorge (Säule 3a) maximal bis zur Höhe des zulässigen Höchstabzuges gemäss Art. 7 Absatz 1 Buchstabe a der Verordnung über die
 steuerliche Abzugsberechtigung für Beiträge an anerkannte Vorsorgeformen (BVV 3);
+f)
+Aufrechnung des Abzuges für Liegenschaftskosten;
 1)
-
-18
 
 BGS 831.1.
 
+19
+
 831.2
-f)
 g)
 
-Aufrechnung des Abzuges für Liegenschaftskosten;
 Anrechnung von 20% - 50% des satzbestimmenden Vermögens. Das
 Departement legt den Anteil nach Massgabe der verfügbaren Mittel
 fest.
@@ -1024,7 +1093,7 @@ Personen, die durch besondere Verhältnisse wie Naturereignisse, Todesfall, Ungl
 beeinträchtigt sind, können bei der Ausgleichskasse beantragen, dass ihnen eine Prämienverbilligung anstatt nach den massgebenden Steuerwerten nach der wirtschaftlichen Leistungsfähigkeit im Anspruchsjahr ausbezahlt wird. Die Bestimmungen über den betreibungsrechtlichen Notbedarf
 sind sinngemäss anwendbar.
 
-19
+20
 
 831.2
 § 72
@@ -1077,7 +1146,7 @@ behandelt grundsätzliche Fragen zur Prämienverbilligung (parlamentarische Anfr
 b)
 budgetiert die Prämienverbilligung (Kredit Prämienverbilligung) mit
 den Verwaltungskosten (Kredit Verwaltungskosten Prämienverbilligung) und verwaltet das Ausgleichskonto;
-20
+21
 
 831.2
 c)
@@ -1121,7 +1190,7 @@ Die durch den Kanton mit der Auswertung der Fragebögen beauftragte
 externe Stelle stellt den Einwohnergemeinden die auszufüllenden Fragebögen zur Verfügung. Sie werden den Erziehungsberechtigten durch die
 Einwohnergemeinden zum Ausfüllen übermittelt. Die ausgefüllten Fragebögen werden der externen Stelle durch die Erziehungsberechtigten oder
 die Einwohnergemeinden zur Auswertung in pseudonymisierter Form zugestellt. Die Ergebnisse werden den Einwohnergemeinden übermittelt.
-21
+22
 
 831.2
 Ergibt die Auswertung einen Bedarf an Sprachförderung, empfehlen
@@ -1168,7 +1237,8 @@ Einwohnerin jährlich mindestens 50 Rappen der vom Bund gewährten Mittel zur Ve
 a)
 maximal 90 Prozent der zur Verfügung stehenden Mittel für Massnahmen und Projekte, die zur Erhöhung der Qualität der Angebote
 der frühen Sprachförderung beitragen sowie für solche, welche deren Bedarfsgerechtigkeit und Zugänglichkeit optimieren sollen;
-22
+
+23
 
 831.2
 b)
@@ -1224,80 +1294,40 @@ Pflegekinder, § 110 SG
 Die Aufnahme verwandter Kinder ist im Bereich der Tagespflege von der
 Bewilligungspflicht ausgenommen.
 
-23
+24
 
 831.2
 4.2. Wohnen und Miete
-§ 81
-Schlichtungsstelle, § 126 SG
-1
-In jeder Amtei wird eine Schlichtungsstelle für Miet- und Pachtverhältnisse gebildet.
-§ 82
-Zusammensetzung, § 126 SG
-1
-Die Schlichtungsstellen bestehen aus 3 Mitgliedern:
-a)
-dem Vorsteher oder der Vorsteherin des Oberamtes als Präsident
-oder Präsidentin;
-b)
-einer Vertretung der Vermieter;
-c)
-einer Vertretung der Mieter.
-2
-Für jedes Mitglied wird eine Stellvertretung bestimmt.
-3
-Das Oberamt besorgt das Sekretariat und die Protokollführung.
-4
-Die in Absatz 1 Buchstaben b und c genannten Mitglieder und ihre Stellvertretung wählt der Regierungsrat auf Amtsdauer.
-§ 83
-Aufgaben, § 126 SG
-1
-Die Schlichtungsstelle für Miet- und Pachtverhältnisse ist Schlichtungsbehörde im Sinne des Bundesrechts.
-2
-Die Schlichtungsstelle stellt den Sachverhalt von Amtes wegen fest und
-würdigt die Beweise nach freiem Ermessen; die Parteien müssen ihr alle für
-die Beurteilung des Streitfalls notwendigen Unterlagen vorlegen (Art. 274
-d Abs. 3 OR)1) .
-§ 84
-Verfahren, § 126 SG
-1
-Begehren an die Schlichtungsstelle können beim Oberamt mündlich zu
-Protokoll erklärt oder schriftlich eingereicht werden.
-2
-An den Verhandlungen haben die Parteien persönlich teilzunehmen; sie
-können eine Vertretung beiziehen.
-3
-Über das Verfahren wird ein summarisches Protokoll geführt.
-4
-Fällt die Schlichtungsstelle einen Entscheid, so muss sie ihn kurz begründen.
-§ 85
-Unentgeltlichkeit, § 126 SG
-1
-Alle Verrichtungen der Schlichtungsstellen sind kosten- und gebührenfrei;
-Parteientschädigungen werden nicht zugesprochen.
-2
-Bei mutwilliger Prozessführung kann die fehlbare Partei zur gänzlichen
-oder teilweisen Übernahme der Verfahrenskosten und zur Leistung einer
-Entschädigung an die andere Partei verpflichtet werden (Art. 274 d Abs. 2
-OR).
-§ 86
-Anrufung des Richters, § 126 SG
-1
-Gegen einen Entscheid der Schlichtungsstelle kann der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin angerufen werden. Er/Sie entscheidet im summarischen Verfahren. § 83 Absatz 2 dieser Verordnung ist anwendbar.
-1)
+§ 81*
 
-24
+…
 
-SR 220.
+§ 82*
 
-831.2
-§ 87
-Mitteilung der Urteile, § 126 SG
-1
-Die Gerichtspräsidenten/-innen und das Obergericht stellen ein Doppel ihrer Urteile über angefochtene Mietzinse und andere Forderungen der Vermieterschaft dem Eidgenössischen Volkswirtschaftsdepartement zu (Art. 23
-Abs. 2 VMWG)1) .
+…
+
+§ 83*
+
+…
+
+§ 84*
+
+…
+
+§ 85*
+
+…
+
+§ 86*
+
+…
+
+§ 87*
+
+…
+
 § 88
-Zuständigkeiten; Formulare, § 126 SG
+Zuständigkeiten; Formulare*
 1
 Hinterlegungsstelle für künftig fällige Mietzinse (Art. 259 g OR) ist das
 Oberamt.
@@ -1332,18 +1362,15 @@ b)
 sich die Bücher vorlegen zu lassen;
 c)
 Inspektionen vorzunehmen;
+25
+
+831.2
 d)
+
 für Untersuchungen und Abklärungen die zuständigen Polizeibehörden beizuziehen.
 4
 Der Nachweis der nach bundesrechtlichen Vorschriften geleisteten Kaution ist beim Amt für Wirtschaft und Arbeit einzureichen.
 
-1)
-
-SR 221.213.11.
-
-25
-
-831.2
 4.4. Opferhilfe
 § 90
 Beratungsstellen, § 130 SG
@@ -1379,6 +1406,9 @@ An die Kosten von Fahrten für Menschen mit Behinderungen mit zivilrechtlichem W
 einen maximalen Beitrag von 500 Franken pro Monat. Das Departement
 regelt die Einzelheiten.
 
+26
+
+831.2
 4.6. Pflege*
 § 91ter* Daten zur Abrechnung ambulanter und stationärer Pflegeleistungen*
 1
@@ -1389,14 +1419,9 @@ abis)* Geburtsdatum;
 ater)* Geschlecht;
 b)
 Adresse am zivilrechtlichen Wohnsitz;
-26
-
-831.2
 c)
-d)*
-
 AHV-Nummer;
-die Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom
+d)* die Anzahl verrechnete Stunden pro Leistungskategorie gemäss Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom
 29. September 19951) bei ambulanten Pflegeleistungen und die Anzahl Pflegetage unter Angabe der Pflegebedarfsstufe gemäss KLV
 bei stationären Pflegeleistungen.
 2
@@ -1429,9 +1454,17 @@ Amt*
 Das Amt nimmt alle Aufgaben namens des Departementes wahr, beaufsichtigt die Sozialkommission in fachlicher und finanzieller Hinsicht, nimmt
 die Prüfhandlungen vor und erstellt alle für den Vollzug notwendigen
 Merkblätter und Formulare.*
-2
+1)
+
+SR 832.112.31.
+
+27
+
+831.2
 Das Amt reicht die Forderungen aufgrund des von der Amtschreiberei
 angezeigten Inventars über den Vermögensnachlass ein.*
+2
+
 § 93
 Abweichungen von den SKOS-Richtlinien, § 152 SG*
 1
@@ -1440,17 +1473,7 @@ Richtlinien (SKOS-Richtlinien) gelten folgende Abweichungen:*
 a)*
 Sanktionen: Der Grundbedarf kann bei Pflichtverletzungen bis zu
 30% gekürzt werden. Bei wiederholten, schweren Pflichtverletzungen kann auf Nothilfe herabgesetzt werden.
-
-1)
-
-SR 832.112.31.
-
-27
-
-831.2
-b)*
-
-Wohnkosten: Diese werden maximal bis zur ortsüblichen Höhe vergütet. Kosten für Mietkautionen werden nicht übernommen. Missbräuchlich hohe Mietkosten dürfen von Beginn der Unterstützung
+b)* Wohnkosten: Diese werden maximal bis zur ortsüblichen Höhe vergütet. Kosten für Mietkautionen werden nicht übernommen. Missbräuchlich hohe Mietkosten dürfen von Beginn der Unterstützung
 an auf die ortsübliche Höhe herabgesetzt werden.
 c)*
 Mit Ausnahme von schmerzstillenden Massnahmen dürfen die
@@ -1489,7 +1512,12 @@ Auslagen für Urlaub und Erholungsaufenthalte werden nicht über
 Sozialhilfe finanziert.
 m)* Die Richtlinien zur Berechnung von Elternbeiträgen werden nicht
 angewendet.
-n)* Die Pauschale für bedürftige Personen in stationären Einrichtungen
+28
+
+831.2
+n)*
+
+Die Pauschale für bedürftige Personen in stationären Einrichtungen
 beträgt 300 Franken.
 1bis
 Junge Erwachsene erhalten nur im Ausnahmefall Unterstützungsleistungen, die ein eigenständiges Wohnen ausserhalb des Elternhauses ermöglichen. Ist das eigenständige Wohnen gerechtfertigt, gelten zusätzlich die
@@ -1497,12 +1525,7 @@ nachfolgenden Ausnahmen von den SKOS-Richtlinien:*
 a)
 Grundbedarf für den Lebensunterhalt (GBL): Die Ansätze gelten mit
 einer Kürzung von 20%.
-
-28
-
-831.2
 b)
-
 Wohnkosten: Diese werden grundsätzlich nur bis zur Hälfte der ortsüblichen Höhe vergütet. Dieser Kostenrahmen kann ausnahmsweise
 überschritten werden, wenn nachweislich kein Wohnraum innerhalb
 dieses Preissegments verfügbar ist.
@@ -2464,6 +2487,12 @@ Inkrafttreten
 
 01.07.2024
 
+24.09.2024
+24.09.2024
+
+01.01.2025
+01.01.2025
+
 Element
 § 3bis Abs. 5
 § 3bis Abs. 6
@@ -2475,6 +2504,50 @@ Element
 b)
 § 3quater Abs. 3,
 c)
+§ 33
+§ 34
+
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+§ 35bis
+§ 35ter
+§ 35quater
+§ 39 Abs. 4
+§ 39 Abs. 5
+§ 81
+§ 82
+§ 83
+§ 84
+§ 85
+§ 86
+§ 87
+§ 88
 
 Änderung
 eingefügt
@@ -2497,6 +2570,40 @@ GS 2024, 15
 geändert
 
 GS 2024, 15
+
+aufgehoben
+Sachüberschrift
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
 
 35
 
@@ -2652,45 +2759,45 @@ GS 2021, 24
 § 22
 § 23 Abs. 2
 § 28 Abs. 2
+§ 33
+§ 34
+
+25.11.2008
+25.11.2008
+25.11.2008
+25.11.2008
+11.12.2012
+25.11.2008
+11.12.2012
+25.11.2008
+24.09.2024
+24.09.2024
+
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2013
+01.01.2009
+01.01.2013
+01.01.2009
+01.01.2025
+01.01.2025
+
 § 35 Abs. 1
-§ 36 Abs. 1, a)
-§ 36 Abs. 1, b)
-§ 36 Abs. 1, c)
-§ 36 Abs. 1, d)
-§ 36 Abs. 1, e)
-§ 36 Abs. 1, f)
+§ 35bis
+§ 35ter
+§ 35quater
 
-25.11.2008
-25.11.2008
-25.11.2008
-25.11.2008
-11.12.2012
-25.11.2008
-11.12.2012
-25.11.2008
 25.10.2021
-23.08.2022
-23.08.2022
-23.08.2022
-23.08.2022
-23.08.2022
-23.08.2022
+24.09.2024
+24.09.2024
+24.09.2024
 
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2013
-01.01.2009
-01.01.2013
-01.01.2009
 01.01.2022
-01.10.2022
-01.10.2022
-01.10.2022
-01.10.2022
-01.10.2022
-01.10.2022
+01.01.2025
+01.01.2025
+01.01.2025
 
 totalrevidiert
 geändert
@@ -2712,13 +2819,13 @@ geändert
 totalrevidiert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 aufgehoben
-aufgehoben
-aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 36
 
@@ -2740,16 +2847,21 @@ GS 2024, 15
 GS 2021, 24
 GS 2012, 81
 GS 2012, 81
+GS 2024, 31
+GS 2024, 31
 GS 2021, 47
-GS 2022, 27
-GS 2022, 27
-GS 2022, 27
-GS 2022, 27
-GS 2022, 27
-GS 2022, 27
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
 
 831.2
 Element
+§ 36 Abs. 1, a)
+§ 36 Abs. 1, b)
+§ 36 Abs. 1, c)
+§ 36 Abs. 1, d)
+§ 36 Abs. 1, e)
+§ 36 Abs. 1, f)
 § 36 Abs. 1, g)
 § 36 Abs. 2
 § 38
@@ -2757,6 +2869,8 @@ Element
 § 38 Abs. 2, b)
 § 39
 § 39 Abs. 1
+§ 39 Abs. 4
+§ 39 Abs. 5
 Titel 3.2.
 Titel 3.2.1.
 § 46
@@ -2764,11 +2878,19 @@ Titel 3.2.1.
 Beschluss
 23.08.2022
 23.08.2022
+23.08.2022
+23.08.2022
+23.08.2022
+23.08.2022
+23.08.2022
+23.08.2022
 17.06.2008
 25.08.2014
 03.09.2012
 17.06.2008
 25.08.2014
+24.09.2024
+24.09.2024
 25.11.2008
 25.11.2008
 25.11.2008
@@ -2776,11 +2898,19 @@ Beschluss
 Inkrafttreten
 01.10.2022
 01.10.2022
+01.10.2022
+01.10.2022
+01.10.2022
+01.10.2022
+01.10.2022
+01.10.2022
 01.01.2009
 01.01.2015
 01.01.2013
 01.01.2009
 01.01.2015
+01.01.2025
+01.01.2025
 01.01.2009
 01.01.2009
 01.01.2009
@@ -2866,12 +2996,6 @@ Titel 3.3.1.
 § 65 Abs. 4
 Titel 3.3.2.
 § 66bis
-§ 66ter
-§ 70 Abs. 1
-§ 70 Abs. 2
-§ 70 Abs. 4
-§ 73 Abs. 1
-§ 76
 
 11.12.2012
 25.11.2008
@@ -2885,12 +3009,6 @@ Titel 3.3.2.
 07.12.2009
 23.09.2014
 23.09.2014
-23.09.2014
-31.10.2011
-31.10.2011
-02.11.2020
-25.10.2021
-25.10.2021
 
 01.01.2013
 01.01.2009
@@ -2904,6 +3022,104 @@ Titel 3.3.2.
 01.01.2010
 01.01.2015
 01.01.2015
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2022, 27
+GS 2022, 27
+GS 2022, 27
+GS 2022, 27
+GS 2022, 27
+GS 2022, 27
+GS 2022, 27
+GS 2022, 27
+GS 2014, 32
+GS 2012, 55
+GS 2014, 32
+GS 2024, 31
+GS 2024, 31
+GS 2012, 81
+GS 2012, 81
+GS 2012, 81
+GS 2014, 43
+GS 2014, 43
+GS 2014, 43
+
+37
+
+831.2
+Element
+§ 66ter
+§ 70 Abs. 1
+§ 70 Abs. 2
+§ 70 Abs. 4
+§ 73 Abs. 1
+§ 76
+
+Beschluss
+23.09.2014
+31.10.2011
+31.10.2011
+02.11.2020
+25.10.2021
+25.10.2021
+
+Inkrafttreten
 01.01.2015
 01.01.2012
 01.01.2012
@@ -2912,91 +3128,6 @@ Titel 3.3.2.
 01.01.2022
 
 § 76 Abs. 1
-
-25.10.2021
-
-01.01.2022
-
-Änderung
-aufgehoben
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Sachüberschrift
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-
-GS Fundstelle
-GS 2022, 27
-GS 2022, 27
-GS 2014, 32
-GS 2012, 55
-GS 2014, 32
-GS 2012, 81
-GS 2012, 81
-GS 2012, 81
-GS 2014, 43
-GS 2014, 43
-GS 2014, 43
-GS 2014, 43
-GS 2011, 54
-GS 2011, 54
-GS 2020, 69
-GS 2021, 47
-GS 2021, 47
-GS 2021, 47
-
-37
-
-831.2
-Element
 § 76 Abs. 2
 § 77 Abs. 1
 § 78 Abs. 1
@@ -3005,6 +3136,51 @@ Element
 § 79ter
 § 79quater
 § 79quinquies
+§ 81
+§ 82
+§ 83
+§ 84
+§ 85
+§ 86
+§ 87
+§ 88
+
+25.10.2021
+25.10.2021
+25.10.2021
+25.10.2021
+25.10.2021
+11.06.2024
+11.06.2024
+11.06.2024
+11.06.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+24.09.2024
+
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
 § 88 Abs. 2
 Titel 4.5.
 § 91bis
@@ -3012,15 +3188,6 @@ Titel 4.6.
 § 91ter
 § 91ter
 
-Beschluss
-25.10.2021
-25.10.2021
-25.10.2021
-25.10.2021
-11.06.2024
-11.06.2024
-11.06.2024
-11.06.2024
 25.10.2021
 05.01.2010
 05.01.2010
@@ -3028,57 +3195,12 @@ Beschluss
 04.12.2018
 11.06.2024
 
-Inkrafttreten
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
 01.01.2022
 01.04.2010
 01.04.2010
 01.01.2019
 01.01.2019
 01.08.2024
-
-GS Fundstelle
-GS 2021, 47
-GS 2021, 47
-GS 2021, 47
-GS 2021, 47
-GS 2024, 14
-GS 2024, 14
-GS 2024, 14
-GS 2024, 14
-GS 2021, 47
-GS 2018, 27
-GS 2018, 27
-GS 2024, 14
-
-01.08.2024
-01.10.2023
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
 
 § 91ter Abs. 1
 § 91ter Abs. 1,
@@ -3099,6 +3221,60 @@ d)
 
 11.06.2024
 06.06.2023
+
+§ 92 Abs. 1
+§ 92 Abs. 2
+§ 93
+
+38
+
+GS Fundstelle
+GS 2014, 43
+GS 2011, 54
+GS 2011, 54
+GS 2020, 69
+GS 2021, 47
+GS 2021, 47
+
+01.08.2024
+01.10.2023
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+
 11.06.2024
 
 01.08.2024
@@ -3153,10 +3329,6 @@ GS 2024, 14
 
 GS 2021, 47
 
-§ 92 Abs. 1
-§ 92 Abs. 2
-§ 93
-
 25.10.2021
 25.10.2021
 16.09.2014
@@ -3165,6 +3337,43 @@ GS 2021, 47
 01.01.2022
 01.01.2015
 
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+
+GS 2021, 47
+GS 2021, 47
+GS 2021, 47
+GS 2021, 47
+GS 2021, 47
+GS 2024, 14
+GS 2024, 14
+GS 2024, 14
+GS 2024, 14
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2024, 31
+GS 2021, 47
+GS 2018, 27
+GS 2018, 27
+GS 2024, 14
+GS 2024, 14
+GS 2023, 20
+
+GS 2021, 47
+GS 2021, 47
+GS 2014, 41
+
+831.2
+Element
 § 93 Abs. 1
 § 93 Abs. 1, a)
 § 93 Abs. 1, b)
@@ -3182,95 +3391,6 @@ GS 2021, 47
 § 93 Abs. 1, n)
 § 93 Abs. 1bis
 § 93 Abs. 1ter
-
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-16.09.2014
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Sachüberschrift
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-38
-
-GS 2024, 14
-GS 2023, 20
-
-GS 2021, 47
-GS 2021, 47
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-GS 2014, 41
-
-831.2
-Element
 § 93 Abs. 3
 § 95 Abs. 1
 § 95 Abs. 2
@@ -3284,6 +3404,23 @@ Element
 
 Beschluss
 16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
+16.09.2014
 25.10.2021
 25.10.2021
 25.10.2021
@@ -3295,6 +3432,23 @@ Beschluss
 25.08.2015
 
 Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
 01.01.2015
 01.01.2022
 01.01.2022
@@ -3311,6 +3465,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 eingefügt
 aufgehoben
@@ -3319,6 +3490,23 @@ aufgehoben
 eingefügt
 
 GS Fundstelle
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
+GS 2014, 41
 GS 2014, 41
 GS 2021, 47
 GS 2021, 47
