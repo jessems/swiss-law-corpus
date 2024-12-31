@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.215"
 title: "Pflegeverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/245729/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/248988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1596"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.215
 
 Pflegeverordnung (PflV)
-Vom 21. November 2012 (Stand 1. Januar 2024)
+Vom 21. November 2012 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 6 Abs. 8, 12 Abs. 3, 12c Abs. 3, 13 Abs. 4, 14a Abs. 5,
@@ -508,7 +508,10 @@ realisierbar und ihre Sicherheit gewährleistet ist.
 Das Angebot orientiert sich am Bedarf und umfasst sowohl Langzeit- als auch
 Akutsituationen.
 3
-Das Angebot muss im Weiteren spezialisierte Pflegeangebote in den Bereichen Kinder-, Onkologie- und Psychiatriepflege sowie Palliative Care umfassen. *
+Das Angebot muss im Weiteren spezialisierte Pflegeangebote in den Bereichen Kinder- und Psychiatriepflege sowie Palliative Care umfassen. *
+3bis
+Die spezialisierte Palliative Care zu Hause ergänzt die grundversorgende Palliative Care und gewährleistet die pflegerische und medizinische Versorgung von Personen ausserhalb von stationären Strukturen, die sich aufgrund einer weit fortgeschrittenen, unheilbaren und progredienten Erkrankung mit komplexer und mehrheitlich
+stabiler Symptomatik in ihrer letzten Lebensphase befinden. *
 4
 Schliessen Leistungserbringer mit Leistungsvereinbarung gemäss § 12 Abs. 1 lit. a
 und c PflG mit Organisationen für spezialisierte Pflegeangebote Leistungsvereinbarungen ab, gelten die entsprechenden Organisationen als Leistungserbringer mit
@@ -533,6 +536,21 @@ Unterstützung in der Behandlung und im Umgang mit Auswirkungen von
 Krankheiten und deren Therapien,
 c)
 Beratung und Begleitung pflegender Angehöriger sowie Koordination der notwendigen Leistungen.
+3
+Das Mindestangebot im Bereich der spezialisierten Palliative Care zu Hause umfasst *
+a)
+palliativpflegerische und palliativärztliche Versorgung durch spezialisiertes
+Personal,
+b)
+Beratung der Betroffenen, ihrer Bezugspersonen sowie der Fachpersonen der
+Grundversorgung,
+11
+
+301.215
+c)
+
+Koordination der notwendigen Versorgungsleistungen.
+
 § 30
 Zeitliches Mindestangebot
 1
@@ -547,10 +565,9 @@ a)
 tagsüber während mindestens 12 Stunden an allen Wochentagen,
 b)
 abends und nachts ausschliesslich bei bestehenden Betreuungsverhältnissen.
-
-11
-
-301.215
+3
+Leistungen der spezialisierten Palliative Care zu Hause sind während 24 Stunden
+an allen Wochentagen anzubieten. *
 § 31
 Gemeinwirtschaftliche Leistungen
 1
@@ -573,6 +590,10 @@ Sind bei der anspruchsberechtigten Person mehrere Leistungserbringer im Einsatz,
 haben sich diese untereinander abzusprechen, damit die Patientenbeteiligung nicht
 mehrfach erhoben wird. Können sich die Leistungserbringer nicht einigen, haben
 Leistungserbringer ohne Leistungsvereinbarung bei der Erhebung der Patientenbeteiligung Vorrang. *
+
+12
+
+301.215
 § 33
 Rechnungslegung
 1
@@ -591,15 +612,7 @@ a) * dezentraler Leistungserbringung durch Organisationen der Krankenpflege und
 Hilfe zu Hause,
 b) * räumlich begrenzter Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu Hause,
 c) * Leistungserbringung durch selbständig tätige Pflegefachpersonen.
-10)
-
-12
-
-http://www.spitex.ch
-
-301.215
 2bis
-
 Das Departement nimmt die Zuordnung in die Tarifkategorien gemäss Absatz
 2 lit. a und b vor. *
 2ter
@@ -607,11 +620,21 @@ Die Regelung gemäss Absatz 1 gilt auch für Leistungserbringer für spezialisie
 Pflegeleistungen gemäss § 28 Abs. 3. *
 3
 Die Leistungserbringer sind verpflichtet, der Clearingstelle die monatliche Abrechnung der Restkosten bis zum Ende des jeweils folgenden Monats gemäss den Vorgaben des Departements einzureichen. Verspätete Abrechnungen sind zu begründen. *
+4
+Erbringen Angehörige der anspruchsberechtigten Person als Angestellte eines Leistungserbringers gemäss § 12 Abs. 1 lit. a und c PflG Leistungen gemäss Art. 7 Abs.
+2 lit. c Ziff. 1 KLV, halten die Leistungserbringer dies in der monatlichen Abrechnung der Restkosten fest. *
 § 35
 Rechnungsstellung für Leistungserbringer ohne Leistungsvereinbarung
 1
 Die Leistungserbringer stellen detaillierte, nach Kostenträgern sowie Leistungskategorien und Zeiteinheiten gemäss Art. 7a Abs. 1 und 2 KLV gegliederte, verständliche Rechnungen aus.
 
+10)
+
+http://www.spitex.ch
+
+13
+
+301.215
 5bis Akut- und Übergangspflege *
 § 35a * Zulassungsvoraussetzungen
 1
@@ -640,15 +663,6 @@ Für die Rechnungslegung gelten die Regelungen der entsprechenden Leistungserbri
 2
 Die Leistungserbringer stellen detaillierte, nach Kostenträgern gegliederte, verständliche Rechnungen aus.
 
-11)
-12)
-
-SR 832.102
-SAR 331.212
-
-13
-
-301.215
 6. … *
 § 36 *
 
@@ -665,7 +679,17 @@ der Leistungserbringer paritätisch zusammengesetzte Steuerungsgruppe ein.
 Die Leistungserbringer der ambulanten und stationären Langzeitpflege reichen
 dem Departement jährlich ein Qualitäts-Reporting gemäss dessen Vorgaben ein. Das
 Departement kann Dritte mit der Erhebung beauftragen. *
+11)
+12)
+
+14
+
+SR 832.102
+SAR 331.212
+
+301.215
 3
+
 Die Leistungserbringer sind verpflichtet, sich auf ihre Kosten und gemäss den Vorgaben der Steuerungsgruppe extern auditieren zu lassen.
 4
 Das Departement sorgt für eine standardisierte Auswertung des Qualitäts-Reportings und der Audits. Es kann damit Dritte beauftragen. Die Leistungserbringer können an den Kosten der Auswertung beteiligt werden. *
@@ -692,12 +716,7 @@ Forum für Altersfragen gemäss § 8 PflG
 Das Forum für Altersfragen umfasst maximal 20 Mitglieder.
 2
 Die Mitglieder werden vom Departement berufen.
-
-14
-
-301.215
 3
-
 Bei der Zusammensetzung ist eine ausgewogene Vertretung der Interessengruppen
 (wie zum Beispiel Seniorenorganisationen, Institutionen der Langzeitpflege,
 Gemeinden, Verwaltung und Politik) und der Regionen zu gewährleisten.
@@ -715,7 +734,12 @@ b)
 die Kostenrechnungen gemäss den Vorgaben des Departements. Es sorgt für
 eine standardisierte Auswertung der Kostenrechnungen. Es kann Dritte damit
 beauftragen.
+
+15
+
+301.215
 2
+
 Die stationären Leistungserbringer sind zudem verpflichtet, dem Departement
 a) * bis Ende November die Betreuungs- und Pensionstaxen, die Taxen der Nebenleistung und die Anzahl Ferienbetten bekannt zu geben, die für das folgende
 Jahr gelten sollen,
@@ -743,32 +767,22 @@ Es sorgt für die Veröffentlichung von Tarifen und Taxen und stellt diese so da
 dass ein Vergleich zwischen den Leistungserbringern möglich ist. Es kann gegenüber den Leistungserbringern Standards, Indikatoren und Kriterien für die Benchmark-Vergleiche vorgeben.
 3
 Das Departement teilt den betroffenen Leistungserbringern Vorgaben und Richtlinien sowie allfällige Änderungen rechtzeitig in geeigneter Form mit. *
-15
-
-301.215
 4
-
 Es stellt den Gemeinden die für deren Aufgabenerfüllung erforderlichen Daten in
 geeigneter Form zur Verfügung. Vorbehalten bleiben die in Leistungsvereinbarungen getroffenen Abmachungen über die Auskunftspflicht der Leistungserbringer gegenüber den Gemeinden.
 § 42
 Anerkannte Tagestaxen gemäss § 2 Abs. 1 lit. a Ziff. 1 ELG-AG
 1
 Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben (in
-Heimen oder Spitälern lebende Personen), wird gemäss § 2 Abs.1 lit. a Ziff. 1 ELGAG als Ausgabe eine Tagestaxe von maximal Fr. 152.– anerkannt. *
+Heimen oder Spitälern lebende Personen), wird gemäss § 2 Abs. 1 lit. a Ziff. 1 ELGAG als Ausgabe eine Tagestaxe von maximal Fr. 200.– anerkannt. *
 2
-Personen, bei denen der anrechenbare Betrag gemäss Absatz 1 zur Begleichung der
-Kosten für Pension und Betreuung nicht ausreicht und deshalb eine Sozialhilfeabhängigkeit droht, können bei der Wohnsitzgemeinde einen begründeten Antrag auf
-Anerkennung einer Tagestaxe von maximal Fr. 190.– stellen. Der geprüfte Antrag
-und die entsprechend ermittelte Tagestaxe werden an die SVA Aargau weitergeleitet. Die Wohnsitzgemeinde kann auch von sich aus einen Antrag auf Erhöhung der
-anerkannten Tagestaxe stellen. Nach Gutheissung des Antrags durch die SVA Aargau erfolgt die Anpassung der Tagestaxe auf den Zeitpunkt der drohenden Sozialhilfeabhängigkeit. Sie gilt für mindestens 12 Monate. *
+…*
 3
-Relevant bei der Prüfung des Antrags gemäss Absatz 2 sind namentlich:
-a)
-der Pflegebedarf der anspruchsberechtigten Person,
-b)
-das aktuelle Pflegeangebot,
-c)
-das Betreutenwohl.
+…*
+
+16
+
+301.215
 § 43
 Massnahmen
 1
@@ -790,11 +804,8 @@ g) * Auditierung bei Verweigerung der Einreichung des Qualitäts-Reportings,
 h) * Beschränkung der Pensions- oder Betreuungstaxen bei festgestellter Quersubventionierung zwischen den Pflegekosten und den übrigen Kosten (Pensionsund Betreuungskosten).
 § 44 *
 
-16
-
 …
 
-301.215
 10. Übergangs- und Schlussbestimmungen
 § 45
 Übergangsrecht
@@ -816,7 +827,12 @@ Für bestehende Einrichtungen, die im Zeitpunkt des Inkrafttretens dieser Verord
 eingereicht haben, gilt für die Erfüllung des Reglements über die bauliche und
 betriebliche Infrastruktur in Pflegeeinrichtungen eine Übergangsfrist von fünf
 Jahren.
+
+17
+
+301.215
 6
+
 Stationäre Pflegeeinrichtungen, die im Zeitpunkt des Inkrafttretens dieser Verordnung über eine Bewilligung gemäss Gesetz über die öffentliche Sozialhilfe und die
 soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2011 13)
 verfügen, haben innert Jahresfrist beim Departement um eine Bewilligung gemäss
@@ -832,14 +848,6 @@ Für bestehende stationäre Pflegeeinrichtungen, die im Zeitpunkt des Inkrafttre
 von § 8 Abs. 7 in der Fassung vom 8. November 2017 in Bezug auf die bauliche
 oder betriebliche Infrastruktur über eine befristete Bewilligung mit Auflagen verfügen, gilt für die Erfüllung des Anhangs 1 in der Fassung vom 8. November 2017 eine Übergangsfrist von zwei Jahren ab Inkrafttreten.
 § 45c * …
-
-13)
-
-SAR 851.200
-
-17
-
-301.215
 § 46
 Inkrafttreten
 1
@@ -853,7 +861,11 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
+13)
+
 18
+
+SAR 851.200
 
 301.215
 
@@ -1197,6 +1209,16 @@ Beschluss
 27.09.2023
 27.09.2023
 27.09.2023
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
 
 20
 
@@ -1223,6 +1245,16 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 § 12 Abs. 1
@@ -1245,6 +1277,16 @@ Anhang 2
 Anhang 3
 § 12 Abs. 3
 § 18 Abs. 1
+Anhang 2
+Anhang 3
+§ 28 Abs. 3
+§ 28 Abs. 3bis
+§ 29 Abs. 3
+§ 30 Abs. 3
+§ 34 Abs. 4
+§ 42 Abs. 1
+§ 42 Abs. 2
+§ 42 Abs. 3
 Anhang 2
 Anhang 3
 
@@ -1271,6 +1313,16 @@ eingefügt
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2019/7-04
@@ -1295,6 +1347,16 @@ AGS Fundstelle
 2023/10-11
 2023/10-11
 2023/10-11
+2024/08-10
+2024/08-10
+2024/08-10
+2024/08-10
+2024/08-10
+2024/08-10
+2024/08-10
+2024/08-10
+2024/08-10
+2024/08-10
 
 301.215
 
@@ -1320,6 +1382,10 @@ Ingress
 § 25 Abs. 3
 § 27 Abs. 2
 § 28 Abs. 3
+§ 28 Abs. 3
+§ 28 Abs. 3bis
+§ 29 Abs. 3
+§ 30 Abs. 3
 § 32 Abs. 1
 § 32 Abs. 2
 § 33 Abs. 1
@@ -1329,6 +1395,7 @@ Ingress
 § 34 Abs. 2bis
 § 34 Abs. 2ter
 § 34 Abs. 3
+§ 34 Abs. 4
 Titel 5bis
 § 35a
 § 35b
@@ -1347,19 +1414,15 @@ Titel 6.
 § 41 Abs. 1bis
 § 41 Abs. 3
 § 42 Abs. 1
+§ 42 Abs. 1
 § 42 Abs. 2
 § 42 Abs. 2
+§ 42 Abs. 2
+§ 42 Abs. 3
 § 43 Abs. 1, lit. g)
 § 43 Abs. 1, lit. h)
 § 44
 § 45 Abs. 2
-§ 45 Abs. 6
-§ 45 Abs. 7
-§ 45a
-§ 45a
-§ 45b
-§ 45c
-§ 45c
 
 Beschluss
 21.11.2012
@@ -1382,6 +1445,10 @@ Beschluss
 08.11.2017
 04.11.2015
 08.11.2017
+25.09.2024
+25.09.2024
+25.09.2024
+25.09.2024
 16.10.2019
 04.11.2015
 15.12.2021
@@ -1391,6 +1458,7 @@ Beschluss
 06.11.2013
 04.11.2015
 04.11.2015
+25.09.2024
 04.11.2015
 04.11.2015
 04.11.2015
@@ -1409,19 +1477,15 @@ Beschluss
 04.11.2015
 04.11.2015
 02.07.2019
+25.09.2024
 08.11.2017
 02.07.2019
+25.09.2024
+25.09.2024
 02.07.2019
 02.07.2019
 04.11.2015
 04.11.2015
-04.11.2015
-08.11.2017
-04.11.2015
-08.11.2017
-08.11.2017
-02.07.2019
-02.07.2019
 
 Inkrafttreten
 01.01.2013
@@ -1444,6 +1508,10 @@ Inkrafttreten
 01.01.2018
 01.01.2016
 01.01.2018
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2020
 01.01.2016
 01.01.2022
@@ -1453,6 +1521,7 @@ Inkrafttreten
 01.01.2014
 01.01.2016
 01.01.2016
+01.01.2025
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1471,19 +1540,15 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2020
+01.01.2025
 01.01.2018
 01.01.2020
+01.01.2025
+01.01.2025
 01.01.2020
 01.01.2020
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2018
-01.01.2016
-01.01.2018
-01.01.2018
-01.01.2020
-01.01.2024
 
 Änderung
 Erstfassung
@@ -1507,6 +1572,10 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1518,34 +1587,31 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
 eingefügt
 eingefügt
 aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
 
 AGS Fundstelle
 2012/7-36
@@ -1568,6 +1634,10 @@ AGS Fundstelle
 2017/9-24
 2015/6-21
 2017/9-24
+2024/08-10
+2024/08-10
+2024/08-10
+2024/08-10
 2019/7-10
 2015/6-21
 2022/02-01
@@ -1577,6 +1647,7 @@ AGS Fundstelle
 2013/7-24
 2015/6-21
 2015/6-21
+2024/08-10
 2015/6-21
 2015/6-21
 2015/6-21
@@ -1595,30 +1666,47 @@ AGS Fundstelle
 2015/6-21
 2015/6-21
 2019/7-04
+2024/08-10
 2017/9-24
 2019/7-04
+2024/08-10
+2024/08-10
 2019/7-04
 2019/7-04
 2015/6-21
 2015/6-21
-2015/6-21
-2017/9-24
-2015/6-21
-2017/9-24
-2017/9-24
-2019/7-04
-2019/7-04
 
 21
 
 301.215
 Element
+§ 45 Abs. 6
+§ 45 Abs. 7
+§ 45a
+§ 45a
+§ 45b
+§ 45c
+§ 45c
 Anhang 1
 
 Beschluss
+04.11.2015
+08.11.2017
+04.11.2015
+08.11.2017
+08.11.2017
+02.07.2019
+02.07.2019
 08.11.2017
 
 Inkrafttreten
+01.01.2016
+01.01.2018
+01.01.2016
+01.01.2018
+01.01.2018
+01.01.2020
+01.01.2024
 01.01.2018
 
 Anhang 2
@@ -1631,6 +1719,8 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -1653,6 +1743,7 @@ Anhang 3
 15.12.2021
 21.12.2022
 27.09.2023
+25.09.2024
 06.11.2013
 12.08.2015
 10.08.2016
@@ -1664,6 +1755,7 @@ Anhang 3
 15.12.2021
 21.12.2022
 27.09.2023
+25.09.2024
 
 01.01.2014
 01.01.2015
@@ -1675,6 +1767,7 @@ Anhang 3
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2014
 01.01.2016
 01.01.2017
@@ -1686,11 +1779,21 @@ Anhang 3
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 
 22
 
 Änderung
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1714,6 +1817,13 @@ Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
+2015/6-21
+2017/9-24
+2015/6-21
+2017/9-24
+2017/9-24
+2019/7-04
+2019/7-04
 2018/1-08
 2013/7-24
 2014/5-07
@@ -1725,6 +1835,7 @@ AGS Fundstelle
 2022/02-01
 2023/01-01
 2023/10-11
+2024/08-10
 2013/7-24
 2015/5-03
 2016/6-06
@@ -1736,6 +1847,7 @@ AGS Fundstelle
 2022/02-01
 2023/01-01
 2023/10-11
+2024/08-10
 
 301.215
 
@@ -1987,9 +2099,9 @@ abgeschlossenen Leistungsvertrags festgelegt (§ 4 Abs. 4 PflG in Verbindung mit
 
 301.215
 
-ANHANG 2 1 (Stand 1. Januar 2024)
+ANHANG 2 1
 Kantonale Tarifordnung für stationäre Pflegeeinrichtungen und Einrichtungen mit dem Angebot Tages- oder Nachtstrukturen
-Gültig ab 1. Januar 2024
+Gültig ab 1. Januar 2025
 Pflegebedarfsstufe
 
 Zeitwert
@@ -2064,8 +2176,8 @@ Restkosten Gemeinde
 Preis pro Stufe*
 (in Franken)
 
-2.80
-17.90
+3.20
+19.30
 23.00
 23.00
 23.00
@@ -2079,29 +2191,29 @@ Preis pro Stufe*
 
 0.00
 0.00
-10.00
-25.10
-40.20
-55.30
-70.40
-85.50
-100.60
-115.70
-130.80
-145.90
-
 12.40
-37.10
-61.80
-86.50
-111.20
-135.90
-160.60
-185.30
-210.00
-234.70
-259.40
-284.10
+28.40
+44.50
+60.60
+76.60
+92.70
+108.80
+124.80
+140.90
+157.00
+
+12.80
+38.50
+64.20
+89.80
+115.50
+141.20
+166.80
+192.50
+218.20
+243.80
+269.50
+295.20
 
 115.20
 115.20
@@ -2115,16 +2227,16 @@ Preis pro Stufe*
 23.00
 23.00
 
-170.60
-195.30
-220.00
-244.70
+182.60
+208.30
+234.00
+259.60
 nach Aufwand
 
-308.80
-333.50
-358.20
-382.90
+320.80
+346.50
+372.20
+397.80
 **
 
 115.20
@@ -2133,14 +2245,14 @@ nach Aufwand
 23.00
 23.00
 
-171.80
-233.50
+183.90
+248.10
 
-310.00
-371.70
+322.10
+386.30
 
-* Stundensatz von Fr. 74.10
-** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 74.10
+* Stundensatz von Fr. 77.00
+** Der Preis pro Stufe ergibt sich aus dem ermittelten Pflegebedarf und dem Stundensatz von Fr. 77.00
 
 1 Anhang 2 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
 
@@ -2150,16 +2262,16 @@ Zuschlag für die spezialisierte Leistung Gerontopsychiatrie
 Stationäre Pflegeeinrichtungen mit einem Leistungsauftrag des Kantons für spezialisierte Leistungen der Gerontopsychiatrie erhalten pro
 Person und pro Tag als Restkosten einen zusätzlichen Betrag von Fr. 50.–.
 
-Zuschlag für die spezialisierte Leistung Palliativ-Care
-Stationäre Pflegeeinrichtungen mit einem Leistungsauftrag des Kantons für spezialisierte Leistungen der Palliativ-Care erhalten pro Person und
-pro Tag als Restkosten einen zusätzlichen Betrag von Fr. 110.–.
+Zuschlag für die spezialisierte Leistung Palliativ Care
+Stationäre Pflegeeinrichtungen mit einem Leistungsauftrag des Kantons für spezialisierte Leistungen der Palliativ Care erhalten pro Person und
+pro Tag ab Pflegebedarfsstufe 4-d als Restkosten einen zusätzlichen Betrag von Fr. 110.–.
 
 Seite 2 von 2
 
 301.215
 
-ANHANG 3 1 (Stand 1. Januar 2024)
-Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2024)
+ANHANG 3 1
+Kantonale Tarifordnung für Leistungserbringer der Pflege zu Hause ohne Leistungsvereinbarung mit Gemeinde (gültig ab 1. Januar 2025)
 
 Dezentrale Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu Hause
 Leistungsart gemäss
@@ -2176,29 +2288,40 @@ Stunden in Franken
 
 Art. 7 Abs. 2 lit. a
 
-110.20
+112.30
 
 76.90
 
-33.30
+35.40
 
 Art. 7 Abs. 2 lit. b
 
-101.40
+103.40
 
 63.00
 
-38.40
+40.40
 
 Art. 7 Abs. 2 lit. c
 
-88.70
+90.40
 
 52.60
 
-36.10
+37.80
+
+80.40
+
+52.60
+
+27.80
 
 KLV
+
+Art. 7 Abs. 2 lit. c
+Leistung erbracht von
+angestellten pflegenden
+Angehörigen
 
 Räumlich begrenzte Leistungserbringung durch Organisationen der Krankenpflege und Hilfe zu
 Hause
@@ -2216,29 +2339,46 @@ Stunden in Franken
 
 Art. 7 Abs. 2 lit. a
 
-108.20
+110.30
 
 76.90
 
-31.30
+33.40
 
 Art. 7 Abs. 2 lit. b
 
-95.00
+96.80
 
 63.00
 
-32.00
+33.80
 
 Art. 7 Abs. 2 lit. c
 
-86.40
+88.10
 
 52.60
 
-33.80
+35.50
+
+78.10
+
+52.60
+
+25.50
 
 KLV
+
+Art. 7 Abs. 2 lit. c
+Leistung erbracht von
+angestellten pflegenden
+Angehörigen
+
+1
+
+Anhang 3 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
+
+1 von 2
 
 Leistungserbringung durch selbständig tätige Pflegefachpersonen
 Leistungsart gemäss
@@ -2255,37 +2395,43 @@ Stunden in Franken
 
 Art. 7 Abs. 2 lit. a
 
-111.30
+113.40
 
 76.90
 
-34.40
+36.50
 
 Art. 7 Abs. 2 lit. b
 
-105.00
+107.00
 
 63.00
 
-42.00
+44.00
 
 Art. 7 Abs. 2 lit. c
 
-101.50
+103.40
 
 52.60
 
-48.90
+50.80
+
+93.40
+
+52.60
+
+40.80
 
 KLV
 
+Art. 7 Abs. 2 lit. c
+Leistung erbracht von
+angestellten pflegenden
+Angehörigen
 1 Die Differenz zwischen den Normkosten und dem Beitrag der Versicherer wird durch die anspruchsberechtigte Person und
 die Wohnsitzgemeinde getragen. Die Patientenbeteiligung beträgt 20 % des Beitrags des Versicherers, jedoch höchstens den
 Differenzbetrag. Zusätzlich wird die Patientenbeteiligung gemäss § 32 Abs. 1 der Pflegeverordnung auf Fr. 15.35 pro Tag
 limitiert.
 
-1
-
-Anhang 3 zur Pflegeverordnung (PflV) vom 21. November 2012 (SAR 301.215)
-
-1 von 1
+2 von 2
