@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2006-415-20240101-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2006-415-20250101-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Gebühren des Bundesamtes für Landwirtschaft
 
 (GebV-BLW)
 
-vom 16. Juni 2006 (Stand am 1. Januar 2024)
+vom 16. Juni 2006 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -80,7 +80,7 @@ Anhang 1
 
 # Gebühren für Dienstleistungen und Verfügungen
 
-|  |  | Franken |
+|  |  | Franken /<br>effektive Kosten |
 |---|---|---|
 | 1 | Bio-Verordnung vom 22. September 1997[^18] |  |
 | 1.1 | Prüfung der Zulassung der schrittweisen Umstellung (Art. 9) | 200 |
@@ -90,23 +90,17 @@ Anhang 1
 | 2.1 | Nichteintretensentscheid über Gesuch um Änderung der <br>Zonengrenzen (Art. 6) | 300 |
 | 2.2 | Materieller Entscheid über Gesuch um Änderung <br>der Zonengrenzen (Art. 6); Einzelgesuch | 600 |
 | 2.3 | Materieller Entscheid über Gesuch um Änderung <br>der Zonengrenzen (Art. 6); mehrere Gesuchsteller | 1200 |
-| 3 | Verordnung des BLW vom 7. Dezember 1998[^20] <br>über die Kontrolle von Traubenmosten, Traubensäften <br>und Weinen für die Ausfuhr |  |
-| 3.1 | Grundanalyse für die Qualitätsprüfung für Traubenmost und Traubensaft (Art. 2 Abs. 1 Bst. a) | 180 |
-| 3.2 | Grundanalyse für die Qualitätsprüfung für Wein und teilweise vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b) | 250 |
-| 3.3 | Zusätzliche Analysen (Art. 2 Abs. 2): |  |
-| [tab] | a. Sorbinsäure und Natamycin (HPLC-MS) | 150 |
-| [tab] | b. Asche gesamt (Gravimetrie) | 80 |
-| [tab] | c. Eisen und Kupfer (Photometrie) | 50 |
-| [tab] | d. Hefen und Milchsäurebakterien (mikrobiologische Bestimmung) | 80 |
-| [tab] | e. Methanol (GC) | 80 |
-| [tab] | f. Chlorid und Sulfat (Photometrie) | 50 |
+| 3 | Verordnung des BLW vom 1. Februar 2019[^20] über die Kontrolle von Traubenmosten, Traubensäften und Weinen für die Ausfuhr |  |
+| 3.1 | Grundanalyse für die Qualitätsprüfung für Traubenmost und Traubensaft (Art. 2 Abs. 1 Bst. a) | Effektive Kosten |
+| 3.2 | Grundanalyse für die Qualitätsprüfung für Wein und teilweise vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b) | Effektive Kosten |
+| 3.3 | Zusätzliche Analysen (Art. 2 Abs. 2) | Effektive Kosten |
 | 4 | Vermehrungsmaterial-Verordnung vom <br>7. Dezember 1998[^21] |  |
 | 4.1 | Behandlung eines Gesuchs um Aufnahme in den nationalen Sortenkatalog bzw. in die Sortenliste (Art. 4 und 9) | 150 |
 | 4.2 | Kontrolle von Saat- und Pflanzgut (Art. 22 Abs. 4): |  |
 | 4.2.1 | Probenahme | 50 |
 | 4.2.2 | Vollständige Analyse (Reinheit, Keimfähigkeit, Anzahl fremder Samen) von gereinigten Proben für die Saatgutzertifizierung von: |  |
-| [tab] | a. Getreide, Mais und grosssamigen Körnerleguminosen | 55 |
-| [tab] | b. anderen Arten | 90 |
+|  | a. Getreide, Mais und grosssamigen Körnerleguminosen | 55 |
+|  | b. anderen Arten | 90 |
 | 5 | Saat- und Pflanzgut-Verordnung des WBF vom <br>7. Dezember 1998[^22] |  |
 | 5.1 | Anbau- und Verwendungsprüfung (Art. 17); <br>jährliche Gebühr für: |  |
 |  | a. Kartoffeln: |  |
@@ -226,7 +220,7 @@ Anhang 3
 [^17]: [AS 2000 2698; 2001 1191 Art. 51 Ziff. 5;2003 152 Ziff. II, 5319; 2005 3035 Art. 69 Ziff. 1]
 [^18]: SR 910.18
 [^19]: SR 912.1
-[^20]: [AS 1999 609; 2002 1381. AS 2019 669 Art. 6] Siehe heute: die V des BLW vom 1. Februar 2019 (SR 916.145.211).
+[^20]: SR 916.145.211
 [^21]: SR 916.151
 [^22]: SR 916.151.1
 [^23]: SR 916.171
