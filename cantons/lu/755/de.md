@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "755"
 title: "Strassengesetz"
 lang: "de"
-version: "2024-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/755/versions/4181/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/755/versions/4332/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11304"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassengesetz
 
 (StrG)
 
-vom 21.03.1995 (Stand 01.03.2024)
+vom 21.03.1995 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -32,6 +32,26 @@ beschliesst:
 <sup>2</sup> Es regelt die Planung und Projektierung, den Bau, den Unterhalt, die Benützung und die Finanzierung der öffentlichen und privaten Strassen.
 
 <sup>3</sup> Für die Wege gelten das Wegrecht und die strassenpolizeilichen Bestimmungen dieses Gesetzes (§§ 84 ff.). Ist der Weg Bestandteil einer Strasse, ist das Strassengesetz anzuwenden.
+
+###### § 1a \* Programm Gesamtmobilität
+
+<sup>1</sup> Das Programm Gesamtmobilität umfasst die verkehrsmittelübergreifende Strategie sowie ein Massnahmenprogramm zur Steuerung und Entwicklung der Mobilität im Kanton Luzern (Massnahmenprogramm Mobilität).
+
+###### § 1b \* Verkehrsmittelübergreifende Strategie
+
+<sup>1</sup> In der verkehrsmittelübergreifenden Strategie werden die aktuellen Herausforderungen im Bereich der Mobilität aufgezeigt, die Leitlinien zur weiteren Entwicklung bestimmt und die mittel- und langfristigen verkehrspolitischen Ziele festgelegt.
+
+<sup>2</sup> Der Kantonsrat beschliesst die verkehrsmittelübergreifende Strategie mindestens vor jeder Totalrevision des kantonalen Richtplans. Haben sich die Verhältnisse geändert oder stellen sich neue Aufgaben, wird die Strategie nötigenfalls vorzeitig angepasst.
+
+<sup>3</sup> Die betroffenen Gemeinden, die regionalen Entwicklungsträger und die weiteren interessierten Kreise können sich vernehmen lassen.
+
+###### § 1c \* Massnahmenprogramm Mobilität
+
+<sup>1</sup> Das Massnahmenprogramm Mobilität enthält die Massnahmen des Kantons, die in der Programmperiode geplant, ausgeführt oder fortgesetzt werden. Diese umfassen insbesondere Bauvorhaben für die Verkehrsinfrastruktur, Planungsvorgaben für das Angebot des öffentlichen Verkehrs und weitere Massnahmen zur Steuerung der Gesamtmobilität. Die Massnahmen werden im Programm beschrieben und ihre mutmasslichen Kosten aufgeführt. Massnahmen können in Sammelrubriken zusammengefasst werden. Der Regierungsrat legt den Mindestinhalt in der Verordnung fest.
+
+<sup>2</sup> Die betroffenen Gemeinden, die regionalen Entwicklungsträger und die weiteren interessierten Kreise können sich vernehmen lassen.
+
+<sup>3</sup> Das Massnahmenprogramm Mobilität ist mindestens alle vier Jahre zu überarbeiten und dem Kantonsrat zur Beschlussfassung vorzulegen.
 
 ###### § 2 Grundsätze
 
@@ -412,23 +432,13 @@ beschliesst:
 
 ###### § 44 \* …
 
-###### § 45 \* Bauprogramm
-
-<sup>1</sup> Der Kantonsrat beschliesst ein Bauprogramm für die Kantonsstrassen. Dieses bezeichnet alle Bauvorhaben, die in der Programmperiode geplant, ausgeführt oder fortgesetzt werden sollen.
-
-<sup>2</sup> Das Bauprogramm bezeichnet anhand von Übersichtsplänen und Beschreibungen die Linienführung, den Ausbaustandard in den Grundzügen und die mutmasslichen Kosten der Bauvorhaben. Kleinere Bauvorhaben können in Sammelrubriken zusammengefasst werden.
-
-<sup>3</sup> Im Besonderen stellt das Bauprogramm die Umsetzung der im kantonalen Radroutenkonzept 1994 aufgezeigten Massnahmen sicher, sodass die darin enthaltenen Radwege bis Ende 2013 zu 90 Prozent ihrer Gesamtlänge realisiert sind. Die Prioritäten richten sich nach den Kriterien des Konzeptes. Für die Radfahrerinnen und Radfahrer sind damit sichere, zusammenhängende, direkte und attraktive Pendlerverbindungen, Schul- und Arbeitswege zu gestalten.
-
-<sup>4</sup> Die betroffenen Gemeinden und die regionalen Entwicklungsträger können sich vernehmen lassen; dabei können weitere Interessierte über ihre Gemeinden Vorschläge und Anregungen einbringen. Diese Möglichkeit ist von der Gemeinde auf geeignete Weise bekannt zu geben. \*
-
-<sup>5</sup> Das Bauprogramm ist mindestens alle vier Jahre zu überarbeiten. Allfällige Änderungen oder Ergänzungen sind neu zu beschliessen.
+###### § 45 \* …
 
 ###### § 46 \* Baubeschluss
 
-<sup>1</sup> Gestützt auf das Bauprogramm beschliesst der Regierungsrat oder, bei vereinfachten Projektbewilligungsverfahren, das zuständige Departement im Rahmen der verfügbaren Kredite die einzelnen Bauvorhaben. Erreichen die damit bewilligten Kosten die Höhe von 3 Millionen Franken, ist dafür der Kantonsrat zuständig. \*
+<sup>1</sup> Der Regierungsrat oder, bei vereinfachten Projektbewilligungsverfahren, das zuständige Departement beschliesst im Rahmen der verfügbaren Kredite die im Massnahmenprogramm Mobilität enthaltenen einzelnen Bauvorhaben an Kantonsstrassen. Erreichen die damit bewilligten Kosten die Höhe von 3 Millionen Franken, ist dafür der Kantonsrat zuständig. \*
 
-<sup>2</sup> Wird ein Bauvorhaben aufgeteilt, sind die Kosten des im Bauprogramm beschriebenen Projekts für die Baubeschlusskompetenz massgebend.
+<sup>2</sup> Wird ein Bauvorhaben aufgeteilt, sind die Kosten des im Massnahmenprogramm Mobilität beschriebenen Projekts für die Baubeschlusskompetenz massgebend. \*
 
 <sup>3</sup> Der Regierungsrat räumt den Gemeinden vor dem Baubeschluss die Möglichkeit ein, sich vernehmen zu lassen. \*
 
@@ -1077,6 +1087,10 @@ Für die Entscheidseröffnung gilt in diesen Fällen sinngemäss § 196 Absatz 3
 
 <sup>1</sup> Unter dem alten Recht von der zuständigen Behörde festgesetzte und zugesicherte Beiträge (§§ 34, 39–42, 46, 50, 54–56 des Strassengesetzes vom 15. September 1964) sind auch nach Inkrafttreten dieses Gesetzes auszurichten, sofern innert vier Jahren seit Rechtskraft des Beitragsentscheids mit dem Bau der Strasse begonnen wird. Der Regierungsrat kann diese Frist in begründeten Fällen erstrecken.
 
+###### § 112a \* Übergangsbestimmung zur Änderung vom 19. Juni 2023
+
+<sup>1</sup> Ist bis Ende 2026 das Massnahmenprogramm Mobilität gemäss § 1c noch nicht beschlossen, so bleibt bis zu dessen Beschluss für die Kantonsstrassen die Planung gemäss dem Bauprogramm 2023–2026 gültig.
+
 ###### § 113 Inkrafttreten
 
 <sup>1</sup> Das Gesetz tritt am 1. Januar 1996 in Kraft. Es unterliegt dem fakultativen Referendum[^15].
@@ -1088,6 +1102,9 @@ K 1995 949 | G 1995 207
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 21.03.1995 | 01.01.1996 | Erstfassung | K 1995 949 \| G 1995 207 |
+| § 1a | 19.06.2023 | 01.01.2025 | eingefügt | G 2024-056 |
+| § 1b | 19.06.2023 | 01.01.2025 | eingefügt | G 2024-056 |
+| § 1c | 19.06.2023 | 01.01.2025 | eingefügt | G 2024-056 |
 | § 2a | 19.01.2004 | 01.04.2004 | eingefügt | G 2004 107 |
 | § 2a | 19.03.2007 | 01.01.2008 | Titel geändert | G 2007 108 |
 | § 2a Abs. 3 | 19.03.2007 | 01.01.2008 | eingefügt | G 2007 108 |
@@ -1119,9 +1136,12 @@ K 1995 949 | G 1995 207
 | § 39 | 22.06.2009 | 01.01.2010 | geändert | G 2009 295 |
 | § 44 | 10.09.2007 | 01.01.2008 | aufgehoben | G 2007 342 |
 | § 45 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 45 | 19.06.2023 | 01.01.2025 | aufgehoben | G 2024-056 |
 | § 45 Abs. 4 | 17.06.2013 | 01.01.2014 | geändert | G 2013 490 |
 | § 46 | 19.01.2004 | 01.04.2004 | geändert | G 2004 107 |
 | § 46 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 46 Abs. 1 | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
+| § 46 Abs. 2 | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
 | § 46 Abs. 3 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 49 | 17.06.2013 | 01.01.2014 | geändert | G 2013 490 |
 | § 50 | 19.01.2004 | 01.04.2004 | geändert | G 2004 107 |
@@ -1211,6 +1231,7 @@ K 1995 949 | G 1995 207
 | § 104 Abs. 1, c. | 20.11.2000 | 01.01.2002 | geändert | G 2001 1 |
 | § 106 Abs. 2 | 19.01.2004 | 01.04.2004 | geändert | G 2004 107 |
 | § 107 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 112a | 19.06.2023 | 01.01.2025 | eingefügt | G 2024-056 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -1339,6 +1360,13 @@ K 1995 949 | G 1995 207
 | 18.02.2019 | 01.01.2020 | § 83a Abs. 1, d. | aufgehoben | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 83a Abs. 2 | aufgehoben | G 2019-017 |
 | 18.02.2019 | 01.01.2020 | § 83a Abs. 3 | geändert | G 2019-017 |
+| 19.06.2023 | 01.01.2025 | § 1a | eingefügt | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 1b | eingefügt | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 1c | eingefügt | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 45 | aufgehoben | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 46 Abs. 1 | geändert | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 46 Abs. 2 | geändert | G 2024-056 |
+| 19.06.2023 | 01.01.2025 | § 112a | eingefügt | G 2024-056 |
 | 04.12.2023 | 01.03.2024 | § 69 Abs. 1<sup>bis</sup> | eingefügt | G 2024-002 |
 
 [^1]: GR 1994 561
