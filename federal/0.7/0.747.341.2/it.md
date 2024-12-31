@@ -4,8 +4,8 @@ sr: "0.747.341.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639"
 title: "Convenzione internazionale del 1978 sugli standard di addestramento, abilitazione e tenuta della guardia per i marittimi, del 7 luglio 1978 (con allegato)"
 lang: "it"
-version: "2024-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20240124/it/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20240124-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1639_1639_1639/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1988-1639_1639_1639-20250101-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione internazionale del 1978 *<br>*sugli standard di addestramento, abilitazione <br>e tenuta della guardia per i marittimi
 
-Conclusa a Londra il 7 luglio 1978
+Conclusa a Londra il 7 luglio 1978<br>Approvata dall’Assemblea federale il 9 marzo 1987[^1]<br>Ratificata dalla Svizzera con strumento depositato il 15 dicembre 1987<br>Entrata in vigore per la Svizzera il 15 marzo 1988
 
-Approvata dall’Assemblea federale il 9 marzo 1987[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 15 dicembre 1987
-
-Entrata in vigore per la Svizzera il 15 marzo 1988
-
-(Stato 24 gennaio 2024)
+(Stato 1° gennaio 2025)
 
 I Contraenti di questa Convenzione,
 
@@ -240,7 +234,7 @@ Allegato
 
 Campo d’applicazione il 24 gennaio 2024
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 20 marzo | 2002 A | 20 giugno | 2002 |
 | Algeria | 28 ottobre | 1988 A | 28 gennaio | 1989 |
@@ -284,7 +278,7 @@ Campo d’applicazione il 24 gennaio 2024
 | Croazia | 27 luglio | 1992 S | 8 ottobre | 1991 |
 | Cuba | 5 dicembre | 1989 A | 5 marzo | 1990 |
 | Danimarca* <sup>b</sup> | 20 gennaio | 1981 | 28 aprile | 1984 |
-| [tab]Faeröer, Isole | 20 gennaio | 1981 | 28 aprile | 1984 |
+| Faeröer, Isole | 20 gennaio | 1981 | 28 aprile | 1984 |
 | Dominica | 21 giugno | 2000 A | 21 settembre | 2000 |
 | Dominicana, Repubblica | 9 giugno | 2016 A | 9 settembre | 2016 |
 | Ecuador | 17 maggio | 1988 A | 17 agosto | 1988 |
