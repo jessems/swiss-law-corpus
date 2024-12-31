@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "351"
 title: "Gewaltschutzgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://zh.odat.ch/cc/351-125.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/351-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23422"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -169,7 +169,7 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 <sup>2</sup> Die zuständige Direktion des Regierungsrates setzt eine fachübergreifende Arbeitsgruppe ein, welche die Arbeit der Interventionsstelle unterstützt und begleitet.
 
-###### § 18[^3] Aus- und Weiterbildung
+###### § 18[^3] Aus- und Weiterbildung, Information sowie Berichterstattung
 
 <sup>1</sup> Der Kanton sorgt für die fachliche Aus- und Weiterbildung der mit häuslicher Gewalt und Stalking befassten Behörden und Beratungsstellen.
 
@@ -177,13 +177,17 @@ Innert fünf Tagen nach Geltungsbeginn der Schutzmassnahme kann die gefährdende
 
 <sup>3</sup> Er unterstützt die Tätigkeit entsprechender Organisationen, insbesondere für vorbeugende Massnahmen zur Verminderung der Gewalt.
 
+<sup>4</sup> Er analysiert die Fälle von häuslicher Gewalt und Stalking und erhebt dazu das Alter, das Geschlecht, die Staatsangehörigkeit und die Verständigungssprache der gefährdeten und der gefährdenden Person sowie die Art der Gewalt und die Mitbetroffenheit von Kindern. Er kann weitere Daten erheben.[^10]
+
+<sup>5</sup> Er evaluiert gestützt auf die erhobenen Daten die Massnahmen zur Verhütung und Bekämpfung von häuslicher Gewalt und Stalking. Er veröffentlicht die Ergebnisse alle drei Jahre in einem Bericht.[^10]
+
 # F. Schlussbestimmung
 
 ###### § 19 Änderung des geltenden Rechts
 
 Das
 
-Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^10]
+Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^11]
 
 [^1]: OS 61, 445. Inkrafttreten: 1. April 2007.
 [^2]: ABl 2005, 762.
@@ -194,5 +198,6 @@ Gerichtsverfassungsgesetz vom 13. Juni 1976 wird wie folgt geändert: . . .[^10]
 [^7]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 583; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^8]: SR 312.0.
 [^9]: Fassung gemäss G vom 3. Juli 2023 (OS 79, 47; ABl 2022-11-25). In Kraft seit 1. Juli 2024.
-[^10]: Text siehe OS 61, 445.
-[^11]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
+[^10]: Eingefügt durch G vom 24. Juni 2024 (OS 79, 443; ABl 2023-04-14). In Kraft seit 1. Januar 2025.
+[^11]: Text siehe OS 61, 445.
+[^12]: Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
