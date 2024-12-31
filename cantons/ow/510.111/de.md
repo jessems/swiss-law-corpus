@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.111"
 title: "Ausführungsbestimmungen zum Polizeigesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/510.111/versions/1626/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/510.111/versions/1892/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13283"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen<br>zum Polizeigesetz
 
 (AB PolG)
 
-vom 23.08.2010 (Stand 01.01.2017)
+vom 23.08.2010 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -166,13 +166,14 @@ beschliesst:
 
 | Funktionen | Dienstgrade |
 |---|---|
-| Sachbearbeiter/in | Polizist/in, Gefreiter, Korporal |
-| Fachverantwortlicher/e, Stv. Gruppenleiter/in | Korporal, Wachtmeister |
-| Gruppenleiter/in | Wachtmeister, Feldweibel |
-| Stv. Abteilungsleiter/in | Feldweibel, Adjutant Unteroffizier |
-| Abteilungsleiter/in | Leutnant, Oberleutnant |
-| Stv. Kommandant/in | Oberleutnant, Hauptmann |
-| Kommandant/in | Major |
+| Sachbearbeiter/in | Polizist/in, Gefreiter, Korporal, Wachtmeister \* |
+| Fachverantwortliche/r \* | Wachtmeister, Wachtmeister mbA |
+| Stv. Gruppenleiter/in \* | Wachtmeister, Wachtmeister mbV \* |
+| Gruppenleiter/in | Wachtmeister mbV, Feldweibel \* |
+| Stv. Abteilungsleiter/in | Adjutant Unteroffizier, Leutnant, Oberleutnant \* |
+| Abteilungsleiter/in | Oberleutnant, Hauptmann \* |
+| Stv. Kommandant/in | Hauptmann, Major \* |
+| Kommandant/in | Major, Oberstleutnant \* |
 
 <sup>2</sup> Die Zuständigkeit für den Entscheid über die Verleihung der Dienstgrade richtet sich nach der Anstellungskompetenz.
 
@@ -299,7 +300,8 @@ Ursprüngliche Fundstelle: OGS 2010, 54
 
 Geändert durch:
 
-- Nachtrag vom 6. Dezember 2016, in Kraft seit 1. Januar 2017 (OGs 2016, 82)
+- Nachtrag vom 6. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS 2016, 82),
+- Nachtrag vom 15. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS 2024, 23)
 
 OGS 2010, 54
 
@@ -310,12 +312,30 @@ OGS 2010, 54
 | 23.08.2010 | 01.01.2011 | Erlass | Erstfassung | OGS 2010, 54 |
 | 06.12.2016 | 01.01.2017 | Titel 3a. | eingefügt | OGS 2016, 82 |
 | 06.12.2016 | 01.01.2017 | Art. 24a | eingefügt | OGS 2016, 82 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Sachbearbeiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Fachverantwortliche/r" | eingefügt | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Stv. Gruppenleiter/in" | umbenannt | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Stv. Gruppenleiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Gruppenleiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Stv. Abteilungsleiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Abteilungsleiter/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Stv. Kommandant/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
+| 15.10.2024 | 01.01.2025 | Art. 19 Abs. 1, Tabelle, "Kommandant/in" / "Dienstgrade" | geändert | OGS 2024, 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.08.2010 | 01.01.2011 | Erstfassung | OGS 2010, 54 |
+| Art. 19 Abs. 1, Tabelle, "Sachbearbeiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Fachverantwortliche/r" | 15.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Stv. Gruppenleiter/in" | 15.10.2024 | 01.01.2025 | umbenannt | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Stv. Gruppenleiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Gruppenleiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Stv. Abteilungsleiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Abteilungsleiter/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Stv. Kommandant/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
+| Art. 19 Abs. 1, Tabelle, "Kommandant/in" / "Dienstgrade" | 15.10.2024 | 01.01.2025 | geändert | OGS 2024, 23 |
 | Titel 3a. | 06.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 82 |
 | Art. 24a | 06.12.2016 | 01.01.2017 | eingefügt | OGS 2016, 82 |
 
