@@ -3,41 +3,38 @@ jurisdiction: "TI"
 number: "191.100"
 title: "Legge sulla Chiesa cattolica"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/123011/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249434/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22147"
 format: "pdf"
 ---
 
 191.100
-
 Legge
 sulla Chiesa cattolica
-(del 16 dicembre 2002)
+(LCCatt)1
+del 16 dicembre 2002 (stato 1° gennaio 2025)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
--
-
-visto il messaggio 18 settembre 2001 no. 5159 del Consiglio di Stato;
-visto il rapporto 6 novembre 2002 no. 5159 R della Commissione della legislazione,
+visto il messaggio 18 settembre 2001 n. 5159 del Consiglio di Stato;
+visto il rapporto 6 novembre 2002 n. 5159 R della Commissione della legislazione,
 decreta:
-
 Definizione
 1La Chiesa cattolica apostolica romana nel Cantone Ticino è una corporazione di diritto
 Art. 1
 pubblico nei limiti stabiliti dalla Costituzione e dalle leggi.
-2Essa comprende la Diocesi, le Parrocchie e altre istituzioni o Enti ecclesiastici eretti
-dall’Ordinario, Vescovo di Lugano.
+2Essa comprende la Diocesi, le Parrocchie e altre istituzioni o Enti ecclesiastici eretti dall’Ordinario,
+Vescovo di Lugano.
 Appartenenza e uscita
 Art. 2
 Le condizioni di appartenenza alle corporazioni ecclesiastiche, cantonale e locali, sono
-stabilite dallo statuto ecclesiastico, che fissa parimenti le modalità di uscita nei limiti dell’art. 15
-della Costituzione federale.
+stabilite dallo statuto ecclesiastico, che fissa parimenti le modalità di uscita nei limiti dell’art. 15 della
+Costituzione federale.
 Diritto di voto e di eleggibilità
 1Ogni persona appartenente alla Chiesa cattolica apostolica romana residente da
 Art. 3
-almeno 3 mesi in un Comune del Cantone, che abbia i 16 anni compiuti, non abbia dichiarato
-l’uscita dalla Chiesa cattolica e risulti iscritto nel catalogo parrocchiale, esercita il diritto di voto e di
+almeno 3 mesi in un Comune del Cantone, che abbia i 16 anni compiuti, non abbia dichiarato l’uscita
+dalla Chiesa cattolica e risulti iscritto nel catalogo parrocchiale, esercita il diritto di voto e di
 eleggibilità in materia ecclesiastica. Essa esercita tali diritti nella Parrocchia in cui risiede.
 2Il Comune mette a disposizione gratuitamente della Parrocchia i dati necessari sulle persone allo
 scopo di allestire il catalogo parrocchiale.
@@ -64,15 +61,17 @@ e) i sussidi ed i contributi di Enti pubblici.
 partecipazione delle Parrocchie all’amministrazione finanziaria della stessa tramite la costituzione
 di una Commissione finanziaria.
 3La composizione, le funzioni e le competenze della Commissione finanziaria sono regolate dallo
-statuto. Almeno metà più uno dei suoi membri viene eletta dai delegati delle Parrocchie, nominati
-a norma dell’art. 14 lett. a).
+statuto. Almeno metà più uno dei suoi membri viene eletta dai delegati delle Parrocchie, nominati a
+norma dell’art. 14 lett. a).
 4La Diocesi è tenuta a rendere pubblici, ogni anno, i suoi conti.
 Obbligo di notifica dell’Autorità giudiziaria
+1
 
+Titolo modificato dalla L 16.9.2024; in vigore dal 1.1.2025 - BU 2024, 318.
 1
 
 191.100
-Art. 71
+Art. 72
 Il procuratore pubblico notifica all’Ordinario, al più presto ma al massimo entro tre mesi
 dall’apertura dell’istruzione, l’esistenza di un procedimento penale a carico di un ecclesiastico, ad
 eccezione dei casi senza rilevanza per la funzione.
@@ -91,8 +90,8 @@ disposizioni dell’Ordinario.
 2Nell’esercizio di queste funzioni il Parroco si avvale della collaborazione degli organi parrocchiali.
 Nomina del Parroco
 Art. 10
-La designazione del Parroco spetta all’Ordinario e la sua nomina compete
-all’Assemblea parrocchiale.
+La designazione del Parroco spetta all’Ordinario e la sua nomina compete all’Assemblea
+parrocchiale.
 Assenza temporanea del Parroco
 Art. 11
 All’ufficio parrocchiale vacante provvede interinalmente l’Ordinario con la designazione
@@ -122,8 +121,8 @@ c) autorizza le spese d’investimento;
 d) delibera sulle alienazioni, le permute, i diritti di superficie e le commutazioni d’uso dei beni
 parrocchiali;
 e) decide sulle modifiche o ristrutturazioni dei luoghi destinati al culto e dei relativi arredi;
-f) autorizza il Consiglio parrocchiale a stare in giudizio, transigere, compromettere, rinunciare
-alle liti, riservate le procedure amministrative;
+f) autorizza il Consiglio parrocchiale a stare in giudizio, transigere, compromettere, rinunciare alle
+liti, riservate le procedure amministrative;
 g) autorizza il Consiglio parrocchiale a contrarre mutui o altre obbligazioni a carico dei beni
 parrocchiali;
 h) nomina la Commissione della gestione;
@@ -133,7 +132,7 @@ Disposizioni procedurali e di funzionamento
 1Le decisioni sono prese a maggioranza dei votanti; non sono computati tra i votanti gli
 Art. 16
 astenuti e, per le votazioni segrete, le schede in bianco.
-1
+2
 
 2
 
@@ -144,6 +143,7 @@ Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 363.
 
 maggioranza assoluta dei presenti nonché il consenso dell’Ordinario.
 3Il regolamento di applicazione disciplina la procedura di convocazione e di tenuta dell’Assemblea
+
 parrocchiale.
 Il Consiglio parrocchiale
 1Il Consiglio parrocchiale è l’organo esecutivo ed amministrativo della Parrocchia.
@@ -155,8 +155,8 @@ contributo alla Parrocchia, il Municipio può designare un suo rappresentante in
 parrocchiale.
 Attribuzioni
 Art. 18
-Il Consiglio parrocchiale, nell’amministrazione della Parrocchia, esercita in particolare
-le seguenti funzioni:
+Il Consiglio parrocchiale, nell’amministrazione della Parrocchia, esercita in particolare le
+seguenti funzioni:
 a) convoca l’Assemblea e ne fissa l’ordine del giorno;
 b) propone all’Assemblea gli oggetti di sua competenza per decisione e ne cura l’esecuzione;
 c) presenta annualmente i conti all’Assemblea e stabilisce, se prevista, il tasso dell’imposta di
@@ -186,8 +186,8 @@ Finanziamento della Parrocchia
 Art. 20
 La Parrocchia provvede al proprio finanziamento mediante:
 a) il prelievo di tasse per servizi amministrativi;
-b) i sussidi e contributi di Enti pubblici, nonché le partecipazioni del Comune, sotto qualsiasi
-forma, derivanti da convenzioni, contratti o obblighi consuetudinari;
+b) i sussidi e contributi di Enti pubblici, nonché le partecipazioni del Comune, sotto qualsiasi forma,
+derivanti da convenzioni, contratti o obblighi consuetudinari;
 c) i frutti derivanti dall’amministrazione dei propri beni;
 d) elargizioni e donazioni di terzi;
 e) l’imposta di culto, se prevista dal regolamento parrocchiale, secondo le modalità del decreto
@@ -197,58 +197,62 @@ Art. 21
 È riconosciuta la personalità giuridica degli Enti ecclesiastici eretti dall’Ordinario con
 statuti e regolamenti propri.
 Rimedi di diritto
-1È istituita una Commissione di ricorso indipendente, nominata dal Consiglio di Stato
+1È istituita una Commissione di ricorso indipendente, nominata dal Consiglio di Stato su
 Art. 22
-su proposta dell’Ordinario.
-2La Commissione è competente a decidere i ricorsi contro le decisioni degli organi parrocchiali.
-Contro le decisioni della Commissione è data facoltà di ricorso al Tribunale cantonale
-amministrativo (TRAM).
+proposta dell’Ordinario.
+2A meno che la legge non disponga altrimenti, la Commissione è competente per decidere:
+a) i ricorsi contro le decisioni e gli atti normativi emanati dalla Diocesi, dalle parrocchie e da altre
+istituzioni o enti ecclesiastici eretti dall’Ordinario;
 
 3
 
 191.100
-3È applicabile la procedura prevista per i ricorsi al Tribunale cantonale amministrativo secondo la
+b)
 
-legge sulla procedura amministrativa del 24 settembre 2013.2
+le contestazioni tra la Diocesi, le parrocchie e le altre istituzioni o enti ecclesiastici eretti
+dall’Ordinario.3
+2bisContro le decisioni della Commissione di ricorso è data facoltà di ricorso al Tribunale cantonale
+amministrativo.4
+3È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.5
 4L’organizzazione ed il funzionamento della Commissione sono stabiliti dal Consiglio di Stato. Ai
-membri della Commissione sono riconosciute le indennità di cui all’art. 3 della Legge sugli onorari
+membri della Commissione sono riconosciute le indennità di cui all’art. 3 della legge sugli onorari
 dei magistrati.
 Regolamento e Statuto ecclesiastico
 1Il Consiglio di Stato emana un regolamento di applicazione alla presente legge.
 Art. 23
-2Esso disciplina in modo particolare la tenuta dei registri parrocchiali e, sentiti gli organi
-competenti, l’uso degli edifici sacri e delle campane per scopi non liturgici.
+2Esso disciplina in modo particolare la tenuta dei registri parrocchiali e, sentiti gli organi competenti,
+l’uso degli edifici sacri e delle campane per scopi non liturgici.
 3La Diocesi emana lo statuto ecclesiastico, nel quale verranno istituiti anche organi democratici di
 gestione e controllo, che sottopone per ratifica al Consiglio di Stato.
 Norme transitorie
-1Entro cinque anni dall’entrata in vigore della presente Legge, la Diocesi emana lo
+1Entro cinque anni dall’entrata in vigore della presente legge, la Diocesi emana lo Statuto
 Art. 24
-Statuto ecclesiastico ai sensi degli art. 6 e 23. Le Parrocchie procedono all’allestimento di un
-regolamento e dove esiste all’adeguamento dello stesso in quelle parti che sono in contrasto con
-la legge.
-2Entro lo stesso termine le convenzioni, le consuetudini e ogni altra forma contrattuale esistente
-fra la Parrocchia e il Comune devono essere adeguate alla presente legge.
-3L’amministrazione di tutti i benefici parrocchiali indicati all’art. 19 è conglobata
-nell’amministrazione della Parrocchia entro cinque anni dall’entrata in vigore della presente legge.
-Restano riservati:
+ecclesiastico ai sensi degli art. 6 e 23. Le Parrocchie procedono all’allestimento di un regolamento
+e dove esiste all’adeguamento dello stesso in quelle parti che sono in contrasto con la legge.
+2Entro lo stesso termine le convenzioni, le consuetudini e ogni altra forma contrattuale esistente fra
+la Parrocchia e il Comune devono essere adeguate alla presente legge.
+3L’amministrazione di tutti i benefici parrocchiali indicati all’art. 19 è conglobata nell’amministrazione
+della Parrocchia entro cinque anni dall’entrata in vigore della presente legge. Restano riservati:
 a) i diritti dei Capitoli;
 b) i diritti dei beni cappellanici o di juspatronato fino a definizione della loro destinazione da parte
 dei Patroni e dell’Ordinario.
 Norma abrogativa
 Art. 25
-La Legge sulla libertà della Chiesa cattolica e sull’amministrazione dei beni ecclesiastici
+La legge sulla libertà della Chiesa cattolica e sull’amministrazione dei beni ecclesiastici
 del 28 gennaio 1886 è abrogata.
 Entrata in vigore
-1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
+1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
 Art. 26
-pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne stabilisce la data d’entrata in vigore.3
+nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
+2Il Consiglio di Stato ne stabilisce la data d’entrata in vigore.6
 Pubblicata nel BU 2004, 429.
 
-2
+Cpv. modificato dalla L 16.9.2024; in vigore dal 1.1.2025 - BU 2024, 318.
+Cpv. introdotto dalla L 16.9.2024; in vigore dal 1.1.2025 - BU 2024, 318.
+5 Cpv. modificato dalla L 16.9.2024; in vigore dal 1.1.2025 - BU 2024, 318; precedente modifica: BU 2013,
+480.
+6 Entrata in vigore: 1° gennaio 2005 - BU 2004, 433.
 3
-
 4
 
-Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-Entrata in vigore: 1° gennaio 2005 - BU 2004, 433.
+4
