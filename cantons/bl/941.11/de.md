@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.11"
 title: "Altersbetreuungs- und Pflegeverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248283/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/252224/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4176"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 941.11
 
 Altersbetreuungs- und Pflegeverordnung (APV)
-Vom 20. März 2018 (Stand 1. Januar 2024)
+Vom 20. März 2018 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
 19841) und das Altersbetreuungs- und Pflegegesetz vom 16. November 20172), *
@@ -226,7 +226,7 @@ Die Leistungserbringer mit Betriebsbewilligung sind verpflichtet, der zuständig
 § 10a * Kostenrechnung und Leistungsstatistik
 1
 Die stationären Pflegeeinrichtungen erstellen die Kostenrechnung, die Anlagebuchhaltung und die Leistungsstatistik gemäss der Erfassungsmethodik der
-Fachgruppe Monitoring APH vom Dezember 2023 (Anhang 1). *
+Fachgruppe Monitoring APH vom Dezember 2024 (Anhang 1). *
 2
 Sie lassen sich die Einhaltung der Erfassungsmethodik durch eine akkreditierte Revisionsstelle bestätigen und reichen die Bestätigung der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben, bis Ende Mai des Folgejahres ein. *
 § 11
@@ -362,8 +362,8 @@ GS 2018.020
 
 9
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -492,6 +492,26 @@ Anhang 1
 Name und Inhalt geändert
 
 GS 2024.007
+
+10.12.2024
+
+01.01.2025
+
+§ 10a Abs. 1
+
+geändert
+
+GS 2024.070
+
+10.12.2024
+
+01.01.2025
+
+Anhang 1
+
+Name und Inhalt geändert
+
+GS 2024.070
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -501,10 +521,10 @@ GS 2018.020
 
 10
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -602,6 +622,16 @@ geändert
 
 GS 2024.007
 
+§ 10a Abs. 1
+
+10.12.2024
+
+01.01.2025
+
+geändert
+
+GS 2024.070
+
 § 10a Abs. 2
 
 03.12.2019
@@ -632,6 +662,16 @@ Name und Inhalt geändert
 
 GS 2024.007
 
+Anhang 1
+
+10.12.2024
+
+01.01.2025
+
+Name und Inhalt geändert
+
+GS 2024.070
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.020
@@ -639,15 +679,14 @@ GS 2018.020
 Erfassungsmethodik
 für die Alters- und Pflegeheime im
 Kanton Basel-Landschaft
-Rückwirkend ab 1. Januar 2024 und für die Führung der
-Kostenrechnung ab Betriebsjahr 2023 gültig
-Erstellt durch die Fachgruppe Monitoring APH
-Version V vom Dezember 2023
+Gültig ab 1. Januar 2025 und für die Führung der Kostenrechnung ab Betriebsjahr 2024
+Erstellt durch die Fachgruppe Erfassungsmethodik APH
+Version VI vom Dezember 2024
 
 Inhaltsverzeichnis:
 1. Einleitung ................................................................................................... 2
 1.1 Geltungsbereich und Einschränkungen der Erfassungsmethodik................ 2
-1.2 Gesetzliche Grundlagen.............................................................................. 2
+1.2 Gesetzliche Grundlagen ............................................................................. 2
 1.3 Erforderliche Materialien ............................................................................. 2
 2. Methodik zur Erfassung der Kosten- und Leistungsrechnung.................... 2
 2.1
@@ -666,8 +705,8 @@ Verteilung der Pflegekosten ....................................................
 
 Anwendung eines erlasskonformen Pflegebedarfserfassungsinstruments .. 3
 
-3. Methodik zur Erfassung der Anlagebuchhaltung ....................................... 3
-4. Weitere Bestimmungen .............................................................................. 4
+3. Methodik zur Erfassung der Anlagebuchhaltung ....................................... 4
+4. Weitere Bestimmungen.............................................................................. 4
 4.1
 
 Behandlung eines allfälligen Gewinns in der Finanzbuchhaltung ................ 4
@@ -680,7 +719,7 @@ Ausfinanzierung von BVG.........................................................
 1.1 Geltungsbereich und Einschränkungen der Erfassungsmethodik
 Die Erfassungsmethodik ist eine kantonale Vorgabe für die Alters- und Pflegeheime (APH) im Kanton Basel-Landschaft zur Erfassung der Kosten und Leistungen. Sie basiert auf der Kostenrechnung und der Leistungsstatistik sowie der Anlagebuchhaltung gemäss den Handbüchern von Artiset (ex. Curaviva CH), Version 2019 bzw. 2021. Mit der neuen Kostenrechnung kann die tatsächliche Kostensituation effektiver abgebildet werden (Kostenwahrheit).
 Die Anforderungen in «Handbuch Kostenrechnung und Leistungsstatistik für Alters- und Pflegeheime, Version 2019» und «Handbuch Anlagebuchhaltung für Alters- und Pflegeheime, Version
-2019» sind verbindlich. Die Einhaltung dieser Anforderungen wird durch eine akkreditierte Revisionsgesellschaft gemäss § 10 a, Abs. 2 APV (SGS 941.11) geprüft und bestätigt.
+2019» sind verbindlich, ausgenommen die Verteilung der Lohnkosten der Aktivierung, welche gemäss Ziffer 2.3 erfolgt. Die Einhaltung dieser Anforderungen wird durch eine akkreditierte Revisionsgesellschaft gemäss § 10 a, Abs. 2 APV (SGS 941.11) geprüft und bestätigt.
 Weiterführende Anforderungen sind in der Erfassungsmethodik erwähnt und gelten ebenfalls verbindlich.
 Nicht Gegenstand der Erfassungsmethodik sind die finanzbuchhalterischen Vorgaben gemäss OR.
 Ebenfalls nicht Gegenstand der Erfassungsmethodik ist die Tarifierung der Leistungen der APH.
@@ -691,8 +730,8 @@ Ebenfalls nicht Gegenstand der Erfassungsmethodik ist die Tarifierung der Leistu
 •
 •
 
-Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG, SR 832.10)
-Verordnung vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL, SR 832.104)
+Bundesgesetz über die Krankenversicherung vom 18. März 1994 (KVG, SR 832.10)
+Verordnung über die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung vom 3. Juli 2002 (VKL, SR 832.104)
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil:
 Obligationenrecht) vom 30. März 1911 (OR, SR 220)
 Altersbetreuungs- und Pflegegesetz vom 16. November 2017 (APG, SGS 941)
@@ -716,13 +755,16 @@ Kontierungshilfe Zuordnung Pflege allgemein, Pension, Betreuung, KVG-Pflege, Sta
 Kostenrechnung und Leistungsstatistik Alters- und Pflegeheime, Version 2021 (Excel-Tabelle)
 Kontenrahmen für Alters- und Pflegeheime KVG, Artiset, 2021
 
+Allfällige Anpassungen gemäss Update Betriebswirtschaftliche Instrumente KVG vom 1. Dezember
+2023 von Artiset (BW-Info 2023) bleiben vorbehalten.
+
 2. Methodik zur Erfassung der Kosten- und Leistungsrechnung
 2.1 Zurechnung Kosten und Erlöse auf die Kostenstellen
 Grundsätzlich kann ein APH als ein Hotel plus Pflege und Betreuung aufgefasst werden. Sämtliche
 Leistungen, die ein Hotel anbietet, erbringt auch ein APH (oder kauft sie ein). Darüber hinaus stellt
-das APH auch noch Pflege- und Betreuungsleistungen zur Verfügung. Unter diesem eher praktischen Aspekt können die Pflege- und Betreuungsleistungen und die dafür notwendige Infrastruktur
 Seite 2
 
+das APH auch noch Pflege- und Betreuungsleistungen zur Verfügung. Unter diesem eher praktischen Aspekt können die Pflege- und Betreuungsleistungen und die dafür notwendige Infrastruktur
 vom klassischen Hotel und seinen Strukturen abgegrenzt und erklärt werden. So umfasst das Hotel das Gebäude, die Verpflegungseinrichtungen, Gemeinschaftsräume, Gartenanlage und Garagen sowie die Hauswirtschaft. Aktivierung ist keine Pflegeleistung. Hingegen sind z.B. der Ausguss
 oder eine Topfmaschine pflegerelevant (kein «Nur-Hotel» hat entsprechende Gerätschaften). Eine
 spezielle Rolle nimmt die Verwaltung ein. Sie dient dem Hotel-, dem Pflege- und dem Betreuungsbetrieb, nutzt dafür aber auch anteilsmässig Räumlichkeiten und entsprechende Infrastrukturen
@@ -732,16 +774,31 @@ Leistungsträger entsprechend ihrer Beanspruchung verteilt werden.
 2.2 Dienstleistende Kostenstellen: Umlageschlüssel / Umlagetechnik
 Die im Handbuch Kostenrechnung Artiset auf S. 31 aufgeführten dienstleistenden Kostenstellen
 (010, 015, 020, 030, 041, 042 und 060) sind zwingend zu führen. Bei sämtlichen Umlageschlüsseln für die dienstleistenden Kostenstellen sind die «Minimalschlüssel» bindend. «Varianten» sind
-nur in Ausnahmefällen mit nachvollziehbarer Begründung und nach Genehmigung durch die Fachgruppe Monitoring APH zugelassen.
+nur in Ausnahmefällen mit nachvollziehbarer Begründung und nach Genehmigung durch die zuständige Fachgruppe zugelassen.
 Wird eine bestimmte Dienstleistung wie bspw. «041 Wäscherei» aus dem Betrieb ausgelagert,
-kann anstelle des Minimalschlüssels der Rechnungsbetrag verwendet werden.1
+kann anstelle des Minimalschlüssels der Rechnungsbetrag verwendet werden. 1
 2.3 Verteilung der Pflegekosten
 Für die nicht direkt zurechenbaren Kosten ist die Kostenstelle «Pflege allgemein» zu führen. Diese
-Kosten werden im Register «7. Verteilschlüssel Pflege») nach dem Ergebnis der Zeiterfassungsstudie 2021/2022 umgelegt. Die Lohnkosten der Aktivierung werden im Register «5. Umlagen» im
-Konto 091 ebenfalls nach dem Ergebnis der Zeiterfassungsstudie 2021/2022 umgelegt.
+Kosten werden im Register «7. Verteilschlüssel Pflege») nach dem Ergebnis der Zeiterfassungsstudie 2021/2022 umgelegt. Die Lohnkosten der Aktivierung (Kostenartengruppe 325) werden im
+Register «5. Umlagen» im Konto 091 ebenfalls nach dem Ergebnis der Zeiterfassungsstudie
+2021/2022 umgelegt.
+Die Verteilung des Personaleinsatzes wird gemäss der APH-eigenen Zeiterfassungsstudie aus
+dem Jahr 2021 bzw. 2022 übernommen. 2 Dies gilt für die aktuelle «Kostenrechnung und Leistungsstatistik für APH von Curaviva CH» wie auch für alle Mitarbeitenden in der Eingabemaske der
+Somed-Statistik | C. Personal | Prozentuale Aufteilung nach Tätigkeitsgebiet.
+
 2.4 Anwendung eines erlasskonformen Pflegebedarfserfassungsinstruments
 Die Pflegeheimleitung bestätigt, dass das angewendete Pflegebedarfserfassungsinstrument den
 Vorgaben gemäss § 1ter Art 1 VO über die Finanzierung von Pflegeleistungen entspricht.
+
+1 Sinngemäss Beiblatt zur Erfassungsmethodik vom 7. April 2022 nach Genehmigung durch die Fachgruppe
+
+Monitoring APH
+
+2 Der Verteilungsschlüssel der Kompromiss-Variante (2019-2023) zwischen Pflege und Betreuung = 70 % :
+
+30 % darf nicht mehr angewendet werden.
+
+Seite 3
 
 3. Methodik zur Erfassung der Anlagebuchhaltung
 Die Anlagebuchhaltung ist ein Nebenbuch der Finanzbuchhaltung und der Kostenrechnung. Hier
@@ -749,14 +806,6 @@ werden die mehrjährig nutzbaren Anlagen einer Institution erfasst und verwaltet
 die art-, mengen- und wertmässige Zusammensetzung der Investitionsgüter, welche zur Leistungserbringung notwendig sind.
 Aufgabe der Anlagebuchhaltung ist in erster Linie der Nachweis und die Bewertung des eingesetzten Anlagevermögens und die Ermittlung des Werteverzehrs in Form von Abschreibungen. Zudem
 dient sie als Grundlage für eine angemessene Verzinsung des eingesetzten Kapitals.
-
-1
-
-Sinngemäss Beiblatt zur Erfassungsmethodik vom 7. April 2022 nach Genehmigung durch die Fachgruppe
-Monitoring APH
-
-Seite 3
-
 Die Vorgaben im Handbuch Anlagebuchhaltung für Alters- und Pflegeheime Artiset, Version 2019,
 sind verbindlich.
 
@@ -769,17 +818,16 @@ Buchführung erfolgen. Zum Beispiel «Rückstellungen für Sanierungs- und/oder 
 Rückstellungen sind zweckgebunden, nicht verzinslich und in der Bilanz gesondert auszuweisen.
 APH mit privater Trägerschaft haben Rückstellungen nach den der Gesellschaftsform entsprechenden gesetzlichen Vorgaben vorzunehmen.
 Bei steuerpflichtigen Unternehmen sind die Steuergesetze zu beachten.
-
 4.2 Ausfinanzierungen von BVG
 Ausfinanzierungen von BVG unterstehen dem Betriebszweck und werden in der Kostenrechnung
 über einen Zeitraum von 10 Jahren geltend gemacht. Die Verbuchung der jährlichen Rate erfolgt
-über den Sozialversicherungsaufwand in der Kontenklasse 3 «Personalaufwand» und die dienstleistende Kostenstelle 030 «Verwaltung».2 Die Revision muss die korrekte Geltendmachung im
+über den Sozialversicherungsaufwand in der Kontenklasse 3 «Personalaufwand» und die dienstleistende Kostenstelle 030 «Verwaltung». 3 Die Revision muss die korrekte Geltendmachung im
 Prüfbericht ausweisen.
 
-Liestal, 23. Januar 2024
+Liestal, 10. Dezember 2024
 
-2
+3 Diese Bestimmung wurde mit Zirkularbeschluss vom 24. Mai 2022 der Fachgruppe Monitoring APH ge-
 
-Diese Bestimmung wurde mit Zirkularbeschluss vom 24. Mai 2022 der Fachgruppe Monitoring APH gemäss 2.2 dieser Erfassungsmethodik gutgeheissen.
+mäss 2.2 dieser Erfassungsmethodik gutgeheissen.
 
 Seite 4
