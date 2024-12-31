@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "836.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Familienzulagen"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/3207/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/836.1/versions/3349/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18906"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz zum Bundesgesetz über die Familienzulagen
 
 (AGFamZG)
 
-vom 11.09.2008 (Stand 01.01.2023)
+vom 11.09.2008 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -132,7 +132,7 @@ verordnet:[^1]
 
 ###### Art. 12 Anpassung an die Teuerung
 
-<sup>1</sup> Der Staatsrat passt die Beträge der in Artikel 4 Absatz 2 vorgesehenen Familienzulagen auf den gleichen Zeitpunkt und zum selben Prozentsatz an, wie es für den Bundesrat in Artikel 5 Absatz 3 FamZG vorgesehen ist.
+<sup>1</sup> Der Staatsrat passt auf dem Verordnungsweg die Beträge der in Artikel 4 Absatz 2 vorgesehenen Familienzulagen auf den gleichen Zeitpunkt und zum selben Prozentsatz an, wie es für den Bundesrat in Artikel 5 Absatz 3 FamZG vorgesehen ist. \*
 
 ###### Art. 13 Doppelbezug - Anspruchskonkurrenz - Unterhaltsbeitrag
 
@@ -444,6 +444,22 @@ verordnet:[^1]
 - a) für das Kind besteht ein Anspruch auf den Zuschlag für Kinder gemäss dem Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG);
 - b) für dieses Kind kann niemand sonst von Rechts wegen eine Geburts- oder Adoptionszulage geltend machen.
 
+###### Art. 45c \* Finanzielle Unterstützung für Zahnbehandlungen
+
+<sup>1</sup> Haushalten, die Zahnbehandlungskosten verzeichnet haben, wird jährlich eine finanzielle Unterstützung für Zahnbehandlungen gewährt.
+
+<sup>2</sup> Anspruch auf finanzielle Unterstützung für Zahnbehandlungen haben Beziehende der einmaligen Haushaltszulage, die Rechnungen für Zahnbehandlungen vorlegen, die im Jahr nach der Entscheidung über die Gewährung der Familienfondszulage angefallen sind.
+
+<sup>3</sup> Der jährliche Unterstützungsbetrag entspricht dem Gesamtbetrag der Rechnungen, die den Familienmitgliedern im massgeblichen Zeitraum entstanden sind, und darf eine vom Staatsrat festgelegte jährliche Höchstgrenze pro Haushalt nicht überschreiten.
+
+<sup>4</sup> Der Staatsrat legt jährlich die Einkommensgrenzen fest, die einen Anspruch auf finanzielle Unterstützung für Zahnbehandlungen begründen.
+
+<sup>5</sup> Die finanzielle Unterstützung wird unter Vorbehalt der vom Grossen Rat bestätigten Budgetgrenzen ausbezahlt.
+
+<sup>6</sup> Das Gesetz über die Harmonisierung der Finanzierung der Sozialsysteme sowie der Systeme für die soziale und berufliche Eingliederung ist auf die finanzielle Unterstützung für Zahnbehandlungen anwendbar.
+
+<sup>7</sup> Die Auszahlung der finanziellen Unterstützung für Zahnbehandlungen wird der Ausgleichskasse des Kantons Wallis übertragen. Sie wird für diese Aufgabe entschädigt.
+
 ###### Art. 46 Finanzierung
 
 <sup>1</sup> Der kantonale Familienfonds wird finanziert durch:
@@ -620,6 +636,8 @@ CSW RO/AGS 2009 f 34, 308 | d 36, 324
 | 12.03.2020 | 01.01.2023 | Art. 25 Abs. 3 | geändert | RO/AGS 2022-098 |
 | 12.03.2020 | 01.01.2023 | Art. 25 Abs. 4 | geändert | RO/AGS 2022-098 |
 | 13.03.2020 | 01.01.2023 | Art. 25 Abs. 8 | geändert | RO/AGS 2020-101, 2020-102 |
+| 14.03.2024 | 01.01.2025 | Art. 12 Abs. 1 | geändert | RO/AGS 2024-101 |
+| 14.03.2024 | 01.01.2025 | Art. 45c | eingefügt | RO/AGS 2024-101 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -640,6 +658,7 @@ CSW RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 10 Abs. 4 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 10 Abs. 5 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 10 Abs. 6 | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| Art. 12 Abs. 1 | 14.03.2024 | 01.01.2025 | geändert | RO/AGS 2024-101 |
 | Art. 21 Abs. 1 | 06.05.2010 | 01.01.2011 | geändert | BO/Abl. 27/2010 |
 | Art. 21 Abs. 2 | 06.05.2010 | 01.01.2011 | geändert | BO/Abl. 27/2010 |
 | Art. 21 Abs. 3 | 06.05.2010 | 01.01.2011 | geändert | BO/Abl. 27/2010 |
@@ -660,6 +679,7 @@ CSW RO/AGS 2009 f 34, 308 | d 36, 324
 | Art. 45 Abs. 1 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2018-062, 2018-063 |
 | Art. 45a | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
 | Art. 45b | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-062, 2018-063 |
+| Art. 45c | 14.03.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-101 |
 | Art. 46 Abs. 1, a) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
 | Art. 46 Abs. 1, b) | 13.09.2012 | 01.01.2013 | geändert | BO/Abl. 39/2012, 3/2013 |
 | Art. 46 Abs. 2 | 12.03.2020 | 01.01.2020 | geändert | RO/AGS 2020-065, 2020-066 |
