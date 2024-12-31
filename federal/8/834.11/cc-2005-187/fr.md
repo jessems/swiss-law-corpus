@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-187-20240701-fr-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-187-20250101-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les allocations pour perte de gain
 
 (OAPG)[^1]
 
-du 24 novembre 2004 (État le 1<sup>er</sup> juillet 2024)
+du 24 novembre 2004 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -44,7 +44,7 @@ Sont assimilés aux personnes exerçant une activité lucrative:
 
 Les personnes qui ne remplissent pas l’une des conditions énoncées à l’art. 1 sont réputées sans activité lucrative.
 
-###### Art. 3 Personnes participant aux cours de formation des cadres de Jeunesse et Sport (J+S) (art. 1a, al. 4, LAPG)
+###### Art. 3 Personnes qui participent aux cours de formation des cadres «Jeunesseet sport» (art. 1a, al. 4, LAPG)[^4]
 
 L’Office fédéral du sport désigne les cours qui, conformément à l’art. 1*a*, al. 4, LAPG, donnent droit à l’allocation.
 
@@ -54,20 +54,22 @@ L’Office fédéral du sport désigne les cours qui, conformément à l’art. 
 
 <sup>1</sup>
 
-L’allocation des salariés est calculée sur la base du dernier salaire déterminant acquis avant l’entrée en service et converti en gain journalier moyen. Ne sont pas pris en compte dans la détermination du gain les jours pour lesquels une personne n’a pas perçu de salaire ou dont le salaire a été diminué en raison:[^4]
+L’allocation des salariés est calculée sur la base du dernier salaire déterminant acquis avant l’entrée en service et converti en gain journalier moyen. Ne sont pas pris en compte dans la détermination du gain les jours pour lesquels une personne n’a pas perçu de salaire ou dont le salaire a été diminué en raison:[^5]
 
 - a. d’une maladie;
 - b. d’un accident;
 - c. d’une période de chômage;
 - d. d’une période de service au sens de l’art. 1*a* LAPG;
-- e.[^5] d’un congé de maternité au sens de l’art. 329*f* du code des obligations (CO)[^6] ou d’un congé de l’autre parent au sens de l’art. 329*g* ou 329*g*<sup>bis</sup> CO;
-- f.[^7] de la prise en charge d’un enfant gravement atteint dans sa santé selon l’art.16*o* LAPG;
-- g.[^8] de l’accueil d’un enfant de moins de 4 ans en vue de son adoption;
-- h.[^9] d’autres motifs n’impliquant aucune faute de sa part.
+- e.[^6] d’un congé de maternité au sens de l’art. 329*f* du code des obligations (CO)[^7] ou d’un congé de l’autre parent au sens de l’art. 329*g* ou 329*g*<sup>bis</sup> CO;
+- f.[^8] de la prise en charge d’un enfant gravement atteint dans sa santé selon l’art.16*o* LAPG;
+- g.[^9] de l’accueil d’un enfant de moins de 4 ans en vue de son adoption;
+- h.[^10] d’autres motifs n’impliquant aucune faute de sa part.
 
-<sup>2</sup> Pour les personnes qui rendent vraisemblable que, durant le service, elles auraient entrepris une activité salariée de longue durée ou gagné sensiblement plus qu’avant d’entrer en service, l’allocation est calculée d’après le revenu qu’elles ont perdu. Pour les personnes qui ont achevé leur formation professionnelle immédiatement avant d’entrer en service et pour celles qui l’auraient achevée pendant la période où elles effectuent leur service, l’allocation est calculée sur la base du salaire initial versé selon l’usage local dans la profession concernée.
+<sup>2</sup> Pour les personnes qui rendent vraisemblable que, durant le service, elles auraient entrepris une activité salariée de longue durée ou gagné sensiblement plus qu’avant d’entrer en service, l’allocation est calculée d’après le revenu qu’elles ont perdu.[^11]
 
-<sup>3</sup> Pour les membres de la famille qui travaillent avec l’exploitant sans recevoir de salaire en espèces et qui accomplissent un service avant le 1<sup>er</sup> janvier de l’année suivant celle au cours de laquelle ils ont atteint l’âge de 20 ans, l’allocation est calculée d’après le salaire global déterminé selon l’art. 14, al. 3, du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^10].
+<sup>2bis</sup> Pour les personnes qui ont achevé leur formation professionnelle immédiatement avant d’entrer en service et pour celles qui l’auraient achevée pendant la période où elles effectuent leur service, l’allocation est calculée sur la base du salaire versé dans la profession concernée. Les valeurs médianes de l’enquête suisse sur la structure des salaires (ESS) de l’Office fédéral de la statistique font foi. D’autres valeurs statistiques peuvent être utilisées dans des cas particuliers si le revenu en question n’est pas représenté dans l’ESS. En cas de différence de revenu entre les sexes, la valeur la plus élevée doit être utilisée.[^12]
+
+<sup>3</sup> Pour les membres de la famille qui travaillent avec l’exploitant sans recevoir de salaire en espèces et qui accomplissent un service avant le 1<sup>er</sup> janvier de l’année suivant celle au cours de laquelle ils ont atteint l’âge de 20 ans, l’allocation est calculée d’après le salaire global déterminé selon l’art. 14, al. 3, du règlement du 31 octobre 1947 sur l’assurance-vieillesse et survivants (RAVS)[^13].
 
 ###### Art. 5 Détermination du gain journalier moyen acquis avant le service pour les salariés ayant un revenu régulier (art. 11 LAPG)
 
@@ -76,7 +78,7 @@ L’allocation des salariés est calculée sur la base du dernier salaire déter
 Sont considérées comme salariés ayant un revenu régulier les personnes:
 
 - a. qui ont un rapport de travail conclu pour une durée indéterminée ou pour une année au moins et dont le revenu n’est pas soumis à de fortes fluctuations;
-- b.[^11] qui ont interrompu leur activité en raison d’un des motifs énumérés à l’art. 4, al. 1.
+- b.[^14] qui ont interrompu leur activité en raison d’un des motifs énumérés à l’art. 4, al. 1.
 
 <sup>2</sup>
 
@@ -105,14 +107,14 @@ L’allocation des personnes exerçant une activité indépendante est calculée
 - a. d’une maladie;
 - b. d’un accident;
 - c. d’une période de service au sens de l’art. 1*a* LAPG;
-- d.[^12] d’un congé de maternité au sens de l’art. 329*f* CO[^13] ou d’un congé de l’autre parent au sens de l’art. 329*g*<sup>bis</sup> CO;
-- e. de la prise en charge d’un enfant gravement atteint dans sa santé selon l’art. 16*o* LAPG. [^14]
+- d.[^15] d’un congé de maternité au sens de l’art. 329*f* CO[^16] ou d’un congé de l’autre parent au sens de l’art. 329*g*<sup>bis</sup> CO;
+- e. de la prise en charge d’un enfant gravement atteint dans sa santé selon l’art. 16*o* LAPG. [^17]
 
-<sup>1bis</sup> L’allocation est ajustée sur demande si, par la suite, une nouvelle décision de cotisation est prise pour l’année pendant laquelle le service a été accompli.[^15]
+<sup>1bis</sup> L’allocation est ajustée sur demande si, par la suite, une nouvelle décision de cotisation est prise pour l’année pendant laquelle le service a été accompli.[^18]
 
 <sup>2</sup> Pour les personnes qui rendent vraisemblable qu’elles auraient entrepris une activité indépendante de longue durée pendant la période du service, l’allocation est calculée d’après le revenu qu’elles auraient pu obtenir.
 
-<sup>3</sup> Si une personne exerçant une activité indépendante n’est pas astreinte à payer des cotisations en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^16],son allocation est calculée d’après le revenu acquis au cours de l’année précédant celle de l’entrée en service.
+<sup>3</sup> Si une personne exerçant une activité indépendante n’est pas astreinte à payer des cotisations en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^19],son allocation est calculée d’après le revenu acquis au cours de l’année précédant celle de l’entrée en service.
 
 ###### Art. 8 Allocation des personnes exerçant à la fois une activité salariée et indépendante (art. 11 LAPG)
 
@@ -159,7 +161,7 @@ Sont notamment indemnisés à titre de coûts supplémentaires pour la garde des
 
 Les personnes qui exercent leur activité principale dans une exploitation agricole comme membres de la famille de l’exploitant ont droit à l’allocation d’exploitation si:
 
-- a. elles ont qualité de travailleurs agricoles au sens de l’art. 1*a*, al. 2 let. a et b, de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA)[^17] ou de conjoint de l’exploitant;
+- a. elles ont qualité de travailleurs agricoles au sens de l’art. 1*a*, al. 2 let. a et b, de la loi fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture (LFA)[^20] ou de conjoint de l’exploitant;
 - b. elles accomplissent une période de service ininterrompue de douze jours au minimum; et
 - c. elles sont remplacées pendant dix jours au moins par un auxiliaire auquel est versé un salaire journalier moyen en espèces égal ou supérieur au montant de l’allocation d’exploitation.
 
@@ -167,7 +169,7 @@ Les personnes qui exercent leur activité principale dans une exploitation agric
 
 ###### Art. 15 Demande d’allocation (art. 19, al. 3, LAPG)
 
-<sup>1</sup> La demande d’allocation doit être faite au moyen d’un formulaire officiel, accompagné des justificatifs requis.
+<sup>1</sup> La demande d’allocation, accompagnée des justificatifs requis, est déposée au moyen du système d’information prévu à l’art. 21*a* LAPG ou d’un formulaire papier officiel.[^21]
 
 <sup>2</sup>
 
@@ -175,32 +177,32 @@ L’Office fédéral des assurances sociales remet le formulaire de demande et l
 
 - a. aux états-majors et aux unités;
 - b. aux autorités de protection civile chargées des convocations;
-- c. à l’organe fédéral chargé de l’exécution du service civil[^18] et à leurs chargés d’exécution;
+- c. à l’organe fédéral chargé de l’exécution du service civil[^22] et à leurs chargés d’exécution;
 - d. à l’Office fédéral du sport.
 
-<sup>3</sup> Le formulaire de demande d’allocation est remis à la fin du service. Si le service dure plus de 30 jours, un formulaire est remis après dix jours, puis à la fin de chaque mois civil.
+<sup>3</sup> La demande d’allocation est créée à la fin du service. Si le service dure plus de 30 jours, la demande est créée après dix jours, puis à la fin de chaque mois civil.[^23]
 
-<sup>4</sup> Si une personne a besoin de recevoir l’allocation à intervalles plus courts pour assurer son entretien ou celui de sa famille, les formulaires de demande sont remis tous les dix jours, et ce, pendant toute la période du service.
+<sup>4</sup> Si une personne a besoin de recevoir l’allocation à intervalles plus courts pour assurer son entretien ou celui de sa famille, la demande d’allocation est créée tous les dix jours, et ce, pendant toute la période du service.[^24]
 
 ###### Art. 16 Attestation du nombre de jours de service (art. 19, al. 3, LAPG)
 
 <sup>1</sup> Le comptable de l’état-major, de l’unité ou de l’autorité de la protection civile chargé des convocations atteste le nombre de jours soldés.
 
-<sup>2</sup> L’organe fédéral chargé de l’exécution du service civil[^19] et les chargés d’exécution attestent le nombre de jours donnant droit à l’allocation.
+<sup>2</sup> L’organe fédéral chargé de l’exécution du service civil[^25] et les chargés d’exécution attestent le nombre de jours donnant droit à l’allocation.
 
 <sup>3</sup> L’organisateur des cours fédéraux et cantonaux pour formation des cadres de Jeunesse et Sport (J+S) et des cours pour moniteurs de tirs de jeunes tireurs atteste le nombre de jours donnant droit à l’allocation.
 
 <sup>4</sup> Les jours donnant droit à l’allocation ne doivent être attestés qu’une seule fois.
 
-<sup>5</sup> Si une personne a remis un formulaire de demande erroné ou que le formulaire a été égaré, la caisse de compensation compétente établit un duplicata. Elle y atteste le nombre de jours donnant droit à l’allocation en se fondant sur le livret de service, sur l’attestation de cours ou sur un extrait du système d’information du service civil.[^20]
+<sup>5</sup> La caisse de compensation compétente établit un duplicata lorsqu’une demande d’allocation est déposée au moyen d’un formulaire papier officiel et qu’elle contient des éléments erronés ou que le formulaire a été égaré. Elle y atteste le nombre de jours donnant droit à l’allocation en se fondant sur les données contenues dans le système d’information prévu à l’art. 21*a* LAPG, sur le livret de service, sur l’attestation de cours ou sur un extrait du système d’information du service civil.[^26]
 
-###### Art. 17 Attestation de salaire établie par l’employeur (art. 19, al. 3, LAPG)
+###### Art. 17[^27] Attestation du salaire par l’employeur (art. 19, al. 3, LAPG)
 
-Lorsque la personne astreinte au service a droit à une allocation en tant que salariée, l’employeur atteste sur le formulaire de demande le montant du salaire déterminant l’allocation, le montant du salaire versé durant le service et la durée d’occupation.
+Lorsque la personne qui effectue un service a droit à une allocation en tant que salarié, l’employeur atteste le montant du salaire déterminant l’allocation, le montant du salaire versé durant le service et la durée d’occupation. Il le fait soit conformément à la procédure établie par la caisse de compensation compétente, soit au moyen d’un formulaire papier officiel.
 
 ###### Art. 18 Exercice du droit à l’allocation par des tiers (art. 17, al. 1, LAPG)
 
-<sup>1</sup> Les proches ou l’employeur de la personne astreinte au service qui ont qualité pour agir selon l’art. 17, al. 1, LAPG font valoir le droit à l’allocation auprès de la caisse de compensation compétente; au besoin, ils sollicitent personnellement la production de l’attestation du nombre de jours de service donnant droit à l’allocation et de l’attestation de salaire. Les art. 15 à 17 s’appliquent par analogie.
+<sup>1</sup> Les proches ou l’employeur de la personne qui effectue un service qui ont qualité pour agir selon l’art. 17, al. 1, LAPG font valoir le droit à l’allocation auprès de la caisse de compensation compétente; au besoin, ils sollicitent personnellement la production de l’attestation du nombre de jours de service donnant droit à l’allocation et de l’attestation de salaire. Les art. 15 à 17 s’appliquent par analogie.[^28]
 
 <sup>2</sup> Lorsqu’un membre de sa famille a droit à une allocation d’exploitation selon l’art. 14, l’art. 17, al. 1, let. b, LAPG s’applique également par analogie à l’exploitant agricole.
 
@@ -208,7 +210,7 @@ Lorsque la personne astreinte au service a droit à une allocation en tant que s
 
 <sup>1</sup>
 
-La caisse de compensation compétente pour le dépôt de la demande, pour la fixation et le paiement des allocations est:
+La caisse de compensation compétente pour la réception de la demande d’allocation et pour la fixation et le paiement des allocations est:[^29]
 
 - a. pour les personnes astreintes au paiement de cotisations AVS, la caisse qui a perçu les cotisations avant l’entrée en service;
 - b. pour les personnes résidant en Suisse qui sont exemptées de l’obligation de payer des cotisations, la caisse cantonale de compensation de leur lieu de domicile;
@@ -217,6 +219,61 @@ La caisse de compensation compétente pour le dépôt de la demande, pour la fix
 <sup>2</sup> Si plusieurs caisses sont compétentes, l’ayant droit choisit l’une d’entre elles.
 
 <sup>3</sup> Pour le dépôt de la demande, les personnes salariées doivent agir par l’intermédiaire de leur employeur.
+
+###### Art. 19a[^30] Transmission de la demande d’allocation (art. 19, al. 3, LAPG)
+
+<sup>1</sup> La caisse de compensation compétente reçoit la demande dès que la personne qui effectue un service l’a validée dans le système d’information prévu à l’art. 21*a* LAPG.
+
+<sup>2</sup> Si la demande n’est pas validée dans les 30 jours suivant sa création, la Centrale de compensation (CdC) transmet le formulaire papier officiel à la personne qui effectue un service.
+
+<sup>3</sup> Si la demande est déposée au moyen du formulaire papier officiel, la personne qui effectue un service doit l’adresser elle-même à la caisse de compensation compétente.
+
+## Section 5a[^31] Système d’information
+
+###### Art. 19b Contenu du système d’information et communication des données (art. 21a, al. 4, let. b, LAPG)
+
+<sup>1</sup>
+
+Le système d’information prévu à l’art. 21*a* LAPG contient les données suivantes:
+
+- a. les données relatives à la personne effectuant un service suivantes: le numéro AVS, le nom de famille, les prénoms, la date de naissance, le sexe, l’adresse de domicile, l’adresse de courrier électronique et le numéro de téléphone;
+- b. les données relatives à la période de service, notamment le numéro de contrôle, la date d’entrée en service selon l’ordre de marche ou la convocation, la période de service, le code du service, les mutations et le nombre de jours soldés;
+- c. les données relatives aux enfants de la personne effectuant un service suivantes: le numéro AVS, le nom de famille, les prénoms, la date de naissance, le lien de filiation, l’attestation de formation et, le cas échéant, le formulaire sur les enfants recueillis et les enfants du conjoint;
+- d. les informations relatives aux coûts supplémentaires pour la garde des enfants;
+- e. les informations relatives à l’activité exercée avant la période de service;
+- f. les coordonnées pour le versement de l’allocation;
+- g. les documents permettant d’attester les données mentionnées aux let. a à f si elles ne proviennent pas d’un des systèmes d’information ou registres mentionnés à l’art. 21*a*, al. 2, LAPG;
+- h. les données techniques relatives à la gestion de la demande d’allocation.
+
+<sup>2</sup>
+
+Les données visées à l’al. 1 sont transmises à la caisse de compensation compétente pour le traitement de la demande d’allocation:
+
+- a. lorsque la personne effectuant un service a validé la demande dans le système d’information;
+- b. lorsqu’une demande d’allocation est déposée au moyen du formulaire papier officiel, ou
+- c. sur requête d’une personne ayant qualité pour agir selon l’art. 17, al. 1, LAPG.
+
+###### Art. 19c Accès au système d’information (art. 21a, al. 4, let. d, LAPG)
+
+Ont accès au système d’information prévu à l’art. 21*a* LAPG:
+
+- a. la personne qui effectue un service, pour compléter et valider la demande d’allocation;
+- b. la caisse de compensation compétente, pour le traitement de la demande;
+- c. la CdC, pour l’exploitation du système d’information.
+
+###### Art. 19d Protection des données et sécurité de l’information (art. 21a, al. 4, let. f, LAPG)
+
+La CdC prend les mesures organisationnelles et techniques nécessaires pour sécuriser les données.
+
+###### Art. 19e Durée de conservation (art. 21a, al. 4, let. c, LAPG)
+
+<sup>1</sup> Les données sont conservées dans le système d’information pendant cinq ans à compter de la fin du service donnant droit aux allocations.
+
+<sup>2</sup> Les pièces jointes à la demande sont supprimées une fois que la personne qui effectue un service a validé la demande d’allocation.
+
+###### Art. 19f Responsabilité (art. 21a, al. 4, let. a, LAPG)
+
+La CdC est responsable de la protection des données du système d’information prévu à l’art. 21*a* LAPG.
 
 ## Section 6 Fixation et paiement de l’allocation
 
@@ -228,7 +285,7 @@ La caisse de compensation compétente pour le dépôt de la demande, pour la fix
 
 ###### Art. 21 Paiement de l’allocation (art. 19 LAPG)
 
-<sup>1</sup> À la réception de chaque formulaire de demande, la caisse de compensation ou l’employeur versent le montant correspondant ou procèdent s’il y a lieu à la compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS[^21].
+<sup>1</sup> À la réception de chaque demande, la caisse de compensation ou l’employeur versent le montant correspondant ou procèdent s’il y a lieu à la compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS[^32].[^33]
 
 <sup>2</sup> L’art. 19, al. 2, LPGA s’applique également si la période de service se déroule partiellement ou entièrement en dehors des heures de travail de la personne salariée ou si son employeur a son siège à l’étranger.
 
@@ -240,40 +297,38 @@ La caisse de compensation compétente pour le dépôt de la demande, pour la fix
 
 <sup>1</sup> L’allocation revenant à une personne à l’étranger est fixée en francs suisses.
 
-<sup>2</sup> L’allocation est payée dans la monnaie de l’État de résidence de l’ayant droit. L’art. 20, al. 2, de l’ordonnance du 26 mai 1961 concernant l’assurance-vieillesse, survivants et invalidité facultative[^22] s’applique par analogie à la conversion de l’allocation en monnaie étrangère.
+<sup>2</sup> L’allocation est payée dans la monnaie de l’État de résidence de l’ayant droit. L’art. 20, al. 2, de l’ordonnance du 26 mai 1961 concernant l’assurance-vieillesse, survivants et invalidité facultative[^34] s’applique par analogie à la conversion de l’allocation en monnaie étrangère.
 
-# Chapitre 2 Allocation de maternité et allocation à l’autre parent [^23]
+# Chapitre 2 Allocation de maternité et allocation à l’autre parent [^35]
 
-# Section 1 Début et extinction du droit à l’allocation
+## Section 1 Début et extinction du droit à l’allocation
 
-###### Art. 23[^24] Naissance du droit (art. 16c et 16j, al. 2, LAPG)
+###### Art. 23[^36] Naissance du droit (art. 16c et 16j, al. 2, LAPG)
 
 <sup>1</sup> Le droit à l’allocation naît lorsque la mère accouche d’un enfant viable.
 
 <sup>2</sup> Le droit de la mère à l’allocation naît également lorsque la grossesse a duré au moins 23 semaines.
 
-###### Art. 24[^25] Durée du versement de l’allocation de maternité en cas d’hospitalisation prolongée du nouveau-né (art. 16c, al. 3 LAPG)
+###### Art. 24[^37] Durée du versement de l’allocation de maternité en cas d’hospitalisation prolongée du nouveau-né (art. 16c, al. 3 LAPG)
 
 La preuve que le nouveau-né doit rester en milieu hospitalier de manière ininterrompue durant deux semaines au moins suivant immédiatement la naissance doit être fournie au moyen d’un certificat médical.
 
-**Art. 25**[^26] Extinction du droit de la mère
-
-(art. 16*d*, al. 3, première partie de la phrase, LAPG)[^27]
+###### Art. 25[^38] Extinction du droit de la mère (art. 16d, al. 3, première partie de la phrase, LAPG)[^39]
 
 Le droit de la mère à l’allocation s’éteint le jour où celle-ci reprend une activité lucrative, quel que soit son taux d’occupation.
 
 ## Section 2 Durée minimale de l’affiliation
 
-###### Art. 26 Prise en compte des périodes de cotisation à l’étranger (art. 16b, al. 1, let. a, et 16i, al. 1, let. b, LAPG)[^28]
+###### Art. 26 Prise en compte des périodes de cotisation à l’étranger (art. 16b, al. 1, let. a, et 16i, al. 1, let. b, LAPG)[^40]
 
-Pour la détermination de la période minimale fixée à l’art. 16*b*, al. 1, let. a, ou 16*i*, al. 1, let. b, LAPG, sont aussi prises en compte les périodes pendant lesquelles la mère ou l’autre parent bénéficiait d’une assurance obligatoire et qu’elle ou il passe:[^29]
+Pour la détermination de la période minimale fixée à l’art. 16*b*, al. 1, let. a, ou 16*i*, al. 1, let. b, LAPG, sont aussi prises en compte les périodes pendant lesquelles la mère ou l’autre parent bénéficiait d’une assurance obligatoire et qu’elle ou il passe:[^41]
 
-- a. dans un des États parties à l’accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^30], son annexe II et les règlements n<sup>os</sup> 1408/71 et 574/72[^31] dans leur version modifiée[^32];
+- a. dans un des États parties à l’accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^42], son annexe II et les règlements n<sup>os</sup> 1408/71 et 574/72[^43] dans leur version modifiée[^44];
 - b. dans les pays membres de l’Association européenne de libre échange*.*
 
-###### Art. 27 Réduction de la durée minimale d’assurance en cas de naissance avant terme (art. 16b, al. 2, et 16i, al. 2, LAPG)[^33]
+###### Art. 27 Réduction de la durée minimale d’assurance en cas de naissance avant terme (art. 16b, al. 2, et 16i, al. 2, LAPG)[^45]
 
-En cas de naissance avant terme, la période d’assurance fixée à l’art. 16*b*, al. 1, let. a, ou 16*i*, al. 1, let. b, LAPG est réduite comme suit:[^34]
+En cas de naissance avant terme, la période d’assurance fixée à l’art. 16*b*, al. 1, let. a, ou 16*i*, al. 1, let. b, LAPG est réduite comme suit:[^46]
 
 - a. à 8 mois si l’accouchement intervient entre le 8<sup>e</sup> mois de la grossesse et le terme;
 - b. à 7 mois si l’accouchement intervient entre le 7<sup>e</sup> et le 8<sup>e</sup> mois de la grossesse;
@@ -281,86 +336,86 @@ En cas de naissance avant terme, la période d’assurance fixée à l’art. 16
 
 ## Section 3 Durée minimale de l’activité lucrative
 
-###### Art. 28 Prise en compte de l’activité lucrative exercée à l’étranger (art. 16b, al. 1, let. b, et 16i, al. 1, let. c, LAPG)[^35]
+###### Art. 28 Prise en compte de l’activité lucrative exercée à l’étranger (art. 16b, al. 1, let. b, et 16i, al. 1, let. c, LAPG)[^47]
 
-Pour la détermination de la durée minimale fixée à l’art. 16*b*, al. 1, let. b, ou 16*i*, al. 1, let. c, LAPG, sont aussi prises en compte les périodes d’activité lucrative accomplies:[^36]
+Pour la détermination de la durée minimale fixée à l’art. 16*b*, al. 1, let. b, ou 16*i*, al. 1, let. c, LAPG, sont aussi prises en compte les périodes d’activité lucrative accomplies:[^48]
 
-- a. dans un des États parties à l’accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^37], son annexe II et les règlements n<sup>os</sup> 1408/71 et 574/72[^38] dans leur version modifiée[^39];
+- a. dans un des États parties à l’accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^49], son annexe II et les règlements n<sup>os</sup> 1408/71 et 574/72[^50] dans leur version modifiée[^51];
 - b. dans les pays membres de l’Association européenne de libre échange*.*
 
-###### Art. 28a[^40] Prise en compte des périodes de service (art. 16b, al. 1, let. b, et 16i, al.1, let. c, LAPG)
+###### Art. 28a[^52] Prise en compte des périodes de service (art. 16b, al. 1, let. b, et 16i, al.1, let. c, LAPG)
 
 Pour la détermination de la durée minimale fixée à l’art. 16*b*, al.1, let. b, ou 16*i*, al. 1, let. c, LAPG, sont aussi prises en compte les périodes pendant lesquelles la personne ayant droit à l’allocation effectuait un service au sens de l’art. 1*a* LAPG.
 
-###### Art. 29 Mère et autre parent au chômage (art. 16b, al. 3, et 16i, al. 3, LAPG)[^41]
+###### Art. 29 Mère et autre parent au chômage (art. 16b, al. 3, et 16i, al. 3, LAPG)[^53]
 
 <sup>1</sup>
 
 La mère qui est au chômage au moment de l’accouchement ou qui, en raison d’une période de chômage, ne remplit pas la condition de la durée d’activité lucrative minimale prévue par l’art. 16*b*, al. 1, let. b, LAPG a droit à l’allocation:
 
 - a. si elle a perçu des indemnités de l’assurance-chômage jusqu’à l’accouchement, ou
-- b. si elle remplissait la condition de la période de cotisation nécessaire prévue par la loi fédérale du 25 juin 1982 sur l’assurance-chômage[^42] pour percevoir des indemnités au moment de l’accouchement.
+- b. si elle remplissait la condition de la période de cotisation nécessaire prévue par la loi fédérale du 25 juin 1982 sur l’assurance-chômage[^54] pour percevoir des indemnités au moment de l’accouchement.
 
 <sup>1bis</sup>
 
 La mère selon l’al. 1, let. a, a droit à une prolongation du versement de l’allocation de maternité (art. 16*c*, al. 3 LAPG):
 
 - a. si elle n’a pas perçu la totalité des indemnités journalières de l’assurance-chômage avant l’accouchement et que le délai-cadre d’indemnisation court encore le jour suivant la fin du congé de maternité, et
-- b. si elle présente un certificat médical selon l’art. 24.[^43]
+- b. si elle présente un certificat médical selon l’art. 24.[^55]
 
 <sup>2</sup>
 
-L’autre parent qui est au chômage au moment de la naissance de l’enfant ou qui, en raison d’une période de chômage, ne remplit pas la condition de la durée d’activité lucrative minimale prévue par l’art. 16*i*, al. 1, let. c, LAPG a droit à l’allocation:[^44]
+L’autre parent qui est au chômage au moment de la naissance de l’enfant ou qui, en raison d’une période de chômage, ne remplit pas la condition de la durée d’activité lucrative minimale prévue par l’art. 16*i*, al. 1, let. c, LAPG a droit à l’allocation:[^56]
 
 - a. s’il a perçu des indemnités de l’assurance-chômage jusqu’à la naissance de l’enfant, ou
-- b. si, le jour de la naissance de l’enfant, il effectuait un service au sens de l’art. 1*a* LAPG et remplissait la condition de la période de cotisation nécessaire prévue par la loi sur l’assurance-chômage pour percevoir des indemnités.[^45]
+- b. si, le jour de la naissance de l’enfant, il effectuait un service au sens de l’art. 1*a* LAPG et remplissait la condition de la période de cotisation nécessaire prévue par la loi sur l’assurance-chômage pour percevoir des indemnités.[^57]
 
 <sup>3</sup>
 
 L’autre parent au sens de l’al. 2, let. a, a droit à des indemnités journalières supplémentaires en cas de décès de la mère (art. 16*k**<sup>bis</sup>*, al. 2, LAPG):
 
 - a. s’il n’a pas perçu la totalité des indemnités journalières de l’assurance-chômage avant la naissance de l’enfant et que le délai-cadre d’indemnisation court encore le jour suivant la fin du congé de l’autre parent en cas de décès de la mère, et
-- b. s’il présente un certificat médical conformément à l’art. 24.[^46]
+- b. s’il présente un certificat médical conformément à l’art. 24.[^58]
 
-###### Art. 30[^47] Mère et autre parent en incapacité de travail (art. 16b, al. 3, et 16i, al. 3, LAPG)[^48]
+###### Art. 30[^59] Mère et autre parent en incapacité de travail (art. 16b, al. 3, et 16i, al. 3, LAPG)[^60]
 
-La mère ou l’autre parent qui est en incapacité de travail au moment de la naissance de l’enfant ou qui, en raison d’une période d’incapacité de travail, ne remplit pas la condition de la durée d’activité lucrative minimale prévue par l’art. 16*b*, al. 1, let. b, ou 16*i*, al. 1, let. c, LAPG a droit à l’allocation si elle ou il:[^49]
+La mère ou l’autre parent qui est en incapacité de travail au moment de la naissance de l’enfant ou qui, en raison d’une période d’incapacité de travail, ne remplit pas la condition de la durée d’activité lucrative minimale prévue par l’art. 16*b*, al. 1, let. b, ou 16*i*, al. 1, let. c, LAPG a droit à l’allocation si elle ou il:[^61]
 
 - a. a perçu jusqu’à la naissance de l’enfant des indemnités pour perte de gain en cas de maladie ou d’accident d’une assurance sociale ou privée, ou des indemnités journalières de l’assurance-invalidité, ou
 - b. bénéficiait d’un rapport de travail encore valable au moment de la naissance de l’enfant et avait précédemment épuisé son droit au salaire.
 
 ## Section 4 Calcul de l’allocation
 
-###### Art. 31 Allocation de la mère ou de l’autre parent exerçant une activité salariée (art. 16e et 16l LAPG)[^50]
+###### Art. 31 Allocation de la mère ou de l’autre parent exerçant une activité salariée (art. 16e et 16l LAPG)[^62]
 
 <sup>1</sup>
 
-L’allocation est calculée sur la base du dernier salaire déterminant acquis avant la naissance de l’enfant et converti en gain journalier moyen. Ne sont pas pris en compte dans la détermination de ce gain les jours pour lesquels la mère ou l’autre parent n’a pas perçu de salaire ou dont le salaire a été diminué en raison:[^51]
+L’allocation est calculée sur la base du dernier salaire déterminant acquis avant la naissance de l’enfant et converti en gain journalier moyen. Ne sont pas pris en compte dans la détermination de ce gain les jours pour lesquels la mère ou l’autre parent n’a pas perçu de salaire ou dont le salaire a été diminué en raison:[^63]
 
 - a. d’une maladie;
 - b. d’un accident;
 - c. d’une période de chômage;
 - d. d’une période de service au sens de l’art. 1*a* LAPG;
-- e.[^52] d’un congé de maternité au sens de l’art. 329*f* CO[^53] ou d’un congé de l’autre parent au sens de l’art. 329*g* ou 329*g*<sup>bis</sup> CO;
-- f.[^54] de la prise en charge d’un enfant gravement atteint dans sa santé selon l’art. 16*o* LAPG;
-- g.[^55] de l’accueil d’un enfant de moins de 4 ans en vue de son adoption;
-- h.[^56] d’autres motifs n’impliquant aucune faute de sa part.
+- e.[^64] d’un congé de maternité au sens de l’art. 329*f* CO[^65] ou d’un congé de l’autre parent au sens de l’art. 329*g* ou 329*g*<sup>bis</sup> CO;
+- f.[^66] de la prise en charge d’un enfant gravement atteint dans sa santé selon l’art. 16*o* LAPG;
+- g.[^67] de l’accueil d’un enfant de moins de 4 ans en vue de son adoption;
+- h.[^68] d’autres motifs n’impliquant aucune faute de sa part.
 
-<sup>2</sup> Les allocations respectives de la mère et de l’autre parent sont calculées séparément.[^57]
+<sup>2</sup> Les allocations respectives de la mère et de l’autre parent sont calculées séparément.[^69]
 
-<sup>3</sup> Au surplus, les art. 5 et 6 s’appliquent par analogie.[^58]
+<sup>3</sup> Au surplus, les art. 5 et 6 s’appliquent par analogie.[^70]
 
-###### Art. 32[^59] Allocation de la mère ou de l’autre parent exerçant une activité indépendante (art. 16e et 16l LAPG)
+###### Art. 32[^71] Allocation de la mère ou de l’autre parent exerçant une activité indépendante (art. 16e et 16l LAPG)
 
 L’art. 7, al. 1 et 1<sup>bis</sup>, s’applique au calcul de l’allocation revenant à la mère ou à l’autre parent qui exerce une activité indépendante.
 
-###### Art. 33[^60] Allocation de la mère ou de l’autre parent exerçant à la fois une activité salariée et une activité indépendante (art. 16e et 16l LAPG)
+###### Art. 33[^72] Allocation de la mère ou de l’autre parent exerçant à la fois une activité salariée et une activité indépendante (art. 16e et 16l LAPG)
 
 L’allocation revenant à la mère ou à l’autre parent qui exerce simultanément une activité salariée et une activité indépendante est calculée sur les gains journaliers moyens des deux activités, déterminés selon les art. 7, al. 1 et 1<sup>bis</sup>, et 31.
 
 ## Section 5 Exercice du droit, fixation et paiement de l’allocation
 
-###### Art. 34[^61] Caisse de compensation compétente (art. 17 à 19 LAPG)
+###### Art. 34[^73] Caisse de compensation compétente (art. 17 à 19 LAPG)
 
 <sup>1</sup>
 
@@ -372,7 +427,7 @@ La caisse de compensation compétente pour le dépôt de la demande et pour la f
 
 <sup>2</sup> L’art. 19, al. 2 et 3, s’applique par analogie.
 
-###### Art. 34a[^62] Attestations (art. 17 à 19 LAPG)
+###### Art. 34a[^74] Attestations (art. 17 à 19 LAPG)
 
 <sup>1</sup> Pour les mères et les autres parents qui exerçaient une activité salariée au moment de la naissance de l’enfant, l’employeur atteste sur le formulaire de demande le montant du salaire déterminant pour le calcul de l’allocation, le montant du salaire versé durant la période d’indemnisation et la durée d’occupation.
 
@@ -380,23 +435,23 @@ La caisse de compensation compétente pour le dépôt de la demande et pour la f
 
 <sup>3</sup> L’employeur auprès duquel l’autre parent est engagé durant son congé ou la caisse de chômage de l’autre parent atteste que les jours de congé ont été pris.
 
-<sup>4</sup> L’organe compétent délivre à la mère qui participe, en tant que députée, à des séances d’un parlement ou d’une commission parlementaire au niveau fédéral, cantonal ou communal, une attestation confirmant qu’aucune suppléance n’est prévue pour ces séances. La mère remet cette attestation à la caisse de compensation.[^63]
+<sup>4</sup> L’organe compétent délivre à la mère qui participe, en tant que députée, à des séances d’un parlement ou d’une commission parlementaire au niveau fédéral, cantonal ou communal, une attestation confirmant qu’aucune suppléance n’est prévue pour ces séances. La mère remet cette attestation à la caisse de compensation.[^75]
 
 ###### Art. 35 Fixation et paiement de l’allocation (art. 18 et 19 LAPG)
 
 <sup>1</sup> Les art. 20 et 22 s’appliquent par analogie à la fixation de l’allocation.
 
-<sup>2</sup> L’allocation de maternité est payée mensuellement à terme échu. Si elle est inférieure à 200 francs par mois, elle est payée à l’extinction du droit. Le même principe s’applique aux indemnités journalières supplémentaires à l’autre parent en cas de décès de la mère, visées à l’art. 16*k*<sup>bis</sup> LAPG.[^64]
+<sup>2</sup> L’allocation de maternité est payée mensuellement à terme échu. Si elle est inférieure à 200 francs par mois, elle est payée à l’extinction du droit. Le même principe s’applique aux indemnités journalières supplémentaires à l’autre parent en cas de décès de la mère, visées à l’art. 16*k*<sup>bis</sup> LAPG.[^76]
 
-<sup>3</sup> L’allocation à l’autre parent est versée en une seule fois, lorsque le droit à l’allocation a pris fin conformément à l’art. 16*j*, al. 3, LAPG. Il en va de même de l’allocation de maternité supplémentaire en cas de décès de l’autre parent selon l’art. 16*c*<sup>bis</sup> LAPG.[^65]
+<sup>3</sup> L’allocation à l’autre parent est versée en une seule fois, lorsque le droit à l’allocation a pris fin conformément à l’art. 16*j*, al. 3, LAPG. Il en va de même de l’allocation de maternité supplémentaire en cas de décès de l’autre parent selon l’art. 16*c*<sup>bis</sup> LAPG.[^77]
 
-<sup>4</sup> La compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS[^66] est réservée.[^67]
+<sup>4</sup> La compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS[^78] est réservée.[^79]
 
-<sup>5</sup> L’art. 21, al. 3 et 4, s’applique par analogie au versement de l’allocation.[^68]
+<sup>5</sup> L’art. 21, al. 3 et 4, s’applique par analogie au versement de l’allocation.[^80]
 
-# Chapitre 2a[^69] Allocation pour la prise en charge d’un enfant gravement atteint dans sa santé en raison d’une maladie ou d’un accident
+# Chapitre 2a[^81] Allocation pour la prise en charge d’un enfant gravement atteint dans sa santé en raison d’une maladie ou d’un accident
 
-## Section 1 Droit des parents nourriciers, des beaux-parents et de la mère ou de l’autre parent au chômage ou en incapacité de travail[^70]
+## Section 1 Droit des parents nourriciers, des beaux-parents et de la mère ou de l’autre parent au chômage ou en incapacité de travail[^82]
 
 ###### Art. 35a Parents nourriciers (art. 16n LAPG)
 
@@ -411,13 +466,13 @@ La belle-mère ou le beau-père a droit à l’allocation selon l’art. 16*n*, 
 - a. si elle ou il fait ménage commun avec l’autre parent, qui a l’autorité parentale et la garde de l’enfant, et contribue de façon appropriée à l’entretien et à l’éducation de l’enfant, et
 - b. si un des parents renonce complètement à son droit, pour autant qu’un lien de filiation existe envers les deux parents.
 
-###### Art. 35c[^71] Mère ou autre parent au chômage (art. 16n LAPG)
+###### Art. 35c[^83] Mère ou autre parent au chômage (art. 16n LAPG)
 
 Le droit à l’allocation de la mère ou de l’autre parent au chômage est régi par l’art. 16*n*, al. 1 et 2, LAPG lorsque la prise en charge de l’enfant requiert sa présence et qu’elle ou il a perçu une indemnité journalière de l’assurance-chômage jusqu’au début de son droit à l’allocation.
 
-###### Art. 35d Mère ou autre parent en incapacité de travail (art. 16n LAPG)[^72]
+###### Art. 35d Mère ou autre parent en incapacité de travail (art. 16n LAPG)[^84]
 
-Le droit à l’allocation de la mère ou de l’autre parent en incapacité de travail est régi par l’art. 16*n*, al. 1 et 2, LAPG lorsque la prise en charge de l’enfant requiert sa présence et:[^73]
+Le droit à l’allocation de la mère ou de l’autre parent en incapacité de travail est régi par l’art. 16*n*, al. 1 et 2, LAPG lorsque la prise en charge de l’enfant requiert sa présence et:[^85]
 
 - a. qu’elle ou il a perçu, jusqu’au début du droit à l’allocation, des indemnités journalières de l’assurance-invalidité ou une allocation pour perte de gain en cas de maladie ou d’accident d’une assurance sociale ou privée, ou
 - b. qu’au début du droit à l’allocation, elle ou il était partie à un rapport de travail encore valable et avait précédemment épuisé son droit au salaire.
@@ -438,20 +493,20 @@ L’allocation est calculée sur la base du dernier salaire déterminant acquis 
 - b. d’un accident;
 - c. d’une période de chômage;
 - d. d’une période de service au sens de l’art. 1*a* LAPG;
-- e.[^74] d’un congé de maternité au sens de l’art. 329*f* CO[^75] ou d’un congé de l’autre parent au sens de l’art. 329*g* ou 329*g*<sup>bis</sup> CO;
+- e.[^86] d’un congé de maternité au sens de l’art. 329*f* CO[^87] ou d’un congé de l’autre parent au sens de l’art. 329*g* ou 329*g*<sup>bis</sup> CO;
 - f. de la prise en charge d’un enfant gravement atteint dans sa santé selon l’art. 16*o* LAPG;
-- g.[^76] de l’accueil d’un enfant de moins de 4 ans en vue de son adoption;
-- h.[^77] d’autres motifs n’impliquant aucune faute de sa part.
+- g.[^88] de l’accueil d’un enfant de moins de 4 ans en vue de son adoption;
+- h.[^89] d’autres motifs n’impliquant aucune faute de sa part.
 
 <sup>2</sup> L’indemnité journalière est recalcuée s’il y a un changement du salaire déterminant durant les jours de congé.
 
 <sup>3</sup> Les art. 5 et 6 s’appliquent par analogie.
 
-###### Art. 35g[^78] Allocation des personnes exerçant une activité indépendante (art. 16r LAPG)
+###### Art. 35g[^90] Allocation des personnes exerçant une activité indépendante (art. 16r LAPG)
 
 L’art. 7, al. 1 et 1<sup>bis</sup>, s’appliquent par analogie au calcul de l’allocation revenant à la personne qui exerce une activité indépendante.
 
-###### Art. 35h[^79] Allocation des ayants droit exerçant à la fois une activité salariée et une activité indépendante (art. 16r LAPG)
+###### Art. 35h[^91] Allocation des ayants droit exerçant à la fois une activité salariée et une activité indépendante (art. 16r LAPG)
 
 L’allocation des ayants droit exerçant à la fois une activité salariée et une activité indépendante est calculée d’après la somme des revenus provenant de l’activité salariée, déterminés selon l’art. 35*f*, et de l’activité indépendante, déterminés selon l’art. 7, al. 1 et 1<sup>bis</sup>.
 
@@ -473,9 +528,9 @@ L’allocation des ayants droit exerçant à la fois une activité salariée et 
 
 <sup>3</sup> L’employeur ou l’organe d’exécution de l’assurance-chômage atteste à la fin de chaque mois les jours de congé de prise en charge qui ont été pris.
 
-###### Art. 35k[^80] Paiement de l’allocation (art. 17 à 19 LAPG)
+###### Art. 35k[^92] Paiement de l’allocation (art. 17 à 19 LAPG)
 
-<sup>1</sup> L’allocation est payée mensuellement à terme échu. La compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS[^81] est réservée.
+<sup>1</sup> L’allocation est payée mensuellement à terme échu. La compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS[^93] est réservée.
 
 <sup>2</sup> L’allocation est versée sur un compte bancaire ou postal.
 
@@ -483,7 +538,7 @@ L’allocation des ayants droit exerçant à la fois une activité salariée et 
 
 <sup>4</sup> L’art. 22 s’applique par analogie à la fixation et au paiement de l’allocation des personnes à l’étranger.
 
-# Chapitre 2b[^82] Allocation d’adoption
+# Chapitre 2b[^94] Allocation d’adoption
 
 ## Section 1 Durées minimales d’assurance et d’exercice d’une activité lucrative
 
@@ -510,7 +565,7 @@ L’allocation est calculée sur la base du dernier salaire déterminant acquis 
 - b. d’un accident;
 - c. d’une période de chômage;
 - d. d’une période de service au sens de l’art. 1*a* LAPG;
-- e.[^83] d’un congé de maternité au sens de l’art. 329*f* CO[^84] ou d’un congé de l’autre parent au sens de lart. 329*g* ou 329*g*<sup>bis</sup> CO;
+- e.[^95] d’un congé de maternité au sens de l’art. 329*f* CO[^96] ou d’un congé de l’autre parent au sens de l’art. 329*g* ou 329*g*<sup>bis</sup> CO;
 - f. de la prise en charge d’un enfant gravement atteint dans sa santé selon l’art. 16*o* LAPG;
 - g. de l’accueil d’un enfant de moins de 4 ans en vue de son adoption;
 - h. d’autres motifs n’impliquant aucune faute de sa part.
@@ -543,7 +598,7 @@ L’allocation des ayants droit exerçant à la fois une activité salariée et 
 
 ###### Art. 35s Paiement de l’allocation (art. 17 à 19 LAPG)
 
-<sup>1</sup> L’allocation est versée en une seule fois, lorsque le droit à l’allocation a pris fin conformément à l’art. 16*u*, al. 3, LAPG[^85].
+<sup>1</sup> L’allocation est versée en une seule fois, lorsque le droit à l’allocation a pris fin conformément à l’art. 16*u*, al. 3, LAPG[^97].
 
 <sup>2</sup> La compensation au sens de l’art. 19, al. 2, LPGA ou de l’art. 20, al. 2, LAVS est réservée.
 
@@ -555,32 +610,32 @@ L’allocation des ayants droit exerçant à la fois une activité salariée et 
 
 # Chapitre 3 Dispositions communes
 
-###### Art. 36[^86] Taux des cotisations (art. 27 LAPG)
+###### Art. 36[^98] Taux des cotisations (art. 27 LAPG)
 
-<sup>1</sup> La cotisation sur le revenu d’une activité lucrative s’élève à 0,5 %. Dans les limites du barème dégressif mentionné à l’art. 21 RAVS[^87], les cotisations sont calculées comme suit:
+<sup>1</sup> La cotisation sur le revenu d’une activité lucrative s’élève à 0,5 %. Dans les limites du barème dégressif mentionné à l’art. 21 RAVS[^99], les cotisations sont calculées comme suit:
 
-| Revenu annuel provenant d’une activité lucrative |  | Taux de la cotisation en pour-cent du revenu |
+| Revenu annuel provenant d’une activité lucrative |  | Taux de la cotisation en pour cent du revenu |
 |---|---|---|
 | d’au moins fr. | mais inférieur à fr. |  |
-| 9 800 | 17 500 | 0,269 |
-| 17 500 | 21 300 | 0,275 |
-| 21 300 | 23 800 | 0,281 |
-| 23 800 | 26 300 | 0,287 |
-| 26 300 | 28 800 | 0,293 |
-| 28 800 | 31 300 | 0,299 |
-| 31 300 | 33 800 | 0,312 |
-| 33 800 | 36 300 | 0,324 |
-| 36 300 | 38 800 | 0,336 |
-| 38 800 | 41 300 | 0,349 |
-| 41 300 | 43 800 | 0,361 |
-| 43 800 | 46 300 | 0,373 |
-| 46 300 | 48 800 | 0,392 |
-| 48 800 | 51 300 | 0,410 |
-| 51 300 | 53 800 | 0,429 |
-| 53 800 | 56 300 | 0,448 |
-| 56 300 | 58 800 | 0,466 [^88] |
+| 10 100 | 17 600 | 0,269 |
+| 17 600 | 23 000 | 0,275 |
+| 23 000 | 25 500 | 0,281 |
+| 25 500 | 28 000 | 0,287 |
+| 28 000 | 30 500 | 0,293 |
+| 30 500 | 33 000 | 0,299 |
+| 33 000 | 35 500 | 0,312 |
+| 35 500 | 38 000 | 0,324 |
+| 38 000 | 40 500 | 0,336 |
+| 40 500 | 43 000 | 0,349 |
+| 43 000 | 45 500 | 0,361 |
+| 45 500 | 48 000 | 0,373 |
+| 48 000 | 50 500 | 0,392 |
+| 50 500 | 53 000 | 0,410 |
+| 53 000 | 55 500 | 0,429 |
+| 55 500 | 58 000 | 0,448 |
+| 58 000 | 60 500 | 0,466 |
 
-<sup>2</sup> Les personnes sans activité lucrative acquittent une cotisation de 24 à 1200 francs par an. Les art. 28 à 30 RAVS s’appliquent par analogie.
+<sup>2</sup> Les personnes sans activité lucrative acquittent une cotisation de 25 à 1250 francs par an. Les art. 28 à 30 RAVS s’appliquent par analogie.
 
 ###### Art. 37 Décompte des cotisations pour les personnes salariées (art. 19a LAPG)
 
@@ -588,13 +643,13 @@ L’allocation des ayants droit exerçant à la fois une activité salariée et 
 
 <sup>2</sup> La caisse de compensation lui bonifie, en même temps que l’allocation, les cotisations patronales afférentes à celle-ci dues à l’AVS, à l’assurance-invalidité, au régime des allocations pour perte de gain (APG) et à l’assurance-chômage ou porte ces cotisations à son crédit.
 
-<sup>3</sup> Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA[^89], pour les salariés agricoles ou porte cette contribution au crédit de celui-ci. Elle inscrit le montant correspondant au débit du compte des contributions perçues au titre de la LFA.
+<sup>3</sup> Elle bonifie en outre à l’employeur, en même temps que l’allocation, la contribution patronale afférente à celle-ci, due selon l’art. 18, al. 1, LFA[^100], pour les salariés agricoles ou porte cette contribution au crédit de celui-ci. Elle inscrit le montant correspondant au débit du compte des contributions perçues au titre de la LFA.
 
 <sup>4</sup> Elle déduit des allocations directement versées par elle à une personne salariée ou à un employeur non tenu de payer des cotisations les cotisations dues à l’AVS, à l’assurance-invalidité, au régime des APG et à l’assurance-chômage. Elle inscrit au compte individuel de la personne assurée le montant de l’allocation soumis à cotisation comme revenu de l’activité lucrative.
 
 <sup>5</sup> L’allocation pour frais de garde est exempte des déductions dues par les personnes salariées.
 
-<sup>6</sup> L’art. 6<sup>quater</sup> RAVS[^90] sur les cotisations dues par les assurés actifs après avoir atteint l’âge de référence fixé à l’art. 21, al. 1, LAVS[^91] et l’art. 34*d* RAVS sur le salaire de minime importance ne sont pas applicables.[^92]
+<sup>6</sup> L’art. 6<sup>quater</sup> RAVS[^101] sur les cotisations dues par les assurés actifs après avoir atteint l’âge de référence fixé à l’art. 21, al. 1, LAVS[^102] et l’art. 34*d* RAVS sur le salaire de minime importance ne sont pas applicables.[^103]
 
 ###### Art. 38 Décompte des cotisations pour les personnes exerçant une activité indépendante et pour les personnes n’exerçant aucune activité lucrative (art. 19a LAPG)
 
@@ -602,7 +657,7 @@ L’allocation des ayants droit exerçant à la fois une activité salariée et 
 
 <sup>2</sup> Aucune cotisation n’est déduite de l’allocation pour frais de garde.
 
-<sup>3</sup> L’art. 6<sup>quater</sup> RAVS[^93] sur les cotisations dues par les assurés actifs après avoir atteint l’âge de référence fixé à l’art. 21, al. 1, LAVS[^94] et l’art. 19 RAVS sur les revenus de minime importance provenant d’une activité indépendante exercée à titre accessoire ne sont pas applicables.[^95]
+<sup>3</sup> L’art. 6<sup>quater</sup> RAVS[^104] sur les cotisations dues par les assurés actifs après avoir atteint l’âge de référence fixé à l’art. 21, al. 1, LAVS[^105] et l’art. 19 RAVS sur les revenus de minime importance provenant d’une activité indépendante exercée à titre accessoire ne sont pas applicables.[^106]
 
 ###### Art. 39 Règlement des paiements (art. 21 LAPG)
 
@@ -610,7 +665,7 @@ L’employeur inclut les allocations qu’il a versées dans le décompte destin
 
 ###### Art. 40 Créances en restitution irrécouvrables (art. 20 LAPG)
 
-L’art. 79<sup>bis</sup> RAVS[^96] s’applique aux créances en restitution irrécouvrables.
+L’art. 79<sup>bis</sup> RAVS[^107] s’applique aux créances en restitution irrécouvrables.
 
 ###### Art. 41 Couverture des frais d’administration (art. 22 LAPG)
 
@@ -618,136 +673,148 @@ L’art. 79<sup>bis</sup> RAVS[^96] s’applique aux créances en restitution ir
 
 <sup>2</sup> Le Département fédéral de l’intérieur détermine les subsides éventuels prélevés sur le fonds de compensation du régime des allocations pour perte de gain pour couvrir les frais d’administration des caisses de compensation.
 
-###### Art. 42[^97] Dispositions applicables
+###### Art. 42[^108] Dispositions applicables
 
-Les chap. IV et VI et les art. 34 à 43 et 205 à 212<sup>bis</sup> RAVS[^98] s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et du présent règlement.
+Les chap. IV et VI et les art. 34 à 43 et 205 à 212<sup>bis</sup> RAVS[^109] s’appliquent par analogie, sous réserve des dispositions contraires de la LAPG et de la présente ordonnance.
 
 # Chapitre 4 Dispositions finales
 
-###### Art. 43 Exécution
+###### Art. 43[^110] Exécution
 
-<sup>1</sup> Le Département fédéral de l’intérieur est chargé de l’exécution du présent règlement.
+<sup>1</sup> Le Département fédéral de l’intérieur est chargé de l’exécution de la présente ordonnance.
 
-<sup>2</sup> Il peut édicter des dispositions d’exécution à l’intention des organes d’exécution et, en accord avec le Département fédéral de la défense, de la protection de la population et des sports et le Département fédéral de l’économie, de la formation et de la recherche[^99], des directives à l’intention des comptables de l’armée et de la protection civile, des organisateurs de formation des cadres de Jeunesse et Sport (J+S) et des organes chargés de l’exécution du service civil.
+<sup>2</sup> Il peut édicter des dispositions d’exécution à l’intention des organes d’exécution et, en accord avec le Département fédéral de la défense, de la protection de la population et des sports et le Département fédéral de l’économie, de la formation et de la recherche, des directives à l’intention des comptables de l’armée et de la protection civile, des organisateurs de cours de formation des cadres de «Jeunesse et sport» et des organes chargés de l’exécution du service civil.
 
 ###### Art. 44 Abrogation du droit en vigueur
 
 Sont abrogés:
 
-- a. le règlement du 24 décembre 1959 sur les allocations pour perte de gain (RAPG)[^100];
-- b. l’ordonnance du 31 juillet 1972 concernant les allocations pour perte de gain en faveur des personnes participant aux cours de chefs de «Jeunesse et Sport»[^101].
+- 1. le règlement du 24 décembre 1959 sur les allocations pour perte de gain (RAPG)[^111];
+- 2. l’ordonnance du 31 juillet 1972 concernant les allocations pour perte de gain en faveur des personnes participant aux cours de chefs de «Jeunesse et Sport»[^112].
 
 ###### Art. 45 Modification du droit en vigueur
 
-…[^102]
+…[^113]
 
 ###### Art. 46 Dispositions transitoires
 
 L’allocation de base quotidienne des personnes qui font le service civil et qui, avant le 31 décembre 2003, ont effectué au minimum 103 jours de service au sens de l’art. 1*a*, al. 1 à 3, LAPG, est calculée conformément à l’art. 10 LAPG pour les jours de service restants.
 
-###### Art. 47 Entrée en vigueur
+###### Art. 47[^114] Entrée en vigueur
 
-Le présent règlement entre en vigueur le 1<sup>er</sup> juillet 2005.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2005.
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
 [^2]: RS 830.1
 [^3]: RS 834.1
-[^4]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^6]: RS 220
-[^7]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
-[^8]: Introduite par le ch. I de l’O du 12 mai 2021 (RO 2021 289). Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^9]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^10]: RS 831.101
-[^11]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^13]: RS 220
-[^14]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
-[^15]: Introduit par le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
-[^16]: RS 831.10
-[^17]: RS 836.1
-[^18]: Depuis le 1er janv. 2019: Office fédéral du service civil.
-[^19]: Depuis le 1er janv. 2019: Office fédéral du service civil.
-[^20]: Nouvelle teneur selon le ch. III 2 de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1897).
-[^21]: RS 831.10
-[^22]: RS 831.111
-[^23]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 153).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^30]: RS 0.142.112.681
-[^31]: R (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du R (CEE) 1408/71 (JO L 74 du 27 mars 1972, également codifié par le R (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO L 28 du 30 janv. 1997); modifié en dernier lieu par le R (CE) no 307/1999 du Conseil, du 8 fév. 1999 (JO L 38 du 12 fév. 1999).
-[^32]: Une version consolidée provisoire des R (CEE) nos 1408/71 et 574/72, y compris les mod. introduites par le R (CE) no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales, 3003 Berne. Seule fait foi la version publiée dans le Journal Officel des CE.
-[^33]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^7]: RS 220
+[^8]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
+[^9]: Introduite par le ch. I de l’O du 12 mai 2021 (RO 2021 289). Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^10]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 471).
+[^12]: Introduit par le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 471).
+[^13]: RS 831.101
+[^14]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^16]: RS 220
+[^17]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
+[^18]: Introduit par le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
+[^19]: RS 831.10
+[^20]: RS 836.1
+[^21]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^22]: Depuis le 1er janv. 2019: Office fédéral du service civil.
+[^23]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^25]: Depuis le 1er janv. 2019: Office fédéral du service civil.
+[^26]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^30]: Introduit par le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^31]: Introduite par le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^32]: RS 831.10
+[^33]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^34]: RS 831.111
+[^35]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
 [^36]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^37]: RS 0.142.112.681
-[^38]: R (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du R (CEE) 1408/71 (JO L 74 du 27 mars 1972 également codifié parle R (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO L 28 du 30 janv. 1997; modifié en dernier lieu par le R (CE) no 307/1999 du Conseil, du 8 fév. 1999 (JO L 38 du 12 fév. 1999).
-[^39]: Une version consolidée provisoire des R (CEE) nos 1408/71 et 574/72, y compris les mod. introduites par le R (CE) no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales, 3003 Berne. Seule fait foi la version publiée dans le Journal officiel des CE.
-[^40]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 153).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
 [^41]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^42]: RS 837.0
-[^43]: Introduit par le ch. I de l’O du 12 mai 2021 en vigueur depuis le 1er juil. 2021 (RO 2021 289).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^45]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^46]: Introduit par le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^42]: RS 0.142.112.681
+[^43]: R (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du R (CEE) 1408/71 (JO L 74 du 27 mars 1972, également codifié par le R (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO L 28 du 30 janv. 1997); modifié en dernier lieu par le R (CE) no 307/1999 du Conseil, du 8 fév. 1999 (JO L 38 du 12 fév. 1999).
+[^44]: Une version consolidée provisoire des R (CEE) nos 1408/71 et 574/72, y compris les mod. introduites par le R (CE) no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales, 3003 Berne. Seule fait foi la version publiée dans le Journal Officel des CE.
+[^45]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^46]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
 [^47]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^50]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^53]: RS 220
-[^54]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^55]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^56]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^58]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
+[^49]: RS 0.142.112.681
+[^50]: R (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du R (CEE) 1408/71 (JO L 74 du 27 mars 1972 également codifié parle R (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO L 28 du 30 janv. 1997; modifié en dernier lieu par le R (CE) no 307/1999 du Conseil, du 8 fév. 1999 (JO L 38 du 12 fév. 1999).
+[^51]: Une version consolidée provisoire des R (CEE) nos 1408/71 et 574/72, y compris les mod. introduites par le R (CE) no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales, 3003 Berne. Seule fait foi la version publiée dans le Journal officiel des CE.
+[^52]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^54]: RS 837.0
+[^55]: Introduit par le ch. I de l’O du 12 mai 2021 en vigueur depuis le 1er juil. 2021 (RO 2021 289).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^57]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
+[^58]: Introduit par le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
 [^60]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
 [^61]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^62]: Introduit par le ch. I de l’O du 21 oct. 2020 (RO 2020 4697). Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^63]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 153).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^63]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
 [^64]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^66]: RS 831.10
-[^67]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^68]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^69]: Introduit par le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
-[^70]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^65]: RS 220
+[^66]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^67]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^68]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^69]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^70]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
 [^71]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
 [^72]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
 [^73]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^74]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^75]: RS 220
-[^76]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^77]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^78]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^79]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^80]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
-[^81]: RS 831.10
-[^82]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^74]: Introduit par le ch. I de l’O du 21 oct. 2020 (RO 2020 4697). Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^75]: Introduit par le ch. I de l’O du 10 avr. 2024, en vigueur depuis le 1er juil. 2024 (RO 2024 153).
+[^76]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^77]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^78]: RS 831.10
+[^79]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
+[^80]: Introduit par le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
+[^81]: Introduit par le ch. I de l’O du 12 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 289).
+[^82]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
 [^83]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
-[^84]: RS 220
-[^85]: RS 831.10
-[^86]: Nouvelle teneur selon le ch. I de l’O du 21 oct. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4697).
-[^87]: RS 831.101
-[^88]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 610).
-[^89]: RS 836.1
-[^90]: RS 831.101
-[^91]: RS 831.10
-[^92]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^93]: RS 831.101
-[^94]: RS 831.10
-[^95]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
-[^96]: RS 831.101
-[^97]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 750).
-[^98]: RS 831.101
-[^99]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^100]: [RO 1959 2209,1964 329,1969 323 ,1973 2056 2153,1976 63,1981 1020 art. 5, 1983 919 art. 5,1987 1397,1992 1842,1994 2177,1996 2685 app. 3 ch. 9,1999 1854,2002 723 appendice 2 ch. 8 3350, 3942,2003 5215 ch. II, 2004 4377]
-[^101]: [RO 1972 1774]
-[^102]: Les mod. peuvent être consultées au RO 2005 1251.
+[^84]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^86]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^87]: RS 220
+[^88]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^89]: Introduite par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^91]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^93]: RS 831.10
+[^94]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 497).
+[^95]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2023 (Indemnités journalières pour le parent survivant), en vigueur depuis le 1er janv. 2024 (RO 2023 756).
+[^96]: RS 220
+[^97]: RS 831.10
+[^98]: Nouvelle teneur selon le ch. I de l’O du 28 août 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 471).
+[^99]: RS 831.101
+[^100]: RS 836.1
+[^101]: RS 831.101
+[^102]: RS 831.10
+[^103]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^104]: RS 831.101
+[^105]: RS 831.10
+[^106]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 30 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 506).
+[^107]: RS 831.101
+[^108]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^109]: RS 831.101
+[^110]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^111]: [RO 1959 2209,1964 329,1969 323 ,1973 2056 2153,1976 63,1981 1020 art. 5, 1983 919 art. 5,1987 1397,1992 1842,1994 2177,1996 2685 app. 3 ch. 9,1999 1854,2002 723 appendice 2 ch. 8 3350, 3942,2003 5215 ch. II, 2004 4377]
+[^112]: [RO 1972 1774]
+[^113]: Les mod. peuvent être consultées au RO 2005 1251.
+[^114]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
