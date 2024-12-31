@@ -3,311 +3,211 @@ jurisdiction: "BE"
 number: "841.31"
 title: "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/242351/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19938"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG)
 
-841.31
-
-Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG)
-vom 27.11.2008 (Stand 01.11.2020)
+vom 27.11.2008 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf die Artikel 10 Absatz 2, Artikel 11 Absatz 2, Artikel 14, 16, 21 und
-25 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung (ELG)1) und Artikel 17 Absatz 6 und Artikel 25a der Bundesverordnung vom 15. Januar 1971 über die
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
-(ELV)2),
+
+gestützt auf die Artikel 10 Absatz 2, Artikel 11 Absatz 2, Artikel 14, 16, 21 und 25 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)[^1] und Artikel 17 Absatz 6 und Artikel 25a der Bundesverordnung vom 15. Januar 1971 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELV)[^2],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
 
-1 Gegenstand
-Art. 1
-1
-Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
+# 1 Gegenstand
 
-2 Jährliche Ergänzungsleistung
-Art. 2
-Grundsatz
-1
-Der Anspruch auf jährliche Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung und diesem Gesetz.
-Art. 3
-Vermögensverzehr
-1
-Altersrentnerinnen und Altersrentnern, die dauernd oder längere Zeit in einem
-Heim oder Spital leben, wird ein Fünftel des Reinvermögens als Einnahme
-angerechnet.
+###### Art. 1
 
-1)
+<sup>1</sup> Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 
-SR 831.30
-SR 831.301
-* Änderungstabellen am Schluss des Erlasses
-09-62
-2)
+# 2 Jährliche Ergänzungsleistung
 
-841.31
+###### Art. 2 Grundsatz
 
-2
+<sup>1</sup> Der Anspruch auf jährliche Ergänzungsleistungen richtet sich nach der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und diesem Gesetz.
 
-Art. 4
-Bewertung von Grundstücken
-1
-Bei Grundstücken wird anstelle des Verkehrswertes der für die interkantonale
-Steuerausscheidung massgebende Repartitionswert angewendet.
-Art. 5
-Ausführungsbestimmungen
-1
-Der Regierungsrat erlässt die für den Vollzug der jährlichen Ergänzungsleistungen erforderlichen Bestimmungen.
-2
+###### Art. 3 Vermögensverzehr
 
-Er regelt insbesondere die Voraussetzungen für die Anerkennung einer Einrichtung als Heim und für Personen, die dauernd oder längere Zeit in einem
-Heim oder Spital leben,
-a
-b
-c
-d
+<sup>1</sup> Altersrentnerinnen und Altersrentnern, die dauernd oder längere Zeit in einem Heim oder Spital leben, wird ein Fünftel des Reinvermögens als Einnahme angerechnet.
 
-die für die Ermittlung des Pflege- und Betreuungsaufwandes massgebenden Beurteilungssysteme;
-die Einzelheiten für den Nachweis der Heim- oder Spitalkosten;
-die Begrenzung der Kosten, die wegen des Heim- oder Spitalaufenthaltes
-berücksichtigt werden;
-die Beträge für persönliche Auslagen.
+###### Art. 4 Bewertung von Grundstücken
 
-3 Vergütung der Krankheits- und Behinderungskosten
-Art. 6
-Grundsatz
-1
-Anspruchsberechtigten Personen werden die in Artikel 14 Absatz 1 ELG aufgeführten Kostenarten vergütet.
-2
+<sup>1</sup> Bei Grundstücken wird bei der Berechnung des Anspruchs und der Rückforderung rechtmässig bezogener Leistungen anstelle des Verkehrswerts der für die interkantonale Steuerausscheidung massgebende Repartitionswert angewendet. \*
 
-Die Vergütung dieser Kosten beschränkt sich auf die im Rahmen einer
-wirtschaftlichen und zweckmässigen Leistungserbringung erforderlichen Ausgaben.
-3
+###### Art. 5 Ausführungsbestimmungen
 
-Der Regierungsrat regelt die Einzelheiten der Anspruchsvoraussetzungen,
-den Umfang der Vergütungen und den Vollzug durch Verordnung.
-Art. 7
+<sup>1</sup> Der Regierungsrat erlässt die für den Vollzug der jährlichen Ergänzungsleistungen erforderlichen Bestimmungen.
 
-Kostenvergütung an die Rechnungsstellerin oder den Rechnungssteller
-1
-Der Regierungsrat kann vorsehen, dass in Rechnung gestellte, noch nicht bezahlte Kosten direkt der Rechnungsstellerin oder dem Rechnungssteller vergütet werden können. Er regelt die Einzelheiten durch Verordnung.
+<sup>2</sup> Er regelt insbesondere die Voraussetzungen für die Anerkennung einer Einrichtung als Heim und für Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben,
 
-3
+- a die für die Ermittlung des Pflege- und Betreuungsaufwandes massgebenden Beurteilungssysteme;
+- b die Einzelheiten für den Nachweis der Heim- oder Spitalkosten;
+- c die Begrenzung der Kosten, die wegen des Heim- oder Spitalaufenthaltes berücksichtigt werden;
+- d die Beträge für persönliche Auslagen.
 
-841.31
+# 3 Vergütung der Krankheits- und Behinderungskosten
 
-4 Organisation und Verfahren
-Art. 8
-Vollzug
-1
-Der Vollzug dieses Gesetzes wird der Ausgleichskasse des Kantons Bern
-(AKB) übertragen.
-Art. 9
-Ergänzendes Recht
-1
-Die Bestimmungen der Einführungsgesetzgebung zum Bundesgesetz über
-die Alters- und Hinterlassenenversicherung betreffend Organisation, Geschäftsführung, Zweigstellen, Aufsicht, Verantwortlichkeit, Revision und Vollzug
-gelten sinngemäss, soweit dieses Gesetz nichts anderes bestimmt.
-Art. 10
-Buchführung und Abrechnung
-1
-Die AKB führt eine Buchhaltung nach den Bestimmungen der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
-2
+###### Art. 6 Grundsatz
 
-Sie reicht dem Bund jedes Jahr die Abrechnung über die jährlichen Ergänzungsleistungen ein, die dieser für die Festsetzung der Bundesbeiträge benötigt. Die zuständige Stelle der Direktion für Inneres und Justiz nimmt die Bundesbeiträge entgegen. *
-3
+<sup>1</sup> Anspruchsberechtigten Personen werden die in Artikel 14 Absatz 1 ELG aufgeführten Kostenarten vergütet.
 
-Die AKB erstattet dem Bund die in der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vorgesehenen Meldungen und Statistiken.
-Art. 11
-Zurverfügung-Stellung von Daten
-1
-Die zuständige Stelle der Finanzdirektion macht der AKB die für den Vollzug
-dieses Gesetzes notwendigen Daten der GERES-Plattform und der zentralen
-Personenverwaltung (ZPV) gemäss der Gesetzgebung über die Harmonisierung amtlicher Register zugänglich.
-Art. 12
-Information
-1
-Die zuständigen Stellen des Kantons und der Gemeinden informieren die
-möglichen anspruchsberechtigten Personen in angemessener Weise über ihren Anspruch.
-Art. 13
-Ausführungsbestimmungen
-1
-Der Regierungsrat regelt das Nähere über die Organisation und das Verfahren durch Verordnung.
+<sup>2</sup> Die Vergütung dieser Kosten beschränkt sich auf die im Rahmen einer wirtschaftlichen und zweckmässigen Leistungserbringung erforderlichen Ausgaben.
 
-841.31
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten der Anspruchsvoraussetzungen, den Umfang der Vergütungen und den Vollzug durch Verordnung.
 
-4
+###### Art. 7 Kostenvergütung an die Rechnungsstellerin oder den Rechnungssteller
 
-5 Finanzierung
-Art. 14
-Aufwendungen der AKB und der Zweigstellen
-1
-Die zuständige Stelle der Direktion für Inneres und Justiz stellt der AKB die
-für den Vollzug dieses Gesetzes erforderlichen Mittel vorschussweise zur Verfügung. *
-2
+<sup>1</sup> Der Regierungsrat kann vorsehen, dass in Rechnung gestellte, noch nicht bezahlte Kosten direkt der Rechnungsstellerin oder dem Rechnungssteller vergütet werden können. Er regelt die Einzelheiten durch Verordnung.
 
-Die Verwaltungskosten der AKB werden von Bund und Kanton, diejenigen der
-Zweigstellen von den Gemeinden getragen.
-Art. 15 *
-Lastenausgleich
-1
-Die Ergänzungsleistungen für die Pflege und Betreuung von Personen, die
-dauernd oder längere Zeit in einem Heim oder Spital leben, und die Krankheitsund Behinderungskosten werden vom Kanton getragen.
-2
+# 4 Organisation und Verfahren
 
-Soweit die übrigen Aufwendungen des Kantons für die Ergänzungsleistungen
-nicht durch Bundesbeiträge gedeckt sind, werden sie von Kanton und Gemeinden gemeinsam über den Lastenausgleich entsprechend Artikel 28 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG) 3)
-getragen. *
-3
+###### Art. 8 Vollzug
 
-Die zuständige Stelle der Finanzdirektion berechnet jeweils nach Erhalt der
-Abrechnung des Bundes die von den einzelnen Gemeinden zu tragenden Lastenanteile nach den Bestimmungen des FILAG.
-4
+<sup>1</sup> Der Vollzug dieses Gesetzes wird der Ausgleichskasse des Kantons Bern (AKB) übertragen.
 
-Die Direktion für Inneres und Justiz eröffnet den Gemeinden die Lastenanteile
-durch Verfügung. *
+###### Art. 9 Ergänzendes Recht
 
-6 Schlussbestimmungen
-Art. 16
-Änderung von Erlassen
-1
-Folgende Erlasse werden geändert:
-1.
-2.
-3.
-3)
-4)
-5)
-6)
+<sup>1</sup> Die Bestimmungen der Einführungsgesetzgebung zum Bundesgesetz über die Alters- und Hinterlassenenversicherung betreffend Organisation, Geschäftsführung, Zweigstellen, Aufsicht, Verantwortlichkeit, Revision und Vollzug gelten sinngemäss, soweit dieses Gesetz nichts anderes bestimmt.
 
-Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von
-Unterhaltsbeiträgen:4)
-Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich
-(FILAG):5)
-Staatsbeitragsgesetz vom 16. September 1992 (StBG):6)
-BSG 631.1
-BSG 213.22
-BSG 631.1
-BSG 641.1
+###### Art. 10 Buchführung und Abrechnung
 
-5
+<sup>1</sup> Die AKB führt eine Buchhaltung nach den Bestimmungen der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 
-841.31
+<sup>2</sup> Sie reicht dem Bund jedes Jahr die Abrechnung über die jährlichen Ergänzungsleistungen ein, die dieser für die Festsetzung der Bundesbeiträge benötigt. Die zuständige Stelle der Direktion für Inneres und Justiz nimmt die Bundesbeiträge entgegen. \*
 
-Art. 17
-Aufhebung von Erlassen
-1
-Folgende Erlasse werden aufgehoben:
-1.
-2.
+<sup>3</sup> Die AKB erstattet dem Bund die in der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vorgesehenen Meldungen und Statistiken.
 
-Gesetz vom 16. November 1989 über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung (ELGK) (BSG 841.31),
-Einführungsverordnung vom 20. Juni 2007 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EV ELG) (BSG 841.311).
+###### Art. 11 Datenbezug aus zentralen Personendatensammlungen \*
 
-Art. 18
-Inkrafttreten
-1
-Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
+<sup>1</sup> Die AKB kann die für den Vollzug der Ergänzungsleistungen notwendigen Daten im Abrufverfahren aus zentralen Personendatensammlungen nach dem Gesetz vom 10. März 2020 über die zentralen Personendatensammlungen (Personendatensammlungsgesetz, PDSG)[^3] beziehen. \*
 
-Bern, 27. November 2008
+<sup>2</sup> Der Datenbezug nach Absatz 1 umfasst auch besonders schützenswerte Personendaten einschliesslich früherer Daten über \*
 
-Im Namen des Grossen Rates
-Die Präsidentin: Loosli-Amstutz
-Der Staatsschreiber: Nuspliger
+- a Massnahmen des Kindes- und Erwachsenenschutzes,
+- b den Haushalt.
 
-841.31
+###### Art. 11a \* Mitwirkung der zuständigen Stelle der Finanzdirektion
 
-6
+<sup>1</sup> Die zuständige Stelle der Finanzdirektion stellt der AKB die für den Vollzug der Ergänzungsleistungen notwendigen Daten des Steuerveranlagungssystems von natürlichen Personen durch ein Abrufverfahren zur Verfügung.
+
+###### Art. 11b \* Mitwirkung der zuständigen Stelle der Direktion für Inneres und Justiz
+
+<sup>1</sup> Die zuständige Stelle der Direktion für Inneres und Justiz teilt der AKB die Höhe der tatsächlichen Prämien für die obligatorische Krankenpflegeversicherung (Art. 16d ELV) der Bezügerinnen und Bezüger von Ergänzungsleistungen für die jährliche Neuberechnung der Ansprüche auf Ergänzungsleistungen auf Verlangen mit.
+
+###### Art. 11c \* Mitwirkung der Gemeinden und Regierungsstatthalterämter
+
+<sup>1</sup> Die für die Siegelung zuständige Gemeindebehörde vermerkt bei einem Todesfall im Siegelungsprotokoll, ob die verstorbene Person, ihre vorverstorbene Ehegattin bzw. ihr vorverstorbener Ehegatte oder beide in den zehn Jahren vor dem Tod der zweitverstorbenen Person Ergänzungsleistungen bezogen haben.
+
+<sup>2</sup> Der Regierungsrat regelt durch Verordnung, welche Unterlagen die Regierungsstatthalterämter der AKB zur Verfügung stellen müssen, wenn eine verstorbene Person alleinstehend gewesen ist und sie, ihre vorverstorbene Ehegattin bzw. ihr vorverstorbener Ehegatte oder beide in den zehn Jahren vor dem Tod der zweitverstorbenen Person Ergänzungsleistungen bezogen haben.
+
+<sup>3</sup> Die Absätze 1 und 2 gelten auch für verstorbene Personen, die in eingetragener Partnerschaft gelebt haben.
+
+###### Art. 12 Information
+
+<sup>1</sup> Die zuständigen Stellen des Kantons und der Gemeinden informieren die möglichen anspruchsberechtigten Personen in angemessener Weise über ihren Anspruch.
+
+###### Art. 13 Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat regelt das Nähere über die Organisation und das Verfahren durch Verordnung.
+
+# 5 Finanzierung
+
+###### Art. 14 Aufwendungen der AKB und der Zweigstellen
+
+<sup>1</sup> Die zuständige Stelle der Direktion für Inneres und Justiz stellt der AKB die für den Vollzug dieses Gesetzes erforderlichen Mittel vorschussweise zur Verfügung. \*
+
+<sup>2</sup> Die Verwaltungskosten der AKB werden von Bund und Kanton, diejenigen der Zweigstellen von den Gemeinden getragen.
+
+###### Art. 15 \* Lastenausgleich
+
+<sup>1</sup> Die Ergänzungsleistungen für die Pflege und Betreuung von Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben, und die Krankheits- und Behinderungskosten werden vom Kanton getragen.
+
+<sup>2</sup> Soweit die übrigen Aufwendungen des Kantons für die Ergänzungsleistungen nicht durch Bundesbeiträge gedeckt sind, werden sie von Kanton und Gemeinden gemeinsam über den Lastenausgleich entsprechend Artikel 28 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)[^4] getragen. \*
+
+<sup>3</sup> Die zuständige Stelle der Finanzdirektion berechnet jeweils nach Erhalt der Abrechnung des Bundes die von den einzelnen Gemeinden zu tragenden Lastenanteile nach den Bestimmungen des FILAG.
+
+<sup>4</sup> Die Direktion für Inneres und Justiz eröffnet den Gemeinden die Lastenanteile durch Verfügung. \*
+
+# 6 Schlussbestimmungen
+
+###### Art. 16 Änderung von Erlassen
+
+<sup>1</sup> Folgende Erlasse werden geändert:
+
+- 1. Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen:[^5]
+- 2. Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG):[^6]
+- 3. Staatsbeitragsgesetz vom 16. September 1992 (StBG):[^7]
+
+###### Art. 17 Aufhebung von Erlassen
+
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
+
+- 1. Gesetz vom 16. November 1989 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELGK) (BSG 841.31),
+- 2. Einführungsverordnung vom 20. Juni 2007 zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (EV ELG) (BSG 841.311).
+
+###### Art. 18 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 2010 in Kraft.
+
+# T1 Übergangsbestimmung der Änderung vom 05.03.2024 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Artikel 11c gilt nur für Ergänzungsleistungen, die nach dem 1. Januar 2021 ausbezahlt worden sind.
+
+Bern, 27. November 2008 Im Namen des Grossen Rates Die Präsidentin: Loosli-Amstutz Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-27.11.2008
-01.02.2011
-02.09.2020
-02.09.2020
-02.09.2020
-02.09.2020
 
-Inkrafttreten
-01.01.2010
-01.01.2012
-01.11.2020
-01.11.2020
-01.11.2020
-01.11.2020
-
-Element
-Erlass
-Art. 15
-Art. 10 Abs. 2
-Art. 14 Abs. 1
-Art. 15 Abs. 2
-Art. 15 Abs. 4
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-09-62
-11-105
-20-089
-20-089
-20-089
-20-089
-
-7
-
-841.31
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 27.11.2008 | 01.01.2010 | Erlass | Erstfassung | 09-62 |
+| 01.02.2011 | 01.01.2012 | Art. 15 | geändert | 11-105 |
+| 02.09.2020 | 01.11.2020 | Art. 10 Abs. 2 | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 14 Abs. 1 | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 15 Abs. 2 | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 15 Abs. 4 | geändert | 20-089 |
+| 05.03.2024 | 01.01.2025 | Art. 4 Abs. 1 | geändert | 24-048 |
+| 05.03.2024 | 01.01.2025 | Art. 11 | Titel geändert | 24-048 |
+| 05.03.2024 | 01.01.2025 | Art. 11 Abs. 1 | geändert | 24-048 |
+| 05.03.2024 | 01.01.2025 | Art. 11 Abs. 2 | eingefügt | 24-048 |
+| 05.03.2024 | 01.01.2025 | Art. 11a | eingefügt | 24-048 |
+| 05.03.2024 | 01.01.2025 | Art. 11b | eingefügt | 24-048 |
+| 05.03.2024 | 01.01.2025 | Art. 11c | eingefügt | 24-048 |
+| 05.03.2024 | 01.01.2025 | Titel T1 | eingefügt | 24-048 |
+| 05.03.2024 | 01.01.2025 | Art. T1-1 | eingefügt | 24-048 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 10 Abs. 2
-Art. 14 Abs. 1
-Art. 15
-Art. 15 Abs. 2
-Art. 15 Abs. 4
 
-Beschluss
-27.11.2008
-02.09.2020
-02.09.2020
-01.02.2011
-02.09.2020
-02.09.2020
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.11.2008 | 01.01.2010 | Erstfassung | 09-62 |
+| Art. 4 Abs. 1 | 05.03.2024 | 01.01.2025 | geändert | 24-048 |
+| Art. 10 Abs. 2 | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 11 | 05.03.2024 | 01.01.2025 | Titel geändert | 24-048 |
+| Art. 11 Abs. 1 | 05.03.2024 | 01.01.2025 | geändert | 24-048 |
+| Art. 11 Abs. 2 | 05.03.2024 | 01.01.2025 | eingefügt | 24-048 |
+| Art. 11a | 05.03.2024 | 01.01.2025 | eingefügt | 24-048 |
+| Art. 11b | 05.03.2024 | 01.01.2025 | eingefügt | 24-048 |
+| Art. 11c | 05.03.2024 | 01.01.2025 | eingefügt | 24-048 |
+| Art. 14 Abs. 1 | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 15 | 01.02.2011 | 01.01.2012 | geändert | 11-105 |
+| Art. 15 Abs. 2 | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 15 Abs. 4 | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Titel T1 | 05.03.2024 | 01.01.2025 | eingefügt | 24-048 |
+| Art. T1-1 | 05.03.2024 | 01.01.2025 | eingefügt | 24-048 |
 
-Inkrafttreten
-01.01.2010
-01.11.2020
-01.11.2020
-01.01.2012
-01.11.2020
-01.11.2020
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-09-62
-20-089
-20-089
-11-105
-20-089
-20-089
+[^1]: SR 831.30
+[^2]: SR 831.301
+[^3]: BSG 152.05
+[^4]: BSG 631.1
+[^5]: BSG 213.22
+[^6]: BSG 631.1
+[^7]: BSG 641.1
