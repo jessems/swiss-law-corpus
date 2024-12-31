@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 680.100"
 title: "Benützungs- und Gebührenreglement Baslerhofscheune Bettingen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/241029/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249099/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5222"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ BeE 680.100
 
 Benützungs- und Gebührenreglement Baslerhofscheune Bettingen
 (Benützungs- und Gebührenreglement Baslerhofscheune)
-Vom 14. Dezember 2015 (Stand 1. Januar 2024)
+Vom 14. Dezember 2015 (Stand 1. Januar 2025)
 Der Gemeinderat Bettingen,
 gestützt auf die Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016 1), *
 beschliesst:
@@ -412,6 +412,16 @@ geändert
 
 KB 27.12.2023
 
+18.12.2023
+
+01.01.2025
+
+Anhang BeE 680.100_Anhang
+
+Inhalt geändert
+
+KB 27.12.2023
+
 5
 
 BeE 680.100
@@ -569,13 +579,23 @@ geändert
 
 KB 18.01.2020
 
+Anhang BeE 680.100_Anhang
+
+18.12.2023
+
+01.01.2025
+
+Inhalt geändert
+
+KB 27.12.2023
+
 6
 
 Anhang BeE 680.100
 
 Benützungs- und Gebührenreglement Baslerhofscheune
 
-Anhang zum Benützungs- und Gebührenreglement Baslerhofscheune
+Anhang zum Benützungs- und Gebührenreglement Baslerhofscheune 1)
 Tarifmodell
 
 Scheune (ganzes
@@ -612,7 +632,7 @@ gratis
 
 200.00
 
-150.00
+200.00
 
 gratis
 
@@ -626,7 +646,7 @@ Auswärtige
 
 450.00
 
-150.00
+200.00
 
 125.00
 
@@ -641,7 +661,7 @@ Fachstellen *
 
 550.00
 
-150.00
+200.00
 
 175.00
 
@@ -655,7 +675,7 @@ gratis
 
 200.00
 
-150.00
+200.00
 
 gratis
 
@@ -667,5 +687,7 @@ Bei 2-tägiger Benützung beträgt die Gebühr = Tagestarif plus 50 %
 Bei 3-tägiger Benützung beträgt die Gebühr = Tagestarif plus 75 %
 Bei längerer dauernder Benützung legt der Gemeinderat die Gebühr fest
 * Aufpreis während Messezeiten möglich - der Gemeinderat legt die Gebühr fest
+
+1) Fassung vom 18. Dezember 2023, in Kraft seit 1. Januar 2025 (KB: 27. 12. 2023)
 
 1
