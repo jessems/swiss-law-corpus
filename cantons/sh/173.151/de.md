@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "173.151"
 title: "Verordnung des Obergerichts über die Akzessistinnen und Akzessisten"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/246538/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249371/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14279"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Schaffhausen
 Verordnung des Obergerichts über die
 Akzessistinnen und Akzessisten
 (Akzessistenverordnung)
-Vom 12. Dezember 2008 (Stand 1. März 2024)
+Vom 12. Dezember 2008 (Stand 1. Januar 2025)
 Das Obergericht des Kantons Schaffhausen,
 gestützt auf Art. 78 Abs. 4 der Kantonsverfassung1) und § 2 der Personalverordnung2),
 beschliesst:
@@ -145,9 +145,9 @@ a) *
 b) *
 c) *
 
-Fr. 3'297.00 für die ersten drei Monate
-Fr. 3'709.00 für den vierten bis sechsten Monat
-Fr. 4'842.00 ab dem siebten Monat
+Fr. 3'340.00 für die ersten drei Monate
+Fr. 3'757.00 für den vierten bis sechsten Monat
+Fr. 4'905.00 ab dem siebten Monat
 
 Aus wichtigen Gründen und zur Berücksichtigung eines ausserhalb einer
 Dienststelle von Kanton und Stadt Schaffhausen bereits absolvierten juristischen Praktikums kann die Vergütung einer höheren Stufe vereinbart werden; bei Akzessistinnen und Akzessisten einer unteren Instanz bedarf es dafür der Genehmigung des Obergerichts. *
@@ -196,9 +196,9 @@ Kanton Schaffhausen
 
 Die Anstellung richtet sich nach § 3 und 9 dieser Verordnung.
 
-Die Entschädigung beträgt Fr. 2'000.00 pro Monat und kann bei fortgeschrittenen Studierenden im Einvernehmen mit dem Obergericht auf
-Fr. 2'500.00 pro Monat erhöht werden. Eine 13. Monatsrate wird nicht ausgerichtet. Die Vergütung unterliegt den generellen Lohnanpassungen für das
-Personal des Kantons.
+Die Entschädigung beträgt Fr. 2'026.00 pro Monat und kann bei fortgeschrittenen Studierenden im Einvernehmen mit dem Obergericht auf
+Fr. 2'533.00 pro Monat erhöht werden. Eine 13. Monatsrate wird nicht ausgerichtet. Die Vergütung unterliegt den generellen Lohnanpassungen für das
+Personal des Kantons. *
 3
 
 Nicht nach dieser Verordnung richtet sich die Beschäftigung von in der Regel durch Hochschulen vermittelten Volontärinnen und Volontären.
@@ -371,6 +371,46 @@ eingefügt
 
 Abl. 15.03.2024, S. 11
 
+17.12.2024
+
+01.01.2025
+
+§ 8 Abs. 1, a)
+
+geändert
+
+2024-15
+
+17.12.2024
+
+01.01.2025
+
+§ 8 Abs. 1, b)
+
+geändert
+
+2024-15
+
+17.12.2024
+
+01.01.2025
+
+§ 8 Abs. 1, c)
+
+geändert
+
+2024-15
+
+17.12.2024
+
+01.01.2025
+
+§ 9a Abs. 3
+
+geändert
+
+2024-15
+
 5
 
 173.151
@@ -468,7 +508,37 @@ geändert
 
 Abl. 15.03.2024, S. 11
 
+§ 8 Abs. 1, a)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-15
+
 § 8 Abs. 1, b)
+
+01.03.2024
+
+01.03.2024
+
+geändert
+
+Abl. 15.03.2024, S. 11
+
+§ 8 Abs. 1, b)
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-15
+
+§ 8 Abs. 1, c)
 
 01.03.2024
 
@@ -480,13 +550,13 @@ Abl. 15.03.2024, S. 11
 
 § 8 Abs. 1, c)
 
-01.03.2024
+17.12.2024
 
-01.03.2024
+01.01.2025
 
 geändert
 
-Abl. 15.03.2024, S. 11
+2024-15
 
 § 8 Abs. 2
 
@@ -507,5 +577,15 @@ Abl. 2013, S. 959
 eingefügt
 
 Abl. 15.03.2024, S. 11
+
+§ 9a Abs. 3
+
+17.12.2024
+
+01.01.2025
+
+geändert
+
+2024-15
 
 6
