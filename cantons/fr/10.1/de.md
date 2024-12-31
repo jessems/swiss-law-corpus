@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "10.1"
 title: "Verfassung des Kantons Freiburg"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.1/versions/8069/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.1/versions/8177/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Freiburg
 
 (KV)
 
-vom 16.05.2004 (Fassung in Kraft getreten am 01.01.2021)
+vom 16.05.2004 (Fassung in Kraft getreten am 01.01.2025)
 
 Wir, das Volk des Kantons Freiburg,
 
@@ -492,6 +492,8 @@ geben uns folgende Verfassung:
 ###### Art. 68 Gesundheit
 
 <sup>1</sup> Der Staat bemüht sich um die Gesundheitsförderung und sorgt dafür, dass jeder Person die gleichen Pflegeleistungen zugänglich sind.
+
+<sup>1a</sup> Er stellt die Notfallpflege rund um die Uhr und an 7 Tagen in der Woche in allen Regionen des Kantons sicher.
 
 <sup>2</sup> Er ergreift Massnahmen zum Schutz der Bevölkerung vor dem Passivrauchen.
 
@@ -1103,11 +1105,13 @@ geben uns folgende Verfassung:
 
 **Gewährleistung des Bundes**
 
-Die Staatsverfassung ist am 08.06.2005 vom Ständerat und am 13.06.2005 vom Nationalrat gewährleistet worden.
+Die Staatsverfassung ist am 08.06.2005 vom Ständerat und am 13.06.2005 vom Nationalrat gewährleistet worden (BBl 2005 4245).
 
-Die Änderung vom 20.06.2008 ist am 01.06.2010 vom Ständerat und am 08.06.2010 vom Nationalrat gewährleistet worden.
+Die Änderung vom 20.06.2008 ist am 01.06.2010 vom Ständerat und am 08.06.2010 vom Nationalrat gewährleistet worden (BBl 2010 4365).
 
-Die Änderung vom 09.02.2017 ist am 12.03.2019 vom Ständerat und am 22.03.2019 vom Nationalrat gewährleistet worden.
+Die Änderung vom 09.02.2017 ist am 12.03.2019 vom Ständerat und am 22.03.2019 vom Nationalrat gewährleistet worden (BBl 2019 2861).
+
+Die Änderung vom 09.06.2024 ist am 13.03.2025 vom Ständerat und am 17.03.2025 vom Nationalrat gewährleistet worden (BBl 2025 966).
 
 2004_035
 
@@ -1122,6 +1126,7 @@ Die Änderung vom 09.02.2017 ist am 12.03.2019 vom Ständerat und am 22.03.2019 
 | 16.05.2004 | Erlass | Grunderlass | 01.01.2005 | 2004_035 |
 | 20.06.2008 | Art. 68 | geändert | 01.01.2009 | 2008_073 |
 | 09.02.2017 | Art. 139a | eingefügt | 01.01.2021 | 2017_011 |
+| 09.06.2024 | Art. 68 Abs. 1a | eingefügt | 01.01.2025 | 2024_043 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1129,4 +1134,5 @@ Die Änderung vom 09.02.2017 ist am 12.03.2019 vom Ständerat und am 22.03.2019 
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.05.2004 | 01.01.2005 | 2004_035 |
 | Art. 68 | geändert | 20.06.2008 | 01.01.2009 | 2008_073 |
+| Art. 68 Abs. 1a | eingefügt | 09.06.2024 | 01.01.2025 | 2024_043 |
 | Art. 139a | eingefügt | 09.02.2017 | 01.01.2021 | 2017_011 |

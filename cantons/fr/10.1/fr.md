@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "10.1"
 title: "Verfassung des Kantons Freiburg"
 lang: "fr"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.1/versions/8069/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/10.1/versions/8177/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Constitution du canton de Fribourg
 
 (Cst.)
 
-du 16.05.2004 (version entrée en vigueur le 01.01.2021)
+du 16.05.2004 (version entrée en vigueur le 01.01.2025)
 
 Nous, peuple du canton de Fribourg,
 
@@ -492,6 +492,8 @@ Nous nous donnons la présente Constitution.
 ###### Art. 68 Santé
 
 <sup>1</sup> L'Etat s'emploie à la promotion de la santé et veille à ce que toute personne ait accès à des soins de qualité égale.
+
+<sup>1a</sup> Il assure des soins urgents accessibles 24 heures sur 24 et 7 jours sur 7 dans toutes les régions du canton.
 
 <sup>2</sup> Il prend des mesures visant à protéger la population contre la fumée passive.
 
@@ -1103,11 +1105,13 @@ Nous nous donnons la présente Constitution.
 
 **Garantie fédérale**
 
-La Constitution a été garantie par le Conseil des Etats le 08.06.2005 et par le Conseil national le 13.06.2005.
+La Constitution a été garantie par le Conseil des Etats le 08.06.2005 et par le Conseil national le 13.06.2005 (FF 2005 4025).
 
-La modification du 20.06.2008 a été garantie par le Conseil des Etats le 01.06.2010 et par le Conseil national le 08.06.2010.
+La modification du 20.06.2008 a été garantie par le Conseil des Etats le 01.06.2010 et par le Conseil national le 08.06.2010 (FF 2010 3977).
 
-La modification du 09.02.2017 a été garantie par le Conseil des Etats le 12.03.2019 et par le Conseil national le 22.03.2019.
+La modification du 09.02.2017 a été garantie par le Conseil des Etats le 12.03.2019 et par le Conseil national le 22.03.2019 (FF 2019 2821).
+
+La modification du 09.06.2024 a été garantie par le Conseil des Etats le 13.03.2025 et par le Conseil national le 17.03.2025 (FF 2025 966).
 
 2004_035
 
@@ -1122,6 +1126,7 @@ La modification du 09.02.2017 a été garantie par le Conseil des Etats le 12.03
 | 16.05.2004 | Acte | acte de base | 01.01.2005 | 2004_035 |
 | 20.06.2008 | Art. 68 | modifié | 01.01.2009 | 2008_073 |
 | 09.02.2017 | Art. 139a | introduit | 01.01.2021 | 2017_011 |
+| 09.06.2024 | Art. 68 al. 1a | introduit | 01.01.2025 | 2024_043 |
 
 # Tableau des modifications – Par article
 
@@ -1129,4 +1134,5 @@ La modification du 09.02.2017 a été garantie par le Conseil des Etats le 12.03
 |---|---|---|---|---|
 | Acte | acte de base | 16.05.2004 | 01.01.2005 | 2004_035 |
 | Art. 68 | modifié | 20.06.2008 | 01.01.2009 | 2008_073 |
+| Art. 68 al. 1a | introduit | 09.06.2024 | 01.01.2025 | 2024_043 |
 | Art. 139a | introduit | 09.02.2017 | 01.01.2021 | 2017_011 |
