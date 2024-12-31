@@ -1,302 +1,204 @@
 ---
 jurisdiction: "TG"
 number: "176.31"
-title: "Verordnung des Obergerichts über den Anwaltstarif für Zivil- und Strafsachen"
+title: "Anwaltstarif in Zivil- und Strafsachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/237247/de"
+version: "2025-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/176.31/versions/2879/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18519"
-format: "pdf"
+format: "lexwork"
 ---
 
 176.31
 
-Verordnung des Obergerichts über den Anwaltstarif für
-Zivil- und Strafsachen *
-vom 9. Juli 1991 (Stand 1. Januar 2013)
+Anwaltstarif in Zivil- und Strafsachen
 
-§ 1*
-Grundsatz
-1 Diese Verordnung regelt die Gebühren der Rechtsanwälte für die Parteivertretung
-in Zivil- und Strafsachen vor den staatlichen Gerichten und den Strafverfolgungsbehörden.
-2 Innerhalb des tarifarischen Rahmens bemisst sich die Gebühr nach dem notwendigen Zeitaufwand, der Bedeutung und der Schwierigkeit der Sache.
-3 Der Streitwert bestimmt sich nach der Zivilprozessordnung.
-4 Die Mehrwertsteuer wird zur Gebühr und zu den Barauslagen hinzugerechnet.
-§ 2
-Gebühr nach Streitwert
-1 Für die Führung eines Zivilprozesses im ordentlichen Verfahren vor erster oder
-einziger Instanz beträgt die Grundgebühr bei einem Streitwert von
-Streitwert
-Grundgebühr
-weniger als Fr. 2'000
-Fr. 200 bis Fr. 600
-Fr. 2'000 bis Fr. 5'000
-Fr. 600 bis Fr. 1'500
-Fr. 5'000 bis Fr. 8'000
-Fr. 1'500 bis Fr. 2'000
-Fr. 8'000 bis Fr. 15'000
-Fr. 2'000 bis Fr. 3'000
-Fr. 15'000 bis Fr. 25'000
-Fr. 3'000 bis Fr. 4'000
-Fr. 25'000 bis Fr. 50'000
-Fr. 4'000 bis Fr. 6'000
-Fr. 50'000 bis Fr. 100'000
-Fr. 6'000 bis Fr. 9'000
-Fr. 100'000 bis Fr. 500'000
-Fr. 9'000 bis Fr. 20'000
-Fr. 500'000 bis Fr. 2'000'000
-Fr. 20'000 bis Fr. 50'000
-über Fr. 2'000'000
-Fr. 50'000 bis 2,5 % der Streitsumme
-2 Die Ansätze von Abs. 1 gelten auch für das vereinfachte Verfahren. Wird kein
-Schriftenwechsel durchgeführt, können die Ansätze nach Abs. 1 um 10 bis 30 Prozent gekürzt werden. *
-3 Wird im ordentlichen Verfahren ein doppelter Schriftenwechsel durchgeführt, findet § 3 lit. a Anwendung. *
-4 Erfordert ein Verfahren weder überdurchschnittlich noch unterdurchschnittlich
-grossen Aufwand, wird die Entschädigung innerhalb des Honorarrahmens nach dem
-Streitwert interpoliert. *
+(AnwT)
 
-* Änderungstabelle am Schluss des Erlasses
+vom 11.12.2024 (Stand 01.01.2025)
 
-1
+Erlassen vom Obergericht gestützt auf § 22 Abs. 1 des Anwaltsgesetzes (AnwG)[^1].
 
-176.31
+# 1. Allgemeines
 
-Anwaltstarif - V des Obergerichts
+###### § 1 Geltungsbereich und Gegenstand
 
-§ 3
-Zuschläge
-1 Zu diesen Ansätzen werden Zuschläge von je 10 bis 40 Prozent berechnet:
-a.
-für jede zusätzliche Verhandlung oder an deren Stelle angeordnete Schriftsätze, wenn das Hauptverfahren mehrere Verhandlungen erfordert oder wenn Beweisverfahren oder mündliche Experteninstruktionen durchgeführt werden
-müssen;
-b.
-in Rechnungsprozessen, bei Prozessen mit unverhältnismässig grossem oder
-fremdsprachigem Aktenmaterial, mit Studium fremden Rechtes, mit sehr umfangreicher Korrespondenz oder bei in anderer Weise komplizierten Verfahren;
-c.
-bei Streitverkündung oder Intervention, sofern sich der Dritte am Prozess beteiligt;
-d.
-wenn vor oder während des Prozesses zeitraubende Vergleichsverhandlungen
-geführt wurden.
-§ 4
-Personen- und familienrechtliche Prozesse
-1 In Prozessen ohne bestimmten Streitwert beträgt die Grundgebühr in der Regel
-Fr. 1'000 bis Fr. 6'000. *
-2 Sind in einem solchen Prozess geldwerte Ansprüche von gesamthaft mehr als
-Fr. 40'000 streitig, bestimmt sich die Grundgebühr nach § 2. Diese Gebühr kann bei
-periodischen Leistungen aus Familienrecht unter Berücksichtigung der wirtschaftlichen oder sozialen Verhältnisse bis auf die Hälfte reduziert werden.
-3 Sind mit einem solchen Prozess weitere geldwerte Ansprüche zu behandeln, wird
-zusätzlich zur Grundgebühr ein Zuschlag von 10 bis 80 Prozent der Gebühr gemäss
-§ 2 berechnet.
-§ 5*
-Gebühr in Strafsachen
-1 In Strafsachen beträgt die Grundgebühr für die Vertretung im Ermittlungs- und Untersuchungsverfahren bis Fr. 4'000 und für die Vertretung im Gerichtsverfahren bis
-Fr. 5'000. Für die Vertretung im Untersuchungs- und im Gerichtsverfahren macht
-die Grundgebühr bis Fr. 7'000 aus.
-2 In aussergewöhnlichen Fällen, insbesondere in Verfahren mit unverhältnismässig
-grossem oder fremdsprachigem Aktenmaterial, mit sehr umfangreicher Korrespondenz, mit aufwändiger Instruktion, mit zahlreichen Einvernahmen oder bei in anderer Weise komplizierten Verfahren, kann das Maximum überschritten werden
-§ 6*
-Zuschläge
-1 Zu den Ansätzen von § 5 werden Zuschläge von je 10 bis 40 Prozent berechnet:
-a.
-wenn ein gerichtliches Beweisverfahren stattfindet, das erheblichen Zeitaufwand verursacht;
+<sup>1</sup> Diese Verordnung regelt die Entschädigung der Rechtsanwältinnen und Rechtsanwälte gemäss dem Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)[^2] für:
 
-2
+- 1. die berufsmässige Parteivertretung in Zivil- und Strafsachen vor den Schlichtungsbehörden und Gerichten sowie den Strafverfolgungsbehörden, unter Einschluss der Rechtsvertretung im Rahmen der unentgeltlichen Rechtspflege und der amtlichen Verteidigung
+- 2. die Vertretung des Kindes im Sinn von Art. 299 der Schweizerischen Zivilprozessordnung (ZPO)[^3]
+- 3. die Beurkundung und Beglaubigung
 
-Anwaltstarif - V des Obergerichts
+<sup>2</sup> Die Entschädigung setzt sich aus dem Honorar und den Auslagen zusammen. Eine allfällige Mehrwertsteuer wird hinzugerechnet.
 
-b.
-c.
+###### § 2 Grundsätze der Bemessung
 
-176.31
+<sup>1</sup> Grundlage für die Bemessung des Honorars bilden:
 
-für jede zusätzliche Verhandlung oder an deren Stelle angeordneten Schriftsatz;
-bei aufwändigen Instruktionen, zum Beispiel in auswärtigen Anstalten oder
-unter Beizug eines Dolmetschers.
+- 1. in Zivilsachen mit bestimmtem oder bestimmbarem Streitwert: der Streitwert
+- 2. in familienrechtlichen und nicht vermögensrechtlichen Zivilsachen sowie in Strafsachen: der notwendige Zeitaufwand der Rechtsanwältin oder des Rechtsanwalts
 
-§ 7
-Rechtsmittelverfahren
-1 Für Rechtsmittelverfahren werden ein bis zwei Drittel der Grundgebühr berechnet.
-Massgebend sind Streitwert oder Bedeutung der Sache in der betreffenden Instanz. *
-2 Für allfällige Zuschläge gelten § 3 und § 6.
-3 Wird ein Anwalt erst in einer höheren Instanz zugezogen, entfällt die Reduktion
-von Abs. 1.
-§ 8
-Gebühr bei mehreren Klienten
-1 Vertritt ein Anwalt im gleichen Verfahren mehrere Klienten, kann die Gesamtgebühr entsprechend dem Mehraufwand um höchstens 20 Prozent erhöht werden.
-§ 9
-Gebühr bei frühzeitiger Erledigung
-1 Wird das Verfahren nach der Instruktion des Anwalts ohne materiellen Entscheid,
-namentlich durch Vergleich, Rückzug, Anerkennung, Gegenstandslosigkeit, Nichteinreichung der Weisung oder Einstellung, erledigt, werden in der Regel 20 bis 50
-Prozent der Grundgebühr berechnet. Erfolgt die Erledigung erst in einem fortgeschrittenen Verfahrensstadium, namentlich nach der Vorbereitung für die Hauptverhandlung oder nach Einreichung einer Rechtsschrift, beträgt die Gebühr in der Regel
-60 bis 100 Prozent.
-2 Hört die Vertretung während des Rechtsstreites auf, ist entsprechend zu verfahren.
-§ 10 *
-Summarisches Verfahren
-1 Im summarischen Verfahren beträgt die Gebühr 10 bis 50 Prozent der Gebühr gemäss § 2 bis § 4.
-2 Zu dieser Gebühr sind in Eheschutzverfahren ohne bestimmten Streitwert Zuschläge gemäss § 3 möglich.
-3 Für das Verfahren vor der zweiten Instanz gelten dieselben Gebührenansätze wie
-vor der ersten.
-§ 11
-Gebühr nach Aufwand
-1 Wo nicht ohne weiteres auf den Streitwert abgestellt oder dieser nicht leicht ermittelt werden kann, wie namentlich im summarischen Verfahren nach § 10, ist bei der
-Festlegung der Gebühr vom Aufwand und üblichen Ansätzen auszugehen.
+<sup>2</sup> Bei der Bemessung des Honorars sind auch die Bedeutung der Sache für die Parteien und die Schwierigkeit der Sache in tatsächlicher oder rechtlicher Hinsicht angemessen zu berücksichtigen.
 
-3
+###### § 3 Honoraransätze
 
-176.31
+<sup>1</sup> Bemisst sich das Honorar nach dem notwendigen Zeitaufwand, gelten folgende Stundenansätze:
 
-Anwaltstarif - V des Obergerichts
+- 1. anwaltliche Vertretung
+- 2. anwaltliche Vertretung im Rahmen der unentgeltlichen Rechtspflege
+- 3. amtliche Verteidigung
+- 4. in den Fällen von Art. 122 Abs. 2 ZPO und Art. 138 Abs. 2 der Schweizerischen Strafprozessordnung (StPO)[^4]
+- 5. anwaltliche Vertretung des Kindes im Sinn von Art. 299 und Art. 300 ZPO
+- 6. anwaltliche Vertretung des Kindes im Sinn von Art. 299 und Art. 300 ZPO, wenn mindestens einem Elternteil die unentgeltliche Rechtspflege gewährt wurde
+- 7. Vertretung durch eine Rechtspraktikantin oder einen Rechtspraktikanten
 
-§ 12
-Pauschalcharakter der Gebühr
-1 Die Gebühren umfassen alle Bemühungen mit Ausnahme jener im Vollstreckungsverfahren.
-§ 13 *
-Offizialanwalt
-1 Der Offizialanwalt in Zivilsachen wird mit 80 Prozent der ordentlichen Ansätze
-entschädigt. Die Verfahrensleitung kann bei Erteilung des Mandats bestimmen, dass
-die Entschädigung nach dem notwendigen Aufwand erfolgt; alsdann findet Abs. 2
-Anwendung.
-2 Offizialverteidiger und Offizialvertreter von Opfern und Geschädigten in Strafsachen werden nach dem notwendigen Zeitaufwand entschädigt, wobei die maximale
-Gesamtgebühr gemäss den ordentlichen Ansätzen nicht überschritten werden darf.
-Sie haben eine Schlussrechnung einzureichen, welche eine spezifizierte Aufstellung
-der mandatsbezogenen Tätigkeiten einschliesslich Barauslagen enthält. Der Honoraransatz beträgt Fr. 200 pro Stunde.
-3 Wird seitens der Strafverfolgungsbehörde auf Wunsch des Beschuldigten ein Anwalt im Sinn von Art. 159 der Strafprozessordnung1) aus der Pikettliste des Anwaltsverbands beigezogen, übernimmt der Staat die Kosten für einen Einsatz von höchstens fünf Stunden gemäss Abs. 2. *
-§ 14 *
-Auslagen
-1 Die Barauslagen, wie Porto, Telefon, Kopien und Reisespesen, sowie die Mehrwertsteuer sind zusätzlich zu vergüten.
-§ 15 *
+<sup>2</sup> Der Stundenansatz für die amtliche Verteidigung gelangt auch bei Obsiegen zur Anwendung.
 
-…
+<sup>3</sup> Bemisst sich das Honorar nach dem Streitwert, wird die Rechtsvertretung im Rahmen der unentgeltlichen Rechtspflege sowie in den Fällen von Art. 122 Abs. 2 ZPO mit 80 % der ordentlichen Ansätze entschädigt. Die Verfahrensleitung oder das Gericht können nach Anhörung der Parteien bestimmen, dass sich das Honorar nach dem notwendigen Zeitaufwand bemisst.
 
-§ 16
-Übergangsbestimmung
-1 In hängigen Verfahren gelten bis zum Abschluss eines Verfahrensabschnittes vor
-der betreffenden Instanz die bisherigen Bestimmungen.
-§ 16a * Aufwandentschädigung für Beurkundungen und Beglaubigungen
-1 Die Entschädigung für Beurkundungen und Beglaubigungen bemisst sich nach
-dem Aufwand. Diese umfasst die mit Beurkundungen und Beglaubigungen notwendigerweise verbundenen Tätigkeiten, namentlich für die Feststellung der Identität,
-das Ermitteln des Parteiwillens, die Ausfertigung der Urkunde, die Rechtsbelehrung
-und für den Beurkundungsakt. In der Entschädigung nicht enthalten ist das Honorar
-für Beratung, rechtliche und tatsächliche Abklärungen und andere Dienstleistungen.
-1)
+# 2. Verfahren in Zivilsachen
 
-4
+## 2.1. Vermögensrechtliche Zivilsachen mit bestimmtem oder bestimmbarem Streitwert
 
-SR 312.0
+###### § 4 Zusammensetzung des Honorars
 
-Anwaltstarif - V des Obergerichts
+<sup>1</sup> In vermögensrechtlichen Zivilsachen mit bestimmtem oder bestimmbarem Streitwert besteht das Honorar aus dem Grundhonorar und allfälligen Zuschlägen oder Abzügen.
 
-176.31
+###### § 5 Grundhonorar im ordentlichen und vereinfachten Verfahren
 
-Die Entschädigung beträgt für jedes Beurkundungsgeschäft je nach Zeitaufwand,
-Bedeutung und Schwierigkeit der Sache Fr. 100 bis Fr. 500.
-3 Für Beglaubigungen können je nach Aufwand Fr. 50 bis Fr. 100 gefordert werden.
-4 Diese Ansätze können bis auf höchstens das Doppelte erhöht werden, wenn die Beurkundung oder Beglaubigung in einer Fremdsprache vorzunehmen ist, oder wenn
-die Urkundsperson ausserhalb der üblichen Geschäftszeiten beansprucht wird oder
-wenn mit dem Geschäft eine besondere Verantwortung verbunden ist, wenn Urkunden und Dokumente ausländischen Rechts betroffen sind oder wenn ausserordentlicher Zeitaufwand anfällt.
-5 § 14 findet Anwendung.
-2
+<sup>1</sup> Für die Führung eines Zivilprozesses im ordentlichen und vereinfachten Verfahren vor erster oder einziger Instanz beträgt das Grundhonorar bei einem Streitwert von
 
-§ 17
-Schlussbestimmung
-1 Diese Verordnung tritt mit der Genehmigung durch den Grossen Rat in Kraft und
-ersetzt den Gebührentarif vom 7. September 1982.
+| Streitwert | Grundhonorar |
+|---|---|
+| bis Fr. 2'000 | Fr. 200 bis Fr. 1'000 |
+| Fr. 2'000 bis Fr. 5'000 | Fr. 1'000 bis Fr. 2'000 |
+| Fr. 5'000 bis Fr. 10'000 | Fr. 2'000 bis Fr. 3'000 |
+| Fr. 10'000 bis Fr. 30'000 | Fr. 3'000 bis Fr. 5'000 |
+| Fr. 30'000 bis Fr. 100'000 | Fr. 5'000 bis Fr. 10'000 |
+| Fr. 100'000 bis Fr. 500'000 | Fr. 10'000 bis Fr. 30'000 |
+| Fr. 500'000 bis Fr. 2'000'000 | Fr. 30'000 bis Fr. 60'000 |
+| über Fr. 2'000'000 | Fr. 60'000 bis 3 % des Streitwerts |
 
-5
+<sup>2</sup> Das Grundhonorar wird vorbehältlich § 2 Abs. 2 innerhalb des Honorarrahmens nach dem Streitwert interpoliert.
 
-176.31
+<sup>3</sup> Es deckt den Aufwand für einen Schriftenwechsel und eine Verhandlung.
 
-Anwaltstarif - V des Obergerichts
+<sup>4</sup> Es schliesst ein allfälliges Schlichtungsverfahren ein, vorbehältlich § 7 Abs. 1 Ziff. 1. Für ein durchgeführtes Schlichtungsverfahren ohne anschliessende Einreichung der Klagebewilligung beträgt das Grundhonorar maximal 50 % des Grundhonorars gemäss § 5 Abs. 1 und Abs. 2.
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
-Erlasstitel
-§1
-§ 2 Abs. 2
-§ 2 Abs. 3
-§ 2 Abs. 4
-§ 4 Abs. 1
-§5
-§6
-§ 7 Abs. 1
-§ 10
-§ 13
-§ 13 Abs. 3
-§ 14
-§ 15
-§ 16a
+###### § 6 Grundhonorar im summarischen Verfahren
 
-6
+<sup>1</sup> Im summarischen Verfahren beträgt das Grundhonorar 10 % bis 60 % des Grundhonorars gemäss § 5 Abs. 1 und Abs. 2.
 
-Beschluss
-09.07.1991
-24.10.2006
-24.10.2006
-23.09.2010
-23.09.2010
-23.09.2010
-23.09.2010
-24.10.2006
-24.10.2006
-24.10.2006
-23.09.2010
-23.09.2010
-12.04.2011
-22.10.2012
-24.10.2006
-22.10.2012
+<sup>2</sup> Das Grundhonorar deckt den Aufwand für einen Schriftenwechsel.
 
-Inkrafttreten
-05.11.1991
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2011
-01.01.2011
-21.05.2011
-01.01.2013
-01.01.2007
-01.01.2013
+###### § 7 Zuschläge und Abzüge
 
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
+<sup>1</sup> Zum Grundhonorar werden Zuschläge von je 10 % bis 50 % berechnet:
 
-Amtsblatt
-keine Angabe
-48/2006
-48/2006
-43/2010
-43/2010
-43/2010
-43/2010
-48/2006
-48/2006
-48/2006
-43/2010
-43/2010
-20/2011
-45/2012
-48/2006
-45/2012
+- 1. für die Teilnahme an der Schlichtungsverhandlung
+- 2. für jede zusätzliche Verhandlung, jeden zusätzlich angeordneten Schriftsatz, oder wenn Beweisverfahren oder mündliche Experteninstruktionen durchgeführt werden müssen
+- 3. bei Prozessen mit unverhältnismässig grossem oder fremdsprachigem Aktenmaterial, mit Studium fremden Rechts, mit sehr umfangreicher Korrespondenz oder bei in anderer Weise komplizierten und überdurchschnittlich aufwändigen Verfahren
+- 4. bei Streitverkündung oder Intervention, sofern sich der Dritte am Prozess beteiligt
+- 5. wenn vor oder während des Prozesses zeitintensive Vergleichsverhandlungen geführt werden
+- 6. bei Vertretung mehrerer Klienten entsprechend dem Mehraufwand
+
+<sup>2</sup> Vom Grundhonorar werden in der Regel Abzüge von insgesamt bis zu 60 % gemacht:
+
+- 1. wenn die tatsächlichen oder rechtlichen Verhältnisse besonders einfach sind
+- 2. bei Beschränkung des Verfahrens auf einzelne Streitpunkte
+- 3. im ordentlichen Verfahren, wenn keine Klageantwort eingegangen ist
+- 4. im ordentlichen Verfahren, wenn keine Hauptverhandlung durchgeführt wird
+- 5. im vereinfachten Verfahren, wenn kein Schriftenwechsel durchgeführt wird
+- 6. bei Beendigung des Verfahrens ohne Sachentscheid (Art. 241 und Art. 242 ZPO)
+- 7. wenn die Rechtsvertretung während des Verfahrens beendet wird
+
+## 2.2. Familienrechtliche und nicht vermögensrechtliche Zivilsachen
+
+###### § 8 Familienrechtliche Verfahren
+
+<sup>1</sup> In familienrechtlichen Verfahren bemisst sich das Honorar nach dem notwendigen Zeitaufwand.
+
+###### § 9 Nicht vermögensrechtliche Streitigkeiten
+
+<sup>1</sup> In nicht vermögensrechtlichen Verfahren bemisst sich das Honorar nach dem notwendigen Zeitaufwand.
+
+# 3. Verfahren in Strafsachen
+
+###### § 10 Verfahren in Strafsachen
+
+<sup>1</sup> In Strafsachen (einschliesslich Adhäsionsprozessen) bemisst sich das Honorar nach dem notwendigen Zeitaufwand.
+
+<sup>2</sup> Wird seitens der Strafverfolgungsbehörde auf Wunsch der beschuldigten Person eine Rechtsanwältin oder ein Rechtsanwalt im Sinn von Art. 159 StPO aus der Pikettliste des Anwaltsverbands beigezogen, übernimmt der Staat die Kosten für einen Einsatz von höchstens fünf Stunden. Der Stundenansatz beträgt Fr. 200.
+
+# 4. Rechtsmittelverfahren
+
+###### § 11 Vermögensrechtliche Zivilsachen mit bestimmtem oder bestimmbarem Streitwert
+
+<sup>1</sup> Im Rechtsmittelverfahren bemisst sich das Grundhonorar gemäss § 5 nach Massgabe dessen, was vor der Rechtsmittelinstanz noch im Streit liegt.
+
+<sup>2</sup> In vermögensrechtlichen Zivilsachen mit bestimmtem oder bestimmbarem Streitwert beträgt das Grundhonorar im Rechtsmittelverfahren in der Regel:
+
+- 1. im Berufungsverfahren mit einfachem Schriftenwechsel die Hälfte des Grundhonorars gemäss § 5 Abs. 1 und Abs. 2
+- 2. im Berufungsverfahren mit doppeltem Schriftenwechsel oder einer Verhandlung zwei Drittel des Grundhonorars gemäss § 5 Abs. 1 und Abs. 2
+- 3. im Beschwerdeverfahren ein Drittel bis die Hälfte des Grundhonorars gemäss § 5 Abs. 1 und Abs. 2
+
+<sup>3</sup> Wird eine Rechtsanwältin oder ein Rechtsanwalt erst vor der zweiten Instanz zugezogen, entfällt die Reduktion nach Abs. 2.
+
+<sup>4</sup> Bei Rechtsmitteln gegen erstinstanzlich im summarischen Verfahren ergangene Entscheide gelten für das Verfahren vor der zweiten Instanz dieselben Honoraransätze wie vor der ersten Instanz.
+
+<sup>5</sup> Für allfällige Zuschläge oder Abzüge gilt § 7.
+
+###### § 12 Übrige Verfahren
+
+<sup>1</sup> In allen anderen Rechtsmittelverfahren bemisst sich das Honorar nach dem notwendigen Zeitaufwand.
+
+# 5. Gemeinsame Bestimmungen
+
+###### § 13 Rechnungsstellung und Anspruch der Vertretung auf Parteientschädigung
+
+<sup>1</sup> Wo die Entschädigung nach dem notwendigen Zeitaufwand erfolgt, ist eine Schlussrechnung einzureichen, die eine spezifizierte Aufstellung der mandatsbezogenen Tätigkeiten (Zeitaufwand) enthält. Allfällige Auslagen und eine allfällige Mehrwertsteuer sind in der Rechnung separat auszuweisen.
+
+<sup>2</sup> Das Gericht kann in Zivilsachen die Parteientschädigung direkt der Rechtsanwältin oder dem Rechtsanwalt zusprechen.
+
+###### § 14 Reisezeit
+
+<sup>1</sup> Die Reisezeit wird in Verfahren, in denen sich das Honorar nach dem notwendigen Zeitaufwand berechnet, für notwendige Termine angemessen entschädigt. In den Fällen der unentgeltlichen Rechtspflege und der amtlichen Verteidigung werden pro Termin maximal zwei Stunden Reisezeit entschädigt.
+
+###### § 15 Auslagen
+
+<sup>1</sup> Notwendige Auslagen, wie namentlich Porto, Reisespesen, Kosten für Telekommunikation und Kopien werden pauschal mit 3 % des Honorars, maximal Fr. 800, entschädigt.
+
+<sup>2</sup> Ausserordentliche, notwendige Auslagen werden auf Antrag zusätzlich entschädigt, soweit sie im Einzelnen ausgewiesen sind.
+
+# 6. Entschädigung für Beurkundungen und Beglaubigungen
+
+###### § 16 Entschädigung für Beurkundungen und Beglaubigungen
+
+<sup>1</sup> Die Entschädigung für Beurkundungen und Beglaubigungen bemisst sich nach dem Aufwand. Diese umfasst die mit Beurkundungen und Beglaubigungen notwendigerweise verbundenen Tätigkeiten, namentlich für die Feststellung der Identität, das Ermitteln des Parteiwillens, die Ausfertigung der Urkunde, die Rechtsbelehrung und für den Beurkundungsakt. In der Entschädigung nicht enthalten ist das Honorar für Beratung, rechtliche und tatsächliche Abklärungen und andere Dienstleistungen.
+
+<sup>2</sup> Die Entschädigung beträgt für jedes Beurkundungsgeschäft je nach Zeitaufwand, Bedeutung und Schwierigkeit der Sache Fr. 100 bis Fr. 500.
+
+<sup>3</sup> Für Beglaubigungen können je nach Aufwand Fr. 50 bis Fr. 100 gefordert werden.
+
+<sup>4</sup> Diese Ansätze können bis auf höchstens das Doppelte erhöht werden, wenn die Beurkundung oder Beglaubigung in einer Fremdsprache vorzunehmen ist, oder wenn die Urkundsperson ausserhalb der üblichen Geschäftszeiten beansprucht wird oder wenn mit dem Geschäft eine besondere Verantwortung verbunden ist, wenn Urkunden und Dokumente ausländischen Rechts betroffen sind oder wenn ausserordentlicher Zeitaufwand anfällt.
+
+<sup>5</sup> Auslagen werden nach § 15 entschädigt.
+
+# 7. Übergangs- und Schlussbestimmungen
+
+###### § 17 Übergangsbestimmung
+
+<sup>1</sup> In hängigen Verfahren gelten die bisherigen Bestimmungen bis zum Abschluss vor der betroffenen Instanz.
+
+1/2/2025
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 11.12.2024 | 01.01.2025 | Erstfassung | 1/2/2025 |
+
+[^1]: RB 176.1
+[^2]: SR 935.61
+[^3]: SR 272
+[^4]: SR 312.0
