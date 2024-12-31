@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.2"
 title: "Règlement concernant les indemnités versées aux titulaires de fonctions publiques"
 lang: "fr"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/231068/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251407/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11709"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les indemnités versées aux titulaires de
 fonctions publiques
 
 Etat au
-1er juin 2023
+1er janvier 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -150,7 +150,7 @@ immédiat.
 5) Teneur selon A du 5 avril 2023 (FO 2023 No 14) avec effet au 1er juin 2023
 6) Introduit par A du 5 juillet 2021 (FO 2021 Nos 27 et 32) avec effet au 1er juillet 2021
 7) Teneur selon A du 5 juillet 2021 (FO 2021 N° 27) avec effet au 1 er juillet 2021
-8) Teneur selon A du 5 juillet 2021 (FO 2021 N° 27) avec effet au 1er juillet 2021
+8) Teneur selon A du 5 juillet 2021 (FO 2021 N° 27) avec effet au 1 er juillet 2021
 9) Teneur selon A du 5 juillet 2021 (FO 2021 N° 27) avec effet au 1 er juillet 2021
 10) Teneur selon A du 5 juillet 2021 (FO 2021 N° 27) avec effet au 1 er juillet 2021
 
@@ -257,12 +257,10 @@ changement effectif de lieu de travail.
 3Aucune indemnité n’est versée si le taux de l’activité concernée du titulaire est très
 
 partiel au sens de l’article 10 RSt (taux inférieur à 33%).
-Logement
+Logement de
 fonction
 
-de Art. 15b17)
-
-1L'indemnité relative à l'obligation d'habiter un logement déterminé pour les
+Art. 15b17) 1L'indemnité relative à l'obligation d'habiter un logement déterminé pour les
 besoins du service, conformément à l'article 35 du règlement général d'application de la
 loi sur le statut de la fonction publique (RSt), du 9 mars 2005, est de CHF 200.— pour
 le collaborateur ainsi que, s'ils font ménage commun avec lui, CHF 100.— pour son
@@ -299,7 +297,7 @@ b) occasionnelle
 
 16)
 
-Introduit par A du 5 juin 2019 (FO 2019 N° 23) avec effet au 1 er juillet 2019
+Introduit par A du 5 juin 2019 (FO 2019 N° 23) avec effet au 1er juillet 2019
 Introduit par A du 19 avril 2017 (FO 2017 N° 16) avec effet immédiat
 18) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 17)
@@ -318,28 +316,65 @@ l'entretien de leur équipement personnel une indemnité annuelle de l'Etat.
 2Cette indemnité est fixée selon les normes de la SUVA.
 
 CHAPITRE 3
-Service des ponts et chaussées et Centre neuchâtelois d'entretien
-des routes nationales19)
+Service des ponts et chaussées19)
 Indemnités
 spéciales
 
-Art. 1920) Sous réserve de l'approbation de la cheffe ou du chef de service,
-respectivement d'exploitation, le chef ou la cheffe du garage de l'Etat et les voyers-chefs
-ou voyères-cheffes peuvent accorder une indemnité supplémentaire de 20 francs par
-jour, mais au maximum de 200 francs par mois, à la ou au responsable d'une équipe, et
-de 20 francs par jour aux personnes affectées à des travaux acrobatiques.
+Art. 1920) 1Sous réserve de l'approbation de la cheffe ou du chef de service, la ou le
+responsable de l’atelier mécanique, l’inspectrice ou l’inspecteur de la signalisation et les
+voyères-cheffes ou voyers-chefs peuvent accorder une indemnité supplémentaire de 20
+francs par jour, mais au maximum de 200 francs par mois, à la personne responsable
+d'une équipe en l’absence du titulaire, et de 20 francs par jour aux personnes affectées
+à des travaux acrobatiques.
 2Abrogé.
+3Une indemnité de 5 francs est octroyée au personnel d’exploitation lorsque ce dernier
+
+a effectué une nuit de travail et que le ravitaillement n’est pas fourni par le service.
+4La cantonnière ou le cantonnier ayant assuré l’intégralité de ses services de piquet
+
+annuels a droit à une indemnité de 20 francs pour chaque jour de piquet supplémentaire
+effectué.
+Majoration des
+heures de travail
+
+Art. 19a21) En raison des obligations de service et sur ordre d’un-e supérieur-e
+hiérarchique, les heures travaillées par le personnel d’exploitation sont majorées comme
+suit:
+a) du lundi au vendredi, les heures travaillées de 22h à 6h sont majorées de 25%;
+b) le samedi, les heures travaillées de 6h à 22h sont majorées de 25% et les heures
+travaillées de 22h à 6h sont majorées de 50%;
+c) le dimanche et les jours fériés, les heures travaillées sont majorées de 50%.
+
+Chaussures de
+sécurité
+
+Art. 19b22) Le personnel d’exploitation reçoit pour l'acquisition et l'entretien de leurs
+chaussures de sécurité une indemnité annuelle de 250 francs.
 
 CHAPITRE 4
 Personnel enseignant des institutions pour enfants et adolescent-es
 Allocation
 mensuelle
 
-Art. 2021)
+Art. 2023)
 
 Limitation
 
-Art. 2122)
+19)
+
+Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 er novembre 2016 et A
+du 27 novembre 2024 (FO 2024 N°48) avec effet au 1 er janvier 2025
+20) Teneur selon A du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 er octobre 201, A du 31
+octobre 2016 (FO 2016 N° 44) avec effet au 1er novembre 2016 et A du 27 novembre 2024
+(FO 2024 N° 48) avec effet au 1er janvier 2025
+21) Introduit par A du 27 novembre 2024 (FO 2024 N° 48) avec effet au 1er janvier 2025
+22) Introduit par A du 27 novembre 2024 (FO 2024 N° 48) avec effet au 1er janvier 2025
+23) Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+
+5
+
+152.511.2
+Art. 2124)
 
 CHAPITRE 5
 Service pénitentiaire
@@ -347,6 +382,16 @@ Uniforme
 
 Art. 22 Le personnel en uniforme des établissements de détention a droit à une
 indemnité de 80 francs par an pour l'entretien de son uniforme.
+
+Tâches spéciales
+
+Art. 22a25) 1Une indemnité mensuelle de 80 francs est octroyée aux coaches de la
+pratique qui suivent les agentes et agents de détention en formation.
+2Une indemnité mensuelle de 80 francs est octroyée aux spécialistes « feu ».
+3Une
+
+indemnité de 50 francs par mission est octroyée aux membres du groupe de
+conduite.
 
 CHAPITRE 6
 Service des mensurations cadastrales
@@ -359,29 +404,15 @@ CHAPITRE 7
 Police cantonale
 Renvoi
 
-19)
-
-Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 er novembre 2016
-Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 er janvier 2005, A
-du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1er octobre 2011 et A du 31 octobre
-2016 (FO 2016 N° 44) avec effet au 1er novembre 2016
-21) Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-22) Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-20)
-
-5
-
-152.511.2
 Art. 24 Les indemnités spéciales versées aux membres de la police cantonale sont
-fixées par le règlement d'exécution de la loi sur la police cantonale, du 19 avril 198923).
+fixées par le règlement d'exécution de la loi sur la police cantonale, du 19 avril 1989 26).
 
-CHAPITRE 7BIS24)
+CHAPITRE 7BIS27)
 Office et musée d’archéologie
-Indemnité
+Indemnité de
 départ
 
-de Art. 24a25) En cas de licenciement inhérent à une suppression de poste, les membres
-
+Art. 24a28) En cas de licenciement inhérent à une suppression de poste, les membres
 du personnel de l’office et musée d’archéologie engagés sous contrat de droit privé sont
 mis au bénéfice d’une indemnité de départ égale à un mois de traitement par tranche de
 cinq années de service ininterrompu.
@@ -390,7 +421,7 @@ CHAPITRE 8
 Dispositions finales
 Abrogation du droit Art. 25 Le règlement transitoire concernant les indemnités versées aux titulaires de
 antérieur
-fonctions publiques, du 18 décembre 199626), est abrogé.
+fonctions publiques, du 18 décembre 199629), est abrogé.
 Entrée en vigueur
 
 Art. 26
@@ -402,12 +433,14 @@ Art. 26
 sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-23)
-
-RSN 561.10
-Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
-25) Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
-26) FO 1996 N° 97
 24)
+
+Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+Introduit par A du 20 janvier 2025 (FO 2025 N° 4) avec effet au 1er janvier 2025
+26) RSN 561.10
+27) Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+28) Introduit par A du 24 septembre 2008 (FO 2008 N° 45)
+29) FO 1996 N° 97
+25)
 
 6
