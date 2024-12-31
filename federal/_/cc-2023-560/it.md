@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2023/560"
 title: "Ordinanza del 22 settembre 2023 sull’aviazione militare (OAMil)"
 short: "OAMil"
 lang: "it"
-version: "2023-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/560/20231101/it/xml/fedlex-data-admin-ch-eli-cc-2023-560-20231101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/560/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2023-560-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sull’aviazione militare
 
 (OAMil)
 
-del 22 settembre 2023 (Stato 1° novembre 2023)
+del 22 settembre 2023 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -91,7 +91,7 @@ Coordinano in particolare:
 
 <sup>3</sup> Gli alianti da pendio, i paracadute e gli aeromobili senza occupanti di peso inferiore a 25 kg non sono registrati nella matricola degli aeromobili militari.
 
-###### Art. 9a 15[^2]
+###### Art. 9 a 15[^2]
 
 ###### Art. 16 Esigenze di navigabilità
 
@@ -165,7 +165,7 @@ Il personale dell’aviazione militare comprende le categorie seguenti:
 - c. controllori del traffico aereo;
 - d. altro personale aeronautico.
 
-###### Art. 23a 28[^5]
+###### Art. 23 a 28[^5]
 
 # Sezione 4: Servizio di volo
 
@@ -302,9 +302,9 @@ La MAA istituisce un sistema di segnalazione di eventi per i quali non è previs
 
 # Sezione 7: Inchieste sulla sicurezza in caso di eventi imprevisti
 
-###### Art. 40 Scopo e oggetto dell’inchiesta sulla sicurezza
+###### Art. 40[^10] Scopo e oggetto dell’inchiesta sulla sicurezza
 
-Per ogni infortunio e incidente grave nel settore dell’aviazione militare è aperta un’inchiesta sulla sicurezza. Questa comprende le circostanze tecniche, operative, umane, organizzative e sistemiche che hanno portato all’infortunio o all’incidente grave.
+Per ogni infortunio e incidente grave nel settore dell’aviazione militare è aperta un’inchiesta sulla sicurezza. Questa serve a prevenire ulteriori eventi imprevisti e comprende le circostanze tecniche, operative, umane, organizzative e sistemiche che hanno portato all’infortunio o all’incidente grave.
 
 ###### Art. 41 Organo responsabile
 
@@ -312,7 +312,7 @@ Il *Defense Aviation Safety Investigation Board* (DASIB) è l’organo responsab
 
 ###### Art. 42 Coordinamento con altre autorità
 
-<sup>1</sup> L’inchiesta è svolta indipendentemente da un procedimento delle autorità penali militari o civili oppure da un procedimento amministrativo.
+<sup>1</sup> L’inchiesta sulla sicurezza è svolta indipendentemente da un procedimento delle autorità penali militari o civili oppure da un procedimento amministrativo.[^11]
 
 <sup>2</sup> Il DASIB e le autorità di perseguimento penale nonché le autorità amministrative coordinano le loro attività.
 
@@ -326,30 +326,34 @@ Le informazioni fornite da una persona nell’ambito di un’inchiesta sulla sic
 
 Il DASIB ha i seguenti compiti:
 
-- a. svolge inchieste concernenti infortuni e incidenti gravi nell’aviazione militare;
-- b. può esaminare altri eventi imprevisti se vi è motivo di presumere che l’inchiesta può fornire informazioni importanti per la prevenzione di ulteriori eventi imprevisti;
+- a.[^12] svolge inchieste concernenti infortuni e incidenti gravi in cui sono rimasti coinvolti aeromobili militari, a condizione che l’inchiesta sulla sicurezza serva a prevenire ulteriori eventi imprevisti;
+- b.[^13] può esaminare altri eventi imprevisti se vi è motivo di presumere che l’inchiesta sulla sicurezza può fornire informazioni importanti per la prevenzione di ulteriori eventi imprevisti;
 - c. definisce gli obiettivi e i punti centrali delle sue attività;
 - d. assicura un sistema di garanzia della qualità efficace.
 
-###### Art. 45 Operazioni d’inchiesta
+###### Art. 45[^14] Operazioni d’inchiesta
 
-<sup>1</sup> Il DASIB procede a tutte le operazioni d’inchiesta necessarie. Può rinunciarvi se comportano costi eccessivi rispetto ai risultati attesi.
+<sup>1</sup> Il DASIB avvia un’inchiesta preliminare. Attraverso l’inchiesta preliminare si chiarisce se un’inchiesta sulla sicurezza può servire a prevenire ulteriori eventi imprevisti.
 
-<sup>2</sup> Può incaricare periti esterni della trattazione di questioni tecniche particolari.
+<sup>2</sup> Se viene aperta un’inchiesta sulla sicurezza, il DASIB procede a tutte le operazioni d’inchiesta necessarie. Può rinunciarvi se comportano costi eccessivi rispetto ai risultati attesi.
 
-<sup>3</sup> Può esigere dalle imprese coinvolte o dagli organi della sicurezza aerea registrazioni elettroniche in una forma leggibile senza particolari difficoltà tecniche.
+<sup>3</sup> Può incaricare periti esterni della trattazione di questioni tecniche particolari.
 
-<sup>4</sup> Può chiudere un’inchiesta, se dalle prime operazioni d’inchiesta risulta che il suo proseguimento non apporterebbe elementi utili.
+<sup>4</sup> Può esigere dalle imprese coinvolte o dagli organi della sicurezza aerea registrazioni elettroniche in una forma leggibile senza particolari difficoltà tecniche.
 
-###### Art. 46 Rapporto d’inchiesta
+<sup>5</sup> Se nel corso dell’inchiesta sulla sicurezza il DASIB constata che tale inchiesta non permette di prevenire ulteriori eventi imprevisti, la sospende. Definisce le ragioni di tale decisione e le rende pubbliche.
 
-<sup>1</sup> Il DASIB riassume i risultati dell’inchiesta in un rapporto finale. Se sono state riscontrate lacune nella sicurezza il rapporto finale contiene le corrispondenti raccomandazioni di sicurezza.
+###### Art. 46[^15] Rapporto d’inchiesta
 
-<sup>2</sup> Può concludere inchieste secondo l’articolo 45 capoverso 4 con un rapporto sommario, che fornisce informazioni sulla dinamica dell’evento imprevisto, su eventuali ulteriori accertamenti e conclusioni.
+<sup>1</sup> Se viene aperta un’inchiesta sulla sicurezza, il DASIB stende un rapporto preliminare.
+
+<sup>2</sup> Prima della chiusura dell’inchiesta sulla sicurezza il DASIB può comunicare ai servizi responsabili della vigilanza e alle persone direttamente interessate i risultati dell’inchiesta che sono rilevanti ai fini della prevenzione di eventi imprevisti e che potrebbero richiedere misure immediate.
+
+<sup>3</sup> Dopo la chiusura dell’inchiesta sulla sicurezza il DASIB riassume in un rapporto finale i risultati ottenuti. Se sono stati riscontrati deficit di sicurezza, il rapporto finale contiene le corrispondenti raccomandazioni di sicurezza. Nel rapporto finale il DASIB può rivolgere avvisi di sicurezza alle imprese e alle organizzazioni interessate.
 
 ###### Art. 47 Misure coercitive
 
-Il DASIB può disporre le misure secondo gli articoli 31–34 e 36 dell’ordinanza del 17 dicembre 2014[^10] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.
+Il DASIB può disporre le misure secondo gli articoli 31–34 e 36 dell’ordinanza del 17 dicembre 2014[^16] concernente le inchieste sulla sicurezza in caso di eventi imprevisti nei trasporti.
 
 # Sezione 8: Disposizioni finali
 
@@ -375,7 +379,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^11]
+…[^17]
 
 [^1]: RS 748.0
 [^2]: Non ancora in vigore (art. 50 cpv. 2).
@@ -386,5 +390,11 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^7]: RS 748.131.1
 [^8]: Non ancora in vigore (art. 50 cpv. 2).
 [^9]: European Defence Agency: European Military Airworthiness Document (EMAD) on the use of EASA’s General Acceptable Means of Compliance for Airworthiness of Products Parts and Appliances (AMC 20) in the Military Environment. (EMAD 20, edizione 2.0 del 28.01.2022).
-[^10]: RS 742.161
-[^11]: Le mod. possono esere consultate alla RU 2023 560.
+[^10]: Nuovo testo giusta l’all. n. 2 dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^11]: Nuovo testo giusta l’all. n. 2 dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^12]: Nuovo testo giusta l’all. n. 2 dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^13]: Nuovo testo giusta l’all. n. 2 dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^14]: Nuovo testo giusta l’all. n. 2 dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^15]: Nuovo testo giusta l’all. n. 2 dell’O del 13 set. 2024, in vigore il 1° gen. 2025 (RU 2024 511).
+[^16]: RS 742.161
+[^17]: Le mod. possono esere consultate alla RU 2023 560.
