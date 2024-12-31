@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Verfassung der Republik und des Kantons Jura, vom 20. März 1977"
 lang: "de"
-version: "2023-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20230618/de/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20230618-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20250101-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ format: "akn"
 
 Verfassung <br>der Republik und des Kantons Jura
 
-vom 20. März 1977 (Stand am 18. Juni 2023)[^2]
+vom 20. März 1977 (Stand am 1. Januar 2025)[^2]
 
 Das jurassische Volk
 
@@ -860,7 +860,7 @@ Das Gesetz regelt die Einzelheiten der Wahl der richterlichen Behörden, ihrer O
 
 ###### Art. 109 Anzahl und Grenzen
 
-<sup>1</sup> Das Kantonsgebiet ist in drei Bezirke eingeteilt: Delsberg, Freiberge, Pruntrut.
+<sup>1</sup> Das Kantonsgebiet ist in vier Bezirke eingeteilt: Delsberg, Freiberge, Pruntrut, Moutier.[^34]
 
 <sup>2</sup> Die Grenzen der Bezirke werden durch das Gesetz festgelegt.
 
@@ -982,7 +982,7 @@ Die Steuerpflichtigen beteiligen sich solidarisch, entsprechend ihrer wirtschaft
 
 <sup>5</sup> Der Staat organisiert die Kontrolle der Kantons- und der Gemeindefinanzen.
 
-###### Art. 123a[^34] Schuldenbremse
+###### Art. 123a[^35] Schuldenbremse
 
 <sup>1</sup> Das Staatsbudget muss einen Selbstfinanzierungsgrad von 80 % oder höher aufweisen.
 
@@ -1068,7 +1068,7 @@ Das Bergregal und das Salzregal sind dem Staat vorbehalten.
 
 <sup>2</sup> Der Staat und die Gemeinden wirken durch ihre Verwaltung bei der Erhebung der Kirchensteuern mit.
 
-<sup>3</sup> Entscheide der anerkannten Kirchen oder deren Kirchgemeinden in Steuersachen unterliegen der Beschwerde gemäss dem anwendbaren Recht.[^35]
+<sup>3</sup> Entscheide der anerkannten Kirchen oder deren Kirchgemeinden in Steuersachen unterliegen der Beschwerde gemäss dem anwendbaren Recht.[^36]
 
 <sup>4</sup> Das Gesetz bestimmt, in welchen Fällen der Staat den Kirchen Beiträge leistet.
 
@@ -1096,11 +1096,9 @@ Das Bergregal und das Salzregal sind dem Staat vorbehalten.
 
 <sup>3</sup> Wird der Verfassungszusatz abgelehnt, so unterbreitet das Parlament dem Volk innert eines Jahres einen neuen Entwurf.
 
-###### Art. 138[^36]
+###### Art. 138[^37]
 
-###### Art. 139[^37] Verfahren zur Schaffung eines neuen Kantons
-
-Die Regierung ist ermächtigt, unter Beachtung des Bundesrechts und des Rechts der betroffenen Kantone ein Verfahren zur Schaffung eines neuen Kantons einzuleiten, der das Gebiet des Berner Jura und dasjenige des Kantons Jura umfasst.
+###### Art. 139[^38]
 
 # Schluss- und Übergangsbestimmungen
 
@@ -1134,7 +1132,7 @@ Die jurassische Verfassung ersetzt für das Gebiet der Republik und des Kantons 
 
 ###### Art. 6
 
-<sup>1</sup> …[^38]
+<sup>1</sup> …[^39]
 
 <sup>2</sup> Das Parlament konstituiert sich am dritten Montag nach seiner Wahl, die Regierung am darauffolgenden Tag.
 
@@ -1146,7 +1144,7 @@ Die Ständeräte werden für die Zeit bis zum Ende der Legislaturperiode des Nat
 
 ###### Art. 8
 
-In Abweichung von Artikel 62 Absatz 4[^39] der Verfassung darf kein Regierungsmitglied in den acht Jahren nach der Wahl der ersten Regierung Mitglied der Bundesversammlung sein.
+In Abweichung von Artikel 62 Absatz 4[^40] der Verfassung darf kein Regierungsmitglied in den acht Jahren nach der Wahl der ersten Regierung Mitglied der Bundesversammlung sein.
 
 ###### Art. 9
 
@@ -1160,9 +1158,9 @@ In Abweichung von Artikel 62 Absatz 4[^39] der Verfassung darf kein Regierungsmi
 
 <sup>2</sup> Das Büro des Verfassungsrates beziehungsweise die Regierung kann mit dem Kanton Bern vereinbaren, dass bestimmte hängige Geschäfte von den Berner Behörden erledigt werden, sofern die betroffenen Personen damit einverstanden sind.
 
-###### Art. 11[^40]
+###### Art. 11[^41]
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieser Änderung[^41].
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieser Änderung[^42].
 
 <sup>2</sup> Durch Gesetz kann eine Übergangsfrist für die Einführung der neuen Gerichtsorganisation vorgesehen werden.
 
@@ -1170,17 +1168,17 @@ In Abweichung von Artikel 62 Absatz 4[^39] der Verfassung darf kein Regierungsmi
 
 <sup>4</sup> Der Regierungsrat kann bis zum Inkrafttreten der Änderung des Gesetzes über die Gerichtsorganisation die notwendigen Bestimmungen auf dem Verordnungsweg erlassen.
 
-###### Art. 12[^42]
+###### Art. 12[^43]
 
-Die Regierung bestimmt das Inkrafttreten dieser Änderung[^43].
+Die Regierung bestimmt das Inkrafttreten dieser Änderung[^44].
 
-###### Art. 13[^44]
+###### Art. 13[^45]
 
-Die Regierung bestimmt das Inkrafttreten dieser Änderung[^45].
+Die Regierung bestimmt das Inkrafttreten dieser Änderung[^46].
 
-###### Art. 14[^46]
+###### Art. 14[^47]
 
-<sup>1</sup> Die Regierung bestimmt das Inkrafttreten dieser Änderung[^47].
+<sup>1</sup> Die Regierung bestimmt das Inkrafttreten dieser Änderung[^48].
 
 <sup>2</sup> Die Abgeordneten, die Mitglieder der Regierung, die Richterinnen und Richter, die Staatsanwältinnen und Staatsanwälte und die Mitglieder der Bezirks- und der Gemeindebehörden, die vor dem Inkrafttreten dieser Änderung gewählt worden sind, bleiben dies bis zum Ende ihrer vierjährigen Wahlperiode.
 
@@ -1622,7 +1620,6 @@ Kanton
 
 - – kantonale Schlichtungs- und Schiedsstelle 21
 - – Kantonsbürgerrecht 16
-- – neue Kanton 139
 - – souveräner Kanton der Schweizerischen Eidgenossenschaft 1<sup>2</sup>
 - – Stimm- und Wahlberechtigte in kantonalen Angelegenheiten 70<sup>1</sup>
 
@@ -2262,48 +2259,49 @@ Zusammenarbeit
 
 [^1]: Der Text in der französischen Originalsprache findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 [^2]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleitungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
-[^3]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 8, 2011 8041).
+[^3]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 8; 2011 8041).
 [^4]: SR 0.101
-[^5]: Zweiter Abs. angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 8, 2011 8041).
-[^6]: Aufgehoben in der Volksabstimmung vom 30. Nov. 2008, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+[^5]: Zweiter Abs. angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 8; 2011 8041).
+[^6]: Aufgehoben in der Volksabstimmung vom 30. Nov. 2008, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5, 5961).
 [^7]: Angenommen in der Volksabstimmung vom 28. Nov. 1993, in Kraft seit 28. Nov. 1993. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 8, I 1301).
-[^8]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
+[^8]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7, 2891).
 [^9]: Angenommen in der Volksabstimmung vom 28. Nov. 1993, in Kraft seit 28. Nov. 1993. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 8, I 1301).
-[^10]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 8, 2011 8041).
-[^11]: Angenommen in der Volksabstimmung vom 5. April 1987, in Kraft seit 5. April 1987. Gewährleistungsbeschluss vom 9. März 1988 (BBl 1988 I 1448 Art. 1 Ziff. 5 249).
-[^12]: Aufgehoben in der Volksabstimmung vom 5. April 1987, mit Wirkung seit 5. April 1987. Gewährleistungsbeschluss vom 9. März 1988 (BBl 1988 I 1448 Art. 1 Ziff. 5 249).
-[^13]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
-[^14]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
+[^10]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 8; 2011 8041).
+[^11]: Angenommen in der Volksabstimmung vom 5. April 1987, in Kraft seit 5. April 1987. Gewährleistungsbeschluss vom 9. März 1988 (BBl 1988 I 1448 Art. 1 Ziff. 5, 249).
+[^12]: Aufgehoben in der Volksabstimmung vom 5. April 1987, mit Wirkung seit 5. April 1987. Gewährleistungsbeschluss vom 9. März 1988 (BBl 1988 I 1448 Art. 1 Ziff. 5, 249).
+[^13]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5; 2010 7945).
+[^14]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5; 2010 7945).
 [^15]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 18. Juni 2023. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 4, 1245).
-[^16]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^17]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^18]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^19]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^20]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 5. Juni 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 5 1499).
-[^21]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
-[^22]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
-[^23]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
-[^24]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
-[^25]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 5. Juni 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 5 1499).
-[^26]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^27]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-[^28]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-[^29]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-[^30]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-[^31]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-[^32]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^33]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^34]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
-[^35]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-[^36]: Art. 138 hat die Gewährleistung des Bundes nicht erhalten.
-[^37]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 24. Nov. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 10, 2014 9091).
-[^38]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
-[^39]: Es handelt sich um Art. 62 Abs. 4 in der Fassung vom 20. März 1977.
-[^40]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^41]: Es handelt sich um die Änderungen der Art. 69, 70, 74, 102 und 108 (Reform der Gerichtsorganisation), in Kraft seit 1. Jan. 2001.
-[^42]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss der BVers vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
-[^43]: Es handelt sich um die Änderung des Art. 26 Abs. 2 (Übertragung der Gesundheitskosten auf den Kanton), in Kraft seit 1. Jan. 2005.
-[^44]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
-[^45]: Es handelt sich um: die Änderungen der Art. 75 Abs. 1 und 3 sowie 76 Abs. 1 und 4 (Einführung der Volksinitiative in der Form des ausgearbeiteten Entwurfs), in Kraft seit 1. Sept. 2006; die Aufhebung von Art. 10 und die Änderungen der Art. 102 Abs. 1, 103, 104 Abs. 1, 106, 107 und 134 Abs. 3 (Umsetzung der neuen Straf- und der neuen Zivilprozessordnung des Bundes), in Kraft seit 1. Jan. 2011; die Änderung des Art. 77 Bst. g und des Art. 123a (Einführung einer Schuldenbremse), in Kraft seit 1. Jan. 2011.
-[^46]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
-[^47]: Es handelt sich um die Änderungen der Art. 65 Abs. 1, 66 Abs. 2 und die Aufhebung von Art. 6 Abs. 1 der Schluss- und Übergangsbestimmungen (Änderung der Dauer der Legislaturperioden und Wiederwahl der Regierungsmitglieder), in Kraft seit 1. Juli 2010.
+[^16]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
+[^17]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
+[^18]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
+[^19]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
+[^20]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 5. Juni 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 5, 1499).
+[^21]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7, 2891).
+[^22]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7, 2891).
+[^23]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7, 2891).
+[^24]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5; 2010 4901).
+[^25]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 5. Juni 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 5, 1499).
+[^26]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
+[^27]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5, 5961).
+[^28]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5, 5961).
+[^29]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5, 5961).
+[^30]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5, 5961).
+[^31]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5, 5961).
+[^32]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
+[^33]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
+[^34]: Angenommen in der Volksabstimmung vom 24. Nov. 2024, in Kraft seit 1. Jan. 2025. Gewährleistungsbeschluss vom 16. Juni 2026 (BBl 2026 1668 Art. 5, 771).
+[^35]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5; 2010 4901).
+[^36]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5, 5961).
+[^37]: Art. 138 hat die Gewährleistung des Bundes nicht erhalten.
+[^38]: Aufgehoben in der Volksabstimmung vom 22. Sept. 2024, mit Wirkung seit 1. Jan. 2025. Gewährleistungsbeschluss vom 10. März 2025 (BBl 2025 942 Art. 1; 2024 3173).
+[^39]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5; 2010 7945).
+[^40]: Es handelt sich um Art. 62 Abs. 4 in der Fassung vom 20. März 1977.
+[^41]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9, 1107).
+[^42]: Es handelt sich um die Änderungen der Art. 69, 70, 74, 102 und 108 (Reform der Gerichtsorganisation), in Kraft seit 1. Jan. 2001.
+[^43]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss der BVers vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7, 2891).
+[^44]: Es handelt sich um die Änderung des Art. 26 Abs. 2 (Übertragung der Gesundheitskosten auf den Kanton), in Kraft seit 1. Jan. 2005.
+[^45]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5; 2010 4901).
+[^46]: Es handelt sich um die Änderung des Art. 77 Bst. g und des Art. 123a (Einführung einer Schuldenbremse), in Kraft seit 1. Jan. 2011.
+[^47]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5; 2010 7945).
+[^48]: Es handelt sich um die Änderungen der Art. 65 Abs. 1, 66 Abs. 2 und die Aufhebung von Art. 6 Abs. 1 der Schluss- und Übergangsbestimmungen (Änderung der Dauer der Legislaturperioden und Wiederwahl der Regierungsmitglieder), in Kraft seit 1. Juli 2010.
