@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2024-04-01"
-source: "https://www.lexfind.ch/tolv/238782/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17040"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 143.11
 
 Personalverordnung
-vom 13. Dezember 2011 (Stand 1. April 2024)
+vom 13. Dezember 2011 (Stand 1. Januar 2025)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -33,11 +33,11 @@ Dieser Erlass gilt für die Mitarbeiterinnen und Mitarbeiter nach Art. 2 des Per
 Personalgesetzes3 gelten auch die interkantonalen und interstaatlichen selbständigen öffentlich-rechtlichen Anstalten nach Anhang 4 dieses Erlasses.*
 1
 
-Die Mitarbeiterinnen und Mitarbeiter der Spitalverbunde und der Psychiatrieverbunde sowie des Zentrums für Labormedizin sind mit Ausnahme der Mitarbeiterinnen und Mitarbeiter, die eine höhere leitende Tätigkeit ausüben4, der eidgenössischen Arbeitsgesetzgebung5 unterstellt.*
+Die Mitarbeiterinnen und Mitarbeiter des Spitalverbundes und des Psychiatrieverbundes sowie des Zentrums für Labormedizin sind mit Ausnahme der Mitarbeiterinnen und Mitarbeiter, die eine höhere leitende Tätigkeit ausüben 4, der eidgenössischen Arbeitsgesetzgebung5 unterstellt.*
 2
 
-Soweit dieser Erlass für die Mitarbeiterinnen und Mitarbeiter der Spitalverbunde
-und der Psychiatrieverbunde sowie des Zentrums für Labormedizin günstigere Regelungen enthält, gehen diese den Bestimmungen der eidgenössischen Arbeitsgesetzgebung vor.*
+Soweit dieser Erlass für die Mitarbeiterinnen und Mitarbeiter des Spitalverbundes und des Psychiatrieverbundes sowie des Zentrums für Labormedizin günstigere Regelungen enthält, gehen diese den Bestimmungen der eidgenössischen
+Arbeitsgesetzgebung vor.*
 3
 
 1
@@ -471,13 +471,13 @@ abis)* die Betriebsleiterinnen und Betriebsleiter Spezialkulturen im Landwirtsch
 b)* das übrige Landwirtschaftspersonal 48 Stunden;
 c)* Assistenzärztinnen und Assistenzärzte 48 Stunden;
 d)* Oberärztinnen und Oberärzte:
-1. in den Spitalverbunden und im Zentrum für Labormedizin 48 Stunden;
+1.* im Spitalverbund und im Zentrum für Labormedizin 48 Stunden;
 2
 
 8
 
 143.11
-2.* in den Psychiatrieverbunden 46 Stunden;
+2.* im Psychiatrieverbund 46 Stunden;
 e)* Wildhüterinnen und Wildhüter 45 Stunden.
 Für Kaderärztinnen und Kaderärzte richtet sich die durchschnittliche wöchentliche Arbeitszeit nach den dienstlichen Erfordernissen. Sie beträgt in der Regel 55
 Stunden.*
@@ -1494,9 +1494,9 @@ Abs. 3 und 4 dieser Bestimmung.
 
 Art. 78e*
 
-Besondere Bestimmungen für die Spitalverbunde, den Psychiatrieverbund und das Zentrum für Labormedizin
+Besondere Bestimmungen für den Spitalverbund, den Psychiatrieverbund und das Zentrum für Labormedizin
 a) Kaderärztinnen und Kaderärzte
-1. Grundsatz
+1. Grundsatz*
 
 Kaderärztinnen und Kaderärzte sind:
 a) Chefärztinnen und Chefärzte;
@@ -1577,8 +1577,9 @@ Art. 78k*
 7. Obergrenzen
 
 Der Lohn einer Kaderärztin oder eines Kaderarztes beträgt höchstens:
-a) Fr. 700'000.– im Spitalverbund Kantonsspital St.Gallen;
-b) Fr. 500'000.– in den übrigen Spitalverbunden und im Zentrum für Labormedizin;
+a)* Fr. 700'000.– am Standort St.Gallen des Spitalverbundes;
+b)* Fr. 500'000.– an den übrigen Standorten des Spitalverbundes und im Zentrum
+für Labormedizin;
 1
 
 27
@@ -1603,26 +1604,28 @@ Art. 78l*
 
 b) Vorsitzende der Geschäftsleitungen
 
-Die Vorsitzenden der Geschäftsleitungen der Spitalverbunde, des Psychiatrieverbundes und des Zentrums für Labormedizin erhalten einen marktüblichen Lohn
-innerhalb des massgebenden Lohnbands nach Anhang 5 dieses Erlasses. Eine bisherige Tätigkeit als Kaderärztin oder Kaderarzt wird bei der Lohnbemessung berücksichtigt.
+Die Vorsitzenden der Geschäftsleitungen des Spitalverbundes, des Psychiatrieverbundes und des Zentrums für Labormedizin erhalten einen marktüblichen
+Lohn innerhalb des massgebenden Lohnbands nach Anhang 5 dieses Erlasses.
+Eine bisherige Tätigkeit als Kaderärztin oder Kaderarzt wird bei der Lohnbemessung berücksichtigt.*
 1
 
 2
 
 Es gelten die Obergrenzen nach Art. 78k dieses Erlasses.
 
-Für die Vorsitzenden der Geschäftsleitungen der Spitalverbunde, des Psychiatrieverbundes und des Zentrums für Labormedizin werden Art. 73b und 75 dieses Erlasses nicht angewendet. Im Übrigen werden Art. 73a bis Art. 78 dieses Erlasses
-sachgemäss angewendet, unter Berücksichtigung der besonderen Anforderungen
-der betreffenden Arbeitsverhältnisse.
+Für die Vorsitzenden der Geschäftsleitungen des Spitalverbundes, des
+Psychiatrieverbundes und des Zentrums für Labormedizin werden Art. 73b und
+75 dieses Erlasses nicht angewendet. Im Übrigen werden Art. 73a bis Art. 78 dieses
+Erlasses sachgemäss angewendet, unter Berücksichtigung der besonderen Anforderungen der betreffenden Arbeitsverhältnisse.*
 3
 
 Art. 78m*
 
 c) weitere Mitglieder der Geschäftsleitungen mit Kaderarztfunktion
 
-Für weitere Mitglieder der Geschäftsleitungen der Spitalverbunde, des
+Für weitere Mitglieder der Geschäftsleitungen des Spitalverbundes, des
 Psychiatrieverbundes und des Zentrums für Labormedizin, die als Kaderärztinnen
-oder Kaderärzte tätig sind, richtet sich der Lohn nach Art. 78e ff. dieses Erlasses.
+oder Kaderärzte tätig sind, richtet sich der Lohn nach Art. 78e ff. dieses Erlasses.*
 1
 
 Unter Berücksichtigung der Obergrenzen nach Art. 78k dieses Erlasses kann die
@@ -1634,14 +1637,14 @@ Art. 78n*
 
 d) weitere Mitglieder der Geschäftsleitungen ohne Kaderarztfunktion
 
-Für weitere Mitglieder der Geschäftsleitungen der Spitalverbunde, des
+Für weitere Mitglieder der Geschäftsleitungen des Spitalverbundes, des
 Psychiatrieverbundes und des Zentrums für Labormedizin, die nicht als Kaderärztinnen oder Kaderärzte tätig sind, richtet sich der Lohn nach der Referenzfunktion
-«Mitglied Geschäftsleitung» nach Anhang 1 dieses Erlasses.
+«Mitglied Geschäftsleitung» nach Anhang 1 dieses Erlasses.*
 1
 
-Für Mitglieder der Geschäftsleitung des Kantonsspitals St.Gallen kann die
-Arbeitgeberin oder der Arbeitgeber zusätzlich eine Marktzulage von höchstens 55
-Prozent des Jahreslohns ausrichten.
+Für Mitglieder der Geschäftsleitung des Spitalverbundes kann die Arbeitgeberin
+oder der Arbeitgeber zusätzlich eine Marktzulage von höchstens 55 Prozent des
+Jahreslohns ausrichten.*
 2
 
 27
@@ -3277,6 +3280,8 @@ Bestimmung
 Erlass
 Art. 1, Abs. 1
 Art. 1, Abs. 2
+Art. 1, Abs. 2
+Art. 1, Abs. 3
 Art. 1, Abs. 3
 Art. 2, Abs. 1, a1)
 Art. 2, Abs. 1, a1)
@@ -3302,21 +3307,21 @@ Art. 27, Abs. 2, abis)
 Art. 27, Abs. 2, b)
 Art. 27, Abs. 2, c)
 Art. 27, Abs. 2, d)
+Art. 27, Abs. 2, d), 1.
+Art. 27, Abs. 2, d), 2.
 Art. 27, Abs. 2, d), 2.
 Art. 27, Abs. 2, e)
 Art. 27, Abs. 3
 Art. 30, Abs. 1
 Art. 31
-Art. 31a
-Art. 34
-Art. 35, Abs. 1
-Art. 35, Abs. 2
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3342,20 +3347,20 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
 47–32
 2022-033
 2014-046
+2024-044
 2014-046
+2024-044
 2014-059
 2014-059
 2017-055
@@ -3365,7 +3370,9 @@ Erlassdatum
 13.12.2011
 24.05.2022
 28.01.2014
+19.11.2024
 28.01.2014
+19.11.2024
 07.10.2014
 07.10.2014
 04.07.2017
@@ -3375,7 +3382,9 @@ Vollzugsbeginn
 01.01.2013
 01.09.2020
 01.01.2014
+01.01.2025
 01.01.2014
+01.01.2025
 01.01.2014
 01.01.2015
 01.01.2019
@@ -3438,15 +3447,13 @@ Vollzugsbeginn
 2023-040
 2014-046
 2014-046
+2024-044
 2018-050
+2024-044
 2018-050
 2023-032
 2023-040
 2014-059
-2018-050
-2018-050
-2018-050
-2018-050
 
 07.10.2014
 24.05.2022
@@ -3454,15 +3461,13 @@ Vollzugsbeginn
 30.05.2023
 28.01.2014
 28.01.2014
+19.11.2024
 14.08.2018
+19.11.2024
 14.08.2018
 02.05.2023
 30.05.2023
 07.10.2014
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
 
 01.01.2015
 01.07.2022
@@ -3470,20 +3475,22 @@ Vollzugsbeginn
 01.07.2023
 01.01.2014
 01.01.2014
+01.01.2025
 01.01.2019
+01.01.2025
 01.01.2019
 01.01.2024
 01.07.2023
 01.01.2015
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 
 55
 
 143.11
 Bestimmung
+Art. 31a
+Art. 34
+Art. 35, Abs. 1
+Art. 35, Abs. 2
 Art. 37, Abs. 1
 Art. 41
 Art. 41, Abs. 1
@@ -3523,14 +3530,14 @@ Art. 65, Abs. 1
 Art. 66, Abs. 1
 Art. 66, Abs. 1, a)
 Art. 66, Abs. 1, b)
-Art. 66, Abs. 1, c)
-Art. 66, Abs. 1, c)
-Art. 66, Abs. 1, d)
-Art. 66, Abs. 1, e), 4.
 
 56
 
 Änderungstyp
+eingefügt
+aufgehoben
+geändert
+geändert
 geändert
 Artikeltitel geändert
 geändert
@@ -3570,19 +3577,29 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-eingefügt
 
 nGS-Fundstelle
 2018-050
 2018-050
+2018-050
+2018-050
+2018-050
+2018-050
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+
+Vollzugsbeginn
 01.01.2019
-14.08.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2019
 
 2018-050
@@ -3622,10 +3639,6 @@ Erlassdatum Vollzugsbeginn
 2020-109
 2022-033
 2022-033
-2018-050
-2020-109
-2021-064
-2014-059
 
 14.08.2018
 24.05.2022
@@ -3664,10 +3677,6 @@ Erlassdatum Vollzugsbeginn
 15.12.2020
 24.05.2022
 24.05.2022
-14.08.2018
-15.12.2020
-22.06.2021
-07.10.2014
 
 01.01.2019
 01.07.2022
@@ -3706,13 +3715,13 @@ Erlassdatum Vollzugsbeginn
 01.01.2021
 01.07.2022
 01.07.2022
-01.01.2019
-01.01.2021
-01.08.2021
-01.01.2015
 
 143.11
 Bestimmung
+Art. 66, Abs. 1, c)
+Art. 66, Abs. 1, c)
+Art. 66, Abs. 1, d)
+Art. 66, Abs. 1, e), 4.
 Art. 66a
 Art. 66a, Abs. 3
 Art. 66b
@@ -3741,23 +3750,22 @@ Art. 78b
 Art. 78c
 Art. 78d
 Art. 78e
+Art. 78e
 Art. 78f
 Art. 78g
 Art. 78h
 Art. 78i
 Art. 78j
 Art. 78k
+Art. 78k, Abs. 1, a)
+Art. 78k, Abs. 1, b)
 Art. 78l
-Art. 78m
-Art. 78n
-Art. 80, Abs. 1
-Art. 82a
-Art. 84, Abs. 1
-Art. 84, Abs. 1
-Art. 84, Abs. 2
-Art. 85, Abs. 1
 
 Änderungstyp
+geändert
+aufgehoben
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -3786,9 +3794,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+Artikeltitel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3796,13 +3802,14 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2018-050
+2020-109
+2021-064
+2014-059
 2020-109
 2022-033
 2021-064
@@ -3824,6 +3831,10 @@ nGS-Fundstelle
 2017-055
 
 Erlassdatum
+14.08.2018
+15.12.2020
+22.06.2021
+07.10.2014
 15.12.2020
 24.05.2022
 22.06.2021
@@ -3845,6 +3856,10 @@ Erlassdatum
 04.07.2017
 
 Vollzugsbeginn
+01.01.2019
+01.01.2021
+01.08.2021
+01.01.2015
 01.01.2021
 01.07.2022
 01.08.2021
@@ -3874,21 +3889,7 @@ Vollzugsbeginn
 2019-061
 2019-061
 2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2018-050
-2019-061
-2017-055
-2018-050
-2018-050
-2017-055
+2024-044
 
 04.07.2017
 28.01.2014
@@ -3899,21 +3900,7 @@ Vollzugsbeginn
 10.09.2019
 10.09.2019
 02.05.2023
-02.05.2023
-02.05.2023
-02.05.2023
-02.05.2023
-02.05.2023
-02.05.2023
-02.05.2023
-02.05.2023
-02.05.2023
-14.08.2018
-10.09.2019
-04.07.2017
-14.08.2018
-14.08.2018
-04.07.2017
+19.11.2024
 
 01.01.2019
 01.01.2014
@@ -3924,26 +3911,55 @@ Vollzugsbeginn
 01.01.2020
 01.01.2020
 01.01.2024
+01.01.2025
+
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2024-044
+2024-044
+2023-032
+
+02.05.2023
+02.05.2023
+02.05.2023
+02.05.2023
+02.05.2023
+02.05.2023
+19.11.2024
+19.11.2024
+02.05.2023
+
 01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
 01.01.2024
-01.01.2024
-01.01.2024
-01.01.2019
-01.01.2020
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 
 57
 
 143.11
 Bestimmung
+Art. 78l, Abs. 1
+Art. 78l, Abs. 3
+Art. 78m
+Art. 78m, Abs. 1
+Art. 78n
+Art. 78n, Abs. 1
+Art. 78n, Abs. 2
+Art. 80, Abs. 1
+Art. 82a
+Art. 84, Abs. 1
+Art. 84, Abs. 1
+Art. 84, Abs. 2
+Art. 85, Abs. 1
 Art. 86, Abs. 1
 Art. 87, Abs. 2
 Art. 87, Abs. 2, a)
@@ -3973,19 +3989,6 @@ Art. 104, Abs. 1
 Art. 104, Abs. 2
 Art. 105, Abs. 2
 Art. 105, Abs. 2
-Art. 106a
-Art. 108, Abs. 2
-Art. 108a
-Art. 111a
-Art. 114, Abs. 2
-Art. 114, Abs. 3
-Art. 116, Abs. 1
-Art. 116, Abs. 1
-Art. 116, Abs. 1, a)
-Art. 116, Abs. 1, b)
-Art. 116, Abs. 1, c)
-Art. 116, Abs. 1, d)
-Art. 116, Abs. 1, e)
 
 58
 
@@ -3993,6 +3996,19 @@ Art. 116, Abs. 1, e)
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 Artikeltitel geändert
@@ -4019,21 +4035,21 @@ geändert
 geändert
 eingefügt
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
 
 nGS-Fundstelle
+2024-044
+2024-044
+2023-032
+2024-044
+2023-032
+2024-044
+2024-044
+2018-050
+2019-061
+2017-055
+2018-050
+2018-050
+2017-055
 2022-033
 2014-059
 2014-059
@@ -4042,6 +4058,19 @@ nGS-Fundstelle
 2014-046
 
 Erlassdatum
+19.11.2024
+19.11.2024
+02.05.2023
+19.11.2024
+02.05.2023
+19.11.2024
+19.11.2024
+14.08.2018
+10.09.2019
+04.07.2017
+14.08.2018
+14.08.2018
+04.07.2017
 24.05.2022
 07.10.2014
 07.10.2014
@@ -4050,6 +4079,19 @@ Erlassdatum
 28.01.2014
 
 Vollzugsbeginn
+01.01.2025
+01.01.2025
+01.01.2024
+01.01.2025
+01.01.2024
+01.01.2025
+01.01.2025
+01.01.2019
+01.01.2020
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.07.2022
 01.01.2015
 01.01.2015
@@ -4113,19 +4155,6 @@ Vollzugsbeginn
 2014-059
 2018-050
 2021-064
-2021-064
-2018-050
-2018-050
-2019-060
-2014-059
-2022-033
-2021-064
-2023-040
-2023-040
-2023-040
-2023-040
-2023-040
-2021-064
 
 24.05.2022
 30.05.2023
@@ -4134,19 +4163,6 @@ Vollzugsbeginn
 07.10.2014
 07.10.2014
 14.08.2018
-22.06.2021
-22.06.2021
-14.08.2018
-14.08.2018
-03.09.2019
-07.10.2014
-24.05.2022
-22.06.2021
-30.05.2023
-30.05.2023
-30.05.2023
-30.05.2023
-30.05.2023
 22.06.2021
 
 01.07.2022
@@ -4157,22 +4173,22 @@ Vollzugsbeginn
 01.01.2015
 01.01.2019
 01.08.2021
-01.08.2021
-01.01.2019
-01.01.2019
-01.10.2019
-01.01.2015
-01.01.2023
-01.08.2021
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.08.2021
 
 143.11
 Bestimmung
+Art. 106a
+Art. 108, Abs. 2
+Art. 108a
+Art. 111a
+Art. 114, Abs. 2
+Art. 114, Abs. 3
+Art. 116, Abs. 1
+Art. 116, Abs. 1
+Art. 116, Abs. 1, a)
+Art. 116, Abs. 1, b)
+Art. 116, Abs. 1, c)
+Art. 116, Abs. 1, d)
+Art. 116, Abs. 1, e)
 Art. 117, Abs. 1, d)
 Gliederungstitel 5bis.
 Art. 119a
@@ -4202,17 +4218,21 @@ Art. 176
 Art. 177
 Art. 178
 Art. 179
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 3
-Anhang 4
-Anhang 5
 
 Änderungstyp
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -4240,19 +4260,23 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 eingefügt
 eingefügt
 
 nGS-Fundstelle
+2021-064
+2018-050
+2018-050
+2019-060
+2014-059
+2022-033
+2021-064
+2023-040
+2023-040
+2023-040
+2023-040
+2023-040
+2021-064
 2023-040
 2018-050
 2018-050
@@ -4263,6 +4287,19 @@ nGS-Fundstelle
 2018-050
 
 Erlassdatum
+22.06.2021
+14.08.2018
+14.08.2018
+03.09.2019
+07.10.2014
+24.05.2022
+22.06.2021
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+22.06.2021
 30.05.2023
 14.08.2018
 14.08.2018
@@ -4273,6 +4310,19 @@ Erlassdatum
 14.08.2018
 
 Vollzugsbeginn
+01.08.2021
+01.01.2019
+01.01.2019
+01.10.2019
+01.01.2015
+01.01.2023
+01.08.2021
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.08.2021
 01.07.2023
 01.01.2019
 01.01.2019
@@ -4308,15 +4358,6 @@ Vollzugsbeginn
 2019-061
 2023-032
 2023-032
-2017-055
-2018-060
-2019-061
-2020-110
-2023-032
-2024-005
-2014-059
-2022-033
-2023-032
 
 10.09.2019
 10.09.2019
@@ -4337,15 +4378,6 @@ Vollzugsbeginn
 14.08.2018
 10.09.2019
 02.05.2023
-02.05.2023
-04.07.2017
-09.10.2018
-10.09.2019
-15.12.2020
-02.05.2023
-13.02.2024
-07.10.2014
-24.05.2022
 02.05.2023
 
 01.01.2020
@@ -4368,19 +4400,118 @@ Vollzugsbeginn
 01.01.2020
 01.01.2024
 01.01.2024
+
+59
+
+143.11
+Bestimmung
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 5
+
+Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+eingefügt
+Inhalt geändert
+
+nGS-Fundstelle
+2017-055
+2018-060
+2019-061
+2020-110
+2023-032
+2024-005
+2024-044
+2014-059
+2022-033
+2023-032
+2024-044
+
+Erlassdatum
+04.07.2017
+09.10.2018
+10.09.2019
+15.12.2020
+02.05.2023
+13.02.2024
+19.11.2024
+07.10.2014
+24.05.2022
+02.05.2023
+19.11.2024
+
+Vollzugsbeginn
 01.01.2019
 01.01.2019
 01.01.2020
 01.01.2021
 01.01.2024
 01.04.2024
+01.01.2025
 01.01.2015
 01.09.2020
 01.01.2024
+01.01.2025
 
-59
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 
-143.11
+nGS-Fundstelle
+47–32
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+2014-046
+
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 13.12.2011
@@ -4439,20 +4570,6 @@ Art. 89
 07.10.2014
 07.10.2014
 07.10.2014
-07.10.2014
-07.10.2014
-07.10.2014
-07.10.2014
-07.10.2014
-07.10.2014
-07.10.2014
-07.10.2014
-04.07.2017
-04.07.2017
-04.07.2017
-04.07.2017
-04.07.2017
-04.07.2017
 
 01.01.2014
 01.01.2015
@@ -4469,20 +4586,6 @@ Art. 89
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2018
-01.01.2018
-01.01.2018
 
 Art. 89, Abs. 2
 Art. 2, Abs. 1, a1)
@@ -4499,6 +4602,73 @@ Art. 87, Abs. 2, a)
 Art. 87, Abs. 2, b)
 Art. 87, Abs. 3
 Art. 91, Abs. 1
+
+60
+
+2014-046
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+
+143.11
+Erlassdatum
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+04.07.2017
+
+Vollzugsbeginn
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Bestimmung
 Art. 94, Abs. 1
 Art. 96, Abs. 2
 Art. 104, Abs. 1
@@ -4513,115 +4683,6 @@ Art. 69
 Art. 70
 Art. 71
 Art. 72
-
-60
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-Artikeltitel geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-Inhalt geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-nGS-Fundstelle
-47–32
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-046
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2014-059
-2017-055
-2017-055
-2017-055
-2017-055
-2017-055
-2017-055
-
-143.11
-Erlassdatum
-04.07.2017
-04.07.2017
-04.07.2017
-04.07.2017
-04.07.2017
-04.07.2017
-04.07.2017
-
-Vollzugsbeginn
-01.01.2018
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-Bestimmung
 Art. 73
 Art. 73a
 Art. 73b
@@ -4690,9 +4751,7 @@ Art. 10
 14.08.2018
 14.08.2018
 14.08.2018
-14.08.2018
 
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4700,48 +4759,22 @@ Art. 10
 Art. 10, Abs. 1
 Art. 10, Abs. 1bis
 Art. 10, Abs. 2, a)
-Art. 11
-
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-Art. 11, Abs. 1bis
-Art. 11, Abs. 2, b)
-Art. 11, Abs. 2, c)
-Art. 12
-
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-Art. 27, Abs. 2, d), 2.
-Art. 27, Abs. 2, e)
-Art. 31a
-Art. 34
-Art. 35, Abs. 1
-Art. 35, Abs. 2
-Art. 37, Abs. 1
 
 Änderungstyp
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+Inhalt geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
 eingefügt
@@ -4769,20 +4802,16 @@ Artikeltitel geändert
 geändert
 eingefügt
 geändert
-Artikeltitel geändert
-eingefügt
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
+2014-059
 2017-055
 2017-055
 2017-055
@@ -4801,18 +4830,12 @@ nGS-Fundstelle
 2017-055
 2017-055
 2017-055
-2018-050
-2018-050
-2018-050
-2018-050
-2018-050
-2018-050
-2018-050
-2018-050
-2018-050
-2018-050
-2018-050
-2018-050
+2017-055
+2017-055
+2017-055
+2017-055
+2017-055
+2017-055
 2018-050
 2018-050
 2018-050
@@ -4829,13 +4852,49 @@ nGS-Fundstelle
 Erlassdatum Vollzugsbeginn Bestimmung
 14.08.2018
 01.01.2019
+Art. 11
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Art. 11, Abs. 1bis
+Art. 11, Abs. 2, b)
+Art. 11, Abs. 2, c)
+Art. 12
+
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Art. 27, Abs. 2, d), 2.
+Art. 27, Abs. 2, e)
+Art. 31a
+Art. 34
+Art. 35, Abs. 1
+Art. 35, Abs. 2
+Art. 37, Abs. 1
 Art. 41
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
+
 14.08.2018
 14.08.2018
 14.08.2018
@@ -4865,12 +4924,6 @@ Art. 41
 14.08.2018
 14.08.2018
 
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -4928,81 +4981,51 @@ Art. 84, Abs. 2
 Art. 105, Abs. 2
 Art. 108, Abs. 2
 Art. 108a
-Gliederungstitel 5bis.
-Art. 119a
-Art. 125, Abs. 1
-Art. 125a
-Art. 125b
-Art. 126
-
-14.08.2018
-
-01.01.2019
-
-Art. 127
-
-14.08.2018
-14.08.2018
-14.08.2018
-14.08.2018
-09.10.2018
-
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-Art. 132, Abs. 1, d)
-Art. 141, Abs. 3
-Art. 159a
-Art. 176
-Anhang 1
 
 62
 
 Änderungstyp
 Artikeltitel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
 eingefügt
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
 eingefügt
 Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
 Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
-Inhalt geändert
+eingefügt
 
 nGS-Fundstelle
 2018-050
@@ -5045,10 +5068,44 @@ nGS-Fundstelle
 2018-050
 2018-050
 2018-050
-2018-060
+2018-050
 
 143.11
 Erlassdatum
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+
+Vollzugsbeginn
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+
+Bestimmung
+Gliederungstitel 5bis.
+Art. 119a
+Art. 125, Abs. 1
+Art. 125a
+Art. 125b
+Art. 126
+
+14.08.2018
+
+01.01.2019
+
+Art. 127
+
+14.08.2018
+14.08.2018
+14.08.2018
+14.08.2018
+09.10.2018
 03.09.2019
 03.09.2019
 03.09.2019
@@ -5078,7 +5135,11 @@ Erlassdatum
 22.06.2021
 22.06.2021
 
-Vollzugsbeginn
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
 01.10.2019
 01.10.2019
 01.10.2019
@@ -5108,7 +5169,11 @@ Vollzugsbeginn
 01.08.2021
 01.08.2021
 
-Bestimmung
+Art. 132, Abs. 1, d)
+Art. 141, Abs. 3
+Art. 159a
+Art. 176
+Anhang 1
 Art. 78a
 Art. 111a
 Art. 136, Abs. 2
@@ -5139,54 +5204,24 @@ Art. 96, Abs. 1, a)
 Art. 97
 
 22.06.2021
-22.06.2021
-22.06.2021
-22.06.2021
-22.06.2021
-22.06.2021
-22.06.2021
-29.06.2021
-24.05.2022
-24.05.2022
-24.05.2022
-24.05.2022
-24.05.2022
-24.05.2022
-24.05.2022
 
 01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.08.2021
-01.10.2021
-01.09.2020
-01.07.2022
-01.07.2022
-01.07.2022
-01.07.2022
-01.07.2022
-01.07.2022
 
 Art. 97, Abs. 3
-Art. 100, Abs. 3
-Art. 105, Abs. 2
-Art. 106a
-Art. 116, Abs. 1
-Art. 116, Abs. 1, e)
-Art. 119a, Abs. 2
-Art. 90, Abs. 3
-Art. 1, Abs. 1
-Art. 24, Abs. 3
-Art. 41, Abs. 1
-Art. 41, Abs. 2
-Art. 41, Abs. 3
-Art. 66, Abs. 1, a)
-Art. 66, Abs. 1, b)
 
 Änderungstyp
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+Artikeltitel geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
 eingefügt
 eingefügt
 geändert
@@ -5216,22 +5251,20 @@ geändert
 geändert
 Artikeltitel geändert
 eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
+2018-050
+2018-050
+2018-050
+2018-050
+2018-050
+2018-050
+2018-050
+2018-050
+2018-050
+2018-050
+2018-050
+2018-060
 2019-060
 2019-060
 2019-060
@@ -5261,25 +5294,18 @@ nGS-Fundstelle
 2021-064
 2021-064
 2021-064
-2021-064
-2021-064
-2021-064
-2021-064
-2021-064
-2021-064
-2021-066
-2022-033
-2022-033
-2022-033
-2022-033
-2022-033
-2022-033
-2022-033
 
 63
 
 143.11
 Erlassdatum
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
+22.06.2021
+29.06.2021
 24.05.2022
 24.05.2022
 24.05.2022
@@ -5288,6 +5314,13 @@ Erlassdatum
 24.05.2022
 24.05.2022
 24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
+24.05.2022
 02.05.2023
 02.05.2023
 02.05.2023
@@ -5309,20 +5342,24 @@ Erlassdatum
 30.05.2023
 30.05.2023
 30.05.2023
-30.05.2023
-30.05.2023
-30.05.2023
-30.05.2023
-30.05.2023
-30.05.2023
-30.05.2023
-30.05.2023
-30.05.2023
-13.02.2024
 
 64
 
 Vollzugsbeginn
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.08.2021
+01.10.2021
+01.09.2020
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
+01.07.2022
 01.07.2022
 01.07.2022
 01.07.2022
@@ -5352,18 +5389,22 @@ Vollzugsbeginn
 01.07.2023
 01.07.2023
 01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.07.2023
-01.04.2024
 
 Bestimmung
+Art. 100, Abs. 3
+Art. 105, Abs. 2
+Art. 106a
+Art. 116, Abs. 1
+Art. 116, Abs. 1, e)
+Art. 119a, Abs. 2
+Art. 90, Abs. 3
+Art. 1, Abs. 1
+Art. 24, Abs. 3
+Art. 41, Abs. 1
+Art. 41, Abs. 2
+Art. 41, Abs. 3
+Art. 66, Abs. 1, a)
+Art. 66, Abs. 1, b)
 Art. 66a, Abs. 3
 Gliederungstitel 5.1.
 Art. 86, Abs. 1
@@ -5393,6 +5434,133 @@ Art. 27, Abs. 2, b)
 Art. 30, Abs. 1
 Art. 66c
 Art. 94, Abs. 1
+
+Änderungstyp
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+
+nGS-Fundstelle
+2021-064
+2021-064
+2021-064
+2021-064
+2021-064
+2021-064
+2021-066
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2022-033
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-032
+2023-040
+2023-040
+2023-040
+2023-040
+2023-040
+
+143.11
+Erlassdatum
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+13.02.2024
+19.11.2024
+19.11.2024
+19.11.2024
+19.11.2024
+19.11.2024
+
+Vollzugsbeginn
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.04.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Bestimmung
 Art. 94, Abs. 3
 Art. 97, Abs. 2bis
 Art. 116, Abs. 1
@@ -5403,78 +5571,69 @@ Art. 116, Abs. 1, d)
 Art. 117, Abs. 1, d)
 Art. 127, Abs. 2
 Anhang 1
+Art. 1, Abs. 2
+Art. 1, Abs. 3
+Art. 27, Abs. 2, d), 1.
+Art. 27, Abs. 2, d), 2.
+Art. 78e
+
+19.11.2024
+19.11.2024
+19.11.2024
+19.11.2024
+19.11.2024
+19.11.2024
+19.11.2024
+19.11.2024
+19.11.2024
+
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Art. 78k, Abs. 1, a)
+Art. 78k, Abs. 1, b)
+Art. 78l, Abs. 1
+Art. 78l, Abs. 3
+Art. 78m, Abs. 1
+Art. 78n, Abs. 1
+Art. 78n, Abs. 2
+Anhang 1
+Anhang 5
 
 Änderungstyp
 eingefügt
-geändert
-geändert
-geändert
 eingefügt
+geändert
+geändert
 geändert
 aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
+geändert
+geändert
 Inhalt geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
-aufgehoben
+geändert
+Artikeltitel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
-2022-033
-2022-033
-2022-033
-2022-033
-2022-033
-2022-033
-2022-033
-2022-033
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-032
-2023-040
-2023-040
-2023-040
-2023-040
-2023-040
 2023-040
 2023-040
 2023-040
@@ -5485,6 +5644,22 @@ nGS-Fundstelle
 2023-040
 2023-040
 2024-005
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+2024-044
+
+65
 
 143.11
 Anhang 1: Referenzfunktionen (Art. 73b)
@@ -6050,25 +6225,25 @@ breite
 
 Technische Sterilisationsassistenz 110
 Technische Sterilisationsassistenz 2 10
-Leitung techn. Sterilisationsassistenz 110
+Leitung techn. Sterilisationsassistenz 111
 Mitarbeit Medizintechnik 1
 Mitarbeit Medizintechnik 2
 Mitarbeit Medizintechnik 3
 Mitarbeit Medizintechnik 4
 Mitarbeit Medizintechnik 5
-Medizinproduktetechnologie 111
-Dipl. Orthoptik 1
+Medizinproduktetechnologie 112
+Dipl. Orthoptik 111
 Dipl. Orthoptik 211
-Dipl. Medizin-technische Radiologie 1
-Dipl. Medizin-technische Radiologie 2
+Dipl. Medizin-technische Radiologie 111
+Dipl. Medizin-technische Radiologie 211
 Dipl. Biomedizinische Analytik 1
 Dipl. Biomedizinische Analytik 2
-Ausbildung MTR / BMA 1
-Ausbildung MTR / BMA 2
+Ausbildung MTR / BMA 111
+Ausbildung MTR / BMA 211
 Leitung Medizintechnik 110
-Leitung Medizintechnik 2
-Leitung Medizintechnik 3
-Leitung Medizintechnik 4
+Leitung Medizintechnik 211
+Leitung Medizintechnik 311
+Leitung Medizintechnik 411
 
 TSA1
 TSA2
@@ -6094,26 +6269,36 @@ LMT4
 
 6 bis 12
 8 bis 14
-10 bis 16
+12 bis 18
 6 bis 10
 8 bis 12
 10 bis 15
 11 bis 16
 13 bis 18
 10 bis 16
-13 bis 18
-16 bis 21
+14 bis 20
+15 bis 21
+14 bis 20
+16 bis 22
 13 bis 18
 15 bis 20
-13 bis 18
-15 bis 20
-15 bis 20
-17 bis 22
+16 bis 22
+18 bis 23
 12 bis 16
-16 bis 20
-18 bis 22
-20 bis 24
+16 bis 22
+18 bis 24
+20 bis 26
 
+10
+11
+12
+
+Geändert durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+Geändert durch XVIII. Nachtrag vom 19. November 2024, nGS 2024-044.
+Eingefügt durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+
+143.11
+6. Diverse Funktionen (Gesundheit)
 Bezeichnung
 
 Abkürzung
@@ -6123,32 +6308,7 @@ breite
 
 Rettungssanität 1
 Rettungssanität 2
-Rettungssanität 310
-
-RET1
-RET2
-RET3
-
-10 bis 16
-13 bis 18
-15 bis 21
-
-6. Diverse Funktionen (Gesundheit)
-
-10
-11
-
-Geändert durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
-Eingefügt durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
-
-143.11
-Bezeichnung
-
-Abkürzung
-
-Lohnband­
-breite
-
+Rettungssanität 313
 Zahnärztin / Zahnarzt 1
 Zahnärztin / Zahnarzt 2
 Zahnärztin / Zahnarzt 3
@@ -6161,11 +6321,15 @@ Medizin Naturwissenschaft 3
 Fachspezialist/in Pflegeinformatik 1
 Fachspezialist/in Pflegeinformatik 2
 Fachspezialist/in Pflegeinformatik 3
-Betten- und OP-Disposition 112
-Betten- und OP-Disposition 213
-Study Nurse 1
+Betten- und OP-Disposition 113
+Betten- und OP-Disposition 214
+Study Nurse 115
 Study Nurse 2
+Study Nurse 316
 
+RET1
+RET2
+RET3
 ZAH1
 ZAH2
 ZAH3
@@ -6182,7 +6346,11 @@ BOD1
 BOD2
 SNU1
 SNU2
+SNU3
 
+10 bis 16
+13 bis 18
+15 bis 21
 20 bis 24
 24 bis 28
 29 bis 31
@@ -6197,14 +6365,19 @@ SNU2
 20 bis 25
 12 bis 18
 14 bis 20
-12 bis 18
+14 bis 20
 15 bis 21
+16 bis 22
 
-12
 13
+14
+15
+16
 
 Geändert durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
 Eingefügt durch XVII. Nachtrag vom 13. Februar 2024, nGS 2024-005.
+Geändert durch XVIII. Nachtrag vom 19. November 2024, nGS 2024-044.
+Eingefügt durch XVIII. Nachtrag vom 19. November 2024, nGS 2024-044.
 
 143.11
 Anhang 2: Stundenlohn (Art. 78)
@@ -6351,8 +6524,10 @@ sGS 143.1.
 
 143.11
 Anhang 5: R
- eferenzfunktionen Kaderärztinnen und Kaderärzte sowie Vorsitzende der Geschäftsleitungen der Spitalverbunde, des Psychiatrieverbunds und des Zentrums für Labormedizin (Art. 78h bis 78j)1
-A. Spitalverbunde (SV)
+ eferenzfunktionen Kaderärztinnen und Kaderärzte sowie Vorsitzende
+der Geschäftsleitungen des Spitalverbundes, des Psychiatrieverbundes
+und des Zentrums für Labormedizin (Art. 78h bis 78j)1
+A. Spitalverbund (SV)1
 Bezeichnung
 
 Abkürzung
@@ -6439,7 +6614,7 @@ B. Psychiatrieverbund (PV)
 
 1
 
-Eingefügt durch XV. Nachtrag vom 2. Mai 2023, nGS 2023-032.
+Geändert durch XVIII. Nachtrag vom 19. November 2024, nGS 2024-044.
 
 bis 80
 bis 84
