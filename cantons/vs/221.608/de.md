@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.608"
 title: "Beschluss über den Erlass eines Normalarbeitsvertrags für die Landwirtschaft"
 lang: "de"
-version: "2024-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/221.608/versions/3310/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/221.608/versions/3468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34652"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über den Erlass eines Normalarbeitsvertrags für die Landwirtschaft
 
-vom 24.04.2024 (Stand 01.03.2024)
+vom 24.04.2024 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -222,7 +222,7 @@ beschliesst:
 
 <sup>4</sup> Die minimalen Bruttostundenlöhne, ohne Zuschläge, werden wie folgt festgelegt:
 
-- a) Betriebsverantwortlicher mit höherer Ausbildung oder gleichwertiger Ausbildung, der regelmässig Mitarbeiter beschäftigt (Verantwortlicher für die Anstellung von Personal und die Lohnabrechnungen) gemäss Vereinbarung, jedoch mindestens
+- a) \* Betriebsverantwortlicher mit höherer Ausbildung oder gleichwertiger Ausbildung, der regelmässig Mitarbeiter beschäftigt (Verantwortlicher für die Anstellung von Personal und die Lohnabrechnungen) gemäss Vereinbarung, jedoch mindestens
 - b) Vorarbeiter mit eidgenössischem Fähigkeitszeugnis EFZ oder mit mindestens 4 Jahren Erfahrung in der Landwirtschaft, dem mindestens 3 Mitarbeiter unterstellt sind
   -  ab dem 1. Jahr
   -  ab dem 2. Jahr
@@ -310,9 +310,35 @@ CSW RO/AGS 2024-050
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 24.04.2024 | 01.03.2024 | Erlass | Erstfassung | RO/AGS 2024-050 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, a) | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, b), 1. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, b), 2. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, b), 3. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, c), 1. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, c), 2. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, c), 3. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, d), 1. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, d), 2. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, d), 3. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, e), 1. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, e), 2. | geändert | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 Abs. 4, e), 3. | geändert | RO/AGS 2025-026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 24.04.2024 | 01.03.2024 | Erstfassung | RO/AGS 2024-050 |
+| Art. 17 Abs. 4, a) | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, b), 1. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, b), 2. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, b), 3. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, c), 1. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, c), 2. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, c), 3. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, d), 1. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, d), 2. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, d), 3. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, e), 1. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, e), 2. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |
+| Art. 17 Abs. 4, e), 3. | 26.02.2025 | 01.01.2025 | geändert | RO/AGS 2025-026 |

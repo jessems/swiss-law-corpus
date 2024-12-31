@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.608"
 title: "Beschluss über den Erlass eines Normalarbeitsvertrags für die Landwirtschaft"
 lang: "fr"
-version: "2024-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/221.608/versions/3310/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/221.608/versions/3468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34652"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>édictant un contrat-type de travail pour l'agriculture
 
-du 24.04.2024 (état 01.03.2024)
+du 24.04.2024 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -222,7 +222,7 @@ arrête:
 
 <sup>4</sup> Les salaires horaires minimums bruts, sans suppléments, sont fixés comme suit:
 
-- a) responsable d'exploitation avec formation supérieure ou formation jugée équivalente et occupant régulièrement des collaboratrices ou des collaborateurs (personne responsable de l'engagement du personnel et des décomptes des salaires) selon entente mais au minimum
+- a) \* responsable d'exploitation avec formation supérieure ou formation jugée équivalente et occupant régulièrement des collaboratrices ou des collaborateurs (personne responsable de l'engagement du personnel et des décomptes des salaires) selon entente mais au minimum
 - b) chef d'équipe avec CFC ou justifiant d'au moins 4 ans d'expérience dans l'agriculture et ayant sous ses ordres au moins 3 collaboratrices ou collaborateurs
   -  dès la 1<sup>re</sup> année
   -  dès la 2<sup>e</sup> année
@@ -310,9 +310,35 @@ RCV RO/AGS 2024-050
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 24.04.2024 | 01.03.2024 | Acte législatif | première version | RO/AGS 2024-050 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, a) | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, b), 1. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, b), 2. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, b), 3. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, c), 1. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, c), 2. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, c), 3. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, d), 1. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, d), 2. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, d), 3. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, e), 1. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, e), 2. | modifié | RO/AGS 2025-026 |
+| 26.02.2025 | 01.01.2025 | Art. 17 al. 4, e), 3. | modifié | RO/AGS 2025-026 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 24.04.2024 | 01.03.2024 | première version | RO/AGS 2024-050 |
+| Art. 17 al. 4, a) | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, b), 1. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, b), 2. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, b), 3. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, c), 1. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, c), 2. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, c), 3. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, d), 1. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, d), 2. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, d), 3. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, e), 1. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, e), 2. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
+| Art. 17 al. 4, e), 3. | 26.02.2025 | 01.01.2025 | modifié | RO/AGS 2025-026 |
