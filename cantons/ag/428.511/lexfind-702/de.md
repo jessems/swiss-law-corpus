@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.511"
 title: "Verordnung über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3497/show_as_json"
+version: "2025-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.511/versions/3696/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/702"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Einrichtungen für Menschen mit besonderen Betreuungsbed
 
 (Betreuungsverordnung, BeV)
 
-Vom 08.11.2006 (Stand 01.07.2024)
+Vom 08.11.2006 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>2</sup> Diese Einrichtungen fallen unter den Begriff der Heimpflege gemäss Art. 13 Abs. 1 lit. a der bundesrätlichen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^7]. \*
 
-<sup>3</sup> Als junge Erwachsene gelten volljährige Personen bis zum vollendeten 20. Altersjahr, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. \*
+<sup>3</sup> Junge Erwachsene können bis zum vollendeten 20. Altersjahr beziehungsweise bis zum späteren Abschluss der Erstausbildung, jedoch längstens bis zum vollendeten 25. Altersjahr beherbergt werden, sofern sie vor Erreichen der Volljährigkeit in eine Einrichtung eingetreten sind. Bei jugendstrafrechtlichen Massnahmen liegt die Altersgrenze unabhängig vom Eintrittsalter beim vollendeten 25. Altersjahr. \*
 
 ###### § 3a \* Dienstleistungsanbieter in der Familienpflege
 
@@ -234,7 +234,9 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> … \*
 
-<sup>2</sup> Bei anerkannten Einrichtungen mit kommunaler oder interkommunaler öffentlich-rechtlicher Trägerschaft erfolgt die Rechnungslegung entsprechend den Vorgaben des kantonalen Finanzrechts für Gemeinden sowie dem Handbuch des Rechnungswesens der Gemeinden. \*
+<sup>2</sup> Bei anerkannten Einrichtungen mit kommunaler oder interkommunaler öffentlich-rechtlicher Trägerschaft erfolgt die Rechnungslegung entweder nach den Vorgaben des kantonalen Finanzrechts für Gemeinden sowie dem Handbuch des Rechnungswesens der Gemeinden oder nach dem Rechnungslegungsstandard der Fachempfehlung 21 der Stiftung für Fachempfehlungen zur Rechnungslegung (Swiss GAAP FER 21). \*
+
+<sup>2<sup>bis</sup></sup> Bei anerkannten Einrichtungen mit privatrechtlicher Trägerschaft erfolgt die Rechnungslegung obligatorisch nach dem Rechnungslegungsstandard Swiss GAAP FER 21, wenn die maximale jährliche Leistungsabgeltung in zwei aufeinander folgenden Jahren 10 Millionen Franken übersteigt. \*
 
 <sup>3</sup> Anerkannte Einrichtungen führen eine Kostenrechnung nach den Vorgaben des BKS. \*
 
@@ -306,7 +308,7 @@ beschliesst:
 
 ###### § 32a \* Zuständigkeit
 
-<sup>1</sup> Die Abklärungsstelle ist zuständig für die Bemessung des individuellen Unterstützungs- oder Betreuungsbedarfs von Menschen mit Behinderungen, die ambulante Leistungen von anerkannten Einrichtungen gemäss den §§ 1b, 4a und 7a beziehen.
+<sup>1</sup> Die Abklärungsstelle ist zuständig für die Bemessung des individuellen Unterstützungs- oder Betreuungsbedarfs von Menschen mit Behinderungen, die ambulante Leistungen von anerkannten Einrichtungen gemäss den §§ 4a und 7a beziehen. \*
 
 <sup>2</sup> Für den Bezug von ambulanten Leistungen ist eine vorgängige Abklärung durch die Abklärungsstelle erforderlich. Bei zeitlicher Dringlichkeit kann der Leistungsbezug mit Einverständnis der Abklärungsstelle bereits vor der Abklärung beginnen.
 
@@ -394,7 +396,8 @@ beschliesst:
 - c) Miet- und Kapitalzinsertrag,
 - d) \* Erträge aus Leistungen an Mitarbeitende und Dritte,
 - e) \* Erträge aus übrigen Dienstleistungen für Betreute,
-- f) \* individuelle Beiträge wie Einzelbeiträge der Sozialversicherungen für medizinisch-therapeutische Massnahmen an Leistungen, die in der Kostenrechnung nicht separat erfasst und nicht verrechnet werden, im Aufwand jedoch enthalten sind.
+- f) \* individuelle Beiträge wie Einzelbeiträge der Sozialversicherungen für medizinisch-therapeutische Massnahmen an Leistungen, die in der Kostenrechnung nicht separat erfasst und nicht verrechnet werden, im Aufwand jedoch enthalten sind,
+- g) \* Beiträge der Sozialversicherungen an die Finanzierung des Aufenthalts in einer Einrichtung zu Ausbildungszwecken.
 
 ###### § 36a \* Spenden
 
@@ -542,7 +545,7 @@ beschliesst:
 
 <sup>1</sup> Leistungen ausserkantonaler Sonderschulen und stationärer Kinder- und Jugendeinrichtungen werden bewilligt, wenn \*
 
-- a) \* ein begründetes Gesuch der zuständigen Zuweisungs- oder Unterbringungsbehörde mit einem Fachbericht des Schulpsychologischen Dienstes beziehungsweise mit einem Sozialbericht der Gemeinde vorliegt,
+- a) \* ein begründetes Gesuch der zuständigen Behörde gemäss § 32 Abs. 1 und 3 BeG mit einem Bericht einer vom BKS zugelassenen Fachstelle vorliegt,
 - b) im Kanton Aargau kein geeigneter Platz in einer anerkannten Einrichtung zur Verfügung steht und
 - c) \* die ausserkantonale Einrichtung die Kriterien der §§ 2 Abs. 1 beziehungsweise 3 Abs. 1 erfüllt und vom Standortkanton der IVSE unterstellt worden ist.
 
@@ -612,7 +615,7 @@ beschliesst:
 
 <sup>4<sup>bis</sup></sup> … \*
 
-<sup>5</sup> Gilt bei einer Person in einer anerkannten stationären Einrichtung ihr Aufenthaltsort als zivilrechtlicher Wohnsitz, ist die Standortgemeinde der anerkannten Einrichtung von der Beitragspflicht befreit. \*
+<sup>5</sup> Begründet eine Person, die sich in einer anerkannten stationären Einrichtung aufhält oder in einer Pflegefamilie, die von einem anerkannten Dienstleistungsanbieter in der Familienpflege begleitet wird, ihren zivilrechtlichen Wohnsitz am Standort der Einrichtung beziehungsweise der Pflegefamilie, wird kein Gemeindebeitrag erhoben. \*
 
 ###### § 54 Beiträge der Eltern
 
@@ -725,6 +728,10 @@ beschliesst:
 ###### § 63c \* Verzinsung von Eigenkapital
 
 <sup>1</sup> Für die vor dem 1. Januar 2020 als anrechenbare Aufwendung vom BKS genehmigte Verzinsung von für den Betrieb eingesetztem Eigenkapital ohne den Rücklagenfonds gemäss § 39 Abs. 1 gilt bis zur vollständigen Abschreibung gemäss § 63b das bisherige Recht. \*
+
+###### § 63d \* Swiss GAAP FER 21
+
+<sup>1</sup> Die Rechnungslegung nach dem Rechnungslegungsstandard Swiss GAAP FER 21 ist für die Einrichtungen gemäss § 20 Abs. 2<sup>bis</sup> ab Jahresabschluss 2027 obligatorisch.
 
 ###### § 64 Publikation und Inkrafttreten
 
@@ -1118,6 +1125,15 @@ Dr. Grünenfelder
 | 26.10.2022 | 01.01.2023 | § 61 Abs. 1, lit. d) | eingefügt | 2022/18-11 |
 | 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 26 | aufgehoben | 2024/04-03 |
+| 30.10.2024 | 01.01.2025 | § 3 Abs. 3 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 20 Abs. 2 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 20 Abs. 2<sup>bis</sup> | eingefügt | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 32a Abs. 1 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 36 Abs. 1, lit. f) | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 36 Abs. 1, lit. g) | eingefügt | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 49 Abs. 1, lit. a) | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 53 Abs. 5 | geändert | 2024/10-14 |
+| 30.10.2024 | 01.01.2025 | § 63d | eingefügt | 2024/10-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1155,6 +1171,7 @@ Dr. Grünenfelder
 | § 3 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 3 Abs. 3 | 25.10.2017 | 01.01.2018 | geändert | 2017/9-22 |
 | § 3 Abs. 3 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
+| § 3 Abs. 3 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
 | § 3a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 3a Abs. 1 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
 | § 3a Abs. 2 | 26.10.2022 | 01.01.2023 | geändert | 2022/18-11 |
@@ -1224,6 +1241,8 @@ Dr. Grünenfelder
 | § 20 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 20 Abs. 1<sup>bis</sup> | 07.11.2012 | 01.01.2013 | aufgehoben | 2012/7-30 |
 | § 20 Abs. 2 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 20 Abs. 2 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
+| § 20 Abs. 2<sup>bis</sup> | 30.10.2024 | 01.01.2025 | eingefügt | 2024/10-14 |
 | § 20 Abs. 3 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 21 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 21 Abs. 1, lit. a), 2. | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
@@ -1259,6 +1278,7 @@ Dr. Grünenfelder
 | § 32 | 14.09.2016 | 01.08.2017 | aufgehoben | 2017/5-10 |
 | Titel 3<sup>bis</sup>. | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 32a | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
+| § 32a Abs. 1 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
 | § 32b | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 32c | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | Titel 4.1. | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
@@ -1304,6 +1324,8 @@ Dr. Grünenfelder
 | § 36 Abs. 1, lit. e) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 36 Abs. 1, lit. f) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 36 Abs. 1, lit. f) | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 36 Abs. 1, lit. f) | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
+| § 36 Abs. 1, lit. g) | 30.10.2024 | 01.01.2025 | eingefügt | 2024/10-14 |
 | § 36a | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 519 |
 | § 36a Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 36a Abs. 2 | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
@@ -1403,6 +1425,7 @@ Dr. Grünenfelder
 | § 49 Abs. 1, lit. a) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 49 Abs. 1, lit. a) | 15.09.2010 | 01.01.2011 | geändert | 2010/5-18 |
 | § 49 Abs. 1, lit. a) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
+| § 49 Abs. 1, lit. a) | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
 | § 49 Abs. 1, lit. c) | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 49 Abs. 1, lit. c) | 07.11.2012 | 01.01.2013 | geändert | 2012/7-30 |
 | § 49 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
@@ -1440,6 +1463,7 @@ Dr. Grünenfelder
 | § 53 Abs. 4<sup>bis</sup> | 31.03.2021 | 01.01.2022 | aufgehoben | 2021/12-16 |
 | § 53 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 519 |
 | § 53 Abs. 5 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 53 Abs. 5 | 30.10.2024 | 01.01.2025 | geändert | 2024/10-14 |
 | § 54 Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
 | § 54 Abs. 1, lit. a) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
 | § 54 Abs. 1, lit. b) | 31.03.2021 | 01.01.2022 | eingefügt | 2021/12-16 |
@@ -1493,6 +1517,7 @@ Dr. Grünenfelder
 | § 63b | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 63c | 26.06.2019 | 01.01.2020 | eingefügt | 2019/6-03 |
 | § 63c Abs. 1 | 31.03.2021 | 01.01.2022 | geändert | 2021/12-16 |
+| § 63d | 30.10.2024 | 01.01.2025 | eingefügt | 2024/10-14 |
 
 [^1]: SAR 428.500
 [^2]: SAR 210.300
