@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2022-03-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/700/versions/3894/show_as_json"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/700/versions/4331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11565"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über den Umweltschutz
 
 (EGUSG)
 
-vom 30.03.1998 (Stand 01.03.2022)
+vom 30.03.1998 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -195,7 +195,7 @@ beschliesst:
 
 ###### § 19 \* Aufgaben des Regierungsrates
 
-<sup>1</sup> Der Regierungsrat erstellt Mehrjahrespläne für sanierungsbedürftige Strassen oder Strassenabschnitte. Ziel ist, die von Strassenverkehrsanlagen verursachten Lärmimmissionen so zu reduzieren, dass sie den Vorschriften des Umweltschutzrechtes genügen. Die Mehrjahrespläne und das Bauprogramm für die Kantonsstrassen gemäss Strassengesetz vom 21. März 1995[^4] sind aufeinander abzustimmen.
+<sup>1</sup> Der Regierungsrat erstellt Mehrjahrespläne für sanierungsbedürftige Strassen oder Strassenabschnitte. Ziel ist, die von Strassenverkehrsanlagen verursachten Lärmimmissionen so zu reduzieren, dass sie den Vorschriften des Umweltschutzrechtes genügen. Die Mehrjahrespläne und das Programm Gesamtmobilität gemäss Strassengesetz vom 21. März 1995[^4] sind aufeinander abzustimmen. \*
 
 <sup>2</sup> Die Gemeinden melden sanierungsbedürftige Gemeindestrassen oder Abschnitte davon, die in die Mehrjahrespläne aufgenommen werden sollen.
 
@@ -459,6 +459,7 @@ K 1998 894 | G 1998 521
 | § 3 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 3 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
 | § 19 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 19 Abs. 1 | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
 | § 20 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 20 Abs. 3 | 10.09.2007 | 01.01.2008 | eingefügt | G 2007 342 |
 | § 23 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
@@ -514,6 +515,7 @@ K 1998 894 | G 1998 521
 | 30.10.2017 | 01.02.2018 | § 39 Abs. 1 | geändert | G 2018-005 |
 | 30.10.2017 | 01.02.2018 | § 39 Abs. 3 | geändert | G 2018-005 |
 | 06.12.2021 | 01.03.2022 | § 32a Abs. 2 | geändert | G 2022-011 |
+| 19.06.2023 | 01.01.2025 | § 19 Abs. 1 | geändert | G 2024-056 |
 
 [^1]: SR 814.01
 [^2]: GR 1997 912
