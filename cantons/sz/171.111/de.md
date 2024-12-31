@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "171.111"
 title: "Kantonale Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/230409/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255145/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16652"
 format: "pdf-layout"
 ---
@@ -78,7 +78,7 @@ Der kantonalen Finanzkontrolle obliegen die Prüfung der Ordnungs- und Rechtmäs
 
 <sup>1</sup> Die Bezirke und Gemeinden haben bei den Vorbereitungsarbeiten und beim Bezug der direkten Bundessteuer nach den Weisungen der kantonalen Steuerverwaltung und des Amtes für Finanzen mitzuwirken. Sie können auch für die Beschaffung von Informationen sowie zur Vorbereitung von Veranlagungen beigezogen werden (Art. 122 DBG).
 
-<sup>2</sup> Die Inventaraufnahme und die Siegelung erfolgen durch die Erbschaftsämter nach Weisung der kantonalen Steuerverwaltung (Art. 159 DBG).
+<sup>2</sup> Die Inventaraufnahme und die Siegelung erfolgen durch die Inventarbehörden nach Weisung der kantonalen Steuerverwaltung (Art. 159 DBG).
 
 ###### § 10[^15] 6. Verwaltungsgericht
 
@@ -116,7 +116,7 @@ Die kantonale Vollziehungsverordnung vom 18. November 1986 zum Bundesbeschluss �
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.[^21] Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51), vom 18. Dezember 2007 (GS 21-170), vom 23. Dezember 2008 (GS 22-55), vom 15. Dezember 2009 (GS 22-85c), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63d), vom 10. Dezember 2013 (GS 23-94), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19e), vom 9. Dezember 2015 (FHV, GS 24-60d), vom 15. Dezember 2015 (GS 24-61) und vom 20. Dezember 2022 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 26-100a).
+[^1]: GS 18-531 mit Änderungen vom 16. Januar 2001 (GS 20-51), vom 18. Dezember 2007 (GS 21-170), vom 23. Dezember 2008 (GS 22-55), vom 15. Dezember 2009 (GS 22-85c), vom 18. Dezember 2012 (VVzKindes- und Erwachsenenschutzrecht, GS 23-63d), vom 10. Dezember 2013 (GS 23-94), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19e), vom 9. Dezember 2015 (FHV, GS 24-60d), vom 15. Dezember 2015 (GS 24-61), vom 20. Dezember 2022 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 26-100a) und vom 10. Dezember 2024 (RRB betr. Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 27-53a).
 [^2]: Erlasstitel in der Fassung vom 20. Dezember 2022.
 [^3]: Ingress in der Fassung vom 16. Januar 2001.
 [^4]: SR 642.11.
@@ -129,11 +129,11 @@ Diese Verordnung tritt am 1. Januar 1995 in Kraft.[^21] Sie wird im Amtsblatt ve
 [^11]: Abs. 1 in der Fassung vom 18. Dezember 2007; Überschrift in der Fassung vom 20. Dezember 2022.
 [^12]: Ziffer 4 in der Fassung vom und Ziffer 5 neu eingefügt am 16. Januar 2001; Einleitungssatz in der Fassung vom 9. Dezember 2015; Überschrift in der Fassung vom 20. Dezember 2022.
 [^13]: Abs. 1 in der Fassung vom 10. Dezember 2013; Überschrift in der Fassung vom 20. Dezember 2022.
-[^14]: Abs. 2 in der Fassung vom 18. Dezember 2012; Abs. 1 in der Fassung vom 9. Dezember 2015, Überschrift in der Fassung vom 20. Dezember 2022.
+[^14]: Abs. 1 in der Fassung vom 9. Dezember 2015; Überschrift in der Fassung vom 20. Dezember 2022; Abs. 2 in der Fassung vom 10. Dezember 2024.
 [^15]: Überschrift in der Fassung vom 20. Dezember 2022.
 [^16]: Aufgehoben am 21. Oktober 2014.
 [^17]: GS 17-630.
 [^18]: Überschrift in der Fassung vom 21. Oktober 2014.
 [^19]: GS 17-630.
 [^20]: Aufgehoben am 21. Oktober 2014.
-[^21]: In Kraft getreten am 1. Januar 1995; Änderungen vom 16. Januar 2001 am 16. Januar 2001 (Abl 2001 293), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8), vom 23. Dezember 2008 am 1. Januar 2009 (Abl 2008 2697), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2977), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) vom 15. Dezember am 1. Januar 2016 (Abl 2015 2899) und vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168) in Kraft getreten.
+[^21]: In Kraft getreten am 1. Januar 1995; Änderungen vom 16. Januar 2001 am 16. Januar 2001 (Abl 2001 293), vom 18. Dezember 2007 am 1. Januar 2008 (Abl 2008 8), vom 23. Dezember 2008 am 1. Januar 2009 (Abl 2008 2697), vom 15. Dezember 2009 am 1. Januar 2010 (Abl 2009 2933), vom 18. Dezember 2012 am 1. Januar 2013 (Abl 2012 2958), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2977), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452) vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849) vom 15. Dezember am 1. Januar 2016 (Abl 2015 2899), vom 20. Dezember 2022 am 1. Januar 2023 (Abl 2022 3168) und vom 10. Dezember 2024 am 1. Januar 2025 (Abl 2024 3120) in Kraft getreten.
