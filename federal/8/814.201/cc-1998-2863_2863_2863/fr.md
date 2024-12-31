@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863"
 title: "Ordonnance du 28 octobre 1998 sur la protection des eaux (OEaux)"
 short: "OEaux"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20230201-fr-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2863_2863_2863/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2863_2863_2863-20250101-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection des eaux
 
 (OEaux)
 
-du 28 octobre 1998 (État le 1<sup>er</sup> février 2023)
+du 28 octobre 1998 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -1191,7 +1191,7 @@ Les installations et les éléments d’installation qui ont été construits co
 - b. 20 m concernant les cours d’eau dont le fond du lit existant mesure plus de 12 m de large;
 - c. 20 m concernant les étendues d’eau d’une superficie supérieure à 0,5 ha.
 
-<sup>3</sup> En lieu et place des critères définis à l’art. 54*b*, al. 1, let. a et b, le montant des indemnités pour des revitalisations réalisées avant le 31 décembre 2024 peut être déterminé en fonction de l’ampleur des mesures.[^112]
+<sup>3</sup> En lieu et place des critères définis à l’art. 54*b*, al. 1, let. a et b, le montant des indemnités pour des revitalisations des eaux réalisées avant le 31 décembre 2028 peut être déterminé en fonction de l’ampleur des mesures.[^112]
 
 <sup>4</sup> L’art. 54*b* al. 5 ne s’applique pas aux revitalisations réalisées avant le 31 décembre 2015.
 
@@ -1857,7 +1857,8 @@ Lorsque les eaux sont polluées par l’exploitation des sols dans les aires d�
 - g. les réservoirs et les conduites enterrés contenant des liquides de nature à polluer les eaux;
 - h. les réservoirs contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 450 l par ouvrage de protection, à l’exception des réservoirs non enterrés pour huile de chauffage et huile diesel destinés à l’approvisionnement en énergie de bâtiments ou d’exploitations pour deux ans au maximum; le volume utile total de ces réservoirs ne doit pas dépasser 30 m<sup>3</sup> par ouvrage de protection;
 - i. les installations d’exploitation contenant des liquides de nature à polluer les eaux, dont le volume utile dépasse 2000 l, à l’exception des installations qui sont admises dans la zone S3 en vertu de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant faible[^121] ou de l’art. 7, al. 2, de l’ordonnance du 30 mars 1994 sur le courant fort[^122].
-- [tab] <sup>2</sup> L’utilisation de produits pour la conservation du bois, de produits phytosanitaires et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6 de l’ORRChim.
+
+<sup>2</sup> L’utilisation de produits pour la conservation du bois, de produits phytosanitaires et d’engrais est régie par les annexes 2.4, ch. 1, 2.5 et 2.6 de l’ORRChim.
 
 #### 221<sup>bis</sup> Zone S<sub>m</sub>
 
@@ -2047,7 +2048,7 @@ Sont abrogés:
 [^79]: RS 822.11
 [^80]: RS 832.20
 [^81]: Introduit par le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 3).
-[^82]: Les normes peuvent être obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch
+[^82]: Les normes peuvent être obtenues contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
 [^83]: Introduit par le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 3).
 [^84]: Introduit par le ch. I de l’O du 16 déc. 2022, en vigueur depuis le 1er fév. 2023 (RO 2023 3).
 [^85]: Nouvelle teneur selon le ch. I de l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1955).
@@ -2077,7 +2078,7 @@ Sont abrogés:
 [^109]: RS 616.1
 [^110]: RO 2006 4291
 [^111]: RO 2011 1955
-[^112]: Nouvelle teneur selon le ch. I 1 de l’O du 17 avr. 2019 sur les adaptations d’ordonnances au développement des conventions-programmes dans le domaine de l’environnement pour la période 2020-2024, en vigueur depuis le 1er janv. 2020 (RO 2019 1487).
+[^112]: Nouvelle teneur selon le ch. I 1 de l’O du 31 mai 2024 concernant l’adaptation d’ordonnances au développement des conventions-programmes dans le domaine de l’environnement pour la période 2025-2028, en vigueur depuis le 1er janv. 2025 (RO 2024 252).
 [^113]: RO 2011 2407
 [^114]: RO 2015 4791
 [^115]: RO 2023 3
