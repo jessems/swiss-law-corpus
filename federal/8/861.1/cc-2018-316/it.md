@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/316"
 title: "Ordinanza del 25 aprile 2018 sugli aiuti finanziari per la custodia di bambini complementare alla famiglia (OACust)"
 short: "OACust"
 lang: "it"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2018-316-20230201-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/316/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2018-316-20250101-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli aiuti finanziari per la custodia di bambini complementare all
 
 (OACust)
 
-del 25 aprile 2018 (Stato 1° febbraio 2023)
+del 25 aprile 2018 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -40,10 +40,10 @@ La presente ordinanza disciplina, per quanto concerne gli aiuti finanziari di cu
 
 La presente ordinanza si applica:
 
-- a. alle strutture secondo il capitolo 2 che iniziano l’attività, aumentano l’offerta o avviano l’esecuzione di un provvedimento al più tardi il 31 dicembre 2024;
-- b. ai progetti a carattere innovativo secondo il capitolo 3 avviati al più tardi il 31 dicembre 2024;
-- c. agli aumenti dei sussidi secondo il capitolo 4 che hanno effetto al più tardi il 31 dicembre 2024;
-- d. ai progetti secondo il capitolo 5, il cui piano dettagliato inizia a essere elaborato al più tardi il 31 dicembre 2024.
+- a. alle strutture secondo il capitolo 2 che iniziano l’attività, aumentano l’offerta in modo significativo o avviano l’esecuzione di un provvedimento al più tardi il 31 dicembre 2026;
+- b. ai progetti a carattere innovativo secondo il capitolo 3 avviati al più tardi il 31 dicembre 2026;
+- c. agli aumenti dei sussidi secondo il capitolo 4 che hanno effetto al più tardi il 31 dicembre 2026;
+- d. ai progetti secondo il capitolo 5 il cui piano dettagliato inizia a essere elaborato al più tardi il 31 dicembre 2026.
 
 # Capitolo 2: Aiuti finanziari per l’istituzione di posti per la custodia di bambini complementare alla famiglia
 
@@ -485,24 +485,33 @@ L’ordinanza del 9 dicembre 2002[^12] sugli aiuti finanziari per la custodia di
 
 <sup>1</sup>
 
-Fino al 28 febbraio 2023 possono essere presentate:
+Fino al 31 marzo 2025 possono essere presentate:
 
-- a. domande di aiuti finanziari per strutture (capitolo 2) che iniziano l’attività, aumentano l’offerta o avviano l’esecuzione di un provvedimento tra il 1° e il 28 febbraio 2023;
-- b. domande di aiuti finanziari per progetti a carattere innovativo (capitolo 3) che iniziano tra il 1° e il 28 febbraio 2023.
+- a. domande di aiuti finanziari per strutture (cap. 2) che iniziano l’attività, aumentano l’offerta in modo significativo o avviano l’esecuzione di un provvedimento tra il 1° gennaio e il 31 marzo 2025;
+- b. domande di aiuti finanziari per progetti a carattere innovativo (cap. 3) che iniziano tra il 1° gennaio e il 31 marzo 2025.
 
 <sup>2</sup>
 
-Fino al 30 dicembre 2024 possono essere presentate:
+Fino al 30 dicembre 2026 possono essere presentate:
 
-- a. domande di aiuti finanziari per strutture (capitolo 2) che iniziano l’attività, aumentano l’offerta o avviano l’esecuzione di un provvedimento al più tardi il 31 dicembre 2024;
-- b. domande di aiuti finanziari per progetti a carattere innovativo (capitolo 3) che iniziano al più tardi il 31 dicembre 2024.
+- a. domande di aiuti finanziari per strutture (cap. 2) che iniziano l’attività, aumentano l’offerta in modo significativo o avviano l’esecuzione di un provvedimento al più tardi il 31 dicembre 2026;
+- b. domande di aiuti finanziari per progetti a carattere innovativo (cap. 3) che iniziano al più tardi il 31 dicembre 2026.
 
 ###### Art. 41[^14] Aiuti finanziari di cui ai capitoli 4 e 5
 
-Fino al 30 dicembre 2024 possono essere presentate:
+<sup>1</sup>
 
-- a. domande di aiuti finanziari per aumenti dei sussidi (capitolo 4) che hanno effetto al più tardi il 31 dicembre 2024;
-- b. domande di aiuti finanziari per progetti (capitolo 5) il cui piano dettagliato inizia a essere elaborato al più tardi il 31 dicembre 2024.
+Fino al 31 marzo 2025 possono essere presentate:
+
+- a. domande di aiuti finanziari per aumenti dei sussidi (cap. 4) che hanno effetto tra il 1° gennaio e il 31 marzo 2025;
+- b. domande di aiuti finanziari per progetti (cap. 5) il cui piano dettagliato inizia a essere elaborato tra il 1° gennaio e il 31 marzo 2025.
+
+<sup>2</sup>
+
+Fino al 30 dicembre 2026 possono essere presentate:
+
+- a. domande di aiuti finanziari per aumenti dei sussidi (cap. 4) che hanno effetto al più tardi il 31 dicembre 2026;
+- b. domande di aiuti finanziari per progetti (cap. 5) il cui piano dettagliato inizia a essere elaborato al più tardi il 31 dicembre 2026.
 
 ## Sezione 3: Entrata in vigore e durata di validità
 
@@ -515,6 +524,8 @@ Fino al 30 dicembre 2024 possono essere presentate:
 <sup>3</sup> La durata di validità di cui al capoverso 2 è prorogata fino al 31 gennaio 2023.
 
 <sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2024.[^16]
+
+<sup>5</sup> La durata di validità della presente ordinanza è prorogata fino al 31 dicembre 2026.[^17]
 
 Allegato 1
 
@@ -588,18 +599,19 @@ Legenda:
 - ∑ = somma del numero di posti per blocco orario e per settimana
 
 [^1]: RS 861
-[^2]: Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
-[^3]: Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
-[^4]: Per. introdotto dal n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
-[^5]: Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
-[^6]: Per. introdotto dal n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
-[^7]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
+[^2]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° gen. 2025 (RU 2025 101).
+[^3]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
+[^4]: Per. introdotto dalla cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
+[^5]: Nuovo testo giusta la cifra I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
+[^6]: Per. introdotto dalla cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
+[^7]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
 [^8]: RS 211.222.338
 [^9]: RS 211.222.338
-[^10]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
-[^11]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
+[^10]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
+[^11]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
 [^12]: [RU 2003 258, 2011 189, 2015 25]
-[^13]: Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
-[^14]: Nuovo testo giusta il n. I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
-[^15]: Nuovo testo giusta il n. I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
-[^16]: Introdotto dal n. I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
+[^13]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° gen. 2025 (RU 2025 101).
+[^14]: Nuovo testo giusta la cifra I dell’O del 29 gen. 2025, in vigore dal 1° gen. 2025 (RU 2025 101).
+[^15]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 339).
+[^16]: Introdotto dalla cifra I dell’O del 16 dic. 2022, in vigore dal 1° feb. 2023 (RU 2022 868).
+[^17]: Introdotto dalla cifra I dell’O del 29 gen. 2025, in vigore dal 1° gen. 2025 (RU 2025 101).
