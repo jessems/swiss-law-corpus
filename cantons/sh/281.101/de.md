@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "281.101"
 title: "Verordnung über die Betreibungskreise"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/281.101/versions/1439/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/281.101/versions/1931/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14033"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Betreibungskreise
 
-Vom 28.04.2009 (Stand 01.01.2024)
+Vom 28.04.2009 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -25,9 +25,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton Schaffhausen besteht aus einem einzigen Betreibungskreis. Das Betreibungsamt hat seinen Sitz in Schaffhausen.
 
-<sup>2</sup> Das Betreibungsamt Schaffhausen führt im Klettgau eine Regionalstelle mit Neunkirch als Hauptort für die folgenden Gemeinden: Neunkirch, Beggingen, Gächlingen, Hallau, Löhningen, Oberhallau, Schleitheim, Siblingen, Trasadingen und Wilchingen. \*
-
-<sup>3</sup> Der Hauptort hat der Regionalstelle ein geeignetes Amtslokal zur Verfügung zu stellen sowie auf seine Kosten für das nötige Mobiliar und für Heizung und Beleuchtung zu sorgen. Der Kanton liefert die Bürogeräte und das Büromaterial. \*
+<sup>2–3</sup> … \*
 
 ###### § 2 Inkrafttreten
 
@@ -48,6 +46,8 @@ Abl. 2009, S. 635
 | 14.06.2016 | 01.01.2017 | § 1 | totalrevidiert | Abl. 2016, S. 909 |
 | 05.12.2023 | 01.01.2024 | § 1 Abs. 2 | geändert | Abl. 2023, S. 2117 |
 | 05.12.2023 | 01.01.2024 | § 1 Abs. 3 | geändert | Abl. 2023, S. 2117 |
+| 10.12.2024 | 01.01.2025 | § 1 Abs. 2 | aufgehoben | 2024-09 |
+| 10.12.2024 | 01.01.2025 | § 1 Abs. 3 | aufgehoben | 2024-09 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -57,7 +57,9 @@ Abl. 2009, S. 635
 | Ingress | 21.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1881 |
 | § 1 | 14.06.2016 | 01.01.2017 | totalrevidiert | Abl. 2016, S. 909 |
 | § 1 Abs. 2 | 05.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2117 |
+| § 1 Abs. 2 | 10.12.2024 | 01.01.2025 | aufgehoben | 2024-09 |
 | § 1 Abs. 3 | 05.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2117 |
+| § 1 Abs. 3 | 10.12.2024 | 01.01.2025 | aufgehoben | 2024-09 |
 
 [^1]: SR 281.1.
 [^2]: Vom Eidgenössischen Justiz und Polizeidepartement genehmigt am 25. Mai 2009.
