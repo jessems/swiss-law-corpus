@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/230767/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
 
 770.11
 Energiereglement (EnR)
-vom 05.11.2019 (Fassung in Kraft getreten am 01.07.2023)
+vom 05.11.2019 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Energiegesetz des Bundes vom 30. September 2016 (EnG);
@@ -90,6 +90,7 @@ werden, die über den Unterhalt und die Wartung oder kleinere Reparaturarbeiten 
 g) Umnutzung: Ein Bauteil gilt als «von der Umnutzung betroffen», wenn
 daran durch die Umnutzung die Temperaturdifferenz aufgrund der
 Standardnutzung verändert wird.
+
 2
 
 770.11
@@ -100,7 +101,7 @@ Art. 4
 Stand der Technik (Art. 11 EnGe)
 1
 Die in diesem Reglement vorgeschriebenen Massnahmen sind so zu planen
-und auszuführen, dass sie die Werte einhalten, die nach dem Stand der Technik bei Standardnutzung gelten.
+und auszuführen, dass sie die Werte einhalten, die nach dem Stand der Tech nik bei Standardnutzung gelten.
 2
 Ohne ausdrückliche anders lautende Vorschrift gelten als Stand der Technik
 die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der Fachorganisationen, der Konferenz Kantonaler Energiedirektoren (EnDK) und der Konferenz Kantonaler Energiefachstellen (EnFK).
@@ -113,7 +114,7 @@ die Anwendung der neuen Bestimmungen eine Übergangsfrist festlegen.
 Art. 5
 Nachweis für die Energieeffizienz (Art. 11a EnGe)
 1
-Der Nachweis für die Energieeffizienz im Sinne des EnGe ist der Gebäudeenergieausweis der Kantone (GEAK®).
+Der Nachweis für die Energieeffizienz im Sinne des EnGe ist der Gebäudeenergieausweis der Kantone (GEAK).
 2
 Der GEAK gilt für Wohnbauten, Verwaltungsgebäude und Schulen im Sinne der Norm SIA 380/1.
 3
@@ -262,8 +263,11 @@ Befreiung und Erleichterungen
 1
 Von den Anforderungen gemäss Artikel 12 dieses Reglements befreit sind
 Erweiterungen von bestehenden Gebäuden, wenn die neu geschaffene Energiebezugsfläche weniger als 50 m² oder weniger als 20 % der Energiebezugsfläche des bestehenden Gebäudeteiles, höchstens aber 1000 m², beträgt.
-4 Erneuerbare Wärme beim Ersatz einer Wärmeerzeugungsanlage
+4
+
+Erneuerbare Wärme beim Ersatz einer Wärmeerzeugungsanlage
 in einem Wohngebäude
+
 Art. 15
 Grundsätze (Art. 11b Abs. 2 EnGe)
 1
@@ -471,7 +475,10 @@ Elektrizitätsbedarf für Beleuchtung EL gemäss der SIA-Norm 387/4 «Elektrizit
 Die Anforderungen gemäss Absatz 1 gelten als erfüllt, wenn mit dem Hilfsprogramm «Beleuchtung», das von der Konferenz Kantonaler Energiedirektoren zur Verfügung gestellt wird, nachgewiesen wird, dass die Vorgabe an
 die spezifische Leistung pL – die aus Grenz- oder Zielwert gemäss der Norm
 SIA 387/4 berechnet wird – eingehalten wird.
-6 Eigenstromerzeugung in Neubauten
+6
+
+Eigenstromerzeugung in Neubauten
+
 Art. 25
 Grundsätze (Art. 11b Abs. 3 EnGe)
 1
@@ -643,7 +650,10 @@ h) Elektrizitätserzeugung (Art. 19 EnGe).
 
 Energie – R
 
-9a Beleuchtung
+9a
+
+Beleuchtung
+
 Art. 34a Öffentliche Beleuchtung (Art. 5 Abs. 7 EnGe)
 1
 Zwischen Mitternacht und fünf Uhr morgens praktizieren der Staat und die
@@ -687,6 +697,7 @@ Anwendung des Minergie-P- oder Minergie-A-Standards
 1
 Neue oder vollständig renovierte öffentliche Bauten müssen den Kriterien
 zur Verleihung des Minergie-P®- oder Minergie-A®-Labels gemäss dem Reglement zur Nutzung der Qualitätsmarke des Vereins Minergie oder gleichwertigen Kriterien entsprechen.
+
 15
 
 770.11
@@ -795,22 +806,24 @@ geforderten U-Werte nicht realisierbar sind, Erleichterungen gewährt
 werden.
 d) Die U-Wert-Verbesserung der geförderten Bauteile beträgt mindestens
 0,07 W/(m²·K).
-e) Ab einem beantragten Förderbeitrag von 10'000 Franken muss ein
-GEAK Plus für das Gebäude vorgelegt werden.
+e) Ab einem beantragten Förderbeitrag von 10'000 Franken muss ein GEAK Plus für das Gebäude vorgelegt werden.
 2
-Der Beitragssatz beläuft sich auf 60 Franken pro m² wärmegedämmtes Bauteil.
+Der Beitragssatz beträgt 50 Franken pro Quadratmeter wärmegedämmtes
+Bauteil.
+2a
+Falls jedoch im Jahr vor dem Förderantrag gestützt auf Artikel 54b dieses
+Reglements ein Förderbeitrag für die Erstellung eines GEAK Plus gewährt
+wurde, wird der Gesamtbetrag der Finanzhilfe reduziert um:
+a) 1000 Franken für ein Einfamilienhaus;
+b) 1500 Franken für alle anderen Gebäudekategorien.
 3
 Der blosse Austausch der Fenster ist nicht förderberechtigt.
 4
-Diese Massnahme kann nicht mit anderen Fördermassnahmen zur Verbesserung der Gebäudehülle gemäss diesem Reglement kombiniert werden.
-Art. 43
-Holzfeuerung mit Tagesbehälter (M-02 HFM 2015)
-1
-Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
-erfüllt sind:
-a) Die Anlage wird als Hauptheizung eingesetzt.
-b) Die Anlage ersetzt eine Öl-, Erdgas- oder ortsfeste elektrische Widerstandsheizung.
-c) Die Anlage hält die geltenden Vorschriften der Luftreinhalte-Verordnung des Bundes (LRV) ein.
+Diese Massnahme kann nicht mit anderen Fördermassnahmen zur Verbesserung der Gebäudehülle gemäss diesem Reglement kombiniert werden, mit
+Ausnahme der Massnahme nach Artikel 52a dieses Reglements.
+5
+Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig.
+
 1)
 
 Anmerkung des Autors: Harmonisiertes Fördermodell der Kantone, das am 21. August 2015
@@ -822,17 +835,25 @@ von der Konferenz der kantonalen Energiedirektoren verabschiedet wurde.
 
 Energie – R
 
-d)
-
-Die Anlage verfügt über das Qualitätssiegel Holzenergie Schweiz oder
-ein gleichwertiges Label sowie über die Leistungsgarantie (zur Offerte)
-von EnergieSchweiz.
+Art. 43
+Holzfeuerung mit Tagesbehälter (M-02 HFM 2015)
+1
+Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
+erfüllt sind:
+a) Die Anlage wird als Hauptheizung eingesetzt.
+b) Die Anlage ersetzt eine Öl-, Erdgas- oder ortsfeste elektrische Widerstandsheizung.
+c) Die Anlage hält die geltenden Vorschriften der Luftreinhalte-Verordnung des Bundes (LRV) ein.
+d) Die Anlage muss über eine Leistungserklärung gemäss der Verordnung
+über Bauprodukte (BauPV), eine Konformitätserklärung gemäss der
+Verordnung über die Anforderungen an die Energieeffizienz serienmässig hergestellter Anlagen, Fahrzeuge und Geräte (EnEV) und über eine
+Leistungsgarantie (in Ergänzung der Offerte) von EnergieSchweiz verfügen.
 2
 Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
 a) Pauschalbeitrag von 3000 Franken pro Anlage;
-b) Zusatzbeitrag von 8000 Franken für die Erstinstallation eines Wärmeverteilsystems in einem Einfamilienhaus, 5000 Franken pro Nutzeinheit
-in einem Mehrfamilienhaus und 500 Franken pro kWth bei anderen Gebäudekategorien;
+b) …
 c) Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
+3
+Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig.
 Art. 44
 
 Automatische Holzfeuerung bis zu einer Leistung von 70 kW
@@ -843,46 +864,51 @@ erfüllt sind:
 a) Die Anlage wird als Hauptheizung eingesetzt.
 b) Die Anlage ersetzt eine Öl-, Erdgas- oder ortsfeste elektrische Widerstandsheizung.
 c) Die Anlage hält die geltenden Vorschriften der Luftreinhalte-Verordnung des Bundes (LRV) ein.
-d) Die Anlage verfügt über das Qualitätssiegel Holzenergie Schweiz oder
-ein gleichwertiges Label sowie über die Leistungsgarantie (zur Offerte)
-von EnergieSchweiz.
+d) Die Anlage muss über eine Leistungserklärung gemäss BauPV, eine
+Konformitätserklärung gemäss EnEV und über eine Leistungsgarantie
+(in Ergänzung der Offerte) von EnergieSchweiz verfügen.
 2
 Handbeschickte Öfen und Heizkessel sind nicht förderberechtigt.
 3
 Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
 a) 3000 Franken pro Anlage sowie 50 Franken pro kWth;
-b) Zusatzbeitrag von 8000 Franken für die Erstinstallation eines Wärmeverteilsystems in einem Einfamilienhaus, 5000 Franken pro Nutzeinheit
-in einem Mehrfamilienhaus und 500 Franken pro kWth bei anderen Gebäudekategorien;
-c) Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
-
 19
 
 770.11
 
 Energie – R
 
+b)
+c)
+
+…
+Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
+4
+Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig.
 Art. 45
 
-Automatische Holzfeuerung mit einer Leistung über 70 kW (M04 HFM 2015)
+Automatische Holzfeuerung mit einer Leistung über 70 kW (IP04)
 1
-Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
-erfüllt sind:
-a) Die Anlage mit Wärmenetz weist eine Feuerungswärmeleistung von
-höchstens 300 kWth auf. Bei Anlagen ohne Wärmenetz ist der Leistungsbereich nicht beschränkt.
-b) Die Anlage ersetzt eine Öl-, Erdgas- oder ortsfeste elektrische Widerstandsheizung.
-c) Die Anlage hält die geltenden Vorschriften der Luftreinhalte-Verordnung des Bundes (LRV) ein.
-d) Die Anlage verfügt über das Qualitätssiegel Holzenergie Schweiz oder
-ein gleichwertiges Label sowie über die Leistungsgarantie (zur Offerte)
-von EnergieSchweiz.
+Förderbeiträge können gewährt werden, wenn die Voraussetzungen nach
+Anhang 6a, Ziffer 1.1 EnV erfüllt sind.
+a) …
+b) …
+c) …
+d) …
 2
-Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
-a) bis 500 kWth, 180 Franken pro kWth;
-b) ab 500 kWth, 40'000 Franken pro Anlage sowie 100 Franken pro kWth;
-c) Zusatzbeitrag von 8000 Franken für die Erstinstallation eines Wärmeverteilsystems in einem Einfamilienhaus, 5000 Franken pro Nutzeinheit
-in einem Mehrfamilienhaus und 500 Franken pro kWth bei anderen Gebäudekategorien;
-d) Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
+In Gebieten mit Pflicht zum Anschluss an eine Fernheizung werden keine
+Förderbeiträge ausgerichtet.
+a) …
+b) …
+c) …
+d) …
+3
+Die Finanzhilfe beträgt 360 Franken pro kWth.
+4
+Die Zusicherung bleibt drei Jahre ab dem Datum des Entscheids gültig.
 Art. 46
-Luft/Wasser-Wärmepumpe (M-05 HFM 2015)
+
+Luft/Wasser-Wärmepumpe bis zu einer Leistung von 70 kW (M05 HFM 2015)
 1
 Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
 erfüllt sind:
@@ -910,22 +936,46 @@ mindestens 2,5.
 2
 Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
 a) 3500 Franken pro Anlage sowie 150 Franken pro kWth;
-b) Zusatzbeitrag von 8000 Franken für die Erstinstallation eines Wärmeverteilsystems in einem Einfamilienhaus, 5000 Franken pro Nutzeinheit
-in einem Mehrfamilienhaus und 500 Franken pro kWth bei anderen Gebäudekategorien;
+b) …
 c) Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
-Art. 47
-Sole/Wasser-, Wasser/Wasser-Wärmepumpe (M-06 HFM 2015)
+3
+Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig.
+Art. 46a
+
+Luft/Wasser-Wärmepumpe mit einer Leistung über 70 kW (IP05)
 1
-Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
-erfüllt sind:
+Förderbeiträge können gewährt werden, wenn die Voraussetzungen nach
+Anhang 6a, Ziffer 1.2 EnV erfüllt sind.
+2
+In Gebieten mit Pflicht zum Anschluss an eine Fernheizung werden keine
+Förderbeiträge ausgerichtet.
+3
+Die Finanzhilfe beträgt 4000 Franken pro Anlage sowie 250 Franken pro
+kWth.
+4
+Die Zusicherung bleibt drei Jahre ab dem Datum des Entscheids gültig.
+Art. 47
+
+Sole/Wasser- und Wasser/Wasser-Wärmepumpe bis zu einer
+Leistung von 70 kW (M-06 HFM 2015)
+1
+Förderbeiträge können für die Anlage gewährt werden, wenn die folgenden
+Bedingungen erfüllt sind:
 a) Die Anlage ist eine Elektromotor-Wärmepumpe.
-b) Die Anlage mit Wärmenetz weist eine Feuerungswärmeleistung von
-höchstens 200 kWth auf. Bei Anlagen ohne Wärmenetz ist der Leistungsbereich nicht beschränkt.
+b) …
 c) Die Anlage wird als Hauptheizung eingesetzt.
 d) Die Anlage ersetzt eine Öl-, Erdgas- oder ortsfeste elektrische Widerstandsheizung.
 e) Die Anlage wird in einem Gebäude eingebaut, dessen Gebäudehülle
 nach GEAK mindestens die Energieklasse E erreicht.
+
+21
+
+770.11
+
+Energie – R
+
 f)
+
 Es handelt sich um ein Wärmepumpen-System-Modul (WPSM), soweit
 dies für die installierte thermische Nennleistung anwendbar ist.
 g) Die Wärmepumpe verfügt über ein in der Schweiz gültiges internationales oder nationales Wärmepumpen-Gütesiegel sowie über eine Leistungsgarantie (zur Offerte) von EnergieSchweiz, falls es sich nicht um
@@ -933,45 +983,38 @@ ein WPSM handelt.
 h) Die Bohrfirma verfügt über ein «Gütesiegel für Erdwärmesonden-Bohrfirmen». Falls die Bohrfirma nicht im Besitze des Gütesiegels ist, muss
 sie eine von einem diplomierten Geologen gemäss der Norm SIA 384/6
 erstellte Bohraufnahme liefern.
-21
-
-770.11
-
-Energie – R
-
+2
 Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
-a) bis 100 kWth, 5000 Franken pro Anlage sowie 300 Franken pro kWth;
-b) von 100 bis 250 kWth, 27'000 Franken pro Anlage sowie 80 Franken
-pro kWth;
-c) von 250 bis 500 kWth, 2400 Franken pro Anlage sowie 180 Franken pro
-kWth;
-d) ab 500kWth, 42'400 Franken pro Anlage sowie 100 Franken pro kWth;
-e) Zusatzbeitrag von 8000 Franken für die Erstinstallation eines Wärmeverteilsystems in einem Einfamilienhaus, 5000 Franken pro Nutzeinheit
-in einem Mehrfamilienhaus und 500 Franken pro kWth bei anderen Gebäudekategorien;
+a) 5000 Franken pro Anlage sowie 300 Franken pro kWth;
+b) …
+c) …
+d) …
+e) …
 f)
 Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
-2
+3
+Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig.
+Art. 47a
 
+Sole/Wasser- und Wasser/Wasser-Wärmepumpe mit einer Leistung über 70 kW (IP-06)
+1
+Förderbeiträge können gewährt werden, wenn die Voraussetzungen nach
+Anhang 6a, Ziffer 1.3 EnV erfüllt sind.
+2
+In Gebieten mit Pflicht zum Anschluss an eine Fernheizung werden keine
+Förderbeiträge ausgerichtet.
+3
+Die Finanzhilfe beträgt 700 Franken pro kWth.
+4
+Die Zusicherung bleibt drei Jahre ab dem Datum des Entscheids gültig.
 Art. 48
-Anschluss an ein Wärmenetz (M-07 HFM 2015)
+
+Anschluss an ein Wärmenetz bis zu einer Leistung von 70 kW
+(M-07 HFM 2015)
 1
 Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
 erfüllt sind:
 a) Die Anlage ersetzt eine Öl-, Erdgas- oder ortsfeste elektrische Widerstandsheizung.
-b) Die bezogene Wärme stammt hauptsächlich aus erneuerbaren Energien
-oder Abwärme.
-c) Die Wärmenetzbetreiber stellen dem Kanton die notwendigen Angaben
-zur Vermeidung von Doppelzählungen im Sinne des HFM 2015 zur
-Verfügung.
-2
-Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
-a) bis 100 kWth, 5000 Franken pro Anlage sowie 30 Franken pro kWth;
-b) von 100 bis 250 kWth, 6000 Franken pro Anlage sowie 20 Franken
-prokWth;
-c) ab 250 kWth, 9000 Franken pro Anlage sowie 10 Franken pro kWth;
-d) Zusatzbeitrag von 8000 Franken für die Erstinstallation eines Wärmeverteilsystems in einem Einfamilienhaus, 5000 Franken pro Nutzeinheit
-in einem Mehrfamilienhaus und 500 Franken pro kWth bei anderen Gebäudekategorien;
-e) Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
 
 22
 
@@ -979,8 +1022,37 @@ e) Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der di
 
 Energie – R
 
+b)
+
+Die bezogene Wärme stammt hauptsächlich aus erneuerbaren Energien
+oder Abwärme.
+c) Die Wärmenetzbetreiber stellen dem Kanton die notwendigen Angaben
+zur Vermeidung von Doppelzählungen im Sinne des HFM 2015 zur
+Verfügung.
+2
+Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
+a) 5000 Franken pro Anlage sowie 30 Franken pro kWth;
+b) …
+c) …
+d) …
+e) Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
+3
+Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig.
+Art. 48a
+
+Anschluss an ein Wärmenetz mit einer Leistung über 70 kW (IP07)
+1
+Förderbeiträge können gewährt werden, wenn die Voraussetzungen nach
+Anhang 6a, Ziffer 1.4 EnV erfüllt sind.
+2
+Die Finanzhilfe beträgt 16'000 Franken pro Anlage sowie 80 Franken pro
+kWth.
+3
+Die Zusicherung bleibt drei Jahre ab dem Datum des Entscheids gültig.
 Art. 49
-Solarkollektoranlagen (M-08 HFM 2015)
+
+Solarkollektoranlage bis zu einer Leistung von 70 kW (M-08
+HFM 2015)
 1
 Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
 erfüllt sind:
@@ -991,7 +1063,16 @@ b) Die Kollektoren sind auf der Website www.kollektorliste.ch aufgeführt.
 c) Die Anlage verfügt über eine Leistungsgarantie (VLG) von Swissolar/
 EnergieSchweiz.
 d) Die thermische Kollektor-Nennleistung von Neuanlagen beträgt mindestens 2 kW.
-e) Anlagen mit einer thermischen Kollektor-Nennleistung von über 20 kW
+
+23
+
+770.11
+
+Energie – R
+
+e)
+
+Anlagen mit einer thermischen Kollektor-Nennleistung von über 20 kW
 verfügen über eine aktive Anlagenüberwachung gemäss Vorgaben von
 Swissolar.
 f)
@@ -1004,9 +1085,20 @@ kW.
 3
 Luftkollektoren, Heutrocknungs- und Schwimmbadheizungsanlagen sind
 nicht förderberechtigt.
+4
+Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig.
+Art. 49a Solarkollektoranlage mit einer Leistung über 70 kW (IP-08)
+1
+Förderbeiträge können gewährt werden, wenn die Voraussetzungen nach
+Anhang 6a, Ziffer 2 EnV erfüllt sind.
+2
+Die Finanzhilfe beträgt 20'000 Franken pro Anlage sowie 1000 Franken pro
+kW.
+3
+Die Zusicherung bleibt drei Jahre ab dem Datum des Entscheids gültig.
 Art. 50
 
-Verbesserung der GEAK-Klasse der Gebäudehülle und der Gesamtenergieeffizienz (M-010 HFM 2015)
+Verbesserung der GEAK-Klasse der Gebäudehülle und der Gesamtenergieeffizienz (M-10 HFM 2015)
 1
 Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
 erfüllt sind:
@@ -1014,40 +1106,35 @@ a) Die Baubewilligung für das Gebäude wurde vor dem Jahr 2000 ausgestellt.
 b) Für das Gebäude muss ein GEAK erstellt werden können.
 c) Die Verbesserung der GEAK-Effizienzklasse betrifft die Gebäudehülle
 und die Gesamtenergieeffizienz.
-d) Ein GEAK Plus muss vor Beginn der Arbeiten vorgelegt werden.
+d) Ein GEAK Plus wird vor Beginn der Arbeiten vorgelegt.
+e) Die Grenzwerte für Sanierungen gemäss der Norm SIA 380/1 werden
+eingehalten.
 2
-Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
+Bei der Gebäudehülle und der Gesamtenergieeffizienz wird die kleinere
+Verbesserung der Effizienzklasse berücksichtigt. Die Finanzhilfe wird nach
+den folgenden Grundsätzen festgelegt:
 Verbesserung
 
-Einfamilienhaus
-
-Mehrfamilienhaus
-
-Nicht-Wohnbau
-
 + 2 Klassen
+2)
+
+Einfamilienhaus
 
 75 Fr./m² EBF
 
 2)
 
+Mehrfamilienhaus
+
+Nicht-Wohnbau
+
 50 Fr./m² EBF
 
 30 Fr./m² EBF
 
-+ 3 Klassen
-
-100 Fr./m² EBF
-
-60 Fr./m² EBF
-
-40 Fr./m² EBF
-
-2)
-
 Anmerkung des Autors: EBF = Energiebezugsfläche.
 
-23
+24
 
 770.11
 
@@ -1059,6 +1146,14 @@ Einfamilienhaus
 Mehrfamilienhaus
 
 Nicht-Wohnbau
+
++ 3 Klassen
+
+100 Fr./m² EBF
+
+60 Fr./m² EBF
+
+40 Fr./m² EBF
 
 + 4 Klassen
 
@@ -1084,12 +1179,21 @@ Nicht-Wohnbau
 
 100 Fr./m² EBF
 
-Diese Massnahme kann nicht mit anderen Fördermassnahmen zur Verbesserung der Gebäudehülle gemäss diesem Reglement kombiniert werden.
+Falls jedoch im Jahr vor dem Förderantrag gestützt auf Artikel 54b dieses
+Reglements ein Förderbeitrag für die Erstellung eines GEAK Plus gewährt
+wurde, wird der Gesamtbetrag der Finanzhilfe reduziert um
+a) 1000 Franken für ein Einfamilienhaus;
+b) 1500 Franken für alle anderen Gebäudekategorien.
 3
+Diese Massnahme kann nicht mit anderen Fördermassnahmen gemäss diesem Reglement kombiniert werden, mit Ausnahme der Massnahmen nach
+Artikel 52a, 54c und 54d dieses Reglements.
+4
+Die Zusicherung bleibt drei Jahre ab dem Datum des Entscheids gültig.
+2a
 
 Art. 51
 
-Umfassende Gesamtsanierung mit Minergie-Zertifikat (M-012
+Umfassende Gesamtsanierung mit Minergie-Zertifikat (M-12
 HFM 2015)
 1
 Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
@@ -1131,69 +1235,15 @@ Zusatzbeitrag ECO
 
 10 Fr./m² EBF
 
-Diese Massnahme kann nicht mit anderen Fördermassnahmen zur Verbesserung der Gebäudehülle gemäss diesem Reglement kombiniert werden.
+Diese Massnahme kann nicht mit anderen Fördermassnahmen gemäss diesem Reglement kombiniert werden, mit Ausnahme der Massnahmen nach
+Artikel 54c und 54d dieses Reglements.
+4
+Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig.
 3
 
 Art. 52
 
 …
-
-Art. 53
-
-…
-
-Art. 54
-
-Neubau/Erweiterung Wärmenetz, Neubau / Erweiterung Wärmeerzeugungsanlage (M-018 HFM 2015)
-1
-Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
-erfüllt sind:
-a) Aufgrund des Netzneubaus/der Netzerweiterung oder des Neubaus/der
-Erweiterung von Wärmeerzeugungsanlagen wird gegenüber dem Zustand vor der Umsetzung zusätzlich Wärme aus erneuerbaren Energien
-oder Abwärme verteilt.
-b) Die zusätzlich verteilte Wärme wird für die Erzeugung von Raumwärme und Warmwasser eingesetzt.
-24
-
-770.11
-
-Energie – R
-
-c)
-d)
-
-Die Wärmelieferung erfolgt an bestehende Bauten.
-Eine Kombinierung mit der Massnahme «Anschluss an ein Wärmenetz» gemäss Artikel 48 dieses Reglements ist möglich.
-e) Die Wärmenetzbetreiber stellen dem Kanton die notwendigen Angaben
-zur Vermeidung von Doppelzählungen im Sinne des HFM 2015 zur
-Verfügung.
-2
-Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
-a) Neubau/Erweiterung Wärmenetz: 40 Franken pro MWh/Jahr;
-b) Neubau/Erweiterung Wärmeerzeugungszentrale: 130 Franken pro
-MWh/Jahr.
-Art. 54a Ladestation für Elektrofahrzeuge
-1
-Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
-erfüllt sind:
-a) Die Ladestation muss fest installiert sein und einen privaten Parkplatz
-eines Ein- oder Mehrfamilienhauses, einschliesslich Stockwerkeigentum, ausrüsten.
-b) Die Nennleistung pro Ladestation muss mindestens 11 kW betragen.
-c) Der technische Anschluss der Anlage muss vom Verteilnetzbetreiber
-genehmigt werden.
-d) Die Ladestation wird allein mit Strom aus erneuerbaren Energiequellen
-betrieben. Der Strom wird vor Ort erzeugt oder beim Elektrizitätsversorgungsunternehmen erworben.
-e) Die Anlage muss kontrolliert und mit einem Sicherheitsnachweis im
-Sinne der Verordnung des Bundesrats vom 7. November 2001 über
-elektrische Niederspannungsinstallationen (NIV) zum Betrieb freigegeben werden.
-f)
-Pro Wohneinheit kann nur eine Ladestation gefördert werden.
-2
-Die Finanzhilfe wird nach den folgenden Grundsätzen festgelegt:
-a) 500 Franken für eine Ladestation an einem neuen Parkplatz;
-b) 1000 Franken für eine Ladestation an einem bestehenden Parkplatz.
-3
-Die Massnahme gilt bis spätestens am 31. Dezember 2023 oder bis die dafür
-bereitgestellten Mittel aufgebraucht sind.
 
 25
 
@@ -1201,27 +1251,105 @@ bereitgestellten Mittel aufgebraucht sind.
 
 Energie – R
 
-Art. 54b Gebäudeenergieausweis der Kantone Plus (GEAK® Plus)
+Art. 52a
+
+Vollständige Gebäudesanierung (Bonus für die Energieeffizienz
+der Gebäudehülle) (IP-14)
+1
+Förderbeiträge können gewährt werden, wenn die Voraussetzungen nach
+Anhang 6a, Ziffer 4 EnV erfüllt sind.
+2
+Der Beitragssatz beträgt 60 Franken pro Quadratmeter wärmegedämmtes
+Bauteil sofern mindestens 90 % aller Hauptflächen des Gebäudes (Fassade
+und Dach ohne Wände und Boden gegen Erdreich) gemäss den Anforderungen der Massnahme nach Artikel 42 dieses Reglements wärmegedämmt werden. Diese Massnahme kann nur mit der Massnahme nach Artikel 42 dieses
+Reglements kombiniert werden.
+3
+Der Beitragssatz beträgt 30 Franken pro Quadratmeter Energiebezugsfläche,
+sofern das Gebäude nach der Sanierung für die Gebäudehülle die GEAKEffizienzklasse C oder B aufweist. Diese Massnahme kann nur mit der Massnahme nach Artikel 50 dieses Reglements kombiniert werden.
+4
+Die Zusicherung bleibt zwei Jahre gültig, falls sie mit der Massnahme nach
+Artikel 42 dieses Reglements kombiniert wird. Sie bleibt drei Jahre gültig,
+falls sie mit der Massnahme nach Artikel 50 kombiniert wird.
+Art. 53
+
+…
+
+Art. 54
+
+…
+
+Art. 54a
+
+…
+
+Art. 54b Gebäudeenergieausweis der Kantone Plus (GEAK Plus)
 1
 Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
 erfüllt sind:
 a) Die Baubewilligung für das Gebäude wurde vor dem Jahr 2000 ausgestellt.
-b) Der GEAK® Plus wird von einer Person ausgestellt, die sich auf der
-Liste der Expertinnen und Experten befindet, die von der GEAK®-Organisation zertifiziert sind.
-c) Der GEAK® Plus wird fachgerecht erstellt, von der zertifizierten Expertin oder vom zertifizierten Experten unterschrieben und in der
-GEAK®-Datenbank veröffentlicht.
+b) Die Verfasserin oder der Verfasser des GEAK Plus muss in der Liste
+der vom GEAK-Verein zertifizierten Expertinnen und Experten aufgeführt sein;
+c) Der GEAK Plus wird fachgerecht erstellt, von der zertifizierten Expertin oder vom zertifizierten Experten unterschrieben und in der GEAKDatenbank veröffentlicht;
 d) Der Bericht enthält neben dem Ausgangszustand mindestens zwei Varianten, wobei eine davon eine Gesamtsanierung abbildet.
 e) Die Offerte der zertifizierten Expertin oder des zertifizierten Experten
 muss mindestens eine einstündige Beratung bei der Übergabe des Berichts an die Eigentümerin oder den Eigentümer beinhalten.
+26
+
+770.11
+
+Energie – R
+
 f)
-Bei mehreren Gebäude-Identifikationsnummern (eidgenössischer Gebäudeidentifikator, EGID) oder bei identischen Gebäuden kann der Förderbeitrag auf ein einziges Gesuch beschränkt werden.
+
+Bei mehreren Gebäude-Identifikationsnummern (eidgenössischer Gebäudeidentifikator, EGID) oder bei identischen Gebäuden kann der Förderbeitrag auf ein einziges Gesuch beschränkt werden;
+g) Für die Erstellung des GEAK Plus besteht keine gesetzliche Pflicht.
 2
 Die Finanzhilfe wird nach den folgenden Grundsätzen festgelegt:
 a) 1000 Franken für ein Einfamilienhaus;
 b) 1500 Franken für alle anderen Gebäudekategorien.
 3
-Die Massnahme gilt bis spätestens am 31. Dezember 2024 oder bis die dafür
+Die Massnahme gilt bis spätestens am 31. Dezember 2026 oder bis die dafür
 bereitgestellten Mittel aufgebraucht sind.
+4
+Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig.
+Art. 54c Unterstützung von Eigenverbrauchsgemeinschaften
+1
+Finanzhilfen können gewährt werden, wenn die folgenden Bedingungen kumulativ erfüllt sind:
+a) Ein neuer Zusammenschluss zum Eigenverbrauch (ZEV) oder ein ähnliches Modell wird geschaffen.
+b) Ein eigener Stromzähler wird zusätzlich eingebaut.
+c) Der Zusammenschluss mehrerer Verbraucher muss mindestens ein bestehendes Gebäude einschliessen.
+d) Die Leistung der Anlage oder der Anlagen muss mindestens 10 % der
+gesamten Anschlussleistung der Gemeinschaft entsprechen.
+e) Der technische Anschluss der Anlage an das Stromverteilnetz muss
+vom Verteilnetzbetreiber validiert werden.
+f)
+Die Anlage muss kontrolliert und mit einem Sicherheitsnachweis im
+Sinne der NIV zum Betrieb freigegeben werden.
+2
+Die Finanzhilfe entspricht einem Pauschalbetrag von 750 Franken pro
+Eigenverbrauchsgemeinschaft.
+3
+Die Massnahme gilt bis am 31. Dezember 2026 oder bis die dafür bereitgestellten Mittel aufgebraucht sind.
+Art. 54d
+
+Ersatz von dezentralen elektrischen Widerstandsheizungen oder
+von dezentralen, mit fossilen Energien betriebenen Heizungen
+(IP-19)
+1
+Förderbeiträge können gewährt werden, wenn die Voraussetzungen nach
+Anhang 6a, Ziffer 3 EnV erfüllt sind.
+2
+Die Finanzhilfe wird nach den folgenden Grundsätzen festgelegt:
+a) für eine EBF von höchstens 250 m2: 15'000 Franken pro Anlage;
+27
+
+770.11
+
+Energie – R
+
+b) für eine EBF ab 250 m2: 60 Franken pro m2 EBF.
+3
+Die Zusicherung bleibt drei Jahre ab dem Datum des Entscheids gültig.
 Art. 55
 Besondere Vorhaben
 1
@@ -1231,22 +1359,16 @@ von besonderem Interesse sind.
 Art. 56
 Entscheidungsverfahren
 1
-Nur für Massnahmen, die nicht von diesem Reglement und insbesondere
-von den Bestimmungen des Abschnitts 3 vorgeschrieben werden, können Finanzhilfen des Kantons gewährt werden.
+Nur Massnahmen, die das vorliegende Reglement nicht vorschreibt, können
+eine staatliche Finanzhilfe erhalten.
 2
-Für alle Anträge müssen die vom Amt herausgegebenen offiziellen kantonalen Formulare in zwei Exemplaren beim Amt eingereicht werden.
-
-26
-
-770.11
-
-Energie – R
-
+Die vom Amt herausgegebenen offiziellen kantonalen Formulare sind beim
+Amt einzureichen.
+3
 Über die Zusicherung von Finanzhilfen entscheidet das Amt unter Berücksichtigung der im Staatshaushalt zur Verfügung stehenden Mittel.
 4
-Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig;
-nach Ablauf dieser Frist wird der Entscheid ungültig, wenn sich die begünstigte Person nicht meldet und keinen Nachweis erbringt, dass die Arbeiten
-mindestens kurz vor dem Abschluss stehen.
+Nach Ablauf der Gültigkeitsdauer der Zusicherung wird der Entscheid ungültig, wenn sich die begünstigte Person nicht meldet und keinen Nachweis
+erbringt, dass die Arbeiten mindestens kurz vor dem Abschluss stehen.
 5
 Finanzhilfen werden erst ausbezahlt, wenn das Amt die detaillierte Abrechnung erhalten und kontrolliert hat; bei Holzheizungen muss zusätzlich die
 Bestätigung des Amtes für Umwelt über die Einhaltung der LuftreinhalteVerordnung des Bundes (LRV) mitgeliefert werden. Die Zahlungen werden
@@ -1254,21 +1376,29 @@ im Rahmen der im Staatshaushalt zur Verfügung stehenden Mittel ausgeführt.
 6
 Die Beitragsempfänger sind während fünf Jahren nach Inbetriebnahme der
 Anlagen verpflichtet, auf Verlangen des Amts Betriebsbilanzen für diese Anlagen vorzulegen.
-3
-
 Art. 56a Höchstbetrag der Finanzhilfen
 1
 Die Finanzhilfe für die Massnahmen nach Buchstaben a-h beträgt höchstens
 100'000 Franken pro Massnahme.
 a) M-01 (Art. 42);
 b) M-03 (Art. 44);
-c) M-04 (Art. 45);
+c) …
 d) M-06 (Art. 47);
 e) M-07 (Art. 48);
 f)
 M-10 (Art. 50);
-g) M-12 (Art. 51);
-h) M-18 (Art. 54).
+28
+
+770.11
+
+Energie – R
+
+g)
+h)
+
+M-12 (Art. 51);
+…
+
 Art. 57
 Analyse der Effizienz der Fördermassnahmen
 1
@@ -1277,13 +1407,6 @@ der laufenden Fördermassnahmen vor.
 2
 Gestützt auf den vom Amt erstellten Bericht beurteilt der Staatsrat, ob unter
 Berücksichtigung der verfügbaren finanziellen Mittel und der zu erreichenden energiepolitischen Ziele eine Anpassung der Fördermassnahmen erforderlich ist.
-
-27
-
-770.11
-
-Energie – R
-
 13
 
 Vollzugsbestimmungen
@@ -1314,6 +1437,13 @@ und Klimatisierung (ELK) addiert.
 2
 Die Berechnungsformel lautet wie folgt:
 EHWLK (in kWh/m²) = (Qh,eff / η) × g + (Qww / η) × g + ELK × g
+
+29
+
+770.11
+
+Energie – R
+
 A2
 
 ANHANG 2 – Grenzwerte des gewichteten jährlichen
@@ -1346,17 +1476,6 @@ III
 Verwaltung
 
 40 kWh/m²
-
-28
-
-770.11
-
-Energie – R
-Gebäudekategorie
-
-Bezeichnung
-
-Grenzwert EHWLK
 
 IV
 
@@ -1426,6 +1545,8 @@ Art. A3-1
 Bei den Gebäudekategorien I (Mehrfamilienhaus) und II (Einfamilienhaus)
 gilt die Anforderung gemäss Artikel 12 (Neubauten) als eingehalten, wenn
 das Vorhaben einer der folgenden Standardlösungskombinationen entspricht:
+1.
+
 Gebäudehülle – Anforderungen
 
 A
@@ -1435,8 +1556,6 @@ B
 C
 
 D
-
-1.
 
 U-Wert opake Bauteile gegen aussen:
 0,17 W/(m²·K); U-Wert Fenster: 1,00
@@ -1449,6 +1568,23 @@ W/(m²·K); kontrollierte Lüftung (Aussen- und Fortluft)
 ⊠
 
 ⊠
+
+30
+
+E
+
+F
+
+G
+
+770.11
+
+Energie – R
+Gebäudehülle – Anforderungen
+
+A
+
+B
 
 2.
 
@@ -1467,37 +1603,6 @@ U-Wert opake Bauteile gegen aussen:
 W/(m²·K);
 
 ⊠
-
-29
-
-⊠
-
-⊠
-
-E
-
-F
-
-G
-
-770.11
-
-Energie – R
-Gebäudehülle – Anforderungen
-
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-G
 
 4.
 
@@ -1521,6 +1626,20 @@ U-Wert opake Bauteile gegen aussen:
 0,15 W/(m²·K); U-Wert Fenster: 0,80
 W/(m²·K); kontrollierte Lüftung (Aussen- und Fortluft); thermische Solaranlage für Wassererwärmung, Kollektorfläche mind. 7 % der EBF
 
+⊠
+
+C
+
+D
+
+E
+
+F
+
+G
+
+⊠
+
 Standardlösungskombinationen:
 A = elektrische Wärmepumpe – Erdsonde oder Wasser
 B = Automatische Holzfeuerung
@@ -1532,25 +1651,23 @@ G = Fossiler Wärmeerzeuger
 —
 ⊠ Standardlösungskombination ist möglich (Beispiel: «1A»)
 (⊠) Standardlösungskombination ist möglich, aber bereits durch andere abgedeckt (Beispiel: «2A»).
+
+31
+
+770.11
+
+Energie – R
+
 Art. A3-2
 1
 Zusätzliche Bedingungen:
 a) Die Jahresarbeitszahl für gasbetriebene Wärmepumpen muss mindestens 1,4 betragen.
 b) Der Wirkungsgrad der Wärmerückgewinnung bei einer kontrollierten
 Wohnungslüftung muss mindestens 80 % betragen.
-
-30
-
-770.11
-
-Energie – R
-
-c)
-
+c) Fernwärme: Anschluss an ein Netz mit Wärme aus KVA, ARA, oder
+erneuerbaren Energien, sofern der fossile Anteil höchstens 30 % beträgt.
 A4
 
-Fernwärme: Anschluss an ein Netz mit Wärme aus KVA, ARA, oder
-erneuerbaren Energien, sofern der fossile Anteil höchstens 30 % beträgt.
 ANHANG 4 – Standardlösungen für den Wärmeerzeugerersatz
 in Wohnbauten (Art. 15 Abs. 2 Bst. a)
 
@@ -1562,31 +1679,40 @@ werden:
 a) kompletter Fensterersatz entlang der thermischen Gebäudehülle – Bedingung: Ug ≤ 0,7 W/(m²·K), Abstandhalter in Kunststoff oder Edelstahl;
 b) Dämmung der Fassade – Bedingung: U ≤ 0,20 W/(m²·K);
 c) Dämmung des Dachs – Bedingung: U ≤ 0,20 W/(m²·K);
-d) Einbau einer thermischen Solaranlage für die Wassererwärmung – Bedingung: Kollektorfläche ≥ 2 % der Energiebezugsfläche;
-e) Einbau einer kontrollierten Wohnungslüftungsanlage mit Wärmerückgewinnung. Der Wirkungsgrad der Wärmerückgewinnung muss mindestens 70 % betragen;
+d)
+e)
+
 f)
+
+Einbau einer thermischen Solaranlage für die Wassererwärmung – Bedingung: Kollektorfläche ≥ 2 % der Energiebezugsfläche;
+Einbau einer kontrollierten Wohnungslüftungsanlage mit Wärmerückgewinnung. Der Wirkungsgrad der Wärmerückgewinnung muss mindestens 70 % betragen;
 Einbau eines Wärmepumpenboilers.
+
 Art. A4-2
 1
 Eine der folgenden Standardlösungen wird für den Ersatz des Wärmeerzeugers gewählt:
 a) Einbau einer thermischen Solaranlage für Heizung und Wassererwärmung – Bedingung: Kollektorfläche ≥ 7 % der Energiebezugsfläche;
 b) Anschluss an ein Fernwärmenetz, dessen Hauptenergiequelle erneuerbar ist;
-c) Wärmepumpenboiler, der an die Heizanlage angeschlossen ist, und eine
-Photovoltaikanlage. Bedingung: Leistung der Photovoltaikanlage ≥ 5
-Wp/m² Energiebezugsfläche;
-d) Mit erneuerbaren Energien automatisch betriebener Grundlast-Wärmeerzeuger mit bivalent betriebenem fossilem Spitzenlastkessel – Bedingung: Der Grundlast-Wärmeerzeuger wird mit erneuerbaren Energien
-betrieben (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) und deckt mindestens 50 % des Wärmebedarfs;
 
-31
+32
 
 770.11
 
 Energie – R
 
+c)
+
+d)
+
 e)
 f)
 g)
 
+Wärmepumpenboiler, der an die Heizanlage angeschlossen ist, und eine
+Photovoltaikanlage. Bedingung: Leistung der Photovoltaikanlage ≥ 5
+Wp/m² Energiebezugsfläche;
+Mit erneuerbaren Energien automatisch betriebener Grundlast-Wärmeerzeuger mit bivalent betriebenem fossilem Spitzenlastkessel – Bedingung: Der Grundlast-Wärmeerzeuger wird mit erneuerbaren Energien
+betrieben (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) und deckt mindestens 50 % des Wärmebedarfs;
 Einbau einer Wärmepumpe für Heizung und Wassererwärmung;
 Einbau einer automatischen Holzfeuerung für Heizung und Wassererwärmung;
 Bezug von erneuerbaren gasförmigen oder flüssigen Brennstoffen mithilfe von Zertifikaten. Diese Ersatzlösung ist nur zulässig, wenn die Bedingungen nach Artikel A4-3 erfüllt sind.
@@ -1608,6 +1734,13 @@ Energiebezugsfläche (m²) × 100 kWh (pro m² und pro Jahr) × 20 Jahre × 0,4*
 * Die 100 kWh entsprechen dem voraussichtlichen jährlichen Energiebedarf
 für Heizung und Wassererwärmung. Der Faktor von 0,4 entspricht dem erforderlichen Anteil an erneuerbaren Energien (20 %) dividiert durch den
 Gewichtungsfaktor (0,5).
+
+33
+
+770.11
+
+Energie – R
+
 A5
 
 ANHANG 5 – Minimale Dämmstärken bei Wassererwärmern
@@ -1616,12 +1749,6 @@ und Warmwasser- und Wärmespeichern (Art. 17 Abs. 1)
 Art. A5-1
 1
 Wassererwärmer und Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine energetischen Anforderungen bestehen, müssen bezüglich allseitiger Wärmedämmung die folgenden Dämmstärken einhalten:
-
-32
-
-770.11
-
-Energie – R
 Speicherinhalt in Litern Dämmstärke
 
 Dämmstärke
@@ -1730,6 +1857,11 @@ Art. A7-1
 1
 Bei erdverlegten Leitungen dürfen die folgenden Werte nicht überschritten
 werden:
+34
+
+770.11
+
+Energie – R
 DN
 
 Zoll
@@ -1777,18 +1909,6 @@ Flexible Rohre sowie Doppelrohre
 0,22 W/(m·K)
 
 0,27 W/(m·K)
-33
-
-770.11
-
-Energie – R
-DN
-
-Zoll
-
-Starre Rohre
-
-Flexible Rohre sowie Doppelrohre
 
 65
 
@@ -1846,7 +1966,7 @@ Flexible Rohre sowie Doppelrohre
 
 0,40 W/(m·K)
 
-34
+35
 
 770.11
 
@@ -1862,6 +1982,47 @@ Beschluss
 20.06.2023
 20.06.2023
 20.06.2023
+13.11.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
 
 Berührtes Element
 Erlass
@@ -1873,6 +2034,47 @@ Art. 56a
 Abschnitt 9a
 Art. 34a
 Art. 34b
+Art. 54c
+Art. 5 Abs. 1
+Art. 42 Abs. 2
+Art. 42 Abs. 2a
+Art. 42 Abs. 4
+Art. 42 Abs. 5
+Art. 43 Abs. 1, d)
+Art. 43 Abs. 2, b)
+Art. 43 Abs. 3
+Art. 44 Abs. 1, d)
+Art. 44 Abs. 3, b)
+Art. 44 Abs. 4
+Art. 45
+Art. 45 Abs. 1
+Art. 45 Abs. 1, a)
+Art. 45 Abs. 1, b)
+Art. 45 Abs. 1, c)
+Art. 45 Abs. 1, d)
+Art. 45 Abs. 2
+Art. 45 Abs. 2, a)
+Art. 45 Abs. 2, b)
+Art. 45 Abs. 2, c)
+Art. 45 Abs. 2, d)
+Art. 45 Abs. 3
+Art. 45 Abs. 4
+Art. 46
+Art. 46 Abs. 2, b)
+Art. 46 Abs. 3
+Art. 46a
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 1, b)
+Art. 47 Abs. 2, a)
+Art. 47 Abs. 2, b)
+Art. 47 Abs. 2, c)
+Art. 47 Abs. 2, d)
+Art. 47 Abs. 2, e)
+Art. 47 Abs. 3
+Art. 47a
+Art. 48
+Art. 48 Abs. 2, a)
 
 Änderungstyp
 Grunderlass
@@ -1884,6 +2086,49 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+
+36
 
 Inkrafttreten
 01.01.2020
@@ -1895,6 +2140,47 @@ Inkrafttreten
 01.07.2023
 01.07.2023
 01.07.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Quelle (ASF seit 2002)
 2019_095
@@ -1906,61 +2192,680 @@ Quelle (ASF seit 2002)
 2023_053
 2023_053
 2023_053
+2024_091
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+
+770.11
+
+Energie – R
+Beschluss
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+
+Berührtes Element
+Art. 48 Abs. 2, b)
+Art. 48 Abs. 2, c)
+Art. 48 Abs. 2, d)
+Art. 48 Abs. 3
+Art. 48a
+Art. 49
+Art. 49 Abs. 4
+Art. 49a
+Art. 50
+Art. 50 Abs. 1, d)
+Art. 50 Abs. 1, e)
+Art. 50 Abs. 2
+Art. 50 Abs. 2a
+Art. 50 Abs. 3
+Art. 50 Abs. 4
+Art. 51
+Art. 51 Abs. 3
+Art. 51 Abs. 4
+Art. 52a
+Art. 54
+Art. 54a
+Art. 54b
+Art. 54b Abs. 1, b)
+Art. 54b Abs. 1, c)
+Art. 54b Abs. 1, g)
+Art. 54b Abs. 3
+Art. 54b Abs. 4
+Art. 54d
+Art. 56 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 4
+Art. 56a Abs. 1, c)
+Art. 56a Abs. 1, h)
+
+Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+Inkrafttreten
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Quelle (ASF seit 2002)
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
 
 Inkrafttreten
 01.01.2020
+01.01.2025
 01.07.2023
 01.07.2023
 01.07.2023
-01.03.2023
-01.03.2023
-01.07.2022
-01.07.2022
-01.03.2023
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Quelle (ASF seit 2002)
 2019_095
+2024_108
 2023_053
 2023_053
 2023_053
-2023_018
-2023_018
-2022_071
-2022_071
-2023_018
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
 Abschnitt 9a
 Art. 34a
 Art. 34b
-Art. 52
-Art. 53
-Art. 54a
-Art. 54b
-Art. 56a
+Art. 42 Abs. 2
+Art. 42 Abs. 2a
+Art. 42 Abs. 4
+Art. 42 Abs. 5
+Art. 43 Abs. 1, d)
+Art. 43 Abs. 2, b)
+Art. 43 Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 aufgehoben
-aufgehoben
-eingefügt
-eingefügt
 eingefügt
 
 Beschluss
 05.11.2019
+16.12.2024
 20.06.2023
 20.06.2023
 20.06.2023
-14.02.2023
-14.02.2023
-14.06.2022
-14.06.2022
-14.02.2023
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
 
-35
+37
+
+770.11
+
+Energie – R
+Berührtes Element
+Art. 44 Abs. 1, d)
+Art. 44 Abs. 3, b)
+Art. 44 Abs. 4
+Art. 45
+Art. 45 Abs. 1
+Art. 45 Abs. 1, a)
+Art. 45 Abs. 1, b)
+Art. 45 Abs. 1, c)
+Art. 45 Abs. 1, d)
+Art. 45 Abs. 2
+Art. 45 Abs. 2, a)
+Art. 45 Abs. 2, b)
+Art. 45 Abs. 2, c)
+Art. 45 Abs. 2, d)
+Art. 45 Abs. 3
+Art. 45 Abs. 4
+Art. 46
+Art. 46 Abs. 2, b)
+Art. 46 Abs. 3
+Art. 46a
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 1, b)
+Art. 47 Abs. 2, a)
+Art. 47 Abs. 2, b)
+Art. 47 Abs. 2, c)
+Art. 47 Abs. 2, d)
+Art. 47 Abs. 2, e)
+Art. 47 Abs. 3
+Art. 47a
+Art. 48
+Art. 48 Abs. 2, a)
+Art. 48 Abs. 2, b)
+Art. 48 Abs. 2, c)
+Art. 48 Abs. 2, d)
+Art. 48 Abs. 3
+Art. 48a
+Art. 49
+Art. 49 Abs. 4
+Art. 49a
+Art. 50
+Art. 50 Abs. 1, d)
+Art. 50 Abs. 1, e)
+Art. 50 Abs. 2
+Art. 50 Abs. 2a
+Art. 50 Abs. 3
+Art. 50 Abs. 4
+Art. 51
+Art. 51 Abs. 3
+Art. 51 Abs. 4
+Art. 52
+Art. 52a
+
+Änderungstyp
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+
+Beschluss
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+14.02.2023
+16.12.2024
+
+38
+
+Inkrafttreten
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.03.2023
+01.01.2025
+
+Quelle (ASF seit 2002)
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2023_018
+2024_108
+
+770.11
+
+Energie – R
+Berührtes Element
+Art. 53
+Art. 54
+Art. 54a
+Art. 54a
+Art. 54b
+Art. 54b
+Art. 54b Abs. 1, b)
+Art. 54b Abs. 1, c)
+Art. 54b Abs. 1, g)
+Art. 54b Abs. 3
+Art. 54b Abs. 4
+Art. 54c
+Art. 54d
+Art. 56 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 4
+Art. 56a
+Art. 56a Abs. 1, c)
+Art. 56a Abs. 1, h)
+
+Änderungstyp
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+
+Beschluss
+14.02.2023
+16.12.2024
+14.06.2022
+16.12.2024
+14.06.2022
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+13.11.2024
+16.12.2024
+16.12.2024
+16.12.2024
+16.12.2024
+14.02.2023
+16.12.2024
+16.12.2024
+
+39
+
+Inkrafttreten
+01.03.2023
+01.01.2025
+01.07.2022
+01.01.2025
+01.07.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.03.2023
+01.01.2025
+01.01.2025
+
+Quelle (ASF seit 2002)
+2023_018
+2024_108
+2022_071
+2024_108
+2022_071
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_108
+2024_091
+2024_108
+2024_108
+2024_108
+2024_108
+2023_018
+2024_108
+2024_108
