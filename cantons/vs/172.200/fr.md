@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2022-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3080/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3407/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur le personnel de l'Etat du Valais
 
 (OcPers)
 
-du 22.06.2011 (état 01.11.2022)
+du 22.06.2011 (état 01.01.2025)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -173,7 +173,7 @@ ordonne:
 
 <sup>2</sup> Sont considérés comme des subdivisions du statut de l'employé les catégories suivantes:
 
-- a) le statut d'apprenti défini dans le règlement sur les apprentis de l'administration cantonale;
+- a) \* le statut d'apprenti défini dans le règlement sur les apprentis de l'administration cantonale;
 - b) le statut de stagiaire défini par une décision du Conseil d'Etat;
 - c) le statut de semi-protégé défini par une directive du Conseil d'Etat.
 
@@ -205,9 +205,9 @@ ordonne:
 
 <sup>2</sup> Les chefs de département engagent les employés rangés dans les classes de traitement d’aboutissement 11 à 26.
 
-<sup>3</sup> Les chefs de services engagent les semi-protégés, les stagiaires et les employés pour une durée déterminée, si la durée maximale de l'engagement est d'une année, avec possibilité de prolongation pour une nouvelle année au maximum sous réserve de l’application de l’article 21 alinéa 2.
+<sup>3</sup> Les chefs de services engagent les semi-protégés, les stagiaires et les employés pour une durée déterminée, si la durée maximale de l'engagement est d'une année, avec possibilité de prolongation pour une nouvelle année au maximum sous réserve de l’application de l’article 21 alinéa 2. \*
 
-<sup>4</sup> Le SRH engage les apprentis avec préavis des services concernés.
+<sup>4</sup> Le SRH engage les apprentis avec préavis des services concernés. \*
 
 <sup>5</sup> Les employés ne peuvent en principe être engagés que dans la limite du budget annuel alloué pour les dépenses du personnel et dans le cadre du taux d'activité fixé dans l’organigramme du service.
 
@@ -232,9 +232,9 @@ ordonne:
 
 <sup>2</sup> Pour une durée d'engagement maximum d'une année, lors notamment de remplacement ou de travaux urgents, aucune mise au concours n'est nécessaire. L’engagement des employés sans mise au concours ne peut être prolongé au-delà d’une année, sans mise au concours externe.
 
-<sup>3</sup> Dans le cadre de la mobilité professionnelle, les postes à repourvoir rangés dans les classes de traitement 11 à 26 sont mis au concours à l’interne de l'Administration cantonale via l’intranet du SRH (bourse de mobilité interne) ou peuvent, sur demande de l'autorité d'engagement concernée et d'entente avec le SRH, être seulement mis au concours à l’interne du et par le service. Seuls les employés qui ont été engagés par l’autorité compétente au moyen d'une mise au concours externe peuvent être pris en considération pour les mises au concours internes.
+<sup>3</sup> Afin d'encourager la mobilité professionnelle, les postes à repourvoir rangés dans les classes 11 à 26 de l’échelle des salaires, peuvent être mis au concours seulement en interne du service ou de l'administration cantonale. Lorsqu’aucun poste n’est vacant au sein d’un service, une mise au concours d’une fonction peut toujours être faite à l’interne du service, indépendamment de la classe salariale. Toutefois, seuls les employés qui ont été engagés par l’autorité compétente au moyen d’une mise au concours externe peuvent être pris en considération pour les mises aux concours internes. \*
 
-<sup>4</sup> Les postes à repourvoir en externe sont mis au concours par le SRH dans le Bulletin officiel et dans la Bourse de l’emploi électronique du canton. Demeure réservée la publication de la mise au concours dans d'autres moyens de parution. Le SRH peut, sur demande, financer des annonces individuelles notamment quand il s’agit d’une fonction de cadre, de spécialiste ou si le marché du travail le nécessite.
+<sup>4</sup> Les postes à repourvoir en externe sont mis au concours par le SRH dans le Bulletin officiel et dans la Bourse de l’emploi électronique du canton. Demeure réservée la publication de la mise au concours dans d'autres moyens de parution. Le SRH peut, sur demande, financer des annonces individuelles notamment quand il s’agit d’une fonction de cadre, de spécialiste ou si le marché du travail le nécessite. \*
 
 <sup>5</sup> En cas de besoin exceptionnel et dans le cadre des disponibilités financières des départements et des services demandeur, le SRH peut mandater des entreprises spécialisées pour le recrutement d'un cadre.
 
@@ -589,6 +589,11 @@ RCV BO/Abl. 26/2011
 | 18.12.2019 | 01.09.2020 | Art. 45a | introduit | RO/AGS 2020-011 |
 | 26.10.2022 | 01.11.2022 | Art. 29a | introduit | RO/AGS 2022-078 |
 | 26.10.2022 | 01.11.2022 | Art. 34a | introduit | RO/AGS 2022-078 |
+| 20.11.2024 | 01.01.2025 | Art. 17 al. 2, a) | modifié | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 19 al. 3 | modifié | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 19 al. 4 | modifié | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 21 al. 3 | modifié | RO/AGS 2024-133 |
+| 20.11.2024 | 01.01.2025 | Art. 21 al. 4 | modifié | RO/AGS 2024-133 |
 
 # Tableau des modifications par disposition
 
@@ -599,7 +604,12 @@ RCV BO/Abl. 26/2011
 | Art. 7 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 7 al. 4 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 11 al. 2, d) | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
+| Art. 17 al. 2, a) | 20.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-133 |
 | Art. 18a | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-011 |
+| Art. 19 al. 3 | 20.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-133 |
+| Art. 19 al. 4 | 20.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-133 |
+| Art. 21 al. 3 | 20.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-133 |
+| Art. 21 al. 4 | 20.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-133 |
 | Art. 22 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 22 al. 4 | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-011 |
 | Art. 23a | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-011 |
