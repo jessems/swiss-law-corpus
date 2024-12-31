@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.260"
 title: "Gesetz über die Information und den Datenschutz"
 lang: "de"
-version: "2018-01-04"
-source: "https://www.lexfind.ch/tolv/240229/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249078/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32090"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Informations- und Datenschutzgesetz
 
 Gesetz über die Information und den Datenschutz
 (Informations- und Datenschutzgesetz, IDG)
-Vom 9. Juni 2010 (Stand 4. Januar 2018)
+Vom 9. Juni 2010 (Stand 1. Januar 2025)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 08.0637.01 vom 10. Februar 2009
 sowie in den Bericht der Justiz-, Sicherheits- und Sportkommission Nr. 08.0637.02 vom 14. April
@@ -27,40 +27,56 @@ I. Allgemeine Bestimmungen
 1
 2
 
+Gegenstand und Zweck
+
 Dieses Gesetz regelt den Umgang der öffentlichen Organe mit Informationen.
-Es bezweckt,
+Es bezweckt: *
 a)
 das Handeln der öffentlichen Organe transparent zu gestalten und damit die freie Meinungsbildung und die Wahrnehmung der demokratischen Rechte zu fördern, soweit nicht
 überwiegende öffentliche oder private Interessen entgegenstehen, und
-b)
-die Grundrechte von Personen zu schützen, über welche die öffentlichen Organe Personendaten bearbeiten.
+b) *
+die Grundrechte von natürlichen Personen zu schützen, über welche die öffentlichen Organe Personendaten bearbeiten.
 
 § 2
-1
-2
-
-Gegenstand und Zweck
 
 Geltungsbereich
 
 Dieses Gesetz gilt für alle öffentlichen Organe gemäss § 3 Abs. 1.
-Es findet keine Anwendung:
-a)
-soweit ein öffentliches Organ am wirtschaftlichen Wettbewerb teilnimmt und dabei privatrechtlich handelt;
-b)
-in hängigen Verfahren der Zivil- und Strafrechtspflege;
-c)
-in hängigen Verfahren der Verfassungs- und Verwaltungsgerichtsbarkeit.
+Es findet keine Anwendung, soweit ein öffentliches Organ am wirtschaftlichen Wettbewerb teil nimmt und dabei privatrechtlich handelt. Für das Bearbeiten von Personendaten ist das Bundesgesetz
+über den Datenschutz (DSG) vom 19. Juni 1992 1) anwendbar. Die Aufsicht wird von der oder dem
+Datenschutzbeauftragten gemäss §§ 37ff. ausgeübt, ausser bei öffentlichen Organen, die ausschliesslich am wirtschaftlichen Wettbewerb teilnehmen und dabei privatrechtlich handeln. *
+a) *
+…
+b) *
+…
+c) *
+…
+1
+2
 
+In hängigen Verfahren der Zivil- und Strafrechtspflege sowie der Verfassungs- und Verwaltungsgerichtsbarkeit richten sich die Rechte und Ansprüche der betroffenen Person, die Informationspflicht
+des öffentlichen Organs bei der Beschaffung von Personendaten, die Bekanntgabe von Personendaten
+an Verfahrensbeteiligte, die Information der Öffentlichkeit und der allgemeine Informationszugangsanspruch der Öffentlichkeit ausschliesslich nach dem anwendbaren Verfahrensrecht. *
+3
 Abweichende und ergänzende Bestimmungen in anderen Gesetzen bleiben vorbehalten, sofern sie
 den Schutz der Grundrechte von Personen, über welche die öffentlichen Organe Personendaten bearbeiten, im Sinne dieses Gesetzes sicherstellen.
 4
 Der Regierungsrat sorgt dafür, dass interkantonale Institutionen mit baselstädtischer Beteiligung
 einen gleichwertigen Datenschutz gewährleisten.
-3
+2bis
+
+1)
+
+SR 235.1
+
+1
+
+Informations- und Datenschutzgesetz
 
 § 3
 1
+
+153.260
 
 Begriffe
 
@@ -75,37 +91,42 @@ Private, soweit ihnen von Kanton oder Gemeinden die Erfüllung öffentlicher Auf
 übertragen ist.
 
 Informationen im Sinne dieses Gesetzes sind alle Aufzeichnungen, welche die Erfüllung einer öffentlichen Aufgabe betreffen, unabhängig von ihrer Darstellungsform und ihrem Informationsträger.
-2
-
-1
-
-Informations- und Datenschutzgesetz
-
-153.260
-
-Personendaten sind Informationen, die sich auf eine bestimmte oder bestimmbare natürliche oder juristische Person beziehen.
+3
+Personendaten sind Informationen, die sich auf eine bestimmte oder bestimmbare natürliche Person
+beziehen. *
 4
 Besondere Personendaten sind:
-a)
+a) *
 Personendaten, bei deren Bearbeitung eine besondere Gefahr der Grundrechtsverletzung
-besteht, insbesondere Angaben über:
-1.
-die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen Ansichten oder
-Tätigkeiten,
-2.
-die Gesundheit, das Erbgut, die persönliche Geheimsphäre oder die ethnische Herkunft,
-3.
-Massnahmen der sozialen Hilfe und
-4.
-administrative oder strafrechtliche Verfolgungen und Sanktionen.
+besteht (sensitive Personendaten), insbesondere:
+1. *
+Angaben über die religiösen, weltanschaulichen, politischen oder gewerkschaftlichen
+Ansichten oder Tätigkeiten;
+2. *
+Angaben über die Gesundheit, das Erbgut (genetische Daten), die persönliche Geheimsphäre, das Sexualleben, die sexuelle Orientierung oder die ethnische Herkunft;
+3. *
+Angaben über Massnahmen der sozialen Hilfe;
+4. *
+Angaben über administrative oder strafrechtliche Verfolgungen und Sanktionen und
+5. *
+mit speziellen technischen Verfahren gewonnene personenbezogene Daten zu den
+physischen, physiologischen oder verhaltenstypischen Merkmalen einer natürlichen
+Person, welche die eindeutige Identifizierung dieser Person ermöglichen oder bestätigen (biometrische Daten).
 b)
 Zusammenstellungen von Informationen, die eine Beurteilung wesentlicher Aspekte der
 Persönlichkeit einer natürlichen Person erlauben (Persönlichkeitsprofil).
-3
+2
 
-Bearbeiten ist jeder Umgang mit Informationen wie das Beschaffen, Aufbewahren, Verwenden, Verändern, Bekanntgeben oder Vernichten, unabhängig von den angewandten Mitteln und Verfahren.
+Bearbeiten ist jeder Umgang mit Informationen, unabhängig von den angewandten Mitteln und Verfahren, insbesondere das Beschaffen, Aufbewahren, Verwenden, Verändern, Bekanntgeben, Archivieren, Löschen oder Vernichten sowie das Durchführen logischer oder rechnerischer Operationen mit
+diesen Informationen. *
 6
 Bekanntgeben ist jedes Zugänglichmachen von Informationen wie das Einsichtgewähren, Weitergeben oder Veröffentlichen.
+7
+Profiling ist jede automatisierte Auswertung von Informationen, um wesentliche persönliche Merk male zu analysieren oder Entwicklungen, insbesondere bezüglich Arbeitsleistung, wirtschaftliche Lage, Gesundheit, persönliche Vorlieben, Interessen, Zuverlässigkeit, Verhalten, Aufenthaltsort oder
+Ortswechsel vorherzusagen. *
+8
+Auftragsdatenbearbeiterin oder Auftragsdatenbearbeiter ist die private Person oder das öffentliche
+Organ, die oder das im Auftrag des für die Bearbeitung veröffentlichen öffentlichen Organs Informationen bearbeitet. *
 5
 
 II. Allgemeine Grundsätze für den Umgang mit Informationen
@@ -125,20 +146,30 @@ Das öffentliche Organ verwaltet seine Informationen nach den Vorschriften über
 gemäss dem Archivgesetz.
 1
 
+2
+
+Informations- und Datenschutzgesetz
+
 § 6
+
+153.260
 
 Verantwortung
 
 Die Verantwortung für den Umgang mit Informationen trägt dasjenige öffentliche Organ, das die Informationen zur Erfüllung seiner gesetzlichen Aufgaben bearbeitet.
 2
-Bearbeiten mehrere öffentliche Organe einen gemeinsamen Informationsbestand, regeln sie die Verantwortung.
+Bearbeiten mehrere öffentliche Organe einen gemeinsamen Informationsbestand, regeln sie die Verantwortung und legen fest, welches öffentliche Organ die Gesamtverantwortung trägt. *
+3
+Das öffentliche Organ muss nachweisen können, dass es die Datenschutzbestimmungen einhält. Der
+Regierungsrat regelt das Nähere für die kantonale Verwaltung. Für die Gerichte, die Gemeinden, die
+weiteren Körperschaften und die selbständigen Anstalten gilt die Regelung des Kantons sinngemäss,
+soweit sie keine eigene erlassen. *
 1
 
 § 7
+1
 
 Bearbeiten im Auftrag
-
-1
 
 Das öffentliche Organ kann das Bearbeiten von Informationen Dritten übertragen, wenn:
 a)
@@ -146,9 +177,11 @@ keine rechtliche Bestimmung oder vertragliche Vereinbarung entgegensteht und
 b)
 sichergestellt wird, dass die Informationen nur so bearbeitet werden, wie es das öffentliche Organ tun dürfte.
 
-2
-
 Es bleibt für den Umgang mit Informationen nach diesem Gesetz verantwortlich.
+Eine Auftragsdatenbearbeiterin beziehungsweise ein Auftragsdatenbearbeiter darf ohne vorgängige
+schriftliche Zustimmung des auftraggebenden öffentlichen Organs die Datenbearbeitung keiner weiteren Auftragsdatenbearbeiterin und keinem weiteren Auftragsdatenbearbeiter übertragen. *
+2
+3
 
 § 8
 
@@ -164,24 +197,17 @@ b)
 Informationen müssen richtig und vollständig sein (Integrität);
 c)
 Informationen müssen bei Bedarf vorhanden sein (Verfügbarkeit);
-1
-
-2
-
-Informations- und Datenschutzgesetz
-
 d)
-e)
-
-153.260
-
 Informationsbearbeitungen müssen einer Person zugerechnet werden können (Zurechenbarkeit);
+e)
 Veränderungen von Informationen müssen erkennbar und nachvollziehbar sein (Nachvollziehbarkeit).
+1
 
 Die zu treffenden Massnahmen richten sich nach der Art der Information, nach Art und Zweck der
 Verwendung und nach dem jeweiligen Stand der Technik.
 4
-Der Regierungsrat regelt das Nähere für die kantonale Verwaltung, der Gemeinderat für die kommunale Verwaltung.
+Der Regierungsrat regelt das Nähere für die kantonale Verwaltung, der Gemeinderat für die kommunale Verwaltung. Für die Gerichte, die Gemeinden, die weiteren Körperschaften und die selbständigen
+Anstalten gilt die Regelung des Kantons sinngemäss, soweit sie keine eigene erlassen. *
 3
 
 III. Besondere Grundsätze für den Umgang mit Personendaten
@@ -199,7 +225,7 @@ dies zur Erfüllung einer gesetzlichen Aufgabe erforderlich ist.
 
 2
 
-Besondere Personendaten dürfen bearbeitet werden, wenn
+Besondere Personendaten dürfen bearbeitet und ein Profiling darf vorgenommen werden, wenn *
 a)
 ein Gesetz dazu ausdrücklich ermächtigt oder verpflichtet oder
 b)
@@ -208,14 +234,24 @@ es für eine in einem Gesetz klar umschriebene Aufgabe zwingend notwendig ist.
 Das Bearbeiten von Personendaten hat nach Treu und Glauben zu erfolgen und muss verhältnismässig sein.
 3
 
+3
+
+Informations- und Datenschutzgesetz
+
+153.260
+
+Personendaten dürfen nur so lange bearbeitet werden, als es zur Erfüllung der gesetzlichen Aufgabe
+erforderlich ist. *
+4
+
 § 9a *
 
-Voraussetzungen für das Bearbeiten von besonderen Personendaten im Rahmen von
-Pilotversuchen
+Voraussetzungen für das Bearbeiten von besonderen Personendaten und das Profiling
+im Rahmen von Pilotversuchen *
 
-Der Regierungsrat kann, nachdem er im Rahmen einer Vorabkontrolle nach § 13 die Beurteilung der
-oder des Datenschutzbeauftragten eingeholt hat, vor Wirksamwerden eines Gesetzes die Bearbeitung
-von besonderen Personendaten bewilligen, wenn:
+Der Regierungsrat kann, nachdem er im Rahmen einer Vorabkonsultation nach § 13 die Beurteilung
+der oder des Datenschutzbeauftragten eingeholt hat, vor Inkrafttreten eines Gesetzes die Bearbeitung
+von besonderen Personendaten oder ein Profiling bewilligen, wenn: *
 a)
 die Aufgaben, die diese Bearbeitung erforderlich machen, in einem Gesetz geregelt sind,
 b)
@@ -232,8 +268,9 @@ die Erfüllung einer Aufgabe technische Neuerungen erfordert, deren Auswirkungen
 b)
 die Erfüllung einer Aufgabe bedeutende organisatorische oder technische Massnahmen
 erfordert, deren Wirksamkeit zunächst geprüft werden muss, insbesondere bei der Zusammenarbeit mit öffentlichen Organen des Bundes und anderer Kantone und Privaten; oder
-c)
-sie die Übermittlung von besonderen Personendaten an Dritte mittels eines Abrufverfahrens erfordert.
+c) *
+sie die Übermittlung von besonderen Personendaten oder Resultaten eines Profilings an
+Dritte mittels eines Abrufverfahrens erfordert.
 2
 
 Pilotprojekte sind auf maximal fünf Jahre zu befristen.
@@ -243,18 +280,12 @@ Der Regierungsrat regelt die Modalitäten der Datenbearbeitung in einer Verordnu
 3
 4
 
-3
-
-Informations- und Datenschutzgesetz
-
 § 10
-
-153.260
 
 Voraussetzungen für das Bearbeiten von Personendaten zu einem nicht personenbezogenen Zweck
 
 Ein öffentliches Organ darf Personendaten zu einem nicht personenbezogenen Zweck, namentlich für
-Statistik, Planung, Wissenschaft oder Forschung, bearbeiten, wenn es
+Statistik, Planung oder Forschung, bearbeiten, wenn es: *
 a)
 diese Daten nicht mehr für einen personenbezogenen Zweck verwendet oder weitergibt
 und
@@ -269,13 +300,25 @@ die Ergebnisse der Bearbeitung nur so bekannt gibt, dass keine Rückschlüsse au
 …*
 
 § 11
-1
 
 Richtigkeit
 
 Personendaten müssen richtig und, soweit es der Verwendungszweck erfordert, vollständig sein.
+Das öffentliche Organ, das Personendaten bearbeitet, hat sich über deren Richtigkeit zu vergewissern. *
+3
+Es sind alle angemessenen Massnahmen zu treffen, damit Daten berichtigt oder vernichtet werden,
+die im Hinblick auf den Zweck ihrer Beschaffung oder Bearbeitung unrichtig oder unvollständig
+sind. *
+1
+2
+
+4
+
+Informations- und Datenschutzgesetz
 
 § 12
+
+153.260
 
 Zweckbindung
 
@@ -284,40 +327,95 @@ nicht eine gesetzliche Grundlage ausdrücklich eine weitere Verwendung vorsieht 
 Person im Einzelfall einwilligt.
 1
 
+§ 12a *
+
+Datenschutz-Folgenabschätzung
+
+Das verantwortliche öffentliche Organ prüft bei jedem Vorhaben für eine Personendatenbearbeitung,
+ob voraussichtlich ein hohes Risiko für die Grundrechte der betroffenen Personen besteht. Das hohe
+Risiko ergibt sich, insbesondere bei Verwendung neuer Technologien, aus der Art, dem Umfang, den
+Umständen und dem Zweck der Bearbeitung.
+2
+Besteht voraussichtlich ein hohes Risiko, ist eine Datenschutz-Folgenabschätzung durchzuführen.
+3
+Die Folgenabschätzung enthält mindestens:
+a)
+eine allgemeine Beschreibung der geplanten Bearbeitungsvorgänge;
+b)
+eine Bewertung der in Bezug auf die Grundrechte der betroffenen Personen bestehende
+Risiken sowie
+c)
+eine Darstellung und Bewertung der geplanten Abhilfemassnahmen, Garantien, Sicherheitsvorkehren und Verfahren, durch die der Schutz der Grundrechte der Personen sichergestellt und der Nachweis erbracht werden soll, dass dieses Gesetz eingehalten wird.
+1
+
 § 13
 
-Vorabkontrolle
+Vorabkonsultation der oder des Datenschutzbeauftragten *
 
-Wenn eine Bearbeitung von Personendaten aufgrund der Art der Bearbeitung oder der zu bearbeiten den Daten geeignet ist, besondere Risiken für die Rechte und Freiheit der betroffenen Personen mit
-sich zu bringen, muss diese Bearbeitung vorab der oder dem Datenschutzbeauftragten zur Kontrolle
-vorgelegt werden.
-2
-Die oder der Datenschutzbeauftragte gibt die Beurteilung in Form einer Empfehlung gemäss § 46 ab.
+Das verantwortliche öffentliche Organ legt der oder dem Datenschutzbeauftragten frühzeitig zur Vorabkonsultation vor: *
+a) *
+Rechtsetzungsprojekte, die das Bearbeiten von Personendaten betreffen oder die für den
+Umgang mit Informationen erheblich sind, und
+b) *
+Vorhaben zur Bearbeitung von Personendaten, die aufgrund der Art der Bearbeitung oder
+der zu bearbeitenden Daten zu einem hohen Risiko für die Grundrechte der betroffenen
+Personen führen.
 1
+
+Die oder der Datenschutzbeauftragte erstellt eine Liste der Bearbeitungsvorgänge, die zur Vorabkonsultation zu unterbreiten sind. *
+2
 
 § 14
 
-Datenvermeidung und Datensparsamkeit bei IT-Systemen
+Datenschutz durch Technikgestaltung und durch datenschutzfreundliche Voreinstellungen *
 
-Das öffentliche Organ gestaltet informationstechnologische Systeme so, dass keine oder möglichst
-wenig personenbezogene und personenbeziehbare Daten anfallen.
+Das öffentliche Organ trifft bei Datenbearbeitungen von Anfang an Massnahmen, die das Risiko von
+Verletzungen der Grundrechte verringern und solchen Verletzungen vorbeugen. *
 2
-Insbesondere ist von den Möglichkeiten der Anonymisierung und Pseudonymisierung Gebrauch zu
-machen, soweit dies möglich ist und der Aufwand in einem angemessenen Verhältnis zu dem ange strebten Schutzzweck steht.
+Es stellt mittels geeigneter Voreinstellungen sicher, dass standardmässig nur diejenigen Personendaten bearbeitet werden, die für den jeweiligen Verwendungszweck erforderlich sind. *
 1
 
 § 15
 
-Erkennbarkeit der Beschaffung
+Informationspflicht bei der Beschaffung *
 
-Die betroffene Person muss erkennen können, welche Personendaten über sie beschafft und zu welchem Zweck sie bearbeitet werden, soweit dadurch nicht die Erfüllung der gesetzlichen Aufgabe ernsthaft gefährdet wird.
+Das verantwortliche öffentliche Organ informiert die betroffene Person über jede Beschaffung von
+Personendaten. Diese Informationspflicht gilt auch, wenn die Daten bei Dritten beschafft werden. *
 2
-Werden Personendaten systematisch, namentlich mit Fragebogen oder Onlineerfassungen, erhoben,
-so müssen Rechtsgrundlage und Zweck der Bearbeitung angegeben sein.
-3
-Bei der Beschaffung von besonderen Personendaten ist das öffentliche Organ verpflichtet, die betroffene Person über den Zweck der Bearbeitung zu informieren, soweit dadurch nicht die Erfüllung der
-gesetzlichen Aufgabe ernsthaft gefährdet wird.
+Die Information umfasst insbesondere Angaben über: *
+a) *
+das verantwortliche öffentliche Organ samt Kontaktdaten;
+b) *
+die bearbeiteten Daten oder die Kategorien der bearbeiteten Daten;
+c) *
+die Rechtsgrundlage und den Zweck des Bearbeitens;
+d) *
+die Datenempfangenden oder die Kategorien der Datenempfangenden, falls die Daten
+Dritten bekannt gegeben werden, und
+e) *
+die Rechte der betroffenen Person.
 1
+
+3
+
+Die Informationspflicht entfällt, wenn: *
+a) *
+die betroffene Person bereits über die Informationen nach Abs. 2 verfügt;
+5
+
+Informations- und Datenschutzgesetz
+
+b) *
+c) *
+
+153.260
+
+wenn das Bearbeiten der Personendaten gesetzlich ausdrücklich vorgesehen ist oder
+die Information nicht oder nur mit unverhältnismässigem Aufwand möglich ist.
+
+Die Übermittlung der Informationen kann unter denselben Voraussetzungen eingeschränkt werden
+wie der Zugang zu den eigenen Personendaten. *
+4
 
 § 15a *
 
@@ -325,14 +423,7 @@ Personenidentifikationsnummer (Personen-ID)
 
 Die Personen-ID ist eine nicht sprechende und unveränderliche Nummer, die eine Person eindeutig
 identifiziert.
-1
-
-4
-
-Informations- und Datenschutzgesetz
-
-153.260
-
+2
 Sie ist für den Austausch und die Verknüpfung von Personendaten zwischen und innerhalb von öffentlichen Organen gemäss § 3 Abs. 1 lit. a und b in systematischer Weise und ausschliesslich intern
 zu verwenden.
 3
@@ -340,7 +431,7 @@ Eine Personen-ID wird einer natürlichen oder juristischen Person zugewiesen, di
 4
 Die zuständige Stelle legt Vorgaben für die korrekte Verwendung der Personen-ID fest und
 kontrolliert deren Einhaltung.
-2
+1
 
 § 16
 
@@ -348,10 +439,57 @@ Vernichtung
 
 Nicht mehr benötigte Personendaten, die von der gemäss Archivgesetz zuständigen Stelle als nicht
 archivwürdig beurteilt werden, sind vom öffentlichen Organ zu vernichten.
+2
+Für Informationsbestände, die Personendaten enthalten, sind Fristen für die Vernichtung beziehungsweise für die Überprüfung, ob die Daten zur Aufgabenerfüllung noch erforderlich sind, festzulegen. *
 1
 
+§ 16a *
+
+Meldung von Datenschutzverletzungen
+
+Das verantwortliche öffentliche Organ meldet der oder dem Datenschutzbeauftragten ohne unangemessene Verzögerung eine Datenschutzverletzung.
+2
+Die Auftragsdatenbearbeiterin oder der Auftragsdatenbearbeiter informiert das auftraggebende öffentliche Organ unverzüglich über eine Datenschutzverletzung.
+3
+Eine Datenschutzverletzung liegt vor, wenn durch eine Verletzung der Informationssicherheit bearbeitete Personendaten unwiederbringlich vernichtet werden oder verloren gehen, unbeabsichtigt oder
+unrechtmässig verändert oder offenbart werden oder Unbefugte Zugang zu solchen Personendaten erhalten.
+4
+Eine Meldepflicht besteht nicht, wenn die Datenschutzverletzung voraussichtlich nicht zu einem Ri siko für die Grundrechte der betroffenen Person führt.
+5
+Das öffentliche Organ informiert die betroffenen Personen, wenn die Umstände dies erfordern oder
+der oder die Datenschutzbeauftragte es verlangt.
+6
+Die Benachrichtigung der betroffenen Personen kann ganz oder teilweise unterbleiben oder aufgeschoben werden, wenn eine Einschränkung gemäss § 29 zulässig ist.
+1
+
+§ 16b *
+
+Datenschutzberatung
+
+Die Departemente der kantonalen Verwaltung, die Gerichte und die Einwohner- und Bürgergemeinden bezeichnen eine Datenschutzberaterin oder einen Datenschutzberater.
+2
+Der Regierungsrat bestimmt zusätzlich die Bereiche, Abteilungen und Stabsstellen der kantonalen
+Verwaltung sowie die öffentlich-rechtlichen Anstalten des kantonalen Rechts, die eine eigene Datenschutzberaterin oder einen eigenen Datenschutzberater zu bezeichnen haben. Er berücksichtigt dabei
+die Art und Menge der von diesen bearbeiteten Personendaten.
+3
+Diese Person hat die folgenden Aufgaben:
+a)
+sie berät und unterstützt bei der Bearbeitung von Personendaten;
+1
+
+6
+
+Informations- und Datenschutzgesetz
+
+b)
+c)
 § 17
 
+153.260
+
+sie unterstützt bei der Vornahme der Datenschutz-Folgenabschätzungen gemäss
+§ 12a Abs. 1;
+sie arbeitet mit der oder dem Datenschutzbeauftragten zusammen.
 Besondere Voraussetzungen für den Einsatz von Videoüberwachung
 
 An öffentlichen, allgemein oder nicht allgemein zugänglichen Orten darf Videoüberwachung, bei
@@ -382,32 +520,35 @@ b)
 der Gemeinderat bei Systemen im Verantwortungsbereich kommunaler öffentlicher Organe;
 c) *
 der Gerichtsrat bei Systemen im Verantwortungsbereich von Gerichten;
-d)
-die Direktion selbständiger Anstalten und Körperschaften des öffentlichen Rechts bei
-Systemen in ihrem Verantwortungsbereich.
+d) *
+das oberste Führungsorgan selbständiger Anstalten und Körperschaften des öffentlichen
+Rechts bei Systemen in ihrem Verantwortungsbereich.
 1
 
 Das Reglement ist jeweils auf eine Dauer von maximal vier Jahren zu befristen. Vor einer allfälligen
 Verlängerung ist die Wirksamkeit der Videoüberwachung zu evaluieren.
 4
-Vor dem Erlass und der Verlängerung eines Reglements ist das Vorhaben der oder dem Datenschutzbeauftragten zur Vorabkontrolle vorzulegen.
+Vor dem Erlass und der Verlängerung eines Reglements ist das Vorhaben der oder dem Datenschutzbeauftragten zur Vorabkonsultation vorzulegen. *
+4bis
+Die Reglemente sind der Öffentlichkeit leicht zugänglich zu machen. *
+4ter
+Soweit durch die Bekanntgabe der Kamerastandorte oder anderer Einsatzdetails die Zweckerreichung verunmöglicht wird, kann auf deren Veröffentlichung verzichtet werden. *
 5
-Der Regierungsrat regelt das Nähere für die kantonale Verwaltung. Für die Gerichte, die Gemeinden
-und die selbständigen Anstalten und Körperschaften gilt die Regelung des Kantons sinngemäss.
+Der Regierungsrat regelt das Nähere für die kantonale Verwaltung. Für die Gerichte, die Gemeinden, die weiteren Körperschaften und die selbständigen Anstalten gilt die Regelung des Kantons sinngemäss, soweit sie keine eigene erlassen. *
 3
 
-5
-
-Informations- und Datenschutzgesetz
-
 § 19
-
-153.260
 
 Qualitätssicherung
 
 Das öffentliche Organ kann zur Sicherstellung der Qualität der Informationsbearbeitung seine Verfahren, seine Organisation und seine technischen Einrichtungen durch eine unabhängige und anerkannte Stelle prüfen und bewerten lassen.
 1
+
+7
+
+Informations- und Datenschutzgesetz
+
+153.260
 
 IV. Bekanntgabe von Informationen
 § 20
@@ -422,8 +563,9 @@ für die Meinungsbildung und zur Wahrung der demokratischen Rechte der Bevölker
 3
 Das öffentliche Organ stellt Informationen über seinen Aufbau, seine Zuständigkeiten und über Ansprechpersonen zur Verfügung.
 4
-Der Regierungsrat regelt die Informationstätigkeit für die kantonale Verwaltung, der Gemeinderat für
-die kommunale Verwaltung.
+Der Regierungsrat regelt die Informationstätigkeit für die kantonale Verwaltung. Für die Gerichte,
+die Gemeinden, die weiteren Körperschaften und die selbständigen Anstalten gilt die Regelung des
+Kantons sinngemäss, soweit sie keine eigene erlassen. *
 1
 
 § 21
@@ -444,7 +586,7 @@ Treuen vorausgesetzt werden darf.
 
 2
 
-Besondere Personendaten gibt das öffentliche Organ bekannt, wenn
+Besondere Personendaten oder Resultate eines Profilings gibt das öffentliche Organ bekannt, wenn: *
 a)
 ein Gesetz dazu ausdrücklich verpflichtet oder ermächtigt oder
 b)
@@ -459,8 +601,7 @@ Treuen vorausgesetzt werden darf.
 Bekanntgabe von Personendaten für einen nicht personenbezogenen Zweck
 
 Das öffentliche Organ kann anderen öffentlichen Organen im Kanton, in anderen Kantonen oder im
-Bund Personendaten zur Bearbeitung für einen nicht personenbezogenen Zweck, namentlich für Statistik, Planung, Wissenschaft oder Forschung, bekannt geben, sofern dies nicht durch eine besondere
-Geheimhaltungsbestimmung ausgeschlossen ist.
+Bund Personendaten zur Bearbeitung für einen nicht personenbezogenen Zweck, namentlich für Statistik, Planung oder Forschung, bekannt geben, sofern dies nicht durch eine besondere Geheimhaltungsbestimmung ausgeschlossen ist. *
 2
 Die Empfängerin oder der Empfänger hat sich zu verpflichten:
 a)
@@ -470,29 +611,25 @@ die Auswertungen nur so bekannt zu geben, dass keine Rückschlüsse auf betroffe
 1
 
 …*
-Privaten kann das öffentliche Organ Personendaten zur Bearbeitung für Zwecke der Wissenschaft
-und Forschung bekannt geben, sofern dies nicht durch eine besondere Geheimhaltungsbestimmung
-ausgeschlossen ist und sich die Empfängerin oder der Empfänger zusätzlich zu den Anforderungen
-von Abs. 2 verpflichtet,
+Privaten kann das öffentliche Organ Personendaten zur Bearbeitung für Zwecke der Forschung bekannt geben, sofern dies nicht durch eine besondere Geheimhaltungsbestimmung ausgeschlossen ist
+und sich die Empfängerin oder der Empfänger zusätzlich zu den Anforderungen von Abs. 2 verpflichtet: *
 a)
 die Personendaten nicht für andere Zwecke zu bearbeiten und
+b)
+die Personendaten nicht an Dritte weiterzugeben und
+c)
+für die Informationssicherheit zu sorgen.
 3
 4
 
-6
+8
 
 Informations- und Datenschutzgesetz
 
-b)
-c)
-
 153.260
 
-die Personendaten nicht an Dritte weiterzugeben und
-für die Informationssicherheit zu sorgen.
-
-Unter den gleichen Voraussetzungen kann die richterliche Behörde den in einem kantonalen Anwaltsregister nach dem Anwaltsgesetz des Bundes 1) eingetragenen Advokatinnen und Advokaten zum
-Zweck der Berufsausübung Urteile mit Personendaten bekannt geben.
+Unter den gleichen Voraussetzungen kann die richterliche Behörde den in einem kantonalen Anwaltsregister nach dem Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000 2) eingetragenen Anwältinnen und Anwälte zum Zweck der Berufsausübung Urteile mit Personendaten bekannt geben, sofern die Urteile nicht bereits in anonymisierter
+Form vorliegen. *
 5
 
 § 23
@@ -547,34 +684,49 @@ Zugang zu den eigenen Personendaten
 
 Jede Person hat Anspruch darauf zu wissen, ob bei einem öffentlichen Organ Personendaten über sie
 vorhanden sind, und gegebenenfalls auf Zugang zu diesen eigenen Personendaten.
+2
+Der Zugang umfasst: *
+a)
+alle Personendaten zur gesuchstellenden Person;
+b)
+alle verfügbaren Informationen über die Herkunft der Personendaten, wenn sie nicht bei
+der betroffenen Person erhoben worden sind und
+c)
+die weiteren Angaben nach § 15 Abs. 2.
 1
+
+2)
+
+SR 935.61
+
+9
+
+Informations- und Datenschutzgesetz
 
 § 27
 1
 
-1)
+153.260
 
 Schutz der eigenen Personendaten
 
-Jede betroffene Person kann vom öffentlichen Organ verlangen, dass es
+Jede betroffene Person kann vom öffentlichen Organ verlangen, dass es kostenlos: *
 a)
 unrichtige Personendaten berichtigt oder, falls die Berichtigung nicht möglich ist, ver nichtet;
 b)
 das widerrechtliche Bearbeiten von Personendaten unterlässt;
-c)
-die Folgen des widerrechtlichen Bearbeitens von Personendaten beseitigt;
+c) *
+die Folgen des widerrechtlichen Bearbeitens von Personendaten beseitigt, insbesondere
+die sie betreffenden Personendaten löscht oder ihre Bekanntgabe an Dritte sperrt;
 d)
 die Widerrechtlichkeit des Bearbeitens von Personendaten schriftlich feststellt.
-SR 935.61.
 
-7
-
-Informations- und Datenschutzgesetz
+Das schutzwürdige Interesse der betroffenen Person wird vermutet. *
+Die Berichtigung, Vernichtung oder Löschung von Personendaten und die Sperrung der Bekanntgabe an Dritte ist ausserdem jenen Personen oder Stellen, denen die Daten zuvor bekannt gegeben wor den sind, mitzuteilen, soweit dies nicht unmöglich oder mit unverhältnismässigem Aufwand verbun den ist. *
 2
-
-153.260
-
 Der Regierungsrat regelt das Nähere.
+1bis
+1ter
 
 § 28
 
@@ -595,11 +747,24 @@ die um Bekanntgabe ersuchende Person glaubhaft macht, dass die Personendaten zur
 Durchsetzung ihrer Rechtsansprüche erforderlich sind.
 1
 
-Ist ein Gesuch nach Abs. 3 2) lit. c nicht von vornherein abzuweisen, gibt das öffentliche Organ der
+Ist ein Gesuch nach Abs. 3 3) lit. c nicht von vornherein abzuweisen, gibt das öffentliche Organ der
 betroffenen Person Gelegenheit zur Stellungnahme innert angemessener Frist. Den Entscheid eröffnet
 es in Form einer anfechtbaren Verfügung, wenn es die betroffene Person oder die Gesuch stellende
 Person verlangt.
 4
+
+§ 28a *
+
+Aufsichtsrechtliche Anzeige an die Datenschutzbeauftragte oder den Datenschutzbeauftragten
+
+Jede Person hat das Recht, sich mit einer aufsichtsrechtlichen Anzeige an die Datenschutzbeauftragte
+oder den Datenschutzbeauftragten zu wenden, wenn sie der Ansicht ist, dass ein öffentliches Organ,
+eine Auftragsbearbeiterin oder ein Auftragsbearbeiter bei der Bearbeitung von sie betreffenden Perso nendaten gegen die datenschutzrechtlichen Vorschriften verstösst.
+2
+Der anzeigenden Person kommt in diesem Verfahren keine Parteistellung zu.
+3
+Die oder der Datenschutzbeauftragte informiert sie innert drei Monaten über den Stand beziehungs weise das Ergebnis der Abklärungen und die Erledigung.
+1
 
 VI. Einschränkungen bei der Bekanntgabe von und beim Zugang zu Informationen
 § 29
@@ -612,19 +777,30 @@ ganz oder teilweise zu verweigern oder aufzuschieben, wenn eine besondere gesetz
 Ein öffentliches Interesse liegt insbesondere vor, wenn die Bekanntgabe der oder der Zugang zur In formation:
 a)
 die Sicherheit des Staates oder die öffentliche Sicherheit gefährdet oder
-b)
-die Beziehungen zu einem anderen Kanton, zum Bund oder zum Ausland beeinträchtigt
-oder
-c)
-den freien Meinungs- und Willensbildungsprozess der öffentlichen Organe beeinträchtigt
-oder
-d)
-die Position in Verhandlungen beeinträchtigt oder
-e)
-die zielkonforme Durchführung konkreter behördlicher, insbesondere polizeilicher Massnahmen beeinträchtigt.
 1
 
+3)
+
+§ 28 Abs. 4: Verweis redaktionell berichtigt.
+
+10
+
+Informations- und Datenschutzgesetz
+
+b)
+c)
+d)
+e)
 3
+
+153.260
+
+die Beziehungen zu einem anderen Kanton, zum Bund oder zum Ausland beeinträchtigt
+oder
+den freien Meinungs- und Willensbildungsprozess der öffentlichen Organe beeinträchtigt
+oder
+die Position in Verhandlungen beeinträchtigt oder
+die zielkonforme Durchführung konkreter behördlicher, insbesondere polizeilicher Massnahmen beeinträchtigt.
 
 Ein privates Interesse liegt insbesondere vor, wenn
 a)
@@ -646,18 +822,7 @@ Anonymisierung von Personendaten
 
 Ist der Zugang zu den bei einem öffentlichen Organ vorhandenen Personendaten nicht schon nach §
 29 ganz oder teilweise zu verweigern, so sind diese Personendaten vor der Zugangsgewährung zu anonymisieren. *
-1
-
-2)
-
-§ 28 Abs. 4: Verweis redaktionell berichtigt.
-
-8
-
-Informations- und Datenschutzgesetz
-
-153.260
-
+2
 Ist eine Anonymisierung nicht bzw. nicht vollständig möglich, so darf das öffentliche Organ Zugang
 zu nicht anonymisierten Personendaten gewähren, wenn: *
 a) *
@@ -666,7 +831,7 @@ oder
 b) *
 die Voraussetzungen für die Bekanntgabe von Personendaten nach diesem Gesetz (§§ 20
 ff.) erfüllt sind.
-2
+1
 
 VII. Verfahren auf Zugang zu Informationen
 § 31
@@ -692,7 +857,13 @@ angemessener Frist, ausser wenn es auch ohne deren Stellungnahme klar ist, dass 
 oder teilweise verweigert werden muss.
 1
 
+11
+
+Informations- und Datenschutzgesetz
+
 § 33
+
+153.260
 
 Entscheid
 
@@ -735,19 +906,12 @@ a)
 den Zugang zu den Informationen zu gewähren,
 b)
 eine Mitteilung gemäss § 33 Abs. 2 zukommen zu lassen oder,
-
-9
-
-Informations- und Datenschutzgesetz
-
 c)
+wenn die Frist nicht eingehalten werden kann, unter Angabe der Gründe mitzuteilen, bis
+wann der Entscheid vorliegen wird.
 
 § 36
 
-153.260
-
-wenn die Frist nicht eingehalten werden kann, unter Angabe der Gründe mitzuteilen, bis
-wann der Entscheid vorliegen wird.
 Gebühren
 
 Für das Verfahren auf Zugang zu Informationen werden in der Regel keine Gebühren erhoben.
@@ -780,9 +944,15 @@ Der Kanton führt unter dem Namen «Die Datenschutzbeauftragte» oder «Der Date
 Er kann die Aufsichtsstelle auf Grund eines Staatsvertrags gemeinsam mit anderen Kantonen führen.
 1
 
+12
+
+Informations- und Datenschutzgesetz
+
 § 38
 
-Stellung
+153.260
+
+Stellung und Aufsichtszuständigkeit *
 
 Die oder der Datenschutzbeauftragte erfüllt die Aufgaben weisungsunabhängig.
 Die Aufsichtsstelle ist organisatorisch dem Büro des Grossen Rates zugeordnet.
@@ -790,8 +960,12 @@ Die Aufsichtsstelle ist organisatorisch dem Büro des Grossen Rates zugeordnet.
 Der Kontrolle durch die Datenschutzbeauftragte oder den Datenschutzbeauftragten unterstehen nicht:
 a)
 die Mitglieder des Grossen Rates und der Grosse Rat als Behörde und
-b)
-der Regierungsrat als Behörde.
+b) *
+der Regierungsrat als Behörde;
+c) *
+Datenbearbeitungen in hängigen Verfahren der Zivil- und Strafrechtspflege und
+d) *
+Datenbearbeitungen in hängigen Verfahren der Verfassungs- und Verwaltungsgerichtsbarkeit.
 1
 2
 
@@ -817,17 +991,10 @@ Unvereinbarkeit
 Die oder der Beauftragte darf kein anderes öffentliches Amt, kein Verwaltungsratsmandat, keine
 leitende Funktion in einer politischen Partei und keine andere Erwerbstätigkeit ausüben. Der Grosse
 Rat kann Ausnahmen bewilligen.
-1
-
-10
-
-Informations- und Datenschutzgesetz
-
-153.260
-
+2
 Versieht die oder der Beauftragte ein Teilpensum der Aufsichtsstelle, so darf sie oder er mit Zustim mung der Wahlvorbereitungskommission eine andere Erwerbstätigkeit ausüben oder eine solche aufnehmen. Die Wahlvorbereitungskommission erteilt ihre Zustimmung nicht, wenn wichtige Gründe
 entgegenstehen.
-2
+1
 
 § 41 *
 
@@ -838,7 +1005,7 @@ Das Personalrecht des Kantons ist auf die Beauftragte oder den Beauftragten und 
 Die oder der Beauftragte ist im Rahmen des vom Grossen Rat genehmigten Budgets für die Personalgeschäfte der weiteren Mitarbeitenden der Aufsichtsstelle und für personalrechtliche Massnahmen zu ständig. Das Rechtsmittelverfahren richtet sich nach §§ 40ff. Personalgesetz.
 3
 Das Büro des Grossen Rates entscheidet über die Einreihung des Personals nach Anhörung des
-Zentralen Personaldienstes 3). Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995
+Zentralen Personaldienstes 4). Die Einreihung erfolgt nach den im Lohngesetz vom 18. Januar 1995
 vorgesehenen Grundsätzen der Arbeitsbewertung.
 4
 Verfügungen, welche Einreihungen betreffen, sowie die Ablehnung, ein Verfahren betr. Einreihung
@@ -848,11 +1015,21 @@ durchzuführen, können innert 30 Tagen von der Stelleninhaberin oder dem Stelle
 § 42 *
 1
 
+4)
+
 Budget
 
 Die Aufsichtsstelle erstellt ihr Budget selbständig.
 
+§ 41 Abs. 3: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
+
+13
+
+Informations- und Datenschutzgesetz
+
 § 43
+
+153.260
 
 Kommunale Aufsichtsstelle
 
@@ -874,45 +1051,37 @@ Aufgaben
 Die oder der Datenschutzbeauftragte
 a)
 kontrolliert nach einem autonom aufzustellenden Prüfprogramm die Anwendung der Bestimmungen über den Umgang mit Informationen;
-b)
-kontrolliert vorab Bearbeitungen von Personendaten gemäss § 13;
+b) *
+nimmt Stellung zu Rechtsetzungs- und anderen Vorhaben, die ihr oder ihm nach § 13 zur
+Vorabkonsultation vorzulegen sind;
 c)
 berät die öffentlichen Organe in Fragen des Umgangs mit Informationen;
 d)
 berät die betroffenen Personen über ihre Rechte;
 e)
 vermittelt zwischen betroffenen Personen und öffentlichen Organen;
-f)
-nimmt Stellung zu Erlassen, die für den Umgang mit Informationen oder den Datenschutz
-erheblich sind.
+f) *
+behandelt aufsichtsrechtliche Anzeigen nach § 28a;
+g) *
+sensibilisiert die öffentlichen Organe für ihre datenschutzrechtlichen Pflichten und die
+Öffentlichkeit für die Anliegen des Datenschutzes und der Transparenz;
+h) *
+verfolgt die für den Schutz von Personendaten und das Öffentlichkeitsprinzip massgeblichen Entwicklungen.
 
 § 45
 
 Kontrollbefugnisse
 
-Die oder der Datenschutzbeauftragte kann bei öffentlichen Organen und bei Drittpersonen, die von
-einem öffentlichen Organ mit dem Bearbeiten von Personendaten beauftragt sind oder von ihm Personendaten erhalten haben, ungeachtet allfälliger Geheimhaltungspflichten, schriftlich oder mündlich
+Die oder der Datenschutzbeauftragte kann bei öffentlichen Organen, bei Auftragsdatenbearbeiterinnen und Auftragsdatenbearbeitern sowie bei Drittpersonen, die von einem öffentlichen Organ Personendaten erhalten haben, ungeachtet allfälliger Geheimhaltungspflichten, schriftlich oder mündlich
 Auskunft über Datenbearbeitungen einholen, Einsicht in alle Unterlagen nehmen, Besichtigungen
-durchführen und sich Bearbeitungen vorführen lassen.
-1
-
-3)
-
-§ 41 Abs. 3: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
-
-11
-
-Informations- und Datenschutzgesetz
-
-153.260
-
-Die öffentlichen Organe und die beauftragten Dritten sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen. Sie wirken insbesondere an der Feststellung des Sachverhaltes
-mit.
+durchführen und sich Bearbeitungen vorführen lassen. *
+2
+Die öffentlichen Organe, die Auftragsdatenbearbeiterinnen und Auftragsdatenbearbeiter sowie Drittpersonen, die von einem öffentlichen Organ Personendaten erhalten haben, sind verpflichtet, die Aufsichtsstelle bei der Erfüllung ihrer Aufgaben zu unterstützen. Sie wirken insbesondere an der Feststel lung des Sachverhaltes mit. *
 3
 Die Berichte, welche die oder der Datenschutzbeauftragte im Rahmen der Kontrolltätigkeit erstellt,
 und die ihnen zugrunde liegenden Materialien sind nicht öffentlich zugänglich im Sinne von § 25 Abs.
 1. *
-2
+1
 
 § 46
 
@@ -935,7 +1104,15 @@ b)
 das Interesse an der Durchsetzung schwer wiegt.
 1
 
+2
+
 Keine Weisung kann gegenüber dem Appellationsgericht erlassen werden.
+14
+
+Informations- und Datenschutzgesetz
+
+153.260
+
 Die oder der Datenschutzbeauftragte kann direkt eine Weisung erlassen, wenn absehbar ist, dass das
 öffentliche Organ eine Empfehlung ablehnen oder ihr keine Folge leisten wird.
 4
@@ -943,7 +1120,6 @@ Werden schutzwürdige Interessen offensichtlich gefährdet oder verletzt, so kan
 durch das Appellationsgericht einschränkt oder einstellt.
 5
 Das öffentliche Organ, an welches die Weisung gerichtet ist, kann sie mit einem Rekurs nach den allgemeinen Vorschriften beim Appellationsgericht anfechten.
-2
 3
 
 § 48
@@ -968,51 +1144,65 @@ Die Pflicht zur Verschwiegenheit gilt über die Beendigung der Funktion hinaus.
 
 Berichterstattung
 
-Die oder der Datenschutzbeauftragte erstattet der Wahlbehörde periodisch Bericht über Umfang und
-Schwerpunkte der Tätigkeiten, über wichtige Feststellungen und Beurteilungen sowie über die Wirkung des Gesetzes.
+Die oder der Datenschutzbeauftragte erstattet der Wahlbehörde und der Öffentlichkeit periodisch und
+bei Bedarf Bericht über Umfang und Schwerpunkte der Tätigkeiten, über wichtige Feststellungen und
+Beurteilungen sowie über die Wirkung des Gesetzes. *
 2
-Der Bericht wird veröffentlicht.
+…*
 1
 
-12
+IX. Strafbestimmungen
+§ 51
+1
+
+Vertragswidriges Bearbeiten von Personendaten
+
+Mit Busse bestraft wird, wer: *
+a) *
+als Auftragsdatenbearbeiterin oder Auftragsdatenbearbeiter gemäss § 7 ohne ausdrückliche Ermächtigung des auftraggebenden öffentlichen Organs vorsätzlich oder fahrlässig
+Personendaten für sich oder andere verwendet oder anderen bekannt gibt oder
+b) *
+als Auftragsdatenbearbeiterin oder Auftragsdatenbearbeiter gemäss § 7 ohne vorgängige
+schriftliche Einwilligung des auftraggebenden öffentlichen Organs die Datenbearbeitung
+einer weiteren Auftragsdatenbearbeiterin und einem weiteren Auftragsdatenbearbeiter
+überträgt.
+
+Wer Personendaten, die sie oder er von einem öffentlichen Organ zum Bearbeiten zu nicht personenbezogenen Zwecken erhalten hat, vorsätzlich oder fahrlässig entgegen der Verpflichtung gemäss § 22
+Abs. 4 für andere Zwecke bearbeitet oder an Dritte weitergibt, wird mit Busse bestraft.
+2
+
+X. Änderung und Aufhebung bisherigen Rechts
+§ 52
+
+Änderung bisherigen Rechts 5)
+
+1
+
+1. Aufenthaltsgesetz
+Das Gesetz über das Aufenthaltswesen (Aufenthaltsgesetz) vom 16. September 1998 6) wird wie folgt
+geändert:
+2. Organisationsgesetz
+5)
+6)
+
+§ 52: Die Änderungen werden hier nicht abgedruckt.
+SG 122.200.
+
+15
 
 Informations- und Datenschutzgesetz
 
 153.260
 
-IX. Strafbestimmungen
-§ 51
-
-Vertragswidriges Bearbeiten von Personendaten
-
-Wer als beauftragte Drittperson gemäss § 7 ohne ausdrückliche Ermächtigung des auftraggebenden
-öffentlichen Organs vorsätzlich oder fahrlässig Personendaten für sich oder andere verwendet oder
-anderen bekannt gibt, wird mit Busse bestraft.
-2
-Wer Personendaten, die sie oder er von einem öffentlichen Organ zum Bearbeiten zu nicht personenbezogenen Zwecken erhalten hat, vorsätzlich oder fahrlässig entgegen der Verpflichtung gemäss § 22
-Abs. 4 für andere Zwecke bearbeitet oder an Dritte weitergibt, wird mit Busse bestraft.
-1
-
-X. Änderung und Aufhebung bisherigen Rechts
-§ 52
-
-Änderung bisherigen Rechts 4)
-
-1
-
-1. Aufenthaltsgesetz
-Das Gesetz über das Aufenthaltswesen (Aufenthaltsgesetz) vom 16. September 1998 5) wird wie folgt
-geändert:
-2. Organisationsgesetz
-Das Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons BaselStadt (Organisationsgesetz) vom 22. April 1976 6) wird wie folgt geändert:
+Das Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons BaselStadt (Organisationsgesetz) vom 22. April 1976 7) wird wie folgt geändert:
 3. Archivgesetz
-Das Gesetz über das Archivwesen (Archivgesetz) vom 11. September 1996 7) wird wie folgt geändert:
+Das Gesetz über das Archivwesen (Archivgesetz) vom 11. September 1996 8) wird wie folgt geändert:
 4. Personalgesetz
-Das Personalgesetz vom 17. November 1999 8) wird wie folgt geändert:
+Das Personalgesetz vom 17. November 1999 9) wird wie folgt geändert:
 5. Steuergesetz
-Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000 9) wird wie folgt geändert:
+Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000 10) wird wie folgt geändert:
 6. Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle Basel-Stadt
-Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle BaselStadt vom 19. Januar 1994 10) wird wie folgt geändert:
+Das Einführungsgesetz zum Bundesgesetz über die Invalidenversicherung für eine IV-Stelle BaselStadt vom 19. Januar 1994 11) wird wie folgt geändert:
 § 53
 
 Aufhebung bisherigen Rechts
@@ -1034,20 +1224,16 @@ Der Regierungsrat kann die Frist auf begründetes Gesuch hin um ein Jahr verlän
 
 Wirksamkeit
 
-Dieses Gesetz ist zu publizieren. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeit punkt der Wirksamkeit. 11)
+Dieses Gesetz ist zu publizieren. Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeit punkt der Wirksamkeit. 12)
 1
 
-4)
-5)
-6)
 7)
 8)
 9)
 10)
 11)
+12)
 
-§ 52: Die Änderungen werden hier nicht abgedruckt.
-SG 122.200.
 SG 153.100.
 SG 153.600.
 SG 162.100.
@@ -1055,7 +1241,7 @@ SG 640.100.
 SG 832.500.
 Wirksam seit 1. 1. 2012.
 
-13
+16
 
 153.260
 
@@ -1202,7 +1388,891 @@ eingefügt
 
 KB 11.11.2017
 
-14
+20.10.2022
+
+01.01.2025
+
+§ 1 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 1 Abs. 2, lit. b)
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 2 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 2 Abs. 2, lit. a)
+
+aufgehoben
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 2 Abs. 2, lit. b)
+
+aufgehoben
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 2 Abs. 2, lit. c)
+
+aufgehoben
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 2 Abs. 2bis
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 3
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 4, lit. a)
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 4, lit. a), 1.
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 4, lit. a), 2.
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 4, lit. a), 3.
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 4, lit. a), 4.
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 4, lit. a), 5.
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 5
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 7
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 3 Abs. 8
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 6 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 6 Abs. 3
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 7 Abs. 3
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 8 Abs. 4
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 9 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 9 Abs. 4
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 9a
+
+Titel geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 9a Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 9a Abs. 2, lit. c)
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 10 Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 11 Abs. 2
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 11 Abs. 3
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 12a
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 13
+
+Titel geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 13 Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 13 Abs. 1, lit. a)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 13 Abs. 1, lit. b)
+
+eingefügt
+
+KB 26.10.2022
+
+17
+
+153.260
+
+Informations- und Datenschutzgesetz
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+20.10.2022
+
+01.01.2025
+
+§ 13 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 14
+
+Titel geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 14 Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 14 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15
+
+Titel geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 2, lit. a)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 2, lit. b)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 2, lit. c)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 2, lit. d)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 2, lit. e)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 3
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 3, lit. a)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 3, lit. b)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 3, lit. c)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 15 Abs. 4
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 16 Abs. 2
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 16a
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 16b
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 18 Abs. 2, lit. d)
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 18 Abs. 4
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 18 Abs. 4bis
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 18 Abs. 4
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 18 Abs. 5
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 20 Abs. 4
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 21 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 22 Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 22 Abs. 4
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 22 Abs. 5
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 26 Abs. 2
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 27 Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 27 Abs. 1, lit. c)
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 27 Abs. 1
+
+bis
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 27 Abs. 1ter
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 28a
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 38
+
+Titel geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 38 Abs. 3, lit. b)
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 38 Abs. 3, lit. c)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 38 Abs. 3, lit. d)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 44 Abs. 1, lit. b)
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 44 Abs. 1, lit. f)
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 44 Abs. 1, lit. g)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 44 Abs. 1, lit. h)
+
+eingefügt
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 45 Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 45 Abs. 2
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 50 Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 50 Abs. 2
+
+aufgehoben
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 51 Abs. 1
+
+geändert
+
+KB 26.10.2022
+
+20.10.2022
+
+01.01.2025
+
+§ 51 Abs. 1, lit. a)
+
+eingefügt
+
+KB 26.10.2022
+
+ter
+
+18
+
+153.260
+
+Informations- und Datenschutzgesetz
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+20.10.2022
+
+01.01.2025
+
+§ 51 Abs. 1, lit. b)
+
+eingefügt
+
+KB 26.10.2022
+
+19
 
 153.260
 
@@ -1229,6 +2299,236 @@ Erstfassung
 
 KB 12.06.2010
 
+§ 1 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 1 Abs. 2, lit. b)
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 2 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 2 Abs. 2, lit. a)
+
+20.10.2022
+
+01.01.2025
+
+aufgehoben
+
+KB 26.10.2022
+
+§ 2 Abs. 2, lit. b)
+
+20.10.2022
+
+01.01.2025
+
+aufgehoben
+
+KB 26.10.2022
+
+§ 2 Abs. 2, lit. c)
+
+20.10.2022
+
+01.01.2025
+
+aufgehoben
+
+KB 26.10.2022
+
+§ 2 Abs. 2bis
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 3 Abs. 3
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 3 Abs. 4, lit. a)
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 3 Abs. 4, lit. a), 1.
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 3 Abs. 4, lit. a), 2.
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 3 Abs. 4, lit. a), 3.
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 3 Abs. 4, lit. a), 4.
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 3 Abs. 4, lit. a), 5.
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 3 Abs. 5
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 3 Abs. 7
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 3 Abs. 8
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 6 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 6 Abs. 3
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 7 Abs. 3
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 8 Abs. 4
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 9 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 9 Abs. 4
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
 § 9a
 
 13.11.2013
@@ -1238,6 +2538,46 @@ KB 12.06.2010
 eingefügt
 
 -
+
+§ 9a
+
+20.10.2022
+
+01.01.2025
+
+Titel geändert
+
+KB 26.10.2022
+
+§ 9a Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 9a Abs. 2, lit. c)
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 10 Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
 
 § 10 Abs. 2
 
@@ -1249,6 +2589,261 @@ aufgehoben
 
 -
 
+§ 11 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 11 Abs. 3
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 12a
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 13
+
+20.10.2022
+
+01.01.2025
+
+Titel geändert
+
+KB 26.10.2022
+
+§ 13 Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 13 Abs. 1, lit. a)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 13 Abs. 1, lit. b)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 13 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 14
+
+20.10.2022
+
+01.01.2025
+
+Titel geändert
+
+KB 26.10.2022
+
+§ 14 Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 14 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 15
+
+20.10.2022
+
+01.01.2025
+
+Titel geändert
+
+KB 26.10.2022
+
+§ 15 Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 15 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 15 Abs. 2, lit. a)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 15 Abs. 2, lit. b)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 15 Abs. 2, lit. c)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+20
+
+153.260
+
+Informations- und Datenschutzgesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 15 Abs. 2, lit. d)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 15 Abs. 2, lit. e)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 15 Abs. 3
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 15 Abs. 3, lit. a)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 15 Abs. 3, lit. b)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 15 Abs. 3, lit. c)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 15 Abs. 4
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
 § 15a
 
 08.11.2017
@@ -1258,6 +2853,36 @@ aufgehoben
 eingefügt
 
 KB 11.11.2017
+
+§ 16 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 16a
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 16b
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
 
 § 18 Abs. 2, lit. c)
 
@@ -1269,6 +2894,86 @@ geändert
 
 KB 06.06.2015
 
+§ 18 Abs. 2, lit. d)
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 18 Abs. 4
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+bis
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 18 Abs. 4ter
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 18 Abs. 5
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 20 Abs. 4
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 21 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 22 Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
 § 22 Abs. 3
 
 21.05.2014
@@ -1278,6 +2983,88 @@ KB 06.06.2015
 aufgehoben
 
 -
+
+§ 22 Abs. 4
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 22 Abs. 5
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 26 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 27 Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 27 Abs. 1, lit. c)
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 27 Abs. 1bis
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 27 Abs. 1
+
+§ 18 Abs. 4
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 28a
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
 
 § 30 Abs. 1
 
@@ -1319,6 +3106,46 @@ eingefügt
 
 KB 11.11.2017
 
+§ 38
+
+20.10.2022
+
+01.01.2025
+
+Titel geändert
+
+KB 26.10.2022
+
+§ 38 Abs. 3, lit. b)
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 38 Abs. 3, lit. c)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 38 Abs. 3, lit. d)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
 § 41
 
 13.03.2013
@@ -1339,6 +3166,66 @@ totalrevidiert
 
 -
 
+§ 44 Abs. 1, lit. b)
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 44 Abs. 1, lit. f)
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 44 Abs. 1, lit. g)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 44 Abs. 1, lit. h)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+§ 45 Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 45 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
 § 45 Abs. 3
 
 13.03.2013
@@ -1349,4 +3236,71 @@ eingefügt
 
 -
 
-15
+§ 50 Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 50 Abs. 2
+
+20.10.2022
+
+01.01.2025
+
+aufgehoben
+
+KB 26.10.2022
+
+§ 51 Abs. 1
+
+20.10.2022
+
+01.01.2025
+
+geändert
+
+KB 26.10.2022
+
+§ 51 Abs. 1, lit. a)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+ter
+
+21
+
+153.260
+
+Informations- und Datenschutzgesetz
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 51 Abs. 1, lit. b)
+
+20.10.2022
+
+01.01.2025
+
+eingefügt
+
+KB 26.10.2022
+
+22
