@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "662.111"
 title: "Gebührenverordnung"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/239990/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34689"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 662.111
 
 Gebührenverordnung (GebührV)
-Vom 13. März 2024 (Stand 1. Juli 2024)
+Vom 13. März 2024 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 27 Abs. 1 des Gesetzes über die Organisation des Regierungsrates und
@@ -60,7 +60,6 @@ SAR 662.100
 SAR 662.110
 
 * Änderungstabellen am Schluss des Erlasses
-2024/04-03
 
 1
 
@@ -79,12 +78,12 @@ a)
 Erstellung von Kopien oder Scans von amtlichen Dokumenten ab 30 Seiten
 Fr. 25.–
 1.
-Zuschlag für jede zusätzliche Seite
-ab 31 bis 100 Seiten
+Zuschlag für jede zusätzliche Seite ab 31 bis 100
+Seiten
 Fr. 1.–
 2.
-Zuschlag für jede zusätzliche Seite
-ab 101 bis 500 Seiten
+Zuschlag für jede zusätzliche Seite ab 101 bis 500
+Seiten
 Fr. –.50
 3.
 Zuschlag für jede zusätzliche Seite ab 501 Seiten
@@ -111,10 +110,10 @@ Nachforschungen
 3 Die Erstellung eines Voranschlags für Leistungen gemäss Absatz 1 ist unentgeltlich.
 § 5
 Verfahren gemäss IDAG
-1 Für Verfahren gemäss § 40 Abs. 2 lit. a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 1)
+1 Für Verfahren gemäss § 40 Abs. 2 lit. a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006 6)
 mit einem ungefähren Zeitaufwand von mehr als einer halben Stunde, erheben die
 zuständigen Stellen eine nach Kosten bemessene Gebühr.
-1)
+6)
 
 2
 
@@ -134,18 +133,16 @@ Erstellung von Kopien oder Scans von amtlichen Dokumenten bis 30 Seiten.
 § 7
 Anwaltskommission und Prüfungskommission gemäss § 8 EG SchKG
 1 Die Anwaltskommission erhebt betreffend die Ausübung des Anwaltsberufs gemäss
-dem Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000 1) folgende Gebühren:
+dem Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA) vom 23. Juni 2000 7) folgende Gebühren:
 a)
-angetretene Anwaltsprüfung
-(§ 22 Abs. 1 lit. d GebührD)
+angetretene Anwaltsprüfung (§ 22 Abs. 1 lit. d GebührD)
 Fr. 2'000.–
 b)
 angetretene Wiederholung der mündlichen Prüfung
 Fr. 500.–
 c)
-nicht angetretene Anwaltsprüfung beziehungsweise
-Wiederholung der mündlichen Anwaltsprüfung beim
-Rückzug der Anmeldung vom Zeitpunkt der Anmeldung bis 7 Tage vor Prüfungsbeginn
+nicht angetretene Anwaltsprüfung beziehungsweise Wiederholung der mündlichen Anwaltsprüfung beim Rückzug der Anmeldung vom Zeitpunkt der Anmeldung bis 7
+Tage vor Prüfungsbeginn
 Fr. 100.–
 d)
 nicht angetretene Anwaltsprüfung beziehungsweise Wiederholung der mündlichen Anwaltsprüfung beim Rückzug der Anmeldung ab 6 Tagen bis 1 Tag vor Prüfungsbeginn
@@ -168,8 +165,7 @@ i)
 Liste
 Fr. 100.–
 j)
-Überprüfung des Eintrags im kantonalen
-Anwaltsregister; nach Kosten
+Überprüfung des Eintrags im kantonalen Anwaltsregister; nach Kosten
 Fr. 600.– bis Fr. 1'600.–
 k)
 Eignungsprüfung (Art. 31 BGFA)
@@ -179,7 +175,7 @@ Gespräch zur Prüfung der beruflichen Fähigkeiten
 (Art. 32 BGFA)
 Fr. 1'000.–
 
-1)
+7)
 
 SR 935.61
 
@@ -197,14 +193,14 @@ o)
 Entbindung vom Berufsgeheimnis; nach Kosten
 Fr. 100.– bis Fr. 1'000.–
 p)
-Ausstellung von Disziplinarzeugnissen und weiteren
-Bestätigungen
+Ausstellung von Disziplinarzeugnissen und weiteren Bestätigungen
 Fr. 100.–
 2 Die Prüfungskommission gemäss § 8 des Einführungsgesetzes zum Bundesgesetz
-über Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005 1) erhebt betreffend die Führung eines Betreibungsamts folgende Gebühren:
+über Schuldbetreibung und Konkurs (EG SchKG) vom 22. Februar 2005 8) erhebt betreffend die Führung eines Betreibungsamts folgende Gebühren:
 a)
-vorgängige Überprüfung der Zulassungsvoraussetzungen zur Prüfung zum Erwerb des Fähigkeitsausweises;
-nach Kosten
+vorgängige Überprüfung der Zulassungsvoraussetzungen
+zur Prüfung zum Erwerb des Fähigkeitsausweises; nach
+Kosten
 Fr. 100.– bis Fr. 1'000.–
 b)
 Prüfung zum Erwerb des Fähigkeitsausweises
@@ -229,13 +225,6 @@ Erfassungszuschlag bei Einreichung einer Publikation
 per E-Mail
 Fr. 100.–
 
-1)
-
-4
-
-SAR 231.200
-
-662.111
 2.3. Aufgabenbereiche des Departements Volkswirtschaft und
 Inneres (DVI)
 2.3.1. Aufgabenbereich Polizeiliche Sicherheit
@@ -246,17 +235,44 @@ a)
 Leistungen im Bereich Alarmierung
 1.
 erstmaliger Anschluss an das Alarmnetz
-Fr. 650.–
 2.
 jährliches Anschlussabonnement
-Fr. 260.–
 3.
 Anpassung von polizeilichen Alarmplänen
-Fr. 325.–
 4.
 Einsatzkosten bei einem Fehlalarm
+8)
+
+4
+
+SAR 231.200
+
+Fr. 650.–
+Fr. 260.–
 Fr. 325.–
+Fr. 325.–
+
+662.111
 b)
+
+c)
+
+d)
+
+e)
+
+f)
+
+g)
+h)
+
+i)
+j)
+
+k)
+
+9)
+
 Personen- und Passkontrollen auf Flugplätzen zu Lasten der Betreiberin oder
 des Betreibers des Flugplatzes
 1.
@@ -266,65 +282,28 @@ Fr. 100.–
 pro Einsatz zwischen 20.00 und 06.00 Uhr sowie
 an Sonn- und Feiertagen
 Fr. 125.–
-c)
 Leistungen im Bereich der Kriminalprävention und des
 Bedrohungsmanagements; pro Einsatzstunde und Beratungsperson
 Fr. 150.–
-d)
 Einsätze bei sportlichen, kulturellen und anderen Veranstaltungen
 1.
-für Einsatzkräfte der Kantonspolizei zu Lasten
-der veranstaltenden Person; pro Stunde und
-Einsatzkraft
+für Einsatzkräfte der Kantonspolizei zu Lasten der
+veranstaltenden Person; pro Stunde und Einsatzkraft
 Fr. 120.–
 2.
 bei gemeinnützigen Veranstaltungen oder bei Anlässen der Jugend- und
 Nachwuchsförderung sowie bei nichtkommerziellen sportlichen, kulturellen und anderen Veranstaltungen zu Lasten der veranstaltenden Person; nach Kosten min. 50 %
 3.
 bei jährlich mehrmals stattfindenden Sportveranstaltungen; Jahrespauschale von min. 25 % der Kosten gemäss Vereinbarung mit der veranstaltenden Person
-e)
 Bewilligung gemäss Art. 3a Abs. 1 des Konkordats über
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 1); nach Kosten
+Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007 9); nach Kosten
 Fr. 50.– bis Fr. 2'000.–
-f)
 Befreiung von der Pflicht zur Führung des Arbeitsbuchs
 im Bereich der Kontrolle der Arbeits-, Lenk- und Ruhezeit von berufsmässigen Motorfahrzeugführerinnen und
 -führern
 Fr. 50.–
-g)
 Verkehrsgutachten; pro Stunde und Einsatzkraft
 Fr. 120.–
-
-1)
-
-SAR 533.100
-
-5
-
-662.111
-h)
-
-i)
-j)
-
-k)
-
-l)
-
-m)
-
-n)
-
-o)
-
-p)
-q)
-r)
-
-1)
-
-6
-
 Ausnahme- und Schwertransporte; nach Kosten
 1.
 für die verkehrspolizeiliche Planung und Begleitung; pro Stunde und Einsatzkraft
@@ -351,27 +330,38 @@ Fr. 6.50
 3.
 danach; pro Tag und Fahrzeug
 Fr. 3.–
+SAR 533.100
+
+5
+
+662.111
+l)
+
 Leistungen im Bereich der privaten Sicherheitsdienste,
 wie die Bearbeitung von Bewilligungsgesuchen und Änderungen, der Entzug von Bewilligungen sowie die Bearbeitung von Meldungen zu Anstellungen von Personen
 mit Sicherheitsaufgaben; pro Stunde und Einsatzkraft
 Fr. 120.–
-Leistungen im Bereich der Waffengesetzgebung, wie die
+m) Leistungen im Bereich der Waffengesetzgebung, wie die
 Abnahme von Prüfungen, die Erteilung und Ablehnung
 von Bewilligungen, die Beschlagnahme sowie das Aufbewahren von Waffen
 gemäss Bundesrecht
+n)
 Leistungen im Zusammenhang mit explosionsgefährlichen Stoffen
 1.
-allgemeine Amtshandlungen gemäss den
+allgemeine
+Amtshandlungen
+gemäss
+den
 Art. 113–116 der Sprengstoffverordnung (SprstV)
-vom 27. November 2000 1); pro Stunde durchschnittlich Fr. 120.– innerhalb des bundesrechtlichen Gebührenrahmens
+vom 27. November 2000 10); pro Stunde durchschnittlich Fr. 120.– innerhalb des bundesrechtlichen Gebührenrahmens
 2.
 Ausstellung einer Zuverlässigkeitsbescheinigung
 betreffend explosionsgefährliche Stoffe
 Fr. 30.–
+o)
 Bewilligungen im Strassenverkehr; nach Kosten
 1.
-Betrieb von Lautsprecheranlagen auf
-Motorfahrzeugen
+Betrieb von Lautsprecheranlagen auf Motorfahrzeugen
 Fr. 100.– bis Fr. 300.–
 2.
 Veranstaltungen
@@ -379,11 +369,14 @@ Fr. 100.– bis Fr. 3'000.–
 3.
 übrige Bewilligungen
 max. Fr. 1'000.–
+p)
 Einzug von Ausweisen und Kontrollschildern
 Fr. 150.–
+q)
 Ermächtigung des Gemeinderats, Verkehrskontrollen
 durchzuführen und Anzeigen zu erstatten; nach Kosten
 Fr. 800.–
+r)
 Rettungseinsätze auf Gewässern
 1.
 pro Stunde und Einsatzkraft
@@ -391,19 +384,13 @@ Fr. 120.–
 2.
 Rettungsboot mit Maschinenantrieb; pro Stunde
 Fr. 85.–
-SR 941.411
-
-662.111
 2 Wird eine Gebühr gemäss Absatz 1 lit. a Ziff. 4 entrichtet, leistet die Kantonspolizei
-
 den Polizeikräften der Gemeinden folgende Vergütung:
 a)
 beim gemeinsamen Ausrücken der Polizeikräfte der Gemeinden und der Kantonspolizei
-b)
-beim alleinigen Ausrücken der Polizeikräfte der
-Gemeinden
-
 Fr. 150.–
+b)
+beim alleinigen Ausrücken der Polizeikräfte der Gemeinden
 Fr. 300.–
 
 2.3.2. Aufgabenbereich Verkehrszulassung
@@ -416,15 +403,24 @@ Fr. 125.–
 b)
 technische Expertise; pro Stunde
 Fr. 150.–
+
+10)
+
+6
+
+SR 941.411
+
+662.111
 c)
-Fahreignungstest, Eignungs- und Fähigkeitsprüfung;
-pro Stunde
+
+Fahreignungstest, Eignungs- und Fähigkeitsprüfung; pro
+Stunde
 Fr. 150.–
 d)
 Fahrzeugprüfungen
 1.
-leichte Fahrzeuge (bis 3,5 t Gesamtgewicht);
-pro Prüfungseinheit
+leichte Fahrzeuge (bis 3,5 t Gesamtgewicht); pro
+Prüfungseinheit
 Fr. 58.–
 2.
 schwere Fahrzeuge (über 3,5 t Gesamtgewicht);
@@ -436,8 +432,8 @@ Fr. 62.50
 e)
 Theorieprüfungen
 1.
-Gruppenprüfung (Basis- und Zusatztheorie);
-pro Person
+Gruppenprüfung (Basis- und Zusatztheorie); pro
+Person
 Fr. 30.–
 2.
 Einzelprüfung; pro Stunde
@@ -465,12 +461,7 @@ Einsatz eines Begleitfahrzeugs bei einer praktischen Motorrad-Führerprüfung
 Fr. 30.–
 i)
 Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben von einer Prüfung ist die Gebühr für die reservierte Zeit zu erheben.
-
-7
-
-662.111
 2 Das StVA erhebt für die Ausstellung von Führer- und Fahrzeugausweisen folgende
-
 Gebühren:
 a)
 Führerausweise
@@ -489,10 +480,15 @@ weitere Ausweise, wie internationaler Führerausweis, Notführerausweis, Beschei
 Fahrberechtigung
 Fr. 25.–
 5.
-ausserordentliche Aufwendungen bei der Behandlung von Gesuchen gemäss den Ziffern 1– 4;
-nach Kosten
+ausserordentliche Aufwendungen bei der Behandlung von Gesuchen gemäss den Ziffern 1– 4; nach
+Kosten
 max. Fr. 150.–
+
+7
+
+662.111
 b)
+
 Fahrzeugausweise
 1.
 Fahrzeugausweis für alle Kategorien
@@ -504,13 +500,12 @@ Fr. 20.–
 Ersatzfahrzeugausweis für alle Kategorien
 Fr. 20.–
 4.
-genereller Ersatzfahrzeugausweis;
-pro Fahrzeug
-Fr. 20.–, min. Fr. 200.–
+genereller Ersatzfahrzeugausweis; pro Fahrzeug Fr. 20.–, min. Fr. 200.–
 c)
 Fahrzeugausweise für Motorfahrräder
 1.
-Abgabe des Fahrzeugausweises an die Importeurin oder Herstellerin beziehungsweise an den Importeur oder Hersteller
+Abgabe des Fahrzeugausweises an die Importeurin
+oder Herstellerin beziehungsweise an den Importeur oder Hersteller
 Fr. 4.–
 2.
 Abgabe an die Halterin oder an den Halter
@@ -561,12 +556,7 @@ Fr. 60.–
 5.
 Bewilligung für 9 Monate und Jahresbewilligung
 Fr. 75.–
-
-8
-
-662.111
 c)
-
 Behandlung von Gesuchen um Erteilung oder Änderung einer Eigenabnahmebewilligung von typengeprüften neuen Fahrzeugen an Garagen (inklusive Prüfung des Gesuchs und der Garageneinrichtung sowie Instruktion des Abnahmepersonals); nach Kosten
 1.
 für Motorwagen
@@ -591,7 +581,12 @@ jährliche Gebühr; nach Gewicht, Länge, Breite und
 Höhe der Fahrzeuge, nach Länge der Fahrstrecke
 sowie nach Kosten
 max. Fr. 2'000.–
+
+8
+
+662.111
 f)
+
 Behandlung von Gesuchen um Bewilligung oder Änderung für die gewerbliche Verwendung von landwirtschaftlichen Fahrzeugen; nach Kosten
 max. Fr. 100.–
 g)
@@ -642,42 +637,36 @@ Fr. 20.–
 b)
 Übertragung von Kontrollschildern an Dritte
 Fr. 20.–
+c)
+vorübergehende Deponierung eines Kontrollschildes beziehungsweise eines Kontrollschilderpaares bis zwölf
+Monate
+Fr. 10.–
+d)
+Entscheide betreffend Administrativmassnahmen; nach
+Kosten
+max. Fr. 800.–
+e)
+Verkehrsunterricht im Sinne einer Verkehrsmassnahme;
+nach Kosten
+max. Fr. 600.–
+f)
+Entzug von Fahrzeugausweisen oder Bewilligungen;
+nach Kosten
+max. Fr. 600.–
+g)
+kurzfristige Fahrzeugwechsel bei reservierten Fahrzeugprüfungen, ausserhalb der Abmeldefrist von drei Arbeitstagen; nach Kosten
+max. Fr. 30.–
+h)
+Waaggebühr; nach Gewicht und Kosten
+max. Fr. 40.–
+i)
+Auftrag an die Polizei zum Einzug von Ausweisen und
+Kontrollschildern
+Fr. 100.–
 
 9
 
 662.111
-c)
-
-d)
-e)
-f)
-g)
-
-h)
-i)
-
-vorübergehende Deponierung eines Kontrollschildes beziehungsweise eines Kontrollschilderpaares
-bis zwölf Monate
-Entscheide betreffend Administrativmassnahmen;
-nach Kosten
-Verkehrsunterricht im Sinne einer Verkehrsmassnahme;
-nach Kosten
-Entzug von Fahrzeugausweisen oder Bewilligungen;
-nach Kosten
-kurzfristige Fahrzeugwechsel bei reservierten Fahrzeugprüfungen, ausserhalb der Abmeldefrist von drei Arbeitstagen; nach Kosten
-Waaggebühr; nach Gewicht und Kosten
-Auftrag an die Polizei zum Einzug von Ausweisen und
-Kontrollschildern
-
-Fr. 10.–
-max. Fr. 800.–
-max. Fr. 600.–
-max. Fr. 600.–
-
-max. Fr. 30.–
-max. Fr. 40.–
-Fr. 100.–
-
 § 11
 StVA; Schifffahrt
 1 Das StVA erhebt für Prüfungen und Kontrollen nachgängig folgende Gebühren:
@@ -704,8 +693,7 @@ Zuschläge für auswärtige Prüfungen und Kontrollen
 Kilometerentschädigung
 Fr. –.80
 2.
-Zuschläge auf die Prüfungsgebühr;
-nach Mehrkosten
+Zuschläge auf die Prüfungsgebühr; nach Mehrkosten
 10–25 %
 3.
 Die Zuschläge gemäss den Ziffern 1 und 2 können
@@ -716,41 +704,36 @@ für Auswärtsprüfungen; in Prozent
 35 %
 f)
 bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben von einer Prüfung ist die Gebühr für die reservierte Zeit zu erheben.
-
-10
-
-662.111
-2 Das StVA erhebt für die Ausstellung von Schiffsführer- und Schiffsausweisen fol-
-
-gende Gebühren:
+2 Das StVA erhebt für die Ausstellung von Schiffsführer- und Schiffsausweisen folgende Gebühren:
 a)
 Schiffsführerausweis
+Fr. 25.–
 b)
 internationaler Schiffs- und Schiffsführerausweis
+Fr. 15.–
 c)
 Schiffsausweise
 1.
 Schiffsausweis für alle Kategorien
+Fr. 20.–
 2.
 Saisonbewilligung für Segelschiffe ohne Standplatz auf dem Hallwilersee
+Fr. 25.–
 3 Das StVA erhebt für weitere Leistungen folgende Gebühren:
 a)
 Behandlung von Gesuchen um Ausnahmebewilligungen
 und weitere Bewilligungen; nach Kosten
+max. Fr. 300.–
 b)
 Entzug oder Androhung des Entzugs von Schiffsausweisen oder Bewilligungen; nach Kosten
+max. Fr. 200.–
 c)
 Auftrag an die Polizei zum Einzug von Ausweisen
-
-Fr. 25.–
-Fr. 15.–
-Fr. 20.–
-Fr. 25.–
-
-max. Fr. 300.–
-max. Fr. 200.–
 Fr. 100.–
 
+10
+
+662.111
 2.3.3. Aufgabenbereich Register und Personenstand
 § 12
 Abteilung Register und Personenstand
@@ -772,50 +755,52 @@ Anordnung von Massnahmen der Pflegekinderaufsicht
 Fr. 200.– bis Fr. 4'000.–
 5.
 Änderung, Ergänzung, Erneuerung oder Widerruf
-von Eignungsbescheinigungen
-und Bewilligungen
+von Eignungsbescheinigungen und
+Bewilligungen
 Fr. 100.– bis Fr. 4'000.–
+6.
+Entscheide und Bescheinigungen im Anwendungsbereich von Art. 2 des Übereinkommens
+über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption
+(Haager Adoptionsübereinkommen, HAÜ) vom
+29. Mai 1993 11) sowie von Art. 7 und 12 des Bundesgesetzes zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (BG-HAÜ)
+vom 22. Juni 2001 12)
+Fr. 50.– bis Fr. 4'000.–
+7.
+Nachadoptionsbericht
+Fr. 200.– bis Fr. 2'000.–
+b)
+Sorgerechtsbescheinigung gemäss Art. 40 des Übereinkommens über die Zuständigkeit, das anzuwendende
+Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern
+(Haager Kindesschutzübereinkommen, HKsÜ) vom
+19. Oktober 1996 13) und Bescheinigung über die Berechtigung zum Handeln und die übertragenen Befugnisse (für den Beistand von Erwachsenen) gemäss
+Art. 38 des Übereinkommens über den internationalen
+Schutz von Erwachsenen vom 13. Januar 2000 (Haager
+Erwachsenenschutzübereinkommen, HEsÜ) 14);
+nach Kosten und Bedeutung
+Fr. 50.– bis Fr. 200.–
+
+11)
+
+SR 0.211.221.311
+SR 211.221.31
+13)
+SR 0.211.231.011
+14)
+SR 0.211.232.1
+12)
 
 11
 
 662.111
-6.
-
-b)
-
 c)
 d)
 
 e)
 
-1)
-2)
-3)
-4)
+f)
 
-12
-
-Entscheide und Bescheinigungen im Anwendungsbereich von Art. 2 des Übereinkommens
-über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der internationalen Adoption (Haager Adoptionsübereinkommen, HAÜ)
-vom 29. Mai 1993 1) sowie von Art. 7 und 12 des
-Bundesgesetzes zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des
-Kindes bei internationalen Adoptionen
-(BG-HAÜ) vom 22. Juni 2001 2)
-Fr. 50.– bis Fr. 4'000.–
-7.
-Nachadoptionsbericht
-Fr. 200.– bis Fr. 2'000.–
-Sorgerechtsbescheinigung gemäss Art. 40 des Übereinkommens über die Zuständigkeit, das anzuwendende
-Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern
-(Haager Kindesschutzübereinkommen, HKsÜ) vom
-19. Oktober 1996 3) und Bescheinigung über die Berechtigung zum Handeln und die übertragenen Befugnisse (für den Beistand von Erwachsenen) gemäss Art.
-38 des Übereinkommens über den internationalen
-Schutz von Erwachsenen vom 13. Januar 2000 (Haager
-Erwachsenenschutzübereinkommen, HEsÜ) 4);
-nach Kosten und Bedeutung
-Fr. 50.– bis Fr. 200.–
-Behandlung von Gesuchen um Namensänderung;
-nach Kosten und Bedeutung
+Behandlung von Gesuchen um Namensänderung; nach
+Kosten und Bedeutung
 Fr. 100.– bis Fr. 1'000.–
 Erwerb von Grundstücken durch Personen im Ausland; nach Kosten
 1.
@@ -839,15 +824,6 @@ Fr. 40.–
 4.
 Ausstellung von Apostillen; pro Duplikat
 Fr. 20.–
-
-SR 0.211.221.311
-SR 211.221.31
-SR 0.211.231.011
-SR 0.211.232.1
-
-662.111
-f)
-
 Bürgerrecht
 1.
 Behandlung von Gesuchen um Aufnahme in das
@@ -884,8 +860,7 @@ b)
 Inspektion; pro Stunde
 Fr. 150.–
 c)
-Verfahren betreffend Disziplinarmassnahmen und
-weitere Massnahmen; nach Kosten
+Verfahren betreffend Disziplinarmassnahmen und weitere Massnahmen; nach Kosten
 Fr. 1'000.– bis Fr. 10'000.–
 d)
 andere Verrichtungen; nach Kosten
@@ -900,21 +875,24 @@ Fr. 2'000.–
 c)
 mündlicher Prüfungsteil
 Fr. 1'500.–
+
+12
+
+662.111
 d)
+e)
+
+f)
+
 Prüfung betreffend Fähigkeit zur Ausübung der Beurkundungstätigkeit; nach Kosten
 Fr. 1'000.– bis Fr. 2'000.–
-e)
-erleichterte Prüfung für Inhaberinnen oder Inhaber
-eines ausserkantonalen Fähigkeitsausweises als Notarin
-oder Notar; nach Kosten
+erleichterte Prüfung für Inhaberinnen oder Inhaber eines
+ausserkantonalen Fähigkeitsausweises als Notarin oder
+Notar; nach Kosten
 Fr. 1'000.– bis Fr. 2'000.–
-f)
 andere Verrichtungen; nach Kosten
 Fr. 100.– bis Fr. 2'000.–
 
-13
-
-662.111
 2.3.4. Aufgabenbereich Gemeindeaufsicht und Finanzausgleich
 § 14
 Gemeindeabteilung
@@ -933,24 +911,24 @@ Amt für Migration und Integration Kanton Aargau (MIKA)
 1 Das MIKA erhebt im Bereich Ausländerrecht folgende Gebühren:
 a)
 Entscheide und Dienstleistungen gemäss Art. 8 der Verordnung über die Gebühren zum Ausländer- und Integrationsgesetz (Gebührenverordnung AIG, GebV-AIG)
-vom 24. Oktober 2007 1)
+vom 24. Oktober 2007 15)
 Höchstgebühr des Bundes
 b)
-ablehnende Entscheide;
-nach Kosten
+ablehnende Entscheide; nach Kosten
 max. Höchstgebühr gemäss Litera a
 c)
 Verweigerung einer Niederlassungs-, Aufenthalts-,
-Kurzaufenthalts- oder Grenzgängerbewilligung;
-nach Kosten
+Kurzaufenthalts- oder Grenzgängerbewilligung; nach
+Kosten
 max. Fr. 400.–
 d)
-Verweigerung einer Bewilligung gemäss Litera c, sofern gleichzeitig eine Wegweisung angeordnet wird;
-nach Kosten
+Verweigerung einer Bewilligung gemäss Litera c, sofern
+gleichzeitig eine Wegweisung angeordnet wird; nach
+Kosten
 max. Fr. 600.–
 e)
-Widerruf oder Nichtverlängerung der Bewilligung, ordentliche Wegweisung und administrative Sanktion gemäss Art. 122 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (Ausländerund Integrationsgesetz, AIG) vom 16. Dezember 2005 2);
-nach Kosten
+Widerruf oder Nichtverlängerung der Bewilligung, ordentliche Wegweisung und administrative Sanktion gemäss Art. 122 des Bundesgesetzes über die Ausländerinnen und Ausländer und über die Integration (Ausländerund Integrationsgesetz, AIG) vom 16. Dezember
+2005 16); nach Kosten
 max. Fr. 600.–
 f)
 Verwarnung; nach Kosten
@@ -961,22 +939,20 @@ Fr. 95.–
 h)
 Bestätigung und Verpflichtungserklärung
 Fr. 40.–
-
-1)
-2)
-
-14
+15)
+16)
 
 SR 142.209
 SR 142.20
 
+13
+
 662.111
 i)
 
-Eingangsbestätigung der Meldung betreffend die von
-der ausländerrechtlichen Bewilligungspflicht ausgenommenen Stellenantritte und Dienstleistungserbringungen
-gemäss dem Bundesgesetz über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz,
-EntsG) vom 8. Oktober 1999 1)
+Eingangsbestätigung der Meldung betreffend die von der
+ausländerrechtlichen Bewilligungspflicht ausgenommenen Stellenantritte und Dienstleistungserbringungen gemäss dem Bundesgesetz über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz,
+EntsG) vom 8. Oktober 1999 17)
 nach Höchstgebühr des Bundes
 j)
 Kontrolle einer Arbeitgeberin oder eines Arbeitgebers, eines Betriebs oder einer
@@ -1018,8 +994,8 @@ arbeitsmarktliche Begutachtung von Gesuchen von schutzbedürftigen Personen sind
 unentgeltlich.
 5 Das MIKA erhebt im Bereich der berufsmässigen Ehe- oder Partnerschaftsvermittlung von oder an Personen aus dem Ausland folgende Gebühren:
 a)
-Behandlung von Gesuchen um Bewilligung; nach
-Kosten
+Behandlung von Gesuchen um Bewilligung;
+nach Kosten
 Fr. 700.– bis Fr. 1'000.–
 b)
 Erneuerung und Aufhebung der Bewilligung
@@ -1036,11 +1012,11 @@ Fr. 600.–
 f)
 besondere Aufwendungen; nach Mehrkosten
 
-1)
+17)
+
+14
 
 SR 823.20
-
-15
 
 662.111
 2.3.6. Aufgabenbereich Arbeitssicherheit und arbeitsmarktliche
@@ -1060,8 +1036,8 @@ Fr. 100.– bis Fr. 300.–
 d)
 Spiellokale
 1.
-Behandlung von Gesuchen um Erteilung oder Änderung einer Bewilligung für Spiellokale;
-nach Kosten
+Behandlung von Gesuchen um Erteilung oder Änderung einer Bewilligung für Spiellokale; nach
+Kosten
 Fr. 100.– bis Fr. 500.–
 2.
 Aufsicht über Spiellokale; nach Kosten
@@ -1077,9 +1053,7 @@ Fr. 100.–
 von 101 bis 500 Arbeitsstunden
 Fr. 150.–
 4.
-für je weitere 500 Arbeitsstunden;
-Erhöhung um
-Fr. 50.–, max. Fr. 500.–
+für je weitere 500 Arbeitsstunden; Erhöhung um Fr. 50.–, max. Fr. 500.–
 5.
 kombinierte Arbeitszeitbewilligung für Projekte
 mit mehreren einbezogenen Betrieben; Gebühren
@@ -1114,7 +1088,8 @@ Fr. 100.–
 b)
 über 1 Stunde
 Fr. 200.–
-16
+
+15
 
 662.111
 2.3.8. Aufgabenbereich Straf- und Massnahmenvollzug
@@ -1157,11 +1132,10 @@ b)
 vor Ort; nach Kosten
 max. Fr. 1'000.–
 c)
-Ablehnung von Gesuchen um Anerkennung;
-nach Kosten
+Ablehnung von Gesuchen um Anerkennung; nach Kosten
 max. Fr. 2'000.–
 
-17
+16
 
 662.111
 2.4.3. Aufgabenbereich Berufsbildung und Mittelschule
@@ -1181,8 +1155,7 @@ Prüfungswiederholung nach unbegründetem Fernbleiben
 von Qualifikationsverfahren
 Fr. 400.–
 d)
-Gebrauchsüberlassung von Lernmaterialien an der Kantonalen Schule für Berufsbildung Aargau (KSB);
-pro Semester
+Gebrauchsüberlassung von Lernmaterialien an der Kantonalen Schule für Berufsbildung Aargau (KSB); pro Semester
 Fr. 200.–
 2 Die öffentlichen Berufsfachschulen können für die fachkundige individuelle Begleitung (FIB) von Lernenden der drei- oder vierjährigen beruflichen Grundbildung eine
 Gebühr von Fr. 40.– pro Stunde erheben.
@@ -1195,7 +1168,7 @@ Kosten,
 b)
 Lehrpersonenberatung, die über das unentgeltliche Grundangebot gemäss § 10
 Abs. 5 der Verordnung über die Schuldienste (V Schuldienste) vom 3. Mai
-2017 1) hinausgeht; nach Mehrkosten,
+2017 18) hinausgeht; nach Mehrkosten,
 c)
 Unterstützung bei der Erstellung von individuellen Qualifikationsnachweisen,
 nach Kosten,
@@ -1212,17 +1185,17 @@ b)
 Bildungsgang HF Sozialpädagogik
 Fr. 1'000.–
 
-1)
-
-18
+18)
 
 SAR 405.112
+
+17
 
 662.111
 2 Studierende, die ihren Wohnsitz gemäss der Interkantonalen Vereinbarung über Bei-
 
 träge an die Bildungsgänge der höheren Fachschulen (HFSV) vom 22. März
-2012 1) ausserhalb des Kantons Aargau haben und für die kein anderer Kanton beziehungsweise Staat auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten eine zusätzliche Studiengebühr gemäss dem jeweils geltenden
+2012 19) ausserhalb des Kantons Aargau haben und für die kein anderer Kanton beziehungsweise Staat auf Grund einer Vereinbarung zu Lastenausgleichszahlungen verpflichtet ist, entrichten eine zusätzliche Studiengebühr gemäss dem jeweils geltenden
 Tarif der vorerwähnten Vereinbarung.
 § 23
 Mittelschulen
@@ -1262,15 +1235,14 @@ Fr. 300.–
 Kostenvorschuss für selber zu bezahlende Auslagen, namentlich für Unterrichtsmaterial
 Fr. 800.–
 c)
-Studiengeld für den Maturitätslehrgang der Aargauischen Maturitätsschule für Erwachsene (AME);
-pro angetretenes Semester
+Studiengeld für den Maturitätslehrgang der Aargauischen Maturitätsschule für Erwachsene (AME); pro angetretenes Semester
 Fr. 1'000.–
 
-1)
+19)
+
+18
 
 SAR 400.510
-
-19
 
 662.111
 d)
@@ -1290,8 +1262,8 @@ Fr. 1'000.–
 2 Schülerinnen und Schüler der Mittelschulen, die ihren Wohnsitz ausserhalb des Kantons Aargau haben und für die kein anderer Kanton oder Staat auf Basis eines Schulgeldabkommens eine Kostengutsprache geleistet hat, entrichten ein Schulgeld gemäss
 dem jeweils geltenden Tarif des Regionalen Schulabkommens über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom
-23. November 2007 1) beziehungsweise gemäss der Interkantonalen Vereinbarung
-über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 2).
+23. November 2007 20) beziehungsweise gemäss der Interkantonalen Vereinbarung
+über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 21).
 3 Die Anmeldegebühr gemäss Absatz 1 lit. d Ziff. 1 wird zurückerstattet, wenn eine
 Anmeldung mehr als zwei Monate vor Kursbeginn zurückgezogen oder die Berufsmaturitätsprüfung nach der Kursanmeldung nicht bestanden wird.
 4 Beim Austritt während eines Semesters oder Kurses wird das Studien- beziehungsweise Schulgeld nicht zurückerstattet.
@@ -1317,13 +1289,13 @@ Behandlung von Gesuchen um Bewilligung von übrigen
 Kleinlotterien; nach Kosten
 Fr. 800.– bis Fr. 1'600.–
 
-1)
-2)
-
-20
+20)
+21)
 
 SAR 400.300
 SAR 400.562
+
+19
 
 662.111
 2 Terminverschiebungen von bewilligten Lottos, Tombolas und übrigen Kleinlotte-
@@ -1343,51 +1315,46 @@ Fr. 60.– bis Fr. 100.–
 Zusatzkosten bei verspätet eingereichten Anmeldungen oder Unterlagen und bei anderen besonderen Aufwendungen; nach Mehrkosten
 Fr. 100.– bis Fr. 200.–
 b)
-Behandlung von Gesuchen um Erteilung von bodenrechtlichen Bewilligungen gemäss § 18 Abs. 1 lit. a–c
-der Allgemeinen Landwirtschaftsverordnung (ALaV)
-vom 23. Mai 2012 1); nach Kosten
+Behandlung von Gesuchen um Erteilung von bodenrechtlichen Bewilligungen gemäss § 18 Abs. 1 lit. a–c der Allgemeinen Landwirtschaftsverordnung (ALaV) vom
+23. Mai 2012 22); nach Kosten
 Fr. 200.– bis Fr. 1'000.–
 c)
-Behandlung von Gesuchen um Erteilung von pachtrechtlichen Bewilligungen gemäss § 19 Abs. 1 lit. a–d
-ALaV; nach Kosten
+Behandlung von Gesuchen um Erteilung von pachtrechtlichen Bewilligungen gemäss § 19 Abs. 1 lit. a–d ALaV;
+nach Kosten
 Fr. 150.– bis Fr. 1'000.–
 d)
-Behandlung von Gesuchen um Bewilligung von Ausnahmen vom landwirtschaftlichen Zweckentfremdungsund Zerstückelungsverbot gemäss Art. 102 Abs. 3 des
-Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998 2) und von § 9
-Abs. 1 des Landwirtschaftsgesetzes des Kantons Aargau
-(LwG AG) vom 13. Dezember 2011 3);
-nach Kosten
+Behandlung von Gesuchen um Bewilligung von Ausnahmen vom landwirtschaftlichen Zweckentfremdungs- und
+Zerstückelungsverbot gemäss Art. 102 Abs. 3 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998 23) und von § 9 Abs. 1 des
+Landwirtschaftsgesetzes des Kantons Aargau (LwG AG)
+vom 13. Dezember 2011 24); nach Kosten
 Fr. 250.– bis Fr. 1'000.–
 e)
-Ausstellung von amtlichen Bescheinigungen des bäuerlichen Bodenrechts und des Landwirtschaftsrechts;
-nach Kosten
+Ausstellung von amtlichen Bescheinigungen des bäuerlichen Bodenrechts und des Landwirtschaftsrechts; nach
+Kosten
 Fr. 50.– bis Fr. 200.–
 f)
 besondere Leistungen bei der Behandlung von Gesuchen betreffend landwirtschaftliche Direktzahlungen und Beiträge, wie die Erarbeitung und Ergänzung
 einer Vereinbarung betreffend Vernetzung; nach Kosten
-
-1)
-2)
-3)
+2 Die Behandlung von Gesuchen um Erteilung von Sonderbewilligungen für Pflanzenschutzmassnahmen gemäss Art. 18 Abs. 4 der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) vom 23. Oktober
+2013 25) sowie für die damit verbundene Beratung bei entsprechenden Einzelbewilligungen gemäss Anhang 1 Ziffer 6.3.1 DZV ist unentgeltlich.
+22)
 
 SAR 910.215
 SR 910.1
+24)
 SAR 910.200
+25)
+SR 910.13
+23)
 
-21
+20
 
 662.111
-2 Die Behandlung von Gesuchen um Erteilung von Sonderbewilligungen für Pflan-
-
-zenschutzmassnahmen gemäss Art. 18 Abs. 4 der Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) vom 23. Oktober
-2013 1) sowie für die damit verbundene Beratung bei entsprechenden Einzelbewilligungen gemäss Anhang 1 Ziffer 6.3.1 DZV ist unentgeltlich.
 § 26
 Landwirtschaftliches Zentrum Liebegg (LZL)
 1 Das LZL erhebt im Bereich der landwirtschaftlichen Berufsbildung und Weiterbildung folgende Gebühren:
 a)
-Kursmodule der höheren Berufsbildung;
-nach Kosten
-Fr. 250.– bis Fr. 2'000.–
+Kursmodule der höheren Berufsbildung; nach Kosten Fr. 250.– bis Fr. 2'000.–
 b)
 Bearbeitungsgebühr für eine Abmeldung von einem
 Kursmodul, wenn diese bis zehn Tage vor dem Modulstart beim LZL eingeht; bei späteren Abmeldungen
@@ -1398,8 +1365,7 @@ Weiterbildungskurs; pro Halbtag
 Fr. 40.–
 d)
 Abmeldung von einem Weiterbildungskurs, wenn diese
-nicht bis drei Tage vor Kursbeginn eingeht;
-pro verpassten Halbtag
+nicht bis drei Tage vor Kursbeginn eingeht; pro verpassten Halbtag
 Fr. 40.–
 2 Lernende in der beruflichen Grundbildung sowie Kursteilnehmende in der höheren
 Berufsbildung und in der berufsorientierten Weiterbildung haben für die Beherbergung im Tagungszentrum des LZL pro Nacht folgende Gebühren zu entrichten:
@@ -1407,12 +1373,11 @@ Leistung
 
 pro Person mit Lavabo
 (Dusche und WC auf
-Etage)
-in Franken
+Etage) in Franken
 
 pro Person mit Lavabo,
-Dusche und WC
-in Franken
+Dusche und WC in
+Franken
 
 Doppelzimmer komplett
 (mit Frühstück und Frottierwäsche)
@@ -1440,13 +1405,9 @@ und Frottierwäsche)
 
 30–50
 
-1)
-
-22
-
-SR 910.13
-
 25–45
+
+21
 
 662.111
 3 Dritte haben für die Beherbergung im Tagungszentrum des LZL pro Nacht folgende
@@ -1456,12 +1417,11 @@ Leistung
 
 pro Person mit Lavabo
 (Dusche und WC auf
-Etage)
-in Franken
+Etage) in Franken
 
 pro Person mit Lavabo,
-Dusche und WC
-in Franken
+Dusche und WC in
+Franken
 
 Doppelzimmer komplett
 (mit Frühstück und Frottierwäsche)
@@ -1488,17 +1448,23 @@ und Frottierwäsche)
 4 Das LZL erhebt im Bereich des Weinbaus folgende Gebühren:
 
 a)
-b)
-c)
 
 Behandlung von Gesuchen betreffend Neuanpflanzungen; nach Kosten
 Fr. 150.– bis Fr. 1'000.–
-sensorische Prüfung von AOC-Weinen durch die AOCKommission; pro Musterflasche
+abis * Behandlung von Gesuchen betreffend Grand Cru-Parzellen; nach Kosten
+Fr. 150.– bis Fr. 1'000.–
+b) * sensorische Prüfung von AOC- und Grand Cru-Weinen
+durch die AOC-Kommission; pro Musterflasche
 Fr. 70.–
-für die Administration im Zusammenhang mit der zweiten sensorischen Prüfung und der Analyse von AOCWeinen durch sachverständige Dritte; pro Musterflasche
+c) * für die Administration im Zusammenhang mit der zweiten sensorischen Prüfung und der Analyse von AOC- und
+Grand Cru-Weinen durch sachverständige Dritte; pro
+Musterflasche
 Fr. 50.–
+d) * Zusatzkosten bei verspätet eingereichten Meldungen
+oder Unterlagen und bei anderen besonderen Aufwendungen; nach Mehrkosten
+Fr. 100.– bis Fr. 500.–
 
-23
+22
 
 662.111
 2.6. Aufgabenbereiche des Departements Gesundheit und Soziales
@@ -1548,26 +1514,26 @@ Kosten
 j)
 Kontrollen von Zerlegebetrieben; nach Kosten
 min. Fr. 50.–
-2 Das AVS erhebt im Bereich des Vollzugs des Bundesgesetzes zum Schutz vor Passivrauchen vom 3. Oktober 2008 1) folgende Gebühren:
+2 Das AVS erhebt im Bereich des Vollzugs des Bundesgesetzes zum Schutz vor Passivrauchen vom 3. Oktober 2008 26) folgende Gebühren:
 a)
 Behandlung von Gesuchen um Bewilligung;
 nach Kosten
 Fr. 150.– bis Fr. 1'000.–
 b)
-Kontrollen mit Beanstandungen und Massnahmen;
-nach Kosten
+Kontrollen mit Beanstandungen und Massnahmen; nach
+Kosten
 max. Fr. 2'000.–
-1)
-
-24
+26)
 
 SR 818.31
+
+23
 
 662.111
 3 Das AVS erhebt für Kontrollen mit Beanstandungen im Bereich des Vollzugs der
 
 Verordnung über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV)
-vom 11. Dezember 1978 1) eine Gebühr nach Kosten von Fr. 50.– bis Fr. 3'000.–.
+vom 11. Dezember 1978 27) eine Gebühr nach Kosten von Fr. 50.– bis Fr. 3'000.–.
 4 Das AVS erhebt im Bereich des Vollzugs der kantonalen Gastgewerbegesetzgebung
 folgende Gebühren:
 a)
@@ -1583,14 +1549,14 @@ Haupt-, Nach- und Ergänzungsprüfung
 Fr. 120.–.
 5 Das AVS erhebt für Beanstandungen im Bereich des Vollzugs des Bundesgesetzes
 über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall
-(NISSG) vom 16. Juni 2017 2) eine Gebühr nach Kosten von maximal Fr. 2'000.–.
+(NISSG) vom 16. Juni 2017 28) eine Gebühr nach Kosten von maximal Fr. 2'000.–.
 § 28
 AVS; Chemie- und Biosicherheit
 1 Das AVS erhebt in den Bereichen des Vollzugs der Verordnung über den Schutz vor
-Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991 3), der Verordnung über
+Störfällen (Störfallverordnung, StFV) vom 27. Februar 1991 29), der Verordnung über
 den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV) vom
-10. September 2008 4), der Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) vom 9. Mai 2012 5) sowie
-der Strahlenschutzverordnung (StSV) vom 26. April 2017 6) folgende Gebühren:
+10. September 2008 30), der Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV) vom 9. Mai 2012 31) sowie
+der Strahlenschutzverordnung (StSV) vom 26. April 2017 32) folgende Gebühren:
 a)
 Radon-Messung in Schulen und Kindergärten;
 1.
@@ -1609,31 +1575,30 @@ c)
 Werden bei einer Kontrolle keine massgeblichen Veränderungen an der Anlage
 oder der Umgebung seit der letzten Kontrolle festgestellt, kann die Gebühr reduziert werden.
 
-1)
-2)
-3)
-4)
-5)
-6)
+27)
 
 SR 942.211
 SR 814.71
+29)
 SR 814.012
+30)
 SR 814.911
+31)
 SR 814.912
+32)
 SR 814.501
+28)
 
-25
+24
 
 662.111
 2 Das AVS erhebt in den Bereichen des Vollzugs der Verordnung über Gefahrgutbe-
 
 auftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern
-(Gefahrgutbeauftragtenverordnung, GGBV) vom 15. Juni 2001 1), der Verordnung
-über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) vom 5. Juni 2015 2), der Verordnung über das Inverkehrbringen von
+(Gefahrgutbeauftragtenverordnung, GGBV) vom 15. Juni 2001 33), der Verordnung
+über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV) vom 5. Juni 2015 34), der Verordnung über das Inverkehrbringen von
 und den Umgang mit Biozidprodukten (Biozidprodukteverordnung, VBP) vom
-18. Mai 2005 3), der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV) vom 18. Mai 2005 4), der Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV) vom 12. Mai 2010 5) und der Verordnung über das Inverkehrbringen
-von Düngern (Düngerverordnung, DüV) vom 1. November 2023 6) folgende Gebühren:
+18. Mai 2005 35), der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV) vom 18. Mai 2005 36), der Verordnung über das Inverkehrbringen von Pflanzenschutzmitteln (Pflanzenschutzmittelverordnung, PSMV) vom 12. Mai 2010 37) und der Verordnung über das Inverkehrbringen von Düngern (Düngerverordnung, DüV) vom 1. November 2023 38) folgende Gebühren:
 a)
 Behandlung von Gesuchen für Anwendungsbewilligungen und Erstellung von Ausfuhrunterlagen für chemische
 Produkte; nach Kosten
@@ -1670,21 +1635,21 @@ Nachkontrollen mit zu behebenden Mängeln; nach Kosten
 d)
 besondere Kontrollen und Dienstleistungen; nach Kosten
 
-1)
-2)
-3)
-4)
-5)
-6)
-
-26
+33)
 
 SR 741.622
 SR 813.11
+35)
 SR 813.12
+36)
 SR 814.81
+37)
 SR 916.161
+38)
 SR 916.171
+34)
+
+25
 
 662.111
 2 Das AVS erhebt im Bereich des Vollzugs der kantonalen Hundegesetzgebung fol-
@@ -1752,13 +1717,13 @@ Stellvertreterbewilligungen an Medizinalpersonen
 sowie an Drogistinnen und Drogisten
 4.
 Assistentenbewilligungen an Medizinalpersonen
+26
 
 Fr. 700.–
 
 Fr. 700.–
 Fr. 100.–
 Fr. 100.–
-27
 
 662.111
 5.
@@ -1784,8 +1749,6 @@ Fr. 100.–
 18.
 19.
 
-28
-
 Filialpraxisbewilligungen an Zahnärztinnen und
 Zahnärzte
 Fr. 600.–
@@ -1806,10 +1769,8 @@ Bewilligungen an Organisationen und Betriebe im
 Gesundheitswesen wegen veränderter räumlicher
 und betrieblicher Verhältnisse; nach Kosten
 Fr. 50.– bis Fr. 500.–
-Zulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP-Zulassung) und OKP-Bestätigungen an Personen, die
-einen Medizinal-, Gesundheits- oder Psychologieberuf ausüben, beziehungsweise an Organisationen und Betriebe im Gesundheitswesen;
-nach Kosten
-Fr. 150.– bis Fr. 400.–
+Zulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP-Zulassung) und OKP-Bestätigungen an Personen, die einen Medizinal-, Gesundheits- oder Psychologieberuf ausüben, beziehungsweise an Organisationen
+und Betriebe im Gesundheitswesen; nach Kosten Fr. 150.– bis Fr. 400.–
 erstmaligen Bewilligungen zur Lagerung von Blut
 und Blutprodukten
 Fr. 400.–
@@ -1827,12 +1788,14 @@ Fr. 100.–
 erneuerten Bewilligungen für die Abgabe von
 Tierarzneimitteln durch Tierärztinnen und Tierärzte sowie durch Zoo- und Imkerfachgeschäfte
 Fr. 50.–
-Bewilligungen zur In-vitro-Fertilisation;
-nach Kosten
+Bewilligungen zur In-vitro-Fertilisation; nach
+Kosten
 Fr. 500.– bis Fr. 2'000.–
-Bewilligungen zur Eröffnung und zum Betrieb
-von Spitälern; nach Kosten
+Bewilligungen zur Eröffnung und zum Betrieb von
+Spitälern; nach Kosten
 Fr. 1000.– bis Fr. 5'000.–
+
+27
 
 662.111
 20.
@@ -1844,12 +1807,13 @@ e)
 
 f)
 g)
-
 h)
 
 i)
 
 j)
+
+28
 
 Bewilligungen zur Eröffnung und zum Betrieb von
 stationären Einrichtungen sowie Pflegeeinrichtungen mit integrierten Tages- und Nachtstrukturen;
@@ -1876,9 +1840,7 @@ Betäubungsmittelgesetzgebung des Bundes sowie der kantonalen Gesundheitsgesetzg
 Erstellung einer Seniorenbestätigung
 Fr. 50.–
 Überprüfung des Medikamentenabgabeverhaltens von
-freipraktizierenden Ärztinnen und Ärzten;
-nach Kosten
-Fr. 500.– bis Fr. 1'500.–
+freipraktizierenden Ärztinnen und Ärzten; nach KostenFr. 500.– bis Fr. 1'500.–
 Ausübung der Aufsichts-, Kontroll- und Vollstreckungsfunktionen gegenüber Spitälern und stationären Pflegeeinrichtungen; nach Kosten
 Fr. 50.– bis Fr. 50'000.–
 Festsetzung der Tarife von Leistungserbringenden in der
@@ -1886,8 +1848,6 @@ obligatorischen Krankenpflegeversicherung;
 nach Kosten
 Fr. 1'000.– bis Fr. 30'000.–
 Entsorgung von Betäubungsmitteln; nach Kosten
-
-29
 
 662.111
 2.6.3. Aufgabenbereich Militär und Bevölkerungsschutz
@@ -1901,8 +1861,7 @@ b)
 Bauabnahme, Mängelbehebung, Nachkontrolle im Zivilschutz; nach Kosten
 Fr. 200.– bis Fr. 2'500.–
 c)
-Behandlung von Gesuchen um Befreiung vom Schutzraumbau; pro Bauprojekt beziehungsweise
-Projektänderung
+Behandlung von Gesuchen um Befreiung vom Schutzraumbau; pro Bauprojekt beziehungsweise Projektänderung
 Fr. 225.–
 2 Die Abteilung Militär und Bevölkerungsschutz erhebt für die Benutzung des Zivilschutzzentrums Eiken Benutzungsgebühren gemäss Anhang 2.
 
@@ -1936,7 +1895,7 @@ max. Fr. 60'000.–
 Bei geringem Aufwand oder aus Billigkeitsgründen kann die Gebühr angemessen reduziert werden; bei ausserordentlich geringfügigen Bauvorhaben und ausserordentlich geringem Bearbeitungsaufwand kann auch
 die Minimalgebühr unterschritten werden.
 
-30
+29
 
 662.111
 b)
@@ -1996,7 +1955,7 @@ c)
 dritte Vorprüfung
 Fr. 2'500.–
 
-31
+30
 
 662.111
 2.7.3. Aufgabenbereich Energie
@@ -2007,8 +1966,7 @@ a)
 Behandlung von Gesuchen um Ausnahmen von der Verpflichtung, Gebäude mit den nötigen Geräten für die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung auszurüsten; nach Kosten
 Fr. 200.– bis Fr. 5'000.–
 b)
-Behandlung von Gesuchen um Erteilung von Betriebsbewilligungen für Energieerzeugungsanlagen;
-nach Kosten
+Behandlung von Gesuchen um Erteilung von Betriebsbewilligungen für Energieerzeugungsanlagen; nach Kosten
 Fr. 200.– bis Fr. 20'000.–
 
 2.7.4. Aufgabenbereich Umweltschutz
@@ -2070,17 +2028,16 @@ Fr. 150.–
 9.
 bei erdverlegten Tankanlagen; Zuschlag
 50 %
+10. Nachkontrollen; nach Kosten
+11. Änderungen und Erweiterungen von bestehenden Tankanlagen; nach
+Kosten
 
-32
+31
 
 662.111
-10.
-11.
+12.
 
-Nachkontrollen; nach Kosten
-Änderungen und Erweiterungen von bestehenden Tankanlagen; nach
-Kosten
-12. schriftliche Mahnung zur Einreichung eines Gesuchs sowie zur Revision, Sanierung oder Funktionskontrolle einer Anlage
+schriftliche Mahnung zur Einreichung eines Gesuchs sowie zur Revision, Sanierung oder Funktionskontrolle einer Anlage
 Fr. 150.–
 13. Entscheide zur Einreichung eines Gesuchs sowie
 zur Revision, Sanierung oder Funktionskontrolle
@@ -2093,7 +2050,7 @@ Fr. 15.–
 f)
 Behandlung von Gesuchen betreffend Anlagen, die der
 Verordnung über den Schutz vor nichtionisierender
-Strahlung (NISV) vom 23. Dezember 1999 1) unterliegen; nach Kosten
+Strahlung (NISV) vom 23. Dezember 1999 39) unterliegen; nach Kosten
 min. Fr. 600.–
 g)
 Behandlung von Immissionsklagen; nach Kosten
@@ -2158,31 +2115,31 @@ Fr. 50.–
 n)
 quantitativer Küvettenschnelltest
 Fr. 50.–
-1)
-
-SR 814.710
-
-33
-
-662.111
 o)
-
 Anionen (Bromid, Chlorid, Fluorid, Nitrit, Nitrat,
 Sulfat); je
 Fr. 50.–, max. Fr. 170.–
 p)
 Kieselsäure
 Fr. 80.–
+39)
+
+32
+
+SR 814.710
+
+662.111
 q)
+r)
+s)
+t)
+
 o-Phosphat
 Fr. 50.–
-r)
 Sulfid
 Fr. 50.–
-s)
 Ammonium
 Fr. 50.–
-t)
 Metalle
 1.
 das erste Element
@@ -2233,7 +2190,7 @@ b)
 mehrjährige nautische Veranstaltung; nach Kosten
 max. Fr. 1'000.–
 
-34
+33
 
 662.111
 2.7.6. Aufgabenbereich Verkehrsinfrastruktur
@@ -2279,7 +2236,7 @@ für andere als die in Ziffer 5 genannten ober- oder
 unterirdischen Bauten; pro Quadratmeter
 Fr. 5.– bis Fr. 200.–
 
-35
+34
 
 662.111
 c)
@@ -2344,7 +2301,7 @@ Widerruf einer Bewilligung; nach Kosten und den Gründen des Widerrufs
 max. Fr. 500.–
 2 Für Schülertransporte sowie für gemeinnützige oder ähnliche Transporte kann die
 Abteilung Verkehr auf die Erhebung einer Gebühr gemäss Absatz 1 lit. b verzichten.
-36
+35
 
 662.111
 2.7.8. Aufgabenbereich Wald, Jagd und Fischerei
@@ -2388,9 +2345,8 @@ Tagesjagdpass für Jagdberechtigte ohne Wohnsitz
 im Kanton Aargau
 Fr. 50.–
 e)
-Behandlung von Gesuchen um Bewilligungen zur Verwendung verbotener Hilfsmittel und zur Haltung von
-einheimischen jagdbaren und geschützten Wildtieren;
-nach Kosten
+Behandlung von Gesuchen um Bewilligungen zur Verwendung verbotener Hilfsmittel und zur Haltung von einheimischen jagdbaren und geschützten Wildtieren; nach
+Kosten
 Fr. 50.– bis Fr. 200.–
 f)
 Angelfischerei-Karten für Pächterinnen und Pächter staatlicher Fischereireviere
@@ -2403,12 +2359,7 @@ Fr. 30.–
 3.
 Tageskarte
 Fr. 10.–
-
-37
-
-662.111
 g)
-
 Angelfischerei-Karten an sonstige fischereiberechtigte Personen
 1.
 Wochenkarte
@@ -2419,9 +2370,14 @@ Fr. 20.–
 3.
 Hallwilersee-Jahreskarte
 Fr. 150.–
+
+36
+
+662.111
 h)
-Fischereikarte für Freianglerinnen und Freiangler;
-pro Jahr
+
+Fischereikarte für Freianglerinnen und Freiangler; pro
+Jahr
 Fr. 50.–
 i)
 Behandlung von Gesuchen um Erteilung fischereirechtlicher Bewilligungen sowie Ausübung der damit verbundenen Aufsichts- und Kontrollfunktionen;
@@ -2447,8 +2403,7 @@ b)
 Herstellung von digitalen Duplikaten einzelner Dokumente in besonderen Datenformaten; pro Dokument
 Fr. 30.–
 c)
-Publikationen von digitalen Duplikaten einzelner Dokumente durch Private zur gewerblichen Nutzung;
-pro Dokument
+Publikationen von digitalen Duplikaten einzelner Dokumente durch Private zur gewerblichen Nutzung; pro Dokument
 Marktpreise
 2 Unentgeltlich sind:
 a)
@@ -2456,7 +2411,7 @@ Informationen zur Nutzung des Archivguts,
 b)
 Benutzung des Archivguts in den Lesesälen und der Freihandbibliothek.
 
-38
+37
 
 662.111
 § 41
@@ -2515,9 +2470,6 @@ ab 16 bis 49 Plätze
 
 75
 
-39
-
-662.111
 3 Für die Benutzung von Sälen erhebt das zuständige Nutzerdepartement folgende Ge-
 
 bühren:
@@ -2526,13 +2478,13 @@ Säle
 pro Halbtag oder Abend (ab 18 Uhr)
 in Franken
 
-Saal / Aula 50 bis 199 Plätze
-(inkl. Bühne)
+Saal / Aula 50 bis 199 Plätze (inkl.
+Bühne)
 
 200
 
-Saal / Aula 200 bis 349 Plätze
-(inkl. Bühne)
+Saal / Aula 200 bis 349 Plätze (inkl.
+Bühne)
 
 300
 
@@ -2547,6 +2499,14 @@ Cafeteria
 Mensa / Kantine
 
 300
+
+38
+
+662.111
+Säle
+
+pro Halbtag oder Abend (ab 18 Uhr)
+in Franken
 
 Foyer
 
@@ -2572,9 +2532,6 @@ Ratskeller
 
 200
 
-40
-
-662.111
 4 Für die Benutzung von Einrichtungen und Geräten erhebt das zuständige Nutzerde-
 
 partement folgende Gebühren:
@@ -2623,11 +2580,17 @@ Festbestuhlung
 
 150
 
+39
+
+662.111
 5 Für die Benutzung von Musikinstrumenten erhebt das zuständige Nutzerdeparte-
 
 ment folgende Gebühren:
-Musikinstrument (exklusive Stimmen) pro Halbtag oder Abend (ab 18 Uhr)
+Musikinstrument (exklusive Stimmen)
+
+pro Halbtag oder Abend (ab 18 Uhr)
 in Franken
+
 Klavier
 
 25
@@ -2640,19 +2603,15 @@ Orgel
 
 50
 
-41
-
-662.111
 6 Für die Benutzung von Turn- und Sportanlagen (inkl. Garderobe / Dusche) erhebt
 
 das zuständige Nutzerdepartement folgende Gebühren:
 Turn- und Sportanlagen pro Trainingsblock
-(max. 90 Minuten)
-in Franken
+(max. 90 Minuten) in
+Franken
 
 pro Halbtag oder Abend
-(ab 18 Uhr)
-in Franken
+(ab 18 Uhr) in Franken
 
 Turnhalle
 
@@ -2678,32 +2637,33 @@ Rasenspielfeld
 
 350
 
-Leichtathletikanlage
-(inkl. Rundbahn)
-
-175
+Leichtathletikanlage (inkl. 175
+Rundbahn)
 
 350
 
 Flutlichtanlage
 
-50
-
 100
 
 7 Für die Übernachtung
+
+50
 
 in Schlafsälen und Massenlagern wird eine Gebühr von
 Fr. 10.– pro Person und Nacht erhoben.
 8 Die Gebühr für eine semesterweise Benutzung beträgt das Sechsfache des Ansatzes
 für die einmalige Benutzung.
 9 Räumlichkeiten, die in den Absätzen 1–6 nicht aufgeführt sind, werden vergleichbaren Benutzungen zugeordnet. Dabei sind insbesondere die Raumgrösse und die Anzahl der Sitzplätze massgebend.
-10
-Für eine Benutzung, die öffentlichen oder gemeinnützigen Zwecken dient, wird die
+10 Für eine Benutzung, die öffentlichen oder gemeinnützigen Zwecken dient, wird die
 Gebühr gemäss den Absätzen 1–6 um 50 % ermässigt. Verlangt die benutzungsberechtigte Person von Dritten keinen Eintritt, kann die Gebühr zusätzlich angemessen
 reduziert werden.
 11 Für eine Benutzung, die ausschliesslich der Jugendarbeit dient und bei der die Leitungstätigkeit unentgeltlich erfolgt, beträgt die Gebühr für eine einmalige Nutzung
 Fr. 20.– und für eine semesterweise Nutzung Fr. 120.–.
+
+40
+
+662.111
 § 42
 Parkplätze generell
 1 Für das Parkieren auf vom Kanton zur Verfügung gestellten Autoparkplätzen werden folgende marktgerechte Gebühren erhoben:
@@ -2722,24 +2682,17 @@ c)
 Gränichen, Liebegg
 d)
 Habsburg, Schloss
-
-42
-
-662.111
 e)
-f)
-g)
-h)
-
 Lenzburg, Justizvollzugsanstalt
+f)
 Olsberg, Kloster
+g)
 Schafisheim, Länzert
+h)
 Werkhöfe BVU
-
 § 43
 
-Parkplatzgebühren für das Personal und die Behördenmitglieder des
-Kantons
+Parkplatzgebühren für das Personal und die Behördenmitglieder des Kantons
 1 Für das Parkieren von Montag bis Freitag von 08.00 bis 17.00 Uhr auf den vom
 Kanton allen Personalgruppen der kantonalen Verwaltung und der Gerichte sowie den
 Mitgliedern des Grossen Rats und des Regierungsrats zur Verfügung gestellten Autoparkplätzen erhebt die Immobilien Aargau beziehungsweise eine mit der Parkplatzbewirtschaftung beauftragte Drittperson folgende Gebühren:
@@ -2768,20 +2721,20 @@ Betrieb von Hafen- und Umschlagsanlagen gemäss § 28 GebührD
 Tonne umgeschlagener Güter eine Gebühr von Fr. 10.–.
 § 45
 Hauswartsentschädigungen
-1 Die Entschädigung für die Hauswartsdienste sowie andere personelle Leistungen
+1
+Die Entschädigung für die Hauswartsdienste sowie andere personelle Leistungen
 werden nach Kosten bemessen. Bei regelmässiger Benutzung eines Gebäudes oder
 einer Anlage kann die Hauswartsentschädigung nach den durchschnittlichen Kosten
 pauschaliert werden.
 2 Bei einer Benutzung gemäss § 41 Abs. 10 und 11 kann auf die Erhebung einer Hauswartsentschädigung verzichtet werden.
 
+41
+
+662.111
 4. Schlussbestimmungen
 § 46
 Übergangsrecht
 1 Gebühren für Vorgänge, die im Zeitpunkt des Inkrafttretens dieser Verordnung bereits begonnen haben, werden gemäss altem Recht erhoben.
-
-43
-
-662.111
 § 47
 Inkrafttreten
 1 Diese Verordnung tritt am 1. Juli 2024 in Kraft.
@@ -2794,7 +2747,85 @@ DIETH
 Staatsschreiberin
 FILIPPI
 
+42
+
+662.111
+Änderungstabelle - Nach Beschluss
+Beschluss
+13.03.2024
+27.11.2024
+27.11.2024
+27.11.2024
+27.11.2024
+
+Inkrafttreten
+01.07.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Element
+Erlass
+§ 26 Abs. 4, lit. abis
+§ 26 Abs. 4, lit. b)
+§ 26 Abs. 4, lit. c)
+§ 26 Abs. 4, lit. d)
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+eingefügt
+
+AGS Fundstelle
+2024/04-03
+2024/10-25
+2024/10-25
+2024/10-25
+2024/10-25
+
+43
+
+662.111
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+§ 26 Abs. 4, lit. abis
+§ 26 Abs. 4, lit. b)
+§ 26 Abs. 4, lit. c)
+§ 26 Abs. 4, lit. d)
+
 44
+
+Beschluss
+13.03.2024
+27.11.2024
+27.11.2024
+27.11.2024
+27.11.2024
+
+Inkrafttreten
+01.07.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+eingefügt
+
+AGS Fundstelle
+2024/04-03
+2024/10-25
+2024/10-25
+2024/10-25
+2024/10-25
 
 662.111
 
