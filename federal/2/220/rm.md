@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Lescha federala dals 30 da mars 1911 davart la cumplettaziun dal cudesch civil svizzer (Tschintgavla part: Dretg d'obligaziuns)"
 short: "DO"
 lang: "rm"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20240101-rm-xml-13.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-27-317_321_377-20250101-rm-xml-17.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Lescha federala<br>davart la cumplettaziun dal Cudesch civil svizzer<br>(Tschintgavla part: Dretg d’obligaziuns)
 
-dals 30 da mars 1911 (versiun dal 1. da schaner 2024)
+dals 30 da mars 1911 (versiun dal 1. da schaner 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1268,7 +1268,7 @@ La persuna ch’è s’obligada a favur d’ina terza persuna na po betg scuntra
 
 ###### Art. 123
 
-En cas da concurs dal debitur pon ils crediturs scuntrar lur pretensiuns, er sche quellas n’èn betg anc scadidas, cun pretensius ch’il concursit ha vers els.
+<sup>1</sup> En cas da concurs dal debitur pon ils crediturs scuntrar lur pretensiuns, er sche quellas n’èn betg anc scadidas, cun pretensius ch’il concursit ha vers els.
 
 <sup>2</sup> L’exclusiun u la contestaziun da la scuntrada en cas da concurs dal debitur suttastat a las prescripziuns dal dretg da scussiun e da concurs.
 
@@ -2296,15 +2296,15 @@ Per la cumpra d’in bain immobigliar vegnan dal rest applitgadas correspundenta
 
 <sup>2</sup> La cumpra vala er sco acceptada, sch’il cumprader paja il pretsch dal tuttafatg u per part – e quai senza resalvas – u dispona da la chaussa en in’autra moda che quella ch’è necessaria per l’examinaziun.
 
-#### C. ...
-
 ###### Art. 226[^85]
+
+#### C. ...
 
 ###### Art. 226a<sup>–</sup>226d[^86]
 
 ###### Art. 226e[^87]
 
-###### Art. 226f <sup>–</sup>226k[^88]
+###### Art. 226f–226k[^88]
 
 ###### Art. 226l[^89]
 
@@ -5300,38 +5300,63 @@ Sch’in chantun decretescha in contract normal da lavur en applicaziun da l’a
 
 ###### Art. 361
 
-<sup>1</sup>
+<sup>1</sup> Tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur na dastgi vegnir divergià da las suandantas disposiziuns ni a disfavur dal lavurant ni a disfavur dal patrun:
 
-Tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur na dastgi vegnir divergià da las suandantas disposiziuns ni a disfavur dal lavurant ni a disfavur dal patrun:
+artitgel 321*c*: alinea 1 (lavur supplementara)
 
-- artitgel 321*c*: alinea 1 (lavur supplementara)
-- artitgel 323: alinea 4 (pajament anticipà)
-- artitgel 323*b*: alinea 2 (scuntrada cun cuntrapretensiuns)
-- artitgel 325: alinea 2 (cessiun ed impegnaziun da pretensiuns da salari)
-- artitgel 326: alinea 2 (assegnaziun da lavur)
-- artitgel 329*d*: alineas 2 e 3 (salari da vacanzas)
-- artitgel 331: alineas 1 e 2 (prestaziuns al provediment dal persunal)
-- artitgel 331*b*: (cessiun ed impegnaziun da pretensiuns da prestaziuns da provediment)[^228]
-- [tab] …[^229]
-- artitgel 334: alinea 3 (disditga d’ina relaziun da lavur da blers onns)
-- artitgel 335: (disditga da la relaziun da lavur)
-- artitgel 335*k*: (plan social durant ina procedura da concurs u d’accumodament)[^230]
-- artitgel 336: alinea 1 (disditga abusiva)
-- artitgel 336*a*: (indemnisaziun en cas d’ina disditga abusiva u nungiustifitgada)
-- artitgel 336*b*: (far valair l’indemnisaziun)
-- artitgel 336*d*: (disditga da temp maladattà tras il lavurant)
-- artitgel 337: alineas 1 e 2 (schliaziun immediata per motivs impurtants)
-- artitgel 337*b*: alinea 1 (consequenzas en cas da schliaziun giustifitgada)
-- artitgel 337*d*: (consequenzas, sch’il lavurant na cumpara betg a la lavur u banduna la lavur senza motivs giustifitgads)
-- artitgel 339: alinea 1 (pajament da las pretensiuns)
-- artitgel 339*a*: (restituziun)
-- artitgel 340*b*: alineas 1 e 2 (consequenzas dal surpassament dal scumond da concurrenza)
-- artitgel 342: alinea 2 (effects dal dretg public sin il dretg civil)
-- [tab] …[^231]
-- artitgel 346: (schliaziun anticipada dal contract d’emprendissadi)
-- artitgel 349*c*: alinea 3 (impediment da viagiar)
-- artitgel 350: (disditga speziala)
-- artitgel 350*a*: alinea 2 (restituziun).[^232]
+artitgel 323: alinea 4 (pajament anticipà)
+
+artitgel 323*b*: alinea 2 (scuntrada cun cuntrapretensiuns)
+
+artitgel 325: alinea 2 (cessiun ed impegnaziun da pretensiuns da salari)
+
+artitgel 326: alinea 2 (assegnaziun da lavur)
+
+artitgel 329*d*: alineas 2 e 3 (salari da vacanzas)
+
+artitgel 331: alineas 1 e 2 (prestaziuns al provediment dal persunal)
+
+artitgel 331*b*: (cessiun ed impegnaziun da pretensiuns da prestaziuns da provediment)[^228]
+
+…[^229]
+
+artitgel 334: alinea 3 (disditga d’ina relaziun da lavur da blers onns)
+
+artitgel 335: (disditga da la relaziun da lavur)
+
+artitgel 335*k*: (plan social durant ina procedura da concurs u d’accumodament)[^230]
+
+artitgel 336: alinea 1 (disditga abusiva)
+
+artitgel 336*a*: (indemnisaziun en cas d’ina disditga abusiva u nungiustifitgada)
+
+artitgel 336*b*: (far valair l’indemnisaziun)
+
+artitgel 336*d*: (disditga da temp maladattà tras il lavurant)
+
+artitgel 337: alineas 1 e 2 (schliaziun immediata per motivs impurtants)
+
+artitgel 337*b*: alinea 1 (consequenzas en cas da schliaziun giustifitgada)
+
+artitgel 337*d*: (consequenzas, sch’il lavurant na cumpara betg a la lavur u banduna la lavur senza motivs giustifitgads)
+
+artitgel 339: alinea 1 (pajament da las pretensiuns)
+
+artitgel 339*a*: (restituziun)
+
+artitgel 340*b*: alineas 1 e 2 (consequenzas dal surpassament dal scumond da concurrenza)
+
+artitgel 342: alinea 2 (effects dal dretg public sin il dretg civil)
+
+…[^231]
+
+artitgel 346: (schliaziun anticipada dal contract d’emprendissadi)
+
+artitgel 349*c*: alinea 3 (impediment da viagiar)
+
+artitgel 350: (disditga speziala)
+
+artitgel 350*a*: alinea 2 (restituziun).[^232]
 
 <sup>2</sup> Cunvegnas e disposiziuns da contracts collectivs e da contracts normals da lavur che divergeschan da las prescripziuns numnadas qua survart a disfavur dal patrun u dal lavurant, èn nunvalaivlas.
 
@@ -5339,71 +5364,129 @@ Tras ina cunvegna, tras in contract normal u tras in contract collectiv da lavur
 
 ###### Art. 362
 
-<sup>1</sup>
+<sup>1</sup> Tras ina cunvegna, tras in contract normal da lavur u tras in contract collectiv da lavur na dastgi betg vegnir divergià da las suandantas disposiziuns a disfavur dal lavurant:[^233]
 
-Tras ina cunvegna, tras in contract normal da lavur u tras in contract collectiv da lavur na dastgi betg vegnir divergià da las suandantas disposiziuns a disfavur dal lavurant:[^233]
+artitgel 321*e*: (responsabladad dal lavurant)
 
-- artitgel 321*e*: (responsabladad dal lavurant)
-- artitgel 322*a*: alineas 2 e 3 (participaziun al resultat da la fatschenta)
-- artitgel 322*b*: alineas 1 e 2 (cumenzament dal dretg da survegnir ina provisiun)
-- artitgel 322*c*: (rendaquint da la provisiun)
-- artitgel 323*b*: alinea 1 segunda frasa (rendaquint dal salari)
-- artitgel 324: (salari en cas da retard dal patrun)
-- artitgel 324*a*: alineas 1 e 3 (salari en cas da retard dal lavurant)
-- artitgel 324*b*: (salari en cas d’ina assicuranza obligatorica dal lavurant)
-- artitgel 326: alineas 1, 3 e 4 (lavur en accord)
-- artitgel 326*a*: (salari per la lavur en accord)
-- artitgel 327*a*: alinea 1 (indemnisaziun da las expensas en general)
-- artitgel 327*b*: alinea 1 (indemnisaziun da las expensas per l’utilisaziun d’in vehichel a motor)
-- artitgel 327*c*: alinea 2 (pajament anticipà per expensas)
-- artitgel 328: (protecziun da la persunalitad dal lavurant en general)
-- artitgel 328*a*: (protecziun da la persunalitad dal lavurant en la chasada dal patrun)
-- artitgel 328*b*: (protecziun da la persunalitad a chaschun da l’elavuraziun da datas da persunas)[^234]
-- artitgel 329: alineas 1, 2 e 3 (temp liber)
-- artitgel 329*a*: alineas 1 e 3 (durada da las vacanzas)
-- artitgel 329*b*: alineas 2 e 3 (reducziun da las vacanzas)
-- artitgel 329*c*: (coerenza e data da las vacanzas)
-- artitgel 329*d*: alinea 1 (salari da vacanzas)
-- artitgel 329*e*: alineas 1 e 3 (congedi per giuvenils)[^235]
-- artitgel 329*f*: (congedi da maternitad)[^236]
-- artitgel 329*g*: (congedi da l’auter genitur)[^237]
-- artitgel 329*g*<sup>bis</sup>: (congedi en cas da mort da la mamma)[^238]
-- artitgel 329*h*: (congedi per l’assistenza da confamigliars)[^239]
-- artitgel 329*i*: (congedi per tgirar in uffant cun grevs problems da la sanadad pervia da malsogna u d’accident)[^240]
-- artitgel 329*j*: (congedi d’adopziun)[^241]
-- artitgel 330: alineas 1, 3 e 4 (cauziun)
-- artitgel 330*a*: (attestat)
-- artitgel 331: alineas 3 e 4 (contribuziun ed obligaziun da dar infurmaziuns en connex cun il provediment dal persunal)
-- artitgel 331*a*: (cumenzament e fin dal provediment)[^242]
-- …[^243]
-- artitgel 332: alinea 4 (indemnisaziun en cas d’invenziuns)
-- artitgel 333: alinea 3 (responsabladad en cas d’in transferiment da la relaziun da lavur)
-- artitgel 335*c*: alinea 3 (termins da disditga)[^244]
-- artitgel 335*i*: (obligaziun da manar tractativas per concluder in plan social)[^245]
-- artitgel 335*j*: (fixaziun dal plan social tras ina dretgira da cumpromiss)[^246]
-- artitgel 336: alinea 2 (disditga abusiva tras il patrun)
-- artitgel 336*c*: (disditga da temp maladattà tras il patrun)
-- artitgel 337*a*: (schliaziun immediata pervia d’insolvenza dal patrun)
-- artitgel 337*c*: alinea 1 (consequenzas en cas da relaschada nungiustifitgada)
-- artitgel 338: (mort dal lavurant)
-- artitgel 338*a*: (mort dal patrun)
-- artitgel 339*b*: (premissas da l’indemnisaziun da partenza)
-- artitgel 339*d*: (prestaziuns da cumpensaziun)
-- artitgel 340: alinea 1 (premissas dal scumond da concurrenza)
-- artitgel 340*a*: alinea 1 (restricziun dal scumond da concurrenza)
-- artitgel 340*c*: (scrudada dal scumond da concurrenza)
-- artitgel 341: alinea 1 (nunpussaivladad da renunziar a la surannaziun)
-- artitgel 345*a*: (obligaziuns dal patrun d’emprendissadi[^247])
-- artitgel 346*a*: (attestat d’emprendissadi)
-- artitgel 349*a*: alinea 1 (salari dal viagiatur da commerzi)
-- artitgel 349*b*: alinea 3 (pajament da la provisiun)
-- artitgel 349*c*: alinea 1 (salari en cas d’impediment da viagiar)
-- artitgel 349*e*: alinea 1 (dretg da retenziun dal viagiatur da commerzi)
-- artitgel 350*a*: alinea 1 (provisiun a la fin da la relaziun da lavur)
-- artitgel 352*a*: alinea 3 (responsabladad dal lavurant a chasa)
-- artitgel 353: (collaudaziun dal product)
-- artitgel 353*a*: (pajament dal salari)
-- artitgel 353*b*: alinea 1 (salari en cas d’impediment da lavurar).[^248]
+artitgel 322*a*: alineas 2 e 3 (participaziun al resultat da la fatschenta)
+
+artitgel 322*b*: alineas 1 e 2 (cumenzament dal dretg da survegnir ina provisiun)
+
+artitgel 322*c*: (rendaquint da la provisiun)
+
+artitgel 323*b*: alinea 1 segunda frasa (rendaquint dal salari)
+
+artitgel 324: (salari en cas da retard dal patrun)
+
+artitgel 324*a*: alineas 1 e 3 (salari en cas da retard dal lavurant)
+
+artitgel 324*b*: (salari en cas d’ina assicuranza obligatorica dal lavurant)
+
+artitgel 326: alineas 1, 3 e 4 (lavur en accord)
+
+artitgel 326*a*: (salari per la lavur en accord)
+
+artitgel 327*a*: alinea 1 (indemnisaziun da las expensas en general)
+
+artitgel 327*b*: alinea 1 (indemnisaziun da las expensas per l’utilisaziun d’in vehichel a motor)
+
+artitgel 327*c*: alinea 2 (pajament anticipà per expensas)
+
+artitgel 328: (protecziun da la persunalitad dal lavurant en general)
+
+artitgel 328*a*: (protecziun da la persunalitad dal lavurant en la chasada dal patrun)
+
+artitgel 328*b*: (protecziun da la persunalitad a chaschun da l’elavuraziun da datas da persunas)[^234]
+
+artitgel 329: alineas 1, 2 e 3 (temp liber)
+
+artitgel 329*a*: alineas 1 e 3 (durada da las vacanzas)
+
+artitgel 329*b*: alineas 2 e 3 (reducziun da las vacanzas)
+
+artitgel 329*c*: (coerenza e data da las vacanzas)
+
+artitgel 329*d*: alinea 1 (salari da vacanzas)
+
+artitgel 329*e*: alineas 1 e 3 (congedi per giuvenils)[^235]
+
+artitgel 329*f*: (congedi da maternitad)[^236]
+
+artitgel 329*g*: (congedi da l’auter genitur)[^237]
+
+artitgel 329*g*<sup>bis</sup>: (congedi en cas da mort da la mamma)[^238]
+
+artitgel 329*h*: (congedi per l’assistenza da confamigliars)[^239]
+
+artitgel 329*i*: (congedi per tgirar in uffant cun grevs problems da la sanadad pervia da malsogna u d’accident)[^240]
+
+artitgel 329*j*: (congedi d’adopziun)[^241]
+
+artitgel 330: alineas 1, 3 e 4 (cauziun)
+
+artitgel 330*a*: (attestat)
+
+artitgel 331: alineas 3 e 4 (contribuziun ed obligaziun da dar infurmaziuns en connex cun il provediment dal persunal)
+
+artitgel 331*a*: (cumenzament e fin dal provediment)[^242]
+
+…[^243]
+
+artitgel 332: alinea 4 (indemnisaziun en cas d’invenziuns)
+
+artitgel 333: alinea 3 (responsabladad en cas d’in transferiment da la relaziun da lavur)
+
+artitgel 335*c*: alinea 3 (termins da disditga)[^244]
+
+artitgel 335*i*: (obligaziun da manar tractativas per concluder in plan social)[^245]
+
+artitgel 335*j*: (fixaziun dal plan social tras ina dretgira da cumpromiss)[^246]
+
+artitgel 336: alinea 2 (disditga abusiva tras il patrun)
+
+artitgel 336*c*: (disditga da temp maladattà tras il patrun)
+
+artitgel 337*a*: (schliaziun immediata pervia d’insolvenza dal patrun)
+
+artitgel 337*c*: alinea 1 (consequenzas en cas da relaschada nungiustifitgada)
+
+artitgel 338: (mort dal lavurant)
+
+artitgel 338*a*: (mort dal patrun)
+
+artitgel 339*b*: (premissas da l’indemnisaziun da partenza)
+
+artitgel 339*d*: (prestaziuns da cumpensaziun)
+
+artitgel 340: alinea 1 (premissas dal scumond da concurrenza)
+
+artitgel 340*a*: alinea 1 (restricziun dal scumond da concurrenza)
+
+artitgel 340*c*: (scrudada dal scumond da concurrenza)
+
+artitgel 341: alinea 1 (nunpussaivladad da renunziar a la surannaziun)
+
+artitgel 345*a*: (obligaziuns dal patrun d’emprendissadi[^247])
+
+artitgel 346*a*: (attestat d’emprendissadi)
+
+artitgel 349*a*: alinea 1 (salari dal viagiatur da commerzi)
+
+artitgel 349*b*: alinea 3 (pajament da la provisiun)
+
+artitgel 349*c*: alinea 1 (salari en cas d’impediment da viagiar)
+
+artitgel 349*e*: alinea 1 (dretg da retenziun dal viagiatur da commerzi)
+
+artitgel 350*a*: alinea 1 (provisiun a la fin da la relaziun da lavur)
+
+artitgel 352*a*: alinea 3 (responsabladad dal lavurant a chasa)
+
+artitgel 353: (collaudaziun dal product)
+
+artitgel 353*a*: (pajament dal salari)
+
+artitgel 353*b*: alinea 1 (salari en cas d’impediment da lavurar).[^248]
 
 <sup>2</sup> Cunvegnas e disposiziuns da contracts collectivs e da contracts normals da lavur che divergeschan da las prescripziuns numnadas qua survart a disfavur dal lavurant, èn nunvalaivlas.
 
@@ -8951,6 +9034,8 @@ Las quotas dal gudogn e dal retgav da la liquidaziun ston vegnir calculadas en l
 
 ###### Art. 663a e 663b [^440]
 
+#### B. …
+
 ###### Art. 663b<sup>bis</sup>[^441]
 
 ###### Art. 663c[^442]
@@ -9146,11 +9231,21 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 <sup>2</sup> Il transferiment tras in act giuridic po avair lieu cun surdar il titel indossà a l’acquistader.
 
+##### III. En cas da societads surdebitadas senza activitad commerziala e senza activas
+
+###### Art. 684a[^469]
+
+<sup>1</sup> Sch’ina societad n’ha pli naginas activitads commerzialas e naginas activas utilisablas e sch’ella è surdebitada, è il transferiment d’aczias nunvalaivel.
+
+<sup>2</sup> Sche l’uffizi dal register da commerzi ha, en connex cun in’annunzia, in suspect motivà d’in tal transferiment d’aczias, supplitgescha el la societad d’inoltrar ses ultim quint annual suttascrit ed – en cas che la societad ha in post da revisiun – ses ultim quint annual controllà. Sche la societad na dat betg suatientscha a questa supplica u sch’il quint annual conferma il suspect, refusa l’uffizi dal register da commerzi l’inscripziun dumandada.
+
+<sup>3</sup> L’artitgel 934 resta resalvà.
+
 #### H. Restricziun da la transferibilitad
 
 ##### I. Restricziun legala
 
-###### Art. 685[^469]
+###### Art. 685[^470]
 
 <sup>1</sup> Aczias al num che n’èn betg liberadas cumplainamain dastgan vegnir transferidas mo cun l’approvaziun da la societad, nun ch’ellas vegnian acquistadas tras ierta, tras ina partiziun d’ierta, tras il dretg dals bains matrimonials u tras in’execuziun sfurzada.
 
@@ -9160,7 +9255,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 ##### 1. Princips
 
-###### Art. 685a[^470]
+###### Art. 685a[^471]
 
 <sup>1</sup> Ils statuts pon prevair che aczias al num dastgian vegnir transferidas mo cun l’approvaziun da la societad.
 
@@ -9172,7 +9267,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 ##### a. Motivs per ina refusa
 
-###### Art. 685b[^471]
+###### Art. 685b[^472]
 
 <sup>1</sup> La societad po refusar la dumonda d’approvaziun, sch’ella po sa basar sin in motiv impurtant ch’è previs en ils statuts u sch’ella offrescha a l’alienader da las aczias da surpigliar las aczias sin agen quint, sin quint d’auters acziunaris u sin quint da terzas persunas per la valur reala il mument da la dumonda.
 
@@ -9190,7 +9285,7 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 ##### b. Effect
 
-###### Art. 685c[^472]
+###### Art. 685c[^473]
 
 <sup>1</sup> Uschè ditg che l’approvaziun necessaria per il transferiment da las aczias n’è betg vegnida dada, resta l’alienader proprietari da las aczias e da tut ils dretgs ch’èn colliads cun quellas.
 
@@ -9202,23 +9297,23 @@ Als commembers dal cussegl d’administraziun dastgan vegnir attribuidas quotas 
 
 ##### a. Motivs per ina refusa
 
-###### Art. 685d[^473]
+###### Art. 685d[^474]
 
 <sup>1</sup> En cas d’aczias al num ch’èn quotadas a la bursa po la societad refusar in acquistader sco acziunari mo, sch’ils statuts prevesan ina limitaziun procentuala da las aczias al num, fin a la quala in acquistader sto vegnir renconuschì sco acziunari, e sche questa limitaziun vegn surpassada.
 
-<sup>2</sup> Plinavant po la societad refusar in acquistader, sche quel na declera – sin dumonda da la societad – betg expressivamain ch’el haja acquistà las aczias en agen num e sin agen quint, ch’i n’existian naginas cunvegnas da prender enavos u da restituir aczias correspundentas e ch’el portia la ristga economica ch’è colliada cun las aczias. Mo perquai che la dumonda è vegnida inoltrada tras la banca da l’acquistader, na po ella betg refusar l’inscripziun.[^474]
+<sup>2</sup> Plinavant po la societad refusar in acquistader, sche quel na declera – sin dumonda da la societad – betg expressivamain ch’el haja acquistà las aczias en agen num e sin agen quint, ch’i n’existian naginas cunvegnas da prender enavos u da restituir aczias correspundentas e ch’el portia la ristga economica ch’è colliada cun las aczias. Mo perquai che la dumonda è vegnida inoltrada tras la banca da l’acquistader, na po ella betg refusar l’inscripziun.[^475]
 
-<sup>3</sup> Sche aczias al num ch’èn quotadas a la bursa[^475] èn vegnidas acquistadas tras ierta, tras ina partiziun d’ierta u tras il dretg dals bains matrimonials, na po l’acquistader betg vegnir refusà.
+<sup>3</sup> Sche aczias al num ch’èn quotadas a la bursa[^476] èn vegnidas acquistadas tras ierta, tras ina partiziun d’ierta u tras il dretg dals bains matrimonials, na po l’acquistader betg vegnir refusà.
 
 ##### b. Obligaziun d’annunzia
 
-###### Art. 685e[^476]
+###### Art. 685e[^477]
 
 Sche aczias al num ch’èn quotadas a la bursa vegnan vendidas a la bursa, annunzia la banca da l’alienader immediatamain a la societad il num da l’alienader ed il dumber da las aczias vendidas.
 
 ##### c. Transferiment dals dretgs
 
-###### Art. 685f<sup></sup>[^477]
+###### Art. 685f<sup></sup>[^478]
 
 <sup>1</sup> Sche aczias al num ch’èn quotadas a la bursa vegnan acquistadas a la bursa, passan ils dretgs a l’acquistader cun il transferiment. Sche aczias al num ch’èn quotadas a la bursa vegnan acquistadas ordaifer la bursa, passan ils dretgs a l’acquistader, uschespert che quel ha inoltrà a la societad la dumonda da vegnir renconuschì sco acziunari.
 
@@ -9230,7 +9325,7 @@ Sche aczias al num ch’èn quotadas a la bursa vegnan vendidas a la bursa, annu
 
 ##### d. Termin da refusa
 
-###### Art. 685g[^478]
+###### Art. 685g[^479]
 
 Sche la societad na refusa betg entaifer 20 dis la renconuschientscha da l’acquistader, è quel renconuschì sco acziunari.
 
@@ -9238,27 +9333,27 @@ Sche la societad na refusa betg entaifer 20 dis la renconuschientscha da l’acq
 
 ##### a. Inscripziun
 
-###### Art. 686[^479]
+###### Art. 686[^480]
 
-<sup>1</sup> La societad maina in register da las aczias al num, en il qual ils proprietaris ed ils giudiders vegnan inscrits cun il num e cun l’adressa. Ella sto manar quest register uschia, ch’igl è pussaivel d’acceder da tut temp a tal en Svizra.[^480]
+<sup>1</sup> La societad maina in register da las aczias al num, en il qual ils proprietaris ed ils giudiders vegnan inscrits cun il num e cun l’adressa. Ella sto manar quest register uschia, ch’igl è pussaivel d’acceder da tut temp a tal en Svizra.[^481]
 
 <sup>2</sup> L’inscripziun en il register da las aczias ha lieu mo, sch’i vegn cumprovà che l’aczia saja vegnida acquistada sco proprietad u ch’i saja vegnida constituida ina giudida.
 
-<sup>2bis</sup> Las societads cun aczias quotadas ad ina bursa procuran ch’ils proprietaris u ils giudiders possian inoltrar sin via electronica la dumonda d’inscripziun en il register da las aczias.[^481]
+<sup>2bis</sup> Las societads cun aczias quotadas ad ina bursa procuran ch’ils proprietaris u ils giudiders possian inoltrar sin via electronica la dumonda d’inscripziun en il register da las aczias.[^482]
 
 <sup>3</sup> La societad sto confermar l’inscripziun sin il titel da l’aczia.
 
 <sup>4</sup> Sco acziunari u sco giudider visavi la societad vala, tgi ch’è inscrit en il register da las aczias.
 
-<sup>5</sup> Ils mussaments che resultan d’ina inscripziun ston vegnir conservads durant 10 onns suenter ch’il proprietari u il giudider è vegnì stritgà or dal register da las aczias.[^482]
+<sup>5</sup> Ils mussaments che resultan d’ina inscripziun ston vegnir conservads durant 10 onns suenter ch’il proprietari u il giudider è vegnì stritgà or dal register da las aczias.[^483]
 
 ##### b. Stritgada
 
-###### Art. 686a[^483]
+###### Art. 686a[^484]
 
 Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il register da las aczias, sche quellas eran vegnidas fatgas sin basa da faussas indicaziuns da l’acquistader. L’acquistader sto vegnir infurmà immediatamain davart la stritgada.
 
-##### 5. Aczias al num betg pajadas entiramain<sup>[^484]</sup>
+##### 5. Aczias al num betg pajadas entiramain<sup>[^485]</sup>
 
 ###### Art. 687
 
@@ -9270,7 +9365,7 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 
 <sup>4</sup> Uschè ditg che las aczias al num n’èn betg vegnidas pajadas cumplainamain, stoi vegnir inditgà sin mintga titel l’import ch’è effectivamain vegnì pajà.
 
-##### III. Certificat provisoric
+##### III. Certificats provisorics
 
 ###### Art. 688
 
@@ -9286,29 +9381,29 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 
 ##### 1. Princip
 
-###### Art. 689[^485]
+###### Art. 689[^486]
 
 <sup>1</sup> Ses dretgs en fatschentas da la societad, sco la nominaziun dals organs, l’approvaziun dal rapport da gestiun e la decisiun davart l’utilisaziun dal gudogn, exequescha l’acziunari a la radunanza generala.
 
-<sup>2</sup> …[^486]
+<sup>2</sup> …[^487]
 
 ##### 2. Legitimaziun vers la societad
 
-###### Art. 689a[^487]
+###### Art. 689a[^488]
 
 <sup>1</sup> Exequir ils dretgs da commembranza che resultan tras aczias al num po, tgi ch’è inscrit en il register da las aczias u tgi che ha in’autorisaziun en scrit da l’acziunari.
 
-<sup>2</sup> Exequir ils dretgs da commembranza che resultan da las aczias al possessur po, tgi che sa legitimescha sco possessur, preschentond las aczias. Exequir il dretg da votar po mo, tgi che inditgescha ses num e ses lieu da domicil, cura ch’el sa participescha a la radunanza generala.[^488]
+<sup>2</sup> Exequir ils dretgs da commembranza che resultan da las aczias al possessur po, tgi che sa legitimescha sco possessur, preschentond las aczias. Exequir il dretg da votar po mo, tgi che inditgescha ses num e ses lieu da domicil, cura ch’el sa participescha a la radunanza generala.[^489]
 
-<sup>3</sup> Tgi che posseda in’aczia al possessur sin basa d’ina impegnaziun, d’in deposit u d’in emprest, dastga exequir ils dretgs da commembranza mo, sch’el ha survegnì l’autorisaziun respectiva en scrit da l’acziunari.[^489]
+<sup>3</sup> Tgi che posseda in’aczia al possessur sin basa d’ina impegnaziun, d’in deposit u d’in emprest, dastga exequir ils dretgs da commembranza mo, sch’el ha survegnì l’autorisaziun respectiva en scrit da l’acziunari.[^490]
 
-<sup>4</sup> Il cussegl d’administraziun po admetter ulteriuras furmas da la legitimaziun vers la societad, uschenavant ch’ils statuts na prevesan nagut auter.[^490]
+<sup>4</sup> Il cussegl d’administraziun po admetter ulteriuras furmas da la legitimaziun vers la societad, uschenavant ch’ils statuts na prevesan nagut auter.[^491]
 
 ##### 3. Represchentanza da l’acziunari
 
 ##### a. En general
 
-###### Art. 689b[^491]
+###### Art. 689b[^492]
 
 <sup>1</sup> L’acziunari po laschar exequir ses dretgs da cundecisiun, cunzunt ses dretg da votar, d’in represchentant da sia tscherna.
 
@@ -9322,7 +9417,7 @@ Suenter avair tadlà il pertutgà po la societad stritgar inscripziuns en il reg
 
 ##### b. Represchentanza independenta dal dretg da votar en societads cun aczias quotadas ad ina bursa
 
-###### Art. 689c[^492]
+###### Art. 689c[^493]
 
 <sup>1</sup> En societads cun aczias quotadas ad ina bursa elegia la radunanza generala il represchentant independent dal dretg da votar. La durada d’uffizi finescha cun la conclusiun da la proxima radunanza generala ordinaria. La reelecziun è pussaivla.
 
@@ -9343,7 +9438,7 @@ Il cussegl d’administraziun procura ch’ils acziunaris hajan en spezial la pu
 
 ##### c. Represchentanza independenta dal dretg da votar e represchentanza dal dretg da votar da l’organ en societads senza aczias quotadas ad ina bursa
 
-###### Art. 689d[^493]
+###### Art. 689d[^494]
 
 <sup>1</sup> Ils statuts da societads senza aczias quotadas ad ina bursa pon prevair ch’in acziunari po vegnir represchentà en la radunanza generala mo tras in auter acziunari.
 
@@ -9355,23 +9450,23 @@ Il cussegl d’administraziun procura ch’ils acziunaris hajan en spezial la pu
 
 ##### d. Represchentanza dal dretg da votar dal deposit en societads senza aczias quotadas ad ina bursa
 
-###### Art. 689e[^494]
+###### Art. 689e[^495]
 
 <sup>1</sup> Tgi che vul exequir – en ina societad senza aczias quotadas ad ina bursa – ils dretgs da votar che resultan tras aczias depositadas tar el, fa dar il depositur avant mintga radunanza generala las instrucziuns per votar.
 
 <sup>2</sup> Sch’il depositari na survegn betg a temp las instrucziuns dal depositur, exequescha el il dretg da votar tenor ina instrucziun generala dal depositur; sch’ina tala manca, s’abstegna el da la vusch.
 
-<sup>3</sup> Sco depositaris valan ils instituts ch’èn suttamess a la Lescha federala dals 8 da november 1934[^495] davart las bancas e cassas da spargn sco er ils instituts da finanzas tenor la Lescha federala dals 15 da zercladur 2018[^496] davart ils instituts da finanzas.
+<sup>3</sup> Sco depositaris valan ils instituts ch’èn suttamess a la Lescha federala dals 8 da november 1934[^496] davart las bancas e cassas da spargn sco er ils instituts da finanzas tenor la Lescha federala dals 15 da zercladur 2018[^497] davart ils instituts da finanzas.
 
 ##### e. Communicaziun
 
-###### Art. 689f[^497]
+###### Art. 689f[^498]
 
 <sup>1</sup> Ils represchentants independents dal dretg da votar, ils represchentants dal dretg da votar da l’organ ed ils depositaris communitgeschan a la societad il dumber, la spezia, la valur nominala e la categoria da las aczias ch’els represchentan. Sch’els na fan betg quai, èn ils conclus da la radunanza generala contestabels sut las medemas premissas sco en cas d’ina participaziun nunautorisada a la radunanza generala (art. 691).
 
 <sup>2</sup> Il parsura communitgescha questas indicaziuns a la radunanza generala, e quai globalmain per mintga moda da represchentaziun. Sch’el na fa betg quai, cumbain ch’in acziunari ha pretendì quai, po mintga acziunari contestar ils conclus da la radunanza generala cun in plant cunter la societad.**<br>**
 
-##### 4. Plirs proprietaris, giudida<sup>[^498]</sup>
+##### 4. Plirs proprietaris, giudida<sup>[^499]</sup>
 
 ###### Art. 690
 
@@ -9387,7 +9482,7 @@ Il cussegl d’administraziun procura ch’ils acziunaris hajan en spezial la pu
 
 <sup>2</sup> Cunter la participaziun da persunas nunautorisadas ha mintga acziunari il dretg da protestar tar il cussegl d’administraziun u per mauns dal protocol da la radunanza generala.
 
-<sup>2bis</sup> Ils commembers dal cussegl d’administraziun e da la direcziun han il dretg da sa participar a la radunanza generala.[^499]
+<sup>2bis</sup> Ils commembers dal cussegl d’administraziun e da la direcziun han il dretg da sa participar a la radunanza generala.[^500]
 
 <sup>3</sup> Sche persunas che n’èn betg autorisadas da sa participar a la radunanza generala coopereschan ad in conclus, po mintga acziunari – er sch’el n’ha betg fatg protesta – contestar quest conclus, nun che la societad accusada cumprovia che questa cooperaziun n’haja gì nagina influenza sin il conclus.
 
@@ -9401,7 +9496,7 @@ Il cussegl d’administraziun procura ch’ils acziunaris hajan en spezial la pu
 
 <sup>2</sup> Mintga acziunari ha almain ina vusch, e quai er sch’el posseda mo in’unica aczia. Ils statuts pon dentant limitar il dumber da las vuschs dals possessurs da pliras aczias.
 
-<sup>3</sup> …[^500]
+<sup>3</sup> …[^501]
 
 ##### 2. Aczias cun dretg da votar
 
@@ -9409,7 +9504,7 @@ Il cussegl d’administraziun procura ch’ils acziunaris hajan en spezial la pu
 
 <sup>1</sup> Ils statuts pon fixar il dretg da votar independentamain da la valur nominala tenor il dumber da las aczias che appartegnan a mintga acziunari, uschia che mintga aczia ha ina vusch.
 
-<sup>2</sup> En quest cas pon aczias che han ina valur nominala pli pitschna che autras aczias da la societad vegnir emessas mo sco aczias al num, ed ellas ston esser liberadas cumplainamain. La valur nominala da las ulteriuras aczias na dastga betg surpassar dapli che diesch giadas la valur nominala da las aczias cun dretg da votar.[^501]
+<sup>2</sup> En quest cas pon aczias che han ina valur nominala pli pitschna che autras aczias da la societad vegnir emessas mo sco aczias al num, ed ellas ston esser liberadas cumplainamain. La valur nominala da las ulteriuras aczias na dastga betg surpassar dapli che diesch giadas la valur nominala da las aczias cun dretg da votar.[^502]
 
 <sup>3</sup>
 
@@ -9417,8 +9512,8 @@ La fixaziun dal dretg da votar tenor il dumber da las aczias na po betg vegnir a
 
 - 1. eleger il post da revisiun;
 - 2. nominar experts per laschar controllar la gestiun u singulas parts da la gestiun;
-- 3.[^502] decider davart l’introducziun d’ina examinaziun speziala;
-- 4.[^503] decider davart l’inoltraziun d’in plant da responsabladad.[^504]
+- 3.[^503] decider davart l’introducziun d’ina examinaziun speziala;
+- 4.[^504] decider davart l’inoltraziun d’in plant da responsabladad.[^505]
 
 ##### 3. Cumenzament dal dretg da votar
 
@@ -9432,15 +9527,15 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 <sup>1</sup> En cas da conclus davart la distgargia dal cussegl d’administraziun n’han las persunas ch’èn sa participadas en ina moda u l’autra a la gestiun nagin dretg da votar.
 
-<sup>2</sup> ...[^505]
+<sup>2</sup> ...[^506]
 
-###### Art. 696[^506]
+###### Art. 696[^507]
 
 ##### IV. Dretg da survegnir infurmaziuns e da prender invista
 
 ##### 1. Dretg da survegnir infurmaziuns
 
-###### Art. 697[^507]
+###### Art. 697[^508]
 
 <sup>1</sup> A la radunanza generala ha mintga acziunari il dretg da pretender infurmaziuns dal cussegl d’administraziun davart las fatschentas da la societad ed infurmaziuns dal post da revisiun davart l’execuziun e davart il resultat da sia controlla.
 
@@ -9452,7 +9547,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 ##### 2. Dretg da prender invista
 
-###### Art. 697a[^508]
+###### Art. 697a[^509]
 
 <sup>1</sup> Acziunaris pon prender invista dals cudeschs da fatschenta e da las actas, sch’els represchentan ensemen almain 5 pertschient dal chapital d’aczias u da las vuschs.
 
@@ -9462,7 +9557,7 @@ Il dretg da votar cumenza, uschespert che l’import che vegn fixà da la lescha
 
 ##### 3. Refusa da la dumonda da survegnir infurmaziuns u da prender invista
 
-###### Art. 697b[^509]
+###### Art. 697b[^510]
 
 Sche las infurmaziuns u l’invista vegnan refusadas u impedidas dal tuttafatg u per part, pon ils acziunaris pretender entaifer 30 dis da la dretgira, ch’ella ordineschia a la societad da furnir las infurmaziuns u da conceder l’invista.
 
@@ -9470,7 +9565,7 @@ Sche las infurmaziuns u l’invista vegnan refusadas u impedidas dal tuttafatg u
 
 ##### 1. Cun l’approvaziun da la radunanza generala
 
-###### Art. 697c[^510]
+###### Art. 697c[^511]
 
 <sup>1</sup> Mintga acziunari che ha gia exequì ses dretg da survegnir infurmaziuns u da prender invista, po proponer a la radunanza generala da laschar sclerir tscherts fatgs tras experts independents, sche quai è necessari per exequir ils dretgs d’acziunari.
 
@@ -9478,7 +9573,7 @@ Sche las infurmaziuns u l’invista vegnan refusadas u impedidas dal tuttafatg u
 
 ##### 2. En cas da refusa tras la radunanza generala
 
-###### Art. 697d[^511]
+###### Art. 697d[^512]
 
 <sup>1</sup>
 
@@ -9493,7 +9588,7 @@ Sche la radunanza generala refusa la proposta, pon ils acziunaris pretender enta
 
 ##### 3. Procedura giudiziala
 
-###### Art. 697e[^512]
+###### Art. 697e[^513]
 
 <sup>1</sup> La dretgira decida suenter avair tadlà la societad sco er l’acziunari che ha dumandà in’examinaziun speziala en la radunanza generala.
 
@@ -9501,7 +9596,7 @@ Sche la radunanza generala refusa la proposta, pon ils acziunaris pretender enta
 
 ##### 4. Realisaziun da l’examinaziun speziala
 
-###### Art. 697f [^513]
+###### Art. 697f [^514]
 
 <sup>1</sup> L’examinaziun speziala sto vegnir fatga a temp util e senza disturbar nunnecessariamain l’andament da las fatschentas.
 
@@ -9513,7 +9608,7 @@ Sche la radunanza generala refusa la proposta, pon ils acziunaris pretender enta
 
 ##### 5. Rapport
 
-###### Art. 697g[^514]
+###### Art. 697g[^515]
 
 <sup>1</sup> Ils experts rapportan en scrit e detagliadamain davart il resultat da lur examinaziun. Sche l’examinaziun speziala è vegnida ordinada da la dretgira, preschentan ils experts lur rapport a la dretgira.
 
@@ -9523,7 +9618,7 @@ Sche la radunanza generala refusa la proposta, pon ils acziunaris pretender enta
 
 ##### 6. Deliberaziun e communicaziun
 
-###### Art. 697h[^515]
+###### Art. 697h[^516]
 
 <sup>1</sup> A la proxima radunanza generala suttametta il cussegl d’administraziun il rapport dals experts, sia atgna posiziun sco er la posiziun dals petents.
 
@@ -9531,19 +9626,19 @@ Sche la radunanza generala refusa la proposta, pon ils acziunaris pretender enta
 
 ##### 7. Custs da l’examinaziun speziala
 
-###### Art. 697h<sup>bis</sup>[^516]
+###### Art. 697h<sup>bis</sup>[^517]
 
 <sup>1</sup> La societad surpiglia ils custs da l’examinaziun speziala. Ella paja er eventualas anticipaziuns dals custs.
 
 <sup>2</sup> Sche circumstanzas spezialas giustifitgeschan quai, po la dretgira adossar tut ils custs u ina part da tals als petents.
 
-###### Art. 697i[^517]
+###### Art. 697i[^518]
 
 #### K. Obligaziun d’annunzia da l’acziunari
 
 ##### I. Annunzia da la persuna che ha il dretg economic da las aczias
 
-###### Art. 697j[^518]
+###### Art. 697j[^519]
 
 <sup>1</sup> Tgi che acquista – sulet u en enclegientscha cuminaivla cun terzas persunas – aczias d’ina societad, da la quala ils dretgs da participaziun n’èn betg quotads a la bursa, e cuntanscha u surpassa uschia la limita da 25 pertschient dal chapital d’aczias u dals dretgs da votar, sto annunziar a la societad entaifer 1 mais il prenum ed il num e l’adressa da la persuna natirala, per la quala el agescha la finala (persuna che ha il dretg economic).
 
@@ -9555,11 +9650,11 @@ Sche la radunanza generala refusa la proposta, pon ils acziunaris pretender enta
 
 <sup>5</sup> L’obligaziun d’annunzia n’exista betg, sche las aczias èn concepidas sco vaglias contabilisadas ed èn deponidas en in lieu da deposit en Svizra u èn inscrittas en il register principal. La societad designescha il lieu da deposit.
 
-###### Art. 697k[^519]
+###### Art. 697k[^520]
 
 ##### II. Glista da las persunas che han il dretg economic
 
-###### Art. 697l[^520]
+###### Art. 697l[^521]
 
 <sup>1</sup> La societad maina ina glista davart las persunas che han il dretg economic e ch’èn vegnidas annunziadas ad ella.
 
@@ -9569,9 +9664,9 @@ Sche la radunanza generala refusa la proposta, pon ils acziunaris pretender enta
 
 <sup>4</sup> La glista sto vegnir manada uschia, ch’igl è pussaivel d’acceder da tut temp a tala en Svizra.
 
-##### III. Inobservanza da las obligaziuns d’annunzia<sup>[^521]</sup>
+##### III. Inobservanza da las obligaziuns d’annunzia<sup>[^522]</sup>
 
-###### Art. 697m[^522]
+###### Art. 697m[^523]
 
 <sup>1</sup> Uschè ditg che l’acziunari n’ha betg ademplì sias obligaziuns d’annunzia, na po el betg far diever da ses dretgs da commembranza ch’èn colliads cun las aczias, da las qualas l’acquist sto vegnir annunzià.
 
@@ -9583,11 +9678,11 @@ Sche la radunanza generala refusa la proposta, pon ils acziunaris pretender enta
 
 #### L. Dretgira da cumpromiss
 
-###### Art. 697n[^523]
+###### Art. 697n[^524]
 
 <sup>1</sup> Ils statuts pon prevair che dispitas dal dretg da societads vegnian giuditgadas d’ina dretgira da cumpromiss cun sedia en Svizra. Sch’ils statuts na disponan betg autramain, è la clausula da cumpromiss lianta per la societad, per ils organs da la societad, per ils commembers dals organs e per ils acziunaris.
 
-<sup>2</sup> Per la procedura davant la dretgira da cumpromiss èn applitgablas las disposiziuns da la 3. part dal Cudesch da procedura civila[^524]; il 12. chapitel da la Lescha federala dals 18 da december 1987[^525] davart il dretg internaziunal privat n’è betg applitgabel.
+<sup>2</sup> Per la procedura davant la dretgira da cumpromiss èn applitgablas las disposiziuns da la 3. part dal Cudesch da procedura civila[^525]; il 12. chapitel da la Lescha federala dals 18 da december 1987[^526] davart il dretg internaziunal privat n’è betg applitgabel.
 
 <sup>3</sup> Ils statuts pon reglar ils detagls, en spezial tras il renviament ad in urden da cumpromiss. En mintga cas garanteschan els che las persunas, che pon esser pertutgadas directamain dals effects giuridics da la sentenzia da cumpromiss, vegnian infurmadas davart l’introducziun e la terminaziun da la procedura e possian sa participar a la nominaziun da la dretgira da cumpromiss sco er intervegnir en la procedura.
 
@@ -9607,13 +9702,13 @@ Ella ha las suandantas cumpetenzas intransferiblas:
 
 - 1. fixar e midar ils statuts;
 - 2. eleger ils commembers dal cussegl d’administraziun e dal post da revisiun;
-- 3.[^526] approvar il rapport da situaziun ed il quint dal concern;
+- 3.[^527] approvar il rapport da situaziun ed il quint dal concern;
 - 4. approvar il quint annual sco er decider davart l’utilisaziun dal gudogn che resulta tras la bilantscha, en spezial fixar la dividenda e la tantiema;
-- 5.[^527] fixar la dividenda intermediara ed approvar la clusiun intermediara necessaria per quest intent;
-- 6.[^528] decider davart la restituziun da la reserva legala dal chapital;
-- 7.[^529] distgargiar ils commembers dal cussegl d’administraziun;
-- 8.[^530] dequotar ils titels da participaziun da la societad;
-- 9.[^531] decider davart fatschentas ch’èn resalvadas a la radunanza generala tras la lescha u tras ils statuts.[^532]
+- 5.[^528] fixar la dividenda intermediara ed approvar la clusiun intermediara necessaria per quest intent;
+- 6.[^529] decider davart la restituziun da la reserva legala dal chapital;
+- 7.[^530] distgargiar ils commembers dal cussegl d’administraziun;
+- 8.[^531] dequotar ils titels da participaziun da la societad;
+- 9.[^532] decider davart fatschentas ch’èn resalvadas a la radunanza generala tras la lescha u tras ils statuts.[^533]
 
 <sup>3</sup>
 
@@ -9622,13 +9717,13 @@ En societads cun aczias quotadas ad ina bursa ha ella las suandantas ulteriuras 
 - 1. eleger il president dal cussegl d’administraziun;
 - 2. eleger ils commembers da la cumissiun d’indemnisaziun;
 - 3. eleger il represchentant independent dal dretg da votar;
-- 4. votar davart las indemnisaziuns dal cussegl d’administraziun, da la direcziun e dal cussegl consultativ.[^533]
+- 4. votar davart las indemnisaziuns dal cussegl d’administraziun, da la direcziun e dal cussegl consultativ.[^534]
 
 ##### II. Convocaziun e realisaziun da la radunanza generala
 
 ##### 1. Moda da convocaziun
 
-###### Art. 699[^534]
+###### Art. 699[^535]
 
 <sup>1</sup> La radunanza generala vegn convocada dal cussegl d’administraziun, en cas da basegn dal post da revisiun. Il dretg da convocaziun han er ils liquidaturs ed ils represchentants dals crediturs d’emprests.
 
@@ -9647,7 +9742,7 @@ Acziunaris pon pretender la convocaziun d’ina radunanza generala, sch’els te
 
 ##### 2. Communicaziun dal rapport da gestiun
 
-###### Art. 699a[^535]
+###### Art. 699a[^536]
 
 <sup>1</sup> Almain 20 dis avant la radunanza generala ston il rapport da gestiun ed ils rapports da revisiun vegnir rendids accessibels als acziunaris. Sch’ils documents n’èn betg accessibels electronicamain, po mintga acziunari pretender ch’els al vegnian tramess ad uras.
 
@@ -9655,7 +9750,7 @@ Acziunaris pon pretender la convocaziun d’ina radunanza generala, sch’els te
 
 ##### 3. Dretg da tractandaziun e dretg da far propostas
 
-###### Art. 699b[^536]
+###### Art. 699b[^537]
 
 <sup>1</sup>
 
@@ -9674,7 +9769,7 @@ Acziunaris pon pretender la tractandaziun d’objects, sch’els tegnan ensemen 
 
 ##### 4. Cuntegn da la convocaziun
 
-###### Art. 700[^537]
+###### Art. 700[^538]
 
 <sup>1</sup> Il cussegl d’administraziun communitgescha als acziunaris la convocaziun da la radunanza generala almain 20 dis avant il di da la radunanza.
 
@@ -9694,7 +9789,7 @@ En la convocaziun stoi vegnir inditgà:
 
 ##### 5. Radunanza universala ed approvaziun d’ina proposta
 
-###### Art. 701[^538]
+###### Art. 701[^539]
 
 <sup>1</sup> Sch’i na vegn betg fatg opposiziun, pon ils proprietaris u ils represchentants da tut las aczias far ina radunanza generala senza observar las prescripziuns che valan per la convocaziun.
 
@@ -9706,7 +9801,7 @@ En la convocaziun stoi vegnir inditgà:
 
 ##### a. En general
 
-###### Art. 701a[^539]
+###### Art. 701a[^540]
 
 <sup>1</sup> Il cussegl d’administraziun fixescha il lieu da la radunanza generala.
 
@@ -9716,7 +9811,7 @@ En la convocaziun stoi vegnir inditgà:
 
 ##### b. A l’exteriur
 
-###### Art. 701b[^540]
+###### Art. 701b[^541]
 
 <sup>1</sup> La radunanza generala po vegnir salvada a l’exteriur, sch’ils statuts prevesan quai e sch’il cussegl d’administraziun designescha en la convocaziun in represchentant independent dal dretg da votar.
 
@@ -9726,13 +9821,13 @@ En la convocaziun stoi vegnir inditgà:
 
 ##### a. Exercizi dals dretgs d’acziunari
 
-###### Art. 701c[^541]
+###### Art. 701c[^542]
 
 Il cussegl d’administraziun po prevair che acziunaris possian exequir lur dretgs sin via electronica, sch’els n’èn betg preschents al lieu da la radunanza generala.
 
 ##### b. Radunanza generala virtuala
 
-###### Art 701d[^542]
+###### Art 701d[^543]
 
 <sup>1</sup> Ina radunanza generala po vegnir salvada cun meds electronics senza lieu da dieta, sch’ils statuts prevesan quai e sch’il cussegl d’administraziun designescha en la convocaziun in represchentant independent dal dretg da votar.
 
@@ -9740,7 +9835,7 @@ Il cussegl d’administraziun po prevair che acziunaris possian exequir lur dret
 
 ##### c. Premissas per l’utilisaziun da meds electronics
 
-###### Art. 701e[^543]
+###### Art. 701e[^544]
 
 <sup>1</sup> Il cussegl d’administraziun regla l’utilisaziun da meds electronics.
 
@@ -9755,7 +9850,7 @@ El procura che:
 
 ##### d. Problems tecnics
 
-###### Art. 701f[^544]
+###### Art. 701f[^545]
 
 <sup>1</sup> Sch’i dat problems tecnics durant la radunanza generala, uschia ch’ella na po betg vegnir salvada confurm a l’urden, sto ella vegnir repetida.
 
@@ -9763,7 +9858,7 @@ El procura che:
 
 ##### III. Mesiras preparatoricas; protocol
 
-###### Art. 702[^545]
+###### Art. 702[^546]
 
 <sup>1</sup> Il cussegl d’administraziun prenda las mesiras ch’èn necessarias per constatar ils dretgs da votar dals acziunaris.
 
@@ -9776,17 +9871,17 @@ El procura ch’i vegnia scrit in protocol che cuntegna:
 - 3. ils conclus ed ils resultats da las elecziuns;
 - 4. las dumondas da survegnir infurmaziuns, formuladas durant la radunanza generala, e las respostas respectivas;
 - 5. las decleraziuns ch’ils acziunaris han dà per mauns dal protocol;
-- 6. ils problems tecnics relevants ch’èn resultads durant la radunanza generala.[^546]
+- 6. ils problems tecnics relevants ch’èn resultads durant la radunanza generala.[^547]
 
-<sup>3</sup> Il protocol sto vegnir suttascrit dal protocollist e dal parsura da la radunanza generala.[^547]
+<sup>3</sup> Il protocol sto vegnir suttascrit dal protocollist e dal parsura da la radunanza generala.[^548]
 
-<sup>4</sup> Mintga acziunari po pretender ch’il protocol al vegnia mess a disposiziun entaifer 30 dis suenter la radunanza generala.[^548]
+<sup>4</sup> Mintga acziunari po pretender ch’il protocol al vegnia mess a disposiziun entaifer 30 dis suenter la radunanza generala.[^549]
 
-<sup>5</sup> En societads cun aczias quotadas ad ina bursa ston ils conclus ed ils resultats da las elecziuns, inclusiv l’indicaziun da las relaziuns exactas da las vuschs, vegnir mess a disposiziun sin via electronica entaifer 15 dis suenter la radunanza generala.[^549]
+<sup>5</sup> En societads cun aczias quotadas ad ina bursa ston ils conclus ed ils resultats da las elecziuns, inclusiv l’indicaziun da las relaziuns exactas da las vuschs, vegnir mess a disposiziun sin via electronica entaifer 15 dis suenter la radunanza generala.[^550]
 
 ##### IV. Dretg dals commembers dal cussegl d’administraziun e da la direcziun da s’exprimer; dretg dal cussegl d’administraziun da far propostas
 
-###### Art. 702a[^550]
+###### Art. 702a[^551]
 
 <sup>1</sup> Sch’ils commembers dal cussegl d’administraziun u da la direcziun sa participeschan a la radunanza generala, dastgan els s’exprimer davart mintga tractanda.
 
@@ -9796,7 +9891,7 @@ El procura ch’i vegnia scrit in protocol che cuntegna:
 
 ##### 1. En general
 
-###### Art. 703[^551]
+###### Art. 703[^552]
 
 <sup>1</sup> La radunanza generala prenda ses conclus e fa sias elecziuns cun la maioritad da las vuschs d’aczias represchentadas, nun che la lescha u ch’ils statuts fixeschian insatge auter.
 
@@ -9804,7 +9899,7 @@ El procura ch’i vegnia scrit in protocol che cuntegna:
 
 ##### 2. Conclus impurtants
 
-###### Art. 704[^552]
+###### Art. 704[^553]
 
 <sup>1</sup>
 
@@ -9814,7 +9909,7 @@ In conclus da la radunanza generala che vegn approvà d’almain dus terzs da la
 - 2. reunir aczias, nun che quai dovria il consentiment da tut ils acziunaris pertutgads;
 - 3. augmentar il chapital tras agen chapital, tras apports en natiralias u tras la scuntrada cun ina pretensiun, e conceder avantatgs spezials;
 - 4. restrenscher u abolir il dretg da suttascripziun;
-- 5. introducir in chapital cundiziunà, introducir ina marscha da chapital u stgaffir chapital da reserva tenor l’artitgel 12 da la Lescha da bancas dals 8 da november 1934[^553];
+- 5. introducir in chapital cundiziunà, introducir ina marscha da chapital u stgaffir chapital da reserva tenor l’artitgel 12 da la Lescha da bancas dals 8 da november 1934[^554];
 - 6. converter certificats da participaziun en aczias;
 - 7. restrenscher la transferibilitad d’aczias al num;
 - 8. introducir aczias cun dretg da votar;
@@ -9825,35 +9920,35 @@ In conclus da la radunanza generala che vegn approvà d’almain dus terzs da la
 - 13. spustar la sedia da la societad;
 - 14. introducir in clausula da cumpromiss en ils statuts;
 - 15. desister da designar in represchentant independent dal dretg da votar per salvar ina radunanza generala virtuala en societads senza aczias quotadas ad ina bursa;
-- 16. dissolver la societad.[^554]
+- 16. dissolver la societad.[^555]
 
-<sup>2</sup> Disposiziuns statutaras che prevesan – per tscherts conclus – maioritads pli grondas che las maioritads prescrittas da la lescha, pon vegnir introducidas, midadas u abolidas mo cun la maioritad previsa.[^555]
+<sup>2</sup> Disposiziuns statutaras che prevesan – per tscherts conclus – maioritads pli grondas che las maioritads prescrittas da la lescha, pon vegnir introducidas, midadas u abolidas mo cun la maioritad previsa.[^556]
 
 <sup>3</sup> Ils possessurs d’aczias al num che n’han betg approvà in conclus davart la midada da l’intent da la societad u davart l’introducziun d’aczias cun dretg da votar n’èn betg liads vi da las restricziuns statutaras da la transferibilitad da las aczias, e quai durant 6 mais suenter la publicaziun dal conclus en il Fegl uffizial svizzer da commerzi.
 
 ##### 3. Conversiun d’aczias al possessur en aczias al num
 
-###### Art. 704a[^556]
+###### Art. 704a[^557]
 
 Davart la conversiun d’aczias al possessur en aczias al num po la radunanza generala concluder cun la maioritad da las vuschs consegnadas. Ils statuts na dastgan betg engrevgiar la conversiun.
 
 ##### 4. Annunzia da las tractandas
 
-###### Art. 704b[^557]
+###### Art. 704b[^558]
 
 Davart tractandas che n’èn betg vegnidas annunziadas duidamain, na pon vegnir prendidas naginas decisiuns; exceptadas da quai èn propostas da convocar ina radunanza generala extraordinaria, da realisar in’examinaziun speziala e d’eleger in post da revisiun.
 
-##### VI. Dretg da revocaziun<sup>[^558]</sup>
+##### VI. Dretg da revocaziun<sup>[^559]</sup>
 
 ###### Art. 705
 
-<sup>1</sup> La radunanza generala po revocar tut las persunas ch’ella ha elegì.[^559]
+<sup>1</sup> La radunanza generala po revocar tut las persunas ch’ella ha elegì.[^560]
 
 <sup>2</sup> Pretensiuns d’indemnisaziun dals revocads restan resalvadas.
 
 ##### VII. Contestaziun da conclus da la radunanza generala
 
-##### 1. Legitimaziun e motivs<sup>[^560]</sup>
+##### 1. Legitimaziun e motivs<sup>[^561]</sup>
 
 ###### Art. 706
 
@@ -9866,25 +9961,25 @@ Contestabels èn en spezial ils conclus che:
 - 1. retiran u restrenschan ils dretgs dals acziunaris, violond la lescha u ils statuts;
 - 2. retiran u restrenschan ils dretgs dals acziunaris en moda nunfundada;
 - 3. chaschunan in tractament inegual u in dischavantatg per ils acziunaris che n’è betg giustifitgà tras l’intent da la societad;
-- 4. aboleschan la finamira da la societad da far gudogn, senza il consentiment da tut ils acziunaris.[^561]
+- 4. aboleschan la finamira da la societad da far gudogn, senza il consentiment da tut ils acziunaris.[^562]
 
-<sup>3–4</sup> ...[^562]
+<sup>3–4</sup> ...[^563]
 
 <sup>5</sup> La sentenzia che abolescha in conclus da la radunanza generala ha in effect per e cunter tut ils acziunaris.
 
 ##### 2. Procedura
 
-###### Art. 706a[^563]
+###### Art. 706a[^564]
 
 <sup>1</sup> Il dretg da contestar ils conclus extingua, sch’il plant na vegn betg purtà il pli tard 2 mais suenter la radunanza generala.
 
 <sup>2</sup> Sch’il cussegl d’administraziun porta plant, nominescha la dretgira in represchentant per la societad.
 
-<sup>3</sup> ...[^564]
+<sup>3</sup> ...[^565]
 
-##### VIII. Nunvalaivladad<sup>[^565]</sup>
+##### VIII. Nunvalaivladad<sup>[^566]</sup>
 
-###### Art. 706b[^566]
+###### Art. 706b[^567]
 
 Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
@@ -9892,25 +9987,25 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 - 2. restrenschan ils dretgs da controlla dals acziunaris en ina moda che surpassa la dimensiun che vegn admessa da la lescha; u
 - 3. cuntrafan a las structuras fundamentalas da la societad anonima u violeschan las disposiziuns davart la protecziun dal chapital.
 
-#### B. Il cussegl d’administraziun[^567]
+#### B. Il cussegl d’administraziun[^568]
 
 ##### I. En general
 
-##### 1. Elegibladad<sup>[^568]</sup>
+##### 1. Elegibladad<sup>[^569]</sup>
 
 ###### Art. 707
 
-<sup>1</sup> Il cussegl d’administraziun da la societad sa cumpona d’in u da plirs commembers.[^569]
+<sup>1</sup> Il cussegl d’administraziun da la societad sa cumpona d’in u da plirs commembers.[^570]
 
-<sup>2</sup> ...[^570]
+<sup>2</sup> ...[^571]
 
 <sup>3</sup> Sch’ina persuna giuridica u sch’ina societad commerziala è participada a la societad, n’è ella sco tala betg elegibla sco commembra dal cussegl d’administraziun; percunter pon ses represchentants vegnir elegids empè dad ella.
 
-###### Art. 708[^571]
+###### Art. 708[^572]
 
-##### 2. Represchentanza da categorias e da gruppas d’acziunaris<sup>[^572]</sup>
+##### 2. Represchentanza da categorias e da gruppas d’acziunaris<sup>[^573]</sup>
 
-###### Art. 709[^573]
+###### Art. 709[^574]
 
 <sup>1</sup> Sch’igl existan pliras categorias d’aczias areguard il dretg da votar u areguard ils dretgs da facultad, ston ils statuts garantir ch’ils acziunaris da mintga categoria possian eleger almain in represchentant en il cussegl d’administraziun.
 
@@ -9918,7 +10013,7 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 ##### 3. Durada d’uffizi
 
-###### Art. 710[^574]
+###### Art. 710[^575]
 
 <sup>1</sup> La durada d’uffizi dals commembers dal cussegl d’administraziun da societads cun aczias quotadas ad ina bursa finescha il pli tard cun la conclusiun da la proxima radunanza generala ordinaria. Ils commembers vegnan elegids individualmain.
 
@@ -9926,13 +10021,13 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 <sup>3</sup> Ina reelecziun è pussaivla.
 
-###### Art. 711[^575]
+###### Art. 711[^576]
 
 ##### II. Organisaziun
 
 ##### 1. President
 
-###### Art. 712[^576]
+###### Art. 712[^577]
 
 <sup>1</sup> En societads cun aczias quotadas ad ina bursa elegia la radunanza generala il president or dal ravugl dals commembers dal cussegl d’administraziun. Sia durada d’uffizi finescha il pli tard cun la conclusiun da la proxima radunanza generala ordinaria.
 
@@ -9944,7 +10039,7 @@ Nunvalaivels èn en spezial ils conclus da la radunanza generala che:
 
 ##### 2. Conclus
 
-###### Art. 713[^577]
+###### Art. 713[^578]
 
 <sup>1</sup> Ils conclus dal cussegl d’administraziun vegnan prendidas cun la maioritad da las vuschs dadas. Il parsura ha la vusch decisiva, nun ch’ils statuts fixeschian insatge auter.
 
@@ -9954,25 +10049,25 @@ Il cussegl d’administraziun po prender ses conclus:
 
 - 1. en il rom d’ina sesida cun lieu da radunanza;
 - 2. tras l’utilisaziun da meds electronics, applitgond analogamain ils artitgels 701*c*–701*e*;
-- 3. en scrit sin palpiri u en furma electronica, uschenavant ch’in commember na pretenda betg ina tractativa a bucca. Sch’ils conclus vegnan prendids sin via electronica, na dovri nagina suttascripziun; resalvada resta ina disposiziun divergenta ch’il cussegl d’administraziun ha determinà en scrit.[^578]
+- 3. en scrit sin palpiri u en furma electronica, uschenavant ch’in commember na pretenda betg ina tractativa a bucca. Sch’ils conclus vegnan prendids sin via electronica, na dovri nagina suttascripziun; resalvada resta ina disposiziun divergenta ch’il cussegl d’administraziun ha determinà en scrit.[^579]
 
-<sup>3</sup> Las tractativas ed ils conclus ston vegnir protocollads; il protocol vegn suttascrit dal parsura e dal protocollist.[^579]
+<sup>3</sup> Las tractativas ed ils conclus ston vegnir protocollads; il protocol vegn suttascrit dal parsura e dal protocollist.[^580]
 
 ##### 3. Conclus nunvalaivels
 
-###### Art. 714[^580]
+###### Art. 714[^581]
 
 Per ils conclus dal cussegl d’administraziun valan confurm al senn ils medems motivs da nunvalaivladad sco per ils conclus da la radunanza generala.
 
 ##### 4. Dretg da convocaziun
 
-###### Art. 715[^581]
+###### Art. 715[^582]
 
 Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretender dal president ch’el convocheschia immediatamain ina sesida.
 
 ##### 5. Dretg da survegnir infurmaziuns u da prender invista da documents
 
-###### Art. 715a[^582]
+###### Art. 715a[^583]
 
 <sup>1</sup> Mintga commember dal cussegl d’administraziun po dumandar infurmaziuns davart tut las fatschentas da la societad.
 
@@ -9990,7 +10085,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 ##### 1. En general
 
-###### Art. 716[^583]
+###### Art. 716[^584]
 
 <sup>1</sup> Il cussegl d’administraziun po prender conclus en tut las fatschentas che na vegnan betg attribuidas tenor lescha u tenor statuts a la radunanza generala.
 
@@ -9998,7 +10093,7 @@ Inditgond ils motivs, po mintga commember dal cussegl d’administraziun pretend
 
 ##### 2. Incumbensas intransferiblas
 
-###### Art. 716a[^584]
+###### Art. 716a[^585]
 
 <sup>1</sup>
 
@@ -10009,15 +10104,15 @@ Il cussegl d’administraziun ha las suandantas incumbensas intransferiblas e nu
 - 3. concepir la contabilitad, la controlla da finanzas sco er la planisaziun da finanzas, sche quella è necessaria per manar la societad;
 - 4. nominar e revocar las persunas ch’èn incumbensadas cun la gestiun e cun la represchentanza;
 - 5. exequir la surveglianza suprema da las persunas ch’èn incumbensadas cun la gestiun, en spezial en vista a l’observaziun da las leschas, dals statuts, dals reglaments e da las directivas;
-- 6. far il rapport da gestiun[^585] sco er preparar la radunanza generala ed exequir ses conclus;
-- 7.[^586] inoltrar ina dumonda da moratori d’accumodament ed infurmar la dretgira en cas d’ina surdebitaziun;
-- 8.[^587] en societads cun aczias quotadas ad ina bursa: rediger il rapport d’indemnisaziun.
+- 6. far il rapport da gestiun[^586] sco er preparar la radunanza generala ed exequir ses conclus;
+- 7.[^587] inoltrar ina dumonda da moratori d’accumodament ed infurmar la dretgira en cas d’ina surdebitaziun;
+- 8.[^588] en societads cun aczias quotadas ad ina bursa: rediger il rapport d’indemnisaziun.
 
 <sup>2</sup> Il cussegl d’administraziun po surdar la preparaziun e l’execuziun da ses conclus u la surveglianza da fatschentas a giuntas u a singuls commembers. El ha da procurar che ses commembers vegnian infurmads adequatamain.
 
 ##### 3. Transferiment da la gestiun
 
-###### Art. 716b[^588]
+###### Art. 716b[^589]
 
 <sup>1</sup> Sch’ils statuts na prevesan nagut auter, po il cussegl d’administraziun transferir – sin basa d’in reglament d’organisaziun – l’entira gestiun u ina part da tala a singuls commembers u a terzas persunas (direcziun).
 
@@ -10031,9 +10126,9 @@ Il cussegl d’administraziun ha las suandantas incumbensas intransferiblas e nu
 
 ##### IV. Quità e fidaivladad
 
-##### 1. En general<sup>[^589]</sup>
+##### 1. En general<sup>[^590]</sup>
 
-###### Art. 717[^590]
+###### Art. 717[^591]
 
 <sup>1</sup> Ils commembers dal cussegl d’administraziun sco er terzas persunas ch’èn incumbensadas cun la gestiun ston ademplir lur incumbensas cun tut quità e mantegnair en buna fai ils interess da la societad.
 
@@ -10041,7 +10136,7 @@ Il cussegl d’administraziun ha las suandantas incumbensas intransferiblas e nu
 
 ##### 2. Conflicts d’interess
 
-###### Art. 717a[^591]
+###### Art. 717a[^592]
 
 <sup>1</sup> Ils commembers dal cussegl d’administraziun e da la direcziun infurmeschan immediatamain e cumplettamain il cussegl d’administraziun davart conflicts d’interess che pertutgan lur persuna.
 
@@ -10051,7 +10146,7 @@ Il cussegl d’administraziun ha las suandantas incumbensas intransferiblas e nu
 
 ##### 1. En general
 
-###### Art. 718[^592]
+###### Art. 718[^593]
 
 <sup>1</sup> Il cussegl d’administraziun represchenta la societad vers anora. Mintga commember è autorisà da represchentar la societad, nun ch’ils statuts u ch’il reglament d’organisaziun fixeschian insatge auter.
 
@@ -10059,11 +10154,11 @@ Il cussegl d’administraziun ha las suandantas incumbensas intransferiblas e nu
 
 <sup>3</sup> Almain in commember dal cussegl d’administraziun sto esser autorisà da represchentar la societad.
 
-<sup>4</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto appartegnair al cussegl d’administraziun u esser directura. Ella sto avair access al register da las aczias sco er a la glista tenor l’artitgel 697*l*, nun che questa glista vegnia manada d’in intermediari finanzial.[^593]
+<sup>4</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto appartegnair al cussegl d’administraziun u esser directura. Ella sto avair access al register da las aczias sco er a la glista tenor l’artitgel 697*l*, nun che questa glista vegnia manada d’in intermediari finanzial.[^594]
 
 ##### 2. Dimensiun e restricziun
 
-###### Art. 718a[^594]
+###### Art. 718a[^595]
 
 <sup>1</sup> Las persunas ch’èn autorisadas da represchentar la societad pon far – en num da la societad – tut ils acts giuridics che pon vegnir cumpigliads da l’intent da la societad.
 
@@ -10071,37 +10166,37 @@ Il cussegl d’administraziun ha las suandantas incumbensas intransferiblas e nu
 
 ##### 3. Contracts tranter la societad e ses represchentant
 
-###### Art. 718b[^595]
+###### Art. 718b[^596]
 
 Sche la societad fa in contract e sch’ella vegn represchentada en questa fatschenta tras quella persuna, cun la quala ella fa il contract, sto il contract vegnir fatg en scrit. Questa pretensiun na vala betg per contracts da las fatschentas currentas, tar las qualas la prestaziun da la societad na surpassa betg la valur da 1000 francs.
 
-##### 4. Suttascripziun<sup>[^596]</sup>
+##### 4. Suttascripziun<sup>[^597]</sup>
 
 ###### Art. 719
 
 Las persunas ch’èn autorisadas da represchentar la societad han da suttascriver uschia ch’ellas agiunteschan lur suttascripziun a la firma da la societad.
 
-###### Art. 720[^597]
+###### Art. 720[^598]
 
-##### 5. Procurists e mandataris<sup>[^598]</sup>
+##### 5. Procurists e mandataris<sup>[^599]</sup>
 
-###### Art. 721[^599]
+###### Art. 721[^600]
 
 Il cussegl d’administraziun po nominar procurists ed auters mandataris.
 
-##### VI. Responsabladad per ils organs<sup>[^600]</sup>
+##### VI. Responsabladad per ils organs<sup>[^601]</sup>
 
-###### Art. 722[^601]
+###### Art. 722[^602]
 
 La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cun la gestiun u ch’è autorisada da represchentar la societad, commetta tras acts illegals, exequind sias fatschentas.
 
-###### Art. 723–724[^602]
+###### Art. 723–724[^603]
 
 ##### VII. Insolvenza smanatschanta, perdita da chapital e surdebitaziun
 
 ##### 1. Insolvenza smanatschanta
 
-###### Art. 725[^603]
+###### Art. 725[^604]
 
 <sup>1</sup> Il cussegl d’administraziun surveglia la solvenza da la societad.
 
@@ -10111,7 +10206,7 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 ##### 2. Perdita da chapital
 
-###### Art. 725a[^604]
+###### Art. 725a[^605]
 
 <sup>1</sup> Sche l’ultim quint annual mussa che las activas na cuvran, suenter la deducziun da las obligaziuns, betg pli la mesadad da la summa dal chapital d’aczias, da la reserva legala dal chapital che na dastga betg vegnir pajada enavos als acziunari sco er da la reserva legala dal gudogn, prenda il cussegl d’administraziun mesiras per eliminar la perdita da chapital. Sche necessari prenda el ulteriuras mesiras per sanar la societad u propona a la radunanza generala da prender talas mesiras, sche quai tutga en la cumpetenza da la radunanza generala.
 
@@ -10123,13 +10218,13 @@ La societad è responsabla per il donn ch’ina persuna, ch’è incumbensada cu
 
 ##### 3. Surdebitaziun
 
-###### Art. 725b[^605]
+###### Art. 725b[^606]
 
 <sup>1</sup> Sch’igl exista ina tema fundada che las obligaziuns da la societad na sajan betg pli cuvridas tras las activas, fa il cussegl d’administraziun immediatamain ina clusiun intermediara da las valurs d’explotaziun ed ina clusiun intermediara da las valurs d’alienaziun. D’ina clusiun intermediara da las valurs d’alienaziun poi vegnir desistì, sch’i dat motivs da supponer che l’activitad vegnia cuntinuada e sche la clusiun intermediara da las valurs d’explotaziun na mussa nagina surdebitaziun. Sch’i na dat nagins motivs da supponer che l’activitad vegnia cuntinuada, basta ina clusiun intermediara da las valurs d’alienaziun.
 
 <sup>2</sup> Il cussegl d’administraziun lascha examinar las clusiuns intermediaras tras il post da revisiun u – en cas che la societad n’ha betg in post da revisiun – tras in revisur admess; el nominescha il revisur admess.
 
-<sup>3</sup> Sche las duas clusiuns intermediaras mussan che la societad è surdebitada, infurmescha il cussegl d’administraziun la dretgira. Quella declera il concurs u proceda tenor l’artitgel 173*a* da la Lescha federala dals 11 d’avrigl 1889[^606] davart la scussiun ed il concurs.
+<sup>3</sup> Sche las duas clusiuns intermediaras mussan che la societad è surdebitada, infurmescha il cussegl d’administraziun la dretgira. Quella declera il concurs u proceda tenor l’artitgel 173*a* da la Lescha federala dals 11 d’avrigl 1889[^607] davart la scussiun ed il concurs.
 
 <sup>4</sup>
 
@@ -10144,7 +10239,7 @@ La dretgira na sto betg vegnir infurmada:
 
 ##### 4. Revalitaziun da bains immobigliars e da participaziuns
 
-###### Art. 725c[^607]
+###### Art. 725c[^608]
 
 <sup>1</sup> Per eliminar ina perdita da chapital tenor l’artitgel 725*a* u ina surdebitaziun tenor l’artitgel 725*b* dastga, en cas nua che la valur reala da bains immobigliars u da participaziuns è s’augmentada sur ils custs d’acquisiziun u da producziun, lur valur vegnir augmentada maximalmain fin a questa plivalur. L’import da revalitaziun sto figurar separadamain en la reserva legala dal gudogn sco reserva da revalitaziun.<sup><br></sup>
 
@@ -10152,7 +10247,7 @@ La dretgira na sto betg vegnir infurmada:
 
 <sup>3</sup> La reserva da revalitaziun po vegnir dissolvida mo tras ina conversiun en chapital d’aczias u en chapital da participaziun, tras ina rectificaziun da la valur u tras l’alienaziun da las activas revalitadas.
 
-##### VIII. Revocaziun e suspensiun<sup>[^608]</sup>
+##### VIII. Revocaziun e suspensiun<sup>[^609]</sup>
 
 ###### Art. 726
 
@@ -10162,7 +10257,7 @@ La dretgira na sto betg vegnir infurmada:
 
 <sup>3</sup> Las pretensiuns d’indemnisaziun da las persunas ch’èn vegnidas revocadas u ch’èn vegnidas suspendidas da lur funcziuns restan resalvadas.
 
-#### C.[^609] Il post da revisiun
+#### C.[^610] Il post da revisiun
 
 ##### I. Obligaziun da revisiun
 
@@ -10179,14 +10274,14 @@ Las suandantas societads ston laschar far in post da revisiun ina controlla ordi
   - a. han quotà ils titels da participaziun ad ina bursa,
   - b. han da pajar obligaziuns d’emprest,
   - c. che contribueschan almain 20 pertschient da las activas u da la svieuta al quint dal concern d’ina societad tenor la litera a u b;
-- 2.[^610]
+- 2.[^611]
   societads che surpassan durant dus onns da gestiun consecutivs duas da las suandantas grondezzas:
   - a. ina summa da bilantscha da 20 milliuns francs,
   - b. in retgav da la svieuta da 40 milliuns francs,
   - c. 250 plazzas a temp cumplain en la media annuala;
 - 3. societads che han l’obligaziun da cumpilar in quint dal concern.
 
-<sup>1bis</sup> Sch’il rendaquint na vegn betg preschentà en francs, vegnan las valurs tenor l’alinea 1 cifra 2 fixadas sco suonda: per la summa da bilantscha sin basa dal curs da stgomi dal di da referenza da la bilantscha e per il retgav da la svieuta sin basa da la media annuala dal curs.[^611]
+<sup>1bis</sup> Sch’il rendaquint na vegn betg preschentà en francs, vegnan las valurs tenor l’alinea 1 cifra 2 fixadas sco suonda: per la summa da bilantscha sin basa dal curs da stgomi dal di da referenza da la bilantscha e per il retgav da la svieuta sin basa da la media annuala dal curs.[^612]
 
 <sup>2</sup> Ina revisiun ordinaria sto vegnir fatga er, sche acziunaris che represchentan ensemen almain 10 pertschient dal chapital d’aczias, pretendan quai.
 
@@ -10198,7 +10293,9 @@ Las suandantas societads ston laschar far in post da revisiun ina controlla ordi
 
 <sup>1</sup> Sche las premissas per ina revisiun ordinaria n’èn betg dadas, sto la societad laschar far in post da revisiun ina controlla limitada da ses quint annual.
 
-<sup>2</sup> Cun il consentiment da tut ils acziunaris poi vegnir renunzià a la revisiun limitada, sche la societad n’ha betg dapli che 10 plazzas a temp cumplain en la media annuala.
+<sup>2</sup> Cun il consentiment da tut ils acziunaris poi vegnir renunzià a la revisiun limitada, sche la societad n’ha betg dapli che 10 plazzas a temp cumplain en la media annuala. La renunzia vala mo per onns da gestiun futurs e sto vegnir annunziada a l’uffizi dal register da commerzi avant il cumenzament da l’onn da gestiun.[^613]
+
+<sup>2bis</sup> A l’annunzia da la renunzia en il register da commerzi sto vegnir agiuntà il quint annual da l’ultim onn da gestiun scadì.[^614]
 
 <sup>3</sup> Il cussegl d’administraziun po dumandar il consentiment dals acziunaris en scrit. Per la resposta po el fixar in termin d’almain 20 dis e render attent che quai valia sco consentiment, sche la dumonda na vegnia betg respundida.
 
@@ -10212,7 +10309,7 @@ Las suandantas societads ston laschar far in post da revisiun ina controlla ordi
 
 ###### Art. 727b
 
-<sup>1</sup> Las societads ch’èn avertas per il public ston designar sco post da revisiun ina interpresa da revisiun che stat sut la surveglianza dal stadi tenor las prescripziuns da la Lescha federala dals 16 da december 2005[^612] davart la surveglianza da la revisiun. Las controllas che ston – tenor las prescripziuns legalas – vegnir fatgas d’in revisur admess u d’in expert da revisiun admess, ston ellas medemamain laschar far d’ina interpresa da revisiun che stat sut la surveglianza dal stadi.
+<sup>1</sup> Las societads ch’èn avertas per il public ston designar sco post da revisiun ina interpresa da revisiun che stat sut la surveglianza dal stadi tenor las prescripziuns da la Lescha federala dals 16 da december 2005[^615] davart la surveglianza da la revisiun. Las controllas che ston – tenor las prescripziuns legalas – vegnir fatgas d’in revisur admess u d’in expert da revisiun admess, ston ellas medemamain laschar far d’ina interpresa da revisiun che stat sut la surveglianza dal stadi.
 
 <sup>2</sup> Las ulteriuras societads che han l’obligaziun da far ina revisiun ordinaria ston designar sco post da revisiun in expert da revisiun admess tenor las prescripziuns da la Lescha federala dals 16 da december 2005 davart la surveglianza da la revisiun. Las controllas che ston – tenor las prescripziuns legalas – vegnir fatgas d’in revisur admess, ston ellas medemamain laschar far d’in expert da revisiun admess.
 
@@ -10220,7 +10317,7 @@ Las suandantas societads ston laschar far in post da revisiun ina controlla ordi
 
 ###### Art. 727c
 
-Las societads che han l’obligaziun da far ina revisiun limitada ston designar sco post da revisiun in revisur admess tenor las prescripziuns da la Lescha federala dals 16 da december 2005[^613] davart la surveglianza da la revisiun.
+Las societads che han l’obligaziun da far ina revisiun limitada ston designar sco post da revisiun in revisur admess tenor las prescripziuns da la Lescha federala dals 16 da december 2005[^616] davart la surveglianza da la revisiun.
 
 ##### III. Revisiun ordinaria
 
@@ -10248,7 +10345,7 @@ Betg cumpatibel cun l’independenza è en spezial:
 
 <sup>5</sup> L’independenza n’è er betg dada, sche persunas che stattan en in stretga relaziun cun il post da revisiun, cun las persunas ch’èn participadas a la revisiun, cun ils commembers da l’organ directiv u administrativ suprem u cun autras persunas cun funcziuns da decisiun n’adempleschan betg las premissas d’independenza.
 
-<sup>6</sup> Las disposiziuns davart l’independenza valan er per interpresas che vegnan controlladas da la societad u dal post da revisiun ubain che controlleschan la societad u il post da revisiun.[^614]
+<sup>6</sup> Las disposiziuns davart l’independenza valan er per interpresas che vegnan controlladas da la societad u dal post da revisiun ubain che controlleschan la societad u il post da revisiun.[^617]
 
 ##### 2. Incumbensas dal post da revisiun
 
@@ -10263,7 +10360,7 @@ Il post da revisiun controllescha, sche:
 - 1. il quint annual ed eventualmain il quint dal concern correspundan a las prescripziuns legalas, als statuts ed a las reglas tschernidas;
 - 2. la proposta dal cussegl d’administraziun a la radunanza generala davart l’utilisaziun dal gudogn che resulta tras la bilantscha correspunda a las prescripziuns ed als statuts;
 - 3. igl exista in sistem da controlla intern;
-- 4.[^615] il rapport d’indemnisaziun da societads cun aczias quotadas ad ina bursa correspunda a las prescripziuns legalas ed als statuts.
+- 4.[^618] il rapport d’indemnisaziun da societads cun aczias quotadas ad ina bursa correspunda a las prescripziuns legalas ed als statuts.
 
 <sup>2</sup> Faschond la controlla e fixond la dimensiun da quella, resguarda il post da revisiun il sistem da controlla intern.
 
@@ -10303,7 +10400,7 @@ Plinavant infurmescha el la radunanza generala davart cuntravenziuns cunter la l
 
 ##### IV. Revisiun limitada
 
-##### 1. Independenza dal post da revisiun<sup>[^616]</sup>
+##### 1. Independenza dal post da revisiun<sup>[^619]</sup>
 
 ###### Art. 729
 
@@ -10373,7 +10470,7 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 
 <sup>3</sup> Sch’in post da revisiun demissiunescha, sto el infurmar il cussegl d’administraziun davart ils motivs; quel communitgescha la demissiun a la proxima radunanza generala.
 
-<sup>4</sup> La radunanza generala po revocar il post da revisiun mo per motivs impurtants.[^617]
+<sup>4</sup> La radunanza generala po revocar il post da revisiun mo per motivs impurtants.[^620]
 
 ##### 3. Infurmaziuns e secretezza
 
@@ -10411,7 +10508,7 @@ Sche la societad è evidentamain indebitada e sch’il cussegl d’administraziu
 
 <sup>3</sup> La radunanza generala po nominar experts per laschar controllar la gestiun u singulas parts da la gestiun.
 
-#### D.[^618] Mancanzas en l’organisaziun da la societad
+#### D.[^621] Mancanzas en l’organisaziun da la societad
 
 ###### Art. 731b
 
@@ -10423,7 +10520,7 @@ In acziunari u in creditur po dumandar la dretgira da prender las mesiras necess
 - 2. in dals organs da la societad prescrits n’è betg cumponì correctamain;
 - 3. la societad na maina betg tenor las prescripziuns il register da las aczias u la glista davart las persunas che han il dretg economic e ch’èn vegnidas annunziadas ad ella;
 - 4. la societad ha emess aczias al possessur senza avair quotà titels da participaziun a la bursa u senza avair concepì las aczias al possessur sco vaglias contabilisadas;
-- 5. la societad n’ha pli nagin domicil legal a sia sedia.[^619]
+- 5. la societad n’ha pli nagin domicil legal a sia sedia.[^622]
 
 <sup>1bis</sup>
 
@@ -10431,15 +10528,15 @@ La dretgira po en spezial:
 
 - 1. fixar a la societad in termin per restabilir il stadi legal, smanatschond da dissolver la societad;
 - 2. nominar l’organ mancant u in curatur;
-- 3. dissolver la societad ed ordinar sia liquidaziun tenor las prescripziuns davart il concurs.<sup>[^620]</sup>
+- 3. dissolver la societad ed ordinar sia liquidaziun tenor las prescripziuns davart il concurs.<sup>[^623]</sup>
 
 <sup>2</sup> Sche la dretgira nominescha l’organ mancant u in curatur, fixescha ella la durada, per la quala la nominaziun è valaivla. Ella oblighescha la societad da surpigliar ils custs e da pajar ina provisiun a las persunas nominadas.
 
 <sup>3</sup> En cas da motivs impurtants po la societad pretender da la dretgira ch’ella revocheschia persunas ch’ella ha nominà.
 
-<sup>4</sup> Uschespert ch’ils liquidaturs incumbensads da liquidar la societad tenor las prescripziuns davart il concurs constateschan ina surdebitaziun, ston els infurmar la dretgira; quella declera il concurs.[^621]
+<sup>4</sup> Uschespert ch’ils liquidaturs incumbensads da liquidar la societad tenor las prescripziuns davart il concurs constateschan ina surdebitaziun, ston els infurmar la dretgira; quella declera il concurs.[^624]
 
-### Quart chapitel:[^622] Indemnisaziuns en societads cun aczias quotadas ad ina bursa
+### Quart chapitel:[^625] Indemnisaziuns en societads cun aczias quotadas ad ina bursa
 
 #### A. Champ d’applicaziun
 
@@ -10560,7 +10657,7 @@ En il rapport d’indemnisaziun ston vegnir inditgads ils dretgs da participaziu
 
 ##### VII. Represchentanza da las schlattainas en il cussegl d’administraziun ed en la direcziun
 
-###### Art. 734f[^623]
+###### Art. 734f[^626]
 
 Sch’ina schlattaina n’è betg represchentada cun almain 30 pertschient en il cussegl d’administraziun e cun almain 20 pertschient en la direcziun, stoi vegnir inditgà il suandant en il rapport d’indemnisaziun da societads che surpassan las valurs tenor l’artitgel 727 alinea 1 cifra 2:
 
@@ -10646,14 +10743,14 @@ La societad vegn dissolvida:
 - 1. a norma dals statuts;
 - 2. tras in conclus da la radunanza generala che sto vegnir documentà publicamain;
 - 3. tras la decleraziun dal concurs;
-- 4.[^624] tras ina sentenzia giudiziala, sche acziunaris che represchentan ensemen almain 10 pertschient dal chapital d’aczias u da las vuschs, pretendan la dissoluziun per motivs impurtants;
+- 4.[^627] tras ina sentenzia giudiziala, sche acziunaris che represchentan ensemen almain 10 pertschient dal chapital d’aczias u da las vuschs, pretendan la dissoluziun per motivs impurtants;
 - 5. en ils ulteriurs cas ch’èn previs da la lescha.
 
-<sup>2</sup> En cas d’in plant sin dissoluziun per motivs impurtants po la dretgira – empè da pronunziar la dissoluziun – ordinar in’autra soluziun adequata ed acceptabla per ils participads.[^625]
+<sup>2</sup> En cas d’in plant sin dissoluziun per motivs impurtants po la dretgira – empè da pronunziar la dissoluziun – ordinar in’autra soluziun adequata ed acceptabla per ils participads.[^628]
 
 ##### II. Inscripziun en il register da commerzi
 
-###### Art. 737[^626]
+###### Art. 737[^629]
 
 <sup>1</sup> La dissoluziun d’ina societad sto vegnir inscritta en il register da commerzi.
 
@@ -10663,7 +10760,7 @@ La societad vegn dissolvida:
 
 ##### III. Consequenzas
 
-###### Art. 738[^627]
+###### Art. 738[^630]
 
 La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, da la spartiziun e dal transferiment da sia facultad ad ina corporaziun da dretg public.
 
@@ -10679,7 +10776,7 @@ La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, 
 
 ##### II. Nominaziun e revocaziun dals liquidaturs
 
-##### 1. Nominaziun<sup>[^628]</sup>
+##### 1. Nominaziun<sup>[^631]</sup>
 
 ###### Art. 740
 
@@ -10687,15 +10784,15 @@ La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, 
 
 <sup>2</sup> Ils liquidaturs ston vegnir annunziads dal cussegl d’administraziun per l’inscripziun en il register da commerzi, er sch’il cussegl d’administraziun procura la liquidaziun.
 
-<sup>3</sup> Almain in dals liquidaturs sto esser domicilià en Svizra ed avair il dretg da represchentar la societad.[^629]
+<sup>3</sup> Almain in dals liquidaturs sto esser domicilià en Svizra ed avair il dretg da represchentar la societad.[^632]
 
-<sup>4</sup> Sche la societad vegn dissolvida tras ina sentenzia giudiziala, nominescha la dretgira ils liquidaturs.[^630]
+<sup>4</sup> Sche la societad vegn dissolvida tras ina sentenzia giudiziala, nominescha la dretgira ils liquidaturs.[^633]
 
 <sup>5</sup> En cas da concurs procura l’administraziun da concurs la liquidaziun tenor las prescripziuns dal dretg da concurs. Ils organs da la societad mantegnan l’autorisaziun da represchentanza mo, sch’ina represchentanza da lur vart è anc necessaria.
 
 ##### 2. Revocaziun
 
-###### Art. 741[^631]
+###### Art. 741[^634]
 
 <sup>1</sup> La radunanza generala po revocar da tut temp ils liquidaturs ch’ella ha nominà.
 
@@ -10739,11 +10836,11 @@ La societad dissolvida entra en liquidaziun, cun resalva dals cas da la fusiun, 
 
 ###### Art. 745
 
-<sup>1</sup> Suenter ch’ils debits èn pajads, vegn repartida la facultad da la societad dissolvida sin ils acziunaris a norma dals imports ch’èn vegnids pajads e resguardond ils privilegis da singulas categorias d’aczias, nun ch’ils statuts disponian insatge auter.[^632]
+<sup>1</sup> Suenter ch’ils debits èn pajads, vegn repartida la facultad da la societad dissolvida sin ils acziunaris a norma dals imports ch’èn vegnids pajads e resguardond ils privilegis da singulas categorias d’aczias, nun ch’ils statuts disponian insatge auter.[^635]
 
-<sup>2</sup> La repartiziun dastga vegnir fatga il pli baud suenter la scadenza dad 1 onn, quintà a partir dal di ch’il clom da quints è vegnì publitgà.[^633]
+<sup>2</sup> La repartiziun dastga vegnir fatga il pli baud suenter la scadenza dad 1 onn, quintà a partir dal di ch’il clom da quints è vegnì publitgà.[^636]
 
-<sup>3</sup> Ina repartiziun dastga vegnir fatga gia suenter la scadenza da 3 mais, sch’in expert da revisiun admess conferma ch’ils debits sajan pajads e ch’i possia – tenor las circumstanzas – vegnir supponì che nagins interess da terzas persunas vegnian periclitads.[^634]
+<sup>3</sup> Ina repartiziun dastga vegnir fatga gia suenter la scadenza da 3 mais, sch’in expert da revisiun admess conferma ch’ils debits sajan pajads e ch’i possia – tenor las circumstanzas – vegnir supponì che nagins interess da terzas persunas vegnian periclitads.[^637]
 
 ##### IV. Extincziun en il register da commerzi
 
@@ -10753,7 +10850,7 @@ Suenter che la liquidaziun è finida, ston ils liquidaturs annunziar l’extincz
 
 ##### V. Conservaziun dal register da las aczias, dals cudeschs da fatschenta e da la glista
 
-###### Art. 747[^635]
+###### Art. 747[^638]
 
 <sup>1</sup> Il register da las aczias, ils cudeschs da fatschenta e la glista tenor l’artitgel 697*l* sco er ils mussaments che resultan da tala ston vegnir conservads en in lieu segir durant 10 onns suenter l’extincziun da la societad. Quest lieu vegn designà dals liquidaturs u – sche quels na vegnan betg da sa cunvegnir – da l’uffizi dal register da commerzi.
 
@@ -10763,7 +10860,7 @@ Suenter che la liquidaziun è finida, ston ils liquidaturs annunziar l’extincz
 
 ##### I.
 
-###### Art. 748–750[^636]
+###### Art. 748–750[^639]
 
 ##### II. Surpigliada tras ina corporaziun da dretg public
 
@@ -10781,21 +10878,21 @@ Suenter che la liquidaziun è finida, ston ils liquidaturs annunziar l’extincz
 
 ##### I. ...
 
-###### Art. 752[^637]
+###### Art. 752[^640]
 
 ##### II. Per la fundaziun
 
-###### Art. 753[^638]
+###### Art. 753[^641]
 
 Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas che coopereschan a la fundaziun, daventan responsabels tant vers la societad sco er vers ils singuls acziunaris e crediturs da la societad per il donn, sch’els:
 
-- 1.[^639] inditgeschan en moda incorrecta u engianaivla, taschentan u zuppentan – intenziunadamain u per negligientscha – apports en natiralias u la concessiun d’avantatgs spezials a favur d’acziunaris e d’autras persunas en ils statuts, en in rapport da fundaziun u en in rapport davart l’augment dal chapital, ubain cuntrafan en autra moda a la lescha a chaschun da l’approvaziun d’ina tala mesira;
+- 1.[^642] inditgeschan en moda incorrecta u engianaivla, taschentan u zuppentan – intenziunadamain u per negligientscha – apports en natiralias u la concessiun d’avantatgs spezials a favur d’acziunaris e d’autras persunas en ils statuts, en in rapport da fundaziun u en in rapport davart l’augment dal chapital, ubain cuntrafan en autra moda a la lescha a chaschun da l’approvaziun d’ina tala mesira;
 - 2. fan inscriver intenziunadamain u per negligientscha la societad en il register da commerzi sin basa d’ina attestaziun u d’in document che cuntegnan indicaziuns faussas;
 - 3. contribueschan sapientivamain al fatg che suttascripziuns da persunas insolventas vegnan acceptadas.
 
 ##### III. Per l’administraziun, per la gestiun e per la liquidaziun
 
-###### Art. 754[^640]
+###### Art. 754[^643]
 
 <sup>1</sup> Ils commembers dal cussegl d’administraziun e tut las persunas ch’èn occupadas cun la gestiun u cun la liquidaziun èn responsabels tant vers la societad sco er vers ils singuls acziunaris e crediturs da la societad per il donn ch’els chaschunan, violond intenziunadamain u per negligientscha lur obligaziuns.
 
@@ -10803,45 +10900,45 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 ##### IV. Per la revisiun
 
-###### Art. 755[^641]
+###### Art. 755[^644]
 
 <sup>1</sup> Tut las persunas ch’èn occupadas cun la controlla dal quint annual e dal quint dal concern, cun la fundaziun, cun l’augment u cun la reducziun dal chapital èn responsablas tant vers la societad sco er vers ils singuls acziunaris e crediturs da la societad per il donn ch’ellas chaschunan, violond intenziunadamain u per negligientscha lur obligaziuns.
 
-<sup>2</sup> Sche la controlla è vegnida fatga d’ina controlla da finanzas dal maun public u d’in da ses collavuraturs, è responsabla l’instituziun publica respectiva. Il regress a las persunas ch’èn stadas participadas a la controlla sa drizza tenor il dretg public.[^642]
+<sup>2</sup> Sche la controlla è vegnida fatga d’ina controlla da finanzas dal maun public u d’in da ses collavuraturs, è responsabla l’instituziun publica respectiva. Il regress a las persunas ch’èn stadas participadas a la controlla sa drizza tenor il dretg public.[^645]
 
 #### B. Donn chaschunà a la societad
 
 ##### I. Pretensiuns ordaifer il concurs
 
-###### Art. 756[^643]
+###### Art. 756[^646]
 
 <sup>1</sup> Ultra da la societad han er ils singuls acziunaris il dretg da purtar plant sin ina indemnisaziun dal donn ch’è vegnì chaschunà a la societad. L’acziunari po mo purtar plant sin ina prestaziun a la societad.
 
-<sup>2</sup> La radunanza generala po decider che la societad inoltreschia il plant. Ella po incumbensar il cussegl d’administraziun u in represchentant da manar il process.[^644]
+<sup>2</sup> La radunanza generala po decider che la societad inoltreschia il plant. Ella po incumbensar il cussegl d’administraziun u in represchentant da manar il process.[^647]
 
 ##### II. Pretensiuns en il concurs
 
-###### Art. 757[^645]
+###### Art. 757[^648]
 
 <sup>1</sup> En il concurs da la societad donnegiada han er ils crediturs da la societad il dretg da pretender ina indemnisaziun dal donn a favur da la societad. L’emprim ha dentant l’administraziun da concurs il dretg da far valair las pretensiuns dals acziunaris e dals crediturs da la societad.
 
-<sup>2</sup> Sche l’administraziun da concurs desista da far valair questas pretensiuns, po mintga acziunari u creditur far valair quellas. Il retgav vegn utilisà l’emprim per cuvrir las pretensiuns dals crediturs accusants tenor las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^646] davart scussiun e concurs. Al surpli sa participeschan ils acziunaris accusants en la dimensiun da lur participaziun a la societad; il rest tutga a la massa da concurs.
+<sup>2</sup> Sche l’administraziun da concurs desista da far valair questas pretensiuns, po mintga acziunari u creditur far valair quellas. Il retgav vegn utilisà l’emprim per cuvrir las pretensiuns dals crediturs accusants tenor las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^649] davart scussiun e concurs. Al surpli sa participeschan ils acziunaris accusants en la dimensiun da lur participaziun a la societad; il rest tutga a la massa da concurs.
 
 <sup>3</sup> Resalvada resta la cessiun da pretensiuns da la societad tenor l’artitgel 260 da la Lescha federala dals 11 d’avrigl 1889 davart scussiun e concurs.
 
-<sup>4</sup> Las pretensiuns dals crediturs da la societad che han acceptà ch’els vegnian plazzads davos tut ils auters crediturs, na vegnan betg resguardadas per calcular il donn da la societad.[^647]
+<sup>4</sup> Las pretensiuns dals crediturs da la societad che han acceptà ch’els vegnian plazzads davos tut ils auters crediturs, na vegnan betg resguardadas per calcular il donn da la societad.[^650]
 
 ##### III. Effect dal conclus da distgargia
 
-###### Art. 758[^648]
+###### Art. 758[^651]
 
 <sup>1</sup> Il conclus da distgargia da la radunanza generala vala mo per fatgs enconuschents ed ha mo in effect vers la societad sco er vers ils acziunaris che han approvà quest conclus u che han acquistà dapi lura las aczias, enconuschend il conclus.
 
-<sup>2</sup> Il dretg dals ulteriurs acziunaris da purtar plant extingua 12 mais suenter il conclus da distgargia. Il termin è suspendì durant la procedura sin ordinaziun d’ina examinaziun speziala e durant la realisaziun da questa examinaziun.[^649]
+<sup>2</sup> Il dretg dals ulteriurs acziunaris da purtar plant extingua 12 mais suenter il conclus da distgargia. Il termin è suspendì durant la procedura sin ordinaziun d’ina examinaziun speziala e durant la realisaziun da questa examinaziun.[^652]
 
 #### C. Solidaritad e regress
 
-###### Art. 759[^650]
+###### Art. 759[^653]
 
 <sup>1</sup> Sche pliras persunas èn responsablas per in donn, sto mintgina dad ellas star buna en moda solidarica cun las autras, uschenavant ch’il donn po vegnir adossà persunalmain ad ella sin basa da sia atgna culpa e sin basa da las circumstanzas.
 
@@ -10851,27 +10948,27 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 #### D. Surannaziun
 
-###### Art. 760[^651]
+###### Art. 760[^654]
 
-<sup>1</sup> Il dretg sin indemnisaziun cunter las persunas responsablas tenor las disposiziuns qua survart surannescha suenter 5 onns a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun, en mintga cas dentant suenter 10 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà. Il termin è suspendì durant la procedura sin ordinaziun d’ina examinaziun speziala e durant la realisaziun da questa examinaziun.[^652]
+<sup>1</sup> Il dretg sin indemnisaziun cunter las persunas responsablas tenor las disposiziuns qua survart surannescha suenter 5 onns a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun, en mintga cas dentant suenter 10 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà. Il termin è suspendì durant la procedura sin ordinaziun d’ina examinaziun speziala e durant la realisaziun da questa examinaziun.[^655]
 
 <sup>2</sup> Sche la persuna responsabla ha commess in malfatg tras ses cumportament donnegiant, surannescha il dretg d’indemnisaziun il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.
 
-###### Art. 761[^653]
+###### Art. 761[^656]
 
 ### Settavel chapitel: Participaziun da corporaziuns da dretg public
 
 ###### Art. 762
 
-<sup>1</sup> Sch’ina corporaziun da dretg public sco la Confederaziun, in chantun, in district u ina vischnanca ha in interess public vi d’ina societad anonima, pon ils statuts da la societad conceder a la corporaziun il dretg da delegar represchentants en il cussegl d’administraziun u en il post da revisiun, er sche la corporaziun n’è betg acziunaria.[^654]
+<sup>1</sup> Sch’ina corporaziun da dretg public sco la Confederaziun, in chantun, in district u ina vischnanca ha in interess public vi d’ina societad anonima, pon ils statuts da la societad conceder a la corporaziun il dretg da delegar represchentants en il cussegl d’administraziun u en il post da revisiun, er sche la corporaziun n’è betg acziunaria.[^657]
 
-<sup>2</sup> En cas da talas societads sco er en cas dad interpresas semiprivatas, a las qualas ina corporaziun da dretg public è participada sco acziunaria, ha mo questa corporaziun sezza il dretg da revocar ils commembers dal cussegl d’administraziun e dal post da revisiun[^655] ch’ella ha delegà.
+<sup>2</sup> En cas da talas societads sco er en cas dad interpresas semiprivatas, a las qualas ina corporaziun da dretg public è participada sco acziunaria, ha mo questa corporaziun sezza il dretg da revocar ils commembers dal cussegl d’administraziun e dal post da revisiun[^658] ch’ella ha delegà.
 
-<sup>3</sup> Ils commembers dal cussegl d’administraziun e dal post da revisiun ch’èn vegnids delegads d’ina corporaziun da dretg public han ils medems dretgs e las medemas obligaziuns sco quels ch’èn vegnids elegids da la radunanza generala.[^656]
+<sup>3</sup> Ils commembers dal cussegl d’administraziun e dal post da revisiun ch’èn vegnids delegads d’ina corporaziun da dretg public han ils medems dretgs e las medemas obligaziuns sco quels ch’èn vegnids elegids da la radunanza generala.[^659]
 
 <sup>4</sup> Per ils commembers ch’èn vegnids delegads d’ina corporaziun da dretg public è la corporaziun responsabla vers la societad, vers ils acziunaris e vers ils crediturs, cun resalva dal regress tenor il dretg federal e chantunal.
 
-<sup>5</sup> Il dretg da las corporaziuns da dretg public da delegar represchentants en il cussegl d’administraziun u da revocar tals, vala er per societads cun aczias quotadas ad ina bursa.[^657]
+<sup>5</sup> Il dretg da las corporaziuns da dretg public da delegar represchentants en il cussegl d’administraziun u da revocar tals, vala er per societads cun aczias quotadas ad ina bursa.[^660]
 
 ### Otgavel chapitel: Instituziuns da dretg public che n’èn betg suttamessas a questa lescha
 
@@ -10901,7 +10998,7 @@ Ils fundaturs, ils commembers dal cussegl d’administraziun e tut las persunas 
 
 <sup>1</sup> Ils commembers che stattan buns illimitadamain furman l’administraziun da la societad acziunara commanditara. Els han la cumpetenza da l’administrar e da la represchentar. Lur nums ston esser inditgads en ils statuts.
 
-<sup>2</sup> …[^658]
+<sup>2</sup> …[^661]
 
 <sup>3</sup> Per midar il dumber dals commembers che stattan buns illimitadamain dovri il consentiment dals auters commembers che fan part da l’administraziun sco er ina midada dals statuts.
 
@@ -10947,7 +11044,7 @@ Conclus da la radunanza generala davart la midada da l’intent da la societad, 
 
 <sup>2</sup> Per dissolver la societad acziunara commanditara valan dal rest las medemas prescripziuns sco per dissolver ina societad anonima; la radunanza generala na po dentant betg decider ina dissoluziun avant il termin ch’è fixà en ils statuts senza il consentiment da l’administraziun.
 
-<sup>3</sup> ...[^659]
+<sup>3</sup> ...[^662]
 
 ### E. Disditga
 
@@ -10957,7 +11054,7 @@ Conclus da la radunanza generala davart la midada da l’intent da la societad, 
 
 <sup>2</sup> Sch’in da plirs societaris che stattan buns illimitadamain fa diever da ses dretg da disditga, vegn la societad cuntinuada dals auters, nun ch’ils statuts disponian autramain.
 
-## Ventgotgavel titel:[^660] La societad cun responsabladad limitada
+## Ventgotgavel titel:[^663] La societad cun responsabladad limitada
 
 ### Emprim chapitel: Disposiziuns generalas
 
@@ -10971,7 +11068,7 @@ Conclus da la radunanza generala davart la midada da l’intent da la societad, 
 
 #### B. Chapital da basa
 
-###### Art. 773[^661]
+###### Art. 773[^664]
 
 <sup>1</sup> Il chapital da basa importa almain 20 000 francs.
 
@@ -10981,7 +11078,7 @@ Conclus da la radunanza generala davart la midada da l’intent da la societad, 
 
 ###### Art. 774
 
-<sup>1</sup> Las quotas da basa han ina valur nominala ch’è pli gronda che nulla.[^662]
+<sup>1</sup> Las quotas da basa han ina valur nominala ch’è pli gronda che nulla.[^665]
 
 <sup>2</sup> Las quotas da basa ston vegnir emessas almain a la valur nominala.
 
@@ -10993,7 +11090,7 @@ Ils statuts pon preveder l’emissiun da certificats da giudida; las prescripziu
 
 #### E. …
 
-###### Art. 775[^663]
+###### Art. 775[^666]
 
 #### F. Statuts
 
@@ -11006,11 +11103,11 @@ Ils statuts ston cuntegnair disposiziuns davart:
 - 1. la firma e la sedia da la societad;
 - 2. l’intent da la societad;
 - 3. l’import dal chapital da basa sco er il dumber e la valur nominala da las quotas da basa;
-- 4.[^664] la furma da las communicaziuns da la societad a ses societaris.
+- 4.[^667] la furma da las communicaziuns da la societad a ses societaris.
 
 ##### II. …
 
-###### Art. 776a[^665]
+###### Art. 776a[^668]
 
 #### G. Fundaziun
 
@@ -11026,9 +11123,9 @@ En quest act da constituziun suttascrivan ils fundaturs las quotas da basa e con
 
 - 1. che tut las quotas da basa èn suttascrittas en moda valaivla;
 - 2. ch’ils apports correspundan a l’entir import d’emissiun;
-- 3.[^666] ch’ils apports adempleschan las pretensiuns legalas e statutaras il mument da la suttascripziun da l’act da constituziun;
+- 3.[^669] ch’ils apports adempleschan las pretensiuns legalas e statutaras il mument da la suttascripziun da l’act da constituziun;
 - 4. ch’els acceptan l’obligaziun statutara da far pajaments supplementars u da furnir prestaziuns accessoricas;
-- 5.[^667] ch’i n’existan nagins apports en natiralias, naginas cumpensaziuns da credits u avantatgs spezials, auter che quellas e quels numnads en ils mussaments.
+- 5.[^670] ch’i n’existan nagins apports en natiralias, naginas cumpensaziuns da credits u avantatgs spezials, auter che quellas e quels numnads en ils mussaments.
 
 ##### II. Suttascripziun da las quotas da basa
 
@@ -11061,7 +11158,7 @@ A l’act da constituziun ston vegnir agiuntads ils suandants documents:
 - 3. la conferma da verificaziun;
 - 4. la conferma davart il deposit d’apports en daners;
 - 5. ils contracts d’apports en natiralias;
-- 6.[^668] …
+- 6.[^671] …
 
 ##### IV. Apports
 
@@ -11073,8 +11170,8 @@ A l’act da constituziun ston vegnir agiuntads ils suandants documents:
 
 Dal rest vegnan applitgadas correspundentamain las prescripziuns dal dretg d’aczias per:
 
-- 1.[^669] l’indicaziun dals apports en natiralias, da las scuntradas e dals avantatgs spezials en ils statuts;
-- 2.[^670] …
+- 1.[^672] l’indicaziun dals apports en natiralias, da las scuntradas e dals avantatgs spezials en ils statuts;
+- 2.[^673] …
 - 3. la prestaziun e la verificaziun dals apports.
 
 #### H. Inscripziun en il register da commerzi
@@ -11087,7 +11184,7 @@ La societad sto vegnir inscritta en il register da commerzi dal lieu, nua ch’e
 
 ##### II. ...
 
-###### Art. 778a[^671]
+###### Art. 778a[^674]
 
 #### J. Acquist da la persunalitad
 
@@ -11113,7 +11210,7 @@ La societad sto vegnir inscritta en il register da commerzi dal lieu, nua ch’e
 
 #### K. Midada dals statuts
 
-###### Art. 780[^672]
+###### Art. 780[^675]
 
 Il conclus da la radunanza dals societaris u dals mainagestiun davart ina midada dals statuts sto vegnir documentà publicamain e vegnir inscrit en il register da commerzi.
 
@@ -11125,9 +11222,9 @@ Il conclus da la radunanza dals societaris u dals mainagestiun davart ina midada
 
 <sup>2</sup> L’augment sto vegnir realisà dals mainagestiun.
 
-<sup>3</sup> La suttascripziun da las quotas da basa ed ils apports sa drizzan tenor las prescripziuns davart la fundaziun. In renviament a dretgs ed ad obligaziuns statutaras n’è betg necessari, sch’il sutsegnader è gia societari. Las prescripziuns davart l’augment dal chapital d’aczias vegnan ultra da quai applitgadas correspundentamain per il scrit da suttascripziun. In’offerta publica per suttascriver las quotas da basa è exclusa.[^673]
+<sup>3</sup> La suttascripziun da las quotas da basa ed ils apports sa drizzan tenor las prescripziuns davart la fundaziun. In renviament a dretgs ed ad obligaziuns statutaras n’è betg necessari, sch’il sutsegnader è gia societari. Las prescripziuns davart l’augment dal chapital d’aczias vegnan ultra da quai applitgadas correspundentamain per il scrit da suttascripziun. In’offerta publica per suttascriver las quotas da basa è exclusa.[^676]
 
-<sup>4</sup> L’inscripziun da l’augment dal chapital da basa sto vegnir annunziada a l’uffizi dal register da commerzi entaifer 6 mais suenter il conclus da la radunanza dals societaris; cas cuntrari scada il conclus.[^674]
+<sup>4</sup> L’inscripziun da l’augment dal chapital da basa sto vegnir annunziada a l’uffizi dal register da commerzi entaifer 6 mais suenter il conclus da la radunanza dals societaris; cas cuntrari scada il conclus.[^677]
 
 <sup>5</sup>
 
@@ -11146,7 +11243,7 @@ Dal rest vegnan applitgadas correspundentamain las prescripziuns dal dretg d’a
 
 <sup>1</sup> La radunanza dals societaris po concluder la reducziun dal chapital da basa.
 
-<sup>2</sup> Il chapital da basa dastga mo vegnir reducì sut 20 000 francs, sch’el vegn a medem temp puspè augmentà almain fin a quest import.[^675]
+<sup>2</sup> Il chapital da basa dastga mo vegnir reducì sut 20 000 francs, sch’el vegn a medem temp puspè augmentà almain fin a quest import.[^678]
 
 <sup>3</sup> Il chapital da basa dastga mo vegnir reducì per eliminar ina bilantscha deficitara che resulta da perditas, sch’ils societaris han fatg tut ils pajaments supplementars ch’èn previs en ils statuts.
 
@@ -11186,7 +11283,7 @@ Dal rest vegnan applitgadas correspundentamain las prescripziuns dal dretg d’a
 
 <sup>1</sup> La cessiun da quotas da basa sco er l’obligaziun da ceder talas quotas ston vegnir fixadas en scrit.
 
-<sup>2</sup> Il contract da cessiun sto renviar als medems dretgs statutars ed a las medemas obligaziuns statutaras sco il document che concerna la suttascripziun da las quotas da basa, nun che l’acquistader saja gia societari.[^676]
+<sup>2</sup> Il contract da cessiun sto renviar als medems dretgs statutars ed a las medemas obligaziuns statutaras sco il document che concerna la suttascripziun da las quotas da basa, nun che l’acquistader saja gia societari.[^679]
 
 ##### b. Necessitads da consentiment
 
@@ -11213,6 +11310,12 @@ Ils statuts pon divergiar da questa regulaziun:
 <sup>1</sup> Sche la cessiun da las quotas da basa suttastat a l’approvaziun da la radunanza dals societaris, va ella pir en vigur cun questa approvaziun.
 
 <sup>2</sup> L’approvaziun vala sco concedida, sche la radunanza dals societaris na refusa betg la dumonda dad approvar la cessiun entaifer 6 mais suenter sia entrada.
+
+##### d. En cas da societads surdebitadas senza activitad commerziala e senza activas
+
+###### Art. 787a[^680]
+
+Per la cessiun da quotas da basa da societads surdebitadas senza activitad commerziala e senza activas utilisablas èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
 
 ##### 2. Modas spezialas d’acquisiziun
 
@@ -11256,7 +11359,7 @@ Ils statuts pon divergiar da questa regulaziun:
 
 ###### Art. 790
 
-<sup>1</sup> La societad maina in register da participaziun davart las quotas da basa. Ella sto manar quest register uschia, ch’igl è pussaivel d’acceder da tut temp a tal en Svizra.[^677]
+<sup>1</sup> La societad maina in register da participaziun davart las quotas da basa. Ella sto manar quest register uschia, ch’igl è pussaivel d’acceder da tut temp a tal en Svizra.[^681]
 
 <sup>2</sup>
 
@@ -11271,11 +11374,11 @@ En il register da participaziun ston vegnir registrads:
 
 <sup>4</sup> Ils societaris han il dretg da prender invista dal register da participaziun.
 
-<sup>5</sup> Ils mussaments che resultan d’ina inscripziun ston vegnir conservads durant 10 onns suenter che la persuna inscritta è vegnida stritgada or dal register da participaziun.[^678]
+<sup>5</sup> Ils mussaments che resultan d’ina inscripziun ston vegnir conservads durant 10 onns suenter che la persuna inscritta è vegnida stritgada or dal register da participaziun.[^682]
 
 ##### III<sup>bis</sup>. Annunzia da la persuna che ha il dretg economic da las quotas da basa
 
-###### Art. 790a[^679]
+###### Art. 790a[^683]
 
 <sup>1</sup> Tgi che acquista – sulet u en enclegientscha cuminaivla cun terzas persunas – quotas da basa e cuntanscha u surpassa uschia la limita da 25 pertschient dal chapital da basa u dals dretg da votar, sto annunziar a la societad entaifer 1 mais il prenum, il num e l’adressa da la persuna natirala, per la quala el agescha la finala (persuna che ha il dretg economic).
 
@@ -11289,7 +11392,7 @@ En il register da participaziun ston vegnir registrads:
 
 ##### IV. Inscripziun en il register da commerzi
 
-###### Art. 791[^680]
+###### Art. 791[^684]
 
 Ils societaris ston vegnir inscrits en il register da commerzi cun il dumber e cun la valur nominala da lur quotas da basa.
 
@@ -11392,17 +11495,17 @@ L’introducziun posteriura u l’extensiun da las obligaziuns statutaras da far
 
 ##### IV. Dretgira da cumpromiss
 
-###### Art. 797a[^681]
+###### Art. 797a[^685]
 
 Las prescripziuns dal dretg d’aczias davart la dretgira da cumpromiss èn applitgablas analogamain.
 
 #### E. Dividendas, tschains, tantiemas
 
-###### Art. 798[^682]
+###### Art. 798[^686]
 
 Las prescripziuns dal dretg d’aczias davart dividendas, davart dividendas intermediaras, davart tschains da construcziun e davart tantiemas èn applitgablas analogamain.
 
-###### Art. 798a e 798b[^683]
+###### Art. 798a e 798b[^687]
 
 #### F. Quotas da basa privilegiadas
 
@@ -11418,7 +11521,7 @@ Per restituir prestaziuns da la societad als societaris, als mainagestiun sco er
 
 #### H. Reservas
 
-###### Art. 801[^684]
+###### Art. 801[^688]
 
 Per las reservas èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
 
@@ -11436,7 +11539,7 @@ Per las reservas èn applitgablas correspundentamain las prescripziuns dal dretg
 
 <sup>1</sup> Mintga societari po pretender dals mainagestiun infurmaziuns davart tut las fatschentas da la societad.
 
-<sup>2</sup> Sche la societad n’ha betg in post da revisiun, po mintga societari prender invista dals cudeschs da fatschenta e da las actas senza restricziuns.[^685] Sche la societad ha in post da revisiun, vala il dretg da prender invista mo, uschenavant ch’i po vegnir fatg valair in interess giustifitgà.
+<sup>2</sup> Sche la societad n’ha betg in post da revisiun, po mintga societari prender invista dals cudeschs da fatschenta e da las actas senza restricziuns.[^689] Sche la societad ha in post da revisiun, vala il dretg da prender invista mo, uschenavant ch’i po vegnir fatg valair in interess giustifitgà.
 
 <sup>3</sup> Sch’igl exista il privel ch’il societari dovra las enconuschientschas ch’el ha acquistà per intents esters che fan donn a la societad, pon ils mainagestiun refusar en la dimensiun necessaria da dar infurmaziuns e da laschar prender invista; la radunanza dals societaris decida sin dumonda dal societari.
 
@@ -11470,10 +11573,10 @@ La radunanza dals societaris ha las suandantas cumpetenzas intransferiblas:
 
 - 1. modifitgar ils statuts;
 - 2. nominar e revocar ils mainagestiun;
-- 3.[^686] nominar e revocar ils commembers dal post da revisiun;
-- 4.[^687] approvar il rapport da situaziun ed il quint dal concern;
+- 3.[^690] nominar e revocar ils commembers dal post da revisiun;
+- 4.[^691] approvar il rapport da situaziun ed il quint dal concern;
 - 5. approvar il quint annual sco er decider davart il diever dal gudogn che resulta da la bilantscha, en spezial fixar la dividenda e la tantiema;
-- 5<sup>bis</sup>.[^688] decider davart la restituziun da reservas dal chapital;
+- 5<sup>bis</sup>.[^692] decider davart la restituziun da reservas dal chapital;
 - 6. fixar l’indemnisaziun dals mainagestiun;
 - 7. distgargiar ils mainagestiun;
 - 8. approvar la cessiun da las quotas da basa respectivamain renconuscher ils societaris cun dretg da votar;
@@ -11500,18 +11603,18 @@ La radunanza dals societaris ha las suandantas cumpetenzas intransferiblas:
 
 <sup>3</sup> La radunanza dals societaris sto vegnir convocada il pli tard 20 dis avant il di da la radunanza. Ils statuts pon prolungar quest termin u al reducir fin a 10 dis. La pussaivladad per ina radunanza universala resta resalvada.
 
-<sup>4</sup> …[^689]
+<sup>4</sup> …[^693]
 
 <sup>5</sup>
 
 Dal rest vegnan applitgadas correspundentamain las prescripziuns dal dretg d’aczias davart la radunanza generala per:
 
 - 1. la convocaziun;
-- 2.[^690] il dretg da convocaziun, il dretg da tractandaziun ed il dretg da far propostas per ils societaris;
-- 2<sup>bis</sup>.[^691] il lieu da radunanza e l’utilisaziun da meds electronics;
+- 2.[^694] il dretg da convocaziun, il dretg da tractandaziun ed il dretg da far propostas per ils societaris;
+- 2<sup>bis</sup>.[^695] il lieu da radunanza e l’utilisaziun da meds electronics;
 - 3. ils objects da tractativa;
 - 4. las propostas;
-- 5.[^692] la radunanza universala e l’approvaziun d’ina proposta;
+- 5.[^696] la radunanza universala e l’approvaziun d’ina proposta;
 - 6. las mesiras preparatoricas;
 - 7. il protocol;
 - 8. la represchentanza dals societaris;
@@ -11589,15 +11692,15 @@ In conclus da la radunanza dals societaris che survegn almain dus terzs da las v
 - 4. approvar la cessiun da las quotas da basa respectivamain renconuscher ils societaris che han il dretg da votar;
 - 5. augmentar il chapital da basa;
 - 6. restrenscher u abolir il dretg da suttascripziun;
-- 6<sup>bis</sup>.[^693] midar la valuta dal chapital da basa;
+- 6<sup>bis</sup>.[^697] midar la valuta dal chapital da basa;
 - 7. approvar activitads dals mainagestiun sco er dals societaris che cuntrafan a l’obligaziun da fidaivladad u al scumond da concurrenza;
 - 8. dumandar la dretgira d’excluder in societari per motivs impurtants;
 - 9. excluder in societari per motivs ch’èn previs en ils statuts;
 - 10. spustar la sedia da la societad;
-- 10<sup>bis</sup>.[^694] introducir in clausula da cumpromiss en ils statuts;
+- 10<sup>bis</sup>.[^698] introducir in clausula da cumpromiss en ils statuts;
 - 11. dissolver la societad.
 
-<sup>2</sup> Disposiziuns statutaras che prevesan – per tscherts conclus – maioritads pli grondas che las maioritads prescrittas da la lescha, pon vegnir introducidas, midadas u abolidas mo cun la maioritad previsa.[^695]
+<sup>2</sup> Disposiziuns statutaras che prevesan – per tscherts conclus – maioritads pli grondas che las maioritads prescrittas da la lescha, pon vegnir introducidas, midadas u abolidas mo cun la maioritad previsa.[^699]
 
 ##### VI. Contestaziun dals conclus da la radunanza dals societaris
 
@@ -11633,9 +11736,9 @@ Cun resalva da las disposiziuns che suondan qua sutvart, han ils mainagestiun la
 - 2. determinar l’organisaziun en il rom da la lescha e dals statuts;
 - 3. concepir la contabilitad e la controlla da finanzas sco er la planisaziun da finanzas, premess che quella saja necessaria per manar la societad;
 - 4. survegliar las persunas ch’èn incaricadas cun parts da la gestiun, en spezial en vista a l’observaziun da las leschas, dals statuts, dals reglaments e da las directivas;
-- 5.[^696] rediger il rapport da gestiun;
+- 5.[^700] rediger il rapport da gestiun;
 - 6. preparar la radunanza dals societaris sco er exequir lur conclus;
-- 7.[^697] inoltrar ina dumonda da moratori d’accumodament ed infurmar la dretgira en cas d’ina surdebitaziun.
+- 7.[^701] inoltrar ina dumonda da moratori d’accumodament ed infurmar la dretgira en cas d’ina surdebitaziun.
 
 <sup>3</sup>
 
@@ -11682,13 +11785,13 @@ Ils mainagestiun sco er terzas persunas che sa fatschentan cun la gestiun ston t
 
 <sup>2</sup> Ils statuts pon reglar la represchentanza en moda divergenta. Almain in mainagestiun sto dentant avair il dretg da represchentar la societad. Areguard ils detagls pon ils statuts renviar ad in reglament.
 
-<sup>3</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto esser gestiunaria u directura. Ella sto avair access al register da participaziun sco er a la glista da las persunas che han il dretg economic tenor l’artitgel 697*l*.[^698]
+<sup>3</sup> La societad sto pudair vegnir represchentada tras ina persuna ch’è domiciliada en Svizra. Questa persuna sto esser gestiunaria u directura. Ella sto avair access al register da participaziun sco er a la glista da las persunas che han il dretg economic tenor l’artitgel 697*l*.[^702]
 
 <sup>4</sup> Areguard la dimensiun ed areguard la limitaziun da l’autorisaziun da represchentanza sco er areguard ils contracts tranter la societad e la persuna che la represchenta èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
 
 <sup>5</sup> Las persunas che han il dretg da represchentar la societad ston suttascriver agiuntond lur suttascripziun a la firma da la societad.
 
-<sup>6</sup> …[^699]
+<sup>6</sup> …[^703]
 
 ##### VII. Revocaziun dals mainagestiun; retratga da l’autorisaziun da represchentanza
 
@@ -11732,7 +11835,7 @@ En cas da mancanzas en l’organisaziun da la societad èn applitgablas correspu
 
 #### E. Insolvenza smanatschanta, perdita da chapital e surdebitaziun
 
-###### Art. 820[^700]
+###### Art. 820[^704]
 
 Las disposiziuns dal dretg d’aczias davart l’insolvenza smanatschanta, davart la perdita da chapital, davart la surdebitaziun sco er davart la revalitaziun da bains immobigliars e da participaziuns èn applitgablas analogamain.
 
@@ -11849,7 +11952,7 @@ Per la responsabladad da las persunas che coopereschan tar la fundaziun u che s�
 
 ###### Art. 828
 
-<sup>1</sup> L’associaziun è ina colliaziun d’in dumber betg determinà da persunas u da societads commerzialas, ch’è organisada sco corporaziun e che ha l’intent principal da promover u da segirar interess economics da ses commembers cun agid d’acziuns communablas u che ha in intent d’utilitad publica.[^701]
+<sup>1</sup> L’associaziun è ina colliaziun d’in dumber betg determinà da persunas u da societads commerzialas, ch’è organisada sco corporaziun e che ha l’intent principal da promover u da segirar interess economics da ses commembers cun agid d’acziuns communablas u che ha in intent d’utilitad publica.[^705]
 
 <sup>2</sup> Associaziuns cun in chapital da basa ch’è gia fixà ordavant n’èn betg permessas.
 
@@ -11865,7 +11968,7 @@ Federaziuns da persunas da dretg public èn suttamessas al dretg da la Confedera
 
 ##### 1. En general
 
-###### Art. 830[^702]
+###### Art. 830[^706]
 
 L’associaziun vegn constituida cun in document public, en il qual ils fundaturs decleran da constituir in’associaziun e fixeschan ils statuts ed ils organs.
 
@@ -11875,7 +11978,7 @@ L’associaziun vegn constituida cun in document public, en il qual ils fundatur
 
 <sup>1</sup> Almain set commembers ston sa participar a la fundaziun d’ina associaziun.
 
-<sup>2</sup> Sch’il dumber dals societaris sa sminuescha pli tard sut quest dumber minimal, ston vegnir applitgadas correspundentamain las prescripziuns dal dretg d’aczias davart mancanzas en l’organisaziun da la societad.[^703]
+<sup>2</sup> Sch’il dumber dals societaris sa sminuescha pli tard sut quest dumber minimal, ston vegnir applitgadas correspundentamain las prescripziuns dal dretg d’aczias davart mancanzas en l’organisaziun da la societad.[^707]
 
 ##### II. Statuts
 
@@ -11885,10 +11988,10 @@ L’associaziun vegn constituida cun in document public, en il qual ils fundatur
 
 Ils statuts ston cuntegnair disposiziuns davart:
 
-- 1.[^704] la firma e la sedia da l’associaziun;
+- 1.[^708] la firma e la sedia da l’associaziun;
 - 2. l’intent da l’associaziun;
-- 3. e 4.[^705] …
-- 5.[^706] la furma da las communicaziuns da l’associaziun a ses associads.
+- 3. e 4.[^709] …
+- 5.[^710] la furma da las communicaziuns da l’associaziun a ses associads.
 
 ##### 2. Ulteriuras disposiziuns
 
@@ -11898,12 +12001,12 @@ Per esser liantas ston esser fixadas en ils statuts:
 
 - 1. prescripziuns davart la furmaziun d’in chapital d’associaziun tras participaziuns dals associads (certificats da participaziun);
 - 2. disposiziuns davart ils apports al chapital d’associaziun che na vegnan betg fatgs tras pajament (apports en natiralias), davart lur object e davart lur valur sco er davart la persuna da l’associà che fa quests apports;
-- 3.[^707] …
+- 3.[^711] …
 - 4. prescripziuns che divergeschan da las disposiziuns legalas davart la participaziun a l’associaziun e davart la perdita da la commembranza;
-- 5.[^708] disposiziuns davart la responsabladad persunala dals associads, davart lur obligaziun da far pajaments supplementars u da furnir prestaziuns en daners u en autra furma sco er davart il gener e l’autezza da las prestaziuns correspundentas;
+- 5.[^712] disposiziuns davart la responsabladad persunala dals associads, davart lur obligaziun da far pajaments supplementars u da furnir prestaziuns en daners u en autra furma sco er davart il gener e l’autezza da las prestaziuns correspundentas;
 - 6. prescripziuns che divergeschan da las disposiziuns legalas davart l’organisaziun, davart la represchentanza, davart la midada dals statuts e davart las decisiuns che ston vegnir prendidas da la radunanza generala;
 - 7. restricziuns ed extensiuns dal dretg da votar;
-- 8.[^709] disposiziuns davart la calculaziun e davart l’utilisaziun dal gudogn che resulta tras la bilantscha sco er dal surpli da liquidaziun.
+- 8.[^713] disposiziuns davart la calculaziun e davart l’utilisaziun dal gudogn che resulta tras la bilantscha sco er dal surpli da liquidaziun.
 
 ##### III. Radunanza constitutiva
 
@@ -11911,7 +12014,7 @@ Per esser liantas ston esser fixadas en ils statuts:
 
 <sup>1</sup> Ils statuts ston esser avant maun en furma scritta e ston vegnir preschentads – per il tractament e per l’approvaziun – ad ina radunanza che sto vegnir convocada dals fundaturs.
 
-<sup>2</sup> Ultra da quai han ils fundaturs da preschentar a la radunanza in rapport en scrit davart eventuals apports en natiralias; quest rapport sto vegnir tractà a la radunanza. Ils fundaturs ston confermar ch’i n’existan nagins apports en natiralias, naginas cumpensaziuns da credits e nagins avantatgs spezials, auter che quellas e quels numnads en ils mussaments.[^710]
+<sup>2</sup> Ultra da quai han ils fundaturs da preschentar a la radunanza in rapport en scrit davart eventuals apports en natiralias; quest rapport sto vegnir tractà a la radunanza. Ils fundaturs ston confermar ch’i n’existan nagins apports en natiralias, naginas cumpensaziuns da credits e nagins avantatgs spezials, auter che quellas e quels numnads en ils mussaments.[^714]
 
 <sup>3</sup> Questa radunanza nominescha er ils organs necessaris.
 
@@ -11921,17 +12024,17 @@ Per esser liantas ston esser fixadas en ils statuts:
 
 ##### 1. Associaziun
 
-###### Art. 835[^711]
+###### Art. 835[^715]
 
 L’associaziun sto vegnir inscritta en il register da commerzi da quel lieu, nua ch’ella ha sia sedia.
 
 ##### 2. ...
 
-###### Art. 836[^712]
+###### Art. 836[^716]
 
 ##### 3. Glista dals associads
 
-###### Art. 837[^713]
+###### Art. 837[^717]
 
 <sup>1</sup> L’associaziun maina ina glista, sin la quala vegnan inscrits il prenum ed il num u la firma sco er l’adressa dals associads. Ella sto manar la glista uschia, ch’igl è pussaivel d’acceder da tut temp a tala en Svizra.
 
@@ -11949,7 +12052,7 @@ L’associaziun sto vegnir inscritta en il register da commerzi da quel lieu, nu
 
 #### D. Midada dals statuts
 
-###### Art. 838a[^714]
+###### Art. 838a[^718]
 
 Il conclus da la radunanza generala u da l’administraziun davart ina midada dals statuts sto vegnir documentà publicamain e vegnir inscrit en il register da commerzi.
 
@@ -11979,7 +12082,7 @@ Il conclus da la radunanza generala u da l’administraziun davart ina midada da
 
 <sup>1</sup> Sche l’appartegnientscha a l’associaziun è colliada cun in contract d’assicuranza tar questa associaziun, vegn la commembranza acquistada, cur che l’organ cumpetent accepta la proposta d’assicuranza.
 
-<sup>2</sup> Ils contracts d’assicuranza ch’ina associaziun d’assicuranza concessiunada ha fatg cun ses commembers èn suttamess a las disposiziuns da la Lescha federala dals 2 d’avrigl 1908[^715] davart il contract d’assicuranza en la medema maniera sco ils contracts d’assicuranza ch’ella ha fatg cun terzas persunas.
+<sup>2</sup> Ils contracts d’assicuranza ch’ina associaziun d’assicuranza concessiunada ha fatg cun ses commembers èn suttamess a las disposiziuns da la Lescha federala dals 2 d’avrigl 1908[^719] davart il contract d’assicuranza en la medema maniera sco ils contracts d’assicuranza ch’ella ha fatg cun terzas persunas.
 
 ### Terz chapitel: Perdita da la commembranza
 
@@ -12111,19 +12214,19 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 
 ##### II. Dretg da controlla dals associads
 
-##### 1. Communicaziun dal rapport da gestiun<sup>[^716]</sup>
+##### 1. Communicaziun dal rapport da gestiun<sup>[^720]</sup>
 
 ###### Art. 856
 
-<sup>1</sup> Il pli tard 10 dis avant la radunanza generala u avant la votaziun per correspundenza, che decida davart l’approvaziun dal rapport da situaziun, dal quint dal concern e dal quint annual, ston quests documents vegnir deponids a la sedia da l’associaziun, per ch’ils associads possian prender invista da tals.[^717]
+<sup>1</sup> Il pli tard 10 dis avant la radunanza generala u avant la votaziun per correspundenza, che decida davart l’approvaziun dal rapport da situaziun, dal quint dal concern e dal quint annual, ston quests documents vegnir deponids a la sedia da l’associaziun, per ch’ils associads possian prender invista da tals.[^721]
 
-<sup>2</sup> Sch’ils documents n’èn betg accessibels electronicamain, po mintga associà pretender durant 1 onn suenter la radunanza generala, ch’i vegnia tramess ad el il rapport da gestiun en la furma approvada da la radunanza generala sco er il rapport da revisiun.[^718]
+<sup>2</sup> Sch’ils documents n’èn betg accessibels electronicamain, po mintga associà pretender durant 1 onn suenter la radunanza generala, ch’i vegnia tramess ad el il rapport da gestiun en la furma approvada da la radunanza generala sco er il rapport da revisiun.[^722]
 
 ##### 2. Dar infurmaziuns
 
 ###### Art. 857
 
-<sup>1</sup> Ils associads pon render attent il post da revisiun ad indicaziuns dubiusas e pretender las explicaziuns necessarias.[^719]
+<sup>1</sup> Ils associads pon render attent il post da revisiun ad indicaziuns dubiusas e pretender las explicaziuns necessarias.[^723]
 
 <sup>2</sup> L’invista dals cudeschs da fatschenta e da la correspundenza è permessa mo cun l’autorisaziun expressiva da la radunanza generala u sin fundament d’in conclus da l’administraziun e cun la cundiziun ch’il secret da fatschenta vegnia mantegnì.
 
@@ -12131,11 +12234,11 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 
 <sup>4</sup> Il dretg da controlla dals associads na dastga vegnir abolì u restrenschì ni dals statuts ni dal conclus d’in organ da l’associaziun.
 
-##### III. Eventuals dretgs dal gudogn annual<sup>[^720]</sup>
+##### III. Eventuals dretgs dal gudogn annual<sup>[^724]</sup>
 
 ##### 1. …
 
-###### Art. 858[^721]
+###### Art. 858[^725]
 
 ##### 2. Princips da la repartiziun
 
@@ -12157,7 +12260,7 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 
 <sup>3</sup> Uschenavant ch’il fond da reservas na surpassa betg la mesadad da l’ulteriura facultad da l’associaziun u – en cas ch’igl existan certificats da participaziun – la mesadad dal chapital da l’associaziun, dastga el vegnir duvrà mo per cuvrir las perditas u per mesiras ch’èn adattadas da garantir che la finamira da l’associaziun vegnia cuntanschida en temps che las fatschentas van mal.
 
-<sup>4</sup> ...[^722]
+<sup>4</sup> ...[^726]
 
 ##### 4. Gudogn annual tar associaziuns da credit
 
@@ -12175,7 +12278,7 @@ Ils dretgs ch’ils associads han en fatgs da l’associaziun, en spezial aregua
 
 <sup>1</sup> Ils statuts pon prevair en spezial er fonds per fundar e per sustegnair instituziuns da prevenziun per ils emploiads e per ils lavurants da l’interpresa sco er per ils associads.
 
-<sup>2–4</sup> ...[^723]
+<sup>2–4</sup> ...[^727]
 
 ##### 6. Autras reservas
 
@@ -12285,9 +12388,9 @@ Disposiziuns dals statuts che restrenschan la responsabladad ad in tschert temp 
 
 <sup>2</sup> Imports nunincassabels ston vegnir repartids sin ils ulteriurs associads en la medema relaziun, surplis ston vegnir restituids suenter che la glista da repartiziun è fixada definitivamain. Il regress dals associads tranter els resta resalvà.
 
-<sup>3</sup> La constataziun provisorica da las obligaziuns dals associads e la glista da repartiziun pon vegnir contestadas cun recurs tenor las prescripziuns da la Lescha federala dals 11 d’avrigl 1889[^724] davart scussiun e concurs.
+<sup>3</sup> La constataziun provisorica da las obligaziuns dals associads e la glista da repartiziun pon vegnir contestadas cun recurs tenor las prescripziuns da la Lescha federala dals 11 d’avrigl 1889[^728] davart scussiun e concurs.
 
-<sup>4</sup> La procedura vegn reglada tras in’ordinaziun dal Cussegl federal.[^725]
+<sup>4</sup> La procedura vegn reglada tras in’ordinaziun dal Cussegl federal.[^729]
 
 ##### f. Midada da las disposiziuns da responsabladad
 
@@ -12295,7 +12398,7 @@ Disposiziuns dals statuts che restrenschan la responsabladad ad in tschert temp 
 
 <sup>1</sup> Midadas da las obligaziuns da responsabladad u da las obligaziuns da far in pajament supplementar da vart dals associads sco er la reducziun u l’aboliziun dals certificats da participaziun pon mo vegnir fatgas tras ina revisiun dals statuts.
 
-<sup>2</sup> Per reducir u per abolir ils certificats da participaziun vegnan ultra da quai applitgadas las disposiziuns davart la reducziun dal chapital da la societad anonima.[^726]
+<sup>2</sup> Per reducir u per abolir ils certificats da participaziun vegnan ultra da quai applitgadas las disposiziuns davart la reducziun dal chapital da la societad anonima.[^730]
 
 <sup>3</sup> Las obligaziuns ch’èn naschidas avant la publicaziun da la revisiun dals statuts na vegnan betg pertutgadas d’ina reducziun da la responsabladad u da l’obligaziun da far in pajament supplementar.
 
@@ -12335,7 +12438,7 @@ Disposiziuns dals statuts che restrenschan la responsabladad ad in tschert temp 
 
 <sup>1</sup> Ils dretgs dals crediturs che derivan da la responsabladad persunala dals singuls associads pon vegnir fatgs valair da mintga creditur anc durant 1 onn suenter la fin da la procedura da concurs, uschenavant ch’els n’èn betg extinguids gia avant sin basa d’ina prescripziun legala.
 
-<sup>2</sup> Il regress dals associads tranter els surannescha entaifer 3 onns a partir dal mument dal pajament, per il qual il regress è vegnì fatg valair.[^727]
+<sup>2</sup> Il regress dals associads tranter els surannescha entaifer 3 onns a partir dal mument dal pajament, per il qual il regress è vegnì fatg valair.[^731]
 
 ### Tschintgavel chapitel: Organisaziun da l’associaziun
 
@@ -12352,10 +12455,10 @@ Disposiziuns dals statuts che restrenschan la responsabladad ad in tschert temp 
 Ella ha las suandantas cumpetenzas intransferiblas:
 
 - 1. fixar e midar ils statuts;
-- 2.[^728] eleger l’administraziun ed il post da revisiun;
-- 2<sup>bis</sup>.[^729] approvar il quint annual sco er eventualmain decider davart l’utilisaziun dal gudogn che resulta tras la bilantscha;
-- 3.[^730] approvar il rapport da situaziun ed il quint dal concern;
-- 3<sup>bis</sup>.[^731] decider davart la restituziun da reservas dal chapital;
+- 2.[^732] eleger l’administraziun ed il post da revisiun;
+- 2<sup>bis</sup>.[^733] approvar il quint annual sco er eventualmain decider davart l’utilisaziun dal gudogn che resulta tras la bilantscha;
+- 3.[^734] approvar il rapport da situaziun ed il quint dal concern;
+- 3<sup>bis</sup>.[^735] decider davart la restituziun da reservas dal chapital;
 - 4. distgargiar l’administraziun;
 - 5. decider davart fatschentas ch’èn resalvadas a la radunanza generala tras la lescha u tras ils statuts.
 
@@ -12371,7 +12474,7 @@ En cas ch’ina associaziun ha pli che 300 commembers u en cas che la maioritad 
 
 ###### Art. 881
 
-<sup>1</sup> La radunanza generala vegn convocada da l’administraziun u d’in auter organ che ha, tenor ils statuts, il dretg da far quai u – sche necessari – dal post da revisiun.[^732] Il dretg da la convocar han er ils liquidaturs ed ils represchentants dals crediturs d’emprests.
+<sup>1</sup> La radunanza generala vegn convocada da l’administraziun u d’in auter organ che ha, tenor ils statuts, il dretg da far quai u – sche necessari – dal post da revisiun.[^736] Il dretg da la convocar han er ils liquidaturs ed ils represchentants dals crediturs d’emprests.
 
 <sup>2</sup> La radunanza generala sto vegnir convocada, sche quai vegn pretendì d’almain in dieschavel dals associads u – en cas d’associaziuns che han main che 30 commembers – d’almain trais associads.
 
@@ -12423,7 +12526,7 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>1</sup> En cas da conclus davart la distgargia da l’administraziun n’han las persunas ch’èn sa participadas en ina moda u l’autra a la gestiun nagin dretg da votar.
 
-<sup>2</sup> ...[^733]
+<sup>2</sup> ...[^737]
 
 ##### VII. Deliberaziun
 
@@ -12433,7 +12536,7 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>1</sup> La radunanza generala prenda ses conclus e fa sias elecziuns cun la maioritad absoluta da las vuschs dadas, nun che la lescha u ch’ils statuts fixeschian insatge auter. Il medem vala per conclus che vegnan prendids sco er per elecziuns che vegnan fatgas tras ina votaziun per correspundenza.
 
-<sup>2</sup> Per dissolver l’associaziun sco er per midar ils statuts dovri ina maioritad da dus terzs da las vuschs dadas. Ils statuts pon anc engrevgiar las cundiziuns per quests conclus.[^734]
+<sup>2</sup> Per dissolver l’associaziun sco er per midar ils statuts dovri ina maioritad da dus terzs da las vuschs dadas. Ils statuts pon anc engrevgiar las cundiziuns per quests conclus.[^738]
 
 ##### 2. En cas d’in augment da las prestaziuns dals associads
 
@@ -12445,11 +12548,11 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>3</sup> L’extrada na dastga en quest cas betg vegnir fatga dependenta dal pajament d’ina summa da deliberaziun.
 
-##### VIII. Revocaziun da l’administraziun e dal post da revisiun<sup>[^735]</sup>
+##### VIII. Revocaziun da l’administraziun e dal post da revisiun<sup>[^739]</sup>
 
 ###### Art. 890
 
-<sup>1</sup> La radunanza generala ha il dretg da revocar ils commembers da l’administraziun e dal post da revisiun sco er auters autorisads e mandataris ch’ella ha elegì.[^736]
+<sup>1</sup> La radunanza generala ha il dretg da revocar ils commembers da l’administraziun e dal post da revisiun sco er auters autorisads e mandataris ch’ella ha elegì.[^740]
 
 <sup>2</sup> Sin dumonda d’almain in dieschavel dals associads po la dretgira disponer la revocaziun, sch’i èn avant maun motivs impurtants, en spezial sch’ils revocads han negligì las obligaziuns ch’èn vegnidas delegadas ad els u sch’els n’èn betg stads en cas da las ademplir. En in tal cas ha ella – sche necessari – da disponer ina nova elecziun tras ils organs cumpetents da l’associaziun e da prender las mesiras necessarias per questa fasa intermediara.
 
@@ -12483,11 +12586,11 @@ Mintga associà ha ina vusch en la radunanza generala u tar la votaziun per corr
 
 <sup>1</sup> Las associaziuns d’assicuranza concessiunadas che han passa 1000 commembers pon transferir tras ils statuts las cumpetenzas da la radunanza generala per part u dal tuttafatg a l’administraziun.
 
-<sup>2</sup> Las cumpetenzas da la radunanza generala per introducir u per extender l’obligaziun da far in pajament supplementar, per dissolver, per fusiunar, per sparter l’associaziun e per midar la furma giuridica da l’associaziun èn intransferiblas.[^737]
+<sup>2</sup> Las cumpetenzas da la radunanza generala per introducir u per extender l’obligaziun da far in pajament supplementar, per dissolver, per fusiunar, per sparter l’associaziun e per midar la furma giuridica da l’associaziun èn intransferiblas.[^741]
 
 ##### XII. Lieu da radunanza ed utilisaziun da meds electronics
 
-###### Art. 893a[^738]
+###### Art. 893a[^742]
 
 Las prescripziuns dal dretg d’aczias davart il lieu da radunanza e davart l’utilisaziun da meds electronics per preparar e per salvar la radunanza generala èn applitgablas analogamain.
 
@@ -12505,7 +12608,7 @@ Las prescripziuns dal dretg d’aczias davart il lieu da radunanza e davart l’
 
 ##### 2. ...
 
-###### Art. 895[^739]
+###### Art. 895[^743]
 
 ##### II. Perioda d’uffizi
 
@@ -12525,11 +12628,11 @@ Ils statuts pon surdar ina part da las obligaziuns e da las cumpetenzas da l’a
 
 ##### 1. En general
 
-###### Art. 898[^740]
+###### Art. 898[^744]
 
 <sup>1</sup> Ils statuts pon autorisar la radunanza generala u l’administraziun da surdar la gestiun u singuls secturs da la gestiun e la represchentanza ad ina u a pliras persunas, manaders da fatschenta u directurs che na ston betg esser commembers da l’associaziun.
 
-<sup>2</sup> L’associaziun sto pudair vegnir represchentada d’ina persuna che ha ses domicil en Svizra. Questa persuna sto appartegnair a l’administraziun ubain esser gestiunaria u directura. Questa persuna sto avair access a la glista tenor l’artitgel 837.[^741]
+<sup>2</sup> L’associaziun sto pudair vegnir represchentada d’ina persuna che ha ses domicil en Svizra. Questa persuna sto appartegnair a l’administraziun ubain esser gestiunaria u directura. Questa persuna sto avair access a la glista tenor l’artitgel 837.[^745]
 
 ##### 2. Dimensiun e restricziun
 
@@ -12543,11 +12646,11 @@ Ils statuts pon surdar ina part da las obligaziuns e da las cumpetenzas da l’a
 
 ##### 3. Contracts tranter l’associaziun e ses represchentant
 
-###### Art. 899a[^742]
+###### Art. 899a[^746]
 
 Sche l’associaziun fa in contract e sch’ella vegn represchentada en questa fatschenta da quella persuna, cun la quala ella fa il contract, sto il contract vegnir fatg en scrit. Questa necessitad na vala betg per contracts da las fatschentas currentas, tar las qualas la prestaziun da l’associaziun na surpassa betg la valur da 1000 francs.
 
-##### 4. Suttascripziun<sup>[^743]</sup>
+##### 4. Suttascripziun<sup>[^747]</sup>
 
 ###### Art. 900
 
@@ -12555,7 +12658,7 @@ Las persunas che han il dretg da represchentar l’associaziun ston suttascriver
 
 ##### 5. …
 
-###### Art. 901[^744]
+###### Art. 901[^748]
 
 ##### V. Obligaziuns
 
@@ -12578,17 +12681,17 @@ L’administraziun è responsabla:
 
 - 1. per manar ses protocols, ils protocols da la radunanza generala, ils cudeschs da fatschenta necessaris sco er la glista dals associads;
 - 2. per rediger il rapport da gestiun tenor las prescripziuns legalas e per al suttametter a l’examinaziun dal post da revisiun; e
-- 3. per annunziar las entradas e las extradas dals associads a l’uffizi dal register da commerzi.[^745]
+- 3. per annunziar las entradas e las extradas dals associads a l’uffizi dal register da commerzi.[^749]
 
 ##### 2. Restituziun da prestaziuns
 
-###### Art. 902a[^746]
+###### Art. 902a[^750]
 
 Per la restituziun da prestaziuns èn applitgablas analogamain las prescripziuns dal dretg d’aczias.
 
 ##### 3. Insolvenza smanatschanta, perdita da chapital e surdebitaziun
 
-###### Art. 903[^747]
+###### Art. 903[^751]
 
 <sup>1</sup> Las disposiziuns dal dretg d’aczias davart l’insolvenza smanatschanta, davart la surdebitaziun sco er davart la revalitaziun da bains immobigliars e da participaziuns èn applitgablas analogamain.
 
@@ -12618,7 +12721,7 @@ Per la restituziun da prestaziuns èn applitgablas analogamain las prescripziuns
 
 ##### I. En general
 
-###### Art. 906[^748]
+###### Art. 906[^752]
 
 <sup>1</sup> Per il post da revisiun èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
 
@@ -12632,17 +12735,17 @@ Ina revisiun ordinaria dal quint annual tras in post da revisiun pon pretender:
 
 ##### II. Controlla dal register d’associads
 
-###### Art. 907[^749]
+###### Art. 907[^753]
 
-En cas d’associads che han ina responsabladad persunala u in’obligaziun da far in pajament supplementar sto il post da revisiun controllar, sch’il register d’associads[^750] vegn manà en moda correcta. Sche l’associaziun n’ha nagin post da revisiun, sto l’administraziun laschar controllar il register d’associads[^751] tras in revisur admess.
+En cas d’associads che han ina responsabladad persunala u in’obligaziun da far in pajament supplementar sto il post da revisiun controllar, sch’il register d’associads[^754] vegn manà en moda correcta. Sche l’associaziun n’ha nagin post da revisiun, sto l’administraziun laschar controllar il register d’associads[^755] tras in revisur admess.
 
 #### D. Mancanzas en l’organisaziun
 
-###### Art. 908[^752]
+###### Art. 908[^756]
 
 En cas da mancanzas en l’organisaziun da l’associaziun èn applitgablas correspundentamain las prescripziuns dal dretg d’aczias.
 
-###### Art. 909 e 910[^753]
+###### Art. 909 e 910[^757]
 
 ### Sisavel chapitel: Dissoluziun da l’associaziun
 
@@ -12659,7 +12762,7 @@ L’associaziun vegn dissolvida:
 
 #### B. Inscripziun en il register da commerzi
 
-###### Art. 912[^754]
+###### Art. 912[^758]
 
 <sup>1</sup> La dissoluziun d’ina associaziun sto vegnir inscritta en il register da commerzi.
 
@@ -12683,7 +12786,7 @@ L’associaziun vegn dissolvida:
 
 #### D. ...
 
-###### Art. 914[^755]
+###### Art. 914[^759]
 
 #### E. Surpigliada tras ina corporaziun dal dretg public
 
@@ -12699,7 +12802,7 @@ L’associaziun vegn dissolvida:
 
 #### A. Responsabladad vers l’associaziun
 
-###### Art. 916[^756]
+###### Art. 916[^760]
 
 Tut las persunas ch’èn incumbensadas cun l’administraziun, cun la gestiun, cun la revisiun u cun la liquidaziun èn responsablas per il donn ch’ellas chaschunan a l’associaziun cun violar intenziunadamain u per negligientscha lur obligaziuns.
 
@@ -12721,9 +12824,9 @@ Tut las persunas ch’èn incumbensadas cun l’administraziun, cun la gestiun, 
 
 #### D. Surannaziun
 
-###### Art. 919[^757]
+###### Art. 919[^761]
 
-<sup>1</sup> Il dretg sin indemnisaziun cunter las persunas responsablas tenor las disposiziuns qua survart surannescha suenter 5 onns a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun, en mintga cas dentant suenter 10 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà.[^758]
+<sup>1</sup> Il dretg sin indemnisaziun cunter las persunas responsablas tenor las disposiziuns qua survart surannescha suenter 5 onns a partir dal di che la persuna donnegiada è vegnida a savair dal donn e da la persuna che sto pajar l’indemnisaziun, en mintga cas dentant suenter 10 onns quintà a partir dal di ch’il cumportament donnegiant ha gì lieu u è vegnì terminà.[^762]
 
 <sup>2</sup> Sche la persuna responsabla ha commess in malfatg tras ses cumportament donnegiant, surannescha il dretg d’indemnisaziun il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.
 
@@ -12777,15 +12880,15 @@ Per ils commembers da l’associaziun participanta na dastga la participaziun ad
 
 ###### Art. 926
 
-<sup>1</sup> En cas d’associaziuns, vi da las qualas corporaziuns dal dretg public, sco la Confederaziun, il chantun, il district u la vischnanca, han in interess public, pon ils statuts da las associaziuns conceder a la corporaziun il dretg da delegar represchentants en l’administraziun u en il post da revisiun.[^759]
+<sup>1</sup> En cas d’associaziuns, vi da las qualas corporaziuns dal dretg public, sco la Confederaziun, il chantun, il district u la vischnanca, han in interess public, pon ils statuts da las associaziuns conceder a la corporaziun il dretg da delegar represchentants en l’administraziun u en il post da revisiun.[^763]
 
 <sup>2</sup> Ils commembers che vegnan delegads d’ina corporaziun dal dretg public han ils medems dretgs e las medemas obligaziuns sco quels che vegnan elegids da l’associaziun.
 
-<sup>3</sup> Il dretg da revocar ils commembers da l’administraziun e dal post da revisiun ch’èn vegnids delegads da la corporaziun dal dretg public ha mo la corporaziun sezza.[^760] Quella stat buna per quests commembers vers l’associaziun, vers ils associads e vers ils crediturs, cun resalva dal regress tenor il dretg da la Confederaziun e dals chantuns.
+<sup>3</sup> Il dretg da revocar ils commembers da l’administraziun e dal post da revisiun ch’èn vegnids delegads da la corporaziun dal dretg public ha mo la corporaziun sezza.[^764] Quella stat buna per quests commembers vers l’associaziun, vers ils associads e vers ils crediturs, cun resalva dal regress tenor il dretg da la Confederaziun e dals chantuns.
 
-# Quarta partiziun:[^761] Il register da commerzi, las firmas commerzialas e la contabilitad commerziala
+# Quarta partiziun:[^765] Il register da commerzi, las firmas commerzialas e la contabilitad commerziala
 
-## Trentavel titel:[^762] Il register da commerzi
+## Trentavel titel:[^766] Il register da commerzi
 
 ### A. Noziun ed intent
 
@@ -12830,21 +12933,27 @@ Unitads giuridicas en il senn da questa lescha èn:
 
 <sup>2</sup> Uschenavant che la lescha na prevesa nagut auter, communitgeschan las dretgiras e las autoritads administrativas da la Confederaziun e dals chantuns als uffizis dal register da commerzi ils fatgs che ston vegnir inscrits, midads u stizzads en il register da commerzi.
 
+<sup>2bis</sup> L’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi procura, che la banca da datas centrala da las persunas na cuntegnia naginas inscripziuns ch’èn incumpatiblas cun il scumond d’activitad tenor l’artitgel 67 dal Cudesch penal[^767], tenor l’artitgel 50 da la Lescha penala militara dals 13 da zercladur 1927[^768] u tenor l’artitgel 16*a* alinea 1 dal Dretg penal per giuvenils dals 20 da zercladur 2003[^769]. Ella controllescha en spezial, sch’ils scumonds d’activitad annunziads tenor l’artitgel 64*a* da la Lescha dals 17 da zercladur 2016[^770] davart il register penal èn cumpatibels cun las funcziuns inscrittas en la banca da datas centrala da las persunas.[^771]
+
+<sup>2ter</sup> Sch’ella constatescha ina incumpatibilitad, infurmescha ella l’uffizi chantunal dal register da commerzi cumpetent.[^772]
+
+<sup>2quater</sup> L’uffizi chantunal dal register da commerzi supplitgescha l’unitad giuridica da prender las mesiras necessarias.[^773]
+
 <sup>3</sup> Per las infurmaziuns e per las communicaziuns na vegnan incassadas naginas taxas.
 
 ### C. Bancas da datas centralas
 
 ###### Art. 928b
 
-<sup>1</sup> L’autoritad da surveglianza suprema da la Confederaziun maina las bancas da datas centralas davart las unitads giuridicas e davart las persunas ch’èn inscrittas en ils registers chantunals. Las bancas da datas centralas servan a colliar las datas sco er a differenziar ed a chattar las unitads giuridicas e las persunas inscrittas.
+<sup>1</sup> L’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi maina las bancas da datas centralas davart las unitads giuridicas e davart las persunas ch’èn inscrittas en ils registers chantunals.[^774] Las bancas da datas centralas servan a colliar las datas sco er a differenziar ed a chattar las unitads giuridicas e las persunas inscrittas.
 
-<sup>2</sup> La registraziun da las datas en la banca da datas centrala da las unitads giuridicas è chaussa da l’autoritad da surveglianza suprema da la Confederaziun. Quella renda accessiblas las datas publicas da las unitads giuridicas per consultaziuns singulas gratuitas en l’internet.
+<sup>2</sup> La registraziun da las datas en la banca da datas centrala da las unitads giuridicas è chaussa da l’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi.[^775] Quella renda accessiblas las datas publicas da las unitads giuridicas per consultaziuns singulas gratuitas en l’internet.
 
-<sup>3</sup> La registraziun da las datas en la banca da datas centrala da las persunas è chaussa dals uffizis dal register da commerzi.
+<sup>3</sup> La registraziun da las datas en la banca da datas centrala da las persunas è chaussa dals uffizis dal register da commerzi. L’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi procura, che las datas da las persunas natiralas sajan accessiblas gratuitamain en l’internet per consultaziuns singulas.[^776]
 
 <sup>4</sup> La Confederaziun è responsabla per la segirezza dals sistems d’infurmaziun e per la legalitad da l’elavuraziun da las datas.
 
-### D. Numer da la AVS<sup>[^763]</sup> e numer persunal
+### D. Numer da la AVS<sup>[^777]</sup> e numer persunal
 
 ###### Art. 928c
 
@@ -12870,7 +12979,7 @@ Unitads giuridicas en il senn da questa lescha èn:
 
 ###### Art. 930
 
-Las unitads giuridicas inscrittas en il register da commerzi survegnan in numer d’identificaziun d’interpresas tenor la Lescha federala dals 18 da zercladur 2010[^764] davart il numer d’identificaziun da las interpresas.
+Las unitads giuridicas inscrittas en il register da commerzi survegnan in numer d’identificaziun d’interpresas tenor la Lescha federala dals 18 da zercladur 2010[^778] davart il numer d’identificaziun da las interpresas.
 
 #### III. Inscripziun obligatorica ed inscripziun facultativa
 
@@ -12908,7 +13017,7 @@ Las unitads giuridicas inscrittas en il register da commerzi survegnan in numer 
 
 <sup>1</sup> Sch’ina unitad giuridica n’ha pli ni activitads commerzialas ni activas utilisablas, stizza l’uffizi dal register da commerzi questa unitad giuridica or dal register da commerzi.
 
-<sup>2</sup> Per quest intent supplitgescha l’uffizi dal register da commerzi l’unitad giuridica da communitgar in interess vi dal mantegniment da l’inscripziun. Sche questa supplica n’ha nagin success, fa el ina publicaziun en il Fegl uffizial svizzer da commerzi, supplitgond ulteriuras persunas pertutgadas da communitgar in interess. Sch’er questa supplica n’ha nagin success, vegn stizzada l’unitad giuridica.[^765]
+<sup>2</sup> Per quest intent supplitgescha l’uffizi dal register da commerzi l’unitad giuridica da communitgar in interess vi dal mantegniment da l’inscripziun. Sche questa supplica n’ha nagin success, fa el ina publicaziun en il Fegl uffizial svizzer da commerzi, supplitgond ulteriuras persunas pertutgadas da communitgar in interess. Sch’er questa supplica n’ha nagin success, vegn stizzada l’unitad giuridica.[^779]
 
 <sup>3</sup> Sche ulteriuras persunas pertutgadas fan valair in interess vi dal mantegniment da l’inscripziun, surdat l’uffizi dal register da commerzi la chaussa a la dretgira per la decisiun.
 
@@ -12916,7 +13025,7 @@ Las unitads giuridicas inscrittas en il register da commerzi survegnan in numer 
 
 ###### Art. 934a
 
-<sup>1</sup> Sch’ina interpresa singula n’ha nagin domicil legal pli, la stizza l’uffizi dal register da commerzi or dal register da commerzi, suenter ch’el ha publitgà senza success ina supplica en il Fegl uffizial svizzer.[^766]
+<sup>1</sup> Sch’ina interpresa singula n’ha nagin domicil legal pli, la stizza l’uffizi dal register da commerzi or dal register da commerzi, suenter ch’el ha publitgà senza success ina supplica en il Fegl uffizial svizzer.[^780]
 
 <sup>2</sup> Sch’ina filiala cun sedia principala en Svizra n’ha pli nagin domicil legal, la stizza l’uffizi dal register da commerzi or dal register da commerzi, suenter ch’el ha suttamess senza success ina supplica a la sedia principala.
 
@@ -12993,7 +13102,7 @@ Las autoritads dal register da commerzi examineschan, sche las premissas giuridi
 
 <sup>2</sup> Sche la mancanza na vegn betg eliminada entaifer il termin fixà, surdat el la chaussa a la dretgira. Quella prenda las mesiras necessarias.
 
-<sup>3</sup> En cas da fundaziuns e d’unitads giuridicas ch’èn suttamessas a la surveglianza tenor la Lescha dals 23 da zercladur 2006[^767] davart las investiziuns collectivas, vegn la chaussa surdada a l’autoritad da surveglianza.
+<sup>3</sup> En cas da fundaziuns e d’unitads giuridicas ch’èn suttamessas a la surveglianza tenor la Lescha dals 23 da zercladur 2006[^781] davart las investiziuns collectivas, vegn la chaussa surdada a l’autoritad da surveglianza.
 
 ### H. Multas disciplinaras
 
@@ -13028,7 +13137,7 @@ Il Cussegl federal regla l’incassament da las taxas en il cas singul, en spezi
 
 <sup>2</sup> Mintga chantun designescha ina dretgira superiura sco instanza da recurs.
 
-<sup>3</sup> Las dretgiras chantunalas annunzian immediatamain lur decisiuns a l’uffizi dal register da commerzi e las communitgeschan a l’autoritad da surveglianza suprema da la Confederaziun.
+<sup>3</sup> Las dretgiras chantunalas annunzian immediatamain lur decisiuns a l’uffizi dal register da commerzi e las communitgeschan a l’autoritad da surveglianza suprema da la Confederaziun per il register da commerzi.[^782]
 
 ### K. Ordinaziun
 
@@ -13062,13 +13171,13 @@ Il Cussegl federal decretescha prescripziuns davart:
 
 #### II. Interpresas singulas
 
-##### 1. Cuntegn principal<sup>[^768]</sup>
+##### 1. Cuntegn principal<sup>[^783]</sup>
 
 ###### Art. 945
 
 <sup>1</sup> Tgi che maina ina fatschenta sco possessur sulet, sto furmar il cuntegn essenzial da sia firma or dal num da famiglia cun u senza il prenum.
 
-<sup>2</sup> Sche la firma cuntegna ulteriurs nums da famiglia, stoi resortir, tgenin ch’è il num da famiglia dal possessur.[^769]
+<sup>2</sup> Sche la firma cuntegna ulteriurs nums da famiglia, stoi resortir, tgenin ch’è il num da famiglia dal possessur.[^784]
 
 <sup>3</sup> I n’è betg permess d’agiuntar a la firma insatge che fa presumar l’existenza d’ina societad.
 
@@ -13076,21 +13185,21 @@ Il Cussegl federal decretescha prescripziuns davart:
 
 ###### Art. 946
 
-<sup>1</sup> Ina firma singula[^770] ch’è inscritta en il register da commerzi na dastga betg vegnir duvrada en il medem lieu d’in auter possessur da fatschenta, e quai er betg, sche quel ha il medem prenum e num da famiglia, sut il qual la firma pli veglia è vegnida inscritta.
+<sup>1</sup> Ina firma singula[^785] ch’è inscritta en il register da commerzi na dastga betg vegnir duvrada en il medem lieu d’in auter possessur da fatschenta, e quai er betg, sche quel ha il medem prenum e num da famiglia, sut il qual la firma pli veglia è vegnida inscritta.
 
 <sup>2</sup> Il nov possessur da fatschenta ha en quest cas d’agiuntar a ses num en la firma in attribut che differenziescha quella cleramain da la firma pli veglia.
 
-<sup>3</sup> Vers ina firma singula[^771] ch’è inscritta en in auter lieu restan resalvads ils dretgs davart la concurrenza illoiala.
+<sup>3</sup> Vers ina firma singula[^786] ch’è inscritta en in auter lieu restan resalvads ils dretgs davart la concurrenza illoiala.
 
-###### Art. 947 e 948[^772]
+###### Art. 947 e 948[^787]
 
-###### Art. 949[^773]
+###### Art. 949[^788]
 
 #### III. Firmas societaras
 
 ##### 1. Furmaziun da la firma
 
-###### Art. 950[^774]
+###### Art. 950[^789]
 
 <sup>1</sup> Societads commerzialas ed associaziuns pon eleger libramain lur firma, cun la cundiziun ch’ellas observian ils princips generals davart la furmaziun d’ina firma. En la firma sto vegnir inditgada la furma giuridica.
 
@@ -13098,7 +13207,7 @@ Il Cussegl federal decretescha prescripziuns davart:
 
 ##### 2. Exclusivitad da la firma inscritta
 
-###### Art. 951[^775]
+###### Art. 951[^790]
 
 La firma d’ina societad commerziala u d’ina associaziun sto sa distinguer cleramain da tut las firmas da societads commerzialas u d’associaziuns ch’èn gia inscrittas en Svizra.
 
@@ -13112,7 +13221,7 @@ La firma d’ina societad commerziala u d’ina associaziun sto sa distinguer cl
 
 #### V. ...
 
-###### Art. 953[^776]
+###### Art. 953[^791]
 
 #### VI. Midada dal num
 
@@ -13122,25 +13231,25 @@ La firma vertenta po vegnir mantegnida, sch’il num dal possessur da la fatsche
 
 ### B. Obligaziun da duvrar la firma ed il num
 
-###### Art. 954a[^777]
+###### Art. 954a[^792]
 
 <sup>1</sup> En la correspundenza, sin ils formulars d’empustaziun e sin ils quints sco er en publicaziuns sto vegnir inditgada la firma ch’è inscritta en il register da commerzi u il num ch’è inscrit en il register da commerzi, e quai cumplettamain e senza midadas.
 
 <sup>2</sup> Supplementarmain pon vegnir duvrads designaziuns curtas, logos, designaziuns da fatschenta, ensainas ed indicaziuns sumegliantas.
 
-### C. Surveglianza<sup>[^778]</sup>
+### C. Surveglianza<sup>[^793]</sup>
 
 ###### Art. 955
 
-L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils participads d’observar las disposiziuns davart la furmaziun d’ina firma.**<br>**
+L’administratur dal register da commerzi è obligà d’uffizi d’intimar ils participads d’observar las disposiziuns davart la furmaziun d’ina firma.
 
 ### D. Resalva d’autras prescripziuns federalas
 
-###### Art. 955a<sup>[^779]</sup>
+###### Art. 955a<sup>[^794]</sup>
 
 Tras l’inscripziun d’ina firma na vegn la persuna autorisada betg deliberada d’observar autras prescripziuns federalas, particularmain talas davart la protecziun cunter engions en las relaziuns commerzialas.
 
-### E. Protecziun da la firma<sup>[^780]</sup>
+### E. Protecziun da la firma<sup>[^795]</sup>
 
 ###### Art. 956
 
@@ -13148,7 +13257,7 @@ Tras l’inscripziun d’ina firma na vegn la persuna autorisada betg deliberada
 
 <sup>2</sup> Tgi che vegn pregiuditgà tras l’utilisaziun nunautorisada d’ina firma, po dumandar dal derschader da metter ina fin a quest abus; en cas da culpa po el purtar plant per pretender ina indemnisaziun.
 
-## Trentadusavel titel:[^781] Contabilitad commerziala, rendaquint, ulteriuras obligaziuns da transparenza e da diligenza[^782]
+## Trentadusavel titel:[^796] Contabilitad commerziala, rendaquint, ulteriuras obligaziuns da transparenza e da diligenza[^797]
 
 ### Emprim chapitel: Disposiziuns generalas
 
@@ -13169,7 +13278,7 @@ Obligadas da far ina contabilitad mo davart las entradas e las expensas sco er d
 
 - 1. interpresas singulas e societads da persunas cun in retgav da la svieuta da main che 500 000 francs durant l’ultim onn da gestiun;
 - 2. uniuns e fundaziuns che n’èn betg obligadas da laschar s’inscriver en il register da commerzi;
-- 3. fundaziuns ch’èn deliberadas da l’obligaziun da designar in post da revisiun tenor l’artitgel 83*b* alinea 2 CCS[^783].
+- 3. fundaziuns ch’èn deliberadas da l’obligaziun da designar in post da revisiun tenor l’artitgel 83*b* alinea 2 CCS[^798].
 
 <sup>3</sup> Per las interpresas tenor l’alinea 2 valan ils princips da la contabilitad regulara confurm al senn.
 
@@ -13227,7 +13336,7 @@ Ella observa ils princips da la contabilitad regulara. En spezial ston vegnir re
 
 <sup>2</sup> Sch’ils retgavs nets da las furniziuns e da las prestaziuns u sch’ils retgavs finanzials na surpassan betg 100 000 francs, pon ins desister da la cunfinaziun temporala e far empè da quai ina contabilitad da las expensas e da las entradas.
 
-<sup>3</sup> Sch’il rendaquint na vegn betg preschentà en francs, è la media annuala dal curs decisiva per fixar la valur tenor l’alinea 2.[^784]
+<sup>3</sup> Sch’il rendaquint na vegn betg preschentà en francs, è la media annuala dal curs decisiva per fixar la valur tenor l’alinea 2.[^799]
 
 ##### III. Princips dal rendaquint regular
 
@@ -13261,7 +13370,7 @@ Per il rendaquint èn decisivs en spezial ils suandants princips:
 
 <sup>4</sup> Il rendaquint vegn fatg en ina da las linguas naziunalas u en englais.
 
-#### D. Publicaziun ed invista<sup>[^785]</sup>
+#### D. Publicaziun ed invista<sup>[^800]</sup>
 
 ###### Art. 958e
 
@@ -13274,7 +13383,7 @@ Suenter che l’organ cumpetent ha approvà il quint annual ed il quint dal conc
 
 <sup>2</sup> Las ulteriuras interpresas ston dar als crediturs che cumprovan in interess degn da vegnir protegì, il dretg da prender invista dal rapport da gestiun e dals rapports da revisiun. En cas da dispita decida il derschader.
 
-<sup>3</sup> Sche l’interpresa fa diever d’ina pussaivladad da renunzia tenor l’artitgel 961*d* alinea 1, 962 alinea 3 u 963*a* alinea 1 cifra 2, sa drizzan la publicaziun e l’invista tenor las prescripziuns per l’agen quint annual.[^786]
+<sup>3</sup> Sche l’interpresa fa diever d’ina pussaivladad da renunzia tenor l’artitgel 961*d* alinea 1, 962 alinea 3 u 963*a* alinea 1 cifra 2, sa drizzan la publicaziun e l’invista tenor las prescripziuns per l’agen quint annual.[^801]
 
 #### E. Manar e conservar ils cudeschs da fatschenta
 
@@ -13288,7 +13397,7 @@ Suenter che l’organ cumpetent ha approvà il quint annual ed il quint dal conc
 
 <sup>4</sup> Il Cussegl federal decretescha las prescripziuns davart ils cudeschs da fatschenta ch’èn da manar, davart ils princips per manar e conservar tals sco er davart ils purtaders d’infurmaziuns che dastgan vegnir utilisads.
 
-### Segund chapitel: Quint annual e clusiun intermediara[^787]
+### Segund chapitel: Quint annual e clusiun intermediara[^802]
 
 #### A. Bilantscha
 
@@ -13353,10 +13462,10 @@ Tar las passivas ston vegnir preschentadas separadamain – tut tenor la data ch
   - a. chapital da basa, chapital da la societad u chapital da la fundaziun, eventualmain zavrà tenor categorias da participaziun,
   - b. reserva legala dal chapital,
   - c. reserva legala dal gudogn,
-  - d.[^788] reservas facultativas dal gudogn,
-  - e.[^789] atgnas quotas dal chapital sco posts negativs,
-  - f.[^790] il transport dal gudogn u da la perdita sco post negativ,
-  - g.[^791] il gudogn annual u la perdita annuala sco post negativ.
+  - d.[^803] reservas facultativas dal gudogn,
+  - e.[^804] atgnas quotas dal chapital sco posts negativs,
+  - f.[^805] il transport dal gudogn u da la perdita sco post negativ,
+  - g.[^806] il gudogn annual u la perdita annuala sco post negativ.
 
 <sup>3</sup> Ulteriuras posiziuns ston vegnir preschentadas separadamain en la bilantscha u en l’agiunta, sche quai è impurtant per che terzas persunas possian giuditgar la situaziun da la facultad u da la finanziaziun u sche quai è usità en il sectur d’activitad da l’interpresa.
 
@@ -13421,7 +13530,7 @@ L’agiunta sto plinavant cuntegnair las suandantas indicaziuns, sche quellas na
 - 1. la firma u il num sco er la furma giuridica e la sedia da l’interpresa;
 - 2. ina decleraziun ch’il dumber da plazzas a temp cumplain na surpassia betg 10, 50 respectivamain 250 en la media annuala;
 - 3. la firma, la furma giuridica e la sedia da las interpresas, vi da las qualas l’interpresa è participada en moda directa u en moda indirecta relevanta, inditgond la quota da chapital e la quota dals dretgs da votar;
-- 4.[^792] il dumber d’atgnas quotas che vegnan tegnidas da l’interpresa sezza u da las interpresas ch’ella controllescha (art. 963);
+- 4.[^807] il dumber d’atgnas quotas che vegnan tegnidas da l’interpresa sezza u da las interpresas ch’ella controllescha (art. 963);
 - 5. l’acquist e l’alienaziun d’atgnas quotas e las cundiziuns, sut las qualas ellas èn vegnidas acquistadas u alienadas;
 - 6. l’import restant dals debits or da fatschentas da leasing sumegliantas al contract da cumpra ed or d’autras fatschentas da leasing, sche quellas na fineschan betg entaifer 12 mais a partir dal di da referenza da la bilantscha u na pon betg vegnir disditgas entaifer quest termin;
 - 7. ils debits envers instituziuns da prevenziun;
@@ -13431,8 +13540,8 @@ L’agiunta sto plinavant cuntegnair las suandantas indicaziuns, sche quellas na
 - 11. il dumber e la valur da dretgs da participaziun u d’opziuns sin tals dretgs per tut ils organs directivs ed administrativs sco er per ils collavuraturs;
 - 12. explicaziuns davart posiziuns extraordinarias u unicas dal quint economic u davart posiziuns che sa refereschan ad autras periodas;
 - 13. eveniments impurtants suenter il di da referenza da la bilantscha;
-- 14.[^793] en cas d’ina demissiun anticipada u d’ina revocaziun dal post da revisiun: ils motivs da questa demissiun u revocaziun;
-- 15.[^794] tut ils augments e tut las reducziuns dal chapital ch’il cussegl d’administraziun ha fatg entaifer la marscha da chapital.
+- 14.[^808] en cas d’ina demissiun anticipada u d’ina revocaziun dal post da revisiun: ils motivs da questa demissiun u revocaziun;
+- 15.[^809] tut ils augments e tut las reducziuns dal chapital ch’il cussegl d’administraziun ha fatg entaifer la marscha da chapital.
 
 <sup>3</sup> Las interpresas singulas e las societads da persunas pon desister da rediger l’agiunta, sch’ellas n’èn betg obligadas da far il rendaquint tenor las prescripziuns per interpresas pli grondas. Sche las prescripziuns davart la structura minimala da la bilantscha e dal quint economic pretendan indicaziuns supplementaras, ma sch’i vegn desistì da rediger in’agiunta, ston questas indicaziuns vegnir fatgas directamain en la bilantscha u en il quint economic.
 
@@ -13511,7 +13620,7 @@ Retenziuns dastgan plinavant vegnir fatgas en spezial per:
 
 #### E. Clusiun intermediara
 
-###### Art. 960f[^795]
+###### Art. 960f[^810]
 
 <sup>1</sup> Ina clusiun intermediara vegn fatga tenor las prescripziuns per il quint annual e cuntegna ina bilantscha, in quint economic ed in’agiunta. Las prescripziuns per interpresas pli grondas e per concerns restan resalvadas.
 
@@ -13571,7 +13680,7 @@ Il rapport da situaziun sto infurmar en spezial davart:
 
 <sup>3</sup> Il rapport da situaziun na dastga betg star en cuntradicziun cun la preschentaziun da la situaziun economica en il quint annual.
 
-#### E. Facilitaziuns<sup>[^796]</sup>
+#### E. Facilitaziuns<sup>[^811]</sup>
 
 ###### Art. 961d
 
@@ -13580,7 +13689,7 @@ Il rapport da situaziun sto infurmar en spezial davart:
 Da las indicaziuns supplementaras en l’agiunta dal quint annual, dal quint da la circulaziun dals daners sco er dal rapport da situaziun poi vegnir desistì, sche:
 
 - 1. l’interpresa fa ina clusiun u in quint dal concern tenor in standard da rendaquint renconuschì; u
-- 2. ina persuna giuridica, che controllescha l’interpresa, fa in quint dal concern tenor in standard da rendaquint renconuschì.[^797]
+- 2. ina persuna giuridica, che controllescha l’interpresa, fa in quint dal concern tenor in standard da rendaquint renconuschì.[^812]
 
 <sup>2</sup>
 
@@ -13671,11 +13780,11 @@ Ina persuna giuridica è deliberada da l’obligaziun da far in quint dal concer
 In quint dal concern sto tuttina vegnir fatg, sche:
 
 - 1. quai è necessari per giuditgar en moda uschè fidabla sco pussaivel la situaziun economica;
-- 2.[^798] quai vegn pretendì da societaris che represchentan almain 20 pertschient dal chapital da basa, u da 10 pertschient dals associads u da 20 pertschient dals commembers da l’uniun;
+- 2.[^813] quai vegn pretendì da societaris che represchentan almain 20 pertschient dal chapital da basa, u da 10 pertschient dals associads u da 20 pertschient dals commembers da l’uniun;
 - 3. quai vegn pretendì d’in societari u d’in commember da l’uniun ch’è suttamess ad ina responsabladad persunala u ad in’obligaziun da far pajaments supplementars; u
 - 4. quai vegn pretendì da l’autoritad da surveglianza da la fundaziun.
 
-<sup>3</sup> Sch’il rendaquint na vegn betg preschentà en francs, vegnan las valurs tenor l’alinea 1 cifra 1 fixadas sco suonda: per la summa da bilantscha sin basa dal curs da stgomi dal di da referenza da la bilantscha e per il retgav da la svieuta sin basa da la media annuala dal curs.[^799]
+<sup>3</sup> Sch’il rendaquint na vegn betg preschentà en francs, vegnan las valurs tenor l’alinea 1 cifra 1 fixadas sco suonda: per la summa da bilantscha sin basa dal curs da stgomi dal di da referenza da la bilantscha e per il retgav da la svieuta sin basa da la media annuala dal curs.[^814]
 
 #### C. Standards da rendaquint renconuschids
 
@@ -13701,9 +13810,9 @@ In quint dal concern sto tuttina vegnir fatg tenor in standard da rendaquint ren
 - 2. quai vegn pretendì d’in societari u d’in commember da l’uniun ch’è suttamess ad ina responsabladad persunala u ad in’obligaziun da far pajaments supplementars; u
 - 3. quai vegn pretendì da l’autoritad da surveglianza da la fundaziun.
 
-###### Art. 964[^800]
+###### Art. 964[^815]
 
-### Sisavel chapitel:[^801] Transparenza davart dumondas betg finanzialas
+### Sisavel chapitel:[^816] Transparenza davart dumondas betg finanzialas
 
 #### A. Princip
 
@@ -13713,7 +13822,7 @@ In quint dal concern sto tuttina vegnir fatg tenor in standard da rendaquint ren
 
 Las interpresas suttamettan mintga onn in rapport davart las dumondas betg finanzialas, sch’ellas:
 
-- 1. èn societads d’interess public en il senn da l’artitgel 2 litera c da la Lescha dals 16 da december 2005[^802] davart la surveglianza da la revisiun;
+- 1. èn societads d’interess public en il senn da l’artitgel 2 litera c da la Lescha dals 16 da december 2005[^817] davart la surveglianza da la revisiun;
 - 2. han durant dus onns da gestiun consecutivs – ensemen cun las interpresas svizras u estras ch’ellas controlleschan – almain 500 plazzas a temp cumplain en la media annuala; e
 - 3.
   surpassan durant dus onns da gestiun consecutivs – ensemen cun las interpresas svizras u estras ch’ellas controlleschan – almain ina da las suandantas grondezzas:
@@ -13769,7 +13878,7 @@ L’organ directiv u administrativ suprem procura ch’il rapport:
 
 <sup>3</sup> Per manar e per conservar ils rapports vala l’artitgel 958*f* tenor il senn.
 
-### Settavel chapitel:[^803] Transparenza d’interpresas dal sectur da materias primas
+### Settavel chapitel:[^818] Transparenza d’interpresas dal sectur da materias primas
 
 #### A. Princip
 
@@ -13837,7 +13946,7 @@ Per manar e per conservar il rapport davart ils pajaments a posts statals vala a
 
 En il rom d’in proceder coordinà sin plaun internaziunal po il Cussegl federal fixar che las obligaziuns tenor ils artitgels 964*d*–964*h* valian er per interpresas che fan commerzi cun materias primas.
 
-### Otgavel chapitel:[^804] Obligaziuns da diligenza e transparenza areguard minerals e metals che derivan da territoris da conflict ed areguard la lavur d’uffants
+### Otgavel chapitel:[^819] Obligaziuns da diligenza e transparenza areguard minerals e metals che derivan da territoris da conflict ed areguard la lavur d’uffants
 
 #### A. Princip
 
@@ -13893,7 +14002,7 @@ L’organ directiv u administrativ suprem procura ch’il rapport:
 
 <sup>5</sup> Interpresas che offran products e servetschs d’interpresas che han fatg in rapport, na ston betg far in agen rapport per quests products e servetschs.
 
-# Tschintgavla partiziun:[^805] Las vaglias
+# Tschintgavla partiziun:[^820] Las vaglias
 
 ## Trentatraisavel titel: Ils titels nominals, ils titels al possessur ed ils titels a l’ordra
 
@@ -13955,7 +14064,7 @@ Cun l’indossament e cun la surdada dal document indossà vegnan transferids il
 
 ###### Art. 971
 
-<sup>1</sup> Ina vaglia ch’è ida a perder po vegnir annullada da la dretgira[^806].
+<sup>1</sup> Ina vaglia ch’è ida a perder po vegnir annullada da la dretgira[^821].
 
 <sup>2</sup> L’annullaziun po pretender tgi che ha il dretg dal titel il mument che quel è ì a perder u il mument ch’ins ha constatà la perdita.
 
@@ -13973,11 +14082,11 @@ Cun l’indossament e cun la surdada dal document indossà vegnan transferids il
 
 Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial davart la cambiala, davart il schec e davart ils titels da pegn.
 
-#### G. Deposit collectiv, document global e dretgs da valur simpels<sup>[^807]</sup>
+#### G. Deposit collectiv, document global e dretgs da valur simpels<sup>[^822]</sup>
 
 ##### I. Deposit collectiv da vaglias
 
-###### Art. 973a[^808]
+###### Art. 973a[^823]
 
 <sup>1</sup> Il conservader ha il dretg da conservar ensemen vaglias remplazzablas da plirs depositurs, danor sch’in depositur pretenda explicitamain ch’ins conservia separadamain sias vaglias.
 
@@ -13987,17 +14096,17 @@ Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial
 
 ##### II. Certificat global
 
-###### Art. 973b[^809]
+###### Art. 973b[^824]
 
 <sup>1</sup> Il debitur po distribuir certificats globals u substituir pliras vaglias remplazzablas, che sa chattan tar in unic conservader, tras in certificat global, sche las cundiziuns da distribuziun u sch’ils statuts da la societad prevesan quai u sch’ils depositurs han dà lur lubientscha.
 
 <sup>2</sup> Il certificat global è ina vaglia dal medem tip ch’ils singuls dretgs ch’el represchenta. Ils depositurs ch’èn participads al certificat global possedan mintgamai ina cumpart en relaziun a lur participaziun. Per il status ed ils dretgs dals possessurs dal certificat global vala analogamain l’artitgel 973*a*.
 
-##### III. Dretgs da valur simpels<sup>[^810]</sup>
+##### III. Dretgs da valur simpels<sup>[^825]</sup>
 
-###### Art. 973c[^811]
+###### Art. 973c[^826]
 
-<sup>1</sup> Il debitur po emetter dretgs da valur simpels u remplazzar vaglias remplazzablas u documents globals, ch’èn confidads ad in unic conservader, tras dretgs da valur simpels, sche las cundiziuns d’emissiun u ses statuts prevesan quai u sch’ils depositurs han dà lur consentiment per quai.[^812]
+<sup>1</sup> Il debitur po emetter dretgs da valur simpels u remplazzar vaglias remplazzablas u documents globals, ch’èn confidads ad in unic conservader, tras dretgs da valur simpels, sche las cundiziuns d’emissiun u ses statuts prevesan quai u sch’ils depositurs han dà lur consentiment per quai.[^827]
 
 <sup>2</sup> Il debitur fa ina contabilitad davart ils dretgs da vaglias ch’el distribuescha en la quala el notescha il dumber e la scumpartiziun dals dretgs da vaglias distribuids ed ils nums dals crediturs. La contabilitad n’è betg publica.
 
@@ -14009,7 +14118,7 @@ Resalvadas restan las prescripziuns spezialas davart las vaglias, sco en spezial
 
 ##### I. Constituziun
 
-###### Art. 973d[^813]
+###### Art. 973d[^828]
 
 <sup>1</sup>
 
@@ -14031,7 +14140,7 @@ Il register da dretgs da valur sto ademplir las suandantas pretensiuns:
 
 ##### II. Effects
 
-###### Art. 973e[^814]
+###### Art. 973e[^829]
 
 <sup>1</sup> Il debitur d’in dretg da valur inscrit ha il dretg e l’obligaziun da prestar ses pajament mo al creditur cumprovà en il register da dretgs da valur e mo sin basa d’ina adattaziun correspundenta dal register.
 
@@ -14049,7 +14158,7 @@ Cunter la pretensiun che sa basa sin in dretg da valur inscrit po il debitur mo 
 
 ##### III. Transferiment
 
-###### Art. 973f[^815]
+###### Art. 973f[^830]
 
 <sup>1</sup> Il transferiment dal dretg da valur inscrit è suttamess a las reglas da la cunvegna d’inscripziun.
 
@@ -14065,7 +14174,7 @@ Sch’il concurs vegn declerà, sche l’impegnaziun vegn exequida u sch’il mo
 
 ##### IV. Segirezzas
 
-###### Art. 973g[^816]
+###### Art. 973g[^831]
 
 <sup>1</sup>
 
@@ -14078,12 +14187,12 @@ Ina segirezza po vegnir constituida er senza transferir il dretg da valur inscri
 
 Dal rest sa drizza:
 
-- 1. il dretg da retegnair dretgs da valur inscrits tenor las disposiziuns davart il dretg da retenziun che valan per las vaglias (art. 895–898 CCS[^817]);
+- 1. il dretg da retegnair dretgs da valur inscrits tenor las disposiziuns davart il dretg da retenziun che valan per las vaglias (art. 895–898 CCS[^832]);
 - 2. il dretg da pegnar dretgs da valur inscrits tenor las disposiziuns davart il dretg da pegn che valan per pretensiuns e per auters dretgs (art. 899–906 CCS).
 
 ##### V. Annullaziun
 
-###### Art. 973h[^818]
+###### Art. 973h[^833]
 
 <sup>1</sup> La persuna che ha il dretg d’in dretg da valur inscrit po pretender che la dretgira annulleschia quest dretg da valur inscrit, sch’ella fa valair vardaivlamain d’avair gì oriundamain la cumpetenza da disponer dal dretg e d’avair pers questa cumpetenza. Suenter l’annullaziun po ella far valair ses dretg er ordaifer il register u pretender sin agens custs ch’il debitur l’attribueschia in nov dretg da valur inscrit. Per la procedura e per l’effect da l’annullaziun èn dal rest applitgabels ils artitgels 982–986 tenor il senn.
 
@@ -14091,7 +14200,7 @@ Dal rest sa drizza:
 
 ##### VI. Infurmaziun e responsabladad
 
-###### Art. 973i[^819]
+###### Art. 973i[^834]
 
 <sup>1</sup>
 
@@ -14170,13 +14279,13 @@ Sch’il debitur ha resalvà en il titel nominal il dretg da dastgar pajar a min
 
 ##### I. En general
 
-##### 1. Dumonda<sup>[^820]</sup>
+##### 1. Dumonda<sup>[^835]</sup>
 
 ###### Art. 981
 
 <sup>1</sup> Ils titels al possessur sco aczias, obligaziuns, certificats da giudida, fegls da cupons, taluns per retrair tals fegls, dentant cun exclusiun da singuls cupons, vegnan annullads da la dretgira sin dumonda da la persuna autorisada.
 
-<sup>2</sup> ...[^821]
+<sup>2</sup> ...[^836]
 
 <sup>3</sup> Il petent sto far valair crediblamain il possess e la perdita dal document.
 
@@ -14200,7 +14309,7 @@ Sch’il derschader è da l’avis che la preschentaziun dal petent concernent s
 
 ###### Art. 984
 
-<sup>1</sup> L’appel da preschentar il document sto vegnir publitgà en il Fegl uffizial svizzer da commerzi.[^822]
+<sup>1</sup> L’appel da preschentar il document sto vegnir publitgà en il Fegl uffizial svizzer da commerzi.[^837]
 
 <sup>2</sup> En cas spezials po la dretgira procurar anc en autra moda per ina publicaziun adequata.
 
@@ -14240,7 +14349,7 @@ Sch’i sa tracta da bancnotas e d’auters titels al possessur che vegnan emess
 
 #### D. Brev ipotecara e brev da rendita
 
-###### Art. 989[^823]
+###### Art. 989[^838]
 
 Resalvadas restan las disposiziuns spezialas davart la brev ipotecara e davart che pertutga il possessur.
 
@@ -14609,7 +14718,7 @@ Dal possessur da la cambiala u da mintgin che l’ha en ses mauns po quella vegn
 
 <sup>1</sup> Il possessur d’ina cambiala ch’è pajabla in tschert di u in tschert temp suenter il di d’emissiun ubain a vista ha da preschentar la cambiala il di da pajament u durant in dals dus lavurdis che suondan.
 
-<sup>2</sup> La preschentaziun da la cambiala ad in post da rendaquint ch’è renconuschì da la Banca naziunala svizra è equivalenta a la preschentaziun per il pajament.[^824]
+<sup>2</sup> La preschentaziun da la cambiala ad in post da rendaquint ch’è renconuschì da la Banca naziunala svizra è equivalenta a la preschentaziun per il pajament.[^839]
 
 ##### 2. Dretg da survegnir ina quittanza. Pajament parzial
 
@@ -14653,7 +14762,7 @@ Sche la cambiala na vegn betg preschentada per il pajament entaifer il termin fi
 
 ##### 1. Regress dal possessur
 
-###### Art. 1033[^825]
+###### Art. 1033[^840]
 
 <sup>1</sup> Il possessur po prender regress sin l’indossant, sin l’emittent e sin ils auters obligads a la cambiala il mument da la scadenza da la cambiala, sche quella n’è betg vegnida pajada.
 
@@ -15080,7 +15189,7 @@ La surannaziun vegn interrutta cun l’inoltraziun dal plant, cun l’inoltraziu
 
 ###### Art. 1072
 
-<sup>1</sup> Tgi che ha pers ina cambiala en ina maniera u l’autra, po pretender da la dretgira, ch’i vegnia scumandà al trassà da pajar la cambiala.[^826]
+<sup>1</sup> Tgi che ha pers ina cambiala en ina maniera u l’autra, po pretender da la dretgira, ch’i vegnia scumandà al trassà da pajar la cambiala.[^841]
 
 <sup>2</sup> Cun il scumond da pajar dat la dretgira al trassà il dretg da depositar la summa da la cambiala il di che quella scada, ed ella fixescha il lieu dal deposit.
 
@@ -15122,7 +15231,7 @@ Sche la dretgira è da l’avis che la preschentaziun dal petent concernent l’
 
 ###### Art. 1077
 
-<sup>1</sup> La pretensiun da preschentar la cambiala sto vegnir publitgada en il Fegl uffizial svizzer da commerzi.[^827]
+<sup>1</sup> La pretensiun da preschentar la cambiala sto vegnir publitgada en il Fegl uffizial svizzer da commerzi.[^842]
 
 <sup>2</sup> En cas spezials po la dretgira procurar anc en autra moda per ina publicaziun adequata.
 
@@ -15162,7 +15271,7 @@ Sche la dretgira è da l’avis che la preschentaziun dal petent concernent l’
 
 <sup>1</sup> Sche la cambiala scada ina dumengia u in auter firà uffizial, po il pajament vegnir pretendì pir il proxim lavurdi. Er tut ils auters acts en connex cun la cambiala, en spezial la preschentaziun per l’acceptaziun e la protesta, pon mo vegnir exequids in lavurdi.
 
-<sup>2</sup> Sche l’ultim di d’in termin, entaifer il qual in da quests acts sto vegnir exequì, croda sin ina dumengia u sin in auter firà uffizial[^828], vegn il termin prolungà fin al proxim lavurdi. Firads che han lieu en il decurs d’in termin vegnan dumbrads tar la calculaziun dal termin.
+<sup>2</sup> Sche l’ultim di d’in termin, entaifer il qual in da quests acts sto vegnir exequì, croda sin ina dumengia u sin in auter firà uffizial[^843], vegn il termin prolungà fin al proxim lavurdi. Firads che han lieu en il decurs d’in termin vegnan dumbrads tar la calculaziun dal termin.
 
 ##### b. Calculaziun dals termins
 
@@ -15483,7 +15592,7 @@ Sch’in schec è tratg tranter dus lieus che han differents chalenders, vegn il
 
 ###### Art. 1118
 
-La preschentaziun dal schec ad in post da rendaquint ch’è renconuschì da la Banca naziunala svizra è equivalenta a la preschentaziun per il pajament.[^829]
+La preschentaziun dal schec ad in post da rendaquint ch’è renconuschì da la Banca naziunala svizra è equivalenta a la preschentaziun per il pajament.[^844]
 
 ##### 5. Revocaziun
 
@@ -15573,7 +15682,7 @@ Il trassà, che paja in schec ch’è transferibel tras in indossament, è oblig
 
 <sup>1</sup> Il possessur d’in schec da scuntrada ha il dretg da pretender dal trassà il pajament en daner blut e da prender regress en cas che quel na paja betg, sch’igl è vegnì declerà il concurs cunter la facultad dal trassà u sche quel ha suspendì ses pajaments u sch’ina execuziun sfurzada cunter sia facultad è vegnida fatga senza success.
 
-<sup>2</sup> Il medem vala, sch’il possessur na po betg disponer da sia bunificaziun tar il trassà en consequenza da mesiras ch’èn vegnidas prendidas sin fundament da la Lescha federala dals 8 da november 1934 davart las bancas e cassas da spargn[^830].
+<sup>2</sup> Il medem vala, sch’il possessur na po betg disponer da sia bunificaziun tar il trassà en consequenza da mesiras ch’èn vegnidas prendidas sin fundament da la Lescha federala dals 8 da november 1934 davart las bancas e cassas da spargn[^845].
 
 ##### c. Dretgs dal possessur en cas da refusa da la bunificaziun u da la gulivaziun
 
@@ -15652,7 +15761,7 @@ Schecs che n’èn betg emess sin il possessur e ch’èn pajabels en in auter p
 
 ###### Art. 1135
 
-Cun la noziun «banchier» en quest chapitel èn manegiadas las firmas che suttastattan a la Lescha dals 8 da november 1934[^831] davart las bancas.
+Cun la noziun «banchier» en quest chapitel èn manegiadas las firmas che suttastattan a la Lescha dals 8 da november 1934[^846] davart las bancas.
 
 ##### 2. Disposiziuns concernent ils termins
 
@@ -15662,7 +15771,7 @@ Cun la noziun «banchier» en quest chapitel èn manegiadas las firmas che sutta
 
 <sup>1</sup> La preschentaziun e la protesta d’in schec pon mo vegnir fatgas in lavurdi.
 
-<sup>2</sup> Sche l’ultim di d’in termin, entaifer il qual in dals acts en connex cun il schec sto vegnir exequì – en spezial la preschentaziun, la protesta u ina constataziun equivalenta –, croda sin ina dumengia u sin in auter firà uffizial[^832], vegn il termin prolungà fin al proxim lavurdi.
+<sup>2</sup> Sche l’ultim di d’in termin, entaifer il qual in dals acts en connex cun il schec sto vegnir exequì – en spezial la preschentaziun, la protesta u ina constataziun equivalenta –, croda sin ina dumengia u sin in auter firà uffizial[^847], vegn il termin prolungà fin al proxim lavurdi.
 
 Firads che han lieu en il decurs d’in termin vegnan dumbrads tar la calculaziun dal termin.
 
@@ -15812,7 +15921,7 @@ Assegnaziuns che n’èn betg designadas en il titel sco cambialas, ma ch’èn 
 
 ###### Art. 1150
 
-Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^833] davart scussiun e concurs che concernan la scussiun da cambialas na vegnan betg applitgadas per l’assegnaziun a l’ordra.
+Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^848] davart scussiun e concurs che concernan la scussiun da cambialas na vegnan betg applitgadas per l’assegnaziun a l’ordra.
 
 ##### II. Empermischun da pajar a l’ordra
 
@@ -15822,7 +15931,7 @@ Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^833] davart scus
 
 <sup>2</sup> Per l’empermischun da pajar a l’ordra na valan las disposiziuns davart il pajament per intervenziun dentant betg.
 
-<sup>3</sup> Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^834] davart scussiun e concurs che concernan la scussiun da cambialas na vegnan betg applitgadas per l’empermischun da pajar a l’ordra.
+<sup>3</sup> Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^849] davart scussiun e concurs che concernan la scussiun da cambialas na vegnan betg applitgadas per l’empermischun da pajar a l’ordra.
 
 #### C. Auters titels indossabels
 
@@ -15838,7 +15947,7 @@ Las disposiziuns da la Lescha federala dals 11 d’avrigl 1889[^833] davart scus
 
 #### A. Premissas
 
-##### I. En general<sup>[^835]</sup>
+##### I. En general<sup>[^850]</sup>
 
 ###### Art. 1153
 
@@ -15855,7 +15964,7 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 ##### II. Titels equivalents en registers da dretgs da valur
 
-###### Art. 1153a[^836]
+###### Art. 1153a[^851]
 
 <sup>1</sup> Las partidas pon prevair titels da martganzia en furma da dretgs da valur inscrits. Ils artitgels 1154 e 1155 èn applitgabels tenor il senn.
 
@@ -15881,9 +15990,9 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 ### Emprim chapitel: ...
 
-###### Art. 1156[^837]
+###### Art. 1156[^852]
 
-### Segund chapitel:[^838] La cuminanza dals crediturs en cas d’obligaziuns d’emprest
+### Segund chapitel:[^853] La cuminanza dals crediturs en cas d’obligaziuns d’emprest
 
 #### A. Premissas
 
@@ -15981,9 +16090,9 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 <sup>2</sup> Il debitur è obligà da la convocar entaifer 20 dis, sche crediturs d’emprests che possedan ensemen in ventgavel dal chapital, ch’è en circulaziun, u sch’il represchentant dals crediturs pretendan en scrit la convocaziun, inditgond l’intent ed ils motivs.
 
-<sup>3</sup> Sch’il debitur na dat betg suatientscha a questa dumonda, po il derschader autorisar ils petents da convocar sezs ina radunanza dals crediturs. Obligantamain cumpetent è il derschader dal domicil actual dal debitur u da ses ultim domicil en Svizra.[^839]
+<sup>3</sup> Sch’il debitur na dat betg suatientscha a questa dumonda, po il derschader autorisar ils petents da convocar sezs ina radunanza dals crediturs. Obligantamain cumpetent è il derschader dal domicil actual dal debitur u da ses ultim domicil en Svizra.[^854]
 
-<sup>4</sup> Sch’il debitur ha u aveva mo in domicil en Svizra, è il derschader da quel lieu obligantamain cumpetent.[^840]
+<sup>4</sup> Sch’il debitur ha u aveva mo in domicil en Svizra, è il derschader da quel lieu obligantamain cumpetent.[^855]
 
 ##### 2. Prorogaziun
 
@@ -15991,7 +16100,7 @@ Ils titels da martganzia che vegnan emess d’in possessur d’in magasin u d’
 
 <sup>1</sup> Las pretensiuns dals crediturs d’emprests che ston vegnir pajadas vegnan suttamessas ad ina prorogaziun a partir dal mument che l’invit a la radunanza dals crediturs è vegnì publitgà correctamain fin al mument che la procedura davant l’autoritad da relasch è terminada cun vigur legala.
 
-<sup>2</sup> Questa prorogaziun na vala betg sco sistida dals pajaments en il senn da la Lescha federala dals 11 d’avrigl 1889[^841] davart scussiun e concurs; ina decleraziun dal concurs na po betg vegnir pretendida senza ch’i saja vegnida fatga precedentamain ina scussiun.
+<sup>2</sup> Questa prorogaziun na vala betg sco sistida dals pajaments en il senn da la Lescha federala dals 11 d’avrigl 1889[^856] davart scussiun e concurs; ina decleraziun dal concurs na po betg vegnir pretendida senza ch’i saja vegnida fatga precedentamain ina scussiun.
 
 <sup>3</sup> Durant la durada da la prorogaziun è interrut il curs dals termins da surannaziun e da scadenza che pon vegnir interruts da la scussiun, per las pretensiuns dals crediturs d’emprests che ston vegnir pajadas.
 
@@ -16087,7 +16196,7 @@ Ina maioritad d’almain dus terzs dal chapital ch’è en circulaziun è necess
 
 ##### c. Status e bilantscha
 
-###### Art. 1175[^842]
+###### Art. 1175[^857]
 
 Ina proposta da prender las mesiras ch’èn numnadas en l’artitgel 1170 dastga vegnir fatga dal debitur e dastga vegnir prendida en consideraziun da la radunanza dals crediturs mo sin basa d’in status ch’è vegnì fatg per il di da la radunanza dals crediturs u sin basa d’ina bilantscha ch’è vegnida fatga confurm a l’urden e ch’è datada enavos per betg pli ditg che 6 mais e ch’è eventualmain vegnida confermada sco correcta dal post da revisiun.
 
@@ -16172,7 +16281,7 @@ Conclus en il senn dals artitgels 1180 e 1181 che violeschan la lescha u las cun
 
 ###### Art. 1184
 
-<sup>1</sup> En la procedura da relasch – cun resalva da las prescripziuns davart ils emprests ch’èn garantids tras pegns – na prendan ils crediturs d’emprests betg in conclus spezial pertutgant il concordat, e per lur consentiment valan exclusivamain las prescripziuns da la Lescha federala dals 11 d’avrigl 1889[^843] davart scussiun e concurs.
+<sup>1</sup> En la procedura da relasch – cun resalva da las prescripziuns davart ils emprests ch’èn garantids tras pegns – na prendan ils crediturs d’emprests betg in conclus spezial pertutgant il concordat, e per lur consentiment valan exclusivamain las prescripziuns da la Lescha federala dals 11 d’avrigl 1889[^858] davart scussiun e concurs.
 
 <sup>2</sup> Per ils crediturs d’emprests ch’èn garantids tras pegns – uschenavant che lur dretgs da creditur duain esser suttamess a restricziuns pli rigurusas che quai che muntan ils effects da la procedura da relasch – vegnan applitgadas las disposiziuns davart la cuminanza da crediturs.
 
@@ -16190,7 +16299,7 @@ Conclus en il senn dals artitgels 1180 e 1181 che violeschan la lescha u las cun
 
 #### F. Cunvegnas divergentas
 
-###### Art. 1186[^844]
+###### Art. 1186[^859]
 
 <sup>1</sup> Ils dretgs che la lescha attribuescha a la cuminanza dals crediturs ed a ses represchentant pon mo vegnir exclus, midads u limitads tras las cundiziuns d’emprest u tras cunvegnas spezialas tranter ils crediturs ed il debitur, sch’ina maioritad dals crediturs po vinavant adattar las cundiziuns d’emprest.
 
@@ -16198,33 +16307,33 @@ Conclus en il senn dals artitgels 1180 e 1181 che violeschan la lescha u las cun
 
 # Disposiziuns transitoricas da la Lescha federala dals 30 da mars 1911
 
-I. Il titel final dal Cudesch civil svizzer[^845] vegn midà sco suonda:
+I. Il titel final dal Cudesch civil svizzer[^860] vegn midà sco suonda:
 
-...[^846]
+...[^861]
 
 II. Questa lescha entra en vigur il 1. da schaner 1912.
 
-Il Cussegl federal è incumbensà da publitgar questa lescha sin basa da las disposiziuns da la Lescha federala dals 17 da zercladur 1874[^847] concernent la votaziun dal pievel davart leschas federalas e davart conclus federals.
+Il Cussegl federal è incumbensà da publitgar questa lescha sin basa da las disposiziuns da la Lescha federala dals 17 da zercladur 1874[^862] concernent la votaziun dal pievel davart leschas federalas e davart conclus federals.
 
-# Disposiziuns finalas da la midada dals 23 da mars 1962[^848]
+# Disposiziuns finalas da la midada dals 23 da mars 1962[^863]
 
 ## A. Privilegi da concurs
 
 ###### Art. 1
 
-...[^849]
+...[^864]
 
 ## B. Concurrenza illoiala
 
 ###### Art. 2
 
-...[^850]
+...[^865]
 
 ## C. Dretg transitoric
 
 ###### Art. 3
 
-<sup>1</sup> Ils artitgels 226*f*, 226*g*, 226*h*, 226*i* e 226*k*[^851] vegnan er applitgads per contracts da pajament en ratas ch’èn vegnids fatgs avant che questa lescha è entrada en vigur.
+<sup>1</sup> Ils artitgels 226*f*, 226*g*, 226*h*, 226*i* e 226*k*[^866] vegnan er applitgads per contracts da pajament en ratas ch’èn vegnids fatgs avant che questa lescha è entrada en vigur.
 
 <sup>2</sup> Per contracts cun pajaments en ratas anticipadas ch’èn vegnids fatgs avant che questa lescha è entrada en vigur vegn applitgà mo l’artitgel 226*k*. Tals contracts ston dentant vegnir adattads entaifer 1 onn a las disposiziuns da l’artitgel 227*b*, cas cuntrari perdan els lur vigur ed i sto vegnir pajà ora al cumprader ses entir dabun, inclusiv tut ils tschains e tut las bunificaziuns.
 
@@ -16234,7 +16343,7 @@ Il Cussegl federal è incumbensà da publitgar questa lescha sin basa da las dis
 
 Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-# Disposiziuns transitoricas da la midada dals 16 da december 2005[^852]
+# Disposiziuns transitoricas da la midada dals 16 da december 2005[^867]
 
 ## A. Regla generala
 
@@ -16262,7 +16371,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 <sup>1</sup> Sch’i n’èn – en societads cun responsabladad limitada ch’èn inscrittas en il register da commerzi il mument che questa lescha entra en vigur – vegnids prestads nagins apports che correspundan a l’import d’emissiun da tut las quotas da basa, ston quels vegnir prestads entaifer 2 onns.
 
-<sup>2</sup> Fin ch’ils apports a l’import dal chapital da basa n’èn betg vegnids prestads cumplainamain, stattan ils societaris buns tenor l’artitgel 802 da la versiun dals 18 da december 1936[^853] dal Dretg d’obligaziuns.
+<sup>2</sup> Fin ch’ils apports a l’import dal chapital da basa n’èn betg vegnids prestads cumplainamain, stattan ils societaris buns tenor l’artitgel 802 da la versiun dals 18 da december 1936[^868] dal Dretg d’obligaziuns.
 
 ## D. Certificats da participaziun e certificats da giudida
 
@@ -16318,19 +16427,19 @@ Sch’il chapital d’aczias u sch’il chapital da basa è vegnì reducì a nul
 
 ###### Art. 11
 
-L’exclusivitad da firmas ch’èn vegnidas inscrittas en il register da commerzi avant che questa lescha è entrada en vigur sa giuditgescha tenor l’artitgel 951 da la versiun dals 18 da december 1936[^854] dal Dretg d’obligaziuns.
+L’exclusivitad da firmas ch’èn vegnidas inscrittas en il register da commerzi avant che questa lescha è entrada en vigur sa giuditgescha tenor l’artitgel 951 da la versiun dals 18 da december 1936[^869] dal Dretg d’obligaziuns.
 
-# Disposiziun transitorica da la midada dals 17 da zercladur 2011[^855]
+# Disposiziun transitorica da la midada dals 17 da zercladur 2011[^870]
 
 La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che cumenza cun l’entrada en vigur da questa midada u suenter.
 
-# Disposiziuns transitoricas da la midada dals 23 da december 2011[^856]
+# Disposiziuns transitoricas da la midada dals 23 da december 2011[^871]
 
 ## A. Regla generala
 
 ###### Art. 1
 
-<sup>1</sup> Las disposiziuns dal titel final dal Cudesch civil svizzer[^857] valan per questa lescha, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
+<sup>1</sup> Las disposiziuns dal titel final dal Cudesch civil svizzer[^872] valan per questa lescha, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
 
 <sup>2</sup> A partir dal mument che las disposiziuns da la midada dals 23 da december 2011 entran en vigur, èn ellas applitgablas per las interpresas existentas.
 
@@ -16346,13 +16455,13 @@ La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che c
 
 <sup>4</sup> Tar l’emprima applicaziun da las prescripziuns davart il rendaquint poi vegnir desistì da numnar las cifras dals onns precedents. Tar la segunda applicaziun ston vegnir inditgadas mo las cifras da l’onn precedent. Sch’i vegnan numnadas las cifras dals onns da gestiun precedents, poi vegnir renunzià a la cuntinuitad da la preschentaziun ed a la structura. En l’agiunta stoi vegnir rendì attent quest fatg.
 
-# Disposiziuns transitoricas da la midada dals 12 da december 2014[^858]
+# Disposiziuns transitoricas da la midada dals 12 da december 2014[^873]
 
 ## A. Regla generala
 
 ###### Art. 1
 
-<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^859] valan per questa lescha, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
+<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^874] valan per questa lescha, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
 
 <sup>2</sup> A partir dal mument che las disposiziuns da la midada dals 12 da december 2014 entran en vigur, èn ellas applitgablas per las societads existentas.
 
@@ -16372,13 +16481,13 @@ La disposiziun da questa midada vala a partir da l’emprim onn da gestiun che c
 
 <sup>2</sup> Il termin per la perdita dals dretgs da facultad (art. 697*m* al. 3) scada en quest cas 6 mais suenter l’entrada en vigur da la midada dals 12 da december 2014.
 
-# Disposiziuns transitoricas da la midada dals 25 da settember 2015[^860]
+# Disposiziuns transitoricas da la midada dals 25 da settember 2015[^875]
 
 ## A. Regla generala
 
 ###### Art. 1
 
-<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^861] valan per questa lescha, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
+<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^876] valan per questa lescha, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
 
 <sup>2</sup> A partir dal mument che las disposiziuns da la midada dals 25 da settember 2015 entran en vigur, èn ellas applitgablas per las unitads giuridicas existentas.
 
@@ -16394,13 +16503,13 @@ Societads collectivas, societads commanditaras e societads acziunaras commandita
 
 Sche la firma d’ina societad collectiva, d’ina societad commanditara u d’ina societad acziunara commanditara era vegnida inscritta en il register da commerzi avant l’entrada en vigur da la midada dals 25 da settember 2015, vegn sia exclusivitad giuditgada tenor l’artitgel 946 dretg actual e tenor l’artitgel 951 dal dretg anteriur.
 
-# Disposiziuns transitoricas da la midada dals 17 da mars 2017[^862]
+# Disposiziuns transitoricas da la midada dals 17 da mars 2017[^877]
 
 ## A. Reglas generalas
 
 ###### Art. 1
 
-<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^863] valan per la midada dals 17 da mars 2017, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
+<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^878] valan per la midada dals 17 da mars 2017, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
 
 <sup>2</sup> Per unitads giuridicas existentas vegn applitgà il dretg nov, cur ch’el entra en vigur.
 
@@ -16410,13 +16519,13 @@ Sche la firma d’ina societad collectiva, d’ina societad commanditara u d’i
 
 Ils instituts da dretg public ch’èn vegnids constituids avant l’entrada en vigur dal dretg nov e che pratitgeschan principalmain in’activitad da gudogn en l’economia privata, ston sa laschar inscriver entaifer 2 onns en il register da commerzi.
 
-# Disposiziuns transitoricas da la midada dals 21 da zercladur 2019[^864]
+# Disposiziuns transitoricas da la midada dals 21 da zercladur 2019[^879]
 
 ## A. Disposiziuns generalas
 
 ###### Art. 1
 
-<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^865] valan per questa lescha, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
+<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^880] valan per questa lescha, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
 
 <sup>2</sup> A partir dal mument che las disposiziuns da la midada dals 21 da zercladur 2019 entran en vigur, èn ellas applitgablas per las societads existentas.
 
@@ -16487,13 +16596,13 @@ Ils artitgels 4–8 valan per societads che n’han betg quotà titels da partic
 
 <sup>2</sup> Acziunaris, dals quals las aczias èn daventadas nunvalaivlas senza atgna culpa, pon far valair in dretg d’indemnisaziun envers la societad entaifer 10 onns suenter il mument che las aczias daventan nunvalaivlas, sch’els cumprovan ch’els avevan la qualitad d’acziunari, cur che las aczias èn daventadas nunvalaivlas. L’indemnisaziun correspunda a la valur effectiva da las aczias il mument da lur conversiun tenor l’artitgel 4. Sche la valur effectiva da las aczias è – il mument ch’il dretg vegn fatg valair – pli bassa ch’il mument da lur conversiun, debitescha la societad questa valur pli bassa. Ina indemnisaziun è exclusa, sche la societad na dispona betg da l’agen chapital libramain disponibel necessari.
 
-# Disposiziuns transitoricas da la midada dals 19 da zercladur 2020[^866]
+# Disposiziuns transitoricas da la midada dals 19 da zercladur 2020[^881]
 
 ## A. Regla generala
 
 ###### Art. 1
 
-<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^867] valan per la midada dals 19 da zercladur 2020, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
+<sup>1</sup> Ils artitgels 1–4 dal titel final dal Cudesch civil svizzer[^882] valan per la midada dals 19 da zercladur 2020, uschenavant che las suandantas disposiziuns na prevesan betg insatge auter.
 
 <sup>2</sup> Il mument ch’il dretg nov entra en vigur èn sias disposiziuns applitgablas per las societads existentas.
 
@@ -16537,19 +16646,19 @@ Ils contracts existents il mument da l’entrada en vigur dal dretg nov ston veg
 
 Ils artitgels 964*d*–964*h* vegnan applitgads per l’emprima giada per l’onn da gestiun che cumenza 1 onn suenter l’entrada en vigur dal dretg nov.
 
-# Disposiziun transitorica da la midada dals 19 da zercladur 2020[^868]
+# Disposiziun transitorica da la midada dals 19 da zercladur 2020[^883]
 
 Las prescripziuns dal 6. chapitel e dal 8. chapitel dal 32. titel vegnan applitgadas per l’emprima giada per l’onn da gestiun che cumenza 1 onn suenter l’entrada en vigur da la midada dals 19 da zercladur 2020.
 
-# Disposiziuns finalas da l’otgavel titel e da l’otgavel titel<sup>bis</sup>[^869]
+# Disposiziuns finalas da l’otgavel titel e da l’otgavel titel<sup>bis</sup>[^884]
 
 ###### Art. 1
 
-Il Conclus federal dals 30 da zercladur 1972[^870] davart mesiras cunter l’abus en ils fatgs da locaziun vegn abolì.
+Il Conclus federal dals 30 da zercladur 1972[^885] davart mesiras cunter l’abus en ils fatgs da locaziun vegn abolì.
 
 ###### Art. 2–4
 
-...[^871]
+...[^886]
 
 ###### Art. 5
 
@@ -16563,37 +16672,37 @@ Il Conclus federal dals 30 da zercladur 1972[^870] davart mesiras cunter l’abu
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-# Disposiziuns finalas e transitoricas dal dieschavel titel[^872]
+# Disposiziuns finalas e transitoricas dal dieschavel titel[^887]
 
 ## Midada dal DO
 
 ###### Art. 1
 
-...[^873]
+...[^888]
 
 ## Midada dal CCS
 
 ###### Art. 2
 
-...[^874]
+...[^889]
 
 ## Midada da la Lescha davart il contract d’assicuranza
 
 ###### Art. 3
 
-...[^875]
+...[^890]
 
 ## Midada da la Lescha davart l’agricultura
 
 ###### Art. 4
 
-...[^876]
+...[^891]
 
 ## Midada da la Lescha da lavur
 
 ###### Art. 5
 
-...[^877]
+...[^892]
 
 ## Aboliziun da prescripziuns federalas
 
@@ -16602,17 +16711,17 @@ Il Conclus federal dals 30 da zercladur 1972[^870] davart mesiras cunter l’abu
 Cun l’entrada en vigur da questa lescha vegnan abolids:
 
 - 1. ils artitgels 159 e 463 dal Dretg d’obligaziuns;
-- 2. l’artitgel 130 da la Lescha federala dals 13 da zercladur 1911[^878] davart l’assicuranza da malsauns e davart l’assicuranza cunter accidents;
-- 3. ils artitgels 20 fin 26, 28, 29 e 69 alineas 2 e 5 da la Lescha federala dals 18 da zercladur 1914[^879] davart la lavur en las fabricas;
-- 4. ils artitgels 4, 8 alineas 1, 2 e 5, 9 e 19 da la Lescha federala dals 12 da december 1940[^880] davart la lavur a chasa;
-- 5. la Lescha federala dals 13 da zercladur 1941[^881] davart la relaziun d’engaschament da viagiaturs da commerzi;
-- 6. la Lescha federala dal 1. d’avrigl 1949[^882] davart la limitaziun da la disditga da relaziuns d’engaschament en cas da servetsch militar;
-- 7. ils artitgels 96 e 97 da la Lescha federala dals 3 d’october 1951[^883] davart l’agricultura;
-- 8. l’artitgel 32 da la Lescha federala dals 25 da settember 1952[^884] davart l’indemnisaziun da la perdita da gudogn a persunas ch’èn obligadas da far servetsch militar (urden da cumpensaziun dal gudogn);
-- 9. l’artitgel 19 da la Lescha federala dals 28 da settember 1956[^885] davart la decleranza impegnativa da contracts collectivs da lavur;
-- 10. l’artitgel 49 da la Lescha federala davart la protecziun civila[^886];
-- 11. ils artitgels 20 alinea 2 e 59 da la Lescha federala dals 20 da settember 1963[^887] davart la furmaziun professiunala;
-- 12. ils artitgels 64[^888] e 72 alinea 2 litera *a* da la Lescha federala dals 13 da mars 1964[^889] davart la lavur en l’industria, en il mastergn ed en il commerzi.
+- 2. l’artitgel 130 da la Lescha federala dals 13 da zercladur 1911[^893] davart l’assicuranza da malsauns e davart l’assicuranza cunter accidents;
+- 3. ils artitgels 20 fin 26, 28, 29 e 69 alineas 2 e 5 da la Lescha federala dals 18 da zercladur 1914[^894] davart la lavur en las fabricas;
+- 4. ils artitgels 4, 8 alineas 1, 2 e 5, 9 e 19 da la Lescha federala dals 12 da december 1940[^895] davart la lavur a chasa;
+- 5. la Lescha federala dals 13 da zercladur 1941[^896] davart la relaziun d’engaschament da viagiaturs da commerzi;
+- 6. la Lescha federala dal 1. d’avrigl 1949[^897] davart la limitaziun da la disditga da relaziuns d’engaschament en cas da servetsch militar;
+- 7. ils artitgels 96 e 97 da la Lescha federala dals 3 d’october 1951[^898] davart l’agricultura;
+- 8. l’artitgel 32 da la Lescha federala dals 25 da settember 1952[^899] davart l’indemnisaziun da la perdita da gudogn a persunas ch’èn obligadas da far servetsch militar (urden da cumpensaziun dal gudogn);
+- 9. l’artitgel 19 da la Lescha federala dals 28 da settember 1956[^900] davart la decleranza impegnativa da contracts collectivs da lavur;
+- 10. l’artitgel 49 da la Lescha federala davart la protecziun civila[^901];
+- 11. ils artitgels 20 alinea 2 e 59 da la Lescha federala dals 20 da settember 1963[^902] davart la furmaziun professiunala;
+- 12. ils artitgels 64[^903] e 72 alinea 2 litera *a* da la Lescha federala dals 13 da mars 1964[^904] davart la lavur en l’industria, en il mastergn ed en il commerzi.
 
 ## Adattaziun da relaziuns giuridicas ch’èn naschidas sut il dretg vegl
 
@@ -16620,7 +16729,7 @@ Cun l’entrada en vigur da questa lescha vegnan abolids:
 
 <sup>1</sup> Ils contracts da lavur (contracts individuals da lavur, contracts normals da lavur e contracts collectivs da lavur) ch’existan il mument che questa lescha entra en vigur ston vegnir adattads a sias prescripziuns entaifer in termin dad 1 onn; suenter la scadenza da quest termin èn sias prescripziuns applitgablas per tut ils contracts da lavur.
 
-<sup>2</sup> Las instituziuns da prevenziun per il persunal ch’existan il mument che questa lescha entra en vigur[^890] han d’adattar fin il pli tard il 1. da schaner 1977 lur statuts u lur reglaments als artitgels 331*a*, 331*b* e 331*c*, resguardond las prescripziuns formalas che valan per la midada; a partir dal 1. da schaner 1977 èn questas disposiziuns applitgablas per tut las instituziuns da prevenziun per il persunal[^891].
+<sup>2</sup> Las instituziuns da prevenziun per il persunal ch’existan il mument che questa lescha entra en vigur[^905] han d’adattar fin il pli tard il 1. da schaner 1977 lur statuts u lur reglaments als artitgels 331*a*, 331*b* e 331*c*, resguardond las prescripziuns formalas che valan per la midada; a partir dal 1. da schaner 1977 èn questas disposiziuns applitgablas per tut las instituziuns da prevenziun per il persunal[^906].
 
 ## Entrada en vigur da la lescha
 
@@ -16628,7 +16737,7 @@ Cun l’entrada en vigur da questa lescha vegnan abolids:
 
 Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-# Disposiziuns finalas dal quart chapitel dal tredeschavel titel[^892]
+# Disposiziuns finalas dal quart chapitel dal tredeschavel titel[^907]
 
 ## A. Dretg transitoric
 
@@ -16644,7 +16753,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 ###### Art. 2
 
-...[^893]
+...[^908]
 
 ## C. Entrada en vigur
 
@@ -16652,7 +16761,7 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-# Disposiziuns transitoricas dal ventgavel titel[^894]
+# Disposiziuns transitoricas dal ventgavel titel[^909]
 
 <sup>1</sup> Las disposiziuns dal nov dretg vegnan applitgadas per tut las garanzias ch’èn vegnidas surpigliadas suenter che questa lescha è entrada en vigur.
 
@@ -16665,17 +16774,17 @@ Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 - 5. la disposiziun da l’artitgel 505 alinea 2 vegn applitgada mo per concurs ch’èn vegnids introducids almain 3 mais suenter l’entrada en vigur da la lescha, sco er sin moratoris ch’èn vegnids permess almain 3 mais suenter l’entrada en vigur da la lescha;
 - 6. il termin che vegn numnà en l’artitgel 509 alinea 3 cumenza a currer per garanzias tenor il dretg vegl pir cun l’entrada en vigur da la lescha.
 
-<sup>3</sup> Las prescripziuns dals artitgels 77–80 da la Lescha da dazi dals 18 da mars 2005[^895] restan resalvadas.[^896]
+<sup>3</sup> Las prescripziuns dals artitgels 77–80 da la Lescha da dazi dals 18 da mars 2005[^910] restan resalvadas.[^911]
 
 <sup>4</sup> Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-# Disposiziuns finalas e transitoricas dal ventgaquatteravel fin al trentatraisavel titel[^897]
+# Disposiziuns finalas e transitoricas dal ventgaquatteravel fin al trentatraisavel titel[^912]
 
 ## A. Applitgabladad dal titel final
 
 ###### Art. 1
 
-Las prescripziuns dal titel final dal Cudesch civil svizzer[^898] vegnan er applitgadas per questa lescha.
+Las prescripziuns dal titel final dal Cudesch civil svizzer[^913] vegnan er applitgadas per questa lescha.
 
 ## B. Adattaziun da veglias societads al dretg nov
 
@@ -16695,9 +16804,9 @@ Las prescripziuns dal titel final dal Cudesch civil svizzer[^898] vegnan er appl
 
 ###### Art. 3
 
-Sche societads anonimas, sche societads acziunaras commanditaras e sche associaziuns han – avant l’entrada en vigur da questa lescha – destinà en moda evidenta parts da lur facultad per fundar e per sustegnair instituziuns da prevenziun, han ellas d’adattar quests fonds entaifer 5 onns a las disposiziuns dals artitgels 673[^899] ed 862[^900].
+Sche societads anonimas, sche societads acziunaras commanditaras e sche associaziuns han – avant l’entrada en vigur da questa lescha – destinà en moda evidenta parts da lur facultad per fundar e per sustegnair instituziuns da prevenziun, han ellas d’adattar quests fonds entaifer 5 onns a las disposiziuns dals artitgels 673[^914] ed 862[^915].
 
-###### Art. 4[^901]
+###### Art. 4[^916]
 
 ## C. Prescripziuns concernent la bilantscha
 
@@ -16711,7 +16820,7 @@ Sche societads anonimas, sche societads acziunaras commanditaras e sche associaz
 
 ### II. ...
 
-###### Art. 6[^902]
+###### Art. 6[^917]
 
 ## D. Relaziuns da responsabladad dals associads
 
@@ -16719,7 +16828,7 @@ Sche societads anonimas, sche societads acziunaras commanditaras e sche associaz
 
 <sup>1</sup> Las midadas che las prescripziuns da questa lescha chaschunan per las relaziuns da responsabladad dals associads na pregiuditgeschan betg ils dretgs dals crediturs ch’existan il mument che la lescha entra en vigur.
 
-<sup>2</sup> Las associaziuns, da las qualas ils commembers stattan buns persunalmain per las obligaziuns da l’associaziun, e quai mo sin basa da la prescripziun da l’artitgel 689 dal Dretg d’obligaziuns vertent[^903] èn suttamess per 5 onns a las disposiziuns dal dretg vertent.
+<sup>2</sup> Las associaziuns, da las qualas ils commembers stattan buns persunalmain per las obligaziuns da l’associaziun, e quai mo sin basa da la prescripziun da l’artitgel 689 dal Dretg d’obligaziuns vertent[^918] èn suttamess per 5 onns a las disposiziuns dal dretg vertent.
 
 <sup>3</sup> Durant quest termin po la radunanza generala concluder cun la maioritad absoluta da las vuschs davart l’exclusiun totala u parziala da la responsabladad persunala u constatar expressivamain la responsabladad persunala. La prescripziun da l’artitgel 889 alinea 2 davart l’extrada na vegn betg applitgada.
 
@@ -16768,17 +16877,17 @@ Cambialas e schecs ch’èn vegnids emess avant l’entrada en vigur da questa l
 
 ###### Art. 13
 
-Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^904] davart la cuminanza da crediturs en cas d’obligaziuns d’emprest e dals conclus cumplettants dal Cussegl federal[^905] restan vinavant en vigur per ils cas, per ils quals ellas vegnissan applitgadas.
+Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^919] davart la cuminanza da crediturs en cas d’obligaziuns d’emprest e dals conclus cumplettants dal Cussegl federal[^920] restan vinavant en vigur per ils cas, per ils quals ellas vegnissan applitgadas.
 
 ## H. ...
 
-###### Art. 14[^906]
+###### Art. 14[^921]
 
 ## J. Midada da la Lescha federala davart scussiun e concurs
 
 ###### Art. 15
 
-...[^907]
+...[^922]
 
 ## K. Relaziun tar la Lescha da bancas
 
@@ -16786,19 +16895,19 @@ Las disposiziuns da l’Ordinaziun dals 20 da favrer 1918[^904] davart la cumina
 
 ###### Art. 16
 
-Las prescripziuns da la Lescha federala dals 8 da november 1934[^908] davart las bancas e cassas da spargn restan resalvadas.
+Las prescripziuns da la Lescha federala dals 8 da november 1934[^923] davart las bancas e cassas da spargn restan resalvadas.
 
 ### II. Midadas da singulas prescripziuns
 
 ###### Art. 17
 
-...[^909]
+...[^924]
 
 ## L. Aboliziun dal dretg civil federal
 
 ###### Art. 18
 
-Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns dal dretg civil da la Confederaziun che stattan en cuntradicziun cun quella, en spezial la terza partiziun dal Dretg d’obligaziuns che porta il titel: «Las societads commerzialas, vaglias e firmas commerzialas» (LF dals 14 da zercladur 1881[^910] davart il Dretg d’obligaziuns, art. 552–715 e 720–880).
+Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns dal dretg civil da la Confederaziun che stattan en cuntradicziun cun quella, en spezial la terza partiziun dal Dretg d’obligaziuns che porta il titel: «Las societads commerzialas, vaglias e firmas commerzialas» (LF dals 14 da zercladur 1881[^925] davart il Dretg d’obligaziuns, art. 552–715 e 720–880).
 
 ## M. Entrada en vigur da questa lescha
 
@@ -16806,17 +16915,17 @@ Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns dal d
 
 <sup>1</sup> Questa lescha entra en vigur il 1. da fanadur 1937.
 
-<sup>2</sup> Exceptà da quai è il chapitel davart la cuminanza da crediturs en cas d’obligaziuns d’emprest (art. 1157–1182); il Cussegl federal vegn a fixar l’entrada en vigur da quest chapitel.[^911]
+<sup>2</sup> Exceptà da quai è il chapitel davart la cuminanza da crediturs en cas d’obligaziuns d’emprest (art. 1157–1182); il Cussegl federal vegn a fixar l’entrada en vigur da quest chapitel.[^926]
 
 <sup>3</sup> Il Cussegl federal vegn incumbensà cun l’execuziun da questa lescha.
 
-# Disposiziuns finalas dal ventgasisavel titel[^912]
+# Disposiziuns finalas dal ventgasisavel titel[^927]
 
 ## A. Titel final dal Cudesch civil svizzer
 
 ###### Art. 1
 
-Il titel final dal Cudesch civil svizzer[^913] vala per questa lescha.
+Il titel final dal Cudesch civil svizzer[^928] vala per questa lescha.
 
 ## B. Adattaziuns al dretg nov
 
@@ -16852,7 +16961,7 @@ En cumplettaziun da l’artitgel 685*d*alinea 1 po la societad – sin basa da d
 
 ###### Art. 5
 
-Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dals titels 24–33 dal Dretg d’obligaziuns[^914] – mantegnì aczias cun dretg da votar che han ina valur nominala sut 10 francs, sco er societads, tar las qualas la valur nominala da las aczias pli grondas importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas, na ston betg adattar lur statuts a l’artitgel 693 alinea 2 segunda frasa. Ellas na dastgan dentant emetter naginas aczias novas pli, da las qualas la valur nominala importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas u main che 10 pertschient da la valur nominala da las aczias pli grondas.
+Societads che han – applitgond l’artitgel 10 da las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dals titels 24–33 dal Dretg d’obligaziuns[^929] – mantegnì aczias cun dretg da votar che han ina valur nominala sut 10 francs, sco er societads, tar las qualas la valur nominala da las aczias pli grondas importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas, na ston betg adattar lur statuts a l’artitgel 693 alinea 2 segunda frasa. Ellas na dastgan dentant emetter naginas aczias novas pli, da las qualas la valur nominala importa dapli che diesch giadas la valur nominala da las aczias pli pitschnas u main che 10 pertschient da la valur nominala da las aczias pli grondas.
 
 #### 4. Maioritads qualifitgadas
 
@@ -16864,7 +16973,7 @@ Sch’ina societad ha integrà – e quai mo cun repeter disposiziuns dal dretg 
 
 ###### Art. 7
 
-...[^915]
+...[^930]
 
 ## D. Referendum
 
@@ -16878,14 +16987,14 @@ Questa lescha è suttamessa al referendum facultativ.
 
 Il Cussegl federal fixescha l’entrada en vigur.
 
-# Disposiziuns finalas dal segund chapitel dal trentaquatteravel titel[^916]
+# Disposiziuns finalas dal segund chapitel dal trentaquatteravel titel[^931]
 
-- 1. e 2.[^917] …
+- 1. e 2.[^932] …
 - 3. Ils conclus da la cuminanza ch’èn vegnids prendids sin basa dal dretg vertent restan valaivels sut il dretg nov.
 - Per conclus che vegnan prendids suenter l’entrada en vigur da questa lescha èn decisivas las prescripziuns dal dretg nov.
 - Sch’in debitur ha dentant survegnì gia sin basa dal dretg vertent e tras conclus da la cuminanza dals debiturs facilitaziuns ch’èn egualas u che correspundan a quellas ch’èn previsas en l’artitgel 1170, ston ellas vegnir resguardadas adequatamain tar l’applicaziun da questa prescripziun.
 - Dal rest èn applitgablas las disposiziuns finalas e transitoricas da la Lescha federala dals 18 da december 1936 davart la revisiun dal ventgaquatteravel fin al trentatraisavel titel dal Dretg d’obligaziuns.
-- 4. Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns che cuntrafan a questa lescha, en spezial l’Ordinaziun dal Cussegl federal dals 20 da favrer 1918[^918] davart la cuminanza da crediturs en cas d’obligaziuns d’emprest.
+- 4. Cun l’entrada en vigur da questa lescha vegnan abolidas las disposiziuns che cuntrafan a questa lescha, en spezial l’Ordinaziun dal Cussegl federal dals 20 da favrer 1918[^933] davart la cuminanza da crediturs en cas d’obligaziuns d’emprest.
 - 5. Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
 [^1]: BBl 1905 II 1, 1909 III 725, 1911 I 845
@@ -16955,7 +17064,7 @@ Il Cussegl federal fixescha l’entrada en vigur.
 [^65]: Abolì tras la cifra II 1 da l’agiunta 2 da la LF dals 23 da mars 2001 davart credits da consum, cun effect dapi il 1. da schan. 2003 (AS 2002 3846; BBl 1999 III 3155).
 [^66]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
 [^67]: SR 221.301
-[^68]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun (AS 2004 2617; BBl 2000 4337). Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^68]: Integrà tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun (AS 2004 2617; BBl 2000 4337). Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^69]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
 [^70]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^71]: SR 272
@@ -17019,7 +17128,7 @@ Il Cussegl federal fixescha l’entrada en vigur.
 [^129]: Versiun tenor l’art. 117 da la LF davart l’assicuranza cunter la dischoccupaziun, en vigur dapi il 1. da schan. 1984 (AS 1982 2184; BBl 1980 III 489).
 [^130]: Versiun tenor l’art. 13 da la LF dals 6 d’oct. 1989 davart la lavur cun giuvenils, en vigur dapi il 1. da schan. 1991 (AS 1990 2007; BBl 1988 I 825).
 [^131]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da mars 2023 (diarias per il genitur survivent), en vigur dapi il 1. da schan. 2024 (AS 2023 680; BBl 2022 2515, 2742).
-[^132]: Versiun tenor la cifra 1 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 468; BBl 2019 7095, 7303).
+[^132]: Integrà tras la cifra 1 da l’agiunta da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 468; BBl 2019 7095, 7303).
 [^133]: Versiun tenor la cifra II 1 da la LF dals 20 da dec. 2019 davart la meglieraziun da la cumpatibilitad da l’activitad da gudogn cun la tgira da confamigliars, en vigur dapi il 1. da fan. 2021 (AS 2020 4525; BBl 2019 4103).
 [^134]: Integrà tras la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984 (AS 1984 580; BBl 1982 III201).
 [^135]: Versiun tenor la cifra I da la LF dals 16 da dec. 1983, en vigur dapi il 1. da fan. 1984 (AS 1984 580; BBl 1982 III201).
@@ -17356,453 +17465,468 @@ Il Cussegl federal fixescha l’entrada en vigur.
 [^466]: Expressiun tenor la cifra II 3 da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Questa midada è resguardada en l’entir decret.
 [^467]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^468]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^469]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^470]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^469]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS; BBl 2019 5193).
+[^470]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^471]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^472]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^473]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^474]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^475]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 33 LRC – AS 1974 1051).
-[^476]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^474]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^475]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^476]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 33 LRC – AS 1974 1051).
 [^477]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^478]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^479]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^480]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^481]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^482]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^483]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^484]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^479]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^480]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^481]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^482]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^483]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^484]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^485]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^486]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^487]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^488]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^489]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^486]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^487]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^488]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^489]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^490]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^491]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^492]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^491]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^492]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^493]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^494]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^495]: SR 952.0
-[^496]: SR 954.1
-[^497]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^498]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^499]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^500]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^501]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^502]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^494]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^495]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^496]: SR 952.0
+[^497]: SR 954.1
+[^498]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^499]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^500]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^501]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^502]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^503]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^504]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
-[^505]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^506]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^507]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^508]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^509]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^510]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^504]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^505]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
+[^506]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^507]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^508]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^509]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^510]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^511]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^512]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^513]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^512]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^513]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^514]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^515]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^516]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^517]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Abolì tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, cun effect dapi il 1. da matg 2021 (AS 2019 3161; BBl 2019 279).
-[^518]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^519]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Abolì tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, cun effect dapi il 1. da matg 2021 (AS 2019 3161; BBl 2019 279).
-[^520]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da matg 2021 (AS 2019 3161; BBl 2019 279).
-[^521]: Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da matg 2021 (AS 2019 3161; BBl 2019 279).
-[^522]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^523]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^524]: SR 272
-[^525]: SR 291
-[^526]: Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^527]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^515]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^516]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^517]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^518]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Abolì tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, cun effect dapi il 1. da matg 2021 (AS 2019 3161; BBl 2019 279).
+[^519]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^520]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Abolì tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, cun effect dapi il 1. da matg 2021 (AS 2019 3161; BBl 2019 279).
+[^521]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da matg 2021 (AS 2019 3161; BBl 2019 279).
+[^522]: Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da matg 2021 (AS 2019 3161; BBl 2019 279).
+[^523]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^524]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^525]: SR 272
+[^526]: SR 291
+[^527]: Versiun tenor la cifra I 1 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
 [^528]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^529]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^529]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^530]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^531]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^532]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
-[^533]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^534]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^535]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^532]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^533]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
+[^534]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^535]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^536]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^537]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^537]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^538]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^539]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^539]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^540]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^541]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^542]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^543]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^544]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^545]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^546]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^545]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^546]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^547]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^548]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^548]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^549]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^550]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns dal dretg d’aczias, d’associaziuns, dal register da commerzi e da firmas) (AS 2007 4791; BBl 2002 3148, 2004 3969). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^551]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^552]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^553]: SR 952.0
-[^554]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^550]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^551]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns dal dretg d’aczias, d’associaziuns, dal register da commerzi e da firmas) (AS 2007 4791; BBl 2002 3148, 2004 3969). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^552]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^553]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^554]: SR 952.0
 [^555]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^556]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^557]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^558]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^556]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^557]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^558]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^559]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^560]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^561]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^562]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
-[^563]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^564]: Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^565]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^566]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^567]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^560]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^561]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^562]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^563]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
+[^564]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^565]: Abolì tras la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^566]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^567]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^568]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^569]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^570]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^569]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^570]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^571]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^572]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^573]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^574]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^575]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^576]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^577]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^578]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^572]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^573]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^574]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^575]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^576]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^577]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^578]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^579]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^580]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^580]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^581]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^582]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^583]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^584]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^585]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 33 LRC – AS 1974 1051).
-[^586]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^587]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^588]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^589]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^590]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^591]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^592]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^593]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas; AS 2007 4791; BBl 2002 3148, 2004 3969). Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^594]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^595]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^596]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^597]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^598]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^599]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^600]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^601]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^602]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
-[^603]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^604]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^605]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^606]: SR 281.1
-[^607]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^608]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^609]: Versiun tenor la cifra I 1 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^610]: Versiun tenor la cifra 1 da la LF dals 17 da zer. 2011 (dretg da revisiun), en vigur dapi il 1. da schan. 2012 (AS 2011 5863; BBl 2008 159). Guardar er disp. trans. da questa midada.
-[^611]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^612]: SR 221.302
-[^613]: SR 221.302
-[^614]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^615]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^616]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^582]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^583]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^584]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^585]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^586]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 33 LRC – AS 1974 1051).
+[^587]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^588]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^589]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^590]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^591]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^592]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^593]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^594]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas; AS 2007 4791; BBl 2002 3148, 2004 3969). Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^595]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^596]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 (AS 1992 733; BBl 1983 II 745). Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^597]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^598]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^599]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^600]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^601]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^602]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^603]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991, cun effect dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
+[^604]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^605]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^606]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^607]: SR 281.1
+[^608]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^609]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^610]: Versiun tenor la cifra I 1 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^611]: Versiun tenor la cifra 1 da la LF dals 17 da zer. 2011 (dretg da revisiun), en vigur dapi il 1. da schan. 2012 (AS 2011 5863; BBl 2008 159). Guardar er disp. trans. da questa midada.
+[^612]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^613]: Integrà la segunda frasa tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^614]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^615]: SR 221.302
+[^616]: SR 221.302
 [^617]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^618]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^619]: Versiun tenor la cifra II da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da schan. 2021, cifra 4 en vigur dapi il 1. da matg 2021 (AS 2019 3161, 2020 957; BBl 2019 279).
-[^620]: Integrà tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^621]: Integrà tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
-[^622]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023, art. 734f en vigur dapi il 1. da schan. 2021 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^623]: Guardar er art. 4 da las disp. trans. da la midada dals 19 da zer. 2020 a la fin dal text.
-[^624]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^625]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^626]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^627]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-[^628]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^629]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^630]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
+[^618]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^619]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^620]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^621]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^622]: Versiun tenor la cifra II da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da schan. 2021, cifra 4 en vigur dapi il 1. da matg 2021 (AS 2019 3161, 2020 957; BBl 2019 279).
+[^623]: Integrà tras la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^624]: Integrà tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
+[^625]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023, art. 734f en vigur dapi il 1. da schan. 2021 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^626]: Guardar er art. 4 da las disp. trans. da la midada dals 19 da zer. 2020 a la fin dal text.
+[^627]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^628]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^629]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^630]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
 [^631]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^632]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^633]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^634]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^635]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^636]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-[^637]: Abolì tras la cifra 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^638]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^639]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^640]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^632]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^633]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745).
+[^634]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^635]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^636]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^637]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^638]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^639]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+[^640]: Abolì tras la cifra 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901).
 [^641]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^642]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^642]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^643]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^644]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^645]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^646]: SR 281.1
-[^647]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^644]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^645]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^646]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^647]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^648]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^649]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^650]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^651]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^649]: SR 281.1
+[^650]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^651]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
 [^652]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^653]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 III 2829).
-[^654]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^655]: Expressiun tenor la cifra II 2 da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Questa midada è resguardada en l’entir decret.
-[^656]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
-[^657]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^658]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^659]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-[^660]: Versiun tenor la cifra I 2 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^661]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^662]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^663]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^653]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^654]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^655]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^656]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 III 2829).
+[^657]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^658]: Expressiun tenor la cifra II 2 da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II 745). Questa midada è resguardada en l’entir decret.
+[^659]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^660]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^661]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^662]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+[^663]: Versiun tenor la cifra I 2 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^664]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^665]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^666]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^667]: Integrà tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi) (AS 2020 957; BBl 2015 3617). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^665]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^666]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^667]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^668]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^669]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^670]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^671]: Abolì tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), cun effect dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
+[^670]: Integrà tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi) (AS 2020 957; BBl 2015 3617). Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^671]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^672]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^673]: Versiun tenor la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
-[^674]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^673]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^674]: Abolì tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), cun effect dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
 [^675]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^676]: Versiun tenor la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
-[^677]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^678]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^679]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 (AS 2019 3161; BBl 2019 279).
-[^680]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^681]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^682]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^683]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^684]: Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^685]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^677]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^678]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^679]: Versiun tenor la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
+[^680]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^681]: Integrà la segunda frasa tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^682]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^683]: Integrà tras la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012 (AS 2015 1389; BBl 2014 605). Versiun tenor la cifra I 1 da la LF dals 21 da zer. 2019 davart la realisaziun da las recumandaziuns dal Forum global per la transparenza ed il barat d’infurmaziuns per intents fiscals, en vigur dapi il 1. da nov. 2019 (AS 2019 3161; BBl 2019 279).
+[^684]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^685]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^686]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^687]: Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^688]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^689]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^687]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^688]: Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^689]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^690]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^691]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^692]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^693]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^694]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^695]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^691]: Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^692]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^693]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^694]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^695]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^696]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^697]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^698]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^699]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^697]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^698]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^699]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^700]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^701]: Versiun tenor la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
-[^702]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^703]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^701]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^702]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^703]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^704]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^705]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^705]: Versiun tenor la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
 [^706]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^707]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^707]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^708]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^709]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^709]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^710]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^711]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^712]: Abolì tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), cun effect dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
-[^713]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^714]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^715]: SR 221.229.1
-[^716]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^717]: Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^718]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^719]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^720]: Expressiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
-[^721]: Abolì tras la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^722]: Abolì tras la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2004 davart la surveglianza da las interpresas d’assicuranza, cun effect dapi il 1. da schan. 2006 (AS 2005 5269; BBl 2003 3789).
-[^723]: Abolì tras la cifra I litera b da la LF dals 21 da mars 1958, cun effect dapi il 1. da fan. 1958 (AS 1958 379; BBl 1956 II825).
-[^724]: SR 281.1
-[^725]: Versiun tenor la cifra II 10 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d'avust. 2008 (AS 2008 3437; BBl 2007 6121).
-[^726]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^727]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
-[^728]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^729]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^730]: Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^731]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^732]: Versiun da l’emprima frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^733]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^734]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-[^735]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^736]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^737]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-[^738]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^739]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^711]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^712]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^713]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^714]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^715]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^716]: Abolì tras la cifra I 2 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), cun effect dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
+[^717]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^718]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^719]: SR 221.229.1
+[^720]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^721]: Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^722]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^723]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^724]: Expressiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^725]: Abolì tras la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), cun effect dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^726]: Abolì tras la cifra II 1 da l’agiunta da la LF dals 17 da dec. 2004 davart la surveglianza da las interpresas d’assicuranza, cun effect dapi il 1. da schan. 2006 (AS 2005 5269; BBl 2003 3789).
+[^727]: Abolì tras la cifra I litera b da la LF dals 21 da mars 1958, cun effect dapi il 1. da fan. 1958 (AS 1958 379; BBl 1956 II825).
+[^728]: SR 281.1
+[^729]: Versiun tenor la cifra II 10 da la LF dals 20 da mars 2008 davart la rectificaziun formala dal dretg federal, en vigur dapi il 1. d’avust. 2008 (AS 2008 3437; BBl 2007 6121).
+[^730]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^731]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^732]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^733]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^734]: Versiun tenor la cifra I 3 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
+[^735]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^736]: Versiun da l’emprima frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^737]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^738]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+[^739]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^740]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^741]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
-[^742]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^743]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^744]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^745]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^746]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^747]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^748]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^749]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^750]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
-[^751]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^741]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, en vigur dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+[^742]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^743]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^744]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^745]: Versiun tenor la cifra I 2 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da fan. 2015 (AS 2015 1389; BBl 2014 605).
+[^746]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^747]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^748]: Abolì tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^749]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^750]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^751]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^752]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^753]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^754]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^755]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+[^753]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^754]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^755]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
 [^756]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^757]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^757]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^758]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^759]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^760]: Versiun da l’emprima frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^761]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I217). Guardar disp. fin. e trans. dals titels XXIV–XXXIII a la fin dal DO.
-[^762]: Versiun tenor la cifra I 1 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021, art. 928b e 928c en vigur dapi il 1. d’avr. 2020 (AS 2020 957; BBl 2015 3617).
-[^763]: Expressiun tenor la cifra 3 da l’agiunta da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
-[^764]: SR 431.03
-[^765]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^766]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^767]: SR 951.31
-[^768]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^769]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
-[^770]: Ussa: firma.
-[^771]: Ussa: firma.
-[^772]: Abolì tras la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), cun effect dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305). Guardar dentant disp. trans. da questa midada a la fin dal text.
-[^773]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^774]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
-[^775]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305). Guardar dentant disp. trans. da questa midada a la fin dal text.
-[^776]: Abolì tras la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), cun effect dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
-[^777]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^778]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^779]: Integrà tras la cifra 2 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^780]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^781]: Versiun tenor la cifra I 2 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589). Guardar er disp. trans. da questa midada a la fin dal text.
-[^782]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (cuntraproposta indirecta a l’iniziativa dal pievel «Per interpresas responsablas – per proteger ils umans e l’ambient»), en vigur dapi il 1. da schan. 2022 (AS 2021 846; BBl 2017 399).
-[^783]: SR 210
-[^784]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^785]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^786]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^787]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^788]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^789]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^790]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^791]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^792]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^793]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^794]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^795]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^796]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^797]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^798]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^799]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^800]: Abolì tras la cifra I da la LF dals 22 da dec. 1999, cun effect dapi il 1. da zer. 2002 (AS 2002 949; BBl 1999 5149).
-[^801]: Integrà tras las cifras I e III 1 da la LF dals 19 da zer. 2020 (cuntraproposta indirecta a l’iniziativa dal pievel «Per interpresas responsablas – per proteger ils umans e l’ambient»), en vigur dapi il 1. da schan. 2022 (AS 2021 846; BBl 2017 399). Guardar er disp. trans. da questa midada a la fin dal text.
-[^802]: SR 221.302
-[^803]: Oriundamain: sisavel chapitel ed art. 964a–964f. Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2021 (AS 2020 4005; BBl 2017 399). Guardar er art. 7 da las disp. trans. da questa midada a la fin dal text.
-[^804]: Integrà tras las cifras I e III 1 da la LF dals 19 da zer. 2020 (cuntraproposta indirecta a l’iniziativa dal pievel «Per interpresas responsablas – per proteger ils umans e l’ambient»), en vigur dapi il 1. da schan. 2022 (AS 2021 846; BBl 2017 399). Guardar er disp. trans. da questa midada a la fin dal text.
-[^805]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Guardar disp. fin. e trans. dals titels XXIV–XXXIII a la fin dal DO.
-[^806]: Expressiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
-[^807]: Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^808]: Integrà tras la cifra 3 da l’agiunta da la L da vaglias contabilisadas dals 3 d’oct. 2008, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^809]: Integrà tras la cifra 3 da l’agiunta da la L da vaglias contabilisadas dals 3 d’oct. 2008, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^810]: Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^811]: Integrà tras la cifra 3 da l’agiunta da la L da vaglias contabilisadas dals 3 d’oct. 2008, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^812]: Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^813]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^814]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^815]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^816]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^817]: SR 210
-[^818]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^819]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^820]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 III 2829).
-[^821]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 III 2829).
-[^822]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^823]: Versiun tenor la cifra II 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas dal dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^824]: Versiun tenor la cifra II 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la Banca naziunala svizra, en vigur dapi il 1. da matg 2004 (AS 2004 1985; BBl 2002 6097).
-[^825]: En il text franzos e talian consista quest artitgel d’in unic alinea.
-[^826]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 III 2829).
-[^827]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^828]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; SR 173.110.3).
-[^829]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la Banca naziunala svizra, en vigur dapi il 1. da matg 2004 (AS 2004 1985; BBl 2002 6097).
-[^830]: SR 952.0
-[^831]: SR 952.0
-[^832]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; SR 173.110.3).
-[^833]: SR 281.1
-[^834]: SR 281.1
-[^835]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^836]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
-[^837]: Abolì tras la cifra 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901).
-[^838]: Versiun tenor la cifra I da la LF dal 1. d’avr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 791 801; BBl 1947 III 869). Guardar disp. fin. da quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO.
-[^839]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^840]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^841]: SR 281.1
-[^842]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^843]: SR 281.1
-[^844]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 2021 (insolvenza e garanzia dals deposits), en vigur dapi il 1. da schan. 2023 (AS 2022 732; BBl 2020 6359).
-[^845]: SR 210
-[^846]: Las modificaziuns pon vegnir consultadas en la AS 27 317.
-[^847]: [BS 1 173; AS 1962 789 art. 11 al. 3, 1978 712 art. 89 lit. b]
-[^848]: Integrà tras la cifra II da la LF dals 23 da mars 1962, en vigur dapi il 1. da schan. 1963 (AS 1962 1047; BBl 1960 I 523).
-[^849]: Las modificaziuns pon vegnir consultadas en la AS 1962 1047.
-[^850]: Las modificaziuns pon vegnir consultadas en la AS 1962 1047.
-[^851]: Quests artitgels èn ussa abolids.
-[^852]: Integrà tras la cifra III da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^853]: AS 53 185
-[^854]: AS 53 185
-[^855]: AS 2011 5863; BBl 2008 1589
-[^856]: AS 2012 6679; BBl 2008 1589
-[^857]: SR 210
-[^858]: AS 2015 1389; BBl 2014 605
-[^859]: SR 210
-[^860]: AS 2016 1507; BBl 2014 9305
-[^861]: SR 210
-[^862]: AS 2020 957; BBl 2015 3617
-[^863]: SR 210
-[^864]: AS 2019 3161; BBl 2019 279
-[^865]: SR 210
-[^866]: AS 2020 4005; 2021 846 cifra III 1; 2022 109; BBl 2017 399
-[^867]: SR 210
-[^868]: AS 2021 846; BBl 2017 399
-[^869]: Integrà tras la cifra II da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 (AS 1990 802; BBl 1985 I1389).
-[^870]: [AS 1972 1502; 1977 1269; 1982 1234; 1987 1189]
-[^871]: Las modificaziuns pon vegnir consultadas en la AS 1990 802.
-[^872]: Integrà tras la cifra II da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^873]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
-[^874]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
-[^875]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
-[^876]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
-[^877]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
-[^878]: [BS 8 281; AS 1959 858; 1964 965 cifras I–III, 1968 64; 1977 2249 cifra I 611; 1978 1836 agiunta cifra 4; 1982 196, 1676 agiunta cifra 1, 2184 art. 114; 1990 1091; 1991 362 cifra II 412; 1992 288 agiunta cifra 37, 2350; 1995 511. AS 1995 1328 agiunta cifra 1]
-[^879]: SR 821.41
-[^880]: [BS 8 229; AS 1951 1231 art. 14 al. 2; 1966 57 art. 68. AS 1983 108 art. 21 cifra 3]
-[^881]: [BS 2 776; AS 1966 57 art. 69]
-[^882]: [AS 1949 II 1293]
-[^883]: [AS 1953 1073; 1954 1364 art. 1; 1958 659; 1959 588; 1960 1279; 1962 203, 1144 art. 14, 1412; 1967 722; 1968 92; 1974 763; 1975 1088; 1977 2249 cifra I, 921, 942, 931; 1979 2058; 1982 1676 agiunta cifra 6; 1988 640; 1989 504 art. 33 lit. c; 1991 362 cifra II 51; 857 agiunta cifra 25; 2611; 1992 1860 art. 75 cifra 5, 1986 art. 36 al. 1; 1993 1410 art. 92 cifra 4, 1571, 2080 agiunta cifra 11; 1994 28; 1995 1469 art. 59 cifra 3, 1837, 3517 cifra I 2; 1996 2588 agiunta cifra 2, 2783; 1997 1187, 1190; 1998 1822. AS 1998 3033 agiunta lit. c]
-[^884]: SR 834.1. Ussa: LF davart l’urden da cumpensaziun dal gudogn per persunas che prestan servetsch ed en cas d’ina maternitad (L davart l’urden da cumpensaziun dal gudogn, LCG).
-[^885]: SR 221.215.311
-[^886]: [AS 1962 1089; 1964 487 art. 22 al. 2 lit. b;1968 1025 art. 35; 1969 310 cifra III; 1971 751; 1978 50, 570; 1985 1649; 1990 1882 agiunta cifra 7; 1992 288 agiunta cifra 22; 1993 2043 agiunta cifra 3; 1994 2626 art. 71]
-[^887]: [AS 1965 321, 428; 1968 86; 1972 1681; 1975 1078 cifra III; 1977 2249 cifra I 331. AS 1979 1687 art. 75]
-[^888]: Quest artitgel è ussa abolì.
-[^889]: SR 822.11
-[^890]: Il 1. da schan. 1972
-[^891]: Versiun tenor la cifra I da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1977 (AS 1976 1972; BBl 1976 I 1269).
-[^892]: Integrà tras la cifra II da la LF dals 4 da favr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 802 808; BBl 1947 III661).
-[^893]: Las modificaziuns pon vegnir consultadas en la AS 1949 I 802.
-[^894]: Integrà tras la cifra II da la LF dals 10 da dec. 1941, en vigur dapi il 1. da fan. 1942 (AS 58 279 290 644; BBl 1939 II 841).
-[^895]: SR 631.0
-[^896]: Versiun tenor la cifra 2 da l’agiunta da la L da dazi dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
-[^897]: Integrà tras la LF dals 18 da dec. 1936 (AS 53 185; BBl 1928 I 205, 1932 I217).
-[^898]: SR 210
-[^899]: Quest artitgel ha ussa ina nova versiun.
-[^900]: Quest artitgel ha ussa ina nova versiun.
-[^901]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
-[^902]: Senza impurtanza.
-[^903]: AS 27 317
-[^904]: [AS 34 231; 35 297; 36 623 893]
-[^905]: [AS 51 673; 53 454; 57 1514; 58 934; 62 1088; 63 1342]
-[^906]: Abolì tras la cifra I litera c da l’agiunta da la LF dals 18 da dec. 1987 davart il dretg internaziunal privat, cun effect dapi il 1. da schan. 1989 (AS 1988 1776; BBl 1983 I 263).
-[^907]: Las modificaziuns pon vegnir consultadas en la AS 53 185.
-[^908]: SR 952.0
-[^909]: Las modificaziuns pon vegnir consultadas en la AS 53 185.
-[^910]: [AS 5 635, 11 490; BS 2 784 art. 103 al. 1; BS 2 3 titel final art. 60 al. 2]
-[^911]: Questa part è vegnida messa en vigur en la versiun da la LF dal 1. d’avr. 1949. Pertutgant il text da la versiun oriunda guardar AS 53 185.
-[^912]: Integrà tras la cifra III da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^759]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+[^760]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^761]: Versiun tenor la cifra I da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^762]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^763]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^764]: Versiun da l’emprima frasa tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^765]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I217). Guardar disp. fin. e trans. dals titels XXIV–XXXIII a la fin dal DO.
+[^766]: Versiun tenor la cifra I 1 da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021, art. 928b e 928c en vigur dapi il 1. d’avr. 2020 (AS 2020 957; BBl 2015 3617).
+[^767]: SR 311.0
+[^768]: SR 321.0
+[^769]: SR 311.1
+[^770]: SR 330
+[^771]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^772]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^773]: Integrà tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^774]: Versiun tenor la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^775]: Versiun tenor la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^776]: Integrà la segunda frasa tras la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^777]: Expressiun tenor la cifra 3 da l’agiunta da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^778]: SR 431.03
+[^779]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^780]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^781]: SR 951.31
+[^782]: Versiun tenor la cifra I 1 da la LF dals 18 da mars 2022 davart il cumbat cunter il concurs abusiv, en vigur dapi il 1. da schan. 2025 (AS 2023 628; BBl 2019 5193).
+[^783]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^784]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
+[^785]: Ussa: firma.
+[^786]: Ussa: firma.
+[^787]: Abolì tras la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), cun effect dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305). Guardar dentant disp. trans. da questa midada a la fin dal text.
+[^788]: Abolì tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), cun effect dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^789]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
+[^790]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), en vigur dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305). Guardar dentant disp. trans. da questa midada a la fin dal text.
+[^791]: Abolì tras la cifra I da la LF dals 25 da sett. 2015 (dretg da firmas), cun effect dapi il 1. da fan. 2016 (AS 2016 1507; BBl 2014 9305).
+[^792]: Integrà tras la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^793]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^794]: Integrà tras la cifra 2 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^795]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^796]: Versiun tenor la cifra I 2 da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589). Guardar er disp. trans. da questa midada a la fin dal text.
+[^797]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (cuntraproposta indirecta a l’iniziativa dal pievel «Per interpresas responsablas – per proteger ils umans e l’ambient»), en vigur dapi il 1. da schan. 2022 (AS 2021 846; BBl 2017 399).
+[^798]: SR 210
+[^799]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^800]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^801]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^802]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^803]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^804]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^805]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^806]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^807]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^808]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^809]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^810]: Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^811]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^812]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^813]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^814]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^815]: Abolì tras la cifra I da la LF dals 22 da dec. 1999, cun effect dapi il 1. da zer. 2002 (AS 2002 949; BBl 1999 5149).
+[^816]: Integrà tras las cifras I e III 1 da la LF dals 19 da zer. 2020 (cuntraproposta indirecta a l’iniziativa dal pievel «Per interpresas responsablas – per proteger ils umans e l’ambient»), en vigur dapi il 1. da schan. 2022 (AS 2021 846; BBl 2017 399). Guardar er disp. trans. da questa midada a la fin dal text.
+[^817]: SR 221.302
+[^818]: Oriundamain: sisavel chapitel ed art. 964a–964f. Integrà tras la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2021 (AS 2020 4005; BBl 2017 399). Guardar er art. 7 da las disp. trans. da questa midada a la fin dal text.
+[^819]: Integrà tras las cifras I e III 1 da la LF dals 19 da zer. 2020 (cuntraproposta indirecta a l’iniziativa dal pievel «Per interpresas responsablas – per proteger ils umans e l’ambient»), en vigur dapi il 1. da schan. 2022 (AS 2021 846; BBl 2017 399). Guardar er disp. trans. da questa midada a la fin dal text.
+[^820]: Versiun tenor la LF dals 18 da dec. 1936, en vigur dapi il 1. da fan. 1937 (AS 53 185; BBl 1928 I 205, 1932 I 217). Guardar disp. fin. e trans. dals titels XXIV–XXXIII a la fin dal DO.
+[^821]: Expressiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^822]: Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^823]: Integrà tras la cifra 3 da l’agiunta da la L da vaglias contabilisadas dals 3 d’oct. 2008, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^824]: Integrà tras la cifra 3 da l’agiunta da la L da vaglias contabilisadas dals 3 d’oct. 2008, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^825]: Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^826]: Integrà tras la cifra 3 da l’agiunta da la L da vaglias contabilisadas dals 3 d’oct. 2008, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^827]: Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^828]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^829]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^830]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^831]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^832]: SR 210
+[^833]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^834]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^835]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 III 2829).
+[^836]: Abolì tras la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 III 2829).
+[^837]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^838]: Versiun tenor la cifra II 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas dal dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^839]: Versiun tenor la cifra II 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la Banca naziunala svizra, en vigur dapi il 1. da matg 2004 (AS 2004 1985; BBl 2002 6097).
+[^840]: En il text franzos e talian consista quest artitgel d’in unic alinea.
+[^841]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 III 2829).
+[^842]: Versiun tenor la cifra I da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^843]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; SR 173.110.3).
+[^844]: Versiun tenor la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la Banca naziunala svizra, en vigur dapi il 1. da matg 2004 (AS 2004 1985; BBl 2002 6097).
+[^845]: SR 952.0
+[^846]: SR 952.0
+[^847]: Concernent ils termins legals dal dretg federal e concernent ils termins che vegnan fixads da las autoritads confurm al dretg federal ha la sonda oz il medem status sco in firà renconuschì (art. 1 da la LF dals 21 da zer. 1963 davart il curs dals termins las sondas; SR 173.110.3).
+[^848]: SR 281.1
+[^849]: SR 281.1
+[^850]: Versiun tenor la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^851]: Integrà tras la cifra I 1 da la LF dals 25 da sett. 2020 davart l’adattaziun dal dretg federal als svilups da la tecnologia dals registers electronics distribuids, en vigur dapi il 1. da favr. 2021 (AS 2021 33; BBl 2020 233).
+[^852]: Abolì tras la cifra 1 da l’agiunta da la LF dals 15 da zer. 2018 davart ils servetschs finanziars, cun effect dapi il 1. da schan. 2020 (AS 2019 4417; BBl 2015 8901).
+[^853]: Versiun tenor la cifra I da la LF dal 1. d’avr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 791 801; BBl 1947 III 869). Guardar disp. fin. da quest chapitel (segund chapitel dal titel XXXIV) a la fin dal DO.
+[^854]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^855]: Versiun tenor la cifra II 5 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^856]: SR 281.1
+[^857]: Versiun tenor la cifra I 3 da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^858]: SR 281.1
+[^859]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 17 da dec. 2021 (insolvenza e garanzia dals deposits), en vigur dapi il 1. da schan. 2023 (AS 2022 732; BBl 2020 6359).
+[^860]: SR 210
+[^861]: Las modificaziuns pon vegnir consultadas en la AS 27 317.
+[^862]: [BS 1 173; AS 1962 789 art. 11 al. 3, 1978 712 art. 89 lit. b]
+[^863]: AS 1962 1047; BBl 1960 I 523
+[^864]: Las modificaziuns pon vegnir consultadas en la AS 1962 1047.
+[^865]: Las modificaziuns pon vegnir consultadas en la AS 1962 1047.
+[^866]: Quests artitgels èn ussa abolids.
+[^867]: AS 2007 4791; BBl 2002 3148, 2004 3969
+[^868]: AS 53 185
+[^869]: AS 53 185
+[^870]: AS 2011 5863; BBl 2008 1589
+[^871]: AS 2012 6679; BBl 2008 1589
+[^872]: SR 210
+[^873]: AS 2015 1389; BBl 2014 605
+[^874]: SR 210
+[^875]: AS 2016 1507; BBl 2014 9305
+[^876]: SR 210
+[^877]: AS 2020 957; BBl 2015 3617
+[^878]: SR 210
+[^879]: AS 2019 3161; BBl 2019 279
+[^880]: SR 210
+[^881]: AS 2020 4005; 2021 846 cifra III 1; 2022 109; BBl 2017 399
+[^882]: SR 210
+[^883]: AS 2021 846; BBl 2017 399
+[^884]: Integrà tras la cifra II da la LF dals 15 da dec. 1989, en vigur dapi il 1. da fan. 1990 (AS 1990 802; BBl 1985 I1389).
+[^885]: [AS 1972 1502; 1977 1269; 1982 1234; 1987 1189]
+[^886]: Las modificaziuns pon vegnir consultadas en la AS 1990 802.
+[^887]: Integrà tras la cifra II da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^888]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
+[^889]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
+[^890]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
+[^891]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
+[^892]: Las modificaziuns pon vegnir consultadas en la AS 1971 1465.
+[^893]: [BS 8 281; AS 1959 858; 1964 965 cifras I–III, 1968 64; 1977 2249 cifra I 611; 1978 1836 agiunta cifra 4; 1982 196, 1676 agiunta cifra 1, 2184 art. 114; 1990 1091; 1991 362 cifra II 412; 1992 288 agiunta cifra 37, 2350; 1995 511. AS 1995 1328 agiunta cifra 1]
+[^894]: SR 821.41
+[^895]: [BS 8 229; AS 1951 1231 art. 14 al. 2; 1966 57 art. 68. AS 1983 108 art. 21 cifra 3]
+[^896]: [BS 2 776; AS 1966 57 art. 69]
+[^897]: [AS 1949 II 1293]
+[^898]: [AS 1953 1073; 1954 1364 art. 1; 1958 659; 1959 588; 1960 1279; 1962 203, 1144 art. 14, 1412; 1967 722; 1968 92; 1974 763; 1975 1088; 1977 2249 cifra I, 921, 942, 931; 1979 2058; 1982 1676 agiunta cifra 6; 1988 640; 1989 504 art. 33 lit. c; 1991 362 cifra II 51; 857 agiunta cifra 25; 2611; 1992 1860 art. 75 cifra 5, 1986 art. 36 al. 1; 1993 1410 art. 92 cifra 4, 1571, 2080 agiunta cifra 11; 1994 28; 1995 1469 art. 59 cifra 3, 1837, 3517 cifra I 2; 1996 2588 agiunta cifra 2, 2783; 1997 1187, 1190; 1998 1822. AS 1998 3033 agiunta lit. c]
+[^899]: SR 834.1. Ussa: LF davart l’urden da cumpensaziun dal gudogn per persunas che prestan servetsch ed en cas d’ina maternitad (L davart l’urden da cumpensaziun dal gudogn, LCG).
+[^900]: SR 221.215.311
+[^901]: [AS 1962 1089; 1964 487 art. 22 al. 2 lit. b;1968 1025 art. 35; 1969 310 cifra III; 1971 751; 1978 50, 570; 1985 1649; 1990 1882 agiunta cifra 7; 1992 288 agiunta cifra 22; 1993 2043 agiunta cifra 3; 1994 2626 art. 71]
+[^902]: [AS 1965 321, 428; 1968 86; 1972 1681; 1975 1078 cifra III; 1977 2249 cifra I 331. AS 1979 1687 art. 75]
+[^903]: Quest artitgel è ussa abolì.
+[^904]: SR 822.11
+[^905]: Il 1. da schan. 1972
+[^906]: Versiun tenor la cifra I da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1977 (AS 1976 1972; BBl 1976 I 1269).
+[^907]: Integrà tras la cifra II da la LF dals 4 da favr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 802 808; BBl 1947 III661).
+[^908]: Las modificaziuns pon vegnir consultadas en la AS 1949 I 802.
+[^909]: Integrà tras la cifra II da la LF dals 10 da dec. 1941, en vigur dapi il 1. da fan. 1942 (AS 58 279 290 644; BBl 1939 II 841).
+[^910]: SR 631.0
+[^911]: Versiun tenor la cifra 2 da l’agiunta da la L da dazi dals 18 da mars 2005, en vigur dapi il 1. da matg 2007 (AS 2007 1411; BBl 2004 567).
+[^912]: Integrà tras la LF dals 18 da dec. 1936 (AS 53 185; BBl 1928 I 205, 1932 I217).
 [^913]: SR 210
-[^914]: Guardar annotaziun numnada survart.
-[^915]: Las modificaziuns pon vegnir consultadas en la AS 1992 733.
-[^916]: Integrà tras la cifra II da la LF dal 1. d’avr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 791 801; BBl 1947 III 869).
-[^917]: Las modificaziuns pon vegnir consultadas en la AS 1949 I 791.
-[^918]: [AS 34 231; AS 35 297; AS 36 623, 893]
+[^914]: Quest artitgel ha ussa ina nova versiun.
+[^915]: Quest artitgel ha ussa ina nova versiun.
+[^916]: Abolì tras la cifra 2 da l’agiunta da la L dals 3 d’oct. 2003 davart la fusiun, cun effect dapi il 1. da fan. 2004 (AS 2004 2617; BBl 2000 4337).
+[^917]: Senza impurtanza.
+[^918]: AS 27 317
+[^919]: [AS 34 231; 35 297; 36 623 893]
+[^920]: [AS 51 673; 53 454; 57 1514; 58 934; 62 1088; 63 1342]
+[^921]: Abolì tras la cifra I litera c da l’agiunta da la LF dals 18 da dec. 1987 davart il dretg internaziunal privat, cun effect dapi il 1. da schan. 1989 (AS 1988 1776; BBl 1983 I 263).
+[^922]: Las modificaziuns pon vegnir consultadas en la AS 53 185.
+[^923]: SR 952.0
+[^924]: Las modificaziuns pon vegnir consultadas en la AS 53 185.
+[^925]: [AS 5 635, 11 490; BS 2 784 art. 103 al. 1; BS 2 3 titel final art. 60 al. 2]
+[^926]: Questa part è vegnida messa en vigur en la versiun da la LF dal 1. d’avr. 1949. Pertutgant il text da la versiun oriunda guardar AS 53 185.
+[^927]: Integrà tras la cifra III da la LF dals 4 d’oct. 1991, en vigur dapi il 1. da fan. 1992 (AS 1992 733; BBl 1983 II745).
+[^928]: SR 210
+[^929]: Guardar annotaziun numnada survart.
+[^930]: Las modificaziuns pon vegnir consultadas en la AS 1992 733.
+[^931]: Integrà tras la cifra II da la LF dal 1. d’avr. 1949, en vigur dapi il 1. da schan. 1950 (AS 1949 I 791 801; BBl 1947 III 869).
+[^932]: Las modificaziuns pon vegnir consultadas en la AS 1949 I 791.
+[^933]: [AS 34 231; AS 35 297; AS 36 623, 893]
