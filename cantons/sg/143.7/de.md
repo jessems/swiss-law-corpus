@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.7"
 title: "Verordnung über die Versicherungskasse für das Staatspersonal"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/238299/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16076"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Versicherungskasse für das Staatspersonal
-vom 5. September 1989 (Stand 1. Januar 2021)
+vom 5. September 1989 (Stand 1. Januar 2025)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -95,8 +95,8 @@ b)* das Personal der Gebäudeversicherung des Kantons St.Gallen;
 c) das Personal der Universität St.Gallen;
 d) das Personal des Rheinunternehmens;
 e) die Angestellten der Forstreviere;
-f) das Personal der Spitalverbunde;
-fbis) das Personal der Psychiatrieverbunde;
+f)* das Personal des Spitalverbundes;
+fbis)*das Personal des Psychiatrieverbundes;
 g) das Personal des Zentrums für Labormedizin.
 1
 
@@ -1775,6 +1775,8 @@ Art. 2, Abs. 2
 Art. 3, Abs. 1
 Art. 4
 Art. 4, Abs. 1, b)
+Art. 4, Abs. 1, f)
+Art. 4, Abs. 1, fbis)
 Art. 8, Abs. 2
 Art. 9, Abs. 1
 Art. 13, Abs. 1
@@ -1807,8 +1809,6 @@ Art. 32, Abs. 2
 Art. 32bis
 Art. 32bis
 Art. 33
-Art. 34
-Art. 35
 
 Änderungstyp
 Grunderlass
@@ -1824,6 +1824,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1849,8 +1851,6 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
 24–55
@@ -1859,6 +1859,8 @@ nGS-Fundstelle
 31–33
 46–106
 2020-080
+2024-044
+2024-044
 33–87
 31–33
 33–87
@@ -1891,8 +1893,6 @@ nGS-Fundstelle
 26–42
 30–4
 32–84
-48–1
-48–1
 
 Erlassdatum
 05.09.1989
@@ -1901,6 +1901,8 @@ Erlassdatum
 09.01.1996
 18.05.2010
 13.10.2020
+19.11.2024
+19.11.2024
 30.10.1997
 09.01.1996
 30.10.1997
@@ -1933,8 +1935,6 @@ Erlassdatum
 12.02.1991
 25.10.1994
 07.10.1997
-20.11.2012
-20.11.2012
 
 Vollzugsbeginn
 01.01.1990
@@ -1943,6 +1943,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2021
+01.01.2025
+01.01.2025
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1975,13 +1977,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
-01.01.2013
 
 31
 
 143.7
 Bestimmung
+Art. 34
+Art. 35
 Art. 36
 Art. 36
 Art. 37
@@ -2023,40 +2025,12 @@ Art. 76, Abs. 3
 Art. 77
 Art. 77
 Art. 77bis
-Art. 78
-Art. 79
 
 32
 
 Änderungstyp
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
 geändert
 geändert
 aufgehoben
@@ -2065,6 +2039,18 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2072,8 +2058,24 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
+48–1
+48–1
 30–4
 48–1
 48-1
@@ -2115,10 +2117,10 @@ nGS-Fundstelle
 33–87
 48–1
 38–30
-48–1
-42–3
 
 Erlassdatum
+20.11.2012
+20.11.2012
 25.10.1994
 20.11.2012
 20.11.2012
@@ -2160,39 +2162,33 @@ Erlassdatum
 30.10.1997
 20.11.2012
 08.10.2002
-20.11.2012
-03.10.2006
 
 Vollzugsbeginn
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
 01.01.2013
 01.01.2013
 keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.01.2013
 keine Angabe
 keine Angabe
 01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+keine Angabe
+01.01.2013
+01.01.2013
+01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2200,16 +2196,22 @@ keine Angabe
 keine Angabe
 01.01.2013
 keine Angabe
-01.01.2013
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
+keine Angabe
+01.01.2013
+keine Angabe
 keine Angabe
 01.01.2013
 keine Angabe
 
 143.7
 Bestimmung
+Art. 78
+Art. 79
 Art. 79
 Art. 80
 Art. 81bis
@@ -2234,6 +2236,8 @@ Art. 92, Abs. 1
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2254,6 +2258,8 @@ geändert
 geändert
 
 nGS-Fundstelle
+48–1
+42–3
 48–1
 30–4
 42-9
@@ -2277,6 +2283,8 @@ nGS-Fundstelle
 
 Erlassdatum
 20.11.2012
+03.10.2006
+20.11.2012
 25.10.1994
 19.09.2006
 19.09.2006
@@ -2298,6 +2306,8 @@ Erlassdatum
 09.01.1996
 
 Vollzugsbeginn
+01.01.2013
+keine Angabe
 01.01.2013
 keine Angabe
 keine Angabe
@@ -2337,8 +2347,6 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-geändert
 
 nGS-Fundstelle
 24–55
@@ -2358,8 +2366,6 @@ nGS-Fundstelle
 30–4
 30–4
 30–4
-30-4
-30-4
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -2380,13 +2386,9 @@ Erlassdatum
 25.10.1994
 25.10.1994
 25.10.1994
-25.10.1994
-25.10.1994
 
 Vollzugsbeginn
 01.01.1990
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2422,8 +2424,6 @@ Art. 32bis
 Art. 36
 Art. 56, Abs. 2
 Art. 57, Abs. 1
-Art. 59
-Art. 60
 
 33
 
@@ -2438,6 +2438,8 @@ Erlassdatum
 25.10.1994
 25.10.1994
 25.10.1994
+25.10.1994
+25.10.1994
 09.01.1996
 09.01.1996
 09.01.1996
@@ -2466,8 +2468,6 @@ Erlassdatum
 09.01.1996
 27.02.1996
 27.02.1996
-07.10.1997
-07.10.1997
 07.10.1997
 07.10.1997
 07.10.1997
@@ -2521,6 +2521,8 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 59
+Art. 60
 Art. 64
 Art. 65
 Art. 66, Abs. 1, a)
@@ -2562,14 +2564,14 @@ Art. 33
 Art. 41, Abs. 2
 Art. 42, Abs. 1
 Art. 52, Abs. 1
-Art. 72, Abs. 1
-Art. 72, Abs. 2
 
 Änderungstyp
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2607,10 +2609,10 @@ aufgehoben
 geändert
 geändert
 geändert
-geändert
-aufgehoben
 
 nGS-Fundstelle
+30-4
+30-4
 30–4
 30–4
 30–4
@@ -2652,11 +2654,11 @@ nGS-Fundstelle
 32-84
 32–84
 32-84
-32–84
-32–84
 
 143.7
 Erlassdatum
+07.10.1997
+07.10.1997
 07.10.1997
 30.10.1997
 30.10.1997
@@ -2718,6 +2720,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2743,6 +2747,8 @@ keine Angabe
 01.01.2021
 
 Bestimmung
+Art. 72, Abs. 1
+Art. 72, Abs. 2
 Art. 72, Abs. 3
 Art. 8, Abs. 2
 Art. 13, Abs. 1
@@ -2787,6 +2793,8 @@ Art. 4, Abs. 1, b)
 
 Änderungstyp
 geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -2830,6 +2838,8 @@ geändert
 
 nGS-Fundstelle
 32–84
+32–84
+32–84
 33–87
 33–87
 33–87
@@ -2872,6 +2882,25 @@ nGS-Fundstelle
 2020-080
 
 35
+
+143.7
+Erlassdatum Vollzugsbeginn Bestimmung
+19.11.2024
+01.01.2025
+Art. 4, Abs. 1, f)
+19.11.2024
+01.01.2025
+Art. 4, Abs. 1, fbis)
+
+36
+
+Änderungstyp
+geändert
+geändert
+
+nGS-Fundstelle
+2024-044
+2024-044
 
 143.7
 Anhang 11
