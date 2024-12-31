@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/242586/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)
-vom 24.10.2001 (Stand 01.01.2024)
+vom 24.10.2001 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 13 Buchstabe d, Artikel 18 Absatz 2, Artikel 20 Absatz 3, Artikel 31 Absatz 1, Artikel 47 Absatz 3, Artikel 48 Absatz 3, Artikel 74 Absatz 3,
@@ -27,8 +27,7 @@ auf Antrag der Gesundheits- und Fürsorgedirektion, *
 beschliesst:
 
 1 Organisation und Zuständigkeiten (Art. 11 bis 21 SHG)
-Art. 1
-Strategisches Controlling
+Art. 1 Strategisches Controlling
 1
 Das strategische Controlling stellt die Effektivität und Effizienz auf allen Verantwortungsebenen sicher.
 2
@@ -36,9 +35,7 @@ Das strategische Controlling stellt die Effektivität und Effizienz auf allen Ve
 Das strategische Controlling ist wirkungs- und zielorientiert aufgebaut. Es
 schafft die Verbindung zwischen den eingesetzten Mitteln und den erzielten
 Wirkungen und Leistungen.
-Art. 2
-
-Sozialdienst
+Art. 2 Sozialdienst
 1 Organisation
 1
 Die Gemeinden regeln die Organisation des Sozialdienstes.
@@ -68,8 +65,7 @@ SR 851.1
 d * eine sinnvolle Aufgabenteilung zwischen Fach- und Administrativpersonal
 erfolgt,
 e* …
-Art. 3
-2 Mindestgrösse
+Art. 3 2 Mindestgrösse
 1
 Der Sozialdienst verfügt über mindestens 150 Stellenprozente Fachpersonal.
 2
@@ -85,16 +81,13 @@ c
 eine Regelung besteht, wie die Stellvertretung und der fachliche Austausch mit anderen Fachleuten gewährleistet werden.
 3
 Das Amt für Integration und Soziales (AIS) der Gesundheits-, Sozial- und Integrationsdirektion (GSI) entscheidet, ob der Sozialdienst diesen Anforderungen genügt. *
-Art. 3a *
-
-Fachpersonal des Sozialdienstes
+Art. 3a * Fachpersonal des Sozialdienstes
 1 Allgemeines
 1
 Als Fachpersonal gelten *
 a * die Sozialarbeiterinnen und Sozialarbeiter des Sozialdienstes,
 b * Personen, welche die fachlichen Voraussetzungen gemäss Artikel 3b Absatz 2 oder 6 erfüllen.
-Art. 3b *
-2 Anforderungen *
+Art. 3b * 2 Anforderungen *
 1
 Sozialarbeiterinnen und Sozialarbeiter verfügen über eine abgeschlossene
 und anerkannte Ausbildung in Sozialarbeit oder Sozialpädagogik an einer
@@ -130,8 +123,7 @@ am 1. Januar 2002 bei einer Gemeinde tätig waren und
 sich zwischen dem 1. Januar 1995 und dem 1. Januar 2005 über mindestens drei Jahre erfolgreiche praktische Tätigkeit in Beratung und Betreuung in einem Sozialdienst sowie über mindestens 120 Lektionen fachliche
 Weiterbildung ausweisen können.
 
-Art. 3c *
-3 Aufgaben *
+Art. 3c * 3 Aufgaben *
 1
 Das Fachpersonal trägt die Verantwortung für die Fallführung. In diesem Rahmen ist es insbesondere zuständig für *
 a*
@@ -151,10 +143,7 @@ der Pflegekinderaufsicht.
 2
 Konkret bezeichnete, sachbezogene Aufgaben der Fallführung können an
 das übrige Personal delegiert werden, soweit keine regelmässige fachliche Beratung und Betreuung erforderlich ist. *
-Art. 3d *
-
-Personal im Vollzug des Inkassos und der Bevorschussung von
-Unterhaltsbeiträgen
+Art. 3d * Personal im Vollzug des Inkassos und der Bevorschussung von Unterhaltsbeiträgen
 1
 Als Personal im Vollzug des Inkassos und der Bevorschussung von Unterhaltsbeiträgen gelten Personen, die
 a
@@ -167,9 +156,7 @@ seit mindestens fünf Jahren mit einem Pensum von mindestens 50 Stellenprozenten
 
 4
 
-Art. 4
-
-Kommission für Sozial-, Existenzsicherungs- und Familienpolitik
+Art. 4 Kommission für Sozial-, Existenzsicherungs- und Familienpolitik
 1 Ziele *
 1
 Die Kommission berät den Regierungsrat, die Verwaltung und die Gemeinden
@@ -181,8 +168,7 @@ aus. *
 Die Ganzheitlichkeit der Existenzsicherungspolitik liegt in der Koordination
 und Vernetzung der Sozialhilfegesetzgebung mit anderen Rechts- und Politikbereichen, die direkte oder indirekte Auswirkungen auf die Existenzsicherung
 der Bevölkerung haben, namentlich die Bildungs-, Steuer- oder Arbeitsmarktgesetzgebung. *
-Art. 5 *
-2 Aufgaben *
+Art. 5 * 2 Aufgaben *
 1
 Die Kommission
 a * nimmt Stellung und gibt Empfehlungen ab zu grundlegenden Fragen und
@@ -194,8 +180,7 @@ Gemeinden, Fachorganisationen und Sozialpartnern in Fragen der
 Sozial-, Existenzsicherungs- und Familienpolitik ,
 d * nimmt zu Fragen und Projekten Stellung, die ihr vom Regierungsrat, der
 GSI oder von Gemeinden unterbreitet werden.
-Art. 6
-3 Zusammensetzung *
+Art. 6 3 Zusammensetzung *
 1
 Die Kommission wird von der Gesundheits-, Sozial- und Integrationsdirektorin
 oder vom Gesundheits-, Sozial- und Integrationsdirektor präsidiert und setzt
@@ -215,8 +200,7 @@ Die Kommission kann zur Erörterung bestimmter Fragen Expertinnen und Experten b
 
 860.111
 
-Art. 7
-4 Ernennung, Amtsdauer, Organisation und Geschäftsgang *
+Art. 7 4 Ernennung, Amtsdauer, Organisation und Geschäftsgang *
 1
 Die Mitglieder der Kommission werden auf Antrag der GSI vom Regierungsrat
 ernannt. Sie können sich im Verhinderungsfall an Sitzungen vertreten lassen. *
@@ -243,8 +227,7 @@ Kommission erlassenen Organisations- und Geschäftsreglement geregelt. *
 2 Leistungsangebote der individuellen Sozialhilfe (Art. 22 bis 57
 SHG)
 2.1 Wirtschaftliche Hilfe
-Art. 8 *
-Ausrichtung und Bemessung der wirtschaftlichen Hilfe
+Art. 8 * Ausrichtung und Bemessung der wirtschaftlichen Hilfe
 1
 Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der
 Schweizerischen Konferenz für Sozialhilfe (SKOS-Richtlinien)3) in der Fassung
@@ -390,17 +373,15 @@ h*
 eine Person
 zwei Personen
 drei Personen
-vier Peronen
+vier Personen
 fünf Personen
 sechs Personen
 sieben Personen
 für jede weitere Person
 
-Art. 8a *
+Art. 8a * Integrationszulage für Nichterwerbstätige *
 1
 …*
-
-Integrationszulage für Nichterwerbstätige *
 
 CHF 599
 CHF 918
@@ -422,8 +403,7 @@ Jede bedürftige Person, die nicht erwerbstätig ist, hat Anspruch auf eine Inte
 
 …*
 
-Art. 8b *
-Berücksichtigung der Integrationszulage *
+Art. 8b * Berücksichtigung der Integrationszulage *
 1
 Sind die Voraussetzungen für eine Integrationszulage nach Artikel 8a erfüllt,
 wird die Integrationszulage bei der Berechnung, ob eine Bedürftigkeit vorliegt,
@@ -432,8 +412,7 @@ als anrechenbarer Aufwand berücksichtigt. *
 
 …*
 
-Art. 8c *
-Überprüfung der Voraussetzungen
+Art. 8c * Überprüfung der Voraussetzungen
 1
 Die Voraussetzungen für die Gewährung einer Integrationszulage sind auf
 Gesuch hin, nach jeweils höchstens sechs Monaten jedoch von Amtes wegen
@@ -441,8 +420,7 @@ zu überprüfen.
 2
 
 Der Sozialdienst verfügt neu, wenn die Beurteilung der Integrationsbemühungen zu einem neuen Ergebnis führt.
-Art. 8d *
-Einkommensfreibetrag für Erwerbstätige *
+Art. 8d * Einkommensfreibetrag für Erwerbstätige *
 1
 Jede bedürftige Person, die das 16. Altersjahr oder die obligatorische Schulzeit vollendet hat und eine Erwerbstätigkeit im ersten Arbeitsmarkt ausübt, hat
 Anspruch auf Anrechnung eines Freibetrags auf ihrem Erwerbseinkommen. *
@@ -479,27 +457,25 @@ entspricht dieser dem effektiv erzielten Einkommen. *
 
 860.111
 
-Art. 8e *
-Einkommensfreibetrag während der Berufslehre *
+Art. 8e * Einkommensfreibetrag während der Berufslehre *
 1
 Jede bedürftige Person, die eine Berufslehre absolviert, hat Anspruch auf Anrechnung eines Freibetrags von 300 Franken auf ihrem Erwerbseinkommen. *
 2–4
 
 …*
 
-Art. 8e1 * Berücksichtigung des Einkommensfreibetrags
+Art. 8e1 *
+Berücksichtigung des Einkommensfreibetrags
 1
 Sind die Voraussetzungen für einen Einkommensfreibetrag nach Artikel 8d
 oder Artikel 8e erfüllt, wird der Einkommensfreibetrag bei der Berechnung, ob
 eine Bedürftigkeit vorliegt, als Abzug vom anrechenbaren Einkommen berücksichtigt.
-Art. 8f *
-Höchstgrenze
+Art. 8f * Höchstgrenze
 1
 Integrationszulagen und Einkommensfreibeträge dürfen pro Haushalt bis zu
 fünf Personen 850 Franken und pro Haushalt mit sechs und mehr Personen
 1000 Franken pro Monat nicht übersteigen. *
-Art. 8g *
-Zumutbare Arbeit
+Art. 8g * Zumutbare Arbeit
 1
 Erwerbslose Personen, die wirtschaftliche Hilfe beanspruchen, sind verpflichtet, im Rahmen der Bestimmungen des SHG auch ausserhalb des erlernten
 Berufs Erwerbsarbeit zu suchen und anzunehmen.
@@ -508,8 +484,7 @@ Berufs Erwerbsarbeit zu suchen und anzunehmen.
 Die Teilnahme an von Gemeinden oder vom Kanton mitfinanzierten Qualifizierungs-, Beschäftigungs- und Integrationsmassnahmen gilt grundsätzlich als
 zumutbar, sofern eine Person nicht aus gesundheitlichen Gründen oder wegen
 Betreuungsaufgaben daran verhindert ist.
-Art. 8h *
-Obligatorische Krankenpflegeversicherung *
+Art. 8h * Obligatorische Krankenpflegeversicherung *
 1
 Personen, die Leistungen der Sozialhilfe beziehen, werden zusätzlich zur ordentlichen Prämienverbilligung gemäss Artikel 11 der Kantonalen Krankenversicherungsverordnung vom 25. Oktober 2000 (KKVV)4) folgende Leistungen
 gewährt: *
@@ -539,7 +514,6 @@ ordentlichen Prämienverbilligung zusätzlich zum Prämienanteil gemäss Absatz
 
 Die Sozialdienste bezahlen den Krankenversicherern die vollen, nicht verbilligten Prämienrechnungen. *
 Art. 8h1 *
-
 Medizinische Notfallbehandlungen
 1. Ausserordentlicher Fall
 1
@@ -552,7 +526,8 @@ Krankenversicherung (VKL)5) bei einem Leistungserbringer nach Artikel 57l Absatz
 Eine Behandlung ist sofort erforderlich, wenn mit einer Erstversorgung ein
 akuter lebensbedrohlicher Zustand zu beseitigen ist, um die betroffene Person
 danach in den Wohn- oder Heimatstaat zu verlegen.
-Art. 8h2 * 2. Gesuch um Kostengutsprache
+Art. 8h2 *
+2. Gesuch um Kostengutsprache
 1
 Der Leistungserbringer hat das Gesuch um Kostengutsprache mit den vom
 AIS zur Verfügung gestellten amtlichen Formularen beim zuständigen Sozialdienst einzureichen.
@@ -577,9 +552,7 @@ c
 Belege über erfolgte Teilzahlungen,
 Belege über die Uneinbringlichkeit der Kosten, insbesondere über erfolglose Inkassobemühungen.
 
-Art. 8i *
-
-Situationsbedingte Leistungen
+Art. 8i * Situationsbedingte Leistungen
 1 Grundsatz
 1
 Aufgrund von besonderen gesundheitlichen, wirtschaftlichen oder familiären
@@ -598,13 +571,11 @@ Besteht bezüglich einer situationsbedingten Leistung eine Auswahl gleichermasse
 Die GSI erlässt eine Verordnung zur Bemessung von situationsbedingten
 Leistungen. *
 Art. 8i1 *
-
 1a Berücksichtigung vorhersehbarer situationsbedingter Leistungen
 1
 Sind die Voraussetzungen für vorhersehbare situationsbedingte Leistungen
 erfüllt, werden diese bei der Berechnung, ob eine Bedürftigkeit vorliegt, als anrechenbarer Aufwand berücksichtigt.
-Art. 8k *
-2 Private Motorfahrzeuge
+Art. 8k * 2 Private Motorfahrzeuge
 1
 Bedürftige Personen haben nur dann Anspruch auf Beiträge an die Kosten für
 Betrieb und Unterhalt eines privaten Motorfahrzeugs, wenn sie das Fahrzeug
@@ -620,12 +591,12 @@ oder dazu, dass sich die bedürftige Person verschuldet, so ist diese anzuweisen
 
 12
 
-Art. 8k1 * 3 Berufliche Vorsorge
+Art. 8k1 *
+3 Berufliche Vorsorge
 1
 Für die Weiterführung der beruflichen Vorsorge (2. Säule) wird keine
 wirtschaftliche Hilfe gewährt.
-Art. 8l *
-Einschränkungen der wirtschaftlichen Hilfe *
+Art. 8l * Einschränkungen der wirtschaftlichen Hilfe *
 1
 Für folgende Personen ist der Anspruch auf Sozialhilfe eingeschränkt: *
 a
@@ -667,7 +638,8 @@ SR 101
 
 860.111
 
-Art. 8m * Angebote für Jugendliche und junge Erwachsene
+Art. 8m *
+Angebote für Jugendliche und junge Erwachsene
 1
 Die Sozialdienste gewährleisten, dass Jugendliche und junge Erwachsene
 unter 25 Jahren, die Sozialhilfe beziehen, für ihre berufliche Integration primär
@@ -676,8 +648,7 @@ die Angebote der Berufs-, Studien- und Laufbahnberatung sowie das Case Managemen
 
 Die Sozialdienste berücksichtigen bei ihren Leistungen die Empfehlungen der
 in Absatz 1 genannten Institutionen.
-Art. 8n *
-Vermögensfreibeträge
+Art. 8n * Vermögensfreibeträge
 1
 Jede bedürftige Person hat Anspruch auf Anrechnung eines Freibetrags auf
 ihrem Vermögen.
@@ -702,22 +673,19 @@ CHF 15'000
 pro Unterstützungseinheit höchstens
 CHF 55'000
 
-Art. 8o *
-Referenzzinssatz bei Mietverhältnissen
+Art. 8o * Referenzzinssatz bei Mietverhältnissen
 1
 Die Sozialdienste sind verpflichtet, regelmässig zu prüfen, dass den Mietverhältnissen der bedürftigen Personen kein zu hoher Referenzzinssatz zugrunde
 liegt.
 2
 
 Sie unterstützen und beraten die bedürftigen Personen bei der Geltendmachung des tieferen Referenzzinssatzes.
-Art. 9
-Einkommenspfändung
+Art. 9 Einkommenspfändung
 1
 Die wirtschaftliche Hilfe wird bei einer laufenden Einkommenspfändung nach
 dem betreibungsrechtlichen Existenzminimum bemessen, sofern dieses unter
 dem Ansatz der SKOS-Richtlinien liegt.
-Art. 10
-Schuldentilgung
+Art. 10 Schuldentilgung
 1
 Für das Tilgen von Schulden wird in der Regel keine wirtschaftliche Hilfe
 gewährt.
@@ -729,7 +697,8 @@ gewährt.
 2
 
 Schulden können bei der Bemessung der wirtschaftlichen Hilfe ausnahmsweise berücksichtigt und getilgt werden, wenn dadurch eine bestehende oder drohende Notlage behoben oder vermieden werden kann.
-Art. 10a * Verzicht auf Errichtung eines Grundpfands *
+Art. 10a *
+Verzicht auf Errichtung eines Grundpfands *
 1
 Auf den Abschluss eines Vertrags auf Errichtung eines Grundpfands kann
 verzichtet werden, wenn *
@@ -738,7 +707,6 @@ absehbarer Zeit wegfällt,
 b * der Verkauf des Grundstücks bereits feststeht,
 c * der amtliche Wert des Grundstücks weniger als 50'000 Franken beträgt.
 Art. 10b *
-
 Verwandtenunterstützung bei Vermögensverzicht
 1. Grundsatz
 1
@@ -755,7 +723,8 @@ gemäss Artikel 10d entspricht.
 
 Kann mit den begünstigten Verwandten keine Vereinbarung zur Leistung von
 Unterstützung getroffen werden, ist die Unterstützungspflicht klageweise geltend zu machen.
-Art. 10c * 2. Berechnung des anrechenbaren Einkommens
+Art. 10c *
+2. Berechnung des anrechenbaren Einkommens
 1
 Das anrechenbare Einkommen setzt sich zusammen aus dem steuerbaren
 Einkommen nach dem Bundesgesetz vom 14. Dezember 1990 über die direkte
@@ -809,7 +778,8 @@ Ab 60
 
 1/20
 
-Art. 10d * 3. Unterstützungspflicht
+Art. 10d *
+3. Unterstützungspflicht
 1
 Das anrechenbare Einkommen, das zur Unterstützungspflicht von Verwandten führt, muss folgende Beträge übersteigen:
 a
@@ -819,8 +789,7 @@ bei alleinstehenden Verwandten 60’000 Franken, zuzüglich 10'000 Franken pro m
 bei verheirateten Verwandten oder Verwandten, die in einer eingetragener
 Partnerschaft leben, 90'000 Franken, zuzüglich 10'000 Franken pro minderjährigem oder in Ausbildung stehendem Kind.
 
-Art. 11 *
-Personen des Asylbereichs *
+Art. 11 * Personen des Asylbereichs *
 1
 Falls die Trägerschaft eines Sozialdienstes den Vollzug der Sozialhilfe für vorläufig Aufgenommene, die sich länger als seit sieben Jahren in der Schweiz
 aufhalten, an eine andere öffentliche oder private Trägerschaft überträgt, kommen die Artikel 34 ff. über den Einbezug von Besoldungs- und Weiterbildungsaufwendungen zum Lastenausgleich zur Anwendung. *
@@ -830,7 +799,6 @@ aufhalten, an eine andere öffentliche oder private Trägerschaft überträgt, k
 16
 
 Art. 11a *
-
 Rückerstattung
 1 Berechnung *
 1
@@ -841,7 +809,8 @@ zugeordnet werden kann.
 2
 
 Der Zinssatz für die Berechnung der Rückerstattung bei unrechtmässig bezogener wirtschaftlicher Hilfe entspricht dem vom Regierungsrat jährlich festgelegten Zinssatz für ausstehende Steuerbeträge.
-Art. 11b * 2 Wirtschaftliche Verhältnisse
+Art. 11b *
+2 Wirtschaftliche Verhältnisse
 1
 Eine wesentliche Verbesserung der wirtschaftlichen Verhältnisse im Sinne
 von Artikel 40 Absatz 1 SHG liegt vor, wenn die Voraussetzungen von Absatz 2
@@ -883,7 +852,8 @@ CHF 15'000
 
 860.111
 
-Art. 11c * 3 Härtefall
+Art. 11c *
+3 Härtefall
 1
 Ein Härtefall im Sinne von Artikel 43 Absatz 3 SHG liegt namentlich dann vor,
 wenn die Rückerstattung
@@ -916,13 +886,13 @@ den Restbetrag zurückzuzahlen oder
 die noch nicht abbezahlten Raten vereinbarungsgemäss bis zur vollständigen Abzahlung des Vorschusses zu tilgen.
 
 2.2 Zuständigkeit
-Art. 11d * Unterstützungswohnsitz *
+Art. 11d *
+Unterstützungswohnsitz *
 1
 Als Unterstützungswohnsitz nach Artikel 46 Absatz 1 SHG gilt die Gemeinde,
 in der die bedürftige Person ihre Ausweisschriften hinterlegt hat, wenn nicht
 das Gegenteil nachgewiesen ist. *
-Art. 12
-Aufenthaltsgemeinde
+Art. 12 Aufenthaltsgemeinde
 1
 Als Aufenthaltsgemeinde nach Artikel 46 Absatz 2 SHG gilt die Gemeinde, in
 der die Bedürftigkeit aufgetreten ist. *
@@ -937,15 +907,12 @@ Die Zuständigkeit der Aufenthaltsgemeinde bleibt bestehen, bis ein Unterstützu
 3
 
 Personen im Justizvollzug begründen in der Standortgemeinde der Vollzugseinrichtung keinen Aufenthalt im Sinne von Artikel 46 Absatz 2 SHG. *
-Art. 13
-
-Vollzug ZUG
+Art. 13 Vollzug ZUG
 1 Unterstützung
 1
 Die wirtschaftliche Hilfe gemäss Artikel 30ff. SHG 12) gilt als Unterstützung im
 Sinne des ZUG.
-Art. 14
-2. Unterstützungsanzeigen *
+Art. 14 2. Unterstützungsanzeigen *
 1
 Die Unterstützungsanzeigen gemäss ZUG sind dem AIS so rasch als möglich
 mit den vom AIS vorgeschriebenen Formularen einzureichen. *
@@ -953,8 +920,7 @@ mit den vom AIS vorgeschriebenen Formularen einzureichen. *
 
 …*
 
-Art. 15
-3 Abrechnungen
+Art. 15 3 Abrechnungen
 1
 Hat eine Gemeinde im Laufe eines Kalendervierteljahres Unterstützungen
 ausgerichtet, die ganz oder teilweise von anderen Kantonen zu vergüten sind,
@@ -963,14 +929,11 @@ Abrechnung zuzustellen. *
 2
 
 Für die Abrechnungen sind die vom AIS vorgeschriebenen Formulare zu verwenden. *
-Art. 16
-
-Burgerliche Sozialhilfe
+Art. 16 Burgerliche Sozialhilfe
 1 Zuständigkeit
 1
 Die Zuständigkeit der Burgergemeinden und burgerlichen Korporationen gemäss Artikel 47 Absatz 1 SHG13) erstreckt sich auf alle ihre Angehörigen innerhalb und ausserhalb des Kantons.
-Art. 17
-2 Kostenersatz
+Art. 17 2 Kostenersatz
 1
 Das forderungsberechtigte Gemeinwesen macht den Kostenersatz gemäss
 Artikel 47 Absatz 2 SHG14) bei der zuständigen Burgergemeinde oder burgerlichen Korporation geltend.
@@ -990,8 +953,7 @@ BSG 860.1
 
 860.111
 
-Art. 18
-3 Rücktritt
+Art. 18 3 Rücktritt
 1
 Der Rücktritt von der burgerlichen Sozialhilfe erfolgt durch Abgabe einer entsprechenden Erklärung an das AIS. *
 2
@@ -1001,8 +963,7 @@ Mit dem Rücktritt werden die Burgergemeinde und die burgerliche Korporation bur
 
 Die Wiederaufnahme der burgerlichen Sozialhilfe nach dem Rücktritt ist nicht
 zulässig.
-Art. 19
-4 Entzug
+Art. 19 4 Entzug
 1
 Das AIS kann einer Burgergemeinde oder einer burgerlichen Korporation, die
 ihre Pflichten vernachlässigt oder den gesetzlichen Anforderungen nicht genügt, das Recht zur Ausübung der burgerlichen Sozialhilfe nach vorgängiger
@@ -1011,9 +972,7 @@ Mahnung entziehen. *
 
 Die Folgen des Entzugs sind die gleichen wie beim Rücktritt.
 
-Art. 20
-
-Burgergutsbeiträge
+Art. 20 Burgergutsbeiträge
 1 Beitrags- und Bemessungsperiode *
 1
 Das AIS setzt die Burgergutsbeiträge jeweils für eine vierjährige Beitragsperiode fest. *
@@ -1021,8 +980,7 @@ Das AIS setzt die Burgergutsbeiträge jeweils für eine vierjährige Beitragsper
 
 Die Bemessungsperiode umfasst jeweils das dritte bis und mit dem sechsten
 Jahr vor Beginn der Beitragsperiode. *
-Art. 21
-2 Höhe der Beiträge *
+Art. 21 2 Höhe der Beiträge *
 1
 Massgebend für die Festsetzung der Beiträge sind das durchschnittliche steuerbare Einkommen und Vermögen der beitragspflichtigen Burgergemeinden
 und burgerlichen Korporationen während der vierjährigen Bemessungsperiode. *
@@ -1034,8 +992,7 @@ steuerbaren Einkommens und 0,0554 Prozent des durchschnittlichen steuerbaren Ver
 
 Beiträge unter 200 Franken werden nicht erhoben. *
 
-Art. 22
-3 Festsetzung
+Art. 22 3 Festsetzung
 1
 Die Beiträge werden auf Grund der rechtskräftigen Steuerveranlagungen der
 Bemessungsperiode festgesetzt. *
@@ -1048,8 +1005,7 @@ Bemessungsperiode festgesetzt. *
 
 Falls noch keine rechtskräftigen Daten vorliegen, erfolgt die Festsetzung auf
 Grund der vorliegenden provisorischen Daten. Nach Vorliegen der rechtskräftigen Daten passt das AIS den Beitrag entsprechend an. *
-Art. 23
-4 Bezug *
+Art. 23 4 Bezug *
 1
 Das AIS fordert die Beiträge jeweils Ende Juni mit einer Zahlungsfrist von 30
 Tagen ein. *
@@ -1066,7 +1022,8 @@ Das AIS kann Burgergemeinden und burgerliche Korporationen bei Vorliegen
 einer grossen Härte für jeweils ein Jahr von der Beitragspflicht befreien. *
 
 2.3 Sozialinspektion *
-Art. 23a * Anforderungsprofil
+Art. 23a *
+Anforderungsprofil
 1
 Die Sozialinspektorinnen und Sozialinspektoren verfügen über eine abgeschlossene und anerkannte Ausbildung auf Tertiärstufe oder eine gleichwertige
 Ausbildung
@@ -1079,7 +1036,8 @@ im Sozialbereich oder
 im Sicherheitsbereich.
 2
 Sie verfügen über die erforderlichen Rechtskenntnisse, insbesondere im Bereich des Sozialhilferechts und des Verfahrensrechts.
-Art. 23b * Sozialinspektionsauftrag
+Art. 23b *
+Sozialinspektionsauftrag
 1
 Aufträge für Sozialinspektionen werden schriftlich erteilt.
 2
@@ -1112,7 +1070,8 @@ ein neuer Auftrag erforderlich.
 4
 
 Es ist zu gewährleisten, dass die zur Beweisaufnahme ermächtigten Sozialinspektorinnen und Sozialinspektoren über die im betreffenden Fall erforderlichen Sprachkenntnisse verfügen.
-Art. 23c * Ermächtigung zur Beweisaufnahme
+Art. 23c *
+Ermächtigung zur Beweisaufnahme
 1
 Die Sozialinspektorinnen und Sozialinspektoren müssen zur Aufnahme von
 Beweismitteln ermächtigt sein.
@@ -1120,7 +1079,8 @@ Beweismitteln ermächtigt sein.
 
 Sozialinspektorinnen und Sozialinspektoren, die mittels Einzelauftrag für eine
 Sozialinspektion beauftragt werden, sind zur Aufnahme von Beweismitteln berechtigt.
-Art. 23d * Berichterstattung
+Art. 23d *
+Berichterstattung
 1
 Die Trägerschaften der Sozialdienste erstatten dem AIS Ende jeden Kalenderjahres Bericht über die durchgeführten Sozialinspektionen. *
 2
@@ -1129,9 +1089,7 @@ Der Bericht enthält Angaben über die Anzahl der Sozialinspektionen, die Ergebn
 
 3…*
 3.1 … *
-Art. 24 *
-
-…
+Art. 24 * …
 
 3.2 … *
 Art. 25–31 *
@@ -1139,9 +1097,7 @@ Art. 25–31 *
 …
 
 3a … *
-Art. 31a–31i *
-
-…
+Art. 31a–31i * …
 
 860.111
 
@@ -1164,7 +1120,6 @@ den Justizvollzug. *
 …*
 
 Art. 32a *
-
 Sozialinspektion
 1 Sozialinspektorate der Gemeinden
 1
@@ -1186,7 +1141,8 @@ Gemeinde erbrachten Bedarfsnachweises. *
 6
 
 Gemeinden, die ein eigenes Sozialinspektorat führen, können nicht gleichzeitig Kosten für an Dritte erteilte Sozialinspektionsaufträge über den Lastenausgleich abrechnen.
-Art. 32b * 2 Aufträge der Gemeinden an Dritte
+Art. 32b *
+2 Aufträge der Gemeinden an Dritte
 1
 Das AIS vergütet den Gemeinden, die Dritte mit der Durchführung von Sozialinspektionen beauftragen, die Kosten für Sozialinspektionen *
 a
@@ -1211,15 +1167,15 @@ Die Sozialdienste der Gemeinden rechnen nach Abschluss der Sozialinspektion im R
 
 Das AIS vergütet die Kosten nach Prüfung der Berichterstattung und der
 Rechnungen. *
-Art. 32c * 3 Lastenausgleichsberechtigter Betrag
+Art. 32c *
+3 Lastenausgleichsberechtigter Betrag
 1
 Die Aufwendungen des AIS gemäss Artikel 32a und 32b sowie die Abgeltungen des AIS für Leistungen Dritter, die in ihrem Auftrag Sozialinspektionen
 durchführen, sind lastenausgleichsberechtigt. *
 
 4.2 Aufwand der Gemeinden
 4.2.1 Wirtschaftliche Hilfe *
-Art. 33
-*
+Art. 33 *
 1
 Die Leistungen der wirtschaftlichen Hilfe für bedürftige Personen sind lastenausgleichsberechtigt, soweit sie im Rahmen der gesetzlichen Bestimmungen
 und der SKOS-Richtlinien ausgerichtet werden.
@@ -1257,22 +1213,22 @@ institutioneller Leistungsangebote gewährt werden (Art. 32 Abs. 1 Bst. d
 SHG). *
 
 4.2.2 Bestattungskosten *
-Art. 33a * *
+Art. 33a *
+*
 1
 Bestattungskosten gelten nicht als wirtschaftliche Hilfe und sind nicht lastenausgleichsberechtigt.
 
 4.2.3 Andere Beweiserhebungen *
-Art. 33b * *
+Art. 33b *
+*
 1
 Die Kosten für vertrauensärztliche Untersuchungen einer bedürftigen Person
 durch Ärztinnen und Ärzte sowie Zahnärztinnen und Zahnärzte sind lastenausgleichsberechtigt, soweit sie nicht von den Sozialversicherungen getragen werden.
 
 4.2.4 Aufwendungen für die Besoldung und Weiterbildung *
-Art. 34–34b *
-
-…
-
-Art. 34c * Fallpauschalen
+Art. 34–34b * …
+Art. 34c *
+Fallpauschalen
 1
 Zur Abgeltung ihrer Aufwendungen für die Besoldung und Weiterbildung des
 im Bereich der individuellen Sozialhilfe tätigen Personals können die Gemeinden Fallpauschalen in den Lastenausgleich eingeben.
@@ -1293,9 +1249,10 @@ sie diese Aufgabe durch ihren eigenen Sozialdienst erfüllen oder ausnahmsweise 
 das Personal die Anforderungen nach Artikel 3d ab dem 1. Januar 2018
 erfüllt.
 
-Art. 34d * Pauschale für die wirtschaftliche Hilfe
+Art. 34d *
+Pauschale für die wirtschaftliche Hilfe
 1
-Die Pauschale pro Fall wirtschaftlicher Hilfe beträgt 2450 Franken. *
+Die Pauschale pro Fall wirtschaftlicher Hilfe beträgt 2491.65 Franken. *
 2
 
 Als Fall wirtschaftlicher Hilfe gilt eine Unterstützungseinheit, der im Laufe des
@@ -1322,9 +1279,10 @@ ambulante Leistungen gemäss Artikel 2 Absatz 1 des Gesetzes vom 3. Dezember 202
 Absatz 3 oder 4 besteht sowie die Leistung von der zuständigen Stelle der DIJ
 vorfinanziert wird und die Kosten nicht vollständig von den gemäss Artikel 34
 und 35 KFSG zur Kostenbeteiligung verpflichteten Personen getragen werden. *
-Art. 34e * Pauschale für die präventive Beratung
+Art. 34e *
+Pauschale für die präventive Beratung
 1
-Die Pauschale pro Fall präventiver Beratung beträgt 1225 Franken. *
+Die Pauschale pro Fall präventiver Beratung beträgt 1245.85 Franken. *
 
 17)
 
@@ -1352,9 +1310,10 @@ die Tätigkeit nicht anderweitig abgegolten wurde.
 Die maximale Anzahl der zum Lastenausgleich zugelassenen Pauschalen für
 die präventive Beratung beträgt 25 Prozent der Anzahl Pauschalen für die
 wirtschaftliche Hilfe.
-Art. 34f * Pauschale für das Inkasso von Unterhaltsbeiträgen
+Art. 34f *
+Pauschale für das Inkasso von Unterhaltsbeiträgen
 1
-Die Pauschale pro Inkassofall beträgt 397 Franken. *
+Die Pauschale pro Inkassofall beträgt 403.75 Franken. *
 2
 
 Als Inkassofall gilt die Tätigkeit gestützt auf Artikel 1 oder 1a des Gesetzes
@@ -1363,20 +1322,19 @@ vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträg
 
 Auch als Inkassofall gelten Verlustscheinverwaltungsdossiers, wenn der
 Arbeitsaufwand im Laufe des Kalenderjahres mindestens drei Stunden beträgt.
-Art. 34g * Pauschale für die Bevorschussung von Unterhaltsbeiträgen
+Art. 34g *
+Pauschale für die Bevorschussung von Unterhaltsbeiträgen
 1
-Die Pauschale pro Bevorschussungsfall beträgt 516 Franken. *
+Die Pauschale pro Bevorschussungsfall beträgt 524.75 Franken. *
 2
 
 Als Bevorschussungsfall gilt die Bevorschussung von Unterhaltsbeiträgen gestützt auf Artikel 3 des Gesetzes über Inkassohilfe und Bevorschussung von
 Unterhaltsbeiträgen.
-Art. 35
-Praktikantinnen und Praktikanten
+Art. 35 Praktikantinnen und Praktikanten
 1
 Lastenausgleichsberechtigt sind auch die effektiven Besoldungsaufwendungen für Personen, welche in einer Fachausbildung im Sozialbereich stehen und
 bei einem Sozialdienst ein Praktikum absolvieren.
-Art. 36 *
-Festlegung der Pauschalen *
+Art. 36 * Festlegung der Pauschalen *
 1
 Die GSI setzt die Fallpauschalen gemäss den Artikeln 34d Absatz 1, 34e Absatz 1, 34f Absatz 1 und 34g Absatz 1 jeweils auf Jahresbeginn im Umfang des
 für das Kantonspersonal beschlossenen Lohnsummenwachstums neu fest. *
@@ -1390,7 +1348,8 @@ Art. 36a *
 860.111
 …
 
-Art. 36b * Festlegung des lastenausgleichsberechtigten Betrags
+Art. 36b *
+Festlegung des lastenausgleichsberechtigten Betrags
 1
 Das AIS berechnet das Total der Fallpauschalen gestützt auf die Fallzahlen
 des vorangehenden Kalenderjahres und rechnet die Besoldungsaufwendungen
@@ -1399,27 +1358,20 @@ für Praktikantinnen und Praktikanten dazu. *
 
 Es bestimmt den lastenausgleichsberechtigten Betrag, indem es den Durchschnitt der gemäss Absatz 1 über die letzten zwei Jahre berechneten Beträge
 bestimmt.
-Art. 37–40a *
-
-…*
+Art. 37–40a * … *
 
 4.2.5 Übrige Aufwendungen *
-Art. 41 *
-
-…*
-
-Art. 41a * *
+Art. 41 * … *
+Art. 41a *
+*
 1
 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die Aufwendungen im Rahmen der Gesetzgebung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen. *
 
 4.2.6 … *
-Art. 41b–41c *
-
-…*
+Art. 41b–41c * … *
 
 4.3 Verfahren
-Art. 42
-Abrechnung mit dem Amt für Integration und Soziales *
+Art. 42 Abrechnung mit dem Amt für Integration und Soziales *
 1
 Jede Gemeinde rechnet mit dem AIS den lastenausgleichsberechtigten Aufwand separat ab. *
 2
@@ -1443,8 +1395,7 @@ sofern die Aufgaben der beteiligten Organe klar geregelt sind. *
 4
 
 Ist die Trägerschaft des Sozialdienstes ein Verein, haften die Mitgliedsgemeinden gegenüber der GSI für Verbindlichkeiten des Vereins aus der Lastenausgleichsabrechnung. *
-Art. 43
-Rechnungsführung
+Art. 43 Rechnungsführung
 1
 Aufwand und Ertrag der Gemeinden im Bereich der Sozialhilfe werden nach
 den Weisungen des Amtes für Gemeinden und Raumordnung (AGR) über den
@@ -1453,8 +1404,7 @@ Finanzhaushalt der Gemeinden einheitlich verbucht.
 
 Die Weiterentwicklung der Buchungsweisungen des AGR im Bereich der
 Sozialhilfe erfolgt im Einvernehmen mit dem AIS. *
-Art. 44
-Datenlieferung
+Art. 44 Datenlieferung
 1
 Die Gemeinden sind verpflichtet, dem AIS bis Ende März jedes Jahres die
 statistischen Angaben und die Sozialhilfeaufwendungen des vorangehenden
@@ -1490,8 +1440,7 @@ Sofern die Gemeinde die Aufgaben im Vollzug des Inkassos und der Bevorschussung 
 eine Institution überträgt, sorgt sie dafür, dass diese ihr die erforderlichen Daten liefert, um diese dem eigenen Sozialdienst zu melden. *
 
 5 Übergangs- und Schlussbestimmungen (Art. 84 bis 90 SHG)
-Art. 45
-Einführungsfristen
+Art. 45 Einführungsfristen
 1
 Die Gemeinden haben ihre Behördenorganisation (Sozialbehörde und Sozialdienst) bis spätestens 31. Dezember 2004 an die Bestimmungen des SHG anzupassen.
 2
@@ -1508,8 +1457,7 @@ für die einzelnen Leistungsangebote der familienergänzenden Kinderbetreuung
 sowie der Mütter- und Väterberatung auf den Betrag beschränkt, der für 2004
 zugelassen worden ist, zuzüglich eines Teuerungszuschlags von einem Prozent. Zusätzliche Aufwendungen können nur im Rahmen einer Ermächtigung
 zugelassen werden. *
-Art. 46
-Lastenausgleich
+Art. 46 Lastenausgleich
 1
 Die Besoldungs- und Weiterbildungsaufwendungen der Gemeinden für das
 Personal der Sozialdienste des Jahres 2001 werden beim Lastenausgleich im
@@ -1529,9 +1477,7 @@ Aufgehoben durch Sozialhilfeverordnung vom 24.10.2001; BSG 860.111
 
 30
 
-Art. 47
-
-Finanzierung der Fachhochschulen in den Fachgebieten Soziales
+Art. 47 Finanzierung der Fachhochschulen in den Fachgebieten Soziales
 und Gesundheit
 1
 Der Kanton gewährt Beiträge an den Verein Bildungsstätte für Soziale Arbeit
@@ -1539,14 +1485,12 @@ Bern und an die Fondation Ecole d'études sociales et pédagogiques Lausanne
 gemäss Ziffer 4 der Leistungsvereinbarung mit dem Kanton Bern vom 8./12.
 November 1999 bzw. gemäss Convention pour l'exploitation de l'Ecole d'études sociales et pédagogiques Lausanne mit dem Kanton Bern vom 1. Juli 1972
 mit Nachtrag vom 7./27. Januar 1997.
-Art. 48
-Änderung eines Erlasses
+Art. 48 Änderung eines Erlasses
 1
 Die Verordnung vom 12. Mai 1999 über die staatlichen Schulheime und die
 Kantonale Sprachheilschule Münchenbuchsee20) (Schulheimverordnung, SHV)
 wird wie folgt geändert:
-Art. 49
-Aufhebung von Erlassen
+Art. 49 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -1564,8 +1508,7 @@ Verordnung vom 27. Oktober 1999 über die Zulassung von Besoldungskosten zur Las
 Verordnung vom 23. Mai 1958 über die Hilfsstellen für kriegsgeschädigte
 Auslandschweizer und Rückwanderer.
 
-Art. 50
-Inkrafttreten
+Art. 50 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 2
@@ -1650,13 +1593,15 @@ Die im Jahr 2018 zu verfügenden lastenausgleichsberechtigten Besoldungsaufwendu
 Betrags, der für das Jahr 2017 ermittelt und das Jahr 2016 verfügt wurde.
 
 T7 Übergangsbestimmungen der Änderung vom 20.05.2020 *
-Art. T7-1 * Leistungen für Personen nach Artikel 46a Absatz 1 Buchstabe c
-SHG
+Art. T7-1 *
+Leistungen für Personen nach Artikel 46a Absatz 1 Buchstabe
+c SHG
 1
 Die Sozialdienste setzen die Leistungen für Personen nach Artikel 46a Absatz
 1 Buchstabe c SHG, die bereits vor Inkrafttreten der Änderung vom 20. Mai
 2020 wirtschaftliche Hilfe gestützt auf die Bestimmungen des SHG erhalten haben, aufgrund von Artikel 8 Absatz 4 bis spätestens 1. Juli 2021 neu fest.
-Art. T7-2 * Einkommensfreibeträge
+Art. T7-2 *
+Einkommensfreibeträge
 1
 Die Sozialdienste setzen die Leistungen nach Artikel 8d und 8e bis spätestens 31. Dezember 2020 neu fest.
 
@@ -5493,6 +5438,10 @@ Beschluss
 16.01.2024
 16.01.2024
 16.01.2024
+10.01.2025
+10.01.2025
+10.01.2025
+10.01.2025
 
 50
 Inkrafttreten
@@ -5513,6 +5462,10 @@ Inkrafttreten
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Art. 8 Abs. 4b, b
@@ -5528,6 +5481,10 @@ Art. 8 Abs. 5, g
 Art. 8 Abs. 5, h
 Titel T9
 Art. T9-1
+Art. 34d Abs. 1
+Art. 34e Abs. 1
+Art. 34f Abs. 1
+Art. 34g Abs. 1
 Art. 34d Abs. 1
 Art. 34e Abs. 1
 Art. 34f Abs. 1
@@ -5551,6 +5508,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 23-111
@@ -5570,6 +5531,10 @@ BAG-Fundstelle
 24-004
 24-004
 24-004
+25-009
+25-009
+25-009
+25-009
 
 51
 
@@ -5942,8 +5907,8 @@ Inkrafttreten
 Änderung
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -6923,8 +6888,8 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -8444,9 +8409,9 @@ Art. 34d Abs. 1
 Art. 34d Abs. 1
 Art. 34d Abs. 1
 Art. 34d Abs. 1
+Art. 34d Abs. 1
 Art. 34d Abs. 5
 Art. 34e
-Art. 34e Abs. 1
 Art. 34e Abs. 1
 Art. 34e Abs. 1
 Art. 34e Abs. 1
@@ -8492,12 +8457,12 @@ Beschluss
 01.02.2022
 31.01.2023
 16.01.2024
+10.01.2025
 30.06.2021
 19.10.2016
 09.02.2018
 08.02.2019
 03.02.2020
-29.01.2021
 
 Inkrafttreten
 01.01.2015
@@ -8539,12 +8504,12 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2022
 01.01.2017
 01.01.2018
 01.01.2019
 01.01.2020
-01.01.2021
 
 Änderung
 geändert
@@ -8586,9 +8551,9 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -8633,15 +8598,17 @@ BAG-Fundstelle
 22-009
 23-009
 24-004
+25-009
 21-061
 16-063
 18-016
 19-006
 20-016
-21-013
 
 860.111
 Element
+Art. 34e Abs. 1
+Art. 34e Abs. 1
 Art. 34e Abs. 1
 Art. 34e Abs. 1
 Art. 34e Abs. 1
@@ -8653,7 +8620,9 @@ Art. 34f Abs. 1
 Art. 34f Abs. 1
 Art. 34f Abs. 1
 Art. 34f Abs. 1
+Art. 34f Abs. 1
 Art. 34g
+Art. 34g Abs. 1
 Art. 34g Abs. 1
 Art. 34g Abs. 1
 Art. 34g Abs. 1
@@ -8683,16 +8652,14 @@ Art. 38 Abs. 1
 Art. 38 Abs. 1
 Art. 38 Abs. 2
 Art. 38 Abs. 2
-Art. 38 Abs. 2
-Art. 38 Abs. 3
-Art. 38 Abs. 3
-Art. 38 Abs. 3
 
 64
 Beschluss
+29.01.2021
 01.02.2022
 31.01.2023
 16.01.2024
+10.01.2025
 19.10.2016
 09.02.2018
 08.02.2019
@@ -8701,6 +8668,7 @@ Beschluss
 01.02.2022
 31.01.2023
 16.01.2024
+10.01.2025
 19.10.2016
 09.02.2018
 08.02.2019
@@ -8709,6 +8677,7 @@ Beschluss
 01.02.2022
 31.01.2023
 16.01.2024
+10.01.2025
 27.10.2010
 02.11.2011
 02.11.2011
@@ -8731,15 +8700,13 @@ Beschluss
 04.12.2013
 20.10.2004
 02.11.2011
-04.12.2013
-20.10.2004
-19.09.2012
-04.12.2013
 
 Inkrafttreten
+01.01.2021
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2017
 01.01.2018
 01.01.2019
@@ -8748,6 +8715,7 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2017
 01.01.2018
 01.01.2019
@@ -8756,6 +8724,7 @@ Inkrafttreten
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 01.01.2011
 01.01.2013
 01.01.2013
@@ -8778,24 +8747,24 @@ Inkrafttreten
 01.01.2014
 01.01.2005
 01.01.2013
-01.01.2014
-01.01.2005
-01.01.2013
-01.01.2015
 
 Änderung
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -8819,10 +8788,6 @@ Titel geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -8831,9 +8796,11 @@ geändert
 geändert
 
 BAG-Fundstelle
+21-013
 22-009
 23-009
 24-004
+25-009
 16-063
 18-016
 19-006
@@ -8842,6 +8809,7 @@ BAG-Fundstelle
 22-009
 23-009
 24-004
+25-009
 16-063
 18-016
 19-006
@@ -8850,6 +8818,7 @@ BAG-Fundstelle
 22-009
 23-009
 24-004
+25-009
 10-100
 11-132
 11-132
@@ -8872,13 +8841,13 @@ BAG-Fundstelle
 14-10
 04-82
 11-132
-14-10
-04-82
-12-78
-14-10
 
 65
 Element
+Art. 38 Abs. 2
+Art. 38 Abs. 3
+Art. 38 Abs. 3
+Art. 38 Abs. 3
 Art. 38 Abs. 4
 Art. 38 Abs. 4
 Art. 38 Abs. 4
@@ -8920,13 +8889,13 @@ Titel 4.2.6
 Titel 4.2.6
 Art. 41b
 Art. 41b
-Art. 41b
-Art. 41b
-Art. 41b Abs. 1, c
-Art. 41b Abs. 1, d
 
 860.111
 Beschluss
+04.12.2013
+20.10.2004
+19.09.2012
+04.12.2013
 20.10.2004
 02.11.2011
 04.12.2013
@@ -8968,12 +8937,12 @@ Beschluss
 20.06.2018
 02.11.2011
 30.10.2013
-19.10.2016
-20.06.2018
-23.10.2013
-23.10.2013
 
 Inkrafttreten
+01.01.2014
+01.01.2005
+01.01.2013
+01.01.2015
 01.01.2005
 01.01.2013
 01.01.2015
@@ -9015,12 +8984,12 @@ Inkrafttreten
 01.08.2018
 01.01.2012
 01.01.2014
-01.01.2017
-01.08.2018
-01.01.2014
-01.01.2014
 
 Änderung
+geändert
+geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -9062,12 +9031,12 @@ eingefügt
 aufgehoben
 eingefügt
 Titel geändert
-Titel geändert
-aufgehoben
-geändert
-eingefügt
 
 BAG-Fundstelle
+14-10
+04-82
+12-78
+14-10
 04-82
 11-132
 14-10
@@ -9109,13 +9078,13 @@ BAG-Fundstelle
 18-050
 11-132
 13-92
-16-063
-18-050
-13-92
-13-92
 
 860.111
 Element
+Art. 41b
+Art. 41b
+Art. 41b Abs. 1, c
+Art. 41b Abs. 1, d
 Art. 41b Abs. 2, c
 Art. 41b Abs. 2, d
 Art. 41c
@@ -9157,13 +9126,13 @@ Titel T7
 Art. T7-1
 Art. T7-2
 Titel T8
-Art. T8-1
-Titel T9
-Art. T9-1
-Anhang 1
 
 66
 Beschluss
+19.10.2016
+20.06.2018
+23.10.2013
+23.10.2013
 23.10.2013
 23.10.2013
 23.10.2013
@@ -9205,12 +9174,12 @@ Beschluss
 20.05.2020
 20.05.2020
 07.12.2022
-07.12.2022
-06.12.2023
-06.12.2023
-02.11.2011
 
 Inkrafttreten
+01.01.2017
+01.08.2018
+01.01.2014
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
@@ -9252,12 +9221,12 @@ Inkrafttreten
 01.07.2020
 01.07.2020
 01.01.2023
-01.01.2023
-01.01.2024
-01.01.2024
-01.01.2012
 
 Änderung
+Titel geändert
+aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -9299,12 +9268,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+16-063
+18-050
+13-92
+13-92
 13-92
 13-92
 13-92
@@ -9346,13 +9315,13 @@ BAG-Fundstelle
 20-052
 20-052
 22-113
-22-113
-23-111
-23-111
-11-132
 
 67
 Element
+Art. T8-1
+Titel T9
+Art. T9-1
+Anhang 1
 Anhang 1
 Anhang 2
 Anhang 2
@@ -9373,6 +9342,10 @@ Anhang 6
 
 860.111
 Beschluss
+07.12.2022
+06.12.2023
+06.12.2023
+02.11.2011
 13.12.2017
 02.11.2011
 23.10.2013
@@ -9392,6 +9365,10 @@ Beschluss
 20.06.2018
 
 Inkrafttreten
+01.01.2023
+01.01.2024
+01.01.2024
+01.01.2012
 01.04.2018
 01.01.2012
 01.01.2014
@@ -9411,6 +9388,10 @@ Inkrafttreten
 01.08.2018
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 Inhalt geändert
@@ -9430,6 +9411,10 @@ Inhalt geändert
 aufgehoben
 
 BAG-Fundstelle
+22-113
+23-111
+23-111
+11-132
 17-071
 11-132
 13-91
