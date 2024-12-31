@@ -4,8 +4,8 @@ sr: "912.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/46"
 title: "Verordnung vom 7. Dezember 1998 über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen (Landwirtschaftliche Zonen-Verordnung)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20180101/de/xml/fedlex-data-admin-ch-eli-cc-1999-46-20180101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1999-46-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den landwirtschaftlichen Produktionskataster <br>und die Au
 
 (Landwirtschaftliche Zonen-Verordnung)
 
-vom 7. Dezember 1998 (Stand am 1. Januar 2018)
+vom 7. Dezember 1998 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -73,15 +73,28 @@ Für die Abgrenzung und Unterteilung des Berggebietes sind in absteigender Bedeu
 
 <sup>2</sup> Die Grenzen des Sömmerungsgebietes werden aufgrund der Bewirtschaftung vor 1999 und unter Berücksichtigung der herkömmlich-traditionellen Bewirtschaftung festgelegt.
 
+###### Art. 3a[^8] Flächenabtausch im Rahmen von Gesamtmeliorationen
+
+<sup>1</sup> Im Rahmen von Gesamtmeliorationen nach Artikel 14 Absatz 1 Buchstabe a der Strukturverbesserungsverordnung vom 2. November 2022[^9] (SVV) können die Grenzen nach Artikel 3 Absatz 2 anhand eines Flächenabtauschs neu festgelegt werden.
+
+<sup>2</sup>
+
+Flächen im Sömmerungsgebiet können mit Flächen im Berg- oder Talgebiet abgetauscht werden, wenn:
+
+- a. die landwirtschaftlich genutzte Fläche sowohl im Sömmerungsgebiet als auch im Berg- und Talgebiet ungefähr gleich gross bleibt, wobei in Ausnahmefällen eine Abweichung von höchstens 4 Aren pro Gesamtmelioration möglich ist;
+- b. die abgetauschten Flächen sich für die neuen landwirtschaftlichen Nutzungen eignen;
+- c. es sich um umfassende gemeinschaftliche Massnahmen nach Artikel 14 Absatz 5 Buchstabe a SVV handelt; und
+- d. der Kanton die Gesamtmelioration beaufsichtigt.
+
 ###### Art. 4 Festlegung der Abgrenzung
 
-<sup>1</sup> Das Bundesamt für Landwirtschaft (BLW) setzt die Grenzen fest. Der Kanton, auf dessen Gebiet die fragliche Grenze verläuft, ist anzuhören.[^8]
+<sup>1</sup> Das Bundesamt für Landwirtschaft (BLW) setzt die Grenzen fest. Der Kanton, auf dessen Gebiet die fragliche Grenze verläuft, ist anzuhören.[^10]
 
-<sup>2</sup> Das BLW[^9] zieht die Grenzen so, dass die Anwendung der Gesetzgebung möglichst einfach ist.
+<sup>2</sup> Das BLW[^11] zieht die Grenzen so, dass die Anwendung der Gesetzgebung möglichst einfach ist.
 
 <sup>3</sup> Für die Abgrenzung des Sömmerungsgebietes nach Artikel 3 stützt sich das BLW auf den Alpkataster und auf die durch die Kantone festgesetzte Abgrenzung.
 
-###### Art. 5[^10] Darstellung und Anwendung der landwirtschaftlichen Zonen und Gebiete
+###### Art. 5[^12] Darstellung und Anwendung der landwirtschaftlichen Zonen und Gebiete
 
 <sup>1</sup> Das BLW zeichnet die landwirtschaftlichen Zonen und Gebiete in digitalen topografischen Karten auf und stellt die Karten der landwirtschaftlichen Zonen und Gebiete im Geoportal des Bundes map.geo.admin.ch dar. Diese bilden den landwirtschaftlichen Produktionskataster.
 
@@ -91,9 +104,11 @@ Für die Abgrenzung und Unterteilung des Berggebietes sind in absteigender Bedeu
 
 <sup>1</sup> Das BLW kann im Rahmen der Kriterien nach Artikel 2 von sich aus oder auf Gesuch des Bewirtschafters oder der Bewirtschafterin die Zonen des Berg- und Talgebiets ändern. Der Kanton, auf dessen Gebiet die fragliche Grenze verläuft, ist anzuhören.
 
-<sup>2</sup> Das BLW kann im Rahmen der Kriterien nach den Artikeln 3 und 4 von sich aus oder auf Gesuch des Bewirtschafters oder der Bewirtschafterin die Grenzen des Sömmerungsgebietes ändern. Auf ein Gesuch um Ausschluss aus dem Sömmerungsgebiet tritt es nur ein, wenn die fragliche Fläche zwischen 1990 und 1998 nicht als Sömmerungs- oder Gemeinschaftsweide genutzt wurde. Gesuche sind beim Kanton einzureichen; dieser leitet sie mit einer begründeten Stellungnahme an das BLW weiter.[^11]
+<sup>2</sup> Das BLW kann im Rahmen der Kriterien nach den Artikeln 3 und 4 von sich aus oder auf Gesuch des Bewirtschafters oder der Bewirtschafterin die Grenzen des Sömmerungsgebietes ändern. Auf ein Gesuch um Ausschluss aus dem Sömmerungsgebiet tritt es nur ein, wenn die fragliche Fläche zwischen 1990 und 1998 nicht als Sömmerungs- oder Gemeinschaftsweide genutzt wurde. Gesuche sind beim Kanton einzureichen; dieser leitet sie mit einer begründeten Stellungnahme an das BLW weiter.[^13]
 
-<sup>3</sup> Das BLW veröffentlicht bei einer Änderung der Zonen- und Gebietsgrenzen die Verfügung in einem amtlichen Blatt des Kantons, auf dessen Gebiet die fragliche Grenze verläuft.[^12]
+<sup>2bis</sup> Für einen Flächenabtausch nach Artikel 3*a* reicht der Kanton, auf dessen Gebiet die fragliche Grenze verläuft, das Gesuch vor der öffentlichen Auflage des Neuzuteilungsentwurfs beim BLW ein.[^14]
+
+<sup>3</sup> Das BLW veröffentlicht bei einer Änderung der Zonen- und Gebietsgrenzen die Verfügung in einem amtlichen Blatt des Kantons, auf dessen Gebiet die fragliche Grenze verläuft. Es verfügt und veröffentlicht die Änderung der Grenzen des Sömmerungsgebiets aufgrund eines Flächenabtauschs nach Artikel 3*a*, sobald die durch den Kanton verfügten neuen Eigentumsverhältnisse rechtskräftig sind.[^15]
 
 <sup>4</sup>
 
@@ -102,7 +117,7 @@ Die Entscheide sind aufzubewahren:
 - a. vom BLW für die ganze Schweiz;
 - b. in den von den Kantonen bezeichneten Amtsstellen für das Kantonsgebiet.
 
-###### Art. 7[^13]
+###### Art. 7[^16]
 
 ###### Art. 8 Inkrafttreten
 
@@ -115,9 +130,12 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 [^5]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6185).
 [^6]: Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4881).
 [^7]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1379).
-[^8]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6095).
-[^9]: Ausdruck gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6095). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^8]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 637).
+[^9]: SR 913.1
 [^10]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6095).
-[^11]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6185).
-[^12]: Fassung gemäss Ziff. I der V vom 24. April 2002, in Kraft seit 1. Juni 2002 (AS 2002 1379).
-[^13]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4881).
+[^11]: Ausdruck gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6095). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^12]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6095).
+[^13]: Fassung gemäss Ziff. I der V vom 14. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6185).
+[^14]: Eingefügt durch Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 637).
+[^15]: Fassung gemäss Ziff. I der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 637).
+[^16]: Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004 (AS 2003 4881).

@@ -4,8 +4,8 @@ sr: "912.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/46"
 title: "Ordonnance du 7 décembre 1998 sur le cadastre de la production agricole et la délimitation de zones (Ordonnance sur les zones agricoles)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-46-20180101-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/46/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-46-20250101-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le cadastre de la production agricole<br>et la délimitation d
 
 (Ordonnance sur les zones agricoles)
 
-du 7 décembre 1998 (Etat le 1<sup>er</sup> janvier 2018)
+du 7 décembre 1998 (État le 1<sup>er</sup> janvier 2025)
 
 Le Conseil fédéral suisse,
 
@@ -73,15 +73,28 @@ Pour la délimitation et la subdivision de la région de montagne, il convient d
 
 <sup>2</sup> Les limites de la région d’estivage sont fixées d’après le mode d’exploitation d’avant 1999 et compte tenu du mode d’exploitation traditionnel.
 
+###### Art. 3a[^8] Échange de surfaces dans le cadre d’améliorations foncières intégrales
+
+<sup>1</sup> Dans le cadre d’améliorations foncières intégrales selon l’art. 14, al. 1, let. a, de l’ordonnance du 2 novembre 2022 sur les améliorations structurelles (OAS)[^9], les limites visées à l’art. 3, al. 2, peuvent être redéfinies au moyen d’un échange de surfaces.
+
+<sup>2</sup>
+
+Des surfaces situées dans la région d’estivage peuvent être échangées contre des surfaces situées dans la région de montagne ou la région de plaine si les conditions suivantes sont réunies:
+
+- a. la surface utilisée à des fins agricoles reste à peu près la même tant dans la région d’estivage que dans la région de montagne et de plaine, un écart d’au maximum 4 ares par amélioration foncière intégrale étant possible dans des cas exceptionnels;
+- b. les surfaces échangées se prêtent aux nouvelles utilisations agricoles;
+- c. il s’agit de mesures collectives d’envergure selon l’art. 14, al. 5, let. a, OAS;
+- d. le canton surveille l’amélioration foncière intégrale.
+
 ###### Art. 4 Fixation des limites
 
-<sup>1</sup> L’Office fédéral de l’agriculture (OFAG) fixe les limites. Le canton sur le territoire duquel se trouve la limite en question doit être entendu.[^8]
+<sup>1</sup> L’Office fédéral de l’agriculture (OFAG) fixe les limites. Le canton sur le territoire duquel se trouve la limite en question doit être entendu.[^10]
 
-<sup>2</sup> L’OFAG[^9] fixe les limites de sorte que l’application de la législation soit aussi simple que possible.
+<sup>2</sup> L’OFAG[^11] fixe les limites de sorte que l’application de la législation soit aussi simple que possible.
 
 <sup>3</sup> Pour délimiter la région d’estivage visée à l’art. 3, l’OFAG se fonde sur le cadastre alpestre et sur les limites fixées par le canton.
 
-###### Art. 5[^10] Représentation et utilisation des zones et régions agricoles
+###### Art. 5[^12] Représentation et utilisation des zones et régions agricoles
 
 <sup>1</sup> L’OFAG reporte les zones et régions agricoles sur des cartes topographiques numériques et représente les cartes des zones et régions agricoles sur le géoportail de la Confédération map.geo.admin.ch. Ces cartes forment le cadastre de la production agricole.
 
@@ -91,9 +104,11 @@ Pour la délimitation et la subdivision de la région de montagne, il convient d
 
 <sup>1</sup> L’OFAG peut modifier les limites de zones de la région de montagne et de celle de plaine, de son propre gré ou à la demande d’un exploitant, en tenant compte des critères mentionnés à l’art. 2. Le canton sur le territoire duquel se trouve la limite en question doit être entendu.
 
-<sup>2</sup> L’OFAG peut modifier les limites de la région d’estivage, de son propre gré ou à la demande d’un exploitant, en tenant compte des critères mentionnés aux art. 3 et 4. Il n’entre en matière sur une demande d’exclusion de la région d’estivage que si la surface en question n’a pas été utilisée comme pâturage d’estivage ou comme pâturage communautaire de 1990 à 1998. Les demandes doivent être adressées au canton, qui les transmet à l’OFAG en y joignant un préavis dûment motivé.[^11]
+<sup>2</sup> L’OFAG peut modifier les limites de la région d’estivage, de son propre gré ou à la demande d’un exploitant, en tenant compte des critères mentionnés aux art. 3 et 4. Il n’entre en matière sur une demande d’exclusion de la région d’estivage que si la surface en question n’a pas été utilisée comme pâturage d’estivage ou comme pâturage communautaire de 1990 à 1998. Les demandes doivent être adressées au canton, qui les transmet à l’OFAG en y joignant un préavis dûment motivé.[^13]
 
-<sup>3</sup> En cas de modification des limites de zones et de régions, l’OFAG publie sa décision dans la feuille officielle du canton sur le territoire duquel se trouve la limite en question.[^12]
+<sup>2bis</sup> Pour un échange de surfaces selon l’art. 3*a*, le canton sur le territoire duquel se trouve la limite en question dépose la demande auprès de l’OFAG avant la mise à l’enquête publique du projet de nouvelle répartition.[^14]
+
+<sup>3</sup> En cas de modification des limites de zones et de régions, l’OFAG publie sa décision dans la feuille officielle du canton sur le territoire duquel se trouve la limite en question. Il rend sa décision et publie la modification des limites de la région d’estivage par échange de surfaces selon l’art. 3*a* dès que les nouveaux rapports de propriété décidés par le canton sont entrés en force.[^15]
 
 <sup>4</sup>
 
@@ -102,7 +117,7 @@ Les décisions doivent être conservées par:
 - a. l’OFAG pour toute la Suisse;
 - b. les services que les cantons ont désignés pour le territoire cantonal.
 
-###### Art. 7[^13]
+###### Art. 7[^16]
 
 ###### Art. 8 Entrée en vigueur
 
@@ -115,9 +130,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1999.
 [^5]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6185).
 [^6]: Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4881).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1379).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6095).
-[^9]: Nouvelle expression selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6095). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 637).
+[^9]: RS 913.1
 [^10]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6095).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6185).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 24 avr. 2002, en vigueur depuis le 1er juin 2002 (RO 2002 1379).
-[^13]: Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4881).
+[^11]: Nouvelle expression selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6095). Il a été tenu compte de cette mod. dans tout le texte.
+[^12]: Nouvelle teneur selon le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6095).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6185).
+[^14]: Introduit par le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 637).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 637).
+[^16]: Abrogé par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 4881).
