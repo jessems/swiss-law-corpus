@@ -1,38 +1,37 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2024"
+title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2025"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233373/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Ordonnance concernant la fixation des échelles
-de traitement du personnel de l'Etat pour l'année 2024
-du 12.12.2023 (version entrée en vigueur le 01.01.2024)
+de traitement du personnel de l'Etat pour l'année 2025
+du 10.12.2024 (version entrée en vigueur le 01.01.2025)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 81 de la loi du 17 octobre 2001 sur le personnel de l'Etat (LPers);
 Considérant:
-L'indice suisse des prix à la consommation, qui sert de référence au calcul du
-renchérissement s'élève au mois de novembre 2023 à 114,2 points (base mai
-2000 = 100 pts). Par rapport au mois de novembre 2022 (112,6 pts), il a progressé de 1,6 points, ce qui correspond à une augmentation de 1,42 % environ. Les salaires du personnel de l'Etat seront donc adaptés au 1 er janvier 2024 à hauteur de 1,42 %.
+Dans le cadre du budget 2025, le Conseil d'Etat a décidé de ne pas adapter les
+salaires au renchérissement. Par conséquent, les échelles de traitement valables pour l'année 2024 sont maintenues pour l'année 2025.
 Sur la proposition de la Direction des finances,
 
 Arrête:
 Art. 1
 Adaptation des échelles de traitement
 1
-L'échelle générale des traitements et l'échelle spéciale des traitements du
-personnel de l'Etat (échelles de traitements) sont adaptées à raison de 1,42 %.
+Les échelles de traitement valables pour l'année 2024 sont maintenues pour
+l'année 2025.
 Art. 2
-Echelle générale au 1er janvier 2024
+Echelle générale au 1er janvier 2025
 1
 L'échelle générale déterminante pour la fixation du traitement de base du
-personnel de l'Etat au 1er janvier 2024 est consignée dans le tableau suivant:
+personnel de l'Etat au 1er janvier 2025 est consignée dans le tableau suivant:
 Echelle Minimum en Fr. Minimum en Fr. (y c. 13e Maximum en
 salaire)
 Fr.
@@ -100,18 +99,6 @@ Fr. (y c. 13e salaire)
 
 79'216.15
 
-1
-
-122.72.31
-
-Personnel de l'Etat, échelles de traitements – O
-Echelle Minimum en Fr. Minimum en Fr. (y c. 13e Maximum en
-salaire)
-Fr.
-
-Maximum en
-Fr. (y c. 13e salaire)
-
 07
 
 49'972.80
@@ -141,6 +128,18 @@ Fr. (y c. 13e salaire)
 81'192.00
 
 87'958.00
+
+1
+
+122.72.31
+
+Personnel de l'Etat, échelles de traitements – O
+Echelle Minimum en Fr. Minimum en Fr. (y c. 13e Maximum en
+salaire)
+Fr.
+
+Maximum en
+Fr. (y c. 13e salaire)
 
 10
 
@@ -423,10 +422,10 @@ L'échelle correspond à l'indice des prix à la consommation de novembre
 Personnel de l'Etat, échelles de traitements – O
 
 Art. 3
-Echelle spéciale au 1er janvier 2024
+Echelle spéciale au 1er janvier 2025
 1
 L'échelle spéciale déterminante pour la fixation du traitement de base de
-certaines catégories de personnel de l'Etat au 1er janvier 2024 est consignée
+certaines catégories de personnel de l'Etat au 1 er janvier 2025 est consignée
 dans le tableau suivant:
 Echelle Minimum en Fr. Minimum en Fr. (y c. 13e salaire)
 
@@ -487,7 +486,7 @@ Adoption
 
 Elément touché
 
-12.12.2023
+10.12.2024
 
 Acte
 
@@ -497,17 +496,17 @@ acte de base
 
 Entrée en
 vigueur
-01.01.2024
+01.01.2025
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.01.2024
+01.01.2025
 
 Source (ROF depuis 2002)
 
-2023_117
+2025_001
 
 Tableau des modifications – Par article
 Elément touché
@@ -518,8 +517,8 @@ modification
 acte de base
 
 Adoption
-12.12.2023
+10.12.2024
 
 4
 
-2023_117
+2025_001

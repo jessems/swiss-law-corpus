@@ -1,38 +1,36 @@
 ---
 jurisdiction: "FR"
 number: "122.72.31"
-title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2024"
+title: "Verordnung über die Festsetzung der Lohnskalen des Staatspersonals für das Jahr 2025"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/233373/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5502"
 format: "pdf"
 ---
 
 122.72.31
 Verordnung über die Festsetzung der Lohnskalen des
-Staatspersonals für das Jahr 2024
-vom 12.12.2023 (Fassung in Kraft getreten am 01.01.2024)
+Staatspersonals für das Jahr 2025
+vom 10.12.2024 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 81 des Gesetzes vom 17. Oktober 2001 über das Staatspersonal (StPG);
 in Erwägung:
-Der Landesindex der Konsumentenpreise, der als Bezugsgrösse für die Berechnung des Teuerungsausgleichs für die Löhne des Staatspersonals dient,
-lag im November 2023 bei 114,2 Punkten (Basis Mai 2000 = 100 Punkte).
-Gegenüber November 2022 (112,6 Punkte) ist er somit um 1,6 Punkte, also
-um 1,42 % gestiegen. Die Löhne des Staatspersonals werden also per 1. Januar 2024 mit einer Erhöhung um 1,42 % der Teuerung angepasst.
+Der Staatsrat hat im Rahmen des Staatsvoranschlags 2025 beschlossen, die
+Löhne nicht an die Teuerung anzupassen. Damit werden die 2024 geltenden
+Lohnskalen 2025 unverändert beibehalten.
 Auf Antrag der Finanzdirektion,
 
 beschliesst:
 Art. 1
 Anpassung der Lohnskalen
 1
-Die allgemeine Lohnskala und die Sonderlohnskala (Lohnskalen) werden
-um 1,42 % erhöht.
+Die 2024 geltenden Lohnskalen werden 2025 unverändert beibehalten.
 Art. 2
-Allgemeine Lohnskala per 1. Januar 2024
+Allgemeine Lohnskala per 1. Januar 2025
 1
-Für die Festsetzung des Grundlohns des Staatspersonals per 1. Januar 2024
+Für die Festsetzung des Grundlohns des Staatspersonals per 1. Januar 2025
 gilt folgende allgemeine Lohnskala:
 Klasse Minimum in Fr. Minimum in Fr. (einschl.
 13. Monatslohn)
@@ -103,20 +101,6 @@ Maximum in Fr.
 
 79'216.15
 
-1
-
-122.72.31
-
-Staatspersonal, Lohnskalen – O
-Klasse Minimum in Fr. Minimum in Fr. (einschl.
-13. Monatslohn)
-
-Maximum in
-Fr.
-
-Maximum in Fr.
-(einschl. 13. Monatslohn)
-
 07
 
 49'972.80
@@ -146,6 +130,20 @@ Maximum in Fr.
 81'192.00
 
 87'958.00
+
+1
+
+122.72.31
+
+Staatspersonal, Lohnskalen – V
+Klasse Minimum in Fr. Minimum in Fr. (einschl.
+13. Monatslohn)
+
+Maximum in
+Fr.
+
+Maximum in Fr.
+(einschl. 13. Monatslohn)
 
 10
 
@@ -418,19 +416,19 @@ Maximum in Fr.
 227'659.25
 
 Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von
-November 2023, also 114,2 Punkten (Mai 2000 = 100 Punkte).
+November 2023, d, h. 114,2 Punkten (Mai 2000 = 100 Punkte).
 2
 
 2
 
 122.72.31
 
-Staatspersonal, Lohnskalen – O
+Staatspersonal, Lohnskalen – V
 
 Art. 3
-Sonderlohnskala per 1. Januar 2024
+Sonderlohnskala per 1. Januar 2025
 1
-Für die Festsetzung des Grundlohns gewisser Personalkategorien per 1. Januar 2024 gilt folgende Sonderlohnskala:
+Für die Festsetzung des Grundlohns gewisser Personalkategorien per 1. Januar 2025 gilt folgende Sonderlohnskala:
 Klasse Minimum in Fr. Minimum in Fr. (einschl. 13.
 Monatslohn)
 
@@ -472,7 +470,7 @@ H04
 239'419.20 259'370.80
 
 Die Lohnskala entspricht dem Landesindex der Konsumentenpreise von
-November 2023, also 114,2 Punkten (Mai 2000 = 100 Punkte).
+November 2023, d. h. 114,2 Punkten (Mai 2000 = 100 Punkte).
 2
 
 Art. 4
@@ -486,10 +484,10 @@ Staatspersonals angepasst.
 
 122.72.31
 
-Staatspersonal, Lohnskalen – O
+Staatspersonal, Lohnskalen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-12.12.2023
+10.12.2024
 
 Berührtes Element
 Erlass
@@ -498,8 +496,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.01.2024
-2023_117
+01.01.2025
+2025_001
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -509,10 +507,10 @@ Erlass
 Grunderlass
 
 Beschluss
-12.12.2023
+10.12.2024
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.01.2024
-2023_117
+01.01.2025
+2025_001
