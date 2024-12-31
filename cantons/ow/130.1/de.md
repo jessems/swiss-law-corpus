@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "130.1"
 title: "Staatsverwaltungsgesetz"
 lang: "de"
-version: "2023-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/130.1/versions/1782/show_as_json"
+version: "2025-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/130.1/versions/1917/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12992"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Staatsverwaltungsgesetz
 
 (StVG)
 
-vom 08.06.1997 (Stand 01.03.2023)
+vom 08.06.1997 (Stand 01.01.2025)
 
 Das Volk des Kantons Obwalden,
 
@@ -284,6 +284,8 @@ beschliesst:
 
 <sup>2</sup> Die Probezeit kann vertraglich bis auf längstens sechs Monate festgesetzt oder verlängert werden.
 
+<sup>3</sup> Die Vertragsparteien können im gegenseitigen Einvernehmen auf die Probezeit verzichten oder eine kürzere Probezeit vereinbaren. \*
+
 ###### Art. 47 Beendigung des Dienstverhältnisses
 
 <sup>1</sup> Das Dienstverhältnis endet durch:
@@ -321,9 +323,9 @@ beschliesst:
 
 ###### Art. 50 Erreichen der Altersgrenze oder dauernde Arbeitsunfähigkeit
 
-<sup>1</sup> Das Dienstverhältnis endet mit dem Ende des Monats, in welchem die AHV-Altersgrenze erreicht wird.
+<sup>1</sup> Das Dienstverhältnis endet mit dem Ende des Monats, in welchem das ordentliche Rentenalter erreicht wird. \*
 
-<sup>2</sup> Das Dienstverhältnis kann in begründeten Fällen bis zwei Jahre über die AHV-Altersgrenze hinaus fortgesetzt werden, sofern dies im Interesse des Kantons liegt.
+<sup>2</sup> In begründeten Fällen und sofern es im Interesse des Kantons liegt, können Dienstverhältnisse auch für die Zeit nach Erreichen des ordentlichen Rentenalters fortgesetzt oder eingegangen werden, jedoch längstens bis zur Vollendung des 72. Altersjahrs. Die Lohnfortzahlung bei Arbeitsverhinderung wegen Arbeitsunfähigkeit dauert in diesen Fällen maximal 180 Tage. \*
 
 <sup>3</sup> Bei dauernder voller Arbeitsunfähigkeit endet das Dienstverhältnis mit dem Anspruch auf eine volle Invalidenrente.
 
@@ -355,9 +357,9 @@ beschliesst:
 
 ###### Art. 54 Wohnsitz
 
-<sup>1</sup> Angestellte haben im Kanton Wohnsitz zu nehmen. Sie können durch die Anstellungsbehörde von der Wohnsitzpflicht befreit werden, es sei denn, die Art des Dienstes oder besondere Beziehungen der Angestellten zur Bevölkerung erfordere die Wohnsitznahme im Kanton.
+<sup>1</sup> Wenn das Arbeitsverhältnis oder die Art des Dienstes es erfordern, kann die Anstellungsbehörde den Wohnsitz an einem bestimmten Ort oder in einem bestimmten Gebiet verlangen oder eine Dienstwohnung zuweisen. \*
 
-<sup>2</sup> Erfordern es die dienstlichen Bedürfnisse, so kann der Ort der Wohnsitznahme vorgeschrieben oder eine Dienstwohnung zugewiesen werden.
+<sup>2</sup> … \*
 
 ###### Art. 55 Aufgabenzuteilung
 
@@ -411,7 +413,13 @@ beschliesst:
 
 <sup>2</sup> Die Abgangsentschädigung wird vom Regierungsrat festgelegt und beträgt je nach geleisteten Amtsjahren höchstens sechs Monatslöhne. Der Kantonsrat regelt die Abstufung durch Verordnung.
 
-<sup>3</sup> Ein Anspruch auf die Abgangsentschädigung entfällt in dem Umfang, als ein Anspruch auf Entschädigung aus ungerechtfertigter Beendigung des Dienstverhältnisses oder aus beruflicher Vorsorge besteht, oder wenn das Dienstverhältnis einvernehmlich aufgelöst wird.
+<sup>3</sup> Ein Anspruch auf die Abgangsentschädigung entfällt: \*
+
+- a. \* in dem Umfang, als ein Anspruch auf Entschädigung aus ungerechtfertigter Beendigung des Dienstverhältnisses oder aus beruflicher Vorsorge besteht;
+- b. \* wenn das Dienstverhältnis einvernehmlich aufgelöst wird;
+- c. \* infolge Arbeitsunfähigkeit;
+- d. \* bei Tod;
+- e. \* bei Beendigung eines befristeten Dienstverhältnisses.
 
 # 4. Verwaltungsverfahren und Verwaltungsbeschwerdeverfahren
 
@@ -553,7 +561,8 @@ geändert durch:
 - das Gesetz über die Anpassungen aufgrund der Evaluation der Justizreform vom 4. Dezember 2014, Botschaft und Vorlage des Regierungsrats und des Obergerichts vom 17. Juni 2014, Kantonsratssitzungen vom 23. Oktober und 4. Dezember 2014 (22.14.03), in Kraft seit 1. März 2015 (OGS 2014, 52 und 2015, 3),
 - Nachtrag vom 17. Dezember 2018 (OGS 2018, 44), Botschaft und Vorlage des Regierungsrats vom 13. November 2018, Kantonsratssitzungen vom 5. und 17. Dezember 2018 (22.18.08), in Kraft seit 1. Januar 2019 (OGS 2019, 3),
 - Nachtrag vom 28. Juni 2019 (OGS 2019, 30), Botschaft und Vorlage des Regierungsrats vom 9. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.03) , in Kraft seit 1. Januar 2020 (OGS 2019, 40),
-- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1)
+- Gesetz über das Öffentlichkeitsprinzip vom 1. Dezember 2022 (OGS 2022, 29), Botschaft und Vorlage des Regierungsrats vom 13. Juni 2022, Kantonsratssitzungen vom 27. Oktober und 1. Dezember 2022 (22.22.01), in Kraft seit 1. März 2023 (OGS 2023, 1),
+- Nachtrag vom 31. Oktober 2024 (OGS 2024, 27), Botschaft und Vorlage des Regierungsrats vom 25. Juni 2024, Kantonsratssitzung vom 31. Oktober 2024 (22.24.06), in Kraft seit 1. Januar 2025 (OGS 2024, 39)
 
 OGS 1997, 83
 
@@ -616,6 +625,17 @@ OGS 1997, 83
 | 28.06.2019 | 01.01.2020 | Art. 64 Abs. 1 | geändert | OGS 2019, 30 |
 | 01.12.2022 | 01.03.2023 | Art. 3 Abs. 1 | geändert | OGS 2022, 29 |
 | 01.12.2022 | 01.03.2023 | Art. 36 Abs. 2 | geändert | OGS 2022, 29 |
+| 31.10.2024 | 01.01.2025 | Art. 46 Abs. 3 | eingefügt | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 50 Abs. 1 | geändert | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 50 Abs. 2 | geändert | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 54 Abs. 1 | geändert | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 54 Abs. 2 | aufgehoben | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 61 Abs. 3 | geändert | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 61 Abs. 3, a. | eingefügt | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 61 Abs. 3, b. | eingefügt | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 61 Abs. 3, c. | eingefügt | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 61 Abs. 3, d. | eingefügt | OGS 2024, 27 |
+| 31.10.2024 | 01.01.2025 | Art. 61 Abs. 3, e. | eingefügt | OGS 2024, 27 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -663,9 +683,20 @@ OGS 1997, 83
 | Art. 41 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 43 | 02.12.2001 | 01.07.2002 | totalrevidiert | OGS 2001, 84 |
 | Art. 44 | 02.12.2001 | 01.07.2002 | totalrevidiert | OGS 2001, 84 |
+| Art. 46 Abs. 3 | 31.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 27 |
+| Art. 50 Abs. 1 | 31.10.2024 | 01.01.2025 | geändert | OGS 2024, 27 |
+| Art. 50 Abs. 2 | 31.10.2024 | 01.01.2025 | geändert | OGS 2024, 27 |
 | Art. 51 Abs. 1 | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 44 |
+| Art. 54 Abs. 1 | 31.10.2024 | 01.01.2025 | geändert | OGS 2024, 27 |
+| Art. 54 Abs. 2 | 31.10.2024 | 01.01.2025 | aufgehoben | OGS 2024, 27 |
 | Art. 59 Abs. 1, b. | 17.12.2018 | 01.01.2019 | geändert | OGS 2018, 44 |
 | Art. 59 Abs. 1, c. | 17.12.2018 | 01.01.2019 | aufgehoben | OGS 2018, 44 |
+| Art. 61 Abs. 3 | 31.10.2024 | 01.01.2025 | geändert | OGS 2024, 27 |
+| Art. 61 Abs. 3, a. | 31.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 27 |
+| Art. 61 Abs. 3, b. | 31.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 27 |
+| Art. 61 Abs. 3, c. | 31.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 27 |
+| Art. 61 Abs. 3, d. | 31.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 27 |
+| Art. 61 Abs. 3, e. | 31.10.2024 | 01.01.2025 | eingefügt | OGS 2024, 27 |
 | Art. 62 Abs. 1 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 62 Abs. 1 | 04.12.2014 | 01.03.2015 | geändert | OGS 2014, 52 |
 | Art. 62 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
