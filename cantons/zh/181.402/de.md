@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.402"
 title: "Verordnung über das Pfarramt in der Landeskirche"
 lang: "de"
-version: "2023-10-01"
-source: "https://zh.odat.ch/cc/181.402-122.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/181.402-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23985"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,17 +16,15 @@ Verordnung über das Pfarramt in der Landeskirche
 
 Der Kirchenrat,
 
-gestützt auf die Kirchenordnung vom 17. März 2009 (KO)[^2], die Personalverordnung vom 11. Mai 2010 (PVO)[^3] und die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011 (VVO PVO)[^4]
-
-und das Entschädigungsreglement vom 20. März 2007 (EntschR)[^5],
+gestützt auf die Kirchenordnung vom 17. März 2009 (KO)[^2], die Personalverordnung vom 11. Mai 2010 (PVO)[^3] und die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011 (VVO PVO)[^4][^5]
 
 beschliesst:
 
 # 1. Abschnitt: Gegenstand und Geltungsbereich
 
-###### § 1 Gegenstand
+###### § 1[^5] Gegenstand
 
-Diese Verordnung regelt in Ergänzung zur Kirchenordnung, zur Personalverordnung, zur Vollzugsverordnung zur Personalverordnung und zum Entschädigungsreglement das Pfarramt in der Landeskirche.
+Diese Verordnung regelt in Ergänzung zur Kirchenordnung, zur Personalverordnung und zur Vollzugsverordnung zur Personalverordnung das Pfarramt in der Landeskirche.
 
 ###### § 2 Geltungsbereich – a. Pfarrerinnen und Pfarrer
 
@@ -538,11 +536,11 @@ Bewerberinnen und Bewerber gemäss § 31 lit. c haben nach bestandenem Kolloquiu
 
 <sup>3</sup> Auf die Zulassung als Aushilfe durch den Kirchenrat besteht kein Anspruch.
 
-###### § 50 Anstellung
+###### § 50[^5] Anstellung
 
-<sup>1</sup> Die Anstellung als Aushilfe erfolgt gemäss § 192 VVO PVO.
+<sup>1</sup> Die Anstellung als Aushilfe für die pfarramtliche Tätigkeit erfolgt zulasten der einer Kirchgemeinde gemäss Art. 117 KO zugeteilten Stellenprozente oder einer gemeindeeigenen Pfarrstelle gemäss Art. 119 Abs. 1 KO.
 
-<sup>2</sup> Sie erfolgt auf bestimmte Dauer oder bis zum Wegfall des Grundes, welcher der Anstellung zugrunde liegt, längstens aber für ein Jahr.
+<sup>2</sup> Die Anstellung erfolgt auf bestimmte Dauer oder bis zum Wegfall des Grundes, welcher der Anstellung zugrunde liegt, längstens aber für ein Jahr. Sie kann jeweils längstens um dieselbe Dauer verlängert werden. § 23 Abs. 2 PVO findet keine Anwendung.
 
 # 8. Abschnitt: Zuteilung von Stellenprozenten an die Kirchgemeinden[^7]
 
@@ -784,15 +782,17 @@ Ist eine Einzelvertretung ununterbrochen für mindestens fünf Tage erforderlich
 
 <sup>3</sup> Soweit in einem Jahr keine individuelle Lohnerhöhung gemäss § 52 VVO PVO[^4] gewährt wurde, wird für das betreffende Jahr keine nutzbare Erfahrung angerechnet.
 
-<sup>4</sup> Zur Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO werden die Stufen hinzugezählt, die gemäss Abs. 2 anrechenbar sind.
+<sup>4</sup> Wurde in einem Jahr eine individuelle Lohnerhöhung gewährt, bleibt für die Anrechnung der entsprechenden Stufen § 52 b VVO PVO vorbehalten.[^18]
 
-<sup>5</sup> Anhand der Zahl der anrechenbaren Stufen gemäss Abs. 3 wird die Stufe innerhalb der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO bestimmt.
+<sup>5</sup> Zur Stufe 1 der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO werden die Stufen hinzugezählt, die gemäss Abs. 2 anrechenbar sind.
+
+<sup>6</sup> Anhand der Zahl der anrechenbaren Stufen gemäss Abs. 3 wird die Stufe innerhalb der massgebenden Lohnklasse gemäss Anhang 3 VVO PVO bestimmt.
 
 ###### § 82[^11] Nutzbare Erfahrung – a. Pfarramt und kirchliche Dienste
 
 <sup>1</sup> Pfarrerinnen und Pfarrer erhalten für jede in einem Pfarramt, einer Kirchgemeinde oder einem anderen Dienst einer Mitgliedskirche der Evangelisch-reformierten Kirche Schweiz oder in einer mit der Landeskirche verbundenen Institution geleistete Berufstätigkeit, die im einzelnen Jahr mindestens sechs Monate dauerte, jene Stufen angerechnet, die der Lohnentwicklung gemäss § 93 im jeweiligen Lohnentwicklungsbereich entsprechen.
 
-<sup>2</sup> ...[^18]
+<sup>2</sup> ...[^19]
 
 <sup>3</sup> Berufstätigkeiten gemäss Abs. 1 mit einem durchschnittlichen Beschäftigungsgrad von 50% und mehr werden voll und bei einem durchschnittlichen Beschäftigungsgrad von weniger als 50% und mehr als 20% zur Hälfte angerechnet. Berufstätigkeiten mit einem durchschnittlichen Beschäftigungsgrad bis 20% werden nicht berücksichtigt.
 
@@ -814,7 +814,7 @@ Haben Pfarrerinnen und Pfarrer neben einer beruflichen oder anderweitigen Tätig
 
 Sind die Voraussetzungen gemäss §§ 82–84 für die Anrechnung der nutzbaren Erfahrung gleichzeitig erfüllt, erfolgt die Einstufung nach jener Bestimmung, die für die Pfarrerin oder den Pfarrer günstiger ist.
 
-###### § 86[^18]
+###### § 86[^19]
 
 ###### § 87 Pfarrerinnen und Pfarrer in Institutionen
 
@@ -846,7 +846,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 <sup>2</sup> Nehmen Pfarrerinnen und Pfarrer in einer Kirchgemeinde oder in einer Institution die Stellvertretung einer anderen Pfarrerin oder eines anderen Pfarrers dieser Kirchgemeinde oder Institution wahr, so wird diese Stellvertretung entsprechend der Einreihung der eigenen Tätigkeit entschädigt.
 
-<sup>3</sup> Der Lohn von Pfarrerinnen und Pfarrern, die über die Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 KO und § 26 Abs. 2 lit. b PVO hinaus in einem Pfarramt tätig sind, wird auf Stufe 15 der Lohnklasse 16 gemäss Anhang 3 VVO PVO festgesetzt.[^7]
+<sup>3</sup> Der Lohn von Pfarrerinnen und Pfarrern, die über die Beendigung des Arbeitsverhältnisses gemäss Art. 132 Abs. 2 KO und § 26 Abs. 2 lit. b PVO hinaus in einem Pfarramt tätig sind, wird in der Lohnklasse 16 gemäss Anhang 3 VVO PVO auf der bisherigen Stufe festgesetzt.[^5]
 
 ## C. Aushilfen für die pfarramtliche Tätigkeit
 
@@ -860,7 +860,7 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 ## D. Individuelle Lohnerhöhung
 
-###### § 93[^7] Lohnentwicklung
+###### § 93[^5] Lohnentwicklung
 
 <sup>1</sup> Die Lohnklassen 16 und 17 gemäss Anhang 3 VVO PVO umfassen je vier Lohnentwicklungsbereiche:
 
@@ -869,11 +869,13 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 - c. Stufen 30–35, entsprechend 6 individuellen Lohnerhöhungen zu durchschnittlich 1 Stufe, insgesamt 6 Stufen,
 - d. Stufen 35–41, entsprechend 12 individuellen Lohnerhöhungen zu durchschnittlich einer ½ Stufe, insgesamt 6 Stufen.
 
-<sup>2</sup> Ausgehend von der Ersteinstufung gemäss § 81, wird Pfarrerinnen und Pfarrern aufgrund ihrer jeweiligen Einstufung in einem Lohnentwicklungsbereich gemäss Abs. 1 die in diesen Lohnentwicklungsbereich vorgesehene individuelle Lohnerhöhung gewährt.
+<sup>2</sup> Ausgehend von der Ersteinstufung gemäss § 81, wird Pfarrerinnen und Pfarrern aufgrund ihrer jeweiligen Einstufung in einem Lohnentwicklungsbereich gemäss Abs. 1 die in diesem Lohnentwicklungsbereich vorgesehene individuelle Lohnerhöhung gewährt. Vorbehalten bleibt Abs. 3.
 
-<sup>3</sup> Eine individuelle Lohnerhöhung umfasst mindestens eine Stufe und höchstens drei Stufen.
+<sup>3</sup> Die letzte individuelle Lohnerhöhung innerhalb eines Lohnentwicklungsbereichs erfolgt in die höchste Stufe dieses Lohnentwicklungsbereichs.
 
-<sup>4</sup> Ab dem Erreichen von Stufe 41 der Lohnklassen 16 und 17 gemäss Anhang 3 VVO PVO werden keine individuellen Lohnerhöhungen mehr gewährt.
+<sup>4</sup> Eine individuelle Lohnerhöhung umfasst mindestens eine Stufe und höchstens drei Stufen.
+
+<sup>5</sup> Ab dem Erreichen von Stufe 41 der Lohnklassen 16 und 17 gemäss Anhang 3 VVO PVO werden keine individuellen Lohnerhöhungen mehr gewährt.
 
 # 13. Abschnitt: Wohnsitzpflicht[^9]
 
@@ -944,15 +946,15 @@ Pfarrerinnen und Pfarrer, die als Stellvertreterinnen oder Stellvertreter gemäs
 
 ###### § 100 Regelung
 
-<sup>1</sup> Die Nutzung von Pfarrhäusern und Pfarrwohnungen durch gewählte Pfarrerinnen und Pfarrer, die in der Kirchgemeinde, in der sie tätig sind, im Pfarrhaus oder in der Pfarrwohnung wohnen, richtet sich nach § 67 PVO, § 171 VVO PVO und §§ 101–122. Findet sich in diesen Bestimmungen keine Regelung, so sind die Bestimmungen des Obligationenrechts[^19] über die Miete sinngemäss anwendbar.
+<sup>1</sup> Die Nutzung von Pfarrhäusern und Pfarrwohnungen durch gewählte Pfarrerinnen und Pfarrer, die in der Kirchgemeinde, in der sie tätig sind, im Pfarrhaus oder in der Pfarrwohnung wohnen, richtet sich nach § 67 PVO, § 171 VVO PVO und §§ 101–122. Findet sich in diesen Bestimmungen keine Regelung, so sind die Bestimmungen des Obligationenrechts[^20] über die Miete sinngemäss anwendbar.
 
-<sup>2</sup> Über das Pfarrhaus oder die Pfarrwohnung einschliesslich Autoabstellplätze, Garten und Umgebung wird kein Mietvertag abgeschlossen, wenn
+<sup>2</sup> Über das Pfarrhaus oder die Pfarrwohnung einschliesslich Autoabstellplätze, Garten und Umgebung wird kein Mietvertrag abgeschlossen, wenn
 
 - a. gewählte Pfarrerinnen und Pfarrer ein Pfarrhaus oder eine Pfarrwohnung in der Kirchgemeinde bewohnen, in der sie tätig sind,
 - b. die Voraussetzungen gemäss § 171 Abs. 2 VVO PVO erfüllt sind,
 - c. eine Pfarrerin oder ein Pfarrer bis zum Stellenantritt im Wahlverhältnis oder nach Beendigung des Wahlverhältnisses im Pfarrhaus oder in der Pfarrwohnung der Kirchgemeinde wohnt, in der sie oder er als Stellvertreterin oder Stellvertreter gemäss Art. 121 Abs. 1 lit. a KO tätig ist.
 
-<sup>3</sup> Im Übrigen schliesst die Kirchenpflege mit Nutzerinnen und Nutzern eines Pfarrhauses oder einer Pfarrwohnung einen Mietvertrag nach den Bestimmungen des Obligationenrechts[^19]. Erfolgt die Vermietung unbefristet, so bringt sie den Vorbehalt einer Kündigung wegen Eigenbedarfs an.
+<sup>3</sup> Im Übrigen schliesst die Kirchenpflege mit Nutzerinnen und Nutzern eines Pfarrhauses oder einer Pfarrwohnung einen Mietvertrag nach den Bestimmungen des Obligationenrechts[^20]. Erfolgt die Vermietung unbefristet, so bringt sie den Vorbehalt einer Kündigung wegen Eigenbedarfs an.
 
 ###### § 101 Dauer
 
@@ -1260,7 +1262,7 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 ###### § 137 Änderung bisherigen Rechts
 
-Die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011[^4] wird wie folgt geändert: . . .[^20]
+Die Vollzugsverordnung zur Personalverordnung vom 6. Juli 2011[^4] wird wie folgt geändert: . . .[^21]
 
 ###### § 138 Inkrafttreten
 
@@ -1296,7 +1298,7 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 [^2]: LS 181.10.
 [^3]: LS 181.40.
 [^4]: LS 181.401.
-[^5]: LS 181.25.
+[^5]: Fassung gemäss B vom 12. Juni 2024 (OS 79, 389; ABl 2024-06-28). In Kraft seit 1. Januar 2025.
 [^6]: Eingefügt durch B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
 [^7]: Fassung gemäss B vom 10. April 2019 (OS 74, 264; ABl 2019-04-18). In Kraft seit 1. Juli 2019.
 [^8]: Aufgehoben durch B vom 10. April 2019 (OS 74, 264; ABl 2019-04-18). In Kraft seit 1. Juli 2019.
@@ -1309,9 +1311,11 @@ Diese Verordnung tritt am 1. Januar 2015 in Kraft.
 [^15]: Fassung gemäss B vom 7. Juni 2023 (OS 78, 313; ABl 2023-06-16). In Kraft seit 1. Oktober 2023.
 [^16]: Fassung gemäss B vom 20. September 2017 (OS 72, 615; ABl 2017-10-06). In Kraft seit 1. Januar 2018.
 [^17]: Fassung gemäss B vom 20. April 2016 (OS 71, 276; ABl 2016-06-10). In Kraft seit 1. September 2016.
-[^18]: Aufgehoben durch B vom 14. Juli 2021 (OS 76, 355; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
-[^19]: SR 220.
-[^20]: Text siehe OS 69, 451.
-[^21]: LS 161.
-[^22]: LS 181.421.
-[^23]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
+[^18]: Eingefügt durch B vom 12. Juni 2024 (OS 79, 389; ABl 2024-06-28). In Kraft seit 1. Januar 2025.
+[^19]: Aufgehoben durch B vom 14. Juli 2021 (OS 76, 355; ABl 2021-07-16). In Kraft seit 1. Januar 2022.
+[^20]: SR 220.
+[^21]: Text siehe OS 69, 451.
+[^22]: LS 161.
+[^23]: LS 181.25.
+[^24]: LS 181.421.
+[^25]: Fassung gemäss B vom 1. Juni 2016 (OS 71, 277; ABl 2016-06-10). In Kraft seit 1. September 2016.
