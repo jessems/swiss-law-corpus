@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.111"
 title: "Verordnung über die direkten Steuern"
 lang: "de"
-version: "2024-11-01"
-source: "https://www.lexfind.ch/tolv/247338/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14267"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Schaffhausen
 641.111
 
 Verordnung über die direkten Steuern
-Vom 26. Januar 2001 (Stand 1. November 2024)
+Vom 26. Januar 2001 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 215 des Gesetzes über die direkten Steuern vom 20. März
 2000,
@@ -33,7 +33,7 @@ Das Bundesrecht umfasst neben den Bundeserlassen und den Staatsverträgen auch d
 
 …
 
-1.2 Abschnitt: Besteuerung der natürlichen Personen
+1.2 Besteuerung der natürlichen Personen
 § 2
 
 Art. 7 Abs. 5 StG
@@ -329,23 +329,8 @@ Art. 35 Abs. 1 lit. g StG
 Vorsorge des Arbeitnehmers, so kann dieser seine übrigen Versicherungsbeiträge nur gemäss Art. 35 Abs. 1 lit. g ohne Erhöhung geltend machen.
 1
 
-§ 27 *
-
-…
-
-§ 28 *
-
-Art. 35 Abs. 1 lit. l StG
-
-Nicht als Zuwendungen gelten Mitgliederbeiträge und mitgliederbeitragsähnliche Leistungen.
-1
-
-6
-
-Kanton Schaffhausen
+§ 27–28 * …
 § 28a *
-
-641.111
 
 Art. 35 Abs. 1 lit. p StG
 
@@ -354,7 +339,12 @@ der gleichen Steuerperiode Einkünfte aus unselbständiger Erwerbstätigkeit
 erzielen, einen Pauschalabzug von Fr. 500.00 geltend machen.
 1
 
+6
+
+Kanton Schaffhausen
 § 29
+
+641.111
 
 Art. 37 Abs. 1 lit. c StG
 
@@ -392,17 +382,13 @@ Für an Schweizer Börsen gehandelte Titel ist die Kursliste der eidg. Steuerver
 Nur an ausländischen Börsen gehandelte Titel werden zum letzten Tageskurs der Steuerperiode bewertet unter Berücksichtigung der Umrechnungskurse, wie sie in der in Abs. 1 erwähnten Liste festgelegt sind.
 2
 
-Die Bewertung der nicht kotierten Wertpapiere erfolgt auf Grund der Wegleitung zur Bewertung von Wertpapieren ohne Kurswert für die Vermögenssteuer; sie wird durch die kantonale Steuerverwaltung vorgenommen. *
 3
 
+…*
+
 § 32–33 * …
-
-7
-
-641.111
 § 34
 
-Kanton Schaffhausen
 Art. 50 StG
 
 Die Personalsteuer ist auch zu entrichten, wenn kein Einkommen oder Vermögen vorhanden ist.
@@ -411,8 +397,12 @@ Die Personalsteuer ist auch zu entrichten, wenn kein Einkommen oder Vermögen vo
 Werden die Ehegatten getrennt veranlagt, sind beide personalsteuerpflichtig.
 2
 
+7
+
+641.111
 § 35
 
+Kanton Schaffhausen
 Art. 51 StG
 
 Massgeblich für die Bemessung des steuerbaren Einkommens sind die in
@@ -450,18 +440,18 @@ Gewinne für die Satzbestimmung auf 12 Monate umgerechnet; die Umrechnung erfolg
 Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht, können die ordentlichen Gewinne für die Satzbestimmung nur aufgrund des Geschäftsjahres auf 12 Monate umgerechnet werden.
 3
 
-8
-
-Kanton Schaffhausen
-
-641.111
-
 Die ordentlichen Gewinne eines Geschäftsjahres, das 12 oder mehr Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger Steuerpflicht nicht umgerechnet.
 4
 
 Die ausserordentlichen Faktoren (namentlich Kapitalgewinne und buchmässig realisierte Wertvermehrungen) werden für die Satzbestimmung nie
 umgerechnet.
 5
+
+8
+
+Kanton Schaffhausen
+
+641.111
 
 § 37
 In jeder Steuerperiode (Kalenderjahr) ist ein Geschäftsabschluss zu erstellen. Ein Geschäftsabschluss ist ferner einzureichen, wenn die Steuerpflicht
@@ -501,6 +491,7 @@ das Datum der Errichtung der Stiftungsurkunde bei Stiftungen
 das Datum der Errichtung der Statuten bei Vereinen und den übrigen
 juristischen Personen
 …
+
 9
 
 641.111
@@ -973,6 +964,10 @@ melden der Kantonalen Steuerverwaltung jährlich, wem und in welcher Höhe
 Beiträge ausgerichtet wurden für Massnahmen, die der effizienten Energienutzung, der Nutzung erneuerbarer Energien und der Nutzung von Umgebungs-, Erd- und Abwärme dienen.
 1
 
+Das Sozialversicherungsamt meldet der Kantonalen Steuerverwaltung,
+wem und in welcher Höhe eine Verbilligung der Prämien der sozialen Krankenversicherung gewährt wurde. *
+2
+
 § 80b *
 Die Meldepflicht gemäss §§ 78 ff. kann durch eine gleichwertige Zugriffsmöglichkeit auf eine elektronische Datenbank sichergestellt werden.
 1
@@ -999,16 +994,17 @@ Die Steuerbehörden können ausnahmsweise auch steuerpflichtigen Personen, die s
 Dokumente in Papierform zustellen.
 2
 
+18
+
+Kanton Schaffhausen
+
+641.111
+
 Die kantonale Steuerverwaltung stellt die Integrität der übermittelten Daten
 gemäss dem Stand der Technik in angemessener Weise sicher.
 3
 
-18
-
-Kanton Schaffhausen
 § 81b *
-
-641.111
 
 Art. 139a Abs. 1 und 2 StG
 
@@ -1052,8 +1048,12 @@ Aus wichtigen Gründen kann die Frist zur Einreichung der Steuererklärung
 erstreckt werden.
 2
 
+19
+
+641.111
 § 83
 
+Kanton Schaffhausen
 Art. 143 Abs. 1 lit. a StG
 
 Das Lohnausweisformular muss von der Arbeitgeberschaft vollständig ausgefüllt und rechtsgültig unterschrieben sein. *
@@ -1062,12 +1062,8 @@ Das Lohnausweisformular muss von der Arbeitgeberschaft vollständig ausgefüllt 
 Werden Lohnausweise mittels EDV erstellt, so hat die Arbeitgeberschaft eine für deren Ausfertigung verantwortliche Person zu bezeichnen.
 2
 
-19
-
-641.111
 § 84
 
-Kanton Schaffhausen
 Art. 143 Abs. 2 StG
 
 Eine vereinfachte Deklaration können Personen einreichen, die Landwirtschaftsbetriebe bis zu 8 ha landwirtschaftlicher Nutzfläche bewirtschaften
@@ -1112,7 +1108,12 @@ Ist die Einsprache durch die Kantonale Steuerkommission zu entscheiden,
 nehmen die beteiligte Gemeindesteuerverwaltung und die Kantonale Steuerverwaltung schriftlich zu den Einwendungen Stellung und stellen Antrag.
 1
 
+20
+
+Kanton Schaffhausen
 § 88
+
+641.111
 
 Art. 155 StG
 
@@ -1121,12 +1122,7 @@ richtet sich nach der Verordnung über die Spesenvergütungen beim Kanton
 Schaffhausen.
 1
 
-20
-
-Kanton Schaffhausen
 § 89
-
-641.111
 
 Art. 155 Abs. 2 StG
 
@@ -1178,8 +1174,12 @@ Art. 169 StG
 
 Auf Nachsteuern wird ab Verfalltag ein Verzugszins erhoben.
 
+21
+
+641.111
 § 95
 
+Kanton Schaffhausen
 Art. 171 StG
 
 Den Einzug der Nachsteuern der natürlichen Personen besorgt die Steuerbezugsstelle der Gemeinde, den Einzug der Nachsteuern der juristischen
@@ -1189,12 +1189,8 @@ Personen die Kantonale Steuerverwaltung.
 Wer eine nachsteuerpflichtige Person beerbt, haftet solidarisch für die Bezahlung der Nachsteuern bis zur Höhe seines Erbteiles ohne Rücksicht darauf, ob ihn an der ungenügenden Versteuerung ein Verschulden trifft.
 2
 
-21
-
-641.111
 § 96
 
-Kanton Schaffhausen
 Art. 172 Abs. 2 StG
 
 Die Kantonale Steuerverwaltung ist Steuerbezugsstelle für alle Steuern,
@@ -1233,6 +1229,12 @@ Als Verfalltag (mittlerer Verfall) für periodische Steuern gilt der letzte Tag
 des neunten Monates der Steuerperiode.
 1
 
+22
+
+Kanton Schaffhausen
+
+641.111
+
 Erfolgt der Eintritt in die Steuerpflicht (infolge Zuzug aus dem Ausland oder
 beim Tod des Ehegatten) nach dem letzten Tag des sechsten Monates der
 Steuerperiode, gilt der letzte Tag der Steuerperiode als Verfalltag. *
@@ -1247,12 +1249,7 @@ Wohnsitz in einen anderen Kanton, werden auf allen Zahlungen, die sie aufgrund e
 hat, bis zu deren Rückzahlung Ausgleichszinsen zu ihren Gunsten berechnet. *
 4
 
-22
-
-Kanton Schaffhausen
 § 99
-
-641.111
 
 Art. 177 Abs. 2 StG
 
@@ -1291,8 +1288,12 @@ Art. 179 StG
 
 Auf den Bezug von Einzelrechnungen von unter Fr. 30.00 wird verzichtet.
 
+23
+
+641.111
 § 103
 
+Kanton Schaffhausen
 Art. 180 Abs. 1 StG
 
 Nach Ablauf der Zahlungsfrist werden die säumigen steuerpflichtigen Personen durch die Steuerbezugsstelle gemahnt, die Steuer innerhalb von
@@ -1303,12 +1304,8 @@ Spätestens im fünften Monat nach Ablauf des Steuerjahres wird für rückständ
 wirtschaftlichen Verhältnissen der steuerpflichtigen Person offensichtlich ergebnislos verlaufen würde.
 2
 
-23
-
-641.111
 § 104
 
-Kanton Schaffhausen
 Art. 181 StG
 
 Begehren um Stundung sind spätestens bis zur Fälligkeit des Steuerbetrages bei der Steuerbezugsstelle einzureichen.
@@ -1345,9 +1342,14 @@ Eine Kopie der Verfügung ist der Kantonalen Steuerverwaltung zuzustellen, die d
 
 3
 
+24
+
 …*
 
+Kanton Schaffhausen
 § 106a *
+
+641.111
 
 Art. 187 StG
 
@@ -1358,12 +1360,6 @@ Steuerbezugsstelle.
 Vor ihrer Zustimmung zum Nachlassvertrag oder zur privaten Schuldenbereinigung sowie beim Rückkauf unter dem Nominalwert holt die Steuerbezugsstelle der Gemeinde die Zustimmung der kantonalen Steuerverwaltung
 ein.
 2
-
-24
-
-Kanton Schaffhausen
-
-641.111
 
 Beträgt der durch den Nachlassvertrag oder die private Schuldenbereinigung nicht gedeckte Teil der Kantonssteuer nicht mehr als Fr. 500.00 je eingegebene Forderung und beim Rückkauf von Verlustscheinen nicht mehr als
 Fr. 500.00 je Verlustschein, entscheidet die Steuerbezugsstelle der Gemeinde ohne Zustimmung der kantonalen Steuerverwaltung.
@@ -1400,6 +1396,12 @@ Hat die veräussernde Person keinen festen Wohnsitz in der Schweiz, so
 hat sie vor der Eintragung in das Grundbuch den mutmasslichen Steuerbetrag sicherzustellen.
 3
 
+25
+
+641.111
+
+Kanton Schaffhausen
+
 Die für die Beurkundung zuständigen Personen können die Sicherstellung
 des mutmasslichen Steuerbetrages auch verlangen, wenn der Bezug der
 geschuldeten Steuer als gefährdet erscheint.
@@ -1412,12 +1414,6 @@ Art. 192a StG
 Personen, die der Besteuerung an der Quelle unterworfen sind, wird die
 Gutschrift im Rahmen der nachträglichen ordentlichen Veranlagung gewährt.
 1
-
-25
-
-641.111
-
-Kanton Schaffhausen
 
 2 Gemeindesteuern
 § 108 *
@@ -1451,7 +1447,12 @@ an gerechnet durch die Gemeindesteuerverwaltung beim Regierungsrat
 angefochten werden.
 3
 
+26
+
+Kanton Schaffhausen
 § 111 *
+
+641.111
 
 Art. 196 StG
 
@@ -1465,12 +1466,6 @@ Art. 198 StG
 Der Gemeindesteuerfuss oder die Gemeindesteuerfüsse finden, mit Ausnahme der Steuern gemäss Art. 50 Abs. 1 und Art. 98 bis 102 StG, für alle
 nach diesem Gesetz erhobenen Gemeindesteuern Anwendung.
 1
-
-26
-
-Kanton Schaffhausen
-
-641.111
 
 3 Steuerstrafrecht
 § 113 *
@@ -1513,6 +1508,12 @@ Der Kanton bezieht die Bussen bei den juristischen Personen.
 
 …
 
+27
+
+641.111
+
+Kanton Schaffhausen
+
 4 Schluss- und Übergangsbestimmungen
 § 117
 1
@@ -1532,12 +1533,6 @@ Ausserordentliche Aufwendungen für Liegenschaftsunterhalt und Verwaltung könne
 1
 
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
-
-27
-
-641.111
-
-Kanton Schaffhausen
 
 Sie ist im Amtsblatt zu veröffentlichen 1) und in die kantonale Gesetzessammlung aufzunehmen.
 2
@@ -2480,6 +2475,36 @@ Abl. 12.01.2024, S. 13
 
 12.03.2024
 
+01.01.2025
+
+§ 28
+
+aufgehoben
+
+Abl. 15.03.2024, S. 11
+
+12.03.2024
+
+01.01.2025
+
+§ 31 Abs. 3
+
+aufgehoben
+
+Abl. 15.03.2024, S. 11
+
+12.03.2024
+
+01.01.2025
+
+§ 80a Abs. 2
+
+eingefügt
+
+Abl. 15.03.2024, S. 11
+
+12.03.2024
+
 01.01.2024
 
 § 81a
@@ -2695,6 +2720,16 @@ totalrevidiert
 
 Abl. 2012, S. 501
 
+§ 28
+
+12.03.2024
+
+01.01.2025
+
+aufgehoben
+
+Abl. 15.03.2024, S. 11
+
 § 28a
 
 02.02.2016
@@ -2714,6 +2749,16 @@ Abl. 2016, S. 211
 geändert
 
 Abl. 2003, S. 1831
+
+§ 31 Abs. 3
+
+12.03.2024
+
+01.01.2025
+
+aufgehoben
+
+Abl. 15.03.2024, S. 11
 
 § 32
 
@@ -2835,6 +2880,21 @@ geändert
 
 Abl. 2020, S. 2243
 
+32
+
+641.111
+
+Kanton Schaffhausen
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 49a
 
 15.12.2020
@@ -2854,21 +2914,6 @@ Abl. 2020, S. 2243
 eingefügt
 
 Abl. 2020, S. 2243
-
-32
-
-641.111
-
-Kanton Schaffhausen
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 49c
 
@@ -3100,6 +3145,16 @@ eingefügt
 
 Abl. 2016, S. 2025
 
+§ 80a Abs. 2
+
+12.03.2024
+
+01.01.2025
+
+eingefügt
+
+Abl. 15.03.2024, S. 11
+
 § 80b
 
 13.12.2016
@@ -3190,6 +3245,22 @@ geändert
 
 Abl. 2019, S. 1991
 
+33
+
+641.111
+
+Kanton Schaffhausen
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 § 98 Abs. 3
 
 26.11.2019
@@ -3219,22 +3290,6 @@ Abl. 2019, S. 1991
 geändert
 
 Abl. 2019, S. 1991
-
-33
-
-641.111
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 100 Abs. 1
 
