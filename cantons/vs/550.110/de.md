@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.110"
 title: "Verordnung über Besoldung, Auslagen und Spesen der Mitglieder des Korps der Kantonspolizei"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/3099/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.110/versions/3470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19259"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Besoldung, Auslagen und Spesen der Mitglieder des Korps der 
 
 (BesPolV)
 
-vom 20.12.2017 (Stand 01.01.2023)
+vom 20.12.2017 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -77,9 +77,9 @@ verordnet:[^1]
 
 <sup>2</sup> Der Kommandant setzt in den Dienstanweisungen die Bedingungen für die Nutzung von Dienst- und Privatfahrzeugen fest.
 
-<sup>3</sup> Dienstreisen ins Ausland müssen vom Kommandanten genehmigt werden.
+<sup>3</sup> Dienstreisen ins Ausland, einschliesslich der Durchreise, müssen vom Kommandanten genehmigt werden. \*
 
-<sup>4</sup> Im Rahmen von besonderen vom Kommandanten angeordneten Aufträgen, die in den Dienstanweisungen bestimmt sind, kann die Kostenrückerstattung für Zugreisen durch Verrechnung mit den gezahlten Vorschussbeträgen erfolgen.
+<sup>4</sup> In Abweichung von Artikel 7 Absatz 2 des Spesenreglements, kann im Rahmen von besonderen operativer vom Kommandanten angeordneten Aufträgen, die eine Anreise mit dem Zug erfordern, die Kostenrückerstattung für Zugreisen durch Verrechnung mit den gezahlten Vorschussbeträgen erfolgen. \*
 
 <sup>5</sup> Es gelten die Bestimmungen aus dem Spesenreglement vom 24. Juni 2010 und der dazugehörigen Anhänge (Kost und Logis).
 
@@ -139,13 +139,19 @@ verordnet:[^1]
 
 ###### Art. 14 Mietzulage
 
-<sup>1</sup> Polizisten, deren Wohnort vorgegeben wird, können eine jährliche Mietzulage beantragen. Die Höhe dieser Zulage entspricht der Differenz zwischen 13 Prozent des Bruttogehalts des Vorjahres und dem Betrag der Durchschnittsmiete für eine Wohnung, die für die private Situation des betreffenden Mitarbeiters angemessen ist.
+<sup>1</sup> Polizisten, deren Wohnort vorgegeben wird, können eine Wohnungszulage von 700 Franken pro Monat beantragen. \*
 
-<sup>2</sup> In jedem Fall ist ausschliesslich der Kommandant für die Gewährung dieser Zulage zuständig.
+<sup>2</sup> In jedem Fall ist ausschliesslich der Kommandant für die Gewährung dieser Zulage zuständig, deren Modalitäten in einer Dienstanweisung festgelegt sind. \*
 
 ###### Art. 14a \* Entschädigung für Polizeihunde
 
-<sup>1</sup> Der Staat entschädigt den Polizeihundeführer, vom Zeitpunkt des Erwerbs des Tieres bis zu dessen Pensionierung, mit einer vierteljährlichen Pauschale von 700 Franken für das Hundefutter.
+<sup>1</sup> Der Staat entschädigt den Polizeihundeführer, vom Zeitpunkt des Erwerbs des Tieres bis zu dessen Pensionierung, mit einer vierteljährlichen Pauschale von 1'000 Franken. Dieser Betrag wird für die Ernährung des Hundes sowie den Kauf und die Instandhaltung von Hundehütten und Käfigen gewährt, die für den privaten Transport benötigt werden. \*
+
+###### Art. 14b \* Bekleidungszulage für Personenschutzaufgaben
+
+<sup>1</sup> Polizisten, die zu Personenschutzaufgaben herangezogen werden und sich privat mit speziellen Kleidungsstücken ausstatten müssen, erhalten eine jährliche Zulage von höchstens 300 Franken.
+
+<sup>2</sup> In jedem Fall ist ausschliesslich der Kommandant für die Gewährung dieser Zulage zuständig, deren Modalitäten in einer Dienstanweisung festgelegt sind.
 
 ###### Art. 15 Abrechnung und Kontrollen
 
@@ -172,6 +178,12 @@ CSW BO/Abl. 52/2017
 | 30.11.2022 | 01.01.2023 | Art. 4 | aufgehoben | RO/AGS 2022-090 |
 | 30.11.2022 | 01.01.2023 | Art. 5 | aufgehoben | RO/AGS 2022-090 |
 | 30.11.2022 | 01.01.2023 | Art. 6 | aufgehoben | RO/AGS 2022-090 |
+| 12.03.2025 | 01.01.2025 | Art. 8 Abs. 3 | geändert | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 8 Abs. 4 | geändert | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14 Abs. 1 | geändert | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14 Abs. 2 | geändert | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14a Abs. 1 | geändert | RO/AGS 2025-036 |
+| 12.03.2025 | 01.01.2025 | Art. 14b | eingefügt | RO/AGS 2025-036 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -181,6 +193,12 @@ CSW BO/Abl. 52/2017
 | Art. 4 | 30.11.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-090 |
 | Art. 5 | 30.11.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-090 |
 | Art. 6 | 30.11.2022 | 01.01.2023 | aufgehoben | RO/AGS 2022-090 |
+| Art. 8 Abs. 3 | 12.03.2025 | 01.01.2025 | geändert | RO/AGS 2025-036 |
+| Art. 8 Abs. 4 | 12.03.2025 | 01.01.2025 | geändert | RO/AGS 2025-036 |
+| Art. 14 Abs. 1 | 12.03.2025 | 01.01.2025 | geändert | RO/AGS 2025-036 |
+| Art. 14 Abs. 2 | 12.03.2025 | 01.01.2025 | geändert | RO/AGS 2025-036 |
 | Art. 14a | 02.09.2020 | 01.10.2019 | eingefügt | RO/AGS 2020-063 |
+| Art. 14a Abs. 1 | 12.03.2025 | 01.01.2025 | geändert | RO/AGS 2025-036 |
+| Art. 14b | 12.03.2025 | 01.01.2025 | eingefügt | RO/AGS 2025-036 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
