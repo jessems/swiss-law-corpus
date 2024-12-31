@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.200"
 title: "Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.200/versions/5970/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.200/versions/6449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Base
 
 (Arbeitszeitverordnung, AZV)
 
-Vom 6. Juli 2004 (Stand 1. Januar 2023)
+Vom 6. Juli 2004 (Stand 1. Januar 2025)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -84,7 +84,7 @@ beschliesst:
 - b) Mittagspause: zwischen 11.00 Uhr und 14.00 Uhr
 - c) Arbeitsende: zwischen 16.00 und 20.00 Uhr
 
-<sup>3</sup> An Nachmittagen vor Feiertagen endet die Gleitzeit um 13.00 Uhr, sofern der Regierungsrat nichts anderes beschliesst.
+<sup>3</sup> … \*
 
 <sup>4</sup> Falls der Betrieb es zulässt, können mit Genehmigung des Departements bzw. des Betriebs oder der Direktion von der Organisationseinheit andere Blockzeiten eingeführt werden.
 
@@ -471,6 +471,7 @@ KB 10.07.2004
 | 06.12.2022 | 01.01.2023 | § 24 Abs. 2 | geändert | KB 17.12.2022 |
 | 06.12.2022 | 01.01.2023 | § 28 Abs. 1 | geändert | KB 17.12.2022 |
 | 06.12.2022 | 01.01.2023 | § 31 Abs. 1 | geändert | KB 17.12.2022 |
+| 19.11.2024 | 01.01.2025 | § 8 Abs. 3 | aufgehoben | KB 23.11.2024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -480,6 +481,7 @@ KB 10.07.2004
 | Erlasstitel | 20.12.2016 | 01.01.2017 | geändert | KB 14.01.2017 |
 | § 1 Abs. 1 | 06.12.2022 | 01.01.2023 | geändert | KB 17.12.2022 |
 | § 6 Abs. 1, lit. d) | 20.12.2016 | 01.01.2017 | eingefügt | KB 14.01.2017 |
+| § 8 Abs. 3 | 19.11.2024 | 01.01.2025 | aufgehoben | KB 23.11.2024 |
 | § 10 Abs. 1 | 20.12.2016 | 01.01.2017 | geändert | KB 14.01.2017 |
 | § 14 | 22.05.2012 | 01.01.2012 | totalrevidiert | - |
 | § 14<sup>bis</sup> | 20.12.2016 | 01.01.2017 | eingefügt | KB 14.01.2017 |
