@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "810.800"
 title: "Verordnung über die Organisation des sanitätsdienstlichen Rettungswesens"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/810.800/versions/2270/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/810.800/versions/3401/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18756"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Organisation des sanitätsdienstlichen Rettungswesens
 
-vom 21.12.2016 (Stand 01.01.2017)
+vom 21.12.2016 (Stand 01.01.2025)
 
 Der Staatsrat des Kantons Wallis
 
@@ -217,7 +217,9 @@ verordnet:[^1]
 <sup>2</sup> Der Verteilschlüssel zwischen den Gemeinden basiert auf:
 
 - a) die Bevölkerung des Jahres, welches zwei Jahre dem Subventionsjahr vorangeht;
-- b) die Aufenthalte im Kanton der entsprechenden Tourismusperiode, die zwei Jahre dem Subventionsjahr vorangeht.
+- b) \* die Aufenthalte im Kanton (Übernachtungen) des Jahres, welches zwei Jahre dem Subventionsjahr vorangeht. Unter Übernachtungen ist das potentielle Angebot zu verstehen, welches sich aus der Summe der Anzahl Zweitwohnungen und der Anzahl Hotelbetten mit einer definierten Belegungsrate ergibt. Das Übernachtungsangebot einer Gemeinde wird wie folgt bestimmt:
+  -  die Anzahl Zweitwohnungen wird mit 2 Personen und mit einer mittleren Belegung von 30 Tagen multipliziert, d.h. 60 Tage pro Zweitwohnung,
+  -  jedes Hotelbett wird mit einer Belegung von 150 Tagen multipliziert.
 
 <sup>3</sup> Der Kanton stellt den Gemeindeanteil an den Betriebs- und Investitionssubventionen jährlich auf der Grundlage des vom Departement genehmigten Budgets in Rechnung.
 
@@ -311,11 +313,17 @@ CSW BO/Abl. 53/2016, 5/2017
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 21.12.2016 | 01.01.2017 | Erlass | Erstfassung | BO/Abl. 53/2016, 5/2017 |
+| 20.11.2024 | 01.01.2025 | Art. 18 Abs. 2, b) | geändert | RO/AGS 2024-129 |
+| 20.11.2024 | 01.01.2025 | Art. 18 Abs. 2, b), 1. | eingefügt | RO/AGS 2024-129 |
+| 20.11.2024 | 01.01.2025 | Art. 18 Abs. 2, b), 2. | eingefügt | RO/AGS 2024-129 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 21.12.2016 | 01.01.2017 | Erstfassung | BO/Abl. 53/2016, 5/2017 |
+| Art. 18 Abs. 2, b) | 20.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-129 |
+| Art. 18 Abs. 2, b), 1. | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-129 |
+| Art. 18 Abs. 2, b), 2. | 20.11.2024 | 01.01.2025 | eingefügt | RO/AGS 2024-129 |
 
 [^1]: In vorliegender Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
