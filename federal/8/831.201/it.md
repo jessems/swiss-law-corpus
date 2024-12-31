@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI)"
 short: "OAI"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20240101-it-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20250101-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione per l’invalidità
 
 (OAI)[^1]
 
-del 17 gennaio 1961 (Stato 1° gennaio 2024)
+del 17 gennaio 1961 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -37,25 +37,25 @@ Sono applicabili, per analogia, le disposizioni del capo primo come anche gli ar
 | Reddito annuo dell’attività lucrativa |  | Tasso del contributo in percentuale del reddito dell’attività lucrativa |
 |---|---|---|
 | di almeno fr. | ma inferiore a fr. |  |
-| 9 800 | 17 500 | 0,752 |
-| 17 500 | 21 300 | 0,769 |
-| 21 300 | 23 800 | 0,786 |
-| 23 800 | 26 300 | 0,804 |
-| 26 300 | 28 800 | 0,821 |
-| 28 800 | 31 300 | 0,838 |
-| 31 300 | 33 800 | 0,873 |
-| 33 800 | 36 300 | 0,907 |
-| 36 300 | 38 800 | 0,942 |
-| 38 800 | 41 300 | 0,977 |
-| 41 300 | 43 800 | 1,011 |
-| 43 800 | 46 300 | 1,046 |
-| 46 300 | 48 800 | 1,098 |
-| 48 800 | 51 300 | 1,149 |
-| 51 300 | 53 800 | 1,201 |
-| 53 800 | 56 300 | 1,253 |
-| 56 300 | 58 800 | 1,305 |
+| 10 100 | 17 600 | 0,752 |
+| 17 600 | 23 000 | 0,769 |
+| 23 000 | 25 500 | 0,786 |
+| 25 500 | 28 000 | 0,804 |
+| 28 000 | 30 500 | 0,821 |
+| 30 500 | 33 000 | 0,838 |
+| 33 000 | 35 500 | 0,873 |
+| 35 500 | 38 000 | 0,907 |
+| 38 000 | 40 500 | 0,942 |
+| 40 500 | 43 000 | 0,977 |
+| 43 000 | 45 500 | 1,011 |
+| 45 500 | 48 000 | 1,046 |
+| 48 000 | 50 500 | 1,098 |
+| 50 500 | 53 000 | 1,149 |
+| 53 000 | 55 500 | 1,201 |
+| 55 500 | 58 000 | 1,253 |
+| 58 000 | 60 500 | 1,305 |
 
-<sup>2</sup> Le persone che non esercitano un’attività lucrativa versano un contributo da 68 a 3400 franchi annui. Gli articoli 28–30 OAVS si applicano per analogia.
+<sup>2</sup> Le persone che non esercitano un’attività lucrativa versano un contributo da 70 a 3500 franchi annui. Gli articoli 28–30 OAVS si applicano per analogia.
 
 # Capo primo a:[^8] Rilevamento tempestivo
 
@@ -1148,11 +1148,11 @@ Per i seguenti gruppi di persone, il numero di atti ordinari della vita da consi
 
 ###### Art. 39f[^226] Importo del contributo per l’assistenza
 
-<sup>1</sup> Il contributo per l’assistenza ammonta a 34.30 franchi all’ora.
+<sup>1</sup> Il contributo per l’assistenza ammonta a 35.30 franchi all’ora.
 
-<sup>2</sup> Se le prestazioni di aiuto necessarie negli ambiti di cui all’articolo 39*c* lettere e–g richiedono qualifiche particolari dell’assistente, il contributo per l’assistenza ammonta a 51.50 franchi all’ora.
+<sup>2</sup> Se le prestazioni di aiuto necessarie negli ambiti di cui all’articolo 39*c* lettere e–g richiedono qualifiche particolari dell’assistente, il contributo per l’assistenza ammonta a 52.95 franchi all’ora.
 
-<sup>3</sup> L’ufficio AI stabilisce il contributo per l’assistenza per il servizio notturno in modo forfettario, in base all’intensità delle prestazioni di aiuto da fornire. L’importo massimo del contributo ammonta a 164.35 franchi per notte.
+<sup>3</sup> L’ufficio AI stabilisce il contributo per l’assistenza per il servizio notturno in modo forfettario, in base all’intensità delle prestazioni di aiuto da fornire. L’importo massimo del contributo ammonta a 169.10 franchi per notte.
 
 <sup>4</sup> Per l’adeguamento degli importi di cui ai capoversi 1–3 all’evoluzione dei prezzi e dei salari è applicabile per analogia l’articolo 33<sup>ter</sup> LAVS[^227].
 
@@ -1235,7 +1235,7 @@ Per la ricezione e l’esame delle richieste è competente:
 
 <sup>3</sup> L’ufficio AI competente al momento della registrazione della domanda lo rimane durante tutta la procedura, con riserva dei capoversi 2<sup>bis</sup>–2<sup>quater</sup>.[^246]
 
-<sup>4</sup> In caso di conflitto di competenza, l’ UFAS designa l’ufficio AI competente.
+<sup>4</sup> In caso di conflitto di competenza, l’UFAS designa l’ufficio AI competente.
 
 ### II. Compiti
 
@@ -1394,7 +1394,7 @@ Nel quadro dei controlli sul rispetto dei criteri prescritti per garantire l’e
 
 <sup>2</sup> La cassa di compensazione viene risarcita per i compiti svolti a favore dell’assicurazione per l’invalidità.
 
-**Art. 56**[^285] Locali per gli organi d’esecuzione
+###### Art. 56[^285] Locali per gli organi d’esecuzione
 
 <sup>1</sup> L’UFAS incarica il Fondo di compensazione AVS/AI/IPG (compenswiss) di acquistare, costruire o vendere, con imputazione ai conti ordinari dell’AI, i locali per gli organi d’esecuzione dell’assicurazione per l’invalidità. Questi locali fanno parte degli attivi dell’assicurazione per l’invalidità.
 
@@ -1522,7 +1522,7 @@ Se le condizioni per l’assegnazione di una prestazione sono manifestamente ade
 
 ###### Art. 74<sup>quater</sup>[^322] Comunicazione delle deliberazioni
 
-<sup>1</sup> L’ufficio AI comunica per iscritto all’assicurato la deliberazione emanata giusta articolo 74<sup>ter</sup> e gli segnala che, in caso di contestazione, può chiedere la notificazione di una decisione.
+<sup>1</sup> L’ufficio AI comunica per iscritto all’assicurato la deliberazione emanata giusta l’articolo 74<sup>ter</sup> e gli segnala che, in caso di contestazione, può chiedere la notificazione di una decisione.
 
 <sup>2</sup> Comunica inoltre la decisione relativa alla prestazione transitoria di cui all’articolo 74<sup>ter</sup> lettera g all’istituto di previdenza tenuto a versare prestazioni e al competente organo esecutivo dell’assicurazione contro la disoccupazione. L’istituto di previdenza tenuto a versare prestazioni ha il diritto di chiedere la notificazione di una decisione.[^323]
 
@@ -1868,7 +1868,7 @@ Sulle indennità ai sensi dei capoversi 1 e 2 non devono essere versati contribu
 
 <sup>2</sup> L’UFAS precisa i requisiti minimi e valuta l’attuazione dell’articolo 68<sup>bis</sup> capoversi 1<sup>bis</sup> e 1<sup>ter</sup> LAI. Gli uffici AI sono tenuti a informare in qualsiasi momento l’UFAS e gli uffici di revisione sull’utilizzazione dei sussidi e a consentire loro la consultazione dei propri documenti commerciali determinanti.
 
-###### Art. 96<sup>t</sup> <sup>er</sup>[^428]Contributi all’organo di coordinamento cantonale
+###### Art. 96<sup>ter</sup>[^428] Contributi all’organo di coordinamento cantonale
 
 <sup>1</sup>
 
@@ -1924,7 +1924,7 @@ Nel quadro dell’esecuzione di progetti pilota ai sensi dell’articolo 68<sup>
 
 Sono considerate imprese ai sensi dell’articolo 68<sup>quinquies</sup> LAI soltanto le imprese del mercato del lavoro primario. Gli stabilimenti e i laboratori di cui all’articolo 27 LAI sono esclusi.
 
-###### Art. 98<sup>t</sup> <sup>er</sup>[^437]Convenzioni di collaborazione: competenza e procedura
+###### Art. 98<sup>ter</sup>[^437] Convenzioni di collaborazione: competenza e procedura
 
 <sup>1</sup> Il DFI è responsabile per la conclusione delle convenzioni di collaborazione con le associazioni mantello del mondo del lavoro ai sensi dell’articolo 68<sup>sexies</sup> LAI.
 
@@ -1969,7 +1969,9 @@ Le convenzioni di collaborazione contengono come minimo disposizioni concernenti
 
 <sup>1</sup> Hanno diritto ai sussidi le organizzazioni di utilità pubblica di aiuto privato – aiuto specializzato e autoaiuto – agli invalidi per prestazioni che forniscono nell’interesse degli invalidi a livello svizzero o di regione linguistica. Le organizzazioni devono dedicarsi interamente o in larga misura all’aiuto agli invalidi e possono delegare a terzi una parte della fornitura delle prestazioni. In caso di prestazioni simili, sono tenute a concludere accordi reciproci onde armonizzare le loro offerte rispettive.
 
-1<sup>bis</sup> Un’organizzazione si dedica in larga misura all’aiuto agli invalidi, se:
+<sup>1bis</sup>
+
+Un’organizzazione si dedica in larga misura all’aiuto agli invalidi, se:
 
 - a. almeno la metà dei suoi clienti è costituita da persone invalide e loro familiari;
 - b. almeno mille tra persone invalide e loro familiari ricorrono alle sue prestazioni;
@@ -1991,7 +1993,7 @@ Sussidi sono versati per le prestazioni seguenti fornite in Svizzera in modo fin
 
 <sup>2</sup> L’UFAS definisce le prestazioni dettagliatamente. L’attività del comitato e delle assemblee sociali e di delegati, nonché le collette per l’acquisizione dei mezzi finanziari non sono considerate prestazioni computabili.
 
-<sup>3</sup> Nel quadro dell’accompagnamento a domicilio sono computabili al massimo quattro ore d’assistenza settimanali per invalido.[^453]
+<sup>3</sup> Nel quadro dell’accompagnamento a domicilio sono computabili al massimo quattro ore d’assistenza settimanali per invalido.[^453]<br>
 
 ###### Art. 108<sup>ter</sup>[^454] Condizioni
 
@@ -2025,7 +2027,7 @@ Sussidi sono versati per le prestazioni seguenti fornite in Svizzera in modo fin
 
 <sup>5</sup> L’organizzazione è tenuta a informare in qualsiasi momento l’UFAS e gli uffici di revisione sull’utilizzazione dei sussidi e a consentire loro la consultazione dei suoi documenti commerciali determinanti e l’accesso alla sue sedi. L’UFAS e gli organi di controllo possono eseguire controlli a sorpresa.[^463]
 
-###### Art. 111<sup>a</sup><sup>114</sup>[^464]
+###### Art. 111a 114[^464]
 
 # Capo nono[^465]: Disposizioni finali e transitorie
 
@@ -2154,498 +2156,498 @@ Le convenzioni esistenti concluse tra l’UFAS e il titolare dell’omologazione
 
 <sup>2</sup> In caso di presentazione di una nuova richiesta di prestazioni da parte di un assicurato cui prima dell’entrata in vigore della modifica del 18 ottobre 2023 è stata negata una rendita o una riformazione professionale perché il suo grado d’invalidità era insufficiente, si entra nel merito della richiesta qualora sia reso verosimile che l’applicazione della nuova regolamentazione di cui all’articolo 26<sup>bis</sup> capoverso 3 al calcolo del grado d’invalidità potrebbe determinare il diritto a una rendita o a una riformazione professionale.
 
-[^1]: Nuovo tit. giusta il n. II 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338). Giusta detta disp., i titoli marginali sono accentrati.
+[^1]: Nuovo tit. giusta la cifra II 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338). Giusta detta disp., i titoli marginali sono accentrati.
 [^2]: RS 830.1
 [^3]: RS 831.20
-[^4]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^5]: RS 831.101. Abbreviazione introdotta dal n. II 1 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^6]: Introdotto dal n. I dell’O del 1° lug. 1987 (RU 1987 1088). Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 606).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^5]: RS 831.101. Abbreviazione introdotta dalla cifra II n. 1 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^6]: Introdotto dalla cifra I dell’O del 1° lug. 1987 (RU 1987 1088). Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 466).
 [^7]: RS 831.101
-[^8]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^9]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^10]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^11]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^12]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^8]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^9]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^10]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^11]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^12]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^13]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2022.
 [^14]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2022.
 [^15]: Originario avanti art. 2.
-[^16]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^17]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^18]: Originaria lett. A. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^19]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^20]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^21]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^22]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^23]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^24]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^25]: Introdotto dal n. I dell’O del 10 ott. 2012 (RU 2012 5561). Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^26]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^27]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^16]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^17]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^18]: Originaria lett. A. Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^19]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^20]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^21]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^22]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^23]: Introdotto dalla cifra I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^24]: Introdotto dalla cifra I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^25]: Introdotto dalla cifra I dell’O del 10 ott. 2012 (RU 2012 5561). Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^26]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^27]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^28]: RS 832.102
 [^29]: RS 832.10
-[^30]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^30]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^31]: RS 832.102
-[^32]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^33]: Introdotto dal n. I dell’O del 3 nov. 2021 (RU 2021 706). Nuovo testo giusta il n. I dell’O del 6 set. 2023, in vigore dal 1° ott. 2023 (RU 2023 509).
+[^32]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^33]: Introdotto dalla cifra I dell’O del 3 nov. 2021 (RU 2021 706). Nuovo testo giusta la cifra I dell’O del 6 set. 2023, in vigore dal 1° ott. 2023 (RU 2023 509).
 [^34]: RS 832.10
-[^35]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^35]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^36]: RS 832.10
-[^37]: Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^38]: Introdotto dal n. I dell’O del 7 lug. 1982 (RU 1982 1284). Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^39]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
-[^40]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^41]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^42]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^43]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^44]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^45]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^46]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^47]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^48]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^49]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^50]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^51]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^52]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^37]: Abrogato dalla cifra I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^38]: Introdotto dalla cifra I dell’O del 7 lug. 1982 (RU 1982 1284). Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^39]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
+[^40]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^41]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^42]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^43]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^44]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^45]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^46]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^47]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^48]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^49]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^50]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^51]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^52]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^53]: RS 412.10
-[^54]: Introdotto dal n. I dell’O del 21 mag. 2003 (RU 2003 3859). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^54]: Introdotto dalla cifra I dell’O del 21 mag. 2003 (RU 2003 3859). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^55]: RS 831.10
-[^56]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^57]: Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
-[^58]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^59]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^60]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^61]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^62]: Nuovo testo giusta il n. I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 3038).
-[^63]: Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^64]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^56]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^57]: Nuovo testo giusta la cifra I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
+[^58]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^59]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^60]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^61]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^62]: Nuovo testo giusta la cifra I dell’O del 26 nov. 1997, in vigore dal 1° gen. 1998 (RU 1997 3038).
+[^63]: Introdotto dalla cifra I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^64]: Introdotto dalla cifra I dell’O del 28 set. 2007 (RU 2007 5155). Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
 [^65]: Nuovo testo giusta l’all. n. 1 dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
 [^66]: RS 834.1
-[^67]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^68]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^69]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^70]: Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^71]: Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^72]: Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^73]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-[^74]: Nuova espr. giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). Di detta mod. é tenuto conto in tutto il presente testo.
-[^75]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^76]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^77]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^78]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^79]: Introdotta dal n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^80]: Introdotta dal n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^81]: Nuova espr. giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). Di detta mod. é tenuto conto in tutto il presente testo.
-[^82]: Introdotto dal n. I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2659).
-[^83]: Introdotto dal n. I dell’O del 5 dic. 2008 (RU 2008 6491). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^84]: Introdotto dal n. I dell’O del 5 dic. 2008 (RU 2008 6491). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^85]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^86]: Abrogati dal n. I dell’O del 19 nov. 1976, con effetto dal 1° gen. 1977 (RU 1976 2650).
-[^87]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^88]: Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
-[^89]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^90]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^91]: Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^92]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^93]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^94]: Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^95]: Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^96]: Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^97]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^98]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^99]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^100]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^67]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^68]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^69]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^70]: Nuovo testo giusta la cifra I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^71]: Abrogata dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^72]: Abrogato dalla cifra I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^73]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
+[^74]: Nuova espr. giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). Di detta mod. é tenuto conto in tutto il presente testo.
+[^75]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^76]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^77]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^78]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^79]: Introdotta dalla cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^80]: Introdotta dalla cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^81]: Nuova espr. giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). Di detta mod. é tenuto conto in tutto il presente testo.
+[^82]: Introdotto dalla cifra I dell’O del 25 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2659).
+[^83]: Introdotto dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6491). Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^84]: Introdotto dalla cifra I dell’O del 5 dic. 2008 (RU 2008 6491). Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^85]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^86]: Abrogati dalla cifra I dell’O del 19 nov. 1976, con effetto dal 1° gen. 1977 (RU 1976 2650).
+[^87]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^88]: Introdotto dalla cifra I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta la cifra I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
+[^89]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^90]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^91]: Introdotto dalla cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^92]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^93]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^94]: Introdotto dalla cifra II n. 1 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^95]: Introdotto dalla cifra II n. 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^96]: Introdotto dalla cifra II n. 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^97]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^98]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^99]: Abrogato dalla cifra I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^100]: Abrogato dalla cifra I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 [^101]: RS 832.20
-[^102]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^103]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^102]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^103]: Introdotto dalla cifra I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 [^104]: RS 834.1
-[^105]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^106]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^107]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^108]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^105]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^106]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^107]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^108]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
 [^109]: RS 834.1
 [^110]: Nuovo testo giusta l’all. n. 1 dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
 [^111]: Nuovo testo giusta l’all. n. 1 dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
 [^112]: Introdotta dall’all. n. 1 dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
 [^113]: Introdotta dall’all. n. 1 dell’O del 24 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 497).
-[^114]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^115]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^116]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^117]: Introdotto dal n. I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^118]: Introdotto dal n. I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^114]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^115]: Introdotto dalla cifra I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^116]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^117]: Introdotto dalla cifra I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^118]: Introdotto dalla cifra I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
 [^119]: RS 831.10
-[^120]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^121]: Introdotto dal n. I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^122]: Introdotto dal n. I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^123]: Introdotto dal n. I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^124]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^120]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^121]: Introdotto dalla cifra I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^122]: Introdotto dalla cifra I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^123]: Introdotto dalla cifra I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^124]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^125]: RS 831.10
-[^126]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^126]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 [^127]: RS 836.2
-[^128]: Introdotto dal n. I dell’O del 28 set. 2007(RU 2007 5155). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^128]: Introdotto dalla cifra I dell’O del 28 set. 2007(RU 2007 5155). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^129]: RS 832.20
-[^130]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^131]: Introdotto dal n. I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^132]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^133]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^134]: Introdotto dal n. I dell’O del 16 nov. 2011 (RU 2011 5679). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^135]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^130]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^131]: Introdotto dalla cifra I dell’O del 31 mag. 1999 (RU 1999 1851). Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^132]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^133]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^134]: Introdotto dalla cifra I dell’O del 16 nov. 2011 (RU 2011 5679). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^135]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^136]: RS 412.10
 [^137]: RS 831.10
 [^138]: RS 836.2
-[^139]: Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^140]: Introdotto dal n. III dell’O del 27 ott. 1987 (RU 1987 1397). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^139]: Introdotto dalla cifra I del DCF del 15 gen. 1968 (RU 1968 43). Abrogato dalla cifra I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^140]: Introdotto dalla cifra III dell’O del 27 ott. 1987 (RU 1987 1397). Abrogato dalla cifra I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
 [^141]: Originario avanti l’art. 23
-[^142]: Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2001 89). Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^143]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^144]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^145]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^146]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 4 dic. 2000, in vigore dal 1° gen. 2001 (RU 2001 89).
-[^147]: Introdotto dal n. I dell’O del 4 dic. 2000, in vigore dal 1° gen. 2001 (RU 2001 89).
-[^148]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^149]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^150]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^151]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^152]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^153]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^142]: Introdotto dalla cifra I dell’O del 4 dic. 2000 (RU 2001 89). Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^143]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^144]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^145]: Abrogato dalla cifra I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^146]: Introdotto dalla cifra I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta la cifra I dell’O del 4 dic. 2000, in vigore dal 1° gen. 2001 (RU 2001 89).
+[^147]: Introdotto dalla cifra I dell’O del 4 dic. 2000, in vigore dal 1° gen. 2001 (RU 2001 89).
+[^148]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^149]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^150]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^151]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^152]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^153]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^154]: RS 832.10
 [^155]: RS 832.102
 [^156]: Introdotto dall’all. n. 4 dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 814).
-[^157]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^157]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^158]: RS 942.20
-[^159]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^160]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^161]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^162]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^163]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^164]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^165]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^159]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^160]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^161]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^162]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^163]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^164]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^165]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^166]: RS 831.10
 [^167]: RS 834.1
-[^168]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^169]: Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^170]: Nuovo testo giusta il n. I dell’O del 18 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 635). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^171]: Nuovo testo giusta il n. I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7581).
-[^172]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^173]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^174]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^175]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^176]: Abrogato dal n. I dell’O del 12 set. 1984, con effetto dal 1° nov. 1984 (RU 1984 1186).
-[^177]: Introdotto dal n. II 1 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^178]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^179]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^180]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^181]: Originario art. 29. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^182]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Nuovo testo giusta l’all. n. 4 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^168]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^169]: Introdotto dalla cifra I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^170]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 635). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^171]: Nuovo testo giusta la cifra I dell’O del 1° dic. 2017, in vigore dal 1° gen. 2018 (RU 2017 7581).
+[^172]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^173]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^174]: Introdotto dalla cifra I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^175]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^176]: Abrogato dalla cifra I dell’O del 12 set. 1984, con effetto dal 1° nov. 1984 (RU 1984 1186).
+[^177]: Introdotto dalla cifra II n. 1 dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^178]: Introdotto dalla cifra I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dalla cifra I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^179]: Introdotto dalla cifra I dell’O del 29 nov. 1976 (RU 1976 2650). Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^180]: Introdotto dalla cifra I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^181]: Originario art. 29. Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^182]: Introdotto dalla cifra I dell’O del 28 set. 2007 (RU 2007 5155). Nuovo testo giusta l’all. n. 4 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^183]: RS 831.101
-[^184]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^185]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^186]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 691). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^187]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^188]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
+[^184]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^185]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^186]: Introdotto dalla cifra I dell’O del 29 nov. 1995 (RU 1996 691). Abrogato dalla cifra I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^187]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^188]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
 [^189]: RS 831.101
-[^190]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^191]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
+[^190]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^191]: Introdotto dalla cifra I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
 [^192]: RS 831.10
-[^193]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^194]: Introdotto dal n. II 1 dell’O dell’11 ott. 1972 (RU 1972 2338). Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4151).
+[^193]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^194]: Introdotto dalla cifra II n. 1 dell’O dell’11 ott. 1972 (RU 1972 2338). Nuovo testo giusta la cifra I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4151).
 [^195]: RS 831.101
-[^196]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^197]: Introdotto dal n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2635).
+[^196]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^197]: Introdotto dalla cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2635).
 [^198]: RS 831.101
-[^199]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
+[^199]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 691).
 [^200]: RS 831.101
-[^201]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-[^202]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^203]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^204]: Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^205]: Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^206]: Nuovo testo del per. giusta il n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
-[^207]: Introdotto dal n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
-[^208]: Introdotto dal n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
-[^209]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^210]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^211]: Introdotto dal n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^201]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
+[^202]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^203]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^204]: Abrogato dalla cifra I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^205]: Introdotto dalla cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^206]: Nuovo testo del per. giusta la cifra I n. 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^207]: Introdotto dalla cifra I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^208]: Introdotto dalla cifra I n. 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^209]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^210]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^211]: Introdotto dalla cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
 [^212]: RS 831.26
-[^213]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^214]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^215]: Per. introdotto dal n. I 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
-[^216]: Abrogato dal n. I dell’O del 18 apr. 2012, con effetto dal 1° giu. 2012 (RU 2012 2403).
-[^217]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^218]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^213]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^214]: Abrogato dalla cifra I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^215]: Per. introdotto dalla cifra I n. 1 dell’O del 7 ott. 2020 concernente il miglioramento della conciliabilità tra attività lucrativa e assistenza ai familiari, in vigore dal 1° gen. 2021 (RU 2020 4545).
+[^216]: Abrogato dalla cifra I dell’O del 18 apr. 2012, con effetto dal 1° giu. 2012 (RU 2012 2403).
+[^217]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^218]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
 [^219]: Nuovo testo giusta l’all. n. 4 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^220]: RS 210
-[^221]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^222]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^223]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^224]: Nuova espr. giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). Di detta mod. é tenuto conto in tutto il presente testo.
-[^225]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^226]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 606).
+[^221]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^222]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^223]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^224]: Nuova espr. giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). Di detta mod. é tenuto conto in tutto il presente testo.
+[^225]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^226]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 466).
 [^227]: RS 831.10
 [^228]: RS 220
-[^229]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^230]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^231]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^232]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^233]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^234]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^235]: Originaria E. Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1986 (RU 1968 43).
-[^236]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^229]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^230]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^231]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^232]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^233]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^234]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^235]: Originaria E. Introdotto dalla cifra I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1986 (RU 1968 43).
+[^236]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
 [^237]: Originario art. 39bis. Nuovo testo giusta l’art. 144 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
-[^238]: Per. introdotto dal n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^239]: Per. introdotto dal n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^240]: Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^241]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^242]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^243]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^244]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^245]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^246]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^247]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^248]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^249]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^250]: Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^251]: Abrogate dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^252]: Introdotte dal n. I dell’O del 19 set. 2014 (RU 2014 3177). Abrogate dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^253]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^254]: Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^255]: Introdotta dal n. I dell’O del 29 nov. 1995 (RU 1996 691). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^238]: Per. introdotto dalla cifra I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^239]: Per. introdotto dalla cifra I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^240]: Introdotto dalla cifra II n. 1 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^241]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^242]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^243]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^244]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^245]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^246]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^247]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^248]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^249]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^250]: Nuovo testo giusta la cifra I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^251]: Abrogate dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^252]: Introdotte dalla cifra I dell’O del 19 set. 2014 (RU 2014 3177). Abrogate dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^253]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^254]: Nuovo testo giusta la cifra II n. 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^255]: Introdotta dalla cifra I dell’O del 29 nov. 1995 (RU 1996 691). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^256]: RS 831.30
-[^257]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5679). Abrogata dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^258]: Abrogato dal n. I dell’O del 19 set. 2014, con effetto dal 1° gen. 2015 (RU 2014 3177).
-[^259]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^260]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^261]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^262]: Originario tit. avanti l’art. 43. Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^263]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^257]: Introdotta dalla cifra I dell’O del 16 nov. 2011 (RU 2011 5679). Abrogata dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^258]: Abrogato dalla cifra I dell’O del 19 set. 2014, con effetto dal 1° gen. 2015 (RU 2014 3177).
+[^259]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^260]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^261]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^262]: Originario tit. avanti l’art. 43. Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^263]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
 [^264]: RS 831.101
 [^265]: Abrogato dall’all. n. 4 dell’O del 30 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 506).
-[^266]: Introdotto dal n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^267]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^268]: Per. abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^269]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^270]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^271]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^272]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^273]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^274]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^275]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^276]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^277]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^278]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^279]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^280]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^266]: Introdotto dalla cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^267]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^268]: Per. abrogato dalla cifra I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^269]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^270]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^271]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^272]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^273]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^274]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^275]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^276]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^277]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^278]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^279]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^280]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 [^281]: RS 831.101
 [^282]: Nuovo testo giusta l’all. n. 3 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^283]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^284]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^285]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^286]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^287]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
-[^288]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^289]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-[^290]: Nuovo testo giusta il n. I dell’O del 29 giu. 1983, in vigore dal 1° gen. 1984 (RU 1983 912). Questa mod. sostituisce quella risultante dall’art. 144 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni (RU 1983 38).
-[^291]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^292]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^293]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^294]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^295]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^296]: Per. abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^297]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^298]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^299]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^300]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^301]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
-[^302]: Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° mar. 2012 (RU 2011 5679).
-[^303]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^304]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^305]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^306]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^307]: Originaria avanti l’art. 74. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^308]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^309]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^310]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^283]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^284]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^285]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^286]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^287]: Abrogato dalla cifra I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^288]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^289]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
+[^290]: Nuovo testo giusta la cifra I dell’O del 29 giu. 1983, in vigore dal 1° gen. 1984 (RU 1983 912). Questa mod. sostituisce quella risultante dall’art. 144 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni (RU 1983 38).
+[^291]: Introdotto dalla cifra I dell’O del 28 set. 2007 (RU 2007 5155). Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^292]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^293]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^294]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^295]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^296]: Per. abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^297]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^298]: Abrogato dalla cifra I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^299]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^300]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^301]: Abrogato dalla cifra I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^302]: Introdotto dalla cifra II n. 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° mar. 2012 (RU 2011 5679).
+[^303]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^304]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^305]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^306]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^307]: Originaria avanti l’art. 74. Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^308]: Introdotto dalla cifra I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta la cifra I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^309]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^310]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^311]: RS 832.12
-[^312]: Introdotto dal n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^313]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^314]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^315]: Introdotto dal n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^316]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
-[^317]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^318]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^319]: Introdotta dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^320]: Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^321]: Introdotta dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^322]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^323]: Introdotto dal n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^324]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^325]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^326]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^327]: Nuovo testo giusta il n. I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
-[^328]: Abrogate dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
-[^329]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^330]: Abrogata dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
-[^331]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^332]: Abrogata dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
-[^333]: Introdotta dal n. I dell’O dell’11 set. 2002 (RU 2002 3721). Abrogata dal n. I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
+[^312]: Introdotto dalla cifra I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^313]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^314]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^315]: Introdotto dalla cifra I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^316]: Abrogato dalla cifra I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^317]: Introdotto dalla cifra I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^318]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^319]: Introdotta dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^320]: Abrogata dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^321]: Introdotta dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^322]: Introdotto dalla cifra I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^323]: Introdotto dalla cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^324]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^325]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^326]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^327]: Nuovo testo giusta la cifra I dell’O del 26 apr. 2006, in vigore dal 1° lug. 2006 (RU 2006 2007).
+[^328]: Abrogate dalla cifra I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
+[^329]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^330]: Abrogata dalla cifra I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
+[^331]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^332]: Abrogata dalla cifra I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
+[^333]: Introdotta dalla cifra I dell’O dell’11 set. 2002 (RU 2002 3721). Abrogata dalla cifra I dell’O del 26 apr. 2006, con effetto dal 1° lug. 2006 (RU 2006 2007).
 [^334]: RS 831.101
-[^335]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^336]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^337]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^338]: Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^339]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^340]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
-[^341]: Abrogato dal n. I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
-[^342]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^343]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^344]: Nuovo testo giusta il n. I dell’O del 1° lug. 1998, in vigore dal 15 ago. 1998 (RU 1998 1839).
-[^345]: Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^346]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^347]: Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^348]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^335]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^336]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^337]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^338]: Nuovo testo giusta la cifra I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^339]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^340]: Abrogato dalla cifra I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^341]: Abrogato dalla cifra I dell’O del 3 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 706).
+[^342]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^343]: Introdotto dalla cifra I dell’O del 29 giu. 1983 (RU 1983 912). Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^344]: Nuovo testo giusta la cifra I dell’O del 1° lug. 1998, in vigore dal 15 ago. 1998 (RU 1998 1839).
+[^345]: Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^346]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^347]: Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^348]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^349]: Correzione del 7 feb. 2023 (RU 2023 53).
-[^350]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). La mod. giusta l’all. 2 n. II 118 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo francese (RU 2022 568).
+[^350]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706). La mod. giusta l’all. 2 cifra II n. 118 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo francese (RU 2022 568).
 [^351]: RS 832.102
 [^352]: RS 431.012.1
-[^353]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^353]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^354]: RS 832.102
-[^355]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^355]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^356]: RS 831.10
-[^357]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^358]: Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
-[^359]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^360]: Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
-[^361]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 691).
-[^362]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^363]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^364]: Introdotto dal n. III dell’O del 27 ott. 1987 (RU 1987 1397). Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5635).
+[^357]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^358]: Nuovo testo giusta la cifra I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
+[^359]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^360]: Nuovo testo giusta la cifra I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 456).
+[^361]: Abrogato dalla cifra I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 691).
+[^362]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^363]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^364]: Introdotto dalla cifra III dell’O del 27 ott. 1987 (RU 1987 1397). Nuovo testo giusta la cifra I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5635).
 [^365]: RS 834.11
-[^366]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^367]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^368]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^366]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^367]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^368]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
 [^369]: RS 831.101
-[^370]: Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^370]: Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
 [^371]: RS 831.101
-[^372]: Nuovo testo giusta il n. I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
-[^373]: Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
-[^374]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^375]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^376]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^377]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
-[^378]: Introdotto dal n. I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994 (RU 1993 2925).
+[^372]: Nuovo testo giusta la cifra I dell’O del 28 gen. 2004, in vigore dal 1° mar. 2004 (RU 2004 743).
+[^373]: Abrogato dalla cifra I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3859).
+[^374]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^375]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^376]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^377]: Introdotto dalla cifra I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^378]: Introdotto dalla cifra I dell’O del 27 set. 1993, in vigore dal 1° gen. 1994 (RU 1993 2925).
 [^379]: RS 831.10
-[^380]: Introdotto dal n. I dell’O del 28 set. 2007 (RU 2007 5155). Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^381]: Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^382]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^383]: Originario avanti l’art. 86. Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^384]: Introdotto dal n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
-[^385]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^386]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^387]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992(RU 1992 1251).
-[^388]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^389]: Introdotto dal n. I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^390]: Introdotto dal n. I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-[^391]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^392]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^393]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
-[^394]: Nuovo testo giusta il n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1284).
-[^395]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^396]: Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^397]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^398]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^399]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^400]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^380]: Introdotto dalla cifra I dell’O del 28 set. 2007 (RU 2007 5155). Abrogato dalla cifra I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^381]: Abrogato dalla cifra I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^382]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^383]: Originario avanti l’art. 86. Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^384]: Introdotto dalla cifra I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5155).
+[^385]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^386]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^387]: Abrogato dalla cifra I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^388]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^389]: Introdotto dalla cifra I dell’O del 29 nov. 1976 (RU 1976 2650). Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^390]: Introdotto dalla cifra I del DCF del 15 gen. 1968 (RU 1968 43). Nuovo testo giusta la cifra I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
+[^391]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^392]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^393]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5679).
+[^394]: Nuovo testo giusta la cifra I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1284).
+[^395]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^396]: Introdotto dalla cifra I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^397]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^398]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^399]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^400]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^401]: RS 832.20
 [^402]: RS 832.20
 [^403]: RS 832.202
-[^404]: Nuova numerazione giusta il n. II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^405]: Nuovo testo giusta il n. I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^404]: Nuova numerazione giusta la cifra II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^405]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
 [^406]: RS 831.101
-[^407]: Introdotto dal n. I dell’O del 26 nov. 1997 (RU 1997 3038). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
-[^408]: Originario art. 89bis. Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^409]: Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^410]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^411]: Nuovo testo giusta il n. II 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^412]: Nuovo testo giusta il n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^413]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^414]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^415]: Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
-[^416]: Nuovo testo giusta il n. I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2116).
-[^417]: Introdotto dal n. I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^418]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
+[^407]: Introdotto dalla cifra I dell’O del 26 nov. 1997 (RU 1997 3038). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3721).
+[^408]: Originario art. 89bis. Introdotto dalla cifra I dell’O del 21 gen. 1987 (RU 1987 456). Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^409]: Nuovo testo giusta la cifra II n. 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^410]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^411]: Nuovo testo giusta la cifra II n. 92 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione giudiziaria federale), in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^412]: Nuovo testo giusta la cifra I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^413]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^414]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^415]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977 (RU 1976 2650).
+[^416]: Nuovo testo giusta la cifra I dell’O del 21 ago. 1991, in vigore dal 1° gen. 1992 (RU 1991 2116).
+[^417]: Introdotto dalla cifra I del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^418]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3721).
 [^419]: RS 832.20
-[^420]: Nuovo testo giusta il n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^421]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^422]: Introdotto dal n. I dell’O del 15 giu. 1992 (RU 1992 1251). Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^423]: Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^424]: Introdotti dal n. I dell’O del 15 giu. 1992 (RU 1992 1251). Abrogati dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^425]: Abrogati dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^426]: Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^427]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^428]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^429]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^420]: Nuovo testo giusta la cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^421]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^422]: Introdotto dalla cifra I dell’O del 15 giu. 1992 (RU 1992 1251). Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^423]: Abrogato dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^424]: Introdotti dalla cifra I dell’O del 15 giu. 1992 (RU 1992 1251). Abrogati dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^425]: Abrogati dalla cifra I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^426]: Originario sotto Cap. 8. Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^427]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^428]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^429]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^430]: RS 412.10
 [^431]: RS 412.101
-[^432]: Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
-[^433]: Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° lug. 2007 (RU 2007 5155).
+[^432]: Originario sotto Cap. 8. Nuovo testo giusta la cifra I dell’O del 21 mag. 2003, in vigore dal 1° gen. 2004 (RU 2003 3859).
+[^433]: Originario sotto Cap. 8. Nuovo testo giusta la cifra I dell’O del 28 set. 2007, in vigore dal 1° lug. 2007 (RU 2007 5155).
 [^434]: RS 151.3
 [^435]: RS 837.0
-[^436]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^437]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^438]: Introdotto dal n. I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^436]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^437]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^438]: Introdotto dalla cifra I dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^439]: RS 616.1
-[^440]: Nuovo testo giusta il n. I dell’O del 26 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 561).
-[^441]: Abrogati dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^442]: Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594, 1975 900). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^443]: Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1374). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^444]: Abrogati dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^445]: Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2181). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^446]: Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^447]: Introdotto dal n. I dell’O del 24 apr. 2002 (RU 2002 1374). Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^448]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^440]: Nuovo testo giusta la cifra I dell’O del 26 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 561).
+[^441]: Abrogati dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^442]: Introdotto dal n. 2 dell’O del 18 ott. 1974 (RU 1974 1594, 1975 900). Abrogato dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^443]: Introdotto dalla cifra I dell’O del 24 apr. 2002 (RU 2002 1374). Abrogato dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^444]: Abrogati dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^445]: Introdotto dalla cifra I dell’O del 2 lug. 2003 (RU 2003 2181). Abrogato dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^446]: Abrogato dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^447]: Introdotto dalla cifra I dell’O del 24 apr. 2002 (RU 2002 1374). Abrogato dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^448]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
 [^449]: RS 616.1
-[^450]: Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^451]: Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^452]: Introdotta dal n. I dell’O del 26 gen. 2011 (RU 2011 561). Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^453]: Introdotto dal n. I dell’O del 26 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 561).
-[^454]: Introdotto dal n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^455]: Introdotto dal n. I dell’O del 2 feb. 2000 (RU 2000 1199). Nuovo testo giusta il n. I dell’O del 12 feb. 2003, in vigore dal 1° gen. 2004 (RU 2003 383). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^456]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^457]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005 (RU 2005 5635). Abrogato dal n. I dell’O del 19 set. 2014, con effetto dal 1° gen. 2015 (RU 2014 3177).
-[^458]: Abrogato dal n. I dell’O del 26 gen. 2011, con effetto dal 1° gen. 2011 (RU 2011 561).
-[^459]: Introdotto dal n. I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dal n. I dell’O del 4 dic. 2000, con effetto dal 1° gen. 2001 (RU 2001 89).
-[^460]: Nuovo testo giusta il n. I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199).
-[^461]: Nuovo testo giusta il n. I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1374).
-[^462]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^463]: Nuovo testo giusta il n. I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
-[^464]: Abrogato dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^465]: Nuova numerazione giusta il n. II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
-[^466]: Abrogato dal n. I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
-[^467]: Abrogato dal n. I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
-[^468]: Abrogato dal n. I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
-[^469]: Introdotto dal n. I dell’O del 28 gen. 2004 (RU 2004 743). Nuovo testo giusta il n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
-[^470]: RU 1987 456. Abrogate dal n. IV 45 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
-[^471]: RU 1987 1088. Abrogate dal n. IV 45 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
+[^450]: Introdotto dalla cifra I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^451]: Abrogata dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^452]: Introdotta dalla cifra I dell’O del 26 gen. 2011 (RU 2011 561). Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^453]: Introdotto dalla cifra I dell’O del 26 gen. 2011, in vigore dal 1° gen. 2011 (RU 2011 561).
+[^454]: Introdotto dalla cifra I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^455]: Introdotto dalla cifra I dell’O del 2 feb. 2000 (RU 2000 1199). Nuovo testo giusta la cifra I dell’O del 12 feb. 2003, in vigore dal 1° gen. 2004 (RU 2003 383). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^456]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^457]: Abrogato dalla cifra I dell’O del 19 set. 2014, con effetto dal 1° gen. 2015 (RU 2014 3177).
+[^458]: Abrogato dalla cifra I dell’O del 26 gen. 2011, con effetto dal 1° gen. 2011 (RU 2011 561).
+[^459]: Introdotto dalla cifra I dell’O del 29 giu. 1983 (RU 1983 912). Abrogato dalla cifra I dell’O del 4 dic. 2000, con effetto dal 1° gen. 2001 (RU 2001 89).
+[^460]: Nuovo testo giusta la cifra I dell’O del 2 feb. 2000, in vigore dal 1° gen. 2001 (RU 2000 1199).
+[^461]: Nuovo testo giusta la cifra I dell’O del 24 apr. 2002, in vigore dal 1° giu. 2002 (RU 2002 1374).
+[^462]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^463]: Nuovo testo giusta la cifra I dell’O del 19 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3177).
+[^464]: Abrogato dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^465]: Nuova numerazione giusta la cifra II del DCF del 15 gen. 1968, in vigore dal 1° gen. 1968 (RU 1968 43).
+[^466]: Abrogato dalla cifra I dell’O del 15 giu. 1992, con effetto dal 1° lug. 1992 (RU 1992 1251).
+[^467]: Abrogato dalla cifra I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
+[^468]: Abrogato dalla cifra I del DCF del 15 gen. 1968, con effetto dal 1° gen. 1968 (RU 1968 43).
+[^469]: Introdotto dalla cifra I dell’O del 28 gen. 2004 (RU 2004 743). Nuovo testo giusta la cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^470]: RU 1987 456. Abrogate dalla cifra IV n. 45 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477; 2008 3453).
+[^471]: RU 1987 1088. Abrogate dalla cifra IV n. 45 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477; 2008 3453).
 [^472]: RU 1992 1251
 [^473]: RU 1993 2925
 [^474]: Questa disp. ha attualmente un nuovo testo.
-[^475]: RU 1995 5518. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^476]: RU 1996 1005. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^475]: RU 1995 5518. Abrogata dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^476]: RU 1996 1005. Abrogata dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
 [^477]: RU 1996 2927
 [^478]: Questa disp. ha attualmente un nuovo testo.
 [^479]: Questa disp. ha attualmente un nuovo testo.
-[^480]: RU 1996 3133. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
-[^481]: Abrogato dal n. II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^480]: RU 1996 3133. Abrogata dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^481]: RU 2000 1199. Abrogato dalla cifra II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 [^482]: RU 2001 89
 [^483]: RS 831.111. Ora: O concernente l’assicurazione facoltativa per la vecchiaia, i superstiti e l’invalidità (OAF).
-[^484]: Abrogato dal n. II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
-[^485]: RU 2003 2181. Abrogata dal n. I 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
+[^484]: RU 2003 383. Abrogato dalla cifra II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^485]: RU 2003 2181. Abrogata dalla cifra I n. 17 dell’O del 7 nov. 2007 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5823).
 [^486]: RU 2003 3859
 [^487]: RU 2003 3837
-[^488]: Abrogato dal n. II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
+[^488]: RU 2004 743. Abrogato dalla cifra II dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5679).
 [^489]: RU 2007 5155
 [^490]: RS 836.2
 [^491]: RU 2011 5679
-[^492]: RU 2005 3529, 2008 129, 2009 3171
+[^492]: RU 2005 3529; 2008 129; 2009 3171
 [^493]: RU 2011 5679
 [^494]: RU 2011 5659
 [^495]: RU 2017 7581
