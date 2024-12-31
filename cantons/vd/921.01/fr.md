@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/248929/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2023 jusqu'au 31.12.2024 (Actuelle)
-Document généré le : 24.12.2024
+Entrée en vigueur dès le 01.01.2025 (Actuelle)
+Document généré le : 01.01.2025
 
 LOI
 forestière
@@ -636,15 +636,19 @@ mais qui compromettent ou perturbent les fonctions de la forêt.
 
 Art. 33
 
-Feux (LFo, art. 27)
+Feux (LFo, art. 27) 5
 
-1 Il est interdit de faire du feu en forêt et à moins de dix mètres des lisières. Le département règle les
+1 Il est interdit de faire du feu en forêt et à moins de dix mètres des lisières, sauf aux endroits prévus à
 
-exceptions par voie de directive.
+cet effet et s'il n'en résulte aucun risque.
 
 2 En cas de sécheresse ou de concentration excessive de poussières fines, le département peut
 
-décréter l'interdiction de tous feux.
+décréter l'interdiction de certains ou tous feux.
+
+3 Celui qui allume un feu en forêt est tenu d'en rester maître et de prendre les précautions nécessaires
+
+pour éviter tout dommage. Il ne doit pas quitter les lieux avant l'extinction complète du feu.
 
 Art. 34
 
@@ -695,6 +699,8 @@ dangers naturels, les événements et les risques afférents ; ils servent égal
 ouvrages de protection et les forêts de protection.
 2 Les documents de base comprennent principalement :
 
+5
+
 a.
 
 le cadastre des événements ;
@@ -703,6 +709,10 @@ b.
 
 le cadastre des ouvrages de protection ;
 
+Modifié par la loi du 01.10.2024 entrée en vigueur le 01.01.2025
+
+10
+
 c.
 
 les cartes indicatives des dangers ;
@@ -710,8 +720,6 @@ les cartes indicatives des dangers ;
 d.
 
 les cartes de dangers naturels ;
-
-10
 
 e.
 
@@ -779,6 +787,8 @@ prévenir la population en cas de catastrophe naturelle imminente. Elles ordonne
 préventives telles que l'évacuation et le bouclage de la région menacée, ou exceptionnellement le
 déclenchement artificiel d'avalanches ou le dynamitage de parois rocheuses instables.
 
+11
+
 Art. 41
 
 Obligations des exploitants d'installations
@@ -788,8 +798,6 @@ Obligations des exploitants d'installations
 transport notamment soumises à concession, ainsi que les usines électriques et les installations de
 transport de fluides, d'énergie et de communication) ont la responsabilité de prendre, à leur charge, des
 mesures préventives pour protéger les usagers contre les dangers naturels.
-11
-
 2 Ces mesures ne s'appliquent pas aux chemins forestiers de desserte, aux dessertes rurales ni aux
 
 sentiers et cheminements pédestres situés en forêt.
@@ -855,12 +863,12 @@ territoire ainsi qu'avec les autres domaines intéressés.
 
 vaudoise. Ils fixent à long terme les objectifs principaux de la conservation et du développement des
 forêts, les conditions cadres de l'exploitation, ainsi que les intérêts en cause et leur coordination.
+12
+
 3 Les plans directeurs forestiers lient les autorités cantonales. Ils servent également de document de
 
 référence lors de l'élaboration des plans directeurs communaux et régionaux au sens de la LATC [F] .
 [F] Loi fédérale du 22.06.1979 sur l'aménagement du territoire (RS 700)
-
-12
 
 Art. 44
 
@@ -927,14 +935,13 @@ service se substitue au propriétaire, aux frais de ce dernier.
 
 3 La procédure d'établissement du plan de gestion est réglée par une directive du service.
 
+13
+
 Art. 47
 
 Procédure d'approbation
 
 1 Le plan de gestion des forêts est soumis à l'approbation du département.
-
-13
-
 2 L'approbation du plan de gestion par le département porte en particulier sur :
 
 a.
@@ -1314,6 +1321,26 @@ les mesures de lutte et veille à leur exécution.
 
 à éviter la propagation des parasites.
 
+Art. 69b
+
+Prévention et lutte contre les incendies de forêt 5
+
+1 Tout propriétaire est tenu de prendre les mesures propres à empêcher le développement des
+
+incendies de forêt. Ces mesures sont subventionnées par le service.
+
+2 Le département prend toute mesure de prévention et de lutte contre les incendies de forêt ainsi que
+
+de remise en état et de réparation des dégâts en suite d'un incendie de forêt.
+
+3 Les communes sur le territoire desquelles sont situées des forêts objets de mesures de prévention
+
+peuvent être tenues de participer aux coûts de ces mesures, à hauteur de 30% au maximum.
+
+4 Pour le surplus les dispositions de la loi du 2 mars 2010 sur le service de défense contre l'incendie et
+
+de secours (LSDIS) sont applicables.
+
 Art. 70
 
 Gibier (LFo, art. 27 ; OFo, art. 31)
@@ -1342,6 +1369,12 @@ machines forestières et les ouvriers forestiers ; à cet effet, il exploite le 
 professionnelle forestière.
 2 Il s'assure le concours des associations professionnelles.
 
+5
+
+Modifié par la loi du 01.10.2024 entrée en vigueur le 01.01.2025
+
+19
+
 Art. 72
 
 Ecole professionnelle (LFo, art. 29 et 30 ; OFo, art. 33)
@@ -1365,8 +1398,6 @@ forestière (COSSEC).
 
 [D] Voir l'organigramme de l'Etat de Vaud
 [I] Loi du 09.06.2009 sur la formation professionnelle (BLV 413.01)
-
-19
 
 Art. 73
 
@@ -1413,6 +1444,8 @@ différentes opérations.
 
 [C] Règlement du 18.12.2013 d'application de la loi forestière du 08.05.2012 (BLV 921.01.1)
 
+20
+
 Chapitre VI
 
 Mesures d'encouragement
@@ -1440,11 +1473,6 @@ les constructions.
 3 Le Conseil d'Etat encourage également la formation professionnelle et sa promotion dans le domaine
 
 de l'économie forestière et du bois.
-3
-
-Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
-
-20
 
 Section II
 
@@ -1481,6 +1509,8 @@ Conditions d'octroi des subventions
 
 1 L'Etat lie ses prestations financières aux conditions suivantes :
 
+3
+
 a.
 
 les mesures sont ordonnées par le service ; elles répondent aux exigences techniques, économiques
@@ -1491,6 +1521,10 @@ b.
 
 l'exécution des mesures garantit la préservation de la biodiversité, la conservation des espèces et
 des milieux particuliers ou menacés ;
+
+Modifié par la loi du 14.12.2021 entrée en vigueur le 01.03.2022
+
+21
 
 c.
 
@@ -1530,8 +1564,6 @@ Conditions spécifiques de révocation ou d'adaptation des subventions
 1 Le service peut supprimer ou réduire la subvention lorsque les circonstances qui ont amené à son
 
 octroi ont évolué de manière significative.
-
-21
 
 2 En cas de changement d'affectation du bien subventionné, le service peut exiger la restitution totale
 
@@ -1579,6 +1611,8 @@ d.
 
 d'éventuelles particularités régionales ;
 
+22
+
 e.
 
 des difficultés spéciales d'exécution ;
@@ -1611,8 +1645,6 @@ décomptes.
 a.
 
 vérifier l'utilisation de la subvention ;
-
-22
 
 b.
 
@@ -1655,6 +1687,8 @@ subventionnés.
 
 [K] Code des obligations du 30 mars 1911, RS 220
 
+23
+
 Art. 87
 
 Non respect des charges et conditions
@@ -1680,8 +1714,6 @@ de la Confédération.
 2 L'Etat garantit le remboursement à la Confédération des sommes prêtées. En cas de force majeure, la
 
 durée de cette garantie peut excéder les cinq ans prévus par la loi sur les subventions [J] .
-
-23
 
 3 Les dispositions de la législation fédérale sur les forêts [A] concernant les crédits d'investissement
 
@@ -1738,6 +1770,8 @@ a.
 
 l'élaboration et la mise à jour des documents de base ;
 
+24
+
 b.
 
 les mesures sylvicoles ;
@@ -1760,8 +1794,6 @@ quelle que soit leur fonction, ainsi que pour la réparation des installations e
 
 2 Afin de prévenir et réparer les dégâts aux forêts, l'Etat alloue des indemnités notamment pour :
 
-2
-
 a.
 
 les mesures destinées à prévenir les dégâts extraordinaires tels que le feu, les maladies, les
@@ -1771,10 +1803,6 @@ b.
 
 la réparation des dégâts susmentionnés et des dommages causés par des dangers naturels, ainsi
 que les exploitations forcées qui en résultent.
-
-Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
-
-24
 
 Art. 92
 
@@ -1820,6 +1848,8 @@ Recherche et collecte de données
 
 1 L'Etat peut encourager, par des aides financières ou par d'autres moyens :
 
+2
+
 a.
 
 l'acquisition des données de base et l'élaboration de la planification forestière ;
@@ -1827,6 +1857,10 @@ l'acquisition des données de base et l'élaboration de la planification foresti
 b.
 
 les recherches et études nécessaires à la gestion des forêts.
+
+Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+
+25
 
 Art. 95
 
@@ -1867,8 +1901,6 @@ g.
 
 la production de plants et de semences d'essences forestières.
 
-25
-
 Art. 96
 
 Contributions de l'Etat
@@ -1908,6 +1940,8 @@ la population.
 
 extraordinaires dans les forêts publiques est déterminée en fonction des coûts effectifs.
 
+26
+
 Chapitre VII
 Art. 98
 
@@ -1938,12 +1972,6 @@ d'application sera puni de l'amende, sans préjudice de l'obligation de réparer
 4 La poursuite se déroule selon la procédure prévue par la loi sur les contraventions, sous réserve de la
 
 procédure d'amendes d'ordre prévue par la présente loi.
-
-4
-
-Modifié par la loi du 13.09.2022 entrée en vigueur le 01.01.2023
-
-26
 
 [A] Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
@@ -1978,6 +2006,12 @@ poursuite pour dettes et la faillite [M] .
 
 [M] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
+4
+
+Modifié par la loi du 13.09.2022 entrée en vigueur le 01.01.2023
+
+27
+
 Art. 101
 
 Hypothèque légale (LFo, art. 50)
@@ -2005,12 +2039,6 @@ judiciaire vaudois [L] .
 3 L'inscription au Registre foncier se fait sur réquisition du service.
 
 [L] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-4
-
-Modifié par la loi du 13.09.2022 entrée en vigueur le 01.01.2023
-
-27
 
 Art. 103
 
