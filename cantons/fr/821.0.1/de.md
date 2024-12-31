@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/7915/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/8041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2024)
+vom 16.11.1999 (Fassung in Kraft getreten am 01.01.2025)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -169,6 +169,16 @@ beschliesst:
 <sup>2</sup> Ihre Aufgabe besteht darin, die Erarbeitung des kantonalen Plans für Gesundheitsförderung und Prävention und des daraus abgeleiteten Aktionsplans zu steuern. Sie äussert sich zudem zu den Projekten für Gesundheitsförderung und Prävention und zur Umsetzung des kantonalen Plans für Gesundheitsförderung und Prävention.
 
 <sup>3</sup> Ihre Kompetenzen, ihre Zusammensetzung und Organisation werden im Einzelnen vom Staatsrat festgesetzt.
+
+###### Art. 16a Kantonale Kommission für sanitätsdienstliche Notmassnahmen
+
+<sup>1</sup> Als beratendes Organ des Staatsrats und der Direktion wird eine Kantonale Kommission für sanitätsdienstliche Notmassnahmen (KKSNM) eingesetzt.
+
+<sup>2</sup> Ihre Aufgabe besteht darin, Vorschläge und Empfehlungen im Bereich der sanitätsdienstlichen Notfälle abzugeben.
+
+<sup>3</sup> Sie besteht aus ständigen und nichtständigen Mitgliedern, welche die betroffenen Kreise vertreten.
+
+<sup>4</sup> Ihre Kompetenzen, Zusammensetzung und Organisation werden im Einzelnen vom Staatsrat festgesetzt.
 
 ###### Art. 17 Aufsichtskommission
 
@@ -905,9 +915,11 @@ beschliesst:
 
 <sup>1</sup> Die Verpflichtungen des Staates und der Gemeinden in der Organisation und im Betrieb der Institutionen, die zur Deckung des Pflegebedarfs der Bevölkerung nötig sind, werden in besonderen Bestimmungen festgelegt.
 
-<sup>2</sup> Der Staat stellt die Organisation und den Betrieb einer Sanitätsnotrufzentrale sicher. Der Staatsrat legt den Auftrag, die Organisation und die Finanzierung der Zentrale fest; er kann mit einem Leistungsauftrag Dritte mit dem Betrieb der Zentrale betrauen.
+<sup>2</sup> Der Staat stellt die Organisation und den Betrieb einer Telefonzentrale für lebensbedrohliche Notfälle und einer Telefonzentrale für nicht lebensbedrohliche Notfälle sicher. Der Staatsrat legt den Auftrag, die Organisation und die Finanzierung dieser Zentralen fest; er kann mit einem Leistungsauftrag Dritte mit ihrem Betrieb beauftragen.
 
 <sup>3</sup> Die Gemeinden stellen die Organisation und den Betrieb der Ambulanzdienste sicher, indem sie bei Bedarf private Organisationen beiziehen. Zu diesem Zweck können sie sich in einem Verband gemäss dem Gesetz über die Gemeinden organisieren.
+
+<sup>4</sup> Der Staat garantiert die regionale Gleichbehandlung im Bereich der Kosten für die Rettungseinsätze der Ambulanzdienste, unabhängig vom Ort und der Dauer des Einsatzes. Darüber hinaus kann er sämtliche Massnahmen unterstützen, die geeignet sind, die Notfallversorgung insbesondere in den Randregionen zu stärken.
 
 ###### Art. 108 Haftpflicht
 
@@ -1458,6 +1470,9 @@ BL/AGS 1999 f 430 / d 439
 | 16.10.2019 | Art. 90a | Titel geändert | 01.07.2020 | 2019_082 |
 | 16.10.2019 | Art. 90a Abs. 2, a1) | eingefügt | 01.07.2020 | 2019_082 |
 | 12.10.2023 | Art. 60 Abs. 3 | geändert | 01.01.2024 | 2023_087 |
+| 07.02.2024 | Art. 16a | eingefügt | 01.01.2025 | 2024_055 |
+| 07.02.2024 | Art. 107 Abs. 2 | geändert | 01.01.2025 | 2024_055 |
+| 07.02.2024 | Art. 107 Abs. 4 | eingefügt | 01.01.2025 | 2024_055 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1482,6 +1497,7 @@ BL/AGS 1999 f 430 / d 439
 | Art. 15 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 15 | geändert | 08.05.2009 | 01.01.2012 | 2009_051 |
 | Art. 16 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
+| Art. 16a | eingefügt | 07.02.2024 | 01.01.2025 | 2024_055 |
 | Art. 17 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 17a | eingefügt | 13.12.2007 | 01.01.2008 | 2007_135 |
 | Art. 20 | geändert | 05.10.2006 | 01.01.2008 | 2006_116 |
@@ -1592,6 +1608,8 @@ BL/AGS 1999 f 430 / d 439
 | Art. 106 | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 107 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 107 | geändert | 16.11.2017 | 01.01.2018 | 2017_098 |
+| Art. 107 Abs. 2 | geändert | 07.02.2024 | 01.01.2025 | 2024_055 |
+| Art. 107 Abs. 4 | eingefügt | 07.02.2024 | 01.01.2025 | 2024_055 |
 | Abschnitt 7 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 109 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 110 | geändert | 08.05.2009 | 01.04.2010 | 2009_051 |

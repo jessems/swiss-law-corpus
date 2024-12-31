@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.1"
 title: "Gesundheitsgesetz"
 lang: "fr"
-version: "2024-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/7915/show_as_json"
+version: "2025-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.0.1/versions/8041/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4991"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur la santé
 
 (LSan)
 
-du 16.11.1999 (version entrée en vigueur le 01.01.2024)
+du 16.11.1999 (version entrée en vigueur le 01.01.2025)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -169,6 +169,16 @@ Décrète:
 <sup>2</sup> Elle a pour tâche de piloter l'élaboration du plan cantonal de promotion de la santé et de prévention et du plan d'action qui en découle. Elle se prononce également sur les projets de promotion de la santé et de prévention et sur la mise en œuvre du plan cantonal de promotion de la santé et de prévention.
 
 <sup>3</sup> Le détail de ses compétences, sa composition et son organisation sont fixés par le Conseil d'Etat.
+
+###### Art. 16a Commission cantonale pour les mesures sanitaires d'urgence
+
+<sup>1</sup> Une commission cantonale pour les mesures sanitaires d'urgence (CCMSU) est instituée en tant qu'organe consultatif du Conseil d'Etat et de la Direction.
+
+<sup>2</sup> Elle a pour tâche d'émettre des propositions et recommandations dans le domaine des urgences sanitaires.
+
+<sup>3</sup> Elle est composée de membres permanents et non permanents représentant les milieux concernés.
+
+<sup>4</sup> Le détail de ses compétences, sa composition et son organisation sont fixés par le Conseil d'Etat.
 
 ###### Art. 17 Commission de surveillance
 
@@ -905,9 +915,11 @@ Décrète:
 
 <sup>1</sup> Les obligations de l'Etat et des communes concernant l'organisation et l'exploitation des institutions de santé nécessaires à la couverture en soins de la population sont fixées dans des dispositions spécifiques.
 
-<sup>2</sup> L'Etat assure l'organisation et l'exploitation d'une centrale d'appels d'urgence sanitaire. Le Conseil d'Etat fixe la mission, l'organisation et le financement de la centrale; il peut également confier à un tiers son exploitation, sur la base d'un mandat de prestations.
+<sup>2</sup> L'Etat assure l'organisation et l'exploitation d'une centrale d'appels en cas d'urgences sanitaires vitales, ainsi que d'une centrale d'appels en cas d'urgences non vitales. Le Conseil d'Etat fixe la mission, l'organisation et le financement de ces centrales; il peut également confier à des tiers leur exploitation, sur la base de mandats de prestations.
 
 <sup>3</sup> Les communes assurent l'organisation et l'exploitation des services d'ambulance, au besoin en faisant appel à des organismes privés. A cette fin, elles peuvent se constituer en association conformément à la loi sur les communes.
+
+<sup>4</sup> L'Etat assure l'équité entre les régions en matière de coûts pour les interventions de sauvetage effectuées par les services d'ambulances, indépendamment du lieu et du temps d'intervention. En outre, il peut soutenir toute mesure susceptible de renforcer la prise en charge des cas d'urgences notamment dans les régions périphériques.
 
 ###### Art. 108 Responsabilité civile
 
@@ -1458,6 +1470,9 @@ BL/AGS 1999 f 430 / d 439
 | 16.10.2019 | Art. 90a | titre modifié | 01.07.2020 | 2019_082 |
 | 16.10.2019 | Art. 90a al. 2, a1) | introduit | 01.07.2020 | 2019_082 |
 | 12.10.2023 | Art. 60 al. 3 | modifié | 01.01.2024 | 2023_087 |
+| 07.02.2024 | Art. 16a | introduit | 01.01.2025 | 2024_055 |
+| 07.02.2024 | Art. 107 al. 2 | modifié | 01.01.2025 | 2024_055 |
+| 07.02.2024 | Art. 107 al. 4 | introduit | 01.01.2025 | 2024_055 |
 
 # Tableau des modifications – Par article
 
@@ -1482,6 +1497,7 @@ BL/AGS 1999 f 430 / d 439
 | Art. 15 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 15 | modifié | 08.05.2009 | 01.01.2012 | 2009_051 |
 | Art. 16 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
+| Art. 16a | introduit | 07.02.2024 | 01.01.2025 | 2024_055 |
 | Art. 17 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 17a | introduit | 13.12.2007 | 01.01.2008 | 2007_135 |
 | Art. 20 | modifié | 05.10.2006 | 01.01.2008 | 2006_116 |
@@ -1592,6 +1608,8 @@ BL/AGS 1999 f 430 / d 439
 | Art. 106 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
 | Art. 107 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 107 | modifié | 16.11.2017 | 01.01.2018 | 2017_098 |
+| Art. 107 al. 2 | modifié | 07.02.2024 | 01.01.2025 | 2024_055 |
+| Art. 107 al. 4 | introduit | 07.02.2024 | 01.01.2025 | 2024_055 |
 | Section 7 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 109 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
 | Art. 110 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
