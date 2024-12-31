@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "730.01"
 title: "LOI sur l'énergie"
 lang: "fr"
-version: "2022-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/574e09ac-b240-43eb-8c49-40b6bc6c6615/html"
+version: "2025-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/730.01?id=e7f13ccb-9bc3-4442-876e-c316278b9975"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23848"
 format: "portal-html"
 ---
@@ -398,6 +398,8 @@ sont interdits.
 - a. pour des installations provisoires ;
 - b. pour des chauffages de secours ;
 - c. lorsque le recours à un autre système de chauffage est impossible ou disproportionné.
+
+<sup>2bis</sup> L'assainissement des chauffages et chauffe-eau électriques est réglé par un décret.
 
 <sup>3</sup> Le Conseil d'Etat peut accorder des subventions pour le remplacement des chauffages électriques fixes lorsque le nouveau vecteur énergétique est basé sur une énergie renouvelable.
 
