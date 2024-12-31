@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1969/645_665_663"
 title: "Legge federale del 21 marzo 1969 sull'imposizione del tabacco (Legge sull'imposizione del tabacco, LImT)"
 short: "LImT"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20241001/it/xml/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20241001-it-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1969/645_665_663/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1969-645_665_663-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Legge federale<br>sull’imposizione del tabacco<br>(Legge sull’imposizione del tabacco, LImT)<sup>[^1]</sup>
 
-del 21 marzo 1969 (Stato 1° ottobre 2024)
+del 21 marzo 1969 (Stato 1° gennaio 2025)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -218,12 +218,9 @@ L’iscrizione è subordinata alle seguenti condizioni:
 
 Mediante un impegno di garanzia (revers) depositato presso la Direzione generale delle dogane:
 
-- a. i fabbricanti di tabacchi manufatti:
-- si obbligano a lavorare nella propria azienda o a consegnare unicamente a ditte iscritte nel registro il materiale greggio, importato o acquistato in Svizzera, come anche i tabacchi manufatti, non pronti al consumo, che essi hanno fabbricato o acquistato dalla produzione indigena;
-- b. gli importatori e i negozianti di materiale greggio destinato alla fabbricazione industriale di tabacchi manufatti:
-- si obbligano a consegnare il materiale greggio unicamente alle ditte iscritte nel registro;
-- c. i fabbricanti di tabacchi manufatti, gli importatori di tabacchi manufatti ...[^38] destinati ad essere rivenduti e i negozianti e gli importatori di materiale greggio:
-- si obbligano ad osservare le prescrizioni commerciali della presente legge e dell’ordinanza 15 dicembre 1969[^39] concernente l’imposizione sul tabacco.
+- a. i fabbricanti di tabacchi manufatti si obbligano a lavorare nella propria azienda o a consegnare unicamente a ditte iscritte nel registro il materiale greggio, importato o acquistato in Svizzera, come anche i tabacchi manufatti, non pronti al consumo, che essi hanno fabbricato o acquistato dalla produzione indigena;
+- b. gli importatori e i negozianti di materiale greggio destinato alla fabbricazione industriale di tabacchi manufatti, si obbligano a consegnare il materiale greggio unicamente alle ditte iscritte nel registro;
+- c. i fabbricanti di tabacchi manufatti, gli importatori di tabacchi manufatti ...[^38] destinati ad essere rivenduti e i negozianti e gli importatori di materiale greggio si obbligano ad osservare le prescrizioni commerciali della presente legge e dell’ordinanza 15 dicembre 1969[^39] concernente l’imposizione sul tabacco.
 
 <sup>2</sup> Ai titolari di impegni di garanzia (revers) è assegnato un numero di controllo.
 
@@ -686,7 +683,7 @@ Allegato II
 
 # Tariffa d’imposta per i sigari e i cigarillos
 
-L’imposta ammonta a 0,56 centesimi il pezzo e all’1 per cento del prezzo al minuto.
+L’imposta ammonta a 0,76 centesimi il pezzo e all’1 per cento del prezzo al minuto.
 
 Osservazioni
 
@@ -699,12 +696,12 @@ Allegato III
 
 # Tariffa d’imposta per il tabacco trinciato fine e il tabacco per pipe ad acqua
 
-L’imposta ammonta a 38 franchi il chilogrammo e al 25 per cento del prezzo al minuto, ma almeno a 80 franchi il chilogrammo.
+L’imposta ammonta a 46 franchi il chilogrammo e al 25 per cento del prezzo al minuto, ma almeno a 90 franchi il chilogrammo.
 
 Osservazioni
 
-- 1. La competenza di cui dispone il Consiglio federale giusta l’articolo 11 capoverso 2 lettera c di aumentare dell’80 per cento le aliquote d’imposta si riferisce all’imposta stabilita per chilogrammo e all’imposta minima per chilogrammo, ma non alla parte d’imposta stabilita in funzione del prezzo di vendita al minuto.
-- 2. L’aliquota d’imposta globale per chilogrammo risultante dall’elemento specifico relativo al peso in chilogrammi e dall’elemento proporzionale relativo al prezzo di vendita al minuto dev’essere arrotondato ai 5 centesimi per eccesso. Le frazioni di centesimo non contano.
+- 1. La competenza di cui dispone il Consiglio federale giusta l’articolo 11 capo-verso 2 lettera c di aumentare dell’80 per cento le aliquote d’imposta si riferi-sce all’imposta stabilita per chilogrammo e all’imposta minima per chilogram-mo, ma non alla parte d’imposta stabilita in funzione del prezzo di vendita al minuto.
+- 2. L’aliquota d’imposta globale per chilogrammo risultante dall’elemento specifi-co relativo al peso in chilogrammi e dall’elemento proporzionale relativo al prezzo di vendita al minuto dev’essere arrotondato ai 5 centesimi per eccesso. Le frazioni di centesimo non contano.
 
 Allegato IV
 
@@ -715,9 +712,9 @@ Allegato IV
 L’imposta ammonta a:
 
 - a. per il tabacco da fumo diverso dal tabacco trinciato fine e per gli altri tabacchi manufatti (tabacco in rotoli, spuntature di sigari e altro):
-- 12 per cento del prezzo al minuto;
+- 16 per cento del prezzo al minuto;
 - b. per il tabacco da masticare e da fiuto:
-- 6 per cento del prezzo al minuto.
+- 10 per cento del prezzo al minuto.
 
 Allegato V
 
@@ -731,117 +728,117 @@ Allegato V
 
 [^1]: Introdotto dall’all. n. 8. della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 [^2]: RS 101
-[^3]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 4041; FF 2016 4577).
+[^3]: Nuovo testo giusta la cifra I della LF del 17 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 4041; FF 2016 4577).
 [^4]: FF 1968 II 580
-[^5]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^6]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
-[^7]: Espr. stralciata giusta il n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423). Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: [RU 1969 1289, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376, 2003 2465, 2007 1469 all. 4 n. 25, 2008 3159. RU 2009 5577 art. 43]. Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
-[^9]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° ott. 2024 (RU 2024 453; FF 2022 2752).
-[^10]: Nuovo testo giusta il n. I 19 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^11]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^12]: Abrogata dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^13]: Introdotta dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
-[^14]: Abrogato dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^5]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^6]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
+[^7]: Espr. stralciata giusta la cifra I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423). Di detta mod. è tenuto conto in tutto il presente testo.
+[^8]: [RU 1969 1289, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 cifra I n. 5, 1996 590, 1997 376, 2003 2465, 2007 1469 all. 4 n. 25, 2008 3159. RU 2009 5577 art. 43]. Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
+[^9]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° ott. 2024 (RU 2024 453; FF 2022 2752).
+[^10]: Nuovo testo giusta la cifra I n. 19 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^11]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^12]: Abrogata dalla cifra I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^13]: Introdotta dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
+[^14]: Abrogato dalla cifra I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^15]: RS 631.0
 [^16]: Nuovo testo giusta l’all. n. 8 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 [^17]: Nuovo testo giusta l’all. n. 8 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 [^18]: RS 631.0
 [^19]: Abrogata dall’all. n. 8 della L del 18 mar. 2005 sulle dogane, con effetto dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^20]: Introdotta dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
+[^20]: Introdotta dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
 [^21]: Nuovo testo giusta l’all. n. 8 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^22]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^22]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^23]: Nuovo testo giusta l’all. n. 8 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^24]: Introdotta dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^25]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° ott. 2024 (RU 2024 453; FF 2022 2752).
-[^26]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 4041; FF 2016 4577).
-[^27]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^28]: Introdotto dal n. I della LF del 16 giu. 2023, in vigore dal 1° ott. 2024 (RU 2024 453; FF 2022 2752).
+[^24]: Introdotta dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^25]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° ott. 2024 (RU 2024 453; FF 2022 2752).
+[^26]: Nuovo testo giusta la cifra I della LF del 17 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 4041; FF 2016 4577).
+[^27]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^28]: Introdotto dalla cifra I della LF del 16 giu. 2023, in vigore dal 1° ott. 2024 (RU 2024 453; FF 2022 2752).
 [^29]: Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
-[^30]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
-[^31]: Nuovo testo giusta il n. I della LF del 16 giu. 2023, in vigore dal 1° ott. 2024 (RU 2024 453; FF 2022 2752).
+[^30]: Introdotto dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
+[^31]: Nuovo testo giusta la cifra I della LF del 16 giu. 2023, in vigore dal 1° ott. 2024 (RU 2024 453; FF 2022 2752).
 [^32]: RU 2003 2460
-[^33]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^34]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
-[^35]: Abrogato dal n. I della LF del 24 mar. 1995, con effetto dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
-[^36]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^33]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^34]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
+[^35]: Abrogato dalla cifra I della LF del 24 mar. 1995, con effetto dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
+[^36]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^37]: Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
-[^38]: Espr. stralciata giusta il n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^38]: Espr. stralciata giusta la cifra I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^39]: Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
-[^40]: Nuova espr. giusta il n. I 19 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. è tenuto conto in tutto il presente testo.
-[^41]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^42]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^43]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^44]: Abrogato dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^40]: Nuova espr. giusta la cifra I 19 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743). Di detta mod. è tenuto conto in tutto il presente testo.
+[^41]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^42]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^43]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^44]: Abrogato dalla cifra I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^45]: Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
-[^46]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^46]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^47]: Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
-[^48]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^49]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^50]: Introdotto dal n. I 5 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^48]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^49]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^50]: Introdotto dalla cifra I 5 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
 [^51]: RS 631.0
 [^52]: Nuovo testo giusta l’all. n. 8 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
 [^53]: RS 235.1
-[^54]: Introdotto dall’all. 1 n. II 50 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^55]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^56]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^54]: Introdotto dall’all. 1 cifra II n. 50 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^55]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^56]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^57]: Nuovo testo giusta l’all. n. 8 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^58]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^58]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^59]: RS 631.0
-[^60]: Nuovo testo dei per. giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^61]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^62]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^63]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^64]: Nuovo testo giusta il n. I 3 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
+[^60]: Nuovo testo dei per. giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^61]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^62]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^63]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^64]: Nuovo testo giusta la cifra I n. 3 della LF del 17 dic. 2010 sull’acquisto di merci nei negozi in zona franca di tasse degli aeroporti, in vigore dal 1° giu. 2011 (RU 2011 1743; FF 2010 1921).
 [^65]: RS 631.0
-[^66]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^66]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^67]: Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
-[^68]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^68]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^69]: RS 631.0
-[^70]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^71]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^72]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^73]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^74]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^75]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^76]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^77]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^78]: Nuovo testo giusta il n. I 31 della LF del 9 ott. 1992 concernente la riduzione di aiuti finanziari e di indennità, in vigore dal 1° gen. 1993 (RU 1993 325; FF 1992 III 294).
-[^79]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^70]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^71]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^72]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^73]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^74]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^75]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^76]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^77]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^78]: Nuovo testo giusta la cifra I n. 31 della LF del 9 ott. 1992 concernente la riduzione di aiuti finanziari e di indennità, in vigore dal 1° gen. 1993 (RU 1993 325; FF 1992 III 294).
+[^79]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^80]: Vedi ora l’O del 14 ott. 2009 sull’imposizione del tabacco (RS 641.311).
-[^81]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^82]: Introdotta dal n. I della LF del 21 mar. 2003 (RU 2003 2460; FF 2002 2453).l Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^83]: Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
-[^84]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^85]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^86]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^87]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^88]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^89]: Nuovo testo giusta il n. I della LF del 17 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 4041; FF 2016 4577).
+[^81]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^82]: Introdotta dalla cifra I della LF del 21 mar. 2003 (RU 2003 2460; FF 2002 2453).l Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^83]: Nuovo testo giusta la cifra I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
+[^84]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^85]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^86]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^87]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^88]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^89]: Nuovo testo giusta la cifra I della LF del 17 mar. 2017, in vigore dal 1° set. 2017 (RU 2017 4041; FF 2016 4577).
 [^90]: RS 631.0
 [^91]: Abrogato dall’all. n. 53 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^92]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^93]: Abrogato dal n. I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^94]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^92]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^93]: Abrogato dalla cifra I della LF del 19 dic. 2008, con effetto dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^94]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^95]: RS 313.0
-[^96]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^96]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^97]: RS 313.0
-[^98]: Introdotto dal n. I 5 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
+[^98]: Introdotto dalla cifra I n. 5 della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 654; FF 2020 6109).
 [^99]: RS 311.0
 [^100]: Nuovo testo giusta l’all. n. 9 del DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^101]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^102]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^103]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^101]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^102]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^103]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^104]: RS 313.0
 [^105]: Abrogato dall’all. n. 9 del DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
-[^106]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^107]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^106]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^107]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^108]: RS 313.0
-[^109]: Introdotto dal n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^109]: Introdotto dalla cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^110]: RS 313.0
-[^111]: Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
-[^112]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
-[^113]: Nuovo testo giusta il n. I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^111]: Introdotto dalla cifra I della LF del 24 mar. 1995, in vigore dal 1° mar. 1996 (RU 1996 585; FF 1995 I 65).
+[^112]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
+[^113]: Nuovo testo giusta la cifra I della LF del 19 dic. 2008, in vigore dal 1° gen. 2010 (RU 2009 5561; FF 2008 423).
 [^114]: RS 632.10; giusta l’art. 5 cpv. 1 della L sulle pubblicazioni ufficiali del 18 giu. 2004 (RS 170.512), la tariffa generale e le sue modifiche non sono pubblicate nella RU. Il testo di queste modifiche può essere consultato presso la Direzione generale delle dogane, 3003 Berna. Inoltre le modifiche sono riprese nella tariffa generale pubblicata su Internet all’indirizzo www.dogana.admin.ch.
 [^115]: RS 831.10
 [^116]: RU 1964 277
