@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/247591/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/256323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2024 jusqu'au 31.12.2024 (Actuelle)
-Document généré le : 12.11.2024
+Entrée en vigueur dès le 01.01.2025 jusqu'au 31.12.2025 (Actuelle)
+Document généré le : 21.11.2025
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -38,31 +38,16 @@ Art. 1
 
 L'article 2 est réservé.
 
+1
+
 Art. 2
 
-3, 5, 7, 8, 11, 12, 15, 16, 18, 20
+3, 5, 7, 8, 11, 12, 15, 16, 18, 20, 21
 
 1 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du
 
 Conseil d'Etat relatifs à la perception échelonnée des impôts des personnes physiques et des
 personnes morales (art. 223, al. 2 LI[A] ) est calculé au taux de :
-Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-7
-Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
-8
-Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
-11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
-12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
-15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
-16 Modifié par le règlement du 08.04.2020 entré en vigueur le 08.04.2020
-18 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
-20 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
-3
-5
-
-1
-
 -
 
 1,5 % l'an dès le 1er janvier 2001 ;
@@ -97,7 +82,8 @@ Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
 
 -
 
-0,125 % l'an dès le 1er janvier 2017 ;
+0,125 % l'an dès le 1er janvier 2017
+;
 
 -
 
@@ -105,7 +91,11 @@ Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
 
 -
 
-0,325% l'an dès le 1er janvier 2024.
+0,325% l'an dès le 1er janvier 2024 ;
+
+-
+
+0,3% l'an dès le 1er janvier 2025.
 
 2 L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1, 218, al. 2, 220,
 
@@ -134,6 +124,24 @@ al. 1, 221, al. 2 et 223 LI) est calculé au taux de :
 
 3,5% l'an dès le 1er janvier 2010 ;
 
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+7
+Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+8
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+16 Modifié par le règlement du 08.04.2020 entré en vigueur le 08.04.2020
+18 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
+20 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
+21 Modifié par le règlement du 30.10.2024 entré en vigueur le 01.01.2025
+3
+5
+
+2
+
 -
 
 3% l'an dès le 1er janvier 2012 ;
@@ -148,12 +156,16 @@ al. 1, 221, al. 2 et 223 LI) est calculé au taux de :
 
 -
 
-4,75 % l'an dès le 1er janvier 2024.
+4,75 % l'an dès le 1er janvier 2024 ;
+
+-
+
+4,5 % l'an dès le 1er janvier 2025.
 
 2bis En dérogation à l'article 2, alinéa 2, du 1er mars 2020 au 31 décembre 2020, l'intérêt moratoire sur
 
-les tranches au sens de l'article 220, alinéa 1 LI, qui n'ont pas été acquittées à temps (art. 220, al. 4 et
-art. 221, al. 2 LI) est calculé au taux de 0%.
+les tranches au sens de l'art. 220 al. 1 LI, qui n'ont pas été acquittées à temps (art. 220, al. 4 et art. 221,
+al. 2 LI) est calculé au taux de 0%.
 3 L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable (personne morale) ou
 
 de la collectivité créancière est calculé aux taux de :
@@ -169,8 +181,6 @@ de la collectivité créancière est calculé aux taux de :
 
 1,5 % l'an dès le 1er mars 2002 ;
 
-2
-
 -
 
 1 % l'an dès le 1er janvier 2004 ;
@@ -197,12 +207,16 @@ de la collectivité créancière est calculé aux taux de :
 
 -
 
-0,325 % l'an dès le 1er janvier 2024.
+0,325 % l'an dès le 1er janvier 2024 ;
+
+-
+
+0,3 % l'an dès le 1er janvier 2025.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 3
 
-3, 4, 5, 8, 11, 12, 20
+3, 4, 5, 8, 11, 12, 20, 21
 
 1 L'intérêt compensatoire (art. 217a, al. 3 LI[A] ) en faveur du contribuable (personne physique) ou de la
 
@@ -211,6 +225,21 @@ collectivité créancière est calculé au taux de :
 
 1 % l'an dès le 1er janvier 2004 ;
 
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+5
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+8
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+20 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
+21 Modifié par le règlement du 30.10.2024 entré en vigueur le 01.01.2025
+3
+4
+
+3
+
 -
 
 1,5 % l'an dès le 1er janvier 2008 ;
@@ -233,7 +262,11 @@ collectivité créancière est calculé au taux de :
 
 -
 
-0,325 % l'an dès le 1er janvier 2024.
+0,325 % l'an dès le 1er janvier 2024 ;
+
+-
+
+0,3 % l'an dès le 1er janvier 2025.
 
 2 Pour chaque période fiscale, l'intérêt compensatoire au sens de l'alinéa 1 court depuis le terme
 
@@ -245,23 +278,9 @@ par période fiscale ne sont pas perçus. La compensation est réservée entre l
 contribuable et de la collectivité créancière.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
-Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
-5
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-8
-Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
-11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
-12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
-20 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
-3
-4
-
-3
-
 Art. 4
 
-3, 4, 5, 6, 8, 11, 12, 20
+3, 4, 5, 6, 8, 11, 12, 20, 21
 
 1 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 60ème jour suivant
 
@@ -293,7 +312,28 @@ l'aliénation d'un immeuble ou l'obtention d'une prestation en capital provenant
 
 -
 
-0,325 % l'an dès le 1er janvier 2024.
+0,325 % l'an dès le 1er janvier 2024 ;
+
+-
+
+0,3 % l'an dès le 1er janvier 2025.
+
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+5
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+6
+Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
+8
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+20 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
+21 Modifié par le règlement du 30.10.2024 entré en vigueur le 01.01.2025
+3
+4
+
+4
 
 1bis L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des personnes
 
@@ -307,7 +347,7 @@ ne sont pas perçus.
 
 Art. 5
 
-3, 4, 5, 8, 11, 12, 20
+3, 4, 5, 8, 11, 12, 20, 21
 
 1 L'intérêt compensatoire en faveur de la collectivité créancière se calcule depuis le 120ème jour
 
@@ -338,23 +378,11 @@ suivant la date du décès ou de la déclaration d'absence (art. 58b LMSD[B] ) a
 
 -
 
-0,325 % l'an dès le 1er janvier 2024.
+0,325 % l'an dès le 1er janvier 2024 ;
 
-Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
-Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
-5
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-6
-Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
-8
-Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
-11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
-12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
-20 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
-3
-4
+-
 
-4
+0,3 % l'an dès le 1er janvier 2025.
 
 2 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs
 
@@ -369,6 +397,21 @@ Art. 6
 2 L'intérêt moratoire est calculé aux taux prévus à l'article 2, alinéa 2. A partir de la période fiscale 2004,
 
 il en va de même de l'intérêt de retard sur les retenues à la source.
+
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+5
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+8
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+20 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
+21 Modifié par le règlement du 30.10.2024 entré en vigueur le 01.01.2025
+3
+4
+
+5
 
 Art. 7
 1 Les taux d'intérêt applicables sont les taux en vigueur durant la période pendant laquelle les intérêts
@@ -389,11 +432,9 @@ Art. 9
 rémunératoire versé sur les avances remboursées. Il est au minimum de 20 francs.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
-5
-
 Art. 10
 
-1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21
 
 1 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8
 
@@ -408,6 +449,38 @@ l'indexation 2005 est de 2 %.
 4 Pour le calcul des tranches 2006, l'indexation se rapportant à la période fiscale 2006 est de 2 % pour
 
 l'impôt sur le revenu et pour l'impôt sur la fortune des personnes physiques.
+
+Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
+Modifié par le règlement du 22.11.2006 entré en vigueur le 01.01.2007
+3
+Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
+4
+Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
+5
+Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
+6
+Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
+7
+Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
+8
+Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
+9
+Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
+10 Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
+11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
+12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
+13 Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
+14 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
+15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+17 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
+18 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
+19 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
+20 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
+21 Modifié par le règlement du 30.10.2024 entré en vigueur le 01.01.2025
+1
+2
+
+6
 
 5 Pour le calcul des tranches 2007, l'indexation se rapportant à la période fiscale 2007 est de 3 % pour
 
@@ -436,37 +509,6 @@ l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l
 11 Pour le calcul des tranches 2013, l'indexation se rapportant à la période fiscale 2013 est de 2 % pour
 
 l'impôt sur le revenu des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
-
-Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
-Modifié par le règlement du 22.11.2006 entré en vigueur le 01.01.2007
-3
-Modifié par le règlement du 28.11.2007 entré en vigueur le 01.01.2008
-4
-Modifié par le règlement du 25.02.2009 entré en vigueur le 01.01.2009
-5
-Modifié par le règlement du 16.12.2009 entré en vigueur le 01.01.2010
-6
-Modifié par le règlement du 19.01.2011 entré en vigueur le 01.01.2011
-7
-Modifié par le règlement du 19.12.2011 entré en vigueur le 01.01.2012
-8
-Modifié par le règlement du 05.12.2012 entré en vigueur le 01.01.2013
-9
-Modifié par le règlement du 04.12.2013 entré en vigueur le 01.01.2014
-10 Modifié par le règlement du 26.11.2014 entré en vigueur le 01.01.2015
-11 Modifié par le règlement du 16.12.2015 entré en vigueur le 01.01.2016
-12 Modifié par le règlement du 14.12.2016 entré en vigueur le 01.01.2017
-13 Modifié par le règlement du 06.12.2017 entré en vigueur le 01.01.2018
-14 Modifié par le règlement du 28.11.2018 entré en vigueur le 01.01.2019
-15 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
-17 Modifié par le règlement du 02.12.2020 entré en vigueur le 01.01.2021
-18 Modifié par le règlement du 08.12.2021 entré en vigueur le 01.01.2022
-19 Modifié par le règlement du 07.12.2022 entré en vigueur le 01.01.2023
-20 Modifié par le règlement du 15.11.2023 entré en vigueur le 01.01.2024
-1
-2
-
-6
 
 12 Pour le calcul des tranches 2014, l'indexation se rapportant à la période fiscale2014 est de 2% pour
 
@@ -512,6 +554,11 @@ l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physi
 
 sur la fortune des personnes physiques.
 
+7
+
+23 Pour le calcul des tranches 2025, l'indexation se rapportant à la période fiscale 2025 est de 1% pour
+
+l'impôt sur le revenu et de 1% pour l'impôt sur la fortune des personnes physiques.
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 
 Art. 11
@@ -528,12 +575,6 @@ Art. 13
 d'écritures de 50 à 1'000 francs peut être mis à la charge du requérant.
 
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-1
-
-Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
-
-7
 
 Art. 14
 1 La consignation des parties en cas d'aliénation d'un immeuble (art. 237, al. 1 LI [A] ) doit être opérée :
@@ -566,6 +607,13 @@ impôts directs cantonaux (LI [A] ), 62 de la loi du 27 février 1963 concernant
 transferts immobiliers et l'impôt sur les successions et donations (LMSD [B] ) et 39 de la loi
 du 5 décembre 1956 sur les impôts communaux (LIC [C] ) est applicable aux contributions afférentes à
 des périodes fiscales postérieures au 31 décembre 2000.
+
+1
+
+Modifié par le règlement du 22.03.2006 entré en vigueur le 01.01.2006
+
+8
+
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [B] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
 
@@ -587,8 +635,6 @@ Art. 17
 la décision attaquée.
 
 [A] Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-
-8
 
 Art. 18
 1 Le règlement du 28 janvier 2004 concernant la perception des contributions est abrogé.
