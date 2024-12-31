@@ -3,616 +3,413 @@ jurisdiction: "NE"
 number: "161.2"
 title: "Loi sur l'assistance judiciaire"
 lang: "fr"
-version: "2024-03-13"
-source: "https://www.lexfind.ch/tolv/238503/fr"
+version: "2025-01-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/161.2.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12541"
-format: "pdf"
+format: "portal-html"
 ---
 
-161.2
-28
-mai
-2019
+28 mai 2019
 
-Loi
-sur l’assistance judiciaire (LAJ)
+Loi sur l’assistance judiciaire (LAJ)
 
-État au
-13 mars 2024
+[^1]
 
-Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l’article 28, alinéa 3, de la Constitution de la République et Canton de
-Neuchâtel (Cst. NE), du 24 septembre 20001) ;
-vu les articles 117 à 123 du Code de procédure civile (CPC), du 18 décembre
-20082) ;
-vu les articles 132 à 138 du Code de procédure pénale (CPP), du 5 octobre
-20073) ;
+État au 1<sup>er</sup> janvier 2025
+
+*Le Grand Conseil de la République et Canton de Neuchâtel,*
+
+vu l’article 28, alinéa 3, de la Constitution de la République et Canton de Neuchâtel (Cst. NE), du 24 septembre 2000[^2] ;
+
+vu les articles 117 à 123 du Code de procédure civile (CPC), du 18 décembre 2008[^3] ;
+
+vu les articles 132 à 138 du Code de procédure pénale (CPP), du 5 octobre 2007[^4] ;
+
 sur la proposition de la commission législative, du 17 janvier 2019,
+
 décrète :
 
-CHAPITRE PREMIER
-Dispositions générales
-But
+# CHAPITRE PREMIER Dispositions générales
 
-Article premier 1L’assistance judiciaire a pour but de garantir l’accès à la
-justice aux personnes qui ne disposent pas des ressources nécessaires à cet
-effet.
-Elle comprend au besoin l’assistance d’un-e avocat-e.
+###### Article premier[^5] But
 
-2
-3
+<sup>1</sup> L’assistance judiciaire a pour but de garantir l’accès à la justice aux personnes qui ne disposent pas des ressources nécessaires à cet effet.
 
-Dans les cas visés par les articles 213 et 214 CPC, elle comprend aussi le
-recours à une médiatrice ou à un médiateur.
-Droit applicable
+<sup>2</sup> Elle comprend au besoin l’assistance d’un-e avocat-e.
 
-Art. 2 1L’assistance judiciaire en matière civile et l’assistance judiciaire en
-matière pénale sont régies par le droit fédéral (art. 117 à 123 CPC et art. 132 à
-138 CPP).
-Pour l’assistance judiciaire en matière administrative, les dispositions
-concernant l’assistance en matière civile (art. 117 à 123 CPC) sont applicables
-par analogie.
-2
+<sup>3</sup> Dans les cas visés par les articles 213 et 214 CPC, elle comprend aussi le recours à une médiatrice ou à un médiateur inscrit au tableau selon l’article 20a, si le tribunal recommande le recours à la médiation ou donne son accord à une médiation demandée par les parties.
 
-Conditions
-générales
-a) indigence
+###### Art. 2 Droit applicable
 
-Art. 3 1L’assistance judiciaire est accordée au justiciable qui ne peut pas
-assumer les frais liés à la défense de ses droits sans porter atteinte au minimum
-nécessaire à son entretien et celui de sa famille.
-2
+<sup>1</sup> L’assistance judiciaire en matière civile et l’assistance judiciaire en matière pénale sont régies par le droit fédéral (art. 117 à 123 CPC et art. 132 à 138 CPP).
 
-Elle est subsidiaire aux obligations du droit civil.
+<sup>2</sup> Pour l’assistance judiciaire en matière administrative, les dispositions concernant l’assistance en matière civile (art. 117 à 123 CPC) sont applicables par analogie.
 
-b) chances de
-succès
+###### Art. 3 Conditions générales – a) indigence
 
-FO 2019 No 24
-1) RSN 101
-2) RS 272
-3) RS 312.0
+<sup>1</sup> L’assistance judiciaire est accordée au justiciable qui ne peut pas assumer les frais liés à la défense de ses droits sans porter atteinte au minimum nécessaire à son entretien et celui de sa famille.
 
-1
+<sup>2</sup> Elle est subsidiaire aux obligations du droit civil.
 
-161.2
-Art. 44) 1L’octroi de l’assistance-judiciaire est subordonné à la condition que la
-cause n’apparaisse pas dépourvue de toute chance de succès dans les cas
-suivants :
-a) en matière civile ;
-b) en matière administrative ;
-c) en matière pénale, dans les cas prévus par le CPP.
-2
+###### Art. 4[^6] b) chances de succès
 
-Abrogé.
+<sup>1</sup> L’octroi de l’assistance-judiciaire est subordonné à la condition que la cause n’apparaisse pas dépourvue de toute chance de succès dans les cas suivants :
 
-Étendue
+- a) en matière civile ;
+- b) en matière administrative ;
+- c) en matière pénale, dans les cas prévus par le CPP.
 
-Art. 55)
+<sup>2</sup> *Abrogé*.
 
-L’assistance judiciaire comprend :
+###### Art. 5[^7] étendue
 
-1
+<sup>1</sup> L’assistance judiciaire comprend :
 
-a) l’exonération d’avances et de sûretés ;
-b) l’exonération des frais judiciaires, lorsque le droit fédéral le prévoit ;
-c) la commission d’office d’un conseil juridique lorsque la défense des droits de
-la personne requérante l’exige, en particulier lorsque la partie adverse est
-assistée d’un-e avocat-e ; l’assistance d’un conseil juridique peut déjà être
-accordée pour la préparation du procès. En matière pénale, les articles 132
-et 136 CPP sont réservés.
-L’assistance judiciaire peut être accordée totalement ou partiellement.
+- a) l’exonération d’avances et de sûretés ;
+- b) l’exonération des frais judiciaires, lorsque le droit fédéral le prévoit ;
+- c) la commission d’office d’un conseil juridique lorsque la défense des droits de la personne requérante l’exige, en particulier lorsque la partie adverse est assistée d’un-e avocat-e ; l’assistance d’un conseil juridique peut déjà être accordée pour la préparation du procès. En matière pénale, les articles 132 et 136 CPP sont réservés.
+- d) le recours à une médiatrice ou à un médiateur, dans les cas énoncés à l’article premier, alinéa 3.
 
-2
-3
+<sup>2</sup> L’assistance judiciaire peut être accordée totalement ou partiellement.
 
-Elle ne dispense pas du versement des dépens à la partie adverse.
+<sup>3</sup> Elle ne dispense pas du versement des dépens à la partie adverse.
 
-Autorité
-compétente
+###### Art. 6[^8] Autorité compétente
 
-Art. 6 1Les décisions concernant l’octroi, le refus ou le retrait de l’assistance
-judiciaire, de même que la désignation d’un-e avocat-e, sa révocation et son
-remplacement sont du ressort de l’autorité saisie de la cause, ou que la
-personne requérante se propose de saisir.
-Lorsqu’il s’agit d’une autorité collégiale, la décision appartient à sa présidente
-ou à son président, à la juge ou au juge chargé de l’administration des preuves.
-2
+<sup>1</sup> Les décisions concernant l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que la désignation d’un-e avocat-e, d’une médiatrice ou d’un médiateur, sa révocation et son remplacement sont du ressort de l’autorité saisie de la cause, ou que la personne requérante se propose de saisir.
 
-3
+<sup>2</sup> Lorsqu’il s’agit d’une autorité collégiale, la décision appartient à sa présidente ou à son président, à la juge ou au juge chargé de l’administration des preuves.
 
-En matière pénale, ces décisions sont du ressort de la direction de la procédure
-compétente au stade considéré.
+<sup>3</sup> En matière pénale, ces décisions sont du ressort de la direction de la procédure compétente au stade considéré.
 
-CHAPITRE 2
-Procédure
-Requête
-a) en général
+# Chapitre 2 Procédure
 
-Art. 7 1La personne requérante fournit les renseignements et les documents
-nécessaires pour apprécier les mérites de sa cause et sa situation personnelle.
-2
+###### Art. 7 Requête – a) en général
 
-Elle utilise à cette fin la formule officielle établie par la Commission
-administrative des autorités judiciaires.
-3
+<sup>1</sup> La personne requérante fournit les renseignements et les documents nécessaires pour apprécier les mérites de sa cause et sa situation personnelle.
 
-Elle doit en outre justifier de sa situation financière.
+<sup>2</sup> Elle utilise à cette fin la formule officielle établie par la Commission administrative des autorités judiciaires.
 
-4
+<sup>3</sup> Elle doit en outre justifier de sa situation financière.
 
-À cet effet, elle délie au besoin tout établissement financier du secret bancaire
-et accepte la levée du secret de fonction dans les services de l’administration.
-b) avocat-e
-d’office
+<sup>4</sup> À cet effet, elle délie au besoin tout établissement financier du secret bancaire et accepte la levée du secret de fonction dans les services de l’administration.
 
-Art. 8 1La personne requérante indique, dans sa requête, si elle entend obtenir
-la désignation d’un-e avocat-e d’office.
-Elle précise, le cas échéant, l’avocat-e choisi-e.
+###### Art. 8 b) avocat-e d’office
 
-2
+<sup>1</sup> La personne requérante indique, dans sa requête, si elle entend obtenir la désignation d’un-e avocat-e d’office.
 
-Dans la règle, l’avocat-e choisi-e est désigné-e comme avocat-e.
+<sup>2</sup> Elle précise, le cas échéant, l’avocat-e choisi-e.
 
-3
+<sup>3</sup> Dans la règle, l’avocat-e choisi-e est désigné-e comme avocat-e.
 
-4)
-5)
+###### Art. 9 Détermination de l’autre partie
 
-2
+En matière civile et administrative, la requête peut être communiquée à l’autre partie pour lui permettre de se déterminer dans un délai de trente jours.
 
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
+###### Art. 10 Décision
 
-161.2
-Détermination de
-l’autre partie
+<sup>1</sup> L’autorité compétente se prononce sur la requête, le cas échéant après avoir procédé aux actes d’instruction nécessaires.
 
-Art. 9 En matière civile et administrative, la requête peut être communiquée à
-l’autre partie pour lui permettre de se déterminer dans un délai de trente jours.
+<sup>2</sup> Elle peut notamment exiger de la personne requérante ou de tiers toutes les informations et tous les documents qui doivent lui permettre de se prononcer en connaissance de cause.
 
-Décision
+<sup>3</sup> Si la personne requérante ne donne pas suite aux réquisitions dont elle fait l’objet, ou si les renseignements ou documents qu’elle fournit sont inexacts ou incomplets, sa requête est en principe rejetée.
 
-Art. 10 1L’autorité compétente se prononce sur la requête, le cas échéant
-après avoir procédé aux actes d’instruction nécessaires.
-2
+###### Art. 11 Frais de procédure
 
-Elle peut notamment exiger de la personne requérante ou de tiers toutes les
-informations et tous les documents qui doivent lui permettre de se prononcer en
-connaissance de cause.
-3
+<sup>1</sup> Il n’est pas perçu de frais pour la procédure d’assistance judiciaire, sauf en cas de comportement téméraire ou contraire à la bonne foi.
 
-Si la personne requérante ne donne pas suite aux réquisitions dont elle fait
-l’objet, ou si les renseignements ou documents qu’elle fournit sont inexacts ou
-incomplets, sa requête est en principe rejetée.
-Il n’est pas perçu de frais pour la procédure d’assistance judiciaire,
-sauf en cas de comportement téméraire ou contraire à la bonne foi.
+<sup>2</sup> Des frais peuvent être perçus dans la procédure de recours.
 
-Frais de procédure Art. 11
+###### Art. 12[^9] Durée de l’assistance judiciaire
 
-1
+<sup>1</sup> L’assistance judiciaire prend effet le jour où elle a été requise. L’autorité compétente peut exceptionnellement accorder l’assistance judiciaire avec effet rétroactif, sur requête motivée.
 
-2
+<sup>2</sup> L’assistance judiciaire doit faire l’objet d’une nouvelle requête pour la procédure de recours, l’alinéa 2<sup>bis</sup>étant réservé.
 
-Des frais peuvent être perçus dans la procédure de recours.
+<sup>2bis</sup> En matière pénale, le prévenu n’est pas tenu de déposer une nouvelle requête.
 
-Durée de
-l’assistance
-judiciaire
+<sup>3</sup> En cas d’urgence, l’autorité compétente peut accorder, sur demande, l’assistance judiciaire à titre provisoire, avant l’instruction de la requête.
 
-Art. 126) 1L’assistance judiciaire prend effet le jour où elle a été requise.
-L’autorité compétente peut exceptionnellement accorder l’assistance judiciaire
-avec effet rétroactif, sur requête motivée.
-L’assistance judiciaire doit faire l’objet d’une nouvelle requête pour la procédure
-de recours, l’alinéa 2bis étant réservé.
-2
+<sup>4</sup> Constitue notamment un tel cas d'urgence le fait pour la personne requérante de devoir accomplir un acte de procédure dans un délai péremptoire ou de devoir comparaître devant une autorité avant qu'ait été rendue la décision au sens de l'article 10.
 
-En matière pénale, le prévenu n’est pas tenu de déposer une nouvelle
-requête.
-2bis
+###### Art. 13 Informations subséquentes
 
-En cas d’urgence, l’autorité compétente peut accorder, sur demande,
-l’assistance judiciaire à titre provisoire, avant l’instruction de la requête.
-3
+<sup>1</sup> La personne bénéficiaire de l’assistance judiciaire est tenue de communiquer immédiatement à l’autorité compétente toute modification des faits sur lesquels repose la décision d’octroi de l’assistance judiciaire, ainsi que la survenance de tout autre fait relatif aux conditions d’octroi de l’assistance judiciaire.
 
-4
+<sup>2</sup> L’autorité compétente procède au besoin au réexamen des conditions d’octroi de l’assistance judiciaire.
 
-Constitue notamment un tel cas d'urgence le fait pour la personne requérante
-de devoir accomplir un acte de procédure dans un délai péremptoire ou de
-devoir comparaître devant une autorité avant qu'ait été rendue la décision au
-sens de l'article 10.
-Informations
-subséquentes
+###### Art. 14 Retrait de l’assistance judiciaire
 
-Art. 13 1La personne bénéficiaire de l’assistance judiciaire est tenue de
-communiquer immédiatement à l’autorité compétente toute modification des
-faits sur lesquels repose la décision d’octroi de l’assistance judiciaire, ainsi que
-la survenance de tout autre fait relatif aux conditions d’octroi de l’assistance
-judiciaire.
-L’autorité compétente procède au besoin au réexamen des conditions d’octroi
-de l’assistance judiciaire.
-2
+<sup>1</sup> L’autorité compétente retire l’assistance judiciaire lorsque les conditions de son octroi ne sont plus réalisées, ou s’il s’avère qu’elles ne l’ont jamais été.
 
-Retrait de
-l’assistance
-judiciaire
+<sup>2</sup> Sauf urgence, elle entend préalablement la personne bénéficiaire et l’avocat-e. En cas de retrait, les honoraires de l’avocat-e sont garantis, sauf s’il ou elle savait ou aurait dû savoir que les conditions n’étaient pas remplies.
 
-Art. 14 1L’autorité compétente retire l’assistance judiciaire lorsque les
-conditions de son octroi ne sont plus réalisées, ou s’il s’avère qu’elles ne l’ont
-jamais été.
-Sauf urgence, elle entend préalablement la personne bénéficiaire et l’avocat-e.
-En cas de retrait, les honoraires de l’avocat-e sont garantis, sauf s’il ou elle
-savait ou aurait dû savoir que les conditions n’étaient pas remplies.
-2
+###### Art. 15[^10] Communication des décisions
 
-6)
+Les décisions d’octroi, de réexamen et de retrait de l’assistance judiciaire sont communiquées d’office au service désigné par le Conseil d’État (ci-après : le service).
 
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
+# Chapitre 3 Avocat-e, médiatrice et médiateur[^11]
 
-3
+## Section 1 : Avocat-e[^12]
 
-161.2
-Communication
-des décisions
+###### Art. 16 Conditions générales
 
-Art. 157) Les décisions d’octroi, de réexamen et de retrait de l’assistance
-judiciaire sont communiquées d’office au service désigné par le Conseil d’État
-(ci-après : le service).
+<sup>1</sup> Un-e avocat-e est désigné-e à la personne bénéficiaire de l’assistance judiciaire :
 
-CHAPITRE 3
-Avocat-e
-Section 1 : Désignation
-Conditions
-générales
+- a) aux conditions fixées à l’article 118, alinéa 1, lettre *c*, CPC en matière civile et administrative ;
+- b) aux conditions fixées aux articles 132 et 136 CPP en matière pénale.
 
-Art. 16 1Un-e avocat-e est désigné-e à la personne bénéficiaire de l’assistance
-judiciaire :
-a) aux conditions fixées à l’article 118, alinéa 1, lettre c, CPC en matière civile
-et administrative ;
-b) aux conditions fixées aux articles 132 et 136 CPP en matière pénale.
-La personne bénéficiaire de l’assistance judiciaire peut proposer l’avocat-e de
-son choix.
-2
+<sup>2</sup> La personne bénéficiaire de l’assistance judiciaire peut proposer l’avocat-e de son choix.
 
-Monopole
+###### Art. 17 Monopole
 
-Art. 17 1L’avocat-e est choisi-e parmi les avocat-e-s inscrit-e-s au rôle officiel
-du barreau, qui sont en principe tenu-e-s d’accepter un tel mandat.
-2
+<sup>1</sup> L’avocat-e est choisi-e parmi les avocat-e-s inscrit-e-s au rôle officiel du barreau, qui sont en principe tenu-e-s d’accepter un tel mandat.
 
-En matière de contrat de bail et de contrat de travail, lorsque la représentation
-par des mandataires professionnellement qualifié-e-s est admise au sens de
-l'article 68 CPC, ils ou elles peuvent être désigné-e-s comme conseil juridique.
-Sur la proposition de la personne bénéficiaire de l’assistance judiciaire, et avec
-l’accord de l’avocat-e intéressé-e, l’autorité compétente peut désigner un-e
-avocat-e inscrit-e au registre des avocat-e-s d’un autre canton, pour autant que
-des circonstances particulières le justifient.
-3
+<sup>2</sup> En matière de contrat de bail et de contrat de travail, lorsque la représentation par des mandataires professionnellement qualifié-e-s est admise au sens de l'article 68 CPC, ils ou elles peuvent être désigné-e-s comme conseil juridique.
 
-Remplacement de Art. 18 Si la relation de confiance entre la personne bénéficiaire de l’assistance
-l’avocat-e désigné- judiciaire et l’avocat-e est gravement perturbée ou si une représentation efficace
-e
+<sup>3</sup> Sur la proposition de la personne bénéficiaire de l’assistance judiciaire, et avec l’accord de l’avocat-e intéressé-e, l’autorité compétente peut désigner un-e avocat-e inscrit-e au registre des avocat-e-s d’un autre canton, pour autant que des circonstances particulières le justifient.
 
-n’est plus assurée pour d’autres raisons, l’autorité compétente peut confier le
-mandat à un-e autre avocat-e.
+###### Art. 18 Remplacement de l’avocat-e désigné-e
 
-Section 2 : Exécution du mandat
-En général
+Si la relation de confiance entre la personne bénéficiaire de l’assistance judiciaire et l’avocat-e est gravement perturbée ou si une représentation efficace n’est plus assurée pour d’autres raisons, l’autorité compétente peut confier le mandat à un-e autre avocat-e.
 
-Art. 19
+## Section 2[^13]
 
-L’avocat-e exerce son mandat avec soin et diligence.
+###### Art. 19[^14] Exécution du mandat
 
-1
+<sup>1</sup> L’avocat-e exerce son mandat avec soin et diligence.
 
-2
+<sup>2</sup> Son activité se limite à ce qui est nécessaire à la défense des intérêts qui lui sont confiés, en tenant compte de la nature, de l’importance et de la difficulté de la cause, ainsi que de la responsabilité qu’il ou elle est appelé-e à assumer.
 
-Son activité se limite à ce qui est nécessaire à la défense des intérêts qui lui
-sont confiés, en tenant compte de la nature, de l’importance et de la difficulté de
-la cause, ainsi que de la responsabilité qu’il ou elle est appelé-e à assumer.
-Responsabilité
+###### Art. 20 Responsabilité
 
-Art. 20 1L’avocat-e est responsable de tout dommage qu’il ou elle cause dans
-l’exercice de son mandat d’assistance judiciaire, intentionnellement ou par
-négligence.
-2
+<sup>1</sup> L’avocat-e est responsable de tout dommage qu’il ou elle cause dans l’exercice de son mandat d’assistance judiciaire, intentionnellement ou par négligence.
 
-Sa responsabilité est soumise aux dispositions du Code des obligations.
+<sup>2</sup> Sa responsabilité est soumise aux dispositions du Code des obligations.
 
-L’État ne répond pas des conséquences civiles des fautes commises par
-l’avocat-e.
-3
+<sup>3</sup> L’État ne répond pas des conséquences civiles des fautes commises par l’avocat-e.
 
-7)
+## Section 2 : Médiatrice et médiateur[^15]
 
-4
+###### Art. 20a[^16] Désignation et modalités
 
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
+<sup>1</sup> Les parties choisissent la médiatrice ou le médiateur parmi les noms inscrits au tableau prévu par la loi sur la médiation civile et pénale (LMCP), du 24 mai 2023[^17].
 
-161.2
-Section 3 : Indemnisation
-Principes
+<sup>2</sup> Sauf exception dûment motivée, il ne peut y avoir de changement de médiatrice ou médiateur en cours de médiation.
 
-Art. 218) 1L’avocat-e ne peut facturer à la personne bénéficiaire de l’assistance
-judiciaire ni provisions ni honoraires.
-Il ou elle est indemnisé-e par l’État en fonction de son activité.
+<sup>3</sup> Lorsqu’elle désigne la médiatrice ou le médiateur choisi par les parties, l’autorité en charge de la procédure fixe le nombre maximal d’heures de médiation qui seront prises en charge dans le cadre de l’assistance judiciaire. Ce nombre, qui ne peut dans un premier temps excéder 8 heures, peut être augmenté en cours de médiation par décision de l’autorité en charge de la procédure, sur demande motivée de la médiatrice ou du médiateur et avec l’accord des parties. Cette limite n’est pas applicable aux cas prévus à l’article 218, alinéa 2, CPC.
 
-2
+<sup>4</sup> Une co-médiation peut exceptionnellement être mise en place.
 
-Tarif horaire
+## Section 3 : Indemnisation
 
-Art. 22 1L’indemnité due à l’avocat-e est calculée selon le tarif horaire suivant,
-TVA non comprise :
-a) avocat-e : 180 francs
-b) mandataire professionnellement qualifié-e : 140 francs
-c) avocat-e stagiaire et médiateur-trice : 110 francs
-2
+###### Art. 21[^18] Principes
 
-Seules les heures nécessaires sont retenues. Elles sont appréciées en fonction
-des critères mentionnés à l’article 19, alinéa 2.
-Frais de
-déplacement
+<sup>1</sup> L’avocat-e ne peut facturer à la personne bénéficiaire de l’assistance judiciaire ni provisions ni honoraires.
 
-Art. 23 1Les déplacements de l’avocat-e sont indemnisés au tarif forfaitaire de
-3 francs par kilomètre, TVA non comprise, incluant le temps et les frais. Pour les
-avocats-stagiaires, ce tarif forfaitaire se monte à 2 francs par kilomètre.
-2
+<sup>2</sup> Il ou elle est indemnisé-e par l’État en fonction de son activité.
 
-Les déplacements hors canton sont indemnisés au tarif des transports publics,
-en première classe.
-Autres frais
+###### Art. 22[^19] Tarif horaire
 
-Art. 24 Les frais de ports, de copies et de téléphone sont calculés selon les
-frais effectifs ou forfaitairement à raison de 5% du montant de l’indemnité, à
-l’exception des frais de déplacement.
+<sup>1</sup> L’indemnité due est calculée selon le tarif horaire suivant, TVA non comprise :
 
-Mémoire
-d’indemnisation
+- a) avocat-e : 180 francs ;
+- b) mandataire professionnellement qualifié-e et médiatrice ou médiateur : 140 francs ;
+- c) avocat-e stagiaire : 110 francs.
 
-Art. 25 À la fin de la procédure, l’avocat-e remet à l’autorité compétente le
-décompte des frais et honoraires donnant lieu à indemnisation, avec indication
-du temps consacré. À défaut, il est statué d’office.
+<sup>2</sup> Seules les heures nécessaires sont retenues. Elles sont appréciées en fonction des critères mentionnés à l’article 19, alinéa 2.
 
-Détermination du
-bénéficiaire de
-l’assistance
-judiciaire
+<sup>3</sup> Pour les médiatrices et les médiateurs, le nombre d’heures retenu ne peut en principe pas dépasser celui autorisé par l’autorité compétente selon l’article 20a, alinéa 3.
 
-Art. 26 Le mémoire d’indemnisation est communiqué à la personne
-bénéficiaire de l’assistance judiciaire pour lui permettre de se déterminer.
+###### Art. 23 Frais de déplacement
 
-Prescription
+<sup>1</sup> Les déplacements de l’avocat-e sont indemnisés au tarif forfaitaire de 3 francs par kilomètre, TVA non comprise, incluant le temps et les frais. Pour les avocats-stagiaires, ce tarif forfaitaire se monte à 2 francs par kilomètre.
 
-Art. 27 La créance de l’avocat-e envers l’État se prescrit par cinq ans à
-compter de la fin du procès.
+<sup>2</sup> Les déplacements hors canton sont indemnisés au tarif des transports publics, en première classe.
 
-Acomptes
+###### Art. 24 Autres frais
 
-Art. 28 1L’avocat-e peut demander au pouvoir judiciaire, au moins une fois par
-an, le versement d’un acompte en justifiant son activité.
-Il doit le faire, au moins une fois par an, si l’indemnité prévisible est supérieure
-à 25'000 francs.
-2
+Les frais de ports, de copies et de téléphone sont calculés selon les frais effectifs ou forfaitairement à raison de 5% du montant de l’indemnité, à l’exception des frais de déplacement.
 
-CHAPITRE 4
-Sort des frais et des dépens
-Principe
+###### Art. 25[^20] Mémoire d’indemnisation
 
-Art. 299) 1L’autorité judiciaire ou administrative qui statue sur la cause fixe les
-frais judiciaires et les dépens et les répartit conformément au droit de procédure
-applicable en la matière.
+À la fin de la procédure, l’avocat-e, la médiatrice ou le médiateur remet à l’autorité compétente le décompte des frais et honoraires donnant lieu à indemnisation, avec indication du temps consacré. À défaut, il est statué d’office.
 
-8)
-9)
+###### Art. 25a[^21] Mémoire de médiation
 
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
+<sup>1</sup> Si les parties ne conviennent pas d’une répartition à parts égales des honoraires et frais de médiation, et que seule l’une d’elles bénéficie de l’assistance judiciaire, la part prise en charge par l’État ne peut excéder sa quote-part calculée sur une base égalitaire. À cet effet, la médiatrice ou le médiateur précise sur son décompte la répartition convenue par les parties.
 
-5
+<sup>2</sup> Seule la part afférente à la partie ou aux parties bénéficiaires de l’assistance judiciaire fait l’objet du mémoire remis à l’autorité compétente. Cette dernière précise dans sa décision le montant que chaque partie devra rembourser, en tenant compte de l’article 15, alinéa 1 LMCP, dans les affaires concernant le droit des enfants.
 
-161.2
-2
+<sup>3</sup> La part de la partie non bénéficiaire de l’assistance judiciaire lui est donc facturée directement par la médiatrice ou le médiateur.
 
-Elle communique au service le dispositif de son jugement ou de sa décision et
-lui indique le montant total de l’indemnité octroyée et les montants des acomptes
-déjà versés.
-En cas de perte du Art. 30 1La personne bénéficiaire de l’assistance judiciaire verse elle-même les
-procès
-dépens à la partie adverse.
+###### Art. 26 Détermination du bénéficiaire de l’assistance judiciaire
 
-Les frais judiciaires sont à la charge du canton, sous réserve de l’article 32.
+Le mémoire d’indemnisation est communiqué à la personne bénéficiaire de l’assistance judiciaire pour lui permettre de se déterminer.
 
-2
+###### Art. 27[^22] Prescription
 
-En cas de gain du
-procès
+La créance de l’avocat-e, de la médiatrice ou du médiateur envers l’État se prescrit par cinq ans à compter de la fin du procès.
 
-Art. 31 1Lorsqu’elle est condamnée à supporter les frais judiciaires, la partie
-adverse paie à l’État ceux que ce dernier a avancés à la personne bénéficiaire.
-Les dépens alloués à la personne bénéficiaire de l’assistance judiciaire sont
-versés à l’avocat-e par l’État.
-2
+| Acomptes |
+|---|
 
-CHAPITRE 5
-Remboursement des prestations de l’État
-Principe
+###### Art. 28
 
-Art. 3210) 1Sous réserve de l’article 138, alinéa 1bis, CPP, la personne
-bénéficiaire de l’assistance judiciaire est tenue de rembourser les frais
-occasionnés par l’assistance judiciaire à l’État aussitôt que ses moyens
-financiers le lui permettent.
-La créance de l’État se prescrit par dix ans à compter de la fin du procès.
+<sup>1</sup> L’avocat-e peut demander au pouvoir judiciaire, au moins une fois par an, le versement d’un acompte en justifiant son activité.
 
-2
+<sup>2</sup> Il doit le faire, au moins une fois par an, si l’indemnité prévisible est supérieure à 25'000 francs.
 
-Remboursement
-anticipé
+# Chapitre 4 Sort des frais et des dépens
 
-Art. 3311) 1Dès l’octroi de l’assistance judiciaire, le service peut exiger de la
-personne bénéficiaire le versement d’acomptes à valoir sur les prestations de
-l’État.
-Il tient compte notamment des charges prises en considération pour l’octroi de
-l’assistance judiciaire, ainsi que de la situation personnelle et familiale de la
-personne bénéficiaire.
-2
+###### Art. 29[^23] Principe
 
-Cession de
-créance
+<sup>1</sup> L’autorité judiciaire ou administrative qui statue sur la cause fixe les frais judiciaires et les dépens et les répartit conformément au droit de procédure applicable en la matière.
 
-Art. 34 1L’État peut se faire céder, à concurrence des frais occasionnés par
-l’assistance judiciaire, tout ou partie de la créance éventuelle résultant du procès
-pour la personne bénéficiaire de l’assistance judiciaire.
-La cession n’est valable que si elle a été constatée par écrit. Le formulaire de
-requête comporte une mention à cette fin.
-2
+<sup>2</sup> Elle communique au service le dispositif de son jugement ou de sa décision et lui indique le montant total de l’indemnité octroyée et les montants des acomptes déjà versés.
 
-Procédure de
-remboursement
+###### Art. 30 En cas de perte du procès
 
-Art. 3512) 1À la fin de l’instance, le service examine si la personne bénéficiaire
-de l’assistance judiciaire est en mesure de rembourser les frais judiciaires pris
-en charge par l’État et l’indemnisation versée à l’avocat-e.
-À cette fin, le service peut s’adresser aux entités suivantes :
+<sup>1</sup> La personne bénéficiaire de l’assistance judiciaire verse elle-même les dépens à la partie adverse.
 
-2
+<sup>2</sup> Les frais judiciaires sont à la charge du canton, sous réserve de l’article 32.
 
-a) l’autorité fiscale afin de connaître les revenus déclarés ;
-b) l’office des poursuites afin de connaître le montant des dettes et des
-éventuelles saisies en cours ;
-c) la caisse cantonale de compensation, l’office AI et le service cantonal de
-l’action sociale pour savoir si des prestations sont accordées.
-10)
+###### Art. 31 En cas de gain du procès
 
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
-12) Teneur selon L du 23 janvier 2024 (FO 2024 N o 6) avec effet au 13 mars 2024
-11)
+<sup>1</sup> Lorsqu’elle est condamnée à supporter les frais judiciaires, la partie adverse paie à l’État ceux que ce dernier a avancés à la personne bénéficiaire.
 
-6
+<sup>2</sup> Les dépens alloués à la personne bénéficiaire de l’assistance judiciaire sont versés à l’avocat-e par l’État.
 
-161.2
-L’article 33, alinéa 2, est applicable.
+# Chapitre 5 Remboursement des prestations de l’État
 
-3
-4
+###### Art. 32[^24] Principe
 
-Le formulaire de requête comporte une mention à cet effet.
+<sup>1</sup> La personne bénéficiaire de l’assistance judiciaire est tenue de rembourser les frais occasionnés par l’assistance judiciaire à l’État aussitôt que ses moyens financiers le lui permettent. L’article 15, alinéa 1 LMCP est réservé.
 
-Convention
+<sup>2</sup> La créance de l’État se prescrit par dix ans à compter de la fin du procès.
 
-Art. 3613) 1Lorsque la personne bénéficiaire de l’assistance judiciaire dispose
-des moyens nécessaires, le service convient avec elle du remboursement et en
-fixe les modalités.
-2
+###### Art. 33[^25] Remboursement anticipé
 
-À défaut de convention, ou en cas de non-respect de celle-ci, le service rend
-une décision fixant les modalités du remboursement.
-Exécution forcée
+<sup>1</sup> Dès l’octroi de l’assistance judiciaire, le service peut exiger de la personne bénéficiaire le versement d’acomptes à valoir sur les prestations de l’État.
 
-Art. 3714) Au besoin, l’État recouvre les frais occasionnés par l’assistance
-judiciaire par la voie de l’exécution forcée.
+<sup>2</sup> Il tient compte notamment des charges prises en considération pour l’octroi de l’assistance judiciaire, ainsi que de la situation personnelle et familiale de la personne bénéficiaire.
 
-CHAPITRE 6
-Voies de droit
-En matière civile
+###### Art. 34 Cession de créance
 
-Art. 38 Les décisions de l’autorité compétente de première instance
-concernant l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que
-la désignation d’un-e avocat-e, sa révocation, son remplacement et son
-indemnisation, peuvent faire l’objet d’un recours auprès de la Cour civile du
-Tribunal cantonal.
+<sup>1</sup> L’État peut se faire céder, à concurrence des frais occasionnés par l’assistance judiciaire, tout ou partie de la créance éventuelle résultant du procès pour la personne bénéficiaire de l’assistance judiciaire.
 
-En matière pénale
+<sup>2</sup> La cession n’est valable que si elle a été constatée par écrit. Le formulaire de requête comporte une mention à cette fin.
 
-Art. 3915) Les décisions de l’autorité compétente de première instance
-concernant l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que
-la désignation d’un-e avocat-e, sa révocation, son remplacement et son
-indemnisation peuvent être contestées auprès du Tribunal cantonal en
-application du CPP.
+###### Art. 35[^26] Procédure de remboursement
 
-En matière
-administrative
+<sup>1</sup> À la fin de l’instance, le département examine si la personne bénéficiaire de l’assistance judiciaire est en mesure de rembourser les frais pris en charge par l’État.
 
-Art. 4016) Les décisions de l’autorité compétente de première instance
-concernant l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que
-la désignation d’un-e avocat-e, sa révocation, son remplacement et son
-indemnisation peuvent faire l’objet d’un recours auprès de la Cour de droit public
-du Tribunal cantonal.
+<sup>2</sup> À cette fin, le service peut s’adresser aux entités suivantes :
 
-En matière de
-remboursement
+- a) l’autorité fiscale afin de connaître les revenus déclarés ;
+- b) l’office des poursuites afin de connaître le montant des dettes et des éventuelles saisies en cours ;
+- c) la caisse cantonale de compensation, l’office AI et le service cantonal de l’action sociale pour savoir si des prestations sont accordées.
 
-Art. 40a17) Les décisions du service concernant le remboursement peuvent faire
-l’objet d’un recours auprès du département, puis du Tribunal cantonal.
+<sup>3</sup> L’article 33, alinéa 2, est applicable.
 
-CHAPITRE 7
-Dispositions pénales
-Sanctions
+<sup>4</sup> Le formulaire de requête comporte une mention à cet effet.
 
-Art. 41 1Celle ou celui qui, intentionnellement, aura fait, oralement ou par écrit,
-une déclaration inexacte ou incomplète en vue d’obtenir ou de maintenir
-l’assistance judiciaire, ou de faire obtenir à un tiers l’assistance judiciaire, sera
-puni-e d’une amende.
+###### Art. 36[^27] Convention
 
-13)
+<sup>1</sup> Lorsque la personne bénéficiaire de l’assistance judiciaire dispose des moyens nécessaires, le service convient avec elle du remboursement et en fixe les modalités.
 
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
-Teneur selon L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
-15) Teneur selon L du 23 janvier 2024 (FO 2024 N o 6) avec effet au 13 mars 2024
-16) Teneur selon L du 23 janvier 2024 (FO 2024 N o 6) avec effet au 13 mars 2024
-17) Introduit par L du 23 janvier 2024 (FO 2024 No 6) avec effet au 13 mars 2024
-14)
+<sup>2</sup> À défaut de convention, ou en cas de non-respect de celle-ci, le service rend une décision fixant les modalités du remboursement.
 
-7
+###### Art. 37[^28] Exécution forcée
 
-161.2
-2
+Au besoin, l’État recouvre les frais occasionnés par l’assistance judiciaire par la voie de l’exécution forcée.
 
-La personne bénéficiaire qui, intentionnellement aura omis de communiquer
-une modification des faits sur lesquels repose la décision d’octroi de l’assistance
-judiciaire, ou la survenance de tout autre fait relatif aux conditions d’octroi de
-l’assistance judiciaire, sera punie d’une amende.
+# Chapitre 6 Voies de droit
 
-CHAPITRE 8
-Dispositions finales
-Abrogation du droit Art. 42
-en vigueur
+###### Art. 38[^29] En matière civile
+
+Les décisions de l’autorité compétente de première instance concernant l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que la désignation d’un-e avocat-e, d’une médiatrice ou d’un médiateur, sa révocation, son remplacement et son indemnisation, ou la fixation du nombre maximal d’heures de médiation prises en charge, peuvent faire l’objet d’un recours auprès de la Cour civile du Tribunal cantonal.
+
+###### Art. 39[^30] En matière pénale
+
+Les décisions de l’autorité compétente de première instance concernant l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que la désignation d’un-e avocat-e, sa révocation, son remplacement et son indemnisation peuvent être contestées auprès du Tribunal cantonal en application du CPP.
+
+###### Art. 40[^31] En matière administrative
+
+Les décisions de l’autorité compétente de première instance concernant l’octroi, le refus ou le retrait de l’assistance judiciaire, de même que la désignation d’un-e avocat-e, sa révocation, son remplacement et son indemnisation peuvent faire l’objet d’un recours auprès de la Cour de droit public du Tribunal cantonal.
+
+###### Art. 40a[^32] En matière de remboursement
+
+Les décisions du service concernant le remboursement peuvent faire l’objet d’un recours auprès du département, puis du Tribunal cantonal.
+
+# Chapitre 7 Dispositions pénales
+
+###### Art. 41 Sanctions
+
+<sup>1</sup> Celle ou celui qui, intentionnellement, aura fait, oralement ou par écrit, une déclaration inexacte ou incomplète en vue d’obtenir ou de maintenir l’assistance judiciaire, ou de faire obtenir à un tiers l’assistance judiciaire, sera puni-e d’une amende.
+
+<sup>2</sup> La personne bénéficiaire qui, intentionnellement aura omis de communiquer une modification des faits sur lesquels repose la décision d’octroi de l’assistance judiciaire, ou la survenance de tout autre fait relatif aux conditions d’octroi de l’assistance judiciaire, sera punie d’une amende.
+
+# Chapitre 8 Dispositions finales
+
+###### Art. 42 Abrogation du droit en vigueur
 
 Les dispositions suivantes sont abrogées :
 
-a) les articles 60a à 60i de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 1979 ;
-b) les articles 55 à 57 du décret fixant le tarif des frais, des émoluments de
-chancellerie et des dépens en matière civile, pénale et administrative
-(TFrais), du 6 novembre 201218) ;
-c) les articles 12 à 23 de la loi d’introduction du Code de procédure civile (LICPC), du 27 janvier 201019) ;
-d) les articles 15 à 24 de la loi d’introduction du Code de procédure pénale (LICPP), du 27 janvier 201020).
-Référendum
-facultatif
+*a)* les articles 60a à 60i de la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979 ;
 
-Art. 43 La présente loi est soumise au référendum facultatif.
+*b)* les articles 55 à 57 du décret fixant le tarif des frais, des émoluments de chancellerie et des dépens en matière civile, pénale et administrative (TFrais), du 6 novembre 2012[^33] ;
 
-Entrée en vigueur
-et promulgation
+*c)* les articles 12 à 23 de la loi d’introduction du Code de procédure civile (LI-CPC), du 27 janvier 2010[^34] ;
 
-Art. 44
+*d)* les articles 15 à 24 de la loi d’introduction du Code de procédure pénale (LI-CPP), du 27 janvier 2010[^35].
 
-Le Conseil d’État fixe la date de l’entrée en vigueur de la présente loi.
+###### Art. 43 Référendum facultatif
 
-1
+La présente loi est soumise au référendum facultatif.
 
-2
+###### Art. 44 Entrée en vigueur et promulgation
 
-Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+<sup>1</sup> Le Conseil d’État fixe la date de l’entrée en vigueur de la présente loi.
+
+<sup>2</sup> Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'État le 8 juillet 2019.
-L’entrée en vigueur est fixée avec effet au 1er juillet 2019.
 
-18)
+L’entrée en vigueur est fixée avec effet au 1<sup>er</sup> juillet 2019.
 
-RSN 164.1
-RSN 251.1
-20) RSN 322.0
-19)
-
-8
+[^1]: FO 2019 No 24
+[^2]: RSN 101
+[^3]: RS 272
+[^4]: RS 312.0
+[^5]: Teneur selon L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^6]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^7]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024 et L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^8]: Teneur selon L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^9]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^10]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^11]: Teneur selon L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^12]: Teneur selon L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^13]: Abrogé par L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^14]: Teneur selon L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^15]: Introduit par L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^16]: Introduit par L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^17]: RSN 161.3
+[^18]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^19]: Teneur selon L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^20]: Teneur selon L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^21]: Introduit par L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^22]: Teneur selon L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^23]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^24]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024 et L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^25]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^26]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024 et L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^27]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^28]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^29]: Teneur selon L du 24 mai 2023 (RSN 161.3 ; FO 2023 N° 23) avec effet au 1<sup>er</sup> janvier 2025
+[^30]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^31]: Teneur selon L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^32]: Introduit par L du 23 janvier 2024 (FO 2024 N<sup>o</sup> 6) avec effet au 13 mars 2024
+[^33]: RSN 164.1
+[^34]: RSN 251.1
+[^35]: RSN 322.0
