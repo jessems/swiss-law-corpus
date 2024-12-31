@@ -1,297 +1,143 @@
 ---
 jurisdiction: "TI"
 number: "640.320"
-title: "Decreto esecutivo concernente la riscossione e i tassi d’interesse delle imposte cantonali valevole per il 2023"
+title: "Decreto esecutivo concernente la riscossione e i tassi d’interesse delle imposte cantonali valevole per il 2025"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223622/it"
+version: "2025-01-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/839"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22377"
-format: "pdf"
+format: "portal-html"
 ---
 
-640.320
 Decreto esecutivo
-concernente la riscossione e i tassi d’interesse delle imposte cantonali
-valevole per il 2023
-del 7 dicembre 2022 (stato 1° gennaio 2023)
+
+concernente la riscossione e i tassi d’interesse delle imposte cantonali valevole per il 2025
+
+del 6 novembre 2024 (stato 1° gennaio 2025)
+
 IL CONSIGLIO DI STATO
+
 DELLA REPUBBLICA E CANTONE TICINO
+
 visto l’articolo 322 della legge tributaria del 21 giugno 1994 (LT),
+
 decreta:
-Rate e scadenze dell'imposta ordinaria (art. 240 LT)
-1La riscossione dell’imposta ordinaria diretta dovuta per l’anno fiscale 2023 ha luogo in
-Art. 1
-quattro rate; tre rate vengono prelevate a titolo di acconto calcolate sulla base dell’importo
-presumibilmente dovuto o in base all’ultima tassazione; la quarta rata è a conguaglio.
-2Le richieste di pagamento considerano gli accrediti a favore del contribuente.
-3I termini di scadenza delle singole rate dell’imposta ordinaria diretta sono fissati come segue:
-per la I
-rata di acconto
-il 1° maggio 2023
-per la II
-rata di acconto
-il 1° luglio 2023
-per la III rata di acconto
-il 1° settembre 2023
-rata a conguaglio
-a partire dal 2024, alla data d'intimazione del conteggio
-Sono riservate le scadenze speciali dell’articolo 240 capoverso 5 della legge tributaria del
-21 giugno 1994.
-Interesse rimunerativo sulle eccedenze da restituire (art. 241 LT)
-1Sul rimborso delle somme riscosse in eccedenza, risultanti da un conteggio allestito
-Art. 2
-dall’autorità fiscale, è corrisposto un interesse rimunerativo annuo dello 0.10% dal giorno in cui è
-pervenuto il pagamento fino al giorno della restituzione.
-2Se il pagamento è stato effettuato prima della scadenza, dal giorno in cui è pervenuto e fino alla
-scadenza, esso è rimunerato alle condizioni dell’articolo 3.
-Interesse rimunerativo sui pagamenti eseguiti prima della scadenza (art. 242 LT) e sulla restituzione
-d'imposta (art. 247 LT)
-1Sui pagamenti eseguiti dal contribuente prima della scadenza come pure sulla
-Art. 3
-restituzione di un’imposta non dovuta o dovuta solo in parte, pagata per errore dal contribuente, è
-concesso un interesse rimunerativo dello 0.10% dal giorno in cui il pagamento è pervenuto fino al
-giorno della scadenza o della restituzione.
-2Gli importi non richiesti non sono rimunerati se la restituzione avviene entro 30 giorni dal momento
-in cui è pervenuto il pagamento.
-Accrediti dell’imposta preventiva
-Art. 4
-L’imposta preventiva sui crediti fiscali sorti nel 2022 è accreditata nel conteggio d’imposta
-del medesimo anno con valuta 30 giorni dopo l’intimazione della rata a conguaglio.
-Versamenti e restituzioni per imposte e interessi al contribuente, modalità e addebito delle spese
-1I versamenti e le restituzioni per imposte e interessi possono essere accreditati sulla
-Art. 5
-partita fiscale del contribuente, fatta riserva dell'articolo 8. Sugli accrediti è riconosciuto un interesse
-rimunerativo al tasso stabilito dall'articolo 3.
-2Le spese per i versamenti e le restituzioni per imposte e interessi al contribuente possono essere
-poste a carico del contribuente; tali spese vanno in diminuzione dell'importo versato o restituito.
-Interessi di ritardo (art. 243 LT)
-1Se l’ammontare delle imposte, delle multe e delle spese non è pagato nei 30 giorni
-Art. 6
-successivi alla loro scadenza, dalla fine di questo termine decorre un interesse di ritardo annuo del
-2.50%.
-2Le spese causate dall’incasso forzoso sono poste a carico del contribuente.
-Trattenuta dell'imposta alla fonte
-Art. 7
-Sulla trattenuta dell’imposta alla fonte non sono riconosciuti interessi rimunerativi anche
-nel caso di restituzione di eccedenze.
-1
 
-640.320
+###### Art. 1 Rate e scadenze dell'imposta ordinaria (art. 240 LT)
 
-Importi minimi: rinuncia alla riscossione (art. 243a LT)
-Art. 8
+<sup>1</sup> La riscossione dell’imposta ordinaria diretta dovuta per l’anno fiscale 2025 ha luogo in quattro rate; tre rate vengono prelevate a titolo di acconto calcolate sulla base dell’im­porto presumibilmente dovuto o in base all’ultima tassazione; la quarta rata è a conguaglio.
+
+<sup>2</sup> Le richieste di pagamento considerano gli accrediti a favore del contribuente.
+
+<sup>3</sup> I termini di scadenza delle singole rate dell’imposta ordinaria diretta sono fissati come segue:
+
+per la I rata di acconto il 1° maggio 2025
+
+per la II rata di acconto il 1° luglio 2025
+
+per la III rata di acconto il 1° settembre 2025
+
+rata a conguaglio a partire dal 2026, alla data d'intimazione del conteggio
+
+Sono riservate le scadenze speciali dell’articolo 240 capoverso 5 della legge tributaria del 21 giugno 1994.
+
+###### Art. 2 Interesse rimunerativo sulle eccedenze da restituire (art. 241 LT)
+
+<sup>1</sup> Sul rimborso delle somme riscosse in eccedenza, risultanti da un conteggio allestito dall’autorità fiscale, è corrisposto un interesse rimunerativo annuo dello 0.25 % dal giorno in cui è pervenuto il pagamento fino al giorno della restituzione.
+
+<sup>2</sup> Se il pagamento è stato effettuato prima della scadenza, dal giorno in cui è pervenuto e fino alla scadenza, esso è rimunerato alle condizioni dell’articolo 3.
+
+###### Art. 3 Interesse rimunerativo sui pagamenti eseguiti prima della scadenza e sulla restituzione d'imposta (art. 242 e art. 247 LT)
+
+<sup>1</sup> Sui pagamenti eseguiti dal contribuente prima della scadenza come pure sulla restituzione di un’imposta non dovuta o dovuta solo in parte, pagata per errore dal contribuente, è concesso un interesse rimunerativo dello 0.10% dal giorno in cui il pagamento è pervenuto fino al giorno della scadenza o della restituzione.
+
+<sup>2</sup> Gli importi non richiesti non sono rimunerati se la restituzione avviene entro 30 giorni dal momento in cui è pervenuto il pagamento.
+
+###### Art. 4 Accrediti dell’imposta preventiva
+
+L’imposta preventiva sui crediti fiscali sorti a partire dal 2022 è accreditata nel conteggio d’imposta del relativo anno fiscale con data valuta della notifica di tassazione.
+
+###### Art. 5 Versamenti e restituzioni per imposte e interessi al contribuente, modalità e addebito delle spese
+
+<sup>1</sup> I versamenti e le restituzioni per imposte e interessi possono essere accreditati sulla partita fiscale del contribuente, fatta riserva dell'articolo 8. Sugli accrediti è riconosciuto un interesse rimunerativo al tasso stabilito dall'articolo 3.
+
+<sup>2</sup> Le spese per i versamenti e le restituzioni per imposte e interessi al contribuente possono essere poste a carico del contribuente; tali spese vanno in diminuzione dell'importo versato o restituito.
+
+###### Art. 6 Interessi di ritardo (art. 243 LT)
+
+<sup>1</sup> Se l’ammontare delle imposte, delle multe e delle spese non è pagato nei 30 giorni successivi alla loro scadenza, dalla fine di questo termine decorre un interesse di ritardo annuo del 3.50%.
+
+<sup>2</sup> Le spese causate dall’incasso forzoso sono poste a carico del contribuente.
+
+###### Art. 7 Trattenuta dell'imposta alla fonte
+
+Sulla trattenuta dell’imposta alla fonte non sono riconosciuti interessi rimunerativi anche nel caso di restituzione di eccedenze.
+
+###### Art. 8 Importi minimi: rinuncia alla riscossione (art. 243a LT)
+
 Gli interessi rimunerativi e di ritardo fino ad un importo di 20 franchi non sono conteggiati.
-Validità temporale dei tassi di interesse
-1I tassi d’interesse rimunerativi degli articoli 2, 3 e 11 si applicano a tutti i crediti fiscali
-Art. 9
-dei contribuenti nell’anno civile 2023.
-2Il tasso d’interesse di ritardo dell’articolo 6 si applica a tutti i crediti fiscali nell’anno civile 2023; il
-tasso d’interesse applicabile all’inizio di una procedura d’esecuzione rimane tuttavia valido sino alla
-chiusura della stessa.
-Acconto equo
-1Qualora il presumibile dovuto d'imposta si discosti in modo significativo dalla richiesta
-Art. 10
-d’acconto ufficiale, il contribuente ha la facoltà di richiedere il pagamento di acconti equi; gli stessi
-non annullano e sostituiscono la richiesta d’acconto ufficiale.
-2In caso di acconti equi inferiori al dovuto d’imposta, sul saldo dovuto fino a concorrenza degli
-acconti ufficiali, è addebitato un interesse di ritardo al tasso stabilito dall’articolo 6.
-3In caso di acconti equi superiori a quelli ufficiali, sulla differenza è riconosciuto un interesse
-rimunerativo al tasso stabilito dall’articolo 3.
-Interesse rimunerativo sulle eccedenze da deposito (art. 253a LT)
-Art. 11
-Sulle somme di deposito riscosse in eccedenza è corrisposto un interesse rimunerativo
-annuo del 0.10% dal giorno in cui è pervenuto il pagamento fino al giorno della restituzione.
-Entrata in vigore
-Art. 12
-Il presente decreto esecutivo, unitamente al suo allegato, entra in vigore il 1° gennaio
-2023 e si applica nell’anno civile 2023 alle imposte dovute per gli anni fiscali 1995 e seguenti.
-Pubblicato nel BU 2022, 317.
+
+###### Art. 9 Validità temporale dei tassi di interesse
+
+<sup>1</sup> I tassi d’interesse rimunerativi degli articoli 2, 3 e 11 si applicano a tutti i crediti fiscali dei contribuenti nell’anno civile 2025.
+
+<sup>2</sup> Il tasso d’interesse di ritardo dell’articolo 6 si applica a tutti i crediti fiscali nell’anno civile 2025; il tasso d’interesse applicabile all’inizio di una procedura d’esecuzione rimane tuttavia valido sino alla chiusura della stessa.
+
+###### Art. 10 Acconto equo
+
+<sup>1</sup> Qualora il presumibile dovuto d'imposta si discosti in modo significativo dalla richiesta d’acconto ufficiale, il contribuente ha la facoltà di richiedere il pagamento di acconti equi; gli stessi non annullano e non sostituiscono la richiesta d’acconto ufficiale.
+
+<sup>2</sup> In caso di acconti equi inferiori al dovuto d’imposta, sul saldo dovuto fino a concorrenza degli acconti ufficiali, è addebitato un interesse di ritardo al tasso stabilito dall’articolo 6.
+
+<sup>3</sup> In caso di acconti equi superiori a quelli ufficiali, sulla differenza è riconosciuto un interesse rimunerativo al tasso stabilito dall’articolo 3.
+
+###### Art. 11 Interesse rimunerativo sulle eccedenze da deposito (art. 253a LT)
+
+Sulle somme di deposito riscosse in eccedenza è corrisposto un interesse rimunerativo annuo del 0.25% dal giorno in cui è pervenuto il pagamento fino al giorno della restituzione.
+
+###### Art. 12 Entrata in vigore
+
+Il presente decreto esecutivo, unitamente al suo allegato, entra in vigore il 1° gennaio 2025 e si applica nell’anno civile 2025 alle imposte dovute per gli anni fiscali 1995 e seguenti.
+
+Pubblicato nel BU **2024**, 264.
+
 Allegato
-Tabella riassuntiva concernente i tassi d’interesse rimunerativi e di ritardo
-Periodo
-anno civile*
 
-2
+**Tabella riassuntiva concernente i tassi d’interesse rimunerativi e di ritardo**
 
-Interesse di
-ritardo
+| Periodo Anno civile\* | Interesse di ritardo (in %) | Interesse rimunerativo sul rimborso delle <br>somme riscosse in eccedenza<br>(in %) | Interesse rimunerativo sui pagamenti anticipati dal contribuente e sulle restituzioni di un’imposta non dovuta o dovuta<br>solo in parte (in %) | Interesse rimunerativo sul rimborso <br>delle eccedenze <br>da deposito <br>(in %) |
+|---|---|---|---|---|
+| 2025 | 3.50 | 0.25 | 0.10 | 0.25 |
+| 2024 | 3.50 | 0.25 | 0.10 | 0.25 |
+| 2023 | 2.50 | 0.10 | 0.10 | 0.10 |
+| 2022 | 2.50 | 0.10 | 0.10 | 0.10 |
+| 2021 | 2.50 | 0.10 | 0.10 | 0.10 |
+| 2020 | 2.50 | 0.10 | 0.10 | 0.10 |
+| 2019 | 2.50 | 0.25 | 0.10 | 0.25 |
+| 2018 | 2.50 | 0.25 | 0.10 | 0.25 |
+| 2017 | 2.50 | 0.25 | 0.10 | 0.25 |
+| 2016 | 2.50 | 0.50 | 0.25 | 0.25 |
+| 2015 (dal 01.04. al 31.12.2015) | 2.50 | 1.50 | 0.25 | 0.25 |
+| 2015 (dal 01.01 al 31.03.2015) | 2.50 | 1.50 | 0.25 | 1 |
+| 2014 | 2.50 | 1.50 | 0.25 | 1.50 |
+| 2013 | 2.50 | 1.50 | 0.25 |  |
+| 2012 | 2.50 | 2.50 | 1 |  |
+| 2011 | 2.50 | 2.50 | 1 |  |
+| 2010 | 3 | 3 | 1 |  |
+| 2009 | 3 | 3 | 1.50 |  |
+| 2008 | 3 | 3 | 2 |  |
+| 2007 | 3 | 3 | 2 |  |
+| 2006 | 3 | 3 | 2 |  |
+| 2005 | 3 | 3 | 3 |  |
+| 2004 | 3 | 3 | 3 |  |
+| 2003 | 3 | 3 | 3 |  |
+| 2002 | 4 | 4 | 1.50 |  |
+| 2001 | 4.50 | 4.50 | 2 |  |
+| 2000 | 4 | 4 | 1.50 |  |
+| 1999 | 4 | 4 | 1.50 |  |
+| 1998 | 5 | 5 | 2 |  |
+| 1997 | 5 | 5 | 2 |  |
+| 1996 | 5 | 5 | 2.50 |  |
+| 1995 | 5 | 5 | 3.50 |  |
 
-Interesse rimunerativo
-sul rimborso delle
-somme riscosse in
-eccedenza
-
-(in %)
-
-(in %)
-
-2023
-2.50
-2022
-2.50
-2021
-2.50
-2020
-2.50
-2019
-2.50
-2018
-2.50
-2017
-2.50
-2016
-2.50
-2015
-2.50
-(dal 01.04.
-al 31.12.2015)
-2015
-2.50
-(dal 01.01.
-al 31.03.2015)
-
-Interesse
-Interesse
-rimunerativo sui
-rimunerativo sul
-pagamenti
-rimborso delle
-anticipati dal
-eccedenze da
-contribuente e sulledeposito
-restituzioni di
-un’imposta non
-dovuta o dovuta
-solo in parte
-(in %)
-
-(in %)
-
-0.10
-0.10
-0.10
-0.10
-0.25
-0.25
-0.25
-0.50
-1.50
-
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.10
-0.25
-0.25
-
-0.10
-0.10
-0.10
-0.10
-0.25
-0.25
-0.25
-0.25
-0.25
-
-1.50
-
-0.25
-
-1
-
-640.320
-2014
-2013
-2012
-2011
-2010
-2009
-2008
-2007
-2006
-2005
-2004
-2003
-2002
-2001
-2000
-1999
-1998
-1997
-1996
-1995
-
-2.50
-2.50
-2.50
-2.50
-3
-3
-3
-3
-3
-3
-3
-3
-4
-4.50
-4
-4
-5
-5
-5
-5
-
-1.50
-1.50
-2.50
-2.50
-3
-3
-3
-3
-3
-3
-3
-3
-4
-4.50
-4
-4
-5
-5
-5
-5
-
-0.25
-0.25
-1
-1
-1
-1.50
-2
-2
-2
-3
-3
-3
-1.50
-2
-1.50
-1.50
-2
-2
-2.50
-3.50
-
-1.50
-
-*A partire dal 1° gennaio 1995, gli interessi sono calcolati in base ai tassi validi per ogni anno civile
-o parte di esso. Ai periodi fiscali antecedenti tale data sono applicati i tassi di interesse stabiliti dagli
-appositi decreti esecutivi del Consiglio di Stato.
-
-3
+\*A partire dal 1° gennaio 1995, gli interessi sono calcolati in base ai tassi validi per ogni anno civile o parte di esso. Ai periodi fiscali antecedenti tale data sono applicati i tassi di interesse stabiliti dagli appositi decreti esecutivi del Consiglio di Stato.
