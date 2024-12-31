@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/2"
 title: "Personalverordnung"
 lang: "de"
-version: "2024-06-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/2/versions/2483/show_as_json"
+version: "2025-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/6/2/versions/2660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7508"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung
 
 (PV)
 
-Vom 06.07.2017 (Stand 01.06.2024)
+Vom 06.07.2017 (Stand 01.01.2025)
 
 Der Regierungsrat,
 
@@ -125,7 +125,7 @@ erlässt:
 
 <sup>1</sup> Der jährliche Ferienanspruch der Angestellten beträgt:
 
-- a. bis und mit Alter 49 und für Lernende:
+- a. \* bis und mit Alter 49 und für Lernende:
 - b. ab Alter 50 bis und mit Alter 59:
 - c. ab Alter 60:
 
@@ -1438,6 +1438,7 @@ SBE 2017 12
 | 20.02.2024 | 01.03.2024 | Titel A2. | eingefügt | SBE 2024 06 |
 | 20.02.2024 | 01.03.2024 | Art. A2-1 | eingefügt | SBE 2024 06 |
 | 30.04.2024 | 01.06.2024 | Art. A1-2 Abs. 1, d1. | eingefügt | SBE 2024 08 |
+| 13.08.2024 | 01.01.2025 | Art. 10 Abs. 1, a. | geändert | SBE 2024 30 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1446,6 +1447,7 @@ SBE 2017 12
 | Erlass | 06.07.2017 | 01.08.2017 | Erstfassung | SBE 2017 12 |
 | Art. 3 Abs. 4 | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
 | Art. 8 Abs. 3 | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
+| Art. 10 Abs. 1, a. | 13.08.2024 | 01.01.2025 | geändert | SBE 2024 30 |
 | Art. 12 Abs. 2 | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
 | Art. 15 Abs. 2 | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
 | Art. 21 Abs. 4 | 20.02.2024 | 01.03.2024 | geändert | SBE 2024 06 |
