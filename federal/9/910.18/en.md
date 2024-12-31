@@ -4,8 +4,8 @@ sr: "910.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498"
 title: "Ordinance of 22 September 1997 on Organic Farming and the Labelling of Organically Produced Products and Foodstuffs (Organic Farming Ordinance)"
 lang: "en"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20230901/en/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20230901-en-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2498_2498_2498/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2498_2498_2498-20250101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance<br>on Organic Farming and the Labelling of<br>Organically Produced Pro
 
 (Organic Farming Ordinance)
 
-of 22 September 1997 (Status as of 1 September 2023)
+of 22 September 1997 (Status as of 1 January 2025)
 
 The Swiss Federal Council,
 
@@ -35,13 +35,15 @@ This Ordinance applies to the labelling of the following products as organic pro
 
 - a. unprocessed agricultural crop and livestock products and production animals;
 - b. processed agricultural crop and livestock products intended for human consumption, prepared essentially from ingredients of plant and/or animal origin;
-- c.[^7] animal feed materials, compound feedingstuffs and feedingstuffs not covered under letter a and which are used for the feeding of production animals and pets.
+- c.[^7] animal feed materials, compound feedingstuffs and feedingstuffs not covered under letter a and which are used for the feeding of pets and production animals in accordance with Article 3 paragraph 4 letters a and b of the Feedstuffs Ordinance of 26 October 2011.[^8]
 
-<sup>2</sup> It also applies to essential oils und to yeasts used for foodstuffs or animal feedingstuffs.[^8]
+<sup>2</sup> It also applies to essential oils und to yeasts used for foodstuffs or animal feedingstuffs.[^9]
 
-<sup>3</sup> It does not apply to insects as defined in the foodstuffs legislation and to products from hunting, fishing and aquaculture.[^9]
+<sup>2<sup>bis</sup></sup> It also applies to unprocessed and processed aquaculture products used for foodstuffs or animal feedingstuffs.[^10]
 
-###### Art. 2[^10] Labelling
+<sup>3</sup> It does not apply to insects as defined in the foodstuffs legislation and to products from fishing and hunting.[^11]
+
+###### Art. 2[^12] Labelling
 
 <sup>1</sup> Products under Article 1 may be labelled as organic products if they are produced or imported, prepared and marketed in accordance with this Ordinance.
 
@@ -52,13 +54,13 @@ The following indications, their translations in all national languages or usual
 - a. German: biologisch, ökologisch;
 - b. French: biologique;
 - c. Italian: biologico;
-- d. Romansh: biologic.[^11]
+- d. Romansh: biologic.[^13]
 
-<sup>3</sup> The Federal Department of Economic Affairs, Education and Research (EAER)[^12] may prescribe a mark which can be used voluntarily for the labelling of products which comply with the provisions of this Ordinance. It may prescribe a special mark for products which are produced in Switzerland.
+<sup>3</sup> The Federal Department of Economic Affairs, Education and Research (EAER)[^14] may prescribe a mark which can be used voluntarily for the labelling of products which comply with the provisions of this Ordinance. It may prescribe a special mark for products which are produced in Switzerland.
 
-<sup>4</sup> Labelling, advertising material or commercial documents for products which have not been produced in accordance with this Ordinance may not suggest that such products have been produced organically unless such indications do not relate to the agricultural products in the foodstuffs or feedingstuffs or clearly have no connection with the method of production.[^13]
+<sup>4</sup> Labelling, advertising material or commercial documents for products which have not been produced in accordance with this Ordinance may not suggest that such products have been produced organically unless such indications do not relate to the agricultural products in the foodstuffs or feedingstuffs or clearly have no connection with the method of production.[^15]
 
-<sup>5</sup> The labelling may only be used if compliance with the requirements for production, preparation, import, export, storage and marketing of the products has been certified.[^14]
+<sup>5</sup> The labelling may only be used if compliance with the requirements for production, preparation, import, export, storage and marketing of the products has been certified.[^16]
 
 <sup>5bis</sup>
 
@@ -68,50 +70,52 @@ The following do not require certification:
 - b. the preparation of foodstuffs and dishes in restaurant and catering facilities;
 - c. the storage and marketing of products packaged ready for sale and labelled which are intended solely for Switzerland, provided they do not undergo further preparation before delivery to consumers;
 - d. the preparation of certified semi-finished products at the point of sale, provided that no further ingredients are required;
-- e.<sup>[^15]</sup> the portioning of openly sold foodstuffs in front of the customer;
-- f.<sup>[^16]</sup> the slaughter of animals in slaughterhouses;
-- g.[^17] internal trade with animals of the bovine species.[^18]
+- e.<sup>[^17]</sup> the portioning of openly sold foodstuffs in front of the customer;
+- f.<sup>[^18]</sup> the slaughter of animals in slaughterhouses;
+- g.[^19] internal trade with animals of the bovine species.[^20]
 
-<sup>6</sup> Trade marks with indications in accordance with paragraphs 2 and 4 may only be used if the product was produced in accordance with this Ordinance.[^19]
+<sup>6</sup> Trade marks with indications in accordance with paragraphs 2 and 4 may only be used if the product was produced in accordance with this Ordinance.[^21]
 
-###### Art. 3 Principles[^20]
+###### Art. 3 Principles[^22]
 
-The production, preparation and marketing of organic products is governed by the following principles:[^21]
+The production, preparation and marketing of organic products is governed by the following principles:[^23]
 
 - a. Natural cycles and processes are taken into consideration.
 - b. The use of synthetic agrochemicals and ingredients is avoided.
-- c.[^22]
+- c.[^24]
   The following may not be used in foodstuffs or feedingstuffs or as foodstuffs, feedingstuffs, processing aids, plant protection products, fertilisers, soil conditioners, plant propagating material, microorganisms or animals:
   - 1. genetically modified organisms;
   - 2. products that have been produced from genetically modified organisms;
   - 3. products that have been produced by genetically modified organisms.
 - d. The products are not treated with ionising radiation and no irradiated products are used.
-- e.[^23] The number of production animals must be adjusted in accordance with the holding’s own or rented agricultural acreage suitable for the use of farmyard manure.
-- f.[^24] Throughout their whole life on organic holdings, production animals are kept in accordance with the requirements of this Ordinance and are fed with feedingstuffs which have been produced in accordance with this Ordinance.
-- g.[^25] The provisions of the Animal Protection Act of 9 March 1978<sup>[^26]</sup>, Waters Protection Act of 24 January 1991<sup>[^27]</sup>, Environmental Protection Act of 7 October 1983<sup>[^28]</sup> and the Federal Act of 1 July 1966<sup>[^29]</sup> on Nature and Cultural Heritage Act which are relevant for agricultural production are complied with.
+- e.[^25] The number of production animals must be adjusted in accordance with the holding’s own or rented agricultural acreage suitable for the use of farmyard manure.
+- f.[^26] Throughout their whole life on organic holdings, production animals are kept in accordance with the requirements of this Ordinance and are fed with feedingstuffs which have been produced in accordance with this Ordinance.
+- g.[^27] The provisions of the Animal Protection Act of 9 March 1978<sup>[^28]</sup>, Waters Protection Act of 24 January 1991<sup>[^29]</sup>, Environmental Protection Act of 7 October 1983<sup>[^30]</sup> and the Federal Act of 1 July 1966<sup>[^31]</sup> on Nature and Cultural Heritage Act which are relevant for agricultural production are complied with.
 
 ###### Art. 4 Definitions
 
 In this Ordinance:
 
-- a.[^30] products means agricultural crop and livestock products, and foodstuffs prepared essentially from such products;
+- a.[^32] products means agricultural crop and livestock products, aquaculture products and foodstuffs prepared essentially from such products;
 - b. organic production means production carried out in accordance with Article 3 and Chapter 2;
-- c.[^31] preparation means the operations of preserving and/or processing agricultural products, including the slaughter and cutting of livestock products, and also packaging and/or alterations made to the labelling concerning the presentation of the organic production method of the fresh, preserved and/or processed products;
+- c.[^33] preparation means the operations of preserving and/or processing agricultural products, including the slaughter and cutting of livestock products, and also packaging and/or alterations made to the labelling concerning the presentation of the organic production method of the fresh, preserved and/or processed products;
 - d. marketing means holding for sale, selling or any other form of placing on the market, and delivery of a product;
-- e.[^32] secondary products of genetically modified organisms means substances which are produced from or by genetically modified organisms but which do not contain genetically modified organisms;
-- f.[^33] inspection dossier means all information and documentation relevant to the inspection and certification of an operator.
+- e.[^34] secondary products of genetically modified organisms means substances which are produced from or by genetically modified organisms but which do not contain genetically modified organisms;
+- f.[^35] inspection dossier means all information and documentation relevant to the inspection and certification of an operator;
+- g.[^36] aquaculture means the production of aquatic organisms in all phases of their life cycle at suitable facilities;
+- h.[^37] integrity of an organic product means the condition of an organic product is such that its characteristics have not been adversely affected by violations of the provisions of this Ordinance, nor have any other intentional or repeated irregularities occurred.
 
-###### Art. 5[^34] Organic holdings
+###### Art. 5[^38] Organic holdings
 
 <sup>1</sup>
 
 In this Ordinance, organic holdings are:
 
-- a. holdings as defined in Articles 6 of the Agriculture Terminology Ordinance of 7 December 1998[^35] (AgricTermO) where production is carried out in accordance with the requirements laid down in this Ordinance;
+- a. holdings as defined in Articles 6 of the Agriculture Terminology Ordinance of 7 December 1998[^39] (AgricTermO) where production is carried out in accordance with the requirements laid down in this Ordinance;
 - b. summer pasture holdings as defined in Article 9 AgricTermO, where production is carried out in accordance with the requirements laid down in this Ordinance;
 - c. operators that are not holdings as defined in Article 6 AgricTermO and which produce land-dependent products from plant or livestock production, where production is carried out in accordance with the requirements laid down in this Ordinance.
 
-<sup>2</sup> Operators that are not holdings as defined in Article 6 AgricTermO and which produce non-land-dependent products where production is carried out in accordance with the requirements laid down in this Ordinance are deemed equivalent to organic holdings.
+<sup>2</sup> Operators that are not holdings as defined in Article 6 AgricTermO and which produce non-land-dependent products or operate aquaculture facilities, provided production in these companies is carried out in accordance with the requirements laid down in this Ordinance, are deemed equivalent to organic holdings.<sup>[^40]</sup>
 
 # Chapter 2 Requirements for Organic Production
 
@@ -121,15 +125,15 @@ In this Ordinance, organic holdings are:
 
 Organic farming methods must be used throughout the entire organic holding.
 
-###### Art. 7[^36] Exceptions to the principle of total organic production
+###### Art. 7[^41] Exceptions to the principle of total organic production
 
-<sup>1</sup> Areas where permanent crops are not grown organically is permitted on an organic holding provided that proof of ecological performance in accordance with Articles 11–25 of the Direct Payments Ordinance of 23 October 2013[^37] (DPO) is provided for these areas.[^38]
+<sup>1</sup> Areas where permanent crops are not grown organically is permitted on an organic holding provided that proof of ecological performance in accordance with Articles 11–25 of the Direct Payments Ordinance of 23 October 2013[^42] (DPO) is provided for these areas.[^43]
 
-<sup>2</sup> Areas where permanent crops are grown organically is permitted on a non-organic holding provided that proof of ecological performance in accordance with Articles 11–25 of the DPO is provided for the part of the holding which is not farmed organically.[^39]
+<sup>2</sup> Areas where permanent crops are grown organically is permitted on a non-organic holding provided that proof of ecological performance in accordance with Articles 11–25 of the DPO is provided for the part of the holding which is not farmed organically.[^44]
 
 <sup>3</sup> Areas where permanent crops are grown in accordance with paragraphs 1 and 2 must remain the same for a minimum of five years.
 
-<sup>4</sup> Production of a permanent crop described in letters a–i of Article 22 paragraph 1 of the Agriculture Terminology Ordinance of 7 December 1998[^40] on a holding must be either totally organic or totally non-organic.
+<sup>4</sup> Production of a permanent crop described in letters a–i of Article 22 paragraph 1 of the Agriculture Terminology Ordinance of 7 December 1998[^45] on a holding must be either totally organic or totally non-organic.
 
 <sup>5</sup>
 
@@ -140,52 +144,58 @@ The certification body may on application recognise a production facility in a n
 - c. is farmed organically throughout the year and employs one or more persons;
 - d. has its own operating income;
 - e. has a flow of goods that is independent and separate in space and time from the rest of the holding at all levels of production, preparation, processing, storage and marketing; and
-- f. ensures that there is no crossover between the flow of goods from its part of operations and that from the non-organic part.[^41]
+- f. ensures that there is no crossover between the flow of goods from its part of operations and that from the non-organic part.[^46]
 
-<sup>6</sup> Before granting recognition, the certification body shall obtain a written opinion on paragraph 5 letters a–d from the canton where the holding is located.[^42]
+<sup>6</sup> Before granting recognition, the certification body shall obtain a written opinion on paragraph 5 letters a–d from the canton where the holding is located.[^47]
 
-<sup>7</sup> Operators under Article 5 paragraph 2 may produce non-organically in parallel to organic production provided the two production areas have a separate flow of goods.[^43]
+<sup>7</sup> Operators under Article 5 paragraph 2 may produce non-organically in parallel to organic production provided the two production areas have a separate flow of goods.[^48]
 
-<sup>8</sup> The EAER may authorise exceptions to the principle of total organic production in individual cases for research purposes.[^44]
+<sup>8</sup> The EAER may authorise exceptions to the principle of total organic production in individual cases for research purposes.[^49]
 
 ## Section 2 Conversion
 
 ###### Art. 8 Normal conversion
 
-<sup>1</sup> Holdings which have changed over to organic production are considered to be conversion holdings for two years. A conversion period of two years applies to agricultural acreage, including that which is added to the organic holding. 1 January applies as the conversion date.[^45]
+<sup>1</sup> Holdings which have changed over to organic production are considered to be conversion holdings for two years. A conversion period of two years applies to agricultural acreage, including that which is added to the organic holding. 1 January applies as the conversion date.[^50]
 
-<sup>1bis</sup> The certification body may authorise a shorter conversion period for mushroom growing and the production of endives and sprouts.[^46]
+<sup>1bis</sup> The certification body may authorise a shorter conversion period for mushroom growing and the production of endives and sprouts.[^51]
+
+<sup>1ter</sup> The EAER may issue provisions on the requirements for the conversion of algae reproduction and aquaculture facilities.[^52]
 
 <sup>2</sup> The provisions of this Ordinance shall be complied with during conversion.
 
 <sup>3</sup> At the start of conversion, the producer and certification body shall together lay down all the measures which must be taken to ensure that the provisions of this Ordinance can be permanently complied with and verified.
 
+<sup>4</sup> A new conversion in accordance with paragraph 1 is not required if compliance with the provisions of this Ordinance on areas already farmed organically becomes temporarily impossible due to officially imposed measures and the canton waives[^53] reduction or refusal of direct payments due to force majeure in accordance with Article 106 paragraphs 1 and 2 letter f DPO.[^54]
+
+<sup>5</sup> If the integrity of the organic products is jeopardised by officially imposed measures in accordance with paragraph 4, a new conversion period of two years shall apply to the area affected by the measures.[^55]
+
 ###### Art. 9 Conversion in stages
 
 <sup>1</sup> If immediate total conversion involves unacceptably high risks, an organic holding growing vines, fruit, vegetables or ornamental plants may convert to organic production in stages. The entire holding must be fully converted within five years, with the exception of holdings referred to in Article 7 paragraph 1.
 
-<sup>2</sup> The certification body shall decide whether to authorise conversion in stages.[^47]
+<sup>2</sup> The certification body shall decide whether to authorise conversion in stages.[^56]
 
 <sup>3</sup>
 
 In particular, the following conditions must be met:
 
-- a. a binding conversion plan is drawn up with a detailed description of the conversion stages and a timetable;
-- b. any contamination of organic parcels with unauthorised agrochemicals is avoided;
-- c. areas farmed in different ways are clearly marked out;
+- a binding conversion plan is drawn up with a detailed description of the conversion stages and a timetable;
+- any contamination of organic parcels with unauthorised agrochemicals is avoided;
+- areas farmed in different ways are clearly marked out;
 - d. products produced under different methods are harvested and stored separately;
-- e.[^48] proof of ecological performance in accordance with Articles 11–25 of the DPO[^49] is provided for areas not farmed organically;
+- e.[^57] proof of ecological performance in accordance with Articles 11–25 of the DPO[^58] is provided for areas not farmed organically;
 - f. a sample is taken each year for analysis of the residues in organically produced products;
-- g.[^50] the requirements laid down in the Annex are met.
+- g.[^59] the requirements laid down in the Annex are met.
 
-<sup>4</sup> If immediate total conversion of livestock production is not reasonable, the certification body may allow the holding to convert livestock farming in stages according to animal categories within three years.[^51]
+<sup>4</sup> If immediate total conversion of livestock production is not reasonable, the certification body may allow the holding to convert livestock farming in stages according to animal categories within three years.[^60]
 
 <sup>5</sup>
 
 Parallel production of the following is not permitted:
 
-- a. varieties which are not clearly distinguishable;
-- b. animals of the same category of production animal.[^52]
+- varieties which are not clearly distinguishable;
+- animals of the same category of production animal.[^61]
 
 ## Section 3 Plant Production
 
@@ -195,15 +205,15 @@ Parallel production of the following is not permitted:
 
 The fertility and biological activity of the soil shall be maintained and, if possible, increased. To this end, the following measures in particular shall be taken:
 
-- a. the soil shall be cultivated in such a way that it maintains sustainable productivity due to its physical, chemical and biological properties;
-- b. biological diversity shall be encouraged;
-- c. crop rotation, crop shares, use of grazing land and soil cultivation shall be planned in such a way that crop rotation problems, soil erosion, runoff and leaching of nutrients and plant protection products[^53] are avoided;
-- d. in land cultivation, soil cover shall be sufficient to ensure that soil erosion, and losses of nutrients and plant protection products are kept to the minimum;
-- e. the intensity of the production of fodder crops shall be varied and adapted to the location.
+- the soil shall be cultivated in such a way that it maintains sustainable productivity due to its physical, chemical and biological properties;
+- biological diversity shall be encouraged;
+- crop rotation, crop shares, use of grazing land and soil cultivation shall be planned in such a way that crop rotation problems, soil erosion, runoff and leaching of nutrients and plant protection products[^62] are avoided;
+- in land cultivation, soil cover shall be sufficient to ensure that soil erosion, and losses of nutrients and plant protection products are kept to the minimum;
+- the intensity of the production of fodder crops shall be varied and adapted to the location.
 
-<sup>2</sup> Organic plant production shall be practised in living soil in connection with the subsoil and bedrock.[^54]
+<sup>2</sup> Organic plant production shall be practised in living soil in connection with the subsoil and bedrock.[^63]
 
-<sup>3</sup> Cultivation methods in which plants that do not naturally grow in water have their roots in a nutrient solution only or in an inert medium to which a nutrient solution is added (hydroponic production) are prohibited.[^55]
+<sup>3</sup> Cultivation methods in which plants that do not naturally grow in water have their roots in a nutrient solution only or in an inert medium to which a nutrient solution is added (hydroponic production) are prohibited.[^64]
 
 <sup>4</sup>
 
@@ -212,7 +222,7 @@ By way of derogation from paragraph 2, the following practices shall be allowed:
 - a. growing plants for the production of ornamentals and herbs in pots to be sold together with the pots to consumers;
 - b. growing seedlings or saplings in containers for further transplanting;
 - c. producing germinated seeds, in particular shoots, sprouts and cress, that rely exclusively on the seed nutrient reserves, by moistening of seeds in clear water, provided that the seeds meet the requirements of this Ordinance;
-- d. producing forced chicory, including by dipping in clear water, provided that the plant propagating material and the substrate meet the requirements of this Ordinance.[^56]
+- d. producing forced chicory, including by dipping in clear water, provided that the plant propagating material and the substrate meet the requirements of this Ordinance.[^65]
 
 ###### Art. 11 Plant protection
 
@@ -220,35 +230,35 @@ By way of derogation from paragraph 2, the following practices shall be allowed:
 
 Pests, diseases and weeds must be controlled by a combination of different measures, in particular the following:
 
-- a. a choice of appropriate species and varieties;
-- b. appropriate crop rotation;
-- c.[^57] physical cultivation procedures;
+- a choice of appropriate species and varieties;
+- appropriate crop rotation;
+- c.[^66] physical cultivation procedures;
 - d. thermal procedures where steaming of the soil is restricted to market gardening under cover and production of seedlings;
 - e. promotion and protection of natural enemies of pests through provisions favourable to them (e.g. hedges, nesting sites, release of predators).
 
-<sup>2</sup> The Department shall specify authorised plant protection products and instructions for their use. Substances which are not of plant, animal, microbial or mineral origin and are not identical to their natural form shall only be authorised if their conditions of use preclude any contact with the edible parts of the plant. This applies without prejudice to the authorisation procedure laid down in the Plant Protection Products Ordinance of 18 May 2005[^58].[^59]
+<sup>2</sup> The EAER shall specify authorised plant protection products and instructions for their use. Substances which are not of plant, animal, microbial or mineral origin and are not identical to their natural form shall only be authorised if their conditions of use preclude any contact with the edible parts of the plant. This applies without prejudice to the authorisation procedure laid down in the Plant Protection Products Ordinance of 18 May 2005[^67].[^68]
 
 <sup>3</sup> Plant protection products may only be used in the case of immediate danger threatening the crops.
 
 <sup>4</sup> The use of growth regulators, wilting products and herbicides is not permitted.
 
-###### Art. 11a[^60] Spray test
+###### Art. 11a[^69] Spray test
 
-The requirements on the spray test and the rinse water tank for power take-off or self-propelled equipment used for plant protection have to be accomplished according to Annex 1 figure 6.1 DPO[^61]. Demeter holdings which only use their equipment to apply biodynamic preparations are exempt.
+The requirements on the spray test and the rinse water tank for power take-off or self-propelled equipment used for plant protection have to be accomplished according to Annex 1 figure 6.1 DPO[^70]. Demeter holdings which only use their equipment to apply biodynamic preparations are exempt.
 
 ###### Art. 12 Fertilisation
 
 <sup>1</sup> Where possible, organic fertilisers such as farmyard manure and compost must come from the holding itself.
 
-<sup>2</sup> The EAER shall specify the fertilisers that are authorised and the instructions for their use. Mineral nitrogen fertilisers may not be used.[^62]
+<sup>2</sup> The EAER shall specify the fertilisers that are authorised and the instructions for their use. Mineral nitrogen fertilisers may not be used.[^71]
 
-<sup>3</sup> Fertiliser requirements have to be proved on the basis of a nutrient balance according to Article 13 DPO[^63] and the requirements according to Annex 1 number 2 DPO.[^64]
+<sup>3</sup> Fertiliser requirements have to be proved on the basis of a nutrient balance according to Article 13 DPO[^72] and the requirements according to Annex 1 number 2 DPO.[^73]
 
 <sup>4</sup> The quantity of nutrients applied per hectare (own farmyard manure and manure from other farms, bought fertilisers) may, under the most favourable valley conditions, correspond to no more than 2.5 livestock manure units (LMU). It shall be graded according to soil load capacity, altitude and topographical conditions. If maximum values laid down by the Canton under water pollution control legislation are lower, these apply.
 
 <sup>5</sup> Suitable products based on microorganisms or plants such as biodynamic preparations, and mineral powders may be used to activate compost or soil.
 
-<sup>6</sup> Farmyard manure may only be supplied by and to holdings which provide the ecological services laid down in the DPO.[^65]
+<sup>6</sup> Farmyard manure may only be supplied by and to holdings which provide the ecological services laid down in the DPO.[^74]
 
 ###### Art. 13 Seeds, plants and plant propagating material
 
@@ -256,39 +266,44 @@ The requirements on the spray test and the rinse water tank for power take-off o
 
 <sup>2</sup> In the case of seeds, the mother plants, and in the case of plant propagating material, the parent plants must have been cultivated in accordance with the provisions of this Chapter for at least a generation or for the duration of two plant cycles in the case of perennial crops.
 
-<sup>3</sup> In derogation from paragraph 1, plant material which has been propagated in-vitro and certified in accordance with the Seeds Ordinance of 7 December 1998[^66] may be used.[^67]
+<sup>3</sup> In derogation from paragraph 1, plant material which has been propagated in-vitro and certified in accordance with the Seeds Ordinance of 7 December 1998[^75] may be used.[^76]
 
-<sup>3bis</sup> The EAER shall establish a list of species or sub-species of which there are sufficient quantities of organically produced seeds and plant propagating material and a sufficient number of organically produced varieties in Switzerland.[^68]
+<sup>3bis</sup> …[^77]
 
 <sup>4</sup> This applies without prejudice to the requirements of the Seeds Ordinance.
 
-###### Art. 13a[^69] Use of non-organic seeds and plant propagating material
+###### Art. 13a[^78] Use of non-organic seeds and non-organic plant propagating material
 
 <sup>1</sup>
 
-Any person who wishes to use non-organic seeds or plant propagating material must provide evidence that:
+Any person who wishes to use non-organic seeds or non-organic plant propagating material must provide evidence that:
 
-- a. no suitable organically produced seeds or plant propagating material are available which fulfil their requirements; or
-- b. no supplier is able to deliver the seeds or propagating material before sowing or planting, although they were ordered by the user in good time.
+- no suitable organically produced seeds or organic plant propagating material are available; or
+- no one is able to deliver the seeds or the propagating material before sowing or planting, although they were ordered in good time.
 
-<sup>2</sup> A printout of available material taken from the information system described in Article 33*a* shall be deemed valid evidence under paragraph 1.
+<sup>2</sup> Valid evidence under paragraph 1 must be provided using the details on availability in the information system described in Article 33*a*.
 
-<sup>3</sup> Any person who uses non-organic seeds or plant propagating material must notify the operator of the information system described in Article 33*a* of the quantity of seed or plant propagating material used and the variety.
+<sup>3</sup> If, according to the details in the information system described in Article 33*a*, the variety users wish to procure is not available as organic seeds or organic plant propagating material, but other varieties of the same species are available, users may use non-organic seeds or non-organic plant propagating material only if they can explain why none of the organic varieties of the same species are suitable in particular for the relevant agronomic and pedoclimatic conditions, and why none of the species has the technological characteristics required for the planned production.
 
-<sup>4</sup> In the case of species or sub-species for which there is no supply or only a very small supply of organically produced seeds or plant propagating material, non-organic seeds or plant propagating material may be used without the evidence required under paragraph 2 and without the notification required under paragraph 3. The operator of the information system shall indicate the relevant varieties and species in the information system as instructed by the Federal Office for Agriculture (FOAG).[^70]
+<sup>4</sup> Any person who uses non-organic seeds or plant propagating material must notify the operator of the information system described in Article 33*a* of the quantity of seed or plant propagating material used and the variety.
 
-<sup>5</sup> In the case of species and sub-species referred to in Article 13 paragraph 3<sup>bis</sup>, non-organic seeds and plant propagating material may only be used if FOAG authorises the use of non-organic seeds and plant propagating material. Authorisation shall only be issued if the seeds or plant propagating material are to be used for research purposes, for tests carried out as part of small-scale field trials or to preserve varieties.
+<sup>5</sup> On request, the Research Institute of Organic Agriculture (FiBL) may authorise the use of non-organic seeds or non-organic plant propagating material, provided this enables research into variety preservation or product innovation as part of small-scale field trials.
 
-<sup>6</sup> Non-organic seeds and non-organic seed potatoes may only be used if they have not been treated with plant protection products; this does not apply to treatment with plant protection products which are authorised for organic farming and chemical treatments which for reasons of plant health have been prescribed for all varieties of a particular species in the production area.[^71]
+<sup>6</sup>
 
-###### Art. 14 Collection of wild plants
+Non-organic plant propagation material may be used only if it has not been treated with plant protection products; this does not apply to:
+
+- treatments which are authorised for organic farming; and
+- treatments which for reasons of plant health are prescribed for all varieties of a particular species in the production area.
+
+###### Art. 14 Collection of wild plants and wild algae<sup>[^79]</sup>
 
 <sup>1</sup>
 
 Collection of edible wild plants and plant parts which grow naturally in forests and on agricultural land are deemed to be production within the context of organic farming if:
 
-- a. this land has not been treated with unauthorised products for three years preceding collection; and
-- b. collection does not prejudice the stability of the natural environment and the conservation of species in the collection area.
+- this land has not been treated with unauthorised products for three years preceding collection; and
+- collection does not prejudice the stability of the natural environment and the conservation of species in the collection area.
 
 <sup>2</sup> The collection area must be geographically defined.
 
@@ -296,23 +311,25 @@ Collection of edible wild plants and plant parts which grow naturally in forests
 
 <sup>4</sup> The inspection procedure for organic holdings shall be applied as appropriate.
 
+<sup>5</sup> The EAER may issue further provisions on the requirements for gathering wild algae and the applicable inspection procedure.[^80]
+
 ## Section 4 Livestock Production
 
-###### Art. 15[^72] Requirements for livestock farming
+###### Art. 15[^81] Requirements for livestock farming
 
-<sup>1</sup> <sup></sup>Bovine species, including bubalus and bison species, equine species, sheep, goats, porcine species and poultry shall be kept in accordance with the provisions on regular outdoor exercise of Article 75 DPO[^73] and the requirements according to Annex 6 DPO. The provisions on particularly animal friendly housing systems of Article 74 DPO and the requirements of Annex 6 DPO apply to the keeping of rabbits.[^74]
+<sup>1<sup></sup></sup> Bovine species, including bubalus and bison species, equine species, sheep, goats, porcine species and poultry shall be kept in accordance with the provisions on regular outdoor exercise of Article 75 DPO[^82] and the requirements according to Annex 6 DPO. The provisions on particularly animal friendly housing systems of Article 74 DPO and the requirements of Annex 6 DPO apply to the keeping of rabbits.[^83]
 
 <sup>2</sup>
 
 The EAER may issue additional regulations for:
 
-- a. livestock housing;
-- b. stock-keeping and breeding;
-- c. grazing and outdoor runs.
+- livestock housing;
+- stock-keeping and breeding;
+- grazing and outdoor runs.
 
-<sup>3</sup> Rules for stockfarming may also be issued for the other categories of livestock.[^75]
+<sup>3</sup> Rules for stockfarming may also be issued for the other categories of livestock.[^84]
 
-###### Art. 15a[^76] Tethering
+###### Art. 15a[^85] Tethering
 
 <sup>1</sup> It is not permitted to keep animals tethered.
 
@@ -320,47 +337,49 @@ The EAER may issue additional regulations for:
 
 In agreement with the certification body, however, the following may be kept tethered:
 
-- a. individual animals for a limited period for reasons of safety or animal welfare;
-- b.[^77] animals of the bovine species, provided the provisions on regular outdoor exercise laid down in Article 75 DPO[^78] are complied with.
+- individual animals for a limited period for reasons of safety or animal welfare;
+- b.[^86] animals of the bovine species, provided the provisions on regular outdoor exercise laid down in Article 75 DPO[^87] are complied with.
 
-<sup>3</sup> ...[^79]
+<sup>3</sup> ...[^88]
 
-###### Art. 15b[^80] Summer pasture
+###### Art. 15b[^89] Summer pasture
 
-If animals are put to summer pasture, the summer pasture must be on organic holdings. In special cases, the summer pasture may be on holdings which comply with the requirements of Articles 26–34 DPO[^81].
+<sup>1</sup> If animals are put to summer pasture, the requirements of Articles 26–33 DPO<sup>[^90]</sup> must be complied with. If possible, the summer pasture must be on organic holdings.
 
-###### Art. 16[^82] Principles of livestock feeding
+<sup>2</sup> If animals are not put to summer pasture on organic holdings, it must be ensured that the products manufactured in accordance with this Ordinance are labelled as organic only if a guarantee of a separate goods flow can be provided.
+
+###### Art. 16[^91] Principles of livestock feeding
 
 <sup>1</sup> The fodder must meet the physiological nutritional requirements of the livestock at various stages of their development and must be intended to ensure quality production rather than maximising production.
 
 <sup>2</sup> Force-feeding and keeping of livestock under conditions which could lead to anaemia is not permitted.
 
-###### Art. 16a[^83] Feedingstuffs
+###### Art. 16a[^92] Feedingstuffs
 
-<sup>1</sup> The Department shall lay down which feedingstuffs are permitted and how feedingstuffs are used.
+<sup>1</sup> The EAER shall lay down which feedingstuffs are permitted and how feedingstuffs are used.
 
-<sup>2</sup> It may prohibit the use of certain feed additives and processing aids, and certain processing methods.[^84]
+<sup>2</sup> It may prohibit the use of certain feed additives and processing aids, and certain processing methods.[^93]
 
 <sup>3</sup>
 
 In derogation from the principle laid down in Article 3 letter c, it may authorise feed additives and processing aids which have been produced using genetically modified organisms if:
 
 - a. they cannot be replaced by other substances; and
-- b. they are not available on the market manufactured in any other way.[^85]
+- b. they are not available on the market manufactured in any other way.[^94]
 
-<sup>4</sup> The purchase of feedingstuffs to supplement the holding’s own feed stocks is permitted. Purchases must be from organically produced crops and if possible from the same region. For the purposes of harmonisation with the relevant EU legislation, the Department may make provision that a limited percentage of non-organic animal feedingstuffs may be purchased.[^86]
+<sup>4</sup> The purchase of feedingstuffs to supplement the holding’s own feed stocks is permitted. Purchases must be from organically produced crops and if possible from the same region. For the purposes of harmonisation with the relevant EU legislation, the EAER may make provision that a limited percentage of non-organic animal feedingstuffs may be purchased.[^95]
 
-<sup>5</sup> The addition of feedingstuffs from conversion holdings is permitted on average up to a maximum of 30 per cent of the ration of individual categories of production animal, as dry matter. If this feedingstuff is from the holding itself, the amount may be 60 per cent, and, where this is a conversion holding, 100 per cent.[^87]
+<sup>5</sup> The addition of feedingstuffs from conversion holdings is permitted on average up to a maximum of 30 per cent of the ration of individual categories of production animal, as dry matter. If this feedingstuff is from the holding itself, the amount may be 60 per cent, and, where this is a conversion holding, 100 per cent.[^96]
 
-<sup>6</sup> In case of proven fodder yield losses, especially due to exceptional weather conditions, the directly affected livestock farmer may use non-organic fodder for a limited period with the prior written agreement of the certification body, provided that the livestock farmer is able to satisfy the certification body that insufficient organic fodder is available. If whole areas are affected by fodder yield losses, FOAG may also grant permission for the area.[^88]
+<sup>6</sup> In case of proven fodder yield losses, especially due to exceptional weather conditions, the directly affected livestock farmer may use non-organic fodder for a limited period with the prior written agreement of the certification body, provided that the livestock farmer is able to satisfy the certification body that insufficient organic fodder is available. If whole areas are affected by fodder yield losses, the Federal Office for Agriculture (FOAG) may also grant permission for the area.[^97]
 
 <sup>7</sup> Fodder ingredients must be left natural and fodder preparation methods used must be as natural and energy-saving as possible. Feedingstuffs may not contain any traces of genetically modified organisms or of secondary products of genetically modified organisms which proportionally are higher than the maximum levels for unavoidable impurities laid down in legislation on feedingstuffs.
 
-<sup>8</sup> Animals in nomadic herds and animals put out to summer pasture may temporarily graze on non-organically farmed areas. The amount of fodder consumed, as dry matter, may not exceed 10 per cent of the total annual fodder intake.[^89]
+<sup>8</sup> Sheep may temporarily graze in nomadic herds on non-organically farmed areas. The amount of fodder consumed, as dry matter, may not exceed 10 per cent of the total annual fodder intake.[^98]
 
-<sup>9</sup> The proportion of non-organically grown fodder may amount to 10 per cent of the total fodder consumption for retired horses.[^90]
+<sup>9</sup> The proportion of non-organically grown fodder may amount to 10 per cent of the total fodder consumption for retired horses.[^99]
 
-###### Art. 16b[^91] Specific rules for nutrition
+###### Art. 16b[^100] Specific rules for nutrition
 
 <sup>1</sup> Ruminants must receive at least 60 per cent of fodder dry matter in the form of roughage, fresh or dried fodder or silage.
 
@@ -368,17 +387,17 @@ In derogation from the principle laid down in Article 3 letter c, it may authori
 
 <sup>3</sup> For poultry, the feed formula used in the fattening stage must consist of 65 percent grain and grain legumes (their products and by-products) as well as oil seeds (their products and by-products).
 
-###### Art. 16c[^92] Reproduction
+###### Art. 16c[^101] Reproduction
 
 <sup>1</sup> The health and productivity (life output) of livestock and the quality of livestock products must be promoted by the selection of suitable breeds and breeding methods.
 
 <sup>2</sup> Reproduction of livestock must be based on natural methods.
 
-<sup>3</sup> Artificial insemination is permitted. Other forms of artificial or otherwise influenced reproduction (e.g. embryo transfer) are not permitted. They may be used with the prior written agreement of the certification body if this is necessary to preserve endangered genetic resources. Affected animals and their products may not be marketed with any reference to organic farming.[^93]
+<sup>3</sup> Artificial insemination is permitted. Other forms of artificial or otherwise influenced reproduction (e.g. embryo transfer) are not permitted. They may be used with the prior written agreement of the certification body if this is necessary to preserve endangered genetic resources. Affected animals and their products may not be marketed with any reference to organic farming.[^102]
 
-<sup>4</sup> No livestock produced from embryo transfer shall be brought in, with the exception of animals of the bovine species in a rearing contract with a non-organic holding. In this case, the animals must return to the original holding after a period laid down in the contract. Animals from embryo transfer which were already kept on the holding before conversion of the holding may still be kept until their departure according to the provisions of this Ordinance.[^94]
+<sup>4</sup> No livestock produced from embryo transfer shall be brought in, with the exception of animals of the bovine species in a rearing contract with a non-organic holding. In this case, the animals must return to the original holding after a period laid down in the contract. Animals from embryo transfer which were already kept on the holding before conversion of the holding may still be kept until their departure according to the provisions of this Ordinance.[^103]
 
-###### Art. 16d[^95] Animal health
+###### Art. 16d[^104] Animal health
 
 <sup>1</sup>
 
@@ -395,9 +414,9 @@ Disease prevention must be based on the following principles:
 
 The use of veterinary medicinal products in organic stockfarming shall comply with the following principles:
 
-- a. Phytotherapeutic products (e.g. plant extracts, excluding antibiotics, or plant essences), homeopathic products (e.g. plant, animal and mineral substances) and trace elements and products laid down by the Department for this purpose shall be used in preference to chemically-synthesised allopathic veterinary medicinal products or antibiotics, provided that their therapeutic effect is shown to be effective for the species of animal and the condition for which the treatment is intended.
+- a. Phytotherapeutic products (e.g. plant extracts, excluding antibiotics, or plant essences), homeopathic products (e.g. plant, animal and mineral substances) and trace elements and products laid down by the EAER for this purpose shall be used in preference to chemically-synthesised allopathic veterinary medicinal products or antibiotics, provided that their therapeutic effect is shown to be effective for the species of animal and the condition for which the treatment is intended.
 - b. If the use of the products listed in letter a should not prove to be effective in combating illness or injury, but treatment is essential to prevent suffering or distress to the animal, chemically-synthesised allopathic veterinary medicinal products or antibiotics may be used under the responsibility of a veterinarian.
-- c.[^96] The use of coccidiostatics and the use of hormones or similar substances to control reproduction (e.g. induction or synchronisation of oestrus), or for other purposes, is not permitted. Nevertheless, hormones may be administered to an individual animal as a form of therapeutic veterinary treatment.
+- c.[^105] The use of coccidiostatics and the use of hormones or similar substances to control reproduction (e.g. induction or synchronisation of oestrus), or for other purposes, is not permitted. Nevertheless, hormones may be administered to an individual animal as a form of therapeutic veterinary treatment.
 - d. The use of chemically-synthesised allopathic veterinary medicinal products or antibiotics for preventive treatments is not permitted.
 
 <sup>4</sup> The type of product (including an indication of the active pharmacological substances involved) together with details of the diagnosis, the method of administration, the duration of the treatment and the prescribed withdrawal period must be recorded clearly and indelibly in writing in the treatment book.
@@ -406,29 +425,29 @@ The use of veterinary medicinal products in organic stockfarming shall comply wi
 
 <sup>6</sup> Vaccination and worming is permitted where there is an existing animal health risk.
 
-<sup>7</sup> ...[^97]
+<sup>7</sup> ...[^106]
 
 <sup>8</sup> The withdrawal period between the last administration of a chemically-synthesised allopathic veterinary medicinal product under normal conditions of use, and the production of organically produced foodstuffs from such animals must be twice the legal withdrawal period. This does not apply to the use of products to dry up cows with udder problems.
 
-<sup>9</sup> With the exception of vaccinations, treatments for parasites, anaesthetic agents, pain relief treatments and treatments as part of state livestock epidemic programmes, where an animal or group of animals receives more than three courses of treatments with chemically-synthesised allopathic veterinary medicinal products or antibiotics within one year (or more than one course of treatment if their production lifecycle is less than one year), the livestock concerned, or produce derived from them, shall not be sold as being produced in accordance with this Ordinance, and the livestock must undergo the conversion periods laid down in Article 16*f* paragraph 2.[^98]
+<sup>9</sup> With the exception of vaccinations, treatments for parasites, anaesthetic agents, pain relief treatments and treatments as part of state livestock epidemic programmes, where an animal or group of animals receives more than three courses of treatments with chemically-synthesised allopathic veterinary medicinal products or antibiotics within one year (or more than one course of treatment if their production lifecycle is less than one year), the livestock concerned, or produce derived from them, shall not be sold as being produced in accordance with this Ordinance, and the livestock must undergo the conversion periods laid down in Article 16*f* paragraph 2.[^107]
 
-###### Art. 16e[^99] Zootechnical measures
+###### Art. 16e[^108] Zootechnical measures
 
 <sup>1</sup> Zootechnical procedures shall be kept to the minimum. They must be carried out by qualified personnel at the age most appropriate for the animal.
 
-<sup>2</sup> Procedures such as docking tails, clipping teeth and, in the case of poultry, beaks, toes and wings, castration, the dehorning of adult animals and the use of nose rings and the fitting of clips and wires in the nose ring for pigs is not permitted.[^100]
+<sup>2</sup> Procedures such as docking tails, clipping teeth and, in the case of poultry, beaks, toes and wings, castration, the dehorning of adult animals and the use of nose rings and the fitting of clips and wires in the nose ring for pigs is not permitted.[^109]
 
-<sup>2bis</sup> In justified cases, the dehorning of adult animals for safety reasons is permitted, provided that it is conducted properly under anaesthetic by a veterinary surgeon and not during the months of May, June, July and August.[^101]
+<sup>2bis</sup> In justified cases, the dehorning of adult animals for safety reasons is permitted, provided that it is conducted properly under anaesthetic by a veterinary surgeon and not during the months of May, June, July and August.[^110]
 
 <sup>3</sup>
 
 The following procedures may be carried out on individual animals:
 
 - a. attaching elastic bands to the tails of sheep, if this is necessary to improve the health, welfare or hygiene of the livestock;
-- b.[^102] dehorning of young animals, except for yaks, water buffalo and bison, under anaesthetic, if this is necessary for reasons of safety;
-- c.[^103] castration in order to maintain the quality of products.
+- b.[^111] dehorning of young animals, except for yaks, water buffalo and bison, under anaesthetic, if this is necessary for reasons of safety;
+- c.[^112] castration in order to maintain the quality of products.
 
-###### Art. 16e<sup>bis</sup>[^104] Practical trials relating to vaccination against sexual odour
+###### Art. 16e<sup>bis</sup>[^113] Practical trials relating to vaccination against sexual odour
 
 <sup>1</sup> For the period up to 31 December 2012, FOAG may authorise limited practical trials on organic holdings for vaccination against sexual odour, particularly for the purpose of researching questions relating to ethology, efficiency, profitability and product quality.
 
@@ -438,9 +457,9 @@ The following procedures may be carried out on individual animals:
 
 <sup>4</sup> FOAG may lay down further requirements and conditions for the practical trials.
 
-###### Art. 16f[^105] Origin of production animals
+###### Art. 16f[^114] Origin of production animals
 
-<sup>1</sup> Only production animals which come from organic holdings may be kept. This does not apply to horses for riding and draught horses, hobby animals, and animals of the bovine species in rearing contract with a non-organic holding. In this case, the animals must return to the original holding after a period laid down in the contract.[^106]
+<sup>1</sup> Only production animals which come from organic holdings may be kept. This does not apply to horses for riding and draught horses, hobby animals, and animals of the bovine species in rearing contract with a non-organic holding. In this case, the animals must return to the original holding after a period laid down in the contract.[^115]
 
 <sup>2</sup>
 
@@ -452,7 +471,7 @@ Production animals which do not come from organic holdings, and which are brough
 - d. poultry for meat production, brought in when less than three days old, for at least 56 days;
 - e. poultry for egg production for at least 6 weeks.
 
-<sup>3</sup> ...[^107]
+<sup>3</sup> ...[^116]
 
 <sup>4</sup> When insufficient numbers of organically reared animals are available for supplementing natural growth or for the renewal of the herd or flock, in agreement with the certification body, female nulliparous young animals from non-organic-production stockfarms may be brought in throughout the year subject to a maximum of 10 per cent of the adult equine or bovine livestock, including bubalus and bison species, or 20 per cent of the adult porcine, ovine or caprine livestock. For organic holdings with fewer than 10 bovine or equine animals or with fewer than five porcine, ovine or caprine animals, renewal shall be limited to one animal per year.
 
@@ -460,35 +479,35 @@ Production animals which do not come from organic holdings, and which are brough
 
 With the prior written agreement of the certification body, a holding may house animals from non-organic holdings up to a maximum of 40 per cent of the total number when animals from organic holdings are not available in the following cases:
 
-- a. major expansion of stock keeping;
-- b. change of breed;
-- c. development of a new branch of animal production;
-- d. necessity of a substitute calf for a mother or fester cow;
-- e. danger that a particular breed will be lost to agriculture.[^108]
+- major expansion of stock keeping;
+- change of breed;
+- development of a new branch of animal production;
+- necessity of a substitute calf for a mother or fester cow;
+- danger that a particular breed will be lost to agriculture.[^117]
 
-<sup>6</sup> In the case of a high mortality rate caused by an epidemic or catastrophic circumstances, with the prior written agreement of the certification body, livestock numbers may be renewed or reconstituted with animals from non-organic holdings, when animals from organic holdings are not available.[^109]
+<sup>6</sup> In the case of a high mortality rate caused by an epidemic or catastrophic circumstances, with the prior written agreement of the certification body, livestock numbers may be renewed or reconstituted with animals from non-organic holdings, when animals from organic holdings are not available.[^118]
 
 <sup>7</sup> Males for breeding may be bought in from non-organic-production holdings at any time.
 
-<sup>8</sup> If insufficient numbers of birds from organic holdings are available, poultry from non-organic holdings may be purchased in order to reconstitute livestock numbers, provided that the chicks are installed no later than three days after birth.[^110]
+<sup>8</sup> If insufficient numbers of birds from organic holdings are available, poultry from non-organic holdings may be purchased in order to reconstitute livestock numbers, provided that the chicks are installed no later than three days after birth.[^119]
 
-###### Art. 16g[^111] Minimum age at slaughter for poultry
+###### Art. 16g[^120] Minimum age at slaughter for poultry
 
 <sup>1</sup>
 
 For poultry, the minimum age at slaughter shall be:
 
-- a. 81 days for broilers;
-- b. 49 days for Peking ducks;
-- c. 70 days for female Muscovy ducks;
-- d. 84 days for male Muscovy ducks;
-- e. 92 days for mallards;
-- f. 94 days for guineafowl;
-- g. 140 days for turkeys and geese.
+- 81 days for broilers;
+- 49 days for Peking ducks;
+- 70 days for female Muscovy ducks;
+- 84 days for male Muscovy ducks;
+- 92 days for mallards;
+- 94 days for guineafowl;
+- 140 days for turkeys and geese.
 
 <sup>2</sup> Producers who do not apply these minimum slaughter ages must use slow-growing strains.
 
-###### Art. 16h[^112] Beekeeping and beekeeping products
+###### Art. 16h[^121] Beekeeping and beekeeping products
 
 <sup>1</sup> The EAER may allow exceptions to the principle of total organic production and total organic conversion for beekeeping.
 
@@ -496,7 +515,17 @@ For poultry, the minimum age at slaughter shall be:
 
 <sup>3</sup> It may require that products produced in certain areas or regions may not be marketed with the reference to organic farming.
 
-# Chapter 2a[^113] Requirements for the Processing of Foodstuffs and Animal Feedingstuffs
+## Section 5[^122] Aquaculture
+
+###### Art. 16h<sup>bis</sup>
+
+The EAER may issue provisions on:
+
+- a. the requirements for the production and reproduction of algae produced in aquaculture;
+- b. the requirements for the production, origin, livestock feeding and animal health of aquaculture animals and for animal husbandry practices;
+- c. the applicable inspection procedures.
+
+# Chapter 2a[^123] Requirements for the Processing of Foodstuffs and Animal Feedingstuffs
 
 ###### Art. 16i Specific principles for the production of processed organic foodstuffs
 
@@ -506,7 +535,7 @@ In addition to the general principles laid down in Article 3, the following prin
 - b. The use of foodstuff additives, non-organic ingredients with primarily technical and sensory functions, micronutrients and processing aids must be kept to a minimum and limited to cases where this is a major technological requirement or is for particular nutritional purposes.
 - c. Substances and production processes which could be misleading with regard to the actual nature of the product are not permitted.
 - d. The foodstuffs must be processed with care, preferably using organic, mechanical and physical methods.
-- e.[^114] The use of ingredients or substances that contain or consist of engineered nanomaterials is prohibited.
+- e.[^124] The use of ingredients or substances that contain or consist of engineered nanomaterials is prohibited.
 
 ###### Art. 16j Provisions for the production of processed organic foodstuffs
 
@@ -516,16 +545,16 @@ In addition to the general principles laid down in Article 3, the following prin
 
 Processed organic foodstuffs must meet the following requirements:
 
-- a.[^115] The product must be made predominantly from ingredients of agricultural origin; added water and sodium chloride are not taken into account when deciding whether a product is made predominantly from ingredients of agricultural origin. Yeast and yeast products as well as flavourings shall be included as ingredients of agricultural origin.
-- b.[^116] Additives, processing aids, flavouring substances and flavouring preparations, water, salt, preparations of microorganisms and enzymes, minerals (including trace elements), vitamins and amino acids, and other micronutrients in foodstuffs shall only be used if they have been authorised for use in organic production in accordance with Article 16*k*.
-- c. Only non-organically produced ingredients[^117] which have been authorised according to Article 16*k* are used.
+- a.[^125] The product must be made predominantly from ingredients of agricultural origin; added water and sodium chloride are not taken into account when deciding whether a product is made predominantly from ingredients of agricultural origin. Yeast and yeast products as well as flavourings shall be included as ingredients of agricultural origin.
+- b.[^126] Additives, processing aids, flavouring substances and flavouring preparations, water, salt, preparations of microorganisms and enzymes, minerals (including trace elements), vitamins and amino acids, and other micronutrients in foodstuffs shall only be used if they have been authorised for use in organic production in accordance with Article 16*k*.
+- c. Only non-organically produced ingredients[^127] which have been authorised according to Article 16*k* are used.
 - d. An organic ingredient may not be used together with the same non-organic ingredient or one produced during conversion.
-- e.[^118] ...
+- e.[^128] ...
 - f. the product or its ingredients have not been treated with ionising radiation.
 
 <sup>3</sup> No substances may be used and no processes applied which restore properties lost in the processing and storage of organic foodstuffs or correct the result of negligent processing, or could otherwise be misleading with regard to the actual quality of these products.
 
-<sup>4</sup> The EAER may restrict or prohibit the use of certain processes and treatments.[^119]
+<sup>4</sup> The EAER may restrict or prohibit the use of certain processes and treatments.[^129]
 
 ###### Art. 16k Criteria for the authorisation of products and substances under Article 16j paragraph 2 letters b and c for processing
 
@@ -533,8 +562,8 @@ Processed organic foodstuffs must meet the following requirements:
 
 In agreement with the Federal Department of Home Affairs (FDHA), the EAER shall lay down which products and substances under Article 16*j* paragraph 2 letters b and c are authorised for processing. Products and substances shall be authorised if the following conditions are met:
 
-- a. No permitted alternatives according to this ordinance are available.
-- b. Without these substances and ingredients the foodstuff cannot be produced, or preserved, or specific nutritional requirements cannot be met.
+- No permitted alternatives according to this ordinance are available.
+- Without these substances and ingredients, the foodstuff cannot be produced, or preserved, or specific nutritional requirements cannot be met.
 
 <sup>2</sup> Products and substances under Article 16j paragraph 2 letter b must occur in nature and have undergone only mechanical, physical, biological, enzyme or microbiological processes, unless the products and substances concerned are not available on the market in sufficient quantity or quality from such sources.
 
@@ -542,37 +571,37 @@ In agreement with the Federal Department of Home Affairs (FDHA), the EAER shall 
 
 In derogation from the principle laid down in Article 3 letter c, the EAER may authorise substances under Article 16j paragraph 2 letter b which have been produced using genetically modified organisms if:
 
-- a. they cannot be replaced by other substances; and
-- b. they are not available on the market manufactured in any other way.[^120]
+- they cannot be replaced by other substances; and
+- they are not available on the market manufactured in any other way.[^130]
 
 <sup>3</sup>
 
 Where an ingredient of agricultural origin has not been authorised by the EAER under Article 16*j* paragraph 2 letter c, FOAG may authorise its use in certain end products for a maximum period of six months on application if the provisions of the legislation on foodstuffs are complied with and there is a temporary shortage. The application must show:
 
-- a. that a shortage exists;
-- b. that the end product cannot be manufactured in any other way;
-- c. details of the probable duration of the shortage;
-- d. what measures are to be taken to remedy it.[^121]
+- that a shortage exists;
+- that the end product cannot be manufactured in any other way;
+- details of the probable duration of the shortage;
+- what measures are to be taken to remedy it.[^131]
 
-<sup>4</sup> The authorisation under paragraph 3 may be renewed twice for a maximum of six months each time.[^122]
+<sup>4</sup> The authorisation under paragraph 3 may be renewed twice for a maximum of six months each time.[^132]
 
-<sup>5</sup> The EAER may set out further criteria for authorisation or withdrawal of authorisation for products and substances under paragraph 3.[^123]
+<sup>5</sup> The EAER may set out further criteria for authorisation or withdrawal of authorisation for products and substances under paragraph 3.[^133]
 
-###### Art. 16k<sup>bis</sup>[^124] Specific principles for the production of processed organic animal feedingstuffs
+###### Art. 16k<sup>bis</sup>[^134] Specific principles for the production of processed organic animal feedingstuffs
 
 In addition to the general principles laid down in Article 3, the following principles apply to the production of processed organic animal feedingstuffs:
 
-- a. The use of feed additives and processing aids must be kept to the minimum and limited to cases where this is an essential technological or zootechnical imperative or serves particular nutritional purposes.
-- b. Substances and production methods which could be misleading with regard to the actual quality of the product are not permitted.
-- c. Animal feedingstuffs must be processed with care, if possible using organic, mechanical and physical methods
+- The use of feed additives and processing aids must be kept to the minimum and limited to cases where this is an essential technological or zootechnical imperative or serves particular nutritional purposes.
+- Substances and production methods which could be misleading with regard to the actual quality of the product are not permitted.
+- Animal feedingstuffs must be processed with care, if possible using organic, mechanical and physical methods
 
-###### Art. 16l Provisions for the production of processed organic animal feedingstuffs[^125]
+###### Art. 16l Provisions for the production of processed organic animal feedingstuffs[^135]
 
 <sup>1</sup> The production of processed organic animal feedingstuffs must be carried out separately in time or space from the production of non-organic feedingstuffs.
 
 <sup>2</sup> An organic animal feed material may not be used together with the same non-organically produced animal feed material.
 
-<sup>2bis</sup> Animal feed materials which are used or further processed in the production of organic animal feedingstuffs must not have been produced using chemically synthesised solvents.[^126]
+<sup>2bis</sup> Animal feed materials which are used or further processed in the production of organic animal feedingstuffs must not have been produced using chemically synthesised solvents.[^136]
 
 <sup>3</sup> No substances may be used and no processes employed which restore properties lost in the processing and storage of organic feedingstuffs or correct the result of careless processing, or could otherwise be misleading with regard to the actual nature of these products.
 
@@ -580,37 +609,37 @@ In addition to the general principles laid down in Article 3, the following prin
 
 Only organically produced substrates may be used for the production of organic yeast. Other products and substances shall only be used if they are authorised under Article 16*k* for use in organic processing.
 
-###### Art. 16n[^127] Provisions for the production of organic wine
+###### Art. 16n[^137] Provisions for the production of organic wine
 
-<sup>1</sup> The Department shall lay down which methods, practices and processes are authorised for the production of organic wine.
+<sup>1</sup> The EAER shall lay down which methods, practices and processes are authorised for the production of organic wine.
 
-<sup>2</sup> FOAG may lay down that the use of sulphur dioxide is permitted for certain geographical areas, up to the maximum values laid down in the legislation on foodstuffs, if abnormal weather conditions in a particular crop year affect the health of organic grapes in these areas due to serious bacterial or fungal infestation and if this means that more sulphur dioxide than in previous years has to be used in order to obtain a comparable end product.[^128]
+<sup>2</sup> FOAG may lay down that the use of sulphur dioxide is permitted for certain geographical areas, up to the maximum values laid down in the legislation on foodstuffs, if abnormal weather conditions in a particular crop year affect the health of organic grapes in these areas due to serious bacterial or fungal infestation and if this means that more sulphur dioxide than in previous years has to be used in order to obtain a comparable end product.[^138]
 
-# Chapter 3[^129] Labelling
+# Chapter 3[^139] Labelling
 
-###### Art. 17 Products not intended for human consumption[^130]
+###### Art. 17 Products not intended for human consumption[^140]
 
 <sup>1</sup>
 
 Products which are not intended for human consumption may only be labelled as organic products if:
 
-- a. the labelling clearly refers to the agricultural production;
+- the labelling clearly refers to the agricultural production;
 - b. they were organically produced or prepared or imported in accordance with Article 22;
-- c.[^131] they were produced, prepared, imported, stored or marketed by an operator who is subject to an inspection system laid down in Chapter 5;
-- d.[^132] ...
+- c.[^141] they were produced, prepared, imported, stored or marketed by an operator who is subject to an inspection system laid down in Chapter 5;
+- d.[^142] ...
 
-<sup>2</sup> The Department may lay down additional rules for feedingstuffs, plant propagating material and seeds for cultivation.[^133]
+<sup>2</sup> The EAER may lay down additional rules for feedingstuffs, plant propagating material and seeds for cultivation.[^143]
 
-<sup>3</sup> ...[^134]
+<sup>3</sup> ...[^144]
 
-###### Art. 18[^135] Processed foodstuffs
+###### Art. 18[^145] Processed foodstuffs
 
 <sup>1</sup>
 
 The indications laid down in Article 2 paragraph 2 may be used in the product description for processed foodstuffs provided that:
 
-- a. the foodstuff meets the requirements laid down in Article 16*j*;
-- b. at least 95 per cent by weight of the ingredients of agricultural origin were organically produced;
+- the foodstuff meets the requirements laid down in Article 16*j*;
+- at least 95 per cent by weight of the ingredients of agricultural origin were organically produced;
 
 <sup>2</sup> The indications laid down in Article 2 paragraph 2 may be used in the list of ingredients, provided that the foodstuff meets the requirements laid down in Article 16*j* paragraph 1 and paragraph 2 letters a, b and d–f.
 
@@ -628,15 +657,15 @@ The indications laid down in Article 2 paragraph 2 may be used in the list of in
 
 <sup>6</sup> The indications and percentage information laid down in paragraph 5 must appear in the same colour and in the same size and style of lettering as the other information in the list of ingredients.
 
-###### Art. 18a[^136] Flavourings
+###### Art. 18a[^146] Flavourings
 
 For flavourings, the indications specified in Article 2 paragraph 2 may be used only if they are flavouring preparations or natural flavouring substances authorised for processing in accordance with Article 16*k* and their flavouring components and carriers are all organic.
 
-###### Art. 19[^137]
+###### Art. 19[^147]
 
-###### Art. 20 Products from holdings under conversion[^138]
+###### Art. 20 Products from holdings under conversion[^148]
 
-<sup>1</sup> Products labelled in accordance with Articles 17 or 18 paragraph 1 which were produced in holdings under conversion must also be marked with the indication ‘produced during conversion to organic farming’.[^139]
+<sup>1</sup> Products labelled in accordance with Articles 17 or 18 paragraph 1 which were produced in holdings under conversion must also be marked with the indication ‘produced during conversion to organic farming’.[^149]
 
 <sup>2</sup> Products from holdings under conversion may not be labelled as organic products until four months after the date of conversion.
 
@@ -644,15 +673,15 @@ For flavourings, the indications specified in Article 2 paragraph 2 may be used 
 
 <sup>4</sup> The colour, size and style of lettering of the reference to conversion may not be more prominent than the product description. The words ‘organic farming’ may not stand out more than the words ‘produced during conversion to’; the colour, size and style of lettering of references to organic farming may not be more prominent than the reference to conversion.
 
-<sup>5</sup> Ingredients of agricultural origin produced in holdings under conversion may be indicated as such by reference to the conversion in the other indications laid down in Article 18 paragraphs 2 and 3. They may not be included in the total percentage of organic ingredients laid down in Article 18 paragraph 5.[^140]
+<sup>5</sup> Ingredients of agricultural origin produced in holdings under conversion may be indicated as such by reference to the conversion in the other indications laid down in Article 18 paragraphs 2 and 3. They may not be included in the total percentage of organic ingredients laid down in Article 18 paragraph 5.[^150]
 
-<sup>6</sup> A reference to organic farming shall only appear in the product description if the product contains no more than one ingredient of agricultural origin.[^141]
+<sup>6</sup> A reference to organic farming shall only appear in the product description if the product contains no more than one ingredient of agricultural origin.[^151]
 
 <sup>7</sup> Products from holdings undergoing conversion in stages may omit the reference to conversion in their labelling once the relevant parcels have been under conversion for two years, provided that all sectors of the holding are under conversion.
 
-###### Art. 21[^142]
+###### Art. 21[^152]
 
-###### Art. 21a[^143] Labelling of feedingstuffs
+###### Art. 21a[^153] Labelling of feedingstuffs for production animals[^154]
 
 <sup>1</sup>
 
@@ -664,16 +693,47 @@ The indications laid down in Article 2 paragraph 2 may be used on processed anim
 
 <sup>2</sup> In the case of processed animal feedingstuffs which do not comply with one of the requirements laid down in paragraph 1 letters b or c, only the indication ‘may be used in organic farming in accordance with the Organic Farming Ordinance’ may be used.
 
-###### Art. 21b[^144] Further labelling requirements of feedingstuffs[^145]
+###### Art. 21b[^155] Further labelling requirements of feedingstuffs for production animals[^156]
 
 The indications referred to in Article 21a must meet the following requirements:
 
-- a. they must not be more prominent than the description or name of the animal feedingstuff due to their colour, format or style of lettering;
-- b. with reference to the organic matter, they must indicate in the same field of vision the percentage of animal feedingstuffs which were produced on organic land and the percentage of animal feedingstuffs which were produced on land under conversion;
-- c.[^146] ...
+- they must not be more prominent than the description or name of the animal feedingstuff due to their colour, format or style of lettering;
+- with reference to the organic matter, they must indicate in the same field of vision the percentage of animal feedingstuffs which were produced on organic land and the percentage of animal feedingstuffs which were produced on land under conversion;
+- c.[^157] ...
 - d. they must give a list of the names of the animal feed materials produced organically or under conversion to organic farming.
 
-###### Art. 21c[^147] Common labelling provisions
+###### Art. 21b<sup>bis</sup>[^158] Labelling of feedingstuffs for pets
+
+<sup>1</sup>
+
+The indications laid down in Article 2 paragraph 2 may be used in the product description and the details on the composition for processed feedingstuffs for pets provided that:
+
+- a. the feedingstuff meets the requirements laid down in Articles 16a paragraphs 2 and 7, 16*k*<sup>bis</sup> and 16*l*; and
+- b. at least 95 per cent by weight of the ingredients of agricultural origin were organically produced.
+
+<sup>2</sup>
+
+The indications laid down in Article 2 paragraph 2 may be used only in the details on the composition for processed feedingstuffs for pets provided that:
+
+- a. less than 95 per cent by weight of the ingredients of agricultural origin were organically produced;
+- b. only feed additives and processing aids permitted under Article 16*a* are used in the processing of the feedingstuff; and
+- c. the feedingstuff meets the requirements laid down in Articles 16*a* paragraphs 2 and 7, 16*k*<sup>bis</sup> and 16*l*.
+
+<sup>3</sup>
+
+The indications laid down in Article 2 paragraph 2 may be used in the details on the composition and in the same field of vision as the product description provided that:
+
+- a. the main ingredient is a game or fishing product;
+- b. all other ingredients of agricultural origin are purely organic; and
+- c. the feedingstuff meets the requirements laid down in Articles 16*a* paragraphs 2 and 7, 16*k*<sup>bis</sup> and 16*l*.
+
+<sup>4</sup> It must be stated in the details on the composition which animal feed materials are organically produced.
+
+<sup>5</sup> If an indication is used in accordance with paragraph 2 or 3, the reference to organic production may only be made in connection with the organic ingredients. The total percentage of organic ingredients in the ingredients of agricultural origin must be given in the details on the composition.
+
+<sup>6</sup> The indications and percentage information laid down in paragraph 5 must appear in the same colour and in the same size and style of lettering as the other information in the details on the composition.
+
+###### Art. 21c[^159] Common labelling provisions
 
 <sup>1</sup>
 
@@ -683,7 +743,7 @@ The code number of the certification body responsible for the operator who carri
 - b. It must contain an indication referring to organic production.
 - c. It must contain a reference number issued by the Swiss accreditation body or by the competent authority in the case of products certified by bodies abroad.
 
-<sup>2</sup> FOAG may issue instructions regarding the format of code numbers.[^148]
+<sup>2</sup> FOAG may issue instructions regarding the format of code numbers.[^160]
 
 # Chapter 4 Imported Products
 
@@ -691,24 +751,24 @@ The code number of the certification body responsible for the operator who carri
 
 Imported products may be labelled as organic products if:
 
-- a.[^149] they have been produced and prepared in accordance with rules which are equivalent to those laid down in Chapters 2, 2*a* and 3;
-- b.[^150] their production is subject to an inspection and certification procedure which is equivalent to that laid down in Chapter 5 or corresponds to the inspection and certification procedure for groups of operators under Articles 34–36 of Regulation (EU) 2018/848.[^151]
+- a.[^161] they have been produced and prepared in accordance with rules which are equivalent to those laid down in Chapters 2, 2*a* and 3;
+- b.[^162] their production is subject to an inspection and certification procedure which is equivalent to that laid down in Chapter 5 or corresponds to the inspection and certification procedure for groups of operators under Articles 34–36 of Regulation (EU) 2018/848.[^163]
 
 ###### Art. 23 List of countries
 
-<sup>1</sup> FOAG shall draw up a list of countries which are able to guarantee that their products meet the conditions laid down in Article 22.[^152]
+<sup>1</sup> FOAG shall draw up a list of countries which are able to guarantee that their products meet the conditions laid down in Article 22.[^164]
 
 <sup>2</sup> The list shall indicate for each country the competent authority and the recognised certification bodies. The products, regions or operators may also be specified.
 
-###### Art. 23a[^153] Recognition of certification bodies and inspection authorities not on the list of countries
+###### Art. 23a[^165] Recognition of certification bodies and inspection authorities not on the list of countries
 
-<sup>1</sup> Certification bodies and inspection authorities which, on the basis of the procedure laid down in Article 46 of Regulation (EU) 2018/848[^154] have been recognised by the EU and are included in Annex II to Commission Implementing Regulation (EU) 2021/2325[^155] as amended from time to time, are recognised. They may certify that the imported products meet the conditions laid down in Article 22 letter a.[^156]
+<sup>1</sup> Certification bodies and inspection authorities which, on the basis of the procedure laid down in Article 46 of Regulation (EU) 2018/848[^166] have been recognised by the EU and are included in Annex II to Commission Implementing Regulation (EU) 2021/1378[^167] as amended from time to time, are recognised. They may certify that the imported products meet the conditions laid down in Article 22 letter a.[^168]
 
-<sup>2</sup> FOAG may on request recognise further certification bodies and inspection authorities by including them on a list where they are not on the list in accordance with paragraph 1 and not included in the list referred to in Article 23, provided the certification bodies and inspection authorities can prove that the products in question meet the conditions laid down in Article 22.[^157]
+<sup>2</sup> FOAG may on request recognise further certification bodies and inspection authorities by including them on a list where they are not on the list in accordance with paragraph 1 and not included in the list referred to in Article 23, provided the certification bodies and inspection authorities can prove that the products in question meet the conditions laid down in Article 22.[^169]
 
-<sup>3</sup> Requests to be included on the list must be submitted to FOAG. The documentation must contain all the information required to verify whether the certification bodies and inspection authorities meet the conditions of Article 22.[^158]
+<sup>3</sup> Requests to be included on the list must be submitted to FOAG. The documentation must contain all the information required to verify whether the certification bodies and inspection authorities meet the conditions of Article 22.[^170]
 
-<sup>4</sup> For each certification body and inspection authority under paragraph 2, FOAG shall detail in the list the relevant countries, code numbers, product categories and exceptions and any restriction on the term of validity.[^159]
+<sup>4</sup> For each certification body and inspection authority under paragraph 2, FOAG shall detail in the list the relevant countries, code numbers, product categories and exceptions and any restriction on the term of validity.[^171]
 
 <sup>5</sup>
 
@@ -724,9 +784,9 @@ The recognised certification bodies and inspection authorities are obliged:
 
 <sup>8</sup> They must submit an annual report to FOAG by 31 March of each year.
 
-###### Art. 24[^160] Certificate of inspection
+###### Art. 24[^172] Certificate of inspection
 
-<sup>1</sup> For imports, a certificate of inspection must be issued in the EU system for the electronic certification of the import of organic products (Traces) in accordance with Commission Delegated Regulation (EU) 2021/2306.[^161] Where a consignment is to be split into several batches before assessment, an extract from the certificate of inspection in Traces must be issued for each batch resulting from the split.[^162]
+<sup>1</sup> For imports, a certificate of inspection must be issued in the EU system for the electronic certification of the import of organic products (Traces) in accordance with Commission Delegated Regulation (EU) 2021/2306.[^173] Where a consignment is to be split into several batches before assessment, an extract from the certificate of inspection in Traces must be issued for each batch resulting from the split.[^174]
 
 <sup>2</sup> Switzerland uses the EU’s Traces information system.
 
@@ -734,17 +794,17 @@ The recognised certification bodies and inspection authorities are obliged:
 
 <sup>4</sup> In cases in which the Traces information system does not work, certificates of inspection and extracts from certificates of inspection may be issued and endorsed without using Traces.
 
-<sup>5</sup> The EAER shall regulate the certificates of inspection and extracts from certificates of inspection in Traces as well as the procedures.[^163]
+<sup>5</sup> The EAER shall regulate the certificates of inspection and extracts from certificates of inspection in Traces as well as the procedures.[^175]
 
-<sup>6</sup> FOAG may facilitate or cancel the obligation to issue the certificate of inspection for imports from countries under Article 23 or for imports that have been certified by bodies under Article 23*a* paragraph 2.[^164]
+<sup>6</sup> FOAG may facilitate or cancel the obligation to issue the certificate of inspection for imports from countries under Article 23 or for imports that have been certified by bodies under Article 23*a* paragraph 2.[^176]
 
-###### Art. 24a[^165]
+###### Art. 24a[^177]
 
 # Chapter 5 Inspection Procedure
 
 ## Section 1 Obligations of Operators
 
-###### Art. 24a<sup>bis</sup>[^166] General obligations
+###### Art. 24a<sup>bis</sup>[^178] General obligations
 
 <sup>1</sup>
 
@@ -757,7 +817,8 @@ The operator is obliged:
 - e. where the operator or his sub-contractor change certification body, to accept transfer of inspection documents to the new certification body;
 - f. where the operator or his sub-contractor withdraw from the inspection system, to immediately inform the relevant competent authority and the certification body;
 - g. where the operator or his sub-contractor withdraw from the inspection system, to accept that his inspection dossier will be kept for at least five years;
-- h. to inform the relevant certification body immediately of any irregularities or infringements which affect the organic status of his products or of organic products which he has obtained from other operators or sub-contractors.
+- h. to inform the relevant certification body immediately of any irregularities or infringements which affect the organic status of his products or of organic products which he has obtained from other operators or sub-contractors;
+- i.[^179] where the operator uses non-organic products and substances in organic foodstuffs and feedingstuffs, and this may pose a risk of contamination by organisms or products under Article 3 letter c numbers 1–3, a confirmation that the products and substances are not genetically modified organisms and that they were not produced from or by genetically modified organisms must be obtained from the vendor.
 
 <sup>2</sup> The operator must declare in writing that he complies with the obligations laid down in paragraph 1. The declaration must also record the description and measures laid down in Annex 1 No 1.1. paragraph 1.
 
@@ -768,13 +829,13 @@ The operator is obliged:
 Producers shall be obliged:
 
 - a. to keep accounts;
-- b.[^167] to keep detailed records of plant production, livestock production and use of fodder and agrochemicals;
+- b.[^180] to keep detailed records of plant production, livestock production and use of fodder and agrochemicals;
 - c. to store only production agents which are authorised for use in organic farming on the organic holding or, in the case of fruit- and vine-growing holdings, on the organic production unit;
 - d. to grant certification body inspectors access to all production areas and parcels, to allow them to see farm accounts and relevant documentation and to provide them with all information necessary for inspection purposes.
 
-<sup>2</sup> The conditions laid down in the Annex also apply.[^168]
+<sup>2</sup> The conditions laid down in the Annex also apply.[^181]
 
-###### Art. 26[^169] Preparation, import and export operators
+###### Art. 26[^182] Preparation, import and export operators
 
 <sup>1</sup>
 
@@ -790,34 +851,34 @@ Preparation, import and export operators shall be obliged:
 
 <sup>3</sup> The conditions laid down in Annex 1 also apply.
 
-###### Art. 27 Marketing operators and storage operators[^170]
+###### Art. 27 Marketing operators and storage operators[^183]
 
 <sup>1</sup>
 
-Marketing operators and storage operators are obliged:[^171]
+Marketing operators and storage operators are obliged:[^184]
 
-- a.[^172] to be able to provide documentation from a certified production, preparation, marketing, storage or import operator for all products which are subject to this Ordinance;
+- a.[^185] to be able to provide documentation from a certified production, preparation, marketing, storage or import operator for all products which are subject to this Ordinance;
 - b. to store products which are not subject to this Ordinance separately;
 - c. to take all measures necessary to identify batches of goods and to prevent confusion with products which have not been produced in accordance with this Ordinance;
-- [tab] d.[^173]for inspection purposes, to grant the certification body access to business premises and to allow them to inspect accounts and relevant documents and provide all information pertinent to the inspection.
+- [tab] d.[^186]for inspection purposes, to grant the certification body access to business premises and to allow them to inspect accounts and relevant documents and provide all information pertinent to the inspection.
 
-<sup>2</sup> The conditions laid down in the Annex also apply.[^174]
+<sup>2</sup> The conditions laid down in the Annex also apply.[^187]
 
-###### Art. 27a[^175] Special requirements for the inspection of animal products
+###### Art. 27a[^188] Special requirements for the inspection of animal products
 
 <sup>1</sup> For meat production, all necessary inspections must be carried out at all stages of production, slaughter, cutting and any other preparation up to the sale to the consumer, to ensure that, as far as technically possible, the origin and position of the animal products in the production, processing and preparation chain can be certified from the unit of production of the livestock to the final packaging and/or labelling unit.
 
 <sup>2</sup> For products other than meat, the special certification measures are laid down in the Annex.
 
-## Section 2 Requirements for Certification Bodies[^176]
+## Section 2 Requirements for Certification Bodies[^189]
 
-###### Art. 28[^177] Requirements and conditions
+###### Art. 28[^190] Requirements and conditions
 
 <sup>1</sup>
 
 Certification bodies must apply to be licensed by FOAG for their activities under this Ordinance. In order to be licensed, the certification bodies must:
 
-- a. be accredited for their activities in accordance with the Ordinance on Accreditation and Designation of 17 June 1996[^178];
+- a. be accredited for their activities in accordance with the Ordinance on Accreditation and Designation of 17 June 1996[^191];
 - b. have an established organisation and certification and inspection procedures (standard inspection programme) which, in particular, establish criteria that are binding on the operators subject to inspection, and a suitable programme of measures applicable if irregularities are noted;
 - c. have the expertise, equipment and infrastructure necessary to undertake the inspection and certification activities in accordance with this Ordinance;
 - d. have a sufficient number of employees who have sufficient expertise and knowledge of the elements affecting the organic status of products;
@@ -830,16 +891,16 @@ Certification bodies must apply to be licensed by FOAG for their activities unde
 
 <sup>4</sup> FOAG may suspend or revoke the licence of a certification body if the certification body does not fulfil the requirements and conditions. FOAG shall notify the Swiss Accreditation Service (SAS) immediately of its decision.
 
-###### Art. 29[^179] Certification bodies of other states
+###### Art. 29[^192] Certification bodies of other states
 
-<sup>1</sup> After consultation with the SAS, FOAG shall approve certification bodies of other states so they may carry out their activities on Swiss territory if these are able to prove they hold a qualification equivalent to that required in Switzerland.[^180]
+<sup>1</sup> After consultation with the SAS, FOAG shall approve certification bodies of other states so they may carry out their activities on Swiss territory if these are able to prove they hold a qualification equivalent to that required in Switzerland.[^193]
 
 <sup>2</sup>
 
 In particular, the certification bodies must:
 
-- a.[^181] fulfil the requirements and conditions laid down in Article 28;
-- b.[^182] ...
+- a.[^194] fulfil the requirements and conditions laid down in Article 28;
+- b.[^195] ...
 - c. be familiar with the relevant Swiss legislation.
 
 <sup>3</sup> The application for approval must include confirmation that the requirements laid down in paragraphs 1 and 2 are fulfilled.
@@ -858,9 +919,9 @@ FOAG may place a time limit on approval and make it subject to conditions. In pa
 
 <sup>6</sup> FOAG may withdraw approval if the requirements, obligations and conditions are not fulfilled.
 
-## Section 3 Obligations of Certification Bodies[^183]
+## Section 3 Obligations of Certification Bodies[^196]
 
-###### Art. 30[^184] Inspections
+###### Art. 30[^197] Inspections
 
 <sup>1</sup> The certification body shall carry out one inspection per operator at least once a year, or at least twice a year in the case of conversion in stages. It shall check to ensure that all operators subject to certification obligations fully comply with the provisions of this Ordinance.
 
@@ -868,7 +929,7 @@ FOAG may place a time limit on approval and make it subject to conditions. In pa
 
 <sup>3</sup> At least 10 per cent of all inspection visits carried out under paragraphs 1 and 2 must be unannounced.
 
-###### Art. 30a[^185] Sampling
+###### Art. 30a[^198] Sampling
 
 <sup>1</sup> The certification body must take samples and test them for production materials or production methods or traces thereof which are not permitted in organic production, if there is any suspicion that such production materials or methods are being used.
 
@@ -876,7 +937,7 @@ FOAG may place a time limit on approval and make it subject to conditions. In pa
 
 <sup>3</sup> The number of samples which the certification body must take and test each year must amount to at least 5 per cent of the number of operators subject to its inspection. The selection of operators from whom samples are to be taken shall be in accordance with the general risk assessment for non-compliance with the provisions governing organic production. The general risk assessment shall include all stages of production, preparation and sale.
 
-###### Art. 30a<sup>bis</sup>[^186] Risk assessment of operators
+###### Art. 30a<sup>bis</sup>[^199] Risk assessment of operators
 
 The certification bodies shall submit to FOAG documentation concerning their risk assessment procedure for operators subject to their inspection. The risk assessment shall take account of the results of earlier inspections, the quantity of affected products and the risk of mixing organic with non-organic goods. The risk assessment shall be the basis for establishing:
 
@@ -885,7 +946,7 @@ The certification bodies shall submit to FOAG documentation concerning their ris
 - c. the inspection visits carried out under Article 30 paragraph 3 which are unannounced;
 - d. the operators on whom unannounced inspections and visits are to be carried out.
 
-###### Art. 30a<sup>ter</sup>[^187] Certificate
+###### Art. 30a<sup>ter</sup>[^200] Certificate
 
 <sup>1</sup> The certification body under Articles 23*a*, 28 or 29 or, if appropriate, the inspection authority under Article 23*a* shall issue a relevant certificate to each operator subject to its inspections which meets the requirements of this Ordinance in its area of operations. The certificate must indicate, as a minimum, the identity of the operator, the category of products to which the certificate applies and the expiry date of the certificate.
 
@@ -895,45 +956,46 @@ Product categories are:
 
 - a. unprocessed plants and plant products, including seeds and other plant propagating material;
 - b. animals and unprocessed animal products;
-- c. processed agricultural products intended for use as food;
-- d. feedingstuffs;
-- e. wine;
-- f. other products.
+- c. algae and unprocessed aquaculture products;
+- d. processed agricultural products and processed aquaculture products intended for use as food;
+- e. feedingstuffs;
+- f. wine;
+- g. other products.<sup>[^201]</sup>
 
 <sup>3</sup> The certificate may also be issued in electronic form provided that its authenticity is guaranteed by a recognised electronic method which is proof against forgery.
 
 <sup>4</sup> The certification bodies have a duty to publish a general, up-to-date list of valid certificates. FOAG may specify where the certificates must be published.
 
-###### Art. 30b[^188] Inspection measures
+###### Art. 30b[^202] Inspection measures
 
 <sup>1</sup>
 
 The certification body shall take appropriate inspection measures, particularly with regard to flows of goods and residues of unauthorised agrochemicals, if:
 
-- a. in accordance with Article 7 or 9, organic farming methods are not being used on the entire holding; or
-- b. in accordance with Article 13*a*, non-organic plant propagating material is being used.
+- in accordance with Article 7 or 9, organic farming methods are not being used on the entire holding; or
+- in accordance with Article 13*a*, non-organic plant propagating material is being used.
 
-<sup>2</sup> The Department may lay down minimum requirements for these inspection measures.
+<sup>2</sup> The EAER may lay down minimum requirements for these inspection measures.
 
-###### Art. 30c[^189] Report
+###### Art. 30c[^203] Report
 
 A report on every inspection or control shall be drawn up and countersigned by the person responsible for the operator.
 
-###### Art. 30d[^190] List of inspected operators
+###### Art. 30d[^204] List of inspected operators
 
 <sup>1</sup>
 
 The certification bodies shall keep an updated list of operators subject to their inspection. The list shall contain in particular, the following information:
 
-- a. name and address of the operator;
-- b. type of activity and products;
-- c. in the case of organic holdings, all parcels of land and the date when unauthorised agrochemicals were last used on them.
+- name and address of the operator;
+- type of activity and products;
+- in the case of organic holdings, all parcels of land and the date when unauthorised agrochemicals were last used on them.
 
 <sup>2</sup> The certification bodies shall send to FOAG and cantonal food inspection agencies by 31 January each year a list of operators who have undergone an inspection as at 31 December of the previous year and those which are newly listed for the current year, and shall present a concise annual report, in particular on the agreements in connection with the exemptions under Article 16*a* paragraph 6, 16*c* paragraph 3, 16*e* paragraph 2, 16*f* paragraphs 5 and 6. FOAG may issue instructions relating to this.
 
-<sup>3</sup> The Federal Department of Economic Affairs, Education and Research (EAER) may enact regulations concerning the transmission of data referred to in paragraphs 1 and 2.[^191]
+<sup>3</sup> The EAER may enact regulations concerning the transmission of data referred to in paragraphs 1 and 2.[^205]
 
-###### Art. 30e[^192] Obligation to notify and exchange of information
+###### Art. 30e[^206] Obligation to notify and exchange of information
 
 <sup>1</sup> If the operator or his contractors are inspected by different certification bodies, or by a third party commissioned by them, then the participating certification bodies shall exchange the relevant information concerning the operations which they have inspected among themselves or with the third parties commissioned by them.
 
@@ -943,7 +1005,7 @@ The certification bodies shall keep an updated list of operators subject to thei
 
 <sup>4</sup> The new certification body shall ensure that the operator has rectified any non-conformities noted in the report of the previous certification body or is in the process of doing so.
 
-<sup>4bis</sup> The certification body shall notify FOAG and the competent cantonal executive authority of its decisions under Articles 7–9 of this Ordinance.[^193]
+<sup>4bis</sup> The certification body shall notify FOAG and the competent cantonal executive authority of its decisions under Articles 7–9 of this Ordinance.[^207]
 
 <sup>5</sup>
 
@@ -955,13 +1017,13 @@ In the following cases, the certification body shall notify FOAG and the compete
 
 <sup>6</sup> FOAG and the competent cantonal food inspection agency may require the certification body to provide any other information concerning irregularities or infringements. The certification body shall transmit this information immediately.
 
-# Chapters 6 and 7[^194] ...
+# Chapters 6 and 7[^208] ...
 
 # Chapter 8 Final Provisions
 
 ## Section 1 Enforcement
 
-###### Art. 31[^195] FOAG
+###### Art. 31[^209] FOAG
 
 <sup>1</sup> FOAG shall implement this Ordinance subject to Article 34. If no foodstuffs are involved, FOAG shall implement this Ordinance in accordance with the legislation on agriculture.
 
@@ -977,7 +1039,7 @@ FOAG:
 
 <sup>3</sup> It may call in experts.
 
-###### Art. 32[^196] Supervision of the certification bodies
+###### Art. 32[^210] Supervision of the certification bodies
 
 <sup>1</sup>
 
@@ -990,11 +1052,11 @@ The supervisory activities of FOAG shall include in particular:
 
 <sup>3</sup> In terms of its supervisory activities, FOAG shall ensure that the requirements laid down in Articles 28 and 29 paragraph 2 are fulfilled.
 
-<sup>4</sup> ...[^197]
+<sup>4</sup> ...[^211]
 
 <sup>5</sup> It may draw up instructions for the certification bodies. The instructions shall also include a catalogue to harmonise action taken by the certification bodies in the event of irregularities.
 
-###### Art. 33[^198] Annual inspection of the certification bodies
+###### Art. 33[^212] Annual inspection of the certification bodies
 
 FOAG shall conduct an annual inspection of the certification bodies authorised in Switzerland under Articles 28 and 29 if this is not provided for as part of accreditation. FOAG shall check in particular:
 
@@ -1007,27 +1069,33 @@ FOAG shall conduct an annual inspection of the certification bodies authorised i
   - 3. information exchange with other certification bodies or third parties commissioned by them and with the authorities responsible for enforcement,
   - 4. conduct of initial and follow-up inspections of the operators subject to their inspections,
   - 5. application and pursuance of measures taken under Article 32 paragraph 6 in case of irregularities or infringements,
-  - 6.[^199] compliance with the provisions of the Data Protection Act of 25 September 2020[^200].
+  - 6.[^213] compliance with the provisions of the Data Protection Act of 25 September 2020[^214].
 
-###### Art. 33a[^201] Information system for organic seeds and plant propagating material
+###### Art. 33a[^215] Information system for organic seeds and organic plant propagating material
 
 <sup>1</sup>
 
-The Research Institute of Organic Farming (FiBL) Frick operates an information system ‘OrganicXseeds’ for organic seeds and plant propagating material. This information system:
+The FiBL operates an information system for organic seeds and organic plant propagating material, with the exception of seedlings. The information system makes it possible to:
 
-- a. makes it possible to register organically produced propagating material; new registrations must be applied for by the supplier;
-- b. provides evidence of current availability of organically produced propagating material.
+- register organic seeds and plant propagating material at the supplier’s request;
+- provide evidence of availability of organic seeds and plant propagating material;
+- categorise the species, sub-species and uses according to the degree of their availability;
+- publish a list of species, sub-species or varieties for which a sufficient quantity of organic seeds or organic plant propagating material is available;
+- apply for exemption permits for non-organic seeds and non-organic plant propagating material; and
+- record the quantity and varieties for which an exemption permit for non-organic seeds and non-organic plant propagating material has been issued.
 
-<sup>2</sup> Access to the information system and downloading of information on the current availability of organically produced propagating material are free of charge to users.
+<sup>2</sup> Access to the information system and downloading of information on the availability are free of charge.
 
 <sup>3</sup>
 
-The Department shall also regulate in particular:
+In particular, the EAER may regulate:
 
-- a. the conditions for entry of a variety in the information system;
-- b. access to the data.
+- the conditions for entry of a variety in the information system;
+- access to the data;
+- the manner in which varieties are categorised;
+- publication of the list in accordance with paragraph 1 letter d.
 
-###### Art. 34[^202] Cantons
+###### Art. 34[^216] Cantons
 
 <sup>1</sup> The cantonal food inspection agencies shall implement this Ordinance in accordance with the legislation on foodstuffs.
 
@@ -1039,9 +1107,9 @@ The Department shall also regulate in particular:
 
 <sup>5</sup> Failure to comply with the provisions of the legislation on animal protection, waters protection, environmental protection and nature and cultural heritage must be established by means of a legally-binding decision.
 
-###### Art. 34a[^203] Enforcement for animal feedingstuffs
+###### Art. 34a[^217] Enforcement for animal feedingstuffs
 
-<sup>1</sup> FOAG shall be responsible for enforcing the provisions of this Ordinance with regard to animal feedingstuffs at all stages of animal feedingstuffs production, processing and marketing as part of regulation under Article 70 of the Ordinance on Animal Feedingstuffs of 26 October 2011[^204].
+<sup>1</sup> FOAG shall be responsible for enforcing the provisions of this Ordinance with regard to animal feedingstuffs at all stages of animal feedingstuffs production, processing and marketing as part of regulation under Article 70 of the Ordinance on Animal Feedingstuffs of 26 October 2011[^218].
 
 <sup>2</sup> If FOAG notes infringements with regard to animal feedingstuffs, it shall take the necessary administrative measures. It shall inform the competent cantonal food inspection agency and the certification bodies.
 
@@ -1049,79 +1117,79 @@ The Department shall also regulate in particular:
 
 ###### Art. 35
 
-...[^205]
+...[^219]
 
 ## Section 3 Transitional Provisions
 
-###### Art. 36[^206]
+###### Art. 36[^220]
 
-###### Art. 36a[^207]
+###### Art. 36a[^221]
 
-###### Art. 37[^208]
+###### Art. 37[^222]
 
-###### Art. 38 Wine growing and plant production[^209]
+###### Art. 38 Wine growing and plant production[^223]
 
-<sup>1</sup> Individual parcels of land devoted to wine growing may be managed organically independently from the rest of the holding until 31 December 2008, provided proof of ecological performance in according with Articles 11–25 DPO[^210] is provided for the rest of the holding.[^211]
+<sup>1</sup> Individual parcels of land devoted to wine growing may be managed organically independently from the rest of the holding until 31 December 2008, provided proof of ecological performance in according with Articles 11–25 DPO[^224] is provided for the rest of the holding.[^225]
 
-<sup>1bis</sup> Holdings which, on the basis of paragraph 1 of the transitional provisions, managed individual wine-growing parcels organically independently of the rest of the holding in 2008, may continue to manage these parcels organically on the same conditions until 31 December 2011.[^212]
+<sup>1bis</sup> Holdings which, on the basis of paragraph 1 of the transitional provisions, managed individual wine-growing parcels organically independently of the rest of the holding in 2008, may continue to manage these parcels organically on the same conditions until 31 December 2011.[^226]
 
-<sup>2</sup> ...[^213]
+<sup>2</sup> ...[^227]
 
-<sup>3</sup> The certification body shall take appropriate inspection measures, particularly with regard to flows of goods and residues of unauthorised agrochemicals. The Department may lay down minimum requirements for these inspection measures.
+<sup>3</sup> The certification body shall take appropriate inspection measures, particularly with regard to flows of goods and residues of unauthorised agrochemicals. The EAER may lay down minimum requirements for these inspection measures.
 
-<sup>4</sup> The certification body shall notify FOAG of the holdings under paragraph 1 immediately following initiation of the inspection procedure.[^214]
+<sup>4</sup> The certification body shall notify FOAG of the holdings under paragraph 1 immediately following initiation of the inspection procedure.[^228]
 
-###### Art. 39[^215] Seeds and vegetative reproduction material
+###### Art. 39[^229] Seeds and vegetative reproduction material
 
 Seeds and plant propagating material which were ordered before 1 January 2004 in derogation from Article 13*a* may still be used after this date.
 
-###### Art. 39a and 39b[^216]
+###### Art. 39a and 39b[^230]
 
-###### Art. 39c[^217] Compliance with generally recognised rules of stockfarming
+###### Art. 39c[^231] Compliance with generally recognised rules of stockfarming
 
 Until stockfarming regulations laid down in Article 15 paragraph 3 are enacted, the generally recognised rules of organic farming shall be complied with.
 
-###### Art. 39d[^218] Tethering
+###### Art. 39d[^232] Tethering
 
 <sup>1</sup>
 
-Goats may be tethered until 31 December 2022 in buildings that already existed before 1 January 2001 provided that:[^219]
+Goats may be tethered until 31 December 2022 in buildings that already existed before 1 January 2001 provided that:[^233]
 
-- a. the regulations governing regular outdoor exercise are complied with; and
-- b. animals are kept in comfortably littered areas and individually managed.
+- the regulations governing regular outdoor exercise are complied with; and
+- animals are kept in comfortably littered areas and individually managed.
 
-<sup>2</sup> ...[^220]
+<sup>2</sup> ...[^234]
 
-###### Art. 39e[^221]
+###### Art. 39e[^235]
 
-###### Art. 39f[^222]
+###### Art. 39f[^236]
 
-###### Art. 39g[^223]
+###### Art. 39g[^237]
 
-###### Art. 39h[^224] Animals from embryo transfer
+###### Art. 39h[^238] Animals from embryo transfer
 
 Animals from embryo transfer which were already kept on the holding before 1 January 2001 may still be kept until their departure according to the provisions of this Ordinance.
 
-###### Art. 39i[^225]
+###### Art. 39i[^239]
 
-###### Art. 39j[^226] Labelling
+###### Art. 39j[^240] Labelling
 
 The following transitional periods apply to the labelling of products:
 
-- a.[^227] Until 31 December 2012, the code number for the certification body under the previous law may be given. Products and packaging may continue to be supplied to consumers from 1 January 2013 until stocks run out.
+- a.[^241] Until 31 December 2012, the code number for the certification body under the previous law may be given. Products and packaging may continue to be supplied to consumers from 1 January 2013 until stocks run out.
 - b. Yeast and yeast products may be counted as ingredients of non-agricultural origin until 31 December 2013.
 
-###### Art. 39k[^228] Labelling of animal feedingstuffs
+###### Art. 39k[^242] Labelling of animal feedingstuffs
 
 <sup>1</sup> Animal feedingstuffs may be labelled in accordance with existing legislation until 31 December 2014.
 
 <sup>2</sup> Existing stocks of animal feedingstuffs on 1 January 2015 which are labelled in accordance with existing legislation may continue to be sold until stocks run out or may be fed to animals until the expiry date.
 
-###### Art. 39l[^229] Transitional provisions to the Amendment of 29 October 2014
+###### Art. 39l[^243] Transitional provisions to the Amendment of 29 October 2014
 
 If FOAG has issued an individual authorisation under Article 24 of the current legislation, the products may continue to be marketed as organic products until the individual authorisation expires. Applications for an individual authorisation which were received before 31 December 2014 shall be processed under the terms of the current legislation.
 
-###### Art. 39m[^230] Transitional provision to the Amendment of 18 October 2017
+###### Art. 39m[^244] Transitional provision to the Amendment of 18 October 2017
 
 <sup>1</sup> Until 31 December 2018, certificates of inspection may be issued under the previous law.
 
@@ -1129,9 +1197,15 @@ If FOAG has issued an individual authorisation under Article 24 of the current l
 
 <sup>3</sup> The Swiss certification bodies that were already operating under this Ordinance before the Amendment of 18 October 2017 comes into force and which are accredited under Article 28 paragraph 1 letter a are deemed to be licensed as certification bodies under Article 28 paragraph 1.
 
-###### Art. 39n[^231] Transitional provision to the Amendment of 2 November 2022
+###### Art. 39n[^245] Transitional provision to the Amendment of 2 November 2022
 
 Until 31 December 2023, certificates may be issued under Article 30*a*<sup>ter</sup> of the previous law.
+
+###### Art. 39o[^246] Transitional provisions to the Amendment of 6 November 2024
+
+<sup>1</sup> Until 31 December 2029, notification in accordance with Article 13*a* paragraph 4 is voluntary for ornamentals, seeds for areas reserved for promoting biodiversity, medicinal, culinary and aromatic herbs, and vegetables.
+
+<sup>2</sup> Organic feedingstuffs for pets may be manufactured and labelled in accordance with the previous provisions until 31 December 2025. Stocks available on 31 December 2025 may be supplied until they run out.
 
 ## Section 4 Commencement
 
@@ -1229,7 +1303,7 @@ A plant production record shall be compiled in the form of a register. The regis
 
 2. The measures referred to in 1.1 paragraph 1 letter b shall include the following:
 
-- a. the record laid down in Annex 1 figure 1 DPO[^232];
+- a. the record laid down in Annex 1 figure 1 DPO[^247];
 - b. as regards the spreading of livestock manure, the purchase contracts for farmyard manure referred to in Article 12 paragraphs 4 and 6 with other holdings which provide the ecological services laid down in the DPO;
 - c. a management plan for the organic-production livestock unit.
 
@@ -1245,7 +1319,7 @@ The livestock shall be identified permanently using techniques adapted to each s
 
 ## 3.3 Records
 
-Every stockfarmer shall maintain a register of animals kept as livestock that provides a full description of the herd management system. In the case of animals of the bovine or pig species, buffalo and bison, equidae and animals of the ovine and caprine species, this register may be replaced by the list from the Animal Tracing Database in accordance with Article 36 paragraph 1 letter b of the Ordinance of 3 November 2021[^233] on Identitas AG and the Animal Tracing Database. The register must be made available to the certification body. The register must contain at least the following information:
+Every stockfarmer shall maintain a register of animals kept as livestock that provides a full description of the herd management system. In the case of animals of the bovine or pig species, buffalo and bison, equidae and animals of the ovine and caprine species, this register may be replaced by the list from the Animal Tracing Database in accordance with Article 36 paragraph 1 letter b of the Ordinance of 3 November 2021[^248] on Identitas AG and the Animal Tracing Database. The register must be made available to the certification body. The register must contain at least the following information:
 
 - a. as regards livestock arriving at the holding: origin and date of arrival, conversion period, identification mark, veterinary record;
 - b. as regards livestock leaving the holding: age, number of head, weight in case of slaughter, identification mark and destination;
@@ -1395,230 +1469,245 @@ Annex 2
 [^4]: SR 946.51
 [^5]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
 [^6]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^7]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^8]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^9]: Inserted by No I of the O of 18 Nov. 2009 (AS 2009 6317). Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^10]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^11]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
-[^12]: The name of this administrative unit was modified pursuant to Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. This modification has been made throughout the text.
-[^13]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
-[^14]: Amended by No I of the O of 12 Nov. 2008, in force since 1 Jan. 2009 (AS 2008 5823).
-[^15]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
-[^16]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
-[^17]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
-[^18]: Inserted by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
-[^19]: See however Art. 39g below.
-[^20]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^21]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^22]: Amended by Annex No 1 of the O of 27 May 2020, in force since 1 July 2020 (AS 2020 2229).
-[^23]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^24]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^25]: Inserted by No I of the O of 8 Nov. 2006, in force since 1 Jan. 2007 (AS 2006 4831).
-[^26]: [AS 1981 562; 1991 2345; 1995 1469 Art. 59 No 1; 2003 4181, 4803 Annex No 3; 2003 4181; 2006 2197 Annex No 45. AS 2008 2965 Art. 43]. See now: the FA of 16 Dec. 2005 (SR 455).
-[^27]: SR 814.20
-[^28]: SR 814.01
-[^29]: SR 451
-[^30]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^31]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^32]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^33]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^34]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^35]: SR 910.91
-[^36]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^37]: SR 910.13
-[^38]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^39]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^40]: SR 910.91
-[^41]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^42]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^43]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^44]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^45]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
-[^46]: Inserted by No I of the O of 7 Dec. 1998 (AS 1999 399). Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^47]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^48]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^49]: SR 910.13
-[^50]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^51]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^52]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^53]: Term in accordance with Annex 2 No 6 of the Plant Protection Products Act of 23 June 1999, in force since 1 Aug. 1999 (AS 1999 2045). This modification has been made throughout the text.
-[^54]: Inserted by No I of the O of 18 Nov. 2009 (AS 2009 6317). Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^55]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^56]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^57]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^58]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 No III, 1469 Annex 4 No 54, 1843 4541, 6291, 2008 2155, 4377 Annex 5 No 11, 5271; 2009 401 Annex No 3 2845; 2010 2101. AS 2010 2331 Art. 84]. See now: the O of 12 May 2010 (SR 916.161).
-[^59]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^60]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 5347). Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^61]: SR 910.13
-[^62]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^63]: SR 910.13
-[^64]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^65]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^66]: SR 916.151
-[^67]: Amended by No I of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 399).
-[^68]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 5347). Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^69]: Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
-[^70]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^7]: Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^8]: SR 916.307
+[^9]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^10]: Inserted by No I of the O of 6 Nov. 2024, in force since 1. Jan. 2025 (AS 2024 687).
+[^11]: Inserted by No I of the O of 18 Nov. 2009 (AS 2009 6317). Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^12]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^13]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
+[^14]: The name of this administrative unit was modified pursuant to Art. 16 para. 3 of the Publications Ordinance of 17 Nov. 2004 (AS 2004 4937) on 1 Jan. 2013. This modification has been made throughout the text.
+[^15]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
+[^16]: Amended by No I of the O of 12 Nov. 2008, in force since 1 Jan. 2009 (AS 2008 5823).
+[^17]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
+[^18]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
+[^19]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
+[^20]: Inserted by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
+[^21]: See however Art. 39g below.
+[^22]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^23]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^24]: Amended by Annex No 1 of the O of 27 May 2020, in force since 1 July 2020 (AS 2020 2229).
+[^25]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^26]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^27]: Inserted by No I of the O of 8 Nov. 2006, in force since 1 Jan. 2007 (AS 2006 4831).
+[^28]: [AS 1981 562; 1991 2345; 1995 1469 Art. 59 No 1; 2003 4181, 4803 Annex No 3; 2003 4181; 2006 2197 Annex No 45. AS 2008 2965 Art. 43]. See now: the FA of 16 Dec. 2005 (SR 455).
+[^29]: SR 814.20
+[^30]: SR 814.01
+[^31]: SR 451
+[^32]: Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^33]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^34]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^35]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^36]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^37]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^38]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^39]: SR 910.91
+[^40]: Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^41]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^42]: SR 910.13
+[^43]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^44]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^45]: SR 910.91
+[^46]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^47]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^48]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^49]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^50]: Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
+[^51]: Inserted by No I of the O of 7 Dec. 1998 (AS 1999 399). Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^52]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^53]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^54]: SR 910.13
+[^55]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^56]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^57]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^58]: SR 910.13
+[^59]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^60]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^61]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^62]: Term in accordance with Annex 2 No 6 of the Plant Protection Products Act of 23 June 1999, in force since 1 Aug. 1999 (AS 1999 2045). This modification has been made throughout the text.
+[^63]: Inserted by No I of the O of 18 Nov. 2009 (AS 2009 6317). Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^64]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^65]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^66]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^67]: [AS 2005 3035, 4097, 5211; 2006 4851; 2007 821 No III, 1469 Annex 4 No 54, 1843 4541, 6291, 2008 2155, 4377 Annex 5 No 11, 5271; 2009 401 Annex No 3 2845; 2010 2101. AS 2010 2331 Art. 84]. See now: the O of 12 May 2010 (SR 916.161).
+[^68]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^69]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 5347). Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^70]: SR 910.13
 [^71]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^72]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^73]: SR 910.13
-[^74]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^75]: Amended by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
-[^76]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^77]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^78]: SR 910.13
-[^79]: Repealed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
-[^80]: Inserted by No I of the O of 7 Nov. 2001 (AS 2001 3542). Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^81]: SR 910.13
-[^82]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^83]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^84]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^85]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^86]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^87]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^88]: Amended by No I of the O of 23 Nov. 2005, in force since 1 Jan. 2006 (AS 2005 5527).
-[^89]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
-[^90]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^91]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^72]: SR 910.13
+[^73]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^74]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^75]: SR 916.151
+[^76]: Amended by No I of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 399).
+[^77]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 5347). Repealed by No I of the O of 6 Nov. 2024, with effect from 1 Jan. 2025 (AS 2024 687).
+[^78]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 5347). Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^79]: Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^80]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^81]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^82]: SR 910.13
+[^83]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^84]: Amended by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
+[^85]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^86]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^87]: SR 910.13
+[^88]: Repealed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
+[^89]: Inserted by No I of the O of 7 Nov. 2001 (AS 2001 3542). Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^90]: SR 910.13
+[^91]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
 [^92]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^93]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
-[^94]: Amended by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
-[^95]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^96]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^97]: Repealed by No I of the O of 26 Oct. 2011, with effect from 1 Jan. 2012 (AS 2011 5309).
-[^98]: Amended by No I of the O of 12 Nov. 2008, in force since 1 Jan. 2009 (AS 2008 5823).
-[^99]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^100]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^101]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^102]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^103]: Amended by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
-[^104]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^105]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^106]: Amended by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
-[^107]: Repealed by No I of the O of 10 Nov. 2004, with effect from 1 Jan. 2005 (AS 2004 4891).
-[^108]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
-[^109]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
-[^110]: Inserted by No I of the O of 23 Nov. 2005 (AS 2005 5527). Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
-[^111]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^112]: Inserted by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
+[^93]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^94]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^95]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^96]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^97]: Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^98]: Inserted by No I of the O of 14 Nov. 2007 (AS 2007 6181). Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^99]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^100]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^101]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^102]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
+[^103]: Amended by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
+[^104]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^105]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^106]: Repealed by No I of the O of 26 Oct. 2011, with effect from 1 Jan. 2012 (AS 2011 5309).
+[^107]: Amended by No I of the O of 12 Nov. 2008, in force since 1 Jan. 2009 (AS 2008 5823).
+[^108]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^109]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^110]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^111]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^112]: Amended by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
 [^113]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^114]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^115]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^116]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^117]: Term in accordance with No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^118]: Repealed by Annex No 1 of the O of 27 May 2020, with effect from 1 July 2020 (AS 2020 2229).
-[^119]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^120]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^121]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^122]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^123]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^124]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^125]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^126]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^127]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^128]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^129]: Title of Sections 1–5 removed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
-[^130]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^131]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
-[^132]: Repealed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
-[^133]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Amended by No I of the O of 12 Nov. 2008, in force since 1 Jan. 2009 (AS 2008 5823).
-[^134]: Inserted by No I of the O of 7 Nov. 2001 (AS 2001 3542). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
-[^135]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^136]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^137]: Repealed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
-[^138]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^139]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^140]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^141]: Amended by No I of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 399).
+[^114]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^115]: Amended by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
+[^116]: Repealed by No I of the O of 10 Nov. 2004, with effect from 1 Jan. 2005 (AS 2004 4891).
+[^117]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
+[^118]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
+[^119]: Inserted by No I of the O of 23 Nov. 2005 (AS 2005 5527). Amended by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
+[^120]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^121]: Inserted by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
+[^122]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^123]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^124]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^125]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^126]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^127]: Term in accordance with No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^128]: Repealed by Annex No 1 of the O of 27 May 2020, with effect from 1 July 2020 (AS 2020 2229).
+[^129]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^130]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^131]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^132]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^133]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^134]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^135]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^136]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^137]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^138]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^139]: Title of Sections 1–5 removed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
+[^140]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^141]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
 [^142]: Repealed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
-[^143]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 5347). Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^144]: Inserted by No I of the O of 26 Nov. 2003, in force since 1 July 2004 (AS 2003 5347).
+[^143]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Amended by No I of the O of 12 Nov. 2008, in force since 1 Jan. 2009 (AS 2008 5823).
+[^144]: Inserted by No I of the O of 7 Nov. 2001 (AS 2001 3542). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
 [^145]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^146]: Repealed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
-[^147]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^148]: Inserted by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
+[^146]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^147]: Repealed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
+[^148]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
 [^149]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^150]: Amended by No I of the O of 2. Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^151]: Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on production and labelling of organic products and repealing Council Regulation (EC) No 834/2007, OJ L 150 of 14.6.2018, p. 1; last amended by Commission Delegated Regulation (EU) 2022/474, OJ L 98 of 25.3.2022, p. 1.
-[^152]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
-[^153]: Inserted by No I of the O of 18 Nov. 2009 (AS 2009 6317). Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^154]: See footnote to Art. 22 let. b.
-[^155]: Commission Implementing Regulation (EU) 2021/2325 of 16 December 2021 establishing, pursuant to Regulation (EU) 2018/848 of the European Parliament and of the Council, the list of third countries and the list of control authorities and control bodies that have been recognised under Article 33(2) and (3) of Council Regulation (EC) No 834/2007 for the purpose of importing organic products into the Union; amended by OJ L 465 of 29.12.2021, p. 8.
-[^156]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^157]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
-[^158]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
-[^159]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
-[^160]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^161]: Commission Delegated Regulation (EU) 2021/2306 of 21 October 2021 supplementing Regulation (EU) 2018/848 of the European Parliament and of the Council with rules on the official controls in respect of consignments of organic products and in-conversion products intended for import into the Union and on the certificate of inspection, OJ L 461 of 27.12.2021, p. 13; last amended by Commission Delegated Regulation (EU) 2022/760, OJ L 139 of 18.5.2022, p. 13.
-[^162]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^163]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
+[^150]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^151]: Amended by No I of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 399).
+[^152]: Repealed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
+[^153]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 5347). Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^154]: Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^155]: Inserted by No I of the O of 26 Nov. 2003, in force since 1 July 2004 (AS 2003 5347).
+[^156]: Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^157]: Repealed by No I of the O of 18 Nov. 2009, with effect from 1 Jan. 2010 (AS 2009 6317).
+[^158]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^159]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^160]: Inserted by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
+[^161]: Amended by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^162]: Amended by No I of the O of 2. Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^163]: Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on production and labelling of organic products and repealing Council Regulation (EC) No 834/2007, OJ L 150 of 14.6.2018, p. 1; last amended by Commission Delegated Regulation (EU) 2022/474, OJ L 98 of 25.3.2022, p. 1.
 [^164]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
-[^165]: Inserted by No I of the O of 26 June 2002 (AS 2002 1939). Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6083).
-[^166]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^167]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^168]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^169]: Amended by No I of the O of 12 Nov. 2008, in force since 1 Jan. 2009 (AS 2008 5823).
-[^170]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
-[^171]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
-[^172]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
-[^173]: Inserted by No I of the O of 8 Nov. 2006, in force since 1 Jan. 2007 (AS 2006 4831).
-[^174]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^175]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^176]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^177]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^178]: SR 946.512
-[^179]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^180]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^181]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^182]: Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6083).
-[^183]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^184]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^185]: Inserted by No I of the O of 27 Oct. 2010 (AS 2010 5859). Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^186]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^187]: Inserted by No I of the O of 29 Oct. 2014 (AS 2014 3969). Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^188]: Inserted by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
-[^189]: Inserted by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
-[^190]: Inserted by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
-[^191]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^192]: Inserted by No I of the O of 27 Oct. 2010 (AS 2010 5859). Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^193]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^194]: Repealed by No I of the O of 7 Dec. 1998, with effect from 1 Jan. 1999 (AS 1999 399).
-[^195]: Originally in Chapter 6. Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^196]: Originally in Chapter 7. Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^197]: Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6083).
-[^198]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^199]: Amended by Annex 2 No II 126 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^200]: SR 235.1
-[^201]: Inserted by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
-[^202]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^203]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^204]: SR 916.307
-[^205]: The amendments may be consulted under AS 1997 2498.
-[^206]: Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
-[^207]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
-[^208]: Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
-[^209]: Amended by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, in force since 1 Jan. 2008 (AS 2007 4477).
-[^210]: SR 910.13
-[^211]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
-[^212]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
-[^213]: Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^214]: Inserted by No I of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 399).
-[^215]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
-[^216]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
-[^217]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^218]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
-[^219]: Amended by No I of the O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4181).
-[^220]: Inserted by No I of the O of 7 Nov. 2001 (AS 2001 3542). Repealed by No I of the O of 30 Oct. 2002, with effect from 1 Jan. 2003 (AS 2002 3731).
-[^221]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^222]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 23 Nov. 2005, with effect from 1 Jan. 2006 (AS 2005 5527).
-[^223]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^224]: Inserted by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
-[^225]: Inserted by No I of the O of 23 Nov. 2005 (AS 2005 5527). Repealed by No I of the O of 26 Oct. 2011, with effect from 1 Jan. 2012 (AS 2011 5309).
-[^226]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
-[^227]: Amended by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
-[^228]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
-[^229]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
-[^230]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
-[^231]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
-[^232]: SR 910.13
-[^233]: SR 916.404.1
+[^165]: Inserted by No I of the O of 18 Nov. 2009 (AS 2009 6317). Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^166]: Regulation (EU) 2018/848 of the European Parliament and of the Council of 30 May 2018 on organic production and labelling of organic products and repealing Council Regulation (EC) No 834/2007, OJ L 150 of 14.6.2018, p. 1; last amended by Delegated Regulation (EU) 2023/207, OJ L 29 of 1.2.2023, p. 6.
+[^167]: Commission Implementing Regulation (EU) 2021/2325 of 16 December 2021 establishing, pursuant to Regulation (EU) 2018/848 of the European Parliament and of the Council, the list of third countries and the list of control authorities and control bodies that have been recognised under Article 33(2) and (3) of Council Regulation (EC) No 834/2007 for the purpose of importing organic products into the Union; amended by OJ L 465 of 29.12.2021, p. 8.
+[^168]: Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^169]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
+[^170]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
+[^171]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
+[^172]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^173]: Commission Delegated Regulation (EU) 2021/2306 of 21 October 2021 supplementing Regulation (EU) 2018/848 of the European Parliament and of the Council with rules on the official controls in respect of consignments of organic products and in-conversion products intended for import into the Union and on the certificate of inspection, OJ L 461 of 27.12.2021, p. 13; last amended by Commission Delegated Regulation (EU) 2022/760, OJ L 139 of 18.5.2022, p. 13.
+[^174]: Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^175]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
+[^176]: Amended by No I of the O of 11 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 5459).
+[^177]: Inserted by No I of the O of 26 June 2002 (AS 2002 1939). Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6083).
+[^178]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^179]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^180]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^181]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^182]: Amended by No I of the O of 12 Nov. 2008, in force since 1 Jan. 2009 (AS 2008 5823).
+[^183]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
+[^184]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
+[^185]: Amended by No I of the O of 10 Nov. 2004, in force since 1 Jan. 2005 (AS 2004 4891).
+[^186]: Inserted by No I of the O of 8 Nov. 2006, in force since 1 Jan. 2007 (AS 2006 4831).
+[^187]: Amended by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^188]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^189]: Amended by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^190]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^191]: SR 946.512
+[^192]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^193]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^194]: Amended by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^195]: Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6083).
+[^196]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^197]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^198]: Inserted by No I of the O of 27 Oct. 2010 (AS 2010 5859). Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^199]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^200]: Inserted by No I of the O of 29 Oct. 2014 (AS 2014 3969). Amended by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^201]: Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^202]: Inserted by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
+[^203]: Inserted by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
+[^204]: Inserted by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
+[^205]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^206]: Inserted by No I of the O of 27 Oct. 2010 (AS 2010 5859). Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^207]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^208]: Repealed by No I of the O of 7 Dec. 1998, with effect from 1 Jan. 1999 (AS 1999 399).
+[^209]: Originally in Chapter 6. Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^210]: Originally in Chapter 7. Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^211]: Repealed by No I of the O of 18 Oct. 2017, with effect from 1 Jan. 2018 (AS 2017 6083).
+[^212]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^213]: Amended by Annex 2 No II 126 of the Data Protection Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^214]: SR 235.1
+[^215]: Inserted by No I of the O of 26 Nov. 2003 (AS 2003 5347). Amended by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^216]: Amended by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^217]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^218]: SR 916.307
+[^219]: The amendments may be consulted under AS 1997 2498.
+[^220]: Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
+[^221]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
+[^222]: Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
+[^223]: Amended by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, in force since 1 Jan. 2008 (AS 2007 4477).
+[^224]: SR 910.13
+[^225]: Amended by Annex 9 No 14 of the Direct Payments Ordinance of 23 Oct. 2013, in force since 1 Jan. 2014 (AS 2013 4145).
+[^226]: Inserted by No I of the O of 14 Nov. 2007, in force since 1 Jan. 2008 (AS 2007 6181).
+[^227]: Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^228]: Inserted by No I of the O of 7 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 399).
+[^229]: Amended by No I of the O of 26 Nov. 2003, in force since 1 Jan. 2004 (AS 2003 5347).
+[^230]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 26 Nov. 2003, with effect from 1 Jan. 2004 (AS 2003 5347).
+[^231]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^232]: Inserted by No I of the O of 23 Aug. 2000, in force since 1 Jan. 2001 (AS 2000 2491).
+[^233]: Amended by No I of the O of 31 Oct. 2018, in force since 1 Jan. 2019 (AS 2018 4181).
+[^234]: Inserted by No I of the O of 7 Nov. 2001 (AS 2001 3542). Repealed by No I of the O of 30 Oct. 2002, with effect from 1 Jan. 2003 (AS 2002 3731).
+[^235]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^236]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No I of the O of 23 Nov. 2005, with effect from 1 Jan. 2006 (AS 2005 5527).
+[^237]: Inserted by No I of the O of 23 Aug. 2000 (AS 2000 2491). Repealed by No IV 59 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^238]: Inserted by No I of the O of 7 Nov. 2001, in force since 1 Jan. 2002 (AS 2001 3542).
+[^239]: Inserted by No I of the O of 23 Nov. 2005 (AS 2005 5527). Repealed by No I of the O of 26 Oct. 2011, with effect from 1 Jan. 2012 (AS 2011 5309).
+[^240]: Inserted by No I of the O of 18 Nov. 2009, in force since 1 Jan. 2010 (AS 2009 6317).
+[^241]: Amended by No I of the O of 27 Oct. 2010, in force since 1 Jan. 2011 (AS 2010 5859).
+[^242]: Inserted by No I of the O of 31 Oct. 2012, in force since 1 Jan. 2013 (AS 2012 6353).
+[^243]: Inserted by No I of the O of 29 Oct. 2014, in force since 1 Jan. 2015 (AS 2014 3969).
+[^244]: Inserted by No I of the O of 18 Oct. 2017, in force since 1 Jan. 2018 (AS 2017 6083).
+[^245]: Inserted by No I of the O of 2 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 738).
+[^246]: Inserted by No I of the O of 6 Nov. 2024, in force since 1 Jan. 2025 (AS 2024 687).
+[^247]: SR 910.13
+[^248]: SR 916.404.1
