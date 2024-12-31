@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "810.05.1"
 title: "RÈGLEMENT fixant les normes relatives à la comptabilité, au système d'information, à la révision du reporting annuel et au système de contrôle interne des hôpitaux reconnus d'intérêt public"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/210453/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/256216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18433"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2019 (Actuelle)
-Document généré le : 11.11.2021
+Entrée en vigueur dès le 01.01.2025 (Actuelle)
+Document généré le : 04.11.2025
 
 RÈGLEMENT
 810.05.1
@@ -32,25 +32,33 @@ Chapitre I
 Art. 1
 
 Dispositions générales
-Champ d'application
+Champ d'application 1
 
 1 Sont soumis au présent règlement les établissements hospitaliers vaudois avec participation
 
-financière de l'Etat, inscrits sur la liste LAMal vaudoise pour l'intégralité de leurs missions médicales au
-sens de la liste informative, qu'ils soient constitués en institutions de droit public ou des hôpitaux
-privés reconnus d'intérêt public au sens de l'article 4 de la LPFES[A] (ci-après : les hôpitaux).
+financière de l'Etat inscrits sur la liste LAMal vaudoise, qu'ils soient constitués en institutions de droit
+public ou des hôpitaux privés reconnus d'intérêt public au sens de l'article 4 de la LPFES (ci-après : les
+hôpitaux).
 2 Les modalités particulières prévues par la loi sur les Hospices cantonaux[B] et ses dispositions
 
 d'application sont réservées.
 
-[A] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
+3 Les hôpitaux inscrits sur la liste LAMal vaudoise avec limitation quantitative de leurs missions
 
-public et des réseaux de soins (BLV 810.01)
+médicales ou dont le nombre de cas pour leurs missions médicales est non significatif par rapport à
+leur entière activité font l'objet d'un suivi restreint. Dans ce cas, l'article 7, alinéa 2, lettres b) et c) ne
+s'applique pas.
 [B] Loi du 16.11.1993 sur les Hospices cantonaux (BLV 810.11)
+
+1
+
+Modifié par le règlement du 29.10.2025 entré en vigueur le 01.01.2025
+
+1
 
 Art. 2
 
-But
+But 1
 
 1 Le présent règlement fixe la forme et la teneur des informations comptables, financières et
 
@@ -58,14 +66,12 @@ statistiques que les hôpitaux sont tenus de communiquer à l'Etat, afin de sati
 l'utilisation des subventions.
 2 A cette fin, il définit :
 
-1
-
 a.
 
 les règles relatives à la comptabilité des hôpitaux, notamment les règles particulières liées aux
 investissements, ainsi que le système d'information et de traitement automatique des données
-comptables, financières et statistiques (ci-après : reporting) à l'intention du Service de la santé
-publique (ci-après : SSP) ;
+comptables, financières et statistiques (ci-après : reporting) à l'intention du service en charge de la
+santé (ci-après : le service);
 
 b.
 
@@ -84,13 +90,14 @@ Art. 3
 
 Comptabilité et reporting
 
-Principes et directives comptables
+Principes et directives comptables 1
 
-1 Les hôpitaux remplissent le reporting à l'intention du SSP.
+1 Les hôpitaux remplissent le reporting à l'intention du service.
 2 Ce reporting est dressé conformément aux dispositions légales et aux principes comptables
 
 applicables à la forme juridique que revêt l'établissement ainsi qu'aux directives comptables édictées
-par le SSP. Les directives comptables sont mises à jour au plus tard le 30 juin de l'exercice concerné.
+par le service. Les directives comptables sont mises à jour au plus tard le 30 juin de l'exercice
+concerné.
 3 Les grands hôpitaux au sens de l'article 3, alinéa 2 du Règlement sur les investissements des
 
 établissements hospitaliers figurant sur la liste vaudoise (RIEH)[C], sont tenus de dresser ce reporting
@@ -101,24 +108,30 @@ la liste vaudoise (BLV 810.01.5)
 
 Art. 4
 
-Plan comptable
+Plan comptable 1
 
 1 Les hôpitaux sont tenus d'appliquer le plan comptable de l'association "H+ Les hôpitaux de Suisse",
 
-tel que complété par les directives comptables du SSP. Le plan comptable est mis à jour au plus tard
-le 1er janvier de l'exercice concerné.
+tel que complété par les directives comptables du service. Le plan comptable est mis à jour au plus
+tard le 1er janvier de l'exercice concerné.
+
+1
+
+Modifié par le règlement du 29.10.2025 entré en vigueur le 01.01.2025
+
+2
 
 Art. 5
 
-Règles particulières liées aux charges et produits d'investissements
+Règles particulières liées aux charges et produits d'investissements 1
 
 1 Les charges et produits d'investissements doivent pouvoir être distingués des charges et produits
 
-d'exploitation dans le reporting et comptabilisés conformément aux directives comptables du SSP. Le
-SSP peut, à titre exceptionnel, autoriser un hôpital à utiliser des produits d'investissement pour couvrir
-d'autres charges que des charges d'investissement en cas de besoins avérés. L'hôpital doit motiver ce
-besoin par une demande écrite au SSP et la transmettre au plus tard le 31 mars suivant l'exercice
-comptable concerné.
+d'exploitation dans le reporting et comptabilisés conformément aux directives comptables du
+service. Le service peut, à titre exceptionnel, autoriser un hôpital à utiliser des produits
+d'investissement pour couvrir d'autres charges que des charges d'investissement en cas de besoins
+avérés. L'hôpital doit motiver ce besoin par une demande écrite au service et la transmettre au plus
+tard le 31 mars suivant l'exercice comptable concerné.
 2 Le fonds d'entretien et de rénovation est dissous. Son solde est viré au fonds de réserve
 
 d'investissements.
@@ -128,11 +141,9 @@ d'investissements.
 fonds de réserve pour les investissements. Ce fonds est exclusivement destiné à couvrir les charges
 d'investissement, sous réserve des dispositions prévues à l'alinéa premier.
 
-2
-
 Art. 6
 
-Reporting
+Reporting 1
 
 1 Le reporting se compose des éléments suivants :
 
@@ -152,21 +163,21 @@ exploitation et des annexes (ci-après : reporting annuel) ;
 d.
 
 les informations complémentaires annuelles comprenant notamment les informations relatives au
-personnel, à la révision et au respect des directives comptables du SSP.
+personnel, à la révision et au respect des directives comptables du service.
 
-2 Les formules-types de reporting sont élaborées par le SSP qui les met à jour au plus tard le 30 juin de
+2 Les formules-types de reporting sont élaborées par le service qui les met à jour au plus tard le 30 juin
 
-l'exercice concerné.
+de l'exercice concerné.
 
 Art. 7
 
-Remise des informations et des documents
+Remise des informations et des documents 1
 
-1 Les hôpitaux ont l'obligation de fournir au SSP toutes les pièces et informations utiles à l'appréciation
+1 Les hôpitaux ont l'obligation de fournir au service toutes les pièces et informations utiles à
 
-de leur situation financière.
+l'appréciation de leur situation financière.
 
-2 Ils doivent en particulier remettre au SSP les documents suivants :
+2 Ils doivent en particulier remettre au service les documents suivants :
 
 a.
 
@@ -183,7 +194,13 @@ le reporting annuel et les informations complémentaires. Ces derniers sont acco
 du réviseur et de la déclaration d'intégralité établis sur la base des modèles figurant dans les
 directives comptables, et dûment signés par les personnes responsables.
 
-3 Les hôpitaux doivent également faire parvenir au SSP les documents suivants :
+3 Les hôpitaux doivent également faire parvenir au service les documents suivants :
+
+1
+
+Modifié par le règlement du 29.10.2025 entré en vigueur le 01.01.2025
+
+3
 
 a.
 
@@ -198,33 +215,31 @@ de la révision à l'intention de l'organe suprême de l'hôpital exigés par le
 
 Art. 8
 
-Délai pour la remise des budgets
+Délai pour la remise des budgets 1
 
-1 Les hôpitaux remettent les budgets au SSP au plus tard le 30 avril de chaque année.
+1 Les hôpitaux remettent les budgets au service au plus tard le 30 avril de chaque année.
 
 Art. 9
 
-Délai pour la remise du reporting semestriel
+Délai pour la remise du reporting semestriel 1
 
-1 Les hôpitaux remettent le reporting semestriel au SSP au plus tard le 31 août de chaque année.
-
-3
+1 Les hôpitaux remettent le reporting semestriel au service au plus tard le 31 août de chaque année.
 
 Art. 10
 
-Délai pour la remise du reporting annuel et des informations complémentaires
+Délai pour la remise du reporting annuel et des informations complémentaires 1
 
-1 Les hôpitaux remettent au SSP les documents requis à l'article 7, alinéa 2, lettre c) du présent
+1 Les hôpitaux remettent au service les documents requis à l'article 7, alinéa 2, lettre c) du présent
 
 règlement au plus tard le 30 avril de chaque année.
 
 Art. 11
 
-Délai pour la remise des comptes annuels et des rapports
+Délai pour la remise des comptes annuels et des rapports 1
 
-1 Les hôpitaux remettent au SSP les documents requis à l'article 7, alinéa 3, lettres a) et b) du présent
+1 Les hôpitaux remettent au service les documents requis à l'article 7, alinéa 3, lettres a) et b) du
 
-règlement au plus tard le 30 juin de chaque année.
+présent règlement au plus tard le 30 juin de chaque année.
 
 Chapitre III
 Art. 12
@@ -253,6 +268,13 @@ Indépendance, durée et reconduction du mandat
 
 anonymes et celles relatives aux entreprises de révision soumises à la surveillance de l'Etat sont
 applicables au réviseur du reporting annuel.
+
+1
+
+Modifié par le règlement du 29.10.2025 entré en vigueur le 01.01.2025
+
+4
+
 2 Le réviseur du reporting peut exercer ce mandat pendant sept ans au plus. L'entreprise de révision ne
 
 peut reprendre le même mandat qu'après une interruption de trois ans. Les dispositions légales en
@@ -261,7 +283,7 @@ matière de marchés publics[E] sont expressément réservées.
 
 Art. 14
 
-Attributions
+Attributions 1
 
 1 Le réviseur du reporting annuel et des comptes annuels effectue chaque année les contrôles
 
@@ -287,8 +309,6 @@ e.
 
 légalité de la gestion en matière d'organisation et d'administration ;
 
-4
-
 f.
 
 existence, application et adéquation du système de contrôle interne ;
@@ -297,23 +317,22 @@ g.
 
 qualité de l'évaluation du risque effectuée par l'hôpital.
 
-2 Avec l'accord de l'hôpital, le SSP peut déléguer des contrôles spécifiques au réviseur du reporting lors
+2 Avec l'accord de l'hôpital, le service peut déléguer des contrôles spécifiques au réviseur du reporting
 
-de son contrôle annuel afin d'attester du respect d'une loi, d'un règlement, d'une directive ou d'une
+lors de son contrôle annuel afin d'attester du respect d'une loi, d'un règlement, d'une directive ou d'une
 convention particulière.
-
-3 Le SSP informe les hôpitaux des contrôles spécifiques du réviseur requis pour l'exercice comptable
+3 Le service informe les hôpitaux des contrôles spécifiques du réviseur requis pour l'exercice comptable
 
 au plus tard le 30 juin de cet exercice, afin que le mandat de révision annuel entre l'hôpital et le réviseur
 du reporting annuel puisse être adapté en conséquence.
 
 Art. 15
 
-Rapport de vérification du reporting annuel
+Rapport de vérification du reporting annuel 1
 
-1 Le réviseur du reporting annuel établit un rapport écrit à l'intention du SSP selon le modèle annexé au
+1 Le réviseur du reporting annuel établit un rapport écrit à l'intention du service selon le modèle annexé
 
-présent règlement mis à jour dans les directives comptables.
+au présent règlement mis à jour dans les directives comptables.
 
 2 Si, au cours de ses vérifications, il constate des violations de la loi, des règlements et directives, des
 
@@ -325,7 +344,14 @@ un réviseur ad hoc aux fins de procéder à un nouveau contrôle, aux frais de 
 
 4 Le réviseur du reporting annuel remet son rapport à l'organe suprême de l'hôpital au plus tard
 
-le 15 avril de chaque année afin que ce dernier puisse le transmettre au SSP dans les délais impartis.
+le 15 avril de chaque année afin que ce dernier puisse le transmettre au service dans les délais
+impartis.
+
+1
+
+Modifié par le règlement du 29.10.2025 entré en vigueur le 01.01.2025
+
+5
 
 Art. 16
 
@@ -345,13 +371,13 @@ Art. 17
 
 Contrôles et sanctions
 
-Contrôles
+Contrôles 1
 
-1 Le SSP peut procéder lui-même ou mandater un réviseur à ses frais pour procéder à des contrôles
+1 Le service peut procéder lui-même ou mandater un réviseur à ses frais pour procéder à des contrôles
 
 dans les hôpitaux.
 
-2 Les hôpitaux fournissent au SSP ou au réviseur mandaté toutes les pièces et informations que ces
+2 Les hôpitaux fournissent au service ou au réviseur mandaté toutes les pièces et informations que ces
 
 derniers jugent utiles pour vérifier le respect des dispositions du présent règlement.
 
@@ -362,8 +388,6 @@ Sanctions
 1 En cas de non respect des échéances ou exigences du présent règlement, les dispositions de
 
 l'article 32f, alinéa 1 LPFES[A] sont applicables.
-
-5
 
 [A] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
 
@@ -392,59 +416,130 @@ Disposition finale
 
 entre en vigueur le 1er janvier 2019.
 
-Annexes
-1. DIT_Doc_Autre_annexe-Modele-Rapport-reviseur-du-reporting_2018
+Annexes 1
+1. Modèle de rapport du réviseur du Reporting
+
+1
+
+Modifié par le règlement du 29.10.2025 entré en vigueur le 01.01.2025
 
 6
 
-DIT_Doc_Autre_annexeModele-Rapportreviseur-dureporting_2018
+Modèle de rapport du
+réviseur du Reporting
 
-Rapport de l’organe de révision sur le reporting annuel de l’Hôpital XYZ
-établi à l’attention du Service de la santé publique
+Rapport de l’organe de révision établi à l’attention du service en charge de la
+santé sur le reporting annuel de l’Hôpital XYZ
+
 En notre qualité de réviseur du reporting, nous avons effectué l’audit du reporting annuel ci-joint de
 l’Hôpital XYZ comprenant le bilan, le compte de résultat et les annexes à la formule de reporting pour
-l’exercice arrêté au 31 décembre 20XX.
-Responsabilité de l’Organe suprême de l’hôpital
-La responsabilité de l’établissement du reporting annuel conformément aux Swiss GAAP RPC
-(applicable aux grands hôpitaux uniquement), aux dispositions légales et aux statuts incombe à
-l’Organe suprême de l’hôpital. Cette responsabilité comprend notamment la conception, la mise en
-place et le maintien d’un système de contrôle interne relatif à l’établissement du reporting annuel afin
-que celui-ci ne contienne pas d’anomalies significatives, que celles-ci résultent de fraudes ou
-d’erreurs. En outre, l’Organe suprême de l’hôpital est responsable de l’application des dispositions du
-règlement du 25 avril 2018 fixant les normes relatives à la comptabilité, au système d’information, à la
-révision du reporting annuel et au système de contrôle interne des hôpitaux reconnus d’intérêt public
-(RCCI).
-Responsabilité de l’organe de révision
-Notre responsabilité consiste, sur la base de notre audit, à émettre une opinion sur le reporting
-annuel. Nous avons réalisé notre audit conformément à la loi suisse, au RCCI et aux Normes d’audit
-suisses (NAS). Ces normes requièrent de planifier et réaliser l’audit pour obtenir une assurance
-raisonnable que le reporting annuel ne contient pas d’anomalies significatives.
-Un audit inclut la mise en œuvre de procédures d’audit en vue de recueillir des éléments probants
-concernant les valeurs et les informations fournies dans le reporting annuel. Le choix des procédures
-d’audit relève du jugement de l’auditeur, de même que l’évaluation des risques que le reporting annuel
-puisse contenir des anomalies significatives, que celles-ci résultent de fraudes ou d’erreurs. Lors de
-l’évaluation de ces risques, l’auditeur prend en compte le système de contrôle interne relatif à
-l’établissement du reporting annuel pour définir les procédures d’audit adaptées aux circonstances, et
-non pas dans le but d’exprimer une opinion sur l’efficacité de celui-ci. Un audit comprend, en outre,
-une évaluation de l’adéquation des méthodes comptables appliquées, du caractère plausible des
-estimations comptables effectuées ainsi qu’une appréciation sur l’application des directives du
-département en la matière. Nous estimons que les éléments probants recueillis constituent une base
-suffisante et adéquate pour fonder notre opinion d’audit.
+l’exercice arrêté au 31 décembre 20XX. Les annexes A, D, E, F, G (si applicable) de la formule type
+du reporting font parties intégrantes de notre audit et ne sont donc pas considérées comme autres
+informations.
 Opinion d’audit
 Selon notre appréciation, le reporting annuel pour l’exercice arrêté au 31 décembre 20XX est
-conforme aux Swiss GAAP RPC (applicable aux grands hôpitaux uniquement), à la loi suisse, aux
-statuts, au règlement et aux directives s’y rapportant.
+conforme aux dispositions applicables de la loi suisse, aux statuts, au règlement du 25 avril 2018
+fixant les normes relatives à la comptabilité, au système d’information, à la révision du reporting
+annuel et au système de contrôle interne des hôpitaux reconnus d’intérêt public (RCCI) et aux
+Directives cantonales en matière de principes et d’organisations comptables pour les hôpitaux
+(version 2025, applicables pour l’exercice 20XX).
+Fondement de l’opinion d’audit
+Nous avons effectué notre audit conformément à la loi suisse et aux Normes suisses d’audit des états
+financiers (NA-CH). Les responsabilités qui nous incombent en vertu de ces dispositions et de ces
+normes sont plus amplement décrites dans la section « Responsabilités de l’organe de révision
+relatives à l’audit du reporting annuel » de notre rapport. Nous sommes indépendants de la société,
+conformément aux dispositions légales suisses et aux exigences de la profession, et avons satisfait
+aux autres obligations éthiques professionnelles qui nous incombent dans le respect de ces
+exigences.
+Nous estimons que les éléments probants recueillis sont suffisants et appropriés pour fonder notre
+opinion.
+Autres informations
+La responsabilité des autres informations incombe à l’organe suprême de l’hôpital. Les autres
+informations comprennent toutes les informations présentées dans les annexes B et H du reporting
+annuel.
+Notre opinion sur le reporting annuel ne couvre pas les autres informations et nous n’exprimerons en
+l’occurrence aucune conclusion d’audit sous quelque forme que ce soit.
+Conjointement à notre audit, nous avons la responsabilité de lire les autres informations et d’apprécier
+en l’occurrence si elles présentent des incohérences significatives par rapport au reporting annuel ou
+aux connaissances acquises lors de l’audit ou si elles présentent d’autres anomalies.
+Si, sur la base de nos travaux, nous arrivons à la conclusion qu’il existe une anomalie significative
+dans les autres informations, nous sommes tenus de produire un rapport. Nous n’avons aucune
+remarque à formuler à cet égard.
+Responsabilités de l’Organe suprême de l’hôpital relatives au reporting annuel
+La responsabilité de l’établissement du reporting annuel conformément aux dispositions légales et aux
+statuts incombe à l’Organe suprême de l’hôpital. Cette responsabilité comprend notamment la
+conception, la mise en place et le maintien d’un système de contrôle interne relatif à l’établissement
+du reporting annuel afin que celui-ci ne contienne pas d’anomalies significatives, que celles-ci
+résultent de fraudes ou d’erreurs. En outre, l’Organe suprême de l’hôpital est responsable de
+l’application des dispositions du RCCI.
+Lors de l’établissement du reporting annuel, l’Organe suprême de l’hôpital est responsable d’évaluer
+la capacité de la société à poursuivre son exploitation. Il a en outre la responsabilité de présenter, le
+cas échéant, les éléments en rapport avec la capacité de la société à poursuivre ses activités et
+d’établir le bilan sur la base de la continuité de l’exploitation, sauf si l’Organe suprême de l’hôpital a
+l’intention de liquider la société ou de cesser l’activité, ou s’il n’existe aucune autre solution alternative
+réaliste.
+
+Responsabilités de l’organe de révision relatives à l’audit du reporting annuel
+Notre objectif est d’obtenir l’assurance raisonnable que le reporting annuel pris dans son ensemble ne
+comporte pas d’anomalies significatives, que celles-ci proviennent de fraudes ou résultent d’erreurs, et
+de délivrer un rapport contenant notre opinion. L’assurance raisonnable correspond à un niveau élevé
+d’assurance, mais ne garantit toutefois pas qu’un audit réalisé conformément à la loi suisse et aux NACH permettra de toujours détecter toute anomalie significative qui pourrait exister. Les anomalies
+peuvent provenir de fraudes ou résulter d’erreurs et elles sont considérées comme significatives
+lorsqu’il est raisonnable de s’attendre à ce que, prises individuellement ou collectivement, elles
+puissent influencer les décisions économiques que les utilisateurs du reporting annuel prennent en se
+fondant sur ceux-ci.
+Dans le cadre d’un audit en conformité avec la loi suisse et les NA-CH, nous exerçons notre jugement
+professionnel tout au long de l’audit et faisons preuve d’esprit critique. En outre :
+-
+
+nous identifions et évaluons les risques que le reporting annuel comporte des anomalies
+significatives, que celles-ci proviennent de fraudes ou résultent d’erreurs, concevons et
+mettons en œuvre des procédures d’audit en réponse à ces risques, et réunissons des
+éléments probants suffisants et appropriés pour fonder notre opinion d’audit. Le risque de
+non-détection d’une anomalie significative provenant de fraudes est plus élevé que celui d’une
+anomalie significative résultant d’une erreur, car la fraude peut impliquer la collusion, la
+falsification, des omissions volontaires, de fausses déclarations ou le contournement de
+contrôles internes.
+
+-
+
+nous acquérons une compréhension du système de contrôle interne pertinent pour l’audit afin
+de concevoir des procédures d’audit appropriées aux circonstances, mais non dans le but
+d’exprimer une opinion sur l’efficacité du système de contrôle interne de la société.
+
+-
+
+nous évaluons le caractère approprié des méthodes comptables appliquées et le caractère
+raisonnable des estimations comptables ainsi que des informations y afférentes.
+
+-
+
+nous tirons une conclusion quant au caractère approprié de l’utilisation du principe comptable
+de continuité d’exploitation appliqué et, sur la base des éléments probants recueillis, quant à
+l’existence ou non d’une incertitude significative liée à des événements ou situations
+susceptibles de jeter un doute important sur la capacité de la société à poursuivre son
+exploitation. Si nous concluons à l’existence d’une incertitude significative, nous sommes
+tenus d’attirer l’attention dans notre rapport sur les informations à ce sujet fournies dans le
+reporting annuel ou, si ces informations ne sont pas adéquates, d’exprimer une opinion d’audit
+modifiée. Nous établissons nos conclusions sur la base des éléments probants recueillis
+jusqu’à la date de notre rapport. Des situations ou événements futurs peuvent cependant
+amener la société à cesser son exploitation.
+
+Nous communiquons à l’Organe suprême de l’hôpital, notamment l’étendue des travaux d’audit et le
+calendrier de réalisation prévus et nos constatations d’audit importantes, y compris toute déficience
+majeure dans le système de contrôle interne, relevée au cours de notre audit.
 Rapport sur d’autres dispositions légales
 Nous attestons que nous remplissons les exigences légales d’agrément conformément à la loi sur la
 surveillance de la révision (LSR) et d’indépendance (art. 728 CO et art. 11 LSR) et qu’il n’existe aucun
 fait incompatible avec notre indépendance.
-Conformément à l’art. 728a al. 1 ch. 3 CO et à la Norme d’audit suisse 890, nous attestons qu’il existe
-un système de contrôle interne pour l’établissement du reporting annuel défini selon les prescriptions
-de l’Organe suprême de l’hôpital.
+Conformément à l’art. 728a al. 1 ch. 3 CO et à la NAS-CH890, nous attestons qu’il existe un système
+de contrôle interne relatif à l’établissement du reporting annuel défini selon les prescriptions de
+l’Organe suprême de l’hôpital.
 [Signature de l’organe de révision]
 [Mention du réviseur responsable, resp. du responsable du mandat,
 y compris l’indication de son agrément]
 [Date]
 [Adresse de l’organe de révision]
+
 Annexe :
-- Reporting annuel
+- Reporting annuel (au minimum les onglets A, C, D, E, F, G (si applicable) de la formule type)
