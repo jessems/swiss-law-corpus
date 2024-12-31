@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "510.111"
 title: "Ausführungsbestimmungen zum Polizeigesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/236816/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13283"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 zum Polizeigesetz
 (AB PolG)
-vom 23. August 2010 (Stand 1. Januar 2017)
+vom 23. August 2010 (Stand 1. Januar 2025)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 219 Absatz 5 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 20071),
 gestützt auf Artikel 31 Absatz 3, Artikel 51 Absatz 2, Artikel 52 Absatz 2
@@ -333,12 +333,14 @@ Sachbearbeiter/in
 6
 
 Dienstgrade
-Polizist/in, Gefreiter, Korporal
+Polizist/in, Gefreiter, Korporal,
+Wachtmeister *
 
 510.111
 
 Funktionen
-Fachverantwortlicher/e, Stv. Gruppenleiter/in
+Fachverantwortliche/r *
+Stv. Gruppenleiter/in *
 Gruppenleiter/in
 Stv. Abteilungsleiter/in
 Abteilungsleiter/in
@@ -346,12 +348,14 @@ Stv. Kommandant/in
 Kommandant/in
 
 Dienstgrade
-Korporal, Wachtmeister
-Wachtmeister, Feldweibel
-Feldweibel, Adjutant Unteroffizier
-Leutnant, Oberleutnant
-Oberleutnant, Hauptmann
-Major
+Wachtmeister, Wachtmeister mbA
+Wachtmeister, Wachtmeister mbV *
+Wachtmeister mbV, Feldweibel *
+Adjutant Unteroffizier, Leutnant,
+Oberleutnant *
+Oberleutnant, Hauptmann *
+Hauptmann, Major *
+Major, Oberstleutnant *
 
 2
 
@@ -583,8 +587,10 @@ Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 2010, 54
 Geändert durch:
-- Nachtrag vom 6. Dezember 2016, in Kraft seit 1. Januar 2017 (OGs
-2016, 82)
+- Nachtrag vom 6. Dezember 2016, in Kraft seit 1. Januar 2017 (OGS
+2016, 82),
+- Nachtrag vom 15. Oktober 2024, in Kraft seit 1. Januar 2025 (OGS
+2024, 23)
 
 11
 
@@ -604,24 +610,137 @@ Fundstelle
 23.08.2010
 06.12.2016
 06.12.2016
+15.10.2024
 
 01.01.2011
 01.01.2017
 01.01.2017
-
-Erlass
-Titel 3a.
-Art. 24a
+01.01.2025
 
 Erstfassung
 eingefügt
 eingefügt
+geändert
 
 OGS 2010, 54
 OGS 2016, 82
 OGS 2016, 82
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+eingefügt
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+umbenannt
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+Erlass
+Titel 3a.
+Art. 24a
+Art. 19 Abs. 1,
+Tabelle, "Sachbearbeiter/in" /
+"Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Fachverantwortliche/
+r"
+Art. 19 Abs. 1,
+Tabelle, "Stv.
+Gruppenleiter/
+in"
+Art. 19 Abs. 1,
+Tabelle, "Stv.
+Gruppenleiter/
+in" / "Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Gruppenleiter/in" /
+"Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Stv.
+Abteilungsleiter/in" / "Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Abteilungsleiter/in" /
+"Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Stv.
+Kommandant/
+in" / "Dienstgrade"
+
+geändert
+
+OGS 2024, 23
 
 12
+
+510.111
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+15.10.2024
+
+01.01.2025
+
+Art. 19 Abs. 1,
+Tabelle, "Kommandant/in" /
+"Dienstgrade"
+
+geändert
+
+OGS 2024, 23
+
+13
 
 510.111
 
@@ -637,23 +756,140 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 19 Abs. 1,
+Tabelle, "Sachbearbeiter/in" /
+"Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Fachverantwortliche/
+r"
+Art. 19 Abs. 1,
+Tabelle, "Stv.
+Gruppenleiter/
+in"
+Art. 19 Abs. 1,
+Tabelle, "Stv.
+Gruppenleiter/
+in" / "Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Gruppenleiter/in" /
+"Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Stv.
+Abteilungsleiter/in" / "Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Abteilungsleiter/in" /
+"Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Stv.
+Kommandant/
+in" / "Dienstgrade"
+Art. 19 Abs. 1,
+Tabelle, "Kommandant/in" /
+"Dienstgrade"
+
+23.08.2010
+15.10.2024
+
+01.01.2011
+01.01.2025
+
+Erstfassung
+geändert
+
+OGS 2010, 54
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+eingefügt
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+umbenannt
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+15.10.2024
+
+01.01.2025
+
+geändert
+
+OGS 2024, 23
+
+14
+
+510.111
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Titel 3a.
 Art. 24a
 
-23.08.2010
 06.12.2016
 06.12.2016
 
-01.01.2011
 01.01.2017
 01.01.2017
 
-Erstfassung
 eingefügt
 eingefügt
 
-OGS 2010, 54
 OGS 2016, 82
 OGS 2016, 82
 
-13
+15
