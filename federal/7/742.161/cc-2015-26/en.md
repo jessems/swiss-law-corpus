@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/26"
 title: "Ordinance of 17 December 2014 on the Safety Investigation of Transport Incidents (OSITI)"
 short: "OSITI"
 lang: "en"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20240701/en/xml/fedlex-data-admin-ch-eli-cc-2015-26-20240701-en-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/26/20250101/en/xml/fedlex-data-admin-ch-eli-cc-2015-26-20250101-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Safety Investigation of Transport Incidents
 
 (OSITI)
 
-of 17 December 2014 (Status as of 1 July 2024)
+of 17 December 2014 (Last amended on 1 January 2025)
 
 The Swiss Federal Council,
 
@@ -32,58 +32,56 @@ ordains:
 
 <sup>1</sup>
 
-This Ordinance regulates the reporting and investigation of incidents:
+This Ordinance regulates the notification and safety investigation of incidents:[^9]
 
-- a. involving railway undertakings and federally-licensed cableway, automobile, trolleybus and shipping undertakings, and on private sidings (public transport);
+- a. involving railway undertakings and federally licensed cableway, automobile, trolleybus and inland waterway navigation undertakings, and on private sidings (public transport);
 - b. in civil aviation within Switzerland and involving Swiss aircraft abroad;
 - c. in maritime navigation involving maritime vessels entered in the Swiss Maritime Shipping Register.
 
 <sup>2</sup> It regulates the organisation and tasks of the Swiss Transportation Safety Investigation Board (STSB).
 
-###### Art. 2 Purpose and subject matter of investigations
+###### Art. 2 Purpose and subject matter of safety investigations[^10]
 
-<sup>1</sup> Investigations serve to prevent further incidents.
+<sup>1</sup> Safety investigations serve to prevent further incidents.[^11]
 
-<sup>2</sup> The subject of investigations are the technical, operational, human, organisational and systemic causes and circumstances that led to the incident.
+<sup>2</sup> The subject of safety investigations are the technical, operational, human, organisational and systemic causes and circumstances that led to the incident.
 
 ###### Art. 3 Incidents
 
 Incidents are defined as follows:
 
 - a. in public transport: events set out in Articles 15 and 16;
-- b. in civil aviation: accidents and incidents as defined in Article 2 of Regulation (EU) No 996/2010;
-- c. in maritime navigation: events that require a Flag State to hold an investigation under Article 94 number 7 of the United Nations Convention on the Law of the Sea of 10 December 1982[^9].
+- b.[^12] in civil aviation: accidents and serious incidents as defined in Article 2 of Regulation (EU) No 996/2010;
+- c. in maritime navigation: events that require a Flag State to hold an investigation under Article 94 number 7 of the United Nations Convention on the Law of the Sea of 10 December 1982[^13].
 
 ###### Art. 4 Public transport: special terms
 
 In public transport:
 
-- a. *accident* means any event resulting in a fatal or serious injury, considerable property damage or a major accident as defined in the Major Accidents Ordinance of 27 February 1991[^10];
+- a. *accident* means any event resulting in a fatal or serious injury, considerable property damage or a major accident as defined in the Major Accidents Ordinance of 27 February 1991[^14];
 - b. *serious incident* means any event that would have led to an accident had it not been prevented by automatic safety precautions;
 - c. *fatal injury* means any injury sustained by a person in an accident which results in his or her death within 30 days of the date of the accident;
 - d. *serious injury* means any injury sustained by a person in an accident the treatment of which necessitates hospitalisation for more than 24 hours;
 - e. *minor injury* means any injury that necessitates out-patient treatment;
-- f. *considerable property damage* means property damage that is a direct consequence of an accident, the value of which exceeds 50,000 francs in the case of cableways or 180,000 francs in the case of all other forms of transport;
+- f.[^15] *considerable property damage* means property damage that is a direct consequence of an accident, the value of which exceeds 50,000 francs in the case of cableways or 150,000 francs in the case of all other forms of transport;
 - g. *substantial incident* means any incident that interrupts the operation of a line for at least six hours;
 - h. *exceptional event* means any event due to the technical failure of safety-related installations or to inadequate or defective safety measures or to safety-related human error;
-- i. *dangerous goods event*means any event under Section 1.8.5 of the Regulations concerning the International Carriage of Dangerous Goods by Rail (RID)[^11], Annex C to the Convention of 9 May 1980[^12] concerning International Carriage by Rail (COTIF) in the version of the Protocol of Modification of 3 June 1999[^13];
+- i. *dangerous goods event*means any event under Section 1.8.5 of the Regulations concerning the International Carriage of Dangerous Goods by Rail (RID)[^16], Annex C to the Convention of 9 May 1980[^17] concerning International Carriage by Rail (COTIF) in the version of the Protocol of Modification of 3 June 1999[^18];
 - j. *signalling incident* means any event in which part of a train or a shunting operation travels beyond the permitted endpoint of the journey.
 
-###### Art. 5[^14] Civil aviation: Equivalence of terms
+###### Art. 5[^19] Civil aviation and rail transport: Equivalence of terms
 
-For the correct interpretation of Regulation (EU) No 996/2010, which is referred to in this Ordinance, the following terminological equivalences apply:
+For the correct interpretation of Regulation (EU) No 996/2010 and Directive (EU) 2016/798, which are referred to in this Ordinance, the following terminological equivalences apply:
 
-| Term in Regulation (EU) No 996/2010 | Term in this Ordinance |
+| Term in Regulation (EU) No 996/2010 <br>and Directive (EU) 2016/798 | Term in this Ordinance |
 |---|---|
-| final report | final report |
-| serious incident | serious incident |
-| witnesses | witnesses |
+| witnesses | persons who can provide useful information |
 
 # Section 2 Organisation and Tasks of the STSB
 
 ###### Art. 6 Status
 
-The STSB is an extra-parliamentary committee under Articles 57*a*-57*g* of the Government and Administration Organisation Act of 21 March 1997[^15].
+The STSB is an extra-parliamentary committee under Articles 57*a*-57*g* of the Government and Administration Organisation Act of 21 March 1997[^20].
 
 ###### Art. 7 Composition
 
@@ -108,10 +106,10 @@ The STSB has the following tasks:
 - c. it determines the goals and priorities for its activities;
 - d. it appoints the Director of the Investigation Bureau and its other staff;
 - e. it designates the reporting office;
-- f. it ensures that the chief investigators and specialists required for the investigations are made available;
+- f.[^21] it ensures that the chief investigators and specialists required for the safety investigation are made available;
 - g. it supervises the Investigation Bureau;
-- h. it approves the final report (Art. 47);
-- i. it decides on objections to rulings issued in investigations (Art. 15*b* para. 4 RailA, Art. 26 para. 4 CAA);
+- h.[^22] it approves the intermediate report (Art. 44) and the final report (Art. 47) if they contain safety recommendations or safety advice;
+- i.[^23] it decides on objections to rulings issued in safety investigations (Art. 15*b* para. 4 RailA, Art. 26 para. 4 CAA);
 - j. it ensures an effective quality assurance system;
 - k. it prepares an annual report on its activities for each financial year, in particular on the achievement of goals, submits the same to the Federal Council for information and publishes the same thereafter.
 
@@ -124,44 +122,48 @@ The Director of the Investigation Bureau has the following tasks:
 
 ###### Art. 12 Tasks of the reporting office
 
-<sup>1</sup> The reporting office accepts reports of incidents at all times.
+<sup>1</sup> The reporting office accepts notifications of incidents at all times.
 
-<sup>2</sup> It forwards the reports immediately to the Investigation Bureau.
+<sup>2</sup> It forwards the notifications immediately to the Investigation Bureau.
 
-###### Art. 13 Staff of the Investigation Bureau
+###### Art. 13[^24] Staff of the Investigation Bureau
 
-The staff of the Investigation Bureau, including the Director, are governed by the law on federal personnel.
+<sup>1</sup> The staff of the Investigation Bureau, including the Director, are governed by the law on federal personnel.
+
+<sup>2</sup> The members of the STSB and the staff of the Investigation Bureau shall be released from their disclosure duty.
+
+<sup>3</sup> They may file a report to the prosecution authorities if the severity of the potential offence seems to require this.
 
 ###### Art. 14 Official secrecy
 
 <sup>1</sup> The members of the STSB, the staff of the Investigation Bureau and external experts shall preserve official secrecy.
 
-<sup>2</sup> For members of the STSB, the Federal Department of the Environment, Transport, Energy and Communications (DETEC) is the superior authority responsible for an exemption from the requirements of official secrecy (Art. 320 Sec. 2 of the Criminal Code[^16]).
+<sup>2</sup> For members of the STSB, the Federal Department of the Environment, Transport, Energy and Communications (DETEC) is the superior authority responsible for an exemption from the requirements of official secrecy (Art. 320 Sec. 2 of the Criminal Code[^25]).
 
-# Section 3 Reporting Obligations
+# Section 3 Duty to Notify
 
-###### Art. 15 Public Transport: Reports to the reporting office
+###### Art. 15 Public transport: Notifying the reporting office
 
 <sup>1</sup>
 
-Public transport undertakings shall report the following immediately to the reporting office immediately:
+Public transport undertakings shall notify the reporting office immediately of the following:
 
 - a. accidents;
 - b. serious incidents;
 - c. exceptional events;
-- d. suspected or proven sabotage;
+- d.[^26] ...
 - e. fires in vehicles;
-- f. sinking, collision and grounding of ships.
+- f.[^27] ...
 
-<sup>2</sup> Obvious suicides and attempted suicides, and incidents on public roads that due to a violation of road traffic regulations need not be reported.
+<sup>2</sup> No notification need be given of obvious suicides and suicide attempts, nor of incidents on public roads resulting from a violation of road traffic regulations.
 
-<sup>3</sup> Rail transport undertakings involved in an incident on the network of an infrastructure operator shall report this incident to the infrastructure operator concerned, which shall forward the report immediately to the reporting office.
+<sup>3</sup> Railway undertakings involved in an incident on an infrastructure manager’s network shall notify the infrastructure manager concerned of the incident and the infrastructure manager shall forward the notification immediately to the reporting office.
 
-###### Art. 16 Public transport: Reports to the FOT
+###### Art. 16 Public transport: Notifying the FOT
 
 <sup>1</sup>
 
-The public transport undertakings shall report the following to the Federal Office of Transport (FOT):
+The public transport undertakings shall notify the Federal Office of Transport (FOT) of the following:
 
 - a. events under Article 15 paragraph 1;
 - b. events resulting in minor injuries;
@@ -169,34 +171,36 @@ The public transport undertakings shall report the following to the Federal Offi
 - d. serious disruption;
 - e. dangerous goods events;
 - f. larger explosions and fires in safety-related installations;
-- g. suicides, and attempted suicides that result at least in a minor injury.
+- g. suicides, and attempted suicides that result at least in a minor injury;
+- h.[^28] suspected or proven sabotage.
 
 <sup>2</sup>
 
-The following events must also be reported to the FOT:
+They shall also notify the FOT of the following events:
 
 - a.
-  by railway undertakings:
+  railway undertakings:
   - 1. derailments during train or shunting movements,
   - 2. collisions with other vehicles or obstacles during train or shunting movements,
   - 3. runaway rail vehicles,
   - 4. non-observation of signals;
 - b.
-  by cableway undertakings:
+  cableway undertakings:
   - 1. cable breaks and derailments,
   - 2. vehicles falling or being derailed from the cable,
   - 3. collisions with other vehicles, with the infrastructure or with external obstacles,
   - 4. damage as a result of exceeding profile limits,
   - 5. failure of acceleration or deceleration devices on entering and leaving stations, and of brakes and clamps,
-  - 6. persons falling from vehicles.
+  - 6. persons falling from vehicles;
+- c.[^29] by maritime and inland waterway navigation undertakings: collisions that result in damage and occur between ships, between ships and infrastructure facilities, or between ships and persons.
 
 <sup>3</sup> The events must be reported within 30 days.
 
-###### Art. 17 Civil aviation: duty to report
+###### Art. 17 Civil aviation: Notifying the reporting office[^30]
 
 <sup>1</sup>
 
-Civil aviation incidents must be reported to the reporting office immediately by the following persons or bodies involved:
+The reporting office shall be immediately notified of civil aviation incidents by the following persons or bodies involved:
 
 - a. the owners of the aircraft;
 - b. the proprietors of the aircraft;
@@ -208,49 +212,55 @@ Civil aviation incidents must be reported to the reporting office immediately by
 - h. the customs authorities;
 - i. the Federal Office of Civil Aviation.
 
-<sup>2</sup> Incidents involving micro-light aircraft, hang gliders, parachutes, manned kites, paragliders and tethered balloons need not be reported.
+<sup>2</sup> No notification must be given of incidents involving micro-light aircraft, uncertified unmanned aircraft, hang gliders, parachutes, manned kites, paragliders and tethered balloons.[^31]
 
-###### Art. 18 Maritime navigation: Duty of disclosure
+###### Art. 18 Maritime navigation: Notifying the reporting office[^32]
 
-The Swiss Maritime Navigation Office, the ship’s command, the Swiss Shipowners’ Association and the classification societies recognised by Switzerland shall report incidents under Article 3 letter c immediately to the reporting office.
+The Swiss Maritime Navigation Office, the ship’s command, the Swiss Shipowners’ Association and the classification societies recognised by Switzerland shall immediately notify the reporting office of incidents under Article 3 letter c .
 
-###### Art. 19[^17] Report to foreign authorities
+###### Art. 19[^33] Notifying foreign authorities
 
-<sup>1</sup> The STSB shall report incidents on Swiss sovereign territory involving foreign undertakings to the competent authorities in the states in which such undertakings are registered.
+<sup>1</sup> The Investigation Bureau shall notify the competent authorities of a foreign state of any incidents on Swiss sovereign territory involving undertakings registered in the foreign state.[^34]
 
-<sup>2</sup> The report must not include sensitive personal data under Article 5 letter c of the Data Protection Act of 25 September 2020[^18].
+<sup>2</sup> The notification may not include sensitive personal data under Article 5 letter c of the Data Protection Act of 25 September 2020[^35].
 
 # Section 4 Investigations
 
 ###### Art. 20 Subject of the investigation
 
-<sup>1</sup> The STSB shall investigate the incidents that must be reported to the reporting office, provided the investigation may serve to prevent further incidents or there is an obligation to do so under international agreements.[^19]
+<sup>1</sup> The STSB shall investigate the incidents of which the reporting office is notified provided the investigation conducted may serve to prevent further incidents or there is an obligation to do so under international agreements.[^36]
 
-<sup>1bis</sup> It shall decide immediately, but at the latest within two months of receiving the report of an incident, on whether to open an investigation, provided the required information is available.[^20]
+<sup>1bis</sup> It shall decide immediately, but at the latest within two months of receiving notification of an incident, on whether to open an investigation, provided the required information is available.[^37]
 
 <sup>2</sup>
 
 It investigates incidents that occur abroad only if:
 
-- a. an investigation relating to an incident in a foreign state involving a Swiss aircraft or an aircraft manufactured in Switzerland is assigned to the Swiss authorities;
+- a.[^38] an investigation into an incident in a foreign state is assigned to the Swiss authorities;
 - b. the incident occurs outside the sovereign territory of any state; or
 - c. no foreign investigating authority is prepared to conduct the investigation.
 
-<sup>3</sup> It investigates incidents involving aircraft used by the customs or police authorities only if it is expected that the investigation may bring results that will be important in preventing further incidents.
+<sup>2bis</sup> It does not investigate incidents involving aircraft in accordance with Annex 1 of Regulation (EU) 2018/1139. It may investigate these incidents if it is suspected that an investigation may provide important findings that could prevent further incidents or if there is significant public interest.[^39]
 
-<sup>4</sup> It may investigate other incidents if it is expected that the investigation may bring results that will be important in preventing further incidents.
+<sup>3</sup> It investigates incidents involving aircraft used by the customs or police authorities only if it is expected that the investigation may bring findings that will be important in preventing further incidents.
 
-###### Art. 21 Opening the investigation
+<sup>4</sup> It may investigate other incidents if it is expected that the investigation may bring findings that will be important in preventing further incidents.
 
-<sup>1</sup> The Investigation Bureau opens the investigation.
+###### Art. 21[^40] Opening and discontinuing the safety investigation
 
-<sup>2</sup> It appoints the person responsible for leading the investigation. It may assign other staff or appoint external specialists to assist this person.
+<sup>1</sup> The Investigation Bureau opens a preliminary investigation.
+
+<sup>2</sup> The preliminary investigation determines whether an investigation could help to prevent further incidents or whether a reporting duty applies under international agreements.
+
+<sup>3</sup> If an investigation is opened, the Investigation Bureau appoints the person responsible for leading the investigation. It may assign other staff or appoint external specialists to assist this person.
+
+<sup>4</sup> If the Investigation Bureau determines during the investigation that the investigation cannot prevent further incidents and that no reporting duty applies under international agreements, it shall discontinue the investigation. It shall document and publish the reasons for the discontinuation.
 
 ###### Art. 22 Recusal
 
 <sup>1</sup>
 
-Persons assigned to work on the investigation shall recuse themselves if they:
+Persons assigned to work on the safety investigation shall recuse themselves if they:[^41]
 
 - a. have a personal interest in the matter;
 - b. are employed by an undertaking involved, are a member of its management bodies or are entrusted with its audit;
@@ -262,13 +272,13 @@ Persons assigned to work on the investigation shall recuse themselves if they:
   - 4. any other person with an interest in the outcome of the investigation;
 - d. may not be impartial for any other reason.
 
-<sup>2</sup> If they have an interest in an undertaking that is involved, they must report this to the Director of the Investigation Bureau.
+<sup>2</sup> If they have an interest in an undertaking that is involved, they must inform the Director of the Investigation Bureau.
 
 <sup>3</sup> If there is any dispute over recusal, the STSB decides.
 
 ###### Art. 23 Coordination with prosecution and administrative authorities
 
-<sup>1</sup> The investigation is conducted irrespective of any criminal or administrative proceedings.
+<sup>1</sup> The safety investigation is conducted irrespective of any criminal or administrative proceedings.[^42]
 
 <sup>2</sup> The prosecution and administrative authorities and the STSB shall coordinate their activities.
 
@@ -304,7 +314,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>2</sup> The persons responsible for the security and rescue operations and the prosecution authorities shall have unlimited access.
 
-<sup>3</sup> The representatives of the competent federal authorities, authorised persons from a foreign state and other persons who can establish a prima facie legal interest in the outcome of the investigation shall be granted access provided the investigation activities is not disrupted thereby.
+<sup>3</sup> The representatives of the competent federal authorities, authorised persons from a foreign state and other persons who can establish a prima facie legal interest in the outcome of the safety investigation shall be granted access provided the safety investigation activities are not disrupted thereby.[^43]
 
 ###### Art. 29 Investigation activities
 
@@ -316,17 +326,17 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>4</sup> The originals of the records must be held in safekeeping. They may only be deleted with the authorisation of the Investigation Bureau and the competent law enforcement authority.
 
-###### Art. 30 Public transport: Duty of railway undertakings to provide support
+###### Art. 30 Public transport: Duty of undertakings to provide support[^44]
 
-<sup>1</sup> The railway undertakings involved must, insofar as it is necessary and possible, organise the transport of Investigation Bureau members and other persons involved in the investigation from the nearest accessible station to the accident site.
+<sup>1</sup> The undertakings involved must, insofar as it is necessary and possible, organise the transport of Investigation Bureau members and other persons involved in the safety investigation from the nearest accessible station to the accident site.[^45]
 
 <sup>2</sup> They must provide the Investigation Bureau free of charge with the personnel and technical aids that are immediately required for the investigation activities at the accident site.
 
-<sup>3</sup> They must provide free of charge the infrastructure, personnel, technical aids and required documents that are required for follow-up investigations and trial runs.
+<sup>3</sup> They must provide free of charge the vehicles, infrastructure, personnel, technical aids and required documents that are required for follow-up investigations and trial runs.[^46]
 
 ###### Art. 31 Summons
 
-<sup>1</sup> The Investigation Bureau may summon persons who can provide the useful information. The form and content of the summons are governed by Article 201 of the Criminal Procedure Code[^21] (CrimPC).
+<sup>1</sup> The Investigation Bureau may summon persons who can provide the useful information. The form and content of the summons are governed by Article 201 of the Criminal Procedure Code[^47] (CrimPC).
 
 <sup>2</sup> The summons shall be served at least three days prior to the date fixed. When determining the date, appropriate account shall be taken of the availability of the person being summoned.
 
@@ -340,7 +350,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>3</sup> The consent of the authorised proprietor is not required if there is reason to believe that important information relating to the cause of the incident is being withheld from the Investigation Bureau.
 
-<sup>4</sup> Searches are governed by Articles 245–247 and 248 paragraphs 1, 2 and 4 CrimPC[^22].
+<sup>4</sup> Searches are governed by Articles 245–247 and 248 paragraphs 1, 2 and 4 CrimPC[^48].
 
 <sup>5</sup> The Federal Administrative Court shall decide within one month on any request for the removal of seals filed by the Investigation Bureau. The decision is final.
 
@@ -348,7 +358,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>1</sup> The Investigation Bureau may seize incident-related items of property, their constituent parts and any other useful items.
 
-<sup>2</sup> Seizure is governed by Articles 264 paragraphs 1 and 3, 265 paragraphs 1, 2 and 4, 266 paragraphs 1 and 2 and 267 paragraphs 5 and 6 CrimPC[^23].
+<sup>2</sup> Seizure is governed by Articles 264 paragraphs 1 and 3, 265 paragraphs 1, 2 and 4, 266 paragraphs 1 and 2 and 267 paragraphs 5 and 6 CrimPC[^49].
 
 ###### Art. 34 Medical investigations
 
@@ -356,7 +366,7 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>2</sup> Intervention in a person’s physical integrity may be ordered provided it does not cause particular pain or any risk to health.
 
-<sup>3</sup> Examinations are governed by Article 252 CrimPC[^24].
+<sup>3</sup> Examinations are governed by Article 252 CrimPC[^50].
 
 ###### Art. 35 Autopsies
 
@@ -370,11 +380,11 @@ The prosecution authorities and the persons responsible for the undertaking invo
 
 <sup>1</sup> The Investigation Bureau may obtain expert opinions.
 
-<sup>2</sup> The procedure is governed by Articles 182, 183 paragraph 1, 184 with the exception of paragraph 2 letter f and paragraph 7, 185 with the exception of an appearance enforced by the police in paragraph 4, 187, 189 and 190 CrimPC[^25].
+<sup>2</sup> The procedure is governed by Articles 182, 183 paragraph 1, 184 with the exception of paragraph 2 letter f, paragraph 3 and paragraph 7, 185 with the exception of an appearance enforced by the police in paragraph 4, 187, 189 and 190 CrimPC[^51].[^52]
 
-###### Art. 37 Maritime navigation: Compulsory measures
+###### Art. 37[^53] Maritime navigation: Compulsory measures
 
-The compulsory measures provided for in this Ordinance (Art. 31–36) only apply in the case of maritime navigation to the extent that they have a basis in the Navigation Act of 23 September 1953.
+The compulsory measures provided for in this Ordinance (Art. 31–35) only apply in the case of maritime navigation to the extent that they have a basis in the Navigation Act of 23 September 1953[^54].
 
 ###### Art. 38 Release of accident-related items of property
 
@@ -386,13 +396,11 @@ The Investigation Bureau decides on the release of accident-related items of pro
 
 <sup>2</sup> There is no right to have specific investigation activities carried out.
 
-###### Art. 40 Right to refuse to testify
-
-The Investigation Bureau shall advise witnesses of their right to refuse to testify.
+###### Art. 40[^55]
 
 ###### Art. 41 Transcript
 
-<sup>1</sup> A summary transcript shall be made of interviews with witnesses. The interviewer and interviewee shall both sign the transcript. If an interviewee does not sign, the reason must be stated in the transcript.
+<sup>1</sup> A summary transcript shall be made of interviews with persons who can provide useful information. The interviewer and interviewee shall both sign the transcript. If an interviewee does not sign, the reason must be stated in the transcript.
 
 <sup>2</sup> Instead of a summary transcript, an audio recording may be made of the interview. A transcript may be made of recorded interview if this is required for the investigation.
 
@@ -404,76 +412,66 @@ The Investigation Bureau shall advise witnesses of their right to refuse to test
 
 <sup>2</sup> The investigation notes must be dated and signed by the person leading the investigation or the authorised investigator.
 
-###### Art. 43 Preliminary report
+###### Art. 43[^56] Preliminary report
 
-<sup>1</sup> As soon as the events of an incident are established in their essential respects, the Investigation Bureau shall issue a preliminary report. This shall as a minimum contain particulars of the persons and means of transport involved, the course of events and the person leading the investigation.
+<sup>1</sup> If an investigation is opened, the Investigation Bureau shall issue a preliminary report. This shall as a minimum contain particulars of the persons and means of transport involved, the course of events and the person leading the investigation.
 
-<sup>2</sup> The preliminary report shall be sent for information purposes to the personnel, proprietors, owners and operators of the means of transport involved, the competent department, federal office and prosecution authority. The disclosure of names is governed by Article 54.
+<sup>2</sup> The preliminary report shall be sent for information purposes to the personnel, proprietors, owners and operators of the means of transport involved and the body responsible for supervision. If the supervisory body is a federal authority, the preliminary report shall also be sent to the competent department. The disclosure of names is governed by Article 54.
 
-<sup>3</sup> The provision of information to the competent foreign authorities and organisations is governed by international law.
+<sup>3</sup> The provision of information to the competent foreign authorities and organisations is governed by international agreements.
 
-###### Art. 44 Interim report
+###### Art. 44[^57] Interim report
 
-The Investigation Bureau shall immediately issue an interim report with corresponding recommendations to the competent department and the federal office in order to notify them of the essential results of the investigation that are relevant for the prevention of further incidents and which may require immediate measures to be taken.
+<sup>1</sup> The Investigation Bureau shall immediately compile an interim report containing the essential results of the investigation that are relevant for the prevention of further incidents and which may require immediate measures, as well as corresponding safety deficits and recommendations.
 
-###### Art. 45 Summary investigation and summary report: General remarks
+<sup>2</sup> The Investigation Bureau shall send the draft of the interim report for comment to the supervisory bodies and the parties directly affected by implementation of the safety recommendation. If the supervisory body is a federal authority, the Investigation Bureau shall also send the interim report to the competent department.
 
-<sup>1</sup> The Investigation Bureau may conclude an investigation if it is established as a result of the initial investigation activities that further investigation activities will not provide any useful findings.
+<sup>3</sup> The Investigation Bureau shall send the draft of the interim report to the competent foreign authorities and bodies for comment if this is required by international agreements.
 
-<sup>2</sup> It may limit itself in a summary investigation to interviewing the persons involved and other persons concerned.
+<sup>4</sup> It shall set a deadline for responses that is appropriate to the urgency of the situation.
 
-<sup>3</sup> It shall issue a summary report. This shall provide information on the persons and means of transport involved and the events of the incident.
+<sup>5</sup> It shall revise the interim report after appropriate assessment of the responses.
 
-<sup>4</sup> It shall publish the report online.
+<sup>6</sup> It shall immediately send the interim report to the persons and bodies who have already received the draft version.
 
-###### Art. 46 Summary investigation and summary report: Civil aviation
+###### Art. 45 and 46[^58]
 
-<sup>1</sup> Incidents involving aircraft with a maximum permissible take-off weight not exceeding 2250 kg shall only be subject to a summary investigation.
+###### Art. 47 Final report[^59]
 
-<sup>2</sup>
-
-A full investigation shall however be carried out if:
-
-- a. any person suffers a fatal or serious injury;
-- b. it is suspected that the incident was due to the aircraft being insufficiently airworthy, provided the insufficiency does not relate exclusively to the landing gear;
-- c. the incident occurred during a commercial flight or training flight and the aircraft was seriously damaged;
-- d. the Investigation Bureau takes the view that a full investigation of the incident would be especially useful;
-- e. in an incident involving a foreign aircraft, the foreign investigating authority requests a full investigation.
-
-<sup>3</sup> Incidents involving motor gliders, gliders, free balloons and special category self-construction aircraft are subject only to a summary investigation if a person has suffered a fatal or serious injury. The Investigation Bureau may order a full investigation if it takes the view that it would be especially useful in order to prevent further accidents.
-
-###### Art. 47 Final report
-
-<sup>1</sup> The Investigation Bureau shall compile the results of the investigation in a final report.
+<sup>1</sup> The Investigation Bureau shall summarise the results of the investigation in a final report.
 
 <sup>2</sup>
 
-The final report provides information on:
+The final report incorporates the content and structure of the relevant international law and, as a minimum, provides information on:[^60]
 
-- a. the persons, undertakings, means of transport and transport infrastructure involved and concerned,;
+- a. the persons, undertakings, means of transport and transport infrastructure involved and concerned;
 - b. the events of the incident and their causes and circumstances;
 - c. the extent of the injuries to persons and damage to property;
 - d. the results of the investigations and expert opinions.
 
-<sup>3</sup> If safety defects have been established, the final report shall contain related safety recommendations.
+<sup>3</sup> If safety deficits have been established, the final report shall contain related safety recommendations. In the final reports, the STSB may issue safety recommendations to the companies and organisations connected to the mode of transport.[^61]
 
-<sup>4</sup> The Investigation Bureau shall send a draft of the final report for comment to the parties directly concerned by and involved in the investigation and to the competent department and the federal office.
+<sup>4</sup> The Investigation Bureau shall send a draft of the final report for comment to the parties that are directly concerned and involved. If the supervisory body is a federal authority, the Investigation Bureau shall also send the draft to the competent department.[^62]
 
-<sup>4bis</sup> It shall submit the draft of the final report to the competent foreign authorities and other persons and organisations for comment if this is required by international agreements.[^26]
+<sup>4bis</sup> It shall submit the draft of the final report to the competent foreign authorities and other persons and organisations for comment if this is required by international agreements.[^63]
 
-<sup>5</sup> Responses may be submitted within 60 days of receipt of the draft of the final report.
+<sup>5</sup> Responses may be submitted within 30 days of receipt of the draft of the final report.[^64]
 
-<sup>6</sup> The Investigation Bureau shall revise the final report to take account of the comments and submit the revised report to the STSB for approval.
+<sup>6</sup> The Investigation Bureau shall revise the final report after appropriate assessment of the responses.[^65]
 
 <sup>7</sup> It shall send the final report to the persons and bodies that have already received a draft of the final report.
 
 ###### Art. 48 Safety recommendations
 
-<sup>1</sup> The STSB shall submit the safety recommendations to the competent federal office and notify the competent department of the recommendations. In the case of urgent safety issues, it shall notify the competent department immediately. It may send comments to the competent department on the implementation reports issued by the federal office.
+<sup>1</sup> The STSB shall submit the safety recommendations to the competent supervisory body. If the supervisory body is a federal authority, the STSB shall also notify the competent department. In the case of urgent safety issues, it shall notify the competent department immediately.[^66]
 
-<sup>1bis</sup> It shall submit safety recommendations to foreign authorities if this is required by international agreements.[^27]
+<sup>1bis</sup> It shall submit safety recommendations to foreign authorities if this is required by international agreements.[^67]
 
-<sup>2</sup> The federal offices shall report to the STSB and the competent department periodically on the implementation of the recommendations or on the reasons why they have decided not to take measures.
+<sup>2</sup> The recipients of the safety recommendations shall report to the STSB periodically on the implementation of the recommendations or on the reasons why they have decided not to take measures.[^68]
+
+<sup>2bis</sup> If the recipient is a federal authority, it shall also report to the competent department.[^69]
+
+<sup>2ter</sup> The STSB shall respond to the federal offices’ implementation reports. It may respond to the federal authorities’ implementation reports for the attention of the competent department.[^70]
 
 <sup>3</sup> The competent department may instruct the competent federal office to implement recommendations.
 
@@ -481,7 +479,7 @@ The final report provides information on:
 
 If important new matters come to light within ten years of approval of the final report, the Investigation Bureau shall reopen the investigation on its own initiative or on request.
 
-###### Art. 50 Costs of the investigation
+###### Art. 50 Costs of the safety investigation[^71]
 
 <sup>1</sup>
 
@@ -492,30 +490,32 @@ The persons who caused the incident may be required to pay the following shares 
 
 <sup>2</sup> The costs of policing duties in connection with an incident are not investigation costs, unless the Investigation Bureau has expressly assigned investigation duties to the police.
 
+<sup>3</sup> The costs of recovering and disposing of aircraft shall be borne by the proprietors, regardless of whether the recovery is ordered for the purposes of the safety investigation. The recovery costs shall also include transport from the incident location to the STSB’s storage location and removal or disposal after the wreckage is released.[^72]
+
 ###### Art. 51 Inspection of files
 
 <sup>1</sup>
 
-The following persons may file a request to inspect the case files:
+If an investigation is conducted, the following persons may file a request to inspect the case files:[^73]
 
 - a. persons directly concerned by the investigation;
-- b. the competent federal office;
-- c. the cantonal prosecution authorities;
+- b.[^74] the competent federal authorities or bodies responsible for supervision;
+- c.[^75] the prosecution authorities;
 - d. the persons involved in the investigation who represent a foreign state.
 
-<sup>2</sup> The right to inspect files may be limited, refused or postponed if the interests of the investigation under this Ordinance or of another ongoing investigation so require.
+<sup>2</sup> Unless otherwise provided for by law, the right to inspect files may be limited, refused or postponed if the interests of the investigation under this Ordinance or of another ongoing investigation so require.[^76]
 
-<sup>3</sup> If the investigation has been concluded, the Investigation Bureau shall make the files available on request to the competent investigating, court and administrative authorities for the purposes of their proceedings.
+<sup>3</sup> If the investigation has been concluded, the Investigation Bureau shall make the files available on request to the competent investigating, court and administrative authorities for the purposes of their proceedings, subject to Article 24.[^77]
 
 ###### Art. 52 Deadlines
 
-<sup>1</sup> Investigations into incidents must be concluded within 12 months.
+<sup>1</sup> Safety investigations into incidents must be concluded within 12 months.[^78]
 
 <sup>2</sup> In the case of incidents involving large aircraft or maritime vessels, a deadline of 18 months applies. A large aircraft is an aircraft with a maximum permissible take-off weight of at least 5700 kg that is classified in the airworthiness category Standard, subcategory Transport or has more than ten seats for passengers and crew.
 
 <sup>3</sup> If the deadline cannot be met, the person leading the investigation shall notify the Director of the Investigation Bureau and explain the delay. The Director of the Investigation Bureau shall allow an appropriate additional period.
 
-<sup>4</sup> If an additional period is granted, the Investigation Bureau shall decide whether to publish a report on the status and progress of the investigation and on any safety issues on the anniversary of the incident. In doing so, it shall take account of the provisions of international law and the seriousness of the incident.[^28]
+<sup>4</sup> If an additional period is granted, the Investigation Bureau shall decide whether to publish a report on the status and progress of the investigation and on any safety issues on the anniversary of the incident. In doing so, it shall take account of the provisions of international law and the seriousness of the incident.[^79]
 
 # Section 5 Publications
 
@@ -523,15 +523,15 @@ The following persons may file a request to inspect the case files:
 
 <sup>1</sup> The STSB shall publish the preliminary, interim and final reports.
 
-<sup>2</sup> It shall publish a compendium of the summary reports periodically, i.e. at least once a year.
+<sup>2</sup> ...[^80]
 
-<sup>3</sup> It shall publish a summary of the safety recommendations at least once a year. It shall also report on progress with implementation therein.
+<sup>3</sup> It shall publish a summary of the safety recommendations and advice at least once a year. It shall also report on progress with implementation of the safety recommendations.[^81]
 
 <sup>4</sup> It shall publish its reports and summaries online.
 
 <sup>5</sup>
 
-It shall send its reports and summaries in the various sectors ex officio to the following persons and bodies:
+It shall send its reports and summaries in the various sectors to the following persons and bodies ex officio online, provided they have registered in advance:[^82]
 
 - a. public transport undertakings and related maintenance organisations;
 - b.
@@ -542,7 +542,7 @@ It shall send its reports and summaries in the various sectors ex officio to the
   - 4. the flying instructors,
   - 5. the air traffic control bodies,
   - 6. the aerodrome managements;
-- c. in relation to maritime navigation: the Swiss Shipowners’ Association;
+- c.[^83] in relation to maritime navigation: shipping companies that operate under the Swiss flag;
 - d. other persons and organisations concerned with flight or transport safety;
 - e. the competent federal and cantonal authorities.
 
@@ -550,22 +550,27 @@ It shall send its reports and summaries in the various sectors ex officio to the
 
 <sup>1</sup> No persons may be named in STSB reports and summaries.
 
-<sup>2</sup> Exempted from the foregoing are the names of the undertakings, flying schools, servicing and maintenance organisations involved and the manufacturers of the means of transport involved and of its component parts, the safety equipment and the infrastructures and their component parts
+<sup>2</sup> Exempted from the foregoing are the names of the undertakings, flying schools, servicing and maintenance organisations involved and the manufacturers of the means of transport involved and of its component parts, the safety equipment and the infrastructures and their component parts.
+
+###### Art. 54a[^84] Freedom of Information Act
+
+The STSB and the Investigation Bureau shall be exempted from the scope of the Freedom of Information Act of 17 December 2004[^85] when processing data relating to natural persons and legal entities.
 
 ###### Art. 55 Statistics
 
-<sup>1</sup> The STSB shall publish annual statistics on incidents.
+<sup>1</sup> The STSB shall publish annual statistics on incidents of which it is notified.[^86]
 
 <sup>2</sup>
 
-It shall send the information on incidents:
+It shall send information on investigated incidents:[^87]
 
 - a. related to civil aviation to the International Civil Aviation Organization (ICAO), the European Civil Aviation Conference (ECAC) and the European Aviation Safety Agency (EASA);
 - b. related to maritime navigation to the International Maritime Organization (IMO).
+- c.[^88] related to rail transport to the European Union Agency for Railways (ERA).
 
-###### Art. 56 Information on accident prevention
+###### Art. 56[^89] Information on incident prevention
 
-The STSB may prepare and publish general information on accident prevention.
+The STSB may compile and publish general information on incident prevention.
 
 ###### Art. 57 Foreign reports
 
@@ -573,13 +578,13 @@ The STSB may prepare and publish general information on accident prevention.
 
 <sup>2</sup> It shall publish the reports online.
 
-# Section 6 Criminal Liability for Failure to Report
+# Section 6 Criminal Liability for Failure to Notify
 
 ###### Art. 58
 
-<sup>1</sup> Any person who violates the reporting obligation under Article 15 paragraph 1 or 3 is liable to the penalties under Article 86*a* paragraph 1 letter e RailA.
+<sup>1</sup> Any person who violates the duty to notify under Article 15 paragraph 1 or 3 is liable to the penalties under Article 86 paragraph 3 RailA.[^90]
 
-<sup>2</sup> Any person who violates the reporting obligation under Article 17 paragraph 1 is liable to the penalties under Article 91 paragraph 1 letter i CAA.
+<sup>2</sup> Any person who violates the duty to notify under Article 17 paragraph 1 is liable to the penalties under Article 91 paragraph 1 letter i CAA.
 
 # Section 7 Final Provisions
 
@@ -587,13 +592,17 @@ The STSB may prepare and publish general information on accident prevention.
 
 The following ordinances are repealed:
 
-- 1. the STSB Organisation Ordinance of 23 March 2011[^29];
-- 2. the Accident Investigation Ordinance of 28 June 2000[^30];
-- 3. Ordinance of 23 November 1994[^31] on the Investigation of Aviation Accidents and Serious Incidents.
+- 1. the STSB Organisation Ordinance of 23 March 2011[^91];
+- 2. the Accident Investigation Ordinance of 28 June 2000[^92];
+- 3. Ordinance of 23 November 1994[^93] on the Investigation of Aviation Accidents and Serious Incidents.
 
 ###### Art. 60 Amendment of other legislation
 
 The amendment of other legislation is regulated in the Annex.
+
+###### Art. 60a[^94] Transitional provision to the Amendment of 13 September 2024
+
+Results of investigations into incidents that took place before the Amendment of 13 September 2024 came into force may be summarised and published in accordance with the reporting requirements in force when the incident occurred.
 
 ###### Art. 61 Commencement
 
@@ -607,7 +616,7 @@ Annex
 
 The following Ordinances are amended as follows
 
-...[^32]
+...[^95]
 
 [^1]: SR 742.101
 [^2]: SR 742.41
@@ -617,27 +626,90 @@ The following Ordinances are amended as follows
 [^6]: Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018 on common rules in the field of civil aviation and establishing a European Union Aviation Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008, (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the European Parliament and of the Council, and repealing Regulations (EC) No 552/2004 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91 , in the version binding on Switzerland in accordance with Clause 3 of the Annex to the Agreement of 21 June 1999 between the Swiss Confederation and the European Community on Air Transport (SR 0.748.127.192.68).
 [^7]: Directive (EU) 2016/798 of the European Parliament and of the Council of 11 May 2016 on railway safety (Recast), in the version binding on Switzerland in accordance with the Annex 1 to the Agreement of 21 June 1999 between the Swiss Confederation and the European Community on the Carriage of Goods and Passengers by Rail and Road (SR 0.740.72).
 [^8]: Amended by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
-[^9]: SR 0.747.305.15
-[^10]: SR 814.012
-[^11]: The RID is not published in the AS or in the SR. A separate publication including amendments may be obtained from the Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, or directly from the Intergovernmental Organisation for International Carriage by Rail (OTIF), www.otif.org.
-[^12]: SR 0.742.403.1
-[^13]: SR 0.742.403.12
-[^14]: This Article is only of relevance to the Swiss language versions.
-[^15]: SR 172.010
-[^16]: SR 311.0
-[^17]: Amended by Annex 2 No II 81 of the Data Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
-[^18]: SR 235.1
-[^19]: Amended by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
-[^20]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
-[^21]: SR 312.0
-[^22]: SR 312.0
-[^23]: SR 312.0
-[^24]: SR 312.0
-[^25]: SR 312.0
-[^26]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
-[^27]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
-[^28]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
-[^29]: [AS 2011 4589, 4573 art. 2 let. a]
-[^30]: [AS 2000 2103; 2006 4705 n. II 68; 2011 4573 art. 2 let. 6, 4575]
-[^31]: [AS 1994 3037; 1999 2495; 2011 4573 art. 2 let. c, 4579]
-[^32]: The amendments may be consulted under AS 2015 215..
+[^9]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^10]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^11]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^12]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^13]: SR 0.747.305.15
+[^14]: SR 814.012
+[^15]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^16]: The RID is not published in the AS or in the SR. A separate publication including amendments may be obtained from the Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern, or directly from the Intergovernmental Organisation for International Carriage by Rail (OTIF), www.otif.org.
+[^17]: SR 0.742.403.1
+[^18]: SR 0.742.403.12
+[^19]: This Article is only of relevance to the Swiss language versions. Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^20]: SR 172.010
+[^21]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^22]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^23]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^24]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^25]: SR 311.0
+[^26]: Repealed by No I of the O of 13 Sept. 2024, with effect from 1 Jan. 2025 (AS 2024 511).
+[^27]: Repealed by No I of the O of 13 Sept. 2024, with effect from 1 Jan. 2025 (AS 2024 511).
+[^28]: Inserted by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^29]: Inserted by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^30]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^31]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^32]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^33]: Amended by Annex 2 No II 81 of the Data Ordinance of 31 Aug. 2022, in force since 1 Sept. 2023 (AS 2022 568).
+[^34]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^35]: SR 235.1
+[^36]: Amended by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^37]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^38]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^39]: Inserted by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^40]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^41]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^42]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^43]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^44]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^45]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^46]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^47]: SR 312.0
+[^48]: SR 312.0
+[^49]: SR 312.0
+[^50]: SR 312.0
+[^51]: SR 312.0
+[^52]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^53]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^54]: SR 747.30
+[^55]: Repealed by No I of the O of 13 Sept. 2024, with effect from 1 Jan. 2025 (AS 2024 511).
+[^56]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^57]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^58]: Repealed by No I of the O of 13 Sept. 2024, with effect from 1 Jan. 2025 (AS 2024 511).
+[^59]: Term in accordance with No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511). This amendment has been made throughout the text.
+[^60]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^61]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^62]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^63]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^64]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^65]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^66]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^67]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^68]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^69]: Inserted by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^70]: Inserted by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^71]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^72]: Inserted by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^73]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^74]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^75]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^76]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^77]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^78]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^79]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^80]: Repealed by No I of the O of 13 Sept. 2024, with effect from 1 Jan. 2025 (AS 2024 511).
+[^81]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^82]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^83]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^84]: Inserted by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^85]: SR 152.3
+[^86]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^87]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^88]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^89]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^90]: Amended by No I of the O of 13 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 511).
+[^91]: [AS 2011 4589, 4573 art. 2 let. a]
+[^92]: [AS 2000 2103; 2006 4705 n. II 68; 2011 4573 art. 2 let. 6, 4575]
+[^93]: [AS 1994 3037; 1999 2495; 2011 4573 art. 2 let. c, 4579]
+[^94]: Inserted by No I of the O of 10 April 2024, in force since 1 July 2024 (AS 2024 182).
+[^95]: The amendments may be consulted under AS 2015 215..
