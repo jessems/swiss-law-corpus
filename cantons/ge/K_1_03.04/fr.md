@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département chargé de la santé"
 lang: "fr"
-version: "2024-02-27"
-source: "https://www.lexfind.ch/tolv/235903/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249942/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département ch
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement fixant les émoluments
 perçus par le département chargé
@@ -83,34 +83,14 @@ la procréation médicalement assistée (ciaprès : le règlement)
 Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
-
-d)
-e)
-
-f)
-
-g)
-
-h)
-i)
-j)
-k)
-l)
-
-m)
-
-n)
-
-o)
-
 2° pour la délivrance de l'autorisation
 d'exploiter un laboratoire au sens de l'article
 5 du règlement précité
 3° pour la modification de l'autorisation délivrée
 au laboratoire précité
-autorisations diverses en fonction du temps
+d) autorisations diverses en fonction du temps
 consacré
-dépôt de dossiers de patients auprès du médecin
+e) dépôt de dossiers de patients auprès du médecin
 cantonal :
 1° dossiers en ordre
 2° dossiers en désordre ou en vrac
@@ -119,26 +99,26 @@ des patients, aux nouveaux professionnels
 de la santé désignés par eux, en courrier
 recommandé et contre remboursement
 selon le tarif postal effectif.(1)
-inspections de tout lieu de pratique :
+f) inspections de tout lieu de pratique :
 par heure d'inspection et par inspecteur
 Les frais découlant de l'inspection menée
 par un expert seront directement facturés
 aux intéressés.
-inspections d'ambulances :
+g) inspections d'ambulances :
 par heure d'inspection et par inspecteur
 Les frais découlant de l'inspection menée
 par un expert seront directement facturés
 aux intéressés.
-authentification d'un certificat international de
+h) authentification d'un certificat international de
 vaccination, certificat sanitaire
-pièces délivrées en vertu des dispositions légales
+i) pièces délivrées en vertu des dispositions légales
 tant fédérales que cantonales sur l'exhumation et
 le transport des cadavres
-attestation d'inscription (technicienne ou
+j) attestation d'inscription (technicienne ou
 technicien-dentiste)
-carnet à souches d'ordonnances pour stupéfiants
+k) carnet à souches d'ordonnances pour stupéfiants
 (par série de 5 pièces à la fois), le carnet
-émoluments divers :
+l) émoluments divers :
 1° attestations diverses, par document
 2° copie de documents :
 – par photocopie de page ou fraction de
@@ -148,7 +128,7 @@ page
 4° taxes administratives pour frais de rappel :
 – 1er rappel
 – 2e rappel
-autorisation de pratiquer des expériences sur
+m) autorisation de pratiquer des expériences sur
 animaux vivants, y compris les renouvellements
 et les prolongations :
 facturation en fonction du temps consacré à la
@@ -157,13 +137,13 @@ prestation selon le barême suivant :
 2° travaux de secrétariat
 3° expertises extérieures : à charge du
 requérant de l'autorisation(4)
-événements de divertissement de grande
+n) événements de divertissement de grande
 affluence :
 1° par heure d’analyse consacrée au concept
 de prévention
 2° par heure d’intervention lors de mesures
 non déployées
-examen d’une requête et autorisation
+o) examen d’une requête et autorisation
 d’acquisition, de mise en service et d’utilisation
 d’un équipement médico-technique lourd
 
@@ -311,24 +291,45 @@ page
 
 Art. 3(3)
 Service de la consommation et des affaires vétérinaires
-1 Le département chargé de la santé (21), soit pour lui le service de la consommation et des affaires vétérinaires,
+1
+Le département chargé de la santé(21), soit pour lui le service de la consommation et des affaires vétérinaires,
 est autorisé à percevoir les émoluments suivants :
-a) contrôle officiel des denrées alimentaires et des
-objets usuels :
+a) contrôle officiel des denrées alimentaires, des
+objets usuels et des produits chimiques :
 1° les analyses qui ont donné lieu à
-contestation sont facturées selon le tarif pour
-le contrôle officiel des denrées alimentaires
-établi par l'Association des chimistes
-cantonaux de Suisse(10)
+contestation
 2° les inspections qui ont donné lieu à
-contestation sont facturées selon le tarif pour
-le contrôle officiel des denrées alimentaires
-établi par l'Association des chimistes
-cantonaux de Suisse(10)
+contestation, hors cas de très peu de gravité
 3° dans les cas des chiffres 1 et 2, des
 émoluments administratifs sont perçus en
 sus et sont calculés selon le barème horaire
-prévu à la lettre g(10)
+prévu à la lettre g
+4° dans les cas du chiffre 1, les émoluments
+d’analyse sont fixés sur la base du tarif pour
+le contrôle officiel de l'Association des
+chimistes cantonaux de Suisse (ACCS);
+l’émolument correspond au nombre de points
+par opération de laboratoire multiplié par le
+facteur coût proposé chaque année par
+l’ACCS, soit de 2,3
+5° dans le cas du chiffre 2, forfait de
+déplacement de 30 minutes facturé selon le
+barème horaire prévu à la lettre g, chiffre 4
+6° dans le cas du chiffre 1, forfait administratif
+pour le prélèvement par échantillon non
+conforme
+34,50 fr.
+7° dans les cas des chiffres 1 et 2, forfait pour
+l’établissement des décisions administratives
+55 fr.
+8° les contrôles effectués, le cas échéant, y
+compris les frais de déplacement, dans le
+cadre de l'exécution de la loi fédérale sur la
+protection contre les substances et les
+préparations dangereuses, du 15 décembre
+2000, en cas de non-conformité ayant donné
+lieu à des mesures, facturés au tarif horaire
+selon la lettre g(29)
 b) inspection des animaux avant et après l'abattage
 (ces tarifs peuvent êtres réduits selon le nombre
 et la fréquence de ces abattages de manière à
@@ -342,18 +343,17 @@ inspecté
 (veau, mouton, chèvre, porc, gibier d’élevage
 à onglons)
 8 fr.
+Source SILGENEVE PUBLIC, 4
+
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 4° taxe additionnelle perçue par animal abattu
 (volaille domestique, lapin domestique, gibier
 à plumes ou lièvre)
-0,20 fr.
 5° recherche de trichinelles
-34 fr.
 c) délivrance de certificats d’exportation à la
 demande de tiers :
 1° délivrance du certificat d'exportation
-60 fr.
 2° émolument supplémentaire pour urgence
-30 fr.(10)
 d) abattoirs et établissements de découpe :
 1° l'autorisation d'exploitation est soumise à
 émolument selon le barème horaire prévu à
@@ -364,9 +364,6 @@ et au contrôle des installations
 découpe, même en cas de conformité, sont
 soumises aux émoluments prévus à la lettre
 a(10)
-Source SILGENEVE PUBLIC, 4
-
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 e) analyses et expertises effectuées à la demande
 de tiers :
 1° les prestations, qui font l'objet d'un devis,
@@ -390,6 +387,7 @@ les épizooties, du 1er juillet 1966
 5° autorisation en lien avec la détention
 d'animaux domestiques ou sauvages
 6° autorisation d'exhibition d'animaux
+6bis modification des autorisations précitées(29)
 7° décision en lien avec les affaires canines, la
 loi fédérale sur les épizooties, du 1er juillet
 1966, et/ou la loi fédérale sur la protection
@@ -408,24 +406,11 @@ horaire (lettre g)
 authentification de passeport, annonce
 TRACES, déclaration sanitaire ou autre type
 de certificat
-11° carnet d'attestation de réussite concernant la
-formation théorique et pratique pour les
-chiens
-12° contrôle, intervention et décision en matière
-de commerce, d'exposition, de détention ou
-de transport d'animaux, de pharmacie
-vétérinaire, de remise de médicament
-vétérinaire, de pratique interdite ou d'hygiène
-de la production primaire, examen particulier,
-épidémiosurveillance, frais de dossiers ou
-autre prestation effectuée à la demande de
-tiers : selon le barème horaire (lettre g)
-13° autorisation et décision pour la remise directe
-de médicament vétérinaire par une
-pharmacie vétérinaire, un inspecteur des
-ruchers ou un commerce zoologique
-14° modification de l'autorisation concernant la
-remise directe de médicament vétérinaire par
+
+0,20 fr.
+34 fr.
+60 fr.
+30 fr.(10)
 
 100 fr.
 200 fr.
@@ -439,6 +424,7 @@ carte)
 300 fr.
 100 fr. à
 1 000 fr.
+100 fr.
 200 fr. à
 500 fr.
 
@@ -446,48 +432,68 @@ carte)
 
 30 fr. à
 90 fr.
-25 fr.
-
-350 fr.
-100 fr.
 Source SILGENEVE PUBLIC, 5
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
+11° carnet d’attestation de réussite concernant la
+formation théorique et pratique pour les
+chiens(29)
+33 fr.
+12° contrôle, intervention et décision en matière
+de commerce, d'exposition, de détention ou
+de transport d'animaux, de pharmacie
+vétérinaire, de remise de médicament
+vétérinaire, de pratique interdite ou d'hygiène
+de la production primaire, examen particulier,
+épidémiosurveillance, frais de dossiers ou
+autre prestation effectuée à la demande de
+tiers : selon le barème horaire (lettre g)
+13° autorisation et décision pour la remise directe
+de médicament vétérinaire par une
+pharmacie vétérinaire, un inspecteur des
+ruchers ou un commerce zoologique
+350 fr.
+14° modification de l'autorisation concernant la
+remise directe de médicament vétérinaire par
 une pharmacie vétérinaire, un inspecteur des
 ruchers ou un commerce zoologique
+100 fr.
 15° fourrière cantonale :
 – taxe d’entrée administrative (séquestre,
 mesure, levée de corps, etc.)
 40 fr.
 – taxe de garde de jour
-20 fr.
+25 fr.
 – taxe de transport
 50 fr.
-les frais vétérinaires, s’il y a lieu, sont facturés à part (18)
+les frais vétérinaires, s’il y a lieu, sont facturés à part(29)
 g) le temps consacré, y compris le temps nécessaire
 au déplacement, à toutes prestations,
 interventions et contrôles spéciaux, non effectués
-d'office et ayant occasionné plus de travail que les
+d’office et ayant occasionné plus de travail que les
 contrôles habituels, ou à des interventions non
 prévues par le tarif pour le contrôle officiel des
-denrées alimentaires établi par l'Association des
-chimistes cantonaux de Suisse ou effectuées à la
-demande de tiers ou aux tâches administratives,
-est facturé selon le barème horaire suivant :(10)
-1° intervention du chimiste cantonal, du
-chimiste cantonal adjoint, du chimiste
-cantonal délégué, du vétérinaire cantonal, du
-vétérinaire cantonal délégué ou du
-vétérinaire désigné
-200 fr.(16)
-2° intervention d’un chef de section ou d'un
-vétérinaire
+denrées alimentaires établi par l’ACCS (voir al. 1,
+let. a, ch. 4) ou effectuées à la demande de tiers
+ou aux tâches administratives, est facturé selon le
+barème horaire suivant :(29)
+1° intervention de la ou du chimiste cantonal, de
+la ou du chimiste cantonal adjoint, de la ou
+du chimiste cantonal délégué, de la ou du
+vétérinaire cantonal ou de la ou du
+vétérinaire cantonal délégué(29)
+250 fr.
+2° intervention d’une cheffe ou d’un chef de
+secteur, d’une ou d’un vétérinaire officiel ou
+d’une experte ou d’un expert officiel(29)
 160 fr.
 3° intervention d’un chimiste
 135 fr.
-4° intervention d'un inspecteur ou d'un
-contrôleur des denrées alimentaires
-132 fr.(10)
+4° intervention d'une inspectrice ou d’un
+inspecteur ou d'une contrôleuse ou d’un
+contrôleur des denrées alimentaires et objets
+usuels(29)
+138 fr.
 5° intervention d’un technicien ou d’un laborant
 90 fr.
 6° travaux de secrétariat
@@ -500,11 +506,17 @@ vétérinaire du secteur affaires vétérinaires
 9° intervention spécifique d’un juriste du
 département
 135 fr.(16)
+10° intervention d'une inspectrice ou d’un
+inspecteur des produits chimiques(29)
+160 fr.
 h) émoluments divers :
 1° attestations diverses (autres que certificats),
 par document
 30 fr.
 2° copie de documents :
+Source SILGENEVE PUBLIC, 6
+
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 – par photocopie de page ou fraction de
 page
 2 fr.
@@ -529,59 +541,55 @@ débours, frais de représentation et de
 déplacement et autres dépenses en faveur
 du personnel de l'administration cantonale,
 du 21 février 2007(10)
-2 La taxe sur la valeur ajoutée est perçue sur les prestations effectuées à la demande de tiers. (10)
+2
+La taxe sur la valeur ajoutée est perçue sur les prestations effectuées à la demande de tiers.(10)
 Art. 3A(22) Commission cantonale d'éthique de la recherche
 Le département chargé de la santé, soit pour lui la commission cantonale d'éthique de la recherche, est autorisé
 à percevoir les émoluments suivants :
-Source SILGENEVE PUBLIC, 6
-
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 a) examen des protocoles sans financement
 externe :
 1° procédures ordinaires
+800 à 1 000 fr.
 2° procédures simplifiées
+500 à 800 fr.
 3° décisions présidentielles
+100 à 400 fr.
 4° études multicentriques
+500 à 1 300 fr.
 5° travaux de bachelor/master
+100 à 500 fr.
 6° travaux spéciaux
+200 fr. par heure
 b) examen des protocoles avec financement
 partiel :
 1° procédures ordinaires
+1 200 à 3 500 fr.
 2° procédures simplifiées
+800 à 2 200 fr.
 3° décisions présidentielles
+150 à 600 fr.
 4° études multicentriques
+800 à 4 000 fr.
 5° travaux spéciaux
+200 fr. par heure
 c) examen des protocoles financés par des
 industries ou organismes à but lucratif :
 1° procédures ordinaires
+6 000 fr.
 2° procédures simplifiées
+4 000 fr.
 3° décisions présidentielles
+400 à 800 fr.
 4° études multicentriques
+2 000 à 7 000 fr.
 5° travaux spéciaux
+200 fr. par heure
 d) suivi des protocoles de recherche
 par heure d’inspection sur site
-
-800 à 1 000 fr.
-500 à 800 fr.
-100 à 400 fr.
-500 à 1 300 fr.
-100 à 500 fr.
-200 fr. par heure
-1 200 à 3 500 fr.
-800 à 2 200 fr.
-150 à 600 fr.
-800 à 4 000 fr.
-200 fr. par heure
-6 000 fr.
-4 000 fr.
-400 à 800 fr.
-2 000 à 7 000 fr.
-200 fr. par heure
 250 fr.(23)
-
 Art. 4
 Autres émoluments
-Sont réservés les émoluments que le département chargé de la santé (21) peut percevoir en exécution d'autres
+Sont réservés les émoluments que le département chargé de la santé(21) peut percevoir en exécution d'autres
 législations cantonales.
 
 Chapitre II
@@ -596,6 +604,10 @@ du 18 décembre 1991;
 b) le règlement sur les émoluments et les honoraires de l'office vétérinaire cantonal, du 19 décembre 1984;
 c) le règlement fixant le montant des indemnités des vétérinaires et des inspecteurs des ruchers pour leurs
 vacations officielles, du 11 décembre 2002.
+Source SILGENEVE PUBLIC, 7
+
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
+
 Art. 6
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er septembre 2006.
@@ -619,39 +631,6 @@ n.t. : 1/a 3°, 2/1a 3°, 2/1i 2°;
 a. : 1/j (d. : 1/k-n >> 1/j-m)
 5. n.t. : 1/k
 6. n.t. : 3/1f, 3/1g 1°
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-22.08.2006
-
-01.09.2006
-
-13.12.2006
-
-01.01.2007
-
-27.06.2007
-
-05.07.2007
-
-10.12.2007
-25.03.2009
-
-01.01.2008
-02.04.2009
-
-03.06.2009
-10.02.2010
-
-01.07.2009
-18.02.2010
-Source SILGENEVE PUBLIC, 7
-
-rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
 7. n.t. : rectification selon 7C/1, B 2 05
 (intitulé du règlement, 1 phr. 1, 2/1 phr. 1,
 3/1 phr. 1, 4)
@@ -686,11 +665,37 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 25. n. : 1/o
 26. n. : 1/b 3°, 2/b 5°
 27. n.t. : 1/j
-28. n.t. : rectification selon 7C/1, B 2 05
-(1 (note), 1 phr. 1)
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+22.08.2006
+
+01.09.2006
+
+13.12.2006
+
+01.01.2007
+
+27.06.2007
+
+05.07.2007
+
+10.12.2007
+25.03.2009
+
+01.01.2008
+02.04.2009
+
+03.06.2009
+10.02.2010
 18.05.2010
 
+01.07.2009
+18.02.2010
 18.05.2010
 
 27.07.2011
@@ -737,7 +742,6 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 15.01.2020
 02.09.2020
 26.05.2021
-27.02.2024
 
 02.10.2019
 23.10.2019
@@ -745,6 +749,21 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 18.01.2020
 09.09.2020
 02.06.2021
+Source SILGENEVE PUBLIC, 8
+
+rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé de la santé(21) ...
+28. n.t. : rectification selon 7C/1, B 2 05
+(1 (note), 1 phr. 1)
+29. n. : 3/1f 6bis, 3/1g 10°;
+n.t. : 3/1a, 3/1f 11°, 3/1f 15°, 3/1g phr. 1,
+3/1g 1°, 3/1g 2°, 3/1g 4°
+
 27.02.2024
 
-Source SILGENEVE PUBLIC, 8
+27.02.2024
+
+11.12.2024
+
+01.01.2025
+
+Source SILGENEVE PUBLIC, 9
