@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.1"
 title: "Kantonales Fischereigesetz"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/923.1/versions/2124/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.1/versions/3438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18801"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>cantonale sur la pêche
 
 (LcSP)
 
-du 15.11.1996 (état 01.01.2018)
+du 15.11.1996 (état 01.01.2025)
 
 Le Grand Conseil du canton du Valais
 
@@ -560,7 +560,7 @@ ordonne:
 
 ###### Art. 67 Fonds piscicole
 
-<sup>1</sup> Un fonds piscicole destiné à favoriser la réalisation des buts de la présente loi est alimenté notamment par le produit des confiscations et des dévolutions, ainsi que par les versements compensatoires. Ce fonds est géré par le Département des finances et porte intérêts. \*
+<sup>1</sup> Un fonds piscicole destiné à favoriser la réalisation des buts de la présente loi est alimenté notamment par le produit des confiscations et des dévolutions, ainsi que par les versements compensatoires. Ce fonds est géré par le Département des finances. \*
 
 ###### Art. 68 Droit transitoire
 
@@ -597,6 +597,7 @@ RCV RO/AGS 1998 f 2, 378 | d 2, 406
 | 15.11.1996 | 01.01.1999 | Acte législatif | première version | RO/AGS 1998 f 2, 378 \| d 2, 406 |
 | 12.03.2014 | 01.01.2015 | Art. 67 al. 1 | modifié | BO/Abl. 15/2014 |
 | 10.11.2016 | 01.01.2018 | Art. 67 al. 1 | modifié | BO/Abl. 49/2016, 34/2017 |
+| 14.11.2024 | 01.01.2025 | Art. 67 al. 1 | modifié | RO/AGS 2024-147 |
 
 # Tableau des modifications par disposition
 
@@ -605,3 +606,4 @@ RCV RO/AGS 1998 f 2, 378 | d 2, 406
 | Acte législatif | 15.11.1996 | 01.01.1999 | première version | RO/AGS 1998 f 2, 378 \| d 2, 406 |
 | Art. 67 al. 1 | 12.03.2014 | 01.01.2015 | modifié | BO/Abl. 15/2014 |
 | Art. 67 al. 1 | 10.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 34/2017 |
+| Art. 67 al. 1 | 14.11.2024 | 01.01.2025 | modifié | RO/AGS 2024-147 |

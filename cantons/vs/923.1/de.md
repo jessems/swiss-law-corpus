@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.1"
 title: "Kantonales Fischereigesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/923.1/versions/2124/show_as_json"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.1/versions/3438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18801"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonales Fischereigesetz
 
 (kFG)
 
-vom 15.11.1996 (Stand 01.01.2018)
+vom 15.11.1996 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -560,7 +560,7 @@ verordnet:
 
 ###### Art. 67 Fischereifonds
 
-<sup>1</sup> Der Fonds dient der Realisierung der Ziele des vorliegenden Gesetzes. Dieser Fonds wird geäufnet durch den Ertrag, der Einziehungen, den Verfall an den Staat und durch Kompensationsgelder. Er wird vom Finanzdepartement verwaltetund trägt Zinsen. \*
+<sup>1</sup> Der Fonds dient der Realisierung der Ziele des vorliegenden Gesetzes. Dieser Fonds wird geäufnet durch den Ertrag, der Einziehungen, den Verfall an den Staat und durch Kompensationsgelder. Er wird vom Finanzdepartement verwaltet. \*
 
 ###### Art. 68 Übergangsrecht
 
@@ -597,6 +597,7 @@ CSW RO/AGS 1998 f 2, 378 | d 2, 406
 | 15.11.1996 | 01.01.1999 | Erlass | Erstfassung | RO/AGS 1998 f 2, 378 \| d 2, 406 |
 | 12.03.2014 | 01.01.2015 | Art. 67 Abs. 1 | geändert | BO/Abl. 15/2014 |
 | 10.11.2016 | 01.01.2018 | Art. 67 Abs. 1 | geändert | BO/Abl. 49/2016, 34/2017 |
+| 14.11.2024 | 01.01.2025 | Art. 67 Abs. 1 | geändert | RO/AGS 2024-147 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -605,3 +606,4 @@ CSW RO/AGS 1998 f 2, 378 | d 2, 406
 | Erlass | 15.11.1996 | 01.01.1999 | Erstfassung | RO/AGS 1998 f 2, 378 \| d 2, 406 |
 | Art. 67 Abs. 1 | 12.03.2014 | 01.01.2015 | geändert | BO/Abl. 15/2014 |
 | Art. 67 Abs. 1 | 10.11.2016 | 01.01.2018 | geändert | BO/Abl. 49/2016, 34/2017 |
+| Art. 67 Abs. 1 | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
