@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.5"
 title: "Gesetz über den Psychiatrieverbund"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.5/versions/3402/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.5/versions/3674/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17022"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Psychiatrieverbund\*
 
 (GPV)
 
-vom 25.01.2011 (Stand 01.01.2023)
+vom 25.01.2011 (Stand 01.01.2025)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -65,10 +65,10 @@ als Gesetz:[^2]
 
 ###### Art. 6 Verwaltungsrat a) Zusammensetzung und Wahl\*
 
-<sup>1</sup> Dem Verwaltungsrat gehören an:\*
+<sup>1</sup> Dem Verwaltungsrat gehören höchstens sieben nach fachlichen Kriterien gewählte Mitglieder an. Mitglieder anderer Organe des Psychiatrieverbundes sowie Mitglieder der Regierung sind nicht wählbar.\*
 
-- a)\* eine Vertreterin oder ein Vertreter des zuständigen Departementes, ausgenommen die Vorsteherin oder der Vorsteher;
-- b)\* höchstens sechs weitere, nach fachlichen Kriterien gewählte Mitglieder. Mitglieder anderer Organe des Psychiatrieverbundes sind nicht wählbar.
+- a)\* …
+- b)\* …
 
 <sup>2</sup> Die Amtsdauer beträgt höchstens vier Jahre. Sie endet spätestens mit der Vollendung des 70. Altersjahres. Im Übrigen konstituiert sich der Verwaltungsrat selbst.\*
 
@@ -104,9 +104,9 @@ als Gesetz:[^2]
 
 ###### Art. 9 Revisionsstelle
 
-<sup>1</sup> Die Finanzkontrolle des Kantons St.Gallen ist Revisionsstelle.
+<sup>1</sup> Die Regierung wählt als Revisionsstelle die kantonale Finanzkontrolle oder eine externe Revisionsstelle.\*
 
-<sup>2</sup> Sie nimmt die Prüfungstätigkeit nach den Bestimmungen des Staatsverwaltungsgesetzes vom 16. Juni 1994[^3] wahr.
+<sup>2</sup> Die Revisionsstelle prüft Rechnungswesen und Jahresrechnung des Psychiatrieverbundes.\*
 
 ## (2.2.) 2. Regierung\*
 
@@ -119,7 +119,7 @@ als Gesetz:[^2]
 - c) genehmigt das Statut;
 - d) übt die Aufsicht über den Psychiatrieverbund aus;
 - e)\* wählt den Verwaltungsrat und bestimmt den Vorsitz;
-- f)\* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^4] werden sachgemäss angewendet;
+- f)\* kann Mitglieder des Verwaltungsrates bei Vorliegen eines ausreichenden sachlichen Grundes während der Amtsdauer abwählen. Art. 21 Abs. 2 Bst. b bis e des Personalgesetzes vom 25. Januar 2011[^3] werden sachgemäss angewendet;
 - g) bestimmt die Entschädigung der Mitglieder des Verwaltungsrates;
 - h) legt Vorgaben über Qualitätssicherung und Controlling fest;
 - i) genehmigt die Jahresrechnung und beschliesst über Gewinn- und Verlustverteilung;
@@ -163,9 +163,9 @@ als Gesetz:[^2]
 
 # (4.) IV. Schlussbestimmungen
 
-###### Art. 19 [^5]
+###### Art. 19 [^4]
 
-###### Art. 20 [^6]
+###### Art. 20 [^5]
 
 ###### Art. 21 Übergangsbestimmungen vom 25. Januar 2011 a) Errichtung der Psychiatrieverbunde\*
 
@@ -226,13 +226,18 @@ nGS 46–108
 | Art. 4 | aufgehoben | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 6 | Artikeltitel geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
 | Art. 6, Abs. 1 | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 6, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Art. 6, Abs. 1, a) | eingefügt | 2016-049 | 04.08.2015 | 01.06.2016 |
+| Art. 6, Abs. 1, a) | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Art. 6, Abs. 1, b) | eingefügt | 2016-049 | 04.08.2015 | 01.06.2016 |
 | Art. 6, Abs. 1, b) | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 6, Abs. 1, b) | aufgehoben | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Art. 6, Abs. 2 | geändert | 2016-049 | 04.08.2015 | 01.06.2016 |
 | Art. 7, Abs. 1, a), 3. | eingefügt | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 7, Abs. 1, c) | aufgehoben | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 7, Abs. 1, l) | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
+| Art. 9, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 9, Abs. 2 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Gliederungstitel 2.2. | geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 10 | Artikeltitel geändert | 2022-047 | 09.08.2022 | 01.01.2023 |
 | Art. 10, Abs. 1, b) | aufgehoben | 2022-047 | 09.08.2022 | 01.01.2023 |
@@ -287,10 +292,14 @@ nGS 46–108
 | 09.08.2022 | 01.01.2023 | Art. 21 | Artikeltitel geändert | 2022-047 |
 | 09.08.2022 | 01.01.2023 | Art. 25 | eingefügt | 2022-047 |
 | 09.08.2022 | 01.01.2023 | Art. 26 | eingefügt | 2022-047 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 1, a) | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 6, Abs. 1, b) | aufgehoben | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 9, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 9, Abs. 2 | geändert | 2024-028 |
 
 [^1]: ABl 2010, 1749 ff.
 [^2]: Abgekürzt GPV. Vom Kantonsrat erlassen am 1. Dezember 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 25. Januar 2011; in Vollzug ab 1. Januar 2012.
-[^3]: sGS 140.1.
-[^4]: sGS 143.1.
+[^3]: sGS 143.1.
+[^4]: Änderungen bisherigen Rechts werden nicht aufgeführt.
 [^5]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^6]: Änderungen bisherigen Rechts werden nicht aufgeführt.
