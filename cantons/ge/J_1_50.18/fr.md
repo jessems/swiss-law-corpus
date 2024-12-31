@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.18"
 title: "Contrat-type de travail avec salaires minimaux impératifs pour le transport professionnel de choses"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234556/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31942"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Contrat-type de travail avec
 salaires minimaux impératifs
@@ -69,32 +69,32 @@ fr. x 13
 fr./h.
 A l’engagement
 
-4 861,35
+4 892,55
 
-4 487,40
+4 516,20
 
-24,93
+25,09
 
 Après 4 ans d’expérience
 dans le domaine des
 transports
 
-4 921,80
-4 543,20
-25,24
+4 954,95
+4 573,80
+25,41
 Personnel qualifié porteur d’une AFP de conductrice ou de conducteur de véhicules légers,
-d'un titre équivalent (durée de formation équivalente) ou conducteur des véhicules lourds
+d'un titre équivalent (durée de formation équivalente) ou conducteur de véhicules lourds
 Catégories salariales
 fr. x 12
 fr. x 13
 fr./h.
 A l’engagement
 
-4 802,85
+4 834,05
 
-4 433,40
+4 462,20
 
-24,63
+24,79
 Source SILGENEVE PUBLIC, 1
 
 rsGE J 1 50.18: Contrat-type de travail avec salaires minimaux impératifs pour le transport ...
@@ -102,9 +102,9 @@ Après 4 ans d’expérience
 dans le domaine des
 transports
 
-4 861,35
-4 487,40
-24,93
+4 892,55
+4 516,20
+25,09
 Personnel non qualifié, conducteurs de véhicules légers, coursiers et autres livreurs, y
 compris à vélo et autre moyen de transport, emballeurs, magasiniers, déménageurs et
 manœuvres
@@ -114,19 +114,19 @@ fr. x 13
 fr./h.
 A l’engagement
 
-4 742,40
+4 773,60
 
-4 377,60
+4 406,40
 
-24,32
+24,48
 
 Après 4 ans d’expérience
 dans le domaine des
 transports
 
-4 802,85
-4 433,40
-24,63
+4 834,05
+4 462,20
+24,79
 Apprentis conducteurs de véhicules lourds CFC
 Catégories salariales
 fr. x 12
@@ -163,7 +163,7 @@ fr. x 13
 
 1 200
 
-1 107,69(7)
+1 107,69(8)
 
 2 Les salaires minimaux bruts du personnel administratif, pour une durée de travail hebdomadaire de 42 h 30,
 
@@ -176,21 +176,21 @@ fr. x 13
 fr./h.
 A l’engagement
 
-4 567,33
+4 596,80
 
-4 216,00
+4 243,20
 
-24,80
+24,96
 
 Après 4 ans d’expérience
 dans le domaine des
 transports
 
-5 049,85
+5 083,00
 
-4 661,40
+4 692,00
 
-27,42
+27,60
 
 Employés de bureau
 Catégories salariales
@@ -202,19 +202,19 @@ fr./h.
 
 A l’engagement
 
-4 134,40
+4 161,60
 
-24,32
+24,48
 
-4 478,93
+4 508,40
 
 Après 4 ans d’expérience
 dans le domaine des
 transports
 
-4 672,31
-4 312,90
-25,37(7)
+4 703,62
+4 341,80
+25,54(8)
 3 Les salaires minimaux prévus aux alinéas 1 et 2 ont un caractère impératif au sens de l'article 360a CO.
 4 Le caractère impératif des salaires minimaux bruts est prorogé pour une durée de 3 ans, soit jusqu'au 31
 décembre 2026.(7)
@@ -277,6 +277,7 @@ n.t. : 1, 2/1a, 2/1b, 2/1c, 2/1d, 2/2, 2/4,
 5. n.t. : 2/1, 2/2; a. : annexe (paragraphe 2)
 6. n.t. : intitulé du CTT, 1/1, 2/1, 2/2
 7. n.t. : 2/1, 2/2, 2/4
+8. n.t. : 2/1, 2/2
 
 Date
 d'adoption
@@ -305,9 +306,11 @@ vigueur
 17.12.2021
 15.12.2022
 14.11.2023
+18.11.2024
 
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 3
