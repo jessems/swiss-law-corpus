@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/802"
 title: "Verordnung des BLW vom 30. November 2021 über die Einschätzung und Klassifizierung von Tieren der Rindvieh-, Schweine-, Pferde-, Schaf- und Ziegengattung (EKV-BLW)"
 short: "EKV-BLW"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-802-20220101-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2021-802-20250101-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW<br>über die Einschätzung und Klassifizierung von Tieren <br
 
 (EKV-BLW)
 
-vom 30. November 2021 (Stand am 1. Januar 2022)
+vom 30. November 2021 (Stand am 1. Januar 2025)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -108,14 +108,13 @@ Die Schlacht- und Masttiere werden unter Berücksichtigung von Alter, Geschlecht
 
 | Kategorie | Abkürzung |
 |---|---|
-| Muni ungeschaufelt | MT |
-| Muni, ältere ab 1 Schaufel und Ochsen ab 5 Schaufeln | MA |
-| Ochsen bis maximal 4 Schaufeln | OB |
-| Rinder bis maximal 4 Schaufeln | RG |
-| Rinder/Jungkühe, Kühe bis maximal 4 Schaufeln <br>und Rinder ab 5 Schaufeln | RV |
-| Kühe | VK |
-| Jungvieh | JB |
-| Kälber | KV |
+| Kälber bis 240 Tage | KV |
+| Jungvieh bis 300 Tage, wenn für Weitermast verwendet; die Einteilung in diese Kategorie darf nur auf überwachten öffentlichen Märkten vorgenommen werden. | JB |
+| Stiere (Muni) 241–540 Tage | MT |
+| Stiere (Muni) älter als 540 Tage und Ochsen älter als 730 Tage | MA |
+| Ochsen 241–730 Tage | OB |
+| Rinder 241–900 Tage, nicht gekalbt | RG |
+| Kühe und Rinder älter als 900 Tage sowie gekalbte Rinder bis 900 Tage | VK |
 
 ### 2.2 Bestimmung der Handelsklasse
 
@@ -289,10 +288,9 @@ Die Schlacht- und Masttiere werden unter Berücksichtigung von Alter, Geschlecht
 
 | Kategorie | Abkürzung |
 |---|---|
-| Lämmer, ungeschaufelt | LA |
-| Schafe mit 2 Schaufeln | SM 2 |
-| Schafe mit 4 Schauefeln und ältere | SM 4-8 |
-| Weidelämmer, ungeschaufelt (gilt nur auf überwachten<br>öffentlichen Märkten) | WP |
+| Lämmer bis 420 Tage | LA |
+| Schafe älter als 420 Tage | SM |
+| Weidelämmer, wenn für Weitermast verwendet; die Einteilung in diese Kategorie darf nur auf überwachten öffentlichen Märkten vorgenommen werden. | WP |
 
 ### 2.2 Bestimmung der Handelsklasse
 
@@ -386,11 +384,11 @@ Anhang 6
 - 3.4 Die Bewertung der Klassifizierungergebnisse des Klassifizierungsgeräts erfolgt als Vergleich mit der Referenz-Klassifizierung der beauftragten Organisation.
 - 3.5 Die Bewertung erfolgt je Gruppe der wie folgt zusammengefassten Schlacht- und Masttierkategorien:
 
-| Bewertungsgruppe | Schlacht- und <br>Masttierkategorie | Mindestanzahl Schlachtkörper |
+| Bewertungsgruppe | Schlacht- und Masttierkategorie | Mindestanzahl Schlachtkörper |
 |---|---|---|
 | Kälber | KV | 347 |
 | Banktiere | MT/OB/RG | 373 |
-| Verarbeitungstiere | MA/RV/VK | 275 |
+| Verarbeitungstiere | MA/VK | 275 |
 | Total | – | 995 |
 
 - 4. Abstufung des Messwertvergleichs
@@ -402,7 +400,7 @@ Anhang 6
 | Abstufung | 1 | 1 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 |
 | Differenz | 1 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 | 0.5 |  |
 
-- 4.2.2 Fettgewebe
+- 4.1.2 Fettgewebe
 
 | Fettgewebeklasse | **1** | **2** | **3** | **4** | **5** |
 |---|---|---|---|---|---|
@@ -420,7 +418,7 @@ Anhang 6
 | ≥ 2 Stufen abweichend | –30 | –15 |
 
 - 6. Mindestanforderungen an den erfolgreichen Messwertvergleich
-- 6.1 In allen drei validierten Bewertungsgruppen Kälber (KV), Banktiere (MT/OB/RG) und Verarbeitungstiere (MA/RV/VK) muss die Mindestpunktzahl für Fleischigkeit und Fettgewebe erreicht werden, damit die Validierung als «insgesamt erfüllt» gilt.
+- 6.1 In allen drei validierten Bewertungsgruppen Kälber (KV), Banktiere (MT/OB/RG) und Verarbeitungstiere (MA/VK) muss die Mindestpunktzahl für Fleischigkeit und Fettgewebe erreicht werden, damit die Validierung als «insgesamt erfüllt» gilt.
 - 6.2 Als Mindestpunktzahlen für die erfolgreiche Validierung des Geräts gelten kumulativ:
 
 | Fleischigkeit | mindestens 75 % der maximal möglichen Punktzahl aus dem Messwertvergleich |

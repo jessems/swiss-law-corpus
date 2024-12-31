@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/802"
 title: "Ordinanza dell’UFAG del 30 novembre 2021 concernente la valutazione e la classificazione di animali delle specie bovina, suina, equina, ovina e caprina (OVC-UFAG)"
 short: "OVC-UFAG"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2021-802-20220101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2021-802-20250101-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG<br>concernente la valutazione e la classificazione di anim
 
 (OVC-UFAG)
 
-del 30 novembre 2021 (Stato 1° gennaio 2022)
+del 30 novembre 2021 (Stato 1° gennaio 2025)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -108,14 +108,13 @@ Gli animali da macello e da ingrasso vengono classificati nelle seguenti categor
 
 | Categoria | Abbreviazione |
 |---|---|
-| Tori senza la seconda dentatura | MT |
-| Tori più vecchi a partire da 1 paletta e buoi a partire da 5 palette | MA |
-| Buoi fino a 4 palette al massimo | OB |
-| Manze fino a 4 palette al massimo | RG |
-| Manze/giovani vacche, vacche fino a 4 palette al massimo<br>e manze da 5 palette | RV |
-| Vacche | VK |
-| Bestiame giovane | JB |
-| Vitelli | KV |
+| Vitelli fino a 240 giorni | KV |
+| Bestiame giovane fino a 300 giorni se utilizzato per l’ingrasso di proseguimento; la classificazione in questa categoria può essere effettuata solo sui mercati pubblici sorvegliati | JB |
+| Tori (torelli) 241–540 giorni | MT |
+| Tori (torelli) a partire da 540 giorni e buoi a partire da 730 giorni | MA |
+| Buoi 241–730 giorni | OB |
+| Manze 241–900 giorni, che non hanno partorito | RG |
+| Vacche e manze a partire da 900 giorni nonché manze che hanno partorito fino a 900 giorni | VK |
 
 ### 2.2 Determinazione della classe commerciale
 
@@ -291,10 +290,9 @@ Gli animali da macello e da ingrasso vengono classificati nelle seguenti categor
 
 | Categoria | Abbreviazione |
 |---|---|
-| Agnelli con 0 palette | LA |
-| Pecore con 2 palette | SM 2 |
-| Pecore con 4 palette e pecore più vecchie | SM 4-8 |
-| Agnelli da pascolo con 0 palette (vale solo per i mercati pubblici sorvegliati) | WP |
+| Agnelli fino a 420 giorni | LA |
+| Pecore a partire da 420 giorni | SM |
+| Agnelli da pascolo se utilizzati per l’ingrasso di proseguimento; la classificazione in questa categoria può essere effettuata solo sui mercati pubblici sorvegliati | WP |
 
 ### 2.2 Determinazione della classe commerciale
 
@@ -388,11 +386,11 @@ Allegato 6
 - 3.4 I risultati della classificazione ottenuti con l’apparecchio di classificazione sono valutati sulla base di un confronto con la classificazione di riferimento dell’organizzazione incaricata.
 - 3.5 La valutazione viene effettuata per ciascun gruppo delle categorie di animali da macello e da ingrasso accorpate come segue:
 
-| Gruppo di valutazione | Categoria di animali da macello e da ingrasso | Numero minimo di carcasse |
+| Gruppo di valutazione | Categoria di animali da macello <br>e da ingrasso | Numero minimo di carcasse |
 |---|---|---|
 | Vitelli | KV | 347 |
 | Animali da banco | MT/OB/RG | 373 |
-| Animali destinati alla trasformazione | MA/RV/VK | 275 |
+| Animali destinati alla trasformazione | MA/VK | 275 |
 | Totale | – | 995 |
 
 - 4. Graduazione della comparazione dei valori di misurazione
@@ -422,7 +420,7 @@ Allegato 6
 | ≥ 2 livelli di scarto | –30 | –15 |
 
 - 6. Requisiti minimi per la riuscita della comparazione dei valori di misurazione
-- 6.1 In tutti e tre i gruppi di valutazione validati vitelli (KV), animali da banco (MT/OB/RG) e animali destinati alla trasformazione (MA/RV/VK) deve essere raggiunto il punteggio minimo per la muscolatura e il tessuto grasso, affinché la validazione sia considerata complessivamente superata.
+- 6.1 In tutti e tre i gruppi di valutazione validati vitelli (KV), animali da banco (MT/OB/RG) e animali destinati alla trasformazione (MA/VK) deve essere raggiunto il punteggio minimo per la muscolatura e il tessuto grasso, affinché la validazione sia considerata complessivamente superata.
 - 6.2 I punteggi minimi, validi cumulativamente, per la riuscita della validazione dell’apparecchio sono:
 
 | Charnure | au moins 75 % du nombre maximum de points issus de la comparaison des valeurs mesurées |
@@ -456,9 +454,7 @@ Allegato 7
 | Animale da macello <br>> 89 kg peso <br>di macellazione | 10 animali | 20 animali | 10 animali | 4 animali | 2 animali |
 
 - Per ogni campo devono essere presi in considerazione castrati e femmine possibilmente in ugual numero.
-
-2.4 La misurazione con lo scanner a ultrasuoni Logiq 200 Pro viene effettuata al momento della consueta classificazione e pesatura, circa un’ora dopo l’abbattimento dell’animale. Dopo la pesatura le mezzene vengono staccate e misurate. Si misura:
-
+- 2.4 La misurazione con lo scanner a ultrasuoni Logiq 200 Pro viene effettuata al momento della consueta classificazione e pesatura, circa un’ora dopo l’abbattimento dell’animale. Dopo la pesatura le mezzene vengono staccate e misurate. Si misura:
 - 2.4.1 x<sub>1</sub> = spessore, in mm, del muscolo allo stesso tempo e nello stesso punto di x<sub>2</sub>e
 - 2.4.2 x<sub>2</sub> = spessore, in mm, del lardo dorsale (inclusa la cotenna), misurato a 7 cm lateralmente alla linea media della carcassa calda, appesa, al livello fra la penultima e la terzultima costola.
 - 2.4.3 Ogni mezzena viene misurata due volte. Se la differenza tra i valori registrati è superiore a 1 mm la misurazione va ripetuta. Questi valori sono utilizzati nella formula valida per l’apparecchio Fat-O-Meater II. Il tenore di carne magra (TCM) stimato (%) viene comparato con quello stabilito con l’apparecchio di classificazione.
