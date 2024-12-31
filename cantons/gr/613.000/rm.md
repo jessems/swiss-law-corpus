@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/245019/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/256111/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Lescha da polizia dal chantun Grischun (LPol)
-dals 20-10-2004 (versiun dals 01-01-2022)
+dals 20-10-2004 (versiun dals 01-01-2025)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 79 da la constituziun chantunala1),
@@ -697,8 +697,8 @@ La derschadra singula u il derschader singul da la dretgira chantunala da mesira
 repressivas approvescha questa ordinaziun e prenda las mesiras necessarias per
 mantegnair il secret professiunal.
 3
-Cunter decisiuns giudizialas poi vegnir fatg recurs tar la dretgira chantunala. Per la
-procedura valan las disposiziuns davart il recurs penal confurm al senn.
+Cunter decisiuns giudizialas poi vegnir fatg recurs tar la Dretgira superiura. Per la
+procedura valan las disposiziuns davart il recurs penal confurm al senn. *
 
 4. Sforzs da la polizia
 Art. 23
@@ -1471,6 +1471,7 @@ Conclus
 27-08-2021
 27-08-2021
 27-08-2021
+14-06-2022
 
 22
 
@@ -1492,6 +1493,7 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2022
+01-01-2025
 
 Element
 Art. 29a
@@ -1511,6 +1513,7 @@ Art. 22b al. 3
 Art. 22b al. 3, a)
 Art. 22b al. 3, b)
 Art. 29b
+Art. 22d al. 3
 
 Modificaziun
 integraziun
@@ -1530,6 +1533,7 @@ midada
 integraziun
 integraziun
 integraziun
+midada
 
 Publicaziun en la CUL
 2018-023
@@ -1549,6 +1553,7 @@ Publicaziun en la CUL
 2021-049
 2021-049
 2021-049
+2023-008
 
 613.000
 
@@ -1602,6 +1607,7 @@ Art. 22b al. 3, a)
 Art. 22b al. 3, b)
 Art. 22c
 Art. 22d
+Art. 22d al. 3
 Art. 26 al. 2
 Art. 26a
 Art. 27 al. 1bis
@@ -1614,7 +1620,6 @@ Art. 29 al. 3
 Art. 29a
 Art. 29b
 Titel 10.
-Art. 36a
 
 Conclus
 20-10-2004
@@ -1665,6 +1670,7 @@ Conclus
 27-08-2021
 31-08-2018
 31-08-2018
+14-06-2022
 16-06-2010
 31-08-2018
 31-08-2018
@@ -1676,7 +1682,6 @@ Conclus
 31-08-2018
 31-08-2018
 27-08-2021
-16-06-2010
 16-06-2010
 
 Entrada en vigur
@@ -1728,6 +1733,7 @@ Entrada en vigur
 01-01-2022
 01-01-2019
 01-01-2019
+01-01-2025
 01-01-2011
 01-01-2019
 01-01-2019
@@ -1739,7 +1745,6 @@ Entrada en vigur
 01-01-2019
 01-01-2019
 01-01-2022
-01-01-2011
 01-01-2011
 
 Modificaziun
@@ -1792,6 +1797,7 @@ integraziun
 integraziun
 integraziun
 midada
+midada
 integraziun
 integraziun
 aboliziun
@@ -1803,7 +1809,6 @@ integraziun
 integraziun
 integraziun
 midada
-integraziun
 
 Publicaziun en la CUL
 2010, 2407
@@ -1850,6 +1855,7 @@ Publicaziun en la CUL
 2021-049
 2018-023
 2018-023
+2023-008
 2010, 2407
 2018-023
 2018-023
@@ -1862,12 +1868,12 @@ Publicaziun en la CUL
 2018-023
 2021-049
 2010, 2407
-2010, 2407
 
 23
 
 613.000
 Element
+Art. 36a
 Art. 36b
 Art. 36c
 Art. 36d
@@ -1898,6 +1904,7 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+16-06-2010
 31-08-2018
 16-06-2010
 31-08-2018
@@ -1908,6 +1915,7 @@ Conclus
 16-06-2010
 
 Entrada en vigur
+01-01-2011
 01-01-2011
 01-01-2011
 01-01-2011
@@ -1936,6 +1944,7 @@ integraziun
 integraziun
 integraziun
 integraziun
+integraziun
 midada
 integraziun
 midada
@@ -1946,6 +1955,7 @@ integraziun
 integraziun
 
 Publicaziun en la CUL
+2010, 2407
 2010, 2407
 2010, 2407
 2010, 2407

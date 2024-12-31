@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/245019/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/256111/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Polizeigesetz des Kantons Graubünden (PolG)
-Vom 20. Oktober 2004 (Stand 1. Januar 2022)
+Vom 20. Oktober 2004 (Stand 1. Januar 2025)
 
 Der Grosse Rat des Kantons Graubünden,
 gestützt auf Art. 79 der Kantonsverfassung1),
@@ -597,8 +597,8 @@ eine Notsuche und für die Fahndung nach verurteilten Personen nach dem Bundesge
 2
 Die Einzelrichterin oder der Einzelrichter des kantonalen Zwangsmassnahmengerichts genehmigt diese Anordnung und trifft die für die Wahrung des Berufsgeheimnisses erforderlichen Massnahmen.
 3
-Richterliche Entscheide können mit Beschwerde beim Kantonsgericht angefochten
-werden. Für das Verfahren gelten die Bestimmungen über die strafrechtliche Beschwerde sinngemäss.
+Richterliche Entscheide können mit Beschwerde beim Obergericht angefochten
+werden. Für das Verfahren gelten die Bestimmungen über die strafrechtliche Beschwerde sinngemäss. *
 
 4. Polizeilicher Zwang
 Art. 23
@@ -1309,6 +1309,7 @@ Beschluss
 27.08.2021
 27.08.2021
 27.08.2021
+14.06.2022
 
 Inkrafttreten
 01.01.2019
@@ -1328,6 +1329,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
 
 Element
 Art. 29a
@@ -1347,6 +1349,7 @@ Art. 22b Abs. 3
 Art. 22b Abs. 3, a)
 Art. 22b Abs. 3, b)
 Art. 29b
+Art. 22d Abs. 3
 
 Änderung
 eingefügt
@@ -1366,6 +1369,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 2018-023
@@ -1385,6 +1389,7 @@ AGS Fundstelle
 2021-049
 2021-049
 2021-049
+2023-008
 
 21
 
@@ -1440,6 +1445,7 @@ Art. 22b Abs. 3, a)
 Art. 22b Abs. 3, b)
 Art. 22c
 Art. 22d
+Art. 22d Abs. 3
 Art. 26 Abs. 2
 Art. 26a
 Art. 27 Abs. 1bis
@@ -1452,7 +1458,6 @@ Art. 29 Abs. 3
 Art. 29a
 Art. 29b
 Titel 10.
-Art. 36a
 
 22
 
@@ -1505,6 +1510,7 @@ Beschluss
 27.08.2021
 31.08.2018
 31.08.2018
+14.06.2022
 16.06.2010
 31.08.2018
 31.08.2018
@@ -1516,7 +1522,6 @@ Beschluss
 31.08.2018
 31.08.2018
 27.08.2021
-16.06.2010
 16.06.2010
 
 Inkrafttreten
@@ -1568,6 +1573,7 @@ Inkrafttreten
 01.01.2022
 01.01.2019
 01.01.2019
+01.01.2025
 01.01.2011
 01.01.2019
 01.01.2019
@@ -1579,7 +1585,6 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2022
-01.01.2011
 01.01.2011
 
 Änderung
@@ -1632,6 +1637,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1643,7 +1649,6 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-eingefügt
 
 AGS Fundstelle
 2010, 2407
@@ -1690,6 +1695,7 @@ AGS Fundstelle
 2021-049
 2018-023
 2018-023
+2023-008
 2010, 2407
 2018-023
 2018-023
@@ -1702,10 +1708,10 @@ AGS Fundstelle
 2018-023
 2021-049
 2010, 2407
-2010, 2407
 
 613.000
 Element
+Art. 36a
 Art. 36b
 Art. 36c
 Art. 36d
@@ -1734,6 +1740,7 @@ Beschluss
 16.06.2010
 16.06.2010
 16.06.2010
+16.06.2010
 31.08.2018
 16.06.2010
 31.08.2018
@@ -1744,6 +1751,7 @@ Beschluss
 16.06.2010
 
 Inkrafttreten
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -1772,6 +1780,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1782,6 +1791,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+2010, 2407
 2010, 2407
 2010, 2407
 2010, 2407

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.000"
 title: "Polizeigesetz des Kantons Graubünden"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/245019/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/256111/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8176"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.000
 
 Legge sulla polizia del Cantone dei Grigioni (LPol)
-del 20 ottobre 2004 (stato 1 gennaio 2022)
+del 20 ottobre 2004 (stato 1 gennaio 2025)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 79 della Costituzione cantonale1),
@@ -301,7 +301,7 @@ ciò è necessario per garantire l’esecuzione di un allontanamento, di un’es
 La persona presa in custodia va informata sul motivo di questo provvedimento e se
 le circostanze lo consentono deve esserle offerta l’opportunità di informare una persona di sua fiducia.
 3
-La persona non può essere trattenuta in custodia di polizia oltre lo stretto necessario, tuttavia al massimo 24 ore.
+La persona non può essere trattenuta in custodia di polizia oltre lo stretto neces sario, tuttavia al massimo 24 ore.
 Art. 16 *
 
 Violenza domestica
@@ -415,7 +415,9 @@ deve riconsegnare gli oggetti alla persona avente diritto.
 3
 Se questi oggetti non vengono ritirati malgrado invito con imposizione di un termine, se nessuno fa valere diritti sugli oggetti o se sono soggetti a rapida perdita di valore, possono essere utilizzati o, qualora un’utilizzazione non sia possibile, distrutti.
 Art. 21a *
-Misure preventive di sorveglianza 1. Disposizioni generali
+
+Misure preventive di sorveglianza
+1. Disposizioni generali
 1
 A difesa da pericoli notevoli nonché per l'individuazione e l'impedimento di reati,
 secondo il principio della proporzionalità, già prima di avviare indagini di polizia
@@ -434,15 +436,16 @@ oggetto l'individuazione e l'impedimento di reati ai sensi dell'articolo 269 cap
 La Polizia cantonale comunica alla persona direttamente interessata dalla misura
 preventiva di sorveglianza il motivo, il genere e la durata della misura, non appena
 lo scopo perseguito con la misura lo consente.
-3
-La comunicazione secondo il capoverso 2 viene tralasciata se ciò è necessario per
-salvaguardare interessi pubblici o privati preponderanti. È fatto salvo il consenso del
-giudice cantonale dei provvedimenti coercitivi nei casi di cui all'articolo 21a capoverso 1 lettera c e lettera d.
+
 8
 
 613.000
-4
+3
 
+La comunicazione secondo il capoverso 2 viene tralasciata se ciò è necessario per
+salvaguardare interessi pubblici o privati preponderanti. È fatto salvo il consenso del
+giudice cantonale dei provvedimenti coercitivi nei casi di cui all'articolo 21a capoverso 1 lettera c e lettera d.
+4
 La decisione in merito alla comunicazione viene lasciata alla Procura pubblica se le
 informazioni raccolte con le misure preventive di sorveglianza hanno portato
 all'avvio di un procedimento penale.
@@ -484,6 +487,10 @@ coercitivi. Per la procedura di approvazione trova applicazione per analogia l'a
 4
 Per l'esecuzione trovano applicazione per analogia l'articolo 287, l'articolo 288 e gli
 articoli 290-297 del Codice di procedura penale.
+
+9
+
+613.000
 Art. 21e *
 5. Sorveglianza tecnica preventiva
 1
@@ -492,11 +499,7 @@ apparecchi tecnici di sorveglianza al fine di osservare, intercettare o registra
 in luoghi privati o non accessibili al pubblico.
 2
 L'impiego di apparecchi tecnici preventivi di sorveglianza viene disposto dal comandante di polizia.
-9
-
-613.000
 3
-
 La disposizione sottostà all'approvazione del giudice cantonale dei provvedimenti
 coercitivi. Per la procedura di approvazione trova applicazione per analogia l'articolo 274 del Codice di procedura penale.
 4
@@ -535,14 +538,15 @@ può sorvegliare in segreto luoghi accessibili al pubblico e registrare dati per
 supporti visivi e sonori.
 2
 Per la ricerca di persone e di oggetti è ammesso il raffronto automatizzato con ban che dati.
-3
-Dati personali registrati devono essere cancellati dopo 30 giorni se non sono necessari in un procedimento penale o per la difesa da pericoli.
-4
-La sorveglianza nascosta di luoghi accessibili al pubblico viene disposta dal comandante di polizia.
 
 10
 
 613.000
+3
+
+Dati personali registrati devono essere cancellati dopo 30 giorni se non sono necessari in un procedimento penale o per la difesa da pericoli.
+4
+La sorveglianza nascosta di luoghi accessibili al pubblico viene disposta dal comandante di polizia.
 Art. 22b *
 Ricerca automatizzata di veicoli *
 1
@@ -583,11 +587,6 @@ Sorveglianza della corrispondenza postale e del traffico delle comunicazioni
 La Polizia cantonale dispone la sorveglianza della corrispondenza postale e del
 traffico delle comunicazioni per la ricerca d'emergenza e per la ricerca di condannati
 secondo la legge federale sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni5).
-2
-Il giudice unico cantonale dei provvedimenti coercitivi autorizza questa disposizione e adotta i provvedimenti necessari per il rispetto del segreto professionale.
-3
-Le decisioni del giudice possono essere impugnate con ricorso al Tribunale cantonale. Per la procedura fanno stato per analogia le disposizioni concernenti il ricorso
-di diritto penale.
 
 5)
 
@@ -596,6 +595,13 @@ RS 780.1
 11
 
 613.000
+2
+
+Il giudice unico cantonale dei provvedimenti coercitivi autorizza questa disposizione e adotta i provvedimenti necessari per il rispetto del segreto professionale.
+3
+Le decisioni del giudice possono essere impugnate con ricorso al Tribunale
+d'appello. Per la procedura fanno stato per analogia le disposizioni concernenti il ricorso di diritto penale. *
+
 4. Coercizione di polizia
 Art. 23
 Coercizione diretta
@@ -640,6 +646,9 @@ per impedire un grave crimine o delitto immediatamente incombente ad installazio
 L’impiego di un’arma da fuoco deve essere preceduto da un chiaro avvertimento,
 se le circostanze lo consentono.
 
+12
+
+613.000
 5. Informazione del pubblico
 Art. 26
 Informazione
@@ -647,10 +656,6 @@ Informazione
 La Polizia cantonale informa il pubblico riguardo ad avvenimenti di interesse pubblico, qualora non vi si oppongano interessi superiori.
 2
 L'informazione riguardo a procedure penali si conforma al Codice di procedura penale. *
-
-12
-
-613.000
 Art. 26a *
 Eccezione al principio di trasparenza
 1
@@ -689,6 +694,10 @@ trasmetterli ad uffici e persone minacciate.
 2
 Autorità, uffici e persone singole sono autorizzate a dare comunicazione e fornire
 informazioni alla Polizia cantonale in merito a persone violente.
+
+13
+
+613.000
 Art. 29
 Comunicazione dei dati *
 1
@@ -703,9 +712,6 @@ nonché federali può avvenire anche in maniera automatizzata. *
 3
 La Polizia cantonale può concedere accesso a dati di polizia, nella misura in cui ciò
 sia necessario per l'adempimento di compiti di polizia delegati. *
-13
-
-613.000
 Art. 29a *
 Distruzione dei dati
 1
@@ -721,10 +727,9 @@ interessi preponderanti di polizia giudiziaria o di polizia di sicurezza richied
 Art. 29b *
 Scambio di dati nella ricerca automatizzata di veicoli
 1
-La Polizia cantonale può ottenere mediante una procedura di richiamo da altre autorità di polizia federali, cantonali e comunali, dalla Polizia del Principato del Liechtenstein, dall'Ufficio federale delle strade nonché dall'Ufficio federale delle dogane e
-della sicurezza dei confini dati relativi alla ricerca automatizzata di veicoli per gli
-scopi di cui all'articolo 22b, capoverso 1 ed elaborare i dati raccolti conformemente
-all'articolo 22b, capoverso 3.
+La Polizia cantonale può ottenere mediante una procedura di richiamo da altre
+autorità di polizia federali, cantonali e comunali, dalla Polizia del Principato del Liechtenstein, dall'Ufficio federale delle strade nonché dall'Ufficio federale delle dogane e della sicurezza dei confini dati relativi alla ricerca automatizzata di veicoli per
+gli scopi di cui all'articolo 22b, capoverso 1 ed elaborare i dati raccolti conformemente all'articolo 22b, capoverso 3.
 2
 Essa può rendere accessibili mediante procedura di richiamo alle autorità di cui al
 capoverso 1, escluso l'Ufficio federale delle strade, i dati della ricerca automatizzata
@@ -738,6 +743,9 @@ Il Governo disciplina i dettagli dell’elaborazione dei dati, segnatamente per 
 concerne il tipo, l’estensione, il diritto d’accesso, la durata della conservazione e la
 trasmissione dei dati registrati, la loro cancellazione, nonché la procedura di informazione e di correzione.
 
+14
+
+613.000
 7. Organizzazione della Polizia cantonale
 Art. 31
 Organizzazione
@@ -748,10 +756,6 @@ Nel fare questo tiene in considerazione le esigenze di sicurezza e le condizioni
 3
 In questioni di polizia giudiziaria la Polizia cantonale è subordinata agli organi di
 giustizia penale.
-
-14
-
-613.000
 Art. 32
 Diritto del personale
 1
@@ -780,6 +784,13 @@ La trasmissione di compiti va disciplinata, con i relativi diritti e doveri, in 
 3
 I comuni notificano alla Polizia cantonale la trasmissione a terzi di compiti di polizia.
 
+6)
+
+CSC 613.100
+
+15
+
+613.000
 9. Rimborso spese e risarcimento danni
 Art. 35
 Rimborso spese
@@ -796,15 +807,7 @@ Risarcimento danni
 1
 Il Cantone ed i comuni rispondono per danni provocati dagli organi di polizia
 nell’esercizio delle loro funzioni, secondo i principi della legge sulla responsabilità.
-6)
-
-CSC 613.100
-
-15
-
-613.000
 2
-
 Il Cantone o i comuni risarciscono a persone che hanno prestato aiuto agli organi di
 polizia nell’adempimento dei loro compiti, il danno materiale subito durante il loro
 aiuto.
@@ -834,6 +837,10 @@ mette a disposizione arnesi da scasso a un'altra persona, benché sappia o debba
 una rapina o un omicidio.
 2
 Gli oggetti vengono sequestrati.
+
+16
+
+613.000
 Art. 36c *
 Esposizione a pericolo con fuochi d'artificio
 1
@@ -842,8 +849,8 @@ a)
 senza il permesso della polizia del fuoco fabbrica, offre o consegna fuochi
 d'artificio a detonazione o giocattoli pirici atti a provocare lesioni;
 b)
-accende fuochi d'artificio, o li lascia accendere da persone che deve sorvegliare, vicino a persone oppure vicino a oggetti facilmente infiammabili in modo
-da metterli in pericolo.
+accende fuochi d'artificio, o li lascia accendere da persone che deve sorvegliare, vicino a persone oppure vicino a oggetti facilmente infiammabili in
+modo da metterli in pericolo.
 Art. 36d *
 Disobbedienza nei confronti della polizia
 1
@@ -857,14 +864,9 @@ a)
 su invito di un'autorità o di un funzionario che si legittima debitamente, rifiuta
 di indicare il suo nome o il suo domicilio o di dare altre indicazioni sulla sua
 persona o intenzionalmente le dà false;
-16
-
-613.000
 b)
-
 nel modulo ufficiale di notifica per il controllo degli alloggiati da parte della
 polizia dà informazioni false su se stesso o sui suoi accompagnatori oppure rifiuta di dare tali informazioni.
-
 Art. 36f *
 Eccessi
 1
@@ -887,6 +889,13 @@ Usurpazione di diritti
 1
 Chiunque, eludendo l'aiuto ufficiale, procede di propria autorità ad atti illeciti per
 far valere un diritto effettivo o presunto è punito, a querela di parte, con la multa.
+7)
+
+RS 311.0
+
+17
+
+613.000
 Art. 36j *
 Accattonaggio
 1
@@ -906,16 +915,7 @@ Coltivazione di canapa
 1. Obbligo di notifica
 1
 Le persone che coltivano dieci e più piante di canapa devono notificarlo alla Polizia cantonale. La notifica deve avvenire prima che le piante coltivate abbiano raggiunto un'altezza di dieci centimetri, misurata dall'inserzione delle radici alla punta.
-
-7)
-
-RS 311.0
-
-17
-
-613.000
 2
-
 La notifica deve includere le seguenti indicazioni e la seguente documentazione:
 a)
 la varietà coltivata;
@@ -948,6 +948,13 @@ Disposizione transitoria
 I comuni devono adeguare entro due anni dall’entrata in vigore della presente legge
 le proprie disposizioni sui compiti della polizia comunale, sulla sua formazione e sul
 suo equipaggiamento.
+8)
+
+18
+
+Le modifiche del diritto previgente non vengono indicate.
+
+613.000
 Art. 39
 Disposizioni esecutive
 1
@@ -959,16 +966,14 @@ La presente legge è soggetta a referendum facoltativo.
 2
 Il Governo stabilisce l'entrata in vigore della presente legge10).
 
-8)
-
-Le modifiche del diritto previgente non vengono indicate.
-CSC 613.100
+9)
 10)
+
+CSC 613.100
 Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore il 1° lug.
 2005 con DG del 21 giu. 2005.
-9)
 
-18
+19
 
 613.000
 
@@ -1036,6 +1041,8 @@ Decisione
 31.08.2018
 31.08.2018
 
+20
+
 Entrata in vigore
 01.07.2005
 01.01.2010
@@ -1284,8 +1291,6 @@ Rimando AGS
 2018-023
 2018-023
 
-19
-
 613.000
 Decisione
 31.08.2018
@@ -1305,8 +1310,7 @@ Decisione
 27.08.2021
 27.08.2021
 27.08.2021
-
-20
+14.06.2022
 
 Entrata in vigore
 01.01.2019
@@ -1326,6 +1330,7 @@ Entrata in vigore
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
 
 Elemento
 Art. 29a
@@ -1345,6 +1350,7 @@ Art. 22b cpv. 3
 Art. 22b cpv. 3, a)
 Art. 22b cpv. 3, b)
 Art. 29b
+Art. 22d cpv. 3
 
 Cambiamento
 introduzione
@@ -1364,6 +1370,7 @@ modifica
 introduzione
 introduzione
 introduzione
+modifica
 
 Rimando AGS
 2018-023
@@ -1383,6 +1390,9 @@ Rimando AGS
 2021-049
 2021-049
 2021-049
+2023-008
+
+21
 
 613.000
 
@@ -1436,6 +1446,7 @@ Art. 22b cpv. 3, a)
 Art. 22b cpv. 3, b)
 Art. 22c
 Art. 22d
+Art. 22d cpv. 3
 Art. 26 cpv. 2
 Art. 26a
 Art. 27 cpv. 1bis
@@ -1448,7 +1459,8 @@ Art. 29 cpv. 3
 Art. 29a
 Art. 29b
 Titolo 10.
-Art. 36a
+
+22
 
 Decisione
 20.10.2004
@@ -1499,6 +1511,7 @@ Decisione
 27.08.2021
 31.08.2018
 31.08.2018
+14.06.2022
 16.06.2010
 31.08.2018
 31.08.2018
@@ -1510,7 +1523,6 @@ Decisione
 31.08.2018
 31.08.2018
 27.08.2021
-16.06.2010
 16.06.2010
 
 Entrata in vigore
@@ -1562,6 +1574,7 @@ Entrata in vigore
 01.01.2022
 01.01.2019
 01.01.2019
+01.01.2025
 01.01.2011
 01.01.2019
 01.01.2019
@@ -1573,7 +1586,6 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2022
-01.01.2011
 01.01.2011
 
 Cambiamento
@@ -1626,6 +1638,7 @@ introduzione
 introduzione
 introduzione
 modifica
+modifica
 introduzione
 introduzione
 abrogazione
@@ -1637,7 +1650,6 @@ introduzione
 introduzione
 introduzione
 modifica
-introduzione
 
 Rimando AGS
 2010, 2407
@@ -1684,6 +1696,7 @@ Rimando AGS
 2021-049
 2018-023
 2018-023
+2023-008
 2010, 2407
 2018-023
 2018-023
@@ -1696,12 +1709,10 @@ Rimando AGS
 2018-023
 2021-049
 2010, 2407
-2010, 2407
-
-21
 
 613.000
 Elemento
+Art. 36a
 Art. 36b
 Art. 36c
 Art. 36d
@@ -1720,9 +1731,8 @@ Art. 36m
 Art. 36n
 Titolo 11.
 
-22
-
 Decisione
+16.06.2010
 16.06.2010
 16.06.2010
 16.06.2010
@@ -1751,6 +1761,7 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.01.2011
 01.01.2019
 01.01.2011
 01.01.2019
@@ -1761,6 +1772,7 @@ Entrata in vigore
 01.01.2011
 
 Cambiamento
+introduzione
 introduzione
 introduzione
 introduzione
@@ -1789,6 +1801,7 @@ Rimando AGS
 2010, 2407
 2010, 2407
 2010, 2407
+2010, 2407
 2018-023
 2010, 2407
 2018-023
@@ -1797,3 +1810,5 @@ Rimando AGS
 2017-023
 2017-023
 2010, 2407
+
+23
