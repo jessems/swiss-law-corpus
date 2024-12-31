@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30"
 title: "Loi sur l’énergie"
 lang: "fr"
-version: "2024-06-29"
-source: "https://www.lexfind.ch/tolv/241762/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31615"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 30: Loi sur l’énergie (LEn)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 juin 2024
+Dernières modifications au 1er janvier 2025
 
 Loi sur l’énergie
 (LEn)
@@ -52,7 +52,7 @@ Art. 4
 Rapport avec le droit fédéral et cantonal
 1 Les dispositions du droit fédéral sont réservées. L’Etat coordonne sa politique énergétique avec celle de la
 Confédération et collabore avec les institutions et autorités publiques fédérales, intercantonales et
-communales.(17)
+communales.(18)
 2 La présente loi s’applique sans préjudice des dispositions sur l’énergie figurant dans d’autres textes légaux et
 réglementaires cantonaux.(7)
 3 Dans l’ensemble de leurs activités, le canton et les communes se préoccupent de la nécessité d’économiser
@@ -139,8 +139,8 @@ Source SILGENEVE PUBLIC, 2
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
 d) utiliser le potentiel énergétique local renouvelable et les rejets thermiques.
-13 (18)
-14 (18)
+13 (19)
+14 (19)
 
 Grand consommateur
 15 On entend par grand consommateur un consommateur qui, sur un site donné, a une consommation annuelle
@@ -157,24 +157,24 @@ Ecologie industrielle
 en termes de flux énergétiques et de matières en vue de minimiser leur impact sur l'environnement.
 Confort thermique estival
 19 On entend par installation de rafraîchissement toute installation ou procédé permettant l’évacuation des
-charges thermiques internes d’une manière naturelle, y compris la valorisation des rejets thermiques froids. (18)
+charges thermiques internes d’une manière naturelle, y compris la valorisation des rejets thermiques froids. (19)
 20 On entend par installation de rafraîchissement géosourcée toute installation de rafraîchissement alimentée
 par des sources géothermiques, telles que les réseaux de froid à distance alimentés par les eaux superficielles
 ou les eaux souterraines au sens de la loi sur les eaux, du 5 juillet 1961, et les installations utilisant un échange
-thermique terrestre, en principe sans recours à un mécanisme de compression. (18)
+thermique terrestre, en principe sans recours à un mécanisme de compression. (19)
 21 On entend par installation de climatisation toute installation frigorifique à compression ou sorption permettant
-l’évacuation des charges thermiques internes.(18)
+l’évacuation des charges thermiques internes.(19)
 22 On entend par installation de climatisation à eau perdue toute installation de climatisation dont le
-refroidissement du condenseur s’effectue à l’eau courante selon la technique de la condensation à eau. (18)
+refroidissement du condenseur s’effectue à l’eau courante selon la technique de la condensation à eau. (19)
 23 On entend par installation de climatisation mobile toute installation de climatisation composée d’une seule
-unité (monobloc de climatisation).(18)
+unité (monobloc de climatisation).(19)
 Froid de procédé et froid commercial
 24 On entend par installation de froid de procédé ou froid industriel toute installation qui vise à maintenir un
 niveau de température et hygrométrie nécessaire pour le bon fonctionnement d’un processus industriel ou
-artisanal. Le refroidissement des serveurs informatiques est considéré comme froid de procédé. (18)
+artisanal. Le refroidissement des serveurs informatiques est considéré comme froid de procédé. (19)
 25 On entend par installation de froid commercial toute installation ou ensemble d’installations (équipements et
-meubles) qui permettent de maintenir la chaîne de froid en vue de la conservation des denrées alimentaires. (18)
-Art. 6A(17) Proportionnalité et dérogations
+meubles) qui permettent de maintenir la chaîne de froid en vue de la conservation des denrées alimentaires. (19)
+Art. 6A(18) Proportionnalité et dérogations
 1 Les mesures prévues par la présente loi et son règlement d’application ne peuvent être imposées que si elles
 sont techniquement réalisables et économiquement supportables.
 2 L’autorité compétente pour délivrer l’autorisation énergétique ou l’autorisation de construire peut accorder des
@@ -187,7 +187,7 @@ coûts ou moyens de mise en œuvre disproportionnés pour le propriétaire.
 4 La dérogation peut être assortie de charges ou conditions.
 5 Le règlement d’application précise les conditions spécifiques d’octroi de dérogations aux exigences prévues
 par la présente loi.
-Art. 6B(17) Procédure d’autorisation énergétique
+Art. 6B(18) Procédure d’autorisation énergétique
 1 L’article 3 de la loi sur les constructions et les installations diverses, du 14 avril 1988, s’applique par analogie
 à la procédure en vue d’une décision prévue par la présente loi.
 2 Lorsqu'une autorisation énergétique est liée à une demande d'autorisation de construire, l'article 3A de la loi
@@ -439,14 +439,14 @@ d'eau chaude sanitaire en dessous d'une valeur maximale définie par le règleme
 5 Le règlement prévoit des dispenses à l’exécution des mesures et/ou des travaux mentionnés à l’alinéa 4,
 notamment pour des bâtiments présentant un intérêt sur le plan de la protection du patrimoine et pour les
 propriétaires qui justifient être dans l’incapacité d’établir un plan de leur financement. Cette dispense fait l’objet
-d’une réévaluation périodique.(17)
+d’une réévaluation périodique.(18)
 6 Une subvention est octroyée à la personne propriétaire pour financer des travaux générant des économies
-d’énergies, aux conditions et dans les limites des financements votées par le Grand Conseil. (17)
+d’énergies, aux conditions et dans les limites des financements votées par le Grand Conseil. (18)
 7 Des subventions et des aides complémentaires peuvent également être accordées, notamment :
 a) aux propriétaires de bâtiments d’habitation qui occupent leur logement;
 b) aux propriétaires démontrant être dans l’incapacité de financer entièrement l’assainissement énergétique
 de leurs bâtiments;
-c) en cas de disproportion économique démontrée.(17)
+c) en cas de disproportion économique démontrée.(18)
 Source SILGENEVE PUBLIC, 7
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
@@ -455,31 +455,31 @@ rsGE L 2 30: Loi sur l’énergie (LEn)
 présente loi ainsi que le supplément de hausse de loyer prévu à l’article 6, alinéa 3, paragraphes 6 et 7, et à
 l’article 9, alinéa 6, paragraphes 2 et 3, de la loi sur les démolitions, transformations et rénovations de maisons
 d’habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996, qui traitent de la
-répercussion du coût des travaux sur les loyers.(17)
+répercussion du coût des travaux sur les loyers.(18)
 9 Le Conseil d’Etat propose au Grand Conseil un mécanisme permettant d’allouer un montant de
-550 000 000 francs au versement des subventions et aides complémentaires prévues aux alinéas 6 et 7.(17)
+550 000 000 francs au versement des subventions et aides complémentaires prévues aux alinéas 6 et 7. (18)
 10 Peuvent demander une subvention ou une aide complémentaire les propriétaires personnes physiques ou
 morales, les communes et les établissements de droit public autonomes, dont le bâtiment faisant l’objet de la
-requête de subvention est situé sur le territoire du canton.(17)
+requête de subvention est situé sur le territoire du canton.(18)
 Electricité – Objectif
 11 Le Conseil d'Etat établit un concept de détermination et d'utilisation d'un indice de dépense d'électricité. Cet
 indice devrait permettre :
 a) une évaluation de la consommation et de l'utilisation de l'énergie électrique pour les bâtiments existants;
 b) d'éviter pour les bâtiments existants que le non-assujettissement au décompte conduise à une
 augmentation à cette fin de la consommation d'électricité;
-c) de fixer des objectifs pour les bâtiments à construire.(17)
+c) de fixer des objectifs pour les bâtiments à construire.(18)
 12 Chaque fois que cela est possible, les autorités compétentes fixent, par voie législative ou réglementaire,
 pour les divers types de bâtiments, neufs ou déjà construits, les indices de dépense d'électricité, ainsi que leur
-modalité d'application, notamment en ce qui concerne les communs d'immeuble.(17)
+modalité d'application, notamment en ce qui concerne les communs d'immeuble.(18)
 Certificats énergétiques
 13 Lors d'un projet de rénovation, de construction ou d'extension de bâtiments conformes à un standard de
 haute performance énergétique, le requérant en autorisation de construire remet à l'autorité compétente avant
 l'ouverture des travaux un certificat énergétique calculé. Ce dernier est actualisé et remis à l'autorité compétente
-lors de la réception de l'ouvrage et des installations.(17)
+lors de la réception de l'ouvrage et des installations.(18)
 14 Pour les bâtiments et installations ayant fait l'objet d'un contrôle conformément à l'article 14, alinéa 3, de la
 présente loi, un certificat énergétique mesuré est établi aux frais du propriétaire et est fourni à l'autorité
 compétente en même temps que les documents permettant à cette dernière de contrôler le respect des
-prescriptions énergétiques applicables.(17)
+prescriptions énergétiques applicables.(18)
 Art. 15D(10) Installation productrice d’électricité
 1 La mise en place, la transformation ou l'exploitation d’une installation productrice d’électricité d'une puissance
 
@@ -509,7 +509,7 @@ de droit public, à l’exception des institutions de prévoyance, et de leurs s
 maintenues de manière à satisfaire à un standard de très haute performance énergétique, conforme aux
 prescriptions fixées dans le règlement. Lesdites entités utilisent des matériaux de construction respectant les
 prescriptions édictées par la Confédération suisse. Des dérogations peuvent être accordées par voie
-réglementaire pour les bâtiments à propos desquels ces exigences sont disproportionnées. (14)
+réglementaire pour les bâtiments à propos desquels ces exigences sont disproportionnées.(14)
 Source SILGENEVE PUBLIC, 8
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
@@ -520,7 +520,7 @@ rsGE L 2 30: Loi sur l’énergie (LEn)
 bâtiments à propos desquels ces exigences sont disproportionnées. (14)
 3 Les constructions nouvelles et les rénovations de bâtiments desdites entités font l'objet d'un concept
 énergétique et respectent les prescriptions fixées par la présente loi et le règlement pour les bâtiments
-d'importance. Le calcul de la rentabilité intègre le coût externe de l'énergie. (14)
+d'importance. Le calcul de la rentabilité intègre le coût externe de l'énergie.(14)
 4 Les bâtiments existants desdites entités font l'objet d'une certification énergétique dans les conditions définies
 par le règlement. L'affichage du certificat énergétique mesuré est exigé à l'entrée des bâtiments desdites entités.
 Les données ayant permis d'établir le certificat énergétique desdits bâtiments sont communiquées à quiconque
@@ -536,10 +536,10 @@ d) la réalisation d'audits obligatoires pour les consommations d'énergie therm
 réalisation de travaux d'amélioration;
 e) la conclusion de contrats à la performance pour les installations consommatrices d'énergie;
 f) des travaux d'assainissement des installations de chauffage les plus polluantes;
-g) un remplacement selon échéancier des véhicules lourds et de toutes les machines sans filtre à particules.(14)
+g) un remplacement selon échéancier des véhicules lourds et de toutes les machines sans filtre à particules. (14)
 7 Le présent article est applicable aux constructions bénéficiant de lois de subventionnement votées par le
 Grand Conseil.(14)
-Art. 16A(15) Enseignes lumineuses extérieures
+Art. 16A(16) Enseignes lumineuses extérieures
 1 L’utilisation d’enseignes lumineuses extérieures est limitée durant la nuit dans le but de diminuer la
 consommation électrique globale du canton.
 2 On entend par enseignes lumineuses extérieures les objets ou panneaux en toiture ou sur des façades qui
@@ -550,7 +550,7 @@ a cessé.
 tard une heure après l’arrêt de l’activité.
 5 Le Conseil d’Etat peut prévoir des exceptions, notamment pour les établissements médicaux d’urgence, les
 services du feu et les lieux éminemment touristiques. Elles sont listées dans le règlement.
-Art. 16B(15) Eclairage nocturne des bâtiments non résidentiels
+Art. 16B(16) Eclairage nocturne des bâtiments non résidentiels
 1 L’éclairage nocturne des bâtiments non résidentiels est limité dans le but de diminuer la consommation
 électrique globale du canton.
 2 On entend par éclairage nocturne des bâtiments non résidentiels, l’éclairage électrique visible de l’extérieur
@@ -566,7 +566,7 @@ Art. 17
 Récupération et recyclage
 Le canton et les communes favorisent ou organisent la récupération et le recyclage des déchets en vue
 d’économiser de l’énergie.
-Art. 17A(16) Récupération de chaleur
+Art. 17A(17) Récupération de chaleur
 1 Le canton encourage les actions en matière de récupération de chaleur visant à chauffer des bâtiments et
 locaux en réseaux, via les programmes de subventions pour la rénovation du bâti et/ou par un dégrèvement
 fiscal au sens de l’article 20 de la présente loi.
@@ -593,13 +593,11 @@ renouvelables et indigènes.
 Art. 20
 Participation financière de l’Etat
 1 En collaboration avec les communes, le canton peut favoriser, par des subventions, des dégrèvements fiscaux
-ou des prêts, l'utilisation rationnelle de l'énergie et l'utilisation d'énergie renouvelable.(10)
+ou des prêts, l'utilisation rationnelle de l'énergie et l'utilisation d'énergie renouvelable. (10)
 2 La participation financière de l’Etat n’est accordée que si ces mesures ont été approuvées par les organes
 compétents selon des critères de qualité portant notamment sur les économies réalisables.
 Art. 21(10) Installation productrice de chaleur
-1 Afin d'éviter le gaspillage d'énergie lors de la production de chaleur,
-
-l'autorité compétente encourage les
+1 Afin d'éviter le gaspillage d'énergie lors de la production de chaleur, l'autorité compétente encourage les
 systèmes chaleur-force, lorsque les conditions techniques et économiques sont réunies.
 2 La mise en place, le renouvellement ou la transformation d'une installation productrice de chaleur, d'une
 puissance supérieure à un seuil fixé par le règlement et alimentée en combustibles fossiles ou d'origine
@@ -624,45 +622,85 @@ d'origine renouvelable.
 6 Lorsqu'une autorisation n'est pas requise, le propriétaire de l'installation remet à l'autorité compétente avant
 le début des travaux une déclaration attestant sa conformité aux prescriptions fixées par le règlement dans les
 domaines régis par l'article 14, alinéa 1, de la présente loi.
-Art. 22
-
-Réseaux énergétiques et raccordement(10)
-
-1 Le Conseil d’Etat peut prescrire, conformément au plan directeur des énergies de réseau et aux concepts
-
-énergétiques territoriaux issus de la coordination des planifications cantonales, la création d'un réseau de
-distribution d'énergie thermique alimentant :
-a) les nouveaux bâtiments;
-b) les bâtiments existants lorsque :
-1° le bâtiment fait l'objet de transformations importantes, ou
-2° les installations thermiques et notamment celles de chauffage, de production d’eau chaude ou de
-climatisation sont renouvelées ou modifiées.(10)
-2 L’obligation de raccordement peut être imposée si :
+Art. 22(15) Réseaux thermiques structurants et raccordement
+1 Les réseaux thermiques structurants visent à maximiser l’exploitation des énergies renouvelables et de
+récupération de chaleur indigènes. Ils sont déclarés d’utilité publique.
+2 Ils relient les ressources énergétiques centralisées aux principaux quartiers, pôles d’habitation et d’activités
+du canton. Ils s’étendent jusqu’aux points de raccordement, tels que les sous-stations de bâtiments, de quartiers
+ou de réseaux de tiers, qui peuvent se trouver sur le domaine privé. Ils sont nommés et cartographiés dans le
+plan directeur des énergies de réseau.
+3 Les Services industriels ont pour tâche de déployer et d’exploiter les réseaux thermiques structurants sur le
+territoire du canton ainsi que de fournir l’énergie thermique distribuée, sous leur responsabilité et sous la
+surveillance du Conseil d’Etat.
 Source SILGENEVE PUBLIC, 10
 
 rsGE L 2 30: Loi sur l’énergie (LEn)
-a) le réseau correspond à une utilisation plus rationnelle de l’énergie que les autres sources d’énergie
-envisageables;
-b) elle satisfait pour l’usager au principe de la proportionnalité.
-3 A défaut d’accord direct ou d’autres solutions, les Services industriels peuvent être tenus d'assurer la
-réalisation et l'exploitation d'infrastructures et de réseaux énergétiques prescrits par le Conseil d'Etat.(10)
-4 Il n'y a pas d'obligation de raccordement à un réseau d'énergie utilisant une énergie non renouvelable, s'il
-existe une alternative recourant à une source renouvelable.(10)
+4 Les Services industriels bénéficient sur les réseaux thermiques structurants de droits exclusifs pour réaliser
+
+les tâches mentionnées à l’alinéa 3. Ils ont en parallèle l’obligation de réaliser ces réseaux conformément au
+plan directeur de l’énergie et au plan directeur des énergies de réseau, ainsi qu’aux conditions suivantes :
+a) ils sont tenus de raccorder tous les points de raccordement, tels que les sous-stations de bâtiments, de
+quartiers ou de réseaux de tiers se trouvant dans la zone d’alimentation des réseaux thermiques
+structurants, en tenant compte des principes de proportionnalité et d’intérêt public; la construction des
+sous-stations est principalement confiée aux entreprises privées;
+b) ils sont tenus de facturer la fourniture et la distribution de l’énergie thermique à des tarifs économiquement
+supportables, pour les utilisateurs de la prestation thermique et pour eux-mêmes. Ces tarifs doivent couvrir
+les coûts d’investissement et de renouvellement, les coûts des capitaux, les coûts d’entretien et
+d’exploitation des réseaux ainsi que les coûts d’énergie, en tenant compte des impacts environnementaux.
+Ces tarifs sont approuvés par le Conseil d’Etat, après consultation de la commission instituée par l’article
+22, alinéa 8;
+c) ils sont tenus de reprendre et de rétribuer l’énergie thermique indigène renouvelable et de récupération
+produite par des tiers pouvant être injectée dans les réseaux thermiques structurants, permettant de
+maintenir une exploitation énergétique performante, efficace et n’entraînant pas de perturbation majeure
+de ceux-ci. Ces tarifs sont approuvés par le Conseil d’Etat, après consultation de la commission instituée
+par l’article 22, alinéa 8.
+5 Le Conseil d’Etat fixe les autres conditions, charges et exceptions, et approuve les modalités du déploiement
+et de l’exploitation des réseaux thermiques structurants ainsi que de la fourniture de l’énergie distribuée.
+6 Le raccordement à un réseau thermique structurant peut être imposé par l’autorité compétente, notamment
+dans le cadre d’une demande d’autorisation de construire ou d’un changement d’installation de production
+thermique si les conditions cumulatives suivantes sont réunies :
+a) le raccordement au réseau thermique structurant permet une utilisation plus rationnelle de l’énergie que
+les autres sources d’énergie envisageables;
+b) le raccordement au réseau thermique structurant satisfait pour l’usager au principe de la proportionnalité.
+7 Les Services industriels soumettent tous les 5 ans à l’approbation du Conseil d’Etat, après consultation de la
+commission instituée par l’article 22, alinéa 8, un rapport concernant la planification et le déploiement des
+réseaux thermiques structurants sur le territoire du canton, la part d’énergie renouvelable fournie par lesdits
+réseaux, ainsi que l’évolution de leur tarification.
+8 Une commission consultative sur les réseaux thermiques structurants est nommée par le Conseil d’Etat dans
+la composition suivante :
+a) 1 représentant du département chargé de l’énergie, qui la préside;
+b) 1 représentant de l’Association des communes genevoises;
+c) 1 représentant de la Ville de Genève;
+d) 1 représentant des Services industriels;
+e) 1 représentant des milieux de locataires;
+f) 1 représentant des consommateurs;
+g) 1 représentant des milieux propriétaires;
+h) 1 représentant des milieux économiques;
+i) 1 représentant des milieux de la protection de l’environnement;
+j) 1 représentant des milieux de la construction.
+9 La commission consultative a pour mission de suivre la planification et le déploiement des réseaux thermiques
+structurants sur le canton de Genève. Elle est notamment consultée avant l’approbation par le Conseil d’Etat
+des tarifs et du rapport prévus à l’article 22, alinéas 4 et 7.
+10 Elle est régie par les dispositions de la loi sur les commissions officielles, du 18 septembre 2009.
 Art. 22A(7) Chauffage d’endroits ouverts
 1 Les installations de chauffage d’endroits ouverts tels que terrasses, rampes, passages et autres
 emplacements analogues, ainsi que les piscines et rideaux d’air chaud à l’entrée des immeubles, ne sont
 autorisées que si ce chauffage se fait exclusivement à l’aide d’énergies renouvelables ou de rejets de chaleur.
 2 L’autorité compétente peut accorder des dérogations si le requérant justifie d’un besoin impératif, d’un intérêt
 public ou de mesures visant à la conservation de l’énergie.
-Art. 22B(18) Confort thermique estival et froid de procédé et commercial
+Art. 22B(19) Confort thermique estival et froid de procédé et commercial
 1 Le présent article traite des principes applicables en matière de confort estival des bâtiments, toutes
 affectations confondues, et des installations de climatisation pour le froid de procédé et commercial.
 2 Ne sont pas concernées les installations de climatisation mobiles visées à l’article 6, alinéa 23.
 Prescriptions architecturales et techniques
 3 Les bâtiments doivent être conçus de manière à assurer le confort estival par le biais de mesures
 architecturales et techniques.
+Source SILGENEVE PUBLIC, 11
+
+rsGE L 2 30: Loi sur l’énergie (LEn)
 Déclaration de conformité
 4 Sont soumises au régime de déclaration de conformité :
+
 a) les installations de rafraîchissement au sens de l’article 6, alinéas 19 et 20;
 b) la valorisation des rejets thermiques froids des installations productrices de chaleur, notamment les
 pompes à chaleur;
@@ -693,15 +731,11 @@ Règlement d’application
 applicables, les modalités de raccordement, de dimensionnement et de suivi des consommations énergétiques,
 ainsi que les cas de dérogations. Les milieux techniques, professionnels et immobiliers sont préalablement
 consultés.
-Art. 22C(18) Rejets de chaleur des installations techniques
+Art. 22C(19) Rejets de chaleur des installations techniques
 1 Les installations ou équipements techniques servant à la production de chaleur, de froid et de l’électricité qui
 produisent des rejets de chaleur doivent être équipés d’un système permettant une récupération efficace des
 rejets de chaleur.
-Source SILGENEVE PUBLIC, 11
-
-rsGE L 2 30: Loi sur l’énergie (LEn)
 2 Les rejets thermiques récupérés sont valorisés sur place ou dans l’environnement bâti, notamment par le biais
-
 d’un réseau thermique.
 3 En cas d’injection des rejets thermiques dans un réseau thermique, l’exploitant du réseau est chargé de la
 récupération des rejets, de leur acheminement, de leur exploitation et du raccordement des bâtiments pour leur
@@ -729,6 +763,9 @@ Dans les bâtiments où il existe au moins 5 utilisateurs d’une installation d
 permettant de déterminer la consommation effective d’énergie pour le chauffage et sa répartition entre les
 utilisateurs doivent être mis en place, afin de permettre l’établissement du décompte individuel des frais de
 chauffage.
+Source SILGENEVE PUBLIC, 12
+
+rsGE L 2 30: Loi sur l’énergie (LEn)
 Art. 22E(7) Bâtiments neufs
 1 La conception de l’installation de distribution de chaleur dans les bâtiments neufs doit permettre la mesure
 effective de la chaleur fournie aux utilisateurs.
@@ -764,11 +801,7 @@ concernés est inférieur à celui fixé par le règlement.(10) A cette fin, l'a
 délai de 30 jours dès sa réception, déposer contre l’avis précité une réclamation auprès de l’autorité
 compétente, laquelle procède à un réexamen du calcul de l’indice de dépense de chaleur.
 Assujettissement
-Source SILGENEVE PUBLIC, 12
-
-rsGE L 2 30: Loi sur l’énergie (LEn)
 5 L'autorité compétente notifie une décision d'assujettissement au propriétaire de tout bâtiment dont la valeur
-
 moyenne des indices de dépense de chaleur pour le chauffage et l'eau chaude sanitaire des deux dernières
 années est supérieure à celle fixée dans le règlement. Le propriétaire du bâtiment assujetti dispose d'un délai
 de 2 ans pour installer les dispositifs prévus à l'alinéa 1 et pour introduire le décompte individuel des frais de
@@ -791,6 +824,9 @@ place, afin de permettre l’établissement de décomptes individuels des frais 
 Art. 22I(7) Bâtiments neufs
 Les bâtiments neufs doivent être équipés de compteurs individuels d’eau chaude permettant de déterminer la
 consommation effective de chaque utilisateur.
+Source SILGENEVE PUBLIC, 13
+
+rsGE L 2 30: Loi sur l’énergie (LEn)
 Art. 22J(7) Bâtiments antérieurs à 1993
 Les bâtiments ayant fait l’objet d’une autorisation de construire antérieure au 1 er janvier 1993 et dans lesquels
 un tel procédé peut techniquement être mis en place doivent également en être équipés.
@@ -828,9 +864,6 @@ constructions et les installations diverses est réservée.
 Art. 24(7) Recours
 Le recours contre les décisions prises en vertu de la présente loi ou de ses dispositions d’application est régi
 par les articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
-Source SILGENEVE PUBLIC, 13
-
-rsGE L 2 30: Loi sur l’énergie (LEn)
 
 Chapitre V
 
@@ -852,11 +885,23 @@ l'entrée en vigueur de la loi.
 3 L'article 14, alinéa 3, de la modification du 7 mars 2010 s'applique aux bâtiments pour lesquels une demande
 d'autorisation de construire ou de rénover a été déposée après son entrée en vigueur ou pour tout bâtiment au
 bénéfice d'un concept énergétique, quelle que soit la date du dépôt de la demande d'autorisation de construire.
+Modification du 3 septembre 2021
+4 L’article 22 dans sa teneur issue de la loi 12896 du 3 septembre 2021 s’applique aux demandes d’autorisation
+de construire et aux demandes d’autorisation énergétique déposées à compter de 6 mois après son entrée en
+vigueur.(15)
 
 RSG
 
 Intitulé
 
+Date
+d'adoption
+
+Entrée en
+vigueur
+Source SILGENEVE PUBLIC, 14
+
+rsGE L 2 30: Loi sur l’énergie (LEn)
 L 2 30
 L sur l’énergie
 Modifications :
@@ -887,20 +932,17 @@ a. : 6A/3, 6A/4, 22I/2
 13. n.t. : 1/2, 5, 14/2, 16/4, 19
 14. n. : (d. : 16/2-6 >> 16/3-7) 16/2;
 n.t. : 16 (note), 16/1, 16/6 phr. 1
-15. n. : 16A, 16B
-16. n. : 17A
-17. n. : (d. : 6A >> 6B) 6A, (d. : 15C/7-10 >>
+15. n. : 26/4; n.t. : 22
+16. n. : 16A, 16B
+17. n. : 17A
+18. n. : (d. : 6A >> 6B) 6A, (d. : 15C/7-10 >>
 15C/11-14) 15C/7, 15C/8, 15C/9,
 15C/10;
 n.t. : 4/1, 15C/5, 15C/6
-18. n. : 6/19, 6/20, 6/21, 6/22, 6/23, 6/24,
+19. n. : 6/19, 6/20, 6/21, 6/22, 6/23, 6/24,
 6/25;
-
-Date
-d'adoption
-
-Entrée en
-vigueur
+n.t. : 22B, 22C;
+a. : 6/13, 6/14
 
 18.09.1986
 
@@ -942,10 +984,12 @@ vigueur
 21.03.2015
 04.07.2020
 
+03.09.2021
 11.11.2021
 25.11.2022
 21.03.2024
 
+01.01.2025
 05.03.2022
 28.01.2023
 01.06.2024
@@ -953,11 +997,5 @@ vigueur
 03.05.2024
 
 29.06.2024
-
-Source SILGENEVE PUBLIC, 14
-
-rsGE L 2 30: Loi sur l’énergie (LEn)
-n.t. : 22B, 22C;
-a. : 6/13, 6/14
 
 Source SILGENEVE PUBLIC, 15
