@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Ordinanza del 20 ottobre 2010 sul controllo del latte (OCL)"
 short: "OCL"
 lang: "it"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20240201/it/xml/fedlex-data-admin-ch-eli-cc-2010-713-20240201-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2010-713-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sul controllo del latte
 
 (OCL)
 
-del 20 ottobre 2010 (Stato 1° febbraio 2024)
+del 20 ottobre 2010 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 10 capoverso 3 lettera a e 44 della legge del 20 giugno 2014[^1] sulle derrate alimentari;<br>visti gli articoli 10 e 177 capoverso 1 della legge del 29 aprile 1998[^2] sull’agricoltura,[^3]
+visti gli articoli 10 capoverso 3 lettera a e 44 della legge del 20 giugno 2014[^1] sulle derrate alimentari;<br>visti gli articoli 10, 41 e 177 capoverso 1 della legge del 29 aprile 1998[^2] sull’agricoltura,[^3]
 
 ordina:
 
@@ -193,7 +193,7 @@ Fino al 31 dicembre 2014, per la designazione dei laboratori di prova incaricati
 
 [^1]: RS 817.0
 [^2]: RS 910.1
-[^3]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 831).
+[^3]: Nuovo testo giusta il n. II dell’O del 6 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 638).
 [^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^5]: Nuovo testo giusta il n. I 12 dellʼO del 4 set. 2013 (riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
 [^6]: Introdotto dal n. II 2 dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2069).

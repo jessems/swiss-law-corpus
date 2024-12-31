@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/713"
 title: "Milchprüfungsverordnung vom 20. Oktober 2010 (MiPV)"
 short: "MiPV"
 lang: "de"
-version: "2024-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2010-713-20240201-de-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/713/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2010-713-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Milchprüfungsverordnung
 
 (MiPV)
 
-vom 20. Oktober 2010 (Stand am 1. Februar 2024)
+vom 20. Oktober 2010 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 10 Absatz 3 Buchstabe a und 44 des Lebensmittelgesetzes vom 20. Juni 2014[^1]<br>und auf die Artikel 10 und 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 1998[^2],[^3]
+gestützt auf die Artikel 10 Absatz 3 Buchstabe a und 44 des Lebensmittelgesetzes vom 20. Juni 2014[^1] <br>und auf die Artikel 10, 41 und 177 Absatz 1 des Landwirtschaftsgesetzes vom 29. April 1998[^2],[^3]
 
 verordnet:
 
@@ -193,7 +193,7 @@ Für die Bestimmung der Prüflaboratorien, welche die Milch prüfen, gilt bis zu
 
 [^1]: SR 817.0
 [^2]: SR 910.1
-[^3]: Fassung gemäss Ziff. I der V vom 8. Dez. 2023, in Kraft seit 1. Febr. 2024 (AS 2023 831).
+[^3]: Fassung gemäss Ziff. II der V vom 6. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 638).
 [^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 [^5]: Fassung gemäss Ziff. I 12 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
 [^6]: SR 916.401
