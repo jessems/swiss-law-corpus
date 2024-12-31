@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Verordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/241412/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über die Steuern des Kantons und der
 Gemeinden *
 (Steuerverordnung, StV)
-vom 19. Dezember 2000 (Stand 1. Januar 2024)
+vom 19. Dezember 2000 (Stand 1. Januar 2025)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
@@ -250,11 +250,35 @@ NG 521.1
 521.11
 § 13
 
-Erträge aus unbeweglichem Vermögen; Mietwert von
-selbstgenutzten Grundstücken
+Mietwert von selbstgenutzten Grundstücken
+1. Mietwertansätze *
 
-Der Mietwert von selbstgenutzten Grundstücken ist unter Berücksichtigung des Prozentsatzes gemäss dem Anhang zu versteuern.
+Die Mietwerte selbstgenutzter Ein-, Zwei- und Dreifamilienhäuser sowie von selbstgenutztem Stockwerkeigentum werden mit einem Prozentsatz vom Grundstückswert berechnet (Mietwertansatz). *
 1
+
+Bei Zwei- und Dreifamilienhäusern wird der ermittelte Mietwert anhand
+der Wohnflächen anteilsmässig auf die einzelnen Einheiten verteilt. *
+2
+
+3
+
+Die Mietwertansätze werden im Anhang festgelegt. *
+
+§ 13a *
+
+2. Vergleichsmieten
+
+Für industriell und gewerblich genutzte Objekte wird kein Mietwert festgelegt. Nur bei Selbstnutzung oder vorhandenem Wohnraum wird der
+Mietwert pauschal gestützt auf Vergleichsmieten festgelegt.
+1
+
+Der Mietwert selbstgenutzter Einheiten von Mehrfamilien- und Geschäftshäusern sowie von Stockwerkeigentum zu Geschäftszwecken
+wird gestützt auf Vergleichsmieten ähnlicher Objekte ermittelt.
+2
+
+3
+
+Sind keine Vergleichsmieten bekannt, wird der Mietwert geschätzt.
 
 § 14
 
@@ -285,6 +309,13 @@ Mittag ist der Fahrkostenabzug auf die Höhe des vollen Abzuges für
 auswärtige Verpflegung im Sinne des Anhanges beschränkt.
 1
 
+6)
+
+NG 521.1
+
+5
+
+521.11
 Die für die Berufskosten gemäss Art. 29 Abs. 1 Ziff. 1 des Steuergesetzes7) geltenden Pauschalansätze richten sich nach dem Anhang. Mit
 der Pauschale sind sämtliche variablen und festen Kosten, einschliesslich der Parkgebühren, abgegolten.
 2
@@ -302,15 +333,6 @@ eine Hauptmahlzeit nicht zu Hause einnehmen kann;
 bei durchgehender Schicht- oder Nachtarbeit.
 1
 
-6)
-7)
-
-NG 521.1
-NG 521.1
-
-5
-
-521.11
 Wird die Verpflegung durch die Arbeitgeberin oder den Arbeitgeber
 verbilligt (Kantinenverpflegung, Beiträge in bar, Abgabe von Mahlzeitengutscheinen usw.), ist nur der halbe Abzug der Ansätze gemäss Abs. 1
 zulässig; geht die Verbilligung durch die Arbeitgeberin oder den Arbeitgeber derart weit, dass offensichtlich keine Mehrkosten gegenüber der
@@ -351,6 +373,13 @@ sich nach dem Anhang.
 
 …*
 
+7)
+
+NG 521.1
+
+6
+
+521.11
 Die Verordnung über den Abzug besonderer Berufskosten bei der direkten Bundessteuer von vorübergehend in der Schweiz tätigen leitenden Angestellten, Spezialisten und Spezialistinnen (Expatriates-Verordnung, ExpaV)8) ist sinngemäss anwendbar.
 3
 
@@ -366,16 +395,6 @@ Pauschale richtet sich nach dem Anhang.
 Als Behördentätigkeit gelten sämtliche Tätigkeiten im Sinne der Behördengesetzgebung9) sowie der Korporationsgesetzgebung10). *
 2
 
-SR 642.118.3
-NG 161
-10)
-NG 181.1
-8)
-9)
-
-6
-
-521.11
 § 20a *
 
 …
@@ -411,6 +430,18 @@ zulässig, soweit sie buchmässig oder in besonderen Abschreibungstabellen ausge
 Die Höhe der Abschreibungen richtet sich in der Regel nach den jeweils geltenden Richtlinien der Eidgenössischen Steuerverwaltung.
 2
 
+SR 642.118.3
+NG 161
+10)
+NG 181.1
+11)
+NG 521.1
+8)
+9)
+
+7
+
+521.11
 Die Höherbewertung von Aktiven kann den Ausgangswert für die
 Abschreibungen erhöhen, soweit sie den Geschäftsertrag vermehrt oder
 zum Ausgleich von Verlusten dient, die gemäss Art. 33 des Steuergesetzes12) verrechenbar sind. Vorbehalten bleiben die handelsrechtlichen
@@ -423,16 +454,6 @@ Einkommen ausgeglichen werden. Die Zuschlagssätze richten sich
 nach dem Anhang.
 4
 
-NG 521.1
-NG 521.1
-13)
-SR 220
-11)
-12)
-
-7
-
-521.11
 Für laufend zu ersetzende, bewegliche Wirtschaftsgüter, wie Mobiliar,
 Maschinen, Apparate, EDV und Fahrzeuge, werden im Jahr der Anschaffung oder Herstellung Sofortabschreibungen zugelassen. Nicht als
 solche gelten alle Anschaffungen mit einem Normalabschreibungssatz
@@ -462,10 +483,21 @@ Rückstellungen zum Ausgleich drohender Geschäftsverluste sind zulässig:
 für Verpflichtungen, die durch Ereignisse in den für die Einkommensbesteuerung massgeblichen Geschäftsjahren begründet
 sind, deren Rechtsbestand oder Höhe jedoch noch unbestimmt
 ist;
+1
+
+12)
+13)
+
+8
+
+NG 521.1
+SR 220
+
+521.11
 2.
+
 für unmittelbar drohende Verlustrisiken, die in den massgeblichen
 Geschäftsjahren begründet werden.
-1
 
 Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag
 zugerechnet, soweit sie nicht mehr begründet sind.
@@ -480,9 +512,6 @@ Als Mindestanforderung für den Nachweis von Forschungs- und Entwicklungsaufträ
 Zeit- und Kostenrahmen einzureichen.
 1
 
-8
-
-521.11
 Rückstellungen für Forschungs- und Entwicklungsaufträge an Dritte
 beziehungsweise für eigene Forschungs- und Entwicklungsprojekte sind
 nur zulässig, soweit diese in wesentlichem Umfang auch in der Schweiz
@@ -521,6 +550,9 @@ die Pauschale in Abzug gebracht werden, sofern die tatsächlich bezahlten Kosten
 
 …*
 
+9
+
+521.11
 § 29
 
 Unterhaltskosten für Liegenschaften im
@@ -536,9 +568,6 @@ bei Vermietung oder Verpachtung jene Betriebskosten, die nicht
 auf die Mieterin oder den Mieter beziehungsweise auf die Pächterin oder den Pächter überwälzt werden.
 1
 
-9
-
-521.11
 Zu den abziehbaren Versicherungsprämien gehören die Prämien für
 die Sach- und Haftpflichtversicherung von Liegenschaften.
 2
@@ -576,6 +605,13 @@ gemacht werden, der von der steuerpflichtigen Person selbst zu tragen
 ist.
 3
 
+14)
+
+NG 521.1
+
+10
+
+521.11
 4
 
 …*
@@ -592,24 +628,14 @@ Umbauten sowie die Verbesserung von Liegenschaften;
 einmalige Beiträge von Grundeigentümerinnen und Grundeigentümern an Strassen, Trottoirs, Werkleitungen, Gemeinschaftsantennen, Abwasserreinigungsanlagen und Kanalisationen;
 3.
 Quartierplan-, Gestaltungsplan-, Arealüberbauungsplan-, Vermessungs-, Güterzusammenlegungs- und Meliorationskosten;
-1
-
-14)
-
-NG 521.1
-
-10
-
-521.11
 4.
-
 die mit dem Erwerb und der Veräusserung von Liegenschaften
 verbundenen Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern;
+5.
 bei Eigengebrauch die privaten Aufwendungen wie Heizungskosten, Warmwasseraufbereitung, Energieverbrauch, Wasserzins,
 Kehrichtabfuhr- und Abwasserbeseitigungsgebühren, Abonnementkosten für Gemeinschaftsantennen, Gartenpflege, übrige
 Pflege und Reinigung.
-
-5.
+1
 
 § 32
 
@@ -627,8 +653,15 @@ Jahre berechnet.
 
 § 33 *
 
+15)
+
 …
 
+NG 521.1
+
+11
+
+521.11
 § 34
 
 Schuldzinsen
@@ -649,15 +682,6 @@ Bruttoertrages obliegt der steuerpflichtigen Person. In zeitlicher Hinsicht
 wird dabei für sämtliche Vermögenserträge auf deren Fälligkeit abgestellt.
 2
 
-15)
-16)
-
-NG 521.1
-NG 521.1
-
-11
-
-521.11
 Die Beschränkung des Abzuges privater Schuldzinsen gilt bei teilweiser Steuerpflicht sowohl bei der Festsetzung des steuerbaren wie des
 satzbestimmenden Einkommens. Dabei fallen für die Festsetzung des
 satzbestimmenden Einkommens auch die Erträge aus Grundstücken
@@ -681,6 +705,13 @@ Anstelle des Abzuges der effektiven Mehrkosten kann bei einer ärztlich
 angeordneten, lebensnotwendigen Diät eine Pauschale geltend gemacht werden. Der Pauschalabzug richtet sich nach dem Anhang.
 3
 
+16)
+
+NG 521.1
+
+12
+
+521.11
 Personen mit Behinderungen können anstelle des Abzuges der effektiven selbst getragenen Kosten einen jährlichen Pauschalabzug geltend
 machen. Der Pauschalabzug richtet sich nach dem Anhang.
 4
@@ -705,9 +736,6 @@ Wird bei einem Verkauf von Beteiligungsrechten der Bezug des Beteiligungsertrage
 der Beteiligung auf die Verhältnisse im Zeitpunkt des Verkaufs der Beteiligungsrechte abgestellt.
 2
 
-12
-
-521.11
 3
 
 …*
@@ -740,6 +768,9 @@ Die Steuerwerte des Viehbestandes richten sich nach den Ansätzen
 im Anhang.
 1
 
+13
+
+521.11
 § 40
 
 2. kotierte Wertpapiere
@@ -760,9 +791,6 @@ Wegleitung für die Bewertung nicht kotierter Wertpapiere der Eidgenössischen S
 Sinne der Wegleitung angemessen zu berücksichtigen.
 1
 
-13
-
-521.11
 Wenn die bewertende Behörde über die Verhältnisse einer Gesellschaft aufgrund der ihr zur Verfügung stehenden Unterlagen nicht genügend orientiert ist, kann sie die Bewertung mit der Geschäftsleitung, einem Mitglied des Verwaltungsrates oder einer beauftragten Person besprechen. Die Bewertung kann dem Veranlagungsentscheid beigefügt
 werden.
 2
@@ -772,10 +800,9 @@ Die Steuerwerte der Alptitel werden durch den Regierungsrat festgelegt. *
 
 § 42
 
-Güterschatzung
-1. Schätzungsobjekte
+Immobilienbewertung *
 
-Von Amtes wegen werden geschätzt:
+Von Amtes wegen werden bewertet: *
 1.
 Liegenschaften;
 2.
@@ -785,51 +812,142 @@ in das Grundbuch aufgenommene selbstständige und dauernde
 Rechte;
 4.
 Bergwerke;
-5.
-nutzbar gemachte Wasserkräfte und Naturvorteile, die nicht mit
-einem Grundstück geschätzt werden können.
+5. * nutzbar gemachte Wasserkräfte und Naturvorteile, die nicht mit
+einem Grundstück bewertet werden können.
 1
 
-Verfügt eine Eigentümerin oder ein Eigentümer über mehrere Grundstücke, die wirtschaftlich eine Einheit bilden, so können die Grundstücke
-für die Schatzung vereinigt werden, wenn keine getrennte Bewertung
-möglich ist.
+Verfügt eine Eigentümerin oder ein Eigentümer über mehrere Grundstücke, die wirtschaftlich eine Einheit bilden, können die Grundstücke
+für die Bewertung vereinigt werden, wenn keine getrennte Bewertung
+möglich ist. *
 2
 
 Die mit dem Grundstück verbundenen Rechte und Lasten sind bei der
 Bewertung zu berücksichtigen, soweit sie für den Wert eines Grundstückes von Bedeutung sind.
 3
 
-Soweit für Steuerzwecke keine amtliche Schatzung benötigt wird, kann
-auf die Schatzung von Grundstücken verzichtet werden.
+14
+
+521.11
+Soweit für Steuerzwecke keine amtliche Bewertung benötigt wird, kann
+auf die Bewertung von Grundstücken verzichtet werden. *
 4
 
-Soweit Miteigentumsanteile im Grundbuch festgehalten sind, sind diese für Schatzungen verbindlich.
+Soweit Miteigentumsanteile im Grundbuch festgehalten sind, sind diese für die Bewertung verbindlich. *
 5
 
 § 43
 
-2. Bewertungsgrundsätze
-a) nichtlandwirtschaftliche Grundstücke
+2. Nichtlandwirtschaftliche Grundstücke
+a) Bewertungsmethoden für Grundstücke innerhalb der
+Bauzone *
 
-Die Bewertung der nichtlandwirtschaftlichen Grundstücke erfolgt
-grundsätzlich nach den Regeln des Schweizerischen Schätzerhandbuches der Schweizerischen Vereinigung kantonaler Grundstückbewertungsexperten, der Schweizerischen Schätzungsexperten-Kammer sowie des Schweizerischen Verbandes der Immobilien-Treuhänder in der
-jeweils aktuellen Auflage. *
+Bei unüberbauten Grundstücken, Ein-, Zwei- und Dreifamilienhäusern,
+Stockwerkeigentum, gemischten Wohn- und Geschäftshäusern bis drei
+Einheiten sowie bei industriell und gewerblich genutzten Objekten entspricht der Grundstückswert dem Realwert. In begründeten Fällen kann
+für den Grundstückswert auch der Ertragswert herangezogen werden. *
 1
 
-14
+Bei Mehrfamilienhäusern ab vier Wohneinheiten, Stockwerkeigentum
+zu Geschäftszwecken, reinen Geschäftshäusern sowie bei gemischten
+Wohn- und Geschäftshäusern ab vier Einheiten entspricht der Grundstückswert dem Ertragswert. In begründeten Fällen kann für den Grundstückswert auch der Realwert herangezogen werden. *
+2
+
+Bei industriell und gewerblich genutzten Objekten handelt es sich um
+Objekte, bei denen der Wert vor allem durch eine handwerkliche Produktion wie Schreinereien, Gärtnereien, Garagen oder Restaurants bestimmt wird. *
+3
+
+Bei Geschäftshäusern handelt es sich um Objekte, bei denen der Wert
+durch eine nichthandwerkliche Nutzung wie Büros oder Läden bestimmt
+wird. *
+4
+
+§ 43a *
+
+b) Abgrenzung bei gemischten Objekten
+
+Für die Zuordnung von industriell und gewerblich genutzten Objekten
+und Geschäftshäusern ist die überwiegende Nutzung massgebend.
+1
+
+Für die Einteilung in Mehrfamilien- oder Geschäftshäuser ist die überwiegende Nutzung bezogen auf die Mieterträge beziehungsweise die
+Mietwerte massgebend.
+2
+
+§ 43b *
+
+c) unüberbaute Grundstücke
+
+Bei unüberbauten Grundstücken wird der Realwert durch Multiplikation
+der Grundstücksfläche mit dem Landwert pro Quadratmeter bestimmt.
+1
+
+Die Landwerte richten sich sinngemäss nach den Landwertzonen für
+bebaute Grundstücke je Gemeinde und m² gemäss Anhang.
+2
+
+15
 
 521.11
-Soweit die allgemeine Schätzertoleranz von 10 Prozent nicht überschritten wird, dürfen vereinfachte Verfahren angewendet werden.
+§ 43c *
+
+d) Ein-, Zwei- und Dreifamilienhäuser, Stockwerkeigentum sowie industriell und gewerblich genutzte Objekte
+
+Bei Ein-, Zwei- und Dreifamilienhäusern, bei Stockwerkeigentum sowie
+bei industriell und gewerblich genutzten Objekten setzt sich der Realwert aus dem Landwert und dem Zeitbauwert zusammen.
+1
+
+Die Landwerte werden nach Landwertzonen je Gemeinde und m² im
+Anhang festgelegt. Die Grundstücke werden nach anerkannten Grundsätzen in Landwertzonen eingeteilt.
 2
+
+Der Zeitbauwert entspricht dem Neubauwert gemäss der Nidwaldner
+Sachversicherung abzüglich der dem Alter des Gebäudes entsprechenden Entwertung. Der Entwertungsfaktor beträgt:
+1.
+bei Ein-, Zwei- und Dreifamilienhäusern sowie bei Stockwerkeigentum je Jahr 1.5 Prozent des Neubauwertes, höchstens jedoch
+45 Prozent;
+2.
+bei industriell und gewerblich genutzten Objekten je Jahr 2 Prozent des Neubauwertes, höchstens jedoch 60 Prozent.
+3
+
+Liegt im Einzelfall der tatsächliche Zeitbauwert mindestens 10 Prozent
+tiefer, kann auf Antrag eine höhere Entwertung festgelegt werden.
+4
+
+§ 43d *
+
+e) Mehrfamilien- und Geschäftshäuser sowie Stockwerkeigentum zu Geschäftszwecken
+
+Bei Mehrfamilien- und Geschäftshäusern sowie bei Stockwerkeigentum zu Geschäftszwecken werden die jährlichen Nettomieterträge durch
+einen Kapitalisierungssatz dividiert.
+1
+
+Der Nettomietertrag entspricht dem Bruttomietertrag abzüglich der darin aufgeführten Mietnebenkosten.
+2
+
+Der Kapitalisierungssatz beträgt:
+1.
+für Mehrfamilienhäuser 5.25 Prozent;
+2.
+für Geschäftshäuser 6.25 Prozent;
+3.
+für Stockwerkeigentum zu Geschäftszwecken 6.25 Prozent.
+3
 
 § 44
 
-b) landwirtschaftliche Grundstücke
+3. Landwirtschaftliche Grundstücke *
 
 Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der jeweils geltenden Fassung der Anleitung für
 die Schätzung des landwirtschaftlichen Ertragswertes17). *
 1
 
+17)
+
+Anhang 1 zur Verordnung über das bäuerliche Bodenrecht (VBB), SR 211.412.110
+
+16
+
+521.11
 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind anteilsmässig gemäss Art. 50
 und 51 des Steuergesetzes18) nach der Nutzungsart zu bewerten.
 2
@@ -862,16 +980,6 @@ Steuergesetzes19) wird auf die Verhältnisse am Vermögensstichtag gemäss Art. 
 
 …*
 
-Anhang 1 zur Verordnung über das bäuerliche Bodenrecht (VBB), SR 211.412.110
-NG 521.1
-19)
-NG 521.1
-17)
-18)
-
-15
-
-521.11
 1.4 Zeitliche Bemessung
 § 46
 
@@ -881,6 +989,16 @@ Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig
 fliessende Einkünfte werden auch für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und mit dem auf 12 Monate umgerechneten Einkommen zusammengezählt. Art. 41 und 42 des Steuergesetzes20) bleiben vorbehalten.
 1
 
+NG 521.1
+NG 521.1
+20)
+NG 521.1
+18)
+19)
+
+17
+
+521.11
 § 47
 
 Bemessung des Einkommens bei selbstständiger
@@ -912,13 +1030,6 @@ Ausserordentliche Faktoren, insbesondere Kapitalgewinne und buchmässig realisie
 nicht umgerechnet.
 5
 
-20)
-
-NG 521.1
-
-16
-
-521.11
 § 48
 
 2. Geschäftsabschluss
@@ -928,6 +1039,9 @@ Erstellung eines Abschlusses kann in dem Jahr verzichtet werden, in
 welchem die selbstständige Erwerbstätigkeit aufgenommen wird.
 1
 
+18
+
+521.11
 2 Gewinn- und Kapitalsteuern
 § 49
 
@@ -970,13 +1084,6 @@ Mitteilung zu machen. Im Unterlassungsfall finden die Vorschriften über
 die Nach- und Strafsteuer Anwendung.
 2
 
-21)
-
-NG 521.1
-
-17
-
-521.11
 § 52
 
 Steuererleichterungen
@@ -985,6 +1092,13 @@ Steuererleichterungen können nur Unternehmen gewährt werden, die
 der ordentlichen Besteuerung unterliegen. Im Übrigen findet § 6 sinngemäss Anwendung.
 1
 
+21)
+
+NG 521.1
+
+19
+
+521.11
 § 53 *
 
 Geschäftsmässig begründeter Aufwand
@@ -1036,15 +1150,6 @@ Ein qualifizierter Fehlbetrag im Sinne von Art. 670 des Obligationenrechts23) is
 Sanierungsleistungen.
 2
 
-22)
-23)
-
-NG 521.1
-SR 220
-
-18
-
-521.11
 § 57 *
 
 Kapitalgewinne auf Beteiligungen
@@ -1054,8 +1159,17 @@ Für die Ermittlung der Quote von 10 Prozent können mehrere Verkäufe in einem 
 
 § 57a *
 
+22)
+23)
+
+NG 521.1
+SR 220
+
+20
+
 …
 
+521.11
 3 Quellensteuern
 3.1 Natürliche Personen mit steuerrechtlichem Wohnsitz oder
 Aufenthalt im Kanton
@@ -1099,6 +1213,10 @@ Die in den Steuertarifen berücksichtigten Abzüge werden im Anhang
 festgelegt.
 1
 
+§ 61–62 *
+
+…
+
 SR 642.118.2
 NG 521.1
 26)
@@ -1106,13 +1224,9 @@ SR 642.118.2
 24)
 25)
 
-19
+21
 
 521.11
-§ 61–62 *
-
-…
-
 3.2 Natürliche Personen ohne steuerrechtlichen Wohnsitz oder
 Aufenthalt in der Schweiz sowie juristische Personen ohne Sitz
 oder tatsächliche Verwaltung in der Schweiz *
@@ -1167,18 +1281,18 @@ Schuldner der steuerbaren Leistung kann diese bei der Einzahlung der
 Quellensteuer direkt abziehen. *
 1
 
+Das Kantonale Steueramt kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin oder der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt. *
+2
+
 27)
 28)
 
 SR 642.118.2
 SR 642.118.2
 
-20
+22
 
 521.11
-Das Kantonale Steueramt kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin oder der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt. *
-2
-
 § 65a *
 
 Meldepflicht der Arbeitgeberinnen und Arbeitgeber
@@ -1214,18 +1328,6 @@ Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 22–24 der
 Quellensteuerverordnung32). *
 2
 
-NG 521.1
-NG 521.1
-31)
-NG 521.1
-32)
-SR 642.118.2
-29)
-30)
-
-21
-
-521.11
 4 Verkehrssteuern auf Grundstücken
 § 68 *
 
@@ -1235,6 +1337,18 @@ Grundstückgewinnsteuer
 Bei einem Aufschub der Grundstückgewinnsteuer werden die bisherigen Anlagekosten als Erwerbspreis übernommen.
 1
 
+NG 521.1
+NG 521.1
+31)
+NG 521.1
+32)
+SR 642.118.2
+29)
+30)
+
+23
+
+521.11
 Ein Erbvorbezug im Sinne von Art. 142 Ziff. 1 des Steuergesetzes33)
 liegt vor, wenn die veräussernde Person mit Rücksicht auf die erwerbende Person als Erbanwärterin oder Erbanwärter offenkundig ganz
 oder teilweise auf ein Entgelt verzichtet.
@@ -1276,13 +1390,6 @@ Schenkung erfolgt die Besteuerung lediglich auf dem unentgeltlich zugewendeten A
 
 § 72–72a * …
 
-33)
-
-NG 521.1
-
-22
-
-521.11
 6 Verfahrensrecht
 6.1 Organisation und Zuständigkeiten
 § 73
@@ -1294,6 +1401,13 @@ Behörden obliegt in sämtlichen Steuerangelegenheiten dem kantonalen
 Steueramt.
 1
 
+33)
+
+NG 521.1
+
+24
+
+521.11
 § 74
 
 Unmittelbare fachliche Aufsicht
@@ -1339,9 +1453,6 @@ Der Regierungsrat legt die Aufteilung des Anteils von fünf Sechsteln
 unter den Körperschaften in einem Beschluss fest. *
 4
 
-23
-
-521.11
 6.2 Allgemeine Verfahrensgrundsätze
 § 76
 
@@ -1352,18 +1463,25 @@ Amtes wegen den zuständigen Steuerinstanzen zu melden:
 1.
 die Gemeindeverwaltungen: alle Veränderungen im Einwohnerbestand an das Gemeindesteueramt, insbesondere Zu- und Wegzüge, Adressänderungen, Geburten, Heiraten, Scheidungen und
 Todesfälle;
+1
+
+25
+
+521.11
 2.
-das Grundbuchamt: jede Handänderung an das kantonale Steueramt;
 3.
-das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister an das kantonale Steueramt;
-4. * das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das kantonale Steueramt;
+4. *
 5.
+6. *
+
+das Grundbuchamt: jede Handänderung an das kantonale Steueramt;
+das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister an das kantonale Steueramt;
+das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das kantonale Steueramt;
 das Landwirtschaftsamt: jede Leistung von Bundesbeiträgen und
 Kantonsbeiträgen an Landwirtschaftsbetriebe und Einzelpersonen
 an das kantonale Steueramt;
-6. * das Arbeitsamt: jede erteilte Bewilligung zur Berufsausübung an
+das Arbeitsamt: jede erteilte Bewilligung zur Berufsausübung an
 das Gemeindesteueramt.
-1
 
 § 77
 
@@ -1382,9 +1500,6 @@ Elektronische Steuererklärung
 Für die Einreichung der Steuererklärung und der dazugehörigen Belege in elektronischer Form steht eine webbasierte und eine lokal installierbare Steuerdeklarationslösung zur Verfügung.
 1
 
-24
-
-521.11
 § 77b
 
 2. Authentifizierung
@@ -1401,6 +1516,9 @@ Für die Einreichung der Steuererklärung, die mit einer lokal installierten Ste
 persönlichen Zugangscode.
 3
 
+26
+
+521.11
 § 77c
 
 3. Übermittlung
@@ -1436,9 +1554,6 @@ Die Steuererklärung gilt in dem Zeitpunkt als eingereicht, in dem die
 steuerpflichtige Person die Übermittlungsquittung erhält.
 1
 
-25
-
-521.11
 § 78
 
 Steuererklärung bei unbeschränkter Steuerpflicht
@@ -1462,6 +1577,9 @@ aber ohne Wohnsitz in der Schweiz haben in ihrer Steuererklärung
 sämtliche Einkommens- und Vermögenswerte anzugeben.
 2
 
+27
+
+521.11
 Die Veranlagungsinstanzen können für steuerpflichtige Personen gemäss Abs. 2 Ausnahmen gewähren, sofern eine Besteuerung zu den
 Höchstsätzen erfolgt.
 3
@@ -1492,9 +1610,6 @@ Für das steuerbare Einkommen beziehungsweise den steuerbaren
 Reingewinn werden Restbeträge unter Fr. 100.– nicht berücksichtigt.
 1
 
-26
-
-521.11
 Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1'000.– nicht berücksichtigt.
 2
 
@@ -1506,21 +1621,105 @@ Die Bescheinigungs- und Meldepflichten von Arbeitgeberinnen und
 Arbeitgebern, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, richten sich sinngemäss nach der Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen (Mitarbeiterbeteiligungsverordnung)34)
 1
 
-6.4 Schatzungsverfahren
+34)
+
+SR 642.115.325.1
+
+28
+
+521.11
+6.4 Immobilienbewertung *
 § 81
 
-Revisionsschatzung
+Neubewertung
+1. Grundsatz *
 
-Eine wesentliche Änderung des Landwertes oder des Zeitwertes liegt
-vor, wenn sich der Wert der letzten allgemeinen oder teilweisen Neuschatzung um mehr als 20 Prozent verändert. Als wesentlich gelten
-auch Um- und Erneuerungsbauten, wenn der aufgewendete Betrag 20
-Prozent des Neuwertes übersteigt. *
+Ein Grundstück wird neu bewertet: *
+1. * wenn die letzte Bewertung mehr als sieben Jahre zurückliegt (Bewertungszyklus); oder
+2. * bei einer Änderung der für die Bewertung massgebenden Parameter.
 1
 
-Bei mehreren kleineren Veränderungen ist eine Revisionsschatzung
-vorzunehmen, wenn die Summe aller Veränderungen die 20 Prozentmarke erreicht hat.
 2
 
+…*
+
+§ 81a *
+
+2. Überprüfung der Parameter
+
+Der Regierungsrat überprüft alle sieben Jahre die verwendeten Parameter wie die Landwerte, Entwertungsfaktoren, Mietwertansätze, Kapitalisierungssätze und die Pauschalen und passt diese bei Bedarf an.
+1
+
+§ 81b *
+
+3. Individuelle Anpassung
+
+Das Kantonale Steueramt passt den Grundstückswert an, insbesondere bei:
+1.
+einer Änderung von Bewertungsbestandteilen, die das Grundstück betreffen wie die Änderung des Sachversicherungswertes
+oder der Grundstücksfläche;
+2.
+einer Änderung der für die Bewertung massgebenden tatsächlichen Verhältnisse wie eine Veränderung der Mieterträge oder
+Nutzungsänderungen; oder
+3.
+einer Handänderung.
+1
+
+Der neue Grundstückswert wird auf das Datum der entsprechenden
+Änderung in Kraft gesetzt.
+2
+
+29
+
+521.11
+§ 81c *
+
+Abweichende Bewertungsmethoden
+1. Pauschale Festsetzung
+a) Grundstückswert
+
+Bei Handänderungen unter unabhängigen Dritten, bei welchen der
+Handänderungspreis wesentlich vom ermittelten Grundstückswert abweicht, kann von Amtes wegen oder auf Antrag hin eine pauschale
+Festsetzung des Grundstückswerts erfolgen. Liegt der gemäss § 43 ff.
+ermittelte Grundstückswert:
+1.
+unter 80 Prozent des Handänderungspreises, kann der Grundstückswert pauschal auf 80 Prozent des Handänderungspreises
+erhöht werden;
+2.
+über dem Handänderungspreis, kann der Grundstückswert
+pauschal auf 100 Prozent des Handänderungswertes gesenkt
+werden.
+1
+
+Der Mietwert wird mit den bestehenden Mietwertansätzen vom
+pauschal angepassten Grundstückswert abgeleitet. Weicht der nach
+dieser Formel ermittelte Mietwert wesentlich von der Marktmiete ab,
+kann der Mietwert pauschal korrigiert werden.
+2
+
+§ 81d *
+
+b) Mietwert
+
+Führt der gemäss § 13 f. ermittelte Mietwert zu einem Wert, der über
+100 Prozent oder unter 80 Prozent der Marktmiete liegt, kann der Mietwert pauschal festgesetzt werden.
+1
+
+Der Mietwert kann in diesen Fällen insbesondere aufgrund vorhandener Markt- oder Vergleichsmieten korrigiert werden.
+2
+
+§ 81e *
+
+2. Individuelle Bewertung
+
+Von Amtes wegen oder auf Antrag hin kann eine individuelle Bewertung nach einer anderen anerkannten Bewertungsmethode erfolgen,
+wenn Anhaltspunkte bestehen, dass der gemäss § 43 ff. ermittelte
+Grundstückswert beziehungsweise der gemäss § 13 f. ermittelte Mietwert über 100 Prozent oder unter 80 Prozent des Verkehrswerts beziehungsweise der Marktmiete liegt.
+1
+
+30
+
+521.11
 6.5 Bezug *
 § 82 *
 
@@ -1543,13 +1742,6 @@ Bezahlte Beträge, die den definitiven Rechnungsbetrag übersteigen,
 sind ab Fälligkeit bis zur Rückzahlung zu verzinsen. Die Verzinsung erfolgt frühestens ab Zahlungseingang.
 1
 
-34)
-
-SR 642.115.325.1
-
-27
-
-521.11
 § 84 *
 
 Verzinsung zu wenig bezahlter Beträge
@@ -1579,6 +1771,13 @@ Zinssätze
 
 Die Zinssätze richten sich nach dem Anhang.
 
+35)
+
+NG 521.1
+
+31
+
+521.11
 § 86 *
 
 Rückerstattung bezahlter Beträge
@@ -1597,20 +1796,13 @@ Ergibt eine aufgrund des Todes eines Ehegatten erstellte Schlussrechnung einen S
 diesen auf das Kontokorrent des überlebenden Ehegatten übertragen.
 3
 
-35)
-
-NG 521.1
-
-28
-
-521.11
 § 86a *
 
 Steuererlass
 
 Steuerpflichtige Personen, die am Ende der Steuerperiode beziehungsweise am Ende der Steuerpflicht in einem Heim wohnen und Ergänzungsleistungen zur AHV/IV beziehen oder die dauernd wirtschaftliche Sozialhilfe beziehen und ein Reinvermögen von weniger als
-Fr. 37'500.– (Alleinstehende) beziehungsweise Fr. 60'000.– (Verheiratete) besitzen, haben Anspruch auf vollständigen Erlass der laufenden
-Steuern. Das steuerbare Einkommen wird mit Null veranlagt.
+Fr. 30'000.– (Alleinstehende) beziehungsweise Fr. 50'000.– (Verheiratete) besitzen, haben Anspruch auf vollständigen Erlass der laufenden
+Steuern. Das steuerbare Einkommen wird mit Null veranlagt. *
 1
 
 6.6 Elektronische Steuerakten *
@@ -1635,6 +1827,9 @@ Erfassung
 Die elektronische Erfassung erfolgt zentral durch das Kantonale Steueramt.
 1
 
+32
+
+521.11
 § 86d
 
 Beweiskraft
@@ -1648,9 +1843,6 @@ anderweitigen Identifikation oder Konformitätsbestätigung versehen,
 welche dem Nachweis des Ursprungs und der Integrität dienen.
 2
 
-29
-
-521.11
 6.7 Archivierung von Steuerakten *
 § 86e *
 
@@ -1690,6 +1882,9 @@ das Verhalten nach der Tat;
 die Straflast beziehungsweise Strafempfindlichkeit.
 1
 
+33
+
+521.11
 § 88
 
 2. Verletzungen von Verfahrenspflichten
@@ -1708,9 +1903,6 @@ Strafmass angemessen zu erhöhen, bis der Höchstbetrag von
 Fr. 10'000.– erreicht ist.
 1
 
-30
-
-521.11
 8 Übergangs- und Schlussbestimmungen
 § 89
 
@@ -1746,6 +1938,9 @@ Vergütungszinsen für Steuerperioden bis zum Jahre 2020 richtet sich
 nach den bisher geltenden Ansätzen.
 1
 
+34
+
+521.11
 § 93
 
 Provisorische Steuerrechnung 2001
@@ -1761,9 +1956,6 @@ Für sämtliche provisorischen Rechnungen gelten jedoch die Steuerfüsse der Ste
 
 …
 
-31
-
-521.11
 § 93b *
 
 Übergangsbestimmung zur Änderung
@@ -1800,7 +1992,7 @@ A 1995, 2050
 36)
 37)
 
-32
+35
 
 521.11
 A1 Anhang
@@ -1832,17 +2024,10 @@ die Pauschalansätze gemäss Merkblatt der Eidgenössischen Steuerverwaltung üb
 1
 
 A1.2 Mietwert von selbstgenutzten Grundstücken
-§ A1-4
+§ A1-4 *
 
-Mietwert von selbstgenutzten Grundstücken
+…
 
-Der Prozentsatz gemäss Art. 24 Abs. 3 des Steuergesetzes beträgt
-100 Prozent.
-1
-
-33
-
-521.11
 A1-3 Berufsunkosten
 § A1-5 *
 
@@ -1855,13 +2040,18 @@ Fr. 700.– je Jahr
 2.
 Motorräder mit weissem Kontrollschild:
 Fr. –.40 je km
-3.
-Autos:
-Fr. –.70 je km
 1
+
+36
+
+521.11
+3.
+
+Autos:
 
 § A1-6 *
 
+Fr. –.70 je km
 Mehrkosten für auswärtige Verpflegung
 
 Mehrkosten für auswärtige Verpflegung:
@@ -1905,16 +2095,13 @@ Die Pauschale für
 Fr. 5'000.– je Jahr.
 1
 
-34
+§ A1-10 *
 
 nebenberufliche
 
 Behördentätigkeit
 
 beträgt
-
-521.11
-§ A1-10 *
 
 Nebenerwerb
 
@@ -1923,6 +2110,9 @@ Prozent der Nettoeinkünfte, mindestens jedoch Fr. 800.– und höchstens
 Fr. 2'400.– je Jahr.
 1
 
+37
+
+521.11
 A1.4 Abschreibungen im Einmalerledigungsverfahren
 § A1-11 *
 
@@ -1982,9 +2172,6 @@ beträgt 3 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften 
 begrenzt.
 1
 
-35
-
-521.11
 A1.6 Krankheits- und Unfallkosten sowie behinderungsbedingte
 Kosten
 § A1-13 *
@@ -1995,6 +2182,9 @@ behinderungsbedingte Kosten
 Der Pauschalabzug bei einer ärztlich angeordneten, lebensnotwendigen Diät beträgt Fr. 2'500.–.
 1
 
+38
+
+521.11
 Der Pauschalabzug für behinderungsbedingte Kosten beträgt für Bezügerinnen und Bezüger einer Hilflosenentschädigung:
 1.
 Behinderung leichten Grades:
@@ -2057,45 +2247,38 @@ Fr. 2'140.–
 6.
 Niederbauen:
 Fr. 1'150.–
+7.
+Sinsgäu:
+Fr. 2'300.–
+8.
+Steinalp:
+Fr. 1'880.–
+9.
+Trübsee:
+Fr. 20'720.–
 1
 
-36
+§ A1-17 *
+
+…
+
+39
 
 521.11
-7.
-8.
-9.
-
-Sinsgäu:
-Steinalp:
-Trübsee:
-
-§ A1-17
-
-Fr. 2'300.–
-Fr. 1'880.–
-Fr. 20'720.–
-
-Unbewegliches Vermögen
-
-Der Prozentsatz gemäss Art. 49 Abs. 2 des Steuergesetzes beträgt
-100 Prozent.
-1
-
 A1.8 Zinssätze
 § A1-18 *
 
 Zinssätze
 
-Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4.75 Prozent. *
+Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4.50 Prozent. *
 1
 
 Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte
-Steuern gemäss § 83 beträgt 1.00 Prozent. *
+Steuern gemäss § 83 beträgt 0.50 Prozent. *
 2
 
 Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern,
-Gebühren und Bussen gemäss § 84 beträgt 1.00 Prozent. Der gleiche
+Gebühren und Bussen gemäss § 84 beträgt 0.50 Prozent. Der gleiche
 Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind. *
 3
 
@@ -2109,7 +2292,7 @@ und auswärtige Verpflegung Fr. 3'900.–.
 1
 
 Beim zweitverdienenden Ehegatten
-Fr. 1'100.– in Abzug gebracht.
+Fr. 1'200.– in Abzug gebracht. *
 2
 
 § A1-20 *
@@ -2135,27 +2318,25 @@ Beiträge an die Nichtberufsunfallversicherung: 1.0%, höchstens
 Fr. 1'482.–;
 4. * Berufliche Vorsorge:
 6%;
-1
-
-37
-
-521.11
 5.
-
 Prämien für Krankenkassen, Unfall- und Lebensversicherungen:
 a) * Ledige:
 3%, höchstens Fr. 1'800.–;
 b) * Verheiratete:5%, höchstens Fr. 3'600.–, zuzüglich Fr. 700.–
 je Kind.
+1
 
 § A1-21 *
 
 Abzüge für Familienlasten
 
-Der Abzug für Familienlasten beträgt Fr. 6'000.– für den Kinderabzug
+Der Abzug für Familienlasten beträgt Fr. 6'400.– für den Kinderabzug
 und Fr. 3'100.– für den Eigenbetreuungsabzug. *
 1
 
+40
+
+521.11
 § A1-22 *
 
 Tarifcode G
@@ -2217,9 +2398,6 @@ und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
 Fr. 11.00
 1
 
-38
-
-521.11
 § A1-23 *
 
 Steuerfuss
@@ -2240,7 +2418,609 @@ Internet39) eingesehen werden.
 
 www.steuern-nw.ch/natuerlichepersonen/quellensteuer
 
-39
+41
+
+521.11
+A2.0 Mietwertansätze *
+§ A1-25 *
+1
+
+Mietwertansätze
+
+Für Einfamilienhäuser gelten folgende Mietwertansätze:
+
+Mietwertansatz
+
+Grundstückswert Grundstückswert
+
+3.75 %
+
+bis Fr. 250'000
+
+plus 3.00 % vom Mehrbetrag
+über
+
+Fr. 250'001
+
+bis Fr. 500'000
+
+plus 2.50 % vom Mehrbetrag
+über
+
+Fr. 500'001
+
+bis Fr. 750'000
+
+plus 2.00 % vom Mehrbetrag
+über
+
+Fr. 750'001
+
+bis Fr. 1'000'000
+
+plus 1.75 % vom Mehrbetrag
+über
+
+Fr. 1'000'001
+
+bis Fr. 1'250'000
+
+plus 1.50 % vom Mehrbetrag
+über
+
+Fr. 1'250'001
+
+bis Fr. 1'500'000
+
+plus 1.25 % vom Mehrbetrag
+über
+
+Fr. 1'500'001
+
+bis Fr. 1'750'000
+
+plus 1.00 % vom Mehrbetrag
+über
+
+Fr. 1'750'001
+
+2
+
+Für Zweifamilienhäuser gelten folgende Mietwertansätze:
+
+Mietwertansatz
+
+Grundstückswert Gründstückswert
+
+4.00 %
+
+bis Fr. 250'000
+
+plus 3.25 % vom Mehrbetrag
+über
+
+Fr. 250'001
+
+bis Fr. 500'000
+
+plus 2.75 % vom Mehrbetrag
+über
+
+Fr. 500'001
+
+bis Fr. 750'000
+
+plus 2.25 % vom Mehrbetrag
+über
+
+Fr. 750'001
+
+bis Fr. 1'000'000
+
+plus 2.00 % vom Mehrbetrag
+über
+
+Fr. 1'000'001
+
+bis Fr. 1'250'000
+
+plus 1.75 % vom Mehrbetrag
+über
+
+Fr. 1'250'001
+
+bis Fr. 1'500'000
+
+42
+
+521.11
+Mietwertansatz
+
+Grundstückswert Gründstückswert
+
+plus 1.50 % vom Mehrbetrag
+über
+
+Fr. 1'500'001
+
+plus 1.25 % vom Mehrbetrag
+über
+
+Fr. 1'750'001
+
+3
+
+bis Fr. 1'750'000
+
+Für Dreifamilienhäuser gelten folgende Mietwertansätze:
+
+Mietwertansatz
+
+Grundstückswert Grundstückswert
+
+4.50 %
+
+bis Fr. 250'000
+
+plus 4.00 % vom Mehrbetrag
+über
+
+Fr. 250'001
+
+bis Fr. 500'000
+
+plus 3.50 % vom Mehrbetrag
+über
+
+Fr. 500'001
+
+bis Fr. 750'000
+
+plus 3.00 % vom Mehrbetrag
+über
+
+Fr. 750'001
+
+bis Fr. 1'000'000
+
+plus 2.50 % vom Mehrbetrag
+über
+
+Fr. 1'000'001
+
+bis Fr. 1'250'000
+
+plus 2.00 % vom Mehrbetrag
+über
+
+Fr. 1'250'001
+
+bis Fr. 1'500'000
+
+plus 1.75 % vom Mehrbetrag
+über
+
+Fr. 1'500'001
+
+bis Fr. 1'750'000
+
+plus 1.50 % vom Mehrbetrag
+über
+
+Fr. 1'750'001
+
+bis Fr. 2'000'000
+
+plus 1.25 % vom Mehrbetrag
+über
+
+ab Fr. 2'000'001
+
+4
+
+Für Stockwerkeigentumswohnungen gelten folgende Mietwertansätze:
+
+Mietwertansatz
+
+Grundstückswert Grundstückswert
+
+4.50 %
+
+bis Fr. 250'000
+
+plus 3.50 % vom Mehrbetrag
+über
+
+Fr. 250'001
+
+bis Fr. 500'000
+
+plus 2.75 % vom Mehrbetrag
+über
+
+Fr. 500'001
+
+bis Fr. 750'000
+
+plus 2.00 % vom Mehrbetrag
+über
+
+Fr. 750'001
+
+bis Fr. 1'000'000
+
+43
+
+521.11
+Mietwertansatz
+
+Grundstückswert Grundstückswert
+
+plus 1.50 % vom Mehrbetrag
+über
+
+Fr. 1'000'001
+
+plus 1.25 % vom Mehrbetrag
+über
+
+Fr. 1'250'001
+
+bis Fr. 1'250'000
+
+A2.1 Landwerte Grundstücke *
+§ A1-26 *
+
+Landwerte
+
+Für Ein- bis Dreifamilienhäuser gelten je Landwertzone und Gemeinde
+folgende Landpreise je m²:
+1
+
+Gemeinde Landwert- Landwert- Landwert- Landwert- Landwertzone 1
+zone 2
+zone 3
+zone 4
+zone 5
+Beckenried
+
+Fr. 2'040
+
+Fr. 1'900
+
+Fr. 1'750
+
+Fr. 1'600
+
+Fr. 1'460
+
+Buochs
+
+Fr. 1'910
+
+Fr. 1'780
+
+Fr. 1'650
+
+Fr. 1'520
+
+Fr. 1'390
+
+Dallenwil
+
+Fr. 940
+
+Fr. 830
+
+Fr. 710
+
+Emmetten Fr. 1'600
+
+Fr. 1'390
+
+Fr. 1'180
+
+Ennetbür- Fr. 2'110
+gen
+
+Fr. 1'990
+
+Fr. 1'880
+
+Fr. 1'770
+
+Ennetmoos
+
+Fr. 1'490
+
+Fr. 1'360
+
+Fr. 1'230
+
+Fr. 1'100
+
+Hergiswil
+
+Fr. 3'140
+
+Fr. 2'900
+
+Fr. 2'660
+
+Fr. 2'410
+
+Oberdorf
+
+Fr. 1'390
+
+Fr. 1'230
+
+Fr. 1'070
+
+Stans
+
+Fr. 1'720
+
+Fr. 1'560
+
+Fr. 1'390
+
+Fr. 1'230
+
+Stansstad Fr. 2'740
+
+Fr. 2'510
+
+Fr. 2'280
+
+Fr. 2'060
+
+WolfenFr. 960
+schiessen
+
+Fr. 830
+
+Fr. 700
+
+Fr. 2'170
+
+Fr. 1'830
+
+Für Stockwerkeigentum gelten je Landwertzone und Gemeinde folgende Landpreise je m²:
+2
+
+44
+
+521.11
+Gemeinde Landwert- Landwert- Landwert- Landwert- Landwertzone 1
+zone 2
+zone 3
+zone 4
+zone 5
+Beckenried
+
+Fr. 2'500
+
+Fr. 2'320
+
+Fr. 2'140
+
+Fr. 1'960
+
+Fr. 1'780
+
+Buochs
+
+Fr. 2'340
+
+Fr. 2'180
+
+Fr. 2'020
+
+Fr. 1'860
+
+Fr. 1'700
+
+Dallenwil
+
+Fr. 1'150
+
+Fr. 1'010
+
+Fr. 870
+
+Emmetten Fr. 1'960
+
+Fr. 1'700
+
+Fr. 1'440
+
+Ennetbür- Fr. 2'570
+gen
+
+Fr. 2'440
+
+Fr. 2'300
+
+Fr. 2'160
+
+Ennetmoos
+
+Fr. 1'820
+
+Fr. 1'660
+
+Fr. 1'500
+
+Fr. 1'350
+
+Hergiswil
+
+Fr. 3'840
+
+Fr. 3'540
+
+Fr. 3'250
+
+Fr. 2'950
+
+Oberdorf
+
+Fr. 1 '700
+
+Fr. 1'500
+
+Fr. 1'310
+
+Stans
+
+Fr. 2'100
+
+Fr. 1'900
+
+Fr. 1'700
+
+Fr. 1'500
+
+Stansstad Fr. 3'350
+
+Fr. 3'070
+
+Fr. 2'790
+
+Fr. 2'520
+
+WolfenFr. 1'170
+schiessen
+
+Fr. 1'010
+
+Fr. 850
+
+Fr. 2'650
+
+Fr. 2'240
+
+Für industriell und gewerblich genutzte Objekte gelten je Landwertzone und Gemeinde folgende Landpreise je m²:
+3
+
+Gemeinde Landwert- Landwert- Landwert- Landwert- Landwertzone 1
+zone 2
+zone 3
+zone 4
+zone 5
+Beckenried
+
+Fr. 150
+
+Fr. 150
+
+Fr. 150
+
+Fr. 150
+
+Fr. 150
+
+Buochs
+
+Fr. 170
+
+Fr. 170
+
+Fr. 170
+
+Fr. 170
+
+Fr. 170
+
+Dallenwil
+
+Fr. 100
+
+Fr. 100
+
+Fr. 100
+
+Emmetten Fr. 80
+
+Fr. 80
+
+Fr. 80
+
+Ennetbür- Fr. 250
+gen
+
+Fr. 250
+
+Fr. 250
+
+Fr. 250
+
+Ennetmoos
+
+Fr. 120
+
+Fr. 120
+
+Fr. 120
+
+Fr. 120
+
+Hergiswil
+
+Fr. 930
+
+Fr. 930
+
+Fr. 930
+
+Fr. 930
+
+Oberdorf
+
+Fr. 140
+
+Fr. 140
+
+Fr. 140
+
+Stans
+
+Fr. 260
+
+Fr. 260
+
+Fr. 260
+
+Fr. 930
+
+Fr. 260
+45
+
+521.11
+Gemeinde Landwert- Landwert- Landwert- Landwert- Landwertzone 1
+zone 2
+zone 3
+zone 4
+zone 5
+Stansstad Fr. 670
+
+Fr. 670
+
+Fr. 670
+
+WolfenFr. 100
+schiessen
+
+Fr. 100
+
+Fr. 100
+
+46
+
+Fr. 670
+
+Fr. 670
 
 521.11
 
@@ -2605,7 +3385,7 @@ totalrevidiert
 
 A 2008, 7
 
-40
+47
 
 521.11
 Beschluss
@@ -2998,7 +3778,7 @@ eingefügt
 
 A 2015, 1981
 
-41
+48
 
 521.11
 Beschluss
@@ -3391,7 +4171,7 @@ totalrevidiert
 
 A 2020, 2392
 
-42
+49
 
 521.11
 Beschluss
@@ -3754,7 +4534,473 @@ geändert
 
 2023-042
 
-43
+26.11.2024
+
+01.01.2025
+
+§ 13
+
+Titel geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 13 Abs. 1
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 13 Abs. 2
+
+eingefügt
+
+2024-042
+
+50
+
+521.11
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+26.11.2024
+
+01.01.2025
+
+§ 13 Abs. 3
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 13a
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 42
+
+Titel geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 42 Abs. 1
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 42 Abs. 1, 5.
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 42 Abs. 2
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 42 Abs. 4
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 42 Abs. 5
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 43
+
+Titel geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 43 Abs. 1
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 43 Abs. 2
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 43 Abs. 3
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 43 Abs. 4
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 43a
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 43b
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 43c
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 43d
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 44
+
+Titel geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+Titel 6.4
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81
+
+Titel geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81 Abs. 1
+
+geändert
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81 Abs. 1, 1.
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81 Abs. 1, 2.
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81 Abs. 2
+
+aufgehoben
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81a
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81b
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81c
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81d
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ 81e
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ A1-4
+
+aufgehoben
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ A1-17
+
+aufgehoben
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+Titel A2.0
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ A1-25
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+Titel A2.1
+
+eingefügt
+
+2024-042
+
+26.11.2024
+
+01.01.2025
+
+§ A1-26
+
+eingefügt
+
+2024-042
+
+03.12.2024
+
+01.01.2025
+
+§ 86a Abs. 1
+
+geändert
+
+2024-044
+
+03.12.2024
+
+01.01.2025
+
+§ A1-18 Abs. 1
+
+geändert
+
+2024-044
+
+03.12.2024
+
+01.01.2025
+
+§ A1-18 Abs. 2
+
+geändert
+
+2024-044
+
+51
+
+521.11
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+03.12.2024
+
+01.01.2025
+
+§ A1-18 Abs. 3
+
+geändert
+
+2024-044
+
+03.12.2024
+
+01.01.2025
+
+§ A1-19 Abs. 2
+
+geändert
+
+2024-044
+
+03.12.2024
+
+01.01.2025
+
+§ A1-21 Abs. 1
+
+geändert
+
+2024-044
+
+52
 
 521.11
 
@@ -3848,6 +5094,56 @@ A 2014, 18
 aufgehoben
 
 A 2019, 1884
+
+§ 13
+
+26.11.2024
+
+01.01.2025
+
+Titel geändert
+
+2024-042
+
+§ 13 Abs. 1
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+§ 13 Abs. 2
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 13 Abs. 3
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 13a
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
 
 § 15 Abs. 1
 
@@ -4049,6 +5345,89 @@ geändert
 
 A 2005, 309
 
+§ 42
+
+26.11.2024
+
+01.01.2025
+
+Titel geändert
+
+2024-042
+
+§ 42 Abs. 1
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+53
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 42 Abs. 1, 5.
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+§ 42 Abs. 2
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+§ 42 Abs. 4
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+§ 42 Abs. 5
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+§ 43
+
+26.11.2024
+
+01.01.2025
+
+Titel geändert
+
+2024-042
+
 § 43 Abs. 1
 
 16.11.2010
@@ -4058,6 +5437,96 @@ A 2005, 309
 geändert
 
 A 2010, 2003
+
+§ 43 Abs. 1
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+§ 43 Abs. 2
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+§ 43 Abs. 3
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 43 Abs. 4
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 43a
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 43b
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 43c
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 43d
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 44
+
+26.11.2024
+
+01.01.2025
+
+Titel geändert
+
+2024-042
 
 § 44 Abs. 1
 
@@ -4118,19 +5587,6 @@ A 2010, 2003
 aufgehoben
 
 A 2020, 2392
-
-44
-
-521.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 § 53a
 
@@ -4301,6 +5757,19 @@ A 2008, 2379
 geändert
 
 A 2020, 2392
+
+54
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 65a Abs. 3
 
@@ -4512,19 +5981,6 @@ aufgehoben
 
 2022-037
 
-45
-
-521.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 75 Abs. 2, 5.
 
 13.12.2022
@@ -4615,6 +6071,26 @@ eingefügt
 
 A 2014, 18
 
+Titel 6.4
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+§ 81
+
+26.11.2024
+
+01.01.2025
+
+Titel geändert
+
+2024-042
+
 § 81 Abs. 1
 
 16.11.2010
@@ -4624,6 +6100,109 @@ A 2014, 18
 geändert
 
 A 2010, 2003
+
+§ 81 Abs. 1
+
+26.11.2024
+
+01.01.2025
+
+geändert
+
+2024-042
+
+§ 81 Abs. 1, 1.
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 81 Abs. 1, 2.
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 81 Abs. 2
+
+26.11.2024
+
+01.01.2025
+
+aufgehoben
+
+2024-042
+
+§ 81a
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+55
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ 81b
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 81c
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 81d
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ 81e
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
 
 Titel 6.5
 
@@ -4704,6 +6283,16 @@ A 2020, 2392
 eingefügt
 
 A 2011, 1659
+
+§ 86a Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2024-044
 
 Titel 6.6
 
@@ -4805,6 +6394,16 @@ totalrevidiert
 
 A 2005, 1909
 
+§ A1-4
+
+26.11.2024
+
+01.01.2025
+
+aufgehoben
+
+2024-042
+
 § A1-5
 
 25.11.2008
@@ -4905,19 +6504,6 @@ eingefügt
 
 A 2020, 2392
 
-46
-
-521.11
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § A1-16
 
 06.12.2005
@@ -4927,6 +6513,16 @@ Fundstelle
 totalrevidiert
 
 A 2005, 1909
+
+§ A1-17
+
+26.11.2024
+
+01.01.2025
+
+aufgehoben
+
+2024-042
 
 § A1-18
 
@@ -4947,6 +6543,19 @@ A 2005, 1909
 totalrevidiert
 
 A 2006, 1894
+
+56
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § A1-18
 
@@ -4998,6 +6607,16 @@ geändert
 
 2023-042
 
+§ A1-18 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2024-044
+
 § A1-18 Abs. 2
 
 30.11.2021
@@ -5028,6 +6647,16 @@ geändert
 
 2023-042
 
+§ A1-18 Abs. 2
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2024-044
+
 § A1-18 Abs. 3
 
 30.11.2021
@@ -5057,6 +6686,16 @@ geändert
 geändert
 
 2023-042
+
+§ A1-18 Abs. 3
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2024-044
 
 § A1-19
 
@@ -5067,6 +6706,16 @@ geändert
 totalrevidiert
 
 A 2010, 2003
+
+§ A1-19 Abs. 2
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2024-044
 
 § A1-20
 
@@ -5178,6 +6827,16 @@ geändert
 
 2022-037
 
+§ A1-21 Abs. 1
+
+03.12.2024
+
+01.01.2025
+
+geändert
+
+2024-044
+
 § A1-22
 
 01.12.2020
@@ -5268,4 +6927,57 @@ totalrevidiert
 
 A 2020, 2392
 
-47
+Titel A2.0
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+57
+
+521.11
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+§ A1-25
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+Titel A2.1
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+§ A1-26
+
+26.11.2024
+
+01.01.2025
+
+eingefügt
+
+2024-042
+
+58
