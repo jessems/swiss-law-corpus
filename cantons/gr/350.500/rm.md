@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.500"
 title: "Gesetz über den Justizvollzug im Kanton Graubünden"
 lang: "rm"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/245127/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249192/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9811"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Lescha davart l'execuziun giudiziala en il chantun
 Grischun (lescha davart l'execuziun giudiziala, LExeG)
-dals 27-08-2009 (versiun dals 01-01-2022)
+dals 27-08-2009 (versiun dals 01-01-2025)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
@@ -1092,10 +1092,10 @@ CS 311.0
 
 350.500
 Art. 48
-Recurs tar la Dretgira chantunala dal Grischun *
+Recurs tar la Dretgira superiura *
 1
 Cunter decisiuns dal departament pon las persunas pertutgadas e la Procura publica
-far recurs penal tar la Dretgira chantunala entaifer 30 dis dapi la communicaziun. *
+far recurs penal tar la Dretgira superiura entaifer 30 dis dapi la communicaziun. *
 2
 Per la procedura da recurs valan las disposiziuns dal Cudesch da procedura
 penala23) confurm al senn. *
@@ -1880,6 +1880,8 @@ Conclus
 27-08-2021
 27-08-2021
 27-08-2021
+14-06-2022
+14-06-2022
 
 24
 
@@ -1896,6 +1898,8 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2022
+01-01-2025
+01-01-2025
 
 Element
 Art. 46 al. 3
@@ -1910,6 +1914,8 @@ Art. 48 al. 2
 Titel 6a.
 Art. 48a
 Art. 51a
+Art. 48
+Art. 48 al. 1
 
 Modificaziun
 midada
@@ -1924,6 +1930,8 @@ integraziun
 integraziun
 integraziun
 integraziun
+midada dal titel
+midada
 
 Publicaziun en la CUL
 2021-049
@@ -1938,6 +1946,8 @@ Publicaziun en la CUL
 2021-049
 2021-049
 2021-049
+2023-008
+2023-008
 
 350.500
 
@@ -2607,6 +2617,8 @@ Art. 47 al. 1
 Art. 47 al. 2
 Art. 47 al. 3
 Art. 48
+Art. 48
+Art. 48 al. 1
 Art. 48 al. 1
 Art. 48 al. 2
 Titel 6a.
@@ -2621,7 +2633,9 @@ Conclus
 27-08-2021
 27-08-2021
 27-08-2021
+14-06-2022
 27-08-2021
+14-06-2022
 27-08-2021
 27-08-2021
 27-08-2021
@@ -2635,7 +2649,9 @@ Entrada en vigur
 01-01-2022
 01-01-2022
 01-01-2022
+01-01-2025
 01-01-2022
+01-01-2025
 01-01-2022
 01-01-2022
 01-01-2022
@@ -2649,6 +2665,8 @@ midada
 midada
 midada
 midada dal titel
+midada dal titel
+midada
 midada
 integraziun
 integraziun
@@ -2663,7 +2681,9 @@ Publicaziun en la CUL
 2021-049
 2021-049
 2021-049
+2023-008
 2021-049
+2023-008
 2021-049
 2021-049
 2021-049
