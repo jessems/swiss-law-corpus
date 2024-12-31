@@ -4,8 +4,8 @@ sr: "817.023.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/164"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les matériaux et objets destinés à entrer en contact avec les denrées alimentaires (Ordonnance sur les matériaux et objets)"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20240701-fr-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/164/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-164-20250101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur les matériaux et objets destinés à entrer en contact
 
 (Ordonnance sur les matériaux et objets)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> juillet 2024)
+du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2025)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1451,7 +1451,7 @@ La déclaration de conformité visée à l’art. 35*a*, al. 2, contient les inf
 [^35]: RO 2005 6363
 [^36]: Introduit par le ch. I de l’O du DFI du 23 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3371).
 [^37]: Introduit par le ch. I de l’O du DFI du 8 déc. 2023, en vigueur depuis le 1er fév. 2024 (RO 2023 836).
-[^38]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/250 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^38]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/755 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^39]: RS 817.022.31
 [^40]: RS 817.022.104
 [^41]: Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, modifiant les règlements du Parlement européen et du Conseil (CE) no 999/2001, (CE) no 396/2005, (CE) no 1069/2009, (CE) no 1107/2009, (UE) no 1151/2012, (UE) no 652/2014, (UE) 2016/429 et (UE) 2016/2031, les règlements du Conseil (CE) no 1/2005 et (CE) no 1099/2009 ainsi que les directives du Conseil 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE et 2008/120/CE, et abrogeant les règlements du Parlement européen et du Conseil (CE) no 854/2004 et (CE) no 882/2004, les directives du Conseil 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE et 97/78/CE ainsi que la décision 92/438/CEE du Conseil (règlement sur les contrôles officiels), JO L 95 du 7.4.2017, p. 1; modifié en dernier lieu par le règlement délégué (UE) 2021/1756, JO L 357 du 8.10.2021, p. 27.
@@ -1459,6 +1459,6 @@ La déclaration de conformité visée à l’art. 35*a*, al. 2, contient les inf
 [^43]: [RO 2017 359; 2018 1251. RO 2020 2465 art. 116]. Voir actuellement l’O du 27 mai 2020 (RS 817.042).
 [^44]: Directive 84/500/CEE du Conseil du 15 octobre 1984 relative au rapprochement des législations des États membres en ce qui concerne les objets céramiques destinés à entrer en contact avec les denrées alimentaires, JO L 277 du 20.10.1984, p. 12; modifiée en dernier lieu par la directive 2005/31/CE, JO L 110 du 30.4.2005, p. 36.
 [^45]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/836 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^46]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/250 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^46]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/755 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^47]: RS 817.022.104
 [^48]: RS 817.022.31
