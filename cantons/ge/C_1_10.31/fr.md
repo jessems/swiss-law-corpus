@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.31"
 title: "Règlement de l'enseignement secondaire II et tertiaire B"
 lang: "fr"
-version: "2024-08-27"
-source: "https://www.lexfind.ch/tolv/245436/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249879/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32006"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 août 2024
+Dernières modifications au 1er janvier 2025
 
 Règlement de l'enseignement
 secondaire II et tertiaire B
@@ -467,7 +467,7 @@ matériel ou d'un objet non autorisé.
 3 Est considéré comme un plagiat le fait d'utiliser en son nom tout travail élaboré par un tiers, tel qu'un texte ou
 une œuvre visuelle ou sonore, sans en signaler la source.
 4 Toute fraude ou tentative de fraude, tout plagiat ou toute tentative de plagiat dans le cadre de la procédure de
-qualification ou de la session d'examens finaux peut entraîner l'échec au titre.(2)
+qualification ou de la session d'examens finaux peut entraîner l'échec au titre. (2)
 Source SILGENEVE PUBLIC, 7
 
 rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
@@ -504,12 +504,12 @@ dans des cas exceptionnels, de sa propre initiative, peut autoriser un élève n
 3 Dans les voies de formation générale, cette mesure ne peut être accordée qu'une seule fois par filière.
 4 Un élève ayant bénéficié d’un redoublement ne peut prétendre ni à un triplement de l’année ni à un
 redoublement de l’année immédiatement supérieure.
-5 L'année de classe préparatoire ne peut être redoublée. (4)
+5 L'année de classe préparatoire ne peut être redoublée.(4)
 6 Dans les voies de formation professionnelle duale, le redoublement d'une année est conditionné à la
 prolongation du contrat d'apprentissage par l'employeur.(4)
 7 La direction générale de l'enseignement secondaire II peut accorder un redoublement supplémentaire pour
 de justes motifs, tels que des problèmes de santé ou un accident.(4)
-8 Est réservée l’application de l’article 37, alinéa 1. (4)
+8 Est réservée l’application de l’article 37, alinéa 1.(4)
 
 Chapitre IV
 
@@ -749,8 +749,8 @@ professionnelle;
 c) l’exclusion d'une filière à plein temps, pour 3 ans au plus.
 5 L'exclusion d'un élève peut être au besoin assortie d'une mesure d'accompagnement éducatif ou de soutien
 psychologique, après consultation des parents ou des représentants légaux des élèves mineurs. Les services
-de l’office de l'enfance et de la jeunesse, l'office médico-pédagogique, ou d'autres institutions peuvent être
-sollicités à cet effet.
+de l’office cantonal de l'enfance et de la jeunesse, de l'office médico-pédagogique ou d'autres institutions
+peuvent être sollicités à cet effet.(13)
 6 Une exclusion d'un élève mineur de plus de 10 jours scolaires d'affilée pour la voie plein temps et de 2
 semaines scolaires d'affilée pour la voie duale doit obligatoirement être assortie d'une mesure visée à l'alinéa
 5.(4)
@@ -770,8 +770,8 @@ direction de l'établissement ou de l'école, à compter du jour où elle appren
 sanction disciplinaire.
 2 La suspension provisoire ne peut excéder 2 semaines scolaires d'affilée. Elle peut être assortie au besoin
 d'une mesure d'accompagnement éducatif ou de soutien psychologique, après consultation des parents. Les
-services de l’office de l'enfance et de la jeunesse, l'office médico-pédagogique ou d'autres institutions peuvent
-être sollicités à cet effet par la direction.
+services de l’office cantonal de l'enfance et de la jeunesse, de l'office médico-pédagogique ou d'autres
+institutions peuvent être sollicités à cet effet par la direction. (13)
 3 Lorsque le conseil de discipline est saisi, l'élève peut être suspendu jusqu'au prononcé de la sanction. (7)
 Art. 52
 
@@ -974,6 +974,7 @@ n.t. : 7A/3, titre IV;
 a. : 53, 54, 55, 56, 57
 12. n.t. : rectification selon 7C/1, B 2 05
 (6/3a, 66/2)
+13. n.t. : 49/5, 51/2
 
 29.06.2016
 
@@ -1016,5 +1017,9 @@ a. : 53, 54, 55, 56, 57
 27.08.2024
 
 27.08.2024
+
+18.12.2024
+
+01.01.2025
 
 Source SILGENEVE PUBLIC, 15
