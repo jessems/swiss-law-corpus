@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907"
 short: "ZGB"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20240101/de/xml/fedlex-data-admin-ch-eli-cc-24-233_245_233-20240101-de-xml-26.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20250101/de/xml/fedlex-data-admin-ch-eli-cc-24-233_245_233-20250101-de-xml-12.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Schweizerisches Zivilgesetzbuch
 
-vom 10. Dezember 1907 (Stand am 1. Januar 2024)
+vom 10. Dezember 1907 (Stand am 1. Januar 2025)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -391,7 +391,7 @@ Das Gericht kann, sofern dies nach den gesamten Umständen als gerechtfertigt er
 
 <sup>2</sup> …[^43]
 
-<sup>3</sup> und <sup>4</sup> …[^44]
+<sup>3 und <sup>4</sup></sup> …[^44]
 
 ##### III. Recht auf den Namen
 
@@ -590,6 +590,8 @@ Auf Daten, die für die Überprüfung der Identität einer Person notwendig sind
 - 7. [^68] die für die Führung des zentralen Versichertenregisters nach Artikel 71 Absatz 4 Buchstabe a des Bundesgesetzes vom 20. Dezember 1946[^69] über die Alters- und Hinterlassenenversicherung zuständige Stelle des Bundes;
 - 8. [^70] die für die Führung des Auslandschweizerregisters nach Artikel 4 Absatz 1 des Bundesgesetzes vom 24. März 2000[^71] über die Bearbeitung von Personendaten im Eidgenössischen Departement für auswärtige Angelegenheiten zuständigen Stellen des Bundes.
 
+<sup>5</sup> Auf Daten, die für die Abklärung des Bestehens von Kindesverhältnissen notwendig sind, hat die für die Führung des Informationssystems nach Artikel 21*a* des Erwerbsersatzgesetzes vom 25. September 1952[^72] zuständige Stelle des Bundes im Abrufverfahren Zugriff.[^73]
+
 #### B. Organisation
 
 ##### I. Zivilstandsbehörden
@@ -625,11 +627,11 @@ Diese Behörde erfüllt insbesondere folgende Aufgaben:
 - 4. Sie erlässt Verfügungen über die Anerkennung und die Eintragung im Ausland eingetretener Zivilstandstatsachen sowie ausländischer Entscheidungen, die den Personenstand betreffen.
 - 5. Sie sorgt für die Aus- und Weiterbildung der im Zivilstandswesen tätigen Personen.
 
-<sup>3</sup> Der Bund übt die Oberaufsicht aus. Er kann gegen Verfügungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie der Aufsichtsbehörden die kantonalen Rechtsmittel einlegen.[^72]
+<sup>3</sup> Der Bund übt die Oberaufsicht aus. Er kann gegen Verfügungen der Zivilstandsbeamtinnen und Zivilstandsbeamten sowie der Aufsichtsbehörden die kantonalen Rechtsmittel einlegen.[^74]
 
 ##### Ia. Zentrales Personen-Informationssystem
 
-###### Art. 45a[^73]
+###### Art. 45a[^75]
 
 <sup>1</sup> Der Bund betreibt und entwickelt für die Führung des Personenstandsregisters ein zentrales Personen-Informationssystem.
 
@@ -647,7 +649,7 @@ Der Bundesrat regelt unter Mitwirkung der Kantone:
 - 2. die Höhe der Gebühr der Kantone für die Anwendung;
 - 3. die Zugriffsrechte der Zivilstandsbehörden und der weiteren Stellen, die Zugriff haben;
 - 4. die betriebliche Zusammenarbeit zwischen Bund und Kantonen;
-- 5.[^74] die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen sowie die Aufsicht über die Einhaltung der Datenschutzvorschriften;
+- 5.[^76] die zur Sicherstellung des Datenschutzes und der Datensicherheit erforderlichen organisatorischen und technischen Massnahmen sowie die Aufsicht über die Einhaltung der Datenschutzvorschriften;
 - 6. die Archivierung der Daten.
 
 <sup>6</sup> Er kann vorsehen, dass Kosten von Dienstleistungen für Dritte für Zwecke ausserhalb des Zivilstandswesens diesen Dritten in Rechnung gestellt werden.
@@ -660,7 +662,7 @@ Der Bundesrat regelt unter Mitwirkung der Kantone:
 
 <sup>2</sup> Haftbar ist der Kanton; er kann auf die Personen, welche die Verletzung absichtlich oder grobfahrlässig verursacht haben, Rückgriff nehmen.
 
-<sup>3</sup> Auf Personen, die vom Bund angestellt sind, findet das Verantwortlichkeitsgesetz vom 14. März 1958[^75] Anwendung.
+<sup>3</sup> Auf Personen, die vom Bund angestellt sind, findet das Verantwortlichkeitsgesetz vom 14. März 1958[^77] Anwendung.
 
 ##### III. Disziplinarmassnahmen
 
@@ -685,9 +687,9 @@ Der Bundesrat regelt unter Mitwirkung der Kantone:
 Er regelt namentlich:
 
 - 1. die zu führenden Register und die einzutragenden Angaben;
-- 2. die Verwendung der AHV-Nummer[^76] nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^77] über die Alters- und Hinterlassenenversicherung zum Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern;
+- 2. die Verwendung der AHV-Nummer[^78] nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^79] über die Alters- und Hinterlassenenversicherung zum Zweck des elektronischen Datenaustauschs zwischen amtlichen Personenregistern;
 - 3. die Registerführung;
-- 4. die Aufsicht.[^78]
+- 4. die Aufsicht.[^80]
 
 <sup>3</sup> Zur Sicherstellung eines fachlich zuverlässigen Vollzugs kann der Bundesrat Mindestanforderungen an die Aus- und Weiterbildung der im Zivilstandswesen tätigen Personen sowie an den Beschäftigungsgrad der Zivilstandsbeamtinnen und Zivilstandsbeamten erlassen.
 
@@ -699,7 +701,7 @@ Er bestimmt, unter welchen Voraussetzungen es zulässig ist, auf elektronischem 
 
 - 1. Zivilstandsfälle zu melden;
 - 2. Erklärungen zum Personenstand abzugeben;
-- 3. Mitteilungen und Registerauszüge zuzustellen.[^79]
+- 3. Mitteilungen und Registerauszüge zuzustellen.[^81]
 
 ##### II. Kantonales Recht
 
@@ -725,7 +727,7 @@ Aufgehoben
 
 <sup>1</sup> Die körperschaftlich organisierten Personenverbindungen und die einem besondern Zwecke gewidmeten und selbständigen Anstalten erlangen das Recht der Persönlichkeit durch die Eintragung in das Handelsregister.
 
-<sup>2</sup> Keiner Eintragung bedürfen die öffentlich-rechtlichen Körperschaften und Anstalten sowie die Vereine, die nicht wirtschaftliche Zwecke verfolgen.[^80]
+<sup>2</sup> Keiner Eintragung bedürfen die öffentlich-rechtlichen Körperschaften und Anstalten sowie die Vereine, die nicht wirtschaftliche Zwecke verfolgen.[^82]
 
 <sup>3</sup> Personenverbindungen und Anstalten zu unsittlichen oder widerrechtlichen Zwecken können das Recht der Persönlichkeit nicht erlangen.
 
@@ -755,7 +757,7 @@ Die juristischen Personen sind handlungsfähig, sobald die nach Gesetz und Statu
 
 #### D. Sitz
 
-###### Art. 56[^81]
+###### Art. 56[^83]
 
 Der Sitz der juristischen Personen befindet sich, wenn ihre Statuten es nicht anders bestimmen, an dem Orte, wo ihre Verwaltung geführt wird.
 
@@ -769,7 +771,7 @@ Der Sitz der juristischen Personen befindet sich, wenn ihre Statuten es nicht an
 
 <sup>2</sup> Das Vermögen ist dem bisherigen Zwecke möglichst entsprechend zu verwenden.
 
-<sup>3</sup> Wird eine juristische Person wegen Verfolgung unsittlicher oder widerrechtlicher Zwecke aufgehoben, so fällt das Vermögen an das Gemeinwesen, auch wenn etwas anderes bestimmt worden ist.[^82]
+<sup>3</sup> Wird eine juristische Person wegen Verfolgung unsittlicher oder widerrechtlicher Zwecke aufgehoben, so fällt das Vermögen an das Gemeinwesen, auch wenn etwas anderes bestimmt worden ist.[^84]
 
 ##### II. Liquidation
 
@@ -799,7 +801,7 @@ Das Verfahren bei der Liquidation des Vermögens der juristischen Personen richt
 
 <sup>2</sup> Die Statuten müssen in schriftlicher Form errichtet sein und über den Zweck des Vereins, seine Mittel und seine Organisation Aufschluss geben.
 
-##### II. Eintragung ins Handelsregister<sup>[^83]</sup>
+##### II. Eintragung ins Handelsregister<sup>[^85]</sup>
 
 ###### Art. 61
 
@@ -811,17 +813,17 @@ Der Verein ist zur Eintragung verpflichtet, wenn er:
 
 - 1. für seinen Zweck ein nach kaufmännischer Art geführtes Gewerbe betreibt;
 - 2. revisionspflichtig ist;
-- 3.[^84] hauptsächlich Vermögenswerte im Ausland direkt oder indirekt sammelt oder verteilt, die für karitative, religiöse, kulturelle, erzieherische oder soziale Zwecke bestimmt sind.[^85]
+- 3.[^86] hauptsächlich Vermögenswerte im Ausland direkt oder indirekt sammelt oder verteilt, die für karitative, religiöse, kulturelle, erzieherische oder soziale Zwecke bestimmt sind.[^87]
 
-<sup>2bis</sup> Der Bundesrat erlässt die Ausführungsvorschriften über die Pflicht zur Eintragung in das Handelsregister.[^86]
+<sup>2bis</sup> Der Bundesrat erlässt die Ausführungsvorschriften über die Pflicht zur Eintragung in das Handelsregister.[^88]
 
-<sup>2ter</sup> Er kann Vereine nach Absatz 2 Ziffer 3 insbesondere dann von der Eintragungspflicht ausnehmen, wenn sie aufgrund von Höhe, Herkunft, Ziel oder Verwendungszweck der gesammelten oder verteilten Vermögenswerte einem geringen Risiko des Missbrauchs für Geldwäscherei oder Terrorismusfinanzierung ausgesetzt sind.[^87]
+<sup>2ter</sup> Er kann Vereine nach Absatz 2 Ziffer 3 insbesondere dann von der Eintragungspflicht ausnehmen, wenn sie aufgrund von Höhe, Herkunft, Ziel oder Verwendungszweck der gesammelten oder verteilten Vermögenswerte einem geringen Risiko des Missbrauchs für Geldwäscherei oder Terrorismusfinanzierung ausgesetzt sind.[^89]
 
-<sup>3</sup> …[^88]
+<sup>3</sup> …[^90]
 
 ##### IIa. Mitgliederverzeichnis
 
-###### Art. 61a[^89]
+###### Art. 61a[^91]
 
 <sup>1</sup> Vereine, die zur Eintragung in das Handelsregister verpflichtet sind, führen ein Verzeichnis, in das die Mitglieder mit Vor- und Nachnamen oder Firma sowie Adresse eingetragen werden.
 
@@ -895,23 +897,23 @@ Jedes Mitglied ist von Gesetzes wegen vom Stimmrechte ausgeschlossen bei der Bes
 
 ##### II. Vorstand
 
-##### 1. Rechte und Pflichten im Allgemeinen<sup>[^90]</sup>
+##### 1. Rechte und Pflichten im Allgemeinen<sup>[^92]</sup>
 
 ###### Art. 69
 
 <sup>1</sup> Der Vorstand hat das Recht und die Pflicht, nach den Befugnissen, die die Statuten ihm einräumen, die Angelegenheiten des Vereins zu besorgen und den Verein zu vertreten.
 
-<sup>2</sup> Vereine, die zur Eintragung in das Handelsregister verpflichtet sind, müssen durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Diese Person muss Zugang zum Mitgliederverzeichnis haben.[^91]
+<sup>2</sup> Vereine, die zur Eintragung in das Handelsregister verpflichtet sind, müssen durch eine Person vertreten werden können, die Wohnsitz in der Schweiz hat. Diese Person muss Zugang zum Mitgliederverzeichnis haben.[^93]
 
 ##### 2. Buchführung
 
-###### Art. 69a[^92]
+###### Art. 69a[^94]
 
-Der Vorstand führt die Geschäftsbücher des Vereins. Die Vorschriften des Obligationenrechts[^93] über die kaufmännische Buchführung und Rechnungslegung gelten sinngemäss.
+Der Vorstand führt die Geschäftsbücher des Vereins. Die Vorschriften des Obligationenrechts[^95] über die kaufmännische Buchführung und Rechnungslegung gelten sinngemäss.
 
 ##### III. Revisionsstelle
 
-###### Art. 69b[^94]
+###### Art. 69b[^96]
 
 <sup>1</sup>
 
@@ -923,15 +925,15 @@ Der Verein muss seine Buchführung durch eine Revisionsstelle ordentlich prüfen
 
 <sup>2</sup> Der Verein muss seine Buchführung durch eine Revisionsstelle eingeschränkt prüfen lassen, wenn ein Vereinsmitglied, das einer persönlichen Haftung oder einer Nachschusspflicht unterliegt, dies verlangt.
 
-<sup>3</sup> Die Vorschriften des Obligationenrechts[^95] über die Revisionsstelle bei Aktiengesellschaften sind entsprechend anwendbar.
+<sup>3</sup> Die Vorschriften des Obligationenrechts[^97] über die Revisionsstelle bei Aktiengesellschaften sind entsprechend anwendbar.
 
-<sup>4</sup> In den übrigen Fällen sind die Statuten und die Vereinsversammlung[^96] in der Ordnung der Revision frei.
+<sup>4</sup> In den übrigen Fällen sind die Statuten und die Vereinsversammlung[^98] in der Ordnung der Revision frei.
 
 ##### IV. Mängel in der Organisation
 
-###### Art. 69c[^97]
+###### Art. 69c[^99]
 
-<sup>1</sup> Fehlt dem Verein eines der vorgeschriebenen Organe oder das Mitgliederverzeichnis nach Artikel 61*a* oder verfügt er über kein Rechtsdomizil an seinem Sitz mehr, so kann ein Mitglied oder ein Gläubiger dem Gericht beantragen, die erforderlichen Massnahmen zu ergreifen.[^98]
+<sup>1</sup> Fehlt dem Verein eines der vorgeschriebenen Organe oder das Mitgliederverzeichnis nach Artikel 61*a* oder verfügt er über kein Rechtsdomizil an seinem Sitz mehr, so kann ein Mitglied oder ein Gläubiger dem Gericht beantragen, die erforderlichen Massnahmen zu ergreifen.[^100]
 
 <sup>2</sup> Das Gericht kann dem Verein insbesondere eine Frist zur Wiederherstellung des rechtmässigen Zustandes ansetzen und, wenn nötig, einen Sachwalter ernennen.
 
@@ -941,7 +943,7 @@ Der Verein muss seine Buchführung durch eine Revisionsstelle ordentlich prüfen
 
 #### B<sup>bis</sup>. Drohende Zahlungsunfähigkeit und Überschuldung
 
-###### Art. 69d[^99]
+###### Art. 69d[^101]
 
 Für Vereine, die verpflichtet sind, sich ins Handelsregister eintragen zu lassen, sind die Bestimmungen des Aktienrechts zur drohenden Zahlungsunfähigkeit und zur Überschuldung sowie zur Aufwertung von Grundstücken und Beteiligungen entsprechend anwendbar.
 
@@ -959,7 +961,7 @@ Für Vereine, die verpflichtet sind, sich ins Handelsregister eintragen zu lasse
 
 ##### II. Beitragspflicht
 
-###### Art. 71[^100]
+###### Art. 71[^102]
 
 Beiträge können von den Mitgliedern verlangt werden, sofern die Statuten dies vorsehen.
 
@@ -995,7 +997,7 @@ Beschlüsse, die das Gesetz oder die Statuten verletzen, kann jedes Mitglied, da
 
 #### C<sup>bis</sup>. Haftung
 
-###### Art. 75a[^101]
+###### Art. 75a[^103]
 
 Für die Verbindlichkeiten des Vereins haftet das Vereinsvermögen. Es haftet ausschliesslich, sofern die Statuten nichts anderes bestimmen.
 
@@ -1041,11 +1043,11 @@ Zur Errichtung einer Stiftung bedarf es der Widmung eines Vermögens für einen 
 
 ###### Art. 81
 
-<sup>1</sup> Die Stiftung wird durch eine öffentliche Urkunde oder durch eine Verfügung von Todes wegen errichtet.[^102]
+<sup>1</sup> Die Stiftung wird durch eine öffentliche Urkunde oder durch eine Verfügung von Todes wegen errichtet.[^104]
 
 <sup>2</sup> Die Eintragung in das Handelsregister erfolgt auf Grund der Stiftungsurkunde und nötigenfalls nach Anordnung der Aufsichtsbehörde unter Angabe der Mitglieder der Verwaltung.
 
-<sup>3</sup> Die Behörde, welche die Verfügung von Todes wegen eröffnet, teilt dem Handelsregisterführer die Errichtung der Stiftung mit.[^103]
+<sup>3</sup> Die Behörde, welche die Verfügung von Todes wegen eröffnet, teilt dem Handelsregisterführer die Errichtung der Stiftung mit.[^105]
 
 ##### III. Anfechtung
 
@@ -1057,43 +1059,43 @@ Eine Stiftung kann von den Erben oder den Gläubigern des Stifters gleich einer 
 
 ##### I. Im Allgemeinen
 
-###### Art. 83[^104]
+###### Art. 83[^106]
 
 Die Organe der Stiftung und die Art der Verwaltung werden durch die Stiftungsurkunde festgestellt.
 
 ##### II. Buchführung
 
-###### Art. 83a[^105]
+###### Art. 83a[^107]
 
-Das oberste Stiftungsorgan führt die Geschäftsbücher der Stiftung. Die Vorschriften des Obligationenrechts[^106] über die kaufmännische Buchführung und Rechnungslegung gelten sinngemäss.
+Das oberste Stiftungsorgan führt die Geschäftsbücher der Stiftung. Die Vorschriften des Obligationenrechts[^108] über die kaufmännische Buchführung und Rechnungslegung gelten sinngemäss.
 
 ##### III. Revisionsstelle
 
 ##### 1. Revisionspflicht und anwendbares Recht
 
-###### Art. 83b[^107]
+###### Art. 83b[^109]
 
 <sup>1</sup> Das oberste Stiftungsorgan bezeichnet eine Revisionsstelle.
 
 <sup>2</sup> Die Aufsichtsbehörde kann eine Stiftung von der Pflicht befreien, eine Revisionsstelle zu bezeichnen. Der Bundesrat legt die Voraussetzungen der Befreiung fest.
 
-<sup>3</sup> Soweit für Stiftungen keine besonderen Vorschriften bestehen, sind die Vorschriften des Obligationenrechts[^108] über die Revisionsstelle bei Aktiengesellschaften entsprechend anwendbar.
+<sup>3</sup> Soweit für Stiftungen keine besonderen Vorschriften bestehen, sind die Vorschriften des Obligationenrechts[^110] über die Revisionsstelle bei Aktiengesellschaften entsprechend anwendbar.
 
 <sup>4</sup> Ist die Stiftung zu einer eingeschränkten Revision verpflichtet, so kann die Aufsichtsbehörde eine ordentliche Revision verlangen, wenn dies für die zuverlässige Beurteilung der Vermögens- und Ertragslage der Stiftung notwendig ist.
 
 ##### 2. Verhältnis zur Aufsichtsbehörde
 
-###### Art. 83c[^109]
+###### Art. 83c[^111]
 
 Die Revisionsstelle übermittelt der Aufsichtsbehörde eine Kopie des Revisionsberichts sowie aller wichtigen Mitteilungen an die Stiftung.
 
 ##### IV. Mängel in der Organisation
 
-###### Art. 83d[^110]
+###### Art. 83d[^112]
 
 <sup>1</sup>
 
-Ist die vorgesehene Organisation nicht genügend, fehlt der Stiftung eines der vorgeschriebenen Organe oder ist eines dieser Organe nicht rechtmässig zusammengesetzt oder verfügt die Stiftung über kein Rechtsdomizil an ihrem Sitz mehr, so muss die Aufsichtsbehörde die erforderlichen Massnahmen ergreifen. Sie kann insbesondere:[^111]
+Ist die vorgesehene Organisation nicht genügend, fehlt der Stiftung eines der vorgeschriebenen Organe oder ist eines dieser Organe nicht rechtmässig zusammengesetzt oder verfügt die Stiftung über kein Rechtsdomizil an ihrem Sitz mehr, so muss die Aufsichtsbehörde die erforderlichen Massnahmen ergreifen. Sie kann insbesondere:[^113]
 
 - 1. der Stiftung eine Frist ansetzen, binnen derer der rechtmässige Zustand wieder herzustellen ist; oder
 - 2. das fehlende Organ oder einen Sachwalter ernennen.
@@ -1110,15 +1112,15 @@ Ist die vorgesehene Organisation nicht genügend, fehlt der Stiftung eines der v
 
 <sup>1</sup> Die Stiftungen stehen unter der Aufsicht des Gemeinwesens (Bund, Kanton, Gemeinde), dem sie nach ihrer Bestimmung angehören.
 
-<sup>1bis</sup> Die Kantone können die ihren Gemeinden angehörenden Stiftungen der kantonalen Aufsichtsbehörde unterstellen.[^112]
+<sup>1bis</sup> Die Kantone können die ihren Gemeinden angehörenden Stiftungen der kantonalen Aufsichtsbehörde unterstellen.[^114]
 
 <sup>2</sup> Die Aufsichtsbehörde hat dafür zu sorgen, dass das Stiftungsvermögen seinen Zwecken gemäss verwendet wird.
 
-<sup>3</sup> Begünstigte oder Gläubiger der Stiftung, der Stifter, Zustifter und ehemalige und aktuelle Stiftungsratsmitglieder, welche ein Interesse daran haben, dass die Verwaltung der Stiftung mit Gesetz und Stiftungsurkunde in Einklang steht, können gegen Handlungen und Unterlassungen der Stiftungsorgane Beschwerde bei der Aufsichtsbehörde erheben.[^113]
+<sup>3</sup> Begünstigte oder Gläubiger der Stiftung, der Stifter, Zustifter und ehemalige und aktuelle Stiftungsratsmitglieder, welche ein Interesse daran haben, dass die Verwaltung der Stiftung mit Gesetz und Stiftungsurkunde in Einklang steht, können gegen Handlungen und Unterlassungen der Stiftungsorgane Beschwerde bei der Aufsichtsbehörde erheben.[^115]
 
 #### C<sup>bis</sup>. Drohende Zahlungsunfähigkeit und Überschuldung
 
-###### Art. 84a[^114]
+###### Art. 84a[^116]
 
 <sup>1</sup> Bei drohender Zahlungsunfähigkeit oder Überschuldung muss das oberste Stiftungsorgan umgehend die Aufsichtsbehörde benachrichtigen.
 
@@ -1130,49 +1132,49 @@ Ist die vorgesehene Organisation nicht genügend, fehlt der Stiftung eines der v
 
 #### C<sup>ter</sup>. Offenlegung von Vergütungen
 
-###### Art. 84b[^115]
+###### Art. 84b[^117]
 
-Das oberste Stiftungsorgan muss der Aufsichtsbehörde jährlich den Gesamtbetrag der ihm und der allfälligen Geschäftsleitung direkt oder indirekt ausgerichteten Vergütungen im Sinne von Artikel 734*a* Absatz 2 des Obligationenrechts[^116] gesondert bekannt geben.
+Das oberste Stiftungsorgan muss der Aufsichtsbehörde jährlich den Gesamtbetrag der ihm und der allfälligen Geschäftsleitung direkt oder indirekt ausgerichteten Vergütungen im Sinne von Artikel 734*a* Absatz 2 des Obligationenrechts[^118] gesondert bekannt geben.
 
 #### D. Umwandlung der Stiftung
 
-##### I. Änderung der Organisation auf Antrag der Aufsichtsbehörde<sup>[^117]</sup>
+##### I. Änderung der Organisation auf Antrag der Aufsichtsbehörde<sup>[^119]</sup>
 
-###### Art. 85[^118]
+###### Art. 85[^120]
 
 Die zuständige Bundes- oder Kantonsbehörde kann auf Antrag der Aufsichtsbehörde und nach Anhörung des obersten Stiftungsorgans die Organisation der Stiftung ändern, wenn die Erhaltung des Vermögens oder die Wahrung des Stiftungszwecks die Änderung dringend erfordert.
 
-##### II. Änderung des Zwecks auf Antrag der Aufsichtsbehörde oder des obersten Stiftungsorgans<sup>[^119]</sup>
+##### II. Änderung des Zwecks auf Antrag der Aufsichtsbehörde oder des obersten Stiftungsorgans<sup>[^121]</sup>
 
 ###### Art. 86
 
-<sup>1</sup> Die zuständige Bundes- oder Kantonsbehörde kann auf Antrag der Aufsichtsbehörde oder des obersten Stiftungsorgans den Zweck der Stiftung ändern, wenn deren ursprünglicher Zweck eine ganz andere Bedeutung oder Wirkung erhalten hat, so dass die Stiftung dem Willen des Stifters offenbar entfremdet worden ist.[^120]
+<sup>1</sup> Die zuständige Bundes- oder Kantonsbehörde kann auf Antrag der Aufsichtsbehörde oder des obersten Stiftungsorgans den Zweck der Stiftung ändern, wenn deren ursprünglicher Zweck eine ganz andere Bedeutung oder Wirkung erhalten hat, so dass die Stiftung dem Willen des Stifters offenbar entfremdet worden ist.[^122]
 
 <sup>2</sup> Unter den gleichen Voraussetzungen können Auflagen oder Bedingungen, die den Stiftungszweck beeinträchtigen, aufgehoben oder abgeändert werden.
 
-##### III. Änderung des Zwecks oder der Organisation infolge Vorbehalt des Stifters<sup>[^121]</sup>
+##### III. Änderung des Zwecks oder der Organisation infolge Vorbehalt des Stifters<sup>[^123]</sup>
 
-###### Art. 86a[^122]
+###### Art. 86a[^124]
 
-<sup>1</sup> Die zuständige Bundes- oder Kantonsbehörde ändert den Zweck oder die Organisation einer Stiftung auf Antrag des Stifters oder auf Grund von dessen Verfügung von Todes wegen, wenn in der Stiftungsurkunde eine Zweck- oder Organisationsänderung vorbehalten worden ist und seit der Errichtung der Stiftung oder seit der letzten vom Stifter verlangten Zweck- oder Organisationsänderung mindestens zehn Jahre verstrichen sind. Die Fristen laufen unabhängig voneinander.[^123]
+<sup>1</sup> Die zuständige Bundes- oder Kantonsbehörde ändert den Zweck oder die Organisation einer Stiftung auf Antrag des Stifters oder auf Grund von dessen Verfügung von Todes wegen, wenn in der Stiftungsurkunde eine Zweck- oder Organisationsänderung vorbehalten worden ist und seit der Errichtung der Stiftung oder seit der letzten vom Stifter verlangten Zweck- oder Organisationsänderung mindestens zehn Jahre verstrichen sind. Die Fristen laufen unabhängig voneinander.[^125]
 
-<sup>2</sup> Verfolgt die Stiftung einen öffentlichen oder gemeinnützigen Zweck nach Artikel 56 Buchstabe g des Bundesgesetzes vom 14. Dezember 1990[^124] über die direkte Bundessteuer, so muss der geänderte Zweck ebenfalls öffentlich oder gemeinnützig sein.
+<sup>2</sup> Verfolgt die Stiftung einen öffentlichen oder gemeinnützigen Zweck nach Artikel 56 Buchstabe g des Bundesgesetzes vom 14. Dezember 1990[^126] über die direkte Bundessteuer, so muss der geänderte Zweck ebenfalls öffentlich oder gemeinnützig sein.
 
-<sup>3</sup> Das Recht auf Änderung des Stiftungszwecks und der Stiftungsorganisation ist unvererblich und unübertragbar.[^125] Ist der Stifter eine juristische Person, so erlischt dieses Recht spätestens 20 Jahre nach der Errichtung der Stiftung.
+<sup>3</sup> Das Recht auf Änderung des Stiftungszwecks und der Stiftungsorganisation ist unvererblich und unübertragbar.[^127] Ist der Stifter eine juristische Person, so erlischt dieses Recht spätestens 20 Jahre nach der Errichtung der Stiftung.
 
-<sup>4</sup> Haben mehrere Personen die Stiftung errichtet, so können sie die Änderung des Stiftungszwecks oder der Stiftungsorganisation nur gemeinsam verlangen.[^126]
+<sup>4</sup> Haben mehrere Personen die Stiftung errichtet, so können sie die Änderung des Stiftungszwecks oder der Stiftungsorganisation nur gemeinsam verlangen.[^128]
 
-<sup>5</sup> Die Behörde, welche die Verfügung von Todes wegen eröffnet, teilt der zuständigen Aufsichtsbehörde die Anordnung zur Änderung des Stiftungszwecks oder der Stiftungsorganisation mit.[^127]
+<sup>5</sup> Die Behörde, welche die Verfügung von Todes wegen eröffnet, teilt der zuständigen Aufsichtsbehörde die Anordnung zur Änderung des Stiftungszwecks oder der Stiftungsorganisation mit.[^129]
 
 ##### IV. Unwesentliche Änderungen der Stiftungsurkunde
 
-###### Art. 86b[^128]
+###### Art. 86b[^130]
 
 Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentliche Änderungen der Stiftungsurkunde vornehmen, sofern dies aus sachlichen Gründen als gerechtfertigt erscheint und keine Rechte Dritter beeinträchtigt.
 
 ##### V. Form der Änderungen
 
-###### Art. 86c[^129]
+###### Art. 86c[^131]
 
 Änderungen der Stiftungsurkunde nach den Artikeln 85–86*b* werden von der zuständigen Bundes- oder Kantonsbehörde oder von der Aufsichtsbehörde verfügt. Eine öffentliche Beurkundung der Änderungen ist nicht erforderlich.
 
@@ -1182,7 +1184,7 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 
 <sup>1</sup> Die Familienstiftungen und die kirchlichen Stiftungen sind unter Vorbehalt des öffentlichen Rechtes der Aufsichtsbehörde nicht unterstellt.
 
-<sup>1bis</sup> Sie sind von der Pflicht befreit, eine Revisionsstelle zu bezeichnen.[^130]
+<sup>1bis</sup> Sie sind von der Pflicht befreit, eine Revisionsstelle zu bezeichnen.[^132]
 
 <sup>2</sup> Über Anstände privatrechtlicher Natur entscheidet das Gericht.
 
@@ -1190,7 +1192,7 @@ Die Aufsichtsbehörde kann nach Anhörung des obersten Stiftungsorgans unwesentl
 
 ##### I. Aufhebung durch die zuständige Behörde
 
-###### Art. 88[^131]
+###### Art. 88[^133]
 
 <sup>1</sup>
 
@@ -1203,59 +1205,59 @@ Die zuständige Bundes- oder Kantonsbehörde hebt die Stiftung auf Antrag oder v
 
 ##### II. Antrags- und Klagerecht, Löschung im Register
 
-###### Art. 89[^132]
+###### Art. 89[^134]
 
 <sup>1</sup> Zur Antragsstellung oder zur Klage auf Aufhebung der Stiftung berechtigt ist jede Person, die ein Interesse hat.
 
 <sup>2</sup> Die Aufhebung ist dem Registerführer zur Löschung des Eintrags anzumelden.
 
-#### G. Personalfürsorgestiftungen<sup>[^133]</sup>
+#### G. Personalfürsorgestiftungen<sup>[^135]</sup>
 
-###### Art. 89a[^134]
+###### Art. 89a[^136]
 
-<sup>1</sup> Für Personalfürsorgeeinrichtungen, die gemäss Artikel 331 des Obligationenrechts[^135] in Form der Stiftung errichtet worden sind, gelten überdies noch folgende Bestimmungen.[^136]
+<sup>1</sup> Für Personalfürsorgeeinrichtungen, die gemäss Artikel 331 des Obligationenrechts[^137] in Form der Stiftung errichtet worden sind, gelten überdies noch folgende Bestimmungen.[^138]
 
 <sup>2</sup> Die Stiftungsorgane haben den Begünstigten über die Organisation, die Tätigkeit und die Vermögenslage der Stiftung den erforderlichen Aufschluss zu erteilen.
 
-<sup>3</sup> Leisten die Arbeitnehmer Beiträge an die Stiftung, so sind sie an der Verwaltung wenigstens nach Massgabe dieser Beiträge zu beteiligen; soweit möglich haben die Arbeitnehmer ihre Vertretung aus dem Personal des Arbeitgebers zu wählen.[^137]
+<sup>3</sup> Leisten die Arbeitnehmer Beiträge an die Stiftung, so sind sie an der Verwaltung wenigstens nach Massgabe dieser Beiträge zu beteiligen; soweit möglich haben die Arbeitnehmer ihre Vertretung aus dem Personal des Arbeitgebers zu wählen.[^139]
 
-<sup>4</sup> …[^138]
+<sup>4</sup> …[^140]
 
 <sup>5</sup> Die Begünstigten können auf Ausrichtung von Leistungen der Stiftung klagen, wenn sie Beiträge an diese entrichtet haben oder wenn ihnen nach den Stiftungsbestimmungen ein Rechtsanspruch auf Leistungen zusteht.
 
 <sup>6</sup>
 
-Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind und die dem Freizügigkeitsgesetz vom 17. Dezember 1993[^139] (FZG) unterstellt sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 1982[^140] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) über:[^141]
+Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen- und Invalidenvorsorge tätig sind und die dem Freizügigkeitsgesetz vom 17. Dezember 1993[^141] (FZG) unterstellt sind, gelten überdies die folgenden Bestimmungen des Bundesgesetzes vom 25. Juni 1982[^142] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) über:[^143]
 
-- 1.[^142] die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1, 33*a* und 33*b*);
-- 2.[^143] die Unterstellung der Personen unter die AHV (Art. 5 Abs. 1);
-- 2*a*.[^144] den Bezug der Altersleistung (Art. 13 Abs. 2, Art. 13*a* und 13*b*),
+- 1.[^144] die Definition und Grundsätze der beruflichen Vorsorge sowie des versicherbaren Lohnes oder des versicherbaren Einkommens (Art. 1, 33*a* und 33*b*);
+- 2.[^145] die Unterstellung der Personen unter die AHV (Art. 5 Abs. 1);
+- 2*a*.[^146] den Bezug der Altersleistung (Art. 13 Abs. 2, Art. 13*a* und 13*b*),
 - 3. die Begünstigten bei Hinterlassenenleistungen (Art. 20*a*);
-- 3*a*.[^145] die Anpassung der Invalidenrente nach dem Vorsorgeausgleich (Art. 24 Abs. 5);
-- 3*b*.[^146] die provisorische Weiterversicherung und Aufrechterhaltung des Leistungsanspruchs bei Herabsetzung oder Aufhebung der Rente der Invalidenversicherung (Art. 26*a*);
-- 4.[^147] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4);
-- 4*a*.[^148] die Zustimmung bei Kapitalabfindung (Art. 37*a*);
-- 4*b*.[^149] die Massnahmen bei Vernachlässigung der Unterhaltspflicht (Art. 40);
+- 3*a*.[^147] die Anpassung der Invalidenrente nach dem Vorsorgeausgleich (Art. 24 Abs. 5);
+- 3*b*.[^148] die provisorische Weiterversicherung und Aufrechterhaltung des Leistungsanspruchs bei Herabsetzung oder Aufhebung der Rente der Invalidenversicherung (Art. 26*a*);
+- 4.[^149] die Anpassung der reglementarischen Leistungen an die Preisentwicklung (Art. 36 Abs. 2–4);
+- 4*a*.[^150] die Zustimmung bei Kapitalabfindung (Art. 37*a*);
+- 4*b*.[^151] die Massnahmen bei Vernachlässigung der Unterhaltspflicht (Art. 40);
 - 5. die Verjährung von Ansprüchen und die Aufbewahrung von Vorsorgeunterlagen (Art. 41);
-- 5*a*.[^150] die Verwendung, Bearbeitung und Bekanntgabe der AHV-Nummer (Art. 48 Abs. 4, Art. 85*a* Bst. f und Art. 86*a* Abs. 2 Bst. b<sup>bis</sup>);
+- 5*a*.[^152] die Verwendung, Bearbeitung und Bekanntgabe der AHV-Nummer (Art. 48 Abs. 4, Art. 85*a* Bst. f und Art. 86*a* Abs. 2 Bst. b<sup>bis</sup>);
 - 6. die Verantwortlichkeit (Art. 52);
-- 7.[^151] die Zulassung und die Aufgaben der Kontrollorgane (Art. 52*a*–52*e*);
-- 8.[^152] die Integrität und Loyalität der Verantwortlichen, die Rechtsgeschäfte mit Nahestehenden und die Interessenkonflikte (Art. 51*b*, 51*c* und 53*a*);
+- 7.[^153] die Zulassung und die Aufgaben der Kontrollorgane (Art. 52*a*–52*e*);
+- 8.[^154] die Integrität und Loyalität der Verantwortlichen, die Rechtsgeschäfte mit Nahestehenden und die Interessenkonflikte (Art. 51*b*, 51*c* und 53*a*);
 - 9. die Teil- oder Gesamtliquidation (Art. 53*b*–53*d*);
-- 10.[^153] die Auflösung von Verträgen (Art. 53*e*–53*f*);
-- 11.[^154] den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und i und Abs. 2–5, 56*a*, 57 und 59);
-- 12.[^155] die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*c*);
-- 13.[^156] …
-- 14.[^157] die finanzielle Sicherheit (Art. 65 Abs. 1, 3 und 4, Art. 66 Abs. 4, Art. 67 und Art. 72*a*–72*g*);
+- 10.[^155] die Auflösung von Verträgen (Art. 53*e*–53*f*);
+- 11.[^156] den Sicherheitsfonds (Art. 56 Abs. 1 Bst. c und i und Abs. 2–5, 56*a*, 57 und 59);
+- 12.[^157] die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*c*);
+- 13.[^158] …
+- 14.[^159] die finanzielle Sicherheit (Art. 65 Abs. 1, 3 und 4, Art. 66 Abs. 4, Art. 67 und Art. 72*a*–72*g*);
 - 15. die Transparenz (Art. 65*a*);
-- 16.[^158] die Rückstellungen und die Wertschwankungsreserven (Art. 65*b*);
+- 16.[^160] die Rückstellungen und die Wertschwankungsreserven (Art. 65*b*);
 - 17. die Versicherungsverträge zwischen Vorsorgeeinrichtungen und Versicherungseinrichtungen (Art. 68 Abs. 3 und 4);
-- 18.[^159] die Vermögensverwaltung (Art. 71) und die Stimmpflicht als Aktionärin (Art. 71*a* und 71*b*);
+- 18.[^161] die Vermögensverwaltung (Art. 71) und die Stimmpflicht als Aktionärin (Art. 71*a* und 71*b*);
 - 19. die Rechtspflege (Art. 73 und 74);
 - 20. die Strafbestimmungen (Art. 75–79);
 - 21. den Einkauf (Art. 79*b*);
 - 22. den versicherbaren Lohn und das versicherbare Einkommen (Art. 79*c*);
-- 23. die Information der Versicherten (Art. 86*b*).[^160]
+- 23. die Information der Versicherten (Art. 86*b*).[^162]
 
 <sup>7</sup>
 
@@ -1270,7 +1272,7 @@ Für Personalfürsorgestiftungen, die auf dem Gebiet der Alters-, Hinterlassenen
 - 7. die Aufsicht und die Oberaufsicht (Art. 61–62*a* und 64–64*b*);
 - 8. die Rechtspflege (Art. 73 und 74);
 - 9. die Strafbestimmungen (Art. 75–79);
-- 10. die steuerliche Behandlung (Art. 80, 81 Abs. 1 und 83).[^161]
+- 10. die steuerliche Behandlung (Art. 80, 81 Abs. 1 und 83).[^163]
 
 <sup>8</sup>
 
@@ -1278,9 +1280,13 @@ Für Personalfürsorgestiftungen nach Absatz 7 gelten zudem die folgenden Bestim
 
 - 1. Sie verwalten ihr Vermögen so, dass Sicherheit, genügender Ertrag auf den Anlagen und die für ihre Aufgaben benötigten flüssigen Mittel gewährleistet sind.
 - 2. Über Teilliquidationssachverhalte von patronalen Wohlfahrtsfonds mit Ermessensleistungen verfügt die Aufsichtsbehörde auf Antrag des Stiftungsrats.
-- 3. Sie beachten die Grundsätze der Gleichbehandlung und der Angemessenheit sinngemäss.[^162]
+- 3. Sie beachten die Grundsätze der Gleichbehandlung und der Angemessenheit sinngemäss.
+- 4.[^164]
+  Sie können:
+  - – zur Finanzierung anderer Personalfürsorgeeinrichtungen beitragen;
+  - – Leistungen in Notlagen, bei Krankheit, Unfall, Invalidität oder Arbeitslosigkeit, für Massnahmen zur Aus- und Weiterbildung, zur Vereinbarkeit von Familie und Beruf sowie zur Gesundheitsförderung und Prävention ausrichten; in diesen Fällen sind auch die Artikel 80, 81 Absatz 1 und 83 BVG anwendbar.[^165]
 
-## Zweiter Titel<sup>bis</sup>:[^163] Die Sammelvermögen
+## Zweiter Titel<sup>bis</sup>:[^166] Die Sammelvermögen
 
 ### A. Fehlende Verwaltung
 
@@ -1304,7 +1310,7 @@ Für Personalfürsorgestiftungen nach Absatz 7 gelten zudem die folgenden Bestim
 
 ## Erste Abteilung: Das Eherecht
 
-### Dritter Titel:[^164] Die Eheschliessung
+### Dritter Titel:[^167] Die Eheschliessung
 
 #### Erster Abschnitt: Das Verlöbnis
 
@@ -1314,7 +1320,7 @@ Für Personalfürsorgestiftungen nach Absatz 7 gelten zudem die folgenden Bestim
 
 <sup>1</sup> Das Verlöbnis wird durch das Eheversprechen begründet.
 
-<sup>2</sup> Minderjährige werden ohne Zustimmung des gesetzlichen Vertreters durch ihre Verlobung nicht verpflichtet.[^165]
+<sup>2</sup> …[^168]
 
 <sup>3</sup> Aus dem Verlöbnis entsteht kein klagbarer Anspruch auf Eingehung der Ehe.
 
@@ -1330,7 +1336,7 @@ Für Personalfürsorgestiftungen nach Absatz 7 gelten zudem die folgenden Bestim
 
 ##### II. Beitragspflicht
 
-###### Art. 92[^166]
+###### Art. 92[^169]
 
 Hat eine oder einer der Verlobten im Hinblick auf die Eheschliessung in guten Treuen Veranstaltungen getroffen, so kann sie oder er bei Auflösung des Verlöbnisses von der oder dem andern einen angemessenen Beitrag verlangen, sofern dies nach den gesamten Umständen nicht als unbillig erscheint.
 
@@ -1344,23 +1350,23 @@ Die Ansprüche aus dem Verlöbnis verjähren mit Ablauf eines Jahres nach der Au
 
 ##### A. Ehefähigkeit
 
-###### Art. 94[^167]
+###### Art. 94[^170]
 
 Die Ehe kann von zwei Personen eingegangen werden, die das 18. Altersjahr zurückgelegt haben und urteilsfähig sind.
 
 ##### B. Ehehindernisse
 
-##### I. Verwandtschaft<sup>[^168]</sup>
+##### I. Verwandtschaft<sup>[^171]</sup>
 
 ###### Art. 95
 
-<sup>1</sup> Die Eheschliessung ist zwischen Verwandten in gerader Linie sowie zwischen Geschwistern oder Halbgeschwistern, gleichgültig ob sie miteinander durch Abstammung oder durch Adoption verwandt sind, verboten.[^169]
+<sup>1</sup> Die Eheschliessung ist zwischen Verwandten in gerader Linie sowie zwischen Geschwistern oder Halbgeschwistern, gleichgültig ob sie miteinander durch Abstammung oder durch Adoption verwandt sind, verboten.[^172]
 
 <sup>2</sup> Die Adoption hebt das Ehehindernis der Verwandtschaft zwischen dem Adoptivkind und seinen Nachkommen einerseits und seiner angestammten Familie anderseits nicht auf.
 
 ##### II. Frühere Ehe oder eingetragene Partnerschaft
 
-###### Art. 96[^170]
+###### Art. 96[^173]
 
 Wer eine Ehe eingehen will, hat den Nachweis zu erbringen, dass eine frühere Ehe oder eine mit einer Drittperson begründete eingetragene Partnerschaft für ungültig erklärt oder aufgelöst worden ist.
 
@@ -1378,7 +1384,7 @@ Wer eine Ehe eingehen will, hat den Nachweis zu erbringen, dass eine frühere Eh
 
 ##### A<sup>bis</sup>. Umgehung <br>des Ausländerrechts
 
-###### Art. 97a[^171]
+###### Art. 97a[^174]
 
 <sup>1</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte tritt auf das Gesuch nicht ein, wenn eine oder einer der Verlobten offensichtlich keine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will.
 
@@ -1390,13 +1396,13 @@ Wer eine Ehe eingehen will, hat den Nachweis zu erbringen, dass eine frühere Eh
 
 ###### Art. 98
 
-<sup>1</sup> Die Verlobten stellen das Gesuch um Durchführung des Vorbereitungsverfahrens beim Zivilstandsamt des Wohnortes einer oder eines der Verlobten.[^172]
+<sup>1</sup> Die Verlobten stellen das Gesuch um Durchführung des Vorbereitungsverfahrens beim Zivilstandsamt des Wohnortes einer oder eines der Verlobten.[^175]
 
 <sup>2</sup> Sie müssen persönlich erscheinen. Falls sie nachweisen, dass dies für sie offensichtlich unzumutbar ist, wird die schriftliche Durchführung des Vorbereitungsverfahrens bewilligt.
 
 <sup>3</sup> Sie haben ihre Personalien mittels Dokumenten zu belegen und beim Zivilstandsamt persönlich zu erklären, dass sie die Ehevoraussetzungen erfüllen; sie legen die nötigen Zustimmungen vor.
 
-<sup>4</sup> Verlobte, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, müssen während des Vorbereitungsverfahrens ihren rechtmässigen Aufenthalt in der Schweiz nachweisen.[^173]
+<sup>4</sup> Verlobte, die nicht Schweizerbürgerinnen oder Schweizerbürger sind, müssen während des Vorbereitungsverfahrens ihren rechtmässigen Aufenthalt in der Schweiz nachweisen.[^176]
 
 ##### II. Durchführung und Abschluss des Vorbereitungsverfahrens
 
@@ -1408,17 +1414,17 @@ Das Zivilstandsamt prüft, ob:
 
 - 1. das Gesuch ordnungsgemäss eingereicht worden ist;
 - 2. die Identität der Verlobten feststeht; und
-- 3.[^174] die Ehevoraussetzungen erfüllt sind, insbesondere ob keine Umstände vorliegen, die erkennen lassen, dass das Gesuch offensichtlich nicht dem freien Willen der Verlobten entspricht.
+- 3.[^177] die Ehevoraussetzungen erfüllt sind, insbesondere ob keine Umstände vorliegen, die erkennen lassen, dass das Gesuch offensichtlich nicht dem freien Willen der Verlobten entspricht.
 
-<sup>2</sup> Sind diese Anforderungen erfüllt, so teilt es den Verlobten den Abschluss des Vorbereitungsverfahrens sowie die gesetzliche Frist für die Trauung mit.[^175]
+<sup>2</sup> Sind diese Anforderungen erfüllt, so teilt es den Verlobten den Abschluss des Vorbereitungsverfahrens sowie die gesetzliche Frist für die Trauung mit.[^178]
 
 <sup>3</sup> Es legt im Einvernehmen mit den Verlobten im Rahmen der kantonalen Vorschriften den Zeitpunkt der Trauung fest oder stellt auf Antrag eine Ermächtigung zur Trauung in einem andern Zivilstandskreis aus.
 
-<sup>4</sup> Das Zivilstandsamt teilt der zuständigen Behörde die Identität von Verlobten mit, die ihren rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.[^176]
+<sup>4</sup> Das Zivilstandsamt teilt der zuständigen Behörde die Identität von Verlobten mit, die ihren rechtmässigen Aufenthalt in der Schweiz nicht nachgewiesen haben.[^179]
 
 ##### III. Fristen
 
-###### Art. 100[^177]
+###### Art. 100[^180]
 
 Die Trauung kann innerhalb von drei Monaten stattfinden, nachdem der Abschluss des Vorbereitungsverfahrens mitgeteilt wurde.
 
@@ -1438,9 +1444,9 @@ Die Trauung kann innerhalb von drei Monaten stattfinden, nachdem der Abschluss d
 
 ###### Art. 102
 
-<sup>1</sup> Die Trauung ist öffentlich und findet in Anwesenheit von zwei volljährigen und urteilsfähigen Zeuginnen oder Zeugen statt.[^178]
+<sup>1</sup> Die Trauung ist öffentlich und findet in Anwesenheit von zwei volljährigen und urteilsfähigen Zeuginnen oder Zeugen statt.[^181]
 
-<sup>2</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte richtet an die Verlobten einzeln die Frage, ob sie miteinander die Ehe eingehen wollen.[^179]
+<sup>2</sup> Die Zivilstandsbeamtin oder der Zivilstandsbeamte richtet an die Verlobten einzeln die Frage, ob sie miteinander die Ehe eingehen wollen.[^182]
 
 <sup>3</sup> Bejahen die Verlobten die Frage, wird die Ehe durch ihre beidseitige Zustimmung als geschlossen erklärt.
 
@@ -1458,32 +1464,45 @@ Der Bundesrat und, im Rahmen ihrer Zuständigkeit, die Kantone erlassen die nöt
 
 Die vor der Zivilstandsbeamtin oder dem Zivilstandsbeamten geschlossene Ehe kann nur aus einem in diesem Abschnitt vorgesehenen Grund für ungültig erklärt werden.
 
-##### B. Unbefristete Ungültigkeit
+##### B. Absolute Ungültigkeitsgründe
 
-##### I. Gründe
+##### I. Allgemeine Gründe[^183]
 
 ###### Art. 105
 
-Ein Ungültigkeitsgrund liegt vor, wenn:
+Die Ehe wird für ungültig erklärt, wenn:[^184]
 
-- 1.[^180] zur Zeit der Eheschliessung einer der Ehegatten bereits verheiratet ist oder in eingetragener Partnerschaft mit einer Drittperson lebt und die frühere Ehe oder die eingetragene Partnerschaft nicht aufgelöst worden ist;
+- 1.[^185] zur Zeit der Eheschliessung einer der Ehegatten bereits verheiratet ist oder in eingetragener Partnerschaft mit einer Drittperson lebt und die frühere Ehe oder die eingetragene Partnerschaft nicht aufgelöst worden ist;
 - 2. zur Zeit der Eheschliessung einer der Ehegatten nicht urteilsfähig ist und seither nicht wieder urteilsfähig geworden ist;
-- 3.[^181] die Eheschliessung infolge Verwandtschaft unter den Ehegatten verboten ist;
-- 4.[^182] einer der Ehegatten nicht eine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will;
-- 5.[^183] ein Ehegatte die Ehe nicht aus freiem Willen geschlossen hat;
-- 6.[^184] einer der Ehegatten minderjährig ist, es sei denn, die Weiterführung der Ehe entspricht den überwiegenden Interessen dieses Ehegatten.
+- 3.[^186] die Eheschliessung infolge Verwandtschaft unter den Ehegatten verboten ist;
+- 4.[^187] einer der Ehegatten nicht eine Lebensgemeinschaft begründen, sondern die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern umgehen will;
+- 5.[^188] ein Ehegatte die Ehe nicht aus freiem Willen geschlossen hat;
+- 6.[^189] …
 
-##### II. Klage
+##### II. Ehe mit Minderjährigen
+
+###### Art. 105a[^190]
+
+<sup>1</sup> Die Ehe wird vom Gericht für ungültig erklärt, wenn einer der Ehegatten zur Zeit der Eheschliessung minderjährig war und im Zeitpunkt der Einreichung der Ungültigkeitsklage das 25. Altersjahr noch nicht vollendet hat.
+
+<sup>2</sup>
+
+Die Ehe bleibt jedoch gültig, wenn der betreffende Ehegatte:
+
+- 1. noch minderjährig ist und das Gericht ausnahmsweise zum Schluss kommt, dass die Weiterführung der Ehe seinen überwiegenden Interessen und seinem freien Willen entspricht; oder
+- 2. volljährig geworden ist und das Gericht zum Schluss kommt, dass er aus freiem Willen erklärt, an der Ehe festhalten zu wollen.
+
+##### III. Klage[^191]
 
 ###### Art. 106
 
-<sup>1</sup> Die Klage ist von der zuständigen kantonalen Behörde am Wohnsitz der Ehegatten von Amtes wegen zu erheben; überdies kann jedermann klagen, der ein Interesse hat. Soweit dies mit ihren Aufgaben vereinbar ist, melden die Behörden des Bundes und der Kantone der für die Klage zuständigen Behörde, wenn sie Anlass zur Annahme haben, dass ein Ungültigkeitsgrund vorliegt.[^185]
+<sup>1</sup> Die Ungültigkeitsklage ist von der zuständigen kantonalen Behörde am Wohnsitz der Ehegatten von Amtes wegen zu erheben; überdies kann jede Person klagen, die ein Interesse hat.[^192] Soweit dies mit ihren Aufgaben vereinbar ist, melden die Behörden des Bundes und der Kantone der für die Klage zuständigen Behörde, wenn sie Anlass zur Annahme haben, dass ein Ungültigkeitsgrund vorliegt.[^193]
 
-<sup>2</sup> Nach Auflösung der Ehe wird deren Ungültigkeit nicht mehr von Amtes wegen verfolgt; es kann aber jedermann, der ein Interesse hat, die Ungültigerklärung verlangen.
+<sup>2</sup> Nach Auflösung der Ehe wird deren Ungültigkeit nicht mehr von Amtes wegen verfolgt; es kann aber jede Person, die ein Interesse hat, die Ungültigerklärung verlangen.[^194]
 
-<sup>3</sup> Die Klage kann jederzeit eingereicht werden.
+<sup>3</sup> Die Klage kann jederzeit eingereicht werden. Auf Ungültigkeit wegen Minderjährigkeit eines Ehegatten zur Zeit der Eheschliessung kann jedoch nur geklagt werden, bevor der betreffende Ehegatte das 25. Altersjahr vollendet hat.[^195]
 
-##### C. Befristete Ungültigkeit
+##### C. Relative Ungültigkeitsgründe[^196]
 
 ##### I. Gründe
 
@@ -1494,13 +1513,13 @@ Ein Ehegatte kann verlangen, dass die Ehe für ungültig erklärt wird, wenn er:
 - 1. bei der Trauung aus einem vorübergehenden Grund nicht urteilsfähig war;
 - 2. sich aus Irrtum hat trauen lassen, sei es, dass er die Ehe selbst oder die Trauung mit der betreffenden Person nicht gewollt hat;
 - 3. die Ehe geschlossen hat, weil er über wesentliche persönliche Eigenschaften des anderen absichtlich getäuscht worden ist;
-- 4.[^186] …
+- 4.[^197] …
 
 ##### II. Klage
 
 ###### Art. 108
 
-<sup>1</sup> Die Ungültigkeitsklage ist innerhalb von sechs Monaten seit Kenntnis des Ungültigkeitsgrundes oder seit dem Wegfall der Drohung einzureichen, in jedem Fall aber vor Ablauf von fünf Jahren seit der Eheschliessung.
+<sup>1</sup> Die Ungültigkeitsklage ist innerhalb von sechs Monaten seit Kenntnis des Ungültigkeitsgrundes einzureichen, in jedem Fall aber vor Ablauf von fünf Jahren seit der Eheschliessung.[^198]
 
 <sup>2</sup> Das Klagerecht geht nicht auf die Erben über; ein Erbe kann jedoch an der bereits erhobenen Klage festhalten.
 
@@ -1512,11 +1531,11 @@ Ein Ehegatte kann verlangen, dass die Ehe für ungültig erklärt wird, wenn er:
 
 <sup>2</sup> Für die Wirkungen der gerichtlichen Ungültigerklärung auf die Ehegatten und die Kinder gelten sinngemäss die Bestimmungen über die Scheidung.
 
-<sup>3</sup> Die Vaterschaftsvermutung des Ehemannes entfällt, wenn die Ehe für ungültig erklärt worden ist, weil sie dazu diente, die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern zu umgehen.[^187]
+<sup>3</sup> Die Vaterschaftsvermutung des Ehemannes entfällt, wenn die Ehe für ungültig erklärt worden ist, weil sie dazu diente, die Bestimmungen über Zulassung und Aufenthalt von Ausländerinnen und Ausländern zu umgehen.[^199]
 
-###### Art. 110[^188]
+###### Art. 110[^200]
 
-### Vierter Titel:[^189] Die Ehescheidung und die Ehetrennung
+### Vierter Titel:[^201] Die Ehescheidung und die Ehetrennung
 
 #### Erster Abschnitt: Die Scheidungsvoraussetzungen
 
@@ -1524,7 +1543,7 @@ Ein Ehegatte kann verlangen, dass die Ehe für ungültig erklärt wird, wenn er:
 
 ##### I. Umfassende Einigung
 
-###### Art. 111[^190]
+###### Art. 111[^202]
 
 <sup>1</sup> Verlangen die Ehegatten gemeinsam die Scheidung und reichen sie eine vollständige Vereinbarung über die Scheidungsfolgen mit den nötigen Belegen und mit gemeinsamen Anträgen hinsichtlich der Kinder ein, so hört das Gericht sie getrennt und zusammen an. Die Anhörung kann aus mehreren Sitzungen bestehen.
 
@@ -1538,25 +1557,25 @@ Ein Ehegatte kann verlangen, dass die Ehe für ungültig erklärt wird, wenn er:
 
 <sup>2</sup> Das Gericht hört sie wie bei der umfassenden Einigung zum Scheidungsbegehren, zu den Scheidungsfolgen, über die sie sich geeinigt haben, sowie zur Erklärung, dass die übrigen Folgen gerichtlich zu beurteilen sind, an.
 
-<sup>3</sup> …[^191]
+<sup>3</sup> …[^203]
 
-###### Art. 113[^192]
+###### Art. 113[^204]
 
 ##### B. Scheidung auf Klage eines Ehegatten
 
 ##### I. Nach Getrenntleben
 
-###### Art. 114[^193]
+###### Art. 114[^205]
 
 Ein Ehegatte kann die Scheidung verlangen, wenn die Ehegatten bei Eintritt der Rechtshängigkeit der Klage oder bei Wechsel zur Scheidung auf Klage mindestens zwei Jahre getrennt gelebt haben.
 
 ##### II. Unzumutbarkeit
 
-###### Art. 115[^194]
+###### Art. 115[^206]
 
 Vor Ablauf der zweijährigen Frist kann ein Ehegatte die Scheidung verlangen, wenn ihm die Fortsetzung der Ehe aus schwerwiegenden Gründen, die ihm nicht zuzurechnen sind, nicht zugemutet werden kann.
 
-###### Art. 116[^195]
+###### Art. 116[^207]
 
 #### Zweiter Abschnitt: Die Ehetrennung
 
@@ -1566,7 +1585,7 @@ Vor Ablauf der zweijährigen Frist kann ein Ehegatte die Scheidung verlangen, we
 
 <sup>1</sup> Die Ehegatten können die Trennung unter den gleichen Voraussetzungen wie bei der Scheidung verlangen.
 
-<sup>2</sup> …[^196]
+<sup>2</sup> …[^208]
 
 <sup>3</sup> Das Recht, die Scheidung zu verlangen, wird durch das Trennungsurteil nicht berührt.
 
@@ -1582,7 +1601,7 @@ Vor Ablauf der zweijährigen Frist kann ein Ehegatte die Scheidung verlangen, we
 
 ##### A. Name
 
-###### Art. 119[^197]
+###### Art. 119[^209]
 
 Der Ehegatte, der seinen Namen bei der Eheschliessung geändert hat, behält diesen Namen nach der Scheidung; er kann aber jederzeit gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass er wieder seinen Ledignamen tragen will.
 
@@ -1592,14 +1611,14 @@ Der Ehegatte, der seinen Namen bei der Eheschliessung geändert hat, behält die
 
 <sup>1</sup> Für die güterrechtliche Auseinandersetzung gelten die Bestimmungen über das Güterrecht.
 
-<sup>2</sup> Geschiedene Ehegatten haben zueinander kein gesetzliches Erbrecht.[^198]
+<sup>2</sup> Geschiedene Ehegatten haben zueinander kein gesetzliches Erbrecht.[^210]
 
 <sup>3</sup>
 
 Unter Vorbehalt einer abweichenden Anordnung können Ehegatten keine Ansprüche aus Verfügungen von Todes wegen erheben:
 
 - 1. nach der Scheidung;
-- 2. nach dem Tod eines Ehegatten während eines Scheidungsverfahrens, das den Verlust des Pflichtteilsanspruchs des überlebenden Ehegatten bewirkt.[^199]
+- 2. nach dem Tod eines Ehegatten während eines Scheidungsverfahrens, das den Verlust des Pflichtteilsanspruchs des überlebenden Ehegatten bewirkt.[^211]
 
 ##### C. Wohnung der Familie
 
@@ -1615,25 +1634,25 @@ Unter Vorbehalt einer abweichenden Anordnung können Ehegatten keine Ansprüche 
 
 ##### I. Grundsatz
 
-###### Art. 122[^200]
+###### Art. 122[^212]
 
 Die während der Ehe bis zum Zeitpunkt der Einleitung des Scheidungsverfahrens erworbenen Ansprüche aus der beruflichen Vorsorge werden bei der Scheidung ausgeglichen.
 
 ##### II. Ausgleich bei Austrittsleistungen
 
-###### Art. 123[^201]
+###### Art. 123[^213]
 
 <sup>1</sup> Die erworbenen Austrittsleistungen samt Freizügigkeitsguthaben und Vorbezügen für Wohneigentum werden hälftig geteilt.
 
 <sup>2</sup> Absatz 1 ist nicht anwendbar auf Einmaleinlagen aus Eigengut nach Gesetz.
 
-<sup>3</sup> Die zu teilenden Austrittsleistungen berechnen sich nach den Artikeln 15–17 und 22*a* oder 22*b* des Freizügigkeitsgesetzes vom 17. Dezember 1993[^202].
+<sup>3</sup> Die zu teilenden Austrittsleistungen berechnen sich nach den Artikeln 15–17 und 22*a* oder 22*b* des Freizügigkeitsgesetzes vom 17. Dezember 1993[^214].
 
-##### III. Ausgleich bei Invalidenrenten vor dem reglementarischen Referenzalter[^203]
+##### III. Ausgleich bei Invalidenrenten vor dem reglementarischen Referenzalter[^215]
 
-###### Art. 124[^204]
+###### Art. 124[^216]
 
-<sup>1</sup> Bezieht ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens eine Invalidenrente vor dem reglementarischen Referenzalter, so gilt der Betrag, der ihm nach Artikel 2 Absatz 1<sup>ter</sup> des Freizügigkeitsgesetzes vom 17. Dezember 1993[^205] nach Aufhebung der Invalidenrente zukommen würde, als Austrittsleistung.
+<sup>1</sup> Bezieht ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens eine Invalidenrente vor dem reglementarischen Referenzalter, so gilt der Betrag, der ihm nach Artikel 2 Absatz 1<sup>ter</sup> des Freizügigkeitsgesetzes vom 17. Dezember 1993[^217] nach Aufhebung der Invalidenrente zukommen würde, als Austrittsleistung.
 
 <sup>2</sup> Die Bestimmungen über den Ausgleich bei Austrittsleistungen gelten sinngemäss.
 
@@ -1641,7 +1660,7 @@ Die während der Ehe bis zum Zeitpunkt der Einleitung des Scheidungsverfahrens e
 
 ##### IV. Ausgleich bei Invalidenrenten nach dem reglementarischen Referenzalter und bei Altersrenten
 
-###### Art. 124a[^206]
+###### Art. 124a[^218]
 
 <sup>1</sup> Bezieht ein Ehegatte im Zeitpunkt der Einleitung des Scheidungsverfahrens eine Invalidenrente nach dem reglementarischen Referenzalter oder eine Altersrente, so entscheidet das Gericht nach Ermessen über die Teilung der Rente. Es beachtet dabei insbesondere die Dauer der Ehe und die Vorsorgebedürfnisse beider Ehegatten.
 
@@ -1656,7 +1675,7 @@ Der Bundesrat regelt:
 
 ##### V. Ausnahmen
 
-###### Art. 124b[^207]
+###### Art. 124b[^219]
 
 <sup>1</sup> Die Ehegatten können in einer Vereinbarung über die Scheidungsfolgen von der hälftigen Teilung abweichen oder auf den Vorsorgeausgleich verzichten, wenn eine angemessene Alters- und Invalidenvorsorge gewährleistet bleibt.
 
@@ -1671,7 +1690,7 @@ Das Gericht spricht dem berechtigten Ehegatten weniger als die Hälfte der Austr
 
 ##### VI. Verrechnung gegenseitiger Ansprüche
 
-###### Art. 124c[^208]
+###### Art. 124c[^220]
 
 <sup>1</sup> Gegenseitige Ansprüche der Ehegatten auf Austrittsleistungen oder auf Rentenanteile werden verrechnet. Die Verrechnung der Rentenansprüche findet vor der Umrechnung des dem berechtigten Ehegatten zugesprochenen Rentenanteils in eine lebenslange Rente statt.
 
@@ -1679,13 +1698,13 @@ Das Gericht spricht dem berechtigten Ehegatten weniger als die Hälfte der Austr
 
 ##### VII. Unzumutbarkeit
 
-###### Art. 124d[^209]
+###### Art. 124d[^221]
 
 Ist aufgrund einer Abwägung der Vorsorgebedürfnisse beider Ehegatten ein Ausgleich aus Mitteln der beruflichen Vorsorge nicht zumutbar, so schuldet der verpflichtete Ehegatte dem berechtigten Ehegatten eine Kapitalabfindung.
 
 ##### VIII. Unmöglichkeit
 
-###### Art. 124e[^210]
+###### Art. 124e[^222]
 
 <sup>1</sup> Ist ein Ausgleich aus Mitteln der beruflichen Vorsorge nicht möglich, so schuldet der verpflichtete Ehegatte dem berechtigten Ehegatten eine angemessene Entschädigung in Form einer Kapitalabfindung oder einer Rente.
 
@@ -1766,7 +1785,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 ##### 1. Inkassohilfe
 
-###### Art. 131[^211]
+###### Art. 131[^223]
 
 <sup>1</sup> Erfüllt die verpflichtete Person die Unterhaltspflicht nicht, so hilft eine vom kantonalen Recht bezeichnete Fachstelle der berechtigten Person auf Gesuch hin bei der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und in der Regel unentgeltlich.
 
@@ -1774,13 +1793,13 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 ##### 2. Vorschüsse
 
-###### Art. 131a[^212]
+###### Art. 131a[^224]
 
 <sup>1</sup> Dem öffentlichen Recht bleibt vorbehalten, die Ausrichtung von Vorschüssen zu regeln, wenn die verpflichtete Person ihrer Unterhaltspflicht nicht nachkommt.
 
 <sup>2</sup> Soweit das Gemeinwesen für den Unterhalt der berechtigten Person aufkommt, geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
 
-##### 3. Anweisungen an die Schuldner und Sicherstellung[^213]
+##### 3. Anweisungen an die Schuldner und Sicherstellung[^225]
 
 ###### Art. 132
 
@@ -1792,7 +1811,7 @@ Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Verän
 
 ##### I. Elternrechte und -pflichten
 
-###### Art. 133[^214]
+###### Art. 133[^226]
 
 <sup>1</sup>
 
@@ -1813,19 +1832,19 @@ Das Gericht regelt die Elternrechte und -pflichten nach den Bestimmungen über d
 
 <sup>1</sup> Auf Begehren eines Elternteils, des Kindes oder der Kindesschutzbehörde ist die Zuteilung der elterlichen Sorge neu zu regeln, wenn dies wegen wesentlicher Veränderung der Verhältnisse zum Wohl des Kindes geboten ist.
 
-<sup>2</sup> Die Voraussetzungen für eine Änderung der übrigen Elternrechte und -pflichten richten sich nach den Bestimmungen über die Wirkungen des Kindesverhältnisses.[^215]
+<sup>2</sup> Die Voraussetzungen für eine Änderung der übrigen Elternrechte und -pflichten richten sich nach den Bestimmungen über die Wirkungen des Kindesverhältnisses.[^227]
 
-<sup>3</sup> Sind sich die Eltern einig, so ist die Kindesschutzbehörde für die Neuregelung der elterlichen Sorge, der Obhut und die Genehmigung eines Unterhaltsvertrages zuständig. In den übrigen Fällen entscheidet das für die Abänderung des Scheidungsurteils zuständige Gericht.[^216]
+<sup>3</sup> Sind sich die Eltern einig, so ist die Kindesschutzbehörde für die Neuregelung der elterlichen Sorge, der Obhut und die Genehmigung eines Unterhaltsvertrages zuständig. In den übrigen Fällen entscheidet das für die Abänderung des Scheidungsurteils zuständige Gericht.[^228]
 
-<sup>4</sup> Hat das Gericht über die Änderung der elterlichen Sorge, der Obhut oder des Unterhaltsbeitrages für das minderjährige Kind zu befinden, so regelt es nötigenfalls auch den persönlichen Verkehr oder die Betreuungsanteile neu; in den andern Fällen entscheidet die Kindesschutzbehörde über die Änderung des persönlichen Verkehrs oder der Betreuungsanteile.[^217]
+<sup>4</sup> Hat das Gericht über die Änderung der elterlichen Sorge, der Obhut oder des Unterhaltsbeitrages für das minderjährige Kind zu befinden, so regelt es nötigenfalls auch den persönlichen Verkehr oder die Betreuungsanteile neu; in den andern Fällen entscheidet die Kindesschutzbehörde über die Änderung des persönlichen Verkehrs oder der Betreuungsanteile.[^229]
 
-###### Art. 135–149[^218]
+###### Art. 135–149[^230]
 
 ###### Art. 150–158
 
 Aufgehoben
 
-### Fünfter Titel:[^219] Die Wirkungen der Ehe im Allgemeinen
+### Fünfter Titel:[^231] Die Wirkungen der Ehe im Allgemeinen
 
 #### A. Eheliche Gemeinschaft; Rechte und Pflichten der Ehegatten
 
@@ -1839,17 +1858,17 @@ Aufgehoben
 
 #### B. Name
 
-###### Art. 160[^220]
+###### Art. 160[^232]
 
 <sup>1</sup> Jeder Ehegatte behält seinen Namen.
 
-<sup>2</sup> Die Verlobten können aber gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass sie einen ihrer Ledignamen als gemeinsamen Familiennamen tragen wollen.[^221]
+<sup>2</sup> Die Verlobten können aber gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass sie einen ihrer Ledignamen als gemeinsamen Familiennamen tragen wollen.[^233]
 
-<sup>3</sup> Behalten die Verlobten ihren Namen, so bestimmen sie, welchen ihrer Ledignamen ihre Kinder tragen sollen. In begründeten Fällen kann die Zivilstandsbeamtin oder der Zivilstandsbeamte die Verlobten von dieser Pflicht befreien.[^222]
+<sup>3</sup> Behalten die Verlobten ihren Namen, so bestimmen sie, welchen ihrer Ledignamen ihre Kinder tragen sollen. In begründeten Fällen kann die Zivilstandsbeamtin oder der Zivilstandsbeamte die Verlobten von dieser Pflicht befreien.[^234]
 
 #### C. Bürgerrecht
 
-###### Art. 161[^223]
+###### Art. 161[^235]
 
 Jeder Ehegatte behält sein Kantons- und Gemeindebürgerrecht.
 
@@ -1954,7 +1973,7 @@ Die Kantone sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemein
 
 <sup>2</sup> Das Gericht mahnt die Ehegatten an ihre Pflichten und versucht, sie zu versöhnen; es kann mit ihrem Einverständnis Sachverständige beiziehen oder sie an eine Ehe- oder Familienberatungsstelle weisen.
 
-<sup>3</sup> Wenn nötig, trifft das Gericht auf Begehren eines Ehegatten die vom Gesetz vorgesehenen Massnahmen. Die Bestimmung über den Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen ist sinngemäss anwendbar.[^224]
+<sup>3</sup> Wenn nötig, trifft das Gericht auf Begehren eines Ehegatten die vom Gesetz vorgesehenen Massnahmen. Die Bestimmung über den Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen ist sinngemäss anwendbar.[^236]
 
 ##### 2. Während des Zusammenlebens
 
@@ -1994,23 +2013,23 @@ Ein Ehegatte ist berechtigt, den gemeinsamen Haushalt für solange aufzuheben, a
 
 Ist die Aufhebung des gemeinsamen Haushaltes begründet, so muss das Gericht auf Begehren eines Ehegatten:
 
-- 1.[^225] die Unterhaltsbeiträge an die Kinder und den Unterhaltsbeitrag an den Ehegatten festlegen;
+- 1.[^237] die Unterhaltsbeiträge an die Kinder und den Unterhaltsbeitrag an den Ehegatten festlegen;
 - 2. die Benützung der Wohnung und des Hausrates regeln;
 - 3. die Gütertrennung anordnen, wenn es die Umstände rechtfertigen.
 
 <sup>2</sup> Diese Begehren kann ein Ehegatte auch stellen, wenn das Zusammenleben unmöglich ist, namentlich weil der andere es grundlos ablehnt.
 
-<sup>3</sup> Haben die Ehegatten minderjährige Kinder, so trifft das Gericht nach den Bestimmungen über die Wirkungen des Kindesverhältnisses die nötigen Massnahmen.[^226]
+<sup>3</sup> Haben die Ehegatten minderjährige Kinder, so trifft das Gericht nach den Bestimmungen über die Wirkungen des Kindesverhältnisses die nötigen Massnahmen.[^238]
 
 ##### 4. Vollstreckung
 
 ##### a. Inkassohilfe und Vorschüsse
 
-###### Art. 176a[^227]
+###### Art. 176a[^239]
 
 Die Bestimmungen über die Inkassohilfe und die Vorschüsse bei Scheidung und bei den Wirkungen des Kindesverhältnisses finden Anwendung.
 
-##### b. Anweisungen an die Schuldner[^228]
+##### b. Anweisungen an die Schuldner[^240]
 
 ###### Art. 177
 
@@ -2026,17 +2045,17 @@ Erfüllt ein Ehegatte seine Unterhaltspflicht gegenüber der Familie nicht, so k
 
 <sup>3</sup> Untersagt es einem Ehegatten, über ein Grundstück zu verfügen, lässt es dies von Amtes wegen im Grundbuch anmerken.
 
-##### 6. Änderung der Verhältnisse<sup>[^229]</sup>
+##### 6. Änderung der Verhältnisse<sup>[^241]</sup>
 
-###### Art. 179[^230]
+###### Art. 179[^242]
 
-<sup>1</sup> Ändern sich die Verhältnisse, so passt das Gericht auf Begehren eines Ehegatten die Massnahmen an oder hebt sie auf, wenn ihr Grund weggefallen ist. Die Bestimmungen über die Änderung der Verhältnisse bei Scheidung gelten sinngemäss.[^231]
+<sup>1</sup> Ändern sich die Verhältnisse, so passt das Gericht auf Begehren eines Ehegatten die Massnahmen an oder hebt sie auf, wenn ihr Grund weggefallen ist. Die Bestimmungen über die Änderung der Verhältnisse bei Scheidung gelten sinngemäss.[^243]
 
 <sup>2</sup> Nehmen die Ehegatten das Zusammenleben wieder auf, so fallen die für das Getrenntleben angeordneten Massnahmen mit Ausnahme der Gütertrennung und der Kindesschutzmassnahmen dahin.
 
-###### Art. 180[^232]
+###### Art. 180[^244]
 
-### Sechster Titel:[^233] Das Güterrecht der Ehegatten
+### Sechster Titel:[^245] Das Güterrecht der Ehegatten
 
 #### Erster Abschnitt: Allgemeine Vorschriften
 
@@ -2054,7 +2073,7 @@ Die Ehegatten unterstehen den Vorschriften über die Errungenschaftsbeteiligung,
 
 <sup>1</sup> Ein Ehevertrag kann vor oder nach der Heirat geschlossen werden.
 
-<sup>2</sup> Die Verlobten oder Ehegatten können ihren Güterstand nur innerhalb der gesetzlichen Schranken wählen, aufheben oder ändern.[^234]
+<sup>2</sup> Die Verlobten oder Ehegatten können ihren Güterstand nur innerhalb der gesetzlichen Schranken wählen, aufheben oder ändern.[^246]
 
 ##### II. Vertragsfähigkeit
 
@@ -2062,7 +2081,7 @@ Die Ehegatten unterstehen den Vorschriften über die Errungenschaftsbeteiligung,
 
 <sup>1</sup> Wer einen Ehevertrag schliessen will, muss urteilsfähig sein.
 
-<sup>2</sup> Minderjährige sowie volljährige Personen unter einer Beistandschaft, die den Abschluss eines Ehevertrags umfasst, bedürfen der Zustimmung ihres gesetzlichen Vertreters.[^235]
+<sup>2</sup> Minderjährige sowie volljährige Personen unter einer Beistandschaft, die den Abschluss eines Ehevertrags umfasst, bedürfen der Zustimmung ihres gesetzlichen Vertreters.[^247]
 
 ##### III. Form des Vertrages
 
@@ -2094,7 +2113,7 @@ Ein wichtiger Grund liegt namentlich vor:
 
 ##### 2. …
 
-###### Art. 186[^236]
+###### Art. 186[^248]
 
 ##### 3. Aufhebung
 
@@ -2120,13 +2139,13 @@ Wird über einen Ehegatten, der in Gütergemeinschaft lebt, der Konkurs eröffne
 
 Ist ein Ehegatte, der in Gütergemeinschaft lebt, für eine Eigenschuld betrieben und sein Anteil am Gesamtgut gepfändet worden, so kann die Aufsichtsbehörde in Betreibungssachen beim Gericht die Anordnung der Gütertrennung verlangen.
 
-##### b. Begehren<sup>[^237]</sup>
+##### b. Begehren<sup>[^249]</sup>
 
 ###### Art. 190
 
 <sup>1</sup> Das Begehren richtet sich gegen beide Ehegatten.
 
-<sup>2</sup> …[^238]
+<sup>2</sup> …[^250]
 
 ##### 3. Aufhebung
 
@@ -2152,7 +2171,7 @@ Tritt Gütertrennung ein, so gelten für die güterrechtliche Auseinandersetzung
 
 ##### E. …
 
-###### Art. 194[^239]
+###### Art. 194[^251]
 
 ##### F. Verwaltung des Vermögens eines Ehegatten durch den andern
 
@@ -2302,7 +2321,7 @@ Zur Errungenschaft hinzugerechnet werden:
 - 1. unentgeltliche Zuwendungen, die ein Ehegatte während der letzten fünf Jahre vor Auflösung des Güterstandes ohne Zustimmung des andern Ehegatten gemacht hat, ausgenommen die üblichen Gelegenheitsgeschenke;
 - 2. Vermögensentäusserungen, die ein Ehegatte während der Dauer des Güterstandes vorgenommen hat, um den Beteiligungsanspruch des andern zu schmälern.
 
-<sup>2</sup> …[^240]
+<sup>2</sup> …[^252]
 
 ##### 3. Ersatzforderungen zwischen Errungenschaft und Eigengut
 
@@ -2376,9 +2395,9 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>1</sup> Durch Ehevertrag kann eine andere Beteiligung am Vorschlag vereinbart werden.
 
-<sup>2</sup> Die über die Hälfte hinaus zugewiesene Beteiligung am Vorschlag wird bei der Berechnung der Pflichtteile des überlebenden Ehegatten oder eingetragenen Partners, der gemeinsamen Kinder und deren Nachkommen nicht hinzugerechnet.[^241]
+<sup>2</sup> Die über die Hälfte hinaus zugewiesene Beteiligung am Vorschlag wird bei der Berechnung der Pflichtteile des überlebenden Ehegatten oder eingetragenen Partners, der gemeinsamen Kinder und deren Nachkommen nicht hinzugerechnet.[^253]
 
-<sup>3</sup> Eine solche Vereinbarung darf die Pflichtteilsansprüche der nichtgemeinsamen Kinder und deren Nachkommen nicht beeinträchtigen.[^242]
+<sup>3</sup> Eine solche Vereinbarung darf die Pflichtteilsansprüche der nichtgemeinsamen Kinder und deren Nachkommen nicht beeinträchtigen.[^254]
 
 ##### b. Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Gütertrennung
 
@@ -2386,7 +2405,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>1</sup> Bei Scheidung, Trennung, Ungültigerklärung der Ehe oder gerichtlicher Anordnung der Gütertrennung gelten Vereinbarungen über die Änderung der gesetzlichen Beteiligung am Vorschlag nur, wenn der Ehevertrag dies ausdrücklich vorsieht.
 
-<sup>2</sup> Dies gilt auch bei Auflösung des Güterstands durch Tod, wenn ein Scheidungsverfahren hängig ist, das den Verlust des Pflichtteilsanspruchs des überlebenden Ehegatten bewirkt.[^243]
+<sup>2</sup> Dies gilt auch bei Auflösung des Güterstands durch Tod, wenn ein Scheidungsverfahren hängig ist, das den Verlust des Pflichtteilsanspruchs des überlebenden Ehegatten bewirkt.[^255]
 
 ##### VI. Bezahlung der Beteiligungsforderung und des Mehrwertanteils
 
@@ -2418,7 +2437,7 @@ Bei der güterrechtlichen Auseinandersetzung sind die Vermögensgegenstände zu 
 
 <sup>2</sup> Das Klagerecht erlischt ein Jahr nachdem der Ehegatte oder seine Erben von der Verletzung ihrer Rechte Kenntnis erhalten haben, in jedem Fall aber zehn Jahre nach der Auflösung des Güterstandes.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen über die erbrechtliche Herabsetzungsklage sinngemäss.[^244]
+<sup>3</sup> Im Übrigen gelten die Bestimmungen über die erbrechtliche Herabsetzungsklage sinngemäss.[^256]
 
 #### Dritter Abschnitt: Die Gütergemeinschaft
 
@@ -2510,7 +2529,7 @@ Alle Vermögenswerte gelten als Gesamtgut, solange nicht bewiesen ist, dass sie 
 
 <sup>1</sup> Ohne Zustimmung des andern kann ein Ehegatte weder eine Erbschaft, die ins Gesamtgut fallen würde, ausschlagen noch eine überschuldete Erbschaft annehmen.
 
-<sup>2</sup> Kann der Ehegatte diese Zustimmung nicht einholen oder wird sie ihm ohne triftigen Grund verweigert, so kann er das Gericht anrufen.[^245]
+<sup>2</sup> Kann der Ehegatte diese Zustimmung nicht einholen oder wird sie ihm ohne triftigen Grund verweigert, so kann er das Gericht anrufen.[^257]
 
 ##### 5. Verantwortlichkeit und Verwaltungskosten
 
@@ -2607,7 +2626,7 @@ Massgebend für den Wert des bei Auflösung des Güterstandes vorhandenen Gesamt
 
 <sup>3</sup> Solche Vereinbarungen dürfen die Pflichtteilsansprüche der Nachkommen nicht beeinträchtigen.
 
-<sup>4</sup> Unter Vorbehalt einer abweichenden Anordnung im Ehevertrag gelten die Vereinbarungen über eine andere Teilung im Todesfall nicht, wenn ein Scheidungsverfahren hängig ist, das den Verlust des Pflichtteilsanspruchs des überlebenden Ehegatten bewirkt.[^246]
+<sup>4</sup> Unter Vorbehalt einer abweichenden Anordnung im Ehevertrag gelten die Vereinbarungen über eine andere Teilung im Todesfall nicht, wenn ein Scheidungsverfahren hängig ist, das den Verlust des Pflichtteilsanspruchs des überlebenden Ehegatten bewirkt.[^258]
 
 ##### 2. In den übrigen Fällen
 
@@ -2689,33 +2708,33 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 ## Zweite Abteilung: Die Verwandtschaft
 
-### Siebenter Titel: Die Entstehung des Kindesverhältnisses[^247]
+### Siebenter Titel: Die Entstehung des Kindesverhältnisses[^259]
 
-#### Erster Abschnitt: Allgemeine Bestimmungen[^248]
+#### Erster Abschnitt: Allgemeine Bestimmungen[^260]
 
 ##### A. Entstehung des Kindesverhältnisses im Allgemeinen
 
-###### Art. 252[^249]
+###### Art. 252[^261]
 
 <sup>1</sup> Das Kindesverhältnis entsteht zwischen dem Kind und der Mutter mit der Geburt.
 
-<sup>2</sup> Zwischen dem Kind und dem anderen Elternteil wird es kraft der Ehe der Mutter begründet oder, soweit gesetzlich vorgesehen, durch Anerkennung oder durch das Gericht festgestellt.[^250]
+<sup>2</sup> Zwischen dem Kind und dem anderen Elternteil wird es kraft der Ehe der Mutter begründet oder, soweit gesetzlich vorgesehen, durch Anerkennung oder durch das Gericht festgestellt.[^262]
 
 <sup>3</sup> Ausserdem entsteht das Kindesverhältnis durch Adoption.
 
 ##### B. …
 
-###### Art. 253[^251]
+###### Art. 253[^263]
 
-###### Art. 254[^252]
+###### Art. 254[^264]
 
-#### Zweiter Abschnitt: Die Elternschaft des Ehemannes oder der Ehefrau[^253]
+#### Zweiter Abschnitt: Die Elternschaft des Ehemannes oder der Ehefrau[^265]
 
 ##### A. Vermutung
 
-##### I. Elternschaft des Ehemannes[^254]
+##### I. Elternschaft des Ehemannes[^266]
 
-###### Art. 255[^255]
+###### Art. 255[^267]
 
 <sup>1</sup> Ist ein Kind während der Ehe geboren, so gilt der Ehemann als Vater.
 
@@ -2725,42 +2744,42 @@ Steht ein Vermögenswert im Miteigentum und weist ein Ehegatte ein überwiegende
 
 ##### II. Elternschaft der Ehefrau
 
-###### Art. 255a[^256]
+###### Art. 255a[^268]
 
-<sup>1</sup> Ist die Mutter zum Zeitpunkt der Geburt mit einer Frau verheiratet und wurde das Kind nach den Bestimmungen des Fortpflanzungsmedizingesetzes vom 18. Dezember 1998[^257] durch eine Samenspende gezeugt, so gilt die Ehefrau der Mutter als der andere Elternteil.
+<sup>1</sup> Ist die Mutter zum Zeitpunkt der Geburt mit einer Frau verheiratet und wurde das Kind nach den Bestimmungen des Fortpflanzungsmedizingesetzes vom 18. Dezember 1998[^269] durch eine Samenspende gezeugt, so gilt die Ehefrau der Mutter als der andere Elternteil.
 
 <sup>2</sup> Stirbt die Ehefrau der Mutter oder wird sie für verschollen erklärt, so gilt sie als Elternteil, wenn die Insemination vor ihrem Tod oder dem Zeitpunkt der Todesgefahr oder der letzten Nachricht stattgefunden hat.
 
 ##### B. Anfechtung der Elternschaft des Ehemannes
 
-##### I. Klagerecht[^258]
+##### I. Klagerecht[^270]
 
-###### Art. 256[^259]
+###### Art. 256[^271]
 
 <sup>1</sup>
 
 Die Vermutung der Vaterschaft kann beim Gericht angefochten werden:
 
 - 1. vom Ehemann;
-- 2.[^260] vom Kind, wenn während seiner Minderjährigkeit der gemeinsame Haushalt der Ehegatten aufgehört hat.
+- 2.[^272] vom Kind, wenn während seiner Minderjährigkeit der gemeinsame Haushalt der Ehegatten aufgehört hat.
 
 <sup>2</sup> Die Klage des Ehemannes richtet sich gegen das Kind und die Mutter, die Klage des Kindes gegen den Ehemann und die Mutter.
 
-<sup>3</sup> Der Ehemann hat keine Klage, wenn er der Zeugung durch einen Dritten zugestimmt hat. Für das Anfechtungsrecht des Kindes bleibt das Fortpflanzungsmedizingesetz vom 18. Dezember 1998[^261] vorbehalten.[^262]
+<sup>3</sup> Der Ehemann hat keine Klage, wenn er der Zeugung durch einen Dritten zugestimmt hat. Für das Anfechtungsrecht des Kindes bleibt das Fortpflanzungsmedizingesetz vom 18. Dezember 1998[^273] vorbehalten.[^274]
 
 ##### II. Klagegrund
 
 ##### 1. Bei Zeugung während der Ehe
 
-###### Art. 256a[^263]
+###### Art. 256a[^275]
 
 <sup>1</sup> Ist ein Kind während der Ehe gezeugt worden, so hat der Kläger nachzuweisen, dass der Ehemann nicht der Vater ist.
 
-<sup>2</sup> Ist das Kind frühestens 180 Tage nach Abschluss und spätestens 300 Tage nach Auflösung der Ehe durch Tod geboren, so wird vermutet, dass es während der Ehe gezeugt worden ist.[^264]
+<sup>2</sup> Ist das Kind frühestens 180 Tage nach Abschluss und spätestens 300 Tage nach Auflösung der Ehe durch Tod geboren, so wird vermutet, dass es während der Ehe gezeugt worden ist.[^276]
 
 ##### 2. Bei Zeugung vor der Ehe oder während Aufhebung des Haushaltes
 
-###### Art. 256b[^265]
+###### Art. 256b[^277]
 
 <sup>1</sup> Ist ein Kind vor Abschluss der Ehe oder zu einer Zeit gezeugt worden, da der gemeinsame Haushalt aufgehoben war, so ist die Anfechtung nicht weiter zu begründen.
 
@@ -2768,25 +2787,25 @@ Die Vermutung der Vaterschaft kann beim Gericht angefochten werden:
 
 ##### III. Klagefrist
 
-###### Art. 256c[^266]
+###### Art. 256c[^278]
 
 <sup>1</sup> Der Ehemann hat die Klage binnen Jahresfrist einzureichen, seitdem er die Geburt und die Tatsache erfahren hat, dass er nicht der Vater ist oder dass ein Dritter der Mutter um die Zeit der Empfängnis beigewohnt hat, in jedem Fall aber vor Ablauf von fünf Jahren seit der Geburt.
 
-<sup>2</sup> Die Klage des Kindes ist spätestens ein Jahr nach Erreichen der Volljährigkeit zu erheben.[^267]
+<sup>2</sup> Die Klage des Kindes ist spätestens ein Jahr nach Erreichen der Volljährigkeit zu erheben.[^279]
 
 <sup>3</sup> Nach Ablauf der Frist wird eine Anfechtung zugelassen, wenn die Verspätung mit wichtigen Gründen entschuldigt wird.
 
 ##### C. Zusammentreffen zweier Vermutungen
 
-###### Art. 257[^268]
+###### Art. 257[^280]
 
-<sup>1</sup> Ist ein Kind vor Ablauf von 300 Tagen seit der Auflösung der Ehe durch Tod geboren und hat die Mutter inzwischen eine neue Ehe geschlossen, so gilt der zweite Ehemann als Vater.[^269]
+<sup>1</sup> Ist ein Kind vor Ablauf von 300 Tagen seit der Auflösung der Ehe durch Tod geboren und hat die Mutter inzwischen eine neue Ehe geschlossen, so gilt der zweite Ehemann als Vater.[^281]
 
 <sup>2</sup> Wird diese Vermutung beseitigt, so gilt der erste Ehemann als Vater.
 
 ##### D. Klage der Eltern
 
-###### Art. 258[^270]
+###### Art. 258[^282]
 
 <sup>1</sup> Ist der Ehemann vor Ablauf der Klagefrist gestorben oder urteilsunfähig geworden, so kann die Anfechtungsklage von seinem Vater oder seiner Mutter erhoben werden.
 
@@ -2796,7 +2815,7 @@ Die Vermutung der Vaterschaft kann beim Gericht angefochten werden:
 
 ##### E. Heirat der Eltern
 
-###### Art. 259[^271]
+###### Art. 259[^283]
 
 <sup>1</sup> Heiraten die Eltern einander, so finden auf das vorher geborene Kind die Bestimmungen über das während der Ehe geborene entsprechende Anwendung, sobald die Vaterschaft des Ehemannes durch Anerkennung oder Urteil festgestellt ist.
 
@@ -2805,23 +2824,23 @@ Die Vermutung der Vaterschaft kann beim Gericht angefochten werden:
 Die Anerkennung kann angefochten werden:
 
 - 1. von der Mutter;
-- 2.[^272] vom Kind, oder nach seinem Tode von den Nachkommen, wenn während seiner Minderjährigkeit der gemeinsame Haushalt der Ehegatten aufgehört hat oder die Anerkennung erst nach Vollendung seines zwölften Altersjahres ausgesprochen worden ist;
+- 2.[^284] vom Kind, oder nach seinem Tode von den Nachkommen, wenn während seiner Minderjährigkeit der gemeinsame Haushalt der Ehegatten aufgehört hat oder die Anerkennung erst nach Vollendung seines zwölften Altersjahres ausgesprochen worden ist;
 - 3. von der Heimat- oder Wohnsitzgemeinde des Ehemannes;
 - 4. vom Ehemann.
 
 <sup>3</sup> Die Vorschriften über die Anfechtung der Anerkennung finden entsprechende Anwendung.
 
-#### Dritter Abschnitt: Anerkennung und Vaterschaftsurteil[^273]
+#### Dritter Abschnitt: Anerkennung und Vaterschaftsurteil[^285]
 
 ##### A. Anerkennung
 
 ##### I. Zulässigkeit und Form
 
-###### Art. 260[^274]
+###### Art. 260[^286]
 
 <sup>1</sup> Besteht das Kindesverhältnis nur zur Mutter, so kann der Vater das Kind anerkennen.
 
-<sup>2</sup> Ist der Anerkennende minderjährig, steht er unter umfassender Beistandschaft oder hat die Erwachsenenschutzbehörde eine entsprechende Anordnung getroffen, so ist die Zustimmung seines gesetzlichen Vertreters notwendig.[^275]
+<sup>2</sup> Ist der Anerkennende minderjährig, steht er unter umfassender Beistandschaft oder hat die Erwachsenenschutzbehörde eine entsprechende Anordnung getroffen, so ist die Zustimmung seines gesetzlichen Vertreters notwendig.[^287]
 
 <sup>3</sup> Die Anerkennung erfolgt durch Erklärung vor dem Zivilstandsbeamten oder durch letztwillige Verfügung oder, wenn eine Klage auf Feststellung der Vaterschaft hängig ist, vor dem Gericht.
 
@@ -2829,7 +2848,7 @@ Die Anerkennung kann angefochten werden:
 
 ##### 1. Klagerecht
 
-###### Art. 260a[^276]
+###### Art. 260a[^288]
 
 <sup>1</sup> Die Anerkennung kann von jedermann, der ein Interesse hat, beim Gericht angefochten werden, namentlich von der Mutter, vom Kind und nach seinem Tode von den Nachkommen sowie von der Heimat- oder Wohnsitzgemeinde des Anerkennenden.
 
@@ -2839,7 +2858,7 @@ Die Anerkennung kann angefochten werden:
 
 ##### 2. Klagegrund
 
-###### Art. 260b[^277]
+###### Art. 260b[^289]
 
 <sup>1</sup> Der Kläger hat zu beweisen, dass der Anerkennende nicht der Vater des Kindes ist.
 
@@ -2847,11 +2866,11 @@ Die Anerkennung kann angefochten werden:
 
 ##### 3. Klagefrist
 
-###### Art. 260c[^278]
+###### Art. 260c[^290]
 
 <sup>1</sup> Die Klage ist binnen Jahresfrist einzureichen, seitdem der Kläger von der Anerkennung und von der Tatsache Kenntnis erhielt, dass der Anerkennende nicht der Vater ist oder dass ein Dritter der Mutter um die Zeit der Empfängnis beigewohnt hat, oder seitdem er den Irrtum entdeckte oder seitdem die Drohung wegfiel, in jedem Fall aber vor Ablauf von fünf Jahren seit der Anerkennung.
 
-<sup>2</sup> Die Klage des Kindes kann in jedem Fall bis zum Ablauf eines Jahres nach Erreichen der Volljährigkeit erhoben werden.[^279]
+<sup>2</sup> Die Klage des Kindes kann in jedem Fall bis zum Ablauf eines Jahres nach Erreichen der Volljährigkeit erhoben werden.[^291]
 
 <sup>3</sup> Nach Ablauf der Frist wird eine Anfechtung zugelassen, wenn die Verspätung mit wichtigen Gründen entschuldigt wird.
 
@@ -2859,7 +2878,7 @@ Die Anerkennung kann angefochten werden:
 
 ##### I. Klagerecht
 
-###### Art. 261[^280]
+###### Art. 261[^292]
 
 <sup>1</sup> Sowohl die Mutter als das Kind können auf Feststellung des Kindesverhältnisses zwischen dem Kind und dem Vater klagen.
 
@@ -2869,7 +2888,7 @@ Die Anerkennung kann angefochten werden:
 
 ##### II. Vermutung
 
-###### Art. 262[^281]
+###### Art. 262[^293]
 
 <sup>1</sup> Hat der Beklagte in der Zeit vom 300. bis zum 180. Tag vor der Geburt des Kindes der Mutter beigewohnt, so wird seine Vaterschaft vermutet.
 
@@ -2879,26 +2898,26 @@ Die Anerkennung kann angefochten werden:
 
 ##### III. Klagefrist
 
-###### Art. 263[^282]
+###### Art. 263[^294]
 
 <sup>1</sup>
 
 Die Klage kann vor oder nach der Niederkunft angebracht werden, ist aber einzureichen:
 
 - 1. von der Mutter vor Ablauf eines Jahres seit der Geburt;
-- 2.[^283] vom Kind vor Ablauf eines Jahres nach Erreichen der Volljährigkeit.
+- 2.[^295] vom Kind vor Ablauf eines Jahres nach Erreichen der Volljährigkeit.
 
 <sup>2</sup> Besteht schon ein Kindesverhältnis zu einem andern Mann, so kann die Klage in jedem Fall innerhalb eines Jahres seit dem Tag, da es beseitigt ist, angebracht werden.
 
 <sup>3</sup> Nach Ablauf der Frist wird eine Klage zugelassen, wenn die Verspätung mit wichtigen Gründen entschuldigt wird.
 
-#### Vierter Abschnitt[^284]: Die Adoption
+#### Vierter Abschnitt[^296]: Die Adoption
 
 ##### A. Adoption Minderjähriger
 
 ##### I. Allgemeine Voraussetzungen
 
-###### Art. 264[^285]
+###### Art. 264[^297]
 
 <sup>1</sup> Ein minderjähriges Kind darf adoptiert werden, wenn die adoptionswilligen Personen während mindestens eines Jahres für Pflege und Erziehung des Kindes gesorgt haben und nach den gesamten Umständen zu erwarten ist, die Begründung eines Kindesverhältnisses diene seinem Wohl, ohne andere Kinder dieser Personen in unbilliger Weise zurückzusetzen.
 
@@ -2906,7 +2925,7 @@ Die Klage kann vor oder nach der Niederkunft angebracht werden, ist aber einzure
 
 ##### II. Gemeinschaftliche Adoption
 
-###### Art. 264a[^286]
+###### Art. 264a[^298]
 
 <sup>1</sup> Ehegatten dürfen ein Kind gemeinschaftlich adoptieren, wenn sie seit mindestens drei Jahren einen gemeinsamen Haushalt führen und beide mindestens 28 Jahre alt sind.
 
@@ -2914,7 +2933,7 @@ Die Klage kann vor oder nach der Niederkunft angebracht werden, ist aber einzure
 
 ##### III. Einzeladoption
 
-###### Art. 264b[^287]
+###### Art. 264b[^299]
 
 <sup>1</sup> Eine Person, die nicht verheiratet ist und nicht in eingetragener Partnerschaft lebt, darf ein Kind allein adoptieren, wenn sie mindestens 28 Jahre alt ist.
 
@@ -2926,7 +2945,7 @@ Die Klage kann vor oder nach der Niederkunft angebracht werden, ist aber einzure
 
 ##### IV. Stiefkindadoption
 
-###### Art. 264c[^288]
+###### Art. 264c[^300]
 
 <sup>1</sup>
 
@@ -2942,7 +2961,7 @@ Eine Person darf das Kind adoptieren, mit dessen Mutter oder Vater sie:
 
 ##### V. Altersunterschied
 
-###### Art. 264d[^289]
+###### Art. 264d[^301]
 
 <sup>1</sup> Der Altersunterschied zwischen dem Kind und den adoptionswilligen Personen darf nicht weniger als 16 Jahre und nicht mehr als 45 Jahre betragen.
 
@@ -2950,27 +2969,27 @@ Eine Person darf das Kind adoptieren, mit dessen Mutter oder Vater sie:
 
 ##### VI. Zustimmung des Kindes und der Kindesschutzbehörde
 
-###### Art. 265[^290]
+###### Art. 265[^302]
 
 <sup>1</sup> Ist das Kind urteilsfähig, so bedarf die Adoption seiner Zustimmung.
 
 <sup>2</sup> Ist es bevormundet oder verbeiständet, so kann, auch wenn es urteilsfähig ist, die Adoption nur mit Zustimmung der Kindesschutzbehörde erfolgen.
 
-##### VII. Zustimmung der Eltern[^291]
+##### VII. Zustimmung der Eltern[^303]
 
 ##### 1. Form
 
-###### Art. 265a[^292]
+###### Art. 265a[^304]
 
 <sup>1</sup> Die Adoption bedarf der Zustimmung des Vaters und der Mutter des Kindes.
 
 <sup>2</sup> Die Zustimmung ist bei der Kindesschutzbehörde am Wohnsitz oder Aufenthaltsort der Eltern oder des Kindes mündlich oder schriftlich zu erklären und im Protokoll vorzumerken.
 
-<sup>3</sup> Sie ist gültig, selbst wenn die adoptionswilligen Personen nicht genannt oder noch nicht bestimmt sind.[^293]
+<sup>3</sup> Sie ist gültig, selbst wenn die adoptionswilligen Personen nicht genannt oder noch nicht bestimmt sind.[^305]
 
 ##### 2. Zeitpunkt
 
-###### Art. 265b[^294]
+###### Art. 265b[^306]
 
 <sup>1</sup> Die Zustimmung darf nicht vor Ablauf von sechs Wochen seit der Geburt des Kindes erteilt werden.
 
@@ -2982,23 +3001,23 @@ Eine Person darf das Kind adoptieren, mit dessen Mutter oder Vater sie:
 
 ##### a. Voraussetzungen
 
-###### Art. 265c[^295]
+###### Art. 265c[^307]
 
 Von der Zustimmung eines Elternteils kann abgesehen werden, wenn er unbekannt, mit unbekanntem Aufenthalt länger abwesend oder dauernd urteilsunfähig ist.
 
 ##### b. Entscheid
 
-###### Art. 265d[^296]
+###### Art. 265d[^308]
 
-<sup>1</sup> Wird das Kind adoptionswilligen Personen zum Zweck der späteren Adoption anvertraut und fehlt die Zustimmung eines Elternteils, so entscheidet die Kindesschutzbehörde am Wohnsitz des Kindes auf Gesuch der mit der Vormundschaft oder Beistandschaft betrauten Person, einer Vermittlungsstelle oder der adoptionswilligen Personen und in der Regel vorgängig, ob von dieser Zustimmung abgesehen werden kann.[^297]
+<sup>1</sup> Wird das Kind adoptionswilligen Personen zum Zweck der späteren Adoption anvertraut und fehlt die Zustimmung eines Elternteils, so entscheidet die Kindesschutzbehörde am Wohnsitz des Kindes auf Gesuch der mit der Vormundschaft oder Beistandschaft betrauten Person, einer Vermittlungsstelle oder der adoptionswilligen Personen und in der Regel vorgängig, ob von dieser Zustimmung abgesehen werden kann.[^309]
 
 <sup>2</sup> In den andern Fällen ist hierüber anlässlich der Adoption zu entscheiden.
 
-<sup>3</sup> …[^298]
+<sup>3</sup> …[^310]
 
 ##### B. Adoption einer volljährigen Person
 
-###### Art. 266[^299]
+###### Art. 266[^311]
 
 <sup>1</sup>
 
@@ -3014,7 +3033,7 @@ Eine volljährige Person darf adoptiert werden, wenn:
 
 ##### I. Im Allgemeinen
 
-###### Art. 267[^300]
+###### Art. 267[^312]
 
 <sup>1</sup> Das Adoptivkind erhält die Rechtsstellung eines Kindes der adoptierenden Personen.
 
@@ -3030,7 +3049,7 @@ Das Kindesverhältnis erlischt nicht zum Elternteil, der mit der adoptierenden P
 
 ##### II. Name
 
-###### Art. 267a[^301]
+###### Art. 267a[^313]
 
 <sup>1</sup> Bei der gemeinschaftlichen Adoption und bei der Einzeladoption kann dem minderjährigen Kind ein neuer Vorname gegeben werden, wenn achtenswerte Gründe vorliegen. Vorher wird das Kind durch die zuständige Behörde oder eine beauftragte Drittperson in geeigneter Weise persönlich angehört, sofern sein Alter oder andere wichtige Gründe nicht dagegen sprechen. Ist das Kind mindestens zwölf Jahre alt, so bedarf die Änderung seiner Zustimmung.
 
@@ -3042,7 +3061,7 @@ Das Kindesverhältnis erlischt nicht zum Elternteil, der mit der adoptierenden P
 
 ##### III. Bürgerrecht
 
-###### Art. 267b[^302]
+###### Art. 267b[^314]
 
 Das Bürgerrecht des minderjährigen Kindes bestimmt sich nach den Bestimmungen über die Wirkungen des Kindesverhältnisses.
 
@@ -3050,31 +3069,31 @@ Das Bürgerrecht des minderjährigen Kindes bestimmt sich nach den Bestimmungen 
 
 ##### I. Im Allgemeinen
 
-###### Art. 268[^303]
+###### Art. 268[^315]
 
 <sup>1</sup> Die Adoption wird von der zuständigen kantonalen Behörde am Wohnsitz der Adoptiveltern ausgesprochen.
 
-<sup>2</sup> Die Adoptionsvoraussetzungen müssen bereits bei der Einreichung des Gesuchs erfüllt sein.[^304]
+<sup>2</sup> Die Adoptionsvoraussetzungen müssen bereits bei der Einreichung des Gesuchs erfüllt sein.[^316]
 
-<sup>3</sup> Ist das Gesuch eingereicht, so hindert Tod oder Eintritt der Urteilsunfähigkeit der adoptierenden Person die Adoption nicht, sofern die anderen Voraussetzungen weiterhin erfüllt sind.[^305]
+<sup>3</sup> Ist das Gesuch eingereicht, so hindert Tod oder Eintritt der Urteilsunfähigkeit der adoptierenden Person die Adoption nicht, sofern die anderen Voraussetzungen weiterhin erfüllt sind.[^317]
 
-<sup>4</sup> Wird das Kind nach Einreichung des Gesuchs volljährig, so bleiben die Bestimmungen über die Adoption Minderjähriger anwendbar, wenn deren Voraussetzungen vorher erfüllt waren.[^306]
+<sup>4</sup> Wird das Kind nach Einreichung des Gesuchs volljährig, so bleiben die Bestimmungen über die Adoption Minderjähriger anwendbar, wenn deren Voraussetzungen vorher erfüllt waren.[^318]
 
-<sup>5</sup> Der Adoptionsentscheid enthält alle für die Eintragung in das Personenstandsregister erforderlichen Angaben betreffend den Vornamen, den Namen und das Bürgerrecht der adoptierten Person.[^307]
+<sup>5</sup> Der Adoptionsentscheid enthält alle für die Eintragung in das Personenstandsregister erforderlichen Angaben betreffend den Vornamen, den Namen und das Bürgerrecht der adoptierten Person.[^319]
 
 ##### II. Untersuchung
 
-###### Art. 268a[^308]
+###### Art. 268a[^320]
 
 <sup>1</sup> Die Adoption darf erst nach umfassender Untersuchung aller wesentlichen Umstände, nötigenfalls unter Beizug von Sachverständigen, ausgesprochen werden.
 
-<sup>2</sup> Namentlich sind die Persönlichkeit und die Gesundheit der adoptionswilligen Personen und des Kindes, ihre gegenseitige Beziehung, die erzieherische Eignung, die wirtschaftliche Lage, die Beweggründe und die Familienverhältnisse der adoptionswilligen Personen sowie die Entwicklung des Pflegeverhältnisses abzuklären.[^309]
+<sup>2</sup> Namentlich sind die Persönlichkeit und die Gesundheit der adoptionswilligen Personen und des Kindes, ihre gegenseitige Beziehung, die erzieherische Eignung, die wirtschaftliche Lage, die Beweggründe und die Familienverhältnisse der adoptionswilligen Personen sowie die Entwicklung des Pflegeverhältnisses abzuklären.[^321]
 
-<sup>3</sup> …[^310]
+<sup>3</sup> …[^322]
 
 ##### III. Anhörung des Kindes
 
-###### Art. 268a<sup>bis</sup> [^311]
+###### Art. 268a<sup>bis</sup> [^323]
 
 <sup>1</sup> Das Kind wird durch die für das Adoptionsverfahren zuständige kantonale Behörde oder durch eine beauftragte Drittperson in geeigneter Weise persönlich angehört, sofern sein Alter oder andere wichtige Gründe nicht dagegen sprechen.
 
@@ -3084,7 +3103,7 @@ Das Bürgerrecht des minderjährigen Kindes bestimmt sich nach den Bestimmungen 
 
 ##### IV. Vertretung des Kindes
 
-###### Art. 268a<sup>ter</sup>[^312]
+###### Art. 268a<sup>ter</sup> [^324]
 
 <sup>1</sup> Die für das Adoptionsverfahren zuständige kantonale Behörde ordnet wenn nötig die Vertretung des Kindes an und bezeichnet als Vertretung eine in fürsorgerischen und rechtlichen Fragen erfahrene Person.
 
@@ -3094,7 +3113,7 @@ Das Bürgerrecht des minderjährigen Kindes bestimmt sich nach den Bestimmungen 
 
 ##### V. Würdigung der Einstellung von Angehörigen
 
-###### Art. 268a<sup>quater</sup>[^313]
+###### Art. 268a<sup>quater</sup> [^325]
 
 <sup>1</sup> Haben die adoptionswilligen Personen Nachkommen, so ist deren Einstellung zur Adoption zu würdigen.
 
@@ -3110,7 +3129,7 @@ Vor der Adoption einer volljährigen Person zusätzlich zu würdigen ist die Ein
 
 ##### D<sup>bis.</sup> Adoptionsgeheimnis
 
-###### Art. 268b[^314]
+###### Art. 268b[^326]
 
 <sup>1</sup> Das Adoptivkind und die Adoptiveltern haben Anspruch auf Wahrung des Adoptionsgeheimnisses.
 
@@ -3120,7 +3139,7 @@ Vor der Adoption einer volljährigen Person zusätzlich zu würdigen ist die Ein
 
 ##### D<sup>ter.</sup> Auskunft über die Adoption und die leiblichen Eltern und deren Nachkommen
 
-###### Art. 268c[^315]
+###### Art. 268c[^327]
 
 <sup>1</sup> Die Adoptiveltern haben das Kind entsprechend seinem Alter und seiner Reife über die Tatsache seiner Adoption in Kenntnis zu setzen.
 
@@ -3130,7 +3149,7 @@ Vor der Adoption einer volljährigen Person zusätzlich zu würdigen ist die Ein
 
 ##### D<sup>quater</sup>. Kantonale Auskunftsstelle und Suchdienste
 
-###### Art. 268d[^316]
+###### Art. 268d[^328]
 
 <sup>1</sup> Auskunft über die leiblichen Eltern, über deren direkte Nachkommen sowie über das Kind erteilt die für das Adoptionsverfahren zuständige kantonale Behörde.
 
@@ -3142,7 +3161,7 @@ Vor der Adoption einer volljährigen Person zusätzlich zu würdigen ist die Ein
 
 ##### D<sup>quinquies</sup>. Persönlicher Verkehr mit den leiblichen Eltern
 
-###### Art. 268e[^317]
+###### Art. 268e[^329]
 
 <sup>1</sup> Die Adoptiveltern und die leiblichen Eltern können vereinbaren, dass den leiblichen Eltern ein Anspruch auf angemessenen persönlichen Verkehr mit dem minderjährigen Kind eingeräumt wird. Diese Vereinbarung sowie ihre Änderung sind der Kindesschutzbehörde am Wohnsitz des Kindes zur Genehmigung zu unterbreiten. Die Kindesschutzbehörde oder eine beauftragte Drittperson hört das Kind vor dem Entscheid in geeigneter Weise persönlich an, sofern dessen Alter oder andere wichtige Gründe nicht dagegen sprechen. Ist das Kind urteilsfähig, so bedarf die Vereinbarung seiner Zustimmung.
 
@@ -3156,7 +3175,7 @@ Vor der Adoption einer volljährigen Person zusätzlich zu würdigen ist die Ein
 
 ##### 1. Fehlen der Zustimmung
 
-###### Art. 269[^318]
+###### Art. 269[^330]
 
 <sup>1</sup> Ist eine Zustimmung ohne gesetzlichen Grund nicht eingeholt worden, so können die Zustimmungsberechtigten die Adoption beim Gericht anfechten, sofern dadurch das Wohl des Kindes nicht ernstlich beeinträchtigt wird.
 
@@ -3164,7 +3183,7 @@ Vor der Adoption einer volljährigen Person zusätzlich zu würdigen ist die Ein
 
 ##### 2. Andere Mängel
 
-###### Art. 269a[^319]
+###### Art. 269a[^331]
 
 <sup>1</sup> Leidet die Adoption an anderen schwerwiegenden Mängeln, so kann jedermann, der ein Interesse hat, namentlich auch die Heimat- oder Wohnsitzgemeinde, sie anfechten.
 
@@ -3172,31 +3191,31 @@ Vor der Adoption einer volljährigen Person zusätzlich zu würdigen ist die Ein
 
 ##### II. Klagefrist
 
-###### Art. 269b[^320]
+###### Art. 269b[^332]
 
 Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in jedem Falle binnen zwei Jahren seit der Adoption zu erheben.
 
 ##### F. Adoptivkindervermittlung
 
-###### Art. 269c[^321]
+###### Art. 269c[^333]
 
 <sup>1</sup> Der Bund übt die Aufsicht über die Vermittlung von Kindern zur Adoption aus.
 
-<sup>2</sup> Wer diese Vermittlung berufsmässig oder im Zusammenhang mit seinem Beruf betreibt, bedarf einer Bewilligung; die Vermittlung durch die Kindesschutzbehörde bleibt vorbehalten.[^322]
+<sup>2</sup> Wer diese Vermittlung berufsmässig oder im Zusammenhang mit seinem Beruf betreibt, bedarf einer Bewilligung; die Vermittlung durch die Kindesschutzbehörde bleibt vorbehalten.[^334]
 
 <sup>3</sup> Der Bundesrat erlässt die Ausführungsbestimmungen und regelt die Mitwirkung der für die Aufnahme von Kindern zum Zweck späterer Adoption zuständigen kantonalen Behörde bei der Abklärung der Bewilligungsvoraussetzungen und bei der Aufsicht.
 
-<sup>4</sup> …[^323]
+<sup>4</sup> …[^335]
 
-### Achter Titel: Die Wirkungen des Kindesverhältnisses[^324]
+### Achter Titel: Die Wirkungen des Kindesverhältnisses[^336]
 
-#### Erster Abschnitt: Die Gemeinschaft der Eltern und Kinder[^325]
+#### Erster Abschnitt: Die Gemeinschaft der Eltern und Kinder[^337]
 
 ##### A. Name
 
 ##### I. Kind verheirateter Eltern
 
-###### Art. 270[^326]
+###### Art. 270[^338]
 
 <sup>1</sup> Sind die Eltern miteinander verheiratet und tragen sie verschiedene Namen, so erhält das Kind denjenigen ihrer Ledignamen, den sie bei der Eheschliessung zum Namen ihrer gemeinsamen Kinder bestimmt haben.
 
@@ -3206,7 +3225,7 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 ##### II. Kind unverheirateter Eltern
 
-###### Art. 270a[^327]
+###### Art. 270a[^339]
 
 <sup>1</sup> Steht die elterliche Sorge einem Elternteil zu, so erhält das Kind dessen Ledignamen. Steht die elterliche Sorge den Eltern gemeinsam zu, so bestimmen sie, welchen ihrer Ledignamen ihre Kinder tragen sollen.
 
@@ -3218,13 +3237,13 @@ Die Klage ist binnen sechs Monaten seit Entdeckung des Anfechtungsgrundes und in
 
 ##### III. Zustimmung des Kindes
 
-###### Art. 270b[^328]
+###### Art. 270b[^340]
 
 Hat das Kind das zwölfte Altersjahr vollendet, so kann sein Name nur geändert werden, wenn es zustimmt.
 
 ##### B. Bürgerrecht
 
-###### Art. 271[^329]
+###### Art. 271[^341]
 
 <sup>1</sup> Das Kind erhält das Kantons- und Gemeindebürgerrecht des Elternteils, dessen Namen es trägt.
 
@@ -3232,7 +3251,7 @@ Hat das Kind das zwölfte Altersjahr vollendet, so kann sein Name nur geändert 
 
 ##### C. Beistand und Gemeinschaft
 
-###### Art. 272[^330]
+###### Art. 272[^342]
 
 Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schuldig, die das Wohl der Gemeinschaft erfordert.
 
@@ -3242,9 +3261,9 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### 1. Grundsatz
 
-###### Art. 273[^331]
+###### Art. 273[^343]
 
-<sup>1</sup> Eltern, denen die elterliche Sorge oder Obhut nicht zusteht, und das minderjährige Kind haben gegenseitig Anspruch auf angemessenen persönlichen Verkehr.[^332]
+<sup>1</sup> Eltern, denen die elterliche Sorge oder Obhut nicht zusteht, und das minderjährige Kind haben gegenseitig Anspruch auf angemessenen persönlichen Verkehr.[^344]
 
 <sup>2</sup> Die Kindesschutzbehörde kann Eltern, Pflegeeltern oder das Kind ermahnen und ihnen Weisungen erteilen, wenn sich die Ausübung oder Nichtausübung des persönlichen Verkehrs für das Kind nachteilig auswirkt oder wenn eine Ermahnung oder eine Weisung aus anderen Gründen geboten ist.
 
@@ -3252,9 +3271,9 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### 2. Schranken
 
-###### Art. 274[^333]
+###### Art. 274[^345]
 
-<sup>1</sup> Der Vater und die Mutter haben alles zu unterlassen, was das Verhältnis des Kindes zum anderen Elternteil beeinträchtigt oder die Aufgabe der erziehenden Person erschwert.[^334]
+<sup>1</sup> Der Vater und die Mutter haben alles zu unterlassen, was das Verhältnis des Kindes zum anderen Elternteil beeinträchtigt oder die Aufgabe der erziehenden Person erschwert.[^346]
 
 <sup>2</sup> Wird das Wohl des Kindes durch den persönlichen Verkehr gefährdet, üben die Eltern ihn pflichtwidrig aus, haben sie sich nicht ernsthaft um das Kind gekümmert oder liegen andere wichtige Gründe vor, so kann ihnen das Recht auf persönlichen Verkehr verweigert oder entzogen werden.
 
@@ -3262,7 +3281,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### II. Dritte
 
-###### Art. 274a[^335]
+###### Art. 274a[^347]
 
 <sup>1</sup> Liegen ausserordentliche Umstände vor, so kann der Anspruch auf persönlichen Verkehr auch andern Personen, insbesondere Verwandten, eingeräumt werden, sofern dies dem Wohle des Kindes dient.
 
@@ -3270,17 +3289,17 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### III. Zuständigkeit
 
-###### Art. 275[^336]
+###### Art. 275[^348]
 
 <sup>1</sup> Für Anordnungen über den persönlichen Verkehr ist die Kindesschutzbehörde am Wohnsitz des Kindes zuständig und, sofern sie Kindesschutzmassnahmen getroffen hat oder trifft, diejenige an seinem Aufenthaltsort.
 
-<sup>2</sup> Regelt das Gericht nach den Bestimmungen über die Ehescheidung und den Schutz der ehelichen Gemeinschaft die elterliche Sorge, die Obhut oder den Unterhaltsbeitrag, so regelt es auch den persönlichen Verkehr.[^337]
+<sup>2</sup> Regelt das Gericht nach den Bestimmungen über die Ehescheidung und den Schutz der ehelichen Gemeinschaft die elterliche Sorge, die Obhut oder den Unterhaltsbeitrag, so regelt es auch den persönlichen Verkehr.[^349]
 
 <sup>3</sup> Bestehen noch keine Anordnungen über den Anspruch von Vater und Mutter, so kann der persönliche Verkehr nicht gegen den Willen der Person ausgeübt werden, welcher die elterliche Sorge oder Obhut zusteht.
 
 ##### E. Information und Auskunft
 
-###### Art. 275a[^338]
+###### Art. 275a[^350]
 
 <sup>1</sup> Eltern ohne elterliche Sorge sollen über besondere Ereignisse im Leben des Kindes benachrichtigt und vor Entscheidungen, die für die Entwicklung des Kindes wichtig sind, angehört werden.
 
@@ -3288,23 +3307,23 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 <sup>3</sup> Die Bestimmungen über die Schranken des persönlichen Verkehrs und die Zuständigkeit gelten sinngemäss.
 
-#### Zweiter Abschnitt: Die Unterhaltspflicht der Eltern[^339]
+#### Zweiter Abschnitt: Die Unterhaltspflicht der Eltern[^351]
 
 ##### A. Allgemeines
 
-##### I. Gegenstand und Umfang[^340]
+##### I. Gegenstand und Umfang[^352]
 
-###### Art. 276[^341]
+###### Art. 276[^353]
 
-<sup>1</sup> Der Unterhalt wird durch Pflege, Erziehung und Geldzahlung geleistet.[^342]
+<sup>1</sup> Der Unterhalt wird durch Pflege, Erziehung und Geldzahlung geleistet.[^354]
 
-<sup>2</sup> Die Eltern sorgen gemeinsam, ein jeder Elternteil nach seinen Kräften, für den gebührenden Unterhalt des Kindes und tragen insbesondere die Kosten von Betreuung, Erziehung, Ausbildung und Kindesschutzmassnahmen.[^343]
+<sup>2</sup> Die Eltern sorgen gemeinsam, ein jeder Elternteil nach seinen Kräften, für den gebührenden Unterhalt des Kindes und tragen insbesondere die Kosten von Betreuung, Erziehung, Ausbildung und Kindesschutzmassnahmen.[^355]
 
 <sup>3</sup> Die Eltern sind von der Unterhaltspflicht in dem Mass befreit, als dem Kinde zugemutet werden kann, den Unterhalt aus seinem Arbeitserwerb oder andern Mitteln zu bestreiten.
 
 ##### II. Vorrang der Unterhaltspflicht gegenüber einem minderjährigen Kind
 
-###### Art. 276a[^344]
+###### Art. 276a[^356]
 
 <sup>1</sup> Die Unterhaltspflicht gegenüber dem minderjährigen Kind geht den anderen familienrechtlichen Unterhaltspflichten vor.
 
@@ -3312,15 +3331,15 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### B. Dauer
 
-###### Art. 277[^345]
+###### Art. 277[^357]
 
-<sup>1</sup> Die Unterhaltspflicht der Eltern dauert bis zur Volljährigkeit des Kindes.[^346]
+<sup>1</sup> Die Unterhaltspflicht der Eltern dauert bis zur Volljährigkeit des Kindes.[^358]
 
-<sup>2</sup> Hat es dann noch keine angemessene Ausbildung, so haben die Eltern, soweit es ihnen nach den gesamten Umständen zugemutet werden darf, für seinen Unterhalt aufzukommen, bis eine entsprechende Ausbildung ordentlicherweise abgeschlossen werden kann.[^347]
+<sup>2</sup> Hat es dann noch keine angemessene Ausbildung, so haben die Eltern, soweit es ihnen nach den gesamten Umständen zugemutet werden darf, für seinen Unterhalt aufzukommen, bis eine entsprechende Ausbildung ordentlicherweise abgeschlossen werden kann.[^359]
 
 ##### C. Verheiratete <br>Eltern
 
-###### Art. 278[^348]
+###### Art. 278[^360]
 
 <sup>1</sup> Während der Ehe tragen die Eltern die Kosten des Unterhaltes nach den Bestimmungen des Eherechts.
 
@@ -3328,23 +3347,23 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### D. Klage
 
-##### I. Klagerecht<sup>[^349]</sup>
+##### I. Klagerecht<sup>[^361]</sup>
 
-###### Art. 279[^350]
+###### Art. 279[^362]
 
 <sup>1</sup> Das Kind kann gegen den Vater oder die Mutter oder gegen beide klagen auf Leistung des Unterhalts für die Zukunft und für ein Jahr vor Klageerhebung.
 
-<sup>2–3</sup> …[^351]
+<sup>2–3</sup> …[^363]
 
 ##### II. und III. …
 
-###### Art. 280–284[^352]
+###### Art. 280–284[^364]
 
 ##### IV. Bemessung des Unterhaltsbeitrages
 
 ##### 1. Beitrag der Eltern
 
-###### Art. 285[^353]
+###### Art. 285[^365]
 
 <sup>1</sup> Der Unterhaltsbeitrag soll den Bedürfnissen des Kindes sowie der Lebensstellung und Leistungsfähigkeit der Eltern entsprechen; dabei sind das Vermögen und die Einkünfte des Kindes zu berücksichtigen.
 
@@ -3354,7 +3373,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### 2. Andere für den Unterhalt des Kindes bestimmte Leistungen
 
-###### Art. 285a[^354]
+###### Art. 285a[^366]
 
 <sup>1</sup> Familienzulagen, die dem unterhaltspflichtigen Elternteil ausgerichtet werden, sind zusätzlich zum Unterhaltsbeitrag zu zahlen.
 
@@ -3364,19 +3383,19 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### V. Veränderung der Verhältnisse
 
-##### 1. Im Allgemeinen[^355]
+##### 1. Im Allgemeinen[^367]
 
-###### Art. 286[^356]
+###### Art. 286[^368]
 
 <sup>1</sup> Das Gericht kann anordnen, dass der Unterhaltsbeitrag sich bei bestimmten Veränderungen der Bedürfnisse des Kindes oder der Leistungsfähigkeit der Eltern oder der Lebenskosten ohne weiteres erhöht oder vermindert.
 
 <sup>2</sup> Bei erheblicher Veränderung der Verhältnisse setzt das Gericht den Unterhaltsbeitrag auf Antrag eines Elternteils oder des Kindes neu fest oder hebt ihn auf.
 
-<sup>3</sup> Bei nicht vorhergesehenen ausserordentlichen Bedürfnissen des Kindes kann das Gericht die Eltern zur Leistung eines besonderen Beitrags verpflichten.[^357]
+<sup>3</sup> Bei nicht vorhergesehenen ausserordentlichen Bedürfnissen des Kindes kann das Gericht die Eltern zur Leistung eines besonderen Beitrags verpflichten.[^369]
 
 ##### 2. Mankofälle
 
-###### Art. 286a[^358]
+###### Art. 286a[^370]
 
 <sup>1</sup> Wurde in einem genehmigten Unterhaltsvertrag oder in einem Entscheid festgestellt, dass kein Unterhaltsbeitrag festgelegt werden konnte, der den gebührenden Unterhalt des Kindes deckt, und haben sich seither die Verhältnisse des unterhaltspflichtigen Elternteils ausserordentlich verbessert, so hat das Kind Anspruch darauf, dass dieser Elternteil diejenigen Beträge zahlt, die während der letzten fünf Jahre, in denen der Unterhaltsbeitrag geschuldet war, zur Deckung des gebührenden Unterhalts fehlten.
 
@@ -3388,7 +3407,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### I. Periodische Leistungen
 
-###### Art. 287[^359]
+###### Art. 287[^371]
 
 <sup>1</sup> Unterhaltsverträge werden für das Kind erst mit der Genehmigung durch die Kindesschutzbehörde verbindlich.
 
@@ -3398,7 +3417,7 @@ Eltern und Kinder sind einander allen Beistand, alle Rücksicht und Achtung schu
 
 ##### II. Inhalt des Unterhaltsvertrages
 
-###### Art. 287a[^360]
+###### Art. 287a[^372]
 
 Werden im Unterhaltsvertrag Unterhaltsbeiträge festgelegt, so ist darin anzugeben:
 
@@ -3407,9 +3426,9 @@ Werden im Unterhaltsvertrag Unterhaltsbeiträge festgelegt, so ist darin anzugeb
 - c. welcher Betrag zur Deckung des gebührenden Unterhalts jedes Kindes fehlt;
 - d. ob und in welchem Ausmass die Unterhaltsbeiträge den Veränderungen der Lebenskosten angepasst werden.
 
-##### III. Abfindung[^361]
+##### III. Abfindung[^373]
 
-###### Art. 288[^362]
+###### Art. 288[^374]
 
 <sup>1</sup> Die Abfindung des Kindes für seinen Unterhaltsanspruch kann vereinbart werden, wenn sein Interesse es rechtfertigt.
 
@@ -3424,9 +3443,9 @@ Die Vereinbarung wird für das Kind erst verbindlich:
 
 ##### I. Gläubiger
 
-###### Art. 289[^363]
+###### Art. 289[^375]
 
-<sup>1</sup> Der Anspruch auf Unterhaltsbeiträge steht dem Kind zu und wird, solange das Kind minderjährig ist, durch Leistung an dessen gesetzlichen Vertreter oder den Inhaber der Obhut erfüllt, soweit das Gericht es nicht anders bestimmt.[^364]
+<sup>1</sup> Der Anspruch auf Unterhaltsbeiträge steht dem Kind zu und wird, solange das Kind minderjährig ist, durch Leistung an dessen gesetzlichen Vertreter oder den Inhaber der Obhut erfüllt, soweit das Gericht es nicht anders bestimmt.[^376]
 
 <sup>2</sup> Kommt jedoch das Gemeinwesen für den Unterhalt auf, so geht der Unterhaltsanspruch mit allen Rechten auf das Gemeinwesen über.
 
@@ -3434,7 +3453,7 @@ Die Vereinbarung wird für das Kind erst verbindlich:
 
 ##### 1. Inkassohilfe
 
-###### Art. 290[^365]
+###### Art. 290[^377]
 
 <sup>1</sup> Erfüllt der Vater oder die Mutter die Unterhaltspflicht nicht, so hilft eine vom kantonalen Recht bezeichnete Fachstelle auf Gesuch hin dem Kind sowie dem anderen Elternteil bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise und unentgeltlich.
 
@@ -3442,19 +3461,19 @@ Die Vereinbarung wird für das Kind erst verbindlich:
 
 ##### 2. Anweisungen an die Schuldner
 
-###### Art. 291[^366]
+###### Art. 291[^378]
 
 Wenn die Eltern die Sorge für das Kind vernachlässigen, kann das Gericht ihre Schuldner anweisen, die Zahlungen ganz oder zum Teil an den gesetzlichen Vertreter des Kindes zu leisten.
 
 ##### III. Sicherstellung
 
-###### Art. 292[^367]
+###### Art. 292[^379]
 
 Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, oder ist anzunehmen, dass sie Anstalten zur Flucht treffen oder ihr Vermögen verschleudern oder beiseite schaffen, so kann das Gericht sie verpflichten, für die künftigen Unterhaltsbeiträge angemessene Sicherheit zu leisten.
 
 ##### G. Öffentliches Recht
 
-###### Art. 293[^368]
+###### Art. 293[^380]
 
 <sup>1</sup> Das öffentliche Recht bestimmt, unter Vorbehalt der Unterstützungspflicht der Verwandten, wer die Kosten des Unterhaltes zu tragen hat, wenn weder die Eltern noch das Kind sie bestreiten können.
 
@@ -3462,7 +3481,7 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 ##### H. Pflegeeltern
 
-###### Art. 294[^369]
+###### Art. 294[^381]
 
 <sup>1</sup> Pflegeeltern haben Anspruch auf ein angemessenes Pflegegeld, sofern nichts Abweichendes vereinbart ist oder sich eindeutig aus den Umständen ergibt.
 
@@ -3470,11 +3489,11 @@ Vernachlässigen die Eltern beharrlich die Erfüllung ihrer Unterhaltspflicht, o
 
 ##### J. Ansprüche der unverheirateten Mutter
 
-###### Art. 295[^370]
+###### Art. 295[^382]
 
 <sup>1</sup>
 
-Die Mutter kann spätestens bis ein Jahr nach der Geburt gegen den Vater oder dessen Erben auf Ersatz klagen:[^371]
+Die Mutter kann spätestens bis ein Jahr nach der Geburt gegen den Vater oder dessen Erben auf Ersatz klagen:[^383]
 
 - 1. für die Entbindungskosten;
 - 2. für die Kosten des Unterhaltes während mindestens vier Wochen vor und mindestens acht Wochen nach der Geburt;
@@ -3484,11 +3503,11 @@ Die Mutter kann spätestens bis ein Jahr nach der Geburt gegen den Vater oder de
 
 <sup>3</sup> Leistungen Dritter, auf welche die Mutter nach Gesetz oder Vertrag Anspruch hat, sind anzurechnen, soweit es die Umstände rechtfertigen.
 
-#### Dritter Abschnitt: Die elterliche Sorge[^372]
+#### Dritter Abschnitt: Die elterliche Sorge[^384]
 
 ##### A. Grundsätze
 
-###### Art. 296[^373]
+###### Art. 296[^385]
 
 <sup>1</sup> Die elterliche Sorge dient dem Wohl des Kindes.
 
@@ -3498,7 +3517,7 @@ Die Mutter kann spätestens bis ein Jahr nach der Geburt gegen den Vater oder de
 
 ##### A<sup>bis</sup>. Tod eines Elternteils
 
-###### Art. 297[^374]
+###### Art. 297[^386]
 
 <sup>1</sup> Üben die Eltern die elterliche Sorge gemeinsam aus und stirbt ein Elternteil, so steht die elterliche Sorge dem überlebenden Elternteil zu.
 
@@ -3506,15 +3525,15 @@ Die Mutter kann spätestens bis ein Jahr nach der Geburt gegen den Vater oder de
 
 ##### A<sup>ter</sup>. Scheidung und andere eherechtliche Verfahren
 
-###### Art. 298[^375]
+###### Art. 298[^387]
 
 <sup>1</sup> In einem Scheidungs- oder Eheschutzverfahren überträgt das Gericht einem Elternteil die alleinige elterliche Sorge, wenn dies zur Wahrung des Kindeswohls nötig ist.
 
 <sup>2</sup> Es kann sich auch auf eine Regelung der Obhut, des persönlichen Verkehrs oder der Betreuungsanteile beschränken, wenn keine Aussicht besteht, dass sich die Eltern diesbezüglich einigen.
 
-<sup>2bis</sup> Es berücksichtigt beim Entscheid über die Obhut, den persönlichen Verkehr oder die Betreuungsanteile das Recht des Kindes, regelmässige persönliche Beziehungen zu beiden Elternteilen zu pflegen.[^376]
+<sup>2bis</sup> Es berücksichtigt beim Entscheid über die Obhut, den persönlichen Verkehr oder die Betreuungsanteile das Recht des Kindes, regelmässige persönliche Beziehungen zu beiden Elternteilen zu pflegen.[^388]
 
-<sup>2ter</sup> Bei gemeinsamer elterlicher Sorge prüft es im Sinne des Kindeswohls die Möglichkeit einer alternierenden Obhut, wenn ein Elternteil oder das Kind dies verlangt.[^377]
+<sup>2ter</sup> Bei gemeinsamer elterlicher Sorge prüft es im Sinne des Kindeswohls die Möglichkeit einer alternierenden Obhut, wenn ein Elternteil oder das Kind dies verlangt.[^389]
 
 <sup>3</sup> Es fordert die Kindesschutzbehörde auf, dem Kind einen Vormund zu bestellen, wenn weder die Mutter noch der Vater für die Übernahme der elterlichen Sorge in Frage kommt.
 
@@ -3522,7 +3541,7 @@ Die Mutter kann spätestens bis ein Jahr nach der Geburt gegen den Vater oder de
 
 ##### I. Gemeinsame Erklärung der Eltern
 
-###### Art. 298a[^378]
+###### Art. 298a[^390]
 
 <sup>1</sup> Sind die Eltern nicht miteinander verheiratet und anerkennt der Vater das Kind oder wird das Kindesverhältnis durch Urteil festgestellt und die gemeinsame elterliche Sorge nicht bereits im Zeitpunkt des Urteils verfügt, so kommt die gemeinsame elterliche Sorge aufgrund einer gemeinsamen Erklärung der Eltern zustande.
 
@@ -3541,51 +3560,51 @@ In der Erklärung bestätigen die Eltern, dass sie:
 
 ##### II. Entscheid der Kindesschutzbehörde
 
-###### Art. 298b[^379]
+###### Art. 298b[^391]
 
 <sup>1</sup> Weigert sich ein Elternteil, die Erklärung über die gemeinsame elterliche Sorge abzugeben, so kann der andere Elternteil die Kindesschutzbehörde am Wohnsitz des Kindes anrufen.
 
 <sup>2</sup> Die Kindesschutzbehörde verfügt die gemeinsame elterliche Sorge, sofern nicht zur Wahrung des Kindeswohls an der alleinigen elterlichen Sorge der Mutter festzuhalten oder die alleinige elterliche Sorge dem Vater zu übertragen ist.
 
-<sup>3</sup> Zusammen mit dem Entscheid über die elterliche Sorge regelt die Kindesschutzbehörde die übrigen strittigen Punkte. Vorbehalten bleibt die Klage auf Leistung des Unterhalts an das zuständige Gericht; in diesem Fall entscheidet das Gericht auch über die elterliche Sorge sowie die weiteren Kinderbelange.[^380]
+<sup>3</sup> Zusammen mit dem Entscheid über die elterliche Sorge regelt die Kindesschutzbehörde die übrigen strittigen Punkte. Vorbehalten bleibt die Klage auf Leistung des Unterhalts an das zuständige Gericht; in diesem Fall entscheidet das Gericht auch über die elterliche Sorge sowie die weiteren Kinderbelange.[^392]
 
-<sup>3bis</sup> Die Kindesschutzbehörde berücksichtigt beim Entscheid über die Obhut, den persönlichen Verkehr oder die Betreuungsanteile das Recht des Kindes, regelmässige persönliche Beziehungen zu beiden Elternteilen zu pflegen.[^381]
+<sup>3bis</sup> Die Kindesschutzbehörde berücksichtigt beim Entscheid über die Obhut, den persönlichen Verkehr oder die Betreuungsanteile das Recht des Kindes, regelmässige persönliche Beziehungen zu beiden Elternteilen zu pflegen.[^393]
 
-<sup>3ter</sup> Bei gemeinsamer elterlicher Sorge prüft sie im Sinne des Kindeswohls die Möglichkeit einer alternierenden Obhut, wenn ein Elternteil oder das Kind dies verlangt.[^382]
+<sup>3ter</sup> Bei gemeinsamer elterlicher Sorge prüft sie im Sinne des Kindeswohls die Möglichkeit einer alternierenden Obhut, wenn ein Elternteil oder das Kind dies verlangt.[^394]
 
 <sup>4</sup> Ist die Mutter minderjährig oder steht sie unter umfassender Beistandschaft, so weist die Kindesschutzbehörde die elterliche Sorge dem Vater zu oder bestellt dem Kind einen Vormund, je nachdem, was zur Wahrung des Kindeswohls besser geeignet ist.
 
 ##### III. Vaterschaftsklage
 
-###### Art. 298c[^383]
+###### Art. 298c[^395]
 
 Heisst das Gericht eine Vaterschaftsklage gut, so verfügt es die gemeinsame elterliche Sorge, sofern nicht zur Wahrung des Kindeswohls an der alleinigen elterlichen Sorge der Mutter festzuhalten oder die alleinige elterliche Sorge dem Vater zu übertragen ist.
 
 ##### IV. Veränderung der Verhältnisse
 
-###### Art. 298d[^384]
+###### Art. 298d[^396]
 
 <sup>1</sup> Auf Begehren eines Elternteils, des Kindes oder von Amtes wegen regelt die Kindesschutzbehörde die Zuteilung der elterlichen Sorge neu, wenn dies wegen wesentlicher Änderung der Verhältnisse zur Wahrung des Kindeswohls nötig ist.
 
 <sup>2</sup> Sie kann sich auf die Regelung der Obhut, des persönlichen Verkehrs oder der Betreuungsanteile beschränken.
 
-<sup>3</sup> Vorbehalten bleibt die Klage auf Änderung des Unterhaltsbeitrags an das zuständige Gericht; in diesem Fall regelt das Gericht nötigenfalls die elterliche Sorge sowie die weiteren Kinderbelange neu.[^385]
+<sup>3</sup> Vorbehalten bleibt die Klage auf Änderung des Unterhaltsbeitrags an das zuständige Gericht; in diesem Fall regelt das Gericht nötigenfalls die elterliche Sorge sowie die weiteren Kinderbelange neu.[^397]
 
 ##### A<sup>quinquies</sup>. Veränderung der Verhältnisse nach Stiefkindadoption in faktischen Lebensgemeinschaften
 
-###### Art. 298e[^386]
+###### Art. 298e[^398]
 
 Hat eine Person das Kind adoptiert, mit dessen Mutter oder Vater sie eine faktische Lebensgemeinschaft führt, und tritt eine wesentliche Änderung der Verhältnisse ein, so ist die Bestimmung über die Veränderung der Verhältnisse bei Anerkennung und Vaterschaftsurteil sinngemäss anwendbar.
 
-##### A<sup>sexies</sup>. Stiefeltern<sup>[^387]</sup>
+##### A<sup>sexies</sup>. Stiefeltern<sup>[^399]</sup>
 
-###### Art. 299[^388]
+###### Art. 299[^400]
 
 Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber dessen Kindern in angemessener Weise beizustehen und ihn zu vertreten, wenn es die Umstände erfordern.
 
-##### A<sup>septies</sup>. Pflegeeltern<sup>[^389]</sup>
+##### A<sup>septies</sup>. Pflegeeltern<sup>[^401]</sup>
 
-###### Art. 300[^390]
+###### Art. 300[^402]
 
 <sup>1</sup> Wird ein Kind Dritten zur Pflege anvertraut, so vertreten sie, unter Vorbehalt abweichender Anordnungen, die Eltern in der Ausübung der elterlichen Sorge, soweit es zur gehörigen Erfüllung ihrer Aufgabe angezeigt ist.
 
@@ -3595,7 +3614,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 
 ##### I. Im Allgemeinen
 
-###### Art. 301[^391]
+###### Art. 301[^403]
 
 <sup>1</sup> Die Eltern leiten im Blick auf das Wohl des Kindes seine Pflege und Erziehung und treffen unter Vorbehalt seiner eigenen Handlungsfähigkeit die nötigen Entscheidungen.
 
@@ -3604,7 +3623,7 @@ Jeder Ehegatte hat dem andern in der Ausübung der elterlichen Sorge gegenüber 
 Der Elternteil, der das Kind betreut, kann allein entscheiden, wenn:
 
 - 1. die Angelegenheit alltäglich oder dringlich ist;
-- 2. der andere Elternteil nicht mit vernünftigem Aufwand zu erreichen ist.[^392]
+- 2. der andere Elternteil nicht mit vernünftigem Aufwand zu erreichen ist.[^404]
 
 <sup>2</sup> Das Kind schuldet den Eltern Gehorsam; die Eltern gewähren dem Kind die seiner Reife entsprechende Freiheit der Lebensgestaltung und nehmen in wichtigen Angelegenheiten, soweit tunlich, auf seine Meinung Rücksicht.
 
@@ -3614,7 +3633,7 @@ Der Elternteil, der das Kind betreut, kann allein entscheiden, wenn:
 
 ##### II. Bestimmung des Aufenthaltsortes
 
-###### Art. 301a[^393]
+###### Art. 301a[^405]
 
 <sup>1</sup> Die elterliche Sorge schliesst das Recht ein, den Aufenthaltsort des Kindes zu bestimmen.
 
@@ -3631,9 +3650,9 @@ Der Elternteil, der das Kind betreut, kann allein entscheiden, wenn:
 
 <sup>5</sup> Soweit dies erforderlich ist, verständigen sich die Eltern unter Wahrung des Kindeswohls über eine Anpassung der Regelung der elterlichen Sorge, der Obhut, des persönlichen Verkehrs und des Unterhaltsbeitrages. Können sie sich nicht einigen, entscheidet das Gericht oder die Kindesschutzbehörde.
 
-##### III. Erziehung<sup>[^394]</sup>
+##### III. Erziehung<sup>[^406]</sup>
 
-###### Art. 302[^395]
+###### Art. 302[^407]
 
 <sup>1</sup> Die Eltern haben das Kind ihren Verhältnissen entsprechend zu erziehen und seine körperliche, geistige und sittliche Entfaltung zu fördern und zu schützen.
 
@@ -3641,9 +3660,9 @@ Der Elternteil, der das Kind betreut, kann allein entscheiden, wenn:
 
 <sup>3</sup> Zu diesem Zweck sollen sie in geeigneter Weise mit der Schule und, wo es die Umstände erfordern, mit der öffentlichen und gemeinnützigen Jugendhilfe zusammenarbeiten.
 
-##### IV. Religiöse <br>Erziehung<sup>[^396]</sup>
+##### IV. Religiöse <br>Erziehung<sup>[^408]</sup>
 
-###### Art. 303[^397]
+###### Art. 303[^409]
 
 <sup>1</sup> Über die religiöse Erziehung verfügen die Eltern.
 
@@ -3655,39 +3674,39 @@ Der Elternteil, der das Kind betreut, kann allein entscheiden, wenn:
 
 ##### 1. Dritten gegenüber
 
-##### a. Im Allgemeinen<sup>[^398]</sup>
+##### a. Im Allgemeinen<sup>[^410]</sup>
 
-###### Art. 304[^399]
+###### Art. 304[^411]
 
-<sup>1</sup> Die Eltern haben von Gesetzes wegen die Vertretung des Kindes gegenüber Drittpersonen im Umfang der ihnen zustehenden elterlichen Sorge.[^400]
+<sup>1</sup> Die Eltern haben von Gesetzes wegen die Vertretung des Kindes gegenüber Drittpersonen im Umfang der ihnen zustehenden elterlichen Sorge.[^412]
 
-<sup>2</sup> Sind beide Eltern Inhaber der elterlichen Sorge, so dürfen gutgläubige Drittpersonen voraussetzen, dass jeder Elternteil im Einvernehmen mit dem andern handelt.[^401]
+<sup>2</sup> Sind beide Eltern Inhaber der elterlichen Sorge, so dürfen gutgläubige Drittpersonen voraussetzen, dass jeder Elternteil im Einvernehmen mit dem andern handelt.[^413]
 
-<sup>3</sup> Die Eltern dürfen in Vertretung des Kindes keine Bürgschaften eingehen, keine Stiftungen errichten und keine Schenkungen vornehmen, mit Ausnahme der üblichen Gelegenheitsgeschenke.[^402]
+<sup>3</sup> Die Eltern dürfen in Vertretung des Kindes keine Bürgschaften eingehen, keine Stiftungen errichten und keine Schenkungen vornehmen, mit Ausnahme der üblichen Gelegenheitsgeschenke.[^414]
 
-##### b. Rechtsstellung des Kindes[^403]
+##### b. Rechtsstellung des Kindes[^415]
 
-###### Art. 305[^404]
+###### Art. 305[^416]
 
-<sup>1</sup> Das urteilsfähige Kind unter elterlicher Sorge kann im Rahmen des Personenrechts durch eigenes Handeln Rechte und Pflichten begründen und höchstpersönliche Rechte ausüben.[^405]
+<sup>1</sup> Das urteilsfähige Kind unter elterlicher Sorge kann im Rahmen des Personenrechts durch eigenes Handeln Rechte und Pflichten begründen und höchstpersönliche Rechte ausüben.[^417]
 
 <sup>2</sup> Für Verpflichtungen des Kindes haftet sein Vermögen ohne Rücksicht auf die elterlichen Vermögensrechte.
 
 ##### 2. Innerhalb der Gemeinschaft
 
-###### Art. 306[^406]
+###### Art. 306[^418]
 
-<sup>1</sup> Urteilsfähige Kinder, die unter elterlicher Sorge stehen, können mit Zustimmung der Eltern für die Gemeinschaft handeln, verpflichten damit aber nicht sich selbst, sondern die Eltern.[^407]
+<sup>1</sup> Urteilsfähige Kinder, die unter elterlicher Sorge stehen, können mit Zustimmung der Eltern für die Gemeinschaft handeln, verpflichten damit aber nicht sich selbst, sondern die Eltern.[^419]
 
-<sup>2</sup> Sind die Eltern am Handeln verhindert oder haben sie in einer Angelegenheit Interessen, die denen des Kindes widersprechen, so ernennt die Kindesschutzbehörde einen Beistand oder regelt diese Angelegenheit selber.[^408]
+<sup>2</sup> Sind die Eltern am Handeln verhindert oder haben sie in einer Angelegenheit Interessen, die denen des Kindes widersprechen, so ernennt die Kindesschutzbehörde einen Beistand oder regelt diese Angelegenheit selber.[^420]
 
-<sup>3</sup> Bei Interessenkollision entfallen von Gesetzes wegen die Befugnisse der Eltern in der entsprechenden Angelegenheit.[^409]
+<sup>3</sup> Bei Interessenkollision entfallen von Gesetzes wegen die Befugnisse der Eltern in der entsprechenden Angelegenheit.[^421]
 
 ##### C. Kindesschutz
 
 ##### I. Geeignete Massnahmen
 
-###### Art. 307[^410]
+###### Art. 307[^422]
 
 <sup>1</sup> Ist das Wohl des Kindes gefährdet und sorgen die Eltern nicht von sich aus für Abhilfe oder sind sie dazu ausserstande, so trifft die Kindesschutzbehörde die geeigneten Massnahmen zum Schutz des Kindes.
 
@@ -3695,21 +3714,21 @@ Der Elternteil, der das Kind betreut, kann allein entscheiden, wenn:
 
 <sup>3</sup> Sie kann insbesondere die Eltern, die Pflegeeltern oder das Kind ermahnen, ihnen bestimmte Weisungen für die Pflege, Erziehung oder Ausbildung erteilen und eine geeignete Person oder Stelle bestimmen, der Einblick und Auskunft zu geben ist.
 
-##### II. Beistandschaft<sup>[^411]</sup>
+##### II. Beistandschaft<sup>[^423]</sup>
 
-###### Art. 308[^412]
+###### Art. 308[^424]
 
 <sup>1</sup> Erfordern es die Verhältnisse, so ernennt die Kindesschutzbehörde dem Kind einen Beistand, der die Eltern in ihrer Sorge um das Kind mit Rat und Tat unterstützt.
 
-<sup>2</sup> Sie kann dem Beistand besondere Befugnisse übertragen, namentlich die Vertretung des Kindes bei der Feststellung der Vaterschaft, bei der Wahrung seines Unterhaltsanspruches und anderer Rechte und die Überwachung des persönlichen Verkehrs.[^413]
+<sup>2</sup> Sie kann dem Beistand besondere Befugnisse übertragen, namentlich die Vertretung des Kindes bei der Feststellung der Vaterschaft, bei der Wahrung seines Unterhaltsanspruches und anderer Rechte und die Überwachung des persönlichen Verkehrs.[^425]
 
 <sup>3</sup> Die elterliche Sorge kann entsprechend beschränkt werden.
 
-###### Art. 309[^414]
+###### Art. 309[^426]
 
-##### III. Aufhebung des Aufenthaltsbestimmungsrechts<sup>[^415]</sup>
+##### III. Aufhebung des Aufenthaltsbestimmungsrechts<sup>[^427]</sup>
 
-###### Art. 310[^416]
+###### Art. 310[^428]
 
 <sup>1</sup> Kann der Gefährdung des Kindes nicht anders begegnet werden, so hat die Kindesschutzbehörde es den Eltern oder, wenn es sich bei Dritten befindet, diesen wegzunehmen und in angemessener Weise unterzubringen.
 
@@ -3719,33 +3738,33 @@ Der Elternteil, der das Kind betreut, kann allein entscheiden, wenn:
 
 ##### IV. Entziehung der elterlichen Sorge
 
-##### 1. Von Amtes wegen[^417]
+##### 1. Von Amtes wegen[^429]
 
-###### Art. 311[^418]
+###### Art. 311[^430]
 
 <sup>1</sup>
 
-Sind andere Kindesschutzmassnahmen erfolglos geblieben oder erscheinen sie von vornherein als ungenügend, so entzieht die Kindesschutzbehörde die elterliche Sorge:[^419]
+Sind andere Kindesschutzmassnahmen erfolglos geblieben oder erscheinen sie von vornherein als ungenügend, so entzieht die Kindesschutzbehörde die elterliche Sorge:[^431]
 
-- 1.[^420] wenn die Eltern wegen Unerfahrenheit, Krankheit, Gebrechen, Abwesenheit, Gewalttätigkeit oder ähnlichen Gründen ausserstande sind, die elterliche Sorge pflichtgemäss auszuüben;
+- 1.[^432] wenn die Eltern wegen Unerfahrenheit, Krankheit, Gebrechen, Abwesenheit, Gewalttätigkeit oder ähnlichen Gründen ausserstande sind, die elterliche Sorge pflichtgemäss auszuüben;
 - 2. wenn die Eltern sich um das Kind nicht ernstlich gekümmert oder ihre Pflichten gegenüber dem Kinde gröblich verletzt haben.
 
 <sup>2</sup> Wird beiden Eltern die Sorge entzogen, so erhalten die Kinder einen Vormund.
 
 <sup>3</sup> Die Entziehung ist, wenn nicht ausdrücklich das Gegenteil angeordnet wird, gegenüber allen, auch den später geborenen Kindern wirksam.
 
-##### 2. Mit Einverständnis der Eltern[^421]
+##### 2. Mit Einverständnis der Eltern[^433]
 
-###### Art. 312[^422]
+###### Art. 312[^434]
 
-Die Kindesschutzbehörde entzieht die elterliche Sorge:[^423]
+Die Kindesschutzbehörde entzieht die elterliche Sorge:[^435]
 
 - 1. wenn die Eltern aus wichtigen Gründen darum nachsuchen;
 - 2. wenn sie in eine künftige Adoption des Kindes durch ungenannte Dritte eingewilligt haben.
 
 ##### V. Änderung der Verhältnisse
 
-###### Art. 313[^424]
+###### Art. 313[^436]
 
 <sup>1</sup> Verändern sich die Verhältnisse, so sind die Massnahmen zum Schutz des Kindes der neuen Lage anzupassen.
 
@@ -3755,7 +3774,7 @@ Die Kindesschutzbehörde entzieht die elterliche Sorge:[^423]
 
 ##### 1. Im Allgemeinen
 
-###### Art. 314[^425]
+###### Art. 314[^437]
 
 <sup>1</sup> Die Bestimmungen über das Verfahren vor der Erwachsenenschutzbehörde sind sinngemäss anwendbar.
 
@@ -3765,7 +3784,7 @@ Die Kindesschutzbehörde entzieht die elterliche Sorge:[^423]
 
 ##### 2. Anhörung des Kindes
 
-###### Art. 314a[^426]
+###### Art. 314a[^438]
 
 <sup>1</sup> Das Kind wird durch die Kindesschutzbehörde oder durch eine beauftragte Drittperson in geeigneter Weise persönlich angehört, soweit nicht sein Alter oder andere wichtige Gründe dagegen sprechen.
 
@@ -3775,7 +3794,7 @@ Die Kindesschutzbehörde entzieht die elterliche Sorge:[^423]
 
 ##### 3. Vertretung des Kindes
 
-###### Art. 314a<sup>bis</sup>[^427]
+###### Art. 314a<sup>bis</sup> [^439]
 
 <sup>1</sup> Die Kindesschutzbehörde ordnet wenn nötig die Vertretung des Kindes an und bezeichnet als Beistand eine in fürsorgerischen und rechtlichen Fragen erfahrene Person.
 
@@ -3790,7 +3809,7 @@ Die Kindesschutzbehörde prüft die Anordnung der Vertretung insbesondere, wenn:
 
 ##### 4. Unterbringung in einer geschlossenen Einrichtung oder psychiatrischen Klinik
 
-###### Art. 314b[^428]
+###### Art. 314b[^440]
 
 <sup>1</sup> Muss das Kind in einer geschlossenen Einrichtung oder in einer psychiatrischen Klinik untergebracht werden, so sind die Bestimmungen des Erwachsenenschutzes über die fürsorgerische Unterbringung sinngemäss anwendbar.
 
@@ -3798,19 +3817,19 @@ Die Kindesschutzbehörde prüft die Anordnung der Vertretung insbesondere, wenn:
 
 ##### 5. Melderechte
 
-###### Art. 314c[^429]
+###### Art. 314c[^441]
 
 <sup>1</sup> Jede Person kann der Kindesschutzbehörde Meldung erstatten, wenn die körperliche, psychische oder sexuelle Integrität eines Kindes gefährdet erscheint.
 
-<sup>2</sup> Liegt eine Meldung im Interesse des Kindes, so sind auch Personen meldeberechtigt, die dem Berufsgeheimnis nach dem Strafgesetzbuch[^430] unterstehen. Diese Bestimmung gilt nicht für die nach dem Strafgesetzbuch an das Berufsgeheimnis gebundenen Hilfspersonen.
+<sup>2</sup> Liegt eine Meldung im Interesse des Kindes, so sind auch Personen meldeberechtigt, die dem Berufsgeheimnis nach dem Strafgesetzbuch[^442] unterstehen. Diese Bestimmung gilt nicht für die nach dem Strafgesetzbuch an das Berufsgeheimnis gebundenen Hilfspersonen.
 
 ##### 6. Meldepflichten
 
-###### Art. 314d[^431]
+###### Art. 314d[^443]
 
 <sup>1</sup>
 
-Folgende Personen, soweit sie nicht dem Berufsgeheimnis nach dem Strafgesetzbuch[^432] unterstehen, sind zur Meldung verpflichtet, wenn konkrete Hinweise dafür bestehen, dass die körperliche, psychische oder sexuelle Integrität eines Kindes gefährdet ist und sie der Gefährdung nicht im Rahmen ihrer Tätigkeit Abhilfe schaffen können:
+Folgende Personen, soweit sie nicht dem Berufsgeheimnis nach dem Strafgesetzbuch[^444] unterstehen, sind zur Meldung verpflichtet, wenn konkrete Hinweise dafür bestehen, dass die körperliche, psychische oder sexuelle Integrität eines Kindes gefährdet ist und sie der Gefährdung nicht im Rahmen ihrer Tätigkeit Abhilfe schaffen können:
 
 - 1. Fachpersonen aus den Bereichen Medizin, Psychologie, Pflege, Betreuung, Erziehung, Bildung, Sozialberatung, Religion und Sport, die beruflich regelmässig Kontakt zu Kindern haben;
 - 2. wer in amtlicher Tätigkeit von einem solchen Fall erfährt.
@@ -3821,23 +3840,23 @@ Folgende Personen, soweit sie nicht dem Berufsgeheimnis nach dem Strafgesetzbuch
 
 ##### 7. Mitwirkung und Amtshilfe
 
-###### Art. 314e[^433]
+###### Art. 314e[^445]
 
 <sup>1</sup> Die am Verfahren beteiligten Personen und Dritte sind zur Mitwirkung bei der Abklärung des Sachverhalts verpflichtet. Die Kindesschutzbehörde trifft die zur Wahrung schutzwürdiger Interessen erforderlichen Anordnungen. Nötigenfalls ordnet sie die zwangsweise Durchsetzung der Mitwirkungspflicht an.
 
-<sup>2</sup> Personen, die dem Berufsgeheimnis nach dem Strafgesetzbuch[^434] unterstehen, sind zur Mitwirkung berechtigt, ohne sich vorgängig vom Berufsgeheimnis entbinden zu lassen. Diese Bestimmung gilt nicht für die nach dem Strafgesetzbuch an das Berufsgeheimnis gebundenen Hilfspersonen.
+<sup>2</sup> Personen, die dem Berufsgeheimnis nach dem Strafgesetzbuch[^446] unterstehen, sind zur Mitwirkung berechtigt, ohne sich vorgängig vom Berufsgeheimnis entbinden zu lassen. Diese Bestimmung gilt nicht für die nach dem Strafgesetzbuch an das Berufsgeheimnis gebundenen Hilfspersonen.
 
-<sup>3</sup> Personen, die dem Berufsgeheimnis nach dem Strafgesetzbuch unterstehen, sind zur Mitwirkung verpflichtet, wenn die geheimnisberechtigte Person sie dazu ermächtigt hat oder die vorgesetzte Behörde oder die Aufsichtsbehörde sie auf Gesuch der Kindesschutzbehörde vom Berufsgeheimnis entbunden hat. Artikel 13 des Anwaltsgesetzes vom 23. Juni 2000[^435] bleibt vorbehalten.
+<sup>3</sup> Personen, die dem Berufsgeheimnis nach dem Strafgesetzbuch unterstehen, sind zur Mitwirkung verpflichtet, wenn die geheimnisberechtigte Person sie dazu ermächtigt hat oder die vorgesetzte Behörde oder die Aufsichtsbehörde sie auf Gesuch der Kindesschutzbehörde vom Berufsgeheimnis entbunden hat. Artikel 13 des Anwaltsgesetzes vom 23. Juni 2000[^447] bleibt vorbehalten.
 
 <sup>4</sup> Verwaltungsbehörden und Gerichte geben die notwendigen Akten heraus, erstatten Bericht und erteilen Auskünfte, soweit nicht schutzwürdige Interessen entgegenstehen.
 
 ##### VII. Zuständigkeit
 
-##### 1. Im Allgemeinen<sup>[^436]</sup>
+##### 1. Im Allgemeinen<sup>[^448]</sup>
 
-###### Art. 315[^437]
+###### Art. 315[^449]
 
-<sup>1</sup> Die Kindesschutzmassnahmen werden von der Kindesschutzbehörde am Wohnsitz des Kindes angeordnet.[^438]
+<sup>1</sup> Die Kindesschutzmassnahmen werden von der Kindesschutzbehörde am Wohnsitz des Kindes angeordnet.[^450]
 
 <sup>2</sup> Lebt das Kind bei Pflegeeltern oder sonst ausserhalb der häuslichen Gemeinschaft der Eltern oder liegt Gefahr im Verzug, so sind auch die Behörden am Ort zuständig, wo sich das Kind aufhält.
 
@@ -3847,22 +3866,22 @@ Folgende Personen, soweit sie nicht dem Berufsgeheimnis nach dem Strafgesetzbuch
 
 ##### a. Zuständigkeit des Gerichts
 
-###### Art. 315a[^439]
+###### Art. 315a[^451]
 
-<sup>1</sup> Hat das Gericht, das für die Ehescheidung oder den Schutz der ehelichen Gemeinschaft zuständig ist, die Beziehungen der Eltern zu den Kindern zu gestalten, so trifft es auch die nötigen Kindesschutzmassnahmen und betraut die Kindesschutzbehörde mit dem Vollzug.[^440]
+<sup>1</sup> Hat das Gericht, das für die Ehescheidung oder den Schutz der ehelichen Gemeinschaft zuständig ist, die Beziehungen der Eltern zu den Kindern zu gestalten, so trifft es auch die nötigen Kindesschutzmassnahmen und betraut die Kindesschutzbehörde mit dem Vollzug.[^452]
 
 <sup>2</sup> Bestehende Kindesschutzmassnahmen können auch vom Gericht den neuen Verhältnissen angepasst werden.
 
 <sup>3</sup>
 
-Die Kindesschutzbehörde bleibt jedoch befugt:[^441]
+Die Kindesschutzbehörde bleibt jedoch befugt:[^453]
 
 - 1. ein vor dem gerichtlichen Verfahren eingeleitetes Kindesschutzverfahren weiterzuführen;
 - 2. die zum Schutz des Kindes sofort notwendigen Massnahmen anzuordnen, wenn sie das Gericht voraussichtlich nicht rechtzeitig treffen kann.
 
 ##### b. Abänderung gerichtlicher Anordnungen
 
-###### Art. 315b[^442]
+###### Art. 315b[^454]
 
 <sup>1</sup>
 
@@ -3872,39 +3891,39 @@ Zur Abänderung gerichtlicher Anordnungen über die Kindeszuteilung und den Kind
 - 2. im Verfahren zur Abänderung des Scheidungsurteils gemäss den Vorschriften über die Ehescheidung;
 - 3. im Verfahren zur Änderung von Eheschutzmassnahmen; die Vorschriften über die Ehescheidung sind sinngemäss anwendbar.
 
-<sup>2</sup> In den übrigen Fällen ist die Kindesschutzbehörde zuständig.[^443]
+<sup>2</sup> In den übrigen Fällen ist die Kindesschutzbehörde zuständig.[^455]
 
 ##### VIII. Pflegekinderaufsicht
 
-###### Art. 316[^444]
+###### Art. 316[^456]
 
 <sup>1</sup> Wer Pflegekinder aufnimmt, bedarf einer Bewilligung der Kindesschutzbehörde oder einer andern vom kantonalen Recht bezeichneten Stelle seines Wohnsitzes und steht unter deren Aufsicht.
 
-<sup>1bis</sup> Wird ein Pflegekind zum Zweck der späteren Adoption aufgenommen, so ist eine einzige kantonale Behörde zuständig.[^445]
+<sup>1bis</sup> Wird ein Pflegekind zum Zweck der späteren Adoption aufgenommen, so ist eine einzige kantonale Behörde zuständig.[^457]
 
 <sup>2</sup> Der Bundesrat erlässt Ausführungsvorschriften.
 
 ##### IX. Zusammenarbeit in der Jugendhilfe
 
-###### Art. 317[^446]
+###### Art. 317[^458]
 
 Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbeit der Behörden und Stellen auf dem Gebiet des zivilrechtlichen Kindesschutzes, des Jugendstrafrechts und der übrigen Jugendhilfe.
 
-#### Vierter Abschnitt: Das Kindesvermögen[^447]
+#### Vierter Abschnitt: Das Kindesvermögen[^459]
 
 ##### A. Verwaltung
 
-###### Art. 318[^448]
+###### Art. 318[^460]
 
 <sup>1</sup> Die Eltern haben, solange ihnen die elterliche Sorge zusteht, das Recht und die Pflicht, das Kindesvermögen zu verwalten.
 
-<sup>2</sup> Stirbt ein Elternteil, so hat der überlebende Elternteil der Kindesschutzbehörde ein Inventar über das Kindesvermögen einzureichen.[^449]
+<sup>2</sup> Stirbt ein Elternteil, so hat der überlebende Elternteil der Kindesschutzbehörde ein Inventar über das Kindesvermögen einzureichen.[^461]
 
-<sup>3</sup> Erachtet es die Kindesschutzbehörde nach Art und Grösse des Kindesvermögens und nach den persönlichen Verhältnissen der Eltern für angezeigt, so ordnet sie die Inventaraufnahme oder die periodische Rechnungsstellung und Berichterstattung an.[^450]
+<sup>3</sup> Erachtet es die Kindesschutzbehörde nach Art und Grösse des Kindesvermögens und nach den persönlichen Verhältnissen der Eltern für angezeigt, so ordnet sie die Inventaraufnahme oder die periodische Rechnungsstellung und Berichterstattung an.[^462]
 
-##### B. Verwendung <br>der Erträge
+##### B. Verwendung der Erträge
 
-###### Art. 319[^451]
+###### Art. 319[^463]
 
 <sup>1</sup> Die Eltern dürfen die Erträge des Kindesvermögens für Unterhalt, Erziehung und Ausbildung des Kindes und, soweit es der Billigkeit entspricht, auch für die Bedürfnisse des Haushaltes verwenden.
 
@@ -3912,7 +3931,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ##### C. Anzehrung des Kindesvermögens
 
-###### Art. 320[^452]
+###### Art. 320[^464]
 
 <sup>1</sup> Abfindungen, Schadenersatz und ähnliche Leistungen dürfen in Teilbeträgen entsprechend den laufenden Bedürfnissen für den Unterhalt des Kindes verbraucht werden.
 
@@ -3922,7 +3941,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ##### I. Zuwendungen
 
-###### Art. 321[^453]
+###### Art. 321[^465]
 
 <sup>1</sup> Die Eltern dürfen Erträge des Kindesvermögens nicht verbrauchen, wenn es dem Kind mit dieser ausdrücklichen Auflage oder unter der Bestimmung zinstragender Anlage oder als Spargeld zugewendet worden ist.
 
@@ -3930,7 +3949,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ##### II. Pflichtteil
 
-###### Art. 322[^454]
+###### Art. 322[^466]
 
 <sup>1</sup> Durch Verfügung von Todes wegen kann auch der Pflichtteil des Kindes von der elterlichen Verwaltung ausgenommen werden.
 
@@ -3938,7 +3957,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ##### III. Arbeitserwerb, Berufs- und Gewerbevermögen
 
-###### Art. 323[^455]
+###### Art. 323[^467]
 
 <sup>1</sup> Was das Kind durch eigene Arbeit erwirbt und was es von den Eltern aus seinem Vermögen zur Ausübung eines Berufes oder eines eigenen Gewerbes herausbekommt, steht unter seiner Verwaltung und Nutzung.
 
@@ -3948,7 +3967,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ##### I. Geeignete Massnahmen
 
-###### Art. 324[^456]
+###### Art. 324[^468]
 
 <sup>1</sup> Ist die sorgfältige Verwaltung nicht hinreichend gewährleistet, so trifft die Kindesschutzbehörde die geeigneten Massnahmen zum Schutz des Kindesvermögens.
 
@@ -3958,7 +3977,7 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ##### II. Entziehung der Verwaltung
 
-###### Art. 325[^457]
+###### Art. 325[^469]
 
 <sup>1</sup> Kann der Gefährdung des Kindesvermögens auf andere Weise nicht begegnet werden, so überträgt die Kindesschutzbehörde die Verwaltung einem Beistand.
 
@@ -3970,13 +3989,13 @@ Die Kantone sichern durch geeignete Vorschriften die zweckmässige Zusammenarbei
 
 ##### I. Rückerstattung
 
-###### Art. 326[^458]
+###### Art. 326[^470]
 
 Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermögen aufgrund einer Abrechnung dem volljährigen Kind oder seinem gesetzlichen Vertreter herauszugeben.
 
 ##### II. Verantwortlichkeit
 
-###### Art. 327[^459]
+###### Art. 327[^471]
 
 <sup>1</sup> Für die Rückleistung sind die Eltern gleich einem Beauftragten verantwortlich.
 
@@ -3984,7 +4003,7 @@ Endet die elterliche Sorge oder Verwaltung, so haben die Eltern das Kindesvermö
 
 <sup>3</sup> Für die Beträge, die sie befugtermassen für das Kind oder den Haushalt verwendet haben, schulden sie keinen Ersatz.
 
-#### Fünfter Abschnitt:[^460] Minderjährige unter Vormundschaft
+#### Fünfter Abschnitt:[^472] Minderjährige unter Vormundschaft
 
 ##### A. Grundsatz
 
@@ -4016,23 +4035,23 @@ Das Kind unter Vormundschaft hat die gleiche Rechtsstellung wie das Kind unter e
 
 ##### A. Unterstützungspflichtige
 
-###### Art. 328[^461]
+###### Art. 328[^473]
 
 <sup>1</sup> Wer in günstigen Verhältnissen lebt, ist verpflichtet, Verwandte in auf- und absteigender Linie zu unterstützen, die ohne diesen Beistand in Not geraten würden.
 
-<sup>2</sup> Die Unterhaltspflicht der Eltern und des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners bleibt vorbehalten.[^462]
+<sup>2</sup> Die Unterhaltspflicht der Eltern und des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners bleibt vorbehalten.[^474]
 
-##### B. Umfang und Geltendmachung des Anspruches<sup>[^463]</sup>
+##### B. Umfang und Geltendmachung des Anspruches<sup>[^475]</sup>
 
 ###### Art. 329
 
 <sup>1</sup> Der Anspruch auf Unterstützung ist gegen die Pflichtigen in der Reihenfolge ihrer Erbberechtigung geltend zu machen und geht auf die Leistung, die zum Lebensunterhalt des Bedürftigen erforderlich und den Verhältnissen des Pflichtigen angemessen ist.
 
-<sup>1bis</sup> Kein Anspruch auf Unterstützung kann geltend gemacht werden, wenn die Notlage auf einer Einschränkung der Erwerbstätigkeit zur Betreuung eigener Kinder beruht.[^464]
+<sup>1bis</sup> Kein Anspruch auf Unterstützung kann geltend gemacht werden, wenn die Notlage auf einer Einschränkung der Erwerbstätigkeit zur Betreuung eigener Kinder beruht.[^476]
 
-<sup>2</sup> Erscheint die Heranziehung eines Pflichtigen wegen besonderer Umstände als unbillig, so kann das Gericht die Unterstützungspflicht ermässigen oder aufheben.[^465]
+<sup>2</sup> Erscheint die Heranziehung eines Pflichtigen wegen besonderer Umstände als unbillig, so kann das Gericht die Unterstützungspflicht ermässigen oder aufheben.[^477]
 
-<sup>3</sup> Die Bestimmungen über die Unterhaltsklage des Kindes und über den Übergang seines Unterhaltsanspruches auf das Gemeinwesen finden entsprechende Anwendung.[^466]
+<sup>3</sup> Die Bestimmungen über die Unterhaltsklage des Kindes und über den Übergang seines Unterhaltsanspruches auf das Gemeinwesen finden entsprechende Anwendung.[^478]
 
 ##### C. Unterhalt von Findelkindern
 
@@ -4050,7 +4069,7 @@ Das Kind unter Vormundschaft hat die gleiche Rechtsstellung wie das Kind unter e
 
 <sup>1</sup> Haben Personen, die in gemeinsamem Haushalte leben, nach Vorschrift des Gesetzes oder nach Vereinbarung oder Herkommen ein Familienhaupt, so steht diesem die Hausgewalt zu.
 
-<sup>2</sup> Die Hausgewalt erstreckt sich auf alle Personen, die als Verwandte[^467] und Verschwägerte oder auf Grund eines Vertragsverhältnisses als Arbeitnehmer oder in ähnlicher Stellung in dem gemeinsamen Haushalte leben.[^468]
+<sup>2</sup> Die Hausgewalt erstreckt sich auf alle Personen, die als Verwandte[^479] und Verschwägerte oder auf Grund eines Vertragsverhältnisses als Arbeitnehmer oder in ähnlicher Stellung in dem gemeinsamen Haushalte leben.[^480]
 
 ##### B. Wirkung
 
@@ -4068,9 +4087,9 @@ Das Kind unter Vormundschaft hat die gleiche Rechtsstellung wie das Kind unter e
 
 ###### Art. 333
 
-<sup>1</sup> Verursacht ein Hausgenosse, der minderjährig oder geistig behindert ist, unter umfassender Beistandschaft steht oder an einer psychischen Störung leidet, einen Schaden, so ist das Familienhaupt dafür haftbar, insofern es nicht darzutun vermag, dass es das übliche und durch die Umstände gebotene Mass von Sorgfalt in der Beaufsichtigung beobachtet hat.[^469]
+<sup>1</sup> Verursacht ein Hausgenosse, der minderjährig oder geistig behindert ist, unter umfassender Beistandschaft steht oder an einer psychischen Störung leidet, einen Schaden, so ist das Familienhaupt dafür haftbar, insofern es nicht darzutun vermag, dass es das übliche und durch die Umstände gebotene Mass von Sorgfalt in der Beaufsichtigung beobachtet hat.[^481]
 
-<sup>2</sup> Das Familienhaupt ist verpflichtet, dafür zu sorgen, dass aus dem Zustand eines Hausgenossen mit einer geistigen Behinderung oder einer psychischen Störung weder für diesen selbst noch für andere Gefahr oder Schaden erwächst.[^470]
+<sup>2</sup> Das Familienhaupt ist verpflichtet, dafür zu sorgen, dass aus dem Zustand eines Hausgenossen mit einer geistigen Behinderung oder einer psychischen Störung weder für diesen selbst noch für andere Gefahr oder Schaden erwächst.[^482]
 
 <sup>3</sup> Nötigenfalls soll es bei der zuständigen Behörde zwecks Anordnung der erforderlichen Vorkehrungen Anzeige machen.
 
@@ -4078,15 +4097,15 @@ Das Kind unter Vormundschaft hat die gleiche Rechtsstellung wie das Kind unter e
 
 ##### 1. Voraussetzungen
 
-###### Art. 334[^471]
+###### Art. 334[^483]
 
-<sup>1</sup> Volljährige Kinder oder Grosskinder, die ihren Eltern oder Grosseltern in gemeinsamem Haushalt ihre Arbeit oder ihre Einkünfte zugewendet haben, können hierfür eine angemessene Entschädigung verlangen.[^472]
+<sup>1</sup> Volljährige Kinder oder Grosskinder, die ihren Eltern oder Grosseltern in gemeinsamem Haushalt ihre Arbeit oder ihre Einkünfte zugewendet haben, können hierfür eine angemessene Entschädigung verlangen.[^484]
 
 <sup>2</sup> Im Streitfalle entscheidet das Gericht über die Höhe der Entschädigung, ihre Sicherung und die Art und Weise der Bezahlung.
 
 ##### 2. Geltendmachung
 
-###### Art. 334<sup>bis</sup>[^473]
+###### Art. 334<sup>bis</sup> [^485]
 
 <sup>1</sup> Die den Kindern oder Grosskindern zustehende Entschädigung kann mit dem Tode des Schuldners geltend gemacht werden.
 
@@ -4230,11 +4249,11 @@ Die Aufhebung der Gemeinderschaft erfolgt:
 
 <sup>3</sup> Im Übrigen steht die Ertragsgemeinderschaft unter den Regeln der Gemeinderschaft mit gemeinsamer Wirtschaft.
 
-###### Art. 349–358[^474]
+###### Art. 349–358[^486]
 
-###### Art. 359[^475]
+###### Art. 359[^487]
 
-## Dritte Abteilung:[^476] Der Erwachsenenschutz
+## Dritte Abteilung:[^488] Der Erwachsenenschutz
 
 ### Zehnter Titel: Die eigene Vorsorge und Massnahmen von Gesetzes wegen
 
@@ -4289,7 +4308,7 @@ Liegt ein Vorsorgeauftrag vor, so prüft die Erwachsenenschutzbehörde, ob:
 - 3. die beauftragte Person für ihre Aufgaben geeignet ist; und
 - 4. weitere Massnahmen des Erwachsenenschutzes erforderlich sind.
 
-<sup>3</sup> Nimmt die beauftragte Person den Vorsorgeauftrag an, so weist die Behörde sie auf ihre Pflichten nach den Bestimmungen des Obligationenrechts[^477] über den Auftrag hin und händigt ihr eine Urkunde aus, die ihre Befugnisse wiedergibt.
+<sup>3</sup> Nimmt die beauftragte Person den Vorsorgeauftrag an, so weist die Behörde sie auf ihre Pflichten nach den Bestimmungen des Obligationenrechts[^489] über den Auftrag hin und händigt ihr eine Urkunde aus, die ihre Befugnisse wiedergibt.
 
 ##### D. Auslegung und Ergänzung
 
@@ -4301,7 +4320,7 @@ Die beauftragte Person kann die Erwachsenenschutzbehörde um Auslegung des Vorso
 
 ###### Art. 365
 
-<sup>1</sup> Die beauftragte Person vertritt im Rahmen des Vorsorgeauftrags die auftraggebende Person und nimmt ihre Aufgaben nach den Bestimmungen des Obligationenrechts[^478] über den Auftrag sorgfältig wahr.
+<sup>1</sup> Die beauftragte Person vertritt im Rahmen des Vorsorgeauftrags die auftraggebende Person und nimmt ihre Aufgaben nach den Bestimmungen des Obligationenrechts[^490] über den Auftrag sorgfältig wahr.
 
 <sup>2</sup> Müssen Geschäfte besorgt werden, die vom Vorsorgeauftrag nicht erfasst sind, oder hat die beauftragte Person in einer Angelegenheit Interessen, die denen der betroffenen Person widersprechen, so benachrichtigt die beauftragte Person unverzüglich die Erwachsenenschutzbehörde.
 
@@ -4411,7 +4430,7 @@ Das Vertretungsrecht umfasst:
 
 ###### Art. 375
 
-Auf die Ausübung des Vertretungsrechts sind die Bestimmungen des Obligationenrechts[^479] über den Auftrag sinngemäss anwendbar.
+Auf die Ausübung des Vertretungsrechts sind die Bestimmungen des Obligationenrechts[^491] über den Auftrag sinngemäss anwendbar.
 
 ##### C. Einschreiten der Erwachsenenschutzbehörde
 
@@ -4644,7 +4663,7 @@ Erscheint die Errichtung einer Beistandschaft wegen des Umfangs der Aufgaben als
 
 <sup>3</sup> Ohne die Handlungsfähigkeit der betroffenen Person einzuschränken, kann ihr die Erwachsenenschutzbehörde den Zugriff auf einzelne Vermögenswerte entziehen.
 
-<sup>4</sup> …[^480]
+<sup>4</sup> …[^492]
 
 ##### C. Mitwirkungsbeistandschaft
 
@@ -4688,7 +4707,7 @@ Die Begleit-, die Vertretungs- und die Mitwirkungsbeistandschaft können miteina
 
 <sup>1</sup> Die Erwachsenenschutzbehörde ernennt als Beistand oder Beiständin eine natürliche Person, die für die vorgesehenen Aufgaben persönlich und fachlich geeignet ist, die dafür erforderliche Zeit einsetzen kann und die Aufgaben selber wahrnimmt. Bei besonderen Umständen können mehrere Personen ernannt werden.
 
-<sup>2</sup> Die Person darf nur mit ihrem Einverständnis ernannt werden.[^481]
+<sup>2</sup> Die Person darf nur mit ihrem Einverständnis ernannt werden.[^493]
 
 <sup>3</sup> Die Erwachsenenschutzbehörde sorgt dafür, dass der Beistand oder die Beiständin die erforderliche Instruktion, Beratung und Unterstützung erhält.
 
@@ -4808,7 +4827,7 @@ Der Beistand oder die Beiständin stellt der betroffenen Person aus deren Vermö
 
 ###### Art. 413
 
-<sup>1</sup> Der Beistand oder die Beiständin hat bei der Erfüllung der Aufgaben die gleiche Sorgfaltspflicht wie eine beauftragte Person nach den Bestimmungen des Obligationenrechts[^482].
+<sup>1</sup> Der Beistand oder die Beiständin hat bei der Erfüllung der Aufgaben die gleiche Sorgfaltspflicht wie eine beauftragte Person nach den Bestimmungen des Obligationenrechts[^494].
 
 <sup>2</sup> Der Beistand oder die Beiständin ist zur Verschwiegenheit verpflichtet, soweit nicht überwiegende Interessen entgegenstehen.
 
@@ -4981,7 +5000,7 @@ Will eine Person, die an einer psychischen Störung leidet und freiwillig in ein
 
 ###### Art. 429
 
-<sup>1</sup> Die Kantone können Ärzte und Ärztinnen bezeichnen, die neben der Erwachsenenschutzbehörde eine Unterbringung während einer vom kantonalen Recht festgelegten Dauer anordnen dürfen. Die Dauer darf höchstens sechs Wochen betragen.
+<sup>1</sup> Die Kantone können Ärztinnen und Ärzte bezeichnen, die neben der Erwachsenenschutzbehörde eine Unterbringung während einer vom kantonalen Recht festgelegten Dauer anordnen dürfen. Die Dauer darf höchstens sechs Wochen betragen.
 
 <sup>2</sup> Die ärztliche Unterbringung fällt spätestens nach Ablauf der festgelegten Dauer dahin, sofern nicht ein vollstreckbarer Unterbringungsentscheid der Erwachsenenschutzbehörde vorliegt.
 
@@ -5146,9 +5165,9 @@ Die betroffene oder eine ihr nahestehende Person kann in folgenden Fällen schri
 
 <sup>1</sup> Jede Person kann der Erwachsenenschutzbehörde Meldung erstatten, wenn eine Person hilfsbedürftig erscheint. Vorbehalten bleiben die Bestimmungen über das Berufsgeheimnis.
 
-<sup>2</sup> Wer in amtlicher Tätigkeit von einer solchen Person erfährt und der Hilfsbedürftigkeit im Rahmen seiner Tätigkeit nicht Abhilfe schaffen kann, ist meldepflichtig. Vorbehalten bleiben die Bestimmungen über das Berufsgeheimnis.[^483]
+<sup>2</sup> Wer in amtlicher Tätigkeit von einer solchen Person erfährt und der Hilfsbedürftigkeit im Rahmen seiner Tätigkeit nicht Abhilfe schaffen kann, ist meldepflichtig. Vorbehalten bleiben die Bestimmungen über das Berufsgeheimnis.[^495]
 
-<sup>3</sup> Die Kantone können weitere Meldepflichten vorsehen.[^484]
+<sup>3</sup> Die Kantone können weitere Meldepflichten vorsehen.[^496]
 
 ##### B. Prüfung der Zuständigkeit
 
@@ -5198,7 +5217,7 @@ Die betroffene oder eine ihr nahestehende Person kann in folgenden Fällen schri
 
 <sup>1</sup> Die am Verfahren beteiligten Personen und Dritte sind zur Mitwirkung bei der Abklärung des Sachverhalts verpflichtet. Die Erwachsenenschutzbehörde trifft die zur Wahrung schutzwürdiger Interessen erforderlichen Anordnungen. Nötigenfalls ordnet sie die zwangsweise Durchsetzung der Mitwirkungspflicht an.
 
-<sup>2</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Hebammen und Entbindungspfleger, Chiropraktoren, Psychologen sowie ihre Hilfspersonen sind nur dann zur Mitwirkung verpflichtet, wenn die geheimnisberechtigte Person sie dazu ermächtigt hat oder die vorgesetzte Behörde oder die Aufsichtsbehörde sie auf eigenes Gesuch oder auf Gesuch der Erwachsenenschutzbehörde vom Berufsgeheimnis entbunden hat.[^485]
+<sup>2</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Apothekerinnen und Apotheker, Hebammen und Entbindungspfleger, Chiropraktoren, Psychologen sowie ihre Hilfspersonen sind nur dann zur Mitwirkung verpflichtet, wenn die geheimnisberechtigte Person sie dazu ermächtigt hat oder die vorgesetzte Behörde oder die Aufsichtsbehörde sie auf eigenes Gesuch oder auf Gesuch der Erwachsenenschutzbehörde vom Berufsgeheimnis entbunden hat.[^497]
 
 <sup>3</sup> Nicht zur Mitwirkung verpflichtet sind Geistliche, Rechtsanwältinnen und Rechtsanwälte, Verteidigerinnen und Verteidiger, Mediatorinnen und Mediatoren sowie ehemalige Beiständinnen und Beistände, die für das Verfahren ernannt wurden.
 
@@ -5228,7 +5247,7 @@ Die Erwachsenenschutzbehörde ordnet wenn nötig die Vertretung der betroffenen 
 
 ##### J. Mitteilungspflicht
 
-###### Art. 449c[^486]
+###### Art. 449c[^498]
 
 <sup>1</sup>
 
@@ -5249,7 +5268,7 @@ Die Erwachsenenschutzbehörde teilt unverzüglich folgenden Behörden ihre Entsc
   - b. sie für eine volljährige Person eine Beistandschaft errichtet hat, welche Vermögensverwaltungsbefugnisse umfasst oder die Handlungsfähigkeit entzieht oder einschränkt, oder
   - c. für eine dauernd urteilsunfähige Person ein Vorsorgeauftrag wirksam geworden ist;
 - 4.
-  der ausstellenden Behörde nach dem Ausweisgesetz vom 22. Juni 2001[^487], wenn sie:
+  der ausstellenden Behörde nach dem Ausweisgesetz vom 22. Juni 2001[^499], wenn sie:
   - a. für eine minderjährige Person eine Vormundschaft errichtet hat oder die elterliche Sorge in Bezug auf den Antrag auf Ausstellung eines Ausweises eingeschränkt hat, oder
   - b. für eine volljährige Person eine Beistandschaft errichtet hat, welche die Handlungsfähigkeit in Bezug auf den Antrag auf Ausstellung eines Ausweises einschränkt;
 - 5. dem Grundbuchamt als Anmeldung für eine Anmerkung, wenn sie für eine Person eine Beistandschaft errichtet hat, welche die Verfügungsfähigkeit über ein Grundstück einschränkt oder entzieht.
@@ -5350,7 +5369,7 @@ Im Übrigen sind die Bestimmungen der Zivilprozessordnung sinngemäss anwendbar,
 
 <sup>1</sup> Die Erwachsenenschutzbehörde ist zur Verschwiegenheit verpflichtet, soweit nicht überwiegende Interessen entgegenstehen.
 
-<sup>2</sup> Wer ein Interesse glaubhaft macht, kann von der Erwachsenenschutzbehörde Auskunft über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes verlangen. Der Bundesrat sorgt dafür, dass die entsprechenden Auskünfte einfach, rasch und einheitlich erteilt werden. Er erlässt dafür eine Verordnung.[^488]
+<sup>2</sup> Wer ein Interesse glaubhaft macht, kann von der Erwachsenenschutzbehörde Auskunft über das Vorliegen und die Wirkungen einer Massnahme des Erwachsenenschutzes verlangen. Der Bundesrat sorgt dafür, dass die entsprechenden Auskünfte einfach, rasch und einheitlich erteilt werden. Er erlässt dafür eine Verordnung.[^500]
 
 ##### B. Wirkung der Massnahmen gegenüber Dritten
 
@@ -5388,9 +5407,9 @@ Im Übrigen sind die Bestimmungen der Zivilprozessordnung sinngemäss anwendbar,
 
 ###### Art. 455
 
-<sup>1</sup> Der Anspruch auf Schadenersatz oder Genugtuung verjährt nach den Bestimmungen des Obligationenrechts[^489] über die unerlaubten Handlungen.[^490]
+<sup>1</sup> Der Anspruch auf Schadenersatz oder Genugtuung verjährt nach den Bestimmungen des Obligationenrechts[^501] über die unerlaubten Handlungen.[^502]
 
-<sup>2</sup> Hat die Person, die den Schaden verursacht hat, durch ihr Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz oder Genugtuung frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.[^491]
+<sup>2</sup> Hat die Person, die den Schaden verursacht hat, durch ihr Verhalten eine strafbare Handlung begangen, so verjährt der Anspruch auf Schadenersatz oder Genugtuung frühestens mit Eintritt der strafrechtlichen Verfolgungsverjährung. Tritt diese infolge eines erstinstanzlichen Strafurteils nicht mehr ein, so verjährt der Anspruch frühestens mit Ablauf von drei Jahren seit Eröffnung des Urteils.[^503]
 
 <sup>3</sup> Beruht die Verletzung auf der Anordnung oder Durchführung einer Dauermassnahme, so beginnt die Verjährung des Anspruchs gegenüber dem Kanton nicht vor dem Wegfall der Dauermassnahme oder ihrer Weiterführung durch einen anderen Kanton.
 
@@ -5398,7 +5417,7 @@ Im Übrigen sind die Bestimmungen der Zivilprozessordnung sinngemäss anwendbar,
 
 ###### Art. 456
 
-Die Haftung der vorsorgebeauftragten Person sowie diejenige des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners einer urteilsunfähigen Person oder des Vertreters oder der Vertreterin bei medizinischen Massnahmen, soweit es sich nicht um den Beistand oder die Beiständin handelt, richtet sich nach den Bestimmungen des Obligationenrechts[^492] über den Auftrag.
+Die Haftung der vorsorgebeauftragten Person sowie diejenige des Ehegatten, der eingetragenen Partnerin oder des eingetragenen Partners einer urteilsunfähigen Person oder des Vertreters oder der Vertreterin bei medizinischen Massnahmen, soweit es sich nicht um den Beistand oder die Beiständin handelt, richtet sich nach den Bestimmungen des Obligationenrechts[^504] über den Auftrag.
 
 # Dritter Teil: Das Erbrecht
 
@@ -5406,7 +5425,7 @@ Die Haftung der vorsorgebeauftragten Person sowie diejenige des Ehegatten, der e
 
 ### Dreizehnter Titel: Die gesetzlichen Erben
 
-#### A. Verwandte<sup>[^493]</sup> <br>Erben
+#### A. Verwandte<sup>[^505]</sup> <br>Erben
 
 ##### I. Nachkommen
 
@@ -5446,15 +5465,15 @@ Die Haftung der vorsorgebeauftragten Person sowie diejenige des Ehegatten, der e
 
 ##### IV. Umfang der Erbberechtigung
 
-###### Art. 460[^494]
+###### Art. 460[^506]
 
 Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 
-###### Art. 461[^495]
+###### Art. 461[^507]
 
 #### B. Überlebende Ehegatten und überlebende eingetragene Partnerinnen oder Partner
 
-###### Art. 462[^496]
+###### Art. 462[^508]
 
 Überlebende Ehegatten und überlebende eingetragene Partnerinnen oder Partner erhalten:
 
@@ -5462,15 +5481,15 @@ Mit dem Stamm der Grosseltern hört die Erbberechtigung der Verwandten auf.
 - 2. wenn sie mit Erben des elterlichen Stammes zu teilen haben, drei Viertel der Erbschaft;
 - 3. wenn auch keine Erben des elterlichen Stammes vorhanden sind, die ganze Erbschaft.
 
-###### Art. 463–464[^497]
+###### Art. 463–464[^509]
 
 #### C. …
 
-###### Art. 465[^498]
+###### Art. 465[^510]
 
 #### D. Gemeinwesen
 
-###### Art. 466[^499]
+###### Art. 466[^511]
 
 Hinterlässt der Erblasser keine Erben, so fällt die Erbschaft an den Kanton, in dem der Erblasser den letzten Wohnsitz gehabt hat, oder an die Gemeinde, die von der Gesetzgebung dieses Kantons als berechtigt bezeichnet wird.
 
@@ -5486,7 +5505,7 @@ Wer urteilsfähig ist und das 18. Altersjahr zurückgelegt hat, ist befugt, unte
 
 ##### B. Erbvertrag
 
-###### Art. 468[^500]
+###### Art. 468[^512]
 
 <sup>1</sup> Wer urteilsfähig ist und das 18. Altersjahr zurückgelegt hat, kann als Erblasser einen Erbvertrag abschliessen.
 
@@ -5510,19 +5529,19 @@ Wer urteilsfähig ist und das 18. Altersjahr zurückgelegt hat, ist befugt, unte
 
 ###### Art. 470
 
-<sup>1</sup> Wer Nachkommen, den Ehegatten, die eingetragene Partnerin oder den eingetragenen Partner hinterlässt, kann bis zu deren Pflichtteil über sein Vermögen von Todes wegen verfügen.[^501]
+<sup>1</sup> Wer Nachkommen, den Ehegatten, die eingetragene Partnerin oder den eingetragenen Partner hinterlässt, kann bis zu deren Pflichtteil über sein Vermögen von Todes wegen verfügen.[^513]
 
 <sup>2</sup> Wer keine der genannten Erben hinterlässt, kann über sein ganzes Vermögen von Todes wegen verfügen.
 
 ##### II. Pflichtteil
 
-###### Art. 471[^502]
+###### Art. 471[^514]
 
 Der Pflichtteil beträgt die Hälfte des gesetzlichen Erbanspruchs.
 
 ##### III. Verlust des Pflichtteilsanspruchs im Scheidungsverfahren
 
-###### Art. 472[^503]
+###### Art. 472[^515]
 
 <sup>1</sup>
 
@@ -5537,7 +5556,7 @@ Ist beim Tod des Erblassers ein Scheidungsverfahren hängig, so verliert der üb
 
 ##### IV. Nutzniessung
 
-###### Art. 473[^504]
+###### Art. 473[^516]
 
 <sup>1</sup> Unabhängig von einer allfälligen Verfügung über den verfügbaren Teil kann der Erblasser dem überlebenden Ehegatten, der überlebenden eingetragenen Partnerin oder dem überlebenden eingetragenen Partner durch Verfügung von Todes wegen gegenüber den gemeinsamen Nachkommen die Nutzniessung am ganzen ihnen zufallenden Teil der Erbschaft zuwenden.
 
@@ -5563,7 +5582,7 @@ Die Zuwendungen unter Lebenden werden insoweit zum Vermögen hinzugerechnet, als
 
 ##### 3. Versicherung und gebundene Selbstvorsorge
 
-###### Art. 476[^505]
+###### Art. 476[^517]
 
 <sup>1</sup> Ist ein auf den Tod des Erblassers gestellter Versicherungsanspruch, einschliesslich eines solchen Anspruchs aus der gebundenen Selbstvorsorge, mit Verfügung unter Lebenden oder von Todes wegen zugunsten eines Dritten begründet oder bei Lebzeiten des Erblassers unentgeltlich auf einen Dritten übertragen worden, so wird der Rückkaufswert des Versicherungsanspruchs im Zeitpunkt des Todes des Erblassers zu dessen Vermögen hinzugerechnet.
 
@@ -5577,7 +5596,7 @@ Die Zuwendungen unter Lebenden werden insoweit zum Vermögen hinzugerechnet, als
 
 Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflichtteil zu entziehen:
 
-- 1.[^506] wenn der Erbe gegen den Erblasser oder gegen eine diesem nahe verbundene Person eine schwere Straftat begangen hat;
+- 1.[^518] wenn der Erbe gegen den Erblasser oder gegen eine diesem nahe verbundene Person eine schwere Straftat begangen hat;
 - 2. wenn er gegenüber dem Erblasser oder einem von dessen Angehörigen die ihm obliegenden familienrechtlichen Pflichten schwer verletzt hat.
 
 ##### II. Wirkung
@@ -5628,7 +5647,7 @@ Der Erblasser ist befugt, durch Verfügung von Todes wegen einem Erben den Pflic
 
 <sup>3</sup> Sind sie lediglich für andere Personen lästig oder sind sie unsinnig, so werden sie als nicht vorhanden betrachtet.
 
-<sup>4</sup> Wird ein Tier mit einer Zuwendung von Todes wegen bedacht, so gilt die entsprechende Verfügung als Auflage, für das Tier tiergerecht zu sorgen.[^507]
+<sup>4</sup> Wird ein Tier mit einer Zuwendung von Todes wegen bedacht, so gilt die entsprechende Verfügung als Auflage, für das Tier tiergerecht zu sorgen.[^519]
 
 ##### C. Erbeinsetzung
 
@@ -5728,7 +5747,7 @@ Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, d
 
 ##### V. Urteilsunfähige Nachkommen
 
-###### Art. 492a[^508]
+###### Art. 492a[^520]
 
 <sup>1</sup> Ist ein Nachkomme dauernd urteilsunfähig und hinterlässt er weder Nachkommen noch einen Ehegatten, so kann der Erblasser eine Nacherbeneinsetzung auf den Überrest anordnen.
 
@@ -5757,7 +5776,7 @@ Der Erblasser kann in seiner Verfügung eine oder mehrere Personen bezeichnen, d
 Verfügungen von Todes wegen und Zuwendungen unter Lebenden, mit Ausnahme der üblichen Gelegenheitsgeschenke, unterliegen jedoch der Anfechtung, soweit sie:
 
 - 1. mit den Verpflichtungen aus dem Erbvertrag nicht vereinbar sind, namentlich wenn sie die erbvertraglichen Begünstigungen schmälern; und
-- 2. im Erbvertrag nicht vorbehalten worden sind.[^509]
+- 2. im Erbvertrag nicht vorbehalten worden sind.[^521]
 
 ##### II. Erbverzicht
 
@@ -5837,7 +5856,7 @@ Die öffentliche letztwillige Verfügung erfolgt unter Mitwirkung von zwei Zeuge
 
 ###### Art. 503
 
-<sup>1</sup> Personen, die nicht handlungsfähig sind, die sich infolge eines strafgerichtlichen Urteils nicht im Besitz der bürgerlichen Ehren und Rechte[^510] befinden, oder die des Schreibens und Lesens unkundig sind, sowie die Verwandten[^511] in gerader Linie und Geschwister des Erblassers und deren Ehegatten und der Ehegatte des Erblassers selbst können bei der Errichtung der öffentlichen Verfügung weder als beurkundender Beamter noch als Zeugen mitwirken.
+<sup>1</sup> Personen, die nicht handlungsfähig sind, die sich infolge eines strafgerichtlichen Urteils nicht im Besitz der bürgerlichen Ehren und Rechte[^522] befinden, oder die des Schreibens und Lesens unkundig sind, sowie die Verwandten[^523] in gerader Linie und Geschwister des Erblassers und deren Ehegatten und der Ehegatte des Erblassers selbst können bei der Errichtung der öffentlichen Verfügung weder als beurkundender Beamter noch als Zeugen mitwirken.
 
 <sup>2</sup> Der beurkundende Beamte und die Zeugen sowie die Verwandten in gerader Linie und die Geschwister oder Ehegatten dieser Personen dürfen in der Verfügung nicht bedacht werden.
 
@@ -5851,7 +5870,7 @@ Die Kantone haben dafür zu sorgen, dass die mit der Beurkundung betrauten Beamt
 
 ###### Art. 505
 
-<sup>1</sup> Die eigenhändige letztwillige Verfügung ist vom Erblasser von Anfang bis zu Ende mit Einschluss der Angabe von Jahr, Monat und Tag der Errichtung von Hand niederzuschreiben sowie mit seiner Unterschrift zu versehen.[^512]
+<sup>1</sup> Die eigenhändige letztwillige Verfügung ist vom Erblasser von Anfang bis zu Ende mit Einschluss der Angabe von Jahr, Monat und Tag der Errichtung von Hand niederzuschreiben sowie mit seiner Unterschrift zu versehen.[^524]
 
 <sup>2</sup> Die Kantone haben dafür zu sorgen, dass solche Verfügungen offen oder verschlossen einer Amtsstelle zur Aufbewahrung übergeben werden können.
 
@@ -5937,7 +5956,7 @@ Wird es dem Erblasser nachträglich möglich, sich einer der andern Verfügungsf
 
 ###### Art. 514
 
-Wer auf Grund eines Erbvertrages Leistungen unter Lebenden zu fordern hat, kann, wenn sie nicht vertragsgemäss erfüllt oder sichergestellt werden, nach den Bestimmungen des Obligationenrechtes[^513] den Rücktritt erklären.
+Wer auf Grund eines Erbvertrages Leistungen unter Lebenden zu fordern hat, kann, wenn sie nicht vertragsgemäss erfüllt oder sichergestellt werden, nach den Bestimmungen des Obligationenrechtes[^525] den Rücktritt erklären.
 
 ##### 2. Vorabsterben des Erben
 
@@ -5995,7 +6014,7 @@ Eine Verfügung von Todes wegen wird auf erhobene Klage für ungültig erklärt:
 
 ##### II. Bei Formmangel
 
-##### 1. Im Allgemeinen<sup>[^514]</sup>
+##### 1. Im Allgemeinen<sup>[^526]</sup>
 
 ###### Art. 520
 
@@ -6007,7 +6026,7 @@ Eine Verfügung von Todes wegen wird auf erhobene Klage für ungültig erklärt:
 
 ##### 2. Bei eigenhändiger letztwilliger Verfügung
 
-###### Art. 520a[^515]
+###### Art. 520a[^527]
 
 Liegt der Mangel einer eigenhändigen letztwilligen Verfügung darin, dass Jahr, Monat oder Tag nicht oder unrichtig angegeben sind, so kann sie nur dann für ungültig erklärt werden, wenn sich die erforderlichen zeitlichen Angaben nicht auf andere Weise feststellen lassen und das Datum für die Beurteilung der Verfügungsfähigkeit, der Reihenfolge mehrerer Verfügungen oder einer anderen, die Gültigkeit der Verfügung betreffenden Frage notwendig ist.
 
@@ -6027,7 +6046,7 @@ Liegt der Mangel einer eigenhändigen letztwilligen Verfügung darin, dass Jahr,
 
 ##### 1. Im Allgemeinen
 
-###### Art. 522[^516]
+###### Art. 522[^528]
 
 <sup>1</sup>
 
@@ -6041,7 +6060,7 @@ Die Erben, die dem Werte nach weniger als ihren Pflichtteil erhalten, können di
 
 ##### 2.Pflichtteilsberechtigte
 
-###### Art. 523[^517]
+###### Art. 523[^529]
 
 Bei pflichtteilsberechtigten Erben werden Erwerbungen gemäss der gesetzlichen Erbfolge und Zuwendungen von Todes wegen im Verhältnis der Beträge herabgesetzt, die ihren Pflichtteil übersteigen.
 
@@ -6092,7 +6111,7 @@ Der Herabsetzung unterliegen wie die Verfügungen von Todes wegen:
 
 ##### 4. Versicherung und gebundene Selbstvorsorge
 
-###### Art. 529[^518]
+###### Art. 529[^530]
 
 <sup>1</sup> Versicherungsansprüche auf den Tod des Erblassers, einschliesslich solcher Ansprüche aus der gebundenen Selbstvorsorge, die durch Verfügung unter Lebenden oder von Todes wegen zugunsten eines Dritten begründet oder bei Lebzeiten des Erblassers unentgeltlich auf einen Dritten übertragen worden sind, unterliegen der Herabsetzung mit ihrem Rückkaufswert.
 
@@ -6106,13 +6125,13 @@ Hat der Erblasser seine Erbschaft mit Nutzniessungsansprüchen und Renten derart
 
 ##### 6. Bei Nacherbeneinsetzung
 
-###### Art. 531[^519]
+###### Art. 531[^531]
 
 Eine Nacherbeneinsetzung ist gegenüber einem pflichtteilsberechtigten Erben im Umfang des Pflichtteils ungültig; vorbehalten bleibt die Bestimmung über urteilsunfähige Nachkommen.
 
 ##### III. Durchführung
 
-###### Art. 532[^520]
+###### Art. 532[^532]
 
 <sup>1</sup>
 
@@ -6182,13 +6201,13 @@ Wird der Verzichtende auf Grund der Herabsetzung zu einer Rückleistung an die E
 
 <sup>2</sup> Insoweit den Zuwendungen und Teilungen, die bei Lebzeiten des Erblassers erfolgt sind, erbrechtliche Bedeutung zukommt, werden sie nach dem Stande der Erbschaft berücksichtigt, wie er beim Tode des Erblassers vorhanden ist.
 
-#### B. Ort der Eröffnung<sup>[^521]</sup>
+#### B. Ort der Eröffnung<sup>[^533]</sup>
 
 ###### Art. 538
 
 <sup>1</sup> Die Eröffnung des Erbganges erfolgt für die Gesamtheit des Vermögens am letzten Wohnsitze des Erblassers.
 
-<sup>2</sup> …[^522]
+<sup>2</sup> …[^534]
 
 #### C. Voraussetzungen auf Seite des Erben
 
@@ -6251,9 +6270,9 @@ Unwürdig, Erbe zu sein oder aus einer Verfügung von Todes wegen irgendetwas zu
 
 <sup>1</sup> Das Kind ist vom Zeitpunkt der Empfängnis an unter dem Vorbehalt erbfähig, dass es lebendig geboren wird.
 
-<sup>1bis</sup> Erfordert es die Wahrung seiner Interessen, so errichtet die Kindesschutzbehörde eine Beistandschaft.[^523]
+<sup>1bis</sup> Erfordert es die Wahrung seiner Interessen, so errichtet die Kindesschutzbehörde eine Beistandschaft.[^535]
 
-<sup>2</sup> Wird das Kind tot geboren, so fällt es für den Erbgang ausser Betracht.[^524]
+<sup>2</sup> Wird das Kind tot geboren, so fällt es für den Erbgang ausser Betracht.[^536]
 
 ##### 4. Nacherben
 
@@ -6321,11 +6340,11 @@ Unwürdig, Erbe zu sein oder aus einer Verfügung von Todes wegen irgendetwas zu
 
 ###### Art. 551
 
-<sup>1</sup> Die zuständige Behörde hat von Amtes wegen die zur Sicherung des Erbganges nötigen Massregeln zu treffen.[^525]
+<sup>1</sup> Die zuständige Behörde hat von Amtes wegen die zur Sicherung des Erbganges nötigen Massregeln zu treffen.[^537]
 
 <sup>2</sup> Solche Massregeln sind insbesondere in den vom Gesetze vorgesehenen Fällen die Siegelung der Erbschaft, die Aufnahme des Inventars, die Anordnung der Erbschaftsverwaltung und die Eröffnung der letztwilligen Verfügungen.
 
-<sup>3</sup> …[^526]
+<sup>3</sup> …[^538]
 
 ##### B. Siegelung der Erbschaft
 
@@ -6344,7 +6363,7 @@ Die Aufnahme eines Inventars wird angeordnet, wenn:
 - 1. ein minderjähriger Erbe unter Vormundschaft steht oder zu stellen ist;
 - 2. ein Erbe dauernd und ohne Vertretung abwesend ist;
 - 3. einer der Erben oder die Erwachsenenschutzbehörde es verlangt;
-- 4. ein volljähriger Erbe unter umfassender Beistandschaft steht oder unter sie zu stellen ist.[^527]
+- 4. ein volljähriger Erbe unter umfassender Beistandschaft steht oder unter sie zu stellen ist.[^539]
 
 <sup>2</sup> Sie erfolgt nach den Vorschriften des kantonalen Rechtes und ist in der Regel binnen zwei Monaten seit dem Tode des Erblassers durchzuführen.
 
@@ -6367,7 +6386,7 @@ Die Erbschaftsverwaltung wird angeordnet:
 
 <sup>2</sup> Hat der Erblasser einen Willensvollstrecker bezeichnet, so ist diesem die Verwaltung zu übergeben.
 
-<sup>3</sup> Stand die verstorbene Person unter einer Beistandschaft, welche die Vermögensverwaltung umfasst, so obliegt dem Beistand auch die Erbschaftsverwaltung, sofern nichts anderes angeordnet wird.[^528]
+<sup>3</sup> Stand die verstorbene Person unter einer Beistandschaft, welche die Vermögensverwaltung umfasst, so obliegt dem Beistand auch die Erbschaftsverwaltung, sofern nichts anderes angeordnet wird.[^540]
 
 ##### II. Bei unbekannten Erben
 
@@ -6431,7 +6450,7 @@ Die Erbschaftsverwaltung wird angeordnet:
 
 ##### II. …
 
-###### Art. 561[^529]
+###### Art. 561[^541]
 
 ##### III. Vermächtnisnehmer
 
@@ -6655,7 +6674,7 @@ Schlägt ein Vermächtnisnehmer das Vermächtnis aus, so fällt es zugunsten des
 
 <sup>1</sup> Die Betreibung für die Schulden des Erblassers ist während der Dauer des Inventars ausgeschlossen.
 
-<sup>2</sup> …[^530]
+<sup>2</sup> …[^542]
 
 <sup>3</sup> Prozesse können mit Ausnahme von dringenden Fällen weder fortgesetzt noch angehoben werden.
 
@@ -6769,7 +6788,7 @@ Ist die Erbschaft überschuldet, so erfolgt die Liquidation durch das Konkursamt
 
 <sup>1</sup> Wer auf eine Erbschaft oder auf Erbschaftssachen als gesetzlicher oder eingesetzter Erbe ein besseres Recht zu haben glaubt als der Besitzer, ist befugt, sein Recht mit der Erbschaftsklage geltend zu machen.
 
-<sup>2</sup> …[^531]
+<sup>2</sup> …[^543]
 
 ##### B. Wirkung
 
@@ -6815,7 +6834,7 @@ Die Klage des Vermächtnisnehmers verjährt mit dem Ablauf von zehn Jahren, von 
 
 <sup>1</sup> Für die Schulden des Erblassers werden die Erben solidarisch haftbar.
 
-<sup>2</sup> Die angemessene Entschädigung, die den Kindern oder Grosskindern für Zuwendungen an den mit dem Erblasser gemeinsam geführten Haushalt geschuldet wird, ist zu den Erbschaftsschulden zu rechnen, soweit dadurch nicht eine Überschuldung der Erbschaft entsteht.[^532]
+<sup>2</sup> Die angemessene Entschädigung, die den Kindern oder Grosskindern für Zuwendungen an den mit dem Erblasser gemeinsam geführten Haushalt geschuldet wird, ist zu den Erbschaftsschulden zu rechnen, soweit dadurch nicht eine Überschuldung der Erbschaft entsteht.[^544]
 
 ##### B. Teilungsanspruch
 
@@ -6907,7 +6926,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 ##### IV. Zuweisung der Wohnung und des Hausrates an den überlebenden Ehegatten
 
-###### Art. 612a[^533]
+###### Art. 612a[^545]
 
 <sup>1</sup> Befinden sich das Haus oder die Wohnung, worin die Ehegatten gelebt haben, oder Hausratsgegenstände in der Erbschaft, so kann der überlebende Ehegatte verlangen, dass ihm das Eigentum daran auf Anrechnung zugeteilt wird.
 
@@ -6915,7 +6934,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 <sup>3</sup> An Räumlichkeiten, in denen der Erblasser einen Beruf ausübte oder ein Gewerbe betrieb und die ein Nachkomme zu dessen Weiterführung benötigt, kann der überlebende Ehegatte diese Rechte nicht beanspruchen; die Vorschriften des bäuerlichen Erbrechts bleiben vorbehalten.
 
-<sup>4</sup> Die gleiche Regelung gilt bei eingetragener Partnerschaft sinngemäss.[^534]
+<sup>4</sup> Die gleiche Regelung gilt bei eingetragener Partnerschaft sinngemäss.[^546]
 
 ##### D. Besondere Gegenstände
 
@@ -6931,7 +6950,7 @@ Erben, die zur Zeit des Todes des Erblassers in dessen Haushaltung ihren Unterha
 
 ##### I.<sup>bis</sup> Landwirtschaftliches Inventar
 
-###### Art. 613a[^535]
+###### Art. 613a[^547]
 
 Stirbt der Pächter eines landwirtschaftlichen Gewerbes und führt einer seiner Erben die Pacht allein weiter, so kann dieser verlangen, dass ihm das gesamte Inventar (Vieh, Gerätschaften, Vorräte usw.) unter Anrechnung auf seinen Erbteil zum Nutzwert zugewiesen wird.
 
@@ -6947,7 +6966,7 @@ Forderungen, die der Erblasser an einen der Erben gehabt hat, sind bei der Teilu
 
 Erhält ein Erbe bei der Teilung eine Erbschaftssache, die für Schulden des Erblassers verpfändet ist, so wird ihm auch die Pfandschuld überbunden.
 
-###### Art. 616[^536]
+###### Art. 616[^548]
 
 ##### IV. Grundstücke
 
@@ -6955,7 +6974,7 @@ Erhält ein Erbe bei der Teilung eine Erbschaftssache, die für Schulden des Erb
 
 ##### a. Anrechnungswert
 
-###### Art. 617[^537]
+###### Art. 617[^549]
 
 Grundstücke sind den Erben zum Verkehrswert anzurechnen, der ihnen im Zeitpunkt der Teilung zukommt.
 
@@ -6963,17 +6982,17 @@ Grundstücke sind den Erben zum Verkehrswert anzurechnen, der ihnen im Zeitpunkt
 
 ###### Art. 618
 
-<sup>1</sup> Können sich die Erben über den Anrechnungswert nicht verständigen, so wird er durch amtlich bestellte Sachverständige geschätzt.[^538]
+<sup>1</sup> Können sich die Erben über den Anrechnungswert nicht verständigen, so wird er durch amtlich bestellte Sachverständige geschätzt.[^550]
 
-<sup>2</sup> …[^539]
+<sup>2</sup> …[^551]
 
 ##### V. Landwirtschaftliche Gewerbe und Grundstücke
 
-###### Art. 619[^540]
+###### Art. 619[^552]
 
-Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundstücken gilt das Bundesgesetz vom 4. Oktober 1991[^541] über das bäuerliche Bodenrecht.
+Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundstücken gilt das Bundesgesetz vom 4. Oktober 1991[^553] über das bäuerliche Bodenrecht.
 
-###### Art. 620–625[^542]
+###### Art. 620–625[^554]
 
 #### Dritter Abschnitt: Die Ausgleichung
 
@@ -7025,7 +7044,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 <sup>1</sup> Die Auslagen des Erblassers für die Erziehung und Ausbildung einzelner Kinder sind, wenn kein anderer Wille des Erblassers nachgewiesen wird, der Ausgleichungspflicht nur insoweit unterworfen, als sie das übliche Mass übersteigen.
 
-<sup>2</sup> Kindern, die noch in der Ausbildung stehen oder die gebrechlich sind, ist bei der Teilung ein angemessener Vorausbezug einzuräumen.[^543]
+<sup>2</sup> Kindern, die noch in der Ausbildung stehen oder die gebrechlich sind, ist bei der Teilung ein angemessener Vorausbezug einzuräumen.[^555]
 
 ##### E. Gelegenheitsgeschenke
 
@@ -7033,7 +7052,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 Übliche Gelegenheitsgeschenke stehen nicht unter der Ausgleichungspflicht.
 
-###### Art. 633[^544]
+###### Art. 633[^556]
 
 #### Vierter Abschnitt: Abschluss und Wirkung der Teilung
 
@@ -7051,7 +7070,7 @@ Für die Übernahme und Anrechnung von landwirtschaftlichen Gewerben und Grundst
 
 ###### Art. 635
 
-<sup>1</sup> Verträge unter den Miterben über Abtretung der Erbanteile bedürfen zu ihrer Gültigkeit der schriftlichen Form.[^545]
+<sup>1</sup> Verträge unter den Miterben über Abtretung der Erbanteile bedürfen zu ihrer Gültigkeit der schriftlichen Form.[^557]
 
 <sup>2</sup> Werden sie von einem Erben mit einem Dritten abgeschlossen, so geben sie diesem kein Recht auf Mitwirkung bei der Teilung, sondern nur einen Anspruch auf den Anteil, der dem Erben aus der Teilung zugewiesen wird.
 
@@ -7109,7 +7128,7 @@ Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften über die Anf
 
 #### A. Inhalt des Eigentums
 
-##### I. Im Allgemeinen<sup>[^546]</sup>
+##### I. Im Allgemeinen<sup>[^558]</sup>
 
 ###### Art. 641
 
@@ -7119,7 +7138,7 @@ Die Anfechtung des Teilungsvertrages erfolgt nach den Vorschriften über die Anf
 
 ##### II. Tiere
 
-###### Art. 641a[^547]
+###### Art. 641a[^559]
 
 <sup>1</sup> Tiere sind keine Sachen.
 
@@ -7179,11 +7198,11 @@ Zugehör sind niemals solche bewegliche Sachen, die dem Besitzer der Hauptsache 
 
 ##### 2. Nutzungs- und Verwaltungsordnung
 
-###### Art. 647[^548]
+###### Art. 647[^560]
 
-<sup>1</sup> Die Miteigentümer können eine von den gesetzlichen Bestimmungen abweichende Nutzungs- und Verwaltungsordnung vereinbaren und darin vorsehen, dass diese mit Zustimmung der Mehrheit aller Miteigentümer geändert werden kann.[^549]
+<sup>1</sup> Die Miteigentümer können eine von den gesetzlichen Bestimmungen abweichende Nutzungs- und Verwaltungsordnung vereinbaren und darin vorsehen, dass diese mit Zustimmung der Mehrheit aller Miteigentümer geändert werden kann.[^561]
 
-<sup>1bis</sup> Eine Änderung von Bestimmungen der Nutzungs- und Verwaltungsordnung über die Zuteilung ausschliesslicher Nutzungsrechte bedarf zudem der Zustimmung der direkt betroffenen Miteigentümer.[^550]
+<sup>1bis</sup> Eine Änderung von Bestimmungen der Nutzungs- und Verwaltungsordnung über die Zuteilung ausschliesslicher Nutzungsrechte bedarf zudem der Zustimmung der direkt betroffenen Miteigentümer.[^562]
 
 <sup>2</sup>
 
@@ -7194,7 +7213,7 @@ Nicht aufheben oder beschränken können sie die jedem Miteigentümer zustehende
 
 ##### 3. Gewöhnliche Verwaltungshandlungen
 
-###### Art. 647a[^551]
+###### Art. 647a[^563]
 
 <sup>1</sup> Zu den gewöhnlichen Verwaltungshandlungen ist jeder Miteigentümer befugt, insbesondere zur Vornahme von Ausbesserungen, Anbau- und Erntearbeiten, zur kurzfristigen Verwahrung und Aufsicht sowie zum Abschluss der dazu dienenden Verträge und zur Ausübung der Befugnisse, die sich aus ihnen und aus den Miet‑, Pacht- und Werkverträgen ergeben, einschliesslich der Bezahlung und Entgegennahme von Geldbeträgen für die Gesamtheit.
 
@@ -7202,7 +7221,7 @@ Nicht aufheben oder beschränken können sie die jedem Miteigentümer zustehende
 
 ##### 4. Wichtigere Verwaltungshandlungen
 
-###### Art. 647b[^552]
+###### Art. 647b[^564]
 
 <sup>1</sup> Mit Zustimmung der Mehrheit aller Miteigentümer, die zugleich den grösseren Teil der Sache vertritt, können wichtigere Verwaltungshandlungen durchgeführt werden, insbesondere die Änderung der Kulturart oder Benutzungsweise, der Abschluss und die Auflösung von Miet- und Pachtverträgen, die Beteiligung an Bodenverbesserungen und die Bestellung eines Verwalters, dessen Zuständigkeit nicht auf gewöhnliche Verwaltungshandlungen beschränkt ist.
 
@@ -7212,13 +7231,13 @@ Nicht aufheben oder beschränken können sie die jedem Miteigentümer zustehende
 
 ##### a. Notwendige
 
-###### Art. 647c[^553]
+###### Art. 647c[^565]
 
 Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung des Wertes und der Gebrauchsfähigkeit der Sache nötig sind, können mit Zustimmung der Mehrheit aller Miteigentümer ausgeführt werden, soweit sie nicht als gewöhnliche Verwaltungshandlungen von jedem einzelnen vorgenommen werden dürfen.
 
 ##### b. Nützliche
 
-###### Art. 647d[^554]
+###### Art. 647d[^566]
 
 <sup>1</sup> Erneuerungs- und Umbauarbeiten, die eine Wertsteigerung oder Verbesserung der Wirtschaftlichkeit oder Gebrauchsfähigkeit der Sache bezwecken, bedürfen der Zustimmung der Mehrheit aller Miteigentümer, die zugleich den grösseren Teil der Sache vertritt.
 
@@ -7228,7 +7247,7 @@ Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung
 
 ##### c. Der Verschönerung und Bequemlichkeit dienende
 
-###### Art. 647e[^555]
+###### Art. 647e[^567]
 
 <sup>1</sup> Bauarbeiten, die lediglich der Verschönerung, der Ansehnlichkeit der Sache oder der Bequemlichkeit im Gebrauch dienen, dürfen nur mit Zustimmung aller Miteigentümer ausgeführt werden.
 
@@ -7236,7 +7255,7 @@ Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung
 
 ##### 6. Verfügung über die Sache
 
-###### Art. 648[^556]
+###### Art. 648[^568]
 
 <sup>1</sup> Jeder Miteigentümer ist befugt, die Sache insoweit zu vertreten, zu gebrauchen und zu nutzen, als es mit den Rechten der andern verträglich ist.
 
@@ -7246,25 +7265,25 @@ Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung
 
 ##### 7. Tragung der Kosten und Lasten
 
-###### Art. 649[^557]
+###### Art. 649[^569]
 
 <sup>1</sup> Die Verwaltungskosten, Steuern und anderen Lasten, die aus dem Miteigentum erwachsen oder auf der gemeinschaftlichen Sache ruhen, werden von den Miteigentümern, wo es nicht anders bestimmt ist, im Verhältnis ihrer Anteile getragen.
 
 <sup>2</sup> Hat ein Miteigentümer solche Ausgaben über diesen Anteil hinaus getragen, so kann er von den anderen nach dem gleichen Verhältnis Ersatz verlangen.
 
-##### 8. Verbindlichkeit von Regelungen und Anmerkung im Grundbuch[^558]
+##### 8. Verbindlichkeit von Regelungen und Anmerkung im Grundbuch[^570]
 
-###### Art. 649a[^559]
+###### Art. 649a[^571]
 
 <sup>1</sup> Die von den Miteigentümern vereinbarte Nutzungs- und Verwaltungsordnung und die von ihnen gefassten Verwaltungsbeschlüsse sowie die gerichtlichen Urteile und Verfügungen sind auch für den Rechtsnachfolger eines Miteigentümers und für den Erwerber eines dinglichen Rechtes an einem Miteigentumsanteil verbindlich.
 
-<sup>2</sup> Sie können bei Miteigentumsanteilen an Grundstücken im Grundbuch angemerkt werden.[^560]
+<sup>2</sup> Sie können bei Miteigentumsanteilen an Grundstücken im Grundbuch angemerkt werden.[^572]
 
 ##### 9. Ausschluss aus der Gemeinschaft
 
 ##### a. Miteigentümer
 
-###### Art. 649b[^561]
+###### Art. 649b[^573]
 
 <sup>1</sup> Der Miteigentümer kann durch gerichtliches Urteil aus der Gemeinschaft ausgeschlossen werden, wenn durch sein Verhalten oder das Verhalten von Personen, denen er den Gebrauch der Sache überlassen oder für die er einzustehen hat, Verpflichtungen gegenüber allen oder einzelnen Mitberechtigten so schwer verletzt werden, dass diesen die Fortsetzung der Gemeinschaft nicht zugemutet werden kann.
 
@@ -7274,7 +7293,7 @@ Unterhalts-, Wiederherstellungs- und Erneuerungsarbeiten, die für die Erhaltung
 
 ##### b. Andere Berechtigte
 
-###### Art. 649c[^562]
+###### Art. 649c[^574]
 
 Die Bestimmungen über den Ausschluss eines Miteigentümers sind auf den Nutzniesser und auf den Inhaber eines anderen dinglichen oder vorgemerkten persönlichen Nutzungsrechtes an einem Miteigentumsanteil sinngemäss anwendbar.
 
@@ -7282,11 +7301,11 @@ Die Bestimmungen über den Ausschluss eines Miteigentümers sind auf den Nutznie
 
 ##### a. Anspruch auf Teilung
 
-###### Art. 650[^563]
+###### Art. 650[^575]
 
 <sup>1</sup> Jeder Miteigentümer hat das Recht, die Aufhebung des Miteigentums zu verlangen, wenn sie nicht durch ein Rechtsgeschäft, durch Aufteilung zu Stockwerkeigentum oder durch die Bestimmung der Sache für einen dauernden Zweck ausgeschlossen ist.
 
-<sup>2</sup> Die Aufhebung kann auf höchstens 50 Jahre durch eine Vereinbarung ausgeschlossen werden; diese bedarf für Grundstücke zu ihrer Gültigkeit der öffentlichen Beurkundung und kann im Grundbuch vorgemerkt werden.[^564]
+<sup>2</sup> Die Aufhebung kann auf höchstens 50 Jahre durch eine Vereinbarung ausgeschlossen werden; diese bedarf für Grundstücke zu ihrer Gültigkeit der öffentlichen Beurkundung und kann im Grundbuch vorgemerkt werden.[^576]
 
 <sup>3</sup> Die Aufhebung darf nicht zur Unzeit verlangt werden.
 
@@ -7302,7 +7321,7 @@ Die Bestimmungen über den Ausschluss eines Miteigentümers sind auf den Nutznie
 
 ##### c. Tiere des häuslichen Bereichs
 
-###### Art. 651a[^565]
+###### Art. 651a[^577]
 
 <sup>1</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, spricht das Gericht im Streitfall das Alleineigentum derjenigen Partei zu, die in tierschützerischer Hinsicht dem Tier die bessere Unterbringung gewährleistet.
 
@@ -7338,9 +7357,9 @@ Haben mehrere Personen, die durch Gesetzesvorschrift oder Vertrag zu einer Gemei
 
 ##### III. Gemeinschaftliches Eigentum an landwirtschaftlichen Gewerben und Grundstücken
 
-###### Art. 654a[^566]
+###### Art. 654a[^578]
 
-Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991[^567] über das bäuerliche Bodenrecht.
+Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991[^579] über das bäuerliche Bodenrecht.
 
 ### Neunzehnter Titel: Das Grundeigentum
 
@@ -7348,9 +7367,9 @@ Für die Aufhebung von gemeinschaftlichem Eigentum an landwirtschaftlichen Gewer
 
 ##### A. Gegenstand
 
-##### I. Grundstücke[^568]
+##### I. Grundstücke[^580]
 
-###### Art. 655[^569]
+###### Art. 655[^581]
 
 <sup>1</sup> Gegenstand des Grundeigentums sind die Grundstücke.
 
@@ -7368,11 +7387,11 @@ Grundstücke im Sinne dieses Gesetzes sind:
 Als selbstständiges und dauerndes Recht kann eine Dienstbarkeit an einem Grundstück in das Grundbuch aufgenommen werden, wenn sie:
 
 - 1. weder zugunsten eines berechtigten Grundstücks noch ausschliesslich zugunsten einer bestimmten Person errichtet ist; und
-- 2. auf wenigstens 30 Jahre oder auf unbestimmte Zeit begründet ist.[^570]
+- 2. auf wenigstens 30 Jahre oder auf unbestimmte Zeit begründet ist.[^582]
 
 ##### II. Unselbstständiges Eigentum
 
-###### Art. 655a[^571]
+###### Art. 655a[^583]
 
 <sup>1</sup> Ein Grundstück kann mit einem anderen Grundstück derart verknüpft werden, dass der jeweilige Eigentümer des Hauptgrundstücks auch Eigentümer des dazugehörenden Grundstücks ist. Dieses teilt das rechtliche Schicksal des Hauptgrundstücks und kann nicht gesondert veräussert, verpfändet oder belastet werden.
 
@@ -7418,7 +7437,7 @@ Als selbstständiges und dauerndes Recht kann eine Dienstbarkeit an einem Grunds
 
 ##### 4. Bodenverschiebung
 
-##### a. im Allgemeinen<sup>[^572]</sup>
+##### a. im Allgemeinen<sup>[^584]</sup>
 
 ###### Art. 660
 
@@ -7428,7 +7447,7 @@ Als selbstständiges und dauerndes Recht kann eine Dienstbarkeit an einem Grunds
 
 ##### b. dauernde
 
-###### Art. 660a[^573]
+###### Art. 660a[^585]
 
 <sup>1</sup> Der Grundsatz, wonach Bodenverschiebungen keine Änderung der Grenzen bewirken, gilt nicht für Gebiete mit dauernden Bodenverschiebungen, wenn diese Gebiete vom Kanton als solche bezeichnet worden sind.
 
@@ -7438,7 +7457,7 @@ Als selbstständiges und dauerndes Recht kann eine Dienstbarkeit an einem Grunds
 
 ##### c. Neufestsetzung der Grenze
 
-###### Art. 660b[^574]
+###### Art. 660b[^586]
 
 <sup>1</sup> Wird eine Grenze wegen einer Bodenverschiebung unzweckmässig, so kann jeder betroffene Grundeigentümer verlangen, dass sie neu festgesetzt wird.
 
@@ -7486,7 +7505,7 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 <sup>2</sup> Bei Aneignung, Erbgang, Enteignung, Zwangsvollstreckung oder Urteil des Gerichts kann der Erwerber die Eintragung von sich aus erwirken.
 
-<sup>3</sup> Änderungen am Grundeigentum, die von Gesetzes wegen durch Gütergemeinschaft oder deren Auflösung eintreten, werden auf Anmeldung eines Ehegatten hin im Grundbuch eingetragen.[^575]
+<sup>3</sup> Änderungen am Grundeigentum, die von Gesetzes wegen durch Gütergemeinschaft oder deren Auflösung eintreten, werden auf Anmeldung eines Ehegatten hin im Grundbuch eingetragen.[^587]
 
 ##### C. Verlust
 
@@ -7500,7 +7519,7 @@ Für die Berechnung der Fristen, die Unterbrechung und den Stillstand der Ersitz
 
 ##### I. Bei unauffindbarem Eigentümer
 
-###### Art. 666a[^576]
+###### Art. 666a[^588]
 
 <sup>1</sup> Lässt sich der im Grundbuch eingetragene Eigentümer nicht identifizieren, ist sein Wohnort unbekannt oder ist von einem oder mehreren seiner Erben der Name oder Wohnort unbekannt, so kann das Gericht auf Antrag die erforderlichen Massnahmen anordnen.
 
@@ -7517,7 +7536,7 @@ Antrag auf Anordnung von Massnahmen stellen kann:
 
 ##### II. Bei Fehlen der vorgeschriebenen Organe
 
-###### Art. 666b[^577]
+###### Art. 666b[^589]
 
 Verfügt eine im Grundbuch als Eigentümerin eingetragene juristische Person oder andere Rechtsträgerin nicht mehr über die vorgeschriebenen Organe, so kann jede Person, die ein schutzwürdiges Interesse hat, oder das Grundbuchamt am Ort des Grundstücks dem Gericht beantragen, die erforderlichen grundstücksbezogenen Massnahmen anzuordnen.
 
@@ -7543,7 +7562,7 @@ Verfügt eine im Grundbuch als Eigentümerin eingetragene juristische Person ode
 
 <sup>2</sup> Widersprechen sich die bestehenden Grundbuchpläne und die Abgrenzungen, so wird die Richtigkeit der Grundbuchpläne vermutet.
 
-<sup>3</sup> Die Vermutung gilt nicht für die vom Kanton bezeichneten Gebiete mit Bodenverschiebungen.[^578]
+<sup>3</sup> Die Vermutung gilt nicht für die vom Kanton bezeichneten Gebiete mit Bodenverschiebungen.[^590]
 
 ##### 2. Abgrenzungspflicht
 
@@ -7609,11 +7628,11 @@ Stehen Vorrichtungen zur Abgrenzung zweier Grundstücke, wie Mauern, Hecken, Zä
 
 ###### Art. 676
 
-<sup>1</sup> Leitungen zur Versorgung und Entsorgung, die sich ausserhalb des Grundstücks befinden, dem sie dienen, gehören, wo es nicht anders geordnet ist, dem Eigentümer des Werks und zum Werk, von dem sie ausgehen oder dem sie zugeführt werden.[^579]
+<sup>1</sup> Leitungen zur Versorgung und Entsorgung, die sich ausserhalb des Grundstücks befinden, dem sie dienen, gehören, wo es nicht anders geordnet ist, dem Eigentümer des Werks und zum Werk, von dem sie ausgehen oder dem sie zugeführt werden.[^591]
 
 <sup>2</sup> Soweit nicht das Nachbarrecht Anwendung findet, erfolgt die dingliche Belastung der fremden Grundstücke mit solchen Leitungen durch die Errichtung einer Dienstbarkeit.
 
-<sup>3</sup> Die Dienstbarkeit entsteht mit der Erstellung der Leitung, wenn diese äusserlich wahrnehmbar ist. Andernfalls entsteht sie mit der Eintragung in das Grundbuch.[^580]
+<sup>3</sup> Die Dienstbarkeit entsteht mit der Erstellung der Leitung, wenn diese äusserlich wahrnehmbar ist. Andernfalls entsteht sie mit der Eintragung in das Grundbuch.[^592]
 
 ##### 5. Fahrnisbauten
 
@@ -7629,23 +7648,23 @@ Stehen Vorrichtungen zur Abgrenzung zweier Grundstücke, wie Mauern, Hecken, Zä
 
 <sup>1</sup> Verwendet jemand fremde Pflanzen auf eigenem Grundstücke, oder eigene Pflanzen auf fremdem Grundstücke, so entstehen die gleichen Rechte und Pflichten, wie beim Verwenden von Baumaterial oder bei Fahrnisbauten.
 
-<sup>2</sup> Eine dem Baurecht entsprechende Dienstbarkeit für einzelne Pflanzen und Anlagen von Pflanzen kann auf mindestens zehn und auf höchstens 100 Jahre errichtet werden.[^581]
+<sup>2</sup> Eine dem Baurecht entsprechende Dienstbarkeit für einzelne Pflanzen und Anlagen von Pflanzen kann auf mindestens zehn und auf höchstens 100 Jahre errichtet werden.[^593]
 
-<sup>3</sup> Der belastete Eigentümer kann vor Ablauf der vereinbarten Dauer die Ablösung der Dienstbarkeit verlangen, wenn er mit dem Dienstbarkeitsberechtigten einen Pachtvertrag über die Nutzung des Bodens abgeschlossen hat und dieser Vertrag beendigt wird. Das Gericht bestimmt die vermögensrechtlichen Folgen unter Würdigung aller Umstände.[^582]
+<sup>3</sup> Der belastete Eigentümer kann vor Ablauf der vereinbarten Dauer die Ablösung der Dienstbarkeit verlangen, wenn er mit dem Dienstbarkeitsberechtigten einen Pachtvertrag über die Nutzung des Bodens abgeschlossen hat und dieser Vertrag beendigt wird. Das Gericht bestimmt die vermögensrechtlichen Folgen unter Würdigung aller Umstände.[^594]
 
 ##### V. Verantwortlichkeit des Grundeigentümers
 
-##### 1. Bei Überschreitung des Eigentumsrechts[^583]
+##### 1. Bei Überschreitung des Eigentumsrechts[^595]
 
 ###### Art. 679
 
 <sup>1</sup> Wird jemand dadurch, dass ein Grundeigentümer sein Eigentumsrecht überschreitet, geschädigt oder mit Schaden bedroht, so kann er auf Beseitigung der Schädigung oder auf Schutz gegen drohenden Schaden und auf Schadenersatz klagen.
 
-<sup>2</sup> Entzieht eine Baute oder eine Einrichtung einem Nachbargrundstück bestimmte Eigenschaften, so bestehen die vorstehend genannten Ansprüche nur, wenn bei der Erstellung der Baute oder Einrichtung die damals geltenden Vorschriften nicht eingehalten wurden.[^584]
+<sup>2</sup> Entzieht eine Baute oder eine Einrichtung einem Nachbargrundstück bestimmte Eigenschaften, so bestehen die vorstehend genannten Ansprüche nur, wenn bei der Erstellung der Baute oder Einrichtung die damals geltenden Vorschriften nicht eingehalten wurden.[^596]
 
 ##### 2. Bei rechtmässiger Bewirtschaftung des Grundstücks
 
-###### Art. 679a[^585]
+###### Art. 679a[^597]
 
 Fügt ein Grundeigentümer bei rechtmässiger Bewirtschaftung seines Grundstücks, namentlich beim Bauen, einem Nachbarn vorübergehend übermässige und unvermeidliche Nachteile zu und verursacht er dadurch einen Schaden, so kann der Nachbar vom Grundeigentümer lediglich Schadenersatz verlangen.
 
@@ -7665,7 +7684,7 @@ Fügt ein Grundeigentümer bei rechtmässiger Bewirtschaftung seines Grundstück
 
 ##### 1. Grundsätze
 
-###### Art. 681[^586]
+###### Art. 681[^598]
 
 <sup>1</sup> Gesetzliche Vorkaufsrechte können auch bei der Zwangsversteigerung ausgeübt werden, aber nur an der Steigerung selbst und zu den Bedingungen, zu welchen das Grundstück dem Ersteigerer zugeschlagen wird; im übrigen können die gesetzlichen Vorkaufsrechte unter den Voraussetzungen geltend gemacht werden, die für die vertraglichen Vorkaufsrechte gelten.
 
@@ -7675,7 +7694,7 @@ Fügt ein Grundeigentümer bei rechtmässiger Bewirtschaftung seines Grundstück
 
 ##### 2. Ausübung
 
-###### Art. 681a[^587]
+###### Art. 681a[^599]
 
 <sup>1</sup> Der Verkäufer muss die Vorkaufsberechtigten über den Abschluss und den Inhalt des Kaufvertrags in Kenntnis setzen.
 
@@ -7685,39 +7704,39 @@ Fügt ein Grundeigentümer bei rechtmässiger Bewirtschaftung seines Grundstück
 
 ##### 3. Abänderung, <br>Verzicht
 
-###### Art. 681b[^588]
+###### Art. 681b[^600]
 
 <sup>1</sup> Die Vereinbarung, mit welcher ein gesetzliches Vorkaufsrecht ausgeschlossen oder abgeändert wird, bedarf zu ihrer Gültigkeit der öffentlichen Beurkundung. Sie kann im Grundbuch vorgemerkt werden, wenn das Vorkaufsrecht dem jeweiligen Eigentümer eines andern Grundstücks zusteht.
 
 <sup>2</sup> Nach Eintritt des Vorkaufsfalls kann der Berechtigte schriftlich auf die Ausübung eines gesetzlichen Vorkaufsrechts verzichten.
 
-##### 4. Im Miteigentums- und im Baurechtsverhältnis<sup>[^589]</sup>
+##### 4. Im Miteigentums- und im Baurechtsverhältnis<sup>[^601]</sup>
 
-###### Art. 682[^590]
+###### Art. 682[^602]
 
-<sup>1</sup> Miteigentümer haben ein Vorkaufsrecht gegenüber jedem Nichtmiteigentümer, der einen Anteil erwirbt. Machen mehrere Miteigentümer ihr Vorkaufsrecht geltend, so wird ihnen der Anteil im Verhältnis ihrer bisherigen Miteigentumsanteile zugewiesen.[^591]
+<sup>1</sup> Miteigentümer haben ein Vorkaufsrecht gegenüber jedem Nichtmiteigentümer, der einen Anteil erwirbt. Machen mehrere Miteigentümer ihr Vorkaufsrecht geltend, so wird ihnen der Anteil im Verhältnis ihrer bisherigen Miteigentumsanteile zugewiesen.[^603]
 
 <sup>2</sup> Ein Vorkaufsrecht gegenüber jedem Erwerber haben auch der Eigentümer eines Grundstückes, das mit einem selbständigen und dauernden Baurecht belastet ist, an diesem Recht und der Inhaber dieses Rechts am belasteten Grundstück, soweit dieses durch die Ausübung seines Rechtes in Anspruch genommen wird.
 
-<sup>3</sup> …[^592]
+<sup>3</sup> …[^604]
 
 ##### 5. Vorkaufsrecht an landwirtschaftlichen Gewerben und Grundstücken
 
-###### Art. 682a[^593]
+###### Art. 682a[^605]
 
-Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991[^594] über das bäuerliche Bodenrecht.
+Für die Vorkaufsrechte an landwirtschaftlichen Gewerben und Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991[^606] über das bäuerliche Bodenrecht.
 
-###### Art. 683[^595]
+###### Art. 683[^607]
 
 ##### III. Nachbarrecht
 
-##### 1. Übermässige Einwirkungen[^596]
+##### 1. Übermässige Einwirkungen[^608]
 
 ###### Art. 684
 
 <sup>1</sup> Jedermann ist verpflichtet, bei der Ausübung seines Eigentums, wie namentlich bei dem Betrieb eines Gewerbes auf seinem Grundstück, sich aller übermässigen Einwirkung auf das Eigentum der Nachbarn zu enthalten.
 
-<sup>2</sup> Verboten sind insbesondere alle schädlichen und nach Lage und Beschaffenheit der Grundstücke oder nach Ortsgebrauch nicht gerechtfertigten Einwirkungen durch Luftverunreinigung, üblen Geruch, Lärm, Schall, Erschütterung, Strahlung oder durch den Entzug von Besonnung oder Tageslicht.[^597]
+<sup>2</sup> Verboten sind insbesondere alle schädlichen und nach Lage und Beschaffenheit der Grundstücke oder nach Ortsgebrauch nicht gerechtfertigten Einwirkungen durch Luftverunreinigung, üblen Geruch, Lärm, Schall, Erschütterung, Strahlung oder durch den Entzug von Besonnung oder Tageslicht.[^609]
 
 ##### 2. Graben und Bauen
 
@@ -7779,11 +7798,11 @@ Die Kantone sind befugt, für Anpflanzungen je nach der Art des Grundstückes un
 
 ###### Art. 691
 
-<sup>1</sup> Jeder Grundeigentümer ist verpflichtet, die Durchleitung von Röhren und Leitungen zur Versorgung und Entsorgung gegen volle Entschädigung zu gestatten, wenn ein anderes Grundstück sonst nicht oder nur mit unverhältnismässigen Kosten erschlossen werden kann.[^598]
+<sup>1</sup> Jeder Grundeigentümer ist verpflichtet, die Durchleitung von Röhren und Leitungen zur Versorgung und Entsorgung gegen volle Entschädigung zu gestatten, wenn ein anderes Grundstück sonst nicht oder nur mit unverhältnismässigen Kosten erschlossen werden kann.[^610]
 
 <sup>2</sup> Das Recht auf Durchleitung aus Nachbarrecht kann in den Fällen nicht beansprucht werden, in denen das kantonale Recht oder das Bundesrecht auf den Weg der Enteignung verweist.
 
-<sup>3</sup> Verlangt es der Berechtigte oder der Belastete, so werden die Durchleitungen auf Kosten des Berechtigten als Dienstbarkeit in das Grundbuch eingetragen. Das Durchleitungsrecht kann einem gutgläubigen Erwerber auch ohne Eintragung entgegengehalten werden.[^599]
+<sup>3</sup> Verlangt es der Berechtigte oder der Belastete, so werden die Durchleitungen auf Kosten des Berechtigten als Dienstbarkeit in das Grundbuch eingetragen. Das Durchleitungsrecht kann einem gutgläubigen Erwerber auch ohne Eintragung entgegengehalten werden.[^611]
 
 ##### b. Wahrung der Interessen des Belasteten
 
@@ -7879,13 +7898,13 @@ Dem Bunde, den Kantonen und den Gemeinden bleibt es vorbehalten, Beschränkungen
 
 ##### 2. Bodenverbesserungen
 
-###### Art. 703[^600]
+###### Art. 703[^612]
 
 <sup>1</sup> Können Bodenverbesserungen, wie Gewässerkorrektionen, Entwässerungen, Bewässerungen, Aufforstungen, Weganlagen, Güterzusammenlegungen u. dgl. nur durch ein gemeinschaftliches Unternehmen ausgeführt werden, und hat die Mehrheit der beteiligten Grundeigentümer, denen zugleich mehr als die Hälfte des beteiligten Bodens gehört, dem Unternehmen zugestimmt, so sind die übrigen Grundeigentümer zum Beitritt verpflichtet. Die an der Beschlussfassung nicht mitwirkenden Grundeigentümer gelten als zustimmend. Der Beitritt ist im Grundbuch anzumerken.
 
 <sup>2</sup> Die Kantone ordnen das Verfahren. Sie haben insbesondere für Güterzusammenlegungen eine einlässliche Ordnung zu treffen.
 
-<sup>3</sup> Die kantonale Gesetzgebung kann die Durchführung solcher Bodenverbesserungen noch weiter erleichtern und die entsprechenden Vorschriften auf Baugebiete und Gebiete mit dauernden Bodenverschiebungen anwendbar erklären.[^601]
+<sup>3</sup> Die kantonale Gesetzgebung kann die Durchführung solcher Bodenverbesserungen noch weiter erleichtern und die entsprechenden Vorschriften auf Baugebiete und Gebiete mit dauernden Bodenverschiebungen anwendbar erklären.[^613]
 
 ##### C. Rechte an Quellen und Brunnen
 
@@ -7967,7 +7986,7 @@ Den Kantonen bleibt es vorbehalten, zu bestimmen, in welchem Umfange Quellen, Br
 
 Eigentümer von Trinkwasserversorgungen können auf dem Wege der Enteignung die Abtretung des umliegenden Bodens verlangen, soweit es zum Schutz ihrer Quellen gegen Verunreinigung notwendig ist.
 
-#### Dritter Abschnitt:[^602] Das Stockwerkeigentum
+#### Dritter Abschnitt:[^614] Das Stockwerkeigentum
 
 ##### A. Inhalt und Gegenstand
 
@@ -8005,7 +8024,7 @@ Dem Stockwerkeigentümer können nicht zu Sonderrecht zugeschieden werden:
 
 <sup>2</sup> In gleicher Weise kann bestimmt werden, dass die Veräusserung eines Stockwerkes, dessen Belastung mit einer Nutzniessung oder einem Wohnrecht sowie die Vermietung nur rechtsgültig ist, wenn die übrigen Stockwerkeigentümer dagegen nicht auf Grund eines von ihnen gefassten Beschlusses binnen 14 Tagen seit der ihnen gemachten Mitteilung Einsprache erhoben haben.
 
-<sup>3</sup> Die Einsprache ist unwirksam, wenn sie ohne wichtigen Grund erhoben worden ist.[^603]
+<sup>3</sup> Die Einsprache ist unwirksam, wenn sie ohne wichtigen Grund erhoben worden ist.[^615]
 
 ##### B. Begründung und Untergang
 
@@ -8024,11 +8043,11 @@ Die Eintragung kann verlangt werden:
 
 <sup>3</sup> Das Rechtsgeschäft bedarf zu seiner Gültigkeit der öffentlichen Beurkundung oder, wenn es eine Verfügung von Todes wegen oder ein Erbteilungsvertrag ist, der im Erbrecht vorgeschriebenen Form.
 
-##### II. Räumliche Ausscheidung und Wertquoten[^604]
+##### II. Räumliche Ausscheidung und Wertquoten[^616]
 
 ###### Art. 712e
 
-<sup>1</sup> Im Begründungsakt sind die räumliche Ausscheidung und der Anteil jedes Stockwerks am Wert der Liegenschaft oder des Baurechts in Bruchteilen mit einem gemeinsamen Nenner anzugeben.[^605]
+<sup>1</sup> Im Begründungsakt sind die räumliche Ausscheidung und der Anteil jedes Stockwerks am Wert der Liegenschaft oder des Baurechts in Bruchteilen mit einem gemeinsamen Nenner anzugeben.[^617]
 
 <sup>2</sup> Änderungen der Wertquoten bedürfen der Zustimmung aller unmittelbar Beteiligten und der Genehmigung der Versammlung der Stockwerkeigentümer; doch hat jeder Stockwerkeigentümer Anspruch auf Berichtigung, wenn seine Quote aus Irrtum unrichtig festgesetzt wurde oder infolge von baulichen Veränderungen des Gebäudes oder seiner Umgebung unrichtig geworden ist.
 
@@ -8045,9 +8064,9 @@ Die Eintragung kann verlangt werden:
 Die Aufhebung kann von jedem Stockwerkeigentümer verlangt werden, wenn das Gebäude:
 
 - 1. zu mehr als der Hälfte des Wertes zerstört und der Wiederaufbau nicht ohne eine für ihn schwer tragbare Belastung möglich ist; oder
-- 2. seit mehr als 50 Jahren in Stockwerkeigentum aufgeteilt ist und wegen des schlechten baulichen Zustandes nicht mehr bestimmungsgemäss genutzt werden kann.[^606]
+- 2. seit mehr als 50 Jahren in Stockwerkeigentum aufgeteilt ist und wegen des schlechten baulichen Zustandes nicht mehr bestimmungsgemäss genutzt werden kann.[^618]
 
-<sup>4</sup> Die Stockwerkeigentümer, welche die Gemeinschaft fortsetzen wollen, können die Aufhebung durch Abfindung der übrigen abwenden.[^607]
+<sup>4</sup> Die Stockwerkeigentümer, welche die Gemeinschaft fortsetzen wollen, können die Aufhebung durch Abfindung der übrigen abwenden.[^619]
 
 ##### C. Verwaltung und Benutzung
 
@@ -8061,7 +8080,7 @@ Die Aufhebung kann von jedem Stockwerkeigentümer verlangt werden, wenn das Geb�
 
 <sup>3</sup> Im übrigen kann jeder Stockwerkeigentümer verlangen, dass ein Reglement über die Verwaltung und Benutzung aufgestellt und im Grundbuch angemerkt werde, das zu seiner Verbindlichkeit der Annahme durch Beschluss mit der Mehrheit der Stockwerkeigentümer, die zugleich zu mehr als der Hälfte anteilsberechtigt ist, bedarf und mit dieser Mehrheit, auch wenn es im Begründungsvertrag aufgestellt worden ist, geändert werden kann.
 
-<sup>4</sup> Eine Änderung der reglementarischen Zuteilung ausschliesslicher Nutzungsrechte bedarf zudem der Zustimmung der direkt betroffenen Stockwerkeigentümer.[^608]
+<sup>4</sup> Eine Änderung der reglementarischen Zuteilung ausschliesslicher Nutzungsrechte bedarf zudem der Zustimmung der direkt betroffenen Stockwerkeigentümer.[^620]
 
 ##### II. Gemeinschaftliche Kosten und Lasten
 
@@ -8106,7 +8125,7 @@ Die Gemeinschaft hat für die auf die letzten drei Jahre entfallenden Beitragsfo
 
 <sup>1</sup> Unter ihrem eigenen Namen erwirbt die Gemeinschaft das sich aus ihrer Verwaltungstätigkeit ergebende Vermögen, wie namentlich die Beitragsforderungen und die aus ihnen erzielten verfügbaren Mittel, wie den Erneuerungsfonds.
 
-<sup>2</sup> Die Gemeinschaft der Stockwerkeigentümer kann unter ihrem Namen klagen und betreiben sowie beklagt und betrieben werden.[^609]
+<sup>2</sup> Die Gemeinschaft der Stockwerkeigentümer kann unter ihrem Namen klagen und betreiben sowie beklagt und betrieben werden.[^621]
 
 ##### D. Organisation
 
@@ -8263,7 +8282,7 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 ##### 1. Bekanntmachung, Nachfrage
 
-##### a. Im Allgemeinen<sup>[^610]</sup>
+##### a. Im Allgemeinen<sup>[^622]</sup>
 
 ###### Art. 720
 
@@ -8275,7 +8294,7 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 ##### b. Bei Tieren
 
-###### Art. 720a[^611]
+###### Art. 720a[^623]
 
 <sup>1</sup> Wer ein verlorenes Tier findet, hat unter Vorbehalt von Artikel 720 Absatz 3 den Eigentümer davon zu benachrichtigen und, wenn er ihn nicht kennt, den Fund anzuzeigen.
 
@@ -8297,9 +8316,9 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>1</sup> Wer seinen Pflichten als Finder nachkommt, erwirbt, wenn während fünf Jahren von der Bekanntmachung oder Anzeige an der Eigentümer nicht festgestellt werden kann, die Sache zu Eigentum.
 
-<sup>1bis</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.[^612]
+<sup>1bis</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.[^624]
 
-<sup>1ter</sup> Vertraut der Finder das Tier einem Tierheim mit dem Willen an, den Besitz daran endgültig aufzugeben, so kann das Tierheim nach Ablauf von zwei Monaten, seitdem ihm das Tier anvertraut wurde, frei über das Tier verfügen.[^613]
+<sup>1ter</sup> Vertraut der Finder das Tier einem Tierheim mit dem Willen an, den Besitz daran endgültig aufzugeben, so kann das Tierheim nach Ablauf von zwei Monaten, seitdem ihm das Tier anvertraut wurde, frei über das Tier verfügen.[^625]
 
 <sup>2</sup> Wird die Sache zurückgegeben, so hat der Finder Anspruch auf Ersatz aller Auslagen sowie auf einen angemessenen Finderlohn.
 
@@ -8319,9 +8338,9 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 ###### Art. 724
 
-<sup>1</sup> Herrenlose Naturkörper oder Altertümer von wissenschaftlichem Wert sind Eigentum des Kantons, in dessen Gebiet sie gefunden worden sind.[^614]
+<sup>1</sup> Herrenlose Naturkörper oder Altertümer von wissenschaftlichem Wert sind Eigentum des Kantons, in dessen Gebiet sie gefunden worden sind.[^626]
 
-<sup>1bis</sup> Ohne Genehmigung der zuständigen kantonalen Behörden können solche Sachen nicht veräussert werden. Sie können weder ersessen noch gutgläubig erworben werden. Der Herausgabeanspruch verjährt nicht.[^615]
+<sup>1bis</sup> Ohne Genehmigung der zuständigen kantonalen Behörden können solche Sachen nicht veräussert werden. Sie können weder ersessen noch gutgläubig erworben werden. Der Herausgabeanspruch verjährt nicht.[^627]
 
 <sup>2</sup> Der Eigentümer, in dessen Grundstück solche Gegenstände aufgefunden werden, ist verpflichtet, ihre Ausgrabung zu gestatten gegen Ersatz des dadurch verursachten Schadens.
 
@@ -8361,9 +8380,9 @@ Eine herrenlose Sache wird dadurch zu Eigentum erworben, dass jemand sie mit dem
 
 <sup>1</sup> Hat jemand eine fremde bewegliche Sache ununterbrochen und unangefochten während fünf Jahren in gutem Glauben als Eigentum in seinem Besitze, so wird er durch Ersitzung Eigentümer.
 
-<sup>1bis</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.[^616]
+<sup>1bis</sup> Bei Tieren, die im häuslichen Bereich und nicht zu Vermögens- oder Erwerbszwecken gehalten werden, beträgt die Frist zwei Monate.[^628]
 
-<sup>1ter</sup> Unter Vorbehalt gesetzlicher Ausnahmen beträgt die Ersitzungsfrist für Kulturgüter im Sinne von Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^617] 30 Jahre.[^618]
+<sup>1ter</sup> Unter Vorbehalt gesetzlicher Ausnahmen beträgt die Ersitzungsfrist für Kulturgüter im Sinne von Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^629] 30 Jahre.[^630]
 
 <sup>2</sup> Unfreiwilliger Verlust des Besitzes unterbricht die Ersitzung nicht, wenn der Besitzer binnen Jahresfrist oder mittels einer während dieser Frist erhobenen Klage die Sache wieder erlangt.
 
@@ -8387,7 +8406,7 @@ Das Fahrniseigentum geht, trotz Verlust des Besitzes, erst dadurch unter, dass d
 
 <sup>1</sup> Ein Grundstück kann zum Vorteil eines andern Grundstückes in der Weise belastet werden, dass sein Eigentümer sich bestimmte Eingriffe des Eigentümers dieses andern Grundstückes gefallen lassen muss oder zu dessen Gunsten nach gewissen Richtungen sein Eigentumsrecht nicht ausüben darf.
 
-<sup>2</sup> Eine Verpflichtung zur Vornahme von Handlungen kann mit der Grunddienstbarkeit nur nebensächlich verbunden sein. Für den Erwerber des berechtigten oder belasteten Grundstücks ist eine solche Verpflichtung nur verbindlich, wenn sie sich aus dem Eintrag im Grundbuch ergibt.[^619]
+<sup>2</sup> Eine Verpflichtung zur Vornahme von Handlungen kann mit der Grunddienstbarkeit nur nebensächlich verbunden sein. Für den Erwerber des berechtigten oder belasteten Grundstücks ist eine solche Verpflichtung nur verbindlich, wenn sie sich aus dem Eintrag im Grundbuch ergibt.[^631]
 
 ##### B. Errichtung und Untergang
 
@@ -8405,7 +8424,7 @@ Das Fahrniseigentum geht, trotz Verlust des Besitzes, erst dadurch unter, dass d
 
 ##### 2. Rechtsgeschäft
 
-###### Art. 732[^620]
+###### Art. 732[^632]
 
 <sup>1</sup> Das Rechtsgeschäft über Errichtung einer Grunddienstbarkeit bedarf zu seiner Gültigkeit der öffentlichen Beurkundung.
 
@@ -8477,7 +8496,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 ##### 5. Bei mehreren Berechtigten
 
-###### Art. 740a[^621]
+###### Art. 740a[^633]
 
 <sup>1</sup> Sind mehrere Berechtigte gestützt auf dieselbe Dienstbarkeit an einer gemeinschaftlichen Vorrichtung beteiligt und ist nichts anderes vereinbart, so sind die für Miteigentümer geltenden Regelungen sinngemäss anwendbar.
 
@@ -8489,9 +8508,9 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>1</sup> Gehört zur Ausübung der Dienstbarkeit eine Vorrichtung, so hat sie der Berechtigte zu unterhalten.
 
-<sup>2</sup> Dient die Vorrichtung auch den Interessen des Belasteten, so tragen beide die Last des Unterhalts im Verhältnis ihrer Interessen. Eine abweichende Vereinbarung ist für den Erwerber des berechtigten und den Erwerber des belasteten Grundstücks verbindlich, wenn sie sich aus den Belegen des Grundbuchs erschliessen lässt.[^622]
+<sup>2</sup> Dient die Vorrichtung auch den Interessen des Belasteten, so tragen beide die Last des Unterhalts im Verhältnis ihrer Interessen. Eine abweichende Vereinbarung ist für den Erwerber des berechtigten und den Erwerber des belasteten Grundstücks verbindlich, wenn sie sich aus den Belegen des Grundbuchs erschliessen lässt.[^634]
 
-##### III. Verlegung der Belastung[^623]
+##### III. Verlegung der Belastung[^635]
 
 ###### Art. 742
 
@@ -8499,11 +8518,11 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>2</sup> Hiezu ist er auch dann befugt, wenn die Dienstbarkeit im Grundbuch auf eine bestimmte Stelle gelegt worden ist.
 
-<sup>3</sup> …[^624]
+<sup>3</sup> …[^636]
 
 ##### IV. Teilung eines Grundstücks
 
-###### Art. 743[^625]
+###### Art. 743[^637]
 
 <sup>1</sup> Wird das berechtigte oder das belastete Grundstück geteilt, so besteht die Dienstbarkeit auf allen Teilen weiter.
 
@@ -8511,7 +8530,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>3</sup> Das Bereinigungsverfahren richtet sich nach den Vorschriften über die Löschung und Änderung der Grundbucheinträge.
 
-###### Art. 744[^626]
+###### Art. 744[^638]
 
 #### Zweiter Abschnitt: Nutzniessung und andere Dienstbarkeiten
 
@@ -8525,7 +8544,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 <sup>2</sup> Sie verleiht dem Berechtigten, wo es nicht anders bestimmt ist, den vollen Genuss des Gegenstandes.
 
-<sup>3</sup> Die Ausübung der Nutzniessung an einem Grundstück kann auf einen bestimmten Teil eines Gebäudes oder auf einen bestimmten Teil des Grundstücks beschränkt werden.[^627]
+<sup>3</sup> Die Ausübung der Nutzniessung an einem Grundstück kann auf einen bestimmten Teil eines Gebäudes oder auf einen bestimmten Teil des Grundstücks beschränkt werden.[^639]
 
 ##### II. Entstehung
 
@@ -8539,7 +8558,7 @@ Der Inhalt der Wegrechte, wie Fussweg, gebahnter Weg, Fahrweg, Zelgweg, Winterwe
 
 ##### 2. …
 
-###### Art. 747[^628]
+###### Art. 747[^640]
 
 ##### III. Untergang
 
@@ -8827,7 +8846,7 @@ Auf die Nutzniessung an Gegenständen, deren Nutzung in der Gewinnung von Bodenb
 
 ##### C. Baurecht
 
-##### I. Gegenstand und Aufnahme in das Grundbuch<sup>[^629]</sup>
+##### I. Gegenstand und Aufnahme in das Grundbuch<sup>[^641]</sup>
 
 ###### Art. 779
 
@@ -8839,31 +8858,31 @@ Auf die Nutzniessung an Gegenständen, deren Nutzung in der Gewinnung von Bodenb
 
 ##### II. Rechtsgeschäft
 
-###### Art. 779a[^630]
+###### Art. 779a[^642]
 
 <sup>1</sup> Das Rechtsgeschäft über die Errichtung eines Baurechts bedarf zu seiner Gültigkeit der öffentlichen Beurkundung.
 
 <sup>2</sup> Sollen der Baurechtszins und allfällige weitere vertragliche Bestimmungen im Grundbuch vorgemerkt werden, so bedürfen sie zu ihrer Gültigkeit ebenfalls der öffentlichen Beurkundung.
 
-##### III. Inhalt, Umfang und Vormerkung[^631]
+##### III. Inhalt, Umfang und Vormerkung[^643]
 
-###### Art. 779b[^632]
+###### Art. 779b[^644]
 
 <sup>1</sup> Die vertraglichen Bestimmungen über den Inhalt und Umfang des Baurechtes, wie namentlich über Lage, Gestalt, Ausdehnung und Zweck der Bauten sowie über die Benutzung nicht überbauter Flächen, die mit seiner Ausübung in Anspruch genommen werden, sind für jeden Erwerber des Baurechtes und des belasteten Grundstückes verbindlich.
 
-<sup>2</sup> Weitere vertragliche Bestimmungen können im Grundbuch vorgemerkt werden, falls die Parteien dies vereinbaren.[^633]
+<sup>2</sup> Weitere vertragliche Bestimmungen können im Grundbuch vorgemerkt werden, falls die Parteien dies vereinbaren.[^645]
 
 ##### IV. Folgen des Ablaufs der Dauer
 
 ##### 1. Heimfall
 
-###### Art. 779c[^634]
+###### Art. 779c[^646]
 
 Geht das Baurecht unter, so fallen die bestehenden Bauwerke dem Grundeigentümer heim, indem sie zu Bestandteilen seines Grundstückes werden.
 
 ##### 2. Entschädigung
 
-###### Art. 779d[^635]
+###### Art. 779d[^647]
 
 <sup>1</sup> Der Grundeigentümer hat dem bisherigen Bauberechtigten für die heimfallenden Bauwerke eine angemessene Entschädigung zu leisten, die jedoch den Gläubigern, denen das Baurecht verpfändet war, für ihre noch bestehenden Forderungen haftet und ohne ihre Zustimmung dem bisherigen Bauberechtigten nicht ausbezahlt werden darf.
 
@@ -8871,19 +8890,19 @@ Geht das Baurecht unter, so fallen die bestehenden Bauwerke dem Grundeigentümer
 
 <sup>3</sup> Die Eintragung muss spätestens drei Monate nach dem Untergang des Baurechtes erfolgen.
 
-###### Art. 779e[^636]
+###### Art. 779e[^648]
 
 ##### V. Vorzeitiger Heimfall
 
 ##### 1. Voraussetzungen
 
-###### Art. 779f[^637]
+###### Art. 779f[^649]
 
 Wenn der Bauberechtigte in grober Weise sein dingliches Recht überschreitet oder vertragliche Verpflichtungen verletzt, so kann der Grundeigentümer den vorzeitigen Heimfall herbeiführen, indem er die Übertragung des Baurechts mit allen Rechten und Lasten auf sich selber verlangt.
 
 ##### 2. Ausübung des Heimfallsrechtes
 
-###### Art. 779g[^638]
+###### Art. 779g[^650]
 
 <sup>1</sup> Das Heimfallsrecht kann nur ausgeübt werden, wenn für die heimfallenden Bauwerke eine angemessene Entschädigung geleistet wird, bei deren Bemessung das schuldhafte Verhalten des Bauberechtigten als Herabsetzungsgrund berücksichtigt werden kann.
 
@@ -8891,7 +8910,7 @@ Wenn der Bauberechtigte in grober Weise sein dingliches Recht überschreitet ode
 
 ##### 3. Andere Anwendungsfälle
 
-###### Art. 779h[^639]
+###### Art. 779h[^651]
 
 Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt jedes Recht, das sich der Grundeigentümer zur vorzeitigen Aufhebung oder Rückübertragung des Baurechtes wegen Pflichtverletzung des Bauberechtigten vorbehalten hat.
 
@@ -8899,7 +8918,7 @@ Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt jedes Recht
 
 ##### 1. Anspruch auf Errichtung eines Pfandrechts
 
-###### Art. 779i[^640]
+###### Art. 779i[^652]
 
 <sup>1</sup> Zur Sicherung des Baurechtszinses hat der Grundeigentümer gegenüber dem jeweiligen Bauberechtigten Anspruch auf Errichtung eines Pfandrechtes an dem in das Grundbuch aufgenommenen Baurecht im Höchstbetrag von drei Jahresleistungen.
 
@@ -8907,7 +8926,7 @@ Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt jedes Recht
 
 ##### 2. Eintragung
 
-###### Art. 779k[^641]
+###### Art. 779k[^653]
 
 <sup>1</sup> Das Pfandrecht kann jederzeit eingetragen werden, solange das Baurecht besteht, und ist von der Löschung im Zwangsverwertungsverfahren ausgenommen.
 
@@ -8915,7 +8934,7 @@ Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt jedes Recht
 
 ##### VII. Höchstdauer
 
-###### Art. 779l[^642]
+###### Art. 779l[^654]
 
 <sup>1</sup> Das Baurecht kann als selbständiges Recht auf höchstens 100 Jahre begründet werden.
 
@@ -8943,7 +8962,7 @@ Den Vorschriften über die Ausübung des Heimfallsrechtes unterliegt jedes Recht
 
 ##### F. Richterliche Massnahmen
 
-###### Art. 781a[^643]
+###### Art. 781a[^655]
 
 Für im Grundbuch eingetragene Berechtigte einer Dienstbarkeit gelten die Bestimmungen über die richterlichen Massnahmen bei Unauffindbarkeit des Eigentümers oder bei Fehlen der vorgeschriebenen Organe einer juristischen Person oder anderen Rechtsträgerin sinngemäss.
 
@@ -8957,7 +8976,7 @@ Für im Grundbuch eingetragene Berechtigte einer Dienstbarkeit gelten die Bestim
 
 <sup>2</sup> Als Berechtigter kann der jeweilige Eigentümer eines andern Grundstückes bezeichnet sein.
 
-<sup>3</sup> Unter Vorbehalt der öffentlich-rechtlichen Grundlasten kann eine Grundlast nur eine Leistung zum Inhalt haben, die sich aus der wirtschaftlichen Natur des belasteten Grundstücks ergibt oder die für die wirtschaftlichen Bedürfnisse eines berechtigten Grundstücks bestimmt ist.[^644]
+<sup>3</sup> Unter Vorbehalt der öffentlich-rechtlichen Grundlasten kann eine Grundlast nur eine Leistung zum Inhalt haben, die sich aus der wirtschaftlichen Natur des belasteten Grundstücks ergibt oder die für die wirtschaftlichen Bedürfnisse eines berechtigten Grundstücks bestimmt ist.[^656]
 
 ##### B. Errichtung und Untergang
 
@@ -8975,11 +8994,11 @@ Für im Grundbuch eingetragene Berechtigte einer Dienstbarkeit gelten die Bestim
 
 ##### 2. Öffentlich-rechtliche Grundlasten
 
-###### Art. 784[^645]
+###### Art. 784[^657]
 
 Für die Entstehung der öffentlich-rechtlichen Grundlasten und deren Wirkung gegenüber gutgläubigen Dritten sind die Bestimmungen über die gesetzlichen Pfandrechte des kantonalen Rechts sinngemäss anwendbar.
 
-###### Art. 785[^646]
+###### Art. 785[^658]
 
 ##### II. Untergang
 
@@ -8999,13 +9018,13 @@ Für die Entstehung der öffentlich-rechtlichen Grundlasten und deren Wirkung ge
 
 <sup>1</sup>
 
-Der Gläubiger kann die Ablösung der Grundlast verlangen nach Abrede und ferner:[^647]
+Der Gläubiger kann die Ablösung der Grundlast verlangen nach Abrede und ferner:[^659]
 
-- 1.[^648] wenn das belastete Grundstück geteilt wird und er die Verlegung der Schuld auf die Teilstücke nicht akzeptiert;
+- 1.[^660] wenn das belastete Grundstück geteilt wird und er die Verlegung der Schuld auf die Teilstücke nicht akzeptiert;
 - 2. wenn der Eigentümer den Wert des Grundstückes vermindert und zum Ersatz dafür keine andern Sicherheiten bietet;
 - 3. wenn der Schuldner mit drei Jahresleistungen im Rückstand ist.
 
-<sup>2</sup> Verlangt er die Ablösung wegen Teilung des Grundstücks, so muss er die Grundlast innert Monatsfrist, nachdem die Verlegung rechtskräftig geworden ist, auf ein Jahr kündigen.[^649]
+<sup>2</sup> Verlangt er die Ablösung wegen Teilung des Grundstücks, so muss er die Grundlast innert Monatsfrist, nachdem die Verlegung rechtskräftig geworden ist, auf ein Jahr kündigen.[^661]
 
 ##### b. Durch den Schuldner
 
@@ -9052,7 +9071,7 @@ Die Ablösung erfolgt um den Betrag, der im Grundbuch als Gesamtwert der Grundla
 
 <sup>1</sup> Wechselt das Grundstück den Eigentümer, so wird der Erwerber ohne weiteres Schuldner der Grundlast.
 
-<sup>2</sup> Wird das Grundstück geteilt, so werden die Eigentümer der Teilstücke Schuldner der Grundlast. Die Schuld wird nach den Bestimmungen über die Grundpfandverschreibung auf die Teilstücke verlegt.[^650]
+<sup>2</sup> Wird das Grundstück geteilt, so werden die Eigentümer der Teilstücke Schuldner der Grundlast. Die Schuld wird nach den Bestimmungen über die Grundpfandverschreibung auf die Teilstücke verlegt.[^662]
 
 ### Zweiundzwanzigster Titel: Das Grundpfand
 
@@ -9064,7 +9083,7 @@ Die Ablösung erfolgt um den Betrag, der im Grundbuch als Gesamtwert der Grundla
 
 ###### Art. 793
 
-<sup>1</sup> Das Grundpfand wird als Grundpfandverschreibung oder als Schuldbrief bestellt.[^651]
+<sup>1</sup> Das Grundpfand wird als Grundpfandverschreibung oder als Schuldbrief bestellt.[^663]
 
 <sup>2</sup> Die Bestellung anderer Arten des Grundpfandes ist nicht gestattet.
 
@@ -9118,9 +9137,9 @@ Die Ablösung erfolgt um den Betrag, der im Grundbuch als Gesamtwert der Grundla
 
 ##### 3. Landwirtschaftliche Grundstücke
 
-###### Art. 798a[^652]
+###### Art. 798a[^664]
 
-Für die Verpfändung von landwirtschaftlichen Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991[^653] über das bäuerliche Bodenrecht.
+Für die Verpfändung von landwirtschaftlichen Grundstücken gilt zudem das Bundesgesetz vom 4. Oktober 1991[^665] über das bäuerliche Bodenrecht.
 
 ##### B. Errichtung und Untergang
 
@@ -9132,7 +9151,7 @@ Für die Verpfändung von landwirtschaftlichen Grundstücken gilt zudem das Bund
 
 <sup>1</sup> Das Grundpfand entsteht unter Vorbehalt der gesetzlichen Ausnahmen mit der Eintragung in das Grundbuch.
 
-<sup>2</sup> Das Rechtsgeschäft auf Errichtung eines Grundpfandes bedarf zu seiner Gültigkeit der öffentlichen Beurkundung.[^654]
+<sup>2</sup> Das Rechtsgeschäft auf Errichtung eines Grundpfandes bedarf zu seiner Gültigkeit der öffentlichen Beurkundung.[^666]
 
 ##### 2. Bei gemeinschaftlichem Eigentum
 
@@ -9214,9 +9233,9 @@ Forderungen, für die ein Grundpfand eingetragen ist, unterliegen keiner Verjäh
 
 <sup>2</sup> Der Gläubiger kann vom Gericht ermächtigt werden, die zweckdienlichen Vorkehrungen zu treffen, und kann solche auch ohne Ermächtigung vornehmen, wenn Gefahr im Verzug ist.
 
-<sup>3</sup> Er kann für die Kosten der Vorkehrungen vom Eigentümer Ersatz verlangen und hat dafür an dem Grundstück ein Pfandrecht. Dieses Pfandrecht entsteht ohne Eintragung im Grundbuch und geht jeder eingetragenen Belastung vor.[^655]
+<sup>3</sup> Er kann für die Kosten der Vorkehrungen vom Eigentümer Ersatz verlangen und hat dafür an dem Grundstück ein Pfandrecht. Dieses Pfandrecht entsteht ohne Eintragung im Grundbuch und geht jeder eingetragenen Belastung vor.[^667]
 
-<sup>4</sup> Ist der Betrag des Pfandrechts höher als 1000 Franken und wird dieses nicht innert vier Monaten nach Abschluss der Vorkehrungen in das Grundbuch eingetragen, so kann es Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht entgegengehalten werden.[^656]
+<sup>4</sup> Ist der Betrag des Pfandrechts höher als 1000 Franken und wird dieses nicht innert vier Monaten nach Abschluss der Vorkehrungen in das Grundbuch eingetragen, so kann es Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht entgegengehalten werden.[^668]
 
 ##### b. Sicherung, Wiederherstellung, Abzahlung
 
@@ -9234,9 +9253,9 @@ Forderungen, für die ein Grundpfand eingetragen ist, unterliegen keiner Verjäh
 
 <sup>1</sup> Wertverminderungen, die ohne Verschulden des Eigentümers eintreten, geben dem Gläubiger nur insoweit ein Recht auf Sicherstellung oder Abzahlung, als der Eigentümer für den Schaden gedeckt wird.
 
-<sup>2</sup> Der Gläubiger kann jedoch Vorkehrungen zur Beseitigung oder Abwehr der Wertverminderung treffen. Er hat für deren Kosten an dem Grundstück ohne Schuldpflicht des Eigentümers ein Pfandrecht. Dieses Pfandrecht entsteht ohne Eintragung im Grundbuch und geht jeder eingetragenen Belastung vor.[^657]
+<sup>2</sup> Der Gläubiger kann jedoch Vorkehrungen zur Beseitigung oder Abwehr der Wertverminderung treffen. Er hat für deren Kosten an dem Grundstück ohne Schuldpflicht des Eigentümers ein Pfandrecht. Dieses Pfandrecht entsteht ohne Eintragung im Grundbuch und geht jeder eingetragenen Belastung vor.[^669]
 
-<sup>3</sup> Ist der Betrag des Pfandrechts höher als 1000 Franken und wird dieses nicht innert vier Monaten nach Abschluss der Vorkehrungen in das Grundbuch eingetragen, so kann es Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht entgegengehalten werden.[^658]
+<sup>3</sup> Ist der Betrag des Pfandrechts höher als 1000 Franken und wird dieses nicht innert vier Monaten nach Abschluss der Vorkehrungen in das Grundbuch eingetragen, so kann es Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht entgegengehalten werden.[^670]
 
 ##### 3. Abtrennung kleiner Stücke
 
@@ -9310,13 +9329,13 @@ Das Grundpfandrecht bietet dem Gläubiger Sicherheit:
 
 - 1. für die Kapitalforderung;
 - 2. für die Kosten der Betreibung und die Verzugszinse;
-- 3.[^659] für drei zur Zeit der Konkurseröffnung oder des Pfandverwertungsbegehrens verfallene Jahreszinse und den seit dem letzten Zinstag laufenden Zins; beim Schuldbrief sind nur die tatsächlich geschuldeten Zinsen pfandgesichert.
+- 3.[^671] für drei zur Zeit der Konkurseröffnung oder des Pfandverwertungsbegehrens verfallene Jahreszinse und den seit dem letzten Zinstag laufenden Zins; beim Schuldbrief sind nur die tatsächlich geschuldeten Zinsen pfandgesichert.
 
 <sup>2</sup> Der ursprünglich vereinbarte Zins darf nicht zum Nachteil nachgehender Grundpfandgläubiger über fünf vom Hundert erhöht werden.
 
 ##### 4. Sicherung für erhaltende Auslagen
 
-###### Art. 819[^660]
+###### Art. 819[^672]
 
 <sup>1</sup> Hat der Pfandgläubiger zur Erhaltung der Pfandsache notwendige Auslagen gemacht, insbesondere die vom Eigentümer geschuldeten Versicherungsprämien bezahlt, so hat er dafür an dem Grundstück ein Pfandrecht. Dieses Pfandrecht entsteht ohne Eintragung im Grundbuch und geht jeder eingetragenen Belastung vor.
 
@@ -9352,7 +9371,7 @@ Das Grundpfandrecht bietet dem Gläubiger Sicherheit:
 
 ##### X. Unauffindbarer Gläubiger
 
-###### Art. 823[^661]
+###### Art. 823[^673]
 
 Lässt sich ein Grundpfandgläubiger nicht identifizieren oder ist sein Wohnort unbekannt, so kann das Gericht in den Fällen, in denen das Gesetz eine persönliche Betätigung des Gläubigers vorsieht und eine solche dringend erforderlich ist, auf Antrag des Schuldners oder anderer Beteiligter die erforderlichen Massnahmen anordnen.
 
@@ -9468,7 +9487,7 @@ Die Übertragung der Forderung, für die eine Grundpfandverschreibung errichtet 
 
 ##### I. Des kantonalen Rechts
 
-###### Art. 836[^662]
+###### Art. 836[^674]
 
 <sup>1</sup> Räumt das kantonale Recht dem Gläubiger für Forderungen, die in unmittelbarem Zusammenhang mit dem belasteten Grundstück stehen, einen Anspruch auf ein Pfandrecht ein, so entsteht dieses mit der Eintragung in das Grundbuch*.*
 
@@ -9480,7 +9499,7 @@ Die Übertragung der Forderung, für die eine Grundpfandverschreibung errichtet 
 
 ##### 1. Fälle
 
-###### Art. 837[^663]
+###### Art. 837[^675]
 
 <sup>1</sup>
 
@@ -9504,7 +9523,7 @@ Die Eintragung des Pfandrechtes des Verkäufers, der Miterben oder Gemeinder mus
 
 ##### a. Eintragung
 
-###### Art. 839[^664]
+###### Art. 839[^676]
 
 <sup>1</sup> Das Pfandrecht der Handwerker und Unternehmer kann von dem Zeitpunkte an, da sie sich zur Arbeitsleistung verpflichtet haben, in das Grundbuch eingetragen werden.
 
@@ -9534,7 +9553,7 @@ Gelangen mehrere gesetzliche Pfandrechte der Handwerker und Unternehmer zur Eint
 
 <sup>3</sup> Sobald der Beginn des Werkes auf Anzeige eines Berechtigten im Grundbuch angemerkt ist, dürfen bis zum Ablauf der Eintragungsfrist Pfandrechte nur als Grundpfandverschreibungen eingetragen werden.
 
-#### Dritter Abschnitt:[^665] Der Schuldbrief
+#### Dritter Abschnitt:[^677] Der Schuldbrief
 
 ##### A. Allgemeine Vorschriften
 
@@ -9771,7 +9790,7 @@ Anleihensobligationen, die auf den Namen der Gläubiger oder auf den Inhaber lau
 - 1. durch Errichtung einer Grundpfandverschreibung oder eines Schuldbriefes für das ganze Anleihen und die Bezeichnung eines Stellvertreters für die Gläubiger und den Schuldner;
 - 2. durch die Errichtung eines Grundpfandrechtes für das ganze Anleihen zugunsten der Ausgabestelle und Bestellung eines Pfandrechtes an dieser Grundpfandforderung für die Obligationsgläubiger.
 
-###### Art. 876–883[^666]
+###### Art. 876–883[^678]
 
 ### Dreiundzwanzigster Titel: Das Fahrnispfand
 
@@ -9797,9 +9816,9 @@ Anleihensobligationen, die auf den Namen der Gläubiger oder auf den Inhaber lau
 
 <sup>1</sup> Zur Sicherung von Forderungen von Geldinstituten und Genossenschaften, die von der zuständigen Behörde ihres Wohnsitzkantons ermächtigt sind, solche Geschäfte abzuschliessen, kann ein Pfandrecht an Vieh ohne Übertragung des Besitzes bestellt werden durch Eintragung in ein Verschreibungsprotokoll und Anzeige an das Betreibungsamt.
 
-<sup>2</sup> Der Bundesrat regelt die Führung des Protokolls.[^667]
+<sup>2</sup> Der Bundesrat regelt die Führung des Protokolls.[^679]
 
-<sup>3</sup> Für die Eintragungen im Protokoll und die damit verbundenen Verrichtungen können die Kantone Gebühren erheben; sie bezeichnen die Kreise, in denen die Protokolle geführt werden, und die Beamten, die mit deren Führung betraut sind.[^668]
+<sup>3</sup> Für die Eintragungen im Protokoll und die damit verbundenen Verrichtungen können die Kantone Gebühren erheben; sie bezeichnen die Kreise, in denen die Protokolle geführt werden, und die Beamten, die mit deren Führung betraut sind.[^680]
 
 ##### 3. Nachverpfändung
 
@@ -9939,7 +9958,7 @@ Jede Abrede, wonach die Pfandsache dem Gläubiger, wenn er nicht befriedigt wird
 
 <sup>2</sup> Bei andern Wertpapieren bedarf es der Übergabe der Urkunde in Verbindung mit einem Indossament oder mit einer Abtretungserklärung.
 
-<sup>3</sup> Die Verpfändung von Bucheffekten richtet sich ausschliesslich nach dem Bucheffektengesetz vom 3. Oktober 2008[^669].[^670]
+<sup>3</sup> Die Verpfändung von Bucheffekten richtet sich ausschliesslich nach dem Bucheffektengesetz vom 3. Oktober 2008[^681].[^682]
 
 ##### III. Bei Warenpapieren
 
@@ -9965,13 +9984,13 @@ Ein nachgehendes Forderungspfandrecht ist nur gültig, wenn der vorgehende Pfand
 
 <sup>2</sup> Bestehen jedoch besondere Papiere für solche Nebenrechte, so gelten diese, wenn es nicht anders vereinbart ist, insoweit für mitverpfändet, als das Pfandrecht an ihnen formrichtig bestellt ist.
 
-##### II. Vertretung verpfändeter Aktienund Stammanteile von Gesellschaften mit beschränkter Haftung<sup>[^671]</sup>
+##### II. Vertretung verpfändeter Aktienund Stammanteile von Gesellschaften mit beschränkter Haftung<sup>[^683]</sup>
 
 ###### Art. 905
 
 <sup>1</sup> Verpfändete Aktien werden in der Generalversammlung durch die Aktionäre und nicht durch die Pfandgläubiger vertreten.
 
-<sup>2</sup> Verpfändete Stammanteile einer Gesellschaft mit beschränkter Haftung werden in der Gesellschafterversammlung durch die Gesellschafter und nicht durch die Pfandgläubiger vertreten.[^672]
+<sup>2</sup> Verpfändete Stammanteile einer Gesellschaft mit beschränkter Haftung werden in der Gesellschafterversammlung durch die Gesellschafter und nicht durch die Pfandgläubiger vertreten.[^684]
 
 ##### III. Verwaltung und Abzahlung
 
@@ -10065,11 +10084,11 @@ Der gewerbsmässige Kauf auf Rückkauf wird dem Versatzpfande gleichgestellt.
 
 <sup>1</sup> Die Kantone können zur Ordnung des Pfandleihgewerbes weitere Vorschriften aufstellen.
 
-<sup>2</sup> …[^673]
+<sup>2</sup> …[^685]
 
 #### Vierter Abschnitt: …
 
-###### Art. 916–918[^674]
+###### Art. 916–918[^686]
 
 ## Dritte Abteilung: Besitz und Grundbuch
 
@@ -10209,9 +10228,9 @@ Wer eine bewegliche Sache in gutem Glauben zu Eigentum oder zu einem beschränkt
 
 ###### Art. 934
 
-<sup>1</sup> Der Besitzer, dem eine bewegliche Sache gestohlen wird oder verloren geht oder sonst wider seinen Willen abhanden kommt, kann sie während fünf Jahren jedem Empfänger abfordern. Vorbehalten bleibt Artikel 722.[^675]
+<sup>1</sup> Der Besitzer, dem eine bewegliche Sache gestohlen wird oder verloren geht oder sonst wider seinen Willen abhanden kommt, kann sie während fünf Jahren jedem Empfänger abfordern. Vorbehalten bleibt Artikel 722.[^687]
 
-<sup>1bis</sup> Das Rückforderungsrecht für Kulturgüter im Sinne von Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^676], die gegen den Willen des Eigentümers abhanden gekommen sind, verjährt ein Jahr, nachdem der Eigentümer Kenntnis erlangt hat, wo und bei wem sich das Kulturgut befindet, spätestens jedoch 30 Jahre nach dem Abhandenkommen.[^677]
+<sup>1bis</sup> Das Rückforderungsrecht für Kulturgüter im Sinne von Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom 20. Juni 2003[^688], die gegen den Willen des Eigentümers abhanden gekommen sind, verjährt ein Jahr, nachdem der Eigentümer Kenntnis erlangt hat, wo und bei wem sich das Kulturgut befindet, spätestens jedoch 30 Jahre nach dem Abhandenkommen.[^689]
 
 <sup>2</sup> Ist die Sache öffentlich versteigert oder auf dem Markt oder durch einen Kaufmann, der mit Waren der gleichen Art handelt, übertragen worden, so kann sie dem ersten und jedem spätern gutgläubigen Empfänger nur gegen Vergütung des von ihm bezahlten Preises abgefordert werden.
 
@@ -10291,15 +10310,15 @@ Der zur Ersitzung berechtigte Besitzer darf sich den Besitz seines Vorgängers a
 
 <sup>2</sup> Das Grundbuch besteht aus dem Hauptbuch und den das Hauptbuch ergänzenden Plänen, Liegenschaftsverzeichnissen, Belegen, Liegenschaftsbeschreibungen und dem Tagebuche.
 
-<sup>3</sup> Das Grundbuch kann auf Papier oder mittels Informatik geführt werden.[^678]
+<sup>3</sup> Das Grundbuch kann auf Papier oder mittels Informatik geführt werden.[^690]
 
-<sup>4</sup> Bei der Grundbuchführung mittels Informatik kommen die Rechtswirkungen den im System ordnungsgemäss gespeicherten und auf den Geräten des Grundbuchamtes durch technische Hilfsmittel in Schrift und Zahlen lesbaren oder in Plänen dargestellten Daten zu.[^679]
+<sup>4</sup> Bei der Grundbuchführung mittels Informatik kommen die Rechtswirkungen den im System ordnungsgemäss gespeicherten und auf den Geräten des Grundbuchamtes durch technische Hilfsmittel in Schrift und Zahlen lesbaren oder in Plänen dargestellten Daten zu.[^691]
 
 ##### 2. Aufnahme
 
 ##### a. Gegenstand
 
-###### Art. 943[^680]
+###### Art. 943[^692]
 
 <sup>1</sup>
 
@@ -10320,7 +10339,7 @@ Als Grundstücke werden in das Grundbuch aufgenommen:
 
 <sup>2</sup> Verwandelt sich ein aufgenommenes Grundstück in ein solches, das nicht aufzunehmen ist, so wird es vom Grundbuch ausgeschlossen.
 
-<sup>3</sup> …[^681]
+<sup>3</sup> …[^693]
 
 ##### 3. Bücher
 
@@ -10368,7 +10387,7 @@ Auf jedem Blatt werden in besondern Abteilungen eingetragen:
 
 ##### 4. Verordnungen
 
-##### a. Im Allgemeinen<sup>[^682]</sup>
+##### a. Im Allgemeinen<sup>[^694]</sup>
 
 ###### Art. 949
 
@@ -10378,7 +10397,7 @@ Auf jedem Blatt werden in besondern Abteilungen eingetragen:
 
 ##### b. Bei Führung des Grundbuchs mittels Informatik
 
-###### Art. 949a[^683]
+###### Art. 949a[^695]
 
 <sup>1</sup> Ein Kanton, der das Grundbuch mittels Informatik führen will, bedarf einer Ermächtigung des Eidgenössischen Justiz- und Polizeidepartements.
 
@@ -10398,7 +10417,7 @@ Der Bundesrat regelt:
 
 ##### 4a. Personenidentifikator im Grundbuch
 
-###### Art. 949b[^684]
+###### Art. 949b[^696]
 
 <sup>1</sup> Die Grundbuchämter verwenden zur Identifizierung von Personen systematisch die AHV-Nummer.
 
@@ -10406,13 +10425,13 @@ Der Bundesrat regelt:
 
 ##### 4b. Landesweite Grundstücksuche
 
-###### Art. 949c[^685]
+###### Art. 949c[^697]
 
 Der Bundesrat regelt die landesweite Suche der berechtigten Behörden nach Grundstücken, an denen einer aufgrund der AHV-Nummer identifizierten Person Rechte zustehen.
 
 ##### 4c. Beizug Privater zur Nutzung des informatisierten Grundbuchs
 
-###### Art. 949d[^686]
+###### Art. 949d[^698]
 
 <sup>1</sup>
 
@@ -10426,11 +10445,11 @@ Die Kantone, die das Grundbuch mittels Informatik führen, können private Aufga
 
 ##### 5. Amtliche Vermessung
 
-###### Art. 950[^687]
+###### Art. 950[^699]
 
 <sup>1</sup> Die Aufnahme und Beschreibung der einzelnen Grundstücke im Grundbuch erfolgt auf der Grundlage der amtlichen Vermessung, namentlich eines Plans für das Grundbuch.
 
-<sup>2</sup> Das Geoinformationsgesetz vom 5. Oktober 2007[^688] regelt die qualitativen und technischen Anforderungen an die amtliche Vermessung.
+<sup>2</sup> Das Geoinformationsgesetz vom 5. Oktober 2007[^700] regelt die qualitativen und technischen Anforderungen an die amtliche Vermessung.
 
 ##### II. Grundbuchführung
 
@@ -10460,7 +10479,7 @@ Die Kantone, die das Grundbuch mittels Informatik führen, können private Aufga
 
 <sup>1</sup> Die Einrichtung der Grundbuchämter, die Umschreibung der Kreise, die Ernennung und Besoldung der Beamten sowie die Ordnung der Aufsicht erfolgt durch die Kantone.
 
-<sup>2</sup> Die kantonalen Vorschriften, ausgenommen jene über die Ernennung und die Besoldung der Beamten, bedürfen der Genehmigung des Bundes.[^689]
+<sup>2</sup> Die kantonalen Vorschriften, ausgenommen jene über die Ernennung und die Besoldung der Beamten, bedürfen der Genehmigung des Bundes.[^701]
 
 ##### 3. Gebühren
 
@@ -10470,7 +10489,7 @@ Die Kantone, die das Grundbuch mittels Informatik führen, können private Aufga
 
 <sup>2</sup> Für Eintragungen, die mit Bodenverbesserungen oder mit Bodenaustausch zum Zwecke der Abrundung landwirtschaftlicher Betriebe zusammenhangen, dürfen keine Gebühren erhoben werden.
 
-##### III. Haftung[^690]
+##### III. Haftung[^702]
 
 ###### Art. 955
 
@@ -10482,7 +10501,7 @@ Die Kantone, die das Grundbuch mittels Informatik führen, können private Aufga
 
 ##### IV. Administrative Aufsicht
 
-###### Art. 956[^691]
+###### Art. 956[^703]
 
 <sup>1</sup> Die Geschäftsführung der Grundbuchämter unterliegt der administrativen Aufsicht der Kantone.
 
@@ -10492,7 +10511,7 @@ Die Kantone, die das Grundbuch mittels Informatik führen, können private Aufga
 
 ##### 1. Beschwerdebefugnis
 
-###### Art. 956a[^692]
+###### Art. 956a[^704]
 
 <sup>1</sup> Gegen eine vom Grundbuchamt erlassene Verfügung kann bei der vom Kanton bezeichneten Behörde Beschwerde geführt werden; als Verfügung gilt auch das unrechtmässige Verweigern oder Verzögern einer Amtshandlung.
 
@@ -10508,13 +10527,13 @@ Zur Beschwerde berechtigt sind:
 
 ##### 2. Beschwerdeverfahren
 
-###### Art. 956b[^693]
+###### Art. 956b[^705]
 
 <sup>1</sup> Die Frist für Beschwerden an die kantonalen Beschwerdeinstanzen beträgt 30 Tage.
 
 <sup>2</sup> Verweigert oder verzögert das Grundbuchamt eine bestimmte Amtshandlung, so kann dagegen jederzeit Beschwerde geführt werden.
 
-###### Art. 957[^694]
+###### Art. 957[^706]
 
 #### B. Eintragung
 
@@ -10549,8 +10568,8 @@ In das Grundbuch werden folgende Rechte an Grundstücken eingetragen:
 Verfügungsbeschränkungen können für einzelne Grundstücke vorgemerkt werden:
 
 - 1. auf Grund einer amtlichen Anordnung zur Sicherung streitiger oder vollziehbarer Ansprüche;
-- 2.[^695] auf Grund einer Pfändung;
-- 3.[^696] auf Grund eines Rechtsgeschäftes, für das diese Vormerkung im Gesetz vorgesehen ist, wie für die Anwartschaft des Nacherben.
+- 2.[^707] auf Grund einer Pfändung;
+- 3.[^708] auf Grund eines Rechtsgeschäftes, für das diese Vormerkung im Gesetz vorgesehen ist, wie für die Anwartschaft des Nacherben.
 
 <sup>2</sup> Die Verfügungsbeschränkungen erhalten durch die Vormerkung Wirkung gegenüber jedem später erworbenen Rechte.
 
@@ -10567,11 +10586,11 @@ Vorläufige Eintragungen können vorgemerkt werden:
 
 <sup>2</sup> Sie geschehen mit Einwilligung aller Beteiligten oder auf Anordnung des Gerichts mit der Folge, dass das Recht für den Fall seiner späteren Feststellung vom Zeitpunkte der Vormerkung an dinglich wirksam wird.
 
-<sup>3</sup> Über das Begehren entscheidet das Gericht und bewilligt, nachdem der Ansprecher seine Berechtigung glaubhaft gemacht hat, die Vormerkung, indem es deren Wirkung zeitlich und sachlich genau feststellt und nötigenfalls zur gerichtlichen Geltendmachung der Ansprüche eine Frist ansetzt.[^697]
+<sup>3</sup> Über das Begehren entscheidet das Gericht und bewilligt, nachdem der Ansprecher seine Berechtigung glaubhaft gemacht hat, die Vormerkung, indem es deren Wirkung zeitlich und sachlich genau feststellt und nötigenfalls zur gerichtlichen Geltendmachung der Ansprüche eine Frist ansetzt.[^709]
 
 ##### d. Eintragung nachgehender Rechte
 
-###### Art. 961a[^698]
+###### Art. 961a[^710]
 
 Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
@@ -10579,7 +10598,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 ##### 1. Von öffentlich-rechtlichen Beschränkungen
 
-###### Art. 962[^699]
+###### Art. 962[^711]
 
 <sup>1</sup> Das Gemeinwesen oder ein anderer Träger einer öffentlichen Aufgabe muss eine für ein bestimmtes Grundstück verfügte Eigentumsbeschränkung des öffentlichen Rechts, die dem Eigentümer eine dauerhafte Nutzungs- oder Verfügungsbeschränkung oder grundstücksbezogene Pflicht auferlegt, im Grundbuch anmerken lassen.
 
@@ -10589,7 +10608,7 @@ Eine Vormerkung hindert die Eintragung eines im Rang nachgehenden Rechts nicht.
 
 ##### 2. Von Vertretungen
 
-###### Art. 962a[^700]
+###### Art. 962a[^712]
 
 Im Grundbuch können angemerkt werden:
 
@@ -10663,7 +10682,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 ###### Art. 969
 
-<sup>1</sup> Der Grundbuchverwalter hat den Beteiligten von den grundbuchlichen Verfügungen, die ohne ihr Wissen erfolgen, Anzeige zu machen; insbesondere teilt er den Berechtigten, deren Vorkaufsrecht im Grundbuch vorgemerkt ist oder von Gesetzes wegen besteht und aus dem Grundbuch hervorgeht, den Erwerb des Eigentums durch einen Dritten mit.[^701]
+<sup>1</sup> Der Grundbuchverwalter hat den Beteiligten von den grundbuchlichen Verfügungen, die ohne ihr Wissen erfolgen, Anzeige zu machen; insbesondere teilt er den Berechtigten, deren Vorkaufsrecht im Grundbuch vorgemerkt ist oder von Gesetzes wegen besteht und aus dem Grundbuch hervorgeht, den Erwerb des Eigentums durch einen Dritten mit.[^713]
 
 <sup>2</sup> Die Fristen, die für die Anfechtung solcher Verfügungen aufgestellt sind, nehmen ihren Anfang mit der Zustellung dieser Anzeige.
 
@@ -10671,7 +10690,7 @@ Die Eintragung und Löschung der Grunddienstbarkeiten erfolgt auf dem Blatt des 
 
 ##### I. Auskunftserteilung und Einsichtnahme
 
-###### Art. 970[^702]
+###### Art. 970[^714]
 
 <sup>1</sup> Wer ein Interesse glaubhaft macht, hat Anspruch darauf, dass ihm Einsicht in das Grundbuch gewährt oder dass ihm daraus ein Auszug erstellt wird.
 
@@ -10689,7 +10708,7 @@ Ohne ein solches Interesse ist jede Person berechtigt, Auskunft über folgende D
 
 ##### II. Veröffentlichungen
 
-###### Art. 970a[^703]
+###### Art. 970a[^715]
 
 <sup>1</sup> Die Kantone können die Veröffentlichung des Erwerbs des Eigentums an Grundstücken vorsehen.
 
@@ -10723,7 +10742,7 @@ Ohne ein solches Interesse ist jede Person berechtigt, Auskunft über folgende D
 
 <sup>1</sup> Wer sich in gutem Glauben auf einen Eintrag im Grundbuch verlassen und daraufhin Eigentum oder andere dingliche Rechte erworben hat, ist in diesem Erwerbe zu schützen.
 
-<sup>2</sup> Diese Bestimmung gilt nicht für Grenzen von Grundstücken in den vom Kanton bezeichneten Gebieten mit Bodenverschiebungen.[^704]
+<sup>2</sup> Diese Bestimmung gilt nicht für Grenzen von Grundstücken in den vom Kanton bezeichneten Gebieten mit Bodenverschiebungen.[^716]
 
 ##### 3. Gegenüber bösgläubigen Dritten
 
@@ -10741,7 +10760,7 @@ Ohne ein solches Interesse ist jede Person berechtigt, Auskunft über folgende D
 
 ##### 1. Bei der Teilung des Grundstücks
 
-###### Art. 974a[^705]
+###### Art. 974a[^717]
 
 <sup>1</sup> Wird ein Grundstück geteilt, so müssen für jedes Teilstück die Dienstbarkeiten, Vormerkungen und Anmerkungen bereinigt werden.
 
@@ -10751,7 +10770,7 @@ Ohne ein solches Interesse ist jede Person berechtigt, Auskunft über folgende D
 
 ##### 2. Bei der Vereinigung von Grundstücken
 
-###### Art. 974b[^706]
+###### Art. 974b[^718]
 
 <sup>1</sup> Mehrere Grundstücke eines Eigentümers können nur vereinigt werden, wenn keine Grundpfandrechte oder Grundlasten von den einzelnen Grundstücken auf das vereinigte Grundstück übertragen werden müssen oder die Gläubiger dazu einwilligen.
 
@@ -10761,7 +10780,7 @@ Ohne ein solches Interesse ist jede Person berechtigt, Auskunft über folgende D
 
 <sup>4</sup> Die Bestimmungen über die Bereinigung bei der Teilung des Grundstücks sind sinngemäss anwendbar.
 
-##### II. Bei ungerechtfertigtem Eintrag[^707]
+##### II. Bei ungerechtfertigtem Eintrag[^719]
 
 ###### Art. 975
 
@@ -10773,7 +10792,7 @@ Ohne ein solches Interesse ist jede Person berechtigt, Auskunft über folgende D
 
 ##### 1. Zweifelsfrei bedeutungslose Einträge
 
-###### Art. 976[^708]
+###### Art. 976[^720]
 
 Das Grundbuchamt kann einen Eintrag von Amtes wegen löschen, wenn dieser:
 
@@ -10786,7 +10805,7 @@ Das Grundbuchamt kann einen Eintrag von Amtes wegen löschen, wenn dieser:
 
 ##### a. Im Allgemeinen
 
-###### Art. 976a[^709]
+###### Art. 976a[^721]
 
 <sup>1</sup> Hat ein Eintrag höchstwahrscheinlich keine rechtliche Bedeutung, insbesondere weil er nach den Belegen oder den Umständen das Grundstück nicht betrifft, so kann jede dadurch belastete Person die Löschung verlangen.
 
@@ -10794,7 +10813,7 @@ Das Grundbuchamt kann einen Eintrag von Amtes wegen löschen, wenn dieser:
 
 ##### b. Bei Einspruch
 
-###### Art. 976b[^710]
+###### Art. 976b[^722]
 
 <sup>1</sup> Erhebt die berechtigte Person Einspruch, so prüft das Grundbuchamt das Begehren um Löschung auf Antrag der belasteten Person erneut.
 
@@ -10802,7 +10821,7 @@ Das Grundbuchamt kann einen Eintrag von Amtes wegen löschen, wenn dieser:
 
 ##### 3. Öffentliches Bereinigungsverfahren
 
-###### Art. 976c[^711]
+###### Art. 976c[^723]
 
 <sup>1</sup> Haben sich in einem bestimmten Gebiet die Verhältnisse tatsächlich oder rechtlich verändert und ist deswegen eine grössere Zahl von Dienstbarkeiten, Vor- oder Anmerkungen ganz oder weitgehend hinfällig geworden oder ist die Lage nicht mehr bestimmbar, so kann die vom Kanton bezeichnete Behörde die Bereinigung in diesem Gebiet anordnen.
 
@@ -10810,7 +10829,7 @@ Das Grundbuchamt kann einen Eintrag von Amtes wegen löschen, wenn dieser:
 
 <sup>3</sup> Die Kantone regeln die Einzelheiten und das Verfahren. Sie können die Bereinigung weiter erleichtern oder vom Bundesrecht abweichende Vorschriften erlassen.
 
-##### IV. Berichtigungen[^712]
+##### IV. Berichtigungen[^724]
 
 ###### Art. 977
 
@@ -10820,9 +10839,9 @@ Das Grundbuchamt kann einen Eintrag von Amtes wegen löschen, wenn dieser:
 
 <sup>3</sup> Die Berichtigung blosser Schreibfehler erfolgt von Amtes wegen nach Massgabe einer hierüber vom Bundesrate zu erlassenden Verordnung.
 
-# Schlusstitel: <br>Anwendungs- und Einführungsbestimmungen[^713]
+# Schlusstitel: <br>Anwendungs- und Einführungsbestimmungen[^725]
 
-## Erster Abschnitt: Die Anwendung bisherigen und neuen Rechts[^714]
+## Erster Abschnitt: Die Anwendung bisherigen und neuen Rechts[^726]
 
 ### A. Allgemeine Bestimmungen
 
@@ -10880,7 +10899,7 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 #### IIa. Zentrale Datenbank im Zivilstandswesen
 
-###### Art. 6a[^715]
+###### Art. 6a[^727]
 
 <sup>1</sup> Der Bundesrat regelt den Übergang von der bisherigen auf die elektronische Registerführung.
 
@@ -10888,33 +10907,39 @@ Tatsachen, die zwar unter der Herrschaft des bisherigen Rechtes eingetreten sind
 
 #### III. Juristische Personen
 
-##### 1. Im Allgemeinen<sup>[^716]</sup>
+##### 1. Im Allgemeinen<sup>[^728]</sup>
 
-###### Art. 6b[^717]
+###### Art. 6b[^729]
 
 <sup>1</sup> Personenverbände und Anstalten oder Stiftungen, die unter dem bisherigen Recht die Persönlichkeit erlangt haben, behalten sie unter dem neuen Recht bei, auch wenn sie nach dessen Bestimmungen die Persönlichkeit nicht erlangt hätten.
 
 <sup>2</sup> Die bereits bestehenden juristischen Personen, für deren Entstehung nach der Vorschrift dieses Gesetzes die Eintragung in das öffentliche Register erforderlich ist, müssen jedoch diese Eintragung, auch wenn sie nach dem bisherigen Recht nicht vorgesehen war, binnen fünf Jahren nach dem Inkrafttreten des neuen Rechtes nachholen und werden nach Ablauf dieser Frist ohne Eintragung nicht mehr als juristische Personen anerkannt.
 
-<sup>2bis</sup> Kirchliche Stiftungen und Familienstiftungen, die beim Inkrafttreten der Änderung vom 12. Dezember 2014 (Art. 52 Abs. 2) nicht im Handelsregister eingetragen sind, bleiben als juristische Personen anerkannt. Sie müssen die Eintragung ins Handelsregister binnen fünf Jahren nach Inkrafttreten vornehmen. Der Bundesrat berücksichtigt bei den Anforderungen an die Eintragung ins Handelsregister die besonderen Verhältnisse der kirchlichen Stiftungen.[^718]
+<sup>2bis</sup> Kirchliche Stiftungen und Familienstiftungen, die beim Inkrafttreten der Änderung vom 12. Dezember 2014 (Art. 52 Abs. 2) nicht im Handelsregister eingetragen sind, bleiben als juristische Personen anerkannt. Sie müssen die Eintragung ins Handelsregister binnen fünf Jahren nach Inkrafttreten vornehmen. Der Bundesrat berücksichtigt bei den Anforderungen an die Eintragung ins Handelsregister die besonderen Verhältnisse der kirchlichen Stiftungen.[^730]
 
 <sup>3</sup> Der Inhalt der Persönlichkeit bestimmt sich für alle juristischen Personen, sobald dieses Gesetz in Kraft getreten ist, nach dem neuen Recht.
 
 ##### 1a. Zur Eintragung ins Handelsregister verpflichtete Vereine
 
-###### Art. 6b<sup>bis</sup>[^719]
+###### Art. 6b<sup>bis</sup> [^731]
 
 Bestehende Vereine nach Artikel 61 Absatz 2 müssen die Pflichten nach den Artikeln 61*a* und 69 Absatz 2 innerhalb von 18 Monaten ab Inkrafttreten der Änderung vom 19. März 2021 erfüllen. Bestehende Vereine nach Artikel 61 Absatz 2 Ziffer 3 müssen sich überdies innerhalb dieser Frist in das Handelsregister eintragen lassen.
 
 ##### 2. Buchführung und Revisionsstelle
 
-###### Art. 6c[^720]
+###### Art. 6c[^732]
 
-Die Bestimmungen der Änderung vom 16. Dezember 2005[^721] betreffend die Buchführung und die Revisionsstelle gelten vom ersten Geschäftsjahr an, das mit dem Inkrafttreten dieses Gesetzes oder danach beginnt.
+Die Bestimmungen der Änderung vom 16. Dezember 2005[^733] betreffend die Buchführung und die Revisionsstelle gelten vom ersten Geschäftsjahr an, das mit dem Inkrafttreten dieses Gesetzes oder danach beginnt.
+
+##### 3. Personalfürsorgestiftungen
+
+###### Art. 6c<sup>bis</sup> [^734]
+
+Die zuständige Aufsichtsbehörde kann auf Antrag des obersten Stiftungsorgans den Zweck einer vor dem Inkrafttreten der Änderung vom 14. Juni 2024 errichteten Personalfürsorgestiftung nach Artikel 89*a* Absatz 7 ändern, wenn die Änderung des Zwecks in dessen Erweiterung um die Leistungen nach Artikel 89*a* Absatz 8 Ziffer 4 besteht.
 
 #### IV. Schutz der Persönlichkeit vor Gewalt, Drohungen oder Nachstellungen
 
-###### Art. 6d[^722]
+###### Art. 6d[^735]
 
 Auf Verfahren, die beim Inkrafttreten der Änderung vom 14. Dezember 2018 rechtshängig sind, findet das neue Recht Anwendung.
 
@@ -10922,19 +10947,27 @@ Auf Verfahren, die beim Inkrafttreten der Änderung vom 14. Dezember 2018 rechts
 
 #### I. Eheschliessung
 
-###### Art. 7[^723]
+###### Art. 7[^736]
 
-<sup>1</sup> Für die Eheschliessung gilt das neue Recht, sobald das Bundesgesetz vom 26. Juni 1998[^724] in Kraft getreten ist.
+<sup>1</sup> Für die Eheschliessung gilt das neue Recht, sobald das Bundesgesetz vom 26. Juni 1998[^737] in Kraft getreten ist.
 
 <sup>2</sup> Ehen, für die nach dem bisherigen Recht ein Ungültigkeitsgrund vorliegt, können, sobald das neue Recht in Kraft getreten ist, nur nach dessen Bestimmungen für ungültig erklärt werden, wobei jedoch die vor diesem Zeitpunkt abgelaufene Zeit bei der Fristbestimmung angerechnet wird.
 
-#### I<sup>bis</sup>. Scheidung
+#### I<sup>bis</sup>. Ungültigkeit von Ehen mit Minderjährigen
+
+###### Art. 7a[^738]
+
+<sup>1</sup> Für die Ungültigkeit von Ehen mit Minderjährigen, die vor dem Inkrafttreten der Änderung vom 14. Juni 2024 geschlossen wurden, gilt das neue Recht.
+
+<sup>2</sup> Haben beide Ehegatten im Zeitpunkt des Inkrafttretens des neuen Rechts das 18. Altersjahr vollendet, so kann der Ungültigkeitsgrund nur von dem Ehegatten geltend gemacht werden, der zur Zeit der Eheschliessung minderjährig war und im Zeitpunkt der Einreichung der Ungültigkeitsklage das 25. Altersjahr noch nicht vollendet hat.
+
+#### I<sup>ter</sup>. Scheidung[^739]
 
 ##### 1. Grundsatz
 
-###### Art. 7a[^725]
+###### Art. 7a<sup>bis</sup> [^740]
 
-<sup>1</sup> Für die Scheidung gilt das neue Recht, sobald das Bundesgesetz vom 26. Juni 1998[^726] in Kraft getreten ist.
+<sup>1</sup> Für die Scheidung gilt das neue Recht, sobald das Bundesgesetz vom 26. Juni 1998[^741] in Kraft getreten ist.
 
 <sup>2</sup> Scheidungen, die unter dem bisherigen Recht rechtskräftig geworden sind, bleiben anerkannt; die neuen Bestimmungen über die Vollstreckung finden Anwendung auf Renten oder Abfindungen, die als Unterhaltsersatz oder als Unterhaltsbeitrag festgesetzt worden sind.
 
@@ -10942,9 +10975,9 @@ Auf Verfahren, die beim Inkrafttreten der Änderung vom 14. Dezember 2018 rechts
 
 ##### 2. Rechtshängige <br>Scheidungsprozesse
 
-###### Art. 7b[^727]
+###### Art. 7b[^742]
 
-<sup>1</sup> Auf die Scheidungsprozesse, die beim Inkrafttreten des Bundesgesetzes vom 26. Juni 1998[^728] rechtshängig und die von einer kantonalen Instanz zu beurteilen sind, findet das neue Recht Anwendung.
+<sup>1</sup> Auf die Scheidungsprozesse, die beim Inkrafttreten des Bundesgesetzes vom 26. Juni 1998[^743] rechtshängig und die von einer kantonalen Instanz zu beurteilen sind, findet das neue Recht Anwendung.
 
 <sup>2</sup> Neue Rechtsbegehren, die durch den Wechsel des anwendbaren Rechts veranlasst werden, sind zulässig; nicht angefochtene Teile des Urteils bleiben verbindlich, sofern sie sachlich nicht derart eng mit noch zu beurteilenden Rechtsbegehren zusammenhängen, dass sinnvollerweise eine Gesamtbeurteilung stattfinden muss.
 
@@ -10952,13 +10985,13 @@ Auf Verfahren, die beim Inkrafttreten der Änderung vom 14. Dezember 2018 rechts
 
 ##### 3. Trennungsfrist bei rechtshängigen Scheidungsprozessen
 
-###### Art. 7c[^729]
+###### Art. 7c[^744]
 
-Für Scheidungsprozesse, die beim Inkrafttreten der Änderung vom 19. Dezember 2003[^730] rechtshängig und die von einer kantonalen Instanz zu beurteilen sind, gilt die Trennungsfrist nach dem neuen Recht.
+Für Scheidungsprozesse, die beim Inkrafttreten der Änderung vom 19. Dezember 2003[^745] rechtshängig und die von einer kantonalen Instanz zu beurteilen sind, gilt die Trennungsfrist nach dem neuen Recht.
 
 ##### 4. Berufliche Vorsorge
 
-###### Art. 7d[^731]
+###### Art. 7d[^746]
 
 <sup>1</sup> Für die berufliche Vorsorge bei Scheidung gilt das neue Recht, sobald die Änderung vom 19. Juni 2015 in Kraft getreten ist.
 
@@ -10968,11 +11001,11 @@ Für Scheidungsprozesse, die beim Inkrafttreten der Änderung vom 19. Dezember 2
 
 ##### 5. Umwandlung bestehender Renten
 
-###### Art. 7e[^732]
+###### Art. 7e[^747]
 
 <sup>1</sup> Hat das Gericht unter bisherigem Recht bei Scheidung nach Eintritt eines Vorsorgefalls dem berechtigten Ehegatten eine Entschädigung in Form einer Rente zugesprochen, die erst mit dem Tod des verpflichteten oder des berechtigten Ehegatten erlischt, so kann der berechtigte Ehegatte innerhalb eines Jahres nach dem Inkrafttreten der Änderung vom 19. Juni 2015 beim Gericht verlangen, dass ihm stattdessen eine lebenslange Rente nach Artikel 124*a* zugesprochen wird, wenn der verpflichtete Ehegatte eine Invalidenrente nach dem reglementarischen Rentenalter oder eine Altersrente bezieht.
 
-<sup>2</sup> Bei ausländischen Entscheidungen bestimmt sich die Zuständigkeit nach Artikel 64 des Bundesgesetzes vom 18. Dezember 1987[^733] über das Internationale Privatrecht.
+<sup>2</sup> Bei ausländischen Entscheidungen bestimmt sich die Zuständigkeit nach Artikel 64 des Bundesgesetzes vom 18. Dezember 1987[^748] über das Internationale Privatrecht.
 
 <sup>3</sup> Die Rente nach bisherigem Recht gilt als zugesprochener Rentenanteil.
 
@@ -10980,33 +11013,33 @@ Für Scheidungsprozesse, die beim Inkrafttreten der Änderung vom 19. Dezember 2
 
 ##### 1. Grundsatz
 
-###### Art. 8[^734]
+###### Art. 8[^749]
 
 Für die Wirkungen der Ehe im Allgemeinen gilt das neue Recht, sobald das Bundesgesetz vom 5. Oktober 1984 in Kraft getreten ist.
 
 ##### 2. Name
 
-###### Art. 8a[^735]
+###### Art. 8a[^750]
 
 Der Ehegatte, der vor dem Inkrafttreten der Änderung vom 30. September 2011 dieses Gesetzes seinen Namen bei der Eheschliessung geändert hat, kann jederzeit gegenüber der Zivilstandsbeamtin oder dem Zivilstandsbeamten erklären, dass er wieder seinen Ledignamen tragen will.
 
 ##### 3. Bürgerrecht
 
-###### Art. 8b[^736]
+###### Art. 8b[^751]
 
 Die Schweizerin, die sich unter dem bisherigen Recht verheiratet hat, kann binnen Jahresfrist seit Inkrafttreten des neuen Rechts gegenüber der zuständigen Behörde ihres ehemaligen Heimatkantons erklären, sie nehme das Bürgerrecht, das sie als ledig hatte, wieder an.
 
-#### II. Güterrecht der vor 1. Januar 1912 geschlossenen Ehen<sup>[^737]</sup>
+#### II. Güterrecht der vor 1. Januar 1912 geschlossenen Ehen<sup>[^752]</sup>
 
-###### Art. 9[^738]
+###### Art. 9[^753]
 
 Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschlossen worden sind, gelten die an diesem Tag in Kraft getretenen Bestimmungen des Zivilgesetzbuches über die Anwendung bisherigen und neuen Rechts.
 
-#### II<sup>bis</sup>. Güterrecht der nach 1. Januar 1912<sup>[^739]</sup> <sup><br></sup>geschlossenen Ehen
+#### II<sup>bis</sup>. Güterrecht der nach 1. Januar 1912<sup>[^754]</sup> <sup><br></sup>geschlossenen Ehen
 
 ##### 1. Im Allgemeinen
 
-###### Art. 9a[^740]
+###### Art. 9a[^755]
 
 <sup>1</sup> Für die Ehen, die beim Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 bestehen, gilt das neue Recht, soweit nichts anderes bestimmt ist.
 
@@ -11016,7 +11049,7 @@ Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschl
 
 ##### a. Änderung der Vermögensmassen
 
-###### Art. 9b[^741]
+###### Art. 9b[^756]
 
 <sup>1</sup> Für Ehegatten, die bisher unter dem Güterstand der Güterverbindung gestanden haben, gelten im Verhältnis untereinander und gegenüber Dritten die Vorschriften über die Errungenschaftsbeteiligung.
 
@@ -11026,13 +11059,13 @@ Für die güterrechtlichen Wirkungen der Ehen, die vor dem 1. Januar 1912 geschl
 
 ##### b. Vorrecht
 
-###### Art. 9c[^742]
+###### Art. 9c[^757]
 
 Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das eingebrachte und nicht mehr vorhandene Frauengut bei Konkurs und Pfändung von Vermögenswerten des Ehemannes bleiben nach Inkrafttreten des neuen Rechts noch zehn Jahre anwendbar.
 
 ##### c. Güterrechtliche Auseinandersetzung unter dem neuen Recht
 
-###### Art. 9d[^743]
+###### Art. 9d[^758]
 
 <sup>1</sup> Nach Inkrafttreten des neuen Rechts richtet sich die güterrechtliche Auseinandersetzung unter den Ehegatten für die ganze Dauer des früheren und des neuen ordentlichen Güterstandes nach den Vorschriften über die Errungenschaftsbeteiligung, es sei denn, die Ehegatten haben im Zeitpunkt des Inkrafttretens des neuen Rechts die güterrechtliche Auseinandersetzung nach den Bestimmungen über die Güterverbindung bereits abgeschlossen.
 
@@ -11042,7 +11075,7 @@ Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das ein
 
 ##### 3. Beibehaltung <br>der Güterverbindung
 
-###### Art. 9e[^744]
+###### Art. 9e[^759]
 
 <sup>1</sup> Ehegatten, die unter dem ordentlichen Güterstand der Güterverbindung stehen, ohne diesen Güterstand ehevertraglich geändert zu haben, können bis spätestens ein Jahr nach Inkrafttreten des neuen Rechts durch Einreichung einer gemeinsamen schriftlichen Erklärung beim Güterrechtsregisteramt an ihrem Wohnsitz vereinbaren, die Güterverbindung beizubehalten; das Güterrechtsregisteramt führt ein Verzeichnis der Beibehaltserklärungen, das jedermann einsehen kann.
 
@@ -11052,17 +11085,17 @@ Die bisherigen Bestimmungen über die Ersatzforderungen der Ehefrau für das ein
 
 ##### 4. Beibehaltung der gesetzlichen oder gerichtlichen Gütertrennung
 
-###### Art. 9f [^745]
+###### Art. 9f [^760]
 
 Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetreten, so gelten für die Ehegatten die neuen Bestimmungen über die Gütertrennung.
 
 ##### 4a. Güterrecht der vor der abschliessenden Inkraftsetzung der Änderung vom <br>18. Dezember 2020 im Ausland geschlossenen Ehen zwischen Personen gleichen Geschlechts
 
-###### Art. 9g[^746]
+###### Art. 9g[^761]
 
 <sup>1</sup> Für gleichgeschlechtliche Ehepaare, die vor der abschliessenden Inkraftsetzung der Änderung vom 18. Dezember 2020 die Ehe im Ausland geschlossen haben, gilt rückwirkend ab dem Zeitpunkt der Eheschliessung der ordentliche Güterstand der Errungenschaftsbeteiligung, sofern sie nicht durch Ehevertrag oder Vermögensvertrag etwas anderes vereinbart haben.
 
-<sup>2</sup> Vor der abschliessenden Inkraftsetzung dieser Änderung kann jeder Ehegatte dem andern schriftlich bekannt geben, dass der bisherige Güterstand nach Artikel 18 des Partnerschaftsgesetzes vom 18. Juni 2004[^747] (PartG) bis zu diesem Zeitpunkt beibehalten wird.
+<sup>2</sup> Vor der abschliessenden Inkraftsetzung dieser Änderung kann jeder Ehegatte dem andern schriftlich bekannt geben, dass der bisherige Güterstand nach Artikel 18 des Partnerschaftsgesetzes vom 18. Juni 2004[^762] (PartG) bis zu diesem Zeitpunkt beibehalten wird.
 
 <sup>3</sup> Der bisherige Güterstand nach Artikel 18 PartG wird ebenfalls beibehalten, wenn bei der abschliessenden Inkraftsetzung dieser Änderung eine Klage hängig ist, die die Auflösung des Güterstandes nach schweizerischem Recht bewirkt.
 
@@ -11072,7 +11105,7 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 ##### a. Im Allgemeinen
 
-###### Art. 10[^748]
+###### Art. 10[^763]
 
 <sup>1</sup> Haben die Ehegatten nach den Bestimmungen des Zivilgesetzbuches einen Ehevertrag abgeschlossen, so gilt dieser Ehevertrag weiter, und ihr gesamter Güterstand bleibt unter Vorbehalt der Bestimmungen dieses Titels über das Sondergut, die Rechtskraft gegenüber Dritten und über die vertragliche Gütertrennung den bisherigen Bestimmungen unterstellt.
 
@@ -11082,7 +11115,7 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 ##### b. Rechtskraft gegenüber Dritten
 
-###### Art. 10a[^749]
+###### Art. 10a[^764]
 
 <sup>1</sup> Dritten kann der Güterstand nur entgegengehalten werden, wenn sie ihn kennen oder kennen sollten.
 
@@ -11090,7 +11123,7 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 ##### c. Unterstellung unter das neue Recht
 
-###### Art. 10b[^750]
+###### Art. 10b[^765]
 
 <sup>1</sup> Ehegatten, die unter Güterverbindung stehen, diesen Güterstand aber ehevertraglich geändert haben, können bis spätestens ein Jahr nach Inkrafttreten des neuen Rechts durch Einreichung einer gemeinsamen schriftlichen Erklärung beim Güterrechtsregisteramt an ihrem Wohnsitz vereinbaren, ihre Rechtsverhältnisse dem neuen ordentlichen Güterstand der Errungenschaftsbeteiligung zu unterstellen.
 
@@ -11098,19 +11131,19 @@ Ist von Gesetzes wegen oder auf Anordnung des Richters Gütertrennung eingetrete
 
 ##### d. Vertragliche Gütertrennung nach bisherigem Recht
 
-###### Art. 10c[^751]
+###### Art. 10c[^766]
 
 Haben die Ehegatten unter dem bisherigen Recht Gütertrennung vereinbart, so gelten für sie inskünftig die neuen Bestimmungen über die Gütertrennung.
 
 ##### e. Im Hinblick auf das Inkrafttreten des <br>neuen Rechts abgeschlossene Eheverträge
 
-###### Art. 10d [^752]
+###### Art. 10d [^767]
 
 Eheverträge, die vor dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 geschlossen werden, aber erst unter dem neuen Recht ihre Wirkungen entfalten sollen, bedürfen nicht der Genehmigung der Vormundschaftsbehörde.
 
 ##### f. Güterrechtsregister
 
-###### Art. 10e[^753]
+###### Art. 10e[^768]
 
 <sup>1</sup> Mit Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 werden keine neuen Eintragungen im Güterrechtsregister mehr vorgenommen.
 
@@ -11118,19 +11151,19 @@ Eheverträge, die vor dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984 g
 
 ##### 6. Tilgung von Schulden bei der güterrechtlichen Auseinandersetzung
 
-###### Art. 11[^754]
+###### Art. 11[^769]
 
 Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem Inkrafttreten des neuen Rechts die Zahlung von Geldschulden oder die Erstattung geschuldeter Sachen dem verpflichteten Ehegatten ernstliche Schwierigkeiten, so kann er verlangen, dass ihm Zahlungsfristen eingeräumt werden; die Forderung ist sicherzustellen, wenn es die Umstände rechtfertigen.
 
 ##### 7. Schutz der Gläubiger
 
-###### Art. 11a[^755]
+###### Art. 11a[^770]
 
 Ändert sich das eheliche Güterrecht mit dem Inkrafttreten des Bundesgesetzes vom 5. Oktober 1984, so gelten für die Haftung die Bestimmungen über den Schutz der Gläubiger bei Änderung des Güterstandes.
 
 #### III. Das Kindesverhältnis im Allgemeinen
 
-###### Art. 12[^756]
+###### Art. 12[^771]
 
 <sup>1</sup> Entstehung und Wirkungen des Kindesverhältnisses stehen, sobald dieses Gesetz in Kraft getreten ist, unter dem neuen Recht; der Familienname und das Bürgerrecht, die nach bisherigem Recht erworben wurden, bleiben erhalten.
 
@@ -11138,37 +11171,37 @@ Bereitet bei einer güterrechtlichen Auseinandersetzung im Zusammenhang mit dem 
 
 <sup>3</sup> Eine unter dem bisherigen Recht durch behördliche Verfügung erfolgte Übertragung oder Entziehung der elterlichen Gewalt bleibt auch nach Inkrafttreten des neuen Rechts wirksam.
 
-<sup>4</sup> Steht bei Inkrafttreten der Änderung vom 21. Juni 2013 die elterliche Sorge nur einem Elternteil zu, so kann sich der andere Elternteil binnen Jahresfrist nach Inkrafttreten dieser Änderung mit dem Antrag auf Verfügung der gemeinsamen elterlichen Sorge an die zuständige Behörde wenden. Artikel 298*b* findet sinngemäss Anwendung.[^757]
+<sup>4</sup> Steht bei Inkrafttreten der Änderung vom 21. Juni 2013 die elterliche Sorge nur einem Elternteil zu, so kann sich der andere Elternteil binnen Jahresfrist nach Inkrafttreten dieser Änderung mit dem Antrag auf Verfügung der gemeinsamen elterlichen Sorge an die zuständige Behörde wenden. Artikel 298*b* findet sinngemäss Anwendung.[^772]
 
-<sup>5</sup> Der Elternteil, dem bei einer Scheidung die elterliche Sorge entzogen wurde, kann sich nur dann allein an das zuständige Gericht wenden, wenn die Scheidung im Zeitpunkt des Inkrafttretens der Änderung vom 21. Juni 2013 weniger als fünf Jahre zurückliegt.[^758]
+<sup>5</sup> Der Elternteil, dem bei einer Scheidung die elterliche Sorge entzogen wurde, kann sich nur dann allein an das zuständige Gericht wenden, wenn die Scheidung im Zeitpunkt des Inkrafttretens der Änderung vom 21. Juni 2013 weniger als fünf Jahre zurückliegt.[^773]
 
 #### III<sup>bis</sup>. Adoption
 
 ##### 1. Fortdauer des bisherigen Rechts
 
-###### Art. 12a[^759]
+###### Art. 12a[^774]
 
-<sup>1</sup> Die Adoption, die vor Inkrafttreten der neuen Bestimmungen des Bundesgesetzes vom 30. Juni 1972 über die Änderung des Schweizerischen Zivilgesetzbuches ausgesprochen worden ist, steht weiterhin unter dem am 1. Januar 1912[^760] in Kraft getretenen Recht; Zustimmungen, die nach diesem Recht gültig erteilt worden sind, bleiben in jedem Falle wirksam.
+<sup>1</sup> Die Adoption, die vor Inkrafttreten der neuen Bestimmungen des Bundesgesetzes vom 30. Juni 1972 über die Änderung des Schweizerischen Zivilgesetzbuches ausgesprochen worden ist, steht weiterhin unter dem am 1. Januar 1912[^775] in Kraft getretenen Recht; Zustimmungen, die nach diesem Recht gültig erteilt worden sind, bleiben in jedem Falle wirksam.
 
-<sup>2</sup> Personen, die beim Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 noch nicht 20 Jahre alt sind, können auch nach Eintritt der Mündigkeit noch nach den Bestimmungen über die Unmündigen adoptiert werden, sofern das Gesuch innerhalb von zwei Jahren seit Inkrafttreten des Bundesgesetzes und vor dem 20. Geburtstag eingereicht wird.[^761]
+<sup>2</sup> Personen, die beim Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 noch nicht 20 Jahre alt sind, können auch nach Eintritt der Mündigkeit noch nach den Bestimmungen über die Unmündigen adoptiert werden, sofern das Gesuch innerhalb von zwei Jahren seit Inkrafttreten des Bundesgesetzes und vor dem 20. Geburtstag eingereicht wird.[^776]
 
 ##### 2. Hängige Verfahren
 
-###### Art. 12b[^762]
+###### Art. 12b[^777]
 
 Für Adoptionsverfahren, die im Zeitpunkt des Inkrafttretens der Änderung vom 17. Juni 2016 hängig sind, gilt das neue Recht.
 
 ##### 3. Unterstellung unter das neue Recht
 
-###### Art. 12c[^763]
+###### Art. 12c[^778]
 
 Die Bestimmungen der Änderung vom 17. Juni 2016 über das Adoptionsgeheimnis, die Auskunft über die leiblichen Eltern und deren Nachkommen sowie die Möglichkeit der Vereinbarung eines persönlichen Verkehrs zwischen den leiblichen Eltern und dem Kind gelten auch für Adoptionen, die vor ihrem Inkrafttreten ausgesprochen oder im Zeitpunkt ihres Inkrafttretens hängig sind.
 
-###### Art. 12c<sup>bis</sup>[^764]
+###### Art. 12c<sup>bis</sup> [^779]
 
 #### III<sup>ter</sup>. Anfechtung der Ehelicherklärung
 
-###### Art. 12d[^765]
+###### Art. 12d[^780]
 
 Für die Anfechtung einer unter dem bisherigen Recht erfolgten Ehelicherklärung gelten sinngemäss die Bestimmungen des neuen Rechts über die Anfechtung einer Anerkennung nach der Heirat der Eltern.
 
@@ -11176,7 +11209,7 @@ Für die Anfechtung einer unter dem bisherigen Recht erfolgten Ehelicherklärung
 
 ##### 1. Hängige Klagen
 
-###### Art. 13[^766]
+###### Art. 13[^781]
 
 <sup>1</sup> Eine beim Inkrafttreten des neuen Rechts hängige Klage wird nach dem neuen Recht beurteilt.
 
@@ -11184,7 +11217,7 @@ Für die Anfechtung einer unter dem bisherigen Recht erfolgten Ehelicherklärung
 
 ##### 2. Neue Klagen
 
-###### Art. 13a[^767]
+###### Art. 13a[^782]
 
 <sup>1</sup> Ist vor Inkrafttreten des neuen Rechts durch gerichtliche Entscheidung oder durch Vertrag eine Verpflichtung des Vaters zu Vermögensleistungen begründet worden und hat das Kind beim Inkrafttreten des neuen Rechts das zehnte Altersjahr noch nicht vollendet, so kann es binnen zwei Jahren nach den Bestimmungen des neuen Rechts auf Feststellung des Kindesverhältnisses klagen.
 
@@ -11192,7 +11225,7 @@ Für die Anfechtung einer unter dem bisherigen Recht erfolgten Ehelicherklärung
 
 #### IV<sup>bis</sup>. Frist für die Feststellung und die Anfechtung des Kindesverhältnisses
 
-###### Art. 13b[^768]
+###### Art. 13b[^783]
 
 Wer durch das Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 mündig wird, kann in jedem Fall noch während eines Jahres eine Klage auf Feststellung oder Anfechtung des Kindesverhältnisses einreichen.
 
@@ -11200,13 +11233,13 @@ Wer durch das Inkrafttreten des Bundesgesetzes vom 7. Oktober 1994 mündig wird,
 
 ##### 1. Bestehende Unterhaltstitel
 
-###### Art. 13c[^769]
+###### Art. 13c[^784]
 
 Unterhaltsbeiträge an das Kind, die vor dem Inkrafttreten der Änderung vom 20. März 2015 in einem genehmigten Unterhaltsvertrag oder in einem Entscheid festgelegt worden sind, werden auf Gesuch des Kindes neu festgelegt. Sofern sie gleichzeitig mit Unterhaltsbeiträgen an den Elternteil festgelegt worden sind, ist ihre Anpassung nur bei einer erheblichen Veränderung der Verhältnisse zulässig.
 
 ##### 2. Rechtshängige Verfahren
 
-###### Art. 13c<sup>bis</sup> [^770]
+###### Art. 13c<sup>bis</sup> [^785]
 
 <sup>1</sup> Auf Verfahren, die beim Inkrafttreten der Änderung vom 20. März 2015 rechtshängig sind, findet das neue Recht Anwendung.
 
@@ -11214,7 +11247,7 @@ Unterhaltsbeiträge an das Kind, die vor dem Inkrafttreten der Änderung vom 20.
 
 #### IV<sup>quater</sup>. Name des Kindes
 
-###### Art. 13d[^771]
+###### Art. 13d[^786]
 
 <sup>1</sup> Führen die Eltern nach Inkrafttreten der Änderung vom 30. September 2011 dieses Gesetzes aufgrund einer Erklärung nach Artikel 8*a* dieses Titels keinen gemeinsamen Familiennamen mehr, so können sie binnen Jahresfrist seit Inkrafttreten des neuen Rechts erklären, dass das Kind den Ledignamen des Elternteils erhält, der diese Erklärung abgegeben hat.
 
@@ -11226,21 +11259,21 @@ Unterhaltsbeiträge an das Kind, die vor dem Inkrafttreten der Änderung vom 20.
 
 ##### 1. Bestehende Massnahmen
 
-###### Art. 14[^772]
+###### Art. 14[^787]
 
-<sup>1</sup> Für den Erwachsenenschutz gilt das neue Recht, sobald die Änderung vom 19. Dezember 2008[^773] in Kraft getreten ist.
+<sup>1</sup> Für den Erwachsenenschutz gilt das neue Recht, sobald die Änderung vom 19. Dezember 2008[^788] in Kraft getreten ist.
 
 <sup>2</sup> Personen, die nach bisherigem Recht entmündigt worden sind, stehen mit dem Inkrafttreten des neuen Rechts unter umfassender Beistandschaft. Die Erwachsenenschutzbehörde nimmt von Amtes wegen so bald wie möglich die erforderlichen Anpassungen an das neue Recht vor. So lange die Behörde im Fall erstreckter elterlicher Sorge nicht anders entschieden hat, sind die Eltern von der Inventarpflicht, der Pflicht zur periodischen Berichterstattung und Rechnungsablage und der Pflicht, für bestimmte Geschäfte die Zustimmung einzuholen, befreit.
 
 <sup>3</sup> Die übrigen nach bisherigem Recht angeordneten Massnahmen fallen spätestens drei Jahre nach dem Inkrafttreten der Änderung vom 19. Dezember 2008 dahin, sofern die Erwachsenenschutzbehörde sie nicht in eine Massnahme des neuen Rechts überführt hat.
 
-<sup>4</sup> Hat ein Arzt gestützt auf Artikel 397*b* Absatz 2 in der Fassung vom 1. Januar 1981[^774] für eine psychisch kranke Person eine unbefristete fürsorgerische Freiheitsentziehung angeordnet, so bleibt diese Massnahme bestehen. Die Einrichtung teilt der Erwachsenenschutzbehörde spätestens sechs Monate nach dem Inkrafttreten des neuen Rechts mit, ob sie die Voraussetzungen der Unterbringung weiterhin für erfüllt erachtet. Die Erwachsenenschutzbehörde nimmt nach den Bestimmungen über die periodische Überprüfung die erforderlichen Abklärungen vor und bestätigt gegebenenfalls den Unterbringungsentscheid.
+<sup>4</sup> Hat ein Arzt gestützt auf Artikel 397*b* Absatz 2 in der Fassung vom 1. Januar 1981[^789] für eine psychisch kranke Person eine unbefristete fürsorgerische Freiheitsentziehung angeordnet, so bleibt diese Massnahme bestehen. Die Einrichtung teilt der Erwachsenenschutzbehörde spätestens sechs Monate nach dem Inkrafttreten des neuen Rechts mit, ob sie die Voraussetzungen der Unterbringung weiterhin für erfüllt erachtet. Die Erwachsenenschutzbehörde nimmt nach den Bestimmungen über die periodische Überprüfung die erforderlichen Abklärungen vor und bestätigt gegebenenfalls den Unterbringungsentscheid.
 
 ##### 2. Hängige Verfahren
 
-###### Art. 14a[^775]
+###### Art. 14a[^790]
 
-<sup>1</sup> Hängige Verfahren werden mit dem Inkrafttreten der Änderung vom 19. Dezember 2008[^776] von der neu zuständigen Behörde weitergeführt.
+<sup>1</sup> Hängige Verfahren werden mit dem Inkrafttreten der Änderung vom 19. Dezember 2008[^791] von der neu zuständigen Behörde weitergeführt.
 
 <sup>2</sup> Das neue Verfahrensrecht findet Anwendung.
 
@@ -11300,7 +11333,7 @@ Unterhaltsbeiträge an das Kind, die vor dem Inkrafttreten der Änderung vom 20.
 
 ##### 1. Bäume auf fremdem Boden
 
-###### Art. 20[^777]
+###### Art. 20[^792]
 
 <sup>1</sup> Die bestehenden Eigentumsrechte an Bäumen auf fremdem Boden werden auch weiterhin nach kantonalem Recht anerkannt.
 
@@ -11310,13 +11343,13 @@ Unterhaltsbeiträge an das Kind, die vor dem Inkrafttreten der Änderung vom 20.
 
 ##### a. Ursprüngliches
 
-###### Art. 20<sup>bis</sup>[^778]
+###### Art. 20<sup>bis</sup> [^793]
 
 Das vom früheren kantonalen Recht beherrschte Stockwerkeigentum ist den neuen Vorschriften dieses Gesetzes unterstellt, auch wenn die Stockwerke oder Stockwerkteile nicht als Wohnungen oder Geschäftsraumeinheiten in sich abgeschlossen sind.
 
 ##### b. Umgewandeltes
 
-###### Art. 20<sup>ter</sup>[^779]
+###### Art. 20<sup>ter</sup> [^794]
 
 <sup>1</sup> Die Kantone können auch Stockwerkeigentum, das in Formen des am 1. Januar 1912 in Kraft getretenen Rechtes in das Grundbuch eingetragen worden ist, den neuen Vorschriften über das Stockwerkeigentum unterstellen.
 
@@ -11324,7 +11357,7 @@ Das vom früheren kantonalen Recht beherrschte Stockwerkeigentum ist den neuen V
 
 ##### c. Bereinigung der Grundbücher
 
-###### Art. 20<sup>quater</sup>[^780]
+###### Art. 20<sup>quater</sup> [^795]
 
 Die Kantone können zur Durchführung der Unterstellung des umgewandelten Stockwerkeigentums unter die neuen Vorschriften und zur Eintragung des bestehenden eigentlichen Stockwerkeigentums die Bereinigung der Grundbücher anordnen und dafür besondere Verfahrensvorschriften erlassen.
 
@@ -11334,7 +11367,7 @@ Die Kantone können zur Durchführung der Unterstellung des umgewandelten Stockw
 
 <sup>1</sup> Die vor dem Inkrafttreten dieses Gesetzes entstandenen Grunddienstbarkeiten bleiben nach der Einführung des Grundbuches auch ohne Eintragung in Kraft, können aber, solange sie nicht eingetragen sind, gutgläubigen Dritten gegenüber nicht geltend gemacht werden.
 
-<sup>2</sup> Mit Dienstbarkeiten nebensächlich verbundene Verpflichtungen, die vor dem Inkrafttreten der Änderung vom 11. Dezember 2009[^781] begründet wurden und sich nur aus den Grundbuchbelegen ergeben, können Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, weiterhin entgegengehalten werden.[^782]
+<sup>2</sup> Mit Dienstbarkeiten nebensächlich verbundene Verpflichtungen, die vor dem Inkrafttreten der Änderung vom 11. Dezember 2009[^796] begründet wurden und sich nur aus den Grundbuchbelegen ergeben, können Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, weiterhin entgegengehalten werden.[^797]
 
 #### VI. Grundpfandrechte
 
@@ -11408,11 +11441,11 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 <sup>1</sup> In Bezug auf die feste Pfandstelle oder ein Recht des Gläubigers auf Ein- oder Nachrücken gilt mit der Einführung des Grundbuches und jedenfalls nach Ablauf von fünf Jahren seit dem Inkrafttreten dieses Gesetzes das neue Recht, unter Vorbehalt der für den Gläubiger bestehenden besondern Ansprüche.
 
-<sup>2</sup> Die Kantone können weitere Übergangsbestimmungen aufstellen.[^783]
+<sup>2</sup> Die Kantone können weitere Übergangsbestimmungen aufstellen.[^798]
 
 ##### 8. …
 
-###### Art. 31 und 32[^784]
+###### Art. 31 und 32[^799]
 
 ##### 9. Gleichstellung bisheriger Pfandarten mit solchen des neuen Rechtes
 
@@ -11422,11 +11455,11 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 <sup>2</sup> Soweit dies geschieht, finden die Bestimmungen dieses Gesetzes mit dessen Inkrafttreten auch Anwendung auf solche kantonale Pfandrechte.
 
-<sup>3</sup> …[^785]
+<sup>3</sup> …[^800]
 
 ##### 10. Fortdauer des bisherigen Rechts für bisherige Pfandarten
 
-###### Art. 33a[^786]
+###### Art. 33a[^801]
 
 <sup>1</sup> Gülten sowie in Serien ausgegebene Schuldbriefe bleiben im Grundbuch eingetragen.
 
@@ -11436,9 +11469,9 @@ Die Kündbarkeit der Pfandforderungen und die Übertragung der Pfandtitel werden
 
 ##### 11. Umwandlung der Art des Schuldbriefs
 
-###### Art. 33b[^787]
+###### Art. 33b[^802]
 
-Der Grundeigentümer und die am Schuldbrief Berechtigten können gemeinsam schriftlich verlangen, dass ein vor dem Inkrafttreten der Änderung vom 11. Dezember 2009[^788] eingetragener Papier-Schuldbrief in einen Register-Schuldbrief umgewandelt wird.
+Der Grundeigentümer und die am Schuldbrief Berechtigten können gemeinsam schriftlich verlangen, dass ein vor dem Inkrafttreten der Änderung vom 11. Dezember 2009[^803] eingetragener Papier-Schuldbrief in einen Register-Schuldbrief umgewandelt wird.
 
 #### VII. Fahrnispfandrechte
 
@@ -11480,15 +11513,15 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 ###### Art. 38
 
-<sup>1</sup> Der Bundesrat legt nach Anhörung der Kantone die Einführungsplanung für das Grundbuch fest. Er kann diese Zuständigkeit an das zuständige Departement oder Amt übertragen.[^789]
+<sup>1</sup> Der Bundesrat legt nach Anhörung der Kantone die Einführungsplanung für das Grundbuch fest. Er kann diese Zuständigkeit an das zuständige Departement oder Amt übertragen.[^804]
 
-<sup>2</sup> …[^790]
+<sup>2</sup> …[^805]
 
 ##### 2. Amtliche Vermessung
 
 ##### a. …
 
-###### Art. 39[^791]
+###### Art. 39[^806]
 
 ##### b. Verhältnis zum Grundbuch
 
@@ -11502,11 +11535,11 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 ###### Art. 41
 
-<sup>1</sup> …[^792]
+<sup>1</sup> …[^807]
 
 <sup>2</sup> Die Vermessung und die Einführung des Grundbuches kann für die einzelnen Bezirke eines Kantons nacheinander erfolgen.
 
-###### Art. 42[^793]
+###### Art. 42[^808]
 
 ##### 3. Eintragung der dinglichen Rechte
 
@@ -11528,11 +11561,11 @@ Der Besitz steht mit dem Inkrafttreten dieses Gesetzes unter dem neuen Recht.
 
 <sup>2</sup> Der Gesetzgebung des Bundes oder der Kantone bleibt es vorbehalten, alle im Grundbuche nicht eingetragenen dinglichen Rechte auf einen bestimmten Zeitpunkt nach vorausgehender Auskündung für aufgehoben zu erklären.
 
-<sup>3</sup> Vor dem Inkrafttreten der Änderung vom 11. Dezember 2009[^794] entstandene, nicht eingetragene öffentlich-rechtliche Grundlasten und gesetzliche Pfandrechte des kantonalen Rechts können Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, noch während zehn Jahren nach dem Inkrafttreten entgegengehalten werden.[^795]
+<sup>3</sup> Vor dem Inkrafttreten der Änderung vom 11. Dezember 2009[^809] entstandene, nicht eingetragene öffentlich-rechtliche Grundlasten und gesetzliche Pfandrechte des kantonalen Rechts können Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, noch während zehn Jahren nach dem Inkrafttreten entgegengehalten werden.[^810]
 
 ##### 4. Behandlung aufgehobener Rechte
 
-###### Art. 45[^796]
+###### Art. 45[^811]
 
 <sup>1</sup> Dingliche Rechte, die nach dem Grundbuchrecht nicht mehr begründet werden können, wie Eigentum an Bäumen auf fremdem Boden, Nutzungspfandrechte u. dgl. werden im Grundbuch nicht eingetragen, sind aber in zweckdienlicher Weise anzumerken.
 
@@ -11564,7 +11597,7 @@ Das Sachenrecht dieses Gesetzes tritt im Allgemeinen in Kraft, auch ohne dass di
 
 ### F. Verjährung
 
-###### Art. 49[^797]
+###### Art. 49[^812]
 
 <sup>1</sup> Bestimmt das neue Recht eine längere Frist als das bisherige Recht, so gilt das neue Recht, sofern die Verjährung nach bisherigem Recht noch nicht eingetreten ist.
 
@@ -11594,13 +11627,13 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 ###### Art. 52
 
-<sup>1</sup> Die Kantone treffen die zur Ergänzung dieses Gesetzes vorgesehenen Anordnungen, wie namentlich in Bezug auf die Zuständigkeit der Behörden und die Einrichtung der Zivilstands‑, Vormundschafts-[^798] und Grundbuchämter.
+<sup>1</sup> Die Kantone treffen die zur Ergänzung dieses Gesetzes vorgesehenen Anordnungen, wie namentlich in Bezug auf die Zuständigkeit der Behörden und die Einrichtung der Zivilstands‑, Vormundschafts-[^813] und Grundbuchämter.
 
-<sup>2</sup> Soweit das neue Recht zu seiner Ausführung notwendig der Ergänzung durch kantonale Anordnungen bedarf, sind die Kantone verpflichtet, solche aufzustellen, und können sie vorläufig auf dem Verordnungswege erlassen.[^799]
+<sup>2</sup> Soweit das neue Recht zu seiner Ausführung notwendig der Ergänzung durch kantonale Anordnungen bedarf, sind die Kantone verpflichtet, solche aufzustellen, und können sie vorläufig auf dem Verordnungswege erlassen.[^814]
 
-<sup>3</sup> Die kantonalen Anordnungen zum Registerrecht bedürfen der Genehmigung des Bundes.[^800]
+<sup>3</sup> Die kantonalen Anordnungen zum Registerrecht bedürfen der Genehmigung des Bundes.[^815]
 
-<sup>4</sup> Die übrigen kantonalen Anordnungen sind dem Bundesamt für Justiz zur Kenntnis zu bringen.[^801]
+<sup>4</sup> Die übrigen kantonalen Anordnungen sind dem Bundesamt für Justiz zur Kenntnis zu bringen.[^816]
 
 #### II. Ersatzverordnungen des Bundes
 
@@ -11618,11 +11651,11 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 <sup>2</sup> Wo das Gesetz nicht ausdrücklich entweder vom Gericht oder von einer Verwaltungsbehörde spricht, können die Kantone entweder eine gerichtliche oder eine Verwaltungsbehörde als zuständig bezeichnen.
 
-<sup>3</sup> Soweit nicht die Zivilprozessordnung vom 19. Dezember 2008[^802] anwendbar ist, regeln die Kantone das Verfahren.[^803]
+<sup>3</sup> Soweit nicht die Zivilprozessordnung vom 19. Dezember 2008[^817] anwendbar ist, regeln die Kantone das Verfahren.[^818]
 
 ### D. Öffentliche Beurkundung
 
-#### I. Im Allgemeinen[^804]
+#### I. Im Allgemeinen[^819]
 
 ###### Art. 55
 
@@ -11632,19 +11665,19 @@ Mit dem Inkrafttreten dieses Gesetzes sind die zivilrechtlichen Bestimmungen der
 
 #### II. Elektronische Ausfertigungen und Beglaubigungen
 
-###### Art. 55a[^805]
+###### Art. 55a[^820]
 
 <sup>1</sup> Die Kantone können die Urkundspersonen ermächtigen, elektronische Ausfertigungen der von ihnen errichteten öffentlichen Urkunden zu erstellen.
 
 <sup>2</sup> Sie können die Urkundspersonen auch ermächtigen, die Übereinstimmung der von ihnen erstellten elektronischen Kopien mit den Originaldokumenten auf Papier sowie die Echtheit von Unterschriften elektronisch zu beglaubigen.
 
-<sup>3</sup> Die Urkundsperson muss eine qualifizierte elektronische Signatur verwenden, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 18. März 2016[^806] über die elektronische Signatur beruht.[^807]
+<sup>3</sup> Die Urkundsperson muss eine qualifizierte elektronische Signatur verwenden, die auf einem qualifizierten Zertifikat einer anerkannten Anbieterin von Zertifizierungsdiensten im Sinne des Bundesgesetzes vom 18. März 2016[^821] über die elektronische Signatur beruht.[^822]
 
 <sup>4</sup> Der Bundesrat erlässt Ausführungsbestimmungen, welche die Interoperabilität der Informatiksysteme sowie die Integrität, Authentizität und Sicherheit der Daten gewährleisten.
 
 ### E. Wasserrechtsverleihungen
 
-###### Art. 56[^808]
+###### Art. 56[^823]
 
 Bis zum Erlass einer bundesrechtlichen Ordnung gilt für die Wasserrechtsverleihungen folgende Bestimmung:
 
@@ -11652,23 +11685,23 @@ Die Wasserrechtsverleihungen an öffentlichen Gewässern können, sobald sie auf
 
 ### F.–H. …
 
-###### Art. 57[^809]
+###### Art. 57[^824]
 
 ### J. Schuldbetreibung und Konkurs
 
-###### Art. 58[^810]
+###### Art. 58[^825]
 
-Das Bundesgesetz vom 11. April 1889[^811] über Schuldbetreibung und Konkurs wird mit dem Inkrafttreten dieses Gesetzes abgeändert wie folgt:
+Das Bundesgesetz vom 11. April 1889[^826] über Schuldbetreibung und Konkurs wird mit dem Inkrafttreten dieses Gesetzes abgeändert wie folgt:
 
-…[^812]
+…[^827]
 
 ### K. Anwendung schweizerischen <br>und fremden Rechtes
 
-###### Art. 59[^813]
+###### Art. 59[^828]
 
-<sup>1</sup> Das Bundesgesetz vom 25. Juni 1891[^814] betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter bleibt für die Rechtsverhältnisse der Schweizer im Auslande und der Ausländer in der Schweiz, und soweit kantonal verschiedenes Recht zur Anwendung kommt, in Kraft.
+<sup>1</sup> Das Bundesgesetz vom 25. Juni 1891[^829] betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter bleibt für die Rechtsverhältnisse der Schweizer im Auslande und der Ausländer in der Schweiz, und soweit kantonal verschiedenes Recht zur Anwendung kommt, in Kraft.
 
-<sup>2</sup> …[^815]
+<sup>2</sup> …[^830]
 
 <sup>3</sup> Das Bundesgesetz vom 25. Juni 1891 erhält folgende Einfügung: Art. 7*a*–7*i*
 
@@ -11676,23 +11709,23 @@ Das Bundesgesetz vom 11. April 1889[^811] über Schuldbetreibung und Konkurs wir
 
 ### L. Aufhebung von Bundeszivilrecht
 
-###### Art. 60[^816]
+###### Art. 60[^831]
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch stehenden zivilrechtlichen Bestimmungen des Bundes aufgehoben.
 
-<sup>2</sup> Insbesondere sind aufgehoben: <br>das Bundesgesetz vom 24. Dezember 1874[^817] betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe; <br>das Bundesgesetz vom 22. Juni 1881[^818] betreffend die persönliche Handlungsfähigkeit; <br>das Bundesgesetz vom 14. Juni 1881[^819] über das Obligationenrecht.
+<sup>2</sup> Insbesondere sind aufgehoben: <br>das Bundesgesetz vom 24. Dezember 1874[^832] betreffend Feststellung und Beurkundung des Zivilstandes und die Ehe; <br>das Bundesgesetz vom 22. Juni 1881[^833] betreffend die persönliche Handlungsfähigkeit; <br>das Bundesgesetz vom 14. Juni 1881[^834] über das Obligationenrecht.
 
 <sup>3</sup> In Geltung bleiben die Spezialgesetze betreffend das Eisenbahn-, Dampfschiff-, Post-, Telegraphen- und Telefonrecht, die Verpfändung und Zwangsliquidation der Eisenbahnen, diejenigen betreffend die Fabrikarbeit und die Haftbarkeit aus Fabrikbetrieb und aus andern Unternehmungen sowie alle Bundesgesetze über Gegenstände des Obligationenrechts, die neben dem Bundesgesetz vom 14. Juni 1881 über das Obligationenrecht erlassen worden sind.
 
 ### M. Schlussbestimmung
 
-###### Art. 61[^820]
+###### Art. 61[^835]
 
 <sup>1</sup> Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 
 <sup>2</sup> Der Bundesrat ist unter Zustimmung der Bundesversammlung befugt, einzelne Bestimmungen schon früher in Kraft zu setzen.
 
-# Wortlaut der früheren Bestimmungen[^821] des sechsten Titels
+# Wortlaut der früheren Bestimmungen[^836] des sechsten Titels
 
 ## Sechster Titel: Das Güterrecht der Ehegatten
 
@@ -11960,7 +11993,7 @@ Soweit die Vertretung der ehelichen Gemeinschaft es rechtfertigt, hat die Ehefra
 
 <sup>2</sup> Die Ehefrau kann jederzeit Sicherstellung verlangen.
 
-<sup>3</sup> Die Anfechtungsklage nach dem Bundesgesetz vom 11. April 1889[^822] über Schuldbetreibung und Konkurs bleibt vorbehalten.
+<sup>3</sup> Die Anfechtungsklage nach dem Bundesgesetz vom 11. April 1889[^837] über Schuldbetreibung und Konkurs bleibt vorbehalten.
 
 #### D. Haftung
 
@@ -12028,7 +12061,7 @@ Der Ehemann ist haftbar:
 
 ###### Art. 211
 
-<sup>1</sup> Wird die Ehefrau durch die Zurücknahme ihres Eigentums und die ihr gegebenen Sicherheiten nicht für die Hälfte des eingebrachten Frauengutes gedeckt, so geniesst ihre Ersatzforderung für den Rest dieser Hälfte ein Vorrecht nach dem Bundesgesetz vom 11. April 1889[^823] über Schuldbetreibung und Konkurs.
+<sup>1</sup> Wird die Ehefrau durch die Zurücknahme ihres Eigentums und die ihr gegebenen Sicherheiten nicht für die Hälfte des eingebrachten Frauengutes gedeckt, so geniesst ihre Ersatzforderung für den Rest dieser Hälfte ein Vorrecht nach dem Bundesgesetz vom 11. April 1889[^838] über Schuldbetreibung und Konkurs.
 
 <sup>2</sup> Die Abtretung des Vorrechts sowie der Verzicht auf dasselbe zugunsten einzelner Gläubiger sind ungültig.
 
@@ -12164,7 +12197,7 @@ Während der Dauer der Gütergemeinschaft geht die Zwangsvollstreckung für die 
 
 ###### Art. 224
 
-<sup>1</sup> Im Konkurse des Ehemannes und bei der Pfändung von Vermögenswerten des Gesamtgutes kann die Ehefrau eine Forderung für ihr eingebrachtes Gut geltend machen und geniesst für deren Hälfte ein Vorrecht nach dem Bundesgesetz vom 11. April 1889[^824] über Schuldbetreibung und Konkurs.
+<sup>1</sup> Im Konkurse des Ehemannes und bei der Pfändung von Vermögenswerten des Gesamtgutes kann die Ehefrau eine Forderung für ihr eingebrachtes Gut geltend machen und geniesst für deren Hälfte ein Vorrecht nach dem Bundesgesetz vom 11. April 1889[^839] über Schuldbetreibung und Konkurs.
 
 <sup>2</sup> Die Abtretung des Vorrechtes sowie der Verzicht auf dasselbe zugunsten einzelner Gläubiger sind ungültig.
 
@@ -12489,7 +12522,7 @@ Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen Vermögen oder 
 [^54]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
 [^55]: Aufgehoben durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), mit Wirkung seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
 [^56]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
-[^57]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs‑ heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+[^57]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
 [^58]: SR 143.1
 [^59]: Fassung gemäss Anhang 1 Ziff. 4 des BG vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4989; BBl 2006 5061).
 [^60]: SR 361
@@ -12504,756 +12537,771 @@ Die Einkünfte und der Erwerb gehören dem Ehegatten, von dessen Vermögen oder 
 [^69]: SR 831.10
 [^70]: Eingefügt durch Ziff. I 1 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
 [^71]: SR 235.2
-[^72]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
-[^73]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister (AS 2004 2911; BBl 2001 1639). Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
-[^74]: Fassung gemäss Anhang 1 Ziff. II 16 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^75]: SR 170.32
-[^76]: Ausdruck gemäss Anhang Ziff. 2 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^77]: SR 831.10
-[^78]: Fassung gemäss Anhang Ziff. 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2008 (AS 2006 4165; BBl 2006 427).
-[^79]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
-[^80]: Fassung gemäss Ziff. I 1 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^81]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^82]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^72]: SR 834.1
+[^73]: Eingefügt durch Anhang Ziff. 1 des BG vom 14. Juni 2024 (Digitalisierung in der Erwerbsersatzordnung), in Kraft seit 1. Jan. 2025 (AS 2024 681; BBl 2023 2245).
+[^74]: Fassung gemäss Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
+[^75]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister (AS 2004 2911; BBl 2001 1639). Fassung gemäss Ziff. I 1 des BG vom 15. Dez. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
+[^76]: Fassung gemäss Anhang 1 Ziff. II 16 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^77]: SR 170.32
+[^78]: Ausdruck gemäss Anhang Ziff. 2 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^79]: SR 831.10
+[^80]: Fassung gemäss Anhang Ziff. 2 des Registerharmonisierungsgesetzes vom 23. Juni 2006, in Kraft seit 1. Jan. 2008 (AS 2006 4165; BBl 2006 427).
+[^81]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
+[^82]: Fassung gemäss Ziff. I 1 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
 [^83]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^84]: Eingefügt durch Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^84]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 [^85]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^86]: Eingefügt durch Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^87]: Eingefügt durch Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^88]: Aufgehoben durch Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), mit Wirkung seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^87]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^88]: Eingefügt durch Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^89]: Eingefügt durch Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^90]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^90]: Aufgehoben durch Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), mit Wirkung seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^91]: Eingefügt durch Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^92]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), (AS 2007 4791; BBl 2002 3148, 2004 3969). Fassung gemäss Anhang Ziff. 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^93]: SR 220
-[^94]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^92]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^93]: Eingefügt durch Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^94]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), (AS 2007 4791; BBl 2002 3148, 2004 3969). Fassung gemäss Anhang Ziff. 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 [^95]: SR 220
-[^96]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-[^97]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^98]: Fassung gemäss Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^99]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^100]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004 (Festlegung der Beitragspflicht von Vereinsmitgliedern), in Kraft seit 1. Juni 2005 (AS 2005 2117; BBl 2004 4835 4843).
-[^101]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2004 (Festlegung der Beitragspflicht von Vereinsmitgliedern), in Kraft seit 1. Juni 2005 (AS 2005 2117; BBl 2004 4835 4843).
-[^102]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^103]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^104]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^105]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^106]: SR 220
-[^107]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^96]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^97]: SR 220
+[^98]: Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+[^99]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^100]: Fassung gemäss Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^101]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^102]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2004 (Festlegung der Beitragspflicht von Vereinsmitgliedern), in Kraft seit 1. Juni 2005 (AS 2005 2117; BBl 2004 4835 4843).
+[^103]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2004 (Festlegung der Beitragspflicht von Vereinsmitgliedern), in Kraft seit 1. Juni 2005 (AS 2005 2117; BBl 2004 4835 4843).
+[^104]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^105]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^106]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^107]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 23. Dez. 2011 (Rechnungslegungsrecht), in Kraft seit 1. Jan. 2013 (AS 2012 6679; BBl 2008 1589).
 [^108]: SR 220
-[^109]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^110]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^111]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
-[^112]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^113]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^114]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^115]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^116]: SR 220
-[^117]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^118]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^109]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^110]: SR 220
+[^111]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^112]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^113]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. März 2017 (Handelsregisterrecht), in Kraft seit 1. Jan. 2021 (AS 2020 957; BBl 2015 3617).
+[^114]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^115]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^116]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^117]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^118]: SR 220
 [^119]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
 [^120]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 [^121]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^122]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^122]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 [^123]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^124]: SR 642.11
+[^124]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 [^125]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^126]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^126]: SR 642.11
 [^127]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^128]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^129]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^130]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^131]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^132]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^133]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^134]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379; BBl 1956 II 825). Bis zum Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht) am 1. Jan. 2013 (AS 2011 725): Art. 89bis.
-[^135]: SR 220
-[^136]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^137]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^138]: Aufgehoben durch Ziff. III des BG vom 21. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 3067; BBl 1996 I 564 580).
-[^139]: SR 831.42
-[^140]: SR 831.40
-[^141]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^142]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Massnahmen zur Erleichterung der Arbeitsmarktbeteiligung älterer Arbeitnehmender), in Kraft seit 1. Jan. 2011 (AS 2010 4427; BBl 2007 5669).
+[^128]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^129]: Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^130]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht) (AS 2005 4545; BBl 2003 8153 8191). Fassung gemäss Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^131]: Eingefügt durch Ziff. I des BG vom 17. Dez. 2021 (Stärkung des Schweizer Stiftungsstandorts), in Kraft seit 1. Jan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^132]: Eingefügt durch Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^133]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^134]: Fassung gemäss Ziff. I des BG vom 8. Okt. 2004 (Stiftungsrecht), in Kraft seit 1. Jan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^135]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^136]: Eingefügt durch Ziff. II des BG vom 21. März 1958, in Kraft seit 1. Juli 1958 (AS 1958 379; BBl 1956 II 825). Bis zum Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht) am 1. Jan. 2013 (AS 2011 725): Art. 89bis.
+[^137]: SR 220
+[^138]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^139]: Fassung gemäss Ziff. II Art. 2 Ziff. 1 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^140]: Aufgehoben durch Ziff. III des BG vom 21. Juni 1996, mit Wirkung seit 1. Jan. 1997 (AS 1996 3067; BBl 1996 I 564 580).
+[^141]: SR 831.42
+[^142]: SR 831.40
 [^143]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^144]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305).
-[^145]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket) (AS 2011 5659; BBl 2010 1817). Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^146]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^147]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635; BBl 2003 6399).
+[^144]: Fassung gemäss Ziff. II 1 des BG vom 11. Dez. 2009 (Massnahmen zur Erleichterung der Arbeitsmarktbeteiligung älterer Arbeitnehmender), in Kraft seit 1. Jan. 2011 (AS 2010 4427; BBl 2007 5669).
+[^145]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
+[^146]: Eingefügt durch Anhang Ziff. 1 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305).
+[^147]: Eingefügt durch Anhang Ziff. 2 des BG vom 18. März 2011 (6. IV-Revision, erstes Massnahmepaket) (AS 2011 5659; BBl 2010 1817). Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
 [^148]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^149]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2022 (AS 2015 4299, 2020 5; BBl 2014 529).
-[^150]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
-[^151]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^152]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^153]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^154]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^155]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^156]: Aufgehoben durch Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), mit Wirkung seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^157]: Fassung gemäss Ziff. II 1 des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385; BBl 2008 8411).
-[^158]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
-[^159]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^160]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (AS 1983 797; BBl 1976 I 149). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10–12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17–20 und 23 in Kraft seit 1. April 2004, Ziff. 3–5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677; BBl 2000 2637).
-[^161]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^162]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^163]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-[^164]: Fassung gemäss Ziff. I 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^165]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^166]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^167]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^168]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5685; BBl 2003 1288).
-[^169]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5685; BBl 2003 1288).
+[^149]: Fassung gemäss Anhang Ziff. 1 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4635; BBl 2003 6399).
+[^150]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^151]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2022 (AS 2015 4299, 2020 5; BBl 2014 529).
+[^152]: Eingefügt durch Anhang Ziff. 1 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
+[^153]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^154]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^155]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^156]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^157]: Fassung gemäss Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), in Kraft seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^158]: Aufgehoben durch Ziff. II 1 des BG vom 19. März 2010 (Strukturreform BVG), mit Wirkung seit 1. Jan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^159]: Fassung gemäss Ziff. II 1 des BG vom 17. Dez. 2010 (Finanzierung von Vorsorgeeinrichtungen öffentlich-rechtlicher Körperschaften), in Kraft seit 1. Jan. 2012 (AS 2011 3385; BBl 2008 8411).
+[^160]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022 (Modernisierung der Aufsicht), in Kraft seit 1. Jan. 2024 (AS 2023 688; BBl 2020 1).
+[^161]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Juni 2020 (Aktienrecht), in Kraft seit 1. Jan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^162]: Eingefügt durch Anhang Ziff. 1 des BG vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (AS 1983 797; BBl 1976 I 149). Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003 (1. BVG-Revision), Ziff. 6, 7, 10–12, 14 (mit Ausnahme von Art. 66 Abs. 4), 15, 17–20 und 23 in Kraft seit 1. April 2004, Ziff. 3–5, 8, 9, 13, 14 (Art. 66 Abs. 4) und 16 in Kraft seit 1. Jan. 2005, Ziff. 1, 21 und 22 in Kraft seit 1. Jan. 2006 (AS 2004 1677; BBl 2000 2637).
+[^163]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
+[^164]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Leistungen von patronalen Wohlfahrtsfonds), in Kraft seit 1. Jan. 2025 (AS 2024 676; BBl 2023 2077, 2481).
+[^165]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2015 (Personalfürsorgestiftungen), in Kraft seit 1. April 2016 (AS 2016 935; BBl 2014 6143 6649).
+[^166]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001). Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+[^167]: Fassung gemäss Ziff. I 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^168]: Aufgehoben durch Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), mit Wirkung seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^169]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^170]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^171]: Eingefügt durch Anhang Ziff. II 4 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer (AS 2007 5437; BBl 2002 3709). Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^172]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^173]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Unterbindung von Ehen bei rechtswidrigem Aufenthalt), in Kraft seit 1. Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
-[^174]: Fassung gemäss Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs‑ heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-[^175]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2020 (AS 2019 3813; BBl 2017 6769).
-[^176]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Unterbindung von Ehen bei rechtswidrigem Aufenthalt), in Kraft seit 1. Jan. 2011 (AS 2010 3057; BBl 2008 2467, 2481).
-[^177]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2020 (AS 2019 3813; BBl 2017 6769).
-[^178]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^179]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^180]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^181]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5685; BBl 2003 1288).
-[^182]: Eingefügt durch Anhang Ziff. II 4 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^183]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs‑ heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-[^184]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs‑ heiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-[^185]: Letzter Satz eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
-[^186]: Aufgehoben durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangs‑ heiraten, mit Wirkung seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+[^171]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5685; BBl 2003 1288).
+[^172]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5685; BBl 2003 1288).
+[^173]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^174]: Eingefügt durch Anhang Ziff. II 4 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer (AS 2007 5437; BBl 2002 3709). Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^175]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^176]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Unterbindung von Ehen bei rechtswidrigem Aufenthalt), in Kraft seit 1. Jan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
+[^177]: Fassung gemäss Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+[^178]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2020 (AS 2019 3813; BBl 2017 6769).
+[^179]: Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Unterbindung von Ehen bei rechtswidrigem Aufenthalt), in Kraft seit 1. Jan. 2011 (AS 2010 3057; BBl 2008 2467, 2481).
+[^180]: Fassung gemäss Ziff. I des BG vom 28. Sept. 2018, in Kraft seit 1. Jan. 2020 (AS 2019 3813; BBl 2017 6769).
+[^181]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^182]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^183]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^184]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^185]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^186]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2006 (AS 2005 5685; BBl 2003 1288).
 [^187]: Eingefügt durch Anhang Ziff. II 4 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^188]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^189]: Fassung gemäss Ziff. I 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^190]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Febr. 2010 (AS 2010 281; BBl 2008 1959 1975).
-[^191]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^192]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^193]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2003 (Trennungsfrist im Scheidungsrecht), in Kraft seit 1. Juni 2004 (AS 2004 2161; BBl 2003 3927 5825).
-[^194]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2003 (Trennungsfrist im Scheidungsrecht), in Kraft seit 1. Juni 2004 (AS 2004 2161; BBl 2003 3927 5825).
-[^195]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^196]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^197]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^198]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^199]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^200]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^201]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^202]: SR 831.42
-[^203]: Ausdruck gemäss Anhang Ziff. 1 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^204]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^205]: SR 831.42
-[^206]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^207]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^208]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^209]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^210]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^211]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^212]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^213]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^214]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^215]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^216]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^217]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^218]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^219]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8b des SchlT hiernach.
-[^220]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^221]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^222]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^223]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^224]: Zweiter Satz eingefügt durch Ziff. I des BG vom 23. Juni 2006 (Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen), in Kraft seit 1. Juli 2007 (AS 2007 137; BBl 2005 6871 6897).
+[^188]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+[^189]: Eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten (AS 2013 1035; BBl 2011 2185). Aufgehoben durch Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), mit Wirkung seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^190]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^191]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^192]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^193]: Letzter Satz eingefügt durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, in Kraft seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+[^194]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^195]: Zweiter Satz eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^196]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^197]: Aufgehoben durch Ziff. I 3 des BG vom 15. Juni 2012 über Massnahmen gegen Zwangsheiraten, mit Wirkung seit 1. Juli 2013 (AS 2013 1035; BBl 2011 2185).
+[^198]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^199]: Eingefügt durch Anhang Ziff. II 4 des BG vom 16. Dez. 2005 über Ausländerinnen und Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
+[^200]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^201]: Fassung gemäss Ziff. I 3 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^202]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2009 (Bedenkzeit im Scheidungsverfahren auf gemeinsames Begehren), in Kraft seit 1. Febr. 2010 (AS 2010 281; BBl 2008 1959 1975).
+[^203]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^204]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^205]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2003 (Trennungsfrist im Scheidungsrecht), in Kraft seit 1. Juni 2004 (AS 2004 2161; BBl 2003 3927 5825).
+[^206]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2003 (Trennungsfrist im Scheidungsrecht), in Kraft seit 1. Juni 2004 (AS 2004 2161; BBl 2003 3927 5825).
+[^207]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^208]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^209]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^210]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^211]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^212]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^213]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^214]: SR 831.42
+[^215]: Ausdruck gemäss Anhang Ziff. 1 des BG vom 17. Dez. 2021 (AHV 21), in Kraft seit 1. Jan. 2024 (AS 2023 92; BBl 2019 6305). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^216]: Fassung gemäss Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^217]: SR 831.42
+[^218]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^219]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^220]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^221]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^222]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^223]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^224]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 [^225]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^226]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^227]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^228]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^226]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^227]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^228]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 [^229]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^230]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^231]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^232]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^233]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11a des SchlT hiernach.
+[^230]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^231]: Fassung des fünften Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 8–8b des SchlT hiernach.
+[^232]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^233]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^234]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^235]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^236]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^237]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^238]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^239]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^240]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^241]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^242]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^243]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^244]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^245]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^246]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^247]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^248]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^249]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^250]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^235]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^236]: Zweiter Satz eingefügt durch Ziff. I des BG vom 23. Juni 2006 (Schutz der Persönlichkeit gegen Gewalt, Drohungen oder Nachstellungen), in Kraft seit 1. Juli 2007 (AS 2007 137; BBl 2005 6871 6897).
+[^237]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^238]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^239]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^240]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^241]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^242]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^243]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^244]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^245]: Fassung des sechsten Titels gemäss Ziff. I 1 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Siehe auch die Art. 9–11a des SchlT hiernach.
+[^246]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^247]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^248]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^249]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^250]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 [^251]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 [^252]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^253]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^254]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^255]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^256]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^257]: SR 810.11
-[^258]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^253]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^254]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^255]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^256]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^257]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^258]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
 [^259]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^260]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^261]: SR 810.11
-[^262]: Fassung gemäss Art. 39 des Fortpflanzungsmedizingesetzes vom 18. Dez. 1998, in Kraft seit 1. Jan. 2001 (AS 2000 3055; BBl 1996 III 205).
-[^263]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^264]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^265]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^266]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^267]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^268]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^269]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^270]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^260]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^261]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^262]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^263]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^264]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^265]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^266]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^267]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^268]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^269]: SR 810.11
+[^270]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^271]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^272]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^273]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^274]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^275]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^276]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^273]: SR 810.11
+[^274]: Fassung gemäss Art. 39 des Fortpflanzungsmedizingesetzes vom 18. Dez. 1998, in Kraft seit 1. Jan. 2001 (AS 2000 3055; BBl 1996 III 205).
+[^275]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^276]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 [^277]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^278]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^279]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^280]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^281]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^281]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
 [^282]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^283]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^284]: Ursprünglich Dritter Abschnitt.
-[^285]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^286]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^287]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^288]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^289]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^290]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^291]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^292]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^293]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^294]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^295]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^296]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^283]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^284]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^285]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^286]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^287]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^288]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^289]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^290]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^291]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^292]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^293]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^294]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^295]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^296]: Ursprünglich Dritter Abschnitt.
 [^297]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^298]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2016 (Adoption), mit Wirkung seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^299]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^300]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^301]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^302]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^303]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^304]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^298]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^299]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^300]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^301]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^302]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^303]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^304]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
 [^305]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^306]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^307]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^306]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^307]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^308]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
 [^309]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^310]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2016 (Adoption), mit Wirkung seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^311]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^312]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^313]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^314]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^315]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (AS 2002 3988; BBl 1999 5795). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^316]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^317]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^318]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^319]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^311]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^312]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^313]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^314]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^315]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^316]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^317]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^318]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^319]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
 [^320]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^321]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (AS 2002 3988; BBl 1999 5795).
-[^322]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^323]: Aufgehoben durch Anhang Ziff. 15 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^324]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^325]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^326]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^327]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht) (AS 2012 2569; BBl 2009 7573 7581). Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^328]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^329]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^330]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^331]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^332]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^333]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^334]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^335]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^336]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^337]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^338]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^339]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^340]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^341]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^342]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^343]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^344]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^321]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^322]: Aufgehoben durch Ziff. I des BG vom 17. Juni 2016 (Adoption), mit Wirkung seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^323]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^324]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^325]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^326]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^327]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (AS 2002 3988; BBl 1999 5795). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^328]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^329]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^330]: Fassung gemäss Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^331]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^332]: Eingefügt durch Ziff. I 1 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^333]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+[^334]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^335]: Aufgehoben durch Anhang Ziff. 15 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^336]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^337]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^338]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^339]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht) (AS 2012 2569; BBl 2009 7573 7581). Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^340]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^341]: Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^342]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^343]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^344]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^345]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^346]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^347]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
-[^348]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^349]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^350]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^351]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^352]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^353]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^354]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^346]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^347]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^348]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^349]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^350]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^351]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^352]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^353]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^354]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 [^355]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^356]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^357]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^358]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^359]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^360]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^361]: Ursprünglich Ziff. II.
+[^356]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^357]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^358]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^359]: Fassung gemäss Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
+[^360]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^361]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 [^362]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^363]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^364]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^363]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^364]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^365]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^366]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^367]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^366]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^367]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
 [^368]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^369]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^370]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^371]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^372]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^373]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^374]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^375]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^376]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^377]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^378]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1). Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^379]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^380]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^381]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^382]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^383]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^384]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^385]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^386]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^387]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^388]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^389]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^390]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^391]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^392]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^393]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^394]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^395]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^396]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^397]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^398]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^399]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^400]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^401]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^402]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^403]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^404]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^405]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^406]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^407]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^408]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^409]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^410]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^411]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^412]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^413]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^414]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), mit Wirkung seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^415]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^369]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^370]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^371]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^372]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^373]: Ursprünglich Ziff. II.
+[^374]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^375]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^376]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^377]: Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^378]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^379]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^380]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^381]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^382]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^383]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^384]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^385]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^386]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^387]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^388]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^389]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^390]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998 (AS 1999 1118; BBl 1996 I 1). Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^391]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^392]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^393]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^394]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^395]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^396]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^397]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^398]: Eingefügt durch Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^399]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^400]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^401]: Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^402]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^403]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^404]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^405]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^406]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^407]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^408]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^409]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^410]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^411]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^412]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^413]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^414]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^415]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^416]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^417]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^418]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^419]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^420]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^421]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^419]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^420]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^421]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^422]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^423]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^423]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
 [^424]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^425]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^426]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978 (AS 1980 31; BBl 1977 III 1). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^427]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^428]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^429]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^430]: SR 311.0
-[^431]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^432]: SR 311.0
-[^433]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^434]: SR 311.0
-[^435]: SR 935.61
-[^436]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^437]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^438]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^439]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^440]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^441]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^442]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^443]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^444]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^445]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (AS 2002 3988; BBl 1999 5795).
-[^446]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^447]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^448]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^449]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^425]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^426]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), mit Wirkung seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^427]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^428]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^429]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^430]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^431]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^432]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^433]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^434]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^435]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^436]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^437]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^438]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978 (AS 1980 31; BBl 1977 III 1). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^439]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^440]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^441]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^442]: SR 311.0
+[^443]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^444]: SR 311.0
+[^445]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^446]: SR 311.0
+[^447]: SR 935.61
+[^448]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^449]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^450]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^451]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^452]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^453]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^454]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^455]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^451]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976 (AS 1977 237; BBl 1974 II 1). Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^452]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^453]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^454]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^455]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^456]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^457]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^458]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^459]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^460]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^461]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^462]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^463]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^464]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^465]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^466]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^467]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^468]: Fassung gemäss Ziff. II Art. 2 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^469]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^457]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen, in Kraft seit 1. Jan. 2003 (AS 2002 3988; BBl 1999 5795).
+[^458]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^459]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^460]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^461]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^462]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^463]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^464]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^465]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^466]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^467]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^468]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^469]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^470]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^471]: Fassung gemäss Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-[^472]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^473]: Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-[^474]: Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998, mit Wirkung seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^475]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^476]: Fassung gemäss Ziff. I 1 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^477]: SR 220
-[^478]: SR 220
-[^479]: SR 220
-[^480]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2016 (Mitteilung von Erwachsenenschutzmassnahmen), mit Wirkung seit 1. Jan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
-[^481]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 2801; BBl 2017 1811 3205).
-[^482]: SR 220
-[^483]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^484]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^485]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^486]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016 (Mitteilung von Erwachsenenschutzmassnahmen), in Kraft seit 1. Jan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
-[^487]: SR 143.1
-[^488]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (Mitteilung von Erwachsenenschutzmassnahmen), in Kraft seit 1. Jan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
+[^471]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^472]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^473]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^474]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^475]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^476]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^477]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^478]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^479]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^480]: Fassung gemäss Ziff. II Art. 2 Ziff. 2 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^481]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^482]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^483]: Fassung gemäss Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^484]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^485]: Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^486]: Aufgehoben durch Ziff. I 4 des BG vom 26. Juni 1998, mit Wirkung seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^487]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^488]: Fassung gemäss Ziff. I 1 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
 [^489]: SR 220
-[^490]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^491]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^492]: SR 220
-[^493]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^494]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^495]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976, mit Wirkung seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^496]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^497]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
-[^498]: Aufgehoben durch Ziff. I 3 des BG vom 30. Juni 1972, mit Wirkung seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200). Siehe jedoch Art. 12a SchlT hiernach.
-[^499]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^500]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^501]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^502]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^503]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^504]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^505]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^506]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^507]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^508]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^509]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^510]: Die Einstellung in der bürgerlichen Ehrenfähigkeit infolge eines strafgerichtlichen Urteils ist abgeschafft (siehe AS 1971 777; BBl 1965 I 561 und AS 1974 55; BBl 1974 I 1457).
-[^511]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^512]: Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
-[^513]: SR 220
-[^514]: Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
-[^515]: Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
+[^490]: SR 220
+[^491]: SR 220
+[^492]: Aufgehoben durch Ziff. I des BG vom 16. Dez. 2016 (Mitteilung von Erwachsenenschutzmassnahmen), mit Wirkung seit 1. Jan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
+[^493]: Fassung gemäss Ziff. I des BG vom 29. Sept. 2017, in Kraft seit 1. Jan. 2019 (AS 2018 2801; BBl 2017 1811 3205).
+[^494]: SR 220
+[^495]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^496]: Eingefügt durch Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^497]: Fassung gemäss Ziff. I des BG vom 15. Dez. 2017 (Kindesschutz), in Kraft seit 1. Jan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^498]: Fassung gemäss Ziff. I des BG vom 16. Dez. 2016 (Mitteilung von Erwachsenenschutzmassnahmen), in Kraft seit 1. Jan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
+[^499]: SR 143.1
+[^500]: Zweiter und dritter Satz eingefügt durch Ziff. I des BG vom 16. Dez. 2016 (Mitteilung von Erwachsenenschutzmassnahmen), in Kraft seit 1. Jan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
+[^501]: SR 220
+[^502]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^503]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^504]: SR 220
+[^505]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^506]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^507]: Aufgehoben durch Ziff. I 2 des BG vom 25. Juni 1976, mit Wirkung seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^508]: Fassung gemäss Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^509]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
+[^510]: Aufgehoben durch Ziff. I 3 des BG vom 30. Juni 1972, mit Wirkung seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200). Siehe jedoch Art. 12a SchlT hiernach.
+[^511]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^512]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^513]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^514]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^515]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
 [^516]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
 [^517]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^518]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^519]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^520]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
-[^521]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^522]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^523]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^524]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^525]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^526]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^527]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^528]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^529]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
-[^530]: Aufgehoben durch Anhang Ziff. 3 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), mit Wirkung seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^531]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^532]: Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-[^533]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^534]: Eingefügt durch Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^535]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^536]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht, mit Wirkung seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^537]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^538]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^539]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972, mit Wirkung seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-[^540]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^541]: SR 211.412.11
-[^542]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht, mit Wirkung seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^543]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^544]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972, mit Wirkung seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-[^545]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^546]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^547]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^548]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^549]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^550]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^551]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^552]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^553]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^554]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^555]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^556]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^557]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^558]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^559]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^560]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^561]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^562]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^563]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^564]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^565]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^566]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^567]: SR 211.412.11
-[^568]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^518]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^519]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^520]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^521]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^522]: Die Einstellung in der bürgerlichen Ehrenfähigkeit infolge eines strafgerichtlichen Urteils ist abgeschafft (siehe AS 1971 777; BBl 1965 I 561 und AS 1974 55; BBl 1974 I 1457).
+[^523]: Fassung dieses Wortes gemäss Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^524]: Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
+[^525]: SR 220
+[^526]: Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
+[^527]: Eingefügt durch Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
+[^528]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^529]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^530]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^531]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^532]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Erbrecht), in Kraft seit 1. Jan. 2023 (AS 2021 312; BBl 2018 5813).
+[^533]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^534]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^535]: Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^536]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^537]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^538]: Aufgehoben durch Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^539]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^540]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^541]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
+[^542]: Aufgehoben durch Anhang Ziff. 3 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), mit Wirkung seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^543]: Aufgehoben durch Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^544]: Eingefügt durch Ziff. I 1 des BG vom 6. Okt. 1972, in Kraft seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^545]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^546]: Eingefügt durch Anhang Ziff. 8 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^547]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^548]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht, mit Wirkung seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^549]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^550]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^551]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972, mit Wirkung seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^552]: Fassung gemäss Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^553]: SR 211.412.11
+[^554]: Aufgehoben durch Art. 92 Ziff. 1 des BG vom 4. Okt 1991 über das bäuerliche Bodenrecht, mit Wirkung seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^555]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^556]: Aufgehoben durch Ziff. I 1 des BG vom 6. Okt. 1972, mit Wirkung seit 15. Febr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^557]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^558]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^559]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^560]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^561]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^562]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^563]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^564]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^565]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^566]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^567]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^568]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
 [^569]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^570]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^571]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^572]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^573]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^574]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^575]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^576]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^577]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^578]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^579]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^570]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^571]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^572]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^573]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^574]: Eingefügt durch Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^575]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^576]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^577]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^578]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^579]: SR 211.412.11
 [^580]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^581]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121; BBl 2002 4721).
-[^582]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121; BBl 2002 4721).
-[^583]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^584]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^585]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^586]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^587]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^588]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^589]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^590]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^591]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^592]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), mit Wirkung seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^593]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^594]: SR 211.412.11
-[^595]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), mit Wirkung seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^596]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^597]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^598]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^599]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^600]: Fassung gemäss Art. 121 des Landwirtschaftsgesetzes, in Kraft seit 1. Jan. 1954 (AS 1953 1073; BBl 1951 I 130).
+[^581]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^582]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^583]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^584]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^585]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^586]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^587]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^588]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^589]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^590]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^591]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^592]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^593]: Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121; BBl 2002 4721).
+[^594]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121; BBl 2002 4721).
+[^595]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^596]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^597]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^598]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^599]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^600]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
 [^601]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^602]: Eingefügt durch Ziff. II des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^603]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^604]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^605]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^606]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^607]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^608]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^609]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^610]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^611]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806). Abs. 2 wird auf den 1. April 2004 in Kraft gesetzt.
-[^612]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^613]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^614]: Fassung gemäss Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
-[^615]: Eingefügt durch Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
-[^616]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^617]: SR 444.1
-[^618]: Eingefügt durch Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
-[^619]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^620]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^621]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^622]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^623]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^624]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^625]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^626]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^627]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121; BBl 2002 4721).
-[^628]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
-[^629]: Fassung gemäss Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
-[^630]: Eingefügt durch Ziff. I des BG vom 19. März 1965 (AS 1965 445; BBl 1963 I 969). Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^602]: Fassung gemäss Ziff. I des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^603]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^604]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), mit Wirkung seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^605]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^606]: SR 211.412.11
+[^607]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), mit Wirkung seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^608]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^609]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^610]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^611]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^612]: Fassung gemäss Art. 121 des Landwirtschaftsgesetzes, in Kraft seit 1. Jan. 1954 (AS 1953 1073; BBl 1951 I 130).
+[^613]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^614]: Eingefügt durch Ziff. II des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^615]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^616]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^617]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^618]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^619]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^620]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^621]: Fassung gemäss Anhang Ziff. 2 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^622]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^623]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806). Abs. 2 wird auf den 1. April 2004 in Kraft gesetzt.
+[^624]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^625]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^626]: Fassung gemäss Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
+[^627]: Eingefügt durch Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
+[^628]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^629]: SR 444.1
+[^630]: Eingefügt durch Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
 [^631]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^632]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^632]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^633]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^634]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
-[^635]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
-[^636]: Eingefügt durch Ziff. I des BG vom 19. März 1965 (AS 1965 445; BBl 1963 I 969). Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^637]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
-[^638]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
-[^639]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
-[^640]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
-[^641]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
-[^642]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
-[^643]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^644]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^645]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^646]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^647]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^648]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^649]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^650]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^651]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^652]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^653]: SR 211.412.11
-[^654]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^655]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^656]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^634]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^635]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^636]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^637]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^638]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^639]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4121; BBl 2002 4721).
+[^640]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
+[^641]: Fassung gemäss Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^642]: Eingefügt durch Ziff. I des BG vom 19. März 1965 (AS 1965 445; BBl 1963 I 969). Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^643]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^644]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^645]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^646]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^647]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^648]: Eingefügt durch Ziff. I des BG vom 19. März 1965 (AS 1965 445; BBl 1963 I 969). Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^649]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^650]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^651]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^652]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^653]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^654]: Eingefügt durch Ziff. I des BG vom 19. März 1965, in Kraft seit 1. Juli 1965 (AS 1965 445; BBl 1963 I 969).
+[^655]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^656]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^657]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^658]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^658]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^659]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^660]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^661]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^661]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^662]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^663]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^664]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^665]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^666]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^667]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^668]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^669]: SR 957.1
-[^670]: Eingefügt durch Anhang Ziff. 1 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^671]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^672]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^673]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^674]: Aufgehoben durch Art. 52 Abs. 2 des Pfandbriefgesetzes vom 25. Juni 1930, mit Wirkung seit 1. Febr. 1931 (BS 2 747; BBl 1925 III 527).
-[^675]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^676]: SR 444.1
-[^677]: Eingefügt durch Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
-[^678]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^679]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^680]: Fassung gemäss Ziff. III des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^681]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), mit Wirkung seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^682]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^683]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^684]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
-[^685]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
-[^686]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
-[^687]: Fassung gemäss Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
-[^688]: SR 510.62
-[^689]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^690]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^691]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^692]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^693]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^694]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^695]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^696]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^697]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^698]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^699]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^700]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^701]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^702]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^703]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^704]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^664]: Eingefügt durch Art. 92 Ziff. 1 des BG vom 4. Okt. 1991 über das bäuerliche Bodenrecht, in Kraft seit 1. Jan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^665]: SR 211.412.11
+[^666]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^667]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^668]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^669]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^670]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^671]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^672]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^673]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^674]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^675]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^676]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^677]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^678]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^679]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^680]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^681]: SR 957.1
+[^682]: Eingefügt durch Anhang Ziff. 1 des Bucheffektengesetzes vom 3. Okt. 2008, in Kraft seit 1. Jan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^683]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^684]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^685]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^686]: Aufgehoben durch Art. 52 Abs. 2 des Pfandbriefgesetzes vom 25. Juni 1930, mit Wirkung seit 1. Febr. 1931 (BS 2 747; BBl 1925 III 527).
+[^687]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002 (Grundsatzartikel Tiere), in Kraft seit 1. April 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^688]: SR 444.1
+[^689]: Eingefügt durch Art. 32 Ziff. 1 des Kulturgütertransfergesetzes vom 20. Juni 2003, in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
+[^690]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^691]: Eingefügt durch Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^692]: Fassung gemäss Ziff. III des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^693]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), mit Wirkung seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^694]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^695]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf) (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^696]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
+[^697]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
+[^698]: Eingefügt durch Ziff. I 2 des BG vom 15. Dez. 2017 (Beurkundung des Personenstands und Grundbuch), in Kraft seit 1. Jan. 2019 (AS 2018 4017; BBl 2014 3551).
+[^699]: Fassung gemäss Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
+[^700]: SR 510.62
+[^701]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^702]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^703]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^704]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^705]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^706]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^707]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^708]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^709]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^710]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^711]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^712]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^713]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^714]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^715]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
-[^716]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^717]: Ursprünglich Art. 6a. Vorher Art. 7.
-[^718]: Eingefügt durch Ziff. I 1 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
-[^719]: Eingefügt durch Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^720]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^721]: AS 2007 4791; BBl 2002 3148, 2004 3969
-[^722]: Eingefügt durch Ziff. I 1 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
-[^723]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^724]: AS 1999 1118; BBl 1996 I 1
-[^725]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^726]: AS 1999 1118; BBl 1996 I 1
-[^727]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^728]: AS 1999 1118; BBl 1996 I 1
-[^729]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2003 (Trennungsfrist im Scheidungsrecht), in Kraft seit 1. Juni 2004 (AS 2004 2161; BBl 2003 3927, 5825).
-[^730]: AS 2004 2161
-[^731]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^732]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^733]: SR 291
-[^734]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^735]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^736]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^737]: Für die Anwendung des Übergangsrechtes siehe auch die früheren Bestimmungen des sechsten Tit. am Schluss des ZGB.
-[^738]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^739]: Siehe die bis zum 31. Dez. 1987 gültigen Bestimmungen am Schluss des vorliegenden Textes.
-[^740]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^741]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^742]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^743]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^744]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^745]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^746]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Jan. 2022, Abs. 1, 3 und 4 in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^747]: SR 211.231
-[^748]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^749]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^750]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^706]: Aufgehoben durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^707]: Fassung gemäss Anhang Ziff. 4 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^708]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^709]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^710]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^711]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^712]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^713]: Fassung gemäss Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^714]: Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^715]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), (AS 1993 1404; BBl 1988 III 953). Fassung gemäss Anhang Ziff. 1 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^716]: Eingefügt durch Ziff. I des BG vom 4. Okt. 1991 über die Teilrevision des Zivilgesetzbuches (Immobiliarsachenrecht) und des Obligationenrechts (Grundstückkauf), in Kraft seit 1. Jan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^717]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^718]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^719]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^720]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^721]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^722]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^723]: Eingefügt durch Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^724]: Fassung gemäss Ziff. I 1 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^725]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^726]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^727]: Eingefügt durch Ziff. I des BG vom 5. Okt. 2001 (Elektronische Führung der Personenstandsregister), in Kraft seit 1. Juli 2004 (AS 2004 2911; BBl 2001 1639).
+[^728]: Fassung gemäss Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^729]: Ursprünglich Art. 6a. Vorher Art. 7.
+[^730]: Eingefügt durch Ziff. I 1 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten Empfehlungen der Groupe d’action financière, in Kraft seit 1. Jan. 2016 (AS 2015 1389; BBl 2014 605).
+[^731]: Eingefügt durch Anhang 1 Ziff. 1 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^732]: Eingefügt durch Anhang Ziff. 1 des BG vom 16. Dez. 2005 (GmbH-Recht sowie Anpassungen im Aktien-, Genossenschafts-, Handelsregister- und Firmenrecht), in Kraft seit 1. Jan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^733]: AS 2007 4791; BBl 2002 3148, 2004 3969
+[^734]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Leistungen von patronalen Wohlfahrtsfonds), in Kraft seit 1. Jan. 2025 (AS 2024 676; BBl 2023 2077, 2481).
+[^735]: Eingefügt durch Ziff. I 1 des BG vom 14. Dez. 2018 über die Verbesserung des Schutzes gewaltbetroffener Personen, in Kraft seit 1. Juli 2020 (AS 2019 2273; BBl 2017 7307).
+[^736]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^737]: AS 1999 1118; BBl 1996 I 1
+[^738]: Eingefügt durch Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^739]: Fassung gemäss Ziff. I des BG vom 14. Juni 2024 (Massnahmen gegen Minderjährigenheiraten), in Kraft seit 1. Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^740]: Ursprünglich: Art. 7a. Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^741]: AS 1999 1118; BBl 1996 I 1
+[^742]: Eingefügt durch Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^743]: AS 1999 1118; BBl 1996 I 1
+[^744]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2003 (Trennungsfrist im Scheidungsrecht), in Kraft seit 1. Juni 2004 (AS 2004 2161; BBl 2003 3927, 5825).
+[^745]: AS 2004 2161
+[^746]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^747]: Eingefügt durch Ziff. I des BG vom 19. Juni 2015 (Vorsorgeausgleich bei Scheidung), in Kraft seit 1. Jan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^748]: SR 291
+[^749]: Fassung gemäss Ziff. I 4 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^750]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984 (AS 1986 122 153 Art. 1; BBl 1979 II 1191). Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 [^751]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^752]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^753]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^754]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^752]: Für die Anwendung des Übergangsrechtes siehe auch die früheren Bestimmungen des sechsten Tit. am Schluss des ZGB.
+[^753]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^754]: Siehe die bis zum 31. Dez. 1987 gültigen Bestimmungen am Schluss des vorliegenden Textes.
 [^755]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
-[^756]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^757]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^758]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
-[^759]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^760]: Art. 465 ZGB in der Fassung vom 1. Jan. 1912: 1 Das angenommene Kind und seine Nachkommen haben zum Annehmenden das gleiche Erbrecht wie die ehelichen Nachkommen. 2 Der Annehmende und seine Blutsverwandten haben kein Erbrecht gegenüber dem angenommenen Kinde.
-[^761]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
-[^762]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^763]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^764]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (AS 2002 3988; BBl 1999 5795). Aufgehoben durch Ziff. I des BG vom 17. Juni 2016 (Adoption), mit Wirkung seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
-[^765]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^766]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^767]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^768]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
-[^769]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169). Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^770]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
-[^771]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^772]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^773]: AS 2011 725
-[^774]: AS 1980 31
-[^775]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978 (AS 1980 31; BBl 1977 III 1). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^776]: AS 2011 725
-[^777]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^778]: Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^779]: Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^780]: Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^781]: AS 2011 4637
-[^782]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^783]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^784]: Aufgehoben durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^785]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^786]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^787]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^788]: AS 2011 4637
-[^789]: Fassung gemäss Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
-[^790]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
-[^791]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817)
-[^792]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Oktober 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
-[^793]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Oktober 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
-[^794]: AS 2011 4637
-[^795]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^796]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^797]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^798]: Heute: Erwachsenenschutzbehörden (siehe Art. 440).
-[^799]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^800]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^801]: Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^802]: SR 272
-[^803]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^804]: Fassung gemäss Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^805]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^806]: SR 943.03
-[^807]: Fassung gemäss Anhang Ziff. II 3 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
-[^808]: Siehe heute Art. 59 des BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
-[^809]: Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und Sparkassen, mit Wirkung seit 1. März 1935 (AS 51 117; BS 10 337; BBl 1934 I 171).
-[^810]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^811]: SR 281.1
-[^812]: Text siehe im genannten BG. Für die Fassung der Art. 132bis, 141 Abs. 3 und 258 Abs. 4 siehe AS 24 233 SchlT Art. 60.
-[^813]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^814]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Anhang Ziff. I Bst. a]. Siehe heute das IPRG vom 18. Dez. 1987 (SR 291).
-[^815]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
-[^816]: Fassung gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^817]: [AS 1 506]
-[^818]: [AS 5 556]
-[^819]: [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1]
-[^820]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^821]: BS 2 3. Diese Bestimmungen sind als Übergangsrecht insofern noch anwendbar, als es die Art. 9a ff. SchlT (Revision des Eherechtes vom 5. Okt. 1984) vorsehen.
-[^822]: SR 281.1
-[^823]: SR 281.1
-[^824]: SR 281.1
+[^756]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^757]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^758]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^759]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^760]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^761]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Ehe für alle), in Kraft seit 1. Jan. 2022, Abs. 1, 3 und 4 in Kraft seit 1. Juli 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^762]: SR 211.231
+[^763]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^764]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^765]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^766]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^767]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^768]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^769]: Fassung gemäss Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^770]: Eingefügt durch Ziff. I 2 des BG vom 5. Okt. 1984, in Kraft seit 1. Jan. 1988 (AS 1986 122 153 Art. 1; BBl 1979 II 1191).
+[^771]: Fassung gemäss Ziff. I 2 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^772]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^773]: Eingefügt durch Ziff. I des BG vom 21. Juni 2013 (Elterliche Sorge), in Kraft seit 1. Juli 2014 (AS 2014 357; BBl 2011 9077).
+[^774]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972, in Kraft seit 1. April 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^775]: Art. 465 ZGB in der Fassung vom 1. Jan. 1912: 1 Das angenommene Kind und seine Nachkommen haben zum Annehmenden das gleiche Erbrecht wie die ehelichen Nachkommen. 2 Der Annehmende und seine Blutsverwandten haben kein Erbrecht gegenüber dem angenommenen Kinde.
+[^776]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
+[^777]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^778]: Eingefügt durch Ziff. I 3 des BG vom 30. Juni 1972 (AS 1972 2819; BBl 1971 I 1200). Fassung gemäss Ziff. I des BG vom 17. Juni 2016 (Adoption), in Kraft seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^779]: Eingefügt durch Anhang Ziff. 2 des BG vom 22. Juni 2001 zum Haager Adoptionsübereinkommen und über Massnahmen zum Schutz des Kindes bei internationalen Adoptionen (AS 2002 3988; BBl 1999 5795). Aufgehoben durch Ziff. I des BG vom 17. Juni 2016 (Adoption), mit Wirkung seit 1. Jan. 2018 (AS 2017 3699; BBl 2015 877).
+[^780]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^781]: Fassung gemäss Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^782]: Eingefügt durch Ziff. I 1 des BG vom 25. Juni 1976, in Kraft seit 1. Jan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^783]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994, in Kraft seit 1. Jan. 1996 (AS 1995 1126; BBl 1993 I 1169).
+[^784]: Eingefügt durch Ziff. I des BG vom 7. Okt. 1994 (AS 1995 1126; BBl 1993 I 1169). Fassung gemäss Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^785]: Eingefügt durch Ziff. I des BG vom 20. März 2015 (Kindesunterhalt), in Kraft seit 1. Jan. 2017 (AS 2015 4299; BBl 2014 529).
+[^786]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2011 (Name und Bürgerrecht), in Kraft seit 1. Jan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^787]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^788]: AS 2011 725
+[^789]: AS 1980 31
+[^790]: Eingefügt durch Ziff. II des BG vom 6. Okt. 1978 (AS 1980 31; BBl 1977 III 1). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^791]: AS 2011 725
+[^792]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^793]: Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^794]: Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^795]: Eingefügt durch Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^796]: AS 2011 4637
+[^797]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^798]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^799]: Aufgehoben durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), mit Wirkung seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^800]: Aufgehoben durch Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, mit Wirkung seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^801]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^802]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^803]: AS 2011 4637
+[^804]: Fassung gemäss Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
+[^805]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
+[^806]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Okt. 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817)
+[^807]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Oktober 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
+[^808]: Aufgehoben durch Anhang Ziff. II des BG vom 5. Oktober 2007 über Geoinformation, mit Wirkung seit 1. Juli 2008 (AS 2008 2793; BBl 2006 7817).
+[^809]: AS 2011 4637
+[^810]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^811]: Fassung gemäss Ziff. IV des BG vom 19. Dez. 1963, in Kraft seit 1. Jan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^812]: Fassung gemäss Anhang Ziff. 3 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^813]: Heute: Erwachsenenschutzbehörden (siehe Art. 440).
+[^814]: Fassung gemäss Ziff. II 21 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^815]: Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^816]: Eingefügt durch Ziff. II 21 des BG vom 15. Dez 1989 über die Genehmigung kantonaler Erlasse durch den Bund (AS 1991 362; BBl 1988 II 1333). Fassung gemäss Ziff. I 2 des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht), in Kraft seit 1. Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^817]: SR 272
+[^818]: Fassung gemäss Anhang 1 Ziff. II 3 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^819]: Fassung gemäss Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^820]: Eingefügt durch Ziff. I 2 des BG vom 11. Dez. 2009 (Register-Schuldbrief und weitere Änderungen im Sachenrecht), in Kraft seit 1. Jan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^821]: SR 943.03
+[^822]: Fassung gemäss Anhang Ziff. II 3 des BG vom 18. März 2016 über die elektronische Signatur, in Kraft seit 1. Jan. 2017 (AS 2016 4651; BBl 2014 1001).
+[^823]: Siehe heute Art. 59 des BG vom 22. Dez. 1916 über die Nutzbarmachung der Wasserkräfte (SR 721.80).
+[^824]: Aufgehoben durch Art. 53 Abs. 1 Bst. b des BG vom 8. Nov. 1934 über die Banken und Sparkassen, mit Wirkung seit 1. März 1935 (AS 51 117; BS 10 337; BBl 1934 I 171).
+[^825]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^826]: SR 281.1
+[^827]: Text siehe im genannten BG. Für die Fassung der Art. 132bis, 141 Abs. 3 und 258 Abs. 4 siehe AS 24 233 SchlT Art. 60.
+[^828]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^829]: [BS 2 737; AS 1972 2819 II 1, 1977 237 II 1, 1986 122 II 1. AS 1988 1776 Anhang Ziff. I Bst. a]. Siehe heute das IPRG vom 18. Dez. 1987 (SR 291).
+[^830]: Aufgehoben durch Ziff. I 2 des BG vom 5. Okt. 1984, mit Wirkung seit 1. Jan. 1988 (AS 1986 122; BBl 1979 II 1191).
+[^831]: Fassung gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^832]: [AS 1 506]
+[^833]: [AS 5 556]
+[^834]: [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1]
+[^835]: Neue Nummerierung der letzten vier Artikel als Folge der Aufhebung der ursprünglichen Art. 58 und 59, gemäss Ziff. I der UeB OR, in Kraft seit 1. Jan. 1912 (AS 27 317; BS 2 199; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^836]: BS 2 3. Diese Bestimmungen sind als Übergangsrecht insofern noch anwendbar, als es die Art. 9a ff. SchlT (Revision des Eherechtes vom 5. Okt. 1984) vorsehen.
+[^837]: SR 281.1
+[^838]: SR 281.1
+[^839]: SR 281.1

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
 title: "Cudesch civil svizzer dals 10 da december 1907"
 short: "CCS"
 lang: "rm"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20240101/rm/xml/fedlex-data-admin-ch-eli-cc-24-233_245_233-20240101-rm-xml-8.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/24/233_245_233/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-24-233_245_233-20250101-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Con
 
 Cudesch civil svizzer
 
-dals 10 da december 1907 (versiun dal 1. da schaner 2024)
+dals 10 da december 1907 (versiun dal 1. da schaner 2025)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -397,7 +397,7 @@ La dretgira po, uschenavant che quai para giustifitgabel tenor las circumstanzas
 
 <sup>2</sup> ...[^43]
 
-<sup>3</sup> e <sup>4</sup> ...[^44]
+<sup>3 e <sup>4</sup></sup> ...[^44]
 
 ##### III. Dretg dal num
 
@@ -596,6 +596,8 @@ A las datas ch’èn necessarias per controllar l’identitad d’ina persuna ha
 - 7.[^68] il post federal ch’è cumpetent per administrar il register central da las persunas assicuradas tenor l’artitgel 71 alinea 4 litera a da la Lescha federala dals 20 da december 1946[^69] davart l’assicuranza per vegls e survivents;
 - 8.[^70] il posts federals ch’èn cumpetents per administrar il register dals Svizzers a l’exteriur tenor l’artitgel 4 alinea 1 da la Lescha federala dals 24 da mars 2000[^71] davart l’elavuraziun da datas persunalas en il Departament federal d’affars exteriurs.
 
+<sup>5</sup> Il post federal ch’è cumpetent per la gestiun dal sistem d’infurmaziun tenor l’artitgel 21*a* da la Lescha federala dals 25 da settember 1952[^72] davart la cumpensaziun dal gudogn, ha access en la procedura d’invista a las datas ch’èn necessarias per sclerir l’existenza da relaziuns da figlialanza.[^73]
+
 #### B. Organisaziun
 
 ##### I. Autoritads dal stadi civil
@@ -631,11 +633,11 @@ Questa autoritad ha spezialmain las suandantas incumbensas:
 - 4. decretar disposiziuns davart la renconuschientscha e davart l’inscripziun da fatgs da stadi civil che han gì lieu a l’exteriur sco er da decisiuns a l’exteriur che pertutgan il stadi civil;
 - 5. procurar per la scolaziun e per la furmaziun supplementara da persunas che lavuran en il sectur dal stadi civil.
 
-<sup>3</sup> La Confederaziun ha la surveglianza suprema. Ella po inoltrar meds legals chantunals cunter disposiziuns dals funcziunaris dal stadi civil sco er cunter quellas da las autoritads da surveglianza.[^72]
+<sup>3</sup> La Confederaziun ha la surveglianza suprema. Ella po inoltrar meds legals chantunals cunter disposiziuns dals funcziunaris dal stadi civil sco er cunter quellas da las autoritads da surveglianza.[^74]
 
 ##### Ia. Sistem d’infurmaziun central da persunas
 
-###### Art. 45a[^73]
+###### Art. 45a[^75]
 
 <sup>1</sup> La Confederaziun maina e sviluppa in sistem d’infurmaziun central da persunas per l’administraziun dal register dal stadi civil.
 
@@ -653,7 +655,7 @@ En cooperaziun cun ils chantuns regla il Cussegl federal:
 - 2. l’autezza da la taxa dals chantuns per duvrar il sistem;
 - 3. ils dretgs d’access da las autoritads dal stadi civil e dals ulteriurs posts che han in dretg d’access;
 - 4. la collavuraziun operaziunala tranter la Confederaziun ed ils chantuns;
-- 5.[^74] las mesiras organisatoricas e tecnicas ch’èn necessarias per garantir la protecziun e la segirezza da las datas, sco er la surveglianza da l’observanza da las prescripziuns davart la protecziun da datas;
+- 5.[^76] las mesiras organisatoricas e tecnicas ch’èn necessarias per garantir la protecziun e la segirezza da las datas, sco er la surveglianza da l’observanza da las prescripziuns davart la protecziun da datas;
 - 6. l’archivaziun da las datas.
 
 <sup>6</sup> La Confederaziun po prevair ch’ils custs da prestaziuns per terzas persunas ordaifer ils fatgs dal stadi civil vegnian mess a quint a questas terzas persunas.
@@ -666,7 +668,7 @@ En cooperaziun cun ils chantuns regla il Cussegl federal:
 
 <sup>2</sup> Star bun sto il chantun; el po prender regress sin las persunas che han chaschunà la violaziun intenziunadamain u per greva negligientscha.
 
-<sup>3</sup> Per las persunas che vegnan engaschadas da la Confederaziun vegn applitgada la Lescha da responsabladad dals 14 da mars 1958[^75].
+<sup>3</sup> Per las persunas che vegnan engaschadas da la Confederaziun vegn applitgada la Lescha da responsabladad dals 14 da mars 1958[^77].
 
 ##### III. Mesiras disciplinaras
 
@@ -691,9 +693,9 @@ En cooperaziun cun ils chantuns regla il Cussegl federal:
 El regla cunzunt:
 
 - 1. ils registers che ston vegnir manads e las indicaziuns che ston vegnir inscrittas;
-- 2. il diever dal numer da la AVS[^76] tenor l’artitgel 50*c* da la Lescha federala dals 20 da december 1946[^77] davart l’assicuranza per vegls e survivents per barattar en furma electronica las datas tranter ils registers uffizials da persunas;
+- 2. il diever dal numer da la AVS[^78] tenor l’artitgel 50*c* da la Lescha federala dals 20 da december 1946[^79] davart l’assicuranza per vegls e survivents per barattar en furma electronica las datas tranter ils registers uffizials da persunas;
 - 3. l’administraziun dal register;
-- 4. la surveglianza.[^78]
+- 4. la surveglianza.[^80]
 
 <sup>3</sup> Per garantir in’execuziun fidada e professiunala po il Cussegl federal decretar pretensiuns minimalas a la scolaziun ed a la furmaziun supplementara da las persunas che lavuran en il sectur dal stadi civil sco er al grad d’occupaziun dals funcziunaris dal stadi civil.
 
@@ -705,7 +707,7 @@ El determinescha las premissas, tenor las qualas igl è admess, sin via electron
 
 - 1. annunziar cas dal stadi civil;
 - 2. far decleraziuns davart il stadi civil;
-- 3. trametter communicaziuns ed extracts dal register.[^79]
+- 3. trametter communicaziuns ed extracts dal register.[^81]
 
 ##### II. Dretg chantunal
 
@@ -731,7 +733,7 @@ Abolì
 
 <sup>1</sup> Las cuminanzas da persunas ch’èn organisadas corporativamain sco er ils instituts che han in intent spezial ed ils instituts autonoms acquistan la persunalitad giuridica tras l’inscripziun en il register da commerzi.
 
-<sup>2</sup> Dispensads da l’inscripziun èn las corporaziuns ed ils instituts da dretg public sco er las uniuns che n’han betg finamiras economicas.[^80]
+<sup>2</sup> Dispensads da l’inscripziun èn las corporaziuns ed ils instituts da dretg public sco er las uniuns che n’han betg finamiras economicas.[^82]
 
 <sup>3</sup> Cuminanzas da persunas ed instituts cun intents immorals u illegals na pon betg acquistar la persunalitad giuridica.
 
@@ -759,11 +761,9 @@ Las persunas giuridicas èn ablas d’agir, uschespert ch’i èn vegnids nomina
 
 <sup>3</sup> Las persunas che ageschan èn ultra da quai responsablas persunalmain per lur falliments.
 
-**<br>**
-
 #### D. Sedia
 
-###### Art. 56[^81]
+###### Art. 56[^83]
 
 La sedia da la persuna giuridica sa chatta al lieu da sia administraziun, nun ch’ils statuts fixeschian insatge auter.
 
@@ -777,7 +777,7 @@ La sedia da la persuna giuridica sa chatta al lieu da sia administraziun, nun ch
 
 <sup>2</sup> La facultad sto vegnir utilisada uschenavant sco pussaivel tenor l’intent da fin ussa.
 
-<sup>3</sup> Sch’ina persuna giuridica vegn dissolvida, perquai ch’ella ha finamiras immoralas u illegalas, croda sia facultad a la communitad, er sch’igl è vegnì fixà insatge auter.[^82]
+<sup>3</sup> Sch’ina persuna giuridica vegn dissolvida, perquai ch’ella ha finamiras immoralas u illegalas, croda sia facultad a la communitad, er sch’igl è vegnì fixà insatge auter.[^84]
 
 ##### II. Liquidaziun
 
@@ -795,8 +795,6 @@ La facultad da las persunas giuridicas vegn liquidada tenor las prescripziuns ch
 
 <sup>3</sup> Associaziuns da pastgira cuminaivla e corporaziuns sumegliantas restan suttamessas a las disposiziuns dal dretg chantunal.
 
-<br>
-
 ### Segund chapitel: Las uniuns
 
 #### A. Fundaziun
@@ -809,7 +807,7 @@ La facultad da las persunas giuridicas vegn liquidada tenor las prescripziuns ch
 
 <sup>2</sup> Ils statuts ston esser redigids en scrit e cuntegnair las disposiziuns necessarias davart l’intent, davart ils meds finanzials e davart l’organisaziun da l’uniun.
 
-##### II. Inscripziun en il register da commerzi<sup>[^83]</sup>
+##### II. Inscripziun en il register da commerzi<sup>[^85]</sup>
 
 ###### Art. 61
 
@@ -821,17 +819,17 @@ L’inscripziun è obligatorica, sche l’uniun:
 
 - 1. maina in manaschi en moda commerziala per cuntanscher ses intent;
 - 2. è suttamessa a l’obligaziun da laschar reveder ils quints;
-- 3.[^84] rimna u reparta directamain u indirectamain, principalmain valurs da facultad a l’exteriur, ch’èn destinadas per intents caritativs, religius, culturals, educativs u socials.[^85]
+- 3.[^86] rimna u reparta directamain u indirectamain, principalmain valurs da facultad a l’exteriur, ch’èn destinadas per intents caritativs, religius, culturals, educativs u socials.[^87]
 
-<sup>2bis</sup> Il Cussegl federal relascha las prescripziuns executivas davart l’obligaziun da s’inscriver en il register da commerzi.[^86]
+<sup>2bis</sup> Il Cussegl federal relascha las prescripziuns executivas davart l’obligaziun da s’inscriver en il register da commerzi.[^88]
 
-<sup>2ter</sup> El po excluder las uniuns tenor l’alinea 2 cifra 3 da l’obligaziun da s’inscriver en spezial, sch’ellas èn expostas, pervia da l’autezza, da la derivanza, da la destinaziun u da l’intent d’utilisaziun da las valurs da facultad rimnadas u repartidas, ad ina pitschna ristga da vegnir abusadas per la lavada da daners u per la finanziaziun da terrorissem.[^87]
+<sup>2ter</sup> El po excluder las uniuns tenor l’alinea 2 cifra 3 da l’obligaziun da s’inscriver en spezial, sch’ellas èn expostas, pervia da l’autezza, da la derivanza, da la destinaziun u da l’intent d’utilisaziun da las valurs da facultad rimnadas u repartidas, ad ina pitschna ristga da vegnir abusadas per la lavada da daners u per la finanziaziun da terrorissem.[^89]
 
-<sup>3</sup> …[^88]
+<sup>3</sup> …[^90]
 
 ##### IIa. Glista dals commembers
 
-###### Art. 61a[^89]
+###### Art. 61a[^91]
 
 <sup>1</sup> Las uniuns ch’èn obligadas da s’inscriver en il register da commerzi, ston manar ina glista dals commembers cun lur prenum e num u cun lur firma sco er cun lur adressa.
 
@@ -905,23 +903,23 @@ Mintga commember è exclus dal dretg da votar tenor la lescha, sche l’uniun co
 
 ##### II. Suprastanza
 
-##### 1. Dretgs ed obligaziuns en general<sup>[^90]</sup>
+##### 1. Dretgs ed obligaziuns en general<sup>[^92]</sup>
 
 ###### Art. 69
 
 <sup>1</sup> La suprastanza ha il dretg e l’obligaziun da manar ils affars da l’uniun e da la represchentar tenor las cumpetenzas concedidas tras ils statuts.
 
-<sup>2</sup> Las uniuns ch’èn obligadas da s’inscriver en il register da commerzi, ston pudair vegnir represchentadas d’ina persuna che ha ses domicil en Svizra. Questa persuna sto avair access a la glista dals commembers.[^91]
+<sup>2</sup> Las uniuns ch’èn obligadas da s’inscriver en il register da commerzi, ston pudair vegnir represchentadas d’ina persuna che ha ses domicil en Svizra. Questa persuna sto avair access a la glista dals commembers.[^93]
 
 ##### 2. Contabilitad
 
-###### Art. 69a[^92]
+###### Art. 69a[^94]
 
-La suprastanza maina ils cudeschs da fatschenta da l’uniun. Las prescripziuns dal Dretg d’obligaziuns[^93] davart la contabilitad commerziala e davart il rendaquint valan tenor il senn.
+La suprastanza maina ils cudeschs da fatschenta da l’uniun. Las prescripziuns dal Dretg d’obligaziuns[^95] davart la contabilitad commerziala e davart il rendaquint valan tenor il senn.
 
 ##### III. Post da revisiun
 
-###### Art. 69b[^94]
+###### Art. 69b[^96]
 
 <sup>1</sup>
 
@@ -933,15 +931,15 @@ L’uniun sto laschar far in post da revisiun ina controlla ordinaria da sia con
 
 <sup>2</sup> L’uniun sto laschar far in post da revisiun ina controlla limitada da sia contabilitad, sche quai vegn pretendì d’in commember da l’uniun ch’è suttamess ad ina responsabladad persunala u ch’è obligà da far pajaments supplementars.
 
-<sup>3</sup> Las prescripziuns dal Dretg d’obligaziuns[^95] davart il post da revisiun da societads anonimas èn applitgablas correspundentamain.
+<sup>3</sup> Las prescripziuns dal Dretg d’obligaziuns[^97] davart il post da revisiun da societads anonimas èn applitgablas correspundentamain.
 
-<sup>4</sup> En ils ulteriurs cas èn ils statuts e la radunanza generala[^96] libers da reglar la revisiun.
+<sup>4</sup> En ils ulteriurs cas èn ils statuts e la radunanza generala[^98] libers da reglar la revisiun.
 
 ##### IV. Mancanzas en l’organisaziun
 
-###### Art. 69c[^97]
+###### Art. 69c[^99]
 
-<sup>1</sup> Sch’ina uniun n’ha betg tut ils organs prescrits u la glista dals commembers tenor l’artitgel 61*a* u sche l’uniun n’ha betg pli in domicil legal a sia sedia, po in commember u in creditur dumandar il derschader da prender las mesiras necessarias.[^98]
+<sup>1</sup> Sch’ina uniun n’ha betg tut ils organs prescrits u la glista dals commembers tenor l’artitgel 61*a* u sche l’uniun n’ha betg pli in domicil legal a sia sedia, po in commember u in creditur dumandar il derschader da prender las mesiras necessarias.[^100]
 
 <sup>2</sup> La dretgira po en spezial fixar a l’uniun in termin per restabilir il stadi legal e – sche necessari – nominar in curatur.
 
@@ -951,7 +949,7 @@ L’uniun sto laschar far in post da revisiun ina controlla ordinaria da sia con
 
 #### B<sup>bis</sup>. Insolvenza smanatschanta e surdebitaziun
 
-###### Art. 69d[^99]
+###### Art. 69d[^101]
 
 Per las uniuns ch’èn obligadas da sa laschar inscriver en il register da commerzi, èn las disposiziuns dal dretg d’aczias davart l’insolvenza smanatschanta e davart la surdebitaziun sco er davart la revalitaziun da bains immobigliars e da participaziuns applitgablas analogamain.
 
@@ -969,7 +967,7 @@ Per las uniuns ch’èn obligadas da sa laschar inscriver en il register da comm
 
 ##### II. Contribuziuns
 
-###### Art. 71[^100]
+###### Art. 71[^102]
 
 Contribuziuns pon vegnir pretendidas dals commembers, sch’ils statuts prevesan quai.
 
@@ -982,8 +980,6 @@ Contribuziuns pon vegnir pretendidas dals commembers, sch’ils statuts prevesan
 <sup>2</sup> En quests cas na po l’exclusiun betg vegnir contestada davant la dretgira pervia dals motivs d’exclusiun.
 
 <sup>3</sup> Sch’ils statuts na cuntegnan naginas disposiziuns en quest reguard, dastga in commember vegnir exclus mo tras in conclus da l’uniun e per motivs relevants.
-
-**<br>**
 
 ##### IV. Effects da l’extrada e da l’exclusiun
 
@@ -1007,7 +1003,7 @@ Mintga commember che n’ha betg approvà conclus che violeschan la lescha u ils
 
 #### C<sup>bis</sup>. Responsabladad
 
-###### Art. 75a[^101]
+###### Art. 75a[^103]
 
 Per las obligaziuns da l’uniun stat buna la facultad da l’uniun. Ella stat buna exclusivamain, nun ch’ils statuts fixeschian insatge auter.
 
@@ -1053,11 +1049,11 @@ Per constituir ina fundaziun sto ina facultad vegnir deditgada ad in intent spez
 
 ###### Art. 81
 
-<sup>1</sup> La fundaziun vegn constituida tras in document public u tras ina disposiziun per causa da mort.[^102]
+<sup>1</sup> La fundaziun vegn constituida tras in document public u tras ina disposiziun per causa da mort.[^104]
 
 <sup>2</sup> L’inscripziun en il register da commerzi ha lieu sin basa dal document da fundaziun ed – en cas da basegn – sin ordinaziun da l’autoritad da surveglianza, inditgond ils commembers da l’administraziun.
 
-<sup>3</sup> L’autoritad che avra la disposiziun per causa da mort, communitgescha a l’administratur dal register da commerzi la constituziun da la fundaziun.[^103]
+<sup>3</sup> L’autoritad che avra la disposiziun per causa da mort, communitgescha a l’administratur dal register da commerzi la constituziun da la fundaziun.[^105]
 
 ##### III. Contestaziun
 
@@ -1069,43 +1065,43 @@ Ina fundaziun po vegnir contestada dals ertavels u dals crediturs dal fundatur d
 
 ##### I. En general
 
-###### Art. 83[^104]
+###### Art. 83[^106]
 
 Ils organs da la fundaziun e la moda da l’administraziun vegnan determinads tras il document da fundaziun.
 
 ##### II. Contabilitad
 
-###### Art. 83a[^105]
+###### Art. 83a[^107]
 
-L’organ suprem da la fundaziun maina ils cudeschs da fatschenta da la fundaziun. Las prescripziuns dal Dretg d’obligaziuns[^106] davart la contabilitad commerziala e davart il rendaquint valan tenor il senn.
+L’organ suprem da la fundaziun maina ils cudeschs da fatschenta da la fundaziun. Las prescripziuns dal Dretg d’obligaziuns[^108] davart la contabilitad commerziala e davart il rendaquint valan tenor il senn.
 
 ##### III. Post da revisiun
 
 ##### 1. Obligaziun da revisiun e dretg applitgabel
 
-###### Art. 83b[^107]
+###### Art. 83b[^109]
 
 <sup>1</sup> L’organ suprem da la fundaziun designescha in post da revisiun.
 
 <sup>2</sup> L’autoritad da surveglianza po deliberar ina fundaziun da l’obligaziun da designar in post da revisiun. Il Cussegl federal fixescha las premissas per la deliberaziun.
 
-<sup>3</sup> Sch’i n’existan naginas prescripziuns spezialas per las fundaziuns, èn applitgablas correspundentamain las prescripziuns dal Dretg d’obligaziuns[^108] davart il post da revisiun da societads anonimas.
+<sup>3</sup> Sch’i n’existan naginas prescripziuns spezialas per las fundaziuns, èn applitgablas correspundentamain las prescripziuns dal Dretg d’obligaziuns[^110] davart il post da revisiun da societads anonimas.
 
 <sup>4</sup> Sche la fundaziun è obligada da far ina revisiun limitada, po ella pretender da l’autoritad da surveglianza ina revisiun ordinaria, sche quai è necessari per giuditgar en moda fidada la situaziun da facultad e da rendita da la fundaziun.
 
 ##### 2. Relaziun tar l’autoritad da surveglianza
 
-###### Art. 83c[^109]
+###### Art. 83c[^111]
 
 Il post da revisiun transmetta a l’autoritad da surveglianza ina copia dal rapport da revisiun sco er da tut las communicaziuns relevantas ch’èn vegnidas adressadas a la fundaziun.
 
 ##### IV. Mancanzas en l’organisaziun
 
-###### Art. 83d[^110]
+###### Art. 83d[^112]
 
 <sup>1</sup>
 
-Sche l’organisaziun previsa n’è betg suffizienta, sche la fundaziun n’ha betg tut ils organs prescrits, sche la cumposiziun d’in da quests organs na correspunda betg a las prescripziuns u sche la fundaziun n’ha betg pli in domicil legal a sia sedia, sto l’autoritad da surveglianza prender las mesiras necessarias. En spezial po ella:[^111]
+Sche l’organisaziun previsa n’è betg suffizienta, sche la fundaziun n’ha betg tut ils organs prescrits, sche la cumposiziun d’in da quests organs na correspunda betg a las prescripziuns u sche la fundaziun n’ha betg pli in domicil legal a sia sedia, sto l’autoritad da surveglianza prender las mesiras necessarias. En spezial po ella:[^113]
 
 - 1. fixar a la fundaziun in termin per restabilir il stadi legal; u
 - 2. nominar l’organ mancant u in curatur.
@@ -1122,15 +1118,15 @@ Sche l’organisaziun previsa n’è betg suffizienta, sche la fundaziun n’ha 
 
 <sup>1</sup> Las fundaziuns èn suttamessas a la surveglianza da quella communitad (Confederaziun, chantun, vischnanca), a la quala ellas appartegnan tenor lur intent.
 
-<sup>1bis</sup> Ils chantuns pon suttametter las fundaziuns, per las qualas lur vischnancas èn cumpetentas, a l’autoritad da surveglianza chantunala.[^112]
+<sup>1bis</sup> Ils chantuns pon suttametter las fundaziuns, per las qualas lur vischnancas èn cumpetentas, a l’autoritad da surveglianza chantunala.[^114]
 
 <sup>2</sup> L’autoritad da surveglianza ha da procurar che la facultad da la fundaziun vegnia duvrada tenor ses intents.
 
-<sup>3</sup> Sch’ils benefiziaris u ils crediturs da la fundaziun, il fundatur, ulteriurs contribuiders sco er ils anteriurs ed actuals commembers dal cussegl da fundaziun han in interess che l’administraziun da la fundaziun stettia en concordanza cun la lescha e cun il document da fundaziun, pon els far recurs tar l’autoritad da surveglianza cunter acts e cunter omissiuns dals organs da fundaziun.[^113]
+<sup>3</sup> Sch’ils benefiziaris u ils crediturs da la fundaziun, il fundatur, ulteriurs contribuiders sco er ils anteriurs ed actuals commembers dal cussegl da fundaziun han in interess che l’administraziun da la fundaziun stettia en concordanza cun la lescha e cun il document da fundaziun, pon els far recurs tar l’autoritad da surveglianza cunter acts e cunter omissiuns dals organs da fundaziun.[^115]
 
 #### C<sup>bis</sup>. Insolvenza smanatschanta e surdebitaziun
 
-###### Art. 84a[^114]
+###### Art. 84a[^116]
 
 <sup>1</sup> Sch’i smanatscha l’insolvenza u la surdebitaziun, sto l’organ suprem da la fundaziun immediatamain infurmar l’autoritad da surveglianza.
 
@@ -1142,49 +1138,49 @@ Sche l’organisaziun previsa n’è betg suffizienta, sche la fundaziun n’ha 
 
 #### C<sup>ter</sup>. Revelaziun da las indemnisaziuns
 
-###### Art. 84b[^115]
+###### Art. 84b[^117]
 
-L’organ suprem da la fundaziun sto communitgar a l’autoritad da surveglianza separadamain l’import total da las indemnisaziuns ch’èn vegnidas pajadas directamain u indirectamain ad el ed a l’eventuala direcziun, quai en il senn da l’artitgel 734*a* alinea 2 dal Dretg d’obligaziuns[^116].
+L’organ suprem da la fundaziun sto communitgar a l’autoritad da surveglianza separadamain l’import total da las indemnisaziuns ch’èn vegnidas pajadas directamain u indirectamain ad el ed a l’eventuala direcziun, quai en il senn da l’artitgel 734*a* alinea 2 dal Dretg d’obligaziuns[^118].
 
 #### D. Transfurmaziun da la fundaziun
 
-##### I. Midada da l’organisaziun sin dumonda da l’autoritad da surveglianza<sup>[^117]</sup>
+##### I. Midada da l’organisaziun sin dumonda da l’autoritad da surveglianza<sup>[^119]</sup>
 
-###### Art. 85[^118]
+###### Art. 85[^120]
 
 Sin dumonda da l’autoritad da surveglianza e suenter avair tadlà l’organ suprem da la fundaziun po l’autoritad federala u chantunala cumpetenta midar l’organisaziun da la fundaziun, sche quai è urgentamain necessari per conservar la facultad u per mantegnair l’intent da la fundaziun.
 
-##### II. Midada da l’intent sin dumonda da l’autoritad da surveglianza u da l’organ suprem da la fundaziun<sup>[^119]</sup>
+##### II. Midada da l’intent sin dumonda da l’autoritad da surveglianza u da l’organ suprem da la fundaziun<sup>[^121]</sup>
 
 ###### Art. 86
 
-<sup>1</sup> Sin dumonda da l’autoritad da surveglianza u da l’organ suprem da la fundaziun po l’autoritad federala u chantunala cumpetenta midar l’intent da la fundaziun, sche ses intent oriund ha survegnì in caracter u in effect tut different, uschia che la fundaziun na correspunda apparentamain betg pli a la voluntad dal fundatur.[^120]
+<sup>1</sup> Sin dumonda da l’autoritad da surveglianza u da l’organ suprem da la fundaziun po l’autoritad federala u chantunala cumpetenta midar l’intent da la fundaziun, sche ses intent oriund ha survegnì in caracter u in effect tut different, uschia che la fundaziun na correspunda apparentamain betg pli a la voluntad dal fundatur.[^122]
 
 <sup>2</sup> Sut las medemas premissas pon vegnir abolidas u midadas grevezzas u cundiziuns, sche quellas restrenschan l’intent da la fundaziun.
 
-##### III. Midada da l’intent u da l’organisaziun sin basa d’ina resalva dal fundatur<sup>[^121]</sup>
+##### III. Midada da l’intent u da l’organisaziun sin basa d’ina resalva dal fundatur<sup>[^123]</sup>
 
-###### Art. 86a[^122]
+###### Art. 86a[^124]
 
-<sup>1</sup> L’autoritad federala u chantunala cumpetenta mida l’intent u l’organisaziun d’ina fundaziun sin dumonda dal fundatur u sin basa da sia disposiziun per causa da mort, sch’ina midada da l’intent u da l’organisaziun è vegnida resalvada en il document da fundaziun e sch’i èn passads almain 10 onns, dapi che la fundaziun è vegnida constituida u dapi ch’il fundatur ha dumandà l’ultima midada da l’intent u da l’organisaziun. Ils termins curran independentamain in da l’auter.[^123]
+<sup>1</sup> L’autoritad federala u chantunala cumpetenta mida l’intent u l’organisaziun d’ina fundaziun sin dumonda dal fundatur u sin basa da sia disposiziun per causa da mort, sch’ina midada da l’intent u da l’organisaziun è vegnida resalvada en il document da fundaziun e sch’i èn passads almain 10 onns, dapi che la fundaziun è vegnida constituida u dapi ch’il fundatur ha dumandà l’ultima midada da l’intent u da l’organisaziun. Ils termins curran independentamain in da l’auter.[^125]
 
-<sup>2</sup> Sche la fundaziun ha in intent public u d’utilitad publica tenor l’artitgel 56 litera g da la Lescha federala dals 14 da december 1990[^124] davart la taglia federala directa, sto il nov intent medemamain esser public u d’utilitad publica.
+<sup>2</sup> Sche la fundaziun ha in intent public u d’utilitad publica tenor l’artitgel 56 litera g da la Lescha federala dals 14 da december 1990[^126] davart la taglia federala directa, sto il nov intent medemamain esser public u d’utilitad publica.
 
-<sup>3</sup> Il dretg da midar l’intent e l’organisaziun da la fundaziun na po betg vegnir ertà u transferì.[^125] Sch’il fundatur è ina persuna giuridica, extingua quest dretg il pli tard 20 onns, suenter che la fundaziun è vegnida constituida.
+<sup>3</sup> Il dretg da midar l’intent e l’organisaziun da la fundaziun na po betg vegnir ertà u transferì.[^127] Sch’il fundatur è ina persuna giuridica, extingua quest dretg il pli tard 20 onns, suenter che la fundaziun è vegnida constituida.
 
-<sup>4</sup> Sche pliras persunas han constituì la fundaziun, pon ellas dumandar mo cuminaivlamain da midar l’intent u l’organisaziun da la fundaziun.[^126]
+<sup>4</sup> Sche pliras persunas han constituì la fundaziun, pon ellas dumandar mo cuminaivlamain da midar l’intent u l’organisaziun da la fundaziun.[^128]
 
-<sup>5</sup> L’autoritad che avra la disposiziun per causa da mort, communitgescha a l’autoritad da surveglianza cumpetenta l’ordinaziun da midar l’intent u l’organisaziun da la fundaziun.[^127]
+<sup>5</sup> L’autoritad che avra la disposiziun per causa da mort, communitgescha a l’autoritad da surveglianza cumpetenta l’ordinaziun da midar l’intent u l’organisaziun da la fundaziun.[^129]
 
 ##### IV. Midadas minimalas dal document da fundaziun
 
-###### Art. 86b[^128]
+###### Art. 86b[^130]
 
 Suenter avair tadlà l’organ suprem da la fundaziun po l’autoritad da surveglianza far midadas minimalas vi dal document da fundaziun, sche quai para dad esser giustifitgà per motivs objectivs e sch’i na vegnan violads nagins dretgs da terzas persunas.
 
 ##### V. Furma da las midadas
 
-###### Art. 86c[^129]
+###### Art. 86c[^131]
 
 Midadas dal document da fundaziun tenor ils artitgels 85–86*b* vegnan disponidas da l’autoritad federala u chantunala cumpetenta u da l’autoritad da surveglianza. Ina documentaziun publica da las midadas n’è betg necessaria.
 
@@ -1194,7 +1190,7 @@ Midadas dal document da fundaziun tenor ils artitgels 85–86*b* vegnan disponid
 
 <sup>1</sup> Cun resalva dal dretg public n’èn las fundaziuns da famiglia e las fundaziuns ecclesiasticas betg suttamessas a l’autoritad da surveglianza.
 
-<sup>1bis</sup> Ellas èn deliberadas da l’obligaziun da designar in post da revisiun.[^130]
+<sup>1bis</sup> Ellas èn deliberadas da l’obligaziun da designar in post da revisiun.[^132]
 
 <sup>2</sup> Davart dispitas da dretg privat decida la dretgira.
 
@@ -1202,7 +1198,7 @@ Midadas dal document da fundaziun tenor ils artitgels 85–86*b* vegnan disponid
 
 ##### I. Dissoluziun tras l’autoritad cumpetenta
 
-###### Art. 88[^131]
+###### Art. 88[^133]
 
 <sup>1</sup>
 
@@ -1215,63 +1211,63 @@ L’autoritad federala u chantunala cumpetenta dissolva la fundaziun sin dumonda
 
 ##### II. Dretg da far propostas da purtar plant, extincziun en il register
 
-###### Art. 89[^132]
+###### Art. 89[^134]
 
 <sup>1</sup> Il dretg da proponer u da purtar plant sin dissoluziun da la fundaziun ha mintga persuna che ha in interess.
 
 <sup>2</sup> La dissoluziun sto vegnir annunziada al manader dal register, per che quel extinguia l’inscripziun.
 
-#### G. Fundaziuns per il provediment dal persunal<sup>[^133]</sup>
+#### G. Fundaziuns da provediment per il persunal<sup>[^135]</sup>
 
-###### Art. 89a[^134]
+###### Art. 89a[^136]
 
-<sup>1</sup> Per instituziuns da provediment per il persunal, ch’èn vegnidas constituidas en furma da fundaziuns tenor l’artitgel 331 dal Dretg d’obligaziuns[^135], valan ultra da quai las suandantas disposiziuns.[^136]
+<sup>1</sup> Per instituziuns da provediment per il persunal, ch’èn vegnidas constituidas en furma da fundaziuns tenor l’artitgel 331 dal Dretg d’obligaziuns[^137], valan ultra da quai las suandantas disposiziuns.[^138]
 
 <sup>2</sup> Ils organs da la fundaziun han da dar als benefiziaris las infurmaziuns necessarias davart l’organisaziun, davart l’activitad e davart la situaziun finanziala da la fundaziun.
 
-<sup>3</sup> Sch’ils lavurants pajan contribuziuns a la fundaziun, ston els pudair sa participar a l’administraziun almain en la dimensiun da questas contribuziuns; sche pussaivel han ils lavurants d’eleger lur represchentanza or dal ravugl dal persunal dal patrun.[^137]
+<sup>3</sup> Sch’ils lavurants pajan contribuziuns a la fundaziun, ston els pudair sa participar a l’administraziun almain en la dimensiun da questas contribuziuns; sche pussaivel han ils lavurants d’eleger lur represchentanza or dal ravugl dal persunal dal patrun.[^139]
 
-<sup>4</sup> ...[^138]
+<sup>4</sup> ...[^140]
 
 <sup>5</sup> Ils benefiziaris pon pretender davant la dretgira da survegnir las prestaziuns da la fundaziun, sch’els han pajà contribuziuns a la fundaziun u sch’els han il dretg da survegnir prestaziuns tenor las disposiziuns da la fundaziun.
 
 <sup>6</sup>
 
-Per fundaziuns per il provediment dal persunal, ch’èn activas sin il champ dal provediment per vegls, survivents ed invaliditad e ch’èn suttamessas a la Lescha dals 17 da december 1993<sup>[^139]</sup> davart la libra circulaziun (LFLP), valan ultra da quai las suandantas disposiziuns da la Lescha federala dals 25 da zercladur 1982<sup>[^140]</sup> davart il provediment professiunal per vegls, survivents ed invaliditad (LPP) davart:<sup>[^141]</sup>
+Per fundaziuns da provediment per il persunal, ch’èn activas sin il champ dal provediment per vegls, survivents ed invaliditad e ch’èn suttamessas a la Lescha dals 17 da december 1993<sup>[^141]</sup> davart la libra circulaziun (LFLP), valan ultra da quai las suandantas disposiziuns da la Lescha federala dals 25 da zercladur 1982<sup>[^142]</sup> davart il provediment professiunal per vegls, survivents ed invaliditad (LPP) davart:<sup>[^143]</sup>
 
-- 1.[^142] la definiziun ed ils princips dal provediment professiunal sco er dal salari assicurabel u da las entradas assicurablas (art. 1. 33*a* e 33*b*);
-- 2.[^143] l’attribuziun da las persunas a la AVS (art. 5 al. 1);
-- 2*a*.[^144] la retratga da la prestaziun da vegliadetgna (art. 13 al. 2, 13*a* e 13*b*);
+- 1.[^144] la definiziun ed ils princips dal provediment professiunal sco er dal salari assicurabel u da las entradas assicurablas (art. 1. 33*a* e 33*b*);
+- 2.[^145] l’attribuziun da las persunas a la AVS (art. 5 al. 1);
+- 2*a*.[^146] la retratga da la prestaziun da vegliadetgna (art. 13 al. 2, 13*a* e 13*b*);
 - 3. ils benefiziaris da prestaziuns per survivents (art. 20*a*);
-- 3*a*.<sup>[^145]</sup> l’adattaziun da la renta d’invaliditad suenter la cumpensaziun dal provediment professiunal (art. 24 al. 5);
-- 3*b*.<sup>[^146]</sup> la cuntinuaziun provisorica da l’assicuranza ed il mantegniment dal dretg da prestaziuns en cas che la renta da l’assicuranza d’invaliditad vegn reducida u abolida (art. 26*a*);
-- 4*a*.<sup>[^147]</sup> il consentiment en cas d’ina cumpensaziun en chapital (art. 37*a*);
-- 4*b*.[^148] las mesiras en cas che l’obligaziun da mantegniment vegn negligida (art. 40);
-- 4.[^149] l’adattaziun da las prestaziuns reglamentaras al svilup dals pretschs (art. 36 al. 2–4);
+- 3*a*.<sup>[^147]</sup> l’adattaziun da la renta d’invaliditad suenter la cumpensaziun dal provediment professiunal (art. 24 al. 5);
+- 3*b*.<sup>[^148]</sup> la cuntinuaziun provisorica da l’assicuranza ed il mantegniment dal dretg da prestaziuns en cas che la renta da l’assicuranza d’invaliditad vegn reducida u abolida (art. 26*a*);
+- 4*a*.<sup>[^149]</sup> il consentiment en cas d’ina cumpensaziun en chapital (art. 37*a*);
+- 4*b*.[^150] las mesiras en cas che l’obligaziun da mantegniment vegn negligida (art. 40);
+- 4.[^151] l’adattaziun da las prestaziuns reglamentaras al svilup dals pretschs (art. 36 al. 2–4);
 - 5. la surannaziun da dretgs e la conservaziun da documents da provediment (art. 41);
-- 5*a*.[^150] l’utilisaziun, l’elavuraziun e la communicaziun dal numer da la AVS (art. 48 al. 4, art. 85*a* lit. f ed art. 86*a* al. 2 lit. b<sup>bis</sup>);
+- 5*a*.[^152] l’utilisaziun, l’elavuraziun e la communicaziun dal numer da la AVS (art. 48 al. 4, art. 85*a* lit. f ed art. 86*a* al. 2 lit. b<sup>bis</sup>);
 - 6. la responsabladad (art. 52);
-- 7.[^151] l’admissiun e las incumbensas dals organs da controlla (art. 52a–52e);
-- 8.[^152] l’integritad e la loialitad da las persunas responsablas, ils acts giuridics cun persunas da confidenza ed ils conflicts d’interess (art. 51b, 51c e 53a);
+- 7.[^153] l’admissiun e las incumbensas dals organs da controlla (art. 52a–52e);
+- 8.[^154] l’integritad e la loialitad da las persunas responsablas, ils acts giuridics cun persunas da confidenza ed ils conflicts d’interess (art. 51b, 51c e 53a);
 - 9. la liquidaziun parziala u totala (art. 53*b*–53*d*);
-- 10.[^153] l’annullaziun da contracts (art. 53*e*–53*f*);
-- 11.[^154] il fond da garanzia (art. 56 al. 1 lit. c ed i ed al. 2–5, 56*a*, 57 e 59);
-- 12.[^155] la surveglianza e la surveglianza suprema (art. 61–62*a* e 64–64*c*);
-- [tab] 13.[^156] ...
-- 14.[^157] la segirezza finanziala (art. 65 al. 1, 3 e 4, art. 66 al. 4, art. 67 ed art. 72*a*–72*g*);
+- 10.[^155] l’annullaziun da contracts (art. 53*e*–53*f*);
+- 11.[^156] il fond da garanzia (art. 56 al. 1 lit. c ed i ed al. 2–5, 56*a*, 57 e 59);
+- 12.[^157] la surveglianza e la surveglianza suprema (art. 61–62*a* e 64–64*c*);
+- [tab] 13.[^158] ...
+- 14.[^159] la segirezza finanziala (art. 65 al. 1, 3 e 4, art. 66 al. 4, art. 67 ed art. 72*a*–72*g*);
 - 15. la transparenza (art. 65*a*);
-- 16.[^158] las retenziuns e las reservas da fluctuaziun da la valur (art. 65*b*);
+- 16.[^160] las retenziuns e las reservas da fluctuaziun da la valur (art. 65*b*);
 - 17. ils contracts d’assicuranza tranter las instituziuns da provediment e las instituziuns d’assicuranza (art. 68 al. 3 e 4);
-- 18.[^159] l’administraziun da la facultad (art. 71) e l’obligaziun da votar sco acziunaria (art. 71*a* e 71*b*);
+- 18.[^161] l’administraziun da la facultad (art. 71) e l’obligaziun da votar sco acziunaria (art. 71*a* e 71*b*);
 - 19. la giurisdicziun (art 73 e 74);
 - 20. las disposiziuns penalas (art. 75–79);
 - 21. il sa cumprar en (art. 79*b*);
 - 22. il salari assicurabel e las entradas assicurablas (art. 79*c*);
-- 23. l’infurmaziun da las persunas assicuradas (art. 86*b*).[^160]
+- 23. l’infurmaziun da las persunas assicuradas (art. 86*b*).[^162]
 
 <sup>7</sup>
 
-Per fundaziuns per il provediment dal persunal, ch’èn activas sin il champ dal provediment per vegls, survivents ed invaliditad, ma che n’èn betg suttamessas a la LFLP, sco ils uschenumnads fonds da provediment da patruns cun prestaziuns a discreziun u las fundaziuns da finanziaziun, valan mo las suandantas disposiziuns da la LPP:
+Per fundaziuns da provediment per il persunal, ch’èn activas sin il champ dal provediment per vegls, survivents ed invaliditad, ma che n’èn betg suttamessas a la LFLP, sco ils uschenumnads fonds da provediment da patruns cun prestaziuns a discreziun u las fundaziuns da finanziaziun, valan mo las suandantas disposiziuns da la LPP:
 
 - 1. l’attribuziun da las persunas a la AVS (art. 5 al. 1);
 - 2. l’utilisaziun, l’elavuraziun e la communicaziun dal numer da la AVS (art. 48 al. 4, art. 85*a* lit. f ed art. 86*a* al. 2 lit. b<sup>bis</sup>);
@@ -1282,17 +1278,21 @@ Per fundaziuns per il provediment dal persunal, ch’èn activas sin il champ da
 - 7. la surveglianza e la surveglianza suprema (art. 61–62*a* e 64–64*b*);
 - 8. la giurisdicziun (art 73 e 74);
 - 9. las disposiziuns penalas (art. 75–79);
-- 10. il tractament fiscal (art. 80, 81 al. 1 ed 83).[^161]
+- 10. il tractament fiscal (art. 80, 81 al. 1 ed 83).[^163]
 
 <sup>8</sup>
 
-Per las fundaziuns per il provediment dal persunal tenor l’alinea 7 valan plinavant las suandantas disposiziuns:
+Per las fundaziuns da provediment per il persunal tenor l’alinea 7 valan plinavant las suandantas disposiziuns:
 
 - 1. ellas administreschan lur facultad en ina moda che garantescha per segirezza, per in retgav suffizient sin las investiziuns e per ils meds liquids necessaris per ademplir lur incumbensas;
 - 2. davart la liquidaziun parziala da fonds da provediment da patruns cun prestaziuns a discreziun dispona l’autoritad da surveglianza sin dumonda dal cussegl da fundaziun;
-- 3. ellas tegnan quint, tenor il senn, dals princips dal tractament egual e da l’adequatezza.[^162]
+- 3. ellas tegnan quint, tenor il senn, dals princips dal tractament egual e da l’adequatezza;
+- 4.[^164]
+  ellas pon:
+  - – contribuir a la finanziaziun d’autras instituziuns da provediment per il persunal,
+  - – pajar prestaziuns en situaziuns d’urgenza, da malsogna, d’accident, d’invaliditad u da dischoccupaziun, per mesiras da scolaziun e da furmaziun supplementara, per la cumpatibilitad da la professiun cun la famiglia sco er per la promoziun da la sanadad e per la prevenziun; en quests cas èn applitgabels er ils artitgels 80, 81 alinea 1 ed 83 LPP.[^165]
 
-## Segund titel<sup>bis</sup>:[^163][^164] Las facultads collectadas
+## Segund titel<sup>bis</sup>:[^166] Las facultads collectadas
 
 ### A. Administraziun mancanta
 
@@ -1316,7 +1316,7 @@ Per las fundaziuns per il provediment dal persunal tenor l’alinea 7 valan plin
 
 ## Emprima partiziun: Il dretg matrimonial
 
-### Terz titel:[^165] La maridaglia
+### Terz titel:[^167] La maridaglia
 
 #### Emprim chapitel: Il spusalizi
 
@@ -1326,7 +1326,7 @@ Per las fundaziuns per il provediment dal persunal tenor l’alinea 7 valan plin
 
 <sup>1</sup> Il spusalizi vegn fundà cun l’empermischun da lètg.
 
-<sup>2</sup> Persunas minorennas na pon betg s’obligar cun l’empermischun da lètg senza che lur represchentanza legala dettia il consentiment.[^166]
+<sup>2</sup> …[^168]
 
 <sup>3</sup> Il spusalizi na dat betg il dretg da purtar plant vers in spus che na vul betg maridar.
 
@@ -1342,7 +1342,7 @@ Per las fundaziuns per il provediment dal persunal tenor l’alinea 7 valan plin
 
 ##### II. Contribuziuns
 
-###### Art. 92[^167]
+###### Art. 92[^169]
 
 Sch’ina da las spusas u in dals spus ha fatg spesas en buna fai en vista a la maridaglia, po ella u el – en cas ch’il spusalizi vegn schlià – pretender da l’autra spusa u da l’auter spus ina indemnisaziun adequata, sche quai na para betg dad esser malgist en vista a tut las circumstanzas.
 
@@ -1356,23 +1356,23 @@ Las pretensiuns che resultan dal spusalizi suranneschan 1 onn suenter la schliaz
 
 ##### A. Abilitad da maridar
 
-###### Art. 94[^168]
+###### Art. 94[^170]
 
 Pudair maridar pon duas persunas che han cumplenì il 18avel onn da vegliadetgna e ch’èn ablas da giuditgar.
 
 ##### B. Impediments per la lètg
 
-##### I. Parentella<sup>[^169]</sup>
+##### I. Parentella<sup>[^171]</sup>
 
 ###### Art. 95
 
-<sup>1</sup> La maridaglia tranter parents en lingia directa sco er tranter fragliuns u mezs fragliuns è scumandada, e quai independentamain dal fatg sch’els èn parents in cun l’auter tras derivanza u tras adopziun.[^170]
+<sup>1</sup> La maridaglia tranter parents en lingia directa sco er tranter fragliuns u mezs fragliuns è scumandada, e quai independentamain dal fatg sch’els èn parents in cun l’auter tras derivanza u tras adopziun.[^172]
 
 <sup>2</sup> L’adopziun n’annullescha betg l’impediment per la lètg da la parentella tranter l’uffant adoptà e sia descendenza d’ina vart e tranter sia famiglia natirala da l’autra vart.
 
 ##### II. Lètg precedenta u partenadi registrà precedent
 
-###### Art. 96[^171]
+###### Art. 96[^173]
 
 Tgi che vul maridar sto cumprovar che la lètg precedenta u il partenadi registrà precedent ch’è vegnì constituì cun ina terza persuna saja vegnì declerà sco nunvalaivel u saja vegnì schlià.
 
@@ -1390,7 +1390,7 @@ Tgi che vul maridar sto cumprovar che la lètg precedenta u il partenadi registr
 
 ##### A<sup>bis</sup>. Guntgida dal dretg da persunas estras
 
-###### Art. 97a[^172]
+###### Art. 97a[^174]
 
 <sup>1</sup> Il funcziunari dal stadi civil n’entra betg en la dumonda, sch’ina da las spusas u in dals spus na vul evidentamain betg fundar ina communitad da vita, mabain vul guntgir las disposiziuns davart l’admissiun e davart la dimora da persunas estras.
 
@@ -1402,13 +1402,13 @@ Tgi che vul maridar sto cumprovar che la lètg precedenta u il partenadi registr
 
 ###### Art. 98
 
-<sup>1</sup> Las spusas ed ils spus fan la dumonda per manar tras la procedura da preparaziun tar l’uffizi dal stadi civil dal lieu da domicil d’ina da las spusas u d’in dals spus.[^173]
+<sup>1</sup> Las spusas ed ils spus fan la dumonda per manar tras la procedura da preparaziun tar l’uffizi dal stadi civil dal lieu da domicil d’ina da las spusas u d’in dals spus.[^175]
 
 <sup>2</sup> Els ston cumparair persunalmain. Sch’els cumprovan che quai na po evidentamain betg vegnir pretendì dad els, vegni permess da realisar la procedura da preparaziun en scrit.
 
 <sup>3</sup> Els ston cumprovar lur persunalias cun documents e ston declerar persunalmain tar l’uffizi dal stadi civil ch’els adempleschian las premissas per la lètg; els preschentan ils consentiments necessaris.
 
-<sup>4</sup> Spus che n’èn betg burgais svizzers ston cumprovar durant la procedura da preparaziun che lur dimora en Svizra saja legala.[^174]
+<sup>4</sup> Spus che n’èn betg burgais svizzers ston cumprovar durant la procedura da preparaziun che lur dimora en Svizra saja legala.[^176]
 
 ##### II. Realisaziun e terminaziun da la procedura da preparaziun
 
@@ -1420,17 +1420,17 @@ L’uffizi dal stadi civil examinescha, sche:
 
 - 1. la dumonda è vegnida inoltrada tenor l’urden;
 - 2. l’identitad dals spus constat;
-- 3.[^175] las premissas per la lètg èn ademplidas, en spezial sch’i n’existan naginas circumstanzas, tenor las qualas la dumonda na correspunda evidentamain betg a la libra voluntad dals spus.
+- 3.[^177] las premissas per la lètg èn ademplidas, en spezial sch’i n’existan naginas circumstanzas, tenor las qualas la dumonda na correspunda evidentamain betg a la libra voluntad dals spus.
 
-<sup>2</sup> Sche questas pretensiuns èn ademplidas, communitgescha el als spus la terminaziun da la procedura da preparaziun sco er il termin legal per la maridaglia.[^176]
+<sup>2</sup> Sche questas pretensiuns èn ademplidas, communitgescha el als spus la terminaziun da la procedura da preparaziun sco er il termin legal per la maridaglia.[^178]
 
 <sup>3</sup> En enclegientscha cun ils spus fixescha el il termin da la maridaglia en il rom da las prescripziuns chantunalas u emetta sin dumonda in’autorisaziun per maridar en in auter circul dal stadi civil.
 
-<sup>4</sup> L’uffizi dal stadi civil communitgescha a l’autoritad cumpetenta l’identitad da spus che n’han betg cumprovà che lur dimora en Svizra saja legala.[^177]
+<sup>4</sup> L’uffizi dal stadi civil communitgescha a l’autoritad cumpetenta l’identitad da spus che n’han betg cumprovà che lur dimora en Svizra saja legala.[^179]
 
 ##### III. Termins
 
-###### Art. 100[^178]
+###### Art. 100[^180]
 
 La maridaglia po avair lieu entaifer 3 mais suenter che la terminaziun da la procedura da preparaziun è vegnida communitgada.
 
@@ -1450,9 +1450,9 @@ La maridaglia po avair lieu entaifer 3 mais suenter che la terminaziun da la pro
 
 ###### Art. 102
 
-<sup>1</sup> La maridaglia vegn celebrada publicamain ed en preschientscha da duas perditgas maiorennas ed ablas da giuditgar.[^179]
+<sup>1</sup> La maridaglia vegn celebrada publicamain ed en preschientscha da duas perditgas maiorennas ed ablas da giuditgar.[^181]
 
-<sup>2</sup> Il funcziunari dal stadi civil dumonda separadamain las spusas ed ils spus, sch’ellas ed els veglian s’unir tras il liom da la lètg.[^180]
+<sup>2</sup> Il funcziunari dal stadi civil dumonda separadamain las spusas ed ils spus, sch’ellas ed els veglian s’unir tras il liom da la lètg.[^182]
 
 <sup>3</sup> Sch’ils spus dattan ina resposta affirmativa, declera il funcziunari dal stadi civil che la lètg saja concludida en virtid dal consentiment vicendaivel.
 
@@ -1470,32 +1470,45 @@ Il Cussegl federal ed – en il rom da lur cumpetenzas – ils chantuns decretes
 
 La lètg ch’è vegnida concludida davant il funcziunari dal stadi civil po mo vegnir declerada sco nunvalaivla per in dals motivs ch’èn numnads en quest chapitel.
 
-##### B. Nunvalaivladad illimitada
+##### B. Motivs da nunvalaivladad absoluts
 
-##### I. Motivs
+##### I. Motivs generals[^183]
 
 ###### Art. 105
 
-In motiv da nunvalaivladad è avant maun, sche:
+La lètg vegn declerada sco nunvalaivla, sche:[^184]
 
-- 1.[^181] in dals consorts è gia maridà u viva en in partenadi registrà cun ina terza persuna il mument da la celebraziun da la maridaglia e la lètg precedenta u il partenadi registrà precedent n’è betg vegnì schlià;
+- 1.[^185] in dals consorts è gia maridà u viva en in partenadi registrà cun ina terza persuna il mument da la celebraziun da la maridaglia e la lètg precedenta u il partenadi registrà precedent n’è betg vegnì schlià;
 - 2. in dals consorts n’è betg abel da giuditgar il mument da la celebraziun da la maridaglia ed el n’ha dapi lura betg pli recuperà l’abilitad da giuditgar;
-- 3.[^182] la maridaglia è scumandada pervia da parentella tranter consorts;
-- 4.[^183] in dals consorts na vul betg fundar ina communitad da vita, mabain vul guntgir las disposiziuns davart l’admissiun e davart la dimora da persunas estras.
-- 5.[^184] in dals consorts n’ha betg concludì la lètg da libra voluntad;
-- 6.[^185] in dals consorts è minoren, nun che la cuntinuaziun da la lètg correspundia als interess predominants da quest consort.
+- 3.[^186] la maridaglia è scumandada pervia da parentella tranter consorts;
+- 4.[^187] in dals consorts na vul betg fundar ina communitad da vita, mabain vul guntgir las disposiziuns davart l’admissiun e davart la dimora da persunas estras.
+- 5.[^188] in dals consorts n’ha betg concludì la lètg da libra voluntad;
+- 6.[^189] …
 
-##### II. Plant
+##### II. Lètg cun persunas minorennas
+
+###### Art. 105a[^190]
+
+<sup>1</sup> La dretgira declera la lètg sco nunvalaivla, sch’in dals consorts era minoren il mument da la celebraziun da la maridaglia e sch’el n’ha betg anc cumplenì il 25avel onn da vegliadetgna il mument da l’inoltraziun dal plant da nunvalaivladad.
+
+<sup>2</sup>
+
+La lètg resta dentant valaivla, sch’il consort respectiv:
+
+- 1. è anc minoren e la dretgira vegn excepziunalmain a la conclusiun, che la cuntinuaziun da la lètg correspundia a ses interess predominants ed a sia libra voluntad; u
+- 2. è daventà maioren e la dretgira vegn a la conclusiun, ch’el decleria da libra voluntad da vulair mantegnair la lètg.
+
+##### III. Plant[^191]
 
 ###### Art. 106
 
-<sup>1</sup> Il plant sto vegnir purtà d’uffizi da l’autoritad chantunala cumpetenta al lieu da domicil dals consorts; ultra da quai po mintgin purtar plant che ha in interess londervi. Uschenavant che quai è cumpatibel cun lur incumbensas, annunzian las autoritads federalas e chantunalas a l’autoritad ch’è cumpetenta per il plant, sch’ellas han motivs da supponer ch’igl existia in motiv da nunvalaivladad.[^186]
+<sup>1</sup> Il plant da nunvalaivladad sto vegnir inoltrà d’uffizi da l’autoritad chantunala cumpetenta al lieu da domicil dals consorts; ultra da quai po mintga persuna che ha in interess respectiv, inoltrar in plant da nunvalaivladad.[^192] Uschenavant che quai è cumpatibel cun lur incumbensas, annunzian las autoritads federalas e chantunalas a l’autoritad ch’è cumpetenta per il plant, sch’ellas han motivs da supponer ch’igl existia in motiv da nunvalaivladad.[^193]
 
-<sup>2</sup> Suenter la schliaziun da la lètg na vegn sia nunvalaivladad betg pli persequitada d’uffizi; dentant po mintgin che ha in interess londervi pretender la decleraziun da nunvalaivladad.
+<sup>2</sup> Suenter la schliaziun da la lètg na vegn sia nunvalaivladad betg pli persequitada d’uffizi; dentant po mintga persuna che ha in interess respectiv, pretender la decleraziun da nunvalaivladad.[^194]
 
-<sup>3</sup> Quest plant po vegnir inoltrà da tut temp.
+<sup>3</sup> Il plant po vegnir inoltrà da tut temp. Sch’in consort era minoren il mument da la celebraziun da la maridaglia, po in plant da nunvalaivladad dentant vegnir inoltrà mo, sch’il consort respectiv n’ha betg anc cumplenì il 25avel onn da vegliadetgna.[^195]
 
-##### C. Nunvalaivladad limitada
+##### C. Motivs da nunvalaivladad relativs[^196]
 
 ##### I. Motivs
 
@@ -1506,13 +1519,13 @@ In consort po pretender che la lètg vegnia declerada sco nunvalaivla, sch’el:
 - 1. n’è betg stà abel da giuditgar il mument da la celebraziun da la maridaglia per in motiv temporar;
 - 2. ha consentì per sbagl a la maridaglia, saja quai ch’el n’ha insumma betg vulì la lètg sco tala u ch’el n’ha betg vulì la maridaglia cun la persuna respectiva;
 - 3. ha concludì la lètg, perquai ch’el è vegnì engianà intenziunadamain davart qualitads persunalas essenzialas da l’autra persuna;
-- [tab] 4.[^187] ...
+- [tab] 4.[^197] ...
 
 ##### II. Plant
 
 ###### Art. 108
 
-<sup>1</sup> Il plant da nunvalaivladad sto vegnir inoltrà entaifer 6 mais dapi ch’il motiv da nunvalaivladad è vegnì enconuschent u dapi che l’influenza da la smanatscha è crudada davent, en mintga cas dentant avant la scadenza da 5 onns dapi la celebraziun da la maridaglia.
+<sup>1</sup> Il plant da nunvalaivladad sto vegnir inoltrà entaifer 6 mais dapi ch’il motiv da nunvalaivladad è vegnì enconuschent, en mintga cas dentant avant la scadenza da 5 onns dapi la celebraziun da la maridaglia.[^198]
 
 <sup>2</sup> Il dretg da purtar plant na vegn betg transferì als ertavels; in ertavel po dentant cuntinuar cun il plant ch’è gia vegnì inoltrà.
 
@@ -1524,11 +1537,11 @@ In consort po pretender che la lètg vegnia declerada sco nunvalaivla, sch’el:
 
 <sup>2</sup> Per las consequenzas da la decleraziun da nunvalaivladad giudiziala per ils consorts e per ils uffants valan tenor il senn las disposiziuns davart il divorzi.
 
-<sup>3</sup> La presumziun da paternitad dal consort scada, sche la lètg è vegnida declerada sco nunvalaivla, perquai ch’ella era vegnida serrada per guntgir las disposiziuns davart l’admissiun e davart la dimora da persunas estras.[^188]
+<sup>3</sup> La presumziun da paternitad dal consort scada, sche la lètg è vegnida declerada sco nunvalaivla, perquai ch’ella era vegnida serrada per guntgir las disposiziuns davart l’admissiun e davart la dimora da persunas estras.[^199]
 
-###### Art. 110[^189]
+###### Art. 110[^200]
 
-### Quart titel:[^190] Il divorzi e la separaziun da la lètg
+### Quart titel:[^201] Il divorzi e la separaziun da la lètg
 
 #### Emprim chapitel: Las premissas per il divorzi
 
@@ -1536,7 +1549,7 @@ In consort po pretender che la lètg vegnia declerada sco nunvalaivla, sch’el:
 
 ##### I. Cunvegna cumpletta
 
-###### Art. 111[^191]
+###### Art. 111[^202]
 
 <sup>1</sup> Sch’ils consorts dumondan cuminaivlamain il divorzi e sch’els inoltreschan ina cunvegna cumpletta davart las consequenzas dal divorzi, inclusiv ils mussaments necessaris e lur propostas cuminaivlas concernent ils uffants, als taidla la dretgira separadamain ed ensemen. L’audiziun po cumpigliar pliras sesidas.
 
@@ -1550,25 +1563,25 @@ In consort po pretender che la lètg vegnia declerada sco nunvalaivla, sch’el:
 
 <sup>2</sup> La dretgira als taidla – sco tar la cunvegna cumpletta – davart la dumonda da divorzi, davart las consequenzas dal divorzi, tar las qualas els èn perina, sco er davart la decleraziun da laschar giuditgar la dretgira las ulteriuras consequenzas.
 
-<sup>3</sup> ...[^192]
+<sup>3</sup> ...[^203]
 
-###### Art. 113[^193]
+###### Art. 113[^204]
 
 ##### B. Divorzi sin basa d’in plant d’in consort
 
 ##### I. Suenter avair vivì separadamain
 
-###### Art. 114[^194]
+###### Art. 114[^205]
 
 In consort po dumandar il divorzi, sch’ils consorts han vivì – al cumenzament da la litispendenza dal plant u tar la midada al divorzi sin basa d’in plant – dapi almain 2 onns separadamain.
 
 ##### II. Insupportabladad
 
-###### Art. 115[^195]
+###### Art. 115[^206]
 
 Avant la scadenza dal termin da 2 onns po in consort dumandar il divorzi, sche la cuntinuaziun da la lètg è insupportabla per el per motivs gravants che na pon betg vegnir attribuids ad el.
 
-###### Art. 116[^196]
+###### Art. 116[^207]
 
 #### Segund chapitel: La separaziun da la lètg
 
@@ -1578,7 +1591,7 @@ Avant la scadenza dal termin da 2 onns po in consort dumandar il divorzi, sche l
 
 <sup>1</sup> Ils consorts pon dumandar la separaziun sut las medemas premissas sco il divorzi.
 
-<sup>2</sup> ...[^197]
+<sup>2</sup> ...[^208]
 
 <sup>3</sup> Il dretg da dumandar il divorzi na vegn betg tangà tras la sentenzia da separaziun.
 
@@ -1594,7 +1607,7 @@ Avant la scadenza dal termin da 2 onns po in consort dumandar il divorzi, sche l
 
 ##### A. Num
 
-###### Art. 119[^198]
+###### Art. 119[^209]
 
 Il consort che ha midà ses num a chaschun da la maridaglia salva quest num suenter il divorzi; el po dentant declerar da tut temp al funcziunari dal stadi civil ch’el veglia puspè purtar ses num da nubil.
 
@@ -1604,14 +1617,14 @@ Il consort che ha midà ses num a chaschun da la maridaglia salva quest num suen
 
 <sup>1</sup> Per la liquidaziun dals bains matrimonials valan las disposiziuns davart il dretg dals bains matrimonials.
 
-<sup>2</sup> Consorts divorziads n’han nagin dretg d’ierta legal in visavi l’auter.[^199]
+<sup>2</sup> Consorts divorziads n’han nagin dretg d’ierta legal in visavi l’auter.[^210]
 
 <sup>3</sup>
 
 Cun resalva d’ina ordinaziun divergenta na pon consorts far valair nagins dretgs or da disposiziuns per causa da mort:
 
 - 1. suenter il divorzi;
-- 2. suenter la mort d’in consort durant ina procedura da divorzi che effectuescha, ch’il consort survivent perda il dretg sin la part obligatorica.[^200]
+- 2. suenter la mort d’in consort durant ina procedura da divorzi che effectuescha, ch’il consort survivent perda il dretg sin la part obligatorica.[^211]
 
 ##### C. Abitaziun da la famiglia
 
@@ -1627,27 +1640,25 @@ Cun resalva d’ina ordinaziun divergenta na pon consorts far valair nagins dret
 
 ##### I. Princip
 
-###### Art. 122<sup>[^201]</sup>
+###### Art. 122<sup>[^212]</sup>
 
 Las pretensiuns dal provediment professiunal ch’èn vegnidas acquistadas durant la lètg fin al mument da l’introducziun da la procedura da divorzi, vegnan cumpensadas tar il divorzi.
 
 ##### II. Cumpensaziun en cas da prestaziuns d’extrada
 
-###### Art. 123<sup>[^202]</sup>
+###### Art. 123<sup>[^213]</sup>
 
 <sup>1</sup> Las prestaziuns d’extrada acquistadas, inclusiv ils dabuns da libra circulaziun e las retratgas anticipadas per proprietad d’abitar, vegnan partidas mez a mez.
 
 <sup>2</sup> L’alinea 1 n’è betg applitgabel per pajaments unics da bains propris tenor lescha.
 
-<sup>3</sup> Las prestaziuns d’extrada ch’èn da parter vegnan calculadas tenor ils artitgels 15–17 e 22*a* u 22*b* da la Lescha dals 17 da december 1993<sup>[^203]</sup> davart la libra circulaziun.
+<sup>3</sup> Las prestaziuns d’extrada ch’èn da parter vegnan calculadas tenor ils artitgels 15–17 e 22*a* u 22*b* da la Lescha dals 17 da december 1993<sup>[^214]</sup> davart la libra circulaziun.
 
-**<br>**
+##### III. Cumpensaziun en cas da rentas d’invaliditad avant la vegliadetgna da referenza reglamentara[^215]
 
-##### III. Cumpensaziun en cas da rentas d’invaliditad avant la vegliadetgna da referenza reglamentara[^204]
+###### Art. 124<sup>[^216]</sup>
 
-###### Art. 124<sup>[^205]</sup>
-
-<sup>1</sup> Sch’in consort retira il mument da l’introducziun da la procedura da divorzi ina renta d’invaliditad avant la vegliadetgna da referenza reglamentara, vala sco prestaziun d’extrada la summa ch’el survegniss tenor l’artitgel 2 alinea 1<sup>ter</sup> da la Lescha dals 17 da december 1993[^206] davart la libra circulaziun suenter l’aboliziun da la renta d’invaliditad.
+<sup>1</sup> Sch’in consort retira il mument da l’introducziun da la procedura da divorzi ina renta d’invaliditad avant la vegliadetgna da referenza reglamentara, vala sco prestaziun d’extrada la summa ch’el survegniss tenor l’artitgel 2 alinea 1<sup>ter</sup> da la Lescha dals 17 da december 1993[^217] davart la libra circulaziun suenter l’aboliziun da la renta d’invaliditad.
 
 <sup>2</sup> Las disposiziuns davart la cumpensaziun en cas da prestaziuns d’extrada valan tenor il senn.
 
@@ -1655,7 +1666,7 @@ Las pretensiuns dal provediment professiunal ch’èn vegnidas acquistadas duran
 
 ##### IV. Cumpensaziun en cas da rentas d’invaliditad suenter la vegliadetgna da referenza reglamentara ed en cas da rentas da vegliadetgna
 
-###### Art. 124a<sup>[^207]</sup>
+###### Art. 124a<sup>[^218]</sup>
 
 <sup>1</sup> Sch’in consort retira il mument da l’introducziun da la procedura da divorzi ina renta d’invaliditad suenter la vegliadetgna da referenza reglamentara u ina renta da vegliadetgna, decida la dretgira tenor appreziar davart la partiziun da la renta. En quest connex resguarda ella en spezial la durada da la lètg ed ils basegns da provediment da tuts dus consorts.
 
@@ -1670,7 +1681,7 @@ Il Cussegl federal regla:
 
 ##### V. Excepziuns
 
-###### Art. 124b<sup>[^208]</sup>
+###### Art. 124b<sup>[^219]</sup>
 
 <sup>1</sup> En ina cunvegna davart las consequenzas dal divorzi pon ils consorts divergiar da la partiziun mez a mez u desister da la cumpensaziun dal provediment professiunal, sch’in provediment adequat da vegliadetgna e d’invaliditad resta garantì.
 
@@ -1685,7 +1696,7 @@ La dretgira conceda al consort creditur main che la mesadad da la prestaziun d�
 
 ##### VI. Scuntrada da pretensiuns reciprocas
 
-###### Art. 124c<sup>[^209]</sup>
+###### Art. 124c<sup>[^220]</sup>
 
 <sup>1</sup> Pretensiuns reciprocas dals consorts sin prestaziuns d’extrada u sin parts da rentas vegnan scuntradas. Las pretensiuns sin rentas vegnan scuntradas avant che la part da la renta concedida al consort creditur vegn convertida en ina renta per vita duranta.
 
@@ -1693,13 +1704,13 @@ La dretgira conceda al consort creditur main che la mesadad da la prestaziun d�
 
 ##### VII. Insupportabladad
 
-###### Art. 124d<sup>[^210]</sup>
+###### Art. 124d<sup>[^221]</sup>
 
 Sch’ina consideraziun dals basegns da provediment da tuts dus consorts mussa ch’ina cumpensaziun or dals meds dal provediment professiunal n’è betg supportabla, debitescha il consort debitur al consort creditur ina cumpensaziun en chapital.
 
 ##### VIII. Nunpussaivladad
 
-###### Art. 124e<sup>[^211]</sup>
+###### Art. 124e<sup>[^222]</sup>
 
 <sup>1</sup> Sch’ina cumpensaziun or dals meds dal provediment professiunal n’è betg pussaivla, debitescha il consort debitur al consort creditur ina indemnisaziun adequata en furma d’ina cumpensaziun en chapital u d’ina renta.
 
@@ -1780,7 +1791,7 @@ La dretgira po ordinar che la contribuziun da mantegniment s’augmentia u sa re
 
 ##### 1. Agid d’incasso
 
-###### Art. 131<sup>[^212]</sup>
+###### Art. 131<sup>[^223]</sup>
 
 <sup>1</sup> Sch’il debitur n’ademplescha betg l’obligaziun da mantegniment, gida in post spezialisà designà dal dretg chantunal adequatamain e per regla gratuitamain il debitur, che dumonda quai, tar l’execuziun da la contribuziun da mantegniment.
 
@@ -1788,13 +1799,13 @@ La dretgira po ordinar che la contribuziun da mantegniment s’augmentia u sa re
 
 ##### 2. Pajaments anticipads
 
-###### Art. 131a<sup>[^213]</sup>
+###### Art. 131a<sup>[^224]</sup>
 
 <sup>1</sup> Al dretg public resti resalvà da reglar il pajament d’anticipaziuns, sch’il debitur n’ademplescha betg sia obligaziun da mantegniment.
 
 <sup>2</sup> Sche la cuminanza publica procura per il mantegniment da la persuna sustegnida, van las contribuziuns da mantegniment cun tut ils dretgs a la cuminanza publica.
 
-##### 3. Avis als debiturs e garanzia<sup>[^214]</sup>
+##### 3. Avis als debiturs e garanzia<sup>[^225]</sup>
 
 ###### Art. 132
 
@@ -1806,7 +1817,7 @@ La dretgira po ordinar che la contribuziun da mantegniment s’augmentia u sa re
 
 ##### I. Dretgs ed obligaziuns dals geniturs
 
-###### Art. 133[^215]
+###### Art. 133[^226]
 
 <sup>1</sup>
 
@@ -1827,19 +1838,19 @@ La dretgira regla ils dretgs e las obligaziuns dals geniturs tenor las disposizi
 
 <sup>1</sup> Sin giavisch d’in genitur, da l’uffant u da l’autoritad per la protecziun d’uffants sto la repartiziun da la tgira genituriala vegnir reglada da nov, sche midadas essenzialas da las relaziuns pretendan quai per il bainstar da l’uffant.
 
-<sup>2</sup> Las premissas per midar ils ulteriurs dretgs e las ulteriuras obligaziuns dals geniturs sa drizzan tenor las disposiziuns davart ils effects da la relaziun da figlialanza.[^216]
+<sup>2</sup> Las premissas per midar ils ulteriurs dretgs e las ulteriuras obligaziuns dals geniturs sa drizzan tenor las disposiziuns davart ils effects da la relaziun da figlialanza.[^227]
 
-<sup>3</sup> Sch’ils geniturs èn d’accord, è l’autoritad per la protecziun d’uffants cumpetenta per reglar da nov la tgira genituriala e la surveglianza da l’uffant sco er per approvar in contract da mantegniment. En ils ulteriurs cas decida la dretgira ch’è cumpetenta per midar la sentenzia da divorzi.[^217]
+<sup>3</sup> Sch’ils geniturs èn d’accord, è l’autoritad per la protecziun d’uffants cumpetenta per reglar da nov la tgira genituriala e la surveglianza da l’uffant sco er per approvar in contract da mantegniment. En ils ulteriurs cas decida la dretgira ch’è cumpetenta per midar la sentenzia da divorzi.[^228]
 
-<sup>4</sup> Sche la dretgira ha da decider davart la midada da la tgira genituriala, da la surveglianza da l’uffant u da la contribuziun da mantegniment per l’uffant minoren, regla ella sche necessari er da nov las relaziuns persunalas u la participaziun da mintga genitur a la tgira da l’uffant; en ils auters cas decida l’autoritad per la protecziun d’uffants davart la midada da las relaziuns persunalas u davart la participaziun da mintga genitur a la tgira da l’uffant.[^218]
+<sup>4</sup> Sche la dretgira ha da decider davart la midada da la tgira genituriala, da la surveglianza da l’uffant u da la contribuziun da mantegniment per l’uffant minoren, regla ella sche necessari er da nov las relaziuns persunalas u la participaziun da mintga genitur a la tgira da l’uffant; en ils auters cas decida l’autoritad per la protecziun d’uffants davart la midada da las relaziuns persunalas u davart la participaziun da mintga genitur a la tgira da l’uffant.[^229]
 
-###### Art. 135–149[^219]
+###### Art. 135–149[^230]
 
 ###### Art. 150–158
 
 Abolì
 
-### Tschintgavel titel:[^220] Ils effects generals da la lètg
+### Tschintgavel titel:[^231] Ils effects generals da la lètg
 
 #### A. Cuminanza conjugala; dretgs ed obligaziuns dals consorts
 
@@ -1853,17 +1864,17 @@ Abolì
 
 #### B. Num
 
-###### Art. 160[^221]
+###### Art. 160[^232]
 
 <sup>1</sup> Mintga consort salva ses num.
 
-<sup>2</sup> Las spusas ed ils spus pon dentant declerar al funcziunari dal stadi civil ch’ellas u els veglian purtar in da lur nums da nubil sco num da famiglia cuminaivel.[^222]
+<sup>2</sup> Las spusas ed ils spus pon dentant declerar al funcziunari dal stadi civil ch’ellas u els veglian purtar in da lur nums da nubil sco num da famiglia cuminaivel.[^233]
 
-<sup>3</sup> Sche las spusas ed ils spus salvan lur num, fixeschan ellas u els, tgenin da lur nums da nubil ch’ils uffants duain purtar. En cas motivads po il funcziunari dal stadi civil liberar las spusas ed ils spus da questa obligaziun.[^223]
+<sup>3</sup> Sche las spusas ed ils spus salvan lur num, fixeschan ellas u els, tgenin da lur nums da nubil ch’ils uffants duain purtar. En cas motivads po il funcziunari dal stadi civil liberar las spusas ed ils spus da questa obligaziun.[^234]
 
 #### C. Dretg da burgais
 
-###### Art. 161[^224]
+###### Art. 161[^235]
 
 Mintga consort salva ses dretg da burgais chantunal e communal.
 
@@ -1968,7 +1979,7 @@ Ils chantuns procuran ch’ils consorts possian sa drizzar cuminaivlamain u indi
 
 <sup>2</sup> La dretgira admonescha ils consorts d’ademplir lur obligaziuns ed emprova d’als reconciliar; cun lur consentiment po ella consultar experts u recumandar als consorts da sa drizzar ad in post da cussegliaziun per dumondas da lètg e da famiglia.
 
-<sup>3</sup> Sin giavisch d’in consort prenda la dretgira las mesiras ch’èn previsas da la lescha, sche quai è necessari. La disposiziun davart la protecziun da la persunalitad cunter violenza, cunter smanatschas u cunter persecuziuns è applitgabla tenor il senn.[^225]
+<sup>3</sup> Sin giavisch d’in consort prenda la dretgira las mesiras ch’èn previsas da la lescha, sche quai è necessari. La disposiziun davart la protecziun da la persunalitad cunter violenza, cunter smanatschas u cunter persecuziuns è applitgabla tenor il senn.[^236]
 
 ##### 2. Durant la vita cuminaivla
 
@@ -2008,23 +2019,25 @@ In consort ha il dretg da schliar la chasada cuminaivla per uschè ditg che sia 
 
 Sche la schliaziun da la chasada cuminaivla è giustifitgada, sto la dretgira sin dumonda d’in consort:
 
-- 1.<sup>[^226]</sup> fixar las contribuziuns da mantegniment als uffants e la contribuziun da mantegniment al consort;
+- 1.<sup>[^237]</sup> fixar las contribuziuns da mantegniment als uffants e la contribuziun da mantegniment al consort;
 - 2. reglar l’utilisaziun da l’abitaziun e da la rauba da chasa;
 - 3. ordinar la separaziun dals bains, sche las circumstanzas giustifitgeschan quai.
 
 <sup>2</sup> Questa dumonda po in consort er far, sche la convivenza è nunpussaivla, en spezial perquai che l’auter la refusa senza motivs.
 
-<sup>3</sup> Sch’ils consorts han uffants minorens, prenda la dretgira las mesiras necessarias tenor las disposiziuns davart ils effects da la relaziun da figlialanza.[^227]
+<sup>3</sup> Sch’ils consorts han uffants minorens, prenda la dretgira las mesiras necessarias tenor las disposiziuns davart ils effects da la relaziun da figlialanza.[^238]
+
+**<br>**
 
 ##### 4. Execuziun
 
 ##### a. Agid d’incasso e pajaments anticipads
 
-###### Art. 176a<sup>[^228]</sup>
+###### Art. 176a<sup>[^239]</sup>
 
 Las disposiziuns davart l’agid d’incasso e davart ils pajaments anticipads en cas da divorzi ed en cas dals effects da la relaziun da figlialanza èn applitgablas.
 
-##### b. Avis als debiturs<sup>[^229]</sup>
+##### b. Avis als debiturs<sup>[^240]</sup>
 
 ###### Art. 177
 
@@ -2040,19 +2053,17 @@ Sch’in consort n’ademplescha betg sia obligaziun da mantegniment vers la fam
 
 <sup>3</sup> Sch’ella scumonda ad in consort da disponer d’in bain immobigliar, lascha ella inscriver quai d’uffizi en il register funsil.
 
-**<br>**
+##### 6. Midada da las relaziuns<sup>[^241]</sup>
 
-##### 6. Midada da las relaziuns<sup>[^230]</sup>
+###### Art. 179[^242]
 
-###### Art. 179[^231]
-
-<sup>1</sup> Sin dumonda d’in consort adatta la dretgira las mesiras, sche las relaziuns sa midan, u abolescha las mesiras, sche lur motivs èn crudads davent. Las disposiziuns davart la midada da las relaziuns en cas da divorzi valan tenor il senn.[^232]
+<sup>1</sup> Sin dumonda d’in consort adatta la dretgira las mesiras, sche las relaziuns sa midan, u abolescha las mesiras, sche lur motivs èn crudads davent. Las disposiziuns davart la midada da las relaziuns en cas da divorzi valan tenor il senn.[^243]
 
 <sup>2</sup> Sch’ils consorts cumenzan danovamain a viver ensemen, crodan davent las mesiras ch’èn vegnidas ordinadas per la vita separada, cun excepziun da la separaziun dals bains e da las mesiras per la protecziun dals uffants.
 
-###### Art. 180[^233]
+###### Art. 180[^244]
 
-### Sisavel titel:[^234] Il dretg dals bains matrimonials dals consorts
+### Sisavel titel:[^245] Il dretg dals bains matrimonials dals consorts
 
 #### Emprim chapitel: Prescripziuns generalas
 
@@ -2070,7 +2081,7 @@ Ils consorts èn suttamess a las prescripziuns davart la participaziun als acqui
 
 <sup>1</sup> In contract matrimonial po vegnir fatg avant u suenter la maridaglia.
 
-<sup>2</sup> Las spusas, ils spus u ils consorts pon tscherner, annullar u midar lur urden dals bains mo entaifer ils limits da la lescha.[^235]
+<sup>2</sup> Las spusas, ils spus u ils consorts pon tscherner, annullar u midar lur urden dals bains mo entaifer ils limits da la lescha.[^246]
 
 ##### II. Abilitad da far in contract
 
@@ -2078,7 +2089,7 @@ Ils consorts èn suttamess a las prescripziuns davart la participaziun als acqui
 
 <sup>1</sup> Tgi che vul far in contract matrimonial, sto esser abel da giuditgar.
 
-<sup>2</sup> Persunas minorennas sco er persunas maiorennas sut ina curatella che cumpiglia la conclusiun d’in contract matrimonial, dovran il consentiment da lur represchentant legal.[^236]
+<sup>2</sup> Persunas minorennas sco er persunas maiorennas sut ina curatella che cumpiglia la conclusiun d’in contract matrimonial, dovran il consentiment da lur represchentant legal.[^247]
 
 ##### III. Furma dal contract
 
@@ -2110,7 +2121,7 @@ In motiv relevant è avant maun en spezial:
 
 ##### 2. ...
 
-###### Art. 186[^237]
+###### Art. 186[^248]
 
 ##### 3. Aboliziun
 
@@ -2136,13 +2147,13 @@ Consorts che han ina cuminanza dals bains vegnan suttamess tenor la lescha a la 
 
 Sch’in consort che viva en cuminanza dals bains è vegnì stumà pervia d’ina agen debit e sche sia part dals bains cuminaivels è vegnida impegnada, po l’autoritad da surveglianza en fatgs da scussiun pretender da la dretgira d’ordinar la separaziun dals bains.
 
-##### b. Dumonda<sup>[^238]</sup>
+##### b. Dumonda<sup>[^249]</sup>
 
 ###### Art. 190
 
 <sup>1</sup> La dumonda sa drizza cunter tuts dus consorts.
 
-<sup>2</sup> ...[^239]
+<sup>2</sup> ...[^250]
 
 ##### 3. Aboliziun
 
@@ -2168,7 +2179,7 @@ En cas d’ina separaziun dals bains valan per la liquidaziun dals bains matrimo
 
 ##### E. ...
 
-###### Art. 194[^240]
+###### Art. 194[^251]
 
 ##### F. Administraziun da la facultad d’in consort tras l’auter
 
@@ -2318,7 +2329,7 @@ Als acquists vegnan attribuidas:
 - 1. las donaziuns gratuitas ch’in consort ha fatg durant ils ultims 5 onns avant la schliaziun da l’urden dals bains senza il consentiment da l’auter consort, cun excepziun dals regals occasiunals usitads;
 - 2. alienaziuns da facultad ch’in consort ha fatg durant la durada da l’urden dals bains per sminuir la part da l’auter consort.
 
-<sup>2</sup> ...[^241]
+<sup>2</sup> ...[^252]
 
 ##### 3. Cumpensaziuns tranter acquist e bains propris
 
@@ -2392,9 +2403,9 @@ En cas d’ina liquidaziun dals bains matrimonials ston ils objects da facultad 
 
 <sup>1</sup> Tras contract matrimonial po vegnir fixada in’autra participaziun a l’avanzament.
 
-<sup>2</sup> La participaziun a l’avanzament attribuì, che surpassa la mesadad da tal, na vegn betg resguardada en la calculaziun da las parts obligatoricas dal consort survivent u dal partenari registrà, dals uffants cuminaivels u da lur descendents.[^242]
+<sup>2</sup> La participaziun a l’avanzament attribuì, che surpassa la mesadad da tal, na vegn betg resguardada en la calculaziun da las parts obligatoricas dal consort survivent u dal partenari registrà, dals uffants cuminaivels u da lur descendents.[^253]
 
-<sup>3</sup> Ina tala cunvegna na dastga betg pregiuditgar ils dretgs sin la part obligatorica dals uffants na cuminaivels e da lur descendents.[^243]
+<sup>3</sup> Ina tala cunvegna na dastga betg pregiuditgar ils dretgs sin la part obligatorica dals uffants na cuminaivels e da lur descendents.[^254]
 
 ##### b. En cas da divorzi, da separaziun, d’ina decleraziun da nunvalaivladad da la lètg u d’ina separaziun giudiziala dals bains
 
@@ -2402,7 +2413,7 @@ En cas d’ina liquidaziun dals bains matrimonials ston ils objects da facultad 
 
 <sup>1</sup> En cas da divorzi, da separaziun, d’ina decleraziun da nunvalaivladad da la lètg u d’ina ordinaziun giudiziala da la separaziun dals bains valan cunvegnas davart la midada da la participaziun legala a l’avanzament mo, sch’il contract matrimonial prevesa quai expressivamain.
 
-<sup>2</sup> Quai vala er en cas d’ina schliaziun da la lètg tras mort, sch’igl è pendenta ina procedura da divorzi che effectuescha, ch’il consort survivent perda il dretg sin la part obligatorica.[^244]
+<sup>2</sup> Quai vala er en cas d’ina schliaziun da la lètg tras mort, sch’igl è pendenta ina procedura da divorzi che effectuescha, ch’il consort survivent perda il dretg sin la part obligatorica.[^255]
 
 ##### VI. Pajament da la pretensiun da participaziun e da la part da la plivalur
 
@@ -2434,7 +2445,7 @@ En cas d’ina liquidaziun dals bains matrimonials ston ils objects da facultad 
 
 <sup>2</sup> Il dretg da purtar plant scada 1 onn suenter ch’il consort u ses ertavels han survegnì enconuschientscha da la violaziun da lur dretgs, en mintga cas dentant 10 onns suenter la schliaziun da l’urden dals bains.
 
-<sup>3</sup> Dal rest valan las disposiziuns davart il plant da reducziun dal dretg d’ierta tenor il senn.[^245]
+<sup>3</sup> Dal rest valan las disposiziuns davart il plant da reducziun dal dretg d’ierta tenor il senn.[^256]
 
 #### Terz chapitel: La cuminanza dals bains
 
@@ -2526,7 +2537,7 @@ Sch’in dals consorts pratitgescha sulet ina professiun u maina sulet ina inter
 
 <sup>1</sup> Senza il consentiment da l’auter na po in consort ni refusar ina ierta che vegniss assegnada als bains cuminaivels ni acceptar ina ierta surchargiada cun debits.
 
-<sup>2</sup> Sch’il consort na po betg cuntanscher quest consentiment u sche quel al vegn refusà senza in motiv plausibel, po el appellar a la dretgira.[^246]
+<sup>2</sup> Sch’il consort na po betg cuntanscher quest consentiment u sche quel al vegn refusà senza in motiv plausibel, po el appellar a la dretgira.[^257]
 
 ##### 5. Responsabladad e custs administrativs
 
@@ -2623,7 +2634,7 @@ Il mument da la liquidaziun è il mument decisiv per la valur dals bains cuminai
 
 <sup>3</sup> Talas cunvegnas na dastgan betg pregiuditgar ils dretgs a la part obligatorica dals descendents.
 
-<sup>4</sup> Cun resalva d’ina disposiziun divergenta en il contract matrimonial na valan las cunvegnas davart in’autra partiziun en cas da mortori betg, sch’igl è pendenta ina procedura da divorzi che effectuescha, ch’il consort survivent perda il dretg sin la part obligatorica.[^247]
+<sup>4</sup> Cun resalva d’ina disposiziun divergenta en il contract matrimonial na valan las cunvegnas davart in’autra partiziun en cas da mortori betg, sch’igl è pendenta ina procedura da divorzi che effectuescha, ch’il consort survivent perda il dretg sin la part obligatorica.[^258]
 
 ##### 2. En ils auters cas
 
@@ -2705,33 +2716,33 @@ Sch’ina valur da facultad sa chatta en cumproprietad e sch’in consort cumpro
 
 ## Segunda partiziun: La parentella
 
-### Settavel titel: Davart il stabilir la relaziun da figlialanza[^248]
+### Settavel titel: Davart il stabilir la relaziun da figlialanza[^259]
 
-#### Emprim chapitel: Disposiziuns generalas[^249]
+#### Emprim chapitel: Disposiziuns generalas[^260]
 
 ##### A. Cumenzament da la relaziun da figlialanza en general
 
-###### Art. 252[^250]
+###### Art. 252[^261]
 
 <sup>1</sup> La relaziun da figlialanza tranter la mamma e l’uffant vegn stabilida cun la naschientscha.
 
-<sup>2</sup> Tranter l’uffant e l’auter genitur vegn ella fundada sin fundament da la lètg da la mamma u, sche quai è previs da la lescha, constatada tras renconuschientscha ubain tras il derschader.[^251]
+<sup>2</sup> Tranter l’uffant e l’auter genitur vegn ella fundada sin fundament da la lètg da la mamma u, sche quai è previs da la lescha, constatada tras renconuschientscha ubain tras il derschader.[^262]
 
 <sup>3</sup> Ultra da quai vegn la relaziun da figlialanza stabilida tras l’adopziun.
 
 ##### B. ...
 
-###### Art. 253[^252]
+###### Art. 253[^263]
 
-###### Art. 254[^253]
+###### Art. 254[^264]
 
-#### Segund chapitel: La geniturialitad dal consort u da la consorta[^254]
+#### Segund chapitel: La geniturialitad dal consort u da la consorta[^265]
 
 ##### A. Presumziun
 
-##### I. Geniturialitad dal consort[^255]
+##### I. Geniturialitad dal consort[^266]
 
-###### Art. 255[^256]
+###### Art. 255[^267]
 
 <sup>1</sup> Sch’in uffant è naschì durant la lètg, vala il consort sco bab da l’uffant.
 
@@ -2741,44 +2752,42 @@ Sch’ina valur da facultad sa chatta en cumproprietad e sch’in consort cumpro
 
 ##### II. Geniturialitad da la consorta
 
-###### Art. 255a[^257]
+###### Art. 255a[^268]
 
-<sup>1</sup> Sche la mamma è maridada cun ina dunna il mument che l’uffant nascha e sche l’uffant è vegnì schendrà tras ina donaziun da sperma tenor las disposiziuns da la Lescha dals 18 da december 1998[^258] davart la medischina da reproducziun, vala la consorta da la mamma sco l’auter genitur.
+<sup>1</sup> Sche la mamma è maridada cun ina dunna il mument che l’uffant nascha e sche l’uffant è vegnì schendrà tras ina donaziun da sperma tenor las disposiziuns da la Lescha dals 18 da december 1998[^269] davart la medischina da reproducziun, vala la consorta da la mamma sco l’auter genitur.
 
 <sup>2</sup> Sche la consorta da la mamma mora u sch’ella vegn declerada sco sparida, vala ella sco genitur, sche l’inseminaziun è vegnida fatga avant sia mort u avant ch’ella era en privel da mort u avant l’ultim messadi.
 
-**<br>**
-
 ##### B. Contestaziun da la geniturialitad dal consort
 
-##### I. Dretg da purtar plant[^259]
+##### I. Dretg da purtar plant[^270]
 
-###### Art. 256[^260]
+###### Art. 256[^271]
 
 <sup>1</sup>
 
 La presumziun da paternitad po vegnir contestada davant dretgira:
 
 - 1. dal consort;
-- 2.[^261] da l’uffant, sche la chasada cuminaivla dals consorts ha chalà d’exister durant il temp da sia minorennitad.
+- 2.[^272] da l’uffant, sche la chasada cuminaivla dals consorts ha chalà d’exister durant il temp da sia minorennitad.
 
 <sup>2</sup> Il plant dal consort sa drizza cunter l’uffant e cunter la mamma, il plant da l’uffant cunter il consort e cunter la mamma.
 
-<sup>3</sup> Il consort na po betg purtar plant, sch’el ha consentì a la schendrada tras in terz. Per il dretg da contestar da l’uffant resta resalvada la Lescha dals 18 da december 1998[^262] davart la medischina da reproducziun.[^263]
+<sup>3</sup> Il consort na po betg purtar plant, sch’el ha consentì a la schendrada tras in terz. Per il dretg da contestar da l’uffant resta resalvada la Lescha dals 18 da december 1998[^273] davart la medischina da reproducziun.[^274]
 
 ##### II. Motiv dal plant
 
 ##### 1. Schendrada durant la lètg
 
-###### Art. 256a[^264]
+###### Art. 256a[^275]
 
 <sup>1</sup> Sch’in uffant è vegnì schendrà durant la lètg, ha l’accusader da cumprovar ch’il consort n’è betg il bab.
 
-<sup>2</sup> Sche l’uffant è naschì il pli baud 180 dis suenter la maridaglia ed il pli tard 300 dis suenter la schliaziun da la lètg tras mort, vegnì presumà ch’el saja vegnì schendrà durant la lètg.[^265]
+<sup>2</sup> Sche l’uffant è naschì il pli baud 180 dis suenter la maridaglia ed il pli tard 300 dis suenter la schliaziun da la lètg tras mort, vegnì presumà ch’el saja vegnì schendrà durant la lètg.[^276]
 
 ##### 2. Schendrada avant la lètg u durant la schliaziun da la chasada cuminaivla
 
-###### Art. 256b[^266]
+###### Art. 256b[^277]
 
 <sup>1</sup> Sch’in uffant è vegnì schendrà avant la maridaglia u sch’el è vegnì schendrà durant in temp che la chasada cuminaivla era schliada, na sto la contestaziun betg vegnir motivada pli lunsch.
 
@@ -2786,25 +2795,25 @@ La presumziun da paternitad po vegnir contestada davant dretgira:
 
 ##### III. Termin per purtar plant
 
-###### Art. 256c[^267]
+###### Art. 256c[^278]
 
 <sup>1</sup> Il consort sto inoltrar il plant entaifer 1 onn dapi ch’el ha survegnì enconuschientscha da la naschientscha e dal fatg, ch’el n’è betg il bab u ch’in terz ha gì relaziuns sexualas cun la mamma da l’uffant il temp da la concepziun, en mintga cas dentant avant la scadenza da 5 onns dapi la naschientscha.
 
-<sup>2</sup> Il plant da l’uffant sto vegnir inoltrà il pli tard 1 onn suenter ch’el ha cuntanschì la maiorennitad.[^268]
+<sup>2</sup> Il plant da l’uffant sto vegnir inoltrà il pli tard 1 onn suenter ch’el ha cuntanschì la maiorennitad.[^279]
 
 <sup>3</sup> Sche quest termin è scadì, vegn admessa ina contestaziun, sch’i pon vegnir fatgs valair motivs relevants per il retard.
 
 ##### C. Coincidenza da duas presumziuns
 
-###### Art. 257[^269]
+###### Art. 257[^280]
 
-<sup>1</sup> Sch’in uffant è naschì avant ch’i èn passads 300 dis dapi la schliaziun da la lètg tras mort e sche la mamma ha entant maridà da nov, vala il segund consort sco bab da l’uffant.[^270]
+<sup>1</sup> Sch’in uffant è naschì avant ch’i èn passads 300 dis dapi la schliaziun da la lètg tras mort e sche la mamma ha entant maridà da nov, vala il segund consort sco bab da l’uffant.[^281]
 
 <sup>2</sup> Sche questa presumziun vegn eliminada, vala l’emprim consort sco bab da l’uffant.
 
 ##### D. Plant dals geniturs
 
-###### Art. 258[^271]
+###### Art. 258[^282]
 
 <sup>1</sup> Sch’il consort è mort u sch’el è daventà inabel da giuditgar avant la scadenza dal termin per purtar plant, po il plant da contestaziun vegnir inoltrà da ses bab u da sia mamma.
 
@@ -2812,11 +2821,9 @@ La presumziun da paternitad po vegnir contestada davant dretgira:
 
 <sup>3</sup> Il termin per purtar plant dad 1 onn cumenza il pli baud cun l’enconuschientscha da la mort u da l’inabilitad da giuditgar dal consort.
 
-**<br>**
-
 ##### E. Maridaglia dals geniturs
 
-###### Art. 259[^272]
+###### Art. 259[^283]
 
 <sup>1</sup> Sch’ils geniturs maridan in l’auter, vegnan las disposiziuns davart l’uffant ch’è naschì durant la lètg applitgadas correspundentamain per l’uffant ch’è naschì avant la lètg, uschespert che la paternitad dal consort è constatada tras ina renconuschientscha u tras ina sentenzia.
 
@@ -2825,23 +2832,23 @@ La presumziun da paternitad po vegnir contestada davant dretgira:
 La renconuschientscha po vegnir contestada:
 
 - 1. da la mamma;
-- 2.[^273] da l’uffant, u suenter sia mort dals descendents, sche la chasada cuminaivla dals consorts ha chalà d’exister durant il temp da sia minorennitad u sche la renconuschientscha è vegnida pronunziada pir suenter ch’el ha cumplenì ses 12avel onn da vegliadetgna;
+- 2.[^284] da l’uffant, u suenter sia mort dals descendents, sche la chasada cuminaivla dals consorts ha chalà d’exister durant il temp da sia minorennitad u sche la renconuschientscha è vegnida pronunziada pir suenter ch’el ha cumplenì ses 12avel onn da vegliadetgna;
 - 3. da la vischnanca d’origin u da domicil dal consort;
 - 4. dal consort.
 
 <sup>3</sup> Las prescripziuns davart la contestaziun da la renconuschientscha vegnan applitgadas correspundentamain.
 
-#### Terz chapitel: Renconuschientscha e sentenzia da paternitad[^274]
+#### Terz chapitel: Renconuschientscha e sentenzia da paternitad[^285]
 
 ##### A. Renconuschientscha
 
 ##### I. Cundiziuns e furma
 
-###### Art. 260[^275]
+###### Art. 260[^286]
 
 <sup>1</sup> Sche la relaziun da figlialanza exista mo cun la mamma, po il bab renconuscher l’uffant.
 
-<sup>2</sup> Sch’il renconuschider è minoren, sch’el stat sut curatella cumplessiva u sche l’autoritad per la protecziun da creschids ha pronunzià in’ordinaziun correspundenta, sto ses represchentant legal dar il consentiment.[^276]
+<sup>2</sup> Sch’il renconuschider è minoren, sch’el stat sut curatella cumplessiva u sche l’autoritad per la protecziun da creschids ha pronunzià in’ordinaziun correspundenta, sto ses represchentant legal dar il consentiment.[^287]
 
 <sup>3</sup> La renconuschientscha vegn fatga tras ina decleraziun davant il funcziunari dal stadi civil u tras testament u, sch’igl è pendent in plant per constatar la paternitad, davant dretgira.
 
@@ -2849,7 +2856,7 @@ La renconuschientscha po vegnir contestada:
 
 ##### 1. Dretg da purtar plant
 
-###### Art. 260a[^277]
+###### Art. 260a[^288]
 
 <sup>1</sup> Mintgin che ha in interess po contestar la renconuschientscha davant dretgira, en spezial la mamma, l’uffant e suenter sia mort ses descendents sco er la vischnanca d’origin u da domicil dal renconuschider.
 
@@ -2859,7 +2866,7 @@ La renconuschientscha po vegnir contestada:
 
 ##### 2. Motiv dal plant
 
-###### Art. 260b[^278]
+###### Art. 260b[^289]
 
 <sup>1</sup> L’accusader ha da cumprovar ch’il renconuschider n’è betg il bab da l’uffant.
 
@@ -2867,11 +2874,11 @@ La renconuschientscha po vegnir contestada:
 
 ##### 3. Termin per purtar plant
 
-###### Art. 260c[^279]
+###### Art. 260c[^290]
 
 <sup>1</sup> Il plant sto vegnir inoltrà entaifer 1 onn dapi che l’accusader ha survegnì enconuschientscha da la renconuschientscha e dal fatg ch’il renconuschider n’è betg il bab u ch’in terz ha gì relaziuns sexualas cun la mamma da l’uffant il temp da la concepziun u dapi ch’el ha scuvrì l’errur u dapi che la smanatscha è crudada davent, en mintga cas dentant avant la scadenza da 5 onns dapi la renconuschientscha.
 
-<sup>2</sup> Il plant da l’uffant po vegnir inoltrà en mintga cas fin ch’igl è passà 1 onn suenter che l’uffant ha cuntanschì la maiorennitad.[^280]
+<sup>2</sup> Il plant da l’uffant po vegnir inoltrà en mintga cas fin ch’igl è passà 1 onn suenter che l’uffant ha cuntanschì la maiorennitad.[^291]
 
 <sup>3</sup> Sche quest termin è scadì, vegn admessa ina contestaziun, sch’i pon vegnir fatgs valair motivs relevants per il retard.
 
@@ -2879,7 +2886,7 @@ La renconuschientscha po vegnir contestada:
 
 ##### I. Dretg da purtar plant
 
-###### Art. 261[^281]
+###### Art. 261[^292]
 
 <sup>1</sup> Tant la mamma sco er l’uffant pon purtar plant per laschar constatar la relaziun da figlialanza tranter l’uffant ed il bab.
 
@@ -2889,7 +2896,7 @@ La renconuschientscha po vegnir contestada:
 
 ##### II. Presumziun
 
-###### Art. 262[^282]
+###### Art. 262[^293]
 
 <sup>1</sup> Sche l’accusà ha gì relaziuns sexualas cun la mamma da l’uffant tranter il 300avel ed il 180avel di avant la naschientscha da l’uffant, vegn presumada sia paternitad.
 
@@ -2899,26 +2906,26 @@ La renconuschientscha po vegnir contestada:
 
 ##### III. Termin per purtar plant
 
-###### Art. 263[^283]
+###### Art. 263[^294]
 
 <sup>1</sup>
 
 Il plant po vegnir purtà avant u suenter la naschientscha da l’uffant, dentant il pli tard:
 
 - 1. da la mamma entaifer 1 onn dapi la naschientscha;
-- 2.[^284] da l’uffant entaifer 1 onn suenter ch’el ha cuntanschì la maiorennitad.
+- 2.[^295] da l’uffant entaifer 1 onn suenter ch’el ha cuntanschì la maiorennitad.
 
 <sup>2</sup> Sch’igl exista gia ina relaziun da figlialanza cun in auter um, po il plant vegnir purtà en mintga cas entaifer 1 onn dapi il di che questa relaziun è vegnida schliada.
 
 <sup>3</sup> Cur che quest termin è scadì, vegn admess in plant, sch’i pon vegnir fatgs valair motivs relevants per il retard.
 
-#### Quart chapitel[^285]: L’adopziun
+#### Quart chapitel[^296]: L’adopziun
 
 ##### A. Adopziun da persunas minorennas
 
 ##### I. Premissas generalas
 
-###### Art. 264[^286]
+###### Art. 264[^297]
 
 <sup>1</sup> In uffant minoren dastga vegnir adoptà, sche las persunas che vulan adoptar l’uffant han procurà durant almain 1 onn per la tgira e per l’educaziun da quest uffant e sch’igl è da spetgar tenor tuttas circumstanzas che la stabilisaziun d’ina relaziun da figlialanza servia al bainstar da l’uffant, senza pregiuditgar en moda nunraschunaivla ils interess d’auters uffants da questas persunas.
 
@@ -2926,7 +2933,7 @@ Il plant po vegnir purtà avant u suenter la naschientscha da l’uffant, dentan
 
 ##### II. Adopziun cuminaivla
 
-###### Art. 264a[^287]
+###### Art. 264a[^298]
 
 <sup>1</sup> Consorts dastgan adoptar cuminaivlamain in uffant, sch’els mainan dapi almain 3 onns ina chasada cuminaivla e sch’els han tuts dus almain 28 onns.
 
@@ -2934,7 +2941,7 @@ Il plant po vegnir purtà avant u suenter la naschientscha da l’uffant, dentan
 
 ##### III. Adopziun tras ina persuna suletta
 
-###### Art. 264b[^288]
+###### Art. 264b[^299]
 
 <sup>1</sup> Ina persuna che n’è betg maridada e che na viva betg en in partenadi registrà dastga adoptar suletta in uffant, sch’ella ha almain 28 onns.
 
@@ -2946,7 +2953,7 @@ Il plant po vegnir purtà avant u suenter la naschientscha da l’uffant, dentan
 
 ##### IV. Adopziun dal figliaster
 
-###### Art. 264c[^289]
+###### Art. 264c[^300]
 
 <sup>1</sup>
 
@@ -2962,7 +2969,7 @@ Ina persuna dastga adoptar l’uffant:
 
 ##### V. Differenza da vegliadetgna
 
-###### Art. 264d[^290]
+###### Art. 264d[^301]
 
 <sup>1</sup> La differenza da vegliadetgna tranter l’uffant e las persunas che vulan adoptar l’uffant na dastga betg esser pli pitschna che 16 onns e betg pli gronda che 45 onns.
 
@@ -2970,27 +2977,27 @@ Ina persuna dastga adoptar l’uffant:
 
 ##### VI. Consentiment da l’uffant e da l’autoritad per la protecziun d’uffants
 
-###### Art. 265[^291]
+###### Art. 265[^302]
 
 <sup>1</sup> Sche l’uffant è abel da giuditgar, dovra l’adopziun ses consentiment.
 
 <sup>2</sup> Sch’el è sut avugà u sut curatella, è l’adopziun mo pussaivla cun il consentiment da l’autoritad per la protecziun d’uffants, e quai er, sche l’uffant è abel da giuditgar.
 
-##### VII. Consentiment dals geniturs[^292]
+##### VII. Consentiment dals geniturs[^303]
 
 ##### 1. Furma
 
-###### Art. 265a[^293]
+###### Art. 265a[^304]
 
 <sup>1</sup> L’adopziun dovra il consentiment dal bab e da la mamma da l’uffant.
 
 <sup>2</sup> Il consentiment sto vegnir dà a bucca u en scrit a l’autoritad per la protecziun d’uffants al lieu da domicil u da dimora dals geniturs u da l’uffant e sto vegnir remartgà en il protocol.
 
-<sup>3</sup> Il consentiment è valaivel, er sche las persunas che vulan adoptar l’uffant n’èn betg numnadas u betg anc fixadas.[^294]
+<sup>3</sup> Il consentiment è valaivel, er sche las persunas che vulan adoptar l’uffant n’èn betg numnadas u betg anc fixadas.[^305]
 
 ##### 2. Termin
 
-###### Art. 265b[^295]
+###### Art. 265b[^306]
 
 <sup>1</sup> Il consentiment na dastga betg vegnir dà avant ch’i èn passadas 6 emnas dapi la naschientscha da l’uffant.
 
@@ -3002,25 +3009,23 @@ Ina persuna dastga adoptar l’uffant:
 
 ##### a. Premissas
 
-###### Art. 265c[^296]
+###### Art. 265c[^307]
 
 Dal consentiment d’in genitur poi vegnir desistì, sch’el è nunenconuschent, sch’el è absent pli ditg cun dimora nunenconuschenta u sch’el è permanentamain inabel da giuditgar.
 
 ##### b. Decisiun
 
-###### Art. 265d[^297]
+###### Art. 265d[^308]
 
-<sup>1</sup> Sche l’uffant vegn confidà – en vista ad in’adopziun posteriura – a persunas che vulan adoptar l’uffant e sch’il consentiment d’in genitur manca, decida l’autoritad per la protecziun d’uffants al lieu da domicil da l’uffant, sin dumonda da la persuna incaricada cun l’avugadia u cun la curatella, d’in post d’intermediaziun u da las persunas che vulan adoptar l’uffant, e per regla avant che l’uffant vegn confidà, sch’i po vegnir desistì da quest consentiment.[^298]
+<sup>1</sup> Sche l’uffant vegn confidà – en vista ad in’adopziun posteriura – a persunas che vulan adoptar l’uffant e sch’il consentiment d’in genitur manca, decida l’autoritad per la protecziun d’uffants al lieu da domicil da l’uffant, sin dumonda da la persuna incaricada cun l’avugadia u cun la curatella, d’in post d’intermediaziun u da las persunas che vulan adoptar l’uffant, e per regla avant che l’uffant vegn confidà, sch’i po vegnir desistì da quest consentiment.[^309]
 
 <sup>2</sup> En ils auters cas stoi vegnir decidì en chaussa a chaschun da l’adopziun.
 
-<sup>3</sup> ...[^299]
-
-**<br>**
+<sup>3</sup> ...[^310]
 
 ##### B. Adopziun da persunas maiorennas
 
-###### Art. 266[^300]
+###### Art. 266[^311]
 
 <sup>1</sup>
 
@@ -3036,7 +3041,7 @@ Ina persuna maiorenna dastga vegnir adoptada:
 
 ##### I. En general
 
-###### Art. 267[^301]
+###### Art. 267[^312]
 
 <sup>1</sup> L’uffant adoptiv survegn la posiziun giuridica d’in uffant da las persunas adoptantas.
 
@@ -3052,7 +3057,7 @@ La relaziun da figlialanza na s’extingua betg tar il genitur che:
 
 ##### II. Num
 
-###### Art. 267a[^302]
+###### Art. 267a[^313]
 
 <sup>1</sup> Tar l’adopziun cuminaivla e tar l’adopziun tras ina persuna suletta poi vegnir dà in nov prenum a l’uffant minoren, sch’i existan motivs respectabels. Avant vegn l’uffant tadlà persunalmain en moda adattada da l’autoritad cumpetenta u d’ina terza persuna incumbensada, premess che sia vegliadetgna u auters motivs impurtants na s’opponian betg a quai. Sche l’uffant ha almain 12 onns, dovra la midada ses consentiment.
 
@@ -3064,7 +3069,7 @@ La relaziun da figlialanza na s’extingua betg tar il genitur che:
 
 ##### III. Dretg da burgais
 
-###### Art. 267b[^303]
+###### Art. 267b[^314]
 
 Il dretg da burgais da l’uffant minoren sa drizza tenor las disposiziuns davart ils effects da la relaziun da figlialanza.
 
@@ -3072,31 +3077,31 @@ Il dretg da burgais da l’uffant minoren sa drizza tenor las disposiziuns davar
 
 ##### I. En general
 
-###### Art. 268[^304]
+###### Art. 268[^315]
 
 <sup>1</sup> L’adopziun vegn pronunziada da l’autoritad chantunala cumpetenta al lieu da domicil dals geniturs adoptivs.
 
-<sup>2</sup> Las premissas da l’adopziun ston esser ademplidas gia il mument che la dumonda vegn inoltrada.[^305]
+<sup>2</sup> Las premissas da l’adopziun ston esser ademplidas gia il mument che la dumonda vegn inoltrada.[^316]
 
-<sup>3</sup> Cur che la dumonda d’adopziun è inoltrada, na vegn l’adopziun betg impedida tras la mort u tras l’inabilitad da giuditgar da la persunas adoptantas, uschenavant che las autras premissas èn vinavant ademplidas.[^306]
+<sup>3</sup> Cur che la dumonda d’adopziun è inoltrada, na vegn l’adopziun betg impedida tras la mort u tras l’inabilitad da giuditgar da la persunas adoptantas, uschenavant che las autras premissas èn vinavant ademplidas.[^317]
 
-<sup>4</sup> Sche l’uffant vegn maioren suenter che la dumonda è vegnida inoltrada, restan applitgablas las disposiziuns davart l’adopziun da persunas minorennas, sche las premissas correspundentas eran ademplidas avant.[^307]
+<sup>4</sup> Sche l’uffant vegn maioren suenter che la dumonda è vegnida inoltrada, restan applitgablas las disposiziuns davart l’adopziun da persunas minorennas, sche las premissas correspundentas eran ademplidas avant.[^318]
 
-<sup>5</sup> La decisiun d’adopziun cuntegna tut las indicaziuns necessarias per inscriver il prenum, il num ed il dretg da burgais da la persuna adoptada en il register dal stadi civil.[^308]
+<sup>5</sup> La decisiun d’adopziun cuntegna tut las indicaziuns necessarias per inscriver il prenum, il num ed il dretg da burgais da la persuna adoptada en il register dal stadi civil.[^319]
 
 ##### II. Examinaziun
 
-###### Art. 268a[^309]
+###### Art. 268a[^320]
 
 <sup>1</sup> L’adopziun dastga vegnir pronunziada pir suenter che tuttas circumstanzas essenzialas èn vegnidas examinadas cumplettamain, sche necessari suenter la consultaziun d’experts.
 
-<sup>2</sup> L’examinaziun sto sclerir en spezial la persunalitad e la sanadad da las persunas che vulan adoptar l’uffant e da l’uffant, lur relaziun vicendaivla, la qualificaziun per l’educaziun, la situaziun economica, ils motivs e las relaziuns famigliaras da las persunas che vulan adoptar l’uffant sco er il svilup da la relaziun da tgira.[^310]
+<sup>2</sup> L’examinaziun sto sclerir en spezial la persunalitad e la sanadad da las persunas che vulan adoptar l’uffant e da l’uffant, lur relaziun vicendaivla, la qualificaziun per l’educaziun, la situaziun economica, ils motivs e las relaziuns famigliaras da las persunas che vulan adoptar l’uffant sco er il svilup da la relaziun da tgira.[^321]
 
-<sup>3</sup> ...[^311]
+<sup>3</sup> ...[^322]
 
 ##### III. Audiziun da l’uffant
 
-###### Art. 268a<sup>bis</sup> [^312]
+###### Art. 268a<sup>bis</sup> [^323]
 
 <sup>1</sup> L’uffant vegn tadlà persunalmain en moda adattada da l’autoritad chantunala cumpetenta per la procedura d’adopziun u d’ina terza persuna incumbensada, premess che sia vegliadetgna u auters motivs impurtants na s’opponian betg a quai.
 
@@ -3106,7 +3111,7 @@ Il dretg da burgais da l’uffant minoren sa drizza tenor las disposiziuns davar
 
 ##### IV. Represchentanza da l’uffant
 
-###### Art. 268a<sup>ter</sup>[^313]
+###### Art. 268a<sup>ter</sup>[^324]
 
 <sup>1</sup> L’autoritad chantunala cumpetenta per la procedura d’adopziun ordinescha sche necessari la represchentanza da l’uffant e designescha sco represchentanza ina persuna che ha experientscha en dumondas da provediment e da dretg.
 
@@ -3116,7 +3121,7 @@ Il dretg da burgais da l’uffant minoren sa drizza tenor las disposiziuns davar
 
 ##### V. Consideraziun da l’opiniun da confamigliars
 
-###### Art. 268a<sup>quater</sup>[^314]
+###### Art. 268a<sup>quater</sup>[^325]
 
 <sup>1</sup> Sche las persunas che vulan adoptar in uffant han descendents, sto vegnir considerada lur opiniun davart l’adopziun.
 
@@ -3132,7 +3137,7 @@ Avant l’adopziun d’ina persuna maiorenna sto vegnir considerada supplementar
 
 ##### D<sup>bis</sup>. Secret d’adopziun
 
-###### Art. 268b[^315]
+###### Art. 268b[^326]
 
 <sup>1</sup> L’uffant adoptiv ed ils geniturs adoptivs han il dretg sin l’observaziun dal secret d’adopziun.
 
@@ -3142,7 +3147,7 @@ Avant l’adopziun d’ina persuna maiorenna sto vegnir considerada supplementar
 
 ##### D<sup>ter</sup>. Infurmaziun davart l’adopziun, davart ils geniturs biologics e davart lur descendents
 
-###### Art. 268c[^316]
+###### Art. 268c[^327]
 
 <sup>1</sup> Ils geniturs adoptivs ston infurmar l’uffant davart il fatg ch’el è vegnì adoptà, tegnend quint da sia vegliadetgna e da sia madirezza.
 
@@ -3152,7 +3157,7 @@ Avant l’adopziun d’ina persuna maiorenna sto vegnir considerada supplementar
 
 ##### D<sup>quater</sup>. Post d’infurmaziun chantunal e servetschs da retschertga
 
-###### Art. 268d[^317]
+###### Art. 268d[^328]
 
 <sup>1</sup> Las infurmaziuns davart ils geniturs biologics, davart lur descendents directs sco er davart l’uffant vegnan communitgadas da l’autoritad chantunala cumpetenta per la procedura d’adopziun.
 
@@ -3164,7 +3169,7 @@ Avant l’adopziun d’ina persuna maiorenna sto vegnir considerada supplementar
 
 ##### D<sup>quinquies</sup>. Relaziuns persunalas cun ils geniturs biologics
 
-###### Art. 268e[^318]
+###### Art. 268e[^329]
 
 <sup>1</sup> Ils geniturs adoptivs ed ils geniturs biologics pon concluder ch’i vegnia concedì als geniturs biologics in dretg da mantegnair relaziuns persunalas adequatas cun l’uffant minoren. Questa cunvegna sco er sia midada ston vegnir suttamessas a l’approvaziun da l’autoritad per la protecziun d’uffants al domicil da l’uffant. Avant la decisiun vegn l’uffant tadlà persunalmain en moda adattada da l’autoritad per la protecziun d’uffants u d’ina terza persuna incumbensada, premess che sia vegliadetgna u auters motivs impurtants na s’opponian betg a quai. Sche l’uffant è abel da giuditgar, dovra la cunvegna ses consentiment.
 
@@ -3178,7 +3183,7 @@ Avant l’adopziun d’ina persuna maiorenna sto vegnir considerada supplementar
 
 ##### 1. Mancanza dal consentiment
 
-###### Art. 269[^319]
+###### Art. 269[^330]
 
 <sup>1</sup> Sch’il consentiment n’è betg vegnì dumandà senza motivs legals, pon las persunas ch’èn autorisadas da dar il consentiment contestar l’adopziun tar la dretgira, uschenavant ch’il bainstar da l’uffant na vegn betg pregiuditgà seriusamain tras quai.
 
@@ -3186,7 +3191,7 @@ Avant l’adopziun d’ina persuna maiorenna sto vegnir considerada supplementar
 
 ##### 2. Autras mancanzas
 
-###### Art. 269a[^320]
+###### Art. 269a[^331]
 
 <sup>1</sup> Sch’i sa mussan autras mancanzas gravantas concernent l’adopziun, po mintgin che ha in interess contestar l’adopziun, en spezial er la vischnanca d’origin u da domicil.
 
@@ -3194,31 +3199,31 @@ Avant l’adopziun d’ina persuna maiorenna sto vegnir considerada supplementar
 
 ##### II. Termin per purtar plant
 
-###### Art. 269b[^321]
+###### Art. 269b[^332]
 
 Il plant sto vegnir purtà entaifer 6 mais dapi ch’il motiv da contestaziun è vegnì scuvrì ed en mintga cas entaifer 2 onns dapi l’adopziun.
 
 ##### F. Intermediaziun d’uffants adoptivs
 
-###### Art. 269c[^322]
+###### Art. 269c[^333]
 
 <sup>1</sup> La Confederaziun surveglia l’intermediaziun d’uffants adoptivs.
 
-<sup>2</sup> Tgi che exequescha questa intermediaziun professiunalmain u en connex cun sia professiun, dovra ina permissiun; l’intermediaziun tras l’autoritad per la protecziun d’uffants resta resalvada.[^323]
+<sup>2</sup> Tgi che exequescha questa intermediaziun professiunalmain u en connex cun sia professiun, dovra ina permissiun; l’intermediaziun tras l’autoritad per la protecziun d’uffants resta resalvada.[^334]
 
 <sup>3</sup> Il Cussegl federal decretescha las disposiziuns executivas e regla – en connex cun il scleriment concernent las premissas per la permissiun ed en connex cun la surveglianza – la cooperaziun da las autoritads chantunalas ch’èn cumpetentas per plazzar uffants cun l’intent d’ina adopziun posteriura.
 
-<sup>4</sup> ...[^324]
+<sup>4</sup> ...[^335]
 
-### Otgavel titel: Ils effects da la relaziun da figlialanza[^325]
+### Otgavel titel: Ils effects da la relaziun da figlialanza[^336]
 
-#### Emprim chapitel: La cuminanza dals geniturs e dals uffants[^326]
+#### Emprim chapitel: La cuminanza dals geniturs e dals uffants[^337]
 
 ##### A. Num
 
 ##### I. Uffant da geniturs maridads
 
-###### Art. 270[^327]
+###### Art. 270[^338]
 
 <sup>1</sup> Sch’ils geniturs èn maridads in cun l’auter e portan differents nums, survegn l’uffant quel da lur nums da nubil, ch’els han fixà a chaschun da la maridaglia sco num da lur uffants cuminaivels.
 
@@ -3228,7 +3233,7 @@ Il plant sto vegnir purtà entaifer 6 mais dapi ch’il motiv da contestaziun è
 
 ##### II. Uffant da geniturs betg maridads
 
-###### Art. 270a[^328]
+###### Art. 270a[^339]
 
 <sup>1</sup> Sch’in genitur ha la tgira genituriala, survegn l’uffant il num da nubil da quest genitur. Sch’ils geniturs han cuminaivlamain la tgira genituriala, decidan els, tgenin da lur nums da nubil che lur uffants duain purtar.
 
@@ -3240,13 +3245,13 @@ Il plant sto vegnir purtà entaifer 6 mais dapi ch’il motiv da contestaziun è
 
 ##### III. Consentiment da l’uffant
 
-###### Art. 270b[^329]
+###### Art. 270b[^340]
 
 Sche l’uffant ha cumplenì 12 onns, po ses num vegnir midà mo cun ses consentiment.
 
 ##### B. Dretg da burgais
 
-###### Art. 271[^330]
+###### Art. 271[^341]
 
 <sup>1</sup> L’uffant survegn il dretg da burgais chantunal e communal da quel genitur, dal qual el porta il num.
 
@@ -3254,7 +3259,7 @@ Sche l’uffant ha cumplenì 12 onns, po ses num vegnir midà mo cun ses consent
 
 ##### C. Obligaziuns vicendaivlas
 
-###### Art. 272[^331]
+###### Art. 272[^342]
 
 Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e tut respect ch’è necessari per il bainstar da la cuminanza.
 
@@ -3264,21 +3269,19 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 ##### 1. Princip
 
-###### Art. 273[^332]
+###### Art. 273[^343]
 
-<sup>1</sup> Ils geniturs che n’han betg la pussanza u la tgira genituriala, e l’uffant minoren han vicendaivlamain il dretg da mantegnair ina relaziun persunala adequata.[^333]
+<sup>1</sup> Ils geniturs che n’han betg la pussanza u la tgira genituriala, e l’uffant minoren han vicendaivlamain il dretg da mantegnair ina relaziun persunala adequata.[^344]
 
 <sup>2</sup> L’autoritad per la protecziun d’uffants po admonir ils geniturs, ils geniturs da tgira u l’uffant e dar instrucziuns ad els, sch’il pratitgar u il nunpratitgar la relaziun persunala ha consequenzas negativas per l’uffant ubain sch’ina admoniziun u ina instrucziun s’impona per auters motivs.
 
 <sup>3</sup> Il bab u la mamma pon pretender ch’il dretg da mantegnair ina relaziun persunala vegnia reglà.
 
-**<br>**
-
 ##### 2. Limits
 
-###### Art. 274[^334]
+###### Art. 274[^345]
 
-<sup>1</sup> Il bab e la mamma han da tralaschar tut quai che donnegescha la relaziun da l’uffant cun l’auter genitur u che renda pli difficila l’incumbensa da l’educatur.[^335]
+<sup>1</sup> Il bab e la mamma han da tralaschar tut quai che donnegescha la relaziun da l’uffant cun l’auter genitur u che renda pli difficila l’incumbensa da l’educatur.[^346]
 
 <sup>2</sup> Sch’il bainstar da l’uffant vegn donnegià tras la relaziun persunala, sch’ils geniturs pratitgeschan quella relaziun violond lur obligaziuns, sch’els n’èn betg s’occupads seriusamain da l’uffant u sche auters motivs relevants èn avant maun, als po il dretg da mantegnair ina relaziun persunala vegnir refusà u retratg.
 
@@ -3286,7 +3289,7 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 ##### II. Terzas persunas
 
-###### Art. 274a[^336]
+###### Art. 274a[^347]
 
 <sup>1</sup> Sche circumstanzas extraordinarias èn avant maun, po il dretg da mantegnair ina relaziun persunala er vegnir concedì ad autras persunas, en spezial a parents, uschenavant che quai serva al bainstar da l’uffant.
 
@@ -3294,17 +3297,17 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 ##### III. Cumpetenza
 
-###### Art. 275[^337]
+###### Art. 275[^348]
 
 <sup>1</sup> L’autoritad per la protecziun d’uffants dal lieu da domicil da l’uffant è cumpetenta per ordinar mesiras concernent las relaziuns persunalas; la medema cumpetenza ha l’autoritad per la protecziun d’uffants dal lieu da dimora da l’uffant, sche l’emprima autoritad ha prendì u prenda mesiras per la protecziun da l’uffant.
 
-<sup>2</sup> Sche la dretgira regla la tgira genituriala, la surveglianza dals uffants u la contribuziun da mantegniment tenor las disposiziuns davart il divorzi e davart la protecziun da la cuminanza conjugala, regla ella er las relaziuns persunalas.[^338]
+<sup>2</sup> Sche la dretgira regla la tgira genituriala, la surveglianza dals uffants u la contribuziun da mantegniment tenor las disposiziuns davart il divorzi e davart la protecziun da la cuminanza conjugala, regla ella er las relaziuns persunalas.[^349]
 
 <sup>3</sup> Sch’i n’existan anc naginas ordinaziuns davart il dretg dal bab u da la mamma concernent il mantegniment d’ina relaziun persunala, na po quella betg vegnir pratitgada cunter la voluntad da la persuna che ha il dretg da la pussanza u da la tgira genituriala.
 
 ##### E. Infurmaziun e scleriment
 
-###### Art. 275a[^339]
+###### Art. 275a[^350]
 
 <sup>1</sup> Geniturs che n’han betg la tgira genituriala duain vegnir infurmads davart eveniments spezials en la vita da l’uffant e duain vegnir tadlads avant decisiuns ch’èn relevantas per il svilup da l’uffant.
 
@@ -3312,23 +3315,23 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 <sup>3</sup> Las disposiziuns davart ils limits da las relaziuns persunalas e davart la cumpetenza valan tenor il senn.
 
-#### Segund chapitel: L’obligaziun da mantegniment dals geniturs[^340]
+#### Segund chapitel: L’obligaziun da mantegniment dals geniturs[^351]
 
 ##### A. En general
 
-##### I. Object e dimensiun<sup>[^341]</sup>
+##### I. Object e dimensiun<sup>[^352]</sup>
 
-###### Art. 276[^342]
+###### Art. 276[^353]
 
-<sup>1</sup> Il mantegniment consista da tgira, d’educaziun e da pajament en daners.<sup>[^343]</sup>
+<sup>1</sup> Il mantegniment consista da tgira, d’educaziun e da pajament en daners.<sup>[^354]</sup>
 
-<sup>2</sup> Ils geniturs procuran cuminaivlamain, mintga genitur tenor sias forzas, per in mantegniment duì da l’uffant e surpiglian en spezial ils custs da la tgira, da l’educaziun, da la scolaziun e da las mesiras da protecziun da l’uffant.<sup>[^344]</sup>
+<sup>2</sup> Ils geniturs procuran cuminaivlamain, mintga genitur tenor sias forzas, per in mantegniment duì da l’uffant e surpiglian en spezial ils custs da la tgira, da l’educaziun, da la scolaziun e da las mesiras da protecziun da l’uffant.<sup>[^355]</sup>
 
-<sup>3</sup> Ils geniturs èn deliberads da l'obligaziun da mantegniment, uschenavant ch'ins po pretender da l'uffant ch'el paja ses mantegniment ord l'acquist tras sia lavur u cun auters meds finanzials.
+<sup>3</sup> Ils geniturs èn deliberads da l’obligaziun da mantegniment, uschenavant ch’ins po pretender da l’uffant ch’el paja ses mantegniment ord l’acquist tras sia lavur u cun auters meds finanzials.
 
 ##### II. Precedenza da l’obligaziun da mantegniment envers in uffant minoren
 
-###### Art. 276a<sup>[^345]</sup>
+###### Art. 276a<sup>[^356]</sup>
 
 <sup>1</sup> L’obligaziun da mantegniment envers l’uffant minoren ha la precedenza envers las autras obligaziuns da mantegniment dal dretg da famiglia.
 
@@ -3336,39 +3339,41 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 ##### B. Durada
 
-###### Art. 277[^346]
+###### Art. 277[^357]
 
-<sup>1</sup> L’obligaziun da mantegniment dals geniturs dura fin a la maiorennitad da l’uffant.[^347]
+<sup>1</sup> L’obligaziun da mantegniment dals geniturs dura fin a la maiorennitad da l’uffant.[^358]
 
-<sup>2</sup> Sch’el n’ha alura betg anc ina scolaziun adequata, han ils geniturs, uschenavant che quai po vegnir pretendì dad els tenor tuttas circumstanzas, da procurar er vinavant per ses mantegniment, fin ch’ina tala scolaziun po vegnir concludida en moda regulara.[^348]
+<sup>2</sup> Sch’el n’ha alura betg anc ina scolaziun adequata, han ils geniturs, uschenavant che quai po vegnir pretendì dad els tenor tuttas circumstanzas, da procurar er vinavant per ses mantegniment, fin ch’ina tala scolaziun po vegnir concludida en moda regulara.[^359]
 
 ##### C. Geniturs maridads
 
-###### Art. 278[^349]
+###### Art. 278[^360]
 
 <sup>1</sup> Durant la lètg portan ils geniturs ils custs dal mantegniment tenor las disposiziuns dal dretg matrimonial.
 
 <sup>2</sup> Mintga consort è obligà da sustegnair l’auter en moda adequata tar l’adempliment da las obligaziuns da mantegniment vers uffants ch’èn naschids avant la maridaglia.
 
+**<br>**
+
 ##### D. Plant
 
-##### I. Dretg da purtar plant<sup>[^350]</sup>
+##### I. Dretg da purtar plant<sup>[^361]</sup>
 
-###### Art. 279[^351]
+###### Art. 279[^362]
 
 <sup>1</sup> L’uffant po purtar plant cunter il bab u cunter la mamma ubain cunter tuts dus per pretender dad els il mantegniment per il futur e per l’onn che preceda l’inoltraziun dal plant.
 
-<sup>2–3</sup> ...[^352]
+<sup>2–3</sup> ...[^363]
 
 ##### II. e III. ...
 
-###### Art. 280–284[^353]
+###### Art. 280–284[^364]
 
 ##### IV. Fixaziun da la contribuziun da mantegniment
 
 ##### 1. Contribuziun dals geniturs
 
-###### Art. 285<sup>[^354]</sup>
+###### Art. 285<sup>[^365]</sup>
 
 <sup>1</sup> La contribuziun da mantegniment duai correspunder als basegns da l’uffant sco er a la situaziun sociala ed a la capacitad finanziala dals geniturs; en quest connex ston vegnir resguardadas la facultad e las entradas da l’uffant.
 
@@ -3378,7 +3383,7 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 ##### 2. Autras prestaziuns destinadas al mantegniment da l’uffant
 
-###### Art. 285a<sup>[^355]</sup>
+###### Art. 285a<sup>[^366]</sup>
 
 <sup>1</sup> Supplements da famiglia che vegnan pajads al genitur che ha l’obligaziun da mantegniment, ston vegnir pajads supplementarmain a la contribuziun da mantegniment.
 
@@ -3388,19 +3393,19 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 ##### V. Midada da las relaziuns
 
-##### 1. En general<sup>[^356]</sup>
+##### 1. En general<sup>[^367]</sup>
 
-###### Art. 286<sup>[^357]</sup>
+###### Art. 286<sup>[^368]</sup>
 
 <sup>1</sup> La dretgira po ordinar che la contribuziun da mantegniment vegnia senz’auter augmentada u reducida en cas da tschertas midadas dals basegns da l’uffant u da la capacitad finanziala dals geniturs u dals custs da viver.
 
 <sup>2</sup> En cas che las relaziuns sa midan considerablamain fixescha la dretgira danovamain ina contribuziun da mantegniment sin proposta d’in genitur u da l’uffant ubain annullescha quella.
 
-<sup>3</sup> En cas da basegns spezials imprevis da l’uffant po la dretgira obligar ils geniturs da pajar ina contribuziun speziala.[^358]
+<sup>3</sup> En cas da basegns spezials imprevis da l’uffant po la dretgira obligar ils geniturs da pajar ina contribuziun speziala.[^369]
 
 ##### 2. Cas da mancanza
 
-###### Art. 286a<sup>[^359]</sup>
+###### Art. 286a<sup>[^370]</sup>
 
 <sup>1</sup> Sch’igl è vegnì constatà en in contract da mantegniment approvà u en ina decisiun ch’i n’è betg stà pussaivel da fixar ina contribuziun da mantegniment che avess permess da cuvrir il mantegniment adequat da l’uffant e sche las relaziuns dal genitur che ha l’obligaziun da mantegniment èn sa meglieradas extraordinariamain dapi lura, ha l’uffant il dretg da far pajar quest genitur ils imports che mancavan per cuvrir il mantegniment duì durant ils ultims 5 onns che la contribuziun da mantegniment vegniva debitada.
 
@@ -3412,7 +3417,7 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 ##### I. Prestaziuns periodicas
 
-###### Art. 287[^360]
+###### Art. 287[^371]
 
 <sup>1</sup> Contracts da mantegniment daventan obligants per l’uffant pir cun l’approvaziun tras l’autoritad per la protecziun d’uffants.
 
@@ -3422,19 +3427,18 @@ Ils geniturs ed ils uffants debiteschan vicendaivlamain tut agid, tut resguard e
 
 ##### II. Cuntegn dal contract da mantegniment
 
-###### Art. 287a<sup>[^361]</sup>
+###### Art. 287a<sup>[^372]</sup>
 
 Sch’i vegnan fixadas contribuziuns da mantegniment en il contract da mantegniment, stoi vegnir inditgà:
 
 - a. tge entradas e tge facultad da mintga genitur che vegnan resguardadas per la calculaziun;
 - b. tge import ch’è destinà a mintga uffant;
-
 - c. tge import che manca per cuvrir il mantegniment duì da mintga uffant;
 - d. sche ed en tge dimensiun che las contribuziuns da mantegniment vegnan adattadas a las midadas dals custs da viver.
 
-##### III. Indemnisaziun en daners<sup>[^362]</sup>
+##### III. Indemnisaziun en daners<sup>[^373]</sup>
 
-###### Art. 288[^363]
+###### Art. 288[^374]
 
 <sup>1</sup> Sche l’interess da l’uffant giustifitgescha quai, po vegnir fixada ina indemnisaziun en daners per il mantegniment da l’uffant.
 
@@ -3449,9 +3453,9 @@ La cunvegna daventa pir obliganta per l’uffant:
 
 ##### I. Creditur
 
-###### Art. 289[^364]
+###### Art. 289[^375]
 
-<sup>1</sup> Il dretg sin contribuziuns da mantegniment tutga a l’uffant e vegn ademplì – uscheditg che l’uffant è minoren – cun il pajament al represchentant legal da l’uffant u al titular da la tgira genituriala, nun che la dretgira decidia autramain.<sup>[^365]</sup>
+<sup>1</sup> Il dretg sin contribuziuns da mantegniment tutga a l’uffant e vegn ademplì – uscheditg che l’uffant è minoren – cun il pajament al represchentant legal da l’uffant u al titular da la tgira genituriala, nun che la dretgira decidia autramain.<sup>[^376]</sup>
 
 <sup>2</sup> Sche la cuminanza publica procura però per il mantegniment da l’uffant, van las contribuziuns da mantegniment cun tuts dretgs a la cuminanza publica.
 
@@ -3459,7 +3463,7 @@ La cunvegna daventa pir obliganta per l’uffant:
 
 ##### 1. Agid d’incasso
 
-###### Art. 290<sup>[^366]</sup>
+###### Art. 290<sup>[^377]</sup>
 
 <sup>1</sup> Sch’il bab u la mamma n’ademplescha betg l’obligaziun da mantegniment, gida in post spezialisà designà dal dretg chantunal adequatamain e gratuitamain l’uffant, che dumonda quai, tar l’execuziun da la pretensiun da mantegniment.
 
@@ -3467,19 +3471,19 @@ La cunvegna daventa pir obliganta per l’uffant:
 
 ##### 2. Avis als debiturs
 
-###### Art. 291[^367]
+###### Art. 291[^378]
 
 Sch’ils geniturs tralaschan il quità per l’uffant, po la dretgira avisar lur debiturs da prestar ils pajaments dal tuttafatg u per part al represchentant legal da l’uffant.
 
 ##### III. Garanzia
 
-###### Art. 292[^368]
+###### Art. 292[^379]
 
 Sch’ils geniturs tralaschan persistentamain d’ademplir lur obligaziun da mantegniment u sch’i po vegnir supponì ch’els prendian mesiras per fugir u ch’els sfarlattian u laschian svanir lur facultad, als po la dretgira obligar da prestar ina garanzia adequata per las contribuziuns da mantegniment futuras.
 
 ##### G. Dretg public
 
-###### Art. 293[^369]
+###### Art. 293[^380]
 
 <sup>1</sup> Il dretg public fixescha, cun resalva da l’obligaziun da sustegn dals parents, tgi che ha da purtar ils custs dal mantegniment, sche ni ils geniturs ni l’uffant n’èn en cas da surpigliar quels.
 
@@ -3487,7 +3491,7 @@ Sch’ils geniturs tralaschan persistentamain d’ademplir lur obligaziun da man
 
 ##### H. Geniturs da tgira
 
-###### Art. 294[^370]
+###### Art. 294[^381]
 
 <sup>1</sup> Ils geniturs da tgira han il dretg da survegnir ina indemnisaziun adequata sco daners da tgira, uschenavant ch’i n’è betg vegnì fixà insatge auter u sche quai na resulta betg cleramain tras las circumstanzas.
 
@@ -3495,11 +3499,11 @@ Sch’ils geniturs tralaschan persistentamain d’ademplir lur obligaziun da man
 
 ##### J. Dretgs da la mamma betg maridada
 
-###### Art. 295[^371]
+###### Art. 295[^382]
 
 <sup>1</sup>
 
-La mamma po purtar plant cunter il bab u cunter ses ertavels fin il pli tard 1 onn suenter la naschientscha sin indemnisaziun:[^372]
+La mamma po purtar plant cunter il bab u cunter ses ertavels fin il pli tard 1 onn suenter la naschientscha sin indemnisaziun:[^383]
 
 - 1. dals custs da la pagliola;
 - 2. dals custs da mantegniment per almain 4 emnas avant ed almain 8 emnas suenter la naschientscha;
@@ -3509,11 +3513,11 @@ La mamma po purtar plant cunter il bab u cunter ses ertavels fin il pli tard 1 o
 
 <sup>3</sup> Prestaziuns da terzas persunas, sin las qualas la mamma ha il dretg tenor lescha u tenor contract, ston vegnir messas a quint, uschenavant che las circumstanzas giustifitgeschan quai.
 
-#### Terz chapitel: La tgira genituriala[^373]
+#### Terz chapitel: La tgira genituriala[^384]
 
 ##### A. Princips
 
-###### Art. 296[^374]
+###### Art. 296[^385]
 
 <sup>1</sup> La tgira genituriala serva al bainstar da l’uffant.
 
@@ -3523,7 +3527,7 @@ La mamma po purtar plant cunter il bab u cunter ses ertavels fin il pli tard 1 o
 
 ##### A<sup>bis</sup>. Mort d’in genitur
 
-###### Art. 297[^375]
+###### Art. 297[^386]
 
 <sup>1</sup> Sch’ils geniturs han cuminaivlamain la tgira genituriala e sch’in genitur mora, ha il genitur survivent la tgira genituriala.
 
@@ -3531,15 +3535,15 @@ La mamma po purtar plant cunter il bab u cunter ses ertavels fin il pli tard 1 o
 
 ##### A<sup>ter</sup>. Divorzi ed autras proceduras matrimonialas
 
-###### Art. 298[^376]
+###### Art. 298[^387]
 
 <sup>1</sup> En ina procedura da divorzi u en ina procedura per la protecziun da la lètg attribuescha la dretgira la tgira genituriala exclusiva ad in genitur, sche quai è necessari per mantegnair il bainstar da l’uffant.
 
 <sup>2</sup> Ella po er sa restrenscher a reglar la surveglianza da l’uffant, las relaziuns persunalas u la participaziun da mintga genitur a la tgira da l’uffant, sch’i na dat naginas schanzas ch’ils geniturs chattian ina cunvegna en quest reguard.
 
-<sup>2bis</sup> Per la decisiun davart la surveglianza da l’uffant, davart las relaziuns persunalas u davart la participaziun da mintga genitur a la tgira resguarda ella il dretg da l’uffant d’avair relaziuns persunalas regularas cun tuts dus geniturs.<sup>[^377]</sup>
+<sup>2bis</sup> Per la decisiun davart la surveglianza da l’uffant, davart las relaziuns persunalas u davart la participaziun da mintga genitur a la tgira resguarda ella il dretg da l’uffant d’avair relaziuns persunalas regularas cun tuts dus geniturs.<sup>[^388]</sup>
 
-<sup>2ter</sup> En cas d’ina tgira genituriala cuminaivla examinescha el la pussaivladad d’ina tgira alternanta en il senn dal bainstar da l’uffant, sch’in genitur u l’uffant pretenda quai.<sup>[^378]</sup>
+<sup>2ter</sup> En cas d’ina tgira genituriala cuminaivla examinescha el la pussaivladad d’ina tgira alternanta en il senn dal bainstar da l’uffant, sch’in genitur u l’uffant pretenda quai.<sup>[^389]</sup>
 
 <sup>3</sup> El supplitgescha l’autoritad per la protecziun d’uffants da nominar in avugà per l’uffant, sche ni la mamma ni il bab na vegn en dumonda per surpigliar la tgira genituriala.
 
@@ -3547,7 +3551,7 @@ La mamma po purtar plant cunter il bab u cunter ses ertavels fin il pli tard 1 o
 
 ##### I. Decleraziun cuminaivla dals geniturs
 
-###### Art. 298a[^379]
+###### Art. 298a[^390]
 
 <sup>1</sup> Sch’ils geniturs n’èn betg maridads in cun l’auter ed il bab renconuscha l’uffant u sche la relaziun da figlialanza vegn constatada tras ina sentenzia e la tgira genituriala cuminaivla na vegn betg gia disponida il mument da la sentenzia, vegn la tgira genituriala cuminaivla instituida sin basa d’ina decleraziun cuminaivla.
 
@@ -3566,51 +3570,51 @@ En la decleraziun conferman ils geniturs:
 
 ##### II. Decisiun da l’autoritad per la protecziun d’uffants
 
-###### Art. 298b[^380]
+###### Art. 298b[^391]
 
 <sup>1</sup> Sch’in genitur refusa da far la decleraziun davart la tgira genituriala cuminaivla, po l’auter genitur appellar a l’autoritad per la protecziun d’uffants al domicil da l’uffant.
 
 <sup>2</sup> L’autoritad per la protecziun d’uffants dispona la tgira genituriala cuminaivla, nun ch’il bainstar da l’uffant pretendia che la mamma haja vinavant la tgira genituriala exclusiva u che la tgira genituriala exclusiva vegnia attribuida al bab.
 
-<sup>3</sup> Ensemen cun la decisiun davart la tgira genituriala regla l’autoritad per la protecziun d’uffants ils ulteriurs puncts dispitaivels. Resalvà resta il plant sin prestaziun dal mantegniment davant la dretgira cumpetenta; en quest cas decida la dretgira er davart la tgira genituriala sco er davart las ulteriuras dumondas concernent ils uffants.<sup>[^381]</sup>
+<sup>3</sup> Ensemen cun la decisiun davart la tgira genituriala regla l’autoritad per la protecziun d’uffants ils ulteriurs puncts dispitaivels. Resalvà resta il plant sin prestaziun dal mantegniment davant la dretgira cumpetenta; en quest cas decida la dretgira er davart la tgira genituriala sco er davart las ulteriuras dumondas concernent ils uffants.<sup>[^392]</sup>
 
-<sup>3bis</sup> Per la decisiun davart la surveglianza da l’uffant, davart las relaziuns persunalas u davart la participaziun da mintga genitur a la tgira resguarda l’autoritad per la protecziun d’uffants il dretg da l’uffant d’avair relaziuns persunalas regularas cun tuts dus geniturs.<sup>[^382]</sup>
+<sup>3bis</sup> Per la decisiun davart la surveglianza da l’uffant, davart las relaziuns persunalas u davart la participaziun da mintga genitur a la tgira resguarda l’autoritad per la protecziun d’uffants il dretg da l’uffant d’avair relaziuns persunalas regularas cun tuts dus geniturs.<sup>[^393]</sup>
 
-<sup>3ter</sup> En cas d’ina tgira genituriala cuminaivla examinescha ella la pussaivladad d’ina tgira alternanta en il senn dal bainstar da l’uffant, sch’in genitur u l’uffant pretenda quai.<sup>[^383]</sup>
+<sup>3ter</sup> En cas d’ina tgira genituriala cuminaivla examinescha ella la pussaivladad d’ina tgira alternanta en il senn dal bainstar da l’uffant, sch’in genitur u l’uffant pretenda quai.<sup>[^394]</sup>
 
 <sup>4</sup> Sche la mamma è minorenna u sch’ella stat sut curatella cumplessiva, attribuescha l’autoritad per la protecziun d’uffants la tgira genituriala al bab u numna in avugà per l’uffant, tut tenor quai ch’è adattà meglier per mantegnair il bainstar da l’uffant.
 
 ##### III. Plant da paternitad
 
-###### Art. 298c[^384]
+###### Art. 298c[^395]
 
 Sche la dretgira approvescha in plant da paternitad, dispona ella la tgira genituriala cuminaivla, nun ch’il bainstar da l’uffant pretendia che la mamma haja vinavant la tgira genituriala exclusiva u che la tgira genituriala exclusiva vegnia attribuida al bab.
 
 ##### IV. Midada da las relaziuns
 
-###### Art. 298d[^385]
+###### Art. 298d[^396]
 
 <sup>1</sup> Sin giavisch d’in genitur u da l’uffant u d’uffizi regla l’autoritad per la protecziun d’uffants da nov l’attribuziun da la tgira genituriala, sche quai è necessari pervia da midadas essenzialas da las relaziuns per mantegnair il bainstar da l’uffant.
 
 <sup>2</sup> Ella po sa restrenscher a reglar la surveglianza da l’uffant, las relaziuns persunalas u la participaziun da mintga genitur a la tgira da l’uffant.
 
-<sup>3</sup> Resalvà resta il plant sin midada da la contribuziun da mantegniment davant la dretgira cumpetenta; en quest cas regla la dretgira en cas da basegn da nov la tgira genituriala sco er las ulteriuras dumondas concernent ils uffants.<sup>[^386]</sup>
+<sup>3</sup> Resalvà resta il plant sin midada da la contribuziun da mantegniment davant la dretgira cumpetenta; en quest cas regla la dretgira en cas da basegn da nov la tgira genituriala sco er las ulteriuras dumondas concernent ils uffants.<sup>[^397]</sup>
 
 ##### A<sup>quinquies</sup>. Midada da las relaziuns suenter l’adopziun da figliasters en communitads da vita facticas
 
-###### Art. 298e[^387]
+###### Art. 298e[^398]
 
 Sch’ina persuna ha adoptà l’uffant da la persuna, cun la quala ella maina facticamain ina communitad da vita, e sch’i resulta ina midada essenziala da las relaziuns, è applitgabla tenor il senn la disposiziun davart la midada da las relaziuns en cas da renconuschientscha e da sentenzia da paternitad.
 
-##### A<sup>sexies</sup>. Madrastra u padraster<sup>[^388]</sup>
+##### A<sup>sexies</sup>. Madrastra u padraster<sup>[^399]</sup>
 
-###### Art. 299[^389]
+###### Art. 299[^400]
 
 Mintga consort ha da gidar e da represchentar l’auter en moda adequata tar l’execuziun da la tgira genituriala vers ils uffants da l’auter, sche las circumstanzas pretendan quai.
 
-##### A<sup>septies</sup>. Geniturs da tgira<sup>[^390]</sup>
+##### A<sup>septies</sup>. Geniturs da tgira<sup>[^401]</sup>
 
-###### Art. 300[^391]
+###### Art. 300[^402]
 
 <sup>1</sup> Sch’in uffant vegn confidà a terzas persunas per la tgira, represchentan ellas, cun resalva d’ordinaziuns divergentas, ils geniturs concernent l’execuziun da la tgira genituriala, uschenavant che quai è inditgà per ademplir correctamain lur incumbensa.
 
@@ -3620,7 +3624,7 @@ Mintga consort ha da gidar e da represchentar l’auter en moda adequata tar l�
 
 ##### I. En general
 
-###### Art. 301[^392]
+###### Art. 301[^403]
 
 <sup>1</sup> Ils geniturs èn responsabels per la tgira e per l’educaziun en vista al bainstar da l’uffant e prendan las decisiuns necessarias cun resalva da l’abilitad d’agir da l’uffant sez.
 
@@ -3629,7 +3633,7 @@ Mintga consort ha da gidar e da represchentar l’auter en moda adequata tar l�
 Il genitur che assista l’uffant po decider sulet, sche:
 
 - 1. i sa tracta d’affars quotidians u urgents;
-- 2. l’auter genitur n’è betg cuntanschibel cun meds raschunaivels.[^393]
+- 2. l’auter genitur n’è betg cuntanschibel cun meds raschunaivels.[^404]
 
 <sup>2</sup> L’uffant sto obedir als geniturs; ils geniturs concedan a l’uffant tenor sia madirezza la libertad correspundenta per furmar sia vita, ed en fatgs relevants resguardan els sia opiniun tant sco pussaivel.
 
@@ -3639,7 +3643,7 @@ Il genitur che assista l’uffant po decider sulet, sche:
 
 ##### II. Determinaziun dal lieu da dimora
 
-###### Art. 301a[^394]
+###### Art. 301a[^405]
 
 <sup>1</sup> La tgira genituriala includa il dretg da determinar il lieu da dimora da l’uffant.
 
@@ -3656,9 +3660,9 @@ Sch’ils geniturs han cuminaivlamain la tgira genituriala e sch’in genitur vu
 
 <sup>5</sup> Sche necessari e mantegnend il bainstar da l’uffant sa cunvegnan ils geniturs davart in’adattaziun da la regulaziun da la tgira genituriala, da la surveglianza da l’uffant, da las relaziuns persunalas e da la participaziun da mintga genitur a la tgira da l’uffant. Sch’els na chattan nagina cunvegna, decida la dretgira u l’autoritad per la protecziun d’uffants.
 
-##### III. Educaziun<sup>[^395]</sup>
+##### III. Educaziun<sup>[^406]</sup>
 
-###### Art. 302[^396]
+###### Art. 302[^407]
 
 <sup>1</sup> Ils geniturs han d’educar l’uffant tenor lur relaziuns sco er da promover e da proteger ses svilup corporal, spiertal e moral.
 
@@ -3666,9 +3670,9 @@ Sch’ils geniturs han cuminaivlamain la tgira genituriala e sch’in genitur vu
 
 <sup>3</sup> Per quest intent duain els collavurar en moda adattada cun la scola e – nua che las circumstanzas pretendan quai – cun las instituziuns publicas e d’utilitad publica da l’agid per la giuventetgna.
 
-##### IV. Educaziun religiusa<sup>[^397]</sup>
+##### IV. Educaziun religiusa<sup>[^408]</sup>
 
-###### Art. 303[^398]
+###### Art. 303[^409]
 
 <sup>1</sup> Ils geniturs decidan davart l’educaziun religiusa da l’uffant.
 
@@ -3676,45 +3680,45 @@ Sch’ils geniturs han cuminaivlamain la tgira genituriala e sch’in genitur vu
 
 <sup>3</sup> L’uffant che ha cumplenì il 16avel onn da vegliadetgna ha il dretg da decider sez davart sia confessiun.
 
-**<br>**
+<br>
 
 ##### V. Represchentanza
 
 ##### 1. Vers terzas persunas
 
-##### a. En general<sup>[^399]</sup>
+##### a. En general<sup>[^410]</sup>
 
-###### Art. 304[^400]
+###### Art. 304[^411]
 
-<sup>1</sup> Tenor la lescha represchentan ils geniturs l’uffant vers terzas persunas entaifer ils limits da lur tgira genituriala.[^401]
+<sup>1</sup> Tenor la lescha represchentan ils geniturs l’uffant vers terzas persunas entaifer ils limits da lur tgira genituriala.[^412]
 
-<sup>2</sup> Sche tuts dus geniturs èn titulars da la tgira genituriala‚ dastgan terzas persunas da buna fai premetter che mintga genitur ageschia en enclegientscha cun l’auter.[^402]
+<sup>2</sup> Sche tuts dus geniturs èn titulars da la tgira genituriala‚ dastgan terzas persunas da buna fai premetter che mintga genitur ageschia en enclegientscha cun l’auter.[^413]
 
-<sup>3</sup> Represchentond l’uffant na dastgan ils geniturs surpigliar naginas cauziuns, constituir naginas fundaziuns e far naginas donaziuns, cun excepziun dals regals occasiunals usitads.[^403]
+<sup>3</sup> Represchentond l’uffant na dastgan ils geniturs surpigliar naginas cauziuns, constituir naginas fundaziuns e far naginas donaziuns, cun excepziun dals regals occasiunals usitads.[^414]
 
-##### b. Posiziun giuridica da l’uffant<sup>[^404]</sup>
+##### b. Posiziun giuridica da l’uffant<sup>[^415]</sup>
 
-###### Art. 305[^405]
+###### Art. 305[^416]
 
-<sup>1</sup> L’uffant ch’è abel da giuditgar e ch’è suttamess a la tgira genituriala po surpigliar dretgs ed obligaziuns ed exercitar dretgs persunals inalienabels tras agens acts en il rom dal dretg da persunas.[^406]
+<sup>1</sup> L’uffant ch’è abel da giuditgar e ch’è suttamess a la tgira genituriala po surpigliar dretgs ed obligaziuns ed exercitar dretgs persunals inalienabels tras agens acts en il rom dal dretg da persunas.[^417]
 
 <sup>2</sup> La facultad da l’uffants stat buna per sias obligaziuns, senza resguardar ils dretgs dals geniturs sin questa facultad.
 
 ##### 2. Entaifer la cuminanza famigliara
 
-###### Art. 306[^407]
+###### Art. 306[^418]
 
-<sup>1</sup> Sch’els èn abels da giuditgar, pon uffants sut tgira genituriala agir – cun il consentiment dals geniturs – per la cuminanza famigliara; en quest cas n’obligheschan els betg sasezs, mabain ils geniturs.[^408]
+<sup>1</sup> Sch’els èn abels da giuditgar, pon uffants sut tgira genituriala agir – cun il consentiment dals geniturs – per la cuminanza famigliara; en quest cas n’obligheschan els betg sasezs, mabain ils geniturs.[^419]
 
-<sup>2</sup> Sch’ils geniturs èn impedids d’agir u sch’els han en in affar interess che s’opponan a quels da l’uffant, nominescha l’autoritad per la protecziun d’uffants in procuratur u regla sezza quest affar.[^409]
+<sup>2</sup> Sch’ils geniturs èn impedids d’agir u sch’els han en in affar interess che s’opponan a quels da l’uffant, nominescha l’autoritad per la protecziun d’uffants in procuratur u regla sezza quest affar.[^420]
 
-<sup>3</sup> En cas d’ina collisiun d’interess croda la cumpetenza dals geniturs en l’affar correspundent tenor la lescha.[^410]
+<sup>3</sup> En cas d’ina collisiun d’interess croda la cumpetenza dals geniturs en l’affar correspundent tenor la lescha.[^421]
 
 ##### C. Protecziun dals uffants
 
 ##### I. Mesiras adattadas
 
-###### Art. 307[^411]
+###### Art. 307[^422]
 
 <sup>1</sup> Sch’il bainstar da l’uffant è periclità e sch’ils geniturs na procuran betg sezs per remedura u sch’els n’èn betg en cas da far quai, prenda l’autoritad per la protecziun d’uffants las mesiras necessarias per la protecziun da l’uffant.
 
@@ -3722,23 +3726,21 @@ Sch’ils geniturs han cuminaivlamain la tgira genituriala e sch’in genitur vu
 
 <sup>3</sup> Ella po admonir en spezial ils geniturs, ils geniturs da tgira u l’uffant ed als dar tschertas instrucziuns per la tgira, per l’educaziun u per la scolaziun e designar ina persuna u in post adattà che ha il dretg da prender invista e da survegnir infurmaziuns.
 
-##### II. Curatella<sup>[^412]</sup>
+##### II. Curatella<sup>[^423]</sup>
 
-###### Art. 308[^413]
+###### Art. 308[^424]
 
 <sup>1</sup> Sche las relaziuns pretendan quai, numna l’autoritad per la protecziun d’uffants in procuratur per l’uffant che sustegna ils geniturs cun pled e fatg en lur tgira per l’uffant.
 
-<sup>2</sup> Ella po surdar al procuratur cumpetenzas spezialas, cunzunt da represchentar l’uffant per laschar constatar la paternitad, per far valair ses dretgs da mantegniment ed auters dretgs e da survegliar las relaziuns persunalas.[^414]
+<sup>2</sup> Ella po surdar al procuratur cumpetenzas spezialas, cunzunt da represchentar l’uffant per laschar constatar la paternitad, per far valair ses dretgs da mantegniment ed auters dretgs e da survegliar las relaziuns persunalas.[^425]
 
 <sup>3</sup> La tgira genituriala po vegnir limitada correspundentamain.
 
-**<br>**
+###### Art. 309[^426]
 
-###### Art. 309[^415]
+##### III. Aboliziun dal dretg da decider davart il lieu da dimora<sup>[^427]</sup>
 
-##### III. Aboliziun dal dretg da decider davart il lieu da dimora<sup>[^416]</sup>
-
-###### Art. 310[^417]
+###### Art. 310[^428]
 
 <sup>1</sup> Sche la periclitaziun da l’uffant na po betg vegnir evitada autramain, sto l’autoritad per la protecziun d’uffants prender davent l’uffant dals geniturs u da terzas persunas, sch’el sa chatta tar talas, e plazzar l’uffant en moda adequata.
 
@@ -3748,33 +3750,35 @@ Sch’ils geniturs han cuminaivlamain la tgira genituriala e sch’in genitur vu
 
 ##### IV. Retratga da la tgira genituriala
 
-##### 1. D’uffizi<sup>[^418]</sup>
+##### 1. D’uffizi<sup>[^429]</sup>
 
-###### Art. 311[^419]
+###### Art. 311[^430]
 
 <sup>1</sup>
 
-Sche autras mesiras per la protecziun dals uffants n’han gì nagin success u sch’ellas paran dad esser insuffizientas da bel principi, retira l’autoritad per la protecziun d’uffants la tgira genituriala:[^420]
+Sche autras mesiras per la protecziun dals uffants n’han gì nagin success u sch’ellas paran dad esser insuffizientas da bel principi, retira l’autoritad per la protecziun d’uffants la tgira genituriala:[^431]
 
-- 1.[^421] sch’ils geniturs n’èn betg en cas d’exequir la tgira genituriala pervia da mancanza d’experientscha, pervia da malsogna, pervia da mendas, pervia d’absenza, pervia da violenza u pervia da motivs sumegliants;
+- 1.[^432] sch’ils geniturs n’èn betg en cas d’exequir la tgira genituriala pervia da mancanza d’experientscha, pervia da malsogna, pervia da mendas, pervia d’absenza, pervia da violenza u pervia da motivs sumegliants;
 - 2. sch’ils geniturs n’èn betg s’occupads seriusamain da l’uffant u han violà malamain lur obligaziuns vers l’uffant.
 
 <sup>2</sup> Sche tuts dus geniturs vegnan privads da la tgira genituriala, survegnan ils uffants in avugà.
 
 <sup>3</sup> Cun resalva da disposiziuns expressivamain cuntrarias vala la retratga da la tgira genituriala per tut ils uffants, er per quels ch’èn naschids suenter la retratga.
 
-##### 2. Cun il consentiment dals geniturs<sup>[^422]</sup>
+**<br>**
 
-###### Art. 312[^423]
+##### 2. Cun il consentiment dals geniturs<sup>[^433]</sup>
 
-L’autoritad per la protecziun d’uffants retira la tgira genituriala:[^424]
+###### Art. 312[^434]
+
+L’autoritad per la protecziun d’uffants retira la tgira genituriala:[^435]
 
 - 1. sch’ils geniturs dumondan quai per motivs relevants;
 - 2. sch’els han dà lur consentiment per l’adopziun futura da l’uffant tras terzas persunas anonimas.
 
 ##### V. Midada da las relaziuns
 
-###### Art. 313[^425]
+###### Art. 313[^436]
 
 <sup>1</sup> Sche las relaziuns sa midan, ston las mesiras per la protecziun dals uffants vegnir adattadas a la nova situaziun.
 
@@ -3784,7 +3788,7 @@ L’autoritad per la protecziun d’uffants retira la tgira genituriala:[^424]
 
 ##### 1. En general
 
-###### Art. 314[^426]
+###### Art. 314[^437]
 
 <sup>1</sup> Las disposiziuns davart la procedura davant l’autoritad per la protecziun da creschids èn applitgablas tenor il senn.
 
@@ -3794,7 +3798,7 @@ L’autoritad per la protecziun d’uffants retira la tgira genituriala:[^424]
 
 ##### 2. Audiziun da l’uffant
 
-###### Art. 314a[^427]
+###### Art. 314a[^438]
 
 <sup>1</sup> L’uffant vegn tadlà persunalmain en moda adattada da l’autoritad per la protecziun d’uffants u d’ina terza persuna incumbensada, nun che sia vegliadetgna u auters motivs relevants s’opponian a quai.
 
@@ -3804,7 +3808,7 @@ L’autoritad per la protecziun d’uffants retira la tgira genituriala:[^424]
 
 ##### 3. Represchentanza da l’uffant
 
-###### Art. 314a<sup>bis</sup>[^428]
+###### Art. 314a<sup>bis</sup>[^439]
 
 <sup>1</sup> L’autoritad per la protecziun d’uffants ordinescha sche necessari la represchentanza da l’uffant e designescha sco procuratur ina persuna che ha experientscha en dumondas da provediment e da dretg.
 
@@ -3819,7 +3823,7 @@ L’autoritad per la protecziun d’uffants examinescha, sch’ella duai ordinar
 
 ##### 4. Plazzament en in institut serrà u en ina clinica psichiatrica
 
-###### Art. 314b[^429]
+###### Art. 314b[^440]
 
 <sup>1</sup> Sche l’uffant sto vegnir plazzà en in institut serrà u en ina clinica psichiatrica, èn applitgablas las disposiziuns da la protecziun da creschids davart il plazzament per motivs da provediment tenor il senn.
 
@@ -3827,19 +3831,19 @@ L’autoritad per la protecziun d’uffants examinescha, sch’ella duai ordinar
 
 ##### 5. Dretgs d’annunzia
 
-###### Art. 314c[^430]
+###### Art. 314c[^441]
 
 <sup>1</sup> Mintga persuna po far in’annunzia a l’autoritad per la protecziun d’uffants, sche l’integritad corporala, psichica u sexuala d’in uffant para dad esser periclitada.
 
-<sup>2</sup> Sch’ina annunzia è en l’interess da l’uffant, han er persunas ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer[^431] il dretg da far in’annunzia. Questa disposiziun na vala betg per las persunas auxiliaras ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer.
+<sup>2</sup> Sch’ina annunzia è en l’interess da l’uffant, han er persunas ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer[^442] il dretg da far in’annunzia. Questa disposiziun na vala betg per las persunas auxiliaras ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer.
 
 ##### 6. Obligaziuns d’annunzia
 
-###### Art. 314d[^432]
+###### Art. 314d[^443]
 
 <sup>1</sup>
 
-Uschenavant ch’ellas n’èn betg suttamessas al secret professiunal tenor il Cudesch penal svizzer[^433], èn las suandantas persunas obligadas da far in’annunzia, sch’i existan indizis concrets che l’integritad corporala, psichica u sexuala d’in uffant saja periclitada e sch’ellas na pon betg eliminar la periclitaziun en il rom da lur activitad:
+Uschenavant ch’ellas n’èn betg suttamessas al secret professiunal tenor il Cudesch penal svizzer[^444], èn las suandantas persunas obligadas da far in’annunzia, sch’i existan indizis concrets che l’integritad corporala, psichica u sexuala d’in uffant saja periclitada e sch’ellas na pon betg eliminar la periclitaziun en il rom da lur activitad:
 
 - 1. persunas spezialisadas dals secturs medischina, psicologia, tgira, assistenza, educaziun, furmaziun, cussegliaziun sociala, religiun e sport, che han regularmain contact cun uffants en il rom da lur activitad professiunala;
 - 2. persunas che vegnan a savair d’in tal cas en il rom da lur activitad uffiziala.
@@ -3850,23 +3854,23 @@ Uschenavant ch’ellas n’èn betg suttamessas al secret professiunal tenor il 
 
 ##### 7. Cooperaziun ed agid uffizial
 
-###### Art. 314e[^434]
+###### Art. 314e[^445]
 
 <sup>1</sup> Las persunas participadas a la procedura e terzas persunas èn obligadas da cooperar tar l’examinaziun dals fatgs. L’autoritad per la protecziun d’uffants prenda las mesiras ch’èn necessarias per proteger ils interess degns da vegnir protegids. Sche necessari ordinescha ella la realisaziun obligatorica da l’obligaziun da cooperar.
 
-<sup>2</sup> Las persunas ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer[^435] han il dretg da cooperar, senza ch’ellas stoppian l’emprim sa laschar liberar dal secret professiunal. Questa disposiziun na vala betg per las persunas auxiliaras ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer.
+<sup>2</sup> Las persunas ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer[^446] han il dretg da cooperar, senza ch’ellas stoppian l’emprim sa laschar liberar dal secret professiunal. Questa disposiziun na vala betg per las persunas auxiliaras ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer.
 
-<sup>3</sup> Las persunas ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer èn obligadas da cooperar, sche la persuna cun dretg a secretezza las ha autorisadas da far quai u sche l’autoritad da surveglianza las ha liberadas dal secret professiunal sin dumonda da l’autoritad per la protecziun d’uffants. L’artitgel 13 da la Lescha dals 23 da zercladur 2000[^436] davart las advocatas ed ils advocats resta resalvada.
+<sup>3</sup> Las persunas ch’èn suttamessas al secret professiunal tenor il Cudesch penal svizzer èn obligadas da cooperar, sche la persuna cun dretg a secretezza las ha autorisadas da far quai u sche l’autoritad da surveglianza las ha liberadas dal secret professiunal sin dumonda da l’autoritad per la protecziun d’uffants. L’artitgel 13 da la Lescha dals 23 da zercladur 2000[^447] davart las advocatas ed ils advocats resta resalvada.
 
 <sup>4</sup> Las autoritads administrativas e las dretgiras consegnan las actas necessarias, fan rapports e dattan infurmaziuns, nun che interess degns da vegnir protegids s’opponian a quai.
 
 ##### VII. Cumpetenza
 
-##### 1. En general<sup>[^437]</sup>
+##### 1. En general<sup>[^448]</sup>
 
-###### Art. 315[^438]
+###### Art. 315[^449]
 
-<sup>1</sup> Las mesiras per la protecziun dals uffants vegnan ordinadas da l’autoritad per la protecziun d’uffants al domicil da l’uffant.[^439]
+<sup>1</sup> Las mesiras per la protecziun dals uffants vegnan ordinadas da l’autoritad per la protecziun d’uffants al domicil da l’uffant.[^450]
 
 <sup>2</sup> Sche l’uffant viva tar geniturs da tgira u uschiglio ordaifer la cuminanza famigliara dals geniturs u sch’i nascha in privel dal retard, èn cumpetentas er las autoritads dal lieu, nua che l’uffant sa trategna.
 
@@ -3876,22 +3880,24 @@ Uschenavant ch’ellas n’èn betg suttamessas al secret professiunal tenor il 
 
 ##### a. Cumpetenza da la dretgira
 
-###### Art. 315a[^440]
+###### Art. 315a[^451]
 
-<sup>1</sup> Sche la dretgira, ch’è cumpetenta per il divorzi u per la protecziun da la cuminanza conjugala, sto concepir las relaziuns dals geniturs cun ils uffants, prenda ella er las mesiras necessarias per la protecziun dals uffants ed incumbensescha l’autoritad per la protecziun d’uffants cun l’execuziun.[^441]
+<sup>1</sup> Sche la dretgira, ch’è cumpetenta per il divorzi u per la protecziun da la cuminanza conjugala, sto concepir las relaziuns dals geniturs cun ils uffants, prenda ella er las mesiras necessarias per la protecziun dals uffants ed incumbensescha l’autoritad per la protecziun d’uffants cun l’execuziun.[^452]
 
 <sup>2</sup> Mesiras existentas per la protecziun dals uffants po er la dretgira adattar a las novas relaziuns.
 
 <sup>3</sup>
 
-L’autoritad per la protecziun d’uffants salva dentant il dretg:[^442]
+L’autoritad per la protecziun d’uffants salva dentant il dretg:[^453]
 
 - 1. da cuntinuar cun ina procedura per la protecziun dals uffants ch’è vegnida iniziada avant la procedura giudiziala;
 - 2. d’ordinar las mesiras ch’èn immediatamain necessarias per la protecziun dals uffants, sche la dretgira n’è eventualmain betg en cas da las prender ad ura.
 
+<br>
+
 ##### b. Midadas d’ordinaziuns giudizialas
 
-###### Art. 315b[^443]
+###### Art. 315b[^454]
 
 <sup>1</sup>
 
@@ -3901,49 +3907,47 @@ Per midar ordinaziuns giudizialas davart l’attribuziun dals uffants e davart l
 - 2. en la procedura per midar la sentenzia da divorzi tenor las prescripziuns davart il divorzi;
 - 3. en la procedura per midar las mesiras per proteger la lètg; las prescripziuns davart il divorzi èn applitgablas tenor il senn.
 
-<sup>2</sup> En ils auters cas è cumpetenta l’autoritad per la protecziun d’uffants.[^444]
+<sup>2</sup> En ils auters cas è cumpetenta l’autoritad per la protecziun d’uffants.[^455]
 
 ##### VIII. Surveglianza dals uffants confidads
 
-###### Art. 316[^445]
+###### Art. 316[^456]
 
 <sup>1</sup> Tgi che prenda si uffants confidads, basegna ina permissiun da l’autoritad per la protecziun d’uffants u d’in auter post designà dal dretg chantunal dal lieu da domicil e suttastat a sia surveglianza.
 
-<sup>1bis</sup> Sch’in uffant confidà vegn recepì cun l’intent d’ina adopziun posteriura, è cumpetenta in’unica autoritad chantunala.[^446]
+<sup>1bis</sup> Sch’in uffant confidà vegn recepì cun l’intent d’ina adopziun posteriura, è cumpetenta in’unica autoritad chantunala.[^457]
 
 <sup>2</sup> Il Cussegl federal decretescha las prescripziuns executivas.
 
 ##### IX. Collavuraziun en la protecziun da la giuventetgna
 
-###### Art. 317[^447]
+###### Art. 317[^458]
 
 Cun prescripziuns adattadas garanteschan ils chantuns la collavuraziun correspundenta da las autoritads e dals posts en il sectur da la protecziun dals uffants tenor il dretg civil, dal dretg penal per giuvenils e da l’ulteriura protecziun da la giuventetgna.
 
-#### Quart chapitel: La facultad da l’uffant[^448]
+#### Quart chapitel: La facultad da l’uffant[^459]
 
 ##### A. Administraziun
 
-###### Art. 318[^449]
+###### Art. 318[^460]
 
 <sup>1</sup> Ils geniturs han il dretg e l’obligaziun d’administrar la facultad da l’uffant uschè ditg ch’els disponan da la tgira genituriala.
 
-<sup>2</sup> Sch’in genitur mora, sto il genitur survivent inoltrar a l’autoritad per la protecziun d’uffants in inventari davart la facultad da l’uffant.[^450]
+<sup>2</sup> Sch’in genitur mora, sto il genitur survivent inoltrar a l’autoritad per la protecziun d’uffants in inventari davart la facultad da l’uffant.[^461]
 
-<sup>3</sup> Sche l’autoritad per la protecziun d’uffants è da l’avis che quai saja inditgà tenor il gener e tenor la grondezza da la facultad da l’uffant sco er tenor las relaziuns persunalas dals geniturs, ordinescha ella l’inventarisaziun u la preschentaziun periodica d’in rendaquint e d’in rapport.[^451]
+<sup>3</sup> Sche l’autoritad per la protecziun d’uffants è da l’avis che quai saja inditgà tenor il gener e tenor la grondezza da la facultad da l’uffant sco er tenor las relaziuns persunalas dals geniturs, ordinescha ella l’inventarisaziun u la preschentaziun periodica d’in rendaquint e d’in rapport.[^462]
 
 ##### B. Utilisaziun dals retgavs
 
-###### Art. 319[^452]
+###### Art. 319[^463]
 
 <sup>1</sup> Ils geniturs dastgan duvrar ils retgavs da la facultad da l’uffant per il mantegniment, per l’educaziun e per la scolaziun da l’uffant ed – uschenavant che quai è giustifitgà – er per ils basegns da la chasada.
 
 <sup>2</sup> In surpli va a la facultad da l’uffant.
 
-**<br>**
-
 ##### C. Consumaziun parziala da la facultad da l’uffant
 
-###### Art. 320[^453]
+###### Art. 320[^464]
 
 <sup>1</sup> Indemnisaziuns en daners‚ indemnisaziuns da donns e prestaziuns sumegliantas dastgan vegnir duvradas en ratas per il mantegniment da l’uffant tenor ils basegns currents.
 
@@ -3953,7 +3957,7 @@ Cun prescripziuns adattadas garanteschan ils chantuns la collavuraziun correspun
 
 ##### I. Donaziuns
 
-###### Art. 321[^454]
+###### Art. 321[^465]
 
 <sup>1</sup> Ils geniturs na dastgan betg duvrar retgavs da la facultad da l’uffant, sch’i sa tracta da donaziuns fatgas als uffants cun questa cundiziun expressiva u cun la cundiziun ch’ils daners stoppian vegnir plazzads uschia ch’els portan tschains en lur favur u sco daners da respargn.
 
@@ -3961,7 +3965,7 @@ Cun prescripziuns adattadas garanteschan ils chantuns la collavuraziun correspun
 
 ##### II. Part obligatorica
 
-###### Art. 322[^455]
+###### Art. 322[^466]
 
 <sup>1</sup> Tras ina disposiziun per causa da mort po la part obligatorica da l’uffant er vegnir exclusa da l’administraziun tras ils geniturs.
 
@@ -3969,7 +3973,7 @@ Cun prescripziuns adattadas garanteschan ils chantuns la collavuraziun correspun
 
 ##### III. Acquist tras la lavur, facultad commerziala
 
-###### Art. 323[^456]
+###### Art. 323[^467]
 
 <sup>1</sup> Ils uffants administreschan e giaudan quai ch’els gudognan cun lur atgna lavur e quai ch’els obtegnan da lur geniturs da lur facultad per exequir ina professiun u in agen mastergn.
 
@@ -3979,7 +3983,7 @@ Cun prescripziuns adattadas garanteschan ils chantuns la collavuraziun correspun
 
 ##### I. Mesiras adattadas
 
-###### Art. 324[^457]
+###### Art. 324[^468]
 
 <sup>1</sup> Sche l’administraziun conscienziusa n’è betg garantida suffizientamain, prenda l’autoritad per la protecziun d’uffants las mesiras adattadas per proteger la facultad da l’uffant.
 
@@ -3989,7 +3993,7 @@ Cun prescripziuns adattadas garanteschan ils chantuns la collavuraziun correspun
 
 ##### II. Retratga da l’administraziun
 
-###### Art. 325[^458]
+###### Art. 325[^469]
 
 <sup>1</sup> Sch’i na dat betg in’autra pussaivladad d’impedir che la facultad da l’uffant vegnia messa en privel, surdat l’autoritad per la protecziun d’uffants l’administraziun ad in procuratur.
 
@@ -4001,13 +4005,13 @@ Cun prescripziuns adattadas garanteschan ils chantuns la collavuraziun correspun
 
 ##### I. Restituziun
 
-###### Art. 326[^459]
+###### Art. 326[^470]
 
 Cur che la tgira genituriala u l’administraziun dals geniturs va a fin, han els da surdar la facultad da l’uffant sin fundament d’in rendaquint als uffants maiorens ubain a lur represchentant legal.
 
 ##### II. Responsabladad
 
-###### Art. 327[^460]
+###### Art. 327[^471]
 
 <sup>1</sup> Ils geniturs èn responsabels per la restituziun, sco sch’els fissan mandataris.
 
@@ -4015,7 +4019,7 @@ Cur che la tgira genituriala u l’administraziun dals geniturs va a fin, han el
 
 <sup>3</sup> Els n’han betg d’indemnisar ils imports ch’els han duvrà entaifer ils limits da lur dretg per ils uffants u per la chasada.
 
-#### Tschintgavel chapitel:[^461] Persunas minorennas sut avugadia
+#### Tschintgavel chapitel:[^472] Persunas minorennas sut avugadia
 
 ##### A. Princip
 
@@ -4047,25 +4051,23 @@ L’uffant sut avugà ha la medema posiziun giuridica sco l’uffant sut tgira g
 
 ##### A. Persunas che han in’obligaziun da sustegn
 
-###### Art. 328[^462]
+###### Art. 328[^473]
 
 <sup>1</sup> Tgi che viva en relaziuns finanzialas favuraivlas è obligà da sustegnair parents en lingia ascendenta e descendenta che vegnissan en miseria senza quest sustegn.
 
-<sup>2</sup> L’obligaziun da mantegniment dals geniturs, dal consort u dal partenari registrà resta resalvada.[^463]
+<sup>2</sup> L’obligaziun da mantegniment dals geniturs, dal consort u dal partenari registrà resta resalvada.[^474]
 
-**<br>**
-
-##### B. Dimensiun e far valair il sustegn<sup>[^464]</sup>
+##### B. Dimensiun e far valair il sustegn<sup>[^475]</sup>
 
 ###### Art. 329
 
 <sup>1</sup> Il dretg da survegnir sustegn sto vegnir fatg valair vers las persunas obligadas tenor lur successiun en il dretg d’ierta; a la persuna basegnusa sto vegnir prestà quai ch’è necessari per ses mantegniment e che correspunda a las relaziuns da las persunas ch’èn obligadas a quest sustegn.
 
-<sup>1bis</sup> In dretg da survegnir sustegn na po betg vegnir fatg valair, sche la situaziun d’urgenza è resultada pervia d’ina reducziun da l’activitad da gudogn per tgirar ils agens uffants.<sup>[^465]</sup>
+<sup>1bis</sup> In dretg da survegnir sustegn na po betg vegnir fatg valair, sche la situaziun d’urgenza è resultada pervia d’ina reducziun da l’activitad da gudogn per tgirar ils agens uffants.<sup>[^476]</sup>
 
-<sup>2</sup> Sch’i para – per circumstanzas particularas – dad esser malgist da pretender prestaziuns d’ina persuna ch’è obligada a quest sustegn, po la dretgira reducir u abolir l’obligaziun da sustegn.[^466]
+<sup>2</sup> Sch’i para – per circumstanzas particularas – dad esser malgist da pretender prestaziuns d’ina persuna ch’è obligada a quest sustegn, po la dretgira reducir u abolir l’obligaziun da sustegn.[^477]
 
-<sup>3</sup> Las disposiziuns concernent il plant da mantegniment da l’uffant e concernent il transferiment da ses dretg da mantegniment sin la cuminanza publica vegnan applitgadas correspundentamain.[^467]
+<sup>3</sup> Las disposiziuns concernent il plant da mantegniment da l’uffant e concernent il transferiment da ses dretg da mantegniment sin la cuminanza publica vegnan applitgadas correspundentamain.[^478]
 
 ##### C. Mantegniment d’uffants chattads
 
@@ -4083,7 +4085,7 @@ L’uffant sut avugà ha la medema posiziun giuridica sco l’uffant sut tgira g
 
 <sup>1</sup> Sche persunas che vivan en ina chasada cuminaivla han tenor las prescripziuns da la lescha u tenor cunvegnientscha ubain tenor isanza in chau da la famiglia, ha quel l’autoritad da chasa.
 
-<sup>2</sup> L’autoritad da chasa s’extenda sin tuttas persunas che vivan en la chasada cuminaivla sco parents[^468] e quinads u sin fundament d’in contract sco lavurant u en ina posiziun sumeglianta.[^469]
+<sup>2</sup> L’autoritad da chasa s’extenda sin tuttas persunas che vivan en la chasada cuminaivla sco parents[^479] e quinads u sin fundament d’in contract sco lavurant u en ina posiziun sumeglianta.[^480]
 
 ##### B. Effect
 
@@ -4097,13 +4099,15 @@ L’uffant sut avugà ha la medema posiziun giuridica sco l’uffant sut tgira g
 
 <sup>3</sup> Il chau da la famiglia ha da tegnair en salv las chaussas appurtadas dals cussedents e las ha da segirar cunter donns cun il medem quità sco sias atgnas.
 
+**<br>**
+
 ##### II. Responsabladad
 
 ###### Art. 333
 
-<sup>1</sup> Sch’in cussedent ch’è minoren u che ha in impediment spiertal, che stat sut curatella cumplessiva u che patescha d’in disturbi psichic chaschuna in donn, è il chau da la famiglia responsabel per quai, nun ch’el possia cumprovar d’avair exequì la surveglianza en moda usitada e cun l’attenziun che vegn pretendida tenor las circumstanzas.[^470]
+<sup>1</sup> Sch’in cussedent ch’è minoren u che ha in impediment spiertal, che stat sut curatella cumplessiva u che patescha d’in disturbi psichic chaschuna in donn, è il chau da la famiglia responsabel per quai, nun ch’el possia cumprovar d’avair exequì la surveglianza en moda usitada e cun l’attenziun che vegn pretendida tenor las circumstanzas.[^481]
 
-<sup>2</sup> Il chau da la famiglia è obligà da procurar ch’in cussedent che ha in impediment spiertal u che patescha d’in disturbi psichic na chaschunia betg in privel u in donn per el sez u per auters.[^471]
+<sup>2</sup> Il chau da la famiglia è obligà da procurar ch’in cussedent che ha in impediment spiertal u che patescha d’in disturbi psichic na chaschunia betg in privel u in donn per el sez u per auters.[^482]
 
 <sup>3</sup> En cas da basegn duai el sa drizzar a l’autoritad cumpetenta, per che las mesiras necessarias possian vegnir prendidas.
 
@@ -4111,15 +4115,15 @@ L’uffant sut avugà ha la medema posiziun giuridica sco l’uffant sut tgira g
 
 ##### 1. Premissas
 
-###### Art. 334[^472]
+###### Art. 334[^483]
 
-<sup>1</sup> Uffants u biadis maiorens che vivan en la medema chasada cun lur geniturs u cun lur tattas e cun lur tats e che han sustegnì la cuminanza cun lur lavur u cun lur entradas, pon pretender per quai ina indemnisaziun adequata.[^473]
+<sup>1</sup> Uffants u biadis maiorens che vivan en la medema chasada cun lur geniturs u cun lur tattas e cun lur tats e che han sustegnì la cuminanza cun lur lavur u cun lur entradas, pon pretender per quai ina indemnisaziun adequata.[^484]
 
 <sup>2</sup> En cas da dispita decida la dretgira davart l’autezza da l’indemnisaziun, davart sia garanzia e davart la moda e maniera dal pajament.
 
 ##### 2. Far valair il dretg
 
-###### Art. 334<sup>bis</sup>[^474]
+###### Art. 334<sup>bis</sup>[^485]
 
 <sup>1</sup> L’indemnisaziun che tutga als uffants u als biadis po vegnir fatga valair cun la mort dal debitur.
 
@@ -4263,11 +4267,11 @@ L’indivisiun vegn dissolvida:
 
 <sup>3</sup> Dal rest è l’indivisiun cun participaziun al gudogn suttamessa a las reglas che valan per l’indivisiun cun in’administraziun cuminaivla.
 
-###### Art. 349–358[^475]
+###### Art. 349–358[^486]
 
-###### Art. 359[^476]
+###### Art. 359[^487]
 
-## Terza partiziun:[^477] La protecziun da creschids
+## Terza partiziun:[^488] La protecziun da creschids
 
 ### Dieschavel titel: L’agen provediment e mesiras tenor la lescha
 
@@ -4322,7 +4326,7 @@ Sch’igl exista in mandat preventiv, controllescha l’autoritad per la protecz
 - 3. sch’il mandatari è adattà per sias incumbensas; e
 - 4. sch’i dovra ulteriuras mesiras da la protecziun da creschids.
 
-<sup>3</sup> Sch’il mandatari accepta il mandat preventiv, al renda l’autoritad attent a sias obligaziuns tenor las disposiziuns dal Dretg d’obligaziuns[^478] davart il mandat ed al surdat in document che cuntegna sias cumpetenzas.
+<sup>3</sup> Sch’il mandatari accepta il mandat preventiv, al renda l’autoritad attent a sias obligaziuns tenor las disposiziuns dal Dretg d’obligaziuns[^489] davart il mandat ed al surdat in document che cuntegna sias cumpetenzas.
 
 ##### D. Interpretaziun e cumplettaziun
 
@@ -4334,7 +4338,7 @@ Il mandatari po dumandar l’autoritad per la protecziun da creschids d’interp
 
 ###### Art. 365
 
-<sup>1</sup> Il mandatari represchenta il mandant en il rom dal mandat preventiv ed ademplescha conscienziusamain sias incumbensas tenor las disposiziuns dal Dretg d’obligaziuns[^479] davart il mandat.
+<sup>1</sup> Il mandatari represchenta il mandant en il rom dal mandat preventiv ed ademplescha conscienziusamain sias incumbensas tenor las disposiziuns dal Dretg d’obligaziuns[^490] davart il mandat.
 
 <sup>2</sup> Sch’il mandatari sto liquidar affars che n’èn betg cuntegnids en il mandat preventiv u sch’el ha – en in affar – auters interess che quels dal mandatari, infurmescha el immediatamain l’autoritad per la protecziun da creschids.
 
@@ -4444,7 +4448,7 @@ Il dretg da represchentanza cumpiglia:
 
 ###### Art. 375
 
-Per exequir il dretg da represchentanza èn applitgablas las disposiziuns dal Dretg d’obligaziuns[^480] davart il mandat tenor il senn.
+Per exequir il dretg da represchentanza èn applitgablas las disposiziuns dal Dretg d’obligaziuns[^491] davart il mandat tenor il senn.
 
 ##### C. Intervenziun da l’autoritad per la protecziun da creschids
 
@@ -4593,8 +4597,6 @@ Ils instituts da dimora e da tgira che assistan persunas inablas da giuditgar ve
 
 <sup>2</sup> Ellas duain mantegnair e promover uschè bain sco pussaivel l’autodeterminaziun da la persuna pertutgada.
 
-**<br>**
-
 ##### B. Subsidiaritad e commensurabladad
 
 ###### Art. 389
@@ -4679,7 +4681,7 @@ Sche l’installaziun d’ina curatella para dad esser evidentamain sproporziuna
 
 <sup>3</sup> Senza restrenscher l’abilitad d’agir da la persuna pertutgada, la po l’autoritad per la protecziun da creschids privar da l’access a singulas valurs da facultad.
 
-<sup>4</sup> …[^481]
+<sup>4</sup> …[^492]
 
 ##### C. Curatella participativa
 
@@ -4723,7 +4725,7 @@ La curatella accumpagnada, la curatella da represchentanza e la curatella partic
 
 <sup>1</sup> L’autoritad per la protecziun da creschids nominescha sco procuratur ina persuna natirala ch’è adattada per questa incumbensa per motivs persunals e professiunals, che po investir il temp necessari per quai e che ademplescha sezza questa incumbensa. En cas da circumstanzas spezialas pon vegnir nominadas pliras persunas.
 
-<sup>2</sup> La persuna dastga vegnir nominada mo cun ses consentiment.[^482]
+<sup>2</sup> La persuna dastga vegnir nominada mo cun ses consentiment.[^493]
 
 <sup>3</sup> L’autoritad per la protecziun da creschids procura ch’il procuratur survegn l’instrucziun, la cussegliaziun ed il sustegn necessari.
 
@@ -4785,8 +4787,6 @@ La curatella accumpagnada, la curatella da represchentanza e la curatella partic
 
 <sup>2</sup> Il procuratur sa stenta da stabilir ina relaziun da confidenza cun la persuna pertutgada e da levgiar sia flaivlezza u d’impedir in pegiurament.
 
-**<br>**
-
 ##### C. Agen agir da la persuna pertutgada
 
 ###### Art. 407
@@ -4845,7 +4845,7 @@ Il procuratur dat a la persuna pertutgada imports adequats a libra disposiziun c
 
 ###### Art. 413
 
-<sup>1</sup> Ademplind sias incumbensas ha il procuratur il medem duair da diligenza sco ina persuna mandataria tenor las disposiziuns dal Dretg d’obligaziuns[^483].
+<sup>1</sup> Ademplind sias incumbensas ha il procuratur il medem duair da diligenza sco ina persuna mandataria tenor las disposiziuns dal Dretg d’obligaziuns[^494].
 
 <sup>2</sup> Il procuratur è obligà da mantegnair discreziun, nun che quai cuntrafetschia ad interess predominants.
 
@@ -5183,9 +5183,9 @@ La persuna pertutgada u ina persuna da sia confidenza po appellar en scrit a la 
 
 <sup>1</sup> Mintga persuna po annunziar a l’autoritad per la protecziun da creschids, sch’ina persuna para dad esser basegnusa. Resalvadas restan las disposiziuns davart il secret professiunal.
 
-<sup>2</sup> Tgi che vegn a savair d’ina tala persuna en il rom da sia activitad uffiziala e na pon betg eliminar la basegnusadad en il rom da sia activitad, è obligà da far in’annunzia. Resalvadas restan las disposiziuns davart il secret professiunal.[^484]
+<sup>2</sup> Tgi che vegn a savair d’ina tala persuna en il rom da sia activitad uffiziala e na pon betg eliminar la basegnusadad en il rom da sia activitad, è obligà da far in’annunzia. Resalvadas restan las disposiziuns davart il secret professiunal.[^495]
 
-<sup>3</sup> Ils chantuns pon prevair ulteriuras obligaziuns d’annunzia.[^485]
+<sup>3</sup> Ils chantuns pon prevair ulteriuras obligaziuns d’annunzia.[^496]
 
 ##### B. Examinaziun da la cumpetenza
 
@@ -5235,7 +5235,7 @@ La persuna pertutgada u ina persuna da sia confidenza po appellar en scrit a la 
 
 <sup>1</sup> Las persunas participadas a la procedura e terzas persunas èn obligadas da cooperar tar l’examinaziun dals fatgs. L’autoritad per la protecziun da creschids prenda las mesiras ch’èn necessarias per proteger ils interess degns da vegnir protegids. Sche necessari ordinescha ella da sfurzar da realisar l’obligaziun da cooperar.
 
-<sup>2</sup> Medis, dentists, apotechers, spendreras e tgirunzs da spendrada, chiropratichers, psicologs sco er lur persunas auxiliaras èn obligads da cooperar mo, sche la persuna cun dretg a secretezza als ha autorisads da far quai u sche l’autoritad superiura u l’autoritad da surveglianza als ha liberads dal secret professiunal sin atgna dumonda u sin dumonda da l’autoritad per la protecziun da creschids.[^486]
+<sup>2</sup> Medis, dentists, apotechers, spendreras e tgirunzs da spendrada, chiropratichers, psicologs sco er lur persunas auxiliaras èn obligads da cooperar mo, sche la persuna cun dretg a secretezza als ha autorisads da far quai u sche l’autoritad superiura u l’autoritad da surveglianza als ha liberads dal secret professiunal sin atgna dumonda u sin dumonda da l’autoritad per la protecziun da creschids.[^497]
 
 <sup>3</sup> Spirituals, advocats, defensurs, mediaturs sco er anteriurs procuraturs ch’èn vegnids nominads per la procedura, n’èn betg obligads da cooperar.
 
@@ -5265,7 +5265,7 @@ L’autoritad per la protecziun da creschids ordinescha sche necessari la repres
 
 ##### J. Obligaziun d’annunzia
 
-###### Art. 449c[^487]
+###### Art. 449c[^498]
 
 <sup>1</sup>
 
@@ -5286,7 +5286,7 @@ Sche l’autoritad per la protecziun da creschids ordinescha, mida u abolescha m
   - b. ella ha constituì per ina persuna maiorenna ina curatella che cumpiglia cumpetenzas d’administrar la facultad ubain che retira u restrenscha l’abilitad d’agir, u
   - c. in mandat preventiv è entrà en vigur per ina persuna ch’è permanentamain inabla da giuditgar;
 - 4.
-  a l’autoritad emittenta tenor la Lescha dals 22 da zercladur 2001[^488] davart ils documents d’identitad, sche:
+  a l’autoritad emittenta tenor la Lescha dals 22 da zercladur 2001[^499] davart ils documents d’identitad, sche:
   - a. ella ha constituì per ina persuna minorenna in’avugadia u ha restrenschì la tgira genituriala en connex cun la dumonda d’emetter in document d’identitad, u
   - b. ella ha constituì per ina persuna maiorenna ina curatella che restrenscha l’abilitad d’agir en connex cun la dumonda d’emetter in document d’identitad;
 - 5. a l’uffizi dal register funsil, sco annunzia per ina menziun, sch’ella ha constituì per ina persuna ina curatella che restrenscha u retira l’abilitad da disponer d’in bain immobigliar.
@@ -5387,7 +5387,7 @@ Dal rest èn applitgablas las disposiziuns dal Cudesch da procedura civila tenor
 
 <sup>1</sup> L’autoritad per la protecziun da creschids è obligada da mantegnair discreziun, nun che quai cuntrafetschia ad interess predominants.
 
-<sup>2</sup> Tgi che cumprova in interess, po pretender da l’autoritad per la protecziun da creschids infurmaziuns davart l’existenza e davart l’effect d’ina mesira da la protecziun da creschids. Il Cussegl federal procura che las infurmaziuns respectivas vegnian dadas da maniera simpla, svelt ed unitara. Per quest intent decretescha el in’ordinaziun.[^489]
+<sup>2</sup> Tgi che cumprova in interess, po pretender da l’autoritad per la protecziun da creschids infurmaziuns davart l’existenza e davart l’effect d’ina mesira da la protecziun da creschids. Il Cussegl federal procura che las infurmaziuns respectivas vegnian dadas da maniera simpla, svelt ed unitara. Per quest intent decretescha el in’ordinaziun.[^500]
 
 ##### B. Effect da las mesiras envers terzas persunas
 
@@ -5425,9 +5425,9 @@ Dal rest èn applitgablas las disposiziuns dal Cudesch da procedura civila tenor
 
 ###### Art. 455
 
-<sup>1</sup> Il dretg d’indemnisaziun u da satisfacziun surannescha tenor las disposiziuns dal Dretg d’obligaziuns[^490] davart ils acts illegals.[^491]
+<sup>1</sup> Il dretg d’indemnisaziun u da satisfacziun surannescha tenor las disposiziuns dal Dretg d’obligaziuns[^501] davart ils acts illegals.[^502]
 
-<sup>2</sup> Sche la persuna che ha chaschunà il donn ha commess in malfatg tras ses cumportament, surannescha il dretg d’indemnisaziun u da satisfacziun il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.[^492]
+<sup>2</sup> Sche la persuna che ha chaschunà il donn ha commess in malfatg tras ses cumportament, surannescha il dretg d’indemnisaziun u da satisfacziun il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.[^503]
 
 <sup>3</sup> Sche la violaziun sa basa sin in decret u sin ina realisaziun d’ina mesira permanenta, na cumenza la surannaziun dal dretg envers il chantun betg avant che la mesira permanenta è crudada davent u ch’ella vegn cuntinuada d’in auter chantun.
 
@@ -5435,7 +5435,7 @@ Dal rest èn applitgablas las disposiziuns dal Cudesch da procedura civila tenor
 
 ###### Art. 456
 
-La responsabladad da la persuna incumbensada da provediment sco er quella dal consort, dal partenari registrà d’ina persuna inabla da giuditgar u dal represchentant en cas da mesiras medicalas, uschenavant ch’i na sa tracta betg dal procuratur, sa drizza tenor las disposiziuns dal Dretg d’obligaziuns[^493] davart il mandat.
+La responsabladad da la persuna incumbensada da provediment sco er quella dal consort, dal partenari registrà d’ina persuna inabla da giuditgar u dal represchentant en cas da mesiras medicalas, uschenavant ch’i na sa tracta betg dal procuratur, sa drizza tenor las disposiziuns dal Dretg d’obligaziuns[^504] davart il mandat.
 
 # Terza part: Il dretg d’ierta
 
@@ -5443,7 +5443,7 @@ La responsabladad da la persuna incumbensada da provediment sco er quella dal co
 
 ### Tredeschavel titel: Ils ertavels legals
 
-#### A. Ertavels parents<sup>[^494]</sup>
+#### A. Ertavels parents<sup>[^505]</sup>
 
 ##### I. Descendents
 
@@ -5481,19 +5481,17 @@ La responsabladad da la persuna incumbensada da provediment sco er quella dal co
 
 <sup>5</sup> Sche la vart paterna u materna n’ha nagins ertavels, va l’entira ierta als ertavels da l’autra vart.
 
-**<br>**
-
 ##### IV. Ultims ertavels
 
-###### Art. 460[^495]
+###### Art. 460[^506]
 
 Cun il tschep dals tats finescha il dretg d’ierta dals parents.
 
-###### Art. 461[^496]
+###### Art. 461[^507]
 
 #### B. Consort survivent e partenari registrà survivent
 
-###### Art. 462[^497]
+###### Art. 462[^508]
 
 Il consort survivent ed il partenari registrà survivent obtegnan:
 
@@ -5501,19 +5499,17 @@ Il consort survivent ed il partenari registrà survivent obtegnan:
 - 2. sch’els han da parter cun ertavels dal tschep dals geniturs, trais quarts da l’ierta;
 - 3. sch’i n’existan er betg ertavels dal tschep dals geniturs, l’entira ierta.
 
-###### Art. 463–464[^498]
+###### Art. 463–464[^509]
 
 #### C. ...
 
-###### Art. 465[^499]
+###### Art. 465[^510]
 
 #### D. Chantun e vischnanca
 
-###### Art. 466[^500]
+###### Art. 466[^511]
 
 Sch’il testader n’ha nagins ertavels, va l’ierta al chantun, nua ch’il testader ha gì ses ultim domicil, ubain a la vischnanca che la legislaziun da quest chantun designescha sco ertavla.
-
-<br>
 
 ### Quattordeschavel titel: Las disposiziuns per causa da mort
 
@@ -5527,7 +5523,7 @@ Tgi ch’è abel da giuditgar ed ha cumplenì 18 onns, po disponer da sia facult
 
 ##### B. Contract d’ierta
 
-###### Art. 468[^501]
+###### Art. 468[^512]
 
 <sup>1</sup> Tgi ch’è abel da giuditgar ed ha cumplenì 18 onns, po sco testader far in contract d’ierta.
 
@@ -5551,19 +5547,19 @@ Tgi ch’è abel da giuditgar ed ha cumplenì 18 onns, po disponer da sia facult
 
 ###### Art. 470
 
-<sup>1</sup> Tgi che lascha enavos descendents, ses consort u ses partenari registrà, po disponer da sia facultad per causa da mort fin a la part obligatorica dals ertavels.[^502]
+<sup>1</sup> Tgi che lascha enavos descendents, ses consort u ses partenari registrà, po disponer da sia facultad per causa da mort fin a la part obligatorica dals ertavels.[^513]
 
 <sup>2</sup> Tgi che na lascha enavos nagins da quests ertavels, po disponer da tut sia facultad per causa da mort.
 
 ##### II. Part obligatorica
 
-###### Art. 471[^503]
+###### Art. 471[^514]
 
 La part obligatorica importa la mesadad dal dretg d’ierta legal.
 
 ##### III. Perdita dal dretg sin la part obligatorica durant la procedura da divorzi
 
-###### Art. 472[^504]
+###### Art. 472[^515]
 
 <sup>1</sup>
 
@@ -5578,7 +5574,7 @@ Sch’ina procedura da divorzi è pendenta, cura ch’il testader mora, perda il
 
 ##### IV. Giudida
 
-###### Art. 473[^505]
+###### Art. 473[^516]
 
 <sup>1</sup> Independentamain d’ina eventuala disposiziun davart la part disponibla po il testader surlaschar al consort survivent u al partenari registrà survivent tras ina disposiziun per causa da mort la giudida da l’entira part da l’ierta che tutgass als descendents cuminaivels.
 
@@ -5604,7 +5600,7 @@ Las donaziuns tranter vivs vegnan calculadas tar la facultad, uschenavant ch’e
 
 ##### 3. Assicuranza e provediment individual lià
 
-###### Art. 476[^506]
+###### Art. 476[^517]
 
 <sup>1</sup> Sch’ina pretensiun d’assicuranza, inclusivamain ina pretensiun ord il provediment individual lià, fatga sin la mort dal testader, è vegnida constituida a favur d’ina terza persuna tras ina disposiziun tranter vivs u tras ina disposiziun per causa da mort, u sch’ella è vegnida cedida gratuitamain ad ina terza persuna durant ch’il testader era anc en vita, vegn la pretensiun d’assicuranza quintada tar la facultad dal testader per la valur da recumpra il mument da sia mort.
 
@@ -5618,7 +5614,7 @@ Las donaziuns tranter vivs vegnan calculadas tar la facultad, uschenavant ch’e
 
 Tras ina disposiziun per causa da mort po il testader retrair la part obligatorica d’in ertavel:
 
-- 1.[^507] sche l’ertavel ha commess in act chastiabel grev cunter il testader u cunter ina persuna che stat datiers ad el;
+- 1.[^518] sche l’ertavel ha commess in act chastiabel grev cunter il testader u cunter ina persuna che stat datiers ad el;
 - 2. sch’el ha violà grevamain sias obligaziuns da famiglia vers il testader ubain vers in da ses confamigliars.
 
 ##### II. Effect
@@ -5669,7 +5665,7 @@ Tras ina disposiziun per causa da mort po il testader retrair la part obligatori
 
 <sup>3</sup> Cundiziuns e pretensiuns che n’han nagin senn u ch’èn mo mulestusas per autras persunas vegnan consideradas sco inexistentas.
 
-<sup>4</sup> Sch’ina donaziun per causa da mort vegn surlaschada ad in animal, vala la disposiziun correspundenta sco cundiziun da procurar per la tgira adequata da l’animal.[^508]
+<sup>4</sup> Sch’ina donaziun per causa da mort vegn surlaschada ad in animal, vala la disposiziun correspundenta sco cundiziun da procurar per la tgira adequata da l’animal.[^519]
 
 ##### C. Instituziun dals ertavels
 
@@ -5769,7 +5765,7 @@ En sia disposiziun po il testader designar ina u pliras persunas che duain surve
 
 ##### V. Descendents inabels da giuditgar
 
-###### Art. 492a[^509]
+###### Art. 492a[^520]
 
 <sup>1</sup> Sch’in descendent è permanentamain inabel da giuditgar e sch’el na relascha ni descendents ni in consort, po il testader ordinar l’instituziun d’ertavels secundars per la restanza da l’ierta.
 
@@ -5798,7 +5794,7 @@ En sia disposiziun po il testader designar ina u pliras persunas che duain surve
 Disposiziuns per causa da mort e donaziuns tranter vivs, cun excepziun dals solits regals occasiunals, pon tuttavia vegnir contestadas, sch’ellas:
 
 - 1. n’èn betg cumpatiblas cun las obligaziuns dal contract d’ierta, particularmain sch’ellas sminueschan las favurisaziuns tenor il contract d’ierta; e
-- 2. n’èn betg vegnidas resalvadas en il contract d’ierta.[^510]
+- 2. n’èn betg vegnidas resalvadas en il contract d’ierta.[^521]
 
 ##### II. Renunzia a l’ierta
 
@@ -5878,7 +5874,7 @@ La disposiziun testamentara publica vegn fatga cun la cooperaziun da duas perdit
 
 ###### Art. 503
 
-<sup>1</sup> Persunas che n’èn betg ablas d’agir, che n’han betg ils dretgs civics e politics[^511] pervia d’ina sentenzia penala u che na san betg leger e scriver, ils parents[^512] en lingia directa, ils fragliuns dal testader e lur consorts sco er il consort dal testader sez na pon cooperar a la constituziun da la disposiziun publica ni sco funcziunari documentant ni sco perditgas.
+<sup>1</sup> Persunas che n’èn betg ablas d’agir, che n’han betg ils dretgs civics e politics[^522] pervia d’ina sentenzia penala u che na san betg leger e scriver, ils parents[^523] en lingia directa, ils fragliuns dal testader e lur consorts sco er il consort dal testader sez na pon cooperar a la constituziun da la disposiziun publica ni sco funcziunari documentant ni sco perditgas.
 
 <sup>2</sup> Il document na dastga cuntegnair naginas disposiziuns a favur dal funcziunari documentant e da las perditgas sco er dals parents en lingia directa e dals fragliuns u dals consorts da questas persunas.
 
@@ -5894,7 +5890,7 @@ Ils chantuns han da procurar ch’ils funcziunaris documentants tegnian sezs en 
 
 ###### Art. 505
 
-<sup>1</sup> La disposiziun testamentara scritta a maun sto vegnir scritta dal testader dal cumenzament fin a la fin a maun, ed il testader sto datar e suttascriver questa disposiziun testamentara; la data sto cuntegnair l’onn, il mais ed il di che la disposiziun è vegnida scritta.<sup>[^513]</sup>
+<sup>1</sup> La disposiziun testamentara scritta a maun sto vegnir scritta dal testader dal cumenzament fin a la fin a maun, ed il testader sto datar e suttascriver questa disposiziun testamentara; la data sto cuntegnair l’onn, il mais ed il di che la disposiziun è vegnida scritta.<sup>[^524]</sup>
 
 <sup>2</sup> Ils chantuns han da procurar che talas disposiziuns possian vegnir surdadas avertas u serradas ad in uffizi per las laschar tegnair en salv.
 
@@ -5982,7 +5978,7 @@ La disposiziun a bucca perda sia vigur suenter 14 dis quintads a partir dal mume
 
 ###### Art. 514
 
-Tgi che ha il dretg da pretender prestaziuns tranter vivs sin basa d’in contract d’ierta, po sa retrair dal contract tenor las disposiziuns dal Dretg d’obligaziuns[^514], sche questas prestaziuns na vegnan betg ademplidas u garantidas tenor il contract.
+Tgi che ha il dretg da pretender prestaziuns tranter vivs sin basa d’in contract d’ierta, po sa retrair dal contract tenor las disposiziuns dal Dretg d’obligaziuns[^525], sche questas prestaziuns na vegnan betg ademplidas u garantidas tenor il contract.
 
 ##### 2. L’ertavel mora avant il testader
 
@@ -6040,7 +6036,7 @@ Sin basa d’in plant vegn ina disposiziun per causa da mort declerada sco nunva
 
 ##### II. Mancanzas formalas
 
-##### 1. En general<sup>[^515]</sup>
+##### 1. En general<sup>[^526]</sup>
 
 ###### Art. 520
 
@@ -6052,7 +6048,7 @@ Sin basa d’in plant vegn ina disposiziun per causa da mort declerada sco nunva
 
 ##### 2. En cas d’ina disposiziun testamentara scritta a maun
 
-###### Art. 520a[^516]
+###### Art. 520a[^527]
 
 Sche la mancanza d’ina disposiziun testamentara scritta a maun è quella che l’onn, il mais u il di n’è betg inditgà correctamain, po ella vegnir declerada sco nunvalaivla mo, sche las indicaziuns dal temp necessarias na pon betg vegnir constatadas autramain e sche la data è necessaria per giuditgar l’abilitad da disponer, la successiun da pliras disposiziuns u in’autra dumonda che concerna la valaivladad da la disposiziun.
 
@@ -6072,7 +6068,7 @@ Sche la mancanza d’ina disposiziun testamentara scritta a maun è quella che l
 
 ##### 1. En general
 
-###### Art. 522[^517]
+###### Art. 522[^528]
 
 <sup>1</sup>
 
@@ -6086,7 +6082,7 @@ Ils ertavels che survegnan tenor la valur main che lur part obligatorica, pon pr
 
 ##### 2. Ertavels cun dretg sin la part obligatorica
 
-###### Art. 523[^518]
+###### Art. 523[^529]
 
 En cas dad ertavels cun dretg sin la part obligatorica vegnan las acquisiziuns tenor la successiun d’ierta legala e las donaziuns per causa da mort reducidas en la proporziun dals imports che surpassan lur part obligatorica.
 
@@ -6141,7 +6137,7 @@ A la reducziun èn suttamessas sco las disposiziuns per causa da mort:
 
 ##### 4. Assicuranza e provediment individual lià
 
-###### Art. 529[^519]
+###### Art. 529[^530]
 
 <sup>1</sup> Pretensiuns d’assicuranza, inclusivamain pretensiuns ord il provediment individual lià, fatgas sin la mort dal testader, ch’èn vegnidas constituidas a favur d’ina terza persuna tras ina disposiziun tranter vivs u tras ina disposiziun per causa da mort, u ch’èn vegnidas cedidas gratuitamain ad ina terza persuna durant ch’il testader era anc en vita, èn suttamessas a la reducziun per lur valur da recumpra.
 
@@ -6155,13 +6151,13 @@ Sch’il testader ha engrevgià talmain sia ierta cun dretgs da giudida e cun re
 
 ##### 6. Instituziun posteriura d’ertavels
 
-###### Art. 531[^520]
+###### Art. 531[^531]
 
 Ina instituziun posteriura d’ertavels è nunvalaivla envers in ertavel cun dretg sin la part obligatorica, sche la part obligatorica vegn reducida qua tras; resalvada resta la disposiziun davart descendents inabels da giuditgar.
 
 ##### III. Realisaziun
 
-###### Art. 532[^521]
+###### Art. 532[^532]
 
 <sup>1</sup>
 
@@ -6233,13 +6229,13 @@ Sch’il renunziader vegn obligà da far in restituziun a l’ierta sin basa da 
 
 <sup>2</sup> Uschenavant che las donaziuns e las partiziuns, fatgas durant ch’il testader era anc en vita, èn d’impurtanza per il dretg d’ierta, vegnan ellas resguardadas tenor il stadi, en il qual l’ierta sa chatta il mument da la mort dal testader.
 
-#### B. Lieu da l’avertura<sup>[^522]</sup>
+#### B. Lieu da l’avertura<sup>[^533]</sup>
 
 ###### Art. 538
 
 <sup>1</sup> La successiun d’ierta vegn averta per l’entira facultad a l’ultim domicil dal testader.
 
-<sup>2</sup> ...[^523]
+<sup>2</sup> ...[^534]
 
 #### C. Premissas da vart da l’ertavel
 
@@ -6302,9 +6298,9 @@ Indegn dad esser ertavel u d’acquistar insatge or d’ina disposiziun per caus
 
 <sup>1</sup> L’uffant concepì è abel d’ertar cun resalva ch’el naschia viv.
 
-<sup>1bis</sup> Sche la protecziun da ses interess pretenda quai, installescha l’autoritad per la protecziun d’uffants ina curatella.[^524]
+<sup>1bis</sup> Sche la protecziun da ses interess pretenda quai, installescha l’autoritad per la protecziun d’uffants ina curatella.[^535]
 
-<sup>2</sup> Sche l’uffant nascha mort, na vegn el betg en consideraziun per la successiun d’ierta.[^525]
+<sup>2</sup> Sche l’uffant nascha mort, na vegn el betg en consideraziun per la successiun d’ierta.[^536]
 
 ##### 4. Ertavels posteriurs
 
@@ -6374,11 +6370,11 @@ Indegn dad esser ertavel u d’acquistar insatge or d’ina disposiziun per caus
 
 ###### Art. 551
 
-<sup>1</sup> L’autoritad cumpetenta da l’ultim domicil dal testader sto prender d’uffizi las mesiras ch’èn necessarias per segirar la successiun d’ierta.[^526]
+<sup>1</sup> L’autoritad cumpetenta da l’ultim domicil dal testader sto prender d’uffizi las mesiras ch’èn necessarias per segirar la successiun d’ierta.[^537]
 
 <sup>2</sup> Questas mesiras cumpiglian en spezial – en quels cas ch’èn previs da la lescha – la sigillaziun da l’ierta, l’inventarisaziun, l’ordinaziun d’ina administraziun uffiziala da l’ierta e l’avertura dals testaments.
 
-<sup>3</sup> ...[^527]
+<sup>3</sup> ...[^538]
 
 ##### B. Sigillaziun da l’ierta
 
@@ -6397,7 +6393,7 @@ Ina inventarisaziun vegn ordinada:
 - 1. sch’in ertavel minoren stat sut avugà u sto vegnir mess sut avugà;
 - 2. sch’in ertavel è permanentamain absent senza avair fixà ina represchentanza;
 - 3. sch’in dals ertavels u l’autoritad per la protecziun da creschids pretenda quai;
-- 4. sch’in ertavel maioren stat sut curatella cumplessiva u sto vegnir mess sut curatella cumplessiva.[^528]
+- 4. sch’in ertavel maioren stat sut curatella cumplessiva u sto vegnir mess sut curatella cumplessiva.[^539]
 
 <sup>2</sup> L’inventari duai vegnir fatg tenor las prescripziuns dal dretg chantunal e duai per regla esser terminà entaifer 2 mais dapi la mort dal testader.
 
@@ -6420,7 +6416,7 @@ L’administraziun da l’ierta vegn ordinada:
 
 <sup>2</sup> Sch’il testader ha designà in executur dal testament, sto l’administraziun vegnir surdada a quel.
 
-<sup>3</sup> Sch’il defunct steva sut ina curatella che cumpiglia l’administraziun da la facultad, alura è er l’administraziun da l’ierta chaussa dal procuratur, nun ch’i vegnia ordinà insatge auter.[^529]
+<sup>3</sup> Sch’il defunct steva sut ina curatella che cumpiglia l’administraziun da la facultad, alura è er l’administraziun da l’ierta chaussa dal procuratur, nun ch’i vegnia ordinà insatge auter.[^540]
 
 ##### II. En cas d’ertavels nunenconuschents
 
@@ -6484,7 +6480,7 @@ L’administraziun da l’ierta vegn ordinada:
 
 ##### II. ...
 
-###### Art. 561[^530]
+###### Art. 561[^541]
 
 ##### III. Legataris
 
@@ -6708,7 +6704,7 @@ Sch’in legatari refusa in legat, croda quel davent a favur da la persuna engre
 
 <sup>1</sup> Durant l’inventarisaziun è suspendida mintga scussiun pervia dals debits dal testader.
 
-<sup>2</sup> ...[^531]
+<sup>2</sup> ...[^542]
 
 <sup>3</sup> Cun excepziun da cas urgents na pon process ni vegnir iniziads ni vegnir cuntinuads.
 
@@ -6822,7 +6818,7 @@ L’ierta insolventa vegn liquidada da l’uffizi da concurs tenor las prescripz
 
 <sup>1</sup> Tgi che crai d’avair sco ertavel legal u sco ertavel instituì megliers dretgs sin l’ierta u sin chaussas or da quella ch’il possessur actual, po far valair ses dretgs cun il plant d’ierta.
 
-<sup>2</sup> ...[^532]
+<sup>2</sup> ...[^543]
 
 ##### B. Effect
 
@@ -6868,7 +6864,7 @@ Il plant dal legatari surannescha suenter 10 onns dapi ch’el ha survegnì la c
 
 <sup>1</sup> Ils ertavels ston star buns solidaricamain per ils debits dal testader.
 
-<sup>2</sup> L’indemnisaziun adequata, che vegn debitada als uffants u als biadis per las prestaziuns fatgas per il tegnairchasa cuminaivel cun il testader, sto vegnir quintada tar ils debits da l’ierta, nun ch’i resultia qua tras ina surdebitaziun da l’ierta.[^533]
+<sup>2</sup> L’indemnisaziun adequata, che vegn debitada als uffants u als biadis per las prestaziuns fatgas per il tegnairchasa cuminaivel cun il testader, sto vegnir quintada tar ils debits da l’ierta, nun ch’i resultia qua tras ina surdebitaziun da l’ierta.[^544]
 
 ##### B. Dretg da partiziun
 
@@ -6960,7 +6956,7 @@ Ils ertavels ch’èn vegnids mantegnids dal testader en sia chasada fin a sia m
 
 ##### IV. Attribuziun da l’abitaziun e da la rauba da chasa al consort survivent
 
-###### Art. 612a[^534]
+###### Art. 612a[^545]
 
 <sup>1</sup> Sche la chasa u sche l’abitaziun, nua ch’ils consorts han vivì, u sche objects da la rauba da chasa appartegnan a l’ierta, po il consort survivent pretender che la proprietad da quests bains al vegnia attribuida cun la quintar tar sia part.
 
@@ -6968,7 +6964,7 @@ Ils ertavels ch’èn vegnids mantegnids dal testader en sia chasada fin a sia m
 
 <sup>3</sup> Il consort survivent na po betg far valair ses dretgs vi da localitads, nua ch’il defunct ha exequì ina professiun u nua ch’el ha manà ina interpresa e ch’in da ses descendents dovra per cuntinuar cun la professiun u cun l’interpresa dal defunct; las prescripziuns dal dretg d’ierta puril restan resalvadas.
 
-<sup>4</sup> Per il partenadi registrà vala la medema regulaziun tenor il senn.[^535]
+<sup>4</sup> Per il partenadi registrà vala la medema regulaziun tenor il senn.[^546]
 
 ##### D. Objects spezials
 
@@ -6984,7 +6980,7 @@ Ils ertavels ch’èn vegnids mantegnids dal testader en sia chasada fin a sia m
 
 ##### I.<sup>bis</sup> Inventari agricul
 
-###### Art. 613a[^536]
+###### Art. 613a[^547]
 
 Sch’in fittadin d’in manaschi agricul mora ed in da ses ertavels maina vinavant sulet la fittanza, po quel pretender che l’entir inventari (muvel, iseglia, reservas e.u.v.) al vegnia attribuì per la valur d’utilisaziun cun metter a quint tal a sia part da l’ierta.
 
@@ -7000,7 +6996,7 @@ Pretensiuns ch’il testader ha gì vers in dals ertavels ston vegnir messas a q
 
 Sch’in ertavel survegn or da la partiziun ina chaussa da l’ierta impegnada per debits dal testader, vegn er quest debit adossà a quel.
 
-###### Art. 616[^537]
+###### Art. 616[^548]
 
 ##### IV. Bains immobigliars
 
@@ -7008,7 +7004,7 @@ Sch’in ertavel survegn or da la partiziun ina chaussa da l’ierta impegnada p
 
 ##### a. Valur imputabla
 
-###### Art. 617[^538]
+###### Art. 617[^549]
 
 Ils bains immobigliars vegnan mess a quint als ertavels per la valur ch’els han il mument da la partiziun.
 
@@ -7016,17 +7012,17 @@ Ils bains immobigliars vegnan mess a quint als ertavels per la valur ch’els ha
 
 ###### Art. 618
 
-<sup>1</sup> Sch’ils ertavels na pon betg sa cunvegnir per quant ch’in bain immobigliar stoppia vegnir mess a quint, vegn la valur stimada tras experts uffizials.[^539]
+<sup>1</sup> Sch’ils ertavels na pon betg sa cunvegnir per quant ch’in bain immobigliar stoppia vegnir mess a quint, vegn la valur stimada tras experts uffizials.[^550]
 
-<sup>2</sup> ...[^540]
+<sup>2</sup> ...[^551]
 
 ##### V. Manaschis agriculs e bains immobigliars agriculs
 
-###### Art. 619[^541]
+###### Art. 619[^552]
 
-Per surpigliar e per metter a quint manaschis agriculs e bains immobigliars agriculs vala la Lescha federala dals 4 d’october 1991[^542] davart il dretg funsil puril.
+Per surpigliar e per metter a quint manaschis agriculs e bains immobigliars agriculs vala la Lescha federala dals 4 d’october 1991[^553] davart il dretg funsil puril.
 
-###### Art. 620-625[^543]
+###### Art. 620-625[^554]
 
 #### Terz chapitel: La gulivaziun
 
@@ -7078,7 +7074,7 @@ Per surpigliar e per metter a quint manaschis agriculs e bains immobigliars agri
 
 <sup>1</sup> Las expensas dal testader per l’educaziun e per la scolaziun da singuls uffants èn suttamessas a l’obligaziun da gulivar mo uschenavant ch’ellas surpassan la dimensiun usitada, nun ch’i possia vegnir cumprovada in’autra voluntad dal testader.
 
-<sup>2</sup> Ad uffants ch’èn mendus u ch’èn anc en scolaziun sto vegnir concedida tar la partiziun ina prelevaziun commensurada.[^544]
+<sup>2</sup> Ad uffants ch’èn mendus u ch’èn anc en scolaziun sto vegnir concedida tar la partiziun ina prelevaziun commensurada.[^555]
 
 ##### E. Regals occasiunals
 
@@ -7086,7 +7082,7 @@ Per surpigliar e per metter a quint manaschis agriculs e bains immobigliars agri
 
 Regals occasiunals usitads n’èn betg suttamess a la gulivaziun.
 
-###### Art. 633[^545]
+###### Art. 633[^556]
 
 #### Quart chapitel: Finiziun ed effects da la partiziun
 
@@ -7104,7 +7100,7 @@ Regals occasiunals usitads n’èn betg suttamess a la gulivaziun.
 
 ###### Art. 635
 
-<sup>1</sup> Contracts tranter cunertavels davart la cessiun da lur parts d’ierta ston vegnir concludids en scrit per esser valaivels.[^546]
+<sup>1</sup> Contracts tranter cunertavels davart la cessiun da lur parts d’ierta ston vegnir concludids en scrit per esser valaivels.[^557]
 
 <sup>2</sup> Sche tals contracts vegnan concludids tranter in ertavel ed ina terza persuna, na dattan quels betg il dretg a quella persuna da cooperar a la partiziun, mabain mo da pretender la part d’ierta che vegn attribuida a l’ertavel.
 
@@ -7162,7 +7158,7 @@ Il contract da partiziun po vegnir contestà tenor las prescripziuns davart la c
 
 #### A. Cuntegn dal dretg da proprietad
 
-##### I. En general<sup>[^547]</sup>
+##### I. En general<sup>[^558]</sup>
 
 ###### Art. 641
 
@@ -7172,7 +7168,7 @@ Il contract da partiziun po vegnir contestà tenor las prescripziuns davart la c
 
 ##### II. Animals
 
-###### Art. 641a[^548]
+###### Art. 641a[^559]
 
 <sup>1</sup> Animals n’èn betg chaussas.
 
@@ -7232,11 +7228,11 @@ Betg parts accessoricas èn las chaussas moviblas che vegnan duvradas mo transit
 
 ##### 2. Urden d’utilisaziun e d’administraziun
 
-###### Art. 647[^549]
+###### Art. 647[^560]
 
-<sup>1</sup> Ils cumproprietaris pon far in urden d’utilisaziun e d’administraziun che divergescha da las disposiziuns legalas e fixar en quel ch’el possia vegnir midà cun il consentiment da la maioritad da tut ils cumproprietaris.[^550]
+<sup>1</sup> Ils cumproprietaris pon far in urden d’utilisaziun e d’administraziun che divergescha da las disposiziuns legalas e fixar en quel ch’el possia vegnir midà cun il consentiment da la maioritad da tut ils cumproprietaris.[^561]
 
-<sup>1bis</sup> Ina midada da disposiziuns da l’urden d’utilisaziun e d’administraziun concernent l’attribuziun da dretgs d’utilisaziun exclusivs dovra ultra da quai il consentiment dals cumproprietaris pertutgads directamain.[^551]
+<sup>1bis</sup> Ina midada da disposiziuns da l’urden d’utilisaziun e d’administraziun concernent l’attribuziun da dretgs d’utilisaziun exclusivs dovra ultra da quai il consentiment dals cumproprietaris pertutgads directamain.[^562]
 
 <sup>2</sup>
 
@@ -7247,7 +7243,7 @@ Els na pon betg abolir u limitar las cumpetenzas da mintga cumproprietari:
 
 ##### 3. Acts administrativs ordinaris
 
-###### Art. 647a[^552]
+###### Art. 647a[^563]
 
 <sup>1</sup> Mintga cumproprietari è cumpetent da far acts administrativs ordinaris‚ en spezial per far meglieraziuns sco er lavurs da cultivaziun, da racolta, da conservaziun e da surveglianza da curta durada, sco er da far contracts per quest intent e per exequir las cumpetenzas che resultan dals contracts da locaziun, da fittanza e d’execuziun da lavurs, inclusiv il pajament e la retschavida da daners per la cuminanza dals cumproprietaris.
 
@@ -7255,7 +7251,7 @@ Els na pon betg abolir u limitar las cumpetenzas da mintga cumproprietari:
 
 ##### 4. Acts administrativs pli impurtants
 
-###### Art. 647b[^553]
+###### Art. 647b[^564]
 
 <sup>1</sup> Cun il consentiment da la maioritad da tut ils cumproprietaris che sto represchentar a medem temp la gronda part da la chaussa pon acts administrativs pli impurtants vegnir exequids, en spezial la midada da cultura u d’utilisaziun, la conclusiun e la schliaziun da contracts da locaziun e da fittanza, la participaziun a meglieraziuns dal terren e la nominaziun d’in administratur, dal qual las cumpetenzas n’èn betg limitadas sin acts administrativs ordinaris.
 
@@ -7265,13 +7261,13 @@ Els na pon betg abolir u limitar las cumpetenzas da mintga cumproprietari:
 
 ##### a. Necessarias
 
-###### Art. 647c[^554]
+###### Art. 647c[^565]
 
 Las lavurs da mantegniment, da reparaziun e da renovaziun ch’èn necessarias per mantegnair la valur e l’utilitad da la chaussa, pon vegnir exequidas cun il consentiment da la maioritad da tut ils cumproprietaris, uschenavant ch’ellas na dastgan betg vegnir fatgas da mintga singul perquai ch’i sa tracta d’acts administrativs ordinaris.
 
 ##### b. Utilas
 
-###### Art. 647d[^555]
+###### Art. 647d[^566]
 
 <sup>1</sup> Las lavurs da renovaziun e da midada ch’èn destinadas per augmentar la valur u per meglierar la rendita u l’utilitad da la chaussa, dovran il consentiment da la maioritad dals cumproprietaris che represchentan a medem temp la gronda part da la chaussa.
 
@@ -7281,7 +7277,7 @@ Las lavurs da mantegniment, da reparaziun e da renovaziun ch’èn necessarias p
 
 ##### c. Che servan a l’embelliment ed a la cumadaivladad
 
-###### Art. 647e[^556]
+###### Art. 647e[^567]
 
 <sup>1</sup> Lavurs da construcziun che servan mo ad embellir, a meglierar l’aspect da la chaussa u a la cumadaivladad per il diever, dastgan vegnir exequidas mo cun il consentiment da tut ils cumproprietaris.
 
@@ -7289,7 +7285,7 @@ Las lavurs da mantegniment, da reparaziun e da renovaziun ch’èn necessarias p
 
 ##### 6. Disponer da la chaussa
 
-###### Art. 648[^557]
+###### Art. 648[^568]
 
 <sup>1</sup> Mintga cumproprietari ha il dretg da represchentar, da duvrar e da giudair la chaussa, uschenavant che quai sa cumporta cun ils dretgs dals auters.
 
@@ -7299,25 +7295,25 @@ Las lavurs da mantegniment, da reparaziun e da renovaziun ch’èn necessarias p
 
 ##### 7. Purtar ils custs e las grevezzas
 
-###### Art. 649[^558]
+###### Art. 649[^569]
 
 <sup>1</sup> Ils custs da l’administraziun, las taglias ed autras grevezzas che resultan da la cumproprietad u che sa basan sin la chaussa cuminaivla, vegnan purtads dals cumproprietaris tenor la proporziun da lur parts, nun ch’i saja fixà autramain.
 
 <sup>2</sup> Sch’in cumproprietari ha pajà pli che sia part vi da questas expensas, po el pretender dals auters ina indemnisaziun tenor la medema proporziun.
 
-##### 8. Obligaziun da regulaziuns e remartga en il register funsil<sup>[^559]</sup>
+##### 8. Obligaziun da regulaziuns e remartga en il register funsil<sup>[^570]</sup>
 
-###### Art. 649a[^560]
+###### Art. 649a[^571]
 
 <sup>1</sup> L’urden d’utilisaziun e d’administraziun fixà dals cumproprietaris e lur decisiuns administrativas sco er las sentenzias e las disposiziuns giudizialas èn er liants per il successur legal d’in cumproprietari e per l’acquistader d’in dretg real vi d’ina part d’ina cumproprietad.
 
-<sup>2</sup> Els pon vegnir remartgads en il register funsil en cas da parts d’ina cumproprietad vi da bains immobigliars.[^561]
+<sup>2</sup> Els pon vegnir remartgads en il register funsil en cas da parts d’ina cumproprietad vi da bains immobigliars.[^572]
 
 ##### 9. Exclusiun da la cuminanza
 
 ##### a. Cumproprietaris
 
-###### Art. 649b[^562]
+###### Art. 649b[^573]
 
 <sup>1</sup> Il cumproprietari po vegnir exclus da la cuminanza tras ina sentenzia giudiziala, sche tras ses cumportament u sche tras il cumportament da persunas, a las qualas el ha cedì il diever da la chaussa u per las qualas el è responsabel, obligaziuns vers tut ils cumproprietaris u vers singuls cumproprietaris èn vegnidas violadas uschè grevamain, ch’ins na po betg pretender da quels da restar en la cuminanza.
 
@@ -7327,7 +7323,7 @@ Las lavurs da mantegniment, da reparaziun e da renovaziun ch’èn necessarias p
 
 ##### b. Possessurs d’auters dretgs
 
-###### Art. 649c[^563]
+###### Art. 649c[^574]
 
 Las disposiziuns davart l’exclusiun d’in cumproprietari èn applitgablas tenor il senn per il giudider e per il possessur d’auters dretgs da giudida reals u persunals ch’èn prenotads en il register funsil.
 
@@ -7335,11 +7331,11 @@ Las disposiziuns davart l’exclusiun d’in cumproprietari èn applitgablas ten
 
 ##### a. Dretg da partiziun
 
-###### Art. 650[^564]
+###### Art. 650[^575]
 
 <sup>1</sup> Mintga cumproprietari po pretender che la cumproprietad vegnia schliada, nun che quai saja exclus tras in act giuridic, tras ina partiziun en proprietad da condomini u tras la destinaziun da la chaussa ad in intent permanent.
 
-<sup>2</sup> La schliaziun po vegnir exclusa tras ina cunvegna per maximalmain 50 onns; ella sto, sch’i sa tracta da bains immobigliars, vegnir fatga tras in act public e prenotada en il register funsil per esser valaivla.[^565]
+<sup>2</sup> La schliaziun po vegnir exclusa tras ina cunvegna per maximalmain 50 onns; ella sto, sch’i sa tracta da bains immobigliars, vegnir fatga tras in act public e prenotada en il register funsil per esser valaivla.[^576]
 
 <sup>3</sup> La schliaziun na dastga betg vegnir pretendida d’in temp maladattà.
 
@@ -7355,7 +7351,7 @@ Las disposiziuns davart l’exclusiun d’in cumproprietari èn applitgablas ten
 
 ##### c. Animals da chasa
 
-###### Art. 651a[^566]
+###### Art. 651a[^577]
 
 <sup>1</sup> En cas d’animals che vegnan tegnids en il sectur chasan e che na vegnan betg tegnids per intents da facultad u per intents da gudogn, attribuescha la dretgira – en cas da dispita – la proprietad exclusiva a quella partida che garantescha a l’animal il meglier plazzament or dal puntg da vista da la protecziun dals animals.
 
@@ -7391,9 +7387,9 @@ Sche pliras persunas furman tenor la lescha u tenor il contract ina cuminanza e 
 
 ##### III. Proprietad collectiva vi da manaschis agriculs e vi da bains immobigliars agriculs
 
-###### Art. 654a[^567]
+###### Art. 654a[^578]
 
-Per schliar ina proprietad collectiva vi da manaschis agriculs e vi da bains immobigliars agriculs vala ultra da quai la Lescha federala dals 4 d’october 1991[^568] davart il dretg funsil puril.
+Per schliar ina proprietad collectiva vi da manaschis agriculs e vi da bains immobigliars agriculs vala ultra da quai la Lescha federala dals 4 d’october 1991[^579] davart il dretg funsil puril.
 
 ### Deschnovavel titel: La proprietad funsila
 
@@ -7401,9 +7397,9 @@ Per schliar ina proprietad collectiva vi da manaschis agriculs e vi da bains imm
 
 ##### A. Object
 
-##### I. Bains immobigliars <sup>[^569]</sup>
+##### I. Bains immobigliars <sup>[^580]</sup>
 
-###### Art. 655[^570]
+###### Art. 655[^581]
 
 <sup>1</sup> L’object da la proprietad funsila èn ils bains immobigliars.
 
@@ -7419,11 +7415,11 @@ Bains immobigliars en il senn da questa lescha èn:
 <sup>3</sup> Sco dretg independent e permanent po ina servitut vi d’in bain immobigliar vegnir inscritta en il register funsil, sch’ella:
 
 - 1. n’è vegnida constituida ni a favur d’in bain immobigliar che ha quest dretg ni exclusivamain a favur d’ina tscherta persuna; e
-- 2. è fundada per almain 30 onns u per in temp nundeterminà.[^571]
+- 2. è fundada per almain 30 onns u per in temp nundeterminà.[^582]
 
 ##### II. Proprietad dependenta
 
-###### Art. 655a[^572]
+###### Art. 655a[^583]
 
 <sup>1</sup> In bain immobigliar po vegnir collià cun in auter bain immobigliar en quella moda ch’il proprietari respectiv dal bain immobigliar principal è mintgamai er il proprietari dal bain immobigliar collià cun quel. Quel parta il destin giuridic dal bain immobigliar principal e na po betg vegnir alienà, impegnà u engrevgià separadamain.
 
@@ -7469,7 +7465,7 @@ Bains immobigliars en il senn da questa lescha èn:
 
 ##### 4. Spustament da terren
 
-##### a. En general<sup>[^573]</sup>
+##### a. En general<sup>[^584]</sup>
 
 ###### Art. 660
 
@@ -7479,7 +7475,7 @@ Bains immobigliars en il senn da questa lescha èn:
 
 ##### b. Spustaments permanents
 
-###### Art. 660a[^574]
+###### Art. 660a[^585]
 
 <sup>1</sup> Il princip, tenor il qual spustaments da terren na chaschunan betg ina midada dals cunfins, na vala betg per territoris cun spustaments permanents da terren, sche quests territoris èn vegnids designads uschia dal chantun.
 
@@ -7489,7 +7485,7 @@ Bains immobigliars en il senn da questa lescha èn:
 
 ##### c. Nova determinaziun dals cunfins
 
-###### Art. 660b[^575]
+###### Art. 660b[^586]
 
 <sup>1</sup> Sch’in cunfin daventa inadattà pervia d’in spustament da terren, po mintga proprietari d’in bain immobigliar pertutgà pretender ch’el vegnia determinà da nov.
 
@@ -7537,7 +7533,7 @@ Per calcular ils termins, l’interrupziun e la sistida da l’acquist tras giud
 
 <sup>2</sup> L’acquistader po laschar far da sai anor l’inscripziun en cas d’ina appropriaziun, d’ina successiun d’ierta, d’ina expropriaziun, d’ina execuziun sfurzada u d’ina sentenzia da la dretgira.
 
-<sup>3</sup> Las midadas vi da la proprietad funsila che resultan sin fundament da la lescha tras cuminanza dals bains u tras la schliaziun da quels, vegnan inscrittas en il register funsil sin dumonda d’in consort.[^576]
+<sup>3</sup> Las midadas vi da la proprietad funsila che resultan sin fundament da la lescha tras cuminanza dals bains u tras la schliaziun da quels, vegnan inscrittas en il register funsil sin dumonda d’in consort.[^587]
 
 ##### C. Perdita
 
@@ -7551,7 +7547,7 @@ Per calcular ils termins, l’interrupziun e la sistida da l’acquist tras giud
 
 ##### I. Proprietari nunchattabel
 
-###### Art. 666a[^577]
+###### Art. 666a[^588]
 
 - [tab] <sup>1</sup> Sch’il proprietari inscrit en il register funsil na po betg vegnir identifitgà, sche ses lieu da domicil n’è betg enconuschent u sch’il num u il lieu da domicil d’in u da plirs da ses ertavels n’è betg enconuschent, po la dretgira ordinar sin dumonda las mesiras necessarias.
 - [tab] <sup>2</sup> En spezial po la dretgira nominar in represchentant. Sin dumonda fixescha ella la dimensiun da la pussanza da represchentanza. Sch’ella na fixescha betg insatge auter, sa restrenscha questa pussanza a mesiras da mantegniment.
@@ -7567,7 +7563,7 @@ La dumonda d’ordinar mesiras po far:
 
 ##### II. Absenza dals organs prescrits
 
-###### Art. 666b[^578]
+###### Art. 666b[^589]
 
 Sch’ina persuna giuridica u in auter subject giuridic inscrit en il register funsil sco proprietari na dispona betg pli dals organs prescrits, po mintga persuna che ha in interess degn da vegnir protegì u l’uffizi dal register funsil al lieu dal bain immobigliar dumandar la dretgira d’ordinar las mesiras necessarias areguard il bain immobigliar.
 
@@ -7593,7 +7589,7 @@ Sch’ina persuna giuridica u in auter subject giuridic inscrit en il register f
 
 <sup>2</sup> Sch’ils terms e sch’ils plans dal register funsil sa cuntradin, vegni presumà ch’ils plans dal register funsil inditgeschian ils cunfins corrects.
 
-<sup>3</sup> La presumziun na vala betg per ils territoris cun spustaments da terren ch’èn designads dal chantun.[^579]
+<sup>3</sup> La presumziun na vala betg per ils territoris cun spustaments da terren ch’èn designads dal chantun.[^590]
 
 ##### 2. Obligaziun da metter terms
 
@@ -7659,11 +7655,11 @@ Sche la construcziun vala evidentamain dapli ch’il sulom, po quel che sa chatt
 
 ###### Art. 676
 
-<sup>1</sup> Conducts dal provediment e da l’allontanament che sa chattan ordaifer il bain immobigliar, al qual els servan, tutgan al proprietari da l’ovra ed a l’ovra, da la quala els vegnan u a la quala els mainan, nun che quai saja reglà autramain.[^580]
+<sup>1</sup> Conducts dal provediment e da l’allontanament che sa chattan ordaifer il bain immobigliar, al qual els servan, tutgan al proprietari da l’ovra ed a l’ovra, da la quala els vegnan u a la quala els mainan, nun che quai saja reglà autramain.[^591]
 
 <sup>2</sup> Uschenavant ch’i na vegn betg applitgà il dretg da vischinanza, vegn il bain immobigliar ester engrevgià cun tals conducts cun constituir ina servitut.
 
-<sup>3</sup> La servitut nascha cun la construcziun dal conduct, sche quel è perceptibel da l’exteriur. Cas cuntrari nascha ella cun l’inscripziun en il register funsil.[^581]
+<sup>3</sup> La servitut nascha cun la construcziun dal conduct, sche quel è perceptibel da l’exteriur. Cas cuntrari nascha ella cun l’inscripziun en il register funsil.[^592]
 
 ##### 5. Construcziuns moviblas
 
@@ -7679,23 +7675,23 @@ Sche la construcziun vala evidentamain dapli ch’il sulom, po quel che sa chatt
 
 <sup>1</sup> Sch’insatgi metta plantas estras en ses agen bain immobigliar u atgnas plantas en in bain immobigliar ester, naschan ils medems dretgs e las medemas obligaziuns sco tar l’utilisaziun da material da construcziun u sco tar las construcziuns moviblas.
 
-<sup>2</sup> Ina servitut che correspunda al dretg da construcziun per singulas plantas e per plantaziuns po vegnir constituida per almain 10 onns e per maximalmain 100 onns.[^582]
+<sup>2</sup> Ina servitut che correspunda al dretg da construcziun per singulas plantas e per plantaziuns po vegnir constituida per almain 10 onns e per maximalmain 100 onns.[^593]
 
-<sup>3</sup> Avant la scadenza da la durada fixada po il proprietari engrevgià pretender che la servitut vegnia substituida, sch’el ha fatg cun il giudider da la servitut in contract da fittanza concernent l’utilisaziun dal terren e sche quest contract vegn schlià. La dretgira regla las consequenzas patrimonialas, considerond tut las circumstanzas.[^583]
+<sup>3</sup> Avant la scadenza da la durada fixada po il proprietari engrevgià pretender che la servitut vegnia substituida, sch’el ha fatg cun il giudider da la servitut in contract da fittanza concernent l’utilisaziun dal terren e sche quest contract vegn schlià. La dretgira regla las consequenzas patrimonialas, considerond tut las circumstanzas.[^594]
 
 ##### V. Responsabladad dal proprietari d’in bain immobigliar
 
-##### 1. En cas ch’il dretg da proprietad vegn surduvrà<sup>[^584]</sup>
+##### 1. En cas ch’il dretg da proprietad vegn surduvrà<sup>[^595]</sup>
 
 ###### Art. 679
 
 <sup>1</sup> Tgi che vegn donnegià u periclità, perquai ch’in proprietari d’in bain immobigliar surdovra ses dretg da proprietad, po pretender da quel – ultra da l’indemnisaziun dal donn – ch’el dismettia il donn u prendia mesiras per prevegnir al donn smanatschant.
 
-<sup>2</sup> Sch’in edifizi u in indriz privescha in bain immobigliar vischin da tschertas qualitads, existan las pretensiuns menziunadas en l’alinea 1 mo, sche las prescripziuns che valevan il mument, che l’edifizi u l’indriz è vegnì construì, n’èn betg vegnidas observadas.[^585]
+<sup>2</sup> Sch’in edifizi u in indriz privescha in bain immobigliar vischin da tschertas qualitads, existan las pretensiuns menziunadas en l’alinea 1 mo, sche las prescripziuns che valevan il mument, che l’edifizi u l’indriz è vegnì construì, n’èn betg vegnidas observadas.[^596]
 
 ##### 2. En cas d’ina cultivaziun legala dal bain immobigliar
 
-###### Art. 679a[^586]
+###### Art. 679a[^597]
 
 Sch’in proprietari da bains immobigliars chaschuna tar la cultivaziun legala da ses bain immobigliar, en spezial tar lavurs da construcziun, ad in vischin temporarmain dischavantatgs sproporziunads ed inevitabels e chaschuna el qua tras in donn, po il vischin dal proprietari da quest bain immobigliar mo pretender l’indemnisaziun dal donn.
 
@@ -7715,7 +7711,7 @@ Sch’in proprietari da bains immobigliars chaschuna tar la cultivaziun legala d
 
 ##### 1. Princips
 
-###### Art. 681[^587]
+###### Art. 681[^598]
 
 <sup>1</sup> Ils dretgs da precumpra legals pon er vegnir exequids tar l’ingiant sfurzà, dentant mo a l’ingiant sez e per las cundiziuns, per las qualas il bain immobigliar vegn attribuì a l’offerent; dal rest pon ils dretgs da precumpra legals vegnir fatgs valair sut las premissas che valan per ils dretgs da precumpra contractuals.
 
@@ -7725,7 +7721,7 @@ Sch’in proprietari da bains immobigliars chaschuna tar la cultivaziun legala d
 
 ##### 2. Diever
 
-###### Art. 681a[^588]
+###### Art. 681a[^599]
 
 <sup>1</sup> Il vendider sto infurmar ils titulars dal dretg da precumpra davart la conclusiun e davart il cuntegn dal contract da cumpra.
 
@@ -7735,7 +7731,7 @@ Sch’in proprietari da bains immobigliars chaschuna tar la cultivaziun legala d
 
 ##### 3. Midada, renunzia
 
-###### Art. 681b[^589]
+###### Art. 681b[^600]
 
 <sup>1</sup> La cunvegna, cun la quala in dretg da precumpra legal vegn exclus u midà, basegna ina documentaziun publica per esser valaivla. Ella po vegnir prenotada en il register funsil, sch’il proprietari respectiv d’in auter bain immobigliar ha il dretg da precumpra.
 
@@ -7743,33 +7739,33 @@ Sch’in proprietari da bains immobigliars chaschuna tar la cultivaziun legala d
 
 **<br>**
 
-##### 4. En cas da cumproprietad ed en cas da dretg da construcziun<sup>[^590]</sup>
+##### 4. En cas da cumproprietad ed en cas da dretg da construcziun<sup>[^601]</sup>
 
-###### Art. 682[^591]
+###### Art. 682[^602]
 
-<sup>1</sup> Cumproprietaris han in dretg da precumpra vers tuttas terzas persunas che acquistan ina part dal bain immobigliar. Sche plirs cumproprietaris fan valair lur dretg da precumpra, als vegn attribuida lur part en la proporziun da lur parts da cumproprietad da fin ussa.[^592]
+<sup>1</sup> Cumproprietaris han in dretg da precumpra vers tuttas terzas persunas che acquistan ina part dal bain immobigliar. Sche plirs cumproprietaris fan valair lur dretg da precumpra, als vegn attribuida lur part en la proporziun da lur parts da cumproprietad da fin ussa.[^603]
 
 <sup>2</sup> Il proprietari d’in bain immobigliar ch’è engrevgià cun in dretg da construcziun independent e permanent ha er il dretg da precumpra vers mintga acquistader da quest dretg ed il possessur da quest dretg ha il medem dretg vi dal bain immobigliar engrevgià, uschenavant che quest bain immobigliar serva a l’execuziun da ses dretg da construcziun.
 
-<sup>3</sup> ...[^593]
+<sup>3</sup> ...[^604]
 
 ##### 5. Dretg da precumpra vi da manaschis agriculs e vi da bains immobigliars agriculs
 
-###### Art. 682a[^594]
+###### Art. 682a[^605]
 
-Per il dretg da precumpra vi da manaschis agriculs e vi da bains immobigliars agriculs vala ultra da quai la Lescha federala dals 4 d’october 1991[^595] davart il dretg funsil puril.
+Per il dretg da precumpra vi da manaschis agriculs e vi da bains immobigliars agriculs vala ultra da quai la Lescha federala dals 4 d’october 1991[^606] davart il dretg funsil puril.
 
-###### Art. 683[^596]
+###### Art. 683[^607]
 
 ##### III. Dretg da vischinanza
 
-##### 1. Immissiuns exageradas<sup>[^597]</sup>
+##### 1. Immissiuns exageradas<sup>[^608]</sup>
 
 ###### Art. 684
 
 <sup>1</sup> Faschond diever da sia proprietad ed en spezial manond ina interpresa u pratitgond in mastergn sin ses agen bain immobigliar è mintgin obligà d’evitar tut las immissiuns memia grondas sin la proprietad dal vischin.
 
-<sup>2</sup> Scumandadas èn en spezial tut las immissiuns nuschaivlas e betg giustifitgadas tenor la situaziun e tenor la qualitad dals bains immobigliars u tenor l’isanza locala tras impestaziun da l’aria, spizza, canera, sun, vibraziun, radiaziun ubain privaziun dal sulegl u da la glisch.[^598]
+<sup>2</sup> Scumandadas èn en spezial tut las immissiuns nuschaivlas e betg giustifitgadas tenor la situaziun e tenor la qualitad dals bains immobigliars u tenor l’isanza locala tras impestaziun da l’aria, spizza, canera, sun, vibraziun, radiaziun ubain privaziun dal sulegl u da la glisch.[^609]
 
 ##### 2. Chavar e construir
 
@@ -7833,11 +7829,11 @@ Ils chantuns han il dretg da prescriver en tge distanza dal bain immobigliar vis
 
 ###### Art. 691
 
-<sup>1</sup> Mintga proprietari da bains immobigliars è obligà da permetter cunter indemnisaziun cumplaina che bischens e conducts per il provediment e per l’allontanament vegnian mess en ses bain immobigliar, sch’in auter bain immobigliar na po uschiglio betg vegnir rendì accessibel u po vegnir rendì accessibel mo cun custs sproporziunads.[^599]
+<sup>1</sup> Mintga proprietari da bains immobigliars è obligà da permetter cunter indemnisaziun cumplaina che bischens e conducts per il provediment e per l’allontanament vegnian mess en ses bain immobigliar, sch’in auter bain immobigliar na po uschiglio betg vegnir rendì accessibel u po vegnir rendì accessibel mo cun custs sproporziunads.[^610]
 
 <sup>2</sup> La pretensiun da manar tals conducts tras bains immobigliars ester na po betg vegnir fundada sin il dretg da vischinanza en ils cas, per ils quals il dretg chantunal u federal renviescha a la via d’expropriaziun.
 
-<sup>3</sup> Sch’il proprietari autorisà u il proprietari engrevgià pretenda quai, vegnan ils conducts che traversan in bain immobigliar inscrits en il register funsil sco servitut. Ils custs da l’inscripziun paja il proprietari autorisà. Envers in cumprader da buna fai po il dretg da metter conducts er vegnir fatg valair senza inscripziun.[^600]
+<sup>3</sup> Sch’il proprietari autorisà u il proprietari engrevgià pretenda quai, vegnan ils conducts che traversan in bain immobigliar inscrits en il register funsil sco servitut. Ils custs da l’inscripziun paja il proprietari autorisà. Envers in cumprader da buna fai po il dretg da metter conducts er vegnir fatg valair senza inscripziun.[^611]
 
 ##### b. Protecziun dals interess dal proprietari engrevgià
 
@@ -7933,13 +7929,13 @@ En l’interess general èsi reservà a la confederaziun, als chantuns ed a las 
 
 ##### 2. Meglieraziuns dal terren
 
-###### Art. 703[^601]
+###### Art. 703[^612]
 
 <sup>1</sup> Sche meglieraziuns dal terren sco correcziuns da las auas, drenaschas, indrizs per sauar, plantaziuns da guaud, vias, arrundaziuns dal terren e chaussas sumegliantas na pon betg vegnir realisadas tras ina interpresa cuminaivla e sche la maioritad dals proprietaris dals bains immobigliars participads, als quals appartegna a medem temp pli che la mesadad dal terren pertutgà, han dà lur consentiment a l’interpresa, èn ils proprietaris dals ulteriurs bains immobigliars obligads da sa participar a quella. Ils proprietaris dals bains immobigliars che na fan betg part da la decisiun, valan sco vuschs affirmativas. La participaziun sto vegnir remartgada en il register funsil.
 
 <sup>2</sup> Ils chantuns reglan la procedura. Els han da decretar in urden detaglià en spezial per las arrundaziuns dal terren.
 
-<sup>3</sup> La legislaziun chantunala po facilitar anc pli fitg l’execuziun da talas meglieraziuns dal terren e declerar che las prescripziuns correspundentas stoppian vegnir applitgadas per territoris da construcziun e per territoris cun spustaments permanents dal terren.[^602]
+<sup>3</sup> La legislaziun chantunala po facilitar anc pli fitg l’execuziun da talas meglieraziuns dal terren e declerar che las prescripziuns correspundentas stoppian vegnir applitgadas per territoris da construcziun e per territoris cun spustaments permanents dal terren.[^613]
 
 ##### C. Funtaunas e bigls
 
@@ -8021,7 +8017,7 @@ Igl è resalvà al dretg chantunal da stabilir, quant enavant che vischins u aut
 
 Ils proprietaris da stabiliments da provediment cun aua da baiver pon far expropriar il terren en ils conturns da las funtaunas che als furneschan l’aua, uschenavant che quai è necessari per proteger las funtaunas cunter contaminaziuns.
 
-#### Terz chapitel:[^603] La proprietad en condomini
+#### Terz chapitel:[^614] La proprietad en condomini
 
 ##### A. Cuntegn ed object
 
@@ -8059,7 +8055,7 @@ Objects dal dretg spezial na pon betg esser:
 
 <sup>2</sup> Da medema maniera poi vegnir determinà che l’alienaziun d’in plaun ch’è engrevgià cun ina giudida u cun in dretg d’abitar e che l’affittaziun èn mo giuridicamain valaivlas, sch’ils ulteriurs proprietaris en condomini n’han betg fatg protesta cunter quai sin fundament d’in conclus ch’els han prendì, e quai entaifer 14 dis dapi ch’els han survegnì la communicaziun.
 
-<sup>3</sup> La protesta n’ha nagina vigur, sch’ella è vegnida fatga senza motivs relevants.[^604]
+<sup>3</sup> La protesta n’ha nagina vigur, sch’ella è vegnida fatga senza motivs relevants.[^615]
 
 ##### B. Constituziun e fin
 
@@ -8078,11 +8074,11 @@ L’inscripziun po vegnir pretendida:
 
 <sup>3</sup> Per esser valaivel basegna l’act giuridic la documentaziun publica; sch’i sa tracta d’ina disposiziun per causa da mort u d’in contract d’assegnaziun da l’ierta basegna el la furma prescritta en il dretg d’ierta.
 
-##### II. Repartiziun da las localitads e quotas da valur<sup>[^605]</sup>
+##### II. Repartiziun da las localitads e quotas da valur<sup>[^616]</sup>
 
 ###### Art. 712e
 
-<sup>1</sup> En l’act da constituziun ston la repartiziun da las localitads e la quota da mintga plaun vi da la valur da l’immobiglia u dal dretg da construcziun vegnir inditgadas en parts cun in numnader cuminaivel.[^606]
+<sup>1</sup> En l’act da constituziun ston la repartiziun da las localitads e la quota da mintga plaun vi da la valur da l’immobiglia u dal dretg da construcziun vegnir inditgadas en parts cun in numnader cuminaivel.[^617]
 
 <sup>2</sup> Midadas da las quotas da valur dovran il consentiment da tut las parts participadas directamain e l’approvaziun da la radunanza dals proprietaris en condomini; mintga proprietari en condomini ha dentant il dretg da pretender ina rectificaziun, sche sia quota è vegnida fixada per sbagl incorrectamain u sche quella è daventada incorrecta pervia da midadas vi da la construcziun da l’edifizi u vi da ses conturns.
 
@@ -8099,9 +8095,9 @@ L’inscripziun po vegnir pretendida:
 L’annullaziun po vegnir pretendida da mintga proprietari en condomini, sche l’edifizi:
 
 - 1. è destruì per passa la mesadad da sia valur e sche la reconstrucziun n’è betg realisabla senza ina grevezza strusch supportabla per el; u
-- 2. è repartì dapi passa 50 onns en proprietad en condomini e na po betg pli vegnir duvrà tenor l’intent pervia dal nausch stadi architectonic.[^607]
+- 2. è repartì dapi passa 50 onns en proprietad en condomini e na po betg pli vegnir duvrà tenor l’intent pervia dal nausch stadi architectonic.[^618]
 
-<sup>4</sup> Ils proprietaris en condomini che vulan cuntinuar cun la cuminanza pon evitar l’annullaziun cun indemnisar ils auters.[^608]
+<sup>4</sup> Ils proprietaris en condomini che vulan cuntinuar cun la cuminanza pon evitar l’annullaziun cun indemnisar ils auters.[^619]
 
 ##### C. Administraziun ed utilisaziun
 
@@ -8115,7 +8111,7 @@ L’annullaziun po vegnir pretendida da mintga proprietari en condomini, sche l�
 
 <sup>3</sup> Dal rest po mintga proprietari en condomini pretender ch’i vegnia fatg in reglament davart l’administraziun e davart il diever e che quel vegnia inscrit en il register funsil; quel dovra per esser valaivel l’approvaziun da la maioritad dals proprietaris en condomini che ston a medem temp disponer da dapli che la mesadad da las parts; questa maioritad po er midar quest reglament, er sch’el è vegnì stabilì en l’act da constituziun.
 
-<sup>4</sup> Ina midada da la repartiziun reglamentara dals dretgs exclusivs d’utilisaziun dovra ultra da quai il consentiment dals proprietaris en condomini pertutgads directamain.[^609]
+<sup>4</sup> Ina midada da la repartiziun reglamentara dals dretgs exclusivs d’utilisaziun dovra ultra da quai il consentiment dals proprietaris en condomini pertutgads directamain.[^620]
 
 ##### II. Expensas e grevezzas cuminaivlas
 
@@ -8162,7 +8158,7 @@ Per segirar ses dretg sin las contribuziuns dals ultims 3 onns, ha la cuminanza 
 
 <sup>1</sup> La cuminanza acquista sut ses agen num la facultad che resulta da sia activitad administrativa, en spezial las contribuziuns dals cumproprietaris ed ils meds finanzials avant maun che vegnan realisads tras quellas, sco il fond da renovaziun.
 
-<sup>2</sup> La cuminanza dals proprietaris en condomini po purtar plant e stumar en ses num sco er vegnir accusada e stumada.[^610]
+<sup>2</sup> La cuminanza dals proprietaris en condomini po purtar plant e stumar en ses num sco er vegnir accusada e stumada.[^621]
 
 ##### D. Organisaziun
 
@@ -8321,7 +8317,7 @@ La proprietad d’ina chaussa senza patrun vegn acquistada tras quai, ch’insat
 
 ##### 1. Publicaziun, retschertga dal proprietari
 
-##### a. En general<sup>[^611]</sup>
+##### a. En general<sup>[^622]</sup>
 
 ###### Art. 720
 
@@ -8333,7 +8329,7 @@ La proprietad d’ina chaussa senza patrun vegn acquistada tras quai, ch’insat
 
 ##### b. En cas d’animals
 
-###### Art. 720a[^612]
+###### Art. 720a[^623]
 
 <sup>1</sup> Tgi che chatta in animal pers, sto – cun resalva da l’artitgel 720 alinea 3 – communitgar quai al proprietari, e, sch’el n’enconuscha betg quel, annunziar il chat.
 
@@ -8355,9 +8351,9 @@ La proprietad d’ina chaussa senza patrun vegn acquistada tras quai, ch’insat
 
 <sup>1</sup> Tgi che ademplescha sias obligaziuns da chattader, acquista la proprietad da la chaussa, suenter ch’il proprietari n’ha betg pudì vegnir eruì entaifer 5 onns dapi la publicaziun u dapi l’annunzia.
 
-<sup>1bis</sup> En cas d’animals che vegnan tegnids en il sectur chasan e che na vegnan betg tegnids per intents da facultad u per intents da gudogn, importa il termin 2 mais.[^613]
+<sup>1bis</sup> En cas d’animals che vegnan tegnids en il sectur chasan e che na vegnan betg tegnids per intents da facultad u per intents da gudogn, importa il termin 2 mais.[^624]
 
-<sup>1ter</sup> Sch’il chattader confida l’animal ad ina pensiun d’animals cun la voluntad da renunziar definitivamain a la proprietad da quel, po la pensiun d’animals disponer libramain da l’animal 2 mais suenter che quel è vegnì confidà ad ella.[^614]
+<sup>1ter</sup> Sch’il chattader confida l’animal ad ina pensiun d’animals cun la voluntad da renunziar definitivamain a la proprietad da quel, po la pensiun d’animals disponer libramain da l’animal 2 mais suenter che quel è vegnì confidà ad ella.[^625]
 
 <sup>2</sup> Sche la chaussa vegn restituida, ha il chattader il dretg da survegnir ina indemnisaziun per tut las expensas sco er ina recumpensa adequata.
 
@@ -8377,9 +8373,9 @@ La proprietad d’ina chaussa senza patrun vegn acquistada tras quai, ch’insat
 
 ###### Art. 724
 
-<sup>1</sup> Objects natirals u antiquitads senza patrun d’ina valur scientifica èn proprietad dal chantun, sin il territori dal qual ellas èn vegnidas chattadas.[^615]
+<sup>1</sup> Objects natirals u antiquitads senza patrun d’ina valur scientifica èn proprietad dal chantun, sin il territori dal qual ellas èn vegnidas chattadas.[^626]
 
-<sup>1bis</sup> Senza la permissiun da l’autoritad chantunala cumpetenta na pon tals objects betg vegnir alienads. Els na pon vegnir acquistads ni tras giudida ni da buna fai. Il dretg da vegnir restituids na surannescha betg.[^616]
+<sup>1bis</sup> Senza la permissiun da l’autoritad chantunala cumpetenta na pon tals objects betg vegnir alienads. Els na pon vegnir acquistads ni tras giudida ni da buna fai. Il dretg da vegnir restituids na surannescha betg.[^627]
 
 <sup>2</sup> Il proprietari dal bain immobigliar, nua ch’i vegnan chattads tals objects, è obligà da permetter l’exchavaziun da quels cunter l’indemnisaziun dal donn chaschunà.
 
@@ -8419,9 +8415,9 @@ La proprietad d’ina chaussa senza patrun vegn acquistada tras quai, ch’insat
 
 <sup>1</sup> Tgi che posseda ina chaussa estra movibla en buna fai, nuninterruttamain ed incontestablamain durant 5 onns, daventa proprietari da quella tras giudida.
 
-<sup>1bis</sup> En cas d’animals che vegnan tegnids en il sectur chasan e che na vegnan betg tegnids per intents da facultad u per intents da gudogn, importa il termin 2 mais.[^617]
+<sup>1bis</sup> En cas d’animals che vegnan tegnids en il sectur chasan e che na vegnan betg tegnids per intents da facultad u per intents da gudogn, importa il termin 2 mais.[^628]
 
-<sup>1ter</sup> Cun resalva d’excepziuns legalas importa il termin da l’acquist tras giudida per bains culturals en il senn da l’artitgel 2 alinea 1 da la Lescha federala dals 20 da zercladur 2003[^618] davart il transferiment da bains culturals 30 onns.[^619]
+<sup>1ter</sup> Cun resalva d’excepziuns legalas importa il termin da l’acquist tras giudida per bains culturals en il senn da l’artitgel 2 alinea 1 da la Lescha federala dals 20 da zercladur 2003[^629] davart il transferiment da bains culturals 30 onns.[^630]
 
 <sup>2</sup> Ina perdita nunvoluntaria dal possess n’interrumpa betg l’acquist tras giudida, sch’il possessur reacquista la chaussa entaifer 1 onn ubain tras in plant ch’è vegnì inoltrà entaifer quest temp.
 
@@ -8445,7 +8441,7 @@ La proprietad mobigliara na finescha betg cun la perdita dal possess, mabain pir
 
 <sup>1</sup> In bain immobigliar po vegnir engrevgià a favur d’in auter bain immobigliar da maniera che ses proprietari sto tolerar tschertas intervenziuns dal proprietari da quest auter bain immobigliar u desister d’exequir tscherts da ses dretgs da proprietad a favur da quel.
 
-<sup>2</sup> In’obligaziun da far insatge po vegnir colliada mo accessoricamain cun la servitut funsila. Per l’acquistader dal bain immobigliar dominant u engrevgià è ina tala obligaziun mo lianta, sch’ella resulta d’ina inscripziun en il register funsil.[^620]
+<sup>2</sup> In’obligaziun da far insatge po vegnir colliada mo accessoricamain cun la servitut funsila. Per l’acquistader dal bain immobigliar dominant u engrevgià è ina tala obligaziun mo lianta, sch’ella resulta d’ina inscripziun en il register funsil.[^631]
 
 ##### B. Constituziun ed extincziun
 
@@ -8463,7 +8459,7 @@ La proprietad mobigliara na finescha betg cun la perdita dal possess, mabain pir
 
 ##### 2. Act giuridic
 
-###### Art. 732[^621]
+###### Art. 732[^632]
 
 <sup>1</sup> L’act giuridic per constituir ina servitut funsila è mo valaivel, sch’el è vegnì fatg tras ina documentaziun publica.
 
@@ -8535,7 +8531,7 @@ Il cuntegn dals dretgs da passadi, sco trutgs, sendas, vias charrablas, vias cha
 
 ##### 5. En cas da plirs autorisads
 
-###### Art. 740a[^622]
+###### Art. 740a[^633]
 
 <sup>1</sup> Sche plirs autorisads èn participads vi d’in indriz cuminaivel sin basa da la medema servitut e sche nagut auter n’é fixà, èn applitgablas tenor il senn las regulaziuns che valan per cumproprietaris.
 
@@ -8547,9 +8543,9 @@ Il cuntegn dals dretgs da passadi, sco trutgs, sendas, vias charrablas, vias cha
 
 <sup>1</sup> Sch’in indriz è necessari per far diever da la servitut, èsi chaussa dal giudider da mantegnair quest indriz.
 
-<sup>2</sup> Sche l’indriz serva er als interess dal proprietari engrevgià, han tuts dus da procurar per il mantegniment en proporziun da lur interess. Ina cunvegna divergenta è lianta per l’acquistader dal bain immobigliar dominant e per l’acquistader dal bain immobigliar engrevgià, sch’ella resulta dals mussaments dal register funsil.[^623]
+<sup>2</sup> Sche l’indriz serva er als interess dal proprietari engrevgià, han tuts dus da procurar per il mantegniment en proporziun da lur interess. Ina cunvegna divergenta è lianta per l’acquistader dal bain immobigliar dominant e per l’acquistader dal bain immobigliar engrevgià, sch’ella resulta dals mussaments dal register funsil.[^634]
 
-##### III. Dischlocaziun da la servitut<sup>[^624]</sup>
+##### III. Dischlocaziun da la servitut<sup>[^635]</sup>
 
 ###### Art. 742
 
@@ -8557,11 +8553,11 @@ Il cuntegn dals dretgs da passadi, sco trutgs, sendas, vias charrablas, vias cha
 
 <sup>2</sup> El ha il dretg da far quai, er sch’il lieu da la servitut è vegnì determinà en il register funsil.
 
-<sup>3</sup> ...[^625]
+<sup>3</sup> ...[^636]
 
 ##### IV. Partiziun d’in bain immobigliar
 
-###### Art. 743[^626]
+###### Art. 743[^637]
 
 <sup>1</sup> Sch’il bain immobigliar dominant u il bain immobigliar engrevgià vegn repartì, resta la servitut sin tut las parts.
 
@@ -8569,7 +8565,7 @@ Il cuntegn dals dretgs da passadi, sco trutgs, sendas, vias charrablas, vias cha
 
 <sup>3</sup> La procedura da rectificaziun sa drizza tenor las prescripziuns davart l’annullaziun e davart la midada da las inscripziuns en il register funsil.
 
-###### Art. 744[^627]
+###### Art. 744[^638]
 
 #### Segund chapitel: La giudida ed autras servituts
 
@@ -8583,7 +8579,7 @@ Il cuntegn dals dretgs da passadi, sco trutgs, sendas, vias charrablas, vias cha
 
 <sup>2</sup> Ella surdat al giudider il dretg da giudair cumplainamain la chaussa, nun che quai saja disponì autramain.
 
-<sup>3</sup> La giudida d’in bain immobigliar po vegnir limitada ad ina tscherta part d’in edifizi u dal bain immobigliar.[^628]
+<sup>3</sup> La giudida d’in bain immobigliar po vegnir limitada ad ina tscherta part d’in edifizi u dal bain immobigliar.[^639]
 
 ##### II. Constituziun
 
@@ -8597,7 +8593,7 @@ Il cuntegn dals dretgs da passadi, sco trutgs, sendas, vias charrablas, vias cha
 
 ##### 2. ...
 
-###### Art. 747[^629]
+###### Art. 747[^640]
 
 ##### III. Extincziun
 
@@ -8889,7 +8885,7 @@ Las disposiziuns davart la giudida dals guauds vegnan applitgadas analogamain pe
 
 ##### C. Dretg da construcziun
 
-##### I. Object ed inscripziun en il register funsil<sup>[^630]</sup>
+##### I. Object ed inscripziun en il register funsil<sup>[^641]</sup>
 
 ###### Art. 779
 
@@ -8901,31 +8897,31 @@ Las disposiziuns davart la giudida dals guauds vegnan applitgadas analogamain pe
 
 ##### II. Act giuridic
 
-###### Art. 779a[^631]
+###### Art. 779a[^642]
 
 <sup>1</sup> L’act giuridic per constituir in dretg da construcziun è mo valaivel, sch’el è vegnì fatg tras ina documentaziun publica.
 
 <sup>2</sup> Sch’il tschains dal dretg da construcziun ed eventualas autras disposiziuns contractualas duain vegnir prenotadas en il register funsil, èn els mo valaivels, sche la prenotaziun è vegnida fatga tras ina documentaziun publica.
 
-##### III. Cuntegn, dimensiun e prenotaziun<sup>[^632]</sup>
+##### III. Cuntegn, dimensiun e prenotaziun<sup>[^643]</sup>
 
-###### Art. 779b[^633]
+###### Art. 779b[^644]
 
 <sup>1</sup> Las disposiziuns contractualas davart il cuntegn e davart la dimensiun dal dretg da construcziun, sco en spezial davart la situaziun, davart la structura, davart l’extensiun e davart l’intent dals edifizis sco er davart l’utilisaziun da surfatschas betg surbajegiadas che vegnan duvradas per exequir il dretg da construcziun èn liantas per mintga persuna che acquista il dretg da construcziun ed il bain immobigliar engrevgià.
 
-<sup>2</sup> Ulteriuras disposiziuns contractualas pon vegnir prenotadas en il register funsil, sche las partidas fixeschan quai uschia.[^634]
+<sup>2</sup> Ulteriuras disposiziuns contractualas pon vegnir prenotadas en il register funsil, sche las partidas fixeschan quai uschia.[^645]
 
 ##### IV. Consequenzas da la scadenza
 
 ##### 1. Return al proprietari
 
-###### Art. 779c[^635]
+###### Art. 779c[^646]
 
 Sch’il dretg da construcziun extingua, van ils edifizis existents al proprietari dal bain immobigliar e daventan parts integralas da quest bain immobigliar.
 
 ##### 2. Indemnisaziun
 
-###### Art. 779d[^636]
+###### Art. 779d[^647]
 
 <sup>1</sup> Per ils edifizis che returnan ad el, ha il proprietari dal bain immobigliar da prestar ina indemnisaziun adequata al giudider vertent dal dretg da construcziun; questa indemnisaziun è dentant ina garanzia per las pretensiuns existentas dals crediturs, als quals il dretg da construcziun era impegnà; perquai na dastga ella betg vegnir pajada senza lur consentiment al giudider dal dretg da construcziun da fin ussa.
 
@@ -8933,19 +8929,19 @@ Sch’il dretg da construcziun extingua, van ils edifizis existents al proprieta
 
 <sup>3</sup> L’inscripziun sto vegnir fatga il pli tard 3 mais suenter l’extincziun dal dretg da construcziun.
 
-###### Art. 779e[^637]
+###### Art. 779e[^648]
 
 ##### V. Return anticipà al proprietari
 
 ##### 1. Premissas
 
-###### Art. 779f[^638]
+###### Art. 779f[^649]
 
 Sch’il giudider vertent dal dretg da construcziun surpassa gravantamain ses dretg real u violescha gravantamain obligaziuns contractualas, po il proprietari dal bain immobigliar procurar per il return anticipà, pretendend ch’il dretg da construcziun vegnia transferì ad el cun tut ils dretgs e cun tut las grevezzas.
 
 ##### 2. Execuziun dal dretg da return al proprietari
 
-###### Art. 779g[^639]
+###### Art. 779g[^650]
 
 <sup>1</sup> Il dretg da return al proprietari po vegnir exequì mo, sch’i vegn prestada ina indemnisaziun adequata per ils edifizis returnants; per calcular questa indemnisaziun po il cumportament culpaivel dal giudider dal dretg da construcziun vegnir resguardà sco motiv da reducziun.
 
@@ -8953,7 +8949,7 @@ Sch’il giudider vertent dal dretg da construcziun surpassa gravantamain ses dr
 
 ##### 3. Auters cas d’applicaziun
 
-###### Art. 779h[^640]
+###### Art. 779h[^651]
 
 Las prescripziuns davart l’execuziun dal dretg da return al proprietari èn applitgablas per mintga dretg ch’il proprietari dal bain immobigliar ha resalvà per abolir u per retransferir anticipadamain il dretg da construcziun, en cas ch’il giudider dal dretg da construcziun violescha sias obligaziuns.
 
@@ -8961,7 +8957,7 @@ Las prescripziuns davart l’execuziun dal dretg da return al proprietari èn ap
 
 ##### 1. Dretg da constituir in dretg da pegn
 
-###### Art. 779i[^641]
+###### Art. 779i[^652]
 
 <sup>1</sup> Per segirar il tschains dal dretg da construcziun è il proprietari dal bain immobigliar autorisà vers mintga giudider dal dretg da construcziun da constituir in dretg da pegn da maximalmain trais prestaziuns annualas sin il dretg da construcziun inscrit en il register funsil.
 
@@ -8969,7 +8965,7 @@ Las prescripziuns davart l’execuziun dal dretg da return al proprietari èn ap
 
 ##### 2. Inscripziun
 
-###### Art. 779k[^642]
+###### Art. 779k[^653]
 
 <sup>1</sup> Il dretg da pegn po vegnir inscrit da tut temp uschè ditg ch’il dretg da construcziun exista, ed el na vegn betg annullà en cas d’ina utilisaziun sfurzada.
 
@@ -8977,7 +8973,7 @@ Las prescripziuns davart l’execuziun dal dretg da return al proprietari èn ap
 
 ##### VII. Durada maximala
 
-###### Art. 779l[^643]
+###### Art. 779l[^654]
 
 <sup>1</sup> Il dretg da construcziun po vegnir constituì sco dretg independent per ina durada da maximalmain 100 onns.
 
@@ -9005,7 +9001,7 @@ Las prescripziuns davart l’execuziun dal dretg da return al proprietari èn ap
 
 ##### F. Mesiras giudizialas
 
-###### Art. 781a[^644]
+###### Art. 781a[^655]
 
 Per giudiders d’ina servitut inscrits en il register funsil valan tenor il senn las disposiziuns davart las mesiras giudizialas en cas ch’il proprietari è nunchattabel u sch’i mancan ils organs prescrits d’ina persuna giuridica u d’in auter subject giuridic.
 
@@ -9019,7 +9015,7 @@ Per giudiders d’ina servitut inscrits en il register funsil valan tenor il sen
 
 <sup>2</sup> Sco giudider po vegnir designà il proprietari actual d’in auter bain immobigliar.
 
-<sup>3</sup> Cun resalva da las grevezzas funsilas da dretg public dastga ina grevezza funsila mo cuntegnair ina prestaziun che resulta da la natira economica dal bain immobigliar engrevgià u ch’è destinada als basegns economics d’in bain immobigliar dominant.[^645]
+<sup>3</sup> Cun resalva da las grevezzas funsilas da dretg public dastga ina grevezza funsila mo cuntegnair ina prestaziun che resulta da la natira economica dal bain immobigliar engrevgià u ch’è destinada als basegns economics d’in bain immobigliar dominant.[^656]
 
 ##### B. Constituziun ed extincziun
 
@@ -9037,11 +9033,11 @@ Per giudiders d’ina servitut inscrits en il register funsil valan tenor il sen
 
 ##### 2. Grevezzas funsilas da dretg public
 
-###### Art. 784[^646]
+###### Art. 784[^657]
 
 Per la constituziun da las grevezzas funsilas da dretg public e per lur effect envers terzas persunas da buna fai èn applitgablas tenor il senn las disposiziuns davart il dretg da pegn legal dal dretg chantunal.
 
-###### Art. 785[^647]
+###### Art. 785[^658]
 
 ##### II. Extincziun
 
@@ -9061,13 +9057,13 @@ Per la constituziun da las grevezzas funsilas da dretg public e per lur effect e
 
 <sup>1</sup>
 
-Il creditur po pretender la deliberaziun da la grevezza funsila sin basa d’ina cunvegna e plinavant:[^648]
+Il creditur po pretender la deliberaziun da la grevezza funsila sin basa d’ina cunvegna e plinavant:[^659]
 
-- 1.[^649] sch’il bain immobigliar engrevgià vegn partì ed el n’accepta betg il spustament dal debit sin las differentas parts.
+- 1.[^660] sch’il bain immobigliar engrevgià vegn partì ed el n’accepta betg il spustament dal debit sin las differentas parts.
 - 2. sch’il proprietari reducescha la valur dal bain immobigliar senza porscher autras garanzias sco indemnisaziun;
 - 3. sch’il debitur è en retard cun trais prestaziuns annualas.
 
-<sup>2</sup> Sch’il creditur pretenda la deliberaziun pervia da la partiziun dal bain immobigliar, sto el disdir – observond in termin dad 1 onn – la grevezza funsila entaifer 1 mais suenter ch’il spustament ha survegnì vigur legala.[^650]
+<sup>2</sup> Sch’il creditur pretenda la deliberaziun pervia da la partiziun dal bain immobigliar, sto el disdir – observond in termin dad 1 onn – la grevezza funsila entaifer 1 mais suenter ch’il spustament ha survegnì vigur legala.[^661]
 
 ##### b. Tras il debitur
 
@@ -9114,7 +9110,7 @@ La deliberaziun ha lieu per l’import ch’è inscrit en il register funsil sco
 
 <sup>1</sup> Sch’il bain immobigliar mida proprietari, daventa l’acquistader senz’auter debitur da la grevezza funsila.
 
-<sup>2</sup> Sch’il bain immobigliar vegn partì, daventan ils proprietaris da las parts ils debiturs da la grevezza funsila. Il debit vegn repartì sin las parts tenor las disposiziuns davart l’ipoteca.[^651]
+<sup>2</sup> Sch’il bain immobigliar vegn partì, daventan ils proprietaris da las parts ils debiturs da la grevezza funsila. Il debit vegn repartì sin las parts tenor las disposiziuns davart l’ipoteca.[^662]
 
 ### Ventgadusavel titel: Il pegn immobigliar
 
@@ -9126,7 +9122,7 @@ La deliberaziun ha lieu per l’import ch’è inscrit en il register funsil sco
 
 ###### Art. 793
 
-<sup>1</sup> Il pegn immobigliar vegn constituì en furma d’ina ipoteca u d’ina brev ipotecara.[^652]
+<sup>1</sup> Il pegn immobigliar vegn constituì en furma d’ina ipoteca u d’ina brev ipotecara.[^663]
 
 <sup>2</sup> En in’autra furma na po il pegn immobigliar betg vegnir constituì.
 
@@ -9180,9 +9176,9 @@ La deliberaziun ha lieu per l’import ch’è inscrit en il register funsil sco
 
 ##### 3. Bains immobigliars agriculs
 
-###### Art. 798a[^653]
+###### Art. 798a[^664]
 
-Per impegnar bains immobigliars agriculs vala ultra da quai la Lescha federala dals 4 d’october 1991[^654] davart il dretg funsil puril.
+Per impegnar bains immobigliars agriculs vala ultra da quai la Lescha federala dals 4 d’october 1991[^665] davart il dretg funsil puril.
 
 ##### B. Constituziun ed extincziun
 
@@ -9194,7 +9190,7 @@ Per impegnar bains immobigliars agriculs vala ultra da quai la Lescha federala d
 
 <sup>1</sup> Il pegn immobigliar vegn constituì cun l’inscripziun en il register funsil, cun resalva da las excepziuns fixadas da la lescha.
 
-<sup>2</sup> L’act giuridic per constituir in pegn immobigliar è mo valaivel, sch’el è vegnì fatg tras ina documentaziun publica.[^655]
+<sup>2</sup> L’act giuridic per constituir in pegn immobigliar è mo valaivel, sch’el è vegnì fatg tras ina documentaziun publica.[^666]
 
 ##### 2. En cas da proprietad cuminaivla
 
@@ -9276,9 +9272,9 @@ Las pretensiuns garantidas tras in pegn immobigliar ed inscrittas en il register
 
 <sup>2</sup> Il creditur po vegnir autorisà da la dretgira da prender las mesiras adequatas; el po prender talas er senza autorisaziun, sch’i nascha in privel dal retard.
 
-<sup>3</sup> Per ils custs chaschunads qua tras po el pretender ina indemnisaziun dal proprietari ed el posseda per quai in dretg da pegn vi dal bain immobigliar. Quest dretg da pegn na sto betg vegnir inscrit en il register funsil ed ha la preferenza vers tut las autras grevezzas inscrittas.[^656]
+<sup>3</sup> Per ils custs chaschunads qua tras po el pretender ina indemnisaziun dal proprietari ed el posseda per quai in dretg da pegn vi dal bain immobigliar. Quest dretg da pegn na sto betg vegnir inscrit en il register funsil ed ha la preferenza vers tut las autras grevezzas inscrittas.[^667]
 
-<sup>4</sup> Sche l’import dal dretg da pegn surpassa 1000 francs e sche quel na vegn betg inscrit en il register funsil entaifer 4 mais suenter la terminaziun da las mesiras, na po el betg vegnir fatg valair vers terzas persunas ch’èn sa fidadas da buna fai sin il register funsil.[^657]
+<sup>4</sup> Sche l’import dal dretg da pegn surpassa 1000 francs e sche quel na vegn betg inscrit en il register funsil entaifer 4 mais suenter la terminaziun da las mesiras, na po el betg vegnir fatg valair vers terzas persunas ch’èn sa fidadas da buna fai sin il register funsil.[^668]
 
 ##### b. Garanzia, restabiliment, pajament en ratas
 
@@ -9296,9 +9292,9 @@ Las pretensiuns garantidas tras in pegn immobigliar ed inscrittas en il register
 
 <sup>1</sup> Sche la valur dal bain immobigliar è vegnida reducida senza ch’il proprietari saja la culpa, po il creditur pretender la garanzia u in pajament en ratas mo uschenavant ch’il proprietari è indemnisà per il donn.
 
-<sup>2</sup> Il creditur ha dentant il dretg da pretender las mesiras necessarias per eliminar u per impedir la reducziun da la valur. Per ils custs chaschunads na po el betg far star bun il proprietari persunalmain, el ha dentant il dretg d’in pegn immobigliar. Quest dretg da pegn na sto betg vegnir inscrit en il register funsil ed ha la preferenza vers tut las autras grevezzas inscrittas.[^658]
+<sup>2</sup> Il creditur ha dentant il dretg da pretender las mesiras necessarias per eliminar u per impedir la reducziun da la valur. Per ils custs chaschunads na po el betg far star bun il proprietari persunalmain, el ha dentant il dretg d’in pegn immobigliar. Quest dretg da pegn na sto betg vegnir inscrit en il register funsil ed ha la preferenza vers tut las autras grevezzas inscrittas.[^669]
 
-<sup>3</sup> Sche l’import dal dretg da pegn surpassa 1000 francs e sche quel na vegn betg inscrit en il register funsil entaifer 4 mais suenter la terminaziun da las mesiras, na po el betg vegnir fatg valair vers terzas persunas ch’èn sa fidadas da buna fai sin il register funsil.[^659]
+<sup>3</sup> Sche l’import dal dretg da pegn surpassa 1000 francs e sche quel na vegn betg inscrit en il register funsil entaifer 4 mais suenter la terminaziun da las mesiras, na po el betg vegnir fatg valair vers terzas persunas ch’èn sa fidadas da buna fai sin il register funsil.[^670]
 
 ##### 3. Alienaziun da pitschnas parcellas
 
@@ -9372,13 +9368,13 @@ Il pegn immobigliar porscha garanzia al creditur:
 
 - 1. per il chapital;
 - 2. per ils custs da la scussiun e per ils tschains da retard;
-- 3.[^660] per trais tschains annuals ch’èn scrudads il mument da la decleraziun da concurs u da la dumonda per la realisaziun dal pegn immobigliar, sco er per il tschains che curra dapi l’ultim termin da pajament; tar la brev ipotecara vegnan garantids mo ils tschains effectivamain debitads.
+- 3.[^671] per trais tschains annuals ch’èn scrudads il mument da la decleraziun da concurs u da la dumonda per la realisaziun dal pegn immobigliar, sco er per il tschains che curra dapi l’ultim termin da pajament; tar la brev ipotecara vegnan garantids mo ils tschains effectivamain debitads.
 
 <sup>2</sup> Il tschains ch’è vegnì fixà oriundamain na dastga betg vegnir augmentà sin pli che 5 pertschient, sche quai è a disfavur dals crediturs ipotecars posteriurs.
 
 ##### 4. Garanzia per expensas necessarias
 
-###### Art. 819[^661]
+###### Art. 819[^672]
 
 <sup>1</sup> Sch’il creditur ha pajà las expensas necessarias per conservar la chaussa impegnada, en spezial las premias d’assicuranza ch’èn debitadas dal proprietari, ha el il dretg d’in pegn immobigliar. Quest dretg da pegn na sto betg vegnir inscrit en il register funsil ed ha la preferenza vers tut las autras grevezzas inscrittas.
 
@@ -9414,7 +9410,7 @@ Il pegn immobigliar porscha garanzia al creditur:
 
 ##### X. Creditur nunchattabel
 
-###### Art. 823[^662]
+###### Art. 823[^673]
 
 En quels cas che la lescha prevesa ina intervenziun persunala da vart dal creditur da pegn immobigliar e sch’ina tala è urgenta, po la dretgira decretar – sin dumonda dal debitur u d’autras persunas participadas – las mesiras necessarias, sch’ins na po betg identifitgar il creditur u sche ses domicil n’è betg enconuschent.
 
@@ -9530,7 +9526,7 @@ Il transferiment dal credit ipotecar na sto betg vegnir inscrit en il register f
 
 ##### I. Dal dretg chantunal
 
-###### Art. 836[^663]
+###### Art. 836[^674]
 
 <sup>1</sup> Sch’il dretg chantunal conceda al creditur per pretensiuns che stattan en connex direct cun il bain immobigliar engrevgià il dretg d’in pegn immobigliar, vegn quel constituì tras l’inscripziun en il register funsil.
 
@@ -9542,7 +9538,7 @@ Il transferiment dal credit ipotecar na sto betg vegnir inscrit en il register f
 
 ##### 1. Cas
 
-###### Art. 837[^664]
+###### Art. 837[^675]
 
 <sup>1</sup>
 
@@ -9566,7 +9562,7 @@ Il dretg da pegn dal vendider, dals cunertavels u da commembers d’ina indivisi
 
 ##### a. Inscripziun
 
-###### Art. 839[^665]
+###### Art. 839[^676]
 
 <sup>1</sup> Il dretg da pegn dals mastergnants e dals impressaris po vegnir inscrit en il register funsil a partir dal mument ch’els han surpiglià la lavur.
 
@@ -9596,7 +9592,7 @@ Sche plirs dretgs da pegn legals da mastergnants e d’impressaris èn vegnids i
 
 <sup>3</sup> Dal mument ch’il cumenzament da las lavurs è menziunada en il register funsil sin dumonda d’ina persuna autorisada, na dastgan vegnir registrads nagins pegns auter che ipotecas fin ch’il termin d’inscripziun è scadì.
 
-#### Terz chapitel:[^666] La brev ipotecara
+#### Terz chapitel:[^677] La brev ipotecara
 
 ##### A. Prescripziuns generalas
 
@@ -9714,8 +9710,6 @@ Sche la pretensiun che resulta da la brev ipotecara è pajada, po il debitur pre
 ###### Art. 855
 
 La brev ipotecara sin palpiri na dastga betg vegnir extinguida en il register funsil, avant ch’il titel ipotecar è mess ord vigur u annullà da la dretgira.
-
-**<br>**
 
 ##### XIII. Invitaziun al creditur da s’annunziar
 
@@ -9835,7 +9829,7 @@ Obligaziuns per emprests che sa cloman sin il num dals crediturs u sin il posses
 - 1. cun constituir ina ipoteca u ina brev ipotecara per l’entir emprest e cun designar in represchentant per ils crediturs e per il debitur;
 - 2. cun constituir in dretg da pegn immobigliar per l’entir emprest a favur da l’institut u da la persuna che fa l’emissiun e cun dar in dretg da pegn vi da questa pretensiun ipotecara als crediturs da las obligaziuns.
 
-###### Art. 876-883[^667]
+###### Art. 876-883[^678]
 
 ### Ventgatraisavel titel: Il pegn movibel
 
@@ -9861,9 +9855,9 @@ Obligaziuns per emprests che sa cloman sin il num dals crediturs u sin il posses
 
 <sup>1</sup> Per garantir pretensiuns d’instituts da daners e d’associaziuns, ch’èn vegnids autorisads da l’autoritad cumpetenta da lur chantun da domicil da far talas fatschentas, poi vegnir constituì in dretg da pegn vi dal muvel, senza transferir il possess, e quai tras l’inscripziun en in register public e tras in avis a l’uffizi da scussiun.
 
-<sup>2</sup> Il Cussegl federal regla, co ch’il register duai vegnir manà.[^668]
+<sup>2</sup> Il Cussegl federal regla, co ch’il register duai vegnir manà.[^679]
 
-<sup>3</sup> Per l’inscripziun en il register e per las lavurs ch’èn colliadas cun quai pon ils chantuns pretender taxas; els designeschan ils circuls ed ils funcziunaris ch’èn cumpetents da manar quests registers.[^669]
+<sup>3</sup> Per l’inscripziun en il register e per las lavurs ch’èn colliadas cun quai pon ils chantuns pretender taxas; els designeschan ils circuls ed ils funcziunaris ch’èn cumpetents da manar quests registers.[^680]
 
 ##### 3. Impegnaziun posteriura
 
@@ -10003,7 +9997,7 @@ Mintga cunvegna, tenor la quala il creditur duai daventar proprietari dal bain i
 
 <sup>2</sup> En cas d’autras vaglias sto il document vegnir surdà ensemen cun in indossament u cun ina decleraziun da cessiun.
 
-<sup>3</sup> L’impegnaziun da titels contabels sa drizza exclusivamain tenor la Lescha dals 3 d’october 2008[^670] davart ils titels contabels.[^671]
+<sup>3</sup> L’impegnaziun da titels contabels sa drizza exclusivamain tenor la Lescha dals 3 d’october 2008[^681] davart ils titels contabels.[^682]
 
 ##### III. En cas da titels che represchentan rauba
 
@@ -10029,13 +10023,13 @@ L’impegnaziun posteriura d’ina pretensiun è mo valaivla, sch’il creditur 
 
 <sup>2</sup> Sche talas entradas accessoricas èn represchentadas tras titels spezials e sche quai n’è betg reglà autramain, valan quellas sco cumpigliadas en il pegn, uschenavant che quel è constituì vi dad ellas en furma correcta.
 
-##### II. Represchentanza dad aczias impegnadas e da quotas da basa da societads cun responsabladad limitada<sup>[^672]</sup>
+##### II. Represchentanza dad aczias impegnadas e da quotas da basa da societads cun responsabladad limitada<sup>[^683]</sup>
 
 ###### Art. 905
 
 <sup>1</sup> Aczias impegnadas vegnan represchentadas en la radunanza generala dals acziunaris e betg dals crediturs.
 
-<sup>2</sup> Quotas da basa impegnadas d’ina societad cun responsabladad limitada vegnan represchentadas dals associads e betg dals crediturs en la radunanza dals associads.[^673]
+<sup>2</sup> Quotas da basa impegnadas d’ina societad cun responsabladad limitada vegnan represchentadas dals associads e betg dals crediturs en la radunanza dals associads.[^684]
 
 ##### III. Administraziun e rembursament
 
@@ -10129,11 +10123,11 @@ La cumpra da pegns cun il patg da recumpra che vegn exequida en moda professiuna
 
 <sup>1</sup> Ils chantuns pon decretar ulteriuras prescripziuns davart la professiun d’emprestar daners cunter pegn.
 
-<sup>2</sup> ...[^674]
+<sup>2</sup> ...[^685]
 
 #### Quart chapitel: ...
 
-###### Art. 916–918[^675]
+###### Art. 916–918[^686]
 
 ## Terza partiziun: Possess e register funsil
 
@@ -10273,9 +10267,9 @@ Il possess da quel che survegn en buna fai ina chaussa movibla sut il titel da p
 
 ###### Art. 934
 
-<sup>1</sup> Il possessur, dal qual ina chaussa movibla è vegnida engulada, è ida a perder u è vegnida prendida davent autramain cunter sia voluntad, la po pretender enavos da mintga acquistader durant 5 onns. L’artitgel 722 resta resalvà.[^676]
+<sup>1</sup> Il possessur, dal qual ina chaussa movibla è vegnida engulada, è ida a perder u è vegnida prendida davent autramain cunter sia voluntad, la po pretender enavos da mintga acquistader durant 5 onns. L’artitgel 722 resta resalvà.[^687]
 
-<sup>1bis</sup> Il dretg da pretender enavos in bain cultural en il senn da l’artitgel 2 alinea 1 da la Lescha federala dals 20 da zercladur 2003[^677] davart il transferiment da bains culturals, ch’è vegnì prendì davent cunter la voluntad dal proprietari, surannescha 1 onn suenter ch’il proprietari ha survegnì enconuschientscha dal fatg, nua e tar tgi ch’il bain cultural sa chatta, il pli tard dentant 30 onns suenter ch’el è vegnì prendì davent.[^678]
+<sup>1bis</sup> Il dretg da pretender enavos in bain cultural en il senn da l’artitgel 2 alinea 1 da la Lescha federala dals 20 da zercladur 2003[^688] davart il transferiment da bains culturals, ch’è vegnì prendì davent cunter la voluntad dal proprietari, surannescha 1 onn suenter ch’il proprietari ha survegnì enconuschientscha dal fatg, nua e tar tgi ch’il bain cultural sa chatta, il pli tard dentant 30 onns suenter ch’el è vegnì prendì davent.[^689]
 
 <sup>2</sup> Sche la chaussa è vegnida acquistada sin in ingiant public, sin il martgà u d’in commerziant che martgadescha cun rauba da la medema spezia, po ella vegnir pretendida enavos da l’emprim acquistader e da mintga acquistader posteriur mo cun indemnisar il pretsch ch’el aveva pajà.
 
@@ -10355,15 +10349,15 @@ Il possessur che ha il dretg sin l’acquist tras giudida dastga quintar il poss
 
 <sup>2</sup> Il register funsil consista dal register principal e dals documents cumplettants sco plans, sco registers dals bains immobigliars, sco mussaments e sco descripziuns dals bains immobigliars e dal diari.
 
-<sup>3</sup> Il register funsil po vegnir manà sin palpiri u cun agid da l’informatica.[^679]
+<sup>3</sup> Il register funsil po vegnir manà sin palpiri u cun agid da l’informatica.[^690]
 
-<sup>4</sup> En cas ch’il register funsil vegn manà cun agid da l’informatica, survegnan las datas ils effects giuridics, sch’ellas èn arcunadas en urden en il sistem e sch’ils apparats da l’uffizi dal register funsil permettan da las leger – grazia als meds d’agid tecnics – sco texts e sco cifras u en furma da plans.[^680]
+<sup>4</sup> En cas ch’il register funsil vegn manà cun agid da l’informatica, survegnan las datas ils effects giuridics, sch’ellas èn arcunadas en urden en il sistem e sch’ils apparats da l’uffizi dal register funsil permettan da las leger – grazia als meds d’agid tecnics – sco texts e sco cifras u en furma da plans.[^691]
 
 ##### 2. Inscripziun
 
 ##### a. Object
 
-###### Art. 943[^681]
+###### Art. 943[^692]
 
 <sup>1</sup>
 
@@ -10384,7 +10378,7 @@ Sco bains immobigliars vegnan inscrits en il register funsil:
 
 <sup>2</sup> Sch’in bain immobigliar inscrit en il register funsil sa mida en in tal che na dovra betg vegnir inscrit, vegn el exclus dal register funsil.
 
-<sup>3</sup> ...[^682]
+<sup>3</sup> ...[^693]
 
 ##### 3. Registers
 
@@ -10432,7 +10426,7 @@ Mintga fegl è dividì en differentas rubricas, nua ch’i vegn inscrit:
 
 ##### 4. Ordinaziuns
 
-##### a. En general<sup>[^683]</sup>
+##### a. En general<sup>[^694]</sup>
 
 ###### Art. 949
 
@@ -10442,7 +10436,7 @@ Mintga fegl è dividì en differentas rubricas, nua ch’i vegn inscrit:
 
 ##### b. Gestiun dal register funsil cun agid da l’informatica
 
-###### Art. 949a[^684]
+###### Art. 949a[^695]
 
 <sup>1</sup> In chantun che vul manar il register funsil cun agid da l’informatica basegna in’autorisaziun dal Departament federal da giustia e polizia.
 
@@ -10462,7 +10456,7 @@ Il Cussegl federal regla:
 
 ##### 4a. Identificatur da persunas en il register funsil
 
-###### Art. 949b[^685]
+###### Art. 949b[^696]
 
 <sup>1</sup> Ils uffizis dal register funsil utiliseschan sistematicamain il numer da la AVS per identifitgar persunas.
 
@@ -10470,13 +10464,13 @@ Il Cussegl federal regla:
 
 ##### 4b. Tschertga da bains immobigliars sin territori naziunal
 
-###### Art. 949c[^686]
+###### Art. 949c[^697]
 
 Il Cussegl federal regla tras las autoritads legitimadas la tschertga dals bains immobigliars sin territori naziunal, sin ils quals ina persuna ch’è vegnida identifitgada sin fundament dal numer da la AVS ha dretgs.
 
 ##### 4c. Engaschament da persunas privatas per duvrar il register funsil informatisà
 
-###### Art. 949d[^687]
+###### Art. 949d[^698]
 
 <sup>1</sup>
 
@@ -10490,11 +10484,11 @@ Ils chantuns che mainan il register funsil cun agid da l’informatica pon engas
 
 ##### 5. Mesiraziun uffiziala
 
-###### Art. 950[^688]
+###### Art. 950[^699]
 
 <sup>1</sup> Ils singuls bains immobigliars vegnan inscrits e descrits en il register funsil tenor in plan che sa basa per regla sin ina mesiraziun uffiziala.
 
-<sup>2</sup> La Lescha federala dals 5 d’october 2007 davart la geoinfurmaziun[^689] regla las pretensiuns qualitativas e tecnicas a la mesiraziun uffiziala.
+<sup>2</sup> La Lescha federala dals 5 d’october 2007 davart la geoinfurmaziun[^700] regla las pretensiuns qualitativas e tecnicas a la mesiraziun uffiziala.
 
 ##### II. Gestiun dal register funsil
 
@@ -10524,7 +10518,7 @@ Ils chantuns che mainan il register funsil cun agid da l’informatica pon engas
 
 <sup>1</sup> L’instituziun dals uffizis dal register funsil, la furmaziun dals circuls, la nominaziun e la salarisaziun dals funcziunaris sco er la surveglianza èn chaussa dals chantuns.
 
-<sup>2</sup> Las prescripziuns chantunalas, cun excepziun da quellas concernent la nominaziun e concernent la salarisaziun dals funcziunaris, ston vegnir approvadas dal Cussegl federal.[^690]
+<sup>2</sup> Las prescripziuns chantunalas, cun excepziun da quellas concernent la nominaziun e concernent la salarisaziun dals funcziunaris, ston vegnir approvadas dal Cussegl federal.[^701]
 
 ##### 3. Taxas
 
@@ -10534,7 +10528,7 @@ Ils chantuns che mainan il register funsil cun agid da l’informatica pon engas
 
 <sup>2</sup> I na dastgan betg vegnir pretendidas taxas per las inscripziuns che stattan en connex cun meglieraziuns dal terren u cun in barat da terren per cuntanscher in’arrundaziun da bains agriculs.
 
-##### III. Responsabladad<sup>[^691]</sup>
+##### III. Responsabladad<sup>[^702]</sup>
 
 ###### Art. 955
 
@@ -10546,7 +10540,7 @@ Ils chantuns che mainan il register funsil cun agid da l’informatica pon engas
 
 ##### IV. Surveglianza administrativa
 
-###### Art. 956[^692]
+###### Art. 956[^703]
 
 <sup>1</sup> La gestiun dals uffizis dal register funsil è suttamessa a la surveglianza administrativa dals chantuns.
 
@@ -10556,7 +10550,7 @@ Ils chantuns che mainan il register funsil cun agid da l’informatica pon engas
 
 ##### 1. Dretg da far recurs
 
-###### Art. 956a[^693]
+###### Art. 956a[^704]
 
 <sup>1</sup> Cunter ina disposiziun ch’è vegnida decretada da l’uffizi dal register funsil poi vegnir fatg recurs tar l’autoritad designada dal chantun; sco disposiziun vala er la refusa u il retardament nungiustifitgà d’in act uffizial.
 
@@ -10572,13 +10566,13 @@ Il dretg da far recurs han:
 
 ##### 2. Procedura da recurs
 
-###### Art. 956b[^694]
+###### Art. 956b[^705]
 
 <sup>1</sup> Il termin per far recurs tar l’instanza chantunala da recurs importa 30 dis.
 
 <sup>2</sup> Cunter la refusa u il retardament d’in act uffizial tras l’uffizi dal register funsil poi vegnir fatg recurs da tut temp.
 
-###### Art. 957[^695]
+###### Art. 957[^706]
 
 #### B. Inscripziun
 
@@ -10613,12 +10607,10 @@ En il register funsil vegnan inscrits ils suandants dretgs vi da bains immobigli
 Restricziuns dal dretg da disponer per singuls bains immobigliars pon vegnir prenotadas en il register funsil:
 
 - 1. sin basa d’ina ordinaziun uffiziala per garantir pretensiuns dispitaivlas u exequiblas;
-- 2.[^696] sin basa d’ina impegnaziun;
-- 3.[^697] sin basa d’in act giuridic, per il qual la lescha prevesa ch’el vegnia prenotà en il register funsil, sco per las aspectativas da l’ertavel posteriur.
+- 2.[^707] sin basa d’ina impegnaziun;
+- 3.[^708] sin basa d’in act giuridic, per il qual la lescha prevesa ch’el vegnia prenotà en il register funsil, sco per las aspectativas da l’ertavel posteriur.
 
 <sup>2</sup> Cun la prenotaziun en il register funsil survegnan las restricziuns dal dretg da disponer forza e vigur vers tut ils auters dretgs che vegnan acquistads pli tard.
-
-**<br>**
 
 ##### c. Inscripziun provisorica
 
@@ -10633,11 +10625,11 @@ Inscripziuns provisoricas pon vegnir prenotadas en il register funsil:
 
 <sup>2</sup> Questas inscripziuns vegnan fatgas cun il consentiment da tut ils participads u sin prescripziun da la dretgira ed han per consequenza ch’il dretg real ha ses effects a partir dal mument ch’el vegn prenotà, per il cas ch’el vegn constatà pli tard.
 
-<sup>3</sup> La dretgira decida davart la dumonda e permetta la prenotaziun, suenter ch’il petent ha fatg plausibla l’existenza dal dretg, stabilind exactamain la durada ed ils effects da l’inscripziun e fixond – en cas da basegn – in termin per far valair la pretensiun davant dretgira.[^698]
+<sup>3</sup> La dretgira decida davart la dumonda e permetta la prenotaziun, suenter ch’il petent ha fatg plausibla l’existenza dal dretg, stabilind exactamain la durada ed ils effects da l’inscripziun e fixond – en cas da basegn – in termin per far valair la pretensiun davant dretgira.[^709]
 
 ##### d. Inscripziun da dretgs posteriurs
 
-###### Art. 961a[^699]
+###### Art. 961a[^710]
 
 Ina prenotaziun n’impedescha betg che dretgs d’in grad posteriur vegnian inscrits.
 
@@ -10645,7 +10637,7 @@ Ina prenotaziun n’impedescha betg che dretgs d’in grad posteriur vegnian ins
 
 ##### 1. Da restricziuns da dretg public
 
-###### Art. 962[^700]
+###### Art. 962[^711]
 
 <sup>1</sup> La communitad u in auter institut ch’è responsabel per incumbensas publicas sto laschar menziunar en il register funsil las restricziuns da la proprietad dal dretg public disponidas per in bain immobigliar, che limiteschan duraivlamain il dretg d’utilisar u da disponer dal bain immobigliar u che imponan al proprietari in’obligaziun che sa referescha al bain immobigliar.
 
@@ -10655,7 +10647,7 @@ Ina prenotaziun n’impedescha betg che dretgs d’in grad posteriur vegnian ins
 
 ##### 2. Da represchentanzas
 
-###### Art. 962a[^701]
+###### Art. 962a[^712]
 
 En il register funsil pon vegnir menziunads:
 
@@ -10729,7 +10721,7 @@ L’inscripziun e l’extincziun da las servituts funsilas vegnan fatgas sin il 
 
 ###### Art. 969
 
-<sup>1</sup> L’administratur dal register funsil sto communitgar als participads tut las inscripziuns ch’èn vegnidas fatgas senza lur savair; en spezial communitgescha el a las persunas autorisadas, da las qualas il dretg da precumpra è prenotà en il register funsil u exista tenor la lescha e resorta dal register funsil, l’acquist da la proprietad tras ina terza persuna.[^702]
+<sup>1</sup> L’administratur dal register funsil sto communitgar als participads tut las inscripziuns ch’èn vegnidas fatgas senza lur savair; en spezial communitgescha el a las persunas autorisadas, da las qualas il dretg da precumpra è prenotà en il register funsil u exista tenor la lescha e resorta dal register funsil, l’acquist da la proprietad tras ina terza persuna.[^713]
 
 <sup>2</sup> Ils termins ch’èn fixads per contestar talas inscripziuns cumenzan cun la data da la communicaziun.
 
@@ -10737,7 +10729,7 @@ L’inscripziun e l’extincziun da las servituts funsilas vegnan fatgas sin il 
 
 ##### I. Infurmaziuns ed invista
 
-###### Art. 970[^703]
+###### Art. 970[^714]
 
 <sup>1</sup> Tgi che cumprova in interess, ha il dretg da prender invista dal register funsil e da survegnir in extract da quel.
 
@@ -10755,7 +10747,7 @@ Senza in tal interess ha mintga persuna il dretg da survegnir infurmaziuns davar
 
 ##### II. Publicaziuns
 
-###### Art. 970a[^704]
+###### Art. 970a[^715]
 
 <sup>1</sup> Ils chantuns pon prevair la publicaziun da l’acquist da la proprietad vi da bains immobigliars.
 
@@ -10789,7 +10781,7 @@ Senza in tal interess ha mintga persuna il dretg da survegnir infurmaziuns davar
 
 <sup>1</sup> Tgi che ha acquistà proprietad u auters dretgs reals, sa basond en buna fai sin ina inscripziun en il register funsil, sto vegnir protegì en quest acquist.
 
-<sup>2</sup> Questa disposiziun na vala betg per cunfins da bains immobigliars en ils territoris ch’èn designads dal chantun sco territoris cun spustaments da terren.[^705]
+<sup>2</sup> Questa disposiziun na vala betg per cunfins da bains immobigliars en ils territoris ch’èn designads dal chantun sco territoris cun spustaments da terren.[^716]
 
 ##### 3. Vers terzas persunas da mala fai
 
@@ -10807,7 +10799,7 @@ Senza in tal interess ha mintga persuna il dretg da survegnir infurmaziuns davar
 
 ##### 1. En cas da divisiun d’in bain immobigliar
 
-###### Art. 974a[^706]
+###### Art. 974a[^717]
 
 <sup>1</sup> Sch’in bain immobigliar vegn dividì, ston vegnir rectifitgadas per mintga parcella las servituts, las prenotaziuns e las menziuns.
 
@@ -10817,7 +10809,7 @@ Senza in tal interess ha mintga persuna il dretg da survegnir infurmaziuns davar
 
 ##### 2. En cas da reuniun da bains immobigliars
 
-###### Art. 974b[^707]
+###### Art. 974b[^718]
 
 <sup>1</sup> Plirs bains immobigliars d’in proprietari pon vegnir reunids mo, sch’i na ston betg vegnir transferids dretgs da pegn immobigliar u grevezzas funsilas dals singuls bains immobigliars sin il bain immobigliar reunì u sch’ils crediturs dattan il consentiment per quai.
 
@@ -10827,7 +10819,7 @@ Senza in tal interess ha mintga persuna il dretg da survegnir infurmaziuns davar
 
 <sup>4</sup> Las disposiziuns davart la rectificaziun en cas da divisiun d’in bain immobigliar pon vegnir applitgadas tenor il senn.
 
-##### II. Inscripziuns nungiustifitgadas<sup>[^708]</sup>
+##### II. Inscripziuns nungiustifitgadas<sup>[^719]</sup>
 
 ###### Art. 975
 
@@ -10839,7 +10831,7 @@ Senza in tal interess ha mintga persuna il dretg da survegnir infurmaziuns davar
 
 ##### 1. Inscripziuns senza dubi irrelevantas
 
-###### Art. 976[^709]
+###### Art. 976[^720]
 
 L’uffizi dal register funsil po extinguer d’uffizi ina inscripziun, sche quella:
 
@@ -10852,7 +10844,7 @@ L’uffizi dal register funsil po extinguer d’uffizi ina inscripziun, sche que
 
 ##### a. En general
 
-###### Art. 976a[^710]
+###### Art. 976a[^721]
 
 <sup>1</sup> Sch’ina inscripziun n’ha cun gronda probabilitad nagina impurtanza giuridica, en spezial perquai ch’ella na pertutga betg il bain immobigliar tenor ils mussaments u pervia da las circumstanzas, po mintga persuna che vegn engrevgiada tras quella pretender l’extincziun.
 
@@ -10860,7 +10852,7 @@ L’uffizi dal register funsil po extinguer d’uffizi ina inscripziun, sche que
 
 ##### b. En cas da protesta
 
-###### Art. 976b[^711]
+###### Art. 976b[^722]
 
 <sup>1</sup> Sche la persuna autorisada fa protesta, examinescha l’uffizi dal register funsil da nov la pretensiun d’extincziun sin dumonda da la persuna engrevgiada.
 
@@ -10868,7 +10860,7 @@ L’uffizi dal register funsil po extinguer d’uffizi ina inscripziun, sche que
 
 ##### 3. Procedura da rectificaziun publica
 
-###### Art. 976c[^712]
+###### Art. 976c[^723]
 
 <sup>1</sup> Sche las relaziuns èn sa midadas facticamain u giuridicamain en in territori e sch’in dumber pli grond da servituts, da prenotaziuns u da menziuns è daventà dal tuttafatg u per gronda part obsolet pervia da quai u sche la situaziun n’è betg pli clera, po l’autoritad designada dal chantun decretar la rectificaziun en quest territori.
 
@@ -10876,7 +10868,7 @@ L’uffizi dal register funsil po extinguer d’uffizi ina inscripziun, sche que
 
 <sup>3</sup> Ils chantuns reglan ils detagls e la procedura. Els pon facilitar anc pli fitg las rectificaziuns u decretar prescripziuns che divergeschan dal dretg federal.
 
-##### IV. Correcturas<sup>[^713]</sup>
+##### IV. Correcturas<sup>[^724]</sup>
 
 ###### Art. 977
 
@@ -10886,9 +10878,9 @@ L’uffizi dal register funsil po extinguer d’uffizi ina inscripziun, sche que
 
 <sup>3</sup> Simpels sbagls da scriver vegnan curregids d’uffizi a norma da l’ordinaziun correspundenta dal Cussegl federal.
 
-# Titel final: <br>Disposiziuns davart l’applicaziun e davart l’introducziun dal Cudesch civil[^714]
+# Titel final: <br>Disposiziuns davart l’applicaziun e davart l’introducziun dal Cudesch civil[^725]
 
-## Emprim chapitel: L’applicaziun dal dretg vegl e dal dretg nov[^715]
+## Emprim chapitel: L’applicaziun dal dretg vegl e dal dretg nov[^726]
 
 ### A. Disposiziuns generalas
 
@@ -10946,7 +10938,7 @@ Fatgs ch’èn bain capitads sut il domini dal dretg vegl, or dals quals i n’e
 
 #### IIa. Banca da datas centrala dal stadi civil
 
-###### Art. 6a[^716]
+###### Art. 6a[^727]
 
 <sup>1</sup> Il Cussegl federal regla la midada da la gestiun vertenta dals registers a la gestiun electronica dals registers.
 
@@ -10954,33 +10946,39 @@ Fatgs ch’èn bain capitads sut il domini dal dretg vegl, or dals quals i n’e
 
 #### III. Persunas giuridicas
 
-##### 1. En general<sup>[^717]</sup>
+##### 1. En general<sup>[^728]</sup>
 
-###### Art. 6b[^718]
+###### Art. 6b[^729]
 
 <sup>1</sup> Federaziuns da persunas, instituts u fundaziuns che han acquistà la persunalitad sut il dretg vegl, mantegnan quella sut il dretg nov, er sch’ellas na l’avessan betg acquistada tenor las disposiziuns da quel.
 
 <sup>2</sup> Las persunas giuridicas existentas, che dovran – tenor il nov Cudesch civil – l’inscripziun en in register public per sa constituir, ston dentant far questa inscripziun entaifer 5 onns suenter l’entrada en vigur dal dretg nov, er sche quai n’era betg necessari tenor il dretg vegl; sch’ellas na fan betg quai, na vegnan ellas betg pli renconuschidas sco persunas giuridicas suenter la scadenza da quest termin.
 
-<sup>2bis</sup>Las fundaziuns ecclesiasticas e las fundaziuns da famiglia che n’èn betg inscrittas en il register da commerzi cur che la midada dals 12 da december 2014 (art. 52 al. 2) entra en vigur, restan renconuschidas sco persunas giuridicas. Ellas ston sa laschar inscriver en il register da commerzi entaifer 5 onns suenter l’entrada en vigur. Fixond las pretensiuns envers l’inscripziun en il register da commerzi resguarda il Cussegl federal las relaziuns particularas da las fundaziuns ecclesiasticas.[^719]
+<sup>2bis</sup>Las fundaziuns ecclesiasticas e las fundaziuns da famiglia che n’èn betg inscrittas en il register da commerzi cur che la midada dals 12 da december 2014 (art. 52 al. 2) entra en vigur, restan renconuschidas sco persunas giuridicas. Ellas ston sa laschar inscriver en il register da commerzi entaifer 5 onns suenter l’entrada en vigur. Fixond las pretensiuns envers l’inscripziun en il register da commerzi resguarda il Cussegl federal las relaziuns particularas da las fundaziuns ecclesiasticas.[^730]
 
 <sup>3</sup> Il cuntegn da la persunalitad vegn determinà per tut las persunas giuridicas tenor il nov Cudesch civil, uschespert ch’el è entrà en vigur.
 
 ##### 1a. Uniuns ch’èn obligadas da s’inscriver en il register da commerzi
 
-###### Art. 6b<sup>bis</sup>[^720]
+###### Art. 6b<sup>bis</sup>[^731]
 
 Uniuns existentas tenor l’artitgel 61 alinea 2 ston ademplir las obligaziuns tenor ils artitgels 61*a* e 69 alinea 2 entaifer 18 mais suenter l’entrada en vigur da la midada dals 19 da mars 2021. Uniuns existentas tenor l’artitgel 61 alinea 2 cifra 3 ston plinavant sa laschar registrar en il register da commerzi entaifer quest termin.
 
 ##### 2. Contabilitad e post da revisiun
 
-###### Art. 6c[^721]
+###### Art. 6c[^732]
 
-Las disposiziuns concernent la midada dals 16 da december 2005[^722] davart la contabilitad e davart il post da revisiun valan a partir da l’emprim onn che cumenza cun l’entrada en vigur dal nov Cudesch civil u suenter.
+Las disposiziuns concernent la midada dals 16 da december 2005[^733] davart la contabilitad e davart il post da revisiun valan a partir da l’emprim onn che cumenza cun l’entrada en vigur dal nov Cudesch civil u suenter.
+
+##### 3. Fundaziuns da provediment per il persunal
+
+###### Art. 6c<sup>bis</sup> [^734]
+
+Sin dumonda da l’organ suprem da la fundaziun po l’autoritad da surveglianza cumpetenta midar l’intent d’ina fundaziun da provediment per il persunal tenor l’artitgel 89*a* alinea 7, ch’è vegnida constituida avant l’entrada en vigur da la midada dals 14 da zercladur 2024, sche l’intent vegn midà uschia, ch’el vegn cumplettà cun las prestaziuns tenor l’artitgel 89*a* alinea 8 cifra 4.
 
 #### IV. Protecziun da la persunalitad cunter violenza, smanatschas u persecuziuns
 
-###### Art. 6d[^723]
+###### Art. 6d[^735]
 
 Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals 14 da december 2018 vegn applitgà il dretg nov.
 
@@ -10988,19 +10986,27 @@ Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
 
 #### I. Maridaglia
 
-###### Art. 7[^724]
+###### Art. 7[^736]
 
-<sup>1</sup> Per la maridaglia vala il dretg nov, uschespert che la Lescha federala dals 26 da zercladur 1998[^725] è entrada en vigur.
+<sup>1</sup> Per la maridaglia vala il dretg nov, uschespert che la Lescha federala dals 26 da zercladur 1998[^737] è entrada en vigur.
 
 <sup>2</sup> Lètgs, per las qualas igl è avant maun in motiv da nunvalaivladad tenor il dretg vegl, pon, uschespert ch’il dretg nov è entrà en vigur, vegnir decleradas sco nunvalaivlas mo tenor las disposiziuns da tal. Per fixar ils termins vegn dentant mess a quint il temp ch’è scadì avant l’entrada en vigur dal dretg nov.
 
-#### I<sup>bis</sup>. Divorzi
+#### I<sup>bis</sup>. Nunvalaivladad da lètgs cun persunas minorennas
+
+###### Art. 7a[^738]
+
+<sup>1</sup> Per la nunvalaivladad da lètgs cun persunas minorennas, ch’èn vegnidas celebradas avant l’entrada en vigur da la midada dals 14 da zercladur 2024, vala il dretg nov.
+
+<sup>2</sup> Sche tuts dus consorts han cumplenì il 18avel onn da vegliadetgna il mument da l’entrada en vigur dal dretg nov, po il motiv da nunvalaivladad vegnir fatg valair mo da quel consort ch’era minoren il mument da la celebraziun da la maridaglia e che n’ha betg anc cumplenì il 25avel onn da vegliadetgna il mument da l’inoltraziun dal plant da nunvalaivladad.
+
+#### I<sup>ter</sup>. Divorzi[^739]
 
 ##### 1. Princip
 
-###### Art. 7a[^726]
+###### Art. 7a<sup>bis</sup>[^740]
 
-<sup>1</sup> Per il divorzi vala il dretg nov, uschespert che la Lescha federala dals 26 da zercladur 1998[^727] è entrada en vigur.
+<sup>1</sup> Per il divorzi vala il dretg nov, uschespert che la Lescha federala dals 26 da zercladur 1998[^741] è entrada en vigur.
 
 <sup>2</sup> Divorzis, che han survegnì vigur legala tenor il dretg vegl, restan renconuschids; las novas disposiziuns davart l’execuziun vegnan applitgadas per las rentas u per las indemnisaziuns ch’èn vegnidas fixadas sco cumpensaziun dal mantegniment u sco contribuziun da mantegniment.
 
@@ -11008,9 +11014,9 @@ Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
 
 ##### 2. Process da divorzi pendents
 
-###### Art. 7b[^728]
+###### Art. 7b[^742]
 
-<sup>1</sup> Per process da divorzi ch’èn pendents tar l’entrada en vigur da la Lescha federala dals 26 da zercladur 1998[^729] e che ston vegnir giuditgads d’ina instanza chantunala vegn applitgà il dretg nov.
+<sup>1</sup> Per process da divorzi ch’èn pendents tar l’entrada en vigur da la Lescha federala dals 26 da zercladur 1998[^743] e che ston vegnir giuditgads d’ina instanza chantunala vegn applitgà il dretg nov.
 
 <sup>2</sup> Novas pretensiuns giuridicas che vegnan iniziadas tras la midada dal dretg applitgabel èn admissiblas; las parts da la sentenzia che na vegnan betg contestadas restan liantas, uschenavant ch’ellas n’èn betg colliadas materialmain en moda uschè stretga cun pretensiuns giuridicas che ston anc vegnir giuditgadas, ch’i sto vegnir fatg raschunaivlamain in giudicament cumplessiv.
 
@@ -11018,13 +11024,13 @@ Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
 
 ##### 3. Termin da separaziun tar process da divorzi pendents
 
-###### Art. 7c[^730]
+###### Art. 7c[^744]
 
-Per process da divorzi ch’èn pendents tar l’entrada en vigur da la midada dals 19 december 2003[^731] e che ston vegnir giuditgads d’ina instanza chantunala vala il termin da separaziun tenor il dretg nov.
+Per process da divorzi ch’èn pendents tar l’entrada en vigur da la midada dals 19 december 2003[^745] e che ston vegnir giuditgads d’ina instanza chantunala vala il termin da separaziun tenor il dretg nov.
 
 ##### 4. Provediment professiunal
 
-###### Art. 7d<sup>[^732]</sup>
+###### Art. 7d<sup>[^746]</sup>
 
 <sup>1</sup> Per il provediment professiunal en cas da divorzi vala il dretg nov, uschespert che la midada dals 19 da zercladur 2015 è entrada en vigur.
 
@@ -11034,11 +11040,11 @@ Per process da divorzi ch’èn pendents tar l’entrada en vigur da la midada d
 
 ##### 5. Conversiun da rentas existentas
 
-###### Art. 7e<sup>[^733]</sup>
+###### Art. 7e<sup>[^747]</sup>
 
 <sup>1</sup> Sche la dretgira ha – en cas d’in divorzi tenor il dretg vegl – concedì al consort creditur suenter l’entrada d’in cas da provediment ina indemnisaziun en furma d’ina renta che scada pir cun la mort dal consort debitur u creditur, po il consort creditur pretender entaifer 1 onn suenter l’entrada en vigur da la midada dals 19 da zercladur 2015 davant dretgira ch’el survegnia empè da quai ina renta per vita duranta tenor l’artitgel 124*a*, sch’il consort debitur retira ina renta d’invaliditad suenter la vegliadetgna reglamentara da renta u ina renta da vegliadetgna.
 
-<sup>2</sup> En cas da decisiuns estras sa drizza la cumpetenza tenor l’artitgel 64 da la Lescha federala dals 18 da december 1987<sup>[^734]</sup> davart il dretg internaziunal privat.
+<sup>2</sup> En cas da decisiuns estras sa drizza la cumpetenza tenor l’artitgel 64 da la Lescha federala dals 18 da december 1987<sup>[^748]</sup> davart il dretg internaziunal privat.
 
 <sup>3</sup> La renta tenor il dretg vegl vala sco part da la renta attribuida.
 
@@ -11046,35 +11052,33 @@ Per process da divorzi ch’èn pendents tar l’entrada en vigur da la midada d
 
 ##### 1. Princip
 
-###### Art. 8[^735]
+###### Art. 8[^749]
 
 Per ils effects generals da la lètg vala il dretg nov, uschespert che la Lescha federala dals 5 d’october 1984 è entrada en vigur.
 
 ##### 2. Num
 
-###### Art. 8a[^736]
+###### Art. 8a[^750]
 
 Il consort che ha midà ses num a chaschun da la maridaglia avant l’entrada en vigur da la midada dals 30 da settember 2011 da questa lescha, po declerar da tut temp al funcziunari dal stadi civil ch’el veglia puspè purtar ses num da nubil.
 
 ##### 3. Dretg da burgais
 
-###### Art. 8b[^737]
+###### Art. 8b[^751]
 
 La Svizra che ha maridà sut il dretg vegl po declerar visavi l’autoritad cumpetenta da ses anteriur chantun d’origin entaifer 1 onn dapi l’entrada en vigur dal dretg nov ch’ella reprendia puspè il dretg da burgais ch’ella ha gì sco nubila.
 
-**<br>**
+#### II. Dretg dals bains matrimonials da las lètgs ch’èn vegnidas serradas avant il 1. da schaner 1912<sup>[^752]</sup>
 
-#### II. Dretg dals bains matrimonials da las lètgs ch’èn vegnidas serradas avant il 1. da schaner 1912<sup>[^738]</sup>
-
-###### Art. 9[^739]
+###### Art. 9[^753]
 
 Per ils effects concernent ils bains matrimonials da lètgs ch’èn vegnidas serradas avant il 1. da schaner 1912 valan las disposiziuns dal Cudesch civil davart l’applicaziun dal dretg vegl e dal dretg nov, ch’èn entradas en vigur quest di.
 
-#### II<sup>bis.</sup> Dretg dals bains matrimonials da las lètgs ch’èn vegnidas serradas suenter il 1. da schaner 1912<sup>[^740]</sup>
+#### II<sup>bis.</sup> Dretg dals bains matrimonials da las lètgs ch’èn vegnidas serradas suenter il 1. da schaner 1912<sup>[^754]</sup>
 
 ##### 1. En general
 
-###### Art. 9a[^741]
+###### Art. 9a[^755]
 
 <sup>1</sup> Per lètgs ch’existan il mument che la Lescha federala dals 5 d’october 1984 entra en vigur vala il dretg nov, nun ch’i saja vegnì fixà insatge auter.
 
@@ -11084,7 +11088,7 @@ Per ils effects concernent ils bains matrimonials da lètgs ch’èn vegnidas se
 
 ##### a. Midada da las massas da facultad
 
-###### Art. 9b[^742]
+###### Art. 9b[^756]
 
 <sup>1</sup> Per consorts ch’èn stads suttamess fin ussa al stadi da l’uniun dals bains, valan – concernent lur relaziuns vicendaivlas e vers terzas persunas – las prescripziuns davart la participaziun als acquists.
 
@@ -11094,13 +11098,13 @@ Per ils effects concernent ils bains matrimonials da lètgs ch’èn vegnidas se
 
 ##### b. Privilegi
 
-###### Art. 9c[^743]
+###### Art. 9c[^757]
 
 Las disposiziuns vertentas davart las pretensiuns d’indemnisaziun da la consorta per bains ch’ella ha appurtà en la lètg e che n’èn betg pli avant maun en cas d’in concurs e d’ina impegnaziun da valurs da facultad dal consort, restan applitgablas anc 10 onns suenter l’entrada en vigur dal dretg nov.
 
 ##### c. Liquidaziun dals bains matrimonials tenor il dretg nov
 
-###### Art. 9d[^744]
+###### Art. 9d[^758]
 
 <sup>1</sup> Suenter l’entrada en vigur dal dretg nov sa drizza la liquidaziun dals bains matrimonials tranter ils consorts per l’entira durada da l’anteriur stadi dals bains e dal nov stadi ordinari dals bains tenor las prescripziuns davart la participaziun als acquists, nun ch’ils consorts hajan, il mument da l’entrada en vigur dal dretg nov, gia terminà la liquidaziun dals bains matrimonials tenor las disposiziuns davart l’uniun dals bains.
 
@@ -11110,7 +11114,7 @@ Las disposiziuns vertentas davart las pretensiuns d’indemnisaziun da la consor
 
 ##### 3. Mantegniment da l’uniun dals bains
 
-###### Art. 9e[^745]
+###### Art. 9e[^759]
 
 <sup>1</sup> Consorts che vivan en il stadi da l’uniun dals bains, senza avair midà quel tras in contract matrimonial, pon sa cunvegnir da mantegnair l’uniun dals bains cun inoltrar ina decleraziun cuminaivla en scrit a l’uffizi da registraziun dals bains matrimonials da lur domicil sin il pli tard 1 onn suenter l’entrada en vigur dal dretg nov; l’uffizi da registraziun dals bains matrimonials maina ina glista uffiziala da las decleraziuns che po vegnir consultada da mintgin.
 
@@ -11120,17 +11124,17 @@ Las disposiziuns vertentas davart las pretensiuns d’indemnisaziun da la consor
 
 ##### 4. Mantegniment da la separaziun legala u giudiziala dals bains
 
-###### Art. 9f [^746]
+###### Art. 9f [^760]
 
 Sche la separaziun dals bains e vegnida fatga pervia da la lescha u sin ordinaziun da la dretgira, valan per ils consorts las novas disposiziuns davart la separaziun dals bains.
 
 ##### 4a. Dretg dals bains matrimonials da las persunas da la medema schlattaina che han maridà a l’exteriur avant che la midada dals 18 da december 2020 è vegnida messa en vigur definitivamain
 
-###### Art. 9g[^747]
+###### Art. 9g[^761]
 
 <sup>1</sup> Per pèrs da la medema schlattaina che han maridà a l’exteriur avant che la midada dals 18 da december 2020 è vegnida messa en vigur definitivamain, vala retroactivamain a partir dal mument da la maridaglia l’urden ordinari dals bains da la participaziun als acquists, nun ch’els hajan fixà insatge auter cun in contract matrimonial u cun in contract da facultad.
 
-<sup>2</sup> Avant che questa midada entra definitivamain en vigur, po mintga consort infurmar l’auter en scrit, che l’anteriur urden dals bains tenor l’artitgel 18 da la Lescha da partenadi dals 18 da zercladur 2004[^748] (LPart) vegnia mantegnì fin a quest mument.
+<sup>2</sup> Avant che questa midada entra definitivamain en vigur, po mintga consort infurmar l’auter en scrit, che l’anteriur urden dals bains tenor l’artitgel 18 da la Lescha da partenadi dals 18 da zercladur 2004[^762] (LPart) vegnia mantegnì fin a quest mument.
 
 <sup>3</sup> L’anteriur urden dals bains tenor l’artitgel 18 LPart vegn er mantegnì, sch’igl è – il mument che questa midada entra en vigur definitivamain – pendent in plant che chaschuna la schliaziun da l’urden dals bains tenor dretg svizzer.
 
@@ -11140,7 +11144,7 @@ Sche la separaziun dals bains e vegnida fatga pervia da la lescha u sin ordinazi
 
 ##### a. En general
 
-###### Art. 10[^749]
+###### Art. 10[^763]
 
 <sup>1</sup> Sch’ils consorts han fatg in contract matrimonial tenor las disposiziuns dal Cudesch civil, vala quest contract vinavant e lur entir stadi dals bains matrimonials resta suttamess a las disposiziuns da fin ussa, cun resalva da las disposiziuns da quest titel davart ils bains reservads, davart la vigur legala vers terzas persunas e davart la separaziun dals bains tenor il contract matrimonial.
 
@@ -11150,7 +11154,7 @@ Sche la separaziun dals bains e vegnida fatga pervia da la lescha u sin ordinazi
 
 ##### b. Vigur legala vers terzas persunas
 
-###### Art. 10a[^750]
+###### Art. 10a[^764]
 
 <sup>1</sup> Il stadi dals bains po vegnir fatg valair vers terzas persunas mo, sch’ellas enconuschan u duessan enconuscher quel.
 
@@ -11158,7 +11162,7 @@ Sche la separaziun dals bains e vegnida fatga pervia da la lescha u sin ordinazi
 
 ##### c. Submissiun al dretg nov
 
-###### Art. 10b[^751]
+###### Art. 10b[^765]
 
 <sup>1</sup> Consorts che vivan en il stadi da l’uniun dals bains e che han midà quel tras in contract matrimonial, pon sa cunvegnir da suttametter lur relaziuns giuridicas al nov stadi ordinari dals bains da participaziun als acquists cun inoltrar ina decleraziun cuminaivla en scrit a l’uffizi da registraziun dals bains matrimonials da lur domicil sin il pli tard 1 onn suenter l’entrada en vigur dal dretg nov.
 
@@ -11166,19 +11170,19 @@ Sche la separaziun dals bains e vegnida fatga pervia da la lescha u sin ordinazi
 
 ##### d. Separaziun contractuala dals bains tenor il dretg vegl
 
-###### Art. 10c[^752]
+###### Art. 10c[^766]
 
 Sch’ils consorts han concludì ina separaziun dals bains sut il dretg vegl, valan per els en il futur las novas disposiziuns davart la separaziun dals bains.
 
 ##### e. Contracts matrimonials fatgs en vista a l’entrada en vigur dal dretg nov
 
-###### Art. 10d [^753]
+###### Art. 10d [^767]
 
 Contracts matrimonials ch’èn vegnids fatgs avant l’entrada en vigur da la Lescha federala dals 5 d’october 1984, che duain dentant avair lur effects pir sut il dretg nov, na ston betg vegnir approvads da l’autoritad tutelara.
 
 ##### f. Register dals bains matrimonials
 
-###### Art. 10e[^754]
+###### Art. 10e[^768]
 
 <sup>1</sup> Cun l’entrada en vigur da la Lescha federala dals 5 d’october 1984 na vegnan betg pli fatgas novas inscripziuns en il register dals bains matrimonials.
 
@@ -11186,19 +11190,19 @@ Contracts matrimonials ch’èn vegnids fatgs avant l’entrada en vigur da la L
 
 ##### 6. Pajament dals debits en cas d’ina liquidaziun dals bains matrimonials
 
-###### Art. 11[^755]
+###### Art. 11[^769]
 
 Sch’il pajament da debits en daners u sche la restituziun da chaussas debitadas chaschuna al consort debitur grondas difficultads en cas d’ina liquidaziun dals bains matrimonials en connex cun l’entrada en vigur dal dretg nov, po el pretender da survegnir termins da pajament; sche las circumstanzas giustifitgeschan quai, sto vegnir prestada ina garanzia.
 
 ##### 7. Protecziun dals crediturs
 
-###### Art. 11a[^756]
+###### Art. 11a[^770]
 
 Sch’il dretg dals bains matrimonials sa mida cun l’entrada en vigur da la Lescha federala dals 5 d’october 1984, valan – en quai che concerna la responsabladad – las disposiziuns davart la protecziun dals crediturs en cas da midadas dal stadi dals bains.
 
 #### III. La relaziun da figlialanza en general
 
-###### Art. 12[^757]
+###### Art. 12[^771]
 
 <sup>1</sup> La constituziun ed ils effects da la relaziun da figlialanza èn suttamess al dretg nov uschespert ch’il nov Cudesch civil è entrà en vigur; il num da famiglia ed il dretg da burgais ch’èn vegnids acquistads tenor il dretg vegl restan mantegnids.
 
@@ -11206,37 +11210,37 @@ Sch’il dretg dals bains matrimonials sa mida cun l’entrada en vigur da la Le
 
 <sup>3</sup> In transferiment u ina retratga da la tgira genituriala, ch’è vegnida disponida d’ina autoritad sut il dretg vegl, mantegna sia vigur legala er suenter l’entrada en vigur dal dretg nov.
 
-<sup>4</sup> Sche mo in genitur ha la tgira genituriala il mument che la midada dals 21 da zercladur 2013 entra en vigur, po l’auter genitur – entaifer 1 onn suenter l’entrada en vigur da questa midada – dumandar l’autoritad cumpetenta da disponer la tgira genituriala cuminaivla. L’artitgel 298*b* vegn applitgà tenor il senn.[^758]
+<sup>4</sup> Sche mo in genitur ha la tgira genituriala il mument che la midada dals 21 da zercladur 2013 entra en vigur, po l’auter genitur – entaifer 1 onn suenter l’entrada en vigur da questa midada – dumandar l’autoritad cumpetenta da disponer la tgira genituriala cuminaivla. L’artitgel 298*b* vegn applitgà tenor il senn.[^772]
 
-<sup>5</sup> Il genitur, dal qual la tgira genituriala è vegnida privada a chaschun d’in divorzi, po sa drizzar sulet a la dretgira cumpetenta mo, sch’il divorzi ha gì lieu main che 5 onns avant l’entrada en vigur da la midada dals 21 da zercladur 2013.[^759]
+<sup>5</sup> Il genitur, dal qual la tgira genituriala è vegnida privada a chaschun d’in divorzi, po sa drizzar sulet a la dretgira cumpetenta mo, sch’il divorzi ha gì lieu main che 5 onns avant l’entrada en vigur da la midada dals 21 da zercladur 2013.[^773]
 
 #### III<sup>bis</sup>. Adopziun
 
 ##### 1. Cuntinuaziun dal dretg vegl
 
-###### Art. 12a[^760]
+###### Art. 12a[^774]
 
-<sup>1</sup> L’adopziun ch’è vegnida pronunziada avant l’entrada en vigur da las novas disposiziuns da la Lescha federala dals 30 da zercladur 1972 davart la midada dal Cudesch civil svizzer, è suttamessa vinavant al dretg ch’è entrà en vigur il 1. da schaner 1912[^761]; ils consentiments ch’èn vegnids dads tenor quest dretg restan en mintga cas valaivels.
+<sup>1</sup> L’adopziun ch’è vegnida pronunziada avant l’entrada en vigur da las novas disposiziuns da la Lescha federala dals 30 da zercladur 1972 davart la midada dal Cudesch civil svizzer, è suttamessa vinavant al dretg ch’è entrà en vigur il 1. da schaner 1912[^775]; ils consentiments ch’èn vegnids dads tenor quest dretg restan en mintga cas valaivels.
 
-<sup>2</sup> Persunas che n’èn betg anc 20 onns veglias il mument che la Lescha federala dals 7 d’october 1994 entra en vigur pon anc vegnir adoptadas tenor las disposiziuns davart persunas minorennas er suenter ch’ellas èn daventadas maiorennas, premess che lur dumonda vegnia inoltrada entaifer 2 onns dapi l’entrada en vigur da la lescha federala ed avant lur 20avel anniversari.[^762]
+<sup>2</sup> Persunas che n’èn betg anc 20 onns veglias il mument che la Lescha federala dals 7 d’october 1994 entra en vigur pon anc vegnir adoptadas tenor las disposiziuns davart persunas minorennas er suenter ch’ellas èn daventadas maiorennas, premess che lur dumonda vegnia inoltrada entaifer 2 onns dapi l’entrada en vigur da la lescha federala ed avant lur 20avel anniversari.[^776]
 
 ##### 2. Proceduras pendentas
 
-###### Art. 12b[^763]
+###### Art. 12b[^777]
 
 Per proceduras d’adopziun ch’èn pendentas il mument da l’entrada en vigur da la midada dals 17 da zercladur 2016 vala il dretg nov.
 
 ##### 3. Submissiun al dretg nov
 
-###### Art. 12c[^764]
+###### Art. 12c[^778]
 
 Las disposiziuns da la midada dals 17 da zercladur 2016 concernent il secret d’adopziun, concernent las infurmaziuns davart ils geniturs biologics e davart lur descendents sco er concernent la pussaivladad da concluder relaziuns persunalas tranter ils geniturs biologics e l’uffant valan er per adopziuns ch’èn vegnidas pronunziadas avant lur entrada en vigur u ch’èn pendentas il mument da lur entrada en vigur.
 
-###### Art. 12c<sup>bis</sup>[^765]
+###### Art. 12c<sup>bis</sup>[^779]
 
 #### III<sup>ter</sup>. Contestaziun da la legitimaziun
 
-###### Art. 12d[^766]
+###### Art. 12d[^780]
 
 Las disposiziuns dal dretg nov davart la contestaziun da la renconuschientscha d’in uffant suenter la maridaglia dals geniturs valan tenor il senn per la contestaziun d’ina legitimaziun ch’è vegnida fatga tenor il dretg vegl.
 
@@ -11244,7 +11248,7 @@ Las disposiziuns dal dretg nov davart la contestaziun da la renconuschientscha d
 
 ##### 1. Plants pendents
 
-###### Art. 13[^767]
+###### Art. 13[^781]
 
 <sup>1</sup> In plant ch’è pendent il mument da l’entrada en vigur dal dretg nov vegn giuditgà tenor il dretg nov.
 
@@ -11252,7 +11256,7 @@ Las disposiziuns dal dretg nov davart la contestaziun da la renconuschientscha d
 
 ##### 2. Plants novs
 
-###### Art. 13a[^768]
+###### Art. 13a[^782]
 
 <sup>1</sup> Sche l’obligaziun dal bab da furnir prestaziuns en daners è stada stabilida tras ina decisiun giudiziala u tras in contract avant ch’il dretg nov è entrà en vigur e sche l’uffant n’aveva betg anc cumplenì 10 onns il mument da l’entrada en vigur dal dretg nov, po el purtar plant entaifer 2 onns per laschar constatar la relaziun da figlialanza tenor las disposiziuns dal dretg nov.
 
@@ -11260,7 +11264,7 @@ Las disposiziuns dal dretg nov davart la contestaziun da la renconuschientscha d
 
 #### IV<sup>bis</sup>. Termin per constatar e per contestar la relaziun da figlialanza
 
-###### Art. 13b[^769]
+###### Art. 13b[^783]
 
 Tgi che daventa maioren tras l’entrada en vigur da la Lescha federala dals 7 d’october 1994, po en mintga cas inoltrar anc durant 1 onn in plant per constatar u per contestar la relaziun da figlialanza.
 
@@ -11268,13 +11272,13 @@ Tgi che daventa maioren tras l’entrada en vigur da la Lescha federala dals 7 d
 
 ##### 1. Titels da mantegniment existents
 
-###### Art. 13c<sup>[^770]</sup>
+###### Art. 13c<sup>[^784]</sup>
 
 Contribuziuns da mantegniment a l’uffant ch’èn vegnidas fixadas avant l’entrada en vigur da la midada dals 20 da mars 2015 en in contract da mantegniment approvà u en ina decisiun, vegnan fixadas da nov sin dumonda da l’uffant. Sch’ellas èn vegnidas fixadas ensemen cun contribuziuns da mantegniment al genitur, dastgan ellas vegnir adattadas mo en cas d’ina midada considerabla da las relaziuns.
 
 ##### 2. Proceduras pendentas
 
-###### Art. 13c<sup>bis</sup> <sup>[^771]</sup>
+###### Art. 13c<sup>bis</sup> <sup>[^785]</sup>
 
 <sup>1</sup> Per proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada dals 20 da mars 2015 vegn applitgà il dretg nov.
 
@@ -11282,7 +11286,7 @@ Contribuziuns da mantegniment a l’uffant ch’èn vegnidas fixadas avant l’e
 
 #### IV<sup>quater</sup>. Num da l’uffant
 
-###### Art. 13d[^772]
+###### Art. 13d[^786]
 
 <sup>1</sup> Sch’ils geniturs n’han betg pli in num da famiglia cuminaivel sin fundament d’ina decleraziun tenor l’artitgel 8*a* da quest titel suenter che la midada dals 30 da settember 2011 da questa lescha è entrada en vigur, pon els declerar entaifer 1 onn dapi l’entrada en vigur dal dretg nov, che l’uffant survegnia il num da nubil dal consort che ha fatg questa decleraziun.
 
@@ -11294,21 +11298,21 @@ Contribuziuns da mantegniment a l’uffant ch’èn vegnidas fixadas avant l’e
 
 ##### 1. Mesiras existentas
 
-###### Art. 14[^773]
+###### Art. 14[^787]
 
-<sup>1</sup> Per la protecziun da creschids vala il dretg nov, uschespert che la midada dals 19 da december 2008[^774] è entrada en vigur.
+<sup>1</sup> Per la protecziun da creschids vala il dretg nov, uschespert che la midada dals 19 da december 2008[^788] è entrada en vigur.
 
 <sup>2</sup> Persunas ch’èn vegnidas avugadadas tenor il dretg vegl, stattan sut curatella cumplessiva cun l’entrada en vigur dal dretg nov. L’autoritad per la protecziun da creschids fa d’uffizi uschè svelt sco pussaivel las adattaziuns necessarias dal dretg nov. En cas che la tgira genituriala vegn prolungada èn ils geniturs deliberads da l’obligaziun d’inventarisar, da l’obligaziun da far in rapport periodic ed in rendaquint sco er da l’obligaziun da dumandar il consentiment per tschertas fatschentas, fin che l’autoritad per la protecziun da creschids decida insatge auter en chaussa.
 
 <sup>3</sup> Las ulteriuras mesiras ch’èn vegnidas ordinadas tenor il dretg vegl scadan il pli tard 3 onns suenter l’entrada en vigur da la midada dals 19 da december 2008, nun che l’autoritad per la protecziun da creschids las haja transferidas en mesiras dal dretg nov.
 
-<sup>4</sup> Ina privaziun da la libertad per motivs da provediment ch’in medi ha ordinà sin basa da l’artitgel 397*b* alinea 2 da la versiun dal 1. da schaner 1981[^775] per ina persuna ch’è ha ina malsogna psichica vegn mantegnida. L’institut communitgescha il pli tard 6 mais suenter l’entrada en vigur dal dretg nov a l’autoritad per la protecziun da creschids, sch’el è da l’avis che las premissas dal plazzament sajan ademplidas er vinavant. L’autoritad per la protecziun da creschids fa ils scleriments ch’èn necessaris tenor las disposiziuns davart l’examinaziun periodica e conferma eventualmain la decisiun da plazzament.
+<sup>4</sup> Ina privaziun da la libertad per motivs da provediment ch’in medi ha ordinà sin basa da l’artitgel 397*b* alinea 2 da la versiun dal 1. da schaner 1981[^789] per ina persuna ch’è ha ina malsogna psichica vegn mantegnida. L’institut communitgescha il pli tard 6 mais suenter l’entrada en vigur dal dretg nov a l’autoritad per la protecziun da creschids, sch’el è da l’avis che las premissas dal plazzament sajan ademplidas er vinavant. L’autoritad per la protecziun da creschids fa ils scleriments ch’èn necessaris tenor las disposiziuns davart l’examinaziun periodica e conferma eventualmain la decisiun da plazzament.
 
 ##### 2. Proceduras pendentas
 
-###### Art. 14a[^776]
+###### Art. 14a[^790]
 
-<sup>1</sup> Cun l’entrada en vigur da la midada dals 19 da december 2008[^777] cuntinuescha la nova autoritad cumpetenta cun las proceduras pendentas.
+<sup>1</sup> Cun l’entrada en vigur da la midada dals 19 da december 2008[^791] cuntinuescha la nova autoritad cumpetenta cun las proceduras pendentas.
 
 <sup>2</sup> Il nov dretg da procedura vegn applitgà.
 
@@ -11368,7 +11372,7 @@ Contribuziuns da mantegniment a l’uffant ch’èn vegnidas fixadas avant l’e
 
 ##### 1. Bostga sin terren ester
 
-###### Art. 20[^778]
+###### Art. 20[^792]
 
 <sup>1</sup> Dretgs da proprietad ch’existan vi da bostga sin terren ester vegnan renconuschids er vinavant tenor il dretg chantunal.
 
@@ -11378,23 +11382,21 @@ Contribuziuns da mantegniment a l’uffant ch’èn vegnidas fixadas avant l’e
 
 ##### a. Fatgs originars
 
-###### Art. 20<sup>bis</sup>[^779]
+###### Art. 20<sup>bis</sup>[^793]
 
 La proprietad en condomini, dominada dal dretg chantunal vegl, è suttamessa a las novas prescripziuns dal nov Cudesch civil, er sch’ils plauns u sche las parts da plauns n’èn betg abitaziuns u localitads da fatschenta che furman unitads entiras.
 
 ##### b. Transfurmaziuns
 
-###### Art. 20<sup>ter</sup>[^780]
+###### Art. 20<sup>ter</sup>[^794]
 
 <sup>1</sup> Ils chantuns pon er suttametter a las novas disposiziuns la proprietad en condomini ch’è vegnida inscritta en il register funsil en las furmas dal dretg ch’è entrà en vigur il 1. da schaner 1912.
 
 <sup>2</sup> Questa submissiun entra en vigur cun las midadas correspundentas da las inscripziuns en il register funsil.
 
-**<br>**
-
 ##### c. Rectificaziun dals registers funsils
 
-###### Art. 20<sup>quater</sup>[^781]
+###### Art. 20<sup>quater</sup>[^795]
 
 Per pudair suttametter la proprietad en condomini transfurmada a las novas prescripziuns e per inscriver la proprietad en condomini originala en il register funsil, pon ils chantuns ordinar ch’ils registers funsils vegnian rectifitgads e decretar prescripziuns da procedura spezialas per quest intent.
 
@@ -11404,7 +11406,7 @@ Per pudair suttametter la proprietad en condomini transfurmada a las novas presc
 
 <sup>1</sup> Las servituds funsilas ch’èn vegnidas constituidas avant l’entrada en vigur dal nov Cudesch civil restan valaivlas suenter l’introducziun dal register funsil er senza ch’ellas sajan inscrittas en quel; ellas na pon dentant betg vegnir fatgas valair vers terzas persunas da buna fai, uschè ditg ch’ellas n’èn betg inscrittas.
 
-<sup>2</sup> Obligaziuns colliadas accessoricamain cun servituts ch’èn vegnidas constituidas avant l’entrada en vigur da la midada dals 11 da december 2009[^782] e che resultan mo da mussaments dal register funsil, pon vegnir fatgas valair er vinavant vers terzas persunas ch’èn sa fidadas da buna fai sin il register funsil.[^783]
+<sup>2</sup> Obligaziuns colliadas accessoricamain cun servituts ch’èn vegnidas constituidas avant l’entrada en vigur da la midada dals 11 da december 2009[^796] e che resultan mo da mussaments dal register funsil, pon vegnir fatgas valair er vinavant vers terzas persunas ch’èn sa fidadas da buna fai sin il register funsil.[^797]
 
 #### VI. Dretgs da pegn funsil
 
@@ -11478,11 +11480,11 @@ Per disdir credits ch’èn garantids tras pegns immobigliars sco er per transfe
 
 <sup>1</sup> Concernent il post da pegn fix u concernent il dretg dal creditur d’entrar e da s’avanzar en in post liber vegn applitgà il dretg nov a partir da l’introducziun dal register funsil, ed en mintga cas 5 onns suenter ch’il nov Cudesch civil è entrà en vigur; ils dretgs spezials ch’existan a favur dal creditur restan resalvads.
 
-<sup>2</sup> Ils chantuns pon fixar ulteriuras disposiziuns transitoricas.[^784]
+<sup>2</sup> Ils chantuns pon fixar ulteriuras disposiziuns transitoricas.[^798]
 
 ##### 8. ...
 
-###### Art. 31 e 32[^785]
+###### Art. 31 e 32[^799]
 
 ##### 9. Tractament egual da spezias da pegn veglias cun talas dal dretg nov
 
@@ -11492,11 +11494,11 @@ Per disdir credits ch’èn garantids tras pegns immobigliars sco er per transfe
 
 <sup>2</sup> Uschenavant che quai vegn fatg, vegnan tals dretgs da pegn chantunals er reglads tras las disposiziuns dal nov Cudesch civil a partir dal mument ch’el è entrà en vigur.
 
-<sup>3</sup> ...[^786]
+<sup>3</sup> ...[^800]
 
 ##### 10. Cuntinuaziun dal dretg vegl per spezias da pegn veglias
 
-###### Art. 33a[^787]
+###### Art. 33a[^801]
 
 <sup>1</sup> Brevs da rendita sco er brevs ipotecaras emessas en serias restan inscrittas en il register funsil.
 
@@ -11506,9 +11508,9 @@ Per disdir credits ch’èn garantids tras pegns immobigliars sco er per transfe
 
 ##### 11. Transfurmaziun da la spezia da la brev ipotecara
 
-###### Art. 33b[^788]
+###### Art. 33b[^802]
 
-Il proprietari d’in bain immobigliar e las persunas che han in dretg sin il bain immobigliar pon pretender cuminaivlamain en scrit ch’ina brev ipotecara sin palpiri, ch’è vegnida inscritta avant l’entrada en vigur da la midada dals 11 da december 2009[^789], vegnia transfurmada en ina brev ipotecara registrada.
+Il proprietari d’in bain immobigliar e las persunas che han in dretg sin il bain immobigliar pon pretender cuminaivlamain en scrit ch’ina brev ipotecara sin palpiri, ch’è vegnida inscritta avant l’entrada en vigur da la midada dals 11 da december 2009[^803], vegnia transfurmada en ina brev ipotecara registrada.
 
 #### VII. Pegns movibels
 
@@ -11550,15 +11552,15 @@ Il possess è suttamess al dretg nov a partir dal mument ch’il nov Cudesch civ
 
 ###### Art. 38
 
-<sup>1</sup> Suenter avair tadlà ils chantuns fixescha il Cussegl federal il plan general per introducir il register funsil. Questa cumpetenza po el transferir al departament u a l’uffizi cumpetent.[^790]
+<sup>1</sup> Suenter avair tadlà ils chantuns fixescha il Cussegl federal il plan general per introducir il register funsil. Questa cumpetenza po el transferir al departament u a l’uffizi cumpetent.[^804]
 
-<sup>2</sup> ...[^791]
+<sup>2</sup> ...[^805]
 
 ##### 2. Mesiraziun uffiziala
 
 ##### a. ...
 
-###### Art. 39[^792]
+###### Art. 39[^806]
 
 ...
 
@@ -11574,11 +11576,11 @@ Il possess è suttamess al dretg nov a partir dal mument ch’il nov Cudesch civ
 
 ###### Art. 41
 
-<sup>1</sup> ...[^793]
+<sup>1</sup> ...[^807]
 
 <sup>2</sup> La mesiraziun e l’introducziun dal register funsil pon vegnir realisadas ina suenter l’autra per ils singuls districts d’in chantun.
 
-###### Art. 42[^794]
+###### Art. 42[^808]
 
 ##### 3. Inscripziun dals dretgs reals
 
@@ -11600,11 +11602,11 @@ Il possess è suttamess al dretg nov a partir dal mument ch’il nov Cudesch civ
 
 <sup>2</sup> Igl è resalvà a la legislaziun federala u chantunala da declerar tut ils dretgs reals che n’èn betg vegnids inscrits en il register funsil sco abolids a partir d’in tschert termin, suenter ch’igl è vegnì decretà in clom public.
 
-<sup>3</sup> Las grevezzas funsilas da dretg public e las ipotecas legalas da dretg chantunal ch’èn resultadas avant l’entrada en vigur da la midada dals 11 da december 2009[^795] e che n’èn betg inscrittas pon vegnir fatgas valair anc durant 10 onns suenter l’entrada en vigur da la midada vers terzas persunas ch’èn sa fidadas da buna fai sin il register funsil.[^796]
+<sup>3</sup> Las grevezzas funsilas da dretg public e las ipotecas legalas da dretg chantunal ch’èn resultadas avant l’entrada en vigur da la midada dals 11 da december 2009[^809] e che n’èn betg inscrittas pon vegnir fatgas valair anc durant 10 onns suenter l’entrada en vigur da la midada vers terzas persunas ch’èn sa fidadas da buna fai sin il register funsil.[^810]
 
 ##### 4. Dretgs reals abolids
 
-###### Art. 45[^797]
+###### Art. 45[^811]
 
 <sup>1</sup> Dretgs reals che na pon betg pli vegnir constituids tenor il dretg dal register funsil, sco per exempel la proprietad da bostga sin terren ester, dretgs da pegns da giudida e dretgs sumegliants, na vegnan betg inscrits en il register funsil; els ston dentant vegnir remartgads en quel en moda opportuna.
 
@@ -11636,7 +11638,7 @@ Il dretg real dal nov Cudesch civil entra generalmain en vigur er senza ch’ils
 
 ### F. Surannaziun
 
-###### Art. 49[^798]
+###### Art. 49[^812]
 
 <sup>1</sup> Sch’il dretg nov fixescha in termin pli lung ch’il dretg vegl, vala il dretg nov, uschenavant che la surannaziun tenor il dretg vertent n’è betg anc entrada.
 
@@ -11666,13 +11668,13 @@ Cun l’entrada en vigur dal nov Cudesch civil èn abolidas tut las disposiziuns
 
 ###### Art. 52
 
-<sup>1</sup> Ils chantuns decreteschan las disposiziuns ch’èn previsas per cumplettar il nov Cudesch civil, en spezial en quai che concerna la cumpetenza da las autoritads e l’organisaziun dals uffizis dal stadi civil, dals uffizis d’avugadia[^799] e dal register funsil.
+<sup>1</sup> Ils chantuns decreteschan las disposiziuns ch’èn previsas per cumplettar il nov Cudesch civil, en spezial en quai che concerna la cumpetenza da las autoritads e l’organisaziun dals uffizis dal stadi civil, dals uffizis d’avugadia[^813] e dal register funsil.
 
-<sup>2</sup> Uschenavant ch’il dretg nov dovra, per pudair vegnir applitgà, necessariamain ina cumplettaziun tras disposiziuns chantunalas, èn ils chantuns obligads da decretar talas; els pon far quai ad interim tras ordinaziuns.[^800]
+<sup>2</sup> Uschenavant ch’il dretg nov dovra, per pudair vegnir applitgà, necessariamain ina cumplettaziun tras disposiziuns chantunalas, èn ils chantuns obligads da decretar talas; els pon far quai ad interim tras ordinaziuns.[^814]
 
-<sup>3</sup> Las disposiziuns chantunalas davart il dretg da register ston vegnir approvadas da la Confederaziun.[^801]
+<sup>3</sup> Las disposiziuns chantunalas davart il dretg da register ston vegnir approvadas da la Confederaziun.[^815]
 
-<sup>4</sup> Las ulteriuras disposiziuns chantunalas ston vegnir suttamessas a l’Uffizi federal da giustia per laschar prender enconuschientscha.[^802]
+<sup>4</sup> Las ulteriuras disposiziuns chantunalas ston vegnir suttamessas a l’Uffizi federal da giustia per laschar prender enconuschientscha.[^816]
 
 #### II. Ordinaziuns substitutivas da la Confederaziun
 
@@ -11690,11 +11692,11 @@ Cun l’entrada en vigur dal nov Cudesch civil èn abolidas tut las disposiziuns
 
 <sup>2</sup> Nua che la lescha na discurra betg expressivamain da la dretgira u d’ina autoritad administrativa, èn ils chantuns libers da designar sco cumpetenta in’autoritad giudiziala u administrativa.
 
-<sup>3</sup> Tant enavant ch’il Cudesch da procedura civila dals 19 da december 2008[^803] n’è betg applitgabel, reglan ils chantuns la procedura.[^804]
+<sup>3</sup> Tant enavant ch’il Cudesch da procedura civila dals 19 da december 2008[^817] n’è betg applitgabel, reglan ils chantuns la procedura.[^818]
 
 ### D. Documentaziun publica
 
-#### I. En general<sup>[^805]</sup>
+#### I. En general<sup>[^819]</sup>
 
 ###### Art. 55
 
@@ -11704,19 +11706,19 @@ Cun l’entrada en vigur dal nov Cudesch civil èn abolidas tut las disposiziuns
 
 #### II. Copias e legalisaziuns electronicas
 
-###### Art. 55a[^806]
+###### Art. 55a[^820]
 
 <sup>1</sup> Ils chantuns pon autorisar ils funcziunaris da documentaziun da far copias electronicas da documents publics ch’els han emess.
 
 <sup>2</sup> Els pon er autorisar ils funcziunaris da documentaziun da certifitgar electronicamain che las copias electronicas ch’els han emess correspundian als documents originals sin palpiri sco er da legalisar l’autenticitad da suttascripziuns.
 
-<sup>3</sup> Il funcziunari da documentaziun sto duvrar ina signatura electronica qualifitgada che sa basa sin in certificat qualifitgà d’in purschider renconuschì da servetschs da certificaziun en il senn da la Lescha federala dals 18 da mars 2016<sup>[^807]</sup> davart la signatura electronica.<sup>[^808]</sup>
+<sup>3</sup> Il funcziunari da documentaziun sto duvrar ina signatura electronica qualifitgada che sa basa sin in certificat qualifitgà d’in purschider renconuschì da servetschs da certificaziun en il senn da la Lescha federala dals 18 da mars 2016<sup>[^821]</sup> davart la signatura electronica.<sup>[^822]</sup>
 
 <sup>4</sup> Il Cussegl federal decretescha las disposiziuns executivas che garanteschan l’interoperabilitad dals sistems d’informatica sco er l’integritad, l’autenticitad e la segirezza da las datas.
 
 ### E. Concessiuns da dretgs d’aua
 
-###### Art. 56[^809]
+###### Art. 56[^823]
 
 Fin ch’i vegn decretada ina lescha federala davart la concessiun da dretgs d’aua, vala la suandanta disposiziun:
 
@@ -11724,23 +11726,23 @@ Las concessiuns da dretgs vi dad auas publicas pon vegnir inscrittas en il regis
 
 ### F.–H. ...
 
-###### Art. 57[^810]
+###### Art. 57[^824]
 
 ### J. Scussiun e concurs
 
-###### Art. 58[^811]
+###### Art. 58[^825]
 
-La Lescha federala dals 11 d’avrigl 1889[^812] davart scussiun e concurs vegn midada sco suonda suenter l’entrada en vigur dal nov Cudesch civil:
+La Lescha federala dals 11 d’avrigl 1889[^826] davart scussiun e concurs vegn midada sco suonda suenter l’entrada en vigur dal nov Cudesch civil:
 
-...[^813]
+...[^827]
 
 ### K. Applicaziun da dretg svizzer ed ester
 
-###### Art. 59[^814]
+###### Art. 59[^828]
 
-<sup>1</sup> La Lescha federala dals 25 da zercladur 1891[^815] davart las relaziuns da dretg civil dals domiciliads e dals dimorants mantegna sia vigur per las relaziuns da dretg dals Svizzers a l’exteriur e dals esters en Svizra ed uschenavant ch’i dat conflicts pervia dal dretg chantunal different.
+<sup>1</sup> La Lescha federala dals 25 da zercladur 1891[^829] davart las relaziuns da dretg civil dals domiciliads e dals dimorants mantegna sia vigur per las relaziuns da dretg dals Svizzers a l’exteriur e dals esters en Svizra ed uschenavant ch’i dat conflicts pervia dal dretg chantunal different.
 
-<sup>2</sup> ...[^816]
+<sup>2</sup> ...[^830]
 
 <sup>3</sup> La Lescha federala dals 25 da zercladur 1891 cuntegna la suandanta integraziun: art. 7*a*–7*i*
 
@@ -11748,23 +11750,23 @@ La Lescha federala dals 11 d’avrigl 1889[^812] davart scussiun e concurs vegn 
 
 ### L. Aboliziun dal dretg civil federal
 
-###### Art. 60[^817]
+###### Art. 60[^831]
 
 <sup>1</sup> Cun l’entrada en vigur dal nov Cudesch civil èn abolidas tut las disposiziuns dal dretg civil da la Confederaziun che stattan en cuntradicziun cun quel.
 
-<sup>2</sup> En spezial èn abolidas: <br>la Lescha federala dals 24 da december 1874[^818] davart ils acts dal stadi civil e la maridaglia; <br>la Lescha federala dals 22 da zercladur 1881[^819] davart l’abilitad d’agir persunala; <br>la Lescha federala dals 14 da zercladur 1881[^820] davart il Dretg d’obligaziuns.
+<sup>2</sup> En spezial èn abolidas: <br>la Lescha federala dals 24 da december 1874[^832] davart ils acts dal stadi civil e la maridaglia; <br>la Lescha federala dals 22 da zercladur 1881[^833] davart l’abilitad d’agir persunala; <br>la Lescha federala dals 14 da zercladur 1881[^834] davart il Dretg d’obligaziuns.
 
 <sup>3</sup> En vigur restan las leschas spezialas davart il dretg da viafiers, da bastiments a vapur, da posta, da telegraf e da telefon, davart l’impegnaziun e la liquidaziun sfurzada da las viafiers, quellas davart la lavur en fabrica e la responsabladad en manaschis da fabrica ed en autras interpresas sco er tut las leschas federalas davart objects dal Dretg d’obligaziuns, ch’èn vegnidas decretadas ultra da la Lescha federala dals 14 da zercladur 1881 davart il Dretg d’obligaziuns.
 
 ### M. Disposiziun finala
 
-###### Art. 61[^821]
+###### Art. 61[^835]
 
 <sup>1</sup> Il nov Cudesch civil entra en vigur il 1. da schaner 1912.
 
 <sup>2</sup> Cun il consentiment da l’Assamblea federala po il Cussegl federal metter en vigur gia pli baud singulas disposiziuns.
 
-# Text da las anteriuras disposiziuns[^822] dal sisavel titel
+# Text da las anteriuras disposiziuns[^836] dal sisavel titel
 
 ## Sisavel titel: Il dretg dals bains matrimonials dals consorts
 
@@ -11898,8 +11900,6 @@ La dretgira sto ordinar la separaziun dals bains sin dumonda d’in creditur, sc
 
 <sup>2</sup> La part obligatorica ch’in consort survegn da ses parents tras ierta, n’al po betg vegnir attribuida sco bain reservà.
 
-**<br>**
-
 ##### 2. Tenor la lescha
 
 ###### Art. 191
@@ -11945,8 +11945,6 @@ Sch’in consort pretenda ch’ina valur da facultad appartegnia al bain reserv�
 <sup>2</sup> Il consort ha la proprietad dal bain ch’el ha apportà en la lètg e da tut las facultads matrimonialas che na tutgan betg tar il bain da la consorta.
 
 <sup>3</sup> Il gudogn da la consorta e dals fritgs natirals dal bain da la consorta daventa proprietad dal consort il mument da sia scadenza u da la separaziun, cun resalva da las disposiziuns davart ils bains reservads.
-
-**<br>**
 
 ##### III. Cumprova
 
@@ -12036,7 +12034,7 @@ La consorta po disponer da la facultad matrimoniala, sche la represchentanza da 
 
 <sup>2</sup> La consorta po pretender da tut temp ina garanzia.
 
-<sup>3</sup> Il plant da contestaziun tenor la Lescha federala dals 11 d’avrigl 1889[^823] davart scussiun e concurs resta resalvada.
+<sup>3</sup> Il plant da contestaziun tenor la Lescha federala dals 11 d’avrigl 1889[^837] davart scussiun e concurs resta resalvada.
 
 #### D. Responsabladad
 
@@ -12104,7 +12102,7 @@ Il consort stat bun:
 
 ###### Art. 211
 
-<sup>1</sup> Sch’il bain che la consorta ha apportà en la lètg na vegn betg cuvrì per la mesadad, en cas ch’ella surpiglia sia proprietad e ch’ella survegn garanzias, vegn la pretensiun d’indemnisaziun per il rest da questa mesadad privilegiada tenor la Lescha federala dals 11 d’avrigl 1889[^824] davart scussiun e concurs.
+<sup>1</sup> Sch’il bain che la consorta ha apportà en la lètg na vegn betg cuvrì per la mesadad, en cas ch’ella surpiglia sia proprietad e ch’ella survegn garanzias, vegn la pretensiun d’indemnisaziun per il rest da questa mesadad privilegiada tenor la Lescha federala dals 11 d’avrigl 1889[^838] davart scussiun e concurs.
 
 <sup>2</sup> La cessiun dal privilegi sco er la renunzia al privilegi a favur da singuls crediturs èn nunvalaivlas.
 
@@ -12236,13 +12234,11 @@ Durant la cuminanza dals bains sa drizza l’execuziun sfurzada per ils debits, 
 
 <sup>2</sup> Sche debits cuminaivels vegnan pajads or dals bains reservads u sche debits dals bains reservads vegnan pajads or dal bain cuminaivel, resulta ina pretensiun d’indemnisaziun che po vegnir fatga valair gia durant la lètg.
 
-**<br>**
-
 ##### 2. Bain da la consorta
 
 ###### Art. 224
 
-<sup>1</sup> En il concurs dal consort ed en cas d’ina impegnaziun da valurs da facultad dal bain cuminaivel po la consorta far valair ina pretensiun per ses bain appurtà; per la mesadad da questa pretensiun giauda ella in privilegi tenor la Lescha federala dals 11 d’avrigl 1889[^825] davart scussiun e concurs.
+<sup>1</sup> En il concurs dal consort ed en cas d’ina impegnaziun da valurs da facultad dal bain cuminaivel po la consorta far valair ina pretensiun per ses bain appurtà; per la mesadad da questa pretensiun giauda ella in privilegi tenor la Lescha federala dals 11 d’avrigl 1889[^839] davart scussiun e concurs.
 
 <sup>2</sup> La cessiun dal privilegi sco er la renunzia al privilegi a favur da singuls crediturs èn nunvalaivlas.
 
@@ -12427,8 +12423,6 @@ Tar la partiziun po il consort survivent pretender che las valurs da facultad ch
 
 <sup>3</sup> La consorta na po betg renunziar valaivlamain a ses dretg da puspè surpigliar da tut temp l’administraziun.
 
-**<br>**
-
 #### C. Responsabladad
 
 ##### I. En general
@@ -12472,8 +12466,6 @@ Las entradas e l’acquist appartegnan a quel consort che las ha procurà tras s
 <sup>1</sup> Il contract matrimonial po fixar ina summa dal bain da la consorta, che la consorta attribuescha sco taglia matrimoniala al consort per purtar las grevezzas matrimonialas.
 
 <sup>2</sup> Quai che la consorta surlascha da tala maniera al consort, è suttamess a las reglas da l’uniun dals bains, nun che quai saja vegnì reglà autramain.
-
-<br>
 
 ### Tschintgavel chapitel: Il register dals bains matrimonials
 
@@ -12586,757 +12578,771 @@ Las entradas e l’acquist appartegnan a quel consort che las ha procurà tras s
 [^69]: SR 831.10
 [^70]: Integrà tras la cifra I 1 da la LF dals 15 da dec. 2017 (documentaziun publica dal stadi civil e register funsil), en vigur dapi il 1. da schan. 2019 (AS 2018 4017; BBl 2014 3551).
 [^71]: SR 235.2
-[^72]: Versiun tenor la cifra I da la LF dals 5 d’oct. 2001 (administraziun electronica dal register dal stadi civil), en vigur dapi il 1. da fan. 2004 (AS 2004 2911; BBl 2001 1639).
-[^73]: Integrà tras la cifra I da la LF dals 5 d’oct. 2001 (administraziun electronica dal register dal stadi civil) (AS 2004 2911; BBl 2001 1639). Versiun tenor la cifra I 1 da la LF dals 15 da dec. 2017, en vigur dapi il 1. da schan. 2019 (AS 2018 4017; BBl 2014 3551).
-[^74]: Versiun tenor la cifra II 16 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
-[^75]: SR 170.32
-[^76]: Expressiun tenor la cifra 2 da l’agiunta da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
-[^77]: SR 831.10
-[^78]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 23 da zer. 2006 davart l’armonisaziun dals registers, en vigur dapi il 1. da schan. 2008 (AS 2006 4165; BBl 2006 427).
-[^79]: Integrà tras la cifra I da la LF dals 5 d’oct. 2001 (administraziun electronica dal register dal stadi civil), en vigur dapi il 1. da fan. 2004 (AS 2004 2911; BBl 2001 1639).
-[^80]: Versiun tenor la cifra I 1 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da schan. 2016 (AS 2015 1389; BBl 2014 605).
-[^81]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^82]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^72]: SR 834.1
+[^73]: Integrà tras la cifra 1 da l’agiunta da la LF dals 14 da zer. 2024 (digitalisaziun en l’urden da cumpensaziun dal gudogn), en vigur dapi il 1. da schan. 2025 (AS 2024 681; BBl 2023 2245).
+[^74]: Versiun tenor la cifra I da la LF dals 5 d’oct. 2001 (administraziun electronica dal register dal stadi civil), en vigur dapi il 1. da fan. 2004 (AS 2004 2911; BBl 2001 1639).
+[^75]: Integrà tras la cifra I da la LF dals 5 d’oct. 2001 (administraziun electronica dal register dal stadi civil) (AS 2004 2911; BBl 2001 1639). Versiun tenor la cifra I 1 da la LF dals 15 da dec. 2017, en vigur dapi il 1. da schan. 2019 (AS 2018 4017; BBl 2014 3551).
+[^76]: Versiun tenor la cifra II 16 da l’agiunta 1 da la LF dals 25 da sett. 2020 davart la protecziun da datas, en vigur dapi il 1. da sett. 2023 (AS 2022 491; BBl 2017 6941).
+[^77]: SR 170.32
+[^78]: Expressiun tenor la cifra 2 da l’agiunta da la LF dals 18 da dec. 2020 (diever sistematic dal numer da la AVS tras las autoritads), en vigur dapi il 1. da schan. 2022 (AS 2021 758; BBl 2019 7359). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^79]: SR 831.10
+[^80]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 23 da zer. 2006 davart l’armonisaziun dals registers, en vigur dapi il 1. da schan. 2008 (AS 2006 4165; BBl 2006 427).
+[^81]: Integrà tras la cifra I da la LF dals 5 d’oct. 2001 (administraziun electronica dal register dal stadi civil), en vigur dapi il 1. da fan. 2004 (AS 2004 2911; BBl 2001 1639).
+[^82]: Versiun tenor la cifra I 1 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da schan. 2016 (AS 2015 1389; BBl 2014 605).
 [^83]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^84]: Integrà tras la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
-[^85]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns dal dretg d’aczias, d’associaziuns, dal register da commerzi e da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^84]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^85]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
 [^86]: Integrà tras la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
-[^87]: Integrà tras la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
-[^88]: Abolì tras la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^87]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns dal dretg d’aczias, d’associaziuns, dal register da commerzi e da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^88]: Integrà tras la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
 [^89]: Integrà tras la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
-[^90]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^90]: Abolì tras la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), cun effect dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
 [^91]: Integrà tras la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
-[^92]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas; AS 2007 4791; BBl 2002 3148, 2004 3969). Versiun tenor la cifra 1 da l’agiunta da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^93]: SR 220
-[^94]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^92]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^93]: Integrà tras la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
+[^94]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas; AS 2007 4791; BBl 2002 3148, 2004 3969). Versiun tenor la cifra 1 da l’agiunta da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
 [^95]: SR 220
-[^96]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
-[^97]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^98]: Versiun tenor la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
-[^99]: Integrà tras la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^100]: Versiun tenor la cifra I da la LF dals 17 da dec. 2004 (fixaziun da las contribuziuns dals commembers d’uniuns), en vigur dapi il 1. da zer. 2005 (AS 2005 2117; BBl 2004 4835 4843).
-[^101]: Integrà tras la cifra I da la LF dals 17 da dec. 2004 (fixaziun da las contribuziuns dals commembers d’uniuns), en vigur dapi il 1. da zer. 2005 (AS 2005 2117; BBl 2004 4835 4843).
-[^102]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^103]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^104]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^105]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns; AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra 1 da l’agiunta da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
-[^106]: SR 220
-[^107]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns; AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^96]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^97]: SR 220
+[^98]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
+[^99]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^100]: Versiun tenor la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
+[^101]: Integrà tras la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^102]: Versiun tenor la cifra I da la LF dals 17 da dec. 2004 (fixaziun da las contribuziuns dals commembers d’uniuns), en vigur dapi il 1. da zer. 2005 (AS 2005 2117; BBl 2004 4835 4843).
+[^103]: Integrà tras la cifra I da la LF dals 17 da dec. 2004 (fixaziun da las contribuziuns dals commembers d’uniuns), en vigur dapi il 1. da zer. 2005 (AS 2005 2117; BBl 2004 4835 4843).
+[^104]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^105]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^106]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^107]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns; AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra 1 da l’agiunta da la LF dals 23 da dec. 2011 (dretg da rendaquint), en vigur dapi il 1. da schan. 2013 (AS 2012 6679; BBl 2008 1589).
 [^108]: SR 220
-[^109]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^110]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^111]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
-[^112]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^113]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^114]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns) (AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^115]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns) (AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^116]: SR 220
-[^117]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^118]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^109]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns; AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^110]: SR 220
+[^111]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^112]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^113]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da mars 2017 (dretg dal register da commerzi), en vigur dapi il 1. da schan. 2021 (AS 2020 957; BBl 2015 3617).
+[^114]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^115]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^116]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns) (AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^117]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns) (AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^118]: SR 220
 [^119]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
 [^120]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 [^121]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^122]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^122]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 [^123]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^124]: SR 642.11
+[^124]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
 [^125]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^126]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^126]: SR 642.11
 [^127]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^128]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns) (AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^129]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
-[^130]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^131]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^132]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
-[^133]: Versiun tenor la cifra II art. 2 cifra 2 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^134]: Integrà tras la cifra II da la LF dals 21 da mars 1958, en vigur dapi il 1. da fan. 1958 (AS 1958 379; BBl 1956 II 825). Fin a l’entrada en vigur da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants) il 1. da schan. 2013 (AS 2011 725): art. 89bis.
-[^135]: SR 220
-[^136]: Versiun tenor la cifra II art. 2 cifra 2 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^137]: Versiun tenor la cifra II art. 2 cifra 2 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^138]: Abolì tras la cifra III da la LF dals 21 da zer. 1996, cun effect dapi il 1. da schan. 1997 (AS 1996 3067; BBl 1996 I 564 580).
-[^139]: SR 831.42
-[^140]: SR 831.40
-[^141]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^142]: Versiun tenor la cifra II 1 da la LF dals 11 da dec. 2009 (mesiras per facilitar a lavurants pli vegls la participaziun al martgà da lavur), en vigur dapi il 1. da schan. 2011 (AS 2010 4427; BBl 2007 5669).
+[^128]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^129]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^130]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns) (AS 2005 4545; BBl 2003 8153 8191). Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^131]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (rinforzament da l’attractivitad da la Svizra per las fundaziuns), en vigur dapi il 1. da schan. 2024 (AS 2022 452; BBl 2021 485, 1169).
+[^132]: Integrà tras la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^133]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^134]: Versiun tenor la cifra I da la LF dals 8 d’oct. 2004 (dretg da fundaziuns), en vigur dapi il 1. da schan. 2006 (AS 2005 4545; BBl 2003 8153 8191).
+[^135]: Versiun tenor la cifra II art. 2 cifra 2 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^136]: Integrà tras la cifra II da la LF dals 21 da mars 1958, en vigur dapi il 1. da fan. 1958 (AS 1958 379; BBl 1956 II 825). Fin a l’entrada en vigur da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants) il 1. da schan. 2013 (AS 2011 725): art. 89bis.
+[^137]: SR 220
+[^138]: Versiun tenor la cifra II art. 2 cifra 2 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^139]: Versiun tenor la cifra II art. 2 cifra 2 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^140]: Abolì tras la cifra III da la LF dals 21 da zer. 1996, cun effect dapi il 1. da schan. 1997 (AS 1996 3067; BBl 1996 I 564 580).
+[^141]: SR 831.42
+[^142]: SR 831.40
 [^143]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^144]: Integrà tras la cifra 1 da l’agiunta da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
-[^145]: Integrà tras la cifra 2 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras) (AS 2011 5659; BBl 2010 1817). Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^146]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^147]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^148]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2022 (AS 2015 4299, 2020 5; BBl 2014 529).
-[^149]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS 2004 4635; BBl 2003 6399).
-[^150]: Integrà tras la cifra 1 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
-[^151]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^152]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^153]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^154]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^155]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^156]: Abolì tras la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), cun effect dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
-[^157]: Versiun tenor la cifra II 1 da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da provediment da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011 3385; BBl 2008 8411).
-[^158]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
-[^159]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
-[^160]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da zer. 1982 davart il provediment professiunal per vegls, survivents ed invaliditad (AS 1983 797; BBl 1976 I 149). Versiun tenor la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), cifras 6, 7, 10–12, 14 (cun excepziun da l’art. 66 al. 4), 15, 17–20 e 23 en vigur dapi il 1. d’avr. 2004, cifras 3–5, 8, 9, 13, 14 (art. 66 al. 4) e 16 en vigur dapi il 1. da schan. 2005, cifras 1, 21 e 22 en vigur dapi il 1. da schan. 2006 (AS 2004 1677; BBl 2000 2637).
-[^161]: Integrà tras la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^162]: Integrà tras la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 (AS 2016 935; BBl 2014 6143 6649).
-[^163]: Rectifitgà da la Cumissiun da redacziun da l’AF (art. 58 al. 1 LParl; SR 171.10).
-[^164]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^165]: Versiun tenor la cifra I 2 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^166]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^167]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^168]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^169]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2006 (AS 2005 5685; BBl 2003 1288).
-[^170]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2006 (AS 2005 5685; BBl 2003 1288).
-[^171]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^172]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 16 da dec. 2005 davart las persunas estras (AS 2007 5437; BBl 2002 3709). Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^144]: Versiun tenor la cifra II 1 da la LF dals 11 da dec. 2009 (mesiras per facilitar a lavurants pli vegls la participaziun al martgà da lavur), en vigur dapi il 1. da schan. 2011 (AS 2010 4427; BBl 2007 5669).
+[^145]: Versiun tenor la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 (AS 2016 935; BBl 2014 6143 6649).
+[^146]: Integrà tras la cifra 1 da l’agiunta da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305).
+[^147]: Integrà tras la cifra 2 da l’agiunta da la LF dals 18 da mars 2011 (6. revisiun da la AI, emprim pachet da mesiras) (AS 2011 5659; BBl 2010 1817). Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^148]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^149]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^150]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2022 (AS 2015 4299, 2020 5; BBl 2014 529).
+[^151]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2005 (AS 2004 4635; BBl 2003 6399).
+[^152]: Integrà tras la cifra 1 da l’agiunta da la LF dals 23 da zer. 2006 (nov numer d’assicuranza da la AVS), en vigur dapi il 1. da dec. 2007 (AS 2007 5259; BBl 2006 501).
+[^153]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^154]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^155]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^156]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^157]: Versiun tenor la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), en vigur dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^158]: Abolì tras la cifra II 1 da la LF dals 19 da mars 2010 (refurma structurala da la LPP), cun effect dapi il 1. da schan. 2012 (AS 2011 3393; BBl 2007 5669).
+[^159]: Versiun tenor la cifra II 1 da la LF dals 17 da dec. 2010 (finanziaziun da las instituziuns da provediment da corporaziuns da dretg public), en vigur dapi il 1. da schan. 2012 (AS 2011 3385; BBl 2008 8411).
+[^160]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 17 da zer. 2022 (modernisaziun da la surveglianza), en vigur dapi il 1. da schan. 2024 (AS 2023 688; BBl 2020 1).
+[^161]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020 (dretg d’aczias), en vigur dapi il 1. da schan. 2023 (AS 2020 4005; 2022 109; BBl 2017 399).
+[^162]: Integrà tras la cifra 1 da l’agiunta da la LF dals 25 da zer. 1982 davart il provediment professiunal per vegls, survivents ed invaliditad (AS 1983 797; BBl 1976 I 149). Versiun tenor la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2003 (1. revisiun da la LPP), cifras 6, 7, 10–12, 14 (cun excepziun da l’art. 66 al. 4), 15, 17–20 e 23 en vigur dapi il 1. d’avr. 2004, cifras 3–5, 8, 9, 13, 14 (art. 66 al. 4) e 16 en vigur dapi il 1. da schan. 2005, cifras 1, 21 e 22 en vigur dapi il 1. da schan. 2006 (AS 2004 1677; BBl 2000 2637).
+[^163]: Integrà tras la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 (AS 2016 935; BBl 2014 6143 6649).
+[^164]: Integrà tras la cifra I da la LF dals 14 da zer. 2024 (prestaziuns da fonds da provediment da patruns), en vigur dapi il 1. da schan. 2025 (AS 2024 676; BBl 2023 2077, 2481).
+[^165]: Integrà tras la cifra I da la LF dals 25 da sett. 2015 (fundaziuns per il provediment dal persunal), en vigur dapi il 1. d’avr. 2016 (AS 2016 935; BBl 2014 6143 6649).
+[^166]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^167]: Versiun tenor la cifra I 2 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^168]: Abolì tras la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), cun effect dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^169]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^170]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^171]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2006 (AS 2005 5685; BBl 2003 1288).
+[^172]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2006 (AS 2005 5685; BBl 2003 1288).
 [^173]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^174]: Integrà tras la cifra I da la LF dals 12 da zer. 2009 (impedir lètgs en cas da dimora illegala), en vigur dapi il 1. da schan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
-[^175]: Versiun tenor la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fan. 2013 (AS 2013 1035; BBl 2011 2185).
-[^176]: Versiun tenor la cifra I da la LF dals 28 da sett. 2018, en vigur dapi il 1. da schan. 2020 (AS 2019 3813; BBl 2017 6769).
-[^177]: Integrà tras la cifra I da la LF dals 12 da zer. 2009 (impedir lètgs en cas da dimora illegala), en vigur dapi il 1. da schan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
+[^174]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 16 da dec. 2005 davart las persunas estras (AS 2007 5437; BBl 2002 3709). Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^175]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^176]: Integrà tras la cifra I da la LF dals 12 da zer. 2009 (impedir lètgs en cas da dimora illegala), en vigur dapi il 1. da schan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
+[^177]: Versiun tenor la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fan. 2013 (AS 2013 1035; BBl 2011 2185).
 [^178]: Versiun tenor la cifra I da la LF dals 28 da sett. 2018, en vigur dapi il 1. da schan. 2020 (AS 2019 3813; BBl 2017 6769).
-[^179]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^180]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^181]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^182]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2006 (AS 2005 5685; BBl 2003 1288).
-[^183]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 16 da dec. 2005 davart las persunas estras, en vigur dapi il 1. da schan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^184]: Integrà tras la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fan. 2013 (AS 2013 1035; BBl 2011 2185).
-[^185]: Integrà tras la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fan. 2013 (AS 2013 1035; BBl 2011 2185).
-[^186]: Integrà l’ultima frasa tras la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fan. 2013 (AS 2013 1035; BBl 2011 2185).
-[^187]: Abolì tras la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas, cun effect dapi il 1. da fan. 2013 (AS 2013 1035; BBl 2011 2185).
-[^188]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 16 da dec. 2005 davart las persunas estras, en vigur dapi il 1. da schan. 2008 (AS 2007 5437; BBl 2002 3709).
-[^189]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^190]: Versiun tenor la cifra I 3 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^191]: Versiun tenor la cifra I da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da favr. 2010 (AS 2010 281; BBl 2008 1959 1975).
-[^192]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^193]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^194]: Versiun tenor la cifra I da la LF dals 19 da dec. 2003 (termin da separaziun en il dretg da divorzi), en vigur dapi il 1. da zer. 2004 (AS 2004 2161; BBl 2003 3927 5825).
-[^195]: Versiun tenor la cifra I da la LF dals 19 da dec. 2003 (termin da separaziun en il dretg da divorzi), en vigur dapi il 1. da zer. 2004 (AS 2004 2161; BBl 2003 3927 5825).
-[^196]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^197]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^198]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^199]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^200]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^201]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^202]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^203]: SR 831.42
-[^204]: Expressiun tenor la cifra 1 da l’agiunta da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
-[^205]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^206]: SR 831.42
-[^207]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^208]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^209]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^210]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^211]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^212]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^213]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^214]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^215]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^216]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^217]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^218]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^219]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^220]: Versiun dal tschintgavel titel tenor la cifra I 1 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191). Guardar er ils art. 8–8b dal titel final qua sutvart.
-[^221]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^222]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^223]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^224]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^225]: Integrà la segunda frasa tras la cifra I da la LF dals 23 da zer. 2006 (protecziun da la persunalitad cunter violenza, cunter smanatschas u cunter persecuziuns), en vigur dapi il 1. da fan. 2007 (AS 2007 137; BBl 2005 6871 6897).
-[^226]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^227]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^228]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^229]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^230]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^231]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^232]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^233]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^234]: Versiun dal sisavel titel tenor la cifra I 1 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191). Guardar er ils art. 9–11a dal titel final qua sutvart.
-[^235]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^236]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^237]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^238]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^239]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^240]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^241]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^242]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^243]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^244]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^245]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^246]: Versiun tenor la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^247]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^248]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^249]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^250]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^251]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^252]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^253]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^254]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^255]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^256]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^257]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^258]: SR 810.11
-[^259]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^179]: Integrà tras la cifra I da la LF dals 12 da zer. 2009 (impedir lètgs en cas da dimora illegala), en vigur dapi il 1. da schan. 2011 (AS 2010 3057; BBl 2008 2467 2481).
+[^180]: Versiun tenor la cifra I da la LF dals 28 da sett. 2018, en vigur dapi il 1. da schan. 2020 (AS 2019 3813; BBl 2017 6769).
+[^181]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^182]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^183]: Versiun tenor la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^184]: Versiun tenor la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^185]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^186]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2006 (AS 2005 5685; BBl 2003 1288).
+[^187]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 16 da dec. 2005 davart las persunas estras, en vigur dapi il 1. da schan. 2008 (AS 2007 5437; BBl 2002 3709).
+[^188]: Integrà tras la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fan. 2013 (AS 2013 1035; BBl 2011 2185).
+[^189]: Integrà tras la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas (AS 2013 1035; BBl 2011 2185). Abolì tras la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), cun effect dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^190]: Integrà tras la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^191]: Versiun tenor la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^192]: Versiun tenor la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^193]: Integrà l’ultima frasa tras la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fan. 2013 (AS 2013 1035; BBl 2011 2185).
+[^194]: Versiun tenor la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^195]: Integrà la segunda frasa tras la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^196]: Versiun tenor la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^197]: Abolì tras la cifra I 3 da la LF dals 15 da zer. 2012 davart mesiras cunter maridaglias sfurzadas, cun effect dapi il 1. da fan. 2013 (AS 2013 1035; BBl 2011 2185).
+[^198]: Versiun tenor la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^199]: Integrà tras la cifra II 4 da l’agiunta da la LF dals 16 da dec. 2005 davart las persunas estras, en vigur dapi il 1. da schan. 2008 (AS 2007 5437; BBl 2002 3709).
+[^200]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^201]: Versiun tenor la cifra I 3 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^202]: Versiun tenor la cifra I da la LF dals 25 da sett. 2009 (temp da reflexiun en la procedura da divorzi sin dumonda cuminaivla), en vigur dapi il 1. da favr. 2010 (AS 2010 281; BBl 2008 1959 1975).
+[^203]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^204]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^205]: Versiun tenor la cifra I da la LF dals 19 da dec. 2003 (termin da separaziun en il dretg da divorzi), en vigur dapi il 1. da zer. 2004 (AS 2004 2161; BBl 2003 3927 5825).
+[^206]: Versiun tenor la cifra I da la LF dals 19 da dec. 2003 (termin da separaziun en il dretg da divorzi), en vigur dapi il 1. da zer. 2004 (AS 2004 2161; BBl 2003 3927 5825).
+[^207]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^208]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^209]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^210]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^211]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^212]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^213]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^214]: SR 831.42
+[^215]: Expressiun tenor la cifra 1 da l’agiunta da la LF dals 17 da dec. 2021 (AVS 21), en vigur dapi il 1. da schan. 2024 (AS 2023 92; BBl 2019 6305). Questa midada è vegnida fatga en las disposiziuns numnadas en la AS.
+[^216]: Versiun tenor la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^217]: SR 831.42
+[^218]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^219]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^220]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^221]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^222]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^223]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^224]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^225]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^226]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^227]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^228]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^229]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^230]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^231]: Versiun dal tschintgavel titel tenor la cifra I 1 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191). Guardar er ils art. 8–8b dal titel final qua sutvart.
+[^232]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^233]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^234]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^235]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^236]: Integrà la segunda frasa tras la cifra I da la LF dals 23 da zer. 2006 (protecziun da la persunalitad cunter violenza, cunter smanatschas u cunter persecuziuns), en vigur dapi il 1. da fan. 2007 (AS 2007 137; BBl 2005 6871 6897).
+[^237]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^238]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^239]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^240]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^241]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^242]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^243]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^244]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^245]: Versiun dal sisavel titel tenor la cifra I 1 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191). Guardar er ils art. 9–11a dal titel final qua sutvart.
+[^246]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^247]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^248]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^249]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^250]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^251]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^252]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^253]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^254]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^255]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^256]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^257]: Versiun tenor la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^258]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^259]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^260]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^261]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^262]: SR 810.11
-[^263]: Versiun tenor la cifra 39 da la LF dals 18 da dec. 1998 davart la medischina da reproducziun, en vigur dapi il 1. da schan. 2001 (AS 2000 3055; BBl 1996 III 205).
-[^264]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^265]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^266]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^267]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^268]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^269]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^270]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^261]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^262]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^263]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^264]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^265]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^266]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^267]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^268]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^269]: SR 810.11
+[^270]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
 [^271]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^272]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^273]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^274]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^275]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^276]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^272]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^273]: SR 810.11
+[^274]: Versiun tenor la cifra 39 da la LF dals 18 da dec. 1998 davart la medischina da reproducziun, en vigur dapi il 1. da schan. 2001 (AS 2000 3055; BBl 1996 III 205).
+[^275]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^276]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
 [^277]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^278]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^279]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^280]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^281]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^279]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^280]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^281]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
 [^282]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^283]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^284]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^285]: Oriundamain terz chapitel.
-[^286]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^287]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^288]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^289]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^290]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^291]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^292]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^293]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^294]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^295]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^296]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^297]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^298]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^299]: Abolì tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), cun effect dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^300]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^301]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^302]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^303]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^304]: Versiun tenor la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^285]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^286]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^287]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^288]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^289]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^290]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^291]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^292]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^293]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^294]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^295]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^296]: Oriundamain terz chapitel.
+[^297]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^298]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^299]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^300]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^301]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^302]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^303]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^304]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
 [^305]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^306]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^307]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^308]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^309]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^310]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^311]: Abolì tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), cun effect dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^312]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^313]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^306]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^307]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^308]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^309]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^310]: Abolì tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), cun effect dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^311]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^312]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^313]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
 [^314]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^315]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^316]: Integrà tras la cifra 2 da l’agiunta da la LF dals 22 da zer. 2001 tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas (AS 2002 3988; BBl 1999 5795). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^317]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^315]: Versiun tenor la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^316]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^317]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
 [^318]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^319]: Versiun tenor la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^319]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
 [^320]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^321]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^322]: Integrà tras la cifra I 3 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra 2 da l’agiunta da la LF dals 22 da zer. 2001 tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas, en vigur dapi il 1. da schan. 2003 (AS 2002 3988; BBl 1999 5795).
-[^323]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^324]: Abolì tras la cifra 15 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^325]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^326]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^327]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^328]: Integrà tras la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais; AS 2012 2569; BBl 2009 7573 7581). Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^329]: Integrà tras la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^330]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^331]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^332]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^333]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^334]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^335]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^336]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^337]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^338]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^339]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^340]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^341]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^321]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^322]: Abolì tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), cun effect dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^323]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^324]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^325]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^326]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^327]: Integrà tras la cifra 2 da l’agiunta da la LF dals 22 da zer. 2001 tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas (AS 2002 3988; BBl 1999 5795). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^328]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^329]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^330]: Versiun tenor la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^331]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^332]: Integrà tras la cifra I 1 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^333]: Integrà tras la cifra I 3 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra 2 da l’agiunta da la LF dals 22 da zer. 2001 tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas, en vigur dapi il 1. da schan. 2003 (AS 2002 3988; BBl 1999 5795).
+[^334]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^335]: Abolì tras la cifra 15 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, cun effect dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^336]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^337]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^338]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^339]: Integrà tras la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais; AS 2012 2569; BBl 2009 7573 7581). Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^340]: Integrà tras la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^341]: Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 [^342]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^343]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^344]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^345]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^346]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^347]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^348]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994, en vigur dapi il 1. da schan. 1996 (AS 1995 1126; BBl 1993 I 1169).
-[^349]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^350]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^351]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^352]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^353]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^343]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^344]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^345]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^346]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^347]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^348]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^349]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^350]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^351]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^352]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^353]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^354]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^355]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^355]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
 [^356]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
 [^357]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^358]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^359]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^358]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^359]: Versiun tenor la cifra I da la LF dals 7 d’oct. 1994, en vigur dapi il 1. da schan. 1996 (AS 1995 1126; BBl 1993 I 1169).
 [^360]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^361]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^362]: Oriundamain cifra II.
-[^363]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^364]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^361]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^362]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^363]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^364]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^365]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^366]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^367]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^366]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^367]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
 [^368]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^369]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^370]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^369]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^370]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
 [^371]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^372]: Versiun tenor la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^373]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976 (AS 1977 237; BBl 1974 II 1). Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^374]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^375]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^376]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^377]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^378]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^379]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998 (AS 1999 1118; BBl 1996 I 1). Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^380]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^381]: Versiun da la segunda frasa tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^382]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^383]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^384]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^385]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^386]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^387]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^388]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^389]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^390]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^391]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^392]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^393]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^394]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^395]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^396]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^397]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^398]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^399]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^372]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^373]: Oriundamain cifra II.
+[^374]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^375]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^376]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^377]: Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^378]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^379]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^380]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^381]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^382]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^383]: Versiun tenor la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^384]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976 (AS 1977 237; BBl 1974 II 1). Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^385]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^386]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^387]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^388]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^389]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^390]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998 (AS 1999 1118; BBl 1996 I 1). Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^391]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^392]: Versiun da la segunda frasa tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^393]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^394]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^395]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^396]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^397]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^398]: Integrà tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^399]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
 [^400]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^401]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^402]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^403]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^404]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^405]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^406]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^401]: Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^402]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^403]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^404]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^405]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^406]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
 [^407]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^408]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^409]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^410]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^408]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^409]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^410]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
 [^411]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^412]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^413]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^414]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^415]: Abolì tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), cun effect dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^416]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^417]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^418]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^419]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^412]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^413]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^414]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^415]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^416]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^417]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^418]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^419]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
 [^420]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^421]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^422]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^423]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^424]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^425]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^426]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^427]: Integrà tras la cifra II da la LF dals 6 d’oct. 1978 (AS 1980 31; BBl 1977 III 1). Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^428]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^429]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^430]: Integrà tras la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^431]: SR 311.0
-[^432]: Integrà tras la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^433]: SR 311.0
-[^434]: Integrà tras la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^435]: SR 311.0
-[^436]: SR 935.61
-[^437]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^438]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^439]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^440]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976 (AS 1977 237; BBl 1974 II 1). Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^441]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^442]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^443]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^444]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^445]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^446]: Integrà tras la cifra 2 da l’agiunta da la LF dals 22 da zer. 2001 tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas, en vigur dapi il 1. da schan. 2003 (AS 2002 3988; BBl 1999 5795).
-[^447]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^448]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^421]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^422]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^423]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^424]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^425]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^426]: Abolì tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), cun effect dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^427]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^428]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^429]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^430]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^431]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^432]: Versiun tenor la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^433]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^434]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^435]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^436]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^437]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^438]: Integrà tras la cifra II da la LF dals 6 d’oct. 1978 (AS 1980 31; BBl 1977 III 1). Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^439]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^440]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^441]: Integrà tras la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^442]: SR 311.0
+[^443]: Integrà tras la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^444]: SR 311.0
+[^445]: Integrà tras la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^446]: SR 311.0
+[^447]: SR 935.61
+[^448]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
 [^449]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^450]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^451]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^452]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^453]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^454]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^455]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^451]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976 (AS 1977 237; BBl 1974 II 1). Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^452]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^453]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^454]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^455]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
 [^456]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^457]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^457]: Integrà tras la cifra 2 da l’agiunta da la LF dals 22 da zer. 2001 tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas, en vigur dapi il 1. da schan. 2003 (AS 2002 3988; BBl 1999 5795).
 [^458]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^459]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^459]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^460]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^461]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^462]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^463]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^464]: Versiun tenor la cifra I 2 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^465]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^466]: Versiun tenor la cifra I 2 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^467]: Versiun tenor la cifra I 2 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^468]: Versiun da quest pled tenor la cifra I 3 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^469]: Versiun tenor la cifra II art. 2 cifra 2 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^461]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^462]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^463]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^464]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^465]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^466]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^467]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^468]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^469]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
 [^470]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^471]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^472]: Versiun tenor la cifra I 1 da la LF dals 6 d’oct. 1972, en vigur dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 II 737).
-[^473]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^474]: Integrà tras la cifra I 1 da la LF dals 6 d’oct. 1972, en vigur dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-[^475]: Abolì tras la cifra I 4 da la LF dals 26 da zer. 1998, cun effect dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^476]: Abolì tras la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, cun effect dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^477]: Versiun tenor la cifra I 1 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^478]: SR 220
-[^479]: SR 220
-[^480]: SR 220
-[^481]: Abolì tras la cifra I da la LF dals 16 da dec. 2016 (communicaziun da mesiras da la protecziun da creschids), cun effect dapi il 1. da schan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
-[^482]: Versiun tenor la cifra I da la LF dals 29 da sett. 2017, en vigur dapi il 1. da schan. 2019 (AS 2018 2801; BBl 2017 1811 3205).
-[^483]: SR 220
-[^484]: Versiun tenor la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^485]: Integrà tras la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^486]: Versiun tenor la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
-[^487]: Versiun tenor la cifra I da la LF dals 16 da dec. 2016 (communicaziun da mesiras da la protecziun da creschids), cun effect dapi il 1. da schan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
-[^488]: SR 143.1
-[^489]: Integrà la segunda e terza frasa tras la cifra I da la LF dals 16 da dec. 2016 (communicaziun da mesiras da la protecziun da creschids), cun effect dapi il 1. da schan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
+[^471]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^472]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^473]: Versiun tenor la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^474]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^475]: Versiun tenor la cifra I 2 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^476]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^477]: Versiun tenor la cifra I 2 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^478]: Versiun tenor la cifra I 2 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^479]: Versiun da quest pled tenor la cifra I 3 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^480]: Versiun tenor la cifra II art. 2 cifra 2 da la LF dals 25 da zer. 1971, en vigur dapi il 1. da schan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^481]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^482]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^483]: Versiun tenor la cifra I 1 da la LF dals 6 d’oct. 1972, en vigur dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 II 737).
+[^484]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^485]: Integrà tras la cifra I 1 da la LF dals 6 d’oct. 1972, en vigur dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^486]: Abolì tras la cifra I 4 da la LF dals 26 da zer. 1998, cun effect dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^487]: Abolì tras la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, cun effect dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^488]: Versiun tenor la cifra I 1 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^489]: SR 220
 [^490]: SR 220
-[^491]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
-[^492]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
-[^493]: SR 220
-[^494]: Versiun da quest pled tenor la cifra I 3 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^495]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^496]: Abolì tras la cifra I 2 da la LF dals 25 da zer. 1976, cun effect dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^497]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^498]: Abolì tras la cifra I 2 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1988 (AS 1986 122; BBl 1979 II 1191).
-[^499]: Abolì tras la cifra I 3 da la LF dals 30 da zer. 1972, cun effect dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200) guardar er l’art. 12a dal titel final qua sutvart.
-[^500]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^501]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^502]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^503]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^504]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^505]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^506]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^507]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^508]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^509]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^510]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^511]: La sistida dals dretgs civics e politics pervia d’ina sentenzia da la dretgira penala è abolida (guardar AS 1971 777; BBl 1965 I 561 ed AS 1974 55; BBl 1974 I 1457).
-[^512]: Versiun da quest pled tenor la cifra I 3 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^513]: Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
-[^514]: SR 220
-[^515]: Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
-[^516]: Integrà tras la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
+[^491]: SR 220
+[^492]: Abolì tras la cifra I da la LF dals 16 da dec. 2016 (communicaziun da mesiras da la protecziun da creschids), cun effect dapi il 1. da schan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
+[^493]: Versiun tenor la cifra I da la LF dals 29 da sett. 2017, en vigur dapi il 1. da schan. 2019 (AS 2018 2801; BBl 2017 1811 3205).
+[^494]: SR 220
+[^495]: Versiun tenor la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^496]: Integrà tras la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^497]: Versiun tenor la cifra I da la LF dals 15 da dec. 2017 (protecziun d’uffants), en vigur dapi il 1. da schan. 2019 (AS 2018 2947; BBl 2015 3431).
+[^498]: Versiun tenor la cifra I da la LF dals 16 da dec. 2016 (communicaziun da mesiras da la protecziun da creschids), cun effect dapi il 1. da schan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
+[^499]: SR 143.1
+[^500]: Integrà la segunda e terza frasa tras la cifra I da la LF dals 16 da dec. 2016 (communicaziun da mesiras da la protecziun da creschids), cun effect dapi il 1. da schan. 2024 (AS 2023 84; BBl 2016 5161, 5175).
+[^501]: SR 220
+[^502]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^503]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^504]: SR 220
+[^505]: Versiun da quest pled tenor la cifra I 3 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^506]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^507]: Abolì tras la cifra I 2 da la LF dals 25 da zer. 1976, cun effect dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^508]: Versiun tenor la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^509]: Abolì tras la cifra I 2 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1988 (AS 1986 122; BBl 1979 II 1191).
+[^510]: Abolì tras la cifra I 3 da la LF dals 30 da zer. 1972, cun effect dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200) guardar er l’art. 12a dal titel final qua sutvart.
+[^511]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^512]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^513]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^514]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^515]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^516]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
 [^517]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^518]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^519]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^520]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^518]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^519]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^520]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
 [^521]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
-[^522]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^523]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^524]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^525]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^526]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^527]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^528]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^529]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^530]: Abolì tras la cifra I 2 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1988 (AS 1986 122; BBl 1979 II 1191).
-[^531]: Abolì tras la cifra 3 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), cun effect dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
-[^532]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^533]: Integrà tras la cifra I 1 da la LF dals 6 d’oct. 1972, en vigur dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-[^534]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^535]: Integrà tras la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^536]: Integrà tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^537]: Abolì tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, cun effect dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^538]: Versiun tenor l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^539]: Versiun tenor la cifra II 3 da l’agiunta I da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^540]: Abolì tras la cifra I 1 da la LF dals 6 d’oct. 1972, cun effect dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-[^541]: Versiun tenor l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^542]: SR 211.412.11
-[^543]: Abolì tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, cun effect dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^544]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^545]: Abolì tras la cifra I 1 da la LF dals 6 d’oct. 1972, cun effect dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
-[^546]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^547]: Versiun tenor la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^548]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^549]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^550]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^551]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^552]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^553]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^554]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^555]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^556]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^557]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^558]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^559]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^560]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^561]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^562]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^522]: La sistida dals dretgs civics e politics pervia d’ina sentenzia da la dretgira penala è abolida (guardar AS 1971 777; BBl 1965 I 561 ed AS 1974 55; BBl 1974 I 1457).
+[^523]: Versiun da quest pled tenor la cifra I 3 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^524]: Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
+[^525]: SR 220
+[^526]: Versiun tenor la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
+[^527]: Integrà tras la cifra I da la LF dals 23 da zer. 1995, en vigur dapi il 1. da schan. 1996 (AS 1995 4882; BBl 1994 III 516, V 607).
+[^528]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^529]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^530]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^531]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^532]: Versiun tenor la cifra I da la LF dals 18 da dec. 2020 (dretg d’ierta), en vigur dapi il 1. da schan. 2023 (AS 2021 312; BBl 2018 5813).
+[^533]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^534]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^535]: Integrà tras la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^536]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^537]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^538]: Abolì tras la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, cun effect dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^539]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^540]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^541]: Abolì tras la cifra I 2 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1988 (AS 1986 122; BBl 1979 II 1191).
+[^542]: Abolì tras la cifra 3 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), cun effect dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^543]: Abolì tras la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^544]: Integrà tras la cifra I 1 da la LF dals 6 d’oct. 1972, en vigur dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^545]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^546]: Integrà tras la cifra 8 da l’agiunta da la Lescha da partenadi dals 18 da zer. 2004, en vigur dapi il 1. da schan. 2007 (AS 2005 5685; BBl 2003 1288).
+[^547]: Integrà tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^548]: Abolì tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, cun effect dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^549]: Versiun tenor l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^550]: Versiun tenor la cifra II 3 da l’agiunta I da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^551]: Abolì tras la cifra I 1 da la LF dals 6 d’oct. 1972, cun effect dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^552]: Versiun tenor l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^553]: SR 211.412.11
+[^554]: Abolì tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, cun effect dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^555]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^556]: Abolì tras la cifra I 1 da la LF dals 6 d’oct. 1972, cun effect dapi ils 15 da favr. 1973 (AS 1973 93; BBl 1970 I 805, 1971 I 737).
+[^557]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^558]: Versiun tenor la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^559]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^560]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^561]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^562]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^563]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^564]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^565]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^566]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^567]: Integrà tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^568]: SR 211.412.11
-[^569]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^570]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^571]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^564]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^565]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^566]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^567]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^568]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^569]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^570]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^571]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
 [^572]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^573]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^574]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^575]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^576]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^577]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^578]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^579]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^573]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^574]: Integrà tras la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^575]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^576]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^577]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^578]: Integrà tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^579]: SR 211.412.11
 [^580]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^581]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^582]: Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4121; BBl 2002 4721).
-[^583]: Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4121; BBl 2002 4721).
-[^584]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^585]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^586]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^587]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^588]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^589]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^590]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^591]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^592]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^593]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), cun effect dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^594]: Integrà tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^595]: SR 211.412.11
-[^596]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), cun effect dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^597]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^598]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^599]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^600]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^601]: Versiun tenor ll’art. 121 da la Lescha d’agricultura, en vigur dapi il 1. da schan. 1954 (AS 1953 1073; BBl 1951 I 130).
-[^602]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^603]: Integrà tras la cifra II da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^604]: Versiun tenor la cifra II 3 da l’agiunta I da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^605]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^606]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^607]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^608]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^609]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^610]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^611]: Versiun tenor la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^612]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806) l’al. 2 vegn mess en vigur per il 1. d’avr. 2004.
-[^613]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^614]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^615]: Versiun tenor l’art. 32 cifra 1 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535).
-[^616]: Integrà tras l’art. 32 cifra 1 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535).
-[^617]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^618]: SR 444.1
-[^619]: Integrà tras l’art. 32 cifra 1 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535).
-[^620]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^621]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^622]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^623]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^624]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^625]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^626]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^627]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^628]: Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4121; BBl 2002 4721).
-[^629]: Abolì tras la cifra I 2 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1988 (AS 1986 122; BBl 1979 II 1191).
-[^630]: Versiun da la marginala tenor la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^631]: Integrà tras la cifra I da la LF dals 19 da mars 1965 (AS 1965 445; BBl 1963 I 969), versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^581]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^582]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^583]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^584]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^585]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^586]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^587]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^588]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^589]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^590]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^591]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^592]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^593]: Versiun tenor la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4121; BBl 2002 4721).
+[^594]: Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4121; BBl 2002 4721).
+[^595]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^596]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^597]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^598]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^599]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^600]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^601]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^602]: Versiun tenor la cifra I da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^603]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^604]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), cun effect dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^605]: Integrà tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^606]: SR 211.412.11
+[^607]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), cun effect dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^608]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^609]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^610]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^611]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^612]: Versiun tenor ll’art. 121 da la Lescha d’agricultura, en vigur dapi il 1. da schan. 1954 (AS 1953 1073; BBl 1951 I 130).
+[^613]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^614]: Integrà tras la cifra II da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^615]: Versiun tenor la cifra II 3 da l’agiunta I da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^616]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^617]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^618]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^619]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^620]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^621]: Versiun tenor la cifra 2 da l’agiunta da la LF dals 24 da mars 2000 davart la cumpetenza en chaussas civilas, en vigur dapi il 1. da schan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^622]: Versiun tenor la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^623]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806) l’al. 2 vegn mess en vigur per il 1. d’avr. 2004.
+[^624]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^625]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^626]: Versiun tenor l’art. 32 cifra 1 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535).
+[^627]: Integrà tras l’art. 32 cifra 1 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535).
+[^628]: Integrà tras la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^629]: SR 444.1
+[^630]: Integrà tras l’art. 32 cifra 1 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535).
+[^631]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^632]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^633]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^634]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^635]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^636]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^637]: Integrà tras la cifra I da la LF dals 19 da mars 1965 (AS 1965 445; BBl 1963 I 969). Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^638]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^639]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^640]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^641]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^642]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^643]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
-[^644]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^645]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^646]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^647]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^648]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^649]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^650]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^651]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^652]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^653]: Integrà tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
-[^654]: SR 211.412.11
-[^655]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^633]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^634]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^635]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^636]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^637]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^638]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^639]: Integrà tras la cifra I da la LF dals 20 da zer. 2003, en vigur dapi il 1. da schan. 2004 (AS 2003 4121; BBl 2002 4721).
+[^640]: Abolì tras la cifra I 2 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1988 (AS 1986 122; BBl 1979 II 1191).
+[^641]: Versiun da la marginala tenor la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^642]: Integrà tras la cifra I da la LF dals 19 da mars 1965 (AS 1965 445; BBl 1963 I 969), versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^643]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^644]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^645]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^646]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^647]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^648]: Integrà tras la cifra I da la LF dals 19 da mars 1965 (AS 1965 445; BBl 1963 I 969). Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^649]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^650]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^651]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^652]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^653]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^654]: Integrà tras la cifra I da la LF dals 19 da mars 1965, en vigur dapi il 1. da fan. 1965 (AS 1965 445; BBl 1963 I 969).
+[^655]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^656]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^657]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^658]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^659]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^657]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^658]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^659]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^660]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^661]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^661]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^662]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^663]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^664]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^665]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^664]: Integrà tras l’art. 92 cifra 1 da la LF dals 4 d’oct. 1991 davart il dretg funsil puril, en vigur dapi il 1. da schan. 1994 (AS 1993 1410; BBl 1988 III 953).
+[^665]: SR 211.412.11
 [^666]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^667]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^668]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^669]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^670]: SR 957.1
-[^671]: Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2008 davart ils titels contabels, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
-[^672]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^673]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^674]: Abolì tras la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, cun effect dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^675]: Abolì tras l’art. 52 al. 2 da la LF dals 25 da zer. 1930 davart l’emissiun da brevs da pegn, cun effect dapi il 1. da favr. 1931 (BS 2 747; BBl 1925 III 527).
-[^676]: Versiun tenor la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
-[^677]: SR 444.1
-[^678]: Integrà tras l’art. 32 cifra 1 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535).
-[^679]: Integrà tras la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^680]: Integrà tras la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^681]: Versiun tenor la cifra III da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^682]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), cun effect dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^683]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^684]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars; AS 1993 1404; BBl 1988 III 953). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^685]: Integrà tras la cifra I 2 da la LF dals 15 da dec. 2017 (documentaziun publica dal stadi civil e register funsil), en vigur dapi il 1. da schan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
-[^686]: Integrà tras la cifra I 2 da la LF dals 15 da dec. 2017 (documentaziun publica dal stadi civil e register funsil), en vigur dapi il 1. da schan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
-[^687]: Integrà tras la cifra I 2 da la LF dals 15 da dec. 2017 (documentaziun publica dal stadi civil e register funsil), en vigur dapi il 1. da schan. 2019 (AS 2018 4017; BBl 2014 3551).
-[^688]: Versiun tenor la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, en vigur dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
-[^689]: SR 510.62
-[^690]: Versiun tenor la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^691]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^692]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^693]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^694]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^695]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^696]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
-[^697]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^698]: Versiun tenor la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^699]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^700]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^701]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^702]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^703]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^704]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars; AS 1993 1404; BBl 1988 III 953). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^705]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
-[^706]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^707]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^708]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^709]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^710]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^711]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^667]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^668]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^669]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^670]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^671]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^672]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^673]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^674]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^675]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^676]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^677]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^678]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^679]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^680]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^681]: SR 957.1
+[^682]: Integrà tras la cifra 1 da l’agiunta da la LF dals 3 d’oct. 2008 davart ils titels contabels, en vigur dapi il 1. da schan. 2010 (AS 2009 3577; BBl 2006 9315).
+[^683]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^684]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^685]: Abolì tras la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, cun effect dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^686]: Abolì tras l’art. 52 al. 2 da la LF dals 25 da zer. 1930 davart l’emissiun da brevs da pegn, cun effect dapi il 1. da favr. 1931 (BS 2 747; BBl 1925 III 527).
+[^687]: Versiun tenor la cifra I da la LF dals 4 d’oct. 2002 (artitgel da princip concernent animals), en vigur dapi il 1. d’avr. 2003 (AS 2003 463; BBl 2002 4164 5806).
+[^688]: SR 444.1
+[^689]: Integrà tras l’art. 32 cifra 1 da la LF dals 20 da zer. 2003 davart il transferiment da bains culturals, en vigur dapi il 1. da zer. 2005 (AS 2005 1869; BBl 2002 535).
+[^690]: Integrà tras la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^691]: Integrà tras la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^692]: Versiun tenor la cifra III da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^693]: Abolì tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), cun effect dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^694]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^695]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars; AS 1993 1404; BBl 1988 III 953). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^696]: Integrà tras la cifra I 2 da la LF dals 15 da dec. 2017 (documentaziun publica dal stadi civil e register funsil), en vigur dapi il 1. da schan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
+[^697]: Integrà tras la cifra I 2 da la LF dals 15 da dec. 2017 (documentaziun publica dal stadi civil e register funsil), en vigur dapi il 1. da schan. 2023 (AS 2018 4017; 2021 917; BBl 2014 3551).
+[^698]: Integrà tras la cifra I 2 da la LF dals 15 da dec. 2017 (documentaziun publica dal stadi civil e register funsil), en vigur dapi il 1. da schan. 2019 (AS 2018 4017; BBl 2014 3551).
+[^699]: Versiun tenor la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, en vigur dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
+[^700]: SR 510.62
+[^701]: Versiun tenor la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^702]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^703]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^704]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^705]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^706]: Abolì tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^707]: Versiun tenor la cifra 4 da l’agiunta da la LF dals 16 da dec. 1994, en vigur dapi il 1. da schan. 1997 (AS 1995 1227; BBl 1991 III 1).
+[^708]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^709]: Versiun tenor la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^710]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^711]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
 [^712]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^713]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^714]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^715]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^716]: Integrà tras la cifra I da la LF dals 5 d’oct. 2001 (administraziun electronica dal register dal stadi civil), en vigur dapi il 1. da fan. 2004 (AS 2004 2911; BBl 2001 1639).
-[^717]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^718]: Oriundamain art. 6a. Avant art. 7.
-[^719]: Integrà tras la cifra I 1 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da schan. 2016 (AS 2015 1389; BBl 2014 605).
-[^720]: Integrà tras la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
-[^721]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
-[^722]: AS 2007 4791; BBl 2002 3148, 2004 3969
-[^723]: Integrà tras la cifra I 1 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 (AS 2019 2273; BBl 2017 7307).
-[^724]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^725]: AS 1999 1118; BBl 1996 I 1.
-[^726]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^727]: AS 1999 1118; BBl 1996 I 1
-[^728]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^729]: AS 1999 1118; BBl 1996 I 1.
-[^730]: Integrà tras la cifra I da la LF dals 19 da dec. 2003 (termin da separaziun en il dretg da divorzi), en vigur dapi il 1. da zer. 2004 (AS 2004 2161; BBl 2003 3927 5825).
-[^731]: AS 2004 2161
-[^732]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^733]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
-[^734]: SR 291
-[^735]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
-[^736]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984 (AS 1986 122 153 art. 1; BBl 1979 II 1191). Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^737]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^738]: Per l’applicaziun dal dretg transitoric guardar er las anteriuras disposiziuns dal sisavel titel a la fin dal CCS.
-[^739]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^740]: Guardar las disposiziuns a la fin dal text qua avant maun ch’èn stadas en vigur fin ils 31 da dec. 1987.
-[^741]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^742]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^743]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^744]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^745]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^746]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^747]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da schan. 2022, al. 1, 3 e 4 en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
-[^748]: SR 211.231
-[^749]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^750]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^713]: Versiun tenor la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^714]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^715]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars; AS 1993 1404; BBl 1988 III 953). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da dec. 2003 davart la signatura electronica, en vigur dapi il 1. da schan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^716]: Integrà tras la cifra I da la LF dals 4 d’oct. 1991 davart la revisiun parziala dal Cudesch civil svizzer (dretgs reals immobigliars) e dal Dretg d’obligaziuns (cumpra da bains immobigliars), en vigur dapi il 1. da schan. 1994 (AS 1993 1404; BBl 1988 III 953).
+[^717]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^718]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^719]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^720]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^721]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^722]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^723]: Integrà tras la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^724]: Versiun tenor la cifra I 1 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^725]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^726]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^727]: Integrà tras la cifra I da la LF dals 5 d’oct. 2001 (administraziun electronica dal register dal stadi civil), en vigur dapi il 1. da fan. 2004 (AS 2004 2911; BBl 2001 1639).
+[^728]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^729]: Oriundamain art. 6a. Avant art. 7.
+[^730]: Integrà tras la cifra I 1 da la LF dals 12 da dec. 2014 davart la realisaziun da las recumandaziuns dal «Groupe d’action financière», revedidas l’onn 2012, en vigur dapi il 1. da schan. 2016 (AS 2015 1389; BBl 2014 605).
+[^731]: Integrà tras la cifra 1 da l’agiunta 1 da la LF dals 19 da mars 2021, en vigur dapi il 1. da schan. 2023 (AS 2021 656, 2022 551; BBl 2019 5451).
+[^732]: Integrà tras la cifra 1 da l’agiunta da la LF dals 16 da dec. 2005 (dretg da ScRL sco er adattaziuns en il dretg d’aczias, en il dretg d’associaziun, en il dretg dal register da commerzi ed en il dretg da firmas), en vigur dapi il 1. da schan. 2008 (AS 2007 4791; BBl 2002 3148, 2004 3969).
+[^733]: AS 2007 4791; BBl 2002 3148, 2004 3969
+[^734]: Integrà tras la cifra I da la LF dals 14 da zer. 2024 (prestaziuns da fonds da provediment da patruns), en vigur dapi il 1. da schan. 2025 (AS 2024 676; BBl 2023 2077, 2481).
+[^735]: Integrà tras la cifra I 1 da la LF dals 14 da dec. 2018 davart la meglieraziun da la protecziun da victimas da violenza, en vigur dapi il 1. da fan. 2020 (AS 2019 2273; BBl 2017 7307).
+[^736]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^737]: AS 1999 1118; BBl 1996 I 1.
+[^738]: Integrà tras la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^739]: Versiun tenor la cifra I da la LF dals 14 da zer. 2024 (mesiras cunter maridaglias cun persunas minorennas), en vigur dapi il 1. da schan. 2025 (AS 2024 590; BBl 2023 2127).
+[^740]: Oriundamain: art. 7a. Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^741]: AS 1999 1118; BBl 1996 I 1
+[^742]: Integrà tras la cifra I 4 da la LF dals 26 da zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^743]: AS 1999 1118; BBl 1996 I 1.
+[^744]: Integrà tras la cifra I da la LF dals 19 da dec. 2003 (termin da separaziun en il dretg da divorzi), en vigur dapi il 1. da zer. 2004 (AS 2004 2161; BBl 2003 3927 5825).
+[^745]: AS 2004 2161
+[^746]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^747]: Integrà tras la cifra I da la LF dals 19 da zer. 2015 (cumpensaziun dal provediment professiunal en cas da divorzi), en vigur dapi il 1. da schan. 2017 (AS 2016 2313; BBl 2013 4887).
+[^748]: SR 291
+[^749]: Versiun tenor la cifra I 4 da la LF dals 26 zer. 1998, en vigur dapi il 1. da schan. 2000 (AS 1999 1118; BBl 1996 I 1).
+[^750]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984 (AS 1986 122 153 art. 1; BBl 1979 II 1191). Versiun tenor la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
 [^751]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^752]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^753]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^754]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^755]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^752]: Per l’applicaziun dal dretg transitoric guardar er las anteriuras disposiziuns dal sisavel titel a la fin dal CCS.
+[^753]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^754]: Guardar las disposiziuns a la fin dal text qua avant maun ch’èn stadas en vigur fin ils 31 da dec. 1987.
+[^755]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
 [^756]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
-[^757]: Versiun tenor la cifra I 2 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^758]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^759]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^760]: Integrà tras la cifra I 3 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
-[^761]: Art. 465 CCS en la versiun dal 1. da schan. 1912: 1 L’uffant adoptà e ses descendents han il medem dretg d’ierta vers l’adoptader sco ils descendents legitims. 2 L’adoptader e ses parents consanguins n’han nagin dretg d’ierta vers l’uffant adoptà.
-[^762]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994, en vigur dapi il 1. da schan. 1996 (AS 1995 1126; BBl 1993 I 1169).
-[^763]: Integrà tras la cifra I 3 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^764]: Integrà tras la cifra I 3 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^765]: Integrà tras la cifra 2 da l’agiunta da la LF dals 22 da zer. 2001 tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas (AS 2002 3988; BBl 1999 5795). Abolì tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), cun effect dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
-[^766]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^767]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^768]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
-[^769]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994, en vigur dapi il 1. da schan. 1996 (AS 1995 1126; BBl 1993 I 1169).
-[^770]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (AS 1995 1126; BBl 1993 I 1169). Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^771]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
-[^772]: Integrà tras la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
-[^773]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^774]: AS 2011 725
-[^775]: AS 1980 31
-[^776]: Integrà tras la cifra II da la LF dals 6 d’oct. 1978 (AS 1980 31; BBl 1977 III 1). Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^777]: AS 2011 725
-[^778]: Versiun tenor la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^779]: Integrà tras la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^780]: Integrà tras la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^781]: Integrà tras la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^782]: AS 2011 4637
-[^783]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^784]: Versiun tenor la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^785]: Abolì tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^786]: Abolì tras la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, cun effect dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^787]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^788]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^789]: AS 2011 4637
-[^790]: Versiun tenor la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, en vigur dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
-[^791]: Abolì tras la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, cun effect dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
-[^792]: Abolì tras la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, cun effect dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
-[^793]: Abolì tras la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, cun effect dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
-[^794]: Abolì tras la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, cun effect dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
-[^795]: AS 2011 4637
-[^796]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^797]: Versiun tenor la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
-[^798]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
-[^799]: Oz: autoritads per la protecziun da creschids (guardar art. 440).
-[^800]: Versiun tenor la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^801]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^802]: Integrà tras la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun (AS 1991 362; BBl 1988 II 1333). Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
-[^803]: SR 272
-[^804]: Versiun tenor la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^805]: Versiun tenor la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^806]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
-[^807]: SR 943.03
-[^808]: Versiun tenor la cifra II 3 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 (AS 2016 4651; BBl 2014 1001).
-[^809]: Guardar ussa l’art. 59 da la LF dals 22 da dec. 1916 davart l’utilisaziun da las forzas idraulicas (AS 33 189; BBl 1912 II 669, 1916 III 411).
-[^810]: Abolì tras l’art. 53 al. 1 lit. b da la LF dals 8 da nov. 1934 davart las bancas e las cassas da spargn, cun effect dapi il 1. da mars 1935 (AS 51 117; BBl 1934 I 171).
-[^811]: Nova numeraziun dals ultims quatter artitgels en consequenza da l’aboliziun dals anteriurs art. 58 e 59, tenor la cifra I da las Disp. trans. dal DO, en vigur dapi il 1. da schan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^812]: SR 281.1
-[^813]: Text guardar en la LF numnada. Per la versiun dals art. 132bis, 141 al. 3 e 258 al. 4 guardar AS 24 233 titel final art. 60.
-[^814]: Nova numeraziun dals ultims quatter artitgels en consequenza da l’aboliziun dals anteriurs art. 58 e 59, tenor la cifra I da las Disp. trans. dal DO, en vigur dapi il 1. da schan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^815]: [BS 2 737; AS 1972 2819, 1977 237 II 1, 1986 122 II 1; AS 1988 1776 agiunta cifra I lit. a]. Guardar ussa la LDIP dals 18 da dec. 1987 (SR 291).
-[^816]: Abolì tras la cifra I 2 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1988 (AS 1986 122; BBl 1979 II 1191).
-[^817]: Versiun tenor la cifra I da la disp. trans. dal DO, en vigur dapi il 1. da schan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^818]: [AS 1 506]
-[^819]: [AS 5 556]
-[^820]: [AS 5 635, 11 490; BS 2 784 art. 103 al. 1]
-[^821]: Nova numeraziun dals ultims quatter artitgels en consequenza da l’aboliziun dals anteriurs art. 58 e 59, tenor la cifra I da las Disp. trans. dal DO, en vigur dapi il 1. da schan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
-[^822]: BS 2 3. Questas disposiziuns èn anc applitgablas sco dretg transitoric, uschenavant ch’ils art. 9a ss. dal titel final (revisiun dal dretg matrimonial dals 5 d’oct. 1984) prevesan quai.
-[^823]: SR 281.1
-[^824]: SR 281.1
-[^825]: SR 281.1
+[^757]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^758]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^759]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^760]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^761]: Integrà tras la cifra I da la LF dals 18 da dec. 2020 (lètg per tuts), en vigur dapi il 1. da schan. 2022, al. 1, 3 e 4 en vigur dapi il 1. da fan. 2022 (AS 2021 747; BBl 2019 8595; 2020 1273).
+[^762]: SR 211.231
+[^763]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^764]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^765]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^766]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^767]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^768]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^769]: Versiun tenor la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^770]: Integrà tras la cifra I 2 da la LF dals 5 d’oct. 1984, en vigur dapi il 1. da schan. 1988 (AS 1986 122 153 art. 1; BBl 1979 II 1191).
+[^771]: Versiun tenor la cifra I 2 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^772]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^773]: Integrà tras la cifra I da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^774]: Integrà tras la cifra I 3 da la LF dals 30 da zer. 1972, en vigur dapi il 1. d’avr. 1973 (AS 1972 2819; BBl 1971 I 1200).
+[^775]: Art. 465 CCS en la versiun dal 1. da schan. 1912: 1 L’uffant adoptà e ses descendents han il medem dretg d’ierta vers l’adoptader sco ils descendents legitims. 2 L’adoptader e ses parents consanguins n’han nagin dretg d’ierta vers l’uffant adoptà.
+[^776]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994, en vigur dapi il 1. da schan. 1996 (AS 1995 1126; BBl 1993 I 1169).
+[^777]: Integrà tras la cifra I 3 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^778]: Integrà tras la cifra I 3 da la LF dals 30 da zer. 1972 (AS 1972 2819; BBl 1971 I 1200). Versiun tenor la cifra I da la LF dals 17 da zer. 2016 (adopziun), en vigur dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^779]: Integrà tras la cifra 2 da l’agiunta da la LF dals 22 da zer. 2001 tar la Convenziun da Den Haag davart las adopziuns e davart las mesiras per proteger l’uffant en adopziuns internaziunalas (AS 2002 3988; BBl 1999 5795). Abolì tras la cifra I da la LF dals 17 da zer. 2016 (adopziun), cun effect dapi il 1. da schan. 2018 (AS 2017 3699; BBl 2015 877).
+[^780]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^781]: Versiun tenor la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^782]: Integrà tras la cifra I 1 da la LF dals 25 da zer. 1976, en vigur dapi il 1. da schan. 1978 (AS 1977 237; BBl 1974 II 1).
+[^783]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994, en vigur dapi il 1. da schan. 1996 (AS 1995 1126; BBl 1993 I 1169).
+[^784]: Integrà tras la cifra I da la LF dals 7 d’oct. 1994 (AS 1995 1126; BBl 1993 I 1169). Versiun tenor la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^785]: Integrà tras la cifra I da la LF dals 20 da mars 2015 (mantegniment dals uffants), en vigur dapi il 1. da schan. 2017 (AS 2015 4299; BBl 2014 529).
+[^786]: Integrà tras la cifra I da la LF dals 30 da sett. 2011 (num e dretg da burgais), en vigur dapi il 1. da schan. 2013 (AS 2012 2569; BBl 2009 7573 7581).
+[^787]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^788]: AS 2011 725
+[^789]: AS 1980 31
+[^790]: Integrà tras la cifra II da la LF dals 6 d’oct. 1978 (AS 1980 31; BBl 1977 III 1). Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^791]: AS 2011 725
+[^792]: Versiun tenor la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^793]: Integrà tras la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^794]: Integrà tras la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^795]: Integrà tras la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^796]: AS 2011 4637
+[^797]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^798]: Versiun tenor la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^799]: Abolì tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), cun effect dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^800]: Abolì tras la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, cun effect dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^801]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^802]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^803]: AS 2011 4637
+[^804]: Versiun tenor la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, en vigur dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
+[^805]: Abolì tras la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, cun effect dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
+[^806]: Abolì tras la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, cun effect dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
+[^807]: Abolì tras la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, cun effect dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
+[^808]: Abolì tras la cifra II da l’agiunta da la LF dals 5 d’oct. 2007 davart la geoinfurmaziun, cun effect dapi il 1. da fan. 2008 (AS 2008 2793; BBl 2006 7817).
+[^809]: AS 2011 4637
+[^810]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^811]: Versiun tenor la cifra IV da la LF dals 19 da dec. 1963, en vigur dapi il 1. da schan. 1965 (AS 1964 993; BBl 1962 II 1461).
+[^812]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^813]: Oz: autoritads per la protecziun da creschids (guardar art. 440).
+[^814]: Versiun tenor la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun, en vigur dapi il 1. da favr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^815]: Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^816]: Integrà tras la cifra II 21 da la LF dals 15 da dec. 1989 davart l’approvaziun da decrets chantunals tras la Confederaziun (AS 1991 362; BBl 1988 II 1333). Versiun tenor la cifra I 2 da la LF dals 19 da dec. 2008 (protecziun da creschids, dretg da persunas e dretg dals uffants), en vigur dapi il 1. da schan. 2013 (AS 2011 725; BBl 2006 7001).
+[^817]: SR 272
+[^818]: Versiun tenor la cifra II 3 da l’agiunta 1 da la Procedura civila dals 19 da dec. 2008, en vigur dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^819]: Versiun tenor la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^820]: Integrà tras la cifra I 2 da la LF dals 11 da dec. 2009 (brev ipotecara registrada ed ulteriuras midadas en il dretg real), en vigur dapi il 1. da schan. 2012 (AS 2011 4637; BBl 2007 5283).
+[^821]: SR 943.03
+[^822]: Versiun tenor la cifra II 3 da l’agiunta da la LF dals 18 da mars 2016 davart la signatura electronica, en vigur dapi il 1. da schan. 2017 (AS 2016 4651; BBl 2014 1001).
+[^823]: Guardar ussa l’art. 59 da la LF dals 22 da dec. 1916 davart l’utilisaziun da las forzas idraulicas (AS 33 189; BBl 1912 II 669, 1916 III 411).
+[^824]: Abolì tras l’art. 53 al. 1 lit. b da la LF dals 8 da nov. 1934 davart las bancas e las cassas da spargn, cun effect dapi il 1. da mars 1935 (AS 51 117; BBl 1934 I 171).
+[^825]: Nova numeraziun dals ultims quatter artitgels en consequenza da l’aboliziun dals anteriurs art. 58 e 59, tenor la cifra I da las Disp. trans. dal DO, en vigur dapi il 1. da schan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^826]: SR 281.1
+[^827]: Text guardar en la LF numnada. Per la versiun dals art. 132bis, 141 al. 3 e 258 al. 4 guardar AS 24 233 titel final art. 60.
+[^828]: Nova numeraziun dals ultims quatter artitgels en consequenza da l’aboliziun dals anteriurs art. 58 e 59, tenor la cifra I da las Disp. trans. dal DO, en vigur dapi il 1. da schan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^829]: [BS 2 737; AS 1972 2819, 1977 237 II 1, 1986 122 II 1; AS 1988 1776 agiunta cifra I lit. a]. Guardar ussa la LDIP dals 18 da dec. 1987 (SR 291).
+[^830]: Abolì tras la cifra I 2 da la LF dals 5 d’oct. 1984, cun effect dapi il 1. da schan. 1988 (AS 1986 122; BBl 1979 II 1191).
+[^831]: Versiun tenor la cifra I da la disp. trans. dal DO, en vigur dapi il 1. da schan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^832]: [AS 1 506]
+[^833]: [AS 5 556]
+[^834]: [AS 5 635, 11 490; BS 2 784 art. 103 al. 1]
+[^835]: Nova numeraziun dals ultims quatter artitgels en consequenza da l’aboliziun dals anteriurs art. 58 e 59, tenor la cifra I da las Disp. trans. dal DO, en vigur dapi il 1. da schan. 1912 (AS 27 317; BBl 1905 II 1, 1909 III 725, 1911 I 845).
+[^836]: BS 2 3. Questas disposiziuns èn anc applitgablas sco dretg transitoric, uschenavant ch’ils art. 9a ss. dal titel final (revisiun dal dretg matrimonial dals 5 d’oct. 1984) prevesan quai.
+[^837]: SR 281.1
+[^838]: SR 281.1
+[^839]: SR 281.1
