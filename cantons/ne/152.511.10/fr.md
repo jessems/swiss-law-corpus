@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/238490/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 concernant les traitements de la fonction publique (RTFP)
 
 Etat au
-1er mars 2024
+1er janvier 2025
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -863,8 +863,7 @@ dans les échelons sont celles en vigueur pour le personnel enseignant des
 d’enseignement
 public
 cantonaux,
-communaux
-et
+communaux et
 intercommunaux.
 Changement de
 Art. 2726) 1Lorsqu’un membre du personnel enseignant change de fonction
@@ -1375,7 +1374,8 @@ de 5’718.05 à 5’818 francs
 
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
-42) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+42) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017 et A du
+18 décembre 2024 (FO 2024 N° 51) avec effet au 1 er janvier 2025
 41)
 
 15
@@ -1408,10 +1408,8 @@ Les fonctionnaires dont le traitement actuel excède le maximum de leur classe
 dans la nouvelle échelle de traitement bénéficieront, dès le 1er janvier 2018,
 d'une progression selon le principe d'un échelon forfaitaire de 0.5% durant 4
 ans, à concurrence du maximum de leur classe dans l’ancienne grille.
-S’agissant de la nouvelle grille pour les membres du personnel enseignant,
-certains échelons entreront en vigueur ultérieurement. Il s’agit des échelons 22,
-23, 24 et 25 de la classe B, 23, 24 et 25 des classes C et D, 24 et 25 des classes
-E et F et de l’échelon 25 des classes G, H et I.
+Pour les classes de traitement B à I, l’échelon 25 n’est pas ouvert en l’état.
+
 6
 
 Titulaires d’un
@@ -1450,34 +1448,25 @@ Art. 4245) Sont abrogés:
 a) le règlement d'application pour le personnel des établissements
 d'enseignement public, de la loi concernant le statut général du personnel
 relevant du budget de l'Etat, du 14 juillet 198246);
+b) l’arrêté fixant la classification de fonction des maîtres d’éducation physique
+et sportive (EPS) en possession d’un titre universitaire ou HES, du 23 juin
+200447).
 
 43)
 
 Introduit par A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
-Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
+Introduit par A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
 45) Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 46) RLN VIII 373
+47) FO 2004 N° 49
 44)
 
 16
 
 152.511.10
-b) l’arrêté fixant la classification de fonction des maîtres d’éducation physique
-et sportive (EPS) en possession d’un titre universitaire ou HES, du 23 juin
-200447).
-
-47)
-
-FO 2004 N° 49
-
-17
-
-152.511.10
 Annexe
 (ad art. 24)
 Classes de traitement et indices horaires du personnel enseignant
-
-18
 
 Scolarité obligatoire
 
@@ -1491,6 +1480,8 @@ Tableau 6
 Formation professionnelle
 
 Tableau 7
+
+17
 
 152.511.10
 
@@ -1731,7 +1722,7 @@ Classe D
 enseignent dans une discipline dans laquelle ils ou elles ont les titres légaux sont classifié-e-s en classe D (29) sous réserve des enseignant-e-s de discipline générale engagé-e-s en 7e ou en 8e année
 avant la rentrée d’août 2015 qui sont classifié-e-s selon les modalités définies par le DFFD
 
-19
+18
 
 Année de scolarité
 
@@ -1975,6 +1966,8 @@ en 11e, les enseignant-e-s généralistes passent en G (28), dans la/les discipl
 enseigner les disciplines de niveau 2 dans le degré secondaire 1 ou dans toutes les disciplines s’ils ou elles ont obtenu l’ensemble des unités de formation exigées / ***ou brevet ou diplôme en enseignement
 spécialisé.
 
+19
+
 Années de scolarité
 
 152.511.10
@@ -2158,6 +2151,11 @@ spéciales des
 centres
 scolaires
 
+*ou brevet ou diplôme en enseignement spécialisé / **en lien avec la/les discipline/s enseignée/s.
+48)
+
+Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
+
 Formation
 compl.
 reconnue
@@ -2186,13 +2184,6 @@ Classe D
 
 Classe E
 (29)
-
-*ou brevet ou diplôme en enseignement spécialisé / **en lien avec la/les discipline/s enseignée/s.
-48)
-
-Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
-
-21
 
 152.511.10
 
@@ -2425,6 +2416,8 @@ Classe H
 49)
 
 Teneur selon A du 11 août 2017 (FO 2017 N° 33) avec effet à la rentrée scolaire 2017-2018
+
+21
 
 152.511.10
 
@@ -2726,8 +2719,6 @@ de suite.
 
 Teneur selon A du 22 juin 2022 (RSN 152.513.42; FO 2022 N° 25) avec effet au 1 er juillet 2022
 
-23
-
 152.511.10
 
 Conservatoire de musique neuchâtelois51)
@@ -2780,7 +2771,7 @@ fonctionnaires (RDF), du 9 mars 2005.
 
 51)
 
-Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1 er juin 2019 et modifié par A du 20 septembre 2023
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019 et modifié par A du 20 septembre 2023
 (FO 2023 N° 38) avec effet au 22 septembre 2023
 
-24
+23
