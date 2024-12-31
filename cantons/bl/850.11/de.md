@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/3788/show_as_json"
+version: "2025-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/4111/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung
 
 (SHV)
 
-Vom 25.09.2001 (Stand 01.01.2024)
+Vom 25.09.2001 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -69,12 +69,12 @@ beschliesst:
 
 <sup>1</sup> Das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf beträgt monatlich bei einem Haushalt mit: \*
 
-- a. \* 1 Person CHF 1'031.–;
-- b. \* 2 Personen CHF 1'577.–;
-- c. \* 3 Personen CHF 1'918.–;
-- d. \* 4 Personen CHF 2'206.–;
-- e. \* 5 Personen CHF 2'495.–;
-- f. \* pro weitere Person plus CHF 209.–.
+- a. \* 1 Person CHF 1'061.–;
+- b. \* 2 Personen CHF 1'624.–;
+- c. \* 3 Personen CHF 1'974.–;
+- d. \* 4 Personen CHF 2'271.–;
+- e. \* 5 Personen CHF 2'568.–;
+- f. \* pro weitere Person plus CHF 216.–.
 - g. \* …
 - h. \* …
 
@@ -84,11 +84,11 @@ beschliesst:
 
 <sup>2<sup>ter</sup></sup> Wohnen unterstützte volljährige Kinder im Haushalt der nicht unterstützten Eltern oder umgekehrt, wird die Unterstützung für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Abs. 1 reduziert (Kopfquote) und um 20 % gekürzt. \*
 
-<sup>3</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahren alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen für den Grundbedarf in der Regel monatlich CHF 789.–. \*
+<sup>3</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahren alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen für den Grundbedarf in der Regel monatlich CHF 812.–. \*
 
 ###### § 10 Mass des Grundbedarfs ohne Haushalt (§ 6 Abs. 2 SHG)
 
-<sup>1</sup> Bei Personen in einem Heim, in einer Klinik oder in einer ähnlichen Einrichtung richtet sich das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf nach den aktuellen Bedürfnissen der unterstützten Person und beträgt monatlich höchstens CHF 372.–. \*
+<sup>1</sup> Bei Personen in einem Heim, in einer Klinik oder in einer ähnlichen Einrichtung richtet sich das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf nach den aktuellen Bedürfnissen der unterstützten Person und beträgt monatlich höchstens CHF 383.–. \*
 
 <sup>2</sup> Bei bedürftigen Personen, die keinen Unterstützungswohnsitz und keinen Aufenthaltsort haben, sowie bei Personen, die sich gemäss § 21 SHG in einer stationären Therapie befinden, richtet sich das Mass der Unterstützung an die Aufwendungen für den Grundbedarf nach deren aktuellen Bedürfnissen. \*
 
@@ -132,9 +132,9 @@ beschliesst:
 
 ###### § 14 Verfahren bei Zahnarztkosten
 
-<sup>1</sup> Für Unterstützungen an die Aufwendungen für Zahnbehandlungen und Zahnsanierungen gemäss § 13 Bst. c und d und § 14 kAV ist der Sozialhilfebehörde vor der Durchführung der Behandlung ein Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig vorzunehmender, schmerzstillender Zahnbehandlungen. \*
+<sup>1</sup> Für Unterstützungen an die Aufwendungen für Zahnbehandlungen und Zahnsanierungen gemäss § 13 Abs. 1 Bst. c und d und § 14 kAV ist der Sozialhilfebehörde vor der Durchführung der Behandlung ein Kostenvoranschlag einzureichen. Ausgenommen sind die Fälle notfallmässig vorzunehmender, schmerzstillender Zahnbehandlungen sowie jährliche Zahnkontrollen und Dentalhygienebehandlungen. \*
 
-<sup>2</sup> Die Sozialhilfebehörde entscheidet über die Gesuche bis CHF 300.– direkt. Höhere Kostenvoranschläge reicht die Sozialhilfebehörde der zuständigen zahnärztlichen Person zur Plausibilitätsprüfung ein. Die zahnärztliche Person erstattet der Sozialhilfebehörde Bericht nach Massgabe des Vertrags gemäss Abs. 3. \*
+<sup>2</sup> Die Sozialhilfebehörde entscheidet über die Gesuche bis CHF 500.– direkt. Kostenvoranschläge zwischen CHF 500.– und CHF 1'000.– kann die Sozialhilfebehörde der zuständigen zahnärztlichen Person zur Plausibilitätsprüfung einreichen. Kostenvoranschläge über CHF 1'000.– sind der zuständigen zahnärztlichen Person zur Plausibilitätsprüfung einzureichen. Die zahnärztliche Person erstattet der Sozialhilfebehörde Bericht nach Massgabe des Vertrags gemäss Abs. 3. \*
 
 <sup>3</sup> Die Finanz- und Kirchendirektion und die Volkswirtschafts- und Gesundheitsdirektion bestimmen gemeinsam die für die Sozialhilfebehörden zuständigen zahnärztlichen Personen aus dem Kreis der im Kanton praktizierenden Zahnärztinnen und Zahnärzte. Sie schliessen mit diesen einen Vertrag mit mindestens folgendem Inhalt ab: \*
 
@@ -265,7 +265,7 @@ beschliesst:
 
 <sup>4</sup> Verletzen unterstützte Personen schuldhaft ihre Pflichten gemäss § 17a Bst. c, f, h und i, wird die Unterstützung nach vorgängiger Androhung direkt auf Nothilfe herabgesetzt. \*
 
-<sup>5</sup> Neben den Kosten für eine angemessene Unterbringung und den Kosten gemäss § 13 umfasst die Nothilfe gemäss den Abs. 3 und 4 pro Person und Tag CHF 10.30 für die Aufwendungen an den Lebensunterhalt. \*
+<sup>5</sup> Neben den Kosten für eine angemessene Unterbringung und den Kosten gemäss § 13 umfasst die Nothilfe gemäss den Abs. 3 und 4 pro Person und Tag CHF 10.60 für die Aufwendungen an den Lebensunterhalt. \*
 
 <sup>6</sup> Auf besondere Bedürfnisse ist Rücksicht zu nehmen. \*
 
@@ -273,7 +273,7 @@ beschliesst:
 
 <sup>1</sup> Die Nothilfe gemäss § 4c SHG umfasst in 1. Linie die Kosten der Heimreise.
 
-<sup>2</sup> In 2. Linie umfasst die Nothilfe eine angemessene Unterbringung, medizinische Notversorgung und CHF 8.30 pro Person und Tag. Diese decken pauschal alle Aufwendungen für den Lebensunterhalt ab und sind nach Möglichkeit in Form von Sachleistungen abzugeben. \*
+<sup>2</sup> In 2. Linie umfasst die Nothilfe eine angemessene Unterbringung, medizinische Notversorgung und CHF 8.55 pro Person und Tag. Diese decken pauschal alle Aufwendungen für den Lebensunterhalt ab und sind nach Möglichkeit in Form von Sachleistungen abzugeben. \*
 
 <sup>3</sup> Auf besondere Bedürfnisse ist Rücksicht zu nehmen.
 
@@ -289,40 +289,86 @@ beschliesst:
 
 <sup>3</sup> Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inklusiv aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen gelten die Verfügungen und die Rechnungsbelege der Leistungserbringenden. Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. \*
 
-<sup>4</sup> Bei nicht fristgemässer Einreichung verwirkt der Anspruch. \*
+<sup>4</sup> … \*
 
-###### § 21 Kantonale Entschädigungen an die Gemeinden für Flüchtlinge (§ 32 Abs. 3 SHG) \*
+###### § 21 \* Kantonale Entschädigungen an die Gemeinden für Personen aus dem Asyl- und Flüchtlingsbereich (§ 32 Abs. 3 SHG)
 
-<sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten für die anerkannten Flüchtlinge und die Schutzbedürftigen mit Aufenthaltsbewilligung mit pauschal CHF 42.– pro Person und Tag. \*
+<sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten für die anerkannten Flüchtlinge und die Schutzbedürftigen mit Aufenthaltsbewilligung pauschal basierend auf der vom Bund ausgerichteten Globalpauschale 2 (GP2).
 
-- a. \* …
-- b. \* …
-- c. \* …
-- d. \* …
-- e. \* …
+<sup>2</sup> Der Kanton entschädigt die Gemeinden für die Kosten für Asylsuchende mit Ausweis N, vorläufig Aufgenommene mit Ausweis F und Schutzbedürftige ohne Aufenthaltsbewilligung mit Ausweis S pauschal basierend auf der vom Bund ausgerichteten Globalpauschale 1a und 1b (GP1).
 
-<sup>1<sup>bis</sup></sup> Die Gemeinden finanzieren mit dieser Pauschale: \*
+<sup>3</sup> Die Weitergabe der Globalpauschalen erfolgt nach Abzug :
 
-- a. den Grundbedarf,
-- b. angemessene Wohnungskosten,
-- c. obligatorische Versicherungen,
-- d. medizinische Behandlungen und Pflege,
-- e. Tagesbetreuung und familienstützende Massnahmen,
-- f. weitere notwendige Aufwendungen.
+- a. des Anteils für unbegleitete minderjährige Asylsuchende (UMA);
+- b. der Kosten, die dem Kanton für Personen im Asylsystem in Rechnung gestellt werden, die noch nicht dem Kanton zugewiesen sind;
+- c. aussergewöhnlicher Kosten, die der Kanton übergeordnet für das Asylwesen trägt;
+- d. der Kosten, die dem Kanton im Zusammenhang mit Plausibilitätsprüfungen von Kostenvoranschlägen bei Zahnbehandlungen entstehen.
 
-<sup>1<sup>ter</sup></sup> Die Gemeinden können mit dieser Pauschale weitere zweckdienliche Aufwendungen finanzieren. Dazu zählen insbesondere: \*
+<sup>4</sup> Die Weitergabe der Globalpauschalen nach den Abzügen gemäss Abs. 3 erfolgt wie folgt:
 
-- a. Betreuungsleistungen, Begleitungen, niederschwellige Angebote zur Alltagsbewältigung;
-- b. interne Verrechnungen aus anderen Verwaltungsbereichen, die für den Asyl- und Flüchtlingsbereich Leistungen erbracht haben;
-- c. Unterstützungen von Projekten im Asyl- und Flüchtlingsbereich.
+- a. 88 % fix pro zugewiesene Person;
+- b. 3,5 % aufgeteilt auf Personen über der Durchschnittsquote;
+- c. 1 %, jedoch maximal CHF 60.– pro Platz und Monat, aufgeteilt auf dem Bund oder Kanton zur Verfügung gestellte Erstaufnahmeplätze (EAP);
+- d. 4 % aufgeteilt auf besondere Fälle.
 
-<sup>1<sup>quater</sup></sup> Allfällige Überschüsse sind durch die Gemeinde einem Fonds zuzuweisen. Unterdeckungen werden maximal im Umfang der im Fonds erhaltenen Mittel diesem entnommen. \*
+<sup>5</sup> Die Berechnungen gemäss Abs. 4 erfolgen gestützt auf nachfolgende Formeln:
 
-<sup>1<sup>quinquies</sup></sup> Über die Verwendung des Fonds befindet der Gemeinderat auf Antrag der Sozialhilfebehörde. \*
+- a. 88 % Fixanteil = GP2 x 88 % / Personenbestand Status B und VA FL.
+- b. 88 % Fixanteil = GP1 x 88 % / Personenbestand Status N, VA und S.
+- c. 3,5 % variabler Anteil pro Person über der Durchschnittquote = (GP1 x 3,5 % + GP2 x 3,5 %) / Summe aller Personen über der Durchschnittsquote.
+- d. 1 % Anteil pro EAP = (GP1 x 1 % + GP2 x 1 %) / Anzahl EAP im Kanton.
+- e. 4 % Risikoanteil = GP1 x 4 % + GP2 x 4 %.
 
-<sup>1<sup>sexies</sup></sup> Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen entstanden sind durch die Integrationsmassnahmen. \*
+<sup>6</sup> In der Formel bedeuten:
 
-<sup>1<sup>septies</sup></sup> Die Höhe der Entschädigung gemäss Abs. 1<sup>sexies</sup> beträgt pro Monat für: \*
+- a. GP2: Globalpauschale 2 vom Bund;
+- b. Status B: Personen mit einem positiven Asylentscheid;
+- c. VA FL: Personen mit einer vorläufigen Aufnahme als Flüchtling;
+- d. GP1: Globalpauschale 1 vom Bund, die sowohl die Globalpauschale 1a wie auch 1b beinhaltet;
+- e. Status N: Asylsuchende;
+- f. Status VA: Personen mit einer vorläufigen Aufnahme;
+- g. Status S: Schutzbedürftige ohne Aufenthaltsbewilligung;
+- h. Durchschnittsquote: Für die Berechnung der Durchschnittquote werden alle Personen gemäss § 2 Abs. 1 kAV berücksichtigt.
+- i. Personenbestand: Massgebend sind alle am letzten Tag des Monats anwesenden Personen.
+- j. EAP: dem Bund oder Kanton für die Unterbringung zur Verfügung gestellte Erstaufnahmeplätze.
+
+<sup>7</sup> Als besondere Fälle gemäss Abs. 4 Bst. d gelten:
+
+- a. Personen, die nach den Kriterien vom Bund als «Medizinalfall» gemäss Art. 99a Abs. 3 Bst. f AsylG eingestuft werden;
+- b. Personen, die in einem Heim untergebracht werden müssen;
+- c. ehemalige unbegleitete minderjährige Asylsuchende mit besonderem Betreuungsbedarf bis zum Abschluss der Erstausbildung jedoch höchstens bis zum vollendeten 25. Lebensjahr;
+- d. unbegleitete minderjährige Asylsuchende, die vollumfänglich durch die Gemeinde betreut werden und sich nicht in durch den Kanton mitfinanzierten Strukturen befinden.
+
+<sup>8</sup> Die Ausrichtung der Pauschale erfolgt quartalsweise.
+
+<sup>9</sup> Korrekturen der Auszahlungen gemäss Abs. 8 erfolgen mit der ersten Auszahlung im Folgejahr.
+
+<sup>10</sup> Die Ausrichtung der Gelder für besondere Fälle gemäss Abs. 7 erfolgt 1-mal im Jahr anteilsmässig auf alle Fälle verteilt.
+
+<sup>11</sup> 3,5 % der Bundespauschalen verbleiben beim Kanton als Beitrag an die Kosten, die dem Kanton aufgrund der Führung der Erstaufnahmeheime entstehen.
+
+<sup>12</sup> Die Dauer der Entschädigung richtet sich nach der Dauer der erhaltenen Bundesgelder.
+
+<sup>13</sup> Die festgelegte Aufteilung der Globalpauschalen gemäss Abs. 4 und 11 wird in regelmässigen Abständen überprüft und an veränderte Entwicklungen angepasst.
+
+###### § 21a \* Kantonale Entschädigung an die Gemeinden für Personen aus dem Asyl- und Flüchtlingsbereich in einem kantonalen Erstaufnahmeheim
+
+<sup>1</sup> Die Vergütung der Pauschale gemäss § 21, § 17a Abs. 1 kAV und § 18 Abs. 1 Bst. b kAV erfolgt ab erfolgtem Austritt aus dem Erstaufnahmeheim in die Gemeinde.
+
+<sup>2</sup> Der Kanton entschädigt die Gemeinden ab Zuweisungsdatum rückwirkend per Eintritt in ein Erstaufnahmeheim für die Kosten der obligatorischen Kranken- und Unfallversicherung der bedürftigen Personen:
+
+- a. für die Prämien pauschal in der Höhe von 90 % der regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und Kinder pro Person und Tag gemäss dem Eidgenössischen Departement des Innern;
+- b. für die Franchisen und Selbstbehalte pauschal nach Massgabe von Art. 103 Abs. 1 bzw. 2 der Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^7] für die Altersgruppe pro Person und Tag.
+
+Die Entschädigung wird gewährt, solange sich die Person im Erstaufnahmeheim aufhält.
+
+<sup>3</sup> Ausnahmsweise kann die Ausrichtung der Pauschale oder von Teilen davon in Abweichung von Abs. 1 trotz Verbleib in einem Erstaufnahmeheim bereits ab Zuweisung auf die Gemeinde erfolgen.
+
+###### § 21b \* Kantonale Entschädigung für Integrationsmassnahmen für Personen aus dem Asyl- und Flüchtlingsbereich
+
+<sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten, die diesen entstanden sind durch die Integrationsmassnahmen.
+
+<sup>2</sup> Die Höhe der Entschädigung gemäss Abs. 1 beträgt pro Monat für:
 
 - a. Förderungsprogramme
 - b. Sprachförderungskurse
@@ -331,17 +377,16 @@ beschliesst:
 - e. Massnahmen der sozialen Integration
 - f. Massnahmen der frühen Sprachförderung
 
-<sup>2</sup> Die Dauer der Entschädigungen richtet sich nach der Dauer der erhaltenen Bundesgelder. \*
+<sup>3</sup> Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise.
 
-<sup>2<sup>bis</sup></sup> Der Kanton entrichtet den Gemeinden die Kosten quartalsweise. \*
+<sup>4</sup> Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inklusive aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen gelten die Verfügungen und die Rechnungsbelege der Leistungserbringenden. Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt.
 
-<sup>2<sup>ter</sup></sup> Die Abrechnung für die Aufwendungen gemäss Abs. 1<sup>sexies</sup> ist spätestens 3 Monate nach Quartalsende dem Kanton inklusive aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen gelten die Verfügungen und die Rechnungsbelege der Leistungserbringenden. Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. \*
+<sup>5</sup> Die Entschädigung für die Integration erfolgt unter Vorbehalt einer möglichen Rückerstattungspflicht gegenüber dem Bund.
 
-<sup>2<sup>quater</sup></sup> Bei nicht fristgemässer Einreichung der Abrechnung gemäss Abs. 2<sup>ter</sup> verwirkt der Anspruch. \*
+<sup>6</sup> Der Kanton richtet die Entschädigung gemäss Abs. 2 wie folgt aus:
 
-<sup>2<sup>quinquies</sup></sup> Die Entschädigung für die Eingliederung erfolgt unter Vorbehalt einer möglichen Rückerstattungspflicht gegenüber dem Bund. \*
-
-<sup>3</sup> Reicht die Pauschale gemäss Abs. 1 über die Dauer von jeweils 3 Jahren nachweislich nicht aus, um die Aufwendungen gemäss Abs. 1<sup>bis</sup> zu finanzieren, wird diese Unterdeckung durch den Kanton entschädigt, sofern die Unterdeckung nicht mit Mitteln aus dem Fonds finanziert werden kann. \*
+- a. für Personen mit einem positiven Asylentscheid längstens während 5 Jahren seit dem Datum des Asylgesuchs und danach gemäss § 25b Abs. 2;
+- b. für vorläufig aufgenommene Flüchtlinge längstens während 7 Jahren seit Einreise in die Schweiz und danach gemäss § 25b Abs. 2.
 
 ###### § 22 \* …
 
@@ -349,71 +394,24 @@ beschliesst:
 
 <sup>1</sup> Unterstützt eine Gemeinde eine Person, die in einer anderen basellandschaftlichen Gemeinde ihren Unterstützungswohnsitz hat, wird diese kostenpflichtig und entschädigt die entstandenen Kosten. \*
 
-###### § 24 Rückerstattung (§ 13 SHG) \*
+###### § 24 \* Rückerstattung (§ 13 SHG)
 
-<sup>1</sup> Die wirtschaftlichen Verhältnisse einer unterstützten Person haben sich gebessert, wenn ein Einkommensüberschuss oder Vermögen vorhanden ist. \*
+<sup>1</sup> Bei einem Vermögensanfall sind folgende Freibeträge zu gewähren:
 
-- a. \* …
-- b. \* …
+- a. für die Person mit dem Vermögensanfall CHF 30'000.–;
+- b. für jedes Kind zusätzlich CHF 15'000.–, sofern:
+  -  das Kind minderjährig oder in Ausbildung ist und
+  -  die Person mit dem Vermögensanfall unterhaltspflichtig ist.
 
-<sup>2</sup> Massgebend für die Berechnung des Einkommensüberschusses sind die anerkannten effektiven Einnahmen und Ausgaben des im Zeitpunkt der Überprüfung laufenden Kalenderjahres. \*
+<sup>2</sup> Im Rahmen der Rückerstattungsüberprüfung ist die betroffene Person verpflichtet über ihre finanziellen Verhältnisse die erforderlichen Auskünfte zu erteilen.
 
-- a. \* …
-- b. \* …
+<sup>3</sup> Freizügigkeitsleistungen und Leistungen der gebundenen Vorsorge 3a können nicht zur Rückerstattung herangezogen werden.
 
-<sup>3</sup> Für die Rückerstattung wird die Hälfte vom Einkommensüberschuss herangezogen. \*
+<sup>4</sup> Es kommt das im Zeitpunkt der Überprüfung der Rückerstattung geltende Recht zur Anwendung.
 
-<sup>4</sup> Anerkannte Einnahmen gemäss Abs. 2 sind: \*
+<sup>5</sup> Die Rückerstattung kann auch mit einer Vereinbarung erfolgen.
 
-- a. Nettoeinkommen;
-- b. 13. Monatslohn, Bonus und Gratifikation;
-- c. Kinder- und Erziehungszulagen;
-- d. Renten- und Pensionsansprüche;
-- e. Taggelder;
-- f. Mieterträge;
-- g. Vermögenserträge;
-- h. Unterhaltsansprüche.
-
-<sup>5</sup> Anerkannte Ausgaben gemäss Abs. 2 sind: \*
-
-- a. allgemeiner Lebensbedarf pro Jahr:
-  -  alleinstehend
-  -  verheiratet, eingetragene Partnerschaft, gefestigtes Konkubinat
-  -  1. Kind (0-10 Jahre)
-  -  2. Kind (0-10 Jahre)
-  -  3. Kind (0-10 Jahre)
-  -  4. Kind (0-10 Jahre)
-  -  jedes weitere Kind (0-10 Jahre)
-  -  erste 2 Kinder (11-25 Jahre) je
-  -  weitere 2 Kinder (11-25 Jahre) je
-  -  jedes weitere Kind (11-25 Jahre)
-- b. Mietzins inkl. Nebenkosten;
-- c. Hypothekarzins;
-- d. Nebenkosten bei selbstbewohntem Eigentum im Umfang von jährlich CHF 1‘680.–;
-- e. Gebäudeunterhaltskosten;
-- f. Gewinnungskosten von maximal CHF 3‘000.– pro Jahr;
-- g. Grundversicherung der Kranken- und Unfallversicherung;
-- h. weitere Gesundheitskosten, jedoch maximal CHF 2‘500.– pro Person/Jahr;
-- i. Fremdbetreuungskosten von Kindern;
-- j. Bundes-, Staats- und Gemeindesteuern.
-
-<sup>6</sup> Für die Rückerstattung wird das Vermögen abzüglich der Freibeträge berücksichtigt. Als Freibeträge gelten: \*
-
-- a. \* bei alleinstehenden Personen
-- b. \* bei Ehepaaren, eingetragener Partnerschaft, gefestigten Konkubinatspaaren
-- c. für jedes Kind zusätzlich
-
-<sup>7</sup> Im Rahmen der Rückerstattungsüberprüfung gilt die Mitwirkungspflicht der unterstützten Person gemäss § 11 Ab. 2 SHG sinngemäss. \*
-
-<sup>8</sup> Es kommt das im Zeitpunkt der Überprüfung geltende Recht zur Anwendung. Ausgeschlossen sind Rückforderungen, die nach Massgabe des bis Ende 2015 geltenden Rechts bereits verjährt waren. \*
-
-<sup>9</sup> Die Rückerstattung kann auch mit einer Vereinbarung erfolgen. \*
-
-###### § 24a \* Aufwandsentschädigung (§ 33 Abs. 4 SHG) \*
-
-<sup>1</sup> Der Tarif nach Zeitaufwand beträgt CHF 90.– pro Stunde. \*
-
-<sup>2</sup> Auslagen für Porti und Kopien werden zusätzlich in Rechnung gestellt. Für Fotokopien wird CHF 1.– pro Kopie erhoben. Die Auslagen für Porti werden nach effektiven Kosten festgelegt. \*
+###### § 24a \* … \*
 
 # 3 Eingliederung
 
@@ -431,7 +429,7 @@ beschliesst:
 
 <sup>2</sup> Die Vergütung der Betreuungspauschale an die Gemeinde setzt voraus, dass die Anreizbeiträge zur Erfüllung ihres gesetzlichen Zwecks geeignet sind und die Leistungsreduktion nachgewiesen ist. \*
 
-<sup>3</sup> Der Kanton entrichtet den Gemeinden die Betreuungspauschale quartalsweise. Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inkl. der Verfügung zwischen dem Arbeitgeber und der Sozialhilfebehörde einzureichen. Bei nicht fristgerechter Einreichung verwirkt der Anspruch. \*
+<sup>3</sup> Der Kanton entrichtet den Gemeinden die Betreuungspauschale quartalsweise. Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inkl. der Verfügung zwischen dem Arbeitgeber und der Sozialhilfebehörde einzureichen. \*
 
 ###### § 25b \* Kantonsvergütungen (§ 34 Abs. 2 SHG))
 
@@ -450,7 +448,7 @@ beschliesst:
 
 <sup>4</sup> Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inklusive aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen gelten die Verfügungen und die Rechnungsbelege der Leistungserbringenden. Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. \*
 
-<sup>5</sup> Bei nicht fristgemässer Einreichung verwirkt der Anspruch. \*
+<sup>5</sup> … \*
 
 ###### § 25c \* Kompetenzzentrum
 
@@ -538,6 +536,10 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden können dem Kanton noch nicht eingereichte Abrechnungen für die Perioden vor Inkraftsetzung der Verordnungsänderung vom 11. Dezember 2018 gestützt auf die §§ 20, 21 und 25b bis zum 30. Juni 2019 einreichen; widrigenfalls verwirkt der Anspruch.
 
+###### § 31c \* Übergangsbestimmung der Änderung vom 17. Dezember 2024
+
+<sup>1</sup> Fonds, die gestützt auf das bis zum 31. Dezember 2024 geltende Recht geäufnet wurden, sind aufzulösen.
+
 ###### § 32 Auflösung des Fürsorgevermögens
 
 <sup>1</sup> Die Gemeinden lösen spätestens per 31. Dezember 2002 ihre Fürsorgevermögen auf.
@@ -546,40 +548,40 @@ beschliesst:
 
 - a. zur Deckung eines Aufwandüberschusses im Fürsorgebereich verwendet werden,
 - b. ins Eigenkapital überführt werden, oder
-- c. in einen Fonds gemäss § 19 Absatz 2 der Verordnung vom 24. November 1998[^7] über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) überführt werden.
+- c. in einen Fonds gemäss § 19 Absatz 2 der Verordnung vom 24. November 1998[^8] über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) überführt werden.
 
 ###### § 33 Änderung der Genehmigungsverordnung
 
-<sup>1</sup> Die Verordnung vom 9. März 1999[^8] über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...[^9]
+<sup>1</sup> Die Verordnung vom 9. März 1999[^9] über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...[^10]
 
 ###### § 34 Änderung der Dienstordnung der Finanz- und Kichendirektion
 
-<sup>1</sup> Die Dienstordnung vom 21. Dezember 1999[^10] der Finanz- und Kirchendirektion wird wie folgt geändert: ...[^11]
+<sup>1</sup> Die Dienstordnung vom 21. Dezember 1999[^11] der Finanz- und Kirchendirektion wird wie folgt geändert: ...[^12]
 
 ###### § 35 Änderung der Personalverordnung
 
-<sup>1</sup> Die Verordnung vom 19. Dezember 2000[^12] zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...[^13]
+<sup>1</sup> Die Verordnung vom 19. Dezember 2000[^13] zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung) wird wie folgt geändert: ...[^14]
 
 ###### § 36 Änderung von Bezeichnungen in weiteren Erlassen
 
 <sup>1</sup> Die Bezeichnung «Fürsorgeamt» wird in folgenden Bestimmungen durch "Kantonales Sozialamt" ersetzt:
 
-- a. § 1 der Verordnung vom 6. April 1999[^14] über die Zuordnung der Dienststellen,
-- b. §§ 11, 15 und 16 der Kantonalen Asylverordnung vom 20. Februar 2001[^15].
+- a. § 1 der Verordnung vom 6. April 1999[^15] über die Zuordnung der Dienststellen,
+- b. §§ 11, 15 und 16 der Kantonalen Asylverordnung vom 20. Februar 2001[^16].
 
-<sup>2</sup> Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 1951[^16] betreffend Bezeichnung der zuständigen Behörden gemäss Art. 217 Ziff. 2 des Schweizerischen Strafgesetzbuches durch «Kantonales Sozialamt» ersetzt.
+<sup>2</sup> Die Bezeichnung «Kantonales Armensekretariat» wird im Regierungsratsbeschluss vom 9. Februar 1951[^17] betreffend Bezeichnung der zuständigen Behörden gemäss Art. 217 Ziff. 2 des Schweizerischen Strafgesetzbuches durch «Kantonales Sozialamt» ersetzt.
 
 ###### § 37 Änderung der Gemeindefinanzverordnung
 
-<sup>1</sup> Die Verordnung vom 24. November 1998[^17] über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird wie folgt geändert: ...[^18]
+<sup>1</sup> Die Verordnung vom 24. November 1998[^18] über den Finanzhaushalt und das Rechnungswesen der Gemeinden (Gemeindefinanzverordnung) wird wie folgt geändert: ...[^19]
 
 ###### § 38 Änderung der Finanzausgleichsverordnung
 
-<sup>1</sup> Die Regierungsratsverordnung vom 21. Dezember 1982[^19] über die Durchführung des Finanzausgleichs wird wie folgt geändert: ...[^20]
+<sup>1</sup> Die Regierungsratsverordnung vom 21. Dezember 1982[^20] über die Durchführung des Finanzausgleichs wird wie folgt geändert: ...[^21]
 
 ###### § 39 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung vom 25. November 1997[^21] über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
+<sup>1</sup> Die Verordnung vom 25. November 1997[^22] über Art und Mass der Fürsorgeunterstützungen wird aufgehoben.
 
 ###### § 40 Inkrafttreten
 
@@ -595,7 +597,6 @@ GS 34.0262
 | 03.06.2003 | 01.07.2003 | § 8 | totalrevidiert | GS 34.1067 |
 | 03.06.2003 | 01.07.2003 | § 14d | eingefügt | GS 34.1067 |
 | 03.06.2003 | 01.07.2003 | § 15 Abs. 1, Bst. e. | aufgehoben | GS 34.1067 |
-| 03.06.2003 | 01.07.2003 | § 24 Abs. 3 | eingefügt | GS 34.1067 |
 | 03.06.2003 | 01.07.2003 | Titel 3.01 | eingefügt | GS 34.1067 |
 | 03.06.2003 | 01.07.2003 | § 26a | eingefügt | GS 34.1067 |
 | 03.06.2003 | 01.07.2003 | § 27 Abs. 2, Bst. a.<sup>bis</sup> | eingefügt | GS 34.1067 |
@@ -616,9 +617,7 @@ GS 34.0262
 | 24.10.2006 | 01.01.2007 | § 13 Abs. 1, Bst. b. | geändert | GS 35.1011 |
 | 24.10.2006 | 01.01.2007 | § 13a | eingefügt | GS 35.1011 |
 | 24.10.2006 | 01.01.2007 | § 17 | aufgehoben | GS 35.1011 |
-| 19.12.2006 | 01.01.2007 | § 24 Abs. 2 | geändert | GS 35.1105 |
 | 16.10.2007 | 01.01.2008 | § 19 | aufgehoben | GS 36.308 |
-| 16.10.2007 | 01.01.2008 | § 21 Abs. 1, Bst. e. | geändert | GS 36.308 |
 | 16.10.2007 | 01.01.2008 | § 11 Abs. 4 | eingefügt | GS 36.309 |
 | 26.05.2009 | 01.06.2009 | § 2 Abs. 3 | aufgehoben | GS 36.1105 |
 | 26.05.2009 | 01.06.2009 | § 14 Abs. 2 | geändert | GS 36.1105 |
@@ -693,18 +692,6 @@ GS 34.0262
 | 24.11.2015 | 01.01.2016 | § 18 Abs. 6 | eingefügt | GS 2015.072 |
 | 24.11.2015 | 01.01.2016 | § 18a | eingefügt | GS 2015.072 |
 | 24.11.2015 | 01.01.2016 | § 23 Abs. 1 | geändert | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 | Titel geändert | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 1 | geändert | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 1, Bst. a. | aufgehoben | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 1, Bst. b. | aufgehoben | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 2 | geändert | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 2, Bst. a. | aufgehoben | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 2, Bst. b. | aufgehoben | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 3 | geändert | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 4 | eingefügt | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 5 | eingefügt | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 6 | eingefügt | GS 2015.072 |
-| 24.11.2015 | 01.01.2016 | § 24 Abs. 7 | eingefügt | GS 2015.072 |
 | 24.11.2015 | 01.01.2016 | § 24a | Titel geändert | GS 2015.072 |
 | 24.11.2015 | 01.01.2016 | § 24a Abs. 1 | geändert | GS 2015.072 |
 | 24.11.2015 | 01.01.2016 | § 24a Abs. 2 | eingefügt | GS 2015.072 |
@@ -731,16 +718,9 @@ GS 34.0262
 | 10.01.2017 | 08.04.2017 | § 30 Abs. 1 | geändert | GS 2017.002 |
 | 10.01.2017 | 08.04.2017 | § 30 Abs. 1<sup>bis</sup> | eingefügt | GS 2017.002 |
 | 10.01.2017 | 08.04.2017 | § 31 Abs. 1 | geändert | GS 2017.002 |
-| 20.03.2018 | 01.04.2018 | § 24 Abs. 8 | eingefügt | GS 2018.022 |
-| 20.03.2018 | 01.04.2018 | § 24 Abs. 9 | eingefügt | GS 2018.022 |
 | 11.12.2018 | 01.01.2019 | § 20 Abs. 2 | eingefügt | GS 2018.080 |
 | 11.12.2018 | 01.01.2019 | § 20 Abs. 3 | eingefügt | GS 2018.080 |
 | 11.12.2018 | 01.01.2019 | § 20 Abs. 4 | eingefügt | GS 2018.080 |
-| 11.12.2018 | 01.01.2019 | § 21 Abs. 2<sup>bis</sup> | eingefügt | GS 2018.080 |
-| 11.12.2018 | 01.01.2019 | § 21 Abs. 2<sup>ter</sup> | eingefügt | GS 2018.080 |
-| 11.12.2018 | 01.01.2019 | § 21 Abs. 2<sup>quater</sup> | eingefügt | GS 2018.080 |
-| 11.12.2018 | 01.01.2019 | § 21 Abs. 2<sup>quinquies</sup> | eingefügt | GS 2018.080 |
-| 11.12.2018 | 01.01.2019 | § 21 Abs. 3 | geändert | GS 2018.080 |
 | 11.12.2018 | 01.01.2019 | § 25b Abs. 3 | eingefügt | GS 2018.080 |
 | 11.12.2018 | 01.01.2019 | § 25b Abs. 4 | eingefügt | GS 2018.080 |
 | 11.12.2018 | 01.01.2019 | § 25b Abs. 5 | eingefügt | GS 2018.080 |
@@ -754,26 +734,7 @@ GS 34.0262
 | 12.05.2020 | 01.01.2021 | § 9 Abs. 1, Bst. f. | geändert | GS 2020.043 |
 | 12.05.2020 | 01.01.2021 | § 9 Abs. 3 | geändert | GS 2020.043 |
 | 17.11.2020 | 01.01.2021 | § 20 Abs. 3 | geändert | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 | Titel geändert | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1 | geändert | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. a. | aufgehoben | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. b. | aufgehoben | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. c. | aufgehoben | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. d. | aufgehoben | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. e. | aufgehoben | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>bis</sup> | eingefügt | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>ter</sup> | eingefügt | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>quater</sup> | eingefügt | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>quinquies</sup> | eingefügt | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 2 | geändert | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 2<sup>bis</sup> | geändert | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 2<sup>ter</sup> | geändert | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 2<sup>quater</sup> | geändert | GS 2020.090 |
-| 17.11.2020 | 01.01.2021 | § 21 Abs. 3 | geändert | GS 2020.090 |
 | 17.11.2020 | 01.01.2021 | § 22 | aufgehoben | GS 2020.090 |
-| 24.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>quinquies</sup> | geändert | GS 2020.097 |
-| 24.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>sexies</sup> | eingefügt | GS 2020.097 |
-| 24.11.2020 | 01.01.2021 | § 21 Abs. 2<sup>ter</sup> | geändert | GS 2020.097 |
 | 25.10.2022 | 01.01.2023 | § 4 Abs. 1 | geändert | GS 2022.080 |
 | 25.10.2022 | 01.01.2023 | § 15 Abs. 1, Bst. c<sup>bis</sup>. | geändert | GS 2022.080 |
 | 25.10.2022 | 01.01.2023 | § 15 Abs. 1, Bst. k. | geändert | GS 2022.080 |
@@ -781,20 +742,6 @@ GS 34.0262
 | 25.10.2022 | 01.01.2023 | § 17a Abs. 1, Bst. i. | geändert | GS 2022.080 |
 | 25.10.2022 | 01.01.2023 | § 17a Abs. 1, Bst. i<sup>bis</sup> | eingefügt | GS 2022.080 |
 | 25.10.2022 | 01.01.2023 | § 18 Abs. 5 | geändert | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 21 Abs. 1<sup>sexies</sup> | geändert | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 21 Abs. 1<sup>septies</sup> | eingefügt | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 1. | geändert | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 2. | geändert | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 3. | geändert | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 4. | geändert | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 5. | geändert | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 6. | eingefügt | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 7. | eingefügt | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 8. | eingefügt | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 9. | eingefügt | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 5, Bst. a., 10. | eingefügt | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 6, Bst. a. | geändert | GS 2022.080 |
-| 25.10.2022 | 01.01.2023 | § 24 Abs. 6, Bst. b. | geändert | GS 2022.080 |
 | 25.10.2022 | 01.01.2023 | § 25 Abs. 1 | geändert | GS 2022.080 |
 | 25.10.2022 | 01.01.2023 | § 25 Abs. 2 | aufgehoben | GS 2022.080 |
 | 25.10.2022 | 01.01.2023 | § 25 Abs. 3 | aufgehoben | GS 2022.080 |
@@ -840,6 +787,27 @@ GS 34.0262
 | 12.12.2023 | 01.01.2024 | Ingress | geändert | GS 2023.086 |
 | 12.12.2023 | 01.01.2024 | § 14 Abs. 1 | geändert | GS 2023.086 |
 | 12.12.2023 | 01.01.2024 | § 14 Abs. 2 | geändert | GS 2023.086 |
+| 29.10.2024 | 01.01.2025 | § 24 | totalrevidiert | GS 2024.048 |
+| 29.10.2024 | 01.01.2025 | § 24a | aufgehoben | GS 2024.048 |
+| 03.12.2024 | 01.01.2025 | § 9 Abs. 1, Bst. a. | geändert | GS 2024.061 |
+| 03.12.2024 | 01.01.2025 | § 9 Abs. 1, Bst. b. | geändert | GS 2024.061 |
+| 03.12.2024 | 01.01.2025 | § 9 Abs. 1, Bst. c. | geändert | GS 2024.061 |
+| 03.12.2024 | 01.01.2025 | § 9 Abs. 1, Bst. d. | geändert | GS 2024.061 |
+| 03.12.2024 | 01.01.2025 | § 9 Abs. 1, Bst. e. | geändert | GS 2024.061 |
+| 03.12.2024 | 01.01.2025 | § 9 Abs. 1, Bst. f. | geändert | GS 2024.061 |
+| 03.12.2024 | 01.01.2025 | § 9 Abs. 3 | geändert | GS 2024.061 |
+| 03.12.2024 | 01.01.2025 | § 10 Abs. 1 | geändert | GS 2024.061 |
+| 03.12.2024 | 01.01.2025 | § 18 Abs. 5 | geändert | GS 2024.061 |
+| 03.12.2024 | 01.01.2025 | § 18a Abs. 2 | geändert | GS 2024.061 |
+| 17.12.2024 | 01.01.2025 | § 14 Abs. 1 | geändert | GS 2024.072 |
+| 17.12.2024 | 01.01.2025 | § 14 Abs. 2 | geändert | GS 2024.072 |
+| 17.12.2024 | 01.01.2025 | § 20 Abs. 4 | aufgehoben | GS 2024.072 |
+| 17.12.2024 | 01.01.2025 | § 21 | totalrevidiert | GS 2024.072 |
+| 17.12.2024 | 01.01.2025 | § 21a | eingefügt | GS 2024.072 |
+| 17.12.2024 | 01.01.2025 | § 21b | eingefügt | GS 2024.072 |
+| 17.12.2024 | 01.01.2025 | § 25a Abs. 3 | geändert | GS 2024.072 |
+| 17.12.2024 | 01.01.2025 | § 25b Abs. 5 | aufgehoben | GS 2024.072 |
+| 17.12.2024 | 01.01.2025 | § 31c | eingefügt | GS 2024.072 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -864,21 +832,27 @@ GS 34.0262
 | § 9 Abs. 1, Bst. a. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 9 Abs. 1, Bst. a. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. a. | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 9 Abs. 1, Bst. a. | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 9 Abs. 1, Bst. b. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 9 Abs. 1, Bst. b. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. b. | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 9 Abs. 1, Bst. b. | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 9 Abs. 1, Bst. c. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 9 Abs. 1, Bst. c. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. c. | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 9 Abs. 1, Bst. c. | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 9 Abs. 1, Bst. d. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 9 Abs. 1, Bst. d. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. d. | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 9 Abs. 1, Bst. d. | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 9 Abs. 1, Bst. e. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 9 Abs. 1, Bst. e. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. e. | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 9 Abs. 1, Bst. e. | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 9 Abs. 1, Bst. f. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 9 Abs. 1, Bst. f. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. f. | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 9 Abs. 1, Bst. f. | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 9 Abs. 1, Bst. g. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 9 Abs. 1, Bst. h. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 9 Abs. 2 | 24.10.2006 | 01.01.2007 | eingefügt | GS 35.1011 |
@@ -890,7 +864,9 @@ GS 34.0262
 | § 9 Abs. 3 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 9 Abs. 3 | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 3 | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 9 Abs. 3 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 10 Abs. 1 | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 10 Abs. 1 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 10 Abs. 2 | 06.04.2004 | 01.04.2004 | geändert | GS 35.74 |
 | § 10 Abs. 2 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 10 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
@@ -906,8 +882,10 @@ GS 34.0262
 | § 13 Abs. 1, Bst. b. | 24.10.2006 | 01.01.2007 | geändert | GS 35.1011 |
 | § 13a | 24.10.2006 | 01.01.2007 | eingefügt | GS 35.1011 |
 | § 14 Abs. 1 | 12.12.2023 | 01.01.2024 | geändert | GS 2023.086 |
+| § 14 Abs. 1 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.072 |
 | § 14 Abs. 2 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1105 |
 | § 14 Abs. 2 | 12.12.2023 | 01.01.2024 | geändert | GS 2023.086 |
+| § 14 Abs. 2 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.072 |
 | § 14 Abs. 3 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1105 |
 | § 14 Abs. 4 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1105 |
 | § 14a | 05.09.2006 | 01.01.2007 | totalrevidiert | GS 35.981 |
@@ -962,76 +940,29 @@ GS 34.0262
 | § 18 Abs. 5 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 18 Abs. 5 | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
 | § 18 Abs. 5 | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 18 Abs. 5 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 18 Abs. 6 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 18a | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 18a Abs. 2 | 29.11.2022 | 01.01.2023 | geändert | GS 2022.093 |
+| § 18a Abs. 2 | 03.12.2024 | 01.01.2025 | geändert | GS 2024.061 |
 | § 19 | 16.10.2007 | 01.01.2008 | aufgehoben | GS 36.308 |
 | § 20 | 27.04.2010 | 01.07.2010 | totalrevidiert | GS 37.66 |
 | § 20 Abs. 2 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 20 Abs. 3 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 20 Abs. 3 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
 | § 20 Abs. 4 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
-| § 21 | 17.11.2020 | 01.01.2021 | Titel geändert | GS 2020.090 |
-| § 21 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
-| § 21 Abs. 1, Bst. a. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
-| § 21 Abs. 1, Bst. b. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
-| § 21 Abs. 1, Bst. c. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
-| § 21 Abs. 1, Bst. d. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
-| § 21 Abs. 1, Bst. e. | 16.10.2007 | 01.01.2008 | geändert | GS 36.308 |
-| § 21 Abs. 1, Bst. e. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
-| § 21 Abs. 1<sup>bis</sup> | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.090 |
-| § 21 Abs. 1<sup>ter</sup> | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.090 |
-| § 21 Abs. 1<sup>quater</sup> | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.090 |
-| § 21 Abs. 1<sup>quinquies</sup> | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.090 |
-| § 21 Abs. 1<sup>quinquies</sup> | 24.11.2020 | 01.01.2021 | geändert | GS 2020.097 |
-| § 21 Abs. 1<sup>sexies</sup> | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.097 |
-| § 21 Abs. 1<sup>sexies</sup> | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
-| § 21 Abs. 1<sup>septies</sup> | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
-| § 21 Abs. 2 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
-| § 21 Abs. 2<sup>bis</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
-| § 21 Abs. 2<sup>bis</sup> | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
-| § 21 Abs. 2<sup>ter</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
-| § 21 Abs. 2<sup>ter</sup> | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
-| § 21 Abs. 2<sup>ter</sup> | 24.11.2020 | 01.01.2021 | geändert | GS 2020.097 |
-| § 21 Abs. 2<sup>quater</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
-| § 21 Abs. 2<sup>quater</sup> | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
-| § 21 Abs. 2<sup>quinquies</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
-| § 21 Abs. 3 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
-| § 21 Abs. 3 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
+| § 20 Abs. 4 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024.072 |
+| § 21 | 17.12.2024 | 01.01.2025 | totalrevidiert | GS 2024.072 |
+| § 21a | 17.12.2024 | 01.01.2025 | eingefügt | GS 2024.072 |
+| § 21b | 17.12.2024 | 01.01.2025 | eingefügt | GS 2024.072 |
 | § 22 | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
 | § 23 Abs. 1 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 23 Abs. 1 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 23 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
-| § 24 | 24.11.2015 | 01.01.2016 | Titel geändert | GS 2015.072 |
-| § 24 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
-| § 24 Abs. 1, Bst. a. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
-| § 24 Abs. 1, Bst. b. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
-| § 24 Abs. 2 | 19.12.2006 | 01.01.2007 | geändert | GS 35.1105 |
-| § 24 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
-| § 24 Abs. 2, Bst. a. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
-| § 24 Abs. 2, Bst. b. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
-| § 24 Abs. 3 | 03.06.2003 | 01.07.2003 | eingefügt | GS 34.1067 |
-| § 24 Abs. 3 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
-| § 24 Abs. 4 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
-| § 24 Abs. 5 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
-| § 24 Abs. 5, Bst. a., 1. | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
-| § 24 Abs. 5, Bst. a., 2. | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
-| § 24 Abs. 5, Bst. a., 3. | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
-| § 24 Abs. 5, Bst. a., 4. | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
-| § 24 Abs. 5, Bst. a., 5. | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
-| § 24 Abs. 5, Bst. a., 6. | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
-| § 24 Abs. 5, Bst. a., 7. | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
-| § 24 Abs. 5, Bst. a., 8. | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
-| § 24 Abs. 5, Bst. a., 9. | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
-| § 24 Abs. 5, Bst. a., 10. | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
-| § 24 Abs. 6 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
-| § 24 Abs. 6, Bst. a. | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
-| § 24 Abs. 6, Bst. b. | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
-| § 24 Abs. 7 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
-| § 24 Abs. 8 | 20.03.2018 | 01.04.2018 | eingefügt | GS 2018.022 |
-| § 24 Abs. 9 | 20.03.2018 | 01.04.2018 | eingefügt | GS 2018.022 |
+| § 24 | 29.10.2024 | 01.01.2025 | totalrevidiert | GS 2024.048 |
 | § 24a | 18.10.2005 | 01.01.2006 | eingefügt | GS 35.708 |
 | § 24a | 24.11.2015 | 01.01.2016 | Titel geändert | GS 2015.072 |
+| § 24a | 29.10.2024 | 01.01.2025 | aufgehoben | GS 2024.048 |
 | § 24a Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 24a Abs. 2 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 25 | 19.11.2013 | 01.01.2014 | totalrevidiert | GS 38.301 |
@@ -1042,6 +973,7 @@ GS 34.0262
 | § 25a | 25.10.2022 | 01.01.2023 | Titel geändert | GS 2022.080 |
 | § 25a Abs. 2 | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
 | § 25a Abs. 3 | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
+| § 25a Abs. 3 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.072 |
 | § 25b | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
 | § 25b Abs. 1 | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
 | § 25b Abs. 2 | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
@@ -1055,6 +987,7 @@ GS 34.0262
 | § 25b Abs. 4 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 25b Abs. 4 | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
 | § 25b Abs. 5 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 25b Abs. 5 | 17.12.2024 | 01.01.2025 | aufgehoben | GS 2024.072 |
 | § 25c | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
 | § 25c Abs. 1 | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
 | § 25c Abs. 2 | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
@@ -1094,6 +1027,7 @@ GS 34.0262
 | § 31a | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | Titel 5 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 31b | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 31c | 17.12.2024 | 01.01.2025 | eingefügt | GS 2024.072 |
 
 [^1]: SGS 100
 [^2]: SGS 850
@@ -1101,18 +1035,19 @@ GS 34.0262
 [^4]: SR 851.1
 [^5]: SGS 180
 [^6]: Verordnung des Eidgenössischen Departements des Innern vom 29. Dezember 1997 über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV), SR 831.301.1.
-[^7]: GS 33.414, SGS 180.10
-[^8]: GS 33.0634, SGS 140.25
-[^9]: GS 34.271
-[^10]: GS 33.0996, SGS 142.11
-[^11]: GS 34.271
-[^12]: GS 33.1471, SGS 150.11
-[^13]: GS 34.272
-[^14]: GS 33.0641
-[^15]: GS 34.49
-[^16]: A 1951 I 106
-[^17]: GS 33.414
-[^18]: GS 34.272
-[^19]: GS 28.274
-[^20]: GS 34.273
-[^21]: GS 32.950, SGS 851.12
+[^7]: SR 832.102
+[^8]: GS 33.414, SGS 180.10
+[^9]: GS 33.0634, SGS 140.25
+[^10]: GS 34.271
+[^11]: GS 33.0996, SGS 142.11
+[^12]: GS 34.271
+[^13]: GS 33.1471, SGS 150.11
+[^14]: GS 34.272
+[^15]: GS 33.0641
+[^16]: GS 34.49
+[^17]: A 1951 I 106
+[^18]: GS 33.414
+[^19]: GS 34.272
+[^20]: GS 28.274
+[^21]: GS 34.273
+[^22]: GS 32.950, SGS 851.12
