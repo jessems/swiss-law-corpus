@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/242140/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch1) *
 (EGzZGB)
-Vom 12. Juni 1994 (Stand 1. Januar 2022)
+Vom 12. Juni 1994 (Stand 1. Januar 2025)
 
 Vom Volke angenommen am 12. Juni 19942)
 
@@ -108,7 +108,7 @@ Art. 14
 1
 Der Gemeindevorstand ist für den Erlass von Verboten betreffend Wald und Weide
 auf Gemeindegebiet (Art. 699) zuständig. Gegen die Anordnung solcher Verbote
-kann Beschwerde beim Verwaltungsgericht erhoben werden. *
+kann Beschwerde beim Obergericht erhoben werden. *
 2
 Der Gemeindevorstand des Wohnsitzes oder des Heimatortes ist zuständig für:
 1. * Art. 106 Abs. 1, Klage auf Ungültigkeit der Ehe;
@@ -184,9 +184,7 @@ Art. 43 Abs. 2 und 3 IPRG11), Bewilligung zur Eheschliessung von Ausländern.12)
 Die Regierung ist berechtigt, Geschäfte der erwähnten Art einzelnen Departementen oder Ämtern zur Erledigung zuzuweisen.13) *
 3
 Gegen Entscheide der Regierung gemäss Absatz 1 Ziffern 1 und 5–8 kann die
-Berufung gemäss Zivilprozessordnung14) an das Kantonsgericht erhoben werden.
-Dasselbe gilt für Entscheide der Departemente, soweit das Bundesrecht nicht eine
-andere Instanz vorsieht. *
+Berufung gemäss Zivilprozessordnung14) an das Obergericht erhoben werden. Dasselbe gilt für Entscheide der Departemente, soweit das Bundesrecht nicht eine andere Instanz vorsieht. *
 8.
 
 Art. 15a *
@@ -204,8 +202,7 @@ Das Verfahren richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegese
 …*
 3
 Entscheide der Regierung, der kantonalen Departemente und anderer kantonaler
-Instanzen auf dem Gebiete des Zivilrechtes können mit Berufung gemäss Zivilprozessordnung17) an das Kantonsgericht weitergezogen werden, wenn nach übergeordnetem Recht eine letztinstanzliche Beurteilung durch ein oberes kantonales Gericht
-erforderlich ist. *
+Instanzen auf dem Gebiete des Zivilrechtes können mit Berufung gemäss Zivilprozessordnung17) an das Obergericht weitergezogen werden, wenn nach übergeordnetem Recht eine letztinstanzliche Beurteilung durch ein oberes kantonales Gericht erforderlich ist. *
 
 1.2. VERÖFFENTLICHUNGEN *
 1.2.1. Öffentliche Beurkundung
@@ -335,7 +332,7 @@ V. Rechtsmittel
 1
 Gegen Entscheide und Verfügungen des Amtes kann beim Departement Beschwerde geführt werden.
 2
-Entscheide und Verfügungen des Departementes können mit Berufung gemäss Zivilprozessordnung21) an das Kantonsgericht weitergezogen werden. *
+Entscheide und Verfügungen des Departementes können mit Berufung gemäss Zivilprozessordnung21) an das Obergericht weitergezogen werden. *
 20)
 21)
 
@@ -423,7 +420,7 @@ Verfügungen der Aufsichts- und Umwandlungsbehörde können gestützt auf das
 Gesetz über die Verwaltungsrechtspflege25) an das vorgesetzte Departement weitergezogen werden. *
 2
 Entscheide des Departements können mit Berufung gemäss Zivilprozessordnung
-an das Kantonsgericht weitergezogen werden. *
+an das Obergericht weitergezogen werden. *
 
 2.1.3. Allmendgenossenschaften und ähnliche Körperschaften
 Art. 26
@@ -1005,12 +1002,12 @@ f) * …
 Art. 60
 5. Gerichtliche Beschwerdeinstanz
 1
-Das Kantonsgericht ist die gerichtliche Beschwerdeinstanz.
+Das Obergericht ist die gerichtliche Beschwerdeinstanz. *
 2
 Zwischenentscheide der Kindes- und Erwachsenenschutzbehörde können innert
-zehn Tagen seit ihrer Mitteilung beim Kantonsgericht angefochten werden. *
+zehn Tagen seit ihrer Mitteilung beim Obergericht angefochten werden. *
 3
-Das Kantonsgericht ist an die Parteianträge nicht gebunden und erforscht den Sachverhalt von Amtes wegen. Neue Tatsachen und Beweismittel sind zugelassen. *
+Das Obergericht ist an die Parteianträge nicht gebunden und erforscht den Sachverhalt von Amtes wegen. Neue Tatsachen und Beweismittel sind zugelassen. *
 4
 Für gesetzliche und behördlich angeordnete Fristen gilt kein Fristenstillstand. Die
 Parteien sind darauf hinzuweisen. *
@@ -2063,8 +2060,8 @@ b) Anfechtung von Verfügungen des Grundbuchamts
 Gegen Verfügungen des Grundbuchamts kann Beschwerde bei der Aufsichtsstelle
 geführt werden.
 2
-Beschwerdeentscheide der Aufsichtsstelle können innert 30 Tagen an das Kantonsgericht weitergezogen werden. Ausgenommen sind Entscheide in Gebührensachen.
-Das Verfahren richtet sich nach der Zivilprozessordnung.
+Beschwerdeentscheide der Aufsichtsstelle können innert 30 Tagen an das Obergericht weitergezogen werden. Ausgenommen sind Entscheide in Gebührensachen.
+Das Verfahren richtet sich nach der Zivilprozessordnung. *
 
 42)
 43)
@@ -3695,6 +3692,13 @@ Beschluss
 26.08.2021
 26.08.2021
 27.08.2021
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Inkrafttreten
 01.01.2022
@@ -3730,6 +3734,13 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Element
 Art. 59b Abs. 1, k)
@@ -3765,6 +3776,13 @@ Art. 146c
 Art. 146c Abs. 1
 Art. 146c Abs. 2
 Art. 15a Abs. 2
+Art. 14 Abs. 1
+Art. 15 Abs. 3
+Art. 16 Abs. 3
+Art. 20d Abs. 2
+Art. 25a Abs. 2
+Art. 60 Abs. 1
+Art. 143 Abs. 2
 
 Änderung
 geändert
@@ -3800,6 +3818,13 @@ Titel geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2021-021
@@ -3835,6 +3860,13 @@ AGS Fundstelle
 2021-042
 2021-042
 2021-049
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 53
 
@@ -3858,6 +3890,7 @@ Art. 11
 Art. 12
 Art. 13
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 Art. 14 Abs. 2, 1.
 Art. 14 Abs. 2, 2.
 Art. 14 Abs. 2, 4.
@@ -3871,10 +3904,12 @@ Art. 15 Abs. 1, 3.
 Art. 15 Abs. 1, 4.
 Art. 15 Abs. 2
 Art. 15 Abs. 3
+Art. 15 Abs. 3
 Art. 15a
 Art. 15a Abs. 2
 Art. 16 Abs. 1
 Art. 16 Abs. 2
+Art. 16 Abs. 3
 Art. 16 Abs. 3
 Art. 16 Abs. 3
 Titel 1.2.
@@ -3893,16 +3928,13 @@ Art. 20b
 Art. 20c
 Art. 20d
 Art. 20d Abs. 2
+Art. 20d Abs. 2
 Art. 21
 Art. 21 Abs. 1
 Art. 21 Abs. 2
 Art. 21 Abs. 3
 Art. 21 Abs. 4
 Art. 21a
-Art. 22
-Art. 23
-Art. 24 Abs. 3
-Art. 25
 
 54
 
@@ -3923,6 +3955,7 @@ Beschluss
 16.06.2010
 20.10.2004
 31.08.2006
+14.06.2022
 12.03.2000
 06.12.2006
 12.03.2000
@@ -3936,12 +3969,14 @@ Beschluss
 06.12.2006
 16.06.2010
 16.06.2010
+14.06.2022
 27.08.2009
 27.08.2021
 31.08.2006
 31.08.2006
 16.06.2010
 20.10.2015
+14.06.2022
 18.10.2004
 18.10.2004
 20.10.2004
@@ -3958,16 +3993,13 @@ Beschluss
 20.10.2004
 20.10.2004
 16.06.2010
+14.06.2022
 22.10.2007
 22.10.2007
 22.10.2007
 31.08.2006
 31.08.2006
 31.08.2006
-31.08.2006
-22.10.2007
-22.10.2007
-22.10.2007
 
 Inkrafttreten
 01.10.1994
@@ -3986,6 +4018,7 @@ Inkrafttreten
 01.01.2011
 01.01.2005
 01.01.2007
+01.01.2025
 01.01.2001
 01.04.2007
 01.01.2001
@@ -3999,12 +4032,14 @@ Inkrafttreten
 01.04.2007
 01.01.2011
 01.01.2011
+01.01.2025
 01.01.2010
 01.01.2022
 01.01.2007
 01.01.2007
 01.01.2011
 01.01.2017
+01.01.2025
 01.05.2005
 01.05.2005
 01.01.2005
@@ -4021,16 +4056,13 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2011
+01.01.2025
 01.01.2008
 01.01.2008
 01.01.2008
 01.07.2007
 01.07.2007
 01.07.2007
-01.07.2007
-01.01.2008
-01.01.2008
-01.01.2008
 
 Änderung
 Erstfassung
@@ -4053,9 +4085,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4069,6 +4103,7 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -4083,6 +4118,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
@@ -4090,10 +4126,6 @@ geändert
 geändert
 aufgehoben
 eingefügt
-Titel geändert
-aufgehoben
-geändert
-aufgehoben
 
 AGS Fundstelle
 2016-001
@@ -4110,6 +4142,7 @@ AGS Fundstelle
 2010, 2483
 2010, 2483
 2006, 3311
+2023-008
 2006, 4885
 2010, 2483
 2010, 2483
@@ -4118,25 +4151,32 @@ AGS Fundstelle
 2006, 4885
 2010, 2483
 2010, 2483
+2023-008
 2021-049
 2006, 3311
 2006, 3311
 2010, 2483
 2016-001
+2023-008
 2006, 3311
 2015-005
 2006, 3311
 2015-005
 2015-005
 2015-005
-01.01.2011
+2023-008
 -
 
 210.100
 Element
+Art. 22
+Art. 23
+Art. 24 Abs. 3
+Art. 25
 Art. 25a
 Art. 25a
 Art. 25a Abs. 1
+Art. 25a Abs. 2
 Art. 25a Abs. 2
 Art. 32 Abs. 3
 Art. 32 Abs. 5
@@ -4195,17 +4235,17 @@ Art. 48 Abs. 1
 Art. 48 Abs. 2
 Art. 48 Abs. 3
 Art. 49 Abs. 1
-Art. 50 Abs. 1
-Art. 50a Abs. 1
-Art. 50b Abs. 1
-Art. 50c
-Art. 51
 
 Beschluss
+31.08.2006
+22.10.2007
+22.10.2007
+22.10.2007
 25.06.1995
 31.08.2006
 22.10.2007
 16.06.2010
+14.06.2022
 31.08.2006
 31.08.2006
 07.12.2011
@@ -4263,17 +4303,17 @@ Beschluss
 18.02.2021
 18.02.2021
 18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
 
 Inkrafttreten
+01.07.2007
+01.01.2008
+01.01.2008
+01.01.2008
 25.06.1995
 01.07.2007
 01.01.2008
 01.01.2011
+01.01.2025
 01.01.2007
 01.01.2007
 01.01.2013
@@ -4331,13 +4371,12 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.07.2021
-01.01.2022
 
 Änderung
+Titel geändert
+aufgehoben
+geändert
+aufgehoben
 eingefügt
 Titel geändert
 geändert
@@ -4347,6 +4386,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -4399,14 +4439,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
 
 AGS Fundstelle
+01.01.2011
 2010, 2483
+2023-008
 2006, 3311
 2006, 3311
 2021-021
@@ -4422,11 +4459,6 @@ AGS Fundstelle
 2015-005
 2021-021
 2015-005
-2021-021
-2021-021
-2021-021
-2021-021
-2021-021
 2021-021
 2021-021
 2021-021
@@ -4473,6 +4505,11 @@ AGS Fundstelle
 
 210.100
 Element
+Art. 50 Abs. 1
+Art. 50a Abs. 1
+Art. 50b Abs. 1
+Art. 50c
+Art. 51
 Art. 51 Abs. 1, a)
 Art. 51 Abs. 1, a), 1.
 Art. 51 Abs. 1, a), 2.
@@ -4519,6 +4556,7 @@ Art. 59c Abs. 1, a)
 Art. 59c Abs. 1, c)
 Art. 59c Abs. 1, e)
 Art. 59c Abs. 1, f)
+Art. 60 Abs. 1
 Art. 60 Abs. 2
 Art. 60 Abs. 3
 Art. 60 Abs. 4
@@ -4533,16 +4571,15 @@ Art. 63a Abs. 5
 Art. 63a Abs. 6
 Art. 63a Abs. 7
 Art. 63a bis
-Art. 63a ter
-Art. 63b
-Art. 63b
-Art. 64 Abs. 2
-Art. 66 Abs. 1, a)
-Art. 66 Abs. 1, d)
 
 56
 
 Beschluss
+18.02.2021
+18.02.2021
+18.02.2021
+18.02.2021
+18.02.2021
 18.02.2021
 18.02.2021
 18.02.2021
@@ -4589,6 +4626,7 @@ Beschluss
 18.02.2021
 18.02.2021
 18.02.2021
+14.06.2022
 18.02.2021
 18.02.2021
 18.02.2021
@@ -4599,18 +4637,17 @@ Beschluss
 18.02.2021
 18.02.2021
 18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-02.09.2016
 18.02.2021
 18.02.2021
 18.02.2021
 18.02.2021
 
 Inkrafttreten
+01.01.2022
+01.01.2022
+01.01.2022
+01.07.2021
+01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -4657,6 +4694,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
 01.01.2022
 01.01.2022
 01.01.2022
@@ -4667,12 +4705,6 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2018
 01.01.2022
 01.01.2022
 01.01.2022
@@ -4682,6 +4714,11 @@ Inkrafttreten
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -4727,6 +4764,7 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -4739,14 +4777,13 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
 
 AGS Fundstelle
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
 2021-021
 2021-021
 2021-021
@@ -4793,6 +4830,7 @@ AGS Fundstelle
 2021-021
 2021-021
 2021-021
+2023-008
 2021-021
 2021-021
 2021-021
@@ -4803,12 +4841,6 @@ AGS Fundstelle
 2021-021
 2021-021
 2021-021
-2021-021
-2021-021
-2021-021
-2021-021
-2021-021
-2017-023
 2021-021
 2021-021
 2021-021
@@ -4816,6 +4848,12 @@ AGS Fundstelle
 
 210.100
 Element
+Art. 63a ter
+Art. 63b
+Art. 63b
+Art. 64 Abs. 2
+Art. 66 Abs. 1, a)
+Art. 66 Abs. 1, d)
 Art. 66 Abs. 1, e)
 Art. 69
 Art. 70 Abs. 1
@@ -4876,14 +4914,14 @@ Art. 131 Abs. 2, 2.
 Art. 132 Abs. 1
 Art. 135
 Art. 137
-Art. 138
-Art. 139
-Art. 139a
-Art. 140
-Art. 141
-Art. 142
 
 Beschluss
+18.02.2021
+02.09.2016
+18.02.2021
+18.02.2021
+18.02.2021
+18.02.2021
 18.02.2021
 16.06.2010
 16.06.2010
@@ -4944,14 +4982,14 @@ Beschluss
 15.06.2010
 26.11.2000
 11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
 
 Inkrafttreten
+01.01.2022
+01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2022
 01.01.2011
 01.01.2011
@@ -5012,14 +5050,14 @@ Inkrafttreten
 01.01.2011
 01.01.2001
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 totalrevidiert
 geändert
@@ -5080,14 +5118,14 @@ geändert
 geändert
 aufgehoben
 totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
 
 AGS Fundstelle
+2021-021
+2017-023
+2021-021
+2021-021
+2021-021
+2021-021
 2021-021
 2010, 2483
 2010, 2483
@@ -5130,7 +5168,14 @@ AGS Fundstelle
 
 210.100
 Element
+Art. 138
+Art. 139
+Art. 139a
+Art. 140
+Art. 141
+Art. 142
 Art. 143
+Art. 143 Abs. 2
 Titel 2.5.
 Titel 2.5.1.
 Art. 144
@@ -5168,6 +5213,13 @@ Art. 163
 
 Beschluss
 11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+14.06.2022
 16.06.2010
 16.06.2010
 11.06.2014
@@ -5203,6 +5255,13 @@ Beschluss
 
 Inkrafttreten
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2025
 01.01.2011
 01.01.2011
 01.01.2015
@@ -5238,6 +5297,13 @@ Inkrafttreten
 
 Änderung
 totalrevidiert
+totalrevidiert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
 aufgehoben
 aufgehoben
 totalrevidiert
@@ -5272,6 +5338,7 @@ eingefügt
 totalrevidiert
 
 AGS Fundstelle
+2023-008
 2010, 2483
 2010, 2483
 2021-042

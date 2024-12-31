@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/242140/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/250018/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.100
 
 Legge d'introduzione al Codice civile svizzero1) * (LICC)
-del 12 giugno 1994 (stato 1 gennaio 2022)
+del 12 giugno 1994 (stato 1 gennaio 2025)
 
 accettata dal Popolo il 12 giugno 19942)
 
@@ -105,7 +105,7 @@ Art. 14
 1
 La sovrastanza comunale è competente per l'emanazione di divieti concernenti il
 bosco e il pascolo su territorio comunale (art. 699). Contro tali divieti può essere
-presentato ricorso al Tribunale amministrativo. *
+presentato ricorso al Tribunale d'appello. *
 2
 La sovrastanza del comune di domicilio o del comune di attinenza è competente
 per:
@@ -158,7 +158,7 @@ Art. 43 cpv. 2 e 3 LDIP, autorizzazione per stranieri a contrarre matrimonio.
 2
 Il Governo può assegnare a singoli dipartimenti o uffici il disbrigo di affari di suddetta natura. *
 3
-Contro le decisioni del Governo giusta il capoverso 1 cifre 1 e 5–8 può essere presentato appello al Tribunale cantonale conformemente al Codice di procedura civile5). Lo stesso vale per decisioni dei dipartimenti, per quanto il diritto federale non
+Contro le decisioni del Governo giusta il capoverso 1 cifre 1 e 5–8 può essere presentato appello al Tribunale d'appello conformemente al Codice di procedura civile5). Lo stesso vale per decisioni dei dipartimenti, per quanto il diritto federale non
 preveda un'altra autorità. *
 Art. 15a *
 4. L'Amministrazione cantonale
@@ -188,8 +188,7 @@ La procedura si conforma alle disposizioni della legge sulla giustizia amministr
 3
 Le decisioni del Governo, dei dipartimenti cantonali e delle altre autorità cantonali
 in materia di diritto civile possono essere impugnate con appello conformemente al
-Codice di procedura civile7) dinanzi al Tribunale cantonale, se secondo il diritto superiore è necessario un giudizio di ultima istanza da parte di un tribunale cantonale
-superiore. *
+Codice di procedura civile7) dinanzi al Tribunale d'appello, se secondo il diritto superiore è necessario un giudizio di ultima istanza da parte di un tribunale cantonale superiore. *
 
 1.2. PUBBLICAZIONI *
 1.2.1. L'atto pubblico
@@ -295,7 +294,7 @@ V. Rimedi giuridici
 1
 Contro le decisioni dell'Ufficio può essere presentato ricorso al Dipartimento.
 2
-Le decisioni del Dipartimento possono essere impugnate con appello conformemente al Codice di procedura civile10) dinanzi al Tribunale cantonale. *
+Le decisioni del Dipartimento possono essere impugnate con appello conformemente al Codice di procedura civile10) dinanzi al Tribunale d'appello. *
 
 2.1.2. Fondazioni
 Art. 21
@@ -374,7 +373,7 @@ VI. Rimedi legali *
 1
 In virtù della legge sulla giustizia amministrativa14) le decisioni dell'autorità di vigilanza e di modificazione possono essere impugnate dinanzi al Dipartimento preposto. *
 2
-Le decisioni del Dipartimento possono essere impugnate con appello conformemente al Codice di procedura civile15) dinanzi al Tribunale cantonale. *
+Le decisioni del Dipartimento possono essere impugnate con appello conformemente al Codice di procedura civile dinanzi al Tribunale d'appello. *
 
 2.1.3. Consorzi di almende e simili enti
 Art. 26
@@ -383,21 +382,18 @@ I. Personalità giuridica
 Hanno personalità giuridica senza iscrizione nel registro di commercio i consorzi di
 almende, di alpi, i consorzi rurali, di boschi, di fontane, d'irrigazione e simili
 (art. 59 cpv. 3).
-
-14)
-15)
-
-CSC 370.100
-RS 272
-
-7
-
-210.100
 Art. 27
 II. Diritto coattivo e dispositivo
 1
 Tutti i rapporti giuridici dei consorzi vengono regolati dagli statuti, riservate le disposizioni la cui applicazione è prescritta dalla legge. Se gli statuti non contengono
 alcuna prescrizione, valgono le disposizioni qui di seguito specificate.
+14)
+
+CSC 370.100
+
+7
+
+210.100
 Art. 28
 III. Organizzazione
 1
@@ -438,10 +434,6 @@ I soci non possono chiedere alcuna divisione del patrimonio sociale.
 Il consorzio come tale ha il diritto di prendere decisioni concernenti l'amministrazione e l'uso, come pure il cambiamento, la costituzione in pegno e l'alienazione del
 patrimonio sociale. Per l'alienazione è richiesta, per legge, la maggioranza di due
 terzi dei soci rispettivamente dei diritti a quota.
-
-8
-
-210.100
 Art. 32
 VII. Trattamento delle quote agli effetti del registro fondiario
 1
@@ -450,12 +442,16 @@ quarto.
 2
 L'alienazione dei diritti a quota e la costituzione di diritti reali sugli stessi abbisognano per la loro validità dell'iscrizione a registro fondiario. Non è richiesto l'atto
 pubblico.
+8
+
+210.100
 3
+
 Se ci sono quote date in pegno, il consorzio può costituire in pegno i beni immobili
 solo con l'autorizzazione del Dipartimento competente per il registro fondiario. Questa può essere concessa specialmente se la costituzione in pegno avviene per eseguire bonifiche, come miglioramenti del suolo, costruzioni e miglioramenti di edifici e
 strade. Il Dipartimento può subordinare la concessione dell'autorizzazione all'osservanza di un piano di ammortamento. *
 4
-L'impianto e la tenuta di speciali elenchi dei diritti a quota che sono parte costituti va del registro fondiario, verranno regolati da un'ordinanza16) del Governo.
+L'impianto e la tenuta di speciali elenchi dei diritti a quota che sono parte costituti va del registro fondiario, verranno regolati da un'ordinanza15) del Governo.
 5
 Il Dipartimento, quale autorità di vigilanza sul registro fondiario, decide in caso di
 controversia se un consorzio è soggetto a quest'articolo. *
@@ -469,7 +465,7 @@ Nei consorzi con diritti a quota questa divisione ha luogo per quote.
 Art. 34
 IX. Diritto sussidiario
 1
-Le disposizioni del CC17) e del CO18) sono applicabili sussidiariamente ai consorzi
+Le disposizioni del CC16) e del CO17) sono applicabili sussidiariamente ai consorzi
 del diritto cantonale.
 Art. 35
 X. Riserva di diritto pubblico
@@ -477,17 +473,6 @@ X. Riserva di diritto pubblico
 Per i consorzi che servono a scopi pubblici restano riservati il diritto pubblico e la
 vigilanza dello Stato.
 
-16)
-
-CSC 217.550
-RS 210
-18)
-RS 220
-17)
-
-9
-
-210.100
 2.2. DEL DIRITTO DI FAMIGLIA *
 2.2.1. Dell'adozione
 Art. 36
@@ -498,7 +483,20 @@ L'autorità di protezione dei minori e degli adulti decide in merito all'adozion
 Essa può incaricare degli accertamenti un servizio idoneo.
 3
 Le autorità cantonali, regionali e comunali, nonché terzi sono tenuti a fornire le informazioni necessarie per la decisione d'adozione. È fatto salvo il segreto professionale.
+
+15)
+
+CSC 217.550
+RS 210
+17)
+RS 220
+16)
+
+9
+
+210.100
 4
+
 Per il resto la procedura e l'impugnazione si conformano alle disposizioni del diritto in materia di protezione dei minori e degli adulti, per quanto il diritto di rango su periore o la presente legge non prevedano nulla di diverso. *
 Art. 36a
 2. Conoscenza della filiazione
@@ -526,9 +524,6 @@ L'autorità di protezione dei minori e degli adulti è un'autorità specializzat
 a) * …
 b) * …
 c) * …
-10
-
-210.100
 d) * …
 e) * …
 2
@@ -538,10 +533,16 @@ e) * …
 4
 L'autorità di protezione dei minori e degli adulti dispone di una direzione e di almeno cinque sedi distaccate regionali. *
 Art. 39
-2. Compiti *
 1
 …*
+
+10
+
+2. Compiti *
+
+210.100
 2
+
 L'autorità di protezione dei minori e degli adulti svolge i compiti di protezione dei
 minori e degli adulti attribuitile dal Codice civile e dal rimanente diritto federale, se
 il diritto cantonale non delega tali compiti a un'altra autorità. *
@@ -584,24 +585,23 @@ membri delle autorità, dei curatori professionali e dei curatori privati;
 h) * garantire la qualità nel quadro dell'adempimento dei compiti dell'autorità di
 protezione dei minori e degli adulti;
 i) * rappresentare l'autorità di protezione dei minori e degli adulti verso l'esterno.
-11
-
-210.100
 3
-
 …*
+4
 …*
 5
 Il direttore può adempiere i compiti di un membro dell'autorità. *
-4
-
 Art. 41
 4. Vigilanza
 1
 Il Governo esercita la vigilanza sull'autorità di protezione dei minori e degli adulti. *
 2
 Nei limiti delle facoltà di vigilanza, può impartire istruzioni all'autorità di protezione dei minori e degli adulti. *
+11
+
+210.100
 3
+
 Dal punto di vista amministrativo, l'autorità di protezione dei minori e degli adulti
 è subordinata al Dipartimento designato dal Governo. *
 Art. 42
@@ -639,9 +639,6 @@ Art. 45a *
 
 …
 
-12
-
-210.100
 Art. 46
 
 II. Uffici dei curatori professionali
@@ -658,7 +655,11 @@ Art. 47
 1
 Ogni ufficio dei curatori professionali è di norma costituito da un responsabile, dai
 curatori professionali e dai collaboratori del segretariato. *
+12
+
+210.100
 2
+
 Le regioni devono garantire che vengano creati e occupati i posti necessari per un
 adempimento dei compiti professionalmente adeguato e tempestivo.
 3
@@ -686,10 +687,6 @@ III. Direzione degli uffici dei curatori professionali
 I curatori professionali si occupano di curatele che l'autorità di protezione dei minori e degli adulti non delega a terzi. *
 2
 Le disposizioni sulla gestione delle curatele valgono per analogia per il settore della protezione dei minori.
-
-13
-
-210.100
 Art. 50a
 2. Vigilanza
 1
@@ -703,6 +700,10 @@ Art. 50c *
 1
 Il Cantone si fa carico dei contributi per le assicurazioni sociali di curatori privati
 per le curatele da essi assunte.
+
+13
+
+210.100
 Art. 51
 
 IV. Ricovero a scopo di assistenza
@@ -731,10 +732,6 @@ Art. 52
 Per il trasferimento in un altro istituto è necessaria una nuova decisione di ricovero.
 2
 La competenza si conforma a quella per la dimissione.
-
-14
-
-210.100
 Art. 53
 3. Dimissione
 1
@@ -750,7 +747,12 @@ a) Ordine
 1
 All'occorrenza, il medico curante può concordare con la persona ricoverata, prima
 della sua dimissione, assistenza e cure successive al ricovero adeguate. *
+
+14
+
+210.100
 2
+
 Se non si giunge a un tale accordo, in caso di rischio di recidiva l'autorità di protezione dei minori e degli adulti può, su richiesta del medico curante oppure d'ufficio,
 ordinare assistenza e cure successive al ricovero adeguate per un massimo di dodici
 mesi. *
@@ -783,12 +785,7 @@ a) Ordine
 L'autorità di protezione dei minori e degli adulti può ordinare misure ambulatoriali
 che appaiano adeguate a impedire un ricovero a scopo di assistenza o a evitare una
 ricaduta.
-
-15
-
-210.100
 2
-
 Essa può imporre all'interessato segnatamente:
 a)
 di ricorrere regolarmente a una consulenza o a un accompagnamento professionali e di attenersi alle disposizioni a ciò associate;
@@ -807,7 +804,11 @@ Art. 55a
 b) Vigilanza e revoca
 1
 L'autorità di protezione dei minori e degli adulti vigila sul rispetto delle misure ambulatoriali e verifica ogni anno se le condizioni sono ancora adempite.
+15
+
+210.100
 2
+
 Essa le revoca d'ufficio o su richiesta se lo scopo è raggiunto oppure non può esse re raggiunto e se è necessario un ricovero a scopo di assistenza.
 3
 Per il resto sono applicabili le disposizioni relative all'assistenza e alle cure successive al ricovero ordinate.
@@ -838,10 +839,6 @@ se l'autorità viene adita nei casi stabiliti dal Codice civile.
 3
 L'apertura di un procedimento va comunicata all'interessato e al suo rappresentante
 legale. *
-
-16
-
-210.100
 Art. 58
 
 3. Direzione del procedimento e istruzione
@@ -862,6 +859,10 @@ d) * emanazione di decisioni di stralcio e di non entrata nel merito;
 e) * ordine o revoca dell'effetto sospensivo nella procedura di impugnazione
 (art. 450c e art. 450e);
 f) * emanazione di decisioni d'esecuzione (art. 450g).
+
+16
+
+210.100
 Art. 58a
 b) Audizione
 1
@@ -893,10 +894,6 @@ a) Autorità collegiale
 1
 Qualora non sia prevista una competenza individuale, l'autorità di protezione dei
 minori e degli adulti decide nella composizione di tre membri.
-
-17
-
-210.100
 Art. 59a
 
 b) Competenza individuale nella protezione dei minori e degli adulti *
@@ -915,6 +912,9 @@ d) * assunzione di una misura esistente dall'autorità del domicilio precedente
 e) * determinazione del compenso per il curatore (art. 404 cpv. 2) e per la persona
 incaricata (art. 366, art. 392 n. 2 e art. 307);
 f) * decisioni in merito all'ammontare delle spese procedurali e a chi debba sostenerle.
+17
+
+210.100
 Art. 59b
 c) Competenza individuale nella protezione dei minori
 1
@@ -940,9 +940,6 @@ h) * nomina di un curatore per l'accertamento della paternità e per disciplinar
 mantenimento (art. 308 cpv. 2);
 i)
 ordine di compilazione di un inventario e di consegna periodica di conti e rapporti sulla sostanza del figlio (art. 318 cpv. 3, art. 322 cpv. 2);
-18
-
-210.100
 j)
 autorizzazione di prelevamenti sulla sostanza del figlio (art. 320 cpv. 2);
 k) * ordine di istituire una curatela di rappresentanza per salvaguardare i diritti
@@ -965,15 +962,19 @@ determinazione del potere di rappresentare in caso di misure mediche
 (art. 381, art. 382 cpv. 3);
 e) * compilazione di un inventario, nonché ordine di compilare un inventario pubblico (art. 405 cpv. 2 e cpv. 3).
 f) * …
+18
+
+210.100
 Art. 60
 5. Autorità giudiziaria di reclamo
 1
-Il Tribunale cantonale è l'autorità giudiziaria di reclamo.
+Il Tribunale d'appello è l'autorità giudiziaria di reclamo. *
 2
 Decisioni incidentali dell'autorità di protezione dei minori e degli adulti possono
-essere impugnate entro dieci giorni dalla comunicazione dinanzi al Tribunale cantonale. *
+essere impugnate entro dieci giorni dalla comunicazione dinanzi al Tribunale
+d'appello. *
 3
-Il Tribunale cantonale non è vincolato alle richieste delle parti e indaga la fattispecie d'ufficio. Sono ammessi nuovi fatti e mezzi di prova. *
+Il Tribunale d'appello non è vincolato alle richieste delle parti e indaga la fattispecie d'ufficio. Sono ammessi nuovi fatti e mezzi di prova. *
 4
 A termini disposti dalla legge o dall'autorità non si applica la sospensione del termine. Le parti devono essere rese attente al riguardo. *
 5
@@ -990,9 +991,6 @@ adulta, sono obbligate a dare avviso di tale minaccia.
 Chi è in possesso di direttive del paziente deve comunicarle al medico curante,
 qualora venga a conoscenza dell'incapacità di discernimento della persona che le ha
 impartite. *
-19
-
-210.100
 Art. 62
 2. Comunicazioni
 1
@@ -1014,7 +1012,12 @@ In procedure di protezione dei minori e in procedure concernenti le relazioni pe
 chi detiene l'autorità parentale o del genitore tenuto al mantenimento.
 3
 In presenza di circostanze particolari, si può rinunciare a riscuotere spese procedurali, se la procedura non è stata avviata in modo temerario o sconsiderato.
+
+19
+
+210.100
 4
+
 In procedimenti dinanzi all'autorità di protezione dei minori e degli adulti non vengono di norma concesse ripetibili.
 5
 Per il resto, la riscossione di spese procedurali si conforma alla legislazione
@@ -1038,12 +1041,7 @@ istituzioni dell'azione sociale, almeno però in misura di dieci franchi al gior
 non sono in grado di farlo per ragioni economiche, del contributo dei genitori si fa
 carico l'ente pubblico competente per l'assistenza di diritto pubblico dei detentori
 dell'autorità parentale. *
-
-20
-
-210.100
 5
-
 Il comune può chiedere al Cantone il rimborso del 95 per cento delle spese delle
 misure di protezione dei minori stazionarie, a carico del fondo intercomunale gestito
 dal Cantone. *
@@ -1063,6 +1061,10 @@ diritto pubblico. Sono applicabili le disposizioni corrispondenti.
 Se assicuratori malattia o comuni contestano la competenza per l'assunzione delle
 spese legate al ricovero a scopo di assistenza ordinato da un medico, queste spese
 vengono anticipate dal Cantone.
+
+20
+
+210.100
 Art. 63a ter * d) Assunzione delle spese in caso di cambio di domicilio
 1
 In caso di cambio di domicilio dell'interessato mentre è in corso una misura, le spese di misure di protezione dei minori e le spese di misure di protezione degli adulti
@@ -1083,10 +1085,6 @@ a) Competenza
 Gli atti vengono archiviati dall'autorità di protezione dei minori e degli adulti, rispettivamente, in caso di procedura giudiziaria, dal Tribunale.
 2
 Una volta conclusa la tutela o la curatela, i curatori sono tenuti a consegnare in modo ordinato tutti gli atti all'autorità di protezione dei minori e degli adulti. *
-
-21
-
-210.100
 Art. 64a
 b) Consultazione degli atti
 1
@@ -1113,7 +1111,9 @@ c)
 il ricovero a scopo di assistenza;
 d) * le spese della procedura e delle misure, segnatamente le tasse, nonché il compenso e il rimborso spese per i curatori;
 e) * il compenso per i membri a titolo accessorio dell'autorità.
+21
 
+210.100
 2.3. DEL DIRITTO SUCCESSORIO
 2.3.1. Diritto successorio legale e disposizioni testamentarie
 Art. 67
@@ -1134,10 +1134,6 @@ Se il testatore era attinente di diversi comuni grigioni, la quota spettante al 
 di attinenza deve essere ripartita tra gli stessi.
 3
 L'eredità deve essere destinata a scopi di utilità pubblica.
-
-22
-
-210.100
 Art. 68
 2. Grida
 1
@@ -1163,6 +1159,10 @@ contratti successori. *
 Va tenuto un registro speciale delle entrate e delle uscite.
 3
 I testamenti e i contratti successori devono essere registrati nonché custoditi in busta chiusa in un luogo sicuro e inaccessibile ai non autorizzati.
+
+22
+
+210.100
 Art. 71
 3. Consegna
 1
@@ -1179,10 +1179,6 @@ Chi è a conoscenza di un testamento o di un contratto successorio, è tenuto a 
 2
 Se il testatore è deceduto, gli eredi conosciuti devono essere convocati dinanzi al
 tribunale regionale per l'apertura del testamento o del contratto successorio. L'apertura deve essere annotata nel registro. *
-
-23
-
-210.100
 Art. 73
 
 III. Competenza per territorio per la presa in consegna di disposizioni orali
@@ -1215,6 +1211,9 @@ Nei casi elencati nel capoverso 1 cifre 1 e 2 del presente articolo gli eredi, i
 immediato avviso al giudice unico presso il tribunale regionale. *
 3
 L'apposizione dei sigilli viene eseguita dal giudice unico presso il del tribunale re gionale o da un altro dipendente del tribunale regionale. *
+23
+
+210.100
 Art. 75
 2. Inventario assicurativo
 1
@@ -1234,11 +1233,7 @@ II Inventario pubblico
 1
 Il giudice unico presso il tribunale regionale nomina un amministratore dell'eredità
 con i diritti e i doveri di un curatore (art. 408 cpv. 1 e 2). *
-24
-
-210.100
 2
-
 L'amministratore dell'eredità deve gestire l'eredità fino al momento della consegna
 della dichiarazione di cui all'art. 588.
 Art. 77
@@ -1266,7 +1261,12 @@ Art. 79
 1
 L'amministratore dell'eredità deve provvedere affinché l’azienda del testatore venga continuata nell'interesse degli eredi e dei creditori, se l'interruzione dell'esercizio
 dell'azienda potrebbe danneggiare l'eredità.
+
+24
+
+210.100
 2
+
 Se il giudice unico presso il tribunale regionale autorizza la continuazione
 dell'azienda del testatore da parte di un coerede, egli prenderà pure una decisione su
 eventuali istanze di garanzia dei coeredi. *
@@ -1282,10 +1282,6 @@ pubblicazione si deve attirare l'attenzione dei creditori sulle conseguenze dell
 3
 A ogni creditore si dovrà rilasciare su richiesta e a spese dell'eredità un'attestazione
 dell'avvenuta notifica.
-
-25
-
-210.100
 Art. 81 *
 6. Chiusura dell'inventario e termine per la dichiarazione degli eredi
 1
@@ -1297,7 +1293,7 @@ giudice unico presso il tribunale regionale ai sensi dell'articolo 587. *
 Art. 82
 III. Tariffa
 1
-Il Governo fissa in un'ordinanza19) le tasse per la collaborazione d'ufficio in questioni di successione.
+Il Governo fissa in un'ordinanza18) le tasse per la collaborazione d'ufficio in questioni di successione.
 Art. 83 *
 IV. Amministratori d'eredità ed esecutori testamentari
 1
@@ -1315,6 +1311,13 @@ sensi dell'articolo 618, il giudice unico presso il tribunale regionale è compe
 la nomina dei periti; di regola egli incarica la commissione ufficiale di stima. *
 2
 L'impugnazione si conforma al Codice di procedura civile. *
+18)
+
+CSC 219.300
+
+25
+
+210.100
 Art. 85 *
 
 …
@@ -1332,21 +1335,12 @@ i muri e le cinte esistenti nel suolo;
 tutto ciò che è fisso in un edificio per connessione di ferro e chiodo;
 3.
 armadi e specchi incastrati nella parete;
-19)
-
-26
-
-CSC 219.300
-
-210.100
 4.
-5.
-6.
-
 i forni e focolari connessi al suolo o fissati mediante un muro tagliafuoco;
+5.
 le porte e finestre;
+6.
 le installazioni connesse per costruzione a un edificio, come macchine, motori, ascensori, tubazioni, condotte elettriche, impianti sanitari e di riscaldamento, caldaie, fosse di concime e simili.
-
 Art. 87
 II. Accessori
 1
@@ -1373,8 +1367,13 @@ Non rientrano in questo divieto di frazionamento piazze e terreni da fabbrica, g
 3
 I fondi assegnati nella procedura di raggruppamento dei terreni non possono essere
 nuovamente suddivisi in altre parcelle.
+
+26
+
+210.100
 4
-Il Dipartimento dell'interno e dell'economia pubblica 20) può autorizzare eccezioni
+
+Il Dipartimento dell'interno e dell'economia pubblica 19) può autorizzare eccezioni
 per motivi importanti. Per l'autorizzazione al frazionamento della foresta è competente il Dipartimento infrastrutture, energia e mobilità.
 5
 I contratti di compra-vendita, di permuta e di divisione nonché le proposte di suddivisione particellare che contraddicono questo divieto di frazionamento sono, qualora non ci sia alcuna autorizzazione d'eccezione, nulli e non possono essere iscritti a
@@ -1383,15 +1382,8 @@ registro fondiario.
 2.4.3. Dei diritti di vicinato
 Art. 89 *
 
-20)
-
 …
 
-Ora Dipartimento dell'economia pubblica e socialità
-
-27
-
-210.100
 Art. 90 *
 
 …
@@ -1436,7 +1428,15 @@ un'altezza di 3 m; il vicino può pretendere che ogni anno in autunno essi venga
 0,30 m per le vigne.
 2
 Se il fondo vicino è un vigneto, queste distanze aumentano della metà della loro dimensione, fatta eccezione della distanza per le vigne.
+19)
+
+Ora Dipartimento dell'economia pubblica e socialità
+
+27
+
+210.100
 3
+
 Il diritto di sollevare opposizione contro la violazione delle norme sulle distanze si
 prescrive dopo cinque anni a contare dalla piantagione. Le disposizioni del presente
 articolo valgono per analogia per le piante e gli arbusti selvatici.
@@ -1450,10 +1450,6 @@ d'uso, il proprietario dell'edificio ha il diritto di chiedere in ogni momento i
 Questo diritto non sussiste se gli alberi hanno, dalla parete perimetrale dell'edificio,
 una distanza uguale alla loro altezza oppure se il loro mantenimento è d'interesse
 pubblico.
-
-28
-
-210.100
 Art. 98
 
 IX. Muri tagliafuoco
@@ -1479,7 +1475,12 @@ Art. 99
 Ognuno dei due comproprietari, nei limiti della legge, ha il diritto, a proprie spese,
 di innalzare il muro tagliafuoco oppure di spingerlo più profondamente nel suolo. Se
 il vicino costruisce a ridosso del nuovo muro, dovrà pagare il rispettivo importo delle spese a norma dell'articolo 98 capoverso 3 della presente legge.
+
+28
+
+210.100
 2
+
 Se le esigenze di una nuova costruzione o di una trasformazione lo richiedono, il
 proprietario che costruisce può demolire il muro tagliafuoco esistente e sostituirlo
 con uno nuovo. Egli dovrà assumersi da solo le spese e usare all'occorrenza sul proprio fondo il suolo necessario per lo spessore maggiore del muro. Egli deve risarcire
@@ -1498,12 +1499,7 @@ X. Muri di sostegno
 1
 I muri di sostegno per la salvaguardia del terreno con soprassuolo appartengono al
 proprietario del fondo sul quale vennero eretti e a lui compete la loro manutenzione. *
-
-29
-
-210.100
 2
-
 Se un muro di sostegno venne eretto sul confine, esso è da ritenersi parte costitutiva del fondo appartenente al proprietario che l'ha costruito, se non è stato convenuto
 diversamente. Se non si può sapere con sicurezza, nè mediante prove nè dalla funzione del muro di sostegno, da quale proprietario del fondo esso è stato eretto, si presume che sia in comproprietà dei vicini.
 3
@@ -1530,6 +1526,9 @@ Si presume che le recinzioni dei fondi chiusi da ogni lato siano accessori dei m
 Riguardo alle recinzioni che racchiudono fondi dal lato delle strade, dalle piazze
 pubbliche, dei boschi e dei pascoli comunali, si presume che esse facciano parte del
 fondo recintato.
+29
+
+210.100
 Art. 102
 XII. Ciglioni e fossi
 1
@@ -1546,12 +1545,7 @@ Art. 104
 XIV. Diritti di passaggio per arare
 1
 Chi coltiva terreno come campo, ha il diritto di sorpassare e di oltrepassare per arare.
-
-30
-
-210.100
 2
-
 Il diritto di sorpassare consente a colui che ne ha il diritto di sconfinare nell'arare
 sulla lunghezza del proprio campo nel fondo attiguo con metà del traino e del veicolo.
 3
@@ -1574,6 +1568,10 @@ risarcimento, esigere dai proprietari dei fondi inferiori di permettere il trans
 2
 L'estrazione del legname mediante risine dovrà avvenire d'inverno se fattibile e in
 modo che arrechi il minor danno possibile ai fondi inferiori.
+
+30
+
+210.100
 Art. 106
 XVI. Sentieri campestri c forestali
 1
@@ -1585,10 +1583,6 @@ proprietari partecipano alla costruzione. Altri proprietari di fondi possono acq
 in un secondo tempo i codiritti mediante compera.
 3
 Restano riservate le disposizioni concernenti le migliorie del suolo.
-
-31
-
-210.100
 Art. 107
 XVII. Vie d'inverno
 1
@@ -1615,31 +1609,27 @@ Ogni proprietario di fondi può richiedere l'intervento del giudice unico presso
 per una nuova demarcazione. Il giudice unico presso il tribunale regionale deve invitare tutti i vicini confinanti interessati e all'occorrenza un geometra alla seduta di so pralluogo. Egli deve redigere un verbale e fissarvi in modo particolare il risultato
 della trattativa. Il verbale deve essere sottoscritto da lui e dai partecipanti alle tratta tive. L'accertamento dei confini stabiliti in tal modo è vincolante per tutti gli interessati debitamente citati, riservata la comprova della sua inesattezza anche per coloro
 che non hanno ottemperato alla citazione senza motivo sufficiente. *
+
+31
+
+210.100
 3
-L'impugnazione si conforma al Codice di procedura civile21). *
+
+L'impugnazione si conforma al Codice di procedura civile20). *
+
 Art. 110
 III. Terminazione in sede di misurazione
 1
 Per la terminazione e la rettifica dei confini in sede di misurazione catastale fanno
 stato le norme federali e cantonali.
 Art. 111
+IV. Archivi pubblici *
 1
 …*
 2
 …*
-
-21)
-
-32
-
-RS 272
-
-IV. Archivi pubblici *
-
-210.100
 3
-
-Il Governo può regolare mediante ordinanza 22)) l'amministrazione degli archivi
+Il Governo può regolare mediante ordinanza 21)) l'amministrazione degli archivi
 pubblici. Esso è autorizzato ad adottare misure allo scopo di rendere accessibili alla
 ricerca gli archivi dei comuni nonché degli enti e delle istituzioni di diritto pubblico.
 4
@@ -1672,7 +1662,17 @@ se con ciò il livello o il corso delle acque pubbliche viene pregiudicato in mo
 se la deviazione deve avvenire fuori dei confini cantonali.
 2
 Il Governo può, per motivi d'interesse pubblico, rifiutare l'autorizzazione o subordinarla a condizioni cautelari.
+20)
+21)
+
+32
+
+RS 272
+CSC 490.150
+
+210.100
 3
+
 Il presente articolo è applicabile anche alle acque pubbliche, riservate le disposizioni diverse del diritto pubblico.
 Art. 114
 III. Ruscelli privati
@@ -1682,13 +1682,6 @@ a danno di un altro cointeressato.
 2
 I proprietari sono tenuti a cedere l'acqua eccedente a proprietari di altri fondi, in
 quanto questa sia necessaria per la loro coltivazione e specialmente anche per l'irrigazione. Restano riservati rapporti giuridici esistenti, deroganti da ciò.
-22)
-
-CSC 490.150
-
-33
-
-210.100
 Art. 115
 IV. Sorgenti d'acqua minerale
 1
@@ -1724,7 +1717,12 @@ Esse si considerano proprietà del comune politico sul cui territorio si trovano
 le strade appartenenti allo Stato.
 3
 Ai fiumi e ai ruscelli sono parificate le sorgenti che hanno una portata tale che il loro deflusso dalle origini ha il carattere di un ruscello o di un fiume.
+
+33
+
+210.100
 4
+
 Se il territorio di due comuni è separato da acque o strade, si presume che la loro linea di mezzo costituisca il confine tra il territorio e la proprietà dei due comuni.
 Art. 120
 b) Uso pubblico e godimento particolare
@@ -1734,10 +1732,6 @@ all'uso pubblico.
 2
 Fintanto che queste cose servono all'uso pubblico, non si possono acquistare su di
 esse diritti particolari di godimento di fronte all'ente pubblico, se non in virtù di concessioni. È esclusa l'occupazione o la prescrizione acquisitiva.
-
-34
-
-210.100
 Art. 121
 V. Acqua freatica
 1
@@ -1766,7 +1760,15 @@ Art. 123
 Il proprietario gravato ha il diritto di riscattare il diritto di pascolo contro piena in dennità.
 2
 Restano riservate le disposizioni della legislazione forestale concernenti il riscatto
-per motivi di polizia forestale.23)
+per motivi di polizia forestale.22)
+
+22)
+
+34
+
+Vedi art. 21 legge forestale, CSC 920.100 e art. 17 OCFo, CSC 920.110
+
+210.100
 Art. 124
 3. Riscatto contro cessioni di terreno
 1
@@ -1775,14 +1777,6 @@ altro comune o consorzio, la corporazione a cui spetta questo diritto è tenuta 
 dell'immobile gravato.
 2
 Il medesimo diritto compete inoltre ai proprietari privati di alpi, i quali abbisognano di un rifugio contro la neve per il loro bestiame.
-
-23)
-
-Vedi art. 21 legge forestale, CSC 920.100 e art. 17 OCFo, CSC 920.110
-
-35
-
-210.100
 Art. 125
 
 II. Diritto di far legna
@@ -1802,7 +1796,7 @@ Sono riservate le disposizioni della legislazione forestale.
 Art. 127
 III. Diritto di raccogliere strame
 1
-I diritti di raccogliere strame possono essere esercitati soltanto nei limiti delle norme della polizia forestale.24)
+I diritti di raccogliere strame possono essere esercitati soltanto nei limiti delle norme della polizia forestale.23)
 2
 Per il riscatto di tale diritto è applicabile per analogia l'articolo 126 della presente
 legge.
@@ -1818,7 +1812,15 @@ Il riscatto del pascolo pubblico su fondi privati è garantito.
 Ogni comune può decidere il riscatto del pascolo pubblico per il suo territorio o,
 dove ci sono motivi speciali, anche solo per una parte dello stesso. Fino a tanto che
 non è avvenuto il riscatto generale, è compito dei proprietari dei fondi riscattati pro teggerli mediante recinzione o altre opere dalla pascolazione pubblica.
+23)
+
+Vedi art. 42 seg. legge forestale, CSC 920.100
+
+35
+
+210.100
 4
+
 I proprietari i cui fondi sono stati riscattati dal pascolo pubblico, possono essere
 esclusi dal comune dalla partecipazione al traso con quella parte del loro bestiame
 che corrisponde alla diminuzione del terreno soggetto al pascolo pubblico, avvenuta
@@ -1828,18 +1830,12 @@ Nei comuni dove il pascolo pubblico serve al bene comune, esso potrà essere int
 redento mediante riscatto. La decisione del Governo è definitiva. L'introduzione può
 essere decisa solo con il consenso di due terzi di tutti i proprietari di fondi, ai quali
 appartengono almeno i due terzi del terreno soggetto al pascolo pubblico. *
-24)
 
-36
-
-Vedi art. 42 seg. legge forestale, CSC 920.100
-
-210.100
 2.4.8. Del pegno immobiliare
 Art. 129
 I. Purgazione delle ipoteche
 1
-Sono applicabili le prescrizioni del CC25) concernenti la purgazione delle ipoteche
+Sono applicabili le prescrizioni del CC24) concernenti la purgazione delle ipoteche
 (art. 828 e 829).
 Art. 130
 
@@ -1859,35 +1855,37 @@ Un'ipoteca legale sussiste:
 per le imposte relative ai fondi sull'incremento del valore, sul trapasso di pro prietà e su quella fondiaria del Cantone, dei comuni e delle ulteriori corporazioni i diritto pubblico;
 2. * per le spese dei provvedimenti sostitutivi del comune e del Cantone ai sensi
 dell'articolo 73 capoverso 3, articolo 79 capoverso 4, articolo 84 capoverso 3 e
-articolo 94 capoverso 3 della legge cantonale sulla pianificazione territoriale26);
+articolo 94 capoverso 3 della legge cantonale sulla pianificazione territoriale25);
 3. * per le tasse sul plusvalore determinate dai comuni in virtù dell'articolo 19m
 della legge cantonale sulla pianificazione territoriale.
 2
 Un'ipoteca legale che prevale su tutti gli altri pegni sussiste:
 1. * per i premi dell'Assicurazione fabbricati dovuti dal proprietario del fondo;
-2. * per i contributi dovuti da immobili ed edifici a imprese di utilità pubblica (correzioni di fiumi, arginamenti di torrenti, impianti viari, acquedotti, canalizzazioni, impianti elettrici, pianificazioni di quartiere, ricomposizioni particellari
-e simili) fatta eccezione per le periodiche tasse di utilizzazione;
+
+24)
+25)
+
+36
+
+RS 210
+CSC 801.100
+
+210.100
+2. *
+
 3.
-per i contributi dovuti dal proprietario del fondo giusta l'articolo 33 della legge sulle bonifiche fondiarie.27)
+
+per i contributi dovuti da immobili ed edifici a imprese di utilità pubblica (correzioni di fiumi, arginamenti di torrenti, impianti viari, acquedotti, canalizzazioni, impianti elettrici, pianificazioni di quartiere, ricomposizioni particellari
+e simili) fatta eccezione per le periodiche tasse di utilizzazione;
+per i contributi dovuti dal proprietario del fondo giusta l'articolo 33 della legge sulle bonifiche fondiarie.26)
+
 Art. 132
 3. Costituzione e durata
 1
 L'ipoteca legale si costituisce con il credito di diritto pubblico, ma si estingue se
 entro due anni dalla data di scadenza non viene iscritta a registro fondiario. Per
 l'aumento di valore accertato con l'imposta sul reddito, sugli utili o l'imposta supplementare nonché per l'imposta sugli immobili la scadenza è di due anni. *
-25)
-
-RS 210
-CSC 801.100
-27)
-CSC 915.100
-26)
-
-37
-
-210.100
 2
-
 La sospensione degli atti esecutivi, la moratoria o l'impugnazione del credito da garantire non sospendono la decorrenza dei termini.
 3
 Se il credito si estingue mediante ammortamento, prescrizione, condono o in altro
@@ -1915,7 +1913,16 @@ Art. 134
 1
 L'annotazione e l'iscrizione dell'ipoteca vengono cancellate su autorizzazione
 dell'avente diritto oppure su disposizione del giudice.
+
+26)
+
+CSC 915.100
+
+37
+
+210.100
 2
+
 Chi fa valere un interesse tutelabile, può esigere la cancellazione dell'ipoteca. Se
 l'avente diritto si rifiuta di autorizzare la totale o parziale cancellazione, entro il ter mine di 30 giorni egli deve emanare una relativa decisione impugnabile.
 Art. 135 *
@@ -1931,9 +1938,6 @@ bestiame, in cui vengono designati i circoli e i funzionari.
 2
 Il Governo è competente per emanare un'ordinanza sull'esercizio del prestito a pegno e del mestiere di rigattiere.
 
-38
-
-210.100
 2.4.10. Del registro fondiario
 Art. 137 *
 
@@ -1966,9 +1970,11 @@ un certificato di abilitazione. L'organo di vigilanza può accordare eccezioni.
 L'organo di vigilanza rilascia il certificato di abilitazione o riconosce certificati
 equivalenti.
 Art. 139a *
+38
 
 …
 
+210.100
 Art. 140 *
 4. Segretezza
 1
@@ -1977,7 +1983,7 @@ Art. 141 *
 5. Ricusa
 1
 Per gli ufficiali del registro fondiario e per i loro supplenti valgono i motivi
-d'incompatibilità e di ricusa della legge sul notariato28).
+d'incompatibilità e di ricusa della legge sul notariato27).
 2
 In presenza di un motivo di ricusa, la persona interessata si ricusa d'ufficio o su richiesta.
 3
@@ -1985,20 +1991,13 @@ Se l'ufficiale del registro fondiario e i supplenti sono contemporaneamente in s
 di ricusa, l'organo di vigilanza designa un supplente straordinario.
 4
 L'organo di vigilanza decide in caso di controversie in merito alla ricusa.
-28)
-
-CSC 210.300
-
-39
-
-210.100
 Art. 142 *
 
 6. Rimedi giuridici
 a) Diritto procedurale
 1
 Fatte salve disposizioni diverse, per la procedura di impugnazione vale la legge
-sulla giustizia amministrativa29).
+sulla giustizia amministrativa28).
 Art. 143 *
 b) Impugnazione di decisioni dell'ufficio del registro fondiario
 1
@@ -2006,8 +2005,8 @@ Contro decisioni dell'ufficio del registro fondiario è data facoltà di ricorso
 l'organo di vigilanza.
 2
 Le decisioni su ricorso dell'organo di vigilanza possono essere impugnate entro 30
-giorni al Tribunale cantonale. Fanno eccezione le decisioni in questioni concernenti
-le tasse. La procedura si conforma al Codice di procedura civile.
+giorni al Tribunale d'appello. Fanno eccezione le decisioni in questioni concernenti
+le tasse. La procedura si conforma al Codice di procedura civile. *
 
 2.5. … *
 2.5.1. … *
@@ -2020,6 +2019,15 @@ dell'ufficio del registro fondiario.
 Le tasse sono calcolate in base all'onere richiesto e all'importanza della pratica. Esse ammontano nel singolo caso ad al massimo 20 000 franchi.
 3
 Le tasse per il registro fondiario vengono devolute al circondario del registro fondiario.
+27)
+28)
+
+CSC 210.300
+CSC 370.100
+
+39
+
+210.100
 Art. 145 *
 
 II. Tenuta del registro fondiario
@@ -2033,14 +2041,6 @@ Art. 145a * 2. Restrizioni della proprietà fondate sul diritto pubblico
 Le restrizioni di diritto pubblico cantonale e comunale decise per un determinato
 fondo che limitano durevolmente l'uso del fondo o la facoltà di disporne o che impongono durevolmente al proprietario un obbligo inerente al fondo devono essere
 menzionate nel registro fondiario.
-
-29)
-
-40
-
-CSC 370.100
-
-210.100
 Art. 145b * 3. Obbligo di conservazione
 1
 Gli atti del registro fondiario cartaceo devono essere conservati in modo opportuno
@@ -2070,6 +2070,9 @@ Art. 146a * 2. Disponibilità dei dati
 1
 I circondari del registro fondiario mettono a disposizione i loro dati del registro
 fondiario per l'allestimento e l'esercizio di sistemi d'informazione elettronici ammessi.
+40
+
+210.100
 Art. 146b * 3. Portale d'informazione elettronico
 1
 In base a particolari accordi, il servizio specializzato rilascia alle persone o alle istituzioni aventi diritto in virtù del diritto federale l'autorizzazione all'accesso elettronico nella procedura di richiamo.
@@ -2079,10 +2082,6 @@ dei dati e revoca immediatamente il diritto d'accesso in caso di ottenimento abu
 o elaborazione abusiva dei dati.
 3
 Con domanda scritta al servizio specializzato, i proprietari fondiari possono richiedere di prendere visione dei protocolli concernenti i loro fondi.
-
-41
-
-210.100
 Art. 146c * 4. Accesso pubblico per via elettronica *
 1
 Il Cantone rende pubblicamente accessibili per via elettronica i dati del libro mastro ottenibili senza far valere un interesse. *
@@ -2117,6 +2116,9 @@ b)
 la verifica dei diritti iscritti e il loro trasferimento nello stato aggiornato nel registro fondiario federale;
 c)
 la cancellazione di diritti non idonei all'iscrizione e di quelli decaduti.
+41
+
+210.100
 Art. 147a * 2. Disposizione
 1
 L'organo di vigilanza stabilisce l'inizio e il comprensorio della procedura d'introduzione.
@@ -2126,12 +2128,7 @@ il registro fondiario.
 Art. 147b * 3. Procedura
 1
 Il comune incarica l'ufficio del registro fondiario di introdurre il registro fondiario.
-
-42
-
-210.100
 2
-
 L'ufficio del registro fondiario emana una grida per la notificazione per l'iscrizione,
 la modifica o la cancellazione di diritti e li aggiorna. Se l'introduzione del registro
 fondiario avviene in base all'acquisto della proprietà a seguito di un raggruppamento
@@ -2163,7 +2160,7 @@ dei vigenti registri dei beni immobili e delle servitù e con la tenuta dei prot
 Per l'impianto e la tenuta delle istituzioni cantonali del registro fondiario sono applicabili per analogia le prescrizioni sull'impianto e sulla tenuta del registro fondiario federale. I registri dei beni immobili e delle servitù possono essere tenuti tramite
 supporti informatici.
 
-43
+42
 
 210.100
 3. Titolo finale
@@ -2209,7 +2206,7 @@ tribunale regionale di disporre la garanzia dei beni da essa apportati nel caso 
 marito rifiuti la stessa. *
 2
 Fanno stato le disposizioni sulla procedura per la tutela del matrimonio.
-44
+43
 
 210.100
 Art. 153
@@ -2241,10 +2238,9 @@ I supplenti degli ufficiali del registro fondiario che sono in carica al momento
 dell'entrata in vigore della presente revisione parziale e che non dispongono di un
 certificato di abilitazione devono presentare una domanda di autorizzazione eccezionale entro tre mesi dall'entrata in vigore.
 Art. 156 *
+Art. 157
 
 …
-
-Art. 157
 
 3. Effetti del registro fondiario
 a) giusta l'art. 46 Titolo finale
@@ -2252,7 +2248,7 @@ a) giusta l'art. 46 Titolo finale
 Nei comuni dove esistono già delle prescrizioni di forma che, completate o meno,
 sono state dichiarate sufficienti dal Consiglio federale ai sensi dell'articolo 46 del Titolo finale, queste forme avranno tutti gli effetti del registro fondiario stesso.
 
-45
+44
 
 210.100
 Art. 158
@@ -2296,37 +2292,37 @@ volontà o del contratto successorio al giudice competente per la notifica.
 Art. 161
 I. Entrata in vigore
 1
-Il Governo fissa la data dell'entrata in vigore 30) della presente legge dopo la sua accettazione da parte del Popolo.
-30)
-
-46
+Il Governo fissa la data dell'entrata in vigore 29) della presente legge dopo la sua accettazione da parte del Popolo.
+29)
 
 Dichiarata in vigore per il 1° ott. 1994 con DG del 27 giu. 1994
+
+45
 
 210.100
 Art. 162
 II. Abrogazioni
 1
 A tal data sono abrogati tutti gli atti legislativi in coraddizione alla presente legge,
-segnatamente la legge del 5 marzo 194431) d'introduzione al codice civile (LICC).
+segnatamente la legge del 5 marzo 194430) d'introduzione al codice civile (LICC).
 2
 Se in atti legislativi vigenti è fatto riferimento a disposizioni abrogate dalla presente legge, vengono applicate le relative disposizioni della presente legge o dell'ordi nanza emanata con la stessa.
 Art. 163 *
 III. Modifica di atti normativi
 1
-La modifica di leggi è disciplinata nell'appendice32).
+La modifica di leggi è disciplinata nell'appendice31).
 2
 Se ordinanze del Gran Consiglio che non corrispondono alle prescrizioni dell'articolo 32 capoverso 1 della Costituzione cantonale non si trovano in accordo con la
 revisione parziale del Codice civile svizzero del 19 dicembre 2008 (Protezione degli
 adulti, diritto delle persone e diritto della filiazione), il Gran Consiglio le può modificare tramite ordinanza.
 
+30)
 31)
-32)
+
+46
 
 PDG 222
 L'appendice non è contenuta nella CSC, vedi FUC 2011, pag. 4330 segg.
-
-47
 
 210.100
 
@@ -2394,8 +2390,6 @@ Decisione
 16.06.2010
 16.06.2010
 
-48
-
 Entrata in vigore
 01.10.1994
 25.06.1995
@@ -2604,6 +2598,8 @@ Rimando AGS
 2010, 2483
 2010, 2483
 
+47
+
 210.100
 Decisione
 16.06.2010
@@ -2672,6 +2668,8 @@ Decisione
 11.06.2014
 11.06.2014
 11.06.2014
+
+48
 
 Entrata in vigore
 01.01.2011
@@ -2911,8 +2909,6 @@ Rimando AGS
 2010, 2483
 -
 
-49
-
 210.100
 Decisione
 11.06.2014
@@ -2981,8 +2977,6 @@ Decisione
 18.02.2021
 18.02.2021
 18.02.2021
-
-50
 
 Entrata in vigore
 01.01.2015
@@ -3252,6 +3246,8 @@ Rimando AGS
 2021-021
 2021-021
 
+49
+
 210.100
 Decisione
 18.02.2021
@@ -3320,6 +3316,8 @@ Decisione
 18.02.2021
 18.02.2021
 18.02.2021
+
+50
 
 Entrata in vigore
 01.01.2022
@@ -3593,8 +3591,6 @@ Rimando AGS
 2021-021
 2021-021
 
-51
-
 210.100
 Decisione
 18.02.2021
@@ -3630,8 +3626,13 @@ Decisione
 26.08.2021
 26.08.2021
 27.08.2021
-
-52
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 Entrata in vigore
 01.01.2022
@@ -3667,6 +3668,13 @@ Entrata in vigore
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elemento
 Art. 59b cpv. 1, k)
@@ -3702,6 +3710,13 @@ Art. 146c
 Art. 146c cpv. 1
 Art. 146c cpv. 2
 Art. 15a cpv. 2
+Art. 14 cpv. 1
+Art. 15 cpv. 3
+Art. 16 cpv. 3
+Art. 20d cpv. 2
+Art. 25a cpv. 2
+Art. 60 cpv. 1
+Art. 143 cpv. 2
 
 Cambiamento
 modifica
@@ -3737,6 +3752,13 @@ modifica titolo
 modifica
 modifica
 abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 
 Rimando AGS
 2021-021
@@ -3772,6 +3794,15 @@ Rimando AGS
 2021-042
 2021-042
 2021-049
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+
+51
 
 210.100
 
@@ -3793,6 +3824,7 @@ Art. 11
 Art. 12
 Art. 13
 Art. 14 cpv. 1
+Art. 14 cpv. 1
 Art. 14 cpv. 2, 1.
 Art. 14 cpv. 2, 2.
 Art. 14 cpv. 2, 4.
@@ -3806,10 +3838,12 @@ Art. 15 cpv. 1, 3.
 Art. 15 cpv. 1, 4.
 Art. 15 cpv. 2
 Art. 15 cpv. 3
+Art. 15 cpv. 3
 Art. 15a
 Art. 15a cpv. 2
 Art. 16 cpv. 1
 Art. 16 cpv. 2
+Art. 16 cpv. 3
 Art. 16 cpv. 3
 Art. 16 cpv. 3
 Titolo 1.2.
@@ -3828,16 +3862,15 @@ Art. 20b
 Art. 20c
 Art. 20d
 Art. 20d cpv. 2
+Art. 20d cpv. 2
 Art. 21
 Art. 21 cpv. 1
 Art. 21 cpv. 2
 Art. 21 cpv. 3
 Art. 21 cpv. 4
 Art. 21a
-Art. 22
-Art. 23
-Art. 24 cpv. 3
-Art. 25
+
+52
 
 Decisione
 12.06.1994
@@ -3856,6 +3889,7 @@ Decisione
 16.06.2010
 20.10.2004
 31.08.2006
+14.06.2022
 12.03.2000
 06.12.2006
 12.03.2000
@@ -3869,12 +3903,14 @@ Decisione
 06.12.2006
 16.06.2010
 16.06.2010
+14.06.2022
 27.08.2009
 27.08.2021
 31.08.2006
 31.08.2006
 16.06.2010
 20.10.2015
+14.06.2022
 18.10.2004
 18.10.2004
 20.10.2004
@@ -3891,16 +3927,13 @@ Decisione
 20.10.2004
 20.10.2004
 16.06.2010
+14.06.2022
 22.10.2007
 22.10.2007
 22.10.2007
 31.08.2006
 31.08.2006
 31.08.2006
-31.08.2006
-22.10.2007
-22.10.2007
-22.10.2007
 
 Entrata in vigore
 01.10.1994
@@ -3919,6 +3952,7 @@ Entrata in vigore
 01.01.2011
 01.01.2005
 01.01.2007
+01.01.2025
 01.01.2001
 01.04.2007
 01.01.2001
@@ -3932,12 +3966,14 @@ Entrata in vigore
 01.04.2007
 01.01.2011
 01.01.2011
+01.01.2025
 01.01.2010
 01.01.2022
 01.01.2007
 01.01.2007
 01.01.2011
 01.01.2017
+01.01.2025
 01.05.2005
 01.05.2005
 01.01.2005
@@ -3954,16 +3990,13 @@ Entrata in vigore
 01.01.2005
 01.01.2005
 01.01.2011
+01.01.2025
 01.01.2008
 01.01.2008
 01.01.2008
 01.07.2007
 01.07.2007
 01.07.2007
-01.07.2007
-01.01.2008
-01.01.2008
-01.01.2008
 
 Cambiamento
 prima versione
@@ -3986,9 +4019,11 @@ modifica
 modifica
 modifica
 modifica
+modifica
 introduzione
 modifica
 introduzione
+modifica
 modifica
 modifica
 modifica
@@ -4002,6 +4037,7 @@ abrogazione
 modifica
 modifica
 modifica
+modifica
 abrogazione
 modifica
 modifica
@@ -4016,6 +4052,7 @@ modifica
 introduzione
 introduzione
 introduzione
+modifica
 modifica
 modifica titolo
 modifica
@@ -4023,10 +4060,6 @@ modifica
 modifica
 abrogazione
 introduzione
-modifica titolo
-abrogazione
-modifica
-abrogazione
 
 Rimando AGS
 2016-001
@@ -4043,6 +4076,7 @@ Rimando AGS
 2010, 2483
 2010, 2483
 2006, 3311
+2023-008
 2006, 4885
 2010, 2483
 2010, 2483
@@ -4051,27 +4085,32 @@ Rimando AGS
 2006, 4885
 2010, 2483
 2010, 2483
+2023-008
 2021-049
 2006, 3311
 2006, 3311
 2010, 2483
 2016-001
+2023-008
 2006, 3311
 2015-005
 2006, 3311
 2015-005
 2015-005
 2015-005
-01.01.2011
+2023-008
 -
-
-53
 
 210.100
 Elemento
+Art. 22
+Art. 23
+Art. 24 cpv. 3
+Art. 25
 Art. 25a
 Art. 25a
 Art. 25a cpv. 1
+Art. 25a cpv. 2
 Art. 25a cpv. 2
 Art. 32 cpv. 3
 Art. 32 cpv. 5
@@ -4130,19 +4169,17 @@ Art. 48 cpv. 1
 Art. 48 cpv. 2
 Art. 48 cpv. 3
 Art. 49 cpv. 1
-Art. 50 cpv. 1
-Art. 50a cpv. 1
-Art. 50b cpv. 1
-Art. 50c
-Art. 51
-
-54
 
 Decisione
+31.08.2006
+22.10.2007
+22.10.2007
+22.10.2007
 25.06.1995
 31.08.2006
 22.10.2007
 16.06.2010
+14.06.2022
 31.08.2006
 31.08.2006
 07.12.2011
@@ -4200,17 +4237,17 @@ Decisione
 18.02.2021
 18.02.2021
 18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
 
 Entrata in vigore
+01.07.2007
+01.01.2008
+01.01.2008
+01.01.2008
 25.06.1995
 01.07.2007
 01.01.2008
 01.01.2011
+01.01.2025
 01.01.2007
 01.01.2007
 01.01.2013
@@ -4268,13 +4305,12 @@ Entrata in vigore
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.07.2021
-01.01.2022
 
 Cambiamento
+modifica titolo
+abrogazione
+modifica
+abrogazione
 introduzione
 modifica titolo
 modifica
@@ -4284,6 +4320,7 @@ modifica
 modifica
 modifica
 modifica
+modifica
 modifica titolo
 modifica
 modifica
@@ -4336,14 +4373,11 @@ modifica
 modifica
 modifica
 modifica
-modifica
-modifica
-modifica
-introduzione
-modifica titolo
 
 Rimando AGS
+01.01.2011
 2010, 2483
+2023-008
 2006, 3311
 2006, 3311
 2021-021
@@ -4400,14 +4434,16 @@ Rimando AGS
 2021-021
 2021-021
 2021-021
-2021-021
-2021-021
-2021-021
-2021-021
-2021-021
+
+53
 
 210.100
 Elemento
+Art. 50 cpv. 1
+Art. 50a cpv. 1
+Art. 50b cpv. 1
+Art. 50c
+Art. 51
 Art. 51 cpv. 1, a)
 Art. 51 cpv. 1, a), 1.
 Art. 51 cpv. 1, a), 2.
@@ -4454,6 +4490,7 @@ Art. 59c cpv. 1, a)
 Art. 59c cpv. 1, c)
 Art. 59c cpv. 1, e)
 Art. 59c cpv. 1, f)
+Art. 60 cpv. 1
 Art. 60 cpv. 2
 Art. 60 cpv. 3
 Art. 60 cpv. 4
@@ -4468,14 +4505,15 @@ Art. 63a cpv. 5
 Art. 63a cpv. 6
 Art. 63a cpv. 7
 Art. 63a bis
-Art. 63a ter
-Art. 63b
-Art. 63b
-Art. 64 cpv. 2
-Art. 66 cpv. 1, a)
-Art. 66 cpv. 1, d)
+
+54
 
 Decisione
+18.02.2021
+18.02.2021
+18.02.2021
+18.02.2021
+18.02.2021
 18.02.2021
 18.02.2021
 18.02.2021
@@ -4522,6 +4560,7 @@ Decisione
 18.02.2021
 18.02.2021
 18.02.2021
+14.06.2022
 18.02.2021
 18.02.2021
 18.02.2021
@@ -4532,18 +4571,17 @@ Decisione
 18.02.2021
 18.02.2021
 18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-18.02.2021
-02.09.2016
 18.02.2021
 18.02.2021
 18.02.2021
 18.02.2021
 
 Entrata in vigore
+01.01.2022
+01.01.2022
+01.01.2022
+01.07.2021
+01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
@@ -4590,6 +4628,7 @@ Entrata in vigore
 01.01.2022
 01.01.2022
 01.01.2022
+01.01.2025
 01.01.2022
 01.01.2022
 01.01.2022
@@ -4600,12 +4639,6 @@ Entrata in vigore
 01.01.2022
 01.01.2022
 01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2022
-01.01.2018
 01.01.2022
 01.01.2022
 01.01.2022
@@ -4615,6 +4648,11 @@ Cambiamento
 modifica
 modifica
 modifica
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
 modifica
 modifica
 modifica
@@ -4660,6 +4698,7 @@ modifica
 abrogazione
 modifica
 modifica
+modifica
 introduzione
 introduzione
 modifica
@@ -4672,14 +4711,13 @@ introduzione
 introduzione
 introduzione
 introduzione
-introduzione
-introduzione
-modifica titolo
-modifica
-modifica
-modifica
 
 Rimando AGS
+2021-021
+2021-021
+2021-021
+2021-021
+2021-021
 2021-021
 2021-021
 2021-021
@@ -4726,6 +4764,7 @@ Rimando AGS
 2021-021
 2021-021
 2021-021
+2023-008
 2021-021
 2021-021
 2021-021
@@ -4740,17 +4779,15 @@ Rimando AGS
 2021-021
 2021-021
 2021-021
-2021-021
-2017-023
-2021-021
-2021-021
-2021-021
-2021-021
-
-55
 
 210.100
 Elemento
+Art. 63a ter
+Art. 63b
+Art. 63b
+Art. 64 cpv. 2
+Art. 66 cpv. 1, a)
+Art. 66 cpv. 1, d)
 Art. 66 cpv. 1, e)
 Art. 69
 Art. 70 cpv. 1
@@ -4811,16 +4848,14 @@ Art. 131 cpv. 2, 2.
 Art. 132 cpv. 1
 Art. 135
 Art. 137
-Art. 138
-Art. 139
-Art. 139a
-Art. 140
-Art. 141
-Art. 142
-
-56
 
 Decisione
+18.02.2021
+02.09.2016
+18.02.2021
+18.02.2021
+18.02.2021
+18.02.2021
 18.02.2021
 16.06.2010
 16.06.2010
@@ -4881,14 +4916,14 @@ Decisione
 15.06.2010
 26.11.2000
 11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
-11.06.2014
 
 Entrata in vigore
+01.01.2022
+01.01.2018
+01.01.2022
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2022
 01.01.2011
 01.01.2011
@@ -4949,14 +4984,14 @@ Entrata in vigore
 01.01.2011
 01.01.2001
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 
 Cambiamento
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
 modifica
 revisione totale
 modifica
@@ -5017,14 +5052,14 @@ modifica
 modifica
 abrogazione
 revisione totale
-revisione totale
-revisione totale
-abrogazione
-revisione totale
-revisione totale
-revisione totale
 
 Rimando AGS
+2021-021
+2017-023
+2021-021
+2021-021
+2021-021
+2021-021
 2021-021
 2010, 2483
 2010, 2483
@@ -5063,9 +5098,18 @@ Rimando AGS
 2019-001
 -
 
+55
+
 210.100
 Elemento
+Art. 138
+Art. 139
+Art. 139a
+Art. 140
+Art. 141
+Art. 142
 Art. 143
+Art. 143 cpv. 2
 Titolo 2.5.
 Titolo 2.5.1.
 Art. 144
@@ -5099,8 +5143,17 @@ Titolo 3.1.5.
 Art. 160a
 Art. 163
 
+56
+
 Decisione
 11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+14.06.2022
 16.06.2010
 16.06.2010
 11.06.2014
@@ -5136,6 +5189,13 @@ Decisione
 
 Entrata in vigore
 01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2025
 01.01.2011
 01.01.2011
 01.01.2015
@@ -5171,6 +5231,13 @@ Entrata in vigore
 
 Cambiamento
 revisione totale
+revisione totale
+abrogazione
+revisione totale
+revisione totale
+revisione totale
+revisione totale
+modifica
 abrogazione
 abrogazione
 revisione totale
@@ -5205,6 +5272,7 @@ introduzione
 revisione totale
 
 Rimando AGS
+2023-008
 2010, 2483
 2010, 2483
 2021-042
@@ -5217,5 +5285,3 @@ Rimando AGS
 2010, 2483
 2010, 2483
 -
-
-57
