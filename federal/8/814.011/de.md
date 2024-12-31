@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)"
 short: "UVPV"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20220801/de/xml/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20220801-de-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20250101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Umweltverträglichkeitsprüfung
 
 (UVPV)
 
-vom 19. Oktober 1988 (Stand am 1. August 2022)
+vom 19. Oktober 1988 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -169,9 +169,9 @@ Der Gesuchsteller muss den Bericht zusammen mit den Unterlagen bei der Einleitun
 
 <sup>2</sup> Stellt sie Mängel fest, so beantragt sie der zuständigen Behörde, vom Gesuchsteller ergänzende Abklärungen zu verlangen oder Experten beizuziehen.
 
-<sup>3</sup> Sie beurteilt, ob die geplante Anlage den Vorschriften über den Schutz der Umwelt (Art. 3) entspricht. Bei Projekten, zu denen nach dem Anhang das BAFU anzuhören ist, nimmt dieses eine summarische Beurteilung vor.*[^22]*
+<sup>3</sup> Sie beurteilt, ob die geplante Anlage den Vorschriften über den Schutz der Umwelt (Art. 3) entspricht. Bei Projekten, zu denen nach dem Anhang das BAFU anzuhören ist, nimmt dieses eine summarische Beurteilung vor.[^22]
 
-<sup>4</sup> Die Umweltschutzfachstelle teilt das Ergebnis ihrer Beurteilung der zuständigen Behörde mit; wenn nötig beantragt sie Auflagen und Bedingungen.*[^23]*
+<sup>4</sup> Die Umweltschutzfachstelle teilt das Ergebnis ihrer Beurteilung der zuständigen Behörde mit; wenn nötig beantragt sie Auflagen und Bedingungen.[^23]
 
 ###### Art. 13a[^24]
 
@@ -266,7 +266,14 @@ Stellt die zuständige Behörde fest, dass die Verwirklichung eines Projektes ei
 
 ###### Art. 22[^40] Koordination mit Subventionsentscheiden
 
-<sup>1</sup> Stellt die zuständige kantonale Behörde fest, dass ein Projekt voraussichtlich nur mit einer Subvention des Bundes verwirklicht werden kann, die einzeln gewährt wird, so holt sie vor ihrem Entscheid die Stellungnahme der Subventionsbehörde des Bundes ein. Die Subventionsbehörde hört das BAFU an und berücksichtigt dessen Meinungsäusserung in ihrer Stellungnahme. Das BAFU äussert sich innert drei Monaten.
+<sup>1</sup>
+
+Kann ein Projekt voraussichtlich nur mit einer Subvention des Bundes verwirklicht werden, so holt die kantonale Behörde vor ihrem Entscheid die Stellungnahme der Subventionsbehörde des Bundes ein, wenn:
+
+- a. die Subvention für ein einzelnes Projekt gewährt werden soll; und
+- b. es sich nicht um eine Anlage zur Nutzung erneuerbarer Energien handelt, die Finanzhilfen nach dem Energiegesetz vom 30. September 2016[^41] erhalten.[^42]
+
+<sup>1bis</sup> Die Subventionsbehörde hört das BAFU an und berücksichtigt seine Meinungsäusserung in ihrer Stellungnahme. Das BAFU äussert sich innert drei Monaten.[^43]
 
 <sup>2</sup> Die Subventionsbehörde des Bundes gewährt bei Projekten, die auf ihre Umweltverträglichkeit geprüft werden müssen, eine Subvention im Einzelfall erst nach Abschluss der Prüfung (Art. 18).
 
@@ -278,9 +285,9 @@ Stellt die zuständige Behörde fest, dass die Verwirklichung eines Projektes ei
 
 ###### Art. 23 Änderung bisherigen Rechts
 
-…[^41]
+…[^44]
 
-###### Art. 24[^42] Übergangsbestimmung zur Änderung vom 17. August 2016
+###### Art. 24[^45] Übergangsbestimmung zur Änderung vom 17. August 2016
 
 Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden nach neuem Recht beurteilt. Hängige Beschwerden werden nach dem Recht beurteilt, das im Zeitpunkt des Erlasses der angefochtenen Verfügung galt.
 
@@ -300,8 +307,8 @@ Anhang
 
 | Nr. Anlagetyp<sup>a)</sup> | Massgebliches Verfahren |
 |---|---|
-| 11.1 Nationalstrassen | Mehrstufige UVP 1. Stufe: <br>Antragstellung durch den Bundesrat an die Bundesversammlung betreffend die Genehmigung der allgemeinen Linienführung und die Art der zu errichtenden Nationalstrassen (Art. 11 BG vom 8. März 1960[^43] über die Nationalstrassen) 2. Stufe: <br>Genehmigung des generellen Projektes durch den Bundesrat <br>(Art. 20 BG vom 8. März 1960 über die Nationalstrassen) 3. Stufe: <br>Plangenehmigung durch das Departement (Art. 26 Abs. 1 BG vom <br>8. März 1960 über die Nationalstrassen) |
-| 11.2 *) Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12 BG vom 22. März 1985[^44] über die Verwendung der zweckgebundenen Mineralölsteuer und der <br>Nationalstrassenabgabe) | Durch das kantonale Recht zu <br>bestimmen |
+| 11.1 Nationalstrassen | Mehrstufige UVP 1. Stufe: <br>Antragstellung durch den Bundesrat an die Bundesversammlung betreffend die Genehmigung der allgemeinen Linienführung und die Art der zu errichtenden Nationalstrassen (Art. 11 BG vom 8. März 1960[^46] über die Nationalstrassen) 2. Stufe: <br>Genehmigung des generellen Projektes durch den Bundesrat <br>(Art. 20 BG vom 8. März 1960 über die Nationalstrassen) 3. Stufe: <br>Plangenehmigung durch das Departement (Art. 26 Abs. 1 BG vom <br>8. März 1960 über die Nationalstrassen) |
+| 11.2 *) Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12 BG vom 22. März 1985[^47] über die Verwendung der zweckgebundenen Mineralölsteuer und der <br>Nationalstrassenabgabe) | Durch das kantonale Recht zu <br>bestimmen |
 | 11.3 Andere Hochleistungs- und Hauptverkehrsstrassen <br>(HLS und HVS) | Durch das kantonale Recht zu <br>bestimmen |
 | 11.4 Parkhäuser und -plätze für mehr als 500 Motorwagen | Durch das kantonale Recht zu <br>bestimmen |
 | <sup>a)</sup> Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss <br>im massgeblichen Verfahren auch das BAFU angehört werden (Art. 12 Abs. 3). |  |
@@ -310,7 +317,7 @@ Anhang
 
 | Nr. Anlagetyp | Massgebliches Verfahren |
 |---|---|
-| 12.1 Neue Eisenbahnlinien (Art. 5 und 6 Eisenbahngesetz vom 20. Dez. 1957[^45]) | Mehrstufige UVP 1. Stufe: *<br>*Beschlussfassung durch den Bundesrat betreffend die Erteilung der Konzession (Art. 6 Eisenbahngesetz vom 20. Dez. 1957) 2. Stufe: *<br>*Plangenehmigung durch die Genehmigungsbehörde (Art. 18 Abs. 1 Eisenbahngesetz vom 20. Dez. 1957) |
+| 12.1 Neue Eisenbahnlinien (Art. 5 und 6 Eisenbahngesetz vom 20. Dez. 1957[^48]) | Mehrstufige UVP 1. Stufe: *<br>*Beschlussfassung durch den Bundesrat betreffend die Erteilung der Konzession (Art. 6 Eisenbahngesetz vom 20. Dez. 1957) 2. Stufe: *<br>*Plangenehmigung durch die Genehmigungsbehörde (Art. 18 Abs. 1 Eisenbahngesetz vom 20. Dez. 1957) |
 | 12.2 Andere Anlagen, die ganz oder überwiegend dem Bahnbetrieb dienen <br>(einschliesslich Ausbau von Eisenbahnlinien) | Plangenehmigung durch die <br>Genehmigungsbehörde (Art. 18 Abs. 1 des Eisenbahngesetzes vom <br>20. Dez. 1957) |
 | – im Kostenvoranschlag <br>(exkl. Sicherungsanlagen) von mehr als 40 Millionen Franken |  |
 | oder – die einem in diesem Anhang beschriebenen Anlagetyp entsprechen |  |
@@ -319,7 +326,7 @@ Anhang
 
 | Nr. Anlagetyp | Massgebliches Verfahren |
 |---|---|
-| 13.1 Hafenanlagen für Schifffahrtsunternehmungen des öffentlichen Verkehrs | Plangenehmigung durch das Bundesamt für Verkehr (Art. 8 Abs. 1 BG vom 3. Okt. 1975[^46] über die Binnenschifffahrt) |
+| 13.1 Hafenanlagen für Schifffahrtsunternehmungen des öffentlichen Verkehrs | Plangenehmigung durch das Bundesamt für Verkehr (Art. 8 Abs. 1 BG vom 3. Okt. 1975[^49] über die Binnenschifffahrt) |
 | 13.2 Industriehafen mit ortsfesten Lade- und Entlade-Einrichtungen | Durch das kantonale Recht zu <br>bestimmen |
 | 13.3 Bootshafen mit mehr als 100 Bootsplätzen in Seen oder mehr als 50 Bootsplätzen in Fliessgewässern | Durch das kantonale Recht zu <br>bestimmen |
 | 13.4 Schaffung von Wasserstrassen | Mehrstufige UVP 1. Stufe: <br>Generelle Projektierung durch den <br>Bundesrat 2. Stufe: <br>Detailprojektierung |
@@ -328,16 +335,16 @@ Anhang
 
 | Nr. Anlagetyp | Massgebliches Verfahren |
 |---|---|
-| 14.1 Flughäfen | Plangenehmigungsverfahren <br>(Art. 37 Abs. 1 des Luftfahrtgesetzes, LFG vom 21. Dez. 1948*[^47]*) <br>und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und 36d Abs. 1 LFG)<sup>a)</sup> |
+| 14.1 Flughäfen | Plangenehmigungsverfahren <br>(Art. 37 Abs. 1 des Luftfahrtgesetzes, LFG vom 21. Dez. 1948[^50]) <br>und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und 36d Abs. 1 LFG)<sup>a)</sup> |
 | 14.2 Flugfelder (ausgenommen Helikopterflugfelder) mit mehr als <br>15 000 Flugbewegungen<sup>b)</sup> pro Jahr | Plangenehmigungsverfahren <br>(Art. 37 Abs. 1 LFG) <br>und Genehmigung des Betriebsreglementes (Art. 36*c* Abs. 1 und 36*d* Abs. 1 LFG)<sup>a)</sup> |
 | 14.3 Helikopterflugfelder mit mehr als <br>1000 Flugbewegungen<sup>b)</sup> pro Jahr | Plangenehmigungsverfahren <br>(Art. 37 Abs. 1 LFG) <br>und Genehmigung des Betriebsreglementes (Art. 36*c* Abs. 1 und 36*d* Abs. 1 LFG)<sup>a)</sup> |
-| <sup>a)</sup>Erfolgt das Plangenehmigungsverfahren zusammen mit dem Verfahren zur Genehmigung des Betriebsreglementes oder wird nur eines der beiden Verfahren durchgeführt, so gilt dies auch für die UVP.<sup>b)</sup>Als Flugbewegung zählt jede Landung und jeder Abflug; Durchstartmanöver zählen <br>als zwei Flugbewegungen. |  |
+| <sup>a)</sup> Erfolgt das Plangenehmigungsverfahren zusammen mit dem Verfahren zur Genehmigung des Betriebsreglementes oder wird nur eines der beiden Verfahren durchgeführt, so gilt dies auch für die UVP.<sup>b)</sup> Als Flugbewegung zählt jede Landung und jeder Abflug; Durchstartmanöver zählen <br>als zwei Flugbewegungen. |  |
 
 ### 15 Unterirdische Gütertransportsysteme
 
 | Nr. | Anlagetyp | Massgebliches Verfahren |
 |---|---|---|
-| 15.1 | Interkantonale Anlagen für den unterirdischen Gütertransport | Mehrstufige UVP 1. Stufe: <br>Verabschiedung des Sachplans Verkehr Teil unterirdischer Gütertransport durch den Bundesrat (Art. 21 Abs. 1 der Raumplanungsverordnung vom 28. Juni 2000[^48]) 2. Stufe: <br>Plangenehmigung durch die Genehmigungsbehörde (Art. 9 Abs. 1 des Bundesgesetzes vom 17. Dezember 2021[^49] über den unterirdischen Gütertransport) |
+| 15.1 | Interkantonale Anlagen für den unterirdischen Gütertransport | Mehrstufige UVP 1. Stufe: <br>Verabschiedung des Sachplans Verkehr Teil unterirdischer Gütertransport durch den Bundesrat (Art. 21 Abs. 1 der Raumplanungsverordnung vom 28. Juni 2000[^51]) 2. Stufe: <br>Plangenehmigung durch die Genehmigungsbehörde (Art. 9 Abs. 1 des Bundesgesetzes vom 17. Dezember 2021[^52] über den unterirdischen Gütertransport) |
 
 ## 2 Energie
 
@@ -345,11 +352,11 @@ Anhang
 
 | Nr. Anlagetyp<sup>a)</sup> | Massgebliches Verfahren |
 |---|---|
-| 21.1 Einrichtungen zur Nutzung von Kernenergie, zur Gewinnung, Herstellung, Verwendung, Bearbeitung und Lagerung von Kernmaterialien | Mehrstufige UVP 1. Stufe: <br>Rahmenbewilligungsverfahren <br>(Art. 12 ff. Kernenergiegesetz vom 21. März 2003[^50]) 2. Stufe: <br>Baubewilligungsverfahren <br>(Art. 15 ff.Kernenergiegesetz vom 21. März 2003) |
+| 21.1 Einrichtungen zur Nutzung von Kernenergie, zur Gewinnung, Herstellung, Verwendung, Bearbeitung und Lagerung von Kernmaterialien | Mehrstufige UVP 1. Stufe: <br>Rahmenbewilligungsverfahren <br>(Art. 12 ff. Kernenergiegesetz vom 21. März 2003[^53]) 2. Stufe: <br>Baubewilligungsverfahren <br>(Art. 15 ff.Kernenergiegesetz vom 21. März 2003) |
 | 21.2 *) Anlagen zur thermischen Energieerzeugung mit einer Feuerungswärmeleistung oder einer pyrolitischen Leistung von a. mehr als 50 MWth bei fossilen Energieträgern b. mehr als 20 MWth bei erneuerbaren Energieträgernc. mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar) | Durch das kantonale Recht zu bestimmen |
 | 21.2*a* Vergärungsanlagen mit einer Behandlungskapazität von mehr als 5000 t Substrat (Frischsubstanz) pro Jahr | Durch das kantonale Recht zu <br>bestimmen |
 | 21.3 Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer installierten Leistung von mehr als 3 MW |  |
-| a. an internationalen Gewässern sowie an Gewässerstrecken, die in verschiedenen Kantonen liegen und bei denen sich die Kantone über die Verleihung der Wasserrechte nicht einigen <br>können | Konzessions- und Plangenehmigungsverfahren (Art. 38 Abs. 2 und 3 und 62 BG vom 22. Dez. 1916[^51] über die Nutzbarmachung der Wasserkräfte, WRG) |
+| a. an internationalen Gewässern sowie an Gewässerstrecken, die in verschiedenen Kantonen liegen und bei denen sich die Kantone über die Verleihung der Wasserrechte nicht einigen <br>können | Konzessions- und Plangenehmigungsverfahren (Art. 38 Abs. 2 und 3 und 62 BG vom 22. Dez. 1916[^54] über die Nutzbarmachung der Wasserkräfte, WRG) |
 | b. *) an den übrigen Gewässern | Konzessionsverfahren (Art. 38 Abs. 1 und 2 WRG) oder anderes Verfahren nach kantonalem Recht, wenn einem Gemeinwesen das Nutzungsrecht in anderer Form als mit der Konzession eingeräumt wird (Art. 3 Abs. 2 WRG) Soweit die Kantone ein zweistufiges Verfahren vorsehen: 2. Stufe: <br>Durch das kantonale Recht zu bestimmen |
 | 21.4 Anlagen zur Nutzung der Erdwärme (einschliesslich der Wärme von Grundwasser) mit mehr als <br>5 MWth | Durch das kantonale Recht zu <br>bestimmen |
 | 21.5 … |  |
@@ -363,8 +370,8 @@ Anhang
 
 | Nr. Anlagetyp | Massgebliches Verfahren |
 |---|---|
-| 22.1 Rohrleitungsanlagen im Sinne von Artikel 1 des Rohrleitungsgesetzes vom 4. Okt. 1963[^52] (RLG), für die eine ordentliche Plangenehmigung erforderlich ist | Plangenehmigung durch die Aufsichtsbehörde <br>(Art. 2 Abs. 1 RLG) |
-| 22.2 Hochspannungs-Freileitungen und <br>-kabel (erdverlegt), die für 220 kV und höhere Spannungen ausgelegt sind | Plangenehmigung durch die <br>Genehmigungsbehörde (Art. 16 Abs. 1 des Elektrizitätsgesetzes vom 24. Juni 1902[^53]) |
+| 22.1 Rohrleitungsanlagen im Sinne von Artikel 1 des Rohrleitungsgesetzes vom 4. Okt. 1963[^55] (RLG), für die eine ordentliche Plangenehmigung erforderlich ist | Plangenehmigung durch die Aufsichtsbehörde <br>(Art. 2 Abs. 1 RLG) |
+| 22.2 Hochspannungs-Freileitungen und <br>-kabel (erdverlegt), die für 220 kV und höhere Spannungen ausgelegt sind | Plangenehmigung durch die <br>Genehmigungsbehörde (Art. 16 Abs. 1 des Elektrizitätsgesetzes vom 24. Juni 1902[^56]) |
 | 22.3 Lager für Gas, Brennstoff und Treibstoff, die bei Normalbedingungen mehr als 50 000 m<sup>3</sup> Gas bzw. 5000 m<sup>3</sup> Flüssigkeit enthalten | Durch das kantonale Recht zu <br>bestimmen |
 
 ## 3 Wasserbau
@@ -393,7 +400,7 @@ Anhang
 
 | Nr. Anlagetyp | Massgebliches Verfahren |
 |---|---|
-| 50.1 Waffen-, Schiess- und Übungsplätze der Armee | Plangenehmigung durch das <br>Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (Art. 126 Abs. 1 des Militärgesetzes vom 3. Feb. 1995[^54]) |
+| 50.1 Waffen-, Schiess- und Übungsplätze der Armee | Plangenehmigung durch das <br>Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (Art. 126 Abs. 1 des Militärgesetzes vom 3. Feb. 1995[^57]) |
 | 50.2 Logistik-Center | Plangenehmigung durch das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (Art. 126 Abs. 1 des Militärgesetzes) |
 | 50.3 Militärflugplätze | Plangenehmigung durch das <br>Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (Art. 126 Abs. 1 des Militärgesetzes) |
 | 50.4 Anlagen und Objekte der Armee, <br>die einem in diesem Anhang <br>beschriebenen Anlagetyp <br>entsprechen | Plangenehmigung durch das <br>Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (Art. 126 Abs. 1 des Militärgesetzes) |
@@ -402,7 +409,7 @@ Anhang
 
 | Nr. Anlagetyp | Massgebliches Verfahren |
 |---|---|
-| 60.1 Seilbahnen mit Bundeskonzession | Plangenehmigung <br>(Art. 3 Abs. 1 des Seilbahngesetzes vom 23. Juni 2006[^55]) |
+| 60.1 Seilbahnen mit Bundeskonzession | Plangenehmigung <br>(Art. 3 Abs. 1 des Seilbahngesetzes vom 23. Juni 2006[^58]) |
 | 60.2 Skilifte zur Erschliessung neuer Geländekammern oder für den Zusammenschluss von Schneesportgebieten | Durch das kantonale Recht zu <br>bestimmen |
 | 60.3 Terrainveränderungen von mehr als 5000 m<sup>2</sup> für Schneesportanlagen | Durch das kantonale Recht zu <br>bestimmen |
 | 60.4 Beschneiungsanlagen, sofern die beschneibare Fläche über 50 000 m<sup>2</sup> beträgt | Durch das kantonale Recht zu <br>bestimmen |
@@ -450,10 +457,10 @@ Anhang
 | 80.1 Gesamtmeliorationen:a. Gesamtmeliorationen von mehr als 400 hab. Gesamtmeliorationen mit Bewässerungen oder Entwässerungen von Kulturland von mehr als 20 ha oder Terrainveränderungen von mehr als 5 hac. Landwirtschaftliche Gesamterschliessungsprojekte von mehr als 400 ha | Durch das kantonale Recht zu <br>bestimmen |
 | 80.2 Forstliche Erschliessungsprojekte <br>von mehr als 400 ha | Durch das kantonale Recht zu <br>bestimmen |
 | 80.3 Kies- und Sandgruben, Steinbrüche und andere nicht der Energiegewinnung dienende Materialentnahmen <br>aus dem Boden mit einem abbaubaren Gesamtvolumen von mehr als 300 000 m<sup>3</sup> | Durch das kantonale Recht zu <br>bestimmen |
-| 80.4 Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die <br>Gesamtkapazität des Betriebs 125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe. Raufutter verzehrende Tiere zählen nur mit dem halben GVE-Faktor gemäss der Landwirtschaftlichen Begriffsverordnung, LBV vom 7. Dezember 1998[^56]) | Durch das kantonale Recht zu <br>bestimmen |
+| 80.4 Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die <br>Gesamtkapazität des Betriebs 125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe. Raufutter verzehrende Tiere zählen nur mit dem halben GVE-Faktor gemäss der Landwirtschaftlichen Begriffsverordnung, LBV vom 7. Dezember 1998[^59]) | Durch das kantonale Recht zu <br>bestimmen |
 | 80.5 Einkaufszentren und Fachmärkte mit einer Verkaufsfläche von mehr als 7500 m<sup>2</sup> | Durch das kantonale Recht zu <br>bestimmen |
 | 80.6 Güterumschlagsplätze und Verteilzentren mit einer Lagerfläche von mehr als 20 000 m<sup>2</sup> oder einem Lagervolumen von mehr als 120 000 m<sup>3</sup> | Durch das kantonale Recht zu <br>bestimmen |
-| 80.7 Ortsfeste Funkanlagen[^57] (nur Sendeeinrichtungen) mit 500 kW oder <br>mehr Senderleistung | Durch das kantonale Recht zu <br>bestimmen |
+| 80.7 Ortsfeste Funkanlagen[^60] (nur Sendeeinrichtungen) mit 500 kW oder <br>mehr Senderleistung | Durch das kantonale Recht zu <br>bestimmen |
 | 80.8 … |  |
 | 80.9 Anlagen zur Grundwasserfassung oder Grundwasseranreicherung mit einem jährlichen Entnahme- oder <br>Anreicherungsvolumen von mindestens 10 Millionen m3 | Durch das kantonale Recht zu bestimmen |
 
@@ -497,20 +504,23 @@ Anhang
 [^38]: Fassung gemäss Ziff. I der V vom 5. Sept. 1995, in Kraft seit 1. Okt. 1995 (AS 1995 4261).
 [^39]: SR 814.20
 [^40]: Fassung gemäss Ziff. I 12 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^41]: Die Änderung kann unter AS 1988 1931 konsultiert werden.
-[^42]: Fassung gemäss Anhang Ziffer II 2 der V vom 17. Aug. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 3215).
-[^43]: SR 725.11
-[^44]: SR 725.116.2
-[^45]: SR 742.101
-[^46]: SR 747.201
-[^47]: SR 748.0
-[^48]: SR 700.1
-[^49]: SR 749.1
-[^50]: SR 732.1
-[^51]: SR 721.80
-[^52]: SR 746.1
-[^53]: SR 734.0
-[^54]: SR 510.10
-[^55]: SR 743.01
-[^56]: SR 910.91
-[^57]: Für die Begriffsbestimmung vergleiche Art. 2 der V vom 25. Nov. 2015 über Fernmeldeanlagen (SR 784.101.2).
+[^41]: SR 730.0
+[^42]: Fassung gemäss Anhang Ziff. 6 der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^43]: Eingefügt durch Anhang Ziff. 6 der V vom 20. Nov. 2024, in Kraft seit 1. Jan. 2025 (AS 2024 702).
+[^44]: Die Änderung kann unter AS 1988 1931 konsultiert werden.
+[^45]: Fassung gemäss Anhang Ziffer II 2 der V vom 17. Aug. 2016, in Kraft seit 1. Okt. 2016 (AS 2016 3215).
+[^46]: SR 725.11
+[^47]: SR 725.116.2
+[^48]: SR 742.101
+[^49]: SR 747.201
+[^50]: SR 748.0
+[^51]: SR 700.1
+[^52]: SR 749.1
+[^53]: SR 732.1
+[^54]: SR 721.80
+[^55]: SR 746.1
+[^56]: SR 734.0
+[^57]: SR 510.10
+[^58]: SR 743.01
+[^59]: SR 910.91
+[^60]: Für die Begriffsbestimmung vergleiche Art. 2 der V vom 25. Nov. 2015 über Fernmeldeanlagen (SR 784.101.2).
