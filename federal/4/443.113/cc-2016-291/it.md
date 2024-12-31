@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/291"
 title: "Ordinanza del DFI del 21 aprile 2016 sulla promozione cinematografica (OPCin)"
 short: "OPCin"
 lang: "it"
-version: "2021-01-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20210129/it/xml/fedlex-data-admin-ch-eli-cc-2016-291-20210129-it-xml-4.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/291/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2016-291-20250101-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sulla promozione cinematografica
 
 (OPCin)
 
-del 21 aprile 2016 (Stato 29 gennaio 2021)
+del 21 aprile 2016 (Stato 1° gennaio 2025)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -179,7 +179,7 @@ Gli aiuti finanziari della promozione cinematografica selettiva sono concessi se
 
 Sono ritenuti realizzati in parte determinante in Svizzera i film di fiction che:
 
-- a. sono realizzati come film svizzeri, totalizzano almeno 5 giorni di riprese in Svizzera e le cui spese computabili ammontano almeno a 2 000 000 di franchi;
+- a.[^17] ...
 - b. sono coprodotti con l’estero sotto la responsabilità di un’impresa di produzione svizzera, totalizzano almeno 5 giorni di riprese in Svizzera e le cui spese computabili ammontano almeno a 1 200 000 di franchi;
 - c. sono coprodotti con un’impresa di produzione svizzera sotto la responsabilità di un’impresa di produzione estera, totalizzano almeno 5 giorni di riprese in Svizzera e le cui spese computabili ammontano almeno a 300 000 franchi.
 
@@ -187,20 +187,15 @@ Sono ritenuti realizzati in parte determinante in Svizzera i film di fiction che
 
 Sono ritenuti realizzati in parte determinante in Svizzera i documentari che:
 
-- a. sono realizzati come film svizzeri e le cui spese computabili ammontano almeno a 350 000 franchi;
+- a.[^18] ...
 - b. sono coprodotti con l’estero sotto la responsabilità di un’impresa di produzione svizzera e le cui spese computabili ammontano almeno a 250 000 franchi;
 - c. sono coprodotti con un’impresa di produzione svizzera sotto la responsabilità di un’impresa di produzione estera e le cui spese computabili ammontano almeno a 150 000 franchi.
 
-<sup>4</sup>
+<sup>4</sup> I film svizzeri non sono ammessi alla promozione legata alla sede di produzione.[^19]
 
-I film svizzeri devono inoltre soddisfare le seguenti condizioni:
+<sup>5</sup> I film televisivi e le serie non sono ammessi alla promozione legata alla sede di produzione.[^20]
 
-- a. per i film di fiction, almeno l’80 per cento del preventivo per la realizzazione deve essere speso in Svizzera;
-- b. per i documentari, almeno il 60 per cento del preventivo per la realizzazione deve essere speso in Svizzera.
-
-<sup>5</sup> I film televisivi non sono ammessi alla promozione legata alla sede di produzione.
-
-## Capitolo 2a:[^17] Promozione della pluralità e della qualità dell’offerta cinematografica
+## Capitolo 2a:[^21] Promozione della pluralità e della qualità dell’offerta cinematografica
 
 ###### Art. 14a Strumenti di promozione
 
@@ -225,7 +220,7 @@ Possono beneficiare di un sostegno:
 - b.
   la distribuzione di film senza regia svizzera:
   - 1. le cui spese di realizzazione sono inferiori a 10 milioni di franchi,
-  - 2. che non possono beneficiare di un sostegno secondo gli articoli 45 o 53 OPICin[^18] o da parte del programma di sostegno del Consiglio d’Europa, e
+  - 2. che non possono beneficiare di un sostegno secondo gli articoli 45 o 53 OPICin[^22] o da parte del programma di sostegno del Consiglio d’Europa, e
   - 3. che realizzano da un minimo di 2000 a un massimo di 60 000 entrate nei cinema;
 - c. i programmi cinematografici variati nelle regioni rurali e nelle città di medie e grandi dimensioni;
 - d. le misure e le iniziative che rafforzano il ruolo dei cinema quali luoghi d’incontro e di partecipazione culturale, segnatamente anche al di fuori dei centri urbani.
@@ -251,11 +246,11 @@ Sono esclusi dal sostegno secondo l’articolo 14*b* capoverso 1 lettera c:
 - a. le imprese di proiezione con più di 25 sale cinematografiche; le imprese o sale economicamente legate tra loro sono considerate una singola impresa;
 - b. le sale cinematografiche ammesse a partecipare al programma di sostegno del Consiglio d’Europa «Europe Cinémas».
 
-## Capitolo 3: Promozione della cultura cinematografica e della formazione continua[^19]
+## Capitolo 3: Promozione della cultura cinematografica e della formazione continua[^23]
 
 ###### Art. 15 Strumenti di promozione
 
-<sup>1</sup> ...[^20]
+<sup>1</sup> ...[^24]
 
 <sup>2</sup>
 
@@ -267,7 +262,7 @@ La Confederazione promuove la cultura cinematografica svizzera mediante aiuti fi
 
 <sup>3</sup> La Confederazione promuove la formazione continua delle persone occupate nella cinematografia mediante contributi strutturali alla Fondazione di formazione continua «FOCAL».
 
-<sup>4</sup> Gli obiettivi e gli indicatori per la valutazione degli strumenti di promozione sono stabiliti negli allegati 1 e 4 numero 1.[^21]
+<sup>4</sup> Gli obiettivi e gli indicatori per la valutazione degli strumenti di promozione sono stabiliti negli allegati 1 e 4 numero 1.[^25]
 
 ###### Art. 16 Progetti e attività che possono beneficiare di un sostegno
 
@@ -275,20 +270,20 @@ La Confederazione promuove la cultura cinematografica svizzera mediante aiuti fi
 
 Possono beneficiare di un sostegno progetti e attività che contribuiscono al raggiungimento in Svizzera degli obiettivi definiti dal legislatore. Sono sostenuti in particolare i progetti e le attività destinati a:
 
-- a.[^22] valorizzare film selezionati della creazione cinematografica attuale e del patrimonio cinematografico nonché promuovere lo scambio tra i cineasti e il pubblico in occasione di festival cinematografici;
+- a.[^26] valorizzare film selezionati della creazione cinematografica attuale e del patrimonio cinematografico nonché promuovere lo scambio tra i cineasti e il pubblico in occasione di festival cinematografici;
 - b. stimolare la riflessione critica sul cinema come mezzo di comunicazione;
 - c. sensibilizzare bambini e giovani;
 - d. facilitare l’accesso ai film svizzeri e alle informazioni sulla creazione cinematografica svizzera attuale e sul patrimonio cinematografico svizzero;
 - e. rafforzare l’innovazione e la capacità di sviluppo nel settore della creazione cinematografica svizzera;
 - f. promuovere la formazione professionale continua nel settore audiovisivo.
 
-<sup>2</sup> Gli aiuti finanziari sono concessi secondo i criteri di qualità stabiliti nell’allegato 4 numero 2.[^23]
+<sup>2</sup> Gli aiuti finanziari sono concessi secondo i criteri di qualità stabiliti nell’allegato 4 numero 2.[^27]
 
 ###### Art. 17 Istituzioni e imprese che possono beneficiare di un sostegno
 
-<sup>1</sup> Gli aiuti finanziari per promuovere la cultura cinematografica o la formazione continua delle persone occupate nella cinematografia possono essere richiesti soltanto da istituzioni e imprese private.[^24]
+<sup>1</sup> Gli aiuti finanziari per promuovere la cultura cinematografica o la formazione continua delle persone occupate nella cinematografia possono essere richiesti soltanto da istituzioni e imprese private.[^28]
 
-<sup>2</sup> I contributi strutturali possono essere richiesti soltanto da istituzioni e imprese che svolgono regolarmente compiti d’interesse pubblico. Esse devono garantire il reinvestimento di eventuali utili nell’attività sovvenzionata.[^25]
+<sup>2</sup> I contributi strutturali possono essere richiesti soltanto da istituzioni e imprese che svolgono regolarmente compiti d’interesse pubblico. Esse devono garantire il reinvestimento di eventuali utili nell’attività sovvenzionata.[^29]
 
 <sup>3</sup>
 
@@ -297,7 +292,7 @@ Gli aiuti finanziari destinati alla promozione della cultura cinematografica pos
 - a. nella loro attività, sono indipendenti sotto il profilo dei contenuti dei programmi e sotto il profilo redazionale da imprese che producono, cofinanziano, pubblicizzano o commercializzano film o contenuti mediatici; e
 - b. non producono, cofinanziano o pubblicizzano autonomamente film o contenuti mediatici destinati alla commercializzazione.
 
-###### Art. 18[^26] Conservazione del patrimonio cinematografico svizzero
+###### Art. 18[^30] Conservazione del patrimonio cinematografico svizzero
 
 <sup>1</sup>
 
@@ -326,7 +321,7 @@ I fondi propri presupposti sono calcolati secondo:
 - a. l’esigibilità per il richiedente, in particolare in base alle sue condizioni economiche; e
 - b. i vantaggi derivanti al richiedente dalla commercializzazione del progetto.
 
-###### Art. 20[^27] Coordinamento fra i contributi a progetto e i contributi strutturali
+###### Art. 20[^31] Coordinamento fra i contributi a progetto e i contributi strutturali
 
 Chi riceve contributi strutturali dall’UFC per un compito d’interesse pubblico non può richiedere altri aiuti finanziari secondo la presente ordinanza.
 
@@ -338,10 +333,10 @@ Chi riceve contributi strutturali dall’UFC per un compito d’interesse pubbli
 
 <sup>3</sup>
 
-I seguenti strumenti di promozione secondo la presente ordinanza possono essere cumulati con gli strumenti di promozione secondo l’OPICin[^28] nel quadro degli importi massimi applicabili:
+I seguenti strumenti di promozione secondo la presente ordinanza possono essere cumulati con gli strumenti di promozione secondo l’OPICin[^32] nel quadro degli importi massimi applicabili:
 
 - a. gli aiuti finanziari della promozione cinematografica selettiva e i reinvestimenti degli accrediti della promozione cinematografica legata al successo secondo la presente ordinanza con gli aiuti finanziari della promozione selettiva per lo sviluppo di progetti secondo l’OPICin;
-- b.[^29] i contributi strutturali o i contributi a progetto per la promozione della cultura cinematografica e della formazione continua secondo la presente ordinanza con gli aiuti finanziari secondo l’OPICin.
+- b.[^33] i contributi strutturali o i contributi a progetto per la promozione della cultura cinematografica e della formazione continua secondo la presente ordinanza con gli aiuti finanziari secondo l’OPICin.
 
 ###### Art. 22 Procedura in caso di domande riguardanti strumenti di promozione non cumulabili
 
@@ -359,7 +354,7 @@ I seguenti strumenti di promozione secondo la presente ordinanza possono essere 
 
 <sup>2</sup> Pubblica ogni anno gli importi massimi che possono essere approvati nei singoli settori e strumenti di promozione.
 
-<sup>3</sup> ...[^30]
+<sup>3</sup> ...[^34]
 
 ###### Art. 24 Quota del finanziamento federale
 
@@ -373,7 +368,7 @@ La disposizione concernente la quota del finanziamento federale di cui al capove
 
 - a. agli aiuti finanziari versati dall’UFC nel quadro di contratti di prestazioni a istituzioni e organizzazioni che svolgono compiti esecutivi secondo l’articolo 34 capoverso 2 LCin;
 - b. ai contributi strutturali versati alla Fondazione di formazione continua «FOCAL» e alla Fondazione «Cineteca svizzera»;
-- c.[^31] ai premi alla pluralità secondo gli articoli 14*a*−14*c*.
+- c.[^35] ai premi alla pluralità secondo gli articoli 14*a*−14*c*.
 
 ###### Art. 25 Aiuti finanziari della promozione cinematografica selettiva
 
@@ -388,7 +383,7 @@ La disposizione concernente la quota del finanziamento federale di cui al capove
 Gli aiuti finanziari della promozione cinematografica legata alla sede di produzione ammontano:
 
 - a. al 40 per cento delle spese computabili per i film senza produzione responsabile svizzera e senza regia svizzera, escluse le spese di cui all’articolo 29 capoverso 3;
-- b. al 20 per cento delle spese computabili e delle spese di cui all’articolo 29 capoverso 3 per gli altri film.[^32]
+- b. al 20 per cento delle spese computabili e delle spese di cui all’articolo 29 capoverso 3 per gli altri film.[^36]
 
 <sup>2</sup>
 
@@ -397,7 +392,7 @@ Nel caso delle seguenti spese per la tecnica e la postproduzione, gli aiuti fina
 - a. il noleggio di cineprese, materiale audio, materiale d’illuminazione e materiale di scena;
 - b. la postproduzione audio e video, compresi gli effetti speciali.
 
-###### Art. 26a[^33] Aiuti finanziari per la promozione della pluralità
+###### Art. 26a[^37] Aiuti finanziari per la promozione della pluralità
 
 <sup>1</sup> Gli aiuti finanziari per la promozione della pluralità sono calcolati in base ad aliquote forfettarie. Le aliquote devono essere calcolate in modo tale che l’aiuto finanziario non superi il 50 per cento delle spese medie necessariamente correlate all’attività promossa.
 
@@ -421,15 +416,15 @@ Nel caso delle seguenti spese per la tecnica e la postproduzione, gli aiuti fina
 
 ###### Art. 28 Promozione della creazione cinematografica svizzera
 
-Nella promozione selettiva e nella promozione legata al successo della creazione cinematografica svizzera sono computabili le spese per lo sviluppo e la realizzazione del progetto e per la commercializzazione del film necessarie ad ogni fase del progetto, in particolare:[^34]
+Nella promozione selettiva e nella promozione legata al successo della creazione cinematografica svizzera sono computabili le spese per lo sviluppo e la realizzazione del progetto e per la commercializzazione del film necessarie ad ogni fase del progetto, in particolare:[^38]
 
 - a. per la stesura di trattamenti e sceneggiature: la cessione di diritti preesistenti, i compensi e i salari degli autori, così come le spese direttamente correlate;
 - b. per lo sviluppo del progetto: le spese preliminari; i compensi e i salari per lo sviluppo artistico e produttivo del progetto cinematografico sulla base di una sceneggiatura o di una scaletta fino alla fase di realizzazione e le spese direttamente correlate;
 - c. per la preparazione delle riprese: i compensi e i salari del personale artistico e produttivo immediatamente prima dell’inizio delle riprese;
 - d. per la realizzazione: le spese preliminari; i compensi, i salari e le spese necessari per la preparazione e l’esecuzione delle riprese; le spese di premontaggio, postproduzione e ultimazione artistica e tecnica, fino alla copia standard nelle lingue originali previste e alla copia da inviare alla Fondazione «Cineteca svizzera»;
 - e. per la postproduzione: le spese a partire dal premontaggio ancora necessarie per l’ultimazione tecnica da parte di terzi;
-- f.[^35] per la distribuzione e la diffusione: le spese necessarie per le misure promozionali e le misure di mediazione rivolte a specifici gruppi target, segnatamente per la pubblicità, per altre misure in relazione alla commercializzazione, come la sottotitolazione e l’audiodescrizione, o per eventi collaterali come proiezioni con cineforum;
-- g.[^36] ...
+- f.[^39] per la distribuzione e la diffusione: le spese necessarie per le misure promozionali e le misure di mediazione rivolte a specifici gruppi target, segnatamente per la pubblicità, per altre misure in relazione alla commercializzazione, come la sottotitolazione e l’audiodescrizione, o per eventi collaterali come proiezioni con cineforum;
+- g.[^40] ...
 
 ###### Art. 29 Promozione cinematografica legata alla sede di produzione
 
@@ -451,7 +446,7 @@ Sono computabili soltanto le spese per prestazioni che:
 Se il film è prodotto senza aiuti finanziari della promozione selettiva alla realizzazione e sono soddisfatte le condizioni di cui ai capoversi 1 e 2 lettere b e c, sono inoltre computabili:
 
 - a. gli onorari degli sceneggiatori fino al 3 per cento delle spese di realizzazione, ma al massimo 50 000 franchi;
-- b. le spese di allestimento sostenute fino al 5 per cento delle spese di realizzazione, ma al massimo 50 000 franchi.[^37]
+- b. le spese di allestimento sostenute fino al 5 per cento delle spese di realizzazione, ma al massimo 50 000 franchi.[^41]
 
 <sup>4</sup>
 
@@ -487,7 +482,7 @@ Se i crediti stanziati non sono sufficienti per coprire gli aiuti finanziari del
 
 <sup>4</sup> Se superano il credito disponibile, gli importi rimanenti da versare sono ridotti in misura proporzionale.
 
-###### Art. 32a[^38] Promozione della pluralità
+###### Art. 32a[^42] Promozione della pluralità
 
 <sup>1</sup> I premi alla pluralità per le imprese di distribuzione sono assegnati nell’ordine di presentazione delle domande e versati nei limiti dei crediti stanziati.
 
@@ -512,9 +507,9 @@ Il bando di concorso indica:
 - c. la scadenza per la presentazione delle domande;
 - d. altre indicazioni sulla procedura e lo scadenzario.
 
-<sup>3</sup> Gli aiuti finanziari per la promozione della cultura cinematografica e della formazione continua sono pubblicati dall’UFC in un bando di concorso soltanto se diverse istituzioni o imprese possono essere prese in considerazione per una promozione.[^39]
+<sup>3</sup> Gli aiuti finanziari per la promozione della cultura cinematografica e della formazione continua sono pubblicati dall’UFC in un bando di concorso soltanto se diverse istituzioni o imprese possono essere prese in considerazione per una promozione.[^43]
 
-<sup>4</sup> Gli aiuti finanziari della promozione legata al successo non sono pubblicati in un bando di concorso.[^40]
+<sup>4</sup> Gli aiuti finanziari della promozione legata al successo non sono pubblicati in un bando di concorso.[^44]
 
 ### Sezione 2: Domanda
 
@@ -540,7 +535,7 @@ Le domande devono essere corredate di tutte le informazioni e i documenti giusti
 
 <sup>2</sup> La scadenza è rispettata se, entro il termine per la presentazione, la domanda corredata degli allegati è stata presentata all’UFC oppure consegnata alla Posta Svizzera o a una rappresentanza diplomatica o consolare svizzera per essere recapitata all’UFC.
 
-<sup>3</sup> In caso di presentazione per via elettronica, il modulo di domanda deve essere firmato di propria mano.[^41]
+<sup>3</sup> In caso di presentazione per via elettronica, il modulo di domanda deve essere firmato di propria mano.[^45]
 
 ###### Art. 38 Mezzi di comunicazione in caso di presentazione per via elettronica
 
@@ -574,7 +569,7 @@ L’UFC verifica inoltre se:
 
 ###### Art. 41 Competenza
 
-<sup>1</sup> L’esame delle domande compete all’UFC.[^42]
+<sup>1</sup> L’esame delle domande compete all’UFC.[^46]
 
 <sup>2</sup> Nei casi in cui è competente un comitato della commissione di esperti sulla promozione cinematografica, l’UFC sottopone per perizia le domande a questo comitato.
 
@@ -586,7 +581,7 @@ L’UFC verifica inoltre se:
 
 <sup>1</sup>
 
-Sono considerati prevenuti ai sensi dell’articolo 10 della legge federale del 20 dicembre 1968[^43] sulla procedura amministrativa (PA) gli esperti che, in relazione a una precisa domanda:
+Sono considerati prevenuti ai sensi dell’articolo 10 della legge federale del 20 dicembre 1968[^47] sulla procedura amministrativa (PA) gli esperti che, in relazione a una precisa domanda:
 
 - a. sono personalmente e direttamente interessati dalla decisione che deve essere presa;
 - b. sono chiamati a decidere in un’altra funzione sul progetto o sul compito per il quale è richiesto un sostegno; oppure
@@ -613,20 +608,20 @@ Le domande di aiuti finanziari della promozione cinematografica selettiva sono s
 - a. «film di fiction»: perizia sulle domande per contributi alla stesura della sceneggiatura, allo sviluppo di progetti o alla realizzazione di un film di fiction;
 - b. «documentario»: perizia sulle domande per contributi allo sviluppo di progetti o alla realizzazione di un documentario;
 - c. «film di animazione»: perizia sulle domande per contributi alla stesura della sceneggiatura, allo sviluppo di progetti o alla realizzazione di un film di animazione;
-- d.[^44] «commercializzazione e pluralità»: perizia sulle domande per contributi alla commercializzazione di film.
+- d.[^48] «commercializzazione e pluralità»: perizia sulle domande per contributi alla commercializzazione di film.
 
 ###### Art. 44 Commissione di esperti sulla promozione cinematografica: composizione dei comitati e requisiti
 
 <sup>1</sup> I comitati «film di fiction» e «documentario» si riuniscono ciascuno in due composizioni diverse di cinque persone, il comitato «film di animazione» in due composizioni diverse di tre persone. Ogni due anni i membri dei comitati sono interamente sostituiti.
 
-<sup>2</sup> I comitati «film di fiction», «documentario» e «film di animazione» si riuniscono una volta su due nella medesima composizione, sempre che l’adempimento delle prescrizioni sulla ricusazione ed eventuali impedimenti lo consentano.[^45]
+<sup>2</sup> I comitati «film di fiction», «documentario» e «film di animazione» si riuniscono una volta su due nella medesima composizione, sempre che l’adempimento delle prescrizioni sulla ricusazione ed eventuali impedimenti lo consentano.[^49]
 
 <sup>3</sup>
 
 Nella composizione dei comitati «film di fiction», «documentario» e «film di animazione», l’UFC provvede in particolare affinché vi siano rappresentate competenze specialistiche ed esperienza nei seguenti settori:
 
 - a. produzione: competenze ed esperienza nella produzione di film del genere corrispondente a livello nazionale e internazionale;
-- b.[^46] regia e sceneggiatura: competenza ed esperienza nella regia di film del genere corrispondente, nella drammaturgia e nella stesura di sceneggiature e di scalette;
+- b.[^50] regia e sceneggiatura: competenza ed esperienza nella regia di film del genere corrispondente, nella drammaturgia e nella stesura di sceneggiature e di scalette;
 - c. tecnica: competenze ed esperienza nell’applicazione e nell’organizzazione cinematografica;
 - d. commercializzazione: competenze ed esperienza nella distribuzione, nella diffusione o nella programmazione di film e in festival.
 
@@ -648,13 +643,13 @@ Nella composizione dei comitati «film di fiction», «documentario» e «film d
 
 ###### Art. 46 Perizie singole
 
-<sup>1</sup> Le domande di aiuti finanziari della promozione cinematografica selettiva per lo sviluppo di progetti transmediali, per la realizzazione di coproduzioni senza imprese di produzione responsabili svizzere e per la postproduzione di film sono sottoposte per perizia a singoli esperti.[^47]
+<sup>1</sup> Le domande di aiuti finanziari della promozione cinematografica selettiva per lo sviluppo di progetti transmediali, per la realizzazione di coproduzioni senza imprese di produzione responsabili svizzere e per la postproduzione di film sono sottoposte per perizia a singoli esperti.[^51]
 
 <sup>2</sup> I singoli esperti devono vantare competenze specialistiche ed esperienza nei settori regia, produzione, tecnica e commercializzazione di film del genere corrispondente, così come le necessarie competenze linguistiche.
 
 <sup>3</sup> L’UFC chiede all’esperto incaricato un rapporto scritto con le sue raccomandazioni.
 
-###### Art. 46a[^48] Descrizione del mandato di perizia
+###### Art. 46a[^52] Descrizione del mandato di perizia
 
 Per singoli ambiti di promozione o tipi di progetti l’UFC può stabilire uno schema procedurale o un sistema a punti allo scopo di standardizzare la valutazione dei progetti, la ponderazione dei criteri determinanti e il modo di procedere nella perizia. Se esistono tali direttive, è necessario indicarlo nel bando di concorso.
 
@@ -698,7 +693,7 @@ L’UFC concede l’aiuto finanziario previsto se il richiedente ha presentato e
 
 ###### Art. 51 Forma della decisione
 
-<sup>1</sup> Un giudizio favorevole è notificato sotto forma di decisione. Se l’approvazione della domanda non è vincolata a condizioni e oneri, si rinuncia a indicare i motivi e il rimedio giuridico conformemente all’articolo 35 capoverso 3 PA[^49].
+<sup>1</sup> Un giudizio favorevole è notificato sotto forma di decisione. Se l’approvazione della domanda non è vincolata a condizioni e oneri, si rinuncia a indicare i motivi e il rimedio giuridico conformemente all’articolo 35 capoverso 3 PA[^53].
 
 <sup>2</sup> Se l’UFC approva soltanto in parte la domanda o la respinge, entro 30 giorni dal ricevimento della notifica il richiedente può esigere che sia emanata una decisione.
 
@@ -720,7 +715,7 @@ L’UFC concede l’aiuto finanziario previsto se il richiedente ha presentato e
 
 <sup>1</sup> L’UFC informa periodicamente il pubblico sulle persone per i cui progetti, attività o compiti la Confederazione ha previsto o versato aiuti finanziari.
 
-<sup>2</sup> Se la perizia alla base della decisione dell’UFC avviene secondo un sistema a punti (art. 46*a*), è necessario pubblicare il punteggio ottenuto dai progetti, dalle attività e dai compiti promossi.[^50]
+<sup>2</sup> Se la perizia alla base della decisione dell’UFC avviene secondo un sistema a punti (art. 46*a*), è necessario pubblicare il punteggio ottenuto dai progetti, dalle attività e dai compiti promossi.[^54]
 
 ### Sezione 5: Modifiche a posteriori
 
@@ -784,7 +779,7 @@ Se l’aiuto finanziario è concesso sotto forma di mutuo, le pertinenti condizi
 
 <sup>2</sup> Il logo dell’UFC deve inoltre essere apposto in modo ben visibile sulle copie dell’opera e sui programmi e collocato in modo ben visibile alle manifestazioni pubbliche.
 
-###### Art. 62a[^51] Dati statistici
+###### Art. 62a[^55] Dati statistici
 
 Chi beneficia di un aiuto finanziario della Confederazione è tenuto a fornire le seguenti indicazioni:
 
@@ -801,9 +796,9 @@ Chi beneficia di un aiuto finanziario della Confederazione è tenuto a fornire l
 
 <sup>1</sup> Se un lungometraggio di fiction beneficia di un aiuto finanziario alla realizzazione occorre offrire almeno un posto di formazione per un praticante.
 
-<sup>2</sup> Per i film sostenuti con oltre 500 000 franchi occorre offrire almeno due posti di formazione, di cui almeno uno di praticantato.[^52]
+<sup>2</sup> Per i film sostenuti con oltre 500 000 franchi occorre offrire almeno due posti di formazione, di cui almeno uno di praticantato.[^56]
 
-###### Art. 64a[^53] Acquisto di prestazioni tecniche in Svizzera
+###### Art. 64a[^57] Acquisto di prestazioni tecniche in Svizzera
 
 <sup>1</sup> Se la realizzazione di un lungometraggio svizzero di fiction o di animazione è promossa mediante aiuti finanziari della promozione selettiva, le prestazioni tecniche devono essere acquistate da imprese con sede in Svizzera per almeno il 60 per cento delle spese.
 
@@ -829,12 +824,12 @@ I film che sono stati realizzati con un aiuto finanziario della Confederazione d
 
 <sup>3</sup>
 
-I film parlati o doppiati in una lingua nazionale devono inoltre essere muniti di audiodescrizione in almeno un’altra lingua nazionale:[^54]
+I film parlati o doppiati in una lingua nazionale devono inoltre essere muniti di audiodescrizione in almeno un’altra lingua nazionale:[^58]
 
 - a. i lungometraggi documentari sostenuti dalla Confederazione con oltre 125 000 franchi;
 - b. i lungometraggi di fiction sostenuti dalla Confederazione con oltre 300 000 franchi.
 
-###### Art. 65a[^55] Accessibilità del patrimonio cinematografico
+###### Art. 65a[^59] Accessibilità del patrimonio cinematografico
 
 Dopo la loro commercializzazione, i film che sono stati realizzati mediante un aiuto finanziario della Confederazione devono rimanere accessibili al pubblico. A tale scopo l’UFC può stipulare licenze non esclusive.
 
@@ -860,9 +855,9 @@ Dopo la loro commercializzazione, i film che sono stati realizzati mediante un a
 
 <sup>2</sup> Se riscontra inesattezze, può fare effettuare una revisione completa del conteggio.
 
-<sup>3</sup> Se l’aiuto finanziario supera 100 000 franchi, è necessario presentare un conteggio esaminato da una persona o una società fiduciaria indipendente abilitata a esercitare la funzione di revisore secondo la legge del 16 dicembre 2005[^56] sui revisori.
+<sup>3</sup> Se l’aiuto finanziario supera 100 000 franchi, è necessario presentare un conteggio esaminato da una persona o una società fiduciaria indipendente abilitata a esercitare la funzione di revisore secondo la legge del 16 dicembre 2005[^60] sui revisori.
 
-###### Art. 68a[^57] Spese per la revisione
+###### Art. 68a[^61] Spese per la revisione
 
 Se un conteggio risulta inesatto o incompleto, le spese per la revisione fatta effettuare dall’UFC sono a carico del beneficiario dell’aiuto finanziario.
 
@@ -879,11 +874,11 @@ Se le spese effettive sono inferiori a quelle indicate nella domanda o se altri 
 
 ###### Art. 70 Rapporti
 
-<sup>1</sup> Chi ha beneficiato di un contributo a progetto deve consegnare all’UFC, insieme al conteggio, una copia del film su un comune supporto dati o provare in altro modo che il progetto è stato realizzato secondo i piani.[^58]
+<sup>1</sup> Chi ha beneficiato di un contributo a progetto deve consegnare all’UFC, insieme al conteggio, una copia del film su un comune supporto dati o provare in altro modo che il progetto è stato realizzato secondo i piani.[^62]
 
 <sup>2</sup> Chi ha beneficiato di un contributo strutturale deve consegnare all’UFC, insieme al conto annuale, un rapporto di gestione e un rapporto d’attività sull’adempimento dei compiti nell’anno esaminato e contenente un’autovalutazione sul grado di attuazione degli obiettivi e delle misure stabiliti nel contratto di prestazioni. Devono essere allegati anche pubblicazioni proprie e articoli di stampa sulle attività dell’istituzione o dell’impresa che ha beneficiato del sostegno.
 
-###### Art. 70a[^59] Dichiarazione di pagamenti e negozi giuridici in presenza di relazioni d’interesse
+###### Art. 70a[^63] Dichiarazione di pagamenti e negozi giuridici in presenza di relazioni d’interesse
 
 <sup>1</sup> Chi beneficia di un aiuto finanziario quale un contributo a progetto o un contributo strutturale deve dichiarare i pagamenti e i negozi giuridici nei confronti di persone e imprese con le quali sussiste una relazione d’interesse.
 
@@ -935,11 +930,11 @@ Hanno diritto ad accrediti risultanti dalla commercializzazione nei cinema le se
 
 <sup>2</sup> Sono considerate entrate di riferimento le entrate settimanali lorde per schermo riportate nel conteggio presentato dalle imprese di proiezione alla distribuzione. Se l’importo medio per ciascuna entrata conteggiata è inferiore a 10 franchi, il numero di entrate di riferimento si ottiene dividendo per dieci l’ammontare dei ricavi delle entrate.
 
-<sup>3</sup> Le entrate realizzate in occasione di festival cinematografici in Svizzera sono computabili se il festival registra le entrate mediante un sistema riconosciuto dall’UFC e rende accessibili tutti i documenti contabili rilevanti per le entrate.[^60]
+<sup>3</sup> Le entrate realizzate in occasione di festival cinematografici in Svizzera sono computabili se il festival registra le entrate mediante un sistema riconosciuto dall’UFC e rende accessibili tutti i documenti contabili rilevanti per le entrate.[^64]
 
 <sup>4</sup> Le entrate riportate nel conteggio presentato dalle imprese di proiezione dei poteri pubblici e dagli organizzatori di proiezioni cinematografiche all’aperto alla distribuzione sono computabili.
 
-<sup>5</sup> Se un’impresa di proiezione offre anche la possibilità di acquistare in Internet i film proiettati nelle sale cinematografiche, ogni acquisto vale come un’entrata di riferimento. Per il rimanente si applica l’articolo 73 capoverso 2.[^61]
+<sup>5</sup> Se un’impresa di proiezione offre anche la possibilità di acquistare in Internet i film proiettati nelle sale cinematografiche, ogni acquisto vale come un’entrata di riferimento. Per il rimanente si applica l’articolo 73 capoverso 2.[^65]
 
 ###### Art. 74 Durata della commercializzazione
 
@@ -947,7 +942,7 @@ Hanno diritto ad accrediti risultanti dalla commercializzazione nei cinema le se
 
 <sup>2</sup> Le entrate di riferimento di un anno civile non annunciate entro il 31 gennaio dell’anno successivo non sono più considerate.
 
-<sup>3</sup> Le entrate secondo l’articolo 73 capoverso 3 sono computabili anche se avvenute prima dell’uscita nei cinema.[^62]
+<sup>3</sup> Le entrate secondo l’articolo 73 capoverso 3 sono computabili anche se avvenute prima dell’uscita nei cinema.[^66]
 
 ###### Art. 75 Ponderazione per regione linguistica
 
@@ -955,9 +950,9 @@ Hanno diritto ad accrediti risultanti dalla commercializzazione nei cinema le se
 
 <sup>2</sup> Per ciascuna regione linguistica sono conteggiate al massimo 120 000 entrate di riferimento per i film di fiction e al massimo 40 000 entrate di riferimento per i documentari.
 
-<sup>3</sup> Le entrate realizzate in occasione di festival non sono ponderate per regione linguistica.[^63]
+<sup>3</sup> Le entrate realizzate in occasione di festival non sono ponderate per regione linguistica.[^67]
 
-###### Art. 76[^64] Numero minimo di entrate di riferimento
+###### Art. 76[^68] Numero minimo di entrate di riferimento
 
 <sup>1</sup>
 
@@ -987,7 +982,7 @@ Nel calcolo degli accrediti per la sceneggiatura, la regia e la produzione, le e
 
 <sup>1</sup> Nel calcolo degli accrediti per la distribuzione, la ponderazione per regione linguistica viene a cadere non appena è raggiunto il numero minimo di entrate di riferimento.
 
-<sup>2</sup> I film senza regia svizzera che sono ammessi nel calcolo degli accrediti secondo l’articolo 52 OPICin[^65] non sono ammessi come film di riferimento nel calcolo degli accrediti per la distribuzione secondo la presente ordinanza.[^66]
+<sup>2</sup> I film senza regia svizzera che sono ammessi nel calcolo degli accrediti secondo l’articolo 52 OPICin[^69] non sono ammessi come film di riferimento nel calcolo degli accrediti per la distribuzione secondo la presente ordinanza.[^70]
 
 ###### Art. 80 Disposizioni particolari: accrediti per la proiezione
 
@@ -1035,9 +1030,9 @@ I punti di partecipazione a festival sono graduati nel modo seguente:
 
 <sup>3</sup> Il numero di punti accreditato in caso di vincita di un premio ammonta al massimo al doppio del numero di punti per la partecipazione.
 
-<sup>4</sup> L’UFC pubblica ogni anno un elenco che indica a quali delle categorie di cui al capoverso 2 appartengono i festival, le sezioni, le competizioni e i premi in base alla loro importanza internazionale.[^67]
+<sup>4</sup> L’UFC pubblica ogni anno un elenco che indica a quali delle categorie di cui al capoverso 2 appartengono i festival, le sezioni, le competizioni e i premi in base alla loro importanza internazionale.[^71]
 
-### Sezione 3:[^68] Basi per il calcolo degli accrediti
+### Sezione 3:[^72] Basi per il calcolo degli accrediti
 
 ###### Art. 84 Annuncio degli aventi diritto
 
@@ -1079,11 +1074,11 @@ Se il numero minimo di entrate di riferimento di cui all’articolo 76 è raggiu
 
 - a. 70 centesimi per la sceneggiatura, al massimo 100 000 franchi per film;
 - b. 70 centesimi per la regia, al massimo 100 000 franchi per film;
-- c.[^69] 4.40 franchi per la produzione, al massimo 660 000 franchi per film;
+- c.[^73] 4.40 franchi per la produzione, al massimo 660 000 franchi per film;
 - d. 2.00 franchi per la distribuzione, al massimo 200 000 franchi per anno civile;
 - e. 3.50 franchi per la proiezione, al massimo 6000 franchi per impresa di proiezione, film e regione cinematografica, in totale al massimo 125 000 franchi per anno e impresa di proiezione.
 
-<sup>2</sup> Per i cortometraggi, agli aventi diritto è accreditato per ogni punto di partecipazione a festival il 15 per cento degli importi di cui al capoverso 1.[^70]
+<sup>2</sup> Per i cortometraggi, agli aventi diritto è accreditato per ogni punto di partecipazione a festival il 15 per cento degli importi di cui al capoverso 1.[^74]
 
 <sup>3</sup> Gli accrediti per la produzione, la distribuzione e la proiezione sono ridotti del 50 per cento se la regia o la produzione responsabile del film non sono svizzere.
 
@@ -1112,7 +1107,7 @@ Per il calcolo degli accrediti sono conteggiati per ogni film al massimo:
 
 <sup>2</sup> Il calcolo degli accrediti è effettuato per anno civile ed è comunicato agli aventi diritto.
 
-###### Art. 93[^71] Scadenza
+###### Art. 93[^75] Scadenza
 
 <sup>1</sup> La durata di validità degli accrediti è di due anni.
 
@@ -1124,7 +1119,7 @@ Per il calcolo degli accrediti sono conteggiati per ogni film al massimo:
 
 <sup>2</sup> Gli accrediti per le imprese di proiezione sono versati direttamente; gli accrediti inferiori a 500 franchi per impresa di proiezione non sono versati.
 
-###### Art. 95[^72] Utilizzazione degli accrediti
+###### Art. 95[^76] Utilizzazione degli accrediti
 
 <sup>1</sup>
 
@@ -1139,7 +1134,7 @@ Gli aventi diritto sono tenuti a reinvestire gli accrediti della promozione cine
 
 ### Sezione 5: Reinvestimento degli accrediti
 
-###### Art. 96[^73] Domanda di reinvestimento
+###### Art. 96[^77] Domanda di reinvestimento
 
 <sup>1</sup> Chi intende farsi versare degli accrediti deve presentare all’UFC una domanda di reinvestimento.
 
@@ -1192,9 +1187,9 @@ Nella domanda per un aiuto finanziario della promozione legata alla sede di prod
 
 <sup>1</sup>
 
-Fino al 70 per cento dell’importo assegnato è versato all’inizio delle riprese se è dimostrato che:[^74]
+Fino al 70 per cento dell’importo assegnato è versato all’inizio delle riprese se è dimostrato che:[^78]
 
-- a. un esame provvisorio qualifica il film come film svizzero oppure le autorità competenti dispongono di un riconoscimento provvisorio del film come coproduzione svizzera con l’estero;
+- a.[^79] le autorità competenti dispongono di un riconoscimento provvisorio del film come coproduzione svizzera con l’estero;
 - b. almeno il 70 per cento delle spese computabili è comprovato da contratti o documenti equiparabili;
 - c. la realizzazione del progetto è interamente garantita sotto il profilo finanziario, fermo restando che la quota non garantita della promozione legata alla sede di produzione deve essere sostituita provvisoriamente da prestazioni proprie accantonate della produzione.
 
@@ -1208,7 +1203,7 @@ Fino al 70 per cento dell’importo assegnato è versato all’inizio delle ripr
 
 <sup>2</sup> La quota delle spese computabili che danno diritto all’aliquota contributiva maggiorata secondo l’articolo 26 capoverso 2 deve essere indicata separatamente.
 
-<sup>3</sup> ...[^75]
+<sup>3</sup> ...[^80]
 
 ###### Art. 103 Correzione e revoca sulla base del conteggio
 
@@ -1222,11 +1217,11 @@ L’ultima rata non garantita della promozione legata alla sede di produzione è
 
 ###### Art. 105 Mandato a terzi
 
-<sup>1</sup> L’UFC incarica un servizio apposito di esaminare i conteggi e i documenti giustificativi. Per il rimanente si applica l’articolo 68*a*.[^76]
+<sup>1</sup> L’UFC incarica un servizio apposito di esaminare i conteggi e i documenti giustificativi. Per il rimanente si applica l’articolo 68*a*.[^81]
 
 <sup>2</sup> L’estensione dei compiti, l’indennizzo, le modalità di collaborazione e il controllo statale sono disciplinati in un contratto concluso fra l’UFC e il servizio incaricato.
 
-## Capitolo 4:[^77] Disposizioni procedurali particolari della promozione della pluralità
+## Capitolo 4:[^82] Disposizioni procedurali particolari della promozione della pluralità
 
 ###### Art. 105a Procedura per le imprese di distribuzione
 
@@ -1339,7 +1334,7 @@ L’UFC esegue la presente ordinanza.
 
 ###### Art. 116 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 20 dicembre 2002[^78] sulla promozione cinematografica è abrogata.
+L’ordinanza del DFI del 20 dicembre 2002[^83] sulla promozione cinematografica è abrogata.
 
 ###### Art. 117 Disposizioni transitorie
 
@@ -1347,7 +1342,7 @@ L’ordinanza del DFI del 20 dicembre 2002[^78] sulla promozione cinematografica
 
 <sup>2</sup> Sono ammessi alla promozione legata alla sede di produzione secondo l’articolo 14 soltanto i film le cui riprese iniziano dopo il 1° luglio 2016.
 
-###### Art. 117a[^79] Disposizioni transitorie della modifica del 18 novembre 2020
+###### Art. 117a[^84] Disposizioni transitorie della modifica del 18 novembre 2020
 
 <sup>1</sup> Per il calcolo degli accrediti della promozione legata al successo sono prese in considerazione con effetto retroattivo a partire dal 1° gennaio 2020 le entrate di riferimento di cui all’articolo 73 capoverso 5.
 
@@ -1377,13 +1372,19 @@ Alle domande di promozione della distribuzione di film usciti nei cinema a parti
 - b. 20 invece di 25 proiezioni in due luoghi nella Svizzera francese;
 - c. 7 invece di 14 proiezioni nella Svizzera italiana.
 
+###### Art. 117b[^85] Disposizioni transitorie della modifica del 20 novembre 2024
+
+Ai film svizzeri per la cui realizzazione è stata emanata prima del 1° gennaio 2025 una dichiarazione d’intenti in merito alla promozione legata alla sede di produzione si applica il diritto anteriore.
+
 ###### Art. 118 Entrata in vigore
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° luglio 2016.
 
-<sup>2</sup> ...[^80]
+<sup>2</sup> ...[^86]
 
-<sup>3</sup> Gli allegati hanno effetto fino al 31 dicembre 2024.[^81]
+<sup>3</sup> Gli allegati hanno effetto fino al 31 dicembre 2024.[^87]
+
+<sup>4</sup> Il periodo di validità degli allegati è prorogato fino al 31 dicembre 2025.[^88]
 
 Allegato 1
 
@@ -1399,7 +1400,8 @@ La promozione cinematografica della Confederazione:
 - – rafforza la visibilità della creazione cinematografica svizzera e del patrimonio cinematografico in Svizzera e all’estero;
 - – in tutti gli ambiti di promozione, tiene conto del principio della diversità nell’accesso al sostegno, in particolare per quanto concerne le pari opportunità tra uomini e donne, l’equilibrio tra regioni linguistiche, progetti e organizzazioni;
 - – tiene conto del principio della pluralità dell’offerta e dell’accesso senza barriere ai film;
-- – in tutti gli ambiti di promozione tiene conto del principio dell’uso parsimonioso delle risorse.
+- – in tutti gli ambiti di promozione tiene conto del principio dell’uso parsimonioso delle risorse;
+- – si impegna a favore della sostenibilità, delle pari opportunità, della diversità e di una retribuzione adeguata degli operatori culturali professionisti.
 
 Allegato 2
 
@@ -1590,7 +1592,7 @@ Allegato 2
 - 2.1.6 *Misure non pecuniarie*
 - L’UFC può sostenere la produzione cinematografica indipendente anche con misure non pecuniarie, come consulenza, raccomandazioni o patronati (art. 13 cpv. 2 LCin).
 - 2.1.7 *Premio del cinema*
-- L’UFC versa aiuti finanziari per i film in lizza per il Premio del cinema svizzero. La procedura è retta dalle disposizioni dell’ordinanza del DFI del 30 settembre 2004[^82] concernente il Premio del cinema svizzero.
+- L’UFC versa aiuti finanziari per i film in lizza per il Premio del cinema svizzero. La procedura è retta dalle disposizioni dell’ordinanza del DFI del 30 settembre 2004[^89] concernente il Premio del cinema svizzero.
 
 ### 2.2 Criteri per il reinvestimento degli accrediti della promozione cinematografica legata al successo
 
@@ -1604,7 +1606,7 @@ Allegato 2
 - 2.2.5 *Distribuzione e diffusione*
 - Gli accrediti della promozione cinematografica legata al successo possono essere utilizzati per la distribuzione e le misure promozionali a favore di film svizzeri e di coproduzioni. Le domande possono essere presentate dalle imprese di produzione e di distribuzione.
 - 2.2.6 Nell’ambito dell’acquisizione di diritti (garanzie minime), le imprese di distribuzione possono utilizzare gli accrediti per garanzie minime fino al 75 per cento della somma di garanzia pagata per la stesura della sceneggiatura da parte di autori svizzeri e per la realizzazione e la postproduzione di film svizzeri o di coproduzioni.
-- 2.2.7 È escluso il reinvestimento nella distribuzione, nella diffusione e nell’acquisizione di diritti di film senza regia svizzera e di film la cui distribuzione può essere promossa secondo l’articolo 45 OPICin[^83] o la cui distribuzione nonché l’acquisizione dei relativi diritti possono essere promosse secondo l’articolo 53 OPICin.
+- 2.2.7 È escluso il reinvestimento nella distribuzione, nella diffusione e nell’acquisizione di diritti di film senza regia svizzera e di film la cui distribuzione può essere promossa secondo l’articolo 45 OPICin[^90] o la cui distribuzione nonché l’acquisizione dei relativi diritti possono essere promosse secondo l’articolo 53 OPICin.
 
 Allegato 3
 
@@ -1773,7 +1775,7 @@ Allegato 4
 - 2.2.3 *Misure non pecuniarie*
 - Per sostenere gli sforzi nell’ambito della cultura cinematografica e in particolare per sensibilizzare la popolazione alla cultura cinematografica e alla cinematografia svizzere, l’UFC può adottare anche misure non pecuniarie come consulenza, raccomandazioni o patronati (art. 13 cpv. 2 LCin).
 - 2.2.4 *Premio del cinema*
-- L’UFC promuove la premiazione dei film di diploma e versa aiuti finanziari ai cineasti il cui film di diploma è in lizza per il Premio del cinema svizzero. La procedura è retta dalle disposizioni dell’ordinanza del DFI del 30 settembre 2004[^84] concernente il Premio del cinema svizzero.
+- L’UFC promuove la premiazione dei film di diploma e versa aiuti finanziari ai cineasti il cui film di diploma è in lizza per il Premio del cinema svizzero. La procedura è retta dalle disposizioni dell’ordinanza del DFI del 30 settembre 2004[^91] concernente il Premio del cinema svizzero.
 
 ### 2.3 Criteri della promozione della formazione continua
 
@@ -1823,85 +1825,92 @@ Allegato 5
 
 [^1]: RS 443.1
 [^2]: RS 443.11
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^4]: Introdotta dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^3]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^4]: Introdotta dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
 [^5]: RS 443.116
 [^6]: RS 443.122
-[^7]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^8]: Introdotta dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^9]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^10]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^11]: Abrogata dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
-[^12]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^13]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^14]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^15]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^16]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^17]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^18]: RS 443.122
-[^19]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^20]: Abrogato dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
-[^21]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^22]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^23]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^24]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^25]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^26]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^27]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^28]: RS 443.122
-[^29]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^30]: Abrogato dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
-[^31]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^32]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^33]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^34]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^35]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^36]: Abrogata dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
-[^37]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^38]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^39]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^40]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^41]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^42]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^43]: RS 172.021
-[^44]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^45]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^46]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^47]: Nuovo testo giusta il n. I dell’O del DFI del 1° nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4323).
-[^48]: Introdotto dal n. I dell’O del DFI del 1° nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4323).
-[^49]: RS 172.021
-[^50]: Introdotto dal n. I dell’O del DFI del 1° nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4323).
-[^51]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^52]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^53]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^54]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^55]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^56]: RS 221.302
-[^57]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^58]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^59]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^60]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^61]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^62]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^63]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^64]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^65]: RS 443.122
-[^66]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^67]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^68]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^69]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^70]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^71]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^72]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^73]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^74]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^75]: Abrogato dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
-[^76]: Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^77]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^78]: [RU 2003 305, 2006 2643, 2008 5071, 2011 6431, 2013 3543 4357, 2015 2939]
-[^79]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^80]: Abrogato dal n. I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
-[^81]: Introdotto dal n. I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
-[^82]: RS 443.116
-[^83]: RS 443.122
-[^84]: RS 443.116
+[^7]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^8]: Introdotta dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^9]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^10]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^11]: Abrogata dalla cifra I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
+[^12]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^14]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^15]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^16]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^17]: Abrogata dalla cifra I dell’O del DFI del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 761).
+[^18]: Abrogata dalla cifra I dell’O del DFI del 20 nov. 2024, con effetto dal 1° gen. 2025 (RU 2024 761).
+[^19]: Nuovo testo giusta la cifra I dell’O del DFI del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 761).
+[^20]: Nuovo testo giusta la cifra I dell’O del DFI del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 761).
+[^21]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^22]: RS 443.122
+[^23]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^24]: Abrogato dalla cifra I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
+[^25]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^26]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^27]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^28]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^29]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^30]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^31]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^32]: RS 443.122
+[^33]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^34]: Abrogato dalla cifra I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
+[^35]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^36]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^37]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^38]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^39]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^40]: Abrogata dalla cifra I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
+[^41]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^42]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^43]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^44]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^45]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^46]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^47]: RS 172.021
+[^48]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^49]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^50]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^51]: Nuovo testo giusta la cifra I dell’O del DFI del 1° nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4323).
+[^52]: Introdotto dalla cifra I dell’O del DFI del 1° nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4323).
+[^53]: RS 172.021
+[^54]: Introdotto dalla cifra I dell’O del DFI del 1° nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4323).
+[^55]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^56]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^57]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^58]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^59]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^60]: RS 221.302
+[^61]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^62]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^63]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^64]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^65]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^66]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^67]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^68]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^69]: RS 443.122
+[^70]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^71]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^72]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^73]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^74]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^75]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^76]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^77]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^78]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^79]: Nuovo testo giusta la cifra I dell’O del DFI del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 761).
+[^80]: Abrogato dalla cifra I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
+[^81]: Nuovo testo giusta la cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^82]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^83]: [RU 2003 305; 2006 2643; 2008 5071; 2011 6431; 2013 3543, 4357; 2015 2939]
+[^84]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^85]: Introdotto dalla cifra I dell’O del DFI del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 761).
+[^86]: Abrogato dalla cifra I dell’O del DFI del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 5949).
+[^87]: Introdotto dalla cifra I dell’O del DFI del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5949).
+[^88]: Introdotto dalla cifra I dell’O del DFI del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 761).
+[^89]: RS 443.116
+[^90]: RS 443.122
+[^91]: RS 443.116
