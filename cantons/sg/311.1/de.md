@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/3217/show_as_json"
+version: "2025-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/3672/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 28.06.1979 (Stand 01.06.2020)
+vom 28.06.1979 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -143,9 +143,9 @@ als Gesetz:[^4]
 
 ## (2.1.) 1. Aufgabenteilung
 
-###### Art. 18\* Staat a) Spitäler, Laboratorien, Institute
+###### Art. 18\* Staat a) Spitäler, Laboratorien, Gesundheits- oder Notfallzentren, Institute\*
 
-<sup>1</sup> Der Staat kann Spitäler, Laboratorien und medizinische Institute errichten.
+<sup>1</sup> Der Staat kann Spitäler, Laboratorien, Gesundheits- oder Notfallzentren und medizinische Institute errichten.\*
 
 <sup>2</sup> Er kann sich daran beteiligen oder nach Massgabe des Bundesrechts Errichtung und Betrieb durch Beiträge unterstützen.
 
@@ -189,6 +189,18 @@ als Gesetz:[^4]
 - b) Bau, Betrieb und Unterhalt von geschützten Sanitätsstellen und geschützten Spitälern. Der Staat trägt die nach Abzug des Bundesbeitrags verbleibenden Kosten.
 
 <sup>2</sup> Der Staat kann Schutzdienstpflichtige und Laien für die Unterstützung des Pflegepersonals ausbilden und einsetzen.
+
+###### Art. 21<sup>ter</sup>\* ebis) Gesundheits- oder Notfallzentren
+
+<sup>1</sup> Zur Sicherstellung der Gesundheits- und Notfallversorgung in den Regionen bestehen Gesundheits- oder Notfallzentren in Wattwil, Flawil, Rorschach und Altstätten oder jeweils in einer anderen politischen Gemeinde des entsprechenden Wahlkreises.
+
+<sup>2</sup> Als Gesundheits- oder Notfallzentren gelten Gesundheitszentren, Notfallzentren sowie Gesundheits- und Notfallzentren.
+
+<sup>3</sup> Die Gesundheits- oder Notfallzentren stellen in den Regionen versorgungspolitisch notwendige Leistungen im Bereich der ambulanten und kurzstationären Gesundheits- und Notfallversorgung sicher.
+
+<sup>4</sup> Sie werden durch private oder öffentliche Leistungserbringer betrieben, wobei private Trägerschaften angemessen zu berücksichtigen sind. Soweit das Angebot nicht hinreichend sichergestellt ist, kann die Regierung den Spitalverbund zum Betrieb verpflichten.
+
+<sup>5</sup> Der Kantonsrat kann beschliessen, dass in den Wahlkreisen nach Abs. 1 dieser Bestimmung auf den Betrieb von Gesundheits- oder Notfallzentren allenfalls verzichtet wird.
 
 ###### Art. 22\* f) gemeinsame Vorschriften
 
@@ -630,10 +642,13 @@ nGS 15–33
 | Art. 15 | aufgehoben | 31–79 | 09.06.1996 | *keine Angabe* |
 | Art. 16, Abs. 3 | geändert | 2019-045 | 14.08.2018 | 01.06.2020 |
 | Art. 18 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 18 | Artikeltitel geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
+| Art. 18, Abs. 1 | geändert | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Art. 18<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
 | Art. 19<sup>bis</sup> | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 21a | eingefügt | 2019-006 | 20.11.2018 | 01.01.2019 |
 | Art. 21<sup>bis</sup> | eingefügt | 39–117 | 29.06.2004 | *keine Angabe* |
+| Art. 21<sup>ter</sup> | eingefügt | 2024-028 | 25.06.2024 | 01.01.2025 |
 | Art. 22 | geändert | 47-44 | 31.01.2012 | *keine Angabe* |
 | Art. 23 | geändert | 43–40 | 23.09.2007 | *keine Angabe* |
 | Art. 24 | aufgehoben | 26–126 | 02.06.1991 | *keine Angabe* |
@@ -774,6 +789,9 @@ nGS 15–33
 | 20.11.2018 | 01.01.2019 | Art. 21a | eingefügt | 2019-006 |
 | 20.11.2018 | 01.01.2019 | Gliederungstitel 2.4. | eingefügt | 2019-006 |
 | 20.11.2018 | 01.01.2019 | Art. 40<sup>bis</sup> | eingefügt | 2019-006 |
+| 25.06.2024 | 01.01.2025 | Art. 18 | Artikeltitel geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 18, Abs. 1 | geändert | 2024-028 |
+| 25.06.2024 | 01.01.2025 | Art. 21<sup>ter</sup> | eingefügt | 2024-028 |
 
 [^1]: ABl 1978, 747.
 [^2]: Aufgehoben, nGS 25–61 (sGS 111.1).
