@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Ordinanza del 31 ottobre 1947 sull'assicurazione per la vecchiaia e per i superstiti (OAVS)"
 short: "OAVS"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20240101/it/xml/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20240101-it-xml-7.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20250101/it/xml/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20250101-it-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’assicurazione per la vecchiaia e per i superstiti
 
 (OAVS)[^1]
 
-del 31 ottobre 1947 (Stato 1° gennaio 2024)
+del 31 ottobre 1947 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -200,37 +200,37 @@ Il salario determinante per il calcolo dei contributi comprende in particolare:[
 - i. il reddito dei membri delle autorità federali, cantonali e comunali;
 - k. le sportule e le indennità fisse ricevute da assicurati la cui attività è disciplinata dal diritto pubblico; sono riservate le disposizioni cantonali contrarie;
 - l. le rimunerazioni dei liberi docenti e degli altri insegnanti retribuiti in modo analogo;
-- m.[^61] le prestazioni dei datori di lavoro per la perdita di salario subita a causa d’infortunio o di malattia;
-- n. le prestazioni eseguite dai datori di lavoro per compensare la perdita di salario subìta a causa di servizio militare;
+- m.[^61] le prestazioni dei datori di lavoro in caso di impedimento al lavoro dovuto a infortunio o malattia;
+- n.[^62] le prestazioni dei datori di lavoro in caso di impedimento al lavoro dovuto a servizio ai sensi dell’articolo 1*a* della legge del 25 settembre 1952[^63] sulle indennità di perdita di guadagno (LIPG) o genitorialità;
 - o. le indennità di vacanza o per i giorni festivi;
-- p.[^62] le prestazioni del datore di lavoro risultanti dall’assunzione del pagamento del contributo dovuto dal salariato all’assicurazione per la vecchiaia, i superstiti e l’invalidità, all’ordinamento delle indennità di perdita di guadagno e all’assicurazione contro la disoccupazione come pure del pagamento delle imposte; è eccettuata l’assunzione del pagamento dei contributi dovuti dal salariato sui redditi in natura e sui salari globali;
-- q.[^63] le prestazioni del datore di lavoro al termine del rapporto di lavoro, per quanto non siano escluse dal salario determinante conformemente agli articoli 8<sup>bis</sup> o 8<sup>ter</sup>. Le rendite sono convertite in capitale. L’UFAS[^64] allestisce a tal fine tavole vincolanti.
+- p.[^64] le prestazioni del datore di lavoro risultanti dall’assunzione del pagamento del contributo dovuto dal salariato all’assicurazione per la vecchiaia, i superstiti e l’invalidità, all’ordinamento delle indennità di perdita di guadagno e all’assicurazione contro la disoccupazione come pure del pagamento delle imposte; è eccettuata l’assunzione del pagamento dei contributi dovuti dal salariato sui redditi in natura e sui salari globali;
+- q.[^65] le prestazioni del datore di lavoro al termine del rapporto di lavoro, per quanto non siano escluse dal salario determinante conformemente agli articoli 8<sup>bis</sup> o 8<sup>ter</sup>. Le rendite sono convertite in capitale. L’UFAS[^66] allestisce a tal fine tavole vincolanti.
 
-###### Art. 8[^65] Salario determinante. Eccezioni
+###### Art. 8[^67] Salario determinante. Eccezioni
 
 Non sono compresi nel salario determinante:
 
-- a. i contributi regolamentari versati dal datore di lavoro a istituti di previdenza che adempiono le condizioni per l’esenzione fiscale conformemente alla LIFD[^66];
+- a. i contributi regolamentari versati dal datore di lavoro a istituti di previdenza che adempiono le condizioni per l’esenzione fiscale conformemente alla LIFD[^68];
 - b. i contributi versati dal datore lavoro agli assicuratori malattia e infortuni dei loro salariati e alle casse di compensazione per la gestione degli assegni familiari, nella misura in cui tutti i salariati fruiscano dello stesso trattamento;
 - c. le sovvenzioni del datore di lavoro in caso di morte di parenti dei salariati, quelle per i superstiti di questi ultimi, i regali per giubilei dell’azienda, fidanzamento, matrimonio e superamento di esami professionali;
-- d. le prestazioni del datore di lavoro per le spese mediche, farmaceutiche, di ospedale e di cura, nella misura in cui non siano coperte dall’assicurazione obbligatoria delle cure medico-sanitarie (art. 25–31 della LF del 18 mar. 1994[^67] sull’assicurazione malattie, LAMal) e tutti i salariati fruiscano dello stesso trattamento.
+- d. le prestazioni del datore di lavoro per le spese mediche, farmaceutiche, di ospedale e di cura, nella misura in cui non siano coperte dall’assicurazione obbligatoria delle cure medico-sanitarie (art. 25–31 della LF del 18 mar. 1994[^69] sull’assicurazione malattie, LAMal) e tutti i salariati fruiscano dello stesso trattamento.
 
-###### Art. 8<sup>bis</sup>[^68] Prestazioni sociali in caso di previdenza professionale insufficiente
+###### Art. 8<sup>bis</sup>[^70] Prestazioni sociali in caso di previdenza professionale insufficiente
 
 Nel caso di prestazioni versate dal datore di lavoro al termine di un rapporto di lavoro pluriennale, dal salario determinate è escluso, per ogni anno in cui il salariato non era assicurato nella previdenza professionale, un importo pari alla metà della rendita minima di vecchiaia mensile vigente al momento del versamento.
 
-###### Art. 8<sup>ter</sup>[^69] Prestazioni sociali in caso di licenziamento per motivi aziendali
+###### Art. 8<sup>ter</sup>[^71] Prestazioni sociali in caso di licenziamento per motivi aziendali
 
-<sup>1</sup> Le prestazioni versate dal datore di lavoro in caso di licenziamento per motivi aziendali sono escluse dal salario determinante fino a concorrenza di un importo pari a quattro volte e mezza la rendita massima di vecchiaia annua.[^70]
+<sup>1</sup> Le prestazioni versate dal datore di lavoro in caso di licenziamento per motivi aziendali sono escluse dal salario determinante fino a concorrenza di un importo pari a quattro volte e mezza la rendita massima di vecchiaia annua.[^72]
 
 <sup>2</sup>
 
 Sono considerati motivi aziendali la chiusura, la fusione e la ristrutturazione di un’azienda. Si ha una ristrutturazione aziendale:
 
-- a. quando sono adempiute le condizioni di cui all’articolo 53*b* capoverso 1 lettera a o b della legge federale del 25 giugno 1982[^71] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità per la liquidazione parziale di un istituto di previdenza che attua la previdenza professionale obbligatoria; oppure
+- a. quando sono adempiute le condizioni di cui all’articolo 53*b* capoverso 1 lettera a o b della legge federale del 25 giugno 1982[^73] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità per la liquidazione parziale di un istituto di previdenza che attua la previdenza professionale obbligatoria; oppure
 - b. in caso di licenziamento collettivo disciplinato da un piano sociale.
 
-###### Art. 8<sup>quater</sup>[^72] Prestazioni versate in casi di rigore
+###### Art. 8<sup>quater</sup>[^74] Prestazioni versate in casi di rigore
 
 <sup>1</sup> Le prestazioni di assistenza straordinarie versate dal datore di lavoro per attenuare una situazione di grave difficoltà finanziaria del salariato dovuta a motivi familiari, professionali, di salute o di altro tipo sono escluse dal salario determinante.
 
@@ -238,17 +238,17 @@ Sono considerati motivi aziendali la chiusura, la fusione e la ristrutturazione 
 
 <sup>3</sup> Il datore di lavoro e il salariato devono fornire alla cassa di compensazione tutte le informazioni necessarie per valutare la situazione di grave difficoltà finanziaria.
 
-###### Art. 9[^73] Spese generali
+###### Art. 9[^75] Spese generali
 
-<sup>1</sup> Sono spese generali quelle cui il salariato deve far fronte nell’ambito della propria attività.[^74] Le indennità per spese generali non rientrano nel salario determinante.[^75]
+<sup>1</sup> Sono spese generali quelle cui il salariato deve far fronte nell’ambito della propria attività.[^76] Le indennità per spese generali non rientrano nel salario determinante.[^77]
 
 <sup>2</sup> Non fanno parte delle spese generali le indennità periodiche per gli spostamenti del salariato dal luogo di domicilio al luogo di lavoro abituale e per i pasti usuali presi a domicilio o sul luogo di lavoro abituale; tali indennità rientrano di norma nel salario determinante.
 
-<sup>3</sup> ...[^76]
+<sup>3</sup> ...[^78]
 
-###### Art. 10[^77]
+###### Art. 10[^79]
 
-###### Art. 11[^78] Vitto e alloggio
+###### Art. 11[^80] Vitto e alloggio
 
 <sup>1</sup> Il vitto e l’alloggio dei lavoratori occupati nell’azienda e del personale domestico sono valutati 33 franchi il giorno. È fatto salvo l’articolo 14.
 
@@ -261,13 +261,13 @@ Sono considerati motivi aziendali la chiusura, la fusione e la ristrutturazione 
 | cena | 8.— |
 | alloggio | 11.50 |
 
-###### Art. 12[^79]
+###### Art. 12[^81]
 
-###### Art. 13[^80] Reddito in natura di altra specie
+###### Art. 13[^82] Reddito in natura di altra specie
 
 Le prestazioni in natura di altra specie sono valutate, caso per caso, dalla cassa di compensazione secondo le circostanze.
 
-###### Art. 14[^81] Membri della famiglia del capo azienda che lavorano con lui
+###### Art. 14[^83] Membri della famiglia del capo azienda che lavorano con lui
 
 <sup>1</sup> Di regola, i contributi dei membri della famiglia del capo azienda che lavorano con lui sono fissati in base al reddito in denaro e in natura. È riservato l’articolo 5 capoverso 3 LAVS.
 
@@ -275,103 +275,105 @@ Le prestazioni in natura di altra specie sono valutate, caso per caso, dalla cas
 
 <sup>3</sup>
 
-Nella misura in cui i redditi in contanti e in natura dei membri della famiglia che lavorano con l’esercente agricolo non raggiungano gli importi qui appresso, i contributi sono calcolati in base al salario mensile globale seguente:[^82]
+Nella misura in cui i redditi in contanti e in natura dei membri della famiglia che lavorano con l’esercente agricolo non raggiungano gli importi qui appresso, i contributi sono calcolati in base al salario mensile globale seguente:[^84]
 
 - a. 2070 franchi per i membri della famiglia che non sono coniugati;
 - b. 3060 franchi per i familiari coniugati; se ambedue i coniugi lavorano a tempo pieno nell’azienda, l’importo fissato alla lettera a fa stato per ognuno di essi.
 
-###### Art. 15[^83] Mance
+###### Art. 15[^85] Mance
 
-<sup>1</sup> e <sup>2</sup> ...[^84]
+<sup>1 e <sup>2</sup></sup> ...[^86]
 
 <sup>3</sup> Le mance versate ai salariati d’imprese di trasporto vanno calcolate nel salario determinante soltanto nella misura in cui sono assoggettate ai contributi dovuti all’assicurazione obbligatoria contro gli infortuni.
 
-###### Art. 16[^85] Contributi dei lavoratori i cui datori di lavoro non sono tenuti a pagare i contributi
+###### Art. 16[^87] Contributi dei lavoratori i cui datori di lavoro non sono tenuti a pagare i contributi
 
-Per la fissazione e la determinazione dei contributi si applicano per analogia gli articoli 22–27. È fatto salvo l’articolo 6 capoverso 2 LAVS.
+<sup>1</sup> Per la fissazione e la determinazione dei contributi si applicano per analogia gli articoli 22–27. È fatto salvo l’articolo 6 capoverso 2 LAVS.
+
+<sup>2</sup> Per la fissazione e la determinazione dei contributi dovuti dopo il raggiungimento dell’età di riferimento si applica inoltre per analogia l’articolo 6<sup>quater</sup> capoversi 4–6. Se i contributi sono retti dall’articolo 6 capoverso 2 LAVS, si applica l’articolo 6<sup>quater</sup> capoversi 1–3.[^88]
 
 ### II. Contributi prelevati sul reddito proveniente da un’attività indipendente
 
 #### 1. In generale
 
-###### Art. 17[^86] Nozione di reddito proveniente da un’attività lucrativa indipendente
+###### Art. 17[^89] Nozione di reddito proveniente da un’attività lucrativa indipendente
 
-Sono considerati reddito proveniente da un’attività lucrativa indipendente ai sensi dell’articolo 9 capoverso 1 LAVS tutti i redditi conseguiti in proprio da un’azienda commerciale, industriale, artigianale, agricola o silvicola, dall’esercizio di una professione liberale o da qualsiasi altra attività compresi gli utili in capitale e gli utili realizzati con il trasferimento di elementi patrimoniali giusta l’articolo 18 capoverso 2 LIFD[^87] e gli utili conseguiti con l’alienazione di fondi agricoli e silvicoli giusta l’articolo 18 capoverso 4 LIFD, eccetto i redditi da partecipazioni dichiarati quali sostanza commerciale giusta l’articolo 18 capoverso 2 LIFD.
+Sono considerati reddito proveniente da un’attività lucrativa indipendente ai sensi dell’articolo 9 capoverso 1 LAVS tutti i redditi conseguiti in proprio da un’azienda commerciale, industriale, artigianale, agricola o silvicola, dall’esercizio di una professione liberale o da qualsiasi altra attività compresi gli utili in capitale e gli utili realizzati con il trasferimento di elementi patrimoniali giusta l’articolo 18 capoverso 2 LIFD[^90] e gli utili conseguiti con l’alienazione di fondi agricoli e silvicoli giusta l’articolo 18 capoverso 4 LIFD, eccetto i redditi da partecipazioni dichiarati quali sostanza commerciale giusta l’articolo 18 capoverso 2 LIFD.
 
-###### Art. 18[^88] Deduzioni dal reddito
+###### Art. 18[^91] Deduzioni dal reddito
 
 <sup>1</sup> Per distinguere e determinare le deduzioni ammesse in conformità dell’articolo 9 capoverso 2 lettere a–e LAVS, sono applicabili le disposizioni in materia di imposta federale diretta.
 
-<sup>1bis</sup> Le perdite commerciali secondo l’articolo 9 capoverso 2 lettera c LAVS possono essere dedotte, se sono state subite e allibrate nell’anno di contribuzione corrispondente e in quello immediatamente precedente.[^89]
+<sup>1bis</sup> Le perdite commerciali secondo l’articolo 9 capoverso 2 lettera c LAVS possono essere dedotte, se sono state subite e allibrate nell’anno di contribuzione corrispondente e in quello immediatamente precedente.[^92]
 
-<sup>2</sup> Il tasso d’interesse di cui all’articolo 9 capoverso 2 lettera f LAVS equivale al rendimento medio annuo dei prestiti in franchi svizzeri dei debitori svizzeri che non sono enti pubblici, conformemente alla statistica della Banca nazionale svizzera, arrotondato al mezzo punto percentuale superiore o inferiore. Il capitale proprio è arrotondato al multiplo di 1000 franchi immediatamente superiore.[^90]
+<sup>2</sup> Il tasso d’interesse di cui all’articolo 9 capoverso 2 lettera f LAVS equivale al rendimento medio annuo dei prestiti in franchi svizzeri dei debitori svizzeri che non sono enti pubblici, conformemente alla statistica della Banca nazionale svizzera, arrotondato al mezzo punto percentuale superiore o inferiore. Il capitale proprio è arrotondato al multiplo di 1000 franchi immediatamente superiore.[^93]
 
-###### Art. 19[^91] Reddito di poco conto proveniente da attività indipendenti esercitate a titolo accessorio
+###### Art. 19[^94] Reddito di poco conto proveniente da attività indipendenti esercitate a titolo accessorio
 
-Se il reddito proveniente da attività indipendenti esercitate a titolo accessorio non supera 2300 franchi per anno civile, il contributo è percepito soltanto a richiesta dell’assicurato.
+Se il reddito proveniente da attività indipendenti esercitate a titolo accessorio non supera 2500 franchi per anno civile, il contributo è percepito soltanto a richiesta dell’assicurato.
 
 ###### Art. 20 Persone tenute a pagare i contributi
 
 <sup>1</sup> I contributi prelevati sul reddito proveniente da un’attività lucrativa indipendente conseguito in un’azienda devono essere pagati dal proprietario e, in caso di affitto o di usufrutto, dall’affittuario o dall’usufruttuario. In caso di dubbio, deve versare i contributi chi è tenuto a pagare le imposte sul reddito entrante in linea di conto o, se quest’ultimo non è soggetto all’imposta, chi conduce l’azienda per conto proprio.
 
-<sup>2</sup> ...[^92]
+<sup>2</sup> ...[^95]
 
-<sup>3</sup> I membri di società in nome collettivo, di società in accomandita e di altre società di persone, che perseguono uno scopo lucrativo e non hanno personalità giuridica, devono pagare i contributi sulla loro parte del reddito della collettività.[^93]
+<sup>3</sup> I membri di società in nome collettivo, di società in accomandita e di altre società di persone, che perseguono uno scopo lucrativo e non hanno personalità giuridica, devono pagare i contributi sulla loro parte del reddito della collettività.[^96]
 
-###### Art. 21[^94] Tavola scalare dei contributi per le persone esercitanti un’attività lucrativa indipendente
+###### Art. 21[^97] Tavola scalare dei contributi per le persone esercitanti un’attività lucrativa indipendente
 
-<sup>1</sup> Se il reddito conseguito con un’attività lucrativa indipendente ammonta almeno a 9800 franchi annui, ma è inferiore a 58 800 franchi annui, i contributi sono calcolati come segue:
+<sup>1</sup> Se il reddito conseguito con un’attività lucrativa indipendente ammonta almeno a 10 100 franchi annui, ma è inferiore a 60 500 franchi annui, i contributi sono calcolati come segue:
 
 | Reddito annuo dell’attività lucrativa |  | Tasso del contributo in percentuale del reddito dell’attività lucrativa |
 |---|---|---|
 | di almeno fr. | ma inferiore a fr. |  |
-| 9 800 | 17 500 | 4,35 |
-| 17 500 | 21 300 | 4,45 |
-| 21 300 | 23 800 | 4,55 |
-| 23 800 | 26 300 | 4,65 |
-| 26 300 | 28 800 | 4,75 |
-| 28 800 | 31 300 | 4,85 |
-| 31 300 | 33 800 | 5,05 |
-| 33 800 | 36 300 | 5,25 |
-| 36 300 | 38 800 | 5,45 |
-| 38 800 | 41 300 | 5,65 |
-| 41 300 | 43 800 | 5,85 |
-| 43 800 | 46 300 | 6,05 |
-| 46 300 | 48 800 | 6,35 |
-| 48 800 | 51 300 | 6,65 |
-| 51 300 | 53 800 | 6,95 |
-| 53 800 | 56 300 | 7,25 |
-| 56 300 | 58 800 | 7,55 |
+| 10 100 | 17 600 | 4,35 |
+| 17 600 | 23 000 | 4,45 |
+| 23 000 | 25 500 | 4,55 |
+| 25 500 | 28 000 | 4,65 |
+| 28 000 | 30 500 | 4,75 |
+| 30 500 | 33 000 | 4,85 |
+| 33 000 | 35 500 | 5,05 |
+| 35 500 | 38 000 | 5,25 |
+| 38 000 | 40 500 | 5,45 |
+| 40 500 | 43 000 | 5,65 |
+| 43 000 | 45 500 | 5,85 |
+| 45 500 | 48 000 | 6,05 |
+| 48 000 | 50 500 | 6,35 |
+| 50 500 | 53 000 | 6,65 |
+| 53 000 | 55 500 | 6,95 |
+| 55 500 | 58 000 | 7,25 |
+| 58 000 | 60 500 | 7,55 |
 
-<sup>2</sup> Se il reddito computabile ai sensi dell’articolo 6<sup>quater</sup> è inferiore a 9800 franchi, l’assicurato deve pagare un contributo del 4,35 per cento, ma al massimo il contributo minimo.
+<sup>2</sup> Se il reddito computabile ai sensi dell’articolo 6<sup>quater</sup> è inferiore a 10 100 franchi, l’assicurato deve pagare un contributo del 4,35 per cento, ma al massimo il contributo minimo.
 
-#### 2. Fissazione e determinazione dei contributi[^95]
+#### 2. Fissazione e determinazione dei contributi[^98]
 
-###### Art. 22[^96] Anno di contribuzione e calcolo dei contributi nel tempo
+###### Art. 22[^99] Anno di contribuzione e calcolo dei contributi nel tempo
 
 <sup>1</sup> I contributi sono fissati per ciascun anno di contribuzione. Per anno di contribuzione si intende l’anno civile.
 
-<sup>2</sup> Per il calcolo dei contributi sono determinanti il reddito secondo il risultato dell’esercizio commerciale chiuso nell’anno di contribuzione e il capitale proprio investito nell’azienda alla fine dell’esercizio commerciale.[^97]
+<sup>2</sup> Per il calcolo dei contributi sono determinanti il reddito secondo il risultato dell’esercizio commerciale chiuso nell’anno di contribuzione e il capitale proprio investito nell’azienda alla fine dell’esercizio commerciale.[^100]
 
-<sup>3</sup> Se l’esercizio commerciale non corrisponde all’anno di contribuzione, il reddito non è ripartito sugli anni di contribuzione. È fatto salvo il capoverso 4.[^98]
+<sup>3</sup> Se l’esercizio commerciale non corrisponde all’anno di contribuzione, il reddito non è ripartito sugli anni di contribuzione. È fatto salvo il capoverso 4.[^101]
 
 <sup>4</sup> Se in un anno di contribuzione non si è proceduto alla chiusura dei conti, il reddito dell’esercizio commerciale va ripartito sugli anni di contribuzione conformemente alla sua durata.
 
-<sup>5</sup> Il reddito non è convertito in reddito annuo.[^99]
+<sup>5</sup> Il reddito non è convertito in reddito annuo.[^102]
 
-###### Art. 23[^100] Determinazione del reddito e del capitale proprio
+###### Art. 23[^103] Determinazione del reddito e del capitale proprio
 
-<sup>1</sup> Le autorità fiscali cantonali stabiliscono il reddito determinante per il calcolo dei contributi in base alla tassazione dell’imposta federale diretta, passata in giudicato, e il capitale proprio investito nell’azienda in base alla corrispondente tassazione dell’imposta cantonale, passata in giudicato e adeguata ai valori di ripartizione intercantonali.[^101]
+<sup>1</sup> Le autorità fiscali cantonali stabiliscono il reddito determinante per il calcolo dei contributi in base alla tassazione dell’imposta federale diretta, passata in giudicato, e il capitale proprio investito nell’azienda in base alla corrispondente tassazione dell’imposta cantonale, passata in giudicato e adeguata ai valori di ripartizione intercantonali.[^104]
 
-<sup>2</sup> In difetto di una tassazione dell’imposta federale diretta passata in giudicato, gli elementi fiscali determinanti sono desunti dalla tassazione dell’imposta cantonale sul reddito e, in mancanza di essa, dalla dichiarazione controllata d’imposta federale diretta.[^102]
+<sup>2</sup> In difetto di una tassazione dell’imposta federale diretta passata in giudicato, gli elementi fiscali determinanti sono desunti dalla tassazione dell’imposta cantonale sul reddito e, in mancanza di essa, dalla dichiarazione controllata d’imposta federale diretta.[^105]
 
-<sup>3</sup> Nei casi di procedura per sottrazione d’imposta, i capoversi 1 e 2 sono applicabili per analogia.[^103]
+<sup>3</sup> Nei casi di procedura per sottrazione d’imposta, i capoversi 1 e 2 sono applicabili per analogia.[^106]
 
 <sup>4</sup> Le indicazioni fornite dalle autorità fiscali cantonali sono vincolanti per le casse di compensazione.
 
-<sup>5</sup> Se le autorità fiscali cantonali non possono comunicare il reddito, le casse di compensazione devono valutare il reddito determinante per stabilire il contributo e il capitale proprio investito nell’azienda fondandosi sui dati a loro disposizione. Gli assicurati devono dare le indicazioni necessarie alle casse di compensazione e, se richiesto, presentare i giustificativi.[^104]
+<sup>5</sup> Se le autorità fiscali cantonali non possono comunicare il reddito, le casse di compensazione devono valutare il reddito determinante per stabilire il contributo e il capitale proprio investito nell’azienda fondandosi sui dati a loro disposizione. Gli assicurati devono dare le indicazioni necessarie alle casse di compensazione e, se richiesto, presentare i giustificativi.[^107]
 
-###### Art. 24[^105] Contributi d’acconto
+###### Art. 24[^108] Contributi d’acconto
 
 <sup>1</sup> Nell’anno di contribuzione corrente, le persone tenute a pagare i contributi devono pagare contributi d’acconto a scadenze periodiche.
 
@@ -383,7 +385,7 @@ Se il reddito proveniente da attività indipendenti esercitate a titolo accessor
 
 <sup>5</sup> Se entro il termine fissato non vengono date le indicazioni necessarie, non vengono presentati i giustificativi o non vengono pagati i contributi d’acconto, le casse di compensazione fissano i contributi d’acconto dovuti in una decisione.
 
-###### Art. 25[^106] Fissazione e compensazione
+###### Art. 25[^109] Fissazione e compensazione
 
 <sup>1</sup> Le casse di compensazione fissano i contributi dovuti per l’anno di contribuzione in una decisione e procedono alla compensazione con i contributi d’acconto pagati.
 
@@ -391,66 +393,67 @@ Se il reddito proveniente da attività indipendenti esercitate a titolo accessor
 
 <sup>3</sup> Le casse di compensazione devono restituire o compensare i contributi non dovuti.
 
-###### Art. 26[^107]
+###### Art. 26[^110]
 
-###### Art. 27[^108] Comunicazione delle autorità fiscali
+###### Art. 27[^111] Comunicazione delle autorità fiscali
 
-<sup>1</sup> Per le persone esercitanti un’attività lucrativa indipendente a esse affiliate, le casse di compensazione domandano alle competenti autorità fiscali cantonali le indicazioni necessarie al calcolo dei contributi. L’UFAS emana direttive in merito alle indicazioni necessarie e alla procedura di notifica.[^109]
+<sup>1</sup> Per le persone esercitanti un’attività lucrativa indipendente a esse affiliate, le casse di compensazione domandano alle competenti autorità fiscali cantonali le indicazioni necessarie al calcolo dei contributi. L’UFAS emana direttive in merito alle indicazioni necessarie e alla procedura di notifica.[^112]
 
 <sup>2</sup> Le autorità fiscali cantonali trasmettono man mano le indicazioni per ogni anno fiscale alle casse di compensazione.
 
 <sup>3</sup> L’autorità fiscale cantonale che non ha ricevuto nessuna domanda di comunicazione per una persona esercitante un’attività lucrativa indipendente il cui reddito può essere stabilito conformemente all’articolo 23 trasmette spontaneamente gli elementi di calcolo alla cassa cantonale di compensazione. Questa li inoltra, ove occorra, alla cassa di compensazione competente.
 
-<sup>4</sup> Per ogni persona esercitante un’attività lucrativa indipendente, le autorità fiscali che trasmettono le comunicazioni attraverso la piattaforma informatica e di comunicazione centrale della Confederazione Sedex ricevono per ogni anno di contribuzione un’indennità di 7 franchi prelevata dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. L’UFAS calcola le indennità per le autorità fiscali cantonali interessate.[^110]
+<sup>4</sup> Per ogni persona esercitante un’attività lucrativa indipendente, le autorità fiscali che trasmettono le comunicazioni attraverso la piattaforma informatica e di comunicazione centrale della Confederazione Sedex ricevono per ogni anno di contribuzione un’indennità di 7 franchi prelevata dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. L’UFAS calcola le indennità per le autorità fiscali cantonali interessate.[^113]
 
-## B. Contributi delle persone che non esercitano un’attività lucrativa[^111]
+## B. Contributi delle persone che non esercitano un’attività lucrativa[^114]
 
-###### Art. 28[^112] Calcolo dei contributi
+###### Art. 28[^115] Calcolo dei contributi
 
-<sup>1</sup> Per le persone che non esercitano un’attività lucrativa e per le quali non è previsto il contributo minimo annuo di 422 franchi (art. 10 cpv. 2 LAVS), i contributi sono determinati in base alla sostanza e al reddito conseguito in forma di rendita. Le rendite giusta gli articoli 36 e 39 LAI[^113] non rientrano nel reddito conseguito in forma di rendita. I contributi sono calcolati nel modo seguente:
+<sup>1</sup> Per le persone che non esercitano un’attività lucrativa e per le quali non è previsto il contributo minimo annuo di 435 franchi (art. 10 cpv. 2 LAVS), i contributi sono determinati in base alla sostanza e al reddito conseguito in forma di rendita. Le rendite giusta gli articoli 36 e 39 LAI[^116] non rientrano nel reddito conseguito in forma di rendita. I contributi sono calcolati nel modo seguente:
 
-| Sostanza o reddito annuo conseguito in forma di rendita moltiplicato per 20<br> Franchi |  | Contributo annuo<br><br> Franchi | Supplemento per ogni 50 000 franchi di sostanza o di reddito conseguito in forma di rendita moltiplicato per 20<br><br>Franchi |
+| Sostanza o reddito annuo conseguito in forma di rendita moltiplicato per 20 | Contributo annuo | Supplemento per ogni 50 000 franchi di sostanza o di reddito conseguito in forma di rendita moltiplicato per 20 |  |
 |---|---|---|---|
-| fino a | 340 000 | 422 | – |
-| a partire da | 340 000 | 504.60 | 87 |
-| a partire da | 1 740 000 | 2 940.60 | 130.50 |
-| a partire da | 8 740 000 | 21 100 | – .[^114] |
+| Franchi | Franchi | Franchi |  |
+| fino a | 350 000 | 435 | – |
+| a partire da | 350 000 | 522 | 87 |
+| a partire da | 1 750 000 | 2958 | 130.50 |
+| a partire da | 8 950 000 | 21 750 | – [^117] |
 
 <sup>2</sup> Se la persona che non esercita un’attività lucrativa dispone contemporaneamente di sostanza e di una rendita, l’importo annuo della rendita moltiplicato per 20 va addizionato alla sostanza.
 
-<sup>3</sup> Per il calcolo del contributo, la sostanza e l’importo del reddito annuo conseguito in forma di rendita moltiplicato per 20 devono essere arrotondati al limite di sostanza direttamente inferiore.[^115]
+<sup>3</sup> Per il calcolo del contributo, la sostanza e l’importo del reddito annuo conseguito in forma di rendita moltiplicato per 20 devono essere arrotondati al limite di sostanza direttamente inferiore.[^118]
 
-<sup>4</sup> Se una persona coniugata deve pagare contributi come persona senza attività lucrativa, i suoi contributi sono determinati in base alla metà della sostanza e del reddito conseguito in forma di rendita dei coniugi. Questa disposizione si applica anche a tutto l’anno civile in cui è stato concluso il matrimonio. Per tutto l’anno civile durante il quale è stato pronunciato il divorzio, i contributi sono determinati secondo il capoverso 1. Quest’ultimo si applica pure al periodo successivo al decesso del coniuge.[^116]
+<sup>4</sup> Se una persona coniugata deve pagare contributi come persona senza attività lucrativa, i suoi contributi sono determinati in base alla metà della sostanza e del reddito conseguito in forma di rendita dei coniugi. Questa disposizione si applica anche a tutto l’anno civile in cui è stato concluso il matrimonio. Per tutto l’anno civile durante il quale è stato pronunciato il divorzio, i contributi sono determinati secondo il capoverso 1. Quest’ultimo si applica pure al periodo successivo al decesso del coniuge.[^119]
 
-<sup>4bis</sup> ...[^117]
+<sup>4bis</sup> ...[^120]
 
-<sup>5</sup> I coniugi senza attività lucrativa, i cui contributi non sono considerati pagati (art. 3 cpv. 3 LAVS), devono annunciarsi presso la cassa di compensazione competente.[^118]
+<sup>5</sup> I coniugi senza attività lucrativa, i cui contributi non sono considerati pagati (art. 3 cpv. 3 LAVS), devono annunciarsi presso la cassa di compensazione competente.[^121]
 
-<sup>6</sup> Gli assicurati che ricevono prestazioni in virtù della legge federale del 6 ottobre 2006[^119] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità o della legge federale del 19 giugno 2020[^120] sulle prestazioni transitorie per i disoccupati anziani versano il contributo minimo.[^121]
+<sup>6</sup> Gli assicurati che ricevono prestazioni in virtù della legge federale del 6 ottobre 2006[^122] sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità o della legge federale del 19 giugno 2020[^123] sulle prestazioni transitorie per i disoccupati anziani versano il contributo minimo.[^124]
 
-###### Art. 28<sup>bis</sup>[^122] Persone la cui attività lucrativa non è durevolmente esercitata a tempo pieno
+###### Art. 28<sup>bis</sup>[^125] Persone la cui attività lucrativa non è durevolmente esercitata a tempo pieno
 
-<sup>1</sup> Le persone la cui attività lucrativa non è esercitata durevolmente a tempo pieno pagano i contributi come se fossero senza attività lucrativa se, nel corso di un anno civile, i contributi pagati a titolo di un’attività lucrativa, aggiunti a quelli del datore di lavoro, non raggiungono almeno la metà del contributo dovuto giusta l’articolo 28. I loro contributi pagati sul reddito di[^123] una attività lucrativa devono in tutti i casi raggiungere il contributo minimo secondo l’articolo 28.
+<sup>1</sup> Le persone la cui attività lucrativa non è esercitata durevolmente a tempo pieno pagano i contributi come se fossero senza attività lucrativa se, nel corso di un anno civile, i contributi pagati a titolo di un’attività lucrativa, aggiunti a quelli del datore di lavoro, non raggiungono almeno la metà del contributo dovuto giusta l’articolo 28. I loro contributi pagati sul reddito di[^126] una attività lucrativa devono in tutti i casi raggiungere il contributo minimo secondo l’articolo 28.
 
 <sup>2</sup> Se l’assicurato è assoggettato come persona senza attività lucrativa, è applicabile l’articolo 30.
 
-###### Art. 29[^124] Anno di contribuzione e basi di calcolo
+###### Art. 29[^127] Anno di contribuzione e basi di calcolo
 
 <sup>1</sup> I contributi sono fissati per ciascun anno di contribuzione. Per anno di contribuzione si intende l’anno civile.
 
-<sup>2</sup> I contributi sono calcolati sul reddito conseguito in forma di rendita durante l’anno di contribuzione e sulla sostanza al 31 dicembre. Il reddito conseguito in forma di rendita non è convertito in reddito annuo. È fatto salvo il capoverso 6.[^125]
+<sup>2</sup> I contributi sono calcolati sul reddito conseguito in forma di rendita durante l’anno di contribuzione e sulla sostanza al 31 dicembre. Il reddito conseguito in forma di rendita non è convertito in reddito annuo. È fatto salvo il capoverso 6.[^128]
 
 <sup>3</sup> Le autorità fiscali cantonali stabiliscono la sostanza determinante per il calcolo dei contributi in base alla corrispondente tassazione cantonale passata in giudicato. Tengono conto dei valori di riparto intercantonali.
 
 <sup>4</sup> La determinazione del reddito conseguito in forma di rendita incombe alle casse di compensazione, che si avvalgono della collaborazione delle autorità fiscali cantonali.
 
-<sup>5</sup> L’importo delle spese stimato per il calcolo dell’imposta secondo il dispendio giusta l’articolo 14 LIFD[^126] deve essere equiparato al reddito conseguito in forma di rendita. La corrispondente tassazione relativa a quest’imposta è vincolante per le casse di compensazione.
+<sup>5</sup> L’importo delle spese stimato per il calcolo dell’imposta secondo il dispendio giusta l’articolo 14 LIFD[^129] deve essere equiparato al reddito conseguito in forma di rendita. La corrispondente tassazione relativa a quest’imposta è vincolante per le casse di compensazione.
 
-<sup>6</sup> Se l’obbligo di contribuzione non dura tutto l’anno, i contributi sono riscossi proporzionalmente alla sua durata. Per il calcolo dei contributi sono determinanti il reddito conseguito in forma di rendita convertito in reddito annuo e la sostanza stabilita dalle autorità fiscali per l’anno civile in questione. Su richiesta dell’assicurato è tuttavia considerata la sostanza alla fine dell’obbligo contributivo, qualora questa si scosti considerevolmente da quella stabilita dalle autorità fiscali.[^127]
+<sup>6</sup> Se l’obbligo di contribuzione non dura tutto l’anno, i contributi sono riscossi proporzionalmente alla sua durata. Per il calcolo dei contributi sono determinanti il reddito conseguito in forma di rendita convertito in reddito annuo e la sostanza stabilita dalle autorità fiscali per l’anno civile in questione. Su richiesta dell’assicurato è tuttavia considerata la sostanza alla fine dell’obbligo contributivo, qualora questa si scosti considerevolmente da quella stabilita dalle autorità fiscali.[^130]
 
-<sup>7</sup> Per il resto, gli articoli 22–27 sono applicabili per analogia alla fissazione e alla determinazione dei contributi. L’indennità di cui all’articolo 27 capoverso 4 è corrisposta per ogni persona senza attività lucrativa tenuta a versare più del contributo minimo.[^128]
+<sup>7</sup> Per il resto, gli articoli 22–27 sono applicabili per analogia alla fissazione e alla determinazione dei contributi. L’indennità di cui all’articolo 27 capoverso 4 è corrisposta per ogni persona senza attività lucrativa tenuta a versare più del contributo minimo.[^131]
 
-###### Art. 29<sup>bis</sup>[^129] Notifica degli studenti da parte degli istituti scolastici
+###### Art. 29<sup>bis</sup>[^132] Notifica degli studenti da parte degli istituti scolastici
 
 <sup>1</sup> L’istituto scolastico notifica alla cassa di compensazione competente, secondo l’articolo 118 capoverso 3, il nome, la data di nascita, l’indirizzo, lo stato civile, il numero di assicurato e la cittadinanza degli studenti che hanno compiuto 20 anni nel corso dell’anno civile precedente.
 
@@ -460,7 +463,7 @@ Se il reddito proveniente da attività indipendenti esercitate a titolo accessor
 
 <sup>4</sup> Se per frequentare l’istituto è necessario che lo studente debba esercitare un’attività lucrativa, l’obbligo di notifica decade.
 
-###### Art. 29<sup>ter</sup>[^130] Riscossione dei contributi da parte degli istituti scolastici
+###### Art. 29<sup>ter</sup>[^133] Riscossione dei contributi da parte degli istituti scolastici
 
 <sup>1</sup>
 
@@ -472,21 +475,21 @@ La riscossione dei contributi può essere affidata a un istituto scolastico se e
 
 <sup>2</sup> Se l’istituto scolastico non può garantire la riscossione dei contributi, la cassa di compensazione scioglie l’accordo.
 
-###### Art. 30[^131] Imputazione, dei contributi versati, al reddito di un’attività lucrativa
+###### Art. 30[^134] Imputazione, dei contributi versati, al reddito di un’attività lucrativa
 
-<sup>1</sup> Gli assicurati, considerati per un anno civile come persone senza attività lucrativa, possono chiedere che i contributi pagati per l’anno in questione sul reddito di un’attività lucrativa vengano imputati a quelli che pagano in qualità di persone senza attività lucrativa.[^132]
+<sup>1</sup> Gli assicurati, considerati per un anno civile come persone senza attività lucrativa, possono chiedere che i contributi pagati per l’anno in questione sul reddito di un’attività lucrativa vengano imputati a quelli che pagano in qualità di persone senza attività lucrativa.[^135]
 
 <sup>2</sup> Gli assicurati, senza attività lucrativa, che chiedono l’imputazione, devono comprovare il versamento di contributi sul reddito di un’attività lucrativa alla cassa di compensazione cui sono affiliati come persone senza attività lucrativa.
 
-<sup>3</sup> ...[^133]
+<sup>3</sup> ...[^136]
 
-## C. Riduzione e condono dei contributi delle persone che esercitano un’attività lucrativa indipendente e delle persone che non esercitano un’attività lucrativa[^134]
+## C. Riduzione e condono dei contributi delle persone che esercitano un’attività lucrativa indipendente e delle persone che non esercitano un’attività lucrativa[^137]
 
-###### Art. 31 Riduzione dei contributi[^135]
+###### Art. 31 Riduzione dei contributi[^138]
 
-<sup>1</sup> Chi intende chiedere la riduzione dei suoi contributi, deve presentare alla cassa di compensazione cui è affiliato una domanda scritta, corredata dei documenti giustificativi necessari e rendere verosimile che non si può esigere da lui il pagamento del contributo intiero.[^136]
+<sup>1</sup> Chi intende chiedere la riduzione dei suoi contributi, deve presentare alla cassa di compensazione cui è affiliato una domanda scritta, corredata dei documenti giustificativi necessari e rendere verosimile che non si può esigere da lui il pagamento del contributo intiero.[^139]
 
-<sup>2</sup> La cassa di compensazione accorda la riduzione dopo aver fatto le indagini necessarie. ...[^137].[^138]
+<sup>2</sup> La cassa di compensazione accorda la riduzione dopo aver fatto le indagini necessarie. ...[^140].[^141]
 
 ###### Art. 32 Condono dei contributi
 
@@ -494,25 +497,25 @@ La riscossione dei contributi può essere affidata a un istituto scolastico se e
 
 <sup>2</sup> La cassa di compensazione decide della domanda di condono in base al parere dell’autorità designata dal Cantone di domicilio. Il condono può essere accordato per il periodo di due anni al massimo.
 
-<sup>3</sup> Una copia della decisione di condono dev’essere notificata al Cantone di domicilio; questo può fare opposizione ai sensi dell’articolo 52 LPGA o impugnare la decisione in conformità agli articoli 56 e 62 LPGA.[^139]
+<sup>3</sup> Una copia della decisione di condono dev’essere notificata al Cantone di domicilio; questo può fare opposizione ai sensi dell’articolo 52 LPGA o impugnare la decisione in conformità agli articoli 56 e 62 LPGA.[^142]
 
-<sup>4</sup> ...[^140]
+<sup>4</sup> ...[^143]
 
 ## D. Contributi dei datori di lavoro
 
-###### Art. 33[^141] Eccezioni all’obbligo di pagare i contributi
+###### Art. 33[^144] Eccezioni all’obbligo di pagare i contributi
 
 Non sono tenuti a pagare i contributi in qualità di datori di lavoro:
 
-- a.[^142] le missioni diplomatiche, le missioni permanenti o altre rappresentanze presso organizzazioni intergovernative, le missioni speciali, nonché i posti consolari di cui all’articolo 2 della legge del 22 giugno 2007[^143] sullo Stato ospite;
-- b.[^144] i beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b, i, j, k, l e m della legge del 22 giugno 2007 sullo Stato ospite con i quali il Consiglio federale ha concluso un accordo di sede;
+- a.[^145] le missioni diplomatiche, le missioni permanenti o altre rappresentanze presso organizzazioni intergovernative, le missioni speciali, nonché i posti consolari di cui all’articolo 2 della legge del 22 giugno 2007[^146] sullo Stato ospite;
+- b.[^147] i beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b, i, j, k, l e m della legge del 22 giugno 2007 sullo Stato ospite con i quali il Consiglio federale ha concluso un accordo di sede;
 - c. le amministrazioni pubbliche e le imprese di trasporto degli Stati esteri.
 
-## E. Riscossione dei contributi[^145]
+## E. Riscossione dei contributi[^148]
 
-### I. In generale[^146]
+### I. In generale[^149]
 
-###### Art. 34[^147] Periodi di pagamento
+###### Art. 34[^150] Periodi di pagamento
 
 <sup>1</sup>
 
@@ -520,19 +523,19 @@ Devono pagare i contributi alla cassa di compensazione:
 
 - a. i datori di lavoro, ogni mese o, se la somma dei salari non supera i 200 000 franchi, ogni trimestre;
 - b. le persone esercitanti un’attività lucrativa indipendente, le persone che non esercitano un’attività lucrativa e i salariati il cui datore di lavoro non è tenuto a pagare i contributi, di regola ogni trimestre;
-- c.[^148] i datori di lavoro che applicano la procedura semplificata secondo gli articoli 2 e 3 della legge del 17 giugno 2005[^149] contro il lavoro nero (LLN), una volta all’anno.
+- c.[^151] i datori di lavoro che applicano la procedura semplificata secondo gli articoli 2 e 3 della legge del 17 giugno 2005[^152] contro il lavoro nero (LLN), una volta all’anno.
 
-<sup>2</sup> In casi motivati, per le persone tenute a pagare contributi secondo il capoverso 1 lettere a e b il cui contributo annuo versato all’assicurazione per la vecchiaia, i superstiti e l’invalidità e all’indennità per perdita di guadagno non supera i 3000 franchi, la cassa di compensazione può stabilire periodi di pagamento più lunghi ma non superiori a un anno.[^150]
+<sup>2</sup> In casi motivati, per le persone tenute a pagare contributi secondo il capoverso 1 lettere a e b il cui contributo annuo versato all’assicurazione per la vecchiaia, i superstiti e l’invalidità e all’indennità per perdita di guadagno non supera i 3000 franchi, la cassa di compensazione può stabilire periodi di pagamento più lunghi ma non superiori a un anno.[^153]
 
-<sup>3</sup> I contributi devono essere pagati entro dieci giorni dalla scadenza del periodo di pagamento. In caso di procedura semplificata secondo gli articoli 2 e 3 LLN, i contributi vanno pagati entro 30 giorni a contare dalla fatturazione.[^151]
+<sup>3</sup> I contributi devono essere pagati entro dieci giorni dalla scadenza del periodo di pagamento. In caso di procedura semplificata secondo gli articoli 2 e 3 LLN, i contributi vanno pagati entro 30 giorni a contare dalla fatturazione.[^154]
 
-###### Art. 34a[^152] Diffida di pagamento dei contributi e per il regolamento dei conti
+###### Art. 34a[^155] Diffida di pagamento dei contributi e per il regolamento dei conti
 
 <sup>1</sup> Le persone che non pagano i contributi ai quali sono tenute o non consegnano il conteggio relativo ai contributi paritari entro i termini prescritti, devono essere immediatamente diffidate per scritto dalla cassa di compensazione.
 
 <sup>2</sup> Con la diffida è addossata all’interessato una tassa da 20 a 200 franchi.
 
-###### Art. 34b[^153] Dilazione di pagamento
+###### Art. 34b[^156] Dilazione di pagamento
 
 <sup>1</sup> Se un debitore di contributi rende verosimile che si trova in difficoltà finanziarie, si impegna a versare regolarmente acconti ed esegue immediatamente il primo pagamento, la cassa di compensazione può concedergli una dilazione di pagamento, sempreché abbia fondate ragioni d’ammettere che gli acconti successivi e i contributi correnti potranno essere pagati puntualmente.
 
@@ -540,17 +543,17 @@ Devono pagare i contributi alla cassa di compensazione:
 
 <sup>3</sup> La dilazione concessa decade automaticamente se non sono osservate le condizioni di pagamento. La concessione della dilazione di pagamento vale come diffida ai sensi dell’articolo 34*a*, se quest’ultima non è stata ancora emessa.
 
-###### Art. 34c[^154] Contributi irrecuperabili
+###### Art. 34c[^157] Contributi irrecuperabili
 
 <sup>1</sup> Se l’esecuzione promossa contro un debitore di contributi è rimasta senza successo o se appare evidente che sarà infruttuosa e se non può essere operata una compensazione, la cassa dichiara irrecuperabili i contributi dovuti. Se più tardi il debitore diventa solvente, deve essere richiesto il pagamento dei contributi dichiarati irrecuperabili.
 
-<sup>2</sup> Se è dichiarata irrecuperabile solo una parte del credito, l’importo riscosso è imputato, dedotte le eventuali spese di esecuzione, anzitutto ai contributi dei salariati e successivamente, in misura proporzionale agli altri crediti collocati nella seconda classe secondo l’articolo 219 della legge federale dell’11 aprile 1889[^155] sull’esecuzione e sul fallimento (LEF).[^156]
+<sup>2</sup> Se è dichiarata irrecuperabile solo una parte del credito, l’importo riscosso è imputato, dedotte le eventuali spese di esecuzione, anzitutto ai contributi dei salariati e successivamente, in misura proporzionale agli altri crediti collocati nella seconda classe secondo l’articolo 219 della legge federale dell’11 aprile 1889[^158] sull’esecuzione e sul fallimento (LEF).[^159]
 
-### II. Contributi paritari[^157]
+### II. Contributi paritari[^160]
 
-###### Art. 34d[^158] Salario di poco conto
+###### Art. 34d[^161] Salario di poco conto
 
-<sup>1</sup> Se il salario determinante non supera 2300 franchi per anno civile e per datore di lavoro, il contributo è percepito soltanto a richiesta dell’assicurato.[^159]
+<sup>1</sup> Se il salario determinante non supera 2500 franchi per anno civile e per datore di lavoro, il contributo è percepito soltanto a richiesta dell’assicurato.[^162]
 
 <sup>2</sup>
 
@@ -560,13 +563,13 @@ I contributi devono essere versati in ogni caso:
   sul salario determinante delle persone impiegate nelle economie domestiche; sono eccettuati, salvo se gli assicurati esigono il versamento dei contributi, i salari:
   - 1. conseguiti fino al 31 dicembre dell’anno in cui esse compiono il 25° anno d’età, e
   - 2. non superiori a 750 franchi per datore di lavoro e per anno civile;
-- b. sul salario determinante delle persone impiegate da produttori di danza e di teatro, orchestre, produttori di supporti audio o audiovisivi ed emittenti radiofoniche o televisive nonché da scuole del settore artistico.[^160]
+- b. sul salario determinante delle persone impiegate da produttori di danza e di teatro, orchestre, produttori di supporti audio o audiovisivi ed emittenti radiofoniche o televisive nonché da scuole del settore artistico.[^163]
 
 <sup>3</sup> Se accetta che il salario sia versato senza deduzione dei contributi, il lavoratore non può chiedere che gli stessi siano percepiti successivamente.
 
-<sup>4</sup> Il capoverso 1 non è applicabile al soldo per i compiti fondamentali dei pompieri eccedente l’importo non soggetto a contribuzione secondo l’articolo 6 capoverso 2 lettera a.[^161]
+<sup>4</sup> Il capoverso 1 non è applicabile al soldo per i compiti fondamentali dei pompieri eccedente l’importo non soggetto a contribuzione secondo l’articolo 6 capoverso 2 lettera a.[^164]
 
-###### Art. 35[^162] Contributi d’acconto
+###### Art. 35[^165] Contributi d’acconto
 
 <sup>1</sup> Nell’anno corrente, i datori di lavoro devono versare periodicamente contributi d’acconto. Questi ultimi sono fissati dalla cassa di compensazione in base alla somma dei salari presumibile.
 
@@ -574,9 +577,9 @@ I contributi devono essere versati in ogni caso:
 
 <sup>3</sup> Se sussiste la garanzia di un pagamento puntuale, la cassa di compensazione può consentire ai datori di lavoro di versare, al posto dei contributi d’acconto, i contributi effettivamente dovuti per il periodo di pagamento.
 
-<sup>4</sup> In caso di procedura semplificata secondo gli articoli 2 e 3 LLN[^163], i datori di lavoro non versano alcun contributo d’acconto.[^164]
+<sup>4</sup> In caso di procedura semplificata secondo gli articoli 2 e 3 LLN[^166], i datori di lavoro non versano alcun contributo d’acconto.[^167]
 
-###### Art. 36[^165] Conteggio e compensazione
+###### Art. 36[^168] Conteggio e compensazione
 
 <sup>1</sup> I conteggi dei datori di lavoro contengono le indicazioni necessarie per la registrazione dei contributi e la loro iscrizione nel conto individuale.
 
@@ -586,23 +589,23 @@ I contributi devono essere versati in ogni caso:
 
 <sup>4</sup> La cassa di compensazione, basandosi sul conteggio, procede alla compensazione fra i contributi d’acconto pagati e i contributi effettivamente dovuti. I contributi scoperti vanno pagati entro 30 giorni a contare dalla fatturazione. I contributi eccedenti vengono restituiti o compensati dalla cassa di compensazione.
 
-###### Art. 37[^166] Riscossione dei contributi dei vignaioli a cottimo
+###### Art. 37[^169] Riscossione dei contributi dei vignaioli a cottimo
 
 <sup>1</sup> I vignaioli a cottimo devono pagare direttamente alla cassa di compensazione competente i contributi dei salariati e quelli del datore di lavoro.
 
 <sup>2</sup> I datori di lavoro sono tenuti a rimborsare ai vignaioli a cottimo il contributo a carico del datore di lavoro sul totale dei salari pagati loro.
 
-###### Art. 38[^167] Tassazione d’ufficio
+###### Art. 38[^170] Tassazione d’ufficio
 
-<sup>1</sup> Se entro il termine fissato non sono fornite le indicazioni necessarie per il regolamento dei conti oppure non sono pagati i contributi del datore di lavoro o quelli dei salariati, la cassa di compensazione deve fissare i contributi dovuti mediante tassazione d’ufficio.[^168]
+<sup>1</sup> Se entro il termine fissato non sono fornite le indicazioni necessarie per il regolamento dei conti oppure non sono pagati i contributi del datore di lavoro o quelli dei salariati, la cassa di compensazione deve fissare i contributi dovuti mediante tassazione d’ufficio.[^171]
 
-<sup>2</sup> La cassa di compensazione è autorizzata a emanare una decisione di tassazione in base a un esame sul posto della situazione. Può, nel caso di tassazione d’ufficio nel corso dell’anno, basarsi sulla somma dei salari presumibile e procedere al regolamento definitivo dei conti soltanto dopo la fine dell’anno.[^169]
+<sup>2</sup> La cassa di compensazione è autorizzata a emanare una decisione di tassazione in base a un esame sul posto della situazione. Può, nel caso di tassazione d’ufficio nel corso dell’anno, basarsi sulla somma dei salari presumibile e procedere al regolamento definitivo dei conti soltanto dopo la fine dell’anno.[^172]
 
 <sup>3</sup> Le spese causate dalla tassazione d’ufficio possono essere messe a carico dell’inadempiente.
 
-### III. Pagamento di contributi arretrati e restituzione di contributi[^170]
+### III. Pagamento di contributi arretrati e restituzione di contributi[^173]
 
-###### Art. 39[^171] Pagamento di contributi arretrati
+###### Art. 39[^174] Pagamento di contributi arretrati
 
 <sup>1</sup> Se ha conoscenza che una persona non ha pagato i contributi dovuti o ha pagato contributi inferiori a quelli dovuti, la cassa di compensazione deve esigere il pagamento dei contributi arretrati e, ove occorra, stabilirlo mediante decisione. È fatta salva la prescrizione prevista dall’articolo 16 capoverso 1 LAVS.
 
@@ -616,15 +619,15 @@ I contributi devono essere versati in ogni caso:
 
 <sup>3</sup> Se le condizioni indicate nel capoverso 1 sono adempite in modo evidente, la cassa di compensazione può accordare il condono anche di moto proprio.
 
-<sup>4</sup> Le decisioni di condono devono essere notificate al richiedente.[^172]
+<sup>4</sup> Le decisioni di condono devono essere notificate al richiedente.[^175]
 
-###### Art. 41[^173] Ricupero di contributi non dovuti
+###### Art. 41[^176] Ricupero di contributi non dovuti
 
 Chi ha pagato contributi non dovuti può esigerne la restituzione dalla cassa di compensazione. È riservata la prescrizione prevista dall’articolo 16 capoverso 3 LAVS
 
-### IV. Interessi[^174]
+### IV. Interessi[^177]
 
-###### Art. 41<sup>bis</sup>[^175] Interessi di mora
+###### Art. 41<sup>bis</sup>[^178] Interessi di mora
 
 <sup>1</sup>
 
@@ -632,18 +635,18 @@ Devono pagare gli interessi di mora:
 
 - a. di regola, le persone tenute a pagare i contributi, sui contributi che non pagano entro 30 giorni dal termine del periodo di pagamento, a partire da tale termine;
 - b. le persone tenute a pagare i contributi, sui contributi reclamati per gli anni civili passati, a partire dal 1° gennaio dopo il termine dell’anno civile per il quale i contributi sono dovuti;
-- c.[^176] i datori di lavoro, sui contributi da compensare e sui contributi da versare nell’ambito della procedura semplificata secondo gli articoli 2 e 3 LLN[^177] che non pagano entro 30 giorni dalla fatturazione da parte della cassa di compensazione, a partire da tale fatturazione;
-- d.[^178] i datori di lavoro, sui contributi da compensare e sui contributi da versare nell’ambito della procedura semplificata secondo gli articoli 2 e 3 LLN per i quali non presentano alla cassa di compensazione un regolare conteggio entro 30 giorni dal termine del periodo di contribuzione, a partire dal 1° gennaio dopo tale termine;
+- c.[^179] i datori di lavoro, sui contributi da compensare e sui contributi da versare nell’ambito della procedura semplificata secondo gli articoli 2 e 3 LLN[^180] che non pagano entro 30 giorni dalla fatturazione da parte della cassa di compensazione, a partire da tale fatturazione;
+- d.[^181] i datori di lavoro, sui contributi da compensare e sui contributi da versare nell’ambito della procedura semplificata secondo gli articoli 2 e 3 LLN per i quali non presentano alla cassa di compensazione un regolare conteggio entro 30 giorni dal termine del periodo di contribuzione, a partire dal 1° gennaio dopo tale termine;
 - e. le persone che esercitano un’attività lucrativa indipendente, le persone che non esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono obbligati a pagare i contributi, sui contributi personali da compensare che non pagano entro 30 giorni dalla fatturazione da parte della cassa di compensazione, a partire da tale fatturazione;
 - f. le persone che esercitano un’attività lucrativa indipendente, le persone che non esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono obbligati a pagare i contributi, sui contributi da compensare, qualora i contributi d’acconto siano almeno il 25 per cento inferiori ai contributi effettivamente dovuti e non vengano versati fino al 1° gennaio dopo il termine dell’anno civile seguente l’anno di contribuzione, a partire dal 1° gennaio dopo tale termine.
 
-<sup>1bis</sup> ...[^179]
+<sup>1bis</sup> ...[^182]
 
-<sup>1ter</sup> Per il periodo compreso tra il 21 marzo 2020 e il 30 giugno 2020 non sono dovuti interessi di mora.[^180]
+<sup>1ter</sup> Per il periodo compreso tra il 21 marzo 2020 e il 30 giugno 2020 non sono dovuti interessi di mora.[^183]
 
 <sup>2</sup> Gli interessi cessano di decorrere con il pagamento completo dei contributi, con la presentazione del regolare conteggio o, in mancanza di esso, con la fatturazione. In caso di reclamo di contributi arretrati, gli interessi cessano di decorrere con la fatturazione, sempreché i contributi siano pagati entro il termine fissato.
 
-###### Art. 41<sup>ter</sup>[^181] Interessi compensativi
+###### Art. 41<sup>ter</sup>[^184] Interessi compensativi
 
 <sup>1</sup> Vengono accordati interessi compensativi per contributi non dovuti che vengono restituiti o compensati dalle casse di compensazione.
 
@@ -653,7 +656,7 @@ Devono pagare gli interessi di mora:
 
 <sup>4</sup> Gli interessi decorrono fino alla restituzione completa.
 
-###### Art. 42[^182] Varie
+###### Art. 42[^185] Varie
 
 <sup>1</sup> I contributi sono considerati pagati con la ricezione del pagamento da parte della cassa di compensazione.
 
@@ -661,19 +664,19 @@ Devono pagare gli interessi di mora:
 
 <sup>3</sup> Gli interessi sono calcolati in giorni. I mesi interi sono calcolati come 30 giorni.
 
-## F. Garanzia degli eredi[^183]
+## F. Garanzia degli eredi[^186]
 
-###### Art. 43 ...[^184]
+###### Art. 43 ...[^187]
 
-Se la persona tenuta a pagare i contributi muore, gli eredi rispondono solidalmente del pagamento dei contributi dovuti da essa fino al giorno del decesso. Sono riservati gli articoli 566, 589 e 593 del Codice civile svizzero[^185].
+Se la persona tenuta a pagare i contributi muore, gli eredi rispondono solidalmente del pagamento dei contributi dovuti da essa fino al giorno del decesso. Sono riservati gli articoli 566, 589 e 593 del Codice civile svizzero[^188].
 
-# Capo terzo: Rendite e assegno per grandi invalidi[^186]
+# Capo terzo: Rendite e assegno per grandi invalidi[^189]
 
 ## A. Diritto alla rendita
 
-###### Art. 44 e 45[^187]
+###### Art. 44 e 45[^190]
 
-###### Art. 46[^188] Diritto alla rendita per vedove e per vedovi
+###### Art. 46[^191] Diritto alla rendita per vedove e per vedovi
 
 <sup>1</sup> La moglie incinta alla morte del marito è parificata alla vedova con figli ai sensi dell’articolo 23 capoverso 1 LAVS, sempreché il figlio nasca vivo. Se il figlio nasce entro 300 giorni dalla morte del marito, si presume che quest’ultimo sia il padre del figlio.
 
@@ -681,21 +684,21 @@ Se la persona tenuta a pagare i contributi muore, gli eredi rispondono solidalme
 
 <sup>3</sup> Il diritto ad una rendita per vedove o per vedovi, estinto col nuovo matrimonio della vedova o del vedovo, rinasce il primo giorno del mese successivo allo scioglimento del matrimonio, se quest’ultimo è dichiarato sciolto o nullo entro dieci anni dalla sua conclusione.
 
-###### Art. 47[^189] Rendite d’orfani per figli postumi
+###### Art. 47[^192] Rendite d’orfani per figli postumi
 
 Il figlio nato dopo la morte del padre ha diritto a una rendita per orfani a contare dal primo giorno del mese seguente a quello della nascita.
 
-###### Art. 48[^190]
+###### Art. 48[^193]
 
-###### Art. 49[^191] Rendite per affiliati
+###### Art. 49[^194] Rendite per affiliati
 
 <sup>1</sup> Gli affiliati hanno diritto alla rendita per orfani alla morte dei genitori affilianti in virtù dell’articolo 25 LAVS, se questi si sono assunti gratuitamente e durevolmente le spese di mantenimento e d’educazione.
 
-<sup>2</sup> Tale diritto non sorge se l’affiliato alla morte dei genitori affilianti è già al beneficio di una rendita ordinaria per orfani conformemente all’articolo 25 LAVS.[^192]
+<sup>2</sup> Tale diritto non sorge se l’affiliato alla morte dei genitori affilianti è già al beneficio di una rendita ordinaria per orfani conformemente all’articolo 25 LAVS.[^195]
 
 <sup>3</sup> Il diritto si estingue se l’affiliato ritorna presso uno dei suoi genitori o se uno di essi provvede al suo mantenimento.
 
-###### Art. 49<sup>bis</sup>[^193] Formazione
+###### Art. 49<sup>bis</sup>[^196] Formazione
 
 <sup>1</sup> Un figlio è ritenuto in formazione se segue un ciclo di formazione regolare e riconosciuto giuridicamente o perlomeno di fatto e, sistematicamente e per la maggior parte del suo tempo, si prepara a un diploma professionale o acquisisce una formazione generale che funge da base per diverse professioni.
 
@@ -703,7 +706,7 @@ Il figlio nato dopo la morte del padre ha diritto a una rendita per orfani a con
 
 <sup>3</sup> Un figlio non è considerato in formazione se consegue un reddito da attività lucrativa mensile medio superiore all’importo massimo della rendita di vecchiaia completa dell’AVS.
 
-###### Art. 49<sup>ter</sup>[^194] Fine o interruzione della formazione
+###### Art. 49<sup>ter</sup>[^197] Fine o interruzione della formazione
 
 <sup>1</sup> La formazione si conclude con un diploma professionale o scolastico.
 
@@ -719,37 +722,37 @@ Non sono considerati interruzioni ai sensi del capoverso 2 i seguenti periodi, a
 
 ## B. Rendite ordinarie
 
-###### Art. 50[^195] Concetto dell’anno intero di contribuzione
+###### Art. 50[^198] Concetto dell’anno intero di contribuzione
 
 Si ha un anno intero di contribuzione quando una persona è stata assicurata secondo gli articoli 1*a* o 2 LAVS durante più di undici mesi in totale e se, durante detto periodo, essa ha versato il contributo minimo o se presenta periodi di contribuzione secondo l’articolo 29<sup>ter</sup> capoverso 2 lettere b e c LAVS.
 
-###### Art. 50a[^196] Determinazione della durata di contribuzione degli anni 1948–1968
+###### Art. 50a[^199] Determinazione della durata di contribuzione degli anni 1948–1968
 
 <sup>1</sup> La cassa di compensazione può ricorrere ad una procedura semplificata per determinare la durata di contribuzione delle persone che hanno esercitato un’attività lucrativa in Svizzera tra il 1948 e il 1968 pur essendo domiciliate all’estero secondo il dritto civile e i cui periodi di contribuzione corrispondenti a questi anni d’attività non possono essere ricostituiti esattamente.
 
 <sup>2</sup> L’UFAS elabora tavole vincolanti per determinare la durata di contribuzione degli anni 1948–1968.
 
-###### Art. 50b[^197] Ripartizione dei redditi<br>a. Disposizioni generali
+###### Art. 50b[^200] Ripartizione dei redditi<br>a. Disposizioni generali
 
-<sup>1</sup> I redditi dei coniugi sono divisi a metà per ogni anno civile durante il quale entrambi i coniugi erano assicurati presso l’AVS.[^198]
+<sup>1</sup> I redditi dei coniugi sono divisi a metà per ogni anno civile durante il quale entrambi i coniugi erano assicurati presso l’AVS.[^201]
 
 <sup>2</sup> Anche se nel corso di un anno civile i due coniugi non erano assicurati durante gli stessi mesi, sono ripartiti i redditi dell’anno civile intero. I periodi di contributo non sono tuttavia trasferiti.
 
 <sup>3</sup> I redditi realizzati durante l’anno del matrimonio nonché durante l’anno dello scioglimento del matrimonio non sono sottoposti alla ripartizione.
 
-###### Art. 50c[^199] b. Domanda di ripartizione dei redditi in caso di divorzio o di annullamento del matrimonio
+###### Art. 50c[^202] b. Domanda di ripartizione dei redditi in caso di divorzio o di annullamento del matrimonio
 
 <sup>1</sup> In caso di scioglimento di un matrimonio mediante divorzio o annullamento, i coniugi possono chiedere congiuntamente o separatamente la ripartizione dei redditi. È fatto salvo l’articolo 50*g*.
 
 <sup>2</sup> La domanda di ripartizione dei redditi può essere presentata presso ogni cassa di compensazione che tiene un conto individuale per uno dei coniugi.
 
-###### Art. 50d[^200] c. Compiti delle casse di compensazione committenti
+###### Art. 50d[^203] c. Compiti delle casse di compensazione committenti
 
 <sup>1</sup> La cassa di compensazione che riceve la domanda relativa alla ripartizione dei redditi (cassa committente) incarica tutte le casse di compensazione che tengono i conti individuali dei coniugi (casse coinvolte) di ripartire i redditi realizzati durante il matrimonio. Essa comunica alle casse coinvolte quali sono gli anni sottoposti alla ripartizione.
 
-<sup>2</sup> Alla fine della procedura di ripartizione dei redditi, la cassa committente consegna a ogni coniuge un compendio dei suoi conti individuali.[^201]
+<sup>2</sup> Alla fine della procedura di ripartizione dei redditi, la cassa committente consegna a ogni coniuge un compendio dei suoi conti individuali.[^204]
 
-###### Art. 50e[^202] d. Compiti delle casse di compensazione interessate
+###### Art. 50e[^205] d. Compiti delle casse di compensazione interessate
 
 Se le condizioni per una ripartizione dei redditi sono soddisfatte, le casse di compensazione interessate devono svolgere i compiti seguenti:
 
@@ -758,65 +761,65 @@ Se le condizioni per una ripartizione dei redditi sono soddisfatte, le casse di 
 - c. iscrivere la metà del reddito dell’assicurato nel conto individuale del suo coniuge;
 - d. trasmettere alla cassa committente un compendio dei conti individuali di ogni coniuge, contenente informazioni relative alla ripartizione dei redditi.
 
-###### Art. 50f[^203] e. Procedura in caso di deposito della domanda di ripartizione dei redditi da parte di uno dei coniugi
+###### Art. 50f[^206] e. Procedura in caso di deposito della domanda di ripartizione dei redditi da parte di uno dei coniugi
 
 <sup>1</sup> Quando la domanda di ripartizione dei redditi è depositata da uno solo dei coniugi, la cassa di compensazione committente informa l’altro coniuge del deposito della domanda. Essa invita quest’ultimo a partecipare alla procedura e richiama la sua attenzione sulle conseguenze del suo rifiuto.
 
-<sup>2</sup> Se l’altro coniuge rinuncia a partecipare alla procedura o se la comunicazione non gli può essere trasmessa, in particolare perché il suo indirizzo è sconosciuto, soltanto il coniuge che ha depositato la domanda di ripartizione dei redditi riceve un compendio dei suoi conti individuali.[^204]
+<sup>2</sup> Se l’altro coniuge rinuncia a partecipare alla procedura o se la comunicazione non gli può essere trasmessa, in particolare perché il suo indirizzo è sconosciuto, soltanto il coniuge che ha depositato la domanda di ripartizione dei redditi riceve un compendio dei suoi conti individuali.[^207]
 
-###### Art. 50g[^205] f. Procedura in caso di riscossione di una rendita
+###### Art. 50g[^208] f. Procedura in caso di riscossione di una rendita
 
 Se uno dei coniugi è già al beneficio di una rendita, la procedura di ripartizione dei redditi deve essere effettuata d’ufficio dalla cassa di compensazione che versa la rendita.
 
-###### Art. 50h[^206] g. Effetto della ripartizione dei redditi
+###### Art. 50h[^209] g. Effetto della ripartizione dei redditi
 
 Il reddito proveniente da un’attività lucrativa iscritto nel conto individuale in ragione della ripartizione dei redditi è considerato come reddito proprio all’atto del calcolo delle rendite che sorgono successivamente.
 
-###### Art. 51[^207] Calcolo del reddito annuo medio
+###### Art. 51[^210] Calcolo del reddito annuo medio
 
-<sup>1</sup> ...[^208]
+<sup>1</sup> ...[^211]
 
-<sup>2</sup> Nel calcolo del reddito annuo medio si deve parimenti tener conto degli anni di contribuzione aggiunti conformemente all’articolo 52*d*, come pure dei periodi contributivi e dei relativi redditi conteggiati in virtù dell’articolo 52*b*.[^209]
+<sup>2</sup> Nel calcolo del reddito annuo medio si deve parimenti tener conto degli anni di contribuzione aggiunti conformemente all’articolo 52*d*, come pure dei periodi contributivi e dei relativi redditi conteggiati in virtù dell’articolo 52*b*.[^212]
 
-<sup>3</sup> Non è tenuto conto, nel calcolo del reddito annuo medio, di una rendita di vecchiaia o per i superstiti che non succede immediatamente a una rendita d’invalidità, degli anni civili durante i quali è stata assegnata una rendita d’invalidità, né del pertinente reddito dell’attività lucrativa, qualora ciò risultasse più favorevole all’avente diritto.[^210]
+<sup>3</sup> Non è tenuto conto, nel calcolo del reddito annuo medio, di una rendita di vecchiaia o per i superstiti che non succede immediatamente a una rendita d’invalidità, degli anni civili durante i quali è stata assegnata una rendita d’invalidità, né del pertinente reddito dell’attività lucrativa, qualora ciò risultasse più favorevole all’avente diritto.[^213]
 
-<sup>4</sup> All’atto del calcolo della rendita di vecchiaia di una persona il cui coniuge riscuote o ha riscosso una rendita d’invalidità viene preso in considerazione, per gli anni durante i quali la rendita è stata versata, soltanto il reddito annuo medio determinante per la rendita d’invalidità in quanto reddito del coniuge proveniente da un’attività lucrativa secondo l’articolo 29<sup>quinquies</sup> LAVS.[^211]
+<sup>4</sup> All’atto del calcolo della rendita di vecchiaia di una persona il cui coniuge riscuote o ha riscosso una rendita d’invalidità viene preso in considerazione, per gli anni durante i quali la rendita è stata versata, soltanto il reddito annuo medio determinante per la rendita d’invalidità in quanto reddito del coniuge proveniente da un’attività lucrativa secondo l’articolo 29<sup>quinquies</sup> LAVS.[^214]
 
-<sup>5</sup> Se il coniuge ha diritto a una rendita d’invalidità per un grado d’invalidità del 50 per cento o inferiore, la metà del reddito annuo medio determinante è aggiunta al reddito del coniuge invalido.[^212]
+<sup>5</sup> Se il coniuge ha diritto a una rendita d’invalidità per un grado d’invalidità del 50 per cento o inferiore, la metà del reddito annuo medio determinante è aggiunta al reddito del coniuge invalido.[^215]
 
-<sup>6</sup> I capoversi 4 e 5 sono applicabili per analogia per la ripartizione dei redditi in caso di scioglimento del matrimonio.[^213]
+<sup>6</sup> I capoversi 4 e 5 sono applicabili per analogia per la ripartizione dei redditi in caso di scioglimento del matrimonio.[^216]
 
-###### Art. 51<sup>bis</sup>[^214] Fattori di rivalutazione
+###### Art. 51<sup>bis</sup>[^217] Fattori di rivalutazione
 
-<sup>1</sup> L’UFAS stabilisce ogni anno i fattori di rivalutazione dell’ammontare dei redditi dell’attività lucrativa secondo l’articolo 30 capoverso 1 LAVS.[^215]
+<sup>1</sup> L’UFAS stabilisce ogni anno i fattori di rivalutazione dell’ammontare dei redditi dell’attività lucrativa secondo l’articolo 30 capoverso 1 LAVS.[^218]
 
-<sup>2</sup> Per determinare i fattori di rivalutazione si divide l’indice delle rendite, secondo l’articolo 33<sup>ter</sup> capoverso 2 LAVS, per la media, ponderata con il fattore 1,1, degli indici dei salari di tutti gli anni civili registrati dalla prima iscrizione nel conto individuale dell’assicurato fino all’anno precedente l’evento assicurativo.[^216]
+<sup>2</sup> Per determinare i fattori di rivalutazione si divide l’indice delle rendite, secondo l’articolo 33<sup>ter</sup> capoverso 2 LAVS, per la media, ponderata con il fattore 1,1, degli indici dei salari di tutti gli anni civili registrati dalla prima iscrizione nel conto individuale dell’assicurato fino all’anno precedente l’evento assicurativo.[^219]
 
-<sup>3</sup> L’articolo 30 capoverso 1 LAVS non è applicabile all’ammontare dei redditi dell’attività lucrativa conseguiti dopo il raggiungimento dell’età di riferimento.[^217]
+<sup>3</sup> L’articolo 30 capoverso 1 LAVS non è applicabile all’ammontare dei redditi dell’attività lucrativa conseguiti dopo il raggiungimento dell’età di riferimento.[^220]
 
-###### Art. 51<sup>ter</sup>[^218] Adeguamento delle rendite all’evoluzione dei salari e dei prezzi
+###### Art. 51<sup>ter</sup>[^221] Adeguamento delle rendite all’evoluzione dei salari e dei prezzi
 
 <sup>1</sup>
 
-L’UFAS informa la Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità (Commissione) dell’evoluzione dell’indice dei salari e dell’indice svizzero dei prezzi al consumo determinati dall’Ufficio federale di statistica. La Commissione sottopone al Consiglio federale proposte circa la fissazione dell’indice delle rendite al 1° gennaio seguente se:[^219]
+L’UFAS informa la Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità (Commissione) dell’evoluzione dell’indice dei salari e dell’indice svizzero dei prezzi al consumo determinati dall’Ufficio federale di statistica. La Commissione sottopone al Consiglio federale proposte circa la fissazione dell’indice delle rendite al 1° gennaio seguente se:[^222]
 
 - a. l’indice svizzero dei prezzi al consumo del mese di giugno è aumentato di più del 4 per cento negli ultimi dodici mesi; o
-- b. le rendite non sono state aumentate il 1° gennaio precedente.[^220]
+- b. le rendite non sono state aumentate il 1° gennaio precedente.[^223]
 
 <sup>1bis</sup>
 
 La base (valore 100 punti) dell’indice delle rendite secondo l’articolo 33<sup>ter</sup> capoverso 2 LAVS è costituita:
 
 - a. dal livello di 104,1 punti (settembre 1977 = 100) dell’indice svizzero dei prezzi al consumo;
-- b.[^221] dal livello di 1004 punti (giugno 1939 = 100) dell’indice dei salari nominali.[^222]
+- b.[^224] dal livello di 1004 punti (giugno 1939 = 100) dell’indice dei salari nominali.[^225]
 
 <sup>2</sup> L’UFAS esamina periodicamente la situazione finanziaria dell’assicurazione per la vecchiaia e per i superstiti. Sottopone per esame i risultati delle indagini alla Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità. Questa Commissione propone, se necessario, modificazioni del rapporto tra i due indici menzionati all’articolo 33<sup>ter</sup> capoverso 2 LAVS, tenendo conto dell’articolo 212 OAVS.
 
-###### Art. 51<sup>quater</sup>[^223] Comunicazione dell’importo della rendita adeguata
+###### Art. 51<sup>quater</sup>[^226] Comunicazione dell’importo della rendita adeguata
 
 L’importo della rendita adeguata all’indice delle rendite secondo l’articolo 33<sup>ter</sup> capoverso 1 LAVS è notificato all’avente diritto sotto forma di decisione soltanto su domanda scritta.
 
-###### Art. 52[^224] Scala delle rendite parziali
+###### Art. 52[^227] Scala delle rendite parziali
 
 <sup>1</sup> Le rendite parziali corrispondono alle seguenti percentuali della rendita completa:
 
@@ -868,29 +871,29 @@ L’importo della rendita adeguata all’indice delle rendite secondo l’artico
 | 95,46 | 97,73 | 97,73 | 43 |
 | 97,73 | 100,00 | 100,00 | 44 |
 
-<sup>1bis</sup> L’UFAS emana prescrizioni relative alla graduazione delle rendite parziali in caso di anticipazione della rendita. È determinante il rapporto tra il numero degli anni interi di contribuzione dell’assicurato al momento dell’anticipazione della rendita e quello degli assicurati della sua classe d’età al raggiungimento dell’età di riferimento.[^225]
+<sup>1bis</sup> L’UFAS emana prescrizioni relative alla graduazione delle rendite parziali in caso di anticipazione della rendita. È determinante il rapporto tra il numero degli anni interi di contribuzione dell’assicurato al momento dell’anticipazione della rendita e quello degli assicurati della sua classe d’età al raggiungimento dell’età di riferimento.[^228]
 
 <sup>2</sup> Viene assegnata una rendita completa qualora il rapporto tra il numero degli anni interi di contribuzione dell’assicurato e quello degli assicurati della sua classe d’età comporti almeno il 97,73 per cento.
 
-<sup>3</sup> e <sup>4</sup> ...[^226].
+<sup>3 e <sup>4</sup></sup> ...[^229].
 
-###### Art. 52a[^227] Durata di contribuzione inferiore a un anno all’insorgere dell’evento assicurato[^228]
+###### Art. 52a[^230] Durata di contribuzione inferiore a un anno all’insorgere dell’evento assicurato[^231]
 
 Se una persona non ha una durata di contribuzione di un anno intero, tra il 1°gennaio che segue il compimento dei 20 anni e il 31 dicembre precedente l’insorgere dell’evento assicurato, la somma di tutti i redditi provenienti da un’attività lucrativa sui quali sono stati versati contributi dall’età di 17 anni compiuti fino al sorgere del diritto alla rendita, nonché la somma degli accrediti per compiti educativi e per compiti assistenziali sono divisi per la somma degli anni e dei mesi durante i quali la persona ha versato contributi.
 
-###### Art. 52b[^229] Computo dei periodi di contribuzione precedenti il compimento dei 20 anni
+###### Art. 52b[^232] Computo dei periodi di contribuzione precedenti il compimento dei 20 anni
 
 <sup>1</sup> Quando la durata di contribuzione è incompleta ai sensi dell’articolo 29<sup>ter</sup> o dell’articolo 40 capoverso 4 LAVS, i periodi di contribuzione precedenti il 1° gennaio che segue il compimento dei 20 anni sono computati ai fini di colmare successive lacune contributive.
 
 <sup>2</sup> Al momento dell’anticipazione della rendita, i periodi di contribuzione di cui al capoverso 1 possono essere computati soltanto per colmare le lacune contributive sorte prima dell’anticipazione della rendita.
 
-###### Art. 52c[^230] Periodi di contribuzione nell’anno in cui sorge il diritto alla rendita
+###### Art. 52c[^233] Periodi di contribuzione nell’anno in cui sorge il diritto alla rendita
 
 I periodi di contribuzione tra il 31 dicembre precedente l’insorgere dell’evento assicurato e il sorgere del diritto alla rendita possono essere computati per colmare lacune di contribuzione. I redditi provenienti da un’attività lucrativa realizzati durante questo periodo non sono tuttavia presi in considerazione per il calcolo della rendita.
 
-###### Art. 52d[^231] Conteggio degli anni di contribuzione mancanti
+###### Art. 52d[^234] Conteggio degli anni di contribuzione mancanti
 
-Per compensare gli anni di contribuzione mancanti anteriori al 1° gennaio 1979 si aggiungono, se l’interessato era assicurato in applicazione degli articoli 1*a* o 2 LAVS o avrebbe avuto la possibilità di esserlo, gli anni di contribuzione giusta la tabella seguente:[^232]
+Per compensare gli anni di contribuzione mancanti anteriori al 1° gennaio 1979 si aggiungono, se l’interessato era assicurato in applicazione degli articoli 1*a* o 2 LAVS o avrebbe avuto la possibilità di esserlo, gli anni di contribuzione giusta la tabella seguente:[^235]
 
 | Anni interi di contribuzione dell’assicurato | Anni interi di contribuzione computati completivamente fino a |  |
 |---|---|---|
@@ -899,29 +902,29 @@ Per compensare gli anni di contribuzione mancanti anteriori al 1° gennaio 1979 
 | 27 | 33 | 2 |
 | da 34 |  | 3 |
 
-###### Art. 52d<sup>bis</sup>[^233] Nuovo calcolo della rendita
+###### Art. 52d<sup>bis</sup>[^236] Nuovo calcolo della rendita
 
 Il nuovo calcolo della rendita secondo l’articolo 29<sup>bis</sup> capoversi 3 e 4 LAVS è effettuato una sola volta e su richiesta. Si può tenere conto soltanto dei contributi versati tra il raggiungimento dell’età di riferimento e il mese della richiesta, ma al massimo dei contributi versati fino a cinque anni dopo il raggiungimento dell’età di riferimento.
 
-###### Art. 52d<sup>ter</sup>[^234] Inizio del diritto alla rendita risultante dal nuovo calcolo
+###### Art. 52d<sup>ter</sup>[^237] Inizio del diritto alla rendita risultante dal nuovo calcolo
 
 Il diritto alla rendita ricalcolata secondo l’articolo 29<sup>bis</sup> capoversi 3 e 4 LAVS nasce il primo giorno del mese seguente la presentazione della richiesta.
 
-###### Art. 52d<sup>quater</sup>[^235] Redditi da attività lucrativa considerati per colmare eventuali lacune contributive
+###### Art. 52d<sup>quater</sup>[^238] Redditi da attività lucrativa considerati per colmare eventuali lacune contributive
 
 Per la determinazione dell’importo corrispondente al 40 per cento di cui all’articolo 29<sup>bis</sup>capoverso 4 lettera a LAVS sono considerati tutti i redditi da attività lucrativa, indipendentemente dal loro assoggettamento a contribuzione.
 
-###### Art. 52e[^236] Diritto all’attribuzione di accrediti per compiti educativi
+###### Art. 52e[^239] Diritto all’attribuzione di accrediti per compiti educativi
 
 Gli accrediti per compiti educativi sono attribuiti anche per gli anni durante i quali i genitori avevano la custodia dei figli senza avere l’autorità parentale.
 
-###### Art. 52f[^237] Computo di accrediti per compiti educativi
+###### Art. 52f[^240] Computo di accrediti per compiti educativi
 
 <sup>1</sup> Gli accrediti per compiti educativi sono sempre attribuiti per l’intero anno civile. Nessun accredito è attribuito per l’anno in cui sorge il diritto. Sono invece attribuiti accrediti per l’anno in cui il diritto si estingue. È fatto salvo il capoverso 5.
 
 <sup>2</sup> L’accredito per compiti educativi corrispondente all’anno dello scioglimento del matrimonio o all’anno del decesso di uno dei genitori è concesso al genitore al quale è stata attribuita l’autorità parentale o al genitore superstite.
 
-<sup>2bis</sup> ...[^238]
+<sup>2bis</sup> ...[^241]
 
 <sup>3</sup> Se il figlio muore durante l’anno civile della sua nascita, vengono computati accrediti per compiti educativi durante un anno. Questi accrediti sono ripartiti tra i coniugi, anche quando cadono nell’anno civile del matrimonio. È fatto salvo il capoverso 5.
 
@@ -929,7 +932,7 @@ Gli accrediti per compiti educativi sono attribuiti anche per gli anni durante i
 
 <sup>5</sup> Se una persona è assicurata soltanto durante determinati mesi, si addizionano questi mesi oltre l’anno civile. Un accredito per compiti educativi è concesso per dodici mesi.
 
-###### Art. 52f<sup>bis</sup>[^239] Assegnazione di accrediti per compiti educativi in caso di autorità parentale congiunta di genitori divorziati o non uniti in matrimonio
+###### Art. 52f<sup>bis</sup>[^242] Assegnazione di accrediti per compiti educativi in caso di autorità parentale congiunta di genitori divorziati o non uniti in matrimonio
 
 <sup>1</sup> Il giudice o l’autorità di protezione dei minori che decide in merito all’autorità parentale congiunta di genitori divorziati o non uniti in matrimonio, all’attribuzione della custodia oppure alla partecipazione alla cura del figlio stabilisce nel contempo l’assegnazione degli accrediti per compiti educativi.
 
@@ -945,43 +948,59 @@ Gli accrediti per compiti educativi sono attribuiti anche per gli anni durante i
 
 <sup>7</sup> Le modifiche nell’assegnazione dell’accredito per compiti educativi hanno effetto dal 1° gennaio dell’anno successivo.
 
-###### Art. 52g[^240] Accrediti per compiti assistenziali<br>a. Condizione della facile raggiungibilità
+###### Art. 52g[^243] Accrediti per compiti assistenziali<br>a. Condizione della facile raggiungibilità
 
 La condizione della facile raggiungibilità è adempiuta in particolare se chi prodiga assistenza abita a non più di 30 chilometri di distanza dalla persona assistita o può raggiungerla entro un’ora.
 
-###### Art. 52h[^241]
+###### Art. 52h[^244]
 
-###### Art. 52i[^242] c. Condizioni soddisfatte contemporaneamente da parecchie persone
+###### Art. 52i[^245] c. Condizioni soddisfatte contemporaneamente da parecchie persone
 
 Quando parecchie persone soddisfano contemporaneamente le condizioni per il computo di accrediti per compiti assistenziali, l’accredito è suddiviso in parti uguali fra tutte le persone che ne hanno diritto.
 
-###### Art. 52k[^243] d. Computo di accrediti per compiti assistenziali
+###### Art. 52k[^246] d. Computo di accrediti per compiti assistenziali
 
 Per la determinazione dell’importo degli accrediti per compiti assistenziali, l’articolo 52*f*è applicabile per analogia.
 
-###### Art. 52l[^244] e. Domanda
+###### Art. 52l[^247] e. Domanda
 
 <sup>1</sup> Il diritto al computo di accrediti per compiti assistenziali deve essere notificato alla cassa di compensazione cantonale del domicilio della persona assistita. La domanda deve essere firmata sia dalla persona che prodiga le cure sia da quella che le riceve o dal suo rappresentante legale.
 
 <sup>2</sup> Se parecchie persone fanno valere il diritto all’accredito per compiti assistenziali, devono indirizzare la loro domanda congiuntamente.
 
-###### Art. 53[^245] Prescrizioni per il calcolo delle rendite e tavole delle rendite[^246]
+###### Art. 53[^248] Prescrizioni per il calcolo delle rendite e tavole delle rendite[^249]
 
-<sup>1</sup> L’UFAS emana prescrizioni per il calcolo delle rendite e stabilisce tavole delle rendite d’uso obbligatorio. La digradazione delle rendite mensili, relativa alla rendita semplice e completa di vecchiaia ammonta al massimo al 2,6 per cento dell’importo minimo della stessa.[^247]
+<sup>1</sup> L’UFAS emana prescrizioni per il calcolo delle rendite e stabilisce tavole delle rendite d’uso obbligatorio. La digradazione delle rendite mensili, relativa alla rendita semplice e completa di vecchiaia ammonta al massimo al 2,6 per cento dell’importo minimo della stessa.[^250]
 
 <sup>2</sup> Le rendite mensili vengono arrotondate al franco superiore qualora l’importo considerato comprenda una frazione uguale o superiore a 50 centesimi e al franco inferiore se detta frazione non raggiunge i 50 centesimi.
 
-###### Art. 53<sup>bis</sup>[^248] Somma delle rendite spettanti ai coniugi con durata di contribuzione incompleta
+###### Art. 53<sup>bis</sup>[^251] Somma delle rendite spettanti ai coniugi con durata di contribuzione incompleta
 
 Se uno dei due coniugi non presenta una durata di contribuzione completa, l’importo massimo delle due rendite corrisponde a una percentuale dell’importo massimo in caso di rendite complete (art. 35 cpv. 1 LAVS). Questo importo è determinato addizionando la percentuale corrispondente alla scala di rendite più bassa e il doppio della percentuale corrispondente alla scala di rendite più elevata (art. 52). Questo totale deve essere diviso per tre.
 
-###### Art. 53<sup>ter</sup>[^249] Somma delle rendite dei coniugi in caso di riscossione di una percentuale di rendita
+###### Art. 53<sup>ter</sup>[^252] Somma delle rendite dei coniugi in caso di riscossione di una percentuale di rendita
 
 <sup>1</sup> In caso di riscossione anticipata di una percentuale della rendita di vecchiaia, l’importo massimo delle due rendite determinato conformemente all’articolo 53<sup>bis</sup> è ulteriormente moltiplicato per la percentuale di rendita più elevata. Questo vale per analogia anche quando uno dei coniugi riscuote anticipatamente una parte della rendita di vecchiaia e l’altro riscuote una rendita d’invalidità.
 
 <sup>2</sup> In caso di rinvio di una parte della rendita di vecchiaia, si considera sempre la rendita intera.
 
-###### Art. 54[^250] Calcolo delle rendite per superstiti
+###### Art. 53<sup>quater</sup>[^253] Supplemento di rendita per le donne della generazione di transizione
+
+<sup>1</sup> Per la fissazione dell’ammontare del supplemento di rendita secondo l’articolo 34<sup>bis</sup> LAVS per le donne della generazione di transizione fa stato il reddito annuo medio determinante per il calcolo della rendita al raggiungimento dell’età di riferimento. Una successiva variazione del reddito annuo medio determinante non incide sul supplemento di rendita.
+
+<sup>2</sup> Il supplemento di rendita non viene adeguato all’evoluzione dei prezzi e dei salari.
+
+<sup>3</sup> In caso di durata di contribuzione incompleta il supplemento di rendita è ridotto in base al rapporto tra il numero degli anni interi di contribuzione dell’assicurata e quello delle assicurate della sua classe d’età.
+
+<sup>4</sup> L’UFAS stabilisce tavole dei supplementi di rendita d’uso obbligatorio. Il supplemento di rendita è arrotondato al franco superiore.
+
+<sup>5</sup> In caso di rinvio della totalità della rendita, il supplemento di rendita è versato al momento della revoca del rinvio. Se viene rinviata soltanto una parte della rendita, l’intero importo del supplemento di rendita è versato con la parte della rendita riscossa. Il rinvio della rendita non comporta un aumento del supplemento di rendita.
+
+<sup>6</sup> Se la rendita è versata sotto forma d’indennità unica in virtù di una convenzione di sicurezza sociale, il supplemento di rendita è versato sotto forma di un’indennità unica il cui importo è definito nelle tabelle allestite dall’UFAS.
+
+<sup>7</sup> Il supplemento di rendita è pagato secondo le stesse modalità della rendita di vecchiaia.
+
+###### Art. 54[^254] Calcolo delle rendite per superstiti
 
 Quando la persona deceduta ha compiuto l’età indicata qui sotto, l’aumento del reddito medio proveniente da un’attività lucrativa, secondo l’articolo 33 capoverso 3 LAVS, ammonta a:
 
@@ -1000,40 +1019,31 @@ Quando la persona deceduta ha compiuto l’età indicata qui sotto, l’aumento 
 | 39–45 | 5 |
 | più di 45 | 0 |
 
-###### Art. 54<sup>bis</sup>[^251] Riduzione delle rendite per figli e delle rendite per orfani
+###### Art. 54<sup>bis</sup>[^255] Riduzione delle rendite per figli e delle rendite per orfani
 
-<sup>1</sup> ...[^252]
+<sup>1</sup> ...[^256]
 
-<sup>2</sup> Le rendite per i figli o le rendite per orfani non sono ridotte quando, addizionate alla rendita del padre o della madre, non superano la somma tra il 150 per cento dell’importo minimo della rendita di vecchiaia e gli importi minimi di tre rendite per i figli o per orfani. Questo importo è aumentato, a partire dal quarto figlio, e per ciascuno dei seguenti, dell’importo mensile massimo della rendita di vecchiaia (art. 34 cpv. 3 LAVS).[^253]
+<sup>2</sup> Le rendite per i figli o le rendite per orfani non sono ridotte quando, addizionate alla rendita del padre o della madre, non superano la somma tra il 150 per cento dell’importo minimo della rendita di vecchiaia e gli importi minimi di tre rendite per i figli o per orfani. Questo importo è aumentato, a partire dal quarto figlio, e per ciascuno dei seguenti, dell’importo mensile massimo della rendita di vecchiaia (art. 34 cpv. 3 LAVS).[^257]
 
 <sup>3</sup> La riduzione è ripartita tra ciascuna delle rendite per figli o delle rendite per orfani.
 
 <sup>4</sup> Nei casi di rendita parziale, l’importo ridotto corrisponde alla percentuale, fissata secondo l’articolo 52, della rendita completa, ridotta conformemente ai capoversi 1 e 2.
 
-## C. Rendite straordinarie[^254] [^255]
+## C. Rendite straordinarie[^258]
 
-###### Art. 55[^256] Riduzione delle rendite straordinarie per figli e per orfani
+###### Art. 55[^259] Riduzione delle rendite straordinarie per figli e per orfani
 
 La riduzione delle rendite straordinarie per figli e per orfani (art. 43 cpv. 3 LAVS) si effettua conformemente all’articolo 54<sup>bis</sup> capoversi 2 e 3. Gli importi mensili delle rendite ridotte sono arrotondati al franco superiore o inferiore conformemente all’articolo 53 capoverso 2.
 
-## D. Riscossione flessibile della rendita[^257]
+## D. Riscossione flessibile della rendita[^260]
 
-### I. Rinvio della rendita[^258]
+### I. Rinvio della rendita[^261]
 
-###### Art. 55<sup>bis</sup>[^259] Esclusione del rinvio delle rendite[^260]
+###### Art. 55<sup>bis</sup> [^262]
 
-Sono escluse dal rinvio previsto all’articolo 39 LAVS[^261]:
+###### Art. 55<sup>ter</sup>[^263] Aumento in caso di rinvio della rendita
 
-- a.[^262] ...
-- b.[^263] le rendite intere di vecchiaia che succedono a rendite intere d’invalidità;
-- b<sup>bis</sup>.[^264] le percentuali di rendite di vecchiaia corrispondenti alle quote percentuali di rendite d’invalidità cui succedono;
-- c. le rendite di vecchiaia cui è aggiunto un assegno per grande invalido;
-- [tab] d. a f. ...[^265]
-- g. le rendite di vecchiaia degli assicurati facoltativamente i quali, fino all’età prevista all’articolo 21 capoversi 1 e 2 LAVS, abbiano beneficiato di un assegno assistenziale secondo l’articolo 92 LAVS, o l’articolo 76 LAI[^266].
-
-###### Art. 55<sup>ter</sup>[^267] Aumento in caso di rinvio della rendita
-
-<sup>1</sup> In caso di rinvio della rendita di vecchiaia sono applicabili le seguenti aliquote di aumento in percentuale della rendita:
+<sup>1</sup> In caso di rinvio della rendita di vecchiaia secondo l’articolo 39 LAVS sono applicabili le seguenti aliquote di aumento in percentuale della rendita:[^264]
 
 | Durata del rinvio in anni | e 0–2 mesi | e 3–5 mesi | e 6–8 mesi | e 9–11 mesi |
 |---|---|---|---|---|
@@ -1051,21 +1061,21 @@ Sono escluse dal rinvio previsto all’articolo 39 LAVS[^261]:
 
 <sup>5</sup> L’importo dell’aumento è adeguato all’evoluzione dei salari e dei prezzi.
 
-###### Art. 55<sup>quater</sup>[^268] Dichiarazione di rinvio e revoca
+###### Art. 55<sup>quater</sup>[^265] Dichiarazione di rinvio e revoca
 
-<sup>1</sup> Il periodo di rinvio comincia il primo giorno del mese seguente il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS. La dichiarazione di rinvio va presentata tramite il modulo ufficiale entro un anno dall’inizio del periodo di rinvio. Se durante questo termine nessuna domanda di rinvio è stata presentata, la rendita di vecchiaia va stabilita e pagata secondo le disposizioni generali vigenti.[^269]
+<sup>1</sup> Il periodo di rinvio comincia il primo giorno del mese seguente il raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS. La dichiarazione di rinvio va presentata tramite il modulo ufficiale entro un anno dall’inizio del periodo di rinvio. Se durante questo termine nessuna domanda di rinvio è stata presentata, la rendita di vecchiaia va stabilita e pagata secondo le disposizioni generali vigenti.[^266]
 
-<sup>2</sup> La revoca va fatta tramite il modulo ufficiale.[^270]
+<sup>2</sup> La revoca va fatta tramite il modulo ufficiale.[^267]
 
 <sup>3</sup> Quando il rinvio di una rendita è revocato, essa è pagata dal mese seguente; è escluso il pagamento retroattivo delle rendite.
 
-<sup>4</sup> Il decesso dell’avente diritto alla rendita comporta la revoca del rinvio.[^271]
+<sup>4</sup> Il decesso dell’avente diritto alla rendita comporta la revoca del rinvio.[^268]
 
-<sup>5</sup> Una riduzione della percentuale di rendita rinviata va richiesta mediante il modulo ufficiale. La modifica può prendere effetto al più presto dal mese seguente quello della richiesta.[^272]
+<sup>5</sup> Una riduzione della percentuale di rendita rinviata va richiesta mediante il modulo ufficiale. La modifica può prendere effetto al più presto dal mese seguente quello della richiesta.[^269]
 
-### II. Anticipazione della rendita[^273]
+### II. Anticipazione della rendita[^270]
 
-###### Art. 56[^274] Anticipazione della rendita di vecchiaia
+###### Art. 56[^271] Anticipazione della rendita di vecchiaia
 
 <sup>1</sup> Il calcolo della rendita anticipata si basa sulla durata di contribuzione effettiva determinata conformemente all’articolo 52 capoverso 1<sup>bis</sup> e sul reddito fino al 31 dicembre dell’anno precedente l’inizio della riscossione anticipata della rendita.
 
@@ -1075,7 +1085,7 @@ Sono escluse dal rinvio previsto all’articolo 39 LAVS[^261]:
 
 <sup>4</sup> Al raggiungimento dell’età di riferimento la rendita è fissata conformemente alle disposizioni generali per il calcolo della rendita di cui all’articolo 29<sup>bis</sup> LAVS. Fa stato il fattore di rivalutazione determinato al raggiungimento dell’età di riferimento conformemente all’articolo 51<sup>bis</sup> capoverso 2.
 
-###### Art. 56<sup>bis</sup>[^275] Riduzione in caso di anticipazione della rendita
+###### Art. 56<sup>bis</sup>[^272] Riduzione in caso di anticipazione della rendita
 
 <sup>1</sup> In caso di anticipazione della riscossione della rendita di vecchiaia sono applicabili le seguenti aliquote di riduzione in percentuale della rendita:
 
@@ -1092,9 +1102,9 @@ Sono escluse dal rinvio previsto all’articolo 39 LAVS[^261]:
 
 <sup>4</sup> L’importo della riduzione è adeguato all’evoluzione dei salari e dei prezzi.
 
-###### Art. 56<sup>t</sup> <sup>er</sup>[^276]Rinuncia all’anticipazione della rendita di vecchiaia e revoca della medesima in caso di diritto a una rendita d’invalidità
+###### Art. 56<sup>ter</sup>[^273] Rinuncia all’anticipazione della rendita di vecchiaia e revoca della medesima in caso di diritto a una rendita d’invalidità
 
-<sup>1</sup> Se un assicurato che riscuote anticipatamente una parte della rendita di vecchiaia richiede prestazioni dell’assicurazione invalidità durante il periodo di riscossione anticipata e si vede accordare una rendita d’invalidità secondo l’articolo 29 LAI[^277], può rinunciare alla riscossione anticipata della rendita di vecchiaia. La rinuncia ha effetto dalla nascita del diritto alla rendita d’invalidità.
+<sup>1</sup> Se un assicurato che riscuote anticipatamente una parte della rendita di vecchiaia richiede prestazioni dell’assicurazione invalidità durante il periodo di riscossione anticipata e si vede accordare una rendita d’invalidità secondo l’articolo 29 LAI[^274], può rinunciare alla riscossione anticipata della rendita di vecchiaia. La rinuncia ha effetto dalla nascita del diritto alla rendita d’invalidità.
 
 <sup>2</sup> La rendita di vecchiaia riscossa anticipatamente che è stata versata tra l’inizio del diritto alla rendita d’invalidità e la rinuncia alla riscossione anticipata va restituita. L’importo da restituire può essere compensato con la rendita d’invalidità versata retroattivamente.
 
@@ -1102,11 +1112,49 @@ Sono escluse dal rinvio previsto all’articolo 39 LAVS[^261]:
 
 <sup>4</sup> Se è revocata, la rendita di vecchiaia riscossa anticipatamente va restituita. L’importo da restituire può essere compensato con la rendita d’invalidità versata retroattivamente.
 
-###### Art. 57[^278]
+###### Art. 56<sup>quater</sup>[^275] Riduzione in caso di riscossione anticipata da parte delle donne della generazione di transizione
 
-## E. Calcolo anticipato della rendita[^279]
+<sup>1</sup>
 
-###### Art. 58[^280] Diritto e costi
+In deroga all’articolo 56<sup>bis</sup> capoverso 1, per le donne appartenenti alla generazione di transizione ai sensi dell’articolo 34<sup>bis</sup> capoverso 3 LAVS che riscuotono anticipatamente la rendita vale quanto segue:
+
+- a. se il reddito annuo medio determinante è inferiore o uguale al quadruplo dell’importo minimo della rendita di vecchiaia annua secondo l’articolo 34 LAVS, sono applicabili le seguenti aliquote di riduzione in percentuale della rendita:
+
+| Durata dell’anticipazione in anni | <br> e mesi |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+| 0 | – | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 0,2 | 0,3 | 0,5 | 0,7 | 0,8 | 1,0 | 1,2 | 1,3 | 1,5 | 1,7 | 1,8 |
+| 2 | 2,0 | 2,1 | 2,2 | 2,3 | 2,3 | 2,4 | 2,5 | 2,6 | 2,7 | 2,8 | 2,8 | 2,9 |
+| 3 | 3,0 |  |  |  |  |  |  |  |  |  |  |  |
+
+- b. se il reddito annuo medio determinante è superiore al quadruplo dell’importo minimo della rendita di vecchiaia annua secondo l’articolo 34 LAVS ma inferiore o uguale al quintuplo del medesimo, sono applicabili le seguenti aliquote di riduzione in percentuale della rendita:
+
+| Durata dell’anticipazione in anni | <br> e mesi |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+| 0 | – | 0,2 | 0,4 | 0,6 | 0,8 | 1,0 | 1,3 | 1,5 | 1,7 | 1,9 | 2,1 | 2,3 |
+| 1 | 2,5 | 2,7 | 2,8 | 3,0 | 3,2 | 3,3 | 3,5 | 3,7 | 3,8 | 4,0 | 4,2 | 4,3 |
+| 2 | 4,5 | 4,7 | 4,8 | 5,0 | 5,2 | 5,3 | 5,5 | 5,7 | 5,8 | 6,0 | 6,2 | 6,3 |
+| 3 | 6,5 |  |  |  |  |  |  |  |  |  |  |  |
+
+- c. se il reddito annuo medio determinante è superiore al quintuplo dell’importo minimo della rendita di vecchiaia annua secondo l’articolo 34 LAVS, sono applicabili le seguenti aliquote di riduzione in percentuale della rendita:
+
+| Durata dell’anticipazione in anni | <br> e mesi |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+| 0 | – | 0,3 | 0,6 | 0,9 | 1,2 | 1,5 | 1,8 | 2,0 | 2,3 | 2,6 | 2,9 | 3,2 |
+| 1 | 3,5 | 3,8 | 4,0 | 4,3 | 4,5 | 4,8 | 5,0 | 5,3 | 5,5 | 5,8 | 6,0 | 6,3 |
+| 2 | 6,5 | 6,8 | 7,2 | 7,5 | 7,8 | 8,2 | 8,5 | 8,8 | 9,2 | 9,5 | 9,8 | 10,2 |
+| 3 | 10,5 |  |  |  |  |  |  |  |  |  |  |  |
+
+<sup>2</sup> L’aliquota di riduzione è stabilita sulla base del reddito annuo medio determinante per il calcolo della rendita al momento dell’anticipazione. Una successiva variazione del reddito annuo medio determinante non incide sull’aliquota di riduzione.
+
+###### Art. 57[^276]
+
+## E. Calcolo anticipato della rendita[^277]
+
+###### Art. 58[^278] Diritto e costi
 
 <sup>1</sup> Le persone assicurate o che lo sono state, e i loro coniugi, possono chiedere un calcolo anticipato della rendita di vecchiaia o delle rendite per i superstiti.
 
@@ -1119,188 +1167,188 @@ Per il calcolo anticipato di una rendita di vecchiaia può eccezionalmente esser
 - a. una persona ha meno di 40 anni o ha già chiesto un calcolo negli ultimi cinque anni; e
 - b. la domanda non è inoltrata per un motivo specifico, quale il cambiamento di stato civile, la nascita di un figlio, la perdita del lavoro o l’inizio di un’attività indipendente.
 
-###### Art. 59[^281] Competenza
+###### Art. 59[^279] Competenza
 
 Il calcolo anticipato è effettuato dalla cassa di compensazione competente per la riscossione dei contributi al momento dell’inoltro della domanda. L’articolo 64*a* LAVS e gli articoli 122 e seguenti della presente ordinanza si applicano per analogia.
 
-###### Art. 60[^282] Basi di calcolo
+###### Art. 60[^280] Basi di calcolo
 
-<sup>1</sup> Il calcolo anticipato è effettuato conformemente agli articoli 50–56<sup>ter</sup>. Per il calcolo anticipato delle rendite per superstiti, è determinante il momento dell’inoltro della domanda. Per il calcolo anticipato della rendita di vecchiaia è determinante la data del raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS o quella dell’anticipazione della rendita.[^283]
+<sup>1</sup> Il calcolo anticipato è effettuato conformemente agli articoli 50–56<sup>quater</sup>. Per il calcolo anticipato delle rendite per superstiti, è determinante il momento dell’inoltro della domanda. Per il calcolo anticipato della rendita di vecchiaia è determinante la data del raggiungimento dell’età di riferimento secondo l’articolo 21 capoverso 1 LAVS o quella dell’anticipazione della rendita.[^281]
 
 <sup>2</sup> La cassa di compensazione può effettuare il calcolo sulla base dei dati forniti nella domanda.
 
 <sup>3</sup> La cassa di compensazione si procura d’ufficio gli estratti di conti.
 
-###### Art. 61 a 66[^284]
+###### Art. 61 a 66[^282]
 
-## F.[^285] Assegno per grandi invalidi e mezzi ausiliari
+## F.[^283] Assegno per grandi invalidi e mezzi ausiliari
 
-###### Art. 66<sup>bis</sup> Assegno per grandi invalidi[^286]
+###### Art. 66<sup>bis</sup> Assegno per grandi invalidi[^284]
 
-<sup>1</sup> L’articolo 37 capoversi 1, 2 lettere a e b e 3 lettere a–d dell’ordinanza del 17 gennaio 1961[^287] sull’assicurazione per l’invalidità (OAI) è applicabile per analogia alla valutazione della grande invalidità.[^288]
+<sup>1</sup> L’articolo 37 capoversi 1, 2 lettere a e b e 3 lettere a–d dell’ordinanza del 17 gennaio 1961[^285] sull’assicurazione per l’invalidità (OAI) è applicabile per analogia alla valutazione della grande invalidità.[^286]
 
-<sup>2</sup> Gli articoli 87–88<sup>bis</sup> OAI sono applicabili per analogia alla revisione dell’assegno per grandi invalidi.[^289]
+<sup>2</sup> Gli articoli 87–88<sup>bis</sup> OAI sono applicabili per analogia alla revisione dell’assegno per grandi invalidi.[^287]
 
-<sup>3</sup> È considerata istituto ai sensi dell’articolo 43<sup>bis</sup> capoverso 1<sup>bis</sup> LAVS qualsiasi struttura riconosciuta tale da un Cantone o che dispone di un’autorizzazione d’esercizio cantonale.[^290]
+<sup>3</sup> È considerata istituto ai sensi dell’articolo 43<sup>bis</sup> capoverso 1<sup>bis</sup> LAVS qualsiasi struttura riconosciuta tale da un Cantone o che dispone di un’autorizzazione d’esercizio cantonale.[^288]
 
-###### Art. 66<sup>ter</sup>[^291] Mezzi ausiliari
+###### Art. 66<sup>ter</sup>[^289] Mezzi ausiliari
 
 <sup>1</sup> Il Dipartimento federale dell’interno (DFI) stabilisce le condizioni del diritto alla consegna di mezzi ausiliari ai beneficiari di rendite di vecchiaia, prescrive il genere dei mezzi ausiliari da consegnare e regola la procedura di consegna.
 
-<sup>2</sup> Gli articoli 14<sup>bis</sup> e 14<sup>ter</sup> OAI[^292] sono applicabili per analogia.[^293]
+<sup>2</sup> Gli articoli 14<sup>bis</sup> e 14<sup>ter</sup> OAI[^290] sono applicabili per analogia.[^291]
 
-## G. Rapporto con l’assegno per grandi invalidi dell’assicurazione contro gli infortuni[^294]
+## G. Rapporto con l’assegno per grandi invalidi dell’assicurazione contro gli infortuni[^292]
 
-###### Art. 66<sup>quater</sup> [^295]
+###### Art. 66<sup>quater</sup> [^293]
 
 <sup>1</sup> Se l’assicurato ha diritto a un assegno per grandi invalidi dell’AVS e può pretendere in seguito un assegno per grandi invalidi dell’assicurazione contro gli infortuni, la cassa di compensazione versa l’assegno per grandi invalidi dell’AVS all’assicuratore contro gli infortuni tenuto a prestazioni.
 
 <sup>2</sup> Se l’assicurato ha diritto a un assegno per grandi invalidi dell’assicurazione contro gli infortuni e il suo ammontare è in seguito maggiorato per cause estranee a infortunio, la cassa di compensazione versa all’assicuratore contro gli infortuni, tenuto a prestazioni, l’importo dell’assegno per grandi invalidi che l’AVS avrebbe dovuto pagare all’assicurato se non si fosse infortunato.
 
-## H. Disposizioni varie[^296]
+## H. Disposizioni varie[^294]
 
 ### I. Esercizio del diritto
 
 ###### Art. 67
 
-<sup>1</sup> Il diritto alla rendita o all’assegno per grandi invalidi deve essere fatto valere presentando alla cassa di compensazione competente giusta gli articoli 122 e seguenti, un modulo di richiesta debitamente riempito. Sono legittimati alla richiesta il richiedente e, per lui, il suo rappresentante legale, il coniuge, i genitori o i nonni, i figli o gli abiatici, i fratelli e sorelle come pure i terzi o l’autorità che possono domandare il versamento della rendita nelle loro mani.[^297] [^298]
+<sup>1</sup> Il diritto alla rendita o all’assegno per grandi invalidi deve essere fatto valere presentando alla cassa di compensazione competente giusta gli articoli 122 e seguenti, un modulo di richiesta debitamente riempito.[^295] Sono legittimati alla richiesta il richiedente e, per lui, il suo rappresentante legale, il coniuge, i genitori o i nonni, i figli o gli abiatici, i fratelli e sorelle come pure i terzi o l’autorità che possono domandare il versamento della rendita nelle loro mani.[^296]
 
-<sup>1bis</sup> Soltanto l’avente diritto o il suo rappresentante legale può far valere il diritto alla rendita ordinaria anticipata di vecchiaia. Questo diritto non può essere richiesto retroattivamente.[^299]
+<sup>1bis</sup> Soltanto l’avente diritto o il suo rappresentante legale può far valere il diritto alla rendita ordinaria anticipata di vecchiaia. Questo diritto non può essere richiesto retroattivamente.[^297]
 
-<sup>1ter</sup> L’articolo 66 OAI[^300] è applicabile all’esercizio del diritto ad assegni per grandi invalidi e a mezzi ausiliari.[^301] [^302]
+<sup>1ter</sup> L’articolo 66 OAI[^298] è applicabile all’esercizio del diritto ad assegni per grandi invalidi e a mezzi ausiliari.[^299]
 
-<sup>1quater</sup> Se l’avente diritto a una rendita di vecchiaia muore, la richiesta di nuovo calcolo della rendita secondo l’articolo 29<sup>bis</sup> capoversi 3 e 4 LAVS può essere inoltrata dai superstiti.[^303]
+<sup>1quater</sup> Se l’avente diritto a una rendita di vecchiaia muore, la richiesta di nuovo calcolo della rendita secondo l’articolo 29<sup>bis</sup> capoversi 3 e 4 LAVS può essere inoltrata dai superstiti.[^300]
 
-<sup>2</sup> Una volta l’anno almeno, le casse cantonali di compensazione devono, mediante pubblicazioni, richiamare l’attenzione degli assicurati sulle prestazioni assicurative, le condizioni di diritto e la richiesta.[^304]
+<sup>2</sup> Una volta l’anno almeno, le casse cantonali di compensazione devono, mediante pubblicazioni, richiamare l’attenzione degli assicurati sulle prestazioni assicurative, le condizioni di diritto e la richiesta.[^301]
 
 ### II. Determinazione delle rendite
 
 ###### Art. 68 Rendite ordinarie
 
-<sup>1</sup> Il modulo di richiesta deve contenere tutte le indicazioni necessarie per il calcolo della rendita.[^305]
+<sup>1</sup> Il modulo di richiesta deve contenere tutte le indicazioni necessarie per il calcolo della rendita.[^302]
 
-<sup>2</sup> Sulla base di queste indicazioni, la cassa di compensazione determina se l’avente diritto ha o aveva il domicilio in Svizzera, fa riunire dall’Ufficio centrale di compensazione (UCC) i conti individuali, quindi esamina il diritto alla rendita e la stabilisce.[^306]
+<sup>2</sup> Sulla base di queste indicazioni, la cassa di compensazione determina se l’avente diritto ha o aveva il domicilio in Svizzera, fa riunire dall’Ufficio centrale di compensazione (UCC) i conti individuali, quindi esamina il diritto alla rendita e la stabilisce.[^303]
 
 <sup>3</sup>
 
-La decisione di assegnazione della rendita dev’essere notificata alle parti, segnatamente:[^307]
+La decisione di assegnazione della rendita dev’essere notificata alle parti, segnatamente:[^304]
 
 - a. all’avente diritto, personalmente, o al suo rappresentante legale;
-- b.[^308] alla terza persona o all’autorità che ha fatto valere il diritto alla rendita o alla quale è versata la rendita;
-- c.[^309] all’assicuratore contro gli infortuni competente, se è tenuto a fornire prestazioni;
-- d.[^310] ...
+- b.[^305] alla terza persona o all’autorità che ha fatto valere il diritto alla rendita o alla quale è versata la rendita;
+- c.[^306] all’assicuratore contro gli infortuni competente, se è tenuto a fornire prestazioni;
+- d.[^307] ...
 
-###### Art. 69[^311]
+###### Art. 69[^308]
 
 ### III. Determinazione dell’assegno per grandi invalidi
 
-###### Art. 69<sup>bis</sup>[^312] Richiesta
+###### Art. 69<sup>bis</sup>[^309] Richiesta
 
 <sup>1</sup> Il modulo di richiesta deve contenere tutte le indicazioni necessarie per la determinazione del diritto all’assegno per grande invalido.
 
-<sup>2</sup> ...[^313]
+<sup>2</sup> ...[^310]
 
-<sup>3</sup> La cassa di compensazione deve apporre la data di ricezione del modulo e trasmetterlo all’ufficio dell’assicurazione per l’invalidità (detto qui di seguito: «ufficio AI»).[^314]
+<sup>3</sup> La cassa di compensazione deve apporre la data di ricezione del modulo e trasmetterlo all’ufficio dell’assicurazione per l’invalidità (detto qui di seguito: «ufficio AI»).[^311]
 
-###### Art. 69<sup>ter</sup>[^315] Accertamento della grande invalidità
+###### Art. 69<sup>ter</sup>[^312] Accertamento della grande invalidità
 
-Gli articoli 69–72<sup>bis</sup> OAI[^316] sono applicabili per analogia.
+Gli articoli 69–72<sup>bis</sup> OAI[^313] sono applicabili per analogia.
 
-###### Art. 69<sup>quater</sup>[^317] Deliberazione
+###### Art. 69<sup>quater</sup>[^314] Deliberazione
 
 <sup>1</sup> Ultimata l’istruttoria, di regola solo l’ufficio AI delibera sul diritto. Esso redige immediatamente la deliberazione e la trasmette alla cassa di compensazione competente ai sensi dell’articolo 125<sup>bis</sup>.
 
-<sup>2</sup> Gli articoli 74<sup>ter</sup> capoverso 1 lettera f e 74<sup>quater</sup> OAI[^318] sono applicabili per analogia.
+<sup>2</sup> Gli articoli 74<sup>ter</sup> capoverso 1 lettera f e 74<sup>quater</sup> OAI[^315] sono applicabili per analogia.
 
-###### Art. 69<sup>quinquies</sup>[^319] Decisione
+###### Art. 69<sup>quinquies</sup>[^316] Decisione
 
 La decisione concernente l’assegno per grandi invalidi è notificata ai destinatari di cui all’articolo 68 capoverso 3 e all’ufficio AI competente.
 
 ### IV. Disposizioni procedurali comuni
 
-###### Art. 70[^320] Comunicazione dei dati concernenti le rendite e registro delle prestazioni in denaro correnti
+###### Art. 70[^317] Comunicazione dei dati concernenti le rendite e registro delle prestazioni in denaro correnti
 
 Le casse di compensazione comunicano, in modo adeguato, all’UCC i dati necessari alla tenuta del registro delle prestazioni in denaro correnti. Va tenuto, inoltre, un registro nel quale deve essere annotata qualsiasi modificazione circa ogni rendita e assegno per grandi invalidi versati dalla cassa di compensazione o da un datore di lavoro che regola i conti con essa.
 
-###### Art. 70<sup>bis</sup>[^321] Avviso obbligatorio
+###### Art. 70<sup>bis</sup>[^318] Avviso obbligatorio
 
-<sup>1</sup> L’avente diritto o il suo rappresentante legale oppure, se è il caso, la terza persona o l’autorità alla quale è pagata la rendita o l’assegno per grandi invalidi deve annunciare alla cassa di compensazione ogni mutamento importante nelle condizioni personali o nel grado della grande invalidità.[^322]
+<sup>1</sup> L’avente diritto o il suo rappresentante legale oppure, se è il caso, la terza persona o l’autorità alla quale è pagata la rendita o l’assegno per grandi invalidi deve annunciare alla cassa di compensazione ogni mutamento importante nelle condizioni personali o nel grado della grande invalidità.[^319]
 
-<sup>2</sup> Ove occorra, la cassa di compensazione trasmette gli avvisi all’ufficio AI.[^323]
+<sup>2</sup> Ove occorra, la cassa di compensazione trasmette gli avvisi all’ufficio AI.[^320]
 
 ### V. Pagamento della rendita e dell’assegno per grandi invalidi
 
-###### Art. 71[^324] Modo di pagamento
+###### Art. 71[^321] Modo di pagamento
 
-<sup>1</sup> ...[^325]
+<sup>1</sup> ...[^322]
 
 <sup>2</sup> Se un avente diritto deve regolare contemporaneamente, in qualità di persona tenuta a pagare i contributi, i conti con la cassa di compensazione, le rendite e gli assegni per grandi invalidi possono essere compensati con i contributi dovuti.
 
-<sup>3</sup> I versamenti diretti secondo l’articolo 44 capoverso 1 LAVS sono effettuati mediante polizze di pagamento con numeri di riferimento della Posta Svizzera.[^326]
+<sup>3</sup> I versamenti diretti secondo l’articolo 44 capoverso 1 LAVS sono effettuati mediante polizze di pagamento con numeri di riferimento della Posta Svizzera.[^323]
 
-###### Art. 71<sup>bis</sup> [^327]
+###### Art. 71<sup>bis</sup> [^324]
 
-###### Art. 71<sup>ter</sup>[^328] Versamento della rendita per i figli[^329]
+###### Art. 71<sup>ter</sup>[^325] Versamento della rendita per i figli[^326]
 
 <sup>1</sup> Se i genitori non sono o non sono più sposati o se vivono separati, la rendita per i figli è versata su domanda al genitore che non ha diritto alla rendita principale, sempre che sia titolare dell’autorità parentale sul figlio e viva con quest’ultimo. Sono salve disposizioni diverse imposte dal giudice civile o dall’autorità tutoria.
 
 <sup>2</sup> Il capoverso 1 è pure applicabile per il pagamento arretrato delle rendite per i figli. Se il genitore che ha diritto alla rendita ha adempiuto l’obbligo di mantenimento verso il figlio, ha diritto al pagamento arretrato delle rendite fino a concorrenza dei contributi mensili forniti.
 
-<sup>3</sup> Il raggiungimento della maggiore età del figlio non modifica le modalità di versamento applicate fino a quel momento, a meno che il figlio maggiorenne non chieda che la rendita per i figli sia versata a lui personalmente. Sono salve disposizioni diverse imposte dal giudice civile o dall’autorità tutoria.[^330]
+<sup>3</sup> Il raggiungimento della maggiore età del figlio non modifica le modalità di versamento applicate fino a quel momento, a meno che il figlio maggiorenne non chieda che la rendita per i figli sia versata a lui personalmente. Sono salve disposizioni diverse imposte dal giudice civile o dall’autorità tutoria.[^327]
 
-###### Art. 72[^331] Termini
+###### Art. 72[^328] Termini
 
 Le casse di compensazione impartiscono per tempo alla posta o alla banca gli ordini di pagamento, in modo che il pagamento possa essere effettuato entro il ventesimo giorno del mese.
 
-###### Art. 73[^332] Prova del pagamento
+###### Art. 73[^329] Prova del pagamento
 
 La prova del pagamento delle rendite o dell’assegno per grandi invalidi è fornita dalle liste di pagamenti interni delle casse e dagli avvisi di addebitamento della Posta Svizzera o delle banche.
 
 ###### Art. 74 Misure di garanzia
 
-<sup>1</sup> ...[^333]
+<sup>1</sup> ...[^330]
 
-<sup>2</sup> Le casse di compensazione procedono a verificare se l’avente diritto è ancora vivente, in modo corrente o fondandosi sui documenti che sono a loro disposizione, sugli avvisi che pervengono loro e sugli annunci dei casi di morte spediti periodicamente dall’UCC. Se è necessario, le casse di compensazione si procurano un certificato di vita.[^334]
+<sup>2</sup> Le casse di compensazione procedono a verificare se l’avente diritto è ancora vivente, in modo corrente o fondandosi sui documenti che sono a loro disposizione, sugli avvisi che pervengono loro e sugli annunci dei casi di morte spediti periodicamente dall’UCC. Se è necessario, le casse di compensazione si procurano un certificato di vita.[^331]
 
-<sup>3</sup> In caso di rendite pagate a persone residenti all’estero, la Cassa svizzera di compensazione si procura periodicamente un certificato di vita.[^335]
+<sup>3</sup> In caso di rendite pagate a persone residenti all’estero, la Cassa svizzera di compensazione si procura periodicamente un certificato di vita.[^332]
 
-###### Art. 75[^336] Cumulo con altri pagamenti di rendite
+###### Art. 75[^333] Cumulo con altri pagamenti di rendite
 
 Le casse di compensazione possono versare, contemporaneamente alla rendita dell’assicurazione per la vecchiaia e per i superstiti, anche le prestazioni periodiche di previdenza, che esse devono pagare all’avente diritto in esecuzione di un altro compito loro affidato dal Cantone o dall’associazione fondatrice.
 
-###### Art. 76[^337]
+###### Art. 76[^334]
 
-###### Art. 76<sup>bis</sup>[^338]
+###### Art. 76<sup>bis</sup>[^335]
 
-### VI. Ricupero e impossibilità di restituzione[^339]
+### VI. Ricupero e impossibilità di restituzione[^336]
 
 ###### Art. 77 Ricupero delle rendite non ricevute
 
 Chi non ha ricevuto una rendita alla quale aveva diritto o ha ricevuto una rendita inferiore a quella che poteva pretendere, può esigere dalla cassa di compensazione il pagamento dell’importo dovutogli. Se una cassa di compensazione viene a conoscenza che un avente diritto ha ricevuto nessuna rendita o una rendita troppo bassa, essa deve versare l’importo non pagato. È riservata la prescrizione conformemente all’articolo 46 LAVS.
 
-###### Art. 78 e 79[^340]
+###### Art. 78 e 79[^337]
 
-###### Art. 79<sup>bis</sup>[^341] Crediti per restituzione di rendite irrecuperabili
+###### Art. 79<sup>bis</sup>[^338] Crediti per restituzione di rendite irrecuperabili
 
 <sup>1</sup> Se l’esecuzione promossa contro una persona tenuta a restituire delle rendite è rimasta senza successo o se appare evidente che sarà infruttuosa e se non può essere operata una compensazione, la cassa dichiara irrecuperabili le rendite di cui ha chiesto la restituzione. Se più tardi il debitore diventa solvente, dev’essere richiesto il pagamento degli importi dichiarati irrecuperabili.
 
-<sup>2</sup> ...[^342]
+<sup>2</sup> ...[^339]
 
-###### Art. 79<sup>ter</sup>[^343] Ricupero e impossibilità di restituzione di assegni per grandi invalidi
+###### Art. 79<sup>ter</sup>[^340] Ricupero e impossibilità di restituzione di assegni per grandi invalidi
 
 Gli articoli 77 e 79<sup>bis</sup> sono applicabili per analogia agli assegni per grandi invalidi.
 
 ### VII. ...
 
-###### Art. 79<sup>quater</sup> [^344]
+###### Art. 79<sup>quater</sup> [^341]
 
 # Capo quarto: Organizzazione
 
 ## A. ...
 
-###### Art. 80[^345]
+###### Art. 80[^342]
 
-###### Art. 81 e 82[^346]
+###### Art. 81 e 82[^343]
 
 ## B. Casse di compensazione professionali
 
@@ -1308,19 +1356,19 @@ Gli articoli 77 e 79<sup>bis</sup> sono applicabili per analogia agli assegni pe
 
 ###### Art. 83 Associazioni autorizzate a costituire casse di compensazione
 
-<sup>1</sup> Sono considerate come associazioni di datori di lavoro e di persone esercitanti un’attività lucrativa indipendente, nel senso dell’articolo 53 LAVS, quelle costituite nella forma giuridica di associazioni conformemente agli articoli 60 e seguenti del Codice civile svizzero[^347] o in quella di una società cooperativa conformemente agli articoli 828 e seguenti del Codice delle obbligazioni (CO)[^348].
+<sup>1</sup> Sono considerate come associazioni di datori di lavoro e di persone esercitanti un’attività lucrativa indipendente, nel senso dell’articolo 53 LAVS, quelle costituite nella forma giuridica di associazioni conformemente agli articoli 60 e seguenti del Codice civile svizzero[^344] o in quella di una società cooperativa conformemente agli articoli 828 e seguenti del Codice delle obbligazioni (CO)[^345].
 
 <sup>2</sup> Sono considerate come associazioni professionali svizzere le associazioni che, secondo i loro statuti, comprendono datori di lavoro o persone esercitanti un’attività lucrativa indipendente nell’intero territorio della Svizzera o almeno di una regione linguistica della Svizzera, che hanno i medesimi interessi d’ordine professionale o le stesse funzioni economiche.
 
 <sup>3</sup> Sono considerate come associazioni interprofessionali le associazioni che, secondo i loro statuti, e in realtà, comprendono datori di lavoro e persone esercitanti un’attività lucrativa indipendente di più professioni e che si estendono almeno su tutto il territorio di un Cantone, o su un’intera regione linguistica di un Cantone.
 
-###### Art. 84[^349] Costituzione di casse di compensazione in comune
+###### Art. 84[^346] Costituzione di casse di compensazione in comune
 
 Conformemente all’articolo 53 LAVS, una cassa di compensazione in comune può essere costituita congiuntamente da più associazioni professionali svizzere o associazioni interprofessionali.
 
-###### Art. 85[^350] Condizioni per la costituzione di una cassa di compensazione professionale
+###### Art. 85[^347] Condizioni per la costituzione di una cassa di compensazione professionale
 
-La prova che la costituenda cassa di compensazione adempie le condizioni dell’articolo 53 capoverso 1 lettera a LAVS deve essere fornita in modo appropriato all’UFAS fino al 1° aprile[^351] dell’anno precedente la costituzione, mediante l’elenco aggiornato dei datori di lavoro e delle persone esercitanti un’attività lucrativa indipendente che saranno affiliati alla cassa di compensazione.
+La prova che la costituenda cassa di compensazione adempie le condizioni dell’articolo 53 capoverso 1 lettera a LAVS deve essere fornita in modo appropriato all’UFAS fino al 1° aprile[^348] dell’anno precedente la costituzione, mediante l’elenco aggiornato dei datori di lavoro e delle persone esercitanti un’attività lucrativa indipendente che saranno affiliati alla cassa di compensazione.
 
 ###### Art. 86 Applicazione regolare dell’assicurazione
 
@@ -1332,35 +1380,35 @@ Un’associazione la cui decisione di costituire una cassa è contestata mediant
 
 ### II. ...
 
-###### Art. 88 a 91[^352]
+###### Art. 88 a 91[^349]
 
 ### III. Prestazione della garanzia
 
-###### Art. 92[^353] Disposizioni applicabili
+###### Art. 92[^350] Disposizioni applicabili
 
-In quanto la presente ordinanza non contenga prescrizioni derogative, sono applicabili le disposizioni dell’ordinanza del 4 gennaio 1938[^354] relativa alla costituzione di garanzie a favore della Confederazione.
+In quanto la presente ordinanza non contenga prescrizioni derogative, sono applicabili le disposizioni dell’ordinanza del 4 gennaio 1938[^351] relativa alla costituzione di garanzie a favore della Confederazione.
 
 ###### Art. 93 Pegno di cartevalori
 
-<sup>1</sup> Di regola, le cartevalori devono essere depositate presso la Banca nazionale svizzera a Berna. Esse possono essere depositate anche presso banche svizzere, se queste sono soggette alla legge federale dell’8 novembre 1934[^355] sulle banche e casse di risparmio.
+<sup>1</sup> Di regola, le cartevalori devono essere depositate presso la Banca nazionale svizzera a Berna. Esse possono essere depositate anche presso banche svizzere, se queste sono soggette alla legge federale dell’8 novembre 1934[^352] sulle banche e casse di risparmio.
 
-<sup>2</sup> ...[^356]
+<sup>2</sup> ...[^353]
 
-###### Art. 94 Liberazione[^357]
+###### Art. 94 Liberazione[^354]
 
 <sup>1</sup> Le cauzioni reali sono liberate nelle mani di chi le ha prestate. Esse sono liberate nelle mani di una terza persona soltanto se questa prova di avere il diritto di riceverle.
 
 <sup>2</sup> Se cessano di esistere le condizioni per cui era richiesta la prestazione di garanzia, le cauzioni reali devono essere liberate decorsi cinque anni dal momento in cui più non si avverano le condizioni. Lo stesso vale quando le cauzioni reali sono sostituite da fideiussioni e il fideiussore non assume garanzia per danni anteriori alla prestazione della fideiussione.
 
-<sup>3</sup> ...[^358]
+<sup>3</sup> ...[^355]
 
 ###### Art. 95 Fideiussioni
 
-<sup>1</sup> Il fideiussore deve obbligarsi a garantire in solido il soddisfacimento degli obblighi a norma dell’articolo 78 capoverso 1 LPGA e dell’articolo 70 LAVS.[^359]
+<sup>1</sup> Il fideiussore deve obbligarsi a garantire in solido il soddisfacimento degli obblighi a norma dell’articolo 78 capoverso 1 LPGA e dell’articolo 70 LAVS.[^356]
 
-<sup>2</sup> Sono accettate come fideiussori le banche soggette alla legge federale dell’8 novembre 1934[^360] su le banche e casse di risparmio, nonché le società di assicurazione concessionarie nella Svizzera, che esercitano l’assicurazione sulle cauzioni.
+<sup>2</sup> Sono accettate come fideiussori le banche soggette alla legge federale dell’8 novembre 1934[^357] su le banche e casse di risparmio, nonché le società di assicurazione concessionarie nella Svizzera, che esercitano l’assicurazione sulle cauzioni.
 
-<sup>3</sup> Sono applicabili le disposizioni del CO[^361] relative alla fideiussione e in particolare alle fideiussioni verso la Confederazione.
+<sup>3</sup> Sono applicabili le disposizioni del CO[^358] relative alla fideiussione e in particolare alle fideiussioni verso la Confederazione.
 
 ###### Art. 96 Forma e durata delle fideiussioni
 
@@ -1368,17 +1416,17 @@ In quanto la presente ordinanza non contenga prescrizioni derogative, sono appli
 
 <sup>2</sup> La fideiussione dev’essere stipulata per un tempo indeterminato e deve prevedere la disdetta scritta, in ogni tempo, con termine di sei mesi.
 
-###### Art. 97[^362] Importo della garanzia
+###### Art. 97[^359] Importo della garanzia
 
 Per la fissazione dell’importo della garanzia è determinante, anno per anno, la somma dei contributi dell’anno civile precedente. Se l’importo della garanzia non è più conforme alle prescrizioni legali, l’UFAS assegna all’associazione fondatrice un termine massimo di tre mesi per coprire la differenza.
 
 ### IV. Costituzione della cassa
 
-###### Art. 98[^363] Domanda
+###### Art. 98[^360] Domanda
 
 La domanda di costituire una cassa di compensazione professionale deve essere presentata dalle associazioni fondatrici all’UFAS; alla stessa vanno allegate due copie della decisione di costituzione documentata con atto pubblico e degli statuti dell’associazione.
 
-###### Art. 99[^364] Costituzione di nuove casse di compensazione e trasformazione di casse di compensazione esistenti
+###### Art. 99[^361] Costituzione di nuove casse di compensazione e trasformazione di casse di compensazione esistenti
 
 <sup>1</sup> Le associazioni che non hanno costituito una cassa di compensazione al 1° gennaio 1948 possono, per la prima volta, tre anni dopo l’entrata in vigore della LAVS e, in seguito, soltanto ogni cinque anni, costituire una nuova cassa di compensazione oppure partecipare, come nuova associazione fondatrice, all’amministrazione di una cassa di compensazione già esistente.
 
@@ -1388,13 +1436,13 @@ La domanda di costituire una cassa di compensazione professionale deve essere pr
 
 <sup>4</sup> Lo stato delle associazioni fondatrici di una cassa di compensazione può essere modificato in ogni tempo, con il consenso dell’UFAS, a patto che i mutamenti non tocchino per nulla i membri finora affiliati alla cassa di compensazione.
 
-<sup>5</sup> La partecipazione di altre associazioni di salariati all’amministrazione di una cassa di compensazione o le dimissioni di associazioni di salariati dall’amministrazione di una cassa di compensazione sono ammesse soltanto alla scadenza del periodo di tre e di cinque anni indicato nel capoverso 1.[^365]
+<sup>5</sup> La partecipazione di altre associazioni di salariati all’amministrazione di una cassa di compensazione o le dimissioni di associazioni di salariati dall’amministrazione di una cassa di compensazione sono ammesse soltanto alla scadenza del periodo di tre e di cinque anni indicato nel capoverso 1.[^362]
 
 <sup>6</sup> L’UFAS assegna il termine entro il quale devono essere prese le misure necessarie per la costituzione di nuove casse di compensazione o per la trasformazione di casse di compensazione esistenti.
 
 ### V. Regolamento della cassa
 
-###### Art. 100[^366] Approvazione
+###### Art. 100[^363] Approvazione
 
 Il regolamento della cassa deve essere presentato all’UFAS il quale ha la competenza di approvarlo.
 
@@ -1402,7 +1450,7 @@ Il regolamento della cassa deve essere presentato all’UFAS il quale ha la comp
 
 <sup>1</sup> Il regolamento della cassa deve contenere disposizioni sul diritto di voto dei membri del comitato direttivo della cassa e degli eventuali supplenti, nonché per stabilire la validità delle deliberazioni e delle decisioni.
 
-<sup>2</sup> ...[^367]
+<sup>2</sup> ...[^364]
 
 ### VI. Comitato direttivo della cassa
 
@@ -1410,7 +1458,7 @@ Il regolamento della cassa deve essere presentato all’UFAS il quale ha la comp
 
 <sup>1</sup> Il comitato direttivo della cassa stabilisce il proprio regolamento interno.
 
-<sup>2</sup> Un membro del comitato direttivo della cassa può essere revocato dalla sua carica soltanto dall’associazione che lo ha nominato. È fatto salvo l’articolo 72*b* lettere f e g LAVS.[^368]
+<sup>2</sup> Un membro del comitato direttivo della cassa può essere revocato dalla sua carica soltanto dall’associazione che lo ha nominato. È fatto salvo l’articolo 72*b* lettere f e g LAVS.[^365]
 
 <sup>3</sup> Il gerente della cassa non può essere membro del comitato direttivo della cassa.
 
@@ -1422,25 +1470,25 @@ Il regolamento della cassa deve essere presentato all’UFAS il quale ha la comp
 
 ###### Art. 104 Compiti e competenze
 
-<sup>1</sup> Il comitato direttivo della cassa vigila sulla gestione della cassa. Esso designa l’organo incaricato delle revisioni della cassa e dei controlli dei datori di lavoro; conferisce, a questo scopo, i mandati necessari.[^369]
+<sup>1</sup> Il comitato direttivo della cassa vigila sulla gestione della cassa. Esso designa l’organo incaricato delle revisioni della cassa e dei controlli dei datori di lavoro; conferisce, a questo scopo, i mandati necessari.[^366]
 
 <sup>2</sup> I membri del comitato direttivo possono, con il consenso dell’intero comitato direttivo, esigere dal gerente della cassa informazioni sugli affari concernenti la cassa di compensazione e sul trattamento dei singoli casi, nonché esaminare determinati atti.
 
 ###### Art. 105 Rappresentanza delle associazioni di salariati
 
-<sup>1</sup> Il diritto di essere rappresentate nel comitato direttivo della cassa è conferito soltanto ad associazioni di salariati che hanno la forma giuridica di un’associazione ai sensi degli articoli 60 e seguenti del Codice civile svizzero[^370] o di una società cooperativa ai sensi degli articoli 828 e seguenti CO[^371] e cui appartiene almeno il 10 per cento di tutti i salariati membri della cassa di compensazione.[^372]
+<sup>1</sup> Il diritto di essere rappresentate nel comitato direttivo della cassa è conferito soltanto ad associazioni di salariati che hanno la forma giuridica di un’associazione ai sensi degli articoli 60 e seguenti del Codice civile svizzero[^367] o di una società cooperativa ai sensi degli articoli 828 e seguenti CO[^368] e cui appartiene almeno il 10 per cento di tutti i salariati membri della cassa di compensazione.[^369]
 
 <sup>2</sup> Le associazioni di salariati devono disporre insieme di almeno due seggi.
 
-<sup>3</sup> Le associazioni di salariati interessate devono provare all’UFAS che adempiono le condizioni di cui al capoverso 1. Le associazioni di datori di lavoro interessate sono tenute a mettere a disposizione delle associazioni di salariati e dell’UFAS i documenti necessari per la prova.[^373]
+<sup>3</sup> Le associazioni di salariati interessate devono provare all’UFAS che adempiono le condizioni di cui al capoverso 1. Le associazioni di datori di lavoro interessate sono tenute a mettere a disposizione delle associazioni di salariati e dell’UFAS i documenti necessari per la prova.[^370]
 
-<sup>4</sup> ...[^374]
+<sup>4</sup> ...[^371]
 
 ### VII. Gerente della cassa
 
 ###### Art. 106
 
-<sup>1</sup> ...[^375]
+<sup>1</sup> ...[^372]
 
 <sup>2</sup> I poteri di rappresentanza del gerente della cassa devono essere delimitati nel regolamento della cassa. Questo non può tuttavia escludere né la competenza del gerente della cassa a prendere decisioni nei casi particolari, né i rapporti diretti tra il gerente della cassa e gli uffici federali e tra il gerente della cassa e i datori di lavoro e gli assicurati affiliati alla cassa di compensazione.
 
@@ -1448,13 +1496,13 @@ Il regolamento della cassa deve essere presentato all’UFAS il quale ha la comp
 
 ### VIII. Scioglimento della cassa di compensazione
 
-###### Art. 107[^376]
+###### Art. 107[^373]
 
 <sup>1</sup> L’UFAS determina il momento dello scioglimento della cassa di compensazione. Ne ordina i provvedimenti necessari e stabilisce, con il consenso delle associazioni fondatrici, l’assegnazione dell’eventuale sostanza restante.
 
-<sup>2</sup> La cassa di compensazione che non adempie più durante tre anni consecutivi le condizioni indicate nell’articolo 53 capoverso 1 lettera a o nell’articolo 60 capoverso 2 secondo e terzo periodo LAVS è sciolta. L’UFAS può autorizzare la continuazione della gestione della cassa per tre anni al massimo, se è reso verosimile che entro questo tempo le condizioni saranno nuovamente adempiute.[^377]
+<sup>2</sup> La cassa di compensazione che non adempie più durante tre anni consecutivi le condizioni indicate nell’articolo 53 capoverso 1 lettera a o nell’articolo 60 capoverso 2 secondo e terzo periodo LAVS è sciolta. L’UFAS può autorizzare la continuazione della gestione della cassa per tre anni al massimo, se è reso verosimile che entro questo tempo le condizioni saranno nuovamente adempiute.[^374]
 
-###### Art. 107a[^378] Riserve di liquidazione
+###### Art. 107a[^375] Riserve di liquidazione
 
 <sup>1</sup> L’ammontare delle riserve in grado di coprire i costi derivanti da uno scioglimento (riserve di liquidazione) è calcolato in funzione del numero dei casi di rendita e dei conti individuali gestiti dalla cassa di compensazione.
 
@@ -1462,7 +1510,7 @@ Il regolamento della cassa deve essere presentato all’UFAS il quale ha la comp
 
 ## C. Casse di compensazione cantonali
 
-###### Art. 108[^379] Organizzazione dell’istituto delle assicurazioni sociali
+###### Art. 108[^376] Organizzazione dell’istituto delle assicurazioni sociali
 
 Se fanno parte di un istituto cantonale delle assicurazioni sociali secondo l’articolo 61 capoverso 1<sup>bis</sup> LAVS, la cassa di compensazione e l’ufficio AI sono organizzati quali unità organizzative a sé stanti.
 
@@ -1470,7 +1518,7 @@ Se fanno parte di un istituto cantonale delle assicurazioni sociali secondo l’
 
 La cassa di compensazione cantonale è rappresentata, di fronte ai terzi, dal gerente della cassa. Questi cura i rapporti diretti con gli uffici federali, nonché con i datori di lavoro e gli assicurati affiliati alla cassa.
 
-###### Art. 109a[^380] Commissione amministrativa
+###### Art. 109a[^377] Commissione amministrativa
 
 Nella commissione amministrativa dell’istituto cantonale delle assicurazioni sociali i rappresentanti del Governo cantonale o dell’Amministrazione cantonale non possono rappresentare la maggioranza.
 
@@ -1482,19 +1530,19 @@ Nella commissione amministrativa dell’istituto cantonale delle assicurazioni s
 
 <sup>1</sup> Per il personale della Confederazione e delle aziende federali è istituita, nell’ambito dell’Amministrazione federale, una cassa di compensazione speciale chiamata Cassa di compensazione federale.
 
-<sup>2</sup> La Cassa di compensazione federale dipende dal Dipartimento federale delle finanze (DFF)[^381]. Questo è autorizzato a emanare, d’accordo con il DFI le prescrizioni necessarie concernenti l’organizzazione, l’affiliazione alla Cassa, la revisione della Cassa, nonché il controllo dei datori di lavoro.
+<sup>2</sup> La Cassa di compensazione federale dipende dal Dipartimento federale delle finanze (DFF)[^378]. Questo è autorizzato a emanare, d’accordo con il DFI le prescrizioni necessarie concernenti l’organizzazione, l’affiliazione alla Cassa, la revisione della Cassa, nonché il controllo dei datori di lavoro.
 
-###### Art. 111[^382] Affiliazione alla Cassa
+###### Art. 111[^379] Affiliazione alla Cassa
 
 Sono affiliate alla Cassa di compensazione federale l’Amministrazione federale, i tribunali e le aziende federali. Vi possono essere affiliate anche altre istituzioni sottoposte alla vigilanza della Confederazione o aventi stretti rapporti con essa.
 
-###### Art. 112[^383]
+###### Art. 112[^380]
 
 ### II. Cassa svizzera di compensazione
 
-###### Art. 113[^384]
+###### Art. 113[^381]
 
-<sup>1</sup> Nell’ambito dell’UCC è costituita una speciale cassa di compensazione, denominata Cassa svizzera di compensazione, alla quale incombono segnatamente l’applicazione dell’assicurazione facoltativa e i compiti a essa assegnati dalle convenzioni internazionali. Essa affilia inoltre gli studenti senza attività lucrativa assicurati in virtù dell’articolo 1a capoverso 3 lettera b LAVS.[^385] [^386]
+<sup>1</sup> Nell’ambito dell’UCC è costituita una speciale cassa di compensazione, denominata Cassa svizzera di compensazione, alla quale incombono segnatamente l’applicazione dell’assicurazione facoltativa e i compiti a essa assegnati dalle convenzioni internazionali. Essa affilia inoltre gli studenti senza attività lucrativa assicurati in virtù dell’articolo 1a capoverso 3 lettera b LAVS.[^382] [^383]
 
 <sup>2</sup> Il DFF emana, d’intesa con il Dipartimento federale degli affari esteri e il DFI, il regolamento della cassa.
 
@@ -1510,15 +1558,15 @@ Sono affiliate alla Cassa di compensazione federale l’Amministrazione federale
 
 ###### Art. 115 Agenzie delle casse di compensazione cantonali
 
-<sup>1</sup> I Cantoni possono affidare la gestione delle agenzie ai Comuni, se essi stessi rispondono dei danni a norma dell’articolo 78 capoverso 1 LPGA nonché dell’articolo 70 capoverso 1 LAVS, causati da funzionari o impiegati comunali, garantiscono rapporti diretti tra la cassa di compensazione e i Comuni e conferiscono alla cassa di compensazione il diritto di impartire istruzioni e ordini alle agenzie.[^387]
+<sup>1</sup> I Cantoni possono affidare la gestione delle agenzie ai Comuni, se essi stessi rispondono dei danni a norma dell’articolo 78 capoverso 1 LPGA nonché dell’articolo 70 capoverso 1 LAVS, causati da funzionari o impiegati comunali, garantiscono rapporti diretti tra la cassa di compensazione e i Comuni e conferiscono alla cassa di compensazione il diritto di impartire istruzioni e ordini alle agenzie.[^384]
 
 <sup>2</sup> L’istituzione di agenzie per singole professioni non è permessa.
 
 ###### Art. 116 Compiti delle agenzie
 
-<sup>1</sup> Se istituiscono agenzie delle casse di compensazione cantonali, i Cantoni ne disciplinano i compiti nel decreto cantonale di cui all’articolo 61 capoverso 1 LAVS.[^388]
+<sup>1</sup> Se istituiscono agenzie delle casse di compensazione cantonali, i Cantoni ne disciplinano i compiti nel decreto cantonale di cui all’articolo 61 capoverso 1 LAVS.[^385]
 
-<sup>2</sup> Se istituiscono agenzie, le casse di compensazione professionali ne disciplinano i compiti nel regolamento della cassa.[^389]
+<sup>2</sup> Se istituiscono agenzie, le casse di compensazione professionali ne disciplinano i compiti nel regolamento della cassa.[^386]
 
 <sup>3</sup> Se a un’agenzia è data la competenza di emanare decisioni in nome della cassa, questa può esigere una copia di ogni decisione, verificare le decisioni e, all’occorrenza, rettificarle.
 
@@ -1538,13 +1586,13 @@ Sono affiliate alla Cassa di compensazione federale l’Amministrazione federale
 
 ###### Art. 118 Persone che non esercitano un’attività lucrativa
 
-<sup>1</sup> Le persone che non esercitano un’attività lucrativa devono pagare i loro contributi alla cassa di compensazione del loro Cantone di domicilio; quelle assicurate in virtù dell’articolo 1*a* capoverso 4 lettera c LAVS sono tuttavia affiliate presso la cassa di compensazione del loro coniuge.[^390]
+<sup>1</sup> Le persone che non esercitano un’attività lucrativa devono pagare i loro contributi alla cassa di compensazione del loro Cantone di domicilio; quelle assicurate in virtù dell’articolo 1*a* capoverso 4 lettera c LAVS sono tuttavia affiliate presso la cassa di compensazione del loro coniuge.[^387]
 
-<sup>2</sup> Gli assicurati considerati persone senza attività lucrativa al più presto a partire dall’anno civile durante il quale hanno compiuto il 58° anno di età restano affiliati alla cassa di compensazione precedentemente competente. La stessa cassa di compensazione è competente anche per la riscossione dei contributi dovuti dai coniugi senza attività lucrativa di tali assicurati.[^391]
+<sup>2</sup> Gli assicurati considerati persone senza attività lucrativa al più presto a partire dall’anno civile durante il quale hanno compiuto il 58° anno di età restano affiliati alla cassa di compensazione precedentemente competente. La stessa cassa di compensazione è competente anche per la riscossione dei contributi dovuti dai coniugi senza attività lucrativa di tali assicurati.[^388]
 
-<sup>3</sup> Gli studenti che non esercitano un’attività lucrativa domiciliati in Svizzera devono pagare i contributi alla cassa di compensazione del Cantone in cui si trova l’istituto degli studi. Gli studenti domiciliati all’estero assicurati in virtù dell’articolo 1*a* capoverso 3 lettera b LAVS pagano i contributi alla Cassa svizzera di compensazione.[^392] [^393]
+<sup>3</sup> Gli studenti che non esercitano un’attività lucrativa domiciliati in Svizzera devono pagare i contributi alla cassa di compensazione del Cantone in cui si trova l’istituto degli studi. Gli studenti domiciliati all’estero assicurati in virtù dell’articolo 1*a* capoverso 3 lettera b LAVS pagano i contributi alla Cassa svizzera di compensazione.[^389] [^390]
 
-<sup>4</sup> Per le persone che non esercitano un’attività lucrativa, ricoverate in uno stabilimento o membri di comunità religiose, l’UFAS può prescrivere che i contributi siano riscossi dalla cassa di compensazione del Cantone in cui si trova lo stabilimento o ha sede la comunità.[^394]
+<sup>4</sup> Per le persone che non esercitano un’attività lucrativa, ricoverate in uno stabilimento o membri di comunità religiose, l’UFAS può prescrivere che i contributi siano riscossi dalla cassa di compensazione del Cantone in cui si trova lo stabilimento o ha sede la comunità.[^391]
 
 ###### Art. 119 Salariati, in casi particolari
 
@@ -1554,7 +1602,7 @@ Sono affiliate alla Cassa di compensazione federale l’Amministrazione federale
 
 ###### Art. 120 Disposizioni particolari
 
-<sup>1</sup> Gli agricoltori e le organizzazioni agricole, membri di un’associazione fondatrice, possono, a loro scelta, affiliarsi alla cassa cantonale di compensazione o alla cassa di compensazione professionale. Si dovranno però in ogni caso regolare i conti con la cassa di compensazione del Cantone di domicilio, quando si tratti di contributi di salariati agricoli per salari dei quali deve essere versato un contributo particolare in conformità della legge federale del 20 giugno 1952[^395] sugli assegni familiari nell’agricoltura (LAF) [^396].[^397]
+<sup>1</sup> Gli agricoltori e le organizzazioni agricole, membri di un’associazione fondatrice, possono, a loro scelta, affiliarsi alla cassa cantonale di compensazione o alla cassa di compensazione professionale. Si dovranno però in ogni caso regolare i conti con la cassa di compensazione del Cantone di domicilio, quando si tratti di contributi di salariati agricoli per salari dei quali deve essere versato un contributo particolare in conformità della legge federale del 20 giugno 1952[^392] sugli assegni familiari nell’agricoltura (LAF) [^393].[^394]
 
 <sup>2</sup> Se un’azienda cantonale o comunale, membro di un’associazione fondatrice, forma una parte dell’amministrazione cantonale o comunale senza essere giuridicamente indipendente, il Cantone o il Comune può decidere di affiliare l’azienda alla cassa cantonale di compensazione o alla cassa di compensazione professionale.
 
@@ -1574,7 +1622,7 @@ Sono affiliate alla Cassa di compensazione federale l’Amministrazione federale
 
 ### II. Cassa competente a fissare e a pagare le rendite
 
-###### Art. 122[^398] Rendite ordinarie in Svizzera
+###### Art. 122[^395] Rendite ordinarie in Svizzera
 
 <sup>1</sup> Le rendite sono fissate e pagate dalla cassa di compensazione che, al verificarsi dell’evento assicurato, era competente a riscuotere i contributi. Se più casse di compensazione erano contemporaneamente competenti, il beneficiario della rendita designerà la cassa che dovrà fissare e pagare la rendita.
 
@@ -1582,71 +1630,71 @@ Sono affiliate alla Cassa di compensazione federale l’Amministrazione federale
 
 <sup>3</sup> I beneficiari di rendite, che ricevono da un datore di lavoro prestazioni periodiche d’assicurazione o di previdenza, possono tuttavia optare per la cassa di compensazione cui è affiliato il datore di lavoro, se costui versa la rendita congiuntamente alle prestazioni assicurative o previdenziali.
 
-###### Art. 123[^399] Rendite ordinarie all’estero
+###### Art. 123[^396] Rendite ordinarie all’estero
 
 <sup>1</sup> Gli aventi diritto che abitano all’estero ricevono le loro rendite dalla Cassa svizzera di compensazione. L’UFAS può consentire eccezioni per i membri di comunità religiose che abitano all’estero.
 
 <sup>2</sup> L’UFAS regola la questione della competenza a pagare le rendite agli aventi diritto che rientrano in Svizzera dopo il verificarsi dell’evento assicurato.
 
-###### Art. 124[^400] Rendite straordinarie
+###### Art. 124[^397] Rendite straordinarie
 
 La cassa cantonale di compensazione del Cantone di domicilio del richiedente è competente per ricevere ed esaminare le domande di rendita, nonché per pagare le rendite straordinarie.
 
-###### Art. 125[^401] Passaggio da una cassa all’altra
+###### Art. 125[^398] Passaggio da una cassa all’altra
 
 Un cambiamento della cassa di compensazione competente a pagare le rendite ha luogo soltanto:
 
 - a. quando il datore di lavoro che versa la rendita è affiliato a un’altra cassa di compensazione;
 - b. quando il beneficiario trasferisce il domicilio dalla Svizzera all’estero o dall’estero in Svizzera;
-- c. quando il beneficiario d’una rendita straordinaria[^402], versata da una cassa cantonale di compensazione, trasferisce il domicilio in un altro Cantone;
-- d.[^403] quando un avente diritto alla rendita beneficia di prestazioni complementari e se l’UFAS ha autorizzato le competenti casse di compensazione a procedere al cambiamento.
+- c. quando il beneficiario d’una rendita straordinaria[^399], versata da una cassa cantonale di compensazione, trasferisce il domicilio in un altro Cantone;
+- d.[^400] quando un avente diritto alla rendita beneficia di prestazioni complementari e se l’UFAS ha autorizzato le competenti casse di compensazione a procedere al cambiamento.
 
-###### Art. 125<sup>bis</sup>[^404] Assegno per grandi invalidi
+###### Art. 125<sup>bis</sup>[^401] Assegno per grandi invalidi
 
 L’assegno per grandi invalidi è stabilito e pagato dalla cassa di compensazione competente per il versamento della rendita di vecchiaia all’avente diritto.
 
-###### Art. 125<sup>ter</sup>[^405] Accrediti per compiti assistenziali
+###### Art. 125<sup>ter</sup>[^402] Accrediti per compiti assistenziali
 
 La cassa cantonale di compensazione del Cantone di domicilio della persona assistita è competente per determinare gli accrediti per compiti assistenziali e iscriverli nel conto individuale della persona che prodiga le cure.
 
-###### Art. 125<sup>quater</sup>[^406] Sostituzione di prestazioni dell’AI con prestazioni dell’AVS
+###### Art. 125<sup>quater</sup>[^403] Sostituzione di prestazioni dell’AI con prestazioni dell’AVS
 
 La fissazione delle prestazioni dell’assicurazione per la vecchiaia e per i superstiti e la notifica delle decisioni nel caso dei beneficiari di prestazioni dell’assicurazione per l’invalidità che riscuotono anticipatamente la rendita di vecchiaia secondo l’articolo 40 capoverso 1 LAVS o raggiungono l’età di riferimento secondo l’articolo 21 capoverso 1 LAVS sono di competenza della cassa di compensazione che ha versato fino a quel momento le prestazioni dell’assicurazione per l’invalidità.
 
 ### III. ...
 
-###### Art. 126[^407]
+###### Art. 126[^404]
 
-###### Art. 127[^408]
+###### Art. 127[^405]
 
 ## G. Compiti delle casse di compensazione
 
-###### Art. 128[^409]
+###### Art. 128[^406]
 
 ###### Art. 129 Controllo dell’assoggettamento di tutte le persone tenute a pagare i contributi
 
-<sup>1</sup> Le casse di compensazione professionali hanno l’obbligo di notificare l’affiliazione delle persone tenute al pagamento dei contributi alla cassa di compensazione del Cantone dove la persona assoggettata al pagamento dei contributi ha eletto domicilio. L’UFAS regola la procedura di notifica.[^410]
+<sup>1</sup> Le casse di compensazione professionali hanno l’obbligo di notificare l’affiliazione delle persone tenute al pagamento dei contributi alla cassa di compensazione del Cantone dove la persona assoggettata al pagamento dei contributi ha eletto domicilio. L’UFAS regola la procedura di notifica.[^407]
 
 <sup>2</sup> L’UFAS può prescrivere alle casse di compensazione cantonali controlli particolari dell’assoggettamento di tutte le persone tenute a pagare i contributi conformemente all’articolo 63 capoverso 2 LAVS.
 
-###### Art. 130[^411] Condizioni per la delega[^412] di altri compiti
+###### Art. 130[^408] Condizioni per la delega[^409] di altri compiti
 
 <sup>1</sup>
 
-I Cantoni e le associazioni professionali fondatrici possono delegare[^413] alle casse di compensazione:
+I Cantoni e le associazioni professionali fondatrici possono delegare[^410] alle casse di compensazione:
 
 - a. compiti inerenti all’assicurazione sociale;
 - b. compiti che servono alla previdenza professionale e sociale;
 - c. compiti che servono alla formazione e al perfezionamento professionale; oppure
-- d. ulteriori compiti senza scopo di lucro che vanno a beneficio dei Cantoni o delle associazioni professionali fondatrici.[^414]
+- d. ulteriori compiti senza scopo di lucro che vanno a beneficio dei Cantoni o delle associazioni professionali fondatrici.[^411]
 
-<sup>2</sup> Se delegano compiti alle casse di compensazione, i Cantoni disciplinano esplicitamente, in appositi decreti cantonali, la revisione e la presentazione dei rapporti.[^415]
+<sup>2</sup> Se delegano compiti alle casse di compensazione, i Cantoni disciplinano esplicitamente, in appositi decreti cantonali, la revisione e la presentazione dei rapporti.[^412].
 
-###### Art. 131[^416] Procedura per la delega di altri compiti
+###### Art. 131[^413] Procedura per la delega di altri compiti
 
 <sup>1</sup> I Cantoni e le associazioni fondatrici, che intendono delegare altri compiti alle loro casse di compensazione, devono presentare domanda scritta all’UFAS, precisando i nuovi compiti e i provvedimenti organizzativi previsti.
 
-<sup>1bis</sup> I Cantoni che intendono delegare altri compiti a tutte le casse di compensazione attive sul loro territorio devono presentare un’unica domanda scritta all’UFAS, precisando i nuovi compiti e i provvedimenti organizzativi previsti.[^417]
+<sup>1bis</sup> I Cantoni che intendono delegare altri compiti a tutte le casse di compensazione attive sul loro territorio devono presentare un’unica domanda scritta all’UFAS, precisando i nuovi compiti e i provvedimenti organizzativi previsti.[^414]
 
 <sup>2</sup> L’UFAS decide le domande. Esso può sottoporre a determinate condizioni l’autorizzazione di delegare altri compiti alle casse di compensazione.
 
@@ -1654,37 +1702,37 @@ I Cantoni e le associazioni professionali fondatrici possono delegare[^413] alle
 
 ###### Art. 132 Disposizioni particolari
 
-<sup>1</sup> Le casse di compensazione ricevono un’indennità per l’adempimento dei compiti loro delegati. Per coprire le spese di amministrazione derivanti dall’adempimento di tali compiti non possono essere impiegati né i contributi per le spese di amministrazione né i sussidi per le spese di amministrazione prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti secondo l’articolo 69 LAVS.[^418]
+<sup>1</sup> Le casse di compensazione ricevono un’indennità per l’adempimento dei compiti loro delegati. Per coprire le spese di amministrazione derivanti dall’adempimento di tali compiti non possono essere impiegati né i contributi per le spese di amministrazione né i sussidi per le spese di amministrazione prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti secondo l’articolo 69 LAVS.[^415]
 
-<sup>2</sup> Le revisioni delle casse secondo l’articolo 68*a* LAVS devono essere estese anche agli altri compiti delegati alle casse, per quanto ciò sia necessario per la revisione della cassa di compensazione relativa all’applicazione dell’assicurazione per la vecchiaia e per i superstiti. Se parte di questi compiti è stata delegata a un datore di lavoro, il controllo dei datori di lavoro secondo l’articolo 68*b* LAVS si estende pure all’adempimento di tali compiti.[^419]
+<sup>2</sup> Le revisioni delle casse secondo l’articolo 68*a* LAVS devono essere estese anche agli altri compiti delegati alle casse, per quanto ciò sia necessario per la revisione della cassa di compensazione relativa all’applicazione dell’assicurazione per la vecchiaia e per i superstiti. Se parte di questi compiti è stata delegata a un datore di lavoro, il controllo dei datori di lavoro secondo l’articolo 68*b* LAVS si estende pure all’adempimento di tali compiti.[^416]
 
-###### Art. 132<sup>bis</sup>[^420] Esecuzione tramite terzi di compiti incombenti alle casse di compensazione
+###### Art. 132<sup>bis</sup>[^417] Esecuzione tramite terzi di compiti incombenti alle casse di compensazione
 
-<sup>1</sup> L’approvazione per l’esecuzione di determinati compiti spettanti alle casse di compensazione tramite terzi, prevista all’articolo 63*b* capoverso 1 LAVS, è data dall’UFAS.[^421]
+<sup>1</sup> L’approvazione per l’esecuzione di determinati compiti spettanti alle casse di compensazione tramite terzi, prevista all’articolo 63*b* capoverso 1 LAVS, è data dall’UFAS.[^418]
 
 <sup>2</sup> La domanda deve essere presentata dal Cantone o dall’associazione fondatrice e deve descrivere con esattezza i compiti da eseguire, i provvedimenti da prendere in vista del mantenimento dell’obbligo del segreto e della custodia degli atti e enunciare i principi determinanti la rimunerazione per l’adempimento dei compiti.
 
 <sup>3</sup> L’UFAS può revocare l’autorizzazione se l’esecuzione dei compiti tramite terzi ostacola o compromette l’applicazione regolare dell’assicurazione per la vecchiaia e per i superstiti.
 
-###### Art. 132<sup>ter</sup>[^422] Emolumenti
+###### Art. 132<sup>ter</sup>[^419] Emolumenti
 
 <sup>1</sup> Le informazioni fornite dall’UCC, dalle casse di compensazione e dalle loro agenzie agli assicurati o alle persone soggette all’obbligo contributivo sono per principio gratuite.
 
-<sup>2</sup> Se per poter fornire queste informazioni sono necessarie ricerche speciali o altri lavori che implicano delle spese, si può percepire un emolumento, applicando per analogia l’articolo 16 dell’ordinanza del 10 settembre 1969[^423] sulle tasse e spese nella procedura amministrativa.
+<sup>2</sup> Se per poter fornire queste informazioni sono necessarie ricerche speciali o altri lavori che implicano delle spese, si può percepire un emolumento, applicando per analogia l’articolo 16 dell’ordinanza del 10 settembre 1969[^420] sulle tasse e spese nella procedura amministrativa.
 
-###### Art. 132<sup>quater</sup>[^424] Sistema di gestione dei rischi
+###### Art. 132<sup>quater</sup>[^421] Sistema di gestione dei rischi
 
 <sup>1</sup> La direzione della cassa documenta sistematicamente in un elenco i rischi e la loro valutazione nonché le decisioni su come affrontarli.
 
 <sup>2</sup> Il comitato direttivo della cassa o la commissione amministrativa approva annualmente l’elenco dei rischi e, se del caso, ordina l’adozione di provvedimenti.
 
-###### Art. 132<sup>quinquies</sup>[^425] Sistema di gestione della qualità
+###### Art. 132<sup>quinquies</sup>[^422] Sistema di gestione della qualità
 
 <sup>1</sup> La direzione della cassa stabilisce per scritto l’impostazione e gli obiettivi della gestione della qualità.
 
 <sup>2</sup> Il comitato direttivo della cassa o la commissione amministrativa approva una volta l’anno lo stato di attuazione della gestione della qualità e, se del caso, ordina l’adozione di provvedimenti.
 
-###### Art. 132<sup>sexies</sup>[^426] Sistema di controllo interno
+###### Art. 132<sup>sexies</sup>[^423] Sistema di controllo interno
 
 <sup>1</sup> La direzione della cassa stabilisce per scritto l’impostazione del sistema di controllo interno. Esso deve comprendere tutti i settori di attività.
 
@@ -1692,7 +1740,7 @@ I Cantoni e le associazioni professionali fondatrici possono delegare[^413] alle
 
 <sup>3</sup> Il comitato direttivo della cassa o la commissione amministrativa approva annualmente il sistema di controllo interno e, se del caso, ordina l’adozione di provvedimenti.
 
-###### Art. 132<sup>septies</sup>[^427] Garanzia di un’attività irreprensibile
+###### Art. 132<sup>septies</sup>[^424] Garanzia di un’attività irreprensibile
 
 <sup>1</sup> Il competente organo di nomina emana le prescrizioni sulla garanzia di un’attività irreprensibile delle persone di cui all’articolo 66*a* LAVS.
 
@@ -1706,17 +1754,17 @@ Occorre in particolare tenere conto di:
 
 <sup>3</sup> Il competente organo di nomina valuta il rispetto delle prescrizioni a intervalli regolari, ma almeno ogni cinque anni.
 
-###### Art. 132<sup>octies</sup>[^428] Relazioni d’interesse
+###### Art. 132<sup>octies</sup>[^425] Relazioni d’interesse
 
 <sup>1</sup> Le relazioni d’interesse delle persone di cui all’articolo 66*a* LAVS devono essere rilevate dal competente organo di nomina, documentate presso la cassa di compensazione e verificate annualmente.
 
 <sup>2</sup> La cassa di compensazione può pubblicare le relazioni d’interesse.
 
-## H. Numero AVS[^429]
+## H. Numero AVS[^426]
 
-### I. Caratteristiche e assegnazione[^430]
+### I. Caratteristiche e assegnazione[^427]
 
-###### Art. 133[^431] Numero AVS
+###### Art. 133[^428] Numero AVS
 
 Il numero AVS ha 13 cifre. Esso si compone di:
 
@@ -1724,7 +1772,7 @@ Il numero AVS ha 13 cifre. Esso si compone di:
 - b. un numero a nove cifre impiegato esclusivamente per una determinata persona figurante nel registro dell’AVS, ma che non permette di risalire alla sua identità;
 - c. un numero di controllo.
 
-###### Art. 133<sup>bis</sup>[^432] Assegnazione
+###### Art. 133<sup>bis</sup>[^429] Assegnazione
 
 <sup>1</sup> L’assegnazione del numero AVS è di competenza dell’UCC.
 
@@ -1734,7 +1782,7 @@ Il numero AVS è assegnato in modo automatizzato non appena:
 
 - a. è comunicata la documentazione di una nascita nella banca dati elettronica centrale Infostar; oppure
 - b.
-  la Segreteria di Stato della migrazione[^433] ha comunicato i dati di cui all’articolo 13 capoverso 1 lettera a dell’ordinanza SIMIC del 12 aprile 2006[^434], necessari per la corretta assegnazione del numero da parte dell’UCC, relativi a:
+  la Segreteria di Stato della migrazione[^430] ha comunicato i dati di cui all’articolo 13 capoverso 1 lettera a dell’ordinanza SIMIC del 12 aprile 2006[^431], necessari per la corretta assegnazione del numero da parte dell’UCC, relativi a:
   - 1. persone cui è stato rilasciato per la prima volta un permesso di dimora di durata superiore a quattro mesi (settore degli stranieri),
   - 2. persone che dimorano in Svizzera (settore dell’asilo).
 
@@ -1753,19 +1801,19 @@ L’UCC può esigere i dati seguenti:
 - g. cittadinanza;
 - h. vecchio numero AVS;
 - i. cognomi e nomi dei genitori;
-- j.[^435] data del decesso.
+- j.[^432] data del decesso.
 
 <sup>5</sup> Prima di assegnare il numero, l’UCC può confrontare i dati di vari servizi ed istituzioni tenuti o autorizzati ad utilizzare sistematicamente il numero AVS.
 
 <sup>6</sup> Se i dati personali comunicati non bastano per assegnare il numero AVS, l’UCC e il servizio o l’istituzione interessati si accordano sugli ulteriori dati da fornire. Se non si giunge a un’intesa, l’UCC stabilisce quali ulteriori dati debbano essere comunicati. Nel farlo tiene in considerazione il probabile onere amministrativo.
 
-###### Art. 134[^436]
+###### Art. 134[^433]
 
-### II. Utilizzazione sistematica del numero AVS al di fuori dell’AVS[^437]
+### II. Utilizzazione sistematica del numero AVS al di fuori dell’AVS[^434]
 
-###### Art. 134<sup>bis</sup> [^438]
+###### Art. 134<sup>bis</sup> [^435]
 
-###### Art. 134<sup>ter</sup>[^439] Annuncio dell’utilizzazione sistematica del numero AVS
+###### Art. 134<sup>ter</sup>[^436] Annuncio dell’utilizzazione sistematica del numero AVS
 
 <sup>1</sup> Le autorità, organizzazioni e persone autorizzate conformemente all’articolo 153*c* capoverso 1 LAVS a utilizzare sistematicamente il numero AVS annunciano tale utilizzazione all’UCC. Possono effettuare un annuncio collettivo.
 
@@ -1779,9 +1827,9 @@ L’annuncio comprende in particolare:
 
 <sup>3</sup> Qualsiasi modifica dei dati indicati nell’annuncio deve essere comunicata immediatamente all’UCC.
 
-###### Art. 134<sup>quater</sup>[^440] Comunicazione e verifica del numero AVS
+###### Art. 134<sup>quater</sup>[^437] Comunicazione e verifica del numero AVS
 
-<sup>1</sup> L’UCC comunica il numero AVS a Infostar, SIMIC, E-VERA e Ordipro subito dopo la sua assegnazione, mediante procedura elettronica automatizzata.[^441]
+<sup>1</sup> L’UCC comunica il numero AVS a Infostar, SIMIC, E-VERA e Ordipro subito dopo la sua assegnazione, mediante procedura elettronica automatizzata.[^438]
 
 <sup>2</sup> Elabora una procedura standard che consenta la comunicazione e la verifica del numero AVS per interi complessi di dati.
 
@@ -1793,7 +1841,7 @@ L’annuncio comprende in particolare:
 
 <sup>6</sup> In casi individuali, il numero AVS è comunicato e verificato su richiesta.
 
-###### Art. 134<sup>quinquies</sup>[^442] Misure per garantire l’utilizzazione del numero AVS corretto
+###### Art. 134<sup>quinquies</sup>[^439] Misure per garantire l’utilizzazione del numero AVS corretto
 
 <sup>1</sup>
 
@@ -1806,52 +1854,52 @@ Il numero AVS può essere registrato automaticamente in una banca dati se è sta
 
 <sup>3</sup> Le autorità, organizzazioni e persone autorizzate a utilizzare sistematicamente il numero AVS sono tenute a far verificare periodicamente dall’UCC la correttezza di tutti i numeri AVS e dei relativi dati personali registrati nelle loro banche dati mediante una delle procedure di cui all’articolo 134<sup>quater</sup> capoverso 2 o 4.
 
-###### Art. 134<sup>sexies</sup>a 134<sup>octies</sup>[^443]
+###### Art. 134<sup>sexies</sup>a 134<sup>octies</sup>[^440]
 
-## H<sup>bis</sup>. Certificato di assicurazione e conto individuale[^444]
+## H<sup>bis</sup>. Certificato di assicurazione e conto individuale[^441]
 
-###### Art. 135[^445]
+###### Art. 135[^442]
 
-###### Art. 135<sup>bis</sup>[^446] Certificato di assicurazione
+###### Art. 135<sup>bis</sup>[^443] Certificato di assicurazione
 
 <sup>1</sup> Ogni assicurato può esigere dalla cassa di compensazione competente il rilascio di un certificato di assicurazione. Questo contiene il numero AVS, il cognome, i nomi e la data di nascita.
 
 <sup>2</sup> Se la cassa di compensazione chiede l’assegnazione di un numero AVS, il certificato di assicurazione è rilasciato d’ufficio.
 
-###### Art. 136[^447]
+###### Art. 136[^444]
 
-###### Art. 137[^448] Conto individuale
+###### Art. 137[^445] Conto individuale
 
 Ogni cassa di compensazione tiene, sotto il numero AVS, un conto individuale dei redditi da attività lucrativa sui quali le sono stati versati contributi.
 
-###### Art. 138[^449] Redditi da registrare
+###### Art. 138[^446] Redditi da registrare
 
-<sup>1</sup> Vanno registrati i redditi provenienti da un’attività lucrativa conformemente all’articolo 30<sup>ter</sup> capoverso 2 LAVS.[^450]
+<sup>1</sup> Vanno registrati i redditi provenienti da un’attività lucrativa conformemente all’articolo 30<sup>ter</sup> capoverso 2 LAVS.[^447]
 
 <sup>2</sup> I redditi dei salariati il cui datore di lavoro non è tenuto a pagare i contributi come pure quelli delle persone che esercitano un’attività lucrativa indipendente e delle persone che non esercitano un’attività lucrativa, sono registrati solo nella misura in cui su essi sono stati pagati contributi.
 
-<sup>3</sup> Quando un danno derivante dal mancato pagamento di contributi è stato risarcito in virtù dell’articolo 78 capoverso 1 LPGA o degli articoli 52 o 70 LAVS, i redditi dell’attività lucrativa sono iscritti nei conti individuali degli assicurati.[^451]
+<sup>3</sup> Quando un danno derivante dal mancato pagamento di contributi è stato risarcito in virtù dell’articolo 78 capoverso 1 LPGA o degli articoli 52 o 70 LAVS, i redditi dell’attività lucrativa sono iscritti nei conti individuali degli assicurati.[^448]
 
-###### Art. 139[^452] Periodo di registrazione
+###### Art. 139[^449] Periodo di registrazione
 
 Di regola, la registrazione nel conto individuale di un assicurato ha luogo una volta all’anno.
 
-###### Art. 140[^453] Contenuto della registrazione
+###### Art. 140[^450] Contenuto della registrazione
 
 <sup>1</sup>
 
 La registrazione comprende:
 
 - a. il numero dell’assicurato;
-- b.[^454] il numero d’identificazione delle imprese, il numero amministrativo o il numero di conteggio della persona tenuta a pagare i contributi che ha regolato il conto dei contributi con la cassa di compensazione o il numero AVS del coniuge il cui reddito è stato ripartito;
-- c.[^455] un numero chiave indicante il genere di registrazione sul conto individuale;
-- d.[^456] l’anno di contribuzione e la durata contributiva in mesi;
+- b.[^451] il numero d’identificazione delle imprese, il numero amministrativo o il numero di conteggio della persona tenuta a pagare i contributi che ha regolato il conto dei contributi con la cassa di compensazione o il numero AVS del coniuge il cui reddito è stato ripartito;
+- c.[^452] un numero chiave indicante il genere di registrazione sul conto individuale;
+- d.[^453] l’anno di contribuzione e la durata contributiva in mesi;
 - e. il reddito annuo in franchi;
-- f.[^457] le indicazioni necessarie alla determinazione dell’importo dell’accredito per compiti assistenziali.
+- f.[^454] le indicazioni necessarie alla determinazione dell’importo dell’accredito per compiti assistenziali.
 
-<sup>2</sup> Le iscrizioni nei conti individuali sono riportate su un elenco e annunciate all’UCC ogni mese nell’anno successivo al periodo di conteggio, la prima volta entro il 31 marzo e l’ultima volta entro il 31 ottobre.[^458]
+<sup>2</sup> Le iscrizioni nei conti individuali sono riportate su un elenco e annunciate all’UCC ogni mese nell’anno successivo al periodo di conteggio, la prima volta entro il 31 marzo e l’ultima volta entro il 31 ottobre.[^455]
 
-###### Art. 140<sup>bis</sup>[^459] Registrazione del reddito da attività dipendente
+###### Art. 140<sup>bis</sup>[^456] Registrazione del reddito da attività dipendente
 
 <sup>1</sup> Se le condizioni di cui all’articolo 30<sup>ter</sup> capoverso 3 lettera b LAVS sono adempiute, la cassa di compensazione, previa richiesta scritta della persona assicurata, registra il reddito da attività dipendente sotto l’anno in cui l’attività è stata esercitata. La richiesta può essere inoltrata fino all’insorgere del caso assicurativo.
 
@@ -1859,15 +1907,15 @@ La registrazione comprende:
 
 ###### Art. 141 Estratti di conti
 
-<sup>1</sup> L’assicurato ha il diritto di esigere da ogni cassa di compensazione che tiene per lui un conto individuale un estratto delle registrazioni ivi fatte, con indicazione degli eventuali datori di lavoro. L’estratto di conto è rilasciato gratuitamente.[^460]
+<sup>1</sup> L’assicurato ha il diritto di esigere da ogni cassa di compensazione che tiene per lui un conto individuale un estratto delle registrazioni ivi fatte, con indicazione degli eventuali datori di lavoro. L’estratto di conto è rilasciato gratuitamente.[^457]
 
-<sup>1bis</sup> L’assicurato può chiedere inoltre alla cassa di compensazione competente per la riscossione dei contributi, o a un’altra cassa di compensazione, estratti di tutti i conti individuali tenuti per lui da ogni singola cassa di compensazione. Gli assicurati all’estero indirizzano la domanda alla Cassa svizzera di compensazione.[^461]
+<sup>1bis</sup> L’assicurato può chiedere inoltre alla cassa di compensazione competente per la riscossione dei contributi, o a un’altra cassa di compensazione, estratti di tutti i conti individuali tenuti per lui da ogni singola cassa di compensazione. Gli assicurati all’estero indirizzano la domanda alla Cassa svizzera di compensazione.[^458]
 
-<sup>2</sup> L’assicurato può chiedere alla cassa di compensazione una rettificazione dell’estratto entro 30 giorni dal ricevimento. La cassa di compensazione si pronuncia mediante decisione.[^462]
+<sup>2</sup> L’assicurato può chiedere alla cassa di compensazione una rettificazione dell’estratto entro 30 giorni dal ricevimento. La cassa di compensazione si pronuncia mediante decisione.[^459]
 
-<sup>3</sup> Se non è domandato nessun estratto del conto o nessuna rettificazione, o se la richiesta di rettificazione è stata respinta, la rettificazione delle registrazioni fatte nel conto individuale può essere richiesta, al momento in cui si verifica l’evento assicurato, soltanto quando gli errori di registrazione siano evidenti o debitamente provati.[^463]
+<sup>3</sup> Se non è domandato nessun estratto del conto o nessuna rettificazione, o se la richiesta di rettificazione è stata respinta, la rettificazione delle registrazioni fatte nel conto individuale può essere richiesta, al momento in cui si verifica l’evento assicurato, soltanto quando gli errori di registrazione siano evidenti o debitamente provati.[^460]
 
-## H<sup>ter</sup>.[^464] Sistemi d’informazione per l’esecuzione di convenzioni internazionali
+## H<sup>ter</sup>.[^461] Sistemi d’informazione per l’esecuzione di convenzioni internazionali
 
 ### I. Sistema d’informazione destinato alla determinazione delle prestazioni previste in virtù di convenzioni internazionali
 
@@ -1879,7 +1927,7 @@ La registrazione comprende:
 
 <sup>3</sup> Il sistema d’informazione è messo a disposizione dall’UCC.
 
-<sup>4</sup> Le casse di compensazione e gli uffici AI registrano nel sistema d’informazione tutti i dati prescritti per la determinazione delle prestazioni secondo gli atti giuridici dell’Unione europea menzionati nell’allegato II sezione A punti 1–4 e sezione B dell’Accordo del 21 giugno 1999[^465] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (atti giuridici dell’Unione europea), nella loro versione vincolante per la Svizzera, e secondo altre convenzioni internazionali.
+<sup>4</sup> Le casse di compensazione e gli uffici AI registrano nel sistema d’informazione tutti i dati prescritti per la determinazione delle prestazioni secondo gli atti giuridici dell’Unione europea menzionati nell’allegato II sezione A punti 1–4 e sezione B dell’Accordo del 21 giugno 1999[^462] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (atti giuridici dell’Unione europea), nella loro versione vincolante per la Svizzera, e secondo altre convenzioni internazionali.
 
 <sup>5</sup> L’UCC può registrare tutti i dati nel sistema d’informazione. Le casse di compensazione e gli uffici AI possono registrare soltanto i dati che rientrano nel proprio ambito di competenza.
 
@@ -1921,7 +1969,7 @@ Nel sistema d’informazione nell’ambito dell’assoggettamento assicurativo s
 
 <sup>2</sup> Le casse di compensazione e l’organismo di collegamento possono trattare i dati nell’ambito dei loro compiti legali. I datori di lavoro e gli assicurati possono registrare e consultare i dati.
 
-## H<sup>quater</sup>.[^466] Sistema d’informazione per la trasmissione di richieste
+## H<sup>quater</sup>.[^463] Sistema d’informazione per la trasmissione di richieste
 
 ###### Art. 141<sup>sexies</sup>
 
@@ -1931,13 +1979,13 @@ Nel sistema d’informazione nell’ambito dell’assoggettamento assicurativo s
 
 <sup>3</sup> Il sistema d’informazione contiene tutti i dati necessari per rivendicare il diritto alle prestazioni che sono stati registrati direttamente dai richiedenti.
 
-## H<sup>quinquies</sup>.[^467] Obbligo di comunicazione in caso di danni ai sistemi d’informazione
+## H<sup>quinquies</sup>.[^464] Obbligo di comunicazione in caso di danni ai sistemi d’informazione
 
 ###### Art. 141<sup>septies</sup>
 
 <sup>1</sup> Gli organi esecutivi comunicano immediatamente all’UFAS eventuali danni e limitazioni significative nel funzionamento dei sistemi, in particolare in seguito a un ciberincidente, e gli fanno rapporto sulla loro risoluzione.
 
-<sup>2</sup> Le comunicazioni secondo il capoverso 1 non sostituiscono le notifiche di violazioni della sicurezza dei dati all’Incaricato federale della protezione dei dati e della trasparenza secondo la legge del 25 settembre 2020[^468] sulla protezione dei dati o alle autorità cantonali preposte alla protezione dei dati secondo le leggi cantonali in materia di protezione dei dati.
+<sup>2</sup> Le comunicazioni secondo il capoverso 1 non sostituiscono le notifiche di violazioni della sicurezza dei dati all’Incaricato federale della protezione dei dati e della trasparenza secondo la legge del 25 settembre 2020[^465] sulla protezione dei dati o alle autorità cantonali preposte alla protezione dei dati secondo le leggi cantonali in materia di protezione dei dati.
 
 ## J. Regolamento dei conti e dei pagamenti
 
@@ -1945,79 +1993,79 @@ Nel sistema d’informazione nell’ambito dell’assoggettamento assicurativo s
 
 ###### Art. 142 Estensione
 
-<sup>1</sup> L’obbligo del regolamento dei pagamenti e dei conti si estende a tutti i contributi dovuti da chi è tenuto a pagarli sia come assicurato, sia come datore di lavoro; esso si estende anche ai contributi alle spese di amministrazione. I contributi devono, di regola, essere compensati con le rendite alle quali la persona tenuta a pagare i contributi aveva diritto durante il periodo di conteggio o con quelle che essa ha pagato ai suoi salariati nel corso di tale periodo. ...[^469]
+<sup>1</sup> L’obbligo del regolamento dei pagamenti e dei conti si estende a tutti i contributi dovuti da chi è tenuto a pagarli sia come assicurato, sia come datore di lavoro; esso si estende anche ai contributi alle spese di amministrazione. I contributi devono, di regola, essere compensati con le rendite alle quali la persona tenuta a pagare i contributi aveva diritto durante il periodo di conteggio o con quelle che essa ha pagato ai suoi salariati nel corso di tale periodo. ...[^466]
 
-<sup>2</sup> Se alla cassa di compensazione sono stati delegati altri compiti conformemente all’articolo 63*a* capoverso 1 LAVS, i contributi necessari per tale scopo e le prestazioni fatte possono, con l’approvazione dell’UFAS, essere compresi nel conteggio, a condizione che ciò non complichi il regolamento dei conti.[^470]
+<sup>2</sup> Se alla cassa di compensazione sono stati delegati altri compiti conformemente all’articolo 63*a* capoverso 1 LAVS, i contributi necessari per tale scopo e le prestazioni fatte possono, con l’approvazione dell’UFAS, essere compresi nel conteggio, a condizione che ciò non complichi il regolamento dei conti.[^467]
 
-<sup>3</sup> ...[^471]
+<sup>3</sup> ...[^468]
 
-###### Art. 143[^472] Forme di conteggio e iscrizione dei salari[^473]
+###### Art. 143[^469] Forme di conteggio e iscrizione dei salari[^470]
 
-<sup>1</sup> Le casse di compensazione stabiliscono in quale forma, secondo l’articolo 36, i datori di lavoro devono allestire il conteggio. Esse mettono a disposizione dei datori di lavoro i necessari strumenti e, ove occorra, li aiutano a compilare la dichiarazione. È fatto salvo l’articolo 210.[^474]
+<sup>1</sup> Le casse di compensazione stabiliscono in quale forma, secondo l’articolo 36, i datori di lavoro devono allestire il conteggio. Esse mettono a disposizione dei datori di lavoro i necessari strumenti e, ove occorra, li aiutano a compilare la dichiarazione. È fatto salvo l’articolo 210.[^471]
 
-<sup>2</sup> I datori di lavoro devono iscrivere, in modo continuo, i salari e le altre indicazioni richieste per la tenuta dei conti individuali, nella misura in cui tali iscrizioni sono necessarie per i conteggi e per eseguire le verificazioni dei datori di lavoro.[^475]
+<sup>2</sup> I datori di lavoro devono iscrivere, in modo continuo, i salari e le altre indicazioni richieste per la tenuta dei conti individuali, nella misura in cui tali iscrizioni sono necessarie per i conteggi e per eseguire le verificazioni dei datori di lavoro.[^472]
 
-<sup>3</sup> I datori di lavoro dichiarano alle casse di compensazione i vantaggi valutabili in denaro derivanti dalle partecipazioni di collaboratore, secondo i tempi e i modi previsti dalle autorità fiscali, allegando copia delle attestazioni che devono inoltrare conformemente alle disposizioni dell’ordinanza del 27 giugno 2012[^476] sulle partecipazioni di collaboratore.[^477]
+<sup>3</sup> I datori di lavoro dichiarano alle casse di compensazione i vantaggi valutabili in denaro derivanti dalle partecipazioni di collaboratore, secondo i tempi e i modi previsti dalle autorità fiscali, allegando copia delle attestazioni che devono inoltrare conformemente alle disposizioni dell’ordinanza del 27 giugno 2012[^473] sulle partecipazioni di collaboratore.[^474]
 
-###### Art. 144[^478] Controllo dei conti e dei pagamenti
+###### Art. 144[^475] Controllo dei conti e dei pagamenti
 
-La cassa di compensazione comunica a ogni persona tenuta a pagare i contributi e a regolare i conti con essa il relativo numero d’identificazione delle imprese o numero amministrativo, oppure le attribuisce un numero di conteggio. La cassa di compensazione tiene un registro di queste persone.[^479]
+La cassa di compensazione comunica a ogni persona tenuta a pagare i contributi e a regolare i conti con essa il relativo numero d’identificazione delle imprese o numero amministrativo, oppure le attribuisce un numero di conteggio. La cassa di compensazione tiene un registro di queste persone.[^476]
 
 ### II. ...
 
-###### Art. 145 e 146[^480]
+###### Art. 145 e 146[^477]
 
 ### III. Movimento di fondi delle casse di compensazione
 
 ###### Art. 147 Regola
 
-<sup>1</sup> Il traffico dei pagamenti delle casse di compensazione deve essere fatto, per quanto possibile, mediante girata su un conto postale o bancario.[^481]
+<sup>1</sup> Il traffico dei pagamenti delle casse di compensazione deve essere fatto, per quanto possibile, mediante girata su un conto postale o bancario.[^478]
 
 <sup>2</sup> Le casse di compensazione possono disporre di denaro liquido soltanto nella misura necessaria per coprire le spese minute.
 
-###### Art. 148[^482] Consegna degli importi disponibili
+###### Art. 148[^479] Consegna degli importi disponibili
 
 Le casse di compensazione versano ogni giorno all’UCC, in importi arrotondati, i contributi sociali riscossi in virtù del diritto federale. L’UFAS emana le istruzioni sulle modalità del movimento di fondi, d’intesa con l’UCC.
 
-###### Art. 148<sup>bis</sup>[^483] Registro sul movimento di fondi
+###### Art. 148<sup>bis</sup>[^480] Registro sul movimento di fondi
 
 Le casse di compensazione tengono un registro sulla determinazione delle loro disponibilità e sugli importi versati all’UCC.
 
-###### Art. 149[^484] Fabbisogno in denaro
+###### Art. 149[^481] Fabbisogno in denaro
 
 <sup>1</sup> L’UCC mette a disposizione delle casse di compensazione, in tempo utile, mediante un importo arrotondato, le somme necessarie al pagamento principale delle rendite.
 
 <sup>2</sup> Le casse di compensazione che necessitano di somme supplementari per il pagamento di altre prestazioni fondate sul diritto federale, devono inoltrare richiesta all’UCC.
 
-###### Art. 149<sup>bis</sup>[^485] Mutui
+###### Art. 149<sup>bis</sup>[^482] Mutui
 
 Se si avverano circostanze particolari, alle casse di compensazione possono essere concessi per la momentanea copertura delle spese di amministrazione mutui prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti. Le relative domande devono essere indirizzate all’UFAS. Detto Ufficio può subordinare il suo consenso a determinate condizioni ed esigere garanzie.
 
 ### IV. Contabilità delle casse di compensazione
 
-###### Art. 150[^486] Norma
+###### Art. 150[^483] Norma
 
 La contabilità delle casse di compensazione riguardante l’assicurazione per la vecchiaia e per i superstiti deve indicare tutti i movimenti relativi ai regolamenti dei conti e dei pagamenti nonché quelli del conto d’esercizio e, in ogni momento, lo stato dei crediti e dei debiti della cassa di compensazione. Per i contributi e le prestazioni non sono necessari né ratei o risconti né accantonamenti.
 
-###### Art. 151[^487]
+###### Art. 151[^484]
 
-###### Art. 152[^488] Conti correnti
+###### Art. 152[^485] Conti correnti
 
 <sup>1</sup> Le casse di compensazione tengono un conto contributi per ogni persona obbligata a pagare i contributi e che regola i conti con esse.
 
 <sup>2</sup> Il conto contributi deve indicare se la persona tenuta a pagare i contributi ha adempito l’obbligo di regolare i conti e i pagamenti nonché quali sono i suoi crediti o debiti verso la cassa.
 
-###### Art. 153[^489]
+###### Art. 153[^486]
 
-###### Art. 154[^490] Piano contabile e prescrizioni sulla tenuta dei conti
+###### Art. 154[^487] Piano contabile e prescrizioni sulla tenuta dei conti
 
 L’UFAS fissa, d’intesa con l’UCC, il piano dei conti per la contabilità delle casse di compensazione ed emana le necessarie istruzioni sulla tenuta dei conti.
 
-###### Art. 155[^491] Bilancio e conto d’esercizio
+###### Art. 155[^488] Bilancio e conto d’esercizio
 
 Le casse di compensazione devono presentare all’UCC, entro il 20 del mese successivo, un bilancio mensile con il conto d’esercizio e, entro il 20 febbraio dell’anno seguente, un bilancio e un conto d’esercizio annui comprendenti i bilanci e i conti d’esercizio mensili per i mesi da gennaio a dicembre.
 
-###### Art. 155a[^492] Conto d’amministrazione degli istituti delle assicurazioni sociali
+###### Art. 155a[^489] Conto d’amministrazione degli istituti delle assicurazioni sociali
 
 <sup>1</sup> Se vi è un istituto delle assicurazioni sociali secondo l’articolo 61 capoverso 1<sup>bis</sup> LAVS, questo deve tenere un bilancio e un conto d’amministrazione separati per ciascuna unità organizzativa e per l’organo direttivo sovraordinato, se ve n’è uno.
 
@@ -2035,24 +2083,25 @@ Le casse di compensazione devono presentare all’UCC, entro il 20 del mese succ
 
 ## K. Copertura delle spese di amministrazione
 
-###### Art. 157[^493] Aliquote massime dei contributi alle spese di amministrazione
+###### Art. 157[^490] Aliquote massime dei contributi alle spese di amministrazione
 
 Il DFI fissa, per tutte le casse di compensazione, su proposta della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità, le aliquote massime dei contributi alle spese di amministrazione dovuti dai datori di lavoro, dalle persone che esercitano un’attività lucrativa indipendente, dai lavoratori i cui datori di lavoro non sono tenuti a pagare i contributi e dalle persone che non esercitano un’attività lucrativa.
 
-###### Art. 158[^494] Sussidi del Fondo di compensazione per le spese di amministrazione delle casse di compensazione
+###### Art. 158[^491] Sussidi del Fondo di compensazione per le spese di amministrazione delle casse di compensazione
 
 <sup>1</sup> Alle casse di compensazione sono accordati sussidi per le spese di amministrazione prelevati dal Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti.
 
 <sup>2</sup> Su proposta della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità, il DFI stabilisce le condizioni del diritto ai sussidi e le modalità di calcolo dei medesimi.
 
-###### Art. 158<sup>bis</sup>[^495] Sussidi del Fondo di compensazione per i calcoli anticipati della rendita di vecchiaia, per l’incasso e per le procedure di risarcimento del danno
+###### Art. 158<sup>bis</sup>[^492] Sussidi del Fondo di compensazione per i calcoli anticipati della rendita di vecchiaia, per l’incasso e per le procedure di risarcimento del danno
 
 <sup>1</sup>
 
 Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti rimborsa alle casse di compensazione:
 
 - a. 110 franchi per ogni calcolo anticipato della rendita di vecchiaia secondo l’articolo 58;
-- b. 80 franchi per ogni domanda di continuazione ai sensi dell’articolo 88 LEF[^496];
+- b. 80 franchi per ogni domanda di continuazione ai sensi dell’articolo 88 LEF[^493];
+- b<sup>bis</sup>.[^494] 70 franchi per ogni domanda di fallimento secondo l’articolo 166 LEF[^495] e 210 franchi per ogni procedura di fallimento chiusa con una decisione del giudice del fallimento secondo l’articolo 268 capoverso 2 LEF;
 - c. 700 franchi per ogni richiesta di risarcimento del danno secondo l’articolo 52 capoverso 1 LAVS fatta valere nei confronti di uno o più datori di lavoro tenuti al risarcimento; l’indennità non è versata per i casi risolti mediante transazione.
 
 <sup>2</sup> L’UFAS è incaricato dell’esecuzione e del controllo.
@@ -2061,7 +2110,7 @@ Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i supersti
 
 ### I. Revisione delle casse
 
-###### Art. 159[^497] Regola
+###### Art. 159[^496] Regola
 
 Per le casse di compensazione vanno svolte tre revisioni secondo l’articolo 68*a* LAVS, con un rapporto separato per ciascuna di esse:
 
@@ -2069,7 +2118,7 @@ Per le casse di compensazione vanno svolte tre revisioni secondo l’articolo 68
 - b. una revisione di chiusura;
 - c. una verifica dei sistemi d’informazione.
 
-###### Art. 160[^498] Estensione
+###### Art. 160[^497] Estensione
 
 <sup>1</sup> L’estensione delle revisioni deve essere adattata al movimento degli affari della cassa di compensazione.
 
@@ -2081,7 +2130,7 @@ Per le casse di compensazione vanno svolte tre revisioni secondo l’articolo 68
 
 <sup>5</sup> L’UFAS emana istruzioni in merito.
 
-###### Art. 160<sup>bis</sup>[^499] Revisione dell’esecuzione dei compiti delegati
+###### Art. 160<sup>bis</sup>[^498] Revisione dell’esecuzione dei compiti delegati
 
 <sup>1</sup> L’UFAS emana istruzioni per le revisioni dell’esecuzione dei compiti delegati alle casse di compensazione.
 
@@ -2091,39 +2140,39 @@ Per le casse di compensazione vanno svolte tre revisioni secondo l’articolo 68
 
 <sup>1</sup> Le disposizioni degli articoli 159 e 160 sono applicabili alla revisione delle agenzie che adempiono, nel loro ambito, tutti i compiti di una cassa di compensazione.
 
-<sup>2</sup> Le agenzie che non sono della categoria indicata nel capoverso 1, ma che emanano decisioni autonomamente, devono essere controllate sul posto almeno una volta l’anno. L’estensione della revisione va adeguata ai compiti delegati alle singole agenzie.[^500]
+<sup>2</sup> Le agenzie che non sono della categoria indicata nel capoverso 1, ma che emanano decisioni autonomamente, devono essere controllate sul posto almeno una volta l’anno. L’estensione della revisione va adeguata ai compiti delegati alle singole agenzie.[^499]
 
-<sup>3</sup> *...*[^501]
+<sup>3</sup> *...*[^500]
 
-<sup>4</sup> Previa approvazione dell’UFAS, le casse di compensazione decidono se i capoversi 1 e 2 sono applicabili alle singole agenzie.[^502]
+<sup>4</sup> Previa approvazione dell’UFAS, le casse di compensazione decidono se i capoversi 1 e 2 sono applicabili alle singole agenzie.[^501]
 
 ### II. Controllo dei datori di lavoro
 
-###### Art. 162[^503] Norma
+###### Art. 162[^502] Norma
 
-<sup>1</sup> Il controllo periodico dei datori di lavoro di cui all’articolo 68*b* LAVS è effettuato in linea di massima sul posto. L’organo incaricato di svolgere il controllo dei datori di lavoro può rinunciare al controllo sul posto, se ha accesso ai dati e ai documenti necessari per via elettronica.[^504]
+<sup>1</sup> Il controllo periodico dei datori di lavoro di cui all’articolo 68*b* LAVS è effettuato in linea di massima sul posto. L’organo incaricato di svolgere il controllo dei datori di lavoro può rinunciare al controllo sul posto, se ha accesso ai dati e ai documenti necessari per via elettronica.[^503]
 
 <sup>2</sup> Se un datore di lavoro passa da una cassa a un’altra, la prima cassa deve vigilare che egli sia controllato per il periodo anteriore al cambiamento di cassa.
 
-<sup>3</sup> Il gerente della cassa ha la responsabilità di ordinare i controlli e di stabilire i periodi di controllo.[^505] A tal fine tiene conto in particolare del risultato dell’ultimo controllo e della valutazione costante dei rischi relativa al datore di lavoro in questione. Il controllo deve essere annunciato in tempo utile al datore di lavoro.[^506]
+<sup>3</sup> Il gerente della cassa ha la responsabilità di ordinare i controlli e di stabilire i periodi di controllo.[^504] A tal fine tiene conto in particolare del risultato dell’ultimo controllo e della valutazione costante dei rischi relativa al datore di lavoro in questione. Il controllo deve essere annunciato in tempo utile al datore di lavoro.[^505]
 
-<sup>4</sup> L’UFAS impartisce alle casse di compensazione istruzioni sulle modalità dei controlli.[^507]
+<sup>4</sup> L’UFAS impartisce alle casse di compensazione istruzioni sulle modalità dei controlli.[^506]
 
-###### Art. 163[^508] Estensione
+###### Art. 163[^507] Estensione
 
-<sup>1</sup> L’organo incaricato di svolgere il controllo dei datori di lavoro deve verificare se il datore di lavoro adempie correttamente i compiti che gli spettano. Il controllo deve estendersi a tutti i documenti che sono necessari per tale verificazione.[^509]
+<sup>1</sup> L’organo incaricato di svolgere il controllo dei datori di lavoro deve verificare se il datore di lavoro adempie correttamente i compiti che gli spettano. Il controllo deve estendersi a tutti i documenti che sono necessari per tale verificazione.[^508]
 
-<sup>2</sup> Il controllo verte sul periodo di contribuzione non ancora caduto in prescrizione. Esso è effettuato in una misura tale da garantire una verificazione efficace e da permettere l’accertamento di eventuali lacune.[^510]
+<sup>2</sup> Il controllo verte sul periodo di contribuzione non ancora caduto in prescrizione. Esso è effettuato in una misura tale da garantire una verificazione efficace e da permettere l’accertamento di eventuali lacune.[^509]
 
-<sup>3</sup> I verificatori devono limitarsi al controllo. Essi non possono emanare decisioni né impartire ordini. Possono assumere anche funzioni consultive.[^511]
+<sup>3</sup> I verificatori devono limitarsi al controllo. Essi non possono emanare decisioni né impartire ordini. Possono assumere anche funzioni consultive.[^510]
 
-### III. Requisiti per l’ufficio di revisione e il capo revisore[^512]
+### III. Requisiti per l’ufficio di revisione e il capo revisore[^511]
 
-###### Art. 164[^513] Regola
+###### Art. 164[^512] Regola
 
-I requisiti di cui all’articolo 68 capoverso 4 LAVS sono disciplinati negli articoli 11*n*–11*q* dell’ordinanza del 22 agosto 2007[^514] sui revisori.
+I requisiti di cui all’articolo 68 capoverso 4 LAVS sono disciplinati negli articoli 11*n*–11*q* dell’ordinanza del 22 agosto 2007[^513] sui revisori.
 
-###### Art. 165 a 168[^515]
+###### Art. 165 a 168[^514]
 
 ###### Art. 169 Rapporti di revisione e di controllo
 
@@ -2133,29 +2182,29 @@ I requisiti di cui all’articolo 68 capoverso 4 LAVS sono disciplinati negli ar
 
 <sup>3</sup> I rapporti di revisione e di controllo devono essere firmati dal revisore e, per gli uffici di revisione esterni, dalle persone rappresentanti l’ufficio di revisione o di controllo.
 
-<sup>4</sup> I rapporti di revisione devono essere trasmessi all’UFAS entro un termine da fissarsi da quest’ultimo. Altri esemplari devono essere inviati direttamente all’UCC, alla cassa di compensazione e alle sue associazioni fondatrici. I rapporti di controllo devono essere inviati alle casse di compensazione.[^516]
+<sup>4</sup> I rapporti di revisione devono essere trasmessi all’UFAS entro un termine da fissarsi da quest’ultimo. Altri esemplari devono essere inviati direttamente all’UCC, alla cassa di compensazione e alle sue associazioni fondatrici. I rapporti di controllo devono essere inviati alle casse di compensazione.[^515]
 
-### IIIa. Spese di revisione delle casse e di controllo dei datori di lavoro[^517]
+### IIIa. Spese di revisione delle casse e di controllo dei datori di lavoro[^516]
 
-###### Art. 170 ... [^518]
+###### Art. 170 ... [^517]
 
-<sup>1</sup> ... [^519]
+<sup>1</sup> ... [^518]
 
 <sup>2</sup> Le spese di revisione delle casse e di controllo dei datori di lavoro sono considerate come spese di amministrazione delle casse di compensazione.
 
-<sup>3</sup> Laddove, con un comportamento contrario ai suoi obblighi, il datore di lavoro complica l’esecuzione di un controllo, segnatamente allorché non iscrive i salari e altre indicazioni richieste ai sensi dell’articolo 143 capoverso 2 OAVS, o procede a dette iscrizioni soltanto in modo incompleto, o se tenta di sottrarsi al controllo, la cassa di compensazione può addossargli le spese supplementari cui essa va incontro.[^520]
+<sup>3</sup> Laddove, con un comportamento contrario ai suoi obblighi, il datore di lavoro complica l’esecuzione di un controllo, segnatamente allorché non iscrive i salari e altre indicazioni richieste ai sensi dell’articolo 143 capoverso 2 OAVS, o procede a dette iscrizioni soltanto in modo incompleto, o se tenta di sottrarsi al controllo, la cassa di compensazione può addossargli le spese supplementari cui essa va incontro.[^519]
 
-### IV. Revisioni complementari e controlli[^521]
+### IV. Revisioni complementari e controlli[^520]
 
 ###### Art. 171
 
 <sup>1</sup> L’UFAS può, all’occorrenza, eseguire esso stesso revisioni complementari delle casse o farle eseguire dall’UCC o da un ufficio di revisione riconosciuto.
 
-<sup>2</sup> L’UFAS è competente a ordinare i controlli conformemente all’articolo 72b lettera d LAVS.[^522]
+<sup>2</sup> L’UFAS è competente a ordinare i controlli conformemente all’articolo 72b lettera d LAVS.[^521]
 
 ## M. ...
 
-###### Art. 172 e 173[^523]
+###### Art. 172 e 173[^522]
 
 ## N. Ufficio centrale di compensazione
 
@@ -2163,106 +2212,106 @@ I requisiti di cui all’articolo 68 capoverso 4 LAVS sono disciplinati negli ar
 
 <sup>1</sup>
 
-All’UCC incombono, oltre a quelli indicati nell’articolo 71 LAVS e negli articoli 133<sup>bis</sup>, 134<sup>ter</sup>–134<sup>quinquies</sup>, 149, 154 e 171 della presente ordinanza, i compiti seguenti:[^524]
+All’UCC incombono, oltre a quelli indicati nell’articolo 71 LAVS e negli articoli 133<sup>bis</sup>, 134<sup>ter</sup>–134<sup>quinquies</sup>, 149, 154 e 171 della presente ordinanza, i compiti seguenti:[^523]
 
-- a.[^525] ...
-- b.[^526] ...
-- c.[^527] riunire i conti individuali di un assicurato al verificarsi dell’evento assicurato;
-- d.[^528] trarre dagli annunci fatti in conformità dell’articolo 140 capoverso 2 e dal registro delle prestazioni in denaro correnti le informazioni necessarie richieste dall’UFAS;
-- e.[^529] comunicare alle casse di compensazione le date di decesso figuranti nel registro degli assicurati, se gli avvisi riguardano beneficiari di prestazioni che sono iscritti nel registro delle prestazioni in denaro correnti;
-- f.[^530] gestire un registro centrale di tutti i beneficiari di prestazioni complementari che non riscuotono una rendita AVS o AI;
-- g.[^531] confrontare i dati secondo l’articolo 93 LAVS;
-- h.[^532] gestire il servizio di pseudonimizzazione di cui all’articolo 31 capoverso 1 lettera c della legge federale del 18 marzo 2016[^533] sulla registrazione delle malattie tumorali;
-- i.[^534] per quanto concerne i registri che gestisce, garantire la protezione dei dati e la sicurezza dei dati conformemente alla legislazione federale sulla protezione dei dati[^535], all’ordinanza del 27 maggio 2020[^536] sui ciber-rischi e alle istruzioni del Consiglio federale del 16 gennaio 2019[^537] sulla sicurezza TIC nell’Amministrazione federale;
-- j.[^538] conservare i dati suscettibili di conferire il diritto a una prestazione per dieci anni dopo l’estinzione dell’ultimo diritto a una prestazione; successivamente, i dati vengono distrutti, se è certo che questi non saranno più necessari per prestazioni concesse successivamente; l’UFAS disciplina i dettagli.
+- a.[^524] ...
+- b.[^525] ...
+- c.[^526] riunire i conti individuali di un assicurato al verificarsi dell’evento assicurato;
+- d.[^527] trarre dagli annunci fatti in conformità dell’articolo 140 capoverso 2 e dal registro delle prestazioni in denaro correnti le informazioni necessarie richieste dall’UFAS;
+- e.[^528] comunicare alle casse di compensazione le date di decesso figuranti nel registro degli assicurati, se gli avvisi riguardano beneficiari di prestazioni che sono iscritti nel registro delle prestazioni in denaro correnti;
+- f.[^529] gestire un registro centrale di tutti i beneficiari di prestazioni complementari che non riscuotono una rendita AVS o AI;
+- g.[^530] confrontare i dati secondo l’articolo 93 LAVS;
+- h.[^531] gestire il servizio di pseudonimizzazione di cui all’articolo 31 capoverso 1 lettera c della legge federale del 18 marzo 2016[^532] sulla registrazione delle malattie tumorali;
+- i.[^533] per quanto concerne i registri che gestisce, garantire la protezione dei dati e la sicurezza dei dati conformemente alla legislazione federale sulla protezione dei dati[^534], all’ordinanza del 27 maggio 2020[^535] sui ciber-rischi e alle istruzioni del Consiglio federale del 16 gennaio 2019[^536] sulla sicurezza TIC nell’Amministrazione federale;
+- j.[^537] conservare i dati suscettibili di conferire il diritto a una prestazione per dieci anni dopo l’estinzione dell’ultimo diritto a una prestazione; successivamente, i dati vengono distrutti, se è certo che questi non saranno più necessari per prestazioni concesse successivamente; l’UFAS disciplina i dettagli.
 
-<sup>1bis</sup> L’UCC confronta i dati dell’assicurazione contro la disoccupazione forniti dalla Segreteria di Stato dell’economia (SECO) entro il 31 marzo dell’anno successivo al periodo di conteggio con quelli forniti dalle casse di compensazione. Nell’anno successivo al periodo di conteggio, trasmette ogni mese alla SECO i dati risultanti dal confronto, la prima volta entro il 15 aprile e l’ultima volta entro il 15 novembre.[^539]
+<sup>1bis</sup> L’UCC confronta i dati dell’assicurazione contro la disoccupazione forniti dalla Segreteria di Stato dell’economia (SECO) entro il 31 marzo dell’anno successivo al periodo di conteggio con quelli forniti dalle casse di compensazione. Nell’anno successivo al periodo di conteggio, trasmette ogni mese alla SECO i dati risultanti dal confronto, la prima volta entro il 15 aprile e l’ultima volta entro il 15 novembre.[^538]
 
-<sup>2</sup> ...[^540]
+<sup>2</sup> ...[^539]
 
 <sup>3</sup> L’UCC stende ogni anno un rapporto particolareggiato sull’adempimento dei compiti che a esso incombono in virtù del primo capoverso e lo trasmette all’UFAS.
 
-###### Art. 175[^541] Organizzazione
+###### Art. 175[^540] Organizzazione
 
 L’UCC è sottoposto al DFF. Questo ne disciplina l’organizzazione interna.
 
 ## O. Vigilanza della Confederazione
 
-###### Art. 176 Autorità di vigilanza[^542]
+###### Art. 176 Autorità di vigilanza[^541]
 
-<sup>1</sup> L’autorità di vigilanza di cui all’articolo 72 LAVS è l’UFAS.[^543]
+<sup>1</sup> L’autorità di vigilanza di cui all’articolo 72 LAVS è l’UFAS.[^542]
 
-<sup>2</sup> ... [^544]
+<sup>2</sup> ... [^543]
 
-<sup>3</sup> ...[^545]
+<sup>3</sup> ...[^544]
 
-<sup>4</sup> L’UFAS disciplina la collaborazione tra le casse di compensazione e l’UCC e provvede all’impiego razionale delle installazioni tecniche. Le prescrizioni concernenti l’organizzazione e l’attività dell’UCC sono emanate d’intesa con l’Amministrazione federale delle finanze.[^546]
+<sup>4</sup> L’UFAS disciplina la collaborazione tra le casse di compensazione e l’UCC e provvede all’impiego razionale delle installazioni tecniche. Le prescrizioni concernenti l’organizzazione e l’attività dell’UCC sono emanate d’intesa con l’Amministrazione federale delle finanze.[^545]
 
-<sup>5</sup> ...[^547]
+<sup>5</sup> ...[^546]
 
 ###### Art. 177 Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità
 
-<sup>1</sup> I membri della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^548] sono nominati per un periodo di quattro anni.
+<sup>1</sup> I membri della Commissione federale dell’assicurazione per la vecchiaia, i superstiti e l’invalidità[^547] sono nominati per un periodo di quattro anni.
 
 <sup>2</sup> La Commissione stabilisce il suo regolamento.
 
 <sup>3</sup> L’UFAS assume l’ufficio di segretariato della Commissione.
 
-###### Art. 178[^549]
+###### Art. 178[^548]
 
-###### Art. 179[^550] Eliminazione dei difetti
+###### Art. 179[^549] Eliminazione dei difetti
 
 Le casse di compensazione devono eliminare i difetti rilevati entro un termine adeguato. Se una cassa di compensazione non ottempera a tale dovere, l’UFAS le assegna un termine supplementare.
 
 ###### Art. 180 Amministrazione da parte di un commissario
 
-<sup>1</sup> *...*[^551]
+<sup>1</sup> *...*[^550]
 
-<sup>2</sup> Se in applicazione dell’articolo 72*b* lettera h LAVS si ordina l’amministrazione della cassa di compensazione da parte di un commissario, l’UFAS nomina il commissario previa consultazione del Cantone o delle associazioni fondatrici. Il commissario sostituisce l’organo superiore della cassa e il gerente della cassa e ne assume tutti gli obblighi e le competenze.[^552]
+<sup>2</sup> Se in applicazione dell’articolo 72*b* lettera h LAVS si ordina l’amministrazione della cassa di compensazione da parte di un commissario, l’UFAS nomina il commissario previa consultazione del Cantone o delle associazioni fondatrici. Il commissario sostituisce l’organo superiore della cassa e il gerente della cassa e ne assume tutti gli obblighi e le competenze.[^551]
 
 <sup>3</sup> Il commissario deve amministrare la cassa di compensazione in conformità delle istruzioni dell’UFAS. Le spese derivanti dall’amministrazione da parte di un commissario sono a carico della cassa di compensazione.
 
-<sup>4</sup> L’amministrazione da parte di un commissario è revocata appena è data la garanzia che i compiti incombenti alla cassa di compensazione saranno adempiti in conformità delle prescrizioni. Il commissario deve stendere un rapporto finale per l’UFAS.[^553]
+<sup>4</sup> L’amministrazione da parte di un commissario è revocata appena è data la garanzia che i compiti incombenti alla cassa di compensazione saranno adempiti in conformità delle prescrizioni. Il commissario deve stendere un rapporto finale per l’UFAS.[^552]
 
 # Capo quinto: ...
 
-###### Art. 181 a 199[^554]
+###### Art. 181 a 199[^553]
 
 # Capo sesto: Contenzioso
 
-###### Art. 200[^555] Competenze particolari
+###### Art. 200[^554] Competenze particolari
 
 Se un ricorrente assicurato obbligatoriamente è domiciliato all’estero, l’autorità competente a giudicare il ricorso è il tribunale delle assicurazioni del Cantone in cui ha sede il datore di lavoro dell’assicurato.
 
-###### Art. 200<sup>bis</sup> [^556]
+###### Art. 200<sup>bis</sup> [^555]
 
-###### Art. 201[^557] Competenze delle autorità in materia di ricorso
+###### Art. 201[^556] Competenze delle autorità in materia di ricorso
 
-<sup>1</sup> L’UFAS, le casse di compensazione e gli uffici AI interessati sono autorizzati a impugnare le decisioni dei tribunali cantonali delle assicurazioni al Tribunale federale. L’UFAS e la Cassa svizzera di compensazione sono anche autorizzati a impugnare le decisioni del Tribunale amministrativo federale.[^558]
+<sup>1</sup> L’UFAS, le casse di compensazione e gli uffici AI interessati sono autorizzati a impugnare le decisioni dei tribunali cantonali delle assicurazioni al Tribunale federale. L’UFAS e la Cassa svizzera di compensazione sono anche autorizzati a impugnare le decisioni del Tribunale amministrativo federale.[^557]
 
 <sup>2</sup> Le decisioni sono notificate alle autorità legittimate a ricorrere mediante invio raccomandato.
 
-###### Art. 202[^559]
+###### Art. 202[^558]
 
-###### Art. 203[^560]
+###### Art. 203[^559]
 
-###### Art. 203a[^561]
+###### Art. 203a[^560]
 
-###### Art. 204[^562]
+###### Art. 204[^561]
 
 # Capo settimo: Disposizioni diverse
 
-###### Art. 205[^563] Diffida
+###### Art. 205[^562] Diffida
 
 <sup>1</sup> A chi viola le prescrizioni di ordine e di verificazione previste nella LAVS e nella presente ordinanza, la cassa di compensazione notifica una diffida scritta, con la quale gli addossa una tassa di diffida da 20 a 200 franchi.
 
 <sup>2</sup> Le tasse di diffida sono esigibili dalla data in cui sono state pronunciate e possono formare l’oggetto di una compensazione.
 
-###### Art. 206[^564] Impiego delle tasse di diffida, delle multe d’ordine, degli interessi di mora e dei supplementi
+###### Art. 206[^563] Impiego delle tasse di diffida, delle multe d’ordine, degli interessi di mora e dei supplementi
 
 Il provento delle tasse di diffida, delle multe d’ordine e un quinto degli interessi di mora e dei supplementi secondo l’articolo 14<sup>bis</sup> LAVS va a favore delle casse di compensazione e serve a coprire le spese di amministrazione.
 
-###### Art. 207[^565] Prescrizione
+###### Art. 207[^564] Prescrizione
 
 Le infrazioni alle prescrizioni d’ordine e di controllo come pure le multe d’ordine si prescrivono in un anno a contare dal giorno in cui sono state commesse, rispettivamente dal giorno in cui il provvedimento è divenuto esecutivo. La prescrizione della multa è interrotta da ogni atto diretto all’esecuzione.
 
@@ -2272,35 +2321,35 @@ I gerenti delle casse di compensazione sono obbligati a denunciare all’istanza
 
 ###### Art. 209 Obbligo di informazione
 
-<sup>1</sup> Le casse di compensazione e i datori di lavoro devono permettere agli uffici di revisione o di controllo di esaminare i loro registri e documenti e fornire a essi tutte le informazioni necessarie per l’adempimento dei loro compiti di revisione e di controllo.[^566]
+<sup>1</sup> Le casse di compensazione e i datori di lavoro devono permettere agli uffici di revisione o di controllo di esaminare i loro registri e documenti e fornire a essi tutte le informazioni necessarie per l’adempimento dei loro compiti di revisione e di controllo.[^565]
 
 <sup>2</sup> Le persone che esercitano un’attività lucrativa indipendente, le persone che non esercitano un’attività lucrativa e i salariati i cui datori di lavoro non sono obbligati a pagare i contributi sono tenuti a fornire alle casse di compensazione informazioni conformi alla verità per quanto ciò sia necessario per l’applicazione dell’assicurazione per la vecchiaia e per i superstiti.
 
-<sup>3</sup> Le casse di compensazione, i datori di lavoro, tutte le altre persone e gli uffici incaricati dell’esecuzione della LAVS e del controllo della stessa, nonché gli assicurati, sono obbligati a fornire all’UFAS tutte le informazioni, e a inviare allo stesso, in visione, tutti gli atti necessari per l’esercizio della vigilanza.[^567]
+<sup>3</sup> Le casse di compensazione, i datori di lavoro, tutte le altre persone e gli uffici incaricati dell’esecuzione della LAVS e del controllo della stessa, nonché gli assicurati, sono obbligati a fornire all’UFAS tutte le informazioni, e a inviare allo stesso, in visione, tutti gli atti necessari per l’esercizio della vigilanza.[^566]
 
-###### Art. 209<sup>bis</sup>[^568] Vertenze concernenti la comunicazione di dati
+###### Art. 209<sup>bis</sup>[^567] Vertenze concernenti la comunicazione di dati
 
 L’UFAS statuisce in materia di vertenze concernenti la comunicazione dei dati conformemente all’articolo 50*a* LAVS mediante decisione.
 
-###### Art. 209<sup>ter</sup>[^569] Spese di comunicazione e di pubblicazione di dati
+###### Art. 209<sup>ter</sup>[^568] Spese di comunicazione e di pubblicazione di dati
 
-<sup>1</sup> Nei casi di cui all’articolo 50*a* capoverso 4 LAVS, è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969[^570] sulle tasse e spese nella procedura amministrativa.
+<sup>1</sup> Nei casi di cui all’articolo 50*a* capoverso 4 LAVS, è riscosso un emolumento se la comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli 14 e 16 dell’ordinanza del 10 settembre 1969[^569] sulle tasse e spese nella procedura amministrativa.
 
 <sup>2</sup> Per le pubblicazioni di cui all’articolo 50*a* capoverso 3 LAVS è riscosso un emolumento a copertura delle spese.
 
 <sup>3</sup> L’emolumento può essere ridotto o condonato in caso di indigenza dell’assoggettato o per altri gravi motivi.
 
-###### Art. 209<sup>quater</sup>[^571] Spese di accesso al registro delle prestazioni in denaro correnti e al registro degli assicurati
+###### Art. 209<sup>quater</sup>[^570] Spese di accesso al registro delle prestazioni in denaro correnti e al registro degli assicurati
 
 Gli assicuratori contro gli infortuni e l’assicurazione militare secondo l’articolo 50*b* capoverso 1 lettere c e d LAVS versano all’UCC un emolumento che copre le spese effettive per l’accesso online al registro delle prestazioni in denaro correnti e al registro degli assicurati.
 
-###### Art. 210[^572] Moduli
+###### Art. 210[^571] Moduli
 
 <sup>1</sup> L’UFAS ordina l’uso di determinati moduli ufficiali e provvede alla loro edizione. Esso può prescrivere l’uso di altri moduli uniformi.
 
-<sup>2</sup> ...[^573]
+<sup>2</sup> ...[^572]
 
-###### Art. 211[^574] Tasse postali e tasse di pagamento
+###### Art. 211[^573] Tasse postali e tasse di pagamento
 
 <sup>1</sup> Le tasse e i diritti per gli invii postali e i versamenti interni, nonché all’estero in virtù di accordi bilaterali, derivanti dall’applicazione dell’assicurazione per la vecchiaia e per i superstiti presso le casse di compensazione e l’UCC sono finanziati dal Fondo di compensazione AVS.
 
@@ -2308,25 +2357,25 @@ Gli assicuratori contro gli infortuni e l’assicurazione militare secondo l’a
 
 <sup>3</sup> L’UFAS, d’intesa con le unità aziendali interessate della Posta Svizzera, prescrive i particolari d’applicazione.
 
-###### Art. 211<sup>bis</sup>[^575] Impiego di mezzi del Fondo di compensazione AVS per l’informazione degli assicurati
+###### Art. 211<sup>bis</sup>[^574] Impiego di mezzi del Fondo di compensazione AVS per l’informazione degli assicurati
 
 <sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti contribuisce finanziariamente alla realizzazione di campagne informative d’importanza nazionale. L’UFAS provvede all’ideazione e al coordinamento di tali campagne. A tal fine, può farsi assistere da organizzazioni esterne.
 
 <sup>2</sup> L’ammontare dei contributi devoluti a favore delle campagne informative dipende dalla natura e dall’importanza del progetto in questione.
 
-<sup>3</sup> ...[^576]
+<sup>3</sup> ...[^575]
 
-###### Art. 211<sup>ter</sup>[^577] Esecuzione della procedura di conteggio semplificata
+###### Art. 211<sup>ter</sup>[^576] Esecuzione della procedura di conteggio semplificata
 
-<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti accorda alle casse di compensazione contributi per le spese iniziali legate all’introduzione della procedura di conteggio semplificata secondo gli articoli 2 e 3 LLN[^578]. L’UFAS provvede all’ideazione e al coordinamento.
+<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti accorda alle casse di compensazione contributi per le spese iniziali legate all’introduzione della procedura di conteggio semplificata secondo gli articoli 2 e 3 LLN[^577]. L’UFAS provvede all’ideazione e al coordinamento.
 
 <sup>2</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti accorda alle casse di compensazione sussidi forfetari alle spese di amministrazione per l’esecuzione della procedura di conteggio semplificata secondo gli articoli 2 e 3 LLN. Per i datori di lavoro che applicano la procedura di conteggio semplificata, il sussidio forfetario copre le spese di amministrazione che, nonostante una gestione razionale, non possono essere finanziate dai contributi alle spese di amministrazione. L’UFAS provvede all’ideazione e al coordinamento dei sussidi.
 
-<sup>3</sup> In caso di aumento dei sussidi forfetari di cui al capoverso 2, l’importo da devolvere sottostà all’approvazione del DFI.[^579]
+<sup>3</sup> In caso di aumento dei sussidi forfetari di cui al capoverso 2, l’importo da devolvere sottostà all’approvazione del DFI.[^578]
 
-###### Art. 211<sup>quater</sup>[^580] Indennità per spese di esecuzione irrecuperabili
+###### Art. 211<sup>quater</sup>[^579] Indennità per spese di esecuzione irrecuperabili
 
-<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti rimborsa alle casse di compensazione le spese di esecuzione anticipate conformemente all’articolo 68 LEF[^581] se il debitore non le paga ed è stato rilasciato un attestato di carenza di beni.
+<sup>1</sup> Il Fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti rimborsa alle casse di compensazione le spese di esecuzione anticipate conformemente all’articolo 68 LEF[^580] se è comprovato che il debitore non le paga.[^581]
 
 <sup>2</sup> L’UFAS delle assicurazioni sociali è incaricato dell’esecuzione e del controllo.
 
@@ -2350,7 +2399,7 @@ Le spese per sistemi d’informazione utilizzabili a livello nazionale sono assu
 
 ###### Art. 212<sup>bis</sup>[^585] Rapporto dell’UFAS
 
-L’UFAS un rapporto su ogni anno di esercizio dell’assicurazione per la vecchiaia e per i superstiti. Questo rapporto sarà pubblicato dopo esser stato approvato dal Consiglio federale.
+L’UFAS stenderà un rapporto su ogni anno di esercizio dell’assicurazione per la vecchiaia e per i superstiti. Questo rapporto sarà pubblicato dopo esser stato approvato dal Consiglio federale.
 
 ###### Art. 213[^586]
 
@@ -2541,606 +2590,606 @@ La presente modifica degli articoli 222–225 è applicabile soltanto a formazio
 
 Per quanto concerne gli obblighi di attestazione di cui all’articolo 143 capoverso 3, è applicabile per analogia l’articolo 18 (Disposizioni transitorie) dell’ordinanza del 27 giugno 2012[^628] sulle partecipazioni di collaboratore.
 
-[^1]: Nuovo tit. giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338). Secondo la medesima disp. i tit. marg. sono stati accentrati.
+[^1]: Nuovo tit. giusta la cifra I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338). Secondo la medesima disp. i tit. marg. sono stati accentrati.
 [^2]: RS 830.1
 [^3]: RS 831.10
-[^4]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^5]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-[^6]: Nuovo testo giusta il n. I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5437).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^5]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^6]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5437).
 [^7]: RS 0.192.122.50
 [^8]: Associazione Svizzera per lo scambio di persone nella cooperazione internazionale.
-[^9]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^10]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^11]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-[^12]: Originario art. 1. Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
-[^13]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^9]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^10]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^11]: Introdotto dalla cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^12]: Originario art. 1. Nuovo testo giusta la cifra I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
+[^13]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
 [^14]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
 [^15]: RS 192.12
 [^16]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
 [^17]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^18]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° lug. 2000 (RU 2000 1765).
+[^18]: Nuovo testo giusta la cifra I dell’O del 13 giu. 2000, in vigore dal 1° lug. 2000 (RU 2000 1765).
 [^19]: Organizzazione Internazionale dell’Aviazione Civile.
 [^20]: Société internationale de télécommunication aéronautique.
-[^21]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^22]: Abrogato dal n. I del DCF del 30 dic. 1953, con effetto dal 1° gen. 1954 (RU 1954 110).
-[^23]: Abrogato dal n. I dell’O del 30 set. 2009, con effetto dal 1° gen. 2010 (RU 2009 5183).
-[^24]: Originario tit. B. Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^25]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^26]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^27]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^28]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-[^29]: Nuovo testo del per. giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-[^30]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
-[^31]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-[^32]: Introdotto dal n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-[^33]: Il termine «contributo» è stato sostituito al termine «quota» (n. II cpv. 1 della LF del 19 giu. 1959 che mod. la LF su l’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 1960 – RU 1959 872 875).
-[^34]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^21]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^22]: Abrogato dalla cifra I del DCF del 30 dic. 1953, con effetto dal 1° gen. 1954 (RU 1954 110).
+[^23]: Abrogato dal la cifra I dell’O del 30 set. 2009, con effetto dal 1° gen. 2010 (RU 2009 5183).
+[^24]: Originario tit. B. Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^25]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^26]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^27]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^28]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^29]: Nuovo testo del per. giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^30]: Nuovo testo giusta la cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^31]: Introdotto dalla cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^32]: Introdotto dalla cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^33]: Il termine «contributo» è stato sostituito al termine «quota» (cifra II cpv. 1 della LF del 19 giu. 1959 che mod. la LF su l’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 1960 – RU 1959 872 875).
+[^34]: Nuovo testo giusta la cifra I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
 [^35]: RS 642.11
-[^36]: Nuovo testo giusta il n. I dell’O del 10 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3683).
+[^36]: Nuovo testo giusta la cifra I dell’O del 10 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3683).
 [^37]: RS 831.20
 [^38]: RS 833.1
-[^39]: Abrogata dal n. I dell’O del 15 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3331).
-[^40]: Abrogata dal n. I dell’O del 31 ago. 1992, con effetto dal 1° gen. 1993 (RU 1992 1830).
-[^41]: Abrogata dal n. I dell’O del 29 giu. 1983, con effetto dal 1° gen. 1984 (RU 1983 903).
+[^39]: Abrogata dalla cifra I dell’O del 15 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3331).
+[^40]: Abrogata dalla cifra I dell’O del 31 ago. 1992, con effetto dal 1° gen. 1993 (RU 1992 1830).
+[^41]: Abrogata dalla cifra I dell’O del 29 giu. 1983, con effetto dal 1° gen. 1984 (RU 1983 903).
 [^42]: Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
-[^43]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
-[^44]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
-[^45]: Nuovo testo giusta il n. I dell’O del 27 mag. 1981, in vigore dal 1° lug. 1981 (RU 1981 538).
-[^46]: Abrogate dal n. I dell’O del 18 set. 2000, con effetto dal 1° gen. 2001 (RU 2000 2629).
-[^47]: Introdotto dal n. I dell’O del 27 mag. 1981 (RU 1981 538). Abrogato dal n. I dell’O del 18 set. 2000, con effetto dal 1° gen. 2001 (RU 2000 2629).
-[^48]: Originario art. 6bis. Introdotto dal n. I 2 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1974 (RU 1972 2338).
-[^49]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° giu. 2002 (RU 2002 1351).
-[^50]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° giu. 2002 (RU 2002 1351).
-[^51]: Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2162).
+[^43]: Nuovo testo giusta la cifra I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^44]: Nuovo testo giusta la cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^45]: Nuovo testo giusta la cifra I dell’O del 27 mag. 1981, in vigore dal 1° lug. 1981 (RU 1981 538).
+[^46]: Abrogate dalla cifra I dell’O del 18 set. 2000, con effetto dal 1° gen. 2001 (RU 2000 2629).
+[^47]: Introdotto dal la cifra I dell’O del 27 mag. 1981 (RU 1981 538). Abrogato dalla cifra I dell’O del 18 set. 2000, con effetto dal 1° gen. 2001 (RU 2000 2629).
+[^48]: Originario art. 6bis. Introdotto dalla cifra II n. 2 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1974 (RU 1972 2338).
+[^49]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° giu. 2002 (RU 2002 1351).
+[^50]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° giu. 2002 (RU 2002 1351).
+[^51]: Nuovo testo giusta la cifra I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2162).
 [^52]: RS 642.11
-[^53]: Originario art. 6ter. Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^54]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
-[^55]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
-[^56]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-[^57]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-[^58]: Nuovo testo giusta il n. I dell’O del 18 ott. 1974, in vigore dal 1° gen. 1976 (RU 1974 1594).
-[^59]: Nuova denominazione giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420). Di tale mod. è tenuto conto in tutto il presente testo.
-[^60]: Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
-[^61]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
-[^62]: Introdotta dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^63]: Introdotta dal n. I dell’O del 27 mag. 1981 (RU 1981 538). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^64]: Nuova espressione giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750). Di detta mod. è tenuto conto in tutto il testo.
-[^65]: Nuovo testo giusta il n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
-[^66]: RS 642.11
-[^67]: RS 832.10
-[^68]: Introdotto dal n. I del DCF del 10 mag. 1957 (RU 1957 422). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^69]: Introdotto dal n. I dell’O del 18 set. 2000 (RU 2000 2629). Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^70]: Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
-[^71]: RS 831.40
-[^72]: Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
-[^73]: Nuovo testo giusta il n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
-[^74]: Correzione del 5 set. 2017 (RU 2017 4813).
-[^75]: Per. introdotto dal n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
-[^76]: Abrogato dal n. I dell’O del 26 set. 2008, con effetto dal 1° gen. 2009 (RU 2008 4711).
-[^77]: Abrogato dal n. I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2162).
-[^78]: Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4141).
-[^79]: Abrogato dal n. I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2162).
-[^80]: Nuovo testo giusta il n. I del DCF del 4 lug. 1961, in vigore dal 1° gen. 1962 (RU 1961 517).
-[^81]: Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4141).
-[^82]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^83]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^84]: Abrogati dal n. I dell’O del 7 dic. 1981, con effetto dal 1° gen. 1982 (RU 1981 2042).
-[^85]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 1982 (RU 2011 4759).
-[^86]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^87]: RS 642.11
-[^88]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^89]: Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^90]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^91]: Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-[^92]: Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
-[^93]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
-[^94]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
-[^95]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^96]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^97]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
-[^98]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
-[^99]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
-[^100]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
-[^101]: Nuovo testo giusta il n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2162).
-[^102]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^103]: Nuovo testo giusta il n. I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4141).
-[^104]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^105]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^106]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^107]: Abrogato dal n. I dell’O del 1° mar. 2000, con effetto dal 1° gen. 2001 (RU 2000 1441).
-[^108]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^109]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^110]: Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^111]: Tit. che precedeva l’art. 27 e posposto giusta il n. II cpv. 2 del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
-[^112]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
-[^113]: RS 831.20
-[^114]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
-[^115]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
-[^116]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668, 2000 701). Nuovo testo giusta il n. I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3337).
-[^117]: Introdotto dal n. I dell’O del 20 set. 2002 (RU 2002 3337). Abrogato dal n. I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4759).
-[^118]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^119]: RS 831.30
-[^120]: RS 837.2
-[^121]: Introdotto dal n. I dell’O del 24 set. 2010 (RU 2010 4573). Nuovo testo giusta l’all. n. 1 dell’O dell’11 giu. 2021 sulle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° lug. 2021 (RU 2021 376).
-[^122]: Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
-[^123]: RU 1985 1449
-[^124]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^125]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
-[^126]: RS 642.11
-[^127]: Nuovo testo giusta il n. I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
-[^128]: Introdotto dal n. I dell’O del 26 set. 2008 (RU 2008 4711). Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^129]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^130]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^131]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^132]: Correzione del 16 giu. 2020 (RU 2020 2185).
-[^133]: Abrogato dal n. I dell’O del 16 set. 1996, con effetto dal 1° gen. 1997 (RU 1996 2758).
-[^134]: Tit. che precedeva l’art. 30 e posposto giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^135]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^136]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^137]: Per. abrogato dal n. I 1 dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973 (RU 1972 2338).
-[^138]: Nuovo testo giusta il n. I del DCF del 4 lug. 1961, in vigore dal 1° gen. 1962 (RU 1961 517).
-[^139]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^140]: Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
-[^141]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^142]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^143]: RS 192.12
-[^144]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
-[^145]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^146]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^147]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^148]: Introdotta dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^149]: RS 822.41
-[^150]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^151]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^152]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^153]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^154]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^155]: RS 281.1
-[^156]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-[^157]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^158]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^159]: Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-[^160]: Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
-[^161]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-[^162]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^163]: RS 822.41
-[^164]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^165]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^166]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^167]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^168]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^169]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^170]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^171]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^172]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
-[^173]: Nuovo testo giusta il n. I 1 del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110). Nuovo testo giusta il n. I del DCF del 30 dic. 1953 (RU 1954 110).
-[^174]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^175]: Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^176]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^177]: RS 822.41
-[^178]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^179]: Introdotto dal n. I 1 dell’O del 20 mar. 2020 sui provvedimenti riguardo al coronavirus concernenti l’indennità per lavoro ridotto e il conteggio dei contributi alle assicurazioni sociali, in vigore dal 21 mar. al 20 set. 2020 (RU 2020 875).
-[^180]: Introdotto dal n. I dell’O del 29 apr. 2020, in vigore dal 21 mar. 2020 (RU 2020 1407).
-[^181]: Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^182]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^183]: Introdotto dal n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^184]: Abrogato dal n. I dell’O del 1° mar. 2000, con effetto dal 1° gen. 2001 (RU 2000 1441).
-[^185]: RS 210
-[^186]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1969 (RU 1969 135).
-[^187]: Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-[^188]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^189]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^190]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-[^191]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^192]: RU 2012 5759
-[^193]: Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-[^194]: Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-[^195]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^196]: Originario art. 50bis. Introdotto dal n. I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2162).
-[^197]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^198]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^199]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^200]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^201]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008 (RU 2007 5271).
-[^202]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^203]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^204]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008 (RU 2007 5271).
-[^205]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^206]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^207]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1969 (RU 1969 135).
-[^208]: Abrogato dal n. I dell’O del 17 set. 1997, con effetto dal 1° gen. 1998 (RU 1997 2219).
-[^209]: Nuovo testo giusta il n. I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361, 2012 5797).
-[^210]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^211]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^212]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^213]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^214]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^215]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^216]: Nuovo testo giusta il n. I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998 (RU 1997 2219).
-[^217]: Introdotto dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^218]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^219]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^220]: Nuovo testo giusta il n. I dell’O del 24 giu. 1992, in vigore dal 1° gen. 1992 (RU 1992 1288).
-[^221]: Nuovo testo giusta il n. I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361).
-[^222]: Introdotto dall’art. 11 dell’O 82 del 24 giu. 1981 su gli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI, in vigore dal 1° gen. 1982 (RU 1981 1014).
-[^223]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^224]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^225]: Introdotto dal n. I dell’O del 16 set. 1998 (RU 1998 2579). Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^226]: Abrogato dal n. I dell’O del 18 ott. 2000, con effetto dal 1° giu. 2002 (RU 2002 1351).
-[^227]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^228]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^229]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^230]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^231]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^232]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^233]: Introdotto dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^234]: Introdotto dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^235]: Introdotto dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^236]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^237]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^238]: Introdotto dal n. I dell’O del 25 ago. 1999 (RU 1999 2681). Abrogato dal n. I dell’O del 14 mag. 2014, con effetto dal 1° gen. 2015 (RU 2014 1361).
-[^239]: Introdotto dal n. I dell’O del 14 mag. 2014, in vigore dal 1° gen. 2015 (RU 2014 1361).
-[^240]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^241]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668). Abrogato dal n. I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3835).
-[^242]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^243]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^244]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^245]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^246]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^247]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^248]: Introdotto dal n. I 1 dell’O dell’11 ott. 1972 (RU 1972 2338). Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^249]: Introdotto dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^250]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^251]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^252]: Abrogato dal n. II 2 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
-[^253]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^254]: Nuova denominazione giusta il n. II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960 (RU 1960 242).
-[^255]: Originario tit. avanti l’art. 56.
-[^256]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^257]: Introdotto dal n. I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^258]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^259]: Introdotto dal n. I del DCF del 10 gen. 1969, in vigore 1° gen. 1969 (RU 1969 135).
-[^260]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^261]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^262]: Abrogata dal n. I dell’O del 29 giu. 1983, con effetto dal 1° gen. 1984 (RU 1983 903).
-[^263]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^264]: Introdotta dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^265]: Abrogate dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 19997 (RU 1996 668).
-[^266]: RS 831.20. Abbreviazione introdotta dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^267]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^268]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^269]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^270]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
-[^271]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^272]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^273]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^274]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^275]: Introdotto dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^276]: Introdotto dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^277]: RS 831.20
-[^278]: Abrogato dal n. I dell’O del 30 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 506).
-[^279]: Introdotto dal il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
-[^280]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
-[^281]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
-[^282]: Nuovo testo giusta il n. I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
-[^283]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^284]: Abrogati dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-[^285]: Originario tit. D divenuto in seguito E. Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^286]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^287]: RS 831.201
-[^288]: Nuovo testo giusta il n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3523 6847 n. II 1).
-[^289]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^290]: Introdotto dal n. I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3523 6847 n. II 1).
-[^291]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^292]: RS 831.201
-[^293]: Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6483).
-[^294]: Originario tit. E divenuto in seguito F. Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
-[^295]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
-[^296]: Originario tit. F divenuto in seguito G.
-[^297]: Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^298]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
-[^299]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^300]: RS 831.201
-[^301]: Introdotto dal n. I dell’O del 29 giu. 1983, in vigore dal 1° gen. 1984 (RU 1983 903).
-[^302]: Originario cpv. 1bis.
-[^303]: Introdotto dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^304]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
-[^305]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-[^306]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^307]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^308]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^309]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^310]: Abrogata dal n. I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1969 (RU 1969 135).
-[^311]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-[^312]: Introdotto dal n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^313]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^314]: Nuovo testo giusta il n. II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^315]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^316]: RS 831.201
-[^317]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^318]: RS 831.201
-[^319]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^320]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^321]: Introdotto dal n. I del DCF del 10 mag. 1957 (RU 1957 422). Nuovo testo giusta il n. I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1997 (RU 1969 135).
-[^322]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^323]: Nuovo testo giusta il n. II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
-[^324]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^325]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-[^326]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^327]: Introdotto dal n. I dell’O del 7 lug. 1982 (RU 1982 1279). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^328]: Introdotto dal n. I dell’O del 14 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 199).
-[^329]: Nuovo testo giusta il n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-[^330]: Introdotto dal n. I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
-[^331]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^332]: Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^333]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-[^334]: Nuovo testo giusta il n. I dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
-[^335]: Introdotto dal n. I dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361).
-[^336]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^337]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^338]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^339]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^340]: Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^341]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^342]: Abrogato dal n. I 1 dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973 (RU 1972 2338).
-[^343]: Introdotto dal n. I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^344]: Introdotto dal n. I dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^345]: Abrogato dal n. I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
-[^346]: Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^347]: RS 210
-[^348]: RS 220
-[^349]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-[^350]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^351]: Nuovo termine giusta il n. I dell’O del 29 giu. 1988, in vigore dal 1° gen. 1989 (RU 1988 1480).
-[^352]: Abrogati dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^353]: Nuovo testo giusta il n. I del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957 (RU 1957 422).
-[^354]: [CS 6 31. RU 1957 527 art. 22 cpv. 2]. Ora: dell’O dell’5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
-[^355]: RS 952.0
-[^356]: Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
-[^357]: Nuovo testo giusta il n. II del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957 (RU 1957 422).
-[^358]: Abrogato dal n. I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
-[^359]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^360]: RS 952.0
-[^361]: RS 220
-[^362]: Nuovo testo giusta il n. I dell’O del 7 dic. 1981, con effetto dal 1° gen. 1982 (RU 1981 2042).
-[^363]: Nuovo testo giusta il n. II lett. B n. 4 del DCF del 23 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 81).
-[^364]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^365]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^366]: Nuovo testo giusta il n. II lett. B n. 4 del DCF del 23 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 81).
-[^367]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^368]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^369]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^370]: RS 210
-[^371]: RS 220
-[^372]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^373]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^374]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^375]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^376]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^377]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^378]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^379]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^380]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^381]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disp. di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
-[^382]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^383]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^384]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^385]: Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^386]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-[^387]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^388]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^389]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^390]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^391]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^392]: Nuovo testo del per. giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^393]: Nuovo testo giusta il n. I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
-[^394]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^395]: RS 836.1
-[^396]: Nuova denominazione giusta il n. I dell’O del 27 mag. 1981, in vigore dal 1° lug. 1981 (RU 1981 538).
-[^397]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420) .
-[^398]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^399]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^400]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^401]: Nuovo testo giusta il n. I del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957 (RU 1957 422).
-[^402]: Nuova denominazione giusta il n. II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960 (RU 1960 242).
-[^403]: Introdotta dal n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
-[^404]: Introdotto dal n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^405]: Introdotto dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^406]: Introdotto dal n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^407]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^408]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^409]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^410]: Nuovo testo giusta il n. I dell’O del 7 dic. 1981, in vigore dal 1° gen. 1982 (RU 1981 2042).
-[^411]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
-[^412]: Nuova espressione giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^413]: Nuova espressione giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^414]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-[^415]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^416]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
-[^417]: Introdotto dal n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
-[^418]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-[^419]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^420]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^421]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^422]: Introdotto dal n. I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1279).
-[^423]: RS 172.041.0
-[^424]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^425]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^426]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^427]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^428]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^429]: Nuova espressione giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il testo.
-[^430]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-[^431]: Nuovo testo giusta il n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-[^432]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007, il cpv. 2 entra in vigore il 1° lug. 2008 (RU 2007 5271).
-[^433]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle publicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
-[^434]: RS 142.513
-[^435]: Introdotta dal n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^436]: Abrogato dal n. I dell’O del 7 nov. 2007, con effetto dal 1° lug. 2008 (RU 2007 5271).
-[^437]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
-[^438]: Introdotto dal n. I dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^439]: Introdotto dal n. I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^440]: Introdotto dal n. I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007, il cpv. 2 entra in vigore il 1° gen. 2008 (RU 2007 5271).
-[^441]: Nuovo testo giusta l’art 17 n. 2 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
-[^442]: Introdotto dal n. I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^443]: Introdotti dal n. I dell’O del 7 nov. 2007 (RU 2007 5271). Abrogati dal n. I dell’O del 17 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 800).
-[^444]: Introdotto dal n. I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta il n. I dell’O del 20 apr. 2016, in vigore dal 1° giu. 2016 (RU 2016 1317).
-[^445]: Abrogato dal n. I dell’O del 7 nov. 2007, con effetto dal 1° lug. 2008 (RU 2007 5271).
-[^446]: Introdotto dal n. I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^447]: Abrogato dal n. I dell’O del 20 apr. 2016, con effetto dal 1° giu. 2016 (RU 2016 1317).
-[^448]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^449]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^450]: Nuovo testo giusta il n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
-[^451]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^452]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^453]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1997 (RU 1969 135).
-[^454]: Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^455]: Nuovo testo giusta il n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^456]: Nuovo testo giusta il n. I dell’O del 5 lug. 1978, in vigore dal 1° gen. 1979 (RU 1978 1172).
-[^457]: Introdotta dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^458]: Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
-[^459]: Introdotto dal n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^460]: Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
-[^461]: Introdotto dal n. I dell’O del 7 dic. 1981 (RU 1981 2042). Nuovo testo giusta il n. I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
-[^462]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^463]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^464]: Introdotto dall’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
-[^465]: RS 0.142.112.681
-[^466]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^467]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^468]: RS 235.1
-[^469]: Per. abrogato dal n. I del DCF del 19 nov. 1965, con effetto dal 1° gen. 1966 (RU 1965 1019).
-[^470]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^471]: Abrogato dal n. I dell’O del 17 giu. 1985, con effetto dal 1° gen. 1986 (RU 1985 913).
-[^472]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
-[^473]: Nuovo testo giusta il n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
-[^474]: Nuovo testo giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
-[^475]: Introdotto dal n. I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
-[^476]: RS 642.115.325.1
-[^477]: Introdotto dal n. I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-[^478]: Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
-[^479]: La mod. giusta l’all. 2 n. II 117 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo francese (RU 2022 568).
-[^480]: Abrogati dal n. I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2579).
-[^481]: Nuovo testo giusta il n. II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
-[^482]: Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5631).
-[^483]: Introdotto dal n. I dell’O dell’11 ago. 1976 (RU 1976 1720). Nuovo testo giusta il n. I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
-[^484]: Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
-[^485]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^486]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^487]: Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
-[^488]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
-[^489]: Abrogato dal n. I dell’O del 13 set. 1995, con effetto dal 1° gen. 1996 (RU 1995 4376).
-[^490]: Nuovo testo giusta il n. I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
-[^491]: Nuovo testo giusta il n. I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
-[^492]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^493]: Nuovo testo giusta il n. I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
-[^494]: Nuovo testo giusta il n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-[^495]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-[^496]: RS 281.1
-[^497]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^498]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^499]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^500]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^501]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^502]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^503]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
-[^504]: NT
-[^505]: Nuovo testo giusta il n. I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4605).
-[^506]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^507]: Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^508]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
-[^509]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^510]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^511]: Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
-[^512]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^513]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^514]: RS 221.302.3
-[^515]: Abrogati dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^516]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^517]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^518]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^519]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^520]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^521]: Nuovo testo giusta il n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
-[^522]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^523]: Abrogati dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^524]: Nuovo testo giusta il n. I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^525]: Abrogata dal n. I dell’O del 17 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 800).
-[^526]: Abrogata dal n. I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2905).
-[^527]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^528]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^529]: Introdotta dal n. 1 dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^530]: Introdotta dal n. I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
-[^531]: Introdotta dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
-[^532]: Introdotta dall’all. 2 n. 2 dell’O dell’11 apr. 2018 sulla registrazione delle malattie tumorali, in vigore dal 1° giu. 2018 (RU 2018 2019).
-[^533]: RS 818.33
-[^534]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^535]: RS 235.1; 235.11
-[^536]: RS 120.73
-[^537]: FF 2019 1173
-[^538]: Introdotta dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^539]: Introdotto dal n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
-[^540]: Abrogato dal n. I dell’O del 26 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 4057).
-[^541]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^542]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^543]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^544]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^545]: Abrogato dal n. I dell’O del 21 gen. 1987, con effetto dal 1° lug. 1987 (RU 1987 445).
-[^546]: Introdotto dal n. I del DCF del 3 apr. 1964, (RU 1964 324). Nuovo testo giusta il n. I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
-[^547]: Introdotto dall’all. n. 20 dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al TF e al TFA (RU 1993 901). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^548]: Nuova denominazione giusta il n. II lett. a del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^549]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^550]: Nuovo testo giusta il n. I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
-[^551]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^552]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^553]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^554]: Abrogati dall’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1985 (RU 1984 543).
-[^555]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^556]: Introdotto dal n. I del DCF del 20 apr. 1951 (RU 1951 392). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^557]: Nuovo testo giusta il n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^558]: Nuovo testo giusta il n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
-[^559]: Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^560]: Abrogato dal n. II 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^561]: Introdotto dal n. I dell’O del 17 set. 1997 (RU 1997 2219). Abrogato dal n. I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
-[^562]: Abrogato dall’all. n. 15 dell’O del 30 gen. 1991 sull’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 370).
-[^563]: Nuovo testo giusta il n. I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
-[^564]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^565]: Nuovo testo giusta il n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^53]: Originario art. 6ter. Introdotto dalla cifra I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^54]: Nuovo testo giusta la cifra I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^55]: Nuovo testo giusta la cifra I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^56]: Nuovo testo giusta la cifra I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^57]: Introdotto dalla cifra I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^58]: Nuovo testo giusta la cifra I dell’O del 18 ott. 1974, in vigore dal 1° gen. 1976 (RU 1974 1594).
+[^59]: Nuova denominazione giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420). Di tale mod. è tenuto conto in tutto il presente testo.
+[^60]: Nuovo testo giusta la cifra I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
+[^61]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 462).
+[^62]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 462).
+[^63]: RS 834.1
+[^64]: Introdotta dalla cifra I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta la cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^65]: Introdotta dalla cifra I dell’O del 27 mag. 1981 (RU 1981 538). Nuovo testo giusta la cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^66]: Nuova espr. giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750). Di detta mod. è tenuto conto in tutto il testo.
+[^67]: Nuovo testo giusta la cifra I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
+[^68]: RS 642.11
+[^69]: RS 832.10
+[^70]: Introdotto dalla cifra I del DCF del 10 mag. 1957 (RU 1957 422). Nuovo testo giusta la cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^71]: Introdotto dalla cifra I dell’O del 18 set. 2000 (RU 2000 2629). Nuovo testo giusta la cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^72]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^73]: RS 831.40
+[^74]: Introdotto dalla cifra I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^75]: Nuovo testo giusta la cifra I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
+[^76]: Correzione del 5 set. 2017 (RU 2017 4813).
+[^77]: Per. introdotto dalla cifra I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^78]: Abrogato dalla cifra I dell’O del 26 set. 2008, con effetto dal 1° gen. 2009 (RU 2008 4711).
+[^79]: Abrogato dalla cifra I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2162).
+[^80]: Nuovo testo giusta la cifra I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4141).
+[^81]: Abrogato dalla cifra I dell’O del 26 set. 1994, con effetto dal 1° gen. 1995 (RU 1994 2162).
+[^82]: Nuovo testo giusta la cifra I del DCF del 4 lug. 1961, in vigore dal 1° gen. 1962 (RU 1961 517).
+[^83]: Nuovo testo giusta la cifra I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4141).
+[^84]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^85]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^86]: Abrogati dalla cifra I dell’O del 7 dic. 1981, con effetto dal 1° gen. 1982 (RU 1981 2042).
+[^87]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 1982 (RU 2011 4759).
+[^88]: Introdotto dalla cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 462).
+[^89]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^90]: RS 642.11
+[^91]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^92]: Introdotto dalla cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^93]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^94]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 462).
+[^95]: Abrogato dalla cifra I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
+[^96]: Nuovo testo giusta la cifra I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
+[^97]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 462).
+[^98]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^99]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^100]: Nuovo testo giusta la cifra I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^101]: Nuovo testo giusta la cifra I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^102]: Nuovo testo giusta la cifra I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^103]: Nuovo testo giusta la cifra I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^104]: Nuovo testo giusta la cifra I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2162).
+[^105]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^106]: Nuovo testo giusta la cifra I dell’O del 22 set. 2006, in vigore dal 1° gen. 2007 (RU 2006 4141).
+[^107]: Introdotto dalla cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^108]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^109]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^110]: Abrogato dalla cifra I dell’O del 1° mar. 2000, con effetto dal 1° gen. 2001 (RU 2000 1441).
+[^111]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^112]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^113]: Nuovo testo giusta la cifra I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^114]: Tit. che precedeva l’art. 27 e posposto giusta la cifra II cpv. 2 del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^115]: Nuovo testo giusta la cifra I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^116]: RS 831.20
+[^117]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 462).
+[^118]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
+[^119]: Introdotto dalla cifra I dell’O del 29 nov. 1995 (RU 1996 668, 2000 701). Nuovo testo giusta la cifra I dell’O del 20 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3337).
+[^120]: Introdotto dalla cifra I dell’O del 20 set. 2002 (RU 2002 3337). Abrogato dalla cifra I dell’O del 19 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4759).
+[^121]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^122]: RS 831.30
+[^123]: RS 837.2
+[^124]: Introdotto dalla cifra I dell’O del 24 set. 2010 (RU 2010 4573). Nuovo testo giusta l’all. n. 1 dell’O dell’11 giu. 2021 sulle prestazioni transitorie per i disoccupati anziani, in vigore dal 1° lug. 2021 (RU 2021 376).
+[^125]: Introdotto dalla cifra I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta la cifra I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^126]: RU 1985 1449
+[^127]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^128]: Nuovo testo giusta la cifra I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^129]: RS 642.11
+[^130]: Nuovo testo giusta la cifra I dell’O del 26 set. 2008, in vigore dal 1° gen. 2009 (RU 2008 4711).
+[^131]: Introdotto dalla cifra I dell’O del 26 set. 2008 (RU 2008 4711). Nuovo testo giusta la cifra I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^132]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^133]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^134]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^135]: Correzione del 16 giu. 2020 (RU 2020 2185).
+[^136]: Abrogato dalla cifra I dell’O del 16 set. 1996, con effetto dal 1° gen. 1997 (RU 1996 2758).
+[^137]: Tit. che precedeva l’art. 30 e posposto giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^138]: Nuovo testo giusta la cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^139]: Nuovo testo giusta la cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^140]: Per. abrogato dalla cifra I n. 1 dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973 (RU 1972 2338).
+[^141]: Nuovo testo giusta la cifra I del DCF del 4 lug. 1961, in vigore dal 1° gen. 1962 (RU 1961 517).
+[^142]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^143]: Abrogato dalla cifra I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
+[^144]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^145]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^146]: RS 192.12
+[^147]: Nuovo testo giusta l’all. n. 14 dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal 1° gen. 2008 (RU 2007 6657).
+[^148]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^149]: Introdotto dalla cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^150]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^151]: Introdotta dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^152]: RS 822.41
+[^153]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^154]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^155]: Introdotto dalla cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^156]: Introdotto dalla cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^157]: Introdotto dalla cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^158]: RS 281.1
+[^159]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^160]: Introdotto dalla cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^161]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^162]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 462).
+[^163]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^164]: Introdotto dalla cifra I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^165]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^166]: RS 822.41
+[^167]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^168]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^169]: Nuovo testo giusta la cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^170]: Nuovo testo giusta la cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^171]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^172]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^173]: Introdotto dalla cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^174]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^175]: Nuovo testo giusta la cifra I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^176]: Nuovo testo giusta la cifra I 1 del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110). Nuovo testo giusta il n. I del DCF del 30 dic. 1953 (RU 1954 110).
+[^177]: Introdotto dalla cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^178]: Introdotto dalla cifra I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^179]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^180]: RS 822.41
+[^181]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^182]: Introdotto dalla cifra I n. 1 dell’O del 20 mar. 2020 sui provvedimenti riguardo al coronavirus concernenti l’indennità per lavoro ridotto e il conteggio dei contributi alle assicurazioni sociali, in vigore dal 21 mar. al 20 set. 2020 (RU 2020 875).
+[^183]: Introdotto dalla cifra I dell’O del 29 apr. 2020, in vigore dal 21 mar. 2020 (RU 2020 1407).
+[^184]: Introdotto dalla cifra I dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^185]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^186]: Introdotto dalla cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^187]: Abrogato dalla cifra I dell’O del 1° mar. 2000, con effetto dal 1° gen. 2001 (RU 2000 1441).
+[^188]: RS 210
+[^189]: Nuovo testo giusta la cifra I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1969 (RU 1969 135).
+[^190]: Abrogati dalla cifra I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^191]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^192]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^193]: Abrogato dalla cifra I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^194]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^195]: RU 2012 5759
+[^196]: Introdotto dalla cifra I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^197]: Introdotto dalla cifra I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^198]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^199]: Originario art. 50bis. Introdotto dalla cifra I dell’O del 26 set. 1994, in vigore dal 1° gen. 1995 (RU 1994 2162).
+[^200]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^201]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^202]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^203]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^204]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008 (RU 2007 5271).
+[^205]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^206]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^207]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2007, in vigore dal 1° lug. 2008 (RU 2007 5271).
+[^208]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^209]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^210]: Nuovo testo giusta la cifra I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1969 (RU 1969 135).
+[^211]: Abrogato dalla cifra I dell’O del 17 set. 1997, con effetto dal 1° gen. 1998 (RU 1997 2219).
+[^212]: Nuovo testo giusta la cifra I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361, 2012 5797).
+[^213]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^214]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^215]: Introdotto dalla cifra I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
+[^216]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^217]: Introdotto dalla cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^218]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^219]: Nuovo testo giusta la cifra I dell’O del 17 set. 1997, in vigore dal 1° gen. 1998 (RU 1997 2219).
+[^220]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^221]: Introdotto dalla cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^222]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^223]: Nuovo testo giusta la cifra I dell’O del 24 giu. 1992, in vigore dal 1° gen. 1992 (RU 1992 1288).
+[^224]: Nuovo testo giusta la cifra I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361).
+[^225]: Introdotto dall’art. 11 dell’O 82 del 24 giu. 1981 su gli adeguamenti all’evoluzione dei prezzi e dei salari nell’AVS/AI, in vigore dal 1° gen. 1982 (RU 1981 1014).
+[^226]: Introdotto dalla cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^227]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^228]: Introdotto dalla cifra I dell’O del 16 set. 1998 (RU 1998 2579). Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^229]: Abrogato dalla cifra I dell’O del 18 ott. 2000, con effetto dal 1° giu. 2002 (RU 2002 1351).
+[^230]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^231]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^232]: Introdotto dalla cifra I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^233]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^234]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^235]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^236]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^237]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^238]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^239]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^240]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^241]: Introdotto dalla cifra I dell’O del 25 ago. 1999 (RU 1999 2681). Abrogato dalla cifra I dell’O del 14 mag. 2014, con effetto dal 1° gen. 2015 (RU 2014 1361).
+[^242]: Introdotto dalla cifra I dell’O del 14 mag. 2014, in vigore dal 1° gen. 2015 (RU 2014 1361).
+[^243]: Introdotto dalla cifra I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^244]: Introdotto dalla cifra I dell’O del 29 nov. 1995 (RU 1996 668). Abrogato dalla cifra I dell’O del 21 mag. 2003, con effetto dal 1° gen. 2004 (RU 2003 3835).
+[^245]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^246]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^247]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^248]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^249]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^250]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^251]: Introdotto dalla cifra I n. 1 dell’O dell’11 ott. 1972 (RU 1972 2338). Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^252]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^253]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2025 al 31 dic. 2033 (RU 2023 506).
+[^254]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^255]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^256]: Abrogato dalla cifra II n. 2 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
+[^257]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^258]: Nuova denominazione giusta la cifra II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960 (RU 1960 242). Originario tit. avanti l’art. 56.
+[^259]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^260]: Introdotto dalla cifra I dell’O del 29 nov. 1995 (RU 1996 668). Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^261]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^262]: Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Abrogato dalla cifra I dell’O del 28 ago. 2024, con effetto dal 1° gen. 2025 (RU 2024 462).
+[^263]: Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^264]: Nuovo testo giusta la cifra I dell’O del 28 ago. 2024, in vigore dal 1° gen. 2025 (RU 2024 462).
+[^265]: Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^266]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^267]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
+[^268]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^269]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^270]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^271]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^272]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^273]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^274]: RS 831.20
+[^275]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2025 al 31 dic. 2033 (RU 2023 506).
+[^276]: Abrogato dalla cifra I dell’O del 30 ago. 2023, con effetto dal 1° gen. 2024 (RU 2023 506).
+[^277]: Introdotto dal la cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^278]: Nuovo testo giusta la cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^279]: Nuovo testo giusta la cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^280]: Nuovo testo giusta la cifra I dell’O del 18 set. 2000, in vigore dal 1° gen. 2001 (RU 2000 2629).
+[^281]: Nuovo testo giusta la cifra III cpv. 3 dell’O del 30 ago. 2023, in vigore dal 1° gen. 2025 al 31 dic. 2033 (RU 2023 506).
+[^282]: Abrogati dalla cifra I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^283]: Originario tit. D divenuto in seguito E. Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^284]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^285]: RS 831.201
+[^286]: Nuovo testo giusta la cifra I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3523 6847 cifra II n. 1).
+[^287]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^288]: Introdotto dalla cifra I dell’O del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3523 6847 cifra II n. 1).
+[^289]: Introdotto dalla cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^290]: RS 831.201
+[^291]: Introdotto dalla cifra I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6483).
+[^292]: Originario tit. E divenuto in seguito F. Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
+[^293]: Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
+[^294]: Originario tit. F divenuto in seguito G.
+[^295]: Nuovo testo giusta l’art. 143 dell’O del 20 dic. 1982 sull’assicurazione contro gli infortuni, in vigore dal 1° gen. 1984 (RU 1983 38).
+[^296]: Nuovo testo del per. giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^297]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^298]: RS 831.201
+[^299]: Originario cpv. 1bis. Introdotto dalla cifra I dell’O del 29 giu. 1983, in vigore dal 1° gen. 1984 (RU 1983 903).
+[^300]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^301]: Nuovo testo giusta la cifra I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^302]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^303]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^304]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^305]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^306]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^307]: Abrogata dalla cifra I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1969 (RU 1969 135).
+[^308]: Abrogato dalla cifra I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^309]: Introdotto dalla cifra I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^310]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^311]: Nuovo testo giusta la cifra II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^312]: Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^313]: RS 831.201
+[^314]: Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta la cifra II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^315]: RS 831.201
+[^316]: Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^317]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^318]: Introdotto dalla cifra I del DCF del 10 mag. 1957 (RU 1957 422). Nuovo testo giusta la cifra I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1997 (RU 1969 135).
+[^319]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^320]: Nuovo testo giusta la cifra II dell’O del 15 giu. 1992, in vigore dal 1° lug. 1992 (RU 1992 1251).
+[^321]: Nuovo testo giusta la cifra I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^322]: Abrogato dalla cifra I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^323]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^324]: Introdotto dalla cifra I dell’O del 7 lug. 1982 (RU 1982 1279). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^325]: Introdotto dalla cifra I dell’O del 14 nov. 2001, in vigore dal 1° gen. 2002 (RU 2002 199).
+[^326]: Nuovo testo giusta la cifra I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^327]: Introdotto dalla cifra I dell’O del 24 set. 2010, in vigore dal 1° gen. 2011 (RU 2010 4573).
+[^328]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^329]: Nuovo testo giusta la cifra II n. 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^330]: Abrogato dalla cifra I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^331]: Nuovo testo giusta la cifra I dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
+[^332]: Introdotto dalla cifra I dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta la cifra I dell’O del 24 set. 2004, in vigore dal 1° gen. 2005 (RU 2004 4361).
+[^333]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^334]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^335]: Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^336]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^337]: Abrogati dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^338]: Introdotto dalla cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^339]: Abrogato dalla cifra I n. 1 dell’O dell’11 ott. 1972, con effetto dal 1° gen. 1973 (RU 1972 2338).
+[^340]: Introdotto dalla cifra I del DCF del 10 gen. 1969 (RU 1969 135). Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^341]: Introdotto dalla cifra I dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^342]: Abrogato dalla cifra I dell’O del 29 nov. 1995, con effetto dal 1° gen. 1997 (RU 1996 668).
+[^343]: Abrogati dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^344]: RS 210
+[^345]: RS 220
+[^346]: Nuovo testo giusta la cifra I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^347]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^348]: Nuovo termine giusta la cifra I dell’O del 29 giu. 1988, in vigore dal 1° gen. 1989 (RU 1988 1480).
+[^349]: Abrogati dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^350]: Nuovo testo giusta la cifra I del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957 (RU 1957 422).
+[^351]: [CS 6 31. RU 1957 527 art. 22 cpv. 2]. Ora: dell’O dell’5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
+[^352]: RS 952.0
+[^353]: Abrogato dalla cifra I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
+[^354]: Nuovo testo giusta la cifra II del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957 (RU 1957 422).
+[^355]: Abrogato dalla cifra I del DCF del 10 mag. 1957, con effetto dal 1° gen. 1957 (RU 1957 422).
+[^356]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^357]: RS 952.0
+[^358]: RS 220
+[^359]: Nuovo testo giusta la cifra I dell’O del 7 dic. 1981, con effetto dal 1° gen. 1982 (RU 1981 2042).
+[^360]: Nuovo testo giusta la cifra II lett. B n. 4 del DCF del 23 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 81).
+[^361]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^362]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^363]: Nuovo testo giusta la cifra II lett. B n. 4 del DCF del 23 dic. 1968, in vigore dal 1° gen. 1969 (RU 1969 81).
+[^364]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^365]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^366]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^367]: RS 210
+[^368]: RS 220
+[^369]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^370]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^371]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^372]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^373]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^374]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^375]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^376]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^377]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^378]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disp. di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
+[^379]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^380]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^381]: Nuovo testo giusta la cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^382]: Nuovo testo del per. giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^383]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^384]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^385]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^386]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^387]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^388]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^389]: Nuovo testo del per. giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^390]: Nuovo testo giusta la cifra I dell’O del 18 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2824).
+[^391]: Nuovo testo giusta la cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^392]: RS 836.1
+[^393]: Nuova denominazione giusta la cifra I dell’O del 27 mag. 1981, in vigore dal 1° lug. 1981 (RU 1981 538).
+[^394]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420) .
+[^395]: Nuovo testo giusta la cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^396]: Nuovo testo giusta la cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^397]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^398]: Nuovo testo giusta la cifra I del DCF del 10 mag. 1957, in vigore dal 1° gen. 1957 (RU 1957 422).
+[^399]: Nuova denominazione giusta la cifra II del DCF del 5 feb. 1960, in vigore dal 1° gen. 1960 (RU 1960 242).
+[^400]: Introdotta dalla cifra I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^401]: Introdotto dalla cifra I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^402]: Introdotto dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^403]: Introdotto dalla cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^404]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^405]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^406]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^407]: Nuovo testo giusta la cifra I dell’O del 7 dic. 1981, in vigore dal 1° gen. 1982 (RU 1981 2042).
+[^408]: Nuovo testo giusta la cifra I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^409]: Nuova espr. giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^410]: Nuova espr. giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^411]: Nuovo testo giusta la cifra I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^412]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^413]: Nuovo testo giusta la cifra I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^414]: Introdotto dalla cifra I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^415]: Nuovo testo giusta la cifra I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^416]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^417]: Introdotto dalla cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^418]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^419]: Introdotto dalla cifra I dell’O del 7 lug. 1982, in vigore dal 1° gen. 1983 (RU 1982 1279).
+[^420]: RS 172.041.0
+[^421]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^422]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^423]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^424]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^425]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^426]: Nuova espressione giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. è tenuto conto in tutto il testo.
+[^427]: Introdotto dalla cifra I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^428]: Nuovo testo giusta la cifra I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^429]: Introdotto dalla cifra I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007, il cpv. 2 entra in vigore il 1° lug. 2008 (RU 2007 5271).
+[^430]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle publicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
+[^431]: RS 142.513
+[^432]: Introdotta dalla cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^433]: Abrogato dalla cifra I dell’O del 7 nov. 2007, con effetto dal 1° lug. 2008 (RU 2007 5271).
+[^434]: Introdotto dalla cifra I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007 (RU 2007 5271).
+[^435]: Introdotto dalla cifra I dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^436]: Introdotto dalla cifra I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^437]: Introdotto dalla cifra I dell’O del 7 nov. 2007, in vigore dal 1° dic. 2007, il cpv. 2 entra in vigore il 1° gen. 2008 (RU 2007 5271).
+[^438]: Nuovo testo giusta l’art 17 n. 2 dell’O Ordipro del 22 mar. 2019, in vigore dal 1° mag. 2019 (RU 2019 1089).
+[^439]: Introdotto dalla cifra I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^440]: Introdotti dalla cifra I dell’O del 7 nov. 2007 (RU 2007 5271). Abrogati dalla cifra I dell’O del 17 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 800).
+[^441]: Introdotto dalla cifra I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta la cifra I dell’O del 20 apr. 2016, in vigore dal 1° giu. 2016 (RU 2016 1317).
+[^442]: Abrogato dalla cifra I dell’O del 7 nov. 2007, con effetto dal 1° lug. 2008 (RU 2007 5271).
+[^443]: Introdotto dalla cifra I dell’O del 7 nov. 2007 (RU 2007 5271). Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^444]: Abrogato dalla cifra I dell’O del 20 apr. 2016, con effetto dal 1° giu. 2016 (RU 2016 1317).
+[^445]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^446]: Nuovo testo giusta la cifra I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^447]: Nuovo testo giusta la cifra I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
+[^448]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^449]: Nuovo testo giusta la cifra I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^450]: Nuovo testo giusta la cifra I del DCF del 10 gen. 1969, con effetto dal 1° gen. 1997 (RU 1969 135).
+[^451]: Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^452]: Nuovo testo giusta la cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^453]: Nuovo testo giusta la cifra I dell’O del 5 lug. 1978, in vigore dal 1° gen. 1979 (RU 1978 1172).
+[^454]: Introdotta dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^455]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
+[^456]: Introdotto dalla cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^457]: Nuovo testo giusta la cifra I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
+[^458]: Introdotto dalla cifra I dell’O del 7 dic. 1981 (RU 1981 2042). Nuovo testo giusta la cifra I dell’O del 16 set. 1998, in vigore dal 1° gen. 1999 (RU 1998 2579).
+[^459]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^460]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^461]: Introdotto dall’all. n. 1 dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5149).
+[^462]: RS 0.142.112.681
+[^463]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^464]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^465]: RS 235.1
+[^466]: Per. abrogato dalla cifra I del DCF del 19 nov. 1965, con effetto dal 1° gen. 1966 (RU 1965 1019).
+[^467]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^468]: Abrogato dalla cifra I dell’O del 17 giu. 1985, con effetto dal 1° gen. 1986 (RU 1985 913).
+[^469]: Nuovo testo giusta la cifra I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^470]: Nuovo testo giusta la cifra I 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^471]: Nuovo testo giusta la cifra I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329).
+[^472]: Introdotto dalla cifra I n. 1 dell’O dell’11 ott. 1972, in vigore dal 1° gen. 1973 (RU 1972 2338).
+[^473]: RS 642.115.325.1
+[^474]: Introdotto dalla cifra I dell’O del 21 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 6329). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+[^475]: Nuovo testo giusta l’all. n. 8 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^476]: La mod. giusta l’all. 2 cifra II n. 117 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023, concerne soltanto il testo francese (RU 2022 568).
+[^477]: Abrogati dalla cifra I dell’O del 16 set. 1998, con effetto dal 1° gen. 1999 (RU 1998 2579).
+[^478]: Nuovo testo giusta la cifra II 58 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998 (RU 1997 2779).
+[^479]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5631).
+[^480]: Introdotto dalla cifra I dell’O dell’11 ago. 1976 (RU 1976 1720). Nuovo testo giusta la cifra I dell’O del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3331).
+[^481]: Nuovo testo giusta la cifra I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
+[^482]: Introdotto dalla cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^483]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^484]: Abrogato dalla cifra I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
+[^485]: Nuovo testo giusta la cifra I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
+[^486]: Abrogato dalla cifra I dell’O del 13 set. 1995, con effetto dal 1° gen. 1996 (RU 1995 4376).
+[^487]: Nuovo testo giusta la cifra I dell’O dell’11 ago. 1976, in vigore dal 1° gen. 1977 (RU 1976 1720).
+[^488]: Nuovo testo giusta la cifra I dell’O del 13 set. 1995, in vigore dal 1° gen. 1996 (RU 1995 4376).
+[^489]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^490]: Nuovo testo giusta la cifra I dell’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
+[^491]: Nuovo testo giusta la cifra I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^492]: Introdotto dalla cifra I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^493]: RS 281.1
+[^494]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 750).
+[^495]: RS 281.1
+[^496]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^497]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^498]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 750).
+[^499]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^500]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^501]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^502]: Nuovo testo giusta la cifra I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
+[^503]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^504]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4605).
+[^505]: Nuovo testo giusta la cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^506]: Introdotto dalla cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^507]: Nuovo testo giusta la cifra I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
+[^508]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^509]: Nuovo testo giusta la cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^510]: Nuovo testo giusta la cifra I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5125).
+[^511]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^512]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^513]: RS 221.302.3
+[^514]: Abrogati dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^515]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^516]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^517]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^518]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^519]: Introdotto dalla cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^520]: Nuovo testo giusta la cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^521]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^522]: Abrogati dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^523]: Nuovo testo giusta la cifra I dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^524]: Abrogata dalla cifra I dell’O del 17 nov. 2021, con effetto dal 1° gen. 2022 (RU 2021 800).
+[^525]: Abrogata dalla cifra I dell’O del 22 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 2905).
+[^526]: Nuovo testo giusta la cifra I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^527]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^528]: Introdotta dal n. 1 dell’O del 18 ott. 1974 (RU 1974 1594). Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^529]: Introdotta dalla cifra I dell’O del 29 nov. 1995, in vigore dal 1° gen. 1997 (RU 1996 668).
+[^530]: Introdotta dalla cifra I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
+[^531]: Introdotta dall’all. 2 n. 2 dell’O dell’11 apr. 2018 sulla registrazione delle malattie tumorali, in vigore dal 1° giu. 2018 (RU 2018 2019).
+[^532]: RS 818.33
+[^533]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^534]: RS 235.1; 235.11
+[^535]: RS 120.73
+[^536]: FF 2019 1173
+[^537]: Introdotta dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^538]: Introdotto dalla cifra I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4519).
+[^539]: Abrogato dalla cifra I dell’O del 26 ott. 2016, con effetto dal 1° gen. 2017 (RU 2016 4057).
+[^540]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^541]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^542]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^543]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^544]: Abrogato dalla cifra I dell’O del 21 gen. 1987, con effetto dal 1° lug. 1987 (RU 1987 445).
+[^545]: Introdotto dalla cifra I del DCF del 3 apr. 1964, (RU 1964 324). Nuovo testo giusta la cifra I dell’O del 21 gen. 1987, in vigore dal 1° lug. 1987 (RU 1987 445).
+[^546]: Introdotto dall’all. n. 20 dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere deferite al TF e al TFA (RU 1993 901). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^547]: Nuova denominazione giusta la cifra II lett. a del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^548]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^549]: Nuovo testo giusta la cifra I del DCF del 30 dic. 1953, in vigore dal 1° gen. 1954 (RU 1954 110).
+[^550]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^551]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^552]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^553]: Abrogati dall’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, con effetto dal 1° gen. 1985 (RU 1984 543).
+[^554]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^555]: Introdotto dalla cifra I del DCF del 20 apr. 1951 (RU 1951 392). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^556]: Nuovo testo giusta la cifra II n. 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^557]: Nuovo testo giusta la cifra I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 603).
+[^558]: Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^559]: Abrogato dalla cifra II n. 91 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^560]: Introdotto dalla cifra I dell’O del 17 set. 1997 (RU 1997 2219). Abrogato dalla cifra I dell’O dell’11 set. 2002, con effetto dal 1° gen. 2003 (RU 2002 3710).
+[^561]: Abrogato dall’all. n. 15 dell’O del 30 gen. 1991 sull’approvazione di atti legislativi dei Cantoni da parte della Confederazione, con effetto dal 1° feb. 1991 (RU 1991 370).
+[^562]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2000, in vigore dal 1° gen. 2001 (RU 2000 1441).
+[^563]: Nuovo testo giusta l’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^564]: Nuovo testo giusta la cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^565]: Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
 [^566]: Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
-[^567]: Nuovo testo giusta l’art. 61 dell’O del 18 apr. 1984 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, in vigore dal 1° gen. 1985 (RU 1984 543).
-[^568]: Introdotto dal n. I dell’O del 21 gen. 1987 (RU 1987 445). Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001(RU 2000 2905).
-[^569]: Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2905).
-[^570]: RS 172.041.0
-[^571]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^572]: Nuovo testo giusta il n. I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
-[^573]: Abrogato dal n. I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
-[^574]: Nuovo testo giusta il n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^575]: Introdotto dal n. I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
-[^576]: Abrogato dal n. I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
-[^577]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
-[^578]: RS 822.41
-[^579]: Nuovo testo giusta il n. I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
-[^580]: Introdotto dal n. I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
-[^581]: RS 281.1
-[^582]: Introdotto dal n. I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
-[^583]: Nuovo testo giusta il n. I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 324).
-[^584]: Nuovo testo giusta il n. I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
-[^585]: Introdotto dal n. I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
-[^586]: Abrogato dal n. I dell’O del 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 5077).
-[^587]: Nuovo testo giusta il n. I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
+[^567]: Introdotto dalla cifra I dell’O del 21 gen. 1987 (RU 1987 445). Nuovo testo giusta la cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001(RU 2000 2905).
+[^568]: Introdotto dalla cifra I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2905).
+[^569]: RS 172.041.0
+[^570]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^571]: Nuovo testo giusta la cifra I del DCF del 19 nov. 1965, in vigore dal 1° gen. 1966 (RU 1965 1019).
+[^572]: Abrogato dalla cifra I dell’O dell’11 ago. 1976, con effetto dal 1° gen. 1977 (RU 1976 1720).
+[^573]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^574]: Introdotto dalla cifra I dell’O del 16 set. 1996, in vigore dal 1° gen. 1997 (RU 1996 2758).
+[^575]: Abrogato dalla cifra I dell’O del 22 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 750).
+[^576]: Introdotto dall’all. n. 2 dell’O del 6 set. 2006 contro il lavoro nero, in vigore dal 1° gen. 2008 (RU 2007 373).
+[^577]: RS 822.41
+[^578]: Nuovo testo giusta la cifra I dell’O del 26 ott. 2016, in vigore dal 1° gen. 2017 (RU 2016 4057).
+[^579]: Introdotto dalla cifra I dell’O del 30 set. 2009, in vigore dal 1° gen. 2010 (RU 2009 5183).
+[^580]: RS 281.1
+[^581]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2025 (RU 2023 750).
+[^582]: Introdotto dalla cifra I dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 750).
+[^583]: Nuovo testo giusta la cifra I del DCF del 3 apr. 1964, in vigore dal 1° gen. 1964 (RU 1964 324).
+[^584]: Nuovo testo giusta la cifra I del DCF del 10 gen. 1969, in vigore dal 1° gen. 1997 (RU 1969 135).
+[^585]: Introdotto dalla cifra I del DCF del 20 apr. 1951, in vigore dal 1° gen. 1951 (RU 1951 392).
+[^586]: Abrogato dalla cifra I dell’O del 30 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 5077).
+[^587]: Nuovo testo giusta la cifra I dell’O del 17 giu. 1985, in vigore dal 1° gen. 1986 (RU 1985 913).
 [^588]: Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
-[^589]: Abrogati dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
-[^590]: Introdotto dal n. 1 dell’O del 18 ott. 1974 (RU 1974 1594). Abrogato dal n. I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
+[^589]: Abrogati dalla cifra I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
+[^590]: Introdotto dal n. 1 dell’O del 18 ott. 1974 (RU 1974 1594). Abrogato dalla cifra I dell’O del 24 set. 2004, con effetto dal 1° gen. 2005 (RU 2004 4361).
 [^591]: Introdotto dal n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594).
 [^592]: RU 1975 900
 [^593]: Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento delle disp. di diritto federale alle nuove denominazioni dei dipartimenti e uffici (non pubblicato).
-[^594]: Introdotto dal n. I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
+[^594]: Introdotto dalla cifra I dell’O del 5 apr. 1978, in vigore dal 1° gen. 1979 (RU 1978 420).
 [^595]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
-[^596]: Nuovo testo giusta il n. I 16 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
+[^596]: Nuovo testo giusta la cifra I n. 16 dell’O del 7 nov. 2007 sulla nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
 [^597]: RS 616.1
 [^598]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^599]: RS 831.201
-[^600]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^600]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
 [^601]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^602]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^603]: Introdotto dall’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
@@ -3148,20 +3197,20 @@ Per quanto concerne gli obblighi di attestazione di cui all’articolo 143 capov
 [^605]: Nuovo testo giusta l’all. n. 2 dell’O del 3 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 706).
 [^606]: Nuovo testo giusta il n. 1 dell’O del 18 ott. 1974, in vigore dal 1° gen. 1975 (RU 1974 1594). Originario Capo nono.
 [^607]: Originario art. 222.
-[^608]: RU 1985 913. Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^609]: RU 1995 4376. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^608]: RU 1985 913. Abrogata dalla cifra IV n. 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^609]: RU 1995 4376. Abrogate dalla cifra IV n. 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [^610]: RU 1996 668
-[^611]: Abrogata dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^612]: Nuovo testo giusta il n. I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
-[^613]: Nuovo testo giusta il n. I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
-[^614]: RU 1996 2758. Abrogate dal n. IV 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^611]: Abrogata dalla cifra IV n. 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^612]: Nuovo testo giusta la cifra I dell’O del 30 ago. 2023, in vigore dal 1° gen. 2024 (RU 2023 506).
+[^613]: Nuovo testo giusta la cifra I dell’O dell’11 set. 2002, in vigore dal 1° gen. 2003 (RU 2002 3710).
+[^614]: RU 1996 2758. Abrogate dalla cifra IV n. 42 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 [^615]: RU 1998 1499
-[^616]: RU 1999 3044. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
-[^617]: RU 2000 1441. Abrogate dall’all. n. II 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[^616]: RU 1999 3044. Abrogate dall’all. cifra II n. 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
+[^617]: RU 2000 1441. Abrogate dall’all. cifra II n. 5 dell’O del 14 ago. 2013 sulle basi temporali dell’imposta federale diretta, con effetto dal 1° gen. 2014 (RU 2013 2773).
 [^618]: RU 2007 5125
 [^619]: RU 2007 5271
 [^620]: RS 831.20
-[^621]: [RU 1965 535; 1969 120; 1971 32; 1972 2537 n. III; 1974 1589; 1978 391 n. II 2; 1985 2017; 1986 699; 1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 685 n. I 5, 701 n. I 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 n. IV. RU 2007 6055 art. 35].
+[^621]: [RU 1965 535; 1969 120; 1971 32; 1972 2537 cifra II; 1974 1589; 1978 391 cifra II n. 2; 1985 2017; 1986 699; 1996 2466 all. n. 4; 1997 2952; 2000 2687; 2002 685 cifra I n. 5, 701 cifra I n. 6, 3371 all. n. 9, 3453; 2003 3837 all. n. 4; 2006 979 art. 2 n. 8; 2007 5259 cifra IV. RU 2007 6055 art. 35].
 [^622]: RS 834.1
 [^623]: RS 836.1
 [^624]: RS 837.0
