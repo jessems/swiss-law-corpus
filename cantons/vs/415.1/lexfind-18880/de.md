@@ -3,742 +3,349 @@ jurisdiction: "VS"
 number: "415.1"
 title: "Gesetz über den Sport"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/244844/de"
+version: "2025-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/415.1/versions/3432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18880"
-format: "pdf"
+format: "lexwork"
 ---
 
 415.1
 
-Gesetz
-über den Sport
-vom 14.09.2012 (Stand 01.01.2018)
+Gesetz<br>über den Sport
+
+vom 14.09.2012 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der
-Kantonsverfassung;
+
+eingesehen die Artikel 31 Absatz 1 Buchstabe a und 42 Absatz 1 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
-verordnet:1)
 
-1 Allgemeine Bestimmungen
-Art. 1
-1
+verordnet:[^1]
 
-Zweck des Gesetzes
+# 1 Allgemeine Bestimmungen
 
-Das vorliegende Gesetz hat zum Zweck:
+###### Art. 1 Zweck des Gesetzes
 
-a)
-b)
-c)
+<sup>1</sup> Das vorliegende Gesetz hat zum Zweck:
 
-günstige Rahmenbedingungen für die harmonische und nachhaltige
-Entwicklung des Sports im Wallis zu festigen und zu garantieren;
-Sport und Bewegung mit dem Fokus auf sportliche Leistung, Wohlbefinden, Erziehung, Gesundheit, Sicherheit und Integration zu fördern;
-die Werte des Sports und die Anforderungen in Bezug auf eine nachhaltige Entwicklung hervorzuheben.
+- a) günstige Rahmenbedingungen für die harmonische und nachhaltige Entwicklung des Sports im Wallis zu festigen und zu garantieren;
+- b) Sport und Bewegung mit dem Fokus auf sportliche Leistung, Wohlbefinden, Erziehung, Gesundheit, Sicherheit und Integration zu fördern;
+- c) die Werte des Sports und die Anforderungen in Bezug auf eine nachhaltige Entwicklung hervorzuheben.
 
-Art. 2
+###### Art. 2 Geltungsbereich
 
-Geltungsbereich
+<sup>1</sup> Das vorliegende Sportgesetz gilt für Sport und Bewegung auf allen Ebenen und für die gesamte Bevölkerung des Kantons.
 
-Das vorliegende Sportgesetz gilt für Sport und Bewegung auf allen Ebenen
-und für die gesamte Bevölkerung des Kantons.
-1
+###### Art. 3 Werte des Sports
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der
-Funktion in gleicher Weise für Mann und Frau sowie für gesunde Personen oder
-Menschen mit einer Behinderung.
-* Änderungstabellen am Schluss des Erlasses
-1)
+<sup>1</sup> Das Gesetz erachtet Sport und Bewegung als wichtige Dimensionen des menschlichen Lebens, der Erziehung und der Ausbildung; dies aufgrund der wichtigen Werte, die sie vermitteln, namentlich der Wille, Leistungen zu erbringen und Ziele zu erreichen, Selbstwertgefühl, Respekt, Fairplay, Ausdauer, Durchhaltevermögen, Solidarität und Teamgeist. Es strebt ins besondere die Entwicklung regelmässiger sportlicher und körperlicher Betätigung zur Gesundheitsförderung, zur sozialen Integration und zum gesellschaftlichen Zusammenhalt an.
 
-1
+###### Art. 4 Ethik im Sport
 
-415.1
-Art. 3
+<sup>1</sup> Was die Ethik im Sport anbelangt, bezieht sich der Staat auf die sieben Prinzipien, die in der Ethik-Charta im Sport von Swiss Olympic aufgeführt sind:
 
-Werte des Sports
+- a) Gleichbehandlung für alle;
+- b) Sport und soziales Umfeld im Einklang;
+- c) Förderung der Selbst- und Mitverantwortung;
+- d) respektvolle Förderung statt Überforderung;
+- e) Erziehung zu Fairness und Umweltverantwortung;
+- f) gegen Gewalt, Ausbeutung und sexuelle Übergriffe;
+- g) Absage an Doping und Suchtmittel.
 
-Das Gesetz erachtet Sport und Bewegung als wichtige Dimensionen des
-menschlichen Lebens, der Erziehung und der Ausbildung; dies aufgrund der
-wichtigen Werte, die sie vermitteln, namentlich der Wille, Leistungen zu erbringen und Ziele zu erreichen, Selbstwertgefühl, Respekt, Fairplay, Ausdauer, Durchhaltevermögen, Solidarität und Teamgeist. Es strebt ins besondere die Entwicklung regelmässiger sportlicher und körperlicher Betätigung
-zur Gesundheitsförderung, zur sozialen Integration und zum gesellschaftlichen Zusammenhalt an.
-1
+<sup>2</sup> Bei Sport und Bewegung setzt der Staat den Akzent auf Fairplay und fördert den respektvollen Umgang mit Personen, Sachen und Umwelt.
 
-Art. 4
+###### Art. 5 Terminologie
 
-Ethik im Sport
+<sup>1</sup> Die verwendete Terminologie wird in Anhang 1 zum vorliegenden Gesetz erklärt.
 
-Was die Ethik im Sport anbelangt, bezieht sich der Staat auf die sieben
-Prinzipien, die in der Ethik-Charta im Sport von Swiss Olympic aufgeführt
-sind:
-1
+###### Art. 6 Grundsätze
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>1</sup> Der Staat definiert die kantonale Sportpolitik und unterstützt die generelle Ausübung von Sport und Bewegung der gesamten Bevölkerung.
 
-Gleichbehandlung für alle;
-Sport und soziales Umfeld im Einklang;
-Förderung der Selbst- und Mitverantwortung;
-respektvolle Förderung statt Überforderung;
-Erziehung zu Fairness und Umweltverantwortung;
-gegen Gewalt, Ausbeutung und sexuelle Übergriffe;
-Absage an Doping und Suchtmittel.
+<sup>2</sup> Für die Ausübung von Sport und Bewegung ist jede Person in erster Linie selbst verantwortlich.
 
-Bei Sport und Bewegung setzt der Staat den Akzent auf Fairplay und fördert den respektvollen Umgang mit Personen, Sachen und Umwelt.
-2
+<sup>3</sup> Sämtliche Partner aus den Bereichen Schule und Jugend müssen den regelmässigen Sport während der Vorschul- und Schulzeit fördern, namentlich durch eine entsprechende Ausbildung des Personals.
 
-Art. 5
+<sup>4</sup> Der freiwillige Schulsport, der in der Zuständigkeit der Gemeinden liegt, will das Engagement der Schüler bei Sport und Bewegung in ihrer Freizeit verbessern.
 
-Terminologie
+<sup>5</sup> Das Amt für Sport ist an der Umsetzung von Sport- und Bewegungsprogrammen in der Schule beteiligt.
 
-Die verwendete Terminologie wird in Anhang 1 zum vorliegenden Gesetz
-erklärt.
-1
+<sup>6</sup> Sport und Bewegung in der Schule werden durch die Schulgesetzgebung geregelt.
 
-Art. 6
+<sup>7</sup> Aufgrund ihrer Nähe zur Bevölkerung übernehmen die Gemeinden, die Gemeindeverbände und die Regionalverbände die Rolle der treibenden Kraft bei der Ausübung und Weiterentwicklung von Sport und Bewegung der gesamten Bevölkerung.
 
-Grundsätze
+<sup>8</sup> Die kantonalen Sportverbände, die aus den lokalen Sportvereinen bestehen, sind die Stützen des Sports und ihre Initiativen werden gefördert. Ihre Autonomie muss gewahrt bleiben, selbst wenn sie von Seiten der Institutionenunterstützt werden.
 
-Der Staat definiert die kantonale Sportpolitik und unterstützt die generelle
-Ausübung von Sport und Bewegung der gesamten Bevölkerung.
-1
+<sup>9</sup> Breitensport und Spitzensport fallen primär in die Zuständigkeit der kantonalen beziehungsweise nationalen Sportverbände.
 
-Für die Ausübung von Sport und Bewegung ist jede Person in erster Linie
-selbst verantwortlich.
-2
+<sup>10</sup> Die kantonalen Sportverbände und andere Fachpersonen aus dem Sport tragen die Verantwortung für Sportaktivitäten, die sie organisieren.
 
-Sämtliche Partner aus den Bereichen Schule und Jugend müssen den regelmässigen Sport während der Vorschul- und Schulzeit fördern, namentlich
-durch eine entsprechende Ausbildung des Personals.
-3
+<sup>11</sup> Bei der Organisation von grossen Sportveranstaltungen und/oder der Projektkonzipierung von Sportinfrastrukturen oder -anlagen von nationaler und/oder kantonaler Bedeutung beziehungsweise regionaler Bedeutung mit kantonaler Tragweite, für die sich der Staat verpflichtet, wird eine Public Private Partnership angestrebt.
 
-2
+# 2 Aufgaben
 
-415.1
-Der freiwillige Schulsport, der in der Zuständigkeit der Gemeinden liegt, will
-das Engagement der Schüler bei Sport und Bewegung in ihrer Freizeit verbessern.
-4
-
-Das Amt für Sport ist an der Umsetzung von Sport- und Bewegungsprogrammen in der Schule beteiligt.
-5
-
-Sport und Bewegung in der Schule werden durch die Schulgesetzgebung
-geregelt.
-6
+###### Art. 7 Aufgaben des Staates
 
-Aufgrund ihrer Nähe zur Bevölkerung übernehmen die Gemeinden, die
-Gemeindeverbände und die Regionalverbände die Rolle der treibenden
-Kraft bei der Ausübung und Weiterentwicklung von Sport und Bewegung der
-gesamten Bevölkerung.
-7
+<sup>1</sup> Der Staat erfüllt namentlich folgende Aufgaben:
 
-Die kantonalen Sportverbände, die aus den lokalen Sportvereinen bestehen, sind die Stützen des Sports und ihre Initiativen werden gefördert. Ihre
-Autonomie muss gewahrt bleiben, selbst wenn sie von Seiten der Institutionenunterstützt werden.
-8
+- a) er konkretisiert die kantonale Sportpolitik, indem er sich auf die kantonalen Sportverbände, die Gemeinden und Gemeindeverbände stützt;
+- b) er fördert den Ausbau des Sport- und Bewegungsangebots für die gesamte Bevölkerung und greift dabei auf die Möglichkeiten zurück, die von der Organisation der Schulen geboten werden;
+- c) er fördert Sportveranstaltungen von nationaler oder internationaler Bedeutung;
+- d) er begünstigt die Umsetzung von Rahmenbedingungen für den Spitzenund den Nachwuchssport;
+- e) er fördert und unterstützt den Bau von Sportinfrastrukturen von nationaler und/oder kantonaler Bedeutung;
+- f) er koordiniert und unterstützt den Bau von Sportinfrastrukturen von regionaler Bedeutung mit kantonaler Tragweite, sofern diese mit den Richtlinien des kantonalen Konzepts im Einklang stehen; dabei werden die spezifischen Bedürfnisse jeder Region berücksichtigt;
+- g) er begünstigt die optimale Nutzung der Sportinfrastrukturen;
+- h) er unterstützt die Ausbildung im spezifischen Bereich Sport und Bewegung;
+- i) er fördert die Freiwilligenarbeit, wobei der Fokus auf Qualität gelegt wird;
+- j) er fördert die Bekämpfung von Korruption, Doping, Gewalt und jeglicher Form von Diskriminierung und Belästigung;
+- k) er gewährleistet die Koordination zwischen den grossen Sportveranstaltungen und den touristischen und wirtschaftlichen Zielen des Kantons.
 
-Breitensport und Spitzensport fallen primär in die Zuständigkeit der kantonalen beziehungsweise nationalen Sportverbände.
-9
+<sup>2</sup> Der Staat kann gewisse Aufgaben dem für den Sport zuständigen Departement übertragen (nachstehend: Departement).
 
-Die kantonalen Sportverbände und andere Fachpersonen aus dem Sport
-tragen die Verantwortung für Sportaktivitäten, die sie organisieren.
-10
-
-Bei der Organisation von grossen Sportveranstaltungen und/oder der
-Projektkonzipierung von Sportinfrastrukturen oder -anlagen von nationaler
-und/oder kantonaler Bedeutung beziehungsweise regionaler Bedeutung mit
-kantonaler Tragweite, für die sich der Staat verpflichtet, wird eine Public Private Partnership angestrebt.
-11
-
-2 Aufgaben
-Art. 7
-1
-
-Aufgaben des Staates
-
-Der Staat erfüllt namentlich folgende Aufgaben:
-
-a)
-b)
-
-c)
-
-er konkretisiert die kantonale Sportpolitik, indem er sich auf die kantonalen Sportverbände, die Gemeinden und Gemeindeverbände stützt;
-er fördert den Ausbau des Sport- und Bewegungsangebots für die gesamte Bevölkerung und greift dabei auf die Möglichkeiten zurück, die
-von der Organisation der Schulen geboten werden;
-er fördert Sportveranstaltungen von nationaler oder internationaler Bedeutung;
-3
-
-415.1
-d)
-e)
-f)
-
-g)
-h)
-i)
-j)
-k)
-
-er begünstigt die Umsetzung von Rahmenbedingungen für den Spitzenund den Nachwuchssport;
-er fördert und unterstützt den Bau von Sportinfrastrukturen von nationaler und/oder kantonaler Bedeutung;
-er koordiniert und unterstützt den Bau von Sportinfrastrukturen von regionaler Bedeutung mit kantonaler Tragweite, sofern diese mit den
-Richtlinien des kantonalen Konzepts im Einklang stehen; dabei werden
-die spezifischen Bedürfnisse jeder Region berücksichtigt;
-er begünstigt die optimale Nutzung der Sportinfrastrukturen;
-er unterstützt die Ausbildung im spezifischen Bereich Sport und Bewegung;
-er fördert die Freiwilligenarbeit, wobei der Fokus auf Qualität gelegt
-wird;
-er fördert die Bekämpfung von Korruption, Doping, Gewalt und jeglicher Form von Diskriminierung und Belästigung;
-er gewährleistet die Koordination zwischen den grossen Sportveranstaltungen und den touristischen und wirtschaftlichen Zielen des
-Kantons.
-
-Der Staat kann gewisse Aufgaben dem für den Sport zuständigen Departement übertragen (nachstehend: Departement).
-2
-
-Art. 8
-
-Aufgaben des Departements
-
-Das Departement, dem das Amt für Sport angegliedert ist, achtet auf die
-Anwendung des vorliegenden Gesetzes.
-1
-
-Über das Amt für Sport schafft und verwaltet es eine kantonale Anlaufstelle
-für den Sport.
-2
-
-3
-
-Unter Beachtung der Autonomie jeder Einheit koordiniert das Departement:
-
-a)
-b)
-
-die Tätigkeiten der kantonalen Sportverbände und der Gemeinwesen
-mit den verschiedenen Dienststellen des Staates;
-sämtliche Bestimmungen aus dem Sportbereich, einschliesslich jener
-mit Bezug zu den Schulen.
-
-Art. 9
-1
-
-Das Amt für Sport übernimmt insbesondere folgende Aufgaben:
-
-a)
-b)
-4
-
-Aufgaben des Amts für Sport
-
-es organisiert, leitet und entwickelt Jugend+Sport (J+S);
-es begünstigt die Ausbildung im Bereich Sporterziehung;
-
-415.1
-c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-
-es leitet das kantonale Sportzentrum und entwickelt es weiter;
-es fördert Aktionen im Bereich Sport und Bewegung;
-es gewährleistet die Verbindung zwischen den kantonalen Sportverbänden und dem Departement;
-es fördert die Aktivitäten von "Sport für alle", Erwachsenensport (ESA),
-Behindertensport und die Aktivitäten anderer Partnerinstitutionen;
-es wirkt an der Organisation von Sportveranstaltungen von nationaler
-oder internationaler Bedeutung mit;
-es wirkt an der Konzipierung und Umsetzung von Sportinfrastrukturen
-und -anlagen von kantonaler und/oder nationaler Bedeutung mit;
-es bestärkt die Gemeinden und/oder Gemeindeverbände, ihre Sportinfrastrukturen und -anlagen optimal zu belegen;
-es führt eine interaktive Karte mit den wichtigsten Sportinfrastrukturen
-und -anlagen;
-es organisiert und fördert die Information und Kommunikation im Bereich Sport und Bewegung;
-es arbeitet mit den anderen Kantonen und dem Bundesamt für Sport
-(BASPO) zusammen;
-es trägt gemeinsam mit anderen Partnern und Institutionen und in Zusammenarbeit mit dem für die Gesundheit zuständigen Departement
-zur Gesundheitsförderung durch den Sport bei.
+###### Art. 8 Aufgaben des Departements
 
-Das Amt für Sport ist in der Sportfonds-Kommission und in der Kommission
-"Sport-Kunst-Ausbildung" vertreten.
-2
+<sup>1</sup> Das Departement, dem das Amt für Sport angegliedert ist, achtet auf die Anwendung des vorliegenden Gesetzes.
 
-Art. 10
+<sup>2</sup> Über das Amt für Sport schafft und verwaltet es eine kantonale Anlaufstelle für den Sport.
 
-Aufgaben der Schule
+<sup>3</sup> Unter Beachtung der Autonomie jeder Einheit koordiniert das Departement:
 
-Um eine gesunde Entwicklung der Jugendlichen zu garantieren und diese
-auf die positiven Auswirkungen des Sports aufmerksam zu machen, sorgt
-die Schule, wie in der Gesetzgebung vorgesehen, für eine regelmässige
-Ausübung von Sport und Bewegung.
-1
+- a) die Tätigkeiten der kantonalen Sportverbände und der Gemeinwesen mit den verschiedenen Dienststellen des Staates;
+- b) sämtliche Bestimmungen aus dem Sportbereich, einschliesslich jener mit Bezug zu den Schulen.
 
-Die Direktionen der Walliser Schulen müssen Sport und Bewegung begünstigen.
-2
+###### Art. 9 Aufgaben des Amts für Sport
 
-In Absprache mit der betroffenen Dienststelle können sie entsprechende
-kollektive oder individuelle Massnahmen umsetzen, mit denen sie allen
-Schülern den Zugang zu Sport und Bewegung ermöglichen.
-3
+<sup>1</sup> Das Amt für Sport übernimmt insbesondere folgende Aufgaben:
 
-5
+- a) es organisiert, leitet und entwickelt Jugend+Sport (J+S);
+- b) es begünstigt die Ausbildung im Bereich Sporterziehung;
+- c) es leitet das kantonale Sportzentrum und entwickelt es weiter;
+- d) es fördert Aktionen im Bereich Sport und Bewegung;
+- e) es gewährleistet die Verbindung zwischen den kantonalen Sportverbänden und dem Departement;
+- f) es fördert die Aktivitäten von "Sport für alle", Erwachsenensport (ESA), Behindertensport und die Aktivitäten anderer Partnerinstitutionen;
+- g) es wirkt an der Organisation von Sportveranstaltungen von nationaler oder internationaler Bedeutung mit;
+- h) es wirkt an der Konzipierung und Umsetzung von Sportinfrastrukturen und -anlagen von kantonaler und/oder nationaler Bedeutung mit;
+- i) es bestärkt die Gemeinden und/oder Gemeindeverbände, ihre Sportinfrastrukturen und -anlagen optimal zu belegen;
+- j) es führt eine interaktive Karte mit den wichtigsten Sportinfrastrukturen und -anlagen;
+- k) es organisiert und fördert die Information und Kommunikation im Bereich Sport und Bewegung;
+- l) es arbeitet mit den anderen Kantonen und dem Bundesamt für Sport (BASPO) zusammen;
+- m) es trägt gemeinsam mit anderen Partnern und Institutionen und in Zusammenarbeit mit dem für die Gesundheit zuständigen Departement zur Gesundheitsförderung durch den Sport bei.
 
-415.1
-Das Konzept "Sport-Kunst-Ausbildung" (S-K-A) ermöglicht den Nachwuchssportlern, den Sport mit ihrer Ausbildung zu vereinbaren. Dazu ist die
-Zusammenarbeit mit den kantonalen beziehungsweise nationalen Sportverbänden zwingend.
-4
+<sup>2</sup> Das Amt für Sport ist in der Sportfonds-Kommission und in der Kommission "Sport-Kunst-Ausbildung" vertreten.
 
-Mögliche S-K-A-Formen sind individuelle Massnahmen oder der Besuch einer Partnerschule des Sports.
-5
+###### Art. 10 Aufgaben der Schule
 
-Der Staat übernimmt gemäss dem Verteilschlüssel Kanton/Gemeinden die
-spezifischen Kosten der S-K-A-Strukturen, die im Rahmen des Unterrichtsund der Betreuung der Sportler anfallen.
-6
+<sup>1</sup> Um eine gesunde Entwicklung der Jugendlichen zu garantieren und diese auf die positiven Auswirkungen des Sports aufmerksam zu machen, sorgt die Schule, wie in der Gesetzgebung vorgesehen, für eine regelmässige Ausübung von Sport und Bewegung.
 
-Art. 11
+<sup>2</sup> Die Direktionen der Walliser Schulen müssen Sport und Bewegung begünstigen.
 
-Aufgaben der Gemeinden und Gemeindeverbände
+<sup>3</sup> In Absprache mit der betroffenen Dienststelle können sie entsprechende kollektive oder individuelle Massnahmen umsetzen, mit denen sie allen Schülern den Zugang zu Sport und Bewegung ermöglichen.
 
-Die Gemeinden und/oder Gemeindeverbände bestärken die gesamte Bevölkerungzu Sport und Bewegung.
-1
+<sup>4</sup> Das Konzept "Sport-Kunst-Ausbildung" (S-K-A) ermöglicht den Nachwuchssportlern, den Sport mit ihrer Ausbildung zu vereinbaren. Dazu ist die Zusammenarbeit mit den kantonalen beziehungsweise nationalen Sportverbänden zwingend.
 
-Die Gemeinden und/oder Gemeindeverbände, die dies wünschen, organisieren gegebenenfalls in Zusammenarbeit mit den lokalen Sportvereinen
-den freiwilligen Schulsport und verwalten diesen. Sie bieten den Schülern
-damit eine zusätzliche Möglichkeit, ihre körperliche Kondition zu verbessern,
-ihre Sporterziehung zu vervollständigen und gleichzeitig ihre Freizeit gesund
-zu gestalten.
-2
+<sup>5</sup> Mögliche S-K-A-Formen sind individuelle Massnahmen oder der Besuch einer Partnerschule des Sports.
 
-3 Förderung der sportlichen Betätigung
-Art. 12
+<sup>6</sup> Der Staat übernimmt gemäss dem Verteilschlüssel Kanton/Gemeinden die spezifischen Kosten der S-K-A-Strukturen, die im Rahmen des Unterrichtsund der Betreuung der Sportler anfallen.
 
-Jugend+Sport (J+S)
+###### Art. 11 Aufgaben der Gemeinden und Gemeindeverbände
 
-J+S wird vom Amt für Sport geleitet, welches die Aufgaben, die dem
-Kanton in der Bundesgesetzgebung übertragen werden, ausübt. Die Zusammenarbeit mit anderen Kantonen wird angestrebt.
-1
+<sup>1</sup> Die Gemeinden und/oder Gemeindeverbände bestärken die gesamte Bevölkerungzu Sport und Bewegung.
 
-Im Rahmen von J+S organisiert das Amt für Sport Aus- und Weiterbildungskurse auf kantonaler Ebene.
-2
+<sup>2</sup> Die Gemeinden und/oder Gemeindeverbände, die dies wünschen, organisieren gegebenenfalls in Zusammenarbeit mit den lokalen Sportvereinen den freiwilligen Schulsport und verwalten diesen. Sie bieten den Schülern damit eine zusätzliche Möglichkeit, ihre körperliche Kondition zu verbessern, ihre Sporterziehung zu vervollständigen und gleichzeitig ihre Freizeit gesund zu gestalten.
 
-Der Staatsrat legt die Entschädigung von Experten und Fachleuten, die im
-Rahmen von J+S tätig sind, fest.
-3
+# 3 Förderung der sportlichen Betätigung
 
-Art. 13
+###### Art. 12 Jugend+Sport (J+S)
 
-Erwachsenensport - Behindertensport
+<sup>1</sup> J+S wird vom Amt für Sport geleitet, welches die Aufgaben, die dem Kanton in der Bundesgesetzgebung übertragen werden, ausübt. Die Zusammenarbeit mit anderen Kantonen wird angestrebt.
 
-Das Departement fördert die Ausübung von Sport und Bewegung im Rahmen von Erwachsenensport (ESA) und Behindertensport, wobei jede Situation berücksichtigt wird.
-1
+<sup>2</sup> Im Rahmen von J+S organisiert das Amt für Sport Aus- und Weiterbildungskurse auf kantonaler Ebene.
 
-6
+<sup>3</sup> Der Staatsrat legt die Entschädigung von Experten und Fachleuten, die im Rahmen von J+S tätig sind, fest.
 
-415.1
-Das Amt für Sport arbeitet mit Organisationen aus dem Erwachsenensport
-und dem Behindertensport sowie mit anderen ähnlichen Institutionen zusammen.
-2
+###### Art. 13 Erwachsenensport - Behindertensport
 
-3
+<sup>1</sup> Das Departement fördert die Ausübung von Sport und Bewegung im Rahmen von Erwachsenensport (ESA) und Behindertensport, wobei jede Situation berücksichtigt wird.
 
-Das BASPO unterstützt die Ausbildung des Kaders (Leiter und Experten).
+<sup>2</sup> Das Amt für Sport arbeitet mit Organisationen aus dem Erwachsenensport und dem Behindertensport sowie mit anderen ähnlichen Institutionen zusammen.
 
-Art. 14
+<sup>3</sup> Das BASPO unterstützt die Ausbildung des Kaders (Leiter und Experten).
 
-Sport für alle
+###### Art. 14 Sport für alle
 
-Das Departement fördert die allgemeine Ausübung von Sport und Bewegung der gesamten Bevölkerung.
-1
+<sup>1</sup> Das Departement fördert die allgemeine Ausübung von Sport und Bewegung der gesamten Bevölkerung.
 
-Es fördert innovative Sportprojekte und die Schaffung von Standorten zur
-Ausübung von Sport und Bewegung.
-2
+<sup>2</sup> Es fördert innovative Sportprojekte und die Schaffung von Standorten zur Ausübung von Sport und Bewegung.
 
-Die Gemeinden und/oder Gemeindeverbände sind im Rahmen der Aktivitäten im Bereich Sport für alle eine treibende Kraft.
-3
+<sup>3</sup> Die Gemeinden und/oder Gemeindeverbände sind im Rahmen der Aktivitäten im Bereich Sport für alle eine treibende Kraft.
 
-Art. 15
+###### Art. 15 Breitensport
 
-Breitensport
+<sup>1</sup> Die kantonalen Sportverbände organisieren sportliche Aktivitäten, welche die Entwicklung des Breitensports begünstigen.
 
-Die kantonalen Sportverbände organisieren sportliche Aktivitäten, welche
-die Entwicklung des Breitensports begünstigen.
-1
+###### Art. 16 Spitzensport und Nachwuchsförderung
 
-Art. 16
+<sup>1</sup> Der Spitzensport fällt in erster Linie in die Zuständigkeit der Sportverbände und privaten Organisationen, die sich auch um seine Entwicklung und Finanzierung kümmern. Sie achten insbesondere darauf, die Gleichbehandlung in der Selektionsphase vor dem Übertritt in den Spitzen- und Nachwuchssport zu fördern.
 
-Spitzensport und Nachwuchsförderung
+<sup>2</sup> Die Sportverbände sind für die Förderung ihrer Nachwuchssportler zuständig.
 
-Der Spitzensport fällt in erster Linie in die Zuständigkeit der Sportverbände
-und privaten Organisationen, die sich auch um seine Entwicklung und Finanzierung kümmern. Sie achten insbesondere darauf, die Gleichbehandlung in
-der Selektionsphase vor dem Übertritt in den Spitzen- und Nachwuchssport
-zu fördern.
-1
+# 4 Sportfonds
 
-Die Sportverbände sind für die Förderung ihrer Nachwuchssportler zuständig.
-2
+###### Art. 17 Bildung und Zweck
 
-4 Sportfonds
-Art. 17
+<sup>1</sup> Der Sport-Fonds wird durch den jährlichen Gewinnanteil gebildet, den die Loterie Romande dem Kanton Wallis zuweist, durch Schenkungen und allfällige Vermächtnisse sowie alle weiteren Zuwendungen. \*
 
-Bildung und Zweck
+<sup>2</sup> Er soll die Entwicklung von Sport und Bewegung unterstützen.
 
-Der Sportfonds wird durch den jährlichen Gewinnanteil gebildet, den die
-Loterie Romande dem Kanton Wallis zuweist, durch Schenkungen und allfällige Vermächtnisse, durch Zinsen sowie alle weiteren Zuwendungen.
-1
+<sup>3</sup> Der Sportfonds wird durch die Gesetzgebungen des Bundes und des Kantons geregelt.
 
-2
+###### Art. 18 Organisation, Betrieb und Verwaltung des Sportfonds
 
-Er soll die Entwicklung von Sport und Bewegung unterstützen.
+<sup>1</sup> Der Staatsrat ernennt die Sportfonds-Kommission, die ihre Entscheide autonom trifft.
 
-7
+<sup>2</sup> Der Staatsrat genehmigt diese Entscheide entsprechend seiner im Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle festgelegten Finanzkompetenz.
 
-415.1
-Der Sportfonds wird durch die Gesetzgebungen des Bundes und des
-Kantons geregelt.
-3
+<sup>3</sup> Das Amt für Sport übernimmt auf Mandatsbasis die administrative Leitung des Sportfonds.
 
-Art. 18
+###### Art. 19 Verwendungszweck des Sportfonds
 
-Organisation, Betrieb und Verwaltung des Sportfonds
+<sup>1</sup> Der Sportfonds gewährt eine jährliche finanzielle Unterstützung für Sportvereinigungen, sofern diese die Eigenschaft eines kantonalen Sport-Dachverbands haben, sowie für Aktionen und spezielle Vereinigungen.
 
-Der Staatsrat ernennt die Sportfonds-Kommission, die ihre Entscheide autonom trifft.
-1
+<sup>2</sup> Der Sportfonds gewährt punktuelle finanzielle Unterstützungen, die der Finanzierung ausserschulischer Sportanlagen, dem Kauf von Sportmaterial und der Finanzierung von offiziellen und bedeutenden Sportwettkämpfen dienen oder als Stipendien an Walliser Nachwuchshoffnungen gehen. Die Anwendungsmodalitäten werden in der Verordnung geregelt.
 
-Der Staatsrat genehmigt diese Entscheide entsprechend seiner im Gesetz
-über die Geschäftsführung und den Finanzhaushalt des Kantons und deren
-Kontrolle festgelegten Finanzkompetenz.
-2
+<sup>3</sup> Der Sportfonds unterstützt die Informations- und Kommunikationsmedien zugunsten von kantonalen Sportverbänden und Sportveranstaltungen.
 
-Das Amt für Sport übernimmt auf Mandatsbasis die administrative Leitung
-des Sportfonds.
-3
+<sup>4</sup> Es besteht kein Anspruch darauf, einen Betrag aus dem Sportfonds zu erhalten.
 
-Art. 19
+<sup>5</sup> Der Sportfonds darf nicht verwendet werden, um gesetzliche Pflichten der öffentlichen Hand zu erfüllen.
 
-Verwendungszweck des Sportfonds
+# 5 Sportveranstaltungen, Sportinfrastrukturen und Sportanlagen
 
-Der Sportfonds gewährt eine jährliche finanzielle Unterstützung für Sportvereinigungen, sofern diese die Eigenschaft eines kantonalen Sport-Dachverbands haben, sowie für Aktionen und spezielle Vereinigungen.
-1
+###### Art. 20 Sportveranstaltungen und Sportanlässe von nationaler oder internationaler Bedeutung
 
-Der Sportfonds gewährt punktuelle finanzielle Unterstützungen, die der Finanzierung ausserschulischer Sportanlagen, dem Kauf von Sportmaterial
-und der Finanzierung von offiziellen und bedeutenden Sportwettkämpfen
-dienen oder als Stipendien an Walliser Nachwuchshoffnungen gehen. Die
-Anwendungsmodalitäten werden in der Verordnung geregelt.
-2
+<sup>1</sup> Der Staat erfasst und fördert Sportveranstaltungen und Sportanlässe von nationalem oder internationalem Charakter, die auf dem Kantonsgebiet organisiert werden können, und kann diese unterstützen. Er erarbeitet eine mittel- und langfristige Agenda und sorgt für deren Betreuung.
 
-Der Sportfonds unterstützt die Informations- und Kommunikationsmedien
-zugunsten von kantonalen Sportverbänden und Sportveranstaltungen.
-3
+<sup>2</sup> Das Departement bietet den Organisatoren dieser Sportveranstaltungen im Rahmen der zur Verfügung stehenden Mittel technische und logistische Unterstützung an.
 
-Es besteht kein Anspruch darauf, einen Betrag aus dem Sportfonds zu erhalten.
-4
+<sup>3</sup> Eine Hilfe wird für Sportveranstaltungen und -anlässe gewährt, die gemäss dem Staat von nationaler oder internationaler Bedeutung sind. Dabei werden insbesondere folgende Punkte geprüft:
 
-Der Sportfonds darf nicht verwendet werden, um gesetzliche Pflichten der
-öffentlichen Hand zu erfüllen.
-5
+- a) Förderung eines attraktiven, dynamischen und positiven Images des Wallis;
+- b) Entwicklung von Wirtschaft und Tourismus;
+- c) Förderung von Sport und Bewegung im Wallis auf allen Ebenen;
+- d) Stärkung des Zusammenhalts innerhalb des Kantons;
+- e) Aufwertung der Freiwilligenarbeit;
+- f) Förderung der Entwicklung kultureller Aktivitäten;
+- g) Bestärken der möglichen Partner, ihre Ressourcen und Kompetenzen zu vereinen;
+- h) Entwicklung von Synergien zwischen bestehenden Sportinfrastrukturen und -anlagen, womit die Nutzung der Anlagen optimiert wird;
+- i) Umsetzung von regelmässig stattfindenden und nachhaltigen Sportanlässen.
 
-8
+<sup>4</sup> Gemäss den einschlägigen interkantonalen Konkordaten sind die Gemeinden für die Bewilligung von Sportveranstaltungen und -anlässen, die auf ihrem Gemeindegebiet durchgeführt werden, zuständig.
 
-415.1
-5 Sportveranstaltungen, Sportinfrastrukturen und Sportanlagen
-Art. 20
+<sup>5</sup> Die Kosten für die Sicherheit an Sportveranstaltungen werden gemäss den interkantonalen Vereinbarungen und dem geltenden Recht aufgeteilt. Der Staat kann jedoch je nach Art und Bedeutung der Veranstaltung gegebenenfalls für die von ihm erbrachten Leistungen einen Vorzugstarif anwenden oder den Organisator von den Kosten befreien.
 
-Sportveranstaltungen und Sportanlässe von nationaler oder internationaler Bedeutung
+###### Art. 21 Sportinfrastrukturen und Sportanlagen - Allgemeines
 
-Der Staat erfasst und fördert Sportveranstaltungen und Sportanlässe von
-nationalem oder internationalem Charakter, die auf dem Kantonsgebiet organisiert werden können, und kann diese unterstützen. Er erarbeitet eine
-mittel- und langfristige Agenda und sorgt für deren Betreuung.
-1
+<sup>1</sup> Die Sportinfrastrukturen und -anlagen können von nationaler oder kantonaler Bedeutung beziehungsweise von regionaler Bedeutung mit kantonaler Tragweite sein.
 
-Das Departement bietet den Organisatoren dieser Sportveranstaltungen im
-Rahmen der zur Verfügung stehenden Mittel technische und logistische Unterstützung an.
-2
+<sup>2</sup> Die Sportinfrastrukturen und -anlagen müssen den anerkannten Normen für Personen mit eingeschränkter Mobilität entsprechen.
 
-Eine Hilfe wird für Sportveranstaltungen und -anlässe gewährt, die gemäss
-dem Staat von nationaler oder internationaler Bedeutung sind. Dabei werden
-insbesondere folgende Punkte geprüft:
-3
+<sup>3</sup> Wann immer beim Staat eine kantonale Unterstützung beantragt wird, muss das Amt für Sport schon bei der Projektkonzipierung der Anlagen konsultiert werden.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+<sup>4</sup> Grundsätzlich beteiligt sich der Staat nicht an den laufenden Kosten von Sportinfrastrukturen und -anlagen.
 
-Förderung eines attraktiven, dynamischen und positiven Images des
-Wallis;
-Entwicklung von Wirtschaft und Tourismus;
-Förderung von Sport und Bewegung im Wallis auf allen Ebenen;
-Stärkung des Zusammenhalts innerhalb des Kantons;
-Aufwertung der Freiwilligenarbeit;
-Förderung der Entwicklung kultureller Aktivitäten;
-Bestärken der möglichen Partner, ihre Ressourcen und Kompetenzen
-zu vereinen;
-Entwicklung von Synergien zwischen bestehenden Sportinfrastrukturen und -anlagen, womit die Nutzung der Anlagen optimiert wird;
-Umsetzung von regelmässig stattfindenden und nachhaltigen Sportanlässen.
+<sup>5</sup> Der Bauherr sorgt für die Umsetzung von angemessenen Sportinfrastrukturen und -anlagen, die im Rahmen des Möglichen den Wettkampfnormen der nationalen Sportverbände/-föderationen sowie den Anforderungen einer nachhaltigen Entwicklung entsprechen.
 
-Gemäss den einschlägigen interkantonalen Konkordaten sind die Gemeinden für die Bewilligung von Sportveranstaltungen und -anlässen, die auf ihrem Gemeindegebiet durchgeführt werden, zuständig.
-4
+###### Art. 22 Sportinfrastrukturen und Sportanlagen von nationaler oder kantonaler Bedeutung
 
-Die Kosten für die Sicherheit an Sportveranstaltungen werden gemäss den
-interkantonalen Vereinbarungen und dem geltenden Recht aufgeteilt. Der
-Staat kann jedoch je nach Art und Bedeutung der Veranstaltung gegebenenfalls für die von ihm erbrachten Leistungen einen Vorzugstarif anwenden
-oder den Organisator von den Kosten befreien.
-5
+<sup>1</sup> Der Staat erstellt für Sportinfrastrukturen und -anlagen von nationaler oder kantonaler Bedeutung ein Konzept und nimmt das Konzept nach Anhörung der Partner an. Er bestimmt die über das gesamte Kantonsgebiet verteilten Zentren von Sportdisziplinen und berücksichtigt dabei die Besonderheiten der Regionen in Bezug auf den Sport sowie die Strategie des Staates bei grossen Sportveranstaltungen.
 
-9
+<sup>2</sup> Eine Sportinfrastruktur oder -anlage ist von nationaler oder kantonaler Bedeutung, wenn sie sämtliche nachfolgenden Kriterien erfüllt:
 
-415.1
-Art. 21
+- a) sie entspricht aufgrund ihres langfristigen Charakters einem vom Staat anerkannten objektiven Bedarf;
+- b) sie kann für Spitzensport, Erwachsenensport, Behindertensport, Sport für alle und Breitensport genutzt werden;
+- c) sie ist an die Ausbildungsziele im Bereich Sport angepasst;
+- d) sie respektiert eine ausgeglichene Verteilung auf dem Kantonsgebiet;
+- e) sie konkurriert mit keiner bestehenden Infrastruktur oder Anlage.
 
-Sportinfrastrukturen und Sportanlagen - Allgemeines
+<sup>3</sup> Im Rahmen seiner Budgetmöglichkeiten unterstützt der Staat den Bau und die Renovation von Sportinfrastrukturen und -anlagen von kantonaler und/oder nationaler Bedeutung bis zur Höhe von 30 Prozent der anerkannten Gesamtkosten.
 
-Die Sportinfrastrukturen und -anlagen können von nationaler oder kantonaler Bedeutung beziehungsweise von regionaler Bedeutung mit kantonaler
-Tragweite sein.
-1
+<sup>4</sup> Bei der Planung von neuen Sportinfrastrukturen oder -anlagen von kantonaler oder nationaler Bedeutung bestärkt der Staat die Partner zusammenzuarbeiten und bei Projektstart einen Finanzierungsplan für die Investitions- und Betriebsrechnung auszuarbeiten. Diese Finanzpläne müssen zwingend vom Staat genehmigt werden.
 
-Die Sportinfrastrukturen und -anlagen müssen den anerkannten Normen
-für Personen mit eingeschränkter Mobilität entsprechen.
-2
+###### Art. 23 Sportinfrastrukturen und Sportanlagen von regionaler Bedeutung mit kantonaler Tragweite
 
-Wann immer beim Staat eine kantonale Unterstützung beantragt wird,
-muss das Amt für Sport schon bei der Projektkonzipierung der Anlagen konsultiert werden.
-3
+<sup>1</sup> Eine Sportinfrastruktur oder -anlage kann vom Staat als von regionaler Bedeutung mit kantonaler Tragweite erklärt werden, wenn sie sämtliche nachfolgenden Kriterien erfüllt:
 
-Grundsätzlich beteiligt sich der Staat nicht an den laufenden Kosten von
-Sportinfrastrukturen und -anlagen.
-4
+- a) sie entspricht aufgrund ihres langfristigen Charakters einem vom Staat und der Region anerkannten objektiven Bedarf;
+- b) sie kann für Erwachsenensport, Behindertensport, Sport für alle und Breitensport genutzt werden;
+- c) sie ist an die Ausbildungsziele im Bereich Sport angepasst;
+- d) sie respektiert eine ausgeglichene Verteilung zwischen den verfassungsmässigen Regionen;
+- e) sie konkurriert mit keiner bestehenden Infrastruktur oder Anlage.
 
-Der Bauherr sorgt für die Umsetzung von angemessenen Sportinfrastrukturen und -anlagen, die im Rahmen des Möglichen den Wettkampfnormen der
-nationalen Sportverbände/-föderationen sowie den Anforderungen einer
-nachhaltigen Entwicklung entsprechen.
-5
+<sup>2</sup> Im Rahmen seiner Budgetmöglichkeiten koordiniert und unterstützt der Staat den Bau und die Renovierung einer Sportinfrastruktur oder -anlage von regionaler Bedeutung mit kantonaler Tragweite bis zur Höhe von 25 Prozent der anerkannten Gesamtkosten.
 
-Art. 22
+<sup>3</sup> Der Staat koordiniert Sportinfrastrukturprojekte von regionaler Bedeutung mit kantonaler Tragweite; davon ausgenommen sind die Schulsportinfrastrukturen, die von der Schulgesetzgebung geregelt werden. Wird beim Staat eine Unterstützung beantragt, muss dieser schon bei der Projektkonzipierung miteinbezogen werden, insbesondere was die Investitions- und Betriebspläne angeht.
 
-Sportinfrastrukturen und Sportanlagen von nationaler oder
-kantonaler Bedeutung
+###### Art. 24 Sicherheit und Prävention
 
-Der Staat erstellt für Sportinfrastrukturen und -anlagen von nationaler oder
-kantonaler Bedeutung ein Konzept und nimmt das Konzept nach Anhörung
-der Partner an. Er bestimmt die über das gesamte Kantonsgebiet verteilten
-Zentren von Sportdisziplinen und berücksichtigt dabei die Besonderheiten
-der Regionen in Bezug auf den Sport sowie die Strategie des Staates bei
-grossen Sportveranstaltungen.
-1
+<sup>1</sup> Die Organisatoren von Aktivitäten im Bereich Sport und Bewegung, von Sportanlässen und -veranstaltungen sind dafür verantwortlich, dass die anerkannten Normen in Bezug auf Sicherheit, Unfallverhütung, nachhaltige Entwicklung, Prävention und Jugendschutz eingehalten werden.
 
-Eine Sportinfrastruktur oder -anlage ist von nationaler oder kantonaler Bedeutung, wenn sie sämtliche nachfolgenden Kriterien erfüllt:
-2
+# 6 Schlussbestimmungen
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 25 Ausführungsbestimmungen
 
-sie entspricht aufgrund ihres langfristigen Charakters einem vom Staat
-anerkannten objektiven Bedarf;
-sie kann für Spitzensport, Erwachsenensport, Behindertensport, Sport
-für alle und Breitensport genutzt werden;
-sie ist an die Ausbildungsziele im Bereich Sport angepasst;
-sie respektiert eine ausgeglichene Verteilung auf dem Kantonsgebiet;
-sie konkurriert mit keiner bestehenden Infrastruktur oder Anlage.
+<sup>1</sup> Der Staatsrat erlässt mittels Verordnung alle notwendigen Bestimmungen zum Vollzug des vorliegenden Gesetzes.
 
-Im Rahmen seiner Budgetmöglichkeiten unterstützt der Staat den Bau und
-die Renovation von Sportinfrastrukturen und -anlagen von kantonaler und/
-oder nationaler Bedeutung bis zur Höhe von 30 Prozent der anerkannten
-Gesamtkosten.
-3
+# A1 Anhang 1 zu Artikel 5
 
-10
+###### Art. A1-1 Terminologie
 
-415.1
-Bei der Planung von neuen Sportinfrastrukturen oder -anlagen von kantonaler oder nationaler Bedeutung bestärkt der Staat die Partner zusammenzuarbeiten und bei Projektstart einen Finanzierungsplan für die Investitions- und Betriebsrechnung auszuarbeiten. Diese Finanzpläne müssen zwingend vom Staat genehmigt werden.
-4
+<sup>1</sup> Der Begriff "Sportarten" gilt für Disziplinen, die vom Bundesamt für Sport (BASPO) und/oder von Swiss Olympic anerkannt werden. Der Staatsrat kann auf Antrag des Amts für Sport ausnahmsweise weitere Sportarten oder sportliche Tätigkeiten anerkennen.
 
-Art. 23
+<sup>2</sup> Der Begriff "kantonaler Sportverband" umfasst die vom Staat anerkannten kantonalen Sportverbände und Sportföderationen.
 
-Sportinfrastrukturen und Sportanlagen von regionaler Bedeutung mit kantonaler Tragweite
+<sup>3</sup> Der Begriff "Jugend+Sport (J+S)" bezeichnet das Programm zur Sportförderung, das vom Bund, von den Kantonen und von den nationalen Dachverbänden gemeinsam getragen wird. Das Programm richtet sich an Jugendliche von 10 bis 20 Jahren und an Kinder von 5 bis 10 Jahren (unter der Bezeichnung J+S-Kids).
 
-Eine Sportinfrastruktur oder -anlage kann vom Staat als von regionaler Bedeutung mit kantonaler Tragweite erklärt werden, wenn sie sämtliche nachfolgenden Kriterien erfüllt:
-1
+<sup>4</sup> Der Begriff "Freiwilligenarbeit" impliziert, dass eine Person oder eine Personengruppe sich ohne Entschädigung zugunsten des Gemeinwesens, eines Verbands, eines Sportvereins, einer Schule oder eines Einzelsportlers engagiert.
 
-a)
-b)
-c)
-d)
-e)
+<sup>5</sup> Unter "Erwachsenensport" wird zusammengefasst, was zum Programm "Erwachsenensport Schweiz" (ESA) gehört, das sich an über 20-Jährige richtet. Diese Bezeichnung gilt ausserdem für alles, was in diesem Rahmen von den anerkannten Partnerorganisationen realisiert wird.
 
-sie entspricht aufgrund ihres langfristigen Charakters einem vom Staat
-und der Region anerkannten objektiven Bedarf;
-sie kann für Erwachsenensport, Behindertensport, Sport für alle und
-Breitensport genutzt werden;
-sie ist an die Ausbildungsziele im Bereich Sport angepasst;
-sie respektiert eine ausgeglichene Verteilung zwischen den verfassungsmässigen Regionen;
-sie konkurriert mit keiner bestehenden Infrastruktur oder Anlage.
+<sup>6</sup> Der Begriff "Sport für alle" wird für Sport verwendet, der ausserhalb eines Sportvereins ausgeübt wird. Er umfasst namentlich den Volkssport, den Freizeitsport und den Gesundheitssport.
 
-Im Rahmen seiner Budgetmöglichkeiten koordiniert und unterstützt der
-Staat den Bau und die Renovierung einer Sportinfrastruktur oder -anlage
-von regionaler Bedeutung mit kantonaler Tragweite bis zur Höhe von 25
-Prozent der anerkannten Gesamtkosten.
-2
+<sup>7</sup> "Behindertensport" will Kindern, Jugendlichen und Erwachsenen mit einer geistigen, sensorischen oder motorischen Behinderung unter Berücksichtigung der Art ihrer Behinderung Zugang zu Sport und Bewegung ermöglichen.
 
-Der Staat koordiniert Sportinfrastrukturprojekte von regionaler Bedeutung
-mit kantonaler Tragweite; davon ausgenommen sind die Schulsportinfrastrukturen, die von der Schulgesetzgebung geregelt werden. Wird beim
-Staat eine Unterstützung beantragt, muss dieser schon bei der Projektkonzipierung miteinbezogen werden, insbesondere was die Investitions- und
-Betriebspläne angeht.
-3
+<sup>8</sup> "Spitzensport" bezeichnet den Leistungssport, der sich durch Spitzenleistungen auszeichnet und einen Athleten auf ein hohes Wettkampfniveau oder gar bis zu einer Profikarriere bringen kann.
 
-Art. 24
+<sup>9</sup> Ein "Nachwuchssportler" ist ein besonders talentierter junger Sportler, dessen Potenzial vom kantonalen oder nationalen Sportverband anerkannt wird.
 
-Sicherheit und Prävention
+<sup>10</sup> "Breitensport" umfasst die sportliche Betätigung aller Personen, die ihren Sport im Rahmen eines kantonalen oder nationalen Sportverbands ausüben und diesen nicht gewinnorientiert betreiben.
 
-Die Organisatoren von Aktivitäten im Bereich Sport und Bewegung, von
-Sportanlässen und -veranstaltungen sind dafür verantwortlich, dass die anerkannten Normen in Bezug auf Sicherheit, Unfallverhütung, nachhaltige
-Entwicklung, Prävention und Jugendschutz eingehalten werden.
-1
+<sup>11</sup> Das Verb "begünstigen" wird dann verwendet, wenn von Seiten des Staates Unterstützung verlangt wird und dieser die Unterstützung im Rahmen seiner Mittel erbringen kann.
 
-11
+<sup>12</sup> Das Verb "bestärken" wird dann verwendet, wenn die öffentlichen Instanzen in Aktion treten, um potenzielle Partner zur Lancierung von Projekten zu motivieren.
 
-415.1
-6 Schlussbestimmungen
-Art. 25
+<sup>13</sup> Das Verb "fördern" wird dann verwendet, wenn der Staat aktiv ein Projekt aus dem Bereich Sport entwickeln oder zum Erfolg führen will.
 
-Ausführungsbestimmungen
+<sup>14</sup> Das Verb "unterstützen" wird dann verwendet, wenn der Staat und/oder eine Institution im Rahmen ihrer Mittel Dienstleistungen anbieten und/oder finanzielle Hilfe leisten können.
 
-Der Staatsrat erlässt mittels Verordnung alle notwendigen Bestimmungen
-zum Vollzug des vorliegenden Gesetzes.
-1
+<sup>15</sup> "Nachhaltige Entwicklung" konkretisiert sich durch eine verantwortungsvolle Sportpolitik beziehungsweise ein verantwortungsvolles Sportmanagement, die auf allen Stufen der Planung, Umsetzung und Benutzung von Anlagen, Veranstaltungen und Material, das Wohl von Menschen und den Schutz/die Aufwertung der Umwelt in den Vordergrund stellen.
 
-A1 Anhang 1 zu Artikel 5
-Art. A1-1
+<sup>16</sup> Der "freiwillige Schulsport" umfasst sämtliche sportlichen Aktivitäten, die im Auftrag der Gemeindebehörden von einer oder von mehreren Schulen organisiert werden und nicht in der Stundentafel der Schule enthalten sind.
 
-Terminologie
+CSW BO/Abl. 41/2012, 17/2018
 
-Der Begriff "Sportarten" gilt für Disziplinen, die vom Bundesamt für Sport
-(BASPO) und/oder von Swiss Olympic anerkannt werden. Der Staatsrat
-kann auf Antrag des Amts für Sport ausnahmsweise weitere Sportarten oder
-sportliche Tätigkeiten anerkennen.
-1
+# Änderungstabelle - Nach Beschluss
 
-Der Begriff "kantonaler Sportverband" umfasst die vom Staat anerkannten
-kantonalen Sportverbände und Sportföderationen.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 14.09.2012 | 01.01.2018 | Erlass | Erstfassung | BO/Abl. 41/2012, 17/2018 |
+| 14.11.2024 | 01.01.2025 | Art. 17 Abs. 1 | geändert | RO/AGS 2024-147 |
 
-Der Begriff "Jugend+Sport (J+S)" bezeichnet das Programm zur Sportförderung, das vom Bund, von den Kantonen und von den nationalen Dachverbänden gemeinsam getragen wird. Das Programm richtet sich an Jugendliche von 10 bis 20 Jahren und an Kinder von 5 bis 10 Jahren (unter der Bezeichnung J+S-Kids).
-3
+# Änderungstabelle - Nach Artikel
 
-Der Begriff "Freiwilligenarbeit" impliziert, dass eine Person oder eine Personengruppe sich ohne Entschädigung zugunsten des Gemeinwesens, eines Verbands, eines Sportvereins, einer Schule oder eines Einzelsportlers
-engagiert.
-4
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 14.09.2012 | 01.01.2018 | Erstfassung | BO/Abl. 41/2012, 17/2018 |
+| Art. 17 Abs. 1 | 14.11.2024 | 01.01.2025 | geändert | RO/AGS 2024-147 |
 
-Unter "Erwachsenensport" wird zusammengefasst, was zum Programm
-"Erwachsenensport Schweiz" (ESA) gehört, das sich an über 20-Jährige
-richtet. Diese Bezeichnung gilt ausserdem für alles, was in diesem Rahmen
-von den anerkannten Partnerorganisationen realisiert wird.
-5
-
-Der Begriff "Sport für alle" wird für Sport verwendet, der ausserhalb eines
-Sportvereins ausgeübt wird. Er umfasst namentlich den Volkssport, den
-Freizeitsport und den Gesundheitssport.
-6
-
-"Behindertensport" will Kindern, Jugendlichen und Erwachsenen mit einer
-geistigen, sensorischen oder motorischen Behinderung unter Berücksichtigung der Art ihrer Behinderung Zugang zu Sport und Bewegung ermöglichen.
-7
-
-12
-
-415.1
-"Spitzensport" bezeichnet den Leistungssport, der sich durch Spitzenleistungen auszeichnet und einen Athleten auf ein hohes Wettkampfniveau oder
-gar bis zu einer Profikarriere bringen kann.
-8
-
-Ein "Nachwuchssportler" ist ein besonders talentierter junger Sportler, dessen Potenzial vom kantonalen oder nationalen Sportverband anerkannt wird.
-9
-
-"Breitensport" umfasst die sportliche Betätigung aller Personen, die ihren
-Sport im Rahmen eines kantonalen oder nationalen Sportverbands ausüben
-und diesen nicht gewinnorientiert betreiben.
-10
-
-Das Verb "begünstigen" wird dann verwendet, wenn von Seiten des Staates Unterstützung verlangt wird und dieser die Unterstützung im Rahmen
-seiner Mittel erbringen kann.
-11
-
-Das Verb "bestärken" wird dann verwendet, wenn die öffentlichen Instanzen in Aktion treten, um potenzielle Partner zur Lancierung von Projekten zu
-motivieren.
-12
-
-Das Verb "fördern" wird dann verwendet, wenn der Staat aktiv ein Projekt
-aus dem Bereich Sport entwickeln oder zum Erfolg führen will.
-13
-
-Das Verb "unterstützen" wird dann verwendet, wenn der Staat und/oder
-eine Institution im Rahmen ihrer Mittel Dienstleistungen anbieten und/oder finanzielle Hilfe leisten können.
-14
-
-"Nachhaltige Entwicklung" konkretisiert sich durch eine verantwortungsvolle Sportpolitik beziehungsweise ein verantwortungsvolles Sportmanagement, die auf allen Stufen der Planung, Umsetzung und Benutzung von Anlagen, Veranstaltungen und Material, das Wohl von Menschen und den
-Schutz/die Aufwertung der Umwelt in den Vordergrund stellen.
-15
-
-Der "freiwillige Schulsport" umfasst sämtliche sportlichen Aktivitäten, die
-im Auftrag der Gemeindebehörden von einer oder von mehreren Schulen organisiert werden und nicht in der Stundentafel der Schule enthalten sind.
-16
-
-13
-
-415.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-14.09.2012
-
-14
-
-Inkrafttreten
-01.01.2018
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 41/2012, 17/2018
-
-415.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-14.09.2012
-
-Inkrafttreten
-01.01.2018
-
-Änderung
-Erstfassung
-
-Quelle Publikation
-BO/Abl. 41/2012, 17/2018
-
-15
+[^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Statuts oder der Funktion in gleicher Weise für Mann und Frau sowie für gesunde Personen oder Menschen mit einer Behinderung.
