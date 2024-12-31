@@ -1,895 +1,651 @@
 ---
 jurisdiction: "GR"
 number: "173.010"
-title: "Übergangsverordnung des Obergerichts"
+title: "Verordnung über die Organisation und Geschäftsführung des Obergerichts"
 lang: "rm"
-version: "2024-07-15"
-source: "https://www.lexfind.ch/tolv/245186/rm"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/263238/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34552"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-173.010
+Ordinaziun davart l'organisaziun e la gestiun da la Dretgira superiura (OOG)
 
-Ordinaziun transitorica da la Dretgira superiura (OTDS)
-dals 13-02-2024 (versiun dals 15-07-2024)
+dals 31-10-2024 (versiun dals 01-01-2025)
 
-Sa basond sin l'art. 51a al. 3 da la Constituziun chantunala 1) e sin l'art. 40 al. 2 lit. a
-sco era sin l'art. 43 da la Lescha davart l'organisaziun giudiziala2)
-relaschada da la Dretgira superiura ils 13 da favrer 2024
+Sa basond sin l'art. 51a al. 3 da la Constituziun chantunala[^1] e sin l'art. 43 da la Lescha davart l'organisaziun giudiziala[^2]
 
-1. Disposiziuns generalas
-Art. 1
-Object
-1
-Questa ordinaziun precisescha l'organisaziun e l'administraziun giudiziala da la
-Dretgira superiura sco er l'activitad da surveglianza per il temp transitoric fin che
-l'urden da gestiun ch'è da decretar entra en vigur.
-2
-Las disposiziuns da questa ordinaziun vegnan applitgadas mo, sche las disposiziuns
-da basa en la Lescha davart l'organisaziun giudiziala dals 14 da zercladur 2022 èn
-messas en vigur cun conclus da la Regenza3).
+relaschada da la Dretgira superiura ils 31 d'october 2024
 
-2. Organisaziun
-2.1. PARTIZIUNS E CHOMBRAS
-Art. 2
-En general
-1
-La Dretgira superiura cumpiglia las suandantas partiziuns:
-a)
-ina partiziun da dretg constituziunal e dretg administrativ;
-b)
-ina partiziun da dretg d'assicuranza sociala cun dretgira da cumpromiss;
-c)
-ina partiziun da dretg civil;
-d)
-ina partiziun da dretg penal.
-1)
-2)
-3)
+# 1. Disposiziuns generalas
 
-DG 110.100
-DG 173.000
-guarda CUL 2023-008 e CUL 2024-003
+###### Art. 1 Object e champ d'applicaziun
 
-* tabellas da las modificaziuns a la fin dal relasch
+<sup>1</sup> Questa ordinaziun precisescha l'organisaziun e la gestiun da la Dretgira superiura.
 
-1
+<sup>2</sup> En il sectur da la surveglianza giudiziala fixescha ella, tge organ da la Dretgira superiura ch'è responsabel per las singulas incumbensas da la surveglianza dals organs e da la surveglianza da servetsch. Dal rest regla l'Ordinaziun davart la surveglianza giudiziala[^3] la realisaziun da la surveglianza e l'activitad da la Dretgira superiura sco organ directiv suprem entaifer la giustia.
 
-173.010
-2
+# 2. Organisaziun
 
-Las partiziuns sa dividan en las suandantas chombras:
-a)
-partiziun da dretg constituziunal e dretg administrativ:
-1.
-emprima chombra da dretg constituziunal e dretg administrativ;
-2.
-segunda chombra da dretg administrativ;
-3.
-terza chombra da dretg administrativ.
-b)
-partiziun da dretg d'assicuranza sociala cun dretgira da cumpromiss:
-1.
-emprima chombra da dretg d'assicuranza sociala;
-2.
-segunda chombra da dretg d'assicuranza sociala;
-3.
-dretgira da cumpromiss en chaussas da dretg d'assicuranza sociala.
-c)
-partiziun da dretg civil:
-1.
-emprima chombra civila;
-2.
-segunda chombra civila;
-3.
-chombra da scussiun e concurs.
-d)
-partiziun da dretg penal:
-1.
-emprima chombra penala;
-2.
-segunda chombra penala.
-Art. 3
-Cumposiziun da las chombras
-1
-Mintga chombra ha almain ina parsura u in parsura, ina substituta u in substitut ed
-ina ulteriura derschadra u in ulteriur derschader.
-2
-En proceduras rumantschas u talianas surpiglia ina derschadra u in derschader che
-sa la lingua da manar la procedura en la chombra respectiva.
-3
-La cumposiziun da las chombras vegn publitgada.
+## 2.1. PARTIZIUNS
 
-2.2. ACTUARIAT
-Art. 4
-Repartiziun
-1
-Las actuaras ed ils actuars vegnan da princip repartids sin duas u pliras chombras,
-dentant sin maximalmain duas partiziuns. Excepziuns pon vegnir previsas en spezial
-per motivs dal manaschi.
-2
-Midadas da la repartiziun èn pussaivlas. Las actuaras ed ils actuars pertutgads
-vegnan tadlads avant la repartiziun.
-3
-Sch'ina plazza en l'actuariat sto vegnir occupada da nov, ston las acturas ed ils
-actuars survegnir la pussaivladad da dumandar ina midada da la repartiziun.
-Art. 5
-Substitutas e substituts
-1
-La Dretgira superiura pussibilitescha per regla mintg'onn a quatter giuristas u
-giurists da far in practicum per acquistar la patenta d'advocata u d'advocat.
-2
-La presidenta u il president fixescha la salarisaziun e las cundiziuns
-d'engaschament suenter avair consultà l'uffizi chantunal da persunal.
+###### Art. 2 Structuraziun
 
-2
+<sup>1</sup> La Dretgira superiura cumpiglia las suandantas partiziuns:
 
-173.010
-3. Administraziun giudiziala
-3.1. DRETGIRA COLLECTIVA
-Art. 6
-Cumposiziun
-1
-La dretgira collectiva sa cumpona da tut las derschadras ordinarias ed ils
-derschaders ordinaris.
-Art. 7
-Incumbensas e cumpetenzas
-1
-La dretgira collectiva exequescha tut las cumpetenzas che la Lescha davart
-l'organisaziun giudiziala attribuescha ad ella.
-2
-Ultra da quai è ella cumpetenta per:
-a)
-fixar il dumber da las ulteriuras commembras e dals ulteriurs commembers da
-la Cumissiun administrativa sco er lur elecziun avant mintga perioda d'uffizi;
-b)
-inoltrar dumondas per credits posteriurs ch'èn necessaris tenor il dretg da
-finanzas a la Cumissiun da gestiun dal Cussegl grond;
-c)
-approvar dumondas per crear plazzas, che duain vegnir inoltradas al Cussegl
-grond cun il preventiv;
-d)
-fixar ils princips da la salarisaziun e d'ulteriuras indemnisaziuns da las
-collavuraturas e dals collavuraturs sco er da las actuaras e dals actuars ad hoc
-da la Dretgira superiura;
-e)
-classifitgar las plazzas da las ulteriuras commembras e dals ulteriurs
-commembers da las autoritads giudizialas en uffizi cumplain;
-f)
-classifitgar las plazzas da las collavuraturas e dals collavuraturs da la Dretgira
-superiura, da la Dretgira da giustia e da las ulteriuras autoritads giudizialas en
-las classas da funcziun tenor il dretg chantunal da persunal vertent;
-g)
-approvar cunvegnientschas davart la surdada d'incumbensas ad auters posts
-sco er approvar contracts da lunga durada;
-h)
-far dumondas al Cussegl grond pertutgant il volumen total da plazzas sco er il
-dumber da derschadras superiuras e derschaders superiurs e lur grad
-d'occupaziun per ina nova perioda d'uffizi;
-i)
-far dumondas al Cussegl grond pertutgant l'augment da la dotaziun persunala
-da la Dretgira superiura durant la perioda d'uffizi;
-j)
-fixar il grad d'occupaziun da las mediaturas e dals mediaturs.
-Art. 8
-Sesidas
-1
-Ina sesida vegn convocada da la presidenta u dal president ubain sche almain
-tschintg derschadras e derschaders pretendan quai.
-2
-Mintga commembra e mintga commember da la dretgira collectiva po pretender
-cun ina proposta motivada ch'ina fatschenta vegnia tractandada.
-3
-Ils conclus vegnan prendids da la dretgira collectiva a chaschun d'ina sesida u en
-ina procedura da circulaziun.
-3
+- a) la partiziun da dretg constituziunal e da dretg administrativ;
+- b) la partiziun da dretg d'assicuranza sociala cun dretgira da cumpromiss;
+- c) la partiziun da dretg civil;
+- d) la partiziun da dretg penal.
 
-173.010
-4
+<sup>2</sup> Las partiziuns èn divididas en las suandantas chombras:
 
-Mintga commembra e mintga commember da la dretgira collectiva ha ina vusch ed
-è obligada u obligà da votar.
-5
-Ils conclus, per ils quals la dretgira collectiva è cumpetenta, vegnan prendids cun la
-maioritad absoluta da las vuschs da las derschadras e dals derschaders ch'èn
-preschents ad ina sesida u che fan part a la procedura da circulaziun. En cas d'ina
-paritad da vuschs decida la presidenta u il president.
-6
-Tar elecziuns decida en l'emprim scrutini la maioritad absoluta. Quai è la proxima
-cifra entira pli auta che resulta suenter la divisiun dal dumber total da tut las vuschs
-valaivlas per las persunas che candideschan, tras il dubel dumber dals posts libers.
-Abstenziuns e vuschs nunvalaivlas u vidas na vegnan betg quintadas. Sche dapli
-persunas cuntanschan la maioritad absoluta che quai ch'i dat sezs d'occupar, èn
-elegidas las persunas cun il pli aut dumber da vuschs. Sche nagin na cuntanscha la
-maioritad absoluta u sche pli paucas persunas èn elegidas che quai ch'i dat sezs
-d'occupar, ha lieu in segund scrutini. En il segund scrutini èn elegidas las persunas
-cun il pli aut dumber da vuschs (maioritad relativa). Dal rest vala la Lescha davart
-ils dretgs politics en il chantun Grischun tenor il senn.
-7
-Ils protocols da las sesidas da la dretgira collectiva vegnan suttamessas a la dretgira
-collectiva per l'approvaziun.
+- a) partiziun da dretg constituziunal e da dretg administrativ:
+  - 1. emprima chombra da dretg constituziunal e da dretg administrativ;
+  - 2. segunda chombra da dretg administrativ;
+  - 3. terza chombra da dretg administrativ.
+- b) partiziun da dretg d'assicuranza sociala cun dretgira da cumpromiss:
+  - 1. emprima chombra da dretg d'assicuranza sociala;
+  - 2. segunda chombra da dretg d'assicuranza sociala;
+  - 3. dretgira da cumpromiss en chaussas da dretg d'assicuranza sociala.
+- c) partiziun da dretg civil:
+  - 1. emprima chombra civila;
+  - 2. segunda chombra civila;
+  - 3. chombra da scussiun e concurs.
+- d) partiziun da dretg penal:
+  - 1. emprima chombra penala;
+  - 2. segunda chombra penala.
 
-3.2. PRESIDI
-Art. 9
-Incumbensas presidialas e cumpetenzas
-1
-La presidenta u il president maina la Dretgira superiura e surveglia la gestiun. Ella
-u el exequescha tut las cumpetenzas che la Lescha davart l'organisaziun giudiziala
-attribuescha ad ella u el.
-2
-Ultra da quai ha ella u el las suandantas incumbensas:
-a)
-sa participar a sesidas dal Cussegl grond davart il preventiv;
-b)
-tgirar il contact cun las cumissiuns dal Cussegl grond responsablas per la
-Dretgira superiura e cun ils uffizis chantunals;
-c)
-survegliar la secretaria generala u il secretari general sco er la persuna
-incumbensada per l'infurmaziun;
-d)
-occupar las plazzas da practicum.
-3
-La vicepresidenta u il vicepresident sustegna la presidenta u il president d'ademplir
-sias incumbensas.
-4
-Sche la presidenta u il president è impedida u impedì, vegn ella u el substituida u
-substituì da la vicepresidenta u dal vicepresident. Ella u el ha las cumpetenzas
-presidialas.
-5
-La presidenta u il president è autorisada u autorisà da clamar las ulteriuras
-derschadras u ils ulteriurs derschaders per incumbensas spezialas che crodan en sia
-cumpetenza.
+## 2.2. CHOMBRAS
 
-4
+###### Art. 3 Emprima chombra da dretg constituziunal e da dretg administrativ
 
-173.010
-3.3. CUMISSIUN ADMINISTRATIVA
-Art. 10
-Cumposiziun
-1
-Sper la presidenta u il president sco er la vicepresidenta u il vicepresident consista
-la Cumissiun administrativa da maximalmain trais ulteriuras commembras u
-ulteriurs commembers da la Dretgira superiura. Tar la cumposiziun èn las linguas
-chantunalas da resguardar commensuradamain.
-2
-Las commembras ed ils commembers da la Cumissiun administrativa appartegnan
-per regla a differentas partiziuns.
-3
-Sche la Cumissiun administrativa consista da dapli che trais commembras u
-commembers, po ella furmar ina giunta, a la quala ella po surdar d'exequir tschertas
-fatschentas.
-4
-La giunta consista da trais commembras u commembers. La Cumissiun
-administrativa regla la substituziun per motivs d'impediment u da recusaziun.
-Art. 11
+<sup>1</sup> L'emprima chombra da dretg constituziunal e da dretg administrativ decida davart recurs e plants dals champs dal dretg constituziunal e dal dretg administrativ che n'èn betg attribuids ad in'autra chombra, en spezial dals suandants champs giuridics:
 
-Incumbensas e cumpetenzas
-1. en general
-1
-La Cumissiun administrativa ha tut las incumbensas da l'administraziun giudiziala
-ch'èn en la cumpetenza da la Dretgira superiura e che n'èn betg attribuidas tenor
-lescha u tenor ordinaziun ad in auter organ.
-2
-Las suandantas incumbensas pon vegnir delegadas ad ina giunta:
-a)
-liberar dal secret d'uffizi;
-b)
-procurar per l'observanza da las obligaziuns da transparenza.
-Art. 12
-2. incumbensas da l'administraziun giudiziala
-1
-La Cumissiun administrativa tracta tut las fatschentas da l'administraziun giudiziala
-da la Dretgira superiura, per las qualas nagin auter organ è cumpetent.
-2
-En sia cumpetenza croda spezialmain:
-a)
-fixar mintg'onn il salari da las collavuraturas e dals collavuraturs;
-b)
-dumandar per la creaziun da plazzas per collavuraturas e collavuraturs da la
-Dretgira superiura;
-c)
-dumandar per l'approvaziun da cunvegnas davart la surdada d'incumbensas ad
-auters posts sco er per l'approvaziun da contracts da lunga durada;
-d)
-preparar permissiuns d'occupaziuns accessoricas da las derschadras superiuras
-e dals derschaders superiurs sco er da las actuaras e dals actuars da la Dretgira
-superiura.
+- a) dretgs politics;
+- b) dimora, domicil e dretg da burgais;
+- c) dretg da persunas estras e mesiras repressivas che pertutgan il dretg da persunas estras;
+- d) polizia da mastergn;
+- e) acquist da bains immobigliars tras persunas a l'exteriur;
+- f) concessiuns;
+- g) ulteriur dretg da polizia;
+- h) dretg da persunal;
+- i) dretg da notariat;
+- j) educaziun e cultura;
+- k) dretg da vias;
+- l) submissiuns;
+- m) economia d'aua e servetschs publics;
+- n) chaussas publicas;
+- o) pretensiuns da regress sin basa da la responsabladad dal stadi;
+- p) princip da transparenza;
+- q) mesiras per promover l'economia;
+- r) ulteriur dretg administrativ.
 
-5
+###### Art. 4 Segunda chombra da dretg administrativ
 
-173.010
-Art. 13
-3. surveglianza giudiziala
-1
-La Cumissiun administrativa è responsabla per ademplir las incumbensas da la
-Dretgira superiura en il sectur:
-a)
-da la surveglianza da las dretgiras regiunalas, da la Dretgira chantunala da
-mesiras repressivas e da l'Autoritad da mediaziun per dumondas d'egualitad;
-b)
-da la surveglianza suprema da las autoritads da mediaziun che vegnan
-survegliadas da las dretgiras regiunalas.
-2
-Ella tracta tut las fatschentas da la surveglianza giudiziala che pertutgan las
-autoritads surmenziunadas, ch'èn attribuidas tenor lescha u tenor ordinaziun a la
-Dretgira superiura e che n'èn betg resalvadas a la dretgira collectiva.
-3
-En sia cumpetenza croda spezialmain:
-a)
-approvar ils urdens da gestiun da las dretgiras regiunalas;
-b)
-permetter dumondas per crear plazzas per collavuraturas e collavuraturs da las
-autoritads survegliadas sco er integrar talas dumondas en il preventiv (cun
-resalva ch'ellas vegnian approvadas da la dretgira collectiva);
-c)
-dar il consentiment per concluder contracts da lunga durada (cun resalva ch'els
-vegnian approvads da la dretgira collectiva);
-d)
-preparar permissiuns d'occupaziuns accessoricas da commembras e
-commembers da l'Autoritad da mediaziun per dumondas d'egualitad, da
-l'Autoritad da mediaziun per dumondas da l'assicuranza sociala e da la
-Cumissiun d'expropriaziun.
-Art. 14
-Sesidas
-1
-Mintga commembra e commember da la Cumissiun administrativa po pretender
-ch'i vegnia convocada ina sesida u tractandada ina fatschenta.
-2
-Ils conclus, per ils quals la Cumissiun administrativa è cumpetenta, vegnan
-prendids cun la maioritad absoluta da las vuschs da las derschadras e dals
-derschaders ch'èn preschents a la sesida u che participeschan a la procedura da
-circulaziun. En cas da paritad da vuschs decida la presidenta u il president.
-3
-Mintga commembra e commember ha ina vusch ed è obligada u obligà da votar.
-4
-La convocaziun e la glista da tractandas cun las actas correspundentas vegnan
-consegnadas a las commembras e dals commembers da la Cumissiun administrativa
-e da la dretgira collectiva. Mintga commembra e commember da la dretgira
-collectiva po pretender cun ina dumonda motivada ch'ina fatschenta vegnia
-tractandada en la dretgira collectiva. Exceptadas da quai èn fatschentas da la
-surveglianza giustiziala (art. 13).
-5
-Il protocols approvads da la Cumissiun administrativa vegnan consegnads a tut las
-commembras ed ils commembers da la dretgira collectiva. Exceptadas da quai èn
-fatschentas da la surveglianza giustiziala (art. 13).
+<sup>1</sup> La segunda chombra da dretg administrativ decida davart recurs e plants dals suandants champs giuridics:
 
-6
+- a) taxas;
+- b) taxas da cumpensaziun;
+- c) perimeters ed ulteriuras contribuziuns;
+- d) taglias chantunalas e communalas;
+- e) taglia federala directa;
+- f) taglia da baselgia;
+- g) taxa da giasts, taxa d'alloschament e taxa per promover il turissem;
+- h) expropriaziun;
+- i) valitaziun uffiziala;
+- j) agid en cas da catastrofas, pumpiers e protecziun civila.
 
-173.010
-3.4. CUMISSIUN ADMINISTRATIVA EXTENDIDA
-Art. 15
-Incumbensas
-1
-La Cumissiun administrativa extendida procura per il barat d'infurmaziuns regular
-e per la coordinaziun dals interess tranter la Dretgira superiura e las autoritads
-giudizialas survegliadas.
-2
-Las tschintg commembras e commembers da las dretgiras regiunalas defendan er
-ils interess da las autoritads da mediaziun survegliadas da las dretgiras regiunalas.
-3
-La Cumissiun administrativa extendida elavura e discuta las basas per ina gestiun
-unifurma da las autoritads giudizialas e per l'execuziun da la surveglianza giudiziala
-tras la Dretgira superiura.
-4
-Plinavant surpiglia ella las incumbensas attribuidas ad ella en il rom da
-l'organisaziun dal project da digitalisaziun Justitia 4.0.
-5
-Per concretisar e per cumplettar l'artitgel 116 alinea 2 da la Lescha davart
-l'organisaziun giudiziala suttametta la Dretgira superiura avant che prender in
-conclus, spezialmain las suandantas fatschentas da la surveglianza giudiziala a la
-Cumissiun administrativa extendida per la deliberaziun:
-a)
-tut las ordinaziuns che la Dretgira superiura sto relaschar e che pertutgan la
-Dretgira da mesiras repressivas, las dretgiras regiunalas e las autoritads da
-mediaziun survegliadas;
-b)
-las classificaziuns da las plazzas da las commembras e dals commembers da
-las autoritads giudizialas en uffizi cumplain sco er da las collavuraturas e dals
-collavuraturs da las autoritads giudizialas;
-c)
-las directivas generalas drizzadas a la Dretgira da mesiras repressivas, a las
-dretgiras regiunalas u a las autoritads da mediaziun survegliadas, quai cun
-excepziun da las directivas annualas pertutgant il preventiv ed il quint annual
-sco er directivas da natira tecnica (particularmain en il sectur da l'informatica);
-d)
-concepts davart l'organisaziun d'incumbensas da l'administraziun giudiziala.
-6
-La consultaziun da la Cumissiun administrativa extendida remplazza per regla la
-consultaziun da las autoritads giudizialas pertutgadas. Talas han il dretg d'inoltrar
-ina posiziun individuala a la Dretgira superiura.
-Art. 16
-Convocaziun e conclus
-1
-La presidenta u il president da la Dretgira superiura convochescha las sesidas e
-maina talas.
-2
-Mintga commembra e commember po pretender ch'il presidi convocheschia ina
-sesida u tractandeschia fatschentas da la surveglianza giudiziala.
-3
-Las commembras ed ils commembers survegnan in invit en scrit u sin via
-electronica cun ina glista da tractandas. Eventualas actas vegnan agiuntadas a l'invit
-u exponidas per prender invista.
-4
-La secretaria generala u il secretari general da la Dretgira superiura scriva il
-protocol e prenda part a las sesidas cun vusch consultativa.
-7
+###### Art. 5 Terza chombra da dretg administrativ
 
-173.010
-5
+<sup>1</sup> La terza chombra da dretg administrativ decida davart recurs e plants dals suandants champs giuridics:
 
-Tenor basegn pon ulteriuras persunas far part da las sesidas cun vusch consultativa.
-La Cumissiun administrativa extendida prenda conclus cun la maioritad absoluta
-da las vuschs da las commembras e dals commembers ch'èn preschents a la sesida. I
-n'è betg pussaivel da prender conclus sin via circulara.
-7
-Ils protocols da las sesidas vegnan communitgads a las commembras ed als
-commembers da la Dretgira superiura sco er a las presidentas ed als presidents da las
-dretgiras regiunalas. Davart la communicaziun a las ulteriuras autoritads
-survegliadas decida la presidenta u il president da la Dretgira superiura.
-6
+- a) construir ordaifer las zonas da construcziun;
+- b) dretg da construcziun;
+- c) protecziun da la natira, da la patria e da monuments;
+- d) planisaziun locala;
+- e) protecziun da l'ambient e da las auas;
+- f) dretg forestal;
+- g) donns d'edifizis e donns elementars;
+- h) agricultura;
+- i) construcziun da vias e correcziun dals curs d'aua;
+- j) register funsil.
 
-3.5. SERVETSCHS CENTRALS
-Art. 17
-Secretariat general
-1
-Il Secretariat general è il post da stab da la Dretgira superiura areguard ils
-servetschs centrals sco er per la dretgira collectiva, per la Cumissiun administrativa,
-per la Cumissiun administrativa extendida sco er per la presidenta u il president.
-2
-La secretaria generala u il secretari general maina e surveglia ils servetschs
-centrals, particularmain la chanzlia da la dretgira, las finanzas e la contabilitad sco er
-l'informatica.
-3
-Ella u el ha en spezial las suandantas incumbensas:
-a)
-preparar las fatschentas da la dretgira collectiva, da la Cumissiun
-administrativa e da la Cumissiun administrativa extendida sut la direcziun da
-la presidenta u dal president;
-b)
-participar a las sesidas da la dretgira collectiva, da la Cumissiun
-administrativa e da la Cumissiun administrativa extendida cun vusch
-consultativa e sco protocollista u protocollist;
-c)
-implementar ils conclus dals organs directivs cun la presidenta u il president;
-d)
-sustegnair la presidenta u il president d'ademplir sias incumbensas ed en la
-represchentanza vers anora;
-e)
-garantir l'informatica per las dretgiras chantunalas;
-f)
-coordinar e survegliar las finanzas e la contabilitad;
-g)
-garantir l'infurmaziun interna;
-h)
-manar ils secturs segirtad, logistica, immobiglia, archiv e biblioteca per la
-Dretgira superiura;
-i)
-tgirar il contact cun l'administraziun chantunala u cun terzs;
-j)
-cumpetenza per fatgs dal persunal da la Dretgira superiura, nun che tala saja
-resalvada explicitamain ad auters organs;
-k)
-organisar occurenzas da furmaziun supplementara ed ulteriuras occurenzas per
-la Dretgira superiura;
-l)
-cussegliar las dretgiras d'emprima instanza en l'adempliment da lur
-incumbensas administrativas;
-m) manar il register davart las relaziuns d'interess.
+###### Art. 6 Emprima chombra da dretg d'assicuranza sociala
 
-8
+<sup>1</sup> L'emprima chombra da dretg d'assicuranza sociala decida davart recurs e plants dals suandants champs giuridics:
 
-173.010
-4
+- a) assicuranza d'invaliditad;
+- b) assicuranza da malsauns;
+- c) assicuranza militara;
+- d) fatgs da sanadad e protecziun dals animals;
+- e) agid social;
+- f) dumondas da restituir la giurisdicziun gratuita concedida.
 
-Ulteriuras incumbensas pon vegnir surdadas a la secretaria generala u al secretari
-general, particularmain en il sectur da l'assistenza giudiziala.
-5
-Sch'i vegn nominada u nominà ina substituta u in subsitut, ha el u ella l'obligaziun
-da substituir il scretariat general en tut las funcziuns sco er da gidar ad ademplir las
-incumbensas.
+###### Art. 7 Segunda chombra da dretg d'assicuranza sociala
 
-3.6. OCCUPAZIUNS ACCESSORICAS
-Art. 18
-Procedura da permissiun
-1
-La dumonda da permissiun per in'occupaziun accessorica sto vegnir inoltrada a
-l'autoritad cumpetenta.
-2
-La dumonda da permissiun sto cuntegnair las indicaziuns necessarias davart la
-moda e la dimensiun da l'occupaziun accessorica sco er davart il temp che vegn
-presumablamain impundì.
-3
-L'autoritad cumpetenta controllescha la dumonda en spezial sut ils suandants
-aspects:
-a)
-scumond da l'occupaziun accessorica tras il dretg constituziunal ubain tras
-lescha;
-b)
-periclitaziun pussaivla da l'adempliment da las obligaziuns d'uffizi, da
-l'independenza e da la reputaziun da l'autoritad giudiziala;
-c)
-conflicts d'interess;
-d)
-dimensiun da l'occupaziun da la forza da lavur;
-e)
-cumpatibilitad cun la posiziun uffiziala.
-4
-La permissiun po vegnir colliada cun pretensiuns, cun cundiziuns e cun limitaziuns
-temporaras.
+<sup>1</sup> La segunda chombra da dretg d'assicuranza sociala decida davart recurs e plants dals suandants champs giuridics:
 
-3.7. CONFERENZA PRESIDIALA DA LAS DRETGIRAS
-REGIUNALAS *
-Art. 19 *
-Incumbensas
-1
-Per prender conclus davart las fatschentas da l'administraziun giudiziala, che las
-dretgiras regiunalas ston procurar cuminaivlamain tenor lescha u tenor ordinaziun,
-constitueschan ellas la Conferenza presidiala da las dretgiras regiunalas.
-2
-La Conferenza presidiala è cumpetenta en spezial per las suandantas fatschentas:
-a)
-eleger las tschintg commembras e commembers da la Cumissiun
-administrativa extendida (art. 117 al. 2 da la Lescha davart l'organisaziun
-giudiziala4));
-b)
-designar la dretgira regiunala, a la quala il Post da stab per las dretgiras
-regiunalas è affilià en reguard administrativ;
-4)
+- a) assicuranza per vegls e survivents;
+- b) assicuranza d'accidents;
+- c) assicuranza cunter la dischoccupaziun;
+- d) provediment professiunal;
+- e) prestaziuns supplementaras ed urden da cumpensaziun dal gudogn;
+- f) supplements da famiglia;
+- g) agid a victimas.
 
-DG 173.000
+###### Art. 8 Dretgira da cumpromiss en chaussas da dretg d'assicuranza sociala
 
-9
+<sup>1</sup> La dretgira da cumpromiss en chaussas da dretg d'assicuranza sociala decida davart dispitas tranter assicuranzas e furniturs da prestaziuns, sch'il dretg federal d'assicuranza sociala prevesa ina procedura davant la dretgira da cumpromiss per questas dispitas.
 
-173.010
-c)
-d)
-e)
+<sup>2</sup> Sia cumposiziun sa drizza tenor l'artitgel 89 alinea 4 da la Lescha federala davart l'assicuranza da malsauns[^4] e tenor l'artitgel 4 alinea 2 da la Lescha introductiva tar la procedura da mediaziun e tar la procedura davant la dretgira da cumpromiss tenor il dretg federal d'assicuranza sociala[^5].
 
-deliberar il reglament davart l'organisaziun dal Post da stab;
-deliberar la descripziun da la plazza ed il carnet d'obligaziuns dal Post da stab;
-occupar il Post da stab (engaschament e disditga).
+###### Art. 9 Emprima chombra civila
 
-Art. 20 *
-Cumposiziun e convocaziun
-1
-La Conferenza presidiala sa cumpona da las presidentas e dals presidents da las
-dretgiras regiunalas. En cas d'impediment vegnan ellas ed els substituids tras las
-vicepresidentas ed ils vicepresidents.
-2
-Per il rest da la perioda d'uffizi elegian las commembras ed ils commembers da la
-Conferenza presidiala ord lur ravugl ina parsura u in parsura sco er ina substituta u
-in substitut. In'elecziun substitutiva per il rest da la perioda d'uffizi è pussaivla.
-3
-La parsura u il parsura represchenta la Conferenza presidiala vers anora e maina las
-sesidas da la Conferenza presidiala. Ella u el convochescha ina sesida, uschespert
-ch'igl è necessari da giuditgar ina fatschenta u sche almain trais commembras e
-commembers pretendan quai, en mintga cas dentant ina giada per onn.
-4
-Ils invits vegnan tramess en scrit u sin via electronica, cun inditgar las tractandas.
-Eventualas actas vegnan agiuntadas a l'invit u exponidas per prender invista.
-Art. 21 *
-Conclus
-1
-Ils conclus da la Conferenza presidiala èn valaivels, sche almain set commembras e
-commembers coopereschan a la sesida u a la procedura da circulaziun.
-2
-Mintga commembra e commember ha ina vusch ed è obligada u obligà da votar.
-3
-La Conferenza presidiala prenda conclus cun ina maioritad da las vuschs da las
-commembras e dals commembers ch'èn preschents a la sesida. En cas d'elecziuns
-decida la maioritad da las vuschs da las commembras e dals commembers ch'èn
-preschents a la sesida; en cas d'ina paritad da vuschs decida la sort.
-4
-En la procedura da circulaziun dovri decisiuns unanimas per prender conclus;
-mintga commembra e commember po pretender ina tractativa a bucca.
-5
-Per prender conclus vala dal rest l'artitgel 3 alinea 2 da la Lescha davart
-l'organisaziun giudiziala5) tenor il senn.
+<sup>1</sup> L'emprima chombra civila decida davart dispitas da dretg civil, per las qualas la Dretgira superiura è l'unica instanza chantunala, sco er davart appellaziuns, recurs e revisiuns da dretg civil dals suandants champs giuridics:
 
-3.8. POST DA STAB PER LAS DRETGIRAS REGIUNALAS *
-Art. 22 *
-Incumbensas
-1
-Premess ch'il Cussegl grond permettia da crear las plazzas respectivas, survegnan
-las dretgiras regiunalas in post da stab che las sustegna en connex cun la
-surveglianza dals uffizis da mediaziun e da las autoritads da mediaziun per
-dumondas da locaziun sco er en connex cun l'adempliment da lur incumbensas da
-l'administraziun giudiziala.
-5)
+- a) Cudesch civil svizzer;
+- b) decrets che stattan en connex cun il Cudesch civil svizzer, en spezial la Lescha davart la medischina da reproducziun[^6], la Lescha federala davart la protecziun da datas[^7], la Lescha federala davart il dretg funsil puril[^8] e la Lescha federala davart l'acquist da bains immobigliars tras persunas da l'exteriur[^9].
 
-10
+###### Art. 10 Segunda chombra civila
 
-DG 173.000
+<sup>1</sup> La segunda chombra civila decida davart dispitas da dretg civil, per las qualas la Dretgira superiura è l'unica instanza chantunala, sco er davart appellaziuns, recurs e revisiuns da dretg civil dals suandants champs giuridics:
 
-173.010
-2
+- a) Dretg d'obligaziuns;
+- b) secturs che stattan en connex cun il Dretg d'obligaziuns, en spezial il dretg da responsabladad tenor leschas spezialas, il dretg davart il contract d'assicuranza, l'egualitad tranter dunna ed um, la protecziun da las consumentas e dals consuments, la Lescha da fusiun[^10];
+- c) dretg da concurrenza privat, dretg da cartels e proprietad intellectuala;
+- d) giurisdicziun da cumpromiss en dispitas da dretg civil;
+- e) responsabladad dal stadi.
 
-Il Post da stab ha en spezial las suandantas incumbensas:
-a)
-elavurar in concept per in'execuziun unitara da la surveglianza da las dretgiras
-regiunalas e metter a disposiziun ils meds auxiliars ch'èn necessaris per
-realisar il concept (p.ex. glistas da controlla, formulars, models per directivas
-e per rapports);
-b)
-accumpagnar las discussiuns e las controllas periodicas da las autoritads
-survegliadas e scriver ils rapports respectivs;
-c)
-cussegliar las dretgiras regiunalas en connex cun il tractament da recurs da
-surveglianza u da proceduras da surveglianza ierarchica che stattan en lur
-cumpetenza;
-d)
-participar a las sesidas da la Cumissiun administrativa extendida da la
-Dretgira superiura e sustegnair las tschintg commembras e commembers da
-las dretgiras regiunalas en connex cun la preparaziun da las fatschentas
-tractandadas;
-e)
-participar a la Conferenza da las dretgiras regiunalas, scriver il protocol e
-sustegnair la presidenta u il president da la Conferenza en connex cun la
-preparaziun e cun la realisaziun da las fatschentas tractadas da la Conferenza;
-f)
-sustegnair la presidenta u il president da la Conferenza da las dretgiras
-regiunalas en connex cun l'adempliment d'ulteriuras incumbensas ch'ella u el
-surpiglia per tut las dretgiras regiunalas;
-g)
-cussegliar las dretgiras regiunalas en connex cun l'adempliment da lur
-incumbensas administrativas e cun la preparaziun da las infurmaziuns
-respectivas necessarias;
-h)
-sviluppar manuals organisatorics, process standardisads per l'administraziun
-giudiziala ed ulteriurs meds auxiliars che han l'intent d'unifitgar la gestiun da
-las dretgiras regiunalas;
-i)
-sustegnair il post d'infurmaziun da la Dretgira superiura en connex cun la
-concepziun da las paginas d'internet da las dretgiras regiunalas, dals uffizis da
-mediaziun e da las autoritads da mediaziun per dumondas da locaziun sco er
-en connex cun la publicaziun da decisiuns da las dretgiras regiunalas;
-j)
-sustegnair la persuna responsabla per la IT da la Dretgira superiura en connex
-cun l'organisaziun da l'informatica per las dretgiras regiunalas;
-k)
-organisar inscunters periodics cun autoritads administrativas, federaziuns e
-posts spezialisads che stattan en ina stretga relaziun cun la giustia.
-3
-Al Post da stab pon vegnir delegadas ulteriuras incumbensas che pertutgan en
-spezial la protecziun da datas, la scolaziun e la furmaziun supplementara da las
-commembras e dals commembers sco er da las collavuraturas e dals collavuraturs da
-las dretgiras regiunalas, il sustegn en connex cun incumbensas da la giurisdicziun u
-la cooperaziun a projects.
-Art. 23 *
-Organisaziun
-1
-Il Post da stab suttastat a la direcziun ed a la surveglianza da la parsura u dal
-parsura da la Conferenza presidiala.
+###### Art. 11 Chombra da scussiun e concurs
 
-11
+<sup>1</sup> La chombra da scussiun e concurs ademplescha las incumbensas che tutgan al champ da responsabladad da la Dretgira superiura sco autoritad da surveglianza da la scussiun e dal concurs.
 
-173.010
-2
+<sup>2</sup> Ella decida plinavant davart ils recurs cunter las fatschentas dal dretg da scussiun e concurs che vegnan giuditgadas en ina procedura summarica (art. 251 CPC[^11]).
 
-En reguard administrativ è il Post da stab affilià a la dretgira regiunala che vegn
-designada da la Conferenza presidiala. Là dispona el d'in plaz da lavur e po far
-diever da l'agid da la chanzlia da la dretgira per liquidar lavurs administrativas. Ils
-custs dal Post da stab (inclusiv eventuals custs ch'èn d'attribuir a projects) èn ina part
-integrala dal preventiv e dal quint annual da la dretgira regiunala respectiva.
-3
-Cun resalva da las cumpetenzas da la Conferenza presidiala exequescha la parsura
-u il parsura da la Conferenza ils dretgs e las obligaziuns che resultan tras il contract
-da lavur da dretg public. Sche necessari sa cunvegn ella u el ordavant cun la
-presidenta u il president da la dretgira regiunala, a la quala il Post da stab è affilià en
-reguard administrativ.
-4
-Ils detagls da l'affiliaziun administrativa e da l'organisaziun dal Post da stab vegnan
-fixads da la Conferenza presidiala en in reglament.
+###### Art. 12 Emprima chombra penala
 
-12
+<sup>1</sup> L'emprima chombra penala è la dretgira d'appellaziun en il senn dal Cudesch da procedura penala[^12].
 
-173.010
+<sup>2</sup> Ella decida plinavant sco instanza d'appellaziun en il senn da la Procedura penala per giuvenils[^13].
+
+###### Art. 13 Segunda chombra penala
+
+<sup>1</sup> La segunda chombra penala è l'instanza da recurs en il senn dal Cudesch da procedura penala[^14] e decida davart recurs penals tenor il dretg chantunal. Exceptadas èn mesiras repressivas che pertutgan il dretg da persunas estras.
+
+<sup>2</sup> Ella decida plinavant sco instanza da recurs en il senn da la Procedura penala per giuvenils[^15].
+
+###### Art. 14 Attribuziun en cas da dubi
+
+<sup>1</sup> Per attribuir ina fatschenta ad ina chombra è decisiva quella dumonda giuridica che stat en il center da la decisiun.
+
+<sup>2</sup> Sch'i sa tracta en emprima lingia da dispitas processualas, dals custs, da la concessiun da la giurisdicziun gratuita u da l'execuziun d'ina sentenzia, vegn la cumpetenza fixada sin fundament da la dumonda giuridica materiala principala ch'è la basa da la decisiun.
+
+<sup>3</sup> Sche pliras chombras vegnan en dumonda per tractar ina dispita, fixeschan lur parsuras en enclegientscha vicendaivla, tge chombra ch'è cumpetenta. Sch'ina enclegientscha n'è betg pussaivla, attribuescha la presidenta u il president la fatschenta.
+
+###### Art. 15 Cumposiziun da las chombras
+
+<sup>1</sup> Mintga chombra ha almain ina parsura u in parsura, ina substituta u in substitut ed in'ulteriura derschadra u in ulteriur derschader.
+
+<sup>2</sup> La cumposiziun da las chombras vegn publitgada.
+
+###### Art. 16 Furmaziun dal collegi giuditgant
+
+<sup>1</sup> Il collegi giuditgant d'ina chombra sa cumpona per regla da la parsura respectiva u dal parsura respectiv, d'ina substituta u d'in substitut e d'ina derschadra supplementara u d'ina derschader supplementar.
+
+<sup>2</sup> Parsura è ina derschadra u in derschader che sa la lingua da procedura.
+
+<sup>3</sup> Sch'ina chombra è occupada cun pliras parsuras e plirs parsuras u cun dapli che trais derschadras e derschaders, ha l'attribuziun lieu tenor ina clav che vegn fixada ordavant e che sa drizza tenor la successiun da l'entrada da las fatschentas, tenor champs giuridics u tenor auters criteris objectivs.
+
+<sup>4</sup> Sch'i n'è betg pussaivel da cumponer il collegi giuditgant tenor ils alineas 1 fin 3, ston vegnir resguardads en spezial ils suandants criteris per sia determinaziun:
+
+- a) las enconuschientschas specificas d'in tschert sectur;
+- b) la repartiziun equilibrada da la chargia da lavur sin las derschadras ed ils derschaders, quai cun tegnair quint da las chargias supplementaras che resultan da las funcziuns e cun resguardar ils pensums da las derschadras e dals derschaders;
+- c) la cooperaziun da commembras e commembers da tuttas duas schlattainas tut tenor la natira da la chaussa;
+- d) la cooperaziun a decisiuns anteriuras dal medem champ specific;
+- e) la connexitad dals cas;
+- f) la lingua;
+- g) las absenzas, en spezial pervia da malsogna e da vacanzas.
+
+<sup>5</sup> La commembra u il commember che vegn dumandà da participar, vegn tadlà. En cas d'opiniuns divergentas decida la presidenta u il president.
+
+<sup>6</sup> La parsura u il parsura ha la funcziun da derschadra singula u da derschader singul, uschenavant ch'igl exista ina cumpetenza da derschadra singula u da derschader singul.
+
+<sup>7</sup> Sch'ina cumposiziun da tschintg derschadras e derschaders è previsa u vegn ordinada (art. 38 al. 2 ed al. 4 LOG[^16]), nominescha la parsura u il parsura las ulteriuras derschadras ed ils ulteriurs derschaders tenor ils criteris da l'alinea 4.
+
+## 2.3. PROCEDURAS
+
+### 2.3.1. Direcziun da las proceduras
+
+###### Art. 17 Cumpetenza
+
+<sup>1</sup> Las parsuras ed ils parsuras èn responsabels sco derschadras e derschaders d'instrucziun per manar las proceduras dals cas che vegnan attribuids ad ellas ed ad els.
+
+<sup>2</sup> Ellas ed els mainan sezs las proceduras e pon consultar, en cas da basegn, in'actuara u in actuar.
+
+###### Art. 18 Incumbensas
+
+<sup>1</sup> En il rom da la direcziun da las proceduras han las parsuras ed ils parsuras en spezial las suandantas incumbensas:
+
+- a) dar instrucziuns a la chanzlia concernent la registraziun e l'elavuraziun dals cas tenor las prescripziuns che valan entaifer la dretgira;
+- b) decretar las disposiziuns processualdirectivas necessarias, inclusiv las disposiziuns davart las mesiras preventivas e davart la giurisdicziun gratuita;
+- c) realisar proceduras da cumprova, nun che l'entir collegi giuditgant saja cumpetent per quai;
+- d) controllar, sch'i sa tracta da dumondas giuridicas d'impurtanza fundamentala;
+- e) ordinar e manar las tractativas.
+
+<sup>2</sup> La parsura u il parsura po ordinar, che l'entir collegi giuditgant decreteschia disposiziuns processualdirectivas e realiseschia proceduras da cumprova.
+
+<sup>3</sup> Per incumbensa da la parsura u dal parsura po l'actuariat u la chanzlia suttascriver las disposiziuns e la correspundenza. En cas d'impediment suttascriva la substituta respectiva u il substitut respectiv en represchentanza u en agen num.
+
+###### Art. 19 Tractativa
+
+<sup>1</sup> Sch'ina tractativa ha lieu davant la dretgira colleghiala, vegnan las actas messas a disposiziun ordavant a las commembras ed als commembers dal collegi giuditgant, ensemen cun eventualas registraziuns davart scleriments preliminars.
+
+<sup>2</sup> La parsura u il parsura po ordinar che la polizia saja preschenta durant la tractativa.
+
+<sup>3</sup> Durant las tractativas portan las derschadras ed ils derschaders sco er las actuaras ed ils actuars vestgadira correcta.
+
+### 2.3.2. Process da decisiun
+
+###### Art. 20 Preparaziun da la decisiun
+
+<sup>1</sup> La parsura u il parsura prepara il cas per la circulaziun u per la deliberaziun en la dretgira colleghiala.
+
+<sup>2</sup> En proceduras senza tractativa a bucca vegn per regla redigì in sboz detaglià da la decisiun u almain in referat en furma da chavazzins cun ina proposta.
+
+<sup>3</sup> Per sclerir singulas dumondas u per rediger in referat u il sboz da la decisiun u singulas parts da tal po la parsura u il parsura engaschar in'actuara u in actuar.
+
+###### Art. 21 Pronunzia da la decisiun sin via circulara
+
+<sup>1</sup> Sche la decisiun duai vegnir prendida sin via circulara, vegn il sboz da la decisiun mess en circulaziun, ensemen cun las actas, tar las ulteriuras commembras ed ils ulteriurs commembers dal collegi giuditgant.
+
+<sup>2</sup> Sch'ellas ed els èn d'accord cun il dispositiv e cun la motivaziun, survegn il sboz la vigur d'ina decisiun.
+
+<sup>3</sup> Ina deliberaziun ha lieu, sch'ina commembra u in commember dal collegi giuditgant propona midadas e sche la parsura u il parsura insista sin il sboz. Autramain èsi pussaivel da metter en circulaziun in nov sboz da la decisiun.
+
+###### Art. 22 Pronunzia da la decisiun sin basa d'ina deliberaziun 1. princip
+
+<sup>1</sup> Sch'ina deliberaziun ha lieu en ina procedura senza tractativa a bucca, vegnan las actas messas a disposiziun a las commembras ed als commembers dal collegi giuditgant almain 5 dis da lavur ordavant, quai ensemen cun in eventual sboz da la decisiun u cun in eventual referat. Cun il consentiment da las commembras e dals commembers dal collegi giuditgant u en cas fitg urgents po questa durada vegnir reducida.
+
+<sup>2</sup> Suenter la pronunzia da la decisiun suttascrivan tut las commembras e tut ils commembers dal collegi giuditgant il dispositiv.
+
+<sup>3</sup> Avant l'emissiun vegn la motivaziun suttamessa, ensemen cun las actas, a las ulteriuras commembras ed als ulteriurs commembers dal collegi giuditgant per l'approvaziun.
+
+###### Art. 23 2. deliberaziun virtuala
+
+<sup>1</sup> En cas motivads e cun il consentiment da tut las commembras e tut ils commembers dal collegi giuditgant pon singulas e singuls u tut las commembras e tut ils commembers participar a la deliberaziun via transmissiun audiovisuala (conferenza da video).
+
+<sup>2</sup> En quest cas ston esser ademplidas las suandantas premissas:
+
+- a) la transmissiun audiovisuala ha lieu il medem mument tranter tut las persunas participadas a la deliberaziun;
+- b) al cumenzament identifitgescha la parsura u il parsura tut las participantas e tut ils participants e constatescha lur preschientscha;
+- c) la transmissiun audiovisuala sto funcziunar durant l'entira deliberaziun virtuala. En cas da disturbis tecnics considerabels sto la deliberaziun vegnir interrutta. Sch'ils disturbis pon vegnir eliminads, po la deliberaziun vegnir cuntinuada; cas cuntrari sto ella vegnir suspendida;
+- d) la debatta na vegn betg registrada. La protocollaziun sa drizza tenor las disposiziuns per deliberaziuns fisicas;
+- e) la protecziun da datas e la segirezza da las datas ston esser garantidas.
+
+<sup>3</sup> Cun il consentiment da tut las commembras e tut ils commembers dal collegi giuditgant poi vegnir desistì d'ina transmissiun visuala.
+
+<sup>4</sup> Sche la decisiun vegn prendida durant la deliberaziun, conferman las commembras ed ils commembers dal collegi giuditgant che han participà a la tractativa virtuala, il dispositiv sin via electronica.
+
+<sup>5</sup> Dal rest sa drizzan las premissas tecnicas e las pretensiuns a la protecziun da datas ed a la segirezza da las datas tenor l'artitgel 141b dal Cudesch da procedura civila[^17] e tenor l'Ordinaziun davart l'utilisaziun da meds electronics per la transmissiun audiovisuala en proceduras civilas[^18].
+
+###### Art. 24 Motivaziun posteriura
+
+<sup>1</sup> Sch'ina partida pretenda posteriuramain ina motivaziun, vegn quella suttamessa, ensemen cun las actas, avant l'emissiun a las ulteriuras commembras ed als ulteriurs commembers dal collegi giuditgant per l'approvaziun.
+
+###### Art. 25 Suttascripziun
+
+<sup>1</sup> Sch'ina actuara u in actuar ha cooperà a la pronunzia da la decisiun, vegn la decisiun suttascritta da la parsura u dal parsura sco er da l'actuara u da l'actuar. Autramain suttascriva mo la parsura u il parsura la decisiun.
+
+<sup>2</sup> En cas d'impediment suttascriva la substituta respectiva u il substitut respectiv en represchentanza.
+
+###### Art. 26 Publicaziun
+
+<sup>1</sup> La publicaziun da las decisiuns sa drizza tenor l'Ordinaziun davart l'infurmaziun da la publicitad tras las autoritads giudizialas[^19].
+
+<sup>2</sup> La cumissiun administrativa selecziunescha las decisiuns che las parsuras ed ils parsuras proponan per la publicaziun en la Pratica da la Dretgira superiura (PDS) ed en auters organs da publicaziun.
+
+### 2.3.3. Recurs
+
+###### Art. 27 Consultaziun davant l'instanza superiura
+
+<sup>1</sup> La parsura u il parsura decida davart l'inoltraziun d'ina consultaziun en ina procedura da meds legals davant l'instanza superiura.
+
+<sup>2</sup> Per quest intent po ella u el consultar las ulteriuras commembras ed ils ulteriurs commembers dal collegi giuditgant.
+
+###### Art. 28 Attestaziun da la vigur legala e da l'executabilitad
+
+<sup>1</sup> Sche la decisiun è entrada en vigur u po vegnir executada, emetta il secretariat general, sin dumonda d'ina partida, in'attestaziun correspundenta.
+
+## 2.4. ACTUARIAT
+
+###### Art. 29 Incumbensas
+
+<sup>1</sup> Las actuaras ed ils actuars han en spezial las suandantas incumbensas:
+
+- a) cooperar a l'instrucziun dals process;
+- b) sclerir dumondas giuridicas e dumondas pertutgant ils fatgs sco er scriver referats e sbozs da decisiuns;
+- c) protocollar las tractativas e las deliberaziuns giudizialas;
+- d) participar cun vusch consultativa al process da decisiun;
+- e) rediger las decisiuns;
+- f) surpigliar ulteriuras incumbensas che vegnan attribuidas da la presidenta u dal president.
+
+<sup>2</sup> L'actuariat po nominar ina persuna da contact che funghescha sco liom visavi las derschadras ed ils derschaders e visavi ils servetschs centrals.
+
+###### Art. 30 Attribuziun
+
+<sup>1</sup> Las actuaras ed ils actuars vegnan da princip repartids sin duas u pliras chombras, dentant sin maximalmain duas partiziuns. Excepziuns pon vegnir previsas en spezial per motivs dal manaschi.
+
+<sup>2</sup> Midadas da la repartiziun èn pussaivlas. Las actuaras ed ils actuars pertutgads vegnan tadlads avant l'attribuziun u avant la midada da la repartiziun.
+
+<sup>3</sup> Sch'ina plazza en l'actuariat sto vegnir occupada da nov, ston las actuaras ed ils actuars survegnir la pussaivladad da dumandar ina midada da l'attribuziun.
+
+###### Art. 31 Actuaras ed actuars ad hoc
+
+<sup>1</sup> Actuaras ed actuars ad hoc vegnan engaschads, sche quai para dad esser necessari per liquidar la chargia da lavur.
+
+###### Art. 32 Substitutas e substituts
+
+<sup>1</sup> La Dretgira superiura dat per regla mintga onn la pussaivladad a quatter giuristas e giurists da far in praticum per acquistar la patenta d'advocata u d'advocat.
+
+<sup>2</sup> La presidenta u il president fixescha la salarisaziun e las cundiziuns d'engaschament suenter avair consultà l'Uffizi chantunal da persunal.
+
+# 3. Administraziun giudiziala
+
+## 3.1. DRETGIRA COLLECTIVA
+
+###### Art. 33 Cumposiziun
+
+<sup>1</sup> La dretgira collectiva sa cumpona da tut las derschadras superiuras e da tut ils derschaders superiurs.
+
+###### Art. 34 Incumbensas e cumpetenzas
+
+<sup>1</sup> La dretgira collectiva exequescha tut las cumpetenzas che vegnan attribuidas ad ella tras la Lescha davart l'organisaziun giudiziala[^20].
+
+<sup>2</sup> Ultra da quai è ella cumpetenta per:
+
+- a) fixar il dumber d'ulteriuras commembras e d'ulteriurs commembers da la cumissiun administrativa sco er lur elecziun avant mintga durada d'uffizi;
+- b) inoltrar a la Cumissiun da gestiun dal Cussegl grond dumondas pertutgant credits posteriurs ch'èn necessaris tenor il dretg da finanzas;
+- c) approvar las dumondas pertutgant la creaziun da plazzas, che duain vegnir inoltradas al Cussegl grond cun il preventiv;
+- d) fixar ils princips da la salarisaziun e d'ulteriuras indemnisaziuns da las collavuraturas e dals collavuraturs sco er da las actuaras e dals actuars ad hoc da la Dretgira superiura;
+- e) attribuir las plazzas da las ulteriuras commembras e dals ulteriurs commembers da las autoritads giudizialas en uffizi principal a las classas da funcziun tenor il dretg chantunal da persunal;
+- f) attribuir las plazzas da las collavuraturas e dals collavuraturs da la Dretgira superiura, da la Dretgira da giustia e da las ulteriuras autoritads giudizialas a las classas da funcziun tenor il dretg chantunal da persunal;
+- g) approvar cunvegnas davart la delegaziun d'incumbensas ad auters posts da servetsch sco er approvar contracts da lunga durada;
+- h) inoltrar al Cussegl grond dumondas pertutgant il volumen total da plazzas, pertutgant il dumber da derschadras superiuras e derschaders superiurs e pertutgant lur grad d'occupaziun per ina nova durada d'uffizi;
+- i) inoltrar al Cussegl grond dumondas pertutgant in augment da la dotaziun dal persunal da la Dretgira superiura durant la durada d'uffizi;
+- j) concluder davart ina midada dal grad d'occupaziun da las derschadras superiuras e dals derschaders superiurs durant la durada d'uffizi u pervia da naschientscha u d'adopziun;
+- k) inoltrar propostas pertutgant l'elecziun cumplementara per la Dretgira superiura;
+- l) inoltrar propostas pertutgant l'elecziun da derschadras extraordinarias e da derschaders extraordinaris per la Dretgira superiura;
+- m) inoltrar al Cussegl grond propostas pertutgant la designaziun da las commembras e dals commembers da la Dretgira chantunala da mesiras repressivas;
+- n) inoltrar al Cussegl grond propostas e posiziuns pertutgant la dotaziun dal persunal da las dretgiras regiunalas avant las elecziuns da renovaziun u durant ina durada d'uffizi currenta;
+- o) fixar il grad d'occupaziun da las mediaturas e dals mediaturs;
+- p) inoltrar propostas pertutgant l'introducziun da proceduras da surveglianza da servetsch che ston vegnir realisadas dal Cussegl grond.
+
+###### Art. 35 Sesidas
+
+<sup>1</sup> La dretgira collectiva sa raduna per regla mintga dus mais.
+
+<sup>2</sup> Ina sesida extraordinaria po vegnir convocada da la presidenta u dal president ubain sche almain tschintg derschadras superiuras e derschaders superiurs pretendan quai.
+
+<sup>3</sup> Mintga commembra e commember da la dretgira collectiva po pretender cun ina dumonda motivada, ch'ina fatschenta vegnia tractandada.
+
+<sup>4</sup> La dretgira collectiva concluda ubain a chaschun d'ina sesida ubain en ina procedura da circulaziun.
+
+<sup>5</sup> Mintga commembra e commember da la dretgira collectiva ha ina vusch ed è obligà da vuschar, nun ch'i sa tractia d'elecziuns.
+
+<sup>6</sup> Ils conclus vegnan prendids cun la maioritad absoluta da las vuschs da las derschadras superiuras e dals derschaders superiurs ch'èn preschents a la sesida u che participeschan a la procedura circulara. En cas da paritad da las vuschs decida la presidenta u il president.
+
+<sup>7</sup> En cas d'elecziuns decida en l'emprim scrutini la maioritad absoluta. La maioritad absoluta è la proxima cifra entira pli auta che resulta cun divider il dumber total da tut las vuschs valaivlas per las candidatas ed ils candidats tras il dubel dumber da sezs libers. Abstenziuns da la vusch sco er vuschs vidas e nunvalaivlas na vegnan betg quintadas. Sch'il dumber da persunas che han cuntanschì la maioritad absoluta è pli grond ch'il dumber da sezs ch'èn d'occupar, èn elegidas las persunas cun las pli bleras vuschs. Sche nagin na cuntanscha la maioritad absoluta u sch'il dumber da persunas elegidas è pli pitschen ch'il dumber da sezs ch'èn d'occupar, ha lieu in segund scrutini; en tal èn elegidas las persunas cun las pli bleras vuschs (maioritad relativa). Dal rest vala la Lescha davart ils dretgs politics en il chantun Grischun[^21] confurm al senn.
+
+<sup>8</sup> Ils protocols da las sesidas vegnan suttamess a la dretgira collectiva per l'approvaziun.
+
+## 3.2. PRESIDI
+
+###### Art. 36 Incumbensas e cumpetenzas
+
+<sup>1</sup> La presidenta u il president maina la Dretgira superiura e surveglia la gestiun. Ella u el exequescha tut las cumpetenzas che vegnan attribuidas ad ella u ad el tras la Lescha davart l'organisaziun giudiziala[^22].
+
+<sup>2</sup> Ultra da quai ha ella u el las suandantas incumbensas:
+
+- a) participar a las sesidas dal Cussegl grond pertutgant il preventiv, il quint ed il rapport da gestiun;
+- b) participar a las sesidas dal Cussegl grond pertutgant projects giudizials;
+- c) tgirar il contact cun las cumissiuns dal Cussegl grond ch'èn responsablas per la Dretgira superiura sco er cun ils uffizis chantunals;
+- d) far expensas en il rom dal preventiv approvà e dal dretg chantunal da finanzas per obligaziuns fin 50 000 francs;
+- e) garantir la controlla dals credits sco er procurar per in'utilisaziun spargnusa ed economica dals credits e per in sistem da controlla adequat;
+- f) survegliar las actuaras ed ils actuars, la secretaria generala u il secretari general sco er l'incumbensada u l'incumbensà per l'infurmaziun;
+- g) occupar las plazzas da praticum.
+
+<sup>3</sup> La vicepresidenta u il vicepresident sustegna la presidenta u il president en l'adempliment da sias incumbensas.
+
+<sup>4</sup> Sche la presidenta u il president è impedì, vegn ella u el represchentà tras la vicepresidenta u il vicepresident. Ella u el ha las cumpetenzas presidialas.
+
+<sup>5</sup> La presidenta u il president vegn distgargià da las incumbensas da giurisdicziun en la dimensiun temporala da l'activitad presidiala.
+
+<sup>6</sup> Per activitads spezialas che pertutgan sia cumpetenza, è la presidenta u il president autorisà d'engaschar er las ulteriuras derschadras superiuras ed ils ulteriurs derschaders superiurs.
+
+## 3.3. CUMISSIUN ADMINISTRATIVA
+
+###### Art. 37 Cumposiziun
+
+<sup>1</sup> Ultra da la presidenta u dal president ed ultra da la vicepresidenta u dal vicepresident consista la cumissiun administrativa da maximalmain trais ulteriuras commembras e commembers da la Dretgira superiura. Per la cumposiziun ston las linguas chantunalas vegnir resguardadas commensuradamain.
+
+<sup>2</sup> Las commembras ed ils commembers da la cumissiun administrativa appartegnan per regla a differentas partiziuns.
+
+<sup>3</sup> Sche la cumissiun administrativa consista da dapli che trais commembras e commembers, po ella furmar in comité, al qual ella po surdar l'execuziun da tschertas fatschentas.
+
+<sup>4</sup> Il comité consista da trais commembras e commembers. La cumissiun administrativa regla la substituziun en cas d'impediment u da recusaziun.
+
+###### Art. 38 Incumbensas e cumpetenzas 1. en general
+
+<sup>1</sup> La cumissiun administrativa è responsabla per tut las incumbensas da l'administraziun giudiziala ch'èn en la cumpetenza da la Dretgira superiura e che n'èn betg attribuidas tenor lescha u tenor ordinaziun ad in auter organ.
+
+<sup>2</sup> Ad in comité pon vegnir delegadas en spezial las suandantas incumbensas:
+
+- a) la liberaziun dal secret d'uffizi;
+- b) la responsabladad che las obligaziuns da transparenza vegnian observadas;
+- c) las fatschentas da la surveglianza giudiziala.
+
+###### Art. 39 2. incumbensas da l'administraziun giudiziala
+
+<sup>1</sup> La cumissiun administrativa tracta tut las fatschentas da l'administraziun giudiziala da la Dretgira superiura, per las qualas nagin auter organ n'è cumpetent.
+
+<sup>2</sup> En spezial è ella cumpetenta per:
+
+- a) fixar annualmain il salari e las premias da prestaziun da las collavuraturas e dals collavuraturs da la Dretgira superiura;
+- b) inoltrar dumondas pertutgant la creaziun da plazzas per collavuraturas e collavuraturs da la Dretgira superiura;
+- c) controllar periodicamain la chargia da lavur che sto vegnir liquidada da las partiziuns, da las chombras sco er da las singulas commembras e dals singuls commembers da la Dretgira superiura;
+- d) inoltrar propostas pertutgant l'approvaziun da cunvegnas davart la delegaziun d'incumbensas ad auters posts da servetsch e pertutgant l'approvaziun da contracts da lunga durada;
+- e) concluder contracts cun actuaras ed actuars ad hoc;
+- f) permetter occupaziuns accessoricas da las derschadras superiuras e dals derschaders superiurs sco er da las actuaras e dals actuars da la Dretgira superiura;
+- g) inoltrar a la Cumissiun per giustia e segirezza dal Cussegl grond propostas pertutgant la designaziun d'ina substituziun en cas d'impediment u da recusaziun (art. 39 al. 2 LOG[^23]).
+
+<sup>3</sup> Decisiuns che tutgan al champ da cumpetenza da la cumissiun administrativa e che pertutgan mesiras disciplinaras cunter commembras e commembers da la Dretgira superiura, na dastgan betg vegnir delegadas al comité.
+
+###### Art. 40 3. surveglianza giudiziala
+
+<sup>1</sup> La cumissiun administrativa è responsabla per ademplir las incumbensas da la Dretgira superiura en il sectur:
+
+- a) da la surveglianza da las dretgiras regiunalas, da la Dretgira chantunala da mesiras repressivas, da l'Autoritad da mediaziun per dumondas d'egualitad, da la Cumissiun da notariat, da la Cumissiun da surveglianza davart las advocatas ed ils advocats, da l'Autoritad da mediaziun per dumondas da l'assicuranza sociala sco er da la Cumissiun d'expropriaziun;
+- b) da la surveglianza suprema da las autoritads da mediaziun che vegnan survegliadas da las dretgiras regiunalas.
+
+<sup>2</sup> Ella tracta tut las fatschentas da la surveglianza giudiziala che pertutgan las autoritads menziunadas qua survart, ch'èn attribuidas tenor lescha u tenor ordinaziun a la Dretgira superiura e che n'èn betg resalvadas a la dretgira collectiva.
+
+<sup>3</sup> En spezial è ella cumpetenta per:
+
+- a) tractar recurs da surveglianza tenor l'artitgel 97 da la Lescha davart l'organisaziun giudiziala[^24] cunter autoritads u cunter lur commembras e commembers che stattan sut la surveglianza directa da la Dretgira superiura;
+- b) approvar ils urdens da gestiun da las dretgiras regiunalas;
+- c) realisar la procedura da qualificaziun per derschadras regiunalas e derschaders regiunals;
+- d) inoltrar propostas pertutgant la realisaziun da la procedura d'elecziun per derschadras regiunalas extraordinarias e derschaders regiunals extraordinaris;
+- e) designar ina substituziun extraordinaria, sch'ina dretgira regiunala u l'Autoritad da mediaziun per dumondas d'egualitad na po betg vegnir occupada confurm a l'urden pervia d'impediment u da recusaziun;
+- f) permetter dumondas pertutgant la creaziun da plazzas per collavuraturas e collavuraturs da las autoritads survegliadas sco er integrar talas dumondas en il preventiv (cun resalva che las dumondas vegnian approvadas da la dretgira collectiva e dal Cussegl grond);
+- g) approvar la conclusiun da contracts da lunga durada da las autoritads survegliadas (cun resalva ch'ils contracts vegnian approvads da la dretgira collectiva);
+- h) approvar las occupaziuns accessoricas da commembras e commembers da l'Autoritad da mediaziun per dumondas d'egualitad, da l'Autoritad da mediaziun per dumondas da l'assicuranza sociala e da la Cumissiun d'expropriaziun;
+- i) approvar il preventiv ed il quint annual da l'Autoritad da mediaziun per dumondas da l'assicuranza sociala.
+
+###### Art. 41 Sesidas
+
+<sup>1</sup> La cumissiun administrativa sa raduna per regla mintga duas emnas.
+
+<sup>2</sup> Mintga commembra e commember da la cumissiun administrativa po pretender ch'ina sesida vegnia convocada u ch'ina fatschenta vegnia tractandada.
+
+<sup>3</sup> Ils conclus vegnan prendids cun la maioritad absoluta da las vuschs da las derschadras e dals derschaders ch'èn preschents a la sesida u che participeschan a la procedura circulara. En cas da paritad da las vuschs decida la presidenta u il president.
+
+<sup>4</sup> Mintga commembra e commember ha ina vusch ed è obligà da vuschar, nun ch'i sa tractia d'elecziuns.
+
+<sup>5</sup> La convocaziun e la glista da tractandas, inclusiv las actas correspundentas, vegnan consegnadas a las commembras ed als commembers da la cumissiun administrativa e da la dretgira collectiva. Mintga commembra e commember da la dretgira collectiva po pretender cun ina dumonda motivada, ch'ina fatschenta vegnia tractandada per la consultaziun en la dretgira collectiva. Exceptadas da quai èn fatschentas da la surveglianza dals organs e da la surveglianza da servetsch.
+
+<sup>6</sup> Il protocols approvads da la cumissiun administrativa vegnan consegnads a tut las commembras ed a tut ils commembers da la dretgira collectiva. Exceptadas da quai èn fatschentas da la surveglianza dals organs e da la surveglianza da servetsch.
+
+## 3.4. DERSCHADRAS SUPERIURAS E DERSCHADERS SUPERIURS
+
+###### Art. 42 Regulaziun da conflicts
+
+<sup>1</sup> Conflicts tranter derschadras superiuras e derschaders superiurs vegnan, sche pussaivel, schliads entaifer la dretgira.
+
+<sup>2</sup> Las persunas pertutgadas èn obligadas da tschertgar l'emprim il discurs tranter ellas e lura eventualmain entaifer la partiziun pertutgada.
+
+<sup>3</sup> Sche quests discurs na portan nagina enclegientscha, vegn la chaussa suttamessa a la presidenta u al president da la Dretgira superiura. Ella u el consultescha en cas da basegn la cumissiun administrativa. Quella prenda mesiras adequatas.
+
+<sup>4</sup> Sche tut las emprovas internas da schliar il conflict fan naufragi e sch'i sa tracta d'ina chaussa essenziala, che po esser relevanta en il rom da la surveglianza suprema, infurmescha la cumissiun administrativa la Cumissiun per giustia e segirezza.
+
+## 3.5. SERVETSCHS CENTRALS
+
+###### Art. 43 Secretariat general
+
+<sup>1</sup> Il secretariat general è il post da stab da la Dretgira superiura.
+
+<sup>2</sup> La secretaria generala u il secretari general maina e surveglia ils servetschs centrals, en spezial la chanzlia da la dretgira, las finanzas e la contabilitad sco er l'informatica.
+
+<sup>3</sup> Ella u el ha en spezial las suandantas incumbensas:
+
+- a) preparar las fatschentas da la dretgira collectiva, da la cumissiun administrativa e da la cumissiun administrativa extendida sut la direcziun da la presidenta u dal president;
+- b) participar a las sesidas da la dretgira collectiva, da la cumissiun administrativa e da la cumissiun administrativa extendida cun vusch consultativa e sco protocollista u protocollist;
+- c) implementar ils conclus dals organs directivs en collavuraziun cun la presidenta u il president;
+- d) sustegnair la presidenta u il president en l'adempliment da sias incumbensas ed en la represchentanza vers anora;
+- e) garantir l'informatica per las dretgiras chantunalas;
+- f) coordinar e survegliar las finanzas e la contabilitad;
+- g) far expensas en il rom dal preventiv approvà e dal dretg chantunal da finanzas per obligaziuns fin 5000 francs en ses champ d'incumbensas;
+- h) procurar per l'infurmaziun interna;
+- i) manar ils secturs segirezza, logistica, immobiglia, archiv e biblioteca per la Dretgira superiura;
+- j) tgirar la correspundenza cun l'administraziun chantunala u cun terzas persunas;
+- k) surpigliar la responsabladad per ils fatgs da persunal da la Dretgira superiura, nun che tals sajan resalvads explicitamain ad auters organs;
+- l) organisar occurrenzas da furmaziun supplementara ed ulteriurs arranschaments per la Dretgira superiura;
+- m) cussegliar las dretgiras d'emprima instanza en l'adempliment da lur incumbensas administrativas;
+- n) manar il register davart las relaziuns d'interess.
+
+<sup>4</sup> A la secretaria generala u al secretari general pon vegnir surdadas ulteriuras incumbensas, en spezial en il sectur da l'assistenza giudiziala.
+
+<sup>5</sup> Sch'i vegn nominà ina substituta u in substitut, ha quella u quel l'incumbensa da represchentar il secretariat general en tut las funcziuns sco er da sustegnair il secretariat general en la liquidaziun da las incumbensas.
+
+###### Art. 44 Chanzlia da la dretgira
+
+<sup>1</sup> La chanzlia da la dretgira ha en spezial las suandantas incumbensas:
+
+- a) registrar tut ils cas che entran;
+- b) instruir las proceduras tenor las ordinaziuns da la direcziun da las proceduras;
+- c) communitgar decisiuns;
+- d) liquidar la contabilitad che pertutga ils cas;
+- e) garantir il servetsch da spurtegl;
+- f) liquidar la correspundenza ed il traffic da telefon;
+- g) archivar las actas processualas;
+- h) liquidar ulteriuras lavurs administrativas en connex cun il manaschi giudizial e cun ils fatgs da persunal tenor las instrucziuns da la secretaria generala u dal secretari general.
+
+<sup>2</sup> La chanzlia da la dretgira vegn presidiada da la manadra u dal manader da la chanzlia. Ella u el è responsabel per in'organisaziun effizienta da la chanzlia sco er per la direcziun da las collavuraturas e dals collavuraturs da la chanzlia e procura che las lavurs che resultan vegnian liquidadas en moda speditiva.
+
+<sup>3</sup> Sch'i vegn nominà ina substituta u in substitut, ha quella u quel l'incumbensa da represchentar la manadra u il manader en tut las funcziuns.
+
+<sup>4</sup> La chanzlia da la dretgira stat sut la direcziun e sut la surveglianza da la secretaria generala u dal secretari general.
+
+###### Art. 45 Informatica
+
+<sup>1</sup> En collavuraziun cun l'Uffizi chantunal d'informatica procura la partiziun Informatica, che l'informatica funcziunia tar tut las autoritads giudizialas.
+
+<sup>2</sup> La partiziun Informatica vegn manada da la persuna responsabla per la IT. Ella è responsabla per in'organisaziun effizienta da l'informatica sco er per la direcziun da las collavuraturas e dals collavuraturs da la partiziun Informatica e procura che las lavurs che resultan vegnian liquidadas en moda speditiva.
+
+<sup>3</sup> La partiziun Informatica è affiliada administrativamain a la Dretgira superiura e stat sut la direcziun e sut la surveglianza da la secretaria generala u dal secretari general.
+
+###### Art. 46 Post d'infurmaziun
+
+<sup>1</sup> Il post d'infurmaziun procura per l'infurmaziun da la Dretgira superiura, da las dretgiras regiunalas sco er da las autoritads da mediaziun vers anora.
+
+<sup>2</sup> Il post d'infurmaziun vegn manà da l'incumbensada u da l'incumbensà per l'infurmaziun. Ella u el ha en spezial las suandantas incumbensas:
+
+- a) sustegnair la Dretgira superiura, las dretgiras regiunalas e las autoritads da mediaziun en tut las dumondas d'infurmaziun e da medias;
+- b) infurmar las medias davart proceduras currentas en enclegientscha cun la direcziun da las proceduras;
+- c) procurar per la preschientscha en l'internet;
+- d) publitgar las sentenzias da la Dretgira superiura e tschertas sentenzias da las dretgiras regiunalas;
+- e) sustegnair la secretaria generala u il secretari general en la communicaziun interna da la Dretgira superiura;
+- f) organisar ils fatgs d'accreditaziun.
+
+<sup>3</sup> Al post d'infurmaziun pon vegnir delegadas ulteriuras incumbensas.
+
+<sup>4</sup> Il post d'infurmaziun suttastat a la presidenta u al president da la Dretgira superiura.
+
+###### Art. 47 Contabilitad
+
+<sup>1</sup> La secretaria generala u il secretari general prepara il preventiv ed il quint annual da la Dretgira superiura en cooperaziun cun la persuna spezialisada per la contabilitad e cun l'Administraziun da finanzas per mauns da la dretgira collectiva e dal Cussegl grond.
+
+<sup>2</sup> La secretaria generala u il secretari general surveglia ils credits budgetads en cooperaziun cun la persuna spezialisada per la contabilitad e prepara a temp las dumondas necessarias per ils credits posteriurs.
+
+<sup>3</sup> Plinavant ha la persuna spezialisada per la contabilitad en spezial las suandantas incumbensas:
+
+- a) tgirar la contabilitad da la Dretgira superiura e controllar la contabilitad che pertutga ils cas;
+- b) preparar il preventiv ed il quint annual da la Dretgira superiura en cooperaziun cun la secretaria generala u il secretari general per mauns da la dretgira collectiva;
+- c) survegliar ils credits budgetads da la Dretgira superiura;
+- d) tgirar il sistem da controlla intern da la Dretgira superiura;
+- e) elavurar las directivas pertutgant il preventiv ed il quint annual per las dretgiras regiunalas;
+- f) controllar e rectifitgar il preventiv da las dretgiras regiunalas;
+- g) controllar il quint annual da las dretgiras regiunalas;
+- h) cussegliar las dretgiras regiunalas en dumondas da finanzas e da contabilitad.
+
+<sup>4</sup> La persuna spezialisada per la contabilitad stat sut la direcziun e sut la surveglianza da la secretaria generala u dal secretari general.
+
+<sup>5</sup> L'Administraziun da finanzas è cumpetenta per amortisaziuns administrativas da pretensiuns da la Dretgira superiura che n'èn betg incassablas. En cas d'imports da passa 10 000 francs pro cas dovra quai il consentiment da la presidenta u dal president.
+
+###### Art. 48 Excorporaziun d'activitads spezialas
+
+<sup>1</sup> En enclegientscha cun la scheffa u il schef dal departament cumpetent po la Dretgira superiura confidar a tscherts posts da servetsch da l'administraziun chantunala activitads che n'appartegnan betg a ses sectur central, sco:
+
+- a) incumbensas pertutgant las finanzas e la contabilitad;
+- b) incumbensas dal dretg da persunal ed ils fatgs da salari;
+- c) la gestiun da l'infrastructura d'informatica sco er da las applicaziuns specificas;
+- d) la tgira da las localitads da dretgira (mantegniment, nettegiament).
+
+<sup>2</sup> En cooperaziun cun ils posts da servetsch regla la Dretgira superiura l'indemnisaziun da lur custs.
 
 Tabella da las modificaziuns - tenor conclus
-Conclus
-13-02-2024
-21-05-2024
-21-05-2024
-21-05-2024
-21-05-2024
-21-05-2024
-21-05-2024
-21-05-2024
-30-05-2024
-30-05-2024
 
-Entrada en vigur
-15-02-2024
-01-06-2024
-01-06-2024
-01-06-2024
-01-06-2024
-01-06-2024
-01-06-2024
-01-06-2024
-15-07-2024
-15-07-2024
-
-Element
-relasch
-Titel 3.7.
-Art. 19
-Art. 20
-Art. 21
-Titel 3.8.
-Art. 22
-Art. 23
-Agiunta 1
-Agiunta 2
-
-Modificaziun
-emprima versiun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-
-Publicaziun en la CUL
-2024-004
-2024-010
-2024-010
-2024-010
-2024-010
-2024-010
-2024-010
-2024-010
-2024-022
-2024-022
-
-13
-
-173.010
+| Conclus | Entrada en vigur | Element | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| 31-10-2024 | 01-01-2025 | relasch | emprima versiun | 2024-031 |
 
 Tabella da las modificaziuns - tenor element
-Element
-relasch
-Titel 3.7.
-Art. 19
-Art. 20
-Art. 21
-Titel 3.8.
-Art. 22
-Art. 23
-Agiunta 1
-Agiunta 2
 
-14
+| Element | Conclus | Entrada en vigur | Modificaziun | Publicaziun en la CUL |
+|---|---|---|---|---|
+| relasch | 31-10-2024 | 01-01-2025 | emprima versiun | 2024-031 |
 
-Conclus
-13-02-2024
-21-05-2024
-21-05-2024
-21-05-2024
-21-05-2024
-21-05-2024
-21-05-2024
-21-05-2024
-30-05-2024
-30-05-2024
-
-Entrada en vigur
-15-02-2024
-01-06-2024
-01-06-2024
-01-06-2024
-01-06-2024
-01-06-2024
-01-06-2024
-01-06-2024
-15-07-2024
-15-07-2024
-
-Modificaziun
-emprima versiun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-integraziun
-
-Publicaziun en la CUL
-2024-004
-2024-010
-2024-010
-2024-010
-2024-010
-2024-010
-2024-010
-2024-010
-2024-022
-2024-022
-
-173.010-A1
-
-Agiunta 1: Classificaziun da las mediaturas e dals
-mediaturs
-(Versiun dals 15 da fanadur 2024)
-
-La Dretgira superiura
-ha, ils 30 da matg 2024, sa basond sin l’art. 22 al. 1 da la Lescha davart l'organisaziun
-giudiziala1 e l'art. 7 al. 2 lit. e da l'Ordinaziun transitorica da la Dretgira superiura,
-concludì:
-Las mediaturas ed ils mediaturs vegnan classifitgads en la classa da funcziun 22 cun
-vigur a partir dal 1. da schaner 2025.
-
-1
-
-Cun la decisiun dals 30 da schaner 2024 ha la Regenza decidì da metter en vigur anticipadamain
-l'art. 22 al. 1 da la Lescha davart l'organisaziun giudiziala dals 14 da zercladur 2022 per il 1. da
-favrer 2024 (cf. CUL 2024-003).
-
-1
-
-173.010-A2
-
-Agiunta 2: Fixaziun dal grad d'occupaziun da las
-mediaturas e dals mediaturs
-(Versiun dals 15 da fanadur 2024)
-
-La Dretgira superiura
-ha, ils 30 da matg 2024, sa basond sin l’art. 7 al. 2 lit. j da l'Ordinaziun transitorica da
-la Dretgira superiura,
-concludì:
-Il grad d'occupaziun da las mediaturas e dals mediaturs, inclusiv lur expensas per
-l'activitad sco parsura da l'autoritad da mediaziun per dumondas da locaziun, importa
-per la perioda d'uffizi 2025–2028:
-Regiun Alvra
-
-12 %
-
-Regiun Bernina
-
-7%
-
-Regiun Engiadina Bassa/Val Müstair
-
-12 %
-
-Regiun Plaun
-
-20 %
-
-Regiun Landquart
-
-25 %
-
-Regiun Malögia
-
-35 %
-
-Regiun Moesa
-
-20 %
-
-Regiun Plessur
-
-40 %
-
-Regiun Partenz/Tavau
-
-30 %
-
-Regiun Surselva
-
-20 %
-
-Regiun Viamala
-
-15 %
-
-1
+[^1]: DG 110.100
+[^2]: DG 173.000
+[^3]: DG 173.200
+[^4]: CS 832.10
+[^5]: DG 370.300
+[^6]: CS 810.11
+[^7]: CS 235.1
+[^8]: CS 211.412.11
+[^9]: CS 211.412.41
+[^10]: CS 221.301
+[^11]: CS 272
+[^12]: CS 312.0
+[^13]: CS 312.1
+[^14]: CS 312.0
+[^15]: CS 312.1
+[^16]: DG 173.000
+[^17]: CS 272
+[^18]: CS 272.2
+[^19]: DG 173.520
+[^20]: DG 173.000
+[^21]: DG 150.100
+[^22]: DG 173.000
+[^23]: DG 173.000
+[^24]: DG 173.000
