@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/248754/de"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/255093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. Januar 2024)
+Vom 8. Juni 2000 (Stand 1. Januar 2025)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft
 vom
@@ -544,9 +544,9 @@ c.
 
 Bahnreisen im Inland (ausserhalb des Tarifverbunds Nordwestschweiz):
 effektive Kosten für Fahrten der 1. Klasse, solange die Auslagen für
-Bahnreisen den doppelten Preis für ein 1-jähriges ½-Tax-Abonnement
+Bahnreisen den doppelten Preis für ein 1-jähriges Halbtax-Abonnement
 (Preis am 1. Januar des jeweiligen Jahres) nicht übersteigen; danach
-werden für den darüber liegenden Betrag nur noch die ½-Tax-Preise erstattet;
+werden für den darüber liegenden Betrag nur noch die Halbtax-Preise erstattet;
 auswärtige Übernachtungen: effektive Kosten.
 
 d.
@@ -567,9 +567,9 @@ Bahnreisen ins Ausland: effektive Kosten für Fahrten der 1. Klasse;
 c.
 Bahnreisen im Inland (ausserhalb des Tarifverbunds Nordwestschweiz):
 effektive Kosten für Fahrten der 1. Klasse, solange die Auslagen für
-Bahnreisen den doppelten Preis für ein 1-jähriges ½-Tax-Abonnement
+Bahnreisen den doppelten Preis für ein 1-jähriges Halbtax-Abonnement
 (Preis am 1. Januar des jeweiligen Jahres) nicht übersteigen; danach
-werden für den darüber liegenden Betrag nur noch die ½-Tax-Preise erstattet;
+werden für den darüber liegenden Betrag nur noch die Halbtax-Preise erstattet;
 d.
 auswärtige Übernachtungen: effektive Kosten.
 1 bis
@@ -588,18 +588,13 @@ a.
 operierende Chefärztinnen/Chefärzte
 Ansätze B 1,
 b.
-nichtoperierende Chefärztinnen/Chefärzte
+nicht operierende Chefärztinnen/Chefärzte
 Ansätze B 2,
 c.
 Institutsleiterinnen/Institutsleiter
 Ansätze B 3.
-Der Maximallohn wird in 5 1-jährigen Stufen und 1 4-jährigen Stufe erreicht.
-2bis
-Den Leitenden Ärztinnen und Leitenden Ärzten der Kantonsspitäler und
-Kantonalen Psychiatrischen Dienste werden 13 Monatslöhne gemäss Anhang 2 Ziff. 2 ausgerichtet: *
-a.
-operierende Leitende Ärztinnen/Leitende Ärzte
-80% der Ansätze B 1,
+Der Maximallohn wird in 5 einjährigen Stufen und einer 4-jährigen Stufe erreicht.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -608,16 +603,21 @@ GS 33.1248
 
 150.1
 
+Den Leitenden Ärztinnen und Leitenden Ärzten der Kantonsspitäler und
+Kantonalen Psychiatrischen Dienste werden 13 Monatslöhne gemäss Anhang 2 Ziff. 2 ausgerichtet: *
+a.
+operierende Leitende Ärztinnen/Leitende Ärzte
+80 % der Ansätze B 1,
 b.
+nicht operierende Leitende Ärztinnen/Leitende Ärzte 80 % der Ansätze B
+2,
 c.
-d.
-
-nichtoperierende Leitende Ärztinnen/Leitende Ärzte 80% der Ansätze B 2,
 Institutsleiterinnen/Institutsleiter
-80% der Ansätze B 3,
+80 % der Ansätze B 3,
+d.
 Leitende Ärztinnen/Leitende Ärzte ohne vergütungsberechtigte Nebentätigkeit
-80% der Ansätze B 2.
-Der Maximallohn wird in 5 1-jährigen Stufen und 1 4-jährigen Stufe erreicht.
+80 % der Ansätze B 2.
+Der Maximallohn wird in 5 einjährigen Stufen und einer 4-jährigen Stufe erreicht.
 2ter
 Den Chefärztinnen und Chefärzten sowie den Leitenden Ärztinnen und
 Leitenden Ärzten der Kantonsspitäler und Kantonalen Psychiatrischen Dienste
@@ -629,6 +629,8 @@ Der Regierungsrat kann die Ansätze gemäss Anhang 2 Ziff. 2 um bis zu 20 %
 reduzieren.
 4
 ... *
+2bis
+
 § 32a *
 
 Weitere vom Landrat gewählte Funktionsträgerinnen und -träger
@@ -662,10 +664,6 @@ Ziff. 2
 Ansatz D 6.
 1bis
 Den in Abs. 1 genannten Funktionsträgerinnen und -trägern werden 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt ausgerichtet. *
-2
-Die erstmalige Lohnfestsetzung erfolgt jeweils nach Konsultation des Personalamts durch die Behörde, welche den Wahlantrag stellt.
-3
-In der 1. Amtsperiode wird der Lohn mindestens gemäss dem Minimum festgelegt. Zusätzlich können Erfahrungsjahre angerechnet werden, die in gleichwertigen Funktionen geleistet wurden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -674,13 +672,17 @@ GS 33.1248
 
 150.1
 
+Die erstmalige Lohnfestsetzung erfolgt jeweils nach Konsultation des Personalamts durch die Behörde, welche den Wahlantrag stellt.
+3
+In der 1. Amtsperiode wird der Lohn mindestens gemäss dem Minimum festgelegt. Zusätzlich können Erfahrungsjahre angerechnet werden, die in gleichwertigen Funktionen geleistet wurden.
+4
 Der Maximallohn wird in 3 degressiven Stufen von 50, 30 und 20 % der Differenz zwischen Minimal- und Maximallohn erreicht.
 5
 Der Stufenanstieg wird ausschliesslich auf Beginn einer weiteren Amtsperiode gewährt.
 6
 Der Regierungsrat kann die Umwandlung des 13. Teils des Jahresgehalts in
 Urlaub entsprechend § 22 bewilligen. *
-4
+2
 
 2.6 Inhaberinnen und Inhaber kantonaler Nebenämter
 2.6.1 Richterinnen und Richter
@@ -712,13 +714,7 @@ Entschädigungen für aussergewöhnliche Inanspruchnahme nach § 38 Abs. 4
 dieses Dekrets werden bei der Ermittlung der massgebenden jährlichen Aufwandentschädigung nicht angerechnet.
 3
 Die zusätzliche Pauschalentschädigung wird jeweils im Januar für das Vorjahr ausgerichtet.
-§ 34 *
-Sitzungsgelder
-1
-Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme
-der Präsidentinnen und Präsidenten, erhalten für Sitzungen, Augenscheine
-und amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang 2 Ziff. 2 Ansatz C 6 pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 3 für
-jede weitere Stunde.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -727,14 +723,20 @@ GS 33.1248
 
 150.1
 
+§ 34 *
+Sitzungsgelder
+1
+Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme
+der Präsidentinnen und Präsidenten, erhalten für Sitzungen, Augenscheine
+und amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang 2 Ziff. 2 Ansatz C 6 pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 3 für
+jede weitere Stunde.
+1bis
 Die Einzelrichterinnen und Einzelrichter gemäss § 3 Abs. 2 des kantonalen
 Gesetzes über die Zwangsmassnahmen im Ausländerrecht vom 20. Mai 19963)
 erhalten pro Fall eine pauschale Vergütung gemäss Anhang 2 Ziff. 2 Ansatz C 3. *
 2
 Die Mitglieder und die Ersatzmitglieder der Zivilkreisgerichte, des Strafgerichts, des Jugendgerichts und des Steuer- und Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten, erhalten für Sitzungen, Augenscheine und amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang 2 Ziff. 2
 Ansatz C 5.1 pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 2 für jede weitere Stunde. *
-1bis
-
 § 35 *
 Aktenstudium
 1
@@ -756,6 +758,17 @@ Sitzung, besteht ein Anspruch auf einen Zuschlag von 200 % des Sitzungsgeldes. *
 2
 Teilen sich mehrere Mitglieder in den Vorsitz einer Sitzung, ist der Zuschlag
 durch die Präsidentin bzw. den Präsidenten entsprechend der Inanspruchnahme aufzuteilen.
+
+3) SGS 112
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+15
+
+150.1
+
 § 37 *
 Zuschlag für Referat
 1
@@ -766,20 +779,9 @@ Zuschlag gemäss Ansatz C 9. *
 Die Mitglieder und die Ersatzmitglieder der Zivilkreisgerichte, des Strafgerichts, des Jugendgerichts sowie des Steuer- und Enteignungsgerichts, mit
 Ausnahme der Präsidentinnen und Präsidenten, haben pro Referat Anspruch
 auf einen Zuschlag von CHF 50–200.–. *
-3) SGS 112
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-15
-
+3
 Die Geschäftsleitung des Kantonsgerichts erlässt die Kriterien, nach denen
 die Präsidentin oder der Präsident des betreffenden Gerichts die Höhe des einzelnen Referatszuschlags festzulegen hat.
-3
-
 § 38
 Sonderansätze, Zuständigkeit
 1
@@ -808,7 +810,16 @@ Vergütungen, Zuständigkeit
 Die Vergütungen für die Mitglieder und die Aktuarinnen oder Aktuare der von
 der Gesetzgebung vorgesehenen oder vom Regierungsrat eingesetzten Kommissionen, einschliesslich derjenigen mit richterlichen Funktionen, werden vom
 Regierungsrat festgesetzt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+16
 2.6.3 Übrige Inhaberinnen und Inhaber kantonaler Nebenämter
+
 § 41
 Vergütungen, Zuständigkeit
 1
@@ -816,15 +827,6 @@ Die Vergütungen für die Inhaberinnen bzw. Inhaber kantonaler Nebenämter
 werden vom Regierungsrat festgesetzt, soweit sie in diesem Dekret nicht geregelt sind.
 2
 Grundlage bildet das in § 9ff. festgelegte Lohnsystem.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-16
-
-150.1
-
 2.7 Verbindung mehrerer Ämter
 § 42
 Nebenfunktionen
@@ -856,13 +858,6 @@ Der Regierungsrat regelt die Gewährung und Anrechnung von Naturalleistungen in 
 Der Regierungsrat regelt die Anrechnung der Arbeitszeit der Lehrpersonen
 für die Ausübung einer Spezialfunktion oder einer speziellen Aufgabe innerhalb
 des Schulbetriebs. *
-2
-Die Anrechnung erfolgt in der Regel als ausgewiesener Teil der Unterrichtsverpflichtung. *
-2.9 Treueprämie
-§ 46
-Grundsatz
-1
-Den Mitarbeiterinnen und Mitarbeitern wird erstmals nach 10 Jahren und jeweils nach 5 weiteren Dienstjahren eine Treueprämie ausgerichtet. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -871,6 +866,15 @@ GS 33.1248
 
 150.1
 
+Die Anrechnung erfolgt in der Regel als ausgewiesener Teil der Unterrichtsverpflichtung. *
+2
+
+2.9 Treueprämie
+§ 46
+Grundsatz
+1
+Den Mitarbeiterinnen und Mitarbeitern wird erstmals nach 10 Jahren und jeweils nach 5 weiteren Dienstjahren eine Treueprämie ausgerichtet. *
+2
 Lehrjahre, Vorpraktika der Medizinstudentinnen und Medizinstudenten, Volontariate und dergleichen sowie Urlaube von mehr als 12 aufeinanderfolgenden Monaten werden bei der Ermittlung der anrechenbaren Jahre nicht mitgezählt.
 2bis
 Bei der Ermittlung der anrechenbaren Jahre werden alle im Geltungsbereich
@@ -879,8 +883,6 @@ des Personalgesetzes stehenden Arbeitsverhältnisse berücksichtigt. Ein früher
 Der Regierungsrat regelt die Abgabe von Treueprämien an Inhaberinnen und
 Inhaber eines Nebenamts sowie die Ausrichtung eines Geschenks an Mitarbeiterinnen und Mitarbeiter und Inhaberinnen und Inhaber eines Nebenamts bei
 Beendigung einer langjährigen Amtstätigkeit bzw. eines langjährigen Arbeitsverhältnisses.
-2
-
 § 47 *
 Umfang
 1
@@ -907,13 +909,6 @@ Für die Berechnung der Treueprämie ist der durchschnittliche Beschäftigungsgr
 Anspruch auf Treueprämie bei Beendigung des Arbeitsverhältnisses
 1
 Im Grundsatz besteht nach Beendigung des Arbeitsverhältnisses kein Anspruch auf eine Treueprämie.
-2
-Mitarbeitende erhalten in folgenden Fällen bei Ausscheiden einen pro-ratatemporis-Anteil der Treueprämie:
-a.
-Mitarbeitende, denen aufgrund von § 19 Abs. 3 Bst. b Personalgesetz gekündigt wird;
-b.
-Mitarbeitende, deren Arbeitsverhältnis in Folge einer Invalidität aufgelöst
-wird.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -922,8 +917,16 @@ GS 33.1248
 150.1
 
 18
-2.10 Teuerungsausgleich
 
+Mitarbeitende erhalten in folgenden Fällen bei Ausscheiden einen pro-ratatemporis-Anteil der Treueprämie:
+a.
+Mitarbeitende, denen aufgrund von § 19 Abs. 3 Bst. b Personalgesetz gekündigt wird;
+b.
+Mitarbeitende, deren Arbeitsverhältnis in Folge einer Invalidität aufgelöst
+wird.
+2
+
+2.10 Teuerungsausgleich
 § 49
 Zuständigkeit und Verfahrensregeln
 1
@@ -951,15 +954,9 @@ Folgen von Alter, Invalidität und Tod wird im Dekret über die berufliche Vorso
 Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
 
 …*
-…*
-3
-…*
-4
-Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Abs. 3 Bst. b Personalgesetz gegenüber Mitarbeitenden,
-die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben, können auf
-dem Verordnungsweg weitere Kapitalabfindungen festgelegt werden. *
-1
 2
+…*
+1
 
 4) SGS 834.1
 
@@ -970,6 +967,13 @@ GS 33.1248
 19
 
 150.1
+
+…*
+Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Abs. 3 Bst. b Personalgesetz gegenüber Mitarbeitenden,
+die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben, können auf
+dem Verordnungsweg weitere Kapitalabfindungen festgelegt werden. *
+3
+4
 
 § 51
 Berufliche Vorsorge für die Mitglieder des Regierungsrats
@@ -1005,25 +1009,27 @@ einer Abtretungsurkunde verlangen kann, wenn die Durchsetzung seiner
 Rechte dadurch erleichtert wird;
 b.
 Ansprüche der Mitarbeiterin oder des Mitarbeiters auf Taggelder der Unfall- oder Invalidenversicherung oder einer kollektiven Krankentaggeldversicherung des Kantons, solange der vertraglich vereinbarte Lohn weiterbezahlt wird;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+20
+
+150.1
+
 c.
+
 Ansprüche aus der Militärversicherung, soweit es sich dabei um solche
 auf Erwerbsersatz handelt, und aus der eidgenössischen Erwerbsersatzordnung.
+
 § 55
 Rückerstattung zu Unrecht bezogener Leistungen
 1
 Zu Unrecht erhaltene Leistungen sind dem Arbeitgeber innert angemessener
 Frist zurückzuerstatten.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-20
-
-In Härtefällen kann der Regierungsrat die Rückerstattung reduzieren oder erlassen.
 2
-
+In Härtefällen kann der Regierungsrat die Rückerstattung reduzieren oder erlassen.
 2.12 Geltendmachung vermögensrechtlicher Ansprüche aus dem
 Arbeitsverhältnis
 § 56
@@ -1049,6 +1055,15 @@ Die Disziplinarbehörden können spezielle Beauftragte oder spezielle Untersuchu
 2
 Das Untersuchungsorgan ermittelt den Sachverhalt und stellt der Disziplinarbehörde Antrag. Auf seinen Beizug kann in einfachen Fällen mit Zustimmung
 der bzw. des Betroffenen verzichtet werden.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+21
+
 § 58
 Untersuchung
 1
@@ -1063,18 +1078,10 @@ Die Behörden und Amtsstellen leisten dem Untersuchungsorgan Rechtshilfe.
 4
 Die Untersuchung hat sich auch auf unverjährte Verstösse zu erstrecken, die
 nicht Gegenstand des Einleitungsbeschlusses waren.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-21
 § 59
 Verteidigung und Verfahren
 1
 Die bzw. der Beschuldigte hat Anrecht auf Anhörung und Verteidigung.
-
 § 60
 Rechtliches Gehör
 1
@@ -1098,15 +1105,6 @@ das Verfahren ein.
 Mehrere Disziplinarvergehen sind gesamthaft mit einer einzigen Disziplinarmassnahme zu ahnden.
 3
 Der Entscheid ist der Mitarbeiterin bzw. dem Mitarbeiter schriftlich zu eröffnen. Er hat eine Begründung und eine Rechtsmittelbelehrung zu enthalten.
-§ 63
-Protokollführung und Akteneinsicht
-1
-Die Aussagen der bzw. des Beschuldigten, der Zeuginnen bzw. Zeugen, Auskunftspersonen und Sachverständigen sind zu protokollieren und von den Einvernommenen wie von der oder vom Einvernehmenden zu unterzeichnen.
-2
-Die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter und ihre Vertreterin bzw. sein Vertreter haben jederzeit das Recht, in die Untersuchungsakten
-Einsicht zu nehmen. Soweit sie nicht ohnehin dem Amtsgeheimnis unterstehen, kann ihnen verboten werden, bestimmte Aktenstellen Drittpersonen bekanntzugeben.
-3
-Vor dem Abschluss der Untersuchung ist der Mitarbeiterin bzw. dem Mitarbeiter und ihrer Vertreterin bzw. ihrem Vertreter Gelegenheit zu ergänzender Antragsstellung einzuräumen.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1116,6 +1114,15 @@ GS 33.1248
 
 22
 
+§ 63
+Protokollführung und Akteneinsicht
+1
+Die Aussagen der bzw. des Beschuldigten, der Zeuginnen bzw. Zeugen, Auskunftspersonen und Sachverständigen sind zu protokollieren und von den Einvernommenen wie von der oder vom Einvernehmenden zu unterzeichnen.
+2
+Die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter und ihre Vertreterin bzw. sein Vertreter haben jederzeit das Recht, in die Untersuchungsakten
+Einsicht zu nehmen. Soweit sie nicht ohnehin dem Amtsgeheimnis unterstehen, kann ihnen verboten werden, bestimmte Aktenstellen Drittpersonen bekanntzugeben.
+3
+Vor dem Abschluss der Untersuchung ist der Mitarbeiterin bzw. dem Mitarbeiter und ihrer Vertreterin bzw. ihrem Vertreter Gelegenheit zu ergänzender Antragsstellung einzuräumen.
 § 64
 Verhältnis der Verantwortlichkeiten zueinander
 1
@@ -1144,6 +1151,14 @@ mehr verhängt werden. Für die Kostentragung gilt die Regel von § 61 Abs. 2.
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+23
+
+150.1
+
 § 66a *
 
 Beratungsleistungen für die Kinder- und Angehörigenbetreuung
@@ -1156,15 +1171,6 @@ Betriebskommissionen
 Die Mitglieder der Betriebskommissionen werden in geheimer Wahl für 4 Jahre bestimmt. Wählbar sind alle Mitarbeiterinnen und Mitarbeiter eines Organisationsbereiches.
 2
 Der Regierungsrat regelt das Verfahren.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-23
-
-150.1
-
 § 68
 Personalverbände
 1
@@ -1193,9 +1199,21 @@ Regelung einen tieferen Lohn erhalten, gewahrt.
 2
 Vorbehalten bleibt die richtige Einreihung gemäss den Bestimmungen des
 Dekrets zum Personalgesetz vom 5. Februar 19985) .
-3
+
+5) GS 33.17
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+24
+
+150.1
+
 Diese Regelung gilt für alle Folgejahre ab Inkraftsetzung, bis der Jahreslohn
 nach der neuen Regelung mindestens dem Besitzstand entspricht.
+3
+
 § 72
 Aufholerinnen und Aufholer
 1
@@ -1208,22 +1226,11 @@ der Besitzstandsgarantie
 1
 Eine Erhöhung des Beschäftigungsgrades bei einer Besitzstandsgarantie des
 Lohnes führt zu keiner entsprechenden Erhöhung des Besitzstandsbetrags.
-5) GS 33.17
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-24
-
+2
 Eine Herabsetzung des Beschäftigungsgrades bei einer Besitzstandsgarantie
 führt zu einer anteilmässigen Reduzierung des Besitzstandsbetrages. Eine
 Wiedererhöhung des Beschäftigungsgrades führt zu einer entsprechenden Erhöhung des Besitzstandsbetrages, jedoch höchstens bis zum Betrag, der zum
 Zeitpunkt der Inkraftsetzung des Dekrets massgebend war.
-2
-
 § 74
 Mitteilung an die Mitarbeiterinnen und Mitarbeiter
 1
@@ -1242,6 +1249,15 @@ Lohnbandsystematik überführt.
 2
 Für den Stufenanstieg per 1. Januar 2021 gilt das Dekret in der Fassung vom
 12. Dezember 2018.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+25
+
 § 75b * Verweisende Gemeinden
 1
 Für die Einwohner-, Bürger- und Burgergemeinden, die für ihr Lohnsystem
@@ -1256,14 +1272,6 @@ das bisherige Lohnsystem. Für ihren Verweis auf das am 14. Februar 2019 geände
 § 77 *
 
 …
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-25
-
-150.1
 
 5.4 Schlussbestimmungen
 § 78
@@ -1294,11 +1302,6 @@ Regelung der Erbringung der Jahresarbeitszeit durch die Lehrpersonen ersetzt. *
 5
 Erfolgt keine Neuregelung der in § 5 verankerten Bestimmungen, treten die in
 § 78 Abs. 3 angeführten Bestimmungen wieder in Kraft.
-6
-Die Bestimmung von § 54 Bst. b tritt am 1. Juli 2000 in Kraft.
-7
-... *
-
 6) GS 33.17
 7) GS 27.245
 
@@ -1306,12 +1309,25 @@ Die Bestimmung von § 54 Bst. b tritt am 1. Juli 2000 in Kraft.
 
 GS 33.1248
 
+26
+6
+7
+
 150.1
 
-26
+Die Bestimmung von § 54 Bst. b tritt am 1. Juli 2000 in Kraft.
+... *
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+27
+
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1707,8 +1723,8 @@ GS 33.1248
 
 150.1
 
-27
-Beschluss
+28
+Beschlussdatum
 
 Inkraft seit
 
@@ -2134,8 +2150,8 @@ GS 33.1248
 
 150.1
 
-28
-Beschluss
+29
+Beschlussdatum
 
 Inkraft seit
 
@@ -2561,8 +2577,8 @@ GS 33.1248
 
 150.1
 
-29
-Beschluss
+30
+Beschlussdatum
 
 Inkraft seit
 
@@ -2988,8 +3004,8 @@ GS 33.1248
 
 150.1
 
-30
-Beschluss
+31
+Beschlussdatum
 
 Inkraft seit
 
@@ -3369,18 +3385,38 @@ Inhalt geändert
 
 GS 2023.102
 
+28.11.2024
+
+01.01.2025
+
+Anhang 2
+
+Name und Inhalt geändert
+
+GS 2024.065
+
+28.11.2024
+
+01.01.2025
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2024.065
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
 150.1
 
-31
+32
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -3767,433 +3803,6 @@ GS 38.315
 geändert
 
 GS 38.315
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-32
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 5 Abs. 1ter
-
-02.06.2016
-
-01.08.2016
-
-eingefügt
-
-GS 2016.017
-
-§ 5 Abs. 1ter
-
-01.12.2022
-
-01.08.2023
-
-aufgehoben
-
-GS 2023.005
-
-§ 5 Abs. 2
-
-02.06.2016
-
-01.08.2016
-
-geändert
-
-GS 2016.017
-
-§ 5 Abs. 2
-
-01.12.2022
-
-01.08.2023
-
-geändert
-
-GS 2023.005
-
-§ 5 Abs. 3
-
-17.06.2010
-
-01.08.2015
-
-aufgehoben
-
-GS 2015.035
-
-§ 5 Abs. 4
-
-01.12.2022
-
-01.08.2023
-
-geändert
-
-GS 2023.005
-
-§ 5a
-
-28.11.2013
-
-01.01.2014
-
-totalrevidiert
-
-GS 38.315
-
-§ 5a
-
-08.09.2016
-
-01.08.2017
-
-aufgehoben
-
-GS 2016.042
-
-§ 5b
-
-17.11.2011
-
-01.01.2012
-
-eingefügt
-
-GS 37.710
-
-§ 6 Abs. 2
-
-09.12.2010
-
-01.01.2012
-
-geändert
-
-GS 37.299
-
-§ 6 Abs. 3
-
-11.11.2004
-
-01.08.2005
-
-geändert
-
-GS 35.310
-
-§ 7 Abs. 1, Bst. a.
-
-09.12.2010
-
-01.01.2012
-
-aufgehoben
-
-GS 37.299
-
-§ 7 Abs. 1, Bst. b., 2.
-
-20.02.2003
-
-01.04.2002
-
-geändert
-
-GS 34.871
-
-§ 7 Abs. 3
-
-11.11.2004
-
-01.08.2005
-
-geändert
-
-GS 35.310
-
-§ 8 Abs. 5
-
-28.11.2013
-
-01.01.2014
-
-geändert
-
-GS 38.315
-
-§ 9 Abs. 2
-
-17.11.2011
-
-01.01.2012
-
-geändert
-
-GS 37.710
-
-§ 9 Abs. 2
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 10 Abs. 3
-
-17.11.2011
-
-01.01.2012
-
-eingefügt
-
-GS 37.710
-
-§ 10 Abs. 3
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 10 Abs. 4
-
-17.11.2011
-
-01.01.2012
-
-eingefügt
-
-GS 37.710
-
-§ 11
-
-14.02.2019
-
-01.01.2021
-
-Titel geändert
-
-GS 2019.008
-
-§ 11 Abs. 1
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 11 Abs. 1bis
-
-14.02.2019
-
-01.01.2021
-
-eingefügt
-
-GS 2019.008
-
-§ 11 Abs. 2
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 11 Abs. 3
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 12 Abs. 1
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 12 Abs. 2
-
-11.11.2004
-
-01.08.2005
-
-geändert
-
-GS 35.310
-
-§ 12 Abs. 3
-
-16.05.2013
-
-01.07.2013
-
-eingefügt
-
-GS 38.227
-
-§ 13
-
-17.11.2011
-
-01.01.2012
-
-totalrevidiert
-
-GS 37.710
-
-§ 13
-
-14.02.2019
-
-01.01.2021
-
-Titel geändert
-
-GS 2019.008
-
-§ 13 Abs. 1
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 13 Abs. 4
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 13 Abs. 5
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 14
-
-17.11.2011
-
-01.01.2012
-
-totalrevidiert
-
-GS 37.710
-
-§ 14
-
-14.02.2019
-
-01.01.2021
-
-Titel geändert
-
-GS 2019.008
-
-§ 14 Abs. 1
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 14 Abs. 3
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 15
-
-17.11.2011
-
-01.01.2012
-
-totalrevidiert
-
-GS 37.710
-
-§ 15
-
-14.02.2019
-
-01.01.2021
-
-Titel geändert
-
-GS 2019.008
-
-§ 15 Abs. 1
-
-14.02.2019
-
-01.01.2021
-
-geändert
-
-GS 2019.008
-
-§ 15 Abs. 1bis
-
-14.02.2019
-
-01.01.2021
-
-eingefügt
-
-GS 2019.008
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -4204,7 +3813,434 @@ GS 33.1248
 33
 Element
 
-Beschluss
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 5 Abs. 1ter
+
+02.06.2016
+
+01.08.2016
+
+eingefügt
+
+GS 2016.017
+
+§ 5 Abs. 1ter
+
+01.12.2022
+
+01.08.2023
+
+aufgehoben
+
+GS 2023.005
+
+§ 5 Abs. 2
+
+02.06.2016
+
+01.08.2016
+
+geändert
+
+GS 2016.017
+
+§ 5 Abs. 2
+
+01.12.2022
+
+01.08.2023
+
+geändert
+
+GS 2023.005
+
+§ 5 Abs. 3
+
+17.06.2010
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.035
+
+§ 5 Abs. 4
+
+01.12.2022
+
+01.08.2023
+
+geändert
+
+GS 2023.005
+
+§ 5a
+
+28.11.2013
+
+01.01.2014
+
+totalrevidiert
+
+GS 38.315
+
+§ 5a
+
+08.09.2016
+
+01.08.2017
+
+aufgehoben
+
+GS 2016.042
+
+§ 5b
+
+17.11.2011
+
+01.01.2012
+
+eingefügt
+
+GS 37.710
+
+§ 6 Abs. 2
+
+09.12.2010
+
+01.01.2012
+
+geändert
+
+GS 37.299
+
+§ 6 Abs. 3
+
+11.11.2004
+
+01.08.2005
+
+geändert
+
+GS 35.310
+
+§ 7 Abs. 1, Bst. a.
+
+09.12.2010
+
+01.01.2012
+
+aufgehoben
+
+GS 37.299
+
+§ 7 Abs. 1, Bst. b., 2.
+
+20.02.2003
+
+01.04.2002
+
+geändert
+
+GS 34.871
+
+§ 7 Abs. 3
+
+11.11.2004
+
+01.08.2005
+
+geändert
+
+GS 35.310
+
+§ 8 Abs. 5
+
+28.11.2013
+
+01.01.2014
+
+geändert
+
+GS 38.315
+
+§ 9 Abs. 2
+
+17.11.2011
+
+01.01.2012
+
+geändert
+
+GS 37.710
+
+§ 9 Abs. 2
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 10 Abs. 3
+
+17.11.2011
+
+01.01.2012
+
+eingefügt
+
+GS 37.710
+
+§ 10 Abs. 3
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 10 Abs. 4
+
+17.11.2011
+
+01.01.2012
+
+eingefügt
+
+GS 37.710
+
+§ 11
+
+14.02.2019
+
+01.01.2021
+
+Titel geändert
+
+GS 2019.008
+
+§ 11 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 11 Abs. 1bis
+
+14.02.2019
+
+01.01.2021
+
+eingefügt
+
+GS 2019.008
+
+§ 11 Abs. 2
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 11 Abs. 3
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 12 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 12 Abs. 2
+
+11.11.2004
+
+01.08.2005
+
+geändert
+
+GS 35.310
+
+§ 12 Abs. 3
+
+16.05.2013
+
+01.07.2013
+
+eingefügt
+
+GS 38.227
+
+§ 13
+
+17.11.2011
+
+01.01.2012
+
+totalrevidiert
+
+GS 37.710
+
+§ 13
+
+14.02.2019
+
+01.01.2021
+
+Titel geändert
+
+GS 2019.008
+
+§ 13 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 13 Abs. 4
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 13 Abs. 5
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 14
+
+17.11.2011
+
+01.01.2012
+
+totalrevidiert
+
+GS 37.710
+
+§ 14
+
+14.02.2019
+
+01.01.2021
+
+Titel geändert
+
+GS 2019.008
+
+§ 14 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 14 Abs. 3
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 15
+
+17.11.2011
+
+01.01.2012
+
+totalrevidiert
+
+GS 37.710
+
+§ 15
+
+14.02.2019
+
+01.01.2021
+
+Titel geändert
+
+GS 2019.008
+
+§ 15 Abs. 1
+
+14.02.2019
+
+01.01.2021
+
+geändert
+
+GS 2019.008
+
+§ 15 Abs. 1bis
+
+14.02.2019
+
+01.01.2021
+
+eingefügt
+
+GS 2019.008
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+34
+Element
+
+Beschlussdatum
 
 Inkraft seit
 
@@ -4628,10 +4664,10 @@ GS 33.1248
 
 150.1
 
-34
+35
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5055,10 +5091,10 @@ GS 33.1248
 
 150.1
 
-35
+36
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -5225,6 +5261,16 @@ Anhang 2
 Name und Inhalt geändert
 
 GS 2023.102
+
+Anhang 2
+
+28.11.2024
+
+01.01.2025
+
+Name und Inhalt geändert
+
+GS 2024.065
 
 Anhang 3
 
@@ -5435,6 +5481,16 @@ Anhang 3
 Inhalt geändert
 
 GS 2023.102
+
+Anhang 3
+
+28.11.2024
+
+01.01.2025
+
+Inhalt geändert
+
+GS 2024.065
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -6112,7 +6168,7 @@ LB von bis
 
 1
 
-Lohntabelle 2024
+Lohntabelle 2025
 Anhang 2 zum Personaldekret (SGS 150.1)
 
 Inhalt
@@ -6132,6 +6188,7 @@ Gewährter Teuerungsausgleich
 2022
 2023
 2024
+2025
 
 (interner Lohnindex, 2015 = 100)
 
@@ -6145,6 +6202,7 @@ Gewährter Teuerungsausgleich
 0.05%
 2.50%
 2.45%
+0.00%
 
 100.00
 100.00
@@ -6155,6 +6213,7 @@ Gewährter Teuerungsausgleich
 101.91
 101.96
 104.51
+107.07
 107.07
 
 Berechnungsgrundlage
@@ -6189,9 +6248,9 @@ x
 
 Seite 1
 
-Januar 2024
+Januar 2025
 
-Lohntabelle 2024
+Lohntabelle 2025
 
 (Jahreslohn inkl. 13. Monatslohn)
 
@@ -6437,9 +6496,9 @@ Seite 2
 
 Erfahrungswert 27
 
-Januar 2024
+Januar 2025
 
-Familien- und Erziehungszulagen 2024
+Familien- und Erziehungszulagen 2025
 
 in CHF
 
@@ -6492,17 +6551,17 @@ die Grenzbeträge auf den Dreizehntel des Jahreslohns.
 Familienzulagen (Kinder- und Ausbildungszulage)
 Die monatliche Kinderzulage beträgt pro Kind
 
-200.00
+215.00
 
 Die monatliche Ausbildungszulage beträgt pro Kind
 
-250.00
+268.00
 
 Familien- und Erziehungszulagen
 
 Seite 3
 
-Januar 2024
+Januar 2025
 
 Ausnahmen vom System der Lohnbänder
 
@@ -6621,7 +6680,7 @@ Ausnahmen
 
 Seite 4
 
-Januar 2024
+Januar 2025
 
 Vademecum SGS 150.1
 
@@ -6660,6 +6719,7 @@ GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
+28.11.2024 2024.065 01.01.2025 2024/653, Teuerungsausgleich 2025
 30.11.2023 2023.102
 
 01.01.2024 2023/571, Teuerungsausgleich 2024
@@ -6690,13 +6750,13 @@ Ombudsman – Einführung des JobsharingModells
 
 01.01.2022 2021/663, Teuerungsausgleich 2022
 
-03.12.2020 2020.122
-
-01.01.2021 2020/561, Teuerungsausgleich 2021
-
 1/4
 
 Vademecum SGS 150.1
+
+03.12.2020 2020.122
+
+01.01.2021 2020/561, Teuerungsausgleich 2021
 
 16.01.2020 2020.006
 
@@ -6713,6 +6773,14 @@ Vademecum SGS 150.1
 12.12.2018 2018.090
 
 01.01.2019 2018/898, Teuerungsausgleich 2019
+
+13.12.2017
+
+--
+
+--
+
+2017/549, Teuerungsausgleich 2018
 
 14.12.2016 2016.086
 
@@ -6805,6 +6873,10 @@ durch BLPK
 
 01.01.2013 2011/223, Verselbständigung Spitäler/KPD
 
+2/4
+
+Vademecum SGS 150.1
+
 17.11.2011
 
 37.710
@@ -6816,10 +6888,6 @@ durch BLPK
 37.391
 
 01.07.2011 2010/204, Familien- und Erziehungszulagen
-
-2/4
-
-Vademecum SGS 150.1
 
 13.01.2011
 
@@ -6925,6 +6993,16 @@ Oberärzten sowie der Kaderärztinnen und Kaderärzte in den Kantonsspitälern u
 01.08.2005 2004/098, Regelung der Arbeitszeit und des
 Berufsauftrags von Lehrpersonen
 
+Vergütungen
+
+Richterinnen
+
+und
+
+3/4
+
+Vademecum SGS 150.1
+
 10.06.2004
 
 35.168
@@ -6937,16 +7015,6 @@ Berufsauftrags von Lehrpersonen
 35.37
 
 01.01.2004 2003/288, Einreihung in eine Lohnklasse
-
-Vergütungen
-
-Richterinnen
-
-und
-
-3/4
-
-Vademecum SGS 150.1
 
 10.12.2003
 
