@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "506.060"
 title: "Verordnung zum Gesetz über die Förderung der Krankenpflege und der Betreuung von betagten und pflegebedürftigen Personen"
 lang: "it"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244979/it"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/251043/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8449"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordinanza della legge sulla promozione della cura degli
 ammalati e dell'assistenza alle persone anziane e bisognose
 di cure (Ordinanza della legge sulla cura degli ammalati,
 OLCA)
-del 19 dicembre 2017 (stato 1 gennaio 2024)
+del 19 dicembre 2017 (stato 1 gennaio 2025)
 
 emanata dal Governo il 19 dicembre 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -225,14 +225,10 @@ Riduzioni dei sussidi
 1
 L'Ufficio può procedere a una riduzione conformemente all'articolo 25 capoverso 1 lettera a della legge7) se non sono soddisfatti i requisiti conformemente all'articolo 11 capoverso 1 nonché agli articoli 12 – 15 dell'ordinanza relativa alla legge sanitaria8).
 2
-L'Ufficio procede a una riduzione conformemente all'articolo 25 capoverso 1 lettere d ed e della legge se:
-a)
-non è soddisfatto il requisito conformemente all'articolo 11 capoverso 2
-dell'ordinanza relativa alla legge sanitaria; oppure
-b)
-non viene messo a disposizione il numero minimo di posti di pratica a favore
-del Centro di formazione in campo sanitario e sociale (CSS) stabilito
-nell'accordo di prestazioni.
+L'Ufficio può procedere a una riduzione conformemente all'articolo 25 capoverso 1 lettera d e lettera e della legge se: *
+a) * non è soddisfatto il requisito conformemente all'articolo 11 capoverso 2
+dell'ordinanza relativa alla legge sanitaria.
+b) * …
 3
 Gli importi in misura dei quali vengono ridotti i sussidi in applicazione dell'articolo 25 capoverso 1 lettere d ed e della legge vengono ripartiti tra i rimanenti fornitori
 di prestazioni in rapporto alle prestazioni formative a beneficio delle professioni sanitarie da essi fornite in misura superiore alle direttive del Governo.
@@ -430,13 +426,12 @@ Art. 18
 1
 L'Ufficio può procedere a una riduzione conformemente all'articolo 37 capoverso 1 lettera a della legge12) se non sono soddisfatti i requisiti conformemente agli articoli 17 e 18 dell'ordinanza relativa alla legge sanitaria13).
 2
-L'Ufficio procede a una riduzione conformemente all'articolo 37 capoverso 1 lettere f e g della legge, se non sono soddisfatti i requisiti conformemente all'articolo 19 capoverso 1 dell'ordinanza relativa alla legge sull'igiene pubblica.
+L'Ufficio può procedere a una riduzione conformemente all'articolo 37 capoverso 1 lettera f e lettera g della legge, se non sono soddisfatti i requisiti conformemente
+all'articolo 19 capoverso 1 dell'ordinanza relativa alla legge sanitaria. *
 3
-Si può rinunciare a una riduzione conformemente all'articolo 37 capoverso 1 lettera f della legge, se per prestazioni formative non fornite vengono versati contributi
-di compensazione al fondo di formazione della Federazione grigionese ospedali e
-case di cura.
+…*
 4
-Il regolamento del fondo di formazione e l'ammontare dei contributi di compensazione da versare vanno sottoposti al Governo per approvazione.
+…*
 5
 La ripartizione tra i rimanenti fornitori di prestazioni degli importi in misura dei
 quali vengono ridotti i sussidi in applicazione dell'articolo 37 capoverso 1 lettere f e
@@ -447,6 +442,7 @@ Sussidi d'esercizio dei comuni
 I comuni della regione di assistenza sanitaria interessata devono accordarsi tra loro
 per quanto riguarda il finanziamento della quota comunale alle spese di cura di persone che entrano in una casa per anziani o di cura o in un'unità di cura provenienti
 direttamente dall'estero. *
+
 12)
 13)
 
@@ -591,13 +587,11 @@ Art. 28
 1
 L'Ufficio può procedere a una riduzione conformemente all'articolo 44 capoverso 1 lettera a della legge16) se non sono soddisfatti i requisiti conformemente agli articoli 20 e 21 dell'ordinanza relativa alla legge sanitaria17).
 2
-L'Ufficio procede a una riduzione conformemente all'articolo 44 capoverso 1 lettere g e h della legge, se non sono soddisfatti i requisiti conformemente all'articolo 22 capoverso 1 dell'ordinanza relativa alla legge sull'igiene pubblica.
+L'Ufficio può procedere a una riduzione conformemente all'articolo 44 capoverso 1 lettera g e lettera h della legge, se non sono soddisfatti i requisiti conformemente all'articolo 22 capoverso 1 dell'ordinanza relativa alla legge sanitaria. *
 3
-Si può rinunciare a una riduzione conformemente all'articolo 44 capoverso 1 lettera
-g della legge, se per prestazioni formative non fornite vengono versati contributi di
-compensazione al fondo di formazione dell'Associazione Spitex Grigioni.
+…*
 4
-Il regolamento del fondo di formazione e l'ammontare dei contributi di compensazione da versare vanno sottoposti all'Ufficio per approvazione. *
+…*
 5
 La ripartizione tra i rimanenti fornitori di prestazioni degli importi in misura dei
 quali vengono ridotti i sussidi in applicazione dell'articolo 44 capoverso 1 lettere g e
@@ -611,6 +605,7 @@ a) * hanno frequentato un corso in cure di base e assistenza per persone di rife
 professione indicata nell'elenco di cui all'articolo 10 capoverso 2 dell'ordinanza relativa alla legge sanitaria18);
 b) * l'intervento fa fronte a una situazione di lunga durata e se l'assunzione dura almeno due mesi.
 c) * …
+
 16)
 
 CSC 506.000
@@ -622,6 +617,34 @@ CSC 500.010
 12
 
 506.060
+7a. Sussidi al servizio di picchetto di levatrici e ostetrici *
+Art. 29a *
+Principio
+1
+L'Ufficio concede a levatrici e ostetrici un'indennità per il servizio di picchetto da
+loro prestato in relazione a un parto in casa, a un parto con levatrice aggiunta o a un
+parto in una casa per partorienti nonché in relazione all'assistenza durante il puerperio.
+Art. 29b *
+Condizioni
+1
+L'indennità per il servizio di picchetto viene accordata se:
+a)
+la levatrice o l'ostetrico dispone di un'autorizzazione all'esercizio della professione sotto la propria responsabilità professionale e di un'ammissione all'attività a carico dell'assicurazione obbligatoria delle cure medico-sanitarie nel
+Cantone;
+b)
+nel momento in cui viene fornita la prestazione, la partoriente ha il proprio domicilio nel Cantone.
+Art. 29c *
+Ammontare
+1
+L'ammontare dell'indennità per il servizio di picchetto ammonta a:
+a)
+500 franchi in caso di parto in casa, parto con levatrice aggiunta o parto in una
+casa per partorienti;
+b)
+220 franchi in caso di assistenza durante il puerperio dopo un parto ambulatoriale;
+c)
+150 franchi in caso di assistenza durante il puerperio dopo un parto in ospedale.
+
 8. Posti di formazione per scuole del settore sanitario
 Art. 30
 Rimunerazione della prestazione lavorativa
@@ -630,6 +653,28 @@ Gli esercizi sovvenzionati dal Cantone devono rimunerare la prestazione lavorati
 dei praticanti in misura del numero di posti di pratica fissato conformemente all'articolo 45 capoverso 2 della legge19).
 2
 L'ammontare della rimunerazione viene stabilito nell'allegato 3 all'ordinanza.
+
+19)
+
+CSC 506.000
+
+13
+
+506.060
+8a. Obbligo di formazione degli ospedali, delle case per anziani e
+di cura e dei servizi di cura e assistenza a domicilio *
+Art. 30a *
+Determinazione delle prestazioni di formazione da fornire
+1
+Le prestazioni di formazione che gli ospedali, le case per anziani e di cura e i servizi di cura e assistenza a domicilio devono fornire sono determinate dall'ordinanza relativa alla legge sanitaria20).
+Art. 30b *
+Sussidi ai costi di formazione non coperti
+1
+L'Ufficio concede sussidi per un importo di 600 franchi per settimana di pratica per
+futuri infermieri diplomati SSS o SUP e di 1800 franchi all'anno per futuri operatori
+sociosanitari (OSS) AFC a favore dei costi di formazione non coperti degli ospedali,
+delle case per anziani e di cura e dei servizi di cura e assistenza a domicilio, secondo
+il loro obbligo di formazione.
 
 9. Strutture con appartamenti protetti
 Art. 31
@@ -645,10 +690,20 @@ b)
 soddisfano quanto previsto dal promemoria dell'Ufficio "Requisiti edilizi posti
 a strutture con appartamenti protetti".
 2
-L'assistenza di base conformemente all'articolo 48 capoverso 2 lettera c della legge20) comprende almeno le seguenti prestazioni:
+L'assistenza di base conformemente all'articolo 48 capoverso 2 lettera c della legge21) comprende almeno le seguenti prestazioni:
 a) * la persona incaricata dell'assistenza deve essere presente nella struttura per almeno un'ora in almeno tre giorni feriali;
 b) * nei giorni feriali la persona incaricata dell'assistenza deve essere reperibile telefonicamente per almeno cinque ore;
 c) * la persona incaricata dell'assistenza coordina e organizza all'occorrenza i servizi ausiliari nonché un servizio di chiamata d'emergenza attivo 24 ore su 24.
+
+20)
+21)
+
+14
+
+CSC 500.010
+CSC 506.000
+
+506.060
 Art. 32
 2. Documentazione da inoltrare
 1
@@ -659,18 +714,7 @@ norma SIA 500 "Costruzioni senza ostacoli" nonché dal promemoria "Requisiti edi
 b)
 un piano d'esercizio che si esprima in generale in merito all'offerta e in particolare in merito all'organizzazione e alle prestazioni dell'assistenza di base
 nonché all'ulteriore offerta di servizi.
-
-19)
-20)
-
-CSC 506.000
-CSC 506.000
-
-13
-
-506.060
 2
-
 Invece della conferma di cui al capoverso 1 lettera a, le strutture già esistenti prima
 del 1° gennaio 2017 devono presentare insieme alla domanda di riconoscimento un
 rapporto del servizio specializzato "Costruzioni senza ostacoli" di Pro Infirmis Gri gioni relativo al rispetto della norma SIA 500 "Costruzioni senza ostacoli" e delle direttive stabilite dal promemoria dell'Ufficio "Requisiti edilizi posti a strutture con
@@ -695,6 +739,10 @@ Sono considerati dati personali riferiti specificatamente alla richiesta d'inter
 dati determinanti per il necessario intervento dei soccorritori e per l'adeguato svolgimento dell'intervento di soccorso.
 3
 Hanno diritto di accedere ai dati personali di cui al capoverso 2 l'Ufficio per compiti di vigilanza e la direzione del posto di coordinamento per la garanzia della qualità. L'operatore del posto di coordinamento ha diritto di accesso per le 24 ore successive alla conclusione della disposizione.
+
+15
+
+506.060
 Art. 35
 Conservazione e cancellazione dei dati
 1
@@ -703,10 +751,6 @@ d'allarme nonché i dati riferiti specificatamente alla richiesta d'intervento p
 2
 Una volta decorsa la durata di conservazione deve cancellare la registrazione delle
 chiamate d'allarme.
-
-14
-
-506.060
 Art. 36
 Incidente maggiore
 1
@@ -741,6 +785,10 @@ Salvataggio in montagna e in acqua
 Per la localizzazione, il soccorso e il salvataggio in zone impervie il posto centrale
 di coordinamento o la Polizia cantonale mobilitano le organizzazioni specializzate
 nel tipo di salvataggio specifico.
+
+16
+
+506.060
 Art. 41
 Aiuto psicologico d'urgenza
 1
@@ -752,14 +800,10 @@ Volontari
 1
 Il Cantone può coinvolgere soccorritori volontari nell'organizzazione del servizio
 di salvataggio.
-
-15
-
-506.060
 Art. 43
 Manifestazioni
 1
-In caso di manifestazioni ai sensi dell'articolo 6 capoverso 3 della legge sanitaria21),
+In caso di manifestazioni ai sensi dell'articolo 6 capoverso 3 della legge sanitaria22),
 i costi per l'allestimento del piano per il servizio sanitario nonché i costi fissi nel settore sanitario, in particolare quelli del posto centrale di coordinamento e dei servizi
 ambulanza devono essere sostenuti dall'organizzatore.
 
@@ -799,7 +843,16 @@ a) * interventi primari
 fr. 50.–
 b) * interventi secondari
 fr. 30.–
+
+22)
+
+CSC 500.000
+
+17
+
+506.060
 2
+
 In caso di interventi primari e di trasporti secondari senza indicazione medica,
 l'ospedale competente per il servizio ambulanza o per la base delle ambulanze deve
 fatturare la forfetaria per chiamata alle persone trasportate. Ciò vale anche nel caso
@@ -811,16 +864,7 @@ del trasporto.
 4
 Gli ospedali devono versare al posto centrale di coordinamento, entro la fine di
 gennaio dell'anno seguente, la somma complessiva delle forfetarie per chiamata fatturate. *
-
-21)
-
-16
-
-CSC 500.000
-
-506.060
 5
-
 Nella regione ospedaliera Mesolcina Calanca, affiliata al posto di coordinamento
 del Cantone Ticino, in caso di interventi primari e secondari il servizio ambulanza
 competente deve fatturare la forfetaria per chiamata alle persone trasportate.
@@ -833,7 +877,7 @@ l'incarico dell'intervento di ricerca, di soccorso o di salvataggio è stato con
 b) * nel corso di questo intervento è stata cercata e non trovata una persona non
 identificabile.
 
-17
+18
 
 506.060
 
@@ -901,8 +945,6 @@ Decisione
 23.01.2024
 23.01.2024
 
-18
-
 Entrata in vigore
 01.01.2018
 01.01.2019
@@ -1155,6 +1197,8 @@ Rimando AGS
 2024-001
 2024-001
 
+19
+
 506.060
 Decisione
 23.01.2024
@@ -1162,6 +1206,26 @@ Decisione
 23.01.2024
 23.01.2024
 23.01.2024
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+
+20
 
 Entrata in vigore
 01.01.2024
@@ -1169,11 +1233,47 @@ Entrata in vigore
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 
 Elemento
 Art. 29 cpv. 1, b)
 Art. 29 cpv. 1, c)
 Art. 45
+Allegato 1
+Allegato 2
+Art. 12 cpv. 2
+Art. 12 cpv. 2, a)
+Art. 12 cpv. 2, b)
+Art. 18 cpv. 2
+Art. 18 cpv. 3
+Art. 18 cpv. 4
+Art. 28 cpv. 2
+Art. 28 cpv. 3
+Art. 28 cpv. 4
+Titolo 7a.
+Art. 29a
+Art. 29b
+Art. 29c
+Titolo 8a.
+Art. 30a
+Art. 30b
 Allegato 1
 Allegato 2
 
@@ -1183,6 +1283,24 @@ abrogazione
 abrogazione
 contenuto modificato
 contenuto modificato
+modifica
+modifica
+abrogazione
+modifica
+abrogazione
+abrogazione
+modifica
+abrogazione
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+contenuto modificato
+contenuto modificato
 
 Rimando AGS
 2024-001
@@ -1190,8 +1308,24 @@ Rimando AGS
 2024-001
 2024-001
 2024-001
-
-19
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
 
 506.060
 
@@ -1216,6 +1350,9 @@ Art. 7 cpv. 2
 Art. 11 cpv. 1
 Art. 11 cpv. 2
 Art. 11 cpv. 4
+Art. 12 cpv. 2
+Art. 12 cpv. 2, a)
+Art. 12 cpv. 2, b)
 Art. 12a
 Art. 12b
 Art. 12c
@@ -1230,36 +1367,31 @@ Art. 15 cpv. 3
 Art. 16 cpv. 4, d)
 Art. 16 cpv. 4, e)
 Art. 16 cpv. 5bis
+Art. 18 cpv. 2
+Art. 18 cpv. 3
+Art. 18 cpv. 4
 Art. 19 cpv. 1
 Art. 22 cpv. 1
 Art. 25 cpv. 2
 Art. 26 cpv. 1
 Art. 27 cpv. 1
+Art. 28 cpv. 2
+Art. 28 cpv. 3
+Art. 28 cpv. 4
 Art. 28 cpv. 4
 Art. 29 cpv. 1, a)
 Art. 29 cpv. 1, b)
 Art. 29 cpv. 1, c)
+Titolo 7a.
+Art. 29a
+Art. 29b
+Art. 29c
+Titolo 8a.
+Art. 30a
+Art. 30b
 Art. 31 cpv. 2, a)
 Art. 31 cpv. 2, b)
 Art. 31 cpv. 2, c)
-Art. 38
-Art. 45
-Art. 46 cpv. 1
-Art. 46 cpv. 1, a)
-Art. 46 cpv. 1, b)
-Art. 46 cpv. 2
-Art. 46 cpv. 4
-Art. 47 cpv. 1, b)
-Allegato 1
-Allegato 1
-Allegato 1
-Allegato 1
-Allegato 1
-Allegato 1
-Allegato 2
-Allegato 2
-
-20
 
 Decisione
 19.12.2017
@@ -1281,6 +1413,9 @@ Decisione
 23.01.2024
 23.01.2024
 23.01.2024
+18.02.2025
+18.02.2025
+18.02.2025
 15.12.2020
 15.12.2020
 15.12.2020
@@ -1295,33 +1430,30 @@ Decisione
 11.12.2018
 11.12.2018
 11.12.2018
+18.02.2025
+18.02.2025
+18.02.2025
 14.12.2021
 17.12.2019
 17.12.2019
 17.12.2019
 17.12.2019
+18.02.2025
+18.02.2025
 14.12.2021
+18.02.2025
 23.01.2024
 23.01.2024
 23.01.2024
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
+18.02.2025
 17.12.2019
 17.12.2019
-17.12.2019
-18.12.2018
-23.01.2024
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-11.12.2018
-17.12.2019
-15.12.2020
-14.12.2021
-31.01.2023
-23.01.2024
-11.12.2018
 17.12.2019
 
 Entrata in vigore
@@ -1344,6 +1476,9 @@ Entrata in vigore
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2021
 01.01.2021
 01.01.2021
@@ -1358,33 +1493,30 @@ Entrata in vigore
 01.01.2019
 01.01.2019
 01.01.2019
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2022
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2025
+01.01.2025
 01.01.2022
+01.01.2025
 01.01.2024
 01.01.2024
 01.01.2024
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
+01.01.2025
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2019
-01.01.2024
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2020
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
-01.01.2019
 01.01.2020
 
 Cambiamento
@@ -1407,6 +1539,9 @@ introduzione
 modifica
 abrogazione
 modifica
+modifica
+modifica
+abrogazione
 introduzione
 introduzione
 introduzione
@@ -1422,7 +1557,8 @@ modifica
 introduzione
 introduzione
 modifica
-modifica
+abrogazione
+abrogazione
 modifica
 modifica
 modifica
@@ -1430,25 +1566,21 @@ modifica
 modifica
 modifica
 abrogazione
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 modifica
 modifica
 introduzione
-abrogazione
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-contenuto modificato
-contenuto modificato
-contenuto modificato
-contenuto modificato
-contenuto modificato
-contenuto modificato
-contenuto modificato
-contenuto modificato
 
 Rimando AGS
 2017-051
@@ -1470,6 +1602,9 @@ Rimando AGS
 2024-001
 2024-001
 2024-001
+2025-023
+2025-023
+2025-023
 2020-061
 2020-061
 2020-061
@@ -1484,18 +1619,138 @@ Rimando AGS
 2018-020
 2018-020
 2018-020
+2025-023
+2025-023
+2025-023
 2021-044
 2019-034
 2019-034
 2019-034
 2019-034
+2025-023
+2025-023
 2021-044
+2025-023
 2024-001
 2024-001
 2024-001
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
+2025-023
 2019-034
 2019-034
 2019-034
+
+21
+
+506.060
+Elemento
+Art. 38
+Art. 45
+Art. 46 cpv. 1
+Art. 46 cpv. 1, a)
+Art. 46 cpv. 1, b)
+Art. 46 cpv. 2
+Art. 46 cpv. 4
+Art. 47 cpv. 1, b)
+Allegato 1
+Allegato 1
+Allegato 1
+Allegato 1
+Allegato 1
+Allegato 1
+Allegato 1
+Allegato 2
+Allegato 2
+Allegato 2
+Allegato 2
+Allegato 2
+Allegato 2
+Allegato 2
+Allegato 3
+
+22
+
+Decisione
+18.12.2018
+23.01.2024
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+11.12.2018
+17.12.2019
+15.12.2020
+14.12.2021
+31.01.2023
+23.01.2024
+18.02.2025
+11.12.2018
+17.12.2019
+15.12.2020
+14.12.2021
+31.01.2023
+23.01.2024
+18.02.2025
+11.12.2018
+
+Entrata in vigore
+01.01.2019
+01.01.2024
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2019
+01.01.2020
+01.01.2021
+01.01.2022
+01.01.2023
+01.01.2024
+01.01.2025
+01.01.2019
+
+Cambiamento
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+contenuto modificato
+
+Rimando AGS
 2018-022
 2024-001
 2018-020
@@ -1510,52 +1765,21 @@ Rimando AGS
 2021-044
 2023-003
 2024-001
+2025-023
 2018-020
 2019-034
-
-506.060
-Elemento
-Allegato 2
-Allegato 2
-Allegato 2
-Allegato 2
-Allegato 3
-
-Decisione
-15.12.2020
-14.12.2021
-31.01.2023
-23.01.2024
-11.12.2018
-
-Entrata in vigore
-01.01.2021
-01.01.2022
-01.01.2023
-01.01.2024
-01.01.2019
-
-Cambiamento
-contenuto modificato
-contenuto modificato
-contenuto modificato
-contenuto modificato
-contenuto modificato
-
-Rimando AGS
 2020-061
 2021-044
 2023-003
 2024-001
+2025-023
 2018-020
-
-21
 
 506.060-A1
 
 Allegato 1: Case per anziani e di cura e unità di cura
 (art. 16 cpv. 7)
-(Stato 1° gennaio 2024)
+(Stato 1° gennaio 2025)
 
 Cure
 
@@ -1567,30 +1791,30 @@ min./giorno di
 fr./giorno
 cura
 nessuno
-144.–
+145.–
 0 - 20
-144.–
+145.–
 21 - 40
-144.–
+145.–
 41 - 60
-144.–
+145.–
 61 - 80
-144.–
+145.–
 81 - 100
-144.–
+145.–
 101 - 120
-144.–
+145.–
 121 - 140
-144.–
-144.–
+145.–
+145.–
 141 - 160
-144.–
+145.–
 161 - 180
-144.–
+145.–
 181 - 200
-144.–
+145.–
 201 - 220
-144.–
+145.–
 > 220
 
 Assistenza
@@ -1650,19 +1874,19 @@ fr./giorno
 300.30
 328.90
 
-186.–
-200.30
-228.90
-257.50
-286.10
-314.70
-343.30
-371.90
-400.50
-429.10
-457.70
-486.30
-514.90
+187.–
+201.30
+229.90
+258.50
+287.10
+315.70
+344.30
+372.90
+401.50
+430.10
+458.70
+487.30
+515.90
 
 1
 
@@ -1727,19 +1951,19 @@ fr./giorno
 
 fr./giorno
 
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
-144.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
+145.–
 
 42.–
 42.–
@@ -1769,19 +1993,19 @@ fr./giorno
 23.–
 23.–
 
-186.–
-190.70
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
-209.–
+187.–
+191.70
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
+210.–
 
 506.060-A1
 3. Supplementi e riduzioni sui costi riconosciuti
@@ -1806,12 +2030,12 @@ Sui costi riconosciuti devono essere applicate almeno le seguenti riduzioni:
 a) per camere doppie e triple: 10 franchi per giorno di cura;
 b) senza bagno privato: 10 franchi per giorno di cura;
 c) in caso di assenza possono essere fatturati a partire dal primo giorno soltanto i
-costi di pensione dedotti 15 franchi (al massimo fr. 129.– al giorno).
+costi di pensione dedotti 15 franchi (al massimo fr. 130.– al giorno).
 
 4. Strutture diurne e notturne delle case per anziani e di cura e
 delle unità di cura
 Per il soggiorno nelle strutture diurne o notturne, i costi conformemente alla tabella
-"Costi riconosciuti delle case per anziani e di cura e delle unità di cura" vengono
+«Costi riconosciuti delle case per anziani e di cura e delle unità di cura» vengono
 riconosciuti come segue:
 a) costi di pensione 50%;
 b) costi per l'assistenza 100%.
@@ -1820,8 +2044,8 @@ b) costi per l'assistenza 100%.
 
 506.060-A1
 In caso di soggiorno nelle strutture diurne o notturne, i beneficiari delle prestazioni
-sono tenuti a partecipare come segue ai contributi indicati nella tabella "Partecipazione ai costi massima degli ospiti delle case per anziani e di cura e delle unità di
-cura":
+sono tenuti a partecipare come segue ai contributi indicati nella tabella «Partecipazione ai costi massima degli ospiti delle case per anziani e di cura e delle unità di
+cura»:
 a) costi di pensione 50%;
 b) costi per l'assistenza 100%.
 
@@ -1830,7 +2054,7 @@ b) costi per l'assistenza 100%.
 506.060-A2
 
 Allegato 2: Servizi di cura e assistenza a domicilio (art. 20 cpv. 3)
-(Stato 1° gennaio 2024)
+(Stato 1° gennaio 2025)
 
 1. Costi riconosciuti dei servizi di cura e assistenza a domicilio
 
@@ -1848,51 +2072,49 @@ prestazioni di cura
 (fr. all'ora)
 
 Prestazioni di cure acute e
-transitorie
-(fr. all'ora)
+transitorie (fr. all'ora)
 
 Prestazioni di economia
 domestica e di assistenza
 (fr. all'ora)
 
-Servizio pasti
-(fr. per pasto)
+Servizio pasti (fr. per pasto)
 
 Prestazioni di cura
 
 Servizi di cura e assistenza a domicilio
 con mandato di prestazioni comunale
 
-124.00
+121.40
 
-112.50
+111.90
 
-97.90
+99.20
 
-(104.20)
+(104.80)
 
 100.–
 
-85.70
+89.10
 
-22.80
+22.90
 
 Servizi di cura e assistenza a domicilio
 senza mandato di
 prestazioni comunale
 
-105.40
+103.20
 
-95.60
+95.10
 
-83.20
+84.30
 
 Infermieri diplomati
 riconosciuti
 
 85.–
 
-93.80
+94.30
 
 90.–
 
@@ -1910,19 +2132,13 @@ Cure di base (art. 7 cpv. 2 lett. c OPre)
 
 506.060-A2
 
-Prestazioni di cura
-(fr. all'ora)
+Prestazioni di cura (fr. all'ora)
 
-Prestazioni di cure
-acute e transitorie
-(fr. all'ora)
+Prestazioni di cure acute e transitorie (fr. all'ora)
 
-Prestazioni di economia
-domestica e di assistenza
-(fr. all'ora)
+Prestazioni di economia domestica e di assistenza (fr. all'ora)
 
-Servizio pasti
-(fr. per pasto)
+Servizio pasti (fr. per pasto)
 
 2. Partecipazione ai costi massima degli utenti dei servizi di cura e
 assistenza a domicilio
@@ -1936,7 +2152,7 @@ assistenza a domicilio
 14.–
 
 3. Costi riconosciuti del Servizio di cure palliative dei Grigioni
-I costi riconosciuti per prestazioni di cura ammontano a 375 franchi all'ora.
+I costi riconosciuti per prestazioni di cura ammontano a 350 franchi all'ora.
 
 2
 
