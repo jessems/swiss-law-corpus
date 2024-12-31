@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/413.319-111.html"
+version: "2025-01-01"
+source: "https://zh.odat.ch/cc/413.319-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -115,7 +115,7 @@ Zu den Kosten der kantonalen Stellen der Berufs-, Studien- und Laufbahnberatung 
 - b. Personen, denen wirtschaftliche Hilfe gemäss Sozialhilfegesetzgebung gewährt wird,
 - c. [^7] Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
 - d. [^7] Personen, bei denen die Stipendienstelle des Kantons oder eines öffentlichen Organs zur Prüfung ihres Gesuchs um Ausbildungsbeiträge die Abklärung verlangt,
-- e. [^8] Personen über 40 Jahre, die eine Beratung gemäss der vom Bundesrat beschlossenen Massnahme «Kostenlose Standortbestimmung, Potenzialabklärung und Laufbahnberatung für Erwachsene über 40 Jahre ( ST AP AL )» in Anspruch nehmen.
+- e. [^8] Personen über 40 Jahre, die eine Standortbestimmung, Potenzialabklärung und Laufbahnberatung gemäss der vom Bundesrat beschlossenen Massnahme «viamia» in Anspruch nehmen,
 
 <sup>2</sup> Abweichend von Abs. 1 werden Gebühren erhoben von:
 
@@ -150,10 +150,7 @@ Gebühren (§ 11)
 |---|---|
 | 2. Ab der zweiten Beratungsstunde sowie für die Besprechung von Testergebnissen pro Stunde | Fr. 170 |
 | 3. Die Durchführung und Auswertung von Tests pro Stunde | Fr. 50 |
-
-## b. Veranstaltungen (§ 9 Abs. 1 lit. b):
-
-Pro Veranstaltungsstunde pro Person Fr. 25
+| b. Veranstaltungen (§ 9 Abs. 1 lit. b): Pro Veranstaltungsstunde pro Person | Fr. 25 |
 
 [^1]: OS 69, 55; Begründung siehe ABl 2013-12-06.
 [^2]: Inkrafttreten: 1. März 2014.
@@ -162,5 +159,5 @@ Pro Veranstaltungsstunde pro Person Fr. 25
 [^5]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
 [^6]: LS 413.312.
 [^7]: Fassung gemäss RRB vom 17. Juni 2020 (OS 75, 440; ABl 2020-07-03). In Kraft seit 1. Januar 2021.
-[^8]: Eingefügt durch RRB vom 2. September 2020 (OS 75, 480; ABl 2020-09-11). In Kraft seit 1. Januar 2021. Diese Änderung gilt bis zum 31. Dezember 2024.
+[^8]: Fassung gemäss RRB vom 10. April 2024 (OS 79, 226; ABl 2024-04-26). In Kraft seit 1. Januar 2025. Diese Änderung gilt bis zum 31. Dezember 2028.
 [^9]: Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In Kraft seit 1. März 2014.
