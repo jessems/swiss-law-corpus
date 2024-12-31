@@ -3,263 +3,137 @@ jurisdiction: "BE"
 number: "153.012.1"
 title: "Verordnung über das Arbeitsverhältnis der Praktikantinnen und Praktikanten"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/242745/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/253801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22514"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur les rapports de travail des stagiaires (Ordonnance sur le travail des stagiaires, OTS)
 
-153.012.1
-
-Ordonnance
-sur les rapports de travail des stagiaires (Ordonnance sur le travail des
-stagiaires, OTS)
-du 03.09.2008 (état au 01.01.2009)
+du 13.11.2024 (état au 01.01.2025)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 17 et 79 de la loi du 16 septembre 2004 sur le personnel
-(LPers)1), sur proposition de la Direction des finances,
+
+vu les articles 17 et 79, alinéa 1, lettre b de la loi du 16 septembre 2004 sur le personnel (LPers)[^1],
+
+sur proposition de la Direction des finances,
+
 arrête:
 
-1 Dispositions générales
-Art. 1
-Champ d’application
-1
-La présente ordonnance régit les rapports de travail des stagiaires du degré
-tertiaire employés par une unité administrative soumise à la législation sur le
-personnel.
-2
+###### Art. 1 Champ d’application
 
-La législation sur le personnel s’applique à titre supplétif dans les cas non réglés par la présente ordonnance.
-Art. 2
-Notion de stage
-1
-Est réputée stage l’introduction encadrée d’un stagiaire ou d’une stagiaire du
-degré tertiaire dans la vie professionnelle ainsi que, le cas échéant, la préparation pratique des examens.
-2
+<sup>1</sup> La présente ordonnance régit les conditions d'engagement des personnes effectuant un stage du degré secondaire II, du degré tertiaire, du réseau de stages (art. 9) ou un stage linguistique au sein d'une entité de l'administration cantonale ou d'une haute école soumise à la législation sur le personnel.
 
-Pendant leur stage, les stagiaires peuvent exécuter des tâches de façon autonome, mais ils doivent être encadrés, formés et soutenus durant cette période.
-3
+<sup>2</sup> La législation sur le personnel s’applique dans les cas non réglés par la présente ordonnance.
 
-Une convention sur les objectifs doit être établie pour chaque stage.
+###### Art. 2 Notion de stage
 
-Art. 3
-Durée et degré d’occupation
-1
-Le stage dure en règle générale entre deux et douze mois.
-2
+<sup>1</sup> Est réputée stage la période d'insertion professionnelle encadrée, durant laquelle les stagiaires acquièrent ou approfondissent des aptitudes professionnelles dans un cadre pédagogique avant, pendant ou après leur formation. Les stages contribuent à la formation en permettant de mettre en pratique les connaissances théoriques acquises durant la formation et d'acquérir de l'expérience professionnelle ou de développer ses compétences dans l'autre langue officielle du canton.
 
-1)
+<sup>2</sup> Pendant leur stage, les stagiaires peuvent exécuter des tâches de façon autonome, tout en étant encadrés, formés et soutenus.
 
-Le degré d’occupation est en règle générale de 50 pour cent au moins.
+<sup>3</sup> Une convention sur les objectifs doit être établie pour chaque stage.
 
-RSB 153.01
-* Tableaux des modifications à la fin du document
-08-97
+###### Art. 3 Types de stage
 
-153.012.1
+<sup>1</sup> Les différents types de stage sont les suivants:
 
-2
+- a le stage du degré tertiaire, comprenant les stages préalables aux études supérieures et ceux qui sont réalisés pendant ou après l'obtention du titre de fin de formation du degré tertiaire;
+- b le stage faisant partie intégrante de la formation du degré secondaire II et constituant une condition à l'obtention du titre de fin de formation;
+- c le stage de préparation à l'entrée au degré secondaire II;
+- d le stage du réseau à disposition des personnes sans emploi ou suivant une formation en école de maturité professionnelle (MP 2) à l'issue d'un apprentissage effectué dans l'administration cantonale ou au sein d'une haute école;
+- e le stage linguistique ouvert aux personnes qui ne sont pas employées par le canton de Berne, afin qu'elles développent leur connaissance de l'autre langue officielle.
 
-Art. 4
-Jours de formation
-1
-Lorsque l’institution de formation établit que les jours de formation en dehors
-de la place de stage font partie intégrante du stage, l’entreprise de stage les
-comptabilise comme temps de travail.
-Art. 5
-Traitement annuel
-1
-Les stagiaires reçoivent la rétribution suivante pendant la durée du stage
-(données en pour cent de la classe de traitement 1, 13e mois de salaire en
-sus):
-Echelon
+###### Art. 4 Degré d'occupation
 
-Sans expérience pro- Expérience profesfessionnelle
-sionnelle moyenne
+<sup>1</sup> Le degré d'occupation est de
 
-Grande expérience
-professionnelle
+- a 50 pour cent au moins en règle générale,
+- b 20 pour cent au moins pour les bénéficiaires du réseau de stages.
 
-Stage avant les études 47%
+<sup>2</sup> Dans des cas motivés, l'autorité d'engagement peut déroger à ces règles.
 
-50%
+###### Art. 5 Durée
 
-60%
+<sup>1</sup> Le stage dure
 
-Pendant les études de
-bachelor
+- a en règle générale entre deux et douze mois;
+- b quatre mois en règle générale, mais au plus jusqu'à la fin de l'année civile considérée (31 décembre) pour les personnes du réseau de stages (art. 9) qui sont sans emploi à l'issue de leur apprentissage effectué dans l'administration cantonale ou au sein d'une haute école;
+- c douze mois en règle générale, mais au plus jusqu'à la fin de l'année scolaire considérée (31 juillet) pour les bénéficiaires du réseau de stages (art. 9) suivant une formation en école de maturité professionnelle (MP 2) à l'issue de leur apprentissage effectué dans l'administration cantonale ou au sein d'une haute école;
 
-62%
+<sup>2</sup> Dans des cas motivés, l'autorité d'engagement peut déroger à la règle fixée à l'alinéa 1, lettre a.
 
-65%
+<sup>3</sup> La législation spéciale est réservée.
 
-70%
+###### Art. 6 Traitement annuel
 
-Pendant les études de 75%
-master ou avec un titre
-de bachelor
+<sup>1</sup> Le Conseil-exécutif fixe chaque année le traitement des stagiaires.
 
-77%
+<sup>2</sup> Il peut l'adapter au renchérissement.
 
-80%
+###### Art. 7 Versement du traitement en cas de maladie ou d'accident
 
-Titulaire d’un master
+<sup>1</sup> Un mois de traitement au plus est dû aux stagiaires empêchés de travailler pour cause de maladie ou d’accident, à condition que leur contrat ait été conclu pour une durée de plus d'un mois ou que leurs rapports de travail aient duré plus d'un mois.
 
-90%
+<sup>2</sup> Pour les stagiaires du degré secondaire II, le maintien du traitement en cas d'empêchement de travailler pour cause de maladie ou d'accident est régi par l'article 52b de l’ordonnance du 18 mai 2005 sur le personnel (OPers)[^2].
 
-100%
+<sup>3</sup> L'article 55 OPers ne s'applique pas.
 
-80%
+###### Art. 8 Droit aux vacances
 
-L’Office du personnel règle les détails.
-Art. 6
+<sup>1</sup> Le droit des stagiaires aux vacances est régi par l'article 144, alinéa 2 OPers.
 
-Versement du traitement en cas de maladie, d'accident ou de
-naissance
-1
-En cas d’absence pour cause de maladie ou d’accident, un mois de traitement au plus est dû, à condition que le contrat ait été conclu pour une durée de
-plus de trois mois ou que les rapports de travail aient duré plus de trois mois.
-2
+<sup>2</sup> Le droit aux vacances des stagiaires du degré secondaire II est régi par l'article 144, alinéa 3 OPers.
 
-En cas de naissance, le traitement est versé conformément à l’article 60 de
-l’ordonnance du 18 mai 2005 sur le personnel (OPers)2).
-3
+###### Art. 9 Réseau de stages
 
-Dans tous les cas, le traitement est versé au plus jusqu’à la fin du stage.
+<sup>1</sup> L'Office du personnel
 
-Art. 7
+- a engage les bénéficiaires du réseau de stages;
+- b répartit ces places de stages entre les unités administratives.
 
-Versement du traitement pendant le service militaire, le service
-dans la protection civile et le service civil
-1
-Lorsque le stage ne dépasse pas trois mois, le traitement n’est pas dû pendant la durée du service.
-2)
+<sup>2</sup> Le service désigné par l'unité administrative accorde aux bénéficiaires du réseau de stages les congés payés de courte durée nécessaires à la recherche d'un emploi et à des perfectionnements spécifiques à leur métier, dans la limite de trois demi-journées de travail par semaine, au prorata du degré d'occupation.
 
-RSB 153.011.1
+<sup>3</sup> Si une personne trouve un emploi avant le terme de son stage,
 
-3
+- a celui-ci prend fin sur notification écrite à la date de l'entrée en fonction au nouveau poste;
+- b le service désigné par l'unité administrative signale immédiatement à l'Office du personnel que le stage a pris fin.
 
-153.012.1
+###### Art. 10 État des postes
 
-2
+<sup>1</sup> L’engagement des stagiaires s’effectue en dehors de l'état des postes.
 
-Lorsque le stage dure plus de trois mois, le traitement est versé conformément aux articles 61 à 73 OPers, mais au plus jusqu’à la fin du stage.
-Art. 8
-Caisse de pension
-1
-Les stagiaires sont admis à la caisse de pension selon les dispositions de la
-loi du 30 juin 1993 sur la Caisse de pension bernoise (LCPB) 3), à condition que
-le stage dure plus de trois mois et que leur traitement atteigne le salaire minimal selon la LPP4).
-2
+###### Art. 11 Financement des primes d'assurance-accidents
 
-En principe, les stagiaires sont admis à l’assurance-risque dès 17 ans révolus
-et jusqu’au 31 décembre qui suit la date à laquelle ils ont eu 24 ans révolus.
-3
+<sup>1</sup> Le canton finance l'intégralité de la prime d'assurance-accidents professionnels et non professionnels et d'assurance-accidents complémentaire des stagiaires.
 
-Ils passent à l’assurance de rentes au 1er janvier qui suit la date à laquelle ils
-ont eu 24 ans révolus.
-Art. 9
-Plan des postes
-1
-L’engagement des stagiaires s’effectue en dehors du plan des postes.
-Art. 10
-Certificats de travail
-1
-Le ou la stagiaire a droit à un certificat de travail dans la mesure où le stage a
-duré au moins trois mois.
+###### Art. 12 Droit transitoire
 
-2 Dispositions transitoires et dispositions finales
-Art. 11
-Contrats en vigueur
-1
-Dès son entrée en vigueur, la présente ordonnance s’applique d’office à tous
-les contrats de travail en vigueur conclus avec des stagiaires.
-Art. 12
-Abrogation du droit en vigueur
-1
-Les actes législatifs et les arrêtés suivants sont abrogés:
-1.
-2.
-3.
-4.
-3)
-4)
+<sup>1</sup> Les contrats de stage en cours à l'entrée en vigueur de la présente ordonnance se poursuivent selon le nouveau droit.
 
-ordonnance du 22 mars 2006 sur les rapports de travail des avocats stagiaires et des notaires stagiaires (ordonnance sur les juristes stagiaires,
-OJS) (RSB 153.012.1),
-arrêté du Conseil-exécutif 3919 du 2 octobre 1985 (stages en psychologie),
-arrêté du Conseil-exécutif 2710 du 14 juin 1989 (stages en assistance sociale/pédagogie),
-arrêté du Conseil-exécutif 2711 du 14 juin 1989 (stages préparatoires),
-Abrogée par L du 18. 5. 2014 sur les caisses de pension cantonales (LCPC); RSB 153.41
-RS 831.40
+###### Art. 13 Abrogation d'un acte législatif
 
-153.012.1
-5.
-6.
+<sup>1</sup> L'ordonnance du 3 septembre 2008 sur les rapports de travail des stagiaires (ordonnance sur le travail des stagiaires, OTS)[^3] est abrogée.
 
-4
+###### Art. 14 Entrée en vigueur
 
-arrêté du Conseil-exécutif 1613 du 24 mai 2000 (stages dans les services
-psychologiques pour enfants et adolescents),
-arrêté du Conseil-exécutif 1248 du 30 avril 2003 (futurs ingénieurs forestiers EPF).
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025.
 
-Art. 13
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2009.
-
-Berne, le 3 septembre 2008
-
-Au nom du Conseil-exécutif,
-la présidente: Egger-Jenzer
-le chancelier: Nuspliger
-
-5
-
-153.012.1
+Berne, le 13 novembre 2024 Au nom du Conseil-exécutif, la présidente: Allemann le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-03.09.2008
 
-Entrée en vigueur
-01.01.2009
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-08-97
-
-153.012.1
-
-6
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 13.11.2024 | 01.01.2025 | Texte législatif | première version | 24-055 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 13.11.2024 | 01.01.2025 | première version | 24-055 |
 
-Texte législatif
-
-03.09.2008
-
-Entrée en vigueur
-01.01.2009
-
-Modification
-
-Référence ROB
-
-première version
-
-08-97
+[^1]: RSB 153.01
+[^2]: RSB 153.011.1
+[^3]: RSB 153.012.1
