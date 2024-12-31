@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086"
 title: "Ordinanza del 27 giugno 1990 che designa le organizzazioni di protezione dell'ambiente nonché di protezione della natura e del paesaggio legittimate a ricorrere (ODO)"
 short: "ODO"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20190601/it/xml/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20190601-it-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1086_1086_1086/20250101/it/xml/fedlex-data-admin-ch-eli-cc-1990-1086_1086_1086-20250101-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>che designa le organizzazioni di protezione<br>dell’ambiente non
 
 (ODO)[^1]
 
-del 27 giugno 1990 (Stato 1° giugno 2019)
+del 27 giugno 1990 (Stato 1° gennaio 2025)
 
 Il Consiglio federale svizzero,
 
@@ -89,7 +89,7 @@ Allegato
 | 5. Lega svizzera del patrimonio nazionale (LSP) | x | x |
 | 6. Pro Natura | x | x |
 | 7. Club alpino svizzero (CAS) | x | x |
-| 8. ... |  |  |
+| 8. Freie Landschaft Schweiz – Paysage libre Suisse | x | x |
 | 9. Helvetia Nostra | x | x |
 | 10. Associazione Svizzera per la protezione della salute e di tecnica ambientale (ASTA) | x |  |
 | 11. Società svizzera di pedologia (SSP) | x | x |
@@ -116,17 +116,17 @@ Allegato
 | <sup>a</sup> Le associazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi degli art. 55, 55*f* LPAmb e 28 LIG. |  |  |
 | <sup>b</sup> Le associazioni contrassegnate con una «x» sono legittimate a ricorrere ai sensi dell’art. 12 LPN. |  |  |
 
-[^1]: Nuovo testo del tit. giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° lug. 1998 (RU 1998 1570).
+[^1]: Nuovo testo del tit. giusta la cifra I dell’O del 15 giu. 1998, in vigore dal 1° lug. 1998 (RU 1998 1570).
 [^2]: RS 814.01
 [^3]: RS 814.91
 [^4]: RS 451
 [^5]: Nuovo testo giusta l’all. 5 n. 5 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
 [^6]: Nuovo testo giusta l’all. 5 n. 5 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-[^7]: Nuovo testo giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° lug. 1998 (RU 1998 1570).
-[^8]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
-[^9]: Nuovo testo giusta il n. I dell’O del 15 giu. 1998, in vigore dal 1° lug. 1998 (RU 1998 1570).
+[^7]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1998, in vigore dal 1° lug. 1998 (RU 1998 1570).
+[^8]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
+[^9]: Nuovo testo giusta la cifra I dell’O del 15 giu. 1998, in vigore dal 1° lug. 1998 (RU 1998 1570).
 [^10]: Nuovo testo giusta l’all. 5 n. 5 dell’O del 10 set. 2008 sull’emissione deliberata nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
-[^11]: Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
-[^12]: Introdotto dal n. I dell’O del 19 set. 2008, in vigore dal 1° lug. 2010 (RU 2008 4635).
-[^13]: Nuovo testo giusta il n. I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
+[^11]: Introdotto dalla cifra I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
+[^12]: Introdotto dalla cifra I dell’O del 19 set. 2008, in vigore dal 1° lug. 2010 (RU 2008 4635).
+[^13]: Nuovo testo giusta la cifra I dell’O del 19 set. 2008, in vigore dal 1° dic. 2008 (RU 2008 4635).
 [^14]: RU 2008 4635
