@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "611.103"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2024-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/611.103/versions/884/show_as_json"
+version: "2025-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/611.103/versions/1957/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32123"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Finanzhaushaltsverordnung
 
-Vom 12.12.2017 (Stand 01.01.2024)
+Vom 12.12.2017 (Stand 01.01.2025)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -51,13 +51,18 @@ beschliesst:
 
 <sup>1</sup> Die Ausgabenbefugnis ist das Recht, im Rahmen des genehmigten Budgetkredits finanzielle Verpflichtungen einzugehen.
 
-<sup>2</sup> Unter Vorbehalt abweichender Regelungen steht die Ausgabenbefugnis zu:
+<sup>2</sup> Unter Vorbehalt abweichender Regelungen steht die Befugnis für neue Ausgaben zu: \*
 
-- a) dem Regierungsrat
-- b) den Departementen bei Ausgaben bis Fr. 100'000.00 pro Geschäftsvorfall in ihrem Zuständigkeitsbereich
-- c) den Verwaltungseinheiten bei Ausgaben bis Fr. 30'000.00 pro Geschäftsvorfall in ihrem Zuständigkeitsbereich
+- a) \* dem Regierungsrat,
+- b) \* den Departementen für Ausgaben bis Fr. 100'000.00 pro Geschäftsvorfall in ihrem Zuständigkeitsbereich,
+- c) \* den Verwaltungseinheiten für Ausgaben bis Fr. 30'000.00 pro Geschäftsvorfall in ihrem Zuständigkeitsbereich.
 
-<sup>3</sup> Die Ausgabenbefugnis kann von der jeweils zuständigen Stelle im Sinne von Abs. 2 an bestimmte Personen einer untergeordneten Verwaltungseinheit delegiert werden. Die Delegation ist der Finanzverwaltung mitzuteilen. \*
+<sup>3</sup> Unter Vorbehalt abweichender Regelungen des zuständigen Departementes steht die Befugnis für gebundene Ausgaben zu: \*
+
+- a) \* den Departementen in ihrem Zuständigkeitsbereich,
+- b) \* den Verwaltungseinheiten in ihrem Zuständigkeitsbereich für zugesicherte oder durchlaufende Beiträge; für gesetzlich oder vertraglich bezüglich Zweck, Höhe, Auszahlungsjahr und Empfänger feststehende Verpflichtungen; für weitere Ausgaben bis Fr. 100'000.00 pro Geschäftsvorfall.
+
+<sup>4</sup> Abweichende Regelungen sind der Finanzverwaltung mitzuteilen. \*
 
 ###### § 5 Verpflichtungs- und Zusatzkredit
 
@@ -69,21 +74,21 @@ beschliesst:
 
 ###### § 6 Nachtrags- und Exekutivkredit
 
-<sup>1</sup> Ein Nachtragskredit ist zu beantragen, wenn eine neue einmalige Ausgabe Mehrkosten von über Fr. 100'000.00 oder neue jährlich wiederkehrende Ausgaben Mehrkosten von über Fr. 20'000.00 verursacht.
+<sup>1</sup> Ein Nachtragskredit ist vor dem Eingehen einer Verpflichtung zu beantragen, wenn eine neue einmalige Ausgabe nicht budgetierte Mehrkosten von über Fr. 100'000.00 oder eine neue jährlich wiederkehrende Ausgabe nicht budgetierte Mehrkosten von über Fr. 20'000.00 verursacht. \*
 
-<sup>2</sup> Ein Exekutivkredit ist für Ausgaben von mehr als Fr. 10'000.00 zu beantragen, wenn der genehmigte Budgetkredit um mehr als 10 Prozent überschritten wird. \*
+<sup>2</sup> Ein Exekutivkredit ist vor dem Eingehen einer Verpflichtung zu beantragen, wenn eine neue Ausgabe nicht budgetierte Mehrkosten unter den Schwellenwerten gemäss Abs. 1 verursacht. Bei Mehrkosten bis 10'000 Franken muss kein Exekutivkredit eingeholt werden. \*
 
-<sup>3</sup> Es sind Angaben zu machen:
+<sup>3</sup> Bei Anträgen nach Abs. 1 und 2 sind Angaben zu machen: \*
 
-- a) zu den Ursachen und der Notwendigkeit der Krediterhöhung
-- b) zur zeitlichen Dringlichkeit und
-- c) zum Einfluss auf den Kreditbedarf der Finanzplanjahre
+- a) \* zu den Ursachen und der Notwendigkeit der Krediterhöhung,
+- b) \* zur zeitlichen Dringlichkeit,
+- c) \* zum Einfluss auf den Kreditbedarf der Finanzplanjahre.
 
-<sup>4</sup> Gesammelt vor dem Jahresabschluss zu beantragen sind Exekutivkredite: \*
+<sup>4</sup> Gesammelt im Nachgang mit dem Jahresabschluss zu beantragen sind Exekutivkredite: \*
 
-- a) wenn es sich um gebundene Ausgaben handelt
-- b) wenn die Ausgaben auf einer anderen Finanzposition budgetiert wurden
-- c) wenn den Ausgaben im gleichen Rechnungsjahr entsprechende sachbezogene Einnahmen gegenüberstehen
+- a) \* wenn es sich um gebundene Ausgaben handelt und der genehmigte Budgetkredit um mehr als 10 Prozent und mehr als 10'000 Franken überschritten wurde,
+- b) \* wenn die Ausgaben auf einer anderen Finanzposition budgetiert wurden,
+- c) \* wenn den Ausgaben im gleichen Rechnungsjahr entsprechende sachbezogene Einnahmen gegenüberstehen.
 
 ###### § 7 Informationspflicht
 
@@ -117,7 +122,7 @@ beschliesst:
 
 <sup>1</sup> Steuern sind grundsätzlich nach dem Soll-Prinzip abzugrenzen. Für Quellensteuern gilt das Kassaprinzip, für die Direkten Bundessteuern das jeweils für den Bund geltende Prinzip.
 
-<sup>2</sup> Steuerrelevante Informationen sind mindestens bis zum Stichtag vom 15. Dezember des jeweiligen Rechnungsjahres für die Steuerabgrenzung nach dem Soll-Prinzip zu berücksichtigen.
+<sup>2</sup> … \*
 
 ###### § 11 Abschreibung des Verwaltungsvermögens
 
@@ -149,11 +154,11 @@ beschliesst:
 
 <sup>1</sup> Zahlungen dürfen nur vorgenommen werden, wenn die finanzielle Verpflichtung von einer ausgabenbefugten Person angewiesen worden ist.
 
-<sup>2</sup> Die ausgabenbefugten Personen sind für ihren Zuständigkeitsbereich auch anweisungsberechtigt. Sie können weitere anweisungsberechtigte Personen bestimmen. Diese sind der Finanzverwaltung bekannt zu geben.
+<sup>2</sup> Die ausgabenbefugten Personen sind für ihren Zuständigkeitsbereich anweisungsberechtigt. Sie können weitere anweisungsberechtigte Personen bestimmen. Diese sind der Finanzverwaltung bekannt zu geben. \*
 
 <sup>3</sup> Wer mit der Anweisung begünstigt wird, darf die Unterschrift für die Anweisung nicht selbst erteilen.
 
-<sup>4</sup> Für die Anweisung von zugesicherten oder durchlaufenden Beiträgen sowie gesetzlich oder vertraglich bezüglich Zweck, Höhe, Auszahlungsjahr und Empfänger feststehenden finanziellen Verpflichtungen sind die zuständigen Verwaltungseinheiten befugt.
+<sup>4</sup> … \*
 
 ###### § 14 Buchungsbeleg
 
@@ -325,6 +330,27 @@ Abl. 2017, S. 1991
 | 12.12.2023 | 01.01.2024 | § 22 Abs. 2 | geändert | Abl. 2023, S. 2189 |
 | 12.12.2023 | 01.01.2024 | § 22<sup>bis</sup> | eingefügt | Abl. 2023, S. 2189 |
 | 12.12.2023 | 01.01.2024 | § 24 | aufgehoben | Abl. 2023, S. 2189 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 2 | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 2, a) | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 2, b) | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 2, c) | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 3 | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 3, a) | eingefügt | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 3, b) | eingefügt | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 4 Abs. 4 | eingefügt | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 1 | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 2 | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 3 | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 3, a) | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 3, b) | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 3, c) | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 4 | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 4, a) | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 4, b) | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 6 Abs. 4, c) | geändert | 2024-11 |
+| 17.12.2024 | 01.12.2024 | § 10 Abs. 2 | aufgehoben | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 13 Abs. 2 | geändert | 2024-11 |
+| 17.12.2024 | 01.01.2025 | § 13 Abs. 4 | aufgehoben | 2024-11 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -333,16 +359,37 @@ Abl. 2017, S. 1991
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | Abl. 2017, S. 1991 |
 | § 1 Abs. 3 | 17.12.2019 | 01.01.2020 | geändert | Abl. 2019, S. 2187 |
 | § 2 Abs. 3 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2189 |
+| § 4 Abs. 2 | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 4 Abs. 2, a) | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 4 Abs. 2, b) | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 4 Abs. 2, c) | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
 | § 4 Abs. 3 | 17.12.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 2187 |
+| § 4 Abs. 3 | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 4 Abs. 3, a) | 17.12.2024 | 01.01.2025 | eingefügt | 2024-11 |
+| § 4 Abs. 3, b) | 17.12.2024 | 01.01.2025 | eingefügt | 2024-11 |
+| § 4 Abs. 4 | 17.12.2024 | 01.01.2025 | eingefügt | 2024-11 |
 | § 5 Abs. 1 | 17.12.2019 | 01.01.2020 | geändert | Abl. 2019, S. 2187 |
 | § 5 Abs. 2 | 17.12.2019 | 01.01.2020 | geändert | Abl. 2019, S. 2187 |
+| § 6 Abs. 1 | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
 | § 6 Abs. 2 | 17.12.2019 | 01.01.2020 | geändert | Abl. 2019, S. 2187 |
+| § 6 Abs. 2 | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 6 Abs. 3 | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 6 Abs. 3, a) | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 6 Abs. 3, b) | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 6 Abs. 3, c) | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
 | § 6 Abs. 4 | 17.12.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 2187 |
+| § 6 Abs. 4 | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 6 Abs. 4, a) | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 6 Abs. 4, b) | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 6 Abs. 4, c) | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
 | § 9 Abs. 2 | 22.02.2022 | 01.01.2022 | geändert | Abl. 2022, S. 351 |
 | § 9 Abs. 4 | 12.12.2023 | 01.01.2024 | aufgehoben | Abl. 2023, S. 2189 |
 | § 10 | 14.12.2021 | 31.12.2021 | totalrevidiert | Abl. 2021, S. 2316 |
+| § 10 Abs. 2 | 17.12.2024 | 01.12.2024 | aufgehoben | 2024-11 |
 | § 11 Abs. 1, i) | 17.12.2019 | 01.01.2020 | eingefügt | Abl. 2019, S. 2187 |
 | § 11 Abs. 3 | 17.12.2019 | 01.01.2020 | geändert | Abl. 2019, S. 2187 |
+| § 13 Abs. 2 | 17.12.2024 | 01.01.2025 | geändert | 2024-11 |
+| § 13 Abs. 4 | 17.12.2024 | 01.01.2025 | aufgehoben | 2024-11 |
 | § 17 Abs. 1, c) | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2189 |
 | § 22 Abs. 2 | 12.12.2023 | 01.01.2024 | geändert | Abl. 2023, S. 2189 |
 | § 22<sup>bis</sup> | 12.12.2023 | 01.01.2024 | eingefügt | Abl. 2023, S. 2189 |
