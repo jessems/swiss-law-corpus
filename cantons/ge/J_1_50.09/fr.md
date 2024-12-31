@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.09"
 title: "Contrat-type de travail de l’agriculture"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/234839/fr"
+version: "2025-01-01"
+source: "https://www.lexfind.ch/tolv/249917/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31520"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2024
+Dernières modifications au 1er janvier 2025
 
 Contrat-type de travail de
 l’agriculture
@@ -135,28 +135,28 @@ d’un CFC ou d’un titre
 équivalent (durée de
 formation équivalente)
 
-4 050,15
+4 077,45
 
-3 738,60
+3 763,80
 
-20,77
+20,91
 
 Personnel qualifié porteur
 d’une AFP ou d'un titre
 équivalent (durée de
 formation équivalente)
 
-3 701,10
+3 726,45
 
-3 416,40
+3 439,80
 
-18,98
+19,11
 
 Personnel sans qualification
 
-3 484,65
-3 216,60
-17,87(6)
+3 508,05
+3 238,20
+17,99(7)
 2 La pause du matin est incluse dans le salaire mensuel; la pause de midi et la pause de l’après-midi ne sont
 pas payées. La pause du matin est payée à part au personnel engagé à l’heure.
 3 Le travailleur ne peut prétendre à sa collocation dans l’une des deux premières catégories (a et b) qu’à partir
@@ -231,9 +231,9 @@ Protection physique
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 1 50.09: Contrat-type de travail de l’agriculture (CTT-Agri)
-3 Pour protéger la santé physique du personnel, l'employeur est tenu de prendre toutes
+3 Pour protéger la santé physique du
 
-les mesures dont
+personnel, l'employeur est tenu de prendre toutes les mesures dont
 l'expérience a démontré la nécessité et que l'état de la technique permet d'appliquer.
 4 Lorsqu'un travail doit être exécuté sous une forte chaleur ou par grand froid, l'employeur doit prendre les
 mesures indispensables pour protéger le personnel contre les effets néfastes de ces conditions sur sa santé et
@@ -391,6 +391,7 @@ Modifications :
 4. n. : 1A, 17/5, 23/2; n.t. : 1, 5/1, 6, 8/1
 5. n.t. : 8/1, 17/1 phr. 1, 17/1b, 17/4, 17/5
 6. n.t. : 8/1, 14
+7. n.t. : 8/1
 
 13.12.2011
 
@@ -402,6 +403,7 @@ Modifications :
 17.12.2021
 15.12.2022
 14.12.2023
+18.11.2024
 
 01.01.2013
 01.06.2016
@@ -409,5 +411,6 @@ Modifications :
 01.01.2022
 01.01.2023
 01.01.2024
+01.01.2025
 
 Source SILGENEVE PUBLIC, 6
