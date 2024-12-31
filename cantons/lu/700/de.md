@@ -3,1164 +3,531 @@ jurisdiction: "LU"
 number: "700"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/237076/de"
+version: "2025-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/700/versions/4331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11565"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 700
-Einführungsgesetz
-zum Bundesgesetz über den Umweltschutz
+700
+
+Einführungsgesetz<br>zum Bundesgesetz über den Umweltschutz
+
 (EGUSG)
-vom 30. März 1998 (Stand 1. März 2022)
+
+vom 30.03.1998 (Stand 01.01.2025)
 
 Der Grosse Rat des Kantons Luzern,
-gestützt auf die Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz
-(Umweltschutzgesetz) vom 7. Oktober 19831,
-nach Einsicht in die Botschaft des Regierungsrates vom 27. Juni 19972,
+
+gestützt auf die Artikel 36 und 65 Absatz 1 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz) vom 7. Oktober 1983[^1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 27. Juni 1997[^2],
+
 beschliesst:
 
-1 Allgemeine Zuständigkeitsordnung
-§ 1
+# 1 Allgemeine Zuständigkeitsordnung
 
-Kanton
-Der Kanton vollzieht das Umweltrecht des Bundes, soweit nicht die Gemeinden mit
-dem Vollzug beauftragt werden.
-1
+###### § 1 Kanton
 
-§ 2
-1
+<sup>1</sup> Der Kanton vollzieht das Umweltrecht des Bundes, soweit nicht die Gemeinden mit dem Vollzug beauftragt werden.
 
-Regierungsrat
-Der Regierungsrat hat die Aufsicht über den Vollzug des Umweltschutzes.
+###### § 2 Regierungsrat
 
-2
+<sup>1</sup> Der Regierungsrat hat die Aufsicht über den Vollzug des Umweltschutzes.
 
-Er erlässt Verordnungen, soweit sie für den Vollzug des Bundesrechts und dieses Gesetzes notwendig sind.
-3
+<sup>2</sup> Er erlässt Verordnungen, soweit sie für den Vollzug des Bundesrechts und dieses Gesetzes notwendig sind.
 
-Er bezeichnet die zuständige kantonale Behörde.
+<sup>3</sup> Er bezeichnet die zuständige kantonale Behörde.
 
-4
+<sup>4</sup> Er fördert die Zusammenarbeit mit andern Kantonen.
 
-Er fördert die Zusammenarbeit mit andern Kantonen.
+###### § 3 Gemeinden
 
-1
-2
+<sup>1</sup> Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist die zuständige Stelle der Gemeinde der Gemeinderat. Sie bezeichnet eine Umweltschutzstelle. \*
 
-*
+<sup>2</sup> Die Gemeinden suchen bei örtlichen Umweltproblemen in einem informellen Verfahren zuerst selber nach Lösungen. \*
 
-SR 814.01
-GR 1997 912
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+<sup>3</sup> Sie können von kantonalen Behörden zu Sachverhaltsabklärungen, Kontrollen und ähnlichem beigezogen werden.
+
+<sup>4</sup> Der Regierungsrat kann bestimmte Befugnisse den Gemeinden übertragen, wenn diese es beantragen und über die nötigen Voraussetzungen verfügen.
+
+###### § 4 Private
+
+<sup>1</sup> Die Behörden können Vollzugsaufgaben des Umweltrechts Privaten übertragen, insbesondere bei der Kontrolle und bei der Überwachung.
+
+# 2 Allgemeine Massnahmen des Kantons
+
+###### § 5 Umweltbeobachtung
+
+<sup>1</sup> Die zuständige kantonale Behörde beobachtet und überwacht nach den Anforderungen des Bundesrechts den Zustand und die Entwicklung der Umwelt sowie der natürlichen Ressourcen, wie Luft, Boden und Wasser, der Lebensräume und Lebensgemeinschaften.
+
+<sup>2</sup> Die Umweltbeobachtung dient der frühzeitigen Problemerkennung, der wirksamen und kostenorientierten Ausgestaltung von Massnahmen zum Schutz der Umwelt und der Erfolgskontrolle getroffener Massnahmen.
+
+<sup>3</sup> Die Umweltbeobachtung kann durch Messungen, Erhebungen, statistische Auswertungen, Modellrechnungen, Schätzverfahren und andere wissenschaftlich anerkannte Methoden erfolgen. Die Ergebnisse werden in Katastern, Inventaren, Kartenwerken oder Berichten festgehalten.
+
+###### § 6 Konzepte
+
+<sup>1</sup> Der Regierungsrat kann kantonale Behörden beauftragen, Konzepte zu erarbeiten.
+
+<sup>2</sup> Konzepte sollen aufgrund des aktuellen Zustands Massnahmen und das weitere Vorgehen aufzeigen.
+
+<sup>3</sup> Sie werden vom Regierungsrat genehmigt und allenfalls für kantonale Behörden als verbindlich erklärt.
+
+###### § 7 Förderung
+
+<sup>1</sup> Der Kanton kann Forschungsarbeiten in Auftrag geben oder unterstützen.
+
+<sup>2</sup> Er kann die Entwicklung von Anlagen und Verfahren, mit denen die Umweltbelastung vermindert werden kann, im Rahmen der verfügbaren Mittel fördern, sofern dies überwiegend im öffentlichen Interesse geschieht.
+
+<sup>3</sup> Er fördert Massnahmen, die ein umweltgerechtes Verhalten der Bevölkerung zum Ziel haben.
+
+###### § 8 Information und Beratung
+
+<sup>1</sup> Die kantonalen und kommunalen Behörden informieren die Öffentlichkeit periodisch über den Umweltschutz und den Stand der Umweltbelastung.
+
+<sup>2</sup> Die zuständige Behörde berät Behörden und Private. Sie empfiehlt Massnahmen zur Verminderung der Umweltbelastung.
+
+<sup>3</sup> Der Regierungsrat regelt den Austausch von Informationen.
+
+# 3 Luftreinhaltung
+
+## 3.1 Massnahmen im Baubewilligungsverfahren
+
+###### § 9
+
+<sup>1</sup> Die Gemeinden sorgen im Baubewilligungsverfahren dafür, dass die Vorschriften über die Emissionsbegrenzung bei neuen oder geänderten stationären Anlagen eingehalten werden.
+
+<sup>2</sup> Sie können von der Erstellerin oder vom Ersteller eine Emissionserklärung verlangen.
+
+<sup>3</sup> Steht fest oder ist zu erwarten, dass eine neue oder geänderte stationäre Anlage erhebliche Emissionen verursachen wird, können die Gemeinden von der Erstellerin oder vom Ersteller vor der Erteilung der Baubewilligung eine Immissionsprognose verlangen.
+
+<sup>4</sup> Der Regierungsrat bezeichnet in der Verordnung neue oder geänderte stationäre Anlagen, die erhebliche Luftverunreinigungen verursachen. Baugesuche für solche Anlagen sind der zuständigen kantonalen Behörde zur Stellungnahme zu unterbreiten.
+
+## 3.2 Massnahmen bei Feuerungsanlagen
+
+###### § 10 Aufgaben der Gemeinden
+
+<sup>1</sup> Die Gemeinden sorgen für die Kontrolle der Feuerungsanlagen. § 11 bleibt vorbehalten.
+
+<sup>2</sup> Bei Mängeln von Feuerungsanlagen oder andern Problemen ordnen die Gemeinden die notwendigen Massnahmen an.
+
+###### § 11 Aufgaben der kantonalen Behörden
+
+<sup>1</sup> Der Regierungsrat regelt die Organisation und die Ausrüstung der Feuerungskontrolle sowie die Ausbildung der Feuerungskontrolleurinnen und -kontrolleure.
+
+<sup>2</sup> Die zuständige kantonale Behörde
+
+- a. kontrolliert die Feuerungsanlagen, die der Regierungsrat bezeichnet, und ordnet die notwendigen Massnahmen an,
+- b. sorgt für die Weiterbildung der Kontrollpersonen,
+- c. überwacht die Kontrolltätigkeit in den Gemeinden,
+- d. führt und veröffentlicht ein Verzeichnis mit den im Kanton zur Feuerungskontrolle berechtigten Firmen und Personen.
+
+###### § 12 Ergänzendes Recht
+
+<sup>1</sup> Die Gemeinden können die Mindesthöhe von Kaminen bestimmen.
+
+<sup>2</sup> Der Regierungsrat kann Grenzwertverschärfungen aufgrund des Massnahmenplans nach § 13 festsetzen.
+
+## 3.3 Massnahmenplan bei Luftverunreinigungen
+
+###### § 13 Massnahmenplan bei Luftverunreinigungen
+
+<sup>1</sup> Der Regierungsrat erstellt in Zusammenarbeit mit den Gemeinden den Massnahmenplan bei Luftverunreinigungen.
+
+<sup>2</sup> Er sorgt für die Umsetzung des Massnahmenplans und für die dazu nötigen rechtlichen und organisatorischen Grundlagen. Er führt Erfolgskontrollen durch.
+
+<sup>3</sup> Er bezeichnet für die unmittelbar umsetzbaren Massnahmen die zuständige Behörde und legt einen Zeitplan fest.
+
+<sup>4</sup> Die Gemeinden setzen den Massnahmenplan in ihrem Kompetenzbereich um.
+
+###### § 14 Massnahmen
+
+<sup>1</sup> Die zuständige kantonale Behörde kann Grossemittenten, deren Anlagen mit Emissionen wie Stickoxiden (NOX) oder flüchtigen organischen Verbindungen (VOC) über den im Massnahmenplan festgelegten Emissionsfrachten liegen, zur Reduktion des Schadstoffausstosses verpflichten.
+
+###### § 15 Emissionsverbund
+
+<sup>1</sup> Hat die zuständige kantonale Behörde die Emissionsbegrenzungen verschärft, können die Inhaberinnen oder Inhaber von Emissionsquellen, die von der Verschärfung betroffen sind, mit Zustimmung der zuständigen kantonalen Behörde einen Emissionsverbund bilden.
+
+<sup>2</sup> Bei einem Emissionsverbund wird nicht die Emission der einzelnen Anlage beurteilt, sondern die Summe aller Emissionen aus dem Verbund.
+
+<sup>3</sup> Die zuständige kantonale Behörde stimmt dem Verbund zu, wenn
+
+- a. der gesamte Ausstoss der betreffenden Schadstoffe mindestens 15 Prozent tiefer ist als die Summe der zulässigen Emissionen der einzelnen Emissionsquellen,
+- b. der Verbund gleiche oder ähnliche Schadstoffe betrifft,
+- c. die Emissionsquellen in einem für die Lufthygiene relevanten räumlichen Zusammenhang stehen,
+- d. die Kontrolle der Emissionen gewährleistet ist und
+- e. der Verbund nicht zu einer übermässigen regionalen Ballung von Emissionen führt.
+
+<sup>4</sup> Sie kann ihre Zustimmung zum Verbund entziehen, wenn die Bedingungen dafür nicht mehr gegeben sind.
+
+# 4 Lärmschutz
+
+###### § 16 Aufgaben der Gemeinden
+
+<sup>1</sup> Die Gemeinden ergreifen die notwendigen Massnahmen gegen schädlichen oder lästigen Lärm, soweit dieser nicht von Anlagen im Sinn des Umweltschutzgesetzes[^3] ausgeht.
+
+<sup>2</sup> Sie vollziehen unter Vorbehalt von § 17 die bundesrechtlichen Vorschriften über
+
+- a. die Errichtung und Änderung ortsfester Anlagen,
+- b. die Baubewilligung in lärmbelasteten Gebieten,
+- c. den Schallschutz an neuen Gebäuden und bei wesentlichen Umbauten.
+
+<sup>3</sup> Sie stellen Gesuche um Bewilligung der Erschliessung von Bauzonen und von Bau-, Gestaltungs- und Bebauungsplänen in lärmbelasteten Gebieten sowie Gesuche um Bewilligung der Errichtung oder Änderung ortsfester Anlagen der zuständigen kantonalen Behörde zur Stellungnahme zu.
+
+<sup>4</sup> Sie begrenzen und kontrollieren die Emissionen neuer oder wesentlich geänderter Anlagen.
+
+###### § 17 Aufgaben der zuständigen kantonalen Behörde
+
+<sup>1</sup> Die zuständige kantonale Behörde
+
+- a. gewährt im Einzelfall Erleichterungen bei der Errichtung oder Sanierung ortsfester Anlagen und beim Schallschutz an neuen Gebäuden,
+- b. bewilligt Ausnahmen bei der Erschliessung von Bauzonen,
+- c. erteilt die Zustimmung für Baubewilligungen in lärmbelasteten Gebieten, soweit sie im Bundesrecht vorgesehen ist,
+- d. verschärft die Anforderungen an den Schallschutz bei neuen Gebäuden,
+- e. ordnet die Empfindlichkeitsstufen im Einzelfall zu,
+- f. vollzieht die bundesrechtlichen Vorschriften über den Schutz des Publikums vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen an Veranstaltungen.
+
+<sup>2</sup> Sie ordnet die Sanierung bestehender ortsfester Anlagen an.
+
+###### § 18 Aufgaben der Strassenverwaltungsbehörden
+
+<sup>1</sup> Bei der Errichtung oder Änderung von Strassenverkehrsanlagen sorgt die Strassenverwaltungsbehörde für die Einhaltung der Vorschriften gegen den Lärm. Sie führt auch die Sanierung bestehender Verkehrsanlagen durch und vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden.
+
+###### § 19 \* Aufgaben des Regierungsrates
+
+<sup>1</sup> Der Regierungsrat erstellt Mehrjahrespläne für sanierungsbedürftige Strassen oder Strassenabschnitte. Ziel ist, die von Strassenverkehrsanlagen verursachten Lärmimmissionen so zu reduzieren, dass sie den Vorschriften des Umweltschutzrechtes genügen. Die Mehrjahrespläne und das Programm Gesamtmobilität gemäss Strassengesetz vom 21. März 1995[^4] sind aufeinander abzustimmen. \*
+
+<sup>2</sup> Die Gemeinden melden sanierungsbedürftige Gemeindestrassen oder Abschnitte davon, die in die Mehrjahrespläne aufgenommen werden sollen.
+
+<sup>3</sup> Die Erarbeitung und Bewilligung der Projekte zur Sanierung von Strassen oder Strassenabschnitten richtet sich nach der für den Strassenbau und -unterhalt geltenden Zuständigkeitsordnung.
+
+###### § 20 Kostentragung
+
+<sup>1</sup> Die Kosten für Luftschadstoff- und Lärmermittlungen und für Emissionsbegrenzungen bei neuen oder geänderten Strassenverkehrsanlagen sowie für Sanierungs- und Schallschutzmassnahmen bei bestehenden Strassenverkehrsanlagen tragen die Gemeinden bei Gemeindestrassen und der Kanton bei Kantonsstrassen. Die §§ 83 und 83a des Strassengesetzes[^5] sind anzuwenden. \*
+
+<sup>2</sup> Bei Schallschutzmassnahmen an Gebäuden sind die Kosten für die gesetzlich vorgeschriebenen Wärmedämmungen von dieser Regelung ausgenommen.
+
+<sup>3</sup> Die Beiträge des Bundes an die Kosten bei Gemeindestrassen werden den Gemeinden nach Massgabe der Mehrjahrespläne vergütet. \*
+
+# 5 Abfallbewirtschaftung
+
+## 5.1 Allgemeine Bestimmungen
+
+###### § 21 Planung
+
+<sup>1</sup> Dem Regierungsrat obliegt die Abfallplanung. Er gibt den Betroffenen die Möglichkeit, sich in einer Vernehmlassung zu seiner Planung zu äussern.
+
+###### § 22 Einzugsgebiete, Zuweisung
+
+<sup>1</sup> Der Regierungsrat kann nach Anhören der Betroffenen für Abfallanlagen Einzugsgebiete festlegen und Abfälle bestimmten Anlagen zuweisen.
+
+###### § 23 Aufgaben der Gemeinden
+
+<sup>1</sup> Die Gemeinden entsorgen die Siedlungsabfälle und sorgen für die Errichtung und den Betrieb der erforderlichen Anlagen zu deren Verwertung und Behandlung.
+
+<sup>2</sup> Jede Gemeinde erlässt ein Reglement über die Abfallentsorgung. Das Reglement kann dem zuständigen Departement vor seinem Erlass freiwillig zur Vorprüfung eingereicht werden. Die Vorprüfung ist gebührenpflichtig. \*
+
+<sup>3</sup> Die Gemeinden können die Inhaberinnen und Inhaber von Siedlungsabfällen verpflichten, diese einer bestimmten Sammelstelle oder Anlage zur Verwertung oder Behandlung zuzuführen.
+
+<sup>4</sup> Kann die Inhaberin oder der Inhaber von Abfällen nicht ermittelt werden oder ist sie oder er zahlungsunfähig, tragen die Gemeinden die Entsorgungskosten.
+
+###### § 24 Übrige Abfälle, Sonderabfälle
+
+<sup>1</sup> Der Regierungsrat trifft bei den übrigen Abfällen und bei Altautos die notwendigen Massnahmen.
+
+<sup>2</sup> Die zuständige kantonale Behörde verfügt und kontrolliert die Bewilligungen und Massnahmen im Bereich der Sonderabfälle.
+
+###### § 25 Projektbewilligung für Deponien und Abfallanlagen
+
+<sup>1</sup> Projekte von Deponien und Anlagen zur thermischen Behandlung von Abfällen bedürfen einer Bewilligung des Regierungsrates. Mit dieser Bewilligung werden zugleich alle erforderlichen Bewilligungen kantonaler Behörden, wie des Raumplanungs-, des Forst-, des Verkehrs-, des Wasser-, des Strassen- und des Gewässerschutzrechts, sowie das Enteignungsrecht nach dem kantonalen Enteignungsgesetz vom 29. Juni 1970[^6] erteilt.
+
+<sup>2</sup> Der Regierungsrat regelt das Bewilligungsverfahren in der Verordnung.
+
+<sup>3</sup> Erfordern andere Abfallanlagen eine Projektbewilligung, wird diese durch die Gemeinde erteilt.
+
+###### § 26 Baubewilligung für Deponien und Anlagen zur thermischen Behandlung von Abfällen
+
+<sup>1</sup> Für die Erteilung von Baubewilligungen für Deponien und Anlagen zur thermischen Behandlung von Abfällen sind die Gemeinden zuständig.
+
+<sup>2</sup> Verzögert eine Gemeinde nach Ablauf der Einsprachefrist den Entscheid über das Baugesuch über Gebühr, setzt der Regierungsrat der Gemeinde auf Antrag der Gesuchstellerin oder des Gesuchstellers für den Erlass des Entscheids eine angemessene Frist.
+
+<sup>3</sup> Nach unbenutztem Ablauf dieser Frist befindet der Regierungsrat anstelle der Gemeinde über das Baugesuch.
+
+###### § 27 Betriebsbewilligung für Abfallanlagen und Deponien \*
+
+<sup>1</sup> Bevor Abfallanlagen, in denen jährlich mehr als 100 Tonnen Abfälle entsorgt werden, sowie Deponien ihren Betrieb aufnehmen, muss dafür eine Betriebsbewilligung von der zuständigen kantonalen Behörde eingeholt werden. \*
+
+<sup>2</sup> Die Betriebsbewilligung ist auf höchstens fünf Jahre befristet. Sie kann auf Gesuch verlängert werden. \*
+
+###### § 28 Kontrolle
+
+<sup>1</sup> Die zuständige kantonale Behörde beaufsichtigt die Entsorgung der Abfälle und den Betrieb der Abfallanlagen.
+
+###### § 29 Deponienachsorge
+
+<sup>1</sup> Die zuständige kantonale Behörde bewilligt und kontrolliert die Massnahmen für die Deponienachsorge und verfügt die finanzielle Sicherstellung. Sie entscheidet über den Zeitpunkt der Beendigung der Nachsorge.
+
+###### § 30 Kosten der Gemeinden
+
+<sup>1</sup> Die Gemeinden finanzieren ihre Aufgaben im Abfallwesen mit kostendeckenden Gebühren, die in ihren Reglementen über die Abfallentsorgung festzulegen und verursachergerecht zu bemessen sind. Einen Teil der gesamten Kosten können sie über eine Grundgebühr decken.
+
+<sup>2</sup> Die Gebühren sind so zu bemessen, dass sie die gesamten Kosten der Abfallbewirtschaftung wie Erstellung, Betrieb, Unterhalt, Erweiterung, Ersatz, Abschluss und Nachsorge der Abfallanlagen und des Sammeldienstes sowie die Öffentlichkeitsarbeit und die Administration decken und eine angemessene Verzinsung und Abschreibung des Anlagekapitals ermöglichen.
+
+## 5.2 Sanierung von Deponien und anderen durch Abfälle belasteten Standorten
+
+###### § 31 Sanierung
+
+<sup>1</sup> Die zuständige kantonale Behörde entscheidet nach Anhören der betroffenen Gemeinden über Untersuchung, Sanierungsbedarf, Sanierungsprojekt, Sanierung und Überwachung von Deponien und anderen durch Abfälle belasteten Standorten sowie über weitere geeignete Massnahmen.
+
+<sup>2</sup> Der Regierungsrat erlässt die Verfügung über die Kostenverteilung.
+
+###### § 32 Beiträge
+
+<sup>1</sup> Der Kanton leistet im Rahmen der verfügbaren Mittel Beiträge an die anrechenbaren Sanierungskosten, wenn die Sanierung umweltverträglich und wirtschaftlich ist, dem Stand der Technik entspricht und wenn
+
+- a. die Verursacherinnen oder die Verursacher nach Bundesrecht keine Kosten der Untersuchung und Sanierung übernehmen müssen oder
+- b. \* …
+- c. eine Deponie oder ein Standort zu sanieren ist, wo zu einem wesentlichen Teil Siedlungsabfälle abgelagert worden sind.
+
+<sup>2</sup> Der Regierungsrat regelt das Verfahren und die Höhe der Beiträge sowie die anrechenbaren Sanierungskosten.
+
+###### § 32a \* Ausfallkosten
+
+<sup>1</sup> Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie zahlungsunfähig, tragen die Gemeinden deren Anteil an den anrechenbaren Sanierungskosten (Ausfallkosten).
+
+<sup>2</sup> Für die Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als Verursacherinnen zu tragen haben, erheben die Gemeinden eine Sonderabgabe pro steuerpflichtige Person (natürliche und juristische Personen). Die Höhe der Sonderabgabe richtet sich nach den Ausfallkosten im ganzen Kanton. Die Erhebung der Sonderabgabe wird bis Ende Dezember 2026 befristet. \*
+
+<sup>3</sup> Der Regierungsrat regelt das Nähere in der Verordnung.
+
+# 6 Bodenschutz
+
+###### § 33 Umgang mit dem Boden
+
+<sup>1</sup> Natürlich gewachsener Boden, der abgetragen wird, soll grundsätzlich wieder als Boden verwendet werden. Er ist Ersatzprodukten vorzuziehen.
+
+###### § 34 Massnahmen
+
+<sup>1</sup> Die zuständige kantonale Behörde verfügt die notwendigen Massnahmen bezüglich der Erhaltung der Bodenfruchtbarkeit, der Bewirtschaftung und der Nutzung des Bodens sowie der Wiederherstellung der Nutzbarkeit.
+
+<sup>2</sup> Der Regierungsrat regelt das Vorgehen und die Art der Massnahmen soweit notwendig in der Verordnung.
+
+<sup>3</sup> Er kann den Vollzug einzelner Massnahmen den Gemeinden übertragen.
+
+# 7 Umweltgefährdende Stoffe und Organismen
+
+###### § 35
+
+<sup>1</sup> Der Regierungsrat regelt den Vollzug im Bereich der umweltgefährdenden Stoffe.
+
+<sup>2</sup> Er regelt die notwendige Organisation und den Vollzug im Bereich der umweltgefährdenden Organismen. Er kann eine beratende Kommission einsetzen.
+
+# 8 Katastrophenschutz
+
+###### § 36 Allgemeine Bestimmungen
+
+<sup>1</sup> Der Regierungsrat regelt das Verfahren bei der Ergreifung von Massnahmen, die für den Schutz der Menschen und der Umwelt vor schweren Schädigungen durch ausserordentliche Ereignisse notwendig sind, soweit dieses nicht durch Bundesrecht geordnet ist.
+
+<sup>2</sup> Er erlässt Vorschriften über Organisation, Ausrüstung, Ausbildung, Einsatz und Kosten der Strahlen-, Bio-, Chemie- und Ölwehren (ABC-Wehren). \*
+
+<sup>3</sup> Er regelt in der Verordnung die notwendige Koordination und bezeichnet die Meldestelle.
+
+###### § 37 Aufgaben
+
+<sup>1</sup> Die nötigen Massnahmen in Zusammenarbeit mit der Polizei und der zuständigen kantonalen Behörde ​trifft: \*
+
+- a. \* bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch atomare Strahlen die A-Wehr (Strahlenwehr),
+- b. \* bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch biologische Agenzien die B-Wehr (Biowehr),
+- c. \* bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch chemische Stoffe, Mineralöl oder Treibstoffe die C-Wehr (Chemie- und Ölwehr).
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Die Gemeinden übernehmen den Ersteinsatz und kleinere Ölwehreinsätze.
+
+<sup>4</sup> Untersuchungs- und Sanierungsmassnahmen, welche die ABC-Wehren nicht durchführen können, sind Dritten zu übertragen. \*
+
+###### § 38 Finanzierung
+
+<sup>1</sup> Die Kosten für Ausrüstung, Ausbildung und Unterhalt der kantonalen Stützpunkte der ABC-Wehren trägt der Kanton. \*
+
+<sup>2</sup> Die Kosten für die Erstausrüstung der Ölwehren der Ortsfeuerwehren trägt der Kanton. Die Ausbildung und den Unterhalt bei Ölwehren und die Ausbildung bei Chemie- und Strahlenwehren der Ortsfeuerwehren tragen die Gemeinden.
+
+###### § 39 Einsatzkosten
+
+<sup>1</sup> Die Verursacherin oder der Verursacher trägt die Kosten des Einsatzes der ABC-Wehren und leistet als Beitrag an die Ausrüstungs-, Unterhalts- und Ausbildungskosten eine Gebühr, deren Höhe vom Regierungsrat aufgrund der tatsächlichen Aufwendungen festgelegt wird. \*
+
+<sup>2</sup> Kann die Verursacherin oder der Verursacher nicht ermittelt werden oder ist sie oder er zahlungsunfähig, tragen die Gemeinden ihre Kosten und der Kanton seine Kosten, sofern ein Stützpunkt im Einsatz war.
+
+<sup>3</sup> Die Kosten von Einsätzen der ABC-Wehren auf National- und Kantonsstrassen werden, wenn die Verursacherin oder der Verursacher nicht ermittelt werden kann oder zahlungsunfähig ist, der Strassenrechnung des Kantons belastet. \*
+
+# 9 Lenkungsabgaben
+
+###### § 40
+
+<sup>1</sup> Der Regierungsrat regelt den Vollzug bundesrechtlich festgelegter Lenkungsabgaben.
+
+# 10 Verschiedene Bestimmungen
+
+###### § 41 Vollzugsinstrumente
+
+<sup>1</sup> Im Vollzug können die Behörden mittels Verfügung, Vertrag, Branchenabkommen, Anerkennung einer Zertifizierung und ähnlicher Instrumente handeln.
+
+###### § 42 Bearbeitungszeit
+
+<sup>1</sup> Der Regierungsrat legt in einer Verordnung die Zeitspanne fest, welche die kantonalen und kommunalen Behörden zur Bearbeitung von Gesuchen, Anfragen und Eingaben sowie zur Erarbeitung von Stellungnahmen einzuhalten haben.
+
+<sup>2</sup> Er regelt in der Verordnung die Sanktionen für den Fall, dass die Bearbeitungszeit nicht eingehalten wird. Mögliche Sanktionen sind insbesondere:
+
+- a. organisatorische Massnahmen,
+- b. Disziplinarmassnahmen,
+- c. Schadenersatzleistungen,
+- d. Interpretation der fehlenden Aussage als Zustimmung.
+
+###### § 43 Umweltverträglichkeitsprüfung
+
+<sup>1</sup> Der Regierungsrat regelt das Verfahren der Umweltverträglichkeitsprüfung und bestimmt die zuständige Prüfbehörde, soweit dies das Bundesrecht zulässt.
+
+<sup>2</sup> Sofern nicht ausdrücklich etwas anderes geregelt ist, gilt die Einsprachebefugnis nach dem Planungs- und Baugesetz vom 7. März 1989[^7]. Verwaltungsgerichtsbeschwerde kann beim Kantonsgericht[^8] nur einreichen, wer rechtzeitig Einsprache erhoben hat.
+
+<sup>3</sup> Der Regierungsrat regelt die öffentliche Auflage und die Fristen des Verfahrens.
+
+<sup>4</sup> Im Rahmen des Verfahrens wird auch die Übereinstimmung mit dem kantonalen und dem kommunalen Umweltrecht überprüft.
+
+###### § 44 Gebühren
+
+<sup>1</sup> Der Kanton und die Gemeinden beziehen Gebühren für Bewilligungen, Kontrollen und besondere Dienstleistungen nach dem Umweltrecht. Die Ansätze sind in einer Gebührenordnung festzulegen.
+
+###### § 44a \* Abgabe für Deponien und Materialentnahmestellen
+
+<sup>1</sup> Für die Ablagerung von Abfällen auf Deponien entrichten die Inhaberinnen und Inhaber einer Deponie dem Kanton eine Abgabe von maximal 1 Franken pro Tonne Material. Für die Ablagerung von unverschmutztem Aushub- und Ausbruchmaterial entrichten die Inhaberinnen und Inhaber einer Deponie oder einer Materialentnahmestelle dem Kanton eine Abgabe von maximal 50 Rappen pro Tonne Material.
+
+<sup>2</sup> Der Regierungsrat regelt das Nähere, insbesondere die Höhe der Abgaben, in der Verordnung und berücksichtigt dabei die Marktgegebenheiten für das Ablagern von Abfällen sowie von unverschmutztem Aushub- und Ausbruchmaterial.
+
+###### § 45 \* Öffentlich-rechtliche Eigentumsbeschränkungen
+
+<sup>1</sup> Verfügen die zuständigen kantonalen Behörden öffentlich-rechtliche Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^9], so sind diese im Grundbuch anzumerken.
+
+###### § 46 Sicherstellung
+
+<sup>1</sup> Zur Sicherstellung der Erfüllung der an eine Bewilligung geknüpften Bedingungen und Auflagen kann die Bewilligungsbehörde eine angemessene Kaution (z.B. Abschluss einer Versicherung, Bankgarantie) verlangen.
+
+<sup>2</sup> Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie durchgeführt werden muss, ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit der Kostenverfügung. \*
+
+###### § 47 Strafen
+
+<sup>1</sup> Mit Busse bis zu 100 000 Franken wird bestraft, wer \*
+
+- a. Kontrollen durch die zuständigen Organe erschwert oder verunmöglicht,
+- b. Einzelverfügungen nicht befolgt, die gestützt auf dieses Gesetz oder die Verordnungen dazu erlassen werden,
+- c. als Betreiberin oder Betreiber einer Entsorgungsanlage die Übernahmepflicht verletzt,
+- d. ohne Bewilligung eine Anlage nach § 25 Absätze 1 und 3 oder § 27 Absatz 1 betreibt.
+
+<sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
+
+<sup>3</sup> Bei Widerhandlungen, die im Geschäftsbetrieb einer juristischen Person oder einer Personengesellschaft begangen werden, sind die handelnden Organe oder Gesellschafterinnen und Gesellschafter zu bestrafen.
+
+<sup>4</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes.
+
+###### § 48 Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide über Entschädigungen und Gebühren ist die Einsprache im Sinn des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^10] und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht steht auch die Ermessenskontrolle zu.
+
+<sup>2</sup> Bei allen anderen Entscheiden richtet sich das Beschwerdeverfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^11].
+
+# 11 Schlussbestimmungen
+
+###### § 49 Anpassungen
+
+<sup>1</sup> Die Gemeinden erlassen innert drei Jahren nach Inkrafttreten dieses Gesetzes ein Reglement über die Abfallentsorgung, das dem neuen Recht entspricht.
+
+###### § 50 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom 6. März 1989[^12] wird aufgehoben.
+
+###### § 51 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten[^13].
+
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum[^14].
 
 K 1998 894 | G 1998 521
 
-2
-
-Nr. 700
-
-§ 3
-
-Gemeinden
-Sofern die Gemeinde in ihren rechtsetzenden Erlassen nichts anderes geregelt hat, ist
-die zuständige Stelle der Gemeinde der Gemeinderat. Sie bezeichnet eine Umweltschutzstelle. *
-1
-
-2
-
-Die Gemeinden suchen bei örtlichen Umweltproblemen in einem informellen Verfahren zuerst selber nach Lösungen. *
-3
-
-Sie können von kantonalen Behörden zu Sachverhaltsabklärungen, Kontrollen und
-ähnlichem beigezogen werden.
-4
-
-Der Regierungsrat kann bestimmte Befugnisse den Gemeinden übertragen, wenn diese
-es beantragen und über die nötigen Voraussetzungen verfügen.
-
-§ 4
-
-Private
-Die Behörden können Vollzugsaufgaben des Umweltrechts Privaten übertragen, insbesondere bei der Kontrolle und bei der Überwachung.
-1
-
-2 Allgemeine Massnahmen des Kantons
-§ 5
-
-Umweltbeobachtung
-Die zuständige kantonale Behörde beobachtet und überwacht nach den Anforderungen
-des Bundesrechts den Zustand und die Entwicklung der Umwelt sowie der natürlichen
-Ressourcen, wie Luft, Boden und Wasser, der Lebensräume und Lebensgemeinschaften.
-1
-
-2
-
-Die Umweltbeobachtung dient der frühzeitigen Problemerkennung, der wirksamen und
-kostenorientierten Ausgestaltung von Massnahmen zum Schutz der Umwelt und der Erfolgskontrolle getroffener Massnahmen.
-3
-
-Die Umweltbeobachtung kann durch Messungen, Erhebungen, statistische Auswertungen, Modellrechnungen, Schätzverfahren und andere wissenschaftlich anerkannte Methoden erfolgen. Die Ergebnisse werden in Katastern, Inventaren, Kartenwerken oder
-Berichten festgehalten.
-
-§ 6
-1
-
-Konzepte
-Der Regierungsrat kann kantonale Behörden beauftragen, Konzepte zu erarbeiten.
-
-2
-
-Konzepte sollen aufgrund des aktuellen Zustands Massnahmen und das weitere Vorgehen aufzeigen.
-3
-
-Sie werden vom Regierungsrat genehmigt und allenfalls für kantonale Behörden als
-verbindlich erklärt.
-
-Nr. 700
-
-3
-
-§ 7
-1
-
-Förderung
-Der Kanton kann Forschungsarbeiten in Auftrag geben oder unterstützen.
-
-2
-
-Er kann die Entwicklung von Anlagen und Verfahren, mit denen die Umweltbelastung
-vermindert werden kann, im Rahmen der verfügbaren Mittel fördern, sofern dies überwiegend im öffentlichen Interesse geschieht.
-3
-
-Er fördert Massnahmen, die ein umweltgerechtes Verhalten der Bevölkerung zum Ziel
-haben.
-
-§ 8
-
-Information und Beratung
-Die kantonalen und kommunalen Behörden informieren die Öffentlichkeit periodisch
-über den Umweltschutz und den Stand der Umweltbelastung.
-1
-
-2
-
-Die zuständige Behörde berät Behörden und Private. Sie empfiehlt Massnahmen zur
-Verminderung der Umweltbelastung.
-3
-
-Der Regierungsrat regelt den Austausch von Informationen.
-
-3 Luftreinhaltung
-3.1 Massnahmen im Baubewilligungsverfahren
-§ 9
-1
-
-Die Gemeinden sorgen im Baubewilligungsverfahren dafür, dass die Vorschriften über
-die Emissionsbegrenzung bei neuen oder geänderten stationären Anlagen eingehalten
-werden.
-2
-
-Sie können von der Erstellerin oder vom Ersteller eine Emissionserklärung verlangen.
-
-3
-
-Steht fest oder ist zu erwarten, dass eine neue oder geänderte stationäre Anlage erhebliche Emissionen verursachen wird, können die Gemeinden von der Erstellerin oder vom
-Ersteller vor der Erteilung der Baubewilligung eine Immissionsprognose verlangen.
-4
-
-Der Regierungsrat bezeichnet in der Verordnung neue oder geänderte stationäre Anlagen, die erhebliche Luftverunreinigungen verursachen. Baugesuche für solche Anlagen
-sind der zuständigen kantonalen Behörde zur Stellungnahme zu unterbreiten.
-
-4
-
-Nr. 700
-
-3.2 Massnahmen bei Feuerungsanlagen
-§ 10
-
-Aufgaben der Gemeinden
-Die Gemeinden sorgen für die Kontrolle der Feuerungsanlagen. § 11 bleibt vorbehalten.
-1
-
-2
-
-Bei Mängeln von Feuerungsanlagen oder andern Problemen ordnen die Gemeinden die
-notwendigen Massnahmen an.
-
-§ 11
-
-Aufgaben der kantonalen Behörden
-Der Regierungsrat regelt die Organisation und die Ausrüstung der Feuerungskontrolle
-sowie die Ausbildung der Feuerungskontrolleurinnen und -kontrolleure.
-1
-
-2
-
-Die zuständige kantonale Behörde
-a.
-kontrolliert die Feuerungsanlagen, die der Regierungsrat bezeichnet, und ordnet
-die notwendigen Massnahmen an,
-b.
-sorgt für die Weiterbildung der Kontrollpersonen,
-c.
-überwacht die Kontrolltätigkeit in den Gemeinden,
-d.
-führt und veröffentlicht ein Verzeichnis mit den im Kanton zur Feuerungskontrolle berechtigten Firmen und Personen.
-
-§ 12
-1
-
-Ergänzendes Recht
-Die Gemeinden können die Mindesthöhe von Kaminen bestimmen.
-
-2
-
-Der Regierungsrat kann Grenzwertverschärfungen aufgrund des Massnahmenplans
-nach § 13 festsetzen.
-
-3.3 Massnahmenplan bei Luftverunreinigungen
-§ 13
-
-Massnahmenplan bei Luftverunreinigungen
-Der Regierungsrat erstellt in Zusammenarbeit mit den Gemeinden den Massnahmenplan bei Luftverunreinigungen.
-1
-
-2
-
-Er sorgt für die Umsetzung des Massnahmenplans und für die dazu nötigen rechtlichen
-und organisatorischen Grundlagen. Er führt Erfolgskontrollen durch.
-3
-
-Er bezeichnet für die unmittelbar umsetzbaren Massnahmen die zuständige Behörde
-und legt einen Zeitplan fest.
-4
-
-Die Gemeinden setzen den Massnahmenplan in ihrem Kompetenzbereich um.
-
-Nr. 700
-
-5
-
-§ 14
-
-Massnahmen
-Die zuständige kantonale Behörde kann Grossemittenten, deren Anlagen mit Emissionen wie Stickoxiden (NOX) oder flüchtigen organischen Verbindungen (VOC) über den
-im Massnahmenplan festgelegten Emissionsfrachten liegen, zur Reduktion des Schadstoffausstosses verpflichten.
-1
-
-§ 15
-
-Emissionsverbund
-Hat die zuständige kantonale Behörde die Emissionsbegrenzungen verschärft, können
-die Inhaberinnen oder Inhaber von Emissionsquellen, die von der Verschärfung betroffen sind, mit Zustimmung der zuständigen kantonalen Behörde einen Emissionsverbund
-bilden.
-1
-
-2
-
-Bei einem Emissionsverbund wird nicht die Emission der einzelnen Anlage beurteilt,
-sondern die Summe aller Emissionen aus dem Verbund.
-3
-
-Die zuständige kantonale Behörde stimmt dem Verbund zu, wenn
-a.
-der gesamte Ausstoss der betreffenden Schadstoffe mindestens 15 Prozent tiefer
-ist als die Summe der zulässigen Emissionen der einzelnen Emissionsquellen,
-b.
-der Verbund gleiche oder ähnliche Schadstoffe betrifft,
-c.
-die Emissionsquellen in einem für die Lufthygiene relevanten räumlichen Zusammenhang stehen,
-d.
-die Kontrolle der Emissionen gewährleistet ist und
-e.
-der Verbund nicht zu einer übermässigen regionalen Ballung von Emissionen
-führt.
-4
-Sie kann ihre Zustimmung zum Verbund entziehen, wenn die Bedingungen dafür nicht
-mehr gegeben sind.
-
-4 Lärmschutz
-§ 16
-
-Aufgaben der Gemeinden
-Die Gemeinden ergreifen die notwendigen Massnahmen gegen schädlichen oder lästigen Lärm, soweit dieser nicht von Anlagen im Sinn des Umweltschutzgesetzes3 ausgeht.
-1
-
-2
-
-Sie vollziehen unter Vorbehalt von § 17 die bundesrechtlichen Vorschriften über
-a.
-die Errichtung und Änderung ortsfester Anlagen,
-b.
-die Baubewilligung in lärmbelasteten Gebieten,
-c.
-den Schallschutz an neuen Gebäuden und bei wesentlichen Umbauten.
-
-3
-
-SR 814.01
-
-6
-
-Nr. 700
-
-3
-
-Sie stellen Gesuche um Bewilligung der Erschliessung von Bauzonen und von Bau-,
-Gestaltungs- und Bebauungsplänen in lärmbelasteten Gebieten sowie Gesuche um Bewilligung der Errichtung oder Änderung ortsfester Anlagen der zuständigen kantonalen
-Behörde zur Stellungnahme zu.
-4
-
-Sie begrenzen und kontrollieren die Emissionen neuer oder wesentlich geänderter Anlagen.
-
-§ 17
-
-Aufgaben der zuständigen kantonalen Behörde
-Die zuständige kantonale Behörde
-a.
-gewährt im Einzelfall Erleichterungen bei der Errichtung oder Sanierung ortsfester Anlagen und beim Schallschutz an neuen Gebäuden,
-b.
-bewilligt Ausnahmen bei der Erschliessung von Bauzonen,
-c.
-erteilt die Zustimmung für Baubewilligungen in lärmbelasteten Gebieten, soweit
-sie im Bundesrecht vorgesehen ist,
-d.
-verschärft die Anforderungen an den Schallschutz bei neuen Gebäuden,
-e.
-ordnet die Empfindlichkeitsstufen im Einzelfall zu,
-f.
-vollzieht die bundesrechtlichen Vorschriften über den Schutz des Publikums vor
-gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen an Veranstaltungen.
-2
-Sie ordnet die Sanierung bestehender ortsfester Anlagen an.
-1
-
-§ 18
-
-Aufgaben der Strassenverwaltungsbehörden
-Bei der Errichtung oder Änderung von Strassenverkehrsanlagen sorgt die Strassenverwaltungsbehörde für die Einhaltung der Vorschriften gegen den Lärm. Sie führt auch die
-Sanierung bestehender Verkehrsanlagen durch und vollzieht die Schallschutzmassnahmen an bestehenden Gebäuden.
-1
-
-§ 19 *
-
-Aufgaben des Regierungsrates
-Der Regierungsrat erstellt Mehrjahrespläne für sanierungsbedürftige Strassen oder
-Strassenabschnitte. Ziel ist, die von Strassenverkehrsanlagen verursachten Lärmimmissionen so zu reduzieren, dass sie den Vorschriften des Umweltschutzrechtes genügen.
-Die Mehrjahrespläne und das Bauprogramm für die Kantonsstrassen gemäss Strassengesetz vom 21. März 19954 sind aufeinander abzustimmen.
-1
-
-2
-
-Die Gemeinden melden sanierungsbedürftige Gemeindestrassen oder Abschnitte davon, die in die Mehrjahrespläne aufgenommen werden sollen.
-3
-
-Die Erarbeitung und Bewilligung der Projekte zur Sanierung von Strassen oder
-Strassenabschnitten richtet sich nach der für den Strassenbau und -unterhalt geltenden
-Zuständigkeitsordnung.
-
-4
-
-SRL Nr. 755
-
-Nr. 700
-
-7
-
-§ 20
-
-Kostentragung
-Die Kosten für Luftschadstoff- und Lärmermittlungen und für Emissionsbegrenzungen
-bei neuen oder geänderten Strassenverkehrsanlagen sowie für Sanierungs- und Schallschutzmassnahmen bei bestehenden Strassenverkehrsanlagen tragen die Gemeinden bei
-Gemeindestrassen und der Kanton bei Kantonsstrassen. Die §§ 83 und 83a des Strassengesetzes5 sind anzuwenden. *
-1
-
-2
-
-Bei Schallschutzmassnahmen an Gebäuden sind die Kosten für die gesetzlich vorgeschriebenen Wärmedämmungen von dieser Regelung ausgenommen.
-3
-
-Die Beiträge des Bundes an die Kosten bei Gemeindestrassen werden den Gemeinden
-nach Massgabe der Mehrjahrespläne vergütet. *
-
-5 Abfallbewirtschaftung
-5.1 Allgemeine Bestimmungen
-§ 21
-
-Planung
-Dem Regierungsrat obliegt die Abfallplanung. Er gibt den Betroffenen die Möglichkeit, sich in einer Vernehmlassung zu seiner Planung zu äussern.
-1
-
-§ 22
-
-Einzugsgebiete, Zuweisung
-Der Regierungsrat kann nach Anhören der Betroffenen für Abfallanlagen Einzugsgebiete festlegen und Abfälle bestimmten Anlagen zuweisen.
-1
-
-§ 23
-
-Aufgaben der Gemeinden
-Die Gemeinden entsorgen die Siedlungsabfälle und sorgen für die Errichtung und den
-Betrieb der erforderlichen Anlagen zu deren Verwertung und Behandlung.
-1
-
-2
-
-Jede Gemeinde erlässt ein Reglement über die Abfallentsorgung. Das Reglement kann
-dem zuständigen Departement vor seinem Erlass freiwillig zur Vorprüfung eingereicht
-werden. Die Vorprüfung ist gebührenpflichtig. *
-3
-
-Die Gemeinden können die Inhaberinnen und Inhaber von Siedlungsabfällen verpflichten, diese einer bestimmten Sammelstelle oder Anlage zur Verwertung oder Behandlung
-zuzuführen.
-4
-
-Kann die Inhaberin oder der Inhaber von Abfällen nicht ermittelt werden oder ist sie
-oder er zahlungsunfähig, tragen die Gemeinden die Entsorgungskosten.
-
-5
-
-SRL Nr. 755
-
-8
-
-Nr. 700
-
-§ 24
-
-Übrige Abfälle, Sonderabfälle
-Der Regierungsrat trifft bei den übrigen Abfällen und bei Altautos die notwendigen
-Massnahmen.
-1
-
-2
-
-Die zuständige kantonale Behörde verfügt und kontrolliert die Bewilligungen und
-Massnahmen im Bereich der Sonderabfälle.
-
-§ 25
-
-Projektbewilligung für Deponien und Abfallanlagen
-Projekte von Deponien und Anlagen zur thermischen Behandlung von Abfällen bedürfen einer Bewilligung des Regierungsrates. Mit dieser Bewilligung werden zugleich alle
-erforderlichen Bewilligungen kantonaler Behörden, wie des Raumplanungs-, des Forst-,
-des Verkehrs-, des Wasser-, des Strassen- und des Gewässerschutzrechts, sowie das Enteignungsrecht nach dem kantonalen Enteignungsgesetz vom 29. Juni 19706 erteilt.
-1
-
-2
-
-Der Regierungsrat regelt das Bewilligungsverfahren in der Verordnung.
-
-3
-
-Erfordern andere Abfallanlagen eine Projektbewilligung, wird diese durch die Gemeinde erteilt.
-
-§ 26
-
-Baubewilligung für Deponien und Anlagen zur thermischen Behandlung von
-Abfällen
-1
-Für die Erteilung von Baubewilligungen für Deponien und Anlagen zur thermischen
-Behandlung von Abfällen sind die Gemeinden zuständig.
-2
-
-Verzögert eine Gemeinde nach Ablauf der Einsprachefrist den Entscheid über das Baugesuch über Gebühr, setzt der Regierungsrat der Gemeinde auf Antrag der Gesuchstellerin oder des Gesuchstellers für den Erlass des Entscheids eine angemessene Frist.
-3
-
-Nach unbenutztem Ablauf dieser Frist befindet der Regierungsrat anstelle der Gemeinde über das Baugesuch.
-
-§ 27
-
-Betriebsbewilligung für Abfallanlagen und Deponien *
-Bevor Abfallanlagen, in denen jährlich mehr als 100 Tonnen Abfälle entsorgt werden,
-sowie Deponien ihren Betrieb aufnehmen, muss dafür eine Betriebsbewilligung von der
-zuständigen kantonalen Behörde eingeholt werden. *
-1
-
-2
-
-Die Betriebsbewilligung ist auf höchstens fünf Jahre befristet. Sie kann auf Gesuch
-verlängert werden. *
-
-§ 28
-
-Kontrolle
-Die zuständige kantonale Behörde beaufsichtigt die Entsorgung der Abfälle und den
-Betrieb der Abfallanlagen.
-1
-
-6
-
-SRL Nr. 730
-
-Nr. 700
-
-9
-
-§ 29
-
-Deponienachsorge
-Die zuständige kantonale Behörde bewilligt und kontrolliert die Massnahmen für die
-Deponienachsorge und verfügt die finanzielle Sicherstellung. Sie entscheidet über den
-Zeitpunkt der Beendigung der Nachsorge.
-1
-
-§ 30
-
-Kosten der Gemeinden
-Die Gemeinden finanzieren ihre Aufgaben im Abfallwesen mit kostendeckenden Gebühren, die in ihren Reglementen über die Abfallentsorgung festzulegen und verursachergerecht zu bemessen sind. Einen Teil der gesamten Kosten können sie über eine
-Grundgebühr decken.
-1
-
-2
-
-Die Gebühren sind so zu bemessen, dass sie die gesamten Kosten der Abfallbewirtschaftung wie Erstellung, Betrieb, Unterhalt, Erweiterung, Ersatz, Abschluss und Nachsorge der Abfallanlagen und des Sammeldienstes sowie die Öffentlichkeitsarbeit und die
-Administration decken und eine angemessene Verzinsung und Abschreibung des Anlagekapitals ermöglichen.
-
-5.2 Sanierung von Deponien und anderen durch Abfälle
-belasteten Standorten
-§ 31
-
-Sanierung
-Die zuständige kantonale Behörde entscheidet nach Anhören der betroffenen Gemeinden über Untersuchung, Sanierungsbedarf, Sanierungsprojekt, Sanierung und Überwachung von Deponien und anderen durch Abfälle belasteten Standorten sowie über weitere geeignete Massnahmen.
-1
-
-2
-
-Der Regierungsrat erlässt die Verfügung über die Kostenverteilung.
-
-§ 32
-
-Beiträge
-Der Kanton leistet im Rahmen der verfügbaren Mittel Beiträge an die anrechenbaren
-Sanierungskosten, wenn die Sanierung umweltverträglich und wirtschaftlich ist, dem
-Stand der Technik entspricht und wenn
-a.
-die Verursacherinnen oder die Verursacher nach Bundesrecht keine Kosten der
-Untersuchung und Sanierung übernehmen müssen oder
-b. * …
-c.
-eine Deponie oder ein Standort zu sanieren ist, wo zu einem wesentlichen Teil
-Siedlungsabfälle abgelagert worden sind.
-2
-Der Regierungsrat regelt das Verfahren und die Höhe der Beiträge sowie die anrechenbaren Sanierungskosten.
-1
-
-10
-
-Nr. 700
-
-§ 32a *
-
-Ausfallkosten
-Können die Verursacherinnen und Verursacher nicht ermittelt werden oder sind sie
-zahlungsunfähig, tragen die Gemeinden deren Anteil an den anrechenbaren Sanierungskosten (Ausfallkosten).
-1
-
-2
-
-Für die Finanzierung der Ausfallkosten sowie der Kosten, welche die Gemeinden als
-Verursacherinnen zu tragen haben, erheben die Gemeinden eine Sonderabgabe pro steuerpflichtige Person (natürliche und juristische Personen). Die Höhe der Sonderabgabe
-richtet sich nach den Ausfallkosten im ganzen Kanton. Die Erhebung der Sonderabgabe
-wird bis Ende Dezember 2026 befristet. *
-3
-
-Der Regierungsrat regelt das Nähere in der Verordnung.
-
-6 Bodenschutz
-§ 33
-
-Umgang mit dem Boden
-Natürlich gewachsener Boden, der abgetragen wird, soll grundsätzlich wieder als Boden verwendet werden. Er ist Ersatzprodukten vorzuziehen.
-1
-
-§ 34
-
-Massnahmen
-Die zuständige kantonale Behörde verfügt die notwendigen Massnahmen bezüglich der
-Erhaltung der Bodenfruchtbarkeit, der Bewirtschaftung und der Nutzung des Bodens sowie der Wiederherstellung der Nutzbarkeit.
-1
-
-2
-
-Der Regierungsrat regelt das Vorgehen und die Art der Massnahmen soweit notwendig
-in der Verordnung.
-3
-
-Er kann den Vollzug einzelner Massnahmen den Gemeinden übertragen.
-
-7 Umweltgefährdende Stoffe und Organismen
-§ 35
-1
-2
-
-Der Regierungsrat regelt den Vollzug im Bereich der umweltgefährdenden Stoffe.
-
-Er regelt die notwendige Organisation und den Vollzug im Bereich der umweltgefährdenden Organismen. Er kann eine beratende Kommission einsetzen.
-
-Nr. 700
-
-11
-
-8 Katastrophenschutz
-§ 36
-
-Allgemeine Bestimmungen
-Der Regierungsrat regelt das Verfahren bei der Ergreifung von Massnahmen, die für
-den Schutz der Menschen und der Umwelt vor schweren Schädigungen durch ausserordentliche Ereignisse notwendig sind, soweit dieses nicht durch Bundesrecht geordnet ist.
-1
-
-2
-
-Er erlässt Vorschriften über Organisation, Ausrüstung, Ausbildung, Einsatz und Kosten
-der Strahlen-, Bio-, Chemie- und Ölwehren (ABC-Wehren). *
-3
-
-Er regelt in der Verordnung die notwendige Koordination und bezeichnet die Meldestelle.
-
-§ 37
-
-Aufgaben
-Die nötigen Massnahmen in Zusammenarbeit mit der Polizei und der zuständigen
-kantonalen Behörde trifft: *
-a. * bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch atomare
-Strahlen die A-Wehr (Strahlenwehr),
-b. * bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch biologische Agenzien die B-Wehr (Biowehr),
-c. * bei Gefährdung oder Schädigung des Menschen oder der Umwelt durch chemische Stoffe, Mineralöl oder Treibstoffe die C-Wehr (Chemie- und Ölwehr).
-2
-…*
-1
-
-3
-
-Die Gemeinden übernehmen den Ersteinsatz und kleinere Ölwehreinsätze.
-
-4
-
-Untersuchungs- und Sanierungsmassnahmen, welche die ABC-Wehren nicht durchführen können, sind Dritten zu übertragen. *
-
-§ 38
-
-Finanzierung
-Die Kosten für Ausrüstung, Ausbildung und Unterhalt der kantonalen Stützpunkte der
-ABC-Wehren trägt der Kanton. *
-1
-
-2
-
-Die Kosten für die Erstausrüstung der Ölwehren der Ortsfeuerwehren trägt der Kanton.
-Die Ausbildung und den Unterhalt bei Ölwehren und die Ausbildung bei Chemie- und
-Strahlenwehren der Ortsfeuerwehren tragen die Gemeinden.
-
-§ 39
-
-Einsatzkosten
-Die Verursacherin oder der Verursacher trägt die Kosten des Einsatzes der ABC-Wehren und leistet als Beitrag an die Ausrüstungs-, Unterhalts- und Ausbildungskosten eine
-Gebühr, deren Höhe vom Regierungsrat aufgrund der tatsächlichen Aufwendungen festgelegt wird. *
-1
-
-12
-
-Nr. 700
-
-2
-
-Kann die Verursacherin oder der Verursacher nicht ermittelt werden oder ist sie oder er
-zahlungsunfähig, tragen die Gemeinden ihre Kosten und der Kanton seine Kosten, sofern ein Stützpunkt im Einsatz war.
-3
-
-Die Kosten von Einsätzen der ABC-Wehren auf National- und Kantonsstrassen werden, wenn die Verursacherin oder der Verursacher nicht ermittelt werden kann oder zahlungsunfähig ist, der Strassenrechnung des Kantons belastet. *
-
-9 Lenkungsabgaben
-§ 40
-1
-
-Der Regierungsrat regelt den Vollzug bundesrechtlich festgelegter Lenkungsabgaben.
-
-10 Verschiedene Bestimmungen
-§ 41
-
-Vollzugsinstrumente
-Im Vollzug können die Behörden mittels Verfügung, Vertrag, Branchenabkommen,
-Anerkennung einer Zertifizierung und ähnlicher Instrumente handeln.
-1
-
-§ 42
-
-Bearbeitungszeit
-Der Regierungsrat legt in einer Verordnung die Zeitspanne fest, welche die kantonalen
-und kommunalen Behörden zur Bearbeitung von Gesuchen, Anfragen und Eingaben sowie zur Erarbeitung von Stellungnahmen einzuhalten haben.
-1
-
-2
-
-Er regelt in der Verordnung die Sanktionen für den Fall, dass die Bearbeitungszeit
-nicht eingehalten wird. Mögliche Sanktionen sind insbesondere:
-a.
-organisatorische Massnahmen,
-b.
-Disziplinarmassnahmen,
-c.
-Schadenersatzleistungen,
-d.
-Interpretation der fehlenden Aussage als Zustimmung.
-
-§ 43
-
-Umweltverträglichkeitsprüfung
-Der Regierungsrat regelt das Verfahren der Umweltverträglichkeitsprüfung und bestimmt die zuständige Prüfbehörde, soweit dies das Bundesrecht zulässt.
-1
-
-Nr. 700
-
-13
-
-2
-
-Sofern nicht ausdrücklich etwas anderes geregelt ist, gilt die Einsprachebefugnis nach
-dem Planungs- und Baugesetz vom 7. März 19897. Verwaltungsgerichtsbeschwerde
-kann beim Kantonsgericht8 nur einreichen, wer rechtzeitig Einsprache erhoben hat.
-3
-
-Der Regierungsrat regelt die öffentliche Auflage und die Fristen des Verfahrens.
-
-4
-
-Im Rahmen des Verfahrens wird auch die Übereinstimmung mit dem kantonalen und
-dem kommunalen Umweltrecht überprüft.
-
-§ 44
-
-Gebühren
-Der Kanton und die Gemeinden beziehen Gebühren für Bewilligungen, Kontrollen und
-besondere Dienstleistungen nach dem Umweltrecht. Die Ansätze sind in einer Gebührenordnung festzulegen.
-1
-
-§ 44a *
-
-Abgabe für Deponien und Materialentnahmestellen
-Für die Ablagerung von Abfällen auf Deponien entrichten die Inhaberinnen und Inhaber einer Deponie dem Kanton eine Abgabe von maximal 1 Franken pro Tonne Material. Für die Ablagerung von unverschmutztem Aushub- und Ausbruchmaterial entrichten
-die Inhaberinnen und Inhaber einer Deponie oder einer Materialentnahmestelle dem
-Kanton eine Abgabe von maximal 50 Rappen pro Tonne Material.
-1
-
-2
-
-Der Regierungsrat regelt das Nähere, insbesondere die Höhe der Abgaben, in der Verordnung und berücksichtigt dabei die Marktgegebenheiten für das Ablagern von Abfällen sowie von unverschmutztem Aushub- und Ausbruchmaterial.
-
-§ 45 *
-
-Öffentlich-rechtliche Eigentumsbeschränkungen
-Verfügen die zuständigen kantonalen Behörden öffentlich-rechtliche Eigentumsbeschränkungen gemäss Artikel 962 Absatz 1 des Schweizerischen Zivilgesetzbuches vom
-10. Dezember 19079, so sind diese im Grundbuch anzumerken.
-1
-
-§ 46
-
-Sicherstellung
-Zur Sicherstellung der Erfüllung der an eine Bewilligung geknüpften Bedingungen und
-Auflagen kann die Bewilligungsbehörde eine angemessene Kaution (z.B. Abschluss einer Versicherung, Bankgarantie) verlangen.
-1
-
-7
-8
-
-9
-
-SRL Nr. 735
-Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 43 und 48 die Bezeichnung «Verwaltungsgericht» durch
-«Kantonsgericht» ersetzt.
-SR 210
-
-14
-
-Nr. 700
-
-2
-
-Für die Kosten einer Ersatzvornahme besteht auf dem Grundstück, auf dem sie durchgeführt werden muss, ein den übrigen Pfandrechten im Rang vorgehendes gesetzliches
-Pfandrecht ohne Eintrag im Grundbuch für die Dauer von zwei Jahren seit Fälligkeit der
-Kostenverfügung. *
-
-§ 47
-
-Strafen
-Mit Busse bis zu 100 000 Franken wird bestraft, wer *
-a.
-Kontrollen durch die zuständigen Organe erschwert oder verunmöglicht,
-b.
-Einzelverfügungen nicht befolgt, die gestützt auf dieses Gesetz oder die Verordnungen dazu erlassen werden,
-c.
-als Betreiberin oder Betreiber einer Entsorgungsanlage die Übernahmepflicht verletzt,
-d.
-ohne Bewilligung eine Anlage nach § 25 Absätze 1 und 3 oder § 27 Absatz 1 betreibt.
-2
-Versuch und Gehilfenschaft sind strafbar.
-1
-
-3
-
-Bei Widerhandlungen, die im Geschäftsbetrieb einer juristischen Person oder einer
-Personengesellschaft begangen werden, sind die handelnden Organe oder Gesellschafterinnen und Gesellschafter zu bestrafen.
-4
-
-Vorbehalten bleiben die Strafbestimmungen des Bundes.
-
-§ 48
-
-Rechtsmittel
-Gegen Entscheide über Entschädigungen und Gebühren ist die Einsprache im Sinn des
-Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 197210 und gegen die Einspracheentscheide die Verwaltungsgerichtsbeschwerde zulässig. Dem Kantonsgericht steht
-auch die Ermessenskontrolle zu.
-1
-
-2
-
-Bei allen anderen Entscheiden richtet sich das Beschwerdeverfahren nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege11.
-
-11 Schlussbestimmungen
-§ 49
-
-Anpassungen
-Die Gemeinden erlassen innert drei Jahren nach Inkrafttreten dieses Gesetzes ein Reglement über die Abfallentsorgung, das dem neuen Recht entspricht.
-1
-
-10
-11
-
-SRL Nr. 40
-SRL Nr. 40
-
-Nr. 700
-
-15
-
-§ 50
-
-Aufhebung bisherigen Rechts
-Das Einführungsgesetz zum Bundesgesetz über den Umweltschutz (EGUSG) vom
-6. März 198912 wird aufgehoben.
-1
-
-§ 51
-
-Inkrafttreten
-
-1
-
-Der Regierungsrat bestimmt das Inkrafttreten13.
-
-2
-
-Das Gesetz unterliegt dem fakultativen Referendum14.
-
-12
-13
-
-14
-
-G 1989 197 (SRL Nr. 700a)
-Der Regierungsrat setzte das Gesetz am 7. Dezember 1998 auf den 1. Januar 1999 in Kraft
-(K 1998 3064). Vom Bund genehmigt am 12. November 1998.
-Die Referendumsfrist lief am 3. Juni 1998 unbenützt ab (K 1998 1410).
-
-16
-
-Nr. 700
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 19
-§ 20 Abs. 1
-§ 20 Abs. 3
-§ 23 Abs. 2
-§ 27
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 32 Abs. 1, b.
-§ 32a
-§ 32a Abs. 2
-§ 36 Abs. 2
-§ 37 Abs. 1
-§ 37 Abs. 1, a.
-§ 37 Abs. 1, b.
-§ 37 Abs. 1, c.
-§ 37 Abs. 2
-§ 37 Abs. 4
-§ 38 Abs. 1
-§ 39 Abs. 1
-§ 39 Abs. 3
-§ 44a
-§ 45
-§ 46 Abs. 2
-§ 47 Abs. 1
-
-Beschlussdatum
-30.03.1998
-19.03.2007
-19.03.2007
-10.09.2007
-10.09.2007
-10.09.2007
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-12.12.2016
-12.12.2016
-06.12.2021
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-12.12.2016
-03.11.2014
-20.11.2000
-11.09.2006
-
-Inkrafttreten
-01.01.1999
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.03.2017
-01.03.2017
-01.03.2022
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.03.2017
-01.06.2015
-01.01.2002
-01.01.2007
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-Fundstelle G
-K 1998 894 | G 1998 521
-G 2007 108
-G 2007 108
-G 2007 342
-G 2007 342
-G 2007 342
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2017-018
-G 2017-018
-G 2022-011
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2017-033
-G 2015 1
-G 2001 1
-G 2006 277
-
-Nr. 700
-
-17
-
-Änderungstabelle - nach Beschlussdatum
-Beschlussdatum
-30.03.1998
-20.11.2000
-11.09.2006
-19.03.2007
-19.03.2007
-10.09.2007
-10.09.2007
-10.09.2007
-03.11.2014
-12.12.2016
-12.12.2016
-12.12.2016
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-30.10.2017
-06.12.2021
-
-Inkrafttreten
-01.01.1999
-01.01.2002
-01.01.2007
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.06.2015
-01.03.2017
-01.03.2017
-01.03.2017
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.02.2018
-01.03.2022
-
-Element
-Erlass
-§ 46 Abs. 2
-§ 47 Abs. 1
-§ 3 Abs. 1
-§ 3 Abs. 2
-§ 19
-§ 20 Abs. 1
-§ 20 Abs. 3
-§ 45
-§ 32 Abs. 1, b.
-§ 32a
-§ 44a
-§ 23 Abs. 2
-§ 27
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 36 Abs. 2
-§ 37 Abs. 1
-§ 37 Abs. 1, a.
-§ 37 Abs. 1, b.
-§ 37 Abs. 1, c.
-§ 37 Abs. 2
-§ 37 Abs. 4
-§ 38 Abs. 1
-§ 39 Abs. 1
-§ 39 Abs. 3
-§ 32a Abs. 2
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
-eingefügt
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Fundstelle G
-K 1998 894 | G 1998 521
-G 2001 1
-G 2006 277
-G 2007 108
-G 2007 108
-G 2007 342
-G 2007 342
-G 2007 342
-G 2015 1
-G 2017-018
-G 2017-018
-G 2017-033
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2018-005
-G 2022-011
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 30.03.1998 | 01.01.1999 | Erstfassung | K 1998 894 \| G 1998 521 |
+| § 3 Abs. 1 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 3 Abs. 2 | 19.03.2007 | 01.01.2008 | geändert | G 2007 108 |
+| § 19 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 19 Abs. 1 | 19.06.2023 | 01.01.2025 | geändert | G 2024-056 |
+| § 20 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
+| § 20 Abs. 3 | 10.09.2007 | 01.01.2008 | eingefügt | G 2007 342 |
+| § 23 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 27 | 30.10.2017 | 01.02.2018 | Titel geändert | G 2018-005 |
+| § 27 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 27 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 32 Abs. 1, b. | 12.12.2016 | 01.03.2017 | aufgehoben | G 2017-018 |
+| § 32a | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-018 |
+| § 32a Abs. 2 | 06.12.2021 | 01.03.2022 | geändert | G 2022-011 |
+| § 36 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 37 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 37 Abs. 1, a. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-005 |
+| § 37 Abs. 1, b. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-005 |
+| § 37 Abs. 1, c. | 30.10.2017 | 01.02.2018 | eingefügt | G 2018-005 |
+| § 37 Abs. 2 | 30.10.2017 | 01.02.2018 | aufgehoben | G 2018-005 |
+| § 37 Abs. 4 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 38 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 39 Abs. 1 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 39 Abs. 3 | 30.10.2017 | 01.02.2018 | geändert | G 2018-005 |
+| § 44a | 12.12.2016 | 01.03.2017 | eingefügt | G 2017-033 |
+| § 45 | 03.11.2014 | 01.06.2015 | geändert | G 2015 1 |
+| § 46 Abs. 2 | 20.11.2000 | 01.01.2002 | geändert | G 2001 1 |
+| § 47 Abs. 1 | 11.09.2006 | 01.01.2007 | geändert | G 2006 277 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 30.03.1998 | 01.01.1999 | Erlass | Erstfassung | K 1998 894 \| G 1998 521 |
+| 20.11.2000 | 01.01.2002 | § 46 Abs. 2 | geändert | G 2001 1 |
+| 11.09.2006 | 01.01.2007 | § 47 Abs. 1 | geändert | G 2006 277 |
+| 19.03.2007 | 01.01.2008 | § 3 Abs. 1 | geändert | G 2007 108 |
+| 19.03.2007 | 01.01.2008 | § 3 Abs. 2 | geändert | G 2007 108 |
+| 10.09.2007 | 01.01.2008 | § 19 | geändert | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 20 Abs. 1 | geändert | G 2007 342 |
+| 10.09.2007 | 01.01.2008 | § 20 Abs. 3 | eingefügt | G 2007 342 |
+| 03.11.2014 | 01.06.2015 | § 45 | geändert | G 2015 1 |
+| 12.12.2016 | 01.03.2017 | § 32 Abs. 1, b. | aufgehoben | G 2017-018 |
+| 12.12.2016 | 01.03.2017 | § 32a | eingefügt | G 2017-018 |
+| 12.12.2016 | 01.03.2017 | § 44a | eingefügt | G 2017-033 |
+| 30.10.2017 | 01.02.2018 | § 23 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 27 | Titel geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 27 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 27 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 36 Abs. 2 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 1, a. | eingefügt | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 1, b. | eingefügt | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 1, c. | eingefügt | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 2 | aufgehoben | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 37 Abs. 4 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 38 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 39 Abs. 1 | geändert | G 2018-005 |
+| 30.10.2017 | 01.02.2018 | § 39 Abs. 3 | geändert | G 2018-005 |
+| 06.12.2021 | 01.03.2022 | § 32a Abs. 2 | geändert | G 2022-011 |
+| 19.06.2023 | 01.01.2025 | § 19 Abs. 1 | geändert | G 2024-056 |
+
+[^1]: SR 814.01
+[^2]: GR 1997 912
+[^3]: SR 814.01
+[^4]: SRL Nr. 755
+[^5]: SRL Nr. 755
+[^6]: SRL Nr. 730
+[^7]: SRL Nr. 735
+[^8]: Gemäss Gesetz über die Schaffung des Kantonsgerichtes vom 14. Mai 2012, in Kraft seit dem 1. Juni 2013 (G 2012 189), wurde in den §§ 43 und 48 die Bezeichnung «Verwaltungsgericht» durch «Kantonsgericht» ersetzt.
+[^9]: SR 210
+[^10]: SRL Nr. 40
+[^11]: SRL Nr. 40
+[^12]: G 1989 197 (SRL Nr. 700a)
+[^13]: Der Regierungsrat setzte das Gesetz am 7. Dezember 1998 auf den 1. Januar 1999 in Kraft (K 1998 3064). Vom Bund genehmigt am 12. November 1998.
+[^14]: Die Referendumsfrist lief am 3. Juni 1998 unbenützt ab (K 1998 1410).
