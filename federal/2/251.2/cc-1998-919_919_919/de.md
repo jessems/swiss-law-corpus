@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/919_919_919"
 title: "Verordnung vom 25. Februar 1998 über die Gebühren zum Kartellgesetz (Gebührenverordnung KG, GebV-KG)"
 short: "GebV-KG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/919_919_919/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1998-919_919_919-20130101-de-xml-6.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/919_919_919/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1998-919_919_919-20250101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Gebühren zum Kartellgesetz
 
 (Gebührenverordnung KG, GebV-KG)[^1]
 
-vom 25. Februar 1998 (Stand am 1. Januar 2013)
+vom 25. Februar 1998 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -65,7 +65,7 @@ Keine Gebühren bezahlen ferner:
 
 <sup>2</sup> Es gilt ein Stundenansatz von 100–400 Franken. Dieser richtet sich namentlich nach der Dringlichkeit des Geschäfts und der Funktionsstufe des ausführenden Personals.[^12]
 
-<sup>3</sup> Für die vorläufige Prüfung gemäss Artikel 32 KG erhebt das Sekretariat statt der Gebühr nach Zeitaufwand eine Pauschalgebühr von 5000 Franken.[^13]
+<sup>3</sup> …[^13]
 
 <sup>4</sup> Auslagen für Porti sowie Telefon- und Kopierkosten sind sowohl in den Gebühren nach Aufwand als auch in den Pauschalgebühren eingeschlossen.[^14]
 
@@ -101,7 +101,7 @@ Bei Verwaltungsverfahren und Dienstleistungen, die beim Inkrafttreten dieser Än
 [^10]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2637).
 [^11]: Fassung gemäss Ziff. I der V vom 12. März 2004, in Kraft seit 1. April 2004 (AS 2004 1391).
 [^12]: Fassung gemäss Ziff. I der V vom 12. März 2004, in Kraft seit 1. April 2004 (AS 2004 1391).
-[^13]: Fassung gemäss Ziff. I der V vom 12. März 2004, in Kraft seit 1. April 2004 (AS 2004 1391).
+[^13]: Aufgehoben durch Ziff. I der V vom 6. Nov. 2024, mit Wirkung seit 1. Jan. 2025 (AS 2024 677).
 [^14]: Eingefügt durch Ziff. I der V vom 12. März 2004, in Kraft seit 1. April 2004 (AS 2004 1391).
 [^15]: Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2637).
 [^16]: SR 172.041.1
