@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/764"
 title: "Ordinanza del DATEC del 1° novembre 2017 sulla garanzia di origine e l'etichettatura dell'elettricità (OGOE)"
 short: "OGOE"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-764-20220101-it-xml-2.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/764/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2017-764-20250101-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DATEC<br>sulla garanzia di origine e l’etichettatura dell’elet
 
 (OGOE)
 
-del 1° novembre 2017 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 1° novembre 2017 (Stato 1° gennaio 2025)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia <br>e delle comunicazioni (DATEC),
 
@@ -88,9 +88,9 @@ Non possono essere registrati gli impianti con:
 
 ###### Art. 5 Trasmissione dei dati di produzione
 
-<sup>1</sup> I dati di produzione devono essere trasmessi all’organo di esecuzione, su mandato del produttore, attraverso una procedura automatica direttamente dal punto di misurazione. Sono esclusi dalla trasmissione automatica gli impianti di cui all’articolo 8*a* capoverso 3 dell’ordinanza del 14 marzo 2008[^11] sull’approvvigionamento elettrico.[^12]
+<sup>1</sup> I dati di produzione devono essere trasmessi all’organo di esecuzione, su mandato del produttore, attraverso una procedura automatica direttamente dal punto di misurazione. Sono esclusi dalla trasmissione automatica gli impianti di cui all’articolo 8*a*<sup>sexies</sup> capoverso 5[^11] dell’ordinanza del 14 marzo 2008[^12] sull’approvvigionamento elettrico.[^13]
 
-<sup>2</sup> Se nel caso di impianti con una potenza nominale in corrente alternata pari al massimo a 30 kVA non è possibile la trasmissione automatica, i dati possono essere trasmessi dal gestore del punto di misurazione, a condizione che sia giuridicamente distinto dal produttore, oppure dall’auditor attraverso il portale dedicato alle garanzie di origine dell’organo di esecuzione.[^13]
+<sup>2</sup> Se nel caso di impianti con una potenza nominale in corrente alternata pari al massimo a 30 kVA non è possibile la trasmissione automatica, i dati possono essere trasmessi dal gestore del punto di misurazione, a condizione che sia giuridicamente distinto dal produttore, oppure dall’auditor attraverso il portale dedicato alle garanzie di origine dell’organo di esecuzione.[^14]
 
 <sup>3</sup> Nel caso di impianti che, per la produzione di elettricità, utilizzano diversi vettori energetici (impianti ibridi), devono essere trasmesse anche le quote dei diversi vettori energetici.
 
@@ -130,12 +130,13 @@ I dati di produzione devono essere comunicati all’organo di esecuzione al più
 
 <sup>1</sup>
 
-L’etichettatura dell’elettricità secondo l’articolo 9 capoverso 3 LEne[^14] è indicata almeno una volta ogni anno civile sul conteggio dell’elettricità o è allegata ad esso e contiene le seguenti indicazioni:
+L’etichettatura dell’elettricità secondo l’articolo 9 capoverso 3 lettera b LEne è indicata almeno una volta ogni anno civile sul conteggio dell’elettricità o è allegata ad esso. Deve contenere un raffronto grafico del prodotto fornito con il mix del fornitore dell’azienda soggetta all’obbligo di etichettatura dell’elettricità, con le seguenti indicazioni:
 
-- a. la quota percentuale dei vettori energetici impiegati per produrre l’elettricità fornita;
-- b. la quota percentuale dell’elettricità prodotta in Svizzera o all’estero;
-- c. l’anno di riferimento;
-- d. il nome e l’ufficio di contatto dell’azienda soggetta all’obbligo di etichettatura.
+- a. le quote percentuali dei vettori energetici impiegati per produrre l’elettricità fornita;
+- b. le quote percentuali dell’elettricità prodotta in Svizzera e all’estero;
+- c. i dati relativi alle emissioni di CO<sub>2</sub> generate direttamente dalla produzione di elettricità nonché al volume delle scorie radioattive prodotte come da garanzia di origine;
+- d. l’anno di riferimento;
+- e. il nome e l’ufficio di contatto dell’azienda soggetta all’obbligo di etichettatura.[^15]
 
 <sup>2</sup> L’azienda soggetta all’obbligo di etichettatura è tenuta a informare i consumatori finali anche quando il conteggio dell’elettricità è presentato da un’altra azienda.
 
@@ -147,13 +148,17 @@ L’etichettatura dell’elettricità secondo l’articolo 9 capoverso 3 LEne[^1
 
 L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’allegato 2.
 
-###### Art. 9a[^15] Disposizione transitoria della modifica del 20 febbraio 2019[^16]
+###### Art. 9a[^16] Disposizione transitoria della modifica del 20 febbraio 2019[^17]
 
 Le disposizioni di cui all’allegato 1 si applicano per la prima volta nell’anno di fornitura 2019.
 
-###### Art. 9b[^17] Disposizione transitoria della modifica del 24 novembre 2021
+###### Art. 9b[^18] Disposizione transitoria della modifica del 24 novembre 2021
 
-Se deve essere rinnovata la certificazione dei dati di cui all’articolo 1 capoverso 2 lettere c–g per un impianto per il quale sussiste un contratto di finanziamento dei costi supplementari secondo l’articolo 73 capoverso 4 LEne[^18], tale rinnovo può essere eseguito sia da un auditor sia da una persona di cui all’articolo 2 capoverso 2<sup>bis</sup>.
+Se deve essere rinnovata la certificazione dei dati di cui all’articolo 1 capoverso 2 lettere c–g per un impianto per il quale sussiste un contratto di finanziamento dei costi supplementari secondo l’articolo 73 capoverso 4 LEne[^19], tale rinnovo può essere eseguito sia da un auditor sia da una persona di cui all’articolo 2 capoverso 2<sup>bis</sup>.
+
+###### Art. 9c[^20] Disposizione transitoria della modifica del 20 novembre 2024
+
+Le disposizioni di cui all’articolo 8 capoverso 1 e all’allegato 1 della presente ordinanza nella versione del 20 novembre 2024[^21] si applicano per la prima volta nell’anno di fornitura 2025.
 
 ###### Art. 10 Entrata in vigore
 
@@ -189,8 +194,8 @@ Allegato 1
 | <sup>a</sup> Biomassa solida e liquida, ad eccezione di quote rinnovabili dei rifiuti urbani e biogas.<sup>b</sup> Quote rinnovabili dei rifiuti urbani in impianti di incenerimento. <sup>c</sup> Secondo l’art. 19 della legge (rimunerazione per l’immissione di elettricità).<sup>d</sup> Quote fossili dei rifiuti urbani in impianti di incenerimento. |  |
 
 - 1.2 Se vi sono quote di vettori energetici da contabilizzare nelle categorie principali «Altre energie rinnovabili» e «Vettori energetici fossili», devono essere indicate tutte le corrispondenti sottocategorie il cui valore è maggiore di zero.
-- 1.3 La base per l’attribuzione a una categoria è costituita dalla garanzia di origine di cui all’articolo 1 o da una garanzia di origine europea secondo l’articolo 19 della direttiva (UE) 2018/2001[^19]. Se in un Paese europeo non vengono emesse garanzie di origine europee per la produzione di elettricità da fonti non rinnovabili, l’organo di esecuzione può registrare corrispondenti garanzie sostitutive. A tale scopo è necessario presentare all’organo di esecuzione una dichiarazione del produttore che attesti che l’origine della quantità di elettricità corrispondente non è attribuita a nessun altro.
-- 1.4 La quantità di elettricità contabilizzata in base all’articolo 19 LEne[^20] viene attribuita alla categoria principale «Elettricità che beneficia di misure di promozione» nella categoria principale «Energie rinnovabili». La suddivisione fra i vettori energetici deve essere indicata in una nota.
+- 1.3 La base per l’attribuzione a una categoria è costituita dalla garanzia di origine di cui all’articolo 1 o da una garanzia di origine europea secondo l’articolo 19 della direttiva (UE) 2018/2001[^22]. Se in un Paese europeo non vengono emesse garanzie di origine europee per la produzione di elettricità da fonti non rinnovabili, l’organo di esecuzione può registrare corrispondenti garanzie sostitutive. A tale scopo è necessario presentare all’organo di esecuzione una dichiarazione del produttore che attesti che l’origine della quantità di elettricità corrispondente non è attribuita a nessun altro.
+- 1.4 La quantità di elettricità contabilizzata in base all’articolo 19 LEne[^23] viene attribuita alla categoria principale «Elettricità che beneficia di misure di promozione» nella categoria principale «Energie rinnovabili». La suddivisione fra i vettori energetici deve essere indicata in una nota.
 - 1.5 Ogni categoria contiene l’indicazione delle quote di elettricità prodotta in Svizzera e all’estero.
 - 1.6 L’elettricità che non viene fornita direttamente ai propri consumatori finali deve essere dedotta nel calcolo del mix del fornitore e del mix del prodotto ai sensi dell’articolo 4 capoverso 2 OEn. Questa fattispecie si applica in particolare a forniture di elettricità, concordate contrattualmente, di una o più categorie di vettori energetici a rivenditori svizzeri o esteri o a consumatori finali esteri.
 
@@ -199,57 +204,6 @@ Allegato 1
 - 2.1 Per la fornitura in un determinato anno civile sono ammesse solamente garanzie di origine relative a un periodo di produzione in tale anno civile.
 - 2.2 L’etichettatura deve riferirsi ai dati dell’anno civile precedente.
 - 2.3 L’etichettatura si basa sulle garanzie di origine o sulle garanzie sostitutive di cui al numero 1.3, emesse per l’elettricità prodotta nell’anno civile precedente.
-- 2.4 L’etichettatura si effettua mediante tabella come nell’esempio riportato nella figura 1 o nella figura 2. Le dimensioni della tabella devono essere di almeno 10 × 7 cm.
-- 2.5 Se nella tabella il mix del prodotto viene indicato secondo l’articolo 4 capoverso 2 OEn (esempio: figura 2), occorre indicare anche la fonte della pubblicazione comune ai sensi dell’articolo 4 capoverso 3.
-- Esempio di tabella per l’etichettatura dell’elettricità secondo le esigenze minime per l’indicazione del mix del fornitore:
-
-Figura 1
-
-| Etichettatura dell’elettricità |  |  |
-|---|---|---|
-| Il vostro fornitore di elettricità: | AAE ABC | (es.) |
-| Contatto: | www.aae-abc.ch (es.), tel. 099 999 99 99 |  |
-| Anno di riferimento: | 2019 |  |
-| L’elettricità fornita ai nostri clienti è stata prodotta con: |  |  |
-| in % | **Totale** | **dalla Svizzera** |
-| Energie rinnovabili | **58,0 %** | **48,0 %** |
-| Forza idrica | 50,0 % | 40,0 % |
-| Altre energie rinnovabili | 1,0 % | 1,0 % |
-| BiomassaRifiuti urbani | 0,5 % 0,5 % | 0,5 % 0,5 % |
-| Elettricità che beneficia di misure di promozione<sup>1</sup> | 7,0 % | 7,0 % |
-| **Energie non rinnovabili** | **42,0 %** | **27,0 %** |
-| Energia nucleare | 41,0 % | 26,0 % |
-| Vettori energetici fossili | 1,0 % | 1,0 % |
-| Rifiuti urbani | 1,0 % | 1,0 % |
-| **Totale** | **100,0 %** | **75,0 %** |
-| <sup>1</sup> **Elettricità che beneficia di misure di promozione: 40 % forza idrica, 20 % energia solare, 7 % energia eolica, 29 % biomassa, 1 % rifiuti urbani (quota rinnovabile), 3 % geotermia** |  |  |
-
-- Esempio di tabella per l’etichettatura dell’elettricità secondo le esigenze minime per l’indicazione del mix del prodotto:
-
-Figura 2
-
-| Etichettatura dell’elettricità |  |  |
-|---|---|---|
-| Il vostro fornitore di elettricità: | AAE ABC | (es.) |
-| Contatto: | www.aae-abc.ch (es.), tel. 099 999 99 99 |  |
-| Anno di riferimento: | 2019 |  |
-| L’elettricità fornita (prodotto elettrico XYZ) è stata prodotta con: |  |  |
-| in % | **Totale** | **dalla Svizzera** |
-| Energie rinnovabili | **99,0 %** | **97,0 %** |
-| Forza idrica | 88,0 % | 88,0 % |
-| Altre energie rinnovabili | 4,0 % | 2,0 % |
-| Energia solare | 0,5 % | 0,5 % |
-| Energia eolica | 2,0 % | 0,0 % |
-| BiomassaRifiuti urbani | 1,0 % 0,5 % | 1,0 % 0,5 % |
-| Elettricità che beneficia di misure di promozione<sup>1</sup> | 7,0 % | 7,0 % |
-| **Energie non rinnovabili** | **1,0 %** | **1,0** **%** |
-| Energia nucleare | 0,0 % | 0,0 % |
-| Vettori energetici fossili | 1,0 % | 1,0 % |
-| Rifiuti urbani | 1,0 % | 1,0 % |
-| **Totale** | **100,0 %** | **98,0 %** |
-| <sup>1</sup> **Elettricità che beneficia di misure di promozione: 40 % forza idrica, 20 % energia solare, 7 % energia eolica, 29 % biomassa, 1 % rifiuti urbani (quota rinnovabile), 3 % geotermia** |  |  |
-
-- [tab]
 
 Allegato 2
 
@@ -259,36 +213,39 @@ Allegato 2
 
 I
 
-<sup>1</sup> L’ordinanza del 24 novembre 2006[^21] sulla garanzia di origine è abrogata.
+<sup>1</sup> L’ordinanza del 24 novembre 2006[^24] sulla garanzia di origine è abrogata.
 
-<sup>2</sup> L’ordinanza del DATEC del 15 aprile 2003[^22] sulla procedura di omologazione energetica per scaldacqua, serbatoi di accumulo dell’acqua calda e accumulatori di calore è abrogata.
+<sup>2</sup> L’ordinanza del DATEC del 15 aprile 2003[^25] sulla procedura di omologazione energetica per scaldacqua, serbatoi di accumulo dell’acqua calda e accumulatori di calore è abrogata.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^23]
+...[^26]
 
 [^1]: RS 730.01
-[^2]: Nuova espr. giusta il n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917). Di detta mod. é tenuto conto in tutto il presente testo.
-[^3]: Nuovo testo giusta il n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917).
+[^2]: Nuova espr. giusta la cifra I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917). Di detta mod. é tenuto conto in tutto il presente testo.
+[^3]: Nuovo testo giusta la cifra I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917).
 [^4]: RS 730.0
-[^5]: Introdotto dal n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917).
-[^6]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
+[^5]: Introdotto dalla cifra I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917).
+[^6]: Nuovo testo giusta la cifra I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
 [^7]: RS 734.27
 [^8]: Introdotto da n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
-[^9]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
-[^10]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
-[^11]: RS 734.71
-[^12]: Nuovo testo giusta il n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917).
-[^13]: Nuovo testo giusta il n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917).
-[^14]: RS 730.0
-[^15]: Introdotto dal n. I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917). Correzione del 2 apr. 2019 (RU 2019 1081).
-[^16]: Nuovo testo giusta il n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
-[^17]: Introdotto da n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
-[^18]: RS 730.0
-[^19]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili, versione della GU L 328 del 21.12.2018, pag. 82.
-[^20]: RS 730.0
-[^21]: [RU 2006 5361, 2008 1221, 2011 4103, 2012 5825, 2013 3657]
-[^22]: [RU 2003 769]
-[^23]: Le mod. possono essere consultate alla RU 2017 6939.
+[^9]: Nuovo testo giusta la cifra I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
+[^10]: Nuovo testo giusta la cifra I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
+[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2025.
+[^12]: RS 734.71
+[^13]: Nuovo testo giusta la cifra I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917).
+[^14]: Nuovo testo giusta la cifra I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917).
+[^15]: Nuovo testo giusta l’all. n. 5 dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
+[^16]: Introdotto dalla cifra I dell’O del DATEC del 20 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 917). Correzione del 2 apr. 2019 (RU 2019 1081).
+[^17]: Nuovo testo giusta la cifra I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
+[^18]: Introdotto da n. I dell’O del DATEC del 24 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 829).
+[^19]: RS 730.0
+[^20]: Introdotto dall’all. n. 5 dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
+[^21]: RU 2024 702
+[^22]: Direttiva (UE) 2018/2001 del Parlamento europeo e del Consiglio, dell’11 dicembre 2018, sulla promozione dell’uso dell’energia da fonti rinnovabili, versione della GU L 328 del 21.12.2018, pag. 82.
+[^23]: RS 730.0
+[^24]: [RU 2006 5361, 2008 1221, 2011 4103, 2012 5825, 2013 3657]
+[^25]: [RU 2003 769]
+[^26]: Le mod. possono essere consultate alla RU 2017 6939.
