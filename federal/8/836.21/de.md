@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/52"
 title: "Verordnung vom 31. Oktober 2007 über die Familienzulagen (Familienzulagenverordnung; FamZV)"
 short: "FamZV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2008-52-20240101-de-xml-3.xml"
+version: "2025-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/52/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2008-52-20250101-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Familienzulagen
 
 (Familienzulagenverordnung, FamZV)
 
-vom 31. Oktober 2007 (Stand am 1. Januar 2024)
+vom 31. Oktober 2007 (Stand am 1. Januar 2025)
 
 Der Schweizerische Bundesrat,
 
@@ -43,7 +43,7 @@ verordnet:
 Die Geburtszulage wird ausgerichtet, wenn:
 
 - a. ein Anspruch auf Familienzulagen nach dem FamZG besteht; und
-- b. die Mutter während der neun Monate unmittelbar vor der Geburt des Kindes Wohnsitz oder gewöhnlichen Aufenthalt nach Artikel 13 des Bundesgesetzes vom 6. Oktober 2000[^5] über den Allgemeinen Teil des Sozialversicherungsrechts in der Schweiz hat; erfolgt die Geburt vorzeitig, so wird die erforderliche Dauer des Wohnsitzes oder des gewöhnlichen Aufenthaltes in der Schweiz gemäss Artikel 27 der Verordnung vom 24. November 2004[^6] zum Erwerbsersatzgesetz herabgesetzt.
+- b.[^5] die Mutter während der neun Monate unmittelbar vor der Geburt des Kindes Wohnsitz oder gewöhnlichen Aufenthalt nach Artikel 13 des Bundesgesetzes vom 6. Oktober 2000[^6] über den Allgemeinen Teil des Sozialversicherungsrechts in der Schweiz hat; erfolgt die Geburt vorzeitig, so wird die erforderliche Dauer des Wohnsitzes oder des gewöhnlichen Aufenthaltes in der Schweiz gemäss Artikel 27 der Erwerbsersatzverordnung vom 24. November 2004[^7] herabgesetzt.
 
 <sup>4</sup> Haben mehrere Personen für das gleiche Kind Anspruch auf eine Geburtszulage, so steht der Anspruch jener Person zu, die für dieses Kind Anspruch auf Familienzulagen hat. Ist die Geburtszulage der zweitanspruchsberechtigten Person höher, so hat diese Anspruch auf die Differenz.
 
@@ -58,7 +58,7 @@ Die Geburtszulage wird ausgerichtet, wenn:
 Die Adoptionszulage wird ausgerichtet, wenn:
 
 - a. ein Anspruch auf Familienzulagen nach dem FamZG besteht;
-- b.[^7] die Bewilligung zur Aufnahme des Kindes zur Adoption nach Artikel 4 der Adoptionsverordnung vom 29. Juni 2011[^8] endgültig erteilt ist; und
+- b.[^8] die Bewilligung zur Aufnahme des Kindes zur Adoption nach Artikel 4 der Adoptionsverordnung vom 29. Juni 2011[^9] endgültig erteilt ist; und
 - c. das Kind tatsächlich von den künftigen Adoptiveltern in der Schweiz aufgenommen worden ist.
 
 <sup>4</sup> Haben mehrere Personen für das gleiche Kind Anspruch auf eine Adoptionszulage, so steht der Anspruch jener Person zu, die für dieses Kind Anspruch auf Familienzulagen hat. Ist die Adoptionszulage der zweitanspruchsberechtigten Person höher, so hat diese Anspruch auf die Differenz.
@@ -67,11 +67,11 @@ Die Adoptionszulage wird ausgerichtet, wenn:
 
 <sup>1</sup> Für Stiefkinder besteht ein Anspruch auf Familienzulagen, wenn das Stiefkind überwiegend im Haushalt des Stiefelternteils lebt oder bis zu seiner Mündigkeit gelebt hat.
 
-<sup>2</sup> Als Stiefkinder gelten auch die Kinder der Partnerin oder des Partners im Sinne des Partnerschaftsgesetzes vom 18. Juni 2004[^9].
+<sup>2</sup> Als Stiefkinder gelten auch die Kinder der Partnerin oder des Partners im Sinne des Partnerschaftsgesetzes vom 18. Juni 2004[^10].
 
 ###### Art. 5 Pflegekinder (Art. 4 Abs. 1 Bst. c FamZG)
 
-Für Pflegekinder besteht ein Anspruch auf Familienzulagen, wenn sie im Sinne von Artikel 49 Absatz 1 der Verordnung vom 31. Oktober 1947[^10] über die Alters- und Hinterlassenenversicherung unentgeltlich zu dauernder Pflege und Erziehung aufgenommen worden sind.
+Für Pflegekinder besteht ein Anspruch auf Familienzulagen, wenn sie im Sinne von Artikel 49 Absatz 1 der Verordnung vom 31. Oktober 1947[^11] über die Alters- und Hinterlassenenversicherung unentgeltlich zu dauernder Pflege und Erziehung aufgenommen worden sind.
 
 ###### Art. 6 Geschwister und Enkelkinder; überwiegender Unterhalt (Art. 4 Abs. 1 Bst. d FamZG)
 
@@ -80,13 +80,13 @@ Die bezugsberechtigte Person kommt in überwiegendem Mass für den Unterhalt auf
 - a. das Kind in ihrem Haushalt lebt und der von dritter Seite für den Unterhalt des Kindes bezahlte Betrag die maximale volle Waisenrente der AHV nicht übersteigt; oder
 - b. sie an den Unterhalt des Kindes, das nicht in ihrem Haushalt lebt, einen Betrag von mindestens der maximalen vollen Waisenrente der AHV zahlt.
 
-###### Art. 7[^11] Kinder im Ausland (Art. 4 Abs. 3 FamZG)
+###### Art. 7[^12] Kinder im Ausland (Art. 4 Abs. 3 FamZG)
 
 <sup>1</sup> Für Kinder mit Wohnsitz im Ausland werden die Familienzulagen nur ausgerichtet, sofern zwischenstaatliche Vereinbarungen das vorschreiben.
 
-<sup>1bis</sup> Bei Kindern, welche die Schweiz zu Ausbildungszwecken verlassen, wird während höchstens fünf Jahren vermutet, dass sie weiterhin in der Schweiz Wohnsitz haben. Diese Frist beginnt frühestens mit der Vollendung des 15. Altersjahres zu laufen.[^12]
+<sup>1bis</sup> Bei Kindern, welche die Schweiz zu Ausbildungszwecken verlassen, wird während höchstens fünf Jahren vermutet, dass sie weiterhin in der Schweiz Wohnsitz haben. Diese Frist beginnt frühestens mit der Vollendung des 15. Altersjahres zu laufen.[^13]
 
-<sup>2</sup> Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 1*a* Absatz 1 Buchstabe c oder Absatz 3 Buchstabe a AHVG[^13] oder aufgrund einer zwischenstaatlichen Vereinbarung obligatorisch in der AHV versichert sind, haben auch ohne staatsvertragliche Verpflichtung Anspruch auf Familienzulagen für Kinder mit Wohnsitz im Ausland.
+<sup>2</sup> Arbeitnehmerinnen und Arbeitnehmer, die nach Artikel 1*a* Absatz 1 Buchstabe c oder Absatz 3 Buchstabe a AHVG[^14] oder aufgrund einer zwischenstaatlichen Vereinbarung obligatorisch in der AHV versichert sind, haben auch ohne staatsvertragliche Verpflichtung Anspruch auf Familienzulagen für Kinder mit Wohnsitz im Ausland.
 
 ###### Art. 8 Kinder mit Wohnsitz im Ausland; Kaufkraftanpassung <br>der Familienzulagen (Art. 4 Abs. 3 und 5 Abs. 3 FamZG)
 
@@ -98,13 +98,13 @@ Für die Anpassung der Familienzulagen an die Kaufkraft gelten folgende Ansätze
 - b. Beträgt die Kaufkraft im Wohnsitzstaat des Kindes mehr als ein Drittel, aber höchstens zwei Drittel der Kaufkraft in der Schweiz, so werden zwei Drittel des gesetzlichen Mindestbetrags ausgerichtet.
 - c. Beträgt die Kaufkraft im Wohnsitzstaat des Kindes höchstens ein Drittel der Kaufkraft in der Schweiz, so wird ein Drittel des gesetzlichen Mindestbetrags ausgerichtet.
 
-<sup>2</sup> Als Wohnsitzstaaten gelten die vom Bundesamt für Statistik im Verzeichnis der Staaten und Gebiete aufgeführten Staaten.[^14]
+<sup>2</sup> Als Wohnsitzstaaten gelten die vom Bundesamt für Statistik im Verzeichnis der Staaten und Gebiete aufgeführten Staaten.[^15]
 
-<sup>3</sup> Das Bundesamt für Sozialversicherungen (BSV) ordnet die Wohnsitzstaaten aufgrund der Daten der Weltbank zum kaufkraftbereinigten Bruttonationaleinkommen pro Kopf den Gruppen nach Absatz 1 zu. Es überprüft die Zuordnung alle drei Jahre und passt sie bei Bedarf an. Massgebend sind die vier Monate zuvor von der Weltbank veröffentlichten Daten.[^15]
+<sup>3</sup> Das Bundesamt für Sozialversicherungen (BSV) ordnet die Wohnsitzstaaten aufgrund der Daten der Weltbank zum kaufkraftbereinigten Bruttonationaleinkommen pro Kopf den Gruppen nach Absatz 1 zu. Es überprüft die Zuordnung alle drei Jahre und passt sie bei Bedarf an. Massgebend sind die vier Monate zuvor von der Weltbank veröffentlichten Daten.[^16]
 
-<sup>4</sup> Das BSV veröffentlicht in seinen Weisungen eine Liste der Wohnsitzstaaten mit deren Zuordnung zu den Gruppen nach Absatz 1.[^16]
+<sup>4</sup> Das BSV veröffentlicht in seinen Weisungen eine Liste der Wohnsitzstaaten mit deren Zuordnung zu den Gruppen nach Absatz 1.[^17]
 
-# 2. Abschnitt: Familienzulagenordnung für Erwerbstätige[^17]
+# 2. Abschnitt: Familienzulagenordnung für Erwerbstätige[^18]
 
 ###### Art. 9 Zweigniederlassungen (Art. 12 Abs. 2 FamZG)
 
@@ -112,36 +112,40 @@ Als Zweigniederlassungen gelten Einrichtungen und Betriebsstätten, in denen auf
 
 ###### Art. 10 Dauer des Anspruchs nach Erlöschen des Lohnanspruchs; <br>Koordination (Art. 13 Abs. 1, 2 und 4 FamZG)
 
-<sup>1</sup> Ist der Arbeitnehmer oder die Arbeitnehmerin aus einem der in Artikel 324*a* Absätze 1 und 3 des Obligationenrechts (OR)[^18] genannten Gründe an der Arbeitsleistung verhindert, so werden die Familienzulagen nach Eintritt der Arbeitsverhinderung noch während des laufenden Monats und der drei darauf folgenden Monate ausgerichtet, auch wenn der gesetzliche Lohnanspruch erloschen ist.
+<sup>1</sup> Ist der Arbeitnehmer oder die Arbeitnehmerin aus einem der in Artikel 324*a* Absätze 1 und 3 des Obligationenrechts (OR)[^19] genannten Gründe an der Arbeitsleistung verhindert, so werden die Familienzulagen nach Eintritt der Arbeitsverhinderung noch während des laufenden Monats und der drei darauf folgenden Monate ausgerichtet, auch wenn der gesetzliche Lohnanspruch erloschen ist.
 
-<sup>1bis</sup> Bezieht der Arbeitnehmer oder die Arbeitnehmerin einen unbezahlten Urlaub, so werden die Familienzulagen nach Antritt des Urlaubs noch während des laufenden Monats und der drei darauf folgenden Monate ausgerichtet.[^19]
+<sup>1bis</sup> Bezieht der Arbeitnehmer oder die Arbeitnehmerin einen unbezahlten Urlaub, so werden die Familienzulagen nach Antritt des Urlaubs noch während des laufenden Monats und der drei darauf folgenden Monate ausgerichtet.[^20]
 
-<sup>1ter</sup> Nach einem Unterbruch nach Absatz 1 oder 1<sup>bis</sup> besteht der Anspruch auf Familienzulagen ab dem ersten Tag des Monats, in dem die Arbeit wieder aufgenommen wird.[^20]
+<sup>1ter</sup> Nach einem Unterbruch nach Absatz 1 oder 1<sup>bis</sup> besteht der Anspruch auf Familienzulagen ab dem ersten Tag des Monats, in dem die Arbeit wieder aufgenommen wird.[^21]
 
 <sup>2</sup>
 
 Der Anspruch auf Familienzulagen bleibt auch ohne gesetzlichen Lohnanspruch bestehen:
 
 - a. bei einem Mutterschaftsurlaub: während höchstens 16 Wochen;
-- b. bei Verlängerung des Mutterschaftsurlaubs wegen Spitalaufenthalts des Neugeborenen: während insgesamt höchstens 22 Wochen;
-- c. bei einem Vaterschaftsurlaub: während höchstens 2 Wochen;
+- b.[^22] bei einer Verlängerung des Mutterschaftsurlaubs wegen Spitalaufenthalts des Neugeborenen: während insgesamt höchstens 22 Wochen;
+- b<sup>bis</sup>.[^23] bei einer Verlängerung des Mutterschaftsurlaubs im Todesfall des anderen Elternteils: während insgesamt höchstens 16 Wochen;
+- b<sup>ter</sup>.[^24] bei einer Verlängerung des Mutterschaftsurlaubs im Falle eines Spitalaufenthalts des Neugeborenen und im Todesfall des anderen Elternteils: während insgesamt höchstens 24 Wochen;
+- c.[^25] bei einem Urlaub des anderen Elternteils: während höchstens 2 Wochen;
+- c<sup>bis</sup>.[^26] bei einer Verlängerung des Urlaubs des anderen Elternteils im Todesfall der Mutter: während insgesamt höchstens 16 Wochen;
+- c<sup>ter</sup>.[^27] bei einer Verlängerung des Urlaubs des anderen Elternteils im Todesfall der Mutter und im Falle eines Spitalaufenthalts des Neugeborenen: während insgesamt höchstens 24 Wochen;
 - d. bei einem Urlaub für die Betreuung eines wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigten Kindes: während höchstens 14 Wochen;
 - e. bei einem Adoptionsurlaub: während 2 Wochen;
-- f. bei einem Jugendurlaub nach Artikel 329*e* Absatz 1 OR: während des Urlaubs.[^21]
+- f. bei einem Jugendurlaub nach Artikel 329*e* Absatz 1 OR: während des Urlaubs.[^28]
 
 <sup>3</sup> Stirbt der Arbeitnehmer oder die Arbeitnehmerin, so werden die Familienzulagen noch während des laufenden Monats und der drei darauf folgenden Monate ausgerichtet.
 
-###### Art. 10a[^22] Dauer des Anspruchs der Selbstständigerwerbenden (Art. 13 Abs. 2bis FamZG)
+###### Art. 10a[^29] Dauer des Anspruchs der Selbstständigerwerbenden (Art. 13 Abs. 2bis FamZG)
 
 <sup>1</sup> Der Anspruch auf Familienzulagen für Selbstständigerwerbende beginnt am ersten Tag des Monats, in dem die selbstständige Erwerbstätigkeit aufgenommen wird, und endet am letzten Tag des Monats, in dem die selbstständige Erwerbstätigkeit aufgegeben wird.
 
 <sup>2</sup> Für den Anspruch auf Familienzulagen für Selbstständigerwerbende bei Unterbrüchen der Erwerbstätigkeit und beim Tod der selbstständigerwerbenden Person gilt Artikel 10 sinngemäss.
 
-###### Art. 10b[^23] Bestimmung des Einkommens bei mehreren Erwerbstätigkeiten (Art. 13 Abs. 3 FamZG)
+###### Art. 10b[^30] Bestimmung des Einkommens bei mehreren Erwerbstätigkeiten (Art. 13 Abs. 3 FamZG)
 
 Ist eine Person bei mehreren Arbeitgebern beschäftigt oder ist sie gleichzeitig selbstständig und unselbstständig erwerbstätig, so werden zur Bestimmung des Einkommens die Einkommen zusammengezählt.
 
-###### Art. 11 Zuständige Familienausgleichskasse bei mehreren <br>Erwerbstätigkeiten[^24] (Art. 13 Abs. 4 Bst. b FamZG)
+###### Art. 11 Zuständige Familienausgleichskasse bei mehreren <br>Erwerbstätigkeiten[^31] (Art. 13 Abs. 4 Bst. b FamZG)
 
 <sup>1</sup> Ist eine Person bei mehreren Arbeitgebern beschäftigt, so ist die Familienausgleichskasse des Arbeitgebers zuständig, der den höchsten Lohn ausrichtet.
 
@@ -150,9 +154,9 @@ Ist eine Person bei mehreren Arbeitgebern beschäftigt oder ist sie gleichzeitig
 Ist eine Person gleichzeitig selbstständig und unselbstständig erwerbstätig, so ist die Familienausgleichskasse ihres Arbeitgebers zuständig, sofern:
 
 - a. das Arbeitsverhältnis für mehr als sechs Monate eingegangen worden ist <br> oder unbefristet ist; und
-- b. das Mindesteinkommen nach Artikel 13 Absatz 3 FamZG im Rahmen dieses Arbeitsverhältnisses erreicht wird.[^25]
+- b. das Mindesteinkommen nach Artikel 13 Absatz 3 FamZG im Rahmen dieses Arbeitsverhältnisses erreicht wird.[^32]
 
-<sup>2</sup> Das BSV[^26] erlässt Weisungen über die Bestimmung der zuständigen Familienausgleichskasse für Personen, die mehrere selbstständige oder unselbstständige Erwerbstätigkeiten unregelmässig oder während kurzer Zeit ausüben.[^27]
+<sup>2</sup> Das BSV[^33] erlässt Weisungen über die Bestimmung der zuständigen Familienausgleichskasse für Personen, die mehrere selbstständige oder unselbstständige Erwerbstätigkeiten unregelmässig oder während kurzer Zeit ausüben.[^34]
 
 ###### Art. 12 Zugelassene Familienausgleichskassen (Art. 14 FamZG)
 
@@ -176,7 +180,7 @@ Ein bei einem Zusammenschluss oder bei einer Auflösung von Familienausgleichska
 
 <sup>1</sup> Die Eidgenössische Ausgleichskasse (EAK) führt für die Bundesverwaltung, die eidgenössischen Gerichte und die Bundesanstalten eine Familienausgleichskasse. Es können sich ihr auch andere Institutionen anschliessen, die der Oberaufsicht des Bundes unterstellt sind oder zum Bund in enger Beziehung stehen.
 
-<sup>2</sup> Die Familienausgleichskasse der EAK ist ein Spezialfonds des Bundes im Sinne von Artikel 52 des Finanzhaushaltgesetzes vom 7. Oktober 2005[^28].
+<sup>2</sup> Die Familienausgleichskasse der EAK ist ein Spezialfonds des Bundes im Sinne von Artikel 52 des Finanzhaushaltgesetzes vom 7. Oktober 2005[^35].
 
 <sup>3</sup> Der Bund stellt der Familienausgleichskasse der EAK das erforderliche Personal, die Räumlichkeiten und die Betriebsmittel gegen Entschädigung zur Verfügung. Die Entschädigung des Bundes und die übrigen Verwaltungskosten gehen zulasten der Arbeitgeber. Die Arbeitgeber beteiligen sich auch an der Bildung der Schwankungsreserve.
 
@@ -189,27 +193,27 @@ Ein bei einem Zusammenschluss oder bei einer Auflösung von Familienausgleichska
 Nicht als nichterwerbstätige Personen im Sinne des FamZG gelten:
 
 - a. Personen, die nach Erreichen des ordentlichen Rentenalters eine Altersrente der AHV beziehen;
-- b.[^29] Personen, die in ungetrennter Ehe leben und deren Ehemann oder Ehefrau eine Altersrente der AHV bezieht;
-- c. Personen, deren AHV-Beiträge nach Artikel 3 Absatz 3 AHVG[^30] als bezahlt gelten;
-- d.[^31] Asylsuchende, vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung und weggewiesene Personen mit Anspruch auf Nothilfe nach Artikel 82 des Asylgesetzes vom 26. Juni 1998[^32], deren Beiträge nach Artikel 14 Absatz 2<sup>bis</sup> des AHVG noch nicht festgesetzt sind.
+- b.[^36] Personen, die in ungetrennter Ehe leben und deren Ehemann oder Ehefrau eine Altersrente der AHV bezieht;
+- c. Personen, deren AHV-Beiträge nach Artikel 3 Absatz 3 AHVG[^37] als bezahlt gelten;
+- d.[^38] Asylsuchende, vorläufig Aufgenommene, Schutzbedürftige ohne Aufenthaltsbewilligung und weggewiesene Personen mit Anspruch auf Nothilfe nach Artikel 82 des Asylgesetzes vom 26. Juni 1998[^39], deren Beiträge nach Artikel 14 Absatz 2<sup>bis</sup> des AHVG noch nicht festgesetzt sind.
 
-###### Art. 16a[^33] Arbeitslose Mütter (Art. 19 Abs. 1ter FamZG)
+###### Art. 16a[^40] Arbeitslose Mütter (Art. 19 Abs. 1ter FamZG)
 
-<sup>1</sup> Als arbeitslose Mütter gelten Frauen, die im Zeitpunkt der Geburt ihres Kindes die Voraussetzungen nach Artikel 29 der Verordnung vom 24. November 2004[^34] zum Erwerbsersatzgesetz erfüllen.
+<sup>1</sup> Als arbeitslose Mütter gelten Frauen, die im Zeitpunkt der Geburt ihres Kindes die Voraussetzungen nach Artikel 29 der Erwerbsersatzverordnung vom 24. November 2004[^41] erfüllen.[^42]
 
-<sup>2</sup> Als Mutterschaftsentschädigung nach dem Erwerbsersatzgesetz vom 25. September 1952[^35] (EOG) gilt auch die von den Kantonen im Sinne von Artikel 16*h* EOG vorgesehene länger dauernde Mutterschaftsentschädigung.
+<sup>2</sup> Als Mutterschaftsentschädigung nach dem Erwerbsersatzgesetz vom 25. September 1952[^43] (EOG) gilt auch die von den Kantonen im Sinne von Artikel 16*h* EOG vorgesehene länger dauernde Mutterschaftsentschädigung.
 
 <sup>3</sup> Der Anspruch auf Familienzulagen für das Kind beginnt am ersten Tag des Monats, in dem das Kind geboren wurde.
 
 ###### Art. 17 Bemessung des Einkommens der Nichterwerbstätigen (Art. 19 Abs. 2 FamZG)
 
-Für die Bemessung des Einkommens der Nichterwerbstätigen ist das steuerbare Einkommen nach dem Bundesgesetz vom 14. Dezember 1990[^36] über die direkte Bundessteuer massgebend.
+Für die Bemessung des Einkommens der Nichterwerbstätigen ist das steuerbare Einkommen nach dem Bundesgesetz vom 14. Dezember 1990[^44] über die direkte Bundessteuer massgebend.
 
 ###### Art. 18 Vorbehalt von kantonalen Regelungen
 
 Die Kantone können für die Berechtigten günstigere Regelungen festlegen.
 
-# 4a. Abschnitt:[^37] Familienzulagenregister
+# 4a. Abschnitt:[^45] Familienzulagenregister
 
 ###### Art. 18a Inhalt des Familienzulagenregisters
 
@@ -217,7 +221,7 @@ Die Kantone können für die Berechtigten günstigere Regelungen festlegen.
 
 Das Familienzulagenregister enthält die folgenden Daten:
 
-- a.[^38] AHV-Nummer[^39], Familienname, Vornamen, Geburtsdatum, Geschlecht und Wohnsitzstaat des anspruchsbegründenden Kindes;
+- a.[^46] AHV-Nummer[^47], Familienname, Vornamen, Geburtsdatum, Geschlecht und Wohnsitzstaat des anspruchsbegründenden Kindes;
 - b. AHV-Nummer, Familienname, Vornamen, Geburtsdatum und Geschlecht der anspruchsberechtigten Person;
 - c. die Beziehung des anspruchsbegründenden Kindes zur anspruchsberechtigten Person;
 - d. den Erwerbsstatus der anspruchsberechtigten Person;
@@ -232,13 +236,13 @@ Das Familienzulagenregister enthält die folgenden Daten:
 
 ###### Art. 18b Zugangsberechtigte Stellen
 
-Die folgenden Stellen haben mittels Abrufverfahren Zugang zum Familienzulagenregister:
+Die folgenden Stellen haben Online-Zugriff auf das Familienzulagenregister:[^48]
 
 - a. die Stellen nach Artikel 21*c* FamZG;
 - b. die schweizerischen Stellen, die für die Koordination der Familienzulagen im internationalen Verhältnis zuständig sind;
 - c. die kantonalen Behörden, welche die Aufsicht nach Artikel 17 Absatz 2 FamZG ausüben;
-- d. das BSV, soweit es Aufgaben nach Artikel 27 Absatz 2 FamZG und Artikel 72 Absatz 1 erster Satz AHVG erfüllt;
-- e. das Staatssekretariat für Wirtschaft, soweit es Aufgaben nach Artikel 83 Absatz 1 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^40] erfüllt.
+- d.[^49] das BSV, soweit es Aufgaben nach Artikel 27 Absatz 2 FamZG und Artikel 72*a* Absatz 2 Buchstabe c AHVG erfüllt;
+- e. das Staatssekretariat für Wirtschaft, soweit es Aufgaben nach Artikel 83 Absatz 1 des Arbeitslosenversicherungsgesetzes vom 25. Juni 1982[^50] erfüllt.
 
 ###### Art. 18c Ausnahmen von der öffentlichen Zugänglichkeit
 
@@ -274,15 +278,15 @@ Die folgenden Stellen haben mittels Abrufverfahren Zugang zum Familienzulagenreg
 
 <sup>2</sup> Sie können insbesondere Vorschläge für die Weiterentwicklung einbringen und zu Vorschlägen des Bundes Stellung nehmen.
 
-###### Art. 18h Datenschutz und Informationssicherheit[^41]
+###### Art. 18h Datenschutz und Informationssicherheit[^51]
 
 <sup>1</sup>
 
-Der Datenschutz und die Informationssicherheit richten sich nach:[^42]
+Der Datenschutz und die Informationssicherheit richten sich nach:[^52]
 
-- a.[^43] der Datenschutzverordnung vom 31. August 2022[^44];
-- b.[^45] der Informationssicherheitsverordnung vom 8. November 2023[^46];
-- c.[^47] …
+- a.[^53] der Datenschutzverordnung vom 31. August 2022[^54];
+- b.[^55] der Informationssicherheitsverordnung vom 8. November 2023[^56];
+- c.[^57] …
 
 <sup>2</sup> Die Zentrale Ausgleichsstelle, die Stellen nach Artikel 21*c* FamZG und die Arbeitgeber treffen die notwendigen organisatorischen und technischen Massnahmen zur Sicherung der Daten.
 
@@ -291,6 +295,27 @@ Der Datenschutz und die Informationssicherheit richten sich nach:[^42]
 <sup>1</sup> Die Daten des Familienzulagenregisters werden ab Ende des Monats, in dem der Anspruch auf die Familienzulage endet, fünf Jahre aufbewahrt; nach Ablauf dieser Frist werden sie dem Bundesarchiv zur Archivierung angeboten.
 
 <sup>2</sup> Die vom Bundesarchiv als nicht archivwürdig eingestuften Daten werden vernichtet.
+
+###### Art. 18j[^58] Zugriff auf das Familienzulagenregister für andere Aufgaben
+
+<sup>1</sup>
+
+Soweit sie Aufgaben in Zusammenhang mit dem Betrieb des Informationssystems nach Artikel 21*a* EOG[^59] erfüllt, hat die Zentrale Ausgleichsstelle Zugriff auf die folgenden Daten:
+
+- a. die AHV-Nummer und das Geburtsdatum des Kindes, das den Anspruch auf Familienzulagen begründet;
+- b. die AHV-Nummer der anspruchsberechtigten Person;
+- c. die Art der Familienzulagen;
+- d. den Beginn und das Ende des Anspruchs.
+
+<sup>2</sup>
+
+Die kantonalen Stellen nach Artikel 21*e**<sup>bis</sup>* FamZG haben Zugriff auf die folgenden Daten:
+
+- a. die AHV-Nummer des Kindes, das den Anspruch auf Familienzulagen begründet;
+- b. die AHV-Nummer der anspruchsberechtigten Person;
+- c. das Verhältnis des Kindes, das den Anspruch auf Familienzulagen begründet, zur anspruchsberechtigten Person;
+- d. die Art der Familienzulagen;
+- e. den Beginn und das Ende des Anspruchs.
 
 # 5. Abschnitt: Beschwerdebefugnis der Behörden
 
@@ -304,13 +329,13 @@ Der Datenschutz und die Informationssicherheit richten sich nach:[^42]
 
 ###### Art. 20
 
-<sup>1</sup> Über die Familienzulagen wird eine gesamtschweizerische Statistik erstellt. Einbezogen werden alle Leistungen im Sinne des FamZG an Arbeitnehmerinnen und Arbeitnehmer, an Selbstständigerwerbende und an Nichterwerbstätige.[^48]
+<sup>1</sup> Über die Familienzulagen wird eine gesamtschweizerische Statistik erstellt. Einbezogen werden alle Leistungen im Sinne des FamZG an Arbeitnehmerinnen und Arbeitnehmer, an Selbstständigerwerbende und an Nichterwerbstätige.[^60]
 
 <sup>2</sup>
 
 Die Statistik enthält insbesondere Angaben über:
 
-- a.[^49] die Familienausgleichskassen, die ihnen angeschlossenen Arbeitgeber und Selbstständigerwerbenden sowie die der Beitragspflicht unterstellten Einkommen;
+- a.[^61] die Familienausgleichskassen, die ihnen angeschlossenen Arbeitgeber und Selbstständigerwerbenden sowie die der Beitragspflicht unterstellten Einkommen;
 - b. die Finanzierung der Familienzulagen und der Verwaltungskosten;
 - c. die Höhe der ausgerichteten Leistungen;
 - d. die anspruchsberechtigten Personen und die Kinder.
@@ -319,7 +344,7 @@ Die Statistik enthält insbesondere Angaben über:
 
 # 7. Abschnitt: Schlussbestimmungen
 
-###### Art. 21[^50] Vollzug und Aufsicht
+###### Art. 21[^62] Vollzug und Aufsicht
 
 <sup>1</sup> Das BSV vollzieht diese Verordnung unter Vorbehalt der Artikel 15 und 23 Absatz 2.
 
@@ -335,13 +360,13 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Die Familienausgleichskasse der EAK erstattet dem Bund die Kosten für ihre Errichtung zuzüglich einer marktüblichen Verzinsung innerhalb von drei Jahren nach dem Inkrafttreten dieser Verordnung zurück. Sie überwälzt diese Kosten auf die Arbeitgeber.
 
-###### Art. 23a[^51] Übergangsbestimmungen zur Änderung vom 8. September 2010
+###### Art. 23a[^63] Übergangsbestimmungen zur Änderung vom 8. September 2010
 
 <sup>1</sup> Das Familienzulagenregister wird im Laufe des Jahres 2011 in Betrieb genommen. Das BSV bestimmt in Absprache mit der Zentralen Ausgleichsstelle den Zeitpunkt und informiert die Stellen nach Artikel 21*c* FamZG mindestens zwei Monate im Voraus.
 
 <sup>2</sup> Die Stellen nach Artikel 21*c* FamZG melden der Zentralen Ausgleichsstelle bis zum 15. des Monats vor Inbetriebnahme die Daten nach Artikel 18*a* Absatz 1 für sämtliche Familienzulagen, die sie ab dem Zeitpunkt der Inbetriebnahme ausrichten.
 
-###### Art. 23b[^52] Übergangsbestimmung zur Änderung vom 19. Juni 2020
+###### Art. 23b[^64] Übergangsbestimmung zur Änderung vom 19. Juni 2020
 
 Die Zuordnung der Wohnsitzstaaten nach Artikel 8 Absatz 3 wird erstmals auf den Zeitpunkt des Inkrafttretens dieser Änderung vorgenommen.
 
@@ -357,58 +382,70 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^53]
+…[^65]
 
 [^1]: SR 836.2
 [^2]: Fassung gemäss Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4495).
 [^3]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
 [^4]: SR 831.101
-[^5]: SR 830.1
-[^6]: SR 834.11
-[^7]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^8]: SR 211.221.36
-[^9]: SR 211.231
-[^10]: SR 831.101
-[^11]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4951).
-[^12]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^13]: SR 831.10
-[^14]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^5]: Fassung gemäss Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^6]: SR 830.1
+[^7]: SR 834.11
+[^8]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^9]: SR 211.221.36
+[^10]: SR 211.231
+[^11]: SR 831.101
+[^12]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4951).
+[^13]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^14]: SR 831.10
 [^15]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^16]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^17]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^18]: SR 220
-[^19]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4951).
+[^16]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^17]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^18]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^19]: SR 220
 [^20]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4951).
-[^21]: Fassung gemäss Anhang Ziff. 2 der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
-[^22]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^23]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^24]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^25]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^26]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^27]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^28]: SR 611.0
-[^29]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^30]: SR 831.10
-[^31]: Eingefügt durch Ziff. I der V vom 28. Okt. 2009, in Kraft seit 8. Nov. 2009 (AS 2009 5367).
-[^32]: SR 142.31
-[^33]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^34]: SR 834.11
-[^35]: SR 834.1
-[^36]: SR 642.11
-[^37]: Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4495).
-[^38]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^39]: Ausdruck gemäss Anhang Ziff. II 40 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^40]: SR 837.0
-[^41]: Fassung gemäss Anhang 2 Ziff. II 40 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^42]: Fassung gemäss Anhang 2 Ziff. II 40 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^43]: Fassung gemäss Anhang 2 Ziff. II 121 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^44]: SR 235.11
-[^45]: Fassung gemäss Anhang 2 Ziff. II 40 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^46]: SR 128.1
-[^47]: Aufgehoben durch Anhang Ziff. 32 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
-[^48]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^49]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
-[^50]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^51]: Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4495).
-[^52]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
-[^53]: Die Änderungen können unter AS 2008 145 konsultiert werden.
+[^21]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4951).
+[^22]: Fassung gemäss Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^23]: Eingefügt durch Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^24]: Eingefügt durch Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^25]: Fassung gemäss Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^26]: Eingefügt durch Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^27]: Eingefügt durch Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^28]: Fassung gemäss Anhang Ziff. 2 der V vom 24. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 497).
+[^29]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^30]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^31]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^32]: Eingefügt durch Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^33]: Ausdruck gemäss Ziff. I Abs. 1 der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^34]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^35]: SR 611.0
+[^36]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^37]: SR 831.10
+[^38]: Eingefügt durch Ziff. I der V vom 28. Okt. 2009, in Kraft seit 8. Nov. 2009 (AS 2009 5367).
+[^39]: SR 142.31
+[^40]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^41]: SR 834.11
+[^42]: Fassung gemäss Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^43]: SR 834.1
+[^44]: SR 642.11
+[^45]: Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4495).
+[^46]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^47]: Ausdruck gemäss Anhang Ziff. II 40 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^48]: Fassung gemäss Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^49]: Fassung gemäss Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^50]: SR 837.0
+[^51]: Fassung gemäss Anhang 2 Ziff. II 40 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^52]: Fassung gemäss Anhang 2 Ziff. II 40 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^53]: Fassung gemäss Anhang 2 Ziff. II 121 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^54]: SR 235.11
+[^55]: Fassung gemäss Anhang 2 Ziff. II 40 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^56]: SR 128.1
+[^57]: Aufgehoben durch Anhang Ziff. 32 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^58]: Eingefügt durch Anhang Ziff. 6 der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^59]: SR 834.1
+[^60]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^61]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. Jan. 2013 (AS 2011 4951).
+[^62]: Fassung gemäss Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^63]: Eingefügt durch Ziff. I der V vom 8. Sept. 2010, in Kraft seit 15. Okt. 2010 (AS 2010 4495).
+[^64]: Eingefügt durch Ziff. I der V vom 19. Juni 2020, in Kraft seit 1. Aug. 2020 (AS 2020 2779).
+[^65]: Die Änderungen können unter AS 2008 145 konsultiert werden.
